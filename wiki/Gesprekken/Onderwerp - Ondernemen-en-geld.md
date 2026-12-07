@@ -1,0 +1,160 @@
+---
+tags: [hub, gesprekken]
+---
+
+# Onderwerp - Ondernemen-en-geld
+
+Bewaarde gesprekken over **ondernemen-en-geld**. Terug naar [[Gesprekken]] · [[Nathan - wie ik ben]].
+
+Projecten hierin: [[Project - REDBUBBLE]] · [[Project - SHOPIFY_DROPSHIP]] · [[Project - DRINKMERK]] · [[Project - GARSET_MINT]] · [[Project - FLOW_STATE]] · [[Project - WEBSITES]] · [[Project - ROCADELO]]
+
+## Gesprekken (148)
+
+- 2026-09-03 [[2026-09-03-e-mail-en-bericht-opstellen-6a99cd]] — Wil e-mail naar Hendrik van Hoven (Conveo): hij ging het pad dat Nathan wil
+- 2026-08-21 [[2026-08-21-zin-minder-angstaanjagend-schrijven-6a886f]] — Herschrijft verplichte zin bij eerste outreachbericht, minder beangstigend
+- 2026-08-17 [[2026-08-17-vragen-over-beter-toestel-6a831e]] — Vraagt of een 16-jarige consultant kan worden in Belgie; AI/websites
+- 2026-08-10 [[2026-08-10-waarom-de-koers-25-procent-is-gezakt-153160]] — Aandeel dat hij kocht is 25 procent gezakt
+- 2026-07-28 [[2026-07-28-framework-ai-visie-6a6900]] — Nathans visie voor Framework AI: bedrijf als webpagina in een wereld met robots en deflatie.
+- 2026-07-22 [[2026-07-22-business-call-script-6a60be]] — Nathan laat een script maken voor zijn eigen zakelijke belgesprek.
+- 2026-07-21 [[2026-07-21-terugbetaling-elevenlabs-credits-6a5f68]] — Nathan kocht een ElevenLabs-abonnement en 20 euro credits en vraagt terugbetaling.
+- 2026-07-17 [[2026-07-17-droomhuis-of-ondernemen-6a5a06]] — Nathan heeft contact met Simon Squibb op Telegram over zijn funding dream en stuurt zijn grootste droom.
+- 2026-07-14 [[2026-07-14-portefeuille-verlies-van-9%-geen-paniek-nodig-c8d07f]] — Portefeuille 9 procent in het rood, vraagt of hij zich zorgen moet maken
+- 2026-07-12 [[2026-07-12-daklozen-opvangen-en-trainen-via-recruiting-a0d8e8]] — Idee om daklozen op te vangen en te trainen via recruiting
+- 2026-07-12 [[2026-07-12-groeistrategie-tot-2047-met-miljardairbenchmarks-cebeab]] — Groeistrategie tot 2047 met miljardairbenchmarks
+- 2026-07-11 [[2026-07-11-bericht-voor-simon-squibs-dream-fund-b67993]] — Bericht aan Simon Squib om Dream Fund te overtuigen
+- 2026-07-11 [[2026-07-11-stappenplan-naar-miljardair-worden-627ee1]] — Stappenplan om miljardair te worden
+- 2026-07-11 [[2026-07-11-💬-leg-kort-uit-wat-mijn-dream-is…-139f2a]] — Dream aan Simon Squib uitleggen in enkele zinnen
+- 2026-07-06 [[2026-07-06-gta-6-hype-al-ingeprijd-in-take-two-koers-ff61ae]] — Overweegt Take-Two aandeel te kopen voor GTA 6, via Saxo
+- 2026-07-03 [[2026-07-03-achterstallig-zakgeld-berekenen-3f3db1]] — Berekent achterstallig zakgeld per jaar middelbaar
+- 2026-07-01 [[2026-07-01-rocadelo-groeit-met-plaatsingsbureau-idee-3e27bb]] — Plaatsingsbureau-idee voor Rocadelo als groeipad, 56 beurten
+- 2026-06-25 [[2026-06-25-ai-dashboard-strategie-6a3d6b]] — Nathan bouwt een werkend dashboard voor Rocadelo en zijn AI LinkedIn-automatisering met verzamelde data en Claude Code.
+- 2026-06-25 [[2026-06-25-💬-ik-ben-dus-bezig-met-het-maken…-269cb7]] — Werkend dashboard voor Rocadelo en LinkedIn-automationbusiness bouwen, 12 beurten
+- 2026-06-24 [[2026-06-24-recruitment-ai-business-met-mathias-627a15]] — Verzamelt alle info over recruitment-AI-business met Mathias
+- 2026-06-13 [[2026-06-13-reclame-monetisatie-voor-playlist-generator-webapp-489584]] — Playlist-generator webapp met rewarded reclame
+- 2026-06-12 [[2026-06-12-ie000a9g9r73-op-saxo-6a2bbb]] — Nathan wil een bepaalde ETF op Saxo kopen en vraagt wanneer die beschikbaar komt.
+- 2026-06-12 [[2026-06-12-star-etf-informatie-6a2bbb]] — Nathan zoekt het nummer van de STAR-ETF op Saxo en vindt hem niet.
+- 2026-06-12 [[2026-06-12-ai-recruitment-outreach-systeem-faalrisico's-en-90-d-60d0e7]] — Faalrisico's en 90-dagenstrategie voor AI recruitment outreach
+- 2026-06-11 [[2026-06-11-aandelen,-etfs-en-spacex-6a2a85]] — Nathan overweegt 500 euro in SpaceX of ETF's te beleggen en vraagt het verschil tussen aandelen.
+- 2026-06-11 [[2026-06-11-zonder-titel-e8b8f2]] — Portefeuille aandelen opstellen op basis van nieuws en beleggingshorizon
+- 2026-06-10 [[2026-06-10-diploma-voor-vennootschapbeheer-6a29a3]] — Nathan vraagt welk diploma nodig is om later een vennootschap te beheren.
+- 2026-06-10 [[2026-06-10-rocadelo's-concurrentiepositie-in-ai-recruitment-437940]] — Concurrentiepositie en positioneringsstrategie AI recruitment
+- 2026-06-10 [[2026-06-10-💬-ik-heb-juist-geapplied-voor-te…-60b637]] — Aanvraag voor Teil Fellowship van 250.000 euro
+- 2026-06-04 [[2026-06-04-crispr-therapeutics-aandeel-verkopen-na-stijging-6b1b8b]] — Vraagt of hij CRISPR-aandeel na stijging moet verkopen
+- 2026-05-31 [[2026-05-31-concurrentenanalyse-en-stappenplan-verbetering-6fa5f8]] — Concurrentenanalyse frontend en backend; stappenplan verbeteren, 44 beurten
+- 2026-05-29 [[2026-05-29-investeringsplan-van-€2000-via-saxo-bank-21f841]] — Investeringsplan 2000 euro via Saxo Bank met energie-ETF
+- 2026-05-25 [[2026-05-25-stappenplan-aanpassingen-en-strategie-6a1413]] — Aanpassingen aan het stappenplan van het bedrijf: website-prompt, agency versus SaaS en klantenportaal.
+- 2026-05-22 [[2026-05-22-groeistrategie-voor-kleine-recruitment-bedrijven-3fb166]] — Groeistrategie voor klein recruitmentbedrijf met eigen tool
+- 2026-05-21 [[2026-05-21-stappenplan-verbeteren-met-marktonderzoek-9cd36c]] — Stappenplan verbeteren met marktonderzoek
+- 2026-05-21 [[2026-05-21-vergelijking-zoekstrategieën-en-linkedin-outreach-9794a3]] — Zoekstrategieen naast klassieke LinkedIn outreach en eigen plan leggen
+- 2026-05-20 [[2026-05-20-website-technische-analyse-6a0dcc]] — Nathan en Matthias willen een AI LinkedIn-outreachplatform bouwen en laten een voorbeeldsite technisch analyseren.
+- 2026-05-20 [[2026-05-20-beschikbaarheid-plannen-na-examens-d37d28]] — Beschikbaarheid na examens (tot 22 juni) doorgeven voor de business
+- 2026-05-20 [[2026-05-20-reverse-engineering-recruitment-automation-platforms-99e3f0]] — Analyse recruitment-automatiseringsplatforms Elvatix en Spott voor Rocadelo
+- 2026-05-18 [[2026-05-18-ai-linkedin-automation-partnership-met-matthias-633fb2]] — Meeting met Matthias over AI LinkedIn automation business en tools
+- 2026-05-18 [[2026-05-18-💬-wat-is-het-verschil-tussen-dez…-00938b]] — Twee rapporten over de startup samenvoegen tot een document, 32 beurten
+- 2026-05-16 [[2026-05-16-alternatief-voor-kortvormige-content-creëren-65ec1d]] — Idee voor alternatief voor kortvormige content tegen verlies van werkcapaciteit
+- 2026-05-15 [[2026-05-15-la-growth-machine-voor-linkedin-outreach-0d59b2]] — La Growth Machine voor LinkedIn outreach versus eigen stack
+- 2026-05-15 [[2026-05-15-linkedin-recruitment-pitch-voor-bureaus-5c3834]] — Pitch voor recruitmentbureaus, businessplan scherper
+- 2026-05-15 [[2026-05-15-prompt-maken-voor-startup-marketingonderzoek-1363e8]] — Prompt voor marktonderzoek over startup-marketing
+- 2026-05-10 [[2026-05-10-samenwerking-met-matthias-positie-en-gedrag-als-mede-0fa711]] — Positie en gedrag als medeoprichter met Matthias, gekoppeld aan zijn dromen
+- 2026-05-08 [[2026-05-08-research-voorbereiding-voor-tools-tweede-call-ac4af2]] — Research voorbereiden voor tweede call over tools
+- 2026-05-06 [[2026-05-06-💬-dit-zijn-de-dingens-die-ga-doe…-a855ba]] — Plannen na brunch met Thomas Guenter: outreach automatiseren
+- 2026-05-02 [[2026-05-02-energiebedrijven-kopen-tijdens-energiecrisis-1e6af6]] — Overweegt energie-aandelen of ETFs bij energiecrisis
+- 2026-05-01 [[2026-05-01-belastingen-jobstudent-arbeider-69f4c2]] — Nathan, 16, rekent uit wat een jobstudent in productie verdient en aan belasting betaalt.
+- 2026-04-30 [[2026-04-30-email-nurture-sequence-voor-kleine-bedrijven-affb18]] — Email nurture sequence voor kleine bedrijven, eigen idee uitgewerkt
+- 2026-04-30 [[2026-04-30-jonge-ondernemers-en-hun-succesverhalen-in-europa-21118c]] — Zoekt jonge Europese ondernemers als inspiratie en voorbeeld
+- 2026-04-29 [[2026-04-29-ondernemerschap-en-groeistrategie-69f238]] — Prompt voor een wereldklasse business strategist om Nathans ondernemerschap en groei uit te werken.
+- 2026-04-26 [[2026-04-26-flowstate-merk-en-patent-69edf2]] — Merknaam en patent van Flow State: er bestaan al apps met die naam, Nathan wil een ecosysteem.
+- 2026-04-25 [[2026-04-25-flow-state-app-uitleg-69a072]] — Nathan legt uit waarover zijn app Flow State gaat: al jouw informatie verzamelen als ecosysteem.
+- 2026-04-24 [[2026-04-24-miljonair-naar-biljonair-groeien-69eb94]] — Nathan vraagt de bottlenecks van miljonair worden en van miljonair naar biljonair groeien.
+- 2026-04-24 [[2026-04-24-bottlenecks-van-miljonair-naar-miljardair-3f1c8b]] — Bottlenecks van miljonair naar miljardair: discipline, plannen
+- 2026-04-21 [[2026-04-21-koude-e-mails-krijgen-geen-respons-7773d1]] — 25 koude mails gestuurd naar ambitieuze startups, wil feedback
+- 2026-04-19 [[2026-04-19-sociale-vaardigheid-apps-69e4ed]] — Nathan zoekt een betere versie van Elsa Speak voor zijn app-idee: dagelijkse gesprekken om sociale vaardigheid te trainen.
+- 2026-04-19 [[2026-04-19-dagelijkse-spraakapp-voor-sociale-zelfzekerheid-701e88]] — Appidee voor dagelijkse spraakoefening sociale zelfzekerheid, beter dan Elsa Speak
+- 2026-04-17 [[2026-04-17-ai-communicatietraining-concept-69e25e]] — Nathans app-idee: AI-voice-tutor met ChatGPT API om communicatieskills te trainen, freemium zoals Duolingo.
+- 2026-04-17 [[2026-04-17-eerste-stappen-mailproces-uitvoeren-e2a679]] — Eerste stappen volgens mailproces; Excel met mailadressen opschonen
+- 2026-04-16 [[2026-04-16-verbeteren-respons-op-koude-outreach-mails-33368c]] — 6 van 300 mails verstuurd zonder antwoord; wil betere respons op outreach
+- 2026-04-11 [[2026-04-11-business-ideeën-evalueren-en-verfijnen-92ae73]] — Laat Claude zijn businessmap met ideeen beoordelen
+- 2026-04-11 [[2026-04-11-cold-calling-basisprincipes-en-oefentips-360615]] — Leert cold calling voor zijn AI-websitebusiness
+- 2026-03-17 [[2026-03-17-advertentie-inkomen-via-website-69b9a1]] — Idee voor website of app die contactgegevens van Belgische zaken toont en advertentie-inkomen oplevert.
+- 2026-03-16 [[2026-03-16-beleggen-als-minderjarige-69b84a]] — Nathan wil als minderjarige zelf beleggen in ETF's en coins via account van ouders.
+- 2026-03-11 [[2026-03-11-ai-en-de-coca-cola-analogie-69b036]] — Nathan denkt na over productideeën naar analogie met Coca-Cola en frigo's voor AI.
+- 2026-03-10 [[2026-03-10-bedrijfsgroei-onderzoeksprompt-69b043]] — Onderzoeksprompt voor groeistappen van zijn tech startup Flow State met 100 euro budget.
+- 2026-03-09 [[2026-03-09-rijke-mensen-ontmoeten-69af26]] — Nathan zoekt plaatsen en events om rijke mensen en netwerk te ontmoeten, ook als vrijwilliger.
+- 2026-03-07 [[2026-03-07-samenwerking-flow-state-calmy-69ac6b]] — Nathan wil samenwerken met Calmy om te leren een app te bouwen voor Flow State.
+- 2026-02-26 [[2026-02-26-app-uitbreidingen-en-ai-699de4]] — Nathan laat uitbreidingen voor zijn app Flow State bedenken en uitleggen waar die over gaat.
+- 2026-02-24 [[2026-02-24-ideeënbank-en-taakplanning-699de5]] — Ontwerp van ideeënbank met spraakopslag en automatische taakplanning voor zijn app Flow State.
+- 2026-02-13 [[2026-02-13-verdeling-van-inkomsten-698f38]] — Vatte pakketjesbedrijf samen met inkomstenverdeling tussen hem, partner en de business.
+- 2026-02-13 [[2026-02-13-vriend-en-bedrijfsdeel-698f33]] — Bespreekt rol en aandeel van vriend in zijn websites- en appbedrijf, ze zijn 15.
+- 2026-02-12 [[2026-02-12-ai-startup-ideeën-lijst-698df8]] — Liet lijst van miljard-euro AI-startupideeen maken op basis van zijn interesse in AI en hardware.
+- 2026-02-06 [[2026-02-06-van-idee-naar-startup-698618]] — Vroeg hoe je als 18-jarige afgestudeerde van idee naar eerste startup komt.
+- 2026-01-30 [[2026-01-30-kleinschalige-startup-programma’s-697b8d]] — Zoekt kleinschalige startupprogramma's zoals TKS voor jonge ondernemers.
+- 2026-01-19 [[2026-01-19-businessimplementatie-tips-696e5f]] — Vraagt wat hij kan implementeren in de business die hij nu start.
+- 2026-01-16 [[2026-01-16-geld-uit-zaak-halen-696a7d]] — Vroeg hoe hij legaal geld uit zijn zaak voor prive haalt.
+- 2026-01-16 [[2026-01-16-geld-verdienen-als-15-jarige-696120]] — Zoekt als 15-jarige manier om dicht bij huis geld te verdienen met eigen project of business.
+- 2026-01-03 [[2026-01-03-beleggingsadvies-voor-2026-6958e6]] — Vroeg als beleggingsadviseur naar beste aandelen en ETF's voor 2026.
+- 2025-10-28 [[2025-10-28-bol.com-abonnement-uitleg-6900a4]] — Bol.com haalde 15 euro van zijn rekening, wil geld terug want nooit geaccepteerd.
+- 2025-10-19 [[2025-10-19-factuur-maken-voor-werk-68f4b7]] — Maakte factuur van 40 euro voor werkopdracht van 10u tot 14u.
+- 2025-09-24 [[2025-09-24-verpakkingstekst-en-ontwerp-68d2ab]] — Verpakking, tekst en maken van potje voor eigen muntjesproduct zonder fabriek.
+- 2025-09-23 [[2025-09-23-ingrediënten-van-muntjes-68cbf1]] — Onderzoek naar ingredienten en recept voor eigen muntjesproduct.
+- 2025-09-22 [[2025-09-22-logo-ontwerp-voor-garset-68d100]] — Logo en slogan Tiny mints, big value voor Garset, vitaminemuntjes als supplement in een.
+- 2025-09-22 [[2025-09-22-verbeter-reclame-ontwerp-68d11d]] — Verbeterde reclame voor Garset Mint met muntje in het logo.
+- 2025-09-18 [[2025-09-18-logo-ontwerp-garset-mint-68cbc4]] — Ontwerp van logo voor Garset Mint, muntjes met vitaminen en mineralen.
+- 2025-09-10 [[2025-09-10-livestream-idee-klas-68c153]] — Livestream in klas tijdens wiskunde en snoepjes-merchandise rond bekende schoolgebeurtenis, bedenkt met klasgenoten.
+- 2025-08-13 [[2025-08-13-reselen-voetbalshirt-op-vinted-689c9e]] — Vraagt of 20 euro voor een voetbalshirt goede inkoop is om op Vinted te reselen.
+- 2025-08-11 [[2025-08-11-woordcombinaties-voor-bedrijfsnaam-689a19]] — Zoekt beste bedrijfsnaam uit woordcombinaties van de letters N, L, A, I.
+- 2025-08-08 [[2025-08-08-ai-business-zonder-coderen-6895dd]] — Wil AI-business starten om bedrijven te helpen zonder te coderen, en investeren in AI.
+- 2025-07-31 [[2025-07-31-betrouwbaarheid-rvresell.be-688ba0]] — Vraagt of rvresell.be betrouwbaar is om kleren van te kopen voor zijn reselling.
+- 2025-07-31 [[2025-07-31-vintage-resale-uitleg-aan-ouders-688b99]] — Wil vintage resale van merkkleding starten en laat AI zijn ouders overtuigen en uitleggen.
+- 2025-07-29 [[2025-07-29-veilig-aankoopbericht-optimaliseren-688789]] — Wil 10 Ralph Lauren-polo's testen bij supplier (15 voor 200 euro), vraagt scamcheck en beter bericht.
+- 2025-07-05 [[2025-07-05-bericht-voor-vintage-bestelling-6868f1]] — Korte boodschap in vintage bestelling zodat verkoper nog eens bij hem koopt.
+- 2025-06-30 [[2025-06-30-goedkope-labelprinter-en-labels-6862a3]] — Zoekt goedkope labelprinter en zakjes voor zijn kledingverkoop.
+- 2025-06-27 [[2025-06-27-vermogensstrategie-op-maat-685ed1]] — Driefasen-vermogensplan voor 15-jarige met vakantiejob, starten met Vinted-resellbedrijf.
+- 2025-06-24 [[2025-06-24-goedkope-vintage-groothandels-685a87]] — Zoekt goedkope kwaliteitsvolle vintage groothandels voor merkkleding als Ralph Lauren en Dickies.
+- 2025-06-22 [[2025-06-22-lauren-by-ralph-lauren-verkoop-vinted-6857e0]] — Verkoopt Lauren by Ralph Lauren grade B-truien op Vinted, onderzoekt wat snel verkoopt.
+- 2025-06-19 [[2025-06-19-hallo-en-hulp-6853c4]] — Drankconcept Burst: knoppen met vitamines of smaken op de fles, wil officieel document om te tonen.
+- 2025-06-14 [[2025-06-14-grade-b-polo-herstellen-684d1a]] — Ralph Lauren-polo grade B herstellen om op Vinted te verkopen, voorbeeld gezocht.
+- 2025-06-14 [[2025-06-14-vinted-resell-suppliers-tips-684c3f]] — Zoekt beste Vinted-reseller-leveranciers, goedkoop, kleren zoals jassen, truien en polo's.
+- 2025-06-12 [[2025-06-12-asset-met-lage-investering-684afb]] — Zoekt asset met lage investering (10-110 euro) naar voorbeeld van Rich Dad Poor Dad.
+- 2025-06-12 [[2025-06-12-kleine-business-ideeën-starten-684ada]] — Zoekt niches om met een vriend een kleine business te starten, bv Vinted resellen.
+- 2025-05-31 [[2025-05-31-trendy-redbubble-ideeën-683b61]] — Vraagt trendy ideeen voor Redbubble de komende weken.
+- 2025-05-30 [[2025-05-30-bedrijf-starten-advies-vragen-6839b9]] — Wil Andrew Tate mailen voor hulp bij bedrijf starten en belastingvrij uitkeren.
+- 2025-05-30 [[2025-05-30-populaire-stickerideeën-redbubble-6839de]] — Zoekt populaire stickerideeen voor Redbubble en laat prompt maken.
+- 2025-05-28 [[2025-05-28-grappige-hyacinth-bucket-stickers-683722]] — Grappige Hyacinth Bucket-sticker voor Redbubble laten ontwerpen.
+- 2025-05-28 [[2025-05-28-stickerbedrijf-achtergrond-ontwerpen-683731]] — Stickerachtergrond voor zijn stickerbedrijf.
+- 2025-05-28 [[2025-05-28-vertaling-stickermaniabe-683730]] — Vertaalt welkomsttekst van zijn stickerbedrijf StickermaniaBE naar het Engels.
+- 2025-05-27 [[2025-05-27-grappige-memes-voor-redbubble-6835f4]] — Zoekt trendy grappige memes voor zijn Redbubble-account, zoals Trump en Italian brainrot.
+- 2025-05-27 [[2025-05-27-trump-pizza-verkiezingstekst-6835fc]] — Beeld en tekst voor Trump-pizza-ontwerp, mogelijk Redbubble-ontwerp.
+- 2025-05-22 [[2025-05-22-winst-op-bitcoin-ethereum-682f6b]] — Kocht 12-03-2024 voor 200 euro bitcoin en ethereum en rekent winst uit.
+- 2025-04-25 [[2025-04-25-uitvindingen-voor-gemak-67dd63]] — Bedenkt 50 uitvindingen die het leven makkelijker maken, voor zijn uitvindingsopdracht.
+- 2025-04-03 [[2025-04-03-3d-print-dop-met-klikmechanisme-67ee55]] — Wil 3D-geprinte sportfles-dop met klikmechanisme, past op zijn eigen fles.
+- 2025-04-02 [[2025-04-02-taalkeuze-en-vertaling-678529]] — Bespreekt via stem zijn businessdroom: platform dat mensen verbindt zoals Uber en Airbnb, 85 beurten.
+- 2025-03-28 [[2025-03-28-ideale-stad-3000-model-67e6cc]] — Ontwerp van evaluatiemodel Ideale Stad 3000, wereldwijde ranking van steden, diep onderzoek.
+- 2025-03-25 [[2025-03-25-cad-model-flespecificaties-67e2df]] — Prompt voor tekst-naar-CAD van zijn eigen drankfles met maten (3 mm dik, 50 cm hoog).
+- 2025-03-24 [[2025-03-24-naam-voor-slaaptechnologie-67e137]] — Eigen uitvinding SleepSync, leren tijdens slaap, zoekt betere Nederlandse naam.
+- 2025-03-24 [[2025-03-24-sleepsync-poster-ontwerp-67e139]] — Afbeeldingsprompt voor posterontwerp van zijn uitvinding SleepSync.
+- 2025-03-22 [[2025-03-22-boekenmarkt-prijsadvies-67de6e]] — Prijst boeken om op een boekenmarkt te verkopen en maakt de prijzen iets hoger.
+- 2025-03-11 [[2025-03-11-merkwaarde-opvragen-67cf0d]] — Onderzoekt merkwaarde van Waterdrop en hoe hij zo'n smaakdruppel zelf kan namaken, past bij drankbedrijfsidee.
+- 2025-03-10 [[2025-03-10-smaakbolletjes-drinkconcept-67cf12]] — Eigen drankenbedrijfsidee: smaakbolletjes aan de buitenkant van het flesje, drankje samengesteld.
+- 2025-01-15 [[2025-01-15-domeinnaam-controleren-opties-6787ea]] — Domeinnaam en bedrijfsnamen controleren voor nieuw bedrijf
+- 2025-01-15 [[2025-01-15-drinkmerk-starten-gids-6787dd]] — Nieuw drinkmerk starten: logo klaar, flesontwerp en samenstelling nodig
+- 2025-01-15 [[2025-01-15-frisdrank-merk-creëren-6787db]] — Site om eigen frisdrankmerk met fles en etiket te maken
+- 2025-01-15 [[2025-01-15-logo-ontwerp-today-express-6787e6]] — Logo-prompt voor Today Express, pakketlevering binnen de dag in provincie Antwerpen
+- 2025-01-13 [[2025-01-13-flesontwerp-met-smaakballen-678534]] — Ontwerp petfles met compartiment voor smaakballetjes voor eigen drinkmerk
+- 2025-01-05 [[2025-01-05-meer-verkoop-op-redbubble-677a69]] — Hoe krijgt hij meer verkoop op zijn Redbubble-designs
+- 2024-12-27 [[2024-12-27-slimme-bladverzameling-tips-676ea3]] — Bladeren opruimen voor 10 euro per uur: zoveel mogelijk verdienen met zo weinig mogelijk werk
+- 2024-11-20 [[2024-11-20-bedrijfsnaam-suggesties-dura-mobi-673e33]] — Bedrijfsnamen voor een bedrijf dat het product Dura Mobi verkoopt
+- 2024-11-18 [[2024-11-18-bedrijfsnaam-suggesties-levering-673b69]] — Bedrijfsnaam voor levering dezelfde dag (zoals Uber/Airbnb), uitgewerkt naar Today Express
+- 2024-10-24 [[2024-10-24-betrouwbaarheid-van-hustle-nation-671a5a]] — Controleert of de webshop hustlenation betrouwbaar is voor een iPhone-aankoop.
+- 2024-10-07 [[2024-10-07-draadloze-blender-als-product-670402]] — Zoekt nieuw, goedkoop gadget-product om via Shopify te verkopen
+- 2024-10-07 [[2024-10-07-productideeën-voor-shopify-670404]] — Productideeen en themas voor zijn Shopify-site, via dropship.io
+- 2024-10-07 [[2024-10-07-winnend-product-voor-shopify-67040b]] — Hoe vindt hij een winnend product voor Shopify; wil dat de AI de stappen zelf doorloopt
+- 2024-10-05 [[2024-10-05-populaire-icoonideeën-voor-t-shirts-67017a]] — Promptideeen voor iconen op t-shirts en rugzakken
+- 2024-10-03 [[2024-10-03-dropshipping-tiktok-product-idee-66fed5]] — Plan voor Shopify-site met virale TikTok-producten (dropshipping), stap voor stap van onderzoek tot levering
+- 2024-09-16 [[2024-09-16-design-ideeën-redbubble-66e85a]] — Liet 50+ ontwerp-ideeen als prompts maken uit trending themas op Redbubble
+- 2024-09-16 [[2024-09-16-horror-film-collage-design-66e85c]] — Horrorfilm-collage ontwerp voor t-shirt (Redbubble)
+- 2024-09-16 [[2024-09-16-microsoft-vs-s&p-500-66e83e]] — Rekende na wat Microsoft versus S&P 500 oplevert en wat 40000 Redbubble-producten kunnen verdienen
+- 2024-09-16 [[2024-09-16-verdiend-potentieel-print-on-demand-66e84b]] — Hoeveel kan je per maand verdienen met 10.000 print-on-demand designs op Amazon Merch
+- 2024-09-07 [[2024-09-07-grootste-lithium-batterijbedrijf-66dc41]] — Zoekt aandeel van het grootste lithiumbatterijbedrijf; interesse in beleggen.
+- 2024-09-04 [[2024-09-04-reizen-op-jonge-leeftijd-9a6871]] — Vroeg vanaf welke leeftijd hij alleen mag reizen en welke vakantiejobs een 14-jarige kan doen
+- 2024-08-31 [[2024-08-31-sticker-design-ideas-835d86]] — Meer stickerideeen (meme, dagelijks leven) om online te verkopen
+- 2024-08-30 [[2024-08-30-originele-sticker-ideeën-3f7c6b]] — Origineel stickerideeen om online te verkopen: begin van zijn print-on-demand plannen

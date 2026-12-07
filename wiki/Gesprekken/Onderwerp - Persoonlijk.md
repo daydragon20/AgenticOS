@@ -1,0 +1,165 @@
+---
+tags: [hub, gesprekken]
+---
+
+# Onderwerp - Persoonlijk
+
+Bewaarde gesprekken over **persoonlijk**. Terug naar [[Gesprekken]] · [[Nathan - wie ik ben]].
+
+Projecten hierin: [[Project - AGENTICOS]]
+
+## Gesprekken (153)
+
+- 2026-09-05 [[2026-09-05-op-kot-gaan-vrije-tijd-6a9c32]] — Onderzoekt op kot gaan in Antwerpen en vrije tijd; toekomstplan
+- 2026-09-05 [[2026-09-05-onderzoek-en-html-document-bouwen-60751d]] — Rapport internationale AI-opleidingen vanaf 2028; UvA of Northeastern als keuze
+- 2026-09-03 [[2026-09-03-advies-voor-amerikaans-droomplan-6a9879]] — Droom: tijdens school naar Amerika, business leren, in New York wonen
+- 2026-08-26 [[2026-08-26-larp-persona-bouwen-6a8f3b]] — Wil larpen als Harvey Specter: penthouse in New York, pak en zelfvertrouwen
+- 2026-08-12 [[2026-08-12-leren-lezen-van-lichaamstaal-zoals-jane-uit-the-ment-ab38c9]] — Wil lichaamstaal lezen leren zoals Jane uit The Mentalist
+- 2026-08-10 [[2026-08-10-consistentie-als-geheim-van-succes-5ea7f1]] — Waarom sommigen vrijheid en geld halen: consistentie
+- 2026-08-10 [[2026-08-10-prioriteer-vriendschappen-boven-ambities-e9f8aa]] — Advies: vriendschappen boven ambities prioriteren
+- 2026-08-03 [[2026-08-03-tessa-kieboom-hoogbegaafdheid-6a70e0]] — Zoekt info over Tessa Kieboom en wil haar spreken in Harvey Specter-stijl; persoonlijk doel
+- 2026-07-31 [[2026-07-31-cowboyleven-op-een-amerikaanse-ranch-5831af]] — Droomt van cowboyleven op Amerikaanse ranch rond zijn achttiende
+- 2026-07-30 [[2026-07-30-reddingswachter-belgische-kust-6a6b60]] — Nathan wil reddingswachter worden aan de Belgische kust en vraagt cursus en solliciteren.
+- 2026-07-23 [[2026-07-23-beschrijving-van-jezelf-6a6288]] — Vraag aan de AI om Nathan te beschrijven als kleur, gevoel, voedsel, lied en geur.
+- 2026-07-23 [[2026-07-23-💬-@nathancharita-describe-me-as…-7639d2]] — Laat zichzelf beschrijven als kleur, gevoel, eten, lied, geur, seizoen
+- 2026-07-14 [[2026-07-14-stress-van-moeder-niet-overnemen-c764bc]] — Stress van zijn moeder niet overnemen tot hij 18 is
+- 2026-07-13 [[2026-07-13-jetski-huren-regels-6a54fa]] — Nathan vraagt wanneer hij een jetski mag huren en hoe hij vaarbrevet en vliegbrevet haalt.
+- 2026-07-11 [[2026-07-11-1-miljard-euro-plannen-6a526a]] — Nathan zegt wat hij zou doen met 1 miljard euro: flatgebouw in New York ontwerpen en verhuren.
+- 2026-07-11 [[2026-07-11-ultiem-superjacht-ontwerpen-als-multimiljonair-19e6b7]] — Ontwerpt droom-superjacht tot elk detail, 24 beurten
+- 2026-07-10 [[2026-07-10-de-perfecte-boot-vinden-strategie-en-tools-640c3f]] — Zoekt strategie voor perfecte boot kopen, droom
+- 2026-07-10 [[2026-07-10-verjaardagstekst-voor-papa-schrijven-e73442]] — Verjaardagstekst voor zijn vader
+- 2026-07-09 [[2026-07-09-zonder-titel-0f7476]] — Vragenlijst over seizoenswerk Noorwegen, landen en bedrijf per land
+- 2026-07-06 [[2026-07-06-vakantie-comeback-planner-met-visuele-standaard-9dab89]] — Todolijst na vakantie als planner in html
+- 2026-07-05 [[2026-07-05-zonder-titel-52fbfe]] — Plant vakantie met beste vriend na Noorwegen, beide 16
+- 2026-07-02 [[2026-07-02-💬-is-er-een-video-of-iets-dat-ec…-2da24b]] — Zoekt hoe je in een zelfverzekerde staat komt
+- 2026-06-27 [[2026-06-27-levensdromen-en-ambitie-6a4038]] — Nathan voelt dat hij alles wil in de wereld na wandelen in steden en surfen in Zuid-Amerika.
+- 2026-06-27 [[2026-06-27-alles-willen-en-ergens-echt-zijn-89b2ad]] — Voelt dat hij alles in de wereld wil, na reizen en stranden
+- 2026-06-23 [[2026-06-23-europese-strandvakantie-voor-twee-16-jarigen-met-600-e7dab8]] — Plant zomervakantie met vriend voor 600 euro, beide 16
+- 2026-06-17 [[2026-06-17-carrière-opbouwen-als-manager-strategie-en-zelfvertr-b7fad6]] — Euphoria inspireert tot carriere als manager en zelfvertrouwen
+- 2026-06-17 [[2026-06-17-het-ei-verhaal-uitgebreid-als-bijbel-69fab6]] — Uitgebreid ei-verhaal en vervolg als bijbel voor de eitheorie
+- 2026-06-16 [[2026-06-16-💬-analyseer-het-zelfvertrouwen-v…-b037a7]] — Zelfvertrouwen van Harvey Specter als blauwdruk van echte psychologie
+- 2026-06-10 [[2026-06-10-antwoorden-op-persoonlijke-vragen-6a2969]] — Nathan laat de AgenticOS-repo lezen en persoonlijke vragen beantwoorden alsof hij het zelf is.
+- 2026-06-10 [[2026-06-10-programma's-voor-ambitieuze-jongeren-6a2966]] — Nathan zoekt gratis programma's voor ambitieuze jongeren die hem willen vormen.
+- 2026-06-10 [[2026-06-10-tekstje-voor-wk-bal-6a2935]] — Nathan kocht de WK-bal 2026 als bedankje voor zijn leerkracht aardrijkskunde en schrijft er een tekstje op.
+- 2026-06-10 [[2026-06-10-bericht-naar-sofia-kierner-over-haar-carrière-967cfa]] — Bericht aan Sofia Kierner, bewonderd rolmodel, over haar carriere
+- 2026-06-10 [[2026-06-10-persoonlijk-plan-template-met-rode-draad-en-organisa-8917bb]] — Template voor eigen plan met rode draad en organisatiesysteem
+- 2026-06-09 [[2026-06-09-documenten-verzamelen-voor-zomerwerk-8d87c3]] — Documenten verzamelen voor zomerwerk bij Labo Lambo
+- 2026-06-07 [[2026-06-07-carrière-in-maanverkenning-en-rovers-455252]] — Wil in maanverkenning werken met rovers en experimenten
+- 2026-06-05 [[2026-06-05-gesponsorde-evenementen-en-programma's-6a227c]] — Nathan zoekt gesponsorde gratis evenementen en programma's voor jongeren, zoals het Supernova festival.
+- 2026-06-03 [[2026-06-03-wolkenkrabbers-lower-manhattan-prijzen-en-beschikbaa-9ea666]] — Droomlijst wolkenkrabbers Lower Manhattan met prijzen
+- 2026-06-02 [[2026-06-02-leiderschap-en-zelfzekerheid-naar-harvey-specter-mod-fcc982]] — Leiderschap en zelfzekerheid volgens Harvey Specter-model voor zijn plaats in de grote wereld
+- 2026-05-30 [[2026-05-30-fictieve-leerling-beschrijving-6a1ab9]] — Nathans gegevens: 15 jaar, Wilrijk, Schilde, jarig 3 juli, ouders Roel en Annelies, zus Laurien, 4B, hobby's piano, scouts, fitness.
+- 2026-05-28 [[2026-05-28-levensfilm-scenario-creëren-43e03a]] — Leven als filmscenario: doen alsof hij hoofdpersoon is
+- 2026-05-22 [[2026-05-22-goudbaar-verborgen-in-turnhout-95950b]] — Volgende tip Gold Rush-schat, denkt aan Ieper en Turnhout
+- 2026-05-19 [[2026-05-19-dagelijkse-therapie-voor-zelfontdekking-en-rust-2060a2]] — Dagelijkse therapiesessie voor levensdoel en zelfkennis
+- 2026-05-19 [[2026-05-19-diep-zelfvertrouwen-opbouwen-da90f8]] — Zelfvertrouwen opbouwen: gesprek over zijn mindset
+- 2026-05-19 [[2026-05-19-zelfvertrouwen-opbouwen-in-28-sessies-050615]] — Programma van 28 sessies voor zelfvertrouwen; scoort zichzelf 9,5
+- 2026-05-17 [[2026-05-17-sunday-check-in-7e1987]] — Zondagse check-in per stem: tuinwerk en veranda
+- 2026-05-16 [[2026-05-16-herfstvakantie-uitstap-plannen-met-familie-53fa31]] — Familie-uitstap tijdens herfstvakantie met opa en anderen plannen
+- 2026-05-14 [[2026-05-14-gold-rush-schatkaart-ontcijferen-766af2]] — Zoekt mee naar verborgen goudbaar (Gold Rush) in Vlaanderen
+- 2026-05-04 [[2026-05-04-muziek-voor-innerlijke-staat-69f87e]] — Nathan zoekt muziek bij zijn innerlijke staat en momenten, zoals wandelen door rotsen.
+- 2026-05-04 [[2026-05-04-muziek-voor-verschillende-momenten-van-persoonlijke--008fde]] — Muziek voor momenten van persoonlijke groei
+- 2026-05-04 [[2026-05-04-privécode-sessie-delen-58141a]] — Plant zijn kamer met maten: bureau, mat, bed, projector, whiteboard
+- 2026-05-03 [[2026-05-03-rustige-muziek-voor-focus-69f79f]] — Nathan ontmoette op een Finehouse-investeerdersevent een 31-jarige en zoekt muziek en tekst voor focus.
+- 2026-05-01 [[2026-05-01-essentiële-zelfreflectievragen-69f4d0]] — Nathan zoekt zelfreflectievragen en een quote waarvoor hij staat.
+- 2026-05-01 [[2026-05-01-concreet-stappenplan-naar-mijn-droom-244ee5]] — Wil concreet stappenplan naar zijn droom met hoogste slaagkans
+- 2026-05-01 [[2026-05-01-kernvragen-voor-zelfontdekking-7ec12c]] — Kernvragen voor zelfontdekking via een tweede persoon
+- 2026-04-30 [[2026-04-30-gedetailleerd-meerjarenplan-voor-persoonlijke-en-pro-af2f43]] — Reeks prompts voor gedetailleerd meerjarenplan van persoonlijke en professionele groei
+- 2026-04-30 [[2026-04-30-wonen-hoog-in-manhattan-wolkenkrabbers-b84921]] — Droomt van wonen hoog in Manhattan, zoekt buurten
+- 2026-04-29 [[2026-04-29-pad-naar-succes-69f1e9]] — Nathan vraagt een concreet pad naar zijn doel en droom met feitelijke stappen.
+- 2026-04-29 [[2026-04-29-plan-voor-succes-69f215]] — Nathan laat een reeks prompts bedenken voor een gedetailleerd plan voor de komende jaren (tech, finance, AI).
+- 2026-04-28 [[2026-04-28-schermtijdplan-met-speelruimte-voor-ouders-a4f78a]] — Schermtijdplan opstellen met ouders voor komende maanden
+- 2026-04-28 [[2026-04-28-telegram-baan-scam-herkennen-ef1f1d]] — Kreeg Telegram-jobbericht en vraagt of het scam is
+- 2026-04-26 [[2026-04-26-grote-business-bouwen-en-financiële-vrijheid-bereike-d0feae]] — Levensdoel: grote business, rijk zijn en vrijheid; concreet plan, 22 beurten
+- 2026-04-26 [[2026-04-26-persoonlijke-bucketlist-samenstellen-a9e595]] — Ultieme bucketlist met penthouse en meer
+- 2026-04-22 [[2026-04-22-exporting-memories-and-context-69e8e4]] — ChatGPT-export van zijn opgeslagen geheugen: instructies, identiteit, school, business en Amerika-semester.
+- 2026-04-20 [[2026-04-20-droom-versus-realiteit-69e668]] — Nathans levensdoel: grote business, rijk en vrij zijn, en hoe hij daar concreet geraakt.
+- 2026-04-19 [[2026-04-19-levensplan-en-zelfverbetering-69e4bb]] — Nathan laat een levensplan maken op basis van zijn levensdoel, motto, waarden en zwaktes.
+- 2026-04-19 [[2026-04-19-motivatieplan-in-stappen-69e4a0]] — Nathan zoekt een zinvolle invulling voor een vrij uur zonder scherm en wil motivatie.
+- 2026-04-19 [[2026-04-19-productief-bezig-zijn-zonder-scherm-ca270e]] — Wil niet meer op scherm en zoekt productieve bezigheid
+- 2026-04-16 [[2026-04-16-omgevingen-en-netwerken-vinden-69e13e]] — Nathan zoekt omgevingen en mentors om het leven te leiden dat hij wil in grote steden, gezond en sportief.
+- 2026-04-16 [[2026-04-16-tks-interview-tips-69e0ee]] — Nathan bereidt zijn TKS-interview voor en vraagt welke vragen hij krijgt en wat hij moet antwoorden.
+- 2026-04-13 [[2026-04-13-plan-voor-ervaring-opdoen-69dce2]] — Nathan maakt een plan om ervaring op te doen, met business als hoofdpas en ruimte als tweede lijn.
+- 2026-04-13 [[2026-04-13-carrière-als-engineer-voor-ruimteverkenning-bde533]] — Wil engineer worden voor mens op maan en Mars; levenspad, 30 beurten
+- 2026-04-11 [[2026-04-11-motivatie-en-mentale-states-69da0f]] — Nathan zoekt manier om zijn mindset vast te houden met droom van groot bedrijf in Londen.
+- 2026-04-11 [[2026-04-11-beter-leren-kennen-21ed38]] — Geboortedatum 03-07-2010, gebruikt Claude voor business en levensvragen
+- 2026-04-11 [[2026-04-11-inspiratie-vasthouden-als-je-moe-bent-acad8b]] — Hoe inspiratie en mindset vasthouden als je moe bent, bedrijfsdroom
+- 2026-04-03 [[2026-04-03-pleidooi-voor-vakantie-naar-zuid-frankrijk-9c1ce8]] — Pleidooi om ouders te overtuigen van vakantie naar Zuid-Frankrijk
+- 2026-04-01 [[2026-04-01-character-comparison-request-69cce3]] — Vraag welk filmpersonage op Nathan lijkt volgens de AI.
+- 2026-04-01 [[2026-04-01-paasvakantie-planning-maken-945f88]] — Planning voor paasvakantie na examens
+- 2026-03-26 [[2026-03-26-mentor-zoeken-strategie-69c59b]] — Nathan zoekt een mentor voor zijn bedrijf en wil weten hoe.
+- 2026-03-23 [[2026-03-23-supernova-festival-2026-69c0e1]] — Nathan bezoekt het Supernova festival in Antwerpen als student en bereidt een pitch over zichzelf voor.
+- 2026-03-17 [[2026-03-17-ideale-levenslijn-en-doelen-69b9b0]] — Nathan wil een ideale levenslijn en jaardoelen om zijn beste zelf te worden.
+- 2026-03-15 [[2026-03-15-ouder-gesprekken-verbeteren-69b6f4]] — Nathan en zijn zus bereiden wekelijks ouderoverleg over taken voor; Nathan wil gesprekken verbeteren.
+- 2026-03-07 [[2026-03-07-betekenis-van-ideeën-verduidelijken-69ac14]] — Nathan ontcijfert eigen oude notities met drie sleutelideeën over brein en moraal.
+- 2026-03-02 [[2026-03-02-dagelijkse-planning-op-maat-69a5da]] — Nathan stelt een dagplanning op met zijn echte ochtendroutine en habits.
+- 2026-03-01 [[2026-03-01-netwerken-en-mindset-platforms-699b62]] — Nathan zoekt platformen om mensen met dezelfde mindset te ontmoeten voor een betere vriendenkring.
+- 2026-02-24 [[2026-02-24-chatgpt-profielanalyse-tools-699b24]] — Nathan laat een gedetailleerde persoonsbeschrijving van zichzelf maken uit zijn ChatGPT-geschiedenis.
+- 2026-02-23 [[2026-02-23-grote-dromen-klein-starten-699c97]] — Nathans grote dromen over ruimte en Mars en waar hij zich op moet focussen; zelfinzicht.
+- 2026-02-23 [[2026-02-23-vacatures-bij-spacex-699cb6]] — Nathan zoekt SpaceX-vacatures die bij hem passen zonder lange studie; loopbaandroom.
+- 2026-02-22 [[2026-02-22-carrière-en-studiekeuzeadvies-699b23]] — Nathan vraagt loopbaan- en studiekeuzeadvies na het middelbaar op basis van wat de AI van hem weet.
+- 2026-02-22 [[2026-02-22-gratis-rapporttools-tekst-699b2e]] — Nathan zoekt gratis tools voor een persoonlijkheidsrapport (MBTI, Big 5) over zichzelf.
+- 2026-02-21 [[2026-02-21-job-als-steward-699976]] — Nathan onderzoekt het beroep steward (eisen, voor- en nadelen) als mogelijke loopbaan.
+- 2026-02-12 [[2026-02-12-villa-aan-het-strand-698b97]] — Beschreef zijn droomleven met villa aan het strand en privéclub, voor homescreen.
+- 2026-02-07 [[2026-02-07-improve-communication-skills-329d9c]] — Vraagt Claude zijn communicatieve vaardigheden te verbeteren
+- 2026-02-06 [[2026-02-06-stap-voor-stap-plan-nathan-698622]] — Liet 20-pagina's stap-voor-stap plan maken met persoonlijke ontwikkeling, startup en internationale ervaring.
+- 2026-01-30 [[2026-01-30-enneagram-type-vragen-697d11]] — Liet via 20 vragen en info over hem zijn Enneagram-type bepalen.
+- 2026-01-30 [[2026-01-30-persoonlijk-document-op-maat-697cf6]] — Liet een zo groot mogelijk document maken over zijn verleden, heden, toekomstvisie en denkwijze.
+- 2026-01-29 [[2026-01-29-dagelijkse-routine-vrijheid-697b81]] — Liet dagelijkse routine maken om zijn droomleven van vrijheid te bereiken.
+- 2026-01-29 [[2026-01-29-toekomstig-leven-verhaal-697b7f]] — Liet verhaal over een dag uit zijn toekomstige leven schrijven op basis van wat AI van hem weet.
+- 2026-01-17 [[2026-01-17-personal-dna-setup-696b82]] — Vulde Personal DNA-template in canvas in, profiel van wie hij is.
+- 2026-01-17 [[2026-01-17-zelfherprogrammering-en-identiteit-696b8a]] — Vroeg wat AI op basis van zijn personal clone DNA over hem kan zeggen.
+- 2025-12-31 [[2025-12-31-leuke-side-quests-nye-695548]] — Zoekt leuke side quests buiten voor nieuwjaarsavond.
+- 2025-12-31 [[2025-12-31-nieuwjaar-quiz-voor-ouders-69557b]] — Laat uitgebreide nieuwjaarsquiz voor zijn ouders maken.
+- 2025-12-24 [[2025-12-24-kerstmisspellen-organiseren-694bb8]] — Organiseert Christmas games met minigames en personages voor de familie.
+- 2025-12-20 [[2025-12-20-secret-santa-ideeën-opa-6946a2]] — Zoekt secret Santa cadeau voor zijn opa, ex-fotograaf, iets met foto's.
+- 2025-12-10 [[2025-12-10-vragen-om-een-date-69391b]] — Vroeg hoe hij een meisje het best op een date vraagt zonder awkward te zijn.
+- 2025-12-07 [[2025-12-07-kerstcombi-spel-met-challenges-6935ba]] — Bedenkt kerstavondspel met challenges voor de familie en secret Santa.
+- 2025-11-26 [[2025-11-26-geef-drie-woorden-692715]] — Vroeg drie woorden die hem rustig maken of ontspannen.
+- 2025-10-08 [[2025-10-08-psl-beoordeling-weigeren-68e685]] — Liet zichzelf beoordelen op de PSL-schaal en vroeg naar zwakke punten.
+- 2025-09-20 [[2025-09-20-hoe-je-je-beter-voelt-68ce6f]] — Voelde zich somber, moe en zonder zelfvertrouwen en vroeg hoe hij zich beter kon voelen.
+- 2025-09-17 [[2025-09-17-kamerinrichting-verbeteren-advies-68cae3]] — Wil zijn kamer ruimer en beter inrichten, vroeg advies met foto.
+- 2025-08-08 [[2025-08-08-micro-challenges-zelfvertrouwen-6895ff]] — Lijst micro-uitdagingen met afvinkvakjes om zelfvertrouwen te verhogen.
+- 2025-07-28 [[2025-07-28-droomleven-schetsen-en-plannen-6887d5]] — AI schetst een dag uit zijn droomleven op basis van gesprekken en hoe hij daar komt.
+- 2025-07-28 [[2025-07-28-gesprekken-evolutie-analyse-6887d5]] — AI analyseert hoe zijn gesprekken evolueerden: van praktisch naar ambitie en zelfontwikkeling.
+- 2025-07-28 [[2025-07-28-jouw-toekomst-is-dichtbij-6887d5]] — AI zegt wat hij nu klaar is te horen: veel potentieel, structureert plannen, ruimtevaart en Noordwijk.
+- 2025-07-28 [[2025-07-28-unhinged-vragen-en-indruk-6887d5]] — Vraagt wat het gekste is dat hij vroeg en welke personen hij het meest noemt.
+- 2025-07-10 [[2025-07-10-advocaat-pleidooi-straf-voorstel-686fa2]] — Pleidooi aan zijn vader na twee uur gamen tijdens examens op papa's laptop, simkaart-straf, speelt advocaat.
+- 2025-07-10 [[2025-07-10-advocaat-voor-nathan-686faa]] — Rollenspel met AI als advocaat van Nathan tegenover Openbaar Ministerie over regels van zijn vader.
+- 2025-07-02 [[2025-07-02-snapchat-gedrag-analyseren-686587]] — Vraagt hoe vaak een meisje snapt als ze hem leuk vindt, ze heeft streaks met hem.
+- 2025-06-30 [[2025-06-30-nickname-request-summary-686296]] — Vraagt AI om een nickname op basis van alle gesprekken.
+- 2025-06-30 [[2025-06-30-zelfreflectie-en-doorbraak-686297]] — Vraagt wat AI over hem weet dat hij zelf niet weet, plus tips.
+- 2025-06-28 [[2025-06-28-maskers-en-rollen-ontdekken-686037]] — Onderzoekt maskers en rollen die hij speelt, 10 reflectievragen, onzeker of mensen hem serieus nemen.
+- 2025-06-27 [[2025-06-27-30-dagen-groei-plan-685ec8]] — Persoonlijk 30-dagenplan voor focus, discipline en weerbaarheid plus zelfvertrouwen om met mensen te praten.
+- 2025-06-27 [[2025-06-27-beslissingscoaching-en-modellen-685ec8]] — Beslissingscoach: vraagt of een Vinted-resellbedrijf met zijn vriend zou lukken.
+- 2025-06-27 [[2025-06-27-levensaudit-strategie-5-domeinen-685ec7]] — Levensaudit over gezondheid, carriere, geld, relaties en groei, met reflectievragen.
+- 2025-06-27 [[2025-06-27-ontdek-je-missie-685ed2]] — Ontdekt zijn missie via vijf diepe vragen en schrijft missiestatement.
+- 2025-06-10 [[2025-06-10-aantrekkelijkheidsscore-vragenlijst-684867]] — Laat AI zijn aantrekkelijkheid als procentscore inschatten via vragenlijst over uiterlijk, stijl en gedrag.
+- 2025-06-03 [[2025-06-03-overzicht-van-engineeringdomeinen-683f2c]] — Oriënteert op studierichting engineering, wil ruimtevaart en brede basis voor later.
+- 2025-05-31 [[2025-05-31-cv-voorbeeld-maken-6839ef]] — Laat CV maken voor een horecajob, kort met reden waarom.
+- 2025-05-21 [[2025-05-21-creatief-cadeau-voor-lerares-682dfc]] — Zoekt cadeau voor zijn creatieve pianolerares die chronische slaapziekte heeft.
+- 2025-05-17 [[2025-05-17-scouts-kamp-locatie-raden-682834]] — Scoutskamp: raadt locatie 160 km van Schilde, vorig jaar Butgenbach.
+- 2025-05-14 [[2025-05-14-vakantiejob-horeca-schilde-682485]] — Zoekt vakantiejob in horeca in Schilde en wil zich persoonlijk gaan voorstellen met de fiets.
+- 2025-04-18 [[2025-04-18-ideale-zelf-ontwikkelen-68025c]] — Ideale zelf: bewondert zelfvertrouwen, empathie, discipline; uitdagingen bedrijf starten en goed leren op school.
+- 2025-04-18 [[2025-04-18-inlichtingenrapport-nathan-68025e]] — Laat AI een fictief inlichtingenrapport over zijn vaardigheden en achtergrond schrijven op basis van geheugen.
+- 2025-04-07 [[2025-04-07-onterechte-beschuldigingen-over-eten-67f36b]] — Mama zegt dat hij geen groenten eet na darmpijn, hij wil een duidelijk antwoord geven.
+- 2025-03-20 [[2025-03-20-lieve-meter-50-verjaardagswens-67dc3c]] — Schrijft een originele verjaardagswens voor zijn meter die 50 wordt.
+- 2025-01-26 [[2025-01-26-surprise-diner-voor-oma-67925d]] — Verrassingsdiner koken voor zijn oma terwijl ouders weg zijn; wil iets speciaals maken
+- 2025-01-09 [[2025-01-09-huid-donkerder-maken-tips-678007]] — Huid donkerder laten lijken met huismiddeltjes, ook blijvend; uiterlijk
+- 2025-01-05 [[2025-01-05-challenges-voor-groei-677a70]] — Challenges voor groei naar Iman Gadzhi, in zijn planning met dagelijks opschrijven voor het slapen
+- 2025-01-05 [[2025-01-05-dag-review-boekje-template-677a84]] — Day review-boekje met scores op 10 en reflectiepagina's per onderwerp (365 vakjes)
+- 2025-01-05 [[2025-01-05-dagelijkse-reflectie-vragen-677a88]] — Vragen voor zijn daily reflect journal: scores op 10 en open vragen
+- 2024-12-27 [[2024-12-27-oorzaken-spiegelbeeldverschil-676e6c]] — Waarom hij mooier lijkt in de spiegel dan op foto; hoe anderen hem zien
+- 2024-12-26 [[2024-12-26-josé-zuniga-podcasts-676d07]] — Welke podcasts José Zuniga aanraadt (Modern Wisdom e.a.); luistert naar zelfontwikkelingspodcasts
+- 2024-12-19 [[2024-12-19-leuke-sleutelhanger-cadeau-ideeën-6763ed]] — Cadeau-idee voor zijn vader: sleutelhanger of fidget
+- 2024-12-18 [[2024-12-18-groot-cadeau-voor-papa-6762c3]] — Secret Santa: cadeau van 5 euro voor zijn papa dat groot lijkt en bruikbaar is
+- 2024-12-16 [[2024-12-16-studeren-motivatie-tips-67601e]] — Geen zin om te studeren voor laatste examen geschiedenis; wil liever Pokemon spelen; vraagt motivatie
+- 2024-12-07 [[2024-12-07-ballonnen-verrassing-plafond-idee-675414]] — Verrassing voor zijn mama op haar verjaardag: heel veel ballonnen vanuit het plafond, heliumtank
+- 2024-12-05 [[2024-12-05-nederlandstalige-luisterboeken-spotify-6751d9]] — Zoekt Nederlandstalig zelfverbeteringsboek op Spotify; interesse in self-improvement
+- 2024-11-22 [[2024-11-22-inspirerende-idolen-voor-jou-67404f]] — Zoekt idool dat bij hem past en waar veel mensen naar opkijken
+- 2024-11-13 [[2024-11-13-boogschutter-thema-outfit-tips-6734e7]] — Scoutsweekend: verkleden als Boogschutter zonder veel geld uit te geven
+- 2024-11-13 [[2024-11-13-leuk-gespreksonderwerp-6734cc]] — Praat over Mars-kolonies en zeilschepen; fascinatie voor ruimte en filosofie.
+- 2024-10-07 [[2024-10-07-iman-gadzhi-geldbronnen-6703f1]] — Wil weten hoe Iman Gadzhi zijn geld verdient en hoeveel per maand; rolmodel voor ondernemen
+- 2024-07-28 [[2024-07-28-wandelen-en-gesprekstips-c774c5]] — Stemgesprek tijdens wandeling met zijn opa langs een rivier; wil kunnen praten met ouders van iemand
+- 2023-08-31 [[2023-08-31-step-ruilen-tips-&-platforms-6cf074]] — Ruiltocht: hij ruilde tot een step en zocht tips en platforms om die te ruilen
+- 2023-06-28 [[2023-06-28-verjaardagswens-voor-beste-vriend-084bd2]] — Verjaardagskaartje voor zijn beste vriend Lowie (13e verjaardag), in de toon van een 12-jarige

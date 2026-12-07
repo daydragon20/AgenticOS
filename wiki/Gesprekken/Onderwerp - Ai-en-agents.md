@@ -1,0 +1,141 @@
+---
+tags: [hub, gesprekken]
+---
+
+# Onderwerp - Ai-en-agents
+
+Bewaarde gesprekken over **ai-en-agents**. Terug naar [[Gesprekken]] · [[Nathan - wie ik ben]].
+
+Projecten hierin: [[Project - FLOW_STATE]] · [[Project - ROCADELO]] · [[Project - ECLIPSE]] · [[Project - AGENTICOS]] · [[Project - WEBSITES]] · [[Project - JARVIS]]
+
+## Gesprekken (129)
+
+- 2026-09-09 [[2026-09-09-je-bent-een-ai-die-niets-van-dit-project-weet-en-die-f50e6b]] — Test of VOORTGANG.md genoeg is om verder te bouwen: gaten in overdracht en eerste bouwstappen
+- 2026-09-08 [[2026-09-08-je-leest-een-brok-uit-de-chatgeschiedenis-van-nathan-3cc1ef]] — Extractie van Nathans wensen over JARVIS (telefoon, YouTube-systeem) uit chatgeschiedenis; meeste beurten van reeks
+- 2026-09-08 [[2026-09-08-overdracht-bouw-verder-aan-jarvis-plak-dit-hele-best-79dbfd]] — Lange overdracht: verder bouwen aan JARVIS, 112 beurten werk met beslissingen en stand
+- 2026-09-07 [[2026-09-07-meet-of-deze-opdracht-van-nathan-af-is-in-zijn-jarvi-19a555]] — Meerbeurtige meting JARVIS-eis van Nathan: Jarvis-aspect bovenop de bestaande data
+- 2026-09-07 [[2026-09-07-meet-of-deze-opdracht-van-nathan-af-is-in-zijn-jarvi-1b7c03]] — Meerbeurtige meting JARVIS-eis van Nathan: Geef hem een andere naam dan Jarvis
+- 2026-09-07 [[2026-09-07-meet-of-deze-opdracht-van-nathan-af-is-in-zijn-jarvi-273ee6]] — Meerbeurtige meting JARVIS-eis van Nathan: Maak een heel plan
+- 2026-09-07 [[2026-09-07-meet-of-deze-opdracht-van-nathan-af-is-in-zijn-jarvi-28ff86]] — Meerbeurtige meting JARVIS-eis van Nathan: Toon stukken uit openstaande bestanden zoals ECLIPSE start-hier
+- 2026-09-07 [[2026-09-07-meet-of-deze-opdracht-van-nathan-af-is-in-zijn-jarvi-32751d]] — Meerbeurtige meting JARVIS-eis van Nathan: Watchtower wordt de motor eronder
+- 2026-09-07 [[2026-09-07-meet-of-deze-opdracht-van-nathan-af-is-in-zijn-jarvi-44db00]] — Meerbeurtige meting JARVIS-eis van Nathan: Documenten tonen in het dashboard
+- 2026-09-07 [[2026-09-07-meet-of-deze-opdracht-van-nathan-af-is-in-zijn-jarvi-5ed958]] — Meerbeurtige meting JARVIS-eis van Nathan: Laatste download is de referentie
+- 2026-09-07 [[2026-09-07-meet-of-deze-opdracht-van-nathan-af-is-in-zijn-jarvi-675c10]] — Meerbeurtige meting JARVIS-eis van Nathan: Voorbeelden van een dynamisch dashboard
+- 2026-09-07 [[2026-09-07-meet-of-deze-opdracht-van-nathan-af-is-in-zijn-jarvi-ac5192]] — Meerbeurtige meting JARVIS-eis van Nathan: Zijn keuzes zijn gemaakt — gebruik ze
+- 2026-09-07 [[2026-09-07-meet-of-deze-opdracht-van-nathan-af-is-in-zijn-jarvi-ae3192]] — Meerbeurtige meting JARVIS-eis van Nathan: Voortgangsbalk links, uitleg rechts
+- 2026-09-07 [[2026-09-07-meet-of-deze-opdracht-van-nathan-af-is-in-zijn-jarvi-afe17e]] — Meerbeurtige meting JARVIS-eis van Nathan: Live gegevens ophalen en tonen
+- 2026-09-07 [[2026-09-07-meet-of-deze-opdracht-van-nathan-af-is-in-zijn-jarvi-e7ac3c]] — Meerbeurtige meting JARVIS-eis van Nathan: Essentiele basisinfo over verschillende zaken
+- 2026-09-07 [[2026-09-07-meet-of-deze-opdracht-van-nathan-af-is-in-zijn-jarvi-ea7e09]] — Meerbeurtige meting JARVIS-eis van Nathan: Kleine pop-ups weergeven
+- 2026-09-07 [[2026-09-07-meet-of-deze-opdracht-van-nathan-af-is-in-zijn-jarvi-efd67e]] — Meerbeurtige meting JARVIS-eis van Nathan: Heel coole frontpage als hoofddashboard
+- 2026-09-07 [[2026-09-07-meet-of-deze-opdracht-van-nathan-af-is-in-zijn-jarvi-f7c0a6]] — Meerbeurtige meting JARVIS-eis van Nathan: Bouw een eigen JARVIS-assistent
+- 2026-09-06 [[2026-09-06-je-bent-het-brein-achter-nathans-persoonlijke-assist-06be8f]] — Ontwerp van het brein-prompt voor Nathans assistent: ZEG/TAAK/PANELEN-vorm, korte opening, nooit getallen verzinnen, delegeren aan zwaarder model.
+- 2026-09-06 [[2026-09-06-je-bent-het-brein-achter-nathans-persoonlijke-assist-b6421d]] — JARVIS-systeemprompt: spraakvorm ZEG/TAAK/PANELEN, korte eerste zin zonder getal, nooit getallen verzinnen, spraakfouten corrigeren.
+- 2026-09-06 [[2026-09-06-je-controleert-een-verzameling-regels-die-nathans-as-7d91c5]] — Lijst actieve Nathan-regels (research eerst, autonoom bouwen, oorzaak oplossen, Opus-lus, Engels script) op tegenspraak gecontroleerd.
+- 2026-09-06 [[2026-09-06-opdrachtgever-nathan,-15-jaar,-solo-builder-uit-belg-0d152a]] — JARVIS-onderzoek spoor B: snelst antwoordende spraak-AI in 2026, latency in milliseconden, full-duplex en caching.
+- 2026-09-06 [[2026-09-06-opdrachtgever-nathan,-15-jaar,-solo-builder-uit-belg-4144c6]] — JARVIS-onderzoek spoor F: computer op Windows 11 echt besturen, alles kunnen openen en bedienen.
+- 2026-09-06 [[2026-09-06-opdrachtgever-nathan,-15-jaar,-solo-builder-uit-belg-7d54f1]] — JARVIS-onderzoek spoor A: ada_v2-repo van nazirlouis volledig ontleed als bron voor snellere spraakmodus.
+- 2026-09-06 [[2026-09-06-opdrachtgever-nathan,-15-jaar,-solo-builder-uit-belg-83e879]] — JARVIS-onderzoek spoor C: veel betere Nederlandse spraakherkenning dan Whisper small (nu 17,4 procent woordfout).
+- 2026-09-06 [[2026-09-06-opdrachtgever-nathan,-15-jaar,-solo-builder-uit-belg-a74908]] — Verificatie spoor betere STT: Nederlandse spraakherkenning adversarieel getoetst voor JARVIS op 1080 Ti.
+- 2026-09-06 [[2026-09-06-opdrachtgever-nathan,-15-jaar,-solo-builder-uit-belg-dd7b60]] — JARVIS-onderzoek spoor D: handsfree met VAD, turn-detection en barge-in, want energie-VAD is te primitief.
+- 2026-09-06 [[2026-09-06-opdrachtgever-nathan,-15-jaar,-solo-builder-uit-belg-f554ae]] — JARVIS STT-onderzoek ronde met Parakeet en Kroko; Nederlandse modellen, onbeslist zonder meting.
+- 2026-09-06 [[2026-09-06-opdrachtgever-nathan,-15-jaar,-solo-builder-uit-belg-f56b0d]] — Opdracht met stand van JARVIS, hardware (1080 Ti), Nathans klachten over trage en slechte spraak, wensen snelste AI
+- 2026-09-06 [[2026-09-06-regels-die-nathan-heeft-vastgelegd-—-hier-hoef-je-ni-0a020b]] — Nathans vastgelegde werkregels (research eerst, WOW-kwaliteit, bible volgen) plus zijn aandelenlijst (CRSP, IBM, URA, GEV, ICLN)
+- 2026-09-05 [[2026-09-05-doel-van-de-opdrachtgever-(nathan,-15-jaar,-solo-bui-0522a4]] — Onderzoek lokale LLM op Pascal en Nederlandse benchmarks voor Nathans Jarvis-assistent (MoE-modellen).
+- 2026-09-05 [[2026-09-05-doel-van-de-opdrachtgever-(nathan,-15-jaar,-solo-bui-0dcadf]] — Onderzoeksspoor 7: persistent geheugen en AGI-gedrag voor Jarvis; Nathan heeft al een goed geheugensysteem.
+- 2026-09-05 [[2026-09-05-doel-van-de-opdrachtgever-(nathan,-15-jaar,-solo-bui-0dfbe5]] — Onderzoeksspoor 1: open-source Jarvis/persoonlijke-assistent repos in 2026 (16 beurten).
+- 2026-09-05 [[2026-09-05-doel-van-de-opdrachtgever-(nathan,-15-jaar,-solo-bui-116b02]] — Onderzoeksspoor 3: offline STT, wake word, VAD op Pascal GTX 1080 Ti voor Nederlands.
+- 2026-09-05 [[2026-09-05-doel-van-de-opdrachtgever-(nathan,-15-jaar,-solo-bui-11772b]] — Onderzoek wake-word-akoestiek en naamkeuze voor Nathans Jarvis-assistent.
+- 2026-09-05 [[2026-09-05-doel-van-de-opdrachtgever-(nathan,-15-jaar,-solo-bui-1e4944]] — Onderzoeksspoor 6: sci-fi HUD en Jarvis-dashboard front-ends; geen goede onderhouden kit.
+- 2026-09-05 [[2026-09-05-doel-van-de-opdrachtgever-(nathan,-15-jaar,-solo-bui-47c054]] — Onderzoek naar repos via gh-CLI met metadata voor de Jarvis-assistent (25 beurten).
+- 2026-09-05 [[2026-09-05-doel-van-de-opdrachtgever-(nathan,-15-jaar,-solo-bui-60df1b]] — Onderzoeksspoor 10: coole snufjes (aanwezigheid, avatar, ruimtelijk) voor de Jarvis-assistent.
+- 2026-09-05 [[2026-09-05-doel-van-de-opdrachtgever-(nathan,-15-jaar,-solo-bui-6ce661]] — Onderzoeksspoor 5: handgebaren met camera van bovenaf; MediaPipe enige serieuze keuze.
+- 2026-09-05 [[2026-09-05-doel-van-de-opdrachtgever-(nathan,-15-jaar,-solo-bui-95ef98]] — Onderzoeksspoor 4: speech-to-speech (stemconversie en end-to-end) voor Jarvis.
+- 2026-09-05 [[2026-09-05-doel-van-de-opdrachtgever-(nathan,-15-jaar,-solo-bui-9ac80a]] — Onderzoeksspoor 9: agent-orkestratie, MCP (stateless sinds juli 2026) en automatisering.
+- 2026-09-05 [[2026-09-05-doel-van-de-opdrachtgever-(nathan,-15-jaar,-solo-bui-a63684]] — Onderzoeksspoor 8: lokale LLM-runtime op 11 GB Pascal en hybride met Claude.
+- 2026-09-05 [[2026-09-05-doel-van-de-opdrachtgever-(nathan,-15-jaar,-solo-bui-aa40f5]] — Onderzoek naar Arwes en HUD-kits voor het Jarvis-dashboard (12 beurten).
+- 2026-09-05 [[2026-09-05-doel-van-de-opdrachtgever-(nathan,-15-jaar,-solo-bui-acaee4]] — Onderzoeksspoor 11: oude documenten als AI-voer (1351 bestanden in ECLIPSE_GDD) en live UI-generatie.
+- 2026-09-05 [[2026-09-05-doel-van-de-opdrachtgever-(nathan,-15-jaar,-solo-bui-cd4950]] — Onderzoeksspoor 2: offline Nederlandse text-to-speech op GTX 1080 Ti voor Jarvis.
+- 2026-09-05 [[2026-09-05-doel-van-de-opdrachtgever-(nathan,-15-jaar,-solo-bui-ce2778]] — Onderzoek naar kandidaat-repos met GitHub-metadata (sterren, licentie, laatste push) voor Jarvis.
+- 2026-09-05 [[2026-09-05-doel-van-de-opdrachtgever-(nathan,-15-jaar,-solo-bui-d1f2fb]] — Onderzoeksspoor 12: naam, privacy, altijd-aan-werking en valkuilen van andere assistent-projecten.
+- 2026-09-05 [[2026-09-05-doel-van-de-opdrachtgever-(nathan,-15-jaar,-solo-bui-dbf30b]] — Verificatieronde repos: top3 voor Jarvis, openclaw als ruggengraat (live UI tekenen).
+- 2026-09-05 [[2026-09-05-je-bent-het-brein-achter-nathans-persoonlijke-assist-0e5d25]] — Systeemprompt voor het brein van Nathans assistent: vorm ZEG/TAAK/PANELEN, korte spraakopening.
+- 2026-09-05 [[2026-09-05-je-bent-het-brein-achter-nathans-persoonlijke-assist-425b30]] — Systeemprompt voor het brein van het assistent-dashboard (variant met panelen).
+- 2026-09-05 [[2026-09-05-je-leest-echte-berichten-die-nathan-(15,-solo-builde-1571b5]] — Extractie van duurzame regels en voorkeuren uit Nathans eigen berichten; werkregels over hoe AI moet werken.
+- 2026-09-05 [[2026-09-05-je-leest-echte-berichten-die-nathan-(15,-solo-builde-fdcddb]] — Bevat Nathans eigen berichten over werkwijze: lagen, meten, autonome bouwlus, nieuwe builder-chat; bron voor duurzame regels.
+- 2026-09-05 [[2026-09-05-je-toetst-voorgestelde-regels-voor-nathans-persoonli-79cd9b]] — Geheugenstand: AgenticOS viel stil omdat Nathan zelf moest schrijven; brein moet zichzelf voeden uit transcripts, exports en ECLIPSE-docs.
+- 2026-09-05 [[2026-09-05-lees-nieuwe_chat_prompt_autonoom.txt,-phase0bouwplan-3a9bf8]] — Nathans lusprompt voor ECLIPSE: lees BOUWPLAN en DE_OPDRACHT, voer uit, roep opdrachtgever; hij stuurt niet, meld alleen wat af is.
+- 2026-09-05 [[2026-09-05-oké,-het-project-waar-we-nu-aan-gaan-starten-is-een--de9e59]] — Nathans start van JARVIS: coole dashboard-frontpage, live data, offline spraak in/uit, handgebaren via camera, groot plan eerst.
+- 2026-09-05 [[2026-09-05-opdrachtgever-nathan,-15-jaar,-solo-builder-uit-belg-2f64b6]] — Onderzoek geheugen-brein: slechts 3,2 procent van het corpus is echte tekst, 77 procent tool-ruis; formaat veranderd.
+- 2026-09-05 [[2026-09-05-opdrachtgever-nathan,-15-jaar,-solo-builder-uit-belg-33ea02]] — Onderzoek spraak op GTX 1080 Ti (Pascal): STT/VAD-modellen, Nederlandse streaming-ASR, CUDA-ondersteuning voor Pascal gecontroleerd.
+- 2026-09-05 [[2026-09-05-opdrachtgever-nathan,-15-jaar,-solo-builder-uit-belg-814ee0]] — Onderzoek gespreksdata Nathan: 0,42 procent signaal, 35 unieke sessies in 341 bestanden; exportformaat 2026 gewijzigd.
+- 2026-09-05 [[2026-09-05-opdrachtgever-nathan,-15-jaar,-solo-builder-uit-belg-8184f2]] — Onderzoek tools voor het brein (MCP-connectoren, GitHub-servers): welke onderhouden en geschikt zijn voor Nathans opzet.
+- 2026-09-05 [[2026-09-05-opdrachtgever-nathan,-15-jaar,-solo-builder-uit-belg-971f86]] — Onderzoek brein-tools zoals claude-code-log: lezer versus brein; lokale tools, verdict per optie voor Nathan.
+- 2026-09-05 [[2026-09-05-opdrachtgever-nathan,-15-jaar,-solo-builder-uit-belg-ac4be1]] — Ontwerpvraag brein: markdown-bestanden versus database, hybride, en hoe voorkom je dat het stilvalt zoals AgenticOS.
+- 2026-09-05 [[2026-09-05-opdrachtgever-nathan,-15-jaar,-solo-builder-uit-belg-fa9e26]] — Onderzoek lokale LLM-snelheid op 1080 Ti: llama.cpp, kleiner Nederlands model, slot-cache voor snellere eerste zin.
+- 2026-09-04 [[2026-09-04-context-eclipse-is-een-unreal-engine-5.8-game-projec-6533da]] — Herstructurering van 259 ECLIPSE-kennisdocumenten naar niveaus (identity, master bible, taak); audit (21 beurten).
+- 2026-09-03 [[2026-09-03-ai-gameontwikkeling-vergelijken-6a9852]] — Vergelijkt Fable 5.1 en Opus 5 voor HTML-games en ander werk
+- 2026-09-03 [[2026-09-03-a-session-scoped-stop-hook-is-now-active-with-condit-f6fee6]] — Goal: AI Asset Factory naast de bmesh-pijplijn, gratis stack met Material Maker (292 beurten).
+- 2026-09-03 [[2026-09-03-wat-is-het-potentieel-beste-asset-dat-de-ai-kan-make-a3e214]] — Nathan vraagt wat het potentieel beste asset is dat AI met Blender in UE kan maken.
+- 2026-09-02 [[2026-09-02-notebooklm-koppelen-aan-ai’s-6a9808]] — Wil NotebookLM koppelen aan Claude en ChatGPT als gedeeld geheugen
+- 2026-09-02 [[2026-09-02-a-session-scoped-stop-hook-is-now-active-with-condit-326e29]] — Sessie met stop-hook en doel om ECLIPSE volledig af te bouwen; modelkeuze Fable 5.1 (627 beurten).
+- 2026-08-31 [[2026-08-31-ai-overzicht-verbeteren-6a9088]] — Twee projecten (ECLIPSE en recruitment) met elk een systeem; wil overzicht en betere AI-aanpak
+- 2026-08-31 [[2026-08-31-chatcontext-verbeteren-6a9589]] — Wil chatinhoud laten uitlezen zodat AI alle context heeft
+- 2026-08-28 [[2026-08-28-er-is-gisteren-iets-gebeurd-waardoor-alle-claude-bes-8cad35]] — Nathan: Claude-bestanden en opstartscript leken weg; oorzaak gezocht en autonome lus hersteld.
+- 2026-08-28 [[2026-08-28-kan-je-al-met-de-mcp-werken-of-moet-ik-dan-eerst-of--ab9e1b]] — Nathan vraagt of Claude via de UE-MCP de editor kan aansturen om assets en kritiek snel te verwerken.
+- 2026-08-28 [[2026-08-28-master-bible-autonomous-project-development,-ai-syst-186ef6]] — MASTER BIBLE: Nathans uitgebreide werkregels voor autonome projectontwikkeling en AI-systemen (785 beurten).
+- 2026-08-22 [[2026-08-22-grapify-onderzoek-verbeteren-6a89a8]] — Wil Grapify gebruiken voor lead-verzameling; Deep Research Report en Build Blueprint op de server
+- 2026-08-22 [[2026-08-22-toolvisie-uitwerken-6a899c]] — Visie per onderdeel van zijn tool laten invullen zodat het echt werkt
+- 2026-08-19 [[2026-08-19-advies-voor-game-ai-6a85fb]] — Weet niet hoe hij zijn leader-AI laat doen wat hij verwacht bij game bouwen
+- 2026-08-18 [[2026-08-18-paden-voor-fundament-6a849a]] — Prompt om het fundament (filosofie en werkregels) in een project in te voeren
+- 2026-08-17 [[2026-08-17-projectcontext-rapporteren-6a8360]] — Agentprompt om de bible van een project te verbeteren, met eerst zelf context zoeken
+- 2026-08-16 [[2026-08-16-claude-unreal-engine-skill-6a81f2]] — Zoekt skills en werkwijze zodat Claude in Unreal Engine bouwt; prompt met commands
+- 2026-08-11 [[2026-08-11-project-progress-document-ontwerp-en-stappenplan-ac2adf]] — Progress-doc met duidelijke stappen per project ontworpen
+- 2026-08-10 [[2026-08-10-frame-omkering-kosten-van-niet-proberen-a0ad06]] — Wil mindset van frame-omkering in Claude-systeemprompt
+- 2026-08-08 [[2026-08-08-projecten-organiseren-zonder-uit-het-zicht-te-verlie-866523]] — Projecten organiseren zonder uit het oog te verliezen, Recruitment IE op server
+- 2026-07-17 [[2026-07-17-claude-code-kredieten-activeren-6a5a89]] — Nathan zit aan zijn limiet van Claude Code op rocadelo-account en zoekt hoe hij krediet activeert.
+- 2026-07-16 [[2026-07-16-spacex-operaties-automatiseren-met-grok-en-tesla-rob-388c98]] — Theoretisch voorstel SpaceX-operaties automatiseren met Grok en Tesla-robots
+- 2026-07-13 [[2026-07-13-repo-documentatie-consolideren-in-markdown-9deedf]] — Repodocumentatie en eerdere chats in een groot md-bestand consolideren
+- 2026-07-08 [[2026-07-08-uitgebreid-api-integratieproject-in-16-sessies-b1332c]] — Uitgebreid API-integratieproject in 16 sessies als leerboek
+- 2026-07-07 [[2026-07-07-diep-uitwerken-van-ideeën-met-systematische-aanpak-817da2]] — Wil dat AI ideeen diep en systematisch uitwerkt
+- 2026-07-07 [[2026-07-07-zonder-titel-8c252c]] — Leerboek over technische kant van AI en code, vaste structuur
+- 2026-07-05 [[2026-07-05-systeem-analyse-en-verbeteringsplan-6df659]] — Analyse van werkend systeem en verbeteringsplan
+- 2026-06-12 [[2026-06-12-fable-5-app-ontwikkeling-6a2c13]] — Nathan schat de kosten in tokens om Fable 5 een ThreeJS-app te laten bouwen met API-keys en MCP's.
+- 2026-06-09 [[2026-06-09-template-voor-projectplanning-6a2829]] — Nathan laat een template-prompt verbeteren om idee, doel en benodigdheden van een project uit te schrijven.
+- 2026-06-06 [[2026-06-06-centraal-geheugen-voor-projecten-en-ideeën-c5d00b]] — Wil centraal geheugen voor projecten en ideeen, Instagram-reels automatisering
+- 2026-06-06 [[2026-06-06-onafgewerkte-projecten-organiseren-en-prioriteren-cfc9eb]] — Onafgewerkte projecten organiseren en prioriteren
+- 2026-06-06 [[2026-06-06-persoonlijk-leerplan-voor-claude-os-en-ai-automatise-08dd6e]] — Persoonlijk leerplan voor Claude OS en AI-automatisering
+- 2026-05-30 [[2026-05-30-persoonlijk-levensplanningssysteem-met-dagelijkse-be-3e5142]] — Systeem voor levensplanning met dagelijkse begeleiding uit repo bouwen
+- 2026-05-27 [[2026-05-27-agenticos-en-cloud-geoptimaliseerde-projectstructuur-37e25d]] — Repo voor zijn 2e brein AgenticOS en cloud-geoptimaliseerde projectstructuur
+- 2026-05-25 [[2026-05-25-leerplan-voor-claude-tools-en-agents-2b0a3e]] — Leerplan om Claude-tools en nieuwe agents te leren
+- 2026-05-20 [[2026-05-20-ai-bot-trainen-met-youtube-video's-van-een-persoon-f5da34]] — Wil AI-bot trainen op YouTube-video's van bekende personen
+- 2026-05-19 [[2026-05-19-ai-coach-prompt-voor-linkedin-automation-business-13ed77]] — AI-coachprompt voor de LinkedIn-automationbusiness met repo en eerdere chats
+- 2026-05-08 [[2026-05-08-ai-automatisering-strategie-voor-rocadelo-hr-0d03f3]] — Researchbrief AI-automatisering voor recruitment B2B
+- 2026-05-01 [[2026-05-01-instagram-berichten-en-bestanden-bulk-exporteren-eaf3ea]] — Exporteert Instagram-berichten en bestanden bulk om AI met alles over hem te vullen
+- 2026-05-01 [[2026-05-01-obsidian-vault-delen-met-claude-via-github-0dacaa]] — Obsidian-vault gekoppeld aan Claude Code, delen via GitHub
+- 2026-04-30 [[2026-04-30-💬-als-we-terugkomen-op-het-ding…-a64da0]] — Flowstate wordt een ecosysteem, niet een app; naamidee
+- 2026-04-28 [[2026-04-28-persoonlijk-kennisarchief-in-obsidian-opzetten-d06332]] — Beste manier om info over hem uit chats in Obsidian te zetten: tweede brein
+- 2026-04-27 [[2026-04-27-oma's-bedrijf-en-etf-skill-aanpassing-f67eda]] — Claude Code vraagt context over oma's bedrijf, ETF-skill, Remotion en n8n
+- 2026-04-27 [[2026-04-27-video-analyse-en-stappen-uitleggen-met-claude-206d48]] — Video over eigen Claude OS met aanpasbare stappen laten uitleggen
+- 2026-04-26 [[2026-04-26-skills-gebruiken-en-opslaan-in-claude-ee93f8]] — Wil dat Claude zijn skills automatisch gebruikt zonder telkens in de prompt
+- 2026-04-25 [[2026-04-25-claude-pro-setup-voor-efficiënter-werken-e59ae7]] — Claude Pro goed inrichten zodat werken makkelijker wordt, document maken
+- 2026-04-25 [[2026-04-25-flow-state-projecten-van-github-verzamelen-71bdfe]] — Info verzamelen van zijn drie Flow State-projecten op GitHub
+- 2026-04-02 [[2026-04-02-n8n-workflow-setup-met-claude-skills-094088]] — Claude skills ophalen om n8n-workflow en credentials over te nemen
+- 2026-03-25 [[2026-03-25-ai-workflow-met-n8n-69c2c2]] — Nathan laat zijn automation herschrijven naar n8n met OpenClaw en betaalde onderdelen.
+- 2026-03-24 [[2026-03-24-mistral-modellen-voor-website-generatie-69c2e7]] — Nathan zoekt het beste Mistral-model voor websitegeneratie op zijn Alienware Aurora R7.
+- 2026-03-22 [[2026-03-22-70b-model-draaien-69c031]] — Nathan draait lokaal Qwen op zijn pc en wil tools koppelen in OpenClaw.
+- 2026-03-22 [[2026-03-22-qwen-3.5-locaal-gebruik-69c020]] — Nathan draait Qwen 3.5 lokaal met Telegram-koppeling en wil er tools aan toevoegen.
+- 2026-03-21 [[2026-03-21-ai-workflow-met-nemoclaw-69beba]] — Exacte stappen voor zijn volledige AI-workflow met sprekende manager in NemoClaw.
+- 2026-03-21 [[2026-03-21-nimo-cloud-kosten-69be4f]] — Nathan vergelijkt OpenClaw en NemoClaw en wil de beste gratis setup voor zichzelf.
+- 2026-03-20 [[2026-03-20-nemoclaw-workflow-automatisering-69bc1f]] — Nathan wil een volledig automatische NemoClaw-workflow met een AI die als zijn kloon alles nakijkt.
+- 2026-03-15 [[2026-03-15-claude-20-euro-abonnement-69b6cb]] — Nathan overweegt een Claude-abonnement van 20 euro en wil weten wat het limiet is.
+- 2026-02-28 [[2026-02-28-ai-learning-vault-app-69a1f3]] — Nathan werkt een app-idee uit om AI-tips uit reels te leren en op te slaan.
+- 2026-02-27 [[2026-02-27-blackbox-ai-in-flowstate-69a1ea]] — Nathan wil Blackbox AI inbouwen in zijn Flow State-project.
+- 2026-02-15 [[2026-02-15-betaalbare-tech-stack-699215]] — Nathan kiest een tech stack met maximaal 25 euro per maand; budgetbeslissing voor zijn tools.
+- 2026-02-11 [[2026-02-11-ai-company-setup-plan-698ce0]] — Vroeg plan om AI-bedrijf met OpenClaw, Vercel en Supabase op zijn Dell te zetten.
+- 2026-02-10 [[2026-02-10-clawbot-openen-en-aanpassen-698b62]] — Heeft OpenClaw in terminal staan en wil die openen en code laten aanpassen.
+- 2026-02-07 [[2026-02-07-kosten-abonnement-claude-698787]] — Vroeg kosten van Claude-abonnement en verschil met OpenClaw.
+- 2026-02-02 [[2026-02-02-ai-energy-planner-app-697e15]] — Liet uitgebreide prompt maken voor app die je dag plant met eten, bewegen en rust.
+- 2025-02-15 [[2025-02-15-ai-training-platforms-67b090]] — Sites om AI-model te trainen, zoals het TikTok-autootje dat leert een route af te leggen
+- 2025-02-01 [[2025-02-01-ai-app-makers-2023-679e05]] — Zoekt AI-site waar je zelf een werkende app laat maken; begin van zijn app-interesse
+- 2025-02-01 [[2025-02-01-ai-voor-verborgen-patronen-679df8]] — Idee: AI die verborgen patronen in foto's herkent (zoals netvlies), rangschikt op gebruik
+- 2024-12-14 [[2024-12-14-toekomstverwachtingen-en-ai-675dac]] — Vraagt wat de AI over 10 jaar wordt en wat mensen eraan kunnen toevoegen (zoals een HomePod)

@@ -1,0 +1,117 @@
+---
+tags: [hub, gesprekken]
+---
+
+# Onderwerp - School-en-leren
+
+Bewaarde gesprekken over **school-en-leren**. Terug naar [[Gesprekken]] · [[Nathan - wie ik ben]].
+
+Projecten hierin: [[Project - VITA_ET_PAX]] · [[Project - LATIJN_PODCAST]] · [[Project - EXAMENCOMMISSIE]]
+
+## Gesprekken (105)
+
+- 2026-09-03 [[2026-09-03-twee-jaar-plan-voor-examencommissie-student-da1e5d]] — Tweejaarsplan voor examencommissie-student met freedom-map en research
+- 2026-06-29 [[2026-06-29-examencommisie-plannen-en-informatie-5c280a]] — Verzamelt wat Claude weet over zijn plan met de examencommissie
+- 2026-06-21 [[2026-06-21-studeerdocument-aanmaken-3f646c]] — Studeerdocument van al zijn leerstof in een document
+- 2026-06-16 [[2026-06-16-studeerplan-chemie-examens-d427d4]] — Studeerplan chemie-examen 16 juni met alle bestanden
+- 2026-06-02 [[2026-06-02-studeerplan-voor-examen-met-oefeningen-3afce6]] — Studeerplan met oefeningen voor examen
+- 2026-05-31 [[2026-05-31-studeerplan-voor-examen-maken-dfd815]] — Studeerplan voor examen volgens zijn geheugenwerkwijze
+- 2026-05-30 [[2026-05-30-studeermap-generator-van-vaknotities-08c6c2]] — Systeem dat vaknotities omzet naar studeermap in stukjes
+- 2026-05-29 [[2026-05-29-kritiek-op-onderwijssysteem-6a195e]] — Nathans eigen kritische essay over het onderwijssysteem, met feedback en debatvorm.
+- 2026-05-28 [[2026-05-28-💬-ik-heb-nu-een-idee-dat-ik-ben…-47d7a6]] — Idee om studeren te verbeteren met documenten verzamelen
+- 2026-05-25 [[2026-05-25-voorbereiding-op-test-met-oefeningen-a4f551]] — Test voorbereiden met oefening per onderdeel
+- 2026-05-20 [[2026-05-20-leiderschap-thema-4-samenvatting-6a0dcd]] — Nathan laat een studiedocument maken voor zijn test leiderschap thema 4 (ignatiaans leiderschap).
+- 2026-05-14 [[2026-05-14-renaissance-kunstproject-tips-698ee0]] — Nathan werkt zijn geschiedenisproject humanisme en renaissancekunst uit met schilderijen en weetjes.
+- 2026-05-14 [[2026-05-14-geschiedenisproject-script-en-capcut-editing-183788]] — Script en CapCut-montage voor eigen geschiedenisproject
+- 2026-05-05 [[2026-05-05-leerplan-voor-morgen-test-176f34]] — Leerplan voor test morgen met oefeningen
+- 2026-05-04 [[2026-05-04-leven-in-het-universum-69f8b2]] — Nathan bereidt zijn schoolpresentatie Is er leven in het universum voor met eigen cijfers en redenering.
+- 2026-05-04 [[2026-05-04-leven-in-het-universum-exoplaneten-en-de-kans-op-bui-14b36b]] — Eigen presentatie over leven in de ruimte en exoplaneten
+- 2026-04-29 [[2026-04-29-wetenschappelijke-poster-bierfermentatie-optimaliser-ae7409]] — Wetenschappelijke poster over bierfermentatie voor eigen schoolverslag
+- 2026-04-22 [[2026-04-22-aanpassingen-biervisualisatie-layout-aff548]] — Eigen bierfermentatie-visualisatie aanpassen voor schoolproject
+- 2026-04-21 [[2026-04-21-leven-in-het-universum-presentatie-8d4b99]] — Eigen presentatie Is er leven in het universum voor klasgenoten
+- 2026-04-19 [[2026-04-19-voorbereiding-op-ucas-en-universiteitstoetsen-5b3c3e]] — Voorbereiding op UCAS-test en toekomstige studies
+- 2026-04-16 [[2026-04-16-topuniversiteiten-engeland-en-kansen-69e0b3]] — Nathan onderzoekt studeren in Engeland (Oxford) met zijn punten rond 75 procent vanuit Zwijndrecht.
+- 2026-04-12 [[2026-04-12-diploma-vergelijking-vlaanderen-69dbf2]] — Nathan vergelijkt waarde van een examencommissie-diploma met Vita et Pax en VTI voor universiteit en business.
+- 2026-04-12 [[2026-04-12-waarde-van-examencommissie-diploma's-in-vlaanderen-d3059f]] — Vraagt waarde van examencommissie-diploma versus Vita et Pax
+- 2026-04-04 [[2026-04-04-diploma-vs-vrijheid-69d113]] — Nathan twijfelt tussen zijn laatste twee jaar Vita et Pax afmaken of examencommissie voor meer vrijheid.
+- 2026-04-04 [[2026-04-04-nadelen-examencommissie-vs-school-69d0d1]] — Nathan vraagt nadelen van examencommissie in plaats van diploma bij Vita et Pax in Schoten.
+- 2026-03-27 [[2026-03-27-get-better-advice-69c63e]] — Nathan leert op de examendag alle Latijnse stijlfiguren met uitleg en voorbeelden.
+- 2026-03-26 [[2026-03-26-latijn-examen-voorbereiding-69c52b]] — Uitgebreide voorbereiding van Nathans Latijnexamen met zijn eigen leerstof over onderwereld en cultuur.
+- 2026-03-26 [[2026-03-26-besluit-en-reflectie-aanvullen-680f02]] — Besluit en reflectie van eigen verslag aanvullen
+- 2026-03-25 [[2026-03-25-examen-latijn-voorbereiding-69c414]] — Nathan bereidt zijn Latijnexamen voor (Romeinse overgangsperiode, Ovidius, onderwereld).
+- 2026-03-24 [[2026-03-24-zoeken-naar-leven-in-het-universum-0bcfdc]] — Voorbereiding presentatie over leven in het universum
+- 2026-03-23 [[2026-03-23-stijlfiguren-identificeren-uit-examinteksten-cb3b15]] — Stijlfiguren uit examenteksten halen en oefenen voor eigen examen, 56 beurten
+- 2026-02-28 [[2026-02-28-impromptu-speech-prompts-69a308]] — Nathan vraagt impromptu-speechoefeningen om zijn spreektechniek te trainen.
+- 2026-02-27 [[2026-02-27-tks-verduidelijking-gevraagd-699df2]] — Nathan onderzoekt TKS (kosten, werking, combinatie met middelbaar) als programma voor zichzelf.
+- 2026-02-24 [[2026-02-24-vector-notaties-en-berekeningen-699dd6]] — Nathan werkt aan wiskundeoefening over vectoren (notatie, inproduct) voor zijn schooltaak.
+- 2026-02-10 [[2026-02-10-bijbelverhalen-vervolg-bewerken-698af0]] — Werkte opdracht bijbelverhalen vervolledigen op persoonlijke wijze uit.
+- 2026-02-10 [[2026-02-10-bizarre-uitvinding-beschrijving-698b08]] — Franse opdracht over bizarre uitvinding van hemzelf beschreven.
+- 2026-02-10 [[2026-02-10-originele-latijnse-podcast-namen-698b26]] — Zocht originele woordspelingsnaam voor zijn Latijnse podcast.
+- 2026-02-10 [[2026-02-10-verwijderen-latijnse-zinnen-698b2b]] — Liet paarse Latijnse zinnen uit zijn podcastscript verwijderen.
+- 2026-02-09 [[2026-02-09-actaeon-en-diana-podcast-6989b1]] — Liet verhaal Actaeon en Diana omzetten in podcast met tussentitels voor Latijn.
+- 2026-02-02 [[2026-02-02-discriminatie-op-basis-van-religie-6980ce]] — Maakte presentatie over discriminatie op basis van religie, definitie uitgewerkt.
+- 2026-01-29 [[2026-01-29-effect-suiker-op-alcoholgehalte-697b10]] — Onderzoeksvraag en hypothese over effect van suiker op bierbrouwen, schoolproject.
+- 2026-01-27 [[2026-01-27-presentatie-racisme-thema-69786d]] — Maakte presentatie rond racisme voor opdracht BlacKkKlansman.
+- 2025-12-28 [[2025-12-28-krachtige-afstudeerspeech-695195]] — Liet krachtige Engelse speech maken voor zijn graduation.
+- 2025-12-28 [[2025-12-28-motivatiespeech-voor-graduation-695194]] — Liet motivatiespeech voor tieners maken om voor te lezen op graduation.
+- 2025-12-10 [[2025-12-10-boekreview-schrijven-69398d]] — Schreef korte boekreview volgens geleerde structuur uit verhaalelementen.
+- 2025-12-10 [[2025-12-10-translate-book-review-693990]] — Liet zijn boekreview Dear Martin naar het Engels vertalen.
+- 2025-12-03 [[2025-12-03-revieuw-schrijven-tips-692fec]] — Tips en korte recensie voor Engels boekverslag Dear Martin.
+- 2025-12-02 [[2025-12-02-verbeterde-uitnodiging-schrijven-692ec6]] — Verbeterde zijn Franse uitnodiging voor verjaardagsfeest zonder tekst over te schrijven.
+- 2025-11-21 [[2025-11-21-opdrachten-veiligheid-en-samenwerking-69205a]] — Schoolopdrachten zelfreflectie en gluren bij de buren met hoofding laten uitwerken.
+- 2025-11-14 [[2025-11-14-opdracht-betekenisvolle-ontmoetingen-691724]] — Leerwerkboekopdracht betekenisvolle ontmoetingen, synthese ingevuld.
+- 2025-11-09 [[2025-11-09-leuke-chemische-projecten-69105d]] — Zoekt chemisch schoolproject voor weken, na zijn eerdere project bier maken.
+- 2025-10-16 [[2025-10-16-bier-maken-uitleg-68f121]] — Bier maken uitleg voor zijn schoolproject over brouwen.
+- 2025-10-14 [[2025-10-14-korte-presentatie-bat-mitzvah-68ee1d]] — Franse presentatie over Bat Mitzvah gemaakt.
+- 2025-10-08 [[2025-10-08-proefjes-met-chemicaliën-68d023]] — Lange sessie over thuisproefjes met chemische stoffen, zelf onderzoek.
+- 2025-09-30 [[2025-09-30-zinnen-maken-van-punten-68dba5]] — Maakte zinnen van zijn excursiepunten voor Grand Est presentatie.
+- 2025-09-26 [[2025-09-26-activiteiten-in-grand-est-68d653]] — Activiteiten, excursies en proeverijen voor zijn Grand Est reispresentatie.
+- 2025-09-25 [[2025-09-25-voyage-grand-est-68d511]] — Frans opdracht Grand Est: reispresentatie uitgewerkt.
+- 2025-09-22 [[2025-09-22-opdracht-grand-est-provincie-68d0ff]] — Franse opdracht: reis presenteren in Grand Est met groot budget.
+- 2025-09-17 [[2025-09-17-ppt-over-present-simple-68ca5a]] — Liet een Engelse presentatie met script maken over present simple en continuous.
+- 2025-06-12 [[2025-06-12-levensbeschouwing-vragen-beantwoord-684996]] — Beantwoordt levensbeschouwing thema 3 Spiegelen met korte antwoorden, deugd versus kwaliteit.
+- 2025-06-08 [[2025-06-08-studieplanning-latijn-juni-6843f8]] — Studieplanning Latijn juni voor komende drie dagen met leerstofoverzicht en uitleg per onderdeel.
+- 2025-05-28 [[2025-05-28-studieplanning-examen-2023-6836fc]] — Studieplanning voor examen van klas 3D, elk vak in vijf delen verdeeld volgens moeilijkheid.
+- 2025-05-27 [[2025-05-27-interview-sur-les-réseaux-sociaux-6835d0]] — Franse presentatie over interview in Lille met klasgenoten, antwoorden van Paul samenvatten.
+- 2025-05-25 [[2025-05-25-hannibal-tekst-leren-683303]] — Wil Latijnse teksten over Hannibal van buiten leren met kleine quiz.
+- 2025-05-10 [[2025-05-10-islam-en-arabische-geschiedenis-681f05]] — Laat vragen maken per leerpunt over islam en Arabische geschiedenis om antwoorden in zijn boek te zoeken.
+- 2025-05-10 [[2025-05-10-present-perfect-oefeningen-681f13]] — Oefeningen present perfect met onregelmatige werkwoorden voor een test, in Canvas om in te vullen.
+- 2025-05-10 [[2025-05-10-toetsplanning-week-681f11]] — Toetsplanning voor volgende week: present perfect, Arabische rijk, homeostase en prikkels.
+- 2025-05-05 [[2025-05-05-leuk-boek-voor-14-jarige-6818ce]] — Kiest uit een lange schoolboekenlijst het leukste boek voor een 14-jarige, 52 beurten.
+- 2025-04-30 [[2025-04-30-eindtaak-muziekopleiding-6808d8]] — Eindtaak van zijn muziekopleiding: laat de tekst eruit halen en kort uitleggen wat te doen.
+- 2025-04-27 [[2025-04-27-razend-midden-samenvatting-680e27]] — Zoekt twee foto's om het midden van het boek Razend uit te leggen.
+- 2025-04-26 [[2025-04-26-boekbespreking-ranzend-thema-680b7d]] — Bereidt boekbespreking van Razend (Carry Slee) voor en kiest de interessantste leidraad.
+- 2025-04-26 [[2025-04-26-boekbespreking-razend-voorbereiden-680cd1]] — Boekbespreking Razend: fotomontage en leidraad van het personage Sven uitwerken.
+- 2025-04-26 [[2025-04-26-nathan's-to-do-list-680ca7]] — Kernwoorden voor presentatie van Sleep Learning Machine, hoofdband die tijdens het slapen helpt leren.
+- 2025-04-23 [[2025-04-23-werking-van-een-atoombom-6808f7]] — Maakt tweeminuten-uitleg over werking van de atoombom en zoekt exacte zin, school.
+- 2025-03-28 [[2025-03-28-asclepius-en-genezing-67e63e]] — Studeert mythe van Asclepius met kernwoorden en pijlen en examenvragen met antwoorden.
+- 2025-03-28 [[2025-03-28-grammatica-overzicht-en-route-67e6ca]] — Grammaticaoverzicht Frans (En route, dossier 2) voor examen.
+- 2025-03-27 [[2025-03-27-atoombom-kahoot-vragen-67dbea]] — Maakt Kahoot van vragen over werking atoombom voor school en wil het makkelijker.
+- 2025-03-27 [[2025-03-27-samenvatting-pegasus-novus-3-67e54e]] — Zoekt samenvatting grammatica Pegasus Novus 3, caput 4 en 5 voor Latijn.
+- 2025-03-27 [[2025-03-27-soort-verba-oefeningen-67e54c]] — Oefent Latijnse verba-soorten, accusatief plus infinitief, een per een, 50 beurten.
+- 2025-03-24 [[2025-03-24-examenweek-planning-67e183]] — Weekplanning voor zijn examens met Latijn, woordjes en Frans, in tabel met afvinkvakjes.
+- 2025-03-21 [[2025-03-21-eenvoudige-slimme-uitvindingen-67dd5f]] — Zoekt simpele slimme uitvindingen voor een presentatie van 3 minuten.
+- 2025-03-21 [[2025-03-21-uitvindingen-en-innovaties-67dd60]] — Werkt uitvinding en opdracht uit voor vochtafdrijvende kledij, schoolopdracht uitvindingen.
+- 2025-03-19 [[2025-03-19-thema-3-druk-samenvatting-67dac2]] — Grote test thema 3 druk morgen, vraagt wat hij moet kennen en laat samenvatten.
+- 2025-03-19 [[2025-03-19-wandeltijd-schilde-schoten-67da73]] — Schoolwandeling van 15 km vanaf Vita et Pax college in Schilde-Schoten, berekent resterende tijd.
+- 2025-02-27 [[2025-02-27-latijnse-zinsstructuur-uitleg-67c00c]] — Latijn-test: vraagt uitleg over mededelende en volitieve zinnen om ze te herkennen en vertalen voor zijn toets.
+- 2025-02-23 [[2025-02-23-tijd-en-zwaartekracht-67b330]] — Waarom je sneller oud wordt boven in een wolkenkrabber en presentatie daarover
+- 2025-02-17 [[2025-02-17-ideeën-voor-presentaties-67b330]] — Zoekt presentatieonderwerp zoals influencer worden of dansen.
+- 2025-02-02 [[2025-02-02-doping-in-de-sport-679f4c]] — Script videopleidooi tegen legalisatie van doping voor school.
+- 2025-01-28 [[2025-01-28-schoolreis-hostel-de-draecke-679935]] — Schoolreis naar hostel De Draecke in Gent: verwachtingen en tips met vriendengroep
+- 2025-01-23 [[2025-01-23-astigmatisme-en-behandeling-6788d3]] — Korte tekstjes voor zijn wetenschappelijke poster over astigmatisme
+- 2024-12-02 [[2024-12-02-holiday-planning-guide-674445]] — Speaking assignment Engels: eigen droomvakantie plannen en voorstellen aan de klas
+- 2024-11-30 [[2024-11-30-studieplanning-weekend-674ace]] — Realistisch weekendschema voor studeren en scouts (zondag 8-12) met vrije tijd
+- 2024-11-12 [[2024-11-12-description-école-nrj-67337f]] — Franse beschrijving van zijn school Vita et Pax voor NRJ-formulier, 300 woorden
+- 2024-11-12 [[2024-11-12-présentation-vita-et-pax-67338a]] — Franse presentatie van zijn school Vita et Pax voor de jury
+- 2024-11-11 [[2024-11-11-pizza-maffia-trailer-tips-672cf8]] — Trailer van 2 minuten voor boekbespreking Pizza Maffia slaat door: beeldmateriaal en script
+- 2024-11-06 [[2024-11-06-kerstexamen-planning-672b81]] — Planningsagenda voor kerstexamens 5 tot 17 december, met zijn rooster en leerstof
+- 2024-11-06 [[2024-11-06-studieplanning-kalender-672b84]] — Studieplanning als afvinkbare kalender per dag en vak
+- 2024-11-05 [[2024-11-05-moodboard-favoriete-personage-6729f6]] — Moodboard voor favoriet personage uit Focus is het nieuwe goud; schoolopdracht.
+- 2024-11-04 [[2024-11-04-nieuw-wereldwijd-schoolsysteem-6728f7]] — Eigen idee: nieuw wereldwijd schoolsysteem met moderne technologie, samengevat om aan de overheid voor te stellen
+- 2024-10-15 [[2024-10-15-améliorer-vita-et-pax-670e1f]] — Twee verbeterpunten voor zijn school Vita et Pax (in het Frans)
+- 2024-10-02 [[2024-10-02-photo-concours-costa-rica-66fd6b]] — Franse tekst van 130 woorden voor fotowedstrijd over een dier bij hun huisje in Costa Rica
+- 2023-09-22 [[2023-09-22-kangoeroe-huis-uniek-wonen-55c3a8]] — Schoolproject kangoeroewoningen: interview met bewoner uitgewerkt volgens opdrachtvragen
+- 2023-09-22 [[2023-09-22-kangoeroe-huizen-samenvatting-573a5f]] — Samenvatting kangoeroehuizen voor zijn voorstelling in de klas
+- 2023-09-22 [[2023-09-22-kangoeroe-woningen-voordelen-f56708]] — Tekst over kangoeroewoningen formeler gemaakt voor een website (schoolproject)
+- 2023-09-15 [[2023-09-15-vergunning-voor-kangoeroewoning-9f581c]] — Schoolproject kangoeroewoningen: korte vergunningstekst en mindmap uitgewerkt

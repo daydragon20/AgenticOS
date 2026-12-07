@@ -4,30 +4,9 @@ raw/
 # Obsidian workspace-instellingen (machine-specifiek)
 .obsidian/
 
-# RAG vectordatabase (lokaal gegenereerd, niet commiten)
-memory/rag-db/
-
-# MCP Knowledge Graph (bevat privé-herinneringen)
-memory/knowledge-graph.jsonl
-
-# API keys (nooit committen)
-memory/api-keys-reference.md
-
-# AI model cache
-models/
-
-# Secrets — NOOIT committen (ook in RocadeloOS/)
-.env
-.env.*
-!.env.example
-*.db
-*.sqlite
-*.sqlite3
-**/rag-db/
-
-# Auto-sync log (per-clone, niet committen)
-sync.log
-
 # Windows
 desktop.ini
 Thumbs.db
+
+# Persoonlijk profiel: nooit naar de publieke repo (07-12-2026)
+wiki/Nathan - wie ik ben.md

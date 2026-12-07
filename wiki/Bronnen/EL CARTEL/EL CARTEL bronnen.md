@@ -1,0 +1,348 @@
+---
+soort: overzicht
+tags: [bron, el-cartel, bronnenjager]
+---
+# EL CARTEL bronnen
+
+Wat de bronnenjager vindt: referenties, open bibliotheken, repos, skills en werkwijzen die EL CARTEL (en het volgende model) kunnen helpen.
+Materiaal en meetlat, nooit een mal. Elke notitie heeft een bron, een datum, een licentie (als die er is) en waarom ze waardevol is.
+
+- Thema's en rotatie: [[thema's]]
+- Notities: map `notities/`, één per vondst. De nieuwste staan onderaan.
+
+Zie ook [[Bronnen/tiktok-als-onderzoeksbron|TikTok als onderzoeksbron]].
+
+## Vondsten
+- [[notities/2026-12-02 Exploration by Design icon soup]] — GDC-2025-ontwerpprincipes tegen icon soup op de kaart (secundaire bron)
+- [[notities/2026-12-02 three.js ClusteredLighting addon]] — officiële MIT-addon voor 1024+ lichten, alleen WebGPURenderer
+- [[notities/2026-12-02 Clustered rendering WebGPU Shade cijfers]] — meetlat: 1024 lichten in ~0,8 ms tegen 5,4 ms zonder clusters
+- [[notities/2026-12-02 cconsta1 three.js cannon-es autodemo]] — verse MIT-autodemo met cannon-es (model CC BY 4.0)
+- [[notities/2026-12-02 Rapier DynamicRayCastVehicleController]] — Rapier-raycastvoertuig, Apache-2.0, volledige wielparameters
+- [[notities/2026-12-02 Speedmaxxing crash en replay]] — crash- en replay-aanpak (30 samples/s, 11 s buffer), alleen idee
+- [[notities/2026-12-02 Kenney Car Kit]] — CC0 low-poly auto's, alleen plaatshouder
+- [[notities/2026-12-02 InstancedMesh2 instanced-mesh]] — MIT-bibliotheek: instanced meshes met frustum culling, LOD en skinning (crowd-basis)
+- [[notities/2026-12-02 Microsoft Rocketbox avatars]] — 115 geriggde MIT-avatars met animaties (gearchiveerd klassieker, FBX, 4 GB)
+- [[notities/2026-12-02 Quaternius Universal Animation Library]] — CC0-animaties op één gedeeld humanoid-skelet
+- [[notities/2026-12-02 Poly Haven]] — CC0 HDRI's, PBR-texturen en modellen (geen palmmodel gevonden)
+- [[notities/2026-12-02 ambientCG]] — CC0 PBR-texturen tot 8K
+- [[notities/2026-12-02 threejs-game-skills]] — MIT: tien Claude Code-skills met director, Playwright-tests en testhooks
+- [[notities/2026-12-02 Simon Willison vibe game development]] — werkwijze: spec-bestand, playtest, eerlijke tijdsindicatie
+- [[notities/2026-12-02 guizang game skill]] — AGPL-skill voor browser-3D-game met screenshot-controle (alleen proces)
+- [[notities/2026-12-02 Birdybird vogelsimulator]] — vliegend eiland met terreinshader en gemeten 40-50 fps (oceaancode niet commercieel)
+- [[notities/2026-12-02 web-ocean WebGPU oceaan met schuim]] — MIT: Jacobiaan-schuim in twee camera-gecentreerde mappen (techniek, niet three.js)
+- [[notities/2026-12-02 takram three-clouds volumetrische wolken]] — MIT: raymarched wolken voor three.js met presets en temporal upscaling
+- [[notities/2026-12-02 Dupuy Bruneton ocean whitecaps]] — paper: schuimdekking uit de Jacobiaan van de golfverplaatsing (licentie onbekend)
+- [[notities/2026-12-02 Kerner waterinteractie boten deel 2]] — techniek: onderdompeling per driehoek, drijfkracht en slamming (basis watervliegtuig)
+- [[notities/2026-12-02 Ace Combat 3 eigen vliegmodel]] — werkwijze: arcade-vliegmodel fitten op opgenomen gameplay
+- [[notities/2026-12-02 MDN Gamepad vibrationActuator]] — API voor gamepad-trilling (Chrome en Safari, niet Firefox)
+- [[notities/2026-12-02 3DTilesRendererJS tile-streaming]] — Apache-2.0: tile-streaming met LRU-cache en errorTarget (LOD)
+- [[notities/2026-12-02 McCurdy texture formats WebGL WebGPU]] — uitleg KTX2/Basis met geheugencijfers
+- [[notities/2026-12-02 Slow Roads web.dev case study]] — echte browsergame: LOD-corridor, werk over frames verdeeld
+- [[notities/2026-12-02 three.js forum pixelRatio op basis van fps]] — dynamische resolutie, praktijkmetingen en valkuilen (anekdotisch)
+- [[notities/2026-12-02 Codrops Sixty Frames for the Record]] — draw calls 1.421 naar 25 (secundair, bron gaf 403)
+- [[notities/2026-12-02 Xu e.a. open-world missieformule]] — meetlat: 2.191 missies uit 20 AAA-open-worlds, gemiddeld 12,28 handelingen (CC BY 4.0, preprint)
+- [[notities/2026-12-02 Hague Embracing the Chaos]] — Red Faction: Guerrilla-ontwerpregel: haal tijdsafhankelijkheden uit missies (2010, tijdloos principe)
+- [[notities/2026-12-02 Sonniss GDC-bundel licentie]] — licentie v2.0: commercieel vrij, niet herverdelen, geen AI-training
+- [[notities/2026-12-03 Gitlantis minimap en kompas]] — three.js-minimap boven de boot met dynamisch kompas (licentie onbekend: alleen kijken)
+- [[notities/2026-12-03 Far Cry 5 kaart icon foreshadowing]] — kaart toont per zoomniveau meer icoontjes (Kotaku 2018, secundair)
+- [[notities/2026-12-03 80.lv Shaver navigatie en landmarks]] — wanneer waypoints helpen en wanneer landmarks beter werken (2018, kwalitatief)
+- [[notities/2026-12-03 three-cluster-lights]] — MIT clustered lighting voor three.js WebGL2, klein en zonder eigen benchmark
+- [[notities/2026-12-03 world-explorer nachtlicht en kwaliteitsregelaar]] — MIT three.js-nachtwereld met verlichte straten en 60-FPS-regelaar
+- [[notities/2026-12-03 Usnul schaduwatlas met frame-budget]] — gedeelde schaduwatlas met budget per frame voor ~130 lantaarns (WebGPU, geen code)
+- [[notities/2026-12-03 Dagor War Thunder voertuigschade]] — schadepijplijn: meshgrootte, driehoeksbudget, vertex-kleurmasker, losse onderdelen
+- [[notities/2026-12-03 Trigger Rally voertuigmodel]] — één rigid body op vier raycasters met motortorque-model (forumpost 2026)
+- [[notities/2026-12-03 ecctrl voertuigen en drones]] — MIT Rapier-controller (R3F) met raycast/shapecast-wielen als referentie
+- [[notities/2026-12-03 Render-Crowd-Of-Animated-Characters animatietextuur]] — MIT-klassieker: animaties in een vertex-textuur, 10.000 personages in ~20 draw calls (Unity, techniek draagt over)
+- [[notities/2026-12-03 Horde octahedral impostor crowd]] — MIT three.js/WebGPU-demo van octahedral-impostor menigtes voor verre NPC's
+- [[notities/2026-12-03 threeSBML skinned BatchedMesh LOD]] — skinned animatie in textuur met bot-LOD (geen licentiebestand: alleen lezen)
+- [[notities/2026-12-03 three.ez octahedral-impostor]] — MIT impostor-laag voor instanced meshes (v0.0.1, README leeg)
+- [[notities/2026-12-03 OpenHDRI]] — CC0 HDRI-bibliotheek (geen tropische sets)
+- [[notities/2026-12-03 Willison Raccoon Heist]] — 3D-browsergame met Claude Code; Playwright-screenshots vingen echte bugs
+- [[notities/2026-12-03 World of ClaudeCraft werkwijze]] — MIT agentregels voor three.js: tests, before/after-screenshots, hooks, één worktree per taak (media buiten licentie)
+- [[notities/2026-12-03 CloudAI-X threejs-skills]] — MIT three.js-skills voor Claude Code met lijst veelgemaakte modelfouten (r186)
+- [[notities/2026-12-03 VideoGameQA-Bench]] — benchmark voor visuele game-QA door vision-modellen (licenties tegenstrijdig; dataset 33 GB, niet downloaden)
+- [[notities/2026-12-03 linegel water-optics en sky-haze skills]] — ISC skills voor three.js WebGPU/TSL: keuze waterweergave (ondiep, kust, caustics), hoogtemist, volumetrische wolken
+- [[notities/2026-12-03 WaterThreeJS tropische ondiepte en kustschuim]] — MIT WebGL2-oceaan met diepte-kleur (Beer-Lambert) en kustschuim, concrete waarden in de code
+- [[notities/2026-12-03 MSFS Flight Model Physics primer]] — officiële MSFS-uitleg van 6DOF, lift/drag/moment-coëfficiënten en stall (meetlat, geen open licentie)
+- [[notities/2026-12-03 Lakehopper watervliegtuig-vrachtspel]] — commercieel watervliegtuigspel (Early Access 2026): referentie voor landen op water
+- [[notities/2026-12-03 Phil Crowther three.js vliegsim]] — three.js-vliegsim met invoervertraging en bank-rate-gevoel; CC BY-NC-SA, alleen meetlat
+- [[notities/2026-12-03 WebGPURenderer trager bij veel meshes]] — meting: WebGPURenderer ~2x meer CPU dan WebGL bij veel meshes (r183, issue nog open)
+- [[notities/2026-12-03 meshoptimizer en gltfpack]] — MIT meshcompressie die three.js snel decodeert; alternatief voor Draco
+- [[notities/2026-12-03 EZ-Tree procedurele bomen met LOD]] — MIT procedurele bomen met LOD-niveaus (40 %/20 % driehoeken); geen palmen
+- [[notities/2026-12-03 stats-gl GPU-tijd meten]] — MIT overlay die GPU-tijd per frame meet, ook in een worker
+- [[notities/2026-12-03 Watch Dogs 2 onderbreekbare missiescenes]] — missiescènes die je kunt onderbreken: point of no return binnen 1,5 s, React/Restore/Resume
+- [[notities/2026-12-03 Hitman Elusive Targets tijdgebonden missies]] — tijdgebonden missies (48 u) met een blijvende afloop en een Rubicon-moment
+- [[notities/2026-12-03 ink en inkjs vertakte dialoog]] — MIT-dialoogtaal met een JS-runtime (inkjs) voor radio en gesprekken in de browser
+- [[notities/2026-12-03 Valve Response Rules dynamische dialoog]] — Valve-barks op regels: de meest specifieke regel wint, en personages onthouden wat er gebeurde
+- [[notities/2026-12-03 Mafia III systeemgedreven dialoog]] — GDC 2017: systeemgedreven dialoog, radioshows, relaties (video niet bekeken)
+- [[notities/2026-12-03 Eternal Ride polair terrein en float64-wrap]] — polair mesh zonder naden en float64-wrap voor oceaan en horizon (alleen het idee: geen LICENSE)
+- [[notities/2026-12-03 Designing Sound motorgeluid racegames]] — klassieker: motorgeluid uit echte opnames, loops of granulair, met getallen
+- [[notities/2026-12-03 Omnitone ambisonics in de browser]] — Apache-2.0 ambisonics in Web Audio die met de three.js-camera meedraait
+- [[notities/2026-12-03 Freesound Pilatus PC-6 opname]] — echte opname van een vrachtturboprop, 96 kHz; licentie is tegenstrijdig, dus commercieel onbekend
+- [[notities/2026-12-03 ngraph.path A-ster padzoeker]] — MIT-padzoeker in JS (A*, NBA*), gemeten op het wegennet van New York: basis voor GPS-routes
+- [[notities/2026-12-03 Procedural Tokyo lamplichtkaart]] — MIT: duizenden straatlampen als lichtkaart van boven i.p.v. echte lichten, met frametijden (RTX 5090)
+- [[notities/2026-12-03 three.js DynamicLighting addon]] — officiële addon (WebGPU, r184+): wisselend aantal lichten zonder recompile, voor tientallen, niet duizenden
+- [[notities/2026-12-03 McCurdy emissive en bloom]] — lampen die gloeien via emissive + bloom, met getallen (nits, drempel, AgX)
+- [[notities/2026-12-03 JoltPhysics.js voertuig en drijfvermogen]] — MIT Jolt WASM: voertuig met motor, differentieel, anti-rol, plus drijvende boten (plat water)
+- [[notities/2026-12-03 MPFB2 realistische mensen uit Blender]] — Blender-plugin (assets CC0) voor veel realistische NPC-varianten met shape keys
+- [[notities/2026-12-03 TalkingHead lipsync en gezichtsanimatie]] — MIT-code: realtime lipsync en gezichtsanimatie in three.js (ARKit-52, visemes); let op NC-voorbeeldavatars
+- [[notities/2026-12-03 CMU Motion Capture Database]] — 2548 menselijke bewegingen als BVH om op NPC-rigs te zetten
+- [[notities/2026-12-03 Smithsonian Open Access 3D-mirror]] — CC0-museumscans (ook vliegtuigen) als GLB, bulk zonder account
+- [[notities/2026-12-03 Copernicus DEM hoogtedata]] — echte eilandhoogtes op 30/90 m als COG, vrij met bronvermelding (let op de NC-variant)
+- [[notities/2026-12-03 glTF Sample Assets testmodellen]] — Khronos-testmodellen om import, materialen en prestaties te toetsen
+- [[notities/2026-12-03 threejs-devtools-mcp]] — MIT MCP-server: een agent bekijkt en wijzigt de draaiende three.js-scène, met screenshots
+- [[notities/2026-12-03 WorldBench three.js-werelden keuren]] — benchmark die three.js-werelden van LLM's keurt op beeld en mutaties, niet op code alleen
+- [[notities/2026-12-03 Nekomancer AI-gebouwde three.js-game]] — post-mortem met cijfers: ~$9000 tokens, 1380 commits, headless simulator voor balans
+- [[notities/2026-12-03 glTF-Validator als asset-poort]] — Apache-2.0 validator als poort in de asset-pipeline (JSON-rapport, exit-code)
+- [[notities/2026-12-03 ptb_games MetaHuman in three.js WebGPU]] — lat voor personagekwaliteit in de browser; MetaHuman-licentie buiten Unreal (EULA zelf nalezen)
+- [[notities/2026-12-03 xikhar papercraft skill meetlus]] — MIT-skill die een look in harde getallen vastlegt en elk beeld tegen een referentie meet
+- [[notities/2026-12-03 Osmani ambitie is het knelpunt van je agent]] — mening: grotere doelen, verifiëren wordt het knelpunt; IMPOSSIBLE.md en revert-ratio als maat
+- [[notities/2026-12-03 skill-creator en grilling uit vijf Claude-skills]] — Skill Creator (Apache-2.0) en grill-me (MIT) goed; Caveman, Humanizer, Marketing af; aanvulling: waar het tokenverbruik van Claude Code echt zit
+- [[notities/2026-12-03 Rage Quit Test opslaan en herladen]] — opslaan/herladen testen door op de slechtste momenten af te sluiten, met Playwright-scenario
+- [[notities/2026-12-03 MANIFEST skill één klok en manifest]] — MIT-skill: één manifest waar alles uit leest, beweging aan de klok, controle vóór renderen
+- [[notities/2026-12-03 Claude Code Game Studios rigor-meting]] — MIT, 49 agents; eigen meting: meer documenten vooraf gaf geen beter spel
+- [[notities/2026-12-03 ACE-Step 1.5 muziek uit tekst]] — MIT-muziekmodel, commercieel toegestaan; 4,7-9 GB, eerst vragen
+- [[notities/2026-12-03 Superpowers werkwijze-plugin]] — MIT-plugin (brainstorm, plan, tests, review) als vergelijking met de bouwlijn
+- [[notities/2026-12-03 claude-code-setup automatisering-advies]] — officiële Anthropic-plugin die hooks, skills en MCP's voorstelt zonder iets te wijzigen
+- [[notities/2026-12-03 Claude Security plugin]] — officiële beta, eigen licentie; nuttig zodra er een server of accounts zijn
+- [[notities/2026-12-03 HyperFrames HTML naar video voor agents]] — Apache-2.0 HTML naar MP4 met Claude Code-plugin en three.js-adapter; alternatief naast Remotion
+- [[notities/2026-12-03 cth9191 animate skill render- en keurlus]] — MIT-skill: beat-tabel, storyboard en gemeten controles bij de oplevering
+- [[notities/2026-12-03 rewind02 personage-pijplijn vervorming voor materialen]] — personagepijplijn: eerst vervorming goed, dan materialen, vaste keurscène in Unreal
+- [[notities/2026-12-03 Epic Unreal-plugin en Unreal MCP in de praktijk]] — Epic's MIT-plugin voor Claude Code met werkregels (status lezen, één agent per editor, PCG-skill eerst)
+- [[notities/2026-12-03 Claude Code advisor-tool]] — `/advisor`: sterker model adviseert het hoofdmodel; Anthropic meet +2,7 pp en 11,9 % goedkoper
+- [[notities/2026-12-03 Horthy onderzoek-plan-bouw en context]] — eerst onderzoeken, dan plannen, dan bouwen; context klein houden
+- [[notities/2026-12-03 Luisteren en praten tegelijk met lokaal LLM]] — een lokaal model dat tegelijk luistert en praat (voor JARVIS)
+- [[notities/2026-12-03 Touwen en wormen met punten en afstandsbeperking]] — goedkope natuurkunde voor touwen, lianen en netten
+- [[notities/2026-12-03 Claude bouwt Unreal-game raakmoment en geluid]] — waar Claude een speelbaar gevecht goed en fout bouwde
+- [[notities/2026-12-03 Wat AI-gamebouwen kostten en waar ze faalden]] — echte kosten en zwakke plekken van grote AI-gamebouwen
+- [[notities/2026-12-03 Kosten en tijd per model blind gerangschikt]] — dezelfde opdracht bij drie modellen, blind beoordeeld
+- [[notities/2026-12-03 Handgebaren met MediaPipe in de browser]] — handen volgen met de webcam als bediening
+- [[notities/2026-12-03 Aholo viewer Gaussian splats in de browser]] — open-source splat-viewer met streaming en LOD (MIT)
+- [[notities/2026-12-03 Laat de doeltool keuren, versie vast in de prompt]] — Blender, tsc of Unreal keurt de agent-uitvoer
+- [[notities/2026-12-03 Eerst open-source zoeken, sterren en onderhoud checken]] — agent zoekt eerst bestaande tools, kijkt naar onderhoud
+- [[notities/2026-12-03 Scenario skills Blender- en Unreal-experts]] — MIT-skills: Blender-export met opnieuw inladen en meten, Unreal-skills eerlijk "nog niet gedraaid"; Scenario-generatie kost geld
+- [[notities/2026-12-03 slopsquatting verzonnen pakketnamen]] — verzonnen pakketnamen als aanval (USENIX 2025, react-codeshift via skills) met tegenmaatregelen voor agents
+- [[notities/2026-12-03 rewind02 scripts boven klikken en testscripts]] — voertuigen en sets als Blender-/Unreal-Python met vaste maatset en testscripts op clipping (twee posts, geen code)
+- [[notities/2026-12-03 inkworks skill virtuele klok en framegetrouwe opname]] — MIT-skill: virtuele klok voor herhaalbare three.js-opnames en een smoke-test op drie schermformaten
+- [[notities/2026-12-03 Anthropic wanneer meerdere agents]] — Anthropic: meerdere agents kosten 3-10x tokens; splits op context, niet op rol; aparte keurder blijft
+- [[notities/2026-12-03 OpenSEO en Chatwoot voor de website-business]] — MIT-tools voor de website-business (SEO met MCP, betaalde data; chatwidget zelf hosten)
+- [[notities/2026-12-03 Chrome DevTools MCP en dcg uit 100-repolijst]] — Apache-2.0 MCP waarmee een agent traces en heap-snapshots van three.js maakt; dcg als lat voor een eigen vangrail-hook (licentie nagaan)
+- [[notities/2026-12-03 Frontend Design en Code Review plugins]] — officiële plugins: lijst te vermijden standaardpatronen; elke reviewbevinding apart bevestigd
+- [[notities/2026-12-03 obsidian-skills en kepano vault-regels]] — MIT-skills van Obsidian zelf; idee: Bases-weergave op de frontmatter van de notities; aangevuld met obsidian-wiki (labels per bewering)
+- [[notities/2026-12-03 Niet je ja-knikker, sycofantie bij agents]] — vraag agents om bewijs i.p.v. bevestiging; 98 %-getal geldt voor Claude 1.3 (2023)
+- [[notities/2026-12-03 MarkItDown documenten naar markdown]] — MIT, Microsoft: documenten naar markdown vóór een agent ze leest; MCP-server zonder beveiliging
+- [[notities/2026-12-03 Agent maakt 3D-asset tot het in de engine draait]] — foto→glb met agent (4,78 M → 33,6 k driehoeken, 3,46 MB); klaar = laadt in de engine
+- [[notities/2026-12-03 Impostor-bakers Cutout en SmartImposter]] — MIT-impostorbakers voor verre bomen en props, WebGPU-demo
+- [[notities/2026-12-03 Low Sun 60 fps op iPhone met instancing en SDF]] — lat: ~5.900 instanties in één draw call op mobiel (geen code)
+- [[notities/2026-12-03 Virtuele schaduwkaarten voor de zon (pushmatrix en Sundial)]] — Sundial (MIT): virtuele zonneschaduw voor three.js WebGPU, gemeten naast CSM
+- [[notities/2026-12-03 Forest Floor Foley bosgeluiden Benjamin Kirk]] — 200 bosgeluiden 48 kHz, commercieel mag, niet herverdelen
+- [[notities/2026-12-03 FORCE GPU-natuurkunde voor doek en touwen]] — MIT, v0.1.0: doek en touwen op de GPU; alleen lezen
+- [[notities/2026-12-03 Lot Map live kaart van een Claude Code-sessie]] — MIT-plugin die bestanden, commando's en agents van een sessie toont
+- [[notities/2026-12-03 Tidewater tropisch eiland en oceaan in WebGPU]] — MIT, 1,5k sterren: FFT-oceaan, brekende golven, strandwater, caustics, wolken; hoogste meetlat voor het decor (ruwe WGSL, wolken mogelijk uit betaald pakket)
+- [[notities/2026-12-03 ProceduralTerrains water wolken en shadercompilatie]] — MIT three.js-pakket (WebGL2): water met kustabsorptie, wolken met budget, uitleg over haperen bij shadercompilatie
+- [[notities/2026-12-03 Ravenwhisp haptiek-systeem met pool en curves]] — ontwerp voor een rumble-mixer (16 effecten, prioriteit, curves); geen licentie, alleen als ontwerp
+- [[notities/2026-12-03 Vijf open repos voor 3D uit een foto]] — TRELLIS.2, TripoSR, VGGT, img2threejs, Infinigen naast elkaar, met licentie en VRAM (nvdiffrast niet-commercieel); aangevuld met de ComfyUI-wrapper
+- [[notities/2026-12-03 Glasslight caustics van een waterglas]] — MIT, één HTML-bestand in WebGL 2, echte caustics via lichtstralen
+- [[notities/2026-12-03 mrdoob Erosion kloof en gebakken radiosity]] — MIT, erosie per gesteentelaag, licht gebakken bij laden, 970 KB, sterke testreeks
+- [[notities/2026-12-03 Gemini agentische video-analyse]] — Gemini leest eerst het transcript en pakt dan gericht frames; tot 88 % minder tokens bij lange video's
+- [[notities/2026-12-03 Impeccable en Hallmark ontwerpkeurders]] — ontwerpkeurders als skill: 62 vaste regels (Apache-2.0) en een harde vloer (MIT), plus Agent Browser en Claude SEO
+- [[notities/2026-12-03 code-or-generate code tegen Tripo gemeten]] — 25 assets twee keer gemaakt en gemeten: code 148 min/$33,94 tegen Tripo 33 min/≈$27,50 (geen licentie, alleen lezen)
+- [[notities/2026-12-03 Scenario 3D-collection gegenereerde modellen naast elkaar]] — 1.342 AI-modellen met prompt, CC BY 4.0; alleen bekijken, de 39 GB niet downloaden
+- [[notities/2026-12-03 Propagande inktshader in TSL (Codrops)]] — procedurele inktshader in three.js TSL, laag voor laag (artikel gaf 403, notitie op samenvatting)
+- [[notities/2026-12-03 Forma headless 3D-modelleren voor agents]] — headless 3D-modelleren voor agents (GPL-3.0); hun 19 min tegen 16 s-vergelijking is scheef, de meetmethode is het nuttige
+- [[notities/2026-12-03 Mykonos Island Voxels één bouwspec met eigen assets]] — één bouwprompt voor een samenhangende look zonder plaatshouders (MIT; eigenlijk 2D-canvas, geen voxels)
+- [[notities/2026-12-03 vk_gltf_renderer referentie-pathtracer voor glTF]] — referentie-pathtracer voor glTF (Apache-2.0, vraagt RTX 20+); Khronos Sample Viewer als alternatief
+- [[notities/2026-12-03 Remotion Skills en animatierepo-lijsten]] — officiële Remotion-skills voor agents; Remotion gratis tot 3 personen, licentie nagaan
+- [[notities/2026-12-03 Claude Install as app voor artifacts]] — artifact als eigen app-venster (bèta sinds 24-11-2026), drie toestemmingsniveaus
+- [[notities/2026-12-03 Arena skill toernooi met blinde rechter]] — toernooi van kopieën met een rechter (MIT, ± 595 aanroepen per run); lat voor een kleine versie met nulpaar
+- [[notities/2026-12-03 Vortelli pizza-bezorgspel eilandchunks en 5 MB]] — eilandchunks met brugtriggers, startdownload 2,14 MB in 58 requests (PlayCanvas, geen broncode)
+- [[notities/2026-12-03 Yuka game-AI voor three.js]] — steering, doelen, navmesh en triggers voor AI (MIT, 31 kB); klassieker, stil sinds januari 2023
+- [[notities/2026-12-03 simple-qbn storylets en kwaliteitsverhalen]] — opdrachten die beschikbaar worden op basis van de wereldtoestand (MIT, 20 kB, klein project)
+- [[notities/2026-12-03 Ubisoft GOAP postmortem Odyssey en Fenyx]] — AI-planning in productie: smart objects, debugtools en wat mislukte (2021, geen meetgetallen)
+- [[notities/2026-12-03 three-steam-audio ruimtelijk geluid met WASM]] — Steam Audio in de browser met afscherming en HRTF (Apache-2.0, bèta, geen CPU-metingen)
+- [[notities/2026-12-03 MSFS motorgeluid uit samples met RPM-blend]] — motorgeluid uit echte opnames: crossfade op toerental en pitchformule (alleen ideeën, geen open licentie)
+- [[notities/2026-12-03 Tone.js GrainPlayer]] — granulaire speler met tempo los van toonhoogte (MIT); lees hem als voorbeeld, het geheel is 337 kB
+- [[notities/2026-12-03 Codevember 2026 spite en akella reeksen]] — 30 three.js-demo's in 30 dagen (spite MIT op 2 dagen na; akella zonder licentie), boom- en bladgenerator in code
+- [[notities/2026-12-03 Last Lantern three.js tower defense met headless simulator]] — tower defense met balanssimulator en trailer-opname uit de echte game (MIT)
+- [[notities/2026-12-03 Pascal Editor 3D-bouwen in R3F met MCP]] — 3D-bouweditor met WebGPU en MCP-server (MIT); lat voor de bouwmodus
+- [[notities/2026-12-03 Voertuigfysica in three.js cannon-es Jolt en Rapier]] — fysica voor auto's: Rapier of Jolt veiliger dan cannon-es; voorbeeldrepo zonder licentie
+- [[notities/2026-12-03 Blender Skills 94 skills voor Blender]] — 94 Claude-skills voor Blender (MIT), geen testbewijs
+- [[notities/2026-12-03 webloved three.js vacht en deeltjeswolk]] — vacht met sheen en 40.000 deeltjes met curl noise; waarden uit de video, niet nagemeten
+- [[notities/2026-12-03 Claude Code standaard-effort medium]] — standaard-effort is medium op de nieuwste modellen; waar je xhigh wel vastzet
+- [[notities/2026-12-03 Hindsight agentgeheugen en gedeeld geheugen]] — geheugenlaag voor AI-agents (MIT); benchmarkcijfers niet nagekeken
+- [[notities/2026-12-03 Ketting met InstancedMesh langs een curve]] — ankerkettingen, touwen en hekken in één draw call; functies gecontroleerd in de three.js-docs
+- [[notities/2026-12-03 Xbox richtlijn 102 contrast voor HUD en minimap]] — contrastdrempels 3:1, 4,5:1 en 7:1 voor HUD en minimap
+- [[notities/2026-12-03 Salesforce Maps kleurenblinde markers]] — kaartmarkers met dubbele omlijning en een kleiner palet; testclaim niet onderbouwd
+- [[notities/2026-12-03 supercluster kaartpunten per zoomniveau]] — kaartpunten clusteren per zoomniveau (ISC); rekent in lengte- en breedtegraden
+- [[notities/2026-12-03 Stamen kaartanalyse Breath of the Wild]] — labels per zoomniveau, reliëf en iconen door cartografen bekeken; mening, geen meting
+- [[notities/2026-12-03 Pelorus Nav zeekaart per zoomniveau]] — zeekaart met lagen per zoomniveau en uitdun-regels voor iconen (MIT, deels Apache-2.0)
+- [[notities/2026-12-03 three-fenestra verlichte ramen met interior mapping]] — verlichte ramen met nepkamers in één draw call (MIT); geen eigen prestatiecijfers
+- [[notities/2026-12-03 Godot planeet met chunked LOD (cuberact)]] — terrein dat dichtbij fijner wordt, met drempels en hysterese als lat (MIT); geen framesnelheden
+- [[notities/2026-12-03 golden-line eindeloze treinrit in three.js WebGPU]] — wereld zonder assets met frametijden en een eerlijke foutenlijst (MIT); cijfers van de maker
+- [[notities/2026-12-03 directed-desert en directed-lighting WebGPU]] — groot begaanbaar terrein en een lichtkit voor three.js (MIT, alleen WebGPU); lat voor terrein, geen tropisch onderdeel
+- [[notities/2026-12-03 FreeBlock straatmodules en slot-loader]] — straat met slots waarin je GLB-modules klikt (MIT); herkomst van de modellen onbewezen
+- [[notities/2026-12-03 Gods Eye View wereldglobe]] — wereldbol met live vluchten en schepen (MIT, CesiumJS); technieken voor vloeiende iconen op de kaart
+- [[notities/2026-12-03 CLAUDE.md volgen test en 200 regels]] — officiële richtlijn: minder dan 200 regels per CLAUDE.md; de test van de maker bewijst weinig
+- [[notities/2026-12-03 NVIDIA SkillSpector skill-scanner]] — scant skills lokaal op gevaar vóór installatie (Apache-2.0)
+- [[notities/2026-12-03 Webdesign met Claude taste-skill en 3D-site]] — anti-slopregels (MIT) en een referentiebeeld als start voor schermen en websites
+- [[notities/2026-12-03 recast-navigation-js navmesh en menigte-agents]] — navmesh en voetgangers die uitwijken, met three.js-koppeling (MIT); geen cijfers per frame
+- [[notities/2026-12-03 100STYLE looppatronen mocap]] — 100 loopstijlen als BVH (CC BY 4.0); geen kant-en-klare loops, retargeting nodig
+- [[notities/2026-12-03 Physically Based API materiaalwaarden]] — 122 materialen met waarden en bronnen als keurgetal (CC0); niet alles is gemeten
+- [[notities/2026-12-03 three-map-terrain echt terrein uit tegels]] — echt terrein met ring-LOD en skirts (MIT); standaard satellietlaag is niet-commercieel
+- [[notities/2026-12-03 Claude of Duty harnas en eerlijke keuring]] — three.js-FPS van agents met pixel-diff, profiler en speeltest (MIT); cijfers van de maker
+- [[notities/2026-12-03 paprika3d three.js MCP en speeltest]] — agent speelt en meet een three.js-scène op een vaste klok (Apache-2.0); telemetrie staat aan
+- [[notities/2026-12-03 SceneProof beeld naast referentie met feiten]] — render naast referentie met silhouet- en lichtverschil (MIT); velt zelf geen oordeel
+- [[notities/2026-12-03 GameDevBench beeldfeedback verbetert agents]] — beeldfeedback bracht GPT-5.4 van 41,1 % naar 52,0 % (Apache-2.0); kleine Godot-taken
+- [[notities/2026-12-03 Effekseer en Material Maker uit tien game-repos]] — deeltjeseffecten met three.js-runtime en textuurmaker (beide MIT), FastNoise Lite in JS; de rest van de tien is C++ of Godot
+- [[notities/2026-12-03 Felix Yang meettabel voor een snelle 3D-webscène]] — zeven voor/na-getallen als meetlat (P95, draw calls, VRAM); geen code, cijfers van de maker
+- [[notities/2026-12-03 vork render-engine voor agents]] — renderer, geen modelleerprogramma; 1,1-2,3x sneller dan EEVEE volgens de maker; source-available, mogelijk later betalend
+- [[notities/2026-12-03 JSBSim Twin Otter en drijver-hydrodynamica]] — DHC6-luchttabellen plus drijvermodel voor opglijden (Wagner), LGPL; meetlat voor watervliegtuig-opstijgen
+- [[notities/2026-12-03 Spector.js WebGL-framedebugger met MCP]] — MIT, frame vangen en draw calls/shaders tellen, ook via MCP door een agent; alleen WebGL
+- [[notities/2026-12-03 Arc Blanc oceaan met drijvende voorwerpen en kielzog]] — JCGT 2025, waterkrachten op drijvers en kielzog, 3,4 ms per voorwerp op RTX 2070S; geen code
+- [[notities/2026-12-03 Intel Iris Xe hangt bij WebGPU indirect draw]] — Intel bevestigt vastlopers op Iris Xe/UHD 770 bij indirect draw; vermijd setIndirect op zwakke laptops
+- [[notities/2026-12-03 Watch Dogs Legion aandachtssysteem voor missies]] — missies dienen verzoeken in (belang, aandacht, wachttijd); hooguit 1 missie per minuut, 5 s venster voor gesprekken
+- [[notities/2026-12-03 mistreevous behaviour trees voor browser]] — MIT, TypeScript behaviour trees zonder engine, actief (nov 2026); voor missie- en NPC-logica
+- [[notities/2026-12-03 MSFS luidheidsdoelen per vliegtuigklasse]] — MSFS 2024-tabel met LU-doelen voor cockpit en buiten per vliegtuigklasse, −24 LKFS / −2 dBTP
+- [[notities/2026-12-03 MSFS 2020 geluid wind cockpit en mixvolgorde]] — Asobo/BOOM: mixvolgorde motor > radio > fysica > omgeving, twee soorten wind, cockpitfilter
+- [[notities/2026-12-03 Bruno Simon folio-2025 WebGPU-spelwereld]] — MIT, three.js WebGPU/TSL + Rapier-voertuig; muziek CC0, geluidseffecten niet gebruiken
+- [[notities/2026-12-03 LAAS procedurele WebGPU-wereld gebouwd door Fable 5]] — MIT, 748 sterren, 4x4 km wereld met CDLOD en GPU-scatter; metingen alleen op M1 Max
+- [[notities/2026-12-04 ECC agent-harness voor Claude Code]] — MIT, 72 agents/328 skills; niet installeren (hooks draaien shell), rolbestanden als meetlat
+- [[notities/2026-12-04 Catan-bord in UE5 met gratis assets]] — UE5 met Megascans (weer gratis, Fab Standard License), blend-materiaal, Nanite foliage (experimenteel)
+- [[notities/2026-12-04 Tale's Edge spelwereld met vijf mensen]] — eerst grijze blokken en bewegingstests, echte plekken als referentie i.p.v. AI-beelden
+- [[notities/2026-12-04 Roamies en GG Coder van Ken Kai]] — AGPL-3.0 desktop-assistent en agent-framework; meetlat voor JARVIS, geen code overnemen
+- [[notities/2026-12-04 Second brain repos naast AgenticOS]] — Karpathy-LLM-wiki-repos; drie lessen voor ingest en lint, niets installeren
+- [[notities/2026-12-04 Fysica-engine van nul als meetlat]] — niet zelf schrijven (Box2D MIT, Rapier Apache-2.0); keurlijst voor de fysica
+- [[notities/2026-12-04 Ghost of Tsushima weenies landmark-taxonomie]] — landmark-soorten (Flags, Short Flags, Breadcrumbs) die de speler zonder kaartmarkers sturen
+- [[notities/2026-12-04 AC Shadows kaartonthulling en pathfinder-lijn]] — kaart onthult rond de speler, "?"-plekken, routelijn op de grond; promotietekst zonder getallen
+- [[notities/2026-12-04 Mapbox labelplaatsing met kandidaatposities]] — patroon voor kaartlabels: kandidaatposities, prioriteit, verbergen bij botsing
+- [[notities/2026-12-04 three.js WebGPU volume lighting voorbeeld]] — officieel MIT-voorbeeld van volumetrisch licht met native lichten en schaduwen
+- [[notities/2026-12-04 Gaussian-VRM geanimeerde Gaussian-avatars in three.js]] — gescande Gaussian-mensen met FBX-animaties in three.js; code MIT, repo-assets niet vrij, geen fps-metingen
+- [[notities/2026-12-04 Cinevva deel 23 menigte met gedeelde botbuffer]] — WebGPU/TSL-menigte met botmatrices in één buffer; +0,06 ms per figuur gemeten; alleen meetlat
+- [[notities/2026-12-04 Dominica Pichelin drone-fotogrammetrie]] — CC BY 4.0-mesh + DSM van een tropisch bergdorp (1,6 GB, landinwaarts); downloaden alleen met OK
+- [[notities/2026-12-04 3D GameDev Arena agents bouwen browsergames]] — benchmark: groene tests voorspellen spelersvoorkeur niet (25,9 vs 69,2); faalpatronen van agents
+- [[notities/2026-12-04 VLM clipping-detectie als hoge-recall filter]] — VLM-keurder vindt veel maar met 51-57 % precisie; ijk met bijna-fouten
+- [[notities/2026-12-04 takram three-atmosphere hemel en luchtperspectief]] — MIT three.js-atmosfeer (Bruneton) met aerial perspective: eilanden vervagen op afstand
+- [[notities/2026-12-04 Crysis plantenwind in de vertex-shader (GPU Gems 3)]] — wind in palmbladeren via vertexkleur en triangle waves, met concrete frequenties
+- [[notities/2026-12-04 Sea of Thieves schuim en goedkope wolken (SIGGRAPH 2018)]] — schuim via dieptebuffer met feedback-blur en stormschuim, uit een echte game
+- [[notities/2026-12-04 MouseFlight muis-aim zoals War Thunder]] — MIT-referentie (Unity): muis stuurt een richtpunt, het vliegtuig volgt; idee voor muisbesturing
+- [[notities/2026-12-04 three.ez batched-mesh-extensions LOD en BVH]] — MIT: BatchedMesh met LOD en BVH-culling, gebruikt in het officiële three.js-voorbeeld
+- [[notities/2026-12-04 detect-gpu GPU-tier voor standaardinstellingen]] — MIT: GPU-tier 0-3 als startkwaliteit; databron stopte dec 2025
+- [[notities/2026-12-04 HiDPI en zoom laten de drawing buffer ontsporen]] — DPR en zoom laten het canvas onverwacht groeien; begrens de pixelteller
+- [[notities/2026-12-04 design-os-3d-blender AGENT_OK-poort voor Blender]] — PolyForm Shield: Blender-poort met AGENT_OK-contract; les: `--python-exit-code`, anders geeft een crash exit 0
+- [[notities/2026-12-04 Loop Engineering 217 agent-loops gemeten]] — arXiv CC BY 4.0: 99 % van de agent-lussen heeft een trigger, 21,5 % een stopvoorwaarde, 3,9 % meet de kosten
+- [[notities/2026-12-04 In-game tuningpaneel met lil-gui of Tweakpane]] — MIT: waarden in het spel zelf afstellen i.p.v. heen-en-weer met de agent
+- [[notities/2026-12-04 Privacy- en abonnementschecklist voor een gevibecode app]] — getoetst aan GBA, AVG, EU-herroepingsknop en Belgische verlengingsregel
+- [[notities/2026-12-04 X4 Mission Director cue-levenscyclus]] — X4-missiesysteem: cues met vaste toestanden, condities en herstel na laden; structuur voor een missie-engine
+- [[notities/2026-12-04 ETS2 en ATS betaalformule vrachtopdrachten]] — CC BY-SA-wiki: vrachtloon = eenheden × prijs/km × routelengte × coëfficiënt per opdrachtsoort
+- [[notities/2026-12-04 Alpenwelt Ski Resort Tycoon draw calls 2900 naar 260]] — three.js-tycoon: draw calls van ~2.900 naar ~260 met BatchedMesh, merge en instancing
+- [[notities/2026-12-04 Expeditione 9 draw calls met materiaalzuivering]] — 1 MB-diorama's: van 168 naar 9 draw calls met gltf-transform en materiaalzuivering
+- [[notities/2026-12-04 EverRealm stad streamen en eenrichtings-fpsregelaar]] — 1.700 gebouwen streamen in vakken van 64, billboard→personage, fps-regelaar met ondergrens 30
+- [[notities/2026-12-04 modular-av radiostem in een AudioWorklet]] — MIT: radio-/walkietalkie-stem in een AudioWorklet (filters, clipper, ruis, squelch) voor dispatch en ATC
+- [[notities/2026-12-04 Malbers QuestForge fog of war op de kaart]] — kaartonthulling met getallen: CPU-masker 512², stralen 100/50/40, herbouw alleen bij "vuil" na 5 eenheden
+- [[notities/2026-12-04 Ghost of Tsushima Purkinje-nachtkleur (Patry 2021)]] — Purkinje-nachtkleur als shaderformule met alle constanten, ijkpunt 0,05 lux
+- [[notities/2026-12-04 3DWorld duizend stadslichten kiezen]] — welke 1.024 van duizenden stadslichten aan: frustum, sorteren op effectieve helderheid, zelfregelende straal
+- [[notities/2026-12-04 Dobashi lichtvervuiling als hemelgloed]] — hemelgloed boven steden als 256×64-panorama, < 3 ms voor 2.048 lichtcellen
+- [[notities/2026-12-04 Rapier joints voor aanhanger en koppeling]] — Rapier JS-joints voor trekhaak, laadklep en kraan; multibody voor lange sleep karretjes
+- [[notities/2026-12-04 upf-gti retargeting en IK-solvers voor three.js]] — animaties tussen rigs overzetten en CCD/FABRIK-IK met gewrichtsgrenzen (Apache-2.0/MIT)
+- [[notities/2026-12-04 three-player-controller voet-IK met voorspelde voetplaatsing]] — karaktercontroller met voet-IK op ongelijk terrein, 327 sterren, MIT
+- [[notities/2026-12-04 three-simplecloth kleding op geskinde personages]] — losse kleding (cape, rok) als WebGPU-cloth op een geskind personage, MIT
+- [[notities/2026-12-04 three.js e2e-screenshottests en software-GPU in CI]] — hoe three.js zelf deterministische schermbeelden test (vaste seed, bevroren klok), plus SwiftShader-vlaggen voor CI
+- [[notities/2026-12-04 NVIDIA FLIP perceptuele beeldfout]] — perceptuele beeldfoutmeting als poort voor beeld-naast-referentie, BSD-3
+- [[notities/2026-12-04 Claude bestuurt Unreal via Python, vijf valkuilen (Mr omi)]] — Python remote execution in UE: eenheden m/cm, collision zonder weg, niet-opgeslagen actors (UE-65106), test de .exe, "Use Less CPU when in Background"
+- [[notities/2026-12-04 hullyeah mesh-poort voor driehoeksbudget, LOD en collision]] — mesh opschonen, decimeren tot budget, LOD0-3 en convexe collision in Rust (MIT/Apache-2.0, nog jong)
+- [[notities/2026-12-04 Orca en Ponytail uit vijf agenttools]] — Orca: parallelle agents in eigen worktree; Ponytail: meetopzet met/zonder skill en verborgen controles (MIT)
+- [[notities/2026-12-04 diagram-design skill voor uitleg als HTML]] — skill die diagrammen als één los HTML-bestand maakt (MIT; let op Google Fonts in de EU)
+- [[notities/2026-12-04 Zes CSS-regels voor agent-UI (radius, OKLCH, dvh)]] — geneste radius, OKLCH-gradients, dvh; vooral voor de website-business
+- [[notities/2026-12-04 Harness2 agent-harnas dat zichzelf bijstuurt (Google Research)]] — Apache-2.0, ± 27k sterren, werkt met OpenCode/Codex (niet Claude Code); niet draaien: onbeperkt netwerk, betaalde Vertex AI
+- [[notities/2026-12-04 Khronos PBR Neutral tonemapping voor tropische kleuren]] — Khronos-tonemapper (Apache-2.0) met de vergelijking Neutral/ACES/AgX; meetlat voor fel tropisch licht
+- [[notities/2026-12-04 Regen Tatarchuk ToyShop en linegel regen-skill]] — klassieke regen in real-time (SIGGRAPH 2006) plus een ISC-skill voor regen en natte oppervlakken in WebGPU/TSL
+- [[notities/2026-12-04 Betaflight stickcurves met expo en rates]] — de meest uitgeteste stickcurves (expo, rates); GPL, dus alleen de wiskunde als meetlat
+- [[notities/2026-12-04 Eerste-frame-piek door shadercompilatie (GroDev)]] — waarom het eerste beeld hapert (shaders compileren, driver wacht) en hoe je dat meet met een koud profiel
+- [[notities/2026-12-04 GPU-geheugen budgetteren en context- of apparaatverlies]] — MDN-gids, webgpu-/webgl-memory (MIT) en het Chrome-feit dat een herstel een verse adapter nodig heeft
+- [[notities/2026-12-04 NPC-dagroutines Gothic en Life Island]] — dagschema's als tijdvenster plus waypoint (Gothic) en een LLM-dagplanner met terugvalplan in three.js (Life Island, MIT)
+- [[notities/2026-12-04 KCD reputatie per dorp en groep]] — reputatie per locatie en groep, handelaars starten op 50/100 (wiki CC BY-SA 4.0)
+- [[notities/2026-12-04 Luchtdemping ISO 9613-1 als EQ-cascade (Doug James)]] — luchtabsorptie voor flyby-geluid als 10 peaking-biquads in Web Audio (~5 dB/km bij 1 kHz, ~160 bij 10 kHz)
+- [[notities/2026-12-04 Audiogeheugen decodeAudioData op iOS en lange MP3]] — gedecodeerde audio wordt PCM (10 MB MP3 → ~750 MB); iOS Safari crasht bij parallel decoderen
+- [[notities/2026-12-04 Mixkit jungle-geluiden]] — echte jungle-opnames (vogels, insecten, wind), WAV zonder account, commercieel toegestaan
+- [[notities/2026-12-04 three.js LightProbeGrid indirect licht]] — officieel grid van SH-irradiance-probes (stadsvoorbeeld: 720 probes, 16 px cubemaps); indirect licht van lampen zonder veel dynamische lichten
+- [[notities/2026-12-04 three.js LensflareNode lensflare uit bloom]] — officiële TSL-lensflare op de bloom-textuur (alleen WebGPURenderer), met standaardwaarden
+- [[notities/2026-12-04 traffic-simulation.de IDM en MOBIL verkeersmodel]] — referentie voor IDM/MOBIL-verkeersformules en parameters (GPL-3.0: alleen formules, geen code)
+- [[notities/2026-12-04 three.js SpotLight als koplamp, cookie en clustering]] — koplampen met cookie-map; spotlichten met map/IES vallen buiten ClusteredLights, dus alleen voor het eigen voertuig
+- [[notities/2026-12-04 JFlow realtime vuur en rook in Blender met sprite-export]] — GPU-vuur/rook/explosies in Blender 5.x met flipbook-export (GPL, $75: eerst Nathans OK); lat voor VFX-sprites
+- [[notities/2026-12-04 free-claude-code proxy voor andere modellen]] — proxy om Claude Code op andere modellen te draaien (AGPL-3.0); meetlat, NIET installeren (login lekt naar de proxy)
+- [[notities/2026-12-04 navcat zuiver-JS navmesh met off-mesh-sprongen]] — zuiver-JS navmesh en menigte (MIT) met off-mesh-sprongen zoals kade naar boot; aanvulling op recast-navigation-js
+- [[notities/2026-12-04 Jimenez Separable SSS huid in twee passes]] — klassieke huid-SSS in twee screen-space passes (BSD-achtig, vermelding verplicht); three.js heeft het niet ingebouwd
+- [[notities/2026-12-04 Devonshire en Sedgwick Ave Display lettertypen voor borden en muren]] — twee OFL-lettertypen (penseelscript en graffiti) met Spaanse tekens, voor decals op borden en muren
+- [[notities/2026-12-04 DreamSim semantische beeldgelijkenis]] — perceptuele maat (96,2 % met mensen vs LPIPS 70,7 %) om een render met een niet-uitgelijnde referentiefoto te vergelijken; vult FLIP aan
+- [[notities/2026-12-04 StrykerJS mutatietesten als poort]] — mutatietesten voor JS/TS (Apache-2.0) met een drempel die de bouw laat falen; maakt "gevangen mutanten" mechanisch
+- [[notities/2026-12-04 scottstts kustbranding met swash en nat zand]] — MIT-agentskill met WebGPU/TSL-voorbeeld: brekers, swash, schuimgeheugen en nat zand als één kustsysteem; eerst meten op Iris Xe
+- [[notities/2026-12-04 FALCON-S grondeffect per hoogte over spanwijdte]] — paper (CC BY 4.0) met grondeffectformule naar h/b; tabel als meetlat (h/b 0,25: 17-25 % minder stuwkracht, h/b 2: ~0,5 %)
+- [[notities/2026-12-04 JSBSim FGLGear landingsgestel als veer en demper]] — JSBSim-grondcontact (LGPL, alleen meetlat): veer-demper per poot, wrijving en Pacejka-zijkracht, met C172-waarden
+- [[notities/2026-12-04 Doran en Parberry questgrammatica uit 753 quests]] — klassiek paper (ACM, alleen als idee): 9 motieven, strategieën en 20 basishandelingen als grammatica om vrachtopdrachten uit te genereren
+- [[notities/2026-12-04 Poki eisen en WebGPU-aandeel juni 2026]] — eisen van een groot webportaal (laden ≤ 10 s, alles gebundeld) en Poki-cijfers 2026 over WebGPU-aandeel en downloadgrootte als meetlat
+- [[notities/2026-12-05 Leaflet.DraggableLines route slepen met waypoints]] — BSD-2-bibliotheek (2D, Leaflet) als meetlat voor een vluchtroute: waypoints toevoegen, slepen en verwijderen op de kaart
+- [[notities/2026-12-05 FlightGear MapStructure lagen voor een cockpitkaart]] — opbouw in lagen van de bewegende cockpitkaart van FlightGear (GPL-2.0, alleen meetlat, actief herschreven in 11-2026)
+- [[notities/2026-12-05 suncalc zon- en maantijden voor de spelklok]] — BSD-2-klassieker (v2, actief): zon- en maanstand, schemering en maanfase voor de dag-nachtklok
+- [[notities/2026-12-05 bruop auto-exposure met luminantie-histogram]] — auto-exposure met een histogram van 256 bins en oogadaptatie; three.js heeft dit niet meer sinds 2023
+- [[notities/2026-12-05 Kimodo tekst-naar-beweging voor NPC-animaties (NVIDIA)]] — NVIDIA-model voor tekst naar beweging (code Apache-2.0, SOMA-gewichten commercieel), BVH-uitvoer voor NPC-animaties; vraagt toegang tot een afgeschermd Llama-model
+- [[notities/2026-12-05 A2Z GameSpec-Bench keuren per GDD-eis met replay en playtest]] — meting (MIT): feedback per eis uit het ontwerpdocument wint +10,9 % van zelfherziening; bij three.js scoort de broncode 99,7 maar de replay 53,5
+- [[notities/2026-12-05 BlenderWorld agents keuren op 3D-assets in Blender]] — benchmark (MIT) met 223 Blender-taken en 2.651 rubrics; de meeste agents draaiden in Claude Code met Blender-MCP, beste 79,9
+- [[notities/2026-12-05 three-good-godrays zonnestralen met schaduwkaart]] — zonnestralen door wolken en bomen via raymarching met de schaduwkaart (pmndrs postprocessing, zlib-achtige licentie, release 11-2026)
+- [[notities/2026-12-05 Journey zandglinstering (Zucconi)]] — microfacet-glitter voor fonkelend strandzand zoals in Journey; vrij te gebruiken mits bronvermelding
+- [[notities/2026-12-05 JSBSim koershouder en Sperry-autopiloot]] — PID-cascade voor koershouden (kp 30/0,1/0,1, rol ≤ 0,524 rad) als patroon voor arcade-assistentie; GPL/LGPL, alleen als meetlat
+- [[notities/2026-12-05 Elite 1984 marktprijs- en voorraadformule]] — exacte prijs- en voorraadformule per handelswaar en economietype uit Elite (1984), als eenvoudig vraag/aanbod-model voor vrachtprijzen
+- [[notities/2026-12-05 RimWorld storytellers dreigingsschaal en adaptatie]] — dreigingsschaal per moeilijkheid en adaptatie na schade als parameters voor een gebeurtenissenplanner
+- [[notities/2026-12-05 BattleTech procedurele contracten en moeilijkheid]] — contracten gefilterd op moeilijkheid en reputatie, variatie per contract, als ontwerp voor een missiebord
+- [[notities/2026-12-05 Starseed Harmonies adaptieve muziek op de maat]] — gelaagde stems met overgangen op de maat (plus horizontal resequencing van Winifred Phillips); alleen techniek, orchestre-js blijft afgewezen
+- [[notities/2026-12-05 Cannon Clash laadtijd en conversie op Poki]] — 3D-webgame naar 2,4 MB met Draco (GLB 3,88 MB → 387 KB) en wat dat deed voor conversie (PlayCanvas, 2024)
+- [[notities/2026-12-06 Unreal Engine 5.9 Preview agents MCP en Dynamic Wind]] — 5.9 Preview: MCP start vanzelf, Assistant voor externe agents, Dynamic Wind; alles experimenteel
+- [[notities/2026-12-06 MengTo Skills game-development transacties en een klok]] — MIT-skillrepo; alleen farming-skill bruikbaar: één klok en atomaire handelingen (lat voor het vrachtsysteem)
+- [[notities/2026-12-06 ComfyUI PBR Material Generator zonder AI]] — Apache-2.0: PBR-kaarten uit helderheid, noodoplossing na ambientCG/Poly Haven; niet gedraaid
+- [[notities/2026-12-06 three.quarks deeltjes- en VFX-bibliotheek]] — MIT, batch-renderer met WebGPU-renderer (nov 2026); rook, vuur, vonken voor wrakken en wielstof; geen eigen benchmark
+- [[notities/2026-12-06 nixie-fx deeltjes met WebGPU-simulatie en clusterlicht]] — MIT, GPU-simulatie tot 262.144 deeltjes (96 B/slot) en max. 64 GPU-lichten; jong project, editorlicentie onbekend
+- [[notities/2026-12-06 three-nebula deeltjesmotor met child-emitters]] — MIT, 1257 sterren; child-emitters (vonken spawnen rook) staan in de changelog, niet in de README
+- [[notities/2026-12-06 Olsson Clustered Deferred and Forward Shading (HPG 2012)]] — primaire clustered-shading-bron: ~2400 lichten in 17 ms tegen 26 ms tiled (GTX 480); preprint, alleen als meetlat
+- [[notities/2026-12-06 Eilandstatistiek uit ASTER GDEM (131.063 eilanden)]] — CC BY 4.0, gemeten grootteverdeling van 131.063 eilanden om een verzonnen archipel tegen te toetsen
+- [[notities/2026-12-06 Mesh2Motion open Mixamo-alternatief met CC0-animaties]] — MIT-code, CC0-animaties; eigen GLB rigged en geanimeerd zonder Adobe-account
+- [[notities/2026-12-06 Handoff Debt overdracht en herontdekkingskosten]] — gemeten kosten van agent-overdrachten: 20-59 % minder events met context-dragende overdracht
+- [[notities/2026-12-06 Frontier3DBench keuren van Blender- en Unreal-werk]] — Apache-2.0 keurcode: harde scènemetingen + beeldvergelijking + rubriek; mens-ijking τb 0,727 (45 items)
+- [[notities/2026-12-06 Celeris-WebGPU kustgolven met breken en run-up]] — MIT WebGPU-Boussinesq met brekende golven en run-up; 3,4-4,2x realtime op RTX 4090, meetlat voor strandgolven
+- [[notities/2026-12-06 Podee zon- en maanreflectie op bewegend water]] — CC BY 4.0-paper: zon-/maanpad op golvend water met elliptische Gauss, RMSE en beeldtijden (geen code)
+- [[notities/2026-12-06 Sky Dolly opnameschema en afspelen van vluchten]] — MIT, schema en zoek-/interpolatieaanpak voor een vlucht-replay of ghost
+- [[notities/2026-12-06 nipplejs virtuele touch-joystick]] — MIT virtuele joystick zonder afhankelijkheden (v1.0.4, mei 2026) voor vliegen op aanraakschermen
+- [[notities/2026-12-06 Major GC hapering door WebGLBuffers per beeld]] — echte casus: 1 ms → 44 ms GPU-werk na Major GC door een nieuwe WebGLBuffer per beeld
+- [[notities/2026-12-06 three.js dispose-handleiding]] — officiële controlelijst om eilandstukken op te ruimen zonder geheugenlek
+- [[notities/2026-12-06 Fix Your Timestep vaste stap en interpolatie]] — klassieker vaste tijdstap + interpolatie, aangevuld met Godot-afwegingen (CC BY 3.0)
+- [[notities/2026-12-06 Strike Drive statische matrices en geometrie samenvoegen]] — gemeten three.js-renderlessen: matrixAutoUpdate uit en mergeGeometries per materiaal, WebGL 27 ms vs WebGPU 38 ms (MIT; cryptoproject, alleen render)
+- [[notities/2026-12-06 Ace Academy intensiteitssysteem]] — intensiteitscurve à la L4D Director die spawnbudget en richtprioriteit stuurt (kwalitatief, 2017)
+- [[notities/2026-12-06 loudness-worklet LUFS-meter]] — AudioWorklet-meter volgens BS.1770 met K-weging en gating, om de mix op een LUFS-doel te houden (MIT)
+- [[notities/2026-12-06 Sonic Palimpsest impulsresponsen]] — gemeten impulsresponsen (scheepswerf: overdekte helling ≈ hangar, schuilkelder ≈ grot) voor ConvolverNode-reverb (CC BY 4.0)
+- [[notities/2026-12-07 Context Mode tooluitvoer buiten de context]] — houdt grote tooluitvoer van coding-agents lokaal en doorzoekbaar; Elastic License 2.0, pre-release, hooks blokkeren cat/tail/WebFetch: eerst meten op een wegwerpkopie
+- [[notities/2026-12-07 Blender naar Unreal via USD Stage (rileyb3d)]] — Blender-scène als USD in Unreal openen en na wijziging herladen i.p.v. opnieuw importeren; Epic noemt het bèta, één proef naast FBX
+- [[notities/2026-12-07 Claude Code geplande taken en generator-keurder]] — geplande Claude Code-taken op tijd/API/GitHub-trigger met een tweede taak als keurder; research preview, draait in de cloud (bereikt Unreal/Blender niet)
+- [[notities/2026-12-07 three-avbd GPU-starrelichamen en breekbare structuren]] — GPU-natuurkunde (WebGPU, AVBD) met breekbare verbindingen en eerlijke meetverslagen in ms per stap; MIT, alleen op een M4 Max gemeten, meetlat voor wrakken en lading
+- [[notities/2026-12-07 MengTo 3d-harbour-water lamplicht en kielzog]] — havenwater 's nachts: glans per echte lamp (max 8), diepte-afhankelijke spiegeling 768x432, boot op de deining en kielzog van 28 punten; MIT, werkende code
+- [[notities/2026-12-07 Renderoni determinisme-hash en headless poort]] — three.js + Rapier met vaste tick en een determinisme-poort die een gepinde hash vastlegt; MIT, 4 sterren, replay-module bestaat maar wordt nergens aangeroepen
+- [[notities/2026-12-07 Crest Water LOD-ringen met lodAlpha]] — oceaan tot aan de horizon: concentrische LOD-ringen met vertex-snapping en lodAlpha-blend, schaal die meegroeit met de kijkhoogte; MIT (Crest 4, Unity), meetlat voor ver water vanuit de lucht, geen prestatiegetallen
+- [[notities/2026-12-07 xp_pilot landingsbeoordeling per vliegtuigklasse]] — landingsscore met fpm-drempels per vliegtuigklasse plus G-grenzen (zwaarste telt), vergeleken met de FlightGear landing_rate-add-on; GPL-3.0, drempels als meetlat, niet voor water geijkt
+- [[notities/2026-12-07 JSBSim FGWinds turbulentie en rukwind]] — wind, één-min-cosinus-rukwind en Dryden-turbulentie (MIL-F-8785C) met constanten en Tustin-filters; LGPL-2.1, basis voor een eigen JS-versie, geen eilandzog of thermiek
+- [[notities/2026-12-07 three.js BundleGroup render bundles]] — WebGPU-renderbundels in three.js (nu `BundleGroup`, voorbeeld webgpu_performance_renderbundle) plus Chrome-advies voor de WebGL2-terugval; MIT, één ongedocumenteerde meting (23,7 → 15,9 ms bij 8000 meshes)
+- [[notities/2026-12-07 Gaussian Splat Lite splatrenderer voor three.js]] — splatrenderer voor three.js (WebGPU + WebGL2-terugval) met streaming-LOD en dieptetest tegen gewone geometrie; Apache-2.0, aanvulling op Aholo; v2.0-beweringen uit de post onbevestigd, geen prestatiegetallen
+- [[notities/2026-12-07 unrender foto naar Blender-code in lagen]] — agent-skill: foto wordt Blender-Python in fasen (camera, wit model, materiaal en licht), elke fase een verse agent en gekeurd tegen de foto; MIT, keurlus als lat, niet installeren (tmux/Codex, voert eigen Python uit)
+- [[notities/2026-12-07 Dexie.js IndexedDB-saves met versioned schema en upgrade]] — IndexedDB-wrapper met versioneerde schema's en `.upgrade()`-migraties, zodat oude saves meegroeien met de wereld; Apache-2.0, actief (code 28-11-2026), 14,7k sterren
+- [[notities/2026-12-07 Ghost of Yotei narratieve pass 317 naar 764 stukken]] — GDC-talk Sucker Punch (secundair): narratieve herschrijfronde liet 20 testers 317 → 764 stukken content doen; "cone of entry" en "diamond" als lat voor het eerste eiland
+- [[notities/2026-12-07 Saints Row radio met nieuws dat de speler volgt]] — radio-architectuur van Saints Row (2022): zenders als altijd-spelende objecten, afspeellijst uit losse elementen, nieuws alleen na gespeelde missies, dj stopt op een maatmarkering
+- [[notities/2026-12-07 three.js IESLoader en Pixar IES-profielen]] — officiële IESLoader + IESSpotLight (alleen WebGPURenderer) voor echte lampvormen, met 19 vrije IES-profielen van Pixar (Public Domain Mark, zip zonder account)
+- [[notities/2026-12-07 Heckel raymarched lichtkegel voor spots en vuurtoren]] — raymarched zichtbare lichtkegel als nabewerking (sdCone, schaduwkaart, Beer, blue-noise); meetlat voor vuurtoren- en zoeklichtbundels; geen licentie op de tekst
+- [[notities/2026-12-07 d3-contour hoogtegrid naar isolijnen]] — marching squares op een hoogtegrid naar GeoJSON-isolijnen: hoogte- en dieptelijnen voor de kaart; ISC, actief (2026)
+- [[notities/2026-12-07 Tekst in 3D Glyph en troika BatchedText]] — veel labels in één draw call: troika `BatchedText` (WebGLRenderer) vs pmndrs Glyph (alleen WebGPURenderer, pre-release); beide MIT
+- [[notities/2026-12-07 three.js Line2 dikke lijnen]] — officiële dikke lijnen met `worldUnits` en stippels voor routes op kaart en in de wereld, ook als WebGPU-variant; MIT
+- [[notities/2026-12-07 PythonRobotics pure pursuit en Stanley]] — twee korte padvolgers voor NPC-voertuigen met parameters (Lf = k·v + Lfc, k 0,1, Lfc 2 m; Stanley k 0,5); Python, MIT
+- [[notities/2026-12-07 BeamNG koppelkromme gaspedaal en schakelpunten]] — koppelkromme bij deels gas ("constant power"-model) en standaard schakelpunten van een automaat; kennis, geen code (geen licentie)
+- [[notities/2026-12-07 THREE.Terrain hoogte- en hellingsmengsel]] — terreinmateriaal dat zand, gras en rots mengt op hoogte (`levels`, smoothstep) en helling (GLSL in `generateBlendedMaterial`); origineel IceCreamYou, MIT, code bijgewerkt 08-2026
+- [[notities/2026-12-07 three-jumpflood-demo afstandsveld met jump flooding]] — afstandsveld via jump flooding met twee FloatType-ping-pong-targets, bruikbaar als basis voor schuim en ondiepte langs de kust; WebGLRenderer, MIT
+- [[notities/2026-12-07 logarithmicDepthBuffer kost frametijd en reversedDepthBuffer]] — logarithmicDepthBuffer zakte op het forum van ±65 naar ±35 fps (GPU niet genoemd); three.js heeft nu `reversedDepthBuffer` in beide renderers
+- [[notities/2026-12-07 Godot radiale bewegingsonscherpte voor propellers]] — draai-blur met 8 samples en Rodrigues-rotatie voor een propellerschijf; Godot, alleen de formule is over te nemen, MIT
+- [[notities/2026-12-07 three-mesh-bvh raycast en afstandsvragen]] — de standaard-BVH voor raycasts en afstandsvragen in three.js, v0.10.0 (11-2026), MIT; de repo bevat geen gemeten winst
+- [[notities/2026-12-07 ImageBitmap-upload van 8192x4096 gemeten (Mozilla-bug 1486454)]] — textuur-upload gemeten: 46 ms via ImageBitmap tegenover 138 ms via een gewone afbeelding (Chrome 135, RX 9070 XT), plus oudere toestellen
+- [[notities/2026-12-07 gltf-progressive LOD op schermdichtheid]] — progressieve mesh- en textuur-LOD voor three.js, gekozen op schermdichtheid (`targetTriangleDensity` 200k); MIT, actief op `dev`, LOD-bestanden via Needle Cloud

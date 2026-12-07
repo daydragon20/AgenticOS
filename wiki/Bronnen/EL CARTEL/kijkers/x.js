@@ -1,0 +1,3 @@
+window.__m=window.__m||new Map();
+__posts=async(n=8)=>{const nieuw=[];for(let i=0;i<n;i++){for(const a of document.querySelectorAll('article')){const l=[...a.querySelectorAll('a[href*="/status/"]')].map(x=>x.pathname.match(/^\/[^/]+\/status\/\d+/)?.[0]).find(Boolean);if(!l||__m.has(l))continue;const t=a.innerText.replace(/\s+/g,' ');__m.set(l,t);if(/ Ad /.test(t.slice(0,90)))continue;nieuw.push(l+(a.querySelector('video')?' [video] ':' ')+t.slice(0,210))}scrollBy(0,innerHeight*1.5);await new Promise(r=>setTimeout(r,1100))}return{nieuw,gezien:__m.size}};
+__post=l=>(__m.get(l)||'onbekend').slice(0,3500);'klaar'
