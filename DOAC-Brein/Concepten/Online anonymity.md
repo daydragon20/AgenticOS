@@ -1,0 +1,16 @@
+---
+type: concept
+afleveringen: 1
+---
+# Online anonymity
+
+*Komt voor in 1 aflevering(en).*
+
+## Hoe gasten het zien
+- Anonimiteit laat gewone mensen zich op een duistere manier gedragen; verificatie en gevolgen zouden helpen. — [[0081 - Ben Fogle - Overcoming My Lifelong Battle With Self-doubt]]
+
+## Inzichten
+- Anonimiteit online laat ook beschaafde mensen zich verschrikkelijk gedragen; zolang accounts niet geverifieerd worden en er geen gevolgen zijn, zal trollen niet stoppen. Een enkele negatieve reactie kan je al uit balans brengen. — [[0081 - Ben Fogle - Overcoming My Lifelong Battle With Self-doubt]] `38:52`
+
+## Verwant
+[[Education system]], [[Advice]], [[Purpose]], [[Confidence]], [[Narrative control]], [[Intrinsic motivation]], [[Risk management]], [[Social comparison]], [[Fame]], [[Nature therapy]], [[Growth]], [[Endurance]], [[Extrinsic motivation]], [[Reality TV]], [[Self-confidence]]

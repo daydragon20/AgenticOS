@@ -1,0 +1,16 @@
+---
+type: concept
+afleveringen: 1
+---
+# Dream killing
+
+*Komt voor in 1 aflevering(en).*
+
+## Hoe gasten het zien
+- Een droom afkappen met logica of feitencontrole, waardoor iemand zich niet gehoord voelt. — [[0614 - Vanessa Van Edwards The Conversation Habit That Makes Smart People Unlika]]
+
+## Inzichten
+- Slimme mensen doden onbedoeld dromen met logica en feitencontrole ('accuracy killing'); dat sluit connectie af en dwingt de ander zich te bewijzen. Competentie zonder warmte maakt achterdochtig. — [[0614 - Vanessa Van Edwards The Conversation Habit That Makes Smart People Unlika]] `1:03:27`
+
+## Verwant
+[[Peak-end effect]], [[Psychological safety]], [[Vulnerability]], [[Boundaries]], [[Active listening]], [[Artificial intelligence]], [[Redemption narrative]], [[Self-narrative]], [[Introversion]], [[Small talk]], [[Luck]], [[Conversation]], [[Information gap]], [[Contamination narrative]], [[Eye contact]]

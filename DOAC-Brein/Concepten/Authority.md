@@ -1,0 +1,32 @@
+---
+type: concept
+afleveringen: 4
+---
+# Authority
+
+*Komt voor in 4 aflevering(en).*
+
+## Hoe gasten het zien
+- Zonder vader verzette hij zich tegen gezag; bij Ferguson leerde hij gezag respecteren zonder zichzelf te verliezen. — [[0105 - Patrice Evra Learning How To Cry Saved My Life]]
+- Slechte ervaringen met autoriteit op school maakten hem wantrouwig en dreven hem tot eigen bedrijf. — [[0173 - Pret & Itsu Founder How I Built TWO Billion Dollar Brands At The Same Tim]]
+- Het conflict met autoriteit (school, wet) leerde haar dat regels breken je in de handen van anderen legt. — [[0239 - NastyGal Founder I Was A Stripper! A Shoplifter! Then Built A $400m Busin]]
+- Succesvolle mensen hebben niet altijd gelijk over jouw pad; je moet je eigen script schrijven. — [[0264 - Rita Ora “I Lived With Constant Anxiety”…After Being Signed By Jay-Z At 1]]
+
+## Advies
+- **Kritiseer een coach of baas nooit in het openbaar, ga erna apart in gesprek.** — Zo bewaar je respect en kun je alsnog je punt maken. — [[0105 - Patrice Evra Learning How To Cry Saved My Life]] `1:04:49`
+- **Stel experts en machtige mensen ter discussie als hun pad niet bij jou past.** — Jij schrijft je eigen script. — [[0264 - Rita Ora “I Lived With Constant Anxiety”…After Being Signed By Jay-Z At 1]] `34:59`
+
+## Inzichten
+- Na het vertrek van zijn vader viel alle beperking weg: hij werd een overlever op straat, kwam in aanraking met de politie en accepteerde geen gezag meer, omdat de grootste autoriteit in zijn leven was weggegaan. — [[0105 - Patrice Evra Learning How To Cry Saved My Life]] `09:22`
+- Evra leerde nooit in het openbaar tegen de coach in te gaan, maar daarna in privé zijn mening te geven. Dat is hoe hij met Ferguson omging. — [[0105 - Patrice Evra Learning How To Cry Saved My Life]] `1:04:49`
+- Evra liet zich niet meeslepen met de angst rond de aanslagen in Parijs en bleef bij zijn mening tegenover zijn vader; zijn vader belde later om zijn excuses aan te bieden. Je moet soms tegen je eigen vader ingaan. — [[0105 - Patrice Evra Learning How To Cry Saved My Life]] `1:21:54`
+- Een afwezigheid van toezicht en verantwoording in de jeugd leidde bij Steven tot onafhankelijkheid en een slechte band met regels, wat hem ondernemer maakte. — [[0173 - Pret & Itsu Founder How I Built TWO Billion Dollar Brands At The Same Tim]] `08:15`
+- Slechte scholen en onbetrouwbare gezagsdragers gaven Metcalfe een blijvend wantrouwen tegen autoriteit, waardoor hij zijn eigen pad koos en met mensen werkte die hij vertrouwt. — [[0173 - Pret & Itsu Founder How I Built TWO Billion Dollar Brands At The Same Tim]] `09:46`
+- De opvoeding met strenge, kritische ouders gaf haar een innerlijke criticus: die drijft haar tot verantwoording en verbetering, maar maakt het ook moeilijk te onderscheiden welke zelfkritiek klopt. — [[0239 - NastyGal Founder I Was A Stripper! A Shoplifter! Then Built A $400m Busin]] `08:48`
+- Een arrestatie voor winkeldiefstal leerde haar dat regels breken je afhankelijk maakt van anderen: je bent minder autonoom en loopt het risico in de gevangenis te belanden. — [[0239 - NastyGal Founder I Was A Stripper! A Shoplifter! Then Built A $400m Busin]] `28:01`
+- Als kind dat niet begrepen werd door ouders en omgeving leerde ze een gevoel van 'ik ben een freak', wat de basis was voor haar gebrek aan vertrouwen in beslissingen. — [[0239 - NastyGal Founder I Was A Stripper! A Shoplifter! Then Built A $400m Busin]] `1:05:13`
+- Op haar 18e twijfelde ze niet aan machtige mensen omdat zij zich de kleinste voelde; ze zegt dat je experts, ook grote namen, mag bevragen omdat ze niet altijd gelijk hebben over jouw verhaal. — [[0264 - Rita Ora “I Lived With Constant Anxiety”…After Being Signed By Jay-Z At 1]] `34:28`
+- Vrouwen in de muziekindustrie krijgen minder snel erkenning voor werkethiek en moeten consistenter zijn om credits te krijgen; opvallender dat vrouwen meningen hebben. — [[0264 - Rita Ora “I Lived With Constant Anxiety”…After Being Signed By Jay-Z At 1]] `1:15:40`
+
+## Verwant
+[[Resilience]], [[Leadership]], [[Hiring]], [[Trust]], [[Failure]], [[Pressure]], [[Child sexual abuse]], [[Racism]], [[Identity]], [[Vulnerability]], [[Relaties & liefde]], [[Forgiveness]], [[Mental health]], [[Emotional intelligence]], [[Active listening]]

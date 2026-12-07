@@ -1,0 +1,40 @@
+---
+type: thema
+---
+# Creativiteit
+
+29 afleveringen.
+
+## Kernconcepten
+[[Authenticity]], [[Creativity]], [[Social media]], [[Resilience]], [[Therapy]], [[Parenting]], [[Happiness]], [[Fame]], [[Gratitude]], [[Imposter syndrome]], [[Mentorship]], [[Burnout]], [[Anxiety]], [[Work-life balance]], [[Mental health]], [[Fatherhood]], [[Relationship]], [[Entrepreneurship]], [[Addiction]], [[ADHD]], [[Consistency]], [[Self-awareness]], [[Loneliness]], [[Purpose]], [[Storytelling]], [[People pleasing]], [[Persistence]], [[Work ethic]], [[Legacy]], [[Curiosity]], [[Deliberate practice]], [[Perfectionism]], [[Artificial intelligence]], [[Vulnerability]], [[Networking]], [[Bullying]], [[Hedonic adaptation]], [[Money]], [[Relationships]], [[Validation seeking]]
+
+## Afleveringen
+- [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]]
+- [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]]
+- [[0618 - Druski They're Lying To You About Overnight Success!]]
+- [[0617 - How Do You Know When Your Art Is Actually Finished]]
+- [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]]
+- [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]]
+- [[0306 - Casey Neistat (The Untold Story) I was a homeless dad at 15 & had $200k d]]
+- [[0302 - Busta Rhymes His Death Stopped My Career! Busta Rhymes Finally Opens Up A]]
+- [[0268 - will.i.am Opens Up “I Would Have Had Children 10 Years Ago!!!” Guilt, Sha]]
+- [[0260 - The Psychology Master The Colour That Makes You Attractive, How Your Name]]
+- [[0244 - Macklemore How I Destroyed My Addiction & Overcame My Darkest Times]]
+- [[0234 - Alex Cooper The World's No.1 Female Podcaster Finally Opens Up! (Call Her]]
+- [[0227 - Seth Rogen Opens Up About His Self-Doubt & Struggles That Nobody Sees!]]
+- [[0201 - Stephen Fry “Lost, alone and I wanted to take my life”]]
+- [[0197 - Labrinth The Musical Genius Behind Euphoria]]
+- [[0188 - Richard Osman The Untold Story Of A TV Legend's Addiction]]
+- [[0183 - How I Became The Worlds Best DJ With Only One Arm Black Coffee]]
+- [[0181 - Maisie Williams The Painful Past Of A Game Of Thrones Star]]
+- [[0178 - Lewis Capaldi The Untold Story Of Becoming A Global Superstar At 22]]
+- [[0166 - James Bay Imposter Syndrome, Trauma & Controlling The Voice In Your Head]]
+- [[0162 - Malcolm Gladwell Working From Home Is Destroying Us!]]
+- [[0152 - Example The Dark Side Of Money & Fame]]
+- [[0150 - The Marketing Genius Behind Nike Greg Hoffman]]
+- [[0135 - Craig David Opens Up About His Painful Rise, Fall & Redemption]]
+- [[0132 - Wretch 32 How To Build Unstoppable Self-Belief]]
+- [[0128 - Diplo College Dropout To World's Most Iconic DJ]]
+- [[0109 - Russell Howard How To Laugh Through Fear, Anxiety & Imposter Syndrome]]
+- [[0095 - How To Build A Following Of 10 Million + Mrwhosetheboss]]
+- [[0094 - How I Make $1.2 Million A Year From This Podcast]]

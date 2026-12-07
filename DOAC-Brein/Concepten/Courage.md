@@ -1,0 +1,43 @@
+---
+type: concept
+afleveringen: 7
+---
+# Courage
+
+*Komt voor in 7 aflevering(en).*
+
+## Hoe gasten het zien
+- Volgens Ben is moed niet gevechtsbereidheid maar de eerste stap zetten, zoals je moeder vertellen dat je toch het leger in wilt. — [[0069 - Suicidal Drug Addict To Elite Military Commando with Ben Williams]]
+- Moed komt eerst en vertrouwen volgt; door stappen buiten je comfortzone te zetten bouw je bewijs op. — [[0100 - Ann Summers CEO The Heartbreaking Story Of One Of Britain’s Richest Women]]
+- Moed is besmettelijk; vragen stellen en standpunt innemen valt vaak mee. — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]]
+
+## Advies
+- **Zoek het doel dat je als kind had en zet één kleine stap ernaartoe.** — De afstand tot je droom voelt groter naarmate je langer wacht; kleine stappen sluiten die kloof. — [[0069 - Suicidal Drug Addict To Elite Military Commando with Ben Williams]] `43:34`
+- **Kies moed boven wachten op zelfvertrouwen.** — Moed creëert bewijs, daarna volgt vertrouwen en wordt je comfortzone groter. — [[0100 - Ann Summers CEO The Heartbreaking Story Of One Of Britain’s Richest Women]] `20:51`
+- **Laat anderen hun reactie hebben en spreek zelf je waarheid uit.** — Het gaat om jouw moed en jouw beslissing, niet om hun reactie. — [[0304 - Mel Robbins Saying These 2 Words Will Fix Your Anxiety! The New Trick For]] `1:03:49`
+- **Gebruik geschreven beloftes of brieven om je leven te evalueren bij grote risico's.** — Het dwong hem na te denken over wat hij zijn dierbaren wilde zeggen en wat hij wilde veranderen. — [[0603 - Pete Buttigieg Saving the American Dream Before Time Runs Out]] `1:48:06`
+
+## Inzichten
+- Moed is niet vechten of macho zijn maar naar beneden lopen en tegen je moeder zeggen dat je toch het leger in wilt, na uren twijfelen. — [[0069 - Suicidal Drug Addict To Elite Military Commando with Ben Williams]] `31:06`
+- Het halen van de driedaagse selectie, hoewel ziek en laatste bij elke test, was een moment van zelfvalidatie zonder anderen: 'een blik in de spiegel'. — [[0069 - Suicidal Drug Addict To Elite Military Commando with Ben Williams]] `34:46`
+- Hoe verder je van je droom afraakt, hoe groter de stap om terug te gaan; wie de moed vindt, sluit die kloof in kleine stappen. 'Overnachtsucces' is vaak jaren verborgen strijd. — [[0069 - Suicidal Drug Addict To Elite Military Commando with Ben Williams]] `43:34`
+- Iedereen moet zichzelf bij het startpunt krijgen; de grootste critici staan nooit op de startlijn. Het doorzetten naar de poort is deel van de mindset. — [[0069 - Suicidal Drug Addict To Elite Military Commando with Ben Williams]] `48:12`
+- De moedigste daad is niet in een vuurgevecht staan (dat is gewoon zijn werk goed doen) maar de spiegel op jezelf zetten en jezelf onder ogen komen. Dat is het moeilijkst en meest bevrijdend. — [[0075 - Ant Middleton Opens Up About His Personal Demons, Being Cancelled & His S]] `31:02`
+- Het grootste risico van Steven was blijven in een opleiding die niet bij hem paste; durf zat in het blijven, niet in het vertrekken. Op korte termijn voelt resistentie groter, maar de lange-termijn winst van jezelf zijn is groter. — [[0075 - Ant Middleton Opens Up About His Personal Demons, Being Cancelled & His S]] `1:13:18`
+- Op 15 confronteerde ze haar misbruiker op een 'meisjesachtige' manier door hem te laten weten dat het niet eerlijk was voor haar moeder; het stopte direct. Als volwassene realiseert ze zich dat ze machtiger was dan ze dacht en noemt haar jonge zelf ongelooflijk dapper. — [[0100 - Ann Summers CEO The Heartbreaking Story Of One Of Britain’s Richest Women]] `13:05`
+- Spreken over iets waar je passie voor hebt verandert de angst; na de eerste zin gaat het (haar eerste conferentie in Brighton voor ongeveer 500 verkoopambassadeurs). — [[0100 - Ann Summers CEO The Heartbreaking Story Of One Of Britain’s Richest Women]] `19:17`
+- Moed komt eerst en vertrouwen volgt: door buiten je comfortzone te stappen creëer je bewijs voor jezelf en wordt je comfortzone groter. — [[0100 - Ann Summers CEO The Heartbreaking Story Of One Of Britain’s Richest Women]] `20:51`
+- Voor een winkel in Dublin (O'Connell Street, tegenover het GPO) kreeg ze tegenstand van de gemeente, een dreigement ('we kunnen niet verantwoordelijk worden gehouden voor wat je overkomt') en een kogel in de post; ze liet zich niet tegenhouden, nam beveiliging bij aankomst en won later een rechtszaak met schadevergoeding. De Dublin-winkel is nu een top-3-winkel. — [[0100 - Ann Summers CEO The Heartbreaking Story Of One Of Britain’s Richest Women]] `48:29`
+- In de Late Late Show ging het publiek (na een vrouw die opstond) over op haar kant: 'don't you dare tell us where we can shop'; zodra één persoon opstaat volgen anderen. — [[0100 - Ann Summers CEO The Heartbreaking Story Of One Of Britain’s Richest Women]] `51:35`
+- Ondernemerschap is niet voor iedereen; moed is functioneren met angst, besluiten op 70% en met eigen geld spelen. Een intrapreneur speelt in Vegas met andermans fiches. Er zijn serial entrepreneurs (bouwen en flippen) en langespelers die één bedrijf laten groeien tot overname. — [[0151 - Dermalogica Founder Building A Billion Dollar Business While Looking Afte]] `1:14:52`
+- Mensen hebben geen signaalprobleem maar een probleem met handelen op het signaal; hun instinct klopte meestal al jaren eerder (denk terug aan relaties die faalden). — [[0304 - Mel Robbins Saying These 2 Words Will Fix Your Anxiety! The New Trick For]] `07:15`
+- Als je bang bent voor de reactie van een ander (bijvoorbeeld ouders), laat hen hun reactie hebben; het gaat om jouw moed om de waarheid te zeggen. — [[0304 - Mel Robbins Saying These 2 Words Will Fix Your Anxiety! The New Trick For]] `1:03:49`
+- Coming out: hij erkende het pas ver in zijn twintigers omdat hij wilde dat het niet waar was; het proces eindigde met het vertellen aan een vriend toen hij burgemeester werd. Het keerpunt was de brief die hij schreef voor het geval hij niet terug zou komen uit Afghanistan: 'ik weet niet wat het is om verliefd te zijn'. Hij beloofde zichzelf het aan te pakken bij veilige terugkeer. — [[0603 - Pete Buttigieg Saving the American Dream Before Time Runs Out]] `1:46:04`
+- Zijn show draait om geen angst voor vragen en niet te tribaal zijn; hij kan zeggen dat hij fouten maakt en verbetert publiekelijk. — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]] `1:24:31`
+- Moed is besmettelijk: je kunt over controversiële zaken praten en het valt meestal mee met de reacties. — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]] `1:26:03`
+
+## Protocollen
+- **Eerste stap uit een verslaving en leegte (Bens route)**: Herinner je wat je als kind wilde worden; ga zitten met de vraag wat je echt wilt. → Vertel het aan iemand die dichtbij staat en zoek steun (bij hem moeder en vriendin). → Gooi de middelen weg en begin direct met kleine gezonde stappen: hardlopen, gezond eten, opruimen. → Begin een concreet traject met een einddoel (sollicitatie, selectie) en werk eraan met fysieke training. → Haal de eerste mijlpaal en erken die voor jezelf. — [[0069 - Suicidal Drug Addict To Elite Military Commando with Ben Williams]] `31:06`
+
+## Verwant
+[[Addiction]], [[Resilience]], [[Purpose]], [[Leadership]], [[Trauma]], [[Decision making]], [[Happiness]], [[Work-life balance]], [[Parenting]], [[Therapy]], [[Family]], [[Identity]], [[Integrity]], [[Validation]], [[Childhood trauma]]

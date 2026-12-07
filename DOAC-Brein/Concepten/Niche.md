@@ -1,0 +1,19 @@
+---
+type: concept
+afleveringen: 1
+---
+# Niche
+
+*Komt voor in 1 aflevering(en).*
+
+## Hoe gasten het zien
+- Jezelf richten op een smalle klantgroep, wat hogere prijzen en responspercentages mogelijk maakte. — [[0235 - The Man That Makes Millionaires How To Turn $1,000 Into $100 Million! Ale]]
+
+## Advies
+- **Richt je op de smalle klantgroep die het meest betaalt en blijft.** — Hij kon zo de prijs 10x verhogen en kreeg meer respons. — [[0235 - The Man That Makes Millionaires How To Turn $1,000 Into $100 Million! Ale]] `01:23:32`
+
+## Inzichten
+- Een PR-bedrijf met 85% kleine ondernemers vond dat 15% (startups die fondsen wilden ophalen) de duurste pakketten kocht en bleef. Door alleen daarop te richten, konden de prijzen 10x omhoog en stegen de responspercentages. — [[0235 - The Man That Makes Millionaires How To Turn $1,000 Into $100 Million! Ale]] `01:23:32`
+
+## Verwant
+[[Impulse control]], [[Autonomy]], [[Expectation]], [[Market selection]], [[Deliberate practice]], [[Offer]], [[Hedonic adaptation]], [[Empathy]], [[Sales]], [[Negative motivation]], [[Flow]], [[Capital]], [[Resilience]], [[Input-output thinking]], [[Scarcity and urgency]]

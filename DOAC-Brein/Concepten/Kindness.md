@@ -1,0 +1,34 @@
+---
+type: concept
+afleveringen: 4
+---
+# Kindness
+
+*Komt voor in 4 aflevering(en).*
+
+## Hoe gasten het zien
+- In een mensenbedrijf is vriendelijkheid en respect een kracht die je nooit mag onderschatten. — [[0133 - Karren Brady How To Win At Entrepreneurship & Love (at the same time)]]
+- Zijn grootste spijt is dat hij niet eerder vriendelijker was; vriendelijkheid is het kenmerk van een goed leven en leiderschap. — [[0190 - The Number One Reason This Generation Is Struggling Scott Galloway]]
+- Maak vriendelijkheid je standaardinstelling; het voedt de goede zaadjes. — [[0246 - 7 Life-changing Lessons From The Longest Ever Study On Health & Happiness]]
+- Vriendelijk zijn is iets anders dan aardig zijn: ook een moeilijk gesprek of ontslag kan vriendelijk zijn als de bedoeling is de ander te helpen. — [[0253 - A Billion dollar NIGHTMARE! The Disturbing Drama Behind The Scenes Of A B]]
+
+## Advies
+- **Wees vriendelijk en respectvol tegen mensen.** — Kindness is een kracht die je in een mensenbedrijf niet mag onderschatten. — [[0133 - Karren Brady How To Win At Entrepreneurship & Love (at the same time)]] `30:42`
+- **Geef anderen direct een oprecht compliment.** — Het kost niets en maakt iemands dag; jongeren hebben water nodig ongeacht succes. — [[0190 - The Number One Reason This Generation Is Struggling Scott Galloway]] `1:20:29`
+- **Spreek je waardering voor anderen uit, vooral als man.** — Goede bedoelingen zijn de meest verspilde grondstof; uitspreken maakt je sterk, geen zwakte. — [[0190 - The Number One Reason This Generation Is Struggling Scott Galloway]] `1:18:54`
+- **Maak vriendelijkheid je standaardinstelling.** — Het voedt gezonde zaadjes die dan groeien. — [[0246 - 7 Life-changing Lessons From The Longest Ever Study On Health & Happiness]] `1:27:22`
+- **Bepaal je eigen balans per levensfase en steun elkaar als team.** — Een universele werk-privébalans bestaat niet; balans verandert met je situatie. — [[0253 - A Billion dollar NIGHTMARE! The Disturbing Drama Behind The Scenes Of A B]] `26:29`
+- **Wees vriendelijk in plaats van alleen aardig tegen collega's die slecht presteren.** — Aardig zijn is oppervlakkig; vriendelijk zijn betekent dat je de ander echt probeert te helpen, ook als het pijn doet. — [[0253 - A Billion dollar NIGHTMARE! The Disturbing Drama Behind The Scenes Of A B]] `28:38`
+
+## Inzichten
+- Mensen managen betekent mensen begrijpen, respecteren, waarderen en tijd geven, maar vooral aan hun zijde staan wanneer het misgaat, meer dan wanneer het goed gaat. — [[0133 - Karren Brady How To Win At Entrepreneurship & Love (at the same time)]] `30:42`
+- In een mensenbedrijf moet je de kracht van vriendelijkheid en respect nooit onderschatten. — [[0133 - Karren Brady How To Win At Entrepreneurship & Love (at the same time)]] `32:14`
+- Hij noemt zichzelf vroeger een klootzak: onvriendelijk tegen zijn eerste vrouw en medewerkers. Tech-cultuur beloonde hardheid (Steve Jobs); hij zag bij een presentator dat zijn hand trilde en besefte dat hij anderen kleineerde om zichzelf te verheffen. — [[0190 - The Number One Reason This Generation Is Struggling Scott Galloway]] `56:07`
+- Zijn grootste spijt is niet eerder vriendelijk te zijn geweest en positieve gedachten niet te hebben uitgesproken; voor mannen voelt waardering uitspreken als verlies van mannelijkheid, maar het maakt je juist sterk. — [[0190 - The Number One Reason This Generation Is Struggling Scott Galloway]] `1:17:52`
+- Jonge mensen moeten water krijgen: stuur direct een compliment als iemand goed werk levert. Hij stuurde een jonge geluidseditor een bericht; dat maakt haar ochtend en kost niets. — [[0190 - The Number One Reason This Generation Is Struggling Scott Galloway]] `1:20:29`
+- Zijn slotboodschap: maak vriendelijkheid je standaardinstelling. In de woorden van Thich Nhat Hanh kun je 'gezonde zaadjes' voeden; wat je voedt (kracht of woede), groeit. — [[0246 - 7 Life-changing Lessons From The Longest Ever Study On Health & Happiness]] `1:27:22`
+- 'Family' in bedrijfscultuur betekent voor haar belonging en veiligheid, niet het ontbreken van prestatieverwachtingen. Vriendelijk zijn is niet hetzelfde als aardig zijn: een eerlijk gesprek over slecht presteren of een andere rol is de vriendelijke keuze. — [[0253 - A Billion dollar NIGHTMARE! The Disturbing Drama Behind The Scenes Of A B]] `28:06`
+- Na een dip door covid besefte ze dat een bedrijf geld moet verdienen en dat je anders mensen moet laten gaan. Om vriendelijk te kunnen zijn voor iedereen moet je dus een presterend team zijn. — [[0253 - A Billion dollar NIGHTMARE! The Disturbing Drama Behind The Scenes Of A B]] `29:39`
+
+## Verwant
+[[Company culture]], [[Leadership]], [[Work-life balance]], [[Hiring]], [[Entrepreneurship]], [[Resilience]], [[Regret]], [[Gratitude]], [[Mental health]], [[Innovation]], [[Social media]], [[Imposter syndrome]], [[Stress]], [[Relationships]], [[Depression]]

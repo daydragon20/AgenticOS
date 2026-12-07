@@ -1,0 +1,49 @@
+---
+type: concept
+afleveringen: 9
+---
+# Comparison
+
+*Komt voor in 9 aflevering(en).*
+
+## Hoe gasten het zien
+- We vergelijken onze binnenkant met andermans buitenkant, vooral in je twintigers en op sociale media. — [[0077 - Elizabeth Day Opens Up About Heartbreak, Miscarriage & Failure]]
+- Vergelijken is de dief van vreugde; online vergelijk je zelfs je eigen profiel met je werkelijke leven. — [[0106 - Jimmy Carr The Easiest Way To Live A Happier Life]]
+- Jezelf vergelijken met anderen met een ander startpakket ondermijnt prestatie en zelfvertrouwen. — [[0142 - Matthew Hussey The Secret To Building A Perfect Relationship]]
+- Nummer 1 en prijzen zijn vergelijkingsmaten; ze zeggen niet alles over waarde van muziek. — [[0166 - James Bay Imposter Syndrome, Trauma & Controlling The Voice In Your Head]]
+- Jezelf met anderen vergelijken noemt hij het ergste wat je kunt doen. — [[0250 - Jack Whitehall's Emotional Confession About His Dad, His Biggest Fear & H]]
+- Vergelijken tussen kunstenaars noemt Rubin appels en peren; ieder doet iets anders, dus competitie is zinloos. — [[0617 - How Do You Know When Your Art Is Actually Finished]]
+
+## Advies
+- **Maak je vergelijkingscontext klein en gezond.** — Sociale media laten je vergelijken met miljarden gefilterde mensen. — [[0077 - Elizabeth Day Opens Up About Heartbreak, Miscarriage & Failure]] `09:54`
+- **Gebruik sociale media bewust.** — Anders word je slachtoffer van het algoritme en zijn vergelijking en kritiek de eerste dingen die je ziet. — [[0077 - Elizabeth Day Opens Up About Heartbreak, Miscarriage & Failure]] `14:01`
+- **Verlaag je verwachtingen en geniet van kleine dingen.** — Geluk is verwachtingen die worden overtroffen. — [[0106 - Jimmy Carr The Easiest Way To Live A Happier Life]] `1:01:10`
+- **Zet je telefoon een dag weg en controleer hem pas 's avonds.** — Het geeft rust en het gevoel van decompressie. — [[0106 - Jimmy Carr The Easiest Way To Live A Happier Life]] `22:50`
+- **Beoordeel jezelf als kok, niet op je ingrediënten.** — Ingrediënten zijn toeval; kokskills kun je je leven lang verbeteren en zijn het tegengif tegen wat je overkomt. — [[0142 - Matthew Hussey The Secret To Building A Perfect Relationship]] `33:20`
+- **Beheer verwachtingen en meet je werk niet alleen aan prijzen of nummer 1.** — Verwachtingen en vergelijking zijn dodelijk voor tevredenheid; je concurreert met je eigen succes. — [[0166 - James Bay Imposter Syndrome, Trauma & Controlling The Voice In Your Head]] `49:13`
+- **Vergelijk jezelf niet met anderen.** — Vergelijken en piekeren over onbelangrijke zaken haalt je uit het moment. — [[0250 - Jack Whitehall's Emotional Confession About His Dad, His Biggest Fear & H]] `35:23`
+- **Stop met vergelijken en kijk alleen naar wat jouw werk met jou en anderen doet.** — Competitie tussen kunstenaars is appels en peren. — [[0617 - How Do You Know When Your Art Is Actually Finished]] `34:10`
+
+## Inzichten
+- Maak je vergelijkingscontext kleiner en gezonder: sociale media laten je vergelijken met miljarden mensen die zichzelf filteren; ontvolg toxische accounts. — [[0077 - Elizabeth Day Opens Up About Heartbreak, Miscarriage & Failure]] `09:54`
+- Bartlett herkent het patroon: een negatieve reactie temidden van duizend positieve kan 48 uur lang angstig maken. Zijn conclusie is dat we niet geleerd hebben sociale media bewust te gebruiken en daardoor slachtoffer worden van het algoritme dat vergelijking aanzet. — [[0077 - Elizabeth Day Opens Up About Heartbreak, Miscarriage & Failure]] `16:03`
+- Veel mensen voelen zich mislukt in hun twintigers door vergelijking met gefilterde levens en omdat er geen examen is dat bewijst dat je een goede volwassene bent; je twintigers zijn een decennium van overgang en ontdekken, en hoe ouder je wordt hoe beter je weet wat je wilt. — [[0077 - Elizabeth Day Opens Up About Heartbreak, Miscarriage & Failure]] `1:08:49`
+- Social media heeft goede kanten (ideeën verspreiden zich snel, bijvoorbeeld LGBTQ-rechten, misstanden zichtbaar maken) en slechte kanten (Instagram creëert het gevoel dat je niet goed genoeg bent, omdat de algoritmes de mooiste mensen met het beste leven tonen). — [[0084 - World Leading Mindset Expert How To Reach Your Full Potential - Matthew S]] `50:44`
+- Waarde ontstaat door contrast: een middelste tv in een winkel lijkt de goede keuze naast een te dure en een te goedkope; op Instagram is iedereen een miljard-persoons vergelijkingsmaatstaf. Instagram scoorde in een onderzoek naar sociale platforms het slechtst voor de mentale gezondheid van jongeren. ⚠️ — [[0084 - World Leading Mindset Expert How To Reach Your Full Potential - Matthew S]] `53:48`
+- Het is in de twintiger jaren normaal je mislukt te voelen: het is een decennium van overgang door vergelijking op Instagram, het einde van het examen-en-beloning-systeem en druk op carrière, huur en relaties. Je weet jezelf beter naarmate je ouder wordt en er komen meer kansen na je twintigste. — [[0104 - Life Changing Lessons From 100 Of The World’s Greatest Minds]] `15:00`
+- Op sociale media vergelijk je je zelfs met je eigen opgepoetste profiel; je kunt jaloers worden op jezelf. Vergelijken is de dief van vreugde. — [[0106 - Jimmy Carr The Easiest Way To Live A Happier Life]] `20:17`
+- Geluk is verwachtingen die worden overtroffen: daarom is oudejaarsavond vaak teleurstellend en een gewone dinsdag soms geweldig. Verlaag je verwachtingen en kijk minder naar andermans vakantiefoto's. — [[0106 - Jimmy Carr The Easiest Way To Live A Happier Life]] `1:00:39`
+- Een hongerig ego leidt tot constante vergelijking, en wat je bereikt geeft na de eerste hoogte een gevoel van ontkoppeling, vergelijkbaar met een drugsfix. — [[0142 - Matthew Hussey The Secret To Building A Perfect Relationship]] `12:00`
+- De 'Chopped'-analogie: je wordt beoordeeld op wat je maakt van je ingrediënten, niet op de ingrediënten. Het leven gaat niet over ingrediënten (omstandigheden, ouders, talenten) maar over de kok. — [[0142 - Matthew Hussey The Secret To Building A Perfect Relationship]] `32:49`
+- Vergelijken met andermans ingrediënten (de ribeye) vergiftigt prestatie en overtuiging; trots zijn op wat je met 'kelp jerky' maakt is een ander spel. — [[0142 - Matthew Hussey The Secret To Building A Perfect Relationship]] `35:25`
+- Sociale media veroorzaken angst door feedback op je prestaties en door de vergelijking die je zelf opzoekt; ons brein is ontworpen voor een stam van ongeveer 20 mensen, niet voor miljarden. We zijn 'zowel de roep als de echo': wat we zeggen en wat anderen ons erover vertellen. — [[0146 - Tom Bilyeu From Broke & Sleeping On The Floor To A $1 Billion Business]] `17:05`
+- Als kind wilde hij de beste zijn in rennen en tekenen; hij vermoedt dat hij daarmee 'bewijs' wilde verzamelen om zijn vrije tijd te mogen opeisen. Zo'n 'beste zijn' is gevaarlijk terrein omdat het afhangt van wat een ander als beste bestempelt. — [[0166 - James Bay Imposter Syndrome, Trauma & Controlling The Voice In Your Head]] `15:32`
+- Na het debuut dacht hij dat zijn plicht was met iets totaal nieuws te komen; sommige fans haakten af bij het tweede album. Zijn verwachting dat hij het succes kon herhalen met een verrassing was naief. — [[0166 - James Bay Imposter Syndrome, Trauma & Controlling The Voice In Your Head]] `46:37`
+- Het psychologische probleem is dat je moet concurreren met je eigen succes. Als je hem als beginner had verteld dat zijn tweede album op nummer 2 zou eindigen, was hij blij geweest; verwachtingen zijn de killer van geluk. — [[0166 - James Bay Imposter Syndrome, Trauma & Controlling The Voice In Your Head]] `49:13`
+- Wat hij zoekt in muziek is connectie met fans en collega's; hij laat liever met mensen groeien dan wisselende werkrelaties. Het nummer 1-streven is een vergelijkingsmaat en zegt niets over de waarde. — [[0166 - James Bay Imposter Syndrome, Trauma & Controlling The Voice In Your Head]] `1:14:42`
+- Prijzen zoals de Grammy's zijn verleidelijk om je aan op te hangen; Bowie won er maar een voor een videoclip en toch betekende hij alles. Muziek is veel meer dan die dingen. — [[0166 - James Bay Imposter Syndrome, Trauma & Controlling The Voice In Your Head]] `1:17:15`
+- Vergelijken met anderen is het slechtste wat je kunt doen; Whitehall overweegt al zijn social media te verwijderen voor zijn mentale welzijn. — [[0250 - Jack Whitehall's Emotional Confession About His Dad, His Biggest Fear & H]] `35:23`
+- Vergelijken is appels en peren: Michael Jackson is beter in Michael Jackson, Prince in Prince. Wie wat je het liefst hoort is aan jou; competitie tussen kunstenaars is een rare gedachte. — [[0617 - How Do You Know When Your Art Is Actually Finished]] `34:10`
+
+## Verwant
+[[Resilience]], [[Mental health]], [[Identity]], [[Personal responsibility]], [[Vulnerability]], [[Social media]], [[Failure]], [[Confidence]], [[Growth mindset]], [[Creativity]], [[Cancel culture]], [[Communication]], [[Hedonic adaptation]], [[Intrinsic motivation]], [[Motivation]]

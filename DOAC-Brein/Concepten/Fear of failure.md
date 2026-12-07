@@ -1,0 +1,61 @@
+---
+type: concept
+afleveringen: 14
+---
+# Fear of failure
+
+*Komt voor in 14 aflevering(en).*
+
+## Hoe gasten het zien
+- Hij gebruikt pessimisme bewust om zichzelf scherp te houden en tegenslagen voor te zijn. — [[0059 - Eddie Hearn on Selling Matchroom For 5 Billion]]
+- Rio vraagt zich bij nieuwe stappen af wat het ergste is dat kan gebeuren; als het geen gezondheidsrisico is, probeert hij het. — [[0076 - Rio Ferdinand Reveals The Training Ground & Dressing Room Secrets That Ma]]
+- Het is eigenlijk angst om de gevolgen van falen niet aan te kunnen; die gevolgen kun je benoemen en plannen. — [[0096 - How To Take Full Control Of Your Mind Prof. Steve Peters, The Chimp Parad]]
+- Wie bang is fouten te maken gaat het niet doen; hoe je met falen omgaat bepaalt of je verder kunt. — [[0097 - Moonpig Founder How I Built A $150 Million Business WITHOUT Sacrifice Nic]]
+- Brailsfords eigen drijfveer is falen vermijden; het negatieve gevoel van verliezen is veel sterker dan de positieve van winnen. — [[0115 - The “Winning Expert” How To Become The Best You Can Be Sir David Brailsfo]]
+- Elke dag overwegen om te stoppen in de beginjaren van een organisatie. — [[0153 - How I Raised $700 Million Charity Water Founder]]
+- Angst iets te verliezen dreef haar prestaties; ze durfde het succes niet te voelen. — [[0182 - Alex Scott I’ve Never Told The FULL Truth About My Past]]
+- Gezonde angst om zijn plek te verliezen hield hem scherp; hij ziet het als tegengif tegen zelfgenoegzaamheid. — [[0206 - Jamie Carragher The Untold Story of Liverpool Legend That Pushed Himself]]
+- Angst voor tekortschieten drijft sterker dan verlangen naar succes (rat-met-kat-voorbeeld) maar is giftige brandstof. — [[0237 - Chris Williamson The Shocking New Research On Why Men And Women Are No Lo]]
+- Lampard noemt faalangst een sterke drijfveer voor zijn werkethiek, maar ook iets dat hem dingen laat vermijden waar hij kans heeft te falen. — [[0263 - Frank Lampard Finally Speaks Out About What REALLY Happened At Chelsea (E]]
+- Veel mensen zijn bangerder voor falen dan voor succes en praten zich daardoor van beginnen af. — [[0285 - Spotify Founder “Spotify Was A Stupid Idea!” How A 23 Year Old Shy, Under]]
+- Zijn zelfvertrouwen kwam deels uit angst om te falen; hij had geen plan B en wist dat kansen beperkt zijn. — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]]
+
+## Advies
+- **Probeer nieuwe dingen en vraag jezelf wat het ergste is dat kan gebeuren.** — Wie zijn ego beschermt blijft steken; falen is minder erg dan nooit proberen. — [[0076 - Rio Ferdinand Reveals The Training Ground & Dressing Room Secrets That Ma]] `05:40`
+- **Herformuleer 'angst voor falen' naar 'angst om de gevolgen niet aan te kunnen'.** — Faalangst zelf is niet te veranderen; de gevolgen wel te beheersen. — [[0096 - How To Take Full Control Of Your Mind Prof. Steve Peters, The Chimp Parad]] `1:10:44`
+- **Als je in een veilige baan zit die je ongelukkig maakt, durf dan weg te gaan zonder alternatief als je weet dat je niet meer volledig aanwezig kunt zijn.** — Blijven uit angst was oneerlijk tegenover zichzelf en haar team; ze vroeg zich af wat als het wel lukt. — [[0182 - Alex Scott I’ve Never Told The FULL Truth About My Past]] `55:40`
+- **Doe veel voorbereidend werk om vertrouwen te kweken, en spring dan.** — Na commitment komt het leren razendsnel; je weet nooit alles van tevoren. — [[0189 - Whoop Founder How I Built A $3.6 BILLION Company & BEAT Apple! Will Ahmed]] `13:38`
+- **Hou gezonde angst vast dat iemand je plaats inneemt, zonder dat het je verlamt.** — Het is het tegengestelde van zelfgenoegzaamheid; Ferguson raadde dit aan Rodgers aan. — [[0206 - Jamie Carragher The Untold Story of Liverpool Legend That Pushed Himself]] `1:15:23`
+
+## Inzichten
+- Hij gebruikt pessimisme als truc: hij verwacht problemen en bagatelliseert successen ('dat is niets') om scherp en gedreven te blijven en niet achterover te leunen. — [[0059 - Eddie Hearn on Selling Matchroom For 5 Billion]] `15:33`
+- Zeg op de weg omhoog ja tegen alles; bij de top mag je nee gaan zeggen. Rio vraagt zich bij nieuwe dingen af wat het ergste is dat kan gebeuren, zolang het geen gezondheidsprobleem is. — [[0076 - Rio Ferdinand Reveals The Training Ground & Dressing Room Secrets That Ma]] `05:09`
+- Mensen die zich niet kwetsbaar durven op te stellen (ego, trots, 'macho') blijven steken. Nieuwe dingen proberen betekent dat je jezelf blootstelt aan kritiek en falen, en Rio is daar niet bang voor. — [[0076 - Rio Ferdinand Reveals The Training Ground & Dressing Room Secrets That Ma]] `06:11`
+- Hij is bang voor falen door zijn jeugd (vijf scholen, drie universiteiten, acht keer rijexamen) en zoekt falen daarom bewust op om minder bang te worden; zelfs na de Everest werd het verwachtte succes soms gezien als vanzelfsprekend. — [[0081 - Ben Fogle - Overcoming My Lifelong Battle With Self-doubt]] `25:24`
+- 'Angst voor falen' bestaat niet; het is de angst om de gevolgen van falen niet aan te kunnen. Dat laatste is aan te pakken door gevolgen te benoemen en een plan te maken ('ik kan het aan'), waarna de angst voor niet slagen verdwijnt. ⚠️ — [[0096 - How To Take Full Control Of Your Mind Prof. Steve Peters, The Chimp Parad]] `1:10:13`
+- Faalangst komt voort uit de angst om ooit een fout te maken. Een skiër die bang is te vallen wordt nooit goed. Falen was voor Nick overleefbaar omdat hij met niets begon. — [[0097 - Moonpig Founder How I Built A $150 Million Business WITHOUT Sacrifice Nic]] `04:42`
+- De vrienden met mislukte bedrijven die hij het meest bewondert, zijn degenen die hun aanpak voor de volgende stap aanpassen in plaats van te blijven piekeren. Je eigen houding tegenover falen telt. — [[0097 - Moonpig Founder How I Built A $150 Million Business WITHOUT Sacrifice Nic]] `05:14`
+- Een vonkje drive kun je opblazen tot vuur, maar je kunt het ook per ongeluk of bewust uitdoven. Vermijden (van falen) is ook een sterke motivator, soms sterker dan het positieve van winnen. — [[0115 - The “Winning Expert” How To Become The Best You Can Be Sir David Brailsfo]] `22:50`
+- Brailsfords prijs van obsessie: 220 dagen per jaar op races, weinig tijd met zijn dochter, en nauwelijks echte vakantie. — [[0115 - The “Winning Expert” How To Become The Best You Can Be Sir David Brailsfo]] `1:08:26`
+- Voor winnen is voor hem de positieve emotie klein maar de negatieve van verliezen enorm; na de Tour van 2014 durfde hij zijn tuin niet uit en belde Steve Peters. — [[0115 - The “Winning Expert” How To Become The Best You Can Be Sir David Brailsfo]] `1:30:37`
+- Hij beschrijft een dichotomie tussen hart (waanzinnige ambities) en hoofd (de details van het uitvoeren), gedreven door niet willen falen. — [[0115 - The “Winning Expert” How To Become The Best You Can Be Sir David Brailsfo]] `1:31:39`
+- In de beginjaren overwoog hij elke dag te stoppen: zonder gefinancierde overhead helpt succes bij het publiek niet. — [[0153 - How I Raised $700 Million Charity Water Founder]] `56:29`
+- Haar voetbalsucces kwam voort uit angst om iets kwijt te raken: voetbal was haar thuis en ontsnapping, ze speelde elke wedstrijd met de angst dat het haar laatste kon zijn en wilde bewijzen dat mensen haar konden geloven. — [[0182 - Alex Scott I’ve Never Told The FULL Truth About My Past]] `46:50`
+- Ze liet een tweejarig contract bij Arsenal liggen zonder alternatief, omdat ze wist dat ze er ongelukkig van werd en haar team tekort zou doen; haar vraag was niet wat als het mislukt maar wat als het lukt. — [[0182 - Alex Scott I’ve Never Told The FULL Truth About My Past]] `55:08`
+- Ze kan haar succes moeilijk innemen: bang dat het kan worden afgenomen, altijd beter willen worden en nooit stilstaan; ze zou haar 18-jarige zelf zeggen dat het goed komt en meer in het nu te zijn. — [[0182 - Alex Scott I’ve Never Told The FULL Truth About My Past]] `1:18:30`
+- Steven: wie uit moeilijke omstandigheden komt leeft in overlevingsmodus en stelt geluk uit omdat hij alleen probeert vast te houden; Alex vreest ook stilstaan. — [[0182 - Alex Scott I’ve Never Told The FULL Truth About My Past]] `1:23:10`
+- Hij deed veel voorbereidend werk (twee jaar fysiologieonderzoek, businessplannen) om het vertrouwen te krijgen om te starten. Een MIT-professor stelde de vraag of het een paper of een bedrijf was. Veel is pas te leren nadat je commit; de leercurve versnelt dan sterk. — [[0189 - Whoop Founder How I Built A $3.6 BILLION Company & BEAT Apple! Will Ahmed]] `12:36`
+- Het gevoel dat hij niet volledig gewaardeerd werd (hij was geen Gerrard of Fowler, maar een slow burner) gaf hem de hele loopbaan iets te bewijzen en dwong hem harder te werken. — [[0206 - Jamie Carragher The Untold Story of Liverpool Legend That Pushed Himself]] `1:14:21`
+- Alex Ferguson schreef Brendan Rodgers na promotie: verlies nooit je angst. Carragher herkent dat: gezonde angst dat iemand je plek inneemt houdt je scherp en is het tegendeel van zelfgenoegzaamheid, zolang het je niet verlamt. — [[0206 - Jamie Carragher The Untold Story of Liverpool Legend That Pushed Himself]] `1:15:23`
+- Veel hyper-succesvolle mensen worden gedreven door een gevoel van tekortschieten, niet door evenwichtig verlangen naar succes. Williamson noemt een studie van topCEO's met drie kenmerken: een verlammend gevoel van ontoereikendheid, een superioriteitscomplex en maniakale focus. ⚠️ — [[0237 - Chris Williamson The Shocking New Research On Why Men And Women Are No Lo]] `11:00`
+- Rattenvoorbeeld (via Peterson): een rat trekt harder wanneer er ook een kat achter hem ruikt dan wanneer alleen kaas voor hem hangt. Wegrennen van iets dat je vreest geeft meer trekkracht dan toelopen op iets wat je wilt. ⚠️ — [[0237 - Chris Williamson The Shocking New Research On Why Men And Women Are No Lo]] `11:56`
+- Kinderen die door ouders worden geprezen bij winst en bekritiseerd bij falen, kunnen opgroeien met het idee dat ze alleen liefde waard zijn als ze winnen. Dan vrees je een verliezer te zijn meer dan je een winnaar wilt zijn; winnen werkt als een verdoving voor onzekerheid. — [[0237 - Chris Williamson The Shocking New Research On Why Men And Women Are No Lo]] `13:00`
+- Je kunt de angstgedreven motor afbouwen, maar het kost drive, omdat de rat die ergens voor wegrent harder trekt. De prijs voor extreem succes is vaak je relaties en gezondheid, zoals het voorbeeld van strongman Eddie Hall dat zonder winst 'dood, alleen en zonder band met zijn kind' zou zijn geweest. — [[0237 - Chris Williamson The Shocking New Research On Why Men And Women Are No Lo]] `14:29`
+- Williamson verving een giftige drijfveer (geld, zaken groter maken) door nieuwsgierigheid, die sterker is dan angst voor falen en schaalbaar. Zo verloor hij geen drive. — [[0237 - Chris Williamson The Shocking New Research On Why Men And Women Are No Lo]] `21:12`
+- Je spijt van 10 jaar geleden is waarschijnlijk dezelfde als nu, omdat jij de gemeenschappelijke noemer bent in al je ervaringen. Voor Williamson is de ambient spijt: te weinig risico durven nemen vanwege angst en schaarsteverstand. — [[0237 - Chris Williamson The Shocking New Research On Why Men And Women Are No Lo]] `1:57:03`
+- Faalangst kan een krachtige motor zijn voor prestatie, mits gecombineerd met nederigheid. De keerzijde: je doet dingen niet omdat je bang bent te falen (zijn voorbeeld: paddleboarden op vakantie). — [[0263 - Frank Lampard Finally Speaks Out About What REALLY Happened At Chelsea (E]] `13:55`
+- Hoger mikken kost ongeveer evenveel inspanning als net iets hoger mikken dan nu, dus je kunt net zo goed groter proberen. Veel mensen houden zich in uit angst voor falen, niet uit angst voor succes. — [[0285 - Spotify Founder “Spotify Was A Stupid Idea!” How A 23 Year Old Shy, Under]] `10:29`
+- Zelfvertrouwen is niet hetzelfde als afwezigheid van angst: hij had een overweldigende angst om te falen, geen plan B en wist dat kansen beperkt zijn. — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]] `1:31:37`
+
+## Verwant
+[[Resilience]], [[Leadership]], [[Social media]], [[Identity]], [[Communication]], [[Anxiety]], [[Work-life balance]], [[Success]], [[Self-awareness]], [[Parenting]], [[Grief]], [[Alcohol]], [[Motivation]], [[Relationships]], [[Decision making]]

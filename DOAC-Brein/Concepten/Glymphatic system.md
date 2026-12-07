@@ -1,0 +1,32 @@
+---
+type: concept
+afleveringen: 5
+---
+# Glymphatic system
+
+*Komt voor in 5 aflevering(en).*
+
+## Hoe gasten het zien
+- Reinigingssysteem van het brein dat vooral tijdens diepe slaap beta-amyloïd en tau wegspoelt. — [[0228 - Matthew Walker The World’s No.1 Sleep Expert (The 6 Sleep Hacks You NEED!]]
+- Systeem dat tijdens de slaap afvalstoffen als tau en amyloid uit de hersenen spoelt; dit duurt 7 tot 8 uur. — [[0284 - No.1 Neuroscientist Why You Should Always Look Into Someone’s Left Eye! &]]
+- Het afvalsysteem van de hersenen dat tijdens slaap opent en afvalstoffen zoals bèta-amyloïd wegspoelt. — [[0294 - The ADHD Doctor “I’ve Scanned 250,000 Brains” You (Steven Bartlett) Have]]
+- Afvalafvoer van de hersenen tijdens slaap; verbeterd door op de zij liggen met hoofd licht verhoogd, en door korte meditatie. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]]
+- Afvalverwijderingssysteem van de hersenen, actief tijdens diepe slaap en volgens nieuw onderzoek ook bij beweging. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]]
+
+## Advies
+- **Slaap 8 uur en 15 minuten en lig 8 tot 9 uur in bed.** — Hersenreiniging en geheugen vragen 7 tot 8 uur slaap; te veel slaap drukt de stemming. — [[0284 - No.1 Neuroscientist Why You Should Always Look Into Someone’s Left Eye! &]] `25:00`
+- **Draai je naar je zij als je wakker wordt in de nacht.** — Het is volgens haar de beste houding voor de hersenreiniging door de nekvaten. — [[0284 - No.1 Neuroscientist Why You Should Always Look Into Someone’s Left Eye! &]] `27:07`
+- **Begin de dag met 10 ademhalingen meditatie.** — Test of je jezelf kunt organiseren; ook korte meditatie verhoogt glymfatische klaring. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `1:58:33`
+- **Slaap op je zij met je hoofd licht verhoogd.** — Verbetert mogelijk de glymfatische klaring en vermindert zwelling onder de ogen. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `1:55:24`
+- **Zorg voor kwalitatief herstellende slaap en meet die.** — Slaap consolideert geheugen, ruimt afval op, houdt insuline gezond; één slechte nacht verzwakt beslissingen en amyloidruiming. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `35:09`
+
+## Inzichten
+- Slaap herstelt het immuunsysteem, regelt bloedsuiker, eetlusthormonen en geslachtshormonen, verankert herinneringen, vermindert angst en emotionele last en spoelt Alzheimer-eiwitten uit de hersenen. — [[0228 - Matthew Walker The World’s No.1 Sleep Expert (The 6 Sleep Hacks You NEED!]] `11:19`
+- Het glymfatische systeem (ontdekt door Maiken Nedergaard) spoelt tijdens diepe non-REM-slaap afvalstoffen weg, waaronder amyloïd en tau; steeds slechter slapen werkt als samengestelde rente op een lening. — [[0228 - Matthew Walker The World’s No.1 Sleep Expert (The 6 Sleep Hacks You NEED!]] `1:35:31`
+- Het glymfatisch systeem spoelt tijdens de slaap giftige eiwitten (tau, amyloid) uit het brein. Dat vraagt 7 tot 8 uur slaap, en een zijligging is gunstiger dan rug- of buikligging. — [[0284 - No.1 Neuroscientist Why You Should Always Look Into Someone’s Left Eye! &]] `25:31`
+- Slaap opent het glymfatisch systeem dat het brein schoonspoelt, ook van bèta-amyloïd (eiwit dat het Alzheimerrisico verhoogt). Wie weinig slaapt loopt rond met een 'vies' brein. — [[0294 - The ADHD Doctor “I’ve Scanned 250,000 Brains” You (Steven Bartlett) Have]] `1:15:05`
+- Tijdens slaap spoelt het glymfatische systeem afval uit het brein; dit kan iets verbeteren door op de zij te slapen met licht verhoogd hoofd; 20 minuten meditatie overdag kan glymfatische klaring geven waardoor regelmatige mediteerders mogelijk een uur minder slaap nodig hebben. ⚠️ — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `1:54:52`
+- Herstellende slaap consolideert herinneringen (REM), activeert het glymfatisch systeem als 'straatvegers' van de hersenen (vooral in diepe slaap, later in de nacht, bij hem rond uur 5,5), verbetert insuline en vermindert ontsteking; zelfs één slechte nacht verstoort insuline, bloedsuiker en besluitvorming. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `35:09`
+
+## Verwant
+[[Sleep]], [[Caffeine]], [[Alcohol]], [[Cortisol]], [[Heart rate variability]], [[Omega-3]], [[Prefrontal cortex]], [[Adenosine]], [[Melatonin]], [[Meditation]], [[Circadian rhythm]], [[Insulin resistance]], [[Trauma]], [[Alzheimer's disease]], [[Obesity]]

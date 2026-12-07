@@ -1,0 +1,63 @@
+---
+type: concept
+afleveringen: 8
+---
+# Strengths
+
+*Komt voor in 8 aflevering(en).*
+
+## Hoe gasten het zien
+- Beter worden door je sterke punten te begrijpen en uit te bouwen in plaats van zwaktes te repareren. — [[0062 - World Leading Psychologist How to Succeed in Life & Work - Jamil Qureshi]]
+- Je eigen sterktes kennen en bewijzen kunnen; belangrijker voor prestatie op het kritieke moment dan focussen op zwaktes. — [[0066 - I Won 11 World Titles Because They Said I Couldn't - Anna Hemmings MBE]]
+- Beter worden door sterke punten uit te bouwen in plaats van zwakke te repareren. — [[0104 - Life Changing Lessons From 100 Of The World’s Greatest Minds]]
+- Focus op sterktes eerst, later pak je zwaktes aan. — [[0112 - Gymshark CEO How I Built A $1.5 Billion Business At 19 Ben Francis]]
+- Zet in op waar je goed in bent en blij van wordt in plaats van je zwaktes te verbeteren. — [[0118 - Rochelle Humes Learning To Be At Peace With Uncertainty]]
+- Een sterkte is een activiteit die je versterkt: je leunt ernaartoe, de tijd vliegt en je voelt je daarna authentiek, los van of je er goed in bent. — [[0140 - How To Find Ultimate Fulfilment At Work Marcus Buckingham]]
+
+## Advies
+- **Werk aan je sterke punten in plaats van je zwaktes.** — Teams die een zwakte probeerden te versterken verzwakten hun sterkte. — [[0062 - World Leading Psychologist How to Succeed in Life & Work - Jamil Qureshi]] `17:31`
+- **Pak een beperkende overtuiging aan door haar nut te onderzoeken.** — Ze dient je zelden; een nieuwe overtuiging past beter. — [[0066 - I Won 11 World Titles Because They Said I Couldn't - Anna Hemmings MBE]] `21:22`
+- **Roep bewust succeservaringen op voor een uitdagende situatie.** — Je geheugen kiest anders vaak de mislukkingen en dat voedt twijfel; eigenschappen zijn overdraagbaar. — [[0066 - I Won 11 World Titles Because They Said I Couldn't - Anna Hemmings MBE]] `23:28`
+- **Bouw je zelfbeeld op onzichtbare eigenschappen en niet alleen op prestaties.** — Een zelfbeeld gebaseerd op trofeeën is fragiel. — [[0066 - I Won 11 World Titles Because They Said I Couldn't - Anna Hemmings MBE]] `28:05`
+- **Heb je sterktes paraat in een beslissend moment.** — Focus op zwaktes maakt je zelfvertrouwen fragiel. — [[0066 - I Won 11 World Titles Because They Said I Couldn't - Anna Hemmings MBE]] `28:36`
+- **Bouw je sterke punten uit in plaats van je zwakke te repareren.** — Zwakheden versterken kan de sterkte verzwakken. — [[0104 - Life Changing Lessons From 100 Of The World’s Greatest Minds]] `06:11`
+- **Focus eerst op je sterktes en pak daarna je zwaktes aan.** — Je wordt eerst comfortabel in wat je goed kunt en bouwt dan verder. — [[0112 - Gymshark CEO How I Built A $1.5 Billion Business At 19 Ben Francis]] `18:33`
+- **Zet in op waar je goed in bent en blij van wordt.** — Je voelt wat past en bent daar beter in; dit sluit aan bij andere gasten. — [[0118 - Rochelle Humes Learning To Be At Peace With Uncertainty]] `42:42`
+- **Draag een week lang een blocnote met twee kolommen 'loved it' en 'loathed it'.** — Zo vind je je rode draden. Twee weken zonder rode draad betekent een liefdeloze baan. — [[0140 - How To Find Ultimate Fulfilment At Work Marcus Buckingham]] `1:03:24`
+- **Schrijf een liefdesbriefje aan jezelf: 'Ik hou ervan als ik ...'.** — Veel volwassenen kunnen niet articuleren wat ze liefhebben; een werkwoord maakt het concreet. — [[0140 - How To Find Ultimate Fulfilment At Work Marcus Buckingham]] `1:07:30`
+- **Weef dagelijks rode draden in je werk.** — Niet aandacht gegeven verdwijnt; zo maak je je baan op maat. — [[0140 - How To Find Ultimate Fulfilment At Work Marcus Buckingham]] `1:09:02`
+- **Leer kinderen jong hun eigen emoties en wat hen energie geeft benoemen.** — Kinderen hebben meer taal voor meetkunde dan voor wat hen energie geeft. — [[0140 - How To Find Ultimate Fulfilment At Work Marcus Buckingham]] `1:12:08`
+- **Leer je sterktes kennen door anderen te vragen.** — Je bent zelf niet de beste rechter van jezelf. — [[0169 - VP Of Meta Running A Trillion Dollar Business With An Incurable Illness N]] `1:27:23`
+- **Focus op de sterktes van je kind, niet op zwaktes.** — Conformeren aan school is niet hetzelfde als succes; zijn zoon bouwde een succesvol bedrijf zonder goede student te zijn. — [[0241 - Stress Is Hurting You! 5 Proven Steps To Reverse Its Effects Deepak Chopr]] `01:05:07`
+
+## Inzichten
+- Topprestatie komt uit het uitbouwen van sterke punten, niet uit het repareren van zwaktes; teams hebben zelfs hun sterkte verzwakt door een zwakte te willen versterken. — [[0062 - World Leading Psychologist How to Succeed in Life & Work - Jamil Qureshi]] `17:31`
+- Beperkende overtuigingen pak je aan door te vragen hoe ze je nu dienen en hoe niet (pro's en con's), niet waar ze vandaan komen. Daarna formuleer je een nuttiger overtuiging die past bij je sterktes. — [[0066 - I Won 11 World Titles Because They Said I Couldn't - Anna Hemmings MBE]] `20:50`
+- Veel mensen schrijven successen toe aan toeval (het weer, het team). Door uit te pluizen welke rol jij speelde en welke eigenschappen daarvoor nodig waren, bouw je een overdraagbare lijst van sterktes. — [[0066 - I Won 11 World Titles Because They Said I Couldn't - Anna Hemmings MBE]] `24:00`
+- Zelfvertrouwen en zelfbeeld die alleen op tastbare resultaten (trofeeën, cijfers, prijzen) rusten, zijn fragiel omdat je jezelf steeds met anderen en de maatschappij vergelijkt. Onzichtbare eigenschappen zijn overdraagbaar naar andere domeinen en kan niemand afnemen. — [[0066 - I Won 11 World Titles Because They Said I Couldn't - Anna Hemmings MBE]] `26:04`
+- Zwaktes moet je kennen, maar op de startlijn moet je je sterktes paraat hebben; wie dan op zijn zwaktes focust heeft een fragiel zelfvertrouwen en presteert minder. — [[0066 - I Won 11 World Titles Because They Said I Couldn't - Anna Hemmings MBE]] `28:36`
+- Anna's definitie van een weerbare leider: heeft vertrouwen in wie hij is en wat hij doet, kent sterktes en ontwikkelpunten en vindt een manier om terug te veren en kansen te creëren. — [[0066 - I Won 11 World Titles Because They Said I Couldn't - Anna Hemmings MBE]] `1:06:25`
+- Superprestaties ontstaan vaker door sterke punten uit te bouwen dan door zwakke punten te repareren; teams hebben hun sterkte verzwakt door te proberen een zwakte te versterken. ⚠️ — [[0104 - Life Changing Lessons From 100 Of The World’s Greatest Minds]] `06:11`
+- Rond 2015 maakte Ben een lijst van wat hij goed en slecht kon. Hij koos eerst drie of vier jaar voor zijn sterktes en pakte daarna zijn zwaktes aan, zoals publiek spreken en mensen managen. — [[0112 - Gymshark CEO How I Built A $1.5 Billion Business At 19 Ben Francis]] `18:33`
+- Een 360-rapport bevat ook sterktes (er stond een lijst van 316 in), maar mensen lezen alleen de zwaktes. Zijn sterktes waren creativiteit, product, merk, marketing en kennis van klant en industrie. — [[0112 - Gymshark CEO How I Built A $1.5 Billion Business At 19 Ben Francis]] `25:18`
+- Naar aanleiding van een video van Gary Vaynerchuk koos Ben ervoor zich op zijn sterktes te richten en gaf hij finance, operations en management weg. Steve werd ceo; dat was hartverscheurend maar motiverend. — [[0112 - Gymshark CEO How I Built A $1.5 Billion Business At 19 Ben Francis]] `25:48`
+- Focus op je sterke punten: ze weet dat ze geen actrice of soloartiest is en kiest media en televisie als iets waar ze goed in is en passie voor heeft. — [[0118 - Rochelle Humes Learning To Be At Peace With Uncertainty]] `43:13`
+- Zijn stotter verdween toen hij zich voorstelde dat hij tot 400 mensen sprak terwijl hij maar met één sprak. Hij pathologiseerde zichzelf niet maar leunde in wat bij hem werkte: zijn brein werd warmer en vloeiender onder aandacht. — [[0140 - How To Find Ultimate Fulfilment At Work Marcus Buckingham]] `05:11`
+- Een volwassene heeft rond 18-19 jaar zo'n honderd biljoen synapsen die ons uniek maken. Groei betekent niet je brein herbedraden maar een scherpere versie van jezelf worden: je groeit vooral waar je al het meeste hebt. ⚠️ — [[0140 - How To Find Ultimate Fulfilment At Work Marcus Buckingham]] `06:45`
+- Een sterkte is geen wat je goed kunt maar wat je versterkt. Veel mensen zijn goed in dingen die ze haten; zo'n activiteit is een zwakte omdat je er leeg van wordt, hoe goed je er ook in bent. — [[0140 - How To Find Ultimate Fulfilment At Work Marcus Buckingham]] `12:28`
+- Jij bent de beste rechter over je sterktes en zwaktes: anderen oordelen over je prestaties, maar niemand kan zeggen dat jij iets niet leuk vindt. — [[0140 - How To Find Ultimate Fulfilment At Work Marcus Buckingham]] `14:01`
+- De beste mensen in elk beroep houden niet van alles, maar vinden liefde in onderdelen van hun werk. Het cliché 'doe wat je liefhebt en je werkt nooit meer' is niet door data gedekt. — [[0140 - How To Find Ultimate Fulfilment At Work Marcus Buckingham]] `56:09`
+- Competentie kan een duivelse valstrik zijn: je krijgt een A en haat het werk. Het 'wat' (je dagelijkse activiteiten) wint het van het 'wie' en het 'waarom'. — [[0140 - How To Find Ultimate Fulfilment At Work Marcus Buckingham]] `1:01:50`
+- Ongeveer 73 procent van de Amerikanen zegt vrijheid te hebben om hun werk aan zichzelf aan te passen, maar slechts 18 procent gebruikt dagelijks zijn sterktes. Dat noemt hij een attitude-gedrag-inconsistentie. — [[0140 - How To Find Ultimate Fulfilment At Work Marcus Buckingham]] `1:11:05`
+- Zijn eigen voorbeeld: zijn neiging ideeën meteen af te wijzen ziet zijn verloofde als onderdeel van zijn grondigheid, niet als schurk. Je kunt niet houden van wat je niet ziet; echt gezien worden is verleidelijk. — [[0140 - How To Find Ultimate Fulfilment At Work Marcus Buckingham]] `1:32:19`
+- Je kernkracht vinden begint bij wat je leuk vindt en waar je intrinsiek goed in bent; je bent zelf niet de beste rechter, dus vraag familie, vrienden en collega's naar je sterke en zwakke punten. — [[0169 - VP Of Meta Running A Trillion Dollar Business With An Incurable Illness N]] `1:26:53`
+- Zijn zoon werd geen goede student maar bouwde met strikt eigen interesses een sportbedrijf en stripbedrijf op (Religion of Sports met Tom Brady, vijf Emmys); focus op sterktes dus, niet op zwaktes. — [[0241 - Stress Is Hurting You! 5 Proven Steps To Reverse Its Effects Deepak Chopr]] `01:04:35`
+
+## Protocollen
+- **Beperkende overtuiging ombouwen**: Benoem de beperkende overtuiging (bijvoorbeeld 'ik ben niet goed in verkopen') → Onderzoek hoe de overtuiging je nu dient en hoe niet (pro's en con's), niet waar hij vandaan komt → Zoek je sterktes en het bewijs ervoor → Formuleer een nieuwe, helpende overtuiging — [[0066 - I Won 11 World Titles Because They Said I Couldn't - Anna Hemmings MBE]] `20:50`
+- **Bank van successen opbouwen**: Maak een lijst van alle successen, ook uit andere situaties → Vraag per succes welke rol jij speelde in plaats van het toe te schrijven aan weer of team → Haal de eigenschappen en sterktes eruit die je daarvoor gebruikte → Roep die eigenschappen en herinneringen bewust op vóór een nieuwe uitdaging — [[0066 - I Won 11 World Titles Because They Said I Couldn't - Anna Hemmings MBE]] `23:28`
+- **Loved it / loathed it week**: Neem een week lang een blanco blocnote mee en trek een lijn in het midden: 'loved it' links, 'loathed it' rechts. → Schrijf alles links wat je naar je toe trekt, je zelf voor aanmeldt, waar de tijd vliegt en waarna je je compleet of authentiek voelt. → Schrijf rechts wat je uitstelt, doorschuift, waar de tijd kruipt en waar je leeg van raakt. → Is de linkerkant leeg, herhaal een tweede week; twee weken zonder rode draad betekent een liefdeloos baan. → Pas de lijst toe op je hele leven (hobby's, gezin, vrienden, geloof) als je werk niets oplevert. → Schrijf één 'ik hou ervan als ik ...' met een werkwoord. — [[0140 - How To Find Ultimate Fulfilment At Work Marcus Buckingham]] `1:03:24`
+- **Rode draden in je werk weven**: Word wakker en vraag: welke rode draden kan ik vandaag weven (misschien vijf)? → Kies later een dag die helemaal rood is. → Vraag om meer van dat werk voor meer klanten of collega's. → Leer de vaardigheid die erbij hoort (bijvoorbeeld software voor e-mails die mensen openen). → Als na zes maanden niets past, neem dan een grotere stap en laat je liefde je gids zijn. — [[0140 - How To Find Ultimate Fulfilment At Work Marcus Buckingham]] `1:09:02`
+
+## Verwant
+[[Resilience]], [[Failure]], [[Leadership]], [[Decision making]], [[Perspective]], [[Vulnerability]], [[Growth mindset]], [[Self-awareness]], [[Work-life balance]], [[Social media]], [[Relationships]], [[Parenting]], [[Communication]], [[Purpose]], [[Consistency]]

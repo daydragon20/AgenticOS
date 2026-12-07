@@ -1,0 +1,19 @@
+---
+type: concept
+afleveringen: 1
+---
+# Social responsibility
+
+*Komt voor in 1 aflevering(en).*
+
+## Hoe gasten het zien
+
+## Advies
+- **Spreek je alleen uit over onderwerpen waar je kennis van hebt.** — Uitspraken over zaken waar je niets van weet zijn gevaarlijk en onverstandig; influencers zijn geen alwetende bronnen. — [[0091 - Patricia Bright How She Made Her Millions]] `37:15`
+
+## Inzichten
+- Er is druk op influencers om over elk onderwerp een standpunt te hebben, terwijl ze geen deskundigen zijn; zich uitspreken over zaken waar je niets van weet is gevaarlijk. — [[0091 - Patricia Bright How She Made Her Millions]] `36:44`
+- Als je een afwijkend standpunt hebt word je afgestraft; Patricia en Steven worden als vertegenwoordiger van hun huidskleur verwacht te spreken, terwijl ze het zelf nog verwerken. — [[0091 - Patricia Bright How She Made Her Millions]] `37:49`
+
+## Verwant
+[[Scaling]], [[Personal branding]], [[Fear of loss]], [[Creator economy]], [[Therapy]], [[Role models]], [[Boundaries]], [[Marriage]], [[Immigrant mindset]], [[Consistency]], [[Intrinsic motivation]], [[Money psychology]], [[Gender bias]], [[Social media]], [[Authenticity]]

@@ -1,0 +1,67 @@
+---
+type: concept
+afleveringen: 9
+---
+# Menopause
+
+*Komt voor in 9 aflevering(en).*
+
+## Hoe gasten het zien
+- Perimenopauze gaf haar lage eigenwaarde, angst, hersenmist en minder plezier; ze herkende het pas door een gast in haar podcast. — [[0191 - Gabby Logan Opens Up About Her Heartbreaking Past]]
+- Overgang door oestrogeentekort die elk organisch systeem raakt; 75% heeft klachten en weinig vrouwen zijn erover geinformeerd. — [[0210 - Davina McCall “I was doing cocaine with my mum at 15!”]]
+- Hormoondaling beïnvloedt verlangen en genitale gezondheid, maar de houding tegenover seks bleek de grootste voorspeller van seks erna. — [[0247 - The No.1 Sex Expert How To Have Great Sex EVERY Time! (And Fix Bad Sex) -]]
+- Een jaar zonder menstruatie (gemiddeld ongeveer 52); daarna worden veel vrouwen stabieler en stressbestendiger. — [[0256 - The Miracle Doctor EVERYONE should start Fasting right now! (NEW SCIENCE)]]
+- Een periode van hormonale verandering (estrogeen) met veel onduidelijk advies en een gebrek aan onderzoek. — [[0304 - Mel Robbins Saying These 2 Words Will Fix Your Anxiety! The New Trick For]]
+- Definitie: één jaar na de laatste menstruatie (gemiddeld op 51), daarna begint de postmenopauze. — [[0308 - The No.1 Menopause Doctor They’re Lying To You About Menopause! Brand New]]
+- Estrogeen speelt een rol in creatinemetabolisme; creatine kan spier- en botverlies rond de overgang helpen vertragen. — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]]
+- Volgens Rubin een soort castratie-event: estrogeen zakt naar nul en dat raakt bot, brein, hart, blaas en seksuele gezondheid. — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]]
+- In perimenopauze verandert slaap, zoutregulatie en trainingsrespons; hormoontherapie vervangt leefstijl niet. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]]
+
+## Advies
+- **Neem klachten van een lichaam in de midlife serieus en onderzoek of hormonen een rol spelen.** — Zij voelde zich na HRT weer zichzelf. — [[0191 - Gabby Logan Opens Up About Her Heartbreaking Past]] `1:00:50`
+- **Neem lichamelijke verandering en vergeetachtigheid serieus en zoek een tweede mening als je huisarts het afdoet.** — Ze dacht gek te worden; de huisarts zei dat ze te jong was. — [[0210 - Davina McCall “I was doing cocaine with my mum at 15!”]] `1:24:25`
+- **Praat als man openhartig met je partner over haar mogelijke perimenopauze, zonder grappen.** — Een partner voelt zich aangevallen als je zegt dat er iets mis is; openheid maakt het verschil. — [[0210 - Davina McCall “I was doing cocaine with my mum at 15!”]] `1:29:07`
+- **Gebruik oplossingen voor menopauze en veroudering.** — Wie problemen accepteert, wil geen seks meer; er zijn oplossingen. — [[0247 - The No.1 Sex Expert How To Have Great Sex EVERY Time! (And Fix Bad Sex) -]] `01:18:40`
+- **Doe bloedonderzoek en bespreek opties bij menopauzeklachten en pas niet blind advies toe.** — Advies is tegenstrijdig en risico's (borstkanker) verschillen. — [[0304 - Mel Robbins Saying These 2 Words Will Fix Your Anxiety! The New Trick For]] `1:23:11`
+- **Laat bij een eerste bezoek schildklier, vitamine D, bloedbeeld en elektrolyten controleren.** — Veel aandoeningen lijken op menopauze, zoals hypothyreoïdie of reuma. — [[0308 - The No.1 Menopause Doctor They’re Lying To You About Menopause! Brand New]] `54:49`
+- **Neem je partner mee naar het consult en vertel je verhaal aan naasten.** — Het normaliseert de overgang en maakt hulp thuis mogelijk. — [[0308 - The No.1 Menopause Doctor They’re Lying To You About Menopause! Brand New]] `1:02:05`
+- **Zeg als partner het voorzichtig en liefdevol, en help een zorgverlener te vinden.** — Als het taboe verdwijnt ontploft ze niet; het gesprek wordt een steun. — [[0308 - The No.1 Menopause Doctor They’re Lying To You About Menopause! Brand New]] `1:01:04`
+- **Pak voor uitleg bij je arts een symptoomlijst of dagboek en gedrukte artikelen mee.** — Het systeem is niet gebouwd voor de menopauzale vrouw; je moet voor jezelf opkomen. — [[0308 - The No.1 Menopause Doctor They’re Lying To You About Menopause! Brand New]] `1:12:52`
+
+## Inzichten
+- Menopauze kan vrouwen met topcarrières doen stoppen door angst, lage eigenwaarde en hersenmist. Een hedgefondsvriendin nam testosteron om haar baan niet kwijt te raken; vrouwen hebben testosteron nodig dat daalt in de midlife. ⚠️ — [[0191 - Gabby Logan Opens Up About Her Heartbreaking Past]] `56:08`
+- Relaties kunnen midlife stranden door gebrek aan begrip, vooral als de vrouw hormonale veranderingen doormaakt en de man denkt dat ze niet meer van hem houdt; daarnaast spelen verveling na 30 jaar hetzelfde, sterfelijkheid van ouders en meer ruimte nu kinderen zelfstandig worden. — [[0191 - Gabby Logan Opens Up About Her Heartbreaking Past]] `57:10`
+- Op 47 herkende ze perimenopauze: niets voelde meer spannend of vreugdevol, ze had minder strijdlust, angst, hersenmist en lage eigenwaarde. Ze meent dat dit ook het immuunsysteem verzwakt. HRT liet haar weer zichzelf voelen. ⚠️ — [[0191 - Gabby Logan Opens Up About Her Heartbreaking Past]] `1:00:19`
+- Ze schreef Menopausing omdat documentaires niet genoeg mensen bereikten; ze wilde een naslagwerk met gecontroleerde feiten, geschreven met een arts. — [[0210 - Davina McCall “I was doing cocaine with my mum at 15!”]] `1:21:19`
+- Menopause wordt niet besproken terwijl 75% van de vrouwen klachten heeft die werk, relaties en kinderen raken; het is een maatschappelijk probleem. — [[0210 - Davina McCall “I was doing cocaine with my mum at 15!”]] `1:19:47`
+- Oestrogeen speelt een rol in elk orgaan; symptomen variëren van geen tot catastrofaal. Bij Davina waren brain fog en vergeetachtigheid het ergst. — [[0210 - Davina McCall “I was doing cocaine with my mum at 15!”]] `1:23:24`
+- Ze wilde een privearts omdat haar huisarts zei dat ze te jong was; die constateerde meteen perimenopauze. Zij heeft ook hypothyreoidie, wat een vroege menopauze kan uitlokken. — [[0210 - Davina McCall “I was doing cocaine with my mum at 15!”]] `1:24:25`
+- Mannen moeten de menopauze serieus nemen: grappen over het boek zijn een masker voor onzekerheid, en veel vrouwen willen vooral gehoord worden. Een partner denkt vaak dat het zijn schuld is. — [[0210 - Davina McCall “I was doing cocaine with my mum at 15!”]] `1:27:05`
+- Haar moeder kreeg als 28-jarige een hysterectomie zonder HRT; Davina begrijpt nu dat de abrupte menopauze invloed gehad kan hebben op haar gedrag. ⚠️ — [[0210 - Davina McCall “I was doing cocaine with my mum at 15!”]] `1:38:28`
+- Bij oudere stellen lost Viagra het probleem van de man op maar niet de pijnlijke atrofische vagina van de vrouw, wat tot frustratie of ontrouw kan leiden. — [[0247 - The No.1 Sex Expert How To Have Great Sex EVERY Time! (And Fix Bad Sex) -]] `01:09:24`
+- Na de menopauze bepaalde vooral de houding tegenover seks hoe goed de seks bleef, niet de menopauze zelf: wie van seks hield, vond oplossingen. — [[0247 - The No.1 Sex Expert How To Have Great Sex EVERY Time! (And Fix Bad Sex) -]] `01:19:10`
+- Voor veel menopauzeklachten bestaan oplossingen (vaginale vochtinbrenger, oestrogeenpessarium); Engelsen en anderen accepteren ongemak te vaak, en wie niets doet, krijgt geen zin meer in seks. — [[0247 - The No.1 Sex Expert How To Have Great Sex EVERY Time! (And Fix Bad Sex) -]] `01:18:40`
+- Na een volledig jaar zonder menstruatie (gemiddelde leeftijd ongeveer 52) worden veel vrouwen weer stressbestendiger, uitbundiger en krijgen ze meer libido. — [[0256 - The Miracle Doctor EVERYONE should start Fasting right now! (NEW SCIENCE)]] `1:24:21`
+- Een culturele 'hush' rond menstruatie en overgang houdt vrouwen en mannen onwetend; mannen zeggen na het lezen van haar hoofdstuk dat ze hun vrouw of dochter eindelijk begrijpen. — [[0256 - The Miracle Doctor EVERYONE should start Fasting right now! (NEW SCIENCE)]] `1:26:57`
+- Menopauze is verwarrend: ondanks gezonde gewoontes nam Robbins' lichaam toe, brain fog en nachtelijke hitte; advies is tegenstrijdig en onderzoek schaars. — [[0304 - Mel Robbins Saying These 2 Words Will Fix Your Anxiety! The New Trick For]] `1:20:31`
+- Vrouwen werden pas eind jaren 80 in medisch onderzoek opgenomen en vaak werd alleen postmenopauzale vrouwen getest; hormoongezondheid kreeg weinig aandacht. ⚠️ — [[0304 - Mel Robbins Saying These 2 Words Will Fix Your Anxiety! The New Trick For]] `1:22:06`
+- De levensverwachting is veel langer dan de vruchtbare periode, dus vrouwen leven 30-40 jaar met dalend estrogeen; er loopt onderzoek of menopauze uitgesteld kan worden. ⚠️ — [[0304 - Mel Robbins Saying These 2 Words Will Fix Your Anxiety! The New Trick For]] `1:23:11`
+- Hormoontherapie kan gevaarlijk zijn bij borstkanker in de voorgeschiedenis; persoonlijke geschiedenis bepaalt de keuze. — [[0304 - Mel Robbins Saying These 2 Words Will Fix Your Anxiety! The New Trick For]] `1:27:22`
+- Ongeveer een derde van de vrouwen wereldwijd zit in peri-, meno- of postmenopauze; het is niet optioneel en estrogeenreceptoren zitten in elk orgaansysteem. — [[0308 - The No.1 Menopause Doctor They’re Lying To You About Menopause! Brand New]] `07:17`
+- Menopauze is formeel één dag: één jaar na de laatste menstruatie bij een vrouw boven de 45; bij hysterectomie of spiraal gebruikt men bloedwaarden. — [[0308 - The No.1 Menopause Doctor They’re Lying To You About Menopause! Brand New]] `14:37`
+- Postmenopauze duurt de rest van het leven: warmteopwellingen en brain fog kunnen verdwijnen, maar het meeste anders gaat lineair door zonder estrogeenvervanging. — [[0308 - The No.1 Menopause Doctor They’re Lying To You About Menopause! Brand New]] `15:08`
+- Menopauze komt maar bij enkele soorten voor (mens, een paar walvissen, mogelijk een giraffe); de grootmoeder-hypothese stelt dat een niet-fertiele oma evolutionair voordeel gaf. ⚠️ — [[0308 - The No.1 Menopause Doctor They’re Lying To You About Menopause! Brand New]] `13:31`
+- Menopauze is een onafhankelijke risicofactor: hart- en vaatziekte en diabetes nemen toe, insulineresistentie loopt snel op en cholesterol stijgt zonder veranderd dieet of beweging. — [[0308 - The No.1 Menopause Doctor They’re Lying To You About Menopause! Brand New]] `21:27`
+- Onderzoeksfinanciering is scheef: NIH ongeveer 55 miljard totaal, vrouwengezondheid circa 15 miljard (vooral zwangerschap en vruchtbaarheid), menopauze ongeveer 15 miljoen, circa 0,03%. — [[0308 - The No.1 Menopause Doctor They’re Lying To You About Menopause! Brand New]] `28:45`
+- Vrouwelijke seksuele klachten vallen in categorieën: relatiestoornis (geen medicijn helpt), opwindingsstoornis, orgasmestoornis en verlangensstoornis; verlangen vermindert vaak door menopauze en testosteron kan helpen. — [[0308 - The No.1 Menopause Doctor They’re Lying To You About Menopause! Brand New]] `55:19`
+- Menopauze kan relaties onder druk zetten: vrouwen laten onbetaalde emotionele en organisatorische arbeid vallen; volgens een scheidingsadvocaat speelt menopauze in een groot deel van de scheidingen mee. ⚠️ — [[0308 - The No.1 Menopause Doctor They’re Lying To You About Menopause! Brand New]] `26:06`
+- Een vrouw die gewicht aankomt zonder iets te veranderen heeft vaak menopauze als oorzaak, maar wordt afgewimpeld en krijgt zeven tot negen specialisten en medicijnen waar één hormoonbehandeling kon volstaan. — [[0308 - The No.1 Menopause Doctor They’re Lying To You About Menopause! Brand New]] `20:21`
+- Bij postmenopauzale vrouwen verminderde creatine plus krachttraining het verlies van botdichtheid rond de heup en hield de botstructuur beter intact, maar het bouwt geen bot op en is geen osteoporosebehandeling. — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `26:17`
+- Estrogeen is betrokken bij creatinemetabolisme in spier en brein; rond de overgang kan creatine botverlies, spierverlies en cognitie ondersteunen, en jongere vrouwen zouden misschien weefselreserves kunnen opbouwen. — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `55:09`
+- Zelfs de rijkste en beroemdste vrouwen krijgen geen goede hormoon- en seksuele zorg, omdat artsen er niet voor zijn opgeleid. De opleiding in medische school en residentie bevat het nauwelijks. — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]] `03:35`
+- Menopauze is volgens Rubin vergelijkbaar met castratie: zonder estrogeen krijg je opvliegers, nachtzweet, botverlies, depressie, laag libido en metabole klachten; dit raakt hele lichaam inclusief blaas, hart en brein. — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]] `12:22`
+- Waarom wachten tot de eierstokken volledig falen en je 12 maanden lijdt? Bij andere organen (ogen, nieren, lever) grijpen we eerder in. — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]] `43:27`
+- Medicijnen, ook hormoontherapie, worden vaak met voordelen gekoppeld en bijwerkingen ontkend; hormonen helpen slaap, stemming en opvliegers maar gaan niet voor je trainen of grenzen stellen. Combineer menopauzale hormoontherapie met leefstijl. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `1:22:07`
+
+## Verwant
+[[Hormone replacement therapy]], [[Estrogen]], [[Communication]], [[Trauma]], [[Intermittent fasting]], [[Testosterone]], [[Insulin resistance]], [[Muscle mass]], [[Perimenopause]], [[Vitamin D]], [[Protein]], [[Creatine]], [[Dating]], [[Purpose]], [[Therapy]]

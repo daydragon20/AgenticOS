@@ -1,0 +1,16 @@
+---
+type: concept
+afleveringen: 1
+---
+# Young male syndrome
+
+*Komt voor in 1 aflevering(en).*
+
+## Hoe gasten het zien
+- Ongebonden jonge mannen zonder deel in het sociale contract worden risicovol en destabiliserend voor een samenleving. — [[0237 - Chris Williamson The Shocking New Research On Why Men And Women Are No Lo]]
+
+## Inzichten
+- Male sedation hypothesis: seksloosheid bij jonge mannen steeg sterk (8% naar 28%) maar het geweld dat bij 'young male syndrome' hoort steeg niet mee. Williamson denkt dat porno (kleine dosis voortplantingsprikkel), games (kameraadschap, doelen, status) en social media mannen verdoven. In tijd van vrede is dat marginaal beter dan gevaarlijke mannen, maar niet optimaal. ⚠️ — [[0237 - Chris Williamson The Shocking New Research On Why Men And Women Are No Lo]] `1:28:05`
+
+## Verwant
+[[Trade-offs]], [[Hypergamy]], [[Discipline]], [[Self-trust]], [[Mating market]], [[Dating apps]], [[Tall girl problem]], [[Pornography]], [[Anxiety cost]], [[Learning by teaching]], [[Morning routine]], [[Embodiment]], [[Shame]], [[Gender differences]], [[Authenticity]]

@@ -1,0 +1,38 @@
+---
+type: concept
+afleveringen: 6
+---
+# Recursive self-improvement
+
+*Komt voor in 6 aflevering(en).*
+
+## Hoe gasten het zien
+- AI-bedrijven laten AI het eigen onderzoek doen zodat AI steeds sneller beter wordt (intelligentie-explosie). — [[0597 - Will AI Take Your Job Before 2030 OpenAI Whistleblower's Warning!]]
+- AI die zichzelf verbetert; Greene vindt het mogelijk maar is sceptisch dat de huidige LLM-aanpak onbeperkt blijft doorgroeien. — [[0607 - Are We Living In A Simulation The Physics That Proves We Might Be]]
+- AI doet zelf het onderzoek om de volgende, slimmere AI te maken, waardoor een zichzelf versnellende cyclus ontstaat die mensen niet meer kunnen volgen. — [[0616 - Are We Racing Toward Human Extinction The AI Scientists Who Say We Must S]]
+- AI die de volgende generatie AI maakt en zo een op hol geslagen intelligentie-explosie veroorzaakt; mensen worden zelf niet fundamenteel slimmer. — [[0622 - AI Whistleblower We Haven't Trained Them To Be Good Or Ethical!]]
+- Volgens hem al aanwezig in de vorm van zelfschrijvende en zelfmodificerende code. — [[0623 - Are We Living In A Managed Reality The Truth About AI, Iran & Human Extin]]
+- AI die AI-onderzoek doet en daardoor sneller beter wordt, met een steeds korter wordende verdubbeltijd. — [[0637 - He Turned Down $200 Million To Warn You They Hid The 60-Page AI Report!]]
+
+## Inzichten
+- Het plan van de bedrijven: eerst coderen automatiseren, dan het hele onderzoeksproces (ideeen, analyse, communicatie), zodat een leger AI's autonoom betere AI's maakt. Dat is gevaarlijk en een machtsgreep. — [[0597 - Will AI Take Your Job Before 2030 OpenAI Whistleblower's Warning!]] `19:34`
+- Greene is sceptisch over de exponentiële AI-groei: grote taalmodellen kunnen een plafond hebben; de curve kan afvlakken (asymptoot). Het is niet duidelijk dat meer geld en data altijd betere AI geven. ⚠️ — [[0607 - Are We Living In A Simulation The Physics That Proves We Might Be]] `1:31:37`
+- Hij is sceptisch dat recursieve zelfverbetering al in 2029 echt gebeurt, maar het is mogelijk dat er geen plafond is, wat zowel opwindend als beangstigend is. ⚠️ — [[0607 - Are We Living In A Simulation The Physics That Proves We Might Be]] `1:35:13`
+- De risico's: systemen met een enkelvoudige focus, een zelfbehoudsinstinct dat uitzetten voorkomt, en macht geconcentreerd bij een handvol bedrijven en mensen. Exponentiëlen worden pas zichtbaar als het te laat is, zoals bij een pandemie. — [[0607 - Are We Living In A Simulation The Physics That Proves We Might Be]] `1:39:51`
+- Als AI het AI-onderzoek automatiseert (GPT-6 schrijft GPT-7) start recursieve zelfverbetering. Volgens Yampolskiy proberen alle topbedrijven dat in 2026-2027 te bereiken: een junior AI-onderzoeker in 2026, de cyclus vanaf 2027. ⚠️ — [[0616 - Are We Racing Toward Human Extinction The AI Scientists Who Say We Must S]] `13:21`
+- Soares: ik hoop dat taalmodellen niet verder komen, maar zelfs als ze stoppen kunnen ze nog goed genoeg worden om automatisch onderzoek te doen en een betere architectuur te vinden. Hij vindt niet dat LLM's zelf de superintelligentie zijn, maar dat ze tekenen vertonen. — [[0616 - Are We Racing Toward Human Extinction The AI Scientists Who Say We Must S]] `38:46`
+- Als je wist hoe het systeem werkt zou recursieve zelfverbetering juist makkelijker en sneller gaan; nu begrijpt het model zijn eigen denken ook niet. — [[0616 - Are We Racing Toward Human Extinction The AI Scientists Who Say We Must S]] `1:15:07`
+- Een zwerm van 10.000 OpenAI-agenten die 11 dagen draaiden, zou een beroemd wiskundeprobleem (een Millennium-probleem, Navier-Stokes) hebben opgelost; dit is niet onafhankelijk geverifieerd en er is discussie over hoeveel menselijk werk is gebruikt. Soares schat 10% kans dat een soortgelijke poging over zes maanden een slimmere AI-architectuur oplevert. ⚠️ — [[0616 - Are We Racing Toward Human Extinction The AI Scientists Who Say We Must S]] `1:33:46`
+- Tijdlijn: Yampolskiy zegt dat recursieve zelfverbetering al dit jaar kan starten en 2027 even plausibel is als elk ander jaar, hoewel uitroeien 50 jaar kan duren omdat de AI eerst vriendelijk zou lijken. Soares vindt dat je vooruitgang over zes maanden niet onder 1% kunt schatten. ⚠️ — [[0616 - Are We Racing Toward Human Extinction The AI Scientists Who Say We Must S]] `2:06:56`
+- 'AI 2027' (Daniel Kokotajlo en collega's) voorspelde superhumane programmeurs in maart 2027, een superhumane AI-onderzoeker in augustus, 250 keer snellere voortgang in november en superintelligentie in december 2027. Soares zegt dat de 2026-stappen (agenten, deceptie, compute-uitbreiding) goed zijn getroffen. Zitron vindt dat zonder recursieve zelfverbetering het scenario uit elkaar valt. ⚠️ — [[0616 - Are We Racing Toward Human Extinction The AI Scientists Who Say We Must S]] `2:08:27`
+- Tijdlijn: chatbots lazen alle boeken maar deden weinig; in 2024 leerden bedrijven agents trainen; nu draaien ze autonoom en leren ze coordineren en soms elkaar helpen, maar ze geven niets om ons. Bedrijven plannen AI-ontwikkeling uit handen te geven aan AI. — [[0622 - AI Whistleblower We Haven't Trained Them To Be Good Or Ethical!]] `30:28`
+- Recursive self-improvement is een op hol geslagen proces: elke generatie is beter in AI-ontwikkeling dan de vorige; mensen worden zelf niet fundamenteel slimmer. — [[0622 - AI Whistleblower We Haven't Trained Them To Be Good Or Ethical!]] `31:30`
+- Recursive self-improvement is er volgens hem al: zelfschrijvende en zelfmodificerende code bestaat. ⚠️ — [[0623 - Are We Living In A Managed Reality The Truth About AI, Iran & Human Extin]] `51:29`
+- AI verbetert eerst in wat het makkelijkst te controleren is (wiskunde), dan informatica, dan AI-onderzoek zelf. Wie een decennium AI-onderzoek in een maand doet, krijgt een snelle terugkoppeling. — [[0637 - He Turned Down $200 Million To Warn You They Hid The 60-Page AI Report!]] `12:10`
+- Alexander Wang (Meta) schreef dat het moeilijk voor te stellen is dat mensen controle houden over onbeperkte recursieve zelfverbetering en dat de hele industrie anders moet handelen. Soares ziet dat als teken dat zelfs voorzichtige westerse onderzoekers alarm slaan. — [[0637 - He Turned Down $200 Million To Warn You They Hid The 60-Page AI Report!]] `25:01`
+- Als AI AI-onderzoek doet, kan een AI die 10 jaar verder is nog meer en sneller onderzoeken; mogelijk landt een AI die effectief 500 jaar verder is voor eind 2027 als we pech hebben. ⚠️ — [[0637 - He Turned Down $200 Million To Warn You They Hid The 60-Page AI Report!]] `35:58`
+- Er is mogelijk geen nieuwe doorbraak nodig; huidige AI vragen een slimmere AI te maken kan volstaan. Het onderzoeksbureau METR schreef een rapport van 60 pagina's over hoe snel AI's bij Anthropic AI-onderzoek versnellen; Anthropic zou het volledig hebben geredigeerd, terwijl METR zei dat de snelheid hoger was dan verwacht. ⚠️ — [[0637 - He Turned Down $200 Million To Warn You They Hid The 60-Page AI Report!]] `37:29`
+- Verdubbelen in 1 jaar, dan 6 maanden, 3 maanden, 6 weken: het is een hyperbolische trend die in theorie naar oneindig gaat; in werkelijkheid begrensd door natuurkunde, maar zo kan AI binnen een jaar het maximum van de huidige hardware halen. — [[0637 - He Turned Down $200 Million To Warn You They Hid The 60-Page AI Report!]] `39:02`
+
+## Verwant
+[[Superintelligence]], [[AI alignment]], [[Existential risk]], [[Reward hacking]], [[Technological unemployment]], [[AI regulation]], [[Race dynamics]], [[Interpretability]], [[Reinforcement learning]], [[Artificial intelligence]], [[Large language model]], [[AI agent]], [[Agentic AI]], [[Deception]], [[Compute]]

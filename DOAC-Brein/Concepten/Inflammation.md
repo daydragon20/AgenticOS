@@ -1,0 +1,67 @@
+---
+type: concept
+afleveringen: 13
+---
+# Inflammation
+
+*Komt voor in 13 aflevering(en).*
+
+## Hoe gasten het zien
+- Cytokinen-activiteit van het immuunsysteem die awe en prosociale emoties dempen. — [[0219 - The Happy Life Scientist How To FINALLY Beat Stress, Worry & Uncertainty!]]
+- Chronische stress, hostiliteit, slechte slaap en bewerkt voedsel veroorzaken ontsteking, de gemeenschappelijke weg naar ziekte. — [[0241 - Stress Is Hurting You! 5 Proven Steps To Reverse Its Effects Deepak Chopr]]
+- Stressreactie van het lichaam die chronisch laaggradig tegen het eigen lichaam kan keren; pieken, roken, alcohol, stress en toxines veroorzaken het. — [[0243 - The Scary New Research On Sugar & How They Made You Addicted To It! Jessi]]
+- Chronische stress door isolatie verhoogt ontsteking en cortisol. — [[0246 - 7 Life-changing Lessons From The Longest Ever Study On Health & Happiness]]
+- Chronische ontsteking door opgezwollen vetcellen; beweging en suiker vermijden verminderen die. — [[0262 - Harvard Professor 10,000 Steps A Day Is A LIE! Revealing The 7 BIG LIES A]]
+- Ontsteking als oorzaak van depressie en dementie; verhoogd door suiker, laag omega-3, tandvleesziekte. — [[0294 - The ADHD Doctor “I’ve Scanned 250,000 Brains” You (Steven Bartlett) Have]]
+- Chronische laaggradige ontsteking neemt toe door lage estrogeen en testosteron. — [[0308 - The No.1 Menopause Doctor They’re Lying To You About Menopause! Brand New]]
+- Ontsteking door suiker, laag omega-3 en tandvleesziekte raakt hersenen en stemming. — [[0310 - The Top 7 Belly Fat Burning Hacks For 2024 That Are PROVEN To Work!]]
+- Hogere ontsteking in brein en lichaam van mensen met metabole en mentale stoornissen. — [[0319 - Harvard Psychiatrist THIS Food Is Causing The Mental Health Crisis! - Chr]]
+- Creatine verlaagt ontstekingsmarkers vooral bij lang duursport (Ironman) en spierschade-markers bij krachttraining, geen vervanging voor ibuprofen. — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]]
+- Chronische of stressgedreven ontsteking (CRP) beïnvloedt bloedmarkers; verlaging kan cholesterol normaliseren. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]]
+- Chronische lage ontsteking verschuift microglia naar destructief en verbreekt de controle van de prefrontale cortex over de amygdala. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]]
+
+## Advies
+- **Bij een ontstekingsgerelateerde of immuunziekte: neem de controleerbare leefstijlfactoren serieus.** — Er is volgens haar genoeg bewijs rond leefstijl en minder ontsteking bij zulke ziekten. — [[0169 - VP Of Meta Running A Trillion Dollar Business With An Incurable Illness N]] `55:51`
+- **Eet biologisch, gevarieerd en plantaardig en vermijd verwerkt voedsel.** — Ontstekingsbevorderend voedsel werkt als vergif in je lichaam. — [[0241 - Stress Is Hurting You! 5 Proven Steps To Reverse Its Effects Deepak Chopr]] `37:00`
+- **Beperk suiker en voedsel met een hoge glycemische belasting.** — Voorkomt glucose- en insulinepieken en ontsteking. — [[0262 - Harvard Professor 10,000 Steps A Day Is A LIE! Revealing The 7 BIG LIES A]] `31:43`
+- **Floss en verzorg je tandvlees.** — Tandvleesziekte verhoogt ontsteking en risico op depressie en dementie. — [[0294 - The ADHD Doctor “I’ve Scanned 250,000 Brains” You (Steven Bartlett) Have]] `28:52`
+- **Houd toegevoegde suikers onder 25 g per dag.** — Anti-inflammatoire voeding is de tweede pijler van haar Galveston Diet. — [[0308 - The No.1 Menopause Doctor They’re Lying To You About Menopause! Brand New]] `33:56`
+- **Eet vis of neem omega-3 en verzorg je tandvlees.** — Verminderen ontsteking; 93% heeft omega-3-tekort (Amen). — [[0310 - The Top 7 Belly Fat Burning Hacks For 2024 That Are PROVEN To Work!]] `36:34`
+- **Zoek verbinding met anderen.** — Eenzaamheid versnelt dementie. — [[0310 - The Top 7 Belly Fat Burning Hacks For 2024 That Are PROVEN To Work!]] `36:34`
+
+## Inzichten
+- Na de diagnose veranderde ze niet de grote levenskeuzes (omdat die al bewust waren), maar wel haar leefstijl: haar dieet en beweging, gericht op minder ontsteking, omdat het een immuunziekte betreft. — [[0169 - VP Of Meta Running A Trillion Dollar Business With An Incurable Illness N]] `55:51`
+- Awe vermindert de activatie van het ontstekingssysteem (cytokinen). Een lichaam dat altijd verhit is, is slecht voor hart en diabetes, dus awe helpt dit moduleren. — [[0219 - The Happy Life Scientist How To FINALLY Beat Stress, Worry & Uncertainty!]] `05:43`
+- Twee minuten awe om de dag is volgens Keltner ongeveer even goed voor je als wat dan ook: het kalmeert stresshersengebieden, verlaagt ontsteking, activeert de nervus vagus en is goed voor hartslag en spijsvertering. — [[0219 - The Happy Life Scientist How To FINALLY Beat Stress, Worry & Uncertainty!]] `10:17`
+- Elke ervaring (emotie, eten, slaap, bewegen, ademen, een gesprek) verandert op dat moment je biologie; een slecht nieuwsbericht aan een patiënt laat bloeddruk, hartslag en bloedplaatjes plakkerigheid direct stijgen, een ontstekingscascade. — [[0241 - Stress Is Hurting You! 5 Proven Steps To Reverse Its Effects Deepak Chopr]] `04:11`
+- Emoties werken als keten: woede is het geheugen van trauma, vijandigheid de wens om het terug te betalen, angst de verwachting van nieuw trauma, zelfverwijt wordt schuld en schaamte; samen leiden ze tot depressie, het grootste probleem van onze tijd, en stress/wrok veroorzaken ontsteking. ⚠️ — [[0241 - Stress Is Hurting You! 5 Proven Steps To Reverse Its Effects Deepak Chopr]] `06:44`
+- Slaaptekort is volgens hem de belangrijkste voorspeller van vroegtijdige dood door hart- en vaatziekten, voorspelt Alzheimer, remt creativiteit en veroorzaakt ontsteking. — [[0241 - Stress Is Hurting You! 5 Proven Steps To Reverse Its Effects Deepak Chopr]] `35:27`
+- Verwerkt, gefabriceerd voedsel met chemicaliën, antibiotica, hormonen en pesticiden werkt ontstekend; hij vergelijkt het met Agent Orange in je lichaam. Beter: biologisch, farm to table, divers en plantaardig. ⚠️ — [[0241 - Stress Is Hurting You! 5 Proven Steps To Reverse Its Effects Deepak Chopr]] `37:31`
+- Ontsteking is een directe consequentie van glucosepieken en zichtbaar als acne, eczeem en psoriasis. Drie op de vijf mensen sterven volgens de gast aan een ontstekingsziekte. ⚠️ — [[0243 - The Scary New Research On Sugar & How They Made You Addicted To It! Jessi]] `30:31`
+- Bij een piek gaat alle glucose naar de mitochondriën; te veel in één keer laat ze 'staken', waardoor je moe wordt en ontsteking en ziekte-ontvankelijkheid toenemen. Wie suiker eet voor energie, saboteert zo de energiefabriek. — [[0243 - The Scary New Research On Sugar & How They Made You Addicted To It! Jessi]] `38:15`
+- Goede relaties helpen stress te beheersen: na een stressor keert het lichaam met steun terug naar evenwicht. Eenzame mensen blijven in vecht-of-vluchtmodus met meer cortisol en ontsteking, wat onder meer kransslagaders en gewrichten kan aantasten en type 2-diabetes waarschijnlijker maakt. — [[0246 - 7 Life-changing Lessons From The Longest Ever Study On Health & Happiness]] `32:52`
+- Ontsteking ontstaat doordat opgezwollen vetcellen scheuren en het immuunsysteem activeren; te veel vet is een belangrijke oorzaak van systemische ontsteking, en suiker en transvetten zijn ontstekingsbevorderend. — [[0262 - Harvard Professor 10,000 Steps A Day Is A LIE! Revealing The 7 BIG LIES A]] `33:15`
+- Spieren zijn een endocrien orgaan en maken bij inspanning interleukine-6 aan, dat bij hoge niveaus ontstekingsremmend werkt; het enige mechanisme dat we hebben om ontsteking te reguleren is beweging, ook bij overgewicht. — [[0262 - Harvard Professor 10,000 Steps A Day Is A LIE! Revealing The 7 BIG LIES A]] `34:17`
+- Suiker is ontstekingsbevorderend, verslavend en leidt tot diabetes en obesitas; hoge bloedsuiker beschadigt bloedvaten waardoor je minder bloed in het brein krijgt. Ontsteking is volgens hem de oorzaak van depressie en dementie. — [[0294 - The ADHD Doctor “I’ve Scanned 250,000 Brains” You (Steven Bartlett) Have]] `23:08`
+- Laag omega-3 verhoogt ontsteking; 93% van de bevolking zit volgens Amen te laag en moet meer vis eten of visolie nemen. ⚠️ — [[0294 - The ADHD Doctor “I’ve Scanned 250,000 Brains” You (Steven Bartlett) Have]] `28:19`
+- Tandvleesziekte verhoogt ontsteking en daarmee het risico op depressie en dementie, dus flossen is belangrijk voor je brein. — [[0294 - The ADHD Doctor “I’ve Scanned 250,000 Brains” You (Steven Bartlett) Have]] `28:52`
+- COVID veroorzaakt een ontstekingsbom in het brein: het limbische brein wordt heet en de cortex raakt minder actief wat tot impulsiviteit, somberheid en dementierisico kan leiden. ⚠️ — [[0294 - The ADHD Doctor “I’ve Scanned 250,000 Brains” You (Steven Bartlett) Have]] `1:08:49`
+- Frozen shoulder is vaak menopauzaal: estrogeen remt ontsteking in gewrichten, en zonder dat ontstaat verklevende kapselontsteking; herstel kost ongeveer 2 jaar. — [[0308 - The No.1 Menopause Doctor They’re Lying To You About Menopause! Brand New]] `22:28`
+- Estrogeen is een sterk ontstekingsremmend hormoon; zonder die 'beschermende deken' veroudert het lichaam sneller door chronische laaggradige ontsteking. — [[0308 - The No.1 Menopause Doctor They’re Lying To You About Menopause! Brand New]] `33:25`
+- Vasten geeft volgens Haver goede data voor neuro-inflammatie, systemische ontsteking en lagere insuline, maar de data voor gewichtsverlies zijn tegenstrijdig. — [[0308 - The No.1 Menopause Doctor They’re Lying To You About Menopause! Brand New]] `37:37`
+- Fruit uit zijn vezels halen (sap) maakt suiker toxisch: hoge bloedsuiker beschadigt bloedvaten en vermindert doorbloeding van de hersenen; suiker is ook verslavend en ontstekingsbevorderend. — [[0310 - The Top 7 Belly Fat Burning Hacks For 2024 That Are PROVEN To Work!]] `32:29`
+- Eenzaamheid versnelt dementie en hersenproblemen; verbinding met anderen beschermt. — [[0310 - The Top 7 Belly Fat Burning Hacks For 2024 That Are PROVEN To Work!]] `36:34`
+- Tandvleesontsteking verhoogt de kans op depressie en dementie door ontsteking. — [[0310 - The Top 7 Belly Fat Burning Hacks For 2024 That Are PROVEN To Work!]] `37:06`
+- Mitochondriën verbinden volgens Palmer alle puzzelstukken: neurotransmitterdisbalans, hormonen, ontsteking, darmmicrobioom, stress en trauma. Ze zijn meer dan de krachtcentrale van de cel: ze delen, fuseren, bewegen en sturen genexpressie rond de celkern. — [[0319 - Harvard Psychiatrist THIS Food Is Causing The Mental Health Crisis! - Chr]] `29:30`
+- Creatine verlaagt ontstekingsmarkers vooral bij langdurig duursport (Ironman: 20 g/dag, 5 dagen vooraf) en spierschade-markers bij krachttraining; het is geen ontstekingsremmer zoals ibuprofen. — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `40:43`
+- Een cliënt met totaal cholesterol 347 ging naar 223 met meer vezels en forse stressreductie, en CRP van 2 naar 0,2; van 223 naar 163 kwam er een statine van zijn medisch team bij. Leefstijl én geneeskunde samen werkten beter dan één van beide. ⚠️ — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `1:10:46`
+- Bloedwaarden zijn niet statisch maar reageren op het hele systeem: sommige (CRP, glucose, deels cholesterol) gaan omhoog bij stress en ontsteking, andere (vitamine D) omlaag; dit heet acute-fase-reactanten. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `1:11:17`
+- Microglia bestaan in twee uitersten: ondersteunend (M2) en destructief (M1, de 'evil twin'); die laatste breken synapsen af. Hoge bloedsuiker, ontsteking, stress, inactiviteit, slechte slaap, alcohol en isolatie duwen ze naar M1. Het is volgens hem een glijdend spectrum, geen binair schakelaar. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `25:21`
+- Besluitvorming hangt af van de prefrontale cortex (de volwassene in de kamer) die de impulsieve amygdala remt; ontsteking verzwakt die controle. Het wereldwijde ultrabewerkte dieet verhoogt ontsteking en dus mogelijk impulsief, eigenbelang-gedreven gedrag. ⚠️ — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `38:15`
+- Centrale visie: onze genen zijn niet aangepast aan de moderne omgeving; dit mismatch tussen evolutie en leefstijl verklaart veel moderne ziekten. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `1:00:29`
+- Buikvet is een orgaan dat pro-inflammatoire cytokinen afscheidt; Perlmutter ziet Alzheimer als een 'cytokine drizzle': lage maar langdurige ontsteking, in tegenstelling tot de cytokinestorm bij COVID. Ontsteking zelf is nodig en levensreddend, het gaat om overmaat. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `1:03:07`
+- Vervuilde lucht (PM2.5 uit bijvoorbeeld bosbranden) activeert ook microglia. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `1:09:51`
+- Maagzuurremmers (PPI's) veranderen de pH van de darm en de bacteriën, kunnen de darmwand lekkend maken, waardoor ontstekingsstoffen de hersenen bereiken en microglia verschuiven. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `1:18:49`
+
+## Verwant
+[[Sleep]], [[Depression]], [[Exercise]], [[Insulin resistance]], [[Alzheimer's disease]], [[Stress]], [[Protein]], [[Fiber]], [[Mitochondria]], [[Dopamine]], [[Sarcopenia]], [[Omega-3]], [[Empathy]], [[Social media]], [[Happiness]]

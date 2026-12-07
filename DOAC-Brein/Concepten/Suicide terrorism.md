@@ -1,0 +1,26 @@
+---
+type: concept
+afleveringen: 2
+---
+# Suicide terrorism
+
+*Komt voor in 2 aflevering(en).*
+
+## Hoe gasten het zien
+- Door Pape 'de longkanker van het terrorisme' genoemd: het grootste aantal doden, en een persoon als precisiewapen. — [[0600 - URGENT UPDATE - Iran War Expert 70% Chance US Sends Troops To Iran THIS W]]
+- Pape heeft ongeveer 8.000 zelfmoordaanslagen bestudeerd en leest de timing en locatie van de poging als signaal van een zelfmoordaanslag. — [[0630 - Iran War Expert If This Escalation Continues, 2027 Will Be Devastating!]]
+
+## Advies
+- **Verwacht na een eerste aanslag nieuwe maatregelen, en verlaat bij een reisadvies de regio.** — Pape wijst op het advies van het Amerikaanse ministerie van Buitenlandse Zaken en de evacuatie van ambassades. — [[0600 - URGENT UPDATE - Iran War Expert 70% Chance US Sends Troops To Iran THIS W]] `1:10:24`
+
+## Inzichten
+- Zijn grootste zorg: een aanslag met veel doden op Amerikaanse troepen (bijvoorbeeld raketten op schepen in de Golf van Oman) of op Amerikaanse burgers waar ook ter wereld. ⚠️ — [[0600 - URGENT UPDATE - Iran War Expert 70% Chance US Sends Troops To Iran THIS W]] `1:07:46`
+- Uit zijn dataset van alle zelfmoordaanslagen: de belangrijkste risicofactor is militaire aanwezigheid op gebied dat de terroristen waarderen. Het gaat niet om het doden zelf maar om politieke controle door grondtroepen. — [[0600 - URGENT UPDATE - Iran War Expert 70% Chance US Sends Troops To Iran THIS W]] `1:13:02`
+- Een zelfmoordterrorist is als een precisiegeleid wapen: hij kiest het kwetsbaarste punt en het exacte moment, wat moeilijk te onderscheppen is in vergelijking met raketten. — [[0600 - URGENT UPDATE - Iran War Expert 70% Chance US Sends Troops To Iran THIS W]] `1:13:33`
+- Voorbeelden van het patroon: in Afghanistan kwamen zelfmoordaanslagen pas toen grondtroepen binnenstroomden, jaren na de val van de Taliban; Pape voorspelde dat de bezetting van Irak de grootste campagne zou veroorzaken. — [[0600 - URGENT UPDATE - Iran War Expert 70% Chance US Sends Troops To Iran THIS W]] `1:14:34`
+- Een aanslag met veel doden verhoogt de kans dat Trump en de Republikeinen de midterms winnen; een wereldwijde economische crisis zonder aanslag maakt verlies waarschijnlijker. — [[0600 - URGENT UPDATE - Iran War Expert 70% Chance US Sends Troops To Iran THIS W]] `1:25:30`
+- Geinspireerde aanslagen zijn niet door een staat aangestuurd maar worden door wraakgevoelens opgewekt; het vliegtuigincident richting Tel Aviv zou daar een voorbeeld van zijn. ⚠️ — [[0630 - Iran War Expert If This Escalation Continues, 2027 Will Be Devastating!]] `34:56`
+- Pape schat dat de kans dat de vliegtuigpoging een zelfmoordaanslag was gestegen is van 75% naar 90%, omdat de poging tot overname pas kwam toen het toestel dicht bij Tel Aviv was, buiten bereik van Israelische jagers. ⚠️ — [[0630 - Iran War Expert If This Escalation Continues, 2027 Will Be Devastating!]] `38:02`
+
+## Verwant
+[[Air power]], [[Escalation trap]], [[Strait of Hormuz]], [[Midterm elections]], [[Domestic political violence]], [[Geopolitics]], [[Oil supply shock]], [[Regional hegemon]], [[Strategic Petroleum Reserve]], [[Balance of power]], [[Refining capacity]], [[Asymmetric warfare]], [[War powers]], [[Military occupation]], [[Insurrection Act]]

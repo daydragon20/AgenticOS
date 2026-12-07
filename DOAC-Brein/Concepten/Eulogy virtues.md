@@ -1,0 +1,19 @@
+---
+type: concept
+afleveringen: 1
+---
+# Eulogy virtues
+
+*Komt voor in 1 aflevering(en).*
+
+## Hoe gasten het zien
+- Deugden waarvoor je herinnerd wordt (uit David Brooks), tegenover resume virtues (prestaties). — [[0266 - The LIFE-EXTENSION Doctor The ONE thing that's increasing your chance of]]
+
+## Advies
+- **Bouw eulogy virtues op: werk aan je relaties, niet alleen aan je cv.** — Zo corrigeer je workaholisme en verbeter je je leven. — [[0266 - The LIFE-EXTENSION Doctor The ONE thing that's increasing your chance of]] `28:48`
+
+## Inzichten
+- Op de begrafenis van een moeder sprak niemand over haar carrière, alleen over haar als moeder. Via David Brooks' 'resume virtues' versus 'eulogy virtues' zag Attia dat zijn leven alleen op cv-deugden draaide. — [[0266 - The LIFE-EXTENSION Doctor The ONE thing that's increasing your chance of]] `28:16`
+
+## Verwant
+[[ApoB]], [[Intermittent fasting]], [[Alcohol]], [[Sarcopenia]], [[Calorierestrictie]], [[Stability]], [[Atherosclerosis]], [[Insulin resistance]], [[Muscle mass]], [[Hazard ratio]], [[Cardiorespiratory fitness]], [[Beweging & sport]], [[Medicine 3.0]], [[Healthspan]], [[VO2 max]]

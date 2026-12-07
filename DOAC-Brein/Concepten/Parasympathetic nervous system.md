@@ -1,0 +1,36 @@
+---
+type: concept
+afleveringen: 4
+---
+# Parasympathetic nervous system
+
+*Komt voor in 4 aflevering(en).*
+
+## Hoe gasten het zien
+- De rust-en-herstelstand; trager ademen met een lange uitademing activeert die. — [[0279 - The Breathing Expert Breathing Through Your Mouth Can Cause ADHD, Diabete]]
+- Rust-en-verteringstak van het autonome zenuwstelsel; nodig tijdens slaap en geactiveerd door ademwerk. — [[0313 - The Fitness Scientist Even A Little Alcohol Is Hurting Your Health!, Late]]
+- Rust-en-verteringssysteem dat de stressrespons dempt. — [[0316 - The Mental Health Doctor “Sitting Is Increasing Your Anxiety!”, Your Phon]]
+
+## Advies
+- **Beoefen een mind-body activiteit naast gewone training.** — Activeert het parasympathisch zenuwstelsel en zelfregulatie. — [[0241 - Stress Is Hurting You! 5 Proven Steps To Reverse Its Effects Deepak Chopr]] `36:30`
+- **Bij acute stress: adem twee keer kort in en laat daarna lang uit.** — Het reset het ademhalingspatroon en kalmeert het zenuwstelsel. — [[0279 - The Breathing Expert Breathing Through Your Mouth Can Cause ADHD, Diabete]] `1:05:49`
+- **Gebruik 4 seconden in en 6 seconden uit om te kalmeren.** — Een langere uitademing vertraagt de hartslag en activeert het parasympathische systeem. — [[0279 - The Breathing Expert Breathing Through Your Mouth Can Cause ADHD, Diabete]] `1:07:25`
+- **Gebruik de physiological sigh om stress in het moment te verlagen.** — Activeert parasympathische tak, verlaagt hartslag en op termijn de ervaren stress. — [[0313 - The Fitness Scientist Even A Little Alcohol Is Hurting Your Health!, Late]] `1:06:47`
+- **Oefen diepe buikademhaling.** — Schakelt van sympathisch naar parasympathisch en kalmeert de stressrespons. — [[0316 - The Mental Health Doctor “Sitting Is Increasing Your Anxiety!”, Your Phon]] `1:30:38`
+- **Doe Stop-Breathe-Be, vooral voor en na vergaderingen.** — Schakelt direct naar het parasympathische systeem, geeft aarding en bereidt je voor op wat komt. — [[0316 - The Mental Health Doctor “Sitting Is Increasing Your Anxiety!”, Your Phon]] `1:34:17`
+
+## Inzichten
+- Geest-lichaampraktijken (yoga, tai chi, qigong, vechtsporten, ademhaling) activeren het parasympathisch zenuwstelsel en bevorderen zelfregulatie op een andere manier dan gewone training. — [[0241 - Stress Is Hurting You! 5 Proven Steps To Reverse Its Effects Deepak Chopr]] `36:30`
+- Ademen is de snelste en effectiefste manier om acute stress te sturen, sneller dan pillen, omdat ademhaling de enige zenuwstelselfunctie is die je bewust kunt besturen. — [[0279 - The Breathing Expert Breathing Through Your Mouth Can Cause ADHD, Diabete]] `1:08:29`
+- Een lange uitademing verlaagt de hartslag via respiratory sinus arrhythmia en signaleert veiligheid; zo kun je het zenuwstelsel 'foppen'. Bij sommigen daalt de bloeddruk 10 tot 15 punten na enkele minuten anders ademen. — [[0279 - The Breathing Expert Breathing Through Your Mouth Can Cause ADHD, Diabete]] `1:11:34`
+- Spijsvertering is een parasympathische activiteit die middelen weghaalt van herstel; laat eten (en alcohol) houdt hartslag hoog, stressscore hoger en HRV lager tijdens de slaap. Maaltijdtiming en alcohol zijn de twee grootste verstoorders van slaap in de Whoop-app. — [[0313 - The Fitness Scientist Even A Little Alcohol Is Hurting Your Health!, Late]] `29:14`
+- Stressdrempel verhogen kan met korte ademwerkmomenten ('mini moments of deactivation') die de parasympathische tak activeren; vooral nuttig voor mensen met hoge stress en nachtwerk. — [[0313 - The Fitness Scientist Even A Little Alcohol Is Hurting Your Health!, Late]] `1:05:43`
+- Buikademhaling werkt omdat ademhaling het enige lichaamsmechanisme is dat zowel vrijwillig als onvrijwillig is; langzame diepe buikademhaling schakelt over van het sympathische (vecht of vlucht) naar het parasympathische (rust en vertering) systeem. — [[0316 - The Mental Health Doctor “Sitting Is Increasing Your Anxiety!”, Your Phon]] `1:32:12`
+
+## Protocollen
+- **Noodrem bij stress**: Adem kort in, adem nog een keer in, laat dan lang uit. → Herhaal een paar keer, subtiel zodat niemand het ziet. → Ga over op 5 seconden in en 5 uit, of 4 in en 6 uit. — [[0279 - The Breathing Expert Breathing Through Your Mouth Can Cause ADHD, Diabete]] `1:05:49`
+- **Buikademhaling (diafragmatisch)**: Leg een of beide handen op je buik → Adem diep in door je neus en laat je buik uitzetten, niet je borst → Adem langzaam uit door de mond met getuite lippen of door de neus → Maak de uitademing zo langzaam mogelijk (in sommige tradities dubbel zo lang als de inademing) → Laat het naarmate je beter wordt een natuurlijk ritme worden — [[0316 - The Mental Health Doctor “Sitting Is Increasing Your Anxiety!”, Your Phon]] `1:30:38`
+- **Stop, Breathe, Be**: Stop met wat je doet → Haal ongeveer drie seconden adem → Wees aanwezig in het moment en fluister 'stop, breathe, be' → Gebruik het voor en na vergaderingen, bij saaie repetitieve taken of voor je een kamer binnenloopt — [[0316 - The Mental Health Doctor “Sitting Is Increasing Your Anxiety!”, Your Phon]] `1:34:17`
+
+## Verwant
+[[Sleep]], [[Stress]], [[Hustle culture]], [[Insulin resistance]], [[Amygdala]], [[Longevity]], [[Diaphragmatic breathing]], [[Heart rate variability]], [[Cortisol]], [[Meaning]], [[Meditation]], [[Yoga]], [[Mindfulness]], [[Incubation]], [[Limbic resonance]]

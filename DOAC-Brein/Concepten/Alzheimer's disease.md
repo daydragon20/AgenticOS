@@ -1,0 +1,50 @@
+---
+type: concept
+afleveringen: 10
+---
+# Alzheimer's disease
+
+*Komt voor in 10 aflevering(en).*
+
+## Hoe gasten het zien
+- Ziekte zonder behandeling of genezing, veel ingrijpender dan vergeetachtigheid; hij beschrijft het verloop bij zijn schoonmoeder. — [[0227 - Seth Rogen Opens Up About His Self-Doubt & Struggles That Nobody Sees!]]
+- Slaapgebrek verhoogt amyloïd en tau; een belangrijke beïnvloedbare leefstijlfactor. — [[0228 - Matthew Walker The World’s No.1 Sleep Expert (The 6 Sleep Hacks You NEED!]]
+- Sterk gelinkt aan glucose; sommigen noemen het diabetes type 3. — [[0243 - The Scary New Research On Sugar & How They Made You Addicted To It! Jessi]]
+- Tot ongeveer drie kopjes per dag is gelinkt aan minder alzheimer, als associatie en niet als bewezen oorzaak. — [[0300 - The Coffee Expert The Surprising Link Between Coffee, Mental Health, Depr]]
+- Neurodegeneratieve ziekte waarbij hersencreatine verlaagd is; kleine studies zonder placebo zagen met 20 g/dag meer hersencreatine en betere cognitie. — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]]
+- Beschouwd als energiestoornis: eerst hypermetabool, later hypometabool, met moeite om glucose te benutten. — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]]
+- Volgens Perlmutter primair een metabole aandoening van het brein waarbij synapsen worden afgebroken door overactieve microglia; grotendeels voorkombaar. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]]
+
+## Advies
+- **Neem de regie over je hersengezondheid en wacht niet op een wondermedicijn.** — Hoop is geen strategie; er is nu geen betekenisvolle behandeling, dus agency ligt bij jezelf. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `12:25`
+- **Bij een diagnose of aanleg: pak bloedsuiker, gewicht en beweging aan.** — Na 20 weken stabiliseerde of verbeterde ±70% van 51 deelnemers. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `1:34:16`
+
+## Inzichten
+- Een liefdadigheidscause moet organisch zijn; veel beroemdheden adopteren doelen die niet bij hen passen. Zijn eigen cause kwam voort uit de Alzheimer-diagnose van zijn schoonmoeder, en een benefietshow werd Hilarity for Charity, dat zich richt op jonge mantelzorgers. — [[0227 - Seth Rogen Opens Up About His Self-Doubt & Struggles That Nobody Sees!]] `54:46`
+- Alzheimer is geen vergeetachtigheid: zijn schoonmoeder verleerde praten, eten, lopen en naar het toilet gaan en was jarenlang bedlegerig en sprakeloos. Het wordt weinig besproken omdat het angstaanjagend is en mensen zich ongemakkelijk voelen bij hersenen en mentale gezondheid. — [[0227 - Seth Rogen Opens Up About His Self-Doubt & Struggles That Nobody Sees!]] `57:51`
+- Getrouwd zijn met iemand die iets traumatisch doormaakt is lastig: het is moeilijk te weten hoe je goed ondersteunt en gevoelens begeleidt. De dood na jaren zieken voelt deels als opluchting en tegelijk als verwoestend, en dat moet je jezelf blijven herinneren. — [[0227 - Seth Rogen Opens Up About His Self-Doubt & Struggles That Nobody Sees!]] `59:59`
+- Slaapgebrek is een van de belangrijkste beïnvloedbare leefstijlfactoren voor Alzheimer; mensen die gemiddeld 6 uur of minder slapen hebben meer amyloïd en tau, en een nacht zonder diepe slaap verhoogt deze eiwitten in bloed, hersenvocht en hersenen direct. — [[0228 - Matthew Walker The World’s No.1 Sleep Expert (The 6 Sleep Hacks You NEED!]] `1:33:24`
+- Het glymfatische systeem (ontdekt door Maiken Nedergaard) spoelt tijdens diepe non-REM-slaap afvalstoffen weg, waaronder amyloïd en tau; steeds slechter slapen werkt als samengestelde rente op een lening. — [[0228 - Matthew Walker The World’s No.1 Sleep Expert (The 6 Sleep Hacks You NEED!]] `1:35:31`
+- Walker noemt Thatcher en Reagan, beide korte slapers die later Alzheimer kregen, als aanwijzing; dit is anekdotisch en hij zegt zelf dat het geen toeval is. ⚠️ — [[0228 - Matthew Walker The World’s No.1 Sleep Expert (The 6 Sleep Hacks You NEED!]] `1:37:04`
+- Alzheimer hangt volgens hem vooral aan beïnvloedbare factoren (slaaptekort, ontsteking, stress, ontstekend dieet, ontregelde ritmes); slechts een klein deel is volledig genetisch bepaald. Gen-editing raakt hooguit 5-6 procent van de genetische determinatie, de rest is leefstijl en epigenetica. ⚠️ — [[0241 - Stress Is Hurting You! 5 Proven Steps To Reverse Its Effects Deepak Chopr]] `20:58`
+- Slaaptekort is volgens hem de belangrijkste voorspeller van vroegtijdige dood door hart- en vaatziekten, voorspelt Alzheimer, remt creativiteit en veroorzaakt ontsteking. — [[0241 - Stress Is Hurting You! 5 Proven Steps To Reverse Its Effects Deepak Chopr]] `35:27`
+- Veel pieken geven hersenmist doordat neuronen minder snel communiceren; op lange termijn is er een sterke link met dementie en Alzheimer. ⚠️ — [[0243 - The Scary New Research On Sugar & How They Made You Addicted To It! Jessi]] `27:25`
+- Ongeveer een derde van je breinprestatie en geheugen ligt vast door genen, twee derde heb je zelf in de hand. Genen laden het pistool, levensstijl haalt de trekker over (bij Alzheimer). ⚠️ — [[0259 - The Brain Coach To The World's Top Leaders & Billionaires! 10 Steps To Ne]] `50:46`
+- Slaap consolideert korte- naar langetermijngeheugen en ruimt afval en beta-amyloïd plaque op. Niet de duur maar de kwaliteit van diepe slaap en REM-slaap telt: diepe slaap herstelt het lichaam, REM-slaap de geest. — [[0259 - The Brain Coach To The World's Top Leaders & Billionaires! 10 Steps To Ne]] `1:00:07`
+- De belangrijkste mythe: dat het normaal is minder actief te worden met de leeftijd. Mensen evolueerden als grootouders die tot hun dood werkten (voedsel verzamelen, kinderopvang) en die fysieke inspanning zet reparatie- en onderhoudsprocessen aan voor spieren, DNA, mitochondria en hersencellen (Alzheimer). — [[0262 - Harvard Professor 10,000 Steps A Day Is A LIE! Revealing The 7 BIG LIES A]] `14:37`
+- Tot ongeveer drie kopjes per dag zien studies minder cognitieve achteruitgang en minder alzheimer bij koffiedrinkers, maar dat is een associatie en geen bewezen oorzaak. — [[0300 - The Coffee Expert The Surprising Link Between Coffee, Mental Health, Depr]] `20:55`
+- Bij Alzheimer, depressie en hersenschudding is hersencreatine verlaagd; supplementatie kan helpen als veiligheidsnet, maar creatine is geen wondermiddel voor het brein en wordt volgens hem overhyped. — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `37:02`
+- Twee kleine Alzheimer-studies zonder placebo (Matt Taylor, Aaron Smith): 20 g/dag gedurende 8 weken verhoogde hersencreatine en leek geheugen en cognitie te verbeteren; de host noemde 11 procent hogere hersencreatine en 1,9 kg meer handknijpkracht. ⚠️ — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `41:15`
+- De amyloïde-plaquehypothese van Alzheimer klopt niet: mensen kunnen vol plaques zitten met normale cognitie, en mensen zonder plaques kunnen vol Alzheimer hebben. Alzheimer is een energiestoornis: eerst hypermetabool (meer werk), dan hypometabool. ⚠️ — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]] `1:01:30`
+- Type 3 diabetes: bij dementie neemt de energieopname van de hersenen af en glucose kan er moeilijker in; alles wat energiestroom remt (veel suiker, diabetes, inactiviteit) verhoogt het risico. ⚠️ — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]] `1:05:41`
+- Beschermende factoren tegen Alzheimer laten energie stromen: beweging, niet te veel eten (vooral suiker) en ketonen. ⚠️ — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]] `1:09:16`
+- Als je 85 wordt is de kans op dementie, meestal Alzheimer, bijna een muntworp (hoog 40%); Alzheimer is de derde doodsoorzaak in de VS en volgens Perlmutter grotendeels voorkombaar. Vrouwen hebben twee keer zoveel risico als mannen. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `06:42`
+- De gangbare opvatting dat bèta-amyloid de centrale oorzaak is klopt volgens hem niet: je kunt plaques hebben zonder symptomen. Het aandeel Alzheimer-onderzoek dat zich op amyloid richt zakte in 10 jaar van ±een derde naar ±14%. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `06:11`
+- Alzheimer is primair een metabole aandoening: metabolisme (bloedsuiker, bloeddruk, lichaamsvet, bloedvetten) ligt stroomopwaarts van wat een goed brein slecht maakt. Een Brits onderzoek (AD SMART, 33 miljoen pond, ±1.000 mensen, 18 maanden) test metformine en Strattera. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `08:15`
+- Een Cochrane-analyse (20.342 deelnemers, 17 studies van 18 maanden) vond dat bèta-amyloid-medicijnen geen betekenisvolle vertraging geven; Perlmutter noemt ze grotendeels ineffectief en gevaarlijk en raadt ze af. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `1:35:48`
+- Een intranasale behandeling met erytropoëtine uit Cuba verbeterde bij Alzheimerpatiënten een standaard schaal met 4 punten tegenover 4 punten verslechtering bij placebo; één enkele studie. ⚠️ — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `1:32:43`
+- In een kleine studie (Tanzi, Ornish; 51 mensen met Alzheimer of MCI, 20 weken) met meer beweging, plantaardiger Mediterraan dieet, stressvermindering en een uur meditatie per dag verbeterde of stabiliseerde ±70%. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `1:34:16`
+- Zijn vader doorliep ±5 jaar van gedragsverandering tot overlijden; bewustzijn van het verlies is in het begin heel pijnlijk en verdwijnt later. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `1:41:58`
+
+## Verwant
+[[Sleep]], [[Insulin resistance]], [[Inflammation]], [[Depression]], [[Exercise]], [[Creativity]], [[Anxiety]], [[Parenting]], [[Alcohol]], [[Circadian rhythm]], [[Nutrition]], [[Mitochondria]], [[Blood sugar]], [[Social media]], [[Communication]]

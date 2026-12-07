@@ -1,0 +1,79 @@
+---
+type: concept
+afleveringen: 14
+---
+# Passion
+
+*Komt voor in 14 aflevering(en).*
+
+## Hoe gasten het zien
+- Je kunt alleen extreem hard werken als je van wat je doet houdt. — [[0059 - Eddie Hearn on Selling Matchroom For 5 Billion]]
+- Wie echt van iets houdt, raakt volgens Jake niet leeg; je kunt meerdere passies hebben. — [[0060 - Lessons From 50 Of The Worlds Greatest Minds with Jake Humphrey]]
+- Werk dat je echt graag doet is zeldzaam; je moet het vasthouden en omringen met mensen die je passie begrijpen. — [[0109 - Russell Howard How To Laugh Through Fear, Anxiety & Imposter Syndrome]]
+- Het idee van 'je passie vinden' suggereert een enkel verborgen ding dat je moet zoeken; dat zet mensen onnodig onder druk. — [[0125 - How To Finally Stop Procrastinating Oliver Burkeman]]
+- De innerlijke roep naar wat je enthousiast maakt; volg het binnen de grenzen van wat je moet doen. — [[0131 - Jonny Wilkinson Winning The World Cup Led To My Darkest Days]]
+- Je vindt passie niet, je bouwt het; en je moet duizend deuren sluiten en door één lopen. — [[0146 - Tom Bilyeu From Broke & Sleeping On The Floor To A $1 Billion Business]]
+- Kies iets wat je gratis zou doen; wie bezig is met zijn passie heeft geen vakantie nodig. — [[0205 - Neil deGrasse Tyson DO THIS Every Morning To Find Happiness & Meaning In]]
+- Kies werk waar je echt van houdt; daardoor kan een luie persoon toch veel doen en beter worden. — [[0220 - Romesh Ranganathan There's A Dark Voice In My Head That I've Learnt To Co]]
+- Raad aan zijn kinderen: volg wat je echt interesseert, daar zit overal kansen. — [[0300 - The Coffee Expert The Surprising Link Between Coffee, Mental Health, Depr]]
+- Zoek wat je liefhebt en ga er zo ver in dat je daden meer zeggen dan woorden; dat is de basis van elk succes. — [[0302 - Busta Rhymes His Death Stopped My Career! Busta Rhymes Finally Opens Up A]]
+
+## Advies
+- **Creeer een werkomgeving waarin mensen van hun werk houden.** — Zonder passie haal je niet het beste uit mensen, zeker niet als het niet hun eigen bedrijf is. — [[0059 - Eddie Hearn on Selling Matchroom For 5 Billion]] `47:41`
+- **Vind je passie door te zien wat je niet bent.** — Wie schrapt wat niet goed voor hem is, komt uit bij wie hij is. — [[0060 - Lessons From 50 Of The Worlds Greatest Minds with Jake Humphrey]] `38:46`
+- **Omring je met mensen die je passie begrijpen.** — Een gedeelde passie helpt het verschil tussen werk en vrije tijd te overbruggen. — [[0109 - Russell Howard How To Laugh Through Fear, Anxiety & Imposter Syndrome]] `18:12`
+- **Omring je met mensen die je passie begrijpen.** — Een gedeelde passie helpt het verschil tussen werk en vrije tijd te overbruggen. — [[0109 - Russell Howard How To Laugh Through Fear, Anxiety & Imposter Syndrome]] `18:12`
+- **Volg in elk moment je hoogste passie of enthousiasme, binnen de grenzen van wat je moet doen.** — Bouwt momentum en brengt je dichter bij je diepste intentie: volledig aanwezig zijn bij wat je graag doet. — [[0131 - Jonny Wilkinson Winning The World Cup Led To My Darkest Days]] `44:52`
+- **Zit elke dag een korte periode stil, zonder ideeen of planning.** — Creeert ruimte om los te komen van de externe trek en passie te voelen; effect is traag zichtbaar. — [[0131 - Jonny Wilkinson Winning The World Cup Led To My Darkest Days]] `50:00`
+- **Accepteer eerst wat er is voordat je beslist wat je nu wilt doen.** — Zonder acceptatie blijft verzet ('het zou anders moeten') je passie blokkeren. — [[0131 - Jonny Wilkinson Winning The World Cup Led To My Darkest Days]] `53:08`
+- **Sta open voor wat je past in plaats van te willen controleren hoe iets uitpakt.** — Een gegarandeerd resultaat eisen is controle en blokkeert nieuwe dingen. — [[0131 - Jonny Wilkinson Winning The World Cup Led To My Darkest Days]] `39:43`
+- **Sluit 999 van de 1000 deuren en loop door één.** — Je kunt maar in één ding tegelijk excelleren. — [[0146 - Tom Bilyeu From Broke & Sleeping On The Floor To A $1 Billion Business]] `1:15:33`
+- **Bezoek elk weekend iets nieuws om te ontdekken wat je wilt worden.** — Wie niet weet wat hij wil kan zichzelf blootstellen aan opties; wat je leuk vindt doe je beter. — [[0205 - Neil deGrasse Tyson DO THIS Every Morning To Find Happiness & Meaning In]] `24:56`
+- **Kies iets wat je gratis zou doen en maak daar je loopbaan van.** — Dan heb je nooit een droevige dag en geen vakantie van je werk nodig. — [[0205 - Neil deGrasse Tyson DO THIS Every Morning To Find Happiness & Meaning In]] `25:29`
+- **Luister naar anderen, maar wees onafhankelijk van geest.** — Anders word je een pingpongbal tussen meningen. — [[0205 - Neil deGrasse Tyson DO THIS Every Morning To Find Happiness & Meaning In]] `26:30`
+- **Blijf je vak regelmatig oefenen om overal beter in te worden.** — Het houdt de vaardigheid fris en bouwt zelfvertrouwen op. — [[0220 - Romesh Ranganathan There's A Dark Voice In My Head That I've Learnt To Co]] `44:59`
+- **Kies werk waar je echt van houdt en doe elke stap zo goed mogelijk.** — Je bent niet in controle over wat erna komt; liefde voor het werk maakt dat een luiere persoon toch hard gaat werken en meesterschap haalt. — [[0220 - Romesh Ranganathan There's A Dark Voice In My Head That I've Learnt To Co]] `1:15:28`
+- **Verken in je twintiger jaren wat je interesseert, en doe het in je dertigers goed zonder jezelf kapot te werken.** — Passie opent kansen; overwerken is volgens de gast een leugen en ongezond. — [[0300 - The Coffee Expert The Surprising Link Between Coffee, Mental Health, Depr]] `01:14:16`
+- **Identificeer waar je van houdt en blijf erin tot je het beheerst.** — Dit is de basis van elk succes, ongeacht het vak, en het gaat niet om geld maar om een gevoel in je ziel. — [[0302 - Busta Rhymes His Death Stopped My Career! Busta Rhymes Finally Opens Up A]] `48:46`
+- **Luister naar je innerlijke stem en volg je gave.** — Het kan de hele richting van je leven veranderen. — [[0302 - Busta Rhymes His Death Stopped My Career! Busta Rhymes Finally Opens Up A]] `54:02`
+- **Creëer een plek om te herstellen en te scheppen waar je alle afleiding buiten sluit.** — Het geeft vrede om beter met conflicten om te gaan. — [[0302 - Busta Rhymes His Death Stopped My Career! Busta Rhymes Finally Opens Up A]] `1:02:25`
+
+## Inzichten
+- Passie is voorwaarde voor een extreme werkethiek: je kunt jezelf voor de gek houden maar niet even goed worden. — [[0059 - Eddie Hearn on Selling Matchroom For 5 Billion]] `25:56`
+- Een team dat plezier heeft op het werk presteert beter; hij creeert een omgeving met eten, sportschool, zwembad en uitjes omdat je anders niet het beste uit mensen haalt. — [[0059 - Eddie Hearn on Selling Matchroom For 5 Billion]] `47:41`
+- Passie vind je ook via eliminatie: kijk welke mensen, dagen, telefoontjes en lunches je leegzuigen, schrap die, en wat overblijft is wie je bent. — [[0060 - Lessons From 50 Of The Worlds Greatest Minds with Jake Humphrey]] `38:46`
+- Passie raakt niet op; Jake vergelijkt het met de liefde voor zijn tweede kind, die uit het niets bijkwam zonder iets van de eerste af te nemen. Steven: passie is niet een verstopt paaseitje, je kunt er meerdere hebben. — [[0060 - Lessons From 50 Of The Worlds Greatest Minds with Jake Humphrey]] `39:48`
+- De vraag 'is hij je soulmate?' sleept aannames mee: dat je incompleet bent en faalt als je geen soulmate vindt. Hetzelfde geldt voor 'heb je je passie gevonden?'. Trek de vraag zelf in twijfel, want de vraag kan je schaden als je hem accepteert. — [[0077 - Elizabeth Day Opens Up About Heartbreak, Miscarriage & Failure]] `43:00`
+- Passie klinkt als chaos en onrust (intens chemie, verliefd op het eerste gezicht), terwijl Elizabeth veiligheid en gekend worden echte romantiek vindt; een relatie of bedrijf is geen mislukking omdat het eindigt als je ervan leerde. — [[0077 - Elizabeth Day Opens Up About Heartbreak, Miscarriage & Failure]] `44:03`
+- Er zijn twee routes naar een bedrijf: van passie en inzicht, of van een businessplan met veel geld en een Harvard-achtergrond; het tweede werkt vaak in Silicon Valley, maar zij moet passie hebben voor wat ze verkoopt. — [[0099 - How I Built 5 Multi-Million Dollar Companies Marcia Kilgore]] `47:14`
+- Je wordt niet verlegen geboren: dat komt door je omgeving. Je kunt verlegen zijn en tóch vuur hebben; passie moet eruit. — [[0100 - Ann Summers CEO The Heartbreaking Story Of One Of Britain’s Richest Women]] `18:44`
+- Zonder grappen schrijven zou hij een lastpak in de supermarkt worden; er is een 'verlies van doel'. Lachen geeft verlichting: je bent even buiten deze wereld en komt herconfigureerd terug. — [[0109 - Russell Howard How To Laugh Through Fear, Anxiety & Imposter Syndrome]] `1:15:56`
+- Hard werken aan iets wat je graag doet is geen giftige productiviteit; het is het opgaan in je werk zoals Picasso. Beseffen dat je betaald wordt voor een hobby helpt om uit een sombere bui te komen. — [[0109 - Russell Howard How To Laugh Through Fear, Anxiety & Imposter Syndrome]] `1:31:11`
+- Competentie en passie zijn beide nodig: Steven vertelt over een mentee van 35 die accountant werd omdat ze goed was in wiskunde maar er nooit om gaf; kansen volgen zonder te vragen wat je belangrijk vindt leidt tot spijt. — [[0118 - Rochelle Humes Learning To Be At Peace With Uncertainty]] `44:15`
+- Woorden als 'passie vinden' sturen ons verkeerd: 'vinden' suggereert zoeken, 'passie' in enkelvoud suggereert dat er maar één bestaat. Daardoor voelen mensen zich mislukt als ze die niet vinden; misschien is er meer dan één en hoef je niet te zoeken. — [[0125 - How To Finally Stop Procrastinating Oliver Burkeman]] `46:08`
+- Zijn vrede en vreugde kwamen op momenten dat zijn hoofd door zijn hart werd geinspireerd, maar hij probeerde zijn hart te sturen met zijn hoofd en leerde van de 99 procent stress in plaats van het ene mooie moment. — [[0131 - Jonny Wilkinson Winning The World Cup Led To My Darkest Days]] `20:08`
+- Passie en opwinding verdwijnen als je in overlevingsmodus zit; hij verloor zijn passie voor de sport niet, maar creativiteit, groei, verbinding en vreugde zijn irrelevant als je overleeft. — [[0131 - Jonny Wilkinson Winning The World Cup Led To My Darkest Days]] `53:39`
+- Passie vind je niet, je bouwt die. Bilyeu raakt snel gepassioneerd door vele zaken (anime, Grieks, boeken, storytelling, games) en zegt: je staat in een kamer met duizend deuren, je taak is er 999 sluiten; hij herinvent zichzelf elke 10 jaar. Het geloof 'je kunt alles wat je wilt, maar niet alles tegelijk' kwelt hem. — [[0146 - Tom Bilyeu From Broke & Sleeping On The Floor To A $1 Billion Business]] `1:13:27`
+- Een bezoek op negenjarige leeftijd aan het Hayden Planetarium plantte het zaadje voor zijn levenswerk; zijn ouders trokken elk weekend naar andere plekken om zijn broer, zus en hem bloot te stellen aan talentvolle volwassenen buiten standaardberoepen. — [[0205 - Neil deGrasse Tyson DO THIS Every Morning To Find Happiness & Meaning In]] `03:39`
+- Een carrière vormt zich niet door één moment maar door voortdurende investering in tijd, energie en focus. — [[0205 - Neil deGrasse Tyson DO THIS Every Morning To Find Happiness & Meaning In]] `02:37`
+- Veel mensen weten pas op de universiteit wat ze willen; als je op je 30e nog niet weet wat je wilt is dat prima, maar zet jezelf bloot aan nieuwe dingen. — [[0205 - Neil deGrasse Tyson DO THIS Every Morning To Find Happiness & Meaning In]] `23:55`
+- Kies iets wat je gratis zou doen; wie zijn passie volgt heeft geen vakantie nodig, want ook op het strand denkt hij aan het universum. — [[0205 - Neil deGrasse Tyson DO THIS Every Morning To Find Happiness & Meaning In]] `25:29`
+- Luister naar anderen maar verwerk het in je eigen sensibiliteit; anders word je een pingpongbal tussen meningen. — [[0205 - Neil deGrasse Tyson DO THIS Every Morning To Find Happiness & Meaning In]] `26:30`
+- Hij meet geluk niet dagelijks; de maatstaf is of hij zo goed is als hij kan in wat hij doet, en beter wordt. Wie niet wil verbeteren kan beter iets anders doen. — [[0205 - Neil deGrasse Tyson DO THIS Every Morning To Find Happiness & Meaning In]] `55:06`
+- Hij denkt dat zonder die klap hij geen comedian was geworden: de ervaring definieerde wie hij is en liet hem later een ongebruikelijk pad kiezen in plaats van de mijlpalen van zijn ouders. — [[0220 - Romesh Ranganathan There's A Dark Voice In My Head That I've Learnt To Co]] `20:11`
+- De snelle val van zijn vader en de mislukte route naar traditioneel succes lieten hem een andere weg kiezen: hij hecht minder gewicht aan geld en de mooie woning en wil gedreven worden door het werk zelf, omdat ook geld najagen mis kan gaan. — [[0220 - Romesh Ranganathan There's A Dark Voice In My Head That I've Learnt To Co]] `38:48`
+- Hij zou de negatieve stem hebben wat hij ook deed, dus doet hij maar iets wat hij echt leuk vindt. Regelmatig optreden maakt hem beter in al zijn andere werk (televisie, panelshows, dit gesprek) omdat het een spier traint. — [[0220 - Romesh Ranganathan There's A Dark Voice In My Head That I've Learnt To Co]] `44:29`
+- Volg wat je oprecht interesseert; in de jaren 2000 was koffie geen carrière, maar passie plus doorzetten leidde tot kansen. De hustle-cultuur van urenlang werken noemt hij een leugen en ongezond. — [[0300 - The Coffee Expert The Surprising Link Between Coffee, Mental Health, Depr]] `01:13:13`
+- Zijn grootste drijfveer was zijn vader kunnen zeggen: ik heb het je gezegd. Hij schreef dit op een briefje op zijn muur en keek er elke dag naar. — [[0302 - Busta Rhymes His Death Stopped My Career! Busta Rhymes Finally Opens Up A]] `40:23`
+- Wie iets echt liefheeft en het zo beheerst dat zijn daden spreken, legt de basis voor succes; het gaat niet om geld maar om een gevoel in je ziel. — [[0302 - Busta Rhymes His Death Stopped My Career! Busta Rhymes Finally Opens Up A]] `48:46`
+- Een liedje kan iemands leven veranderen; Busta stelt zich voor dat een kind van tien dat liedje nu als CEO van Google noemt. — [[0302 - Busta Rhymes His Death Stopped My Career! Busta Rhymes Finally Opens Up A]] `52:25`
+- Iedereen heeft een gave en een innerlijke stem (instinct, vibe); luister ernaar, sluit je aan en loop in je doel. — [[0302 - Busta Rhymes His Death Stopped My Career! Busta Rhymes Finally Opens Up A]] `54:02`
+- De studio is voor hem een plek zonder ruzies en afleiding waar hij zijn vrede vindt, creëert en daarna met meer rust terugkomt bij de mensen met wie hij conflict heeft. — [[0302 - Busta Rhymes His Death Stopped My Career! Busta Rhymes Finally Opens Up A]] `1:02:25`
+
+## Protocollen
+- **Passie vinden door eliminatie**: Noteer mensen, dagen, reizen en gesprekken die je leegzuigen → Schrap wat niet goed voor je is → Kijk na verloop van tijd wat overblijft → Vraag je dan af wie je bent en waar je voor staat — [[0060 - Lessons From 50 Of The Worlds Greatest Minds with Jake Humphrey]] `38:46`
+- **Passie volgen binnen verplichtingen**: Neem de verplichting (werk, rit, taak) als gegeven. → Vraag je af: wat is nu mijn hoogste opwinding of passie? → Volg dat intuitief en impulsief, ook in kleine dingen (iets luisteren, iemand bellen, iets dromen). → Herhaal elk moment; zo ontstaat momentum en nieuwe kansen. — [[0131 - Jonny Wilkinson Winning The World Cup Led To My Darkest Days]] `45:23`
+- **Doe elke stap zo goed mogelijk zonder naar het eindpunt te kijken**: Kies iets waar je echt van houdt. → Denk niet aan de beloning of het carrierepad erna. → Doe deze taak of dit optreden zo goed als je kunt. → Laat de rest over aan wat je niet kunt beinvloeden. — [[0220 - Romesh Ranganathan There's A Dark Voice In My Head That I've Learnt To Co]] `1:15:28`
+
+## Verwant
+[[Resilience]], [[Social media]], [[Parenting]], [[Relationships]], [[Grief]], [[Creativity]], [[Mental health]], [[Anxiety]], [[Purpose]], [[Happiness]], [[Work-life balance]], [[Self-awareness]], [[Identity]], [[Leadership]], [[Communication]]

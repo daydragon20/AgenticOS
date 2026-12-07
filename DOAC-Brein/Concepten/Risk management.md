@@ -1,0 +1,34 @@
+---
+type: concept
+afleveringen: 5
+---
+# Risk management
+
+*Komt voor in 5 aflevering(en).*
+
+## Hoe gasten het zien
+- Ze noemt zichzelf geen risiconemer en baseerde de stap naar fulltime creator op een Excel-projectie en een parttime overgang. — [[0091 - Patricia Bright How She Made Her Millions]]
+- Beperk het neerwaartse risico, bijvoorbeeld het eerste vliegtuig kunnen terugsturen na 12 maanden. — [[0203 - Richard Branson How A Dyslexic Drop-out Built A Billion Dollar Empire]]
+
+## Advies
+- **Bereken de kans op schade per optie bij een zorgelijke situatie.** — Emotie leidt tot overreactie die zelf schade kan veroorzaken (Steven). — [[0060 - Lessons From 50 Of The Worlds Greatest Minds with Jake Humphrey]] `11:55`
+- **Maak een Excel-projectie voordat je je baan opzegt.** — Zo komt je vertrouwen uit cijfers in plaats van uit een gok; Patricia noemt zichzelf geen risiconemer. — [[0091 - Patricia Bright How She Made Her Millions]] `31:33`
+- **Bouw de overstap geleidelijk op.** — Zo beperk je het risico en test je het nieuwe pad. — [[0091 - Patricia Bright How She Made Her Millions]] `32:05`
+- **Beperk het neerwaartse risico bij een grote nieuwe stap.** — Zo kan een mislukking het bestaande bedrijf niet breken. — [[0203 - Richard Branson How A Dyslexic Drop-out Built A Billion Dollar Empire]] `33:56`
+
+## Inzichten
+- Steven toont met een voorbeeld hoe kansdenken emotie vervangt: als één persoon de wachtwoorden van klanten had kunnen zien, is de kans op misbruik minder dan 1 procent. Alle klanten bellen verhoogt de kans op schade; een mail die tweestapsverificatie aanbeveelt brengt die naar nul. — [[0060 - Lessons From 50 Of The Worlds Greatest Minds with Jake Humphrey]] `11:55`
+- Neem realistische stappen: Fogle klom op de Everest voordat hij naar K2 ging, een veel gevaarlijkere berg, en weigerde grote prime-time shows omdat de sprong te groot was. Zijn rolwens als acteur zou hij liever in een klein theater beginnen dan in een Spielberg-film. — [[0081 - Ben Fogle - Overcoming My Lifelong Battle With Self-doubt]] `1:01:04`
+- Door de ervaring dat ze niet op het systeem of anderen kan rekenen voor veiligheid, zorgt ze zelf voor haar zekerheid via acties die ze zelf in de hand heeft; dat maakt haar een realist die zich voorbereidt op het moment dat iets misgaat. — [[0091 - Patricia Bright How She Made Her Millions]] `09:48`
+- Haar vertrouwen om uit de bankwereld te stappen kwam uit een Excel-projectie: ze vergeleek verwachte inkomsten en levensstijl in de bank met die als creator en zag dat de cijfers gezond genoeg waren, ook als het maar twee jaar zou duren. — [[0091 - Patricia Bright How She Made Her Millions]] `31:33`
+- Ze sprong niet in het diepe: ze nam ontslag maar nam een parttime baan zodat ze nog steeds inkomen had en daarnaast content kon maken. — [[0091 - Patricia Bright How She Made Her Millions]] `32:05`
+- Tegenwerpingen van zijn team ('dit is onmogelijk') werden telkens beantwoord door drie of vier kleine problemen op te lossen; dat gaf de illusie dat het grote probleem ook oplosbaar was. Een vroege obstakel had alles kunnen stoppen. — [[0202 - (EXCLUSIVE) Billy McFarland The Man Behind The Infamous Fyre Festival Dis]] `31:36`
+- Hij beperkte het risico door een tweedehands 747 van Boeing te leasen met het recht die na twaalf maanden terug te geven. — [[0203 - Richard Branson How A Dyslexic Drop-out Built A Billion Dollar Empire]] `33:56`
+- Na het ongeluk met een testvlucht van Virgin Galactic overwoog hij te stoppen, maar de ingenieurs, aspirant-astronauten en de families van de piloten zeiden unaniem dat hij door moest gaan; het blijft vroege fase met risico's, maar de motor kan automatisch worden uitgeschakeld. — [[0203 - Richard Branson How A Dyslexic Drop-out Built A Billion Dollar Empire]] `57:34`
+
+## Protocollen
+- **Kansdenken bij een crisis (Steven)**: Houd het probleem voor je uit in plaats van erin te vallen → Schat de kans op schade van het risico zelf (hier minder dan 1 op 100) → Schat de kans op schade van je emotionele reactie (alle klanten bellen) → Zoek een alternatief dat de kans op schade naar nul brengt (mail met advies om tweestapsverificatie aan te zetten) — [[0060 - Lessons From 50 Of The Worlds Greatest Minds with Jake Humphrey]] `11:55`
+- **Overstap van baan naar creator volgens Patricia**: Maak een Excel-projectie van je inkomen en levensstijl in de huidige baan. → Maak dezelfde projectie voor de nieuwe route en vergelijk. → Kies pas bij gezonde cijfers, ook als het maar voor twee jaar is. → Zeg je baan op maar neem een parttimebaan om te blijven verdienen. → Maak ondertussen content en bouw door. — [[0091 - Patricia Bright How She Made Her Millions]] `31:33`
+
+## Verwant
+[[Mental health]], [[Personal branding]], [[Intrinsic motivation]], [[Social media]], [[Anxiety]], [[Authenticity]], [[Honesty]], [[Focus]], [[Success]], [[Failure]], [[Competition]], [[Purpose]], [[Identity]], [[Mindfulness]], [[Consistency]]

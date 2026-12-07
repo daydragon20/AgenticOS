@@ -1,0 +1,19 @@
+---
+type: concept
+afleveringen: 1
+---
+# Gordian knot
+
+*Komt voor in 1 aflevering(en).*
+
+## Hoe gasten het zien
+- Alexander de Grote verwijderde de paal waar de knoop omheen zat en kon hem daardoor ontwarren; we zitten vast omdat we niet zien wat ons vasthoudt. — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]]
+
+## Inzichten
+- Alexander ontwarde de Gordiaanse knoop door de paal te verwijderen en te zien hoe de knoop in elkaar zat; we zitten vast omdat we niet zien wat ons vasthoudt. — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]] `13:28`
+
+## Protocollen
+- **De knoop ontwarren**: Benoem je probleem; bepaal of het een probleem of een situatie is. → Zoek het verborgen 'maar' (twee wensen die niet samen kunnen). → Zeg je doel en voor wie het is. → Vergeef wat je vasthoudt (sunk cost, status, de stemmen). → Kies één kant en maak een nieuwe beslissing. — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]] `17:43`
+
+## Verwant
+[[Practice]], [[Cul-de-sac]], [[Purpose]], [[Marketing]], [[Consistency]], [[Loss aversion]], [[Shame]], [[Artificial intelligence]], [[Authenticity]], [[Tension]], [[Sunk cost]], [[Resistance]], [[Imposter syndrome]], [[Traction]], [[The Dip]]

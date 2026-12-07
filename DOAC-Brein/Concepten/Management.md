@@ -1,0 +1,27 @@
+---
+type: concept
+afleveringen: 5
+---
+# Management
+
+*Komt voor in 5 aflevering(en).*
+
+## Hoe gasten het zien
+- Doelen stellen en mensen aansturen om ze te halen; belangrijk maar niet hetzelfde als leiderschap. — [[0133 - Karren Brady How To Win At Entrepreneurship & Love (at the same time)]]
+- Neistat voelt zich een slechte manager en vermijdt nu medewerkers; hij ziet dit als belangrijkste faalfactor bij CNN. — [[0306 - Casey Neistat (The Untold Story) I was a homeless dad at 15 & had $200k d]]
+
+## Advies
+- **Geef kritiek en feedback aan mensen in je team in plaats van het te laten glippen.** — Het bevestigt dat ze erbij horen; negeren maakt hen overbodig. Niet conflict maar verwaarlozing is de vijand. — [[0162 - Malcolm Gladwell Working From Home Is Destroying Us!]] `1:14:37`
+
+## Inzichten
+- Je kunt volgens haar niet iedereen leren om ideeën te bedenken, maar wel de omgeving daarvoor creëren; wie geen nieuwe ideeën heeft is vaak goed in andere dingen, en management is mensen op de juiste plek zetten. — [[0099 - How I Built 5 Multi-Million Dollar Companies Marcia Kilgore]] `46:14`
+- Leiderschap is niet management: management stelt doelen en stuurt mensen aan om ze te halen, leiderschap is visie, en de kunst is anderen te overtuigen die visie te geloven en te helpen realiseren. — [[0133 - Karren Brady How To Win At Entrepreneurship & Love (at the same time)]] `24:57`
+- Een voetbalclub maakt niets anders dan voetballers; alle bezittingen zijn mensen. Daarom draait het om het beheren van diversiteit en een omgeving waarin iedereen zijn vaardigheid kan inzetten en gewaardeerd wordt, zonder plafond voor ambitie. — [[0133 - Karren Brady How To Win At Entrepreneurship & Love (at the same time)]] `29:38`
+- Niet conflict maar verwaarlozing drijft mensen weg. Een manager die kritiek geeft (hier is hoe het beter kan) bevestigt dat iemand bij het team hoort; schouderophalend 'whatever' maakt iemand overbodig. — [[0162 - Malcolm Gladwell Working From Home Is Destroying Us!]] `1:14:07`
+- Op de festivaldag ontbraken systemen en overzicht; het team was uitgeput, een storm kwam en er waren rond de 800 mensen (veel lokale aannemers) op het terrein, maar hij kon niemand vinden. Beheer en systemen waren zijn zwakte. — [[0202 - (EXCLUSIVE) Billy McFarland The Man Behind The Infamous Fyre Festival Dis]] `57:06`
+- Zijn bedrijf werd voor 36 miljoen dollar verkocht aan CNN, maar medewerkers waren niet blij met een uitbetaling want ze wilden bouwen; hij voelde zich alsof hij ze teleurstelde. — [[0306 - Casey Neistat (The Untold Story) I was a homeless dad at 15 & had $200k d]] `1:16:09`
+- Na de verkoop was hij een maand later 'peak hubris', 11 maanden later werden hij en zijn partner ontslagen. Hij verwijt het mislukken bij CNN geheel zichzelf: hij herkende niet dat CNN van hem leiding verwachtte, en door ego en naïviteit zag hij de kans niet. — [[0306 - Casey Neistat (The Untold Story) I was a homeless dad at 15 & had $200k d]] `1:19:13`
+- Nu heeft hij geen werknemers of assistent meer, uit een soort posttraumatische stress van het ervaren falen als manager; hij dweilt zijn eigen vloeren. — [[0306 - Casey Neistat (The Untold Story) I was a homeless dad at 15 & had $200k d]] `1:17:41`
+
+## Verwant
+[[Hiring]], [[Creativity]], [[Happiness]], [[Work-life balance]], [[Relationships]], [[Grief]], [[Gratitude]], [[Leadership]], [[Sales]], [[Innovation]], [[Honesty]], [[Imposter syndrome]], [[Product-market fit]], [[Delegation]], [[Trust]]

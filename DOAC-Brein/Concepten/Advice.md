@@ -1,0 +1,15 @@
+---
+type: concept
+afleveringen: 1
+---
+# Advice
+
+*Komt voor in 1 aflevering(en).*
+
+## Hoe gasten het zien
+
+## Inzichten
+- Advies is altijd bespoke, zoals een recept van een dokter: je kunt niet generiek zeggen 'geloof in jezelf' zonder iemands vaardigheid, aspiraties en mindset te kennen. — [[0081 - Ben Fogle - Overcoming My Lifelong Battle With Self-doubt]] `1:33:42`
+
+## Verwant
+[[Education system]], [[Purpose]], [[Online anonymity]], [[Confidence]], [[Narrative control]], [[Intrinsic motivation]], [[Risk management]], [[Social comparison]], [[Fame]], [[Nature therapy]], [[Growth]], [[Endurance]], [[Extrinsic motivation]], [[Reality TV]], [[Self-confidence]]

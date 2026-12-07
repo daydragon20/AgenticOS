@@ -1,0 +1,17 @@
+---
+type: concept
+afleveringen: 2
+---
+# Marketing & sales
+
+*Komt voor in 2 aflevering(en).*
+
+## Hoe gasten het zien
+
+## Inzichten
+- Topverkopers zeggen allemaal dat het hen boos maakt als iemand aan hun woorden twijfelt; voor verkopers is hun eigen persoon het product. Bij goede leraren is het juist omgekeerd: twijfel van een leerling is leren. — [[0140 - How To Find Ultimate Fulfilment At Work Marcus Buckingham]] `22:15`
+- Een oude vaardigheid, het promoten van nachtclubs, bleek om te zetten naar het promoten van een goed doel: hij mailde zijn clublijst van 15.000 mensen voortaan over de operaties en het werk van de artsen. — [[0153 - How I Raised $700 Million Charity Water Founder]] `32:35`
+- Zijn geloof dat hij het kon kwam van het kleine succes met Mercy Ships: een donatiegalerij en een publiek dat reageerde op foto's van echte mensen. De vaardigheden waarmee hij eerder mensen naar clubs lokte, werkten ook voor een zinvol doel. — [[0153 - How I Raised $700 Million Charity Water Founder]] `48:11`
+
+## Verwant
+[[Love at work]], [[Theory X and Y]], [[Meditation]], [[Check-in]], [[Relationship]], [[Peter principle]], [[Red threads]], [[Employee engagement]], [[Active listening]], [[Person-job fit]], [[Ouderschap & opvoeding]], [[Stammering]], [[Manager]], [[Flow]], [[Open-ended questions]]

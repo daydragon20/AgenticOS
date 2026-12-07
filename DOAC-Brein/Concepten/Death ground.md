@@ -1,0 +1,17 @@
+---
+type: concept
+afleveringen: 1
+---
+# Death ground
+
+*Komt voor in 1 aflevering(en).*
+
+## Hoe gasten het zien
+- Wie een vijand voor de keuze plaatst tussen vechten of sterven, maakt hem tot een dodelijke tegenstander. — [[0628 - 90 Million People Why Iran Is The Most Incompetent War In Human History]]
+
+## Inzichten
+- Onbeperkte doelen (regimewissel tot genocide) zetten de tegenstander op death ground: hij moet vechten omdat hij anders sterft. Dat verandert zelfs een dysfunctioneel land in een dodelijke vijand, zoals Hitler ontdekte bij de Sovjet-Unie. — [[0628 - 90 Million People Why Iran Is The Most Incompetent War In Human History]] `21:19`
+- Als de Iraanse leiding voor de keuze wordt gezet tussen vechten en sterven, zal ze problemen blijven maken zolang Trump en Netanyahu aan de macht zijn; Paine vreest een tactische kernbom door Trump. ⚠️ — [[0628 - 90 Million People Why Iran Is The Most Incompetent War In Human History]] `25:28`
+
+## Verwant
+[[Democratic core]], [[Economic growth]], [[Dictatorship]], [[Deterrence]], [[Problem vs situation]], [[Levels of war]], [[Sanctions]], [[Limited vs unlimited objectives]], [[Disinformation]], [[Maritime order]], [[Alliance system]], [[Pivotal error]], [[American hubris]], [[Rules-based order]], [[Compounding wealth]]

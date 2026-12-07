@@ -1,0 +1,20 @@
+---
+type: concept
+afleveringen: 1
+---
+# Monopoly
+
+*Komt voor in 1 aflevering(en).*
+
+## Hoe gasten het zien
+- Een strategisch monopolie (bijv. Amazon, Google) smoort concurrentie; Priestley en Hanauer vinden opsplitsen een krachtig middel. — [[0587 - Death of the Middle Class Billionaire vs Entrepreneur DEBATE - Daniel Pri]]
+
+## Inzichten
+- Consolidatie van bedrijven verhoogt prijzen, verlaagt lonen, vermindert keuze en vertraagt innovatie. Bedrijven opbreken (Amazon Retail, Prime en AWS) is daarom volgens beide gasten effectief, omdat monopolies kruissubsidiëring gebruiken om concurrenten te weren. — [[0587 - Death of the Middle Class Billionaire vs Entrepreneur DEBATE - Daniel Pri]] `2:10:11`
+- Amazon's geheim was een negatieve cash conversion cycle: klanten betaalden direct, leveranciers pas na 90 dagen, waardoor groei geld opleverde in plaats van kostte en winst niet nodig was. — [[0587 - Death of the Middle Class Billionaire vs Entrepreneur DEBATE - Daniel Pri]] `2:11:12`
+
+## Protocollen
+- **Progressief arbeids- en regelstelsel (Hanauer)**: Leg de hoogste minimumlonen en overwerknormen op aan de grootste bedrijven → Leg middelgrote bedrijven minder zwaar op en kleine bedrijven nog minder → Houd regels voor kleine bedrijven eenvoudiger en flexibeler, omdat eenmansbedrijven de handleiding niet kunnen lezen → Maak kapitaal gemakkelijk toegankelijk via overheidsprogramma's → Remmen van consolidatie via kartelbeleid en het opsplitsen van strategische monopolies — [[0587 - Death of the Middle Class Billionaire vs Entrepreneur DEBATE - Daniel Pri]] `1:54:06`
+
+## Verwant
+[[Baby bond]], [[Competition]], [[Regulation trade-offs]], [[Bargaining power]], [[K-shaped economy]], [[Hiring]], [[Marginal productivity theory]], [[Middle class]], [[Sovereign wealth fund]], [[Artificial intelligence]], [[Innovation]], [[Personal agency]], [[Ergodicity]], [[Human flourishing]], [[Universal basic income]]

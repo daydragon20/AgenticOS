@@ -1,0 +1,40 @@
+---
+type: concept
+afleveringen: 7
+---
+# Victimhood
+
+*Komt voor in 7 aflevering(en).*
+
+## Hoe gasten het zien
+- Slachtofferschap als identiteit levert sympathie op en wordt door sociale media beloond, maar houdt je vast. — [[0111 - The Subtle Art Of Not Giving A Fck Mark Manson]]
+- Blaam leggen buiten jezelf als zelfbescherming van het zelfbeeld en gevoel van veiligheid; vaak aangeleerd van ouders en voortkomend uit trauma. — [[0129 - Dr Rangan Chatterjee 3 Steps To Core Happiness]]
+- Slachtofferrol geeft sociale beloning en tribale steun, maar ontneemt je het vermogen om te veranderen en vaardigheden op te bouwen. — [[0146 - Tom Bilyeu From Broke & Sleeping On The Floor To A $1 Billion Business]]
+- Verschil tussen werkelijk slachtoffer zijn en slachtofferschap als identiteit maken, dat kost mentaal, emotioneel en spiritueel. — [[0160 - Victimhood & Self-sabotage Is Destroying The World In 2022 Africa Brooke]]
+- Cole weigert zijn wonden als identiteit te dragen en richt zich op de kracht die pijn oplevert in plaats van op de pijn zelf. — [[0229 - Cole Sprouse My Narcissistic Mum Sacrificed My Childhood For Fame!]]
+- Je problemen bij je ouders leggen is volgens Simon onmachtig en niet nuttig; kies introspectie met verantwoordelijkheid. — [[0230 - Simon Sinek Opens Up About His Struggle with Loneliness, Love, Dating!]]
+- Mentale houding van 'ze deden mij dit' die vergiftigt; hij herkadert tegenslag als kans en medicijn. — [[0244 - Macklemore How I Destroyed My Addiction & Overcame My Darkest Times]]
+
+## Advies
+- **Laat je verhaal van slachtofferschap los als identiteit.** — Vasthouden maakt veranderen onmogelijk, hoe angstig loslaten ook voelt. — [[0111 - The Subtle Art Of Not Giving A Fck Mark Manson]] `1:06:09`
+- **Neem persoonlijke verantwoordelijkheid en wijs de slachtofferrol af, zonder je pijn te ontkennen.** — Het is waar en optimistisch en geeft je de kracht je leven 100 keer beter te maken. — [[0146 - Tom Bilyeu From Broke & Sleeping On The Floor To A $1 Billion Business]] `36:22`
+- **Beslis dat je jezelf niet als slachtoffer labelt maar focus op wat je kunt controleren.** — Een label beïnvloedt gedrag en zelfvertrouwen. — [[0160 - Victimhood & Self-sabotage Is Destroying The World In 2022 Africa Brooke]] `1:29:46`
+- **Herkader tegenslag als kans en medicijn, niet als slachtofferschap.** — Dit geeft betekenis en vervulling; slachtoffergedachten vergiftigen. — [[0244 - Macklemore How I Destroyed My Addiction & Overcame My Darkest Times]] `1:04:14`
+
+## Inzichten
+- Mensen die veel hebben meegemaakt kunnen moeilijk verantwoordelijkheid nemen omdat het betekent dat je iets moet veranderen, en omdat hun verhaal hun identiteit en sympathiebron is geworden. — [[0111 - The Subtle Art Of Not Giving A Fck Mark Manson]] `1:06:09`
+- Sociale media en algoritmen belonen zelfmedelijden en blame, wat Manson een 'victimhood Olympics' noemt. — [[0111 - The Subtle Art Of Not Giving A Fck Mark Manson]] `1:07:11`
+- Slachtofferschap is vaak zelfbescherming: het is veiliger om te denken dat het probleem buiten jou ligt. Het wordt doorgegeven door ouders en komt voort uit onverwerkt trauma. Mensen kunnen op elke leeftijd veranderen, ook een moeder van 81. — [[0129 - Dr Rangan Chatterjee 3 Steps To Core Happiness]] `57:24`
+- Het tegenargument: wie slachtoffer is van echte onrecht krijgt de steun en erkenning van de maatschappij, wat goed voelt, maar alleen met jezelf voel je je machteloos en donker (hij noemt zelfmoord de hoofdoorzaak van overlijden onder tienerjongens, leeftijdsafhankelijk). Hij erkent dat de kaarten voor sommigen echt tegen zijn en dat erkenning goed voelt. ⚠️ — [[0146 - Tom Bilyeu From Broke & Sleeping On The Floor To A $1 Billion Business]] `32:13`
+- Een slachtofferidentiteit geeft stam en gemeenschap, maar kost de capaciteit om te veranderen en vaardigheden op te bouwen. Vaardigheden hebben nut en geven je de kans de groep te dienen, wat een ingebouwde drijfveer is. — [[0146 - Tom Bilyeu From Broke & Sleeping On The Floor To A $1 Billion Business]] `34:47`
+- Kracht is de wereld voor je zien die beter is, je ogen openen en de vaardigheden verwerven om die waar te maken. Daarvoor heb je verantwoordelijkheid nodig, en daarvoor moet je de slachtofferrol afwijzen. Het verraderlijke van excuses is dat ze geldig zijn; de vraag is of ze je vooruit helpen. — [[0146 - Tom Bilyeu From Broke & Sleeping On The Floor To A $1 Billion Business]] `36:22`
+- Blame is een schild voor kwetsbaar zelfbeeld: het beschermt je tegen de gedachte dat je tekortschiet, en voor sommigen is verantwoordelijkheid het bewijs van hun ontoereikendheid. — [[0160 - Victimhood & Self-sabotage Is Destroying The World In 2022 Africa Brooke]] `48:46`
+- Een cultuur die slachtofferschap beloont leert jonge mensen geen emotionele veerkracht; er is een groot verschil tussen echt slachtoffer zijn en slachtofferschap als identiteit voor alles gebruiken. — [[0160 - Victimhood & Self-sabotage Is Destroying The World In 2022 Africa Brooke]] `50:18`
+- Brooke zegt dat ze als zwarte vrouw in het Westen niet onderdrukt is, ook al kent ze echte onderdrukking uit Zimbabwe en strijdt ze tegen vrouwelijke genitale verminking. Ze weigert een slachtofferlabel omdat dit kost aan geestelijke gezondheid en een leugen zou zijn. ⚠️ — [[0160 - Victimhood & Self-sabotage Is Destroying The World In 2022 Africa Brooke]] `1:25:06`
+- Cole wil zich nooit een slachtoffer noemen; de media benadrukken wonden terwijl de kracht die pijn oplevert minder aandacht krijgt. Hij ziet Oprah als voorbeeld van triomf over pijn. — [[0229 - Cole Sprouse My Narcissistic Mum Sacrificed My Childhood For Fame!]] `17:37`
+- Onderscheid introspectie met verantwoordelijkheid van slachtofferschap: je ouders de schuld geven is onmachtig. Je kunt ze zonder wrok vergeven en zelf de vaardigheden leren die ze niet hadden. — [[0230 - Simon Sinek Opens Up About His Struggle with Loneliness, Love, Dating!]] `44:51`
+- Geluk is vluchtig; wat houdbaar is, is betekenis en doel. Beproevingen zoals verdriet of verraad kunnen als medicijn en zegen worden gebruikt. — [[0244 - Macklemore How I Destroyed My Addiction & Overcame My Darkest Times]] `1:03:10`
+- Slachtofferdenken ('ze deden mij dit') is toxisch; zien als kans en met geloof schoon en eerlijk blijven creëert betekenis. — [[0244 - Macklemore How I Destroyed My Addiction & Overcame My Darkest Times]] `1:04:14`
+
+## Verwant
+[[Personal responsibility]], [[Trauma]], [[Identity]], [[Vulnerability]], [[Anxiety]], [[Self-awareness]], [[Social media]], [[Communication]], [[Hedonic adaptation]], [[Self-esteem]], [[Boundaries]], [[Honesty]], [[Affirmations]], [[Empathy]], [[Locus of control]]

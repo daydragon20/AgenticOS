@@ -1,0 +1,45 @@
+---
+type: concept
+afleveringen: 7
+---
+# First principles thinking
+
+*Komt voor in 7 aflevering(en).*
+
+## Hoe gasten het zien
+- Terug naar de onderliggende behoefte en vragen of je die anders kunt vervullen dan het standaardmodel. — [[0057 - E56 She Cheated On Me and Thats Not All - with Dr. Aria]]
+- Een gangbare werkwijze negeren en vanuit de basis opnieuw bedenken hoe het beter kan; volgens Tom de manier waarop veel oprichters denken. — [[0086 - Monzo CEO On Death Threats, Depression & Digital Banking Wars - Tom Blomf]]
+- Dingen terugbrengen tot de kleinste componenten en vanuit begrip opnieuw opbouwen in plaats van copy-paste. — [[0115 - The “Winning Expert” How To Become The Best You Can Be Sir David Brailsfo]]
+- Zelf redeneren vanuit het probleem (gezondheid is 24/7) in plaats van conventies te volgen, bijvoorbeeld geen scherm, wel een modulaire oplader. — [[0189 - Whoop Founder How I Built A $3.6 BILLION Company & BEAT Apple! Will Ahmed]]
+- Beginnen bij wat waar is en een oplossing bouwen, niet kopiëren hoe het eerder gedaan werd. — [[0195 - Bumble Founder World’s Youngest Female Self-Made Billionaire Whitney Wolf]]
+- Conventies in twijfel trekken en terug naar wat waar is; Bartlett koppelt haar succes bij eBay hieraan. — [[0239 - NastyGal Founder I Was A Stripper! A Shoplifter! Then Built A $400m Busin]]
+- Een probleem terugbrengen tot de natuurkundige basis en alle regels, protocollen en metaforen als aanbeveling zien; Musk berekende de materiaalkosten van een raket om zelf te kunnen bouwen. — [[0303 - The Man Who Followed Elon Musk Everywhere Elon's Dad Abused Him, His Tran]]
+
+## Advies
+- **Breek een verwachting van geluk op in de onderliggende behoefte.** — Het conventionele model is niet de enige weg naar die behoefte. — [[0057 - E56 She Cheated On Me and Thats Not All - with Dr. Aria]] `01:25:55`
+- **Onderzoek je emotionele weerstand tegen modellen buiten het gezin met kinderen en twee ouders.** — Een uniforme oplossing past niet bij uniek verschillende mensen. — [[0057 - E56 She Cheated On Me and Thats Not All - with Dr. Aria]] `01:25:23`
+- **Denk na op grote vellen papier of op de vloer als je echt moet nadenken.** — Zo werkt zijn eigen brein het best; hij reduceert dingen tot hun eenvoudigste basis. — [[0115 - The “Winning Expert” How To Become The Best You Can Be Sir David Brailsfo]] `1:07:25`
+- **Bevraag elke regel en eis tot je de natuurkundige of logische reden kent.** — Veel eisen blijken aannames te zijn; zo vind je schrappen en besparen. — [[0303 - The Man Who Followed Elon Musk Everywhere Elon's Dad Abused Him, His Tran]] `1:20:16`
+
+## Inzichten
+- Eerste-principes: vraag wat je denkt nodig te hebben om gelukkig te zijn (huwelijk, kinderen, omzet), vraag wat dat je moet geven (genegenheid, intimiteit, verbondenheid, stabiliteit, status) en zoek of je die behoefte anders kunt vervullen dan het standaardmodel. — [[0057 - E56 She Cheated On Me and Thats Not All - with Dr. Aria]] `01:25:23`
+- Tom was een slechte werknemer omdat hij steeds betere manieren zag om iets te doen. Zijn werkgever wilde dat hij een tientallen uren durende handmatige telling deed in plaats van een script van een uur, omdat er per uur gefactureerd werd. — [[0086 - Monzo CEO On Death Threats, Depression & Digital Banking Wars - Tom Blomf]] `03:52`
+- Wie een probleem ziet en meteen bedenkt hoe het tien keer beter kan, denkt volgens Tom als een oprichter. Hij zegt dat zijn mede-oprichter Jonas dagelijks first principles noemde. — [[0086 - Monzo CEO On Death Threats, Depression & Digital Banking Wars - Tom Blomf]] `04:24`
+- Zijn drijfveer blijft het zien van iets duidelijk gebrokens en denken dat een klein slim team het kan oplossen; daarom ergert hij zich als vrijwilliger bij het vaccinatieprogramma aan de NHS. — [[0086 - Monzo CEO On Death Threats, Depression & Digital Banking Wars - Tom Blomf]] `31:47`
+- Brailsford breekt dingen af tot kleine componenten en bouwt ze contextueel op; hij kopieert nooit zomaar methodes uit boeken of podcasts maar wil de theorie erachter begrijpen. — [[0115 - The “Winning Expert” How To Become The Best You Can Be Sir David Brailsfo]] `37:22`
+- First principles: gezondheid is 24/7, dus ontwierp Whoop een modulaire oplader zodat je de band nooit afdoet, ook al maakte dat het product duurder en trager. Het meet geen stappen omdat die fysiologisch niet relevant zijn, en de sensor past ook in kleding (shorts, bh's, shirts). — [[0189 - Whoop Founder How I Built A $3.6 BILLION Company & BEAT Apple! Will Ahmed]] `1:08:20`
+- Naïviteit is een superkracht: zonder marketinghandboek werk je vanuit instinct en eerste principes en bouw je oplossingen die passen bij een probleem dat niemand eerder had. — [[0195 - Bumble Founder World’s Youngest Female Self-Made Billionaire Whitney Wolf]] `29:08`
+- Voor de golf zitten in plaats van de golf achterna rennen: Bumble pleitte in 2014 voor vrouwen, vóór #MeToo. — [[0195 - Bumble Founder World’s Youngest Female Self-Made Billionaire Whitney Wolf]] `32:49`
+- Dwars gedrag in schoolsysteem (bellen, kamers wisselen, memoriseren) voelde als training voor middelmaat; die afkeer van conventie werd later de basis van haar ondernemerschap. — [[0239 - NastyGal Founder I Was A Stripper! A Shoplifter! Then Built A $400m Busin]] `12:56`
+- Musk studeerde ook business omdat hij niet voor een bedrijfskundige zonder wetenschapskennis wilde werken; wie de business niet snapt, werkt uiteindelijk voor een ander. — [[0303 - The Man Who Followed Elon Musk Everywhere Elon's Dad Abused Him, His Tran]] `25:36`
+- First principles: raketten kopen in Rusland mislukte, dus rekende Musk de materiaalkosten (Inconel, koolstofvezel, brandstof) uit en zag dat 10x lagere productiekosten een eigen raket mogelijk maakten. — [[0303 - The Man Who Followed Elon Musk Everywhere Elon's Dad Abused Him, His Tran]] `26:40`
+- Musk wil via first principles regels en risicomijdende cultuur omzeilen: de VS zijn volgens hem veranderd van een natie van risiconemers in een land met meer regelgevers dan risiconemers. — [[0303 - The Man Who Followed Elon Musk Everywhere Elon's Dad Abused Him, His Tran]] `27:43`
+- Wie 'het kan niet' zegt moet vaak worden uitgedaagd: Musk eiste dat een serverfarm van 6 maanden terug naar 6 weken en uiteindelijk 6 dagen, en haalde het op een extreme manier zelf voor elkaar. — [[0303 - The Man Who Followed Elon Musk Everywhere Elon's Dad Abused Him, His Tran]] `29:51`
+
+## Protocollen
+- **Terug naar de onderliggende behoefte**: Benoem wat je denkt nodig te hebben om gelukkig te zijn (bijv. huwelijk, kinderen, omzet). → Vraag wat dat je zou geven (genegenheid, intimiteit, verbondenheid, stabiliteit, status). → Vraag of je die behoefte op een andere manier kunt vervullen dan het conventionele model. — [[0057 - E56 She Cheated On Me and Thats Not All - with Dr. Aria]] `01:25:55`
+- **Musks algoritme (productontwikkeling)**: Bevraag elke eis en regel; laat de bedenker uitleggen en toets de fysieke reden → Vereenvoudig en schrap onderdelen en stappen → Versnel de processen → Automatiseer pas als laatste, nooit processen die je moest schrappen — [[0303 - The Man Who Followed Elon Musk Everywhere Elon's Dad Abused Him, His Tran]] `1:20:16`
+- **First principles-kostenanalyse**: Bepaal de grondstofkosten van elk onderdeel (bijv. Inconel, koolstofvezel, brandstof) → Vergelijk de totale kosten van het product met de som der materialen → Zoek de factor waarmee je de productiekost kunt verlagen (bijv. 10x) → Bouw zelf als de berekening klopt — [[0303 - The Man Who Followed Elon Musk Everywhere Elon's Dad Abused Him, His Tran]] `26:40`
+
+## Verwant
+[[Resilience]], [[Leadership]], [[Product-market fit]], [[Burnout]], [[Authenticity]], [[Marketing]], [[Hiring]], [[Sleep]], [[Happiness]], [[Work-life balance]], [[Risk taking]], [[Emotional regulation]], [[Brand]], [[Purpose]], [[Angel investing]]

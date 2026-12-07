@@ -1,0 +1,16 @@
+---
+type: concept
+afleveringen: 1
+---
+# Immigrantenouders
+
+*Komt voor in 1 aflevering(en).*
+
+## Hoe gasten het zien
+- Ouders gericht op overleving en onderwijs; kinderen kunnen daardoor praten over zingeving. — [[0090 - Reggie Yates Reveals The Secret To Staying Driven & Reaching Your Potenti]]
+
+## Inzichten
+- Zijn opvoeding in een Ghanese immigrantengezin leerde hem dat succes en geluk niet in materiële zaken zitten maar in prestaties waar het gezin trots op is; onderwijs was de weg naar een beter leven. — [[0090 - Reggie Yates Reveals The Secret To Staying Driven & Reaching Your Potenti]] `04:14`
+
+## Verwant
+[[Vaderschap]], [[Therapie]], [[Manifesteren]], [[Ego]], [[Klasse]], [[Hechting]], [[Vergeving]], [[Mentale gezondheid]], [[Mentorschap]], [[Zelfliefde]], [[Teambuilding]], [[Intentie versus impact]], [[Geld]], [[Impostersyndroom]], [[Zelfkennis]]

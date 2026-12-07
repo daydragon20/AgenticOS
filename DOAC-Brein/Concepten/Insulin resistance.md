@@ -1,0 +1,56 @@
+---
+type: concept
+afleveringen: 16
+---
+# Insulin resistance
+
+*Komt voor in 16 aflevering(en).*
+
+## Hoe gasten het zien
+- Verminderde gevoeligheid voor insuline; kwam voor bij Dana White naast prediabetes en hoge triglyceriden. — [[0225 - The Man Who Predicts How Long You Have Left To Live (To The Nearest Month]]
+- Volgens Cole zit het merendeel van de westerse bevolking ergens op dit spectrum, gevoed door stress en voeding; het is een hoofdoorzaak van hartziekte. — [[0231 - The Food Doctor The 4 Foods You MUST Avoid If You Want To Be Healthy! - D]]
+- Kapotte stofwisseling waardoor te veel suiker in het bloed blijft; hij ziet dit als wortel van hartziekte. — [[0240 - No.1 Heart Surgeon Cardio Is A Waste Of Time For Weight Loss! Philip Ovad]]
+- Door chronisch veel insuline reageert het lichaam er minder op, zoals bij koffie; leidt tot diabetes type 2. — [[0243 - The Scary New Research On Sugar & How They Made You Addicted To It! Jessi]]
+- Cellen reageren slecht op insuline; ontregelt geslachtshormonen en leidt tot gewichtstoename en ziekte. — [[0256 - The Miracle Doctor EVERYONE should start Fasting right now! (NEW SCIENCE)]]
+- Verminderde reactie van spieren op insuline, versterkt door slaaptekort en inactiviteit. — [[0266 - The LIFE-EXTENSION Doctor The ONE thing that's increasing your chance of]]
+- Neemt toe in de menopauze en hangt samen met spiermassa. — [[0308 - The No.1 Menopause Doctor They’re Lying To You About Menopause! Brand New]]
+- Niet expliciet uitgewerkt; Fung koppelt hoge insuline, obesitas en type 2 diabetes aan elkaar via voedingspatroon. — [[0318 - The Fasting Doctor “Fasting Cures Obesity!”, This Controversial New Drug]]
+- Metabole stoornis gekoppeld aan psychotische risicotoestand, schizofrenie en bipolaire stoornis. — [[0319 - Harvard Psychiatrist THIS Food Is Causing The Mental Health Crisis! - Chr]]
+- Spiercontractie trekt glucose de cel in zonder insuline, wat helpt bij PCOS en diabetes. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]]
+- Beschermingsmechanisme van cellen tegen te veel glucose-energiedruk; obesitas is een volgende bescherming. — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]]
+- Verminderde insulinegevoeligheid; schaadt hersengebieden die insuline nodig hebben zoals hippocampus, hypothalamus, prefrontale cortex en reukbol. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]]
+
+## Advies
+- **Corrigeer slaap, stress en inactiviteit voordat je dieetproblemen oplost.** — Slaaptekort en stress maken afvallen veel moeilijker. — [[0266 - The LIFE-EXTENSION Doctor The ONE thing that's increasing your chance of]] `1:36:26`
+
+## Inzichten
+- Type 2 diabetes komt volgens hem niet door suiker alleen maar door overconsumptie van calorieën waarbij de vetopslag overloopt en vet in andere organen terechtkomt; koolhydraten spelen een rol maar zijn niet per se de oorzaak. — [[0223 - The No.1 Health Expert The One Food (WE ALL EAT) That's Slowly Hurting Us]] `27:39`
+- Dana White begon met 768 triglyceriden nuchter (norm onder 149), insulineresistentie, prediabetes, hoge cholesterol en homocysteïne, zeven medicijnen (drie voor bloeddruk), CPAP en forse vermoeidheid. Brecka gaf hem een levensverwachting van 10,4 jaar. ⚠️ — [[0225 - The Man Who Predicts How Long You Have Left To Live (To The Nearest Month]] `1:04:05`
+- Na 10 weken keto reset, aminozuren en hormoonbalans was Dana ongeveer 28-30 lbs lichter (later 44 lbs), na vijf maanden vrij van medicijnen en CPAP, met normale triglyceriden en bloeddruk. Zijn levensverwachting werd bijna verdrievoudigd tot net onder 30 jaar, volgens Brecka. ⚠️ — [[0225 - The Man Who Predicts How Long You Have Left To Live (To The Nearest Month]] `1:07:42`
+- Een week van 4-5 uur slaap maakt iemand volgens studies prediabetisch qua bloedsuiker; bij jonge mannen daalt testosteron tot dat van iemand 10 jaar ouder; bloeddruk en hartslag stijgen; obesitas, diabetes, hart- en vaatziekten, angst, depressie en infecties nemen toe. — [[0228 - Matthew Walker The World’s No.1 Sleep Expert (The 6 Sleep Hacks You NEED!]] `1:30:51`
+- Cole schat dat 60-80% van de westerse bevolking metabole problemen heeft (afhankelijk van studie); insulineresistentie is volgens hem de belangrijkste oorzaak van hartziekte en verdubbelt het risico op veel kankers, en gaat samen met een ontregeld zenuwstelsel. ⚠️ — [[0231 - The Food Doctor The 4 Foods You MUST Avoid If You Want To Be Healthy! - D]] `46:42`
+- Hoge bloedsuiker komt niet simpelweg door veel suiker eten maar doordat metabole gezondheid kapotgaat; die oorzaak moet je aanpakken. — [[0240 - No.1 Heart Surgeon Cardio Is A Waste Of Time For Weight Loss! Philip Ovad]] `31:20`
+- Trauma kan intergenerationeel doorwerken via epigenetica: Chopra noemt nakomsten van Nederlandse Joden uit de hongerwinter met diabetes en insulineresistentie, en muizen die een geur vrezen waaraan eerdere generaties een schok koppelden. ⚠️ — [[0241 - Stress Is Hurting You! 5 Proven Steps To Reverse Its Effects Deepak Chopr]] `17:16`
+- Chronisch veel insuline geeft insulineresistentie (zoals gewenning aan koffie), wat tot diabetes type 2 leidt. — [[0243 - The Scary New Research On Sugar & How They Made You Addicted To It! Jessi]] `45:36`
+- Slechts 12% van de Amerikanen is metabool gezond (bloeddruk, cholesterol, HbA1c, insuline in balans); slechte metabole gezondheid ligt aan de basis van bijna elke chronische ziekte. ⚠️ — [[0256 - The Miracle Doctor EVERYONE should start Fasting right now! (NEW SCIENCE)]] `56:27`
+- De hormonale hiërarchie: oxytocine kalmeert cortisol, dat insulinegevoeligheid mogelijk maakt, wat weer geslachtshormonen (oestrogeen, progesteron, testosteron) in balans brengt. — [[0256 - The Miracle Doctor EVERYONE should start Fasting right now! (NEW SCIENCE)]] `1:01:08`
+- Eten in het donker is slechter: als melatonine stijgt, wordt je insulineresistenter, dus een maaltijd om 21:30 wordt meer als vet opgeslagen dan dezelfde maaltijd om 17:30. ⚠️ — [[0256 - The Miracle Doctor EVERYONE should start Fasting right now! (NEW SCIENCE)]] `1:37:52`
+- Afslankinjecties (zoals semaglutide en Ozempic) laten mensen meer spier dan vet verliezen; minder spier betekent minder insulinereceptoren, meer insulineresistentie en dus blijvend medicijngebruik voor hetzelfde gewicht. ⚠️ — [[0256 - The Miracle Doctor EVERYONE should start Fasting right now! (NEW SCIENCE)]] `1:49:13`
+- Spieren zijn de belangrijkste plek om glucose op te slaan (80%); grotere, insuline-gevoelige spieren reguleren bloedsuiker. Type 2-diabetes is ruwweg één theelepel extra glucose in je bloed. — [[0266 - The LIFE-EXTENSION Doctor The ONE thing that's increasing your chance of]] `1:01:16`
+- Sucrose is glucose plus fructose; fructose wordt anders verwerkt, put cellen tijdelijk energetisch uit en geeft meer honger. Het echte probleem is vloeibare suiker: een appel met vezels is iets anders dan een glas appelsap. — [[0266 - The LIFE-EXTENSION Doctor The ONE thing that's increasing your chance of]] `1:28:39`
+- Slaaptekort en stress maken gewichtsverlies veel moeilijker, ook met een perfect dieet; je kunt een gewichtsprobleem niet corrigeren zonder slaapprobleem te corrigeren. — [[0266 - The LIFE-EXTENSION Doctor The ONE thing that's increasing your chance of]] `1:36:26`
+- Beweging verhoogt insuline- en verzadigingshormoongevoeligheid in de hersenen; niet-bewegers hebben een afgestompte respons en eten vaker onnodig. — [[0266 - The LIFE-EXTENSION Doctor The ONE thing that's increasing your chance of]] `1:37:29`
+- Gefragmenteerde of korte slaap verhoogt risico op hart- en vaatziekten en dementie (kankerverband minder duidelijk), plus insulineresistentie en gewichtstoename. — [[0266 - The LIFE-EXTENSION Doctor The ONE thing that's increasing your chance of]] `1:51:39`
+- Menopauze is een onafhankelijke risicofactor: hart- en vaatziekte en diabetes nemen toe, insulineresistentie loopt snel op en cholesterol stijgt zonder veranderd dieet of beweging. — [[0308 - The No.1 Menopause Doctor They’re Lying To You About Menopause! Brand New]] `21:27`
+- In de eerste 10 jaar van de menopauze kan tot 10-15% van de spiermassa verloren gaan; spiermassa bepaalt insulineresistentie, functionaliteit en herstel na een val. — [[0308 - The No.1 Menopause Doctor They’re Lying To You About Menopause! Brand New]] `43:20`
+- Zelfs met alleen een eetvenster van 8-10 uur komt volgens Holmes ongeveer 60% van het metabole doel binnen bereik, ongeacht voedselkwaliteit. ⚠️ — [[0313 - The Fitness Scientist Even A Little Alcohol Is Hurting Your Health!, Late]] `27:43`
+- Cijfers uit Palmers boek: obesitas geeft 50% hogere kans op bipolair en 25% op angst of depressie; gewichtstoename rond de puberteit geeft 400% hogere kans op depressie op 24-jarige leeftijd; insulineresistentie op 9-jarige leeftijd verhoogt de kans op een psychotisch risico-stadium met 500%; alle psychische stoornissen verhogen het risico op Alzheimer met 50% tot 2000%. — [[0319 - Harvard Psychiatrist THIS Food Is Causing The Mental Health Crisis! - Chr]] `1:07:03`
+- Bij PCOS gedraagt het lichaam zich als bij type 2 diabetes; iedere spiercontractie haalt glucose in de cel, met of zonder insuline, dus training helpt bij glucoseopname. Zone 2 én hoge intensiteit (HIIT/SIT) zijn beide nuttig. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `58:52`
+- Insulineresistentie is een beschermingsmechanisme: cellen schermen zich af tegen te veel glucose-druk. Daarna slaat het lichaam energie op in vet; obesitas is daarom een beveiliging tegen overtollige energie-weerstand. ⚠️ — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]] `25:22`
+- Beweging is een multi-tool voor het brein: het werkt op insuline, ontsteking, mitochondria en bloedtoevoer. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `13:28`
+- Type 2-diabetes verhoogt het Alzheimerrisico met minstens 75 tot 85% (hij zegt dat 300-400% in sommige studies voorkomt) en Parkinson met ±85%, doordat microglia de substantia nigra afbreken. ⚠️ — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `1:00:59`
+- M1-microglia zijn nuttig bij acute infectie of letsel, maar problematisch als ze niet terugschakelen; dat verklaart progressieve degeneratie bij voetballers, boksers en een eerste F1-coureur met CTE, en slechtere uitkomsten bij hoofdletsel bij type 2-diabetes. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `1:20:23`
+- Een ketogeen dieet of ketonen sturen mitochondria aan en omzeilen de energietekort van insulineresistente hersenen; de hersengebieden die insuline nodig hebben (hippocampus, hypothalamus, prefrontale cortex, reukbol) komen overeen met de klachten bij Alzheimer (geheugen, metabolisme, uitvoerende functie, reuk). — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `1:36:20`
+
+## Verwant
+[[Sleep]], [[Cortisol]], [[Intermittent fasting]], [[Alcohol]], [[Protein]], [[Circadian rhythm]], [[Ketogenic diet]], [[Visceral fat]], [[Dopamine]], [[Exercise]], [[Alzheimer's disease]], [[Inflammation]], [[Caffeine]], [[Ultra-processed food]], [[Gut microbiome]]

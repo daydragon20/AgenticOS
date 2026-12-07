@@ -1,0 +1,21 @@
+---
+type: concept
+afleveringen: 2
+---
+# Autoimmune disease
+
+*Komt voor in 2 aflevering(en).*
+
+## Hoe gasten het zien
+- Chronische sympathische stand en ontsteking door slechte ademhaling kan autoimmuunproblemen uitlokken. — [[0279 - The Breathing Expert Breathing Through Your Mouth Can Cause ADHD, Diabete]]
+- Ziekten waarbij het immuunsysteem het eigen lichaam aanvalt; 80% komt voor bij vrouwen en volgens Maté verband houdt met onderdrukking van boosheid en overmatig zorgen. — [[0289 - Doctor Gabor Mate I Regret My Interview With Prince Harry! The Shocking L]]
+
+## Inzichten
+- Chronisch gebogen en oppervlakkig ademen geeft ontsteking en ontregeling van het zenuwstelsel in de sympathische stand, wat autoimmuunproblemen kan uitlokken. — [[0279 - The Breathing Expert Breathing Through Your Mouth Can Cause ADHD, Diabete]] `14:07`
+- 80% van de auto-immuunziekten komt voor bij vrouwen (reumatoïde artritis, lupus, chronische vermoeidheid, fibromyalgie, darmontstekingen). Maté ziet bij deze mensen een patroon: ze zijn dwangmatig bezig met de emotionele behoeften van anderen, vereenzelvigen zich met plicht en rol, onderdrukken gezonde boosheid en geloven dat ze nooit iemand mogen teleurstellen. — [[0289 - Doctor Gabor Mate I Regret My Interview With Prince Harry! The Shocking L]] `26:28`
+- Als een vrouw zich niet kan laten gelden, wordt ze volgens Maté ziek (auto-immuunziekten, kanker) of antidepressiva-gebruiker, terwijl de man op zoek gaat naar een jongere 'moeder'. Het lichaam zegt nee voor haar. ⚠️ — [[0289 - Doctor Gabor Mate I Regret My Interview With Prince Harry! The Shocking L]] `32:46`
+- Sheryl Crow zei na haar borstkanker dat ze altijd had geprobeerd anderen te pleasen en nu niet meer luisterde naar de stemmen die zeiden dat ze fout was; Maté ziet people pleasers als mensen die authenticiteit opgaven als overlevingsstrategie. — [[0289 - Doctor Gabor Mate I Regret My Interview With Prince Harry! The Shocking L]] `43:41`
+- Maté zag bij een groep van ca. 25 MS-patiënten in Vancouver dat ze zich herkenden als nee-onkundige people pleasers; één vrouw kon niet eens nee zeggen op het verzoek om $100 te geven. Jean-Martin Charcot beschreef MS in 1870 al als stress-gedreven. ⚠️ — [[0289 - Doctor Gabor Mate I Regret My Interview With Prince Harry! The Shocking L]] `45:14`
+
+## Verwant
+[[Stress]], [[Carbon dioxide]], [[Asthma]], [[Posture]], [[Longevity]], [[Lung capacity]], [[Parasympathetic nervous system]], [[Sleep]], [[Facial development]], [[Diaphragm]], [[Sleep apnea]], [[Industrial food]], [[Sympathetic nervous system]], [[Diabetes]], [[Nitric oxide]]

@@ -1,0 +1,30 @@
+---
+type: concept
+afleveringen: 5
+---
+# Amygdala
+
+*Komt voor in 5 aflevering(en).*
+
+## Hoe gasten het zien
+- Het oudste deel van het brein waar de meeste mensen vanuit handelen; meditatie verschuift de nadruk naar de prefrontale cortex. — [[0117 - Calm App Founder From $0 To $2 Billion By Making The World Meditate Micha]]
+- Emotioneel centrum dat bij stress het overneemt van de prefrontale cortex en de vecht-of-vluchtrespons stuurt. — [[0316 - The Mental Health Doctor “Sitting Is Increasing Your Anxiety!”, Your Phon]]
+
+## Advies
+- **Stuur geen berichten of e-mails als je gestrest bent; wacht tot de volgende dag.** — De amygdala schrijft dan de e-mail. — [[0316 - The Mental Health Doctor “Sitting Is Increasing Your Anxiety!”, Your Phon]] `1:39:27`
+
+## Inzichten
+- Meditatie verschuift de afhankelijkheid van de amygdala (oudste breindeel) naar de prefrontale cortex, waardoor je kunt plannen, vooruitdenken en relativeren. — [[0117 - Calm App Founder From $0 To $2 Billion By Making The World Meditate Micha]] `54:02`
+- Onderzoek zou tonen dat meer REM-slaap de amygdala-respons (vecht-of-vluchtreactie) verzacht. Ahmed noemt de klimmer Alex Honnold, die op Whoop 4,5-5 uur REM per nacht haalt, als speculatieve illustratie van een link met risico en angst. ⚠️ — [[0189 - Whoop Founder How I Built A $3.6 BILLION Company & BEAT Apple! Will Ahmed]] `56:21`
+- Als je iemand diep en empathisch aanhoort zonder advies, koelt diens amygdala af; limbische resonantie, dan limbische regulatie en dan limbische revisie (neurale netwerken worden herbouwd). Goede therapeuten luisteren vooral. ⚠️ — [[0241 - Stress Is Hurting You! 5 Proven Steps To Reverse Its Effects Deepak Chopr]] `59:52`
+- Onder normale omstandigheden stuurt de prefrontale cortex ons (plannen, organiseren); onder stress neemt de amygdala over en start de vecht-of-vluchtrespons. — [[0316 - The Mental Health Doctor “Sitting Is Increasing Your Anxiety!”, Your Phon]] `07:16`
+- De HPA-as (hypothalamus, hypofyse, bijnieren) is de snelweg van de stressrespons. Bij chronische stress gaat de amygdala niet uit en blijven hormonen zoals cortisol hoog, met allerlei schade. — [[0316 - The Mental Health Doctor “Sitting Is Increasing Your Anxiety!”, Your Phon]] `29:44`
+- Onder stress leef je in overlevingsmodus en is het biologisch onmogelijk om vijf of tien stappen vooruit te denken; 'maak gewoon een plan' werkt dan niet. Strategieen moeten je van de amygdala terug naar de prefrontale cortex brengen. — [[0316 - The Mental Health Doctor “Sitting Is Increasing Your Anxiety!”, Your Phon]] `49:05`
+- Onder stress scrollen we omdat de amygdala op gevaar scant, als de nachtwacht van de stam: het geeft een gevoel van veiligheid maar houdt de stress in stand. — [[0316 - The Mental Health Doctor “Sitting Is Increasing Your Anxiety!”, Your Phon]] `1:00:30`
+- Onder stress verlangt de amygdala naar vet en suiker omdat calorieen overleven betekenen; zelfverwijt (de innerlijke criticus) helpt niet. — [[0316 - The Mental Health Doctor “Sitting Is Increasing Your Anxiety!”, Your Phon]] `1:04:06`
+- Gestrest berichten of e-mails sturen is slecht: de amygdala schrijft ze. Wacht tot de volgende dag (sleep on it). — [[0316 - The Mental Health Doctor “Sitting Is Increasing Your Anxiety!”, Your Phon]] `1:39:27`
+- Het consumeren van gewelddadige beelden van gebeurtenissen ver weg verhoogt je eigen risico op PTSD en latere psychische problemen (Roxane Cohen Silver, psycholoog). Het is een cyclus: beelden activeren de amygdala, de drang tot scrollen groeit, je scrolt meer. Doomscrolling en clickbait gebruiken dezelfde biologie als vecht-of-vlucht. — [[0316 - The Mental Health Doctor “Sitting Is Increasing Your Anxiety!”, Your Phon]] `1:46:09`
+- Bij hoge psychopathie is de prefrontale cortex minder actief en minder verbonden (impulscontrole, moreel redeneren) en is de amygdala kleiner en minder actief (weinig angst, slecht aversief leren). — [[0613 - Can You Spot A Psychopath In 5 Seconds The Science Of Dark Personalities]] `45:06`
+
+## Verwant
+[[Sleep]], [[Stress]], [[Meditation]], [[Burnout]], [[Exercise]], [[Communication]], [[Identity]], [[Mindfulness]], [[Alcohol]], [[Creativity]], [[Leadership]], [[Empathy]], [[Social media]], [[Prefrontal cortex]], [[Entrepreneurship]]

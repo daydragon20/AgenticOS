@@ -1,0 +1,55 @@
+---
+type: concept
+afleveringen: 6
+---
+# Job displacement
+
+*Komt voor in 6 aflevering(en).*
+
+## Hoe gasten het zien
+- AI neemt je baan niet, een mens die AI gebruikt wel; massaal banenverlies en rijkdomskloof. — [[0252 - EMERGENCY EPISODE Ex-Google Officer Finally Speaks Out On The Dangers Of]]
+- AI vervangt eerst routineus kantoor- en kenniswerk en trekt geleidelijk omhoog, tot en met middenmanagement. — [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]]
+- AI en robots bedreigen banen op alle niveaus, met een groter gat tussen rijk en arm als omscholing ontbreekt. — [[0586 - Christian Apologist The Truth About Christianity (And Why Atheism Is Fadi]]
+- Banenverlies door AI; volgens Zitron geen economisch bewijs voor massale vervanging. — [[0610 - The Man Who Calls BS On AI AI Is The World’s Greatest SCAM, And They All]]
+- Het verdwijnen van functies door technologie; Friedberg verwacht een overgangsperiode maar geen netto baanverlies. — [[0611 - David Friedberg US Decline and Why Socialism Is Coming Next]]
+- Banenverlies door autonome voertuigen en robots, bijvoorbeeld ruim een half miljoen chauffeurs in Texas volgens Steven. — [[0629 - James Talarico America's Corrupt System Is Designed To Keep You Poor!]]
+
+## Advies
+- **Scholing jezelf bij in AI en gebruik het.** — Niet AI maar mensen met AI nemen banen over. — [[0252 - EMERGENCY EPISODE Ex-Google Officer Finally Speaks Out On The Dangers Of]] `44:52`
+- **Leer AI-tools gebruiken en word er zo goed mogelijk in.** — Hoe beter je AI gebruikt voor je werk, hoe groter je kans op succes; AI is niet de vijand. — [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]] `01:53:29`
+- **Als junior: bouw ervaring op met het gebruik van AI naast het basisambacht, want AI vergroot vooral mensen die al ervaring hebben.** — Bedrijven zoeken senior mensen die met AI een heel team kunnen vervangen; juniorrollen verdwijnen eerder. — [[0611 - David Friedberg US Decline and Why Socialism Is Coming Next]] `1:17:00`
+- **Volg de data over werkloosheid en loongroei in plaats van de AI-angstverhalen.** — Het is nu speculatief; empirisch is het tot nu toe niet zichtbaar. — [[0611 - David Friedberg US Decline and Why Socialism Is Coming Next]] `1:15:26`
+- **Investeer als samenleving in wat alleen mensen kunnen, zoals creativiteit en ondernemerschap, en niet alleen in AI.** — Dat levert nieuwe innovatie op, zoals eerdere investeringen in Tesla en het internet. — [[0629 - James Talarico America's Corrupt System Is Designed To Keep You Poor!]] `53:15`
+
+## Inzichten
+- Voor onze manier van leven is AI 'game over': mensen verliezen banen, de wereld verandert snel, ook al is het niet morgen. — [[0252 - EMERGENCY EPISODE Ex-Google Officer Finally Speaks Out On The Dangers Of]] `38:03`
+- AI neemt je baan niet; iemand die AI gebruikt neemt je baan. Mensen die opschalen doen het werk van tien anderen. — [[0252 - EMERGENCY EPISODE Ex-Google Officer Finally Speaks Out On The Dangers Of]] `44:52`
+- Banenverlies begint volgens Gawdat niet onderaan: blue-collar (timmerman, klassieke auto's restaureren) blijft lang, terwijl routinematig kantoorwerk (callcenter, assistent, reisagent) snel verdwijnt en daarna kenniswerk (paralegal, financial analist) en zelfs middenmanagement. — [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]] `10:56`
+- Gawdat voorspelt dat de impact vanaf 2027 echt zichtbaar wordt; de afgelopen jaren was het vooral een stop op aanname van instapbanen in plaats van ontslagen. ⚠️ — [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]] `11:29`
+- Zelfs top-CEO's kunnen vervangen worden: Max Tegmark lachte dat CEO's denken iedereen te kunnen ontslaan, maar vergeten dat AGI uiteindelijk ook het CEO-werk beter doet. — [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]] `12:00`
+- Als arbeid arbitrage verdwijnt, tuimelt het kapitalisme: lagere loonkosten, minder leenbehoefte en werknemers zonder koopkracht verlagen het bbp. Al bij 10 tot 20% banenverlies zit je in een andere, neerwaartse economie. — [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]] `14:05`
+- Productiviteitswinst betekent niet dat banen meteen eindigen, maar dat bedrijven minder dure, emotionele mensen willen: vier paralegals worden één, een groot marketingteam een klein. — [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]] `16:10`
+- Ook zelfrijdende auto's zijn robots en gespecialiseerde robots (chauffeurs, oorlogvoering, politiewerk) vervangen werk eerder dan humanoïden; BYD zou aansprakelijkheid voor ongelukken van zijn auto's op zich nemen. ⚠️ — [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]] `17:44`
+- Bedrijven met AI-inhuur hebben mogelijk honderden mensen minder dan zonder AI; zij vervangen mensen door compute en tokens als nieuwe valuta. — [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]] `22:21`
+- Bij 20% werkloosheid en inflatie kan civiele onrust ontstaan. Gawdat vindt dat overheden net als bij COVID een vangnet moeten klaarzetten tot omscholing werkt. — [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]] `23:57`
+- Symptomen in 2027: een scherpe scheiding tussen wie AGI gebruikt (een bedrijf bouwen in 6 weken) en wie niet (moeite met werk vinden), plus wetenschappelijke doorbraken. ⚠️ — [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]] `01:11:31`
+- Gawdat durft te zeggen dat tot 30% van de banen in sommige sectoren (callcenter, grafisch ontwerp) in 2027-2028 verdwijnt. Steven noemt dat economen met 6% netto verlies al de Grote Recessie evenaren. ⚠️ — [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]] `01:12:02`
+- Het echte gevaar voor jonge werknemers is een aanname-stop op instapbanen in kenniswerk, waardoor de onderste sport van de carrièreladder verdwijnt. — [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]] `01:13:07`
+- Gawdat voorspelt tot ongeveer 2038 een decennium van dystopie: oorlog, economie, banen, surveillance en controle, digitale valuta, verlies van menselijke verbinding en machtsconcentratie; een vergroting van alles wat we al hebben gebouwd. ⚠️ — [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]] `01:52:27`
+- Technologie ontwikkelt veel sneller dan de ethiek die het moet begrenzen, en wie de macht heeft vraagt vrij spel 'om het veilig te maken'. Lennox noemt het een kolossale machtsgreep. — [[0586 - Christian Apologist The Truth About Christianity (And Why Atheism Is Fadi]] `13:43`
+- Industriële revoluties hebben altijd banen weggenomen, maar AI doet dat op ongekende schaal. Omscholing werkt niet zonder onderwijsinfrastructuur en vergroot dan de kloof tussen arm en rijk, zoals ze hem in Zuid-Afrika zeiden. — [[0586 - Christian Apologist The Truth About Christianity (And Why Atheism Is Fadi]] `01:11:26`
+- CEO's praten hun eigen boek: Nadella en Khosrowshahi beweren dat AI banen vervangt of juist werknemers sterker maakt, afhankelijk van wat voor hun aandeel past. — [[0610 - The Man Who Calls BS On AI AI Is The World’s Greatest SCAM, And They All]] `01:00:37`
+- Er is geen economisch bewijs dat AI alle witteboordenbanen vervangt: OpenAI publiceerde zelf een studie waarin geen verband bestaat tussen uitgaven aan tokens en omzet per werknemer; vooral goedkoop werk (artdirectors, transcribenten, vertalers) wordt geraakt. ⚠️ — [[0610 - The Man Who Calls BS On AI AI Is The World’s Greatest SCAM, And They All]] `01:05:46`
+- Een Oxford-studie over jongeren die minder werk vinden door AI bleek volgens Zitron slechts een zin over correlatie zonder getal; journalisten citeerden het zonder het te lezen. ⚠️ — [[0610 - The Man Who Calls BS On AI AI Is The World’s Greatest SCAM, And They All]] `01:07:20`
+- Het angstverhaal 'AI neemt alle banen' kent een historisch voorbeeld: Newsweek 1963 waarschuwde voor mainframes, in de jaren 80 voor de pc. Empirisch zijn banen en inkomens bij elke technologierevolutie gestegen doordat productiviteit stijgt. — [[0611 - David Friedberg US Decline and Why Socialism Is Coming Next]] `51:39`
+- De taart groeit: wie meer hefboom krijgt (de schilder die vijf robots aanstuurt) levert meer op en wordt beter betaald; meer geproduceerd leidt tot nieuwe producten, huizen en vraag. — [[0611 - David Friedberg US Decline and Why Socialism Is Coming Next]] `52:41`
+- De claim dat AI alle banen vernietigt komt van technologen die technologie zien maar mensen niet; het is arrogantie omdat het de menselijke aanpasbaarheid onderschat. ⚠️ — [[0611 - David Friedberg US Decline and Why Socialism Is Coming Next]] `1:04:03`
+- Ondanks de ontslagen bij Klarna (van ~6.000 naar minder dan 3.000 mensen, omzet verdubbeld) wijst hij erop dat een snelgegroeid startup snijden niet bewijst dat AI banen weg neemt; we weten niet hoe benut die klantenservicemedewerkers waren. ⚠️ — [[0611 - David Friedberg US Decline and Why Socialism Is Coming Next]] `1:11:18`
+- Het juiste moment voor beleid is wanneer data banenverlies en dalende lonen laten zien; tot dan is het speculatief. Dan komt het gesprek over AI-belasting. — [[0611 - David Friedberg US Decline and Why Socialism Is Coming Next]] `1:15:26`
+- Juniorsoftwareontwikkelaars worden minder aangenomen: AI maakt een senior engineer honderd keer productiever, dus de vraag verschuift naar ervaren mensen. Het Stanford-onderzoek meldt 13% relatieve daling van werk voor 22-25-jarigen in AI-blootgestelde functies. — [[0611 - David Friedberg US Decline and Why Socialism Is Coming Next]] `1:16:28`
+- Het meest waarschijnlijke zwakke punt in zijn hypothese is dat mensen niet doorstappen naar nieuw werk; de uitkomst hangt af van de keuze van individuen (zoals Uber-chauffeurs die met taxi-medaillons stopten). — [[0611 - David Friedberg US Decline and Why Socialism Is Coming Next]] `1:25:46`
+- Automatisering hoeft niet te betekenen dat mensen verdwijnen: net zoals bij vliegtuigen blijft een bekwame mens volgens hem nodig als toezicht, ook op zelfrijdende vrachtwagens; hij wijst de keuze tussen veiligheid en banen af als valse tegenstelling. ⚠️ — [[0629 - James Talarico America's Corrupt System Is Designed To Keep You Poor!]] `50:09`
+- Een AI-expert waarschuwde hem voor vijf triljonairs en 30 procent werkloosheid; hij wil investeren in wat alleen mensen kunnen (creativiteit, vindingrijkheid) met ondernemersgrants gefinancierd uit belasting op AI-bedrijven. ⚠️ — [[0629 - James Talarico America's Corrupt System Is Designed To Keep You Poor!]] `52:44`
+
+## Verwant
+[[Creativity]], [[Artificial intelligence]], [[Universal basic income]], [[Prisoner's dilemma]], [[Human connection]], [[Artificial general intelligence]], [[Term limits]], [[Wealth tax]], [[Control problem]], [[Climate change]], [[Emergent properties]], [[Cybersecurity]], [[Ethics]], [[Abundance mindset]], [[Social media]]

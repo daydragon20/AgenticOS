@@ -1,0 +1,23 @@
+---
+type: concept
+afleveringen: 3
+---
+# Geluk
+
+*Komt voor in 3 aflevering(en).*
+
+## Hoe gasten het zien
+- Volgens Manson geen kick maar vaak onaangenaam en saai: de voldoening van het werk zelf en rustig tevreden op de bank kunnen zitten. — [[0111 - The Subtle Art Of Not Giving A Fck Mark Manson]]
+
+## Advies
+- **Kies bewust waarop je in elk moment focust.** — Elk moment is er een keuze over perspectief, en geluk is daardoor in zekere zin altijd toegankelijk. — [[0111 - The Subtle Art Of Not Giving A Fck Mark Manson]] `1:08:12`
+
+## Inzichten
+- Mensen met een eenvoudig leven (huis, gezin, pub en voetbal) lijken vaak voldaner dan miljardairs; de miljardairs-intellectuelen die zich afvragen wat het doel van het leven is, zijn volgens hem de meest ongelukkige. ⚠️ — [[0071 - Extremely Honest Q&A]] `26:48`
+- Voor Reggie komt geluk voort uit voldoening: liefhebben en geliefd zijn, professioneel, persoonlijk en creatief vervuld zijn. — [[0090 - Reggie Yates Reveals The Secret To Staying Driven & Reaching Your Potenti]] `05:15`
+- Highs zijn geen geluk. Geluk is vaak onaangenaam en saai: het zit in het werk achter een productlancering en in tevreden zijn op de bank, niet in de piek zelf. — [[0111 - The Subtle Art Of Not Giving A Fck Mark Manson]] `35:18`
+- Wie highs najaagt geeft onopvallende zaken op: een stabiele relatie, een gemeenschap van buren en vrienden. Je merkt dat pas na jaren. — [[0111 - The Subtle Art Of Not Giving A Fck Mark Manson]] `37:22`
+- Geluk is in zekere zin een keuze: in elk moment kies je waarop je focust en hoe je iets ziet. Dat is niet makkelijk, maar de capaciteit voor geluk is bij niemand uit het brein verwijderd. — [[0111 - The Subtle Art Of Not Giving A Fck Mark Manson]] `1:07:42`
+
+## Verwant
+[[Identity]], [[Hedonic adaptation]], [[Carrière]], [[Envy]], [[Discipline]], [[Compounding]], [[Gratitude]], [[Sales]], [[Prioritization]], [[Earning potential]], [[Impatience]], [[Social comparison]], [[Imposter syndrome]], [[Hobbies]], [[Meaning of life]]

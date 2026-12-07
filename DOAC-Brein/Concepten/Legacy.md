@@ -1,0 +1,51 @@
+---
+type: concept
+afleveringen: 13
+---
+# Legacy
+
+*Komt voor in 13 aflevering(en).*
+
+## Hoe gasten het zien
+- Hij hecht waarde aan wat vader en zoon samen hebben opgebouwd, als verhaal. — [[0059 - Eddie Hearn on Selling Matchroom For 5 Billion]]
+- Het streven dat mensen zich zijn naam en het gevoel dat hij gaf blijven herinneren. — [[0126 - Israel Adesanya Becoming World Champion Was The Lowest Day Of My Life]]
+- Je werk leeft veel langer dan jij: kies wat je trots maakt aan het einde, niet wat nu scoort. — [[0132 - Wretch 32 How To Build Unstoppable Self-Belief]]
+- Je nalatenschap is hoe je jouw ouders' gaven draagt en hun trauma's heelt, zodat ze niet worden doorgegeven (dominoeffect). — [[0134 - The Single Biggest Killer Of Relationships Lewis Howes]]
+- Hij bouwt een toekomstig 'Black Coffee House' met memorabilia als erfenisproject voor zijn kinderen. — [[0183 - How I Became The Worlds Best DJ With Only One Arm Black Coffee]]
+- Idee om mensen hun eigen uitvaart-viering te geven terwijl ze nog leven. — [[0210 - Davina McCall “I was doing cocaine with my mum at 15!”]]
+- Kennis en gaven doorgeven aan volgende generaties; resilience van voorouders als erfenis. — [[0268 - will.i.am Opens Up “I Would Have Had Children 10 Years Ago!!!” Guilt, Sha]]
+- Zijn kinderen zijn niet zijn nalatenschap; wat hij samen met hen bouwt en de glimlach die hij achterlaat wel. — [[0283 - Nick Cannon How I ACCIDENTALLY Built A $1.3 Billion Business & My Ex-Wife]]
+- Hij wil dat zijn Kerstmuziek mensen nog generaties verbindt; 'rijk' zijn is geloof, familie en vrienden. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]]
+- Wat je doorgeeft aan mensen telt voor Henry zwaarder dan trofeeën. — [[0314 - Thierry Henry (EXCLUSIVE) I Cried Every Single Day, Dealing With Depressi]]
+- De wereld beter achterlaten dan je hem aantrof. — [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]]
+
+## Advies
+- **Ga niet ver in toekomstplannen op en laat opties open.** — Je gedachten op twintig zijn heel anders dan op vijftig. — [[0059 - Eddie Hearn on Selling Matchroom For 5 Billion]] `53:21`
+- **Geef anoniem en laat mensen zich goed voelen.** — De beste vorm van geven is anoniem; het is zijn manier om een gevoel na te laten. — [[0126 - Israel Adesanya Becoming World Champion Was The Lowest Day Of My Life]] `1:10:59`
+- **Maak muziek of werk dat je zelf goed vindt en waar je over jaren trots op bent, zonder je te laten sturen door of het scoort.** — Een hit die je zelf niet mooi vindt moet je eindeloos uitvoeren en blijft in je nalatenschap; legacy is langer dan je leven. — [[0132 - Wretch 32 How To Build Unstoppable Self-Belief]] `51:07`
+- **Heel de trauma's van je ouders zodat je ze niet doorgeeft.** — Anders worden ze doorgegeven in een dominoeffect. — [[0134 - The Single Biggest Killer Of Relationships Lewis Howes]] `1:30:27`
+- **Laat mensen weten wat je ervaren hebt en wees eerlijk over je strijd.** — Het normaliseert strijd en maakt een groter verschil dan titels. — [[0314 - Thierry Henry (EXCLUSIVE) I Cried Every Single Day, Dealing With Depressi]] `1:49:27`
+
+## Inzichten
+- Joe's 'moonshot': The Body Coach opbouwen zodat het zonder hem door kan groeien en iemand het koopt, zodat hij niet de 'Mr Motivator' van deze tijd blijft. — [[0061 - Joe Wicks on Addiction, Childhood Trauma, Depression And World Domination]] `1:13:20`
+- Geld geeft veiligheid en maakt het mogelijk om te genieten, maar haar nalatenschap, vrouwelijke empowerment, is belangrijker; campagnes tonen nu elke vrouw (transgender, geamputeerd, slank en curvy). — [[0100 - Ann Summers CEO The Heartbreaking Story Of One Of Britain’s Richest Women]] `1:02:05`
+- Zijn drijfveer is een erfenis: dat zijn naam wordt herinnerd als een van de beste in het vak, maar vooral als iemand die mensen een gevoel gaf. Hij wil dat mensen zich herinneren dat ze in de arena waren toen hij won, want mensen vergeten wat je zegt maar niet hoe je ze liet voelen. — [[0126 - Israel Adesanya Becoming World Champion Was The Lowest Day Of My Life]] `1:08:24`
+- Hij geeft liever anoniem, om mensen goed te laten voelen en niet om te laten zien. Hij vindt het goede gevoel zelf ook egoïstisch maar acceptabel; hij hielp bijvoorbeeld iemand en zijn moeder met kaartjes en steun. — [[0126 - Israel Adesanya Becoming World Champion Was The Lowest Day Of My Life]] `1:10:59`
+- De drang om de beste te willen zijn moet blijven; verdwijnt de liefde voor je vak, dan laat je je legacy slechter achter, zoals Tyson aan het einde van zijn carriere. — [[0132 - Wretch 32 How To Build Unstoppable Self-Belief]] `42:51`
+- De muziekwereld is als Game of Thrones: je bent nu nummer een en morgen vergeten; koop een fundament voor je fundament omdat het niet blijft duren. — [[0132 - Wretch 32 How To Build Unstoppable Self-Belief]] `48:00`
+- Maak kunst voor jezelf en wees er trots op, want een nummer dat je zelf slecht vindt maar scoort, moet je eindeloos blijven uitvoeren en blijft in je catalogus voor je nageslacht. — [[0132 - Wretch 32 How To Build Unstoppable Self-Belief]] `51:07`
+- Zijn kompas is: ben ik hier aan het einde blij mee? Een mensenleven is ongeveer tachtig jaar, maar je legacy kan dat verdrievoudigen. — [[0132 - Wretch 32 How To Build Unstoppable Self-Belief]] `52:40`
+- Nalatenschap is belangrijk omdat je een domino-effect hebt: je ouders' trauma's en schoonheid beïnvloeden jou en jij je kinderen; heel wat niet geheeld is, wordt doorgegeven. Tegelijk doet het er over 200 jaar niet toe. — [[0134 - The Single Biggest Killer Of Relationships Lewis Howes]] `1:29:56`
+- Hij bouwt een toekomstig 'Black Coffee House' met memorabilia (pak van de Grammys, foto's met gasten) als erfenisproject, naast het gewone huis waar zijn kinderen normaal opgroeien. — [[0183 - How I Became The Worlds Best DJ With Only One Arm Black Coffee]] `59:02`
+- Kennis en veerkracht erft men van voorouders; hij wil dat doorgeven en ziet het als een verplichting om niet alleen te stoppen. — [[0268 - will.i.am Opens Up “I Would Have Had Children 10 Years Ago!!!” Guilt, Sha]] `32:45`
+- Hij kocht zijn moeder een huis op zijn 26e, verhuisde daarna de hele familie uit de projects en startte een stichting zodat kinderen vaardigheden hebben in plaats van alleen schulden en een diploma. — [[0268 - will.i.am Opens Up “I Would Have Had Children 10 Years Ago!!!” Guilt, Sha]] `39:26`
+- Zijn kinderen zijn niet zijn legacy; ze zijn hun eigen mensen onder zijn tijdelijke hoede. Zijn legacy is wat hij samen met hen bouwt en de glimlach die hij achterlaat. — [[0283 - Nick Cannon How I ACCIDENTALLY Built A $1.3 Billion Business & My Ex-Wife]] `1:42:18`
+- De merknaam komt uit eerbetoon aan zijn grootvader (Fraser en Thompson, rivieren in British Columbia), omdat alle muzikale namen al bezet waren; een authentiek verhaal geeft merkkracht. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]] `1:02:16`
+- Bekend zijn van één kerstalbum voelde eerst als een vloek, maar in het ziekenhuis ervoer hij het als geschenk: hij is verbonden met een tijd van vriendelijkheid en mensen halen hem in huis. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]] `1:07:27`
+- Zijn antwoord aan zijn kinderen over een goed leven: rijk is geloof, familie, vriendschap; wie de meeste spullen heeft is vaak het ongelukkigst. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]] `1:16:16`
+- Later zag hij dat telt hoe je inspireert en wat je overdraagt, niet alleen titels. — [[0314 - Thierry Henry (EXCLUSIVE) I Cried Every Single Day, Dealing With Depressi]] `52:05`
+- Een fan vertelde hem dat hij zijn leven veranderde; dat toonde hem dat overdragen en inspireren zwaarder weegt dan titels, en dat zijn vaders missie zo toch zin kreeg. — [[0314 - Thierry Henry (EXCLUSIVE) I Cried Every Single Day, Dealing With Depressi]] `1:50:01`
+- Poirier wil de wereld beter achterlaten; zijn stichting begon spontaan toen hij vechtspullen verkocht voor het gezin van een gedode agent en groeide uit tot de Good Fight Foundation. — [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]] `1:29:09`
+
+## Verwant
+[[Parenting]], [[Therapy]], [[Resilience]], [[Work-life balance]], [[Purpose]], [[Childhood trauma]], [[Depression]], [[Communication]], [[People pleasing]], [[Social media]], [[Authenticity]], [[Entrepreneurship]], [[Trauma]], [[Relationships]], [[Regret]]

@@ -1,0 +1,30 @@
+---
+type: concept
+afleveringen: 1
+---
+# Morning sunlight
+
+*Komt voor in 1 aflevering(en).*
+
+## Hoe gasten het zien
+- Daglicht in de eerste uren van de dag activeert melanopsine-cellen, de biologische klok en een extra cortisolpiek. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]]
+
+## Advies
+- **Kijk in het eerste uur na het opstaan naar zonlicht of daglicht.** — Activeert de klok, verhoogt de cortisolpiek, verbetert stemming, leren en immuunsysteem en verlaagt avondcortisol. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `08:12`
+- **Gebruik een 10.000-lux lamp als je geen daglicht hebt.** — Helpt hetzelfde effect en tegen seizoensgebonden depressie. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `11:20`
+- **Pak 's middags of 's avonds nog daglicht in je ogen.** — Buffert je ogen tegen kunstlicht 's avonds (Netflix-inoculatie) en beschermt melatonine en bloedsuiker. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `22:13`
+
+## Inzichten
+- Melanopsine-gevoelige ganglioncellen in het oog sturen signalen naar de suprachiasmatische kern; laagstaand ochtendzonlicht (geel, oranje, rood) is de optimale prikkel om je klok te laten weten dat de dag begint. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `08:12`
+- Licht in het eerste uur na ontwaken activeert een extra route via het ruggenmerg naar de bijnieren voor extra cortisol; zonder dat blijft de piek lager en zijn stressreacties groter en langer. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `09:14`
+- Ochtendlicht legt de basis voor lage cortisol en hoge slaperigheidshormonen 's avonds, buffert stress, activeert het immuunsysteem en helpt stofwisseling, stemming en leren. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `10:48`
+- UK Biobank-data tonen dat heldere dagen en donkere nachten elkaar versterken: het risico om vroeg te sterven stijgt sterk bij heldere nachten. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `11:20`
+- Bij laagstaande zon is de UV-index laag door Rayleigh-verstrooiing, dus ochtend- en avondzon geeft veel minder risico op zonnebrand of oogschade. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `12:23`
+- UVB op de huid verhoogt testosteron en oestrogeen bij mannen en vrouwen en ondersteunt libido en romantische relaties. ⚠️ — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `19:07`
+- Daglicht in de laatste derde van de dag buffert de oogcellen tegen kunstlicht 's avonds (Netflix-inoculatie), maar dit werkt niet voor adolescenten; schermlicht verhoogt cortisol, bloedsuiker en de volgende ochtendcortisol raakt lager. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `22:13`
+
+## Protocollen
+- **Huberman's dagelijkse volgorde**: 10 ademhalingen meditatie bij het wakker worden → Plassen en water drinken (16 tot 32 oz) → Zonlicht of daglicht binnen het eerste uur → Beweging/wandeling en cafeïne → Training in de eerste 3 tot 4 uur → Daglicht in de late middag → Dim lichten 's avonds, laatste 30 minuten geen schermen → Donkere, koele slaapkamer — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `1:58:33`
+
+## Verwant
+[[Cortisol]], [[Protein]], [[Adenosine]], [[Melatonin]], [[Purpose]], [[Meditation]], [[Caffeine]], [[Starch]], [[Creatine]], [[Sleep]], [[Omega-3]], [[Gratitude]], [[Neuroplasticity]], [[Anterior midcingulate cortex]], [[Spirituality]]

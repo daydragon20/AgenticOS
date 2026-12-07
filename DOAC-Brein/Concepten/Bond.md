@@ -1,0 +1,21 @@
+---
+type: concept
+afleveringen: 1
+---
+# Bond
+
+*Komt voor in 1 aflevering(en).*
+
+## Hoe gasten het zien
+- Een lening met vaste rente aan een overheid of bedrijf; de koers kan boven of onder de uitgifteprijs liggen als je op de markt koopt. — [[0592 - Billionaire's WARNING I'm SELLING. The Crash Is Already Here!]]
+
+## Advies
+- **Gebruik een voorbeeldverdeling voor een gewone belegger.** — Bescherming tegen cycli en een bubbelcrash. — [[0592 - Billionaire's WARNING I'm SELLING. The Crash Is Already Here!]] `1:00:11`
+- **Leen geld aan de overheid of een bedrijf via obligaties.** — Vaste rente (host noemt ~4,5-4,7% op 10 jaar) en minder risico dan aandelen in een crash. — [[0592 - Billionaire's WARNING I'm SELLING. The Crash Is Already Here!]] `13:29`
+
+## Protocollen
+- **Obligatie kopen**: Kies de uitgever: overheid (treasurydirect.gov: account, bank koppelen, direct kopen tegen nominale waarde zonder kosten) of een bedrijf zoals Apple → Of ga via je broker (Fidelity, Vanguard) naar het fixed-income-onderdeel → Kies de looptijd (90 dagen tot 30 jaar) en bekijk prijs en rente → Op de markt koop je van een bestaande eigenaar, soms boven of onder 100 — [[0592 - Billionaire's WARNING I'm SELLING. The Crash Is Already Here!]] `14:32`
+- **Voorbeeldportefeuille voor een gewone belegger**: ±60% in brede index van aandelen buiten de VS → 5-10% in edelmetaal → Een beetje vastgoed als dat handig is → Rest in obligaties → Lang vasthouden en niet veel handelen — [[0592 - Billionaire's WARNING I'm SELLING. The Crash Is Already Here!]] `1:00:11`
+
+## Verwant
+[[Microplastics]], [[Pesticide]], [[Asset bubble]], [[Cryptocurrency]], [[Momentum]], [[Artificial intelligence]], [[Social media]], [[Fertility]], [[Birth rate]], [[Diversification]], [[AI alignment]], [[Endocrine disruptor]], [[Resilience]], [[Extrapolation]], [[Sperm count]]

@@ -1,0 +1,33 @@
+---
+type: concept
+afleveringen: 4
+---
+# Cholesterol
+
+*Komt voor in 4 aflevering(en).*
+
+## Hoe gasten het zien
+- Hij heeft zeer hoog totaal cholesterol maar ook hoog HDL en vindt niet bewezen dat cholesterol zelf plaque veroorzaakt. — [[0079 - Russell Kane How To Build Confidence & Stay Young]]
+- Zit in plaque maar is mogelijk reparatie van schade door suiker; LDL is volgens hem niet de maat om op te sturen. — [[0240 - No.1 Heart Surgeon Cardio Is A Waste Of Time For Weight Loss! Philip Ovad]]
+- Indirecte marker voor hartgezondheid; interpretatie hangt af van context (familie, obesitas, dieet, stress) en van directe beelden van het hart. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]]
+
+## Advies
+- **Laat je cholesterol en microbioom meten als je vetrijk eet.** — Genetica verschilt; een vetrijk dieet kan voor sommigen gevaarlijk zijn. — [[0079 - Russell Kane How To Build Confidence & Stay Young]] `1:29:07`
+- **Laat bij hoog cholesterol je hart scannen en bespreek het met je arts.** — Cholesterol is indirect; de scan toont wat telt. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `1:09:44`
+- **Probeer meer vezels en minder stress als eerste stap bij verhoogd cholesterol, onder begeleiding van je arts.** — Vezels binden cholesterol; stress en CRP drukken markers omhoog. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `1:10:46`
+
+## Inzichten
+- Zijn cholesterol is hoog maar zijn HDL ook; zijn CT-scan toont plaque, maar hij betwijfelt of cholesterol zelf plaque veroorzaakt omdat ook jongeren en baby's plaque hebben. Hij benadrukt dat hij een leek is. ⚠️ — [[0079 - Russell Kane How To Build Confidence & Stay Young]] `1:29:38`
+- Cafeïne werkt volgens recent onderzoek bij een hoge dosis van ongeveer 400 mg als natuurlijke PCSK9-remmer, waardoor de lever LDL-cholesterol beter recycleert. Koffiedrinkers lijken beschermd tegen hart- en vaatziekten en neurologische aandoeningen als Alzheimer, Parkinson en MS, maar dat zijn gemiddelden; sommige mensen reageren slecht. ⚠️ — [[0223 - The No.1 Health Expert The One Food (WE ALL EAT) That's Slowly Hurting Us]] `1:18:06`
+- Zeventig jaar lang is gericht op minder cholesterol eten en cholesterolverlagers, maar hartziekte neemt toe; daarom twijfelt hij of cholesterol de oorzaak is. Suiker beschadigt de vaatwand en cholesterol kan de reparatie zijn. ⚠️ — [[0240 - No.1 Heart Surgeon Cardio Is A Waste Of Time For Weight Loss! Philip Ovad]] `29:47`
+- Bloedwaarden zijn secundaire, indirecte maten voor een uitkomst (hartgezondheid); de waarde zit niet in de data maar in de interpretatie. Cholesterol heeft leef-, voedings- en familiaire oorzaken; zonder obesitas of alcohol, met familiegeschiedenis, is het actionable. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `1:03:31`
+- Verzadigd vet is niet slecht op zich: er zijn geen kwade voedingsmiddelen, alleen kwade context. Stijgt cholesterol na meer verzadigd vet, dan is dat geen positief signaal, maar dat maakt keto niet automatisch onveilig. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `1:06:06`
+- Een indirecte marker is niets waard zonder direct zicht op wat hij voorspelt: laat bij hoog cholesterol en familiegeschiedenis je hart scannen. Een verdikte linkerventrikelwand kan een gezonde trainingsaanpassing zijn; zorgwekkend zijn blokkades of plaque. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `1:07:09`
+- Een cliënt met totaal cholesterol 347 ging naar 223 met meer vezels en forse stressreductie, en CRP van 2 naar 0,2; van 223 naar 163 kwam er een statine van zijn medisch team bij. Leefstijl én geneeskunde samen werkten beter dan één van beide. ⚠️ — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `1:10:46`
+- Bloedwaarden zijn niet statisch maar reageren op het hele systeem: sommige (CRP, glucose, deels cholesterol) gaan omhoog bij stress en ontsteking, andere (vitamine D) omlaag; dit heet acute-fase-reactanten. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `1:11:17`
+
+## Protocollen
+- **Cholesterol-aanpak van een cliënt (voorbeeld)**: Meer vezels eten. → Forse stressreductie. → Controleer CRP en cholesterol (347 naar 223; CRP 2 naar 0,2). → Daarna via zijn medisch team een statine (naar 163). — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `1:10:46`
+
+## Verwant
+[[Longevity]], [[Sleep]], [[Mental health]], [[Melatonin]], [[Caffeine]], [[Circadian rhythm]], [[Insulin resistance]], [[Visceral fat]], [[Exercise]], [[Sleep apnea]], [[Relative age effect]], [[Intermittent fasting]], [[Personal responsibility]], [[Deliberate practice]], [[Insight]]

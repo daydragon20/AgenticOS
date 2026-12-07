@@ -1,0 +1,31 @@
+---
+type: concept
+afleveringen: 8
+---
+# Technology
+
+*Komt voor in 8 aflevering(en).*
+
+## Hoe gasten het zien
+- Technologie en AI zijn neutraal en onvermijdelijk; ze kunnen diagnose verbeteren en tijd voor creativiteit vrijmaken. — [[0241 - Stress Is Hurting You! 5 Proven Steps To Reverse Its Effects Deepak Chopr]]
+
+## Advies
+- **Gebruik beschikbare technologie (AI) in plaats van haar te mijden.** — Wie zich niet aanpast aan technologie sterft uit; ze is neutraal. — [[0241 - Stress Is Hurting You! 5 Proven Steps To Reverse Its Effects Deepak Chopr]] `01:06:39`
+- **Kies wat je voor bed doet op hoe boeiend het is, niet op het scherm.** — Arousal door nieuwigheid verstoort slaap meer dan blauw licht. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `38:15`
+
+## Inzichten
+- Professionele criminelen zagen het sluiten van een rekening als bedrijfskosten; de amateurs reageerden woedend. Machine learning en samenwerking met politie ontmaskerden een brandstofhandel-ring en mensenhandelaars aan de hand van uitgavenpatronen. — [[0086 - Monzo CEO On Death Threats, Depression & Digital Banking Wars - Tom Blomf]] `1:29:18`
+- Technologie, apps en bezorging haalden dating, eten en nu werk uit fysieke ontmoetingen; Sinek zegt dat dit gecorreleerd is (niet causaal) met toenemende depressie, angst en suïcide bij jongeren. ⚠️ — [[0145 - Simon Sinek The Number One Reason Why You’re Not Succeeding]] `1:00:23`
+- Technologie liet hem als introvert impact hebben zonder mensen persoonlijk te hoeven overtuigen; een website draait door terwijl je slaapt en bereikt mensen wereldwijd. — [[0161 - Coinbase Founder The Crazy Journey Of Building A $100 Billion Company Bri]] `03:36`
+- Metaverse is geen enkel headsetproduct maar een continuum van telefoon tot AR, VR en AI; het volgt de ervaring van Web 2.0 en zal alles raken. — [[0169 - VP Of Meta Running A Trillion Dollar Business With An Incurable Illness N]] `1:08:48`
+- We leven al in een digitale wereld; de vraag is hoe. Ze wil vangrails nu bouwen, met geld voor academici en overheden, om fouten van de laatste 20 jaar internet niet te herhalen. — [[0169 - VP Of Meta Running A Trillion Dollar Business With An Incurable Illness N]] `1:10:50`
+- Technologie is volgens hem nihilistisch: de rijksten willen een andere planeet bewonen in plaats van deze habitable te maken. De socialisatie van jongeren is structureel afgenomen en telefoonvriendschappen vervangen contact niet. — [[0190 - The Number One Reason This Generation Is Struggling Scott Galloway]] `18:16`
+- De mens combineert een middeleeuws, tribaal brein met moderne capaciteiten (wapens, technologie); dat is gevaarlijk en volgens hem is de wereld nu in grote onrust, met een mogelijk risico op uitsterven. ⚠️ — [[0241 - Stress Is Hurting You! 5 Proven Steps To Reverse Its Effects Deepak Chopr]] `11:32`
+- Technologie is neutraal en onvermijdelijk; AI en machine learning verbeteren precisiediagnose en interventie. Chopra denkt dat AI-systemen als Prometheus artsen deels vervangen en dat mensen daardoor meer tijd voor creativiteit en vreugde krijgen. ⚠️ — [[0241 - Stress Is Hurting You! 5 Proven Steps To Reverse Its Effects Deepak Chopr]] `01:06:39`
+- Zonder sociale media, streaming en telefoons was er geen seksrecessie: we raken seks kwijt doordat we te veel afleiding hebben, minder face-to-face communiceren en elkaar onhandig vinden. ⚠️ — [[0247 - The No.1 Sex Expert How To Have Great Sex EVERY Time! (And Fix Bad Sex) -]] `39:51`
+- In slaap vallen met een podcast, tv of boek is meestal een cognitieve uitschakelaar die slaap later verstoort; los liever de oorzaak op (cognitief afschakelen) dan hem te maskeren. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `26:25`
+- Voor bed is niet blauw licht zelf het hoofdprobleem maar de prikkeling door zoeken naar nieuwigheid (social, spel, puzzel); tv, tablet, telefoon en lezen kunnen even storend zijn, afhankelijk van hoe boeiend de inhoud is. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `38:15`
+- AI-tools kunnen een bruikbaar startprogramma geven, maar persoonlijke begeleiding is juist weer populair omdat informatie nooit het probleem was; mensen betalen voor verbinding, verantwoording, echte verhalen en bewezen ervaring. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `1:56:40`
+
+## Verwant
+[[Parenting]], [[Leadership]], [[Relationships]], [[Communication]], [[Vulnerability]], [[Sleep]], [[Entrepreneurship]], [[Happiness]], [[Feedback]], [[Social media]], [[Stress]], [[Hiring]], [[Mental health]], [[Authenticity]], [[Work-life balance]]
