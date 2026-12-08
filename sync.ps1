@@ -1,32 +1,30 @@
-# AgenticOS bidirectionele auto-sync (clone-agnostisch: synct de map waar dit script staat)
-# Houdt lokale map <-> Obsidian <-> GitHub altijd gelijk. Veilig: bij conflict GEEN data-verlies.
+# AgenticOS auto-sync (lokale vault <-> GitHub), elk half uur via de taak "AgenticOS GitHub Sync".
+# 1. eigen wijzigingen committen  2. binnenhalen met merge (geen rebase: 250 commits herschrijven botst elke keer)
+# 3. pushen. Elke stap meldt ok of fout in sync.log; nooit een stille fout (de oude versie pushte alleen
+# en zweeg toen GitHub weigerde, van 29-09 tot 08-12-2026). Wist niets, forceert niets.
 $ErrorActionPreference = "Continue"
 $Repo = $PSScriptRoot
 if (-not $Repo) { $Repo = Split-Path -Parent $MyInvocation.MyCommand.Path }
 Set-Location $Repo
 $log = Join-Path $Repo "sync.log"
-function Log($m) { "$(Get-Date -Format 'yyyy-MM-dd HH:mm:ss')  $m" | Add-Content -Path $log }
+function Log($m) { "$(Get-Date -Format 'yyyy-MM-dd HH:mm:ss')  $m" | Add-Content -Path $log -Encoding utf8 }
+$git = @('-c', 'user.name=Nathan', '-c', 'user.email=nathan@charut.be')
 
-# 1) Eerst binnenhalen wat andere devices/clones pushten
-git pull --rebase --autostash origin main 2>&1 | Out-Null
+if (Test-Path (Join-Path $Repo ".git\MERGE_HEAD")) { Log "FOUT: een samenvoeging staat nog open; los die eerst op"; exit 1 }
+
+git add -A 2>&1 | Out-Null
+if (git status --porcelain) {
+    git @git commit -q -m ("auto-sync: " + (Get-Date -Format "yyyy-MM-dd HH:mm")) 2>&1 | Out-Null
+    if ($LASTEXITCODE -ne 0) { Log "FOUT: commit mislukt"; exit 1 }
+}
+
+$uit = git @git pull --no-rebase --no-edit origin main 2>&1
 if ($LASTEXITCODE -ne 0) {
-    git rebase --abort 2>$null
-    Log "CONFLICT bij pull/rebase - push overgeslagen, niets verloren. Los handmatig op."
+    git merge --abort 2>$null
+    Log ("FOUT: binnenhalen botst, niets verloren, push overgeslagen: " + (($uit | Select-String 'CONFLICT') -join '; '))
     exit 1
 }
 
-# 2) RAG herindexeren zodat je modellen de nieuwste wiki doorzoeken (indien geinstalleerd)
-if (Get-Command mcp-local-rag -ErrorAction SilentlyContinue) {
-    mcp-local-rag --db-path "$Repo\memory\rag-db" ingest "$Repo\wiki" 2>$null
-    if (Test-Path "$Repo\RocadeloOS\wiki") { mcp-local-rag --db-path "$Repo\memory\rag-db" ingest "$Repo\RocadeloOS\wiki" 2>$null }
-}
-
-# 3) Lokale wijzigingen wegschrijven naar GitHub
-git add -A
-if (git status --porcelain) {
-    git commit -q -m ("auto-sync: " + (Get-Date -Format "yyyy-MM-dd HH:mm")) 2>&1 | Out-Null
-    git push origin main 2>&1 | Out-Null
-    if ($LASTEXITCODE -eq 0) { Log "auto-sync push OK" } else { Log "push mislukt (auth/conflict)" }
-} else {
-    Log "geen wijzigingen"
-}
+$uit = git push origin main 2>&1
+if ($LASTEXITCODE -eq 0) { Log "ok: gesynct ($(git rev-parse --short HEAD))" }
+else { Log ("FOUT: push geweigerd: " + (($uit | Select-Object -Last 2) -join ' ')); exit 1 }

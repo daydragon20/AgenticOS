@@ -21,3 +21,4 @@ Zie ook [[Bronnen/EL CARTEL/EL CARTEL bronnen|EL CARTEL bronnen]].
 - [[notities/2026-12-03 Harvey Sellbird leads zoeken en koude mail]] — leads-agent met goedkeuringspoort (AGPL); nu niet gebruiken: ongevraagde reclamemail vraagt toestemming
 - [[notities/2026-12-04 Het personage is het bezit (AI-personagekanaal)]] — Neural Viz-werkwijze; TikTok-uitbetaling vraagt 18+, dus een poort voor Nathan en ouders
 - [[notities/2026-12-04 Wat een solo-game met 1 miljoen downloads opbracht (Endurance)]] — ± $119k over alle platforms, Android het grootst; lage retentie als les; Play-ontwikkelaarsaccount vraagt 18+
+- [[notities/2026-12-08 Een game op Steam uitbrengen (Mr omi)]] — Steam-volgorde bij Valve nagekeken ($100, 2 weken coming soon, AI-vragenlijst); Steamworks vraagt een volwassene, dus een poort voor Nathan en ouders

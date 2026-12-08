@@ -1,0 +1,25 @@
+{
+ "goed": "three\\.?js|webgl|webgpu|blender|unreal|unity|godot|game ?dev|indie ?game|shader|claude ?code|claude (skills?|mcp|agents?)|codex|\\bgpt|gemini|ai agent|vibe ?cod|coding|developer|github|open ?source|\\b3d\\b|render|\\bgta\\b|simulator|procedural|low ?poly|mocap|motion capture|seaplane|flight sim|open ?world|level design|game design|photogrammetry|gaussian|splats?|playtest|\\bmcp\\b|\\brepos?\\b|entrepreneur|\\bfounder|start ?up|business|mindset|discipline|productiv|deep work|\\bfocus|habits?\\b|stoic|ondernem|ocean|terrain|flight ?(sim|model)|aircraft|\\bboat|sailing|vehicle physics|car physics|city ?builder|tropical|vegetation|foliage|volumetric|clouds?\\b|markdown|codevember|\\bglb\\b|headless|gltf|voxels?|codrops|remotion|obsidian|gsap|tweakpane|lil-?gui|skill.md|\\bcoder\\b",
+ "slecht": "faceless|side ?hustle|comment .{0,14}(and|to|for|below)|make money|passive income|crypto|dropship|link in (my )?bio|is \\w+ better than|we are so back|free discord|follow for|roblox|comment the word|unlimited ?tokens|translated from|repack|wait (un)?till? the end|blueprint|is echt bizar|\\blarp|paid partnership|fortnite|follow me then comment|free credit code|dark ?gpt|conscious gpt|cold ?call|5 hour limit|color ?grad|prompt ?maxing|e?mail in bio|\\bdm (us|me)\\b|check (my )?bio|academy in bio|quotes|millionaire|luxury|life lesson|never ?give ?up|lyrics|wrapped|free tokens|goggins|lowest price|viral clips|100,?000 fans|powerful websites|learn and copy|gta ?(6|vi)\\b|\\blucia\\b|grok bot|earn on every trade|money ?mindset|masterclass|morphy pro|send later",
+ "volgen": [
+  "@vibecodingiseasy",
+  "@supabase (X)",
+  "@ycombinator (X)",
+  "@danmartell (X)",
+  "@Humphreytalks (X)",
+  "@openai (TikTok)",
+  "@higgsfield.ai (TikTok)",
+  "@supabase.com (TikTok)",
+  "@y_combinator (TikTok)",
+  "@cleoabram (TikTok)",
+  "@thevibefounder (TikTok)",
+  "@liamjohnston.ai (TikTok)",
+  "@kayvon.ai (TikTok)",
+  "@nivedan.ai (TikTok)",
+  "@uncover.ai (TikTok, niet zeker)",
+  "@bestapps.ai (TikTok, niet zeker)",
+  "@minoritymindset (TikTok, niet zeker)",
+  "@founderdrew (TikTok)"
+ ],
+ "bijgewerkt": "2026-12-07"
+}

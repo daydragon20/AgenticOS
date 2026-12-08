@@ -653,3 +653,9 @@ Touched: Bronnen/EL CARTEL/Blender-referenties-Instagram.md
 
 ## [2026-12-06 21:50] session | Snelheidswerk op master, weektempo-regel
 Touched: none
+
+## [2026-12-08 11:30] session | EL CARTEL overdracht volgende ploeg klaar
+Touched: none
+
+## [2026-12-08 16:00] session | EL CARTEL laatste deploy, taken uit
+Touched: none
