@@ -101,4 +101,4 @@ afleveringen: 13
 - Een AI-expert waarschuwde hem voor vijf triljonairs en 30 procent werkloosheid; hij wil investeren in wat alleen mensen kunnen (creativiteit, vindingrijkheid) met ondernemersgrants gefinancierd uit belasting op AI-bedrijven. ⚠️ — [[0629 - James Talarico America's Corrupt System Is Designed To Keep You Poor!]] `52:44`
 
 ## Verwant
-[[Artificial intelligence]], [[Universal basic income]], [[Creativity]], [[Compound interest]], [[Social media]], [[Meaning]], [[Deepfake]], [[Purpose]], [[Work-life balance]], [[Diversification]], [[Leadership]], [[Geopolitics]], [[Resilience]], [[Artificial general intelligence]], [[Relationships]]
+[[Artificial intelligence]], [[Universal basic income]], [[Creativity]], [[Compound interest]], [[Social media]], [[Deepfake]], [[Meaning]], [[Work-life balance]], [[Purpose]], [[Resilience]], [[Geopolitics]], [[Diversification]], [[Leadership]], [[Artificial general intelligence]], [[Relationships]]

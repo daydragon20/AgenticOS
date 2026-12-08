@@ -41,4 +41,4 @@ afleveringen: 4
 - **30 minuten piekertijd**: Kies een vast moment, bijvoorbeeld 18:00 → Geef jezelf 30 minuten om alles te voelen en te missen → Als je daarbuiten gaat piekeren, zeg: ik mag er straks naartoe → Herhaal; het pad herbedraadt — [[0332 - The Relationship Therapist This Statistically Is The Best Age To Get Marr]] `01:36:43`
 
 ## Verwant
-[[Loneliness]], [[Social media]], [[Grief]], [[Vulnerability]], [[Emotional regulation]], [[Self-worth]], [[Therapy]], [[Resilience]], [[Creativity]], [[Belonging]], [[Passion]], [[Career]], [[Leadership]], [[Thought observation]], [[Social expectations]]
+[[Loneliness]], [[Social media]], [[Grief]], [[Emotional regulation]], [[Resilience]], [[Relationships]], [[Creativity]], [[Vulnerability]], [[Therapy]], [[Self-worth]], [[Expectations]], [[Belonging]], [[Love languages]], [[Comparison]], [[Ambition]]

@@ -14,4 +14,4 @@ afleveringen: 1
 - Onvoorwaardelijke liefde is niet genoeg: hij wil begrip voor zijn cultuur, geloof en familie, symboliseerd door drie hangers aan zijn ketting, en voor zijn werk. Een ex hield onvoorwaardelijk van hem maar dat was niet genoeg. — [[0090 - Reggie Yates Reveals The Secret To Staying Driven & Reaching Your Potenti]] `1:12:06`
 
 ## Verwant
-[[Geld]], [[Controle]], [[Ouderlijke invloed]], [[Geluk]], [[Mentale gezondheid]], [[Impostersyndroom]], [[Trigger]], [[Empathie en begrip]], [[Vergeving]], [[Teambuilding]], [[Zelfkennis]], [[Intentie versus impact]], [[Luisteren]], [[Shadow work]], [[Manifesteren]]
+[[Platform en verantwoordelijkheid]], [[Roem]], [[Control]], [[Trigger]], [[Vooroordeel]], [[Manifesteren]], [[Hechting]], [[Veiligheid]], [[Empathie en begrip]], [[Zelfliefde]], [[Team building]], [[Vaderschap]], [[Intrinsic motivation]], [[Leiderschap]], [[Zelfkennis]]

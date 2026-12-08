@@ -27,4 +27,4 @@ afleveringen: 4
 - Een hoog inkomen kan een belemmering zijn voor financiële onafhankelijkheid door het sociale mee-concurreren; een vriend met een bonus van 800.000 dollar was toch blut, een vriend met nooit meer dan 40.000 per jaar werd onafhankelijk. — [[0545 - Passive Income Expert Buying A House Makes You Poorer Than Renting! Crypt]] `1:50:33`
 
 ## Verwant
-[[Compound interest]], [[Index fund]], [[Credit score]], [[Target date fund]], [[Tax-advantaged account]], [[Opportunity cost]], [[Role model]], [[Suicide]], [[Independence]], [[Trust]], [[Opportunity]], [[Product-market fit]], [[Comfort zone]], [[Authenticity]], [[Avoidance]]
+[[Compound interest]], [[Index fund]], [[Credit score]], [[Behavioral finance]], [[Target date fund]], [[Tax-advantaged account]], [[Opportunity cost]], [[Role model]], [[Resilience]], [[Product development]], [[Startup valuation]], [[Suicide]], [[Team building]], [[Financial literacy]], [[Product-market fit]]

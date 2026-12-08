@@ -32,7 +32,7 @@ concepten:
   - "[[Self-awareness]]"
   - "[[Fear of failure]]"
   - "[[Work-life balance]]"
-  - "[[Romantic relationships]]"
+  - "[[Romantic relationship]]"
 status: samengevat
 ---
 # Spotify Founder: “Spotify Was A Stupid Idea!” How A 23 Year Old Shy, Underdog, Introvert, Built A $31 Billion Business! - Daniel Ek
@@ -55,8 +55,8 @@ Ek vertelt dat zijn jeugdhypothese over geluk (geld, status, clubs) faalde: na z
 - Ek ontdekte dat hij werk wilde waar hij van leert, aan iets waar hij om geeft, met plezier; zijn eerdere aanname dat werk hard en vervelend hoort te zijn bleek verkeerd. `25:31` — [[Purpose]], [[Learning]]
 - Veel levenservaringen, zeker over rijkdom en status, kun je niet van anderen leren; je moet ze meemaken. Vrienden meenemen in zijn leven laat hen zien welke kanten ze wel of niet willen. `29:41` — [[Wealth]], [[Status]]
 - Het 'Ferrari-syndroom' (Morgan Housel): mensen willen in de Ferrari zitten, maar wie kijkt bewondert de auto, niet de bestuurder. Dat maakte voor Ek de leegte van sociale status duidelijk. `34:58` — [[Status]], [[Hedonic adaptation]]
-- Ek heeft tijd alleen nodig om gelukkig en stabiel te zijn. Met een partner die hetzelfde is, kan hij een diner verlaten om een idee uit te werken en terugkomen met energie. `37:04` — [[Introversion]], [[Romantic relationships]]
-- Als beide partners graag alleen zijn en kinderen voorgaan, moet je de standaard omdraaien en bewust kwaliteitstijd plannen rond wat de ander belangrijk vindt (paardrijden), plus dates. `42:44` — [[Romantic relationships]], [[Quality time]]
+- Ek heeft tijd alleen nodig om gelukkig en stabiel te zijn. Met een partner die hetzelfde is, kan hij een diner verlaten om een idee uit te werken en terugkomen met energie. `37:04` — [[Introversion]], [[Romantic relationship]]
+- Als beide partners graag alleen zijn en kinderen voorgaan, moet je de standaard omdraaien en bewust kwaliteitstijd plannen rond wat de ander belangrijk vindt (paardrijden), plus dates. `42:44` — [[Romantic relationship]], [[Quality time]]
 - Ek zag Spotify als haalbaar na ruim 500 uur onderzoek naar het probleem; de schaarste is tijd, en wie duizenden uren op een probleem zet vindt nieuwe oplossingen. `45:56` — [[Deep work]], [[Innovation]]
 - Zijn gezondheidszorgbedrijf kwam uit een decennium denken over het probleem; hij houdt een notitieboek met ideeën, de meeste komen nooit uit. `46:58` — [[Deep work]], [[Ideas]]
 - Binnen een paar jaar was Ek een van de grootste experts op auteursrecht (DMCA, performance- en mechanische rechten) zonder voorkennis; je moet diep genoeg duiken om het grote plaatje te zien en dan beslissen welk probleem eerst. `49:02` — [[Deep work]], [[Problem solving]]
@@ -67,7 +67,7 @@ Ek vertelt dat zijn jeugdhypothese over geluk (geld, status, clubs) faalde: na z
 - Zeer goede ondernemers kunnen op en neer schakelen tussen detail en overzicht en complexe ideeën vereenvoudigen; Steve Jobs kon zich inleven in wat technische oplossingen betekenden zonder zelf te programmeren. `55:13` — [[Leadership]], [[Simplicity]]
 - Assistenten van CEO's zijn de sleutel tot het koninkrijk; door ze als mens te behandelen, beschikbaar te zijn op korte termijn en vriendelijk te blijven kreeg Ek toegang. De wereld is minder logisch en meer relationeel dan gedacht. `57:20` — [[Networking]], [[Relationships]]
 - Ek en zijn medeoprichter staken zelf ongeveer 10 miljoen dollar in Spotify, ongehoord voor een seedfase in 2007; Ek riskeerde zijn financiële zekerheid. `58:53` — [[Risk taking]], [[Funding]]
-- Wil je in startups investeren zonder veel geld, dan kun je beter op jezelf wedden: werk voor een startup en neem meer aandelen en minder salaris. `59:56` — [[Equity]], [[Careers]]
+- Wil je in startups investeren zonder veel geld, dan kun je beter op jezelf wedden: werk voor een startup en neem meer aandelen en minder salaris. `59:56` — [[Equity]], [[Career]]
 - Publieke perceptie loopt 6 tot 12 maanden achter op wat er echt gebeurt; Spotify wist een jaar dat Apple iets zou lanceren en had scenario's doorgespeeld. `01:03:32` — [[Competition]], [[Strategy]]
 - Spotify koos 'ubiquity' (op elk apparaat, in auto's en koelkasten) als pijler, omdat concurrenten als Apple vooral hun eigen ecosysteem versterken en niet de beste muziekdienst willen zijn. `01:04:32` — [[Competition]], [[Platform strategy]]
 - Bij de Apple Music-lancering zag Spotify dat het enige echte verschil distributie was; het product bevatte niets onverwachts. Voor de rest had Spotify betere personalisatie en werkte op Windows plus iPhone. `01:06:05` — [[Distribution]], [[Personalization]]
@@ -82,12 +82,12 @@ Ek vertelt dat zijn jeugdhypothese over geluk (geld, status, clubs) faalde: na z
 
 ## Concreet advies
 - **Werk voor geweldige mensen en leer van hen als je ondernemer wilt worden.** — Je ziet ondernemerschap van dichtbij en leert veel uiteenlopende skills; mensen die in je geloven openen deuren. **Hoe:** Zoek een rol dicht bij een goede oprichter of bedrijf en neem zoveel mogelijk bedrijfsexposure en uiteenlopende vaardigheden mee (product, verkoop, drijfveren). *(voor: Wie ondernemer wil worden)* `13:05` — [[Mentorship]], [[Entrepreneurship]]
-- **Kies een route die bij jou past in plaats van één standaardpad te volgen.** — Er is niet één pad; vaak zijn de beste levensverhalen niet de voor de hand liggende. **Hoe:** Universiteit voor wie structuur en een brede basis nodig heeft of voor beroepen als advocaat; anders zelf leren, bij een bedrijf werken en geld sparen voordat je uitbreekt. `15:41` — [[Education]], [[Careers]]
+- **Kies een route die bij jou past in plaats van één standaardpad te volgen.** — Er is niet één pad; vaak zijn de beste levensverhalen niet de voor de hand liggende. **Hoe:** Universiteit voor wie structuur en een brede basis nodig heeft of voor beroepen als advocaat; anders zelf leren, bij een bedrijf werken en geld sparen voordat je uitbreekt. `15:41` — [[Education]], [[Career]]
 - **Onderzoek hoe je eigen aanname over geluk strookt met wat je werkelijk energie geeft.** — Ek's aanname over geluk bleek niet te kloppen en hij merkte het aan een gebrek aan energie. **Hoe:** Let op symptomen als geen energie voor dingen waarvan je dacht dat je ze wilde; vraag je af wie je bent en waar je om geeft. `23:28` — [[Purpose]], [[Self-awareness]]
-- **Ontwerp werk waar je van leert, dat je aan het hart gaat en waar plezier bij hoort.** — Dat bracht Ek terug uit zijn depressie en leidde tot Spotify. **Hoe:** Vraag jezelf wat je zou kiezen als je kon werken aan iets waar je om geeft in plaats van iets wat geld oplevert; vraag het ook aan een vriend. `26:03` — [[Purpose]], [[Careers]]
+- **Ontwerp werk waar je van leert, dat je aan het hart gaat en waar plezier bij hoort.** — Dat bracht Ek terug uit zijn depressie en leidde tot Spotify. **Hoe:** Vraag jezelf wat je zou kiezen als je kon werken aan iets waar je om geeft in plaats van iets wat geld oplevert; vraag het ook aan een vriend. `26:03` — [[Purpose]], [[Career]]
 - **Neem een dilemma vaak door met 'waarom niet' tot je het idee kunt dragen.** — Zo verdween de aarzeling tot hij het durfde. **Hoe:** Een vriend/medeoprichter stelde Ek honderd keer 'waarom niet' tot zijn tegenargumenten op waren. `27:07` — [[Co-founder]], [[Problem solving]]
-- **Neem tijd alleen als vaste behoefte serieus en regel die met je partner.** — Voor introverten is alleen zijn energie, niet iets dat er mis aan is. **Hoe:** Leg uit dat je energie nodig hebt, kies een partner die dat begrijpt en reken af met schuldgevoel; inplannen van quality time rond de interesses van de ander. *(voor: Introverte mensen)* `37:35` — [[Introversion]], [[Romantic relationships]]
-- **Draai de standaard om: plan bewust tijd samen en wees aanwezig bij wat je partner belangrijk vindt.** — Met kinderen komt de partner anders op de tweede plaats. **Hoe:** Spreek elke ochtend over haar passie (paardrijden), kom naar wedstrijden en training, plan dates. `43:16` — [[Romantic relationships]], [[Quality time]]
+- **Neem tijd alleen als vaste behoefte serieus en regel die met je partner.** — Voor introverten is alleen zijn energie, niet iets dat er mis aan is. **Hoe:** Leg uit dat je energie nodig hebt, kies een partner die dat begrijpt en reken af met schuldgevoel; inplannen van quality time rond de interesses van de ander. *(voor: Introverte mensen)* `37:35` — [[Introversion]], [[Romantic relationship]]
+- **Draai de standaard om: plan bewust tijd samen en wees aanwezig bij wat je partner belangrijk vindt.** — Met kinderen komt de partner anders op de tweede plaats. **Hoe:** Spreek elke ochtend over haar passie (paardrijden), kom naar wedstrijden en training, plan dates. `43:16` — [[Romantic relationship]], [[Quality time]]
 - **Verdiep je diep in één probleem voordat je beslist het te beginnen.** — Tijd is de schaarste hulpbron en dat levert nieuwe oplossingen op. **Hoe:** Besteed honderden tot duizenden uren om alle dimensies te begrijpen (zoals Ek 500 uur voor Spotify), en kies dan in welke volgorde je problemen oplost. `45:56` — [[Deep work]], [[Problem solving]]
 - **Deel de last met iemand.** — Dat gaf Ek de duw om door te gaan toen de platenmaatschappijen nee zeiden. **Hoe:** Zoek een medeoprichter of partner die in je gelooft en een vangnet biedt. `52:08` — [[Co-founder]], [[Resilience]]
 - **Weeg doorzetten af op de kans en verdeling van uitkomsten.** — Een binaire uitkomst met ongelijke verdeling kan het waard zijn. **Hoe:** Vraag of de upside (bijvoorbeeld 100x) groot genoeg is ten opzichte van wat je kunt verliezen en of je al verloren hebt zonder het te weten. `53:40` — [[Perseverance]], [[Asymmetric bet]]
@@ -162,7 +162,7 @@ Ek vertelt dat zijn jeugdhypothese over geluk (geld, status, clubs) faalde: na z
 - Thinking in Bets - Annie Duke
 
 ## Concepten
-[[Hedonic adaptation]], [[Purpose]], [[Status]], [[Belonging]], [[Introversion]], [[Innovation]], [[Deep work]], [[Perseverance]], [[Asymmetric bet]], [[Co-founder]], [[Culture]], [[Risk taking]], [[Competition]], [[Distribution]], [[Personalization]], [[Platform power]], [[Strengths-based development]], [[Generalist]], [[Networking]], [[Mentorship]], [[Self-awareness]], [[Fear of failure]], [[Work-life balance]], [[Romantic relationships]]
+[[Hedonic adaptation]], [[Purpose]], [[Status]], [[Belonging]], [[Introversion]], [[Innovation]], [[Deep work]], [[Perseverance]], [[Asymmetric bet]], [[Co-founder]], [[Culture]], [[Risk taking]], [[Competition]], [[Distribution]], [[Personalization]], [[Platform power]], [[Strengths-based development]], [[Generalist]], [[Networking]], [[Mentorship]], [[Self-awareness]], [[Fear of failure]], [[Work-life balance]], [[Romantic relationship]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Vaste tijd voor partner]] *(7 afl.)*

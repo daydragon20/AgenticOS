@@ -21,4 +21,4 @@ afleveringen: 1
 - **Refeeding na vasten**: Per week vasten ongeveer een dag verse fruit- en groentesappen (ongeveer 600 kcal). → Start in de ochtend, zonder vezels. → Dan rauwe fruit en groenten met vezels. → Daarna gestoomde en zetmeelrijke groenten. → Na ongeveer de helft van de vastenduur terug naar hele plantaardige voeding zonder zout, olie en suiker. — [[0507 - Water Fasting Scientist Surprising Link Between Fasting & Cancer! Fasting]] `40:33`
 
 ## Verwant
-[[Salt]], [[Autonomic nervous system]], [[Learned helplessness]], [[Inflammation]], [[PCOS]], [[Insulin resistance]], [[Whole food plant-based diet]], [[Autoimmune disease]], [[Fasting]], [[Ketones]], [[Delayed gratification]], [[Dopamine]], [[Detoxification]], [[Gut microbiome]], [[Autophagy]]
+[[Whole food plant-based diet]], [[Autoimmune disease]], [[Visceral fat]], [[Dopamine]], [[BDNF]], [[Lymphoma]], [[Salt]], [[Intermittent fasting]], [[Taste adaptation]], [[Inflammation]], [[Fasting]], [[Ketone]], [[PCOS]], [[Learned helplessness]], [[Autophagy]]

@@ -17,4 +17,4 @@ afleveringen: 2
 - Het nieuwe 'Nixon-moment' is geen nieuw verschijnsel: elke valuta in de geschiedenis is gedevalueerd; wat mensen als nieuw en diepzinnig verkopen is vaak al 100 keer herontdekt (bv. 15e-eeuws Rusland). Wie de geschiedenis in z'n geheel leest overstijgt de arrogantie 'ik ben de eerste die dit meemaakt'. — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]] `1:36:23`
 
 ## Verwant
-[[Artificial intelligence]], [[War]], [[Meditation]], [[Intimacy]], [[Trust]], [[Reskilling]], [[AI arms race]], [[Fiction (shared myths)]], [[Intelligence]], [[Free will]], [[Information diet]], [[Boredom]], [[Attention economy]], [[Cooperation]], [[Universal basic income]]
+[[Artificial intelligence]], [[Attention economy]], [[War]], [[Fiction (shared myths)]], [[Information diet]], [[Intimacy]], [[Universal basic income]], [[Cooperation]], [[Immortality]], [[Global order]], [[Meditation]], [[Intelligence]], [[Free will]], [[Reskilling]], [[Consciousness]]

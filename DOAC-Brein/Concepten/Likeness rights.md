@@ -16,4 +16,4 @@ afleveringen: 1
 - Data, gezicht en stem zijn wie we zijn, maar we bezitten ze niet; Nike bezit een swoosh maar Beyoncé niet haar stem. Will wil een bedrijf bouwen waarin mensen 100 procent van hun data bezitten, met een sleutel die het bedrijf zelf niet heeft. — [[0268 - will.i.am Opens Up “I Would Have Had Children 10 Years Ago!!!” Guilt, Sha]] `57:23`
 
 ## Verwant
-[[Mental health stigma]], [[Parenting]], [[Shame and guilt]], [[Future thinking]], [[Mentorship]], [[Competition]], [[Generative AI]], [[Education inequality]], [[Fatherhood]], [[Data ownership]], [[ADHD]], [[Anxiety]], [[Artificial intelligence]], [[Creativity]], [[Relationship]]
+[[Future thinking]], [[Fatherhood]], [[Shame and guilt]], [[Relationships]], [[ADHD]], [[Creativity]], [[Competition]], [[Humility]], [[Entrepreneurship]], [[Artificial intelligence]], [[Data ownership]], [[Anxiety]], [[Parenting]], [[Mental health stigma]], [[Legacy]]

@@ -17,4 +17,4 @@ afleveringen: 1
 - Het regionale tier-systeem was in principe logisch (Cornwall had weinig covid), maar grenzen trekken werd onhoudbaar en onrechtvaardig; achteraf noemt hij het in zijn boek 'bonkers'. — [[0392 - (EXCLUSIVE) Boris Johnson They Were Looking at Engineering The Virus And]] `01:29:51`
 
 ## Verwant
-[[Infrastructure]], [[Levelling up]], [[Accountability]], [[Education policy]], [[Equality of opportunity]], [[Leadership]], [[Humor]], [[Divorce]], [[Coping mechanism]], [[Sibling rivalry]], [[Purpose]], [[Economic growth]], [[Crisis management]], [[Evidence-based policy]], [[Relationships]]
+[[Political leadership]], [[Lab leak hypothesis]], [[Forgiveness]], [[Infrastructure]], [[Economic growth]], [[Economic forecasting]], [[Relationships]], [[Divorce]], [[Leading by example]], [[Education policy]], [[Bureaucracy]], [[Zoonotic disease]], [[Evidence-based policy]], [[Mental health]], [[Grief]]

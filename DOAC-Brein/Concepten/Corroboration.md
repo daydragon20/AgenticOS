@@ -20,4 +20,4 @@ afleveringen: 1
 - **Informatie op betrouwbaarheid toetsen (Andrew)**: Neem informatie uit zo tegenovergestelde bronnen als mogelijk → Zoek waar ze elkaar bevestigen (corroboratie) → Ontbreekt overlap: geen conclusie maar een levende beoordeling → Werk bij zodra nieuwe overlappende informatie komt — [[0560 - WW3 Threat Assessment How Trump Bombing Iran Raised the Nuclear War Threa]] `1:23:59`
 
 ## Verwant
-[[Uranium enrichment]], [[International law]], [[Nuclear proliferation]], [[Burden sharing]], [[Strongman multipolar world]], [[Intelligence]], [[Autonomous weapons]], [[Proxy warfare]], [[War of attrition]], [[Title 10 vs Title 50]], [[Strong leader vs strong arm]], [[Regime change]], [[Circular reporting]], [[Echo chamber]], [[Supply chain risk]]
+[[War of attrition]], [[Echo chamber]], [[Cognitive dissonance]], [[Strong leader vs strong arm]], [[Circular reporting]], [[Disinformation]], [[Supply chain risk]], [[Regime change]], [[Nuclear deterrence]], [[Nuclear proliferation]], [[Surveillance state]], [[Intelligence]], [[Proxy warfare]], [[Strongman multipolar world]], [[Sovereignty]]

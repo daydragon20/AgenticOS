@@ -14,4 +14,4 @@ afleveringen: 1
 - Zijn verslaving aan entertainen begon al op 6 tot 8 jaar, toen hij tijdens feestjes van zijn ouders danste naar James Brown en Michael Jackson om niet naar bed te hoeven en de gasten hem toejuichten. — [[0302 - Busta Rhymes His Death Stopped My Career! Busta Rhymes Finally Opens Up A]] `35:12`
 
 ## Verwant
-[[Parenting]], [[Passion]], [[Collaboration]], [[Mentorship]], [[Divorce]], [[Sleep apnea]], [[Fatherhood]], [[Substance abuse]], [[Mastery]], [[Self-belief]], [[Showmanship]], [[Resilience]], [[Physical fitness]], [[Creativity]], [[Hip-hop]]
+[[Collaboration]], [[Showmanship]], [[Fatherhood]], [[Resilience]], [[Mastery]], [[Divorce]], [[Community]], [[Creativity]], [[Substance abuse]], [[Physical fitness]], [[Spirituality]], [[Mental health]], [[Parenting]], [[Self-belief]], [[Passion]]

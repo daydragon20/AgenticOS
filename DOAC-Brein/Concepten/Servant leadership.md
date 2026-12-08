@@ -28,4 +28,4 @@ afleveringen: 3
 - Promotie krijg je niet door erom te vragen: concentreer je op team, missie en goed werk; zodra je zelf credit eist, daalt je credit, want iedereen ruikt eigenbelang. — [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]] `1:04:34`
 
 ## Verwant
-[[Career]], [[Motivation]], [[Imposter syndrome]], [[Work-life balance]], [[Resilience]], [[Company culture]], [[Purpose]], [[Balance]], [[Communication]], [[Underdog advantage]], [[Firing]], [[Publicity]], [[Praise]], [[Emotional intelligence]], [[Systems]]
+[[Motivation]], [[Resilience]], [[Work-life balance]], [[Career]], [[Imposter syndrome]], [[Company culture]], [[Communication]], [[Purpose]], [[Balance]], [[Negativity]], [[Praise]], [[Hiring]], [[Investing in founders]], [[Ambition]], [[Underdog advantage]]

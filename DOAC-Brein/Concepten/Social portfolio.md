@@ -18,4 +18,4 @@ afleveringen: 1
 - Een betere indicator van introversie dan feesten is: voel je het als jouw taak om een awkward stilte op te lossen? Extraverten wel; introverten gaan bij de guacamole staan. Je gesprekstype (benaderen, vermijden, vertrekken) staat in een nieuwe quiz. — [[0537 - Harvard’s Behaviour Expert The Psychology Of Why People Don't Like You!]] `1:24:55`
 
 ## Verwant
-[[Conversation]], [[Anxiety reappraisal]], [[Listening]], [[Strategic authenticity]], [[Follow-up question]], [[Self-awareness]], [[Loneliness]], [[Vulnerability]], [[Contribution score]], [[Callback]], [[Egocentrism]], [[Validation]], [[TALK framework]], [[Topics]], [[BATNA]]
+[[Digital communication]], [[Strategic authenticity]], [[Listening]], [[Loneliness]], [[Boomerasking]], [[Egocentrism]], [[Question asking]], [[TALK framework]], [[Levity]], [[Topics]], [[Self-awareness]], [[BATNA]], [[Apology]], [[Conversation]], [[Vulnerability]]

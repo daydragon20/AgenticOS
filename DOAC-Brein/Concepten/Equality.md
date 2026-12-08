@@ -24,4 +24,4 @@ afleveringen: 2
 - Baseline relevance: met AI leen je 50-80 IQ-punten; als iedereen straks 4000 IQ-punten kan lenen is het verschil tussen mensen irrelevant en worden alle mensen gelijk. Economisch ook: tenzij je in de top 0,1% zit, ben je een boer; de middenklasse verdwijnt. ⚠️ — [[0499 - Ex-Google Exec (Mo Gawdat) on AI The Next 15 Years Will Be Hell Before We]] `01:23:28`
 
 ## Verwant
-[[Leadership]], [[Work-life balance]], [[Communication]], [[Independence]], [[Listening]], [[Gender pay gap]], [[Candor]], [[Feminism]], [[Rejection]], [[Management]], [[Entrepreneurship]], [[Sales]], [[Kindness]], [[Resilience]], [[Love language]]
+[[Work-life balance]], [[Communication]], [[Leadership]], [[Love languages]], [[Resilience]], [[Regret]], [[Intuition]], [[Hiring]], [[Ambition]], [[Relationships]], [[Listening]], [[Feminism]], [[Entrepreneurship]], [[Difficult decisions]], [[Candor]]

@@ -138,4 +138,4 @@ afleveringen: 17
 - **Vasten met een zero-carb aanloop**: Eet ongeveer een week lang zonder koolhydraten (vlees e.d.). → Ga daarna naar water-only vasten. → Bij de muur rond dag 3: eventueel kleine slokjes druivensap (aanpak van Valter Longo). — [[0598 - Cancer Researcher The Overlooked Research Cancer Patients Should Know]] `1:22:52`
 
 ## Verwant
-[[Insulin resistance]], [[Ketogenic diet]], [[Sleep]], [[Exercise]], [[Cortisol]], [[Ultra-processed food]], [[Circadian rhythm]], [[Autophagy]], [[GLP-1]], [[Inflammation]], [[Gut microbiome]], [[Ketosis]], [[Dopamine]], [[Intermittent fasting]], [[Longevity]]
+[[Insulin resistance]], [[Sleep]], [[Ketogenic diet]], [[Exercise]], [[Cortisol]], [[Ultra-processed food]], [[Circadian rhythm]], [[Autophagy]], [[GLP-1]], [[Inflammation]], [[Gut microbiome]], [[Ketosis]], [[Dopamine]], [[Intermittent fasting]], [[Ketone]]

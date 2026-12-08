@@ -23,4 +23,4 @@ afleveringen: 3
 - **Trataka (kaarsstaren)**: Zet een kaars voor je → Kijk naar de vlam zonder te knipperen → Na ongeveer 10 seconden komt de drang om te knipperen; weersta die → Je ogen gaan tranen, dat is veilig → Hou je aandacht op de vlam — [[0331 - The Male Psychology Doctor “There Is A Crisis Going On With Men!, “We’ve]] `49:32`
 
 ## Verwant
-[[Motivation]], [[Emotional regulation]], [[Empathy]], [[Resilience]], [[Mental health]], [[Parenting]], [[Self-discipline]], [[Discipline]], [[Mental toughness]], [[Social comparison]], [[Personal branding]], [[Confidence]], [[Cognitive training]], [[Relationships]], [[Reputation]]
+[[Emotional regulation]], [[Motivation]], [[Resilience]], [[Mental health]], [[Empathy]], [[Social comparison]], [[Regret]], [[Personal branding]], [[Karma]], [[Relationships]], [[Confidence]], [[Identity]], [[Cognitive training]], [[Attention]], [[Consequences]]

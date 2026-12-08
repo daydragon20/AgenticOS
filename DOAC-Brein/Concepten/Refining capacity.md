@@ -14,4 +14,4 @@ afleveringen: 1
 - Raffinaderijen in de Golf (en aanvallen op Russische raffinaderijen) beperken de wereldwijde raffinagecapaciteit, mogelijk met zo'n 25-40% minder; daardoor ontbreekt benzine en diesel, niet alleen ruwe olie. ⚠️ — [[0600 - URGENT UPDATE - Iran War Expert 70% Chance US Sends Troops To Iran THIS W]] `35:20`
 
 ## Verwant
-[[Geopolitics]], [[Regional hegemon]], [[Military occupation]], [[Air power]], [[Strategic Petroleum Reserve]], [[Escalation trap]], [[Domestic political violence]], [[Asymmetric warfare]], [[War powers]], [[Oil supply shock]], [[Balance of power]], [[Midterm elections]], [[Suicide terrorism]], [[Strait of Hormuz]]
+[[Midterm elections]], [[Domestic political violence]], [[Military occupation]], [[Asymmetric warfare]], [[Strategic Petroleum Reserve]], [[Escalation trap]], [[War powers]], [[Balance of power]], [[Regional hegemon]], [[Air power]], [[Oil supply shock]], [[Strait of Hormuz]], [[Suicide terrorism]], [[Geopolitics]]

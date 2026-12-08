@@ -14,4 +14,4 @@ afleveringen: 3
 - Voor spieren is 5 g per dag voldoende om te verzadigen; alles daarboven loopt over naar het brein. Een Duitse studie vond dat 10 g creatine de creatinegehaltes in meerdere hersengebieden verhoogde. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `1:41:11`
 
 ## Verwant
-[[Exercise]], [[Stress]], [[Alcohol]], [[Microplastics]], [[Glutathione]], [[Mitochondria]], [[Fertility]], [[Cancer]], [[Sleep story]], [[Basics]], [[Meditation]], [[Psychedelics]], [[Branding]], [[Disruption]], [[Presence]]
+[[Exercise]], [[Stress]], [[Alcohol]], [[Mitochondria]], [[Fertility]], [[Endocrine disruptor]], [[Cancer]], [[Microplastics]], [[Glutamine]], [[Active listening]], [[Emotional regulation]], [[Nuance]], [[Storytelling]], [[Well-being]], [[Bootstrapping]]

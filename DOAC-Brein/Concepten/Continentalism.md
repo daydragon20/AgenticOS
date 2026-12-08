@@ -18,4 +18,4 @@ afleveringen: 1
 - De Scandinavische landen laten zien dat je zonder gebiedsuitbreiding met beperkte middelen welvarend kunt worden; Rusland heeft genoeg land maar geen economisch model. — [[0628 - 90 Million People Why Iran Is The Most Incompetent War In Human History]] `1:21:16`
 
 ## Verwant
-[[Dictatorship]], [[Alliance system]], [[Half-court tennis]], [[Nuclear proliferation]], [[Economic growth]], [[Monopsony]], [[Rules-based order]], [[Sanctions]], [[Disinformation]], [[Death ground]], [[Norms]], [[American hubris]], [[Negative objective]], [[Problem vs situation]], [[Limited vs unlimited objectives]]
+[[Compounding wealth]], [[Problem vs situation]], [[Death ground]], [[Economic growth]], [[Pivotal error]], [[Disinformation]], [[Nuclear proliferation]], [[Opportunity cost]], [[Norms]], [[Dictatorship]], [[Half-court tennis]], [[American hubris]], [[Democratic core]], [[Rules-based order]], [[Monopsony]]

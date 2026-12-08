@@ -16,4 +16,4 @@ afleveringen: 1
 - De aanval kan autoritaire leiders valideren (Rusland, China, Taiwan) maar ook afschrikken; het panel zegt dat beide waar kunnen zijn. — [[0560 - WW3 Threat Assessment How Trump Bombing Iran Raised the Nuclear War Threa]] `1:59:12`
 
 ## Verwant
-[[Uranium enrichment]], [[International law]], [[Nuclear proliferation]], [[Burden sharing]], [[Intelligence]], [[Corroboration]], [[Autonomous weapons]], [[Proxy warfare]], [[War of attrition]], [[Title 10 vs Title 50]], [[Strong leader vs strong arm]], [[Regime change]], [[Circular reporting]], [[Echo chamber]], [[Supply chain risk]]
+[[War of attrition]], [[Echo chamber]], [[Cognitive dissonance]], [[Strong leader vs strong arm]], [[Circular reporting]], [[Disinformation]], [[Supply chain risk]], [[Regime change]], [[Nuclear deterrence]], [[Nuclear proliferation]], [[Surveillance state]], [[Intelligence]], [[Proxy warfare]], [[Sovereignty]], [[Title 10 vs Title 50]]

@@ -17,4 +17,4 @@ afleveringen: 1
 - Macht in beinvloeding zit in messaging, niet narratief: een korte emotionele boodschap gaat vooraf aan een logisch narratief. Voorbeeld: 'Ben je bang geen aanwezige vader te zijn?' en dan een app die elke zondag voorleest. Dit gebruiken staten ook in de geopolitiek en verkiezingen. — [[0330 - CIA Spy Leave The USA Before 2030!, Why You Shouldn't Trust Your Gut!, I]] `54:58`
 
 ## Verwant
-[[Parenting]], [[Career]], [[Motivation]], [[Lying]], [[Trust]], [[Perception]], [[SADRAT]], [[Perspective]], [[Childhood trauma]], [[Work-life balance]], [[Action]], [[Espionage]], [[Active listening]], [[Ideology]], [[Mirroring]]
+[[Active listening]], [[Motivation]], [[Customer lifetime value]], [[Public, private and secret life]], [[Intuition]], [[Fear]], [[Marketing]], [[Childhood trauma]], [[RICE]], [[Work-life balance]], [[Geopolitics]], [[Two-in-one technique]], [[Training]], [[Identity]], [[Career]]

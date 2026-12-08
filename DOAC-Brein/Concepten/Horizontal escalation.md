@@ -18,4 +18,4 @@ afleveringen: 2
 - **De drie fasen van de escalatiefuik**: Fase 1: tactisch succes door bombardement van de nucleaire sites, maar het materiaal is niet gevonden en Iran slaat terug op Israël. → Fase 2: regimewisseling en horizontale escalatie: Iran slaat met drones op Golfstaten om de coalitie en bases weg te krijgen. → Fase 3: grondinzet om het materiaal te zoeken, met terugslag tot in het thuisland (aanslagen) en een langdurige aanwezigheid. — [[0562 - Are We Trapped In An Unwinnable War With Iran]] `20:55`
 
 ## Verwant
-[[Escalation trap]], [[Sunk cost]], [[Strait of Hormuz]], [[Air power]], [[Nuclear proliferation]], [[Intelligence]], [[Escalation of commitment]], [[Enriched uranium]], [[Suicide terrorism]], [[Regime change]], [[Adaptive systems]], [[Hegemonic transition]], [[Decapitation strike]], [[Political violence]], [[Nuclear deal]]
+[[Escalation trap]], [[Strait of Hormuz]], [[Sunk cost]], [[Escalation of commitment]], [[War of choice]], [[Hegemonic transition]], [[Regime change]], [[Nuclear proliferation]], [[Air power]], [[Intelligence]], [[Nuclear deal]], [[Legacy]], [[Political violence]], [[Enriched uranium]], [[Domestic politics]]

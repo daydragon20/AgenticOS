@@ -17,4 +17,4 @@ afleveringen: 1
 - Veel partners weten niet wat de ander verdient of waar het geld staat: bijna 40% van de koppels kent het inkomen van de partner niet (Fidelity 2021, volgens Steven) en tot 40% heeft financiële geheimen; ongeveer 50% heeft een niet-managende partner. ⚠️ — [[0550 - Early Retirement Expert A House Vs Stocks, Here's The Truth!]] `1:30:45`
 
 ## Verwant
-[[Compound interest]], [[Estate planning]], [[Pay yourself first]], [[Automatic investing]], [[Latte factor]], [[Lifestyle creep]], [[Subscription]], [[Dream account]], [[Forced savings]], [[Index fund]], [[Emergency fund]], [[Prenuptial agreement]], [[Asset allocation]], [[Leverage]], [[Target date fund]]
+[[Estate planning]], [[Subscription]], [[Mortgage]], [[Debt]], [[Retirement account]], [[Automatic investing]], [[Financial literacy]], [[Compound interest]], [[Latte factor]], [[Leverage]], [[Asset allocation]], [[Forced savings]], [[Debt snowball]], [[Social Security]], [[Pay yourself first]]

@@ -51,7 +51,7 @@ Noah vertelt hoe een jeugd in apartheid en huiselijk geweld hem hypergevoelig ma
 - Noah ontdekte zijn trauma pas via zijn triggers als volwassene: bij het naderen van een relatie voelde hij hetzelfde als toen hij als kind zijn moeder tegen zijn vader zag schreeuwen, wat leidde tot het afwijzen van mensen. `20:50` — [[Trauma]], [[Attachment style]]
 - Kinderen in gewelddadige huizen ontwikkelen een scherpe dreigingsdetectie (voetstappen, deuren sluiten) omdat ze denken dat hun ouder het gevaar niet ziet en zij moeten waken. Dit zenuwstelsel komt nooit helemaal tot rust. `26:35` — [[Hypervigilance]], [[Domestic violence]]
 - Een gave en een vloek zijn bij elkaar horend: dezelfde hypergevoeligheid die hem een goede comedian maakt, put hem ook uit in sociale situaties. `27:39` — [[Hypervigilance]]
-- Emoties kies je niet, maar je kunt kiezen hoe je reageert. Noah oefent in lage-inzetsituaties door te blijven zwijgen en te ademen in plaats van een spanning direct te sussen. `28:10` — [[Hypervigilance]], [[Emotion regulation]]
+- Emoties kies je niet, maar je kunt kiezen hoe je reageert. Noah oefent in lage-inzetsituaties door te blijven zwijgen en te ademen in plaats van een spanning direct te sussen. `28:10` — [[Hypervigilance]], [[Emotional regulation]]
 - Nadat zijn moeder bijna doodging, ziet hij haar anders: elke omhelzing voelt als mogelijk de laatste en hij waardeert mensen meer omdat alles vergankelijk is. `33:55` — [[Trauma]], [[Gratitude]]
 - Huiselijk geweld wordt door rechtssystemen vaak anders behandeld dan geweld tegen een vreemde (eerste vergrijp, crime of passion). Dat leert een kind dat de wereld dit normaal vindt en hem ook niet beschermt. `37:01` — [[Domestic violence]]
 - Daders van huiselijk geweld zijn niet alleen slecht: het geweld is de uitbarsting, maar eromheen is er charme en humor. Daardoor is het moeilijk om liefde en pijn voor dezelfde persoon te verzoenen. `40:10` — [[Domestic violence]]
@@ -114,7 +114,7 @@ Noah vertelt hoe een jeugd in apartheid en huiselijk geweld hem hypergevoelig ma
 - **Kies met wie je werkt boven wat je doet.** — Je kunt niet kiezen wat er gebeurt, wel met wie je het aanpakt. **Hoe:** Neem een baan of project met goede mensen boven een mooi project met slechte mensen. `1:28:48` — [[Resilience]], [[Friendship]]
 - **Vraag hulp en bouw een team in plaats van alleen door te zetten.** — Niemand bereikt iets alleen; wie het alleen probeert, creëert onrealistische verwachtingen. **Hoe:** Zoek studiepartners, mentoren of vrienden die je aanmoedigen en lasten delen. `1:40:06` — [[Self-made myth]], [[Resilience]]
 - **Plan wachten en anticipatie in samen met je mensen in plaats van de snelste route te kiezen.** — Friction maakt ervaringen waardevoller en de verbinding is vaak het echte plezier. **Hoe:** Neem de tijd om samen te wachten, te praten en achteraf te wandelen en te verwerken. `1:23:06` — [[Friction]], [[Friendship]]
-- **Oefen met niet ingrijpen bij spanning in een gesprek.** — Het is niet jouw taak iedereen te beschermen; anderen kunnen het zelf oplossen. **Hoe:** Als je een gesprek voelt escaleren, blijf stil en adem in plaats van te onderbreken of te sussen; doe dit eerst bij weinig risico. *(voor: Mensen die opgroeiden in een onveilig huis)* `28:10` — [[Hypervigilance]], [[Emotion regulation]]
+- **Oefen met niet ingrijpen bij spanning in een gesprek.** — Het is niet jouw taak iedereen te beschermen; anderen kunnen het zelf oplossen. **Hoe:** Als je een gesprek voelt escaleren, blijf stil en adem in plaats van te onderbreken of te sussen; doe dit eerst bij weinig risico. *(voor: Mensen die opgroeiden in een onveilig huis)* `28:10` — [[Hypervigilance]], [[Emotional regulation]]
 - **Ga naar therapie om jezelf te leren kennen, ook zonder acute crisis.** — Je ontdekt beperkingen en patronen waarvan je niet wist dat ze er waren. **Hoe:** Zie het als fysiotherapie voor de geest; ga naar iemand die patronen helpt te zien. Gesprekken met een oudere, vriend of partner tellen ook. `1:52:02` — [[Therapy]]
 - **Leer je gevoelens te voelen en te benoemen, niet alleen te analyseren.** — Intellectueel begrijpen is niet genoeg; voelen bepaalt hoe je reageert. **Hoe:** Benoem concreet: ik ben moe, verontwaardigd, verdrietig, hopeloos, melancholisch. Onderzoek waarom iemand je raakt terwijl een ander dezelfde zin zegt zonder effect. `1:57:42` — [[Therapy]], [[Alexithymia]]
 - **Laat je grondig testen als je ADHD vermoedt, en vermijd online quizjes.** — ADHD varieert per persoon en wordt in de samenleving te breed gebruikt. **Hoe:** Ga voor een meerdaagse, multimodale beoordeling met verschillende tests. `2:01:20` — [[ADHD]]
@@ -157,7 +157,7 @@ Noah vertelt hoe een jeugd in apartheid en huiselijk geweld hem hypergevoelig ma
 3. Blijf stil en adem.
 4. Kijk wat er gebeurt; speel het zo nodig als een spel om te zien of je voorspelling klopt.
 5. Vertrouw erop dat anderen het zelf oplossen.
-[[Hypervigilance]], [[Emotion regulation]]
+[[Hypervigilance]], [[Emotional regulation]]
 
 ## Cijfers & studies
 - The Daily Show verloor onder Noahs eerste periode ongeveer 700.000 kijkers per nacht en rond de 100e aflevering 37 procent van de kijkers, volgens een GQ-interview waar Bartlett naar verwijst. `1:29:48`

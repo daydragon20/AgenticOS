@@ -26,4 +26,4 @@ afleveringen: 2
 - **Drie categorieën peptiden (voor het kiezen van een route)**: Categorie 1: nu voorschrijfbaar via gewone apotheek, zoals GLP-1, PT-141, oxytocine → Categorie 2: zeven peptiden die hopelijk in juli bereidbaar worden door 503A-apotheken → Categorie 3: alleen 'research use only'; koop dit niet — [[0573 - Why Are Peptides Suddenly Everywhere The FDA Ban That Backfired]] `1:00:43`
 
 ## Verwant
-[[Peptide]], [[Insulin resistance]], [[GLP-1]], [[Circadian rhythm]], [[Food noise]], [[Semaglutide]], [[Leptin resistance]], [[Microdosing]], [[Risk-reward ratio]], [[PCOS]], [[Metabolic dysfunction]], [[Psoriatic arthritis]], [[Neuroinflammation]], [[Dopamine]], [[Epigenetics]]
+[[Peptide]], [[GLP-1]], [[Insulin resistance]], [[Circadian rhythm]], [[Microdosing]], [[Dopamine]], [[Strength training]], [[Semaglutide]], [[Heat shock proteins]], [[Leptin resistance]], [[Protein]], [[Food noise]], [[Psoriatic arthritis]], [[Fertility]], [[Epigenetics]]

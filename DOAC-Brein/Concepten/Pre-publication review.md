@@ -17,4 +17,4 @@ afleveringen: 1
 - Het boek ging bijna een jaar door de DOPSR-toetsing en bevat zwartgemaakte delen; zo blijft hij legaal en vermijdt hij gevangenisstraf. — [[0399 - Ex-Pentagon Official The U.S Isn't Telling The Truth! Top-Secret UFO Enco]] `32:00`
 
 ## Verwant
-[[Hypersonic velocity]], [[Sensor fusion]], [[Pale blue dot]], [[Trans-medium travel]], [[Military-industrial complex]], [[Intelligence sharing]], [[Instantaneous acceleration]], [[Whistleblower protection]], [[Scale of the universe]], [[Observables]], [[AATIP]], [[Anthropomorphism]], [[Fear]], [[UAP]], [[Open-mindedness]]
+[[Whistleblower protection]], [[Fear]], [[Stigma]], [[Intelligence sharing]], [[Anthropomorphism]], [[Scale of the universe]], [[AATIP]], [[Sensor fusion]], [[Classified information]], [[UAP]], [[Observables]], [[Threat assessment]], [[Military-industrial complex]], [[Instantaneous acceleration]], [[Open-mindedness]]

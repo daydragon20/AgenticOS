@@ -19,4 +19,4 @@ afleveringen: 2
 - De analogie: een AI is voor hersenen wat een vliegtuig is voor een vogel; het verschilt (geen terugkerende lussen, andere leeralgoritmen) maar bereikt functioneel vergelijkbare resultaten. — [[0597 - Will AI Take Your Job Before 2030 OpenAI Whistleblower's Warning!]] `35:33`
 
 ## Verwant
-[[Existential risk]], [[AI regulation]], [[Superintelligence]], [[Lethal autonomous weapons]], [[Subjective experience]], [[Purpose]], [[Capitalism]], [[Cyber attack]], [[Work-life balance]], [[Digital vs analog intelligence]], [[Wealth inequality]], [[Echo chamber]], [[Emotion]], [[Universal basic income]], [[Artificial intelligence]]
+[[Superintelligence]], [[AI regulation]], [[Existential risk]], [[Echo chamber]], [[Intuition]], [[Work-life balance]], [[Universal basic income]], [[Wealth inequality]], [[Creativity]], [[Digital vs analog intelligence]], [[Subjective experience]], [[Phishing]], [[Artificial intelligence]], [[Job displacement]], [[Consciousness]]

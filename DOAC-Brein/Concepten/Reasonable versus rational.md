@@ -16,4 +16,4 @@ afleveringen: 1
 - Redelijk in plaats van rationeel: je geldbeslissingen hoeven niet perfect in een spreadsheet te passen, zolang ze redelijk zijn voor jouw persoonlijkheid en doelen. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `1:26:50`
 
 ## Verwant
-[[Compound interest]], [[Status]], [[Attachment style]], [[Financial independence]], [[Self-awareness]], [[Future self]], [[Social comparison]], [[Passive income]], [[Purpose]], [[Savings]], [[Index fund]], [[Contentment]], [[Social media]], [[Regret minimization]], [[Inequality]]
+[[Social comparison]], [[Future self]], [[Arrival fallacy]], [[Signaling]], [[Dopamine]], [[Compound interest]], [[Dehumanization]], [[Attachment style]], [[Passive income]], [[Savings]], [[Regret minimization]], [[Self-awareness]], [[Contentment]], [[Trade-offs]], [[Gratitude]]

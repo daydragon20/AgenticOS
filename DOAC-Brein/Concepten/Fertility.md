@@ -92,4 +92,4 @@ afleveringen: 18
 - **Persoonlijke herstelroute van de gast**: Ontstekingsbevorderend voedsel weglaten (klachten verdwenen in ca. 2 weken) → Eigen maaltijden koken met kwaliteitsvoeding → Make-up, parfum en geurstoffen verwijderen → Kwikamalgaamvullingen laten vervangen → Testen na elke verandering; menstruatie kwam terug na ca. 3 maanden, zwanger binnen 9 maanden — [[0405 - No.1 Toxicologist Stop Using Scented Candles! These Products Were Making]] `25:29`
 
 ## Verwant
-[[Exercise]], [[Resilience]], [[Insulin resistance]], [[Sleep]], [[Loneliness]], [[Grief]], [[Parenting]], [[Relationships]], [[Social media]], [[Self-worth]], [[Communication]], [[Inflammation]], [[Dopamine]], [[Protein]], [[Miscarriage]]
+[[Resilience]], [[Exercise]], [[Insulin resistance]], [[Sleep]], [[Relationships]], [[Loneliness]], [[Grief]], [[Parenting]], [[Endocrine disruptor]], [[Social media]], [[Communication]], [[Self-worth]], [[Dopamine]], [[Protein]], [[Inflammation]]

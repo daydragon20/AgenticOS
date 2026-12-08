@@ -14,4 +14,4 @@ afleveringen: 1
 - Mensen voorspellen toekomstige technologie vaak fout omdat fundamentele wetenschap onverwacht bovenkomt; de telefoon werd bij introductie als handig voor 'één per stad' gezien. — [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]] `1:56:18`
 
 ## Verwant
-[[Parenting]], [[Meaning]], [[Astrology]], [[Curiosity]], [[Black hole]], [[God of the gaps]], [[Free will]], [[Space exploration]], [[Extraterrestrial life]], [[Stardust]], [[Simulation hypothesis]], [[Longevity escape velocity]], [[Cosmic perspective]], [[Social media]], [[Artificial intelligence]]
+[[Regret]], [[Critical thinking]], [[Community]], [[Mortality]], [[Creativity]], [[Objective truth]], [[Cosmic perspective]], [[God of the gaps]], [[Artificial intelligence]], [[Space exploration]], [[Free will]], [[Wisdom]], [[Simulation hypothesis]], [[Social media]], [[Parenting]]

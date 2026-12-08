@@ -40,4 +40,4 @@ afleveringen: 4
 - Trent Dyrsmid, stockbroker in Abbotsford, werd topverkoper met één eenvoudige gewoonte: een paperclip verplaatsen per verkoopgesprek (honderd per dag); dit geeft een visuele marker, een spelelement en focust op het ene wat telt. — [[0536 - Discipline Expert The Habit That Will Make Or Break Your Entire 2026! Jam]] `1:21:28`
 
 ## Verwant
-[[Meaning]], [[Social media]], [[Resilience]], [[Relationships]], [[Habit]], [[Motivation]], [[Passion]], [[Science communication]], [[Life extension]], [[Curiosity]], [[Emotional intelligence]], [[Marriage]], [[Pop culture scaffold]], [[Cognitive bias]], [[Active listening]]
+[[Resilience]], [[Social media]], [[Meaning]], [[Relationships]], [[Motivation]], [[Habit]], [[Active listening]], [[Emotional regulation]], [[Marriage]], [[Altruism]], [[Science communication]], [[Mortality]], [[Pop culture scaffold]], [[Emotional intelligence]], [[Objective truth]]

@@ -60,4 +60,4 @@ afleveringen: 7
 - **Stappen bij voedselverslaving**: Wees eerlijk tegen jezelf dat er een probleem is. → Bepaal precies welke voedingsmiddelen het probleem zijn. → Maak een plan om die volledig te laten (abstinentie). → Vertel dierbaren dat je hulp nodig hebt en vraag om zachte tolerantie, geen controle. → Overweeg feedback via een glucosemeter en professionele steun. — [[0581 - Fatty Liver Expert Your Liver Is Filling With Fat Right Now - Dr David Un]] `1:31:50`
 
 ## Verwant
-[[Stress]], [[Sleep]], [[Meditation]], [[Breathwork]], [[Vitamin D]], [[Identity]], [[Circadian rhythm]], [[Insulin resistance]], [[Insulin]], [[Ketogenic diet]], [[Continuous glucose monitor]], [[Self-awareness]], [[Loneliness]], [[Solitude]], [[Happiness]]
+[[Sleep]], [[Stress]], [[Breathwork]], [[Meditation]], [[Identity]], [[Vitamin D]], [[Circadian rhythm]], [[Supplements]], [[Continuous glucose monitor]], [[Insulin]], [[Insulin resistance]], [[Ketogenic diet]], [[Solitude]], [[Relationships]], [[Loneliness]]

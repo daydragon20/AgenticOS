@@ -14,4 +14,4 @@ afleveringen: 1
 - Naarmate de jaren verstrijken en wapens blijven bestaan, stijgt de kans op gebruik; een leider met niets te verliezen ('mad king') kan het doen. — [[0350 - Nuclear War Expert 72 Minutes To Wipe Out 60% Of Humans, In The Hands Of]] `1:41:36`
 
 ## Verwant
-[[Disarmament]], [[Mutually assured destruction]], [[Artificial intelligence]], [[Nuclear war]], [[Continuity of government]], [[Military-industrial complex]], [[Conspiracy theory]], [[Empathy]], [[Electromagnetic pulse]], [[Nuclear winter]], [[Strategic deception]], [[Investigative journalism]], [[Sole presidential authority]], [[Nuclear deterrence]], [[Missile defense]]
+[[Investigative journalism]], [[Strategic deception]], [[Sole presidential authority]], [[Electromagnetic pulse]], [[Nuclear war]], [[Nuclear triad]], [[Military-industrial complex]], [[Missile defense]], [[Disarmament]], [[Mutually assured destruction]], [[Trust vs suspicion]], [[Artificial intelligence]], [[Conspiracy theory]], [[Nuclear deterrence]], [[Nuclear winter]]

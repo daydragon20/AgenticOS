@@ -197,4 +197,4 @@ afleveringen: 32
 - **Leerprotocol**: Wees alert (licht, beweging, eventueel cafeïne) → Telefoon de kamer uit → Doe effortful pogingen met ongeveer 15 procent fout → Stop en herhaal na een of twee dagen → Toets jezelf (zelftoetsing) — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `1:41:27`
 
 ## Verwant
-[[Sleep]], [[Meditation]], [[Trauma]], [[Dopamine]], [[Addiction]], [[Gratitude]], [[Exercise]], [[Social media]], [[Purpose]], [[Resilience]], [[Grief]], [[Self-awareness]], [[Circadian rhythm]], [[Cortisol]], [[Stress]]
+[[Meditation]], [[Sleep]], [[Trauma]], [[Dopamine]], [[Addiction]], [[Gratitude]], [[Exercise]], [[Social media]], [[Purpose]], [[Resilience]], [[Grief]], [[Self-awareness]], [[Circadian rhythm]], [[Cortisol]], [[Stress]]

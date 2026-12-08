@@ -16,4 +16,4 @@ afleveringen: 1
 - 25% van de mensen is op 85 zo fragiel dat ze niet zelfstandig kunnen wonen. De frailty-lijn: VO2 max van 18 ml/kg/min voor mannen en 16 voor vrouwen. Zonder training verlies je 10% per decennium. — [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]] `1:58:47`
 
 ## Verwant
-[[Stem cells]], [[Habit]], [[Temporal disconnect]], [[Osteoporosis]], [[Menopause]], [[Body recomposition]], [[Motivation]], [[Zone 2 training]], [[Healthspan]], [[Balance training]], [[Bone density]], [[Insulin resistance]], [[Muscle mass]], [[VO2 max]], [[Cognitive function]]
+[[Motivation]], [[Sprint interval training]], [[Cognitive function]], [[Healthspan]], [[VO2 max]], [[Sedentary death syndrome]], [[Osteoporosis]], [[Recovery]], [[Habit]], [[Blood glucose]], [[Fiber]], [[Temporal disconnect]], [[Vitamin D]], [[Mitochondria]], [[Protein]]

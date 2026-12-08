@@ -21,4 +21,4 @@ afleveringen: 1
 - **Blauwe-muffin-transittest**: Eet een muffin met blauwe voedingskleurstof → Noteer wanneer de blauwe kleur in je ontlasting verschijnt → Onder 14 uur is zeer snel, boven 58 uur zeer langzaam; 24-48 uur is normaal — [[0312 - The Poo Scientist If Your Poo Looks Like This Go To A Doctor!, Your Gut H]] `36:13`
 
 ## Verwant
-[[Semaglutide]], [[Gut barrier]], [[Calorie balance]], [[Social connection]], [[F-goals]], [[Gut-brain axis]], [[GLP-1]], [[Probiotics]], [[Childhood trauma]], [[Short-chain fatty acids]], [[Plant diversity]], [[Legumes]], [[Chronic inflammation]], [[Colorectal cancer]], [[Lipopolysaccharide]]
+[[Estrobolome]], [[Bristol stool chart]], [[Legumes]], [[Childhood trauma]], [[Plant diversity]], [[Colorectal cancer]], [[Social connection]], [[Semaglutide]], [[Fiber]], [[Calorie balance]], [[Fermented food]], [[Chronic inflammation]], [[Lipopolysaccharide]], [[Postbiotics]], [[Short-chain fatty acids]]

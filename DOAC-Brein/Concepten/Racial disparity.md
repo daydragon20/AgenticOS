@@ -12,4 +12,4 @@ afleveringen: 1
 - Zwarte vrouwen hebben vijf keer meer kans om rond de bevalling te overlijden, vrouwen met gemengde achtergrond vier keer, Aziatische vrouwen drie keer; ze maakte hierover een Channel 4-documentaire. — [[0118 - Rochelle Humes Learning To Be At Peace With Uncertainty]] `53:34`
 
 ## Verwant
-[[Parenting]], [[Ambition]], [[Childhood]], [[Career]], [[Passion]], [[Boundaries]], [[Branding]], [[Money]], [[Security]], [[Trust]], [[Honesty]], [[Teamwork]], [[Gender double standard]], [[Self-acceptance]], [[Purpose]]
+[[Nuance]], [[Forgiveness]], [[Control]], [[Regret]], [[Ambition]], [[Product development]], [[Branding]], [[Colorism]], [[Work-life balance]], [[Relationships]], [[Resentment]], [[Boundaries]], [[Procrastination]], [[Fame]], [[Career]]

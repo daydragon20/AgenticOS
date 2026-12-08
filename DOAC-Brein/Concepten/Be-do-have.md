@@ -17,4 +17,4 @@ afleveringen: 1
 - Be-do-have: je moet eerst worden wat je wilt zijn (kleden, handelen, in die kamers komen) voordat je het hebt, zolang het je moraal niet schendt. — [[0527 - The Woman Who Makes Millionaires Only 1% of People Do This! The PPF Frame]] `18:12`
 
 ## Verwant
-[[Skill acquisition]], [[Delegation]], [[Escapism]], [[Respect versus liking]], [[Leadership]], [[Vision-Commitment-Execution]], [[Passive income]], [[Burnout]], [[Founder bottleneck]], [[Calendar]], [[Tell-Show-Let-Coach]], [[Growth market]], [[Women's wealth transfer]], [[Goal setting]], [[Stats]]
+[[Stats]], [[Hiring]], [[Calendar]], [[Founder bottleneck]], [[Model-Mimic-Master-Multiply]], [[Respect versus liking]], [[Escapism]], [[Financial literacy]], [[Passive income]], [[Artificial intelligence]], [[Burnout]], [[Vision-Commitment-Execution]], [[Goal setting]], [[Skill acquisition]], [[Core values]]

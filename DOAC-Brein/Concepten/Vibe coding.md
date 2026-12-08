@@ -30,4 +30,4 @@ afleveringen: 3
 - **AI-bureau voor kleine bedrijven (500 dollar)**: Ongeveer 100 dollar: leer vibe-coding (Replit, Lindy) en bouw een site. → Rest in Meta-ads rond je stad met eenvoudige taal. → Voer ontdekkingsgesprekken en leer hun problemen. → Bouw gratis voorbeelden. → Verkoop eenmalig 500-5000 dollar plus 20% onderhoud. → Kopieer dezelfde app voor andere bedrijven in dezelfde branche. — [[0535 - Passive Income Expert How To Make 10k Per Month In 90 Days!]] `1:22:08`
 
 ## Verwant
-[[Creation vs consumption]], [[Meaning]], [[AGI]], [[Complex systems]], [[Containment]], [[Authenticity]], [[Autonomous weapons]], [[Collective action problem]], [[Hypernovelty]], [[Emergence]], [[One-on-one tutoring]], [[Misalignment]], [[Universal basic income]], [[Job displacement]], [[Distribution]]
+[[Emergence]], [[Containment]], [[Collective action problem]], [[Complex systems]], [[One-on-one tutoring]], [[Universal basic income]], [[Lifelong learning]], [[Hypernovelty]], [[Moat]], [[Singularity]], [[Generalist]], [[High agency]], [[Prototyping]], [[Job displacement]], [[Distribution]]

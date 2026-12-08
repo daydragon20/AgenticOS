@@ -38,4 +38,4 @@ afleveringen: 5
 - **Terugkomen na een zwaar ongeluk (Cowell)**: Na de operatie: eerst de pijn doorstaan en afbouwen van pijnstillers zodra het kan. → Begin met 20 stappen in de tuin. → Bouw steeds verder op, tot 20.000-30.000 stappen per dag. → Let op de voeten; ze moeten eraan wennen. → Gebruik de tijd om na te denken en eventueel therapie te starten. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `1:33:09`
 
 ## Verwant
-[[Sleep]], [[Depression]], [[Gratitude]], [[Exercise]], [[Omega-3]], [[Relationships]], [[Happiness]], [[Entrepreneurship]], [[Parenting]], [[Social media]], [[Artificial intelligence]], [[Resilience]], [[Grief]], [[Dementia]], [[Ikigai]]
+[[Sleep]], [[Gratitude]], [[Depression]], [[Exercise]], [[Relationships]], [[Omega-3]], [[Entrepreneurship]], [[Happiness]], [[Resilience]], [[Artificial intelligence]], [[Social media]], [[Parenting]], [[Grief]], [[Dementia]], [[Personal branding]]

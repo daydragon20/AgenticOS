@@ -16,4 +16,4 @@ afleveringen: 1
 - Steven (als hij zelf aanneemt): hij is anders gaan nadenken over instapfuncties en kijkt eerst naar AI-vaardigheid, omdat iemand met AI in dezelfde rol 5-10x productiever kan zijn dan iemand zonder. — [[0584 - EMERGENCY DEBATE The Economy Is About To Collapse! The 2026 AI Crisis Nob]] `35:49`
 
 ## Verwant
-[[Unemployment]], [[Drone warfare]], [[Robotics]], [[Trickle-down economics]], [[Socialism]], [[Midterm elections]], [[Data center]], [[Campaign finance]], [[Consumer demand]], [[Capitalism]], [[Middle-out economics]], [[Oil price]], [[Regulation]], [[Geopolitics]], [[Income inequality]]
+[[Campaign finance]], [[Wealth tax]], [[Hiring]], [[Oil price]], [[Socialism]], [[Universal basic income]], [[Geopolitics]], [[Regulation]], [[Lobbying]], [[Data center]], [[Artificial intelligence]], [[Drone warfare]], [[Humanoid robot]], [[Midterm elections]], [[Populism]]

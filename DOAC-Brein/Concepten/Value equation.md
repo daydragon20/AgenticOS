@@ -24,4 +24,4 @@ afleveringen: 2
 - **Offer verbeteren via de waarde-vergelijking**: Kies een droomresultaat met hoge status of waarde voor de klant → Maak waarneembaar hoe waarschijnlijk succes is (bewijs, beoordelingen, garantie) → Verkort de tijd tussen aankoop en resultaat → Verlaag moeite en opoffering voor de klant → Voeg schaarsheid (aantal) en urgentie (tijd) toe → Controleer of genoeg mensen ja zeggen; zo niet, maak het aanbod beter — [[0235 - The Man That Makes Millionaires How To Turn $1,000 Into $100 Million! Ale]] `01:19:25`
 
 ## Verwant
-[[Offer]], [[Market selection]], [[Finite and infinite games]], [[Capital]], [[Skill stacking]], [[Input-output thinking]], [[Impulse control]], [[Leverage]], [[Autonomy]], [[Niche]], [[Negative motivation]], [[Sales]], [[Hedonic adaptation]], [[Empathy]], [[Expectation]]
+[[Offer]], [[Niche]], [[Resilience]], [[Deliberate practice]], [[Input-output thinking]], [[Flow]], [[Scarcity and urgency]], [[Finite and infinite games]], [[Hedonic adaptation]], [[Leverage]], [[Negative motivation]], [[Skill stacking]], [[Empathy]], [[Market selection]], [[Sales]]

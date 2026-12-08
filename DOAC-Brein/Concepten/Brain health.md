@@ -34,4 +34,4 @@ afleveringen: 3
 - **One-page miracle**: Schrijf op één pagina specifiek wat je wilt: relaties, werk, geld, fysieke, emotionele, spirituele gezondheid. → Vraag bij elk gedrag of het je dat oplevert. → Herlees en stuur bij. — [[0294 - The ADHD Doctor “I’ve Scanned 250,000 Brains” You (Steven Bartlett) Have]] `1:02:29`
 
 ## Verwant
-[[EMDR]], [[Vitamin D]], [[Dopamine]], [[Cortisol]], [[Prefrontal cortex]], [[Sugar]], [[Brain types]], [[Anterior cingulate gyrus]], [[Tiny habits]], [[SPECT imaging]], [[Myelination]], [[Progesterone]], [[Adenosine]], [[Hormone disruptors]], [[Neuroplasticity]]
+[[Dopamine]], [[Vitamin D]], [[Prefrontal cortex]], [[Cortisol]], [[EMDR]], [[Sugar]], [[Four circles]], [[Hormone disruptors]], [[Forgiveness]], [[Cerebellum]], [[Anterior cingulate gyrus]], [[Progesterone]], [[Mild traumatic brain injury]], [[Myelination]], [[Brain types]]

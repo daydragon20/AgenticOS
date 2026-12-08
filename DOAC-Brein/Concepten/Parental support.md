@@ -24,4 +24,4 @@ afleveringen: 2
 - Hij besefte pas na haar dood hoe afhankelijk hij van zijn moeders vertrouwen was; hij moest zelfvertrouwen opnieuw leren. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]] `1:06:11`
 
 ## Verwant
-[[Grief]], [[Mental health]], [[Authenticity]], [[Resilience]], [[Parenting]], [[Haters]], [[Money]], [[Rejection]], [[Self-belief]], [[Obsession]], [[People pleasing]], [[Work ethic]], [[Longevity]], [[Persistence]], [[Communication]]
+[[Authenticity]], [[Resilience]], [[Mental health]], [[Grief]], [[Persistence]], [[Obsession]], [[Goal setting]], [[Parenting]], [[Money]], [[Longevity]], [[Self-belief]], [[Creativity]], [[Work ethic]], [[Rejection]], [[Haters]]

@@ -16,4 +16,4 @@ afleveringen: 1
 - Kleurstoffen in voedsel zijn onnodig en schadelijk; Europa kent de gevaren al langer. ⚠️ — [[0470 - The Truth About Creatine, Belly Fat, and Getting Shredded! Jeff Cavaliere]] `2:02:26`
 
 ## Verwant
-[[Thoracic spine]], [[Melatonin]], [[Hip abduction]], [[Discipline]], [[Training to failure]], [[Creatine]], [[Flexibility]], [[Brain health]], [[Calorie deficit]], [[Testosterone replacement therapy]], [[Sleep consistency]], [[Training volume]], [[Grip strength]], [[Mobility]], [[Body fat]]
+[[Hypertrophy]], [[Body fat]], [[Back pain]], [[Melatonin]], [[Flexibility]], [[Protein]], [[Sedentary behavior]], [[Joint stability]], [[Thoracic spine]], [[Creatine]], [[Hip abduction]], [[Intrinsic motivation]], [[Mobility]], [[Grip strength]], [[Testosterone replacement therapy]]

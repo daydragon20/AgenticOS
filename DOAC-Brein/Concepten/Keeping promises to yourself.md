@@ -16,4 +16,4 @@ afleveringen: 1
 - Als je kleine beloften aan jezelf breekt, breek je ook de grote (Cormac McCarthy, The Road). Je bouwt altijd een spier: óf 'ik doe wat ik zeg', óf 'ik maak excuses en ben niet te vertrouwen', en niemand ziet de beloften die je aan jezelf deed. — [[0275 - The Discipline Expert The 4 Surprising & Easy Habits ALL High Achievers H]] `12:58`
 
 ## Verwant
-[[Parenting]], [[Self-discipline]], [[Meaning]], [[Obstacle is the way]], [[Dichotomy of control]], [[Leadership]], [[Self-awareness]], [[Journaling]], [[Common good]], [[Success]], [[Perspective]], [[Stoicism]], [[Relationships]], [[Reading]], [[Emotional regulation]]
+[[Emotional regulation]], [[Resilience]], [[Common good]], [[Preferred indifferents]], [[Relationships]], [[Habit]], [[Obstacle is the way]], [[Stoicism]], [[Exercise]], [[Identity]], [[Mindfulness]], [[Procrastination]], [[Wilderness years]], [[Journaling]], [[Attention]]

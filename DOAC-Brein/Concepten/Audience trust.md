@@ -21,4 +21,4 @@ afleveringen: 1
 - Ze koos PLT boven aanbiedingen van merken die drie keer zoveel boden, omdat ze erin geloofde en zij haar vanaf 11.000 volgers hadden gesteund. De rol is niet bedoeld voor financiële details maar voor de stem van de consument en frisse blik; oprichter Umar haalt bewust mensen zonder ervaring binnen. — [[0110 - Molly Mae How She Became Creative Director Of PLT At 22]] `1:04:05`
 
 ## Verwant
-[[Investing]], [[Generosity]], [[Home]], [[Mentorship]], [[Imposter syndrome]], [[Personal brand]], [[Cyberbullying]], [[Social comparison]], [[Trust in relationships]], [[Influencer marketing]], [[Authenticity]], [[Fame]], [[Goal setting]], [[Hedonic adaptation]], [[Social media]]
+[[Social comparison]], [[Ambition]], [[Safety]], [[Investing]], [[Cyberbullying]], [[Financial literacy]], [[Creative direction]], [[Generosity]], [[Fame]], [[Hedonic adaptation]], [[Home]], [[Long-distance relationship]], [[Imposter syndrome]], [[Cosmetic filler]], [[Personal brand]]

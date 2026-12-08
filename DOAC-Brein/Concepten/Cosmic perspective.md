@@ -21,4 +21,4 @@ afleveringen: 2
 - Het universum heeft waarschijnlijk geen einde; onze horizon is een grens van wat we kunnen zien, niet van het universum zelf. — [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]] `1:15:26`
 
 ## Verwant
-[[Meaning]], [[Curiosity]], [[Stardust]], [[Social media]], [[Mortality]], [[Objective truth]], [[Wisdom]], [[Passion]], [[Science communication]], [[Life extension]], [[Emotional intelligence]], [[Marriage]], [[Pop culture scaffold]], [[Cognitive bias]], [[Active listening]]
+[[Mortality]], [[Objective truth]], [[Wisdom]], [[Social media]], [[Curiosity]], [[Stardust]], [[Meaning]], [[Active listening]], [[Emotional regulation]], [[Resilience]], [[Marriage]], [[Altruism]], [[Progress]], [[Science communication]], [[Pop culture scaffold]]

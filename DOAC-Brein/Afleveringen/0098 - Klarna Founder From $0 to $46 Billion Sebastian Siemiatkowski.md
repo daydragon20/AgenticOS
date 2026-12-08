@@ -32,7 +32,7 @@ concepten:
   - "[[Media scrutiny]]"
   - "[[Work-life balance]]"
   - "[[Money and happiness]]"
-  - "[[Alcoholism]]"
+  - "[[Alcohol]]"
   - "[[Positive spiral]]"
   - "[[Boundaries]]"
   - "[[Forgiveness]]"
@@ -89,12 +89,12 @@ Sebastian laat zien hoe een immigrantenkind zonder technische kennis Klarna bouw
 - Banken, die zich bedreigd voelen, stuurden volgens journalisten veel mails om negatieve berichtgeving te stimuleren. `56:45` ⚠️ *betwist* — [[Media scrutiny]]
 - Zijn vrouw heeft een eigen startup van 30 mensen, wat helpt omdat ze bij het diner hun uitdagingen kunnen delen. Met drie jonge kinderen werkt hij hard, is thuis aanwezig met uitgeschakelde telefoon en werkt na bedtijd verder; een strikte agenda maakt het mogelijk. `58:20` — [[Work-life balance]]
 - Zeggen dat geld niet gelukkig maakt, vindt Sebastian 'out of touch': de persoon blijft hetzelfde, maar je hoeft je nooit meer druk te maken om geld, wat je leven wezenlijk verandert. `1:01:26` — [[Money and happiness]]
-- Zijn vader groeide op met een alcoholische grootvader. Hij begon zelf in zijn tienerjaren te drinken en zag zijn eigen probleem niet terwijl zijn vader dat wel had. `1:03:30` — [[Alcoholism]]
-- Mensen komen in een positieve spiraal (ik kan mijn leven beïnvloeden) of een negatieve (alles is de schuld van anderen). Alcohol versterkt de negatieve spiraal; verantwoordelijkheid nemen is de eerste stap van de twaalf stappen. `1:04:32` — [[Positive spiral]], [[Alcoholism]]
-- Zijn vader belde om geld en werd dronken en agressief; counselors leerden Sebastian grenzen te stellen. De nacht dat hij een gemist telefoontje niet terugbelde en besloot toch te helpen, overleed zijn vader. `1:05:34` — [[Boundaries]], [[Alcoholism]]
-- Zijn vader was slim en bedacht efficiëntieverbeteringen maar kreeg geen waardering; zijn negatieve spiraal en verslaving maakten het moeilijk om zich te verhouden tot Sebastians succes. `1:07:06` — [[Alcoholism]], [[Positive spiral]]
-- Sebastian is sinds negen jaar een nuchtere alcoholist. `1:08:11` — [[Alcoholism]]
-- Hij ziet alcoholisme als een ziekte: zijn vader kon zichzelf genezen als hij in een positieve spiraal was gekomen, maar was ziek. De vader van de laatste jaren was niet zijn echte vader; de echte vader nam hem mee het bos in en liet hem sciencefiction ontdekken. `1:09:13` — [[Forgiveness]], [[Alcoholism]]
+- Zijn vader groeide op met een alcoholische grootvader. Hij begon zelf in zijn tienerjaren te drinken en zag zijn eigen probleem niet terwijl zijn vader dat wel had. `1:03:30` — [[Alcohol]]
+- Mensen komen in een positieve spiraal (ik kan mijn leven beïnvloeden) of een negatieve (alles is de schuld van anderen). Alcohol versterkt de negatieve spiraal; verantwoordelijkheid nemen is de eerste stap van de twaalf stappen. `1:04:32` — [[Positive spiral]], [[Alcohol]]
+- Zijn vader belde om geld en werd dronken en agressief; counselors leerden Sebastian grenzen te stellen. De nacht dat hij een gemist telefoontje niet terugbelde en besloot toch te helpen, overleed zijn vader. `1:05:34` — [[Boundaries]], [[Alcohol]]
+- Zijn vader was slim en bedacht efficiëntieverbeteringen maar kreeg geen waardering; zijn negatieve spiraal en verslaving maakten het moeilijk om zich te verhouden tot Sebastians succes. `1:07:06` — [[Alcohol]], [[Positive spiral]]
+- Sebastian is sinds negen jaar een nuchtere alcoholist. `1:08:11` — [[Alcohol]]
+- Hij ziet alcoholisme als een ziekte: zijn vader kon zichzelf genezen als hij in een positieve spiraal was gekomen, maar was ziek. De vader van de laatste jaren was niet zijn echte vader; de echte vader nam hem mee het bos in en liet hem sciencefiction ontdekken. `1:09:13` — [[Forgiveness]], [[Alcohol]]
 - Je kunt iemand ook verwennen zonder geld: zijn moeder kon geen nee zeggen en kocht snoep zodra het kon. `1:10:46` — [[Parenting]]
 - Sebastian overweegt zijn kinderen met 12-13 jaar naar de slechtste school van Zweden te sturen om weerstand te ervaren. Ouders proberen alle weerstand weg te nemen, hij wil dat juist niet. `1:11:47` ⚠️ *betwist* — [[Parenting]]
 - Na een gemiste cargoboot zat hij zonder geld een maand vast in Sydney en werkte als verhuizer; het leerde hem dat hij zichzelf kan redden. Dat wil hij zijn kinderen meegeven. `1:13:21` — [[Parenting]], [[Self-confidence]]
@@ -112,7 +112,7 @@ Sebastian laat zien hoe een immigrantenkind zonder technische kennis Klarna bouw
 - **Wees voorzichtig met het verplicht stellen van werkmethoden; help mensen de waarde zelf te ontdekken.** — Afvinkgedrag levert geen echte productiviteit. **Hoe:** Mandateer alleen wat fundamenteel is en prikkel anderen om het zelf te ervaren. `20:38` — [[Agile]], [[Learning by doing]]
 - **Schakel in een crisis naar een concrete uitvoeringsmodus.** — Het verlaagt stress en geeft focus. **Hoe:** Breng iedereen samen en bepaal wat er nu moet gebeuren en wie wat doet. `50:35` — [[Crisis management]]
 - **Zie concurrentie als kans om beter te worden in plaats van erover te zeuren.** — Klarna werd in drie jaar veel beter dankzij Afterpay. **Hoe:** Gebruik echte concurrentie om te focussen en te verbeteren. `54:12` — [[Competition]]
-- **Stel grenzen als een naaste verslaafd is en help alleen onder voorwaarden.** — Zonder grenzen blijf je in een patroon van geld geven en krenking zitten. **Hoe:** Zoek een counselor en maak duidelijk dat je niet zomaar geld geeft. `1:05:34` — [[Boundaries]], [[Alcoholism]]
+- **Stel grenzen als een naaste verslaafd is en help alleen onder voorwaarden.** — Zonder grenzen blijf je in een patroon van geld geven en krenking zitten. **Hoe:** Zoek een counselor en maak duidelijk dat je niet zomaar geld geeft. `1:05:34` — [[Boundaries]], [[Alcohol]]
 - **Geef kinderen weerstand en uitdaging zodat ze leren zichzelf te redden.** — Zelfredzaamheid en zelfvertrouwen groeien door problemen zelf op te lossen. **Hoe:** Neem niet alle obstakels weg; zoek een omgeving met weerstand. `1:12:49` — [[Parenting]], [[Self-confidence]]
 - **Plan strikt om werk en gezin te combineren.** — Het maakt hard werken en aanwezig zijn mogelijk. **Hoe:** Vaste avonden voor werk en voor het stel (bv. woensdag dinner night), telefoon uit bij de kinderen. `58:50` — [[Work-life balance]]
 
@@ -200,7 +200,7 @@ Sebastian laat zien hoe een immigrantenkind zonder technische kennis Klarna bouw
 - The Toyota Way
 
 ## Concepten
-[[Immigrant entrepreneurship]], [[Entrepreneurship]], [[Founder commitment]], [[Co-founder alignment]], [[Equity]], [[Contracts]], [[Technical hiring]], [[Advisors]], [[CTO]], [[Benchmarking]], [[Company culture]], [[Challenge]], [[Learning by doing]], [[Agile]], [[Remote work]], [[Rules]], [[Crisis management]], [[Stress]], [[Competition]], [[Media scrutiny]], [[Work-life balance]], [[Money and happiness]], [[Alcoholism]], [[Positive spiral]], [[Boundaries]], [[Forgiveness]], [[Parenting]], [[Inheritance]], [[Self-confidence]]
+[[Immigrant entrepreneurship]], [[Entrepreneurship]], [[Founder commitment]], [[Co-founder alignment]], [[Equity]], [[Contracts]], [[Technical hiring]], [[Advisors]], [[CTO]], [[Benchmarking]], [[Company culture]], [[Challenge]], [[Learning by doing]], [[Agile]], [[Remote work]], [[Rules]], [[Crisis management]], [[Stress]], [[Competition]], [[Media scrutiny]], [[Work-life balance]], [[Money and happiness]], [[Alcohol]], [[Positive spiral]], [[Boundaries]], [[Forgiveness]], [[Parenting]], [[Inheritance]], [[Self-confidence]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Werk en gezin combineren]] *(2 afl.)*

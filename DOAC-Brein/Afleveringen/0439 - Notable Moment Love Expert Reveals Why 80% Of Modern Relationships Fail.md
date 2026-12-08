@@ -22,7 +22,7 @@ concepten:
   - "[[Enlightened self-interest]]"
   - "[[Complacency]]"
   - "[[Gratitude]]"
-  - "[[Relationship]]"
+  - "[[Relationships]]"
 status: samengevat
 ---
 # Notable Moment: Love Expert Reveals Why 80% Of Modern Relationships Fail
@@ -48,18 +48,18 @@ Een compilatie van de meest herbeluisterde momenten over liefde en overspel. Men
 - Door de relatie met anderen te zien wordt je partner weer nieuw: je raakt 'verkalkt' in een vaste manier van omgaan, en hoe anderen haar zien laat je haar opnieuw zien. Het zijn 'nieuwe cellen'. `13:28` — [[Triangular gaze]], [[Novelty]]
 - Hete seks in een langdurige relatie is volgens de gast niet dagelijks haalbaar, maar komt af en toe voor. Voor sommigen is het essentieel, voor anderen niet; veel erotische stellen hebben vooral maintenance sex en soms een onverwacht hete keer. `15:01` — [[Maintenance sex]], [[Erotic desire]]
 - Erotische stellen accepteren dat de ander een eigen erotische binnenwereld heeft met eigen gedachten en fantasieën die niet alleen over de relatie gaan, en voelen zich daardoor niet bedreigd. `16:02` — [[Erotic desire]], [[Autonomy]]
-- Een relatie vraagt risico, kwetsbaarheid en verantwoordelijkheid. Bij problemen willen mensen dat de ander verandert; de gast zegt: verander jezelf eerst. Doe het omdat het de relatie is die je zelf wilt, 'enlightened self-interest'. `16:34` — [[Enlightened self-interest]], [[Relationship]]
-- Veel mensen geven hun beste kant aan vrienden en collega's en de restjes aan hun partner. Ze hebben veel verbeelding voor alles buiten de relatie en daarna zeggen ze dat ze zich vervelen. `13:59` — [[Complacency]], [[Relationship]]
-- Een relatie is als eten koken: sommigen eten wat er in de koelkast ligt, anderen zoeken actief ingrediënten. Liefde is een werkwoord en vraagt kunst en moeite, anders ontstaat sleur door luiheid en gebrek aan verbeelding. `17:36` — [[Relationship]], [[Complacency]]
-- Een gemeend waarderend bericht aan je partner werkt als benzine bijvullen: het doorbreekt verkalking en werkt als smeermiddel. Zaken die je vanzelfsprekend vindt rotten als eten dat maanden op de plank staat. `20:14` — [[Gratitude]], [[Relationship]]
+- Een relatie vraagt risico, kwetsbaarheid en verantwoordelijkheid. Bij problemen willen mensen dat de ander verandert; de gast zegt: verander jezelf eerst. Doe het omdat het de relatie is die je zelf wilt, 'enlightened self-interest'. `16:34` — [[Enlightened self-interest]], [[Relationships]]
+- Veel mensen geven hun beste kant aan vrienden en collega's en de restjes aan hun partner. Ze hebben veel verbeelding voor alles buiten de relatie en daarna zeggen ze dat ze zich vervelen. `13:59` — [[Complacency]], [[Relationships]]
+- Een relatie is als eten koken: sommigen eten wat er in de koelkast ligt, anderen zoeken actief ingrediënten. Liefde is een werkwoord en vraagt kunst en moeite, anders ontstaat sleur door luiheid en gebrek aan verbeelding. `17:36` — [[Relationships]], [[Complacency]]
+- Een gemeend waarderend bericht aan je partner werkt als benzine bijvullen: het doorbreekt verkalking en werkt als smeermiddel. Zaken die je vanzelfsprekend vindt rotten als eten dat maanden op de plank staat. `20:14` — [[Gratitude]], [[Relationships]]
 
 ## Concreet advies
 - **Doe regelmatig nieuwe dingen samen met je partner die een beetje risico of onvoorspelbaarheid hebben.** — Verlangen vraagt het onbekende; gewoonte geeft alleen vriendschap. **Hoe:** Voorbeelden: een gesprek voeren dat jullie nooit hadden, een hotel, iets buiten het gewone. Zorg dat je voor elkaar niet voorspelbaar bent en vraag 'hoe was dat voor jou?'. *(voor: Stellen die al lang samen zijn en verlangen willen. Niet iedereen wil dit, en dat is volgens de gast ook goed.)* `06:47` — [[Novelty]], [[Erotic desire]]
 - **Ga je partner in zijn of haar element bekijken en geef elkaar afstand.** — Zien dat je partner een aparte, bekwame en nog deels onbekende persoon is, is het sterkste aantrekkingsmoment. **Hoe:** Ga kijken naar het werk, de hobby of de rol van je partner (werk, huis, ouders, kinderen), zonder dat je zelf een rol speelt. Reis, doe eigen dingen, kom daarna samen. `09:51` — [[Autonomy]], [[Erotic desire]], [[Triangular gaze]]
 - **Neem het perspectief van een derde in en laat anderen je partner zien.** — Zo zie je weer wat je niet meer ziet door gewoonte. **Hoe:** Merk op hoe anderen je partner zien; luister naar wat zij zien en je zelf niet meer opmerkt. `13:28` — [[Triangular gaze]]
 - **Steek de creativiteit, aandacht, berichten en moeite die je in een affaire zou steken in je eigen relatie.** — De affaire bloeit door fantasie en aandacht, niet door de persoon. **Hoe:** Plan, verras, stuur bericht, bloemen, heel de productie. `05:44` — [[Complacency]], [[Novelty]]
-- **Verander eerst jezelf in plaats van te wachten tot je partner verandert.** — Enlightened self-interest: het is de relatie die jij wilt. **Hoe:** Vraag: wat kan ik doen om het beter te maken? En doe het, zonder 'maar waarom ik?'. Vraag bij elke zin of daad wat het met de relatie doet. `16:34` — [[Enlightened self-interest]], [[Relationship]]
-- **Schrijf je partner een brief na een inspirerend gesprek.** — Het vult de tank, doorbreekt kalkafzetting en werkt als smeermiddel. **Hoe:** Schrijf wat je bedacht, bijvoorbeeld hoe je haar ooit aan het werk zag en dat je lang niet meer ging kijken; zeg dat je het waardeert, koestert en soms te veel als vanzelfsprekend neemt. `18:40` — [[Gratitude]], [[Relationship]]
+- **Verander eerst jezelf in plaats van te wachten tot je partner verandert.** — Enlightened self-interest: het is de relatie die jij wilt. **Hoe:** Vraag: wat kan ik doen om het beter te maken? En doe het, zonder 'maar waarom ik?'. Vraag bij elke zin of daad wat het met de relatie doet. `16:34` — [[Enlightened self-interest]], [[Relationships]]
+- **Schrijf je partner een brief na een inspirerend gesprek.** — Het vult de tank, doorbreekt kalkafzetting en werkt als smeermiddel. **Hoe:** Schrijf wat je bedacht, bijvoorbeeld hoe je haar ooit aan het werk zag en dat je lang niet meer ging kijken; zeg dat je het waardeert, koestert en soms te veel als vanzelfsprekend neemt. `18:40` — [[Gratitude]], [[Relationships]]
 - **Zoek actief naar de nieuwigheid die er in je relatie al is.** — Nieuwigheid bestaat, maar je moet er zelf naar zoeken. **Hoe:** Realiseer je dat je partner ook nieuwe dingen doet; ga ernaar kijken en verwacht niet alleen gezelligheid. `19:11` — [[Novelty]], [[Complacency]]
 
 ## Protocollen
@@ -69,7 +69,7 @@ Een compilatie van de meest herbeluisterde momenten over liefde en overspel. Men
 3. Erken dat je lang niet meer bent gaan kijken en wil laten zien dat je nog interesse hebt.
 4. Noem de nieuwigheid die je zocht en het onderhoudsmoment, bijvoorbeeld de douche.
 5. Zeg dat je waardeert, koestert en niet genoeg aandacht gaf en het als vanzelfsprekend nam.
-[[Gratitude]], [[Relationship]]
+[[Gratitude]], [[Relationships]]
 
 ## Cijfers & studies
 - De gast onderzocht tien jaar affaires en sprak mensen in 22 landen voor The State of Affairs. `01:02`
@@ -117,7 +117,7 @@ Een compilatie van de meest herbeluisterde momenten over liefde en overspel. Men
 - The All-or-Nothing Marriage - Eli Finkel
 
 ## Concepten
-[[Infidelity]], [[Erotic desire]], [[Novelty]], [[Intimacy]], [[Maintenance sex]], [[Triangular gaze]], [[Loneliness]], [[Sexual frustration]], [[Resentment]], [[Autonomy]], [[Gender differences]], [[Enlightened self-interest]], [[Complacency]], [[Gratitude]], [[Relationship]]
+[[Infidelity]], [[Erotic desire]], [[Novelty]], [[Intimacy]], [[Maintenance sex]], [[Triangular gaze]], [[Loneliness]], [[Sexual frustration]], [[Resentment]], [[Autonomy]], [[Gender differences]], [[Enlightened self-interest]], [[Complacency]], [[Gratitude]], [[Relationships]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Nieuwsgierig naar je partner]] *(4 afl.)*

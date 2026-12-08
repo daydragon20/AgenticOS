@@ -30,4 +30,4 @@ afleveringen: 2
 - Bij studenten met ernstige examenangst werden proeven gedaan waarin ze hoge opwinding leerden te duiden als vastberadenheid; ze oefenden dat als een vaardigheid tot het automatisch werd en konden daarna examens afleggen en cursussen vervolgen. Afstuderen betekent op de lange termijn honderdduizenden dollars hogere verdiensten. — [[0462 - Top Neuroscientist Anxiety Is A Predictive Error In The Brain! Heres The]] `55:13`
 
 ## Verwant
-[[Trauma]], [[Alcohol]], [[Depression]], [[Sleep]], [[Circadian rhythm]], [[REM sleep]], [[Melatonin]], [[Weight gain]], [[Cognitive behavioral therapy for insomnia]], [[Sleep apnea]], [[Restless legs syndrome]], [[Insulin resistance]], [[Sleep hygiene]], [[Narcolepsy]], [[Chronotype]]
+[[Depression]], [[Trauma]], [[Sleep]], [[Circadian rhythm]], [[Alcohol]], [[Weight gain]], [[Narcolepsy]], [[Smell]], [[Sleep hygiene]], [[Restless legs syndrome]], [[Synesthesia]], [[Genetics]], [[Sleepwalking]], [[Chronotype]], [[Local sleep]]

@@ -20,4 +20,4 @@ afleveringen: 1
 - **Persoon lezen via sociale behoeften**: Vraag iemand over zichzelf, zijn week en een mooie herinnering. → Herken significance, acceptance (wij), approval, intelligence, pity of strength. → Spreek in die taal en geef een compliment direct voor je iets vraagt. — [[0421 - The Leading Body Language & Behaviour Expert Manipulation Tricks The Mili]] `40:39`
 
 ## Verwant
-[[Habit]], [[Discipline]], [[Habituation]], [[PCP model]], [[Bystander effect]], [[Loneliness]], [[FATE model]], [[Blink rate]], [[Milgram experiment]], [[Elicitation]], [[Confidence]], [[Novelty]], [[Mindfulness]], [[Comfort]], [[Composure]]
+[[Cognitive dissonance]], [[Novelty]], [[Habit]], [[Dopamine]], [[Blink rate]], [[Loneliness]], [[PCP model]], [[Confidence]], [[Identity]], [[Mindfulness]], [[Fractionation]], [[Composure]], [[Baseline]], [[Communication]], [[Authority]]

@@ -38,4 +38,4 @@ afleveringen: 9
 - Passief inkomen is eigenlijk asset-inkomen; wie een lifestyle-bedrijf met plezier heeft, verliest de behoefte aan passief inkomen. — [[0563 - Daniel Priestley Plumbers Out-Earning Lawyers and a Warning About 2029]] `1:38:09`
 
 ## Verwant
-[[Communication]], [[Artificial intelligence]], [[Mentorship]], [[Product-market fit]], [[Leverage]], [[Networking]], [[Hiring]], [[Compound interest]], [[Index fund]], [[Sales]], [[Ownership]], [[Due diligence]], [[Authenticity]], [[Seller financing]], [[Status]]
+[[Networking]], [[Communication]], [[Artificial intelligence]], [[Hiring]], [[Product-market fit]], [[Leverage]], [[Mentorship]], [[Compound interest]], [[Index fund]], [[Sales]], [[Seller financing]], [[Due diligence]], [[Authenticity]], [[Ownership]], [[Unfair advantage]]

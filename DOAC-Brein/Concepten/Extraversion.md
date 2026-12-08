@@ -19,4 +19,4 @@ afleveringen: 1
 - Levenslange singles scoren volgens Vanessa laag op openheid, extraversie en gewetensvolheid; ze hebben dus andere strategieën nodig: haal energie uit een activiteit (breien, wandelen, extreme sport) en laat ontmoetingen een bijproduct zijn. ⚠️ — [[0460 - NEW Body Language Expert When You Do This You Look like A Loser...(Sorry]] `1:57:30`
 
 ## Verwant
-[[First impression]], [[Lifestyle checklist in dating]], [[Seks & aantrekking]], [[Warmth and competence]], [[Openness]], [[Lie detection]], [[Humor]], [[Loneliness]], [[Social connection]], [[Oxytocin]], [[Agreeableness]], [[Microexpression]], [[Big Five personality]], [[Eye contact]], [[Active listening]]
+[[Active listening]], [[Body language]], [[Microexpression]], [[Contempt]], [[Conversation hook]], [[Dopamine]], [[Loneliness]], [[Big Five personality]], [[Social connection]], [[Seks & aantrekking]], [[Oxytocin]], [[Eye contact]], [[Openness]], [[Conscientiousness]], [[First impression]]

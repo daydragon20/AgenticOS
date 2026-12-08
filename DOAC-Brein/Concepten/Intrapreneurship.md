@@ -18,4 +18,4 @@ afleveringen: 2
 - Innovatie in grote bedrijven vraagt een eigenaar (Larry Page: 'het gebeurt niet zonder eigenaar') met een klein team; disruptie en kernbedrijf lukken zelden in hetzelfde gebouw omdat prikkels verschillen, zoals het Mac-team met piratenvlag. — [[0403 - Ex Google CEO AI Is Creating Deadly Viruses! If We See This, We Must Turn]] `36:58`
 
 ## Verwant
-[[Leadership]], [[Company culture]], [[Mental health stigma]], [[Courage]], [[Parenting]], [[Product design]], [[Execution]], [[Career]], [[Attention to detail]], [[Reframing]], [[Boundaries]], [[Wealth]], [[Disruption]], [[Attachment style]], [[Self-love]]
+[[Company culture]], [[Leadership]], [[Resilience]], [[Self-funding]], [[Marketing]], [[Wealth]], [[Courage]], [[Work-life balance]], [[Market gap]], [[Relationships]], [[Wealth and children]], [[Community]], [[Execution]], [[Skill]], [[Exit strategy]]

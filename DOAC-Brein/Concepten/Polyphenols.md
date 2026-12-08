@@ -1,13 +1,15 @@
 ---
 type: concept
-afleveringen: 8
+afleveringen: 10
 ---
 # Polyphenols
 
-*Komt voor in 8 aflevering(en).*
+*Komt voor in 10 aflevering(en).*
 
 ## Hoe gasten het zien
 - Bittere, kleurrijke verdedigingsstoffen in planten die brandstof zijn voor darmmicroben en ontsteking dempen. — [[0209 - Doctor Tim Spector The Shocking New Truth About Weight Loss, Calories & D]]
+- Stoffen in hoogwaardige olijfolie die volgens de etiketdata kanker-, hart- en neurodegeneratierisico's kunnen verlagen. — [[0297 - The Anti-Ageing Expert I Have The Erection Of An 18 Year Old!, This Food]]
+- Koffie bevat veel polyfenolen, genoemd als waarschijnlijke reden voor de gunstige associaties. — [[0300 - The Coffee Expert The Surprising Link Between Coffee, Mental Health, Depr]]
 - Plantaardige stoffen in thee, koffie, bessen en cacao met ontstekingsremmende en beschermende werking. — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]]
 - Plantaardige kleurstoffen die als prebiotica dienen en pas na verwerking door het microbioom in het bloed werken. — [[0501 - No.1 Herbal Medicine Expert This Over The Counter Drug Is Quietly Killing]]
 - Kleurstoffen in plantaardig voedsel (curcumine, quercetine); 95% heeft darmmicroben nodig om geactiveerd te worden. — [[0542 - Leaky Gut Expert This Gut Mistake Leads To Cancer. The Cheap Spice That H]]
@@ -18,6 +20,7 @@ afleveringen: 8
 ## Advies
 - **Koop op kleur en kies bladgroente met meer polyfenolen.** — Planten die zich moeten verdedigen maken meer polyfenolen, brandstof voor darmmicroben. — [[0209 - Doctor Tim Spector The Shocking New Truth About Weight Loss, Calories & D]] `54:12`
 - **Eet hoogpolyfenolische voeding zoals donkere chocolade.** — Polyfenolen voeden darmmicroben en dempen ontsteking. — [[0209 - Doctor Tim Spector The Shocking New Truth About Weight Loss, Calories & D]] `50:35`
+- **Gebruik extra vergine olijfolie van aantoonbare kwaliteit dagelijks.** — Volgens Brian bevat het polyfenolen die oxidatieve schade verlagen en veel voordelen biedt. — [[0297 - The Anti-Ageing Expert I Have The Erection Of An 18 Year Old!, This Food]] `47:09`
 - **Drink matcha of Earl Grey.** — Matcha levert alle polyphenolen en vezels; Earl Grey ondersteunde de bloedvatverdediging het sterkst in Li's lab. — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]] `40:28`
 - **Eet noten, tomaten, bessen en bladgroenten.** — Vezels, polyfenolen en gezonde vetten; noten doden in het lab kankerstamcellen. — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]] `1:57:30`
 - **Eet kruisbloemigen, blauwe bessen, olijfolie en vette vis.** — Sulforaphane verhoogt glutathion en ontgift, polyfenolen verbeteren cognitie en doorbloeding. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `1:24:01`
@@ -35,6 +38,8 @@ afleveringen: 8
 ## Inzichten
 - Polyfenolen (bitterstoffen en felle kleuren in bessen, rode sla, kool, donkere chocolade) zijn brandstof voor darmmicroben en dempen ontsteking. — [[0209 - Doctor Tim Spector The Shocking New Truth About Weight Loss, Calories & D]] `50:04`
 - Koffie bevat veel polyfenolen; ook decaf geeft hartvoordelen, dus het gaat niet alleen om cafeïne. Het is een kwestie van dosis en genetica: bij sommigen geeft het trillen en slapeloosheid. — [[0209 - Doctor Tim Spector The Shocking New Truth About Weight Loss, Calories & D]] `52:38`
+- Het grootste deel van de olijfolie ter wereld haalt de kwaliteitsdrempels niet; zonder specifieke criteria (polyfenolen) geeft het de gezondheidsvoordelen niet. Brian bouwde daarom een eigen toeleveringsketen. — [[0297 - The Anti-Ageing Expert I Have The Erection Of An 18 Year Old!, This Food]] `48:10`
+- Koffie bevat een verrassende hoeveelheid vezels en polyfenolen, wat het werkt als een extra groente voor de darmflora. Hoffmann sluit zich aan bij Tim Spector dat de darm waarschijnlijk het belangrijkste mechanisme is. — [[0300 - The Coffee Expert The Surprising Link Between Coffee, Mental Health, Depr]] `11:06`
 - Alcohol is een universeel gif voor brein, lever en hart. De mogelijke voordelen van rode wijn komen van de polyphenolen (resveratrol), niet van de alcohol. Incidenteel drinken is herstelbaar, chronisch drinken breekt de verdediging. — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]] `21:24`
 - Matcha is groene thee die onder schaduw groeit; je eet het hele fijngemalen blad, dus alle polyphenolen en vezels. In het lab doden die borstkankerstamcellen; paarse aardappel doodt in het lab darmkankerstamcellen (Penn State). Li heeft zelf een zevencijferige investering in een matchabedrijf. ⚠️ — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]] `41:29`
 - Polyfenolen worden pas opgenomen nadat het microbioom ze heeft afgebroken; de voordelen van kleuren hangen dus af van de goede bacteriën. Ze beschermen ook de bloedvatwand en de bloed-hersenbarrière. — [[0501 - No.1 Herbal Medicine Expert This Over The Counter Drug Is Quietly Killing]] `1:13:01`
@@ -55,4 +60,4 @@ afleveringen: 8
 - **Tanzi/Ornish-leefstijlprogramma bij Alzheimer of MCI**: Meer bewegen. → Plantaardiger Mediterraan eten, rijk aan polyfenolen en goede vetten. → Stress verminderen. → Een uur per dag mediteren. → Sociale interactie stimuleren. → Duur van het onderzoek: 20 weken, 51 deelnemers. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `1:34:16`
 
 ## Verwant
-[[Gut microbiome]], [[Exercise]], [[Inflammation]], [[Alcohol]], [[Intermittent fasting]], [[Ketogenic diet]], [[Sleep]], [[Fermented food]], [[Depression]], [[Circadian rhythm]], [[Ultra-processed food]], [[Microplastics]], [[Glymphatic system]], [[Cancer]], [[Parkinson's disease]]
+[[Gut microbiome]], [[Sleep]], [[Exercise]], [[Inflammation]], [[Alcohol]], [[Time-restricted eating]], [[Intermittent fasting]], [[Ketogenic diet]], [[Depression]], [[Cancer]], [[Coffee]], [[Fermented food]], [[Gut-brain axis]], [[Ultra-processed food]], [[Circadian rhythm]]

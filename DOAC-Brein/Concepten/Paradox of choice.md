@@ -33,4 +33,4 @@ afleveringen: 7
 - Door overmatige keuze (Barry Schwartz' jeansvoorbeeld) projecteer je toekomstig spijtgevoel in het heden en raak je verlamd; mensen zijn bij meer opties minder tevreden. — [[0541 - Chris Williamson If You Don't Fix This Now, 2026 Is Already Over!]] `1:15:40`
 
 ## Verwant
-[[Boundaries]], [[Attachment style]], [[Loneliness]], [[Social connection]], [[Marriage]], [[Sleep]], [[Longevity]], [[Parenting]], [[Relationships]], [[Dating apps]], [[Conflict resolution]], [[Quality time]], [[Therapy]], [[Dating]], [[Alcohol]]
+[[Marriage]], [[Loneliness]], [[Social connection]], [[Boundaries]], [[Attachment style]], [[Sleep]], [[Dating apps]], [[Longevity]], [[Pornography]], [[Resilience]], [[Relationships]], [[Quality time]], [[Dating]], [[Conflict resolution]], [[Alcohol]]

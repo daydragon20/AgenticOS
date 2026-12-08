@@ -60,4 +60,4 @@ afleveringen: 8
 - **Vijf leefstijlveranderingen na 40 (Menopause Reset)**: Vasten → Voeding cycleren (keto in eerste helft, natuurlijke koolhydraten in tweede helft) → Microbioom verzorgen (bladgroenten, noten, zaden, olijven, chocolade) → Toxische belasting verlagen → Stoppen met rushen: meer rust, meditatie, yoga, vakantie en nee zeggen — [[0256 - The Miracle Doctor EVERYONE should start Fasting right now! (NEW SCIENCE)]] `1:30:35`
 
 ## Verwant
-[[Menopause]], [[Estrogen]], [[Insulin resistance]], [[Sleep]], [[Hormone replacement therapy]], [[Vitamin D]], [[Circadian rhythm]], [[Testosterone]], [[Intermittent fasting]], [[Cortisol]], [[Menstrual cycle]], [[Gut microbiome]], [[Muscle mass]], [[Progesterone]], [[Resistance training]]
+[[Menopause]], [[Estrogen]], [[Insulin resistance]], [[Sleep]], [[Vitamin D]], [[Hormone replacement therapy]], [[Circadian rhythm]], [[Cortisol]], [[Intermittent fasting]], [[Endocrine disruptor]], [[Testosterone]], [[Menstrual cycle]], [[Gut microbiome]], [[Progesterone]], [[Resistance training]]

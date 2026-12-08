@@ -9,4 +9,4 @@ Arts en oprichter van het TrueNorth Health Center; 40 jaar ervaring met medisch 
 - [[0507 - Water Fasting Scientist Surprising Link Between Fasting & Cancer! Fasting]] — Goldhamer stelt dat water-only vasten, in rust en onder medisch toezicht, een uniek krachtig middel is om visceraal vet, hoge bloeddruk en insulineresistentie snel te verminderen en de darmflora te herstarten
 
 ## Belangrijkste concepten
-[[Fasting]], [[Intermittent fasting]], [[Ketosis]], [[Ketones]], [[Visceral fat]], [[Autophagy]], [[BDNF]], [[Hypertension]], [[Insulin resistance]], [[Gut microbiome]], [[Hormesis]], [[Refeeding syndrome]], [[Ultra-processed food]], [[Dopamine]], [[Salt]]
+[[Fasting]], [[Intermittent fasting]], [[Ketosis]], [[Ketone]], [[Visceral fat]], [[Autophagy]], [[BDNF]], [[Hypertension]], [[Insulin resistance]], [[Gut microbiome]], [[Hormesis]], [[Refeeding syndrome]], [[Ultra-processed food]], [[Dopamine]], [[Salt]]

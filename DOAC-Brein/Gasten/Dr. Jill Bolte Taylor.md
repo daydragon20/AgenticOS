@@ -9,4 +9,4 @@ Harvard-neuroanatoom (cellulair neuroanatoom, promoveerde in Indiana, postdocs i
 - [[0526 - No.1 Brain Scientist Your Brain Is Lying To You! Here's How I Discovered]] — Volgens Taylor hebben we vier anatomisch aparte delen in de hersenen: een denkend en een emotioneel deel in elke hemisfeer
 
 ## Belangrijkste concepten
-[[Whole brain living]], [[Four characters]], [[Left brain]], [[Right brain]], [[Amygdala]], [[Hippocampus]], [[Neuroplasticity]], [[Emotie]], [[Trauma]], [[Ruminatie]], [[Mindfulness]], [[Meditatie]], [[Sleep]], [[Hydratie]], [[Voeding]]
+[[Whole brain living]], [[Four characters]], [[Left brain]], [[Right brain]], [[Amygdala]], [[Hippocampus]], [[Neuroplasticity]], [[Emotie]], [[Trauma]], [[Rumination]], [[Mindfulness]], [[Meditation]], [[Sleep]], [[Hydratie]], [[Voeding]]

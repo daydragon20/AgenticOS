@@ -19,4 +19,4 @@ afleveringen: 2
 - Als politici te lang blijven versmelten ambt en identiteit, waardoor zelfbehoud voor dienen gaat en ze gevoelig worden voor corruptie. — [[0629 - James Talarico America's Corrupt System Is Designed To Keep You Poor!]] `09:49`
 
 ## Verwant
-[[Job displacement]], [[Wealth tax]], [[Compound interest]], [[Labor to capital transition]], [[National debt]], [[Student loan]], [[Inflation]], [[Housing]], [[UBI]], [[Socialism]], [[Government spending]], [[Private property]], [[Aging]], [[Inequality]], [[Artificial intelligence]]
+[[Wealth tax]], [[Job displacement]], [[Government spending]], [[Inflation]], [[Socialism]], [[Automation]], [[Retirement planning]], [[National debt]], [[Housing]], [[Compound interest]], [[Capital gains tax]], [[Epigenetic reprogramming]], [[Student loan]], [[Open source AI]], [[Yamanaka factors]]

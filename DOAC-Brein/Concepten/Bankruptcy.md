@@ -19,4 +19,4 @@ afleveringen: 1
 - **Schuldencrisis-aanpak**: Rangschik schulden van hoogste naar laagste rente → Verlaag uitgaven zoveel mogelijk → Stort alle extra geld op de hoogste rente → Verkoop bezit of overweeg het huis te verkopen → Zoek familielening of overweeg faillissement → Zoek extra inkomen (Uber, ander werk) — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]] `58:06`
 
 ## Verwant
-[[Compound interest]], [[Risk-adjusted return]], [[Cryptocurrency]], [[Inflation]], [[Diversification]], [[Financial independence]], [[Real estate]], [[Passive income]], [[Currency debasement]], [[Index fund]], [[Leverage]], [[Mortgage]], [[Sales]], [[Delayed gratification]], [[Artificial intelligence]]
+[[Debt payoff]], [[Bitcoin]], [[Inflation]], [[Mortgage]], [[Expense tracking]], [[Real estate]], [[Dollar cost averaging]], [[Risk-adjusted return]], [[Compound interest]], [[Cryptocurrency]], [[Drawdown]], [[Currency debasement]], [[Active vs passive investing]], [[Leverage]], [[Passive income]]

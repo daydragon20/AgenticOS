@@ -164,4 +164,4 @@ afleveringen: 32
 - **Vijf non-negotiables voor vruchtbaarheid (en overgang)**: Slaap meer → Verlaag chronische stress actief (grenzen, ochtendlicht, wandelen) → Bouw spier op met krachttraining → Eet ontstekingsremmend en vezelrijk → Haal toxines uit je omgeving — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]] `2:02:42`
 
 ## Verwant
-[[Sleep]], [[Insulin resistance]], [[Gut microbiome]], [[Depression]], [[Omega-3]], [[Vitamin D]], [[Intermittent fasting]], [[Circadian rhythm]], [[Exercise]], [[Mitochondria]], [[Alzheimer's disease]], [[PCOS]], [[Protein]], [[Creatine]], [[Visceral fat]]
+[[Sleep]], [[Insulin resistance]], [[Gut microbiome]], [[Depression]], [[Vitamin D]], [[Omega-3]], [[Intermittent fasting]], [[Circadian rhythm]], [[Exercise]], [[Mitochondria]], [[Alzheimer's disease]], [[Protein]], [[PCOS]], [[Visceral fat]], [[Creatine]]

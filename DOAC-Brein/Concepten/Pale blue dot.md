@@ -16,4 +16,4 @@ afleveringen: 1
 - Het gevoel van onbeduidendheid en bijzonderheid kunnen samengaan: de 'Pale blue dot'-foto laat zien dat de aarde een minuscuul stipje is, maar ook ons bijzondere thuis. — [[0399 - Ex-Pentagon Official The U.S Isn't Telling The Truth! Top-Secret UFO Enco]] `1:25:10`
 
 ## Verwant
-[[Hypersonic velocity]], [[Sensor fusion]], [[Pre-publication review]], [[Trans-medium travel]], [[Military-industrial complex]], [[Intelligence sharing]], [[Instantaneous acceleration]], [[Whistleblower protection]], [[Scale of the universe]], [[Observables]], [[AATIP]], [[Anthropomorphism]], [[Fear]], [[UAP]], [[Open-mindedness]]
+[[Pre-publication review]], [[Whistleblower protection]], [[Fear]], [[Stigma]], [[Intelligence sharing]], [[Anthropomorphism]], [[Scale of the universe]], [[AATIP]], [[Sensor fusion]], [[Classified information]], [[UAP]], [[Observables]], [[Threat assessment]], [[Military-industrial complex]], [[Instantaneous acceleration]]

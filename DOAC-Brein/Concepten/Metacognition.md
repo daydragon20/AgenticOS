@@ -35,4 +35,4 @@ afleveringen: 6
 - **Metacognitief schrijven tegen angst**: Pak papier en schrijf op wat je op dit moment het meest vreest. → Schrijf waarom het gebeurt. → Schrijf wat het ergste is dat kan gebeuren. → Schrijf wat je dan zou doen. → Herhaal dagelijks 10 minuten; houd een lopende lijst van angsten en een faallijst. — [[0317 - No. 1 Happiness Expert If Your Friends Get Divorced So Will You! Single F]] `1:23:26`
 
 ## Verwant
-[[Neuroplasticity]], [[Epigenetics]], [[Oxytocin]], [[Habit]], [[Meditation]], [[Mental rehearsal]], [[Subconscious mind]], [[Trauma]], [[Brain waves]], [[Belief]], [[Heart coherence]], [[Wisdom]], [[Addiction]], [[Stress response]], [[Purpose]]
+[[Neuroplasticity]], [[Epigenetics]], [[Oxytocin]], [[Brain waves]], [[Habit]], [[Meditation]], [[Subconscious mind]], [[Wisdom]], [[Trauma]], [[Heart coherence]], [[Stress response]], [[Mental rehearsal]], [[Belief]], [[Addiction]], [[Cortisol]]

@@ -16,4 +16,4 @@ afleveringen: 1
 - Schermen in de slaapkamer zijn niet alleen een kwestie van licht: ze herinneren je brein aan wat je overdag deed, waarop het cortisol verhoogt en melatonine verlaagt omdat het denkt dat je alert wilt zijn. — [[0065 - The Secret To A Good Nights Sleep with Stephanie Romiszewski]] `17:33`
 
 ## Verwant
-[[Fatigue vs sleepiness]], [[REM sleep]], [[Wake time]], [[CBT for insomnia]], [[Sleep debt]], [[Sleep restriction therapy]], [[Sleep opportunity]], [[Sleep hygiene]], [[Sleep drive]], [[Anxiety]], [[Insomnia]], [[Lucid dreaming]], [[Sleeping pills]], [[Routine]], [[Sleep]]
+[[Sleeping pills]], [[Sleep hygiene]], [[Wake time]], [[Mindset]], [[Routine]], [[Sleep drive]], [[Sleep restriction therapy]], [[Fatigue vs sleepiness]], [[Mental health]], [[Anxiety]], [[Sleep tracking]], [[REM sleep]], [[Insomnia]], [[CBT for insomnia]], [[Sleep opportunity]]

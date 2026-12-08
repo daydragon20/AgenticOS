@@ -9,4 +9,4 @@ Klinisch psycholoog met meer dan vijftien jaar ervaring bij de NHS en Defensie, 
 - [[0122 - World Leading Psychologist How To Detach From Overthinking & Anxiety Dr J]] — Smith wil therapievaardigheden uit de behandelkamer halen en beschikbaar maken als levensvaardigheden
 
 ## Belangrijkste concepten
-[[Core belief]], [[Rules for living]], [[Cognitive analytic therapy]], [[Values]], [[Goals]], [[Safety behaviour]], [[Emotion]], [[Self-compassion]], [[Self-esteem]], [[Affirmations]], [[Confidence]], [[Breathing exercises]], [[Anxiety]], [[Intrusive thoughts]], [[Mental filter]]
+[[Core belief]], [[Rules for living]], [[Cognitive analytic therapy]], [[Values]], [[Goals]], [[Safety behaviour]], [[Emotion]], [[Self-compassion]], [[Self-esteem]], [[Affirmation]], [[Confidence]], [[Breathing exercises]], [[Anxiety]], [[Intrusive thoughts]], [[Mental filter]]

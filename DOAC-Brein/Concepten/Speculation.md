@@ -20,4 +20,4 @@ afleveringen: 2
 - Wie een beursgeheim via een cursus verkoopt, verdient aan de cursus, niet aan de beurs; als het werkte hoefde hij het niet te verkopen. — [[0545 - Passive Income Expert Buying A House Makes You Poorer Than Renting! Crypt]] `1:35:58`
 
 ## Verwant
-[[Compound interest]], [[Asset allocation]], [[Bitcoin]], [[Debt]], [[Happiness]], [[Time horizon]], [[Saving]], [[Wealth]], [[Smart contract]], [[Career]], [[Exponential growth]], [[Fractional reserve banking]], [[Investing]], [[Niche market]], [[Cryptocurrency]]
+[[Bitcoin]], [[Debt]], [[Compound interest]], [[Asset allocation]], [[Happiness]], [[Time horizon]], [[Generational inequality]], [[Nature]], [[Experience]], [[Future self]], [[Ethereum]], [[Inflation]], [[Wealth]], [[Investing]], [[Debasement]]

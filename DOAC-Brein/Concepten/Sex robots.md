@@ -13,4 +13,4 @@ afleveringen: 1
 - AI plus seksrobots zou mannen relaties met algoritmes en poppen laten aangaan; de industrie zou binnen vijf tot zes jaar groter zijn dan de Amerikaanse bioscoopomzet. ⚠️ — [[0286 - The Relationships Professor “This Is An Emergency!” The Number Of Men Hav]] `17:12`
 
 ## Verwant
-[[Compound interest]], [[Parenting]], [[Accountability]], [[Attraction]], [[Wealth]], [[Investing]], [[Suicide]], [[Mentorship]], [[Motivation]], [[Diversification]], [[Grit]], [[Careers]], [[Loneliness]], [[Education system]], [[Minimum wage]]
+[[Motivation]], [[Pornography]], [[Third places]], [[Resilience]], [[Wealth]], [[Investing]], [[Frugality]], [[Relationships]], [[Minimum wage]], [[Suicide]], [[Universal basic income]], [[Culture]], [[Loneliness]], [[Dating]], [[Gender]]

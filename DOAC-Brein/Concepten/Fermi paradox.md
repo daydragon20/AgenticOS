@@ -27,4 +27,4 @@ afleveringen: 3
 - Een ster die 20% van zijn licht verliest in maanden tot jaren, is ongebruikelijk; een verklaring is een groot object dat ervoor langs beweegt. Planeten als Jupiter blokkeren maar ~1-2% van het zonlicht. ⚠️ — [[0582 - World-Renowned Physicist The Truth About Aliens! UFOs Are Definitely Robo]] `12:24`
 
 ## Verwant
-[[Big Bang]], [[Meaning of life]], [[Simulation hypothesis]], [[Warp drive]], [[UAP]], [[Consciousness]], [[Prayer]], [[Parenting]], [[Correlation vs causation]], [[Astrology]], [[Imposter syndrome]], [[Irreducible complexity]], [[Redshift]], [[Faith]], [[Infinite game]]
+[[Big Bang]], [[Meaning of life]], [[Simulation hypothesis]], [[Warp drive]], [[UAP]], [[Consciousness]], [[Ambiguity tolerance]], [[Redshift]], [[Panspermia]], [[Imposter syndrome]], [[Prayer]], [[Gratitude]], [[Faith]], [[Infinite game]], [[Parenting]]

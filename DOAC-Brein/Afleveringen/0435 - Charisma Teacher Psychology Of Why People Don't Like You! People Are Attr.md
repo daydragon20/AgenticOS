@@ -25,7 +25,7 @@ concepten:
   - "[[Public speaking]]"
   - "[[Interview]]"
   - "[[Negotiation]]"
-  - "[[Status games]]"
+  - "[[Status game]]"
   - "[[Dating]]"
   - "[[Resilience]]"
   - "[[Authenticity]]"
@@ -94,7 +94,7 @@ Houpert stelt dat charisma een aanleerbare vaardigheid is en een zwaar onderscha
 - Zelfde principe voor een raise: vraag wat je over 6-8 maanden moet hebben gedaan om het een no-brainer te maken en voer dat uit; het kan ook voor klanten of trainers gebruikt worden. `1:40:07` — [[Negotiation]], [[Career]]
 - Wat vrouwen volgens Houpert aantrekkelijk vinden: algemene menselijke aantrekkingskracht (vult ze gaten in het gesprek aan?), overtuiging die niet breekt bij een koele start, een eerste zin die niet generiek is, en authentieke standaarden voorbij uiterlijk. `1:41:38` ⚠️ *betwist* — [[Dating]], [[Attraction]]
 - Mannen met maar één standaard (uiterlijk) zetten de vrouw op een voetstuk; wie communiceert dat hij meer waardeert (humor, affectie) verschuift de machtsbalans. `1:43:44` ⚠️ *betwist* — [[Dating]], [[Self-esteem]]
-- Niet beschikbaar zijn voor iemand in de eerste dagen werkt, maar alleen als het waar is: vul je agenda en bouw een leven op in plaats van spelletjes spelen. `1:46:18` ⚠️ *betwist* — [[Dating]], [[Status games]]
+- Niet beschikbaar zijn voor iemand in de eerste dagen werkt, maar alleen als het waar is: vul je agenda en bouw een leven op in plaats van spelletjes spelen. `1:46:18` ⚠️ *betwist* — [[Dating]], [[Status game]]
 - Vijf gewoonten die mensen direct onsympathiek maken (Brie Larson): elke bantergrap willen winnen, ambigue opmerkingen negatief interpreteren, hyperdefensief reageren, en meer; Ted Lasso doet het omgekeerd. `1:49:53` — [[Communication]], [[Charisma]]
 - Interpreteer dubbelzinnige communicatie welwillend; verdedig je niet tegen opmerkingen, laat een grap ten koste van jou toe of voeg er 'yes, and' aan toe. Wie zich verdedigt, toont onzekerheid. `1:51:26` — [[Communication]], [[Confidence]]
 - Spreek als een leider: antwoord niet-letterlijk, breng humor en waarden in, en vervang vulwoorden door stilte, want stilte trekt aandacht. `1:54:34` — [[Public speaking]]
@@ -129,7 +129,7 @@ Houpert stelt dat charisma een aanleerbare vaardigheid is en een zwaar onderscha
 - **Sluit het sollicitatiegesprek af met een vraag over succes na een jaar.** — Ze stellen zich je aanstelling voor en geven het draaiboek. **Hoe:** 'Stel dat ik het jaar later heb gedaan en je terugkijkt: wat moest ik hebben gedaan om dit een goede beslissing te maken?'. `1:39:05` — [[Interview]], [[Negotiation]]
 - **Vraag je baas wat nodig is voor een raise.** — Zonder vooraf gesprek komt de raise meestal niet. **Hoe:** 'Wat had ik over zes tot acht maanden moeten doen om het een no-brainer te maken?' en voer het uit. `1:40:07` — [[Negotiation]], [[Career]]
 - **Gebruik een niet-generieke openingszin in sociale situaties.** — Vermijdt de vragen die zij al tienmiljoen keer hoorde en laat zien dat je veel mensen kent. **Hoe:** Bv. 'Hé, ik geloof niet dat ik je al heb ontmoet, ik ben Charlie.' Maak het waar. `1:42:10` — [[Dating]]
-- **Vul je agenda met een sociaal leven en eigen plannen.** — Het maakt je charismatischer, 'beschikbaarheid' is vaak onaantrekkelijk. **Hoe:** Bouw een leven buiten de relatie of deal; wees niet altijd beschikbaar; speel geen spelletjes. *(niet voor: Het moet echt waar zijn; zodra je in een relatie zit, geef je en neem je meer.)* `1:46:18` — [[Dating]], [[Status games]]
+- **Vul je agenda met een sociaal leven en eigen plannen.** — Het maakt je charismatischer, 'beschikbaarheid' is vaak onaantrekkelijk. **Hoe:** Bouw een leven buiten de relatie of deal; wees niet altijd beschikbaar; speel geen spelletjes. *(niet voor: Het moet echt waar zijn; zodra je in een relatie zit, geef je en neem je meer.)* `1:46:18` — [[Dating]], [[Status game]]
 - **Reageer welwillend op ambigue opmerkingen en 'tag' grappen ten koste van jou.** — Verdedigen toont onzekerheid; lachen toont comfort. **Hoe:** Antwoord met genade (zoals Ted Lasso) of 'yes, and' op een steek. *(niet voor: Als het een patroon wordt, kies een andere route.)* `1:51:26` — [[Communication]], [[Confidence]]
 - **Vervang vulwoorden door stiltes.** — Stilte trekt aandacht als een vacuüm. **Hoe:** Neem een adempauze op spanningspunten van je verhaal; neem jezelf op en tel de 'um's. `1:54:46` — [[Public speaking]]
 - **Gebaar met je hele arm en vul je eigen ruimte.** — Het is boeiender en maakt je stem luider. **Hoe:** Til je ellebogen van je zij en gebruik de volle spanwijdte. `1:56:37` — [[Public speaking]], [[Body language]]
@@ -256,7 +256,7 @@ Houpert stelt dat charisma een aanleerbare vaardigheid is en een zwaar onderscha
 - The Anti Pick Up Line - Charlie Houpert
 
 ## Concepten
-[[Charisma]], [[Confidence]], [[First impression]], [[Body language]], [[Status]], [[Small talk]], [[Vulnerability]], [[Active listening]], [[Integrity]], [[Persuasion]], [[Narcissism]], [[Shame]], [[Trauma]], [[Public speaking]], [[Interview]], [[Negotiation]], [[Status games]], [[Dating]], [[Resilience]], [[Authenticity]], [[Empathy]], [[Humor]], [[Energy]]
+[[Charisma]], [[Confidence]], [[First impression]], [[Body language]], [[Status]], [[Small talk]], [[Vulnerability]], [[Active listening]], [[Integrity]], [[Persuasion]], [[Narcissism]], [[Shame]], [[Trauma]], [[Public speaking]], [[Interview]], [[Negotiation]], [[Status game]], [[Dating]], [[Resilience]], [[Authenticity]], [[Empathy]], [[Humor]], [[Energy]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Zakelijke afhankelijkheid van bekenden]] *(3 afl.)*

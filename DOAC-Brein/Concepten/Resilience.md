@@ -759,4 +759,4 @@ afleveringen: 153
 - **Failure resume**: Lijst je mislukkingen (persoonlijk, professioneel, academisch) → Wat deed je → Wat leerde je → Wat ga je de volgende keer anders doen → Hoe bereid je je voor — [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]] `36:46`
 
 ## Verwant
-[[Leadership]], [[Parenting]], [[Grief]], [[Communication]], [[Purpose]], [[Mental health]], [[Relationships]], [[Social media]], [[Happiness]], [[Authenticity]], [[Entrepreneurship]], [[Gratitude]], [[Anxiety]], [[Work-life balance]], [[Trauma]]
+[[Leadership]], [[Parenting]], [[Relationships]], [[Grief]], [[Communication]], [[Mental health]], [[Purpose]], [[Social media]], [[Happiness]], [[Authenticity]], [[Entrepreneurship]], [[Imposter syndrome]], [[Gratitude]], [[Anxiety]], [[Work-life balance]]

@@ -14,4 +14,4 @@ afleveringen: 1
 - Persoonlijke groei is doortrokken van twijfel en onzekerheid, niet van onwankelbaar geloof zoals in heldenverhalen. Die twijfel hoort erbij; elke persoon die van A naar B kwam ging hier doorheen. — [[0541 - Chris Williamson If You Don't Fix This Now, 2026 Is Already Over!]] `1:44:15`
 
 ## Verwant
-[[Habit consistency]], [[Emotional stability]], [[Type 1 and type 2 decisions]], [[Maximizing vs satisficing]], [[Productivity dysmorphia]], [[Imposter syndrome]], [[Regression to the mean]], [[Postprandial walk]], [[Big Five personality]], [[Goal setting]], [[Unteachable lesson]], [[Deferred life hypothesis]], [[Hidden metrics]], [[Annual review]], [[Dating]]
+[[Maximizing vs satisficing]], [[Paradox of choice]], [[Habit consistency]], [[Mold toxicity]], [[Regression to the mean]], [[Big Five personality]], [[Dating]], [[Procrastination]], [[Unteachable lesson]], [[Type 1 and type 2 decisions]], [[Deferred life hypothesis]], [[Imposter syndrome]], [[Birth rate]], [[Trade-offs]], [[Annual review]]

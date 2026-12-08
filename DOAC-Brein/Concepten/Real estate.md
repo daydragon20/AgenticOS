@@ -57,4 +57,4 @@ afleveringen: 9
 - **RV-park kopen met seller financing (5.000 dollar)**: Bel elk klein RV-park binnen drie uur rijden via Google Maps. → Besteed ± 2000 aan due diligence (inspectie, titelpolis). → Houd reserve voor stroom en snoeien. → Bouw vertrouwen met de verkoper en regel seller financing. → Verhoog bezetting via gratis Marketplace-ads en een gratis site. → Verkoop of beheer. — [[0535 - Passive Income Expert How To Make 10k Per Month In 90 Days!]] `1:45:19`
 
 ## Verwant
-[[Diversification]], [[Index fund]], [[Compound interest]], [[Artificial intelligence]], [[Cryptocurrency]], [[Product-market fit]], [[Social media]], [[Leverage]], [[Bitcoin]], [[Marriage]], [[Work-life balance]], [[Authenticity]], [[Goal setting]], [[Rejection]], [[Sales]]
+[[Diversification]], [[Index fund]], [[Compound interest]], [[Artificial intelligence]], [[Cryptocurrency]], [[Product-market fit]], [[Social media]], [[Dollar cost averaging]], [[Leverage]], [[Bitcoin]], [[Marriage]], [[Work-life balance]], [[Goal setting]], [[Authenticity]], [[Tax avoidance]]

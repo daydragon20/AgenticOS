@@ -12,4 +12,4 @@ afleveringen: 1
 - **Train niet intensief laat op de avond.** — Carry-over van enkele uren kan je slaap, energie en vetverlies schaden. — [[0328 - The Muscle Growth Doctor The Anti-Ageing Cure No One Is Talking About!, E]] `54:12`
 
 ## Verwant
-[[Melatonin]], [[Respiratory rate]], [[Sympathetic nervous system]], [[Sleep debt]], [[Body recomposition]], [[Red light therapy]], [[Creatine]], [[Conditioning]], [[SAID principle]], [[Inflammation]], [[Carbohydrate]], [[Testosterone]], [[Adherence]], [[Stress management]], [[Assessment]]
+[[First night effect]], [[Performance anchor]], [[Bone health]], [[Respiratory rate]], [[VO2 max]], [[Sleep extension]], [[Adherence]], [[Recovery]], [[Blood glucose]], [[Strength training]], [[Carbohydrate]], [[Genetic testing]], [[Vitamin D]], [[Melatonin]], [[Intermittent fasting]]

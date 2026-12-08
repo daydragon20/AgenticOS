@@ -14,4 +14,4 @@ afleveringen: 2
 - Machthebbers maken je bang en geven je een vijand; wie een zichtbare groep de schuld geeft en zegt de oplossing te hebben, wint volgens haar honderd keer uit honderd. Wie power over gebruikt, laat zien waar hij bang voor is. — [[0525 - Brené Brown We're In A Spiritual Crisis! The Hidden Epidemic No One Wants]] `17:09`
 
 ## Verwant
-[[Trust]], [[Exercise]], [[Resilience]], [[Grief]], [[Communication]], [[Self-actualization]], [[Mentorship]], [[Self-limiting beliefs]], [[Media bias]], [[Imposter syndrome]], [[Stress management]], [[Gaslighting]], [[Misinformation]], [[Post-achievement depression]], [[Trauma]]
+[[Resilience]], [[Exercise]], [[Communication]], [[Trust]], [[Grief]], [[Marketing]], [[Gaslighting]], [[Voting age]], [[Post-achievement depression]], [[Misdirection]], [[Entrepreneurship]], [[Imposter syndrome]], [[Social support]], [[First impression]], [[Media bias]]

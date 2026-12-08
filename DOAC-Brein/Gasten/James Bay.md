@@ -9,4 +9,4 @@ Britse singer-songwriter (geboren 1990, Hitchin) met een nummer-1-debuutalbum (C
 - [[0166 - James Bay Imposter Syndrome, Trauma & Controlling The Voice In Your Head]] — James Bay vertelt hoe leegloop-tijd en jarenlang oefenen voor een lege zaal zijn creativiteit vormden, en hoe razendsnel succes een soort trauma kan zijn
 
 ## Belangrijkste concepten
-[[Imposter syndrome]], [[Inner critic]], [[Idle time]], [[Creativiteit]], [[Deliberate practice]], [[10,000 hours]], [[Perfectionism]], [[Trauma]], [[Expectation]], [[Mental health]], [[Therapie]], [[Perspective]], [[Vulnerability]], [[Stiff upper lip]], [[Risk]]
+[[Imposter syndrome]], [[Inner critic]], [[Idle time]], [[Creativity]], [[Deliberate practice]], [[10,000 hours]], [[Perfectionism]], [[Trauma]], [[Expectations]], [[Mental health]], [[Therapy]], [[Perspective]], [[Vulnerability]], [[Stiff upper lip]], [[Risk]]

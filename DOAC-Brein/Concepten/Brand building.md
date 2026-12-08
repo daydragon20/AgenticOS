@@ -58,4 +58,4 @@ afleveringen: 7
 - **Opnieuw opstarten na een publiek verhaal**: Geef jezelf even tijd om te huilen en te verwerken. → Bel je kernteam en leg uit dat de pers de kern mist. → Herkader met een eigen, gedurfde boodschap in plaats van verdediging (de parachutesprong). → Houd de missie centraal in plaats van jezelf. — [[0195 - Bumble Founder World’s Youngest Female Self-Made Billionaire Whitney Wolf]] `59:55`
 
 ## Verwant
-[[Work-life balance]], [[Entrepreneurship]], [[Authenticity]], [[Depression]], [[Community]], [[Self-awareness]], [[Burnout]], [[Empathy]], [[Leadership]], [[Social media]], [[Self-worth]], [[Intrinsic motivation]], [[Regret]], [[Parenting]], [[Motivation]]
+[[Work-life balance]], [[Entrepreneurship]], [[Community]], [[Authenticity]], [[Depression]], [[Self-awareness]], [[Burnout]], [[Empathy]], [[Leadership]], [[Regret]], [[Intrinsic motivation]], [[Social media]], [[Self-worth]], [[Motivation]], [[Marriage]]

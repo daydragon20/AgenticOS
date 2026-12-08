@@ -24,4 +24,4 @@ afleveringen: 4
 - Het 15-minutenvenster na training voor eiwit is grotendeels onwaar: spieren bouwen 10-72 uur eiwitfabrieken. Totale eiwitten en calorieën over 24 uur tellen. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `30:46`
 
 ## Verwant
-[[Creatine]], [[Protein]], [[Intermittent fasting]], [[Resistance training]], [[Insulin resistance]], [[Muscle memory]], [[Neuroplasticity]], [[Progressive overload]], [[Recovery]], [[Hypertrophy]], [[Sleep]], [[Sauna]], [[Autophagy]], [[HIIT]], [[Omega-3]]
+[[Protein]], [[Intermittent fasting]], [[Creatine]], [[Resistance training]], [[Insulin resistance]], [[Hypertrophy]], [[Recovery]], [[Neuroplasticity]], [[Progressive overload]], [[Sleep]], [[Muscle memory]], [[Vitamin D]], [[Magnesium]], [[Muscle mass]], [[Autophagy]]

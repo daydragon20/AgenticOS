@@ -22,4 +22,4 @@ afleveringen: 3
 - Het is niet verstandig om iemands uitdagingen te veel weg te nemen: je verwijdert groei. Wat telt is hoe je je tot de uitdaging verhoudt zodat je niet steeds dezelfde tegenkomt. — [[0131 - Jonny Wilkinson Winning The World Cup Led To My Darkest Days]] `25:22`
 
 ## Verwant
-[[Gut microbiome]], [[Vulnerability]], [[Parenting]], [[Boundaries]], [[Forgiveness]], [[Exercise]], [[Relationship patterns]], [[Motivation]], [[Conflict]], [[Purpose]], [[Gut-brain axis]], [[Authenticity]], [[Hedonic adaptation]], [[Cumulative trauma]], [[Self-diagnosis]]
+[[Boundaries]], [[Parenting]], [[Alcohol]], [[Exercise]], [[Gut microbiome]], [[Forgiveness]], [[Vulnerability]], [[Relationship patterns]], [[Learning]], [[Gut health]], [[Conflict]], [[Opportunity]], [[Medication]], [[Gut-brain axis]], [[Privilege]]

@@ -19,4 +19,4 @@ afleveringen: 2
 - Het brein bereikt rond de leeftijd van twee de meeste verbindingen tussen neuronen (86 miljard cellen); daarna wordt er gesnoeid zodat het past op je wereld. Gekristalliseerde intelligentie blijft wel groeien, dus wat je leert betaalt later uit. — [[0574 - Stanford Neuroscientist What Forgetting Your Dreams Says About Your Brain]] `16:46`
 
 ## Verwant
-[[Fluid intelligence]], [[Cognitive reserve]], [[Artificial intelligence]], [[Sleep]], [[Microplastics]], [[Omega-3]], [[Menopause]], [[Multivitamin]], [[Metabolic switch]], [[Creatine]], [[Peak span]], [[Inflammation]], [[Testosterone]], [[Insulin resistance]], [[Immune system]]
+[[Fluid intelligence]], [[Artificial intelligence]], [[Cognitive reserve]], [[Sleep]], [[VO2 max]], [[Supplement quality]], [[Metabolic switching]], [[Health span]], [[Visceral fat]], [[Epigenetic aging]], [[Mitochondria]], [[Vitamin D]], [[Iron]], [[Intermittent fasting]], [[Omega-3]]

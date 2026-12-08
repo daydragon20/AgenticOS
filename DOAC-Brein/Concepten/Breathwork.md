@@ -110,4 +110,4 @@ afleveringen: 17
 - **Resonantieademhaling voor cortisol**: Adem 5 seconden in → Adem 7 seconden uit → Houd zes ademhalingen per minuut aan → Doe dit 10 tot 20 minuten — [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]] `38:38`
 
 ## Verwant
-[[Sleep]], [[Meditation]], [[Stress]], [[Purpose]], [[Anxiety]], [[Circadian rhythm]], [[Insulin resistance]], [[Loneliness]], [[Happiness]], [[ADHD]], [[Resilience]], [[Addiction]], [[Autonomic nervous system]], [[Exercise]], [[Alcohol]]
+[[Sleep]], [[Meditation]], [[Stress]], [[Purpose]], [[Anxiety]], [[Circadian rhythm]], [[Insulin resistance]], [[Relationships]], [[Loneliness]], [[Happiness]], [[ADHD]], [[Habit]], [[Resilience]], [[Addiction]], [[Cold exposure]]

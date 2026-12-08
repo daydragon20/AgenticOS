@@ -21,4 +21,4 @@ afleveringen: 1
 - Wetenschap is te krachtig geworden (een paar aminozuren, een negen pagina's paper, lineaire algebra), en daarom wordt er veel moeite gedaan om wetenschappers te laten geloven dat ze waardeloos zijn; volgens hem hebben velen zich dat laten aanpraten en doen ze geen echte fysica meer. ⚠️ — [[0493 - Eric Weinstein (Ex-Harvard Physicist) The Collapse Has Already Started! J]] `02:18:47`
 
 ## Verwant
-[[Covert influence operation]], [[Career]], [[Epstein]], [[Restricted data]], [[Elon Musk]], [[Optimization]], [[Hybrid warfare]], [[Meaning in life]], [[Lagrangian]], [[Creativiteit]], [[Space colonisation]], [[Artificial intelligence]], [[AI complementarity]], [[Extra dimensions]], [[Negotiation]]
+[[Restricted data]], [[Optimization]], [[Meaning in life]], [[Creativity]], [[Covert influence operation]], [[Career]], [[Hybrid warfare]], [[Family]], [[Artificial intelligence]], [[Space colonisation]], [[Lagrangian]], [[AI complementarity]], [[Legacy]], [[Proximate versus ultimate]], [[Peer review]]

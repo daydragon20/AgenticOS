@@ -21,4 +21,4 @@ afleveringen: 1
 - **Drie strategieën voor energietekort (CR, DR, TR)**: CR: eet bijvoorbeeld 500 calorieën minder en houd je macro's bij. → DR: schrap een of twee voedselgroepen (koolhydraten, dierlijke producten, etc.). → TR: beperk je eetvenster (bv. 12-20 uur of 14-18 uur) en let op eiwit. — [[0266 - The LIFE-EXTENSION Doctor The ONE thing that's increasing your chance of]] `1:38:31`
 
 ## Verwant
-[[Compound interest]], [[Zone 2 training]], [[Beweging & sport]], [[Healthspan]], [[Rucking]], [[Atherosclerosis]], [[ApoB]], [[Insulin resistance]], [[Muscle mass]], [[Eiwit]], [[Cardiorespiratory fitness]], [[VO2 max]], [[Eulogy virtues]], [[Muscle strength]], [[Comfort crisis]]
+[[Slaap]], [[Medicine 3.0]], [[Voeding]], [[Healthspan]], [[VO2 max]], [[Cardiorespiratory fitness]], [[Lipoprotein(a)]], [[ApoB]], [[Beweging & sport]], [[Eiwit]], [[Comfort crisis]], [[Maladaptive behavior]], [[Compound interest]], [[Intermittent fasting]], [[Hormoonvervangende therapie]]

@@ -21,4 +21,4 @@ afleveringen: 3
 - Glastonbury laat mensen zich registreren in plaats van tickets kopen (700.000 registraties voor 4.000 tickets in het voorbeeld van de gast); Rolex verkoopt in de winkel eerst een plek op de wachtlijst en geeft pas maanden later 3 dagen om te kopen. ⚠️ — [[0327 - The Money Making Expert The Exact Formula For Turning $100 Into $100k Per]] `39:20`
 
 ## Verwant
-[[Leadership]], [[Resilience]], [[Passion]], [[Career]], [[Thought observation]], [[Loneliness]], [[Vulnerability]], [[Social expectations]], [[Failure]], [[Relationships]], [[Heartbreak]], [[Emotional regulation]], [[Soulmate]], [[Cancel culture]], [[Comparison]]
+[[Resilience]], [[Leadership]], [[Emotional regulation]], [[Love languages]], [[Comparison]], [[Ambition]], [[Social expectations]], [[Personal responsibility]], [[Relationships]], [[Loneliness]], [[Creativity]], [[Exercise]], [[External validation]], [[Identity]], [[Career]]

@@ -21,4 +21,4 @@ afleveringen: 2
 - Cortisol is goed 's ochtends maar schadelijk als het 's avonds hoog blijft: het ontregelt slaap en circadiaans ritme en breekt de darmbarriere af. — [[0542 - Leaky Gut Expert This Gut Mistake Leads To Cancer. The Cheap Spice That H]] `1:48:22`
 
 ## Verwant
-[[Short-chain fatty acids]], [[Chronic inflammation]], [[Lipopolysaccharide]], [[Fiber]], [[Gut microbiome]], [[Alcohol]], [[Fermented food]], [[Serotonin]], [[Semaglutide]], [[Calorie balance]], [[Social connection]], [[F-goals]], [[Gut-brain axis]], [[Gut transit time]], [[GLP-1]]
+[[Fiber]], [[Fermented food]], [[Chronic inflammation]], [[Lipopolysaccharide]], [[Short-chain fatty acids]], [[Serotonin]], [[Gut-brain axis]], [[Prebiotics]], [[Gut microbiome]], [[Alcohol]], [[Estrobolome]], [[Bristol stool chart]], [[Legumes]], [[Childhood trauma]], [[Plant diversity]]

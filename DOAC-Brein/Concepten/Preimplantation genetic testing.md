@@ -13,4 +13,4 @@ afleveringen: 1
 - Embryo's worden getest op chromosoomtal (en erfelijke ziekten als cystische fibrose); één embryo tegelijk terugplaatsen voorkomt concurrentie en tweelingen; bij IVF is identieke tweeling 2-3% tegenover 0,5% natuurlijk. ⚠️ — [[0356 - The Pregnancy Doctor Pregnancy Halves Every Year After 32! If You Want 2+]] `2:02:25`
 
 ## Verwant
-[[Embryo banking]], [[Egg quality]], [[Ovarian reserve]], [[Sperm health]], [[Stress]], [[Menopause]], [[Miscarriage]], [[Loneliness]], [[Inflammation]], [[Hypothalamic dysfunction]], [[PCOS]], [[Insulin resistance]], [[Smoking]], [[Endocrine disruptors]], [[Vaping]]
+[[IVF]], [[Hypothalamic dysfunction]], [[Regret]], [[Sperm health]], [[Smoking]], [[Miscarriage]], [[Progesterone]], [[Relationships]], [[Loneliness]], [[Menopause]], [[Infertility]], [[Endometriosis]], [[Exercise]], [[Embryo banking]], [[Fertility]]

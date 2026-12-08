@@ -149,4 +149,4 @@ afleveringen: 19
 - Het goede gesprek is niet 'hoe lossen we alle problemen op', maar 'kunnen we het gevaar erkennen en onze vijandschap begraven', zoals Egypte en Israel (een koude, maar echte vrede). — [[0623 - Are We Living In A Managed Reality The Truth About AI, Iran & Human Extin]] `1:47:41`
 
 ## Verwant
-[[Artificial intelligence]], [[Universal basic income]], [[Entrepreneurship]], [[Leadership]], [[Regulation]], [[Parenting]], [[Diversification]], [[Hiring]], [[Strait of Hormuz]], [[Unemployment]], [[Motivation]], [[Trust]], [[Work-life balance]], [[Active listening]], [[Influence]]
+[[Artificial intelligence]], [[Universal basic income]], [[Entrepreneurship]], [[Leadership]], [[Regulation]], [[Parenting]], [[Hiring]], [[Diversification]], [[Strait of Hormuz]], [[Choke point]], [[Unemployment]], [[Active listening]], [[Motivation]], [[Work-life balance]], [[Trust]]

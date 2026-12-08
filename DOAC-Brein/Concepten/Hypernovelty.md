@@ -16,4 +16,4 @@ afleveringen: 1
 - De Amish blijken beter te zijn gevarieerd tegen vele moderne problemen; Weinstein ziet daarin het inzicht dat je moet afstappen van de roltrap van technologische verandering, zonder dat hij het volledig volgt. — [[0469 - AI AGENTS EMERGENCY DEBATE These Jobs Won't Exist In 24 Months! Containme]] `1:43:09`
 
 ## Verwant
-[[Creation vs consumption]], [[Meaning]], [[AGI]], [[Complex systems]], [[Containment]], [[Authenticity]], [[Autonomous weapons]], [[Collective action problem]], [[Emergence]], [[One-on-one tutoring]], [[Misalignment]], [[Universal basic income]], [[Job displacement]], [[Distribution]], [[Lifelong learning]]
+[[Emergence]], [[Containment]], [[Collective action problem]], [[Vibe coding]], [[Complex systems]], [[One-on-one tutoring]], [[Universal basic income]], [[Lifelong learning]], [[Moat]], [[Singularity]], [[Generalist]], [[High agency]], [[Prototyping]], [[Job displacement]], [[Distribution]]

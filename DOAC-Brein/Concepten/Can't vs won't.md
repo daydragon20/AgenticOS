@@ -22,4 +22,4 @@ afleveringen: 1
 - **Van 'kan niet' naar 'wil niet'**: Merk het moment dat je 'ik kan niet' zegt. → Probeer 'ik wil niet' of 'dat is nu geen prioriteit'. → Voel in je lichaam of dat klopt. → Handel daarnaar en wees eerlijk tegenover anderen. — [[0184 - World Leading Life Coach 3 Steps To Figuring Out ANYTHING You Want Marie]] `38:26`
 
 ## Verwant
-[[Imago therapy]], [[Attachment style]], [[Ten-year test]], [[Figureoutable mindset]], [[Imposter syndrome]], [[Multi-passionate]], [[Burnout]], [[Consumption vs creation]], [[Action]], [[Childhood trauma]], [[Risk aversion]], [[Workaholism]], [[Authenticity]], [[Social media]], [[Quitting]]
+[[Workaholism]], [[Intuition]], [[Ambition]], [[Childhood trauma]], [[Creativity]], [[Core belief]], [[Procrastination]], [[Ten-year test]], [[Priorities]], [[Attachment style]], [[Imposter syndrome]], [[Burnout]], [[Risk aversion]], [[Time management]], [[Social media]]

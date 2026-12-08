@@ -24,4 +24,4 @@ afleveringen: 1
 - **Frame openen in een gesprek**: Benoem eerst een negatief contrast (competitief of theoretisch) → Noem het gewenste frame (samenwerken, vooruitgang) → Gebruik een permissiezin (ik kan het mis hebben, maar...) → Verwijs ernaar als het gesprek afdwaalt — [[0564 - What Hidden Scripts Are Controlling Your Life Right Now]] `16:32`
 
 ## Verwant
-[[Context]], [[Childhood development triangle]], [[Perception]], [[PCP model]], [[Micro-compliance]], [[Novelty]], [[Negative dissociation]], [[Parasocial relationship]], [[Authenticity]], [[Precommitment]], [[Permission]], [[Maslow's hierarchy of needs]], [[Authority]], [[Identity]], [[Archetype]]
+[[Precommitment]], [[Cognitive dissonance]], [[Novelty]], [[PCP model]], [[Identity]], [[Micro-compliance]], [[Time distance problem]], [[Maslow's hierarchy of needs]], [[Context]], [[Perception]], [[Childhood development triangle]], [[Parasocial relationship]], [[Permission]], [[Locus of control]], [[Gratitude]]

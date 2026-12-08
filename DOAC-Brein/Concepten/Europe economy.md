@@ -16,4 +16,4 @@ afleveringen: 1
 - Hij is sinds 2010 relatief bearish op Europa tegenover de VS: Amerikaanse bedrijven hebben in elke sector hogere rendement op eigen vermogen en activa. Alleen bij een absurde korting zou hij positiever zijn. — [[0638 - AI Bubble JPMorgan's Michael Cembalest on the Risk of a Market Crash]] `1:38:02`
 
 ## Verwant
-[[Hyperscaler]], [[Kessler effect]], [[Retirement savings rate]], [[Diversification]], [[Means testing]], [[Nvidia]], [[AI capex boom]], [[Cost of capital]], [[Sports betting]], [[PEG ratio]], [[Credit spread]], [[Circular financing]], [[Recession]], [[Price discovery]], [[Entitlement spending]]
+[[Neocloud]], [[AI capex boom]], [[Total factor productivity]], [[Labor market AI impact]], [[Learning]], [[Sports betting]], [[Recession]], [[Hyperscaler]], [[Free cash flow]], [[PEG ratio]], [[Reserve currency]], [[Housing market]], [[Security and resilience investing]], [[Kessler effect]], [[Commodity prices]]

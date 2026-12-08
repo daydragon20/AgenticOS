@@ -16,4 +16,4 @@ afleveringen: 1
 - Slaapkwaliteit heeft twee kanten: continuïteit (slaapefficiëntie boven 85%) en de kracht van de diepe trage golven; kwaliteit voorspelt sterfte even goed als duur en voorspelt geestelijke gezondheid zelfs sterker. — [[0529 - No.1 Sleep Expert Magnesium Isn’t Helping You Sleep! This Sleep Habit Inc]] `40:52`
 
 ## Verwant
-[[REM sleep]], [[Melatonin]], [[Sleep debt]], [[Conflict]], [[PTSD]], [[Image rehearsal therapy]], [[DORA]], [[Fasting]], [[Suprachiasmatic nucleus]], [[Sleep banking]], [[Leptin and ghrelin]], [[Sleep regularity]], [[Deep sleep]], [[QQRT]], [[Insomnia]]
+[[Orexin]], [[Deep sleep]], [[PTSD]], [[Conditioned arousal]], [[Ashwagandha]], [[Conflict]], [[Sleep banking]], [[Melatonin]], [[Cortisol]], [[Dreams]], [[QQRT]], [[Fasting]], [[Image rehearsal therapy]], [[Magnesium]], [[REM sleep]]

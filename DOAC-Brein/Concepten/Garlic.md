@@ -19,4 +19,4 @@ afleveringen: 1
 - **Knoflookintensive (eenmalig)**: Kies een rustige vrijdagavond en eet die dag weinig. → Hak één teentje rauwe knoflook fijn en slik het door met water, zonder kauwen. → Wacht 30 minuten om te zien of je maag het verdraagt. → Herhaal elke 30 minuten: bij start om 18:00 heb je ± 22:00 acht teentjes gehad. → Ga alleen naar bed; doe dit hoogstens eenmaal. — [[0501 - No.1 Herbal Medicine Expert This Over The Counter Drug Is Quietly Killing]] `56:52`
 
 ## Verwant
-[[Echinacea]], [[Green tea]], [[Antibiotic resistance]], [[PCOS]], [[Inflammation]], [[Cardiovascular disease]], [[Insulin resistance]], [[Cocoa]], [[Probiotics]], [[Dietary diversity]], [[Herbal medicine]], [[Fasting]], [[Statin]], [[Chronic inflammation]], [[Bitters]]
+[[Anthocyanins]], [[Ginger]], [[Dietary diversity]], [[Vitamin D]], [[Antibiotic resistance]], [[Rosemary]], [[Chronic inflammation]], [[Herbal medicine]], [[Cocoa]], [[Postbiotics]], [[Inflammation]], [[Neurovascular unit]], [[Fasting]], [[PCOS]], [[Proton pump inhibitor]]

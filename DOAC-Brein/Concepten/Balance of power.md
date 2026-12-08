@@ -32,4 +32,4 @@ afleveringen: 3
 - Het akkoord werd binnen 48 uur ondermijnd door de VS (raamakkoord in Libanon dat Israëlische aanwezigheid vastlegt, routes langs Iran door Hormuz zonder coördinatie, voorwaarden aan bevroren tegoeden). Daarop begon Iran weer te schieten. — [[0600 - URGENT UPDATE - Iran War Expert 70% Chance US Sends Troops To Iran THIS W]] `16:05`
 
 ## Verwant
-[[Strait of Hormuz]], [[Inflation]], [[Escalation trap]], [[Oil supply shock]], [[Nuclear enrichment]], [[Midterm elections]], [[Ground war]], [[Decapitation strategy]], [[Horizontal escalation]], [[Air campaign]], [[Nuclear Non-Proliferation Treaty]], [[Sunk cost]], [[Polarization]], [[Legitimacy shock cycle]], [[Rally around the flag]]
+[[Strait of Hormuz]], [[Inflation]], [[Nuclear enrichment]], [[Oil supply shock]], [[Escalation trap]], [[Midterm elections]], [[Decapitation strategy]], [[Diplomatic spoiler]], [[Nuclear deterrence]], [[Ground war]], [[Multipolarity]], [[Legitimacy shock cycle]], [[Air campaign]], [[Security guarantor]], [[NATO]]

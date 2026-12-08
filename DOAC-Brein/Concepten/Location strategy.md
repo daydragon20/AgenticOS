@@ -14,4 +14,4 @@ afleveringen: 1
 - Locaties op prominente plekken werken als versneller van mond-tot-mondreclame: veel voetgangers, dus veel eerste proevers die het doorvertellen. — [[0168 - Building A Business Empire WITHOUT ANY Marketing Five Guys CEO John Eckbe]] `19:43`
 
 ## Verwant
-[[Career]], [[Mystery shopping]], [[Leadership]], [[Long-term thinking]], [[Firing]], [[Self-awareness]], [[Divorce]], [[Vulnerability]], [[Emotional connection]], [[Word of mouth]], [[Incentive compensation]], [[Shadow self]], [[Relationships]], [[Circle of control]], [[Feedback culture]]
+[[Operational leadership]], [[Word of mouth]], [[Hiring]], [[Technology in service]], [[Marketing]], [[Relationships]], [[Divorce]], [[Habit]], [[Firing]], [[Freshness]], [[Mystery shopping]], [[Career]], [[Long-term thinking]], [[Emotional connection]], [[Shadow self]]

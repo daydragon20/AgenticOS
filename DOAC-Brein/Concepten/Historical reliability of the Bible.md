@@ -23,4 +23,4 @@ afleveringen: 1
 - **Zelf onderzoek doen naar Jezus**: Open het Evangelie van Matteüs en lees het. → Open het Evangelie van Johannes en lees het. → Onderzoek wie Jezus is en waarom dat ertoe doet. → Ga na wat zijn persoon betekent voor wie jij bent. — [[0561 - Christianity Expert The Historical Case for Jesus]] `2:06:25`
 
 ## Verwant
-[[Prayer]], [[New atheism]], [[Repentance]], [[Biblical manuscripts]], [[Loneliness]], [[Expressive individualism]], [[Mythological drift]], [[Simulation theory]], [[Problem of evil]], [[Grace]], [[Faith]], [[Evolution]], [[Artificial intelligence]], [[Identity]], [[Hell]]
+[[Moral objectivism]], [[Repentance]], [[Community]], [[Evolution]], [[Loneliness]], [[Problem of evil]], [[Identity]], [[Grace]], [[Meaning and purpose]], [[Hell]], [[Intelligent design]], [[Artificial intelligence]], [[Prayer]], [[Gratitude]], [[Resurrection]]

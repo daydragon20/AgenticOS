@@ -26,4 +26,4 @@ afleveringen: 3
 - Als de overheid inkomen en diensten garandeert vermindert de prikkel voor productiviteit; hoge belastingtarieven verlagen de beloning voor risico. Dat zou ook het Britse productiviteitsprobleem verklaren. ⚠️ — [[0611 - David Friedberg US Decline and Why Socialism Is Coming Next]] `48:35`
 
 ## Verwant
-[[Inflation]], [[Artificial intelligence]], [[Compound interest]], [[GDP per capita]], [[Occupational licensing]], [[Leadership]], [[Tariffs]], [[Monetary policy]], [[Fertility rate]], [[Cantillon effect]], [[Stoicism]], [[Wokeism]], [[Meritocracy]], [[Authenticity]], [[Regulation]]
+[[Inflation]], [[Artificial intelligence]], [[Compound interest]], [[Wokeism]], [[Adoption]], [[Monetary policy]], [[Immigration]], [[Tariff]], [[GDP per capita]], [[Fertility rate]], [[Resource wealth]], [[Universal basic income]], [[Geopolitics]], [[Regulation]], [[Government size]]

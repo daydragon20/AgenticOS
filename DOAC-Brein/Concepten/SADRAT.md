@@ -21,4 +21,4 @@ afleveringen: 1
 - **SADRAT voor klanten**: Spot: vind een potentiele klant. → Assess: beoordeel of hij een productieve, langdurige klant wordt (lifetime value, verwijzingen, reviews). → Develop: bouw de relatie en vertrouwen op. → Recruit: verkoop hem je product. → Handle: onderhoud de relatie. → Terminate: beeindig de relatie als het nodig is. — [[0330 - CIA Spy Leave The USA Before 2030!, Why You Shouldn't Trust Your Gut!, I]] `1:10:34`
 
 ## Verwant
-[[Parenting]], [[Career]], [[Motivation]], [[Lying]], [[Trust]], [[Perception]], [[Messaging and narrative]], [[Perspective]], [[Childhood trauma]], [[Work-life balance]], [[Action]], [[Espionage]], [[Active listening]], [[Ideology]], [[Mirroring]]
+[[Active listening]], [[Motivation]], [[Customer lifetime value]], [[Public, private and secret life]], [[Intuition]], [[Fear]], [[Marketing]], [[Childhood trauma]], [[RICE]], [[Work-life balance]], [[Geopolitics]], [[Two-in-one technique]], [[Training]], [[Identity]], [[Career]]

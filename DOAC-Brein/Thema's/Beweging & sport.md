@@ -6,7 +6,7 @@ type: thema
 33 afleveringen.
 
 ## Kernconcepten
-[[Insulin resistance]], [[Sleep]], [[Creatine]], [[Intermittent fasting]], [[Protein]], [[Visceral fat]], [[Resistance training]], [[Sarcopenia]], [[Menopause]], [[Vitamin D]], [[Inflammation]], [[Muscle mass]], [[VO2 max]], [[Progressive overload]], [[Omega-3]], [[Alzheimer's disease]], [[Circadian rhythm]], [[Dopamine]], [[Strength training]], [[Gut microbiome]], [[Testosterone]], [[Bone density]], [[Dementia]], [[Ketogenic diet]], [[Exercise]], [[Sedentary behavior]], [[Estrogen]], [[Hormone replacement therapy]], [[Hypertrophy]], [[Weight loss]], [[Sleep apnea]], [[Continuous glucose monitor]], [[Discipline]], [[Habit formation]], [[Healthspan]], [[Alcohol]], [[Zone 2 training]], [[Menstrual cycle]], [[Hippocampus]], [[BDNF]]
+[[Insulin resistance]], [[Sleep]], [[Creatine]], [[Intermittent fasting]], [[Protein]], [[Visceral fat]], [[Resistance training]], [[Sarcopenia]], [[Menopause]], [[Vitamin D]], [[Inflammation]], [[Muscle mass]], [[VO2 max]], [[Progressive overload]], [[Omega-3]], [[Alzheimer's disease]], [[Circadian rhythm]], [[Dopamine]], [[Sedentary behavior]], [[Strength training]], [[Gut microbiome]], [[Testosterone]], [[Bone density]], [[Dementia]], [[Ketogenic diet]], [[Calorie deficit]], [[Alcohol]], [[Exercise]], [[Estrogen]], [[Hormone replacement therapy]], [[GLP-1 agonist]], [[Hypertrophy]], [[Weight loss]], [[Sleep apnea]], [[Continuous glucose monitor]], [[Discipline]], [[Habit formation]], [[Healthspan]], [[Zone 2 training]], [[Menstrual cycle]]
 
 ## Afleveringen
 - [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]]

@@ -22,7 +22,7 @@ concepten:
   - "[[Remote work]]"
   - "[[Mental fitness]]"
   - "[[Active listening]]"
-  - "[[Difficult conversation]]"
+  - "[[Difficult conversations]]"
   - "[[Conflict resolution]]"
   - "[[Storytelling]]"
   - "[[Public speaking]]"
@@ -91,9 +91,9 @@ Simon Sinek stelt dat vriendschap het sterkste middel is tegen eenzaamheid, vers
 - We herkennen nemers en gevers omdat onze oerhersenen op vertrouwen zijn afgestemd: slapen op wacht vraagt vertrouwen. `1:27:11` — [[Trust]], [[Giving mindset]]
 - Doelen die uit onzekerheid komen (zes-pack, rijk voor 25) zijn geen purpose; purpose is wie ik kan dienen. De mensen in je leven zijn belangrijker dan prestaties. `1:29:48` — [[Insecurity]], [[Service]]
 - Echte bedrijfsservice is niet een dag liefdadigheid maar werk herontwerpen zodat mensen zich veilig, gehoord en gezien voelen. `1:33:27` — [[Leadership]], [[Mental fitness]]
-- Menselijke vaardigheden (luisteren, ruimte houden, moeilijke gesprekken, feedback, confrontatie) zijn leerbaar door iedereen, net als fietsen; bedrijven moeten ze leren en niet naar ROI vragen. `1:34:30` — [[Active listening]], [[Difficult conversation]], [[Leadership]]
+- Menselijke vaardigheden (luisteren, ruimte houden, moeilijke gesprekken, feedback, confrontatie) zijn leerbaar door iedereen, net als fietsen; bedrijven moeten ze leren en niet naar ROI vragen. `1:34:30` — [[Active listening]], [[Difficult conversations]], [[Leadership]]
 - Vaardigheden die je op het werk leert werken door in relaties en gemeenschappen; wereldvrede is het vermogen conflicten vreedzaam op te lossen. `1:37:04` — [[Conflict resolution]]
-- Stille ontevredenheid in teams en gezinnen is voorspelbaar uit het vermogen om oncomfortabele gesprekken te voeren. `1:38:06` — [[Difficult conversation]]
+- Stille ontevredenheid in teams en gezinnen is voorspelbaar uit het vermogen om oncomfortabele gesprekken te voeren. `1:38:06` — [[Difficult conversations]]
 - Sinek bleek een uitstekende luisteraar voor vreemden maar slecht met vrienden en collega's; een luisterklas leerde hem dat. `1:41:47` — [[Active listening]]
 - Mensen onthouden verhalen en niet uitleg; begin met het verhaal en geef daarna de feiten. Data meet data, emotie meet emotie. `1:46:30` — [[Storytelling]]
 - Verbind door oogcontact met één persoon per volledige gedachte; in een proef voelden zo'n acht mensen rond één persoon verbinding. `1:50:43` ⚠️ *betwist* — [[Public speaking]]
@@ -115,8 +115,8 @@ Simon Sinek stelt dat vriendschap het sterkste middel is tegen eenzaamheid, vers
 - **Kies werk met mensen die je energie geven, en zeg nee tegen werk dat je uitput, ook als het betaalt.** — Geen bedrag compenseert verlies van energie, ideeën en inspiratie. **Hoe:** Check na elke samenwerking of je energie kreeg of kwijtraakte. `1:15:42` — [[Money as fuel]]
 - **Neem een studentenmindset aan en durf domme vragen te stellen.** — Leidt tot inzicht en vertrouwen. **Hoe:** Stel vragen die anderen niet durven, zeg 'ik begrijp het niet', houd meningen losjes vast. `1:18:48` — [[Student mindset]]
 - **Ga naar elke meeting, speech of pitch met de intentie om te geven.** — Mensen voelen het verschil en de joy ligt in het geven. **Hoe:** Zeg tegen jezelf: ik ben hier om te geven, ik wil niets terug; pitch zonder je boek te noemen. `1:21:58` — [[Giving mindset]], [[Public speaking]]
-- **Leer menselijke vaardigheden in je organisatie en vraag niet naar ROI.** — Verbetert productiviteit, betrokkenheid, innovatie en welzijn. **Hoe:** Luisteren, ruimte houden, moeilijke gesprekken, feedback en confrontatie; oefen en verwacht struikelen zoals bij fietsleren. `1:34:30` — [[Active listening]], [[Difficult conversation]], [[Leadership]]
-- **Kondig aan welke vaardigheid je oefent en vraag om hulp.** — Voorkomt verwarring als je anders gaat doen en maakt feedback mogelijk. **Hoe:** Zeg tegen je team of partner: ik oefen moeilijke feedback; bear with me; wijs het aan als ik het verknal. `1:40:44` — [[Difficult conversation]]
+- **Leer menselijke vaardigheden in je organisatie en vraag niet naar ROI.** — Verbetert productiviteit, betrokkenheid, innovatie en welzijn. **Hoe:** Luisteren, ruimte houden, moeilijke gesprekken, feedback en confrontatie; oefen en verwacht struikelen zoals bij fietsleren. `1:34:30` — [[Active listening]], [[Difficult conversations]], [[Leadership]]
+- **Kondig aan welke vaardigheid je oefent en vraag om hulp.** — Voorkomt verwarring als je anders gaat doen en maakt feedback mogelijk. **Hoe:** Zeg tegen je team of partner: ik oefen moeilijke feedback; bear with me; wijs het aan als ik het verknal. `1:40:44` — [[Difficult conversations]]
 - **Wissel in een vastgelopen ruzie van rol: noem wat jij fout deed en wat de ander goed deed.** — Doorbreekt wederzijdse aanvallen; binnen vier minuten lachte het stel. **Hoe:** Onderbreek, zeg dat je de regels verandert; ga eerst; de ander volgt meestal. `1:44:23` — [[Conflict resolution]]
 - **Corrigeer in een emotionele discussie niet de feiten van je partner.** — Data hoort bij data, emotie bij emotie. **Hoe:** Spreek af dat je gevoelens uitspreekt zonder feitencontrole en wijs elkaar vriendelijk op slippers. `1:43:20` — [[Conflict resolution]], [[Active listening]]
 - **Vertel eerst een verhaal, geef daarna de uitleg en cijfers.** — Verhalen blijven hangen en wekken emotie. **Hoe:** Maak een nieuwsgierigheidskloof (Vietnamoorlog: veel gewonnen veldslagen, toch verloren) en trek dan de les. `1:46:30` — [[Storytelling]], [[Public speaking]]
@@ -233,7 +233,7 @@ Simon Sinek stelt dat vriendschap het sterkste middel is tegen eenzaamheid, vers
 - Unreasonable Hospitality - Will Guidara
 
 ## Concepten
-[[Friendship]], [[Loneliness]], [[Service]], [[Addiction]], [[Community]], [[Giving mindset]], [[Longevity]], [[Belonging]], [[Individualism]], [[Remote work]], [[Mental fitness]], [[Active listening]], [[Difficult conversation]], [[Conflict resolution]], [[Storytelling]], [[Public speaking]], [[Insecurity]], [[Validation]], [[Trust]], [[Residual beneficiary]], [[Consistency]], [[Student mindset]], [[Leadership]], [[Workplace culture]], [[Money as fuel]]
+[[Friendship]], [[Loneliness]], [[Service]], [[Addiction]], [[Community]], [[Giving mindset]], [[Longevity]], [[Belonging]], [[Individualism]], [[Remote work]], [[Mental fitness]], [[Active listening]], [[Difficult conversations]], [[Conflict resolution]], [[Storytelling]], [[Public speaking]], [[Insecurity]], [[Validation]], [[Trust]], [[Residual beneficiary]], [[Consistency]], [[Student mindset]], [[Leadership]], [[Workplace culture]], [[Money as fuel]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Praten met vreemden]] *(5 afl.)*

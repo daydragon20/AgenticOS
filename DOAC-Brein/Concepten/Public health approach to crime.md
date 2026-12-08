@@ -23,4 +23,4 @@ afleveringen: 1
 - **Aanpak mesgeweld volgens Khan**: Stop het bij de bron: ga naar scholen en laat geloofwaardige boodschappers het verhaal vertellen → Investeer in jeugdclubs, jeugdwerkers en mentoren → Gebruik gerichte stop-and-search op basis van inlichtingen → Doe wapenacties en zorg voor serieuze straffen → Zet meer politie in → Behandel het als een volksgezondheidsprobleem: bestrijd, stop verspreiding, voorkom ontstaan — [[0216 - Sadiq Khan Why Are Police Officers Attacking Women How Safe Are We REALLY]] `30:35`
 
 ## Verwant
-[[Role model]], [[Mentoring]], [[Air quality]], [[Emotion vs logic]], [[Leadership]], [[Remote work]], [[Family support]], [[Police reform]], [[Work-life balance]], [[Collective responsibility]], [[Online abuse]], [[Authenticity]], [[Islamophobia]], [[Public service]], [[Mental fitness]]
+[[Collective responsibility]], [[Role model]], [[Emotion vs logic]], [[Regret]], [[Ambition]], [[Work-life balance]], [[Islamophobia]], [[Exercise]], [[Online abuse]], [[Police reform]], [[Air quality]], [[Terrorism response]], [[Family support]], [[Work ethic]], [[Mental fitness]]

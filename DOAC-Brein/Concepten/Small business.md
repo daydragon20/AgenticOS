@@ -28,4 +28,4 @@ afleveringen: 1
 - **Progressief arbeids- en regelstelsel (Hanauer)**: Leg de hoogste minimumlonen en overwerknormen op aan de grootste bedrijven → Leg middelgrote bedrijven minder zwaar op en kleine bedrijven nog minder → Houd regels voor kleine bedrijven eenvoudiger en flexibeler, omdat eenmansbedrijven de handleiding niet kunnen lezen → Maak kapitaal gemakkelijk toegankelijk via overheidsprogramma's → Remmen van consolidatie via kartelbeleid en het opsplitsen van strategische monopolies — [[0587 - Death of the Middle Class Billionaire vs Entrepreneur DEBATE - Daniel Pri]] `1:54:06`
 
 ## Verwant
-[[Compound interest]], [[Shareholder value]], [[Baby bond]], [[Privilege]], [[Bargaining power]], [[Competition]], [[Innovation]], [[Minimum wage]], [[Ownership]], [[Engels' pause]], [[Human flourishing]], [[Ergodicity]], [[K-shaped economy]], [[Financialization]], [[Monopoly]]
+[[Baby bond]], [[Hiring]], [[Tax avoidance]], [[Automation]], [[Neoliberalism]], [[Minimum wage]], [[Universal basic income]], [[Shareholder value]], [[Bargaining power]], [[Middle class]], [[Personal agency]], [[Compound interest]], [[Competition]], [[Ergodicity]], [[Engels' pause]]

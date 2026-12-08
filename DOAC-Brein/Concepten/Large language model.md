@@ -56,4 +56,4 @@ afleveringen: 7
 - **AI-kritiekprompt**: Schrijf je tekst of memo zelf. → Plak hem in AI en vraag om kritiek van een topconsultant. → Verwerk de punten (bijv. financiële prognose, rapportagelijnen) zelf. — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]] `42:08`
 
 ## Verwant
-[[Artificial intelligence]], [[Proliferation]], [[Open source]], [[Universal basic income]], [[Superintelligence]], [[Cybersecurity]], [[Social media]], [[AI agent]], [[Critical thinking]], [[Religion]], [[Recursive self-improvement]], [[Agentic AI]], [[Mutually assured destruction]], [[Radical abundance]], [[Unemployment]]
+[[Artificial intelligence]], [[Superintelligence]], [[Universal basic income]], [[Open source]], [[Cybersecurity]], [[Proliferation]], [[Critical thinking]], [[Social media]], [[AI agent]], [[Creativity]], [[Religion]], [[Recursive self-improvement]], [[Agentic AI]], [[Energy]], [[Synthetic biology]]

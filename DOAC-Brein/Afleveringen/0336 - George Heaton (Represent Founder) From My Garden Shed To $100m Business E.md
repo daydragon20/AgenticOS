@@ -30,7 +30,7 @@ concepten:
   - "[[Imitation]]"
   - "[[Community]]"
   - "[[Attachment style]]"
-  - "[[Mentor]]"
+  - "[[Mentoring]]"
   - "[[Quality]]"
   - "[[Passion project]]"
   - "[[Mission]]"
@@ -57,13 +57,13 @@ Heaton bouwde Represent uit een tuinschuur door drie jaar onbetaald te werken, e
 - Zijn belangrijkste aanwervingsles: hire sneller en vuur sneller. Hij wachtte jaren omdat mensen niet bij het merk leken te passen, terwijl mensen die er niet uitzien als streetwear-fans het beter kunnen. `21:23` — [[Hiring]]
 - Exceptionele mensen binnenhalen voelt duur maar is nooit slecht, en het is de enige manier om uit de vicieuze cirkel te komen waarbij een klein bedrijf geen toptalent kan betalen en daardoor niet groeit (Bartlett's observatie bij Dragons' Den-investeringen). `22:55` — [[Hiring]]
 - Een CEO van een bedrijf van 500 miljoen aannemen voor Represent (toen 20 miljoen) liet Heaton nieuwe mogelijkheden zien: geografieën, producten met een lange levensduur en groeikanalen. Zo ging het bedrijf van 20 naar 50 miljoen. Je weet niet wat je niet weet. `24:00` — [[Hiring]], [[Founder-led CEO transition]]
-- Heaton had geen mentor en volgens hem werkt een cursus om een merk op te bouwen niet. Hij pleit ervoor te onderzoeken en te leren van openlijk gedeelde verhalen op Instagram en YouTube. `25:00` — [[Mentor]]
+- Heaton had geen mentor en volgens hem werkt een cursus om een merk op te bouwen niet. Hij pleit ervoor te onderzoeken en te leren van openlijk gedeelde verhalen op Instagram en YouTube. `25:00` — [[Mentoring]]
 - In de stilstand van 2018 voelde hij zich vast zitten en besteedde hij anderhalf à twee jaar aan zichzelf opbouwen: elk zelfhulpboek lezen, modeshows bekijken en zijn richting bepalen. `26:33` — [[Self-reinvention]]
 - Zijn motivatie verdween in 2018: pers en winkels wezen hen af, prijzen en ontwerp klopten niet, en omdat ze in hun vroege twintiger jaren veel verdienden, feestten ze veel. Het jaar werd onwinstgevend, en dat was de wake-upcall. `27:38` — [[Rock bottom]]
 - Heaton haatte zijn uiterlijk, was verlegen, boos en negatief, at slecht en was slecht in aannemen. Hij tekende zelfs hoe hij eruit wilde zien en wilde zichzelf en het merk opnieuw maken. `29:12` — [[Self-reinvention]], [[Rock bottom]]
 - Rock bottom: 'het beste uitzicht op de hemel is vanuit de hel'. Je moet onderaan de berg zijn om opnieuw te klimmen; zijn dieptepunt was een relatiebreuk plus een onwinstgevend merk. `31:17` — [[Rock bottom]]
 - De 75 Hard-uitdaging (Andy Frisella) gaf structuur: twee workouts, één buiten, dagplanning en dagelijks tien pagina's lezen. Zichtbare resultaten maakten hem 'verslaafd' aan het ritme; zijn conditie, kracht en energie schoten omhoog. `32:19` — [[75 Hard]], [[Discipline]]
-- Mensen denken dat gemotiveerde mensen genetica of steroïden hebben; Heaton dacht dat zelf ook toen hij ongezond was. Beginnen met één stap, zoals 10.000 stappen of 20 minuten training, en elke dag iets opbouwen levert resultaat, maar het kost lang. `34:50` — [[Discipline]], [[Habits]]
+- Mensen denken dat gemotiveerde mensen genetica of steroïden hebben; Heaton dacht dat zelf ook toen hij ongezond was. Beginnen met één stap, zoals 10.000 stappen of 20 minuten training, en elke dag iets opbouwen levert resultaat, maar het kost lang. `34:50` — [[Discipline]], [[Habit]]
 - Niet te hard van stapel lopen (een marathon in een week) maar het ritme vinden dat je leuk vindt en niet meer van het gas gaan. `35:53` — [[Discipline]]
 - De ommekeer kwam door wholesale af te schaffen, over te stappen op directe verkoop met wekelijkse drops, productie naar Portugal te verplaatsen (marge verbeterde sterk), nieuwe grafische ontwerpen en een nieuwe website. 300 shirts verkochten in een minuut, dan 600, dan 900; van 10-15 verkopen per dag naar duizenden elke woensdag. `36:24` — [[Direct-to-consumer]], [[Scarcity & drops]]
 - Heaton ruziede hevig over Portugal met zijn product-chef James en had ongelijk; zichzelf in de weg staan en niet openstaan voor andere manieren is wat veel mensen belemmert. `36:54` — [[Hiring]]
@@ -100,11 +100,11 @@ Heaton bouwde Represent uit een tuinschuur door drie jaar onbetaald te werken, e
 - **Denk in tien jaar en niet in de komende twee à drie jaar.** — Succes 'van de ene op de andere dag' duurt vaak tien jaar. **Hoe:** Bouw met de mentaliteit dat het een decennium duurt, ongeacht branche of product; verwacht dat het niet makkelijk of leuk is. `17:42` — [[Mission]]
 - **Neem sneller mensen aan en laat sneller mensen gaan.** — Het kost jaren groei als je wacht, en toptalent kan veel meer dan jij. **Hoe:** Neem mensen aan die beter zijn dan jijzelf, ook al passen ze niet in jouw stijl of bubbel; vuur ook sneller als het niet werkt. `21:23` — [[Hiring]]
 - **Haal exceptionele, ervaren mensen binnen, ook als dat duur voelt.** — Hij laat je zien wat mogelijk is en kan een bedrijf van 20 naar 50 miljoen brengen. **Hoe:** Betaal nu voor een ervaren topper zoals een CEO die al een veel groter bedrijf runde. *(voor: Oprichters in een klein team zonder mentor.)* `24:00` — [[Hiring]]
-- **Onderzoek zelf en leer van openbaar gedeelde verhalen in plaats van een cursus te kopen.** — Een cursus om een merk te bouwen werkt volgens hem niet; mentoren zijn schaars. **Hoe:** Lees boeken, bekijk wat anderen delen op Instagram en YouTube en documentaires over hun jaren. `25:31` — [[Mentor]]
+- **Onderzoek zelf en leer van openbaar gedeelde verhalen in plaats van een cursus te kopen.** — Een cursus om een merk te bouwen werkt volgens hem niet; mentoren zijn schaars. **Hoe:** Lees boeken, bekijk wat anderen delen op Instagram en YouTube en documentaires over hun jaren. `25:31` — [[Mentoring]]
 - **Geef de CEO-rol uit handen als je creatief bent en het zakelijke je energie kost.** — Heaton wordt moe van bestuursvergaderingen en merkte dat zijn leven veel beter is met zijn CEO. **Hoe:** Neem een CEO aan, richt je op wat je kunt, en houd negatieve feedback bij creatieven weg. *(voor: Creatieve oprichters.)* `44:08` — [[Founder-led CEO transition]]
 - **Herstel jezelf na een dieptepunt met een uitdaging met een vast ritme, zoals 75 Hard.** — Zichtbare veranderingen in energie en uiterlijk versterken zichzelf en maken je gedisciplineerd. **Hoe:** 75 dagen: twee workouts per dag (één buiten), water, dagelijks tien pagina's van een boek lezen, geen alcohol, vijf dingen opschrijven voor die dag en je dag plannen rond de trainingen. `32:49` — [[75 Hard]], [[Discipline]]
 - **Teken of schrijf op wie je wilt zijn en zet principes als dagelijkse herinnering op je telefoon.** — Principes sturen je gedrag in plaats van je gevoel van die dag. **Hoe:** Een lijst van tien geboden in je notities of telefoonherinneringen elke ochtend, zoals bij Heatons vriend Anthony. `32:19` — [[Self-reinvention]], [[Discipline]]
-- **Begin klein: 10.000 stappen of een training van 20 minuten, en bouw dat langzaam op.** — Resultaat komt van kleine winst die bij elkaar optelt, ook al duurt het lang. **Hoe:** Verhoog stap voor stap, in fitness, werk of slaap, en houd het ritme vol zonder meteen een marathon te willen. `35:21` — [[Discipline]], [[Habits]]
+- **Begin klein: 10.000 stappen of een training van 20 minuten, en bouw dat langzaam op.** — Resultaat komt van kleine winst die bij elkaar optelt, ook al duurt het lang. **Hoe:** Verhoog stap voor stap, in fitness, werk of slaap, en houd het ritme vol zonder meteen een marathon te willen. `35:21` — [[Discipline]], [[Habit]]
 - **Ruim je omgeving en sociale media op.** — Zelfs 20 seconden per dag aan zinloze verhalen kost je focus en mentaliteit. **Hoe:** Ontvolg wie je tijd en focus verspilt en volg mensen die doen wat jij wilt of die je inspireren. `1:10:10` — [[Environment]]
 - **Bereid je voor op lastige gesprekken zoals een ontslag.** — Dan kan er weinig misgaan in het gesprek en verdwijnt veel angst; elke keer wordt het minder. **Hoe:** Weet waarom je het doet, waar de ander heen kan en wat het beste is voor beiden. `55:00` — [[Anxiety]]
 - **Kies discipline boven motivatie.** — Motivatie duurt 2 minuten of een uur; discipline werkt over jaren. **Hoe:** Stap op, doe het elke dag, schrijf je regels in een instructieboek en denk niet na over motivatie. `1:24:12` — [[Discipline]], [[Motivation]]
@@ -210,7 +210,7 @@ Heaton bouwde Represent uit een tuinschuur door drie jaar onbetaald te werken, e
 - 75 Hard - Andy Frisella
 
 ## Concepten
-[[Discipline]], [[Motivation]], [[Brand DNA]], [[Founder-led CEO transition]], [[Hiring]], [[Company culture]], [[Rock bottom]], [[Self-reinvention]], [[75 Hard]], [[Environment]], [[Work-life balance]], [[Burnout]], [[Anxiety]], [[Loneliness]], [[Co-founder]], [[Direct-to-consumer]], [[Scarcity & drops]], [[Trademark]], [[Imitation]], [[Community]], [[Attachment style]], [[Mentor]], [[Quality]], [[Passion project]], [[Mission]]
+[[Discipline]], [[Motivation]], [[Brand DNA]], [[Founder-led CEO transition]], [[Hiring]], [[Company culture]], [[Rock bottom]], [[Self-reinvention]], [[75 Hard]], [[Environment]], [[Work-life balance]], [[Burnout]], [[Anxiety]], [[Loneliness]], [[Co-founder]], [[Direct-to-consumer]], [[Scarcity & drops]], [[Trademark]], [[Imitation]], [[Community]], [[Attachment style]], [[Mentoring]], [[Quality]], [[Passion project]], [[Mission]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Sociale media als je huis]] *(6 afl.)*

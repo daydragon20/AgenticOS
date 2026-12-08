@@ -22,4 +22,4 @@ afleveringen: 1
 - **Eigen stressinventarisatie (Limit)**: Maak een eerlijke lijst van alle stressoren van de vorige week → Vraag bij elke: heb ik dit nodig? → Beperk wat kan (reisroute, vrienden, junkfood, zelfopgelegde regels) → Schrap of delegeer en fase de rest uit — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `33:20`
 
 ## Verwant
-[[Parenting]], [[Four modalities of stress]], [[Status]], [[Boundaries]], [[Stress]], [[Scripts]], [[Money]], [[Attachment style]], [[Parasympathetic nervous system]], [[Journaling]], [[Social connection]], [[Scarcity vs abundance]], [[Purpose]], [[Economic growth]], [[Burnout]]
+[[Anticipation of threat]], [[Body scan]], [[Well-being]], [[Resilience]], [[Workaholism]], [[Trigger]], [[Intuition]], [[Economic growth]], [[Scripts]], [[Relationships]], [[Productivity]], [[Career change]], [[Creativity]], [[Social connection]], [[Opportunity cost]]

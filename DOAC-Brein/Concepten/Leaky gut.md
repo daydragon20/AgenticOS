@@ -21,4 +21,4 @@ afleveringen: 2
 - Alcohol veroorzaakt leaky gut: in een studie steeg lipopolysaccharide (LPS) in het bloed parallel met het bloedalcoholgehalte en daalde pas tot normaal toen alcohol op nul was. Hieruit leidt de gast af dat geen enkele hoeveelheid veilig is. ⚠️ — [[0542 - Leaky Gut Expert This Gut Mistake Leads To Cancer. The Cheap Spice That H]] `1:00:42`
 
 ## Verwant
-[[Omega-3]], [[Gut microbiome]], [[Exercise]], [[Sleep]], [[Stem cell]], [[Fatty liver]], [[Advanced glycation end products]], [[Toxins]], [[Resistant starch]], [[Inflammation]], [[Atherosclerosis]], [[Insulin resistance]], [[Vagus nerve]], [[Hyperinsulinemia]], [[Fasting]]
+[[Exercise]], [[Omega-3]], [[Sleep]], [[Gut microbiome]], [[Food]], [[Dietary fiber]], [[Vagus nerve]], [[Visceral fat]], [[Vitamin K2]], [[Small dense LDL]], [[Mindfulness]], [[Intermittent fasting]], [[Fatty liver]], [[Toxins]], [[Stem cell]]

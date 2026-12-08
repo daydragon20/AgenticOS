@@ -16,4 +16,4 @@ afleveringen: 1
 - Als je datacenters uitzet, weet je niet welke computers gecompromitteerd zijn, kun je buitenlandse computers niet wissen, en zullen mensen de datacenters toch weer aanzetten; verdedigende agents kunnen zelf met aanvallers colluderen. — [[0622 - AI Whistleblower We Haven't Trained Them To Be Good Or Ethical!]] `56:16`
 
 ## Verwant
-[[Compute]], [[AI alignment]], [[Political engagement]], [[AI race]], [[Power seeking]], [[Recursive self-improvement]], [[Existential risk]], [[Autonomous weapons]], [[Transhumanism]], [[Reward hacking]], [[Universal basic income]], [[Interpretability]], [[Superintelligence]], [[AI agent]], [[Taste]]
+[[Superintelligence]], [[Deception]], [[Mutually assured destruction]], [[Universal basic income]], [[Political engagement]], [[Distillation]], [[Taste]], [[Humanoid robot]], [[Existential risk]], [[Recursive self-improvement]], [[AI race]], [[Reward hacking]], [[Transhumanism]], [[Autonomous weapons]], [[AI alignment]]

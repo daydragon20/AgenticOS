@@ -17,4 +17,4 @@ afleveringen: 1
 - De mainstream economie onderschat hoe kritiek en fragiel onze productiesystemen zijn; een oorlog in Iran snijdt volgens de gast niet alleen in olie maar in voedsel. — [[0569 - Will Iran's War Trigger A Global Famine In 3 Months]] `21:09`
 
 ## Verwant
-[[Mutually assured destruction]], [[Fertilizer]], [[Semiconductor]], [[Cooperation and competition]], [[Liquefied natural gas]], [[Samson doctrine]], [[Capitalism]], [[Universal basic income]], [[Inequality]], [[Artificial intelligence]], [[Self-sufficiency]], [[Jevons paradox]], [[Bitcoin]], [[Seneca cliff]], [[Decapitation strike]]
+[[Biosphere]], [[Helium]], [[Bitcoin]], [[Mutually assured destruction]], [[Universal basic income]], [[Famine]], [[Artificial intelligence]], [[Samson doctrine]], [[Boom and bust cycle]], [[Self-sufficiency]], [[Narcissistic personality disorder]], [[Strait of Hormuz]], [[Semiconductor]], [[Seneca cliff]], [[Inequality]]

@@ -42,4 +42,4 @@ afleveringen: 6
 - **Waarden opstellen bij Uber**: Laat alle medewerkers stemmen over waarden → Verzamel en bewerk het signaal tot een lijst → Schrijf zelf één kernwaarde zonder crowdsourcing (do the right thing) → Reset de waarden na 4-5 jaar met een eigen standpunt van de leider — [[0557 - Why Did 9 Million Uber Drivers Just Get This Warning From Their CEO]] `1:04:22`
 
 ## Verwant
-[[Resilience]], [[Leadership]], [[Company culture]], [[Hiring]], [[Artificial intelligence]], [[Marginal gains]], [[Self-awareness]], [[Work-life balance]], [[Sales]], [[Communication]], [[Radical candor]], [[Goal setting]], [[Courage]], [[Role model]], [[Trauma & rouw]]
+[[Resilience]], [[Leadership]], [[Hiring]], [[Company culture]], [[Artificial intelligence]], [[Marginal gains]], [[Self-awareness]], [[Work-life balance]], [[Relationships]], [[Communication]], [[Sales]], [[Radical candor]], [[Goal setting]], [[Role model]], [[Emotional regulation]]

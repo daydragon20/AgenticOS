@@ -13,4 +13,4 @@ afleveringen: 1
 - **Stel de vraag 'hoe zie je jezelf terugkijken op 104-jarige leeftijd?'.** — Het is een oefening uit ACT die helpt keuzes te filteren. — [[0122 - World Leading Psychologist How To Detach From Overthinking & Anxiety Dr J]] `1:23:16`
 
 ## Verwant
-[[Habit]], [[Mental filter]], [[Safety behaviour]], [[Confidence]], [[Relationships]], [[Goals]], [[Breathing exercises]], [[Anxiety]], [[Emotion]], [[Overload]], [[Mortality]], [[Cognitive analytic therapy]], [[Self-esteem]], [[Intrusive thoughts]], [[Rules for living]]
+[[Affirmation]], [[Rules for living]], [[Intrusive thoughts]], [[Relationships]], [[Habit]], [[Mortality]], [[Confidence]], [[Core belief]], [[Values]], [[Human connection]], [[Intrinsic motivation]], [[Goals]], [[Anxiety]], [[Overload]], [[Cognitive analytic therapy]]

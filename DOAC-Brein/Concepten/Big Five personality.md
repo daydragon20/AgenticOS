@@ -21,4 +21,4 @@ afleveringen: 2
 - Emotionele stabiliteit in een partner: hoe snel keert iemand na een verstoring (geannuleerde vlucht) terug naar baseline? Het voorspelt relatieresultaten. Aanvullend: consciëntieus, matig aangenaam, matig open (te hoge openheid geeft dwalende ogen). ⚠️ — [[0541 - Chris Williamson If You Don't Fix This Now, 2026 Is Already Over!]] `1:53:30`
 
 ## Verwant
-[[First impression]], [[Lifestyle checklist in dating]], [[Seks & aantrekking]], [[Warmth and competence]], [[Extraversion]], [[Openness]], [[Lie detection]], [[Humor]], [[Loneliness]], [[Social connection]], [[Oxytocin]], [[Agreeableness]], [[Microexpression]], [[Eye contact]], [[Active listening]]
+[[Active listening]], [[Body language]], [[Microexpression]], [[Contempt]], [[Conversation hook]], [[Dopamine]], [[Loneliness]], [[Social connection]], [[Seks & aantrekking]], [[Oxytocin]], [[Eye contact]], [[Openness]], [[Conscientiousness]], [[First impression]], [[Lie detection]]

@@ -14,4 +14,4 @@ afleveringen: 1
 - Annie: de president kondigt een in oorsprong geheime operatie openlijk als militair programma aan en voegt zo Title 10 en Title 50 samen. ⚠️ — [[0560 - WW3 Threat Assessment How Trump Bombing Iran Raised the Nuclear War Threa]] `37:57`
 
 ## Verwant
-[[Uranium enrichment]], [[International law]], [[Nuclear proliferation]], [[Burden sharing]], [[Strongman multipolar world]], [[Intelligence]], [[Corroboration]], [[Autonomous weapons]], [[Proxy warfare]], [[War of attrition]], [[Strong leader vs strong arm]], [[Regime change]], [[Circular reporting]], [[Echo chamber]], [[Supply chain risk]]
+[[War of attrition]], [[Echo chamber]], [[Cognitive dissonance]], [[Strong leader vs strong arm]], [[Circular reporting]], [[Disinformation]], [[Supply chain risk]], [[Regime change]], [[Nuclear deterrence]], [[Nuclear proliferation]], [[Surveillance state]], [[Intelligence]], [[Proxy warfare]], [[Strongman multipolar world]], [[Sovereignty]]

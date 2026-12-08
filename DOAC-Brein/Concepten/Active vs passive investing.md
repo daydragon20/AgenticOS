@@ -22,4 +22,4 @@ afleveringen: 1
 - **Driestappenkader voor beleggen**: Stap 1: werk met een adviseur (hands-off, maar kosten van bijvoorbeeld 1,5 procent per jaar) → Stap 2: wees een passieve belegger in een indexfonds zoals de S&P 500 (circa 10 procent per jaar) → Stap 3: wees een actieve belegger die zelf onderzoekt (vastgoed of individuele bedrijven) voor meer risico en potentieel meer rendement — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]] `10:57`
 
 ## Verwant
-[[Compound interest]], [[Risk-adjusted return]], [[Cryptocurrency]], [[Inflation]], [[Diversification]], [[Financial independence]], [[Real estate]], [[Bankruptcy]], [[Passive income]], [[Currency debasement]], [[Index fund]], [[Leverage]], [[Mortgage]], [[Sales]], [[Delayed gratification]]
+[[Debt payoff]], [[Bitcoin]], [[Inflation]], [[Mortgage]], [[Expense tracking]], [[Real estate]], [[Dollar cost averaging]], [[Risk-adjusted return]], [[Bankruptcy]], [[Compound interest]], [[Cryptocurrency]], [[Drawdown]], [[Currency debasement]], [[Leverage]], [[Passive income]]

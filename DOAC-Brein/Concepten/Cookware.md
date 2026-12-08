@@ -21,4 +21,4 @@ afleveringen: 1
 - **Eerste stappen om giftige blootstelling te verminderen (goedkoop)**: Filter je water (check waterrapport/EWG, kies filter dat fluoride verwijdert) → Schrap geurproducten (parfum, deodorant met fragrance, luchtverfrissers, wasverzachter) → Kook thuis met onbewerkt voedsel in roestvrij staal of gietijzer → Verhit niets in plastic → Ventileer, houd schoenen aan de deur en stof regelmatig af — [[0405 - No.1 Toxicologist Stop Using Scented Candles! These Products Were Making]] `1:12:53`
 
 ## Verwant
-[[Habit]], [[Microplastics]], [[Precautionary principle]], [[Stress]], [[Transgenerational toxicity]], [[Non-monotonic dose response]], [[Fragrance]], [[Allergy]], [[PFAS]], [[Carcinogen]], [[Glutathione]], [[Diet]], [[Vaping]], [[Matcha]], [[Mitochondria]]
+[[Brain]], [[Environmental justice]], [[Habit]], [[Exercise]], [[Indoor air quality]], [[Fragrance]], [[Mitochondria]], [[Fertility]], [[Oxidative stress]], [[Transgenerational toxicity]], [[Epigenetics]], [[Non-monotonic dose response]], [[Cosmetics]], [[Diet]], [[Water filtration]]

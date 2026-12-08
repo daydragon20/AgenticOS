@@ -117,4 +117,4 @@ afleveringen: 17
 - **Een podcast laten groeien**: Kies een vaste dag en tijd en publiceer elke week zonder uitzondering. → Haal gasten binnen die hun eigen publiek meebrengen. → Zorg voor zichtbaarheid buiten de podcast-apps, zoals YouTube, sociale netwerken en clips. → Bewaak de kwaliteit; publiceer niets dat onder je standaard zit. — [[0094 - How I Make $1.2 Million A Year From This Podcast]] `05:10`
 
 ## Verwant
-[[Resilience]], [[Authenticity]], [[Motivation]], [[Self-awareness]], [[Purpose]], [[Anxiety]], [[Intrinsic motivation]], [[Leadership]], [[Relationships]], [[Social media]], [[Community]], [[Habit]], [[Grief]], [[Imposter syndrome]], [[Burnout]]
+[[Resilience]], [[Authenticity]], [[Motivation]], [[Self-awareness]], [[Intrinsic motivation]], [[Anxiety]], [[Purpose]], [[Relationships]], [[Habit]], [[Leadership]], [[Imposter syndrome]], [[Social media]], [[Community]], [[Grief]], [[Insecurity]]

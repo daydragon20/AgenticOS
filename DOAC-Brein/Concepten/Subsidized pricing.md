@@ -18,4 +18,4 @@ afleveringen: 1
 - Steven noemt de adoptiesnelheid: 100 miljoen gebruikers in 60 dagen voor ChatGPT, en meer dan 60% van de Amerikaanse volwassenen binnen drie jaar; Zitron antwoordt dat dit gesubsidieerd en geduwd gebruik is. ⚠️ — [[0610 - The Man Who Calls BS On AI AI Is The World’s Greatest SCAM, And They All]] `38:21`
 
 ## Verwant
-[[Autonomous vehicle]], [[Rot-com bubble]], [[Hallucination]], [[Annualized run rate]], [[Dot-com bubble]], [[Data center]], [[Generative AI]], [[Token]], [[Capital expenditure]], [[Circular financing]], [[Relationships]], [[Venture capital]], [[GPU]], [[Open source]], [[Job displacement]]
+[[Innovator's dilemma]], [[Capital expenditure]], [[Relationships]], [[Critical thinking]], [[Dot-com bubble]], [[GPU]], [[Data center]], [[AI bubble]], [[Hallucination]], [[Venture capital]], [[Circular financing]], [[Autonomous vehicles]], [[Job displacement]], [[Annualized run rate]], [[Rot-com bubble]]

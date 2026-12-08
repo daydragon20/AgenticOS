@@ -21,4 +21,4 @@ afleveringen: 2
 - Zonder kunstmest kan de wereld hooguit twee miljard van de acht miljard mensen voeden (hij verwijst naar Steve Keen); robots en AI lossen dat niet op omdat voedsel uit de grond moet komen. ⚠️ — [[0578 - WW3 Expert This Could Trigger Global Starvation]] `01:39:13`
 
 ## Verwant
-[[Strait of Hormuz]], [[Energy and GDP]], [[Mutually assured destruction]], [[Semiconductor]], [[Cooperation and competition]], [[Liquefied natural gas]], [[Samson doctrine]], [[Capitalism]], [[Universal basic income]], [[Inequality]], [[Artificial intelligence]], [[Self-sufficiency]], [[Jevons paradox]], [[Bitcoin]], [[Seneca cliff]]
+[[Strait of Hormuz]], [[Biosphere]], [[Helium]], [[Bitcoin]], [[Mutually assured destruction]], [[Universal basic income]], [[Famine]], [[Artificial intelligence]], [[Samson doctrine]], [[Boom and bust cycle]], [[Self-sufficiency]], [[Narcissistic personality disorder]], [[Semiconductor]], [[Seneca cliff]], [[Inequality]]

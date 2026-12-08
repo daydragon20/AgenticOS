@@ -10,7 +10,7 @@ themas:
   - "[[Sport & topprestatie]]"
 concepten:
   - "[[Consistency]]"
-  - "[[Decision-making]]"
+  - "[[Decision making]]"
   - "[[One degree of change]]"
   - "[[Strengths]]"
   - "[[Reframing]]"
@@ -47,7 +47,7 @@ Zes fragmenten, één lijn: je prestaties en je welzijn hangen af van hoe je den
 - 'Volg je passie' kan schadelijk zijn: het veronderstelt één enkele passie die je kunt ontdekken als een paaseitje en die daarna eeuwig geluk geeft. Een van de gasten beaamt dat passie wel een vermenigvuldiger van menselijk potentieel kan zijn, maar maakt onderscheid tussen vreugde (in het moment) en geluk (waar we ons continu naartoe bewegen). `01:02` — [[Happiness equation]], [[Self-awareness]]
 - Optimale prestaties vragen een bepaalde gemoedstoestand (passie, rust, enthousiasme, plezier); je moet jezelf leren kennen en terugwerken naar wat jou in die staat brengt. Consistentie van geest geeft consistentie van spel. `02:35` — [[Consistency]], [[Performance]]
 - Steven verloor elk jaar na de zomer zijn motivatie voor de sportschool omdat zijn 'waarom' (er goed uitzien voor de zomer) verdween, zoals een anker dat loskomt. `03:37` — [[Consistency]], [[Motivation]]
-- Consistentie van geest komt uit inzicht in de kwaliteit van je beslissingsproces. Een goede beslissing kan een slechte uitkomst hebben en andersom; wie beslissingen aan uitkomsten meet, verwart geluk met genialiteit. `04:09` — [[Decision-making]], [[Consistency]]
+- Consistentie van geest komt uit inzicht in de kwaliteit van je beslissingsproces. Een goede beslissing kan een slechte uitkomst hebben en andersom; wie beslissingen aan uitkomsten meet, verwart geluk met genialiteit. `04:09` — [[Decision making]], [[Consistency]]
 - Zes sporters die nummer 1 van de wereld werden, hadden gemeen dat ze nooit grote veranderingen maakten maar kleine: een graad verschil tussen twee parallelle lijnen wordt na verloop van tijd enorm. Doe iets iets meer en consistenter. `05:40` — [[One degree of change]], [[Consistency]]
 - Superprestaties ontstaan vaker door sterke punten uit te bouwen dan door zwakke punten te repareren; teams hebben hun sterkte verzwakt door te proberen een zwakte te versterken. `06:11` ⚠️ *betwist* — [[Strengths]]
 - Steven waardeerde intensiteit boven consistentie (twee keer per dag sporten, uithongeren) en dat was onhoudbaar; consistentie kwam met realisme en perspectief, zoals dat een gemiste dag niet uitmaakt. `07:12` — [[Consistency]], [[Perspective]]
@@ -84,7 +84,7 @@ Zes fragmenten, één lijn: je prestaties en je welzijn hangen af van hoe je den
 
 ## Concreet advies
 - **Leer jezelf kennen en bouw terug naar de gemoedstoestand waarin je het best presteert.** — Consistentie van geest geeft consistentie van prestatie. **Hoe:** Ga na of dat passie, rust, enthousiasme of plezier is en welke bouwstenen je daarin brengen; zo word je consistenter. `02:35` — [[Consistency]], [[Self-awareness]]
-- **Beoordeel je beslissingen op het proces waarmee je ze nam, niet op de uitkomst.** — Uitkomsten zijn deels geluk; zo houd je meer controle. **Hoe:** Ga terug naar hoe je koos: hoeveel gewicht gaf je aan bewijs, vooroordeel, mening? Pas die logica consistent toe. `04:39` — [[Decision-making]]
+- **Beoordeel je beslissingen op het proces waarmee je ze nam, niet op de uitkomst.** — Uitkomsten zijn deels geluk; zo houd je meer controle. **Hoe:** Ga terug naar hoe je koos: hoeveel gewicht gaf je aan bewijs, vooroordeel, mening? Pas die logica consistent toe. `04:39` — [[Decision making]]
 - **Maak kleine veranderingen in plaats van een drastische omslag.** — Een kleine hoekverschuiving wordt na verloop van tijd een groot verschil. **Hoe:** Doe iets iets meer of iets consistenter dan nu; denk aan een graad verschuiving. `05:40` — [[One degree of change]]
 - **Bouw je sterke punten uit in plaats van je zwakke te repareren.** — Zwakheden versterken kan de sterkte verzwakken. **Hoe:** Begrijp wat er goed aan je is en doe dat meer. `06:11` — [[Strengths]]
 - **Kies realistische consistentie boven intensiteit.** — Intensiteit is niet vol te houden. **Hoe:** Als je een sportdag mist, geef jezelf perspectief: het geeft niet. Niet uithongeren of twee keer per dag sporten. `07:12` — [[Consistency]], [[Perspective]]
@@ -194,7 +194,7 @@ Zes fragmenten, één lijn: je prestaties en je welzijn hangen af van hoe je den
 > Consistency of mind gives you consistency of play.
 
 ## Concepten
-[[Consistency]], [[Decision-making]], [[One degree of change]], [[Strengths]], [[Reframing]], [[Perspective]], [[Failure]], [[Vulnerability]], [[Growth mindset]], [[Fixed mindset]], [[Self-esteem]], [[Resilience]], [[Praise]], [[Visualization]], [[Chimp model]], [[Grief]], [[Rebound relationship]], [[Happiness equation]], [[Expectations]], [[Neuroplasticity]], [[Radical acceptance]], [[Personal responsibility]], [[Therapy]]
+[[Consistency]], [[Decision making]], [[One degree of change]], [[Strengths]], [[Reframing]], [[Perspective]], [[Failure]], [[Vulnerability]], [[Growth mindset]], [[Fixed mindset]], [[Self-esteem]], [[Resilience]], [[Praise]], [[Visualization]], [[Chimp model]], [[Grief]], [[Rebound relationship]], [[Happiness equation]], [[Expectations]], [[Neuroplasticity]], [[Radical acceptance]], [[Personal responsibility]], [[Therapy]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Bouwen op je sterktes]] *(5 afl.)*

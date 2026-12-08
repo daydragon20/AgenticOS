@@ -12,7 +12,7 @@ concepten:
   - "[[Attention]]"
   - "[[Attention crisis]]"
   - "[[Flow state]]"
-  - "[[Pre-commitment]]"
+  - "[[Precommitment]]"
   - "[[Task switching]]"
   - "[[Surveillance capitalism]]"
   - "[[Attention economy]]"
@@ -85,9 +85,9 @@ Hari stelt dat we een echte aandachtscrisis hebben, die niet komt door persoonli
 - Kinderen spelen nog maar zelden buiten zonder toezicht; spel is hoe kinderen leren aandacht te besteden, en beweging verhoogt aandacht. `1:25:22` — [[Play]], [[Exercise]]
 
 ## Concreet advies
-- **Gebruik pre-commitment: bind jezelf vooraf aan telefoonvrije tijd en leg je plan hardop uit.** — Het uitspreken van je doel maakt het waarschijnlijker dat je het haalt, en vooraf kiezen is makkelijker dan wilskracht op het moment zelf. **Hoe:** Spreek met je partner af dat de telefoons een bepaalde tijd weggaan (bijvoorbeeld zeven uur); koop verleidingen niet in huis (zoals Pringles) en vertel anderen je plan. `20:10` — [[Pre-commitment]]
-- **Koop een plastic kluis met tijdslot (een zogeheten "case safe") voor je telefoon.** — Je kunt in bed niet meer checken wat je vergeten was; Hari zegt dat zijn slaap hierdoor sterk verbeterde. **Hoe:** Leg je telefoon een uur voor het slapen in de kluis; het slot is instelbaar van vijf minuten tot een week. Bij nood kun je de kluis breken, maar dan koop je een nieuwe. `47:09` — [[Pre-commitment]], [[Sleep]]
-- **Haal je telefoon uit de slaapkamer en uit het bed.** — Slaap is cruciaal voor aandacht; een telefoon naast het bed veroorzaakt gedoe en slechter slapen. **Hoe:** Stephen en zijn vriendin hebben de regel dat er geen devices in de slaapkamer komen. `19:10` — [[Sleep]], [[Pre-commitment]]
+- **Gebruik pre-commitment: bind jezelf vooraf aan telefoonvrije tijd en leg je plan hardop uit.** — Het uitspreken van je doel maakt het waarschijnlijker dat je het haalt, en vooraf kiezen is makkelijker dan wilskracht op het moment zelf. **Hoe:** Spreek met je partner af dat de telefoons een bepaalde tijd weggaan (bijvoorbeeld zeven uur); koop verleidingen niet in huis (zoals Pringles) en vertel anderen je plan. `20:10` — [[Precommitment]]
+- **Koop een plastic kluis met tijdslot (een zogeheten "case safe") voor je telefoon.** — Je kunt in bed niet meer checken wat je vergeten was; Hari zegt dat zijn slaap hierdoor sterk verbeterde. **Hoe:** Leg je telefoon een uur voor het slapen in de kluis; het slot is instelbaar van vijf minuten tot een week. Bij nood kun je de kluis breken, maar dan koop je een nieuwe. `47:09` — [[Precommitment]], [[Sleep]]
+- **Haal je telefoon uit de slaapkamer en uit het bed.** — Slaap is cruciaal voor aandacht; een telefoon naast het bed veroorzaakt gedoe en slechter slapen. **Hoe:** Stephen en zijn vriendin hebben de regel dat er geen devices in de slaapkamer komen. `19:10` — [[Sleep]], [[Precommitment]]
 - **Kies voor flow één duidelijk doel dat zinvol voor je is en net boven je huidige kunnen ligt.** — Dit vergroot sterk de kans om in flow te komen, de diepste vorm van aandacht (Csikszentmihalyi). **Hoe:** Een doel tegelijk; kies iets wat jou echt iets zegt (voor Hari schrijven); maak het iets moeilijker dan de vorige keer, niet overweldigend. Voorkom onderbrekingen. `34:34` — [[Flow state]]
 - **Voorkom onderbrekingen tijdens belangrijk werk.** — Onderbreking kost 23 minuten herstel, geeft meer fouten en verlaagt de IQ-prestaties. **Hoe:** Voorbeeld uit het Nieuw-Zeelandse bedrijf: een vlaggetje op je bureau dat zegt dat je niet gestoord wilt worden. `50:14` — [[Task switching]], [[Flow state]]
 - **Lees boeken op papier in plaats van op een scherm als je iets wilt begrijpen en onthouden.** — Lezen op een scherm geeft minder begrip en geheugen, en boeken trainen aandacht en empathie. **Hoe:** Kies een fysiek boek; lees lineair en neem de tijd. `54:52` — [[Reading]], [[Screen inferiority]]
@@ -110,13 +110,13 @@ Hari stelt dat we een echte aandachtscrisis hebben, die niet komt door persoonli
 2. Leg je telefoon een uur voor het slapen in de kluis
 3. Stel het slot in tussen vijf minuten en een week
 4. Ga slapen zonder de mogelijkheid om te checken
-[[Pre-commitment]], [[Sleep]]
+[[Precommitment]], [[Sleep]]
 ### Pre-commitment tegen verleiding `20:41`
 1. Bepaal wat je later zou kunnen verprutsen
 2. Haal de verleiding uit je omgeving (niet kopen)
 3. Zeg je doel hardop tegen anderen
 4. Spreek vaste tijdsblokken af, zoals telefoons zeven uur weg
-[[Pre-commitment]]
+[[Precommitment]]
 
 ## Cijfers & studies
 - Amerikaanse studenten richten zich volgens een studie gemiddeld nog 65 seconden op één ding. `03:11` ⚠️
@@ -205,7 +205,7 @@ Hari stelt dat we een echte aandachtscrisis hebben, die niet komt door persoonli
 - Lost Connections - Johann Hari
 
 ## Concepten
-[[Attention]], [[Attention crisis]], [[Flow state]], [[Pre-commitment]], [[Task switching]], [[Surveillance capitalism]], [[Attention economy]], [[Social media]], [[Algorithm]], [[Negativity bias]], [[Sleep]], [[Local sleep]], [[Four-day work week]], [[Reading]], [[Screen inferiority]], [[Nutrition]], [[Ultra-processed food]], [[Play]], [[Exercise]], [[Business model]], [[Mindfulness]], [[Collective action]], [[Anger]]
+[[Attention]], [[Attention crisis]], [[Flow state]], [[Precommitment]], [[Task switching]], [[Surveillance capitalism]], [[Attention economy]], [[Social media]], [[Algorithm]], [[Negativity bias]], [[Sleep]], [[Local sleep]], [[Four-day work week]], [[Reading]], [[Screen inferiority]], [[Nutrition]], [[Ultra-processed food]], [[Play]], [[Exercise]], [[Business model]], [[Mindfulness]], [[Collective action]], [[Anger]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Telefoon buiten de slaapkamer]] *(7 afl.)*

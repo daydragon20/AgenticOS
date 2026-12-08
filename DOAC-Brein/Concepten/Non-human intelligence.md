@@ -17,4 +17,4 @@ afleveringen: 1
 - Het meest overtuigend voor Puthoff is de technologie: zo geavanceerd dat hij vrijwel zeker is dat noch de VS noch tegenstanders het gemaakt hebben, dus moet iemand met veel meer natuurkundekennis het hebben ontwikkeld. ⚠️ — [[0580 - UFO Roundtable CIA Physicist Proves Aliens Exist]] `56:32`
 
 ## Verwant
-[[Imagination failure]], [[Legacy program]], [[Reverse engineering]], [[Transmedium travel]], [[Disclosure]], [[Quantum entanglement]], [[Fermi paradox]], [[Stargate project]], [[Remote viewing]], [[Eyewitness testimony]], [[Whistleblower]], [[Warp drive]], [[General relativity]], [[UAP]], [[Stigma]]
+[[Warp drive]], [[Stigma]], [[Disclosure]], [[Stargate project]], [[Spirituality]], [[Government secrecy]], [[Reverse engineering]], [[Eyewitness testimony]], [[UAP]], [[Imagination failure]], [[Consciousness]], [[Legacy program]], [[Fermi paradox]], [[Quantum entanglement]], [[Remote viewing]]

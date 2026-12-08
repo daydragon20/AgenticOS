@@ -20,4 +20,4 @@ afleveringen: 1
 - **Verandering in volgorde: state, story, strategy**: Zet jezelf in een sterke toestand → Herschrijf het verhaal dat je tegenhoudt → Kies daarna de strategie → Zoek hefboom zodat verandering een must is en conditioneer het — [[0546 - Tony Robbins No One Is Ready For What's Coming! Why The Next Decade Will]] `47:20`
 
 ## Verwant
-[[Compound interest]], [[Asymmetric risk-reward]], [[Hunger]], [[Meaning]], [[Ray Dalio]], [[Habituation]], [[Discipline]], [[Mission]], [[Significance]], [[Diversification]], [[Reskilling]], [[Fulfillment]], [[Leadership]], [[Journaling]], [[Ownership mindset]]
+[[Hunger]], [[Microlearning]], [[Resilience]], [[Seasons of life]], [[Private equity]], [[Ray Dalio]], [[Hiring]], [[Learning]], [[Cold exposure]], [[Commitment]], [[Six human needs]], [[Significance]], [[Mission]], [[Creativity]], [[Spaced repetition]]

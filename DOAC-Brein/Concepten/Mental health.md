@@ -308,4 +308,4 @@ afleveringen: 77
 - **Vier fundamenten van een gezond leven**: Voeding: wat je in je lichaam stopt → Beweging: hoe je je lichaam beweegt → Geest: een praktijk ontwikkelen die bij je past → Slaap: ervoor zorgen dat het klopt — [[0117 - Calm App Founder From $0 To $2 Billion By Making The World Meditate Micha]] `01:14:45`
 
 ## Verwant
-[[Resilience]], [[Parenting]], [[Leadership]], [[Social media]], [[Purpose]], [[Relationships]], [[Happiness]], [[Grief]], [[Work-life balance]], [[Anxiety]], [[Authenticity]], [[Communication]], [[Trauma]], [[Imposter syndrome]], [[Entrepreneurship]]
+[[Resilience]], [[Parenting]], [[Relationships]], [[Leadership]], [[Social media]], [[Purpose]], [[Happiness]], [[Creativity]], [[Grief]], [[Work-life balance]], [[Anxiety]], [[Communication]], [[Authenticity]], [[Trauma]], [[Imposter syndrome]]

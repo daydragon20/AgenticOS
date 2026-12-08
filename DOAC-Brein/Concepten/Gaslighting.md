@@ -56,4 +56,4 @@ afleveringen: 10
 - **De vijf fasen van een honeypot-operatie**: Verzamel informatie over het doelwit: wat doet hij, waar komt hij, met wie praat hij. → Love bombing: oprechte complimenten over prestaties, delen van overeenkomsten, kleine gunst vragen. → Information control: zijn kring en agenda in kaart brengen en op dezelfde plekken verschijnen. → Emotionele afhankelijkheid: hem laten voelen dat hij met jou zijn beste versie is. → Isolatie: indirect de mensen met invloed op hem weghalen, en gaslighting: hem laten twijfelen aan zichzelf. — [[0633 - How Did Jensen Huang Fall For A Chinese Spy]] `22:54`
 
 ## Verwant
-[[Communication]], [[Narcissism]], [[Parenting]], [[Leadership]], [[Authenticity]], [[Trauma]], [[Gratitude]], [[Boundaries]], [[Manipulation]], [[Grief]], [[Trust]], [[Twelve-step program]], [[Meaning]], [[Surrender]], [[Social media]]
+[[Communication]], [[Narcissism]], [[Parenting]], [[Leadership]], [[Gratitude]], [[Trauma]], [[Authenticity]], [[Boundaries]], [[Manipulation]], [[Grief]], [[Trust]], [[Exercise]], [[Surrender]], [[Shame]], [[Social media]]

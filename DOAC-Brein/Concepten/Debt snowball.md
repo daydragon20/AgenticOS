@@ -19,4 +19,4 @@ afleveringen: 1
 - **DOLP schuldenafbouw**: Schrijf alle creditcards op met bedrag en rente, van klein naar groot → Zet op elke kaart een automatisch minimum → Zet alle extra geld op de kleinste kaart → Sluit de afbetaalde kaart niet maar gebruik hem niet meer → Ga door naar de volgende kleinste kaart → Onderhandel daarna over lagere rente of bel de uitgever voor een programma met stopgezette rente → Vier het niet met de creditcard — [[0550 - Early Retirement Expert A House Vs Stocks, Here's The Truth!]] `56:26`
 
 ## Verwant
-[[Compound interest]], [[Estate planning]], [[Pay yourself first]], [[Automatic investing]], [[Latte factor]], [[Lifestyle creep]], [[Subscription]], [[Dream account]], [[Forced savings]], [[Index fund]], [[Emergency fund]], [[Prenuptial agreement]], [[Asset allocation]], [[Leverage]], [[Target date fund]]
+[[Estate planning]], [[Subscription]], [[Mortgage]], [[Debt]], [[Retirement account]], [[Automatic investing]], [[Financial literacy]], [[Compound interest]], [[Latte factor]], [[Leverage]], [[Asset allocation]], [[Forced savings]], [[Social Security]], [[Pay yourself first]], [[Target date fund]]

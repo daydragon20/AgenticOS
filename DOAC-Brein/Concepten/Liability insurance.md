@@ -16,4 +16,4 @@ afleveringen: 1
 - Een verplichte aansprakelijkheidsverzekering geeft een derde partij een belang om risico eerlijk te schatten (te hoog prijzen verliest klanten, te laag kost geld bij rechtszaken) en prikkelt bedrijven tot veiligheid. — [[0538 - Creator of AI We Have 2 Years Before Everything Changes! These Jobs Won't]] `1:12:14`
 
 ## Verwant
-[[Sycophancy]], [[Precautionary principle]], [[AI alignment]], [[Robotics]], [[Job automation]], [[AI therapy]], [[Public opinion]], [[Mirror life]], [[Cognitive bias]], [[AI regulation]], [[LawZero]], [[CBRN risk]], [[Self-preservation]], [[Superintelligence]], [[Race dynamics]]
+[[Superintelligence]], [[Race dynamics]], [[Concentration of power]], [[AI regulation]], [[LawZero]], [[CBRN risk]], [[Mirror life]], [[Public opinion]], [[Emotional attachment to AI]], [[AI therapy]], [[Human connection]], [[Sycophancy]], [[Chain of thought]], [[AI alignment]], [[AI safety]]

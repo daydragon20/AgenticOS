@@ -31,4 +31,4 @@ afleveringen: 3
 - **Positief afsluiten (but luckily)**: Merk een negatieve gedachte of zin op. → Sluit af met 'maar gelukkig...'. → Bedenk iets positiefs dat erbij past. → Herhaal enkele weken tot het vanzelf gaat. — [[0210 - Davina McCall “I was doing cocaine with my mum at 15!”]] `13:27`
 
 ## Verwant
-[[Purpose]], [[Addiction]], [[Happiness]], [[Psychedelics]], [[Inflation]], [[Psilocybin]], [[Ibogaine]], [[Work-life balance]], [[Scaling]], [[Risk and return]], [[Visualization]], [[Rejuvenation]], [[Nature]], [[Aging]], [[Social media]]
+[[Purpose]], [[Addiction]], [[Happiness]], [[Nature]], [[Visualization]], [[Longevity]], [[Bitcoin]], [[Inflation]], [[Personal responsibility]], [[Work-life balance]], [[Community]], [[Self-knowledge]], [[Spirituality]], [[Rejuvenation]], [[Law of attraction]]

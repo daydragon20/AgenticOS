@@ -22,4 +22,4 @@ afleveringen: 2
 - Zitron: de echte regulering nu is compute afknijpen en mensen aansprakelijk stellen voor 'felony hacking'; als de industrie vertraagt is er het probleem van 1,3 biljoen dollar aan compute-verplichtingen, dat in het gesprek niet aan bod kwam. — [[0616 - Are We Racing Toward Human Extinction The AI Scientists Who Say We Must S]] `2:18:52`
 
 ## Verwant
-[[AI alignment]], [[Narrow AI]], [[Recursive self-improvement]], [[Sycophancy]], [[Artificial general intelligence]], [[AI psychosis]], [[Meaning]], [[AI race]], [[AI companion]], [[Montreal Protocol]], [[Whistleblower protection]], [[Inevitability]], [[Attention economy]], [[Social media]], [[Universal basic income]]
+[[Narrow AI]], [[Recursive self-improvement]], [[AI alignment]], [[Whistleblower protection]], [[Attention economy]], [[AI psychosis]], [[AI companions]], [[Cognitive dissonance]], [[Inevitability]], [[Universal basic income]], [[Montreal Protocol]], [[Artificial general intelligence]], [[Sycophancy]], [[Job displacement]], [[Humane technology]]

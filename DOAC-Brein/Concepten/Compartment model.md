@@ -19,4 +19,4 @@ afleveringen: 1
 - **Driehoek denken-voelen-doen**: Schrijf op wat je denkt over een onderwerp. → Schrijf op wat je erbij voelt. → Schrijf op wat je daadwerkelijk doet. → Zoek de tegenstrijdigheid tussen die drie. → Pas een van de drie aan of benoem eerlijk dat het compartiment 2 is. — [[0144 - Happiness Expert Returns Retrain Your Brain For Maximum Happiness Mo Gawd]] `52:18`
 
 ## Verwant
-[[Meditation]], [[Dating market]], [[Money]], [[Conditioning]], [[Self-love]], [[Paradoxical thinking]], [[Self-awareness]], [[Negativity bias]], [[Observation]], [[Attachment]], [[Intelligence]], [[Work-life balance]], [[Seasons of life]], [[Relationships]], [[Awareness]]
+[[Attachment]], [[Dating market]], [[Awareness]], [[Seasons of life]], [[Paradoxical thinking]], [[Safety]], [[Flow]], [[Relationships]], [[Work-life balance]], [[Mindset]], [[Observation]], [[Be-Learn-Do]], [[Neuroplasticity]], [[Meditation]], [[Negativity bias]]

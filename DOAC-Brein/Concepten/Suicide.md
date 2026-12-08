@@ -57,4 +57,4 @@ afleveringen: 14
 - Mannen hebben vaak alleen een romantische partner om op terug te vallen en voelen zich bij het delen van worsteling ontmanteld; meer dan driekwart van de zelfmoorden komt van mannen (75% in het VK; in de VS 77% richting 80%, vier op vijf). ⚠️ — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `2:00:29`
 
 ## Verwant
-[[Resilience]], [[Grief]], [[Mental health]], [[Masculinity]], [[Social media]], [[Authenticity]], [[Trauma]], [[Therapy]], [[Addiction]], [[Loneliness]], [[Relationships]], [[Motivation]], [[Purpose]], [[Parenting]], [[Happiness]]
+[[Resilience]], [[Grief]], [[Mental health]], [[Masculinity]], [[Relationships]], [[Social media]], [[Authenticity]], [[Therapy]], [[Trauma]], [[Career]], [[Addiction]], [[Loneliness]], [[Parenting]], [[Motivation]], [[Happiness]]

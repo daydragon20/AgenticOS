@@ -31,7 +31,7 @@ concepten:
   - "[[Estrogen]]"
   - "[[Boundaries]]"
   - "[[Narcissism]]"
-  - "[[Drive]]"
+  - "[[Drives]]"
   - "[[Habit]]"
   - "[[Therapy]]"
   - "[[Responsibility]]"
@@ -64,8 +64,8 @@ Mel Robbins zegt dat motivatie waardeloos is en dat verandering begint met een b
 - Er zijn twee wegen: therapie om denkpatronen te veranderen, of gedrag-eerst de keten omkeren; combineren kan. `30:21` — [[Therapy]], [[Behavior first approach]]
 - Ongeveer 99% van de mensen weet hoe ze zich zouden moeten gedragen; gedrag wordt niet met het brein bepaald maar met de sensatie in het lichaam. `31:56` ⚠️ *betwist* — [[Emotion]], [[Habit]]
 - Je hoeft dingen nooit leuk te vinden om ze te doen; Robbins haat opstaan, afwas en sporten en doet het toch, als dagelijkse dans met zichzelf. `33:28` — [[Habit]], [[Discipline]]
-- Gedreven of gesleept worden is het verschil tussen controle hebben en niet; veel drive komt uit de wens gezien en geliefd te worden of voor iets weg te rennen. `35:04` — [[Drive]], [[Trauma]]
-- Een existentiële crisis na het behalen van doelen (geld, sixpack, auto) wijst erop dat je gesleept werd; dat besef laat je intrinsieke drijfveren zien. `37:45` — [[Drive]], [[Goal setting]]
+- Gedreven of gesleept worden is het verschil tussen controle hebben en niet; veel drive komt uit de wens gezien en geliefd te worden of voor iets weg te rennen. `35:04` — [[Drives]], [[Trauma]]
+- Een existentiële crisis na het behalen van doelen (geld, sixpack, auto) wijst erop dat je gesleept werd; dat besef laat je intrinsieke drijfveren zien. `37:45` — [[Drives]], [[Goal setting]]
 - Veel beslissingen komen voort uit onbewuste conditionering: bezig zijn, drinken of najagen uit zelfhaat; wie het zenuwstelsel kalmeert krijgt meer controle. `38:15` — [[Nervous system]], [[Trauma]]
 - Je verspilt enorm veel energie met pogingen anderen te controleren; de snelste manier om je leven te sturen is stoppen anderen te willen sturen. `40:19` — [[Let Them theory]], [[Control]]
 - Verwachtingen over anderen veroorzaken onnodig lijden; 'let them' snijdt dat koord door. `46:03` — [[Let Them theory]], [[Expectations]]
@@ -206,7 +206,7 @@ Mel Robbins zegt dat motivatie waardeloos is en dat verandering begint met een b
 > I think motivation is garbage.
 
 ## Concepten
-[[Let Them theory]], [[Inner compass]], [[Motivation]], [[Behavior first approach]], [[Emotion]], [[Self-talk]], [[Trauma]], [[Nervous system]], [[Hope]], [[Rock bottom]], [[Jealousy]], [[Dreams]], [[Goal setting]], [[Temporal landmark]], [[ADHD]], [[Executive function]], [[Anxiety]], [[Menopause]], [[Estrogen]], [[Boundaries]], [[Narcissism]], [[Drive]], [[Habit]], [[Therapy]], [[Responsibility]], [[Identity]]
+[[Let Them theory]], [[Inner compass]], [[Motivation]], [[Behavior first approach]], [[Emotion]], [[Self-talk]], [[Trauma]], [[Nervous system]], [[Hope]], [[Rock bottom]], [[Jealousy]], [[Dreams]], [[Goal setting]], [[Temporal landmark]], [[ADHD]], [[Executive function]], [[Anxiety]], [[Menopause]], [[Estrogen]], [[Boundaries]], [[Narcissism]], [[Drives]], [[Habit]], [[Therapy]], [[Responsibility]], [[Identity]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Omgaan met ADHD]] *(10 afl.)*

@@ -13,4 +13,4 @@ afleveringen: 1
 - Virtue-dominance-spelen zoals cancelcultuur en historisch de nazi's en het sovjetcommunisme zijn het gevaarlijkst; ze nemen toe wanneer successpelen moeilijker worden (onbetaalbare huizen, studieschuld, werkloosheid onder afgestudeerden). ⚠️ — [[0167 - The More Successful You Are The Longer You’ll Live Will Storr]] `58:54`
 
 ## Verwant
-[[Parenting]], [[Status]], [[Career]], [[Copy flatter conform]], [[Status game]], [[Leadership]], [[Inner critic]], [[Competition]], [[Loneliness]], [[Social connection]], [[Self-acceptance]], [[Personality]], [[Storytelling]], [[Male suicide]], [[Neoliberalism]]
+[[Copy flatter conform]], [[Individualism]], [[Personality]], [[Storytelling]], [[Rivalry]], [[Male suicide]], [[Genetics]], [[Marketing]], [[Inner critic]], [[Neoliberalism]], [[Habit]], [[Loneliness]], [[Creativity]], [[Social connection]], [[Spirituality]]

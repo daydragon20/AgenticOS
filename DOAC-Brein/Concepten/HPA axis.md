@@ -13,4 +13,4 @@ afleveringen: 1
 - De HPA-as (hypothalamus, hypofyse, bijnieren) is de snelweg van de stressrespons. Bij chronische stress gaat de amygdala niet uit en blijven hormonen zoals cortisol hoog, met allerlei schade. — [[0316 - The Mental Health Doctor “Sitting Is Increasing Your Anxiety!”, Your Phon]] `29:44`
 
 ## Verwant
-[[Multitasking]], [[Emotional eating]], [[Therapeutic presence]], [[Stress]], [[Self-efficacy]], [[Parasympathetic nervous system]], [[Delayed stress reaction]], [[Loneliness]], [[Expressive writing]], [[Brain drain]], [[Burnout]], [[Gut-brain axis]], [[Fight or flight]], [[Amygdala]], [[Media diet]]
+[[Fight or flight]], [[Microbiome]], [[Diaphragmatic breathing]], [[Resilience]], [[Media diet]], [[Time blocking]], [[Loneliness]], [[Exercise]], [[MOST goal]], [[Prefrontal cortex]], [[Hustle culture]], [[Cortisol]], [[Brain drain]], [[Parasympathetic nervous system]], [[Resilience rule of two]]

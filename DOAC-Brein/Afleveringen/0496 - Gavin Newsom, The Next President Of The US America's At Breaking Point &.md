@@ -18,7 +18,7 @@ concepten:
   - "[[Glass box vs black box]]"
   - "[[Masculinity crisis]]"
   - "[[Loneliness]]"
-  - "[[Purpose and meaning]]"
+  - "[[Meaning and purpose]]"
   - "[[Narrative]]"
   - "[[Leadership]]"
   - "[[Loyalty]]"
@@ -48,25 +48,25 @@ Newsom vertelt hoe dyslexie, een alleenstaande moeder en haar zin 'het is okay o
 - Zijn moeder zei dat het 'okay is om gemiddeld te zijn' toen hij opgaf met lezen; dat bleef een leven lang hangen en dreef hem tot overcompensatie. `09:13` — [[Childhood trauma]], [[Dyslexia]]
 - Newsom is dyslectisch: hij kan nog altijd geen speech lezen en moet alles onderstrepen en herlezen, maar wat hij begrijpt, zit er dan vast. Hij noemt het zijn grootste gave voor ondernemen. `08:12` — [[Dyslexia]]
 - Zijn moeder hield de diagnose bewust verborgen zodat hij het niet als excuus zou gebruiken; keuzes, niet omstandigheden bepalen lot. Hij maakte zelf de fout om een zoon die het vertelde en daardoor gebruikt het als excuus. `13:20` — [[Dyslexia]]
-- Geld was thuis een bron van stress, maar hij zag ook bij kinderen van de rijken hoe te veel geld motivatie en zingeving kan doden; zijn bedrijven draaiden daarom om het maken van een verschil, niet om geld. `12:19` — [[Purpose and meaning]], [[Entrepreneurship]]
+- Geld was thuis een bron van stress, maar hij zag ook bij kinderen van de rijken hoe te veel geld motivatie en zingeving kan doden; zijn bedrijven draaiden daarom om het maken van een verschil, niet om geld. `12:19` — [[Meaning and purpose]], [[Entrepreneurship]]
 - Zijn 'failure award' beloonde maandelijks de grootste mislukking (een nachtportier die catfish in vijvers zette voor muggen en zo wasberen veroorzaakte) met $500; het ging om initiatief en ownership, niet roekeloosheid. `18:25` — [[Fail forward]], [[Entrepreneurial mindset]], [[Leadership]]
 - Een cultuur die risico en experiment beloont geeft medewerkers veiligheid en laat het bedrijf bloeien in snel veranderende tijden. `20:30` — [[Entrepreneurial mindset]], [[Leadership]]
 - Tom Peters' 'The Pursuit of Wow' vormde zijn bedrijfsideologie: leg ownership bij frontliniemedewerkers (zoals Ritz-Carlton met cash voor probleemoplossing) en zie diversiteit als bedrijfsnoodzaak. `21:01` — [[Leadership]], [[Entrepreneurial mindset]]
-- Een klant die zijn champagne kwam bedanken na een aanzoek liet hem inzien dat zijn werk betekenis had en dat een transactie een relatie is. `23:38` — [[Purpose and meaning]], [[Entrepreneurship]]
+- Een klant die zijn champagne kwam bedanken na een aanzoek liet hem inzien dat zijn werk betekenis had en dat een transactie een relatie is. `23:38` — [[Meaning and purpose]], [[Entrepreneurship]]
 - Zijn politieke carrière begon toevallig: burgemeester Willie Brown stuurde hem naar de parkeercommissie in plaats van de filmcommissie, en negen maanden later naar het stadsbestuur. `24:40` — [[Humility]]
 - Door te luisteren en te leren van iedereen, success leaves clues, groeide hij van parkeercommissie tot burgemeester op 33-35 jaar. `26:13` — [[Humility]]
 - In 2004 begon hij als burgemeester spontaan te trouwen met koppels van hetzelfde geslacht nadat hij Bush hoorde pleiten voor een grondwetswijziging; zijn eigen partij was furieus en wilde dat hij stopte. `28:17` — [[Leadership]]
 - Februari 2004 trouwden 4.036 koppels uit 46 staten en 8 landen in San Francisco ('winter of love'), nadat de rechter geen aanleiding zag voor een tijdelijk verbod. `30:52` — [[Leadership]]
 - Zijn moeder wilde niet dat hij de politiek in ging omdat zijn vader politiek volgde, verloor, in schulden raakte en wegging; ze had er spijt van op haar sterfbed. `32:24` — [[Childhood trauma]], [[Grief]]
 - Zijn moeder koos voor euthanasie door ziekte en pijn; hij zat bij haar toen ze overleed. Haar laatste woorden waren 'vergeet me niet'. `34:29` — [[Grief]]
-- Hij beseft pas als vader hoe moeilijk haar opvoeding was; wat telt zijn herinneringen en momenten, niet wat mensen zeiden. `40:16` — [[Grief]], [[Purpose and meaning]]
+- Hij beseft pas als vader hoe moeilijk haar opvoeding was; wat telt zijn herinneringen en momenten, niet wat mensen zeiden. `40:16` — [[Grief]], [[Meaning and purpose]]
 - Als jonge burgemeester ontbrak emotionele volwassenheid: scheiding, verlies van zijn moeder, drinken en een buitenechtelijke relatie. Een vriendin dwong hem de rol van burgemeester ook echt te spelen. `43:25` — [[Alcohol]], [[Humility]]
 - Fouten toegeven en herstellen is waar je ontdekt wie je bent; hij schrijft er een memoir over, 'Young Man in a Hurry'. `46:05` — [[Humility]]
 - De crisis onder jongens en mannen (zelfdoding, overdoses, opleiding, eenzaamheid) is 'code rood'; de Democraten waren er te terughoudend over omdat mannen historisch macht hebben. `50:12` ⚠️ *betwist* — [[Masculinity crisis]], [[Loneliness]]
-- Jongeren zoeken zin en gemeenschap; Republikeinen en de manosphere speelden daarop in en gebruikten het als wapen, terwijl de Democraten empathie misten. `51:16` ⚠️ *betwist* — [[Masculinity crisis]], [[Purpose and meaning]], [[Empathy]]
+- Jongeren zoeken zin en gemeenschap; Republikeinen en de manosphere speelden daarop in en gebruikten het als wapen, terwijl de Democraten empathie misten. `51:16` ⚠️ *betwist* — [[Masculinity crisis]], [[Meaning and purpose]], [[Empathy]]
 - Newsom bereidt een executive order voor over onder meer meer mannelijke leraren en zorgprofessionals, omdat je niet kunt worden wat je niet ziet. `51:47` — [[Masculinity crisis]]
 - Democraten raakten volgens hem uit contact; hij zocht daarom gesprekken met tegenstanders (Charlie Kirk, Bannon, Gingrich) om te leren hoe zij succesvol zijn. `56:58` — [[Humility]], [[Populism]]
-- Kirk had een plan, deadline en doel, ging naar onverwachte plekken en bouwde gemeenschap; verbondenheid met iets groters is een kernbehoefte. `57:31` ⚠️ *betwist* — [[Populism]], [[Purpose and meaning]]
+- Kirk had een plan, deadline en doel, ging naar onverwachte plekken en bouwde gemeenschap; verbondenheid met iets groters is een kernbehoefte. `57:31` ⚠️ *betwist* — [[Populism]], [[Meaning and purpose]]
 - In een glazen-doos-wereld is gepolijste PR voorbij; mensen willen meer van wie je echt bent. Zelfs ruwe onvolkomenheden maken een politicus voorspelbaar en dus vertrouwd. `59:03` — [[Authenticity]], [[Glass box vs black box]]
 - Trump is volgens Newsom op privégesprekken vriendelijk en zegt 'bel me', terwijl hij openlijk aanvalt; hij beschrijft het als een gevaarlijk, uitputtend spel. `1:07:20` ⚠️ *betwist* — [[Populism]]
 - Newsom meent dat Trump in zijn tweede termijn geen grenzen meer kent, zonder oversight, en dat checks and balances 'op levenssteun' staan. `1:05:47` ⚠️ *betwist* — [[Rule of law]], [[Democracy]]
@@ -175,7 +175,7 @@ Newsom vertelt hoe dyslexie, een alleenstaande moeder en haar zin 'het is okay o
 - Young Man in a Hurry - Gavin Newsom
 
 ## Concepten
-[[Dyslexia]], [[Fail forward]], [[Entrepreneurial mindset]], [[Authenticity]], [[Glass box vs black box]], [[Masculinity crisis]], [[Loneliness]], [[Purpose and meaning]], [[Narrative]], [[Leadership]], [[Loyalty]], [[Rule of law]], [[Democracy]], [[Populism]], [[Homelessness]], [[Grief]], [[Childhood trauma]], [[Alcohol]], [[Entrepreneurship]], [[Abundance mindset]], [[Empathy]], [[Humility]]
+[[Dyslexia]], [[Fail forward]], [[Entrepreneurial mindset]], [[Authenticity]], [[Glass box vs black box]], [[Masculinity crisis]], [[Loneliness]], [[Meaning and purpose]], [[Narrative]], [[Leadership]], [[Loyalty]], [[Rule of law]], [[Democracy]], [[Populism]], [[Homelessness]], [[Grief]], [[Childhood trauma]], [[Alcohol]], [[Entrepreneurship]], [[Abundance mindset]], [[Empathy]], [[Humility]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Praten met wie het oneens is]] *(9 afl.)*

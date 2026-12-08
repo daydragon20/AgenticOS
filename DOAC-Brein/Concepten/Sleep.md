@@ -608,4 +608,4 @@ afleveringen: 116
 - **Oogbewegingsroutine om weer in slaap te vallen**: Sluit je ogen → Beweeg ze langzaam links, rechts, omhoog, omlaag → Draai tegen de klok in en dan met de klok mee → Richt ze naar je neus zonder te loensen en adem lang uit → Herhaal 2 tot 3 keer — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `58:23`
 
 ## Verwant
-[[Exercise]], [[Circadian rhythm]], [[Alcohol]], [[Stress]], [[Loneliness]], [[Insulin resistance]], [[Trauma]], [[Longevity]], [[Resilience]], [[Dopamine]], [[Anxiety]], [[Depression]], [[Inflammation]], [[Purpose]], [[Parenting]]
+[[Exercise]], [[Circadian rhythm]], [[Alcohol]], [[Stress]], [[Loneliness]], [[Insulin resistance]], [[Trauma]], [[Relationships]], [[Longevity]], [[Resilience]], [[Dopamine]], [[Anxiety]], [[Depression]], [[Inflammation]], [[Purpose]]

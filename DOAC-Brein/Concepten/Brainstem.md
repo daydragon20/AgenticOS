@@ -15,4 +15,4 @@ afleveringen: 1
 - Neuroloog Walter Stumpf toonde vitamine D-receptoren aan in de hersenstamkernen die verlamming en de biologische klok regelen. — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]] `35:49`
 
 ## Verwant
-[[REM sleep]], [[Coenzyme A]], [[Choline acetyltransferase]], [[Autonomic nervous system]], [[Pantothenic acid]], [[Nicotine]], [[Sleep apnea]], [[Probiotic]], [[Narcolepsy]], [[Chronotype]], [[Headache]], [[Infrared light]], [[Vitamin D]], [[Sunlight exposure]], [[Deep sleep]]
+[[Coenzyme A]], [[Narcolepsy]], [[Vitamin B12]], [[Deep sleep]], [[Chronotype]], [[Supplements]], [[Nicotine]], [[Headache]], [[Vitamin D]], [[Vitamin B complex]], [[Fermented food]], [[Acetylcholine]], [[Choline acetyltransferase]], [[Sunlight exposure]], [[REM sleep]]

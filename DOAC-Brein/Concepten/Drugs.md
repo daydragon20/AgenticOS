@@ -12,4 +12,4 @@ afleveringen: 1
 - Marihuana is volgens Carr een 'performance-inhiberend' middel dat ambitie en agency afneemt; ongeschikt voor tieners en twintigers, die juist hun energie en ambitie nodig hebben. ⚠️ — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `01:33:00`
 
 ## Verwant
-[[Career]], [[Risk taking]], [[Purpose]], [[Diet]], [[Authenticity]], [[Flow state]], [[Focus]], [[Community]], [[Trade-offs]], [[Childhood]], [[Meaning]], [[Discipline]], [[Politics]], [[Hobby]], [[Public speaking]]
+[[Regret]], [[Community]], [[Dopamine]], [[Confidence]], [[Blue zone]], [[Growth]], [[Free speech]], [[Artificial intelligence]], [[Imposter syndrome]], [[Education]], [[Mental health]], [[Entitlement]], [[Systems vs goals]], [[Gratitude]], [[Memory]]

@@ -20,4 +20,4 @@ afleveringen: 1
 - Met verlies van culturen verliezen we talen en manieren om mens te zijn; elke cultuur is een andere bloesem van dezelfde stam (W. Davis). — [[0551 - I Met An Uncontacted Tribe They Killed My Friend!]] `2:32:33`
 
 ## Verwant
-[[Technology and AI]], [[Persistence under uncertainty]], [[Mentorship]], [[Persistence]], [[Purpose]], [[Snakes]], [[Failure]], [[Conservation]], [[News media]], [[Fundraising]], [[Relationships]], [[Climate]], [[Optimism]], [[Deforestation]], [[Social media]]
+[[Resilience]], [[Persistence under uncertainty]], [[Relationships]], [[Snakes]], [[Plant medicine]], [[Spirituality]], [[Nature connection]], [[Anterior midcingulate cortex]], [[Persistence]], [[Survivorship bias]], [[Social media]], [[News media]], [[Deforestation]], [[Climate]], [[Fundraising]]

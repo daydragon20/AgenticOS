@@ -16,4 +16,4 @@ afleveringen: 1
 - Verschuif de vraag van 'wat is er mis met mij' naar 'wat is voor mij het belangrijkst'; een extern 'waarom' geeft richting. Stress is geen ja-nee-vraag en moet meetbaar zijn, zoals bloeddruk. — [[0316 - The Mental Health Doctor “Sitting Is Increasing Your Anxiety!”, Your Phon]] `50:09`
 
 ## Verwant
-[[Multitasking]], [[Emotional eating]], [[Therapeutic presence]], [[Stress]], [[Self-efficacy]], [[Parasympathetic nervous system]], [[Delayed stress reaction]], [[Loneliness]], [[Expressive writing]], [[Brain drain]], [[Burnout]], [[Gut-brain axis]], [[Fight or flight]], [[Amygdala]], [[Media diet]]
+[[Fight or flight]], [[Microbiome]], [[Diaphragmatic breathing]], [[Resilience]], [[Media diet]], [[Time blocking]], [[Loneliness]], [[Exercise]], [[Prefrontal cortex]], [[Hustle culture]], [[Cortisol]], [[Brain drain]], [[Parasympathetic nervous system]], [[Resilience rule of two]], [[Burnout]]

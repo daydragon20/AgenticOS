@@ -33,4 +33,4 @@ afleveringen: 3
 - Als aliens lichtjaren kunnen reizen, zijn ze zo ver voor op ons dat ontvoering of een toevallige foto belachelijk is: ze zouden niet in ons geïnteresseerd zijn, zoals wij geen mier ontvoeren. — [[0607 - Are We Living In A Simulation The Physics That Proves We Might Be]] `1:14:25`
 
 ## Verwant
-[[Simulation hypothesis]], [[Curiosity]], [[Black hole]], [[Free will]], [[Artificial intelligence]], [[Creativity]], [[Religion]], [[Big Bang]], [[Meaning of life]], [[Multiverse]], [[Parenting]], [[Meaning]], [[Astrology]], [[God of the gaps]], [[Space exploration]]
+[[Simulation hypothesis]], [[Creativity]], [[Artificial intelligence]], [[Free will]], [[Religion]], [[Curiosity]], [[Black hole]], [[Big Bang]], [[Meaning of life]], [[Multiverse]], [[Regret]], [[Critical thinking]], [[Community]], [[Mortality]], [[Objective truth]]

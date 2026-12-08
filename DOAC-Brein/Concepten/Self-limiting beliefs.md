@@ -19,4 +19,4 @@ afleveringen: 1
 - Kamer binnenlopen waar je de enige bent die er zo uitziet of zo ervaring heeft: kin omhoog, schouders naar achteren, en denk aan alle mensen die er niet zijn en trots op je zijn. Verwacht niet dat je waarde niet wordt gezien. — [[0524 - Kamala Harris America Is At Breaking Point & I'm Deeply Concerned About T]] `21:28`
 
 ## Verwant
-[[Self-actualization]], [[Mentorship]], [[Media bias]], [[Trust]], [[Imposter syndrome]], [[Stress management]], [[Gaslighting]], [[Misinformation]], [[Post-achievement depression]], [[Trauma]], [[Scapegoating]], [[Amygdala]], [[Misdirection]], [[Voting age]], [[Exercise]]
+[[Resilience]], [[Marketing]], [[Gaslighting]], [[Voting age]], [[Post-achievement depression]], [[Exercise]], [[Misdirection]], [[Entrepreneurship]], [[Imposter syndrome]], [[Social support]], [[First impression]], [[Media bias]], [[Return on investment]], [[Trauma]], [[Perfectionism]]

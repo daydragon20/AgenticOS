@@ -18,4 +18,4 @@ afleveringen: 1
 - Teams filteren van nature informatie voor de CEO; houd daarom directe willekeurige kanalen, bijvoorbeeld ingenieurs vier lagen lager die met weinig respect voor autoriteit alles vertellen. — [[0557 - Why Did 9 Million Uber Drivers Just Get This Warning From Their CEO]] `45:13`
 
 ## Verwant
-[[Exponential growth]], [[Shots on goal]], [[Reskilling]], [[Autonomous vehicles]], [[Leadership]], [[Curiosity]], [[Risk taking]], [[Compounding]], [[Purpose]], [[Work-life balance]], [[Stoicism]], [[Career planning]], [[Relationships]], [[Turnaround]], [[Productivity]]
+[[Compounding]], [[Fatherhood]], [[Resilience]], [[Work-life balance]], [[Relationships]], [[Universal basic income]], [[Turnaround]], [[Productivity]], [[Stoicism]], [[Artificial intelligence]], [[Radical candor]], [[Pattern recognition]], [[Reskilling]], [[Job displacement]], [[Autonomous vehicles]]

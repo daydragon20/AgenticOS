@@ -22,4 +22,4 @@ afleveringen: 3
 - Mensen herinneren dezelfde gebeurtenis heel verschillend: O'Neals zus herinnerde de Simpsons op tv bij de dood van hun vader, hij wist niets van de tv. Wie denkt dat het over hem gaat, bouwt geen diepe band. — [[0533 - Secret Service Agent Never Label Someone A Narcissist! This Habit Makes P]] `40:58`
 
 ## Verwant
-[[Leadership]], [[Happiness]], [[Resilience]], [[Influence]], [[Self-fulfilling prophecy]], [[Attraction]], [[Meaning]], [[U-shape of happiness]], [[Choice rationalization]], [[Go and no-go response]], [[Stress]], [[Investing]], [[Motivation]], [[Uncertainty]], [[Optimism bias]]
+[[Resilience]], [[Happiness]], [[Leadership]], [[Influence]], [[Motivation]], [[Emotional contagion]], [[Storytelling]], [[Change]], [[Parenthood]], [[Fear]], [[Exploration vs exploitation]], [[Learning]], [[Investing]], [[Marketing]], [[Relationships]]

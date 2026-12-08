@@ -13,11 +13,11 @@ concepten:
   - "[[Plant diversity]]"
   - "[[Ultra-processed food]]"
   - "[[Calorie counting]]"
-  - "[[Time restricted eating]]"
+  - "[[Time-restricted eating]]"
   - "[[Intermittent fasting]]"
   - "[[Polyphenols]]"
   - "[[Fermented food]]"
-  - "[[Probiotics]]"
+  - "[[Probiotic]]"
   - "[[Personalized nutrition]]"
   - "[[Glucose spike]]"
   - "[[Vitamin supplement]]"
@@ -50,7 +50,7 @@ Spector stelt dat voeding draait om kwaliteit en darmgezondheid, niet om calorie
 - Het grootste deel van het immuunsysteem zit in de darm en praat constant met de microben via chemische signalen. `11:18` — [[Gut microbiome]]
 - Darmmicroben maken serotonine en andere neurochemicaliën en bepalen mee hoe het lichaam op medicijnen en voedsel reageert. `12:20` — [[Gut-brain axis]], [[Gut microbiome]]
 - Eeneiige tweelingen verschillen vooral in hun darmmicroben; volgens Spector is dat het enige echte verschil dat hij in 30 jaar vond en verklaart het waarom de een ziek of depressief wordt en de ander niet. `13:24` ⚠️ *betwist* — [[Gut microbiome]]
-- Probiotica in yoghurt worden niet allemaal door maagzuur gedood: je neemt miljarden binnen, dus er komt genoeg door. Probiotica uit voeding zijn beter dan capsules. `14:25` — [[Probiotics]], [[Fermented food]]
+- Probiotica in yoghurt worden niet allemaal door maagzuur gedood: je neemt miljarden binnen, dus er komt genoeg door. Probiotica uit voeding zijn beter dan capsules. `14:25` — [[Probiotic]], [[Fermented food]]
 - De parasiet Blastocystis, bij 24% van de Britten aanwezig, is volgens Spector gelinkt aan gezondheid: slanker, minder inwendig vet, lagere bloeddruk. `14:56` ⚠️ *betwist* — [[Blastocystis]], [[Gut microbiome]]
 - Westerlingen hebben ongeveer de helft van de soorten darmbacterien van jager-verzamelaars zoals de Hadza, door antibiotica, steriel eten en weinig plantendiversiteit. `15:27` — [[Gut microbiome]], [[Plant diversity]]
 - Tot ongeveer 30 verschillende planten per week maximaliseert de diversiteit aan darmsoorten (studie met Britse en Amerikaanse darmen). `16:29` — [[Plant diversity]]
@@ -66,9 +66,9 @@ Spector stelt dat voeding draait om kwaliteit en darmgezondheid, niet om calorie
 - Extra vierge olijfolie is een weinig bewerkt, gezond vet dat ten onrechte werd verguisd omdat het veel vet bevat. `26:50` — [[Olive oil]]
 - Toegevoegde vitamines in producten zoals ontbijtgranen (bijvoorbeeld goedkoop ijzer dat met een magneet te scheiden is) tikken vooral een vakje af en worden slecht opgenomen. `29:54` — [[Ultra-processed food]], [[Vitamin supplement]]
 - Reacties op dezelfde voeding verschillen per persoon: Spector kreeg van muesli en een sandwichlunch een grote bloedsuikerpiek, en zijn vrouw na dezelfde croissant geen enkele verandering. `31:30` — [[Personalized nutrition]], [[Glucose spike]]
-- Time restricted eating (eetvenster van ongeveer 10 uur) geeft volgens Spector een kleine gewichtsdaling, lagere ontsteking en meer energie en betere stemming; in de Zoe Health-studie (130.000 aanmeldingen) verbeterden stemming en energie en daalde de honger in twee weken, vooral doordat mensen minder snackten. `35:04` — [[Time restricted eating]], [[Circadian rhythm]]
-- Mechanisme: het lichaam herstelt 's nachts; als je de darm circa 14 uur laat rusten, kunnen microben als schoonmaakteam de darmwand opruimen en ontsteking verlagen. `36:35` ⚠️ *betwist* — [[Time restricted eating]], [[Gut microbiome]], [[Circadian rhythm]]
-- Time restricted eating past niet bij iedereen: snackers vinden het moeilijk, anderen merken dat ze 's ochtends geen honger hebben. Spector zelf sliep beter en kreeg meer reflux-klachten door laat eten. `37:39` — [[Time restricted eating]]
+- Time restricted eating (eetvenster van ongeveer 10 uur) geeft volgens Spector een kleine gewichtsdaling, lagere ontsteking en meer energie en betere stemming; in de Zoe Health-studie (130.000 aanmeldingen) verbeterden stemming en energie en daalde de honger in twee weken, vooral doordat mensen minder snackten. `35:04` — [[Time-restricted eating]], [[Circadian rhythm]]
+- Mechanisme: het lichaam herstelt 's nachts; als je de darm circa 14 uur laat rusten, kunnen microben als schoonmaakteam de darmwand opruimen en ontsteking verlagen. `36:35` ⚠️ *betwist* — [[Time-restricted eating]], [[Gut microbiome]], [[Circadian rhythm]]
+- Time restricted eating past niet bij iedereen: snackers vinden het moeilijk, anderen merken dat ze 's ochtends geen honger hebben. Spector zelf sliep beter en kreeg meer reflux-klachten door laat eten. `37:39` — [[Time-restricted eating]]
 - Vitaminepillen werken volgens gerandomiseerde trials niet bij mensen met een gevarieerd dieet en zonder tekort; ze zijn een laatste redmiddel. Spector neemt alleen af en toe B12 omdat hij weinig vlees eet. `40:46` ⚠️ *betwist* — [[Vitamin supplement]]
 - Calciumsupplementen zouden de kans op hartziekte verhogen doordat ze in slagaders afzetten, en helpen niet bij botbreuken of osteoporose. `41:49` ⚠️ *betwist* — [[Vitamin supplement]]
 - Het grootste gevaar van supplementen is dat mensen denken met een pil de voeding te kunnen overslaan; een placebo-effect kan meespelen. `42:51` — [[Vitamin supplement]]
@@ -77,7 +77,7 @@ Spector stelt dat voeding draait om kwaliteit en darmgezondheid, niet om calorie
 - Witte chocolade bestaat volgens Bartletts chocolademaakcursus voor ongeveer 60% uit suiker. `51:36` ⚠️ *betwist* — [[Sugar]]
 - Koffie bevat veel polyfenolen; ook decaf geeft hartvoordelen, dus het gaat niet alleen om cafeïne. Het is een kwestie van dosis en genetica: bij sommigen geeft het trillen en slapeloosheid. `52:38` — [[Coffee]], [[Polyphenols]]
 - Drie koppen koffie per dag hangen samen met minder kans om binnen 10 jaar te overlijden; Spector wil dit niet overclaimen en wil bevestiging door meerdere studies. `55:47` ⚠️ *betwist* — [[Coffee]], [[Epidemiology]]
-- Koffie verbetert sportprestaties met ongeveer 1% en is toegestaan tijdens vasten als je het zwart drinkt. `56:49` — [[Coffee]], [[Time restricted eating]]
+- Koffie verbetert sportprestaties met ongeveer 1% en is toegestaan tijdens vasten als je het zwart drinkt. `56:49` — [[Coffee]], [[Time-restricted eating]]
 - Van de mensen die denken glutenintolerant te zijn, is ongeveer driekwart in blinde tests prima; 1% heeft coeliakie. Vaak ligt het aan bewerkte producten of een algemene prikkelbare darm, en wie brood schrapt eet ook minder bewerkt voedsel en minder suikerpieken. `59:55` ⚠️ *betwist* — [[Gluten intolerance]]
 - Een beperkt dieet door voedselangst verkleint de microbiële diversiteit en veroorzaakt een vicieuze cirkel van steeds minder verdraagzame voedingsmiddelen. `1:01:58` — [[Gluten intolerance]], [[Plant diversity]]
 - Sporten helpt nauwelijks bij gewichtsverlies: het lichaam compenseert met honger en een trager metabolisme. Het helpt wel om gewichtsverlies vast te houden nadat je je dieet hebt aangepast. `1:02:59` ⚠️ *betwist* — [[Exercise]]
@@ -85,19 +85,19 @@ Spector stelt dat voeding draait om kwaliteit en darmgezondheid, niet om calorie
 - De eerste gecontroleerde studie naar ultra-bewerkt voedsel is nog maar ongeveer drie jaar oud, doordat voedingsonderzoek slecht gefinancierd werd. `1:06:07` — [[Ultra-processed food]]
 - Dieetfrisdrank geeft volgens trials bij jongeren en kinderen geen gewichts- of bloedverschil ten opzichte van gewone frisdrank. Zoetstoffen (ook stevia, sacharine, sucralose) zijn niet inert: ze beïnvloeden darmmicroben, kunnen bloedsuiker verhogen en versterken de zoetvoorkeur bij kinderen. `1:07:39` ⚠️ *betwist* — [[Artificial sweetener]], [[Gut microbiome]]
 - Depressie en angst hangen samen met de kwaliteit van de darmmicroben; bij muizen werden steriele muizen angstig na een transplantatie van microben van angstige muizen. `1:11:45` — [[Gut-brain axis]], [[Depression]]
-- Recente studies suggereren volgens Spector dat probiotica even goed werken als antidepressiva en een mediterraan, darmvriendelijk dieet zelfs meer remissie geeft. `1:13:50` ⚠️ *betwist* — [[Probiotics]], [[Depression]], [[Fermented food]]
+- Recente studies suggereren volgens Spector dat probiotica even goed werken als antidepressiva en een mediterraan, darmvriendelijk dieet zelfs meer remissie geeft. `1:13:50` ⚠️ *betwist* — [[Probiotic]], [[Depression]], [[Fermented food]]
 - Een afwijkend microbioom is waarschijnlijk ook gelinkt aan ADHD; de studies zijn klein maar consistent en enkele studies met poeptransplantaties wezen op effect. `1:15:22` ⚠️ *betwist* — [[Gut-brain axis]], [[ADHD]]
 - Depressie en angst zijn multifactorieel: genetica, een trigger in de omgeving en slechte darmgezondheid. Ultra-bewerkt voedsel (kinderen meer dan 70%, volwassenen 50-60% van hun voeding in het VK) kan de drempel verlagen. `1:17:29` ⚠️ *betwist* — [[Depression]], [[Ultra-processed food]]
 - Het Zoe-programma geeft elk voedingsmiddel een score van 0 tot 100 op basis van je glucose-, vet- en microbioomreactie; veel gebruikers krijgen meer energie. `1:21:06` — [[Personalized nutrition]]
 
 ## Concreet advies
 - **Eet ongeveer 30 verschillende planten per week.** — Maximaliseert de diversiteit aan darmmicroben die immuunsysteem, stemming en eetlust sturen. **Hoe:** Tel noten, zaden, kruiden, specerijen en koffie mee; eet de regenboog aan kleuren. `16:29` — [[Plant diversity]], [[Gut microbiome]]
-- **Eet meer gefermenteerd voedsel.** — Levende microben voeden en verbreden je darmflora; beter dan capsules. **Hoe:** Yoghurt, kefir, kombucha, kimchi, zuurkool, miso, koji. `50:04` — [[Fermented food]], [[Probiotics]]
+- **Eet meer gefermenteerd voedsel.** — Levende microben voeden en verbreden je darmflora; beter dan capsules. **Hoe:** Yoghurt, kefir, kombucha, kimchi, zuurkool, miso, koji. `50:04` — [[Fermented food]], [[Probiotic]]
 - **Stop met calorieën tellen en kies op kwaliteit.** — Calorieën zijn onnauwkeurig en dezelfde calorieën werken verschillend door microben en bloedsuiker. **Hoe:** Kies heel, weinig bewerkt, vooral plantaardig voedsel in zijn oorspronkelijke vorm. `24:44` — [[Calorie counting]], [[Ultra-processed food]]
 - **Herken ultra-bewerkt voedsel in de supermarkt.** — Dat wijst op additieven, zoetstoffen en goedkope vervangers. **Hoe:** Onverpakt is meestal goed; wees voorzichtig bij verpakkingen met gezondheidsclaims, meer dan 10 ingrediënten of ingrediënten die je niet in je keuken hebt, en bij 'low calorie' of 'low fat'. `28:23` — [[Ultra-processed food]]
 - **Koop op kleur en kies bladgroente met meer polyfenolen.** — Planten die zich moeten verdedigen maken meer polyfenolen, brandstof voor darmmicroben. **Hoe:** Neem bijvoorbeeld losse paarse sla (rosso lollo) in plaats van ijsbergsla. `54:12` — [[Polyphenols]]
 - **Eet hoogpolyfenolische voeding zoals donkere chocolade.** — Polyfenolen voeden darmmicroben en dempen ontsteking. **Hoe:** Wen langzaam af van melkchocolade naar echte donkere chocolade. `50:35` — [[Polyphenols]]
-- **Probeer time restricted eating: eet binnen ongeveer 10 uur per dag.** — Geeft de darm rust, met mogelijk betere stemming, energie, minder ontsteking en minder reflux. **Hoe:** Bijvoorbeeld 11:00-21:00 of 08:00-18:00; verander niet wat je eet; zwarte koffie en thee zijn toegestaan; eet niet vlak voor het slapen. *(voor: Wie het kan volhouden; kies ochtend- of avondvariant naar je leven.)* *(niet voor: Mensen voor wie het erg moeilijk is: personaliseer.)* `35:04` — [[Time restricted eating]]
+- **Probeer time restricted eating: eet binnen ongeveer 10 uur per dag.** — Geeft de darm rust, met mogelijk betere stemming, energie, minder ontsteking en minder reflux. **Hoe:** Bijvoorbeeld 11:00-21:00 of 08:00-18:00; verander niet wat je eet; zwarte koffie en thee zijn toegestaan; eet niet vlak voor het slapen. *(voor: Wie het kan volhouden; kies ochtend- of avondvariant naar je leven.)* *(niet voor: Mensen voor wie het erg moeilijk is: personaliseer.)* `35:04` — [[Time-restricted eating]]
 - **Neem geen vitaminesupplementen als je gevarieerd eet.** — Gerandomiseerde trials tonen geen voordeel en calcium kan schaden. **Hoe:** Slik alleen bij een aangetoond tekort of gebrekkig dieet; Spector neemt af en toe B12 omdat hij weinig vlees eet. *(niet voor: Mensen met een deficiëntie of een zeer beperkt dieet.)* `41:18` — [[Vitamin supplement]]
 - **Vervang diet- en zero-frisdrank door thee, kombucha en bittere smaken.** — Zoetstoffen werken niet voor gewicht en beïnvloeden darmen en zoetvoorkeur. **Hoe:** Kies water, thee of kombucha en train kinderen op bittere en zure smaken. `1:09:12` — [[Artificial sweetener]]
 - **Drink geen sinaasappelsap.** — Spector noemt het een ongezonde drank voor iedereen, met een suikerpiek. **Hoe:** Vervang door water, zwarte koffie of heel fruit. `30:57` — [[Glucose spike]], [[Sugar]]
@@ -114,7 +114,7 @@ Spector stelt dat voeding draait om kwaliteit en darmgezondheid, niet om calorie
 3. Drink buiten het venster alleen zwarte koffie of thee
 4. Eet niet vlak voor het slapen
 5. Pas aan op je ritme en volgens je eigen reactie
-[[Time restricted eating]]
+[[Time-restricted eating]]
 ### Gut-friendly diet `50:04`
 1. Eet 30 verschillende planten per week
 2. Eet gefermenteerd voedsel (yoghurt, kefir, kombucha, kimchi, kraut, miso, koji)
@@ -210,7 +210,7 @@ Spector stelt dat voeding draait om kwaliteit en darmgezondheid, niet om calorie
 - Identically Different - Tim Spector
 
 ## Concepten
-[[Gut microbiome]], [[Plant diversity]], [[Ultra-processed food]], [[Calorie counting]], [[Time restricted eating]], [[Intermittent fasting]], [[Polyphenols]], [[Fermented food]], [[Probiotics]], [[Personalized nutrition]], [[Glucose spike]], [[Vitamin supplement]], [[Ketogenic diet]], [[Artificial sweetener]], [[Coffee]], [[Gluten intolerance]], [[Gut-brain axis]], [[Depression]], [[ADHD]], [[Exercise]], [[Food industry lobbying]], [[Circadian rhythm]], [[Blastocystis]], [[Olive oil]], [[Sugar]]
+[[Gut microbiome]], [[Plant diversity]], [[Ultra-processed food]], [[Calorie counting]], [[Time-restricted eating]], [[Intermittent fasting]], [[Polyphenols]], [[Fermented food]], [[Probiotic]], [[Personalized nutrition]], [[Glucose spike]], [[Vitamin supplement]], [[Ketogenic diet]], [[Artificial sweetener]], [[Coffee]], [[Gluten intolerance]], [[Gut-brain axis]], [[Depression]], [[ADHD]], [[Exercise]], [[Food industry lobbying]], [[Circadian rhythm]], [[Blastocystis]], [[Olive oil]], [[Sugar]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Eet fruit, drink geen sap]] *(12 afl.)*

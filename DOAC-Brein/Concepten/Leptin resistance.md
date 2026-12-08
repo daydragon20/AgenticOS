@@ -18,4 +18,4 @@ afleveringen: 2
 - Leptine, ghreline, insuline en GLP-1 spelen samen als orkest; zonder GLP-1 klopt het niet, en een hoge dosis als monotherapie is 'één grote basdrum' die alles platdrukt in plaats van harmoniseert. — [[0365 - The Ozempic Expert Ozempic Transforms Your Gut Microbiome! People Are Bei]] `1:27:44`
 
 ## Verwant
-[[Insulin resistance]], [[GLP-1]], [[Dopamine]], [[Satiety]], [[Calories in calories out]], [[Leptin]], [[Growth hormone]], [[Ozempic]], [[Weight stigma]], [[Fasting]], [[Low-carbohydrate diet]], [[Refined carbohydrate]], [[Insulin]], [[Autophagy]], [[Intermittent fasting]]
+[[Dopamine]], [[Insulin resistance]], [[GLP-1]], [[Dietary fiber]], [[Community]], [[Ozempic]], [[Exercise]], [[Low-carbohydrate diet]], [[Cortisol]], [[Intermittent fasting]], [[Obesity]], [[Metabolism]], [[Calories in calories out]], [[Type 2 diabetes]], [[Breakfast]]

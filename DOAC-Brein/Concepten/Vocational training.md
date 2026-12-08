@@ -15,4 +15,4 @@ afleveringen: 2
 - Beroepsonderwijs en omscholing worden nog belangrijker nu AI de arbeidsmarkt verandert; haar programma committeerde het bedrijfsleven aan het (om)scholen van 16 miljoen Amerikaanse werknemers. — [[0570 - Ivanka Trump Her Dad Told Her He'd Run for President Two Weeks Before]] `55:43`
 
 ## Verwant
-[[Parenting]], [[Resilience]], [[Compound interest]], [[Accountability]], [[Attraction]], [[Wealth]], [[Investing]], [[Suicide]], [[Mentorship]], [[Motivation]], [[Diversification]], [[Grit]], [[Careers]], [[Sex robots]], [[Loneliness]]
+[[Resilience]], [[Parenting]], [[Motivation]], [[Pornography]], [[Third places]], [[Wealth]], [[Investing]], [[Frugality]], [[Relationships]], [[Minimum wage]], [[Suicide]], [[Universal basic income]], [[Culture]], [[Loneliness]], [[Dating]]

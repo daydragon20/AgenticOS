@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 23
+afleveringen: 24
 ---
 # Intrinsic motivation
 
-*Komt voor in 23 aflevering(en).*
+*Komt voor in 24 aflevering(en).*
 
 ## Hoe gasten het zien
 - Doen om het doen; hier zeldzaam burn-out, terwijl extrinsieke motivatie (betaald voor iets wat je niet leuk vindt) burn-out bijna onvermijdelijk maakt. — [[0055 - Overcoming Depression, Burnout, Anxiety and Insomnia with Dan Murray-Sert]]
@@ -15,6 +15,7 @@ afleveringen: 23
 - Wat je van binnenuit drijft (prestatie, verbondenheid, erkenning, bijdrage), tegenover externe prikkels zoals salaris en promotie die minder duurzaam zijn. — [[0066 - I Won 11 World Titles Because They Said I Couldn't - Anna Hemmings MBE]]
 - Doelen om goedkeuring te krijgen (roem, geld) voelen leeg als je ze bereikt. — [[0081 - Ben Fogle - Overcoming My Lifelong Battle With Self-doubt]]
 - Externe beloning (geld) kan motivatie voor iets dat je graag deed verlagen. — [[0083 - Liam Payne Opens Up About His Darkest Moments, Failed Relationships & Ent]]
+- Werk doen omdat het bij je past en je leert, niet alleen voor geld. — [[0090 - Reggie Yates Reveals The Secret To Staying Driven & Reaching Your Potenti]]
 - Plezier in iets dat verdwijnt of vermindert als er geld aan gekoppeld wordt; Patricia worstelt ermee dat haar hobby nu haar werk is. — [[0091 - Patricia Bright How She Made Her Millions]]
 - Iets doen omdat je het zelf leuk vindt; volgens Ali is alles wat hij duurzaam deed hierop gebouwd. — [[0093 - Productivity Expert How To Finally Stay Productive Ali Abdaal]]
 - De podcast valt onder 'dingen die ik voor de lol doe', niet onder werk. — [[0094 - How I Make $1.2 Million A Year From This Podcast]]
@@ -37,6 +38,7 @@ afleveringen: 23
 - **Ontdek wat jou en je team intrinsiek motiveert.** — Voor elk mens is de reden om op te staan anders: prestatie, erkenning, verbondenheid, bijdrage. — [[0066 - I Won 11 World Titles Because They Said I Couldn't - Anna Hemmings MBE]] `43:34`
 - **Stem je motivatie af op de persoon in plaats van je eigen drijfveer op te leggen.** — Wie zijn eigen drijfveer oplegt werkt niet. — [[0066 - I Won 11 World Titles Because They Said I Couldn't - Anna Hemmings MBE]] `42:33`
 - **Zet kortetermijndoelen en tests neer naast je grote droom.** — Dat houdt de motivatie levend op dagen dat het grote doel te ver weg voelt. — [[0066 - I Won 11 World Titles Because They Said I Couldn't - Anna Hemmings MBE]] `40:29`
+- **Kies werk op basis van wat je leert, hoeveel plezier je hebt en of het bij je past.** — Geld was nooit zijn drijfveer; voldoening wel. — [[0090 - Reggie Yates Reveals The Secret To Staying Driven & Reaching Your Potenti]] `1:01:50`
 - **Focus op het proces van scheppen en zeg af en toe nee tegen werk of sponsoring.** — Zo behoud je plezier in het creeren en voorkom je dat je langzaam iemand wordt die je niet wilde zijn. — [[0091 - Patricia Bright How She Made Her Millions]] `28:58`
 - **Kies doelen die binnen je eigen controle liggen in plaats van uitkomsten.** — Een uitkomstdoel maakt elke actie beladen en beginnen moeilijk; een procesdoel is haalbaar en leuk. — [[0093 - Productivity Expert How To Finally Stay Productive Ali Abdaal]] `16:59`
 - **Stel sportdoelen die niet aan uiterlijk of anderen hangen.** — Toen het niet meer om vrouwen ging, bleef het hangen omdat het intrinsiek werd. — [[0093 - Productivity Expert How To Finally Stay Productive Ali Abdaal]] `1:03:04`
@@ -72,6 +74,10 @@ afleveringen: 23
 - Liam weet niet wat hem gelukkig maakt; hij kan alleen iets volhouden als het hem vooruit helpt. Een gratis zonsopgang om 4 uur 's ochtends in het park tijdens zijn training was een van zijn mooiste momenten. — [[0083 - Liam Payne Opens Up About His Darkest Moments, Failed Relationships & Ent]] `1:25:14`
 - Steven citeert onderzoek dat wanneer je betaald wordt voor iets wat je graag deed, je motivatie daalt; wat zijn podcast als job maakt kan hetzelfde doen. ⚠️ — [[0083 - Liam Payne Opens Up About His Darkest Moments, Failed Relationships & Ent]] `1:26:16`
 - Roem hoort een bijproduct te zijn van het najagen van iets wat voor jou intrinsiek belangrijk is. De obsessie met bekend willen zijn is een gevaar voor een cultuur; Syed zag in enquêtes dat jongeren 'beroemd' als levensdoel noemden. — [[0084 - World Leading Mindset Expert How To Reach Your Full Potential - Matthew S]] `09:28`
+- Voor Reggie komt geluk voort uit voldoening: liefhebben en geliefd zijn, professioneel, persoonlijk en creatief vervuld zijn. — [[0090 - Reggie Yates Reveals The Secret To Staying Driven & Reaching Your Potenti]] `05:15`
+- Als achtjarige acteur zag hij op de set Desmond's dat mensen die op zijn familie leken plezier hadden in hun werk, terwijl hij thuis werk als iets vervelends kende. Dat liet hem achter het gordijn kijken: werk kan passen bij je passie. — [[0090 - Reggie Yates Reveals The Secret To Staying Driven & Reaching Your Potenti]] `22:23`
+- Geld was nooit een drijfveer. Hij liet prime-time-tv en veel geld achter om documentaires te maken, en liet ook Radio 1 los toen hij niet meer leerde. — [[0090 - Reggie Yates Reveals The Secret To Staying Driven & Reaching Your Potenti]] `1:00:18`
+- Zijn criteria om van baan te veranderen: wat leer je, hoeveel plezier heb je en past het bij waar je als mens staat, je passies en waar je om geeft. — [[0090 - Reggie Yates Reveals The Secret To Staying Driven & Reaching Your Potenti]] `1:01:50`
 - Ze kreeg vier jaar niet betaald voor YouTube en uploadde elk weekend omdat het een hobby was; nu worstelt ze met het behouden van plezier nu het werk is. — [[0091 - Patricia Bright How She Made Her Millions]] `26:52`
 - Steven noemt een studie waarin mensen die betaald werden voor een spel dat ze leuk vonden hun motivatie verloren, terwijl de onbetaalde groep dat niet deed. Dit wordt niet nader benoemd. ⚠️ — [[0091 - Patricia Bright How She Made Her Millions]] `27:24`
 - Patricia houdt zich staande door te focussen op het proces van creatie en door af en toe nee te zeggen tegen werk en sponsoring, zodat ze het plezier van scheppen kan voelen; ze vraagt zichzelf telkens hoe ze zich bij iets voelt. — [[0091 - Patricia Bright How She Made Her Millions]] `28:58`
@@ -125,4 +131,4 @@ afleveringen: 23
 - **Motivatie herankeren na het verlies ervan**: Merk op wanneer je gedrag terugvalt (bijv. je laadt je horloge niet meer op, je mist de sportschool, je eet junkfood). → Benoem de cyclus hardop tegen jezelf. → Vraag waarom het doel oorspronkelijk ontstond en of de reden extrinsiek en tijdgebonden was. → Herdefinieer het doel in intrinsieke, onbegrensde redenen (energie, slaap, zelfdiscipline, welzijn). → Houd een bescheiden consistent ritme in plaats van korte intense perioden. — [[0056 - Why We're Getting More Depressed, Anxious and Lonely]] `03:37`
 
 ## Verwant
-[[Authenticity]], [[Burnout]], [[Entrepreneurship]], [[Purpose]], [[Communication]], [[Relationships]], [[Social media]], [[Identity]], [[Resilience]], [[Mental health]], [[Happiness]], [[Regret]], [[Leadership]], [[Hedonic adaptation]], [[Fame]]
+[[Authenticity]], [[Relationships]], [[Entrepreneurship]], [[Burnout]], [[Purpose]], [[Communication]], [[Social media]], [[Resilience]], [[Habit]], [[Identity]], [[Mental health]], [[Happiness]], [[Regret]], [[Hedonic adaptation]], [[Leadership]]

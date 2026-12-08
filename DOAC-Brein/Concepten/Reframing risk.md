@@ -18,4 +18,4 @@ afleveringen: 1
 - Het gaat om kortdurende pijn (een week, maand of jaar) versus een verdovende lage pijn voor de rest van je leven; faken in werk en relaties kan leiden tot depressie, angst, paniekaanvallen en verslaving. — [[0134 - The Single Biggest Killer Of Relationships Lewis Howes]] `1:19:00`
 
 ## Verwant
-[[Boundaries]], [[Mission]], [[Trust]], [[Public speaking]], [[Self-abandonment]], [[Vulnerability]], [[Preventive therapy]], [[Emotional regulation]], [[Trauma]], [[Inner peace]], [[Authentic power]], [[Therapy]], [[Mortality]], [[People pleasing]], [[Codependency]]
+[[Emotional regulation]], [[Self-abandonment]], [[Fear]], [[Personal responsibility]], [[Mission]], [[Mortality]], [[Masculinity]], [[Preventive therapy]], [[Boundaries]], [[Authentic power]], [[Priorities]], [[Codependency]], [[Shame]], [[Values, vision and lifestyle]], [[Public speaking]]

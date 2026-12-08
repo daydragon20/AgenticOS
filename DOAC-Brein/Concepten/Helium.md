@@ -14,4 +14,4 @@ afleveringen: 1
 - Helium kan niet worden opgeslagen omdat het door containers lekt. Daardoor stopt de halfgeleiderproductie snel zodra de aanvoer wegvalt (volgens een aangehaalde heliumexpert). — [[0569 - Will Iran's War Trigger A Global Famine In 3 Months]] `15:59`
 
 ## Verwant
-[[Energy and GDP]], [[Mutually assured destruction]], [[Fertilizer]], [[Semiconductor]], [[Cooperation and competition]], [[Liquefied natural gas]], [[Samson doctrine]], [[Capitalism]], [[Universal basic income]], [[Inequality]], [[Artificial intelligence]], [[Self-sufficiency]], [[Jevons paradox]], [[Bitcoin]], [[Seneca cliff]]
+[[Biosphere]], [[Bitcoin]], [[Mutually assured destruction]], [[Universal basic income]], [[Famine]], [[Artificial intelligence]], [[Samson doctrine]], [[Boom and bust cycle]], [[Self-sufficiency]], [[Narcissistic personality disorder]], [[Strait of Hormuz]], [[Semiconductor]], [[Seneca cliff]], [[Inequality]], [[Cooperation and competition]]

@@ -194,4 +194,4 @@ afleveringen: 31
 - **Afdaling in een terugkerend conflict**: Spreek af dat je beiden de kwestie wilt oplossen → Vraag wat jullie willen als je goed voor jezelf zorgt → Volg het probleem naar beneden tot de bodem (vaak verraad of wantrouwen) → Praat erover en vertel de waarheid → Merk daarna wat goed gaat en breid dat uit — [[0428 - Jordan B Peterson You Need To Listen To Your Wife! We've Built A Lonely &]] `30:53`
 
 ## Verwant
-[[Parenting]], [[Resilience]], [[Communication]], [[Loneliness]], [[Grief]], [[Social media]], [[Empathy]], [[Therapy]], [[Authenticity]], [[Work-life balance]], [[Relationships]], [[Trauma]], [[Mental health]], [[Pornography]], [[Attachment style]]
+[[Parenting]], [[Resilience]], [[Communication]], [[Loneliness]], [[Grief]], [[Social media]], [[Relationships]], [[Empathy]], [[Therapy]], [[Authenticity]], [[Work-life balance]], [[Mental health]], [[Trauma]], [[Pornography]], [[Attachment style]]

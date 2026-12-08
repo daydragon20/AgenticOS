@@ -20,4 +20,4 @@ afleveringen: 1
 - Familievorming (het doorgeven van bewustzijn aan kinderen) noemt hij de kern van geluk, boven alle hoogtepunten zoals privéjets en feesten. — [[0563 - Daniel Priestley Plumbers Out-Earning Lawyers and a Warning About 2029]] `2:01:33`
 
 ## Verwant
-[[Technologie & AI]], [[Personal brand]], [[Value creation loop]], [[Marketing & sales]], [[Passive income]], [[Pause reflect document]], [[Product-market fit]], [[Algorithmic media]], [[Validation]], [[Relatability]], [[Parasocial relationship]], [[Carrière & werk]], [[Entrepreneurship]], [[Price signal]], [[Universal basic income]]
+[[Marketing & sales]], [[Carrière & werk]], [[Algorithmic media]], [[Personal intellectual property]], [[Relatability]], [[Universal basic income]], [[Lifestyle business]], [[Product-market fit]], [[Value creation loop]], [[Entrepreneurship]], [[AI bubble]], [[Passive income]], [[Pause reflect document]], [[Generalist]], [[Technologie & AI]]

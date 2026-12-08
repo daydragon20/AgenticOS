@@ -56,4 +56,4 @@ afleveringen: 9
 - **Beginnen met beleggen**: Kies een goedkoop brokerage (Vanguard, Fidelity, Schwab of lokaal) → Open een account en kies één target date fund voor je pensioenjaar → Stel een maandelijkse automatische overboeking in → Controleer elke 3 tot 6 maanden op desktop en pas niets aan — [[0423 - The Top 7 Money Making Hacks For 2025 That Are PROVEN To Work! Do Not Buy]] `03:06`
 
 ## Verwant
-[[Artificial intelligence]], [[Compound interest]], [[Universal basic income]], [[Leadership]], [[Inequality]], [[Lifelong learning]], [[Attention]], [[Hiring]], [[Trust]], [[Democracy]], [[Ownership]], [[Tax avoidance]], [[Accelerationism]], [[Parenting]], [[Socialism]]
+[[Artificial intelligence]], [[Compound interest]], [[Universal basic income]], [[Leadership]], [[Inequality]], [[Hiring]], [[Lifelong learning]], [[Attention]], [[Democracy]], [[Trust]], [[Tax avoidance]], [[Ownership]], [[Accelerationism]], [[Immigration]], [[Socialism]]

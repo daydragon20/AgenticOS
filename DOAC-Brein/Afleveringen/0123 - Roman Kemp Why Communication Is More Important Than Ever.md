@@ -24,7 +24,7 @@ concepten:
   - "[[Fame]]"
   - "[[Grounding]]"
   - "[[Happiness]]"
-  - "[[Romantic relationships]]"
+  - "[[Romantic relationship]]"
   - "[[Work-life balance]]"
   - "[[Imposter syndrome]]"
   - "[[Digital detox]]"
@@ -64,8 +64,8 @@ Roman Kemp vertelt hoe de zelfdoding van zijn beste vriend en radioproducer Joe 
 - Beroemdheden die gelukkig zijn hebben goede waarden, een stevige kernvriendengroep en een gezin; dat houdt hen gegrond. Wie als kind werd 'weggeplukt' zonder vriendengroep (bijv. Justin Bieber) loopt meer risico. `1:04:03` — [[Grounding]], [[Happiness]], [[Fame]]
 - Kemp zag via zijn peetvader George Michael dat meer roem niet leidt tot meer plezier; je weet niet meer wie je vrienden zijn en wordt omringd door jaknikkers. `1:04:03` — [[Fame]], [[Friendship]]
 - Geld kan geluk kopen, maar dat geluk is net zo vluchtig als je banksaldo. Problemen zijn relatief aan iemands situatie, en een 'first world problem' voelt in het hoofd van die persoon even zwaar: 'je draagt geen uniform voor depressie'. `1:07:08` — [[Happiness]], [[Depression]]
-- Kemp is bang voor wrok van een toekomstige partner en zoekt daarom vrouwen die hun eigen leven hebben en niet gefixeerd zijn op zijn beroemdheid; hij wil zijn partner 'optillen' zoals de buitenwereld hem optilt. `1:10:44` — [[Romantic relationships]], [[Fame]]
-- Na Joes dood koos Kemp bewust voor zichzelf: hij vermijdt nu een relatie omdat hij denkt dat hij een partner niet kan geven wat die verdient (te moe, te werkgericht), en het voelt voor hem als eerlijker. `1:14:51` — [[Romantic relationships]], [[Work-life balance]]
+- Kemp is bang voor wrok van een toekomstige partner en zoekt daarom vrouwen die hun eigen leven hebben en niet gefixeerd zijn op zijn beroemdheid; hij wil zijn partner 'optillen' zoals de buitenwereld hem optilt. `1:10:44` — [[Romantic relationship]], [[Fame]]
+- Na Joes dood koos Kemp bewust voor zichzelf: hij vermijdt nu een relatie omdat hij denkt dat hij een partner niet kan geven wat die verdient (te moe, te werkgericht), en het voelt voor hem als eerlijker. `1:14:51` — [[Romantic relationship]], [[Work-life balance]]
 - Zonder telefoon in de jungle van 'I'm a Celebrity' was Kemp het gelukkigst en meest zichzelf; stoppen met werken en telefoon maakt hem authentieker. `1:21:02` — [[Digital detox]], [[Happiness]]
 
 ## Concreet advies
@@ -153,7 +153,7 @@ Roman Kemp vertelt hoe de zelfdoding van zijn beste vriend en radioproducer Joe 
 > Luck is when preparation meets opportunity.
 
 ## Concepten
-[[Suicide prevention]], [[Depression]], [[Male mental health]], [[Toxic masculinity]], [[Friendship]], [[Grief]], [[Trauma]], [[Mental health education]], [[Luck]], [[Preparation]], [[Career growth]], [[Initiative]], [[Fame]], [[Grounding]], [[Happiness]], [[Romantic relationships]], [[Work-life balance]], [[Imposter syndrome]], [[Digital detox]], [[Mental health language]]
+[[Suicide prevention]], [[Depression]], [[Male mental health]], [[Toxic masculinity]], [[Friendship]], [[Grief]], [[Trauma]], [[Mental health education]], [[Luck]], [[Preparation]], [[Career growth]], [[Initiative]], [[Fame]], [[Grounding]], [[Happiness]], [[Romantic relationship]], [[Work-life balance]], [[Imposter syndrome]], [[Digital detox]], [[Mental health language]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Vaste vriendengroep]] *(5 afl.)*

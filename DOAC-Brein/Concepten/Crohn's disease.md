@@ -20,4 +20,4 @@ afleveringen: 2
 - Bij Crohn ziet het immuunsysteem de eigen darm als vijand. Hij gebruikt zware medicatie (Remicade) die het immuunsysteem onderdrukt, daardoor is hij vaak ziek (griep, covid zes keer, gordelroos). — [[0441 - MrBeast If You Want To Be Liked, Don't Help People! I Lost Tens Of Millio]] `15:08`
 
 ## Verwant
-[[Purpose]], [[Sleep]], [[Twelve-step program]], [[Attachment style]], [[Imposter syndrome]], [[Reactive arthritis]], [[Gratitude and connection]], [[Bullying]], [[Asking for help]], [[Trauma]], [[Sound therapy]], [[Self-harm]], [[Therapy]], [[Identity]], [[Suicidality]]
+[[Purpose]], [[Sleep]], [[Sound therapy]], [[Resentment]], [[Identity]], [[Bullying]], [[Reactive arthritis]], [[Attachment style]], [[Imposter syndrome]], [[Shame]], [[Asking for help]], [[Trauma]], [[Gratitude and connection]], [[Therapy]], [[Twelve-step program]]

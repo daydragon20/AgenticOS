@@ -16,4 +16,4 @@ afleveringen: 1
 - Bittere planten (alsem, paardenbloem, klis, koffie zonder suiker) activeren smaakreceptoren in de mond die maaghormonen en spijsverteringsactiviteit aanzetten. Dat verklaart waarom bitter vroeger als koelend gold bij koorts: bloed wordt naar de spijsvertering geleid. — [[0501 - No.1 Herbal Medicine Expert This Over The Counter Drug Is Quietly Killing]] `49:02`
 
 ## Verwant
-[[Echinacea]], [[Green tea]], [[Antibiotic resistance]], [[PCOS]], [[Inflammation]], [[Cardiovascular disease]], [[Insulin resistance]], [[Cocoa]], [[Probiotics]], [[Dietary diversity]], [[Herbal medicine]], [[Fasting]], [[Statin]], [[Chronic inflammation]], [[Vitamin D]]
+[[Anthocyanins]], [[Garlic]], [[Ginger]], [[Dietary diversity]], [[Vitamin D]], [[Antibiotic resistance]], [[Rosemary]], [[Chronic inflammation]], [[Herbal medicine]], [[Cocoa]], [[Postbiotics]], [[Inflammation]], [[Neurovascular unit]], [[Fasting]], [[PCOS]]

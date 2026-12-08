@@ -27,4 +27,4 @@ afleveringen: 4
 - Een recente meta-analyse concludeert dat zowel krachttraining als aerobe training nodig zijn; hoe meer spier, hoe meer van de nuttige stoffen. Op oudere leeftijd is het lastiger spier op te bouwen, dus begin vroeg. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `19:42`
 
 ## Verwant
-[[Alzheimer's disease]], [[BDNF]], [[Sleep]], [[Hippocampus]], [[Social connection]], [[Cognitive reserve]], [[Alcohol]], [[Sedentary behavior]], [[Dementia]], [[Insulin resistance]], [[Hormone replacement therapy]], [[Resistance training]], [[Dopamine]], [[Omega-3]], [[APOE4]]
+[[Alzheimer's disease]], [[BDNF]], [[Sleep]], [[Social connection]], [[Sedentary behavior]], [[Cognitive reserve]], [[Hippocampus]], [[Dementia]], [[Alcohol]], [[Dopamine]], [[Hormone replacement therapy]], [[Resistance training]], [[Insulin resistance]], [[Omega-3]], [[APOE4]]

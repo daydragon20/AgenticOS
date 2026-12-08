@@ -18,4 +18,4 @@ afleveringen: 1
 - Een hoge demping vergroot de afstand tot de grond; bij een verleden van enkelverstuikingen is een grotere afstand en slechtere gewaarwording risicovol bij het stappen op een steen. — [[0476 - Your Toes Can Predict If You'll Die Early And Heres's How To Fix Your Pla]] `1:23:52`
 
 ## Verwant
-[[Ankle mobility]], [[Morton's neuroma]], [[Soleus]], [[Big toe mobility]], [[Zero drop]], [[Kinetic chain]], [[Plantar fasciitis]], [[Micro walk]], [[Step count]], [[Walking]], [[Foot strength]], [[Bunion]], [[Hallux rigidus]], [[Toe box]], [[Orthotics]]
+[[Overstriding]], [[Plyometrics]], [[Morton's neuroma]], [[Foot strength]], [[Step count]], [[Plantar fasciitis]], [[Hallux rigidus]], [[Gait]], [[Ankle mobility]], [[Progressive overload]], [[Fall prevention]], [[Kinetic chain]], [[Bunion]], [[Zero drop]], [[Proprioception]]

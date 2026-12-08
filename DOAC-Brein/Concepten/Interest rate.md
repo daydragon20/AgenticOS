@@ -24,4 +24,4 @@ afleveringen: 3
 - **Hypotheekbeslissing**: Controleer je rente → Onder 3-3,5%: niet aflossen → Boven 6%: aflossen is een zeker rendement → Daartussen: kies wat comfortabel voelt — [[0545 - Passive Income Expert Buying A House Makes You Poorer Than Renting! Crypt]] `39:25`
 
 ## Verwant
-[[Compound interest]], [[Bitcoin]], [[Happiness]], [[Career]], [[Diversification]], [[Productivity]], [[Artificial intelligence]], [[Entrepreneurship]], [[Investor psychology]], [[Financial independence]], [[Self-cleansing]], [[Bond]], [[Divorce]], [[Volatility]], [[Index fund]]
+[[Bitcoin]], [[Compound interest]], [[Happiness]], [[Productivity]], [[Career]], [[Entrepreneurship]], [[Artificial intelligence]], [[Diversification]], [[Cap-weighted index]], [[Tax-advantaged account]], [[Speculation]], [[Mortgage]], [[Debt]], [[Investor psychology]], [[Divorce]]

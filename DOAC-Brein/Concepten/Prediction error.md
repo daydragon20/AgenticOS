@@ -27,4 +27,4 @@ afleveringen: 1
 - **Fobie verminderen door gedoseerde blootstelling**: Niet rennen of bevriezen, maar blijven staan en kijken → Dichterbij komen → Zorg dat de bron van angst bij je komt (bijvoorbeeld bijvriendelijke planten) en rustig erbij zitten → Eventueel bewust een steek laten gebeuren — [[0462 - Top Neuroscientist Anxiety Is A Predictive Error In The Brain! Heres The]] `45:20`
 
 ## Verwant
-[[Interval training]], [[Exposure therapy]], [[Stress]], [[Hormonal contraception]], [[Inflammation]], [[Social contagion]], [[Body budget]], [[Chronic pain]], [[Allostasis]], [[Mood]], [[Mindfulness]], [[Trauma]], [[Essentialism]], [[Anxiety]], [[Emotion]]
+[[Allostasis]], [[Mood]], [[Dopamine]], [[Interval training]], [[Identity]], [[Mindfulness]], [[Cultural inheritance]], [[Social contagion]], [[Body budget]], [[Chronic pain]], [[Social support]], [[Anxiety]], [[Inflammation]], [[Serotonin]], [[Trauma]]

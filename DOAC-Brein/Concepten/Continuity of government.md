@@ -13,4 +13,4 @@ afleveringen: 1
 - Craig Fugate, FEMA-directeur onder Obama, zei dat er geen bevolkingsbescherming is bij een kernoorlog 'omdat iedereen dood zal zijn'; FEMA richt zich op continuïteit van de regering vanuit bunkers (Mount Weather), die slechts werken zolang er diesel is. — [[0350 - Nuclear War Expert 72 Minutes To Wipe Out 60% Of Humans, In The Hands Of]] `34:54`
 
 ## Verwant
-[[Disarmament]], [[Mutually assured destruction]], [[Artificial intelligence]], [[Nuclear war]], [[Military-industrial complex]], [[Conspiracy theory]], [[Empathy]], [[Electromagnetic pulse]], [[Nuclear winter]], [[Strategic deception]], [[Investigative journalism]], [[Sole presidential authority]], [[Nuclear deterrence]], [[Missile defense]], [[Nuclear triad]]
+[[Investigative journalism]], [[Strategic deception]], [[Sole presidential authority]], [[Electromagnetic pulse]], [[Nuclear war]], [[Nuclear triad]], [[Military-industrial complex]], [[Missile defense]], [[Mad king logic]], [[Disarmament]], [[Mutually assured destruction]], [[Trust vs suspicion]], [[Artificial intelligence]], [[Conspiracy theory]], [[Nuclear deterrence]]

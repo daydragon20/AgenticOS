@@ -22,4 +22,4 @@ afleveringen: 1
 - Brown's eigen pantser als leider: perfectionisme, micromanagement en roekeloos beslissen; privé: controle, wat volgens haar angst is en onmogelijk, want je kunt het schaakbord van andermans leven niet controleren. — [[0525 - Brené Brown We're In A Spiritual Crisis! The Hidden Epidemic No One Wants]] `1:24:01`
 
 ## Verwant
-[[Systems thinking]], [[Courage]], [[Parenting]], [[Power within]], [[Domain shifting]], [[Moral exclusion]], [[Boundaries]], [[Caregiving]], [[Fitting in]], [[Trust]], [[Leadership]], [[Vulnerability]], [[Power with]], [[Foreboding joy]], [[Mind-body connection]]
+[[Cognitive sovereignty]], [[Control]], [[Resilience]], [[Pocket presence]], [[Moral exclusion]], [[Commitment]], [[Courage]], [[Relationships]], [[Hypervigilance]], [[Counterfeit connection]], [[Media responsibility]], [[Spirituality]], [[Exercise]], [[Boundaries]], [[Emotional granularity]]

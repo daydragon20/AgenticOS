@@ -17,4 +17,4 @@ afleveringen: 1
 - Vraag je af wat een relatie voor jou doet; je hoeft je niet schuldig te voelen om relaties die niets opleveren los te laten, dat is eerlijkheid en verantwoording. — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]] `2:40:54`
 
 ## Verwant
-[[Courage]], [[Sense making]], [[Know-like-trust]], [[Leadership]], [[Perception vs perspective]], [[Get quiet]], [[Trauma]], [[Windows and doors]], [[Polarization]], [[Geopolitics]], [[RICE framework]], [[Sales]], [[Four Cs of influence]], [[Mortality]], [[Labeling theory]]
+[[Sense making]], [[Labeling theory]], [[Four Cs of influence]], [[Perception vs perspective]], [[Marketing]], [[Social capital]], [[Courage]], [[Know-like-trust]], [[Excellence through execution]], [[Geopolitics]], [[Mortality]], [[Windows and doors]], [[Entrepreneurship]], [[Conspiracy theory]], [[RICE framework]]

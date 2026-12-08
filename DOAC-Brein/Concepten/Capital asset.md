@@ -18,4 +18,4 @@ afleveringen: 1
 - Grote vergissing: investeren in niet-kapitaalactiva (soja, ruwe olie, katoen) die een fabriek, robot of AI oneindig kan bijmaken. Koop dingen die robots niet bij miljoenen kunnen uitspugen: een ounce goud, een aandeel in de 500 gewildste bedrijven, één van 21 miljoen bitcoin. — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]] `16:35`
 
 ## Verwant
-[[Compound interest]], [[Status hierarchy]], [[First-mover advantage]], [[Credibility]], [[Inflation]], [[Diversification]], [[Scarcity]], [[Digital transformation]], [[Real estate]], [[Purpose]], [[Product-market fit]], [[Failure]], [[Index fund]], [[Convertible bond]], [[Engineering]]
+[[Keeping promises]], [[Fiat currency]], [[Digital transformation]], [[Diminishing returns]], [[Bitcoin]], [[Inflation]], [[Convertible bond]], [[Real estate]], [[Creativity]], [[Virality]], [[Long-termism]], [[Exercise]], [[Product-market fit]], [[Abundance]], [[Compound interest]]

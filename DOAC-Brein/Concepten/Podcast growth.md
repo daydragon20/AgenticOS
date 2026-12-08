@@ -25,4 +25,4 @@ afleveringen: 1
 - **Een podcast laten groeien**: Kies een vaste dag en tijd en publiceer elke week zonder uitzondering. → Haal gasten binnen die hun eigen publiek meebrengen. → Zorg voor zichtbaarheid buiten de podcast-apps, zoals YouTube, sociale netwerken en clips. → Bewaak de kwaliteit; publiceer niets dat onder je standaard zit. — [[0094 - How I Make $1.2 Million A Year From This Podcast]] `05:10`
 
 ## Verwant
-[[Compound interest]], [[Reach versus depth]], [[Habit]], [[Consistency]], [[Self-awareness]], [[Journaling]], [[Vulnerability]], [[Quality standards]], [[Authenticity]], [[Team building]], [[Autonomy]], [[Audience building]], [[Networking]], [[Sponsorship]], [[Cold outreach]]
+[[Reach versus depth]], [[Communication skills]], [[Habit]], [[Team building]], [[Cold outreach]], [[Quality standards]], [[Compound interest]], [[Monetization]], [[Consistency]], [[Journaling]], [[Self-awareness]], [[Networking]], [[Intrinsic motivation]], [[Audience building]], [[Vulnerability]]

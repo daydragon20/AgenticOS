@@ -13,4 +13,4 @@ afleveringen: 1
 - **Kies power with, power to en power within boven power over.** — Power over is uitputtend en vraagt periodieke wreedheid om te standhouden. — [[0525 - Brené Brown We're In A Spiritual Crisis! The Hidden Epidemic No One Wants]] `20:12`
 
 ## Verwant
-[[Systems thinking]], [[Courage]], [[Parenting]], [[Power within]], [[Domain shifting]], [[Moral exclusion]], [[Boundaries]], [[Caregiving]], [[Fitting in]], [[Trust]], [[Leadership]], [[Vulnerability]], [[Power with]], [[Foreboding joy]], [[Mind-body connection]]
+[[Cognitive sovereignty]], [[Control]], [[Resilience]], [[Pocket presence]], [[Moral exclusion]], [[Commitment]], [[Courage]], [[Relationships]], [[Hypervigilance]], [[Counterfeit connection]], [[Media responsibility]], [[Spirituality]], [[Exercise]], [[Boundaries]], [[Emotional granularity]]

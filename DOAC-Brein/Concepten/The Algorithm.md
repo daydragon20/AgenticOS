@@ -21,4 +21,4 @@ afleveringen: 1
 - **Musks algoritme (productontwikkeling)**: Bevraag elke eis en regel; laat de bedenker uitleggen en toets de fysieke reden → Vereenvoudig en schrap onderdelen en stappen → Versnel de processen → Automatiseer pas als laatste, nooit processen die je moest schrappen — [[0303 - The Man Who Followed Elon Musk Everywhere Elon's Dad Abused Him, His Tran]] `1:20:16`
 
 ## Verwant
-[[Parenting]], [[Accountability]], [[Childhood]], [[Career]], [[Attention to detail]], [[Relationship patterns]], [[Delegation]], [[Disruption]], [[Mission]], [[Autism spectrum]], [[Iteration]], [[Reality distortion field]], [[Leadership]], [[Curiosity]], [[Loneliness]]
+[[Storytelling]], [[Cost reduction]], [[Hiring]], [[Relationship patterns]], [[Reputation]], [[Psychological safety]], [[Reality distortion field]], [[Work-life balance]], [[Mission]], [[Deadline]], [[Culture]], [[Loneliness]], [[First principles thinking]], [[Iteration]], [[Disruption]]

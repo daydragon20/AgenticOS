@@ -1,22 +1,30 @@
 ---
 type: concept
-afleveringen: 2
+afleveringen: 3
 ---
 # Rent vs buy
 
-*Komt voor in 2 aflevering(en).*
+*Komt voor in 3 aflevering(en).*
 
 ## Hoe gasten het zien
+- Huis kopen kan goed zijn, maar vaak is huren en het verschil beleggen financieel beter; rekenen is de les. — [[0265 - The Money Expert Do Not Buy A House!... The 10 Ways To Make REAL Money! R]]
 - Sethi pleit voor het rekenen aan huren versus kopen; in de top 50 Amerikaanse steden is huren nu goedkoper dan kopen. — [[0394 - Ramit Sethi Never Split The Bill, It's A Red Flag & Renting Isn't Wasting]]
 - Vergelijking naast elkaar van de onherstelbare kosten van bezit en de kosten van huren, met de verschillen belegd. — [[0576 - Money Expert Buying A House Is A Mistake! Becoming Rich is Simple But You]]
 
 ## Advies
+- **Reken voor je een huis koopt de volledige kosten en vergelijk met huren plus beleggen.** — Een huis is vaak een slechtere belegging dan mensen denken; het kan wel een gevoelsmatig goede beslissing zijn. — [[0265 - The Money Expert Do Not Buy A House!... The 10 Ways To Make REAL Money! R]] `17:40`
 - **Reken eerst koop versus huur en opportuniteitskosten voor je een huis koopt.** — Mensen geven een miljoen uit zonder één berekening. — [[0394 - Ramit Sethi Never Split The Bill, It's A Red Flag & Renting Isn't Wasting]] `01:02:49`
 - **Als je toch om emotionele redenen koopt, doe het met open ogen.** — Er is meer dan een spreadsheet, maar je moet alle stukken kennen. — [[0394 - Ramit Sethi Never Split The Bill, It's A Red Flag & Renting Isn't Wasting]] `01:12:11`
 - **Vergelijk huren en kopen naast elkaar met de 5%-regel.** — Telt belasting, onderhoud en opportuniteitskosten mee. — [[0576 - Money Expert Buying A House Is A Mistake! Becoming Rich is Simple But You]] `32:05`
 - **Huur van professionele verhuurders met lange leases.** — Geeft stabiliteit voor gezin en beperkt het risico van uitzetting. — [[0576 - Money Expert Buying A House Is A Mistake! Becoming Rich is Simple But You]] `39:17`
 
 ## Inzichten
+- Mensen kopen dingen deels op status; ontkennen is absurd. Maar voor grote aankopen (huis, auto) moet je de cijfers narekenen zodat je weet wat je werkelijk betaalt voor het gevoel. — [[0265 - The Money Expert Do Not Buy A House!... The 10 Ways To Make REAL Money! R]] `14:34`
+- Het geloof dat een huis de beste belegging is komt uit decennia van maatschappelijke boodschap. Het 'oma kocht voor 100k en verkocht voor 1 miljoen'-verhaal vergeet onderhoud, inflatie, opportunity cost van de aanbetaling en rente. — [[0265 - The Money Expert Do Not Buy A House!... The 10 Ways To Make REAL Money! R]] `16:08`
+- In Ramits eigen voorbeeld zou kopen van dezelfde woning in New York zo'n 2,2 keer zo duur zijn als huren (bv. 6.400 per maand tegenover 3.000 huur). Hij belegde het verschil van ongeveer 3.400 en verdiende daarmee meer dan met kopen. — [[0265 - The Money Expert Do Not Buy A House!... The 10 Ways To Make REAL Money! R]] `17:09`
+- Een huis is een van de meest profielbepalende beslissingen. Verkopen brengt grote transactiekosten en werk met zich mee; je moet weten dat je er minstens 10 jaar blijft zodat die kosten uitgesmeerd worden, net als een dure jas die je 10 jaar draagt. — [[0265 - The Money Expert Do Not Buy A House!... The 10 Ways To Make REAL Money! R]] `20:20`
+- Een huis kopen is niet verkeerd: Ramit zegt dat hij er zelf ooit een koopt, ook als dat een slechte financiële beslissing is. De kern: reken de grootste aankoop van je leven door en voel je nooit schuldig over huren. — [[0265 - The Money Expert Do Not Buy A House!... The 10 Ways To Make REAL Money! R]] `19:15`
+- Over ongeveer 100 jaar zou vastgoed ruwweg inflatie hebben gevolgd, licht erboven; dat is verrassend omdat mensen inflatie en kosten niet meerekenen. ⚠️ — [[0265 - The Money Expert Do Not Buy A House!... The 10 Ways To Make REAL Money! R]] `22:55`
 - Huren is geen weggegooid geld: je betaalt voor waarde, net als bij een sushirestaurant. Kopen kan een goede financiële beslissing zijn, maar huren en het verschil beleggen ook. — [[0394 - Ramit Sethi Never Split The Bill, It's A Red Flag & Renting Isn't Wasting]] `01:01:13`
 - In de top 50 Amerikaanse steden is huren nu goedkoper dan kopen. Voorbeeld: huur 3.000 per maand, eigendom naast de deur 6.600, dus 3.600 extra, waarbij mensen onderhoud, belastingen, transactie- en opportuniteitskosten vergeten. ⚠️ — [[0394 - Ramit Sethi Never Split The Bill, It's A Red Flag & Renting Isn't Wasting]] `01:01:46`
 - Kopen heeft ook niet-financiële redenen (stabiliteit, buurt voor de kinderen, ruimte); begin met de cijfers (koop-versus-huurberekening, aflossingsschema), bepaal of het past in je rijk-leven-visie en weeg dan de niet-financiële factoren. — [[0394 - Ramit Sethi Never Split The Bill, It's A Red Flag & Renting Isn't Wasting]] `01:02:49`
@@ -34,4 +42,4 @@ afleveringen: 2
 - **5%-regel huren versus kopen**: Neem de huisprijs. → Vermenigvuldig met 5 procent (1% belasting, 1% onderhoud, 3% kapitaalkosten). → Deel door 12 voor de maandhuur waarbij je indifferent bent. → Kun je goedkoper huren, dan is huren financieel beter; pas aan voor belasting en allocatie. — [[0576 - Money Expert Buying A House Is A Mistake! Becoming Rich is Simple But You]] `31:35`
 
 ## Verwant
-[[Compound interest]], [[Index fund]], [[Opportunity cost]], [[Investing]], [[Generosity]], [[Automatic investing]], [[Housing]], [[Diversification]], [[Identity spending]], [[Financial independence]], [[Gender roles]], [[Prenup]], [[Fixed costs]], [[Children and money]], [[Marriage]]
+[[Opportunity cost]], [[Compound interest]], [[Index fund]], [[Conscious spending plan]], [[Money psychology]], [[Cryptocurrency]], [[Prenup]], [[Diversification]], [[Target date fund]], [[Fees]], [[Rich life]], [[Carrière & werk]], [[Phantom costs]], [[Impulsivity]], [[Income growth]]

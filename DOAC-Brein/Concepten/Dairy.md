@@ -23,4 +23,4 @@ afleveringen: 3
 - Zuivel is geen homogene groep: gefermenteerde zuivel (kaas, ongezoete yoghurt) verhoogt cholesterol niet, ondanks verzadigd vet, terwijl boter dat wel doet; de food matrix verklaart dit. — [[0432 - Leading Nutritional Scientist Seed Oils Are Not Bad For You! Eating This]] `1:19:18`
 
 ## Verwant
-[[Meditation]], [[Insulin resistance]], [[Functional medicine]], [[Adverse childhood experiences]], [[Intermittent fasting]], [[Microbiome]], [[Cholesterol]], [[Sleep]], [[Ultra-processed food]], [[Chronic stress]], [[Boundaries]], [[Veganism]], [[Autonomic nervous system]], [[Homocysteine]], [[Intergenerational trauma]]
+[[Microbiome]], [[Functional medicine]], [[Seed oil]], [[Intermittent fasting]], [[Meditation]], [[Adverse childhood experiences]], [[Insulin resistance]], [[Cholesterol]], [[Ultra-processed food]], [[Sleep]], [[Chronic stress]], [[Vagus nerve]], [[Evolutionary mismatch]], [[Breathwork]], [[Polyvagal theory]]

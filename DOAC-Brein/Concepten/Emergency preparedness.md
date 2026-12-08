@@ -17,4 +17,4 @@ afleveringen: 1
 - Voorraden aanleggen voor drie dagen voorkomt de paniek niet, omdat aanvallen kunnen terugkomen; effectiever is druk op politici om de vuurbreuken te nemen. ⚠️ — [[0630 - Iran War Expert If This Escalation Continues, 2027 Will Be Devastating!]] `1:19:47`
 
 ## Verwant
-[[Air power]], [[Escalation trap]], [[World War III]], [[Violent populism]], [[Midterm elections]], [[Lame duck Congress]], [[Transfer of power]], [[Sunk cost fallacy]], [[Checks and balances]], [[Instant Thunder]], [[Suicide terrorism]], [[Insurrection Act]], [[Decision making]], [[Ukraine war]], [[Political violence]]
+[[Lame duck Congress]], [[World War III]], [[Violent populism]], [[Checks and balances]], [[Cyber warfare]], [[Sunk cost fallacy]], [[Inspired terrorism]], [[Air power]], [[Firebreak]], [[Ukraine war]], [[Insurrection Act]], [[Midterm elections]], [[Decision making]], [[Escalation trap]], [[Political violence]]

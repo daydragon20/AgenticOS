@@ -9,4 +9,4 @@ Steven Bartlett blikt terug op de eerste 100 afleveringen en toont zes fragmente
 - [[0104 - Life Changing Lessons From 100 Of The World’s Greatest Minds]] — Zes fragmenten, één lijn: je prestaties en je welzijn hangen af van hoe je denkt
 
 ## Belangrijkste concepten
-[[Consistency]], [[Decision-making]], [[One degree of change]], [[Strengths]], [[Reframing]], [[Perspective]], [[Failure]], [[Vulnerability]], [[Growth mindset]], [[Fixed mindset]], [[Self-esteem]], [[Resilience]], [[Praise]], [[Visualization]], [[Chimp model]]
+[[Consistency]], [[Decision making]], [[One degree of change]], [[Strengths]], [[Reframing]], [[Perspective]], [[Failure]], [[Vulnerability]], [[Growth mindset]], [[Fixed mindset]], [[Self-esteem]], [[Resilience]], [[Praise]], [[Visualization]], [[Chimp model]]

@@ -13,4 +13,4 @@ afleveringen: 1
 - Focus verbeter je door obstakels te verwijderen in plaats van toe te voegen; het is makkelijker de ruis te verlagen dan het signaal te verhogen. — [[0624 - Neuroscientist Dr Sahar Yousef How to Break Phone Addiction and Focus]] `1:17:36`
 
 ## Verwant
-[[Multitasking]], [[Most important tasks]], [[Rumination]], [[Social connection]], [[Default settings]], [[Chronotype]], [[Grayscale]], [[Parkinson's law]], [[VIP notifications]], [[Cognitive bias]], [[Meaning of life]], [[Short-form content]], [[Neuroplasticity]], [[Emotional avoidance]], [[Insight]]
+[[Digital hygiene]], [[Flow]], [[Chronotype]], [[Variable reward]], [[Emotional avoidance]], [[Infinite scroll]], [[Dopamine]], [[Social connection]], [[Strategic automaticity]], [[Attention]], [[Progress principle]], [[Neuroplasticity]], [[Artificial intelligence]], [[Focus sprint]], [[Meaning of life]]

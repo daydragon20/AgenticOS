@@ -41,4 +41,4 @@ afleveringen: 5
 - **Nieuwe moeilijke gewoonte starten**: Plan de dag ervoor: tijd bepalen → Bereid rituelen voor (tas inpakken) → Plan met een vriend → Voer het uit; beloning komt later (runner's high) — [[0543 - Dopamine Expert Short Form Videos Are Frying Your Brain! This Is A Dopami]] `59:06`
 
 ## Verwant
-[[Sleep]], [[Stress]], [[Morning routine]], [[Vitamin D]], [[Habit]], [[Self-awareness]], [[Loneliness]], [[Trauma]], [[Self-compassion]], [[Circadian rhythm]], [[Omega-3]], [[Motivation]], [[Neuroplasticity]], [[Exercise]], [[Learning]]
+[[Sleep]], [[Vitamin D]], [[Morning routine]], [[Stress]], [[Habit]], [[Loneliness]], [[Self-awareness]], [[Self-compassion]], [[Trauma]], [[Circadian rhythm]], [[Motivation]], [[Learning]], [[Environment]], [[Exercise]], [[Neuroplasticity]]

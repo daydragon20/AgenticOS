@@ -20,4 +20,4 @@ afleveringen: 2
 - Ongeveer 70-80% van de doktersbezoeken betreft een voorkombare ziekte; preventie is dus ook financieel en sociaal verstandig, en ongelijkheid bepaalt wie toegang heeft tot beweging en goed voedsel. — [[0320 - World's No. 1 Exercise Professor Our Comfortable Lives Are Causing Cancer]] `52:16`
 
 ## Verwant
-[[Physical activity]], [[Diet]], [[Cancer]], [[Mismatch disease]], [[Senescence]], [[Workplace]], [[Blood sugar]], [[Commitment contract]], [[Inflammation]], [[Muscle mass]], [[Weight loss]], [[Plantar fasciitis]], [[Running]], [[Hyperbolic discounting]], [[Aging]]
+[[Physical activity]], [[Sedentary behavior]], [[Diet]], [[Cancer]], [[Mismatch disease]], [[Genetics]], [[Dopamine]], [[Strength training]], [[Play]], [[Exercise]], [[Plantar fasciitis]], [[Commitment contract]], [[Running]], [[Senescence]], [[Barefoot running]]

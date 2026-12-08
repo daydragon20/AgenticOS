@@ -16,4 +16,4 @@ afleveringen: 1
 - Een relatie vraagt risico, kwetsbaarheid en verantwoordelijkheid. Bij problemen willen mensen dat de ander verandert; de gast zegt: verander jezelf eerst. Doe het omdat het de relatie is die je zelf wilt, 'enlightened self-interest'. — [[0439 - Notable Moment Love Expert Reveals Why 80% Of Modern Relationships Fail]] `16:34`
 
 ## Verwant
-[[Resentment]], [[Gender differences]], [[Relationship]], [[Infidelity]], [[Triangular gaze]], [[Intimacy]], [[Novelty]], [[Maintenance sex]], [[Complacency]], [[Loneliness]], [[Erotic desire]], [[Gratitude]], [[Autonomy]], [[Sexual frustration]]
+[[Resentment]], [[Erotic desire]], [[Gender differences]], [[Infidelity]], [[Sexual frustration]], [[Gratitude]], [[Complacency]], [[Autonomy]], [[Intimacy]], [[Novelty]], [[Triangular gaze]], [[Relationships]], [[Maintenance sex]], [[Loneliness]]

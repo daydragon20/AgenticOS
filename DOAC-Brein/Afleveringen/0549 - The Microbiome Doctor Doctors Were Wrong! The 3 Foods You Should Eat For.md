@@ -17,10 +17,10 @@ concepten:
   - "[[Depression]]"
   - "[[Parkinson's disease]]"
   - "[[Plant diversity]]"
-  - "[[Prebiotic]]"
+  - "[[Prebiotics]]"
   - "[[Probiotic]]"
   - "[[Fermented food]]"
-  - "[[Postbiotic]]"
+  - "[[Postbiotics]]"
   - "[[Ultra-processed food]]"
   - "[[Hyperpalatable food]]"
   - "[[Polyphenols]]"
@@ -28,7 +28,7 @@ concepten:
   - "[[Fiber]]"
   - "[[Time-restricted eating]]"
   - "[[Ketogenic diet]]"
-  - "[[GLP-1 agonists]]"
+  - "[[GLP-1 agonist]]"
   - "[[Microplastics]]"
   - "[[Early life trauma]]"
   - "[[Oral microbiome]]"
@@ -61,13 +61,13 @@ Spector betoogt dat het brein geen apart orgaan is maar reageert op signalen van
 - Type 2-diabetes maakt je ongeveer vier keer zo vaak ziek aan een hersenziekte (depressie, bipolair, schizofrenie, epilepsie). `23:55` — [[Metabolic health]]
 - Darmmicroben zijn zeer specifiek: sommige eten alleen bepaalde stoffen, bijvoorbeeld één soort die koffie afbreekt (in het transcript 'Lorenabacta') en daarbij stoffen maakt die mogelijk verklaren waarom koffie goed is voor het hart. Een gevarieerd dieet is als een dierentuin met zeldzame dieren die elk eigen voer nodig hebben. `25:59` — [[Gut microbiome]], [[Plant diversity]]
 - Goede microben verdringen slechte door ze uit te hongeren; slechte microben leven van junkfood, slechte vetten en kunstmatige stoffen. `28:06` — [[Gut microbiome]]
-- Prebiotica verbeterden de darmmicroben veel meer dan een probioticum: ongeveer 40 van 100 sleutelmicroben veranderden tegenover ongeveer 4-5 bij Lactobacillus rhamnosus. Probiotica nestelen waarschijnlijk niet maar prikkelen het immuunsysteem hoger in de dunne darm. `33:24` ⚠️ *betwist* — [[Prebiotic]], [[Probiotic]]
+- Prebiotica verbeterden de darmmicroben veel meer dan een probioticum: ongeveer 40 van 100 sleutelmicroben veranderden tegenover ongeveer 4-5 bij Lactobacillus rhamnosus. Probiotica nestelen waarschijnlijk niet maar prikkelen het immuunsysteem hoger in de dunne darm. `33:24` ⚠️ *betwist* — [[Prebiotics]], [[Probiotic]]
 - Zoe test microben met een nieuwe score op 100 gemeenschappelijke microben (50 goed, 50 slecht) omdat mensen maar ongeveer 20% van hun microben delen; diversiteit alleen is een slechtere maat. Gepubliceerd in Nature. `33:24` — [[Gut microbiome]]
 - De dikke darm herbergt 99% van de microben en zet vezels om in korte-keten-vetzuren; de darm heeft een eigen zenuwstelsel ('tweede brein', eerder gevormd) en bevat 70% van de immuuncellen. `37:33` — [[Enteric nervous system]], [[Short-chain fatty acids]], [[Gut microbiome]]
 - Mondhygiëne telt: wie niet flost verdubbelt het dementierisico. Ontstoken tandvlees laat ontstekingsminnende microben ontstaan die vermoedelijk via de mond naar het brein gaan. `39:44` ⚠️ *betwist* — [[Oral microbiome]], [[Dementia]]
 - Mitochondriën stammen af van microben; ze zijn belangrijk voor ontstekingsremming, genexpressie en hersengezondheid. `42:49` — [[Inflammation]]
 - Gefermenteerd voedsel verlaagde in een Stanford-studie met 28 mensen (vijf porties per dag, ongeveer een maand) ontstekingswaarden in het bloed met ongeveer 25% vergeleken met een vezeldieet. `48:32` ⚠️ *betwist* — [[Fermented food]], [[Inflammation]]
-- Ook dode gefermenteerde producten (postbiotica) hebben in placebogecontroleerde trials enig voordeel, mogelijk via celwandresten die het immuunsysteem kalmeren; Spector veranderde van mening over gepasteuriseerde kombucha. `53:45` ⚠️ *betwist* — [[Postbiotic]], [[Fermented food]]
+- Ook dode gefermenteerde producten (postbiotica) hebben in placebogecontroleerde trials enig voordeel, mogelijk via celwandresten die het immuunsysteem kalmeren; Spector veranderde van mening over gepasteuriseerde kombucha. `53:45` ⚠️ *betwist* — [[Postbiotics]], [[Fermented food]]
 - Voeg eiwit uit bonen, peulvruchten, paddenstoelen en volle granen toe; daardoor krijg je tegelijk vezels, waarvan 90% van de mensen te weinig eet. Eiwitshakes alleen laten de microben uithongeren. Volgens hem krijgt 90% genoeg eiwit. `55:50` ⚠️ *betwist* — [[Fiber]], [[Plant diversity]]
 - Calorieën zijn een slechte maat: caloriebeperking werkt voor de meeste mensen niet omdat honger stijgt (zoals GLP-1-medicijnen laten zien) en gewicht terugkomt. Kies hele voedingsmiddelen met de oorspronkelijke structuur. `57:22` ⚠️ *betwist* — [[Ultra-processed food]]
 - Additieven (emulgatoren, conserveermiddelen, gommen, kleurstoffen, smaakstoffen, kunstmatige zoetstoffen) zijn gemaakt om je te misleiden en schaden microben die dat nooit eerder in de natuur tegenkwamen. Zoe gebruikt nu een schaal nul/mild/matig/hoog risico. `58:27` — [[Ultra-processed food]], [[Gut microbiome]]
@@ -77,14 +77,14 @@ Spector betoogt dat het brein geen apart orgaan is maar reageert op signalen van
 - Felle natuurlijke kleuren en bitterheid wijzen op polyfenolen, die microben voeden en korte-keten-vetzuren stimuleren (bessen, paarse kool, broccoli, extra vierge olijfolie, koffie, rode wijn, pure chocolade). `1:06:47` — [[Polyphenols]], [[Short-chain fatty acids]]
 - Een lange nachtelijke vastenperiode geeft de darm rust, verbetert de darmwand (minder lek en ontsteking) en laat microben opruimen. In een Zoe-studie met meer dan 100.000 mensen haakte een derde af bij 14 uur, een derde bleef het na twee jaar doen en een derde deed het soms. `1:08:22` — [[Time-restricted eating]], [[Gut microbiome]]
 - Keto reset mogelijk het brein (bewezen bij therapieresistente epilepsie bij kinderen), maar voor psychische klachten is het bewijs anekdotisch en zonder controlegroep; langdurig keto is volgens Spector slecht voor de darm. `1:12:31` ⚠️ *betwist* — [[Ketogenic diet]]
-- GLP-1-medicijnen zullen geneeskunde veranderen en verlagen waarschijnlijk dementie, verslaving en gokken, mogelijk via ontstekingsremming; zorg is de afwezigheid van leefstijladvies en onbekend effect op drijfveren. `1:22:58` ⚠️ *betwist* — [[GLP-1 agonists]]
+- GLP-1-medicijnen zullen geneeskunde veranderen en verlagen waarschijnlijk dementie, verslaving en gokken, mogelijk via ontstekingsremming; zorg is de afwezigheid van leefstijladvies en onbekend effect op drijfveren. `1:22:58` ⚠️ *betwist* — [[GLP-1 agonist]]
 - Vroeg trauma verhoogt het risico op vrijwel alle hersenziekten en houdt ontstekingswaarden in het bloed verhoogd; praattherapie verlaagt ontsteking en stress, vergelijkbaar met vriendschap. `1:27:39` ⚠️ *betwist* — [[Early life trauma]], [[Inflammation]], [[Social connection]]
 - Spector zat in de hoogste 20% voor microplastics in het bloed, vooral de kleine deeltjes uit de lucht van decennia fietsen in Londen; of microplastics echt schadelijk zijn is volgens hem nog niet opgelost. `1:20:53` ⚠️ *betwist* — [[Microplastics]]
 
 ## Concreet advies
 - **Eet bewust en stop even om te denken wat je eet.** — Regel 1 van zijn acht darmregels. **Hoe:** Eet niet blind voor de tv; vraag je af wat erin zit, of het goed voor je is en hoe het je gaat laten voelen. `24:58` — [[Food environment]]
 - **Eet 30 verschillende planten per week.** — Verschillende chemicaliën voeden zoveel mogelijk goede microben. **Hoe:** Diversiteit aan planten, ook zeldzamer (zeewier, paddenstoelen, baobab); Zoe's Daily 30 (34 vriesgedroogde planten) is een makkelijke manier, eroverheen strooien. Spector is investeerder in Zoe. `25:28` — [[Plant diversity]], [[Gut microbiome]]
-- **Eet drie porties gefermenteerd voedsel per dag.** — Verlaagt ontsteking; in een Zoe-studie met ongeveer 6.000 deelnemers merkte ongeveer de helft meer stemming, energie en minder honger. **Hoe:** Yoghurt, kefir, kaas (behalve Amerikaanse), zuurkool, kimchi, kombucha, waterkefir, miso, tempeh en sourdough; ook gepasteuriseerde versies helpen. `48:32` — [[Fermented food]], [[Postbiotic]]
+- **Eet drie porties gefermenteerd voedsel per dag.** — Verlaagt ontsteking; in een Zoe-studie met ongeveer 6.000 deelnemers merkte ongeveer de helft meer stemming, energie en minder honger. **Hoe:** Yoghurt, kefir, kaas (behalve Amerikaanse), zuurkool, kimchi, kombucha, waterkefir, miso, tempeh en sourdough; ook gepasteuriseerde versies helpen. `48:32` — [[Fermented food]], [[Postbiotics]]
 - **Kies echte yoghurt met vet en mijd 'zero fat'-producten.** — Vet is nodig en de USDA heeft zijn advies voor vetvrij gewijzigd. **Hoe:** Leen de volle versie; zero fat betekent vaak zetmeel of suiker als vulling. `50:36` — [[Ultra-processed food]]
 - **Kies andere eiwitbronnen dan vlees en eieren.** — Je krijgt eiwit én vezels; zonder vezels laat een eiwitshake je microben verhongeren. **Hoe:** Bonen, peulvruchten, paddenstoelen, volle granen zoals quinoa en parelgerst in plaats van rijst. `55:50` — [[Fiber]], [[Plant diversity]]
 - **Beoordeel eten op kwaliteit, niet op calorieën.** — Caloriebeperking verhoogt honger en gewicht komt terug. **Hoe:** Kies hele voedingsmiddelen met hun oorspronkelijke structuur; negeer calorielabels en vermijd 'light'-producten. `57:22` — [[Ultra-processed food]]
@@ -94,7 +94,7 @@ Spector betoogt dat het brein geen apart orgaan is maar reageert op signalen van
 - **Geef je darm een nachtelijke rustperiode.** — Verbetert de darmwand en stofwisseling; wees flexibel, een derde vindt het te zwaar. **Hoe:** Eet binnen ongeveer 10 uur en vast 12-14 uur 's nachts; sla late snacks over. *(voor: Wie het volhoudt zonder hongerstress)* `1:08:53` — [[Time-restricted eating]]
 - **Flos regelmatig.** — Slechte mondhygiëne verdubbelt het dementierisico (ontsteking via mondmicroben). **Hoe:** Dagelijks tandvlees schoonhouden. `39:44` — [[Oral microbiome]], [[Dementia]]
 - **Drink koffie als je het verdraagt.** — Verlaagt hartziektenrisico met ongeveer 25% en geeft minder ritmestoornissen. **Hoe:** Twee tot vijf kopjes per dag; matcha is een rustiger alternatief. *(niet voor: Mensen die caffeïne traag metaboliseren, slaapproblemen of angst hebben)* `29:08` — [[Polyphenols]]
-- **Gebruik GLP-1-medicijnen niet zonder voedingsadvies.** — Anders volgt jojo-effect en minder profijt. **Hoe:** Gebruik het venster waarin honger is uitgeschakeld om blijvend andere eetgewoonten aan te leren (bijv. een app of programma). *(voor: Wie ze echt nodig heeft)* `1:23:28` — [[GLP-1 agonists]]
+- **Gebruik GLP-1-medicijnen niet zonder voedingsadvies.** — Anders volgt jojo-effect en minder profijt. **Hoe:** Gebruik het venster waarin honger is uitgeschakeld om blijvend andere eetgewoonten aan te leren (bijv. een app of programma). *(voor: Wie ze echt nodig heeft)* `1:23:28` — [[GLP-1 agonist]]
 - **Sauna twee keer per week, eventueel gevolgd door koud.** — Werkt als training voor bloedvaten van lichaam en brein en voelt goed. **Hoe:** Twee keer per week; koude duik is optioneel (nut onzeker). `1:26:07` — [[Cold and heat exposure]]
 - **Onderhoud een vaste kring van vrienden.** — Eenzaamheid is zeer slecht voor het brein; gelukkige blauwe-zone-bevolkingen hebben een rijk sociaal leven. **Hoe:** Regelmatig samen eten en afspreken. `1:26:38` — [[Social connection]]
 - **Beperk plastic en filter water.** — Voorzichtigheidsprincipe; bewijs voor schade is niet beslecht. **Hoe:** Vermijd plastic bakjes en flessen, installeer een waterfilter. `1:21:24` — [[Microplastics]]
@@ -201,7 +201,7 @@ Spector betoogt dat het brein geen apart orgaan is maar reageert op signalen van
 - Food for Life: The Food for Life Cookbook - Zoe
 
 ## Concepten
-[[Gut-brain axis]], [[Gut microbiome]], [[Inflammation]], [[Metabolic health]], [[Dementia]], [[Depression]], [[Parkinson's disease]], [[Plant diversity]], [[Prebiotic]], [[Probiotic]], [[Fermented food]], [[Postbiotic]], [[Ultra-processed food]], [[Hyperpalatable food]], [[Polyphenols]], [[Short-chain fatty acids]], [[Fiber]], [[Time-restricted eating]], [[Ketogenic diet]], [[GLP-1 agonists]], [[Microplastics]], [[Early life trauma]], [[Oral microbiome]], [[Enteric nervous system]], [[Social connection]], [[Food environment]], [[Cold and heat exposure]]
+[[Gut-brain axis]], [[Gut microbiome]], [[Inflammation]], [[Metabolic health]], [[Dementia]], [[Depression]], [[Parkinson's disease]], [[Plant diversity]], [[Prebiotics]], [[Probiotic]], [[Fermented food]], [[Postbiotics]], [[Ultra-processed food]], [[Hyperpalatable food]], [[Polyphenols]], [[Short-chain fatty acids]], [[Fiber]], [[Time-restricted eating]], [[Ketogenic diet]], [[GLP-1 agonist]], [[Microplastics]], [[Early life trauma]], [[Oral microbiome]], [[Enteric nervous system]], [[Social connection]], [[Food environment]], [[Cold and heat exposure]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Regelmatig sauna gebruiken]] *(9 afl.)*

@@ -18,4 +18,4 @@ afleveringen: 1
 - Seks is een kanarie in de kolenmijn: bij bijna elk stel begon het sinken van het schip met een verandering in seks. Soms is seks oorzaak, soms gevolg van onvriendelijkheid; altijd is het een element. — [[0352 - The Divorce Expert 86% of People Who Divorce Remarry! Why Sex Is Causing]] `1:04:57`
 
 ## Verwant
-[[Attraction]], [[Infidelity]], [[Preventative maintenance]], [[Divorce]], [[Impermanence]], [[Social comparison]], [[Money and power]], [[Marriage]], [[Mindfulness]], [[Postnuptial agreement]], [[Prenuptial agreement]], [[Soulmate]], [[Gender differences]], [[Commitment]], [[Fidelity clause]]
+[[Social comparison]], [[Open relationship]], [[Marriage]], [[Commitment]], [[Divorce]], [[Attraction]], [[Domestic violence]], [[Mindfulness]], [[Tradition]], [[Soulmate]], [[Fidelity clause]], [[Gender differences]], [[Postnuptial agreement]], [[Preventative maintenance]], [[Hit send now]]

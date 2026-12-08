@@ -106,4 +106,4 @@ afleveringen: 20
 - Als je rijker wordt stijgen je kosten en ook je vergelijkingsgroep; je bent arm in een andere klasse. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `2:00:39`
 
 ## Verwant
-[[Authenticity]], [[Communication]], [[Gratitude]], [[Relationships]], [[Social media]], [[Hedonic adaptation]], [[Resilience]], [[Regret]], [[Parenting]], [[Depression]], [[Purpose]], [[Happiness]], [[Self-awareness]], [[Mindfulness]], [[Identity]]
+[[Relationships]], [[Communication]], [[Authenticity]], [[Gratitude]], [[Resilience]], [[Regret]], [[Hedonic adaptation]], [[Social media]], [[Parenting]], [[Depression]], [[Happiness]], [[Purpose]], [[Identity]], [[Mindfulness]], [[Self-awareness]]

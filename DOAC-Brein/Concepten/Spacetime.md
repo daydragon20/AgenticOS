@@ -16,4 +16,4 @@ afleveringen: 1
 - Als het bewustzijn fundamenteel is kun je technologie bouwen buiten ruimte-tijd: zoals in een spel de positie van de auto veranderd wordt door een registerwaarde te wijzigen, zou reizen naar Andromeda (2,4 miljoen lichtjaar) niet door ruimte-tijd hoeven te gaan. Atoombommen zouden vergeleken 'vuurwerk' zijn. ⚠️ — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]] `1:26:29`
 
 ## Verwant
-[[Meditation]], [[Perception]], [[Curiosity]], [[Non-attachment]], [[Ethics of technology]], [[Simulation theory]], [[Suffering]], [[Conscious agent theory]], [[Christianity]], [[Meaning of life]], [[Dreaming]], [[Trauma]], [[Artificial intelligence]], [[Evolution by natural selection]], [[Ego]]
+[[Conscious agent theory]], [[Christianity]], [[Society]], [[Active inference]], [[Creativity]], [[Non-attachment]], [[Suffering]], [[Fitness payoff]], [[Spirituality]], [[Identity]], [[Near-death experience]], [[Reality]], [[Meditation]], [[Acceptance]], [[Artificial intelligence]]

@@ -9,4 +9,4 @@ Serie-ondernemer en investeerder: verkocht MicroSolutions en broadcast.com (aan 
 - [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]] — Cuban stelt dat succes in zaken komt van één ding echt goed worden, verkopen kunnen, voorbereiding en uitgestelde bevrediging, niet van get-rich-quick-schema's of geld ophalen
 
 ## Belangrijkste concepten
-[[Sales]], [[Focus]], [[Deliberate practice]], [[Delayed gratification]], [[Preparation]], [[Compound interest]], [[Market bubble]], [[Meme stock]], [[Bear market]], [[Debt bubble]], [[Artificial intelligence]], [[AI agents]], [[Creative destruction]], [[Cognitive dissonance]], [[Latency]]
+[[Sales]], [[Focus]], [[Deliberate practice]], [[Delayed gratification]], [[Preparation]], [[Compound interest]], [[Market bubble]], [[Meme stock]], [[Bear market]], [[Debt bubble]], [[Artificial intelligence]], [[AI agent]], [[Creative destruction]], [[Cognitive dissonance]], [[Latency]]

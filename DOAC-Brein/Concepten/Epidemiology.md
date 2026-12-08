@@ -15,4 +15,4 @@ afleveringen: 2
 - De meeste meta-analyses laten voor bijna elke kankersoort lagere incidentie zien bij koffiedrinkers, maar niet unaniem en de studies zijn moeilijk. Een eventueel effect is volgens de gast klein vergeleken met bijvoorbeeld roken. — [[0300 - The Coffee Expert The Surprising Link Between Coffee, Mental Health, Depr]] `17:48`
 
 ## Verwant
-[[Gut microbiome]], [[Coffee]], [[Depression]], [[Calorie counting]], [[Food industry lobbying]], [[Gluten intolerance]], [[Gut-brain axis]], [[Probiotics]], [[Plant diversity]], [[Personalized nutrition]], [[Artificial sweetener]], [[ADHD]], [[Glucose spike]], [[Vitamin supplement]], [[Intermittent fasting]]
+[[Coffee]], [[Polyphenols]], [[Gut microbiome]], [[Depression]], [[Time-restricted eating]], [[Vitamin supplement]], [[Glucose spike]], [[ADHD]], [[Plant diversity]], [[Food industry lobbying]], [[Blastocystis]], [[Exercise]], [[Calorie counting]], [[Fermented food]], [[Intermittent fasting]]

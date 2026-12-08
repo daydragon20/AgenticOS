@@ -14,4 +14,4 @@ afleveringen: 1
 - Die dreiging smeedt Iraniers, ook de pro-democratische beweging, aan hun regering en verhoogt de steun voor Iraanse kernwapens. Pape had eerder voorspeld dat het democratiseringsmomentum zou vervagen door nationalisme. — [[0571 - Are We Heading Into A Ground War With Iran The 70% Probability You Need T]] `43:23`
 
 ## Verwant
-[[Ground war]], [[Inflation]], [[Escalation trap]], [[Oil supply shock]], [[Decapitation strategy]], [[Horizontal escalation]], [[Air campaign]], [[Nuclear Non-Proliferation Treaty]], [[Sunk cost]], [[Polarization]], [[Legitimacy shock cycle]], [[Nuclear deterrence]], [[Diplomatic spoiler]], [[Security guarantor]], [[Strait of Hormuz]]
+[[Inflation]], [[Decapitation strategy]], [[Diplomatic spoiler]], [[Nuclear deterrence]], [[Ground war]], [[Nuclear enrichment]], [[Balance of power]], [[Multipolarity]], [[Oil supply shock]], [[Legitimacy shock cycle]], [[Air campaign]], [[Security guarantor]], [[Escalation trap]], [[NATO]], [[Nuclear Non-Proliferation Treaty]]

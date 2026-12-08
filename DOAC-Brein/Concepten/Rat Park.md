@@ -21,4 +21,4 @@ afleveringen: 3
 - Rat Park (Bruce Alexander): ratten in een verrijkte omgeving drukken veel minder op de cocaineknop; omgeving doet ertoe. IJsland bouwde sportzalen en jeugdsport en zag minder drugsgebruik bij jongeren. — [[0543 - Dopamine Expert Short Form Videos Are Frying Your Brain! This Is A Dopami]] `1:29:32`
 
 ## Verwant
-[[Addiction]], [[Loneliness]], [[Social media]], [[Stigma]], [[Trauma]], [[Neuroplasticity]], [[Dopamine]], [[Psychedelics]], [[Meaning]], [[Cannabis legalization]], [[Materialism]], [[Outrage]], [[Remote work]], [[Extrinsic values]], [[Childhood trauma]]
+[[Addiction]], [[Relationships]], [[Stigma]], [[Loneliness]], [[Social media]], [[Dopamine]], [[Neuroplasticity]], [[Trauma]], [[Childhood trauma]], [[Extrinsic values]], [[Outrage]], [[Deferred gratification]], [[Social prescribing]], [[Shame]], [[Depression]]

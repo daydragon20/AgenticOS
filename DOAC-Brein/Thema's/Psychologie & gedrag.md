@@ -6,7 +6,7 @@ type: thema
 276 afleveringen.
 
 ## Kernconcepten
-[[Resilience]], [[Authenticity]], [[Loneliness]], [[Social media]], [[Gratitude]], [[Anxiety]], [[Grief]], [[Parenting]], [[Trauma]], [[Identity]], [[Imposter syndrome]], [[Self-awareness]], [[Purpose]], [[Vulnerability]], [[Artificial intelligence]], [[Mental health]], [[Therapy]], [[Addiction]], [[Happiness]], [[Leadership]], [[Trust]], [[Boundaries]], [[Active listening]], [[Depression]], [[Entrepreneurship]], [[Failure]], [[Attachment style]], [[Confidence]], [[Masculinity]], [[Empathy]], [[Meditation]], [[Work-life balance]], [[Perfectionism]], [[Emotional regulation]], [[Self-worth]], [[Sleep]], [[Forgiveness]], [[Motivation]], [[Burnout]], [[Childhood trauma]]
+[[Resilience]], [[Authenticity]], [[Loneliness]], [[Imposter syndrome]], [[Social media]], [[Gratitude]], [[Anxiety]], [[Grief]], [[Parenting]], [[Trauma]], [[Identity]], [[Self-awareness]], [[Purpose]], [[Vulnerability]], [[Therapy]], [[Artificial intelligence]], [[Mental health]], [[Addiction]], [[Happiness]], [[Relationships]], [[Leadership]], [[Emotional regulation]], [[Trust]], [[Boundaries]], [[Active listening]], [[Depression]], [[Entrepreneurship]], [[Failure]], [[Attachment style]], [[Confidence]], [[Meditation]], [[Masculinity]], [[Empathy]], [[Work-life balance]], [[Creativity]], [[Perfectionism]], [[Burnout]], [[Self-worth]], [[Sleep]], [[Forgiveness]]
 
 ## Afleveringen
 - [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]]

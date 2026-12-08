@@ -22,4 +22,4 @@ afleveringen: 1
 - **Gecompoundeerde tirzepatide-vial met microdosering**: Trek de gewenste dosis op met een kleine spuit uit de vial → Verdeel de wekelijkse dosis in meerdere kleine doses door de week in plaats van één grote → Pas de dosis aan op honger en bijwerkingen onder begeleiding van een arts — [[0573 - Why Are Peptides Suddenly Everywhere The FDA Ban That Backfired]] `30:38`
 
 ## Verwant
-[[Peptide]], [[Myostatin inhibitor]], [[Beweging & sport]], [[Telomere]], [[Testosterone]], [[Insulin resistance]], [[BPC-157]], [[Growth hormone]], [[Weight loss]], [[GLP-1]], [[Drug regulation]], [[Enhanced Games]], [[Growth hormone secretagogue]], [[Compounding pharmacy]], [[Gray market]]
+[[Peptide]], [[BPC-157]], [[Beweging & sport]], [[TB-500]], [[Metabolic syndrome]], [[Myostatin inhibitor]], [[Retatrutide]], [[Weight loss]], [[Growth hormone secretagogue]], [[Erectile dysfunction]], [[Trade-offs]], [[Telomere]], [[Pharmaceutical industry]], [[Male fertility]], [[Epithalon]]

@@ -13,4 +13,4 @@ afleveringen: 1
 - Huff erkent adaptatie maar wijst gemeenschappelijke afstamming van eenvoudige organismen af en noemt 'voeg miljoenen jaren toe' een te makkelijke verklaring; hij vindt dat de grotere vragen (hoe komt geest uit niet-geest, alles uit niets) onbeantwoord blijven. ⚠️ — [[0561 - Christianity Expert The Historical Case for Jesus]] `54:05`
 
 ## Verwant
-[[Prayer]], [[New atheism]], [[Repentance]], [[Historical reliability of the Bible]], [[Biblical manuscripts]], [[Loneliness]], [[Expressive individualism]], [[Mythological drift]], [[Simulation theory]], [[Problem of evil]], [[Grace]], [[Faith]], [[Evolution]], [[Artificial intelligence]], [[Identity]]
+[[Moral objectivism]], [[Repentance]], [[Community]], [[Evolution]], [[Loneliness]], [[Problem of evil]], [[Identity]], [[Grace]], [[Meaning and purpose]], [[Hell]], [[Artificial intelligence]], [[Prayer]], [[Gratitude]], [[Resurrection]], [[New atheism]]

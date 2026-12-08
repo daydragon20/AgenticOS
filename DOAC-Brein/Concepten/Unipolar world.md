@@ -14,4 +14,4 @@ afleveringen: 1
 - Bustamante vindt de VS een zero-sum-cultuur en dat landen die nabij de top staan wel moeten streven naar dominantie; Radd merkt op dat unipolariteit sinds de jaren negentig juist destabiliserend heeft gewerkt. ⚠️ — [[0492 - WW3 Threat Assessment The War Has Quietly Started & No One’s Trying to St]] `32:46`
 
 ## Verwant
-[[Uranium enrichment]], [[Launch on warning]], [[Open-source intelligence]], [[Rare earth minerals]], [[Dead hand system]], [[Nuclear threshold state]], [[Intelligence]], [[Nuclear attribution]], [[MIRV]], [[Autonomous weapons]], [[Polarization]], [[Media literacy]], [[Civic literacy]], [[Nuclear deterrence]], [[Tactical nuclear weapon]]
+[[Dirty bomb]], [[Nuclear attribution]], [[Cognitive dissonance]], [[Civic literacy]], [[Launch on warning]], [[Rare earth minerals]], [[Nuclear deterrence]], [[Media literacy]], [[Nuclear threshold state]], [[Tactical nuclear weapon]], [[Intelligence]], [[Autonomous weapons]], [[Deepfake]], [[Nuclear winter]], [[Information warfare]]

@@ -16,4 +16,4 @@ afleveringen: 1
 - Hij bepaalde een jaar geleden dat hij een gezonde, zware man wil zijn: beter eten en bewegen is te combineren met een zware lichaamsbouw. — [[0618 - Druski They're Lying To You About Overnight Success!]] `1:34:02`
 
 ## Verwant
-[[Consistency]], [[Small steps]], [[Investing in yourself]], [[Avoidant attachment]], [[Fulfillment]], [[Self-awareness]], [[Purpose]], [[Childhood trauma]], [[Rejection]], [[Relationships]], [[Comedy]], [[Hypervigilance]], [[Fame]], [[Greatness]], [[Self-belief]]
+[[Forgiveness]], [[Resilience]], [[Solitude]], [[Comedy]], [[Childhood trauma]], [[Relationships]], [[Hypervigilance]], [[Greatness]], [[Fame]], [[Consistency]], [[Avoidant attachment]], [[Self-awareness]], [[Self-belief]], [[Small steps]], [[Purpose]]

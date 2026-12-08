@@ -18,4 +18,4 @@ afleveringen: 1
 - In de stichting gaat het om drie dingen: rethink, rehumanize, reintegrate; ook het personeel verdient respect. — [[0194 - The Man Wrongfully Convicted Of A Murder He Didn’t Commit Raphael Rowe]] `1:43:04`
 
 ## Verwant
-[[Judgment]], [[Role models]], [[Peer pressure]], [[Wrongful conviction]], [[Childhood trauma]], [[Institutionalisation]], [[Hope]], [[Fatherhood]], [[Miscarriage of justice]], [[Identity]], [[Racism]], [[Media]], [[Resilience]], [[Rehabilitation]], [[Forgiveness]]
+[[Role model]], [[Wrongful conviction]], [[Forgiveness]], [[Resilience]], [[Fatherhood]], [[Hope]], [[Childhood trauma]], [[Identity]], [[Media]], [[Miscarriage of justice]], [[Peer pressure]], [[Education]], [[Mental health]], [[Agency]], [[Rehabilitation]]

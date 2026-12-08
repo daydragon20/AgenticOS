@@ -15,4 +15,4 @@ afleveringen: 2
 - Newsom bepleit een abundance-mindset en een gedeeld verhaal ('Californian dream', Bobby Kennedy, maanreis) om het land weer samen te voegen; scheiden is geen optie. — [[0496 - Gavin Newsom, The Next President Of The US America's At Breaking Point &]] `1:39:35`
 
 ## Verwant
-[[Loneliness]], [[Parenting]], [[Alignment]], [[AGI]], [[Emergency]], [[Ethics]], [[Prisoner's dilemma]], [[Emergent properties]], [[Control problem]], [[Sentience]], [[Regulation]], [[Hope]], [[Climate change]], [[Social media]], [[Universal basic income]]
+[[Loneliness]], [[Hope]], [[Climate change]], [[Alignment]], [[Universal basic income]], [[Ethics]], [[Creativity]], [[Regulation]], [[Emergency]], [[Prisoner's dilemma]], [[Detachment]], [[Artificial intelligence]], [[Singularity]], [[Human connection]], [[Job displacement]]

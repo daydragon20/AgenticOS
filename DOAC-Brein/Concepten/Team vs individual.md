@@ -16,4 +16,4 @@ afleveringen: 1
 - Moyes verwacht van zijn spelers hard werken, eerlijkheid in inzet en teamgeest; een solide teambasis geeft consistentie, individuen geven pieken en dalen. — [[0213 - David Moyes Reveals The Truth About Managing The Worlds Greatest Teams]] `1:16:30`
 
 ## Verwant
-[[Career]], [[Discipline]], [[Gut feeling]], [[Leadership]], [[Effort]], [[Praise]], [[Succession]], [[Spending money]], [[Work-life balance]], [[Due diligence]], [[Team culture]], [[Relationships]], [[Reputation]], [[Decision making]], [[Delivering bad news]]
+[[Resilience]], [[Gut feeling]], [[Winning habit]], [[Hiring]], [[Praise]], [[Owner interference]], [[Work-life balance]], [[Relationships]], [[Planning]], [[Team culture]], [[Succession]], [[Career]], [[Spending money]], [[Decision making]], [[Effort]]

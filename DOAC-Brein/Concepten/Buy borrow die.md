@@ -14,4 +14,4 @@ afleveringen: 1
 - Een lening tegen aandelen wordt niet belast; als de koers daalt verkoopt de bank een deel. Slimme mensen gaan failliet door te veel te lenen, dus het is risicovol. — [[0423 - The Top 7 Money Making Hacks For 2025 That Are PROVEN To Work! Do Not Buy]] `41:34`
 
 ## Verwant
-[[Compound interest]], [[Cryptocurrency]], [[Diversification]], [[Financial danger zone]], [[Skill stacking]], [[Real estate]], [[Ownership]], [[Blockchain]], [[Index fund]], [[Leverage]], [[Target date fund]], [[Capital allocation]], [[Niche specialization]], [[Self-custody]], [[Deal structuring]]
+[[Qualified small business stock]], [[Tax avoidance]], [[Automation]], [[Endurance]], [[Real estate]], [[Dollar cost averaging]], [[Dopamine]], [[Compound interest]], [[Conscious spending plan]], [[Financial danger zone]], [[Behavioral finance]], [[Cryptocurrency]], [[Leverage]], [[Capital allocation]], [[Diversification]]

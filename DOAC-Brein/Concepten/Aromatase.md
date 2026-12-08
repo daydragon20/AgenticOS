@@ -13,4 +13,4 @@ afleveringen: 1
 - Het gemiddelde testosteronniveau daalde van rond 600 (late jaren 90) naar rond 450 (2015), ongeveer 25 procent, door hormoonverstorende stoffen, obesitas, diabetes en ultrabewerkt voedsel. — [[0575 - Sex Scientist Phone Addiction Is Killing Your Sex Life More Than Porn!]] `01:09:06`
 
 ## Verwant
-[[Mediterranean diet]], [[Performance anxiety]], [[Microplastics]], [[Stress]], [[Sensate focus]], [[SHBG]], [[Androgen receptor sensitivity]], [[GLP-1 agonists]], [[Parasympathetic nervous system]], [[Loneliness]], [[Anabolic steroids]], [[Sleep apnea]], [[Testosterone]], [[Morning erection]], [[Endocrine disruptors]]
+[[Pornography]], [[Anabolic steroids]], [[Kegel exercises]], [[Penis size]], [[Cardiovascular exercise]], [[Dopamine]], [[Loneliness]], [[Sensate focus]], [[Fiber]], [[Androgen receptor sensitivity]], [[Parasympathetic nervous system]], [[Flow state]], [[Sarcopenia]], [[Social influence]], [[GLP-1 agonist]]

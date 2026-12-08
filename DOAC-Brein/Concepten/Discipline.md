@@ -117,4 +117,4 @@ afleveringen: 27
 - **Koude duik van Robbins**: Gebruik eerst de jacuzzi om het lichaam te openen → Stap in de koude plons en duik direct onder water, voorbij je hoofd → Onderhandel niet en wacht niet; reageer op het commando 'go' → Doe het dagelijks, ook als je er niet naar uitkijkt — [[0546 - Tony Robbins No One Is Ready For What's Coming! Why The Next Decade Will]] `49:51`
 
 ## Verwant
-[[Resilience]], [[Motivation]], [[Identity]], [[Leadership]], [[Relationships]], [[Communication]], [[Parenting]], [[Work-life balance]], [[Authenticity]], [[Social media]], [[Confidence]], [[Happiness]], [[Mental health]], [[Imposter syndrome]], [[Gratitude]]
+[[Resilience]], [[Motivation]], [[Relationships]], [[Identity]], [[Habit]], [[Communication]], [[Leadership]], [[Parenting]], [[Work-life balance]], [[Social media]], [[Authenticity]], [[Confidence]], [[Mental health]], [[Happiness]], [[Imposter syndrome]]

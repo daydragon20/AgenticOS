@@ -17,4 +17,4 @@ afleveringen: 1
 - Spionnen worden zelden door geld gedreven; ze zoeken validatie. Een vijandige dienst vult die leegte en biedt geld, burgerschap, studie voor de kinderen en levenslange bescherming. — [[0506 - Former CIA Spies The CIA Tried To Ban This Story! We're Leaving The US by]] `1:53:33`
 
 ## Verwant
-[[Risk assessment]], [[Living in the present]], [[Compartmentalization]], [[Need to know]], [[Head trash]], [[Trust]], [[Stress management]], [[Nationalism]], [[Ownership]], [[Rationalization]], [[Elicitation]], [[Espionage]], [[Counterintelligence]], [[Hiring]], [[Geopolitics]]
+[[Counterintelligence]], [[Compartmentalization]], [[Risk assessment]], [[Living in the present]], [[Hiring]], [[Cell model]], [[Geopolitics]], [[Counter-elicitation]], [[Nationalism]], [[Surveillance detection]], [[Political polarization]], [[Head trash]], [[Need to know]], [[Gridlock]], [[Espionage]]

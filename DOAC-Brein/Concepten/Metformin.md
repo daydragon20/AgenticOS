@@ -22,4 +22,4 @@ afleveringen: 2
 - **Dosering van Sinclairs basisstack (zelf gebruikt, deels experimenteel)**: NMN, ca. 1 g per dag (op basis van wat hij noemt). → Resveratrol, gepulseerd om de dag. → Metformine of berberine, om de dag, niet voor een training. → Spermidine. → Glycine, ca. 5 g per dag. → Niacine, een halve gram opgebouwd (voor Lp(a)). — [[0565 - Can You Really Reverse Aging The 8-Week Test That Made Cells 75% Younger]] `1:51:11`
 
 ## Verwant
-[[Exercise]], [[Polyphenols]], [[Alcohol]], [[DNA methylation]], [[Sauna]], [[Telomeres]], [[Red light therapy]], [[AMPK]], [[mTOR]], [[Information theory of aging]], [[Gerongenesis]], [[Xenohormesis]], [[Spermidine]], [[Autophagy]], [[Intermittent fasting]]
+[[Exercise]], [[Polyphenols]], [[Alcohol]], [[AMPK]], [[Gerongenesis]], [[Cellular reprogramming]], [[NAD]], [[Heat shock proteins]], [[Intermittent fasting]], [[Spermidine]], [[DNA methylation]], [[mTOR]], [[Information theory of aging]], [[Telomere]], [[Sirtuins]]

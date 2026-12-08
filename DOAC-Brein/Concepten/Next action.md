@@ -21,4 +21,4 @@ afleveringen: 1
 - **Uitstelstoring oplossen**: Bepaal de ene grote taak van vandaag → Definieer de volgende fysieke actie → Weet je niet hoe: zoek hulp (tool, expert, vriend) → Vier de kleine stap als overwinning — [[0541 - Chris Williamson If You Don't Fix This Now, 2026 Is Already Over!]] `52:20`
 
 ## Verwant
-[[Habit consistency]], [[Emotional stability]], [[Type 1 and type 2 decisions]], [[Maximizing vs satisficing]], [[Productivity dysmorphia]], [[Imposter syndrome]], [[Regression to the mean]], [[Postprandial walk]], [[Big Five personality]], [[Goal setting]], [[Unteachable lesson]], [[Deferred life hypothesis]], [[Lonely chapter]], [[Hidden metrics]], [[Annual review]]
+[[Maximizing vs satisficing]], [[Paradox of choice]], [[Habit consistency]], [[Mold toxicity]], [[Regression to the mean]], [[Big Five personality]], [[Dating]], [[Procrastination]], [[Unteachable lesson]], [[Lonely chapter]], [[Type 1 and type 2 decisions]], [[Deferred life hypothesis]], [[Imposter syndrome]], [[Birth rate]], [[Trade-offs]]

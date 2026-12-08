@@ -18,7 +18,7 @@ concepten:
   - "[[Childhood trauma]]"
   - "[[Shame]]"
   - "[[Suicidal ideation]]"
-  - "[[Therapie]]"
+  - "[[Therapy]]"
   - "[[Resilience]]"
   - "[[Mentorship]]"
   - "[[Luck]]"
@@ -55,7 +55,7 @@ Romesh groeit op in comfort, maar binnen 12 tot 18 maanden verliest het gezin al
 - Zijn zelfbeeld is nog steeds rock bottom: een vreselijke innerlijke stem zegt dat hij slecht, een fraude en niet goed genoeg is, ongeacht extern bewijs. Het is geen externe ontevredenheid maar een mentale constante. `20:41` — [[Inner critic]], [[Imposter syndrome]]
 - Slechte leefgewoonten triggeren de stem: een paar dagen niet bewegen, weinig drinken of weinig slapen is genoeg om hem terug in het donker te brengen. `23:47` — [[Inner critic]], [[Sleep]]
 - Zijn innerlijke stem saboteert zijn werk: tijdens een reeks van zes panelshows geloofde hij steeds dat hij slecht was en moest hij ermee wegkomen. Je kunt niet in de flow zijn met een stem die zegt dat je slecht bent. `24:18` — [[Inner critic]], [[Flow state]]
-- Een kleine overreactie (zijn stereo werd verplaatst) werd voor hem een signaal dat het psychisch niet goed ging; daarop zocht hij binnen twee dagen studententherapie. `25:21` — [[Therapie]]
+- Een kleine overreactie (zijn stereo werd verplaatst) werd voor hem een signaal dat het psychisch niet goed ging; daarop zocht hij binnen twee dagen studententherapie. `25:21` — [[Therapy]]
 - Zijn hypothese over de oorsprong van de stem: na een jeugd waarin veel misging wordt slecht nieuws je standaard, en goed nieuws voelt dan tegen je aard; zo raakt negatief denken ingeprogrammeerd en weiger je positieve dingen te accepteren. `27:55` ⚠️ *betwist* — [[Inner critic]], [[Childhood trauma]]
 - De stem zegt dat zijn egoistische jeugdmomenten laten zien wie hij werkelijk is en dat zijn vriendelijkheid slechts conditionering is. Zijn tegenreactie: sociale conditionering leert je een bepaald denkpad volgen. `28:26` — [[Inner critic]]
 - Steven brengt twee theorieen aan: Gabor Mate, die als kind werd overgedragen en dat als afwijzing internaliseerde omdat kinderen alles op zichzelf betrekken; en Steve Peters, die onder tien jaar spreekt van goblins (blijvende patronen) en daarna van gremlins (overwinbaar). `29:28` — [[Childhood trauma]]
@@ -89,7 +89,7 @@ Romesh groeit op in comfort, maar binnen 12 tot 18 maanden verliest het gezin al
 - **Vraag jezelf wat het ergste is dat kan gebeuren en relativeer.** — Catastroferen zorgt voor verkramping; de werkelijke gevolgen zijn klein. **Hoe:** Zeg tegen jezelf dat een slechte paneloptreden hoogstens betekent dat je niet nog eens wordt gevraagd en dat dat niet erg is. `33:04` — [[Mindfulness]]
 - **Herken en benoem het moment dat je donker wordt en probeer de gedachten niet te blokkeren.** — Zonder dit herkennen kwam hij er vroeger alleen bij toeval uit; nu heeft hij controle. **Hoe:** Zeg tegen jezelf dat het oke is zo te voelen maar dat de gedachten irrationeel zijn; haal vervolgens je basis op orde. `33:36` — [[Inner critic]]
 - **Zorg voor de basis als je merkt dat je naar beneden glijdt.** — Een paar dagen verwaarlozing van beweging, hydratatie of slaap brengt de stem terug. **Hoe:** Eet goed (voeding op orde), ga sporten, slaap goed, doe wat Headspace of meditatie. `33:36` — [[Sleep]], [[Mindfulness]]
-- **Zoek hulp bij een therapeut als je merkt dat je disproportioneel reageert of je niet goed voelt.** — Een overreactie is een teken dat je niet in een goede mentale toestand bent. **Hoe:** Zoek binnen enkele dagen een gesprek; hij gebruikte de gratis studententherapie en volgde een hele cursus. `25:21` — [[Therapie]]
+- **Zoek hulp bij een therapeut als je merkt dat je disproportioneel reageert of je niet goed voelt.** — Een overreactie is een teken dat je niet in een goede mentale toestand bent. **Hoe:** Zoek binnen enkele dagen een gesprek; hij gebruikte de gratis studententherapie en volgde een hele cursus. `25:21` — [[Therapy]]
 - **Neem risico en test nieuw materiaal in kleine, veilige omgevingen.** — Je leert meer van mislukte avonden en grote zalen worden daardoor beter. **Hoe:** Probeer tien minuten nieuw materiaal in kleine zalen, accepteer dat sommige avonden mislukken. `43:25` — [[Risk taking]]
 - **Blijf je vak regelmatig oefenen om overal beter in te worden.** — Het houdt de vaardigheid fris en bouwt zelfvertrouwen op. **Hoe:** Treed ook zonder tour op; het trainen van de podiumspier maakt hem beter in tv en gesprekken. `44:59` — [[Passion]]
 - **Kies werk waar je echt van houdt en doe elke stap zo goed mogelijk.** — Je bent niet in controle over wat erna komt; liefde voor het werk maakt dat een luiere persoon toch hard gaat werken en meesterschap haalt. **Hoe:** Denk niet aan het doel in de verte; focus op het huidige optreden of de huidige taak en doe die uitstekend. *(voor: jongeren die hun pad kiezen)* `1:15:28` — [[Passion]], [[Locus of control]]
@@ -176,7 +176,7 @@ Romesh groeit op in comfort, maar binnen 12 tot 18 maanden verliest het gezin al
 - The Chimp Paradox - Steve Peters
 
 ## Concepten
-[[Imposter syndrome]], [[Inner critic]], [[Mindfulness]], [[Perspective taking]], [[Locus of control]], [[Flow state]], [[Childhood trauma]], [[Shame]], [[Suicidal ideation]], [[Therapie]], [[Resilience]], [[Mentorship]], [[Luck]], [[Risk taking]], [[Purpose]], [[Parenting]], [[Goal setting]], [[Marginal gains]], [[Passion]], [[Mental health stigma]], [[Career]], [[Happiness]], [[Relationships]], [[Mental health]], [[Grief]], [[Sleep]], [[Creativity]]
+[[Imposter syndrome]], [[Inner critic]], [[Mindfulness]], [[Perspective taking]], [[Locus of control]], [[Flow state]], [[Childhood trauma]], [[Shame]], [[Suicidal ideation]], [[Therapy]], [[Resilience]], [[Mentorship]], [[Luck]], [[Risk taking]], [[Purpose]], [[Parenting]], [[Goal setting]], [[Marginal gains]], [[Passion]], [[Mental health stigma]], [[Career]], [[Happiness]], [[Relationships]], [[Mental health]], [[Grief]], [[Sleep]], [[Creativity]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Werk kiezen op leren en liefde]] *(6 afl.)*

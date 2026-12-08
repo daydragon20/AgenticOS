@@ -17,4 +17,4 @@ afleveringen: 1
 - Mensen denken lineair (8+8+8+8) en niet exponentieel (8x8x8x8); daarom onderschatten we zowel wat compounding kan opbouwen als wat het kan kosten. Compounding vergt bijna een leap of faith. — [[0296 - The Savings Expert “Do Not Buy A House!”, How To Turn £100 Into £1.5m Wit]] `1:48:08`
 
 ## Verwant
-[[Compound interest]], [[Wealth]], [[Independence]], [[Long tail]], [[Savings rate]], [[Social comparison]], [[Forecasting]], [[Home ownership]], [[Storytelling]], [[Index fund]], [[Cash buffer]], [[Complacency]], [[Autonomy]], [[Overconfidence]], [[Hedonic adaptation]]
+[[Social comparison]], [[Storytelling]], [[Resilience]], [[Wealth]], [[Home ownership]], [[Financial independence retire early]], [[Endurance]], [[Dollar cost averaging]], [[Cash buffer]], [[Compound interest]], [[Hedonic adaptation]], [[Humility]], [[Savings rate]], [[Forecasting]], [[Index fund]]

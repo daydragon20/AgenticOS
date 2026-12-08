@@ -84,7 +84,7 @@ Ivan vertelt over zijn weg omhoog via afwijzingen (Leicester, Wolves, Newcastle)
 - Hij blijft fit met een eigen personal trainer en zet door ook op ochtenden dat hij geen zin heeft; zijn familie, vooral zijn kinderen, houdt hem gaande. `1:11:04` — [[Social support]], [[Discipline]]
 - De steun van zijn clubmanager Thomas Frank en bondscoach Gareth Southgate gaf hem extra hongerkracht. `1:14:11` — [[Social support]]
 - Zijn moeder vroeg hem niets meer te tweeten; zij en zijn familie maken hem blij. `1:15:15` — [[Social support]]
-- Hij visualiseert vooraf dat de eerstvolgende kans een goal wordt; hij gelooft dat dit helpt. `1:17:52` — [[Self-belief]], [[Visualisation]]
+- Hij visualiseert vooraf dat de eerstvolgende kans een goal wordt; hij gelooft dat dit helpt. `1:17:52` — [[Self-belief]], [[Visualization]]
 - Zijn moeder woont nog in hetzelfde huis en wil niet verhuizen; dat houdt hem met beide benen op de grond. `1:24:36` — [[Humility]]
 - Hij wil dat zijn zonen werken voor wat ze willen en geen privéschool of alles krijgen; advies: eet de mentaliteit dat je de beste speler bent en houd honger en de juiste houding. `1:25:38` — [[Parenting]], [[Mindset]]
 - Hij ontvangt veel racistische berichten (ongeveer 100 als hij alles postte); veel komt van mensen die op hem gewed hebben of fantasy-punten misten. Hij is gestopt met knielen omdat het gebaar zijn betekenis verloor en meer actie nodig is, zoals strengere handhaving door platforms en politie. `1:31:20` — [[Racism]]
@@ -107,7 +107,7 @@ Ivan vertelt over zijn weg omhoog via afwijzingen (Leicester, Wolves, Newcastle)
 - **Praat met iemand als je emoties opkropt en lasten draagt.** — Opgekropte emoties komen er op andere manieren uit (snauwen, afwezig zijn). **Hoe:** Zoek een professional of familielid, in plaats van koppig 'het komt wel goed' te denken. *(voor: Mannen die niet over gevoelens praten)* `41:07` — [[Mental health]], [[Emotional suppression]]
 - **Reageer niet impulsief op sociale media als je boos of gekwetst bent.** — Zijn tweet was roekeloos en schaadde meer dan het hielp; wat telt is wat mensen om je heen weten. **Hoe:** Praat met je familie, laat je prestaties voor je spreken en focus op je eigen werk. `1:29:47` — [[Defense mechanism]], [[Reputation]]
 - **Blijf trainen en fit tijdens een schorsing of tegenslag.** — Het betaalt zich later uit. **Hoe:** Neem een personal trainer die je pusht, ook op dagen dat je geen zin hebt. `1:11:04` — [[Discipline]], [[Resilience]]
-- **Visualiseer succes voor je een kans krijgt: zie jezelf scoren.** — Wie in zijn hoofd 'ik ga dit doen' heeft, heeft meer kans. **Hoe:** Denk voor elke wedstrijd dat de eerstvolgende kans een goal wordt, en dwaal na een gemiste kans niet af. `1:18:24` — [[Self-belief]], [[Visualisation]]
+- **Visualiseer succes voor je een kans krijgt: zie jezelf scoren.** — Wie in zijn hoofd 'ik ga dit doen' heeft, heeft meer kans. **Hoe:** Denk voor elke wedstrijd dat de eerstvolgende kans een goal wordt, en dwaal na een gemiste kans niet af. `1:18:24` — [[Self-belief]], [[Visualization]]
 - **Dwaal niet bij gemiste kansen, schud het af.** — Een jonge teamgenoot werd beter door dit loslaten. **Hoe:** Zeg tegen jezelf dat je geen robot bent en dat de volgende kans komt. `1:42:49` — [[Resilience]], [[Self-belief]]
 - **Leer je kinderen dat honger en houding ver brengen.** — Attitude brengt je ver, niet alleen in voetbal. **Hoe:** Laat ze werken voor wat ze willen en geef ze niet alles; houd mentaliteit en drive hoog. `1:26:40` — [[Parenting]], [[Mindset]]
 

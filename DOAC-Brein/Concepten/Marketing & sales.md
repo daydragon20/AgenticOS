@@ -15,4 +15,4 @@ afleveringen: 3
 - Analyse van sales calls met AI toonde dat in 75% van de gesprekken de partner of familie meebeslist; een script om beslissers uit te nodigen verhoogde de conversie sterk. — [[0563 - Daniel Priestley Plumbers Out-Earning Lawyers and a Warning About 2029]] `1:23:09`
 
 ## Verwant
-[[Carrière & werk]], [[Employee engagement]], [[Meditation]], [[Teams]], [[Communicatie & invloed]], [[Check-in]], [[Person-job fit]], [[Manager]], [[Burnout]], [[Open-ended questions]], [[Promotion]], [[Theory X and Y]], [[Feedback]], [[Psychometrics]], [[Growth mindset]]
+[[Carrière & werk]], [[Active listening]], [[Employee engagement]], [[Check-in]], [[Growth mindset]], [[Flow]], [[Relationships]], [[Panic attack]], [[Idiosyncratic rater effect]], [[Communicatie & invloed]], [[Manager]], [[Ouderschap & opvoeding]], [[Red threads]], [[Love at work]], [[Person-job fit]]

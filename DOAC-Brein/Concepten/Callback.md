@@ -20,4 +20,4 @@ afleveringen: 1
 - Niemand weet wanneer een gesprek moet eindigen; het is beter assertief af te sluiten en een callback te gebruiken als uitgang. — [[0537 - Harvard’s Behaviour Expert The Psychology Of Why People Don't Like You!]] `1:20:44`
 
 ## Verwant
-[[Conversation]], [[Anxiety reappraisal]], [[Listening]], [[Strategic authenticity]], [[Follow-up question]], [[Self-awareness]], [[Loneliness]], [[Vulnerability]], [[Contribution score]], [[Egocentrism]], [[Validation]], [[TALK framework]], [[Topics]], [[BATNA]], [[Levity]]
+[[Digital communication]], [[Strategic authenticity]], [[Listening]], [[Loneliness]], [[Boomerasking]], [[Egocentrism]], [[Question asking]], [[TALK framework]], [[Levity]], [[Topics]], [[Self-awareness]], [[BATNA]], [[Social portfolio]], [[Apology]], [[Conversation]]

@@ -20,4 +20,4 @@ afleveringen: 1
 - **Leren begrijpen wat een specialist doet**: Vraag de specialist (bv. CTO) een concreet probleem voor te doen, zoals het fixen van een bug → Zit een halve tot hele dag naast hem en observeer → Zie hoe er gezocht, gefixt en getest wordt → Vergelijk met externen om te weten wat goed is — [[0098 - Klarna Founder From $0 to $46 Billion Sebastian Siemiatkowski]] `44:52`
 
 ## Verwant
-[[Parenting]], [[Positive spiral]], [[Boundaries]], [[Stress]], [[Alcoholism]], [[Inheritance]], [[Competition]], [[Learning by doing]], [[Benchmarking]], [[Remote work]], [[Co-founder alignment]], [[CTO]], [[Media scrutiny]], [[Work-life balance]], [[Challenge]]
+[[Immigrant entrepreneurship]], [[Forgiveness]], [[Money and happiness]], [[Work-life balance]], [[Founder commitment]], [[Challenge]], [[Competition]], [[Boundaries]], [[Entrepreneurship]], [[Media scrutiny]], [[Alcohol]], [[Learning by doing]], [[Contracts]], [[Rules]], [[Equity]]

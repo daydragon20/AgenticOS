@@ -13,4 +13,4 @@ afleveringen: 1
 - Epstein past volgens Kiriakou in het profiel van een access agent: rijk gemaakt, verborgen camera's in elke kamer, mogelijk compromat en een mild vonnis in 2006. Hij denkt dat hij voor Israel werkte; niet bewezen. ⚠️ — [[0547 - CIA Whistleblower They Can See All Your Messages! I Was Under Surveillanc]] `1:21:34`
 
 ## Verwant
-[[Surveillance]], [[National debt]], [[Intelligence agency]], [[Motivation]], [[Torture]], [[Vulnerability]], [[Whistleblowing]], [[Ethics]], [[Metadata]], [[Digital privacy]], [[Self-pity]], [[Multipolar world]], [[Counterintelligence]], [[Sociopathy]], [[Geopolitics]]
+[[Counterintelligence]], [[Motivation]], [[Deception]], [[Self-pity]], [[Sociopathy]], [[Ethics]], [[Money laundering]], [[Geopolitics]], [[National debt]], [[MK Ultra]], [[Sleeper agent]], [[Asset acquisition cycle]], [[Multipolar world]], [[Intelligence agency]], [[Digital privacy]]

@@ -16,4 +16,4 @@ afleveringen: 1
 - Thematische ETF's worden gelanceerd als het thema hot is en prijzen hoog zijn, waarna rendementen vaak slecht zijn; technologie is nog één sector en geen veilige keuze. — [[0576 - Money Expert Buying A House Is A Mistake! Becoming Rich is Simple But You]] `01:14:31`
 
 ## Verwant
-[[Compound interest]], [[Home country bias]], [[Estate planning]], [[Cryptocurrency]], [[Inflation]], [[Behavioral finance]], [[Discount rate]], [[Tax planning]], [[Unrecoverable costs]], [[Home maintenance]], [[Index fund]], [[Asset allocation]], [[Prenuptial agreement]], [[Life insurance]], [[Disability insurance]]
+[[Estate planning]], [[Discount rate]], [[Tax planning]], [[Inflation]], [[Opportunity cost]], [[PERMA model]], [[Mental accounting]], [[Compound interest]], [[Life insurance]], [[Behavioral finance]], [[Cryptocurrency]], [[Leverage]], [[Asset allocation]], [[Disability insurance]], [[Technological revolutions]]

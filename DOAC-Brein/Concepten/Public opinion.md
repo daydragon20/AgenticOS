@@ -24,4 +24,4 @@ afleveringen: 1
 - Het aantal Amerikanen dat overheidsingrijpen wil is volgens Bengio (zonder bron gezien) 95%, en het gevoel van zorg steeg van circa 70% twee jaar geleden; het wordt een tweepartijen-onderwerp. ⚠️ — [[0538 - Creator of AI We Have 2 Years Before Everything Changes! These Jobs Won't]] `1:36:25`
 
 ## Verwant
-[[Sycophancy]], [[Precautionary principle]], [[AI alignment]], [[Robotics]], [[Job automation]], [[AI therapy]], [[Mirror life]], [[Cognitive bias]], [[AI regulation]], [[LawZero]], [[CBRN risk]], [[Self-preservation]], [[Liability insurance]], [[Superintelligence]], [[Race dynamics]]
+[[Superintelligence]], [[Race dynamics]], [[Concentration of power]], [[AI regulation]], [[LawZero]], [[CBRN risk]], [[Mirror life]], [[Emotional attachment to AI]], [[AI therapy]], [[Liability insurance]], [[Human connection]], [[Sycophancy]], [[Chain of thought]], [[AI alignment]], [[AI safety]]

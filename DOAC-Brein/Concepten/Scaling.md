@@ -23,4 +23,4 @@ afleveringen: 4
 - Het 'paard is al de stal uit'-argument klopt niet: bedrijven blijven meer data en annotatoren nodig hebben om up-to-date te blijven, dus er valt nog te weigeren. — [[0566 - AI Whistleblower How AI Companies Are Misleading the Public]] `1:57:04`
 
 ## Verwant
-[[Inflation]], [[Work-life balance]], [[Social media]], [[Community]], [[Entrepreneurship]], [[Habit]], [[Product-market fit]], [[Authenticity]], [[Fame]], [[Intrinsic motivation]], [[Regulation]], [[Psychedelics]], [[Psilocybin]], [[Purpose]], [[Ibogaine]]
+[[Inflation]], [[Work-life balance]], [[Community]], [[Entrepreneurship]], [[Social media]], [[Habit]], [[Product-market fit]], [[Fame]], [[Intrinsic motivation]], [[Authenticity]], [[Regulation]], [[Nature]], [[Visualization]], [[Longevity]], [[Bitcoin]]

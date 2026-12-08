@@ -15,4 +15,4 @@ afleveringen: 3
 - Hij gokt het liefst op het hoogste niveau met de grootste inzet: een overwinning onder die druk voelt veel beter, ook omdat mensen die hem niet mogen hopen dat hij verliest. Mensen willen van nature zien dat je faalt. — [[0126 - Israel Adesanya Becoming World Champion Was The Lowest Day Of My Life]] `03:38`
 
 ## Verwant
-[[Vulnerability]], [[Identity]], [[Resilience]], [[Leadership]], [[Mental health]], [[Limiting belief]], [[Trust]], [[Extroversion]], [[Chronic fatigue syndrome]], [[Social connection]], [[Emotional suppression]], [[Growth through adversity]], [[Growth mindset]], [[Visualization]], [[Goal setting]]
+[[Resilience]], [[Identity]], [[Vulnerability]], [[Leadership]], [[Mental health]], [[Extroversion]], [[Limiting belief]], [[Visualization]], [[Growth mindset]], [[Emotional suppression]], [[Environment]], [[Career change]], [[Healthy conflict]], [[Social connection]], [[Chronic fatigue syndrome]]

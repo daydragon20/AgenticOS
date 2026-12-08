@@ -23,7 +23,7 @@ concepten:
   - "[[Autophagy]]"
   - "[[mTOR]]"
   - "[[AMPK]]"
-  - "[[Calorie restriction]]"
+  - "[[Caloric restriction]]"
   - "[[Blue zone]]"
   - "[[Loneliness]]"
   - "[[Community]]"
@@ -67,7 +67,7 @@ Hyman stelt dat chronische ziekten (obesitas, diabetes, hartziekte, dementie, de
 - Suiker en bewerkte koolhydraten 's ochtends (ontbijtgranen, pannenkoeken, bagels, gezoete yoghurt) zijn het slechtste voor je biologie omdat ze bloedsuiker en insuline opjagen en tot honger en gewichtstoename leiden; eiwit en vet 's ochtends activeren het metabolisme en de eiwitsynthese. `40:16` — [[Insulin resistance]], [[Protein]], [[Breakfast]]
 - Het lichaam heeft een ingebouwd herstel- en regeneratiesysteem dat wordt geactiveerd door vasten en wordt uitgeschakeld door ultrabewerkt eten en suiker ('gedereguleerde nutriënt-sensing' is een hallmark van veroudering). `41:48` — [[Intermittent fasting]], [[Autophagy]]
 - Vasten verbetert bloedsuikerregeling, bouwt nieuwe mitochondriën, verlaagt ontsteking en activeert celopruiming (autofagie). Dit is evolutionair: onze voorouders kenden periodes van feest en hongersnood. `43:20` — [[Intermittent fasting]], [[Autophagy]], [[Mitochondria]]
-- In dierstudies verlengt een derde minder eten het leven met een derde, maar extreme calorierestrictie kost spier en is niet optimaal; beter is vasten en andere strategieën die vasten nabootsen. `44:22` ⚠️ *betwist* — [[Calorie restriction]], [[Autophagy]]
+- In dierstudies verlengt een derde minder eten het leven met een derde, maar extreme calorierestrictie kost spier en is niet optimaal; beter is vasten en andere strategieën die vasten nabootsen. `44:22` ⚠️ *betwist* — [[Caloric restriction]], [[Autophagy]]
 - Rapamycine (remt mTOR) en metformine (activeert AMPK) worden bestudeerd als starvation-mimetics; Hyman is er agnostisch over en acht de data nog onvoldoende om ze zelf te gebruiken of voor te schrijven. `45:58` ⚠️ *betwist* — [[mTOR]], [[AMPK]]
 - Je hebt balans nodig tussen mTOR-activering (spieropbouw via eiwit) en -remming (vasten); wie te extreem remt, bijvoorbeeld door veganistisch te gaan en weinig te eten, verliest spier. Het werkt als inademen en uitademen. `46:58` — [[mTOR]], [[Muscle mass]]
 - In de blue zones eet men zelf geteeld, onbewerkt, fytochemisch rijk voedsel (o.a. geit- en schaapproducten van dieren die wilde planten eten), beweegt men natuurlijk, ervaart men weinig stress en heeft men sterke gemeenschap en geen verpleeghuizen of eenzaamheid. `49:05` — [[Blue zone]], [[Phytochemicals]], [[Community]]
@@ -85,7 +85,7 @@ Hyman stelt dat chronische ziekten (obesitas, diabetes, hartziekte, dementie, de
 - Biologische leeftijd wordt epigenetisch gemeten en is omkeerbaar met leefstijl; Hyman is 65 jaar met een gemeten biologische leeftijd van 43. `01:15:25` ⚠️ *betwist* — [[Biological age]], [[Epigenetics]]
 - Maatregelen met de grootste impact voor een jonger lichaam: echt voedsel, minder suiker en meel, bewegen, nachtvasten, veel eiwit, plantaardige fytochemicaliën, krachttraining, gemeenschap en stressmanagement. `01:18:01` — [[Biological age]], [[Nutrition]]
 - De officiële eiwitnorm (0,8 g per kilo) is bedoeld om een tekortziekte te voorkomen, niet voor optimale gezondheid; Hyman adviseert ongeveer het dubbele. `01:21:09` ⚠️ *betwist* — [[Protein]]
-- Studies die kunstmatige zoetstoffen onschadelijk noemen worden volgens Hyman gefinancierd door de frisdrankindustrie; zoetstoffen zijn beter dan frisdrank maar niet beter dan water en kunnen het microbioom beïnvloeden. `01:22:42` ⚠️ *betwist* — [[Artificial sweeteners]], [[Microbiome]]
+- Studies die kunstmatige zoetstoffen onschadelijk noemen worden volgens Hyman gefinancierd door de frisdrankindustrie; zoetstoffen zijn beter dan frisdrank maar niet beter dan water en kunnen het microbioom beïnvloeden. `01:22:42` ⚠️ *betwist* — [[Artificial sweetener]], [[Microbiome]]
 - Het exposoom (alles wat je blootstelt: voeding, beweging, gedachten, microbioom, toxines, relaties) bepaalt volgens Hyman 90% van ziekte, niet het genoom; dat is goed nieuws omdat je het kunt beïnvloeden. `01:25:17` ⚠️ *betwist* — [[Exposome]], [[Epigenetics]]
 - Epigenetica werkt als een pianist op 88 toetsen: dezelfde genen kunnen heel verschillende muziek geven, afhankelijk van leven en omgeving. Lichaam kan biologisch jonger worden terwijl je chronologisch ouder wordt. `01:25:49` — [[Epigenetics]]
 - Trauma en toxines kunnen generaties doorwerken: kinderen van Holocaust-overlevenden hebben meer angst en stress, kinderen van vrouwen die zwanger waren tijdens 9/11 hebben veranderde genexpressie, en glyfosaat bij muizen gaf drie generaties later meer kanker en stofwisselingsproblemen. `01:27:21` ⚠️ *betwist* — [[Epigenetics]], [[Trauma]]
@@ -108,7 +108,7 @@ Hyman stelt dat chronische ziekten (obesitas, diabetes, hartziekte, dementie, de
 - **Doe krachttraining minimaal drie keer per week, minstens 20 minuten.** — Voorkomt sarcopenie, metabole problemen, ontsteking en pre-diabetes. **Hoe:** Naast cardio; focus op spierbehoud met leeftijd. `01:22:11` — [[Strength training]], [[Sarcopenia]]
 - **Eet een fytochemisch rijk dieet met ongeveer driekwart van het bord groente en vooral kleurrijke groenten, goede vetten en goede eiwitten.** — Fytochemicaliën activeren longevity-schakelaars. **Hoe:** Beperk eiwit tot circa 25% van het bord; kies regeneratief vlees, wild, vis, weidekip. `01:19:04` — [[Phytochemicals]], [[Longevity]]
 - **Beperk suiker en zetmeel (meelproducten) sterk.** — Hoofdoorzaak van insulineresistentie en ontsteking. **Hoe:** Elimineer ultrabewerkt voedsel en beperk suiker en bloem. `01:18:01` — [[Insulin resistance]]
-- **Kies water in plaats van kunstmatig gezoete dranken als gezondheidsoplossing.** — Mogelijke effecten op microbioom; gunstige studies zijn door de industrie gefinancierd. **Hoe:** Zoetstoffen zijn beter dan frisdrank maar niet beter dan water. `01:23:44` — [[Artificial sweeteners]]
+- **Kies water in plaats van kunstmatig gezoete dranken als gezondheidsoplossing.** — Mogelijke effecten op microbioom; gunstige studies zijn door de industrie gefinancierd. **Hoe:** Zoetstoffen zijn beter dan frisdrank maar niet beter dan water. `01:23:44` — [[Artificial sweetener]]
 - **Bouw een sociaal netwerk en doe gezondheid in een groep.** — Gezondheid is sociaal besmettelijk; gemeenschap voorkomt eenzaamheid. **Hoe:** Kleine wekelijkse groepen (zoals het Daniel Plan), vrienden en familie; omring je met mensen die dezelfde gezonde leefstijl hebben. `57:49` — [[Community]], [[Loneliness]]
 - **Ontwerp je leven rond je waarden en doel.** — Zingeving verlengt het leven met circa zeven jaar. **Hoe:** Vraag je af wat je doet bloeien, wat je energie geeft en wat je energie kost, en focus op wat je daar brengt waar je heen wilt. `01:00:25` — [[Purpose]]
 - **Doe de ACE-vragenlijst en pak je trauma aan, op elke leeftijd.** — Trauma stuurt je gedrag en biologie; het pakken ervan eerder in je leven voorkomt jaren leed. **Hoe:** Vragenlijst is gratis online; werk met therapie, The Work van Byron Katie, en (waar beschikbaar) MDMA- of psilocybine-ondersteunde therapie. `01:03:00` — [[Trauma]], [[Adverse childhood experiences]]
@@ -230,7 +230,7 @@ Hyman stelt dat chronische ziekten (obesitas, diabetes, hartziekte, dementie, de
 - The Daniel Plan - Rick Warren, Daniel Amen & Mark Hyman
 
 ## Concepten
-[[Functional medicine]], [[Ultra-processed food]], [[Metabolic dysfunction]], [[Willpower]], [[GLP-1]], [[Ozempic]], [[Muscle mass]], [[Sarcopenia]], [[Anabolic resistance]], [[Protein]], [[Intermittent fasting]], [[Autophagy]], [[mTOR]], [[AMPK]], [[Calorie restriction]], [[Blue zone]], [[Loneliness]], [[Community]], [[Purpose]], [[Trauma]], [[Adverse childhood experiences]], [[Psychedelics]], [[Attachment style]], [[Epigenetics]], [[Exposome]], [[Biological age]], [[Dairy]], [[Insulin resistance]], [[Heart rate variability]], [[Food addiction]]
+[[Functional medicine]], [[Ultra-processed food]], [[Metabolic dysfunction]], [[Willpower]], [[GLP-1]], [[Ozempic]], [[Muscle mass]], [[Sarcopenia]], [[Anabolic resistance]], [[Protein]], [[Intermittent fasting]], [[Autophagy]], [[mTOR]], [[AMPK]], [[Caloric restriction]], [[Blue zone]], [[Loneliness]], [[Community]], [[Purpose]], [[Trauma]], [[Adverse childhood experiences]], [[Psychedelics]], [[Attachment style]], [[Epigenetics]], [[Exposome]], [[Biological age]], [[Dairy]], [[Insulin resistance]], [[Heart rate variability]], [[Food addiction]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Basis weekbeweging]] *(16 afl.)*

@@ -26,4 +26,4 @@ afleveringen: 4
 - Bij transities identificeer je de leiders en benader je die; leiders hebben meestal ook de beste managementteams. Ze kochten nooit goedkoop: ze overbetaalden volgens de toenmalige markt maar niet naar de uiteindelijke werkelijkheid. — [[0557 - Why Did 9 Million Uber Drivers Just Get This Warning From Their CEO]] `30:16`
 
 ## Verwant
-[[Leadership]], [[Resilience]], [[Relationships]], [[Discipline]], [[Trust]], [[Curiosity]], [[Risk taking]], [[Purpose]], [[Work-life balance]], [[Identity]], [[Hard work]], [[Exercise]], [[Creativity]], [[Grief]], [[Gratitude]]
+[[Resilience]], [[Leadership]], [[Relationships]], [[Hiring]], [[Work-life balance]], [[Creativity]], [[Exercise]], [[Identity]], [[Gratitude]], [[Risk taking]], [[Trust]], [[Purpose]], [[Curiosity]], [[Discipline]], [[Hard work]]

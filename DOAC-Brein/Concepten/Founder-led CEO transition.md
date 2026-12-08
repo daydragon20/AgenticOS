@@ -19,4 +19,4 @@ afleveringen: 1
 - Je hoeft niet goed te zijn in zakendoen: begin, ontdek onderweg en zet mensen op de plekken waar je zwak bent die er beter in zijn. Pas toen Represent dat deed ging het groeien. — [[0336 - George Heaton (Represent Founder) From My Garden Shed To $100m Business E]] `1:38:15`
 
 ## Verwant
-[[Discipline]], [[Mission]], [[Motivation]], [[Attachment style]], [[75 Hard]], [[Brand DNA]], [[Loneliness]], [[Rock bottom]], [[Burnout]], [[Work-life balance]], [[Self-reinvention]], [[Mentor]], [[Anxiety]], [[Passion project]], [[Scarcity & drops]]
+[[Motivation]], [[Rock bottom]], [[Scarcity & drops]], [[Hiring]], [[Environment]], [[Work-life balance]], [[Quality]], [[Community]], [[Mission]], [[Habit]], [[Loneliness]], [[75 Hard]], [[Attachment style]], [[Trademark]], [[Imitation]]

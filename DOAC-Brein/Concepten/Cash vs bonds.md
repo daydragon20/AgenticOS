@@ -15,4 +15,4 @@ afleveringen: 1
 - Als de rentecurve vlak is, verkiest hij cash (geldmarktfondsen, depositos) boven obligaties, omdat je niet extra betaald krijgt voor langere looptijden terwijl het tekort groeit. — [[0638 - AI Bubble JPMorgan's Michael Cembalest on the Risk of a Market Crash]] `1:36:27`
 
 ## Verwant
-[[Hyperscaler]], [[Kessler effect]], [[Retirement savings rate]], [[Diversification]], [[Means testing]], [[Nvidia]], [[AI capex boom]], [[Cost of capital]], [[Sports betting]], [[PEG ratio]], [[Credit spread]], [[Circular financing]], [[Recession]], [[Price discovery]], [[Entitlement spending]]
+[[Neocloud]], [[AI capex boom]], [[Total factor productivity]], [[Labor market AI impact]], [[Learning]], [[Sports betting]], [[Recession]], [[Hyperscaler]], [[Free cash flow]], [[PEG ratio]], [[Reserve currency]], [[Housing market]], [[Security and resilience investing]], [[Kessler effect]], [[Commodity prices]]

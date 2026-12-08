@@ -40,4 +40,4 @@ afleveringen: 3
 - **Broadcast-licentie voor platforms (Priestley)**: Kies een vaste jaarlijkse vergoeding (bijv. 500 miljoen) voor toegang tot de markt → Baseer die op het aantal views en de hoeveelheid aandacht die het platform onttrekt → Maak de vergoeding moeilijk te omzeilen en verplicht dat prijzen gelijk blijven aan andere markten — [[0587 - Death of the Middle Class Billionaire vs Entrepreneur DEBATE - Daniel Pri]] `1:59:50`
 
 ## Verwant
-[[Compound interest]], [[Diversification]], [[Real estate]], [[Index fund]], [[Ownership]], [[Automation]], [[Wealth]], [[Mentorship]], [[Loneliness]], [[Financial independence number]], [[Super city]], [[Rejection]], [[Marriage]], [[Storytelling]], [[Forced savings]]
+[[Compound interest]], [[Real estate]], [[Diversification]], [[Index fund]], [[Automation]], [[Ownership]], [[Fail fast]], [[Storytelling]], [[Marriage]], [[Mastery]], [[Risk tolerance]], [[Wealth]], [[Loneliness]], [[Kitchen cabinet]], [[Economic security]]

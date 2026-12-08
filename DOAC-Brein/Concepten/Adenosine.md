@@ -35,4 +35,4 @@ afleveringen: 6
 - **Nap-a-latte**: Zwarte filterkoffie met ijsblokjes. → Drink snel. → Neem direct een nap van ± 25 minuten. → Effect ± 4 uur. — [[0553 - Human Sleep Expert Don't Pee In The Middle Of The Night & Why Night Time]] `10:22`
 
 ## Verwant
-[[Caffeine]], [[Meditation]], [[Sleep]], [[Circadian rhythm]], [[Neuroplasticity]], [[Anxiety]], [[Melatonin]], [[Glymphatic system]], [[Vitamin D]], [[Cortisol]], [[Habit]], [[Depression]], [[Spirituality]], [[Gratitude]], [[Cognitive behavioral therapy for insomnia]]
+[[Caffeine]], [[Meditation]], [[Sleep]], [[Circadian rhythm]], [[Neuroplasticity]], [[Anxiety]], [[Melatonin]], [[Glymphatic system]], [[Vitamin D]], [[Cortisol]], [[Habit]], [[Spirituality]], [[Gratitude]], [[Depression]], [[Sleep hygiene]]

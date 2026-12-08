@@ -18,4 +18,4 @@ afleveringen: 1
 - Iedereen kan warmer worden, ook als je niet grappig bent: dankbaarheid, complimenten, vaker en moediger van onderwerp wisselen en callbacks. — [[0537 - Harvard’s Behaviour Expert The Psychology Of Why People Don't Like You!]] `1:19:41`
 
 ## Verwant
-[[Conversation]], [[Anxiety reappraisal]], [[Listening]], [[Strategic authenticity]], [[Follow-up question]], [[Self-awareness]], [[Loneliness]], [[Vulnerability]], [[Contribution score]], [[Callback]], [[Egocentrism]], [[Validation]], [[TALK framework]], [[Topics]], [[BATNA]]
+[[Digital communication]], [[Strategic authenticity]], [[Listening]], [[Loneliness]], [[Boomerasking]], [[Egocentrism]], [[Question asking]], [[TALK framework]], [[Topics]], [[Self-awareness]], [[BATNA]], [[Social portfolio]], [[Apology]], [[Conversation]], [[Vulnerability]]

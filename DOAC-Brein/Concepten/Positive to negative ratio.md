@@ -16,4 +16,4 @@ afleveringen: 1
 - Positieve interacties zijn knikken, glimlachen, vragen stellen, humor, validatie en interesse; gedeelde humor bleek zeer belangrijk. Negatieve zijn woede, ergernis, pijn, walging en minachting. — [[0385 - The Gottman Doctors Affairs Can Actually Save Your Relationship! But If Y]] `1:21:42`
 
 ## Verwant
-[[Infidelity]], [[Attachment style]], [[Trust]], [[Loneliness]], [[PTSD]], [[Gaslighting]], [[Emotional connection]], [[State of the Union meeting]], [[Flooding]], [[Good enough relationship]], [[Compatibility]], [[Atone-Attune-Attach]], [[Turning toward]], [[Perpetual problems]], [[Defensiveness]]
+[[Perpetual problem]], [[Defensiveness]], [[Contempt]], [[Compatibility]], [[PTSD]], [[Stonewalling]], [[Gaslighting]], [[Loneliness]], [[Domestic violence]], [[Turning toward]], [[State of the Union meeting]], [[Criticism]], [[Bids for connection]], [[Emotional connection]], [[Attachment style]]

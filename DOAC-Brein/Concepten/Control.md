@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 9
+afleveringen: 10
 ---
 # Control
 
-*Komt voor in 9 aflevering(en).*
+*Komt voor in 10 aflevering(en).*
 
 ## Hoe gasten het zien
 - Je vindt geen rust zolang je mensen of situaties probeert te beheersen. — [[0002 - E2 Happiness, Meditation & Weird Wins]]
@@ -15,6 +15,7 @@ afleveringen: 9
 
 ## Advies
 - **Neem het vertrek van een medewerker niet persoonlijk en laat de persoon met klasse gaan.** — Pogingen om te beheersen of wrok vasthouden schaden jezelf; zo behoud je ook goede relaties met ex-teamleden. — [[0002 - E2 Happiness, Meditation & Weird Wins]] `17:19`
+- **Aanvaard dat je anderen niet kunt controleren en dat zij hun eigen fouten moeten maken.** — Het is hun journey. — [[0090 - Reggie Yates Reveals The Secret To Staying Driven & Reaching Your Potenti]] `1:38:27`
 - **Stop met het volgen van onderwerpen waarop je geen invloed kunt uitoefenen.** — Nieuws creëert de illusie van invloed en traint je brein in zorgen. — [[0101 - The Happiness Expert That Made 51 Million People Happier Mo Gawdat]] `41:51`
 - **Wees selectief met controle en pas je verwachtingen aan voor onbeheersbare dingen.** — Wie alles wil beheersen, mist zijn verwachtingen telkens. — [[0101 - The Happiness Expert That Made 51 Million People Happier Mo Gawdat]] `32:59`
 
@@ -24,6 +25,8 @@ afleveringen: 9
 - Je kunt verantwoordelijkheid nemen voor je eigen aandeel (bijvoorbeeld iets uitlokken) maar niet voor andermans keuzes; dat drijft je tot waanzin. Je kunt minder variabelen introduceren door te kiezen met wie je tijd doorbrengt. — [[0080 - Professor Green - How To Overcome Life’s Hardest Challenges & Find A Purp]] `52:24`
 - Een onvoorspelbaar auto-ongeluk was voor hem traumatischer dan de steekpartij, omdat hij er niets aan kon bijdragen; bij de steekpartij kon hij achteraf wel zien dat hij beter had kunnen weglopen. — [[0080 - Professor Green - How To Overcome Life’s Hardest Challenges & Find A Purp]] `1:02:13`
 - Hij kreeg ongeveer een jaar lang angst en paniekaanvallen, wat hij toeschrijft aan controleverlies; hij probeerde de controle terug te krijgen door zijn omgeving te beperken. — [[0081 - Ben Fogle - Overcoming My Lifelong Battle With Self-doubt]] `1:17:01`
+- Je kunt niet boos zijn op mensen die jouw advies niet opvolgen; het is hun journey en soms moeten ze via fouten uitzoeken wat ze willen. Hij liet zelf een muziekcontract schieten na advies van zijn mentor en verspilde jaren van producers. — [[0090 - Reggie Yates Reveals The Secret To Staying Driven & Reaching Your Potenti]] `1:38:27`
+- Als je anderen jouw wereldbeeld oplegt over wat geluk is, projecteer je je eigen waarden; de waarheid is dat je een ander niet kunt controleren. — [[0090 - Reggie Yates Reveals The Secret To Staying Driven & Reaching Your Potenti]] `1:41:31`
 - Zes grote illusies (gedachte, zelf, kennis, tijd, controle, angst) en zeven blinde vlekken verstoren de geluksvergelijking. De blinde vlekken zijn geen defecten maar het ontwerp van het brein, dat gebouwd is om te melden wat er mis is. — [[0101 - The Happiness Expert That Made 51 Million People Happier Mo Gawdat]] `32:27`
 - Controle is een illusie omdat de natuur op entropie en chaos is gebouwd. Wie alles wil beheersen mist steeds zijn verwachtingen; wees selectief met je beperkte energie. — [[0101 - The Happiness Expert That Made 51 Million People Happier Mo Gawdat]] `32:59`
 - Mo kijkt sinds april 2020 geen nieuws meer: relevante informatie krijgt hij wel op andere wegen en hij besteedt zijn tijd liever aan iets waar hij invloed op heeft (zijn podcast). — [[0101 - The Happiness Expert That Made 51 Million People Happier Mo Gawdat]] `40:48`
@@ -40,4 +43,4 @@ afleveringen: 9
 - Brown's eigen pantser als leider: perfectionisme, micromanagement en roekeloos beslissen; privé: controle, wat volgens haar angst is en onmogelijk, want je kunt het schaakbord van andermans leven niet controleren. — [[0525 - Brené Brown We're In A Spiritual Crisis! The Hidden Epidemic No One Wants]] `1:24:01`
 
 ## Verwant
-[[Authenticity]], [[Social media]], [[Happiness]], [[Resilience]], [[Leadership]], [[Relationships]], [[Mindfulness]], [[Anxiety]], [[Hedonic adaptation]], [[Depression]], [[Gratitude]], [[Parenting]], [[Boundaries]], [[Therapy]], [[Communication]]
+[[Authenticity]], [[Relationships]], [[Social media]], [[Happiness]], [[Resilience]], [[Therapy]], [[Mindfulness]], [[Hedonic adaptation]], [[Anxiety]], [[Gratitude]], [[Leadership]], [[Depression]], [[Boundaries]], [[Parenting]], [[Grief]]

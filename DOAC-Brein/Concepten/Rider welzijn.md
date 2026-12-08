@@ -15,4 +15,4 @@ afleveringen: 1
 - Als rider zag hij hoe een café-eigenaar de riders als onzichtbaar en minderwaardig behandelde. Die ervaring maakte dat respect voor riders en het horen van hun stem voor hem centraal werd. — [[0088 - Deliveroo Founder - From £0 to £5 Billion Will Shu]] `27:06`
 
 ## Verwant
-[[Dogfooding]], [[Beperking als voordeel]], [[Rust nemen]], [[Emotionele connectie met eten]], [[Geld en geluk]], [[Iteratie]], [[Ambitie]], [[Gig economy]], [[Identiteit en werk]], [[Mentale gezondheid]], [[Klantinzicht]], [[Doorzettingsvermogen]], [[Timing]], [[Respect]], [[Antitrust-onderzoek]]
+[[Motivation]], [[Schaal en cultuur]], [[Bootstrapping]], [[Schaamte]], [[Identiteit en werk]], [[Hiring]], [[Ambition]], [[Marketing]], [[Marketplace]], [[Iteration]], [[Product-market fit]], [[Verantwoordelijkheid]], [[Beperking als voordeel]], [[Founder-problem fit]], [[Timing]]

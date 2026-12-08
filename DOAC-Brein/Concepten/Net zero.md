@@ -20,4 +20,4 @@ afleveringen: 2
 - Kisin noemt zichzelf 'accelerationist': een cultuur verandert pas als de mensen de gevolgen in hun portemonnee voelen, bijvoorbeeld dat ze armer zijn dan 20 jaar geleden of dat net zero emissies alleen verplaatst naar India en China. ⚠️ — [[0548 - The Man Warning The West Trump Is Changing The World Behind The Scenes!]] `1:09:11`
 
 ## Verwant
-[[Parenting]], [[Artificial intelligence]], [[Inflation]], [[Free speech]], [[Loneliness]], [[Young men]], [[Surplus value]], [[Section 230]], [[Age verification]], [[Meritocracy]], [[Tax]], [[Echo chamber]], [[Social media]], [[Inequality]], [[DEI]]
+[[Artificial intelligence]], [[Parenting]], [[Section 230]], [[Energy]], [[Echo chamber]], [[Surplus value]], [[Inflation]], [[Society]], [[Loneliness]], [[Masculinity]], [[Entrepreneurship]], [[Free speech]], [[Education]], [[Social media]], [[Psychology]]

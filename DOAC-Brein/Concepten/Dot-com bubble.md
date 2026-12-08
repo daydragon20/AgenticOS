@@ -13,4 +13,4 @@ afleveringen: 1
 - Het dot-com-parallel is in feite twee bubbels: de website-bubbel en de dark-fiber-overbouw; daarna kwam vraag, maar de vraag naar generatieve AI is nu grotendeels gesubsidieerd en een datacenter kost in 2050 net zoveel energie als nu. ⚠️ — [[0610 - The Man Who Calls BS On AI AI Is The World’s Greatest SCAM, And They All]] `45:02`
 
 ## Verwant
-[[Autonomous vehicle]], [[Rot-com bubble]], [[Hallucination]], [[Annualized run rate]], [[Data center]], [[Generative AI]], [[Token]], [[Capital expenditure]], [[Circular financing]], [[Relationships]], [[Venture capital]], [[GPU]], [[Open source]], [[Job displacement]], [[Subsidized pricing]]
+[[Innovator's dilemma]], [[Capital expenditure]], [[Relationships]], [[Critical thinking]], [[GPU]], [[Data center]], [[AI bubble]], [[Hallucination]], [[Venture capital]], [[Circular financing]], [[Autonomous vehicles]], [[Job displacement]], [[Subsidized pricing]], [[Annualized run rate]], [[Rot-com bubble]]

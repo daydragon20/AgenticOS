@@ -14,4 +14,4 @@ afleveringen: 1
 - Hij stelt dat hij nooit een psycholoog heeft gezien en nooit een boek over zijn jeugd zal schrijven, omdat het verleden niet te veranderen is en praten erover niets oplost; hij blijft liever vooruit. Dit wijst op het schild dat Steven benoemt: de bescherming uit de jeugd kan als volwassene verbondenheid in de weg zitten. ⚠️ — [[0156 - Tony Bellew Nothing Made Me Happy Until I Found This]] `1:12:14`
 
 ## Verwant
-[[Role model]], [[Imprisonment]], [[Product of environment]], [[Money]], [[Purpose]], [[Emotional regulation]], [[Loyalty]], [[Fame]], [[Fatherhood]], [[Chimp Paradox]], [[Hedonic adaptation]], [[Social media]], [[Work ethic]], [[Happiness]], [[Masculinity]]
+[[Role model]], [[Emotional regulation]], [[Fatherhood]], [[Loyalty]], [[Masculinity]], [[Fame]], [[Hedonic adaptation]], [[Imprisonment]], [[Social media]], [[Work ethic]], [[Product of environment]], [[Happiness]], [[Purpose]], [[Chimp Paradox]], [[Money]]

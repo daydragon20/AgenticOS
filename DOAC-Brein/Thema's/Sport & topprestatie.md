@@ -6,7 +6,7 @@ type: thema
 37 afleveringen.
 
 ## Kernconcepten
-[[Resilience]], [[Social media]], [[Leadership]], [[Mental health]], [[Grief]], [[Parenting]], [[Failure]], [[Purpose]], [[Vulnerability]], [[Perfectionism]], [[Fatherhood]], [[Team culture]], [[Work-life balance]], [[Anxiety]], [[Happiness]], [[Burnout]], [[Therapy]], [[Depression]], [[Gratitude]], [[Fear of failure]], [[Self-awareness]], [[Authenticity]], [[Intrinsic motivation]], [[Decision making]], [[Growth mindset]], [[Visualization]], [[Identity]], [[Emotional suppression]], [[Masculinity]], [[Accountability]], [[Sleep]], [[Legacy]], [[Passion]], [[Consistency]], [[Childhood trauma]], [[Comfort zone]], [[Creativity]], [[Trauma]], [[People pleasing]], [[Fame]]
+[[Resilience]], [[Social media]], [[Leadership]], [[Mental health]], [[Grief]], [[Parenting]], [[Failure]], [[Purpose]], [[Vulnerability]], [[Perfectionism]], [[Fatherhood]], [[Team culture]], [[Work-life balance]], [[Anxiety]], [[Happiness]], [[Burnout]], [[Decision making]], [[Therapy]], [[Depression]], [[Gratitude]], [[Fear of failure]], [[Self-awareness]], [[Authenticity]], [[Intrinsic motivation]], [[Growth mindset]], [[Visualization]], [[Identity]], [[Emotional suppression]], [[Imposter syndrome]], [[Masculinity]], [[Accountability]], [[Sleep]], [[Legacy]], [[Passion]], [[Consistency]], [[Childhood trauma]], [[Comfort zone]], [[Creativity]], [[Trauma]], [[People pleasing]]
 
 ## Afleveringen
 - [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]]

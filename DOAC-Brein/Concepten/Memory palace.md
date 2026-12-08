@@ -16,4 +16,4 @@ afleveringen: 1
 - **Vier dingen die geheugen laten blijven**: Herhaling → Associatie, bijvoorbeeld memory palace → Nieuwigheid → Emotionele lading — [[0353 - The Exercise Neuroscientist The Shocking Link Between Exercise And Dement]] `28:01`
 
 ## Verwant
-[[Hippocampus]], [[Mediterranean diet]], [[Meditation]], [[Romantic love]], [[Growth factor]], [[Parasympathetic nervous system]], [[Loneliness]], [[Social connection]], [[Working memory]], [[Novelty]], [[Amygdala]], [[Neuroplasticity]], [[Anxiety]], [[Social media]], [[Memory]]
+[[Working memory]], [[Novelty]], [[Dopamine]], [[Loneliness]], [[Social connection]], [[Exercise]], [[Prefrontal cortex]], [[Parasympathetic nervous system]], [[Neuroplasticity]], [[Meditation]], [[Cold shower]], [[Alzheimer's disease]], [[Romantic love]], [[Grief]], [[Anxiety]]

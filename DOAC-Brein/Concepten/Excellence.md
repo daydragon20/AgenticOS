@@ -17,4 +17,4 @@ afleveringen: 1
 - Excellentie is niet perfectie; wie denkt perfect te zijn is arrogant geworden. Het is elke dag een klein beetje, 0,1 procent, beter worden, zelfs op een slechte dag. — [[0069 - Suicidal Drug Addict To Elite Military Commando with Ben Williams]] `59:36`
 
 ## Verwant
-[[Courage]], [[Role model]], [[Marginal gains]], [[Trauma & rouw]], [[Entitlement]], [[PTSD]], [[Integrity]], [[Childhood trauma]], [[Validation]], [[Emotional regulation]], [[Running]], [[Suicidal ideation]], [[Decompression]], [[Cheerfulness]], [[Identity]]
+[[Role model]], [[Emotional regulation]], [[Resilience]], [[Sense of purpose]], [[PTSD]], [[Trauma & rouw]], [[Courage]], [[Childhood trauma]], [[Participation trophy]], [[Masculinity]], [[Running]], [[Identity]], [[Striving]], [[Entitlement]], [[Integrity]]

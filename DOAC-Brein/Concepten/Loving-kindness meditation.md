@@ -19,4 +19,4 @@ afleveringen: 1
 - **Loving-kindness meditatie van twee minuten**: Kalmeer jezelf en adem diep → Zoek een rustige, veilige plek → Richt vriendelijke zinnen tot een ander: moge je vervuld zijn van liefdevolle vriendelijkheid, veilig voor gevaar, gezond en gelukkig → Houd het twee minuten vol — [[0219 - The Happy Life Scientist How To FINALLY Beat Stress, Worry & Uncertainty!]] `1:19:14`
 
 ## Verwant
-[[Meaning]], [[Touch]], [[Loneliness]], [[Social connection]], [[Inflammation]], [[Gossip]], [[Social class]], [[Breathing]], [[Gender stereotypes]], [[Oxytocin]], [[Vagus nerve]], [[Compassion]], [[Allo-parenting]], [[Nature]], [[Evolution]]
+[[Allo-parenting]], [[Nature]], [[Vagus nerve]], [[Altruism]], [[Breathing]], [[Evolution]], [[Loneliness]], [[Creativity]], [[Social connection]], [[Oxytocin]], [[Gender stereotypes]], [[Touch]], [[Inflammation]], [[Gratitude]], [[Monogamy]]

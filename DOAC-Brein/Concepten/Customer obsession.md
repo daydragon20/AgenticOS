@@ -24,4 +24,4 @@ afleveringen: 2
 - White is zelf hardcore fan en daarom de klant: hij duwt productie, matchmaking en sponsoring dagelijks tot het is zoals hij het wil. Zijn producer krijgt vrijheid om te experimenteren en krijgt direct eerlijke feedback zonder gekrenkte gevoelens. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `21:40`
 
 ## Verwant
-[[Leadership]], [[Innovation]], [[Work-life balance]], [[Entrepreneurship]], [[Shyness]], [[Delegation]], [[Public company]], [[Mentoring]], [[Simplicity]], [[Customer feedback]], [[Word of mouth]], [[Failure]], [[Fundraising]], [[Dyslexia]], [[Membership]]
+[[Work-life balance]], [[Entrepreneurship]], [[Leadership]], [[Innovation]], [[Customer feedback]], [[Public company]], [[Word of mouth]], [[Imposter motivation]], [[Community]], [[Hospitality]], [[Simplicity]], [[Fundraising]], [[Dyslexia]], [[Shyness]], [[Mentoring]]

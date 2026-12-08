@@ -40,4 +40,4 @@ afleveringen: 6
 - **Ochtendroutine met pijn eerst**: Doe moeilijke dingen direct na het opstaan: sporten, bed opmaken, ontbijten, tanden poetsen, dag plannen → Pas dan koffie of schermen — [[0543 - Dopamine Expert Short Form Videos Are Frying Your Brain! This Is A Dopami]] `1:04:51`
 
 ## Verwant
-[[Stress]], [[Loneliness]], [[Sleep]], [[Relationships]], [[Exercise]], [[Habit stacking]], [[Trauma]], [[Habit]], [[Neuroplasticity]], [[Meditation]], [[Mindfulness]], [[Nutrition]], [[Social media]], [[Empathy]], [[Self-worth]]
+[[Loneliness]], [[Sleep]], [[Stress]], [[Relationships]], [[Exercise]], [[Habit stacking]], [[Trauma]], [[Habit]], [[Neuroplasticity]], [[Creativity]], [[Identity]], [[Mindfulness]], [[Prefrontal cortex]], [[Meditation]], [[Nutrition]]

@@ -83,11 +83,11 @@ Lilly Singh vertelt hoe de afwijzing die ze als tweede dochter in een Indiase fa
 - Meditatie draait om tijd nemen voor een relatie met jezelf; wie zegt dat hij het niet kan door zijn gedachten, moet juist die gedachten horen. Er is maar een regel: tijd met jezelf. `1:07:17` — [[Meditation]], [[Self-love]]
 - All-or-nothing denken helpt in carriere maar schaadt vriendschappen en vieringen; leer wanneer een gedachtepatroon je dient en wanneer niet, in plaats van het geheel af te wijzen. `1:09:20` — [[Obsessive personality]], [[Friendship]]
 - Ze hield een rigide definitie van vriendschap (kent me van voor mijn roem) aan; ze leerde van Jay Shetty dat contact zonder agenda onderhoud vriendschap in volwassenheid. `1:11:54` — [[Friendship]]
-- Veel regels over vriendschap en relaties zijn slechts ideeen, geen feiten; je kunt een relatie ontwerpen die werkt zolang twee mensen op een lijn zitten. `1:14:29` — [[Commitment]], [[Relationship]]
+- Veel regels over vriendschap en relaties zijn slechts ideeen, geen feiten; je kunt een relatie ontwerpen die werkt zolang twee mensen op een lijn zitten. `1:14:29` — [[Commitment]], [[Relationships]]
 - Succes op haar 60e betekent dat ze nog steeds een compleet mens is en alles verder extra is; haar doel is nooit meer een boek hoeven schrijven. `1:15:32` — [[Enoughness]]
 - Haar onvermogen anderen te vergeven kwam uit onvermogen zichzelf te vergeven; naarmate ze zichzelf menselijkheid toestond, kon ze anderen vergeven. `1:17:34` — [[Forgiveness]], [[Self-love]]
 - Onvoorwaardelijke eigenliefde ontbrak vroeger en maakte haar een lastige partner; haar eigenliefde hing af van prestatie. `1:18:37` — [[Self-love]]
-- Een partner die precies op jou lijkt is geen ideaal: jij en een evenzo ambitieuze, gelijkdenkende persoon (zoals Jay en zij) missen balans; 1+1 wordt 3 bij verschillende perspectieven. `1:20:10` — [[Relationship]]
+- Een partner die precies op jou lijkt is geen ideaal: jij en een evenzo ambitieuze, gelijkdenkende persoon (zoals Jay en zij) missen balans; 1+1 wordt 3 bij verschillende perspectieven. `1:20:10` — [[Relationships]]
 - Bij coming-out verwachtte ze instant viering van haar ouders; ze erkent dat dat onrealistisch was, dat leren tijd kost en dat je elkaar in het midden ontmoet. `1:22:45` — [[Empathy]]
 - Het internet moedigt aan alles snel als goed of fout te labelen; verwachten dat anderen vanuit jouw geleefde ervaring handelen is niet realistisch. `1:24:50` — [[Cancel culture]], [[Empathy]]
 
@@ -101,8 +101,8 @@ Lilly Singh vertelt hoe de afwijzing die ze als tweede dochter in een Indiase fa
 - **Gebruik ademwerk om je zenuwstelsel te kalmeren.** — Het brengt het zenuwstelsel terug van een 11 naar een rustiger niveau. **Hoe:** Gebruik het regelmatig als je nerveus overdrive voelt; ze noemt zichzelf beginner. *(voor: Obsessieve, altijd-op-10-types met paniek- of angstaanvallen)* `1:06:47` — [[Breathwork]], [[Panic attack]]
 - **Mediteer 15 tot 20 minuten en hoor je eigen gedachten aan zonder te oordelen.** — Het is een relatie met jezelf en vorm van eigenliefde; je gedachten horen is niet fout. **Hoe:** Zit met jezelf, laat gedachten komen, probeer niet alles op te lossen. `1:08:18` — [[Meditation]], [[Self-love]]
 - **Onderhoud vriendschap actief, ook zonder agenda.** — Volwassen vriendschap vraagt bewust onderhoud en een minder rigide definitie. **Hoe:** Bel of FaceTime vrienden gewoon om te vragen hoe het gaat; reciprokeer berichten van mensen als Jay. `1:12:26` — [[Friendship]]
-- **Behandel relatieregels als ideeen en ontwerp een relatie die werkt voor jullie.** — Wat we voor feit houden (hoe vriendschap of relatie eruit moet zien) zijn slechts ideeen. **Hoe:** Bespreek expliciet wat jullie willen en zorg dat beide partners op een lijn zitten. `1:14:29` — [[Commitment]], [[Relationship]]
-- **Kies een partner die je aanvult, niet een kopie van jezelf.** — Twee gelijkgestemden missen balans; 1+1=3 bij verschillen. **Hoe:** Zoek andere perspectieven en gezond debat in plaats van gelijke ambitie. `1:20:10` — [[Relationship]]
+- **Behandel relatieregels als ideeen en ontwerp een relatie die werkt voor jullie.** — Wat we voor feit houden (hoe vriendschap of relatie eruit moet zien) zijn slechts ideeen. **Hoe:** Bespreek expliciet wat jullie willen en zorg dat beide partners op een lijn zitten. `1:14:29` — [[Commitment]], [[Relationships]]
+- **Kies een partner die je aanvult, niet een kopie van jezelf.** — Twee gelijkgestemden missen balans; 1+1=3 bij verschillen. **Hoe:** Zoek andere perspectieven en gezond debat in plaats van gelijke ambitie. `1:20:10` — [[Relationships]]
 - **Heb empathie voor de context van je ouders en ontmoet ze in het midden.** — Instant acceptatie verwachten is onrealistisch en leidt tot onnodige wrok. **Hoe:** Vraag welke ervaring en kennis ze hadden voordat je reactie verwacht; praat vanuit begrip. `1:22:45` — [[Empathy]]
 
 ## Cijfers & studies

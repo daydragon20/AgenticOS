@@ -15,4 +15,4 @@ afleveringen: 2
 - Plasticiteit neemt niet af omdat het kan, maar omdat je brein minder hoeft te veranderen als je model van de wereld klopt (van fluïde naar gekristalliseerde intelligentie). — [[0574 - Stanford Neuroscientist What Forgetting Your Dreams Says About Your Brain]] `11:32`
 
 ## Verwant
-[[Cognitive reserve]], [[Crystallized intelligence]], [[Artificial intelligence]], [[Sleep]], [[Microplastics]], [[Omega-3]], [[Menopause]], [[Multivitamin]], [[Metabolic switch]], [[Creatine]], [[Peak span]], [[Inflammation]], [[Testosterone]], [[Insulin resistance]], [[Immune system]]
+[[Artificial intelligence]], [[Crystallized intelligence]], [[Cognitive reserve]], [[Sleep]], [[VO2 max]], [[Supplement quality]], [[Metabolic switching]], [[Health span]], [[Visceral fat]], [[Epigenetic aging]], [[Mitochondria]], [[Vitamin D]], [[Iron]], [[Intermittent fasting]], [[Omega-3]]

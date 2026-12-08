@@ -17,4 +17,4 @@ afleveringen: 1
 - Magnesium kan anekdotisch helpen bij slaap en vaak bij restless legs, al is het werkingsmechanisme onbekend. ⚠️ — [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]] `1:16:28`
 
 ## Verwant
-[[REM sleep]], [[Melatonin]], [[Weight gain]], [[Cognitive behavioral therapy for insomnia]], [[Sleep apnea]], [[Insulin resistance]], [[Sleep hygiene]], [[Narcolepsy]], [[Chronotype]], [[Synesthesia]], [[Sleep reactivity]], [[Free will]], [[Blue light]], [[Sleepwalking]], [[Trauma]]
+[[Weight gain]], [[Narcolepsy]], [[Smell]], [[Sleep hygiene]], [[Synesthesia]], [[Genetics]], [[Sleepwalking]], [[Chronotype]], [[Local sleep]], [[Melatonin]], [[Alzheimer's disease]], [[Free will]], [[Sleep reactivity]], [[Depression]], [[Magnesium]]

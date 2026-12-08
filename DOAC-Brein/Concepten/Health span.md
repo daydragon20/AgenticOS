@@ -14,4 +14,4 @@ afleveringen: 2
 - De gezonde levensverwachting in het VK is ongeveer twee jaar gedaald in tien jaar, terwijl de levensduur langzaam stijgt; mensen zitten tot zo'n 23 jaar aan het eind van hun leven in slechte gezondheid. De VS heeft volgens Bartlett de grootste kloof tussen health span en lifespan ter wereld. ⚠️ — [[0581 - Fatty Liver Expert Your Liver Is Filling With Fat Right Now - Dr David Un]] `1:45:58`
 
 ## Verwant
-[[Insulin resistance]], [[Magnesium]], [[Continuous glucose monitor]], [[Microplastics]], [[Omega-3]], [[Menopause]], [[Multivitamin]], [[Metabolic switch]], [[Creatine]], [[Fluid intelligence]], [[Peak span]], [[Inflammation]], [[Testosterone]], [[Cognitive reserve]], [[Immune system]]
+[[Continuous glucose monitor]], [[Magnesium]], [[Insulin resistance]], [[VO2 max]], [[Fluid intelligence]], [[Supplement quality]], [[Metabolic switching]], [[Visceral fat]], [[Epigenetic aging]], [[Mitochondria]], [[Vitamin D]], [[Iron]], [[Intermittent fasting]], [[Omega-3]], [[Sedentary behavior]]

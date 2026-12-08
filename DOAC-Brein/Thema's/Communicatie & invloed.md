@@ -6,7 +6,7 @@ type: thema
 63 afleveringen.
 
 ## Kernconcepten
-[[Active listening]], [[Authenticity]], [[Resilience]], [[Communication]], [[Leadership]], [[Loneliness]], [[Confidence]], [[Body language]], [[Trust]], [[Empathy]], [[Negotiation]], [[Vulnerability]], [[Narcissism]], [[Attachment style]], [[Boundaries]], [[Identity]], [[Work-life balance]], [[Marriage]], [[Decision making]], [[Persuasion]], [[Public speaking]], [[Self-awareness]], [[Mirroring]], [[Trauma]], [[Storytelling]], [[Gratitude]], [[Parenting]], [[Emotional regulation]], [[Eye contact]], [[Cognitive dissonance]], [[Pornography]], [[Entrepreneurship]], [[Hiring]], [[Imposter syndrome]], [[Validation]], [[Motivation]], [[Conflict resolution]], [[Manipulation]], [[Self-esteem]], [[Warmth and competence]]
+[[Active listening]], [[Authenticity]], [[Resilience]], [[Communication]], [[Leadership]], [[Loneliness]], [[Confidence]], [[Body language]], [[Trust]], [[Empathy]], [[Negotiation]], [[Vulnerability]], [[Narcissism]], [[Emotional regulation]], [[Attachment style]], [[Boundaries]], [[Identity]], [[Work-life balance]], [[Marriage]], [[Decision making]], [[Persuasion]], [[Public speaking]], [[Self-awareness]], [[Imposter syndrome]], [[Mirroring]], [[Trauma]], [[Storytelling]], [[Gratitude]], [[Parenting]], [[Eye contact]], [[Cognitive dissonance]], [[Pornography]], [[Entrepreneurship]], [[Hiring]], [[Validation]], [[Motivation]], [[Conflict resolution]], [[Manipulation]], [[Self-esteem]], [[Warmth and competence]]
 
 ## Afleveringen
 - [[0633 - How Did Jensen Huang Fall For A Chinese Spy]]

@@ -13,4 +13,4 @@ afleveringen: 1
 - Mensen verwerken visuele informatie 6 tot 60 keer sneller dan tekst, daarom schreef hij Adrift met 100 grafieken. ⚠️ — [[0190 - The Number One Reason This Generation Is Struggling Scott Galloway]] `1:24:37`
 
 ## Verwant
-[[Parenting]], [[Attraction]], [[Branding]], [[Emotions]], [[Stress]], [[Mentorship]], [[Politics]], [[Presence]], [[Social skills]], [[Grit]], [[Leadership]], [[Innovation]], [[Loneliness]], [[Misogyny]], [[Imposter syndrome]]
+[[Policy]], [[Luck]], [[Regret]], [[Hiring]], [[Presence]], [[Branding]], [[Work-life balance]], [[U-curve of happiness]], [[Relationships]], [[Community]], [[Dopamine]], [[Loneliness]], [[Mortality]], [[Dating]], [[Masculinity]]

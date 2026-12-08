@@ -17,4 +17,4 @@ afleveringen: 2
 - Het moeilijkste deel van Medicare for All is niet de uitvoering maar het opnemen tegen farmaceuten, verzekeraars, bedrijfsmedia en het politieke establishment, die elke stap zullen tegenhouden. — [[0634 - Senator Bernie Sanders Iran Wasn't Trump's Idea. Someone Else Pushed Him]] `21:43`
 
 ## Verwant
-[[Campaign finance]], [[Income inequality]], [[Populism]], [[Artificial intelligence]], [[Wealth tax]], [[Unemployment]], [[Drone warfare]], [[Robotics]], [[Trickle-down economics]], [[Socialism]], [[Midterm elections]], [[Data center]], [[Consumer demand]], [[Capitalism]], [[Middle-out economics]]
+[[Campaign finance]], [[Wealth tax]], [[Artificial intelligence]], [[Populism]], [[Income inequality]], [[Hiring]], [[Oil price]], [[Socialism]], [[Universal basic income]], [[Geopolitics]], [[Regulation]], [[Data center]], [[Drone warfare]], [[Humanoid robot]], [[Midterm elections]]

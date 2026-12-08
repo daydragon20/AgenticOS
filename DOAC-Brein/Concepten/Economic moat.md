@@ -15,4 +15,4 @@ afleveringen: 1
 - Eisman gelooft dat de AI-doemverhalen opzet waren om regulering uit te lokken die Chinese modellen buitensluit en zo een regulatoire moat bouwt; hij gelooft geen woord van Altman of Amodei en wijst erop dat Amodei na zulke waarschuwingen direct aan een IPO werkt. ⚠️ — [[0635 - Financial Crash Expert Biggest Money Mistake You'll Make, Everyone Gets T]] `43:18`
 
 ## Verwant
-[[Management integrity]], [[Cryptocurrency]], [[Subprime mortgage]], [[Real estate]], [[Data center]], [[Credit default swap]], [[AI capex]], [[Asset bubble]], [[Index fund]], [[Token maxing]], [[Gold]], [[Dollar-cost averaging]], [[Securitization]], [[Artificial intelligence]], [[US Treasury]]
+[[Credit default swap]], [[Aptitude]], [[Real estate]], [[Dollar cost averaging]], [[Duopoly]], [[Securitization]], [[Subprime mortgage]], [[Management integrity]], [[Cryptocurrency]], [[Data center]], [[Concentration risk]], [[Artificial intelligence]], [[AI capex]], [[US Treasury]], [[Token maxing]]

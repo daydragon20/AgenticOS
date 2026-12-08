@@ -16,4 +16,4 @@ afleveringen: 1
 - Hang wetenschap aan de populaire cultuur die mensen al kennen: hij twitterde dat de rotatie van de aarde een veldgoal van de Cincinnati Bengals 1 cm naar rechts hielp; dat greep aan op iets dat mensen al kenden en maakte hen nieuwsgierig. — [[0205 - Neil deGrasse Tyson DO THIS Every Morning To Find Happiness & Meaning In]] `1:10:13`
 
 ## Verwant
-[[Passion]], [[Meaning]], [[Science communication]], [[Life extension]], [[Curiosity]], [[Emotional intelligence]], [[Marriage]], [[Cognitive bias]], [[Active listening]], [[Stardust]], [[Effective communication]], [[Polarization]], [[Cosmic perspective]], [[Altruism]], [[Social media]]
+[[Active listening]], [[Emotional regulation]], [[Resilience]], [[Marriage]], [[Altruism]], [[Progress]], [[Science communication]], [[Mortality]], [[Emotional intelligence]], [[Objective truth]], [[Cosmic perspective]], [[Wisdom]], [[Social media]], [[Effective communication]], [[Art]]

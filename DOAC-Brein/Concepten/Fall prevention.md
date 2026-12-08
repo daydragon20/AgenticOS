@@ -29,4 +29,4 @@ afleveringen: 3
 - **Opstaan zonder handen**: Zit met gekruiste benen op de vloer. → Sta op zonder handen, hooguit met wat momentum. → Herhaal met andere kruising. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `1:11:20`
 
 ## Verwant
-[[Progressive overload]], [[Creatine]], [[VO2 max]], [[Vitamin D]], [[Protein]], [[Intermittent fasting]], [[Recovery]], [[Sleep]], [[Dementia]], [[Strength training]], [[Melatonin]], [[Respiratory rate]], [[Sympathetic nervous system]], [[Sleep debt]], [[Body recomposition]]
+[[Progressive overload]], [[VO2 max]], [[Recovery]], [[Strength training]], [[Carbohydrate]], [[Vitamin D]], [[Intermittent fasting]], [[Protein]], [[Creatine]], [[Sleep]], [[Dementia]], [[First night effect]], [[Performance anchor]], [[Bone health]], [[Respiratory rate]]

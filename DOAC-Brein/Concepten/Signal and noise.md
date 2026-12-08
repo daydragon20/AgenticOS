@@ -19,4 +19,4 @@ afleveringen: 1
 - Het kost training om niet terug te slaan: eerst was ze verward en voelde ze zich onterecht aangevallen, later zag ze dat in de politiek veel onterecht is en dat je je noch door lof noch door kritiek moet laten afleiden. — [[0570 - Ivanka Trump Her Dad Told Her He'd Run for President Two Weeks Before]] `1:10:30`
 
 ## Verwant
-[[Parenting]], [[Intentionality]], [[Trust]], [[Self-awareness]], [[Work-life balance]], [[Stoicism]], [[Authenticity]], [[Flow state]], [[Vocational training]], [[Therapy]], [[Being underestimated]], [[Food waste]], [[Resilience]], [[Negotiation]], [[Grief]]
+[[Resilience]], [[Food waste]], [[Being underestimated]], [[Hiring]], [[Work-life balance]], [[Stoicism]], [[Flow state]], [[Entrepreneurship]], [[Self-awareness]], [[Public life]], [[Vocational training]], [[Parenting]], [[Intentionality]], [[Agency]], [[Trust]]

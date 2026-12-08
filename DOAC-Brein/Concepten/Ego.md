@@ -152,4 +152,4 @@ afleveringen: 32
 - **Spirituele oefening om een transcendente ervaring te laten gebeuren (volgens Dr. K)**: Doe ohm-chanting → Neem de yogahouding siddhasana aan met de linkerhiel tegen het perineum → Doe pranayama die de ademhaling sterk vertraagt → Pas dieet en ademhaling aan en bouw het vermogen op om metabole acidose te verdragen → Laat het ego los en zet je open; de ervaring zelf kun je niet afdwingen — [[0515 - Atheist vs Christian vs Spiritual Thinker The Paperclip Problem That Expo]] `2:46:43`
 
 ## Verwant
-[[Resilience]], [[Purpose]], [[Relationships]], [[Social media]], [[Work-life balance]], [[Leadership]], [[Identity]], [[Parenting]], [[Empathy]], [[Mental health]], [[Communication]], [[Authenticity]], [[Emotional regulation]], [[Motivation]], [[Entrepreneurship]]
+[[Resilience]], [[Relationships]], [[Social media]], [[Purpose]], [[Work-life balance]], [[Identity]], [[Leadership]], [[Parenting]], [[Emotional regulation]], [[Mental health]], [[Communication]], [[Empathy]], [[Authenticity]], [[Motivation]], [[Entrepreneurship]]

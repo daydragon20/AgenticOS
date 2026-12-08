@@ -18,4 +18,4 @@ afleveringen: 1
 - GHK-Cu is een koper-tripeptide dat met de leeftijd afneemt in het lichaam. Topisch verhoogt het collageen en elastine; de crème is legaal te koop omdat de topische vorm anders gereguleerd is dan de injecteerbare. — [[0573 - Why Are Peptides Suddenly Everywhere The FDA Ban That Backfired]] `38:54`
 
 ## Verwant
-[[Peptide]], [[Myostatin inhibitor]], [[Beweging & sport]], [[Telomere]], [[Testosterone]], [[Insulin resistance]], [[BPC-157]], [[Growth hormone]], [[Weight loss]], [[GLP-1]], [[Drug regulation]], [[Enhanced Games]], [[Tirzepatide]], [[Growth hormone secretagogue]], [[Compounding pharmacy]]
+[[Peptide]], [[BPC-157]], [[Beweging & sport]], [[TB-500]], [[Metabolic syndrome]], [[Myostatin inhibitor]], [[Retatrutide]], [[Weight loss]], [[Growth hormone secretagogue]], [[Erectile dysfunction]], [[Trade-offs]], [[Telomere]], [[Pharmaceutical industry]], [[Male fertility]], [[Epithalon]]

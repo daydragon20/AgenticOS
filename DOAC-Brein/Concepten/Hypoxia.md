@@ -16,4 +16,4 @@ afleveringen: 1
 - Energie is volgens hem niets anders dan zuurstof in je bloed. ⚠️ — [[0225 - The Man Who Predicts How Long You Have Left To Live (To The Nearest Month]] `1:28:21`
 
 ## Verwant
-[[Catecholamine]], [[Methylfolate]], [[Homocysteine]], [[Methylation]], [[Insulin resistance]], [[Superhuman protocol]], [[MTHFR]], [[Modifiable risk factor]], [[Grounding]], [[Mortality science]], [[Fasting]], [[Emotional regulation]], [[Triglycerides]], [[Comfort]], [[ADHD]]
+[[Emotional regulation]], [[Vitamin B12]], [[COMT]], [[Superhuman protocol]], [[Modifiable risk factor]], [[Breathwork]], [[Cold exposure]], [[Catecholamine]], [[Grounding]], [[ADHD]], [[Oxygen therapy]], [[Mortality science]], [[Cortisol]], [[Homocysteine]], [[Fasting]]

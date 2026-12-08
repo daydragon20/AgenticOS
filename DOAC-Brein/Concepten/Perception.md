@@ -40,4 +40,4 @@ afleveringen: 5
 - **Make them feel clever**: Geef een stukje informatie dat de ander zeker accepteert → Geef een tweede vertrouwd stukje dicht daarbij → Verbind ze niet zelf → De ander trekt de conclusie en ervaart het als eigen idee — [[0564 - What Hidden Scripts Are Controlling Your Life Right Now]] `1:04:37`
 
 ## Verwant
-[[Identity]], [[Motivation]], [[Perspective]], [[Expectations]], [[Parenting]], [[Ideology]], [[Ego]], [[Reframing]], [[Consistency]], [[Chimp model]], [[Rumination]], [[One degree of change]], [[Rebound relationship]], [[Self-awareness]], [[Innovation]]
+[[Identity]], [[Motivation]], [[Perspective]], [[Expectations]], [[Ideology]], [[Parenting]], [[Ego]], [[Comparison]], [[Resilience]], [[Visualization]], [[One degree of change]], [[Praise]], [[Growth mindset]], [[Personal responsibility]], [[Radical acceptance]]

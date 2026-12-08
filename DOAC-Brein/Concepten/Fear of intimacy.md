@@ -19,4 +19,4 @@ afleveringen: 1
 - Extreem onafhankelijke mensen hebben vaak moeite met relaties omdat ze 'een kasteel met slotgracht' hebben gebouwd. — [[0554 - World No.1 Divorce Lawyer This Is A Sign You’ll Divorce In 10 Years!]] `59:46`
 
 ## Verwant
-[[Parenting]], [[Independence]], [[Discipline]], [[Attachment style]], [[Relationship expectations]], [[Presence]], [[Geluk]], [[Self-awareness]], [[Vulnerability]], [[Gray divorce]], [[Authenticity]], [[Intentional communication]], [[Emotional regulation]], [[Prenuptial agreement]], [[Petnup]]
+[[Emotional regulation]], [[Success metrics]], [[Presence]], [[Gray divorce]], [[Safety]], [[Divorce law]], [[Masculinity]], [[Humility]], [[Attachment style]], [[Commingling]], [[Relationship expectations]], [[Self-awareness]], [[Community property]], [[Slippage]], [[Vulnerability]]

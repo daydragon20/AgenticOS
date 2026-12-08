@@ -14,4 +14,4 @@ afleveringen: 1
 - Vrouwen voelen zich financieel minder capabel door content: volgens een onderzoek van Elvest is er twaalf keer zoveel manifestatiecontent van vrouwelijke makers als beleggings- en vermogenscontent, en 70% voelt zich er meer overweldigd door. ⚠️ — [[0527 - The Woman Who Makes Millionaires Only 1% of People Do This! The PPF Frame]] `1:11:09`
 
 ## Verwant
-[[Skill acquisition]], [[Delegation]], [[Escapism]], [[Respect versus liking]], [[Leadership]], [[Vision-Commitment-Execution]], [[Passive income]], [[Burnout]], [[Founder bottleneck]], [[Calendar]], [[Tell-Show-Let-Coach]], [[Growth market]], [[Goal setting]], [[Stats]], [[Sales]]
+[[Stats]], [[Hiring]], [[Calendar]], [[Founder bottleneck]], [[Model-Mimic-Master-Multiply]], [[Respect versus liking]], [[Escapism]], [[Financial literacy]], [[Be-do-have]], [[Passive income]], [[Artificial intelligence]], [[Burnout]], [[Vision-Commitment-Execution]], [[Goal setting]], [[Skill acquisition]]

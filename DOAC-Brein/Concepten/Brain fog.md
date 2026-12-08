@@ -21,4 +21,4 @@ afleveringen: 3
 - Ketonen zijn schonere brandstof met minder afvalproducten en werken als antioxidant waar het nodig is (in de cel); ze passeren de bloed-hersenbarrière ook bij insulineresistente hersenen die moeilijk glucose opnemen. — [[0531 - Insulin Doctor This Is The First Sign Of Dementia! The Shocking Link Betw]] `23:41`
 
 ## Verwant
-[[Menopause]], [[Hormone replacement therapy]], [[Estrogen]], [[Mitochondria]], [[Alzheimer's disease]], [[Career]], [[Narcotics Anonymous]], [[Boundaries]], [[Self-discovery]], [[Attachment style]], [[Hypothyroidism]], [[Free speech]], [[Breast cancer]], [[Touch]], [[Purpose]]
+[[Hormone replacement therapy]], [[Estrogen]], [[Menopause]], [[Mitochondria]], [[Alzheimer's disease]], [[Forgiveness]], [[Resilience]], [[Regret]], [[Narcotics Anonymous]], [[Proactivity]], [[Society]], [[Relationships]], [[Breast cancer]], [[Hypothyroidism]], [[Health communication]]

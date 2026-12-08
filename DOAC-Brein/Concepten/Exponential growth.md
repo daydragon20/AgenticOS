@@ -18,4 +18,4 @@ afleveringen: 3
 - Exponentiële groei geeft iedereen op de curve het gevoel in bijzondere tijden te leven; de huidige AI-sprong zegt dus niet dat we aan het begin van simulaties staan. — [[0596 - Neil deGrasse Tyson Aliens, Simulation Theory and Black Holes]] `1:26:04`
 
 ## Verwant
-[[Goal setting]], [[Artificial intelligence]], [[Curiosity]], [[Compound interest]], [[Saving]], [[Wealth]], [[Smart contract]], [[Career]], [[Fractional reserve banking]], [[Investing]], [[Niche market]], [[Cryptocurrency]], [[Inflation]], [[Suicide]], [[Central bank]]
+[[Artificial intelligence]], [[Goal setting]], [[Curiosity]], [[Generational inequality]], [[Nature]], [[Experience]], [[Future self]], [[Ethereum]], [[Speculation]], [[Bitcoin]], [[Inflation]], [[Wealth]], [[Investing]], [[Debt]], [[Debasement]]

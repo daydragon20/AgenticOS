@@ -23,4 +23,4 @@ afleveringen: 3
 - **IJzer aanvullen**: Meet ferritine; actieve mensen willen minimaal 50, liefst 100 → Neem om de dag een biologisch beschikbaar ijzer (carbonyl of glycinaat) → Neem het voor training of 's avonds, weg van training (hepcidine) → Combineer plantaardig ijzer met vitamine C, olijfolie en gietijzeren pan — [[0426 - The Exercise & Nutrition Scientist The Truth About Exercising On Your Per]] `1:08:49`
 
 ## Verwant
-[[Insulin resistance]], [[Protein]], [[Gut microbiome]], [[Sleep]], [[Sauna]], [[Cortisol]], [[Ketogenic diet]], [[Visceral fat]], [[Circadian rhythm]], [[Omega-3]], [[Menopause]], [[Creatine]], [[Vitamin D]], [[Nutritional psychiatry]], [[Mediterranean diet]]
+[[Protein]], [[Insulin resistance]], [[Sleep]], [[Gut microbiome]], [[Visceral fat]], [[Cortisol]], [[Sauna]], [[Circadian rhythm]], [[Ketogenic diet]], [[Vitamin D]], [[Omega-3]], [[Creatine]], [[Menopause]], [[Chronic stress]], [[Choline]]

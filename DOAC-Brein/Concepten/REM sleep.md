@@ -54,4 +54,4 @@ afleveringen: 9
 - Bij herstel kunnen nachtmerries optreden omdat mensen REM bereiken zonder perfecte chemie om erin te blijven; dat voelt eerst als achteruitgang. ⚠️ — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]] `1:51:28`
 
 ## Verwant
-[[Sleep]], [[Circadian rhythm]], [[Sleep debt]], [[Sleep hygiene]], [[Insomnia]], [[Caffeine]], [[Alcohol]], [[Melatonin]], [[Chronotype]], [[Deep sleep]], [[Longevity]], [[Trauma]], [[Blue light]], [[Glymphatic system]], [[Sleep apnea]]
+[[Sleep]], [[Circadian rhythm]], [[Sleep hygiene]], [[Insomnia]], [[Sleep debt]], [[Caffeine]], [[Alcohol]], [[Deep sleep]], [[Chronotype]], [[Melatonin]], [[Longevity]], [[Trauma]], [[Blue light]], [[Glymphatic system]], [[Sleep apnea]]

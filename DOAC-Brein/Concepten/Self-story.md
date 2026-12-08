@@ -16,4 +16,4 @@ afleveringen: 1
 - 'Fake it till you make it' betekent doen alsof je iets bent dat je niet bent; 'fake it till you become it' betekent je uitbreiden en je krachtig genoeg laten voelen om te ontdekken wie je werkelijk bent, tot je die persoon wordt. Voorbeeld: een stille student die na aanmoediging deelnam en later zei dat ze het was geworden. — [[0277 - The Body Language Expert 4 Body Language Tricks That Will Make Them Love]] `59:03`
 
 ## Verwant
-[[Surge capacity]], [[Behavioral approach system]], [[Upward spiral]], [[Habit]], [[Status]], [[Attraction]], [[Self-perception theory]], [[Stress]], [[Workplace]], [[Trust]], [[Leadership]], [[Public speaking]], [[Sense of power]], [[Imposter syndrome]], [[Posttraumatic stress disorder]]
+[[Active listening]], [[Body language]], [[Resilience]], [[Complementarity]], [[Habit]], [[Culture]], [[Attraction]], [[Embodied cognition]], [[Power pose]], [[Self-affirmation]], [[Sense of power]], [[Confidence]], [[Bullying]], [[Upward spiral]], [[Deception detection]]

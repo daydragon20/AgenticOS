@@ -13,4 +13,4 @@ afleveringen: 1
 - In een efficiënte markt zit alle informatie al in de prijs, dus 'de aandelen van een bedrijf dat je goed vindt' (zoals Tesla) is geen voordeel; de waarde is verdisconteerde toekomstige winst. — [[0576 - Money Expert Buying A House Is A Mistake! Becoming Rich is Simple But You]] `01:32:28`
 
 ## Verwant
-[[Compound interest]], [[Home country bias]], [[Estate planning]], [[Cryptocurrency]], [[Inflation]], [[Behavioral finance]], [[Tax planning]], [[Unrecoverable costs]], [[Home maintenance]], [[Index fund]], [[Asset allocation]], [[Prenuptial agreement]], [[Life insurance]], [[Disability insurance]], [[Covered call ETF]]
+[[Estate planning]], [[Tax planning]], [[Inflation]], [[Opportunity cost]], [[PERMA model]], [[Mental accounting]], [[Compound interest]], [[Life insurance]], [[Behavioral finance]], [[Cryptocurrency]], [[Leverage]], [[Asset allocation]], [[Disability insurance]], [[Technological revolutions]], [[Human capital]]

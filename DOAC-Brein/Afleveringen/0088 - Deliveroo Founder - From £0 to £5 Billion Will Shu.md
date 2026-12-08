@@ -23,7 +23,7 @@ concepten:
   - "[[Onzekerheid]]"
   - "[[Angst en stress]]"
   - "[[Eenzaamheid]]"
-  - "[[Obsessie]]"
+  - "[[Obsession]]"
   - "[[Schaamte]]"
   - "[[Verantwoordelijkheid]]"
   - "[[Gig economy]]"
@@ -47,7 +47,7 @@ Will Shu bouwde Deliveroo vanuit een persoonlijk probleem (slecht eten leveren i
 ## Inzichten
 - Het idee voor Deliveroo kwam uit eigen frustratie: bankiers die tot laat werkten aten magnetronmaaltijden van Tesco in een stad met grote culinaire kwaliteit. Hij bouwde het voor zichzelf als consument. `08:22` — [[Founder-problem fit]]
 - Will zegt dat je niet moet starten omdat je ondernemer wilt zijn maar omdat je een probleem wilt oplossen of een inefficiëntie kent in een branche die je kent. Wie met ondernemen als doel begint haakt af als de chaos komt. `09:25` — [[Founder-problem fit]]
-- Een vriend met honderd ideeën startte een soort Etsy voor huisdierspullen en stopte na negen maanden omdat hij eigenlijk niet van honden en katten hield. Je kunt niet iets volhouden waar je niet echt in gelooft. `10:28` — [[Founder-problem fit]], [[Motivatie]]
+- Een vriend met honderd ideeën startte een soort Etsy voor huisdierspullen en stopte na negen maanden omdat hij eigenlijk niet van honden en katten hield. Je kunt niet iets volhouden waar je niet echt in gelooft. `10:28` — [[Founder-problem fit]], [[Motivation]]
 - Hij hedgde niet met side projects maar ging er volledig voor. Hij vindt dat je één ding kiest en daar alles in stopt in plaats van drie bedrijven naast je baan te starten. `12:02` — [[Focus]]
 - Het idee uit 2008 kon niet bestaan omdat er geen smartphones, tablets en app-ecosysteem waren; de technologische voorwaarde bepaalde wanneer het kon. Daarom ontstaan nieuwe kansen telkens als de technologie verschuift. `13:05` — [[Timing]]
 - Hij begon met alleen zijn mede-oprichter Greg: Greg bouwde alle technologie, Will tekende restaurants, was rider en nam productbeslissingen. De eerste versie was een niet-mobiele website, zonder consumentenapp. `16:47` — [[Medeoprichter]], [[Bootstrapping]]
@@ -56,10 +56,10 @@ Will Shu bouwde Deliveroo vanuit een persoonlijk probleem (slecht eten leveren i
 - Te veel geld kan problematisch zijn. Met geen geld werk je alleen aan het belangrijkste en ben je zo efficiënt mogelijk. `22:57` — [[Beperking als voordeel]]
 - Zijn beste marketingidee was hotel-do-not-disturb-hangers aan deuren met Deliveroo en lokale restaurants erop, zonder korting. Mensen wisten niet dat die restaurants konden leveren. Het kostte ongeveer 20 pence per stuk; de politie vroeg of het een inbrekersring was. `24:30` — [[Marketing]], [[Beperking als voordeel]]
 - Als rider zag hij hoe een café-eigenaar de riders als onzichtbaar en minderwaardig behandelde. Die ervaring maakte dat respect voor riders en het horen van hun stem voor hem centraal werd. `27:06` — [[Respect]], [[Rider welzijn]]
-- De naam Deliveroo kwam na andere opties (Food Pony, Food Mule). Het oorspronkelijke idee was Booze Food, nachtelijke bezorging, omdat Londen laat in de nacht geen eten had. Het toont dat beslissingen vroeg niet perfect zijn maar iteratie. `32:21` — [[Iteratie]]
+- De naam Deliveroo kwam na andere opties (Food Pony, Food Mule). Het oorspronkelijke idee was Booze Food, nachtelijke bezorging, omdat Londen laat in de nacht geen eten had. Het toont dat beslissingen vroeg niet perfect zijn maar iteratie. `32:21` — [[Iteration]]
 - Zijn mede-oprichter Greg vertrok eind 2015/begin 2016 omdat hij niet naar Londen wilde verhuizen. Will wilde geen half bedrijf in de VS en mist sindsdien iemand op zijn niveau om mee te praten. Voor een bedrijf dat digitaal én fysiek is, vindt hij een tech-team dat het product op straat nooit ziet problematisch. `34:57` — [[Medeoprichter]], [[Eenzaamheid]]
 - Een vriend vroeg waarom hij elke avond vijf uur eten bezorgde; Will twijfelde even in zijn kleine kamer en besloot toen door te gaan omdat het werkte. Hij kwam nooit dicht bij stoppen, vanwege verantwoordelijkheid voor restaurants en riders. `39:11` — [[Doorzettingsvermogen]], [[Verantwoordelijkheid]]
-- Succes voedt ambitie: je raakt in een spiraal waarin elk succes meer ambitie geeft, in plaats van een groot masterplan zoals bij Bezos. `41:17` — [[Ambitie]]
+- Succes voedt ambitie: je raakt in een spiraal waarin elk succes meer ambitie geeft, in plaats van een groot masterplan zoals bij Bezos. `41:17` — [[Ambition]]
 - Schaamte en gezichtsverlies zijn een grote drempel voor starten. Will zegt dat hij weinig geeft om wat anderen denken, wat hij als voordeel ziet voor geluk en doelen. `43:20` — [[Schaamte]]
 - Hij nam eerste medewerkers aan via Gumtree zonder HR-ervaring en schreef zelf functieomschrijvingen. Het eerste kantoor was een raamloze ruimte van ongeveer 1000 pond per maand met gevonden meubels. `44:23` — [[Hiring]], [[Bootstrapping]]
 - Zijn favoriete fase was 20 tot 100 mensen: iedereen is op één lijn, kent elkaars naam en communicatie hoeft niet bewust te worden georganiseerd. Bij schaal moet je systemen bouwen die dezelfde kwaliteit geven bij duizenden mensen. `45:24` — [[Schaal en cultuur]]
@@ -71,7 +71,7 @@ Will Shu bouwde Deliveroo vanuit een persoonlijk probleem (slecht eten leveren i
 - Het zwaarst is niet het probleem zelf maar niet in controle zijn: bij een financieringsronde of productprobleem kan je iets doen, bij een overheidsinstituut ben je overgeleverd. Dat is een andere soort stress. `56:51` — [[Onzekerheid]]
 - Als founder-CEO geeft hij niet om de pers maar om medewerkers, restaurantpartners, riders en consumenten. `59:25` — [[Verantwoordelijkheid]]
 - Hij herkent zich niet in sterke pieken en dalen; hij is rustig maar vermoedt soms dat hij dingen onderdrukt. Vroeger ontplofte hij bij slechte klantenservice; dat is minder geworden. `48:02` — [[Emotieregulatie]]
-- Obsessie laat weinig ruimte voor relaties; het brein vult zich met één ding. Zijn vriendschappen scoorde hij zelf een 5 op 10 en hij noemt oprichten een eenzame baan, waarin je ook niet steeds met vrienden over je zware dag wilt praten. `1:04:03` — [[Eenzaamheid]], [[Obsessie]], [[Relaties]]
+- Obsessie laat weinig ruimte voor relaties; het brein vult zich met één ding. Zijn vriendschappen scoorde hij zelf een 5 op 10 en hij noemt oprichten een eenzame baan, waarin je ook niet steeds met vrienden over je zware dag wilt praten. `1:04:03` — [[Eenzaamheid]], [[Obsession]], [[Relatie]]
 - De beursgang en de eerste dagen met een dalende beurswaarde waren een paar weken zwaar door de mediadruk. Hij stuurt op het bedrijf en niet op de koers. `1:08:44` — [[Beursgang]]
 - Will rijdt nog steeds zelf als rider om de app te testen, beweging te krijgen, te ontspannen en restaurants in actie te zien. Hij bleef bij een onbeschofte restaurantervaring anoniem en nam het mee als verbeterpunt voor processen. `1:10:16` — [[Dogfooding]], [[Klantinzicht]]
 - Concurrentie bestaat omdat de markt groot is: 1,3 biljoen pond in de 12 markten waar Deliveroo actief is, met 3-5 procent online. Hij meet fanatiek of de eigen klantwaarde beter is dan die van concurrenten en of de groei absoluut doorzet. `1:13:25` — [[Concurrentie]], [[Marktpenetratie]]
@@ -156,7 +156,7 @@ Will Shu bouwde Deliveroo vanuit een persoonlijk probleem (slecht eten leveren i
 - The Lean Startup - Eric Ries
 
 ## Concepten
-[[Product-market fit]], [[Founder-problem fit]], [[Timing]], [[Bootstrapping]], [[Beperking als voordeel]], [[Marketplace]], [[Network effect]], [[Medeoprichter]], [[Fundraising]], [[Antitrust-onderzoek]], [[Ontslag]], [[Onzekerheid]], [[Angst en stress]], [[Eenzaamheid]], [[Obsessie]], [[Schaamte]], [[Verantwoordelijkheid]], [[Gig economy]], [[Emotionele connectie met eten]], [[Marktpenetratie]], [[Concurrentie]], [[Rust nemen]], [[Schaal en cultuur]], [[Identiteit en werk]]
+[[Product-market fit]], [[Founder-problem fit]], [[Timing]], [[Bootstrapping]], [[Beperking als voordeel]], [[Marketplace]], [[Network effect]], [[Medeoprichter]], [[Fundraising]], [[Antitrust-onderzoek]], [[Ontslag]], [[Onzekerheid]], [[Angst en stress]], [[Eenzaamheid]], [[Obsession]], [[Schaamte]], [[Verantwoordelijkheid]], [[Gig economy]], [[Emotionele connectie met eten]], [[Marktpenetratie]], [[Concurrentie]], [[Rust nemen]], [[Schaal en cultuur]], [[Identiteit en werk]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Ademhaling bij stress]] *(4 afl.)*

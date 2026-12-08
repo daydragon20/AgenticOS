@@ -20,4 +20,4 @@ afleveringen: 1
 - **Vendingmachine starten**: Koop een gebruikte machine op Marketplace (± 300). → Stock voor ± 100 bij Costco of Sam's Club. → Bied één bedrijf een vaste vergoeding of 30% omzet. → Gebruik die track record voor andere locaties. → Test locatiesoorten en richt je op de beste. — [[0535 - Passive Income Expert How To Make 10k Per Month In 90 Days!]] `1:33:32`
 
 ## Verwant
-[[Ikigai]], [[AI agency]], [[Unfair advantage]], [[Surface area]], [[Business partner]], [[Mirage opportunity]], [[Real estate]], [[Passive income]], [[Product-market fit]], [[Rejection]], [[Founder types]], [[Facebook ads]], [[Drop servicing]], [[Copying]], [[Side hustle]]
+[[Vibe coding]], [[Idea validation]], [[Real estate]], [[AI agency]], [[Product-market fit]], [[Drop servicing]], [[Unfair advantage]], [[Copying]], [[Passive income]], [[Side hustle]], [[Burn the boats]], [[Trade-offs]], [[Seller financing]], [[Equity]], [[Business partner]]

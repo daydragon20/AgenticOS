@@ -24,4 +24,4 @@ afleveringen: 1
 - Bij oude problemen kopieert Koerner iemand uit het afgelopen decennium die het slim oploste, zoals Y Combinator met interviews van zeven minuten; hij geeft liever vijf mensen 30 dagen om zich te bewijzen dan 30 dagen aan één persoon. — [[0535 - Passive Income Expert How To Make 10k Per Month In 90 Days!]] `21:11`
 
 ## Verwant
-[[Ikigai]], [[AI agency]], [[Unfair advantage]], [[Surface area]], [[Business partner]], [[Mirage opportunity]], [[Real estate]], [[Passive income]], [[Vending machine]], [[Product-market fit]], [[Rejection]], [[Founder types]], [[Facebook ads]], [[Drop servicing]], [[Side hustle]]
+[[Vibe coding]], [[Idea validation]], [[Vending machine]], [[Real estate]], [[AI agency]], [[Product-market fit]], [[Drop servicing]], [[Unfair advantage]], [[Passive income]], [[Side hustle]], [[Burn the boats]], [[Trade-offs]], [[Seller financing]], [[Equity]], [[Business partner]]

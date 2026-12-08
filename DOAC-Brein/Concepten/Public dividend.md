@@ -17,4 +17,4 @@ afleveringen: 1
 - Het deel van Bernie's plan om publiek aandeel in AI-winsten te hebben vindt hij zinnig, maar of de overheid in het bestuur moet zitten is minder duidelijk; regels (zoals de FAA) zodat bedrijven kunnen innoveren maar mensen niet schaden zijn effectiever. — [[0603 - Pete Buttigieg Saving the American Dream Before Time Runs Out]] `47:00`
 
 ## Verwant
-[[Parenting]], [[Courage]], [[Stein's law]], [[National debt]], [[Credibility]], [[Gerrymandering]], [[Security]], [[Policy entrepreneur]], [[Leadership]], [[Bias for action]], [[Proportional representation]], [[Glass box transparency]], [[Competition]], [[Alliances]], [[Founder mindset]]
+[[Policy]], [[Israel-Palestine]], [[Government]], [[Campaign finance]], [[Wealth tax]], [[Democratic Party]], [[Bias for action]], [[Coming out]], [[Policy entrepreneur]], [[Checks and balances]], [[Courage]], [[Gerrymandering]], [[Regulation]], [[Electoral College]], [[Diplomacy]]

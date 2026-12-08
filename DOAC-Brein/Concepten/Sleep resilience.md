@@ -19,4 +19,4 @@ afleveringen: 1
 - **Slaapzelfexperiment**: Kies één mogelijke oorzaak (kamertemperatuur, partner, licht, laat trainen, laat eten). → Verander alleen dat ene ding. → Kijk hoe je je voelt en wat je tracker zegt. → Herhaal met de volgende variabele. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `55:15`
 
 ## Verwant
-[[Omega-3]], [[Melatonin]], [[Stress]], [[Saturated fat]], [[Calorie counting]], [[Creatine]], [[SAID principle]], [[Muscle power]], [[Inflammation]], [[Coronary artery disease]], [[Sleep apnea]], [[Mitochondria]], [[Goal setting]], [[Vitamin D]], [[Energy management]]
+[[Supplements]], [[Adaptive thermogenesis]], [[Light exposure]], [[Energy management]], [[Muscle power]], [[Coronary artery disease]], [[Exercise]], [[Fiber]], [[Calorie counting]], [[Vitamin D]], [[Mitochondria]], [[Melatonin]], [[Omega-3]], [[Creatine]], [[Aging]]

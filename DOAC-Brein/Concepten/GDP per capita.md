@@ -18,4 +18,4 @@ afleveringen: 2
 - Zwitserland (laag inflatie, sterke munt, kleine overheid) en Singapore (laag belasting, makkelijk ondernemen) zijn volgens hem voorbeelden van vrije ondernemingen; Singapore groeide laatst meer dan dubbel zo snel als de VS. — [[0568 - Pierre Poilievre Why He Says the Economy Is About to Collapse]] `50:23`
 
 ## Verwant
-[[Leadership]], [[Universal basic income]], [[Artificial intelligence]], [[Immigration]], [[Parenting]], [[Consequences over feelings]], [[Chaos and order]], [[Capital flight]], [[Socialism]], [[Net zero]], [[Nuclear proliferation]], [[Sphere of influence]], [[Welfare state]], [[Rules-based order]], [[Power vacuum]]
+[[Immigration]], [[Universal basic income]], [[Artificial intelligence]], [[Leadership]], [[Net zero]], [[Elite overproduction]], [[Socialism]], [[Automation]], [[Capital flight]], [[Nuclear deterrence]], [[Nuclear proliferation]], [[Tax base]], [[Accelerationism]], [[Multipolar world]], [[Rules-based order]]

@@ -14,4 +14,4 @@ afleveringen: 1
 - Het martelprogramma stopte na de McCain-Feinstein-amendment in december 2014, volgens McCain mede dankzij Kiriakou. ⚠️ — [[0547 - CIA Whistleblower They Can See All Your Messages! I Was Under Surveillanc]] `1:39:06`
 
 ## Verwant
-[[Surveillance]], [[National debt]], [[Intelligence agency]], [[Motivation]], [[Access agent]], [[Vulnerability]], [[Whistleblowing]], [[Ethics]], [[Metadata]], [[Digital privacy]], [[Self-pity]], [[Multipolar world]], [[Counterintelligence]], [[Sociopathy]], [[Geopolitics]]
+[[Counterintelligence]], [[Motivation]], [[Deception]], [[Self-pity]], [[Sociopathy]], [[Ethics]], [[Money laundering]], [[Geopolitics]], [[National debt]], [[MK Ultra]], [[Sleeper agent]], [[Asset acquisition cycle]], [[Multipolar world]], [[Intelligence agency]], [[Digital privacy]]

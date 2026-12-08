@@ -47,4 +47,4 @@ afleveringen: 9
 - **Acuut angst verlagen**: Neem drie diepe, langzame ademhalingen → Loop 10 minuten → Vraag wat de angst zegt over wat je belangrijk vindt — [[0353 - The Exercise Neuroscientist The Shocking Link Between Exercise And Dement]] `1:06:35`
 
 ## Verwant
-[[Sleep]], [[Stress]], [[Longevity]], [[Loneliness]], [[Trauma]], [[Amygdala]], [[Communication]], [[Sleep apnea]], [[Melatonin]], [[Dopamine]], [[Alcohol]], [[Cortisol]], [[Circadian rhythm]], [[Exercise]], [[Parenting]]
+[[Sleep]], [[Stress]], [[Longevity]], [[Loneliness]], [[Trauma]], [[Communication]], [[Amygdala]], [[Sleep apnea]], [[Dopamine]], [[Melatonin]], [[Cortisol]], [[Circadian rhythm]], [[Alcohol]], [[Exercise]], [[Relationships]]

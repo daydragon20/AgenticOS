@@ -24,4 +24,4 @@ afleveringen: 4
 - Religie fungeert volgens Kaku als lijm: toen mensen intelligenter werden en de leider gingen betwisten, hield 'God' de stam bijeen. Genesis ziet hij als een mooi sprookje en metafoor, evolutie als lineaire voortgang. ⚠️ — [[0582 - World-Renowned Physicist The Truth About Aliens! UFOs Are Definitely Robo]] `39:30`
 
 ## Verwant
-[[Artificial intelligence]], [[Consciousness]], [[Meaning]], [[Loneliness]], [[Power]], [[Gratitude]], [[Simulation hypothesis]], [[Loving-kindness meditation]], [[Touch]], [[Social connection]], [[Inflammation]], [[Gossip]], [[Social class]], [[Breathing]], [[Gender stereotypes]]
+[[Artificial intelligence]], [[Consciousness]], [[Loneliness]], [[Gratitude]], [[Power]], [[Meaning]], [[Simulation hypothesis]], [[Allo-parenting]], [[Nature]], [[Vagus nerve]], [[Altruism]], [[Breathing]], [[Creativity]], [[Social connection]], [[Oxytocin]]

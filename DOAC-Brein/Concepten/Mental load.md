@@ -17,4 +17,4 @@ afleveringen: 1
 - Een eerlijkere verdeling van huishoudelijke en mentale taken hangt samen met seksuele tevredenheid. Het hoeft niet 50/50 te zijn, zolang je niet het gevoel hebt alles te dragen. Wie als 'CEO van het huis' alles moet onthouden, raakt afgeleid en verbitterd. — [[0326 - The Orgasm Expert Women Don’t Like Penetrative Sex As Much As Men! This I]] `1:11:09`
 
 ## Verwant
-[[Sexual script]], [[Stress]], [[Arousal non-concordance]], [[Conditions for good sex]], [[Sexual currency]], [[Initiation]], [[Parenthood]], [[Sex frequency]], [[Pressure]], [[Sexual desire]], [[Novelty]], [[Spontaneous desire]], [[Mindfulness]], [[Long-term relationship]], [[Sexual satisfaction]]
+[[Open relationship]], [[Sexual currency]], [[Sex frequency]], [[Parenthood]], [[Arousal non-concordance]], [[Novelty]], [[Long-term relationship]], [[Orgasm gap]], [[Mindfulness]], [[Attention]], [[Sexual script]], [[Monogamy]], [[Responsive desire]], [[Initiation]], [[Sexual satisfaction]]

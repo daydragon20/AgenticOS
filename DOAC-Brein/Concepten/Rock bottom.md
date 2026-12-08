@@ -43,4 +43,4 @@ afleveringen: 8
 - Het citaat dat verandering komt wanneer de pijn van hetzelfde blijven groter wordt dan de pijn van veranderen (aangehaald door Steven) past bij zijn rock-bottom ervaring. — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]] `29:59`
 
 ## Verwant
-[[Addiction]], [[Trauma]], [[Therapy]], [[Resilience]], [[Happiness]], [[Creativity]], [[Boundaries]], [[Discipline]], [[Burnout]], [[Relationships]], [[Motivation]], [[Responsibility]], [[Authenticity]], [[ADHD]], [[Social media]]
+[[Addiction]], [[Trauma]], [[Resilience]], [[Therapy]], [[Creativity]], [[Happiness]], [[Habit]], [[Boundaries]], [[Burnout]], [[Discipline]], [[Relationships]], [[Motivation]], [[Responsibility]], [[ADHD]], [[Shame]]

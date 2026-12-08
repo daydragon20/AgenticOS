@@ -20,4 +20,4 @@ afleveringen: 3
 - Soap & Glory leerde haar hoeveel mensen van een deal houden (kerstzakken die vrouwen bij drie tegelijk meenamen) en hoe het is om met een retailer met monopolie-achtige macht (Boots) om te gaan. — [[0099 - How I Built 5 Multi-Million Dollar Companies Marcia Kilgore]] `58:14`
 
 ## Verwant
-[[Work-life balance]], [[Identity]], [[Team culture]], [[Career change]], [[Hard work]], [[Delegation]], [[Leadership]], [[Sales]], [[Creativity]], [[Hiring]], [[Marginal gains]], [[Chimp model]], [[Social connection]], [[Onboarding]], [[Milgram experiment]]
+[[Work-life balance]], [[Identity]], [[Career change]], [[Team culture]], [[Hard work]], [[Hiring]], [[Creativity]], [[Leadership]], [[Sales]], [[Delegation]], [[Emotional regulation]], [[Winning behaviours]], [[Compassionate ruthlessness]], [[Compassionate honesty]], [[Mortality]]

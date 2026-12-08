@@ -25,4 +25,4 @@ afleveringen: 2
 - **Onderzoek naar mouthwash en bloeddruk (studie van de gast)**: Gezonde jongeren met normale bloeddruk nemen 7 dagen twee keer per dag antiseptisch mondwater. → Meet bloeddruk en tongschraapsels op dag 1 en dag 7. → Stop vier dagen en meet opnieuw. — [[0461 - The Silenced Scientist The Cure For Alzheimer's Already Exists! Doctors A]] `44:40`
 
 ## Verwant
-[[Calorie counting]], [[Probiotic]], [[8020 rule]], [[Weight loss]], [[Hydration]], [[Plant diversity]], [[Personalized nutrition]], [[Artificial sweetener]], [[GLP-1 agonist]], [[Emulsifier]], [[Fiber]], [[Lang leven]], [[Protein]], [[Gut microbiome]], [[Health halo]]
+[[Supplements]], [[Plant diversity]], [[Fiber]], [[Calorie counting]], [[8020 rule]], [[Coffee]], [[Fermented food]], [[Snacking]], [[Protein]], [[GLP-1 agonist]], [[Hydration]], [[Weight loss]], [[Health halo]], [[Personalized nutrition]], [[Glycemic response]]

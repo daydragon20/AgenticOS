@@ -17,4 +17,4 @@ afleveringen: 1
 - Functionele schoen: brede teenruimte, hiel en teen op één vlak, dun en flexibel. Zo'n 'workhorse'-schoen belast weefsels meer, waardoor de voet sterker wordt; er is onderzoek dat dit ondersteunt. — [[0476 - Your Toes Can Predict If You'll Die Early And Heres's How To Fix Your Pla]] `36:21`
 
 ## Verwant
-[[Ankle mobility]], [[Cushioning]], [[Morton's neuroma]], [[Soleus]], [[Big toe mobility]], [[Kinetic chain]], [[Plantar fasciitis]], [[Micro walk]], [[Step count]], [[Walking]], [[Foot strength]], [[Bunion]], [[Hallux rigidus]], [[Toe box]], [[Orthotics]]
+[[Overstriding]], [[Plyometrics]], [[Morton's neuroma]], [[Foot strength]], [[Step count]], [[Plantar fasciitis]], [[Hallux rigidus]], [[Gait]], [[Ankle mobility]], [[Progressive overload]], [[Fall prevention]], [[Cushioning]], [[Kinetic chain]], [[Bunion]], [[Proprioception]]

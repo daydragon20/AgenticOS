@@ -112,4 +112,4 @@ afleveringen: 22
 - **Psychedelisch kompas met integratie**: Gebruik psilocybine alleen in een medisch begeleide of goed voorbereide context (in het onderzoek ongeveer drie doses). → Laat de ervaring van verbondenheid je richting aanwijzen. → Bouw na afloop gewoontes en relaties die die verbondenheid in je dagelijks leven brengen (diepe meditatie, openstellen, wegnemen van muren). — [[0082 - Johann Hari - Everything You Think You Know About Meaning & Happiness Is]] `1:12:28`
 
 ## Verwant
-[[Addiction]], [[Sleep]], [[Purpose]], [[Meditation]], [[Entrepreneurship]], [[Relationships]], [[Anxiety]], [[Happiness]], [[Work-life balance]], [[Mental health]], [[Loneliness]], [[Grief]], [[Depression]], [[Parenting]], [[Trauma]]
+[[Addiction]], [[Sleep]], [[Relationships]], [[Purpose]], [[Meditation]], [[Entrepreneurship]], [[Anxiety]], [[Happiness]], [[Work-life balance]], [[Mental health]], [[Loneliness]], [[Grief]], [[Depression]], [[Social media]], [[Parenting]]

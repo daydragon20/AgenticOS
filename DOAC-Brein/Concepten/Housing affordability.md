@@ -24,4 +24,4 @@ afleveringen: 2
 - Over discriminatie: hij stelt dat overheidsbarrières (huisvesting, licenties, zachte misdaadbeleid) minderheden het hardst raken en dat een vrije markt de beste kans geeft; op een vraag over 200% hogere hypotheekafwijzing voor zwarte aanvragers zegt hij dat zulke bankiers 'dom' zijn, waarop de host terugwerpt dat DEI al decennia bestaat. ⚠️ — [[0568 - Pierre Poilievre Why He Says the Economy Is About to Collapse]] `1:39:05`
 
 ## Verwant
-[[Inflation]], [[Monetary policy]], [[Meritocracy]], [[Capital flight]], [[Technology disruption]], [[Education system]], [[Baby boomers]], [[Personal brand]], [[Profit shifting]], [[Social mobility]], [[Remote work]], [[Economic freedom]], [[Monopoly]], [[Wealth inequality]], [[Government spending]]
+[[Monetary policy]], [[Inflation]], [[Meritocracy]], [[Government spending]], [[Voting]], [[Wealth tax]], [[Austerity]], [[Economic freedom]], [[Capital flight]], [[Education system]], [[Wealth inequality]], [[Personal agency]], [[Wealth creation]], [[Middle class]], [[Entrepreneurship]]

@@ -13,4 +13,4 @@ afleveringen: 1
 - Onderdrukking en people pleasing kunnen omslaan in woede-uitbarstingen; Labrinth smeet een gitaar die bijna een cameravrouw raakte nadat een fan hem scheef aankeek en zijn relatie met zijn manager brak. Dat was het keerpunt om iets aan zichzelf te doen. — [[0197 - Labrinth The Musical Genius Behind Euphoria]] `43:18`
 
 ## Verwant
-[[Parenting]], [[Boundaries]], [[Burn-out]], [[Difficult second album]], [[Self-awareness]], [[Imposter syndrome]], [[Work-life balance]], [[Authenticity]], [[Mindfulness]], [[ADHD]], [[Creativiteit]], [[Acceptance]], [[People pleasing]], [[Fulfilment]], [[Fear]]
+[[Fear]], [[Work-life balance]], [[Relationships]], [[ADHD]], [[Creativity]], [[Difficult second album]], [[Spirituality]], [[Mindfulness]], [[Boundaries]], [[Father absence]], [[Acceptance]], [[Imposter syndrome]], [[Self-awareness]], [[Burnout]], [[Parenting]]

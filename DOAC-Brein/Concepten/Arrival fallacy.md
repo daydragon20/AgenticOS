@@ -28,4 +28,4 @@ afleveringen: 3
 - Iedereen heeft een getal in het hoofd waarop het goed zou zijn, meestal twee tot drie keer wat je nu hebt; het is een zelfgemaakte verwachtingskloof en een leugen. ⚠️ — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `1:59:37`
 
 ## Verwant
-[[Purpose]], [[Social media]], [[Dopamine]], [[Happiness]], [[Gratitude]], [[Career]], [[Boundaries]], [[Money]], [[Content creation]], [[Imposter syndrome]], [[Self-deprecating humor]], [[Anger]], [[Burnout]], [[Parental relationship]], [[Authenticity]]
+[[Purpose]], [[Social media]], [[Dopamine]], [[Gratitude]], [[Happiness]], [[Parental relationship]], [[Comedy]], [[Fatherhood]], [[Overjustification effect]], [[Content creation]], [[Panic attack]], [[OCD]], [[Podcasting]], [[Boundaries]], [[Partner support]]

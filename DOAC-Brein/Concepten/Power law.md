@@ -16,4 +16,4 @@ afleveringen: 1
 - Onderscheid bell-curve kansen (iedereen verdient ongeveer hetzelfde, zoals NHS-artsen) van power-law kansen (geen plafond, zoals spreker, YouTuber of vriend van een miljardair); onderzoek vooral kansen met hefboom. — [[0430 - The Money Making Expert The 7,11,4 Hack That Turns $1 Into $10K Per Month]] `59:23`
 
 ## Verwant
-[[Entrepreneurial pyramid]], [[Personal brand]], [[Dunbar's number]], [[Baby boomers]], [[Situational model]], [[Pitch publish product profile partnerships]], [[Product-market fit]], [[Work-life balance]], [[Parasocial relationship]], [[Environment]], [[Entrepreneurial apprenticeship]], [[Leverage]], [[Intellectual property]], [[Goal setting]], [[Compound growth]]
+[[Entrepreneurial apprenticeship]], [[Environment]], [[Intellectual property]], [[Work-life balance]], [[AI]], [[Product-market fit]], [[Situational model]], [[Pareto distribution]], [[Dunbar's number]], [[Customer needs analysis]], [[Leverage]], [[Side hustle]], [[Compound growth]], [[Parasocial relationship]], [[Personal brand]]

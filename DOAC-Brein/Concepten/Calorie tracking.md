@@ -24,4 +24,4 @@ afleveringen: 1
 - **Eigen calorietekort controleren**: Weeg elke dag jezelf op hetzelfde moment als dat geen stress geeft → Bereken het weekgemiddelde en maandgemiddelde → Weeg je voedsel in plaats van volumes te schatten → Daalt het gemiddelde, dan zit je in een tekort; houd door → Bij een plateau: eet minder of beweeg meer om het tekort te herstellen — [[0333 - The Calories Expert Health Experts Are Wrong About Calories! The Surprisi]] `47:53`
 
 ## Verwant
-[[Accountability]], [[Discipline]], [[Whey protein]], [[Fitness industry]], [[Creatine]], [[Motivation]], [[NEAT]], [[Healthy user bias]], [[Appetite regulation]], [[Metabolic adaptation]], [[Energy balance]], [[Basal metabolic rate]], [[Adherence]], [[Habit identity]], [[Calorie deficit]]
+[[Motivation]], [[Hypertrophy]], [[Sugar addiction]], [[Energy balance]], [[Adherence]], [[Visceral fat]], [[Appetite regulation]], [[Exercise]], [[Healthy user bias]], [[Pain science]], [[Mindfulness]], [[Intermittent fasting]], [[Whey protein]], [[Randomized controlled trial]], [[Creatine]]

@@ -14,4 +14,4 @@ afleveringen: 1
 - Samen leiden spierverlies, botverlies en gewichtstoename tot osteo-sarcobesitas, met drie keer zoveel ziekte en sterfte als één van de drie alleen. — [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]] `1:48:58`
 
 ## Verwant
-[[Stem cells]], [[Habit]], [[Temporal disconnect]], [[Osteoporosis]], [[Menopause]], [[Body recomposition]], [[Motivation]], [[Zone 2 training]], [[Healthspan]], [[Balance training]], [[Bone density]], [[Insulin resistance]], [[Muscle mass]], [[VO2 max]], [[Cognitive function]]
+[[Motivation]], [[Sprint interval training]], [[Cognitive function]], [[Healthspan]], [[VO2 max]], [[Sedentary death syndrome]], [[Osteoporosis]], [[Recovery]], [[Habit]], [[Blood glucose]], [[Fiber]], [[Temporal disconnect]], [[Vitamin D]], [[Mitochondria]], [[Protein]]

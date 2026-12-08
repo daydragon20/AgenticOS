@@ -14,4 +14,4 @@ afleveringen: 1
 - Prothesen die je terugbrengen naar sport (hardlopen, zwemmen, de oceaan) worden door verzekeringen als luxe gezien; de basisvoorziening is een peg-leg. Stichtingen zoals de Challenged Athletes Foundation vullen dit aan. — [[0267 - Shocking TRUE Story “I Lost Both Of My Legs Because Of A Tampon” (Health]] `1:19:27`
 
 ## Verwant
-[[Vulnerability]], [[Family trauma]], [[Toxic shock syndrome]], [[Purpose]], [[Disability stigma]], [[Sepsis]], [[Forgiveness]], [[Prosthetics]], [[Depression]], [[Acceptance]], [[Women's health advocacy]], [[Amputation]], [[Resilience]], [[Hyperbaric oxygen therapy]], [[Peer support]]
+[[Toxic shock syndrome]], [[Peer support]], [[Purpose]], [[Forgiveness]], [[Tampon safety]], [[Hyperbaric oxygen therapy]], [[Resilience]], [[Vulnerability]], [[Depression]], [[Prosthetics]], [[Amputation]], [[Disability stigma]], [[Sepsis]], [[Suicidal ideation]], [[Family trauma]]

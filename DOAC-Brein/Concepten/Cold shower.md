@@ -20,4 +20,4 @@ afleveringen: 1
 - **Suzuki's ochtendroutine voor hersengezondheid**: Ongeveer 45 minuten theemeditatie: bereiden en drinken van thee als meditatie → Ongeveer 30 minuten training: cardio en kracht, soms yoga of mobiliteit → Ontbijt → Warm-koud-contrastdouche voor een adrenalinekick → Dan naar het werk — [[0353 - The Exercise Neuroscientist The Shocking Link Between Exercise And Dement]] `49:27`
 
 ## Verwant
-[[Hippocampus]], [[Mediterranean diet]], [[Meditation]], [[Romantic love]], [[Growth factor]], [[Parasympathetic nervous system]], [[Loneliness]], [[Social connection]], [[Working memory]], [[Novelty]], [[Amygdala]], [[Neuroplasticity]], [[Anxiety]], [[Social media]], [[Memory]]
+[[Working memory]], [[Novelty]], [[Dopamine]], [[Loneliness]], [[Social connection]], [[Exercise]], [[Prefrontal cortex]], [[Parasympathetic nervous system]], [[Neuroplasticity]], [[Meditation]], [[Memory palace]], [[Alzheimer's disease]], [[Romantic love]], [[Grief]], [[Anxiety]]

@@ -13,4 +13,4 @@ afleveringen: 1
 - Robin Baker's 'Sperm Wars' stelt dat mensensperma bestaat uit bevruchters, blokkers en killers. Saad noemt dit omstreden; het zou erop wijzen dat vrouwen vroeger binnen 72 uur meerdere partners konden hebben. ⚠️ — [[0383 - The Cancelled Professor Husbands Are More Dangerous Than You Think! Men A]] `32:14`
 
 ## Verwant
-[[Equality of outcome]], [[Overconfidence bias]], [[Theory of mind]], [[Assortative mating]], [[Free speech]], [[Humor]], [[Self-awareness]], [[Social connection]], [[Self-control]], [[Openness to experience]], [[Deontological ethics]], [[Birth order]], [[Inclusive fitness]], [[Adaptation vs exaptation]], [[Pornography addiction]]
+[[Resilience]], [[Mismatch hypothesis]], [[Equality of outcome]], [[Social status]], [[Overconfidence bias]], [[Adaptation vs exaptation]], [[Creativity]], [[Social connection]], [[Kin selection]], [[Masculinity]], [[Inclusive fitness]], [[Self-control]], [[Anti-fragility]], [[Parasitic mind]], [[Evolutionary psychology]]

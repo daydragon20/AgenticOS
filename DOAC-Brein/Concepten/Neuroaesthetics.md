@@ -19,4 +19,4 @@ afleveringen: 2
 - Volgens haar boek verhoogt kunst (neuroaesthetics) de novelty salience, nature levert tekenen en gemeenschap versterkt openheid; als Steven haar had afgekapt, had dat haar anders geraakt. — [[0502 - Neuroscience Expert Dr. Tara Swart on Evidence We Can Communicate After D]] `41:25`
 
 ## Verwant
-[[Purpose]], [[Gut-brain axis]], [[Intuition]], [[Accountability]], [[Stress]], [[Metacognition]], [[Social contagion]], [[Oxytocin]], [[Psychological priming]], [[Myelination]], [[Neurogenesis]], [[Neuroplasticity]], [[Epigenetics]], [[Glymphatic system]], [[Heart rate variability]]
+[[Intuition]], [[Gut-brain axis]], [[Purpose]], [[BDNF]], [[Myelination]], [[Cortisol]], [[Oxytocin]], [[Intermittent fasting]], [[Neuroplasticity]], [[Social contagion]], [[Psychological priming]], [[Epigenetics]], [[Generational trauma]], [[Manifestation]], [[Sleep]]

@@ -14,4 +14,4 @@ afleveringen: 1
 - Volgens Harris liet de staf van Biden haar bewust zwakker lijken en gebruikte middelen niet om haar tegen onjuiste aanvallen te verdedigen; dat was contraproductief omdat ze samen stonden of vielen. Ze weet niet of Biden hiervan wist. ⚠️ — [[0524 - Kamala Harris America Is At Breaking Point & I'm Deeply Concerned About T]] `35:39`
 
 ## Verwant
-[[Self-actualization]], [[Mentorship]], [[Self-limiting beliefs]], [[Media bias]], [[Trust]], [[Imposter syndrome]], [[Stress management]], [[Gaslighting]], [[Misinformation]], [[Post-achievement depression]], [[Trauma]], [[Scapegoating]], [[Amygdala]], [[Misdirection]], [[Voting age]]
+[[Resilience]], [[Marketing]], [[Gaslighting]], [[Voting age]], [[Post-achievement depression]], [[Exercise]], [[Misdirection]], [[Entrepreneurship]], [[Imposter syndrome]], [[Social support]], [[First impression]], [[Media bias]], [[Return on investment]], [[Trauma]], [[Self-limiting beliefs]]

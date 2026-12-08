@@ -15,4 +15,4 @@ afleveringen: 1
 - De winnaar van de technologieoorlog wint volgens hem ook de economische en geopolitieke oorlog, zoals kernwapens de Tweede Wereldoorlog beslisten. — [[0510 - Ray Dalio We’re Heading Into Very, Very Dark Times! America & The UK’s De]] `14:27`
 
 ## Verwant
-[[Autocracy]], [[Geographic flexibility]], [[Diversification]], [[Principles]], [[Transcendental meditation]], [[Radical open-mindedness]], [[Wealth gap]], [[Idea meritocracy]], [[Pain plus reflection]], [[Subconscious mind]], [[Leverage]], [[Geopolitics]], [[Meaningful work]], [[Universal basic income]], [[Artificial intelligence]]
+[[Pain plus reflection]], [[Hiring]], [[Autocracy]], [[Universal basic income]], [[Community]], [[Geopolitics]], [[Spirituality]], [[World order]], [[Principles]], [[Leverage]], [[Artificial intelligence]], [[Subconscious mind]], [[Diversification]], [[Radical transparency]], [[Meaningful work]]

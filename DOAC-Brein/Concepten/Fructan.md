@@ -18,4 +18,4 @@ afleveringen: 1
 - Gefermenteerd brood (zuurdesem) bevat minder fructanen en wordt daardoor beter verdragen door mensen met een licht beschadigde darm. — [[0542 - Leaky Gut Expert This Gut Mistake Leads To Cancer. The Cheap Spice That H]] `34:47`
 
 ## Verwant
-[[Migrating motor complex]], [[Omega-3]], [[Melatonin]], [[Constipation]], [[Sympathetic nervous system]], [[Gut barrier]], [[Cirrhosis]], [[Blood sugar]], [[Antibiotics]], [[Parasympathetic nervous system]], [[Loneliness]], [[Human milk oligosaccharides]], [[Cognitive behavioral therapy]], [[Immune system]], [[Allergy]]
+[[Time-restricted eating]], [[Whole food]], [[Longevity]], [[Cytokines]], [[Healthy fats]], [[Loneliness]], [[Exercise]], [[Fiber]], [[Cirrhosis]], [[Parkinson's disease]], [[Zinc]], [[Breastfeeding]], [[Vitamin D]], [[Fermented food]], [[Parasympathetic nervous system]]

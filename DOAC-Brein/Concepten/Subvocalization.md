@@ -16,4 +16,4 @@ afleveringen: 1
 - Subvocalisatie, de innerlijke stem tijdens lezen, beperkt je lezen tot je spreeksnelheid. 95 procent van de woorden zijn bekende woorden die je niet hardop hoeft te zeggen om ze te begrijpen. ⚠️ — [[0259 - The Brain Coach To The World's Top Leaders & Billionaires! 10 Steps To Ne]] `1:13:04`
 
 ## Verwant
-[[Zeigarnik effect]], [[Habit]], [[Dominant question]], [[Six thinking hats]], [[Omega-3]], [[Methods]], [[Stress]], [[Limiting beliefs]], [[Motivation]], [[Mnemonics]], [[Speed reading]], [[Air pollution]], [[Habit stacking]], [[Skill]], [[Reticular activating system]]
+[[Motivation]], [[Microbiome]], [[Multiple intelligences]], [[Limiting belief]], [[Cognitive types]], [[Digital dementia]], [[Deliberate practice]], [[Learning]], [[Breathwork]], [[Environment]], [[Feynman technique]], [[Mnemonics]], [[Lifelong learning]], [[Habit]], [[Mindset]]

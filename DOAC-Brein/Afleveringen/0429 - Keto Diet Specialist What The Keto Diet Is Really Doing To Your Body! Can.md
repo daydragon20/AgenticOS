@@ -20,8 +20,8 @@ concepten:
   - "[[Keto flu]]"
   - "[[Electrolytes]]"
   - "[[Ultra-processed food]]"
-  - "[[Refined carbohydrates]]"
-  - "[[Seed oils]]"
+  - "[[Refined carbohydrate]]"
+  - "[[Seed oil]]"
   - "[[Carnivore diet]]"
   - "[[Dietary fibre]]"
   - "[[Elimination diet]]"
@@ -55,7 +55,7 @@ Ede stelt dat de echte drijvers van veel psychische klachten hersenontsteking, o
 - Een ketogeen dieet verandert het 'besturingssysteem' van het brein: andere brandstofmix, invloed op vrijwel elk chemisch pad in de cel. Hoe langer je het volhoudt, hoe meer herstel er kan plaatsvinden. `04:13` — [[Ketogenic diet]], [[Metabolic flexibility]]
 - Ede kreeg zelf in haar vroege veertiger jaren klachten (chronische vermoeidheid, prikkelbare darm, fibromyalgie-achtig, migraine, angst, depressie) ondanks een laagvet, caloriearm, vezelrijk dieet en veel sporten. Na zes maanden zelfexperimenteren met een vlees- en visrijk, koolhydraatarm dieet verdwenen alle klachten. `10:31` — [[Ketogenic diet]], [[Elimination diet]]
 - Veel mensen accepteren matige mentale gezondheid als normaal: dip na de lunch, uitgeput na het werk, angst op zondagavond, winterdepressie. Volgens Ede is dat niet normaal en zijn die klachten grotendeels te verbeteren met voeding. `12:36` — —
-- De winst zit niet in toevoegen van superfoods of supplementen maar in het weglaten van wat het brein schaadt. Eerst geen schade doen; de schade komt volgens Ede niet van rood vlees, cholesterol of verzadigd vet. `16:15` ⚠️ *betwist* — [[Refined carbohydrates]], [[Seed oils]], [[Oxidative stress]]
+- De winst zit niet in toevoegen van superfoods of supplementen maar in het weglaten van wat het brein schaadt. Eerst geen schade doen; de schade komt volgens Ede niet van rood vlees, cholesterol of verzadigd vet. `16:15` ⚠️ *betwist* — [[Refined carbohydrate]], [[Seed oil]], [[Oxidative stress]]
 - Er zijn twee lagen: universele regels (voed, bescherm, geef energie) die voor alle cellen gelden, en persoonlijke aanpassing op basis van metabole gezondheid, leeftijd, activiteit, voorkeuren en voedselintoleranties. `17:16` — [[Metabolic psychiatry]]
 - Zonder supplementen of verrijkte producten kun je volgens Ede de essentiële nutriënten niet halen zonder dierlijke voeding. Dat zou een feit van onze biologie zijn. `19:20` ⚠️ *betwist* — [[Carnivore diet]]
 - Het brein is een energieverslindend elektrisch orgaan en verliest bij verkeerd eten geleidelijk het vermogen om schone energie te maken. Dat draait vooral om glucose én insuline omlaag krijgen, want insuline is de laag onder glucose. `20:51` — [[Insulin resistance]], [[Insulin]]
@@ -72,7 +72,7 @@ Ede stelt dat de echte drijvers van veel psychische klachten hersenontsteking, o
 - Ketogeen eten is volgens Ede de enige manier om veilig en duurzaam langdurig in ketose te blijven: vasten, sporten of onder 750 calorieën eten kun je niet eeuwig volhouden. `36:28` — [[Ketogenic diet]], [[Intermittent fasting]]
 - Het ketodieet stabiliseert honger-, verzadigings-, stress- en voortplantingshormonen, waardoor cellen tussen maaltijden energie krijgen. Daardoor is het volgens Ede het makkelijkst vol te houden dieet dat zij ooit probeerde; ketose werkt als een 'harnas', niet als onkwetsbaarheid. `39:04` — [[Ketogenic diet]], [[Food addiction]], [[Insulin]]
 - Insuline is een meester-hormoon dat elke cel via insulinereceptoren aanstuurt en daarmee ook cortisol, adrenaline, oestrogeen, testosteron, bloeddrukhormonen en verzadigings- en hongerhormonen beïnvloedt. Een glucose-insuline-achtbaan maakt je daardoor van binnen onstabiel. `1:10:05` — [[Insulin]], [[Cortisol]]
-- Voedsel kan stress veroorzaken en stress kan eten uitlokken: bij gezonde tienerjongens verviervoudigde adrenaline 4 tot 5 uur na gesuikerde cola, bij suikervrije cola niet. `1:11:08` — [[Cortisol]], [[Insulin]], [[Refined carbohydrates]]
+- Voedsel kan stress veroorzaken en stress kan eten uitlokken: bij gezonde tienerjongens verviervoudigde adrenaline 4 tot 5 uur na gesuikerde cola, bij suikervrije cola niet. `1:11:08` — [[Cortisol]], [[Insulin]], [[Refined carbohydrate]]
 - Ultrabewerkte voedingsmiddelen zijn zo ontworpen dat je ze te veel eet: ze omzeilen hormonale stopsignalen. Ongeraffineerde voeding zoals vlees, vis, eieren en fruit heeft verzadiging ingebouwd (vezel, water), dus je stopt vanzelf. `1:12:09` — [[Ultra-processed food]], [[Food addiction]]
 - Bij de ADHD-studies uit de jaren 80 tot 2000 in Europa had een weinig-voedingsmiddelendieet een respons van 62 tot 82%; in sommige studies verdween de ADHD bij ongeveer 70% binnen weken. Het toont niet welk voedsel het probleem was, maar dat voeding het probleem kan zijn. `54:35` ⚠️ *betwist* — [[ADHD]], [[Elimination diet]]
 - Ede benadrukt dat stimulantia voor mensen bij wie ze werken zeer effectief en soms levensveranderend zijn. ADHD kan ernstig zijn: hoger risico op zelfmoordgedachten, middelengebruik, ongelukken, depressie, angst en tweemaal zoveel scheidingen. `59:14` — [[ADHD]]
@@ -90,7 +90,7 @@ Ede stelt dat de echte drijvers van veel psychische klachten hersenontsteking, o
 - Angstvermindering en mentale helderheid zijn de meest voorspelbare voordelen van ketogeen eten; de meeste mensen merken verbetering in angst binnen 3 dagen tot 3 weken. Stress van binnen (voeding) en van buiten (leven) moet beide aangepakt worden omdat hoge cortisol de hippocampus kan schaden. `1:40:44` ⚠️ *betwist* — [[Anxiety]], [[Cortisol]], [[Ketogenic diet]]
 
 ## Concreet advies
-- **Pas voor je brein de drie principes toe: voed, bescherm, geef energie.** — Het brein heeft constant schone energie nodig en wordt beschadigd door ontsteking en oxidatieve stress. **Hoe:** Voed: neem enige dierlijke voeding om alle essentiële nutriënten te halen. Bescherm: schrap geraffineerde koolhydraten en zaadoliën, de handtekeningingrediënten van het standaard westers dieet. Geef energie: breng glucose en insuline in een gezond bereik. `18:49` — [[Metabolic psychiatry]], [[Refined carbohydrates]], [[Seed oils]]
+- **Pas voor je brein de drie principes toe: voed, bescherm, geef energie.** — Het brein heeft constant schone energie nodig en wordt beschadigd door ontsteking en oxidatieve stress. **Hoe:** Voed: neem enige dierlijke voeding om alle essentiële nutriënten te halen. Bescherm: schrap geraffineerde koolhydraten en zaadoliën, de handtekeningingrediënten van het standaard westers dieet. Geef energie: breng glucose en insuline in een gezond bereik. `18:49` — [[Metabolic psychiatry]], [[Refined carbohydrate]], [[Seed oil]]
 - **Laat voedingsmiddelen weg in plaats van dingen toe te voegen.** — Het antioxidantenverhaal werkt volgens Ede niet; oorzaken wegnemen wel. **Hoe:** Begin met het schrappen van wat ontsteking en oxidatieve stress veroorzaakt, in plaats van blauwe bessen of superfoods toe te voegen. `16:15` — [[Oxidative stress]], [[Neuroinflammation]]
 - **Bepaal waar je staat op het insulineresistentiespectrum en pas je koolhydraatinname daarop aan.** — Je persoonlijke koolhydraattolerantie bepaalt hoeveel je kunt hebben zonder glucose- en insulinepieken. **Hoe:** Bij goede metabole gezondheid mogelijk geen keto nodig; bij prediabetes, diabetes, ouderdom of zittend leven koolhydraten verlagen, ook uit hele voeding, eventueel tot ketogeen niveau. `22:25` — [[Insulin resistance]], [[Ketogenic diet]]
 - **Bouw een ketodieet geleidelijk op en vul elektrolyten aan.** — Voorkomt of verzacht keto-griep: de overgang van koolhydraten naar vetverbranding wordt dan minder schokkend. **Hoe:** Begin niet maandag leren en dinsdag starten; schuif 1 tot 2 weken naar ketose met een matig-koolhydraatplan en vul elektrolyten (zouten) aan. *(voor: Iedereen die begint met een ketodieet)* `43:40` — [[Keto flu]], [[Electrolytes]], [[Ketogenic diet]]
@@ -193,7 +193,7 @@ Ede stelt dat de echte drijvers van veel psychische klachten hersenontsteking, o
 > Hope is on the menu.
 
 ## Concepten
-[[Metabolic psychiatry]], [[Ketogenic diet]], [[Ketosis]], [[Insulin resistance]], [[Insulin]], [[Neuroinflammation]], [[Oxidative stress]], [[Metabolic flexibility]], [[Keto flu]], [[Electrolytes]], [[Ultra-processed food]], [[Refined carbohydrates]], [[Seed oils]], [[Carnivore diet]], [[Dietary fibre]], [[Elimination diet]], [[ADHD]], [[Bipolar disorder]], [[Continuous glucose monitor]], [[Ketone meter]], [[Cortisol]], [[Nutrition epidemiology]], [[Intermittent fasting]], [[Food addiction]], [[Epilepsy]], [[Weight loss]], [[Vegan diet]], [[Gut microbiome]], [[Anxiety]], [[Behavior change]]
+[[Metabolic psychiatry]], [[Ketogenic diet]], [[Ketosis]], [[Insulin resistance]], [[Insulin]], [[Neuroinflammation]], [[Oxidative stress]], [[Metabolic flexibility]], [[Keto flu]], [[Electrolytes]], [[Ultra-processed food]], [[Refined carbohydrate]], [[Seed oil]], [[Carnivore diet]], [[Dietary fibre]], [[Elimination diet]], [[ADHD]], [[Bipolar disorder]], [[Continuous glucose monitor]], [[Ketone meter]], [[Cortisol]], [[Nutrition epidemiology]], [[Intermittent fasting]], [[Food addiction]], [[Epilepsy]], [[Weight loss]], [[Vegan diet]], [[Gut microbiome]], [[Anxiety]], [[Behavior change]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Vaste eettijden en vroeg stoppen]] *(9 afl.)*

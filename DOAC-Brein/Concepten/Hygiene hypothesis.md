@@ -19,4 +19,4 @@ afleveringen: 2
 - Antibiotica, antiseptica en antibacteriële middelen vernietigen het microbioom; kinderen die op het platteland in vuil opgroeien hebben minder hart- en vaatziekten, diabetes en auto-immuunziekten (hygiënehypothese). — [[0461 - The Silenced Scientist The Cure For Alzheimer's Already Exists! Doctors A]] `39:41`
 
 ## Verwant
-[[Insulin resistance]], [[Nasal breathing]], [[Chronic stress]], [[Osteoporosis]], [[Sedentary behaviour]], [[Puberty]], [[Starvation response]], [[Physical activity]], [[Bone density]], [[Myopia]], [[Sleep apnea]], [[Energy balance]], [[Allergy]], [[Dieting]], [[Paleo fantasy]]
+[[Nasal breathing]], [[Insulin resistance]], [[Microbiome]], [[Chronic stress]], [[Physical activity]], [[Prevention]], [[Body fat]], [[Evolutionary mismatch]], [[Paleo fantasy]], [[Osteoporosis]], [[Energy balance]], [[Autoimmune disease]], [[Visceral fat]], [[Back pain]], [[Cortisol]]

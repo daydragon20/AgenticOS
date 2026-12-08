@@ -67,4 +67,4 @@ afleveringen: 10
 - **El Capitan: progressieve opbouw naar free solo**: Eerst gewoon proberen omhoog te komen → Daarna sneller omhoog → Daarna met alleen handen en voeten maar nog met bescherming → Over vele seizoenen ongeveer 60 keer verschillende routes klimmen → Pas dan denken aan free solo — [[0556 - Greatest Climber Alive The Climb That Should Never Have Been Attempted]] `20:15`
 
 ## Verwant
-[[Creativity]], [[Purpose]], [[Resilience]], [[Social media]], [[Communication]], [[Confidence]], [[Narcissism]], [[Power]], [[Body language]], [[Mentorship]], [[Self-awareness]], [[Critical thinking]], [[Happiness]], [[Leadership]], [[Storytelling]]
+[[Creativity]], [[Purpose]], [[Resilience]], [[Social media]], [[Communication]], [[Body language]], [[Confidence]], [[Power]], [[Narcissism]], [[Mentorship]], [[Critical thinking]], [[Self-awareness]], [[Happiness]], [[Storytelling]], [[Regret]]

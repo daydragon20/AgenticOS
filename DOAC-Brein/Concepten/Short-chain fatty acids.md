@@ -27,4 +27,4 @@ afleveringen: 4
 - Felle natuurlijke kleuren en bitterheid wijzen op polyfenolen, die microben voeden en korte-keten-vetzuren stimuleren (bessen, paarse kool, broccoli, extra vierge olijfolie, koffie, rode wijn, pure chocolade). — [[0549 - The Microbiome Doctor Doctors Were Wrong! The 3 Foods You Should Eat For]] `1:06:47`
 
 ## Verwant
-[[Fiber]], [[Gut microbiome]], [[Fermented food]], [[Serotonin]], [[Ultra-processed food]], [[Gut barrier]], [[Social connection]], [[Gut-brain axis]], [[Plant diversity]], [[Chronic inflammation]], [[Lipopolysaccharide]], [[Alcohol]], [[Omega-3]], [[Cortisol]], [[Prebiotic]]
+[[Fiber]], [[Fermented food]], [[Serotonin]], [[Gut-brain axis]], [[Prebiotics]], [[Ultra-processed food]], [[Gut microbiome]], [[Plant diversity]], [[Social connection]], [[Chronic inflammation]], [[Lipopolysaccharide]], [[Postbiotics]], [[Probiotic]], [[Gut barrier]], [[Alcohol]]

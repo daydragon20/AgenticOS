@@ -13,4 +13,4 @@ afleveringen: 1
 - Volledige simulatie stuit op oneindige regressie (wie simuleerde de simulator?) en op complexiteit: het weer is niet te vereenvoudigen en vergt een even complex systeem; weersvoorspellingen zijn maar enkele dagen betrouwbaar. — [[0411 - Brian Keating I’m Spending $200 Million To Explore Why We Exist! How God]] `58:22`
 
 ## Verwant
-[[Prayer]], [[Parenting]], [[Correlation vs causation]], [[Big Bang]], [[Astrology]], [[Imposter syndrome]], [[Redshift]], [[Faith]], [[Meaning of life]], [[Infinite game]], [[Simulation hypothesis]], [[Fermi paradox]], [[Panspermia]], [[Experimentation]], [[Ambiguity tolerance]]
+[[Big Bang]], [[Ambiguity tolerance]], [[Redshift]], [[Panspermia]], [[Imposter syndrome]], [[Prayer]], [[Meaning of life]], [[Simulation hypothesis]], [[Gratitude]], [[Faith]], [[Infinite game]], [[Parenting]], [[Astrology]], [[Agnosticism]], [[Fermi paradox]]

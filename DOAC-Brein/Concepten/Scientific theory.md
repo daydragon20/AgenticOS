@@ -17,4 +17,4 @@ afleveringen: 1
 - Omdat er geen theorie van alles komt, is er ruimte voor wat spirituele tradities beweren: er is iets dat wetenschap overstijgt. De 'ik' die theorieen bouwt is zelf niet het product van die theorieen. ⚠️ — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]] `24:19`
 
 ## Verwant
-[[Meditation]], [[Perception]], [[Curiosity]], [[Non-attachment]], [[Ethics of technology]], [[Simulation theory]], [[Spacetime]], [[Suffering]], [[Conscious agent theory]], [[Christianity]], [[Meaning of life]], [[Dreaming]], [[Trauma]], [[Artificial intelligence]], [[Evolution by natural selection]]
+[[Conscious agent theory]], [[Christianity]], [[Society]], [[Active inference]], [[Creativity]], [[Non-attachment]], [[Suffering]], [[Fitness payoff]], [[Spirituality]], [[Identity]], [[Near-death experience]], [[Reality]], [[Meditation]], [[Acceptance]], [[Artificial intelligence]]

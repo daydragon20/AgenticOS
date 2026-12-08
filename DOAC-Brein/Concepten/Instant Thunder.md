@@ -14,4 +14,4 @@ afleveringen: 1
 - Instant Thunder in 1991 doodde naar schatting 5.000 tot 15.000 burgers; een vergelijkbare campagne zou duizenden Iraanse burgers doden. — [[0630 - Iran War Expert If This Escalation Continues, 2027 Will Be Devastating!]] `34:26`
 
 ## Verwant
-[[Air power]], [[Escalation trap]], [[World War III]], [[Violent populism]], [[Midterm elections]], [[Lame duck Congress]], [[Transfer of power]], [[Sunk cost fallacy]], [[Checks and balances]], [[Suicide terrorism]], [[Insurrection Act]], [[Decision making]], [[Ukraine war]], [[Political violence]], [[Strait of Hormuz]]
+[[Lame duck Congress]], [[World War III]], [[Violent populism]], [[Checks and balances]], [[Cyber warfare]], [[Sunk cost fallacy]], [[Inspired terrorism]], [[Air power]], [[Firebreak]], [[Ukraine war]], [[Insurrection Act]], [[Midterm elections]], [[Decision making]], [[Escalation trap]], [[Emergency preparedness]]

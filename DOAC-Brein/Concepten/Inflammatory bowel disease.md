@@ -14,4 +14,4 @@ afleveringen: 1
 - Een antibioticakuur verdubbelt het risico op IBD in het volgende jaar en verlaagt de darmdiversiteit en barriere met ongeveer 50% tijdens de kuur; zowel bij volwassenen als kinderen. — [[0542 - Leaky Gut Expert This Gut Mistake Leads To Cancer. The Cheap Spice That H]] `42:36`
 
 ## Verwant
-[[Migrating motor complex]], [[Omega-3]], [[Melatonin]], [[Constipation]], [[Sympathetic nervous system]], [[Gut barrier]], [[Cirrhosis]], [[Blood sugar]], [[Antibiotics]], [[Parasympathetic nervous system]], [[Loneliness]], [[Human milk oligosaccharides]], [[Cognitive behavioral therapy]], [[Immune system]], [[Allergy]]
+[[Time-restricted eating]], [[Whole food]], [[Fructan]], [[Longevity]], [[Cytokines]], [[Healthy fats]], [[Loneliness]], [[Exercise]], [[Fiber]], [[Cirrhosis]], [[Parkinson's disease]], [[Zinc]], [[Breastfeeding]], [[Vitamin D]], [[Fermented food]]

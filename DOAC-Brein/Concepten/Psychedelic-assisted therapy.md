@@ -21,4 +21,4 @@ afleveringen: 2
 - Psychedelica kunnen kritieke ontwikkelperioden heropenen (Gül Dölen), wat ze mogelijk bruikbaar maakt voor herstel van motoriek na een beroerte. ⚠️ — [[0528 - Tim Ferriss 4 Science-Backed Tools That Rewired Decades of Childhood Trau]] `44:37`
 
 ## Verwant
-[[Heart rate variability]], [[Ketogenic diet]], [[Sexual response]], [[Meditation]], [[Menopause]], [[Stress]], [[Women's health gap]], [[Attachment style]], [[Autonomic nervous system]], [[Precision medicine]], [[Homocysteine]], [[Testosterone]], [[Insulin resistance]], [[Methylation]], [[Emotional connection]]
+[[Ketogenic diet]], [[Heart rate variability]], [[Perimenopause]], [[Sexual desire]], [[Athletic performance]], [[Intuition]], [[Hormone balance]], [[Breathwork]], [[Gut health]], [[Relationships]], [[U-curve of happiness]], [[Precision medicine]], [[Strength training]], [[Autoimmunity]], [[Fiber]]

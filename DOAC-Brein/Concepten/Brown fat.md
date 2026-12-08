@@ -18,4 +18,4 @@ afleveringen: 1
 - Koffie bevat chlorogeenzuur dat ontstekingen remt en bruin vet activeert; drie tot vier koppen koffie per dag laten bruin vet vet verbranden. ⚠️ — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]] `1:40:49`
 
 ## Verwant
-[[Sodium]], [[Mediterranean diet]], [[Microplastics]], [[Angiogenesis]], [[Added sugar]], [[Akkermansia]], [[Green tea]], [[Anti-angiogenic foods]], [[Inflammation]], [[Nitric oxide]], [[Immune system]], [[Cancer stem cell]], [[Health defense systems]], [[Vascular dementia]], [[Immunotherapy]]
+[[Cancer stem cell]], [[Lycopene]], [[Visceral fat]], [[Coffee]], [[Cortisol]], [[Health defense systems]], [[Intermittent fasting]], [[Vascular dementia]], [[Added sugar]], [[Food as medicine]], [[Inflammation]], [[Mediterranean diet]], [[Immunotherapy]], [[Immune system]], [[Anti-angiogenic foods]]

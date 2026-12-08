@@ -27,4 +27,4 @@ afleveringen: 4
 - **Niet-defensief een verandering aankaarten**: Begin met een positieve herinnering of waardering van jullie verbinding. → Formuleer als observatie: 'is het jou ook opgevallen dat X veranderd is?' → Nodig uit: 'als ik er iets mee te maken heb, wil ik het graag weten.' → Verontschuldig je als eerste als de sfeer gespannen is. → Houd het kort; het hoeft geen groot gesprek te worden. — [[0554 - World No.1 Divorce Lawyer This Is A Sign You’ll Divorce In 10 Years!]] `32:37`
 
 ## Verwant
-[[Self-awareness]], [[Trauma]], [[Communication]], [[Authenticity]], [[Vulnerability]], [[Anxiety]], [[Insecurity]], [[Parenting]], [[Accountability]], [[Masculinity]], [[Friendship]], [[Self-esteem]], [[Trust]], [[PTSD]], [[Humility]]
+[[Self-awareness]], [[Communication]], [[Trauma]], [[Parenting]], [[Authenticity]], [[Self-esteem]], [[Insecurity]], [[Accountability]], [[Masculinity]], [[Anxiety]], [[Vulnerability]], [[Friendship]], [[PTSD]], [[Humility]], [[Trust]]

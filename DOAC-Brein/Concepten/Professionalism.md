@@ -15,4 +15,4 @@ afleveringen: 1
 - Stel de toon aan het begin: op het werk ben je warm en respectvol maar geen vriend; maak jezelf geen deurmat, want anderen wennen eraan. Houd de wip in evenwicht. — [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]] `1:12:46`
 
 ## Verwant
-[[Predators]], [[Parenting]], [[Career]], [[Boundaries]], [[Special mindset]], [[Illustrators]], [[Mentorship]], [[Paralinguistics]], [[Red flags]], [[Uncertainty]], [[Lie detection]], [[Rumination]], [[Leadership]], [[Conflict]], [[Self-awareness]]
+[[Body language]], [[Resilience]], [[Intuition]], [[Fear]], [[Environment]], [[Relationships]], [[Habit]], [[Identity mindset]], [[Conflict]], [[Confidence]], [[Red flags]], [[Uncertainty]], [[Boundaries]], [[Predators]], [[Cognitive load]]

@@ -29,10 +29,10 @@ concepten:
   - "[[Feminism]]"
   - "[[Work-life balance]]"
   - "[[Gender pay gap]]"
-  - "[[Love language]]"
+  - "[[Love languages]]"
   - "[[Entrepreneurship]]"
   - "[[Regret]]"
-  - "[[Relationship]]"
+  - "[[Relationships]]"
 status: samengevat
 ---
 # Karren Brady: How To Win At Entrepreneurship & Love (at the same time)
@@ -87,9 +87,9 @@ Brady laat zien dat ondernemen en leiderschap draaien om een paar vaste kernwaar
 - Hun relatie is niet behoeftig: ze willen samen zijn maar hoeven dat niet, ze hoeven niet te weten waar de ander elk moment is, en elk gaat alleen naar dingen die hij of zij zelf wil. `1:00:14` — [[Independence]], [[Candor]]
 - Steven erkent dat zijn grootste relatiefout te vaak 'ja' zeggen was om te behagen; het veroorzaakt onderliggende wrok. Beter eerlijk 'nee' zeggen en de gevolgen dragen. `1:01:19` — [[Candor]], [[Rejection]]
 - Een gezonde relatie vraagt eigen ruimte en vrienden en gedeelde respect, vertrouwen en eerlijkheid; je hoeft elk detail niet te bediscussiëren en je maakt je niet druk om kleinigheden zoals rondslingerende sokken. `1:01:50` — [[Independence]], [[Candor]]
-- Wat in een relatie echt telt is begrijpen wanneer de ander onder druk staat en er voor hen zijn met kleine praktische dingen (zoals haar auto volgooien) in plaats van grote romantische gebaren; zo bouw je een fundament. `1:03:25` — [[Love language]]
-- Steven ziet bij drukke ondernemers vaak 'acts of service' als liefdestaal (kleine hulp als je het druk hebt); Brady's man toont liefde door elke dag koffie te brengen na het uitlaten van de hond. `1:04:27` ⚠️ *betwist* — [[Love language]]
-- Om de relatie levend te houden doen ze liever ervaringsgerichte dingen (reizen, een maandelijks rustweekend zonder programma) maar durven ze ook gewoon in joggingbroek naar de pub te gaan. `1:06:30` — [[Relationship]]
+- Wat in een relatie echt telt is begrijpen wanneer de ander onder druk staat en er voor hen zijn met kleine praktische dingen (zoals haar auto volgooien) in plaats van grote romantische gebaren; zo bouw je een fundament. `1:03:25` — [[Love languages]]
+- Steven ziet bij drukke ondernemers vaak 'acts of service' als liefdestaal (kleine hulp als je het druk hebt); Brady's man toont liefde door elke dag koffie te brengen na het uitlaten van de hond. `1:04:27` ⚠️ *betwist* — [[Love languages]]
+- Om de relatie levend te houden doen ze liever ervaringsgerichte dingen (reizen, een maandelijks rustweekend zonder programma) maar durven ze ook gewoon in joggingbroek naar de pub te gaan. `1:06:30` — [[Relationships]]
 - Brady heeft nooit last gehad van depressie of angst, mogelijk omdat ze vanaf jonge leeftijd dingen opzij kan zetten en zich op het nodige kan richten, wat zowel een zegen als een vloek is. Ze merkt wel dat hormoontherapie (HRT) haar stemming positief beïnvloedt. `1:07:03` — [[Resilience]]
 - Voor Brady betekent feminisme gelijkheid: gelijke rechten, niet meer dan mannen en niet anti-man. Ze noemt dat per pond die een man verdient een vrouw 86 pence krijgt en dat het gat in de financiële sector groter is. `1:08:05` ⚠️ *betwist* — [[Feminism]], [[Gender pay gap]], [[Equality]]
 - Succes behouden is moeilijker dan het bereiken; wat dat drijft is ambitie. Ambitieuze mensen zijn niet per definitie meedogenloos: ambitie is een vonk die je niet laat settelen voor minder dan je verdient. `1:09:07` — [[Ambition]]
@@ -113,8 +113,8 @@ Brady laat zien dat ondernemen en leiderschap draaien om een paar vaste kernwaar
 - **Sta toe dat je niet overal tegelijk kunt zijn en doe je best.** — Het inzicht dat je niet overal kunt zijn is een opluchting. **Hoe:** Accepteer dat je soms voor werk en soms voor gezin kiest; voor flexibel werk en thuiswerken bij je medewerkers. *(voor: Werkende ouders)* `44:09` — [[Work-life balance]]
 - **Zeg alleen ja tegen wat je echt wilt en wees eerlijk over wat je niet wilt.** — Doen alsof veroorzaakt wrok en je moet het eindeloos volhouden. **Hoe:** Zeg vanaf het begin in een relatie dat je de opera haat; zeg 'nee, bedankt' tegen wat je niet wilt. `59:44` — [[Candor]], [[Independence]]
 - **Geef elkaar ruimte en eigen vrienden en interesses in een relatie.** — Je bent niet dezelfde persoon; respect, vertrouwen en eerlijkheid houden het sterk. **Hoe:** Ga niet alles samen doen, laat de ander thuisblijven als je zelf wilt gaan, bespreek niet elke beslissing en maak je niet druk om kleinigheden. `1:01:50` — [[Independence]], [[Candor]]
-- **Toon liefde via kleine praktische gebaren in plaats van grote romantische gebaren.** — Zulke kleine dingen bouwen een fundament en tonen dat je er voor de ander bent. **Hoe:** Zorg voor één zorg minder voor de ander, bijvoorbeeld de auto volgooien of elke ochtend koffie brengen. `1:03:25` — [[Love language]]
-- **Onderneem af en toe ervaringsgerichte dingen en plan rustmomenten samen.** — Dat houdt de relatie vers en het is hun happy place. **Hoe:** Reis naar bijzondere plekken en ga ongeveer eenmaal per maand een weekend met twee nachten naar een plek waar je niets hoeft: wandelen, eten, film. `1:06:30` — [[Relationship]]
+- **Toon liefde via kleine praktische gebaren in plaats van grote romantische gebaren.** — Zulke kleine dingen bouwen een fundament en tonen dat je er voor de ander bent. **Hoe:** Zorg voor één zorg minder voor de ander, bijvoorbeeld de auto volgooien of elke ochtend koffie brengen. `1:03:25` — [[Love languages]]
+- **Onderneem af en toe ervaringsgerichte dingen en plan rustmomenten samen.** — Dat houdt de relatie vers en het is hun happy place. **Hoe:** Reis naar bijzondere plekken en ga ongeveer eenmaal per maand een weekend met twee nachten naar een plek waar je niets hoeft: wandelen, eten, film. `1:06:30` — [[Relationships]]
 - **Wees niet bang om ambitieus te zijn.** — Succes behouden vraagt dat je doorgaat. **Hoe:** Zie ambitie als een vonk en niet als meedogenloosheid; houd je vast aan wat jij verdient en wilt. `1:09:37` — [[Ambition]]
 - **Grijp elke kans, faal zonder angst en kom voor jezelf op.** — Je zult de dingen die je niet deed meer betreuren dan de dingen die je deed. **Hoe:** Doe dingen in plaats van achteraf te zeggen dat je het had willen doen. *(voor: Jonge vrouwen die aan hun carrière beginnen)* `1:13:14` — [[Regret]], [[Ambition]]
 
@@ -212,7 +212,7 @@ Brady laat zien dat ondernemen en leiderschap draaien om een paar vaste kernwaar
 > I'm the kind of person that never hears the word no.
 
 ## Concepten
-[[Core values]], [[Resilience]], [[Sales]], [[Persuasion]], [[Rejection]], [[Leadership]], [[Management]], [[Company culture]], [[Candor]], [[Listening]], [[Intuition]], [[Hiring]], [[Difficult decisions]], [[Kindness]], [[Ambition]], [[Independence]], [[Equality]], [[Feminism]], [[Work-life balance]], [[Gender pay gap]], [[Love language]], [[Entrepreneurship]], [[Regret]], [[Relationship]]
+[[Core values]], [[Resilience]], [[Sales]], [[Persuasion]], [[Rejection]], [[Leadership]], [[Management]], [[Company culture]], [[Candor]], [[Listening]], [[Intuition]], [[Hiring]], [[Difficult decisions]], [[Kindness]], [[Ambition]], [[Independence]], [[Equality]], [[Feminism]], [[Work-life balance]], [[Gender pay gap]], [[Love languages]], [[Entrepreneurship]], [[Regret]], [[Relationships]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Beter dan jij aannemen (2)]] *(8 afl.)*

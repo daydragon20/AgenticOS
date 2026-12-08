@@ -155,4 +155,4 @@ afleveringen: 25
 - **Vier pijlers tegen insulineresistentie**: Beheers koolhydraten: eet hele groente en fruit, vermijd producten uit zakken en dozen met barcode → Geef eiwit voorrang, liefst dierlijk → Vrees vet niet: eiwit komt met vet en samen verzadigt het → Vast frequent pas nadat de eerste drie lopen — [[0544 - Top Insulin Expert Insulin Is More Dangerous Than Sugar! This Will Strip]] `2:15:57`
 
 ## Verwant
-[[Insulin resistance]], [[Sleep]], [[Intermittent fasting]], [[Circadian rhythm]], [[Creatine]], [[Muscle mass]], [[Vitamin D]], [[Resistance training]], [[Fiber]], [[Gut microbiome]], [[Cortisol]], [[Inflammation]], [[Ketogenic diet]], [[Melatonin]], [[Dopamine]]
+[[Insulin resistance]], [[Sleep]], [[Intermittent fasting]], [[Circadian rhythm]], [[Creatine]], [[Muscle mass]], [[Vitamin D]], [[Fiber]], [[Resistance training]], [[Cortisol]], [[Gut microbiome]], [[Inflammation]], [[Ketogenic diet]], [[Dopamine]], [[Melatonin]]

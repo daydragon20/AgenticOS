@@ -19,4 +19,4 @@ afleveringen: 1
 - Zonlicht in de ochtend en avond is goed voor je melatoninesignalering, maar UV tussen 10:00 en 16:00 beschadigt ooglidhuid en kan zonnebrand op het oogoppervlak geven. — [[0390 - The No.1 Eye Doctor They’re Lying To You About Blue Light! The Truth Abou]] `59:08`
 
 ## Verwant
-[[Mediterranean diet]], [[Screen time]], [[Omega-3]], [[Stress]], [[Red light therapy]], [[Meibomian gland dysfunction]], [[Macular degeneration]], [[Myopia]], [[Outdoor time]], [[Dry eye disease]], [[Eye exam]], [[Blue light]], [[Retinal detachment]], [[Diabetic retinopathy]], [[Oxidative stress]]
+[[Eye exam]], [[Dry eye disease]], [[Meibomian gland dysfunction]], [[Presbyopia]], [[Omega-3]], [[Oxidative stress]], [[Macular degeneration]], [[Mediterranean diet]], [[Diabetic retinopathy]], [[Outdoor time]], [[Screen time]], [[Floaters]], [[Pseudomyopia]], [[Sleep]], [[Cataract]]

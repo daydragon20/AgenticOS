@@ -6,7 +6,7 @@ type: thema
 50 afleveringen.
 
 ## Kernconcepten
-[[Parenting]], [[Resilience]], [[Fatherhood]], [[Social media]], [[Grief]], [[Entrepreneurship]], [[Work-life balance]], [[Authenticity]], [[Artificial intelligence]], [[Sleep]], [[Depression]], [[Therapy]], [[ADHD]], [[Dopamine]], [[Alcohol]], [[Stress]], [[Imposter syndrome]], [[Leadership]], [[Perfectionism]], [[Loneliness]], [[Hiring]], [[Attachment]], [[Creativity]], [[Empathy]], [[Boundaries]], [[Forgiveness]], [[Emotional regulation]], [[Addiction]], [[Masculinity]], [[Monogamy]], [[Fear]], [[Trauma]], [[Focus]], [[Self-awareness]], [[Criticism]], [[Communication]], [[Anxiety]], [[Mentorship]], [[People pleasing]], [[Prefrontal cortex]]
+[[Parenting]], [[Resilience]], [[Fatherhood]], [[Social media]], [[Grief]], [[Entrepreneurship]], [[Work-life balance]], [[Authenticity]], [[Artificial intelligence]], [[Therapy]], [[Alcohol]], [[Sleep]], [[Depression]], [[Imposter syndrome]], [[ADHD]], [[Dopamine]], [[Mentorship]], [[Stress]], [[Leadership]], [[Emotional regulation]], [[Perfectionism]], [[Loneliness]], [[Hiring]], [[Attachment]], [[Creativity]], [[Empathy]], [[Boundaries]], [[Forgiveness]], [[Addiction]], [[Masculinity]], [[Monogamy]], [[Fear]], [[Trauma]], [[Focus]], [[Self-awareness]], [[Criticism]], [[Communication]], [[Anxiety]], [[People pleasing]], [[Prefrontal cortex]]
 
 ## Afleveringen
 - [[0636 - The Hacker Who Hunts Predators Do These 3 Things Before You Get Hacked!]]

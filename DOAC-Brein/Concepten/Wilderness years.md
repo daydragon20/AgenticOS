@@ -13,4 +13,4 @@ afleveringen: 1
 - Bijna alle grote leiders en filosofen gingen door een 'wildernis': Churchill zat 1933-39 buiten de openbaarheid en noemde dat de plek waar psychisch dynamiet wordt gemaakt. Worstelen met afwijzing en niet alles hebben dwingt je je ideeën te verfijnen en te groeien. — [[0275 - The Discipline Expert The 4 Surprising & Easy Habits ALL High Achievers H]] `31:20`
 
 ## Verwant
-[[Parenting]], [[Self-discipline]], [[Meaning]], [[Obstacle is the way]], [[Dichotomy of control]], [[Leadership]], [[Self-awareness]], [[Journaling]], [[Common good]], [[Success]], [[Perspective]], [[Stoicism]], [[Relationships]], [[Reading]], [[Emotional regulation]]
+[[Keeping promises to yourself]], [[Emotional regulation]], [[Resilience]], [[Common good]], [[Preferred indifferents]], [[Relationships]], [[Habit]], [[Obstacle is the way]], [[Stoicism]], [[Exercise]], [[Identity]], [[Mindfulness]], [[Procrastination]], [[Journaling]], [[Attention]]

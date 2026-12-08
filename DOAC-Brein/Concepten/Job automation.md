@@ -18,4 +18,4 @@ afleveringen: 1
 - Cognitieve banen achter een toetsenbord gaan eerst; robotica loopt achter door gebrek aan grote datasets, maar groeit mee zodra meer robots data verzamelen. — [[0538 - Creator of AI We Have 2 Years Before Everything Changes! These Jobs Won't]] `39:19`
 
 ## Verwant
-[[Sycophancy]], [[Precautionary principle]], [[AI alignment]], [[Robotics]], [[AI therapy]], [[Public opinion]], [[Mirror life]], [[Cognitive bias]], [[AI regulation]], [[LawZero]], [[CBRN risk]], [[Self-preservation]], [[Liability insurance]], [[Superintelligence]], [[Race dynamics]]
+[[Superintelligence]], [[Race dynamics]], [[Concentration of power]], [[AI regulation]], [[LawZero]], [[CBRN risk]], [[Mirror life]], [[Public opinion]], [[Emotional attachment to AI]], [[AI therapy]], [[Liability insurance]], [[Human connection]], [[Sycophancy]], [[Chain of thought]], [[AI alignment]]

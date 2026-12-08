@@ -14,4 +14,4 @@ afleveringen: 1
 - De beste motivatie voor 'designed to be deleted': als alleen de maatstaf is of mensen op goede dates komen, hoeft de app niet bang te zijn dat gebruikers vertrekken; zolang er singles zijn, blijft de vraag naar een app die echt werkt. — [[0325 - Hinge Dating App CEO Everyone Said Hinge Was A TERRIBLE idea! The 7 Love]] `47:39`
 
 ## Verwant
-[[Gen Z]], [[Marketplace liquidity]], [[Matchmaking]], [[Loneliness]], [[Vulnerability]], [[Product-market fit]], [[Addiction recovery]], [[Decision-making]], [[Word of mouth]], [[Failure]], [[Authenticity]], [[Mental model]], [[Social media]], [[Empathy]], [[Artificial intelligence]]
+[[Word of mouth]], [[Hiring]], [[Mental model]], [[Stigma]], [[Loneliness]], [[First principles thinking]], [[Product-market fit]], [[Gen Z]], [[Online dating]], [[Artificial intelligence]], [[Marketplace liquidity]], [[Decision making]], [[Vulnerability]], [[Social media]], [[Company culture]]

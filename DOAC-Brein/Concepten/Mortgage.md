@@ -45,4 +45,4 @@ afleveringen: 6
 - **Hypotheek eerder aflossen**: Kies: één extra betaling per jaar, 10% hogere maandbetaling of tweewekelijkse betaling → Zorg dat het extra bedrag naar de hoofdsom gaat → Automatiseer dit → Laat een calculator of AI de bespaarde jaren en rente berekenen — [[0550 - Early Retirement Expert A House Vs Stocks, Here's The Truth!]] `1:37:28`
 
 ## Verwant
-[[Compound interest]], [[Index fund]], [[Debt]], [[Diversification]], [[Financial independence]], [[Happiness]], [[Opportunity cost]], [[Social Security]], [[Cash flow]], [[Asset allocation]], [[Bitcoin]], [[Automatic investing]], [[Target date fund]], [[Inflation]], [[Delayed gratification]]
+[[Compound interest]], [[Index fund]], [[Debt]], [[Opportunity cost]], [[Diversification]], [[Happiness]], [[Financial independence]], [[Social Security]], [[Cash flow]], [[Bitcoin]], [[Asset allocation]], [[Budgeting]], [[Automatic investing]], [[Target date fund]], [[Inflation]]

@@ -14,4 +14,4 @@ afleveringen: 1
 - De IRGC hanteert een Mozaïekstrategie met 31 provinciale legers met eigen commandovoering, om onthoofding te doorstaan; daardoor valt een centraal bevel tot staakt-het-vuren moeilijk door te voeren. ⚠️ — [[0578 - WW3 Expert This Could Trigger Global Starvation]] `38:39`
 
 ## Verwant
-[[Draft]], [[Shadow fleet]], [[Community resilience]], [[Fertilizer]], [[Shock and awe]], [[Hermetic philosophy]], [[War of attrition]], [[Bronze Age collapse]], [[Digital currency]], [[Geopolitics]], [[Monroe Doctrine]], [[National Defense Strategy]], [[Choke point]], [[Petrodollar]], [[Plato's cave]]
+[[War of attrition]], [[Game theory]], [[Hermetic philosophy]], [[Community resilience]], [[Shadow fleet]], [[Choke point]], [[Geopolitics]], [[Reserve currency]], [[Draft]], [[Surveillance state]], [[Plato's cave]], [[Empire cycle]], [[National Defense Strategy]], [[Shock and awe]], [[Digital currency]]

@@ -18,4 +18,4 @@ afleveringen: 3
 - Psychiatrie staat volgens hem nog in de middeleeuwen (te vergelijken met chirurgie 300 jaar geleden), maar sommige methoden helpen veel mensen zonder dat het mechanisme begrepen is. — [[0528 - Tim Ferriss 4 Science-Backed Tools That Rewired Decades of Childhood Trau]] `22:14`
 
 ## Verwant
-[[Politics]], [[Relationships]], [[Addiction]], [[Shame]], [[Parenting]], [[Jealousy]], [[Accountability]], [[Psychedelics]], [[Approval seeking]], [[Infidelity]], [[Intimacy]], [[Delegation]], [[Vision]], [[Customer development]], [[Attachment style]]
+[[Relationships]], [[Shame]], [[Politics]], [[Addiction]], [[Awareness]], [[Role model]], [[Emotional regulation]], [[Forgiveness]], [[Contempt]], [[Psychonautics]], [[Approval seeking]], [[Breathwork]], [[Customer development]], [[Intimacy]], [[Community]]

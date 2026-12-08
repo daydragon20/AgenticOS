@@ -16,4 +16,4 @@ afleveringen: 1
 - Het recht om je voort te planten bestaat niet als claim, omdat het de instemming van een ander vereist; geneeskundige hulp voor koppels (IVF) is wel gerechtvaardigd. — [[0491 - Dr K (Bad Habit Addiction Doctor) The Truth About Dopamine, Addiction, Po]] `41:24`
 
 ## Verwant
-[[Meditation]], [[Psychedelics]], [[Attachment style]], [[Self-awareness]], [[Loneliness]], [[Purpose]], [[Post-nut clarity]], [[Pornography addiction]], [[Cognitive bias]], [[Emotional regulation]], [[Amygdala]], [[Neuroplasticity]], [[Urge surfing]], [[Artificial intelligence]], [[Dopamine]]
+[[Emotional regulation]], [[Anterior cingulate cortex]], [[Variable reward]], [[Dopamine]], [[Loneliness]], [[Neuroplasticity]], [[Meditation]], [[Trataka]], [[Addiction]], [[Post-nut clarity]], [[Artificial intelligence]], [[Attachment style]], [[Self-awareness]], [[Alternate nostril breathing]], [[Purpose]]

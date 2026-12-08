@@ -52,4 +52,4 @@ afleveringen: 14
 - Veroudering is de kernziekte: DNA breekt voortdurend (door alcohol, zon, roken, verbrand eten), de cel herstelt het, maar elke keer kunnen epigenetische schakelaars verschuiven; cellen maken dan verkeerde eiwitten en weefsel gaat disfunctioneren. — [[0611 - David Friedberg US Decline and Why Socialism Is Coming Next]] `1:37:10`
 
 ## Verwant
-[[Trauma]], [[Sleep]], [[Stress]], [[Addiction]], [[ADHD]], [[Meditation]], [[Insulin resistance]], [[Neuroplasticity]], [[Dopamine]], [[Inflammation]], [[Depression]], [[Parenting]], [[Amygdala]], [[Nutrition]], [[Alzheimer's disease]]
+[[Trauma]], [[Sleep]], [[Stress]], [[Addiction]], [[ADHD]], [[Meditation]], [[Insulin resistance]], [[Neuroplasticity]], [[Dopamine]], [[Inflammation]], [[Depression]], [[Alzheimer's disease]], [[Nutrition]], [[Parenting]], [[Happiness]]

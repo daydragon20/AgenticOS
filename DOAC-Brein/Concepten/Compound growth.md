@@ -22,4 +22,4 @@ afleveringen: 2
 - Duurzaam succes komt uit liefde voor de herhaling: WD-40 was de 40e poging, Tabasco, Fender Stratocaster, Porsche 911 en Rolex doen al decennia hetzelfde product beter. — [[0430 - The Money Making Expert The 7,11,4 Hack That Turns $1 Into $10K Per Month]] `1:43:06`
 
 ## Verwant
-[[Goal setting]], [[Consistency]], [[Attachment style]], [[Imposter syndrome]], [[Luck]], [[Weight loss]], [[Calorie deficit]], [[Confidence]], [[Validation]], [[Pleasure]], [[Sunk cost fallacy]], [[Cancel culture]], [[Fatherhood]], [[Polarization]], [[Anxiety]]
+[[Goal setting]], [[Luck]], [[Fatherhood]], [[Personal branding]], [[Personal training]], [[Adoption]], [[Personal responsibility]], [[Sunk cost fallacy]], [[Dopamine]], [[Mental prison]], [[Confidence]], [[Consistency]], [[Attachment style]], [[Education]], [[Imposter syndrome]]

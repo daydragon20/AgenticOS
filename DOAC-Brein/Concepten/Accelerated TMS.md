@@ -21,4 +21,4 @@ afleveringen: 1
 - **Versnelde TMS**: Stimuleer ongeveer 8 minuten per sessie → Doe elk uur een sessie, 10 sessies per dag → Herhaal 5 dagen achter elkaar → Plan boosters elke 3 tot 6 maanden — [[0528 - Tim Ferriss 4 Science-Backed Tools That Rewired Decades of Childhood Trau]] `39:57`
 
 ## Verwant
-[[Self-transcendence]], [[Compartmentalization]], [[Internal Family Systems]], [[Meta-learning]], [[MDMA-assisted psychotherapy]], [[Vagus nerve stimulation]], [[Social connection]], [[Compounding]], [[Metabolic psychiatry]], [[Gut-brain axis]], [[Childhood trauma]], [[Suicide prevention]], [[Fasting]], [[Ketones]], [[Bioelectric medicine]]
+[[Compounding]], [[Compartmentalization]], [[Major depressive disorder]], [[Paradox of choice]], [[Meta-learning]], [[Mini-retirement]], [[Childhood trauma]], [[Variable reward]], [[Energie boven passie]], [[Social connection]], [[Pareto principle]], [[Self-transcendence]], [[Suicide prevention]], [[Fasting]], [[Ketone]]

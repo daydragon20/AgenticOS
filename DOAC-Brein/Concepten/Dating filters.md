@@ -15,4 +15,4 @@ afleveringen: 1
 - Dating-apps verergeren lengte-filters: veel Amerikaanse vrouwen stellen het filter op 6 feet, maar slechts 14% van de Amerikaanse mannen is zo lang; de overige 86% bereikt hen niet. Ury is getrouwd met een 'short king'. ⚠️ — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `35:21`
 
 ## Verwant
-[[Parenting]], [[Screen time]], [[Attraction]], [[Rejection resilience]], [[Suicide]], [[Fatherlessness]], [[Discipline]], [[Single-parent household]], [[Listening]], [[Politics]], [[Motivation]], [[Social skills]], [[Dating paradox]], [[Mating gap]], [[Men's group]]
+[[Motivation]], [[Peer support]], [[Pornography]], [[Fatherlessness]], [[Resilience]], [[Dating paradox]], [[Provider, protector, procreator]], [[Marriage]], [[Growth mindset]], [[Surplus value]], [[Relationships]], [[U-curve of happiness]], [[Divorce]], [[Listening]], [[Suicide]]

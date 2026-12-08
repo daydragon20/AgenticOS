@@ -13,4 +13,4 @@ afleveringen: 1
 - Nepotisme is een ziekte: de grootste familiebedrijven (Tetra Pak, IKEA) laten kinderen niet leiden maar zetten ze in de raad en huren professioneel management in, zo blijft rijkdom generaties bestaan. — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `44:22`
 
 ## Verwant
-[[Compound interest]], [[First impression]], [[Discipline]], [[Dividend stock]], [[Platform ecosystem]], [[Budgeting]], [[Motivation]], [[Diversification]], [[Alternative assets]], [[Pitching]], [[Leadership]], [[Data]], [[Divorce]], [[Personal brand]], [[Prioritization]]
+[[Active listening]], [[Luck]], [[Emotional regulation]], [[Signal-to-noise ratio]], [[Motivation]], [[Resilience]], [[Exit]], [[Hiring]], [[Intuition]], [[Data]], [[Negotiation]], [[Bitcoin]], [[Mortgage]], [[Frugality]], [[Work-life balance]]

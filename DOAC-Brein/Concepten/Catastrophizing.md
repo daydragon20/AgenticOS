@@ -30,4 +30,4 @@ afleveringen: 4
 - **CBT-vraag tegen catastroferen (zoals zijn therapeut)**: Noem de angstgedachte (bijv. 'ik krijg een aanval en val flauw') → Vraag: wat gebeurt er dan echt? (ik ga naar het ziekenhuis) → Vraag: is dat niet de beste plek om te zijn bij zo'n situatie? → Zeg het hardop zodat de angst logisch en klein wordt → Herken lichamelijke symptomen (duizelig) als angst — [[0178 - Lewis Capaldi The Untold Story Of Becoming A Global Superstar At 22]] `45:32`
 
 ## Verwant
-[[Authenticity]], [[Vulnerability]], [[Anxiety]], [[Therapy]], [[Social media]], [[Hedonic adaptation]], [[Sleep]], [[Mentorship]], [[Feedback]], [[Empathy]], [[Parenting]], [[Boundaries]], [[Leadership]], [[Alcohol]], [[Happiness]]
+[[Authenticity]], [[Therapy]], [[Anxiety]], [[Vulnerability]], [[Imposter syndrome]], [[Social media]], [[Learning]], [[Boundaries]], [[Parenting]], [[Leadership]], [[Curiosity]], [[Alcohol]], [[Resilience]], [[Happiness]], [[Mentorship]]

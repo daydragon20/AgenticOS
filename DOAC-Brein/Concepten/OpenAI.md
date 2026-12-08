@@ -17,4 +17,4 @@ afleveringen: 1
 - Bijna alle vroege OpenAI-sleutelfiguren vertrokken na conflicten met Altman en startten eigen AI-bedrijven (xAI, Anthropic, Safe Superintelligence, Thinking Machines): ieder wil AI in eigen beeld. — [[0566 - AI Whistleblower How AI Companies Are Misleading the Public]] `55:20`
 
 ## Verwant
-[[Artificial general intelligence]], [[Career ladder]], [[Access journalism]], [[Open-source alternatives]], [[Narrow AI]], [[Autonomous vehicles]], [[AI hype]], [[Mythmaking]], [[Data center]], [[Labor displacement]], [[Existential risk]], [[Scaling]], [[Regulation]], [[Sam Altman]], [[Human-in-the-loop]]
+[[Labor displacement]], [[Statistical model]], [[Jagged frontier]], [[Access journalism]], [[Environmental justice]], [[Reinforcement learning]], [[Narrow AI]], [[Data annotation]], [[Regulation]], [[AI hype]], [[Governance]], [[Data center]], [[Artificial general intelligence]], [[Sam Altman]], [[Existential risk]]

@@ -60,4 +60,4 @@ afleveringen: 10
 - Wie dezelfde opvattingen houdt terwijl de wereld verandert, heeft ongelijk; het algoritme wil juist niet dat je van mening verandert. — [[0572 - Ian Bremmer Why the Real Crisis Comes After Trump]] `01:34:40`
 
 ## Verwant
-[[Social media]], [[Artificial intelligence]], [[Therapy]], [[Exercise]], [[Resilience]], [[Shame]], [[Loneliness]], [[Empathy]], [[Relationships]], [[Cancel culture]], [[Anxiety]], [[Relationship]], [[Addiction]], [[Depression]], [[Collective action]]
+[[Social media]], [[Relationships]], [[Artificial intelligence]], [[Resilience]], [[Exercise]], [[Shame]], [[Therapy]], [[Loneliness]], [[Empathy]], [[Depression]], [[Anxiety]], [[Cancel culture]], [[Addiction]], [[Collective action]], [[Connection]]

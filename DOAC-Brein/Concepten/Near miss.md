@@ -13,4 +13,4 @@ afleveringen: 1
 - Near misses laten mensen sneller herhalen. Slotmachines worden zo geprogrammeerd dat de laatste rol langer draait, en bijna-winst komt wiskundig vaker voor dan echte winst. — [[0295 - The Exercise Expert This Popular Lifestyle Is Killing 1 Person Every 33 S]] `32:11`
 
 ## Verwant
-[[Status]], [[Satiety]], [[Uncertainty]], [[Scarcity]], [[Self-efficacy]], [[Rucking]], [[Loneliness]], [[Dunbar's number]], [[Scarcity loop]], [[Comfort zone]], [[Hedonic adaptation]], [[Solitude]], [[Exercise]], [[Intermittent fasting]], [[Perceived exertion]]
+[[Solitude]], [[Evolutionary mismatch]], [[Variable reward]], [[Loneliness]], [[Exercise]], [[Uncertainty]], [[Snacking]], [[Hedonic adaptation]], [[Intermittent fasting]], [[Dunbar's number]], [[Hero's journey]], [[Prevalence-induced concept change]], [[Gratitude]], [[Satiety]], [[Self-efficacy]]

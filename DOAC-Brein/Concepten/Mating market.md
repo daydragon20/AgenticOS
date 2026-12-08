@@ -15,4 +15,4 @@ afleveringen: 1
 - Een groot deel van de mannen durft vrouwen niet te benaderen uit angst voor 'creepy' en vrouwen willen dat de man de eerste stap zet; volgens Williamson heeft Me Too, hoe noodzakelijk ook, als bijwerking geleid tot sterilisatie van benaderen. 'Als je optimaliseert voor absolute veiligheid, benadert niemand meer iemand in de gym.' ⚠️ — [[0237 - Chris Williamson The Shocking New Research On Why Men And Women Are No Lo]] `1:12:27`
 
 ## Verwant
-[[Fertility window]], [[Fear of failure]], [[Status]], [[Discipline]], [[Young male syndrome]], [[Embodiment]], [[Motivation]], [[Social skills]], [[Loneliness]], [[Imposter syndrome]], [[Learning by teaching]], [[Relationships]], [[Authenticity]], [[Morning routine]], [[Gender differences]]
+[[Motivation]], [[Tall girl problem]], [[Fertility window]], [[Anxiety cost]], [[Pornography]], [[Regret]], [[Embodiment]], [[Relationships]], [[Loneliness]], [[Fear of failure]], [[Opportunity cost]], [[Young male syndrome]], [[Social skills]], [[Hypergamy]], [[Learning by teaching]]

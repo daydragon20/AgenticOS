@@ -18,4 +18,4 @@ afleveringen: 1
 - Voor het hart is er bij lage hoeveelheden geen duidelijke schade, maar bij matig en hoog drinken geeft alcohol boezemfibrilleren (ook 'holiday heart' na bingen) en op termijn een verwijd, zwak hart met hartfalen. — [[0473 - How Alcohol Rewires Your Brain and Increases Cancer Risk by 40%! The Alco]] `47:39`
 
 ## Verwant
-[[J-shaped curve]], [[Alcohol use disorder]], [[Alcohol unit]], [[Psilocybin]], [[Habit change]], [[Social connection]], [[Craft]], [[Motivational interviewing]], [[GLP-1]], [[Rat Park]], [[Trauma]], [[Person-first language]], [[Naltrexone]], [[Neuroplasticity]], [[Adverse childhood experiences]]
+[[Rat Park]], [[Habit change]], [[Alcohol use disorder]], [[Person-first language]], [[Liver disease]], [[Recovery]], [[Stigma]], [[Dopamine]], [[Social connection]], [[Cancer risk]], [[Naltrexone]], [[Neuroplasticity]], [[Adverse childhood experiences]], [[Craft]], [[Motivational interviewing]]

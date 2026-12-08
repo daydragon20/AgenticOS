@@ -19,4 +19,4 @@ afleveringen: 2
 - Het najagen van plezier om het plezier leidt tot anhedonie door neuroadaptatie: hoe meer plezier je zoekt, hoe meer je nodig hebt en hoe meer pijn je voelt. — [[0543 - Dopamine Expert Short Form Videos Are Frying Your Brain! This Is A Dopami]] `22:22`
 
 ## Verwant
-[[Parenting]], [[Self-awareness]], [[Psychedelics]], [[Intimacy]], [[Self-deception]], [[Mentorship]], [[Curiosity]], [[Imposter syndrome]], [[Work-life balance]], [[Risk aversion]], [[Workaholism]], [[Interviewing]], [[Authenticity]], [[Creativiteit]], [[Anxiety]]
+[[Relationships]], [[Self-awareness]], [[Parenting]], [[Workaholism]], [[Work-life balance]], [[Intimacy]], [[Creativity]], [[Interview]], [[Humility]], [[Entrepreneurship]], [[Education]], [[Imposter syndrome]], [[Mental health]], [[Risk aversion]], [[Anxiety]]

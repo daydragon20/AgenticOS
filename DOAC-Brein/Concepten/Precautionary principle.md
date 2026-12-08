@@ -20,4 +20,4 @@ afleveringen: 4
 - Het debat 'correlatie of oorzaak' wordt door bedrijven zoals Meta gesteund door veel geld in beleidsdebat; het precautionary principle zegt: wacht niet 10 jaar, maar laat bedrijven bewijzen dat producten veilig zijn voor kinderen. — [[0555 - Are Short-Form Videos Destroying Your Brain The Science Behind Digital Ad]] `17:28`
 
 ## Verwant
-[[Superintelligence]], [[Sycophancy]], [[Mutually assured destruction]], [[Radical abundance]], [[Unemployment]], [[Race condition]], [[Synthetic pathogens]], [[Public benefit corporation]], [[Pessimism aversion trap]], [[Quantum computing]], [[Containment]], [[Existential risk]], [[Autonomous weapons]], [[Transhumanism]], [[Regulation]]
+[[Superintelligence]], [[Sycophancy]], [[Energy]], [[Synthetic biology]], [[Mutually assured destruction]], [[Public benefit corporation]], [[Universal basic income]], [[Choke point]], [[Geopolitics]], [[Regulation]], [[Short-termism]], [[Radical abundance]], [[Scaling laws]], [[Quantum computing]], [[Artificial intelligence]]

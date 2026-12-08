@@ -21,4 +21,4 @@ afleveringen: 1
 - **Sinaasappel-oefening (zintuiglijke verbeelding)**: Merk eerst op wat angst met je lichaam en emoties doet → Sluit je ogen en stel je voor dat je een rijpe, zware sinaasappel vasthoudt → Ruik de citrus en bijt door de schil: voel het spuiten van citroenzuur en de bitterheid van het wit → Proef het sap, voel de draadjes en de textuur → Knijp een stuk uit en proef het volledig, slik en geniet van het zintuiglijke ervaren → Merk op hoe angst en spanning zakken — [[0418 - Dr. Martha Beck (Oprah's Life Coach) I Nearly Died, So I Stopped Lying! W]] `29:01`
 
 ## Verwant
-[[Career]], [[Suicide]], [[Negativity bias]], [[Expressive writing]], [[Purpose]], [[Socialization]], [[Integrity]], [[Suffering]], [[Ubuntu]], [[One degree turns]], [[Trauma]], [[Nature]], [[True nature]], [[Amygdala]], [[Rites of passage]]
+[[Nature]], [[Forgiveness]], [[Hemispheric lateralization]], [[Resilience]], [[Fear]], [[Flow]], [[Relationships]], [[One degree turns]], [[Suicide]], [[True nature]], [[Creativity]], [[Suffering]], [[Career]], [[Near-death experience]], [[Negativity bias]]

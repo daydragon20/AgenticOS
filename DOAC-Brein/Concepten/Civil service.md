@@ -19,4 +19,4 @@ afleveringen: 1
 - Een liefhebber van democratie is iemand die instituties respecteert (pers, rechters, ambtenarij) zodat de volgende verkiezing eerlijk blijft; kijk dus hoe een leider over die instituties praat. — [[0579 - Pulitzer Prize Historian You Won't Notice Until It's Too Late!]] `1:27:07`
 
 ## Verwant
-[[Paramilitary]], [[Autocracy]], [[Gerrymandering]], [[Hedging]], [[Free speech]], [[Democratic backsliding]], [[Leadership]], [[Corruption]], [[Wealth inequality]], [[Oligarchy]], [[Polarization]], [[Voter suppression]], [[Disinformation]], [[Rule of law]], [[Journalism]]
+[[Media ownership]], [[Autocracy]], [[Disinformation]], [[Gerrymandering]], [[Wealth inequality]], [[Liberal world order]], [[Democratic backsliding]], [[Free speech]], [[Hedging]], [[Civic nihilism]], [[Oligarchy]], [[Voter suppression]], [[Middle powers]], [[Political participation]], [[Paramilitary]]

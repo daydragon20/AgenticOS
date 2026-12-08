@@ -19,4 +19,4 @@ afleveringen: 1
 - Een gehackte of aangepaste lamp of slimme stekker kan een eigen wifi-netwerk uitzenden en zo je netwerk scannen, onversleuteld verkeer (oude camera's) afluisteren en later van buitenaf worden uitgelezen zonder terug te hoeven komen. — [[0636 - The Hacker Who Hunts Predators Do These 3 Things Before You Get Hacked!]] `46:19`
 
 ## Verwant
-[[Identity theft]], [[Mobile advertising ID]], [[Faraday bag]], [[Digital footprint]], [[Data breach]], [[Two-factor authentication]], [[Session cookie]], [[Credit freeze]], [[Data broker]], [[VLAN]], [[OSINT]], [[Sextortion]], [[Internet of things]], [[Artificial intelligence]], [[RFID]]
+[[Identity theft]], [[Digital footprint]], [[Remote access trojan]], [[Sextortion]], [[Parental monitoring]], [[RFID]], [[Faraday bag]], [[Data breach]], [[Mobile advertising ID]], [[OSINT]], [[Session cookie]], [[Hardware security key]], [[Zero-day exploit]], [[Internet of things]], [[Online grooming]]

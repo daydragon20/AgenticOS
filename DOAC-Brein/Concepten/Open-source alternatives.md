@@ -13,4 +13,4 @@ afleveringen: 1
 - Dezelfde capaciteiten zijn volgens onderzoek met veel efficiëntere methoden en minder middelen te bouwen, dus de huidige schade is niet noodzakelijk. ⚠️ — [[0566 - AI Whistleblower How AI Companies Are Misleading the Public]] `2:04:18`
 
 ## Verwant
-[[Artificial general intelligence]], [[Career ladder]], [[Access journalism]], [[Narrow AI]], [[Autonomous vehicles]], [[AI hype]], [[Mythmaking]], [[Data center]], [[Labor displacement]], [[Existential risk]], [[Scaling]], [[Regulation]], [[Sam Altman]], [[Human-in-the-loop]], [[Whistleblower]]
+[[OpenAI]], [[Labor displacement]], [[Statistical model]], [[Jagged frontier]], [[Access journalism]], [[Environmental justice]], [[Reinforcement learning]], [[Narrow AI]], [[Data annotation]], [[Regulation]], [[AI hype]], [[Governance]], [[Data center]], [[Artificial general intelligence]], [[Sam Altman]]

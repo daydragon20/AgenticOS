@@ -24,4 +24,4 @@ afleveringen: 2
 - Een liefhebber van democratie is iemand die instituties respecteert (pers, rechters, ambtenarij) zodat de volgende verkiezing eerlijk blijft; kijk dus hoe een leider over die instituties praat. — [[0579 - Pulitzer Prize Historian You Won't Notice Until It's Too Late!]] `1:27:07`
 
 ## Verwant
-[[Leadership]], [[Glass box vs black box]], [[Narrative]], [[Loneliness]], [[Childhood trauma]], [[Abundance mindset]], [[Authenticity]], [[Dyslexia]], [[Homelessness]], [[Loyalty]], [[Entrepreneurial mindset]], [[Purpose and meaning]], [[Populism]], [[Empathy]], [[Fail forward]]
+[[Leadership]], [[Homelessness]], [[Loyalty]], [[Childhood trauma]], [[Loneliness]], [[Fail forward]], [[Entrepreneurship]], [[Humility]], [[Meaning and purpose]], [[Narrative]], [[Populism]], [[Democracy]], [[Glass box vs black box]], [[Entrepreneurial mindset]], [[Empathy]]

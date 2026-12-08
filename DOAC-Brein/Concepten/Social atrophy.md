@@ -19,4 +19,4 @@ afleveringen: 1
 - Perel koppelt de seksuele recessie aan sociale atrofie: om partnerseks te hebben moet je kunnen toenaderen, en adolescenten in groepen met weinig vaste relaties missen de sociale kaart (vriendinnen, verhalen) om dat te leren. — [[0482 - The Sex Expert (Esther Perel) The Relationship Crisis No One Talks About]] `17:13`
 
 ## Verwant
-[[Infidelity]], [[Trust]], [[Conflict]], [[Loneliness]], [[Workplace culture]], [[Rejection]], [[Confidence]], [[Trauma]], [[Dating apps]], [[Sexual recession]], [[Empathic witness]], [[Identity]], [[Eroticism]], [[Attention]], [[Belonging]]
+[[Pornography]], [[Resilience]], [[Loneliness]], [[Eroticism]], [[Masculinity]], [[Conflict]], [[Confidence]], [[Identity]], [[Self-care]], [[Workplace culture]], [[Attention]], [[Sexual recession]], [[Monogamy]], [[Trauma]], [[Ambiguous loss]]

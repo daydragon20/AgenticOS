@@ -17,4 +17,4 @@ afleveringen: 1
 - Reciprocity is geen transactie; O'Neal houdt zijn woord ook als de ander een advocaat eist, omdat dat past bij wie hij is (self-congruence). — [[0533 - Secret Service Agent Never Label Someone A Narcissist! This Habit Makes P]] `1:10:30`
 
 ## Verwant
-[[Cognitive inhibition]], [[Multiple goals theory]], [[Theory of mind]], [[Trust]], [[Leadership]], [[Rapport]], [[Halo effect]], [[Gaslighting]], [[Dignity culture]], [[Emotional regulation]], [[Active listening]], [[Decision making]], [[Baseline behavior]], [[Empathy accuracy]], [[Influence]]
+[[Active listening]], [[Emotional regulation]], [[Dignity culture]], [[Multiple goals theory]], [[Gaslighting]], [[Hindsight bias]], [[Nonverbal communication]], [[Ambiguity]], [[Cognitive load]], [[Cognitive inhibition]], [[Baseline behavior]], [[Halo effect]], [[Self-trust]], [[Decision making]], [[Rapport]]

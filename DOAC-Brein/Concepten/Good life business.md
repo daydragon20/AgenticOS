@@ -23,4 +23,4 @@ afleveringen: 1
 - **Terugkijken vanaf je 80e**: Vraag je af waar je op je 80e wilt zijn. → Bepaal wat daar telt: mentale gezondheid, familie, gezondheid, creatieve voldoening. → Werk achteruit en bepaal welk bedrijf of leven daarbij past. — [[0092 - NotOnTheHighStreet.com Founder Rapid Success Lead To My Darkest Days Holl]] `1:10:17`
 
 ## Verwant
-[[Patience]], [[Leadership]], [[Persistence]], [[Mortality awareness]], [[Imposter syndrome]], [[Curation]], [[Purpose]], [[Service]], [[Work-life balance]], [[Dyslexia]], [[Female founders]], [[Authenticity]], [[Brand heart]], [[Venture capital]], [[Optimism]]
+[[Hiring]], [[Marketplace]], [[Finite vs infinite game]], [[Work-life balance]], [[Founder burnout]], [[Creativity]], [[Identity]], [[Curation]], [[Patience]], [[Entrepreneurship]], [[Brand heart]], [[Imposter syndrome]], [[Social support]], [[Mortality awareness]], [[Venture capital]]

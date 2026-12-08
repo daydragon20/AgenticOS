@@ -16,4 +16,4 @@ afleveringen: 1
 - Grants theorie van learned industriousness: als inspanning en het opzoeken van ongemak beloond worden, krijgt ongemak zelf belonende eigenschappen (Pavlov) en ontstaat een zelfversterkende cyclus. David Goggins is een voorbeeld. — [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]] `37:50`
 
 ## Verwant
-[[Execution]], [[Feedback vs advice]], [[Givers and takers]], [[Risk taking]], [[Tempered radical]], [[Birth order]], [[Idea promotion]], [[Originality]], [[Team culture]], [[Growth mindset]], [[Brainwriting]], [[Delayed gratification]], [[Psychological safety]], [[Impostor syndrome]], [[Perfectionism]]
+[[Resilience]], [[Regret]], [[Disagreeable giver]], [[Challenge network]], [[Growth mindset]], [[Psychological safety]], [[Originality]], [[Execution]], [[Brainwriting]], [[Team culture]], [[Givers and takers]], [[Procrastination]], [[Scientific thinking]], [[Imposter syndrome]], [[Cognitive entrenchment]]

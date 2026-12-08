@@ -16,4 +16,4 @@ afleveringen: 1
 - Windows and doors: in gesprekken geeft iemand hints (windows) en kies jij welke doors je volgt om de informatie te krijgen die je wilt, bijvoorbeeld bij verkoop de uitdagingen van de klant. — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]] `39:56`
 
 ## Verwant
-[[Courage]], [[Sense making]], [[Know-like-trust]], [[Leadership]], [[Perception vs perspective]], [[Get quiet]], [[Trauma]], [[Polarization]], [[Geopolitics]], [[RICE framework]], [[Sales]], [[Four Cs of influence]], [[Mortality]], [[Labeling theory]], [[Transactional relationships]]
+[[Sense making]], [[Labeling theory]], [[Four Cs of influence]], [[Perception vs perspective]], [[Marketing]], [[Social capital]], [[Courage]], [[Transactional relationships]], [[Know-like-trust]], [[Excellence through execution]], [[Geopolitics]], [[Mortality]], [[Entrepreneurship]], [[Conspiracy theory]], [[RICE framework]]

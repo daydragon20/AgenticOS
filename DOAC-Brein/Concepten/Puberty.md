@@ -12,4 +12,4 @@ afleveringen: 1
 - Meer beschikbare energie laat meisjes eerder puberen: in Frankrijk daalde de menarche-leeftijd van ± 16 naar ± 12-12,5 jaar in 200 jaar; in Kenia ontstaat tussen plattelands- en stadsmeisjes een verschil van ± 2 jaar. — [[0320 - World's No. 1 Exercise Professor Our Comfortable Lives Are Causing Cancer]] `1:15:33`
 
 ## Verwant
-[[Chronic stress]], [[Osteoporosis]], [[Hygiene hypothesis]], [[Sedentary behaviour]], [[Starvation response]], [[Physical activity]], [[Bone density]], [[Myopia]], [[Sleep apnea]], [[Insulin resistance]], [[Energy balance]], [[Allergy]], [[Dieting]], [[Paleo fantasy]], [[Nasal breathing]]
+[[Microbiome]], [[Chronic stress]], [[Physical activity]], [[Prevention]], [[Body fat]], [[Evolutionary mismatch]], [[Paleo fantasy]], [[Osteoporosis]], [[Energy balance]], [[Autoimmune disease]], [[Visceral fat]], [[Back pain]], [[Nasal breathing]], [[Cortisol]], [[Intermittent fasting]]

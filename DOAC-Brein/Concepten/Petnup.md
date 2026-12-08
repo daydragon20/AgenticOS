@@ -16,4 +16,4 @@ afleveringen: 1
 - Huisdieren werden juridisch lang als eigendom behandeld; een petnup regelt vooraf medische beslissingen, adoptierecht, afscheid en bezoek. — [[0554 - World No.1 Divorce Lawyer This Is A Sign You’ll Divorce In 10 Years!]] `1:45:47`
 
 ## Verwant
-[[Parenting]], [[Independence]], [[Discipline]], [[Attachment style]], [[Relationship expectations]], [[Presence]], [[Geluk]], [[Self-awareness]], [[Vulnerability]], [[Gray divorce]], [[Authenticity]], [[Intentional communication]], [[Emotional regulation]], [[Prenuptial agreement]], [[Trauma]]
+[[Emotional regulation]], [[Success metrics]], [[Presence]], [[Gray divorce]], [[Safety]], [[Divorce law]], [[Fear of intimacy]], [[Masculinity]], [[Humility]], [[Attachment style]], [[Commingling]], [[Relationship expectations]], [[Self-awareness]], [[Community property]], [[Slippage]]

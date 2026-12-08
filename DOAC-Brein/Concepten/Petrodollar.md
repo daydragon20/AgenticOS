@@ -19,4 +19,4 @@ afleveringen: 2
 - De hele petrodollar-orde rust op twee dingen: de dollar als reservemunt en het aura van onoverwinnelijkheid van het Amerikaanse leger. Daarom kan een leider zich volgens Jiang geen halve maatregelen of een terugtocht permitteren, want dat toont zwakte. ⚠️ — [[0615 - Professor Jiang Three Predictions On the Collapse of the World Order]] `48:12`
 
 ## Verwant
-[[Bronze Age collapse]], [[Geopolitics]], [[Choke point]], [[Game theory]], [[Draft]], [[Shadow fleet]], [[Community resilience]], [[Fertilizer]], [[Shock and awe]], [[Hermetic philosophy]], [[Mosaic defense]], [[War of attrition]], [[Digital currency]], [[Monroe Doctrine]], [[National Defense Strategy]]
+[[Game theory]], [[Choke point]], [[Geopolitics]], [[Bronze Age collapse]], [[War of attrition]], [[Hermetic philosophy]], [[Community resilience]], [[Shadow fleet]], [[Reserve currency]], [[Draft]], [[Surveillance state]], [[Plato's cave]], [[Empire cycle]], [[National Defense Strategy]], [[Shock and awe]]

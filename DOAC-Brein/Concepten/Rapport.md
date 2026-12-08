@@ -30,4 +30,4 @@ afleveringen: 2
 - **Rapport bouwen**: Lees de kamer en zie de emotionele toestand van de ander. → Zet je eigen lijst opzij en vraag wat er in zijn hoofd speelt. → Help met wat hij nodig heeft en verklein onzekerheid. → Doe wat je beloofde en kom terug met een terugkoppeling. — [[0533 - Secret Service Agent Never Label Someone A Narcissist! This Habit Makes P]] `1:08:26`
 
 ## Verwant
-[[Contextual confidence]], [[Executive presence]], [[Volume]], [[Yes and technique]], [[Vocal foundations]], [[Introversion]], [[Public speaking]], [[Tonality]], [[Storytelling]], [[Accent]], [[Pause]], [[Filler words]], [[Mirroring]], [[Social anxiety]], [[Neutral ears]]
+[[Body language]], [[Storytelling]], [[Improvisation]], [[Nervousness]], [[Record and review]], [[Communication skills]], [[Tonality]], [[Pause]], [[VAKS]], [[Proxemics]], [[Identity]], [[Kaizen]], [[Yes and technique]], [[Accent]], [[Executive presence]]

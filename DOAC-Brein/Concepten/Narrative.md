@@ -25,4 +25,4 @@ afleveringen: 3
 - Het verhaal dat je over jezelf vertelt is een routekaart: wie altijd slachtoffer is zal niet herstellen; wie zijn eigen aandeel erkent wel. Slachtofferschap houdt je vast door je bewustzijn te verlagen en agency af te nemen. — [[0543 - Dopamine Expert Short Form Videos Are Frying Your Brain! This Is A Dopami]] `1:34:15`
 
 ## Verwant
-[[Relationships]], [[Authenticity]], [[Trauma]], [[Delayed gratification]], [[Loneliness]], [[Meaning]], [[Motivation]], [[Introversion]], [[Skepticism]], [[Shadow]], [[Compassion]], [[Stoicism]], [[Embarrassment]], [[Craft mastery]], [[Hypnosis]]
+[[Relationships]], [[Trauma]], [[Delayed gratification]], [[Authenticity]], [[Loneliness]], [[Motivation]], [[Stoicism]], [[Pride]], [[Law of attraction]], [[Placebo effect]], [[Misdirection]], [[Embarrassment]], [[Midlife]], [[Shame]], [[Hypnosis]]

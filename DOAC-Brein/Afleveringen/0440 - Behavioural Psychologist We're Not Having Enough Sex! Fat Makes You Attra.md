@@ -12,7 +12,7 @@ concepten:
   - "[[Evolutionary psychology]]"
   - "[[Autonomy]]"
   - "[[Social connection]]"
-  - "[[Hunter-gatherers]]"
+  - "[[Hunter-gatherer]]"
   - "[[Happiness]]"
   - "[[Easterlin paradox]]"
   - "[[Status]]"
@@ -54,7 +54,7 @@ Volgens Von Hippel kiezen moderne, rijke, stedelijke mensen telkens voor autonom
 - De grote fout van het moderne Westen, vooral bij welvarende, hoogopgeleide stedelingen: we kiezen steeds voor 'doen wat ik nu wil' in plaats van verbinding, ook in kleine dingen zoals een filmkeuze. `05:39` — [[Autonomy]], [[Social connection]]
 - Mensen wonen vaker alleen, zien hun buren minder en zelfs getrouwde stellen doen minder samen, bijvoorbeeld doordat elk naar de eigen sportschool gaat. Trouwen en samenwonen nemen af in rijke landen. `07:11` — [[Loneliness]], [[Autonomy]]
 - Elke keer dat we autonomie boven verbinding kiezen maken we mogelijk een fout: we denken dat het ons gelukkiger maakt, maar het maakt ons stap voor stap minder gelukkig. `08:43` — [[Autonomy]], [[Happiness]]
-- De Hadza (jager-verzamelaars in Kenia/Tanzania) zeggen vaker dat ze gelukkig zijn dan westerlingen, ondanks kindersterfte, geen spaargeld en onzekerheid. Hun leven dwingt verbinding af: ze zijn elkaars verzekering. `09:16` — [[Hunter-gatherers]], [[Happiness]], [[Social connection]]
+- De Hadza (jager-verzamelaars in Kenia/Tanzania) zeggen vaker dat ze gelukkig zijn dan westerlingen, ondanks kindersterfte, geen spaargeld en onzekerheid. Hun leven dwingt verbinding af: ze zijn elkaars verzekering. `09:16` — [[Hunter-gatherer]], [[Happiness]], [[Social connection]]
 - Vergeleken met de Hadza is Von Hippel zelf een multimiljonair (dokter, spaargeld, comfort). We waarderen de moderne wereld niet; zijn schatrijke vriend voelde zich ook niet gelukkiger dan eerst. `10:47` — [[Happiness]]
 - Mensen op het platteland zijn gelukkiger dan in steden, hoewel stedelingen in de VS ongeveer 25% meer verdienen. Steden draaien om autonomie en kansen; de prijs is isolatie: je kent je buren minder, vertrouwt minder mensen met je sleutels en bent minder tevreden over je vriendschappen. `13:53` — [[Social connection]], [[Autonomy]], [[Loneliness]]
 - Rijkere en hoger opgeleide mensen zien hun buren minder omdat ze alles kunnen uitbesteden. Armere mensen leven in netwerken van wederzijdse afhankelijkheid (gereedschap lenen, op kinderen en huisdieren letten) en zijn daarom tevredener over hun vriendschappen, al zijn rijken over het geheel gelukkiger. `16:27` — [[Social connection]], [[Status]]
@@ -64,7 +64,7 @@ Volgens Von Hippel kiezen moderne, rijke, stedelijke mensen telkens voor autonom
 - Bij mannen is risico nemen een eerlijk signaal van kwaliteit: je slaagt (bewijs van vaardigheid) of je herstelt (bewijs van robuustheid). Mannen met hoge testosteron nemen die risico's, vinden sneller een partner en hun testosteron daalt zodra ze gebonden zijn. `21:33` — [[Honest signals]], [[Sexual selection]]
 - Andere eerlijke signalen voor mannen: lichaamsgrootte, zelfverdiende rijkdom en ambitie. `23:07` — [[Honest signals]]
 - Humor is een eerlijk signaal van een wendbaar brein: grappig zijn is geen grap onthouden maar verbanden leggen die anderen niet zien. Intelligentie en vriendelijkheid tellen ook zwaar. `23:39` — [[Honest signals]]
-- Vriendelijkheid wint zodra er minimale competentie is: bij jager-verzamelaars kiezen mensen de aardigste mannen boven de beste jagers als jachtmaat, ook al worden aardige mensen uitgebuit. `24:41` — [[Kindness]], [[Hunter-gatherers]]
+- Vriendelijkheid wint zodra er minimale competentie is: bij jager-verzamelaars kiezen mensen de aardigste mannen boven de beste jagers als jachtmaat, ook al worden aardige mensen uitgebuit. `24:41` — [[Kindness]], [[Hunter-gatherer]]
 - Bij vrouwen draait evolutionaire aantrekkelijkheid om vruchtbaarheid: jonger dan 40, goed gevoed en gezond. Mannen zijn levenslang vruchtbaar, dus vrouwen letten vooral op status, zorg en hulp bij het opvoeden. `25:11` — [[Sexual selection]], [[Sexual plasticity]]
 - De heup-tailleverhouding verandert nauwelijks door de decennia (ook niet bij Playboy-modellen sinds 1950), omdat die samenhangt met vruchtbaarheid; vet op bil en dijen helpt de hersenontwikkeling van het kind. `26:44` ⚠️ *betwist* — [[Sexual selection]]
 - Vrouwen hebben 'sexual plasticity': ze kunnen in heel verschillende mannen verliefd worden. Partners van rijke, beroemde mannen komen uit alle sociale lagen (een serveerster kan een rockster krijgen), maar andersom zelden. `28:48` — [[Sexual plasticity]], [[Status]]
@@ -88,12 +88,12 @@ Volgens Von Hippel kiezen moderne, rijke, stedelijke mensen telkens voor autonom
 - Bidden maakt gelukkiger, ook bij mensen die niet naar de kerk gaan (General Social Survey). Kerkbezoek maakt mensen ruwweg twee keer zo vaak zeer gelukkig, vooral rijke mensen, omdat arme mensen de sociale voordelen al elders krijgen. Rijken moeten dus ergens regelmatig persoonlijk socialiseren. `1:04:23` — [[Religion]], [[Social connection]]
 - Veel mensen hebben een 'god-shaped hole'; wie die behoefte heeft maar niet gelooft wordt ongelukkiger, wie wel gelooft gelukkiger. `1:07:29` — [[Religion]]
 - De gast vindt het leven zonder inherente betekenis en maakt er het beste van door te verbinden en vriendelijk te zijn. Mensen die naar betekenis zoeken worden gelukkiger, maar of dat door het vinden of het zoeken komt is onduidelijk. `1:08:00` — [[Kindness]], [[Social connection]]
-- Evolutie koos bij ons voor samenwerking in moeilijke tijden (anders dan de vogel waarvan oudere kuikens het derde kuiken doodpikken), maar dezelfde samenwerking maakte ons de dodelijkste soort en tribaal richting andere groepen. `1:10:05` — [[Hunter-gatherers]], [[Kindness]]
+- Evolutie koos bij ons voor samenwerking in moeilijke tijden (anders dan de vogel waarvan oudere kuikens het derde kuiken doodpikken), maar dezelfde samenwerking maakte ons de dodelijkste soort en tribaal richting andere groepen. `1:10:05` — [[Hunter-gatherer]], [[Kindness]]
 - Macht komt bij mensen niet alleen door stoer en eng zijn, maar ook door vriendelijk zijn voor je netwerk, want iedereen is kwetsbaar als hij slaapt. Regels voor machtsvertoon verschillen per cultuur: in collectivistische culturen is bescheidenheid een machtssignaal. `1:13:41` — [[Power]], [[Status]]
 - Mensen met veel status dragen minder merkkleding: ze hebben de statuswedstrijd al gewonnen en een designertas zou zelfs een tegensignaal zijn. `1:15:45` — [[Status]]
-- Voorouders hadden zelden echte autonomie. Nu kiezen we, als we de keuze hebben, steeds autonomie ('miswanting'), terwijl de Hadza een veel betere balans houden. `1:16:47` — [[Autonomy]], [[Hunter-gatherers]]
+- Voorouders hadden zelden echte autonomie. Nu kiezen we, als we de keuze hebben, steeds autonomie ('miswanting'), terwijl de Hadza een veel betere balans houden. `1:16:47` — [[Autonomy]], [[Hunter-gatherer]]
 - Vrouwen hebben meer verbinding nodig dan mannen, maar mannen krijgen veel van hun dichtste band via vrouwen. Rond 65 leven getrouwde mannen ongeveer twee jaar langer en getrouwde vrouwen anderhalf jaar. `1:18:19` ⚠️ *betwist* — [[Marriage]], [[Social connection]]
-- Bij de Hadza blijft ongeveer 20% levenslang getrouwd (schatting van etnograaf Frank Marlowe). De gast denkt dat mensen seriële monogamisten zijn die een beetje vreemdgaan. `1:19:51` ⚠️ *betwist* — [[Marriage]], [[Hunter-gatherers]]
+- Bij de Hadza blijft ongeveer 20% levenslang getrouwd (schatting van etnograaf Frank Marlowe). De gast denkt dat mensen seriële monogamisten zijn die een beetje vreemdgaan. `1:19:51` ⚠️ *betwist* — [[Marriage]], [[Hunter-gatherer]]
 - De relatief grote testikels van de mens (groter dan van gorilla's) wijzen er volgens de gast op dat voorouders vooral monogaam waren maar ook af en toe vreemdgingen. Dat is geen goedkeuring, 'natuurlijk' betekent niet goed. `1:20:53` ⚠️ *betwist* — [[Sexual selection]]
 - Mensen kunnen denken over zaken gescheiden door ruimte en tijd en plannen voor onbeleefde behoeften; chimpansees en andere dieren kunnen dat niet. Bij dieren is opslaan van voedsel ingebouwd gedrag, geen planning. `1:21:54` ⚠️ *betwist* — [[Evolutionary psychology]]
 - Geld uitgeven aan ervaringen maakt gelukkiger dan aan spullen: spullen zijn een onwinbare statusrace, ervaringen worden deel van wie je bent, zeker met vrienden. `1:31:14` — [[Experiences vs possessions]], [[Status]]
@@ -215,7 +215,7 @@ Volgens Von Hippel kiezen moderne, rijke, stedelijke mensen telkens voor autonom
 - 48 Laws of Power - Robert Greene
 
 ## Concepten
-[[Evolutionary psychology]], [[Autonomy]], [[Social connection]], [[Hunter-gatherers]], [[Happiness]], [[Easterlin paradox]], [[Status]], [[Sexual selection]], [[Honest signals]], [[Kindness]], [[Sexual plasticity]], [[Dating apps]], [[Pornography]], [[Fertility rate]], [[Marriage]], [[Religion]], [[Anxiety]], [[Neurodiversity]], [[Allomothering]], [[Power]], [[Experiences vs possessions]], [[Habit formation]], [[Exercise]], [[Sleep]], [[Alcohol]], [[Heart rate variability]], [[Loneliness]], [[Pets]], [[Justice]]
+[[Evolutionary psychology]], [[Autonomy]], [[Social connection]], [[Hunter-gatherer]], [[Happiness]], [[Easterlin paradox]], [[Status]], [[Sexual selection]], [[Honest signals]], [[Kindness]], [[Sexual plasticity]], [[Dating apps]], [[Pornography]], [[Fertility rate]], [[Marriage]], [[Religion]], [[Anxiety]], [[Neurodiversity]], [[Allomothering]], [[Power]], [[Experiences vs possessions]], [[Habit formation]], [[Exercise]], [[Sleep]], [[Alcohol]], [[Heart rate variability]], [[Loneliness]], [[Pets]], [[Justice]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Cafeïne alleen 's ochtends]] *(9 afl.)*

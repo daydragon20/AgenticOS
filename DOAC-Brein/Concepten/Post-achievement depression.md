@@ -16,4 +16,4 @@ afleveringen: 1
 - Na de verkiezing was haar toestand een soort depressie door het plotselinge stoppen van maandenlang adrenaline; het voelde als fantoompijn en ze doorliep de fases van rouw; het label geven helpt, maar neemt het gevoel niet weg. — [[0524 - Kamala Harris America Is At Breaking Point & I'm Deeply Concerned About T]] `1:38:59`
 
 ## Verwant
-[[Self-actualization]], [[Mentorship]], [[Self-limiting beliefs]], [[Media bias]], [[Trust]], [[Imposter syndrome]], [[Stress management]], [[Gaslighting]], [[Misinformation]], [[Trauma]], [[Scapegoating]], [[Amygdala]], [[Misdirection]], [[Voting age]], [[Exercise]]
+[[Resilience]], [[Marketing]], [[Gaslighting]], [[Voting age]], [[Exercise]], [[Misdirection]], [[Entrepreneurship]], [[Imposter syndrome]], [[Social support]], [[First impression]], [[Media bias]], [[Return on investment]], [[Trauma]], [[Self-limiting beliefs]], [[Perfectionism]]

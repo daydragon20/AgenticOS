@@ -19,4 +19,4 @@ afleveringen: 3
 - De gelukscurve is een glimlach: de minst gelukkige jaren zijn ongeveer 18 tot 45 (financiële stress, moeilijke relaties, verlies); niet falen betekent niet dat je geen parlementslid of parfumnaam hebt. — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `2:10:51`
 
 ## Verwant
-[[Relationships]], [[Parenting]], [[Attraction]], [[Stress]], [[Politics]], [[Social skills]], [[Loneliness]], [[Social media]], [[Generation Z]], [[Inequality]], [[Dating]], [[Kindness]], [[Online dating]], [[Masculinity]], [[Depression]]
+[[Relationships]], [[Loneliness]], [[Dating]], [[Masculinity]], [[Generation Z]], [[Attraction]], [[Social skills]], [[Online dating]], [[Mental health]], [[Social media]], [[Parenting]], [[Self-compassion]], [[Politics]], [[Inequality]], [[Kindness]]

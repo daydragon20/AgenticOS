@@ -23,4 +23,4 @@ afleveringen: 1
 - **Beginnen met rijk worden via beleggen**: Leef op 75% van je inkomen → Belegg 15% en spaar 10% → Leer gratis (YouTube, podcasts), lees boeken → Maak fouten en leer → Rekening houden met cashbuckets en vermogensbescherming — [[0406 - The Savings Expert Are You Under 45 You Probably Aren’t Getting A Pension]] `29:31`
 
 ## Verwant
-[[Compound interest]], [[Limiting belief]], [[Inflation]], [[Financial fitness]], [[Stereotype threat]], [[Cash-on-cash return]], [[Speculative assets]], [[Index fund]], [[75-15-10 rule]], [[Taxes]], [[Mortgage]], [[Gold]], [[Asset]], [[Real estate investing]], [[Delayed gratification]]
+[[Limiting belief]], [[Inflation]], [[Mortgage]], [[Debt]], [[Internal locus of control]], [[Mindset]], [[Dopamine]], [[Opportunity cost]], [[Compound interest]], [[Taxes]], [[Credit-based economy]], [[Entrepreneurship]], [[Speculative assets]], [[Retirement]], [[75-15-10 rule]]

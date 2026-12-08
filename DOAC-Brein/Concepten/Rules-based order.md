@@ -20,4 +20,4 @@ afleveringen: 2
 - Normen (zoals verkeersregels of een verkiezingsnederlaag erkennen) houden de orde in stand omdat er nooit genoeg politie is om alles af te dwingen; de VS stapt uit deze orde. — [[0628 - 90 Million People Why Iran Is The Most Incompetent War In Human History]] `17:39`
 
 ## Verwant
-[[Nuclear proliferation]], [[Parenting]], [[Consequences over feelings]], [[GDP per capita]], [[Chaos and order]], [[Capital flight]], [[Socialism]], [[Net zero]], [[Leadership]], [[Sphere of influence]], [[Welfare state]], [[Power vacuum]], [[Multipolar world]], [[Elite overproduction]], [[Monroe Doctrine]]
+[[Nuclear proliferation]], [[Immigration]], [[Net zero]], [[Elite overproduction]], [[GDP per capita]], [[Socialism]], [[Automation]], [[Capital flight]], [[Nuclear deterrence]], [[Universal basic income]], [[Tax base]], [[Accelerationism]], [[Multipolar world]], [[Artificial intelligence]], [[Demographic decline]]

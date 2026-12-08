@@ -26,4 +26,4 @@ afleveringen: 3
 - Oorzaken van rugpijn: een stijve borstwervelkolom, zwakke bilspieren of heupmobiliteitstekorten. De lage rug moet stabiliteit leveren, dus als heup of thoracaal te weinig bewegen vraagt het lichaam mobiliteit van de lage rug, wat tot blessure leidt. — [[0470 - The Truth About Creatine, Belly Fat, and Getting Shredded! Jeff Cavaliere]] `1:46:28`
 
 ## Verwant
-[[Body fat]], [[Dark night of the soul]], [[Childhood imprint]], [[Attachment style]], [[Patriarchy]], [[Self-abandonment]], [[Music industry]], [[Burnout]], [[Bullying]], [[Authenticity]], [[Heartbreak]], [[Rest]], [[Fame]], [[Body image]], [[Expectations]]
+[[Body fat]], [[Sedentary behavior]], [[Intuition]], [[Self-abandonment]], [[Relationships]], [[Dark night of the soul]], [[Creativity]], [[Music industry]], [[Childhood imprint]], [[Fame]], [[Bullying]], [[Entrepreneurship]], [[Attachment style]], [[Burnout]], [[Mental health]]

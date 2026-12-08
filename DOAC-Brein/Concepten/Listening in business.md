@@ -10,4 +10,4 @@ afleveringen: 1
 - Een goed interviewer stelt domme vragen vanuit eigen onwetendheid; het verbindt met het publiek en helpt de ander te verhelderen. — [[0301 - Doctor Jordan Peterson The NUMBER ONE Reason For Divorce! & The One Small]]
 
 ## Verwant
-[[Exposure therapy]], [[Meaning]], [[Small steps]], [[Attachment style]], [[Honesty]], [[Free association]], [[Bullying]], [[Marriage]], [[Responsibility]], [[Active listening]], [[Trauma]], [[Carrière & werk]], [[Agoraphobia]], [[Conflict resolution]], [[Identity]]
+[[Active listening]], [[Carrière & werk]], [[Agoraphobia]], [[Marriage]], [[Free association]], [[Problem definition]], [[Identity]], [[Bullying]], [[Honesty]], [[Attachment style]], [[Education]], [[Conflict resolution]], [[Self-consciousness]], [[Geluk & welzijn]], [[Collaborative empiricism]]

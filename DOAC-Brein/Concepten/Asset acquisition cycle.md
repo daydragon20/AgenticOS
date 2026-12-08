@@ -16,4 +16,4 @@ afleveringen: 1
 - **Asset acquisition cycle (spot, assess, develop, recruit)**: Spot: kies mensen met toegang tot wat je nodig hebt (haven, ministerie, ambassade) → Assess: beoordeel of de persoon werfbaar is → Develop: bouw vertrouwen op, bijvoorbeeld door wekelijks dezelfde plek te bezoeken en oogcontact en een begroeting te laten groeien → Recruit: leg open wie je bent en wat je nodig hebt, en bied wat de ander echt wil — [[0547 - CIA Whistleblower They Can See All Your Messages! I Was Under Surveillanc]] `07:50`
 
 ## Verwant
-[[Surveillance]], [[National debt]], [[Intelligence agency]], [[Motivation]], [[Access agent]], [[Torture]], [[Vulnerability]], [[Whistleblowing]], [[Ethics]], [[Metadata]], [[Digital privacy]], [[Self-pity]], [[Multipolar world]], [[Counterintelligence]], [[Sociopathy]]
+[[Counterintelligence]], [[Motivation]], [[Deception]], [[Self-pity]], [[Sociopathy]], [[Ethics]], [[Money laundering]], [[Geopolitics]], [[National debt]], [[MK Ultra]], [[Sleeper agent]], [[Multipolar world]], [[Intelligence agency]], [[Digital privacy]], [[Torture]]

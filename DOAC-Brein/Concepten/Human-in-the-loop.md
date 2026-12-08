@@ -16,4 +16,4 @@ afleveringen: 1
 - Bij radiologie presteren menselijke experts met AI als hulpmiddel het best; Hintons voorspelling dat radiologen overbodig zouden zijn is niet uitgekomen. — [[0566 - AI Whistleblower How AI Companies Are Misleading the Public]] `1:15:35`
 
 ## Verwant
-[[Artificial general intelligence]], [[Career ladder]], [[Access journalism]], [[Open-source alternatives]], [[Narrow AI]], [[Autonomous vehicles]], [[AI hype]], [[Mythmaking]], [[Data center]], [[Labor displacement]], [[Existential risk]], [[Scaling]], [[Regulation]], [[Sam Altman]], [[Whistleblower]]
+[[OpenAI]], [[Labor displacement]], [[Statistical model]], [[Jagged frontier]], [[Access journalism]], [[Environmental justice]], [[Reinforcement learning]], [[Narrow AI]], [[Data annotation]], [[Regulation]], [[AI hype]], [[Governance]], [[Data center]], [[Artificial general intelligence]], [[Sam Altman]]

@@ -13,4 +13,4 @@ afleveringen: 1
 - Het Midas-probleem heeft twee kanten: hebzucht drijft ons naar een technologie die ons kan verslinden, en het is bijna onmogelijk een doel voor de toekomst precies genoeg op te schrijven. Een machine met een misgespecificeerd doel is een schaakpartij die we verliezen. — [[0534 - The Man Who Wrote The Book On AI 2030 Might Be The Point Of No Return! We]] `35:18`
 
 ## Verwant
-[[Risk assessment]], [[Unemployment]], [[Uncanny valley]], [[Interpersonal roles]], [[AGI]], [[Intelligence explosion]], [[Purpose]], [[Human-compatible AI]], [[Language model]], [[Regulation]], [[Universal basic income]], [[Self-preservation]], [[Happiness]], [[Midas touch]], [[Automation]]
+[[Risk assessment]], [[Automation]], [[Universal basic income]], [[Regulation]], [[Gorilla problem]], [[Accelerationism]], [[Midas touch]], [[Language model]], [[Uncanny valley]], [[Interpersonal roles]], [[AGI]], [[Happiness]], [[Intelligence explosion]], [[AI safety]], [[Self-preservation]]

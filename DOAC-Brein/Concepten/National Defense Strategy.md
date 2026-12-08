@@ -18,4 +18,4 @@ afleveringen: 1
 - De gast verwacht dat Iran Trump wil uitzitten tot de tussentijdse verkiezingen. Maar de National Defense Strategy is een langetermijnkader dat de Democraten volgens hem zullen institutionaliseren, zoals Biden Trumps China-beleid deed; daarom ziet hij een lange uitputtingsoorlog. ⚠️ — [[0578 - WW3 Expert This Could Trigger Global Starvation]] `01:08:21`
 
 ## Verwant
-[[Draft]], [[Shadow fleet]], [[Community resilience]], [[Fertilizer]], [[Shock and awe]], [[Hermetic philosophy]], [[Mosaic defense]], [[War of attrition]], [[Bronze Age collapse]], [[Digital currency]], [[Geopolitics]], [[Monroe Doctrine]], [[Choke point]], [[Petrodollar]], [[Plato's cave]]
+[[War of attrition]], [[Game theory]], [[Hermetic philosophy]], [[Community resilience]], [[Shadow fleet]], [[Choke point]], [[Geopolitics]], [[Reserve currency]], [[Draft]], [[Surveillance state]], [[Plato's cave]], [[Empire cycle]], [[Shock and awe]], [[Digital currency]], [[Mosaic defense]]

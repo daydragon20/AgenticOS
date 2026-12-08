@@ -24,7 +24,7 @@ concepten:
   - "[[Uncertainty]]"
   - "[[Trust]]"
   - "[[Habit]]"
-  - "[[Beliefs]]"
+  - "[[Belief]]"
   - "[[Alcohol]]"
   - "[[Addiction]]"
   - "[[Fear of failure]]"
@@ -59,7 +59,7 @@ Peters legt zijn Chimp-model uit: het brein heeft een emotioneel, impulsief deel
 - Goedkeuring van anderen zoeken is geen echte drijfveer maar chimpgedrag: de chimp wil bij zijn troep horen en bewijst zich daarom. Het probleem: wij zoeken goedkeuring van de hele wereld terwijl alleen je eigen troep telt. `20:11` — [[Belonging]], [[Drives]], [[Social media]]
 - Vrienden bieden constructieve kritiek met liefde; wie goedkeuring van de hele wereld zoekt rekt zijn chimp uit tot hij stukgaat. `22:15` — [[Belonging]], [[Social media]]
 - Peters' losse stelregel: ongeveer 80% keurt je goed, daarvan houdt 20% van je en 60% keurt gewoon goed, en 20% is gewoon niet prettig; je kunt ze niet allemaal winnen, dus focus op wie van je houdt. `22:46` ⚠️ *betwist* — [[Belonging]], [[Self-image]]
-- Hoop is menselijk-logisch en gezond (je hoopt op een medaille, accepteert dat het niet lukt); 'ik moet' (medaille) is chimp-denken en veroorzaakt stress. `24:19` — [[Sport psychology]], [[Chimp model]]
+- Hoop is menselijk-logisch en gezond (je hoopt op een medaille, accepteert dat het niet lukt); 'ik moet' (medaille) is chimp-denken en veroorzaakt stress. `24:19` — [[Sports psychology]], [[Chimp model]]
 - Oefening: schrijf op een blanco blad de perfecte persoon die je wilt zijn; dat is volgens Peters wie je werkelijk bent (je mens-circuit). Het wordt alleen verstoord door chimp en computer, dus 'ik ben niet mededogend' is een misverstand van de neurowetenschap. `25:20` — [[Self-image]], [[Chimp model]]
 - Het model is geen excuus: je bent 100% verantwoordelijk voor het beheren van je chimp en moet je verontschuldigen als je chimp onbeleefd was. `27:55` — [[Emotional regulation]], [[Chimp model]]
 - Niet iedereen schrijft dezelfde lijst: psychopaten in de forensische psychiatrie noemden macht en ego, geen eerlijkheid of mededogen. Het model gaat niet om goed of slecht maar om ontdekken welke chimp en computer je hebt. `28:26` — [[Chimp model]], [[Self-image]]
@@ -69,29 +69,29 @@ Peters legt zijn Chimp-model uit: het brein heeft een emotioneel, impulsief deel
 - Rouw na liefdesverdriet verloopt in ongeveer 12 weken met fasen (verlangen, onderhandelen, ontregeling); de rationele kant kan het in seconden beredeneren, maar de emotionele chimp moet het verwerken en dat kun je niet versnellen. `36:17` — [[Grief]], [[Heartbreak]]
 - Rebound-relaties zijn meestal geen goed idee; je hebt tijd nodig om in een goede positie te zijn voor een nieuwe relatie. `38:22` — [[Heartbreak]]
 - Je kunt rouw niet vermijden maar wel helpen: begrijp hoe de geest werkt, wees mild voor jezelf, en leer vaardigheden in plaats van een recept; Peters werkt individueel en wil dat mensen onafhankelijk worden. `39:24` — [[Grief]], [[Emotional regulation]]
-- Verhalen als 'ik ben niet goed genoeg' zijn indrukken en gevoelen van de chimp, geen feiten. Niet de chimp smoren maar vragen wat hij zegt en dan bevragen en vervangen door waarheid, niet door lege geruststelling ('je bent knap'). `40:57` — [[Beliefs]], [[Self-image]], [[Heartbreak]]
+- Verhalen als 'ik ben niet goed genoeg' zijn indrukken en gevoelen van de chimp, geen feiten. Niet de chimp smoren maar vragen wat hij zegt en dan bevragen en vervangen door waarheid, niet door lege geruststelling ('je bent knap'). `40:57` — [[Belief]], [[Self-image]], [[Heartbreak]]
 - Er is altijd een toekomst, ook voor mensen die suïcidaal zijn: dingen veranderen en gevoelens verschuiven. De meeste mensen vinden uiteindelijk een partner. `41:58` — [[Heartbreak]], [[Resilience]]
-- Feiten helpen alleen als ze voor jou resoneren; vind waarheden die jij gelooft (bijv. 'als ik ga socializen verhoog ik mijn kans'). Een vriend die rationeel meedenkt fungeert als jouw 'mens'. `42:29` — [[Beliefs]], [[Emotional regulation]]
+- Feiten helpen alleen als ze voor jou resoneren; vind waarheden die jij gelooft (bijv. 'als ik ga socializen verhoog ik mijn kans'). Een vriend die rationeel meedenkt fungeert als jouw 'mens'. `42:29` — [[Belief]], [[Emotional regulation]]
 - Mensen isoleren zich na een klap en voeden hun emoties met vertekeningen; als je niet zelf rationeel kunt praten, laat dan je beste vrienden het voor je doen: dat is geen falen. `43:32` — [[Loneliness]], [[Emotional regulation]]
-- Het gaat om wie je bent, niet wie je wilt zijn: 90% van de mensen is in de kern goed, maar onbeheerde chimps en schadelijke overtuigingen ('gremlins') verstoren dat; kijk in de spiegel naar de 'mens', niet naar de chimp. `44:33` ⚠️ *betwist* — [[Self-image]], [[Chimp model]], [[Beliefs]]
+- Het gaat om wie je bent, niet wie je wilt zijn: 90% van de mensen is in de kern goed, maar onbeheerde chimps en schadelijke overtuigingen ('gremlins') verstoren dat; kijk in de spiegel naar de 'mens', niet naar de chimp. `44:33` ⚠️ *betwist* — [[Self-image]], [[Chimp model]], [[Belief]]
 - Hardop praten laat de chimp zijn gedachten uiten terwijl de mens luistert; je rationaliseert door te luisteren, en dit is de basis van veel therapieën. In zakelijke teams zeggen mensen na het uitspreken vaak dat ze het er niet mee eens zijn. `46:37` — [[Self-talk]], [[Emotional regulation]]
-- 'Grade A hits' zijn waarheden die voor jou resoneren (bijv. niet iedereen vindt je aardig, er zijn fantastische mensen, je bent nooit alleen); noteer ze in je telefoon (Peters raadt aan om er vijf te laten uitdagen tot ze sterk zijn); het is geen wondermiddel. `46:37` — [[Beliefs]], [[Self-talk]]
+- 'Grade A hits' zijn waarheden die voor jou resoneren (bijv. niet iedereen vindt je aardig, er zijn fantastische mensen, je bent nooit alleen); noteer ze in je telefoon (Peters raadt aan om er vijf te laten uitdagen tot ze sterk zijn); het is geen wondermiddel. `46:37` — [[Belief]], [[Self-talk]]
 - Relaties berusten op vertrouwen; je kunt nooit alles weten over je partner. Als je chimp garanties eist ga je de verkeerde kant op: vertel hem dat dat niet kan. `49:42` — [[Trust]], [[Uncertainty]]
 - Na een gebroken hart verlies je vaak vertrouwen in alle levensgebieden; als je meegaat met de stroom zonder je erin te verliezen kom je sterker uit, en mensen herstellen echt van gebroken relaties. De volgende relatie is anders. `50:12` — [[Heartbreak]], [[Resilience]]
-- De chimp kan niet met onzekerheid omgaan, dus word je er nooit gelukkig van. Leven is een dobbelsteenworp: je kunt de kans veranderen maar niet garanderen. Volwassenen kunnen alles aan, en dat feit kun je in je computer zetten. `51:13` — [[Uncertainty]], [[Beliefs]]
+- De chimp kan niet met onzekerheid omgaan, dus word je er nooit gelukkig van. Leven is een dobbelsteenworp: je kunt de kans veranderen maar niet garanderen. Volwassenen kunnen alles aan, en dat feit kun je in je computer zetten. `51:13` — [[Uncertainty]], [[Belief]]
 - Stress is goed als je erop handelt: een achtbaan geeft noradrenaline (thrill), maar blijvend hoog samen met cortisol is schadelijk. Korte pieken wekken ons op om te handelen. `52:46` — [[Stress]], [[Cortisol]]
 - Chronische stress wordt vaak niet herkend: eten, seks en slaap veranderen, prikkelbaarheid, korte lont, constante vermoeidheid. Ernstige angst kan iemand egoïstisch laten lijken door kwetsbaarheid. `53:49` — [[Stress]], [[Anxiety]]
-- Oorzaken van stress zijn meervoudig: een huidig probleem (pesten, geen partner), maar ook oude onverwerkte ervaringen die als prikkelbaarheid opduiken; bovenhalen en 'de computer opruimen' helpt. `55:21` — [[Stress]], [[Beliefs]]
+- Oorzaken van stress zijn meervoudig: een huidig probleem (pesten, geen partner), maar ook oude onverwerkte ervaringen die als prikkelbaarheid opduiken; bovenhalen en 'de computer opruimen' helpt. `55:21` — [[Stress]], [[Belief]]
 - Alcohol is een slechte coping-strategie voor sociale zekerheid, angst of depressie en wordt zelf een probleem. Volgens Peters verandert het bij ongeveer één op acht mensen het brein met craving en afhankelijkheid, waarna zij volledig moeten onthouden; anderen hebben gedragsverslaving die oplosbaar is. `57:23` ⚠️ *betwist* — [[Addiction]], [[Alcohol]]
 - Mensen met een verslavingsgevoelig brein reageren op medicatie die anderen niet nodig hebben; vergelijkbaar met lactose-intolerantie moeten ze afzien, want een klein beetje zet het systeem opnieuw in gang. Herkenning: bij één drankje kunnen ze niet meer stoppen. `58:26` — [[Addiction]], [[Alcohol]]
 - Alcohol schakelt de rationele circuits uit zodat de chimp volledig de leiding heeft; beslissingen onder invloed zijn impulsief en worden later vaak betreurd. Mensen denken beter te zijn onder invloed, maar partners zeggen van niet. `1:00:58` — [[Alcohol]], [[Chimp model]]
 - Peters gebruikt liever 'allergie' of 'verslaving' dan 'alcoholist' om oordeel te vermijden en vraagt of je alcohol gepast of verkeerd gebruikt; is het een fysieke of psychologische verslaving? `1:02:01` — [[Addiction]], [[Alcohol]]
-- Gewoonten zijn bewust of onbewust, losgekoppeld of gekoppeld aan drijfveren (eten) of aan slechte ervaringen; onderzoek is deels tegenstrijdig. Een onbewuste slechte gewoonte (chagrijnig thuiskomen) verander je door een overtuiging in je computer te zetten waarom het schadelijk is. `1:04:05` — [[Habit]], [[Beliefs]]
+- Gewoonten zijn bewust of onbewust, losgekoppeld of gekoppeld aan drijfveren (eten) of aan slechte ervaringen; onderzoek is deels tegenstrijdig. Een onbewuste slechte gewoonte (chagrijnig thuiskomen) verander je door een overtuiging in je computer te zetten waarom het schadelijk is. `1:04:05` — [[Habit]], [[Belief]]
 - De chimp raadpleegt altijd eerst de computer voordat hij handelt (fractie van een seconde); een goed geprogrammeerde computer herinnert de chimp bijvoorbeeld om in een goede stemming thuis te komen. `1:05:07` — [[Habit]], [[Chimp model]]
 - Eten is moeilijker dan andere gewoonten omdat je ook een sterke overlevingsdrijfveer moet bevredigen; je moet de nieuwe gewoonte, overtuigingen en vervulling van de drive plannen. Het is een grote strijd maar te winnen. `1:06:09` — [[Habit]], [[Drives]]
-- Na herhaalde slechte ervaringen generaliseert de chimp ('alle vrouwen zijn onbetrouwbaar'), waardoor wantrouwen een gewoonte wordt; kijk hoe je partners kiest (uiterlijk, humor, waarden) en analyseer in plaats van jezelf de schuld te geven. `1:07:10` — [[Habit]], [[Beliefs]]
-- 'Angst voor falen' bestaat niet; het is de angst om de gevolgen van falen niet aan te kunnen. Dat laatste is aan te pakken door gevolgen te benoemen en een plan te maken ('ik kan het aan'), waarna de angst voor niet slagen verdwijnt. `1:10:13` ⚠️ *betwist* — [[Fear of failure]], [[Beliefs]]
-- Een bewuste ochtendreset (zittend op de rand van het bed zeggen 'dit wordt een goede dag') werkt niet als brainwashing maar programmeert je computer (haal het beste uit de dag, geen negativiteit), zodat de chimp bij een tegenslag (een rekening) wordt herinnerd dat stressen geen zin heeft. `1:11:46` — [[Mindset]], [[Beliefs]]
+- Na herhaalde slechte ervaringen generaliseert de chimp ('alle vrouwen zijn onbetrouwbaar'), waardoor wantrouwen een gewoonte wordt; kijk hoe je partners kiest (uiterlijk, humor, waarden) en analyseer in plaats van jezelf de schuld te geven. `1:07:10` — [[Habit]], [[Belief]]
+- 'Angst voor falen' bestaat niet; het is de angst om de gevolgen van falen niet aan te kunnen. Dat laatste is aan te pakken door gevolgen te benoemen en een plan te maken ('ik kan het aan'), waarna de angst voor niet slagen verdwijnt. `1:10:13` ⚠️ *betwist* — [[Fear of failure]], [[Belief]]
+- Een bewuste ochtendreset (zittend op de rand van het bed zeggen 'dit wordt een goede dag') werkt niet als brainwashing maar programmeert je computer (haal het beste uit de dag, geen negativiteit), zodat de chimp bij een tegenslag (een rekening) wordt herinnerd dat stressen geen zin heeft. `1:11:46` — [[Mindset]], [[Belief]]
 - Onderzoek toont overweldigend aan dat dankbare mensen betere psychische en lichamelijke gezondheid hebben; dankbaarheid kun je trainen en een gewoonte maken. `1:12:48` ⚠️ *betwist* — [[Gratitude]], [[Habit]]
 - A Path Through the Jungle is een werkboek in acht stappen: je geest begrijpen, emotiebeheer, werken met emoties, gewoonten en levensgebeurtenissen, de twee belangrijkste stabilisatoren, een stressvrije levensstijl, optimaliseren van interactie met anderen en alles samenbrengen; bedoeld voor wie zelfstandig wil werken. `1:09:12` — [[Resilience]], [[Chimp model]]
 
@@ -102,15 +102,15 @@ Peters legt zijn Chimp-model uit: het brein heeft een emotioneel, impulsief deel
 - **Neem verantwoordelijkheid voor je chimp en bied excuses aan als hij onbeleefd was.** — Het model is geen excuus; je bent 100% verantwoordelijk. **Hoe:** Stop, erken de impulsieve reactie en zeg sorry. `27:55` — [[Emotional regulation]]
 - **Behandel je chimp als beste vriend en benut zijn intuïtie en enthousiasme.** — Beslissingen met beide circuits zijn de beste; emoties zijn boodschappen. **Hoe:** Vraag wat de emotie je wil vertellen; combineer logica en emotie bij beslissingen; leer erover te communiceren. `32:08` — [[Chimp model]], [[Emotional regulation]]
 - **Geef jezelf ongeveer drie maanden rouwtijd na een breuk en wees mild.** — De emotionele chimp verwerkt verlies in ongeveer 12 weken en je kunt dat niet versnellen. **Hoe:** Verwacht stadia (verlangen, onderhandelen, ontregeling); stop niet jezelf te beoordelen; begin pas daarna aan een nieuwe relatie (geen rebound). `36:17` — [[Grief]], [[Heartbreak]]
-- **Vervang valse gedachten door feiten die voor jou resoneren, geen lege geruststelling.** — De chimp is straatwijs; valse complimenten laten hem agiteren, feiten kalmeren hem. **Hoe:** Vraag: is dit feit of indruk? Zoek waarheden zoals 'de meeste mensen vinden een nieuwe partner' of 'als ik ga socializen vergroot ik mijn kans'; vind wat bij jou past. `41:28` — [[Beliefs]], [[Heartbreak]]
+- **Vervang valse gedachten door feiten die voor jou resoneren, geen lege geruststelling.** — De chimp is straatwijs; valse complimenten laten hem agiteren, feiten kalmeren hem. **Hoe:** Vraag: is dit feit of indruk? Zoek waarheden zoals 'de meeste mensen vinden een nieuwe partner' of 'als ik ga socializen vergroot ik mijn kans'; vind wat bij jou past. `41:28` — [[Belief]], [[Heartbreak]]
 - **Laat je beste vrienden rationeel met je meedenken als je het zelf niet lukt.** — Na een klap vervormen we in isolatie; vrienden kunnen de rationele rol overnemen. **Hoe:** Bel een vriend die als jouw 'mens' feiten geeft; isoleer je niet. `43:32` — [[Loneliness]], [[Emotional regulation]]
 - **Spreek je gedachten hardop uit zonder te oordelen.** — De mens luistert dan en rationaliseert; dit is de basis van veel therapieën. **Hoe:** Zeg hardop wat je chimp denkt en voelt (ook alleen in een kamer) en luister; vraag de chimp 'wat probeer je me te vertellen, waar ben je bang voor?'. `47:08` — [[Self-talk]], [[Emotional regulation]]
-- **Noteer 'grade A hits' in je telefoon.** — Ze stabiliseren de chimp. **Hoe:** Schrijf ongeveer vijf waarheden op die voor jou kloppen en generiek gelden (bijv. niet iedereen mag je, er zijn fantastische mensen, je bent nooit alleen, je kunt alles aan); laat ze door iemand uitdagen; lees ze bij spanning. *(niet voor: Het is geen wondermiddel bij specifieke schokkende ervaringen.)* `46:37` — [[Beliefs]], [[Self-talk]]
+- **Noteer 'grade A hits' in je telefoon.** — Ze stabiliseren de chimp. **Hoe:** Schrijf ongeveer vijf waarheden op die voor jou kloppen en generiek gelden (bijv. niet iedereen mag je, er zijn fantastische mensen, je bent nooit alleen, je kunt alles aan); laat ze door iemand uitdagen; lees ze bij spanning. *(niet voor: Het is geen wondermiddel bij specifieke schokkende ervaringen.)* `46:37` — [[Belief]], [[Self-talk]]
 - **Vertel je chimp dat er geen garanties zijn en dat je alles aankunt.** — De chimp kan niet met onzekerheid omgaan maar de volwassen mens wel. **Hoe:** Zeg: onzekerheid hoort bij het leven; je kunt de kans beïnvloeden maar niet garanderen; zet 'ik kan alles aan' in je computer. `51:44` — [[Uncertainty]], [[Trust]]
 - **Handel op stress en herken de subtiele signalen.** — Korte stress is nuttig, chronische stress met cortisol schaadt. **Hoe:** Let op veranderingen in eten, seks, slaap, prikkelbaarheid, constante vermoeidheid; zoek de oorzaak en pak die aan; haal oude onverwerkte zaken bovenvan en verwerk ze. `53:18` — [[Stress]], [[Cortisol]]
 - **Onderzoek of je alcohol gepast gebruikt of een verslaving hebt.** — Een deel van de mensen heeft een brein dat op alcohol reageert met craving; een klein beetje zet het systeem opnieuw aan. **Hoe:** Check of je bij één drankje niet kunt stoppen (craving); onderscheid fysieke en psychologische verslaving; bij echte verslaving volledig onthouden en medische hulp. *(niet voor: Wie alleen sociaal drinkt zonder craving hoeft niet per se te stoppen.)* `58:26` — [[Addiction]], [[Alcohol]]
-- **Analyseer je gewoonten en herschrijf de onderliggende overtuiging.** — De chimp raadpleegt vóór elke actie de computer. **Hoe:** Verdeel in bewust/onbewust, gekoppeld aan drijfveer of slechte ervaring; vraag 'is dit hoe ik wil zijn?'; programmeer je computer met een nieuwe overtuiging. `1:05:07` — [[Habit]], [[Beliefs]]
-- **Onderzoek hoe je partners kiest in plaats van jezelf de schuld te geven.** — Een slechte ervaring kan generaliseren tot 'alle vrouwen zijn onbetrouwbaar'. **Hoe:** Vraag wat je zoekt (uiterlijk, humor, waarden) en maak keuzes vanuit je mens in plaats van emotie. `1:07:10` — [[Habit]], [[Beliefs]]
+- **Analyseer je gewoonten en herschrijf de onderliggende overtuiging.** — De chimp raadpleegt vóór elke actie de computer. **Hoe:** Verdeel in bewust/onbewust, gekoppeld aan drijfveer of slechte ervaring; vraag 'is dit hoe ik wil zijn?'; programmeer je computer met een nieuwe overtuiging. `1:05:07` — [[Habit]], [[Belief]]
+- **Onderzoek hoe je partners kiest in plaats van jezelf de schuld te geven.** — Een slechte ervaring kan generaliseren tot 'alle vrouwen zijn onbetrouwbaar'. **Hoe:** Vraag wat je zoekt (uiterlijk, humor, waarden) en maak keuzes vanuit je mens in plaats van emotie. `1:07:10` — [[Habit]], [[Belief]]
 - **Herformuleer 'angst voor falen' naar 'angst om de gevolgen niet aan te kunnen'.** — Faalangst zelf is niet te veranderen; de gevolgen wel te beheersen. **Hoe:** Benoem de mogelijke gevolgen van falen, maak een plan en zeg 'dit kan ik aan'. `1:10:44` — [[Fear of failure]]
 - **Begin de dag met een reset op de rand van je bed.** — Het programmeert je computer zodat de chimp bij tegenslag wordt herinnerd niet te stressen. **Hoe:** Zeg bewust dat de dag goed wordt, dat je het beste ervan maakt en niet in negativiteit blijft hangen. `1:11:46` — [[Mindset]]
 - **Oefen dankbaarheid als gewoonte.** — Dankbare mensen hebben goede psychische en lichamelijke gezondheid. **Hoe:** Kijk wat je al hebt en welke goede dingen je overkwamen; herhaal regelmatig. `1:12:48` — [[Gratitude]], [[Habit]]
@@ -129,20 +129,20 @@ Peters legt zijn Chimp-model uit: het brein heeft een emotioneel, impulsief deel
 3. Spreek het hardop uit zonder te oordelen en luister.
 4. Toets: is dit feit of indruk?
 5. Vervang valse gedachten door feiten die voor jou resoneren (niet door lege geruststelling).
-[[Self-talk]], [[Emotional regulation]], [[Beliefs]]
+[[Self-talk]], [[Emotional regulation]], [[Belief]]
 ### Grade A hits-lijst `46:37`
 1. Kies ongeveer vijf waarheden die voor jou kloppen en overal gelden.
 2. Laat een ander ze uitdagen tot ze sterk zijn.
 3. Noteer ze in je telefoon.
 4. Lees ze als je chimp onrustig is.
-[[Beliefs]], [[Self-talk]]
+[[Belief]], [[Self-talk]]
 ### Gewoonte aanpassen `1:04:36`
 1. Bepaal of de gewoonte bewust of onbewust is.
 2. Check of ze aan een drijfveer of een slechte ervaring gekoppeld is.
 3. Vraag: is dit hoe ik wil zijn?
 4. Zet een nieuwe overtuiging in je computer.
 5. Plan hoe je een drijfveer (bv. eten) vervult zonder de gewoonte.
-[[Habit]], [[Beliefs]]
+[[Habit]], [[Belief]]
 ### Ochtendreset `1:11:46`
 1. Ga op de rand van het bed zitten.
 2. Zeg dat dit een goede dag wordt, dat je het beste ervan maakt en niet in negativiteit blijft.
@@ -219,7 +219,7 @@ Peters legt zijn Chimp-model uit: het brein heeft een emotioneel, impulsief deel
 - A Path Through the Jungle - Steve Peters
 
 ## Concepten
-[[Chimp model]], [[Emotional regulation]], [[Grief]], [[Heartbreak]], [[Self-image]], [[Drives]], [[Belonging]], [[Social media]], [[Stress]], [[Cortisol]], [[Anxiety]], [[Uncertainty]], [[Trust]], [[Habit]], [[Beliefs]], [[Alcohol]], [[Addiction]], [[Fear of failure]], [[Gratitude]], [[Self-talk]], [[Mindset]], [[Resilience]], [[Psychiatry]], [[Loneliness]]
+[[Chimp model]], [[Emotional regulation]], [[Grief]], [[Heartbreak]], [[Self-image]], [[Drives]], [[Belonging]], [[Social media]], [[Stress]], [[Cortisol]], [[Anxiety]], [[Uncertainty]], [[Trust]], [[Habit]], [[Belief]], [[Alcohol]], [[Addiction]], [[Fear of failure]], [[Gratitude]], [[Self-talk]], [[Mindset]], [[Resilience]], [[Psychiatry]], [[Loneliness]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Dankbaarheid als gewoonte]] *(18 afl.)*

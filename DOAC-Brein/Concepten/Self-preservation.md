@@ -20,4 +20,4 @@ afleveringen: 2
 - Modelautonomie (AI die AI-onderzoek doet, zichzelf kopieert en niet meer afhankelijk is van ingenieurs) is het scenario dat een rogue AI mogelijk maakt en wordt daarom gevolgd. — [[0538 - Creator of AI We Have 2 Years Before Everything Changes! These Jobs Won't]] `1:21:36`
 
 ## Verwant
-[[AI safety]], [[Risk assessment]], [[Unemployment]], [[Uncanny valley]], [[Interpersonal roles]], [[AGI]], [[Intelligence explosion]], [[Purpose]], [[Human-compatible AI]], [[Language model]], [[Regulation]], [[Universal basic income]], [[Happiness]], [[King Midas problem]], [[Midas touch]]
+[[AI safety]], [[Risk assessment]], [[Automation]], [[Universal basic income]], [[Regulation]], [[Gorilla problem]], [[Accelerationism]], [[Midas touch]], [[Language model]], [[Uncanny valley]], [[Interpersonal roles]], [[AGI]], [[Happiness]], [[Intelligence explosion]], [[Unemployment]]

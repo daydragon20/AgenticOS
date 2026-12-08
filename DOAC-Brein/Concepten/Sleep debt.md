@@ -42,4 +42,4 @@ afleveringen: 6
 - Inhalen helpt alleen het hart: immuunsysteem, bloedsuikerregulatie en cognitie herstellen niet na lang slapen in het weekend (Kenneth Wright). — [[0529 - No.1 Sleep Expert Magnesium Isn’t Helping You Sleep! This Sleep Habit Inc]] `13:28`
 
 ## Verwant
-[[Sleep]], [[Circadian rhythm]], [[Caffeine]], [[Melatonin]], [[REM sleep]], [[Longevity]], [[Sleep hygiene]], [[Insomnia]], [[Chronotype]], [[Deep sleep]], [[Alcohol]], [[Anxiety]], [[Mental health]], [[Insulin resistance]], [[Blue light]]
+[[Sleep]], [[Circadian rhythm]], [[Caffeine]], [[Melatonin]], [[REM sleep]], [[Longevity]], [[Sleep hygiene]], [[Insomnia]], [[Deep sleep]], [[Chronotype]], [[Alcohol]], [[Mental health]], [[Anxiety]], [[Sleep inertia]], [[Appetite hormones]]

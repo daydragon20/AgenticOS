@@ -18,4 +18,4 @@ afleveringen: 1
 - Een jonge leider is vrijer en beslist sneller; een oudere heeft ervaring maar wordt cynischer en overdenkt meer. Een oude manager vertelde hem dat hij als jonge manager beter was. — [[0263 - Frank Lampard Finally Speaks Out About What REALLY Happened At Chelsea (E]] `22:39`
 
 ## Verwant
-[[Parenting]], [[Fear of failure]], [[Boundaries]], [[Delegation]], [[Leadership]], [[Squad size]], [[Coping mechanism]], [[Team culture]], [[Comfort zone]], [[Relationships]], [[Authenticity]], [[Social media]], [[Work ethic]], [[Impostor syndrome]], [[Mental resilience]]
+[[Bar raisers]], [[Relationships]], [[Fear of failure]], [[Team culture]], [[Hindsight bias]], [[Boundaries]], [[Mental resilience]], [[Standards]], [[Imposter syndrome]], [[Man management]], [[Coping mechanism]], [[Social media]], [[Parenting]], [[Squad size]], [[Work ethic]]

@@ -308,4 +308,4 @@ afleveringen: 72
 - **Ochtendroutine voor mentaal herstel**: Sta vroeg op → Lees iets → Schrijf in je dagboek → Drink koffie en zit rustig → Doe iets moeilijks in de ochtend — [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]] `18:16`
 
 ## Verwant
-[[Resilience]], [[Anxiety]], [[Social media]], [[Parenting]], [[Sleep]], [[Exercise]], [[Happiness]], [[Trauma]], [[Authenticity]], [[Purpose]], [[Relationships]], [[Entrepreneurship]], [[Gratitude]], [[Therapy]], [[Loneliness]]
+[[Resilience]], [[Anxiety]], [[Relationships]], [[Social media]], [[Parenting]], [[Sleep]], [[Exercise]], [[Happiness]], [[Trauma]], [[Authenticity]], [[Purpose]], [[Entrepreneurship]], [[Gratitude]], [[Therapy]], [[Loneliness]]

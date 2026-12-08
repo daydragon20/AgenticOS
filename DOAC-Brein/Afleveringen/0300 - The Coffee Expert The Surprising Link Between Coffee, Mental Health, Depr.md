@@ -16,7 +16,7 @@ concepten:
   - "[[Caffeine withdrawal]]"
   - "[[Adenosine]]"
   - "[[Dietary fiber]]"
-  - "[[Polyphenol]]"
+  - "[[Polyphenols]]"
   - "[[Gut microbiome]]"
   - "[[All-cause mortality]]"
   - "[[Epidemiology]]"
@@ -54,7 +54,7 @@ Koffie lijkt in grote observatiestudies gezond (minder sterfte, minder cognitiev
 - Het cognitieve voordeel van cafeine verdwijnt bij gewoontegebruik. De eerste kop brengt je van min één naar nul in plaats van van nul naar één, dus hij haalt je vooral uit een mini-ontwenning. Meer dan je gewone dosis helpt niet extra en er is geen escalatie zoals bij andere drugs. `09:01` — [[Caffeine tolerance]], [[Caffeine]]
 - Een periode zonder cafeine voorafgaand geeft het grootste effect van cafeine, bijvoorbeeld voor cognitie of sport. `09:01` — [[Caffeine tolerance]], [[Caffeine]]
 - In bijna alle gemeten uitkomsten lijkt koffie gezond: minder sterfte door alle oorzaken, minder cognitieve achteruitgang, betere leverfunctie, lagere kankerincidentie. Maar als het je slaap verstoort is het volgens de gast de moeite niet waard. `10:34` — [[Coffee]], [[All-cause mortality]], [[Cognitive decline]], [[Sleep]]
-- Koffie bevat een verrassende hoeveelheid vezels en polyfenolen, wat het werkt als een extra groente voor de darmflora. Hoffmann sluit zich aan bij Tim Spector dat de darm waarschijnlijk het belangrijkste mechanisme is. `11:06` — [[Dietary fiber]], [[Polyphenol]], [[Gut microbiome]]
+- Koffie bevat een verrassende hoeveelheid vezels en polyfenolen, wat het werkt als een extra groente voor de darmflora. Hoffmann sluit zich aan bij Tim Spector dat de darm waarschijnlijk het belangrijkste mechanisme is. `11:06` — [[Dietary fiber]], [[Polyphenols]], [[Gut microbiome]]
 - De gast denkt niet dat cafeine zelf neuroprotectief is aangetoond; het voordeel zit waarschijnlijk in de rest van de koffie (vezels, polyfenolen, darm). `14:44` ⚠️ *betwist* — [[Caffeine]], [[Cognitive decline]], [[Gut microbiome]]
 - De koffiedata komen uit grote observatiestudies; een gerandomiseerde studie is bijna onmogelijk. Het kan zijn dat gezonde mensen vaker koffie drinken, dus de richting van het verband is onzeker en er is geen sterk bewezen mechanisme. `15:15` — [[Epidemiology]], [[Coffee]]
 - Bij angst is cafeine weglaten het testen waard; studies over cafeine en angst en depressie zijn niet eenduidig. Voor wie mentale klachten heeft: niet blind aannemen dat cafeine helpt, en een maand stoppen is een makkelijke test (enkele zware dagen). `16:47` — [[Anxiety]], [[Depression]], [[Caffeine]]
@@ -191,7 +191,7 @@ Koffie lijkt in grote observatiestudies gezond (minder sterfte, minder cognitiev
 - The Devil's Cup - auteur niet genoemd
 
 ## Concepten
-[[Coffee]], [[Caffeine]], [[Sleep]], [[Caffeine tolerance]], [[Caffeine withdrawal]], [[Adenosine]], [[Dietary fiber]], [[Polyphenol]], [[Gut microbiome]], [[All-cause mortality]], [[Epidemiology]], [[Cognitive decline]], [[Alzheimer's disease]], [[Anxiety]], [[Depression]], [[Cancer]], [[Decaf coffee]], [[Coffee grinder]], [[Freshness]], [[Specialty coffee]], [[Climate change]], [[Habit]], [[Communication skills]], [[Empathy]], [[Passion]]
+[[Coffee]], [[Caffeine]], [[Sleep]], [[Caffeine tolerance]], [[Caffeine withdrawal]], [[Adenosine]], [[Dietary fiber]], [[Polyphenols]], [[Gut microbiome]], [[All-cause mortality]], [[Epidemiology]], [[Cognitive decline]], [[Alzheimer's disease]], [[Anxiety]], [[Depression]], [[Cancer]], [[Decaf coffee]], [[Coffee grinder]], [[Freshness]], [[Specialty coffee]], [[Climate change]], [[Habit]], [[Communication skills]], [[Empathy]], [[Passion]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Late cafeïne verstoort slaap]] *(13 afl.)*

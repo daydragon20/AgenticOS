@@ -29,4 +29,4 @@ afleveringen: 1
 - **Relatie-reset in drie stappen**: Valideer eerst, frustratie komt later → Vraag om een reset ('mag ik dat opnieuw zeggen?') → Snijd het conflict dunner: een kwestie tegelijk — [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]] `2:32:05`
 
 ## Verwant
-[[Boundaries]], [[Attachment style]], [[Presence]], [[Leadership]], [[Emotional intelligence]], [[Active curiosity]], [[Gaslighting]], [[Childhood trauma]], [[Validation]], [[Time-out]], [[Authenticity]], [[Emotional regulation]], [[Active listening]], [[People pleasing]], [[Grief support]]
+[[Active listening]], [[Emotional regulation]], [[Cognitive dissonance]], [[Presence]], [[Gaslighting]], [[Childhood trauma]], [[Kindness vs niceness]], [[Emotional intelligence]], [[Active curiosity]], [[Boundaries]], [[Time-out]], [[Attachment style]], [[Grief support]], [[Narcissism]], [[People pleasing]]

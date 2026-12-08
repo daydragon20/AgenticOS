@@ -31,4 +31,4 @@ afleveringen: 4
 - Steven: sterfelijkheid herinneren helpt tegen sunk cost en loss aversion (succes brengt iets te verliezen en vernauwt je leven) en tegen piekeren over dingen die kosmisch gezien niet uitmaken. — [[0556 - Greatest Climber Alive The Climb That Should Never Have Been Attempted]] `53:41`
 
 ## Verwant
-[[Purpose]], [[Grief]], [[Gratitude]], [[Intrinsic motivation]], [[Patience]], [[Leadership]], [[Persistence]], [[Good life business]], [[Imposter syndrome]], [[Curation]], [[Service]], [[Work-life balance]], [[Dyslexia]], [[Female founders]], [[Authenticity]]
+[[Gratitude]], [[Purpose]], [[Grief]], [[Intrinsic motivation]], [[Good life business]], [[Hiring]], [[Marketplace]], [[Finite vs infinite game]], [[Work-life balance]], [[Founder burnout]], [[Creativity]], [[Identity]], [[Curation]], [[Patience]], [[Entrepreneurship]]

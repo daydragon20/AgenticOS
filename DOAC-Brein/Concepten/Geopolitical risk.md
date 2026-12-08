@@ -19,4 +19,4 @@ afleveringen: 1
 - China denkt tien tot twintig jaar vooruit met 'no regret'-zetten, terwijl de VS in verkiezingscycli denkt; het grootste gevaar voor de VS is volgens Bremmer Amerika zelf: onvoldoende investeren in concurrentievermogen en aantrekkelijkheid om te studeren, wonen en werken. — [[0572 - Ian Bremmer Why the Real Crisis Comes After Trump]] `57:20`
 
 ## Verwant
-[[Prediction markets]], [[Unemployment]], [[Independence]], [[Inflation]], [[Midterm elections]], [[G-Zero]], [[Regulation]], [[Electric vehicles]], [[Supply chain risk]], [[Populism]], [[Universal basic income]], [[Inequality]], [[Artificial intelligence]], [[Algorithm]], [[Technological sovereignty]]
+[[Inflation]], [[Supply chain risk]], [[Universal basic income]], [[AI governance]], [[Prediction market]], [[Regulation]], [[Nuclear enrichment]], [[Balance of power]], [[Artificial intelligence]], [[Midterm elections]], [[Populism]], [[Electric vehicles]], [[Technological sovereignty]], [[Critical minerals]], [[Strait of Hormuz]]

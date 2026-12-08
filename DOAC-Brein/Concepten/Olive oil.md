@@ -18,4 +18,4 @@ afleveringen: 3
 - Zaadolie-debat: onderzoeken zijn slecht uitgevoerd omdat ze verwerkt voedsel met schone oliën vergelijken; olijfolie heeft goede data en is prima. ⚠️ — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `40:48`
 
 ## Verwant
-[[Exercise]], [[Fermented food]], [[Circadian rhythm]], [[Gut microbiome]], [[Polyphenols]], [[Omega-3]], [[Melatonin]], [[Hydration]], [[Vitamin D]], [[Protein]], [[Cortisol]], [[Magnesium]], [[Sleep]], [[Calorie counting]], [[Food industry lobbying]]
+[[Exercise]], [[Fermented food]], [[Circadian rhythm]], [[Time-restricted eating]], [[Gut-brain axis]], [[Polyphenols]], [[Gut microbiome]], [[Vitamin D]], [[Cortisol]], [[Melatonin]], [[Protein]], [[Omega-3]], [[Hydration]], [[Magnesium]], [[Sleep]]

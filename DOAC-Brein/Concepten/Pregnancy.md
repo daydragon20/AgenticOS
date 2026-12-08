@@ -24,4 +24,4 @@ afleveringen: 5
 - Het microbioom van de moeder tijdens de zwangerschap voorspelt allergie bij het kind, en meer vezels tijdens de zwangerschap verlaagt de kans op allergische ziekte. — [[0542 - Leaky Gut Expert This Gut Mistake Leads To Cancer. The Cheap Spice That H]] `1:20:25`
 
 ## Verwant
-[[Alcohol]], [[Exercise]], [[Sleep]], [[Inflammation]], [[Insulin resistance]], [[Fertility]], [[Omega-3]], [[Vitamin D]], [[Stress]], [[Loneliness]], [[Smoking]], [[Endocrine disruptors]], [[Nutrition]], [[Family planning]], [[Grief]]
+[[Exercise]], [[Sleep]], [[Alcohol]], [[Fertility]], [[Inflammation]], [[Insulin resistance]], [[Vitamin D]], [[Omega-3]], [[Smoking]], [[Loneliness]], [[Nutrition]], [[Endocrine disruptor]], [[Family planning]], [[Stress]], [[Grief]]

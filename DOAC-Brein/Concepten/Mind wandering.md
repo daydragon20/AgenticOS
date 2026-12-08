@@ -18,4 +18,4 @@ afleveringen: 1
 - Mensen zijn ongeveer de helft van de tijd met iets anders bezig dan wat ze doen. Wie meer in het hier-en-nu is, is veel gelukkiger. — [[0246 - 7 Life-changing Lessons From The Longest Ever Study On Health & Happiness]] `48:27`
 
 ## Verwant
-[[Meditation]], [[Career]], [[Multitasking]], [[Stress]], [[Discipline]], [[Social fitness]], [[Harvard Study of Adult Development]], [[Status and wealth]], [[Loneliness]], [[Conflict]], [[Inflammation]], [[Social comparison]], [[Vulnerability]], [[Workplace friendship]], [[Remote work]]
+[[Status and wealth]], [[Social comparison]], [[Marriage]], [[Flow]], [[Relationships]], [[Secure attachment]], [[Loneliness]], [[Self-criticism]], [[Conflict]], [[Career]], [[Workplace friendship]], [[Meditation]], [[Harvard Study of Adult Development]], [[Depression]], [[Inflammation]]

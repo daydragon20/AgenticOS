@@ -13,4 +13,4 @@ afleveringen: 1
 - Wie porno moreel verkeerd vindt, meldt eerder een probleem; schaamte na kijken leidt tot meer kijken om met die schaamte om te gaan, een schaamtecyclus. — [[0396 - The Big Porn Debate (3 Experts Debate) The Unseen Dangers Of Nofap, The A]] `16:06`
 
 ## Verwant
-[[Parenting]], [[Moral incongruence]], [[OnlyFans]], [[Supernormal stimulus]], [[Purpose]], [[Death grip syndrome]], [[Pornography addiction]], [[Parasocial relationship]], [[Desensitization]], [[Gaming addiction]], [[Social and emotional learning]], [[White-knuckling]], [[Body image]], [[Delayed gratification]], [[Dopamine]]
+[[Desensitization]], [[Kindling effect]], [[Emotional regulation]], [[Social media algorithm]], [[Sex education]], [[Variable reward]], [[NoFap]], [[Dopamine]], [[Celibacy]], [[Social and emotional learning]], [[Erectile dysfunction]], [[Parasocial relationship]], [[Body image]], [[Parenting]], [[Supernormal stimulus]]

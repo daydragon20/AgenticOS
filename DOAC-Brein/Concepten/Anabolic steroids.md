@@ -20,4 +20,4 @@ afleveringen: 2
 - Testosterontherapie is iets anders dan anabole steroïden: therapie brengt een man met echt lage waarden terug naar normaal, steroïden brengen zelfgekozen extreem hoge waarden met grote hartrisico's. — [[0575 - Sex Scientist Phone Addiction Is Killing Your Sex Life More Than Porn!]] `01:15:18`
 
 ## Verwant
-[[Resistance training]], [[Sleep]], [[Periodization]], [[Habit]], [[Needs analysis]], [[Creatine]], [[Motivation]], [[Dominance hierarchy]], [[Self-awareness]], [[Eating disorders]], [[Calories in calories out]], [[Muscle memory]], [[Weight loss]], [[Self-concept]], [[Cognitive function]]
+[[Resistance training]], [[Sleep]], [[Cognitive function]], [[Motivation]], [[Hypertrophy]], [[Constrained energy hypothesis]], [[Needs analysis]], [[Muscle dysmorphia]], [[Longevity]], [[Progress]], [[Muscle protein synthesis]], [[Weight maintenance]], [[Recovery]], [[Supplements]], [[Diet fatigue]]

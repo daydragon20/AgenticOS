@@ -17,4 +17,4 @@ afleveringen: 2
 - Het leven als agent laat schuld, pijn, een zelfmoordpoging en onvermogen tot liefde achter; Alya wil nu mensen leren manipulatie te zien en droomt van een eiland met een weeshuis zonder internet. — [[0633 - How Did Jensen Huang Fall For A Chinese Spy]] `1:57:49`
 
 ## Verwant
-[[Motivation]], [[Counterintelligence]], [[Sleeper agent]], [[Surveillance]], [[National debt]], [[Intelligence agency]], [[Access agent]], [[Torture]], [[Vulnerability]], [[Whistleblowing]], [[Ethics]], [[Metadata]], [[Digital privacy]], [[Self-pity]], [[Multipolar world]]
+[[Counterintelligence]], [[Motivation]], [[Sleeper agent]], [[Deception]], [[Self-pity]], [[Ethics]], [[Money laundering]], [[Geopolitics]], [[National debt]], [[MK Ultra]], [[Asset acquisition cycle]], [[Multipolar world]], [[Intelligence agency]], [[Digital privacy]], [[Torture]]

@@ -16,4 +16,4 @@ afleveringen: 1
 - Een hoog creatinine bij creatinegebruik betekent niet per se nierschade: het stijgt ook bij stress, intensief sporten en veel spiermassa. Cystatine C is de betere nierfunctiemaat. — [[0552 - Cognitive Decline Expert The Disease That Starts in Your 30s but Kills Yo]] `01:23:15`
 
 ## Verwant
-[[Hippocampus]], [[Omega-3]], [[Melatonin]], [[APOE4]], [[Menopause]], [[Creatine]], [[Zone 2 training]], [[Cognitive reserve]], [[Adaptogen]], [[VO2 max]], [[Amyloid beta]], [[Hormone replacement therapy]], [[GABA]], [[High-intensity interval training]], [[Myokines]]
+[[Tau protein]], [[VO2 max]], [[Lipoprotein(a)]], [[Myokines]], [[GABA]], [[Blood-brain barrier]], [[Dopamine]], [[BDNF]], [[Vitamin D]], [[Melatonin]], [[Cortisol]], [[Sedentary behavior]], [[Omega-3]], [[Creatine]], [[Alzheimer's disease]]

@@ -18,4 +18,4 @@ afleveringen: 2
 - Voedsel blijft op het veld liggen door strenge cosmetische eisen van retailers; Planet Harvest wil die overschotten benutten, wat extra inkomsten voor boeren oplevert. — [[0570 - Ivanka Trump Her Dad Told Her He'd Run for President Two Weeks Before]] `1:30:22`
 
 ## Verwant
-[[Trust]], [[Work-life balance]], [[Hiring]], [[Generosity]], [[Long-term thinking]], [[Customer service]], [[Childhood trauma]], [[Failure]], [[Validation]], [[Carrière & werk]], [[Naivety]], [[Authority]], [[Happiness]], [[Company culture]], [[Minority ownership]]
+[[Hiring]], [[Work-life balance]], [[Trust]], [[Carrière & werk]], [[Private equity]], [[Ambition]], [[Childhood trauma]], [[Generosity]], [[Customer service]], [[Long-term thinking]], [[Founder-led business]], [[Fear of commitment]], [[Company culture]], [[Happiness]], [[Validation]]

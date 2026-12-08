@@ -16,4 +16,4 @@ afleveringen: 1
 - Besteed in de beginfase niet uit aan bureaus: een partner geeft niet om je zaak zoals jij, kent je klant minder, is niet gealigneerd en levert antwoorden die concurrenten ook krijgen. Host: je bent ook dichter bij data en leren, en bij mislukking geeft het bureau het product de schuld. — [[0157 - Brewdog Founder The Untold Story Of One Britain’s Fastest Growing Compani]] `1:44:20`
 
 ## Verwant
-[[Accountability]], [[Crowdfunding]], [[Stockdale paradox]], [[Motivation]], [[Politics]], [[Leadership]], [[Self-awareness]], [[Loneliness]], [[Imposter syndrome]], [[Strategy]], [[Finance]], [[Vulnerability]], [[Burnout]], [[Bezos philosophy]], [[Product-market fit]]
+[[Motivation]], [[Bootstrapping]], [[Marketing]], [[Bezos philosophy]], [[Breathwork]], [[Childhood trauma]], [[Constraints]], [[Community]], [[Loneliness]], [[Team building]], [[Product-market fit]], [[Entrepreneurship]], [[Mistakes]], [[Imposter syndrome]], [[Self-awareness]]

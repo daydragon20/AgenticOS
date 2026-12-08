@@ -20,4 +20,4 @@ afleveringen: 1
 - Veel van deze hacks bestaan cultureel al lang (wandeling na het eten, rauwkost vooraf in Frankrijk, antipasti in Italië); de wetenschap verklaart nu waarom ze werken. — [[0386 - Glucose Goddess The Scary New Research On Sugar!]] `24:28`
 
 ## Verwant
-[[Calorie counting]], [[Fruit juice]], [[Vinegar]], [[Cravings]], [[Inflammation]], [[PCOS]], [[Starch]], [[Whole fruit]], [[Mitochondria]], [[Acetic acid]], [[Soleus muscle]], [[Glucose spike]], [[Fiber]], [[Insulin]], [[Calorie]]
+[[Fruit juice]], [[Post-meal walk]], [[Starch]], [[Glucose spike]], [[Fiber]], [[Glucose]], [[Calorie counting]], [[Mitochondria]], [[Savory breakfast]], [[Vinegar]], [[Craving]], [[Inflammation]], [[Soleus muscle]], [[PCOS]], [[Whole fruit]]

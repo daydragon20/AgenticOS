@@ -16,4 +16,4 @@ afleveringen: 1
 - De Bahama's verklaarden dat hij niet welkom is; hij zegt dat er lokale vendors zijn die nog betaald moeten worden en dat terugkeren pas kan na terugbetaling. — [[0202 - (EXCLUSIVE) Billy McFarland The Man Behind The Infamous Fyre Festival Dis]] `1:36:18`
 
 ## Verwant
-[[Accountability]], [[Status]], [[Stress]], [[Delegation]], [[Uncertainty]], [[Lying]], [[Trust]], [[Honesty]], [[Long-term thinking]], [[Self-awareness]], [[Prison]], [[Imposter syndrome]], [[PTSD]], [[Misinformation]], [[Burnout]]
+[[Solitary confinement]], [[Timeline]], [[Community building]], [[Reintegration]], [[PTSD]], [[Marketing]], [[Planning fallacy]], [[Marketplace]], [[Relationships]], [[Sunk cost fallacy]], [[Insecurity]], [[Second chance]], [[Pride]], [[Shortcut]], [[Product-market fit]]

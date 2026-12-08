@@ -14,4 +14,4 @@ afleveringen: 1
 - Als de Iraanse leiding voor de keuze wordt gezet tussen vechten en sterven, zal ze problemen blijven maken zolang Trump en Netanyahu aan de macht zijn; Paine vreest een tactische kernbom door Trump. ⚠️ — [[0628 - 90 Million People Why Iran Is The Most Incompetent War In Human History]] `25:28`
 
 ## Verwant
-[[Dictatorship]], [[Alliance system]], [[Half-court tennis]], [[Continentalism]], [[Nuclear proliferation]], [[Economic growth]], [[Monopsony]], [[Rules-based order]], [[Sanctions]], [[Disinformation]], [[Norms]], [[American hubris]], [[Negative objective]], [[Problem vs situation]], [[Limited vs unlimited objectives]]
+[[Compounding wealth]], [[Problem vs situation]], [[Economic growth]], [[Pivotal error]], [[Disinformation]], [[Nuclear proliferation]], [[Opportunity cost]], [[Norms]], [[Dictatorship]], [[Half-court tennis]], [[American hubris]], [[Continentalism]], [[Democratic core]], [[Rules-based order]], [[Monopsony]]

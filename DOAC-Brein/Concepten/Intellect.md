@@ -15,4 +15,4 @@ afleveringen: 1
 - Intellect is een scherp instrument dat je bewust moet hanteren; een onbewuste persoon met een scherp mes snijdt zichzelf, en dat noemen we stress, angst of ellende. — [[0291 - Sadhguru (World’s No.1 Guru) PREDICTS There Is A Mental Health Pandemic C]] `52:03`
 
 ## Verwant
-[[Inner engineering]], [[Meditation]], [[Stress]], [[Suicide]], [[Competition]], [[Breathing]], [[Purpose]], [[Identification]], [[Suffering]], [[Compulsion]], [[Emotional regulation]], [[Meaning of life]], [[Endocannabinoid]], [[Trauma]], [[Nutrition]]
+[[Emotional regulation]], [[Breathing]], [[Compulsion]], [[Suicide]], [[Suffering]], [[Competition]], [[Soil health]], [[Meditation]], [[Artificial intelligence]], [[Mental health]], [[Meaning of life]], [[Nutrition]], [[Consciousness]], [[Trauma]], [[Identification]]

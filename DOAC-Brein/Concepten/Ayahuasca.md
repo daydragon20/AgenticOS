@@ -21,4 +21,4 @@ afleveringen: 2
 - Ayahuasca-wereld is niet alleen rozengeur: drugsdealers bieden het onverantwoord aan in groepen van 100+, terwijl het een intieme ervaring is die in kleine groepen hoort. Psychedelica zijn zeer serieus en vragen onderzoek vooraf. — [[0588 - Archaeology WARNING They Secretly Found Antarctica 300 Years Before Us -]] `1:28:09`
 
 ## Verwant
-[[Technology and AI]], [[Persistence under uncertainty]], [[Mentorship]], [[Persistence]], [[Purpose]], [[Indigenous knowledge]], [[Snakes]], [[Failure]], [[Conservation]], [[News media]], [[Fundraising]], [[Relationships]], [[Climate]], [[Optimism]], [[Deforestation]]
+[[Resilience]], [[Persistence under uncertainty]], [[Relationships]], [[Snakes]], [[Plant medicine]], [[Spirituality]], [[Indigenous knowledge]], [[Nature connection]], [[Anterior midcingulate cortex]], [[Persistence]], [[Survivorship bias]], [[Social media]], [[News media]], [[Deforestation]], [[Climate]]

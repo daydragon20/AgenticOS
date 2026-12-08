@@ -10,4 +10,4 @@ afleveringen: 1
 - Het idee uit Genesis dat mensen als rationele, morele wezens naar Gods beeld gemaakt zijn en daarom waarde hebben. — [[0586 - Christian Apologist The Truth About Christianity (And Why Atheism Is Fadi]]
 
 ## Verwant
-[[Artificial general intelligence]], [[Trauma & rouw]], [[Technologie & AI]], [[Narrow AI]], [[Totalitarianism]], [[Problem of evil]], [[Evidence-based trust]], [[Grace]], [[Transhumanism]], [[Meaning of life]], [[Job displacement]], [[Hell]], [[Resurrection]], [[Reductionism]], [[Atheism]]
+[[Forgiveness]], [[Reductionism]], [[Atheism]], [[Trauma & rouw]], [[Narrow AI]], [[Creativity]], [[Problem of evil]], [[Grace]], [[Evidence-based trust]], [[Hell]], [[Artificial general intelligence]], [[Technologie & AI]], [[Brain hemispheres]], [[Totalitarianism]], [[Meaning of life]]

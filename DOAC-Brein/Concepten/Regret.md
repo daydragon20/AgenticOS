@@ -142,4 +142,4 @@ afleveringen: 33
 - **Regret-keuze maken**: Erken dat spijt onvermijdelijk is door opportunity cost → Zet de opties naast elkaar → Vraag: met welke spijt kan ik leven, welke kan ik niet missen? → Kies de optie waarvan je de spijt kunt dragen — [[0237 - Chris Williamson The Shocking New Research On Why Men And Women Are No Lo]] `1:39:32`
 
 ## Verwant
-[[Communication]], [[Authenticity]], [[Purpose]], [[Resilience]], [[Parenting]], [[Work-life balance]], [[Social media]], [[Leadership]], [[Relationships]], [[Entrepreneurship]], [[Happiness]], [[Grief]], [[Gratitude]], [[Mental health]], [[Loneliness]]
+[[Relationships]], [[Communication]], [[Authenticity]], [[Purpose]], [[Resilience]], [[Parenting]], [[Work-life balance]], [[Social media]], [[Leadership]], [[Entrepreneurship]], [[Happiness]], [[Grief]], [[Gratitude]], [[Mental health]], [[Loneliness]]

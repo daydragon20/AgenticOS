@@ -19,4 +19,4 @@ afleveringen: 1
 - **BOLT-test (ademhold-score)**: Neem een rustige gewone ademteug en laat de lucht zacht uit tot het natuurlijke eindpunt. → Start de timer en houd je adem vast. → Stop bij het allereerste duidelijke ongemak (slikken, middenrifbeweging, drukopbouw), niet bij je maximum. → Adem rustig terug: hijg je, dan ging je te ver. → Herhaal drie keer per dag (ochtend, middag, avond) een week en neem het gemiddelde; streef naar 40 seconden of meer. — [[0279 - The Breathing Expert Breathing Through Your Mouth Can Cause ADHD, Diabete]] `1:28:38`
 
 ## Verwant
-[[Respiratory sinus arrhythmia]], [[CO2 tolerance]], [[Asthma]], [[Sympathetic nervous system]], [[Stress]], [[Parasympathetic nervous system]], [[Nitric oxide]], [[Sleep apnea]], [[Lung capacity]], [[Diaphragm]], [[Vagus nerve]], [[Nasal breathing]], [[Autoimmune disease]], [[Posture]], [[ADHD]]
+[[Diaphragmatic breathing]], [[Vagus nerve]], [[CO2 tolerance]], [[Lung capacity]], [[Breathwork]], [[Autoimmune disease]], [[ADHD]], [[Nasal breathing]], [[Hyperventilation]], [[Indoor air quality]], [[Parasympathetic nervous system]], [[Email apnea]], [[Diabetes]], [[Industrial food]], [[Carbon dioxide]]

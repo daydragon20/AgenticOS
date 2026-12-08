@@ -85,4 +85,4 @@ afleveringen: 17
 - Ongelijkheid of geen vooruitgang: dat is de afweging. Vrije markten pushen de grens, maar de voordelen komen niet gelijk aan; het lijkt op ongelijkheid terwijl de technologie later bij iedereen komt (gouden gans). — [[0611 - David Friedberg US Decline and Why Socialism Is Coming Next]] `37:42`
 
 ## Verwant
-[[Artificial intelligence]], [[Parenting]], [[Loneliness]], [[Social media]], [[Self-awareness]], [[Mental health]], [[Gratitude]], [[Masculinity]], [[Leadership]], [[Relationships]], [[Resilience]], [[Trust]], [[Empathy]], [[Universal basic income]], [[Happiness]]
+[[Artificial intelligence]], [[Loneliness]], [[Social media]], [[Parenting]], [[Self-awareness]], [[Mental health]], [[Gratitude]], [[Masculinity]], [[Resilience]], [[Relationships]], [[Leadership]], [[Empathy]], [[Trust]], [[Universal basic income]], [[Happiness]]

@@ -17,4 +17,4 @@ afleveringen: 3
 - Valeriaan is de best onderzochte slaapkruid en werkt via lagere angst; beter met hop. GABA kalmeert de hersenen in de avond. Tryptofaan uit kalkoen of melk is te weinig om te werken (46 lb kalkoen). — [[0553 - Human Sleep Expert Don't Pee In The Middle Of The Night & Why Night Time]] `01:34:30`
 
 ## Verwant
-[[Cortisol]], [[Dopamine]], [[Estrogen]], [[Alcohol]], [[Ketogenic diet]], [[Sleep]], [[Melatonin]], [[Vitamin D]], [[Glymphatic system]], [[Circadian rhythm]], [[Semaglutide]], [[Caloric restriction]], [[Stem cell]], [[Liver]], [[HbA1c]]
+[[Cortisol]], [[Dopamine]], [[Estrogen]], [[Sleep]], [[Ketogenic diet]], [[Alcohol]], [[Vitamin D]], [[Melatonin]], [[Circadian rhythm]], [[Glymphatic system]], [[Candida]], [[Estrobolome]], [[Glycation]], [[Metabolic switching]], [[Caloric restriction]]

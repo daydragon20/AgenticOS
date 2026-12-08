@@ -19,4 +19,4 @@ afleveringen: 2
 - Er zijn drie mechanismen van neuroplasticiteit: myelinisatie (beter worden in iets wat je al kunt), synaptische verbinding (nieuwe paden tussen bestaande neuronen, hard werk) en neurogenese (nieuwe cellen rond de hippocampus, via BDNF). — [[0284 - No.1 Neuroscientist Why You Should Always Look Into Someone’s Left Eye! &]] `1:23:31`
 
 ## Verwant
-[[Neuroplasticity]], [[Intermittent fasting]], [[Cortisol]], [[Brain health]], [[Brain types]], [[Anterior cingulate gyrus]], [[Tiny habits]], [[SPECT imaging]], [[EMDR]], [[Progesterone]], [[Adenosine]], [[Hormone disruptors]], [[Vitamin D]], [[Delayed gratification]], [[Dopamine]]
+[[Cortisol]], [[Intermittent fasting]], [[Neuroplasticity]], [[Four circles]], [[Hormone disruptors]], [[Forgiveness]], [[Cerebellum]], [[Anterior cingulate gyrus]], [[Progesterone]], [[Mild traumatic brain injury]], [[Dopamine]], [[Brain types]], [[Vitamin D]], [[Prefrontal cortex]], [[SPECT imaging]]

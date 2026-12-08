@@ -11,7 +11,7 @@ themas:
   - "[[Carrière & werk]]"
 concepten:
   - "[[Self-compassion]]"
-  - "[[Impostor syndrome]]"
+  - "[[Imposter syndrome]]"
   - "[[Authenticity]]"
   - "[[Depression]]"
   - "[[Panic attack]]"
@@ -44,8 +44,8 @@ Fearne Cotton vertelt hoe jarenlang een rol spelen en iemand anders' verwachting
 ## Inzichten
 - Cotton nam werkethiek over van haar moeder (soms meerdere banen) en creativiteit en gevoel voor verhalen van haar vader (bordenschilder); ze gelooft dat kinderen dit door osmose opnemen. `02:33` — [[Workaholism]], [[Authenticity]]
 - Naïviteit als tiener maakte haar dapper; het verdwijnt met ervaring en dat mist ze nu. `08:41` — [[Naivety]]
-- Bij haar eerste tv-auditie voelde ze dat ze er niet bij hoorde; imposter syndrome is sinds die dag niet echt weggegaan in mainstream tv, maar ze voelt het niet in eigen werk (podcast, boeken, festival). `12:22` — [[Impostor syndrome]]
-- Ze compenseerde dat gevoel door extreem hard te werken en te zorgen dat mensen haar leuk vonden: te enthousiast, te veel van alles, omdat 'als ze je leuk vinden, heb je werk'. `15:29` — [[Impostor syndrome]], [[Authenticity]]
+- Bij haar eerste tv-auditie voelde ze dat ze er niet bij hoorde; imposter syndrome is sinds die dag niet echt weggegaan in mainstream tv, maar ze voelt het niet in eigen werk (podcast, boeken, festival). `12:22` — [[Imposter syndrome]]
+- Ze compenseerde dat gevoel door extreem hard te werken en te zorgen dat mensen haar leuk vonden: te enthousiast, te veel van alles, omdat 'als ze je leuk vinden, heb je werk'. `15:29` — [[Imposter syndrome]], [[Authenticity]]
 - Jarenlang een rol spelen in tv en radio leidde tot het zelf opwerpen van barrières; ze stopte zich in nieuwe terreinen te wagen omdat ze dacht dat het publiek of de baas iets anders wilde. `17:32` — [[Authenticity]]
 - Authentiek zijn betekent komen opdagen zoals je die dag bent (ze nam een opname op de dag na de dood van haar kat), met minder zorg over de reacties. `19:04` — [[Authenticity]]
 - Tijdens depressie begint alles te haperen en moet je jezelf bewust bevragen en een zelfinventarisatie doen om eruit te komen; anders blijf je vastzitten. `22:14` — [[Depression]]
@@ -184,7 +184,7 @@ Fearne Cotton vertelt hoe jarenlang een rol spelen en iemand anders' verwachting
 - The Artist's Way
 
 ## Concepten
-[[Self-compassion]], [[Impostor syndrome]], [[Authenticity]], [[Depression]], [[Panic attack]], [[Ego]], [[Meditation]], [[Prayer]], [[Journaling]], [[Social comparison]], [[Gender bias]], [[Introversion]], [[Meaning]], [[Gratitude]], [[Law of attraction]], [[Workaholism]], [[Connection]], [[Working mother]], [[Mental health stigma]], [[Naivety]]
+[[Self-compassion]], [[Imposter syndrome]], [[Authenticity]], [[Depression]], [[Panic attack]], [[Ego]], [[Meditation]], [[Prayer]], [[Journaling]], [[Social comparison]], [[Gender bias]], [[Introversion]], [[Meaning]], [[Gratitude]], [[Law of attraction]], [[Workaholism]], [[Connection]], [[Working mother]], [[Mental health stigma]], [[Naivety]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Meditatietechnieken in de praktijk]] *(8 afl.)*

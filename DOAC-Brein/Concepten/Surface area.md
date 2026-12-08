@@ -15,4 +15,4 @@ afleveringen: 1
 - Ondernemen is een oceaan: probeer veel aas en diepten (zoals McDonald's-rietjes op een vislijn) om te vinden wat bijt. — [[0535 - Passive Income Expert How To Make 10k Per Month In 90 Days!]] `1:53:08`
 
 ## Verwant
-[[Ikigai]], [[AI agency]], [[Unfair advantage]], [[Business partner]], [[Mirage opportunity]], [[Real estate]], [[Passive income]], [[Vending machine]], [[Product-market fit]], [[Rejection]], [[Founder types]], [[Facebook ads]], [[Drop servicing]], [[Copying]], [[Side hustle]]
+[[Vibe coding]], [[Idea validation]], [[Vending machine]], [[Real estate]], [[AI agency]], [[Product-market fit]], [[Drop servicing]], [[Unfair advantage]], [[Copying]], [[Passive income]], [[Side hustle]], [[Burn the boats]], [[Trade-offs]], [[Seller financing]], [[Equity]]

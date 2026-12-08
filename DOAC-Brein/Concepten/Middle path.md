@@ -14,4 +14,4 @@ afleveringen: 1
 - De waarheid ligt vaak in het midden (Boeddha's middenweg); vrede-liefhebbers moeten zich net zo goed organiseren als oorlog-liefhebbers (Martin Luther King), anders blijft spiritualiteit versnipperd en onpraktisch. — [[0119 - Jay Shetty The 3 Simple Things A Happy Life Needs]] `40:21`
 
 ## Verwant
-[[Accountability]], [[Meditation]], [[Stress]], [[Public speaking]], [[Self-awareness]], [[Loneliness]], [[Purpose]], [[Validation]], [[Purposeful life]], [[Flow state]], [[Visualization]], [[Behavior change]], [[Solitude]], [[Happiness]], [[Fear]]
+[[Solitude]], [[Visualization]], [[Fear]], [[Deliberate practice]], [[Breathwork]], [[Relationships]], [[Mindset]], [[Loneliness]], [[Flow state]], [[Purposeful life]], [[Meditation]], [[Self-awareness]], [[Public speaking]], [[Perspective shift]], [[Happiness]]

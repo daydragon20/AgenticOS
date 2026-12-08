@@ -28,4 +28,4 @@ afleveringen: 2
 - **Vijf non-negotiables voor vruchtbaarheid (en overgang)**: Slaap meer → Verlaag chronische stress actief (grenzen, ochtendlicht, wandelen) → Bouw spier op met krachttraining → Eet ontstekingsremmend en vezelrijk → Haal toxines uit je omgeving — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]] `2:02:42`
 
 ## Verwant
-[[Menopause]], [[Inflammation]], [[PCOS]], [[Insulin resistance]], [[Endometriosis]], [[Ovulation]], [[Progesterone]], [[Egg freezing]], [[Estrogen]], [[Sleep]], [[Menstrual cycle]], [[Embryo banking]], [[Ovarian reserve]], [[Sperm health]], [[Stress]]
+[[Progesterone]], [[Menopause]], [[Endometriosis]], [[Inflammation]], [[PCOS]], [[Estrogen]], [[Egg freezing]], [[Insulin resistance]], [[Ovulation]], [[Menstrual cycle]], [[Sleep]], [[IVF]], [[Hypothalamic dysfunction]], [[Regret]], [[Sperm health]]

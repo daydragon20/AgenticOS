@@ -19,4 +19,4 @@ afleveringen: 2
 - **PCP-model**: Perception: verander hoe iemand de situatie ziet, begin met erkennen en nieuwe lens → Context: stel de context zo dat de gewenste beslissing automatisch is → Permission: zorg dat het gedrag in die context sociaal toegestaan voelt — [[0564 - What Hidden Scripts Are Controlling Your Life Right Now]] `05:39`
 
 ## Verwant
-[[Novelty]], [[Authority]], [[Identity]], [[Cognitive dissonance]], [[Habit]], [[Discipline]], [[Habituation]], [[Bystander effect]], [[Loneliness]], [[FATE model]], [[Blink rate]], [[Milgram experiment]], [[Elicitation]], [[Confidence]], [[Mindfulness]]
+[[Cognitive dissonance]], [[Novelty]], [[Identity]], [[Authority]], [[Social needs]], [[Habit]], [[Dopamine]], [[Blink rate]], [[Loneliness]], [[Confidence]], [[Mindfulness]], [[Fractionation]], [[Composure]], [[Baseline]], [[Communication]]

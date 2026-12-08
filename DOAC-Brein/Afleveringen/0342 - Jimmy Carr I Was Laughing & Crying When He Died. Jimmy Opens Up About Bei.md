@@ -25,7 +25,7 @@ concepten:
   - "[[Resilience]]"
   - "[[Self-esteem]]"
   - "[[Confidence]]"
-  - "[[Specialization]]"
+  - "[[Specialisation]]"
   - "[[Flow state]]"
   - "[[Community]]"
   - "[[Dopamine]]"
@@ -54,7 +54,7 @@ Carr zegt dat dankbaarheid en een goed doel dichtbij (wat je morgen blij maakt) 
 - Geluk is levenskwaliteit min afgunst; verlangens zijn mimetisch, dus we vergelijken ons met anderen in plaats van te genieten van wat we hebben. `04:08` — [[Envy]], [[Happiness]]
 - Je kunt geen makkelijk leven en een groot karakter hebben; een erfgenaam zonder uitdaging is vaak mentaal gekweld. `05:10` — [[Resilience]], [[Character]]
 - Niet het bereiken maar het najagen maakt gelukkig: het gaat om wie je wordt onderweg, niet om het doel of de reis zelf. Het leven is zelf-opgelegd werk na school. `05:42` — [[Self-esteem]], [[Purpose]]
-- Wat doe je vandaag dat je morgen blij maakt? Je stijgt niet naar je doelen maar valt terug op je systemen; kleine gaven aan jezelf in de toekomst (gezondheid, rijkdom, relaties) vragen moeite in het nu. `07:45` — [[Systems vs goals]], [[Habits]]
+- Wat doe je vandaag dat je morgen blij maakt? Je stijgt niet naar je doelen maar valt terug op je systemen; kleine gaven aan jezelf in de toekomst (gezondheid, rijkdom, relaties) vragen moeite in het nu. `07:45` — [[Systems vs goals]], [[Habit]]
 - Zelfwaardering komt niet van de zespack maar van het soort mens zijn dat naar de sportschool gaat; niet van de special maar van de persoon die hem maakt. Het gewicht wordt niet lichter, je rug wordt sterker. `11:56` — [[Self-esteem]]
 - Een uitdaging geeft je karakter; op een strand zitten is niets. Vakanties zijn twee weken zodat je na drie dagen weer terug wilt. `12:58` — [[Purpose]], [[Resilience]]
 - Je moet het hele werk liefhebben, niet alleen de glamourzijde; mensen zijn jaloers op wat je hebt, niet op hoe je het kreeg (tien uur per dag grappen schrijven). `14:31` — [[Career]], [[Work ethic]]
@@ -66,7 +66,7 @@ Carr zegt dat dankbaarheid en een goed doel dichtbij (wat je morgen blij maakt) 
 - Een succesvolle man gaf vijf jaar werk op om thuis bij zijn zoon te zijn (John Lennon, via Warren Farrell); dat uitstellen niet doen maakt zijn tijd met zijn kind onvergetelijk. `21:15` — [[Parenting]], [[Priorities]]
 - Sterfelijkheid denken we te weinig na: we leven tussen twee oceanen van duisternis in een korte lichtstraal; dat maakt het leven kostbaar. `23:52` — [[Mortality]]
 - Volgens Carr is verdriet iets anders dan depressie; je kunt als je verdrietig bent (omstandigheden) er iets aan doen, terwijl depressie een ziekte is. Suïcide is een permanente oplossing voor een tijdelijk probleem: je wilt niet niets voelen maar je beter voelen. `24:55` ⚠️ *betwist* — [[Depression]], [[Mental health]]
-- Jonge mannen missen oudere mannelijke rolmodellen; we leren scheren van YouTube. Andrew Tate is een 14-jarigenidee van mannelijkheid; natuur vermijdt een vacuüm. `26:27` — [[Masculinity]], [[Role models]]
+- Jonge mannen missen oudere mannelijke rolmodellen; we leren scheren van YouTube. Andrew Tate is een 14-jarigenidee van mannelijkheid; natuur vermijdt een vacuüm. `26:27` — [[Masculinity]], [[Role model]]
 - Video games zijn een proxy voor carrière en online porno een proxy voor seks; 'we geven onze macht weg voor goedkope dopamine' en dat staat het echte leven in de weg. `27:59` ⚠️ *betwist* — [[Dopamine]], [[Masculinity]]
 - Door helikopterouderschap krijgen jongeren geen risico of vrijheid in het echte leven, dus zoeken ze die online; 14-jarigen waren vroeger babysitters, nu hebben ze er zelf een nodig. `29:01` — [[Parenting]], [[Risk taking]]
 - Maslow is omgekeerd: we hebben de basisbehoeften (voedsel, warmte) geregeld maar verloren de top (identiteit, doel, verbondenheid) die vroeger via groepen vaststond. Er bestaat geen baby zonder moeder; we hebben allemaal verbindingen nodig. `29:31` — [[Maslow]], [[Community]], [[Identity]]
@@ -82,7 +82,7 @@ Carr zegt dat dankbaarheid en een goed doel dichtbij (wat je morgen blij maakt) 
 - Zelfvertrouwen zonder bewijs is waanzin: je moet de wereld 'onweerlegbaar bewijs' geven dat je bent wie je zegt dat je bent. `48:31` — [[Confidence]]
 - Wees aardig tegen wie iemand kan worden, niet tegen de wens van het moment: broccoli en huiswerk nu voorkomt dikke, dwaze kinderen later; dat geldt ook voor jezelf. `49:34` — [[Parenting]], [[Delayed gratification]]
 - Het tegenovergestelde van dankbaarheid is wrok; Nietzsche: als je denkt dat iemand je leven heeft verpest, heb je gelijk, het ben jij. Ambitie is zelf actie ondernemen om de kloof te dichten; recht (entitlement) is denken dat het andermans probleem is. `50:05` — [[Gratitude]], [[Entitlement]], [[Ambition]]
-- Focus op wat je hoort te doen: David Tell's advies aan klagende comedians was simpelweg 'wees grappiger'. Portfolio-werk halveert je kansen; je bereikt de top niet in deeltijd. `51:38` — [[Specialization]], [[Focus]]
+- Focus op wat je hoort te doen: David Tell's advies aan klagende comedians was simpelweg 'wees grappiger'. Portfolio-werk halveert je kansen; je bereikt de top niet in deeltijd. `51:38` — [[Specialisation]], [[Focus]]
 - Het hoeft niet meteen duidelijk te zijn wie je bent; probeer dingen uit, want in de juiste stroom voelt alles makkelijk. Wat je de hele tijd denkt, is waarschijnlijk je roeping; niet elke hobby hoeft een business te worden. `53:11` — [[Purpose]], [[Flow state]], [[Career]]
 - Een interessant leven vraagt trade-offs: je kunt niet alle andere levens ook leven. 'Er zijn geen oplossingen, alleen afwegingen' (Thomas Sowell). Wie zich laat afleiden door vijf zijprojecten verliest tempo. `56:17` — [[Trade-offs]], [[Focus]]
 - Geluk wordt te star bekeken: Margot Robbie's 'geluk' wordt gezien als schoonheid maar niet haar acteerwerk; Oppenheimer's IQ en erfelijke werkethiek heet geen geluk. Werkethiek is deels erfelijk, dus wees milder voor jezelf en anderen. `58:52` ⚠️ *betwist* — [[Luck]], [[Work ethic]]
@@ -107,17 +107,17 @@ Carr zegt dat dankbaarheid en een goed doel dichtbij (wat je morgen blij maakt) 
 - Jongeren zien de voordelen van hun jeugd niet: energie op je twintigste is een enorm voordeel ten opzichte van wie ouder is. `01:35:04` — [[Youth]], [[Energy]]
 - Zonschade is volgens Carr 90% van veroudering; blijf uit de zon. `01:35:35` ⚠️ *betwist* — [[Aging]], [[Skin]]
 - Niemand anders' geluk kan jouw verantwoordelijkheid zijn: maak jezelf gelukkig en dat is goed voor mensen om je heen; hou de locus of control bij jezelf. `01:36:36` — [[Locus of control]], [[Happiness]]
-- Dagelijks nieuw materiaal uitproberen op elk optreden gaf Carr een jaar later een nieuwe show; 'weinig en vaak' werkt. `01:38:40` — [[Habits]], [[Creativity]]
+- Dagelijks nieuw materiaal uitproberen op elk optreden gaf Carr een jaar later een nieuwe show; 'weinig en vaak' werkt. `01:38:40` — [[Habit]], [[Creativity]]
 - Zweet niet over kleine dingen maar over de belangrijke dingen: voor Carr is dat grappen schrijven en optreden; weten wat belangrijk is, is de eerste stap. `01:39:13` — [[Focus]], [[Priorities]]
 - Zorg ook voor wat niemand ziet (Steve Jobs en het circuitbord, de achterkant van het hek); je self-story schrijft zich door wat je doet, ook als niemand kijkt (Chris Eubank Jr. die de laatste 8 km kreupel rent). `01:40:15` — [[Self-image]], [[Integrity]], [[Discipline]]
-- Zelfvertrouwen is de optelsom van de beloften die je aan jezelf nakwam; als je kleine beloften nakomt, kun je jezelf vertrouwen. Maak geen grote nieuwjaarsbeloften omdat falen meer schade doet. `01:42:17` — [[Confidence]], [[Habits]], [[Discipline]]
+- Zelfvertrouwen is de optelsom van de beloften die je aan jezelf nakwam; als je kleine beloften nakomt, kun je jezelf vertrouwen. Maak geen grote nieuwjaarsbeloften omdat falen meer schade doet. `01:42:17` — [[Confidence]], [[Habit]], [[Discipline]]
 - Carr raadt aan te kiezen waar je lijdt: je kunt jezelf niet over alles straffen, kies wat voor jou belangrijk is en laat jezelf daar niet vallen. `01:42:17` — [[Priorities]], [[Discipline]]
 - Universiteit is volgens Carr een luxeartikel geworden dat vooral signaleert (een Cambridge-diploma als Louis Vuitton-tas); je kunt ook de leeslijst lezen. STEM-opleidingen zouden gratis moeten zijn. `01:52:07` ⚠️ *betwist* — [[Education]]
 - Als je jonger had willen zijn: geniet meer en wees meer aanwezig; hij maakte zich destijds zorgen om resultaten (graad) in plaats van proces. `01:51:04` — [[Mindfulness]], [[Regret]]
 
 ## Concreet advies
 - **Oefen dankbaarheid door je te realiseren wat je bezit.** — Het herkadert je wereld en bestrijdt gewenning en 'life dysmorphia'. **Hoe:** Denk aan wat je in de toekomst zou betalen om nu zo gezond te zijn; sta onder een warme douche en bedenk dat niemand die je bewondert uit het verleden dit kende. `02:36` — [[Gratitude]], [[Hedonic treadmill]]
-- **Vraag jezelf vandaag af wat je morgen blij maakt dat je gedaan hebt.** — Je valt terug op systemen, niet op doelen. **Hoe:** Denk aan eten, sport of werk (naar de sportschool, 10 grappen schrijven) en geef jezelf zo gaven in de toekomst. `07:45` — [[Systems vs goals]], [[Habits]]
+- **Vraag jezelf vandaag af wat je morgen blij maakt dat je gedaan hebt.** — Je valt terug op systemen, niet op doelen. **Hoe:** Denk aan eten, sport of werk (naar de sportschool, 10 grappen schrijven) en geef jezelf zo gaven in de toekomst. `07:45` — [[Systems vs goals]], [[Habit]]
 - **Zie imposter syndrome als teken van groei en blijf jezelf uitdagen.** — Comfort betekent stagnatie. **Hoe:** Voel je ongemakkelijk bij nieuw niveau? Duw jezelf verder; als je het in 12-18 maanden niet voelde, ga harder. `15:32` — [[Imposter syndrome]]
 - **Doe nieuwe en gevarieerde dingen om meer herinneringen te maken.** — Mensen willen meer herinneringen, niet alleen langer leven. **Hoe:** Wissel locaties, mensen en ervaringen af in plaats van dagelijkse routine. `18:08` — [[Memory]], [[Novelty]]
 - **Verschuif van meetbare naar onmeetbare maatstaven en maak tijd voor ouders, kinderen en partner.** — Je merkt de waarde pas als het nul wordt. **Hoe:** Plan de lunch met je ouders, neem tijd voor je kind. `20:45` — [[Priorities]], [[Parenting]]
@@ -125,16 +125,16 @@ Carr zegt dat dankbaarheid en een goed doel dichtbij (wat je morgen blij maakt) 
 - **Laat jongeren in het echte leven risico's nemen en geef ze zoveel vrijheid als ze aankunnen.** — Anders zoeken ze vrijheid online. **Hoe:** Laat ze naar het park, zelfstandig zijn, geen helikopteren. *(voor: Ouders)* `29:01` — [[Parenting]], [[Risk taking]]
 - **Speel op het ritme van 92 beats per minuut voor je spreekt.** — Carr denkt dat grote sprekers dat ritme aanhouden. **Hoe:** Luister voor een optreden naar een afspeellijst van nummers rond 92 bpm. `42:55` — [[Public speaking]]
 - **Probeer te falen en bouw een gezonde relatie met 'nee'.** — Dit bouwt veerkracht en checkt je ego. **Hoe:** Zie elk nee als een stap dichter bij een ja (wet van de gemiddelden); leer gracieus verliezen. `47:30` — [[Failure]], [[Rejection]]
-- **Kies een enkel ding en word er goed in in plaats van portfolio-werk.** — Halve inzet verliest van volle inzet en leidt tot wrok. **Hoe:** Doe 100% van je tijd aan je kernvak; delegeer wat je niet goed kunt (Branson). `52:09` — [[Specialization]], [[Delegation]]
+- **Kies een enkel ding en word er goed in in plaats van portfolio-werk.** — Halve inzet verliest van volle inzet en leidt tot wrok. **Hoe:** Doe 100% van je tijd aan je kernvak; delegeer wat je niet goed kunt (Branson). `52:09` — [[Specialisation]], [[Delegation]]
 - **Weet dat je niet nu al hoeft te weten wie je bent; probeer dingen uit.** — In de juiste stroom voelt het makkelijk. **Hoe:** Merk wat je de hele tijd denkt; dat is je roeping. `53:11` — [[Purpose]], [[Career]]
 - **Laat hobby's hobby's blijven.** — Niet alles hoeft winstgevend te zijn. **Hoe:** Maak niet alles een business; geniet van een flow state. `54:14` — [[Flow state]], [[Hobby]]
 - **Bij een cancel-golf: stel jezelf de vraag 'wie ben ik?' en schaal het probleem terug tot de feiten.** — Het voelt in het moment catastrofaal maar is meestal klein. **Hoe:** 'Ik ben een edgy comedian' en 'ik vertelde een grap die sommigen niet leuk vonden'. `01:06:36` — [[Cancel culture]], [[Resilience]]
 - **Gebruik tegenslag om te zien wie je echte vrienden zijn.** — Vriendschap in moeilijke tijden is het echte werk. **Hoe:** Merk wie bij je blijft en wie afhaakt; verspil geen tijd aan wie afhaakt. `01:04:01` — [[Friendship]]
 - **Geef jezelf iets te doen als je angstig bent.** — Angst is het oplossen van een toekomstprobleem dat nu niet bestaat. **Hoe:** Een immediaat probleem (zoals sporten in de sportschool) trekt je terug naar het nu. `01:08:41` — [[Anxiety]], [[Exercise]]
 - **Laat je niet aan een simpele rouwonderdrukking over; deel herinneringen en grappen over wie je verloor.** — Delen mengt verdriet met vreugde. **Hoe:** Zoek verhalen en clips van de overledene. `35:41` — [[Grief]]
-- **Maak elke dag nieuw materiaal of werk 'weinig en vaak'.** — Kleine, regelmatige stappen stapelen op. **Hoe:** Schrijf overdag nieuwe grappen en test ze 's avonds; een jaar later heb je een nieuwe show. `01:38:40` — [[Habits]], [[Creativity]]
+- **Maak elke dag nieuw materiaal of werk 'weinig en vaak'.** — Kleine, regelmatige stappen stapelen op. **Hoe:** Schrijf overdag nieuwe grappen en test ze 's avonds; een jaar later heb je een nieuwe show. `01:38:40` — [[Habit]], [[Creativity]]
 - **Weet wat belangrijk is en zweet alleen daarover.** — Focus op het cruciale. **Hoe:** Voor Carr: grappen schrijven en optreden; de rest is 'small stuff'. `01:39:44` — [[Focus]], [[Priorities]]
-- **Kom kleine beloften aan jezelf na en maak geen nieuwjaarsvoornemens die je niet haalt.** — Zelfvertrouwen is het bewijs van gehouden commitments; falen schaadt meer. **Hoe:** Kies iets kleins dat je zeker kunt; kies waar je lijdt en laat jezelf daar niet vallen. `01:42:17` — [[Confidence]], [[Habits]]
+- **Kom kleine beloften aan jezelf na en maak geen nieuwjaarsvoornemens die je niet haalt.** — Zelfvertrouwen is het bewijs van gehouden commitments; falen schaadt meer. **Hoe:** Kies iets kleins dat je zeker kunt; kies waar je lijdt en laat jezelf daar niet vallen. `01:42:17` — [[Confidence]], [[Habit]]
 - **Praat met mensen met wie je het oneens bent.** — Voorkomt echokamers en kampvorming. **Hoe:** Volg mensen die je afkeurt en voer gesprekken met een open geest. `01:29:21` — [[Free speech]], [[Politics]]
 - **Blijf uit de zon.** — Volgens Carr 90% van veroudering. **Hoe:** Vermijd zonschade. `01:35:35` — [[Aging]], [[Skin]]
 - **Ga naar de sportschool drie keer per week en let op voeding.** — Dit is wat je nodig hebt om op je 51e fit te zijn. **Hoe:** 80% van fitheid is dieet, niet sport (zoals Carr tegen Steven zegt). `01:36:06` — [[Exercise]], [[Diet]]
@@ -152,7 +152,7 @@ Carr zegt dat dankbaarheid en een goed doel dichtbij (wat je morgen blij maakt) 
 2. Test ze 's avonds op het podium
 3. Laat het publiek de feedback geven (A/B-testen)
 4. Herhaal elke avond
-[[Creativity]], [[Habits]]
+[[Creativity]], [[Habit]]
 
 ## Cijfers & studies
 - Er hebben ooit ongeveer 100 miljard mensen geleefd; wij horen volgens Carr tot het gelukkigste percentiel. `03:36` ⚠️
@@ -233,7 +233,7 @@ Carr zegt dat dankbaarheid en een goed doel dichtbij (wat je morgen blij maakt) 
 - The Myth of Male Power - Warren Farrell
 
 ## Concepten
-[[Gratitude]], [[Hedonic treadmill]], [[Envy]], [[Imposter syndrome]], [[Systems vs goals]], [[Locus of control]], [[Agency]], [[Anxiety]], [[Grief]], [[Cancel culture]], [[Overton window]], [[Free speech]], [[Risk taking]], [[Resilience]], [[Self-esteem]], [[Confidence]], [[Specialization]], [[Flow state]], [[Community]], [[Dopamine]], [[Luck]], [[Innovator's dilemma]], [[Trade-offs]], [[Mortality]], [[Artificial intelligence]], [[Public speaking]], [[Alcohol]], [[Self-image]], [[Eating disorder]]
+[[Gratitude]], [[Hedonic treadmill]], [[Envy]], [[Imposter syndrome]], [[Systems vs goals]], [[Locus of control]], [[Agency]], [[Anxiety]], [[Grief]], [[Cancel culture]], [[Overton window]], [[Free speech]], [[Risk taking]], [[Resilience]], [[Self-esteem]], [[Confidence]], [[Specialisation]], [[Flow state]], [[Community]], [[Dopamine]], [[Luck]], [[Innovator's dilemma]], [[Trade-offs]], [[Mortality]], [[Artificial intelligence]], [[Public speaking]], [[Alcohol]], [[Self-image]], [[Eating disorder]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Dankbaarheid als gewoonte]] *(18 afl.)*

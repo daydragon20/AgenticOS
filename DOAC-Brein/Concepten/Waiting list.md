@@ -28,4 +28,4 @@ afleveringen: 1
 - **Wachtlijst plus data-experiment**: Zet een landingspagina met sjabloon op die zegt dat je iets gaat lanceren → Vraag naam, e-mail en vijf vragen (betaalbereidheid, doel, grootste angst, alternatief) → Promoot via LinkedIn of koude uitreik naar zo'n 3.000 mensen en tel aanmeldingen → Nodig aanmelders uit voor een discussiegroep, poll en een scorecard of quiz → Specificeer het product aan de hand van de data en pas daarna bouwen of financieren — [[0327 - The Money Making Expert The Exact Formula For Turning $100 Into $100k Per]] `10:42`
 
 ## Verwant
-[[Pitching]], [[Personal brand]], [[Business acquisition]], [[Vitality]], [[Social shedding]], [[Product-market fit]], [[Work-life balance]], [[Asking]], [[Demand generation]], [[Team building]], [[Deal structuring]], [[Revenue per employee]], [[Fail fast]], [[Asset]], [[Artificial intelligence]]
+[[Fail fast]], [[Environment]], [[Work-life balance]], [[Pitching]], [[Team building]], [[Product-market fit]], [[Artificial intelligence]], [[Demand generation]], [[Vitality]], [[Personal brand]], [[With or without you energy]], [[Asset]], [[Social shedding]], [[Ego]], [[Vendor financing]]

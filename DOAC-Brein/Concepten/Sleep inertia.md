@@ -19,4 +19,4 @@ afleveringen: 2
 - Korte dutjes werken omdat lichte slaapstadia al alertheid geven; langere dutjes (2-3 uur) leiden tot slaaptraagheid en kunnen de nachtelijke slaap verstoren. Maximum ongeveer 30 minuten, met een wekker (en tijd om in te slapen meerekenen). — [[0373 - The Woman Who Helps Athletes Sleep Stop Having Showers Just Before Bed! N]] `56:10`
 
 ## Verwant
-[[REM sleep]], [[Melatonin]], [[Sleep debt]], [[Sleep hygiene]], [[Chronotype]], [[Appetite hormones]], [[Deep sleep]], [[Alcohol]], [[Sleep]], [[Circadian rhythm]], [[Caffeine]], [[Parenting]], [[Meditation]], [[Cognitive behavioral therapy for insomnia]], [[Insulin resistance]]
+[[Sleep hygiene]], [[Sleep debt]], [[Deep sleep]], [[Chronotype]], [[Melatonin]], [[Appetite hormones]], [[REM sleep]], [[Sleep]], [[Circadian rhythm]], [[Caffeine]], [[Alcohol]], [[Napping]], [[Longevity]], [[Sleep divorce]], [[Productivity]]

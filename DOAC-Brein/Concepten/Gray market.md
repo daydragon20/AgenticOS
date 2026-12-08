@@ -18,4 +18,4 @@ afleveringen: 1
 - Retatrutide is de eerste drievoudige agonist (GLP-1, GIP en glucagon). De glucagon-activatie geeft de beste leververbetering ooit gezien, naast sterk gewichtsverlies. Het wordt al ± 2 jaar via research-use-only-sites gebruikt en is in bodybuilding de standaard geworden bij cutten. ⚠️ — [[0573 - Why Are Peptides Suddenly Everywhere The FDA Ban That Backfired]] `54:28`
 
 ## Verwant
-[[Peptide]], [[Myostatin inhibitor]], [[Beweging & sport]], [[Telomere]], [[Testosterone]], [[Insulin resistance]], [[BPC-157]], [[Growth hormone]], [[Weight loss]], [[GLP-1]], [[Drug regulation]], [[Enhanced Games]], [[Tirzepatide]], [[Growth hormone secretagogue]], [[Compounding pharmacy]]
+[[Peptide]], [[BPC-157]], [[Beweging & sport]], [[TB-500]], [[Metabolic syndrome]], [[Myostatin inhibitor]], [[Retatrutide]], [[Weight loss]], [[Growth hormone secretagogue]], [[Erectile dysfunction]], [[Trade-offs]], [[Telomere]], [[Pharmaceutical industry]], [[Male fertility]], [[Epithalon]]

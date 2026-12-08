@@ -18,4 +18,4 @@ afleveringen: 1
 - We creëren de ander: wie aandringt maakt een terugtrekker, en wie zich terugtrekt maakt een aandringer. Als je zelf iets anders doet, doet de ander uiteindelijk ook iets anders. Dit is wat in koppeltherapie 'het lichtje' aanzet. — [[0305 - Esther Perel (Love & Sex Expert) Why Men Love Porn More Than Their Partne]] `14:09`
 
 ## Verwant
-[[Outsourcing of needs]], [[Infidelity]], [[Sexual desire gender bias]], [[Conflict]], [[Loneliness]], [[Negative sentiment override]], [[Attachment]], [[Novelty]], [[Uncertainty tolerance]], [[Pursuer-distancer dynamic]], [[Trauma]], [[Maintenance sex]], [[Eroticism]], [[Interdependence]], [[Relationship]]
+[[Attachment]], [[Pornography]], [[Relationships]], [[Novelty]], [[Loneliness]], [[Eroticism]], [[Play]], [[Conflict]], [[Sexual desire gender bias]], [[Bids for connection]], [[Free play]], [[Pursuer-distancer dynamic]], [[Relational pattern]], [[Trauma]], [[Ambiguous loss]]

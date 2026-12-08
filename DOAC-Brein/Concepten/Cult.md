@@ -13,4 +13,4 @@ afleveringen: 1
 - Gevoelens van opluchting en liefde kunnen tegelijk bestaan: je bent blij van iemand af te zijn die je mishandelt en toch geeft het niets af van wat je als waarheid kende; twee waarheden bestaan naast elkaar. — [[0181 - Maisie Williams The Painful Past Of A Game Of Thrones Star]] `18:25`
 
 ## Verwant
-[[Meditation]], [[Money]], [[Escapism]], [[Attachment style]], [[Self-awareness]], [[Trigger]], [[Survivor guilt]], [[Trauma]], [[ADHD]], [[Anxiety]], [[Self-worth]], [[Identity]], [[Therapy]], [[Impostor syndrome]], [[People pleasing]]
+[[Trigger]], [[Escapism]], [[ADHD]], [[Creativity]], [[Identity]], [[Meditation]], [[Attachment style]], [[Imposter syndrome]], [[Self-awareness]], [[Anxiety]], [[Gratitude]], [[Time management]], [[Trauma]], [[Happiness]], [[People pleasing]]

@@ -1,12 +1,13 @@
 ---
 type: concept
-afleveringen: 1
+afleveringen: 2
 ---
 # Feminine and masculine energy
 
-*Komt voor in 1 aflevering(en).*
+*Komt voor in 2 aflevering(en).*
 
 ## Hoe gasten het zien
+- Eigenschappen die gecorreleerd zijn met mannelijk (analytisch, controle) of vrouwelijk (zorgend, intuïtief), niet gelijk aan man en vrouw; overdaad aan mannelijk werkt tegen je. — [[0101 - The Happiness Expert That Made 51 Million People Happier Mo Gawdat]]
 - Twee benaderingen van het leven (doen, analyse, lineair versus zijn, intuïtie, creativiteit, inclusie, ritme), los van geslacht of seksuele voorkeur. — [[0144 - Happiness Expert Returns Retrain Your Brain For Maximum Happiness Mo Gawd]]
 
 ## Advies
@@ -14,6 +15,7 @@ afleveringen: 1
 - **Oefen flow: laat het leven je leiden in plaats van het te forceren.** — Het leven is krachtiger dan jouw plan; Mo bereikte meer toen hij losliet. — [[0144 - Happiness Expert Returns Retrain Your Brain For Maximum Happiness Mo Gawd]] `1:55:27`
 
 ## Inzichten
+- De wereld lijdt aan hypermasculiniteit: een overmaat aan analytisch denken, discipline en controle die doorslaat in agressie en koppigheid, terwijl zorgende, intuïtieve eigenschappen ontbreken. — [[0101 - The Happiness Expert That Made 51 Million People Happier Mo Gawdat]] `1:51:23`
 - Masculien en feminien zijn benaderingen van het leven, niet geslacht of voorkeur. Masculien: kracht, analyse, discipline, lineair, doen. Feminien: creativiteit, spel, intuïtie, zijn, inclusie, ritme, paradox, flow. Beide zijn waardevol. — [[0144 - Happiness Expert Returns Retrain Your Brain For Maximum Happiness Mo Gawd]] `1:45:07`
 - Een kapitalistische wereld leunt op 'doen' en weinig 'zijn'. Zo bouwen we technologie die het leven iets beter maakt maar de planeet vernietigt, omdat intuïtie, creatief zoeken naar alternatieven en inclusie ontbreken. Mo noemt de hypermasculiene wereld de grootste vergissing van de mensheid. ⚠️ — [[0144 - Happiness Expert Returns Retrain Your Brain For Maximum Happiness Mo Gawd]] `1:47:11`
 - Beschermen vraagt empathie, een probleem oplossen vraagt eerst het probleem herkennen met intuïtie; masculiene doelen hebben feminiene kwaliteiten nodig. Vrouwen zijn in een hypermasculiene wereld gedwongen in hun masculiene kant te leven om te overleven. — [[0144 - Happiness Expert Returns Retrain Your Brain For Maximum Happiness Mo Gawd]] `1:49:45`
@@ -27,4 +29,4 @@ afleveringen: 1
 - **Feminien en masculien leren herkennen**: Nodig een paar vrienden uit die vooral feminien handelen en een paar die vooral masculien handelen. → Geef elke groep een probleem om op te lossen en observeer het verschil. → Doe de waarderingsoefening: vraag iemand hoe zij het zou oplossen en probeer haar manier. → Oefen dagelijks (Mo doet dit vijf jaar) en kies een thema zoals flow. — [[0144 - Happiness Expert Returns Retrain Your Brain For Maximum Happiness Mo Gawd]] `1:53:55`
 
 ## Verwant
-[[Meditation]], [[Dating market]], [[Money]], [[Conditioning]], [[Self-love]], [[Paradoxical thinking]], [[Self-awareness]], [[Negativity bias]], [[Observation]], [[Attachment]], [[Intelligence]], [[Work-life balance]], [[Seasons of life]], [[Relationships]], [[Awareness]]
+[[Relationships]], [[Neuroplasticity]], [[Negativity bias]], [[Gratitude]], [[Happiness]], [[Grief]], [[Control]], [[Resilience]], [[Inner voice]], [[Ambition]], [[Personal responsibility]], [[Stoicism]], [[Mindfulness]], [[AI ethics]], [[Cognitive distortion]]

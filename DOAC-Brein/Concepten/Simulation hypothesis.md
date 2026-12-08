@@ -43,4 +43,4 @@ afleveringen: 7
 - Het maakt volgens Greene niets uit of we in een simulatie leven: je leeft het leven volledig en het ontdekken van wetten is dan nog steeds een goede tijdsbesteding. — [[0607 - Are We Living In A Simulation The Physics That Proves We Might Be]] `20:45`
 
 ## Verwant
-[[Big Bang]], [[Meaning of life]], [[Artificial intelligence]], [[Religion]], [[Consciousness]], [[Longevity]], [[Black hole]], [[Extraterrestrial life]], [[Multiverse]], [[Parenting]], [[Astrology]], [[Fermi paradox]], [[Scientific method]], [[Agnosticism]], [[Meaning]]
+[[Big Bang]], [[Meaning of life]], [[Artificial intelligence]], [[Religion]], [[Consciousness]], [[Longevity]], [[Black hole]], [[Extraterrestrial life]], [[Multiverse]], [[Parenting]], [[Astrology]], [[Agnosticism]], [[Fermi paradox]], [[Scientific method]], [[Critical thinking]]

@@ -17,4 +17,4 @@ afleveringen: 1
 - Ze gebruikte de angst dat mensen haar zouden onderschatten als motivatie en kracht tegen hen in onderhandelingen. — [[0570 - Ivanka Trump Her Dad Told Her He'd Run for President Two Weeks Before]] `34:54`
 
 ## Verwant
-[[Parenting]], [[Intentionality]], [[Trust]], [[Self-awareness]], [[Work-life balance]], [[Stoicism]], [[Authenticity]], [[Flow state]], [[Vocational training]], [[Therapy]], [[Food waste]], [[Signal and noise]], [[Resilience]], [[Negotiation]], [[Grief]]
+[[Signal and noise]], [[Resilience]], [[Food waste]], [[Hiring]], [[Work-life balance]], [[Stoicism]], [[Flow state]], [[Entrepreneurship]], [[Self-awareness]], [[Public life]], [[Vocational training]], [[Parenting]], [[Intentionality]], [[Agency]], [[Trust]]

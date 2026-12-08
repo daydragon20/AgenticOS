@@ -14,4 +14,4 @@ afleveringen: 1
 - Het pad van het overgewaardeerde kind komt uit onderzoek van Eddie Brummelman (Universiteit van Amsterdam); een zachtaardig kind voelt zich bij zo'n boodschap eerder schuldig dan dat het die gelooft. — [[0329 - The Narcissism Doctor 1 In 6 People Are Narcissists!, Are Narcissists Bet]] `34:14`
 
 ## Verwant
-[[Privilege and entitlement]], [[Parenting]], [[Accountability]], [[Attraction]], [[Career]], [[Boundaries]], [[Politics]], [[Workplace narcissism]], [[Rumination]], [[Leadership]], [[Euphoric recall]], [[Geluk]], [[Self-awareness]], [[Radical acceptance]], [[Change]]
+[[Workplace narcissism]], [[Change]], [[Gaslighting]], [[Privilege and entitlement]], [[Euphoric recall]], [[Communal narcissism]], [[Radical acceptance]], [[Social perceptiveness]], [[Dissociation]], [[Diplomacy]], [[Attraction]], [[Domestic violence]], [[Boundaries]], [[Career]], [[Dark tetrad]]

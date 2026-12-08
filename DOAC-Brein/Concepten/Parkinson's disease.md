@@ -15,4 +15,4 @@ afleveringen: 3
 - Ongeveer 90% van de mensen met Parkinson had 10 jaar eerder darmproblemen; hetzelfde misvouwen eiwit (alfa-synucleïne) zit in de darm en zou over 10 jaar langs de nervus vagus naar het brein gaan. ⚠️ — [[0549 - The Microbiome Doctor Doctors Were Wrong! The 3 Foods You Should Eat For]] `21:50`
 
 ## Verwant
-[[Fiber]], [[Time-restricted eating]], [[Polyphenols]], [[Pregnancy]], [[Protein]], [[Cancer]], [[Dementia]], [[Omega-3]], [[Melatonin]], [[Vitamin D]], [[Microplastics]], [[Aging]], [[Alcohol]], [[Depression]], [[Magnesium]]
+[[Time-restricted eating]], [[Fiber]], [[Polyphenols]], [[Vitamin D]], [[Circadian rhythm]], [[Alcohol]], [[Protein]], [[Inflammation]], [[Magnesium]], [[Pregnancy]], [[Microplastics]], [[Exercise]], [[Melatonin]], [[Omega-3]], [[Aging]]

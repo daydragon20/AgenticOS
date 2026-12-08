@@ -17,4 +17,4 @@ afleveringen: 2
 - In een dieetstudie verloren mensen met te weinig slaap evenveel gewicht, maar 70% daarvan was spiermassa; ze behielden vet en verloren spier. — [[0529 - No.1 Sleep Expert Magnesium Isn’t Helping You Sleep! This Sleep Habit Inc]] `1:51:54`
 
 ## Verwant
-[[Cortisol]], [[Sleep]], [[Circadian rhythm]], [[Stem cells]], [[Artificial sweeteners]], [[Omega-3]], [[Stress]], [[Added sugar]], [[Inflammation]], [[Muscle mass]], [[Sleep hygiene]], [[Grounding]], [[Ketones]], [[Resistance training]], [[Fiber]]
+[[Cortisol]], [[Sleep]], [[Circadian rhythm]], [[Sleep hygiene]], [[Fear]], [[Cold exposure]], [[Breathwork]], [[Grounding]], [[Dopamine]], [[Fiber]], [[Weight gain with age]], [[Intermittent fasting]], [[Protein]], [[Omega-3]], [[Stem cell]]

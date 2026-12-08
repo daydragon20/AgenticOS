@@ -25,4 +25,4 @@ afleveringen: 2
 - **Raftprincipe tegen reflux**: Eet je maaltijd. → Neem na de laatste hap een slijmvormend product (Gaviscon, slippery elm, aloë vera). → De slijmlaag werkt als een vlot boven op het voedsel en wordt binnen enkele uren verteerd. — [[0501 - No.1 Herbal Medicine Expert This Over The Counter Drug Is Quietly Killing]] `2:05:41`
 
 ## Verwant
-[[Insulin resistance]], [[Tongue scraping]], [[Stem cell]], [[Hygiene hypothesis]], [[Sunlight]], [[Healthspan]], [[Telomere]], [[Nitric oxide]], [[Mouth taping]], [[Nasal breathing]], [[Nitrate]], [[Beetroot]], [[Hormone replacement therapy]], [[Mitochondria]], [[Glycation]]
+[[Insulin resistance]], [[Glycation]], [[Healthspan]], [[Fluoride]], [[Mouthwash]], [[Nasal breathing]], [[Mitochondria]], [[Stem cell]], [[Alzheimer's disease]], [[Erectile dysfunction]], [[Telomere]], [[Hormone replacement therapy]], [[Nitrate]], [[Oral microbiome]], [[Pharmaceutical industry]]

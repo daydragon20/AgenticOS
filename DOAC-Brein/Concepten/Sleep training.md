@@ -16,4 +16,4 @@ afleveringen: 1
 - De amygdala hoort de eerste één tot drie levensjaren rustig te blijven; scheiding van moeder en baby (daycare, slaaptraining, laten huilen) activeert hem te vroeg, waarna hij groot en overactief wordt en later uitgeput raakt en blijvend uitvalt. ⚠️ — [[0446 - Child Attachment Expert Hidden Dangers Of Daycare, It Might Be Causing Fu]] `02:41`
 
 ## Verwant
-[[Parenting]], [[Hippocampus]], [[ACE]], [[Stimulant medication]], [[Performance pressure]], [[Self-awareness]], [[Divorce]], [[Primary attachment figure]], [[Attachment]], [[Broken record technique]], [[Fight or flight]], [[Emotional regulation]], [[Trauma]], [[Amygdala]], [[Fatherhood]]
+[[Attachment]], [[Fight or flight]], [[Emotional regulation]], [[Fatherhood]], [[Broken record technique]], [[Divorce]], [[ADHD]], [[Performance pressure]], [[Values]], [[Cortisol]], [[Parent guidance]], [[Primary attachment figure]], [[Stimulant medication]], [[ACE]], [[Self-awareness]]

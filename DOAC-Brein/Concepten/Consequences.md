@@ -21,4 +21,4 @@ afleveringen: 2
 - Steven spiegelt zichzelf: een vriend zei dat hij miljonair of crimineel zou worden. Wanhoop om te slagen kan je over morele grenzen duwen; ondernemerschap is vaak zelfstraf en komt vaak voort uit een onvervulde behoefte (ouder die onvoldoende liefde gaf, gepest worden). — [[0458 - Corrupt Police Officer I Arrested Drug Dealers, Then Sold Their Drugs! Th]] `1:31:05`
 
 ## Verwant
-[[Motivation]], [[Parenting]], [[Self-discipline]], [[Discipline]], [[Mental toughness]], [[Social comparison]], [[Personal branding]], [[Confidence]], [[Cognitive training]], [[Relationships]], [[Emotional regulation]], [[Impulse control]], [[Reputation]], [[Projection]], [[Aging]]
+[[Motivation]], [[Social comparison]], [[Emotional regulation]], [[Resilience]], [[Regret]], [[Personal branding]], [[Karma]], [[Relationships]], [[Confidence]], [[Identity]], [[Cognitive training]], [[Attention]], [[Mental toughness]], [[Family]], [[Mental health]]

@@ -15,4 +15,4 @@ afleveringen: 1
 - Meteoorregens kijken met je kinderen en de hond onder een donkere hemel is voor hem een van de mooiste vaderervaringen en wekt het idee dat sterren een bestemming zijn. — [[0493 - Eric Weinstein (Ex-Harvard Physicist) The Collapse Has Already Started! J]] `02:21:53`
 
 ## Verwant
-[[Covert influence operation]], [[Career]], [[Epstein]], [[Restricted data]], [[Elon Musk]], [[Optimization]], [[Hybrid warfare]], [[Meaning in life]], [[Lagrangian]], [[Creativiteit]], [[Artificial intelligence]], [[AI complementarity]], [[Extra dimensions]], [[Negotiation]], [[Large language model]]
+[[Restricted data]], [[Optimization]], [[Meaning in life]], [[Creativity]], [[Physics]], [[Covert influence operation]], [[Career]], [[Hybrid warfare]], [[Family]], [[Artificial intelligence]], [[Lagrangian]], [[AI complementarity]], [[Legacy]], [[Proximate versus ultimate]], [[Peer review]]

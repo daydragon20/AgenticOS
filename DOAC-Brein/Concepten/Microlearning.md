@@ -19,4 +19,4 @@ afleveringen: 1
 - **Micro-leren van 15 minuten**: Kies een onderwerp dat ertoe doet (taal, filosofie, geschiedenis, AI) → Vervang 15 minuten scrollen per dag hierdoor → Bouw op volgens 1% groei per dag — [[0546 - Tony Robbins No One Is Ready For What's Coming! Why The Next Decade Will]] `43:43`
 
 ## Verwant
-[[Compound interest]], [[Asymmetric risk-reward]], [[Hunger]], [[Meaning]], [[Ray Dalio]], [[Habituation]], [[Discipline]], [[Mission]], [[Significance]], [[Diversification]], [[Reskilling]], [[Fulfillment]], [[Strategy story state]], [[Leadership]], [[Journaling]]
+[[Hunger]], [[Resilience]], [[Seasons of life]], [[Private equity]], [[Ray Dalio]], [[Hiring]], [[Learning]], [[Cold exposure]], [[Commitment]], [[Six human needs]], [[Significance]], [[Mission]], [[Creativity]], [[Strategy story state]], [[Spaced repetition]]

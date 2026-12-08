@@ -13,4 +13,4 @@ afleveringen: 1
 - De VS grijpt tankers van de Russische 'schaduwvloot' en breidt zijn controle over zeestraten uit via verdragen (Indonesië voor Malakka, Marokko voor Gibraltar). Dat leidt tot botsing met Rusland; de gast beschouwt het als al een daad van oorlog. ⚠️ — [[0578 - WW3 Expert This Could Trigger Global Starvation]] `58:00`
 
 ## Verwant
-[[Draft]], [[Community resilience]], [[Fertilizer]], [[Shock and awe]], [[Hermetic philosophy]], [[Mosaic defense]], [[War of attrition]], [[Bronze Age collapse]], [[Digital currency]], [[Geopolitics]], [[Monroe Doctrine]], [[National Defense Strategy]], [[Choke point]], [[Petrodollar]], [[Plato's cave]]
+[[War of attrition]], [[Game theory]], [[Hermetic philosophy]], [[Community resilience]], [[Choke point]], [[Geopolitics]], [[Reserve currency]], [[Draft]], [[Surveillance state]], [[Plato's cave]], [[Empire cycle]], [[National Defense Strategy]], [[Shock and awe]], [[Digital currency]], [[Mosaic defense]]

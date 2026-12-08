@@ -196,4 +196,4 @@ afleveringen: 35
 - **Trauma-erkenning in vijf minuten (Kaiser-experiment)**: Neem de patiënt of persoon die een traumageschiedenis heeft tijdens een normaal consult apart. → Zeg dat je hebt gezien wat er is gebeurd (bijvoorbeeld misbruik) en dat het je spijt. → Zeg dat het nooit had mogen gebeuren en dat de persoon beschermd had moeten worden. → Vraag of de persoon erover wil praten; ongeveer 60 procent wil, gemiddeld vijf minuten. → Bied doorverwijzing naar een therapeut aan; die groep verbeterde nog meer. — [[0082 - Johann Hari - Everything You Think You Know About Meaning & Happiness Is]] `57:03`
 
 ## Verwant
-[[Resilience]], [[Therapy]], [[Authenticity]], [[Parenting]], [[Relationships]], [[Happiness]], [[Purpose]], [[Social media]], [[Grief]], [[Anxiety]], [[Addiction]], [[Depression]], [[Identity]], [[Leadership]], [[Empathy]]
+[[Resilience]], [[Therapy]], [[Relationships]], [[Authenticity]], [[Parenting]], [[Happiness]], [[Social media]], [[Purpose]], [[Grief]], [[Anxiety]], [[Depression]], [[Addiction]], [[Identity]], [[Mental health]], [[Empathy]]

@@ -12,7 +12,7 @@ concepten:
   - "[[Apraxia of speech]]"
   - "[[Hypothyroidism]]"
   - "[[Racism]]"
-  - "[[Impostor syndrome]]"
+  - "[[Imposter syndrome]]"
   - "[[Anxiety]]"
   - "[[Domestic violence]]"
   - "[[Gambling]]"
@@ -50,12 +50,12 @@ Chris Kamara vertelt over een moeilijke jeugd (armoede, gokkende vader, racisme,
 - De onderactieve schildklier maakt hem emotioneler dan vroeger; dingen waar hij vroeger niet mee zat raken hem nu wel. `28:18` — [[Hypothyroidism]]
 - Hij negeerde klachten tijdens de lockdown en wachtte ongeveer een jaar tot 20 maanden voor hij werd gediagnosticeerd; negeren noemt hij het slechtste dat je kunt doen. `29:51` — [[Hypothyroidism]]
 - Nadat de schildklier met thyroxine was gestabiliseerd bleef de spraak onveranderd; pas na hersenscan, DAT-scan en een specialist kwam de diagnose apraxia of speech, na uitsluiting van Parkinson en beroerte. `31:25` — [[Apraxia of speech]], [[Hypothyroidism]]
-- Zijn therapeut drong aan dat hij het publiekelijk moest vertellen omdat kijkers dachten dat hij dronken was of een beroerte had gehad; Kamara wilde liever stoppen dan het zeggen, tot hij het bij een vriend en daarna op tv vertelde. `34:03` — [[Vulnerability]], [[Impostor syndrome]]
+- Zijn therapeut drong aan dat hij het publiekelijk moest vertellen omdat kijkers dachten dat hij dronken was of een beroerte had gehad; Kamara wilde liever stoppen dan het zeggen, tot hij het bij een vriend en daarna op tv vertelde. `34:03` — [[Vulnerability]], [[Imposter syndrome]]
 - Apraxia voelt als iemand die zijn stem overneemt; de boodschap van brein naar mond is soms traag en soms komen er andere woorden uit dan bedoeld. `36:08` — [[Apraxia of speech]]
 - Hij wilde alles opgeven, maar zenders hielden aan dat het er niet toe deed; hij is daarna drukker dan ooit. `37:10` — [[Career change]]
 - Zijn omgeving merkte het lang, maar hij wuifde vragen van vrouw, zonen en collega Jeff weg met 'ik ben prima'; mensen die je kennen laat je niet voor de gek houden. `35:07` — [[Marriage]]
-- Hij voelt zich een fraude omdat hij op tv niet meer de oude is en alleen nog 'getolereerd' wordt; buiten het scherm is zijn leven perfect met kleinkinderen en familie. `46:08` — [[Impostor syndrome]]
-- De host stelt dat zijn angst niet logisch is en dat hij nu op een andere manier dient, door openlijk over zijn aandoening te praten en zo anderen met zelftwijfel te helpen. `48:41` — [[Vulnerability]], [[Impostor syndrome]]
+- Hij voelt zich een fraude omdat hij op tv niet meer de oude is en alleen nog 'getolereerd' wordt; buiten het scherm is zijn leven perfect met kleinkinderen en familie. `46:08` — [[Imposter syndrome]]
+- De host stelt dat zijn angst niet logisch is en dat hij nu op een andere manier dient, door openlijk over zijn aandoening te praten en zo anderen met zelftwijfel te helpen. `48:41` — [[Vulnerability]], [[Imposter syndrome]]
 - Een jonge youtuber vertelde Kamara dat hij een icoon en trailblazer is voor zwarte mensen omdat hij op Sky Sports presenteerde toen er geen zwarte gezichten waren. `49:42` — [[Racism]]
 - Zijn tv-doorbraak was deels toeval: hij was pundit bij Sky, een collega zat vast op de snelweg en hij deed zes uur live tv; daarna werd hij de vaste inval. `54:55` — [[Luck]], [[Career change]]
 - Hij liet zich als verslaggever op trainingen van Premier League-teams toe en bewerkte de items zelf (soms zes tot zeven uur voor vier minuten) zodat niemand kon zeggen dat hij alleen op zijn naam teerde. `56:26` — [[Work ethic]]
@@ -148,7 +148,7 @@ Chris Kamara vertelt over een moeilijke jeugd (armoede, gokkende vader, racisme,
 > Every day I wake up, am I going to be able to talk today
 
 ## Concepten
-[[Apraxia of speech]], [[Hypothyroidism]], [[Racism]], [[Impostor syndrome]], [[Anxiety]], [[Domestic violence]], [[Gambling]], [[Resilience]], [[Work ethic]], [[Luck]], [[Marriage]], [[Parenting]], [[Vulnerability]], [[Grief]], [[Rehabilitation]], [[Career change]]
+[[Apraxia of speech]], [[Hypothyroidism]], [[Racism]], [[Imposter syndrome]], [[Anxiety]], [[Domestic violence]], [[Gambling]], [[Resilience]], [[Work ethic]], [[Luck]], [[Marriage]], [[Parenting]], [[Vulnerability]], [[Grief]], [[Rehabilitation]], [[Career change]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Kind eigen wil laten volgen]] *(4 afl.)*

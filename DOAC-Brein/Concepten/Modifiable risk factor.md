@@ -14,4 +14,4 @@ afleveringen: 1
 - Een modificeerbare risicofactor is iets dat je kunt veranderen en dat het levenstraject aantoonbaar beïnvloedt, zoals bloedarmoede: meer zuurstof vervoeren maakt je veerkrachtiger bij alle andere aandoeningen. — [[0225 - The Man Who Predicts How Long You Have Left To Live (To The Nearest Month]] `40:17`
 
 ## Verwant
-[[Catecholamine]], [[Methylfolate]], [[Homocysteine]], [[Methylation]], [[Insulin resistance]], [[Superhuman protocol]], [[MTHFR]], [[Hypoxia]], [[Grounding]], [[Mortality science]], [[Fasting]], [[Emotional regulation]], [[Triglycerides]], [[Comfort]], [[ADHD]]
+[[Emotional regulation]], [[Vitamin B12]], [[COMT]], [[Superhuman protocol]], [[Breathwork]], [[Cold exposure]], [[Catecholamine]], [[Grounding]], [[ADHD]], [[Oxygen therapy]], [[Mortality science]], [[Cortisol]], [[Homocysteine]], [[Fasting]], [[Serotonin]]

@@ -24,4 +24,4 @@ afleveringen: 2
 - Lie detectors die echt werken zijn een voorbeeld van wat superintelligentie kan uitvinden: goed als ze gebruikt worden op de machtigen, gevaarlijk (totalitarisme) als de machtigen ze gebruiken op iedereen. — [[0597 - Will AI Take Your Job Before 2030 OpenAI Whistleblower's Warning!]] `1:29:01`
 
 ## Verwant
-[[AI alignment]], [[AI regulation]], [[Superintelligence]], [[Race dynamics]], [[Sycophancy]], [[Precautionary principle]], [[Robotics]], [[Job automation]], [[AI therapy]], [[Public opinion]], [[Mirror life]], [[Cognitive bias]], [[LawZero]], [[CBRN risk]], [[Self-preservation]]
+[[Superintelligence]], [[Race dynamics]], [[AI regulation]], [[AI alignment]], [[LawZero]], [[CBRN risk]], [[Mirror life]], [[Public opinion]], [[Emotional attachment to AI]], [[AI therapy]], [[Liability insurance]], [[Human connection]], [[Sycophancy]], [[Chain of thought]], [[AI safety]]

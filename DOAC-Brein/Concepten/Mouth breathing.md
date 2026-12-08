@@ -29,4 +29,4 @@ afleveringen: 2
 - In een zesjarige studie onder 11.000 kinderen hadden kinderen met slaapgebonden ademhalingsproblemen 50-90% meer kans op ADHD-achtige symptomen; verklaring volgens Samson is minder zuurstof naar de hersenen. — [[0402 - The Functional Dentist New Research Linking Bleeding Gums & Cancer! If Yo]] `57:33`
 
 ## Verwant
-[[Sleep]], [[Respiratory sinus arrhythmia]], [[BOLT score]], [[CO2 tolerance]], [[Asthma]], [[Sympathetic nervous system]], [[Stress]], [[Parasympathetic nervous system]], [[Nitric oxide]], [[Sleep apnea]], [[Lung capacity]], [[Diaphragm]], [[Vagus nerve]], [[Nasal breathing]], [[Autoimmune disease]]
+[[Sleep]], [[Diaphragmatic breathing]], [[Vagus nerve]], [[CO2 tolerance]], [[Lung capacity]], [[Breathwork]], [[Autoimmune disease]], [[ADHD]], [[Nasal breathing]], [[Hyperventilation]], [[Indoor air quality]], [[Parasympathetic nervous system]], [[Email apnea]], [[Diabetes]], [[Industrial food]]

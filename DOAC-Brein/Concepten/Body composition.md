@@ -18,4 +18,4 @@ afleveringen: 2
 - Een patiënt kwam eigenlijk voor lage rugpijn omdat ze door pijn niet bovenop haar man kon tijdens seks; aanpassen van de oorzaak loste het op. Vrouwen hebben meer toestemming nodig om seks te willen en te genieten. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `1:20:04`
 
 ## Verwant
-[[Insulin resistance]], [[Hormone replacement therapy]], [[Protein]], [[Parenting]], [[Stress]], [[Discipline]], [[GLP-1 agonists]], [[Testosterone]], [[Anabolic resistance]], [[Ozempic]], [[Myosteatosis]], [[Burnout]], [[Muscle span]], [[Muscle-centric medicine]], [[Myokines]]
+[[Protein]], [[Hormone replacement therapy]], [[Insulin resistance]], [[Hypertrophy]], [[Anabolic resistance]], [[Myokines]], [[Muscle span]], [[Mindset]], [[Dopamine]], [[Ozempic]], [[Skeletal muscle]], [[Glucose]], [[Standards]], [[Obesity]], [[Muscle-centric medicine]]

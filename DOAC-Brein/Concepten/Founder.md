@@ -19,4 +19,4 @@ afleveringen: 1
 - Doordat de deal wegviel zat WeWork vast aan leaseverplichtingen en moest het naar de beurs voordat het klaar was; systemen konden niet laten zien welk gebouw winstgevend was, en SOX-compliance was niet op orde. — [[0619 - Adam Neumann The Real Story Behind WeWork and a $4 Billion Cab Ride]] `1:46:15`
 
 ## Verwant
-[[Mission]], [[Self-forgiveness]], [[Leadership]], [[Personal growth]], [[Partner choice]], [[Success]], [[Paper wall]], [[Childhood trauma]], [[Venture capital]], [[Belief]], [[Digital detox]], [[First principles]], [[Ego]], [[Hard work]], [[Unit economics]]
+[[Resilience]], [[Childhood trauma]], [[Paper wall]], [[Mission]], [[Spirituality]], [[Unit economics]], [[First principles]], [[Digital detox]], [[Partner choice]], [[Investor]], [[Venture capital]], [[Success]], [[Self-forgiveness]], [[Personal growth]], [[Leadership]]

@@ -24,4 +24,4 @@ afleveringen: 1
 - **Blueprint basisprincipe (meet, ingrijp, meet opnieuw)**: Meet baseline: fitness, bloedwaarden, biologische leeftijd, hersenen, slaap → Grijp in met de beste wetenschappelijk onderbouwde interventies → Meet opnieuw en pas dosering aan op de data → Houd een vaste dag aan: 100% slaap, perfecte voeding (Kate: 1.700 kcal), meer dan 60 supplementen, cardio en kracht per week — [[0297 - The Anti-Ageing Expert I Have The Erection Of An 18 Year Old!, This Food]] `1:10:03`
 
 ## Verwant
-[[Parenting]], [[Psychedelics]], [[Self-deception]], [[Discipline]], [[Air quality]], [[Polyphenol]], [[Biological age]], [[VO2 max]], [[Follistatin]], [[Social norms]], [[Nocturnal erection]], [[People pleasing]], [[Heart rate variability]], [[Superintelligence]], [[Extra virgin olive oil]]
+[[Superintelligence]], [[VO2 max]], [[Blueprint]], [[Nocturnal erection]], [[NAD]], [[Gene therapy]], [[Extra virgin olive oil]], [[Social norms]], [[Follistatin]], [[Priming]], [[Air quality]], [[Oxidized LDL]], [[Parenting]], [[People pleasing]], [[Hair loss]]

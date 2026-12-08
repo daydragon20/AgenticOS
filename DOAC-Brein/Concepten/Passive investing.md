@@ -16,4 +16,4 @@ afleveringen: 1
 - Passief beleggen is volgens Wood wat een machine kan: wie gewoon een benchmark volgt, kan vervangen worden. Om een plek in de nieuwe wereld te verdienen moet je meer waarde toevoegen dan een machine, bijvoorbeeld met origineel onderzoek. ⚠️ — [[0479 - World's No.1 Investing Expert The Big Shift Is Coming And This Investment]] `26:34`
 
 ## Verwant
-[[Career]], [[Conviction]], [[Leadership]], [[Tariffs]], [[ETF]], [[Gene editing]], [[Convergence]], [[Productivity]], [[Disruptive innovation]], [[Asset class]], [[Mentor]], [[Initiative]], [[Dollar-cost averaging]], [[Artificial intelligence]], [[Wright's Law]]
+[[Disruptive innovation]], [[Vibe coding]], [[Tariff]], [[Bitcoin]], [[Productivity]], [[Dollar cost averaging]], [[Initiative]], [[Career]], [[Artificial intelligence]], [[Innovation platform]], [[ETF]], [[Demographics]], [[Humanoid robot]], [[Real GDP growth]], [[Asset class]]

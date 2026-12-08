@@ -15,4 +15,4 @@ afleveringen: 1
 - Harry Truman (introvert, slechte spreker) won in 1944 de nominatie door in een gekoelde kelder één-op-één gesprekken te voeren in plaats van op het podium te strijden: creeer ruimtes waar je sociale sterkte werkt. — [[0414 - The Body Language Expert Stop Using This, It’s Making People Dislike You,]] `2:34:48`
 
 ## Verwant
-[[Conversation]], [[First impression]], [[Attraction]], [[Affect labeling]], [[Warmth and competence]], [[Ambiversion]], [[Self-narrative]], [[Career]], [[Stress]], [[Habit]], [[Introversion]], [[Lie detection]], [[Public speaking]], [[Levels of intimacy]], [[Loneliness]]
+[[Fight or flight]], [[Emotional contagion]], [[Microexpression]], [[Body language]], [[Personal branding]], [[Hand gestures]], [[Intuition]], [[Habit]], [[Mindset]], [[Ambivalent relationship]], [[Loneliness]], [[Cue cycle]], [[Dating]], [[Proxemics]], [[Attraction]]

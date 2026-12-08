@@ -21,4 +21,4 @@ afleveringen: 2
 - China kocht minder olie (5 miljoen vaten per dag minder) na de top; dat vergrootte de druk van een mogelijke economische crisis. ⚠️ — [[0600 - URGENT UPDATE - Iran War Expert 70% Chance US Sends Troops To Iran THIS W]] `49:29`
 
 ## Verwant
-[[Escalation trap]], [[Strait of Hormuz]], [[Balance of power]], [[Ground war]], [[Inflation]], [[Decapitation strategy]], [[Horizontal escalation]], [[Air campaign]], [[Nuclear Non-Proliferation Treaty]], [[Sunk cost]], [[Polarization]], [[Legitimacy shock cycle]], [[Rally around the flag]], [[Nuclear deterrence]], [[Diplomatic spoiler]]
+[[Balance of power]], [[Escalation trap]], [[Strait of Hormuz]], [[Inflation]], [[Decapitation strategy]], [[Diplomatic spoiler]], [[Nuclear deterrence]], [[Ground war]], [[Nuclear enrichment]], [[Multipolarity]], [[Legitimacy shock cycle]], [[Air campaign]], [[Security guarantor]], [[NATO]], [[Nuclear Non-Proliferation Treaty]]

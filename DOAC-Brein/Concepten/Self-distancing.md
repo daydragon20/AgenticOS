@@ -19,4 +19,4 @@ afleveringen: 1
 - **Drie stappen om met spijt om te gaan (inward, outward, forward)**: Inward: behandel jezelf met vriendelijkheid in plaats van minachting; zie je misstap als menselijk en als één moment. → Outward: schrijf of vertel over je spijt; zet het vage gevoel om in concrete woorden. → Forward: trek een les; neem afstand (derde persoon, jezelf over tien jaar, 'wat zou ik mijn beste vriend adviseren?'). — [[0130 - The Real Trick To Long Term Motivation Daniel Pink]] `1:02:56`
 
 ## Verwant
-[[Birth lottery]], [[Mimicry]], [[Counterfactual thinking]], [[Pitching]], [[Bias for action]], [[Leadership]], [[Persistence]], [[Social connection]], [[Social comparison]], [[Purpose]], [[Perspective taking]], [[Interrogative self-talk]], [[Chronotype]], [[If-then reward]], [[Storytelling]]
+[[Social comparison]], [[Storytelling]], [[Regret]], [[Bias for action]], [[Mastery]], [[Counterfactual thinking]], [[Chronotype]], [[Pitching]], [[Creativity]], [[Social connection]], [[Mimicry]], [[Choice architecture]], [[Intrinsic motivation]], [[Persistence]], [[Birth lottery]]

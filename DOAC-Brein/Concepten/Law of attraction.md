@@ -20,4 +20,4 @@ afleveringen: 3
 - Faith healers en de Law of Attraction werken met dezelfde valstrik: als het mislukt, is het jouw gebrek aan geloof. Het systeem wordt vrijgepleit en alle schuld ligt bij het individu. — [[0212 - Derren Brown UNLOCK The Secret Power Of Your Mind!]] `27:35`
 
 ## Verwant
-[[Meaning]], [[Introversion]], [[Authenticity]], [[Gratitude]], [[Psychedelics]], [[Inflation]], [[Psilocybin]], [[Purpose]], [[Ibogaine]], [[Work-life balance]], [[Scaling]], [[Risk and return]], [[Visualization]], [[Rejuvenation]], [[Positive thinking]]
+[[Gratitude]], [[Introversion]], [[Authenticity]], [[Meaning]], [[Nature]], [[Visualization]], [[Longevity]], [[Bitcoin]], [[Inflation]], [[Personal responsibility]], [[Work-life balance]], [[Community]], [[Self-knowledge]], [[Spirituality]], [[Rejuvenation]]

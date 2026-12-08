@@ -22,4 +22,4 @@ afleveringen: 2
 - **Afspraken met China via chiptoezicht**: Begin met gesprekken met de top van China → Plaats waarnemers waar de chips gemaakt worden (Taiwan) → Monitor waar chips naartoe gaan en waarvoor ze gebruikt worden → Sluit smokkelroutes voor geavanceerde chips — [[0637 - He Turned Down $200 Million To Warn You They Hid The 60-Page AI Report!]] `27:37`
 
 ## Verwant
-[[AI alignment]], [[Recursive self-improvement]], [[Existential risk]], [[Reward hacking]], [[Superintelligence]], [[Distillation]], [[Political engagement]], [[AI race]], [[Power seeking]], [[Autonomous weapons]], [[Transhumanism]], [[Agent collusion]], [[Universal basic income]], [[Interpretability]], [[AI agent]]
+[[Superintelligence]], [[Distillation]], [[Existential risk]], [[Recursive self-improvement]], [[Reward hacking]], [[AI alignment]], [[Deception]], [[Mutually assured destruction]], [[Universal basic income]], [[Agent collusion]], [[Political engagement]], [[Taste]], [[Humanoid robot]], [[AI race]], [[Transhumanism]]

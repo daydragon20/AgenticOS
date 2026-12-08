@@ -15,7 +15,7 @@ concepten:
   - "[[Anxiety]]"
   - "[[Panic attack]]"
   - "[[Therapy]]"
-  - "[[Impostor syndrome]]"
+  - "[[Imposter syndrome]]"
   - "[[Compartmentalization]]"
   - "[[Authenticity]]"
   - "[[Longevity]]"
@@ -60,7 +60,7 @@ Rita Ora vertelt hoe de vluchtelingenachtergrond van haar ouders haar een extrem
 - Op haar 18e twijfelde ze niet aan machtige mensen omdat zij zich de kleinste voelde; ze zegt dat je experts, ook grote namen, mag bevragen omdat ze niet altijd gelijk hebben over jouw verhaal. `34:28` — [[Authority]]
 - Duurzaam succes komt uit het juiste team (dezelfde sinds haar 16e), consistentie, offers en het doen van het huiswerk, zoals een genre echt leren voordat je het maakt. `36:32` — [[Longevity]], [[Consistency]], [[Sacrifice]]
 - Ze gelooft in de 10.000-uurstheorie voor meesterschap. `38:06` ⚠️ *betwist* — [[Craft]]
-- Ze is 'autopilot-zelfverzekerd': ze maskeert twijfel perfect terwijl ze van binnen steeds denkt 'is dit goed genoeg'. Imposter syndrome heeft ze 'intens', maar ze stuurt waar de gedachten leven. `39:08` — [[Impostor syndrome]]
+- Ze is 'autopilot-zelfverzekerd': ze maskeert twijfel perfect terwijl ze van binnen steeds denkt 'is dit goed genoeg'. Imposter syndrome heeft ze 'intens', maar ze stuurt waar de gedachten leven. `39:08` — [[Imposter syndrome]]
 - In haar 20s na haar eerste nummer 1-album raakte ze de contact met vrienden en familie kwijt; ze zocht liefde op de verkeerde plekken, at slecht en dronk. Wakker worden in stilte voelde niet goed. `42:14` — [[Anxiety]]
 - Haar eerste paniekaanval kreeg ze op 25 vlak voor ze Prins Charles ontmoette; ze zong daarna met een foute tekst. Ze leerde in therapie dat paniek ontstaat uit angst voor paniek. `44:52` — [[Panic attack]], [[Therapy]]
 - Ze vertrouwt mensen snel, tot een fout, maar wil nu bewijs voor beloftes in het werk; teleurstellingen leerden haar niets meer te vragen. Door vertrouwen kreeg ze wel duurzame relaties. `48:04` — [[Trust]]
@@ -153,7 +153,7 @@ Rita Ora vertelt hoe de vluchtelingenachtergrond van haar ouders haar een extrem
 - Klara and the Sun
 
 ## Concepten
-[[Resilience]], [[Fear of loss]], [[Work ethic]], [[Anxiety]], [[Panic attack]], [[Therapy]], [[Impostor syndrome]], [[Compartmentalization]], [[Authenticity]], [[Longevity]], [[Ownership]], [[Authority]], [[Craft]], [[Consistency]], [[Sacrifice]], [[Attachment style]], [[Exercise]], [[Meditation]], [[Fasting]], [[Media]], [[Grief]], [[Immigrant mindset]], [[Trust]], [[Creativity]]
+[[Resilience]], [[Fear of loss]], [[Work ethic]], [[Anxiety]], [[Panic attack]], [[Therapy]], [[Imposter syndrome]], [[Compartmentalization]], [[Authenticity]], [[Longevity]], [[Ownership]], [[Authority]], [[Craft]], [[Consistency]], [[Sacrifice]], [[Attachment style]], [[Exercise]], [[Meditation]], [[Fasting]], [[Media]], [[Grief]], [[Immigrant mindset]], [[Trust]], [[Creativity]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Redenen om in therapie te gaan]] *(8 afl.)*

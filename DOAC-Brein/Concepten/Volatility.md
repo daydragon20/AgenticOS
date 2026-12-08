@@ -17,4 +17,4 @@ afleveringen: 1
 - Een beurscrash is normaal en onvoorspelbaar; wie in paniek verkoopt verliest. Houd vast en koop zelfs bij, want je koopt dan aandelen in de uitverkoop. — [[0545 - Passive Income Expert Buying A House Makes You Poorer Than Renting! Crypt]] `48:12`
 
 ## Verwant
-[[Compound interest]], [[Investor psychology]], [[Financial independence]], [[Self-cleansing]], [[Interest rate]], [[Bond]], [[Divorce]], [[Index fund]], [[Asset allocation]], [[Cap-weighted index]], [[4% rule]], [[Financial advisor]], [[F you money]], [[Mortgage]], [[Tyranny of must-haves]]
+[[Cap-weighted index]], [[Tax-advantaged account]], [[Speculation]], [[Bitcoin]], [[Mortgage]], [[Debt]], [[Investor psychology]], [[Divorce]], [[Opportunity cost]], [[Self-cleansing]], [[Compound interest]], [[Interest rate]], [[Asset allocation]], [[Bond]], [[Happiness]]

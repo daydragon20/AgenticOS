@@ -32,4 +32,4 @@ afleveringen: 6
 - **Collins' portefeuille**: Ongeveer 80% total stock market index fund → Ongeveer 15% total bond market fund → Ongeveer 5% geldmarktfonds → Een kleine buffer op de betaalrekening — [[0545 - Passive Income Expert Buying A House Makes You Poorer Than Renting! Crypt]] `1:42:10`
 
 ## Verwant
-[[Compound interest]], [[Leverage]], [[Debt]], [[Index fund]], [[Artificial intelligence]], [[Bitcoin]], [[Happiness]], [[Risk]], [[Prenuptial agreement]], [[Mortgage]], [[Cryptocurrency]], [[Inflation]], [[Meaning]], [[Goal setting]], [[Entrepreneurship]]
+[[Compound interest]], [[Debt]], [[Leverage]], [[Index fund]], [[Bitcoin]], [[Artificial intelligence]], [[Happiness]], [[Risk]], [[Mortgage]], [[Prenuptial agreement]], [[Speculation]], [[Inflation]], [[Entrepreneurship]], [[Cryptocurrency]], [[Goal setting]]

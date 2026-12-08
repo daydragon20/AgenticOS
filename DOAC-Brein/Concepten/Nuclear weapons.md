@@ -28,4 +28,4 @@ afleveringen: 5
 - Hij verwacht dat Poetin een tactisch kernwapen zou kunnen gebruiken als engineeringtool of test, omdat Rusland ontzag voor kernwapens heeft verloren door ze voor brandbestrijding te gebruiken. ⚠️ — [[0623 - Are We Living In A Managed Reality The Truth About AI, Iran & Human Extin]] `1:46:39`
 
 ## Verwant
-[[Artificial intelligence]], [[Parenting]], [[Career]], [[Geopolitics]], [[Family]], [[Peer review]], [[Capitalism]], [[Universal basic income]], [[Motivation]], [[Lying]], [[Trust]], [[Perception]], [[SADRAT]], [[Messaging and narrative]], [[Perspective]]
+[[Artificial intelligence]], [[Geopolitics]], [[Career]], [[Family]], [[Parenting]], [[Peer review]], [[Universal basic income]], [[Capitalism]], [[Active listening]], [[Motivation]], [[Customer lifetime value]], [[Public, private and secret life]], [[Intuition]], [[Fear]], [[Marketing]]

@@ -25,7 +25,7 @@ concepten:
   - "[[Inflammation]]"
   - "[[Visceral fat]]"
   - "[[Protein intake]]"
-  - "[[GLP-1 agonists]]"
+  - "[[GLP-1 agonist]]"
   - "[[Time-restricted eating]]"
   - "[[Intermittent fasting]]"
   - "[[Circadian rhythm]]"
@@ -34,7 +34,7 @@ concepten:
   - "[[Low energy availability]]"
   - "[[Creatine]]"
   - "[[Vitamin D]]"
-  - "[[Endocrine disruptors]]"
+  - "[[Endocrine disruptor]]"
   - "[[Gut microbiome]]"
   - "[[Mobility]]"
   - "[[Dementia]]"
@@ -106,8 +106,8 @@ Vrouwen trainen en eten met adviezen die op mannen zijn gebaseerd. De experts pl
 - Hoge-intensiteitswerk produceert lactaat, een voorkeursbrandstof voor hart en hersenen; vrouwen hebben minder glycolytische (lactaatproducerende) vezels en verliezen die met de leeftijd, en brein-glucosemetabolisme verandert in de overgang, wat mogelijk met dementierisico samenhangt. `1:18:27` ⚠️ *betwist* — [[Dementia]], [[HIIT]]
 - Zorgen voor een ouder met dementie verhoogt het eigen risico met 60% (los van genetica, door stress) en vrouwen zijn vaker mantelzorger en tegelijk werkend. `1:21:34` ⚠️ *betwist* — [[Dementia]]
 - Je kunt niet uit een slecht dieet trainen: 100 calorieën per mijl hardlopen versus drie Thin Mints met 180 calorieën; ook bij elite-atleten telt de samenstelling van de voeding en suikerrijke gels kunnen de darmflora verstoren. `1:25:09` — [[Gut microbiome]]
-- GLP-1-medicijnen verbranden geen vet maar verlagen eetlust, waardoor spier verloren kan gaan; zonder begeleiding, eiwit en krachttraining is spier- en botverlies een risico. Voor sommigen (PCOS, ernstige insulineresistentie, vruchtbaarheidstijdlijn) zijn ze een revolutie. `1:27:14` — [[GLP-1 agonists]], [[Muscle mass]]
-- In de kliniek van een van de artsen is een GLP-1-consult een uur met risico's, eiwit, verplichte krachttraining en botdichtheidscontrole; ze stopt het recept als er te veel spier verloren gaat (10% als aanvaardbare grens). `1:31:20` ⚠️ *betwist* — [[GLP-1 agonists]], [[Muscle mass]]
+- GLP-1-medicijnen verbranden geen vet maar verlagen eetlust, waardoor spier verloren kan gaan; zonder begeleiding, eiwit en krachttraining is spier- en botverlies een risico. Voor sommigen (PCOS, ernstige insulineresistentie, vruchtbaarheidstijdlijn) zijn ze een revolutie. `1:27:14` — [[GLP-1 agonist]], [[Muscle mass]]
+- In de kliniek van een van de artsen is een GLP-1-consult een uur met risico's, eiwit, verplichte krachttraining en botdichtheidscontrole; ze stopt het recept als er te veel spier verloren gaat (10% als aanvaardbare grens). `1:31:20` ⚠️ *betwist* — [[GLP-1 agonist]], [[Muscle mass]]
 - Visceraal vet is een apart orgaan met andere drivers en ontstekingsstoffen; heup- en dijvet is bij premenopauzale vrouwen beschermend; visceraal vet kan niet liposuctie-afgezogen worden en zorgt voor een negatieve lus met leverdisfunctie en insulineresistentie. `1:34:28` — [[Visceral fat]], [[Insulin resistance]]
 - Ultrabewerkt voedsel (60% van het Amerikaanse dieet) is overwegend ontstekingsbevorderend; vezels, planten, fruit en groenten voeden het microbioom en verlagen ontsteking; dierlijk vlees heeft geen vezels en een carnivore dieet is niet microbioomvriendelijk. `1:36:34` — [[Inflammation]], [[Gut microbiome]]
 - Rood vlees in kleine hoeveelheden en mager is ongeveer neutraal; elke dag is waarschijnlijk ontstekingsbevorderend. Een studie suggereert dat elke portie plantaardig eiwit boven dierlijk de kans op regelmatige ovulatie vergroot, maar dat is vermengd met de rest van het eetpatroon. `1:37:06` ⚠️ *betwist* — [[Inflammation]], [[Protein intake]]
@@ -130,8 +130,8 @@ Vrouwen trainen en eten met adviezen die op mannen zijn gebaseerd. De experts pl
 - Foliumzuur is de enige bewezen supplement tegen neuralebuisdefecten; ook vitamine D, omega-3, magnesium en voor infertiliteit co-enzym Q10 (eikwaliteit, mitochondriën) worden genoemd. De eicel stuurt de eerste drie dagen van de embryo-ontwikkeling. `2:05:05` — [[Vitamin D]], [[Fertility]]
 - NMN of NR (voorlopers) in plaats van NAD+-infusen omdat NAD+ intracellulair gemaakt moet worden; de spreker heeft data van intracellulaire NAD-niveaus maar geen bewijs dat het het leven verlengt. `2:08:15` ⚠️ *betwist* — [[NAD+]]
 - Collageen telt niet als eiwit voor spieropbouw; type 2 collageen dempt mogelijk gewrichtspijn maar herstelt geen kraakbeen. `2:09:48` ⚠️ *betwist* — [[Collagen]]
-- Toxines zijn hormoonverstorende chemicaliën, microplastics (kunnen fibrose in eierstokken geven) en gedragstoxines (alcohol, wiet, sigaretten); kleine veranderingen tellen samen op. `2:10:49` — [[Endocrine disruptors]]
-- Roken, chronische emotionele stress en BPA-blootstelling hangen samen met eerdere menopauze (BPA met lagere eicelvoorraad); soja kan BPA-effecten verminderen volgens een genoemde studie. `2:16:02` ⚠️ *betwist* — [[Endocrine disruptors]], [[Menopause]]
+- Toxines zijn hormoonverstorende chemicaliën, microplastics (kunnen fibrose in eierstokken geven) en gedragstoxines (alcohol, wiet, sigaretten); kleine veranderingen tellen samen op. `2:10:49` — [[Endocrine disruptor]]
+- Roken, chronische emotionele stress en BPA-blootstelling hangen samen met eerdere menopauze (BPA met lagere eicelvoorraad); soja kan BPA-effecten verminderen volgens een genoemde studie. `2:16:02` ⚠️ *betwist* — [[Endocrine disruptor]], [[Menopause]]
 - Slaap is het meest regeneratieve deel van de dag; oestrogeenverlies verstoort slaap, vaak met wakker worden rond 3:37 door glucosedaling; een slaaptekort geeft stress, ontsteking en insulineresistentie die overdag niet te compenseren zijn. `2:18:05` — [[Sleep]], [[Estrogen]]
 - Weinig slaap (3-4 uur) lijkt bij jonge mensen te kunnen, maar de cellen zijn niet in orde; met leeftijd en perimenopauze verdwijnt die veerkracht. `2:22:47` — [[Sleep]]
 - Melatonine in hoge doses (5-10 mg) kan het eigen systeem onderdrukken; een lage dosis (rond 1 mg, vaak kinderversie) en 30 minuten voor slapen is passender. `2:24:51` — [[Sleep]], [[Circadian rhythm]]
@@ -155,7 +155,7 @@ Vrouwen trainen en eten met adviezen die op mannen zijn gebaseerd. De experts pl
 - **Til zwaar volgens relatieve maat.** — Zwaar is relatief; zo prikkel je spier en bot. **Hoe:** Bepaal je eenrepetitiemaximum veilig en met goede vorm, werk met 70-80% daarvan en ongeveer vijf herhalingen tot bijna falen. `1:14:49` — [[Resistance training]]
 - **Pak de volgende zwaardere dumbbell als de huidige te licht voelt.** — Te veel herhalingen met lichte gewichten bouwt uithouding in plaats van spier. **Hoe:** Doe een paar sets met de lichtere en ga dan door naar de zwaardere. `1:15:51` — [[Resistance training]]
 - **Voor gewichtsverlies: til gewichten en eet voldoende.** — Je kunt een slecht dieet niet wegtrainen; spier beschermt de stofwisseling. **Hoe:** Denk herinrichting (recompositie) in plaats van gewicht; een lichte calorieverlaging aan het einde van de avond; kies samenstelling van voeding boven meer bewegen; laat alcohol als eerste weg. `1:25:09` — [[Resistance training]], [[Visceral fat]]
-- **Gebruik GLP-1-medicijnen alleen met begeleiding en krachttraining.** — De medicijnen remmen eetlust en kunnen spier en bot kosten. **Hoe:** Zorg voor genoeg eiwit, volg spier- en botmassa met scans en pas de dosis aan als je spier verliest. *(niet voor: Zonder toezicht en zonder training)* `1:31:20` — [[GLP-1 agonists]]
+- **Gebruik GLP-1-medicijnen alleen met begeleiding en krachttraining.** — De medicijnen remmen eetlust en kunnen spier en bot kosten. **Hoe:** Zorg voor genoeg eiwit, volg spier- en botmassa met scans en pas de dosis aan als je spier verliest. *(niet voor: Zonder toezicht en zonder training)* `1:31:20` — [[GLP-1 agonist]]
 - **Volg een 80/20- of 90/10-aanpak.** — Het is een optimalisatie, geen strikt regime; laat het in je leven passen. **Hoe:** 80% van de tijd goede voeding, circadiaan eten, krachttraining en slaap; 20% (of 10%) levensruimte zoals wijn of vakantie. `1:33:25` — [[Protein intake]], [[Circadian rhythm]]
 - **Eet planten- en vezelrijk en beperk ultrabewerkt voedsel.** — Verlaagt ontsteking en voedt het microbioom. **Hoe:** Veel fruit en groenten voor vezels, gezonde vetten (olijfolie, noten, avocado, zaden), diverse eiwitbronnen; rood vlees mager en niet dagelijks. `1:37:37` — [[Gut microbiome]], [[Inflammation]]
 - **Neem meer eiwit dan de RDA.** — RDA is een overlevingsdosis; meer eiwit herstelt spierkwaliteit en verlaagt frailty. **Hoe:** Ongeveer 1 gram per pond ideaal gewicht (circa 1,6 g/kg), verdeeld over de maaltijden. `1:41:16` — [[Protein intake]]
@@ -163,7 +163,7 @@ Vrouwen trainen en eten met adviezen die op mannen zijn gebaseerd. De experts pl
 - **Neem creatine, ook als vrouw.** — Ondersteunt cognitie, energie en herstel; vrouwen hebben lagere voorraad. **Hoe:** 3-5 gram per dag; sommige studies noemen 0,3 g per kg bij stress en vermoeidheid. `2:02:30` — [[Creatine]]
 - **Neem vitamine D als je een tekort hebt.** — Vaak tekort en belangrijk voor hormonen en vruchtbaarheid. **Hoe:** Tot ongeveer 4000 IU per dag veilig volgens de arts; laat testen. `2:04:04` — [[Vitamin D]]
 - **Neem bij een kinderwens foliumzuur.** — Bewezen tegen neuralebuisdefecten. **Hoe:** Foliumzuur als supplement; daarnaast vitamine D, omega-3, magnesium en eventueel co-enzym Q10 bij vruchtbaarheidsproblemen. *(voor: Vrouwen die zwanger willen worden)* `2:05:05` — [[Vitamin D]], [[Fertility]]
-- **Beperk blootstelling aan hormoonverstorende stoffen waar je kunt.** — Kleine blootstellingen tellen samen op. **Hoe:** Filter water (EWG-zipcode checken), vermijd antiaanbakpannen en plastic in de keuken, zet warm afhaaleten over in glas, weiger thermische bonnetjes of draag handschoenen, kies cosmetica en geuren met minder verstoorders. `2:11:52` — [[Endocrine disruptors]]
+- **Beperk blootstelling aan hormoonverstorende stoffen waar je kunt.** — Kleine blootstellingen tellen samen op. **Hoe:** Filter water (EWG-zipcode checken), vermijd antiaanbakpannen en plastic in de keuken, zet warm afhaaleten over in glas, weiger thermische bonnetjes of draag handschoenen, kies cosmetica en geuren met minder verstoorders. `2:11:52` — [[Endocrine disruptor]]
 - **Behandel slaap als eerste prioriteit.** — Zonder slaap werkt geen andere gedragsverandering. **Hoe:** Eet 3 uur voor het slapen niet, sta elke dag op hetzelfde tijdstip op, laat alcohol, houd je telefoon uit de kamer, een koele slaapkamer, oordoppen; 7-9 uur echte slaap. `2:19:40` — [[Sleep]], [[Circadian rhythm]]
 - **Gebruik melatonine alleen in lage dosis.** — Hoge doses kunnen je eigen melatonineproductie onderdrukken. **Hoe:** Ongeveer 1 mg (kinderversie), 30 minuten voor je wilt slapen, geen 5-10 mg. `2:25:22` — [[Sleep]]
 - **Probeer magnesium en L-theanine bij slaapproblemen en menstruatie-gerelateerd slecht slapen.** — Magnesium helpt bij krampen en rust; L-theanine ondersteunt parasympathische activering. **Hoe:** Magnesium 's avonds; bekijk dagelijkse gewoonten en calorie-inname. `2:26:22` — [[Sleep]]
@@ -304,7 +304,7 @@ Vrouwen trainen en eten met adviezen die op mannen zijn gebaseerd. De experts pl
 - Joycepan (gerontologie, titel onduidelijk)
 
 ## Concepten
-[[Resistance training]], [[Muscle mass]], [[Bone density]], [[Estrogen]], [[Menstrual cycle]], [[Perimenopause]], [[Menopause]], [[HIIT]], [[Sprint interval training]], [[VO2 max]], [[Polarized training]], [[Adaptive stress]], [[Insulin resistance]], [[Inflammation]], [[Visceral fat]], [[Protein intake]], [[GLP-1 agonists]], [[Time-restricted eating]], [[Intermittent fasting]], [[Circadian rhythm]], [[Sleep]], [[Hypothalamic amenorrhea]], [[Low energy availability]], [[Creatine]], [[Vitamin D]], [[Endocrine disruptors]], [[Gut microbiome]], [[Mobility]], [[Dementia]], [[Sleep apnea]]
+[[Resistance training]], [[Muscle mass]], [[Bone density]], [[Estrogen]], [[Menstrual cycle]], [[Perimenopause]], [[Menopause]], [[HIIT]], [[Sprint interval training]], [[VO2 max]], [[Polarized training]], [[Adaptive stress]], [[Insulin resistance]], [[Inflammation]], [[Visceral fat]], [[Protein intake]], [[GLP-1 agonist]], [[Time-restricted eating]], [[Intermittent fasting]], [[Circadian rhythm]], [[Sleep]], [[Hypothalamic amenorrhea]], [[Low energy availability]], [[Creatine]], [[Vitamin D]], [[Endocrine disruptor]], [[Gut microbiome]], [[Mobility]], [[Dementia]], [[Sleep apnea]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Vitamine D meten en aanvullen]] *(24 afl.)*

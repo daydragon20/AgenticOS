@@ -20,4 +20,4 @@ afleveringen: 2
 - Stevens contribution score: wie te veel of zwak bijdraagt, wordt vooraf weggewuifd; wie zelden spreekt krijgt aandacht. Brooks nuanceert: het kan ook gewoon egocentrisme zijn. — [[0537 - Harvard’s Behaviour Expert The Psychology Of Why People Don't Like You!]] `1:27:30`
 
 ## Verwant
-[[Parenting]], [[Compound interest]], [[Screen time]], [[Accountability]], [[Warmth and competence]], [[Boundaries]], [[Stress]], [[Discipline]], [[Paralinguistics]], [[Motivation]], [[Lie detection]], [[Leadership]], [[Imposter syndrome]], [[Stereotype threat]], [[Integrity]]
+[[Active listening]], [[Motivation]], [[Emotional regulation]], [[Body language]], [[Resilience]], [[Labeling theory]], [[Fear]], [[Discrimination]], [[Growth mindset]], [[Learning]], [[Relationships]], [[Recovery]], [[Habit]], [[Exercise]], [[Compound interest]]

@@ -21,4 +21,4 @@ afleveringen: 2
 - Een publieke daad (ei-klap) als symbool maakt dat een gebeurtenis blijft hangen in het collectief geheugen; hij ziet het als gerechtigheid en niet als geweld, en wilde dat de dopingzaak niet onder het tapijt verdween. ⚠️ — [[0468 - Chris Eubank Jr I Was Paid $ For The Fight! The Night Before, My Dad Fina]] `1:12:51`
 
 ## Verwant
-[[Marginal gains]], [[Chimp model]], [[Social connection]], [[Onboarding]], [[Milgram experiment]], [[Compassionate ruthlessness]], [[Work-life balance]], [[Foreboding joy]], [[Gender bias]], [[Team culture]], [[Comfort zone]], [[Authenticity]], [[Compassionate honesty]], [[Emotional regulation]], [[Anxiety]]
+[[Emotional regulation]], [[Winning behaviours]], [[Retail]], [[Work-life balance]], [[Career change]], [[Compassionate ruthlessness]], [[Compassionate honesty]], [[Mortality]], [[Social connection]], [[Team culture]], [[Identity]], [[Disagree and commit]], [[Radical candor]], [[Self-trust]], [[Anxiety]]

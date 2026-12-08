@@ -26,4 +26,4 @@ afleveringen: 2
 - **Doelen versus gedrag uitlijnen**: Definieer je werkelijke doelen (inclusief innerlijke vrede). → Noteer welke activiteiten die doelen steunen en welke ondermijnen. → Verminder of schrap wat ondermijnt en versterk wat steunt. → Bekijk je echte intenties via hoe je leeft, niet wat je zegt, en breng ze in lijn. — [[0289 - Doctor Gabor Mate I Regret My Interview With Prince Harry! The Shocking L]] `01:34:49`
 
 ## Verwant
-[[Vulnerability]], [[Trauma]], [[People pleasing]], [[Boundaries]], [[Mission]], [[Trust]], [[Public speaking]], [[Self-abandonment]], [[Preventive therapy]], [[Emotional regulation]], [[Authentic power]], [[Therapy]], [[Mortality]], [[Codependency]], [[Fear]]
+[[Vulnerability]], [[Trauma]], [[People pleasing]], [[Emotional regulation]], [[Self-abandonment]], [[Fear]], [[Personal responsibility]], [[Mission]], [[Mortality]], [[Masculinity]], [[Preventive therapy]], [[Boundaries]], [[Authentic power]], [[Priorities]], [[Codependency]]

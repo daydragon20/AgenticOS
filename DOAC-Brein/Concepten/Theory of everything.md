@@ -14,4 +14,4 @@ afleveringen: 1
 - De natuurkundige vergelijkingen worden in de loop van de tijd steeds eenvoudiger; daarom verwacht Kaku dat de theorie van alles ook kort zal zijn, ongeveer een inch lang. ⚠️ — [[0582 - World-Renowned Physicist The Truth About Aliens! UFOs Are Definitely Robo]] `1:07:31`
 
 ## Verwant
-[[String theory]], [[Big Bang]], [[Antimatter]], [[Telomere]], [[Quantum computer]], [[Black hole]], [[Telomerase]], [[Meaning of life]], [[Simulation hypothesis]], [[Dark matter]], [[Fermi paradox]], [[Evolution]], [[Quantum mechanics]], [[Artificial intelligence]], [[Multiverse]]
+[[Big Bang]], [[Wormhole]], [[Telomerase]], [[Resilience]], [[Warp drive]], [[String theory]], [[Evolution]], [[Antimatter]], [[Artificial intelligence]], [[UAP]], [[Humanoid robot]], [[Meaning of life]], [[Telomere]], [[Simulation hypothesis]], [[Quantum mechanics]]

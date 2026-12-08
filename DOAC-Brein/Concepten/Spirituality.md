@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 25
+afleveringen: 28
 ---
 # Spirituality
 
-*Komt voor in 25 aflevering(en).*
+*Komt voor in 28 aflevering(en).*
 
 ## Hoe gasten het zien
 - Faith als noodzakelijke bron van rust over de dood; hij gelooft in een eeuwige ziel en een cyclus van ervaringen. — [[0073 - A Billionaire’s Guide To Healing Your Mind And Extending Your Life - Chri]]
@@ -12,6 +12,7 @@ afleveringen: 25
 - Verbinding met je ziel, geest of frequentie; bij Portas losgekoppeld van georganiseerde religie. — [[0085 - Mary Portas - How To Stop Living A Life That Isn't True To You]]
 - Spiritualiteit en wetenschap kunnen samen gaan; de universele energie. — [[0152 - Example The Dark Side Of Money & Fame]]
 - Een diepe verbinding met iets groters dan jezelf, zonder noodzakelijk bovennatuurlijk te zijn. — [[0158 - Michael Pollan How To Change Your Mind]]
+- Labrinth ziet iedereen als verbonden met een bron die door je kaleidoscoop schijnt; zijn missie is een kraan voor het universum zijn. — [[0197 - Labrinth The Musical Genius Behind Euphoria]]
 - Een innerlijke basis ontwikkelen om jezelf te kunnen aankijken zonder zelfhaat. — [[0251 - Editor Of Vogue (Edward Enninful OBE) How To Become No.1 In Your Industry]]
 - Een focus op de niet-materiële aspecten van het leven: hart, ziel, verbondenheid en deugden als liefde, compassie, eerlijkheid en nederigheid. — [[0276 - Rainn Wilson I was so unhappy during The Office! (Dwight Schrute)]]
 - Hij ziet zichzelf als God-achtig in lijn met de 5% Nation en gelooft dat de Allerhoogste je niet meer geeft dan je aankunt. — [[0302 - Busta Rhymes His Death Stopped My Career! Busta Rhymes Finally Opens Up A]]
@@ -49,6 +50,10 @@ afleveringen: 25
 - Hij werd spiritueler: Erin legde astrologie uit en hij verbond het met wetenschap (atomen, energie). Yoga, meditatie, sauna en ijsbad (10 min sauna, 2 min ijs) en ademwerk maken hem levendig. — [[0152 - Example The Dark Side Of Money & Fame]] `38:43`
 - Pollan zag zichzelf als materialist en dacht dat spiritueel zijn bovennatuurlijk geloven betekende; na twee psilocybine-ervaringen definieert hij spiritueel als een diepe verbinding met iets groters dan jezelf. — [[0158 - Michael Pollan How To Change Your Mind]] `31:30`
 - Religie is een gezond deugdspel dat status, zingeving en doel geeft. — [[0167 - The More Successful You Are The Longer You’ll Live Will Storr]] `1:39:37`
+- Zijn missie is een kraan voor het universum zijn: een zuiver kaleidoscoop worden waar bron doorheen schijnt, door uit je eigen weg te gaan. Angst, twijfel en geld verdienen zijn wat dat in de weg staat. — [[0197 - Labrinth The Musical Genius Behind Euphoria]] `1:19:03`
+- Zijn vroege ontmoeting met monniken op zijn achttiende, die grenzeloze compassie en nederigheid belichaamden, is de reden waarom hij gelooft in menselijke goedheid. — [[0217 - Jay Shetty 8 Rules For Perfect Love & Amazing Sex!]] `2:00:12`
+- Een spirituele ervaring heeft drie kenmerken: transcendentie (je identiteit voorbij ruimte en tijd), opkomst van waarden als waarheid, goedheid, schoonheid, liefde, compassie en vreugde, en verlies van doodsangst. — [[0241 - Stress Is Hurting You! 5 Proven Steps To Reverse Its Effects Deepak Chopr]] `32:22`
+- Geloof is vaak een dekmantel voor onzekerheid; Chopra onderscheidt dat van geloof/vertrouwen als het weten van het onzichtbare, de bron van alles zichtbaars. — [[0241 - Stress Is Hurting You! 5 Proven Steps To Reverse Its Effects Deepak Chopr]] `42:41`
 - Hij stopte met drinken en ontwikkelde spiritualiteit zodat hij zichzelf kon aankijken zonder zelfhaat. — [[0251 - Editor Of Vogue (Edward Enninful OBE) How To Become No.1 In Your Industry]] `35:26`
 - Dienstbaar zijn bij AA (thee zetten, hulp aan daklozen, een sponsor hebben) haalde hem uit de modebubbel en gaf perspectief door gewone mensen te ontmoeten. — [[0251 - Editor Of Vogue (Edward Enninful OBE) How To Become No.1 In Your Industry]] `39:03`
 - Via het boek Conversations with God kwam hij tot het idee dat zijn moeder niet alleen was en dat er 'geen alleen' bestaat; dat veranderde niets en toch alles in zijn rouw. — [[0261 - JACKASS Star Steve-O A SHOCKING Story Of Unaddressed Childhood Trauma, 3-]] `55:06`
@@ -86,4 +91,4 @@ afleveringen: 25
 - Kerr gelooft niet dat we fysiek doorgaan, maar ziet aanwijzingen voor een soort collectief bewustzijn: wie ons onvoorwaardelijk liefhad, wordt aanwezig als we ons lichaam verlaten. ⚠️ — [[0625 - What Do 1,500 Dying Patients Reveal About Love, Regret & The Afterlife]] `48:03`
 
 ## Verwant
-[[Addiction]], [[Meditation]], [[Mental health]], [[Resilience]], [[Relationships]], [[Creativity]], [[Leadership]], [[Parenting]], [[Grief]], [[Happiness]], [[Loneliness]], [[Gratitude]], [[Purpose]], [[Sleep]], [[Therapy]]
+[[Relationships]], [[Addiction]], [[Creativity]], [[Meditation]], [[Parenting]], [[Mental health]], [[Resilience]], [[Happiness]], [[Leadership]], [[Grief]], [[Sleep]], [[Loneliness]], [[Mindfulness]], [[Gratitude]], [[Purpose]]

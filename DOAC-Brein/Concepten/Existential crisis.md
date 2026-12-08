@@ -17,4 +17,4 @@ afleveringen: 1
 - De omslag van angst naar vrijheid kwam door het vertrouwen dat hij het opnieuw kan; zijn diepe angst was dat het succes een toevalstreffer was en hij daarom bleef vechten om het te behouden. — [[0111 - The Subtle Art Of Not Giving A Fck Mark Manson]] `1:30:33`
 
 ## Verwant
-[[Vulnerability]], [[Anxiety]], [[Hedonic adaptation]], [[Boundaries]], [[Waarom-vraag]], [[Generosity]], [[Hustle culture]], [[Status]], [[Kantiaanse ethiek]], [[Identity]], [[Personal responsibility]], [[Community]], [[Geluk]], [[Honesty]], [[Self-esteem]]
+[[Self-esteem]], [[Status]], [[Anxiety]], [[Generosity]], [[Vulnerability]], [[Identity]], [[Boundaries]], [[Waarom-vraag]], [[Hedonic adaptation]], [[Hustle culture]], [[Victimhood]], [[Honesty]], [[Personal responsibility]], [[Kantiaanse ethiek]], [[Geluk]]

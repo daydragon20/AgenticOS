@@ -25,4 +25,4 @@ afleveringen: 1
 - **Zelfonderzoek bij een trigger (Crews)**: Merk op dat je boos of gekwetst bent. → Vraag: waarom voel ik dit, en komt het van mij of van de ander? → Test of de belediging of aanname waar is; als niet, laat het van je afglijden. → Houd controle zodat de situatie niet in chaos verandert. → Herhaal dit bij elke trigger, jaren lang, in kleine stappen. — [[0138 - Terry Crews How My Porn Addiction Nearly Ended My Marriage]] `57:25`
 
 ## Verwant
-[[Twelve-step program]], [[Accountability]], [[Boundaries]], [[Intimacy]], [[Self-awareness]], [[Competition]], [[Sexual assault]], [[Vulnerability]], [[Revenge]], [[Pornography addiction]], [[Workaholism]], [[Disclosure]], [[Trauma]], [[Self-worth]], [[Therapy]]
+[[Workaholism]], [[Intimacy]], [[Disclosure]], [[Masculinity]], [[Domestic violence]], [[Competition]], [[Boundaries]], [[Shame]], [[Self-awareness]], [[Revenge]], [[Sexual assault]], [[Vulnerability]], [[Trauma]], [[People pleasing]], [[Therapy]]

@@ -66,4 +66,4 @@ afleveringen: 19
 - **Afvallen met het principe**: Schat je dagelijkse energieverbruik. → Eet ongeveer 15 procent minder. → Stel een eiwitdoel. → Werkt het niet, dan zit je nog te hoog; word je zwaarder, dan heb je het gemist. → Leer begrijpen hoe het werkt zodat je coach overbodig wordt. — [[0120 - James Smith How To Create The Life You’ve Always Wanted]] `31:54`
 
 ## Verwant
-[[Parenting]], [[Entrepreneurship]], [[Social media]], [[Resilience]], [[Artificial intelligence]], [[Happiness]], [[Depression]], [[Mental health]], [[Leadership]], [[Self-awareness]], [[Trauma]], [[Communication]], [[Purpose]], [[Relationships]], [[Masculinity]]
+[[Parenting]], [[Entrepreneurship]], [[Resilience]], [[Relationships]], [[Social media]], [[Artificial intelligence]], [[Happiness]], [[Mental health]], [[Depression]], [[Self-awareness]], [[Trauma]], [[Communication]], [[Leadership]], [[Imposter syndrome]], [[Masculinity]]

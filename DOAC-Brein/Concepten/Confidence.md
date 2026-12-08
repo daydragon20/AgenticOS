@@ -240,4 +240,4 @@ afleveringen: 42
 - **Fast-forward je gevoel (uitstel overwinnen)**: Kies de taak die je uitstelt (bijv. een slecht nieuws-telefoontje). → Zet een wekker over 24 uur en schrijf op hoe bang je er nu voor bent (1-10). → Doe de taak nu. → Beoordeel de volgende dag hoe je je voelt; meestal 2-3, wat je brein leert dat het meevalt. — [[0522 - Oz Pearlman (Mentalist) This Small Mistake Makes People Dislike You! They]] `34:04`
 
 ## Verwant
-[[Resilience]], [[Communication]], [[Authenticity]], [[Leadership]], [[Relationships]], [[Anxiety]], [[Happiness]], [[Motivation]], [[Purpose]], [[Trauma]], [[Mental health]], [[Imposter syndrome]], [[Parenting]], [[Habit]], [[Loneliness]]
+[[Resilience]], [[Communication]], [[Relationships]], [[Authenticity]], [[Leadership]], [[Anxiety]], [[Habit]], [[Happiness]], [[Motivation]], [[Purpose]], [[Trauma]], [[Imposter syndrome]], [[Mental health]], [[Parenting]], [[Loneliness]]

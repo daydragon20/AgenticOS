@@ -29,4 +29,4 @@ afleveringen: 4
 - Met herhaald gebruik wordt dopaminerelease zwakker en korter, uiteindelijk 'wanting but not liking'; George Koob noemt dit dysphoria-gedreven terugval: je gebruikt om niet slecht te voelen. — [[0543 - Dopamine Expert Short Form Videos Are Frying Your Brain! This Is A Dopami]] `1:24:16`
 
 ## Verwant
-[[Addiction]], [[Trauma]], [[Exercise]], [[Authenticity]], [[ADHD]], [[Social media]], [[Creativity]], [[Victimhood]], [[Grief]], [[Reward pathway]], [[Stress]], [[Neuroadaptation]], [[Withdrawal]], [[Drug of choice]], [[Neuroplasticity]]
+[[Addiction]], [[Exercise]], [[Trauma]], [[ADHD]], [[Creativity]], [[Social media]], [[Authenticity]], [[Victimhood]], [[Grief]], [[Reward pathway]], [[Homeostasis]], [[Self-binding]], [[Dopamine]], [[Neuroadaptation]], [[Neuroplasticity]]

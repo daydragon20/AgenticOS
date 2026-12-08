@@ -32,4 +32,4 @@ afleveringen: 2
 - **Observatie versus verhaal**: Beschrijf alleen wat je letterlijk waarneemt (narratie), zonder interpretatie. → Merk op welke verhalen je brein erbij maakt (bijv. 'hij verveelt zich'). → Behandel die verhalen als niet waar en vraag de ander of de situatie na. → Gebruik het antwoord als nieuwe observatie. → Formuleer onzekerheid ('ongeveer 37 procent') in plaats van te geloven in je eerste conclusie. — [[0144 - Happiness Expert Returns Retrain Your Brain For Maximum Happiness Mo Gawd]] `1:25:28`
 
 ## Verwant
-[[Meditation]], [[Dating market]], [[Money]], [[Conditioning]], [[Self-love]], [[Paradoxical thinking]], [[Self-awareness]], [[Negativity bias]], [[Attachment]], [[Intelligence]], [[Work-life balance]], [[Seasons of life]], [[Relationships]], [[Awareness]], [[Neuroplasticity]]
+[[Attachment]], [[Dating market]], [[Awareness]], [[Seasons of life]], [[Paradoxical thinking]], [[Safety]], [[Flow]], [[Relationships]], [[Work-life balance]], [[Mindset]], [[Compartment model]], [[Be-Learn-Do]], [[Neuroplasticity]], [[Meditation]], [[Negativity bias]]

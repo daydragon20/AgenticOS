@@ -18,4 +18,4 @@ afleveringen: 2
 - Butyraat is nodig om de eiwitten te maken die de darmwand dichthouden en werkt direct op immuuncellen. Vezels worden vooral in de rechter dikke darm omgezet. — [[0542 - Leaky Gut Expert This Gut Mistake Leads To Cancer. The Cheap Spice That H]] `56:35`
 
 ## Verwant
-[[Omega-3]], [[Vitamin D]], [[Time-restricted eating]], [[Gut microbiome]], [[Magnesium]], [[Circadian rhythm]], [[Creatine]], [[Motivation]], [[Methylene blue]], [[Inflammation]], [[PCOS]], [[Insulin resistance]], [[GLP-1]], [[Fat adaptation]], [[Ketones]]
+[[Time-restricted eating]], [[Vitamin D]], [[Omega-3]], [[Magnesium]], [[Circadian rhythm]], [[Gut microbiome]], [[Motivation]], [[Brain fog]], [[Warburg effect]], [[Fat adaptation]], [[Spirituality]], [[Mitochondria]], [[Intermittent fasting]], [[Creatine]], [[Alzheimer's disease]]

@@ -62,4 +62,4 @@ afleveringen: 15
 - Zelfvertrouwen is niet hetzelfde als afwezigheid van angst: hij had een overweldigende angst om te falen, geen plan B en wist dat kansen beperkt zijn. — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]] `1:31:37`
 
 ## Verwant
-[[Leadership]], [[Resilience]], [[Social media]], [[Work-life balance]], [[Identity]], [[Communication]], [[Parenting]], [[Self-awareness]], [[Success]], [[Anxiety]], [[Motivation]], [[Relationships]], [[Alcohol]], [[Grief]], [[Purpose]]
+[[Leadership]], [[Resilience]], [[Social media]], [[Work-life balance]], [[Relationships]], [[Identity]], [[Communication]], [[Self-awareness]], [[Anxiety]], [[Parenting]], [[Success]], [[Motivation]], [[Alcohol]], [[Grief]], [[Imposter syndrome]]

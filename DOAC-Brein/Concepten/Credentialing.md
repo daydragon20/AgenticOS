@@ -16,4 +16,4 @@ afleveringen: 1
 - Zorg voor een diploma: mensen met een universitaire graad verdienen 50 tot 100% meer; veel sectoren zijn gesloten zonder diploma (Morgan Stanley nam alleen van acht universiteiten aan). — [[0367 - The Investing Expert We’re Raising The Most Unhappy Generation In History]] `34:37`
 
 ## Verwant
-[[Compound interest]], [[Wealth]], [[Mentorship]], [[Diversification]], [[Loneliness]], [[Real estate]], [[Financial independence number]], [[Super city]], [[Rejection]], [[Marriage]], [[Storytelling]], [[Forced savings]], [[Index fund]], [[Day trading]], [[Economic security]]
+[[Fail fast]], [[Storytelling]], [[Marriage]], [[Mastery]], [[Risk tolerance]], [[Wealth]], [[Tax avoidance]], [[Real estate]], [[Loneliness]], [[Kitchen cabinet]], [[Compound interest]], [[Economic security]], [[Capital gains tax]], [[Forced savings]], [[Exchange-traded fund]]

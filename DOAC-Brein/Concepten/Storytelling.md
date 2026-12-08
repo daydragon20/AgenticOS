@@ -124,4 +124,4 @@ afleveringen: 28
 - **Verhalen vertellen zoals MrBallen**: Leer het verhaal en internaliseer het; geen script. → Bewoon het verhaal en vertel het met commitment, gebaren en nadruk op de details die jou boeien. → Houd de afloop voor het einde; bouw spanning op. → Zorg voor een payoff die de samenhang en vraag aan het eind bij elkaar brengt. — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]] `1:53:22`
 
 ## Verwant
-[[Leadership]], [[Loneliness]], [[Relationships]], [[Curiosity]], [[Marketing]], [[Resilience]], [[Career]], [[Work-life balance]], [[Creativity]], [[Communication]], [[Parenting]], [[Purpose]], [[Authenticity]], [[Social media]], [[Empathy]]
+[[Leadership]], [[Relationships]], [[Loneliness]], [[Marketing]], [[Curiosity]], [[Resilience]], [[Career]], [[Work-life balance]], [[Creativity]], [[Communication]], [[Parenting]], [[Burnout]], [[Social media]], [[Purpose]], [[Authenticity]]

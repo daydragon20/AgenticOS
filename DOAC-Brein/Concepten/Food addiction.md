@@ -44,4 +44,4 @@ afleveringen: 4
 - **Eet-mee-methode tegen UPF-verslaving**: Verbied het UPF niet; eet het gewoon terwijl je het boek leest. → Lees bij elke maaltijd de ingrediëntenlijst. → Merk op dat alle producten hetzelfde smaakprofiel hebben (zout, zoet, zuur). → Wacht tot de walging komt; dit is geen belofte, maar het gebeurde bij hem en bij veel lezers. → Eet daarna de rest van je leven nauwelijks meer UPF; sociaal eet je het nog beleefd mee. — [[0292 - The Junk Food Doctor This Food Is Worse Than Smoking! & This Diet Prevent]] `39:12`
 
 ## Verwant
-[[Ultra-processed food]], [[Parenting]], [[Purpose]], [[Anxiety]], [[Happiness]], [[Grief]], [[Willpower]], [[Gut microbiome]], [[Insulin resistance]], [[Intermittent fasting]], [[Mental health stigma]], [[Reframing]], [[Career]], [[Boundaries]], [[Meaning]]
+[[Ultra-processed food]], [[Anxiety]], [[Parenting]], [[Happiness]], [[Purpose]], [[Grief]], [[Artificial sweetener]], [[Gut microbiome]], [[Willpower]], [[Intermittent fasting]], [[Insulin resistance]], [[Luck]], [[Forgiveness]], [[Word of mouth]], [[Storytelling]]

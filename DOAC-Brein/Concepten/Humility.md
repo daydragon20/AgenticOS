@@ -101,4 +101,4 @@ afleveringen: 20
 - **Klein beginnen als je leven een puinhoop is**: Zit op de rand van je bed en bepaal wat niet klopt → Kies een klein ding dat je kunt en wilt fixen → Zorg dat de taak rekt maar haalbaar is → Herhaal; voortgang stapelt exponentieel — [[0428 - Jordan B Peterson You Need To Listen To Your Wife! We've Built A Lonely &]] `1:27:46`
 
 ## Verwant
-[[Parenting]], [[Resilience]], [[Entrepreneurship]], [[Leadership]], [[Communication]], [[Work-life balance]], [[Focus]], [[Self-awareness]], [[Grief]], [[Career]], [[Motivation]], [[Mental health]], [[Mentorship]], [[Imposter syndrome]], [[Purpose]]
+[[Resilience]], [[Entrepreneurship]], [[Parenting]], [[Leadership]], [[Communication]], [[Work-life balance]], [[Focus]], [[Self-awareness]], [[Relationships]], [[Grief]], [[Motivation]], [[Career]], [[Mental health]], [[Creativity]], [[Imposter syndrome]]

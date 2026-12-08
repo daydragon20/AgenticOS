@@ -15,4 +15,4 @@ afleveringen: 2
 - De dollar is volgens hem de meest ongeliefde valuta, maar zes indicatoren (reserveaandeel van centrale banken, aandeel in schuldemissie, handel, Swift) zijn stabiel, dus de dollar blijft de reservemunt en hij is positief. — [[0638 - AI Bubble JPMorgan's Michael Cembalest on the Risk of a Market Crash]] `1:41:38`
 
 ## Verwant
-[[Draft]], [[Shadow fleet]], [[Community resilience]], [[Fertilizer]], [[Shock and awe]], [[Hermetic philosophy]], [[Mosaic defense]], [[War of attrition]], [[Bronze Age collapse]], [[Digital currency]], [[Geopolitics]], [[Monroe Doctrine]], [[National Defense Strategy]], [[Choke point]], [[Petrodollar]]
+[[War of attrition]], [[Game theory]], [[Hermetic philosophy]], [[Community resilience]], [[Shadow fleet]], [[Choke point]], [[Geopolitics]], [[Draft]], [[Surveillance state]], [[Plato's cave]], [[Empire cycle]], [[National Defense Strategy]], [[Shock and awe]], [[Digital currency]], [[Mosaic defense]]

@@ -29,4 +29,4 @@ afleveringen: 2
 - **Zoek je volgende ontwikkelblokkade**: Vraag wat je het meest stoorde de afgelopen week of maand → Onderzoek wat of wie die emotie triggert → Bepaal in welk levensgebied het speelt (zaken, gezin, relatie) → Zet al je energie op een oplossing — [[0464 - Shaolin Warrior Monk The Hidden Epidemic Nobody Is Talking About! This Mo]] `2:21:45`
 
 ## Verwant
-[[Stress]], [[Synchrony]], [[Glabella furrowing]], [[Leadership]], [[Handshake]], [[Beauty dividend]], [[Observation]], [[Comfort and discomfort]], [[Confidence]], [[Psychopathy]], [[Thin-slice judgment]], [[Eye contact]], [[Mirroring]], [[Height dividend]], [[Pacifying behavior]]
+[[Body language]], [[Psychological comfort]], [[Glabella furrowing]], [[Beauty dividend]], [[Suprasternal notch]], [[Nonverbal communication]], [[Confidence]], [[Observation]], [[Steepling]], [[Eye contact]], [[Comfort and discomfort]], [[Psychopathy]], [[Control of time]], [[Narcissism]], [[Still face experiment]]

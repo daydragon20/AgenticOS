@@ -31,4 +31,4 @@ afleveringen: 4
 - **NAD-titratie**: Meet intracellulair NAD in bloed → Kies NR of NMN → Titreer dosis tot het niveau van een jong referentieniveau → Meet opnieuw na ongeveer 90 dagen — [[0269 - The Man That’s Ageing Backwards “I Use My Son’s Blood To Reverse My Age!]] `1:21:07`
 
 ## Verwant
-[[Hair loss]], [[Longevity]], [[Autophagy]], [[Intermittent fasting]], [[Biological age]], [[Social norms]], [[Alcohol]], [[Heart rate variability]], [[Blueprint]], [[Sleep]], [[Infidelity]], [[Performance anxiety]], [[Self-awareness]], [[Social connection]], [[Black box thinking]]
+[[Hair loss]], [[Longevity]], [[Intermittent fasting]], [[Autophagy]], [[Blueprint]], [[Social norms]], [[Sleep]], [[Biological age]], [[Heart rate variability]], [[Alcohol]], [[Polyphenols]], [[Luck]], [[Relative age effect]], [[Genetics]], [[Deliberate practice]]

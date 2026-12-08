@@ -19,4 +19,4 @@ afleveringen: 1
 - **Selective disclosure-regels**: Is het relevant? → Houdt het rekening met emoties en grenzen van je partner? → Erkent het de toekomst van de relatie? → Is het timing en toon goed? — [[0433 - Paul Brunson Women Need To Lower Their Standards! If They Have These 3 Tr]] `2:02:52`
 
 ## Verwant
-[[Jealousy]], [[Attraction]], [[Infidelity]], [[Boundaries]], [[Metacognition]], [[Attachment style]], [[Earned secure attachment]], [[Loneliness]], [[Investment model]], [[Cognitive reappraisal]], [[Social network]], [[Arranged marriage]], [[Marriage]], [[Bids for attention]], [[Conflict management]]
+[[Arranged marriage]], [[Expectation management]], [[Well-being]], [[Conflict management]], [[Marriage]], [[Resilience]], [[Cognitive reappraisal]], [[Paradox of choice]], [[Investment model]], [[Loneliness]], [[Attraction]], [[Boundaries]], [[Hypergamy]], [[Attachment style]], [[Relationship satisfaction]]

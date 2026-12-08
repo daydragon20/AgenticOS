@@ -23,4 +23,4 @@ afleveringen: 4
 - Volgens hem kunnen top-down (praten), medicatie en bottom-up (lichaam) elk helpen; hij gelooft vooral in de laatste, waar het veld een gat heeft: ervaringen van verbinding en plezier. — [[0420 - The Body Trauma Expert Medicating Kids Can Harm Brain Development! Eye Mo]] `1:28:34`
 
 ## Verwant
-[[Trauma]], [[Purpose]], [[Anxiety]], [[Parenting]], [[Attachment]], [[Therapy]], [[Happiness]], [[Depression]], [[Friendship]], [[Exercise]], [[Self-esteem]], [[Resilience]], [[Dopamine]], [[Creativiteit]], [[Relationship patterns]]
+[[Trauma]], [[Parenting]], [[Resilience]], [[Happiness]], [[Therapy]], [[Self-esteem]], [[Exercise]], [[Purpose]], [[Attachment]], [[Anxiety]], [[Friendship]], [[Depression]], [[Dopamine]], [[Creativity]], [[Relationship patterns]]

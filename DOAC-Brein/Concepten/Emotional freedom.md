@@ -13,4 +13,4 @@ afleveringen: 1
 - Frances-White: de revolutie gaf vrouwen agency, autonomie en emotionele vrijheid; ze komt uit een sekte en weet hoe het is zonder. Emotionele vrijheid is nog niet bereikt vanwege schuld. — [[0485 - THE FEMINISM DEBATE Is Feminism Betraying Women The Hidden Risk Of Casual]] `07:45`
 
 ## Verwant
-[[Gender roles]], [[Attachment]], [[Oxytocin]], [[Manosphere]], [[Emotional regulation]], [[Autonomy]], [[Parental leave]], [[Maternal feminism]], [[Vasopressin]], [[Narcissism]], [[Birth rate]], [[Educational gender gap]], [[Pornography]], [[Guilt]], [[Sexual revolution]]
+[[Attachment]], [[Emotional regulation]], [[Pornography]], [[Sexual revolution]], [[Educational gender gap]], [[Gender roles]], [[Sociosexuality]], [[Oxytocin]], [[Hookup culture]], [[Birth rate]], [[Parental leave]], [[Vasopressin]], [[Narcissism]], [[Agency]], [[Chivalry]]

@@ -15,4 +15,4 @@ afleveringen: 2
 - Priestley ziet een huizenverkeersopstopping: 9,5 miljoen woningen met twee of meer lege slaapkamers en 78% van het huizenvermogen bij babyboomers; Stevenson noemt de oorzaak dat de overheid prijzen opblies met schuld en lage rente. ⚠️ — [[0453 - EMERGENCY DEBATE They Lied About The Economy Recovering! Is A Financial A]] `18:04`
 
 ## Verwant
-[[Personal brand]], [[Entrepreneurial pyramid]], [[Dunbar's number]], [[Situational model]], [[Pitch publish product profile partnerships]], [[Product-market fit]], [[Work-life balance]], [[Parasocial relationship]], [[Power law]], [[Environment]], [[Entrepreneurial apprenticeship]], [[Leverage]], [[Intellectual property]], [[Goal setting]], [[Compound growth]]
+[[Personal brand]], [[Entrepreneurial apprenticeship]], [[Environment]], [[Intellectual property]], [[Work-life balance]], [[AI]], [[Product-market fit]], [[Situational model]], [[Pareto distribution]], [[Dunbar's number]], [[Customer needs analysis]], [[Leverage]], [[Side hustle]], [[Compound growth]], [[Parasocial relationship]]

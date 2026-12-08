@@ -13,4 +13,4 @@ afleveringen: 1
 - **Overweeg hersendonatie na je overlijden.** — Hersendonatie is cruciaal voor onderzoek naar CTE, Alzheimer en Parkinson. — [[0540 - This Is The Fastest Way To Get Dementia...The 6 Science-Backed Brain Fixe]] `56:13`
 
 ## Verwant
-[[Cognitive reserve]], [[Tau protein]], [[Cardiovascular health]], [[Frontal lobe]], [[Blood-brain barrier]], [[Concussion]], [[Small vessel disease]], [[Sleep]], [[Neuroinflammation]], [[Contact sports]], [[Subconcussive impact]], [[Alzheimer's disease]], [[Dementia]], [[Glymphatic system]], [[Dose-response]]
+[[Concussion]], [[Tau protein]], [[Small vessel disease]], [[Cardiovascular health]], [[Sleep]], [[Frontal lobe]], [[Cognitive reserve]], [[Dose-response]], [[Glymphatic system]], [[Blood-brain barrier]], [[Neuroinflammation]], [[Subconcussive impact]], [[Contact sports]], [[Dementia]], [[CTE]]

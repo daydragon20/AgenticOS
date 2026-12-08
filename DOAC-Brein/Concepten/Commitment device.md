@@ -20,4 +20,4 @@ afleveringen: 1
 - **Discipline-vergelijking (Stevens model)**: Waarom: maak het belang zo groot mogelijk → Plus: maak de beloning van de handeling zelf prettiger (met vriend, dichter bij) → Min: verlaag de kosten van de handeling (reistijd, gedoe) → Voeg direct een kunstmatige beloning of kostprijs toe — [[0299 - No.1 Neuroscientist NEW Research Explains Why Life, Work & Your Sex Life]] `1:09:03`
 
 ## Verwant
-[[Meaning]], [[Hedonic treadmill]], [[Habituation]], [[Explore-exploit]], [[Novelty]], [[Comfort zone]], [[Relationships]], [[Autonomy]], [[Risk habituation]], [[Anticipation]], [[Social media]], [[Dishabituation]], [[Expectation]], [[Dopamine]], [[Attention]]
+[[Progress]], [[Learning]], [[Relationships]], [[Novelty]], [[Dopamine]], [[Creativity]], [[Anticipation]], [[Midlife crisis]], [[Present bias]], [[Attention]], [[Risk habituation]], [[Social media]], [[Explore-exploit]], [[Dishabituation]], [[Comfort zone]]

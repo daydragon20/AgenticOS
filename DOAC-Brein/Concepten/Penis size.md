@@ -21,4 +21,4 @@ afleveringen: 1
 - **Tractieapparaat voor penislengte**: Plaats de penis in het apparaat in normale lengte. → Verleng licht tot milde spanning. → 30 minuten, twee keer per dag, 3-6 maanden volgens het fabrikantsprotocol. — [[0575 - Sex Scientist Phone Addiction Is Killing Your Sex Life More Than Porn!]] `01:32:29`
 
 ## Verwant
-[[Mediterranean diet]], [[Performance anxiety]], [[Microplastics]], [[Stress]], [[Sensate focus]], [[SHBG]], [[Androgen receptor sensitivity]], [[GLP-1 agonists]], [[Parasympathetic nervous system]], [[Loneliness]], [[Anabolic steroids]], [[Sleep apnea]], [[Testosterone]], [[Morning erection]], [[Endocrine disruptors]]
+[[Pornography]], [[Anabolic steroids]], [[Kegel exercises]], [[Cardiovascular exercise]], [[Dopamine]], [[Loneliness]], [[Sensate focus]], [[Fiber]], [[Androgen receptor sensitivity]], [[Parasympathetic nervous system]], [[Flow state]], [[Sarcopenia]], [[Social influence]], [[GLP-1 agonist]], [[SHBG]]

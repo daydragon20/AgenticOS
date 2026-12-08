@@ -42,4 +42,4 @@ afleveringen: 6
 - **Inner-child hypnose voor verlatingsangst**: Ga in hypnose naar de herinnering waar de angst begon (kind in de keuken bij oma). → Pak je jonge zelf bij de hand en breng haar naar haar favoriete plek in de tuin (de eik). → Laat haar zitten en troost haar alsof ze je eigen kind is. → Zeg haar dat alles goed komt en wijs op wie je nu bent. → Breng haar terug en kijk haar een laatste keer aan voordat je terugkeert. — [[0210 - Davina McCall “I was doing cocaine with my mum at 15!”]] `32:09`
 
 ## Verwant
-[[People pleasing]], [[Therapy]], [[Addiction]], [[Vulnerability]], [[Trauma]], [[Masculinity]], [[Parenting]], [[Boundaries]], [[Legacy]], [[Communication]], [[Self-awareness]], [[Purpose]], [[Relationships]], [[Fame]], [[Social media]]
+[[People pleasing]], [[Therapy]], [[Addiction]], [[Masculinity]], [[Vulnerability]], [[Trauma]], [[Parenting]], [[Boundaries]], [[Legacy]], [[Communication]], [[Self-awareness]], [[Relationships]], [[Fame]], [[Social media]], [[Happiness]]

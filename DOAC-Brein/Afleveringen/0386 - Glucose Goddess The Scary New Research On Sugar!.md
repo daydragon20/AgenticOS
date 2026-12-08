@@ -29,7 +29,7 @@ concepten:
   - "[[Mitochondria]]"
   - "[[PCOS]]"
   - "[[Inflammation]]"
-  - "[[Cravings]]"
+  - "[[Craving]]"
 status: samengevat
 ---
 # Glucose Goddess: The Scary New Research On Sugar!
@@ -48,7 +48,7 @@ Volgens de gast bepaalt niet het aantal calorieën maar de glucosecurve hoe je j
 - Een groentestarter heeft volgens de gast waarschijnlijk meer effect op de glucose dan hetzelfde eten langzamer opeten, omdat je maaltijdduur slechts van ± 3 naar ± 8 minuten gaat. `08:14` ⚠️ *betwist* — [[Vegetable starter]]
 - Calorieën zijn gemeten door voedsel te verbranden in een doos in water en de temperatuurstijging te meten. Twee heel verschillende voedingsmiddelen kunnen dezelfde calorieën hebben en toch heel andere effecten op je lichaam, zoals twee boeken met evenveel pagina's. `10:20` — [[Calorie]]
 - Wie zich op glucose richt en stopt met calorieën tellen, ziet volgens de gast zijn gezondheid sterk verbeteren. `11:56` ⚠️ *betwist* — [[Calorie counting]], [[Glucose spike]]
-- Twee mensen met dezelfde 2000 calorieën per dag kunnen er heel verschillend aan toe zijn: wie veel pieken heeft kan vol hunkering, uitgeput, ontstoken, sneller verouderend, slechter slapend zijn, mentale klachten hebben, PCOS hebben of aankomen. `12:28` ⚠️ *betwist* — [[Calorie counting]], [[Glucose spike]], [[Inflammation]], [[PCOS]], [[Cravings]]
+- Twee mensen met dezelfde 2000 calorieën per dag kunnen er heel verschillend aan toe zijn: wie veel pieken heeft kan vol hunkering, uitgeput, ontstoken, sneller verouderend, slechter slapend zijn, mentale klachten hebben, PCOS hebben of aankomen. `12:28` ⚠️ *betwist* — [[Calorie counting]], [[Glucose spike]], [[Inflammation]], [[PCOS]], [[Craving]]
 - Calorieën beperken kan tot gewichtsverlies leiden maar is niet vol te houden en zegt niets over wat je eet; je kunt lichter worden terwijl klachten en aandoeningen toenemen. `14:02` — [[Calorie counting]]
 - Fruit is door mensen eeuwenlang zoeter, sappiger en makkelijker eetbaar gekweekt (vroegere bananen waren klein, zaadrijk en zuur), maar blijft de beste keuze als je iets zoets wilt door de vezels. `16:10` — [[Whole fruit]], [[Fiber]]
 - Als je fruit sapt, blendt, droogt of puree maakt, verlies je de beschermende vezels en krijg je de suiker razendsnel binnen. Een glas appelsap bevat de suiker van ongeveer twee appels en is in seconden gedronken. `17:43` — [[Fruit juice]], [[Fiber]], [[Sugar]]
@@ -65,7 +65,7 @@ Volgens de gast bepaalt niet het aantal calorieën maar de glucosecurve hoe je j
 - **Eet groenten eerst, dan eiwit en vet, en eet zetmeel en suiker het laatst.** — Verlaagt de glucosepiek tot 75% bij dezelfde maaltijd. **Hoe:** Voorbeeld: broccoli, dan vis, dan pasta en koekje; avocado en olijfolie mag bij de vis. Je hoeft niet te wachten tussen de onderdelen en hoeft niet alles te scheiden. `02:04` — [[Food order]], [[Glucose spike]]
 - **Begin elke maaltijd met een groentestarter en eet de rest daarna gewoon.** — Dat is het belangrijkste onderdeel van de volgorde-hack en al genoeg voor een groot effect. **Hoe:** Groenten ongeveer 30% van de maaltijd; rauw of gekookt; mag worden gedresseerd met olijfolie, azijn, citroen of kaas om hem lekker te maken. `03:36` — [[Vegetable starter]], [[Fiber]]
 - **Kies in een restaurant een groente-voorgerecht (bijv. edamame) in plaats van brood vooraf.** — Brood op een lege maag geeft een snelle piek; groente beschermt. **Hoe:** Alle groenten tellen. `06:10` — [[Vegetable starter]], [[Starch]]
-- **Probeer de groentestarter vooral als je last hebt van hunkering in de middag of wisselende energie.** — De gast noemt het een krachtige hack voor die klachten. *(voor: Mensen met middaghunkering of onstabiele energie)* `06:41` — [[Cravings]], [[Vegetable starter]]
+- **Probeer de groentestarter vooral als je last hebt van hunkering in de middag of wisselende energie.** — De gast noemt het een krachtige hack voor die klachten. *(voor: Mensen met middaghunkering of onstabiele energie)* `06:41` — [[Craving]], [[Vegetable starter]]
 - **Stop met calorieën tellen en richt je op de effecten van eten op je glucose.** — Calorieën tellen is niet vol te houden en zegt niets over gezondheid. **Hoe:** Leer welke voedingsmiddelen pieken veroorzaken en gebruik de hacks. `11:56` — [[Calorie counting]], [[Glucose spike]]
 - **Eet een hartig ontbijt.** — Houdt de glucose stabiel en bepaalt de rest van de dag. **Hoe:** Eiwit (eieren, vis, vlees, eiwitpoeder), eventueel vet zoals avocado, eventueel groenten voor vezels. Brood, zetmeel of aardappel alleen voor de smaak, niet als hoofdzaak. Niets zoets, behalve hele vrucht. `15:38` — [[Savory breakfast]], [[Glucose spike]]
 - **Kies hele vrucht als je iets zoets wilt, en niet gesapt, geblend, gedroogd of gepureerd.** — De vezels beschermen; sap haalt ze weg. `17:43` — [[Whole fruit]], [[Fruit juice]]
@@ -147,7 +147,7 @@ Volgens de gast bepaalt niet het aantal calorieën maar de glucosecurve hoe je j
 > Your body does not care.
 
 ## Concepten
-[[Glucose spike]], [[Glucose]], [[Insulin]], [[Fiber]], [[Food order]], [[Vegetable starter]], [[Calorie]], [[Calorie counting]], [[Savory breakfast]], [[Whole fruit]], [[Fruit juice]], [[Sugar]], [[Starch]], [[Vinegar]], [[Acetic acid]], [[Post-meal walk]], [[Soleus muscle]], [[Mitochondria]], [[PCOS]], [[Inflammation]], [[Cravings]]
+[[Glucose spike]], [[Glucose]], [[Insulin]], [[Fiber]], [[Food order]], [[Vegetable starter]], [[Calorie]], [[Calorie counting]], [[Savory breakfast]], [[Whole fruit]], [[Fruit juice]], [[Sugar]], [[Starch]], [[Vinegar]], [[Acetic acid]], [[Post-meal walk]], [[Soleus muscle]], [[Mitochondria]], [[PCOS]], [[Inflammation]], [[Craving]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Eet fruit, drink geen sap]] *(12 afl.)*

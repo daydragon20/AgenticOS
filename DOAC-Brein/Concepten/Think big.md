@@ -22,4 +22,4 @@ afleveringen: 1
 - **Een zakenpartnerschap voorbereiden (Cooper)**: Ga voor je begint zitten en bespreek wat jullie allebei willen en droomt voor de toekomst → Stel je voor dat het bedrijf zo groot wordt als Apple → Vraag je af of je naast deze persoon wilt staan en wat je privé wilt opofferen → Regel trademarks, IP en contracten alsof er een groot bod komt → Kijk wie er om je heen staat en wie het product aanraakt — [[0234 - Alex Cooper The World's No.1 Female Podcaster Finally Opens Up! (Call Her]] `30:34`
 
 ## Verwant
-[[Compartmentalization]], [[Boundaries]], [[Money]], [[Audience connection]], [[Leadership]], [[Content creation]], [[Vulnerability]], [[Burnout]], [[Bullying]], [[Confidence]], [[Relationships]], [[Authenticity]], [[Asking for help]], [[Fame]], [[Intellectual property]]
+[[Compartmentalization]], [[Relationships]], [[Intellectual property]], [[Content creation]], [[Public perception]], [[Confidence]], [[Boundaries]], [[Fame]], [[Bullying]], [[Burnout]], [[Business partnership]], [[Imposter feelings]], [[Asking for help]], [[Vulnerability]], [[People pleasing]]

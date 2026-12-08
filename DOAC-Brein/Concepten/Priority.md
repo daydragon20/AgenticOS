@@ -19,4 +19,4 @@ afleveringen: 1
 - **Motivatieoefening**: Schrijf drie goede dingen of drijfveren op → Schrijf drie grootste struikelblokken op → Herlees beide lijsten om je programma bovenaan te houden — [[0505 - Fat Burning Expert The Real Reason You Can’t Lose Weight! PCOS, Menopause]] `1:39:53`
 
 ## Verwant
-[[Artificial sweeteners]], [[Menopause]], [[Training to failure]], [[Creatine]], [[Added sugar]], [[Weight loss plateau]], [[PCOS]], [[NEAT]], [[Protein distribution]], [[Insulin resistance]], [[Metabolic adaptation]], [[Discretionary calories]], [[Muscle memory]], [[Diet break]], [[Hormone replacement therapy]]
+[[Microbiome]], [[Hypertrophy]], [[Muscle protein synthesis]], [[Visceral fat]], [[Intermittent fasting]], [[Protein]], [[Weight loss plateau]], [[Creatine]], [[GLP-1 agonist]], [[Added sugar]], [[Discretionary calories]], [[Protein distribution]], [[Alcohol addiction]], [[Hormone replacement therapy]], [[PCOS]]

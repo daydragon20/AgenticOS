@@ -20,4 +20,4 @@ afleveringen: 1
 - Relatable beats impressive: een gewone persoon die iets herkenbaars deelt krijgt meer bereik dan een miljardair-CEO. Steven's best presterende post was zijn aanzoek. — [[0563 - Daniel Priestley Plumbers Out-Earning Lawyers and a Warning About 2029]] `39:03`
 
 ## Verwant
-[[Technologie & AI]], [[Meaningful struggle]], [[Personal brand]], [[Value creation loop]], [[Marketing & sales]], [[Passive income]], [[Pause reflect document]], [[Product-market fit]], [[Algorithmic media]], [[Validation]], [[Parasocial relationship]], [[Carrière & werk]], [[Entrepreneurship]], [[Price signal]], [[Universal basic income]]
+[[Marketing & sales]], [[Carrière & werk]], [[Algorithmic media]], [[Personal intellectual property]], [[Universal basic income]], [[Lifestyle business]], [[Product-market fit]], [[Value creation loop]], [[Entrepreneurship]], [[AI bubble]], [[Passive income]], [[Pause reflect document]], [[Generalist]], [[Technologie & AI]], [[Parasocial relationship]]

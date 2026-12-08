@@ -20,4 +20,4 @@ afleveringen: 3
 - Ferriss werkt in projecten van 6 tot 12 maanden met korte experimenten van 2 tot 4 weken en heeft nooit een 5- of 10-jarenplan; een vast lange-termijnplan houdt je binnen je comfortzone. — [[0528 - Tim Ferriss 4 Science-Backed Tools That Rewired Decades of Childhood Trau]] `07:41`
 
 ## Verwant
-[[Relationships]], [[Artificial intelligence]], [[Creativity]], [[Entrepreneurship]], [[Gratitude]], [[Social connection]], [[Weather]], [[Attraction]], [[Habit]], [[Career]], [[Meaning]], [[Exploration and exploitation]], [[Recombination]], [[Nostalgia]], [[Grit]]
+[[Well-being]], [[Relationships]], [[Creativity]], [[Entrepreneurship]], [[Artificial intelligence]], [[Gratitude]], [[Social connection]], [[Luck]], [[Nostalgia]], [[Nature]], [[Discrimination]], [[Pivot]], [[Learning]], [[Habit]], [[Mindset]]

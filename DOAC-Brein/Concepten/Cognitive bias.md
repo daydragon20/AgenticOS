@@ -37,4 +37,4 @@ afleveringen: 10
 - Het brein is bedraad voor shortcuts om energie te besparen (cognitieve biases); denken is voor mensen als zwemmen voor katten (Kahneman). Daarom is het verleidelijk denken aan AI over te laten, en past schaamte over scrollverslaving niet: honderden experts ontwierpen de tools om verslavend te zijn. — [[0624 - Neuroscientist Dr Sahar Yousef How to Break Phone Addiction and Focus]] `1:57:00`
 
 ## Verwant
-[[Resilience]], [[Self-awareness]], [[Neuroplasticity]], [[Relationships]], [[Communication]], [[Meaning]], [[Leadership]], [[Artificial intelligence]], [[Motivation]], [[Rumination]], [[Innovation]], [[Confidence]], [[Optimism]], [[Therapy]], [[Self-esteem]]
+[[Resilience]], [[Neuroplasticity]], [[Self-awareness]], [[Relationships]], [[Communication]], [[Meaning]], [[Leadership]], [[Artificial intelligence]], [[Motivation]], [[Confidence]], [[Decision making]], [[Self-esteem]], [[Therapy]], [[Rumination]], [[Innovation]]

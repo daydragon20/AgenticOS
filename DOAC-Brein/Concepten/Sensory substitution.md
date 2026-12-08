@@ -15,4 +15,4 @@ afleveringen: 1
 - Bewijs voor de theorie: bij ziende mensen die 60 minuten strak geblinddoekt werden (Harvard) begon de visuele cortex al op geluid en tast te reageren. Over 25 soorten primaten correleert de plasticiteit perfect met de hoeveelheid droomslaap. ⚠️ — [[0574 - Stanford Neuroscientist What Forgetting Your Dreams Says About Your Brain]] `1:16:10`
 
 ## Verwant
-[[REM sleep]], [[Motivation]], [[Fluid intelligence]], [[Cortex]], [[Social connection]], [[Cognitive reserve]], [[In-group and out-group]], [[Synesthesia]], [[Dreaming]], [[Effort heuristic]], [[Echo chamber]], [[Neuroplasticity]], [[Crystallized intelligence]], [[Social media]], [[Hyperphantasia]]
+[[Motivation]], [[Internal model]], [[Echo chamber]], [[Cognitive dissonance]], [[Synesthesia]], [[Fluid intelligence]], [[Ulysses contract]], [[Effort heuristic]], [[Critical thinking]], [[Creativity]], [[Social connection]], [[Exercise]], [[Dehumanization]], [[Neuroplasticity]], [[Artificial intelligence]]

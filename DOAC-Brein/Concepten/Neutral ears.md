@@ -21,4 +21,4 @@ afleveringen: 1
 - **Neutral ears-proces**: Kies een plek met vreemden (tankstation, supermarkt) → Probeer nieuw volume, melodie en lichaamstaal → Doe dit dagelijks als KPI → Bereid thuis je partner voor en vraag om steun — [[0449 - The Public Speaking Expert This Speaking Mistake Makes People Ignore You!]] `2:17:10`
 
 ## Verwant
-[[Contextual confidence]], [[Executive presence]], [[Volume]], [[Yes and technique]], [[Vocal foundations]], [[Introversion]], [[Public speaking]], [[Rapport]], [[Tonality]], [[Storytelling]], [[Accent]], [[Pause]], [[Filler words]], [[Mirroring]], [[Social anxiety]]
+[[Body language]], [[Storytelling]], [[Improvisation]], [[Nervousness]], [[Record and review]], [[Communication skills]], [[Tonality]], [[Pause]], [[VAKS]], [[Proxemics]], [[Identity]], [[Kaizen]], [[Yes and technique]], [[Accent]], [[Executive presence]]

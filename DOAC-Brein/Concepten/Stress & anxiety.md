@@ -17,4 +17,4 @@ afleveringen: 1
 - De tweede arrestatie voelde anders: woede. Desperaat is als een rat in de hoek die toehapt bij de eerste kaas, ook als die vergiftigd is. — [[0458 - Corrupt Police Officer I Arrested Drug Dealers, Then Sold Their Drugs! Th]] `1:06:04`
 
 ## Verwant
-[[Moral disengagement]], [[Motivation]], [[Honesty]], [[Optimism bias]], [[Prison]], [[Corruption]], [[Police]], [[Authenticity]], [[Blue wall of silence]], [[Parental approval]], [[Institutionalization]], [[Reintegration]], [[Incentives]], [[Addiction]], [[Guilt]]
+[[Motivation]], [[Cognitive dissonance]], [[Reintegration]], [[Moral disengagement]], [[Blue wall of silence]], [[Honesty]], [[Consequences]], [[Social conformity]], [[Police]], [[Authenticity]], [[Guilt]], [[Parental approval]], [[Corruption]], [[Incentives]], [[Optimism bias]]

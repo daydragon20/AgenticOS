@@ -17,4 +17,4 @@ afleveringen: 1
 - Een brochure maken dwingt je wat in je hoofd zit op papier te zetten en je aanbod te verscherpen. — [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]] `01:49:25`
 
 ## Verwant
-[[First impression]], [[Arbitrage]], [[Status]], [[Mentorship]], [[Motivation]], [[Unfair advantage]], [[Pitching]], [[Total addressable market]], [[Friction]], [[Content creation]], [[Passive income]], [[Targeting]], [[Partnerships]], [[Confidence]], [[Email marketing]]
+[[Proof]], [[Active listening]], [[Motivation]], [[Arbitrage]], [[Marketing affinity loop]], [[Resilience]], [[Value metrics]], [[Private equity]], [[Hiring]], [[Franchise]], [[Total addressable market]], [[Marketing]], [[Preparation]], [[Targeting]], [[Frameworks]]

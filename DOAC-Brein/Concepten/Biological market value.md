@@ -13,4 +13,4 @@ afleveringen: 1
 - Mannen letten onbewust op de taille-heupverhouding (cross-cultureel ideaal ongeveer 0,7) als maat voor vruchtbaarheid en gezondheid; vrouwen letten op de schouder-taille-verhouding (ideaal 1,6, in de praktijk alleen bij olympische atleten) als teken van kracht en testosteron. ⚠️ — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `17:28`
 
 ## Verwant
-[[Parenting]], [[Father figure]], [[Attraction]], [[Infidelity]], [[Jealousy]], [[Transition to parenthood]], [[Menopause]], [[Love drugs]], [[Attachment style]], [[Scaffolding]], [[Prolactin]], [[Mentalizing]], [[Ick]], [[Polyamory]], [[Social connection]]
+[[Individualism]], [[Attachment]], [[Emotional regulation]], [[Fatherhood]], [[Marriage]], [[Baby massage]], [[Executive function]], [[Paradox of choice]], [[Relationships]], [[Major histocompatibility complex]], [[Divorce]], [[ADHD]], [[Dopamine]], [[Paternal bonding]], [[Effort justification]]

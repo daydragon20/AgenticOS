@@ -21,4 +21,4 @@ afleveringen: 4
 - Voor ADHD vond Haidt geen bewijs dat apparaten ADHD veroorzaken, maar wel dat ze de symptomen verergeren bij wie het al heeft; voor mensen met ADHD kan scrollen de paden naar succes blokkeren. — [[0555 - Are Short-Form Videos Destroying Your Brain The Science Behind Digital Ad]] `1:23:09`
 
 ## Verwant
-[[ADHD]], [[Longevity]], [[Dopamine]], [[Jealousy]], [[Menopause]], [[Motivation]], [[Self-awareness]], [[Trauma]], [[Addiction]], [[Oxytocin]], [[Habit formation]], [[Mental health]], [[Parenting]], [[Amygdala]], [[Neuroplasticity]]
+[[ADHD]], [[Longevity]], [[Dopamine]], [[Motivation]], [[Self-awareness]], [[Trauma]], [[Jealousy]], [[Menopause]], [[Addiction]], [[Oxytocin]], [[Mental health]], [[Habit formation]], [[Prefrontal cortex]], [[Neuroplasticity]], [[Social media]]

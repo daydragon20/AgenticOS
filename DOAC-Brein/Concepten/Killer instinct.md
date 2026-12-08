@@ -13,4 +13,4 @@ afleveringen: 1
 - Het killer instinct is volgens hem aangeboren of niet: hij heeft niemand gezien die het kreeg. Hij vindt dat Ian Garry het in ronde vijf tegen Islam Makhachev niet toonde en dat sportlui dan niet moeten knuffelen maar winnen. ⚠️ — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `39:57`
 
 ## Verwant
-[[Parenting]], [[Role model]], [[Past]], [[Leadership]], [[Self-awareness]], [[Competition]], [[Timing]], [[Talent]], [[Innovation]], [[Customer obsession]], [[Signal vs noise]], [[Risk taking]], [[Entitlement]], [[Sleep apnea]], [[Strategy]]
+[[Role model]], [[Luck]], [[Forgiveness]], [[Resilience]], [[Regret]], [[Karma]], [[Customer obsession]], [[Ambition]], [[Work-life balance]], [[Signal vs noise]], [[Health optimization]], [[Team building]], [[Product-market fit]], [[Competition]], [[Brand trust]]

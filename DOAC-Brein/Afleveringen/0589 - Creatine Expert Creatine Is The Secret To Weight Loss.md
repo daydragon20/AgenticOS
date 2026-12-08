@@ -14,7 +14,7 @@ concepten:
   - "[[ATP]]"
   - "[[Creatine monohydrate]]"
   - "[[Loading phase]]"
-  - "[[Creatinine]]"
+  - "[[Creatine]]"
   - "[[Resistance training]]"
   - "[[Lean mass]]"
   - "[[Bone density]]"
@@ -48,7 +48,7 @@ Creatine is het meest onderzochte supplement en veel veiliger en veelzijdiger da
 - Creatine is nu het meest onderzochte supplement, meer dan eiwit en cafeïne, en werkt breder dan alleen voor jonge mannen: ook bij vrouwen, ouderen en centenarians. `04:38` — [[Creatine]]
 - Het lichaam maakt zelf 1-3 g creatine per dag, alleen in lever en brein; 95 procent staat in de spier en komt daar via het bloed. Voeding of supplement vult aan als je meer nodig hebt. `05:39` — [[Creatine]], [[ATP]]
 - Vegetariërs en veganisten krijgen geen creatine uit eten en reageren daardoor het sterkst op een supplement. `06:41` — [[Vegetarian diet]], [[Creatine]]
-- Een stijgende creatinine in een bloedtest door creatinegebruik is meestal een vals alarm: bij ongeveer 99 van de 100 keer zijn de nieren in orde, en gerandomiseerde studies tonen geen nierschade. Een hoog vlees- of watertekort kan creatinine ook verhogen. `08:13` — [[Creatinine]], [[Kidney function]]
+- Een stijgende creatinine in een bloedtest door creatinegebruik is meestal een vals alarm: bij ongeveer 99 van de 100 keer zijn de nieren in orde, en gerandomiseerde studies tonen geen nierschade. Een hoog vlees- of watertekort kan creatinine ook verhogen. `08:13` — [[Creatine]], [[Kidney function]]
 - Waterretentie komt vooral door te veel te snel (laadfase, 3-5 dagen); daarna zit het water in de spier, wat volgens Candow juist eiwitsynthese stimuleert. `09:47` — [[Loading phase]], [[Creatine]]
 - Een zes weken durende studie toonde met creatine een gewichtstoename van slechts ongeveer 0,86 kg, grotendeels vetvrije massa; lean mass is niet alleen spier maar ook water en weefsel. `11:21` — [[Lean mass]]
 - Vrouwen reageren sterk op creatine: sterkte, uithoudingsvermogen en prestatie verbeteren, vetmassa daalt iets (meta-analyse) en vetvrije massa stijgt. `11:52` — [[Creatine]]
@@ -99,7 +99,7 @@ Creatine is het meest onderzochte supplement en veel veiliger en veelzijdiger da
 - **Neem 8-12 g creatine per dag in combinatie met krachttraining als je bot wilt beschermen.** — De laagste dosis die bot-effect liet zien was 8 g, en alleen met training. **Hoe:** 8-12 g per dag, gecombineerd met gewichtstraining; zonder training zijn geen botvoordelen aangetoond. *(voor: Postmenopauzale vrouwen en mensen met kans op osteopenie of osteoporose)* `25:47` — [[Bone density]], [[Resistance training]]
 - **Neem ongeveer 10 g creatine per dag als vangnet voor spier, bot en (milde) hersenstress.** — Dit dekt spier en bot en waarschijnlijk deels de brein-stressbehoefte. **Hoe:** Twee scoops, verdeeld over de dag; Candow zelf gebruikt minimaal 10 g per dag. `32:25` — [[Creatine]], [[Brain bioenergetics]]
 - **Verhoog je creatinedosis tijdelijk (ongeveer 20 g) tijdens periodes van zware metabolische stress, zoals slaaptekort of lange reizen.** — Een gestrest brein heeft een hogere behoefte dan een uitgerust brein; studies tonen betere cognitie bij slaaptekort. **Hoe:** Ongeveer 20 g per dag gedurende de stressperiode of een eenmalige hoge dosis; terug naar je gewone dosis daarna. Candow zelf neemt 20-25 g op reisdagen over tijdzones. *(voor: Nachtwerkers, studenten tijdens tentamenperiodes, piloten, artsen met nachtdienst, mensen met jetlag)* *(niet voor: Niet doorlopend 20-30 g per dag nemen; langetermijneffecten onbekend.)* `29:24` — [[Sleep deprivation]], [[Circadian rhythm]], [[Creatine]]
-- **Vertel je arts dat je creatine neemt voor een bloedtest met creatinine/eGFR.** — Creatine kan creatinine licht verhogen en de eGFR kunstmatig verlagen; vaak is dat een vals alarm. **Hoe:** Meld het voor de test; laat de uitkomst in context beoordelen en niet automatisch stoppen met creatine. `09:15` — [[Creatinine]], [[Kidney function]]
+- **Vertel je arts dat je creatine neemt voor een bloedtest met creatinine/eGFR.** — Creatine kan creatinine licht verhogen en de eGFR kunstmatig verlagen; vaak is dat een vals alarm. **Hoe:** Meld het voor de test; laat de uitkomst in context beoordelen en niet automatisch stoppen met creatine. `09:15` — [[Creatine]], [[Kidney function]]
 - **Doe krachttraining minstens twee dagen per week, bij voorkeur met het hele lichaam.** — Het is volgens Candow de beste enkele vorm van beweging voor spier, bot en langer gezond leven. **Hoe:** Bijvoorbeeld hele-lichaamsroutines op maandag, woensdag en vrijdag; lichte gewichten tot bijna falen werken ook, zware gewichten voor kracht. `50:00` — [[Resistance training]], [[Sarcopenia]]
 - **Combineer krachttraining met cardio en beweeg minstens 150 minuten per week gematigd tot intensief.** — Alleen zware, korte sets kunnen capillaire dichtheid, mitochondriën en VO2max verslechteren. **Hoe:** 150 minuten per week, bijvoorbeeld ruim 21-22 minuten per dag stevig wandelen; liever iets intensiever. `50:00` — [[Cardiovascular exercise]], [[Resistance training]]
 - **Eet ongeveer 1,2-1,6 g eiwit per kg lichaamsgewicht per dag en let op de kwaliteit.** — Meer eiwit gaat niet automatisch naar spier; de meeste mensen halen genoeg. **Hoe:** Bij 70 kg ongeveer 84-115 g. Intens trainen vijf tot zes dagen per week: maximaal circa 1 g per pond. Vegetariërs eten iets meer voor alle essentiële aminozuren. `53:04` — [[Protein]]
@@ -220,7 +220,7 @@ Creatine is het meest onderzochte supplement en veel veiliger en veelzijdiger da
 > creatine as the multifactorial wrench or screwdriver
 
 ## Concepten
-[[Creatine]], [[ATP]], [[Creatine monohydrate]], [[Loading phase]], [[Creatinine]], [[Resistance training]], [[Lean mass]], [[Bone density]], [[Sarcopenia]], [[Brain bioenergetics]], [[Sleep deprivation]], [[Alzheimer's disease]], [[Depression]], [[Inflammation]], [[Menopause]], [[Protein]], [[Microdosing]], [[Third-party testing]], [[Aging]], [[Cardiovascular exercise]], [[Vegetarian diet]], [[Circadian rhythm]], [[Habit formation]]
+[[Creatine]], [[ATP]], [[Creatine monohydrate]], [[Loading phase]], [[Creatine]], [[Resistance training]], [[Lean mass]], [[Bone density]], [[Sarcopenia]], [[Brain bioenergetics]], [[Sleep deprivation]], [[Alzheimer's disease]], [[Depression]], [[Inflammation]], [[Menopause]], [[Protein]], [[Microdosing]], [[Third-party testing]], [[Aging]], [[Cardiovascular exercise]], [[Vegetarian diet]], [[Circadian rhythm]], [[Habit formation]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Basis weekbeweging]] *(16 afl.)*

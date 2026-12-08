@@ -14,4 +14,4 @@ afleveringen: 1
 - Onze hersenen zijn egocentrisch en dwalen; daardoor hebben we moeite echt op de ander te focussen. Benader dit zonder oordeel. — [[0537 - Harvard’s Behaviour Expert The Psychology Of Why People Don't Like You!]] `1:06:48`
 
 ## Verwant
-[[Conversation]], [[Anxiety reappraisal]], [[Listening]], [[Strategic authenticity]], [[Follow-up question]], [[Self-awareness]], [[Loneliness]], [[Vulnerability]], [[Contribution score]], [[Callback]], [[Validation]], [[TALK framework]], [[Topics]], [[BATNA]], [[Levity]]
+[[Digital communication]], [[Strategic authenticity]], [[Listening]], [[Loneliness]], [[Boomerasking]], [[Question asking]], [[TALK framework]], [[Levity]], [[Topics]], [[Self-awareness]], [[BATNA]], [[Social portfolio]], [[Apology]], [[Conversation]], [[Vulnerability]]

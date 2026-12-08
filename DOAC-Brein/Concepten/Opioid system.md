@@ -17,4 +17,4 @@ afleveringen: 1
 - Een opioïdblokker (naltrexon-type) maakt drinken minder belonend en hoeft niet dagelijks; Sinclair toonde dat gebruik als-nodig, 30 minuten voor een drinkgelegenheid, helpt, omdat de beloning uitblijft en men bij één drankje stopt. — [[0473 - How Alcohol Rewires Your Brain and Increases Cancer Risk by 40%! The Alco]] `55:53`
 
 ## Verwant
-[[J-shaped curve]], [[Alcohol use disorder]], [[Alcohol unit]], [[Psilocybin]], [[Habit change]], [[Social connection]], [[Craft]], [[Motivational interviewing]], [[GLP-1]], [[Rat Park]], [[Trauma]], [[Person-first language]], [[Naltrexone]], [[Neuroplasticity]], [[Adverse childhood experiences]]
+[[Rat Park]], [[Habit change]], [[Alcohol use disorder]], [[Person-first language]], [[Liver disease]], [[Recovery]], [[Stigma]], [[Dopamine]], [[Social connection]], [[Binge drinking]], [[Cancer risk]], [[Naltrexone]], [[Neuroplasticity]], [[Adverse childhood experiences]], [[Craft]]

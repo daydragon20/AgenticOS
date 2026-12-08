@@ -19,4 +19,4 @@ afleveringen: 1
 - Omring jezelf met de beste mensen, met goed karakter en goede capaciteiten, in plaats van de baan die het meest betaalt. In het begin van je leven is leren belangrijker dan verdienen; aan het eind draait het om de overdracht van welzijn en vermogen. — [[0510 - Ray Dalio We’re Heading Into Very, Very Dark Times! America & The UK’s De]] `35:23`
 
 ## Verwant
-[[Autocracy]], [[Geographic flexibility]], [[Diversification]], [[Principles]], [[Technology war]], [[Transcendental meditation]], [[Radical open-mindedness]], [[Wealth gap]], [[Idea meritocracy]], [[Pain plus reflection]], [[Subconscious mind]], [[Leverage]], [[Geopolitics]], [[Universal basic income]], [[Artificial intelligence]]
+[[Pain plus reflection]], [[Technology war]], [[Hiring]], [[Autocracy]], [[Universal basic income]], [[Community]], [[Geopolitics]], [[Spirituality]], [[World order]], [[Principles]], [[Leverage]], [[Artificial intelligence]], [[Subconscious mind]], [[Diversification]], [[Radical transparency]]

@@ -13,4 +13,4 @@ afleveringen: 1
 - Moeders veranderen over het hele brein, ook in subcortex (gevoel, beloning, hormonen); vaders vooral in de cortex. De gast leest dat als bewijs dat vaders een cognitief gemedieerde, optionele investering doen die afhangt van context. — [[0609 - Testosterone Expert The Truth About DAD BOD & Why Women Find Fathers More]] `03:40`
 
 ## Verwant
-[[Alloparenting]], [[Weaponized incompetence]], [[Maternal gatekeeping]], [[Fertility rate]], [[Testosterone]], [[Sleep hygiene]], [[Oxytocin]], [[Validation]], [[Brain age]], [[Gray matter]], [[Parental leave]], [[Fatherhood]], [[Neuroplasticity]], [[Conflict resolution]], [[Matrescence]]
+[[Matrescence]], [[Fatherhood]], [[Weaponized incompetence]], [[Sleep hygiene]], [[Fertility rate]], [[Postpartum depression]], [[Dad bod]], [[Maternal gatekeeping]], [[Alloparenting]], [[Cortisol]], [[Oxytocin]], [[Neuroplasticity]], [[Relationship satisfaction]], [[Social support]], [[Mentalizing network]]

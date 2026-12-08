@@ -19,4 +19,4 @@ afleveringen: 1
 - Vault 7 (WikiLeaks, 2017): CIA-tools om een smart-tv als microfoon te gebruiken, auto's op afstand te besturen en hacks onder valse vlag (bv. Cyrillische sporen) uit te voeren. ⚠️ — [[0547 - CIA Whistleblower They Can See All Your Messages! I Was Under Surveillanc]] `48:49`
 
 ## Verwant
-[[Surveillance]], [[National debt]], [[Intelligence agency]], [[Motivation]], [[Access agent]], [[Torture]], [[Vulnerability]], [[Whistleblowing]], [[Ethics]], [[Metadata]], [[Self-pity]], [[Multipolar world]], [[Counterintelligence]], [[Sociopathy]], [[Geopolitics]]
+[[Counterintelligence]], [[Motivation]], [[Deception]], [[Self-pity]], [[Sociopathy]], [[Ethics]], [[Money laundering]], [[Geopolitics]], [[National debt]], [[MK Ultra]], [[Sleeper agent]], [[Asset acquisition cycle]], [[Multipolar world]], [[Intelligence agency]], [[Torture]]

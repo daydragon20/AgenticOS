@@ -18,4 +18,4 @@ afleveringen: 1
 - Voorbeeld offering gap: een kapper uit stad A knipt een dag per week in een nieuwe wijk zonder kapper, vraagt meer door bespaarde reistijd en groeit voorzichtig naar fulltime. Later komen concurrenten en neemt de prijs af, maar hij heeft zijn klantenbasis. — [[0504 - Mohnish Pabrai (Billionaire Investor) The $100 Investment Hack That's Dis]] `1:23:20`
 
 ## Verwant
-[[Compound interest]], [[Law of large numbers]], [[Dhandho]], [[Recruiting]], [[Givers and takers]], [[Leadership]], [[Customer feedback]], [[Rule of 72]], [[Integrity]], [[Risk management]], [[Index fund]], [[Mental model]], [[Leverage]], [[Cloning]], [[Cost discipline]]
+[[Customer feedback]], [[Resilience]], [[Mental model]], [[Dollar cost averaging]], [[Law of large numbers]], [[Risk management]], [[Givers and takers]], [[Compound interest]], [[Margin of safety]], [[Moat]], [[Leverage]], [[Rapid prototyping]], [[Dhandho]], [[Integrity]], [[Happiness]]

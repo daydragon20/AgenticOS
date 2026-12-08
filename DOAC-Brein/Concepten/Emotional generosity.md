@@ -16,4 +16,4 @@ afleveringen: 1
 - Hoge standaarden moeten gaan over karakter (flexibiliteit, emotionele generositeit, betrouwbaarheid, stabiliteit, steun bij jouw succes), niet over lengte of oppervlakkige zaken. — [[0332 - The Relationship Therapist This Statistically Is The Best Age To Get Marr]] `14:31`
 
 ## Verwant
-[[Menopause]], [[Relationship expectations]], [[Rumination]], [[Flexibility]], [[Loneliness]], [[Vitality]], [[Gender roles]], [[Vulnerability]], [[Repetition compulsion]], [[Defense mechanism]], [[Heartbreak]], [[Satisficer vs maximizer]], [[Dating apps]], [[Social media]], [[Marriage age]]
+[[Regret]], [[Paradox of choice]], [[Repetition compulsion]], [[Loneliness]], [[Gender roles]], [[Flexibility]], [[Dreams]], [[Relationship expectations]], [[Vitality]], [[Equality in relationships]], [[Vulnerability]], [[Social media]], [[Heartbreak]], [[Self-compassion]], [[Stages of change]]

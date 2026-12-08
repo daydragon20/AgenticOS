@@ -13,4 +13,4 @@ afleveringen: 1
 - Mensen die moe, gestrest of dronken zijn hebben een onderdrukte prefrontale cortex en slechtere impulscontrole: niet doen of zeggen als je moe bent. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `35:40`
 
 ## Verwant
-[[Prayer]], [[Meditation]], [[Omega-3]], [[Melatonin]], [[Creatine]], [[Self-testing]], [[Long-wavelength light]], [[NEAT]], [[Alpha-GPC]], [[Starch]], [[Muscle]], [[Purpose]], [[Stress tolerance]], [[Vagus nerve]], [[GLP-1]]
+[[Peptide]], [[Vagus nerve]], [[Stress tolerance]], [[Cerebellum]], [[Physiological sigh]], [[Starch]], [[Deliberate cold exposure]], [[GLP-1]], [[Exercise]], [[Spirituality]], [[Mitochondria]], [[Vitamin D]], [[Prefrontal cortex]], [[Fermented food]], [[Melatonin]]

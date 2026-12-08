@@ -22,4 +22,4 @@ afleveringen: 2
 - Uitgesteld belasting (401k/IRA) is geen ontlopen belasting; het werkt als je bij opname in een lager belastingtarief zit. Bij Collins pakte het door zijn latere succes slechter uit. Werkgeversmatch is gratis geld. — [[0545 - Passive Income Expert Buying A House Makes You Poorer Than Renting! Crypt]] `1:15:06`
 
 ## Verwant
-[[Compound interest]], [[Index fund]], [[Lifestyle inflation]], [[Opportunity cost]], [[Hedonic treadmill]], [[Debt repayment]], [[Behavioral finance]], [[Passive income]], [[Joint finances]], [[Emergency fund]], [[Target date fund]], [[Credit score]], [[652015 rule]], [[Money mindset]], [[Ostrich effect]]
+[[Opportunity cost]], [[Compound interest]], [[Index fund]], [[Lifestyle inflation]], [[Renting vs buying]], [[Diminishing returns]], [[Peace of mind fund]], [[Money mindset]], [[Decision reversibility]], [[Identity]], [[Behavioral finance]], [[Passive income]], [[Artificial intelligence]], [[Income growth]], [[Ostrich effect]]

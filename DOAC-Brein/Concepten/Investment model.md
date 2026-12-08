@@ -18,4 +18,4 @@ afleveringen: 1
 - Brunson en zijn vrouw probeerden 8 jaar zwanger te worden, verloren een kind, kregen na IVF twee zonen en betalen nog voor ingevroren embryo's; vruchtbaarheid trof zijn mannelijkheidsbeeld en investeren in de zoektocht verhoogde de waardering van hun kinderen. — [[0433 - Paul Brunson Women Need To Lower Their Standards! If They Have These 3 Tr]] `1:36:41`
 
 ## Verwant
-[[Selective disclosure]], [[Jealousy]], [[Attraction]], [[Infidelity]], [[Boundaries]], [[Metacognition]], [[Attachment style]], [[Earned secure attachment]], [[Loneliness]], [[Cognitive reappraisal]], [[Social network]], [[Arranged marriage]], [[Marriage]], [[Bids for attention]], [[Conflict management]]
+[[Arranged marriage]], [[Expectation management]], [[Well-being]], [[Selective disclosure]], [[Conflict management]], [[Marriage]], [[Resilience]], [[Cognitive reappraisal]], [[Paradox of choice]], [[Loneliness]], [[Attraction]], [[Boundaries]], [[Hypergamy]], [[Attachment style]], [[Relationship satisfaction]]

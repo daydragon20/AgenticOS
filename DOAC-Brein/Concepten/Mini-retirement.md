@@ -16,4 +16,4 @@ afleveringen: 1
 - Een mini-pensioen van 4 weken per jaar (zonder laptop of telefoon) dwingt je beleid en regels voor autonoom beslissen te verbeteren en laat zien welke niet-werk-interesses je hebt laten verwaarlozen. — [[0528 - Tim Ferriss 4 Science-Backed Tools That Rewired Decades of Childhood Trau]] `1:06:17`
 
 ## Verwant
-[[Self-transcendence]], [[Compartmentalization]], [[Internal Family Systems]], [[Meta-learning]], [[MDMA-assisted psychotherapy]], [[Vagus nerve stimulation]], [[Social connection]], [[Compounding]], [[Metabolic psychiatry]], [[Gut-brain axis]], [[Childhood trauma]], [[Suicide prevention]], [[Fasting]], [[Ketones]], [[Bioelectric medicine]]
+[[Compounding]], [[Compartmentalization]], [[Accelerated TMS]], [[Major depressive disorder]], [[Paradox of choice]], [[Meta-learning]], [[Childhood trauma]], [[Variable reward]], [[Energie boven passie]], [[Social connection]], [[Pareto principle]], [[Self-transcendence]], [[Suicide prevention]], [[Fasting]], [[Ketone]]

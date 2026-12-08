@@ -20,4 +20,4 @@ afleveringen: 2
 - Spierverlies gaat snel bij bedlegerigheid; na een of twee weken actieve rust merk je weinig, na ongeveer drie weken voel je het in kracht en conditie. — [[0505 - Fat Burning Expert The Real Reason You Can’t Lose Weight! PCOS, Menopause]] `1:59:00`
 
 ## Verwant
-[[Creatine]], [[Resistance training]], [[Muscle protein synthesis]], [[Protein]], [[Intermittent fasting]], [[Hypertrophy]], [[Periodization]], [[Habit]], [[Needs analysis]], [[Motivation]], [[Dominance hierarchy]], [[Self-awareness]], [[Eating disorders]], [[Calories in calories out]], [[Anabolic steroids]]
+[[Hypertrophy]], [[Muscle protein synthesis]], [[Protein]], [[Intermittent fasting]], [[Creatine]], [[Resistance training]], [[Cognitive function]], [[Motivation]], [[Constrained energy hypothesis]], [[Anabolic steroids]], [[Needs analysis]], [[Muscle dysmorphia]], [[Longevity]], [[Progress]], [[Weight maintenance]]

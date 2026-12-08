@@ -1,41 +1,54 @@
 ---
 type: concept
-afleveringen: 12
+afleveringen: 20
 ---
 # Role model
 
-*Komt voor in 12 aflevering(en).*
+*Komt voor in 20 aflevering(en).*
 
 ## Hoe gasten het zien
 - Een relatable rolmodel (een vriend die net voor je de stap zette) is een brug waarmee iemand die zichzelf niet in de topfiguur herkent toch de stap durft. — [[0069 - Suicidal Drug Addict To Elite Military Commando with Ben Williams]]
+- Kijk welke eigenschappen je in je helden bewondert en leen die, net als een dragon uit verschillende dieren is opgebouwd. — [[0083 - Liam Payne Opens Up About His Darkest Moments, Failed Relationships & Ent]]
 - Kinderen die geen mensen zien die iets anders deden dan drugs verkopen, kunnen zich geen andere toekomst voorstellen; zichtbare voorbeelden zijn nodig. — [[0156 - Tony Bellew Nothing Made Me Happy Until I Found This]]
 - Voorbeeldgedrag werkt beter dan woorden: jonge artiesten volgen wat de rapper die ze bewonderen doet. — [[0164 - Krept From Rapper To Building A £17.5 Million Baby Business!]]
 - Leren door acties van ouders en senior spelers is effectiever dan woorden. — [[0170 - Gary Neville From Football Legend To Building A Business Empire]]
 - Hij verzet zich tegen de maatschappelijke verwachting dat goede muziek maken hem tot rolmodel maakt. — [[0183 - How I Became The Worlds Best DJ With Only One Arm Black Coffee]]
+- Zichtbaar succes inspireert jonge mensen om dezelfde weg te durven inslaan. — [[0185 - David Harewood The Chilling Story Of How A Hollywood Star Lost His Mind]]
+- Gebrek aan zichtbare voorbeelden in arme wijken, waardoor kinderen niet weten dat andere paden bestaan. — [[0194 - The Man Wrongfully Convicted Of A Murder He Didn’t Commit Raphael Rowe]]
 - Zonder zichtbare voorbeelden uit je omgeving kijken kinderen naar wie succesvol lijkt, ook als dat dealers zijn. — [[0199 - Charlie Sloth From Homeless, To Fire In The Booth, To An £800 Million Bus]]
 - Kinderen kopiëren wie ze om zich heen zien; zonder rolmodel thuis kan een jeugdwerker of mentor die rol vervullen. — [[0216 - Sadiq Khan Why Are Police Officers Attacking Women How Safe Are We REALLY]]
 - Zonder voorbeeld om na te streven verandert de energie van een jongen in chaos; Russ miste iemand van wie hij wilde wat die had. — [[0347 - Russ Cook (Hardest Geezer) I Haven't Told The Whole Truth About Africa!,]]
 - Je modelleert alleen wat iemand toont; wie rolmodellen kiest op bezittingen kiest de spullen en niet de man. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]]
+- De beste remedie tegen reactionaire online figuren is een echte man in je leven (vader, leraar, coach, buurman). — [[0366 - The Gender Expert Men Are Emotionally Dependent On Women & We're Treating]]
 - Zijn gewelddadige vader gold als voorbeeld van wat hij niet wilde worden. — [[0374 - Francis Ngannou Breaks Down Sharing Heartbreaking Story I Don't Know The]]
 
 ## Advies
 - **Vraag een relatable rolmodel om je te helpen: iemand die kort voor je dezelfde stap zette.** — Het bewijst dat het kan voor iemand zoals jij, minder intimiderend dan een gepolijste topfiguur. — [[0069 - Suicidal Drug Addict To Elite Military Commando with Ben Williams]] `45:39`
+- **Leen eigenschappen van je helden om jezelf te laten groeien.** — Zo bouw je zelfrespect, 's ochtends en 's avonds; dragons zijn ook samengesteld uit bestaande dieren. — [[0083 - Liam Payne Opens Up About His Darkest Moments, Failed Relationships & Ent]] `1:34:32`
 - **Zeg tegen jongeren dat de gevangenis het huis van de mislukking is en verheerlijk het niet.** — Het ontmaskert het straatimago en hij ziet het bevestigd door vrienden die lang zaten. — [[0156 - Tony Bellew Nothing Made Me Happy Until I Found This]] `21:22`
 - **Neem je eigen verhaal mee naar scholen in de wijk waar je vandaan komt.** — Kinderen zien alleen drugsverkopers met mooie spullen; ze hebben herkenbare voorbeelden nodig. — [[0156 - Tony Bellew Nothing Made Me Happy Until I Found This]] `29:07`
+- **Neem de eerste stap om te verhuizen vanuit een kleine plaats, desnoods tegen comfort in.** — Mensen in kleinere plaatsen zien minder rolmodellen in creatieve en ambitieuze beroepen. — [[0162 - Malcolm Gladwell Working From Home Is Destroying Us!]] `13:36`
 - **Wil je toch jouw status tonen, doe het gefaseerd en neem een beperkt deel van je geld.** — Het imago in hiphop speelt een rol, maar het mag niet je kapitaal opeten. — [[0164 - Krept From Rapper To Building A £17.5 Million Baby Business!]] `01:00:05`
 - **Neem mensen die je kent en vertrouwt als voorbeeld in plaats van alleen woorden.** — Woorden zijn minder krachtig dan een voorbeeld. — [[0164 - Krept From Rapper To Building A £17.5 Million Baby Business!]] `01:02:40`
+- **Wees zichtbaar een voorbeeld voor anderen.** — Jonge acteurs zeiden dat zijn zichtbaarheid hen deed denken dat het kon. — [[0185 - David Harewood The Chilling Story Of How A Hollywood Star Lost His Mind]] `1:30:55`
 - **Investeer in mentoren en jeugdwerk als je jongeren wilt helpen.** — Wie thuis geen voorbeeld heeft, kan het niet zien en dus moeilijk worden. — [[0216 - Sadiq Khan Why Are Police Officers Attacking Women How Safe Are We REALLY]] `32:08`
 - **Zoek begeleiding via podcasts en online bronnen als je geen voorbeeld in je omgeving hebt.** — Dat gaf Russ guidance toen hij die offline niet kreeg. — [[0347 - Russ Cook (Hardest Geezer) I Haven't Told The Whole Truth About Africa!,]] `29:01`
 - **Gebruik bewondering voor iemand als baken, niet als blauwdruk.** — Je modelleert anders de spullen en niet de persoon. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `27:21`
 - **Leef zoals je zegt dat je bent.** — Dat is voor hem een goede man zijn. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `27:52`
 - **Wees eerlijk tegen je kinderen over je eigen strijd met geestelijke gezondheid.** — Zo kunnen kinderen eerder de juiste hulp zoeken. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `1:13:42`
+- **Vraag iemand uit met moed, accepteer 'nee' zonder aanspraak en zorg dat ze veilig thuiskomt.** — Dit combineert agency en zorg in een wereld zonder aanspraak of ongelijkheid. — [[0366 - The Gender Expert Men Are Emotionally Dependent On Women & We're Treating]] `1:50:53`
+- **Leer je zonen door voorbeeld, niet door lessen.** — Kinderen geloven hun ogen eerder dan hun oren. — [[0366 - The Gender Expert Men Are Emotionally Dependent On Women & We're Treating]] `1:48:17`
+- **Zorg dat jongens echte mannelijke rolmodellen hebben.** — Een echte man in je leven is een beter tegengif tegen reactionaire online figuren dan tegen-content. — [[0366 - The Gender Expert Men Are Emotionally Dependent On Women & We're Treating]] `1:52:58`
 
 ## Inzichten
 - Een relatable rolmodel, in dit geval een vriend die vijftien weken voor hem de stap zette en zei 'kom het doen', werkte beter dan een perfecte figuur; het toont dat het kan voor iemand zoals jij. — [[0069 - Suicidal Drug Addict To Elite Military Commando with Ben Williams]] `45:39`
+- Zelfrespect betekent dat je 's ochtends en 's avonds tevreden bent; om te groeien kijk je naar je helden, bepaal je welke eigenschappen je bewondert en leen je die, zoals een dragon uit bestaande dieren is samengesteld. Liam wil de volledige inzet van Christian Bale leren. — [[0083 - Liam Payne Opens Up About His Darkest Moments, Failed Relationships & Ent]] `1:34:32`
+- Rolmodellen zoals rappers vertellen over flessen en Lamborghini's maar niet over kredietscores; financiele basiskennis is niet sexy maar transformeert levens. Er is veel vraag, ondanks het saaie imago. — [[0091 - Patricia Bright How She Made Her Millions]] `48:38`
 - Hij wilde mooie dingen, zoals een gouden ketting, en zag in zijn wijk alleen drugsverkopers die ze hadden. Zonder voorbeelden van artsen, advocaten of sporters leek geen andere weg mogelijk. — [[0156 - Tony Bellew Nothing Made Me Happy Until I Found This]] `24:30`
 - Het is moeilijk om iets te worden wat je niet kunt zien. Jongeren aangetrokken door drugsnetwerken hebben rolmodellen nodig; Bellew gaat daarom naar scholen in zijn eigen buurt omdat hij daar herkenbaar is. — [[0156 - Tony Bellew Nothing Made Me Happy Until I Found This]] `26:03`
 - Zijn drie vrienden die van school gestuurd werden werden hoogleraar, sportjournalist en profvoetballer, naast hem als wereldkampioen, terwijl niemand dat van hun wijk had verwacht. Wat je daar bereikt is niet voorspelbaar. — [[0156 - Tony Bellew Nothing Made Me Happy Until I Found This]] `27:06`
 - Sociale media tonen mensen de bestemming maar niet de reis: niemand ziet het harde werk, het gevecht en de uren. Hij wil laten zien dat iedereen het kan, want hij is niemand speciaals. — [[0156 - Tony Bellew Nothing Made Me Happy Until I Found This]] `1:21:35`
+- Gladwell kwam in journalistiek terecht per toeval omdat hij in een stad van 4000 inwoners niemand kende die een creatief beroep had; rolmodellen verruimen wat je als mogelijk ziet. — [[0162 - Malcolm Gladwell Working From Home Is Destroying Us!]] `13:36`
 - Opgroeien met bendegeweld voelde normaal: op zijn 13e hoorde hij schoten voor zijn huis en zag hij een dode. Hij hield toch het grotere plaatje in het oog: afstuderen en muziek, om niet in de gevangenis of dood te eindigen. — [[0164 - Krept From Rapper To Building A £17.5 Million Baby Business!]] `03:35`
 - Hiphopcultuur moedigt aan om geld te showen (flessen, horloges); nieuwe artiesten die uit schaarste komen willen dat signaal en blijven ondanks advies uitgeven. — [[0164 - Krept From Rapper To Building A £17.5 Million Baby Business!]] `55:26`
 - Voorbeeldgedrag werkt beter dan woorden: jonge artiesten kijken naar wat bewonderde rappers doen. Krept lanceerde een babyverzorgingsmerk, iets wat niemand met een rapper associeert, om te laten zien dat het kan. — [[0164 - Krept From Rapper To Building A £17.5 Million Baby Business!]] `01:02:40`
@@ -48,6 +61,9 @@ afleveringen: 12
 - 'Als de cultuur sterk genoeg is, worden nieuwe mensen de cultuur; is de cultuur zwak, dan wordt de cultuur de nieuwe mensen.' Jongeren kijken naar ervaren spelers om de standaard te leren. — [[0170 - Gary Neville From Football Legend To Building A Business Empire]] `48:34`
 - Jonge spelers hebben ervaren spelers nodig die hen beschermen en begeleiden; zonder dat voelen ze zich alleen. Neville voelde zich veilig in de tunnel met Schmeichel en Keane om zich heen. — [[0170 - Gary Neville From Football Legend To Building A Business Empire]] `50:35`
 - We worden sterk beinvloed door de mensen met wie we in contact komen en je kiest dat niet altijd: hij had geluk met ouders, manager en senior spelers; zonder hen was hij niet wie hij is. — [[0170 - Gary Neville From Football Legend To Building A Business Empire]] `53:40`
+- Zijn nalatenschap is zichtbaar voorbeeld zijn: jonge zwarte acteurs vertelden hem dat ze hem op school zagen, waardoor ze acteur konden worden; rolmodellen openen de wereld voor anderen. — [[0185 - David Harewood The Chilling Story Of How A Hollywood Star Lost His Mind]] `1:30:24`
+- Scholen zagen niet wat kinderen uit de wijk nodig hadden; wie wegbleef of vocht kwam in een tussenschool met andere kinderen die worstelden, wat meer problemen kweekt. — [[0194 - The Man Wrongfully Convicted Of A Murder He Didn’t Commit Raphael Rowe]] `11:58`
+- In een omgeving zonder alternatieven volg je niet uit vrije keuze maar omdat je geen ander pad kent; dat gedrag is niet wie je bent maar wat de omgeving naar boven haalt. — [[0194 - The Man Wrongfully Convicted Of A Murder He Didn’t Commit Raphael Rowe]] `20:19`
 - Informatie is een privilege: op zijn 17e wist hij niet wat een universiteit was, omdat niemand in zijn omgeving erheen ging en er geen internet was om het zelf te leren. — [[0199 - Charlie Sloth From Homeless, To Fire In The Booth, To An £800 Million Bus]] `14:34`
 - Voor hem is werkende-klassenjeugd geprogrammeerd om school, baan, partner en hypotheek te volgen, waarna je gevangen zit. Jongeren uit zulke wijken kijken naar dealers en fraudeurs omdat dat de enige zichtbare succesverhalen zijn. — [[0199 - Charlie Sloth From Homeless, To Fire In The Booth, To An £800 Million Bus]] `30:15`
 - Succesvolle artiesten durven kwetsbaar te zijn en over onderwerpen te praten waar rappers zich normaal niet comfortabel bij voelen; hun menselijkheid en integriteit maken dat iedereen met ze wil werken. — [[0199 - Charlie Sloth From Homeless, To Fire In The Booth, To An £800 Million Bus]] `57:13`
@@ -58,6 +74,8 @@ afleveringen: 12
 - Een jeugdwerker of mentor kan het rolmodel zijn dat een jongere thuis mist, en leert zachte vaardigheden zoals het dragen van een stropdas of een sollicitatiegesprek voeren. — [[0216 - Sadiq Khan Why Are Police Officers Attacking Women How Safe Are We REALLY]] `32:08`
 - Voorbeeld stellen inspireert meer dan woorden: partners veranderen door te zien hoe jij leeft, niet door te worden gecorrigeerd. Zijn vrouw leerde hem sporten en gezonder eten zonder hem aan te vallen. — [[0217 - Jay Shetty 8 Rules For Perfect Love & Amazing Sex!]] `49:37`
 - Zijn vroege ontmoeting met monniken op zijn achttiende, die grenzeloze compassie en nederigheid belichaamden, is de reden waarom hij gelooft in menselijke goedheid. — [[0217 - Jay Shetty 8 Rules For Perfect Love & Amazing Sex!]] `2:00:12`
+- Marcus kreeg modellen van grootheid en zelfonderzoek van vier ouders (moeder tennisprofiel, vader commodity-trader, stiefmoeder naturopaat, stiefvader SWAT-agent), plus een grootmoeder die zijn kennisdrang voedde. De scheiding van zijn ouders vergrootte het aantal rolmodellen. — [[0242 - How I Built A $400 Million Company With Joe Rogan! (Incredible Story) Aub]] `02:37`
+- Jonge mannen missen oudere mannelijke rolmodellen; we leren scheren van YouTube. Andrew Tate is een 14-jarigenidee van mannelijkheid; natuur vermijdt een vacuüm. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `26:27`
 - Als een jongere niemand heeft om zich aan te spiegelen, verandert veel energie in chaos. Russ zocht begeleiding van iemand wiens leven hij wilde hebben, maar vond die niet; Steven koppelt dit aan Ashley Walters die hetzelfde zei. — [[0347 - Russ Cook (Hardest Geezer) I Haven't Told The Whole Truth About Africa!,]] `15:58`
 - Hij verwierp wat volwassenen zeiden als ze zelf ongelukkig leken, uit angst om net als hen te worden. Dat dreef hem om eigen antwoorden te zoeken, maar maakte hem ook rebels. — [[0347 - Russ Cook (Hardest Geezer) I Haven't Told The Whole Truth About Africa!,]] `08:12`
 - Podcasts (Joe Rogan, Jordan Peterson) gaven hem de begeleiding die hij in zijn directe omgeving miste; hij is dankbaar dat online bronnen dit mogelijk maken. — [[0347 - Russ Cook (Hardest Geezer) I Haven't Told The Whole Truth About Africa!,]] `29:01`
@@ -65,8 +83,13 @@ afleveringen: 12
 - Een rolmodel moet voorleven wat hij zegt; acties spreken luider dan woorden. Charlamagne geloofde pas in trouwe mannen toen hij ze in het echt zag. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `23:07`
 - Bij het kiezen van een rolmodel modelleer je vaak de spullen (auto, Rolex) en niet de man. Je kent alleen de gepresenteerde kant; gebruik bewondering als een baken, niet als blauwdruk. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `26:48`
 - Een rolmodel hoeft niet perfect te zijn; als zijn vader eerlijk had verteld over zijn eigen angst en depressie, had Charlamagne geweten wat hij had en veel eerder de juiste weg gekozen. Dit geldt ook voor het herkennen van erfelijke patronen bij je kinderen. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `1:13:10`
+- Als vader leert Reeves zijn zonen door voorbeeld, niet door curriculum: werk waarvoor je passie hebt (passie is aantrekkelijker dan salaris), de moed een meisje te vragen, de gratie 'nee' te accepteren en de verantwoordelijkheid dat ze veilig thuiskomt. — [[0366 - The Gender Expert Men Are Emotionally Dependent On Women & We're Treating]] `1:49:51`
+- Het beste tegengif tegen reactionaire online figuren is een echte man in je leven (vader, leraar, coach, buurman); mannelijke leraren zijn schaars (ongeveer 1 op 10 in het basisonderwijs). — [[0366 - The Gender Expert Men Are Emotionally Dependent On Women & We're Treating]] `1:52:58`
 - Zijn vader, gewelddadig en niet in staat zijn kracht te kanaliseren, was het voorbeeld van wie hij niet wilde zijn; vechtsport gaf kracht en agressie een gereguleerde plek met regels, waar winnen wordt gevierd in plaats van veroordeeld. — [[0374 - Francis Ngannou Breaks Down Sharing Heartbreaking Story I Don't Know The]] `15:19`
 - White zegt dat je bij een zware jeugd wel rolmodellen had: iedereen om je heen is een rolmodel, ook als negatief voorbeeld. Hij zag zijn drinkende familieleden en koos de andere richting. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `03:36`
 
+## Protocollen
+- **Reeves' formule voor jonge mannen in dating**: Moed: neem het risico om iemand uit te vragen → Gratie: accepteer 'nee' zonder aanspraak of ongemak → Verantwoordelijkheid: zorg dat ze veilig thuiskomt — [[0366 - The Gender Expert Men Are Emotionally Dependent On Women & We're Treating]] `1:50:53`
+
 ## Verwant
-[[Resilience]], [[Work ethic]], [[Grief]], [[Authenticity]], [[Mental health]], [[Leadership]], [[Childhood trauma]], [[Masculinity]], [[Purpose]], [[Social media]], [[Happiness]], [[Depression]], [[Team building]], [[Therapy]], [[Exercise]]
+[[Resilience]], [[Work ethic]], [[Grief]], [[Mental health]], [[Parenting]], [[Authenticity]], [[Masculinity]], [[Relationships]], [[Creativity]], [[Happiness]], [[Therapy]], [[Purpose]], [[Gratitude]], [[Childhood trauma]], [[Identity]]

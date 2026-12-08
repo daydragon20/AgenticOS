@@ -195,4 +195,4 @@ afleveringen: 38
 - Wat mislukt (gematigd succes maar niet genoeg): doden en doorgaan. Jonge mensen die na 9 maanden naar het volgende modeding (zoals CBD) swingen 'van tak naar tak' maken geen opwaartse beweging. — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]] `1:10:21`
 
 ## Verwant
-[[Resilience]], [[Leadership]], [[Mental health]], [[Entrepreneurship]], [[Imposter syndrome]], [[Purpose]], [[Happiness]], [[Social media]], [[Communication]], [[Parenting]], [[Anxiety]], [[Authenticity]], [[Work-life balance]], [[Hiring]], [[Identity]]
+[[Resilience]], [[Leadership]], [[Mental health]], [[Entrepreneurship]], [[Imposter syndrome]], [[Purpose]], [[Happiness]], [[Social media]], [[Communication]], [[Parenting]], [[Relationships]], [[Anxiety]], [[Authenticity]], [[Work-life balance]], [[Risk taking]]

@@ -22,4 +22,4 @@ afleveringen: 1
 - **Radicale incrementalisme voor creatief werk**: Maak het project een bescheiden deel van de dagelijkse routine (een paar uur) → Stop als de tijd om is, ook als je lekker bezig bent → Kom de volgende dag terug en herhaal — [[0125 - How To Finally Stop Procrastinating Oliver Burkeman]] `1:05:53`
 
 ## Verwant
-[[Finitude]], [[Passion]], [[Meaning]], [[Efficiency trap]], [[Addiction to speed]], [[Patience]], [[Self-awareness]], [[Journaling]], [[Distraction]], [[Deferred happiness]], [[Discomfort tolerance]], [[Productivity]], [[Positive thinking]], [[Impatience]], [[Self-worth]]
+[[Deferred happiness]], [[Enoughness]], [[Middling priorities]], [[Discomfort tolerance]], [[Addiction to speed]], [[Ambition]], [[Productivity]], [[Fixed mindset]], [[Mortality]], [[Opportunity cost]], [[Procrastination]], [[Patience]], [[Attention]], [[Journaling]], [[Prioritization]]

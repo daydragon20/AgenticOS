@@ -28,4 +28,4 @@ afleveringen: 3
 - **Koop, leen en sterf**: Koop aandelen en verkoop niet → Leen tegen de waarde van de aandelen voor je uitgaven → Betaal alleen rente → Draag de aandelen via een trust over aan erfgenamen → Verhuis zo nodig naar een staat zonder inkomstenbelasting voor je verkoopt — [[0367 - The Investing Expert We’re Raising The Most Unhappy Generation In History]] `01:36:13`
 
 ## Verwant
-[[Compound interest]], [[Agency]], [[National debt]], [[Inequality]], [[Artificial intelligence]], [[Wealth tax]], [[Wealth]], [[Mentorship]], [[Diversification]], [[Loneliness]], [[Real estate]], [[Financial independence number]], [[Super city]], [[Rejection]], [[Marriage]]
+[[Compound interest]], [[Agency]], [[Wealth tax]], [[National debt]], [[Artificial intelligence]], [[Inequality]], [[Fail fast]], [[Storytelling]], [[Marriage]], [[Mastery]], [[Risk tolerance]], [[Wealth]], [[Tax avoidance]], [[Real estate]], [[Loneliness]]

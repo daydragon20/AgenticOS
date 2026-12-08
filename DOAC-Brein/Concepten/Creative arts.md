@@ -16,4 +16,4 @@ afleveringen: 1
 - Dramales hielp haar zelfvertrouwen omdat een rol spelen een ontsnapping is voor verlegen mensen: je bent niet jezelf, en een deel van de zelfverzekerdheid sijpelt naar de echte jij. Ze noemt studies over creatieve kunsten en zelfwaardering. — [[0348 - Rebel Wilson I Experimented With Ozempic! Childhood Trauma Was The Reason]] `27:15`
 
 ## Verwant
-[[Parenting]], [[Body positivity]], [[Emotional eating]], [[Shyness]], [[Late bloomer]], [[Public speaking]], [[Typecasting]], [[Purpose]], [[Ozempic]], [[Weight loss]], [[Childhood trauma]], [[Dark side]], [[Workaholism]], [[Workplace humiliation]], [[Dating]]
+[[Workaholism]], [[Typecasting]], [[Body positivity]], [[Childhood trauma]], [[Dating]], [[Ozempic]], [[Dark side]], [[Fertility]], [[Weight loss]], [[Workplace humiliation]], [[Trade-offs]], [[Public speaking]], [[Emotional eating]], [[Defamation]], [[Parenting]]

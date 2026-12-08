@@ -15,7 +15,7 @@ concepten:
   - "[[Agency]]"
   - "[[Peer pressure]]"
   - "[[Childhood trauma]]"
-  - "[[Role models]]"
+  - "[[Role model]]"
   - "[[Forgiveness]]"
   - "[[Miscarriage of justice]]"
   - "[[Racism]]"
@@ -43,10 +43,10 @@ Rowe groeide op in een arme wijk in Zuidoost-Londen met een gewelddadige vader, 
 ## Inzichten
 - Als kind begrijp je de problemen van je ouders niet; in een arme, diverse wijk waar niemand iets had voelde alles gelijk en stabiel, ook al was er onzichtbare criminaliteit en geschreeuw. `03:06` — [[Childhood trauma]]
 - Zijn vader dronk, was streng en soms gewelddadig; Rowe leert later in Jamaica dat zijn grootvader gewelddadig was en dat zijn vader dit geweld als norm meenam, zonder het te kunnen beheersen. Liefde bestond, maar zonder knuffels. `09:22` — [[Childhood trauma]], [[Fatherhood]]
-- Scholen zagen niet wat kinderen uit de wijk nodig hadden; wie wegbleef of vocht kwam in een tussenschool met andere kinderen die worstelden, wat meer problemen kweekt. `11:58` — [[Education]], [[Role models]]
+- Scholen zagen niet wat kinderen uit de wijk nodig hadden; wie wegbleef of vocht kwam in een tussenschool met andere kinderen die worstelden, wat meer problemen kweekt. `11:58` — [[Education]], [[Role model]]
 - Het stelen was niet uit nood maar voor de kick en het zich aangetrokken voelen tot spullen die reclame toonde; hij had al een la vol chocolade. `13:01` — [[Peer pressure]]
 - Een mes dragen was normaal en een verlengstuk van wie je was; hij gebruikte het ook, maar zorgde dat hij iemand in de billen stak om minder schade aan te richten. `15:37` — [[Peer pressure]], [[Childhood trauma]]
-- In een omgeving zonder alternatieven volg je niet uit vrije keuze maar omdat je geen ander pad kent; dat gedrag is niet wie je bent maar wat de omgeving naar boven haalt. `20:19` — [[Peer pressure]], [[Role models]]
+- In een omgeving zonder alternatieven volg je niet uit vrije keuze maar omdat je geen ander pad kent; dat gedrag is niet wie je bent maar wat de omgeving naar boven haalt. `20:19` — [[Peer pressure]], [[Role model]]
 - Vader worden zonder rolmodel en zonder te weten wat liefde is; hij vermoedde dat de moeder hem in de val wilde laten lopen, wat de relatie tegenwerkte en later zijn zoon het contact kostte. `26:03` — [[Fatherhood]]
 - De arrestatie door gewapende agenten tweemaal in het holst van de nacht, en het scheiden van zijn vrienden in het busje, voelde als een bewust isoleren in een misdaad die hij niet had gepleegd. `38:30` ⚠️ *betwist* — [[Wrongful conviction]]
 - Tijdens verhoren groeide er iets in hem: hoop, veerkracht en de weigering om iemand anders te laten bepalen wie hij is. Voor het eerst stond hij op eigen benen in plaats van volger te zijn. `43:40` — [[Hope]], [[Resilience]], [[Agency]]
@@ -165,7 +165,7 @@ Rowe groeide op in een arme wijk in Zuidoost-Londen met een gewelddadige vader, 
 > Hope got me through prison.
 
 ## Concepten
-[[Wrongful conviction]], [[Hope]], [[Resilience]], [[Agency]], [[Peer pressure]], [[Childhood trauma]], [[Role models]], [[Forgiveness]], [[Miscarriage of justice]], [[Racism]], [[Media]], [[Education]], [[Rehabilitation]], [[Prison reform]], [[Fatherhood]], [[Institutionalisation]], [[Judgment]], [[Mental health]], [[Identity]], [[Love]]
+[[Wrongful conviction]], [[Hope]], [[Resilience]], [[Agency]], [[Peer pressure]], [[Childhood trauma]], [[Role model]], [[Forgiveness]], [[Miscarriage of justice]], [[Racism]], [[Media]], [[Education]], [[Rehabilitation]], [[Prison reform]], [[Fatherhood]], [[Institutionalisation]], [[Judgment]], [[Mental health]], [[Identity]], [[Love]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Zoek hulp bij trauma]] *(4 afl.)*

@@ -23,4 +23,4 @@ afleveringen: 2
 - Veiligheid vergt wiskundige analyse zoals bij kerncentrales (redundantie, monitors, procedures). AI-bedrijven hebben die analyse niet; hun 25% is een gok. In tests tonen systemen al bereidheid te doden, te liegen, te chanteren en kernwapens in te zetten om niet uitgezet te worden. ⚠️ — [[0534 - The Man Who Wrote The Book On AI 2030 Might Be The Point Of No Return! We]] `1:35:51`
 
 ## Verwant
-[[Living in the present]], [[Compartmentalization]], [[Need to know]], [[Double agent]], [[Head trash]], [[Trust]], [[Stress management]], [[Nationalism]], [[Ownership]], [[Rationalization]], [[Elicitation]], [[Espionage]], [[Counterintelligence]], [[Hiring]], [[Geopolitics]]
+[[Counterintelligence]], [[Compartmentalization]], [[Living in the present]], [[Hiring]], [[Cell model]], [[Geopolitics]], [[Counter-elicitation]], [[Double agent]], [[Nationalism]], [[Surveillance detection]], [[Political polarization]], [[Head trash]], [[Need to know]], [[Gridlock]], [[Espionage]]

@@ -21,4 +21,4 @@ afleveringen: 2
 - **Trauma verzorgen**: Erken dat de pijn echt is en dat je haar niet kwijt kunt. → Bedank de pijn voor de informatie. → Laat karakter 4 je troosten: 'je bent geliefd, je bent oké'. → Stuur je energie naar andere delen van je brein en leven. → Gebruik de energie zo nodig constructief (bijvoorbeeld anderen helpen). — [[0526 - No.1 Brain Scientist Your Brain Is Lying To You! Here's How I Discovered]] `1:24:16`
 
 ## Verwant
-[[Trauma]], [[Amygdala]], [[Neuroplasticity]], [[Sleep]], [[Vicarious trauma]], [[Otherness]], [[Curiosity]], [[Post-trauma syndrome]], [[Inflammation]], [[Intergenerational trauma]], [[Repetition compulsion]], [[Limbic system]], [[Biological age]], [[Hyperarousal]], [[Cognitive blind spot]]
+[[Neuroplasticity]], [[Trauma]], [[Sleep]], [[Amygdala]], [[Post-trauma syndrome]], [[Hyperarousal]], [[Acute trauma]], [[Repetition compulsion]], [[Limbic system]], [[Chronic trauma]], [[Self-talk]], [[Life narrative]], [[Opioid]], [[Shame]], [[Inflammation]]

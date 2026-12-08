@@ -26,4 +26,4 @@ afleveringen: 4
 - **Beter onthouden**: Herlees wat belangrijk is → Koppel het aan iets dat je al weet → Overhoor jezelf of gok het antwoord voor je het opzoekt → Laat het gespreid terugkomen (spaced repetition) → Pas het zo snel mogelijk toe — [[0381 - David Epstein 10,000 Hours Is A Lie! The Morning Habit That’s Secretly Ru]] `38:15`
 
 ## Verwant
-[[Sleep]], [[Creativity]], [[Compound interest]], [[Procrastination]], [[Zeigarnik effect]], [[Memory]], [[Lifelong learning]], [[Self-worth]], [[Learning]], [[Deliberate practice]], [[Artificial intelligence]], [[Habit formation]], [[Hiring]], [[Accountability]], [[Status]]
+[[Sleep]], [[Creativity]], [[Compound interest]], [[Procrastination]], [[Deliberate practice]], [[Learning]], [[Lifelong learning]], [[Zeigarnik effect]], [[Memory]], [[Self-worth]], [[Hiring]], [[Artificial intelligence]], [[Habit formation]], [[Social comparison]], [[Daily highlight]]

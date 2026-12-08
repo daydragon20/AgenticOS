@@ -13,4 +13,4 @@ afleveringen: 1
 - Stand-up is voor hem dezelfde aandachtszoekende rode draad als stunts, gezien als de gekste stunt: alleen een microfoon. — [[0261 - JACKASS Star Steve-O A SHOCKING Story Of Unaddressed Childhood Trauma, 3-]] `1:17:32`
 
 ## Verwant
-[[Twelve-step program]], [[Wealth]], [[Alcoholism]], [[Honesty]], [[Attachment]], [[Survivor guilt]], [[Psychosis]], [[Childhood trauma]], [[Relationships]], [[Mindfulness]], [[Fame]], [[Anxiety]], [[Hedonic adaptation]], [[Self-worth]], [[Therapy]]
+[[Attachment]], [[Longevity]], [[Genetics]], [[Wealth]], [[Childhood trauma]], [[Relationships]], [[Recovery]], [[Parent-child relationship]], [[Mortality]], [[Resentment]], [[Spirituality]], [[Attention seeking]], [[Mindfulness]], [[Fame]], [[Hedonic adaptation]]

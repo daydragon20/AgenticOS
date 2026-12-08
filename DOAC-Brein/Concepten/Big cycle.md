@@ -15,4 +15,4 @@ afleveringen: 1
 - Landen worden gemeten aan objectieve cijfers: schuld, onderwijs, concurrentiekracht; zoals een medisch onderzoek. — [[0602 - Ray Dalio I Predicted The 2008 Crash, I Know What Comes Next]] `1:14:31`
 
 ## Verwant
-[[Unemployment]], [[Career]], [[Collateral]], [[Inflation]], [[Adaptability]], [[Diversification]], [[Debt cycle]], [[Interest rate]], [[Bubble]], [[Wealth gap]], [[Personality]], [[Capitalism]], [[Capital controls]], [[Leverage]], [[Productivity]]
+[[Personality]], [[Wealth tax]], [[Bitcoin]], [[Inflation]], [[Productivity]], [[Geopolitics]], [[Interest rate]], [[Adaptability]], [[Capital controls]], [[Career]], [[Entrepreneurship]], [[Leverage]], [[Education]], [[Artificial intelligence]], [[Debt cycle]]

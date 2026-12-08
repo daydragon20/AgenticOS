@@ -16,4 +16,4 @@ afleveringen: 1
 - **F-goals dagelijks kader**: Fruit → Fermented food → Greens → Grains (volkoren) → Omega-3 super seeds (chia, lijnzaad, hennep, walnoten) → Aromatics (ui, knoflook, sjalot) → Legumes → Shrooms en seaweed → Sprouts — [[0312 - The Poo Scientist If Your Poo Looks Like This Go To A Doctor!, Your Gut H]] `1:43:38`
 
 ## Verwant
-[[Semaglutide]], [[Gut barrier]], [[Calorie balance]], [[Social connection]], [[Gut-brain axis]], [[Gut transit time]], [[GLP-1]], [[Probiotics]], [[Childhood trauma]], [[Short-chain fatty acids]], [[Plant diversity]], [[Legumes]], [[Chronic inflammation]], [[Colorectal cancer]], [[Lipopolysaccharide]]
+[[Estrobolome]], [[Bristol stool chart]], [[Legumes]], [[Childhood trauma]], [[Plant diversity]], [[Colorectal cancer]], [[Social connection]], [[Semaglutide]], [[Fiber]], [[Calorie balance]], [[Fermented food]], [[Chronic inflammation]], [[Lipopolysaccharide]], [[Postbiotics]], [[Short-chain fatty acids]]

@@ -59,4 +59,4 @@ afleveringen: 18
 - Poirier wil de wereld beter achterlaten; zijn stichting begon spontaan toen hij vechtspullen verkocht voor het gezin van een gedode agent en groeide uit tot de Good Fight Foundation. — [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]] `1:29:09`
 
 ## Verwant
-[[Parenting]], [[Resilience]], [[Therapy]], [[Work-life balance]], [[Social media]], [[Depression]], [[Purpose]], [[Childhood trauma]], [[Authenticity]], [[Entrepreneurship]], [[Communication]], [[People pleasing]], [[Mentorship]], [[Creativity]], [[Mental health]]
+[[Parenting]], [[Resilience]], [[Therapy]], [[Work-life balance]], [[Social media]], [[Depression]], [[Creativity]], [[Childhood trauma]], [[Relationships]], [[Entrepreneurship]], [[Communication]], [[Purpose]], [[Authenticity]], [[People pleasing]], [[Mentorship]]

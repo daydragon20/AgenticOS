@@ -17,4 +17,4 @@ afleveringen: 1
 - Brown's enige grens voor een gesprek: ze praat niet met wie haar menselijkheid of die van anderen ontkent, omdat ze zichzelf zou verraden voor een politiek punt. — [[0525 - Brené Brown We're In A Spiritual Crisis! The Hidden Epidemic No One Wants]] `50:17`
 
 ## Verwant
-[[Systems thinking]], [[Courage]], [[Parenting]], [[Power within]], [[Domain shifting]], [[Boundaries]], [[Caregiving]], [[Fitting in]], [[Trust]], [[Leadership]], [[Vulnerability]], [[Power with]], [[Foreboding joy]], [[Mind-body connection]], [[Relationships]]
+[[Cognitive sovereignty]], [[Control]], [[Resilience]], [[Pocket presence]], [[Commitment]], [[Courage]], [[Relationships]], [[Hypervigilance]], [[Counterfeit connection]], [[Media responsibility]], [[Spirituality]], [[Exercise]], [[Boundaries]], [[Emotional granularity]], [[Caregiving]]

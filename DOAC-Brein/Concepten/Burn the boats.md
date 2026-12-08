@@ -17,4 +17,4 @@ afleveringen: 1
 - Pas verbranden als Facebook-ads winstgevend zijn, je schaalpad ziet en een vangnet hebt. Twee keer werden zijn boten door anderen verbrand en bloeide plan A juist door de wraakmotivatie. — [[0535 - Passive Income Expert How To Make 10k Per Month In 90 Days!]] `36:38`
 
 ## Verwant
-[[Ikigai]], [[AI agency]], [[Unfair advantage]], [[Surface area]], [[Business partner]], [[Mirage opportunity]], [[Real estate]], [[Passive income]], [[Vending machine]], [[Product-market fit]], [[Rejection]], [[Founder types]], [[Facebook ads]], [[Drop servicing]], [[Copying]]
+[[Vibe coding]], [[Idea validation]], [[Vending machine]], [[Real estate]], [[AI agency]], [[Product-market fit]], [[Drop servicing]], [[Unfair advantage]], [[Copying]], [[Passive income]], [[Side hustle]], [[Trade-offs]], [[Seller financing]], [[Equity]], [[Business partner]]

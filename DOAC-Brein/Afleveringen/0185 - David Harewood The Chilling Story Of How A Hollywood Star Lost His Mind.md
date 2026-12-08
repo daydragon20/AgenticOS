@@ -32,7 +32,7 @@ concepten:
   - "[[Male emotional expression]]"
   - "[[Authenticity]]"
   - "[[Resilience]]"
-  - "[[Role models]]"
+  - "[[Role model]]"
   - "[[Entrepreneurship]]"
 status: samengevat
 ---
@@ -77,7 +77,7 @@ Harewood vertelt hoe een jeugd vol racisme, een identiteit die hij nooit had ver
 - Hij hoopt rollen te vinden die complex zijn; omdat hij sinds zijn terugkeer in Engeland geen hoofdrol kreeg, stapte hij naar documentaires en een eigen productiebedrijf in plaats van zich te laten ontmoedigen. `1:20:00` — [[Entrepreneurship]], [[Acceptance]]
 - Zijn les voor zijn jongere zelf: wees voorbereid op moeilijke tijden, want mislukkingen leren je meer dan winnen; hij heeft zijn jongere zelf niet beschermd en zorgt daar nu beter voor. `1:25:07` — [[Resilience]], [[Therapy]]
 - Het kiezen tussen aanvaarding en wrok is een keuze: wie zich richt op wat controleerbaar is, voorkomt dat langzame wrok zich opbouwt zoals bij zijn vader. `1:27:17` — [[Locus of control]], [[Resentment]], [[Acceptance]]
-- Zijn nalatenschap is zichtbaar voorbeeld zijn: jonge zwarte acteurs vertelden hem dat ze hem op school zagen, waardoor ze acteur konden worden; rolmodellen openen de wereld voor anderen. `1:30:24` — [[Role models]]
+- Zijn nalatenschap is zichtbaar voorbeeld zijn: jonge zwarte acteurs vertelden hem dat ze hem op school zagen, waardoor ze acteur konden worden; rolmodellen openen de wereld voor anderen. `1:30:24` — [[Role model]]
 
 ## Concreet advies
 - **Zoek hulp bij een therapeut met wie je een achtergrond deelt als je met identiteitsvragen worstelt.** — Een therapeut die jouw context kent, kan angsten en onzekerheden bevragen die je zelf niet ziet. **Hoe:** Hij koos een zwarte mannelijke therapeut; die vroeg door op aannames over wat succesvol of 'echt zwart' zou zijn. *(voor: Mensen uit minderheden die opgroeiden in een overwegend witte omgeving)* `34:22` — [[Therapy]], [[Identity]]
@@ -89,7 +89,7 @@ Harewood vertelt hoe een jeugd vol racisme, een identiteit die hij nooit had ver
 - **Behandel slaaptekort, overdenken en drinken als alarmsignalen.** — Dit combineerde bij hem tot een spiraal naar psychose. **Hoe:** Als je merkt dat je slecht slaapt, veel piekert en drinkt om dat te dempen, zoek dan hulp in plaats van het weg te drinken. `57:07` — [[Sleep deprivation]], [[Self-medication]], [[Alcohol]], [[Stress]]
 - **Toon je kinderen dagelijks liefde en respect.** — Zijn vader liet geen tederheid zien; hij wil dat zijn kinderen weten dat ze geliefd en gerespecteerd worden. **Hoe:** Kus je kinderen elke ochtend voor ze naar school gaan. `09:23` — [[Male emotional expression]]
 - **Maak zelf de rollen of kansen die er niet zijn.** — Zo bepaal je zelf je waarde en je kansen. **Hoe:** Begin een productiebedrijf en schrijf of ontwikkel zelf werk in plaats van te wachten op een aanbod. `1:29:21` — [[Entrepreneurship]], [[Creativity]]
-- **Wees zichtbaar een voorbeeld voor anderen.** — Jonge acteurs zeiden dat zijn zichtbaarheid hen deed denken dat het kon. **Hoe:** Doe je werk goed en openlijk; je weet niet wie je daarmee inspireert. `1:30:55` — [[Role models]]
+- **Wees zichtbaar een voorbeeld voor anderen.** — Jonge acteurs zeiden dat zijn zichtbaarheid hen deed denken dat het kon. **Hoe:** Doe je werk goed en openlijk; je weet niet wie je daarmee inspireert. `1:30:55` — [[Role model]]
 
 ## Protocollen
 ### Omgaan met racistische vijandigheid zoals Harewoods moeder het leerde `19:18`
@@ -162,7 +162,7 @@ Harewood vertelt hoe een jeugd vol racisme, een identiteit die hij nooit had ver
 - How to Be Black - Baratunde Thurston
 
 ## Concepten
-[[Psychosis]], [[Sectioning]], [[Identity]], [[Racism]], [[Trauma]], [[Adverse childhood experiences]], [[Stress]], [[Sleep deprivation]], [[Alcohol]], [[Self-medication]], [[Mental health stigma]], [[Vulnerability]], [[Therapy]], [[Labeling theory]], [[Masculinity]], [[Locus of control]], [[Resentment]], [[Acceptance]], [[Escapism]], [[Assimilation]], [[Male emotional expression]], [[Authenticity]], [[Resilience]], [[Role models]], [[Entrepreneurship]]
+[[Psychosis]], [[Sectioning]], [[Identity]], [[Racism]], [[Trauma]], [[Adverse childhood experiences]], [[Stress]], [[Sleep deprivation]], [[Alcohol]], [[Self-medication]], [[Mental health stigma]], [[Vulnerability]], [[Therapy]], [[Labeling theory]], [[Masculinity]], [[Locus of control]], [[Resentment]], [[Acceptance]], [[Escapism]], [[Assimilation]], [[Male emotional expression]], [[Authenticity]], [[Resilience]], [[Role model]], [[Entrepreneurship]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Open praten over problemen]] *(7 afl.)*

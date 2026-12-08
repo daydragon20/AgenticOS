@@ -70,4 +70,4 @@ afleveringen: 16
 - Een echtscheiding kan vermogen vernietigen (advocaatkosten, opgeblazen waardering van bezittingen, gedwongen verkoop met belasting). Er is altijd een prenup: die van de overheid of die je zelf maakt. — [[0545 - Passive Income Expert Buying A House Makes You Poorer Than Renting! Crypt]] `1:53:09`
 
 ## Verwant
-[[Parenting]], [[Resilience]], [[Leadership]], [[Relationships]], [[Mental health]], [[Grief]], [[Happiness]], [[Attraction]], [[Marriage]], [[Communication]], [[Authenticity]], [[Emotional regulation]], [[Decision making]], [[Social media]], [[Creativity]]
+[[Parenting]], [[Resilience]], [[Relationships]], [[Mental health]], [[Leadership]], [[Grief]], [[Happiness]], [[Attraction]], [[Marriage]], [[Communication]], [[Emotional regulation]], [[Intuition]], [[Creativity]], [[Decision making]], [[Social media]]

@@ -32,4 +32,4 @@ afleveringen: 5
 - De gast ziet dalende huwelijks- en geboortecijfers als teken van verminderde hoop en nihilisme onder jongeren, versterkt door algoritmische echokamers en politieke polarisatie. — [[0609 - Testosterone Expert The Truth About DAD BOD & Why Women Find Fathers More]] `1:22:40`
 
 ## Verwant
-[[Marriage]], [[Dating apps]], [[Authenticity]], [[Conflict resolution]], [[Habit formation]], [[Relationship satisfaction]], [[Hypergamy]], [[Testosterone]], [[Oxytocin]], [[Pornography]], [[Monogamy]], [[Chronic stress]], [[Psychological well-being]], [[Self-actualization]], [[Metacognition]]
+[[Marriage]], [[Dating apps]], [[Hypergamy]], [[Relationship satisfaction]], [[Conflict resolution]], [[Habit formation]], [[Authenticity]], [[Pornography]], [[Oxytocin]], [[Monogamy]], [[Testosterone]], [[Arranged marriage]], [[Active listening]], [[Gottman four horsemen]], [[Chronic stress]]

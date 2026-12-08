@@ -25,4 +25,4 @@ afleveringen: 1
 - **Nachtelijk wakker worden**: Ga niet plassen tenzij nodig (draai 25 seconden op je rug). → Kijk niet op telefoon of klok. → Doe 4-7-8-ademhaling, ± 20 cycli. → Tel anders terug van 300 per 3. → Blijf liggen als yoga nidra; zeg: 'ik ga het redden'. → Word je angstig: ga naar een andere kamer en lees licht. — [[0553 - Human Sleep Expert Don't Pee In The Middle Of The Night & Why Night Time]] `45:01`
 
 ## Verwant
-[[Meditation]], [[Melatonin]], [[Progressive muscle relaxation]], [[Nightmares]], [[Cognitive behavioral therapy for insomnia]], [[Melatonin phase response curve]], [[Sleep apnea]], [[Sleep hygiene]], [[Chronotype]], [[CPAP]], [[Jet lag]], [[GABA]], [[Adenosine]], [[Sleep drive]], [[Non-sleep deep rest]]
+[[Sleep hygiene]], [[Jet lag]], [[GABA]], [[Chronotype]], [[Vitamin D]], [[Sleep drive]], [[Melatonin]], [[Cortisol]], [[Dreams]], [[Dehydration]], [[Meditation]], [[Sleep tracker]], [[Progressive muscle relaxation]], [[Adenosine]], [[Magnesium]]

@@ -14,4 +14,4 @@ afleveringen: 1
 - Na een heupbreuk keert 50% niet terug tot het oude functieniveau; bij mannen vaker dan vrouwen overlijdt ongeveer 30% in het eerste jaar aan complicaties. — [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]] `41:39`
 
 ## Verwant
-[[Stem cells]], [[Habit]], [[Temporal disconnect]], [[Osteoporosis]], [[Menopause]], [[Body recomposition]], [[Motivation]], [[Zone 2 training]], [[Healthspan]], [[Balance training]], [[Bone density]], [[Insulin resistance]], [[Muscle mass]], [[VO2 max]], [[Cognitive function]]
+[[Motivation]], [[Sprint interval training]], [[Cognitive function]], [[Healthspan]], [[VO2 max]], [[Sedentary death syndrome]], [[Osteoporosis]], [[Recovery]], [[Habit]], [[Blood glucose]], [[Fiber]], [[Temporal disconnect]], [[Vitamin D]], [[Mitochondria]], [[Protein]]

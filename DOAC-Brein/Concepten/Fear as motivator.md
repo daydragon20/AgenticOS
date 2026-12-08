@@ -19,4 +19,4 @@ afleveringen: 1
 - Therapie heeft hij gebruikt om manische momenten te herkennen en zijn drijfveer minder verlammend te maken; wie angst als motor gebruikt verliest mogelijk een deel van zijn potentieel aan paniek. Het is gewoon een man in een kantoor, geen sjamaan of ayahuasca. ⚠️ — [[0109 - Russell Howard How To Laugh Through Fear, Anxiety & Imposter Syndrome]] `54:34`
 
 ## Verwant
-[[Parenting]], [[Passion]], [[Humor]], [[Persistence]], [[Superstition]], [[Negativity bias]], [[Imposter syndrome]], [[Work-life balance]], [[Anxiety]], [[Social media]], [[Dopamine]], [[Therapy]], [[Outrage culture]], [[Self-esteem]], [[Happiness]]
+[[Outrage culture]], [[Work-life balance]], [[Dopamine]], [[Creativity]], [[Audience feedback]], [[Negativity bias]], [[Imposter syndrome]], [[Anxiety]], [[Persistence]], [[Gratitude]], [[Social media]], [[Parenting]], [[Validation seeking]], [[Superstition]], [[Happiness]]

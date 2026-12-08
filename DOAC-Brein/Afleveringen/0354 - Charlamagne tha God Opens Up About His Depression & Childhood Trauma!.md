@@ -34,7 +34,7 @@ concepten:
   - "[[Philanthropy]]"
   - "[[Materialism]]"
   - "[[Discernment]]"
-  - "[[Impostor syndrome]]"
+  - "[[Imposter syndrome]]"
 status: samengevat
 ---
 # Charlamagne tha God Opens Up About His Depression & Childhood Trauma!
@@ -62,8 +62,8 @@ Charlamagne vertelt hoe een jeugd met een afwezige, inconsistente vader, pesten 
 - Bij het kiezen van een rolmodel modelleer je vaak de spullen (auto, Rolex) en niet de man. Je kent alleen de gepresenteerde kant; gebruik bewondering als een baken, niet als blauwdruk. `26:48` — [[Role model]], [[Materialism]]
 - Een goede man is wie hij zegt dat hij is, zodat niemand later ontdekt dat hij een ander leven had. `27:52` — [[Authenticity]]
 - Ouderschap heeft geen handleiding. Hij wil de volwassene zijn die hij als kind nodig had, aanwezig en opvoedend uit liefde. Het tegenovergestelde van geloof is twijfel en je kunt kinderen niet opvoeden vanuit angst. `28:56` — [[Parenting]], [[Faith]]
-- Zijn vader strafte hem voor dingen die hij nooit had geleerd, zoals een stopbord negeren terwijl hij zijn vader volgde, en sloeg hem zonder uitleg. Hij verklaart zijn onzekerheid, angst en impostor-gevoel hieruit; de depressie noemt hij mogelijk een chemische onbalans. `31:03` — [[Childhood trauma]], [[Anxiety]], [[Impostor syndrome]]
-- Zijn omslagpunt kwam uit herkenning: wat zijn vader zei klopte, en hij zag leeftijdsgenoten in gevangenis, dood of nietsdoend onder de boom. Hij besloot dat wat je over vijf jaar wilt doen, je nu moet beginnen. `34:12` — [[Habits]]
+- Zijn vader strafte hem voor dingen die hij nooit had geleerd, zoals een stopbord negeren terwijl hij zijn vader volgde, en sloeg hem zonder uitleg. Hij verklaart zijn onzekerheid, angst en impostor-gevoel hieruit; de depressie noemt hij mogelijk een chemische onbalans. `31:03` — [[Childhood trauma]], [[Anxiety]], [[Imposter syndrome]]
+- Zijn omslagpunt kwam uit herkenning: wat zijn vader zei klopte, en hij zag leeftijdsgenoten in gevangenis, dood of nietsdoend onder de boom. Hij besloot dat wat je over vijf jaar wilt doen, je nu moet beginnen. `34:12` — [[Habit]]
 - Een stage bij de radio in 1998 gaf hem richting; daarvoor had hij geen idee wat hij met zijn leven wilde en dacht hij aan UPS, het leger of rappen. `35:14` — [[Career]]
 - Hij werd vier keer ontslagen bij radiostations in twaalf jaar voor hij bij The Breakfast Club kwam; veel afwijzing voorafgaand aan succes. `38:55` — [[Resilience]]
 - Zijn moeder gaf hem de raad dat hij blij moet zijn dat hij zijn brood kan verdienen; dat houdt je nederig, want voor veel mensen is dat al moeilijk. `40:59` — [[Gratitude]]
@@ -78,7 +78,7 @@ Charlamagne vertelt hoe een jeugd met een afwezige, inconsistente vader, pesten 
 - Hij had zijn vrouw bijna verloren door ontrouw en vindt dat geen enkel professioneel succes dat waard is. `58:04` — [[Relationships]]
 - Het verschil in therapiegebruik is groot: er is bijna 100 procent verschil tussen witte en zwarte Amerikanen in het zoeken van geestelijke zorg. Gesprekken met Neil Brennan, Pete Davidson en Debbie Brown, en tv-serie Girlfriends, normaliseerden therapie voor hem. `58:34` ⚠️ *betwist* — [[Therapy]], [[Mental health stigma]]
 - Een ayahuasca-reis eerder dit jaar was levensveranderend: de openbaring was dat hij moest stoppen met liegen tegen zichzelf en tegen anderen, en het maakte falsheid kapot. `1:01:10` — [[Healing]], [[Honesty]]
-- Leven met leugens kost depressie, constante angst, onzekerheid en impostor-gevoelens; hij gelooft dat God niet kan zegenen wie je voorwendt te zijn. `1:02:12` — [[Authenticity]], [[Impostor syndrome]]
+- Leven met leugens kost depressie, constante angst, onzekerheid en impostor-gevoelens; hij gelooft dat God niet kan zegenen wie je voorwendt te zijn. `1:02:12` — [[Authenticity]], [[Imposter syndrome]]
 - Slimme, hoogopgeleide mensen verliezen zichzelf aan social media; hun denken wordt door het platform gestuurd en ze zijn meer met online relaties bezig dan met echte. Wie zich zo laat sturen heeft een lage emotionele intelligentie. `1:02:44` — [[Social media]], [[Emotional intelligence]]
 - Zijn eigen oordeel vormen vraagt afstand: hij luistert een album vijf, zes keer en blokkeert de mening van anderen. Wie op social media reageert op wat anderen over hem zeggen, bewatert de tuin van een ander en blijft zelf stilstaan. `1:04:49` — [[Discernment]], [[Social media]]
 - Nuance en beide kanten horen is de enige manier om waarheid te vinden; de mensen die op een kandidaat stemmen zijn niet monolithisch en hebben allemaal eigen redenen. `1:07:24` — [[Nuance]]
@@ -104,7 +104,7 @@ Charlamagne vertelt hoe een jeugd met een afwezige, inconsistente vader, pesten 
 - **Geef en dien anderen.** — Je ware doel komt door dienstbaarheid; alleen jezelf dienen is niet groot genoeg. **Hoe:** Bouw dingen die ook anderen opleveren, zoals beurzen, gratis therapie of kansen. `1:18:22` — [[Service]], [[Philanthropy]]
 - **Voer grotere gesprekken in plaats van kleine praatjes.** — Maakt relaties en gesprekken vervullender. **Hoe:** Begin bewust diepere, grote onderwerpen en durf ongemakkelijke gesprekken met je partner. `1:30:22` — [[Small talk]], [[Relationships]]
 - **Zoek hulp bij paniekaanvallen en gebruik ademhalingsoefeningen.** — Het bleek angst en niet zijn hart. **Hoe:** Ga naar een arts als je denkt dat het een hartaanval is; de arts adviseerde ademhalingsoefeningen. *(niet voor: Bij echte hartklachten: laat altijd een arts beoordelen.)* `44:01` — [[Panic attack]], [[Anxiety]]
-- **Gebruik dagelijkse affirmaties en gebed om jezelf op te peppen.** — Helpt hem bij onzekerheid en depressie. **Hoe:** Dagelijks tegen jezelf zeggen dat je erbij hoort; hij gebruikt gebed en affirmaties. `32:40` — [[Impostor syndrome]], [[Faith]]
+- **Gebruik dagelijkse affirmaties en gebed om jezelf op te peppen.** — Helpt hem bij onzekerheid en depressie. **Hoe:** Dagelijks tegen jezelf zeggen dat je erbij hoort; hij gebruikt gebed en affirmaties. `32:40` — [[Imposter syndrome]], [[Faith]]
 
 ## Protocollen
 ### Charlamagnes genezingstoolkit `1:00:39`
@@ -190,7 +190,7 @@ Charlamagne vertelt hoe een jeugd met een afwezige, inconsistente vader, pesten 
 - American Gods - Neil Gaiman
 
 ## Concepten
-[[Honesty]], [[Authenticity]], [[Childhood trauma]], [[Sexual abuse]], [[People pleasing]], [[Anxiety]], [[Panic attack]], [[Depression]], [[Suicidal ideation]], [[Therapy]], [[Healing]], [[Role model]], [[Fatherhood]], [[Parenting]], [[Faith]], [[Social media]], [[Emotional intelligence]], [[Service]], [[Grief]], [[Mental health stigma]], [[Small talk]], [[Philanthropy]], [[Materialism]], [[Discernment]], [[Impostor syndrome]]
+[[Honesty]], [[Authenticity]], [[Childhood trauma]], [[Sexual abuse]], [[People pleasing]], [[Anxiety]], [[Panic attack]], [[Depression]], [[Suicidal ideation]], [[Therapy]], [[Healing]], [[Role model]], [[Fatherhood]], [[Parenting]], [[Faith]], [[Social media]], [[Emotional intelligence]], [[Service]], [[Grief]], [[Mental health stigma]], [[Small talk]], [[Philanthropy]], [[Materialism]], [[Discernment]], [[Imposter syndrome]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Niet liegen en leugenaars bevragen]] *(6 afl.)*

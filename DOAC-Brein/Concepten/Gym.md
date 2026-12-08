@@ -27,4 +27,4 @@ afleveringen: 1
 - **Dagelijkse kleine overwinningen**: Kies een paar eenvoudige dagelijkse acties (gym, tijd met je kind, videobellen met familie). → Doe minstens één per dag. → Laat de rest los als het niet lukt. — [[0083 - Liam Payne Opens Up About His Darkest Moments, Failed Relationships & Ent]] `06:16`
 
 ## Verwant
-[[Parenting]], [[NFT]], [[Meditation]], [[Investing]], [[Money]], [[Cryptocurrency]], [[Role models]], [[Loneliness]], [[Small wins]], [[Purpose]], [[Burnout]], [[Relationships]], [[Fame]], [[Self-respect]], [[Sobriety]]
+[[Role model]], [[Investing]], [[Relationships]], [[Loneliness]], [[Routine]], [[Creativity]], [[Self-respect]], [[Fame]], [[Cryptocurrency]], [[Meditation]], [[NFT]], [[Mental health]], [[Burnout]], [[Intrinsic motivation]], [[Social media]]

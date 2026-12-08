@@ -27,4 +27,4 @@ afleveringen: 2
 - **Contactopbouw in een koffieshop**: Ga een week dagelijks naar dezelfde plek met een Arabische krant → Maak oogcontact; week twee een knik; week drie groet → Nodig hem uit aan je tafel als hij alleen is → Vraag naar zijn familie en situatie → Verplaats het gesprek naar een restaurant en onthul je identiteit — [[0547 - CIA Whistleblower They Can See All Your Messages! I Was Under Surveillanc]] `09:22`
 
 ## Verwant
-[[Geopolitics]], [[Mission definition]], [[Intelligence gathering]], [[Confirmation bias]], [[Attrition warfare]], [[Recruitment cycle]], [[Loyalty]], [[Leverage]], [[Active listening]], [[Mirroring]], [[Risk appetite]], [[Decision making]], [[Disinformation]], [[Asset]], [[Algorithm]]
+[[Geopolitics]], [[Active listening]], [[Loyalty]], [[Disinformation]], [[Nuclear deterrence]], [[Attrition warfare]], [[Situational awareness]], [[Risk appetite]], [[Leverage]], [[Decision making]], [[Recruitment cycle]], [[Asset]], [[Work ethic]], [[Confirmation bias]], [[Empathy]]

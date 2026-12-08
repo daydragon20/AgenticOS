@@ -14,7 +14,7 @@ concepten:
   - "[[Body image]]"
   - "[[Attachment style]]"
   - "[[Heartbreak]]"
-  - "[[Relationship]]"
+  - "[[Relationships]]"
   - "[[Fame]]"
   - "[[Expectations]]"
   - "[[Intuition]]"
@@ -45,11 +45,11 @@ Craig David vertelt hoe pesten, een gebrekkig voorbeeld van relaties thuis en ee
 - Pesten blijft niet op school: na de schooltijd begint het op de bus en voor de poort, en een leraar inschakelen kan de situatie openbreken en erger maken. Praten met een vertrouwenspersoon blijft toch nodig. `03:07` — [[Bullying]]
 - Lichaamsbeeld in de jeugd (de sportieve jongen krijgt de aandacht, de zwaardere jongen wordt vertrouweling) drukt een patroon in je dat je later onbewust blijft najagen, in zijn geval fitness en een sixpack. `05:43` — [[Body image]], [[Childhood imprint]]
 - Zijn drang naar gezondheid en sixpack kwam uit een kinderlijk beeld van wat hij moest zijn, terwijl fans eigenlijk alleen zijn zang wilden horen. `09:48` — [[Body image]], [[Childhood imprint]]
-- Vroege vrouwelijke invloed (moeder, oma) vormde zijn songteksten en respect voor vrouwen, maar hij had nooit een voorbeeld van ouders die samen een relatie volhielden. `11:23` — [[Attachment style]], [[Relationship]]
+- Vroege vrouwelijke invloed (moeder, oma) vormde zijn songteksten en respect voor vrouwen, maar hij had nooit een voorbeeld van ouders die samen een relatie volhielden. `11:23` — [[Attachment style]], [[Relationships]]
 - Zonder voorbeeld van een werkende relatie trok hij de conclusie dat alleen blijven het veiligst is; latere ervaringen met vrienden die vreemdgingen versterkten dat verhaal. `15:34` — [[Attachment style]], [[Childhood imprint]]
 - Een vroege, korte maar intense liefdesbreuk sloot zijn hart voor jaren af; die pijn kwam later terug in songs over liefdesverdriet. `17:06` — [[Heartbreak]], [[Attachment style]]
-- Zijn acties moesten gaan lijken op wat hij zei te voelen; hij moest stoppen vrouwen te objectiveren en zoeken naar echte verbinding, waarbij lachen een van de grootste waarden is. `18:39` — [[Relationship]]
-- De romantische fase is bedwelmend, maar liefde begint pas als de kater erna echt is; iemand die je aan het lachen of huilen brengt heeft je hart al half. `19:40` — [[Relationship]]
+- Zijn acties moesten gaan lijken op wat hij zei te voelen; hij moest stoppen vrouwen te objectiveren en zoeken naar echte verbinding, waarbij lachen een van de grootste waarden is. `18:39` — [[Relationships]]
+- De romantische fase is bedwelmend, maar liefde begint pas als de kater erna echt is; iemand die je aan het lachen of huilen brengt heeft je hart al half. `19:40` — [[Relationships]]
 - Een kleine ondernemende start (chocolade verkopen, mixtapes) in een arbeidersgezin zonder geld gaf hem de motor om door te gaan; zijn huidige werk is dezelfde drang. `22:47` — [[Entrepreneurship]]
 - Muzikale obsessie begint vaak als nerdy fascinatie zonder doel superster te worden: drie jaar experimenteren met cassettes, vinyl en producers leggen. `33:06` — [[Creativity]]
 - Een gelukkige ontmoeting in een club (producers van Artful Dodger zochten een songwriter-zanger) leidde tot de hit Rewind; serendipiteit maar ook jarenlang oefenen ging eraan vooraf. `39:48` — [[Music industry]]
@@ -81,7 +81,7 @@ Craig David vertelt hoe pesten, een gebrekkig voorbeeld van relaties thuis en ee
 - **Praat open over mentale problemen en zoek iemand om op te vertrouwen, ook een anonieme hulplijn.** — Uitspreken is de helft van de strijd; de rest is het uitwerken van wat onder het tapijt lag. **Hoe:** Spreek het uit tegen iemand die luistert; ook een telefoonlijn met een vreemde helpt. `1:15:55` — [[Mental health]], [[Dark night of the soul]]
 - **Luister vroeg naar pijn- en lichaamssignalen en bouw je training daarop aan.** — Negeren amplificeert het signaal tot een blessure van jaren. **Hoe:** Bij een kleine pijn of ongemak direct aandacht geven; kies versterkende oefeningen voor multifidus, paraspinalen en bilspieren in overleg met behandelaar. *(niet voor: Wie al een ernstige zenuwpijn heeft zonder begeleiding)* `1:24:10` — [[Back pain]]
 - **Neem bewust rust en doe af en toe niets.** — Groei gebeurt in rust, niet alleen tijdens trainen of werken. **Hoe:** Plan slaap en stilte in; sta je niet toe de wereld daarbij op te laden. `1:26:43` — [[Rest]]
-- **Laat je acties overeenkomen met wat je zegt te voelen in relaties.** — Anders herhaal je oude patronen; echt contact en lachen dragen een relatie door moeilijke fasen. **Hoe:** Pas je gedrag aan (stop met objectiveren, ga voor verbinding en humor) in plaats van alleen mooi praten. `18:39` — [[Relationship]]
+- **Laat je acties overeenkomen met wat je zegt te voelen in relaties.** — Anders herhaal je oude patronen; echt contact en lachen dragen een relatie door moeilijke fasen. **Hoe:** Pas je gedrag aan (stop met objectiveren, ga voor verbinding en humor) in plaats van alleen mooi praten. `18:39` — [[Relationships]]
 
 ## Cijfers & studies
 - Born to Do It verkocht ruim 7 miljoen exemplaren en werd 6x platina. `55:52`
@@ -142,7 +142,7 @@ Craig David vertelt hoe pesten, een gebrekkig voorbeeld van relaties thuis en ee
 > i want to pull the thorn out
 
 ## Concepten
-[[Bullying]], [[Childhood imprint]], [[Body image]], [[Attachment style]], [[Heartbreak]], [[Relationship]], [[Fame]], [[Expectations]], [[Intuition]], [[Self-abandonment]], [[Depression]], [[Mental health]], [[Dark night of the soul]], [[Burnout]], [[Back pain]], [[Rest]], [[Creativity]], [[Authenticity]], [[Entrepreneurship]], [[Music industry]], [[Patriarchy]]
+[[Bullying]], [[Childhood imprint]], [[Body image]], [[Attachment style]], [[Heartbreak]], [[Relationships]], [[Fame]], [[Expectations]], [[Intuition]], [[Self-abandonment]], [[Depression]], [[Mental health]], [[Dark night of the soul]], [[Burnout]], [[Back pain]], [[Rest]], [[Creativity]], [[Authenticity]], [[Entrepreneurship]], [[Music industry]], [[Patriarchy]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Bewust rust nemen]] *(9 afl.)*

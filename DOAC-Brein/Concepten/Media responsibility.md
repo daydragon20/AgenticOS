@@ -16,4 +16,4 @@ afleveringen: 1
 - Brown vindt dat wetenschap geen zelfbevestigend systeem mag zijn, maar dat luisteraars weten wanneer een mening afwijkt van data respecteert hun cognitieve zelfbeschikking. — [[0525 - Brené Brown We're In A Spiritual Crisis! The Hidden Epidemic No One Wants]] `58:49`
 
 ## Verwant
-[[Systems thinking]], [[Courage]], [[Parenting]], [[Power within]], [[Domain shifting]], [[Moral exclusion]], [[Boundaries]], [[Caregiving]], [[Fitting in]], [[Trust]], [[Leadership]], [[Vulnerability]], [[Power with]], [[Foreboding joy]], [[Mind-body connection]]
+[[Cognitive sovereignty]], [[Control]], [[Resilience]], [[Pocket presence]], [[Moral exclusion]], [[Commitment]], [[Courage]], [[Relationships]], [[Hypervigilance]], [[Counterfeit connection]], [[Spirituality]], [[Exercise]], [[Boundaries]], [[Emotional granularity]], [[Caregiving]]

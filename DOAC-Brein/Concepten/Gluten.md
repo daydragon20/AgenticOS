@@ -19,4 +19,4 @@ afleveringen: 3
 - Perlmutter denkt dat non-celiac gluten sensitivity breder voorkomt dan Steven's cijfers (0,5% non-celiac, 1% coeliakie); hij beschrijft een patiënt wier chronische hoofdpijn verdween na glutenvrij en terugkwam na terugkeer naar gluten. Steven brengt tegenover dat dubbelblinde studies weinig echte reacties vinden en dat fructanen een rol kunnen spelen. ⚠️ — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `48:34`
 
 ## Verwant
-[[Alcohol]], [[Homocysteine]], [[Insulin resistance]], [[Chronic inflammation]], [[Omega-3]], [[Blood sugar]], [[Glyphosate]], [[Gut microbiome]], [[Polyphenols]], [[Exercise]], [[Sleep]], [[Chronic stress]], [[Meditation]], [[Boundaries]], [[Veganism]]
+[[Alcohol]], [[Chronic inflammation]], [[Homocysteine]], [[Gut-brain axis]], [[Insulin resistance]], [[Exercise]], [[Omega-3]], [[Glyphosate]], [[Polyphenols]], [[Sleep]], [[Gut microbiome]], [[Blood sugar]], [[Microbiome]], [[Chronic stress]], [[Functional medicine]]

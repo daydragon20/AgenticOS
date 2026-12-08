@@ -87,4 +87,4 @@ afleveringen: 15
 - Een gehechtheidsrelatie is emotioneel intens en ontwikkelingsbepalend; bij kinderen verandert die zelfs de hersenarchitectuur, en een romantische partner kan je psychologie veranderen: Machin werd na bijna 25 jaar huwelijk van preoccupied naar secure. — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `01:39:02`
 
 ## Verwant
-[[Trauma]], [[Parenting]], [[Self-awareness]], [[Relationships]], [[Authenticity]], [[Mindfulness]], [[Communication]], [[Vulnerability]], [[Anxiety]], [[Empathy]], [[Therapy]], [[Grief]], [[ADHD]], [[Addiction]], [[Work-life balance]]
+[[Relationships]], [[Trauma]], [[Parenting]], [[Self-awareness]], [[Mindfulness]], [[Communication]], [[Authenticity]], [[Therapy]], [[Grief]], [[Anxiety]], [[Vulnerability]], [[Empathy]], [[ADHD]], [[Addiction]], [[Pornography]]

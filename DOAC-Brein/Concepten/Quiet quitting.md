@@ -15,4 +15,4 @@ afleveringen: 2
 - Een deel van de zoomers heeft volgens Tim door dat het systeem een truc is en gebruikt dezelfde spelregels: mentale gezondheid inroepen, dagen vrij nemen, superieuren bang maken zodat ze lagere kwaliteit tolereren. Hij ziet het als destabiliserend en deels begrijpelijk, maar ook als iets wat leidinggevenden zelf mogelijk hebben gemaakt. ⚠️ — [[0339 - Tim Dillon (Comedian) The Boomers Are A Selfish Generation!. Gen Z Has Ex]] `1:20:55`
 
 ## Verwant
-[[Honesty]], [[Remote work]], [[Feedback]], [[Resilience]], [[Accountability]], [[Holding space]], [[Jealousy]], [[Career]], [[Listening]], [[Gender differences in leadership]], [[Leadership]], [[Vulnerability]], [[Human skills]], [[Service]], [[Maslow's hierarchy of needs]]
+[[Resilience]], [[Honesty]], [[Feedback]], [[Remote work]], [[Individualism]], [[Expectation management]], [[Fear]], [[Listening]], [[Holding space]], [[Career]], [[Maslow's hierarchy of needs]], [[Work culture]], [[Gender differences in leadership]], [[Human skills]], [[Monogamy]]

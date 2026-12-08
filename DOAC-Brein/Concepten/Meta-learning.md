@@ -19,4 +19,4 @@ afleveringen: 1
 - Leren verloopt niet lineair; wie dat vooraf weet kan plateaus doorstaan, terwijl de meeste mensen stoppen voordat de doorbraak komt. — [[0528 - Tim Ferriss 4 Science-Backed Tools That Rewired Decades of Childhood Trau]] `07:10`
 
 ## Verwant
-[[Self-transcendence]], [[Compartmentalization]], [[Internal Family Systems]], [[MDMA-assisted psychotherapy]], [[Vagus nerve stimulation]], [[Social connection]], [[Compounding]], [[Metabolic psychiatry]], [[Gut-brain axis]], [[Childhood trauma]], [[Suicide prevention]], [[Fasting]], [[Ketones]], [[Bioelectric medicine]], [[Energie boven passie]]
+[[Compounding]], [[Compartmentalization]], [[Accelerated TMS]], [[Major depressive disorder]], [[Paradox of choice]], [[Mini-retirement]], [[Childhood trauma]], [[Variable reward]], [[Energie boven passie]], [[Social connection]], [[Pareto principle]], [[Self-transcendence]], [[Suicide prevention]], [[Fasting]], [[Ketone]]

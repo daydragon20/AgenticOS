@@ -96,4 +96,4 @@ afleveringen: 18
 - **Wachtlijst-validatie van een idee**: Bedenk twee ideeën → Zet voor elk een wachtlijstcampagne op met vragen → Vergelijk aantal aanmeldingen (750 versus 4.500 in zijn voorbeeld) → Ga met de data naar angel-investeerders (in zijn geval circa 250.000 pond in een week of twee) — [[0563 - Daniel Priestley Plumbers Out-Earning Lawyers and a Warning About 2029]] `21:36`
 
 ## Verwant
-[[Resilience]], [[Authenticity]], [[Happiness]], [[Parenting]], [[Leadership]], [[Purpose]], [[Childhood trauma]], [[Addiction]], [[Boundaries]], [[Anxiety]], [[Empathy]], [[Creativity]], [[Communication]], [[Loneliness]], [[Friendship]]
+[[Resilience]], [[Happiness]], [[Authenticity]], [[Parenting]], [[Leadership]], [[Purpose]], [[Relationships]], [[Childhood trauma]], [[Addiction]], [[Creativity]], [[Boundaries]], [[Anxiety]], [[Communication]], [[Empathy]], [[Loneliness]]

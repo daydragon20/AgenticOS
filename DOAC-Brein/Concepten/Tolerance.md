@@ -29,4 +29,4 @@ afleveringen: 3
 - **Dopaminefasting**: Neem ongeveer drie weken afstand van externe prikkels (tv, schermen, verwerkt voedsel) → Probeer contact met jezelf en de natuur → Of bouw geleidelijk af of kies abstinentie als dat haalbaar is — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `11:58`
 
 ## Verwant
-[[Stress]], [[Dopamine]], [[Exercise]], [[Addiction]], [[Reward pathway]], [[Relapse]], [[Neuroadaptation]], [[Withdrawal]], [[Drug of choice]], [[Trauma]], [[Neuroplasticity]], [[Self-binding]], [[Homeostasis]], [[Loneliness]], [[Dopamine fasting]]
+[[Dopamine]], [[Exercise]], [[Stress]], [[Addiction]], [[Reward pathway]], [[Homeostasis]], [[Self-binding]], [[Neuroadaptation]], [[Neuroplasticity]], [[Drug of choice]], [[Trauma]], [[Withdrawal]], [[Relapse]], [[Loneliness]], [[Sugar addiction]]

@@ -13,4 +13,4 @@ afleveringen: 1
 - **Betaal jezelf eerst: stort automatisch ongeveer 12,5% van je bruto inkomen in een pensioenrekening.** — Automatisch en voor belasting is de enige manier waarop gewone mensen het volhouden; de 401k-miljonairs spaarden 14% plus kleine werkgeversbijdrage. — [[0550 - Early Retirement Expert A House Vs Stocks, Here's The Truth!]] `18:34`
 
 ## Verwant
-[[Compound interest]], [[Estate planning]], [[Pay yourself first]], [[Automatic investing]], [[Latte factor]], [[Lifestyle creep]], [[Subscription]], [[Dream account]], [[Forced savings]], [[Index fund]], [[Emergency fund]], [[Prenuptial agreement]], [[Asset allocation]], [[Leverage]], [[Target date fund]]
+[[Estate planning]], [[Subscription]], [[Mortgage]], [[Debt]], [[Automatic investing]], [[Financial literacy]], [[Compound interest]], [[Latte factor]], [[Leverage]], [[Asset allocation]], [[Forced savings]], [[Debt snowball]], [[Social Security]], [[Pay yourself first]], [[Target date fund]]

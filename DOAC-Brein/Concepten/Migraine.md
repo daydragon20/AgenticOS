@@ -16,4 +16,4 @@ afleveringen: 1
 - Natriumtekort komt volgens hem voor bij mensen die water filteren zonder te remineraliseren, veel sporten zonder elektrolyten of nooit zout toevoegen; de hersenvliezen (dura) hebben pijnreceptoren en reageren op osmotische gradiënt. ⚠️ — [[0344 - World No. 1 Biohacking Expert I Tested 100,000 People's DNA. This Diet Wi]] `44:14`
 
 ## Verwant
-[[Sodium]], [[Catecholamine]], [[Habit]], [[Glycemic profile]], [[Omega-3]], [[SHBG]], [[Toxins]], [[Homocysteine]], [[Loneliness]], [[Inflammation]], [[Testosterone]], [[Methylation]], [[Insulin resistance]], [[Biomarkers]], [[MTHFR]]
+[[Hydrogen water]], [[Hypertension]], [[Vitamin B12]], [[Arthritis]], [[Breathwork]], [[Catecholamine]], [[Supplements]], [[Grounding]], [[ADHD]], [[Habit]], [[Loneliness]], [[Routine]], [[Strength training]], [[Scientific rigor]], [[Confidence]]

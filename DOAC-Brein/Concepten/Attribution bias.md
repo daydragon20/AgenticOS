@@ -15,4 +15,4 @@ afleveringen: 1
 - **Leren van fouten**: Merk de eerste reflex op: het was de schuld van de ander → Stap bewust terug naar de tweede reflex: wat was mijn aandeel? → Zoek subtiele zaken zoals lichaamstaal of woordkeuze → Overschat je aandeel licht (zie 30% als 10% is) om te leren — [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]] `1:41:24`
 
 ## Verwant
-[[Compound interest]], [[Appearance]], [[Parenting]], [[Skill acquisition]], [[Authoritarianism]], [[Groupthink]], [[Acting]], [[Career]], [[Life's task]], [[Embodiment]], [[Human stupidity]], [[Tribalism]], [[Motivation]], [[Social skills]], [[Emulation]]
+[[Motivation]], [[Emotional regulation]], [[Pornography]], [[Multiple intelligences]], [[Solitude]], [[Resilience]], [[Body language]], [[Embodiment]], [[Mastery]], [[Life's task]], [[Critical thinking]], [[Dopamine]], [[Career change]], [[Loneliness]], [[Creativity]]

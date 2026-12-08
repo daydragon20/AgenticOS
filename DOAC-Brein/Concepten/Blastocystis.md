@@ -13,4 +13,4 @@ afleveringen: 1
 - De parasiet Blastocystis, bij 24% van de Britten aanwezig, is volgens Spector gelinkt aan gezondheid: slanker, minder inwendig vet, lagere bloeddruk. ⚠️ — [[0209 - Doctor Tim Spector The Shocking New Truth About Weight Loss, Calories & D]] `14:56`
 
 ## Verwant
-[[Calorie counting]], [[Food industry lobbying]], [[Gluten intolerance]], [[Gut-brain axis]], [[Epidemiology]], [[Probiotics]], [[Plant diversity]], [[Personalized nutrition]], [[Artificial sweetener]], [[ADHD]], [[Glucose spike]], [[Vitamin supplement]], [[Gut microbiome]], [[Intermittent fasting]], [[Exercise]]
+[[Time-restricted eating]], [[Vitamin supplement]], [[Epidemiology]], [[Glucose spike]], [[ADHD]], [[Plant diversity]], [[Food industry lobbying]], [[Exercise]], [[Calorie counting]], [[Coffee]], [[Fermented food]], [[Intermittent fasting]], [[Personalized nutrition]], [[Gut-brain axis]], [[Olive oil]]

@@ -19,4 +19,4 @@ afleveringen: 1
 - **Luisteren dat iemand helpt (4 A's)**: Aandacht: luister diep met empathie → Acceptatie: probeer de ander niet te veranderen → Appreciatie: zie de uniekheid van de ander → Affectie: laat merken dat je om hem geeft → Geef geen advies — [[0241 - Stress Is Hurting You! 5 Proven Steps To Reverse Its Effects Deepak Chopr]] `01:00:24`
 
 ## Verwant
-[[Parenting]], [[Meditation]], [[Meaning]], [[Stress]], [[Money]], [[Attachment style]], [[Enlightenment]], [[Uncertainty]], [[Parasympathetic nervous system]], [[Self-awareness]], [[Inflammation]], [[Insulin resistance]], [[Social comparison]], [[Apoptosis]], [[Set point]]
+[[Awareness]], [[Affirmation]], [[Social comparison]], [[Incubation]], [[Karma]], [[Relationships]], [[Apoptosis]], [[Enlightenment]], [[Creativity]], [[Play]], [[Spirituality]], [[Uncertainty]], [[Mindfulness]], [[Parasympathetic nervous system]], [[Hustle culture]]

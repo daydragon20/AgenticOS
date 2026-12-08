@@ -38,4 +38,4 @@ afleveringen: 2
 - **Minderen met alcohol via persoonlijke doelen**: Formuleer waarom je wilt minderen in iets wat jou raakt (slaap, productiviteit, sport, gezin) → Kies een concreet plan, bijvoorbeeld twee drinkdagen per week met een vast maximum → Verander je omgeving: geen dagelijkse borrel, geen voorraad in huis als je alles opdrinkt → Plan alternatieve ontspanning voor na het werk → Merk en benoem de winst (uitgerust wakker worden) om je doel te versterken → Zoek medische hulp als het niet lukt — [[0473 - How Alcohol Rewires Your Brain and Increases Cancer Risk by 40%! The Alco]] `1:23:45`
 
 ## Verwant
-[[Addiction]], [[Shame]], [[Anxiety]], [[Dieting]], [[Boundaries]], [[Self-worth]], [[Craving]], [[Self-talk]], [[Self-compassion]], [[All-or-nothing thinking]], [[Self-efficacy]], [[Motivation]], [[Trauma response]], [[Binge eating]], [[Friction]]
+[[Addiction]], [[Dieting]], [[Craving]], [[Motivation]], [[Anxiety]], [[Trauma response]], [[Binge eating]], [[Friction]], [[Boundaries]], [[Trigger and response]], [[Self-compassion]], [[All-or-nothing thinking]], [[Self-worth]], [[Self-efficacy]], [[Self-talk]]

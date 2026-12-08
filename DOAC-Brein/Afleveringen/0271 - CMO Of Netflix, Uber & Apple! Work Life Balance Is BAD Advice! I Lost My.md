@@ -20,7 +20,7 @@ concepten:
   - "[[Reputation]]"
   - "[[Grief]]"
   - "[[Suicide]]"
-  - "[[Survivor's guilt]]"
+  - "[[Survivor guilt]]"
   - "[[Mental health]]"
   - "[[Preeclampsia]]"
   - "[[Forgiveness]]"
@@ -66,7 +66,7 @@ Saint John vertelt hoe haar leven meerdere keren in vlammen opging (staatsgreep,
 - Een leider beschermt het gemoed en vertrouwen van mensen als een idee mislukt: het is niet alleen kiezen van goede ideeën maar beschermen van mensen en ook slechte ideeën, zodat ze weer opstaan. `37:16` — [[Psychological safety]], [[Failure]]
 - Evalueren na een mislukking moet geen straf zijn: bekijk wat goed en fout ging en wat anders kon; soms was alles goed en pakte het gewoon niet. Wie achteraf zegt dat hij het wist moest dat vóór de uitvoering zeggen. `39:21` — [[Failure]], [[Leadership]]
 - Teams worden verliefd op hun eigen idee in de kamer en missen een rode vlag buiten; vergelijkbaar met een outfit die thuis perfect leek en op foto's niet. `40:21` — [[Failure]], [[Marketing]]
-- Na de zelfmoord van haar ex Ben blijft ze schuldgevoel dragen; ze beseft nu dat het zijn keuze was, los van haar liefde of het opnemen van de telefoon, en dat nabestaanden eigen steun nodig hebben. `51:16` — [[Suicide]], [[Survivor's guilt]], [[Grief]]
+- Na de zelfmoord van haar ex Ben blijft ze schuldgevoel dragen; ze beseft nu dat het zijn keuze was, los van haar liefde of het opnemen van de telefoon, en dat nabestaanden eigen steun nodig hebben. `51:16` — [[Suicide]], [[Survivor guilt]], [[Grief]]
 - Het gesprek over suïcide gaat vaak alleen over de persoon in nood; ook de kring eromheen die schuld, verdriet en spijt draagt heeft hulp nodig. `43:29` — [[Suicide]], [[Grief]]
 - Door haar ervaring vraagt ze zich bij een vriend in nood af of zij diens laatste gesprek is, en betrekt ze anderen erbij of rijdt ze zelf langs. `49:42` — [[Mental health]]
 - Mensen proberen vaak te redden wie ze liefhebben en denken beter te weten wat goed voor hen is; hetzelfde geldt andersom: wie van je houdt kan je slecht adviseren omdat ze je context niet hebben. `51:46` — [[Intuition]], [[Mental health]]
@@ -171,7 +171,7 @@ Saint John vertelt hoe haar leven meerdere keren in vlammen opging (staatsgreep,
 - Bamboozled (script) - Spike Lee
 
 ## Concepten
-[[Intuition]], [[Success]], [[Sunday scaries]], [[Destiny]], [[Selfishness]], [[Leadership]], [[Psychological safety]], [[Failure]], [[Reputation]], [[Grief]], [[Suicide]], [[Survivor's guilt]], [[Mental health]], [[Preeclampsia]], [[Forgiveness]], [[Marriage]], [[Interracial relationship]], [[Storytelling]], [[Marketing]], [[Trust]], [[Career]], [[Titles]], [[Self-worth]], [[Curiosity]], [[Resilience]], [[Parenting]]
+[[Intuition]], [[Success]], [[Sunday scaries]], [[Destiny]], [[Selfishness]], [[Leadership]], [[Psychological safety]], [[Failure]], [[Reputation]], [[Grief]], [[Suicide]], [[Survivor guilt]], [[Mental health]], [[Preeclampsia]], [[Forgiveness]], [[Marriage]], [[Interracial relationship]], [[Storytelling]], [[Marketing]], [[Trust]], [[Career]], [[Titles]], [[Self-worth]], [[Curiosity]], [[Resilience]], [[Parenting]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Succes breed definiëren]] *(7 afl.)*

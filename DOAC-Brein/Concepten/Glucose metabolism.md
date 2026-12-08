@@ -18,4 +18,4 @@ afleveringen: 2
 - Mensen met een hoge-normale bloedglucose hadden meer hippocampusatrofie dan mensen met een lage-normale glucose. Zelfs binnen het normale bereik doet glucose dus hersenschade. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `1:15:40`
 
 ## Verwant
-[[Cardiorespiratory fitness]], [[Mitochondria]], [[Glymphatic system]], [[Alcohol]], [[Mediterranean diet]], [[Menopause]], [[Selective estrogen receptor modulator]], [[Amyloid plaque]], [[Omega-3 fatty acids]], [[Women's Health Initiative]], [[Zone 2 training]], [[Hydration]], [[Hormone replacement therapy]], [[Amygdala]], [[Antioxidant]]
+[[Cardiorespiratory fitness]], [[Mitochondria]], [[Endocrine disruptor]], [[Glymphatic system]], [[Alcohol]], [[Perimenopause]], [[Brain fog]], [[Omega-3 fatty acids]], [[Amyloid plaque]], [[Alzheimer's disease]], [[Hydration]], [[Selective estrogen receptor modulator]], [[Women's Health Initiative]], [[Mediterranean diet]], [[Hormone replacement therapy]]

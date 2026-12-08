@@ -23,4 +23,4 @@ afleveringen: 1
 - **Terug naar kantoor stimuleren (Strava-aanpak)**: Kies één vaste dag in de week of maand (bij Strava de woensdag). → Maak de dag aantrekkelijk met gratis lunch, events en de aanwezigheid van senior leiders. → Laat mensen kiezen en verlaag de frictie van de eerste keer. → Als het coördinatiedoel niet wordt gehaald, stel een vaste, duidelijke kantoorroutine (bijvoorbeeld twee dagen) in en probeer iets anders. — [[0148 - Strava Founder How I Motivated 100 Million People To Stay Active Michael]] `41:28`
 
 ## Verwant
-[[Meaning]], [[Consistency]], [[Gamification]], [[Friction]], [[Long-term thinking]], [[Leadership]], [[Competition]], [[Fulfillment]], [[Remote work]], [[Subscription]], [[Burnout]], [[Product-market fit]], [[Work-life balance]], [[Storytelling]], [[Relationships]]
+[[Gamification]], [[Storytelling]], [[Subscription]], [[Layoff]], [[Work-life balance]], [[Relationships]], [[Community]], [[Product-market fit]], [[Competition]], [[Identity]], [[Silicon Valley exit]], [[Friction]], [[Entrepreneurship]], [[Consistency]], [[Long-term thinking]]

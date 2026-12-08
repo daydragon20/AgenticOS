@@ -20,4 +20,4 @@ afleveringen: 1
 - **Akkermansia-ondersteuning**: Eet granaatappel, cranberry, Concord-druif, chilipeper, Chinese zwarte azijn → Evt. een Akkermansia-probioticum — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]] `1:12:07`
 
 ## Verwant
-[[Sodium]], [[Mediterranean diet]], [[Microplastics]], [[Angiogenesis]], [[Added sugar]], [[Green tea]], [[Anti-angiogenic foods]], [[Inflammation]], [[Nitric oxide]], [[Immune system]], [[Cancer stem cell]], [[Health defense systems]], [[Vascular dementia]], [[Brown fat]], [[Immunotherapy]]
+[[Brown fat]], [[Cancer stem cell]], [[Lycopene]], [[Visceral fat]], [[Coffee]], [[Cortisol]], [[Health defense systems]], [[Intermittent fasting]], [[Vascular dementia]], [[Added sugar]], [[Food as medicine]], [[Inflammation]], [[Mediterranean diet]], [[Immunotherapy]], [[Immune system]]

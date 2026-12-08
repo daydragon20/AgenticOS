@@ -13,4 +13,4 @@ afleveringen: 1
 - Een startup is per definitie 'default dood'; je moet kapitaal, talent en bedrijfsrealisatie (klanten, product, go-to-market) in een vliegwiel krijgen. Ervaring bij een groot bedrijf leert je dat niet. — [[0417 - Reid Hoffman, LinkedIn Founder It’s Time To Quit Your Job When You Feel T]] `18:48`
 
 ## Verwant
-[[Compound interest]], [[Parenting]], [[Career]], [[Meaning]], [[Politics]], [[Critical mass]], [[Pitching]], [[Leadership]], [[Self-awareness]], [[Soft assets]], [[Contrarian bet]], [[Character]], [[Infinite learner]], [[Blitzscaling]], [[Tour of duty]]
+[[Resilience]], [[Marriage counseling]], [[Hiring]], [[Soft assets]], [[Pivot]], [[Work-life balance]], [[Relationships]], [[Culture]], [[Pitching]], [[Product-market fit]], [[Compound interest]], [[General purpose technology]], [[Career]], [[Entrepreneurship]], [[Tour of duty]]

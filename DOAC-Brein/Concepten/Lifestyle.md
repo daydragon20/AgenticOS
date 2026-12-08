@@ -13,4 +13,4 @@ afleveringen: 2
 - Extreme leefstijlverschillen (suiker, roken, drinken, obesitas, stilzitten tegenover het tegenovergestelde) geven volgens haar ongeveer 14 jaar verschil in levensverwachting. Het verschil in healthspan is mogelijk 30-40 jaar, omdat de kwaliteit al in de veertig of vijftig inzakt. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `08:44`
 
 ## Verwant
-[[Aging]], [[Alcohol]], [[Depression]], [[Exercise]], [[Relationship patterns]], [[Motivation]], [[Conflict]], [[Purpose]], [[Gut-brain axis]], [[Authenticity]], [[Hedonic adaptation]], [[Cumulative trauma]], [[Self-diagnosis]], [[Catastrophizing]], [[Wellness culture]]
+[[Alcohol]], [[Exercise]], [[Aging]], [[Depression]], [[Relationship patterns]], [[Learning]], [[Gut health]], [[Conflict]], [[Boundaries]], [[Opportunity]], [[Medication]], [[Parenting]], [[Gut-brain axis]], [[Privilege]], [[Breakup]]

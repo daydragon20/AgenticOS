@@ -19,4 +19,4 @@ afleveringen: 3
 - Een sympathische zenuwstelsel in overdrive offert de darm op; trauma houdt de amygdala aan, zet via CRH en cortisol de stressrespons aan, en verstoort darmmotiliteit en barriere. Trauma van voor het tweede levensjaar kan later gezondheidsklachten geven zonder herinnering. — [[0542 - Leaky Gut Expert This Gut Mistake Leads To Cancer. The Cheap Spice That H]] `1:44:46`
 
 ## Verwant
-[[Sleep]], [[Longevity]], [[Parasympathetic nervous system]], [[Heart rate variability]], [[Carbon dioxide]], [[Melatonin]], [[Vitamin D]], [[Aging]], [[Protein]], [[Circadian rhythm]], [[Respiratory sinus arrhythmia]], [[BOLT score]], [[CO2 tolerance]], [[Asthma]], [[Stress]]
+[[Sleep]], [[Longevity]], [[Parasympathetic nervous system]], [[Carbon dioxide]], [[Heart rate variability]], [[Vitamin D]], [[Melatonin]], [[Protein]], [[Aging]], [[Circadian rhythm]], [[Diaphragmatic breathing]], [[Vagus nerve]], [[CO2 tolerance]], [[Lung capacity]], [[Breathwork]]

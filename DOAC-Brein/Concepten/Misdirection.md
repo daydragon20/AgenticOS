@@ -30,4 +30,4 @@ afleveringen: 3
 - De Trump-methode is volgens Harris een buitensporige uitspraak doen zodat de aandacht daarheen gaat (katten en honden eten), terwijl een plan voor lagere prijzen niet aan bod komt. — [[0524 - Kamala Harris America Is At Breaking Point & I'm Deeply Concerned About T]] `51:55`
 
 ## Verwant
-[[Trauma]], [[Goal setting]], [[Communication]], [[Meaning]], [[Motivation]], [[Introversion]], [[Narrative]], [[Skepticism]], [[Shadow]], [[Compassion]], [[Stoicism]], [[Relationships]], [[Authenticity]], [[Embarrassment]], [[Craft mastery]]
+[[Goal setting]], [[Trauma]], [[Communication]], [[Motivation]], [[Relationships]], [[Stoicism]], [[Pride]], [[Law of attraction]], [[Placebo effect]], [[Embarrassment]], [[Narrative]], [[Midlife]], [[Shame]], [[Hypnosis]], [[Anxiety]]

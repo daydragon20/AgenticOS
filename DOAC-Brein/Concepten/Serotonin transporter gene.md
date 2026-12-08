@@ -13,4 +13,4 @@ afleveringen: 1
 - Wat wel erfelijk is: een korte allel op de serotoninereceptor (het 'gevoeligheidsgen') maakt gevoeliger voor stress. Als zulke kinderen in het eerste jaar emotioneel en fysiek aanwezige, gevoelige zorg krijgen, wordt de expressie geneutraliseerd; bij verwaarlozing wordt het erger. ⚠️ — [[0446 - Child Attachment Expert Hidden Dangers Of Daycare, It Might Be Causing Fu]] `11:38`
 
 ## Verwant
-[[Parenting]], [[Hippocampus]], [[ACE]], [[Stimulant medication]], [[Performance pressure]], [[Self-awareness]], [[Divorce]], [[Primary attachment figure]], [[Attachment]], [[Sleep training]], [[Broken record technique]], [[Fight or flight]], [[Emotional regulation]], [[Trauma]], [[Amygdala]]
+[[Attachment]], [[Fight or flight]], [[Emotional regulation]], [[Fatherhood]], [[Broken record technique]], [[Sleep training]], [[Divorce]], [[ADHD]], [[Performance pressure]], [[Values]], [[Cortisol]], [[Parent guidance]], [[Primary attachment figure]], [[Stimulant medication]], [[ACE]]

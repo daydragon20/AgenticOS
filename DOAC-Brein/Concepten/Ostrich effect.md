@@ -13,4 +13,4 @@ afleveringen: 1
 - Veel mensen vermijden hun financiële situatie (ostrich effect): wie bankrekening of rekeningen niet bekijkt uit angst voor het gevoel blijft stuck en weet niet welke kant hij op gaat. — [[0495 - Finance Expert The Truth About Buying a House and How Her 652015 Rule Bui]] `07:42`
 
 ## Verwant
-[[Compound interest]], [[Hedonic treadmill]], [[Debt repayment]], [[Behavioral finance]], [[Passive income]], [[Joint finances]], [[Index fund]], [[Emergency fund]], [[Target date fund]], [[Credit score]], [[652015 rule]], [[Money mindset]], [[Artificial intelligence]], [[Identity]], [[Diminishing returns]]
+[[Renting vs buying]], [[Tax-advantaged account]], [[Diminishing returns]], [[Peace of mind fund]], [[Money mindset]], [[Opportunity cost]], [[Decision reversibility]], [[Compound interest]], [[Identity]], [[Behavioral finance]], [[Passive income]], [[Artificial intelligence]], [[Income growth]], [[Target date fund]], [[Joint finances]]

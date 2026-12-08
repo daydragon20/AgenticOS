@@ -13,4 +13,4 @@ afleveringen: 1
 - **Adem door je neus en doe aan diep ademen.** — Activeert NO in de sinussen en verlaagt de bloeddruk. — [[0461 - The Silenced Scientist The Cure For Alzheimer's Already Exists! Doctors A]] `1:14:56`
 
 ## Verwant
-[[Tongue scraping]], [[Stem cell]], [[Hygiene hypothesis]], [[Sunlight]], [[Healthspan]], [[Telomere]], [[Nitric oxide]], [[Insulin resistance]], [[Nasal breathing]], [[Nitrate]], [[Beetroot]], [[Hormone replacement therapy]], [[Mitochondria]], [[Glycation]], [[Endothelium]]
+[[Glycation]], [[Healthspan]], [[Fluoride]], [[Mouthwash]], [[Nasal breathing]], [[Mitochondria]], [[Stem cell]], [[Alzheimer's disease]], [[Erectile dysfunction]], [[Telomere]], [[Hormone replacement therapy]], [[Nitrate]], [[Oral microbiome]], [[Pharmaceutical industry]], [[Proton pump inhibitor]]

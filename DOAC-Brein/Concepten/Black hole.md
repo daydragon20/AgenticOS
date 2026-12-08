@@ -22,4 +22,4 @@ afleveringen: 3
 - Getijdenkrachten rekken je van hoofd tot voeten, scheuren je in stukken (ruggengraat) en persen je als tandpasta door de singulariteit; het centrum is volgens de relativiteitstheorie oneindig dicht, wat de grens van Einsteins theorie is. — [[0596 - Neil deGrasse Tyson Aliens, Simulation Theory and Black Holes]] `43:55`
 
 ## Verwant
-[[Simulation hypothesis]], [[Curiosity]], [[Extraterrestrial life]], [[Artificial intelligence]], [[Religion]], [[Big Bang]], [[Meaning of life]], [[Dark matter]], [[Multiverse]], [[Parenting]], [[Meaning]], [[Astrology]], [[God of the gaps]], [[Free will]], [[Space exploration]]
+[[Simulation hypothesis]], [[Artificial intelligence]], [[Religion]], [[Curiosity]], [[Extraterrestrial life]], [[Big Bang]], [[Meaning of life]], [[Multiverse]], [[Dark matter]], [[Regret]], [[Critical thinking]], [[Community]], [[Mortality]], [[Creativity]], [[Objective truth]]

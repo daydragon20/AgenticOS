@@ -143,4 +143,4 @@ afleveringen: 30
 - **Doel met accountability**: Kies een kwantificeerbaar doel (bijv. een 10K lopen). → Zet een herinnering voor morgen en een controlemoment over 30 dagen. → Vertel het aan 10 mensen zodat het gênant wordt om niet door te zetten. → Zet vooraf de dingen klaar die slagen helpen. — [[0522 - Oz Pearlman (Mentalist) This Small Mistake Makes People Dislike You! They]] `38:44`
 
 ## Verwant
-[[Leadership]], [[Communication]], [[Resilience]], [[Self-awareness]], [[Trauma]], [[Parenting]], [[Purpose]], [[Happiness]], [[Vulnerability]], [[Relationships]], [[Motivation]], [[Sleep]], [[Therapy]], [[Loneliness]], [[Mental health]]
+[[Leadership]], [[Resilience]], [[Communication]], [[Parenting]], [[Self-awareness]], [[Trauma]], [[Purpose]], [[Happiness]], [[Relationships]], [[Vulnerability]], [[Motivation]], [[Therapy]], [[Sleep]], [[Loneliness]], [[Mental health]]

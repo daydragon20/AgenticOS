@@ -13,4 +13,4 @@ afleveringen: 1
 - Alimentatie is genderblind: succesvolle vrouwen moeten steeds vaker betalen aan lagerverdienende mannen, wat voor sommige feministische cliënten een taboe is. Het is bedoeld om de levensstijl te handhaven of verdiencapaciteit te herstellen. — [[0398 - The Divorce Expert Slippage Is Tearing Marriages Apart! If Kids Are Your]] `2:28:09`
 
 ## Verwant
-[[Parenting]], [[Infidelity]], [[Uncertainty]], [[Divorce]], [[Social comparison]], [[Gaslighting]], [[Wedding]], [[Marriage]], [[Prenuptial agreement]], [[Wealth structuring]], [[Identity]], [[Acceptance]], [[Hospice care]], [[Substance use]], [[Resilience]]
+[[Social comparison]], [[Resilience]], [[Marriage]], [[Gaslighting]], [[Divorce]], [[Wedding]], [[Identity]], [[Uncertainty]], [[Memento mori]], [[Sexual intimacy]], [[Acceptance]], [[Wealth structuring]], [[Grief]], [[Slippage]], [[Parenting]]

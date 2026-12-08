@@ -16,4 +16,4 @@ afleveringen: 2
 - Stap een is inkomen: in je twintigers moet je hard werken, veel dingen proberen en vaak falen; daarna ga je tot ongeveer het midden van je dertigers 'je hoofd naar beneden'. Reizen na je studie is volgens Pal de meest verruimende ervaring. — [[0401 - The Investing & Crypto Expert We Only Have 6 Years Until Everything Chang]] `12:56`
 
 ## Verwant
-[[Compound interest]], [[Wealth]], [[Investing]], [[Suicide]], [[Loneliness]], [[Culture]], [[Artificial intelligence]], [[Masculinity]], [[Parenting]], [[Accountability]], [[Attraction]], [[Mentorship]], [[Motivation]], [[Diversification]], [[Grit]]
+[[Wealth]], [[Investing]], [[Suicide]], [[Culture]], [[Loneliness]], [[Masculinity]], [[Compound interest]], [[Career]], [[Artificial intelligence]], [[Motivation]], [[Pornography]], [[Third places]], [[Resilience]], [[Frugality]], [[Relationships]]

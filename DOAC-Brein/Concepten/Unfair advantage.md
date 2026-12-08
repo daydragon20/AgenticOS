@@ -19,4 +19,4 @@ afleveringen: 2
 - Start alleen waar je een unfair advantage hebt (publiek, netwerk, kennis); iedereen heeft er een. — [[0535 - Passive Income Expert How To Make 10k Per Month In 90 Days!]] `1:55:40`
 
 ## Verwant
-[[Passive income]], [[Equity]], [[First impression]], [[Arbitrage]], [[Status]], [[Mentorship]], [[Motivation]], [[Positioning]], [[Pitching]], [[Total addressable market]], [[Friction]], [[Content creation]], [[Targeting]], [[Partnerships]], [[Confidence]]
+[[Passive income]], [[Equity]], [[Proof]], [[Active listening]], [[Motivation]], [[Arbitrage]], [[Marketing affinity loop]], [[Resilience]], [[Value metrics]], [[Private equity]], [[Hiring]], [[Franchise]], [[Total addressable market]], [[Marketing]], [[Positioning]]

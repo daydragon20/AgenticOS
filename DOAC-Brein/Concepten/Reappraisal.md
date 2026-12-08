@@ -23,4 +23,4 @@ afleveringen: 1
 - **Nervositeit omzetten in opwinding**: Bedenk iets waar je naar uitkijkt dat bij de situatie hoort → Zeg 'ik ben zo opgewonden' voor en tijdens de situatie → Herhaal tot je brein het gelooft (bij vliegen 5-6 keer) — [[0108 - Mel Robbins This One Hack Will Unlock Your Happier Life]] `46:14`
 
 ## Verwant
-[[Habit]], [[Behavioral activation]], [[Self-forgiveness]], [[Purpose]], [[Dissociation]], [[Medication]], [[Fight or flight]], [[Emotional regulation]], [[Visualization]], [[Trauma]], [[Anxiety]], [[Nervous system]], [[Dopamine]], [[Psychological safety]], [[Self-esteem]]
+[[Affirmation]], [[Fight or flight]], [[Emotional regulation]], [[Resilience]], [[Visualization]], [[Psychological safety]], [[Habit]], [[Dopamine]], [[Panic attack]], [[Dissociation]], [[Stuck]], [[Procrastination]], [[Behavioral activation]], [[Cortisol]], [[Medication]]

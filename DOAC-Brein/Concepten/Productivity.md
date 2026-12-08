@@ -58,4 +58,4 @@ afleveringen: 13
 - AI-agents nemen vervelend werk over; Cuban las voor het eerst in 25 jaar weer non-fictie. Agents maken meer mogelijk, wat nieuwe business en nieuwe banen oplevert. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]] `41:04`
 
 ## Verwant
-[[Gratitude]], [[Sleep]], [[Parenting]], [[Meditation]], [[Burnout]], [[Relationships]], [[Resilience]], [[Company culture]], [[Focus]], [[Entrepreneurship]], [[Artificial intelligence]], [[Stress]], [[Leadership]], [[Purpose]], [[Emotional regulation]]
+[[Relationships]], [[Gratitude]], [[Sleep]], [[Resilience]], [[Meditation]], [[Burnout]], [[Parenting]], [[Company culture]], [[Focus]], [[Entrepreneurship]], [[Artificial intelligence]], [[Emotional regulation]], [[Creativity]], [[Leadership]], [[Purpose]]

@@ -63,4 +63,4 @@ afleveringen: 9
 - **Commitment in plaats van motivatie**: Zet emotie opzij → Plan wat er moet gebeuren → Zeg tegen je chimp dat hij mee mag, maar je begint nu → Begin; motivatie volgt de actie → Stop als je lichaam het vraagt — [[0215 - The Mindset Doctor The Secret Man Behind The World's Top Performers Steve]] `1:55:00`
 
 ## Verwant
-[[Communication]], [[Empathy]], [[Parenting]], [[Trust]], [[Social media]], [[Resilience]], [[Grief]], [[Meaning]], [[Purpose]], [[Relationships]], [[Authenticity]], [[Trauma]], [[Forgiveness]], [[Connection]], [[Love]]
+[[Communication]], [[Empathy]], [[Relationships]], [[Social media]], [[Parenting]], [[Trust]], [[Resilience]], [[Grief]], [[Forgiveness]], [[Trauma]], [[Love]], [[Purpose]], [[Authenticity]], [[Connection]], [[Meaning]]

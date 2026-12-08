@@ -14,4 +14,4 @@ afleveringen: 1
 - Een enquete uit 2006 van het Chartered Institute of Personnel and Development meldde dat 76 procent van de werkgevers toegaf kandidaten te discrimineren puur op accent; Vinh haalt deze enquete aan. ⚠️ — [[0449 - The Public Speaking Expert This Speaking Mistake Makes People Ignore You!]] `1:21:07`
 
 ## Verwant
-[[Contextual confidence]], [[Executive presence]], [[Volume]], [[Yes and technique]], [[Vocal foundations]], [[Introversion]], [[Public speaking]], [[Rapport]], [[Tonality]], [[Storytelling]], [[Pause]], [[Filler words]], [[Mirroring]], [[Social anxiety]], [[Neutral ears]]
+[[Body language]], [[Storytelling]], [[Improvisation]], [[Nervousness]], [[Record and review]], [[Communication skills]], [[Tonality]], [[Pause]], [[VAKS]], [[Proxemics]], [[Identity]], [[Kaizen]], [[Yes and technique]], [[Executive presence]], [[Vocal foundations]]

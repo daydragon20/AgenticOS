@@ -20,4 +20,4 @@ afleveringen: 1
 - Krenterige mensen letten alleen op kosten, zien niet welk effect dat op hun omgeving heeft en herinterpreteren hun gedrag als deugd; ze veranderen moeilijk. Spaargeld bestaat om een rijk leven te leven, niet om op te potten. — [[0394 - Ramit Sethi Never Split The Bill, It's A Red Flag & Renting Isn't Wasting]] `44:37`
 
 ## Verwant
-[[Compound interest]], [[Investing]], [[Generosity]], [[Automatic investing]], [[Housing]], [[Diversification]], [[Identity spending]], [[Financial independence]], [[Gender roles]], [[Prenup]], [[Fixed costs]], [[Children and money]], [[Marriage]], [[Index fund]], [[Relationships]]
+[[Marriage]], [[Mortgage]], [[Investing]], [[Debt]], [[Relationships]], [[Budgeting]], [[Gender roles]], [[Opportunity cost]], [[Automatic investing]], [[Housing]], [[Compound interest]], [[Conscious spending plan]], [[Money psychology]], [[Identity spending]], [[Generosity]]

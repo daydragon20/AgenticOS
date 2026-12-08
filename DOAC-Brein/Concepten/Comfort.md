@@ -23,4 +23,4 @@ afleveringen: 3
 - Comfort is een kortetermijnvriend en langetermijnvijand; Steven noemt dat we in een comfortcrisis leven met ziekten die daaruit voortkomen. Hard doen vandaag levert vaak makkelijker morgen op, zoals confrontatie vermijden Stevens vader duur kwam te staan. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `58:28`
 
 ## Verwant
-[[Habit]], [[Communication]], [[Catecholamine]], [[Methylfolate]], [[Homocysteine]], [[Methylation]], [[Insulin resistance]], [[Superhuman protocol]], [[MTHFR]], [[Modifiable risk factor]], [[Hypoxia]], [[Grounding]], [[Mortality science]], [[Fasting]], [[Emotional regulation]]
+[[Habit]], [[Communication]], [[Emotional regulation]], [[Vitamin B12]], [[COMT]], [[Superhuman protocol]], [[Modifiable risk factor]], [[Breathwork]], [[Cold exposure]], [[Catecholamine]], [[Grounding]], [[ADHD]], [[Oxygen therapy]], [[Mortality science]], [[Cortisol]]

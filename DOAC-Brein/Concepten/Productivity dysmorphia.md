@@ -18,4 +18,4 @@ afleveringen: 1
 - Type-A-mensen hebben vaak een type-B-probleem: ze moeten leren ontspannen. Het ontbreekt aan sympathie voor succesvolle maar ongelukkige mensen, maar sommigen hebben een 'parasympathische Goggins' nodig. — [[0541 - Chris Williamson If You Don't Fix This Now, 2026 Is Already Over!]] `2:04:31`
 
 ## Verwant
-[[Habit consistency]], [[Emotional stability]], [[Type 1 and type 2 decisions]], [[Maximizing vs satisficing]], [[Imposter syndrome]], [[Regression to the mean]], [[Postprandial walk]], [[Big Five personality]], [[Goal setting]], [[Unteachable lesson]], [[Deferred life hypothesis]], [[Lonely chapter]], [[Hidden metrics]], [[Annual review]], [[Dating]]
+[[Maximizing vs satisficing]], [[Paradox of choice]], [[Habit consistency]], [[Mold toxicity]], [[Regression to the mean]], [[Big Five personality]], [[Dating]], [[Procrastination]], [[Unteachable lesson]], [[Lonely chapter]], [[Type 1 and type 2 decisions]], [[Deferred life hypothesis]], [[Imposter syndrome]], [[Birth rate]], [[Trade-offs]]

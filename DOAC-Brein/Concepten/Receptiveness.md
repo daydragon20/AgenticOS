@@ -29,4 +29,4 @@ afleveringen: 1
 - **Valideren en doorvragen bij verschil**: Zeg 'het is logisch dat je je zo voelt' → Vraag 'vertel me meer, hoe kwam je daar?' → Hedge of splits jezelf in delen → Gebruik 'en' in plaats van 'maar' en geef pas daarna je mening — [[0537 - Harvard’s Behaviour Expert The Psychology Of Why People Don't Like You!]] `38:17`
 
 ## Verwant
-[[Conversation]], [[Anxiety reappraisal]], [[Listening]], [[Strategic authenticity]], [[Follow-up question]], [[Self-awareness]], [[Loneliness]], [[Vulnerability]], [[Contribution score]], [[Callback]], [[Egocentrism]], [[Validation]], [[TALK framework]], [[Topics]], [[BATNA]]
+[[Digital communication]], [[Strategic authenticity]], [[Listening]], [[Loneliness]], [[Boomerasking]], [[Egocentrism]], [[Question asking]], [[TALK framework]], [[Levity]], [[Topics]], [[Self-awareness]], [[BATNA]], [[Social portfolio]], [[Apology]], [[Conversation]]

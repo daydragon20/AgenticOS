@@ -20,4 +20,4 @@ afleveringen: 2
 - Roken en vapen drogen de mond uit, vernauwen bloedvaten en verminderen de bloedtoevoer; rokers hebben daardoor vaak geen bloedend tandvlees, ook al hebben ze tandvleesziekte. Roken is een van de grootste risicofactoren. — [[0402 - The Functional Dentist New Research Linking Bleeding Gums & Cancer! If Yo]] `1:26:02`
 
 ## Verwant
-[[Pregnancy]], [[Fertility]], [[Sleep]], [[Embryo banking]], [[Egg quality]], [[Ovarian reserve]], [[Sperm health]], [[Stress]], [[Menopause]], [[Miscarriage]], [[Loneliness]], [[Inflammation]], [[Hypothalamic dysfunction]], [[PCOS]], [[Insulin resistance]]
+[[Fertility]], [[Pregnancy]], [[Sleep]], [[IVF]], [[Hypothalamic dysfunction]], [[Regret]], [[Sperm health]], [[Miscarriage]], [[Progesterone]], [[Relationships]], [[Loneliness]], [[Menopause]], [[Infertility]], [[Endometriosis]], [[Exercise]]

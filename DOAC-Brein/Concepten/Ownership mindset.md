@@ -21,4 +21,4 @@ afleveringen: 2
 - Wie zich als consument gedraagt, verliest; wees eigenaar. Robbins rekent voor dat alle iPhones kopen ongeveer 22.000 kostte tegenover 326.000 waard als je het aandeel kocht. ⚠️ — [[0546 - Tony Robbins No One Is Ready For What's Coming! Why The Next Decade Will]] `1:28:14`
 
 ## Verwant
-[[Meaning]], [[Commitment]], [[Social media]], [[Artificial intelligence]], [[Resilience]], [[Creativity]], [[Parenting]], [[Courage]], [[Habit]], [[Career]], [[Positivity]], [[Sin]], [[Cynicism]], [[Resistance]], [[Independence]]
+[[Resilience]], [[Commitment]], [[Creativity]], [[Artificial intelligence]], [[Social media]], [[Meaning]], [[Forgiveness]], [[Fatherhood]], [[Hope]], [[Courage]], [[Science]], [[Self-reliance]], [[Habit]], [[Ethics]], [[Cynicism]]

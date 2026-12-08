@@ -20,4 +20,4 @@ afleveringen: 1
 - **Gedachten vervangen (Mo Gawdat)**: Merk op dat de gedachte een product van je brein is, niet jij → Observeer en analyseer de gedachte op validiteit → Voeg een tegenwicht toe aan de negatieve zin, zoals 'ja, maar hij heeft ook geleefd' → Herhaal dit elke ochtend — [[0077 - Elizabeth Day Opens Up About Heartbreak, Miscarriage & Failure]] `45:36`
 
 ## Verwant
-[[Passion]], [[Career]], [[Leadership]], [[Loneliness]], [[Vulnerability]], [[Social expectations]], [[Failure]], [[Relationships]], [[Heartbreak]], [[Emotional regulation]], [[Soulmate]], [[Cancel culture]], [[Comparison]], [[Social media]], [[Self-worth]]
+[[Emotional regulation]], [[Love languages]], [[Comparison]], [[Resilience]], [[Ambition]], [[Social expectations]], [[Personal responsibility]], [[Relationships]], [[Loneliness]], [[Creativity]], [[Exercise]], [[External validation]], [[Identity]], [[Career]], [[Soulmate]]

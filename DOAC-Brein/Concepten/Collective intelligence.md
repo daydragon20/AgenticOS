@@ -20,4 +20,4 @@ afleveringen: 2
 - Kies een cognitieve toolkit voor een toekomst die je niet kunt voorspellen: generalist zijn, helder denken, weten wie je kunt vertrouwen en relaties persoonlijk opbouwen, omdat schermgemedieerde relaties makkelijk te manipuleren zijn. — [[0376 - The Professor Banned From Speaking Out We Need To Start Preparing! The Te]] `1:39:19`
 
 ## Verwant
-[[Parenting]], [[Complex problems]], [[Skill acquisition]], [[Habit]], [[Career]], [[Meaning]], [[Disruption]], [[Bias]], [[Hypothesis testing]], [[Motivation]], [[Leadership]], [[Public speaking]], [[Innovation]], [[Social connection]], [[Hierarchy]]
+[[Parenting]], [[Motivation]], [[Comparison]], [[Resilience]], [[Echo chamber]], [[Proactivity]], [[Deliberate practice]], [[Growth mindset]], [[Psychological safety]], [[Fundamental attribution error]], [[Praise for effort]], [[Hypothesis testing]], [[Habit]], [[Complex problems]], [[AI]]

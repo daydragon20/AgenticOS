@@ -16,4 +16,4 @@ afleveringen: 2
 - Wetenschappers aarzelden volgens Johnson om China te beschuldigen omdat China veel academisch onderzoek financiert; hij geeft aan dat hij hierin ook mis kan zijn. ⚠️ — [[0392 - (EXCLUSIVE) Boris Johnson They Were Looking at Engineering The Virus And]] `01:21:26`
 
 ## Verwant
-[[Parenting]], [[Insider information]], [[AI alignment]], [[Solar storm]], [[Collective intelligence]], [[Confirmation bias]], [[Existential risk]], [[Seed oil]], [[Adaptive landscape]], [[Vitamin D]], [[Nuclear safety]], [[Universal basic income]], [[Mating strategy]], [[Artificial intelligence]], [[Power grid resilience]]
+[[Pornography]], [[Seed oil]], [[Nuclear safety]], [[Evolutionary mismatch]], [[Power grid resilience]], [[Diminishing returns]], [[Sycophantic AI]], [[Universal basic income]], [[Cartesian crisis]], [[Neuralink]], [[Repurposed drugs]], [[Vitamin D]], [[Institutional trust]], [[Generalist skills]], [[Artificial intelligence]]

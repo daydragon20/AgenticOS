@@ -15,4 +15,4 @@ afleveringen: 1
 - De stam vroeg bananen en touw en wilde weten wie de goede en wie de slechte mensen waren; ze worden bejaagd door drugshandelaren, goudzoekers en houthakkers en ingesloten door ontbossing. — [[0551 - I Met An Uncontacted Tribe They Killed My Friend!]] `44:00`
 
 ## Verwant
-[[Technology and AI]], [[Persistence under uncertainty]], [[Mentorship]], [[Persistence]], [[Purpose]], [[Indigenous knowledge]], [[Snakes]], [[Failure]], [[Conservation]], [[News media]], [[Fundraising]], [[Relationships]], [[Climate]], [[Optimism]], [[Social media]]
+[[Resilience]], [[Persistence under uncertainty]], [[Relationships]], [[Snakes]], [[Plant medicine]], [[Spirituality]], [[Indigenous knowledge]], [[Nature connection]], [[Anterior midcingulate cortex]], [[Persistence]], [[Survivorship bias]], [[Social media]], [[News media]], [[Climate]], [[Fundraising]]

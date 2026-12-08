@@ -17,4 +17,4 @@ afleveringen: 1
 - Een penis krimpt niet door leeftijd zelf maar door gebrek aan bloedtoevoer of door een toenemend vetkussen boven het schaambeen dat de penis lijkt te verkorten. — [[0575 - Sex Scientist Phone Addiction Is Killing Your Sex Life More Than Porn!]] `01:31:26`
 
 ## Verwant
-[[Mediterranean diet]], [[Performance anxiety]], [[Microplastics]], [[Stress]], [[Sensate focus]], [[SHBG]], [[Androgen receptor sensitivity]], [[GLP-1 agonists]], [[Parasympathetic nervous system]], [[Loneliness]], [[Anabolic steroids]], [[Sleep apnea]], [[Testosterone]], [[Endocrine disruptors]], [[Responsive desire]]
+[[Pornography]], [[Anabolic steroids]], [[Kegel exercises]], [[Penis size]], [[Cardiovascular exercise]], [[Dopamine]], [[Loneliness]], [[Sensate focus]], [[Fiber]], [[Androgen receptor sensitivity]], [[Parasympathetic nervous system]], [[Flow state]], [[Sarcopenia]], [[Social influence]], [[GLP-1 agonist]]

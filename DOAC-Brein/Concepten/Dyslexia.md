@@ -36,4 +36,4 @@ afleveringen: 8
 - Zijn moeder hield de diagnose bewust verborgen zodat hij het niet als excuus zou gebruiken; keuzes, niet omstandigheden bepalen lot. Hij maakte zelf de fout om een zoon die het vertelde en daardoor gebruikt het als excuus. — [[0496 - Gavin Newsom, The Next President Of The US America's At Breaking Point &]] `13:20`
 
 ## Verwant
-[[Leadership]], [[Entrepreneurship]], [[Authenticity]], [[Failure]], [[Hiring]], [[Work-life balance]], [[Happiness]], [[Imposter syndrome]], [[Grief]], [[Resilience]], [[Purpose]], [[Risk management]], [[Identity]], [[Apprenticeship]], [[Stress]]
+[[Entrepreneurship]], [[Leadership]], [[Authenticity]], [[Failure]], [[Hiring]], [[Work-life balance]], [[Imposter syndrome]], [[Happiness]], [[Grief]], [[Resilience]], [[Mental health]], [[Conflict resolution]], [[Risk management]], [[Identity]], [[Simplicity]]

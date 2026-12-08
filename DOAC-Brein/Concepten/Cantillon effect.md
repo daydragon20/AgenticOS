@@ -13,4 +13,4 @@ afleveringen: 1
 - Geldhoeveelheid in Canada verdubbelde in tien jaar (1,4 naar 2,8 biljoen) tegen 13% meer woningen; hij noemt dit de reden dat dingen duurder worden, en het Cantillon-effect zorgt dat eerste ontvangers van nieuw geld profiteren. ⚠️ — [[0568 - Pierre Poilievre Why He Says the Economy Is About to Collapse]] `42:38`
 
 ## Verwant
-[[GDP per capita]], [[Inflation]], [[Occupational licensing]], [[Leadership]], [[Tariffs]], [[Monetary policy]], [[Fertility rate]], [[Stoicism]], [[Wokeism]], [[Meritocracy]], [[Authenticity]], [[Regulation]], [[Government size]], [[Theory of Moral Sentiments]], [[Geopolitics]]
+[[Wokeism]], [[Adoption]], [[Monetary policy]], [[Immigration]], [[Tariff]], [[GDP per capita]], [[Inflation]], [[Fertility rate]], [[Resource wealth]], [[Universal basic income]], [[Geopolitics]], [[Regulation]], [[Government size]], [[Stoicism]], [[Thucydides Trap]]

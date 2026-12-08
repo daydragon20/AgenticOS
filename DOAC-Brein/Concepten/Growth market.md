@@ -20,4 +20,4 @@ afleveringen: 1
 - Gezondheid, hybride wellnessclubs en huisdierzorg zijn groeimarkten omdat mensen na corona prioriteit geven aan gezondheid en meer geld aan huisdieren uitgeven dan aan zichzelf of kinderen. ⚠️ — [[0527 - The Woman Who Makes Millionaires Only 1% of People Do This! The PPF Frame]] `46:48`
 
 ## Verwant
-[[Skill acquisition]], [[Delegation]], [[Escapism]], [[Respect versus liking]], [[Leadership]], [[Vision-Commitment-Execution]], [[Passive income]], [[Burnout]], [[Founder bottleneck]], [[Calendar]], [[Tell-Show-Let-Coach]], [[Women's wealth transfer]], [[Goal setting]], [[Stats]], [[Sales]]
+[[Stats]], [[Hiring]], [[Calendar]], [[Founder bottleneck]], [[Model-Mimic-Master-Multiply]], [[Respect versus liking]], [[Escapism]], [[Financial literacy]], [[Be-do-have]], [[Passive income]], [[Artificial intelligence]], [[Burnout]], [[Vision-Commitment-Execution]], [[Goal setting]], [[Skill acquisition]]

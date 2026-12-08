@@ -66,4 +66,4 @@ afleveringen: 16
 - **Kindercontract en wallpaper**: Benoem het patroon (ik moet klein blijven) → Schrijf op hoe dat kind het contract schreef → Schrijf de overtuiging in gewone taal met wat het kost → Plaats als bureaubladachtergrond en zie het dagelijks → Hoor de stem als fictie van een kind — [[0564 - What Hidden Scripts Are Controlling Your Life Right Now]] `49:03`
 
 ## Verwant
-[[Social media]], [[Motivation]], [[Authenticity]], [[Communication]], [[Leadership]], [[Hiring]], [[Acceptance]], [[Novelty]], [[Artificial intelligence]], [[Confidence]], [[Intelligence]], [[Work-life balance]], [[Trauma]], [[Therapy]], [[Focus]]
+[[Social media]], [[Motivation]], [[Authenticity]], [[Communication]], [[Hiring]], [[Relationships]], [[Leadership]], [[Acceptance]], [[Novelty]], [[Artificial intelligence]], [[Confidence]], [[Intelligence]], [[Resilience]], [[Work-life balance]], [[Self-compassion]]

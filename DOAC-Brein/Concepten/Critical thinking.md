@@ -69,4 +69,4 @@ afleveringen: 11
 - **Brutale-eerlijkheids-prompt voor AI**: Leg je idee uit, bijvoorbeeld door erover te praten → Vraag: geef me pros en cons en vertel waarom dit fout is → Of vraag: wees brutaal eerlijk, objectief, vertel me mijn blinde vlekken → Ga met de tegenargumenten in gesprek in plaats van ze te accepteren — [[0574 - Stanford Neuroscientist What Forgetting Your Dreams Says About Your Brain]] `40:59`
 
 ## Verwant
-[[Artificial intelligence]], [[Self-awareness]], [[Happiness]], [[Mortality]], [[Social media]], [[Parenting]], [[Emotional regulation]], [[Communication]], [[Mastery]], [[Leadership]], [[Universal basic income]], [[Motivation]], [[Creativity]], [[Accountability]], [[Vulnerability]]
+[[Artificial intelligence]], [[Self-awareness]], [[Happiness]], [[Mortality]], [[Social media]], [[Parenting]], [[Emotional regulation]], [[Communication]], [[Mastery]], [[Universal basic income]], [[Leadership]], [[Motivation]], [[Creativity]], [[Pornography]], [[Resilience]]

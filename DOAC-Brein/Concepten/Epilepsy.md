@@ -18,4 +18,4 @@ afleveringen: 2
 - **Ketogeen dieet bij behandelresistente epilepsie (als model voor hersenherstel)**: Doe het dieet onder begeleiding van een clinicus. → Houd het volgens Palmer meestal 2 tot 5 jaar vol; de clinicus bepaalt de duur. → Stop daarna het dieet; aanvallen komen meestal niet terug. → Resultaat in epilepsie: ongeveer een derde aanvalsvrij en nog een derde sterk minder aanvallen. — [[0319 - Harvard Psychiatrist THIS Food Is Causing The Mental Health Crisis! - Chr]] `1:14:53`
 
 ## Verwant
-[[Insulin resistance]], [[Bipolar disorder]], [[Oxidative stress]], [[ADHD]], [[Anxiety]], [[Gut microbiome]], [[Cortisol]], [[Ketogenic diet]], [[Ultra-processed food]], [[Mental health epidemic]], [[Inflammation]], [[Metabolic health]], [[Antidepressants]], [[Fasting]], [[Fight or flight]]
+[[ADHD]], [[Cortisol]], [[Oxidative stress]], [[Anxiety]], [[Bipolar disorder]], [[Ultra-processed food]], [[Insulin resistance]], [[Gut microbiome]], [[Ketogenic diet]], [[Fight or flight]], [[Ketone bodies]], [[Metabolic health]], [[Mental health epidemic]], [[Mitochondria]], [[Obesity]]

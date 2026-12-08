@@ -15,4 +15,4 @@ afleveringen: 1
 - Eisen als paspoort of geboorteakte voor stemmen treffen vooral jongeren, minderheden, lage inkomens en gehuwde vrouwen met een andere achternaam; het beeld van massaal stemmende illegale immigranten is volgens haar een complottheorie zonder bewijs, bedoeld om stemmen te kunnen diskwalificeren. ⚠️ — [[0579 - Pulitzer Prize Historian You Won't Notice Until It's Too Late!]] `55:07`
 
 ## Verwant
-[[Paramilitary]], [[Civil service]], [[Autocracy]], [[Gerrymandering]], [[Hedging]], [[Free speech]], [[Democratic backsliding]], [[Leadership]], [[Corruption]], [[Wealth inequality]], [[Oligarchy]], [[Polarization]], [[Disinformation]], [[Rule of law]], [[Journalism]]
+[[Media ownership]], [[Autocracy]], [[Disinformation]], [[Gerrymandering]], [[Wealth inequality]], [[Liberal world order]], [[Democratic backsliding]], [[Free speech]], [[Hedging]], [[Civic nihilism]], [[Oligarchy]], [[Middle powers]], [[Political participation]], [[Paramilitary]], [[Civil service]]

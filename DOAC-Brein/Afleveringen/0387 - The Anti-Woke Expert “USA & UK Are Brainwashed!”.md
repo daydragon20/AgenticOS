@@ -18,7 +18,7 @@ concepten:
   - "[[Political correctness]]"
   - "[[Free speech]]"
   - "[[Freedom of reach]]"
-  - "[[Trade-off]]"
+  - "[[Trade-offs]]"
   - "[[Tradeoff denialism]]"
   - "[[Ideology]]"
   - "[[Tribalism]]"
@@ -99,11 +99,11 @@ Kisin stelt dat het Westen niet van buitenaf maar van binnenuit wordt ondermijnd
 - Strafrechtelijk vervolgen voor online uitingen glijdt af: de Britse Chelsea Russell werd veroordeeld voor een haatmisdrijf omdat ze rapteksten met een scheldwoord plaatste ter nagedachtenis van een overleden vriend, en won pas na jaren in hoger beroep. Kisin noemt het als voorbeeld. `1:24:27` ⚠️ *betwist* — [[Free speech]]
 - Een racistische uitspraak hoort niet strafbaar te zijn tenzij die aanzet tot geweld; sociale gevolgen (vrienden afhaken, kroegbaas die je eruit zet) zijn de normale en juiste reactie. `1:26:01` — [[Free speech]]
 - Een woke-president kan een nog sterkere woke-tegenreactie uitlokken en omgekeerd; Kisin vindt de oorlog in Oekraïne belangrijker en denkt dat Trump het meest kans heeft op een oplossing. `1:27:04` ⚠️ *betwist* — [[Western civilization]]
-- Een duurzame regeling voor Oekraïne vraagt volgens Kisin dat Oekraïne iets opgeeft in ruil voor langetermijnveiligheid via een fysieke barrière, zoals een gedemilitariseerde zone met vredestroepen, omdat eerdere Westerse beloften niet zijn nagekomen. `1:28:37` ⚠️ *betwist* — [[Trade-off]]
+- Een duurzame regeling voor Oekraïne vraagt volgens Kisin dat Oekraïne iets opgeeft in ruil voor langetermijnveiligheid via een fysieke barrière, zoals een gedemilitariseerde zone met vredestroepen, omdat eerdere Westerse beloften niet zijn nagekomen. `1:28:37` ⚠️ *betwist* — [[Trade-offs]]
 - Kisin is van mening veranderd over belasting: rijkdom wordt gemaakt door ondernemers en als je die zwaar belast stoppen ze met mensen aannemen. Het VK ziet volgens hem meer miljonairs vertrekken dan elk ander land; het cijfer is niet gestaafd. `1:31:15` ⚠️ *betwist* — [[Capitalism]]
 - In het VK worden rijken door klassenhaat vaak gezien als bevoorrechten terwijl de meeste rijke mensen hun geld hebben verdiend met iets van waarde en het meestal in hun bedrijf en personeel steken. `1:32:17` — [[Capitalism]]
-- Kisin is minder libertair over drugs geworden: zeer verslavende middelen bij kwetsbaren moeten niet strafbaar zijn maar behandeld worden als gezondheidskwestie. `1:33:19` — [[Trade-off]]
-- Pragmatisme werkt beter dan ideologie: Hongarije halveerde het aantal abortussen zonder verbod door gezinnen financieel te steunen met belastingvoordeel en hulp bij huisvesting. De bewering is van Kisin zonder bron. `1:34:21` ⚠️ *betwist* — [[Trade-off]], [[Ideology]]
+- Kisin is minder libertair over drugs geworden: zeer verslavende middelen bij kwetsbaren moeten niet strafbaar zijn maar behandeld worden als gezondheidskwestie. `1:33:19` — [[Trade-offs]]
+- Pragmatisme werkt beter dan ideologie: Hongarije halveerde het aantal abortussen zonder verbod door gezinnen financieel te steunen met belastingvoordeel en hulp bij huisvesting. De bewering is van Kisin zonder bron. `1:34:21` ⚠️ *betwist* — [[Trade-offs]], [[Ideology]]
 - Politici gebruiken afschrikwekkende beelden (verkrachters over de grens, abortus in negende maand) als wapen om stemmen te winnen; zulke taal werkt omdat ze walging oproept. `1:35:22` — [[Ideology]]
 - Het probleem is niet immigratie maar illegale immigratie: een land kan niet iedereen binnenlaten, dus moet het selecteren; illegale komst omzeilt de keuze en zet wetsgetrouwe aanvragers achter. Daarnaast kan misbruik door criminelen plaatsvinden en kosten (volgens Kisin 8 miljoen pond per dag aan hotels in het VK onder de conservatieven). `1:37:27` ⚠️ *betwist* — [[Immigration]]
 - Wie de omvang van illegale immigratie niet kent, kan ook niet vaststellen of het criminaliteit verhoogt: dat is onbekend. Kisin vindt het risico van mensen die bewust de wet breken niet de moeite waard. `1:40:02` — [[Immigration]]
@@ -129,7 +129,7 @@ Kisin stelt dat het Westen niet van buitenaf maar van binnenuit wordt ondermijnd
 - **Verwerp het idee dat je alle mannen of alle leden van een groep op één lijn kunt zetten.** — Generaliseren over een hele groep is als bij andere groepen onacceptabel. **Hoe:** Spreek over 'toxische mannen' en niet 'mannen'; pas dezelfde standaard toe op elke groep. `1:09:25` — [[Masculinity]]
 - **Verdedig vrijheid van meningsuiting ook voor opvattingen die je niet bevallen.** — Een samenleving die uitingen en grappen verbiedt is geen samenleving die je wilt; vrijheid is nodig om machthebbers te kunnen bekritiseren. **Hoe:** Reageer sociaal (mensen laten weten dat ze zich misdragen) in plaats van strafrechtelijk, behalve bij oproepen tot geweld. `1:25:30` — [[Free speech]]
 - **Leer je kinderen dat hun samenleving bijzonder is en inoculeer ze tegen ideologisch onderwijs.** — Anders verliezen ze het besef wat het waard is om te verdedigen; Kisins ouders deden dit in de Sovjet-Unie. **Hoe:** Neem ze mee naar het buitenland en toon het leven in arme landen; leg uit waar westerse welvaart vandaan komt (vrijheid van expressie en onderzoek, kapitalisme, privébezit, rechtsstaat, menselijke waardigheid); zeg vooraf dat sommige schoolinhoud niet klopt en zeg dat ze met vragen bij jou terechtkunnen. *(voor: Ouders)* `1:21:22` — [[Parenting]], [[Western civilization]]
-- **Kijk naar problemen als afwegingen en zoek pragmatische oplossingen in plaats van ideologische.** — Veel kwesties blijven onopgelost omdat ze moeilijk zijn en beide kanten punten hebben. **Hoe:** Vraag welke prijs elke oplossing heeft; kijk naar voorbeelden die werken, zoals Hongarije bij abortus. `1:33:49` — [[Trade-off]], [[Ideology]]
+- **Kijk naar problemen als afwegingen en zoek pragmatische oplossingen in plaats van ideologische.** — Veel kwesties blijven onopgelost omdat ze moeilijk zijn en beide kanten punten hebben. **Hoe:** Vraag welke prijs elke oplossing heeft; kijk naar voorbeelden die werken, zoals Hongarije bij abortus. `1:33:49` — [[Trade-offs]], [[Ideology]]
 - **Onderscheid legale van illegale immigratie en bepleit selectie en integratie.** — Een land kan niet iedereen toelaten, en illegale komst omzeilt de keuze. **Hoe:** Kies wie komt op vaardigheden en cultuurmatch, in aantallen die integratie toelaten; vang vluchtelingen op in de regio. `1:43:09` — [[Immigration]]
 - **Als je een gesprek voert over een omstreden onderwerp, laat dan zien dat je in goede trouw bent.** — Goede trouw verandert een gesprek net zo als kwade trouw dat doet. **Hoe:** Zoek de waarheid en niet applaus; speel niet mee met basisinstincten voor aandacht. `1:56:03` — [[Free speech]]
 - **Behandel klimaat als pragmatisch technisch probleem.** — Maatregelen die alleen op klimaat optimaliseren schaden mensen, vooral de armste. **Hoe:** Pak het aan met goedkope schone energie en kernenergie, niet met actievormen of het uitbesteden van uitstoot. `1:52:57` — [[Climate change]], [[Nuclear power]]
@@ -208,7 +208,7 @@ Kisin stelt dat het Westen niet van buitenaf maar van binnenuit wordt ondermijnd
 - An Immigrant's Love Letter to the West - Konstantin Kisin
 
 ## Concepten
-[[Wokeness]], [[Victim mindset]], [[Perception]], [[Stereotype threat]], [[Marxism]], [[Intersectionality]], [[Political correctness]], [[Free speech]], [[Freedom of reach]], [[Trade-off]], [[Tradeoff denialism]], [[Ideology]], [[Tribalism]], [[Demoralization]], [[Disinformation]], [[Immigration]], [[Masculinity]], [[Loneliness]], [[Religion]], [[Western civilization]], [[Capitalism]], [[National debt]], [[Social media]], [[Responsibility]], [[Climate change]], [[Nuclear power]], [[Parenting]]
+[[Wokeness]], [[Victim mindset]], [[Perception]], [[Stereotype threat]], [[Marxism]], [[Intersectionality]], [[Political correctness]], [[Free speech]], [[Freedom of reach]], [[Trade-offs]], [[Tradeoff denialism]], [[Ideology]], [[Tribalism]], [[Demoralization]], [[Disinformation]], [[Immigration]], [[Masculinity]], [[Loneliness]], [[Religion]], [[Western civilization]], [[Capitalism]], [[National debt]], [[Social media]], [[Responsibility]], [[Climate change]], [[Nuclear power]], [[Parenting]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Slachtofferrol maakt machteloos]] *(4 afl.)*

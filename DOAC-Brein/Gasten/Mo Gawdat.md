@@ -14,4 +14,4 @@ Egyptische ondernemer, wiskundige en auteur van Solve for Happy en Scary Smart; 
 - [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]] — Gawdat stelt dat AI zelf niet de vijand is maar dat mensen AI inzetten tegen andere mensen: oorlog, surveillance, banenverlies en machtsconcentratie
 
 ## Belangrijkste concepten
-[[Artificial intelligence]], [[Happiness]], [[Universal basic income]], [[Human connection]], [[Neuroplasticity]], [[Gratitude]], [[Grief]], [[Negativity bias]], [[Stoicism]], [[Social media]], [[Relationships]], [[Meditation]], [[AGI]], [[Prisoner's dilemma]], [[Job displacement]]
+[[Artificial intelligence]], [[Happiness]], [[Universal basic income]], [[Human connection]], [[Neuroplasticity]], [[Gratitude]], [[Grief]], [[Negativity bias]], [[Feminine and masculine energy]], [[Stoicism]], [[Social media]], [[Relationships]], [[Meditation]], [[AGI]], [[Prisoner's dilemma]]

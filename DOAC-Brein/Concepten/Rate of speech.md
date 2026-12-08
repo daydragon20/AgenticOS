@@ -18,4 +18,4 @@ afleveringen: 1
 - Nerveuze mensen praten sneller. Vinh noemt 150 woorden per minuut als gemiddelde en 150 tot 180 als goed bereik; boven 210 is het te veel. Zelfverzekerde mensen nemen hun tijd, vergelijkbaar met een leeuw in plaats van prooi. — [[0449 - The Public Speaking Expert This Speaking Mistake Makes People Ignore You!]] `30:44`
 
 ## Verwant
-[[Contextual confidence]], [[Executive presence]], [[Volume]], [[Yes and technique]], [[Vocal foundations]], [[Introversion]], [[Public speaking]], [[Rapport]], [[Tonality]], [[Storytelling]], [[Accent]], [[Pause]], [[Filler words]], [[Mirroring]], [[Social anxiety]]
+[[Body language]], [[Storytelling]], [[Improvisation]], [[Nervousness]], [[Record and review]], [[Communication skills]], [[Tonality]], [[Pause]], [[VAKS]], [[Proxemics]], [[Identity]], [[Kaizen]], [[Yes and technique]], [[Accent]], [[Executive presence]]

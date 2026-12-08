@@ -17,4 +17,4 @@ afleveringen: 2
 - Tourette is volgens Rogen een drang vergelijkbaar met jeuk krabben; tics komen dichtbij compulsie. Hij denkt dat veel mensen met milde tics ongediagnosticeerd zijn. Bij hem zelf is het mild en hij kan de drang goed onderdrukken. ⚠️ — [[0227 - Seth Rogen Opens Up About His Self-Doubt & Struggles That Nobody Sees!]] `40:37`
 
 ## Verwant
-[[Fame]], [[Anxiety]], [[Social media]], [[Cognitive behavioural therapy]], [[Boundaries]], [[Vulnerability]], [[Self-deprecation]], [[Authenticity]], [[Hedonic adaptation]], [[Emotional avoidance]], [[Dating]], [[Health anxiety]], [[Therapy]], [[Catastrophizing]], [[Impostor syndrome]]
+[[Fame]], [[Imposter syndrome]], [[Anxiety]], [[Social media]], [[Catastrophizing]], [[Anticipatory anxiety]], [[Deliberate practice]], [[Overjustification effect]], [[Emotional avoidance]], [[Panic attack]], [[Dating]], [[Self-deprecation]], [[Boundaries]], [[Hedonic adaptation]], [[Songwriting]]

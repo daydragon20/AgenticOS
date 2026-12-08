@@ -48,4 +48,4 @@ afleveringen: 6
 - **Prenup in drie emmers**: Maak drie emmers: van jou, van mij, van ons. → Wat op jouw naam staat blijft van jou (activum of schuld), idem van mij; gezamenlijk wordt verdeeld zoals afgesproken (bijvoorbeeld 50/50). → Bespreek wat je in de gezamenlijke emmer stopt (bonus, rekening). → Leg varianten vast voor kinderen en geen kinderen. → Voer dit gesprek voor het huwelijk, niet tijdens een scheiding. — [[0554 - World No.1 Divorce Lawyer This Is A Sign You’ll Divorce In 10 Years!]] `1:29:17`
 
 ## Verwant
-[[Divorce]], [[Communication]], [[Compound interest]], [[Index fund]], [[Asset allocation]], [[Infidelity]], [[Social comparison]], [[Marriage]], [[Grief]], [[Love]], [[Parenting]], [[Resilience]], [[Slippage]], [[Discipline]], [[Authenticity]]
+[[Divorce]], [[Communication]], [[Compound interest]], [[Asset allocation]], [[Index fund]], [[Social comparison]], [[Marriage]], [[Love]], [[Infidelity]], [[Grief]], [[Resilience]], [[Slippage]], [[Parenting]], [[Emotional regulation]], [[Mortgage]]

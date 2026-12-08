@@ -12,4 +12,4 @@ afleveringen: 1
 - De migrating motor complex veegt de darm tussen maaltijden schoon maar wordt verstoord door eten; ongeveer 4 uur tussen maaltijden laat de darm in ritme komen. — [[0542 - Leaky Gut Expert This Gut Mistake Leads To Cancer. The Cheap Spice That H]] `1:34:55`
 
 ## Verwant
-[[Omega-3]], [[Melatonin]], [[Constipation]], [[Sympathetic nervous system]], [[Gut barrier]], [[Cirrhosis]], [[Blood sugar]], [[Antibiotics]], [[Parasympathetic nervous system]], [[Loneliness]], [[Human milk oligosaccharides]], [[Cognitive behavioral therapy]], [[Immune system]], [[Allergy]], [[Bristol stool scale]]
+[[Time-restricted eating]], [[Whole food]], [[Fructan]], [[Longevity]], [[Cytokines]], [[Healthy fats]], [[Loneliness]], [[Exercise]], [[Fiber]], [[Cirrhosis]], [[Parkinson's disease]], [[Zinc]], [[Breastfeeding]], [[Vitamin D]], [[Fermented food]]

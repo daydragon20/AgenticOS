@@ -15,4 +15,4 @@ afleveringen: 1
 - Gridlock leidt tot economische instorting, criminaliteit en tribalisme; vijanden profiteren van de interne strijd. ⚠️ — [[0506 - Former CIA Spies The CIA Tried To Ban This Story! We're Leaving The US by]] `2:21:52`
 
 ## Verwant
-[[Risk assessment]], [[Living in the present]], [[Compartmentalization]], [[Need to know]], [[Double agent]], [[Head trash]], [[Trust]], [[Stress management]], [[Nationalism]], [[Ownership]], [[Rationalization]], [[Elicitation]], [[Espionage]], [[Counterintelligence]], [[Hiring]]
+[[Counterintelligence]], [[Compartmentalization]], [[Risk assessment]], [[Living in the present]], [[Hiring]], [[Cell model]], [[Geopolitics]], [[Counter-elicitation]], [[Double agent]], [[Nationalism]], [[Surveillance detection]], [[Head trash]], [[Need to know]], [[Gridlock]], [[Espionage]]

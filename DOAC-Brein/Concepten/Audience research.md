@@ -15,4 +15,4 @@ afleveringen: 1
 - Mensen ontdekken muziek via verschillende kanalen (radio, Spotify, spinning, Instagram, billboards); hij vraagt fans na afloop waar ze hun kaartje kochten. Jongeren zagen advertenties op Instagram, 30-plussers billboards of Facebook-links. — [[0152 - Example The Dark Side Of Money & Fame]] `59:47`
 
 ## Verwant
-[[Parenting]], [[Infidelity]], [[Meditation]], [[Boundaries]], [[Stress]], [[Mentorship]], [[Miscarriage]], [[Fitness]], [[Honesty]], [[Loneliness]], [[Competition]], [[Self-medication]], [[Timing]], [[Immune system]], [[Music industry]]
+[[Nature]], [[Resilience]], [[Marketing]], [[Breathwork]], [[Miscarriage]], [[Relationships]], [[Recovery]], [[ADHD]], [[Loneliness]], [[Creativity]], [[Childbirth]], [[Spirituality]], [[Running]], [[Music industry]], [[Competition]]

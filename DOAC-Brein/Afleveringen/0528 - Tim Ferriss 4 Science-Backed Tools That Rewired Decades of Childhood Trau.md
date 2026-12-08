@@ -21,7 +21,7 @@ concepten:
   - "[[Accelerated TMS]]"
   - "[[Metabolic psychiatry]]"
   - "[[Ketogenic diet]]"
-  - "[[Ketones]]"
+  - "[[Ketone]]"
   - "[[Psychedelic-assisted therapy]]"
   - "[[Vagus nerve stimulation]]"
   - "[[Heart rate variability]]"
@@ -77,7 +77,7 @@ Ferriss beschrijft een leerraamwerk (DSSS) en een manier om projecten te kiezen 
 - Een 14-jarige zelfbeschadiger die jaren in crisis zat, was na 3 dagen versnelde TMS terug bij zichzelf, en met boosters elke 3 tot 6 maanden bleef dat standhouden (anekdote van een vriend). `40:27` ⚠️ *betwist* — [[Accelerated TMS]]
 - TMS gebruikt magneten en voelt als tikken op de zijkant van het hoofd; het veiligheidsprofiel is zeer gunstig met minimaal neerwaarts risico, en er is klinisch bewijs naast anekdotes. `41:29` — [[Accelerated TMS]]
 - Metabole psychiatrie (Chris Palmer, Harvard): mensen die tien jaar op 15 medicijnen voor schizofrenie zaten, kwamen volgens Ferriss binnen 3 tot 6 maanden van alle medicatie af via een ketogeen dieet. `42:33` ⚠️ *betwist* — [[Metabolic psychiatry]], [[Ketogenic diet]]
-- Bij hoge Alzheimer-aanleg overweegt Ferriss een maand strikte ketose per jaar en een week water vasten per jaar voor mitochondriën, cellulaire opruiming en minder plaque. `43:04` ⚠️ *betwist* — [[Ketogenic diet]], [[Fasting]], [[Ketones]]
+- Bij hoge Alzheimer-aanleg overweegt Ferriss een maand strikte ketose per jaar en een week water vasten per jaar voor mitochondriën, cellulaire opruiming en minder plaque. `43:04` ⚠️ *betwist* — [[Ketogenic diet]], [[Fasting]], [[Ketone]]
 - Bij therapieresistente PTSD met 14 tot 17 jaar diagnose zagen studies na twee tot drie psychedelische sessies volgens hem meer dan 50% volledige remissie; dat stelt de basisaannames van de psychiatrie ter discussie. `44:07` ⚠️ *betwist* — [[Psychedelic-assisted therapy]]
 - Psychedelica kunnen kritieke ontwikkelperioden heropenen (Gül Dölen), wat ze mogelijk bruikbaar maakt voor herstel van motoriek na een beroerte. `44:37` ⚠️ *betwist* — [[Psychedelic-assisted therapy]]
 - Veel van wat over vagusnerfstimulatie rondgaat is pseudowetenschap; de nervus vagus bestaat uit twee bundels met elk ongeveer 100.000 vezels, die vrijwel alle organen raken, inclusief de darmen. `45:08` — [[Vagus nerve stimulation]], [[Gut-brain axis]]
@@ -212,7 +212,7 @@ Ferriss beschrijft een leerraamwerk (DSSS) en een manier om projecten te kiezen 
 - The 4-Hour Chef - Tim Ferriss
 
 ## Concepten
-[[Meta-learning]], [[DSSS framework]], [[Pareto principle]], [[Incentives]], [[Energie boven passie]], [[Self-transcendence]], [[Childhood trauma]], [[Compartmentalization]], [[Major depressive disorder]], [[Accelerated TMS]], [[Metabolic psychiatry]], [[Ketogenic diet]], [[Ketones]], [[Psychedelic-assisted therapy]], [[Vagus nerve stimulation]], [[Heart rate variability]], [[Bioelectric medicine]], [[Gut-brain axis]], [[Internal Family Systems]], [[MDMA-assisted psychotherapy]], [[Paradox of choice]], [[Variable reward]], [[Social connection]], [[Mini-retirement]], [[Fasting]]
+[[Meta-learning]], [[DSSS framework]], [[Pareto principle]], [[Incentives]], [[Energie boven passie]], [[Self-transcendence]], [[Childhood trauma]], [[Compartmentalization]], [[Major depressive disorder]], [[Accelerated TMS]], [[Metabolic psychiatry]], [[Ketogenic diet]], [[Ketone]], [[Psychedelic-assisted therapy]], [[Vagus nerve stimulation]], [[Heart rate variability]], [[Bioelectric medicine]], [[Gut-brain axis]], [[Internal Family Systems]], [[MDMA-assisted psychotherapy]], [[Paradox of choice]], [[Variable reward]], [[Social connection]], [[Mini-retirement]], [[Fasting]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Keto onder medische begeleiding]] *(5 afl.)*

@@ -23,4 +23,4 @@ afleveringen: 1
 - **Gespreksdoelen plotten met het compass**: Kies een recent gesprek van meer dan 5 minuten → Bedenk wat je wilde bereiken en hoe je je wilde voelen → Noteer tijdsbeperking → Plot je doelen in de vier kwadranten: connection, savoring, protection, advancing — [[0537 - Harvard’s Behaviour Expert The Psychology Of Why People Don't Like You!]] `26:45`
 
 ## Verwant
-[[Conversation]], [[Anxiety reappraisal]], [[Listening]], [[Strategic authenticity]], [[Follow-up question]], [[Self-awareness]], [[Loneliness]], [[Vulnerability]], [[Contribution score]], [[Callback]], [[Egocentrism]], [[Validation]], [[TALK framework]], [[Topics]], [[BATNA]]
+[[Digital communication]], [[Strategic authenticity]], [[Listening]], [[Loneliness]], [[Boomerasking]], [[Egocentrism]], [[Question asking]], [[TALK framework]], [[Levity]], [[Topics]], [[Self-awareness]], [[BATNA]], [[Social portfolio]], [[Apology]], [[Conversation]]

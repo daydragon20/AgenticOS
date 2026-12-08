@@ -35,7 +35,7 @@ concepten:
   - "[[Loneliness]]"
   - "[[Solitude]]"
   - "[[Social connection]]"
-  - "[[Affirmations]]"
+  - "[[Affirmation]]"
   - "[[Vitamin D]]"
   - "[[Career]]"
   - "[[Stress]]"
@@ -105,7 +105,7 @@ Echt geluk ("core happiness") is geen bestemming of kortstondige pleziertjes ("j
 - **Zeg dagelijks hallo, glimlach en bedank mensen om je heen (barista, buschauffeur, bezorger, postbode).** — Het activeert het sociometer-netwerk, geeft gevoel van verbinding en veilige wereld, en werkt aan geluk en control. **Hoe:** Maak kleine vriendelijke gebaren onderdeel van je dagelijkse routine. `23:21` — [[Social connection]], [[Locus of control]]
 - **Neem dagelijks 10 minuten zonder telefoon, muziek of app; zit en schrijf eventueel in een journal.** — Je leert wat jij denkt, ontdekt stress vroeg en kunt bijsturen. **Hoe:** Bij voorkeur 's ochtends; laat gedachten en lichaamssignalen opkomen. Let op bijvoorbeeld spanning in je rug als vroegwaarschuwing. `1:06:46` — [[Solitude]], [[Stress]]
 - **Neem elke zomer een korte pauze van sociale media.** — Het geeft ruimte om eigen gedachten te ontdekken, los van wat de wereld denkt. **Hoe:** Begin met een paar dagen; Chatterjee voelde zich na twee weken niet meer geneigd terug te gaan. `1:06:15` — [[Solitude]]
-- **Bouw een ochtendroutine met drie M's: mindfulness, movement, mindset.** — Het verlaagt de micro stress doses, voedt het gevoel van controle en geeft veerkracht voor de dag. **Hoe:** Chatterjee's eigen routine duurt ongeveer 30 min: ademwerk en meditatie; terwijl de koffie trekt (15 g koffie in een french press, 250 g water, 5 min timer) een bodyweight- of kettlebelworkout in pyjama in de keuken; daarna ongeveer 10 min lezen van iets positiefs; en affirmaties ('ik ben gelukkig, ik ben kalm, ik ben stressvrij') ongeveer een minuut, bij hem samen met zijn dochter. Begin klein en bouw uit; doe geen sociale media of e-mail in de ochtend. *(voor: Iedereen; ook met slechts vijf minuten.)* `1:15:03` — [[Morning routine]], [[Micro stress dose]], [[Affirmations]]
+- **Bouw een ochtendroutine met drie M's: mindfulness, movement, mindset.** — Het verlaagt de micro stress doses, voedt het gevoel van controle en geeft veerkracht voor de dag. **Hoe:** Chatterjee's eigen routine duurt ongeveer 30 min: ademwerk en meditatie; terwijl de koffie trekt (15 g koffie in een french press, 250 g water, 5 min timer) een bodyweight- of kettlebelworkout in pyjama in de keuken; daarna ongeveer 10 min lezen van iets positiefs; en affirmaties ('ik ben gelukkig, ik ben kalm, ik ben stressvrij') ongeveer een minuut, bij hem samen met zijn dochter. Begin klein en bouw uit; doe geen sociale media of e-mail in de ochtend. *(voor: Iedereen; ook met slechts vijf minuten.)* `1:15:03` — [[Morning routine]], [[Micro stress dose]], [[Affirmation]]
 - **Als je geen tijd hebt: doe een routine van vijf minuten.** — Een patiënte met stressverergerde huidklachten zag haar klachten met meer dan 50% dalen. **Hoe:** Eén minuut 3-4-5 ademhaling (3 tellen in, 4 vasthouden, 5 uit; langere uitademing activeert de ontspanningsrespons), twee minuten yoga, twee minuten affirmaties. *(voor: Drukke ouders en werkenden)* `1:19:42` — [[Morning routine]], [[Stress]]
 - **Maak een nieuwe gewoonte zo makkelijk mogelijk en plak hem aan een bestaande gewoonte.** — Gemak en een betrouwbare trigger zijn de twee regels van gedragsverandering; hij heeft drie jaar geen dag gemist met een vijfminutenworkout. **Hoe:** Laat spullen zichtbaar liggen (kettlebell in de keukenhoek), geen kleren wisselen, geen workout opzoeken. Koppel de workout aan het zetten van koffie. Verberg spullen niet in de kast. `1:21:14` — [[Habit stacking]], [[Behavior change]]
 - **Plan gewoonten voor als je motivatie laag is.** — Motivatie komt en gaat; wie op motivatie bouwt, valt na twee weken terug. **Hoe:** Ontwerp gedrag dat zo klein en makkelijk is dat je het ook doet op een slechte dag, in plaats van een uur rennen vier keer per week. `1:23:19` — [[Motivation wave]], [[Behavior change]]
@@ -140,7 +140,7 @@ Echt geluk ("core happiness") is geen bestemming of kortstondige pleziertjes ("j
 2. Movement: bij het koffiezetten (15 g koffie, 250 g water, 5 min timer) een korte bodyweight- of kettlebelworkout in pyjama.
 3. Koffie drinken en ongeveer 10 min iets positiefs lezen.
 4. Mindset: affirmaties ('ik ben gelukkig, ik ben kalm, ik ben stressvrij') ongeveer een minuut.
-[[Morning routine]], [[Affirmations]], [[Habit stacking]]
+[[Morning routine]], [[Affirmation]], [[Habit stacking]]
 ### Vijfminutenroutine `1:19:42`
 1. Eén minuut 3-4-5 ademhaling: 3 tellen in, 4 vasthouden, 5 uit.
 2. Twee minuten yoga.
@@ -226,7 +226,7 @@ Echt geluk ("core happiness") is geen bestemming of kortstondige pleziertjes ("j
 - Happy Mind, Happy Life - Rangan Chatterjee
 
 ## Concepten
-[[Core happiness]], [[Junk happiness]], [[Alignment]], [[Locus of control]], [[Values]], [[Identity]], [[External validation]], [[Self-awareness]], [[Perspective taking]], [[Empathy]], [[Self-compassion]], [[Victimhood]], [[Trauma]], [[Morning routine]], [[Micro stress dose]], [[Stress threshold]], [[Habit stacking]], [[Behavior change]], [[Motivation wave]], [[Sleep]], [[Circadian rhythm]], [[Caffeine]], [[REM sleep]], [[Loneliness]], [[Solitude]], [[Social connection]], [[Affirmations]], [[Vitamin D]], [[Career]], [[Stress]]
+[[Core happiness]], [[Junk happiness]], [[Alignment]], [[Locus of control]], [[Values]], [[Identity]], [[External validation]], [[Self-awareness]], [[Perspective taking]], [[Empathy]], [[Self-compassion]], [[Victimhood]], [[Trauma]], [[Morning routine]], [[Micro stress dose]], [[Stress threshold]], [[Habit stacking]], [[Behavior change]], [[Motivation wave]], [[Sleep]], [[Circadian rhythm]], [[Caffeine]], [[REM sleep]], [[Loneliness]], [[Solitude]], [[Social connection]], [[Affirmation]], [[Vitamin D]], [[Career]], [[Stress]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Late cafeïne verstoort slaap]] *(13 afl.)*

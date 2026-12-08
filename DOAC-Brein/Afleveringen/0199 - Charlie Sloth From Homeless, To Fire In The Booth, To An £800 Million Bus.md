@@ -11,7 +11,7 @@ themas:
 concepten:
   - "[[Self-belief]]"
   - "[[Self-doubt]]"
-  - "[[Visualisation]]"
+  - "[[Visualization]]"
   - "[[Branding]]"
   - "[[Integrity]]"
   - "[[Intellectual property]]"
@@ -44,7 +44,7 @@ Charlie Sloth ging van opgroeien in een arme wijk en wonen in een schuur zonder 
 - Opgroeien in een omgeving waar vrienden worden gedood of de gevangenis ingaan gaf Sloth een gevoel van onkwetsbaarheid en de drang om mensen die niets in hem zagen ongelijk te geven. `02:36` — [[Resilience]], [[Class]]
 - Informatie is een privilege: op zijn 17e wist hij niet wat een universiteit was, omdat niemand in zijn omgeving erheen ging en er geen internet was om het zelf te leren. `14:34` — [[Class]], [[Role model]]
 - Zijn vader zei hem 'je zult nooit zo succesvol zijn als ik'. Jaren later bleek hij succes te bedoelen als vader en mens, niet als geld. De afwijzende opmerking had hem toch als brandstof gediend zonder dat hij het besefte. `05:42` — [[Resilience]], [[Self-doubt]]
-- Zijn zelfvertrouwen was het enige dat hem onderscheidde van oude vrienden. Doelbeelden in zijn studio hielpen hem ze onbewust te bereiken, omdat zijn omgeving net zo bepalend werd als eerder zijn buurt. `16:10` — [[Self-belief]], [[Visualisation]]
+- Zijn zelfvertrouwen was het enige dat hem onderscheidde van oude vrienden. Doelbeelden in zijn studio hielpen hem ze onbewust te bereiken, omdat zijn omgeving net zo bepalend werd als eerder zijn buurt. `16:10` — [[Self-belief]], [[Visualization]]
 - Zelfvertrouwen en twijfel bestaan naast elkaar. Sloth twijfelt nog steeds aan zichzelf en ziet dat als veiligheidsmechanisme dat zelfvertrouwen op de grens van arrogantie houdt; mensen die twijfel ontkennen zijn volgens hem het dichtst bij arrogantie. `28:12` — [[Self-doubt]], [[Self-belief]]
 - Hij koos succes boven geld: als hij de beste werd, zou het geld volgen. Rond 2021 besloot hij definitief iets te doen waar hij van hield en de beloning te laten volgen in plaats van geld te jagen. `19:48` — [[Work ethic]], [[Self-belief]]
 - Zijn werkschema in de schuurperiode was 18-20 uur per dag, zeven dagen per week, met opstaan om 5 uur zodat hij vier uur voorsprong had zonder mails, telefoons of afleiding. `22:55` — [[Work ethic]], [[Resilience]]
@@ -76,11 +76,11 @@ Charlie Sloth ging van opgroeien in een arme wijk en wonen in een schuur zonder 
 - Hij werd opgeleid door zijn grootvader (de eerste die in hem geloofde) en later zijn coach 'Arrow', die verder keek dan kleding en taal en zijn drijfkracht richtte; hij denkt na over hoe hij zijn team kan belonen. `1:36:49` — [[Role model]], [[Team building]]
 
 ## Concreet advies
-- **Stel een richting (sat nav) in én zet door (gaspedaal).** — De host introduceerde de analogie en Sloth herkende dat hij beide deed. **Hoe:** Gebruik de analogie van een auto: alleen gas geven zonder bestemming laat je verdwalen; een bestemming zonder gas laat je in de garage staan. Combineer doel en handelen. `18:12` — [[Visualisation]], [[Work ethic]]
-- **Hang je doelen zichtbaar in je omgeving.** — Hij bereikte zijn doelen zo onbewust, omdat je omgeving je gedrag vormt. **Hoe:** Plaats beelden van wat je wilt bereiken in je werkruimte, zodat ze deel van je omgeving worden zonder dat je er elke dag bewust aan denkt. `16:40` — [[Visualisation]]
+- **Stel een richting (sat nav) in én zet door (gaspedaal).** — De host introduceerde de analogie en Sloth herkende dat hij beide deed. **Hoe:** Gebruik de analogie van een auto: alleen gas geven zonder bestemming laat je verdwalen; een bestemming zonder gas laat je in de garage staan. Combineer doel en handelen. `18:12` — [[Visualization]], [[Work ethic]]
+- **Hang je doelen zichtbaar in je omgeving.** — Hij bereikte zijn doelen zo onbewust, omdat je omgeving je gedrag vormt. **Hoe:** Plaats beelden van wat je wilt bereiken in je werkruimte, zodat ze deel van je omgeving worden zonder dat je er elke dag bewust aan denkt. `16:40` — [[Visualization]]
 - **Begin je dag vroeg om voorsprong te nemen op afleiding.** — Je hebt vier uur voorsprong op iedereen voor ze beginnen. **Hoe:** Sta om 5 uur op en werk vier uur zonder mail, telefoon of berichten. *(niet voor: Hij combineerde dit met 18-20 uur werken per dag en kostte hem gezinstijd; niet als blauwdruk voor balans.)* `22:55` — [[Work ethic]]
 - **Jaag succes na, niet geld.** — Geld volgt op het winnen; hij zegt wel dat het uiteindelijk altijd ook om geld gaat. **Hoe:** Word de beste in iets waar je van houdt en laat de beloning volgen. `19:48` — [[Work ethic]], [[Self-belief]]
-- **Wees zo anders en luid als mogelijk is om op te vallen.** — Disruptief zijn is zijn principe sinds jonge leeftijd. **Hoe:** Weiger te doen wat iedereen doet (zoals vlogs maken) en bedenk een eigen vorm. `24:30` — [[Branding]], [[Creativiteit]]
+- **Wees zo anders en luid als mogelijk is om op te vallen.** — Disruptief zijn is zijn principe sinds jonge leeftijd. **Hoe:** Weiger te doen wat iedereen doet (zoals vlogs maken) en bedenk een eigen vorm. `24:30` — [[Branding]], [[Creativity]]
 - **Bouw een merk dat een probleem oplost voor een gemeenschap.** — Zo bleef Fire in the Booth meerdere keren van de dood gespaard. **Hoe:** Zorg dat het merk bij de gemeenschap hoort, geen producten pusht, en doorstaat dat anderen zeggen dat het 'klaar' is; herpositioneer wanneer nodig. `38:33` — [[Branding]], [[Integrity]]
 - **Neem nooit geld voor posities die je merk geloofwaardig maken.** — Integriteit is wat het merk bijzonder maakt. **Hoe:** Neem geen cheques van artiesten of labels voor vermelding of plaatsing. `41:08` — [[Integrity]]
 - **Bewaar kwaliteitsnormen, ook als iets commercieel zou werken.** — Uitgeven van middelmatig werk is contraproductief en schaadt de artiest en het merk. **Hoe:** Publiceer niets dat niet goed genoeg is, ook niet voor views of van een groot geworden artiest; geef de ander bij voorkeur direct de kans om het opnieuw te doen. `48:21` — [[Integrity]], [[Reputation]]
@@ -157,7 +157,7 @@ Charlie Sloth ging van opgroeien in een arme wijk en wonen in een schuur zonder 
 > Impossible is nothing.
 
 ## Concepten
-[[Self-belief]], [[Self-doubt]], [[Visualisation]], [[Branding]], [[Integrity]], [[Intellectual property]], [[Ownership]], [[Work ethic]], [[Audience understanding]], [[Shadow marketing]], [[Delegation]], [[Imposter syndrome]], [[Work-life balance]], [[Workaholism]], [[Growth mindset]], [[Class]], [[Role model]], [[Reputation]], [[Team building]], [[Resilience]]
+[[Self-belief]], [[Self-doubt]], [[Visualization]], [[Branding]], [[Integrity]], [[Intellectual property]], [[Ownership]], [[Work ethic]], [[Audience understanding]], [[Shadow marketing]], [[Delegation]], [[Imposter syndrome]], [[Work-life balance]], [[Workaholism]], [[Growth mindset]], [[Class]], [[Role model]], [[Reputation]], [[Team building]], [[Resilience]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Tijd voor zelfreflectie]] *(2 afl.)*

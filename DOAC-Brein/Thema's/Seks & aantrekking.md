@@ -6,7 +6,7 @@ type: thema
 46 afleveringen.
 
 ## Kernconcepten
-[[Pornography]], [[Communication]], [[Loneliness]], [[Infidelity]], [[Attachment style]], [[Resilience]], [[Marriage]], [[Testosterone]], [[Sleep]], [[Dopamine]], [[Monogamy]], [[Dating apps]], [[Cortisol]], [[Intimacy]], [[Vulnerability]], [[Narcissism]], [[Responsive desire]], [[Menopause]], [[Erectile dysfunction]], [[Hypergamy]], [[Alcohol]], [[Oxytocin]], [[Grief]], [[Novelty]], [[Self-esteem]], [[Gratitude]], [[Social connection]], [[Paradox of choice]], [[Empathy]], [[Estrogen]], [[Stress]], [[Gender roles]], [[Pelvic floor]], [[Acceptance]], [[Mindfulness]], [[Performance anxiety]], [[Sex education]], [[Identity]], [[Trauma]], [[Conflict resolution]]
+[[Pornography]], [[Communication]], [[Loneliness]], [[Infidelity]], [[Attachment style]], [[Resilience]], [[Marriage]], [[Testosterone]], [[Sleep]], [[Dating apps]], [[Dopamine]], [[Monogamy]], [[Cortisol]], [[Intimacy]], [[Vulnerability]], [[Narcissism]], [[Responsive desire]], [[Menopause]], [[Erectile dysfunction]], [[Hypergamy]], [[Alcohol]], [[Oxytocin]], [[Grief]], [[Novelty]], [[Self-esteem]], [[Gratitude]], [[Social connection]], [[Paradox of choice]], [[Empathy]], [[Estrogen]], [[Endocrine disruptor]], [[Stress]], [[Gender roles]], [[Pelvic floor]], [[Acceptance]], [[Mindfulness]], [[Performance anxiety]], [[Sex education]], [[Identity]], [[Trauma]]
 
 ## Afleveringen
 - [[0633 - How Did Jensen Huang Fall For A Chinese Spy]]

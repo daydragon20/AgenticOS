@@ -9,4 +9,4 @@ Harvard-getrainde psychiater (opleiding aan Cambridge Hospital, ruim 25 jaar pra
 - [[0429 - Keto Diet Specialist What The Keto Diet Is Really Doing To Your Body! Can]] — Ede stelt dat de echte drijvers van veel psychische klachten hersenontsteking, oxidatieve stress en insulineresistentie zijn, en dat 'chemische onbalans' daar het gevolg van is
 
 ## Belangrijkste concepten
-[[Metabolic psychiatry]], [[Ketogenic diet]], [[Ketosis]], [[Insulin resistance]], [[Insulin]], [[Neuroinflammation]], [[Oxidative stress]], [[Metabolic flexibility]], [[Keto flu]], [[Electrolytes]], [[Ultra-processed food]], [[Refined carbohydrates]], [[Seed oils]], [[Carnivore diet]], [[Dietary fibre]]
+[[Metabolic psychiatry]], [[Ketogenic diet]], [[Ketosis]], [[Insulin resistance]], [[Insulin]], [[Neuroinflammation]], [[Oxidative stress]], [[Metabolic flexibility]], [[Keto flu]], [[Electrolytes]], [[Ultra-processed food]], [[Refined carbohydrate]], [[Seed oil]], [[Carnivore diet]], [[Dietary fibre]]

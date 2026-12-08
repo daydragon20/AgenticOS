@@ -14,4 +14,4 @@ afleveringen: 2
 - **Verspreid kritische informatie en leer kinderen over seks, trauma en digitale gezondheid.** — Anders leren ze van porno en apparaten. — [[0338 - The Better-Sex Doctor The Link Between Masturbating & Prostate Cancer! Th]] `01:09:24`
 
 ## Verwant
-[[Employee engagement]], [[Meditation]], [[Teams]], [[Communicatie & invloed]], [[Marketing & sales]], [[Check-in]], [[Person-job fit]], [[Manager]], [[Burnout]], [[Open-ended questions]], [[Promotion]], [[Theory X and Y]], [[Feedback]], [[Psychometrics]], [[Growth mindset]]
+[[Relationships]], [[Active listening]], [[Marketing & sales]], [[Carrière & werk]], [[Employee engagement]], [[Check-in]], [[Growth mindset]], [[Flow]], [[Panic attack]], [[Idiosyncratic rater effect]], [[Communicatie & invloed]], [[Manager]], [[Red threads]], [[Love at work]], [[Person-job fit]]

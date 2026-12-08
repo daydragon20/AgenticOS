@@ -16,4 +16,4 @@ afleveringen: 1
 - Beloning zet aan tot actie (go-reactie, middenhersenen naar frontale cortex); dreiging remt actie (no-go, bevriezen). Om actie te krijgen benadruk je beloning, om iets te voorkomen benadruk je straf. — [[0211 - No.1 Neuroscientist Age 30 to 50 Will Be Your Unhappiest, Here's How To F]] `1:11:58`
 
 ## Verwant
-[[Self-fulfilling prophecy]], [[Attraction]], [[Meaning]], [[U-shape of happiness]], [[Choice rationalization]], [[Theory of mind]], [[Stress]], [[Investing]], [[Motivation]], [[Uncertainty]], [[Optimism bias]], [[Leadership]], [[Parenthood]], [[Surprise]], [[Divorce]]
+[[Motivation]], [[Emotional contagion]], [[Storytelling]], [[Change]], [[Resilience]], [[Parenthood]], [[Fear]], [[Exploration vs exploitation]], [[Learning]], [[Investing]], [[Marketing]], [[Relationships]], [[Progress monitoring]], [[Divorce]], [[Sense of control]]

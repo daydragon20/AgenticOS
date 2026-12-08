@@ -25,4 +25,4 @@ afleveringen: 4
 - Een studie in JAMA (nov. 2025, auteur Moreno, Framingham Heart Study, ±4.000 mensen) vond bij de meest actieve middelbare mensen ±45% minder risico op Alzheimer; bij de meest actieve ouderen met APOE4 ±67% minder risico. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `16:35`
 
 ## Verwant
-[[Omega-3]], [[Mitochondria]], [[Glymphatic system]], [[BDNF]], [[Exercise]], [[Alzheimer's disease]], [[Ketogenic diet]], [[Resistance training]], [[Cancer]], [[Dementia]], [[Hippocampus]], [[Melatonin]], [[Creatine]], [[Vitamin D]], [[Fiber]]
+[[Omega-3]], [[Exercise]], [[Glymphatic system]], [[BDNF]], [[Mitochondria]], [[Alzheimer's disease]], [[Ketogenic diet]], [[Vitamin D]], [[Insulin resistance]], [[Circadian rhythm]], [[Alcohol]], [[Creatine]], [[Inflammation]], [[Resistance training]], [[Fiber]]

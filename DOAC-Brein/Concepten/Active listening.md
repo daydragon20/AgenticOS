@@ -195,4 +195,4 @@ afleveringen: 32
 - **PLAN-model voor moeilijke gesprekken**: P (Purpose): bepaal waarom je het gesprek voert en wat je doel is; dat bepaalt je tactiek en houdt je kalm als het ontspoort. → L (Listen): luister actief, let op woorden en non-verbaal gedrag en vernauw bewust je aandacht om niet af te dwalen. → A (Ask): stel vragen over wat je niet begrijpt of ziet veranderen; gebruik 'het lijkt alsof' in plaats van 'ik denk'. → N (Next steps): vraag hoe jullie dit samen kunnen oplossen en of een weg vooruit mogelijk is. — [[0533 - Secret Service Agent Never Label Someone A Narcissist! This Habit Makes P]] `10:52`
 
 ## Verwant
-[[Leadership]], [[Trust]], [[Resilience]], [[Trauma]], [[Communication]], [[Authenticity]], [[Confidence]], [[Identity]], [[Conflict resolution]], [[Parenting]], [[Emotional intelligence]], [[Purpose]], [[Negotiation]], [[Loneliness]], [[Emotional regulation]]
+[[Leadership]], [[Resilience]], [[Trust]], [[Trauma]], [[Communication]], [[Authenticity]], [[Emotional regulation]], [[Relationships]], [[Confidence]], [[Identity]], [[Conflict resolution]], [[Parenting]], [[Emotional intelligence]], [[Purpose]], [[Negotiation]]

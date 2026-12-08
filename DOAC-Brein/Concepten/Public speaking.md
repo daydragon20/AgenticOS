@@ -89,4 +89,4 @@ afleveringen: 19
 - **Podium blokkeren**: Kies een beginpunt, loop er doelgericht naartoe tijdens je introductie. → Zet feiten en onderzoek links van het podium en persoonlijke verhalen rechts. → Bij een chronologisch verhaal begin je links en schuif je langzaam naar rechts. — [[0414 - The Body Language Expert Stop Using This, It’s Making People Dislike You,]] `1:47:48`
 
 ## Verwant
-[[Communication]], [[Resilience]], [[Parenting]], [[Confidence]], [[Purpose]], [[Career]], [[Leadership]], [[Trauma]], [[Happiness]], [[Trust]], [[Self-esteem]], [[Entrepreneurship]], [[Identity]], [[Loneliness]], [[Friendship]]
+[[Communication]], [[Resilience]], [[Confidence]], [[Parenting]], [[Purpose]], [[Career]], [[Leadership]], [[Trauma]], [[Happiness]], [[Trust]], [[Habit]], [[Entrepreneurship]], [[Self-esteem]], [[Identity]], [[Loneliness]]

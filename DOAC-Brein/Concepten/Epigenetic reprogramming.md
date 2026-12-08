@@ -15,4 +15,4 @@ afleveringen: 1
 - AI versnelt life sciences: ontwerp een miljoen eiwitten in silico, test ze in geautomatiseerde labs, en de kans op slagen van een kandidaat na tien jaar stijgt van 1% naar zo'n 75%. ⚠️ — [[0611 - David Friedberg US Decline and Why Socialism Is Coming Next]] `1:44:26`
 
 ## Verwant
-[[Compound interest]], [[Labor to capital transition]], [[National debt]], [[Student loan]], [[Inflation]], [[Housing]], [[UBI]], [[Socialism]], [[Government spending]], [[Term limits]], [[Private property]], [[Aging]], [[Inequality]], [[Artificial intelligence]], [[Job displacement]]
+[[Government spending]], [[Wealth tax]], [[Inflation]], [[Socialism]], [[Automation]], [[Retirement planning]], [[National debt]], [[Housing]], [[Compound interest]], [[Capital gains tax]], [[Student loan]], [[Open source AI]], [[Yamanaka factors]], [[Artificial intelligence]], [[Term limits]]

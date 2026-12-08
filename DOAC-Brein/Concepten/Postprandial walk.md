@@ -13,4 +13,4 @@ afleveringen: 1
 - **Loop 10 minuten na elke maaltijd.** — Helpt glucose te regelen, brengt je bloedsuiker in beweging en ondersteunt de spijsvertering; hij noemt het een enorm rendement. — [[0541 - Chris Williamson If You Don't Fix This Now, 2026 Is Already Over!]] `47:10`
 
 ## Verwant
-[[Habit consistency]], [[Emotional stability]], [[Type 1 and type 2 decisions]], [[Maximizing vs satisficing]], [[Productivity dysmorphia]], [[Imposter syndrome]], [[Regression to the mean]], [[Big Five personality]], [[Goal setting]], [[Unteachable lesson]], [[Deferred life hypothesis]], [[Lonely chapter]], [[Hidden metrics]], [[Annual review]], [[Dating]]
+[[Maximizing vs satisficing]], [[Paradox of choice]], [[Habit consistency]], [[Mold toxicity]], [[Regression to the mean]], [[Big Five personality]], [[Dating]], [[Procrastination]], [[Unteachable lesson]], [[Lonely chapter]], [[Type 1 and type 2 decisions]], [[Deferred life hypothesis]], [[Imposter syndrome]], [[Birth rate]], [[Trade-offs]]

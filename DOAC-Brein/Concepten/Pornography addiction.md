@@ -74,4 +74,4 @@ afleveringen: 8
 - **Dr. K's paradigma voor pornoverslaving**: Log uit op alle apparaten en gebruik één apparaat → Plan één uur per dag voor porno → Anticipeer op moeilijke emotionele momenten en bedenk een alternatief → Oefen dagelijks 5 tot 15 minuten urge surfing en alternate nostril breathing → Gebruik de techniek bij een drang → Bouw af door dagen over te slaan → Doe diepere zoektocht naar een innerlijk 'waarom' — [[0491 - Dr K (Bad Habit Addiction Doctor) The Truth About Dopamine, Addiction, Po]] `46:35`
 
 ## Verwant
-[[Addiction]], [[Dopamine]], [[Masculinity]], [[Loneliness]], [[Self-awareness]], [[Trauma]], [[Meditation]], [[Emotional regulation]], [[Social media]], [[Acceptance]], [[Neuroplasticity]], [[Competition]], [[Vulnerability]], [[Therapy]], [[Shame]]
+[[Addiction]], [[Dopamine]], [[Masculinity]], [[Emotional regulation]], [[Loneliness]], [[Self-awareness]], [[Trauma]], [[Meditation]], [[Acceptance]], [[Social media]], [[Neuroplasticity]], [[Competition]], [[Shame]], [[Vulnerability]], [[Therapy]]

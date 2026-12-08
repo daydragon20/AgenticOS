@@ -26,4 +26,4 @@ afleveringen: 3
 - **Vijf systeemhervormingen voor de Amerikaanse democratie**: Nationale volksstem in plaats van het Electoral College. → Supreme Court: termijnlimieten, meer rechters en een minder partijdig benoemingsproces (balanced bench). → Huis van Afgevaardigden proportioneel: bijv. de top drie kandidaten gaan naar Congres in grotere districten. → Gerrymandering verbieden. → Grondwetswijziging: bedrijven zijn geen personen en bedrijfsgeld is geen vrije meningsuiting. — [[0603 - Pete Buttigieg Saving the American Dream Before Time Runs Out]] `1:21:11`
 
 ## Verwant
-[[Leadership]], [[Wealth inequality]], [[Checks and balances]], [[Wealth tax]], [[Paramilitary]], [[Civil service]], [[Autocracy]], [[Hedging]], [[Free speech]], [[Democratic backsliding]], [[Corruption]], [[Oligarchy]], [[Polarization]], [[Voter suppression]], [[Disinformation]]
+[[Wealth inequality]], [[Leadership]], [[Wealth tax]], [[Checks and balances]], [[Media ownership]], [[Autocracy]], [[Disinformation]], [[Liberal world order]], [[Democratic backsliding]], [[Free speech]], [[Hedging]], [[Civic nihilism]], [[Oligarchy]], [[Voter suppression]], [[Middle powers]]

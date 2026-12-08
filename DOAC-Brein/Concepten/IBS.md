@@ -12,4 +12,4 @@ afleveringen: 1
 - Als kind kreeg hij steeds buikpijn die psychologisch bleek, terwijl hij ook echt een geboorteafwijking aan de maaguitgang had (pylorusstenose) en jong werd geopereerd; hij werd vroeg met IBS gediagnosticeerd en ziet daarin de verbinding tussen darm en brein. — [[0080 - Professor Green - How To Overcome Life’s Hardest Challenges & Find A Purp]] `12:03`
 
 ## Verwant
-[[Relationship patterns]], [[Motivation]], [[Conflict]], [[Purpose]], [[Gut-brain axis]], [[Authenticity]], [[Hedonic adaptation]], [[Cumulative trauma]], [[Self-diagnosis]], [[Catastrophizing]], [[Wellness culture]], [[Gut microbiome]], [[Guilt]], [[Sleep]], [[Reframing]]
+[[Relationship patterns]], [[Learning]], [[Gut health]], [[Conflict]], [[Boundaries]], [[Opportunity]], [[Medication]], [[Parenting]], [[Gut-brain axis]], [[Privilege]], [[Breakup]], [[Leadership]], [[Authenticity]], [[Curiosity]], [[Alcohol]]

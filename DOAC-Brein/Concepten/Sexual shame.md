@@ -24,4 +24,4 @@ afleveringen: 2
 - Als je seks als script volgt, speel je een performance en bouw je afstand op; uit angst de ander te kleineren durf je niet te zeggen wat je wilt, wat voor beide partners een disconnectie schept. — [[0175 - 4 Moments On The Diary Of A CEO That Changed My Life]] `22:55`
 
 ## Verwant
-[[Trauma]], [[Love languages]], [[Resilience]], [[Happiness]], [[Pornography]], [[Communication]], [[Accountability]], [[Intimacy]], [[Attachment style]], [[Honesty]], [[Self-awareness]], [[Vulnerability]], [[Representation]], [[Fear of success]], [[Healing]]
+[[Love languages]], [[Pornography]], [[Resilience]], [[Trauma]], [[Happiness]], [[Communication]], [[Emotional regulation]], [[Nuance]], [[Labeling theory]], [[Personal branding]], [[Regret]], [[Personal responsibility]], [[Relationships]], [[Intimacy]], [[Money mindset]]

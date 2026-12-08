@@ -19,4 +19,4 @@ afleveringen: 1
 - **Micro-moment van mindfulness**: Voel de grond onder je voeten. → Merk je schouders op en laat ze zakken. → Merk je ademhaling op. → Doe dit in wachtrijen en files in plaats van je telefoon te pakken. — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]] `1:25:00`
 
 ## Verwant
-[[Meditation]], [[Inner critic]], [[Retreat]], [[Purpose]], [[Burnout]], [[Compassion]], [[Suffering]], [[Mindfulness]], [[Trauma]], [[Neuroplasticity]], [[Reaction vs response]], [[Dopamine]], [[Acceptance]], [[Attention]], [[Emptiness]]
+[[Forgiveness]], [[Emptiness]], [[Fear]], [[Inner critic]], [[Dopamine]], [[Non-attachment]], [[Suffering]], [[Mindfulness]], [[Cortisol]], [[Attention]], [[Neuroplasticity]], [[Meditation]], [[Acceptance]], [[Celibacy]], [[Reaction vs response]]

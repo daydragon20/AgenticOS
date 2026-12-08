@@ -19,7 +19,7 @@ concepten:
   - "[[Bias for action]]"
   - "[[Decentralized command]]"
   - "[[Detachment]]"
-  - "[[Emotion regulation]]"
+  - "[[Emotional regulation]]"
   - "[[Grief]]"
   - "[[Dichotomy of leadership]]"
   - "[[Balance]]"
@@ -59,9 +59,9 @@ Jocko legt uit hoe je met extreme ownership (alles wat misgaat eerst bij jezelf 
 - Je weet nooit wat iemand anders heeft meegemaakt; wat voor de ene persoon een trauma is (een gebroken been waardoor je sport stopt) kan voor de ander klein lijken. Jocko neemt daarom aan dat mensen veel hebben doorgemaakt en volhielden. `34:56` — [[Empathy]], [[Trauma]]
 - Hij verwerkte het zien van ernstig geweld door te accepteren dat er kwaad bestaat en dat er ook goede mensen zijn die offers brengen, en door de nadruk op dat laatste te leggen. Hij hield zijn gezin buiten de duistere details. `36:28` — [[Trauma]], [[Resilience]]
 - Verlies van vrienden hoort bij het leven. Jocko rouwt niet door te blijven drinken of pillen te slikken, maar door te leven zoals zijn overleden vrienden het zouden willen: het geschenk niet verspillen. `40:06` — [[Grief]], [[Purpose]]
-- Bij herhaald verlies zie je een patroon: volwassenen zijn niet gewend aan controleverlies over hun emoties. Rouw komt in golven die steeds zwakker worden en verder uit elkaar komen; je denkt ten onrechte dat er iets mis is met je omdat je je niet kunt beheersen. `42:15` — [[Grief]], [[Emotion regulation]]
-- Ook na tientallen jaren kan een golf je verrassen: een bataljonscommandant uit Vietnam raakte 60 jaar later nog geëmotioneerd bij een vraag over gesneuvelde manschappen. Dat is normaal en toont liefde, niet zwakte. `44:50` — [[Grief]], [[Emotion regulation]]
-- Emoties onderdrukken werkt niet, maar je laten leiden door emoties ook niet. Je gebruikt een rekensom waar emoties een component van zijn naast logica, toekomst, doelen, gezin, werk en financiën. 'Embrace your emotions, but don't let them embrace you.' `47:28` — [[Emotion regulation]], [[Decision making]]
+- Bij herhaald verlies zie je een patroon: volwassenen zijn niet gewend aan controleverlies over hun emoties. Rouw komt in golven die steeds zwakker worden en verder uit elkaar komen; je denkt ten onrechte dat er iets mis is met je omdat je je niet kunt beheersen. `42:15` — [[Grief]], [[Emotional regulation]]
+- Ook na tientallen jaren kan een golf je verrassen: een bataljonscommandant uit Vietnam raakte 60 jaar later nog geëmotioneerd bij een vraag over gesneuvelde manschappen. Dat is normaal en toont liefde, niet zwakte. `44:50` — [[Grief]], [[Emotional regulation]]
+- Emoties onderdrukken werkt niet, maar je laten leiden door emoties ook niet. Je gebruikt een rekensom waar emoties een component van zijn naast logica, toekomst, doelen, gezin, werk en financiën. 'Embrace your emotions, but don't let them embrace you.' `47:28` — [[Emotional regulation]], [[Decision making]]
 - Een traumatische ervaring is geen vrijbrief voor slechte beslissingen. Jocko stelt dan de vraag 'hoe kan ik helpen?' en herinnert mensen eraan te onthouden maar niet in het verleden te blijven hangen. `48:30` — [[Trauma]], [[Excuses]]
 - Als je geen richting weet, loop dan gewoon: je perspectief verandert pas als je beweegt, en de ergste uitkomst is dat je de andere kant op moet. Stilstaan is wachten tot je verhongert. `50:34` — [[Decision making]], [[Action]]
 - Overdenken en piekeren om zekerheid te krijgen werkt niet: in het leger heb je nooit alle informatie en tegen de tijd dat je alles weet is alles veranderd. Neem de kleinst mogelijke beslissing en de kleinst mogelijke stap. `52:07` — [[Rumination]], [[Decision making]], [[Uncertainty]]
@@ -81,7 +81,7 @@ Jocko legt uit hoe je met extreme ownership (alles wat misgaat eerst bij jezelf 
 - Het grootste misverstand over militairen en leiders is het beeld van de schreeuwende, autoritaire baas; als je moet schreeuwen heb je al ongeveer 47 andere fouten gemaakt, en zou het doel moeten zijn dat je niets hoeft te zeggen. `1:22:12` — [[Leadership]], [[Communication]]
 - Een leider met een gesloten geest raakt overvallen; open staan voor informatie en ideeën van anderen is essentieel, en een leider moet meer luisteren dan praten. `1:23:47` — [[Leadership]], [[Open-mindedness]]
 - Elke eigenschap, mannelijk of vrouwelijk, wordt een probleem als je haar tot het uiterste drijft: competitiviteit, agressie, stoïcisme, ja zelfs vrijgevigheid. Het doel is balans, en feedback van je omgeving helpt je bij te sturen. `1:26:50` — [[Balance]], [[Masculinity]]
-- Wie emotioneel flink op en neer gaat bij successen en mislukkingen, heeft het moeilijk; stabiliteit en een nuchtere kijk helpen. Jocko vat zijn boeken samen: neem verantwoordelijkheid, wees gebalanceerd, en discipline is vrijheid. `1:32:05` — [[Balance]], [[Emotion regulation]], [[Extreme ownership]]
+- Wie emotioneel flink op en neer gaat bij successen en mislukkingen, heeft het moeilijk; stabiliteit en een nuchtere kijk helpen. Jocko vat zijn boeken samen: neem verantwoordelijkheid, wees gebalanceerd, en discipline is vrijheid. `1:32:05` — [[Balance]], [[Emotional regulation]], [[Extreme ownership]]
 - Veel mannen zoeken doel en broederschap, en vinden die nu in videogames. Jocko noemt jiu-jitsu (of klimmen, CrossFit, voetbal): discipline om te gaan terwijl je moe bent, dopamine achteraf, en gedeelde pijn met anderen. `1:34:07` — [[Shared suffering]], [[Purpose]], [[Dopamine]], [[Masculinity]]
 - Een bedrijf is ook zo'n team: gezamenlijk problemen oplossen, werken onder druk, en beloond worden. Bedrijven die samen een crisis (zoals 2008) doorstonden, blijven hechter samen. `1:36:40` — [[Teamwork]], [[Shared suffering]], [[Company culture]]
 - Moeilijke dingen zijn zelf de waarde: zoek een uitdaging, win of verlies, je wordt er beter van en bent beter voorbereid op de volgende. Zonder uitdagingen heb je alleen een bestaan. `1:39:17` — [[Resilience]], [[Growth]], [[Purpose]]
@@ -93,7 +93,7 @@ Jocko legt uit hoe je met extreme ownership (alles wat misgaat eerst bij jezelf 
 - **Zeg het hardop als je nieuw bent in een rol, en vraag om hulp.** — Dat haalt de druk van imposter syndrome en toont nederigheid. **Hoe:** Zeg in de kick-off: dit is mijn eerste keer; ik heb vragen en wil dat jullie me bijsturen als ik afdwaal, omdat het team moet winnen. `25:59` — [[Imposter syndrome]], [[Humility]]
 - **Laat je team of onderleiders zelf de plannen maken.** — Eigenaarschap, jij ziet vanaf afstand de gaten, en je kunt omhoog en naar buiten kijken. **Hoe:** Vraag 'hoe wil jij dit aanpakken?'; loop 80-procentsplannen gewoon uit, stel bij 70 procent vragen, en laat bij 20 procent het plan opnieuw maken na enkele vragen. *(voor: Managers en leiders)* `27:02` — [[Delegation]], [[Decentralized command]]
 - **Neem afstand van de chaos, emoties en ego om het geheel te overzien.** — In het probleem zie je de oplossing niet. **Hoe:** Stap letterlijk of mentaal terug uit het probleem voor je een oordeel velt. `29:08` — [[Detachment]]
-- **Laat emoties toe maar laat ze je leven niet sturen.** — Onderdrukken werkt niet en je erdoor laten leiden ook niet. **Hoe:** Voel de verdriet-golven, zeg dat dit normaal is, en neem dan zelf de regie; emoties zijn één component naast logica, doelen, gezin, werk en financiën. `47:28` — [[Emotion regulation]], [[Grief]]
+- **Laat emoties toe maar laat ze je leven niet sturen.** — Onderdrukken werkt niet en je erdoor laten leiden ook niet. **Hoe:** Voel de verdriet-golven, zeg dat dit normaal is, en neem dan zelf de regie; emoties zijn één component naast logica, doelen, gezin, werk en financiën. `47:28` — [[Emotional regulation]], [[Grief]]
 - **Als je vastzit of de weg kwijt bent, begin gewoon te lopen.** — Perspectief verandert alleen door beweging; stilstaan is wachten op de ondergang. **Hoe:** Zet de kleinst mogelijke stap in een richting; als het fout is, ga je de andere kant op. *(voor: Wie na scheiding, ontslag of verlies geen richting ziet)* `50:34` — [[Decision making]], [[Action]]
 - **Neem beslissingen met de kleinste stap in plaats van te wachten op volledige zekerheid.** — Je weet nooit alles en tegen de tijd dat je alles weet is het veranderd. **Hoe:** Splits een grote beslissing (zoals van baan wisselen) in stappen: cv bijwerken, LinkedIn bekijken, kwalificaties nagaan, cv versturen, relaties opbouwen; stuur bij. `53:08` — [[Iterative decision-making]], [[Uncertainty]]
 - **Test grote beslissingen klein en snel.** — De meeste beslissingen zijn omkeerbaar; trage besluitvorming kost meer dan een foute beslissing. **Hoe:** In plaats van een miljoen uit te geven, begin met 100 duizend en kijk wat de feedback is. *(voor: Ondernemers en managers)* `55:44` — [[Reversible decisions]], [[Risk]]
@@ -210,7 +210,7 @@ Jocko legt uit hoe je met extreme ownership (alles wat misgaat eerst bij jezelf 
 - Grit - Angela Duckworth
 
 ## Concepten
-[[Extreme ownership]], [[Excuses]], [[Discipline]], [[Confidence]], [[Imposter syndrome]], [[Exposure therapy]], [[Iterative decision-making]], [[Bias for action]], [[Decentralized command]], [[Detachment]], [[Emotion regulation]], [[Grief]], [[Dichotomy of leadership]], [[Balance]], [[Humility]], [[Ego]], [[Teamwork]], [[Shared suffering]], [[Sleep schedule]], [[Purpose]], [[Reversible decisions]]
+[[Extreme ownership]], [[Excuses]], [[Discipline]], [[Confidence]], [[Imposter syndrome]], [[Exposure therapy]], [[Iterative decision-making]], [[Bias for action]], [[Decentralized command]], [[Detachment]], [[Emotional regulation]], [[Grief]], [[Dichotomy of leadership]], [[Balance]], [[Humility]], [[Ego]], [[Teamwork]], [[Shared suffering]], [[Sleep schedule]], [[Purpose]], [[Reversible decisions]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Emoties toelaten zonder te worden]] *(7 afl.)*

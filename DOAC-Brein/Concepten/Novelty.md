@@ -69,4 +69,4 @@ afleveringen: 11
 - **Short-form beïnvloedingspatroon herkennen**: Let op novelty die je aandacht trekt → Let op een autoriteitsfiguur → Let op een tribe-signaal (iedereen doet dit) → Let op een emotionele video → Na de emotie volgt een advertentie — [[0564 - What Hidden Scripts Are Controlling Your Life Right Now]] `1:00:29`
 
 ## Verwant
-[[Loneliness]], [[Communication]], [[Mindfulness]], [[Dopamine]], [[Attachment]], [[Authenticity]], [[Trauma]], [[Relationship]], [[Social media]], [[Identity]], [[Gratitude]], [[Cognitive dissonance]], [[Intimacy]], [[Self-awareness]], [[Sexual desire]]
+[[Loneliness]], [[Communication]], [[Relationships]], [[Mindfulness]], [[Dopamine]], [[Attachment]], [[Trauma]], [[Authenticity]], [[Expectations]], [[Habit]], [[Social media]], [[Gratitude]], [[Identity]], [[Cognitive dissonance]], [[Pornography]]

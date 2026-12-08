@@ -6,7 +6,7 @@ type: thema
 74 afleveringen.
 
 ## Kernconcepten
-[[Insulin resistance]], [[Sleep]], [[Intermittent fasting]], [[Gut microbiome]], [[Ketogenic diet]], [[Ultra-processed food]], [[Cortisol]], [[Inflammation]], [[Protein]], [[Circadian rhythm]], [[Omega-3]], [[Visceral fat]], [[Fasting]], [[Vitamin D]], [[Mitochondria]], [[Alzheimer's disease]], [[Creatine]], [[Sugar]], [[Fiber]], [[Menopause]], [[Exercise]], [[Muscle mass]], [[Resistance training]], [[Alcohol]], [[Dopamine]], [[Autophagy]], [[Insulin]], [[GLP-1]], [[Continuous glucose monitor]], [[PCOS]], [[Hormone replacement therapy]], [[Sarcopenia]], [[Ketosis]], [[Depression]], [[Caffeine]], [[Estrogen]], [[Obesity]], [[Chronic inflammation]], [[Stress]], [[Anxiety]]
+[[Insulin resistance]], [[Sleep]], [[Intermittent fasting]], [[Gut microbiome]], [[Ketogenic diet]], [[Ultra-processed food]], [[Cortisol]], [[Inflammation]], [[Protein]], [[Circadian rhythm]], [[Omega-3]], [[Visceral fat]], [[Creatine]], [[Fasting]], [[Vitamin D]], [[Mitochondria]], [[Alzheimer's disease]], [[Sugar]], [[Fiber]], [[Menopause]], [[Exercise]], [[Muscle mass]], [[Resistance training]], [[Alcohol]], [[Dopamine]], [[Autophagy]], [[Insulin]], [[GLP-1]], [[Continuous glucose monitor]], [[PCOS]], [[Hormone replacement therapy]], [[Sarcopenia]], [[Ketosis]], [[Depression]], [[Supplements]], [[Caffeine]], [[Estrogen]], [[Time-restricted eating]], [[Polyphenols]], [[Probiotic]]
 
 ## Afleveringen
 - [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]]

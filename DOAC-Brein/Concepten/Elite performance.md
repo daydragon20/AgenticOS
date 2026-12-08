@@ -19,4 +19,4 @@ afleveringen: 2
 - Zijn succes als lange speler kwam van technische vaardigheid, zelf werken aan koppen (omdat hij niet kon springen) en vastberadenheid, verlangen en het vermogen terugslagen te verwerken. — [[0196 - Peter Crouch Opens Up About His Dark Times & Crying Himself To Sleep]] `1:32:14`
 
 ## Verwant
-[[Purpose]], [[Authenticity]], [[Confidence]], [[Anxiety]], [[Social media]], [[Jealousy]], [[Fear of failure]], [[Independence]], [[Loss of control]], [[Education system]], [[Preventive therapy]], [[Narrative control]], [[Mood]], [[Hedonic adaptation]], [[Self-confidence]]
+[[Confidence]], [[Authenticity]], [[Social media]], [[Purpose]], [[Anxiety]], [[Regret]], [[Nature therapy]], [[Growth mindset]], [[Relationships]], [[Endurance]], [[Online anonymity]], [[Fame]], [[Growth]], [[Honesty]], [[Movement]]

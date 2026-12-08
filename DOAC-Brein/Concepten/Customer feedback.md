@@ -39,4 +39,4 @@ afleveringen: 5
 - **Halfjaarlijkse uitzoom-routine voor founders**: Verlaat het kantoor om ruimte te maken → Neem een momentopname van concurrenten: wat doen ze, wat ziet de klant → Ga zelf in de winkel kijken wat klanten ervaren → Bekijk objectief wat het eigen bedrijf uitbrengt → Vraag nieuwe medewerkers wat zij zien vergeleken met wat je intern vertelt → Vat samen in een one-pager met drie dingen om aan te werken — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]] `47:34`
 
 ## Verwant
-[[Leadership]], [[Resilience]], [[Community]], [[Parenting]], [[Shyness]], [[Innovation]], [[Product-market fit]], [[IVF]], [[Networking]], [[Work-life balance]], [[Fundraising]], [[Entrepreneurship]], [[Focus]], [[Courage]], [[Child protection]]
+[[Leadership]], [[Resilience]], [[Community]], [[IVF]], [[Product-market fit]], [[Networking]], [[Parenting]], [[Shyness]], [[Innovation]], [[Work-life balance]], [[Entrepreneurship]], [[Fundraising]], [[Focus]], [[Forgiveness]], [[Market insight]]

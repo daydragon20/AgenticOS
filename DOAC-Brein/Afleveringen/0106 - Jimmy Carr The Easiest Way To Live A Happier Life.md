@@ -10,7 +10,7 @@ themas:
   - "[[Hersenen & mentale gezondheid]]"
 concepten:
   - "[[Purpose]]"
-  - "[[Beliefs]]"
+  - "[[Belief]]"
   - "[[Identity]]"
   - "[[Flow]]"
   - "[[Gratitude]]"
@@ -43,9 +43,9 @@ status: samengevat
 Carr stapte in zijn midden-twintiger jaren weg uit een veilige baan bij Shell om comedian te worden en stelt dat het vinden en najagen van je purpose de basis is van een gelukkig leven. Hij legt uit hoe overtuigingen je leven bepalen, waarom de vraag wat wil je het belangrijkste is, en dat talent en idee niets zijn zonder hard, slim werk aan wat je het beste kunt. Hij deelt openlijk over zijn depressieve moeder, de belastingschandaal en paniekaanvallen, en geeft eigen opvattingen over geluk: flow, verwachtingen die worden overtroffen, dankbaarheid en genieten van het verstrijken van de tijd.
 
 ## Inzichten
-- Een wissel van school op zijn zestiende liet hem zien dat je een verhaal bent dat je jezelf vertelt: niemand kende hem daar, dus kon hij een andere versie van zichzelf worden. `04:17` — [[Identity]], [[Beliefs]]
+- Een wissel van school op zijn zestiende liet hem zien dat je een verhaal bent dat je jezelf vertelt: niemand kende hem daar, dus kon hij een andere versie van zichzelf worden. `04:17` — [[Identity]], [[Belief]]
 - Ondanks ernstige dyslexie (pas rond zijn tiende of elfde leerde hij redelijk lezen) kwam hij in Cambridge door patroonherkenning: leer de structuur van een goede essay in plaats van alleen de inhoud. `06:23` — [[Specialisation]], [[Hard work]]
-- De overtuigingen die ons beperken zijn onbewuste aannames, zoals: ik ken niemand in showbusiness dus wordt het niets. Je leven is zo goed als wat je gelooft dat mogelijk is; 95 procent is hoe je ernaar kijkt en 5 procent wat je overkomt. `07:25` ⚠️ *betwist* — [[Beliefs]]
+- De overtuigingen die ons beperken zijn onbewuste aannames, zoals: ik ken niemand in showbusiness dus wordt het niets. Je leven is zo goed als wat je gelooft dat mogelijk is; 95 procent is hoe je ernaar kijkt en 5 procent wat je overkomt. `07:25` ⚠️ *betwist* — [[Belief]]
 - Zijn moeder was depressief; als kind leer je dan andermans stemming te veranderen, en dat werd zijn beroep als comedian. `09:59` — [[Depression]], [[Identity]]
 - Live gelach in een groep werkt veel beter dan alleen kijken: lachen is een tribaal, sociaal geluid dat het gevoel van erbij horen geeft. `10:29` — [[Happiness]], [[Loneliness]]
 - Verdriet is circumstantieel en hoort bij nurture; depressie is een medische serotoninestoornis. Je zegt tegen iemand met kanker ook niet dat hij zich moet vermannen. `14:06` — [[Depression]]
@@ -54,8 +54,8 @@ Carr stapte in zijn midden-twintiger jaren weg uit een veilige baan bij Shell om
 - Nature is de kaarten die je kreeg, nurture is hoe je ze speelt; en nurture stopt niet op je 18e. Besteed meer tijd aan mensen bij wie je jezelf leuk vindt. `21:18` — [[Happiness]]
 - Als je geen vader of moeder hebt, zoek andere voorbeelden: zet je eigen team van nurture-figuren en mentoren samen. `23:53` — [[Identity]]
 - Veel mensen kiezen zonder na te denken de standaardroute (school, universiteit, baan); Carr zegt dat hij weinig bewuste keuzes maakte tot hij 25 was en dat het gebrek aan doel hem leeg liet voelen. `28:02` — [[Purpose]]
-- De kwart-levenscrisis draait om verantwoordelijkheid nemen: de lijn waarna je anderen niet meer kunt blameren ligt voor ieder anders, maar ergens trek je hem. `30:05` — [[Purpose]], [[Beliefs]]
-- Het verlies van zijn religieus geloof was geen droge intellectuele stap maar een rush: dit is het ene leven dat je hebt en er is geen seconde te verspillen. `31:38` — [[Purpose]], [[Beliefs]]
+- De kwart-levenscrisis draait om verantwoordelijkheid nemen: de lijn waarna je anderen niet meer kunt blameren ligt voor ieder anders, maar ergens trek je hem. `30:05` — [[Purpose]], [[Belief]]
+- Het verlies van zijn religieus geloof was geen droge intellectuele stap maar een rush: dit is het ene leven dat je hebt en er is geen seconde te verspillen. `31:38` — [[Purpose]], [[Belief]]
 - Het goede is de vijand van het beste: voor 35.000 pond per jaar compromitteer je alles en blijf je moe. Zelf iets doen, ook kleiner, is beter; je dient altijd iemand, maar nu op eigen voorwaarden. `35:15` — [[Entrepreneurship]], [[Purpose]]
 - Geld is een toverlamp: je moet weten wat je wenst. Mensen kopen dingen die ze niet nodig hebben om mensen te imponeren die ze niet mogen. `37:18` — [[Money]]
 - Een goede indicator dat je het verkeerde werk doet: je bent feckless op je baan maar hardwerkend bij wat je echt wilt. Carr werkte de eerste vijf jaar als comedian ongeveer 390 optredens per jaar. `42:02` — [[Purpose]], [[Hard work]]
@@ -85,8 +85,8 @@ Carr stapte in zijn midden-twintiger jaren weg uit een veilige baan bij Shell om
 - Depressie is deels onderdeel van het leven en melancholie kan mooi zijn; nurture kan het verbeteren. Carr noemt ayahuasca (een vriend kwam na 30 jaar antidepressiva eraf), maar zegt expliciet: geen medisch advies, anekdotisch. `1:21:23` ⚠️ *betwist* — [[Depression]], [[Mental health]]
 - Hij verloor zijn maagdelijkheid pas op zijn 26e. Hij deelt het zodat jonge mensen weten dat laat zijn normaal is; hij noemt religie en te grote nabijheid met zijn moeder als mogelijke oorzaken maar vindt de reden onbelangrijk. `1:22:55` — [[Identity]]
 - Hij verkiest CBT en NLP boven Freudiaanse analyse omdat die gericht zijn op wat je nu doet in plaats van waarom het gebeurde. `1:24:28` ⚠️ *betwist* — [[Neuro-linguistic programming]]
-- NLP-uitgangspunt: de kaart is niet het gebied. Je beleving van de wereld is niet de wereld; het is moeilijk, maar gemakkelijker om hoe je denkt te veranderen dan de wereld. `1:26:31` — [[Neuro-linguistic programming]], [[Beliefs]]
-- Wat je gelooft, bepaalt je leven en jij bent de barriere; mensen die zich zorgen maken om anderen zijn zelf de rem. `1:28:06` — [[Beliefs]]
+- NLP-uitgangspunt: de kaart is niet het gebied. Je beleving van de wereld is niet de wereld; het is moeilijk, maar gemakkelijker om hoe je denkt te veranderen dan de wereld. `1:26:31` — [[Neuro-linguistic programming]], [[Belief]]
+- Wat je gelooft, bepaalt je leven en jij bent de barriere; mensen die zich zorgen maken om anderen zijn zelf de rem. `1:28:06` — [[Belief]]
 - Zijn zin van het leven in vijf woorden: genieten van het verstrijken van de tijd. De kans dat we hier zijn is onberekenbaar klein. `1:31:15` — [[Happiness]], [[Gratitude]]
 - Jij bent verantwoordelijk voor je eigen geluk, en gelukkig zijn is ook goed voor anderen, zoals je eerst je eigen zuurstofmasker opzet. `1:37:56` — [[Happiness]]
 
@@ -178,7 +178,7 @@ Carr stapte in zijn midden-twintiger jaren weg uit een veilige baan bij Shell om
 - 12 Rules for Life - Jordan Peterson
 
 ## Concepten
-[[Purpose]], [[Beliefs]], [[Identity]], [[Flow]], [[Gratitude]], [[Envy]], [[Depression]], [[Anxiety]], [[Panic attack]], [[Cancel culture]], [[Imposter syndrome]], [[Hard work]], [[Specialisation]], [[Comparison]], [[Neuro-linguistic programming]], [[Failure]], [[Enough]], [[Mental health]], [[Loneliness]], [[Happiness]], [[Entrepreneurship]], [[Money]]
+[[Purpose]], [[Belief]], [[Identity]], [[Flow]], [[Gratitude]], [[Envy]], [[Depression]], [[Anxiety]], [[Panic attack]], [[Cancel culture]], [[Imposter syndrome]], [[Hard work]], [[Specialisation]], [[Comparison]], [[Neuro-linguistic programming]], [[Failure]], [[Enough]], [[Mental health]], [[Loneliness]], [[Happiness]], [[Entrepreneurship]], [[Money]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Dankbaarheid als gewoonte]] *(18 afl.)*

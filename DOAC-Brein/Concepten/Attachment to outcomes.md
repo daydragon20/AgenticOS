@@ -16,4 +16,4 @@ afleveringen: 1
 - Het leven gaat zoals het gaat; wie zich vastklampt aan een geprojecteerde toekomst ziet afwijking als falen. Niet weten houdt het leven fris en dankbaar, en alles kan elk moment weg zijn. Hij vertrouwt dat het hem op zijn pad brengt. — [[0057 - E56 She Cheated On Me and Thats Not All - with Dr. Aria]] `01:30:03`
 
 ## Verwant
-[[Social script]], [[Infidelity]], [[Emotional awareness]], [[Intimacy]], [[Marriage]], [[Authenticity]], [[Mindfulness]], [[Emotional regulation]], [[Enmeshment]], [[Ego]], [[Acceptance]], [[Resilience]], [[First principles thinking]], [[Desire]], [[Monogamy]]
+[[Emotional regulation]], [[Forgiveness]], [[Resilience]], [[Marriage]], [[Evolutionary mismatch]], [[Emotional awareness]], [[Intimacy]], [[First principles thinking]], [[Mindfulness]], [[Prefrontal cortex]], [[Acceptance]], [[Cognitive defusion]], [[Social script]], [[Enmeshment]], [[Monogamy]]

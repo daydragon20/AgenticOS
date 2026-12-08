@@ -19,4 +19,4 @@ afleveringen: 2
 - Regelmatig saunagebruik hangt samen met minder hart- en vaatziekten en een langer leven (Finse mannen); het mechanisme is onbekend, hitteschokeiwitten zijn een kandidaat. — [[0565 - Can You Really Reverse Aging The 8-Week Test That Made Cells 75% Younger]] `1:47:05`
 
 ## Verwant
-[[Food noise]], [[Semaglutide]], [[Peptide]], [[Leptin resistance]], [[Microdosing]], [[Risk-reward ratio]], [[PCOS]], [[Insulin resistance]], [[Metabolic dysfunction]], [[Psoriatic arthritis]], [[GLP-1]], [[Neuroinflammation]], [[Compounding pharmacy]], [[Dopamine]], [[Epigenetics]]
+[[Peptide]], [[Microdosing]], [[Dopamine]], [[Strength training]], [[Semaglutide]], [[GLP-1]], [[Leptin resistance]], [[Protein]], [[Food noise]], [[Psoriatic arthritis]], [[Fertility]], [[Epigenetics]], [[PCOS]], [[Risk-reward ratio]], [[Neuroinflammation]]

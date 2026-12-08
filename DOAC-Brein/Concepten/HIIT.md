@@ -39,4 +39,4 @@ afleveringen: 3
 - **Sprint-interval (SIT)**: 10-20 seconden alles geven (100%). → Herstel volledig. → Herhaal 4-6 keer. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `59:55`
 
 ## Verwant
-[[Creatine]], [[Vitamin D]], [[Intermittent fasting]], [[Muscle mass]], [[Insulin resistance]], [[Sauna]], [[Resistance training]], [[Protein]], [[Dementia]], [[Omega-3]], [[Endocrine disruptors]], [[Muscle protein synthesis]], [[Fertility]], [[Time-restricted eating]], [[Magnesium]]
+[[Vitamin D]], [[Insulin resistance]], [[Intermittent fasting]], [[Creatine]], [[Muscle mass]], [[Time-restricted eating]], [[Circadian rhythm]], [[Protein]], [[Inflammation]], [[Magnesium]], [[Resistance training]], [[Muscle protein synthesis]], [[Omega-3]], [[Fertility]], [[Endocrine disruptor]]

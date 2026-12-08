@@ -101,4 +101,4 @@ afleveringen: 15
 - **Concurrentie passeren op lachers**: Schrijf de namen op van ongeveer 300 werkende concurrenten → Tel in hun set van 15 minuten hoe vaak er gelachen wordt → Doel: meer lachers in dezelfde tijd → Schrap iemands naam pas als je hem voorbij bent — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]] `1:01:51`
 
 ## Verwant
-[[Resilience]], [[Perfectionism]], [[Entrepreneurship]], [[Creativity]], [[Mental health]], [[Parenting]], [[Leadership]], [[Fame]], [[Happiness]], [[Sales]], [[Self-awareness]], [[Habit]], [[Motivation]], [[Public speaking]], [[Hedonic adaptation]]
+[[Resilience]], [[Creativity]], [[Entrepreneurship]], [[Perfectionism]], [[Mental health]], [[Fame]], [[Parenting]], [[Happiness]], [[Leadership]], [[Therapy]], [[Sales]], [[Self-awareness]], [[Motivation]], [[Habit]], [[Hedonic adaptation]]

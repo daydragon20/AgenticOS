@@ -18,4 +18,4 @@ afleveringen: 1
 - Door overmatige keuze (Barry Schwartz' jeansvoorbeeld) projecteer je toekomstig spijtgevoel in het heden en raak je verlamd; mensen zijn bij meer opties minder tevreden. — [[0541 - Chris Williamson If You Don't Fix This Now, 2026 Is Already Over!]] `1:15:40`
 
 ## Verwant
-[[Habit consistency]], [[Emotional stability]], [[Type 1 and type 2 decisions]], [[Productivity dysmorphia]], [[Imposter syndrome]], [[Regression to the mean]], [[Postprandial walk]], [[Big Five personality]], [[Goal setting]], [[Unteachable lesson]], [[Deferred life hypothesis]], [[Lonely chapter]], [[Hidden metrics]], [[Annual review]], [[Dating]]
+[[Paradox of choice]], [[Habit consistency]], [[Mold toxicity]], [[Regression to the mean]], [[Big Five personality]], [[Dating]], [[Procrastination]], [[Unteachable lesson]], [[Lonely chapter]], [[Type 1 and type 2 decisions]], [[Deferred life hypothesis]], [[Imposter syndrome]], [[Birth rate]], [[Trade-offs]], [[Annual review]]

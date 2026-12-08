@@ -21,4 +21,4 @@ afleveringen: 2
 - **Positieve kring van zeven**: Kies zeven mensen om je heen → Spreek af dat je ze optilt en geen kritiek geeft → Vraag hen hetzelfde te doen voor hun kring → Laat het zich uitbreiden — [[0060 - Lessons From 50 Of The Worlds Greatest Minds with Jake Humphrey]] `48:34`
 
 ## Verwant
-[[Flow state]], [[Communication]], [[Mistakes]], [[Passion]], [[Positivity]], [[Present moment]], [[Consistency]], [[Probabilistic thinking]], [[Discipline]], [[Money]], [[Motivation]], [[Mentoring]], [[Honesty]], [[Leadership]], [[Self-awareness]]
+[[Flow state]], [[Communication]], [[Social comparison]], [[Emotional regulation]], [[Motivation]], [[Resilience]], [[Regret]], [[Personal branding]], [[Probabilistic thinking]], [[Society]], [[Childhood trauma]], [[Relationships]], [[Habit]], [[Mindset]], [[Culture]]

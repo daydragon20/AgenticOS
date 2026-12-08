@@ -34,4 +34,4 @@ afleveringen: 6
 - Je kunt niet zijn wat je niet ziet; Emma had weinig rolmodellen in Engeland en richtte zich op Oprah. Haar dromen waren incrementeel: weg uit de buurt, baan, de juiste mensen, steeds het volgende benutten. — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]] `01:21:23`
 
 ## Verwant
-[[Leadership]], [[Parenting]], [[Attraction]], [[Mentorship]], [[Loneliness]], [[Work-life balance]], [[Relationships]], [[Masculinity]], [[Entrepreneurship]], [[Gratitude]], [[Hiring]], [[Career]], [[Artificial intelligence]], [[Imposter syndrome]], [[Luck]]
+[[Leadership]], [[Career]], [[Hiring]], [[Work-life balance]], [[Relationships]], [[Loneliness]], [[Masculinity]], [[Attraction]], [[Entrepreneurship]], [[Gratitude]], [[Parenting]], [[Mentorship]], [[Artificial intelligence]], [[Luck]], [[Community]]

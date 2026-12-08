@@ -15,4 +15,4 @@ afleveringen: 2
 - Kisin noemt zichzelf 'accelerationist': een cultuur verandert pas als de mensen de gevolgen in hun portemonnee voelen, bijvoorbeeld dat ze armer zijn dan 20 jaar geleden of dat net zero emissies alleen verplaatst naar India en China. ⚠️ — [[0548 - The Man Warning The West Trump Is Changing The World Behind The Scenes!]] `1:09:11`
 
 ## Verwant
-[[Universal basic income]], [[Automation]], [[Risk assessment]], [[Unemployment]], [[Uncanny valley]], [[Interpersonal roles]], [[AGI]], [[Intelligence explosion]], [[Purpose]], [[Human-compatible AI]], [[Language model]], [[Regulation]], [[Self-preservation]], [[Happiness]], [[King Midas problem]]
+[[Automation]], [[Universal basic income]], [[Risk assessment]], [[Regulation]], [[Gorilla problem]], [[Midas touch]], [[Language model]], [[Uncanny valley]], [[Interpersonal roles]], [[AGI]], [[Happiness]], [[Intelligence explosion]], [[AI safety]], [[Self-preservation]], [[Unemployment]]

@@ -19,4 +19,4 @@ afleveringen: 2
 - Bij Uber verbetert elk team elke dag zijn eigen functie en moet het sneller verbeteren dan concurrenten; twee factoren tellen: snelheid van verandering en het herkennen van de kans. Meer pogingen geven meer data en meer kans op succes. — [[0557 - Why Did 9 Million Uber Drivers Just Get This Warning From Their CEO]] `56:05`
 
 ## Verwant
-[[Leadership]], [[Work-life balance]], [[Resilience]], [[Attention to detail]], [[Delegation]], [[Stress]], [[Motivation]], [[Adaptability]], [[Youth in leadership]], [[Innovation]], [[Breathing]], [[Blame culture]], [[Team culture]], [[Comfort zone]], [[Complacency]]
+[[Resilience]], [[Work-life balance]], [[Leadership]], [[Motivation]], [[Pressure management]], [[Visualization]], [[Breathing]], [[Philanthropy]], [[Team culture]], [[Adaptability]], [[Decision-making speed]], [[Anxiety]], [[Locus of control]], [[Recruitment]], [[Comfort zone]]

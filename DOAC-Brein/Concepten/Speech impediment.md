@@ -14,4 +14,4 @@ afleveringen: 1
 - Op televisie is ze minder bang omdat ze zich richt op de ander en leert van het gesprek, niet op miljoenen kijkers. — [[0182 - Alex Scott I’ve Never Told The FULL Truth About My Past]] `42:12`
 
 ## Verwant
-[[Fear of failure]], [[Escapism]], [[Motivation]], [[Attachment style]], [[Self-awareness]], [[Loneliness]], [[Imposter syndrome]], [[Cyberbullying]], [[Representation]], [[Emotional suppression]], [[Success]], [[Trauma]], [[Anxiety]], [[Conflict resolution]], [[Therapy]]
+[[Motivation]], [[Emotional suppression]], [[Escapism]], [[Functional depression]], [[Loneliness]], [[Fear of failure]], [[Resentment]], [[Cyberbullying]], [[Domestic violence]], [[Attachment style]], [[Imposter syndrome]], [[Self-awareness]], [[Conflict resolution]], [[Anxiety]], [[Success]]

@@ -16,4 +16,4 @@ afleveringen: 1
 - Topclubs moeten alle wedstrijden winnen en ze met goed voetbal winnen, omdat ze er voor het publiek zijn. — [[0521 - Jürgen Klopp Would You Go Back To Manage LFC... The Real Reason I Fell In]] `1:16:38`
 
 ## Verwant
-[[Discipline]], [[Leadership]], [[Respect]], [[Succession]], [[Burnout]], [[Confidence]], [[Team culture]], [[Individualized management]], [[Failure]], [[Authenticity]], [[Faith]], [[Fatherhood]], [[Social media]], [[Resilience]], [[Transfer strategy]]
+[[Resilience]], [[Fatherhood]], [[Preparation]], [[Team culture]], [[Confidence]], [[Succession]], [[Burnout]], [[Individualized management]], [[Social media]], [[Faith]], [[Communication]], [[Leadership]], [[Failure]], [[Authenticity]], [[Transfer strategy]]

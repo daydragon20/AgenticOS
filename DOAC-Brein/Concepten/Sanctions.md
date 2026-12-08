@@ -27,4 +27,4 @@ afleveringen: 2
 - **Een situatie beheersen (Koude Oorlog-model)**: Erken dat je het probleem niet kunt oplossen. → Gebruik sancties om de groei van de tegenstander te beperken. → Maximaliseer de groei binnen je eigen bondgenotensysteem. → Verspreid accurate informatie, geen propaganda. → Wacht op een generatiewissel waarin de ander kan herbeoordelen. — [[0628 - 90 Million People Why Iran Is The Most Incompetent War In Human History]] `12:27`
 
 ## Verwant
-[[Disinformation]], [[Deterrence]], [[Ceasefire]], [[Energy ceasefire]], [[Empire]], [[Justice]], [[Air defense]], [[Crisis management]], [[Leadership under pressure]], [[Identity]], [[Nuclear deterrence]], [[Resilience]], [[Family]], [[Security guarantees]], [[Forgiveness]]
+[[Disinformation]], [[Deterrence]], [[Empire]], [[Air defense]], [[Leadership under pressure]], [[Forgiveness]], [[Resilience]], [[Energy ceasefire]], [[Ceasefire]], [[Nuclear deterrence]], [[Justice]], [[Identity]], [[Family]], [[Crisis management]], [[Security guarantees]]

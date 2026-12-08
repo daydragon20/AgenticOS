@@ -15,4 +15,4 @@ afleveringen: 1
 - Zonder duidelijke attributie wordt een klein kernwapen riskant: een Russisch wapen dat in Kiev afgaat of een Chinese tactische nuke op Filipijnse schepen laat de wereld in verwarring, terwijl een ICBM direct wordt gedetecteerd via satellieten. — [[0492 - WW3 Threat Assessment The War Has Quietly Started & No One’s Trying to St]] `1:23:40`
 
 ## Verwant
-[[Uranium enrichment]], [[Launch on warning]], [[Open-source intelligence]], [[Rare earth minerals]], [[Dead hand system]], [[Unipolar world]], [[Nuclear threshold state]], [[Intelligence]], [[Nuclear attribution]], [[MIRV]], [[Autonomous weapons]], [[Polarization]], [[Media literacy]], [[Civic literacy]], [[Nuclear deterrence]]
+[[Dirty bomb]], [[Nuclear attribution]], [[Cognitive dissonance]], [[Civic literacy]], [[Launch on warning]], [[Rare earth minerals]], [[Nuclear deterrence]], [[Unipolar world]], [[Media literacy]], [[Nuclear threshold state]], [[Intelligence]], [[Autonomous weapons]], [[Deepfake]], [[Nuclear winter]], [[Information warfare]]

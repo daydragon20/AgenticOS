@@ -15,4 +15,4 @@ afleveringen: 3
 - Verslavingen en cravings zitten in het linker emotionele deel; ongelukkig voelen door vergelijken op sociale media voedt slechte keuzes. — [[0526 - No.1 Brain Scientist Your Brain Is Lying To You! Here's How I Discovered]] `1:31:03`
 
 ## Verwant
-[[Leadership]], [[Trauma]], [[Gratitude]], [[Privilege and entitlement]], [[Parenting]], [[Accountability]], [[Attraction]], [[Career]], [[Boundaries]], [[Politics]], [[Workplace narcissism]], [[Rumination]], [[Euphoric recall]], [[Geluk]], [[Self-awareness]]
+[[Trauma]], [[Leadership]], [[Rumination]], [[Gratitude]], [[Workplace narcissism]], [[Change]], [[Gaslighting]], [[Privilege and entitlement]], [[Euphoric recall]], [[Communal narcissism]], [[Radical acceptance]], [[Social perceptiveness]], [[Dissociation]], [[Diplomacy]], [[Attraction]]

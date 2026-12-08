@@ -38,4 +38,4 @@ afleveringen: 6
 - **Vier vaardigheden voor het AI-tijdperk (T-C-T-E)**: Tool: leer AI kennen en gebruiken. → Connection: investeer in menselijke connectie en compassie. → Truth: stel alles in twijfel en doorzie slogans. → Ethics: versterk ethiek zodat AI menselijkheid leert. — [[0499 - Ex-Google Exec (Mo Gawdat) on AI The Next 15 Years Will Be Hell Before We]] `02:06:15`
 
 ## Verwant
-[[Work-life balance]], [[Resilience]], [[Leadership]], [[Parenting]], [[Social media]], [[Communication]], [[Artificial intelligence]], [[Mentorship]], [[Gender bias]], [[Imposter syndrome]], [[Entrepreneurship]], [[Gratitude]], [[Habit]], [[Vulnerability]], [[Happiness]]
+[[Leadership]], [[Resilience]], [[Work-life balance]], [[Social media]], [[Parenting]], [[Communication]], [[Artificial intelligence]], [[Gratitude]], [[Mentorship]], [[Gender bias]], [[Entrepreneurship]], [[Imposter syndrome]], [[Learning]], [[Habit]], [[Mental health]]

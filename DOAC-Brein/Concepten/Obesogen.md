@@ -24,4 +24,4 @@ afleveringen: 3
 - PFAS gedragen zich als obesogenen: hogere blootstelling gaat samen met moeilijker afvallen, ongeacht het gekozen dieet. — [[0405 - No.1 Toxicologist Stop Using Scented Candles! These Products Were Making]] `54:10`
 
 ## Verwant
-[[Insulin resistance]], [[Ketone]], [[Progesterone]], [[Feast-famine cycling]], [[Dopamine]], [[Estrogen]], [[Autophagy]], [[Intermittent fasting]], [[Cortisol]], [[Hormonal hierarchy]], [[Continuous glucose monitor]], [[Menstrual cycle]], [[Metabolic switching]], [[Cancer]], [[Menopause]]
+[[Metabolic switching]], [[Progesterone]], [[Dopamine]], [[Cortisol]], [[Intermittent fasting]], [[Ketone]], [[Estrogen]], [[Continuous glucose monitor]], [[Autophagy]], [[Endocrine disruptor]], [[Insulin resistance]], [[Feast-famine cycling]], [[Hormonal hierarchy]], [[Menstrual cycle]], [[Cancer]]

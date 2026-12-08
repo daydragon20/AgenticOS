@@ -24,7 +24,7 @@ concepten:
   - "[[Burnout]]"
   - "[[Social media]]"
   - "[[Algorithm]]"
-  - "[[Relationship]]"
+  - "[[Relationships]]"
   - "[[Comfort zone]]"
   - "[[Shame]]"
   - "[[Emotional suppression]]"
@@ -62,8 +62,8 @@ Jack vertelt hoe een cancel-moment (oude, domme tweets van op zijn 15e die midde
 - In de show was de strijd vooral mentaal: na elke taak voelde hij zich op top van de wereld, maar voor elke taak wilde hij opgeven. Hij verliet het programma pas na een voltooide taak en met een blessure, wat hem een goed gevoel gaf. `48:40` — [[Resilience]], [[Exercise]]
 - Na de show bleef hij hardlopen en hard trainen, omdat hij ervaren had dat lichamelijke inspanning goed is voor je mentale gezondheid. `51:16` — [[Exercise]], [[Resilience]]
 - Klachten kwamen vooral als hij uit zijn comfortzone moest; tijdens lockdown, met veel thuis zijn, ging het mentaal beter, en nu hij weer naar buiten moet, vindt hij het juist prettig. `52:17` — [[Comfort zone]], [[Anxiety]]
-- Zijn eerste relatie maakt hem gelukkiger en rustiger: de aanwezigheid van zijn vriendin geeft hem comfort in situaties die hem eerder ongemakkelijk maakten, zonder dat zij het weet. `55:22` — [[Relationship]], [[Anxiety]]
-- Als je een carrière op een snelle piek bouwt, kan een relatie prioriteiten verschuiven; zijn broer vond dat een vriendin hem op het hoogtepunt van zijn carrière vertraagde, en Jack had daarom lange tijd geen echte dates. `54:20` — [[Relationship]], [[Entrepreneurship]]
+- Zijn eerste relatie maakt hem gelukkiger en rustiger: de aanwezigheid van zijn vriendin geeft hem comfort in situaties die hem eerder ongemakkelijk maakten, zonder dat zij het weet. `55:22` — [[Relationships]], [[Anxiety]]
+- Als je een carrière op een snelle piek bouwt, kan een relatie prioriteiten verschuiven; zijn broer vond dat een vriendin hem op het hoogtepunt van zijn carrière vertraagde, en Jack had daarom lange tijd geen echte dates. `54:20` — [[Relationships]], [[Entrepreneurship]]
 - Als zelfstandige draagt hij alle druk zelf (financiën, inkomsten, groei) en kan hij niet afremmen: als hij stopt, stopt alles. Daardoor grijpt hij elke kans, wat uitputtend is. `56:24` — [[Burnout]], [[Entrepreneurship]]
 - Soms verlangt hij naar zijn eenvoudiger baan als timmerman op zijn 16e, maar kijkt hij terug op zijn prestaties met trots; zijn doel is nu meer richting zakelijke opbouw en zijn productiebedrijf, omdat hij niet verwacht op zijn 30e nog dezelfde YouTube-filmpjes te maken. `57:26` — [[Entrepreneurship]], [[Burnout]]
 - Steven: zijn eigen moeilijkste momenten als jonge ondernemer, die hij als traumatisch ervoer, zijn achteraf zijn waardevolste geworden, omdat ze hem iets geven wat anderen niet hebben. `59:30` — [[Resilience]], [[Entrepreneurship]]
@@ -77,7 +77,7 @@ Jack vertelt hoe een cancel-moment (oude, domme tweets van op zijn 15e die midde
 - **Beweeg en train hard als je mentaal worstelt.** — Hij merkte dat lichamelijke inspanning de mentale gezondheid sterk verbetert. **Hoe:** Jack trainde twee maanden lang twee keer per dag in de aanloop naar SAS en bleef daarna hardlopen en trainen. `51:16` — [[Exercise]], [[Resilience]]
 - **Verwijder of adresseer oude, schadelijke online uitspraken voordat je publiek wordt.** — Het voorkomt dat het op een slecht moment opduikt en de narratief overneemt. **Hoe:** Jack liet zijn management zijn oude tweets laten wissen; hij vindt dat hij ze eerder en publiek had moeten benoemen en dat uitstel het erger maakte. *(niet voor: Wissen is geen vervanging voor een openlijke verontschuldiging; Jack bood later excuses aan op tv, YouTube en in kranten.)* `22:45` — [[Cancel culture]]
 - **Luister zonder te bagatelliseren als iemand over angst vertelt, en zeg niet 'stel je niet aan'.** — Jack zag in dat zijn eerdere afkeer die zijn broer in de steek liet; in de hoofden van mensen met angst lopen de ergste scenario's. **Hoe:** Vraag door en geef de ander ruimte in plaats van 'het komt wel goed'. `43:27` — [[Social support]], [[Anxiety]]
-- **Neem een relatie of vaste steunfiguur serieus als bron van rust.** — De nabijheid maakte hem kalmer zonder dat zij iets deed. **Hoe:** Bouw comfort op met één persoon, ook in de beginfase: Jack ervoer vooral rust door met zijn partner in lastige situaties te staan. *(voor: Mensen die zich ongemakkelijk voelen in sociale situaties)* `55:53` — [[Relationship]], [[Comfort zone]]
+- **Neem een relatie of vaste steunfiguur serieus als bron van rust.** — De nabijheid maakte hem kalmer zonder dat zij iets deed. **Hoe:** Bouw comfort op met één persoon, ook in de beginfase: Jack ervoer vooral rust door met zijn partner in lastige situaties te staan. *(voor: Mensen die zich ongemakkelijk voelen in sociale situaties)* `55:53` — [[Relationships]], [[Comfort zone]]
 
 ## Protocollen
 ### Eén stap tegelijk bij paniek voor een zware taak `47:06`
@@ -147,7 +147,7 @@ Jack vertelt hoe een cancel-moment (oude, domme tweets van op zijn 15e die midde
 - Lost Connections
 
 ## Concepten
-[[Cancel culture]], [[PTSD]], [[Anxiety]], [[Depression]], [[Fight or flight]], [[Therapy]], [[Avoidance]], [[Social support]], [[Chunking]], [[Exercise]], [[Resilience]], [[Distraction]], [[Burnout]], [[Social media]], [[Algorithm]], [[Relationship]], [[Comfort zone]], [[Shame]], [[Emotional suppression]], [[Entrepreneurship]], [[Trauma]]
+[[Cancel culture]], [[PTSD]], [[Anxiety]], [[Depression]], [[Fight or flight]], [[Therapy]], [[Avoidance]], [[Social support]], [[Chunking]], [[Exercise]], [[Resilience]], [[Distraction]], [[Burnout]], [[Social media]], [[Algorithm]], [[Relationships]], [[Comfort zone]], [[Shame]], [[Emotional suppression]], [[Entrepreneurship]], [[Trauma]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Krachttraining als basis]] *(22 afl.)*

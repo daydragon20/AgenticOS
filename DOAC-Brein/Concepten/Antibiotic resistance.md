@@ -19,4 +19,4 @@ afleveringen: 1
 - Resistentie ontstaat door natuurlijke selectie: van duizend bacteriën overleeft er een bij een kuur, en die verdubbelt elke 20 minuten tot een nieuwe resistente populatie. — [[0501 - No.1 Herbal Medicine Expert This Over The Counter Drug Is Quietly Killing]] `34:25`
 
 ## Verwant
-[[Echinacea]], [[Green tea]], [[PCOS]], [[Inflammation]], [[Cardiovascular disease]], [[Insulin resistance]], [[Cocoa]], [[Probiotics]], [[Dietary diversity]], [[Herbal medicine]], [[Fasting]], [[Statin]], [[Chronic inflammation]], [[Bitters]], [[Vitamin D]]
+[[Anthocyanins]], [[Garlic]], [[Ginger]], [[Dietary diversity]], [[Vitamin D]], [[Rosemary]], [[Chronic inflammation]], [[Herbal medicine]], [[Cocoa]], [[Postbiotics]], [[Inflammation]], [[Neurovascular unit]], [[Fasting]], [[PCOS]], [[Proton pump inhibitor]]

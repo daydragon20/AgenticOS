@@ -20,4 +20,4 @@ afleveringen: 2
 - De telefoon is een verlengstuk van je lichaam en doet 'attention fracking': elke 7 seconden dat je niets doet grijp je naar de telefoon; de beste stap is de verslavende apps eraf te halen. — [[0555 - Are Short-Form Videos Destroying Your Brain The Science Behind Digital Ad]] `23:08`
 
 ## Verwant
-[[Loneliness]], [[Amygdala]], [[Prefrontal cortex]], [[Popcorn brain]], [[Multitasking]], [[Emotional eating]], [[Therapeutic presence]], [[Stress]], [[Self-efficacy]], [[Parasympathetic nervous system]], [[Delayed stress reaction]], [[Expressive writing]], [[Burnout]], [[Gut-brain axis]], [[Fight or flight]]
+[[Loneliness]], [[Prefrontal cortex]], [[Popcorn brain]], [[Amygdala]], [[Fight or flight]], [[Microbiome]], [[Diaphragmatic breathing]], [[Resilience]], [[Media diet]], [[Time blocking]], [[Exercise]], [[MOST goal]], [[Hustle culture]], [[Cortisol]], [[Parasympathetic nervous system]]

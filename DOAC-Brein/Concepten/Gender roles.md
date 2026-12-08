@@ -65,4 +65,4 @@ afleveringen: 7
 - Frances-White: sociale media vraagt ons om steeds meer empathie voor steeds minder mensen, wat cultachtig werkt. — [[0485 - THE FEMINISM DEBATE Is Feminism Betraying Women The Hidden Risk Of Casual]] `2:09:49`
 
 ## Verwant
-[[Marriage]], [[Loneliness]], [[Oxytocin]], [[Empathy]], [[Communication]], [[Parenting]], [[Pornography]], [[Dating apps]], [[Social media]], [[Self-worth]], [[Therapy]], [[Self-compassion]], [[Grief]], [[Attraction]], [[Divorce]]
+[[Marriage]], [[Loneliness]], [[Oxytocin]], [[Communication]], [[Empathy]], [[Pornography]], [[Parenting]], [[Social media]], [[Self-compassion]], [[Therapy]], [[Self-worth]], [[Dating apps]], [[Grief]], [[Sexual revolution]], [[Divorce]]

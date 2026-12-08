@@ -18,4 +18,4 @@ afleveringen: 1
 - We herkennen nemers en gevers omdat onze oerhersenen op vertrouwen zijn afgestemd: slapen op wacht vraagt vertrouwen. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `1:27:11`
 
 ## Verwant
-[[Consistency]], [[Trust]], [[Money as fuel]], [[Leadership]], [[Public speaking]], [[Loneliness]], [[Workplace culture]], [[Student mindset]], [[Remote work]], [[Difficult conversation]], [[Service]], [[Validation]], [[Storytelling]], [[Active listening]], [[Conflict resolution]]
+[[Individualism]], [[Active listening]], [[Storytelling]], [[Difficult conversations]], [[Insecurity]], [[Community]], [[Loneliness]], [[Money as fuel]], [[Workplace culture]], [[Consistency]], [[Student mindset]], [[Conflict resolution]], [[Public speaking]], [[Belonging]], [[Mental fitness]]

@@ -16,4 +16,4 @@ afleveringen: 1
 - De vraag 'ben je er beter aan toe dan vier jaar geleden?' werkt altijd omdat mensen het verleden door een roze bril zien en vergeten wat er slecht was; wie onder 45 is, heeft nooit echte inflatie meegemaakt en voelt prijsstijgingen daarom extra hard. — [[0400 - Scott Galloway (US ELECTION SPECIAL) “I bet $358,000 That They Win The El]] `1:06:10`
 
 ## Verwant
-[[Prediction market]], [[Primary election]], [[Suicide]], [[Loneliness]], [[Confirmation bias]], [[Storytelling]], [[Relationships]], [[Authenticity]], [[Deficit]], [[Cancel culture]], [[Affirmative action]], [[Polarization]], [[Social media]], [[Inequality]], [[Algorithm]]
+[[Pornography]], [[Storytelling]], [[Marketing]], [[Relationships]], [[Suicide]], [[Prediction market]], [[Loneliness]], [[Dating]], [[Masculinity]], [[Primary election]], [[Young men crisis]], [[Podcasting]], [[Institutional trust]], [[Artificial intelligence]], [[Social media]]

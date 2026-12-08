@@ -16,4 +16,4 @@ afleveringen: 1
 - Ze kregen radio en tv doordat ze een kleine kans (een Apple-radioshow) overtroffen met gasten en spelletjes; dat leidde tot meer shows en de tv-show The Rap Game. — [[0164 - Krept From Rapper To Building A £17.5 Million Baby Business!]] `44:02`
 
 ## Verwant
-[[Role model]], [[Suicide]], [[Independence]], [[Trust]], [[Opportunity]], [[Product-market fit]], [[Comfort zone]], [[Authenticity]], [[Avoidance]], [[Team building]], [[Credit score]], [[Conflict resolution]], [[Therapy]], [[Financial literacy]], [[Resilience]]
+[[Role model]], [[Resilience]], [[Product development]], [[Startup valuation]], [[Suicide]], [[Team building]], [[Financial literacy]], [[Product-market fit]], [[Opportunity]], [[Mental health]], [[Conflict resolution]], [[EISSEIS]], [[Avoidance]], [[Comfort zone]], [[Credit score]]

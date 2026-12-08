@@ -16,4 +16,4 @@ afleveringen: 1
 - Polarisatie: onderken dat je out-group-leden ook in een andere groep (surfen, honden, geboorteplaats) met je deelt; dit houdt het sociale circuit actief, terwijl dehumanisering (dakloze, vijand) dat circuit dempt. — [[0574 - Stanford Neuroscientist What Forgetting Your Dreams Says About Your Brain]] `1:21:20`
 
 ## Verwant
-[[REM sleep]], [[Sensory substitution]], [[Motivation]], [[Fluid intelligence]], [[Cortex]], [[Social connection]], [[Cognitive reserve]], [[Synesthesia]], [[Dreaming]], [[Effort heuristic]], [[Echo chamber]], [[Neuroplasticity]], [[Crystallized intelligence]], [[Social media]], [[Hyperphantasia]]
+[[Motivation]], [[Internal model]], [[Echo chamber]], [[Cognitive dissonance]], [[Synesthesia]], [[Fluid intelligence]], [[Ulysses contract]], [[Effort heuristic]], [[Critical thinking]], [[Creativity]], [[Social connection]], [[Exercise]], [[Dehumanization]], [[Neuroplasticity]], [[Artificial intelligence]]

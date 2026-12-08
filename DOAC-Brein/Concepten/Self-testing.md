@@ -19,4 +19,4 @@ afleveringen: 1
 - **Leerprotocol**: Wees alert (licht, beweging, eventueel cafeïne) → Telefoon de kamer uit → Doe effortful pogingen met ongeveer 15 procent fout → Stop en herhaal na een of twee dagen → Toets jezelf (zelftoetsing) — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `1:41:27`
 
 ## Verwant
-[[Prayer]], [[Meditation]], [[Omega-3]], [[Melatonin]], [[Top-down inhibition]], [[Creatine]], [[Long-wavelength light]], [[NEAT]], [[Alpha-GPC]], [[Starch]], [[Muscle]], [[Purpose]], [[Stress tolerance]], [[Vagus nerve]], [[GLP-1]]
+[[Peptide]], [[Vagus nerve]], [[Stress tolerance]], [[Cerebellum]], [[Physiological sigh]], [[Starch]], [[Deliberate cold exposure]], [[GLP-1]], [[Exercise]], [[Spirituality]], [[Mitochondria]], [[Vitamin D]], [[Prefrontal cortex]], [[Fermented food]], [[Melatonin]]

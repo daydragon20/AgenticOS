@@ -40,4 +40,4 @@ afleveringen: 5
 - **Lichaamsonzekerheid in bed verminderen**: Sluit je ogen en voel in plaats van kijken. → Of word actiever: oogcontact, dirty talk, leiding nemen. → Initieer zelf seks. → Oefen en leer technieken om je zelfvertrouwen als minnaar te vergroten. — [[0247 - The No.1 Sex Expert How To Have Great Sex EVERY Time! (And Fix Bad Sex) -]] `52:46`
 
 ## Verwant
-[[Parenting]], [[Authenticity]], [[Fame]], [[Relationship]], [[Depression]], [[Intuition]], [[Foreplay]], [[Orgasm gap]], [[Dopamine]], [[Communication]], [[Sex education]], [[Dark night of the soul]], [[Childhood imprint]], [[Attachment style]], [[Patriarchy]]
+[[Parenting]], [[Intuition]], [[Relationships]], [[Fame]], [[Authenticity]], [[Depression]], [[Dopamine]], [[Orgasm gap]], [[Foreplay]], [[Communication]], [[Sex education]], [[Self-abandonment]], [[Dark night of the soul]], [[Back pain]], [[Creativity]]

@@ -26,7 +26,7 @@ concepten:
   - "[[Grief]]"
   - "[[Pricing]]"
   - "[[GLP-1]]"
-  - "[[Open-weight models]]"
+  - "[[Open-weight model]]"
   - "[[Billionaire]]"
   - "[[Geopolitics]]"
   - "[[Humility]]"
@@ -77,7 +77,7 @@ Galloway stelt dat de AI-merkwaarde in 18 maanden is ingestort omdat AI vooral d
 - Als infrastructuuruitgaven boven 2-3% van het BBP komen, volgt bijna altijd een crash (spoorwegen, elektriciteit, internet, telecom). De technologie overleeft, maar een grote beurscorrectie in AI is waarschijnlijk, mede omdat de grootste bedrijven nu zoveel van de markt zijn. `01:21:01` — [[Asset bubble]], [[Artificial intelligence]]
 - Thesis: er is een kans van een op drie dat AI belangrijk wordt als vaccins, straalvliegtuigen of pc's zonder dat enkele bedrijven de waarde vangen (de hele luchtvaart is op break-even, vaccins leveren geen trillion-bedrijven). Winnaar is dan de gebruiker, niet de aandeelhouder. `01:22:36` ⚠️ *betwist* — [[Artificial intelligence]], [[Asset bubble]]
 - Galloway vindt GLP-1 een belangrijkere technologie dan AI qua impact op levens en aandeelhouderswaarde. `01:26:13` ⚠️ *betwist* — [[GLP-1]]
-- Mogelijk scenario voor een beurscrash: China doet 'AI dumping' (zoals eerder staaldumping): goedkope open modellen waardoor Amerikaanse bedrijven stoppen met dure licenties, waarna de waarderingen kelderen. 40% van de S&P is direct of indirect aan AI-inzet gekoppeld en het grootste deel van de BBP-groei kwam uit AI-capex. `01:27:18` ⚠️ *betwist* — [[Open-weight models]], [[Asset bubble]]
+- Mogelijk scenario voor een beurscrash: China doet 'AI dumping' (zoals eerder staaldumping): goedkope open modellen waardoor Amerikaanse bedrijven stoppen met dure licenties, waarna de waarderingen kelderen. 40% van de S&P is direct of indirect aan AI-inzet gekoppeld en het grootste deel van de BBP-groei kwam uit AI-capex. `01:27:18` ⚠️ *betwist* — [[Open-weight model]], [[Asset bubble]]
 - Een recessie is volgens hem gezond en geeft jonge investeerders goedkopere activa; na 2008 kocht hij Amazon, Apple en Netflix voor 8-12 dollar, die 20x stegen. Hij vindt dat overheidssteun (bijv. 500 miljoen aan Spirit Airlines) kansen van jongeren ontneemt en geld naar oudere eigenaren overheveld. `01:30:25` ⚠️ *betwist* — [[Recession]]
 - Elk heeft een investeerfase en een oogstfase in het leven; in de investeringsfase is een correctie in activaprijzen gunstig. `01:31:30` — [[Recession]], [[Compound interest]]
 - Het beste rendement voor een jong talent is investeren in zichzelf: een zaak waar je goed in bent, hard werken, of een snelle onderneming met aandelenopties. Er is geen ROI als investeren in jezelf. `01:35:09` — [[Compound interest]]
@@ -217,7 +217,7 @@ Galloway stelt dat de AI-merkwaarde in 18 maanden is ingestort omdat AI vooral d
 - Notes on Being a Man - Scott Galloway
 
 ## Concepten
-[[Artificial intelligence]], [[Job displacement]], [[Rejection resilience]], [[Storytelling]], [[Relationships]], [[Compound interest]], [[Diversification]], [[Index fund]], [[Asset bubble]], [[Recession]], [[Regulation]], [[Loneliness]], [[Purpose]], [[Fatherhood]], [[Grief]], [[Pricing]], [[GLP-1]], [[Open-weight models]], [[Billionaire]], [[Geopolitics]], [[Humility]], [[Masculinity]]
+[[Artificial intelligence]], [[Job displacement]], [[Rejection resilience]], [[Storytelling]], [[Relationships]], [[Compound interest]], [[Diversification]], [[Index fund]], [[Asset bubble]], [[Recession]], [[Regulation]], [[Loneliness]], [[Purpose]], [[Fatherhood]], [[Grief]], [[Pricing]], [[GLP-1]], [[Open-weight model]], [[Billionaire]], [[Geopolitics]], [[Humility]], [[Masculinity]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Er echt zijn voor kinderen]] *(5 afl.)*

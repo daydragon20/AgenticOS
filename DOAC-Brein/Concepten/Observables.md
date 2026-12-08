@@ -15,4 +15,4 @@ afleveringen: 1
 - Het Tic Tac-incident betrof meerdere incidenten in november (2004): radar van het Aegis-schip USS Princeton, E-2 Hawkeye, piloten en FLIR registreerden een object dat van 80.000 voet naar 50 voet kon zakken en weer omhoog. ⚠️ — [[0399 - Ex-Pentagon Official The U.S Isn't Telling The Truth! Top-Secret UFO Enco]] `1:18:00`
 
 ## Verwant
-[[Hypersonic velocity]], [[Sensor fusion]], [[Pre-publication review]], [[Pale blue dot]], [[Trans-medium travel]], [[Military-industrial complex]], [[Intelligence sharing]], [[Instantaneous acceleration]], [[Whistleblower protection]], [[Scale of the universe]], [[AATIP]], [[Anthropomorphism]], [[Fear]], [[UAP]], [[Open-mindedness]]
+[[Pre-publication review]], [[Whistleblower protection]], [[Fear]], [[Stigma]], [[Intelligence sharing]], [[Anthropomorphism]], [[Scale of the universe]], [[AATIP]], [[Sensor fusion]], [[Classified information]], [[UAP]], [[Threat assessment]], [[Military-industrial complex]], [[Instantaneous acceleration]], [[Open-mindedness]]

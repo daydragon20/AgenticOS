@@ -25,7 +25,7 @@ concepten:
   - "[[Fame]]"
   - "[[Mentoring]]"
   - "[[Routine]]"
-  - "[[Relationship]]"
+  - "[[Relationships]]"
   - "[[Creativity]]"
   - "[[Burnout recovery]]"
 status: samengevat
@@ -66,8 +66,8 @@ Joe Sugg vertelt hoe plotselinge online roem, drie kanalen tegelijk en dalende c
 - Praten met zijn zus (die zelf angst kent) maakte meteen verschil: het benoemen en erkennen gaf begrip. Dat zij al in therapie zat verlaagde de drempel voor hem. `42:43` — [[Anxiety]], [[Therapy]]
 - Therapie liet hem zien dat hij een people pleaser is: hij is bang iemand te beledigen en kan daardoor niet volledig zichzelf zijn; hij werkt eraan om het eerst te erkennen en daarna te onderzoeken waarom hij zo bezorgd is over wat anderen denken. `44:16` — [[People pleasing]], [[Therapy]]
 - Angst wordt kleiner als je tijd in stukken deelt: een gesprek dat maximaal vijf minuten duurt, of een examen van twee uur als vier blokken van dertig minuten; vooruitdenken aan wat erna komt maakt hem rustiger. `46:21` — [[Time chunking]], [[Anxiety]]
-- Hij en Dianne zagen op Strictly onder 16 weken druk het beste en het slechtste van elkaar; daarna wilde hij nog meer tijd met haar, juist omdat hij beide kanten kende. `48:56` — [[Relationship]]
-- Het feit dat ze veel apart zijn door werk (tours, shows) werkt voor hen: afstand maakt de tijd samen kwalitatiever. `53:35` — [[Relationship]]
+- Hij en Dianne zagen op Strictly onder 16 weken druk het beste en het slechtste van elkaar; daarna wilde hij nog meer tijd met haar, juist omdat hij beide kanten kende. `48:56` — [[Relationships]]
+- Het feit dat ze veel apart zijn door werk (tours, shows) werkt voor hen: afstand maakt de tijd samen kwalitatiever. `53:35` — [[Relationships]]
 - Toen Joe zijn manager vertelde dat hij overwoog te stoppen, stuurde zij hem een zorgpakket dat precies was wat hij nodig had; het gevoel dat hij zijn werk haatte was daardoor kortdurend. `56:11` — [[Burnout recovery]]
 
 ## Concreet advies
@@ -136,7 +136,7 @@ Joe Sugg vertelt hoe plotselinge online roem, drie kanalen tegelijk en dalende c
 - Grow - Joe Sugg
 
 ## Concepten
-[[Imposter syndrome]], [[Procrastination]], [[Perfectionism]], [[Self-doubt]], [[Burnout]], [[Anxiety]], [[Therapy]], [[People pleasing]], [[Catastrophizing]], [[Time chunking]], [[Safety net]], [[Social media]], [[Nature]], [[Fame]], [[Mentoring]], [[Routine]], [[Relationship]], [[Creativity]], [[Burnout recovery]]
+[[Imposter syndrome]], [[Procrastination]], [[Perfectionism]], [[Self-doubt]], [[Burnout]], [[Anxiety]], [[Therapy]], [[People pleasing]], [[Catastrophizing]], [[Time chunking]], [[Safety net]], [[Social media]], [[Nature]], [[Fame]], [[Mentoring]], [[Routine]], [[Relationships]], [[Creativity]], [[Burnout recovery]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Kritiek niet laten bepalen]] *(6 afl.)*

@@ -17,4 +17,4 @@ afleveringen: 1
 - Je kunt een superintelligente AI niet perfect insluiten: onderzoek dat de AI doet kan nieuwe ontsnappingsroutes geven (Teller aan Szilard: de geest is uit de fles). Hij vindt dat het openbaar uitrollen van LLMs als verdienmodel al een keuze was. — [[0623 - Are We Living In A Managed Reality The Truth About AI, Iran & Human Extin]] `1:00:46`
 
 ## Verwant
-[[Parenting]], [[Coase theorem]], [[AI alignment]], [[Geometric Unity]], [[Special access program]], [[Leadership]], [[Hypocrisy budget]], [[Wetenschap]], [[Capitalism]], [[Recursive self-improvement]], [[Existential risk]], [[Transhumanism]], [[Mitochondria]], [[Geopolitics]], [[Normalization of deviance]]
+[[Superintelligence]], [[Race dynamics]], [[Maatschappij]], [[Managed reality]], [[Critical thinking]], [[Universal basic income]], [[Geopolitics]], [[Special access program]], [[Prompt engineering]], [[Mitochondria]], [[Normalization of deviance]], [[Wetenschap]], [[Artificial intelligence]], [[Geometric Unity]], [[Existential risk]]

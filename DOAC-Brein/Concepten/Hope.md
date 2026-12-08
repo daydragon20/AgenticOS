@@ -40,4 +40,4 @@ afleveringen: 9
 - Hoop verdwijnt niet bij een terminale diagnose maar verandert van genezing naar comfort en tijd, en uiteindelijk naar hoop voor anderen. Stervenden deden onverwacht graag mee aan onderzoek en wilden gefilmd worden, omdat het ertoe deed dat ze bijdroegen. — [[0625 - What Do 1,500 Dying Patients Reveal About Love, Regret & The Afterlife]] `1:05:03`
 
 ## Verwant
-[[Trauma]], [[Resilience]], [[Forgiveness]], [[Loneliness]], [[Social media]], [[Happiness]], [[Grief]], [[Habit]], [[Attachment style]], [[Relationships]], [[Identity]], [[Mental health]], [[Parenting]], [[Artificial intelligence]], [[Creativity]]
+[[Resilience]], [[Trauma]], [[Forgiveness]], [[Loneliness]], [[Social media]], [[Happiness]], [[Grief]], [[Relationships]], [[Habit]], [[Identity]], [[Attachment style]], [[Mental health]], [[Creativity]], [[Artificial intelligence]], [[Parenting]]

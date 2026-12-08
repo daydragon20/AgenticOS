@@ -19,4 +19,4 @@ afleveringen: 1
 - Voor mensen die al een hartinfarct hadden is de baat groter: over 5 jaar voorkomt een statine een vervolginfarct bij 1 op 39 (circa 2,5%) en verlengt het leven bij 1 op 83. De gemiddelde levensverlenging over 5 jaar is 4,2 dagen. ⚠️ — [[0370 - The Doctor That Got Banned For Speaking Out “We've Been Lied To About Med]] `1:27:34`
 
 ## Verwant
-[[Mediterranean diet]], [[Meditation]], [[Stress]], [[Saturated fat]], [[Added sugar]], [[Informed consent]], [[Loneliness]], [[Social connection]], [[Insulin resistance]], [[Myocarditis]], [[Fasting]], [[Statin]], [[Chronic inflammation]], [[Cholesterol]], [[Relative risk reduction]]
+[[Breathwork]], [[Loneliness]], [[Social connection]], [[Exercise]], [[Myocardial infarction]], [[Meditation]], [[Relative risk reduction]], [[Chronic inflammation]], [[Metabolic syndrome]], [[Added sugar]], [[Conflict of interest]], [[Mediterranean diet]], [[Fasting]], [[Pharmaceutical industry]], [[LDL cholesterol]]

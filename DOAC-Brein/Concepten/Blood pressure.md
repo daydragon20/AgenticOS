@@ -14,4 +14,4 @@ afleveringen: 2
 - 15 minuten sauna na fietsen gaf in studies een grotere verbetering van cardiorespiratoire fitheid, cholesterol/lipiden en bloeddruk dan fietsen alleen. Ook een hot tub verbeterde de bloeddruk volgens een recente studie. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `2:18:22`
 
 ## Verwant
-[[Insulin resistance]], [[Resistance training]], [[Calories in calories out]], [[Atherosclerosis]], [[Fasting glucose]], [[Sleep apnea]], [[Metabolic health]], [[HDL cholesterol]], [[Cardio]], [[Triglycerides]], [[Whole food]], [[Vegan diet]], [[Cholesterol]], [[Heart disease]], [[Sugar addiction]]
+[[Resistance training]], [[Insulin resistance]], [[Whole food]], [[Sugar addiction]], [[Supplements]], [[Visceral fat]], [[Metabolic health]], [[Processed food]], [[Vegan diet]], [[Calories in calories out]], [[Cardio]], [[Fasting glucose]], [[Continuous glucose monitor]], [[Cholesterol]], [[HDL cholesterol]]

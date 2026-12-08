@@ -13,4 +13,4 @@ afleveringen: 1
 - Wokeness begon rond 2014 als zelfcompliment van activisten (wakker voor systemische krachten, intersectionaliteit) en is door spot een scheldwoord geworden voor losgeslagen obsessie met narratieven boven feiten. — [[0387 - The Anti-Woke Expert “USA & UK Are Brainwashed!”]] `12:29`
 
 ## Verwant
-[[Parenting]], [[Western civilization]], [[National debt]], [[Nuclear power]], [[Tribalism]], [[Free speech]], [[Perception]], [[Loneliness]], [[Tradeoff denialism]], [[Capitalism]], [[Stereotype threat]], [[Responsibility]], [[Ideology]], [[Freedom of reach]], [[Demoralization]]
+[[Nuclear power]], [[Immigration]], [[Climate change]], [[Disinformation]], [[Political correctness]], [[Loneliness]], [[Western civilization]], [[Masculinity]], [[National debt]], [[Tradeoff denialism]], [[Demoralization]], [[Ideology]], [[Free speech]], [[Perception]], [[Trade-offs]]

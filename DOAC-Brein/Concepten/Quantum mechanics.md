@@ -13,4 +13,4 @@ afleveringen: 1
 - Simulatietheorie schendt de quantumtheorie omdat het universum op kansen werkt (uraniumsplijting, waterstoffusie), niet op een script. Kaku noemt het een sprookje en voegt een vierde optie toe: er is geen simulatie. ⚠️ — [[0582 - World-Renowned Physicist The Truth About Aliens! UFOs Are Definitely Robo]] `31:10`
 
 ## Verwant
-[[String theory]], [[Big Bang]], [[Antimatter]], [[Telomere]], [[Quantum computer]], [[Black hole]], [[Telomerase]], [[Meaning of life]], [[Simulation hypothesis]], [[Dark matter]], [[Fermi paradox]], [[Evolution]], [[Artificial intelligence]], [[Multiverse]], [[Warp drive]]
+[[Big Bang]], [[Wormhole]], [[Telomerase]], [[Resilience]], [[Warp drive]], [[String theory]], [[Evolution]], [[Theory of everything]], [[Antimatter]], [[Artificial intelligence]], [[UAP]], [[Humanoid robot]], [[Meaning of life]], [[Telomere]], [[Simulation hypothesis]]

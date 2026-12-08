@@ -16,4 +16,4 @@ afleveringen: 1
 - 'Decide, don't slide': koppels die bewust praten over mijlpalen (samenwonen betekent voor de een testen, voor de ander bijna verloofd) hebben relaties die intentioneler, gelukkiger en met meer seks zijn dan wie er in glijdt. Rushen omdat de klok tikt (37, vier relaties in vier jaar) maakt relaties kapot. — [[0293 - The Love Expert Why Women Are Addicted To Fk Boys & Why You Should Have A]] `1:33:56`
 
 ## Verwant
-[[Intimacy]], [[Protest behavior]], [[Attachment style]], [[Relationshopping]], [[Psychologie]], [[Ick]], [[Negativity bias]], [[Post-date eight]], [[Dating environment]], [[Vulnerability]], [[Distraction]], [[Storytelling]], [[Authenticity]], [[Flooding]], [[Slow burn]]
+[[Storytelling]], [[Digital body language]], [[Hesitator]], [[Intimacy]], [[Dopamine]], [[Secure attachment]], [[Mindset]], [[Pet peeve vs deal breaker]], [[Dating environment]], [[Hedonic adaptation]], [[Deactivating strategies]], [[Slow burn]], [[Attachment style]], [[Negativity bias]], [[Anxious-avoidant loop]]

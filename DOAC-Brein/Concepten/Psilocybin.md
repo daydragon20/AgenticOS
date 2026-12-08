@@ -24,4 +24,4 @@ afleveringen: 4
 - Met psilocybine kreeg hij helderheid over zakelijke, familie- en relatieproblemen, inclusief de motieven van zakenpartners; hij geloofde dat het echt was. ⚠️ — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]] `55:17`
 
 ## Verwant
-[[Addiction]], [[Psychedelics]], [[Purpose]], [[Ibogaine]], [[Work-life balance]], [[Sleep]], [[Mental health]], [[Spirituality]], [[Entrepreneurship]], [[Love]], [[Neuroplasticity]], [[Inflation]], [[Scaling]], [[Risk and return]], [[Visualization]]
+[[Addiction]], [[Psychedelics]], [[Work-life balance]], [[Spirituality]], [[Entrepreneurship]], [[Mental health]], [[Love]], [[Purpose]], [[Sleep]], [[Ibogaine]], [[Neuroplasticity]], [[Nature]], [[Visualization]], [[Longevity]], [[Bitcoin]]

@@ -14,4 +14,4 @@ afleveringen: 1
 - Volgens de gast is dit een groot probleem: de FBI zou in 58 veldkantoren actief zijn met 500+ onderzoeksdoelen, en de groep geldt als binnenlands terrorisme. Leden moeten een 'proof of crime' leveren om toegang te krijgen tot private kanalen. ⚠️ — [[0636 - The Hacker Who Hunts Predators Do These 3 Things Before You Get Hacked!]] `1:17:21`
 
 ## Verwant
-[[Identity theft]], [[Mobile advertising ID]], [[Faraday bag]], [[Digital footprint]], [[Data breach]], [[Two-factor authentication]], [[Session cookie]], [[Credit freeze]], [[Data broker]], [[VLAN]], [[OSINT]], [[Internet of things]], [[Artificial intelligence]], [[RFID]], [[Phishing]]
+[[Identity theft]], [[Digital footprint]], [[Remote access trojan]], [[Parental monitoring]], [[RFID]], [[Faraday bag]], [[Data breach]], [[Mobile advertising ID]], [[OSINT]], [[Session cookie]], [[Hardware security key]], [[Zero-day exploit]], [[Internet of things]], [[Online grooming]], [[Bluetooth]]

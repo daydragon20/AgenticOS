@@ -230,4 +230,4 @@ afleveringen: 33
 - **Waarden in de organisatie inbedden**: Formuleer de waarden en concrete gedragingen (liefst onderzocht op prestatie) → Neem ze op in aanname en prestatiebeoordeling → Gebruik ze bij promotie → Wees consequent: wie er niet naar leeft krijgt het advies dat het bedrijf niet past, ook bij een superster — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]] `1:01:56`
 
 ## Verwant
-[[Leadership]], [[Work-life balance]], [[Hiring]], [[Entrepreneurship]], [[Parenting]], [[Resilience]], [[Remote work]], [[Product-market fit]], [[Loneliness]], [[Happiness]], [[Relationships]], [[Career]], [[Self-awareness]], [[Focus]], [[Social media]]
+[[Leadership]], [[Work-life balance]], [[Hiring]], [[Relationships]], [[Entrepreneurship]], [[Resilience]], [[Parenting]], [[Remote work]], [[Product-market fit]], [[Loneliness]], [[Happiness]], [[Career]], [[Self-awareness]], [[Focus]], [[Gratitude]]

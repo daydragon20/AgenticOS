@@ -17,4 +17,4 @@ afleveringen: 1
 - Huidige AI zijn geen gereedschap maar vervangers: ze worden gebouwd als de beste kopie van mensen via imitation learning. Alternatief: AI als gereedschap voor wetenschap en economische organisatie, niet als vervanging. — [[0534 - The Man Who Wrote The Book On AI 2030 Might Be The Point Of No Return! We]] `1:09:42`
 
 ## Verwant
-[[Risk assessment]], [[Unemployment]], [[Uncanny valley]], [[Interpersonal roles]], [[AGI]], [[Intelligence explosion]], [[Purpose]], [[Human-compatible AI]], [[Language model]], [[Regulation]], [[Universal basic income]], [[Self-preservation]], [[Happiness]], [[King Midas problem]], [[Midas touch]]
+[[Risk assessment]], [[Automation]], [[Universal basic income]], [[Regulation]], [[Gorilla problem]], [[Accelerationism]], [[Midas touch]], [[Language model]], [[Uncanny valley]], [[Interpersonal roles]], [[AGI]], [[Happiness]], [[Intelligence explosion]], [[AI safety]], [[Self-preservation]]

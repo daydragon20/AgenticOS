@@ -24,4 +24,4 @@ afleveringen: 2
 - Robbins zette liefde voor bijdrage: bijdrage als eerste prioriteit was zijn manier om liefde te verdienen en beschermt tegen afwijzing. Liefde eerst betekent geven omdat je wilt, niet omdat je moet. — [[0546 - Tony Robbins No One Is Ready For What's Coming! Why The Next Decade Will]] `1:11:17`
 
 ## Verwant
-[[Focus]], [[Creativity]], [[Hiring]], [[Parenting]], [[Career]], [[Role models]], [[Curiosity]], [[Public speaking]], [[Innovation]], [[Insecurity as motivation]], [[Timing]], [[Remote work]], [[Anger]], [[Work-life balance]], [[Storytelling]]
+[[Hiring]], [[Creativity]], [[Focus]], [[Role model]], [[Steve Jobs]], [[Storytelling]], [[Contempt]], [[Work-life balance]], [[Relationships]], [[Neglect]], [[Benign neglect]], [[Podcasting]], [[Career]], [[Timing]], [[Humility]]

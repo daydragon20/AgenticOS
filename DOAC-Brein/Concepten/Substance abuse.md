@@ -20,4 +20,4 @@ afleveringen: 2
 - Zijn zoon zei dat hij bang was dat zijn vader zou sterven en vroeg hem te stoppen met drinken en roken; dat besliste hem het te veranderen. — [[0302 - Busta Rhymes His Death Stopped My Career! Busta Rhymes Finally Opens Up A]] `1:23:22`
 
 ## Verwant
-[[Parenting]], [[Accountability]], [[Wealth]], [[Trust]], [[Business model]], [[Public speaking]], [[Persistence]], [[Customer experience]], [[Emotional intelligence]], [[Risk taking]], [[Strategy]], [[Isolation]], [[Purpose]], [[Self-management]], [[Success]]
+[[Parenting]], [[Active listening]], [[Emotional regulation]], [[Reputation]], [[Intuition]], [[Asset forfeiture]], [[Growth mindset]], [[Wealth]], [[Relationships]], [[Emotional intelligence]], [[Confidence]], [[Entrepreneurship]], [[Credit]], [[Fertility]], [[Gambling addiction]]

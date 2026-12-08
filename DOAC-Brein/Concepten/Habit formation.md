@@ -132,4 +132,4 @@ afleveringen: 22
 - **De regel van twee**: Kies twee veranderingen uit de tips. → Houd ze 8 weken vol (de tijd die neuroplasticiteit kost). → Voeg daarna twee nieuwe toe, enzovoort. — [[0555 - Are Short-Form Videos Destroying Your Brain The Science Behind Digital Ad]] `2:14:57`
 
 ## Verwant
-[[Depression]], [[Sleep]], [[Social media]], [[Parenting]], [[Loneliness]], [[Relationships]], [[Discipline]], [[Self-awareness]], [[Resilience]], [[Leadership]], [[Trauma]], [[Communication]], [[Motivation]], [[Dopamine]], [[Happiness]]
+[[Depression]], [[Sleep]], [[Social media]], [[Relationships]], [[Loneliness]], [[Parenting]], [[Discipline]], [[Resilience]], [[Self-awareness]], [[Trauma]], [[Communication]], [[Leadership]], [[Motivation]], [[Dopamine]], [[Intrinsic motivation]]

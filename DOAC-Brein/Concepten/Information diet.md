@@ -29,4 +29,4 @@ afleveringen: 2
 - **Informatiefast/retraite van Harari**: Plan jaarlijks een retraite van 30 tot 60 dagen → Geen smartphone, internet, boeken of schrijfpapier → Observeer de geest: waar komen gedachten vandaan, wat zijn angst en boosheid → Onderzoek de boosheid zelf in plaats van het object van de boosheid → Besluit daarna welke gewoonten en verslavingen je kwijt wilt — [[0382 - Yuval Noah Harari This Election Will Tear The Country Apart! AI Will Cont]] `1:38:08`
 
 ## Verwant
-[[Meditation]], [[Intimacy]], [[Trust]], [[Artificial intelligence]], [[Consciousness]], [[War]], [[Reskilling]], [[AI arms race]], [[Fiction (shared myths)]], [[Intelligence]], [[Free will]], [[Boredom]], [[Attention economy]], [[Cooperation]], [[Universal basic income]]
+[[Intimacy]], [[Meditation]], [[Artificial intelligence]], [[Consciousness]], [[Trust]], [[Attention economy]], [[War]], [[Fiction (shared myths)]], [[Universal basic income]], [[Cooperation]], [[Immortality]], [[Global order]], [[Intelligence]], [[Free will]], [[Reskilling]]

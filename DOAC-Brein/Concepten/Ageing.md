@@ -13,4 +13,4 @@ afleveringen: 2
 - Geluk heeft een U-vorm over het leven: het is het laagst rond 40-60 (VS ~40, Italie/Griekenland 50-60) en stijgt daarna tot enkele jaren voor het einde; in sommige landen zoals Rusland en Roemenie niet. Optimisme volgt hetzelfde patroon. — [[0211 - No.1 Neuroscientist Age 30 to 50 Will Be Your Unhappiest, Here's How To F]] `1:02:37`
 
 ## Verwant
-[[Relationships]], [[Resilience]], [[Happiness]], [[Manifestation]], [[Gratitude]], [[Career]], [[Narcotics Anonymous]], [[Boundaries]], [[Menopause]], [[Self-discovery]], [[Attachment style]], [[Hypothyroidism]], [[Free speech]], [[Breast cancer]], [[Touch]]
+[[Resilience]], [[Relationships]], [[Gratitude]], [[Happiness]], [[Manifestation]], [[Brain fog]], [[Forgiveness]], [[Regret]], [[Narcotics Anonymous]], [[Proactivity]], [[Society]], [[Breast cancer]], [[Hypothyroidism]], [[Health communication]], [[Terminal illness]]

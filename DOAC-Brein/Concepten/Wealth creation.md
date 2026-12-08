@@ -13,4 +13,4 @@ afleveringen: 1
 - Priestley onderscheidt vermogen onttrekken (zoals traders uit de bestaande economie) van vermogen creëren (ondernemers brengen iets nieuws in de economie en investeerders waarderen het). Zijn eigen vermogen groeide met bedrijven, geen roof. — [[0453 - EMERGENCY DEBATE They Lied About The Economy Recovering! Is A Financial A]] `22:49`
 
 ## Verwant
-[[Inflation]], [[Capital flight]], [[Monetary policy]], [[Technology disruption]], [[Education system]], [[Baby boomers]], [[Personal brand]], [[Profit shifting]], [[Social mobility]], [[Remote work]], [[Economic freedom]], [[Monopoly]], [[Meritocracy]], [[Wealth inequality]], [[Government spending]]
+[[Government spending]], [[Voting]], [[Wealth tax]], [[Austerity]], [[Monetary policy]], [[Economic freedom]], [[Inflation]], [[Capital flight]], [[Education system]], [[Wealth inequality]], [[Personal agency]], [[Middle class]], [[Entrepreneurship]], [[Inheritance tax]], [[Mental health]]

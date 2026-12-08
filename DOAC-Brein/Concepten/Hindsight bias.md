@@ -29,4 +29,4 @@ afleveringen: 4
 - Spijt hoort bij wie je geworden bent: als je het anders had gedaan, was je iemand anders. O'Neal ziet geen beslissing die hij anders zou doen en gebruikt fouten om te leren in plaats van hindsight bias; Steven ziet spijt als bron van zelfinzicht. — [[0533 - Secret Service Agent Never Label Someone A Narcissist! This Habit Makes P]] `1:17:09`
 
 ## Verwant
-[[Leadership]], [[Authenticity]], [[Relationships]], [[Emotional regulation]], [[Decision making]], [[Social media]], [[Empathy]], [[Mistakes]], [[Passion]], [[Positivity]], [[Present moment]], [[Consistency]], [[Probabilistic thinking]], [[Discipline]], [[Money]]
+[[Leadership]], [[Authenticity]], [[Emotional regulation]], [[Relationships]], [[Decision making]], [[Social media]], [[Empathy]], [[Social comparison]], [[Motivation]], [[Resilience]], [[Regret]], [[Personal branding]], [[Probabilistic thinking]], [[Society]], [[Childhood trauma]]

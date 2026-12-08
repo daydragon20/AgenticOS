@@ -11,7 +11,7 @@ themas:
 concepten:
   - "[[Petrodollar]]"
   - "[[Globalization]]"
-  - "[[Specialization]]"
+  - "[[Specialisation]]"
   - "[[Supply chain]]"
   - "[[Semiconductor]]"
   - "[[Bronze Age collapse]]"
@@ -46,7 +46,7 @@ Jiang stelt dat technologische vooruitgang gelijk staat aan specialisatie maal g
 - Na het loslaten van de goudkoppeling in 1971 creëerden de VS vraag naar de dollar: olie alleen in dollars (Saoedi-Arabië en andere Midden-Oosten-landen), Chinese goedkope goederen alleen tegen dollars, en Japan kocht Amerikaanse staatsobligaties (Plaza-akkoord). Dit is volgens Jiang de basis van de wereldeconomie. `03:41` — [[Petrodollar]], [[Geopolitics]]
 - De dollar is een belofte: China belooft goederen, Saoedi-Arabië belooft olie. Het hele systeem rust dus op vertrouwen in die beloften. `04:45` — [[Petrodollar]]
 - Een chip is het resultaat van een wereldwijde keten: het ontwerp in de VS, lithografiemachines uit Nederland en Japan, productie in Taiwan en Maleisië, en assemblage in China. Silicium, gallium en germanium komen grotendeels uit China. `06:18` — [[Semiconductor]], [[Supply chain]]
-- Jiangs formule: technologische vooruitgang is gelijk aan specialisatie maal globalisering. Zonder vrije handel tussen gespecialiseerde landen stagneert innovatie, en handel rust op de dollar en op de Amerikaanse militaire dominantie op zee. `07:52` ⚠️ *betwist* — [[Globalization]], [[Specialization]], [[Hegemony]]
+- Jiangs formule: technologische vooruitgang is gelijk aan specialisatie maal globalisering. Zonder vrije handel tussen gespecialiseerde landen stagneert innovatie, en handel rust op de dollar en op de Amerikaanse militaire dominantie op zee. `07:52` ⚠️ *betwist* — [[Globalization]], [[Specialisation]], [[Hegemony]]
 - Als de oorlog rond Iran landen dwingt tot zelfvoorziening en nationalisme, dalen specialisatie en globalisering, en dus de technologische vooruitgang. Jiang concludeert dat we de top van technologische ontwikkeling bereikt hebben. `08:55` ⚠️ *betwist* — [[Globalization]], [[Geopolitics]]
 - Jiang spreekt niet van een nieuwe wereldoorlog of een verschuiving van de orde, maar van de ineenstorting van de beschaving zelf binnen twintig jaar. `10:00` ⚠️ *betwist* — [[Pax Americana]]
 - Dalende rijken geven de macht niet vrijwillig op. Pax Americana, de door de VS gefinancierde wereldorde sinds 1945, loopt volgens hem ten einde zonder duidelijke opvolger. `11:02` ⚠️ *betwist* — [[Pax Americana]], [[Hegemony]]
@@ -146,7 +146,7 @@ Jiang stelt dat technologische vooruitgang gelijk staat aan specialisatie maal g
 > Technologische vooruitgang is gecorreleerd met specialisatie maal globalisering.
 
 ## Concepten
-[[Petrodollar]], [[Globalization]], [[Specialization]], [[Supply chain]], [[Semiconductor]], [[Bronze Age collapse]], [[Hegemony]], [[Pax Americana]], [[Geopolitics]], [[Game theory]], [[Choke point]], [[Water scarcity]], [[Demographics]], [[Migration]], [[Trauma]], [[Surveillance]], [[Artificial intelligence]], [[Faith]], [[Power and empathy]], [[Parenting]], [[Meritocracy]], [[Insurance]]
+[[Petrodollar]], [[Globalization]], [[Specialisation]], [[Supply chain]], [[Semiconductor]], [[Bronze Age collapse]], [[Hegemony]], [[Pax Americana]], [[Geopolitics]], [[Game theory]], [[Choke point]], [[Water scarcity]], [[Demographics]], [[Migration]], [[Trauma]], [[Surveillance]], [[Artificial intelligence]], [[Faith]], [[Power and empathy]], [[Parenting]], [[Meritocracy]], [[Insurance]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Waarheid spreken ondanks kosten]] *(4 afl.)*

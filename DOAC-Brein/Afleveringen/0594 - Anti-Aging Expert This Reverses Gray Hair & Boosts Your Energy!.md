@@ -22,7 +22,7 @@ concepten:
   - "[[Warburg effect]]"
   - "[[Alzheimer's disease]]"
   - "[[Amyloid hypothesis]]"
-  - "[[Ketones]]"
+  - "[[Ketone]]"
   - "[[Ketogenic diet]]"
   - "[[Intermittent fasting]]"
   - "[[Mitophagy]]"
@@ -82,9 +82,9 @@ Picard stelt dat gezondheid, veroudering en veel ziekten te begrijpen zijn via e
 - Mitofagie is het opruimen van slechte mitochondria, vooral bij honger of inspanning; daarna maakt de cel betere nieuwe. `1:00:29` — [[Mitophagy]]
 - De amyloïde-plaquehypothese van Alzheimer klopt niet: mensen kunnen vol plaques zitten met normale cognitie, en mensen zonder plaques kunnen vol Alzheimer hebben. Alzheimer is een energiestoornis: eerst hypermetabool (meer werk), dan hypometabool. `1:01:30` ⚠️ *betwist* — [[Alzheimer's disease]], [[Amyloid hypothesis]]
 - Type 3 diabetes: bij dementie neemt de energieopname van de hersenen af en glucose kan er moeilijker in; alles wat energiestroom remt (veel suiker, diabetes, inactiviteit) verhoogt het risico. `1:05:41` ⚠️ *betwist* — [[Alzheimer's disease]], [[Diabetes]]
-- Beschermende factoren tegen Alzheimer laten energie stromen: beweging, niet te veel eten (vooral suiker) en ketonen. `1:09:16` ⚠️ *betwist* — [[Alzheimer's disease]], [[Ketones]], [[Exercise]]
-- Ketonen worden door levermitochondria gemaakt uit vet en zijn voor hersenmitochondria via een veel korter pad bruikbaar dan glucose; mensen voelen zich op keto vaak energieker, niet door meer calorieën maar door soepelere stroom. `1:09:47` — [[Ketones]], [[Ketogenic diet]]
-- Het is moeilijk de hersenen te overbelasten met vet of ketonen; suiker plus vet maakt eten zo beloonend dat de regulatie verdwijnt. GLP-1-medicijnen werken daarom krachtig omdat ze de hoeveelheid voedsel verminderen. `1:11:22` ⚠️ *betwist* — [[Ketones]], [[Blood glucose]]
+- Beschermende factoren tegen Alzheimer laten energie stromen: beweging, niet te veel eten (vooral suiker) en ketonen. `1:09:16` ⚠️ *betwist* — [[Alzheimer's disease]], [[Ketone]], [[Exercise]]
+- Ketonen worden door levermitochondria gemaakt uit vet en zijn voor hersenmitochondria via een veel korter pad bruikbaar dan glucose; mensen voelen zich op keto vaak energieker, niet door meer calorieën maar door soepelere stroom. `1:09:47` — [[Ketone]], [[Ketogenic diet]]
+- Het is moeilijk de hersenen te overbelasten met vet of ketonen; suiker plus vet maakt eten zo beloonend dat de regulatie verdwijnt. GLP-1-medicijnen werken daarom krachtig omdat ze de hoeveelheid voedsel verminderen. `1:11:22` ⚠️ *betwist* — [[Ketone]], [[Blood glucose]]
 - Obesitas is een symptoom van een dieper probleem: te veel energie in het systeem dat mitochondria niet kunnen verwerken, dus wordt het opgeslagen. Visceraal vet hangt samen met ontsteking en ziekte. `1:12:55` ⚠️ *betwist* — [[Visceral fat]], [[Energy resistance]]
 - Meestal is te veel eten het probleem, niet te weinig: reserves in vet en glycogeen gaan minstens een maand mee, en een Ierse man hield het meer dan 300 dagen vol zonder eten. `1:17:01` ⚠️ *betwist* — [[Energy budget]]
 - Honger is iets om sceptisch tegenover te staan: veel mensen eten uit verveling, stress of beloning, en de meesten eten te veel. `1:18:04` — [[Intermittent fasting]]
@@ -125,7 +125,7 @@ Picard stelt dat gezondheid, veroudering en veel ziekten te begrijpen zijn via e
 - **Zie ontbijt niet als verplicht.** — Een zware suikerrijke start geeft een dip; het ontbijtidee komt deels uit marketing. **Hoe:** Eet niet bij gewoonte; overweeg later te eten, zeker op oudere leeftijd. `1:19:35` — [[Blood glucose]], [[Intermittent fasting]]
 - **Vermijd of beperk alcohol en andere toxines als je energie wilt.** — Het kost energie om af te breken; je voelt je er de volgende dag minder energiek door. **Hoe:** Houd rekening met de afbraak door je lever. `55:50` — [[Alcohol]]
 - **Vermijd langdurig overladen van je bloedsuiker en bouw vooral suiker af.** — Glucosepieken verhogen energieweerstand en versnellen veroudering. **Hoe:** Minder snelle suikers en minder suiker plus vet samen. `2:06:05` — [[Blood glucose]]
-- **Overweeg een ketogeen dieet en monitor ketonen als je therapieresistente mentale klachten hebt.** — Ketonen voeden hersenmitochondria via een korter pad; sommige mensen voelen zich beter. **Hoe:** Medische ketogene therapie: suikers schrappen en ketonen meten. *(voor: Therapieresistente psychiatrische patiënten, onder medisch toezicht)* *(niet voor: Mensen bij wie het niet werkt; het werkt niet bij iedereen)* `2:16:25` — [[Ketogenic diet]], [[Ketones]]
+- **Overweeg een ketogeen dieet en monitor ketonen als je therapieresistente mentale klachten hebt.** — Ketonen voeden hersenmitochondria via een korter pad; sommige mensen voelen zich beter. **Hoe:** Medische ketogene therapie: suikers schrappen en ketonen meten. *(voor: Therapieresistente psychiatrische patiënten, onder medisch toezicht)* *(niet voor: Mensen bij wie het niet werkt; het werkt niet bij iedereen)* `2:16:25` — [[Ketogenic diet]], [[Ketone]]
 - **Zoek zingeving en behoud sociale verbinding en natuur.** — Zingeving brengt energie in een coherente straal en natuur verbetert herstel. **Hoe:** Zorg voor betekenisvol werk of relaties, daglicht, planten en natuur. `1:29:56` — [[Purpose]], [[Nature exposure]]
 - **Zeg nee tegen goede ideeën om te focussen.** — Focus bundelt energie; de beste oprichters richten elke energie-eenheid op één ding. **Hoe:** Kies de top 3-5 dingen die je vandaag moet doen en bescherm die tegen ruis (80/20 signaal-ruis). *(voor: Ondernemers en leiders)* `1:31:27` — [[Coherence]], [[Purpose]]
 - **Geef kinderen en teams de juiste dosis weerstand.** — Te weinig weerstand geeft geen groei, te veel traumatiseert. **Hoe:** Grenzen en uitdaging zonder constant 'nee'. `1:40:13` — [[Energy resistance]]
@@ -246,7 +246,7 @@ Picard stelt dat gezondheid, veroudering en veel ziekten te begrijpen zijn via e
 - Lost Connections - Johann Hari
 
 ## Concepten
-[[Mitochondria]], [[Energy resistance]], [[Energy budget]], [[Hierarchy of energy needs]], [[Stress response]], [[Cortisol]], [[Gray hair]], [[Insulin resistance]], [[Diabetes]], [[Cancer metabolism]], [[Warburg effect]], [[Alzheimer's disease]], [[Amyloid hypothesis]], [[Ketones]], [[Ketogenic diet]], [[Intermittent fasting]], [[Mitophagy]], [[Exercise]], [[Recovery]], [[Alcohol]], [[Sickness behavior]], [[GDF15]], [[Purpose]], [[Burnout]], [[Depression]], [[Chronic fatigue syndrome]], [[NAD+]], [[Urolithin A]], [[Red light therapy]], [[Mitoception]], [[Coherence]], [[Blood glucose]], [[Visceral fat]], [[Nature exposure]]
+[[Mitochondria]], [[Energy resistance]], [[Energy budget]], [[Hierarchy of energy needs]], [[Stress response]], [[Cortisol]], [[Gray hair]], [[Insulin resistance]], [[Diabetes]], [[Cancer metabolism]], [[Warburg effect]], [[Alzheimer's disease]], [[Amyloid hypothesis]], [[Ketone]], [[Ketogenic diet]], [[Intermittent fasting]], [[Mitophagy]], [[Exercise]], [[Recovery]], [[Alcohol]], [[Sickness behavior]], [[GDF15]], [[Purpose]], [[Burnout]], [[Depression]], [[Chronic fatigue syndrome]], [[NAD+]], [[Urolithin A]], [[Red light therapy]], [[Mitoception]], [[Coherence]], [[Blood glucose]], [[Visceral fat]], [[Nature exposure]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Slaap als eerste prioriteit]] *(22 afl.)*

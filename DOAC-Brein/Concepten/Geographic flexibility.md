@@ -18,4 +18,4 @@ afleveringen: 1
 - Vermogen dat vastzit in een huis beperkt je flexibiliteit. Het vermogen om kapitaal te verplaatsen heeft historisch veel waarde gehad. — [[0510 - Ray Dalio We’re Heading Into Very, Very Dark Times! America & The UK’s De]] `32:17`
 
 ## Verwant
-[[Autocracy]], [[Diversification]], [[Principles]], [[Technology war]], [[Transcendental meditation]], [[Radical open-mindedness]], [[Wealth gap]], [[Idea meritocracy]], [[Pain plus reflection]], [[Subconscious mind]], [[Leverage]], [[Geopolitics]], [[Meaningful work]], [[Universal basic income]], [[Artificial intelligence]]
+[[Pain plus reflection]], [[Technology war]], [[Hiring]], [[Autocracy]], [[Universal basic income]], [[Community]], [[Geopolitics]], [[Spirituality]], [[World order]], [[Principles]], [[Leverage]], [[Artificial intelligence]], [[Subconscious mind]], [[Diversification]], [[Radical transparency]]

@@ -79,7 +79,7 @@ Cowell beschrijft hoe hij van een schoolverlater zonder diploma een ondernemer w
 - Maak lawaai te midden van het lawaai: kies een andere richting dan de kudde, bijvoorbeeld door een oud nummer opnieuw te arrangeren in plaats van het origineel te kopieren. `58:33` — [[Differentiation]]
 - Hij wil liever worden bespot omdat hij anders is dan veilig zijn; de definitie van cool is aan jou. `1:00:41` — [[Differentiation]], [[Courage]]
 - Als de gebruikelijke route dichtzit (radio wilde zijn plaat niet draaien), zoek een andere route om het systeem te dwingen, zoals de hitlijst. `1:01:13` — [[Differentiation]], [[Marketing]]
-- Hij kan zijn gevoel niet verbergen en schommelt van haat voor een show naar liefde; hij kent elk seizoen een dag waarop hij het wil opgeven. `1:02:16` — [[Emotions]]
+- Hij kan zijn gevoel niet verbergen en schommelt van haat voor een show naar liefde; hij kent elk seizoen een dag waarop hij het wil opgeven. `1:02:16` — [[Emotion]]
 - Zijn vader had een goed oor voor hits en zei dat hij Westlife moest tekenen; Cowell zelf wees ze eerst af in Dublin en tekende ze na 30 seconden bij een tweede showcase. `1:04:23` — [[Talent scouting]]
 - Het verlies van zijn vader, tijdens het nummer-1 succes van Westlife, maakte duidelijk dat hitlijsten niets betekenen; hij zou alles ruilen om zijn vader terug te hebben. `1:06:59` — [[Grief]]
 - Na verlies praat je in gedachten met je ouders: wat zou je doen? Dat helpt hem te geloven dat ze er nog zijn en dat het in de loop van de tijd beter wordt als je gelooft dat hun aanwezigheid blijft. `1:08:04` — [[Grief]]

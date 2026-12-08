@@ -21,4 +21,4 @@ afleveringen: 1
 - **Ademritme afstemmen op lengte en CO2-tolerantie**: Standaard: 5 tot 6 seconden in en 5 tot 6 uit. → Lange mensen (vanaf 6 ft 1): ongeveer 8 seconden in en uit. → Kinderen: start bij 3 in en 3 uit. → Mensen met paniek of lage CO2-tolerantie: start bij 2 in en 2 uit, bouw op naar 3 en 4. → Bepaal je ideale ritme in real time met HRV op een wearable. — [[0279 - The Breathing Expert Breathing Through Your Mouth Can Cause ADHD, Diabete]] `1:41:12`
 
 ## Verwant
-[[Respiratory sinus arrhythmia]], [[BOLT score]], [[Asthma]], [[Sympathetic nervous system]], [[Stress]], [[Parasympathetic nervous system]], [[Nitric oxide]], [[Sleep apnea]], [[Lung capacity]], [[Diaphragm]], [[Vagus nerve]], [[Nasal breathing]], [[Autoimmune disease]], [[Posture]], [[ADHD]]
+[[Diaphragmatic breathing]], [[Vagus nerve]], [[Lung capacity]], [[Breathwork]], [[Autoimmune disease]], [[ADHD]], [[Nasal breathing]], [[Hyperventilation]], [[Indoor air quality]], [[Parasympathetic nervous system]], [[Email apnea]], [[Diabetes]], [[Industrial food]], [[Carbon dioxide]], [[Asthma]]

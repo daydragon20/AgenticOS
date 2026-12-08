@@ -15,4 +15,4 @@ afleveringen: 1
 - Tot je miljonair bent geen startup-investeringen: 90% faalt. Investeer alleen in bedrijven die al winstgevend zijn en kasstromen hebben (ze noemt Percent voor bonds en bedrijven met kasstromen, waarvan ze investeerder is). — [[0375 - Codie Sanchez They're Lying To You About How To Get Rich! How To Turn $1,]] `41:07`
 
 ## Verwant
-[[Mentorship]], [[Gateway drug business]], [[Reality distortion field]], [[Bias for action]], [[Skill stacking]], [[Persistence]], [[Imposter syndrome]], [[Sweat equity]], [[Retention]], [[Passive income]], [[Succession]], [[Ownership]], [[Product-market fit]], [[Due diligence]], [[Economic interconnectedness]]
+[[Gateway drug business]], [[Bias for action]], [[Hiring]], [[Reality distortion field]], [[Product-market fit]], [[Succession]], [[Career capital]], [[First principles]], [[Retention]], [[Leverage]], [[Passive income]], [[Sweat equity]], [[Imposter syndrome]], [[Networking]], [[Value creation]]

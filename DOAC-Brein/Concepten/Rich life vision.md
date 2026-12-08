@@ -26,4 +26,4 @@ afleveringen: 1
 - **10-jaar bucketlist**: Elk schrijft op wat de komende 10 jaar rijk en betekenisvol maakt → Vergelijk lijstjes en kies items die jullie allebei willen → Schat de kosten in max 5 minuten → Bepaal wanneer jullie het willen doen → Deel het bedrag door het aantal maanden om de maandelijkse spaarbijdrage te bepalen → Bij verschil in schatting: neem het hogere bedrag; te veel? verklein of rek de tijd — [[0394 - Ramit Sethi Never Split The Bill, It's A Red Flag & Renting Isn't Wasting]] `49:48`
 
 ## Verwant
-[[Compound interest]], [[Investing]], [[Generosity]], [[Automatic investing]], [[Housing]], [[Diversification]], [[Identity spending]], [[Financial independence]], [[Gender roles]], [[Prenup]], [[Fixed costs]], [[Children and money]], [[Marriage]], [[Index fund]], [[Relationships]]
+[[Marriage]], [[Mortgage]], [[Investing]], [[Debt]], [[Relationships]], [[Budgeting]], [[Gender roles]], [[Opportunity cost]], [[Automatic investing]], [[Housing]], [[Compound interest]], [[Conscious spending plan]], [[Money psychology]], [[Identity spending]], [[Generosity]]

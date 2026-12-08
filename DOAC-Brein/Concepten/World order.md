@@ -17,4 +17,4 @@ afleveringen: 1
 - Zulke cycli zijn niet voorbestemd, net als je levenscyclus. Zoals gezonde gewoonten je leven verlengen, kun je symptomen zien die aangeven waar een land in de cyclus zit; vergelijkbaar met een medisch onderzoek. — [[0510 - Ray Dalio We’re Heading Into Very, Very Dark Times! America & The UK’s De]] `29:08`
 
 ## Verwant
-[[Autocracy]], [[Geographic flexibility]], [[Diversification]], [[Principles]], [[Technology war]], [[Transcendental meditation]], [[Radical open-mindedness]], [[Wealth gap]], [[Idea meritocracy]], [[Pain plus reflection]], [[Subconscious mind]], [[Leverage]], [[Geopolitics]], [[Meaningful work]], [[Universal basic income]]
+[[Pain plus reflection]], [[Technology war]], [[Hiring]], [[Autocracy]], [[Universal basic income]], [[Community]], [[Geopolitics]], [[Spirituality]], [[Principles]], [[Leverage]], [[Artificial intelligence]], [[Subconscious mind]], [[Diversification]], [[Radical transparency]], [[Meaningful work]]

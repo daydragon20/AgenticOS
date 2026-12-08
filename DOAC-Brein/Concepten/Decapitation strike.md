@@ -22,4 +22,4 @@ afleveringen: 3
 - Hij schat de kans op Amerikaanse grondtroepen in Iran op meer dan 50%, en noemt het een zelfmoordmissie door terrein, onderaardse wapens en strijders die martelaarschap niet vrezen. ⚠️ — [[0569 - Will Iran's War Trigger A Global Famine In 3 Months]] `53:30`
 
 ## Verwant
-[[Nuclear proliferation]], [[Intelligence]], [[Regime change]], [[Legacy]], [[Strait of Hormuz]], [[Uranium enrichment]], [[International law]], [[Burden sharing]], [[Strongman multipolar world]], [[Corroboration]], [[Autonomous weapons]], [[Proxy warfare]], [[War of attrition]], [[Title 10 vs Title 50]], [[Strong leader vs strong arm]]
+[[Regime change]], [[Nuclear proliferation]], [[Intelligence]], [[Legacy]], [[Strait of Hormuz]], [[War of attrition]], [[Echo chamber]], [[Cognitive dissonance]], [[Strong leader vs strong arm]], [[Circular reporting]], [[Disinformation]], [[Supply chain risk]], [[Nuclear deterrence]], [[Surveillance state]], [[Proxy warfare]]

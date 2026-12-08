@@ -9,4 +9,4 @@ Evolutiepsycholoog die al ruim vier decennia onderzoekt waarom mensen doen wat z
 - [[0440 - Behavioural Psychologist We're Not Having Enough Sex! Fat Makes You Attra]] — Volgens Von Hippel kiezen moderne, rijke, stedelijke mensen telkens voor autonomie (doen wat ik nu wil) boven verbinding, en dat maakt ons minder gelukkig dan nodig
 
 ## Belangrijkste concepten
-[[Evolutionary psychology]], [[Autonomy]], [[Social connection]], [[Hunter-gatherers]], [[Happiness]], [[Easterlin paradox]], [[Status]], [[Sexual selection]], [[Honest signals]], [[Kindness]], [[Sexual plasticity]], [[Dating apps]], [[Pornography]], [[Fertility rate]], [[Marriage]]
+[[Evolutionary psychology]], [[Autonomy]], [[Social connection]], [[Hunter-gatherer]], [[Happiness]], [[Easterlin paradox]], [[Status]], [[Sexual selection]], [[Honest signals]], [[Kindness]], [[Sexual plasticity]], [[Dating apps]], [[Pornography]], [[Fertility rate]], [[Marriage]]

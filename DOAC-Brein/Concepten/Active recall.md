@@ -20,4 +20,4 @@ afleveringen: 1
 - **Effectief leren: testen plus gespreide herhaling**: Lees of oefen de stof één keer. → Probeer het zelf uit je hoofd op te halen, ook als het moeilijk voelt. → Herhaal op steeds langere intervallen: dag 1, dag 2, dag 5, dag 25, dag 105. → Slaap tussendoor zodat de verbindingen zich versterken. — [[0093 - Productivity Expert How To Finally Stay Productive Ali Abdaal]] `51:11`
 
 ## Verwant
-[[Compound interest]], [[Accountability]], [[Status]], [[Consistency]], [[Money]], [[Effective altruism]], [[Friction]], [[Two-minute rule]], [[Social comparison]], [[Extrinsic motivation]], [[Counterfactual impact]], [[Authenticity]], [[Journey before destination]], [[Productivity]], [[Virtue signaling]]
+[[Social comparison]], [[Daily highlight]], [[Regret]], [[Extrinsic motivation]], [[Journey before destination]], [[Diminishing returns]], [[Productivity]], [[Insecurity]], [[Time blocking]], [[Spaced repetition]], [[Compound interest]], [[Procrastination]], [[Friction]], [[Hedonic adaptation]], [[Values]]

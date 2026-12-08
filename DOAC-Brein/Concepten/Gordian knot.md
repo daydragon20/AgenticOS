@@ -16,4 +16,4 @@ afleveringen: 1
 - **De knoop ontwarren**: Benoem je probleem; bepaal of het een probleem of een situatie is. → Zoek het verborgen 'maar' (twee wensen die niet samen kunnen). → Zeg je doel en voor wie het is. → Vergeef wat je vasthoudt (sunk cost, status, de stemmen). → Kies één kant en maak een nieuwe beslissing. — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]] `17:43`
 
 ## Verwant
-[[Status]], [[Resistance]], [[Consistency]], [[Tension]], [[Imposter syndrome]], [[Purpose]], [[Pick yourself]], [[Cul-de-sac]], [[Authenticity]], [[Smallest viable audience]], [[Affiliation]], [[Sunk cost]], [[Traction]], [[Practice]], [[Loss aversion]]
+[[Regret]], [[Marketing]], [[Entanglement]], [[Problem versus situation]], [[Buridan's donkey]], [[Stuck]], [[Smallest viable audience]], [[Resistance]], [[Consistency]], [[Artificial intelligence]], [[Imposter syndrome]], [[Shame]], [[Cul-de-sac]], [[Locus of control]], [[Loss aversion]]

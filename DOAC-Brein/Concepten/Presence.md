@@ -58,4 +58,4 @@ afleveringen: 11
 - **Rode draad-oefening voor aanwezigheid**: Houd samen een rood touw strak → Praat; pak je telefoon → Voel hoe de lijn slap wordt en hoe het voelt → Merk op dat de ander loslaat — [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]] `1:57:05`
 
 ## Verwant
-[[Social media]], [[Communication]], [[Parenting]], [[Leadership]], [[Mental health]], [[Work-life balance]], [[Authenticity]], [[Entrepreneurship]], [[Relationships]], [[Emotional regulation]], [[Creativity]], [[Boundaries]], [[Loneliness]], [[Resilience]], [[Self-worth]]
+[[Social media]], [[Communication]], [[Relationships]], [[Mental health]], [[Parenting]], [[Leadership]], [[Work-life balance]], [[Entrepreneurship]], [[Authenticity]], [[Emotional regulation]], [[Creativity]], [[Resilience]], [[Loneliness]], [[Boundaries]], [[Regret]]

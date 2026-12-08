@@ -35,4 +35,4 @@ afleveringen: 2
 - **Loonsverhoging aanvragen**: Bouw een dossier met prestaties en extra verantwoordelijkheid → Gebruik 360-feedback en marktdata → Verwijs naar eerdere afspraken uit je beoordeling → Koppel aan bedrijfsdoelen en vraag of het bedrag eerlijk is — [[0495 - Finance Expert The Truth About Buying a House and How Her 652015 Rule Bui]] `31:24`
 
 ## Verwant
-[[Compound interest]], [[Index fund]], [[Emergency fund]], [[Target date fund]], [[Opportunity cost]], [[Status]], [[Buy vs rent]], [[Cryptocurrency]], [[Automatisering]], [[Phantom costs]], [[Fees]], [[Prenup]], [[Impulsiviteit]], [[Scarcity of skills]], [[Conscious spending plan]]
+[[Opportunity cost]], [[Compound interest]], [[Target date fund]], [[Emergency fund]], [[Index fund]], [[Fees]], [[Rich life]], [[Carrière & werk]], [[Phantom costs]], [[Impulsivity]], [[Conscious spending plan]], [[Money psychology]], [[Cryptocurrency]], [[Prenup]], [[Diversification]]

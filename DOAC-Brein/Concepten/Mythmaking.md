@@ -13,4 +13,4 @@ afleveringen: 1
 - Uitspraken als '10-25% kans op catastrofe' zijn volgens Hao geen echte voorspellingen maar speech acts om macht en geld naar zich toe te trekken; leiders verliezen zich ook in hun eigen mythe (Dune-analogie). ⚠️ — [[0566 - AI Whistleblower How AI Companies Are Misleading the Public]] `59:05`
 
 ## Verwant
-[[Artificial general intelligence]], [[Career ladder]], [[Access journalism]], [[Open-source alternatives]], [[Narrow AI]], [[Autonomous vehicles]], [[AI hype]], [[Data center]], [[Labor displacement]], [[Existential risk]], [[Scaling]], [[Regulation]], [[Sam Altman]], [[Human-in-the-loop]], [[Whistleblower]]
+[[OpenAI]], [[Labor displacement]], [[Statistical model]], [[Jagged frontier]], [[Access journalism]], [[Environmental justice]], [[Reinforcement learning]], [[Narrow AI]], [[Data annotation]], [[Regulation]], [[AI hype]], [[Governance]], [[Data center]], [[Artificial general intelligence]], [[Sam Altman]]

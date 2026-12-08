@@ -12,4 +12,4 @@ afleveringen: 1
 - Will heeft geen sterke relatie met geld: hij leeft niet anders dan acht jaar geleden en koopt weinig. Hij denkt dat meer geld wel iets blijer maakt tot een grens. — [[0088 - Deliveroo Founder - From £0 to £5 Billion Will Shu]] `1:18:35`
 
 ## Verwant
-[[Dogfooding]], [[Beperking als voordeel]], [[Rust nemen]], [[Emotionele connectie met eten]], [[Iteratie]], [[Ambitie]], [[Gig economy]], [[Identiteit en werk]], [[Mentale gezondheid]], [[Klantinzicht]], [[Doorzettingsvermogen]], [[Timing]], [[Respect]], [[Antitrust-onderzoek]], [[Product-market fit]]
+[[Motivation]], [[Schaal en cultuur]], [[Bootstrapping]], [[Schaamte]], [[Identiteit en werk]], [[Hiring]], [[Ambition]], [[Marketing]], [[Marketplace]], [[Rider welzijn]], [[Iteration]], [[Product-market fit]], [[Verantwoordelijkheid]], [[Beperking als voordeel]], [[Founder-problem fit]]

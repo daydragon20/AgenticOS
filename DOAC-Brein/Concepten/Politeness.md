@@ -20,4 +20,4 @@ afleveringen: 1
 - Hij zegt nooit nee tegen een foto of handtekening omdat hij het als compliment ziet en weet hoe het voelt afgewezen te worden. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `1:49:18`
 
 ## Verwant
-[[Parenting]], [[Consumer perspective]], [[Courage]], [[Talent scouting]], [[Passion]], [[Emotions]], [[Mentorship]], [[Patience]], [[Curiosity]], [[Teamwork]], [[Persistence]], [[Differentiation]], [[Music industry]], [[Work-life balance]], [[Responsibility]]
+[[Teamwork]], [[Resilience]], [[Workaholism]], [[Intuition]], [[Differentiation]], [[Marketing]], [[Debt]], [[Work-life balance]], [[Loyalty]], [[Intellectual property]], [[Courage]], [[First principles thinking]], [[Creativity]], [[Exercise]], [[Music industry]]

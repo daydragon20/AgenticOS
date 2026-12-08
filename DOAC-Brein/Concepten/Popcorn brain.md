@@ -19,4 +19,4 @@ afleveringen: 2
 - Popcorn brain is algemeen en komt door te veel online zijn; brain rot is specifieker, biosociaal (hersengolven, amygdala, prefrontale cortex, aandacht, eenzaamheid). Beide zijn omkeerbaar bij volwassenen en 'een toestand, geen vaste eigenschap'. — [[0555 - Are Short-Form Videos Destroying Your Brain The Science Behind Digital Ad]] `1:26:46`
 
 ## Verwant
-[[Loneliness]], [[Brain drain]], [[Amygdala]], [[Prefrontal cortex]], [[Multitasking]], [[Emotional eating]], [[Therapeutic presence]], [[Stress]], [[Self-efficacy]], [[Parasympathetic nervous system]], [[Delayed stress reaction]], [[Expressive writing]], [[Burnout]], [[Gut-brain axis]], [[Fight or flight]]
+[[Loneliness]], [[Prefrontal cortex]], [[Brain drain]], [[Amygdala]], [[Fight or flight]], [[Microbiome]], [[Diaphragmatic breathing]], [[Resilience]], [[Media diet]], [[Time blocking]], [[Exercise]], [[MOST goal]], [[Hustle culture]], [[Cortisol]], [[Parasympathetic nervous system]]

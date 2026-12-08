@@ -52,4 +52,4 @@ afleveringen: 8
 - Chronische stress verhoogt corticosteroiden, bloedsuiker en ontsteking; kortdurende woede is niet erg, maar chronische stress gecombineerd met slecht eten en weinig bewegen belast de mitochondrien. — [[0598 - Cancer Researcher The Overlooked Research Cancer Patients Should Know]] `40:46`
 
 ## Verwant
-[[Insulin resistance]], [[Sleep]], [[Chronic stress]], [[Alcohol]], [[Gut microbiome]], [[Ultra-processed food]], [[Cancer]], [[Fasting]], [[Exercise]], [[Meditation]], [[Gut-brain axis]], [[Intermittent fasting]], [[Microbiome]], [[Sugar]], [[Breathwork]]
+[[Insulin resistance]], [[Sleep]], [[Chronic stress]], [[Gut-brain axis]], [[Alcohol]], [[Prebiotics]], [[Ultra-processed food]], [[Probiotic]], [[Gut microbiome]], [[Cancer]], [[Exercise]], [[Fasting]], [[Microbiome]], [[Evolutionary mismatch]], [[Breathwork]]

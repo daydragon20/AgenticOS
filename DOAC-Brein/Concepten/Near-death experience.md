@@ -26,4 +26,4 @@ afleveringen: 3
 - Studenten die alleen over bijna-doodervaringen leren krijgen dezelfde voordelen die ruim een jaar duren: meer mededogen, dankbaarheid, vriendelijkheid en minder materialisme. ⚠️ — [[0502 - Neuroscience Expert Dr. Tara Swart on Evidence We Can Communicate After D]] `1:05:22`
 
 ## Verwant
-[[Trauma]], [[Creativity]], [[Consciousness]], [[Purpose]], [[Suffering]], [[Grief]], [[Career]], [[Suicide]], [[Negativity bias]], [[Expressive writing]], [[Socialization]], [[Integrity]], [[Sensory imagination]], [[Ubuntu]], [[One degree turns]]
+[[Creativity]], [[Consciousness]], [[Trauma]], [[Suffering]], [[Purpose]], [[Grief]], [[Nature]], [[Forgiveness]], [[Sensory imagination]], [[Hemispheric lateralization]], [[Resilience]], [[Fear]], [[Flow]], [[Relationships]], [[One degree turns]]

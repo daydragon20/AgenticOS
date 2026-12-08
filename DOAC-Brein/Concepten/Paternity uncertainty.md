@@ -17,4 +17,4 @@ afleveringen: 2
 - Mensen verbergen ovulatie; dat stimuleert paarbinding, vermindert rivaliteit tussen vrouwen en maakt iedereen een beetje belanghebbend bij kinderen omdat vaderschap onzeker is. — [[0609 - Testosterone Expert The Truth About DAD BOD & Why Women Find Fathers More]] `1:01:25`
 
 ## Verwant
-[[Monogamy]], [[Equality of outcome]], [[Overconfidence bias]], [[Theory of mind]], [[Assortative mating]], [[Free speech]], [[Humor]], [[Self-awareness]], [[Social connection]], [[Self-control]], [[Openness to experience]], [[Deontological ethics]], [[Birth order]], [[Inclusive fitness]], [[Adaptation vs exaptation]]
+[[Monogamy]], [[Resilience]], [[Mismatch hypothesis]], [[Equality of outcome]], [[Social status]], [[Overconfidence bias]], [[Adaptation vs exaptation]], [[Creativity]], [[Social connection]], [[Kin selection]], [[Masculinity]], [[Inclusive fitness]], [[Self-control]], [[Anti-fragility]], [[Parasitic mind]]

@@ -31,4 +31,4 @@ afleveringen: 3
 - Een miljonair worden vraagt geen moeilijk probleem op te lossen; doe het beter dan concurrenten die klanten slecht bedienen, bijvoorbeeld een zwembadreiniger die op tijd komt. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `47:05`
 
 ## Verwant
-[[Delegation]], [[Persuasion]], [[Career]], [[Success]], [[Work-life balance]], [[Fundraising]], [[Focus]], [[Creativity]], [[Entrepreneurship]], [[Hiring]], [[Grief]], [[Fear of failure]], [[Margin]], [[Investing]], [[Hypothesis testing]]
+[[Persuasion]], [[Delegation]], [[Hiring]], [[Work-life balance]], [[Creativity]], [[Career]], [[Entrepreneurship]], [[Personalization]], [[Decision making]], [[Success]], [[Fundraising]], [[Focus]], [[Grief]], [[Expectation management]], [[Exit]]

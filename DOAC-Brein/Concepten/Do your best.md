@@ -17,4 +17,4 @@ afleveringen: 1
 - Zijn bedriegerssyndroom neemt toe met succes: de kloof tussen het tv-beeld en de echte hij groeit, en hij ziet steeds meer mensen die beter klimmen, overleven en skydiven dan hij. Daarom zet hij in op doen wat je kunt in plaats van de beste zijn. — [[0155 - Bear Grylls Man VS Failure, Anxiety & Imposter Syndrome]] `08:15`
 
 ## Verwant
-[[Adaptability]], [[Leadership]], [[Imposter syndrome]], [[Vulnerability]], [[Success]], [[Work-life balance]], [[Confidence]], [[Comfort zone]], [[Relationships]], [[Authenticity]], [[Faith]], [[Fame]], [[Trauma]], [[Self-worth]], [[Resilience]]
+[[Resilience]], [[Cold exposure]], [[Work-life balance]], [[Relationships]], [[Outdoors]], [[Confidence]], [[Adaptability]], [[Fame]], [[Imposter syndrome]], [[Mental health]], [[Gratitude]], [[Vulnerability]], [[Faith]], [[Success]], [[Trauma]]

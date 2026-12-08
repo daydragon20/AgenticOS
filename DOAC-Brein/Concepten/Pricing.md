@@ -53,4 +53,4 @@ afleveringen: 6
 - **Van Westendorp-prijsanalyse**: Vraag: bij welke prijs is het zo duur dat je het niet overweegt? → Vraag: bij welke prijs is het zo goedkoop dat het niet waardevol kan zijn? → Vraag: bij welke prijs twijfel je maar koop je het wel? → Vraag: bij welke prijs is het een koopje? → Zet de antwoorden uit en laat AI de analyse doen, eventueel gesplitst per klantsegment — [[0599 - Why Are You Still Letting Fear Control Your Future]] `1:30:44`
 
 ## Verwant
-[[Artificial intelligence]], [[Product-market fit]], [[Relationships]], [[Active listening]], [[Grief]], [[Hiring]], [[Loneliness]], [[Marketing]], [[Communication]], [[Entrepreneurship]], [[Delegation]], [[Motivation]], [[Scarcity]], [[Trust]], [[Leadership]]
+[[Relationships]], [[Artificial intelligence]], [[Active listening]], [[Hiring]], [[Product-market fit]], [[Grief]], [[Marketing]], [[Loneliness]], [[Entrepreneurship]], [[Communication]], [[Motivation]], [[Resilience]], [[Work-life balance]], [[Community]], [[Creativity]]

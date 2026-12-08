@@ -27,4 +27,4 @@ afleveringen: 1
 - **Antwoord op 'wat doe je?'**: Begin helder met wat je doet (geen metaforen). → Voeg voor wie je werkt of je 'waarom' toe. → Geef een interessante klant, project of bijzondere hobby als haakje. → Laat de ander makkelijk een vervolgvraag stellen. — [[0460 - NEW Body Language Expert When You Do This You Look like A Loser...(Sorry]] `1:08:29`
 
 ## Verwant
-[[First impression]], [[Lifestyle checklist in dating]], [[Seks & aantrekking]], [[Warmth and competence]], [[Extraversion]], [[Openness]], [[Lie detection]], [[Humor]], [[Loneliness]], [[Social connection]], [[Oxytocin]], [[Agreeableness]], [[Microexpression]], [[Big Five personality]], [[Eye contact]]
+[[Active listening]], [[Body language]], [[Microexpression]], [[Contempt]], [[Dopamine]], [[Loneliness]], [[Big Five personality]], [[Social connection]], [[Seks & aantrekking]], [[Oxytocin]], [[Eye contact]], [[Openness]], [[Conscientiousness]], [[First impression]], [[Lie detection]]

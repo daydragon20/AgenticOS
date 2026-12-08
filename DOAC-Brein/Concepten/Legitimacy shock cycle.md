@@ -16,4 +16,4 @@ afleveringen: 1
 - Politiek heen en weer slingeren tussen twee extremen leidt tot steeds slechtere uitkomsten; Pape noemt dit de 'legitimacy shock cycle', de binnenlandse versie van de escalatietrap. — [[0571 - Are We Heading Into A Ground War With Iran The 70% Probability You Need T]] `01:31:33`
 
 ## Verwant
-[[Ground war]], [[Inflation]], [[Escalation trap]], [[Oil supply shock]], [[Decapitation strategy]], [[Horizontal escalation]], [[Air campaign]], [[Nuclear Non-Proliferation Treaty]], [[Sunk cost]], [[Polarization]], [[Rally around the flag]], [[Nuclear deterrence]], [[Diplomatic spoiler]], [[Security guarantor]], [[Strait of Hormuz]]
+[[Inflation]], [[Decapitation strategy]], [[Diplomatic spoiler]], [[Nuclear deterrence]], [[Ground war]], [[Nuclear enrichment]], [[Balance of power]], [[Multipolarity]], [[Oil supply shock]], [[Air campaign]], [[Security guarantor]], [[Escalation trap]], [[NATO]], [[Nuclear Non-Proliferation Treaty]], [[Strait of Hormuz]]

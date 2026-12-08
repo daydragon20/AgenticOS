@@ -66,4 +66,4 @@ afleveringen: 16
 - **Voedingsexperiment**: Schrijf een dag lang op wat je eet. → Laat de volgende dag één ding weg. → Schrijf op hoe je je voelt. → Herhaal dagelijks; kom tot vaste maaltijden op vaste tijden en pas koolhydraten aan rond zware training. — [[0488 - Tom Aspinall The UFC Doesn't Want You To Know This! Jon Jones Wasn't Livi]] `1:27:32`
 
 ## Verwant
-[[Sleep]], [[Exercise]], [[Trauma]], [[Parenting]], [[Stress]], [[Anxiety]], [[Happiness]], [[Social media]], [[Meditation]], [[Insulin resistance]], [[Depression]], [[Purpose]], [[Empathy]], [[Alcohol]], [[Mindfulness]]
+[[Sleep]], [[Exercise]], [[Trauma]], [[Parenting]], [[Stress]], [[Relationships]], [[Anxiety]], [[Happiness]], [[Social media]], [[Meditation]], [[Insulin resistance]], [[Depression]], [[Alcohol]], [[Grief]], [[Mindfulness]]

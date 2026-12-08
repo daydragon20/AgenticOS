@@ -17,4 +17,4 @@ afleveringen: 1
 - Hij overcorrigeert beslissingen als een pendule: eerst anti-corporate uit angst voor dode innovatie, daarna besefte hij dat een ervaren C-suite nodig is, mits zij systemen bouwen zonder creativiteit te doden. — [[0441 - MrBeast If You Want To Be Liked, Don't Help People! I Lost Tens Of Millio]] `31:12`
 
 ## Verwant
-[[Parenting]], [[Product design]], [[Online criticism]], [[Attention to detail]], [[Mentorship]], [[Child labor]], [[Motivation]], [[Leadership]], [[Crohn's disease]], [[Creator economy]], [[Ownership]], [[Purpose]], [[Burnout]], [[Perseverance]], [[Relationships]]
+[[Motivation]], [[Hiring]], [[Risk tolerance]], [[Relationships]], [[Environment]], [[Social impact]], [[Productivity]], [[Mindset]], [[Philanthropy]], [[First principles thinking]], [[Virality]], [[Opportunity cost]], [[Exercise]], [[Creator economy]], [[Values]]

@@ -10,4 +10,4 @@ Britse stand-upcomedian, bekend van one-liners en televisie, afgestudeerd in Cam
 - [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] — Carr zegt dat dankbaarheid en een goed doel dichtbij (wat je morgen blij maakt) belangrijker zijn dan het najagen van resultaten: zelfvertrouwen komt uit gehouden beloften aan jezelf, moeilijke tijden bouwen karakter en je moet je 'sweaten' over het belangrijke, niet over de rest
 
 ## Belangrijkste concepten
-[[Gratitude]], [[Envy]], [[Anxiety]], [[Cancel culture]], [[Imposter syndrome]], [[Purpose]], [[Beliefs]], [[Identity]], [[Flow]], [[Depression]], [[Panic attack]], [[Hard work]], [[Specialisation]], [[Comparison]], [[Neuro-linguistic programming]]
+[[Gratitude]], [[Envy]], [[Anxiety]], [[Cancel culture]], [[Imposter syndrome]], [[Specialisation]], [[Purpose]], [[Belief]], [[Identity]], [[Flow]], [[Depression]], [[Panic attack]], [[Hard work]], [[Comparison]], [[Neuro-linguistic programming]]

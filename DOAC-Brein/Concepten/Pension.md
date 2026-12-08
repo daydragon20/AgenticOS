@@ -12,4 +12,4 @@ afleveringen: 1
 - Een pensioen over 45 jaar is emotioneel te ver weg; jongeren moeten hun problemen (huis, kinderen, trouwen) binnen een kortere tijd oplossen, en daarvoor is investeren in technologie en crypto het gereedschap. ⚠️ — [[0401 - The Investing & Crypto Expert We Only Have 6 Years Until Everything Chang]] `18:07`
 
 ## Verwant
-[[Compound interest]], [[Saving]], [[Wealth]], [[Smart contract]], [[Career]], [[Exponential growth]], [[Fractional reserve banking]], [[Investing]], [[Niche market]], [[Cryptocurrency]], [[Inflation]], [[Suicide]], [[Central bank]], [[Housing]], [[Meaning]]
+[[Generational inequality]], [[Nature]], [[Experience]], [[Future self]], [[Ethereum]], [[Speculation]], [[Bitcoin]], [[Inflation]], [[Wealth]], [[Investing]], [[Debt]], [[Debasement]], [[Suicide]], [[Community]], [[Dopamine]]

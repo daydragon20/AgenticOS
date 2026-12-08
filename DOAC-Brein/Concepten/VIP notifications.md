@@ -13,4 +13,4 @@ afleveringen: 1
 - **Zet VIP-notificaties op en zet de rest uit.** — Echte brandjes bereik je nog steeds; geen onderbreking door e-mailketens waar je alleen in cc staat. — [[0624 - Neuroscientist Dr Sahar Yousef How to Break Phone Addiction and Focus]] `21:50`
 
 ## Verwant
-[[Multitasking]], [[Most important tasks]], [[Rumination]], [[Social connection]], [[Default settings]], [[Chronotype]], [[Grayscale]], [[Parkinson's law]], [[Cognitive bias]], [[Meaning of life]], [[Short-form content]], [[Neuroplasticity]], [[Emotional avoidance]], [[Insight]], [[Signal versus noise]]
+[[Digital hygiene]], [[Flow]], [[Chronotype]], [[Variable reward]], [[Emotional avoidance]], [[Infinite scroll]], [[Dopamine]], [[Social connection]], [[Strategic automaticity]], [[Attention]], [[Progress principle]], [[Neuroplasticity]], [[Artificial intelligence]], [[Focus sprint]], [[Meaning of life]]

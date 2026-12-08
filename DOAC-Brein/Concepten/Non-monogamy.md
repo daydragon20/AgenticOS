@@ -17,4 +17,4 @@ afleveringen: 1
 - Bratton en haar man openden hun relatie nadat ze goed in bed waren; ze zijn nu 20 van de 33 jaar open. Ze zegt dat ze ethische non-monogamie niet beter vindt maar wel dat ze veilig seks hebben met veilige technieken. — [[0412 - Orgasm Queen Do This For 20 Minutes Before Having Sex & Have Sex With The]] `28:53`
 
 ## Verwant
-[[Mercy sex]], [[Safety and novelty]], [[Libido vs desire vs arousal]], [[Expanded orgasm]], [[Arousal]], [[Platinum rule]], [[Ejaculatory choice]], [[Oxytocin]], [[Dissociation]], [[STI testing]], [[Couples therapy]], [[Foreplay]], [[Sexual trauma]], [[Yoni massage]], [[Body image]]
+[[Ejaculatory choice]], [[Pornography]], [[Sex education]], [[Safety and novelty]], [[Dissociation]], [[Orgasm gap]], [[Cortisol]], [[Oxytocin]], [[Yoni massage]], [[Pelvic floor]], [[Body image]], [[Couples therapy]], [[Foreplay]], [[Sexual trauma]], [[Radical honesty]]

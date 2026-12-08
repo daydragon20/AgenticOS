@@ -28,4 +28,4 @@ afleveringen: 2
 - **Nee-oefening voor jonge mannen (Galloways mentoring)**: Stap in de handen van vreemden: kerkgroep, sportclub, rijles → Doe een vriendschapsvoorstel (bijv. samen voetbal kijken) → Zoek iemand die je mogelijk aantrekkelijk vindt en vraag haar of hem voor koffie → Het doel is een nee te krijgen → Belt de volgende dag: ben je oké? Het antwoord is ja, de ander is ook oké — [[0577 - Scott Galloway AI Wasn’t Built For You. The Rich Don’t Need You Anymore!]] `34:18`
 
 ## Verwant
-[[Loneliness]], [[Relationships]], [[Masculinity]], [[Parenting]], [[Screen time]], [[Attraction]], [[Suicide]], [[Fatherlessness]], [[Discipline]], [[Single-parent household]], [[Listening]], [[Politics]], [[Motivation]], [[Social skills]], [[Dating paradox]]
+[[Relationships]], [[Loneliness]], [[Masculinity]], [[Motivation]], [[Peer support]], [[Pornography]], [[Fatherlessness]], [[Resilience]], [[Dating paradox]], [[Provider, protector, procreator]], [[Marriage]], [[Growth mindset]], [[Surplus value]], [[U-curve of happiness]], [[Divorce]]

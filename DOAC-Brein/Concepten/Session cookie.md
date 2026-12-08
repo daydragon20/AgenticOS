@@ -16,4 +16,4 @@ afleveringen: 1
 - Sessiecookies uit datalekken of malware laten een aanvaller inloggen zonder wachtwoord, en omzeilen daarmee ook YubiKey en tweestapsverificatie; zeker als de aanvaller al malware op het apparaat heeft. — [[0636 - The Hacker Who Hunts Predators Do These 3 Things Before You Get Hacked!]] `1:39:06`
 
 ## Verwant
-[[Identity theft]], [[Mobile advertising ID]], [[Faraday bag]], [[Digital footprint]], [[Data breach]], [[Two-factor authentication]], [[Credit freeze]], [[Data broker]], [[VLAN]], [[OSINT]], [[Sextortion]], [[Internet of things]], [[Artificial intelligence]], [[RFID]], [[Phishing]]
+[[Identity theft]], [[Digital footprint]], [[Remote access trojan]], [[Sextortion]], [[Parental monitoring]], [[RFID]], [[Faraday bag]], [[Data breach]], [[Mobile advertising ID]], [[OSINT]], [[Hardware security key]], [[Zero-day exploit]], [[Internet of things]], [[Online grooming]], [[Bluetooth]]

@@ -14,4 +14,4 @@ afleveringen: 1
 - Het bedrijf werd gewaardeerd op 17,5 miljoen pond op basis van de Boots-orders in ongeveer 400 winkels en verwachte verkoop; de eerste voorraad van honderdduizenden flessen was na ongeveer anderhalve week op. — [[0164 - Krept From Rapper To Building A £17.5 Million Baby Business!]] `01:12:35`
 
 ## Verwant
-[[Role model]], [[Suicide]], [[Independence]], [[Trust]], [[Opportunity]], [[Product-market fit]], [[Comfort zone]], [[Authenticity]], [[Avoidance]], [[Team building]], [[Credit score]], [[Overdelivery]], [[Conflict resolution]], [[Therapy]], [[Financial literacy]]
+[[Role model]], [[Resilience]], [[Product development]], [[Suicide]], [[Team building]], [[Financial literacy]], [[Product-market fit]], [[Opportunity]], [[Overdelivery]], [[Mental health]], [[Conflict resolution]], [[EISSEIS]], [[Avoidance]], [[Comfort zone]], [[Credit score]]

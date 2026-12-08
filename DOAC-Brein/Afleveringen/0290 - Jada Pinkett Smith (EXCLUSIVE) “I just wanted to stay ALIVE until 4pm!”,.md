@@ -11,7 +11,7 @@ themas:
 concepten:
   - "[[Childhood trauma]]"
   - "[[Addiction]]"
-  - "[[Defense mechanisms]]"
+  - "[[Defense mechanism]]"
   - "[[Survival mode]]"
   - "[[Depression]]"
   - "[[Suicide]]"
@@ -54,9 +54,9 @@ Jada vertelt hoe het gemis van een ouder die haar prioriteit maakte, haar naar d
 - In een oorlogszone raak je gewend aan geweld en waakzaamheid; wat anderen gevaarlijk vinden was voor haar normaal. `17:46` — [[Survival mode]]
 - Als 17-jarige dealer werd ze beroofd met twee 9mm-pistolen op haar hoofd; de overvaller liet haar leven omdat ze 'te mooi' was. Ze was zich 'out of her mind', zonder angst, wilde de nieuwe 'queen pin' worden. `19:19` — [[Survival mode]], [[Addiction]]
 - Haar tijd tussen gevaarlijke mensen bereidde haar voor op Hollywood: de machtsvertoning daar vond ze 'puppy play'. `23:58` — [[Survival mode]]
-- Een houding die helpt te overleven in één context kan elders in de weg zitten; je moet leren die af te zetten als je niet meer in overleven bent. `26:04` — [[Defense mechanisms]], [[Survival mode]]
-- Warren Beatty maakte haar niet 'fout' voor haar harde houding maar nodigde haar uit andere kanten te tonen; omdat hij haar niet afwees, luisterde ze eindelijk. `26:36` — [[Defense mechanisms]]
-- Het woord 'unlovable' keert terug in haar boek; wie zich onbeminnelijk voelt zet muren op, wat zelfvervullend wordt. Jada's harde buitenkant was defensie, geen aanval, en ze moet het nog steeds managen. `28:39` — [[Defense mechanisms]], [[Childhood trauma]]
+- Een houding die helpt te overleven in één context kan elders in de weg zitten; je moet leren die af te zetten als je niet meer in overleven bent. `26:04` — [[Defense mechanism]], [[Survival mode]]
+- Warren Beatty maakte haar niet 'fout' voor haar harde houding maar nodigde haar uit andere kanten te tonen; omdat hij haar niet afwees, luisterde ze eindelijk. `26:36` — [[Defense mechanism]]
+- Het woord 'unlovable' keert terug in haar boek; wie zich onbeminnelijk voelt zet muren op, wat zelfvervullend wordt. Jada's harde buitenkant was defensie, geen aanval, en ze moet het nog steeds managen. `28:39` — [[Defense mechanism]], [[Childhood trauma]]
 - Haar vriendschap met Tupac was emotioneel en intellectueel intiem maar niet fysiek; ze probeerden twee keer te zoenen en het werkte niet. Fysieke intimiteit kan een vriendschap in de weg staan. `32:14` — [[Friendship]], [[Intimacy]]
 - Tupac kon 'je vergezellen' in je emoties omdat hij zelf gebroken harten kende; hij gaf zijn hele zelf (intelligentie, angst, pijn, woede) en was authentiek. Authenticiteit heeft een prijs omdat het tegen conformiteit ingaat. `35:52` — [[Authenticity]], [[Vulnerability]]
 - Mensen die authentiek durven te zijn zijn het meest resonant; vulnerability maakt verhalen herkenbaar, terwijl boeken zonder dat smalle, door anderen gemaakte beelden geven. `38:59` — [[Vulnerability]], [[Authenticity]]
@@ -64,7 +64,7 @@ Jada vertelt hoe het gemis van een ouder die haar prioriteit maakte, haar naar d
 - Ze wees Wills aanbod voor een vaste rol in Fresh Prince af om films te doen; ze is blij dat ze dat deed omdat ze anders waarschijnlijk niet met hem getrouwd was. `44:17` — [[Relationships]]
 - Op haar 20e had ze een eerste inzinking op straat: schokkende emoties, tranen, het verlangen te willen sterven; ze belde haar moeder (die een jaar nuchter was) en een vriendin vloog over om haar vast te houden. `45:50` — [[Depression]], [[Suicide]]
 - Het lichaam gaf signaal dat ze niet kon blijven doorgaan; ze voelde zich alleen omdat mentale gezondheid als iets voor witte mensen werd gezien. `49:00` — [[Mental health stigma]], [[Depression]]
-- Je kunt emoties aanpakken of ze pakken jou; iedereen wordt ingehaald. Jada kreeg Prozac en therapie maar bleef werken en liet niemand buiten haar kring iets merken. `50:33` — [[Therapy]], [[Depression]], [[Defense mechanisms]]
+- Je kunt emoties aanpakken of ze pakken jou; iedereen wordt ingehaald. Jada kreeg Prozac en therapie maar bleef werken en liet niemand buiten haar kring iets merken. `50:33` — [[Therapy]], [[Depression]], [[Defense mechanism]]
 - Toen Tupac in de gevangenis zat (Rikers, daarna Dannemora) stuurde hij haar een huwelijksaanzoek; het bezoek in Rikers was zwaar. `55:47` — [[Friendship]], [[Grief]]
 - Ze had een grote ruzie met Tupac en weigerde uit trots te bellen; het was de laatste keer dat ze hem sprak. Ze nam aan dat hij onsterfelijk was. `59:22` — [[Grief]], [[Conflict resolution]]
 - Haar test voor ruzies: doet deze ruzie ertoe op mijn sterfbed? Zo ja, bel de ander. `01:02:07` — [[Conflict resolution]], [[Grief]]
@@ -101,7 +101,7 @@ Jada vertelt hoe het gemis van een ouder die haar prioriteit maakte, haar naar d
 - **Oefen dagelijks overgave aan een grotere macht.** — Laat los wat je denkt te zijn en te weten. **Hoe:** Herinner jezelf elke dag eraan en verdiep je overgave. `01:32:58` — [[Surrender]]
 - **Gebruik pijn als zaadje: kies voor het licht in plaats van de duisternis.** — Pijn breekt je open en kan verbinding scheppen. **Hoe:** Zoek bij heartbreak actief naar zegeningen en licht. `01:12:15` — [[Grief]], [[Healing]]
 - **Bied steun aan mensen met een vergelijkbaar verlies en blijf dichterbij komen ook als ze defensief zijn.** — Gedeeld verlies creëert diepe verbinding. **Hoe:** Zeg dat je er bent, loop stap voor stap dichterbij. `01:10:07` — [[Grief]], [[Friendship]]
-- **Zet je harde buitenkant af als je niet meer in overleven bent.** — Een verdedigingshouding kan echte verbinding in de weg staan. **Hoe:** Laat andere kanten van jezelf zien (charme, glimlach). `26:04` — [[Defense mechanisms]], [[Survival mode]]
+- **Zet je harde buitenkant af als je niet meer in overleven bent.** — Een verdedigingshouding kan echte verbinding in de weg staan. **Hoe:** Laat andere kanten van jezelf zien (charme, glimlach). `26:04` — [[Defense mechanism]], [[Survival mode]]
 
 ## Protocollen
 ### Sterfbed-test voor ruzies `01:02:07`
@@ -174,7 +174,7 @@ Jada vertelt hoe het gemis van een ouder die haar prioriteit maakte, haar naar d
 - The Body Keeps the Score - Bessel van der Kolk
 
 ## Concepten
-[[Childhood trauma]], [[Addiction]], [[Defense mechanisms]], [[Survival mode]], [[Depression]], [[Suicide]], [[Grief]], [[Love languages]], [[Codependency]], [[Martyrdom]], [[Perfectionism]], [[Validation]], [[Surrender]], [[Psychedelics]], [[Authenticity]], [[Vulnerability]], [[Conflict resolution]], [[Intimacy]], [[Mental health stigma]], [[Friendship]], [[Resentment]], [[Therapy]]
+[[Childhood trauma]], [[Addiction]], [[Defense mechanism]], [[Survival mode]], [[Depression]], [[Suicide]], [[Grief]], [[Love languages]], [[Codependency]], [[Martyrdom]], [[Perfectionism]], [[Validation]], [[Surrender]], [[Psychedelics]], [[Authenticity]], [[Vulnerability]], [[Conflict resolution]], [[Intimacy]], [[Mental health stigma]], [[Friendship]], [[Resentment]], [[Therapy]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Aanwezigheid tonen aan partner]] *(3 afl.)*

@@ -21,4 +21,4 @@ afleveringen: 2
 - Het gaat bij 'gelijkheid' niet om smaak (Manchester United vs kristallen) maar om de diepste waarden. Een goed stel zou bij factoranalyse van levensprincipes op elkaar lijken; verliefdheid en hormonen houden een lang huwelijk niet gaande. — [[0383 - The Cancelled Professor Husbands Are More Dangerous Than You Think! Men A]] `1:41:07`
 
 ## Verwant
-[[Mate value]], [[Golden mean]], [[Chronic stress]], [[Psychological well-being]], [[Self-actualization]], [[Metacognition]], [[Attachment style]], [[Emotional intelligence]], [[Fertility rate]], [[Intergenerational trauma]], [[Self-acceptance]], [[Arranged marriage]], [[Gottman four horsemen]], [[Limerence]], [[Marriage]]
+[[Golden mean]], [[Mate value]], [[Arranged marriage]], [[Active listening]], [[Gottman four horsemen]], [[Chronic stress]], [[Contempt]], [[Marriage]], [[Cognitive dissonance]], [[Fertility rate]], [[Sex ratio]], [[Emotional intelligence]], [[Limerence]], [[Michelangelo effect]], [[Values]]

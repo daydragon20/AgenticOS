@@ -17,4 +17,4 @@ afleveringen: 1
 - Psychological mindedness: niet wat gebeurt telt maar hoe je omgaat; niet-psychologisch is anderen of omstandigheden de schuld geven, wat je machteloos maakt. — [[0215 - The Mindset Doctor The Secret Man Behind The World's Top Performers Steve]] `1:48:19`
 
 ## Verwant
-[[Parenting]], [[Chimp model]], [[Motivation]], [[Peer pressure]], [[Gremlin and goblin]], [[Laughter]], [[Trauma]], [[Commitment]], [[Exercising the chimp]], [[Social media]], [[Fairness]], [[Relationship with self]], [[Acceptance]], [[People pleasing]], [[Brain development]]
+[[Emotional regulation]], [[Motivation]], [[Cognitive dissonance]], [[Commitment]], [[Belief system]], [[Fairness]], [[Laughter]], [[Assertiveness]], [[Values]], [[Criticism]], [[Peer pressure]], [[Acceptance]], [[Relationship with self]], [[Brain development]], [[Depression]]

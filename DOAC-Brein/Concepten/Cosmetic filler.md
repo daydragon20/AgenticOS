@@ -21,4 +21,4 @@ afleveringen: 1
 - Toch twijfelde ze na het verwijderen: ze haatte haar eerste Cosmopolitan-coverfoto zonder filler en voelde zich pas beter nadat anderen zeiden dat ze mooi was; ze erkent dat ze toen kwetsbaar was. — [[0110 - Molly Mae How She Became Creative Director Of PLT At 22]] `52:10`
 
 ## Verwant
-[[Investing]], [[Generosity]], [[Home]], [[Mentorship]], [[Audience trust]], [[Imposter syndrome]], [[Personal brand]], [[Cyberbullying]], [[Social comparison]], [[Trust in relationships]], [[Influencer marketing]], [[Authenticity]], [[Fame]], [[Goal setting]], [[Hedonic adaptation]]
+[[Social comparison]], [[Ambition]], [[Safety]], [[Investing]], [[Cyberbullying]], [[Financial literacy]], [[Creative direction]], [[Generosity]], [[Fame]], [[Hedonic adaptation]], [[Home]], [[Long-distance relationship]], [[Imposter syndrome]], [[Personal brand]], [[Gratitude]]

@@ -20,4 +20,4 @@ afleveringen: 1
 - **Het beperken van carrièrerisico door experimenteren**: Probeer twee weken in verschillende vakgebieden. → Stop snel wat niet past. → Combineer de onderdelen die het meest bevredigen. — [[0095 - How To Build A Following Of 10 Million + Mrwhosetheboss]] `37:38`
 
 ## Verwant
-[[Money]], [[Loneliness]], [[Materialism]], [[Retention]], [[Purpose]], [[Burnout]], [[Bullying]], [[Product-market fit]], [[Storytelling]], [[Work smart]], [[Relationships]], [[Authenticity]], [[Growth mindset]], [[Goal setting]], [[Hedonic adaptation]]
+[[Storytelling]], [[Growth mindset]], [[Relationships]], [[Dopamine detox]], [[Dopamine]], [[Loneliness]], [[Product-market fit]], [[Hedonic adaptation]], [[Data-driven decisions]], [[Bullying]], [[Audience feedback]], [[Retention]], [[Long-distance relationship]], [[Burnout]], [[Marathon vs sprint]]

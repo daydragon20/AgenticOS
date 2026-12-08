@@ -16,4 +16,4 @@ afleveringen: 1
 - Het lichaam heelt vanzelf; gezondheid betekent continu herstel (DNA, mitochondria, geheel worden). Natuur, planten en daglicht verbeteren herstel, vermoedelijk via kalmering. — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]] `2:00:19`
 
 ## Verwant
-[[Energy resistance]], [[Red light therapy]], [[Chronic fatigue syndrome]], [[Gray hair]], [[Insulin resistance]], [[Mitophagy]], [[Purpose]], [[Burnout]], [[Hierarchy of energy needs]], [[Amyloid hypothesis]], [[Ketones]], [[Mitochondria]], [[Sickness behavior]], [[Coherence]], [[Energy budget]]
+[[Cancer metabolism]], [[Mitophagy]], [[Warburg effect]], [[Recovery]], [[Visceral fat]], [[Blood glucose]], [[Sickness behavior]], [[Exercise]], [[Mitochondria]], [[Chronic fatigue syndrome]], [[Cortisol]], [[Diabetes]], [[Intermittent fasting]], [[Gray hair]], [[Coherence]]

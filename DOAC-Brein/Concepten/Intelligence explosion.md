@@ -19,4 +19,4 @@ afleveringen: 3
 - Banenverlies komt pas na de intelligentie-explosie: bedrijven automatiseren eerst zichzelf, dan zoeken ze superintelligentie, en pas daarna breidt AI uit naar de economie. Daardoor merken mensen het pas als regulering te laat is. — [[0597 - Will AI Take Your Job Before 2030 OpenAI Whistleblower's Warning!]] `57:21`
 
 ## Verwant
-[[AGI]], [[Universal basic income]], [[Happiness]], [[AI platforms]], [[Invention of more]], [[Surveillance]], [[Accountability]], [[Meditation]], [[Meaning]], [[Robotics]], [[Leadership]], [[Entropy]], [[Self-awareness]], [[Journaling]], [[Future]]
+[[AGI]], [[Universal basic income]], [[Happiness]], [[Military spending]], [[Invention of more]], [[Dystopia]], [[Game theory]], [[Mastery]], [[Learning]], [[FACE RIPS]], [[Self-evolving AI]], [[Work-life balance]], [[Critical thinking]], [[Ethics]], [[Evolution]]

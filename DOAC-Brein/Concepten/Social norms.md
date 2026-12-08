@@ -29,4 +29,4 @@ afleveringen: 3
 - Mensen hoeven niet weg uit je leven: zoek specifieke plekken (yogastudio, retreat met auteurs) waar de gewenste gewoonte normaal is. Clear stuurde in zijn eerste zes maanden ongeveer 300 koude e-mails; ruwweg 30 mensen antwoordden. — [[0536 - Discipline Expert The Habit That Will Make Or Break Your Entire 2026! Jam]] `58:12`
 
 ## Verwant
-[[Habit]], [[Biological age]], [[Relationships]], [[Heart rate variability]], [[Blueprint]], [[NAD]], [[Hair loss]], [[Sleep]], [[Longevity]], [[Caloric restriction]], [[AI alignment]], [[Testosterone]], [[Posture]], [[Time-restricted eating]], [[Mortality]]
+[[Longevity]], [[Blueprint]], [[Relationships]], [[Habit]], [[NAD]], [[Hair loss]], [[Sleep]], [[Biological age]], [[Heart rate variability]], [[Time-restricted eating]], [[Voeding]], [[Caloric restriction]], [[Mortality]], [[Creativity]], [[AI alignment]]

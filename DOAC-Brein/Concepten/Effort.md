@@ -18,4 +18,4 @@ afleveringen: 3
 - Veel mannen denken dat ze perfect moeten zijn, maar vrouwen verwachten vooral inspanning: de naam van haar beste vriendin onthouden, vragen hoe haar vergadering ging, een doordachte date plannen. Daarmee zit je al boven 90% van de mannen. — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `1:21:21`
 
 ## Verwant
-[[Relationships]], [[Resilience]], [[Discipline]], [[Leadership]], [[Work-life balance]], [[Decision making]], [[Hiring]], [[Parenting]], [[Self-awareness]], [[Education]], [[Depression]], [[Team vs individual]], [[Career]], [[Gut feeling]], [[Praise]]
+[[Resilience]], [[Relationships]], [[Hiring]], [[Work-life balance]], [[Career]], [[Decision making]], [[Leadership]], [[Discipline]], [[Education]], [[Self-awareness]], [[Parenting]], [[Risk taking]], [[Depression]], [[Gut feeling]], [[Team vs individual]]

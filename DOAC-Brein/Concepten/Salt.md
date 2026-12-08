@@ -14,4 +14,4 @@ afleveringen: 1
 - Vasten heeft een natriuretisch effect: het lichaam verliest overtollig natrium, wat helpt tegen hypertensie. Natrium stimuleert passief overeten en ultra-bewerkt voedsel dient als drager voor zout, olie en suiker. — [[0507 - Water Fasting Scientist Surprising Link Between Fasting & Cancer! Fasting]] `1:02:14`
 
 ## Verwant
-[[Refeeding syndrome]], [[Autonomic nervous system]], [[Learned helplessness]], [[Inflammation]], [[PCOS]], [[Insulin resistance]], [[Whole food plant-based diet]], [[Autoimmune disease]], [[Fasting]], [[Ketones]], [[Delayed gratification]], [[Dopamine]], [[Detoxification]], [[Gut microbiome]], [[Autophagy]]
+[[Whole food plant-based diet]], [[Refeeding syndrome]], [[Autoimmune disease]], [[Visceral fat]], [[Dopamine]], [[BDNF]], [[Lymphoma]], [[Intermittent fasting]], [[Taste adaptation]], [[Inflammation]], [[Fasting]], [[Ketone]], [[PCOS]], [[Learned helplessness]], [[Autophagy]]

@@ -16,4 +16,4 @@ afleveringen: 1
 - Waterstofwater zou ontsteking verlagen en sportprestaties en herstel verbeteren; hij verwijst naar een website met circa 1350 studies; waterstof blijft ongeveer 5 uur in koud water. ⚠️ — [[0344 - World No. 1 Biohacking Expert I Tested 100,000 People's DNA. This Diet Wi]] `1:12:08`
 
 ## Verwant
-[[Sodium]], [[Catecholamine]], [[Habit]], [[Glycemic profile]], [[Omega-3]], [[SHBG]], [[Toxins]], [[Homocysteine]], [[Loneliness]], [[Inflammation]], [[Testosterone]], [[Methylation]], [[Insulin resistance]], [[Biomarkers]], [[MTHFR]]
+[[Hypertension]], [[Vitamin B12]], [[Arthritis]], [[Breathwork]], [[Catecholamine]], [[Supplements]], [[Grounding]], [[ADHD]], [[Habit]], [[Loneliness]], [[Routine]], [[Strength training]], [[Scientific rigor]], [[Confidence]], [[Glycemic profile]]

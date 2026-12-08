@@ -548,4 +548,4 @@ afleveringen: 100
 - **Kwartaaldag voor het stel**: Blokkeer een vrijdag per kwartaal in beide agenda's → Plan iets samen (wandeling, hike, bad, massage) → Praat over iets anders dan de kinderen → Seks hoeft niet het doel te zijn — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]] `1:31:00`
 
 ## Verwant
-[[Resilience]], [[Parenting]], [[Leadership]], [[Trauma]], [[Authenticity]], [[Purpose]], [[Relationships]], [[Happiness]], [[Social media]], [[Loneliness]], [[Entrepreneurship]], [[Grief]], [[Empathy]], [[Vulnerability]], [[Self-awareness]]
+[[Resilience]], [[Parenting]], [[Leadership]], [[Relationships]], [[Trauma]], [[Authenticity]], [[Happiness]], [[Purpose]], [[Social media]], [[Loneliness]], [[Entrepreneurship]], [[Grief]], [[Empathy]], [[Career]], [[Vulnerability]]

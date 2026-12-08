@@ -66,4 +66,4 @@ afleveringen: 13
 - **Rustig opbouwen naar later eten (intermittent fasting)**: Dag 1: sla het ontbijt over, snack halverwege de ochtend. → Na een week: eerste maaltijd pas bij de lunch. → Daarna: eerste maaltijd pas 15:00-16:00 of rond het diner. → Houd ca. 14 uur nuchter aan, de meeste dagen (ca. 5 per week). → Eenmaal per maand optioneel 3 dagen vasten voor autofagie. — [[0565 - Can You Really Reverse Aging The 8-Week Test That Made Cells 75% Younger]] `1:21:10`
 
 ## Verwant
-[[Intermittent fasting]], [[Insulin resistance]], [[Protein]], [[Longevity]], [[Muscle mass]], [[Fasting]], [[Resistance training]], [[Dopamine]], [[Inflammation]], [[Sleep]], [[Exercise]], [[Visceral fat]], [[Ketosis]], [[Microbiome]], [[Cortisol]]
+[[Intermittent fasting]], [[Insulin resistance]], [[Protein]], [[Longevity]], [[Dopamine]], [[Fasting]], [[Ketone]], [[Resistance training]], [[Muscle mass]], [[Inflammation]], [[Sleep]], [[Exercise]], [[Visceral fat]], [[Ketosis]], [[Microbiome]]

@@ -99,4 +99,4 @@ afleveringen: 16
 - **Cyclussynchroon vasten voor vrouwen**: Eerste cyclushelft (estrogeen): vasten werkt goed en maakt insulinegevoelig. → Tijdens de ovulatie en daarna: eet meer maaltijden en geen langdurig vasten. → Week voor de menstruatie: niet vasten, glucose hoger houden, cortisol laag houden, extra rust. → Eén maaltijd per dag hooguit in de eerste ongeveer 10 dagen van de cyclus. — [[0363 - The Fasting Expert The Truth About Ozempic, These 3 Foods Are Leading To]] `50:29`
 
 ## Verwant
-[[Menopause]], [[Sleep]], [[Insulin resistance]], [[Hormone replacement therapy]], [[Perimenopause]], [[Testosterone]], [[Vitamin D]], [[Intermittent fasting]], [[Cortisol]], [[Menstrual cycle]], [[Muscle mass]], [[Progesterone]], [[Circadian rhythm]], [[Alcohol]], [[Inflammation]]
+[[Menopause]], [[Sleep]], [[Insulin resistance]], [[Hormone replacement therapy]], [[Perimenopause]], [[Vitamin D]], [[Cortisol]], [[Intermittent fasting]], [[Testosterone]], [[Menstrual cycle]], [[Progesterone]], [[Endocrine disruptor]], [[Muscle mass]], [[Circadian rhythm]], [[Alcohol]]

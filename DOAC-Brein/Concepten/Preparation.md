@@ -29,4 +29,4 @@ afleveringen: 6
 - Bobby Knight: iedereen heeft de wil om te winnen, maar alleen wie bereid is zich voor te bereiden wint echt. Voorbereiding is onzichtbaar op social media. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]] `27:08`
 
 ## Verwant
-[[Communication]], [[Authenticity]], [[Confidence]], [[Happiness]], [[Social media]], [[Fame]], [[Imposter syndrome]], [[Failure]], [[Hiring]], [[Work-life balance]], [[Resilience]], [[Entrepreneurship]], [[Anxiety]], [[Depression]], [[Mental health]]
+[[Communication]], [[Confidence]], [[Authenticity]], [[Happiness]], [[Fame]], [[Imposter syndrome]], [[Social media]], [[Failure]], [[Hiring]], [[Work-life balance]], [[Resilience]], [[Entrepreneurship]], [[Relationships]], [[Mental health]], [[Grief]]

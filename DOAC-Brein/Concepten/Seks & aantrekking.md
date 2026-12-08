@@ -12,4 +12,4 @@ afleveringen: 1
 - **Toon fysieke interesse op een date.** — Anders kan de ander niet weten dat je geïnteresseerd bent. — [[0460 - NEW Body Language Expert When You Do This You Look like A Loser...(Sorry]] `45:18`
 
 ## Verwant
-[[First impression]], [[Lifestyle checklist in dating]], [[Warmth and competence]], [[Extraversion]], [[Openness]], [[Lie detection]], [[Humor]], [[Loneliness]], [[Social connection]], [[Oxytocin]], [[Agreeableness]], [[Microexpression]], [[Big Five personality]], [[Eye contact]], [[Active listening]]
+[[Active listening]], [[Body language]], [[Microexpression]], [[Contempt]], [[Conversation hook]], [[Dopamine]], [[Loneliness]], [[Big Five personality]], [[Social connection]], [[Oxytocin]], [[Eye contact]], [[Openness]], [[Conscientiousness]], [[First impression]], [[Lie detection]]

@@ -13,4 +13,4 @@ afleveringen: 1
 - Geld maakt niet narcistisch maar wel zelfgericht en aanspraakmakend door het bubble-wrapping (voeten die de grond niet raken). Paul Piff: wie zich rijker voelt, steelt eerder en geeft minder en zij die luxe auto's rijden stoppen minder voor een stopbord. Voor narcisten is geld de snelste weg naar narcistische supply. — [[0329 - The Narcissism Doctor 1 In 6 People Are Narcissists!, Are Narcissists Bet]] `44:05`
 
 ## Verwant
-[[Privilege and entitlement]], [[Parenting]], [[Accountability]], [[Attraction]], [[Career]], [[Boundaries]], [[Politics]], [[Workplace narcissism]], [[Rumination]], [[Leadership]], [[Euphoric recall]], [[Geluk]], [[Self-awareness]], [[Radical acceptance]], [[Change]]
+[[Workplace narcissism]], [[Change]], [[Gaslighting]], [[Privilege and entitlement]], [[Euphoric recall]], [[Communal narcissism]], [[Radical acceptance]], [[Social perceptiveness]], [[Dissociation]], [[Diplomacy]], [[Attraction]], [[Domestic violence]], [[Boundaries]], [[Career]], [[Dark tetrad]]

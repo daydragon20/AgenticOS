@@ -13,4 +13,4 @@ afleveringen: 1
 - CJC-1295 (GHRH-derivaat) en ipamorelin (ghrelinereceptor-agonist) stimuleren groeihormoon via twee synergistische mechanismen en worden vaak gecombineerd; groeihormoon zelf werd moeilijker voor te schrijven na wetswijzigingen in 1990 en is een bot instrument. — [[0573 - Why Are Peptides Suddenly Everywhere The FDA Ban That Backfired]] `56:03`
 
 ## Verwant
-[[Peptide]], [[Myostatin inhibitor]], [[Beweging & sport]], [[Telomere]], [[Testosterone]], [[Insulin resistance]], [[BPC-157]], [[Growth hormone]], [[Weight loss]], [[GLP-1]], [[Drug regulation]], [[Enhanced Games]], [[Tirzepatide]], [[Compounding pharmacy]], [[Gray market]]
+[[Peptide]], [[BPC-157]], [[Beweging & sport]], [[TB-500]], [[Metabolic syndrome]], [[Myostatin inhibitor]], [[Retatrutide]], [[Weight loss]], [[Erectile dysfunction]], [[Trade-offs]], [[Telomere]], [[Pharmaceutical industry]], [[Male fertility]], [[Epithalon]], [[GHK-Cu]]

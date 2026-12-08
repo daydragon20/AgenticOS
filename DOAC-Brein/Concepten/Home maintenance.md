@@ -13,4 +13,4 @@ afleveringen: 1
 - Onderhoud wordt het meest onderschat: Felix zei eerst 1 procent, literatuur wijst op meer dan 2 procent van de huiswaarde per jaar, en zelf ervaarde hij meer; ook de tijd om aannemers te regelen telt. — [[0576 - Money Expert Buying A House Is A Mistake! Becoming Rich is Simple But You]] `27:57`
 
 ## Verwant
-[[Compound interest]], [[Home country bias]], [[Estate planning]], [[Cryptocurrency]], [[Inflation]], [[Behavioral finance]], [[Discount rate]], [[Tax planning]], [[Unrecoverable costs]], [[Index fund]], [[Asset allocation]], [[Prenuptial agreement]], [[Life insurance]], [[Disability insurance]], [[Covered call ETF]]
+[[Estate planning]], [[Discount rate]], [[Tax planning]], [[Inflation]], [[Opportunity cost]], [[PERMA model]], [[Mental accounting]], [[Compound interest]], [[Life insurance]], [[Behavioral finance]], [[Cryptocurrency]], [[Leverage]], [[Asset allocation]], [[Disability insurance]], [[Technological revolutions]]

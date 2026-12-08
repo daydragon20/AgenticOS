@@ -15,4 +15,4 @@ afleveringen: 1
 - Bij elke automatiseringsgolf verdwijnen instap- en middenrollen terwijl hoogopgeleide banen en slecht betaald werk blijven; zo breekt de loopbaanladder. — [[0566 - AI Whistleblower How AI Companies Are Misleading the Public]] `1:26:29`
 
 ## Verwant
-[[Artificial general intelligence]], [[Career ladder]], [[Access journalism]], [[Open-source alternatives]], [[Narrow AI]], [[Autonomous vehicles]], [[AI hype]], [[Mythmaking]], [[Data center]], [[Existential risk]], [[Scaling]], [[Regulation]], [[Sam Altman]], [[Human-in-the-loop]], [[Whistleblower]]
+[[OpenAI]], [[Statistical model]], [[Jagged frontier]], [[Access journalism]], [[Environmental justice]], [[Reinforcement learning]], [[Narrow AI]], [[Data annotation]], [[Regulation]], [[AI hype]], [[Governance]], [[Data center]], [[Artificial general intelligence]], [[Sam Altman]], [[Existential risk]]

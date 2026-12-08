@@ -15,4 +15,4 @@ afleveringen: 1
 - Ze cycled haar dosis: eerst kwamen psoriasisklachten na 7-10 dagen terug zonder medicijn, nu kan ze een maand zonder en hervat ze zodra brain fog of pijn terugkomt; hormonen worden het best gecycled omdat receptoren verzadigd raken en cellen dan niet meer luisteren. — [[0365 - The Ozempic Expert Ozempic Transforms Your Gut Microbiome! People Are Bei]] `40:34`
 
 ## Verwant
-[[Food noise]], [[Semaglutide]], [[Peptide]], [[Leptin resistance]], [[Microdosing]], [[Risk-reward ratio]], [[PCOS]], [[Insulin resistance]], [[Metabolic dysfunction]], [[GLP-1]], [[Neuroinflammation]], [[Compounding pharmacy]], [[Dopamine]], [[Epigenetics]], [[Protein]]
+[[Peptide]], [[Microdosing]], [[Dopamine]], [[Strength training]], [[Semaglutide]], [[GLP-1]], [[Heat shock proteins]], [[Leptin resistance]], [[Protein]], [[Food noise]], [[Fertility]], [[Epigenetics]], [[PCOS]], [[Risk-reward ratio]], [[Neuroinflammation]]

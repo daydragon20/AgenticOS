@@ -10,4 +10,4 @@ Gastro-enteroloog (opgeleid in Vanderbilt, Georgetown en Northwestern), auteur v
 - [[0542 - Leaky Gut Expert This Gut Mistake Leads To Cancer. The Cheap Spice That H]] — Chronische laaggradige ontsteking is het gezondheidsverhaal van deze tijd en begint grotendeels in de darm: beschadigde microben leiden tot een lekkere darmbarriere, waardoor het immuunsysteem permanent aanstaat
 
 ## Belangrijkste concepten
-[[Gut microbiome]], [[Short-chain fatty acids]], [[Fiber]], [[Fermented food]], [[Gut barrier]], [[Chronic inflammation]], [[Prebiotics]], [[Probiotics]], [[Postbiotics]], [[Plant diversity]], [[Gut transit time]], [[Bristol stool chart]], [[Calorie balance]], [[GLP-1]], [[Ultra-processed food]]
+[[Gut microbiome]], [[Short-chain fatty acids]], [[Fiber]], [[Prebiotics]], [[Fermented food]], [[Gut barrier]], [[Chronic inflammation]], [[Gut-brain axis]], [[Probiotic]], [[Postbiotics]], [[Plant diversity]], [[Gut transit time]], [[Bristol stool chart]], [[Calorie balance]], [[GLP-1]]

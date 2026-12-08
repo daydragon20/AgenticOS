@@ -17,4 +17,4 @@ afleveringen: 1
 - Hij combineerde dancehall-showmanship met kungfu- en karatefilms en trainde ademhaling en uithoudingsvermogen om langer te bewegen op het podium; hij bleef student, bezocht shows en clubs voor inspiratie. — [[0302 - Busta Rhymes His Death Stopped My Career! Busta Rhymes Finally Opens Up A]] `47:13`
 
 ## Verwant
-[[Parenting]], [[Passion]], [[Collaboration]], [[Mentorship]], [[Divorce]], [[Sleep apnea]], [[Fatherhood]], [[Addiction to applause]], [[Substance abuse]], [[Mastery]], [[Self-belief]], [[Resilience]], [[Physical fitness]], [[Creativity]], [[Hip-hop]]
+[[Collaboration]], [[Fatherhood]], [[Resilience]], [[Mastery]], [[Divorce]], [[Community]], [[Creativity]], [[Substance abuse]], [[Physical fitness]], [[Spirituality]], [[Mental health]], [[Parenting]], [[Self-belief]], [[Addiction to applause]], [[Passion]]

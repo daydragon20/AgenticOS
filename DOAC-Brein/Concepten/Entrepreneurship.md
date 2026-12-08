@@ -381,4 +381,4 @@ afleveringen: 78
 - **Whiskycocktail van Bublé**: Schenk een klein beetje uit de fles → Meng bruine suiker met vanille en een scheutje bitters → Pers een sinaasappel erin → Zet in de vriezer — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]] `1:03:18`
 
 ## Verwant
-[[Resilience]], [[Parenting]], [[Leadership]], [[Work-life balance]], [[Happiness]], [[Communication]], [[Relationships]], [[Authenticity]], [[Social media]], [[Purpose]], [[Mental health]], [[Creativity]], [[Anxiety]], [[Hiring]], [[Depression]]
+[[Resilience]], [[Parenting]], [[Leadership]], [[Work-life balance]], [[Relationships]], [[Happiness]], [[Communication]], [[Authenticity]], [[Social media]], [[Purpose]], [[Creativity]], [[Mental health]], [[Anxiety]], [[Hiring]], [[Depression]]

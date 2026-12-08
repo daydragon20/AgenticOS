@@ -14,4 +14,4 @@ afleveringen: 1
 - Volgens hem werkt de pijnappelklier als radio-ontvanger via kristallen die frequenties voorbij de zintuigen omzetten in beelden; dit is speculatief en niet onderbouwd in het gesprek. ⚠️ — [[0272 - Doctor Joe Dispenza Your Thoughts Are Making You Sick! You MUST Do This B]] `1:53:33`
 
 ## Verwant
-[[Habit]], [[Meditation]], [[Metacognition]], [[Collective consciousness]], [[Personality]], [[Mental rehearsal]], [[Subconscious mind]], [[Free will]], [[Fight or flight]], [[Placebo and mind-body]], [[Morning routine]], [[Trauma]], [[Brain waves]], [[Neuroplasticity]], [[Belief]]
+[[Fight or flight]], [[Personality]], [[Brain waves]], [[Brain coherence]], [[Habit]], [[Neuroplasticity]], [[Meditation]], [[Mind-body connection]], [[Free will]], [[Subconscious mind]], [[Wisdom]], [[Epigenetics]], [[Memory]], [[Trauma]], [[Emotion]]

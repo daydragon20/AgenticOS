@@ -18,4 +18,4 @@ afleveringen: 2
 - De financiële adviesbranche is verkoopgedreven; veel mensen hebben baat bij advies maar je moet de juiste persoon vinden, en veel mensen hebben het niet nodig. — [[0576 - Money Expert Buying A House Is A Mistake! Becoming Rich is Simple But You]] `49:43`
 
 ## Verwant
-[[Compound interest]], [[Index fund]], [[Asset allocation]], [[Opportunity cost]], [[Investor psychology]], [[Financial independence]], [[Self-cleansing]], [[Interest rate]], [[Bond]], [[Divorce]], [[Volatility]], [[Cap-weighted index]], [[4% rule]], [[F you money]], [[Mortgage]]
+[[Opportunity cost]], [[Compound interest]], [[Asset allocation]], [[Index fund]], [[Cap-weighted index]], [[Tax-advantaged account]], [[Speculation]], [[Bitcoin]], [[Mortgage]], [[Debt]], [[Investor psychology]], [[Divorce]], [[Self-cleansing]], [[Interest rate]], [[Bond]]

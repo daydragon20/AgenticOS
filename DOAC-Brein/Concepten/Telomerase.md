@@ -13,4 +13,4 @@ afleveringen: 1
 - Telomeren zijn de klok die telt hoe vaak cellen delen; telomerase stopt die klok. Het probleem is dat kankercellen telomerase ook gebruiken om onsterfelijk te zijn, dus levensverlenging moet kanker niet wakker maken. — [[0582 - World-Renowned Physicist The Truth About Aliens! UFOs Are Definitely Robo]] `1:10:07`
 
 ## Verwant
-[[String theory]], [[Big Bang]], [[Antimatter]], [[Telomere]], [[Quantum computer]], [[Black hole]], [[Meaning of life]], [[Simulation hypothesis]], [[Dark matter]], [[Fermi paradox]], [[Evolution]], [[Quantum mechanics]], [[Artificial intelligence]], [[Multiverse]], [[Warp drive]]
+[[Big Bang]], [[Wormhole]], [[Resilience]], [[Warp drive]], [[String theory]], [[Evolution]], [[Theory of everything]], [[Antimatter]], [[Artificial intelligence]], [[UAP]], [[Humanoid robot]], [[Meaning of life]], [[Telomere]], [[Simulation hypothesis]], [[Quantum mechanics]]

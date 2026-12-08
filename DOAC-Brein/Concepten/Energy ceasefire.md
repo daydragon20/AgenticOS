@@ -16,4 +16,4 @@ afleveringen: 1
 - Over diesel: Zelenskyy zegt dat Russische dieselexport te klein is om Amerikaanse prijzen te beïnvloeden. Oekraïne slaat terug omdat Rusland het elektriciteitsnet raakt; hij stelde een energiestaakt-het-vuren voor, maar Poetin weigert. ⚠️ — [[0626 - President Zelenskyy Leading Ukraine Through War and the Cost of Peace]] `01:42:16`
 
 ## Verwant
-[[Ceasefire]], [[Empire]], [[Justice]], [[Air defense]], [[Crisis management]], [[Leadership under pressure]], [[Sanctions]], [[Disinformation]], [[Identity]], [[Nuclear deterrence]], [[Resilience]], [[Family]], [[Security guarantees]], [[Forgiveness]], [[Grief]]
+[[Empire]], [[Air defense]], [[Leadership under pressure]], [[Forgiveness]], [[Resilience]], [[Ceasefire]], [[Disinformation]], [[Nuclear deterrence]], [[Justice]], [[Identity]], [[Family]], [[Sanctions]], [[Crisis management]], [[Security guarantees]], [[Information warfare]]

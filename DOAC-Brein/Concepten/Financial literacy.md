@@ -57,4 +57,4 @@ afleveringen: 7
 - **7-daagse geldchallenge**: Neem zeven dagen een notitieblok mee → Schrijf elke uitgave op → Bepaal welk bedrag je dagelijks kunt sparen — [[0550 - Early Retirement Expert A House Vs Stocks, Here's The Truth!]] `41:19`
 
 ## Verwant
-[[Authenticity]], [[Goal setting]], [[Therapy]], [[Resilience]], [[Leadership]], [[Product-market fit]], [[Fame]], [[Social media]], [[Privacy]], [[Independence]], [[Trust]], [[Mental health]], [[Grief]], [[Parenting]], [[Fatherhood]]
+[[Goal setting]], [[Therapy]], [[Authenticity]], [[Resilience]], [[Leadership]], [[Role model]], [[Product-market fit]], [[Fame]], [[Social media]], [[Privacy]], [[Mental health]], [[Trust]], [[Independence]], [[Grief]], [[Fatherhood]]

@@ -6,7 +6,7 @@ type: thema
 51 afleveringen.
 
 ## Kernconcepten
-[[Artificial intelligence]], [[Universal basic income]], [[Consciousness]], [[Existential risk]], [[Superintelligence]], [[AI alignment]], [[Strait of Hormuz]], [[Autonomous weapons]], [[AI safety]], [[Simulation hypothesis]], [[Recursive self-improvement]], [[Sleep]], [[Religion]], [[Geopolitics]], [[Meditation]], [[Spirituality]], [[Curiosity]], [[Polarization]], [[Social media]], [[Exercise]], [[AGI]], [[Job displacement]], [[Creativity]], [[Regulation]], [[Cybersecurity]], [[Large language model]], [[Unemployment]], [[Mutually assured destruction]], [[Free will]], [[Nuclear deterrence]], [[Cancer]], [[Mitochondria]], [[Microplastics]], [[Big Bang]], [[Meaning of life]], [[Humanoid robot]], [[Bitcoin]], [[AI regulation]], [[Capitalism]], [[Purpose]]
+[[Artificial intelligence]], [[Universal basic income]], [[Consciousness]], [[Existential risk]], [[Superintelligence]], [[AI alignment]], [[Strait of Hormuz]], [[Autonomous weapons]], [[AI safety]], [[Simulation hypothesis]], [[Recursive self-improvement]], [[Sleep]], [[Mutually assured destruction]], [[Religion]], [[Geopolitics]], [[Meditation]], [[Spirituality]], [[Curiosity]], [[Polarization]], [[Social media]], [[Exercise]], [[AGI]], [[Job displacement]], [[Creativity]], [[Regulation]], [[Cybersecurity]], [[Large language model]], [[Unemployment]], [[Free will]], [[Nuclear deterrence]], [[Cancer]], [[Mitochondria]], [[Microplastics]], [[Big Bang]], [[Meaning of life]], [[Humanoid robot]], [[Bitcoin]], [[AI regulation]], [[Capitalism]], [[Purpose]]
 
 ## Afleveringen
 - [[0637 - He Turned Down $200 Million To Warn You They Hid The 60-Page AI Report!]]

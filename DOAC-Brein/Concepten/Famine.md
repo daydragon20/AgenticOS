@@ -15,4 +15,4 @@ afleveringen: 1
 - Binnen 2 tot 3 maanden zonder kunstmest zou India zonder kunstmest vallen en kan de wereldvoedselproductie 10 tot 25% dalen. Ook rijke landen zijn kwetsbaar: Australië heeft ongeveer 30 dagen olievoorraad en kan dan geen voedsel meer van boerderij naar stad krijgen. ⚠️ — [[0569 - Will Iran's War Trigger A Global Famine In 3 Months]] `21:40`
 
 ## Verwant
-[[Energy and GDP]], [[Mutually assured destruction]], [[Fertilizer]], [[Semiconductor]], [[Cooperation and competition]], [[Liquefied natural gas]], [[Samson doctrine]], [[Capitalism]], [[Universal basic income]], [[Inequality]], [[Artificial intelligence]], [[Self-sufficiency]], [[Jevons paradox]], [[Bitcoin]], [[Seneca cliff]]
+[[Biosphere]], [[Helium]], [[Bitcoin]], [[Mutually assured destruction]], [[Universal basic income]], [[Artificial intelligence]], [[Samson doctrine]], [[Boom and bust cycle]], [[Self-sufficiency]], [[Narcissistic personality disorder]], [[Strait of Hormuz]], [[Semiconductor]], [[Seneca cliff]], [[Inequality]], [[Cooperation and competition]]

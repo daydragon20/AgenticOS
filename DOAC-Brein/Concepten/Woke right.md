@@ -13,4 +13,4 @@ afleveringen: 1
 - De 'woke right' (identitair, slachtoffergericht, deels fascistisch gekleurd, met figuren als Nick Fuentes en Candace Owens) dreigt rechts te vervuilen zoals woke links dat deed; gematigde conservatieven moeten die rand niet toelaten. ⚠️ — [[0548 - The Man Warning The West Trump Is Changing The World Behind The Scenes!]] `1:25:45`
 
 ## Verwant
-[[Parenting]], [[Consequences over feelings]], [[GDP per capita]], [[Chaos and order]], [[Capital flight]], [[Socialism]], [[Net zero]], [[Leadership]], [[Nuclear proliferation]], [[Sphere of influence]], [[Welfare state]], [[Rules-based order]], [[Power vacuum]], [[Multipolar world]], [[Elite overproduction]]
+[[Immigration]], [[Net zero]], [[Elite overproduction]], [[GDP per capita]], [[Socialism]], [[Automation]], [[Capital flight]], [[Nuclear deterrence]], [[Universal basic income]], [[Nuclear proliferation]], [[Tax base]], [[Accelerationism]], [[Multipolar world]], [[Artificial intelligence]], [[Rules-based order]]

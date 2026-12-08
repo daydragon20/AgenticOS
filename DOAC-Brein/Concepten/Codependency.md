@@ -41,4 +41,4 @@ afleveringen: 8
 - Je kunt niet iemand redden die niet geholpen wil worden; 'het is niet mijn last' en eerst voor eigen gezin zorgen. Steven noemt dat wie een ander probeert te redden zichzelf kan verwoesten. — [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]] `1:22:59`
 
 ## Verwant
-[[Addiction]], [[Therapy]], [[Identity]], [[Resilience]], [[Trauma]], [[Childhood trauma]], [[Trust]], [[Work-life balance]], [[Social media]], [[Boundaries]], [[Vulnerability]], [[Mortality]], [[People pleasing]], [[Masculinity]], [[Personal responsibility]]
+[[Addiction]], [[Therapy]], [[Resilience]], [[Identity]], [[Trauma]], [[Childhood trauma]], [[Love languages]], [[Work-life balance]], [[Imposter syndrome]], [[Social media]], [[Trust]], [[Personal responsibility]], [[Mortality]], [[Masculinity]], [[Boundaries]]

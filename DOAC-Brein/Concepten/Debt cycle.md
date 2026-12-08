@@ -21,4 +21,4 @@ afleveringen: 1
 - Een bipartijdige commissie van economisch onderlegde mensen kan een klein, moeilijk plan maken; pijn moet gedeeld worden en een sterk midden is nodig. — [[0602 - Ray Dalio I Predicted The 2008 Crash, I Know What Comes Next]] `1:07:10`
 
 ## Verwant
-[[Unemployment]], [[Career]], [[Collateral]], [[Inflation]], [[Adaptability]], [[Diversification]], [[Interest rate]], [[Bubble]], [[Wealth gap]], [[Personality]], [[Big cycle]], [[Capitalism]], [[Capital controls]], [[Leverage]], [[Productivity]]
+[[Personality]], [[Wealth tax]], [[Bitcoin]], [[Inflation]], [[Productivity]], [[Geopolitics]], [[Interest rate]], [[Adaptability]], [[Capital controls]], [[Career]], [[Entrepreneurship]], [[Leverage]], [[Education]], [[Artificial intelligence]], [[Diversification]]

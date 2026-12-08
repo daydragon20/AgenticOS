@@ -37,4 +37,4 @@ afleveringen: 4
 - **Carrièreswitch bij 30 met gezin**: Zoek een veld dat inkomen kan opleveren → Reserveer 2 uur per avond (of zoveel mogelijk) om te onderzoeken op internet → Overweeg avondschool of cursussen → Stel een doel op vijf jaar — [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]] `13:03`
 
 ## Verwant
-[[Parenting]], [[Confidence]], [[Resilience]], [[Entrepreneurship]], [[Skill acquisition]], [[Career]], [[Motivation]], [[Social media]], [[Happiness]], [[Mental health]], [[Communication]], [[Life's task]], [[Self-control]], [[Vulnerability]], [[Mastery]]
+[[Resilience]], [[Confidence]], [[Entrepreneurship]], [[Parenting]], [[Motivation]], [[Career]], [[Mental health]], [[Skill acquisition]], [[Social media]], [[Happiness]], [[Communication]], [[Body language]], [[Mastery]], [[Life's task]], [[Creativity]]

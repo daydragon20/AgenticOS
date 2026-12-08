@@ -35,4 +35,4 @@ afleveringen: 9
 - Psychedelica zijn volgens Ferriss overschat, maar ze brachten bij hem emoties weer online na 20 jaar niet huilen; dat trok verdrongen herinneringen omhoog. — [[0528 - Tim Ferriss 4 Science-Backed Tools That Rewired Decades of Childhood Trau]] `29:02`
 
 ## Verwant
-[[Trust]], [[Leadership]], [[Communication]], [[Resilience]], [[Parenting]], [[Vulnerability]], [[Relationships]], [[Creativity]], [[Authenticity]], [[Anxiety]], [[Fear of failure]], [[Consistency]], [[Social media]], [[Identity]], [[Work ethic]]
+[[Communication]], [[Leadership]], [[Trust]], [[Resilience]], [[Relationships]], [[Creativity]], [[Vulnerability]], [[Parenting]], [[Anxiety]], [[Authenticity]], [[Learning]], [[Habit]], [[Fear of failure]], [[Exercise]], [[Identity]]

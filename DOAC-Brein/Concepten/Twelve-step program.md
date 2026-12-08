@@ -33,4 +33,4 @@ afleveringen: 5
 - **Eigen herstel in twaalf stappen (AA-boek)**: Lees het Alcoholics Anonymous-boek met de twaalf stappen en de levensverhalen → Vervang 'alcohol' door je eigen trauma of rouw → Erken machteloosheid en geloof in iets groters dan jezelf → Ga terug naar je verleden, onder meer de relatie met je vader en moeder → Voer de moeilijke gesprekken en doorloop de emotionele fasen — [[0307 - “Dynamo Is Dead!” - The Heartbreaking True Story Of Why Dynamo The Magici]] `1:10:00`
 
 ## Verwant
-[[Therapy]], [[Addiction]], [[Trauma]], [[Shame]], [[Self-worth]], [[Guilt]], [[Meaning]], [[Gaslighting]], [[Surrender]], [[Ego]], [[Gratitude]], [[Attachment]], [[Childhood trauma]], [[Relationships]], [[Anxiety]]
+[[Therapy]], [[Addiction]], [[Shame]], [[Trauma]], [[Guilt]], [[Self-worth]], [[Gaslighting]], [[Surrender]], [[Gratitude]], [[Ego]], [[Meaning]], [[Attachment]], [[Childhood trauma]], [[Relationships]], [[Mortality]]

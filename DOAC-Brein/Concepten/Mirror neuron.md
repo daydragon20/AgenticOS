@@ -13,4 +13,4 @@ afleveringen: 1
 - Een 'off' gevoel bij iemand komt door de spiegelneuronen: we pikken elkaars energie op. Het is lastig te weten of je iets over de ander of over jezelf oppikt. ⚠️ — [[0420 - The Body Trauma Expert Medicating Kids Can Harm Brain Development! Eye Mo]] `1:12:21`
 
 ## Verwant
-[[Parenting]], [[Body awareness]], [[Neurofeedback]], [[Synchrony]], [[Trigger]], [[Loneliness]], [[Relational trauma]], [[Cognitive behavioral therapy]], [[Attachment]], [[EMDR]], [[Medication]], [[Trauma]], [[Amygdala]], [[ADHD]], [[Creativiteit]]
+[[Attachment]], [[Insula]], [[Trigger]], [[Community]], [[ADHD]], [[Dopamine]], [[Loneliness]], [[Creativity]], [[Strength training]], [[EMDR]], [[Relational trauma]], [[Yoga]], [[Somatic therapy]], [[Medication]], [[Neurofeedback]]

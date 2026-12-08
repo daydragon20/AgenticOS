@@ -15,4 +15,4 @@ afleveringen: 1
 - Rouw wegstoppen helpt niet: het komt in andere vormen terug (slechte gewoonten, diepe putten) en wordt steeds moeilijker te verwerken. Je hoeft er misschien nooit overheen te komen, maar je leert er beter mee omgaan; huilen kan opluchten en laat vaak een glimlach achter. — [[0076 - Rio Ferdinand Reveals The Training Ground & Dressing Room Secrets That Ma]] `1:02:48`
 
 ## Verwant
-[[Parenting]], [[Habit]], [[Fear of failure]], [[Career]], [[Compartmentalization]], [[Consistency]], [[Mentoring]], [[Motivation]], [[High standards]], [[Presence]], [[Trust]], [[Leadership]], [[Curiosity]], [[Teamwork]], [[Health]]
+[[Motivation]], [[Compartmentalization]], [[Presence]], [[Ambition]], [[Learning]], [[Relationships]], [[Stigma]], [[Habit]], [[Culture]], [[Creativity]], [[Fear of failure]], [[Emotional intelligence]], [[Exercise]], [[Identity]], [[Growth]]

@@ -18,4 +18,4 @@ afleveringen: 2
 - Leren heeft alertheid, focus, fouten, rust en herhaling dagen later nodig; foutsignalen via het cerebellum zeggen het brein dat het moet veranderen. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `1:42:30`
 
 ## Verwant
-[[Adenosine]], [[Vitamin D]], [[Neuroplasticity]], [[Cortisol]], [[Prefrontal cortex]], [[Brain health]], [[Brain types]], [[Anterior cingulate gyrus]], [[Tiny habits]], [[SPECT imaging]], [[EMDR]], [[Myelination]], [[Progesterone]], [[Hormone disruptors]], [[Delayed gratification]]
+[[Vitamin D]], [[Prefrontal cortex]], [[Cortisol]], [[Neuroplasticity]], [[Adenosine]], [[Four circles]], [[Hormone disruptors]], [[Forgiveness]], [[Anterior cingulate gyrus]], [[Progesterone]], [[Mild traumatic brain injury]], [[Dopamine]], [[Myelination]], [[Brain types]], [[SPECT imaging]]

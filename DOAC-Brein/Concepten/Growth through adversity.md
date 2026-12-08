@@ -17,4 +17,4 @@ afleveringen: 1
 - Het gangbare beeld in de sport dat 'groot en zwaar' gelijk staat aan 'sterk en snel' klopte niet: ze was mager maar won wereldtitels in dubbel- en viertalboten, en bewees dat uiterlijk niet bepaalt wie sneller is. — [[0066 - I Won 11 World Titles Because They Said I Couldn't - Anna Hemmings MBE]] `11:58`
 
 ## Verwant
-[[Limiting belief]], [[Trust]], [[Extroversion]], [[Chronic fatigue syndrome]], [[Leadership]], [[Social connection]], [[Vulnerability]], [[Emotional suppression]], [[Growth mindset]], [[Sport & topprestatie]], [[Visualization]], [[Goal setting]], [[Self-confidence]], [[Identity]], [[Career change]]
+[[Extroversion]], [[Limiting belief]], [[Visualization]], [[Resilience]], [[Growth mindset]], [[Emotional suppression]], [[Environment]], [[Career change]], [[Healthy conflict]], [[Social connection]], [[Identity]], [[Chronic fatigue syndrome]], [[Mind-body connection]], [[Process focus]], [[Intrinsic motivation]]

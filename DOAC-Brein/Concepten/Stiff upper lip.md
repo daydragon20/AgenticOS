@@ -18,4 +18,4 @@ afleveringen: 1
 - Hij leerde van thuis dat 'ik hou van je', 'ik heb je nodig' en 'dank je' niet vrij werden uitgesproken; hij schreef ze nu voor het eerst direct in songs (o.a. One Life), mede omdat hij vader werd. — [[0166 - James Bay Imposter Syndrome, Trauma & Controlling The Voice In Your Head]] `1:19:52`
 
 ## Verwant
-[[10,000 hours]], [[Inner critic]], [[Imposter syndrome]], [[Vulnerability]], [[Perspective]], [[Trauma]], [[Comparison]], [[Creativiteit]], [[Expectation]], [[Work ethic]], [[Mortality]], [[Attention]], [[Therapie]], [[Perfectionism]], [[Idle time]]
+[[Comparison]], [[Deliberate practice]], [[Inner critic]], [[Idle time]], [[Relationships]], [[Mortality]], [[Creativity]], [[Attention]], [[Imposter syndrome]], [[Mental health]], [[Vulnerability]], [[10,000 hours]], [[Trauma]], [[Work ethic]], [[Perspective]]

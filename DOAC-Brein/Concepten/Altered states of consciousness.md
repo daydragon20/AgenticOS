@@ -18,4 +18,4 @@ afleveringen: 1
 - Bewust verbonden ademwerk geeft volgens een paper dat ze noemt hetzelfde effect als een matige dosis psilocybine, en awe in de natuur of ballet geeft ook een veranderde staat. ⚠️ — [[0502 - Neuroscience Expert Dr. Tara Swart on Evidence We Can Communicate After D]] `1:03:46`
 
 ## Verwant
-[[Neuroaesthetics]], [[Latent inhibition]], [[Inflammation]], [[Signs]], [[Novelty salience]], [[Reticular activating system]], [[Hebbian learning]], [[Purpose]], [[Gut-brain axis]], [[Confirmation bias]], [[Vagus nerve]], [[Trauma]], [[Shared vulnerability model]], [[Fascia]], [[Sixth sense]]
+[[Fascia]], [[Vagus nerve]], [[Latent inhibition]], [[Terminal lucidity]], [[Intuition]], [[Hebbian learning]], [[Creativity]], [[Dark retreat]], [[Near-death experience]], [[Somatic therapy]], [[Dysbiosis]], [[Signs]], [[Neuroaesthetics]], [[Inflammation]], [[Gratitude]]

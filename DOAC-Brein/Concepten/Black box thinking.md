@@ -13,4 +13,4 @@ afleveringen: 1
 - Het principe van inzicht geldt ook voor werk en bedrijf: wie kan zien dat een grap of voorstel niet werkt (black box thinking) wordt succesvol, wie geen inzicht in zichzelf heeft eindigt vaak alleen of in een ongelukkige relatie. — [[0079 - Russell Kane How To Build Confidence & Stay Young]] `17:06`
 
 ## Verwant
-[[Infidelity]], [[Performance anxiety]], [[Self-awareness]], [[Social connection]], [[Luck]], [[Biohacking]], [[Comfort zone]], [[Cancel culture]], [[Objectivity]], [[Father-child relationship]], [[Inequality]], [[Insight]], [[Cholesterol]], [[Autophagy]], [[Intermittent fasting]]
+[[Luck]], [[Relative age effect]], [[Genetics]], [[Deliberate practice]], [[Upward social comparison]], [[Personal responsibility]], [[Age discrimination]], [[Low-carb diet]], [[Social connection]], [[NAD]], [[Intermittent fasting]], [[Obesity]], [[Self-awareness]], [[Mental health]], [[Autophagy]]

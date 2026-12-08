@@ -13,4 +13,4 @@ afleveringen: 1
 - Het TALK-raamwerk is het meest uitgebreide, leerbare en wetenschappelijk onderbouwde raamwerk voor communicatie volgens Brooks, bruikbaar voor mensen én AI-coaching. ⚠️ — [[0537 - Harvard’s Behaviour Expert The Psychology Of Why People Don't Like You!]] `48:38`
 
 ## Verwant
-[[Conversation]], [[Anxiety reappraisal]], [[Listening]], [[Strategic authenticity]], [[Follow-up question]], [[Self-awareness]], [[Loneliness]], [[Vulnerability]], [[Contribution score]], [[Callback]], [[Egocentrism]], [[Validation]], [[Topics]], [[BATNA]], [[Levity]]
+[[Digital communication]], [[Strategic authenticity]], [[Listening]], [[Loneliness]], [[Boomerasking]], [[Egocentrism]], [[Question asking]], [[Levity]], [[Topics]], [[Self-awareness]], [[BATNA]], [[Social portfolio]], [[Apology]], [[Conversation]], [[Vulnerability]]

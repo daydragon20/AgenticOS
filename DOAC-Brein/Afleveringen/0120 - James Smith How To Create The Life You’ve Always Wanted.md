@@ -18,7 +18,7 @@ concepten:
   - "[[Income satiety]]"
   - "[[Dopamine]]"
   - "[[Goal setting]]"
-  - "[[Expectation]]"
+  - "[[Expectations]]"
   - "[[Polarization]]"
   - "[[Personal branding]]"
   - "[[Brazilian jiu-jitsu]]"
@@ -53,7 +53,7 @@ James Smith betoogt dat fitness en welzijn niet draaien om een wondermethode maa
 - Inkomen en geluk vlakken af (James noemt 75k per huishouden); wie tien jaar werkt voor een toekomstig geluk dat er misschien niet komt, riskeert tien jaar te verliezen. `08:16` ⚠️ *betwist* — [[Income satiety]], [[Happiness]]
 - Alle overwinningen voelen hetzelfde: dopamine geeft geen toeslag voor een grotere deal of duurdere auto. Vier daarom kleine winsten; 1 kg kwijt voelt hetzelfde als 10. `10:19` ⚠️ *betwist* — [[Dopamine]], [[Goal setting]]
 - James wilde nooit rijk worden maar tien klanten, drie sessies per week; hij werd procesgericht, en omdat hij geen eindpunt stelde is er geen medaille-depressie. `11:51` — [[Goal setting]], [[Happiness]]
-- Ongeluk ontstaat als verwachtingen niet worden gehaald; wie veel luxe gewend is, is bij een negen-van-tien-steak woedend, terwijl iemand anders dolgelukkig is. `14:57` — [[Expectation]], [[Happiness]]
+- Ongeluk ontstaat als verwachtingen niet worden gehaald; wie veel luxe gewend is, is bij een negen-van-tien-steak woedend, terwijl iemand anders dolgelukkig is. `14:57` — [[Expectations]], [[Happiness]]
 - Superrijke mensen missen vaak dingen die hen echt uitdagen; jiu-jitsu houdt James nederig omdat niemand er te groot voor is en je verliest. `15:59` — [[Brazilian jiu-jitsu]]
 - Door e-mailmarketing en social media kreeg James pas na maanden of jaren resultaat; de meeste mensen in een training haakten af tijdens de pijnlijke periode. `18:01` — [[Consistency]], [[Compound growth]]
 - Op sociale media heb je tien seconden aandacht; polariseren zorgt dat mensen je onthouden. Hij hoeft maar tien mensen die zaken met hem doen. `20:03` — [[Polarization]], [[Personal branding]]
@@ -203,7 +203,7 @@ James Smith betoogt dat fitness en welzijn niet draaien om een wondermethode maa
 - 5-4-3-2-1
 
 ## Concepten
-[[Calorie deficit]], [[Weight loss]], [[Personal training]], [[Education]], [[Consistency]], [[Compound growth]], [[Income satiety]], [[Dopamine]], [[Goal setting]], [[Expectation]], [[Polarization]], [[Personal branding]], [[Brazilian jiu-jitsu]], [[Imposter syndrome]], [[Validation]], [[Sunk cost fallacy]], [[Cancel culture]], [[Mental prison]], [[Happiness]], [[Pleasure]], [[Fatherhood]], [[Adoption]], [[Attachment style]], [[Confidence]], [[Luck]], [[Personal responsibility]], [[Anxiety]]
+[[Calorie deficit]], [[Weight loss]], [[Personal training]], [[Education]], [[Consistency]], [[Compound growth]], [[Income satiety]], [[Dopamine]], [[Goal setting]], [[Expectations]], [[Polarization]], [[Personal branding]], [[Brazilian jiu-jitsu]], [[Imposter syndrome]], [[Validation]], [[Sunk cost fallacy]], [[Cancel culture]], [[Mental prison]], [[Happiness]], [[Pleasure]], [[Fatherhood]], [[Adoption]], [[Attachment style]], [[Confidence]], [[Luck]], [[Personal responsibility]], [[Anxiety]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Geld uitgeven aan anderen]] *(4 afl.)*

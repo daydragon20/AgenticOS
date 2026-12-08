@@ -16,4 +16,4 @@ afleveringen: 2
 - Met nieuws over succes weet je niet bij wie je terecht kunt: oude vrienden halen schouders op omdat ze denken dat het toch al goed gaat. Vooral rond 19 jaar, met studieschulden bij leeftijdsgenoten, is begrip zeldzaam. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]] `24:43`
 
 ## Verwant
-[[Purpose]], [[Authenticity]], [[Anxiety]], [[Habit]], [[Career]], [[Meaning]], [[Free speech]], [[Honesty]], [[Self-awareness]], [[Openness to experience]], [[Remote work]], [[Responsibility]], [[Suffering]], [[Active listening]], [[Goal setting]]
+[[Anxiety]], [[Purpose]], [[Authenticity]], [[Active listening]], [[Habit]], [[Suffering]], [[Career]], [[Humility]], [[Persona]], [[Honesty]], [[Free speech]], [[Conscientiousness]], [[Self-awareness]], [[Conflict resolution]], [[Envy]]

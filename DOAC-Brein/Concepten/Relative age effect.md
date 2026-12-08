@@ -19,4 +19,4 @@ afleveringen: 2
 - Relative age effect: kinderen die net na de selectiedatum geboren zijn, worden in jeugdteams overgerepresenteerd omdat coaches biologische rijping voor talent aanzien; het verdwijnt op topniveau. Jongere jongens in een klas worden ook vaker met ADHD gediagnosticeerd terwijl ze zich gedragen als jongere kinderen. — [[0381 - David Epstein 10,000 Hours Is A Lie! The Morning Habit That’s Secretly Ru]] `1:11:51`
 
 ## Verwant
-[[Deliberate practice]], [[Infidelity]], [[Performance anxiety]], [[Self-awareness]], [[Social connection]], [[Black box thinking]], [[Luck]], [[Biohacking]], [[Comfort zone]], [[Cancel culture]], [[Objectivity]], [[Father-child relationship]], [[Inequality]], [[Insight]], [[Cholesterol]]
+[[Deliberate practice]], [[Luck]], [[Genetics]], [[Upward social comparison]], [[Personal responsibility]], [[Age discrimination]], [[Low-carb diet]], [[Social connection]], [[NAD]], [[Intermittent fasting]], [[Obesity]], [[Self-awareness]], [[Mental health]], [[Black box thinking]], [[Autophagy]]

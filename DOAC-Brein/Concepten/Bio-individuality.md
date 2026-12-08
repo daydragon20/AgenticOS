@@ -14,4 +14,4 @@ afleveringen: 1
 - Cole is naar eigen zeggen een 'middenmoot'-pragmaticus zonder dogma: na 10 uur per dag praten met patiënten ziet hij dat bijna alles bij de een werkt en bij de ander niet. — [[0231 - The Food Doctor The 4 Foods You MUST Avoid If You Want To Be Healthy! - D]] `1:19:55`
 
 ## Verwant
-[[Chronic stress]], [[Meditation]], [[Boundaries]], [[Veganism]], [[Autonomic nervous system]], [[Homocysteine]], [[Insulin resistance]], [[Intergenerational trauma]], [[MTHFR]], [[Gut-brain axis]], [[Vagus nerve]], [[Seed oil]], [[Functional medicine]], [[Metabolic flexibility]], [[Chronic inflammation]]
+[[Microbiome]], [[Chronic stress]], [[Functional medicine]], [[Vagus nerve]], [[Seed oil]], [[Evolutionary mismatch]], [[Breathwork]], [[Polyvagal theory]], [[Autoimmunity]], [[Veganism]], [[Boundaries]], [[Intermittent fasting]], [[Meditation]], [[Chronic inflammation]], [[Adverse childhood experiences]]

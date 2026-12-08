@@ -71,4 +71,4 @@ afleveringen: 15
 - **One page miracle**: Schrijf wat je wilt in relaties, werk, geld en fysieke, emotionele en spirituele gezondheid → Leer het uit je hoofd → Toets elke beslissing: past dit bij mijn doelen? — [[0236 - Doctor & Therapist To The Worlds Superstars Justin Bieber, Miley Cyrus &]] `01:43:21`
 
 ## Verwant
-[[Dopamine]], [[Exercise]], [[Sleep]], [[Loneliness]], [[Amygdala]], [[Social media]], [[Neuroplasticity]], [[ADHD]], [[Parenting]], [[Relationships]], [[Cortisol]], [[Trauma]], [[Meditation]], [[Stress]], [[Alcohol]]
+[[Dopamine]], [[Exercise]], [[Sleep]], [[Loneliness]], [[Social media]], [[Amygdala]], [[Neuroplasticity]], [[ADHD]], [[Parenting]], [[Relationships]], [[Cortisol]], [[Trauma]], [[Meditation]], [[Stress]], [[Alcohol]]

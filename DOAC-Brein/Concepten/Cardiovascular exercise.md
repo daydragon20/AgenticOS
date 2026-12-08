@@ -24,4 +24,4 @@ afleveringen: 2
 - **Weekritme voor beweging (Candow zelf)**: Maandag, woensdag en vrijdag: krachttraining → Dinsdag en donderdag: 20-30 minuten matige cardio of spinning → Weekend: wandelen of hiken → Gebalanceerd eten en cafeïne na de middag beperken voor slaap — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `1:07:01`
 
 ## Verwant
-[[Resistance training]], [[Sarcopenia]], [[Mediterranean diet]], [[Performance anxiety]], [[Microplastics]], [[Stress]], [[Sensate focus]], [[SHBG]], [[Androgen receptor sensitivity]], [[GLP-1 agonists]], [[Parasympathetic nervous system]], [[Loneliness]], [[Anabolic steroids]], [[Sleep apnea]], [[Testosterone]]
+[[Sarcopenia]], [[Resistance training]], [[Pornography]], [[Anabolic steroids]], [[Kegel exercises]], [[Penis size]], [[Dopamine]], [[Loneliness]], [[Sensate focus]], [[Fiber]], [[Androgen receptor sensitivity]], [[Parasympathetic nervous system]], [[Flow state]], [[Social influence]], [[GLP-1 agonist]]

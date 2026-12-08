@@ -9,4 +9,4 @@ Medeoprichter van DeepMind (2010, later Google) en oprichter van Inflection AI (
 - [[0278 - Google DeepMind Co-founder AI Could Release A Deadly Virus - It’s Getting]] — AI en gelijktijdige golven in synthetische biologie en robotica gaan enorme voordelen brengen (goedkopere energie, voedsel, zorg), maar maken ook dat kleine groepen met kwade bedoelingen wereldwijd schade kunnen aanrichten
 
 ## Belangrijkste concepten
-[[Artificial intelligence]], [[Containment]], [[Pessimism aversion trap]], [[Precautionary principle]], [[Proliferation]], [[Omni-use technology]], [[Race condition]], [[Scaling laws]], [[Large language model]], [[Synthetic biology]], [[Synthetic pathogens]], [[Choke points]], [[Public benefit corporation]], [[Nation state]], [[Regulation]]
+[[Artificial intelligence]], [[Containment]], [[Pessimism aversion trap]], [[Precautionary principle]], [[Proliferation]], [[Omni-use technology]], [[Race condition]], [[Scaling laws]], [[Large language model]], [[Synthetic biology]], [[Synthetic pathogens]], [[Choke point]], [[Public benefit corporation]], [[Nation state]], [[Regulation]]

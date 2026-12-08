@@ -355,4 +355,4 @@ afleveringen: 69
 - **Streepjestest voor compulsie**: Leg je telefoon in een andere ruimte voor 1 tot 3 uur wanneer je niet voor werk afhankelijk bent. → Houd pen en papier bij je. → Maak een streepje bij elke keer dat je de drang voelt om te checken. → Tel het resultaat voor zelfinzicht. — [[0555 - Are Short-Form Videos Destroying Your Brain The Science Behind Digital Ad]] `1:08:11`
 
 ## Verwant
-[[Parenting]], [[Resilience]], [[Trauma]], [[Happiness]], [[Empathy]], [[Communication]], [[Social media]], [[Anxiety]], [[Therapy]], [[Purpose]], [[Leadership]], [[Motivation]], [[Work-life balance]], [[Entrepreneurship]], [[Addiction]]
+[[Parenting]], [[Resilience]], [[Trauma]], [[Relationships]], [[Happiness]], [[Communication]], [[Empathy]], [[Social media]], [[Anxiety]], [[Therapy]], [[Purpose]], [[Leadership]], [[Motivation]], [[Work-life balance]], [[Entrepreneurship]]

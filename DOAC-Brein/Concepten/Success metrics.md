@@ -14,4 +14,4 @@ afleveringen: 1
 - Veel mensen koppelen prestatie aan liefdeswaardigheid; uiteindelijk telt volgens hem alleen wie je liefhad, wie jou liefhad en wat je daarmee beleefde. — [[0554 - World No.1 Divorce Lawyer This Is A Sign You’ll Divorce In 10 Years!]] `2:03:55`
 
 ## Verwant
-[[Parenting]], [[Independence]], [[Discipline]], [[Attachment style]], [[Relationship expectations]], [[Presence]], [[Geluk]], [[Self-awareness]], [[Vulnerability]], [[Gray divorce]], [[Authenticity]], [[Intentional communication]], [[Emotional regulation]], [[Prenuptial agreement]], [[Petnup]]
+[[Emotional regulation]], [[Presence]], [[Gray divorce]], [[Safety]], [[Divorce law]], [[Fear of intimacy]], [[Masculinity]], [[Humility]], [[Attachment style]], [[Commingling]], [[Relationship expectations]], [[Self-awareness]], [[Community property]], [[Slippage]], [[Vulnerability]]

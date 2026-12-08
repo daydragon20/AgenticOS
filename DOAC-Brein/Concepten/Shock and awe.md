@@ -13,4 +13,4 @@ afleveringen: 1
 - Trump dacht Iran te kunnen onthoofden zoals Maduro in Venezuela op 3 januari; hij begreep niet dat Iran anders is. Irak was vlak woestijn en viel in 2 weken, terwijl Iran een berggebied is dat als fort werkt, ondergrondse raketbases verbergt en guerrilla mogelijk maakt. ⚠️ — [[0578 - WW3 Expert This Could Trigger Global Starvation]] `10:24`
 
 ## Verwant
-[[Draft]], [[Shadow fleet]], [[Community resilience]], [[Fertilizer]], [[Hermetic philosophy]], [[Mosaic defense]], [[War of attrition]], [[Bronze Age collapse]], [[Digital currency]], [[Geopolitics]], [[Monroe Doctrine]], [[National Defense Strategy]], [[Choke point]], [[Petrodollar]], [[Plato's cave]]
+[[War of attrition]], [[Game theory]], [[Hermetic philosophy]], [[Community resilience]], [[Shadow fleet]], [[Choke point]], [[Geopolitics]], [[Reserve currency]], [[Draft]], [[Surveillance state]], [[Plato's cave]], [[Empire cycle]], [[National Defense Strategy]], [[Digital currency]], [[Mosaic defense]]

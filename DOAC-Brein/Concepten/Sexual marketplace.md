@@ -17,4 +17,4 @@ afleveringen: 1
 - Een knappe partner geeft een man automatisch status, omdat anderen aannemen dat zij elke man kon krijgen. Bij vrouwen is waarde zichtbaarder (uiterlijk); de waarde van een man is onzichtbaar tenzij hij die laat zien, dus 'onzichtbare' mannen worden niet benaderd. — [[0379 - The Dating Doctor Start Dating Like It's Your Job!, Dating Apps Are Impac]] `1:02:04`
 
 ## Verwant
-[[Attraction]], [[Status]], [[Crisis of disappointment]], [[Non-transactable goods]], [[Loneliness]], [[Vulnerability]], [[Attachment]], [[Functional analysis]], [[Pickup artistry]], [[Novelty]], [[Rejection]], [[Seduction]], [[Pornography addiction]], [[Compromise]], [[Contrarian thinking]]
+[[Attachment]], [[Forgiveness]], [[Cognitive dissonance]], [[Marketing]], [[Crisis of disappointment]], [[Novelty]], [[Loneliness]], [[Masculinity]], [[Attraction]], [[Functional analysis]], [[Foot-in-the-door]], [[Compromise]], [[Addiction]], [[Acceptance]], [[Artificial intelligence]]

@@ -16,4 +16,4 @@ afleveringen: 1
 - Ultrabewerkt voedsel is hyperpalatabel en vraagt weinig kauwen (wit brood, chips lossen op); studies laten zien dat je er ongeveer 25% meer van eet. ⚠️ — [[0549 - The Microbiome Doctor Doctors Were Wrong! The 3 Foods You Should Eat For]] `1:00:28`
 
 ## Verwant
-[[Microplastics]], [[GLP-1 agonists]], [[Social connection]], [[Inflammation]], [[Probiotic]], [[Metabolic health]], [[Gut-brain axis]], [[Short-chain fatty acids]], [[Postbiotic]], [[Plant diversity]], [[Prebiotic]], [[Cold and heat exposure]], [[Time-restricted eating]], [[Fiber]], [[Gut microbiome]]
+[[Time-restricted eating]], [[Metabolic health]], [[Plant diversity]], [[Social connection]], [[Fiber]], [[Parkinson's disease]], [[Fermented food]], [[Cold and heat exposure]], [[GLP-1 agonist]], [[Postbiotics]], [[Inflammation]], [[Short-chain fatty acids]], [[Oral microbiome]], [[Gut-brain axis]], [[Enteric nervous system]]

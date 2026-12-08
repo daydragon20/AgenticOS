@@ -19,4 +19,4 @@ afleveringen: 1
 - **Eerste ontmoeting (meetup) van 30 minuten**: Noem het geen date maar een meetup van 30 minuten → Kies koffie of een wandeling overdag, geen diner en geen alcohol → Houd voorbereiding en kosten laag (geen nieuwe kleren of kapper) → Check twee dingen: minimale fysieke aantrekking en of de ander kritisch luistert → Zijn beide aanwezig? Spreek dan af in een andere omgeving — [[0187 - World’s No.1 Matchmaker How To FIND And KEEP Real Love! Paul Brunson]] `1:34:25`
 
 ## Verwant
-[[Parenting]], [[Decide versus slide]], [[Attention to detail]], [[Boundaries]], [[Listening]], [[Attachment style]], [[Politics]], [[Presence]], [[Patience]], [[Loneliness]], [[Erotic blueprint]], [[Social connection]], [[Compounding effort]], [[Customer avatar]], [[Social comparison]]
+[[Social comparison]], [[Love languages]], [[Pornography]], [[Body language]], [[Resilience]], [[Marriage]], [[Compatibility]], [[Presence]], [[Lagging metrics]], [[Paradox of choice]], [[Customer avatar]], [[Relationships]], [[Listening]], [[Quality time]], [[Planning]]

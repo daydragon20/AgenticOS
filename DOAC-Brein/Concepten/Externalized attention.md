@@ -17,4 +17,4 @@ afleveringen: 1
 - Als je zelf geen innerlijke bron hebt, ga je van buiten halen wat het betekent een man te zijn, en daar zijn de signalen tegenstrijdig (fit, kostwinner, veel seks, één vrouw, toxisch, bevoorrecht). — [[0331 - The Male Psychology Doctor “There Is A Crisis Going On With Men!, “We’ve]] `16:33`
 
 ## Verwant
-[[Meditation]], [[Non-judgmental listening]], [[Meaning]], [[Suicide]], [[Motivation]], [[Loneliness]], [[Motivational interviewing]], [[Anger]], [[Introspection]], [[Pornography addiction]], [[Emotional regulation]], [[Impulse control]], [[Ambivalence]], [[Trauma]], [[Goal setting]]
+[[25% rule]], [[Emotional regulation]], [[Motivation]], [[Introspection]], [[Suicide]], [[Dopamine]], [[ADHD]], [[Loneliness]], [[Enabling]], [[Masculinity]], [[Body dysmorphia]], [[Cognitive distortion]], [[Meditation]], [[Trataka]], [[Acceptance]]

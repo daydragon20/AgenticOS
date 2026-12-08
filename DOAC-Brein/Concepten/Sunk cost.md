@@ -23,4 +23,4 @@ afleveringen: 4
 - In de horeca gaat 95% van de winst naar de huisbaas bij wie slaagt en 102% bij wie faalt; wie een slecht huurcontract heeft hoeft zichzelf niet nog twee jaar te straffen. ⚠️ — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]] `1:12:26`
 
 ## Verwant
-[[Authenticity]], [[Artificial intelligence]], [[Marketing]], [[Legacy]], [[Escalation trap]], [[Horizontal escalation]], [[Strait of Hormuz]], [[Parenting]], [[Consumer perspective]], [[Courage]], [[Talent scouting]], [[Passion]], [[Emotions]], [[Mentorship]], [[Patience]]
+[[Marketing]], [[Artificial intelligence]], [[Legacy]], [[Authenticity]], [[Escalation trap]], [[Strait of Hormuz]], [[Horizontal escalation]], [[Teamwork]], [[Resilience]], [[Workaholism]], [[Intuition]], [[Differentiation]], [[Debt]], [[Work-life balance]], [[Loyalty]]

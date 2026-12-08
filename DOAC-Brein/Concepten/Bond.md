@@ -22,4 +22,4 @@ afleveringen: 2
 - **Voorbeeldportefeuille voor een gewone belegger**: ±60% in brede index van aandelen buiten de VS → 5-10% in edelmetaal → Een beetje vastgoed als dat handig is → Rest in obligaties → Lang vasthouden en niet veel handelen — [[0592 - Billionaire's WARNING I'm SELLING. The Crash Is Already Here!]] `1:00:11`
 
 ## Verwant
-[[Compound interest]], [[Investor psychology]], [[Financial independence]], [[Self-cleansing]], [[Interest rate]], [[Divorce]], [[Volatility]], [[Index fund]], [[Asset allocation]], [[Cap-weighted index]], [[4% rule]], [[Financial advisor]], [[F you money]], [[Mortgage]], [[Tyranny of must-haves]]
+[[Cap-weighted index]], [[Tax-advantaged account]], [[Speculation]], [[Bitcoin]], [[Mortgage]], [[Debt]], [[Investor psychology]], [[Divorce]], [[Opportunity cost]], [[Self-cleansing]], [[Compound interest]], [[Interest rate]], [[Asset allocation]], [[Happiness]], [[F you money]]

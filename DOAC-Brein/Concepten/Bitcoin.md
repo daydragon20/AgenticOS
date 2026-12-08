@@ -60,4 +60,4 @@ afleveringen: 10
 - Kapitaal dat je overal mee naartoe kunt nemen heeft voordeel boven Airbnb/vastgoed (aan een stad gebonden, onderhoud, risico) en afzonderlijke aandelen (angst, veel mislukkingen). — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]] `1:33:12`
 
 ## Verwant
-[[Artificial intelligence]], [[Inflation]], [[Entrepreneurship]], [[Compound interest]], [[Leverage]], [[Time horizon]], [[Diversification]], [[Index fund]], [[Longevity]], [[Career]], [[Asset allocation]], [[Debt]], [[Happiness]], [[Real estate]], [[Mortgage]]
+[[Artificial intelligence]], [[Inflation]], [[Entrepreneurship]], [[Compound interest]], [[Leverage]], [[Time horizon]], [[Diversification]], [[Index fund]], [[Longevity]], [[Debt]], [[Dollar cost averaging]], [[Career]], [[Asset allocation]], [[Happiness]], [[Mortgage]]

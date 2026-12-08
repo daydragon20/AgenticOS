@@ -20,4 +20,4 @@ afleveringen: 1
 - **Negatieve dissociatie**: Maak een observatie over de wereld over een groep die je ongewenst vindt → Laat de ander knikken (hij ziet zichzelf als niet zo) → Voeg een persoonlijke bekentenis toe en vraag hoe hij zo open is → De ander bevestigt zijn zelfbeeld en gedraagt zich daarna consistent — [[0564 - What Hidden Scripts Are Controlling Your Life Right Now]] `22:41`
 
 ## Verwant
-[[Context]], [[Childhood development triangle]], [[Perception]], [[PCP model]], [[Micro-compliance]], [[Novelty]], [[Parasocial relationship]], [[Authenticity]], [[Precommitment]], [[Permission]], [[Maslow's hierarchy of needs]], [[Authority]], [[Identity]], [[Archetype]], [[Time distance problem]]
+[[Precommitment]], [[Cognitive dissonance]], [[Novelty]], [[PCP model]], [[Identity]], [[Micro-compliance]], [[Time distance problem]], [[Maslow's hierarchy of needs]], [[Context]], [[Perception]], [[Childhood development triangle]], [[Parasocial relationship]], [[Frame setting]], [[Permission]], [[Locus of control]]

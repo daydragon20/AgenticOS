@@ -13,4 +13,4 @@ afleveringen: 1
 - Chesky voelde zich als kind anders, gevoelig en een buitenstaander, en ontwierp daarom werelden waarin hij kon passen; hij zocht een thuis. — [[0288 - Airbnb CEO “IT WAS SO DARK WE NEARLY DIED!”. I Was Lonely, Deeply Sad & W]] `04:49`
 
 ## Verwant
-[[Mentorship]], [[Time perspective]], [[Leadership]], [[Work addiction]], [[Loneliness]], [[Purpose]], [[Introspection]], [[Product-market fit]], [[Validation]], [[Word of mouth]], [[Crisis management]], [[Service design]], [[Startup]], [[Hedonic adaptation]], [[Founder mode]]
+[[Word of mouth]], [[Regret]], [[Introspection]], [[Layoff]], [[Loneliness]], [[Creativity]], [[Product-market fit]], [[Hedonic adaptation]], [[Founder mode]], [[Company culture]], [[Belonging]], [[Validation]], [[Crisis management]], [[Leadership]], [[Work addiction]]

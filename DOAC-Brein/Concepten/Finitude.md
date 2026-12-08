@@ -20,4 +20,4 @@ afleveringen: 1
 - Elke beslissing om een uur ergens aan te besteden is een besluit om het niet aan iets anders te besteden. Verlies is ingebouwd in een menselijk leven, maar omdat het onvermijdelijk is, kun je er juist op ontspannen. — [[0125 - How To Finally Stop Procrastinating Oliver Burkeman]] `39:54`
 
 ## Verwant
-[[Passion]], [[Meaning]], [[Efficiency trap]], [[Addiction to speed]], [[Patience]], [[Self-awareness]], [[Journaling]], [[Distraction]], [[Deferred happiness]], [[Discomfort tolerance]], [[Radical incrementalism]], [[Productivity]], [[Positive thinking]], [[Impatience]], [[Self-worth]]
+[[Deferred happiness]], [[Enoughness]], [[Middling priorities]], [[Discomfort tolerance]], [[Addiction to speed]], [[Ambition]], [[Productivity]], [[Fixed mindset]], [[Mortality]], [[Opportunity cost]], [[Procrastination]], [[Patience]], [[Attention]], [[Journaling]], [[Prioritization]]

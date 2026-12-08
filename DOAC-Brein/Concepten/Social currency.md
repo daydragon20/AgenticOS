@@ -15,4 +15,4 @@ afleveringen: 1
 - Het paradox van kleine dingen: een naam, familiedetail of ritueel onthouden voelt klein maar is zo zeldzaam dat het zeer krachtig is. Steven noemt als voorbeeld dat Jimmy Fallon het eindritueel van de podcast onthield. — [[0522 - Oz Pearlman (Mentalist) This Small Mistake Makes People Dislike You! They]] `22:43`
 
 ## Verwant
-[[Accountability]], [[Curiosity gap]], [[Heuristics]], [[Lie detection]], [[Curiosity]], [[Fear of rejection]], [[Vulnerability]], [[Benchmarking]], [[Confidence]], [[Storytelling]], [[Active listening]], [[Goal setting]], [[Memory malleability]], [[Benefit-oriented language]], [[Memory]]
+[[Active listening]], [[Storytelling]], [[Fear of rejection]], [[Confidence]], [[Procrastination]], [[Misdirection]], [[Lie detection]], [[Curiosity gap]], [[Benefit-oriented language]], [[Obsession]], [[Goal setting]], [[Memory]], [[Vulnerability]], [[Persuasion]], [[Benchmarking]]

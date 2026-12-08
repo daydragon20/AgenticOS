@@ -16,4 +16,4 @@ afleveringen: 1
 - Slaappillen, supplementen en cafeine werken niet duurzaam; het brein leert niets en sedatieve slaap is niet hetzelfde als natuurlijke slaapcycli. Ze vindt kort gebruik niet erg, en zou liever niet slapen dan slecht slapen omdat dat de slaapdruk opbouwt. — [[0065 - The Secret To A Good Nights Sleep with Stephanie Romiszewski]] `28:25`
 
 ## Verwant
-[[Fatigue vs sleepiness]], [[REM sleep]], [[Wake time]], [[CBT for insomnia]], [[Sleep debt]], [[Sleep restriction therapy]], [[Sleep opportunity]], [[Melatonin and cortisol]], [[Sleep hygiene]], [[Sleep drive]], [[Anxiety]], [[Insomnia]], [[Lucid dreaming]], [[Routine]], [[Sleep]]
+[[Sleep hygiene]], [[Wake time]], [[Mindset]], [[Melatonin and cortisol]], [[Routine]], [[Sleep drive]], [[Sleep restriction therapy]], [[Fatigue vs sleepiness]], [[Mental health]], [[Anxiety]], [[Sleep tracking]], [[REM sleep]], [[Insomnia]], [[CBT for insomnia]], [[Sleep opportunity]]

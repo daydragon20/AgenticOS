@@ -22,4 +22,4 @@ afleveringen: 2
 - Bij diëten daalt het verbruik met ongeveer 300-400 kcal: 200-300 door minder NEAT plus 50-100 door adaptive thermoreduction (sympathisch zenuwstelsel, mogelijk schildklier). Bij gediagnosticeerde hypothyreoïdie kan rustmetabolisme 7-10% lager zijn, goed voor 100-200 kcal extra, totaal tot 500-600 kcal. — [[0505 - Fat Burning Expert The Real Reason You Can’t Lose Weight! PCOS, Menopause]] `29:11`
 
 ## Verwant
-[[Creatine]], [[NEAT]], [[GLP-1 agonist]], [[Resistance training]], [[Autophagy]], [[Intermittent fasting]], [[Hypertrophy]], [[Ketogenic diet]], [[Visceral fat]], [[Accountability]], [[Discipline]], [[Whey protein]], [[Fitness industry]], [[Motivation]], [[Healthy user bias]]
+[[Hypertrophy]], [[Visceral fat]], [[Intermittent fasting]], [[Creatine]], [[GLP-1 agonist]], [[Calorie deficit]], [[NEAT]], [[Resistance training]], [[Autophagy]], [[Artificial sweetener]], [[Ketogenic diet]], [[Motivation]], [[Sugar addiction]], [[Energy balance]], [[Calorie tracking]]

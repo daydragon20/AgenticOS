@@ -16,4 +16,4 @@ afleveringen: 1
 - Relatietherapie is zinvol als investering in begrip en niet alleen bij ruzie; ze houden regelmatig diners waar ze delen wat de ander niet begrijpt. — [[0417 - Reid Hoffman, LinkedIn Founder It’s Time To Quit Your Job When You Feel T]] `2:43:44`
 
 ## Verwant
-[[Compound interest]], [[Parenting]], [[Career]], [[Meaning]], [[Politics]], [[Critical mass]], [[Pitching]], [[Leadership]], [[Self-awareness]], [[Soft assets]], [[Contrarian bet]], [[Character]], [[Infinite learner]], [[Blitzscaling]], [[Tour of duty]]
+[[Resilience]], [[Hiring]], [[Soft assets]], [[Pivot]], [[Default dead]], [[Work-life balance]], [[Relationships]], [[Culture]], [[Pitching]], [[Product-market fit]], [[Compound interest]], [[General purpose technology]], [[Career]], [[Entrepreneurship]], [[Tour of duty]]

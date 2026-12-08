@@ -28,7 +28,7 @@ concepten:
   - "[[Anabolic steroids]]"
   - "[[Sleep]]"
   - "[[Sleep apnea]]"
-  - "[[Endocrine disruptors]]"
+  - "[[Endocrine disruptor]]"
   - "[[Microplastics]]"
   - "[[Aromatase]]"
   - "[[SHBG]]"
@@ -37,7 +37,7 @@ concepten:
   - "[[Clitoris anatomy]]"
   - "[[C-tactile afferents]]"
   - "[[Flow state]]"
-  - "[[GLP-1 agonists]]"
+  - "[[GLP-1 agonist]]"
   - "[[Communication]]"
   - "[[Loneliness]]"
   - "[[Stress]]"
@@ -78,7 +78,7 @@ Seksuele gezondheid is een weerspiegeling van je algemene gezondheid (bloedvaten
 - Slaaptekort tast hormonen aan: een week van 5 in plaats van 8 uur slaap verlaagt testosteron met 15 procent, zo veel als ongeveer 10 jaar veroudering. `43:17` — [[Sleep]], [[Testosterone]]
 - Lage testosteron geeft vage klachten: vermoeidheid, hersenmist, somberheid, laag verlangen, erectieproblemen, meer vet en minder spier; receptoren zitten overal. `44:18` — [[Testosterone]]
 - Het oplossen van slaapapneu kan testosteron met tot 200 ng/dL verhogen. `44:50` — [[Sleep apnea]], [[Testosterone]]
-- Ftalaten, BPA en PFAS uit plastic en antiaanbaklagen bootsen oestrogeen na en verlagen testosteronproductie; microplastics zijn zelfs in zaadballen en penisweefsel gevonden. Hoeveel effect het heeft is nog onzeker. `45:22` — [[Endocrine disruptors]], [[Microplastics]]
+- Ftalaten, BPA en PFAS uit plastic en antiaanbaklagen bootsen oestrogeen na en verlagen testosteronproductie; microplastics zijn zelfs in zaadballen en penisweefsel gevonden. Hoeveel effect het heeft is nog onzeker. `45:22` — [[Endocrine disruptor]], [[Microplastics]]
 - Het gezelschap telt: wie omgaat met mensen die seks normaal laten wegzakken of negatief over partners praten, neemt dat over; omgang met positieve invloeden verhoogde veilige-seksgedrag met 46 procent in één studie. `47:59` — [[Social influence]]
 - Porngebruik is niet problematisch door de hoeveelheid maar door het gevoel erover: compulsief gebruik om negatieve emoties te ontvluchten, of schuld en schaamte, veroorzaken de meeste disfunctie. Samen kijken hangt samen met meer relatietevredenheid. `50:03` — [[Pornography]]
 - Dagelijks masturberen kan de refractaire periode (op oudere leeftijd soms anderhalve dag) zo vol maken dat je moeite hebt met zaadlozing bij je partner. `52:35` — [[Pornography]]
@@ -89,7 +89,7 @@ Seksuele gezondheid is een weerspiegeling van je algemene gezondheid (bloedvaten
 - UTI na seks komt door het inbrengen van bacteriën door penetratie en de korte urethra, niet doordat de partner iets heeft. `01:03:28` — [[Clitoris anatomy]]
 - Bijna het hele lichaam kan erogeen zijn (nek, tepels, lippen, billen, binnenkant dijen) en ook niet-genitale orgasmen komen voor; vooral voorspel wordt onderbelicht. `01:05:00` — [[Sensate focus]]
 - C-tactiele zenuwvezels reageren op traag strelen (3 cm/s) meer dan snel (18 cm/s) en alleen op menselijke aanraking, niet op een handschoen; in een kleine Londense studie met 19 koppels gaf traag strelen meer opwinding. `01:06:33` ⚠️ *betwist* — [[C-tactile afferents]]
-- Het gemiddelde testosteronniveau daalde van rond 600 (late jaren 90) naar rond 450 (2015), ongeveer 25 procent, door hormoonverstorende stoffen, obesitas, diabetes en ultrabewerkt voedsel. `01:09:06` — [[Testosterone]], [[Aromatase]], [[Endocrine disruptors]]
+- Het gemiddelde testosteronniveau daalde van rond 600 (late jaren 90) naar rond 450 (2015), ongeveer 25 procent, door hormoonverstorende stoffen, obesitas, diabetes en ultrabewerkt voedsel. `01:09:06` — [[Testosterone]], [[Aromatase]], [[Endocrine disruptor]]
 - Een hoger testosteron is niet per se beter: gevoeligheid van receptoren verschilt (CAG-repeats), dus iemand van 500 kan prima zijn terwijl een ander met 900 normaal is; richt je op klachten, niet op een getal. `01:11:10` — [[Androgen receptor sensitivity]], [[Testosterone]]
 - Te hoge testosteron (rond 1800 of meer) verdikt het bloed, kan hartspier verstijven en geeft acne en agressie; zodra receptoren verzadigd zijn helpt meer niet meer voor hersenen, botten of seks, alleen voor spiermassa. `01:12:14` — [[Testosterone]]
 - Testosteron wordt deels omgezet in oestradiol, dat belangrijk is voor de botten; laag testosteron geeft dus ook osteoporose- en breukrisico. `01:14:16` — [[Testosterone]]
@@ -102,7 +102,7 @@ Seksuele gezondheid is een weerspiegeling van je algemene gezondheid (bloedvaten
 - Een penis krimpt niet door leeftijd zelf maar door gebrek aan bloedtoevoer of door een toenemend vetkussen boven het schaambeen dat de penis lijkt te verkorten. `01:31:26` — [[Penis size]], [[Morning erection]]
 - Voor het plezier van een partner heb je geen lange penis nodig: de clitoris is de betrouwbaarste route naar orgasme en kan met mond, vingers of speeltje worden gestimuleerd; volgens Reena komt maar ongeveer 85 procent van de vrouwen niet tot orgasme via penetratie alleen en hebben de meesten directe clitorisstimulatie nodig (zoals genoemd, de formulering in het gesprek is onduidelijk). `01:38:14` ⚠️ *betwist* — [[Clitoris anatomy]], [[Penis size]]
 - Een strakker gevoel tijdens seks komt vaak door een sterkere, goed ontspannende bekkenbodem bij de vrouw, niet doordat ze permanent strakker is. `01:39:48` — [[Pelvic floor]]
-- Gewichtsverlies met GLP-1 (Ozempic) verbetert bloedvaten en lichaamsbeeld en laat de penis door minder vet 'langer' lijken, maar het beloningssysteem kan ook seksueel verlangen dempen; dat is nog niet onderzocht. `01:41:52` ⚠️ *betwist* — [[GLP-1 agonists]], [[Dopamine]]
+- Gewichtsverlies met GLP-1 (Ozempic) verbetert bloedvaten en lichaamsbeeld en laat de penis door minder vet 'langer' lijken, maar het beloningssysteem kan ook seksueel verlangen dempen; dat is nog niet onderzocht. `01:41:52` ⚠️ *betwist* — [[GLP-1 agonist]], [[Dopamine]]
 - Mannen zien seks vaak als hun vorm van intimiteit en stressverlichting, vrouwen als extra taak bij stress; dat verklaart veel misverstanden. `01:46:32` — [[Communication]]
 - Bijna iedereen fantaseert, vaak over vreemden of buiten de relatie; dat zegt niets over gevoelens voor de partner. Onderwerping (vrouwen ca. 60 procent, mannen ca. 20 procent) is een veelvoorkomende fantasie die niet betekent dat men dat echt wil. `01:53:16` ⚠️ *betwist* — [[Communication]]
 
@@ -116,7 +116,7 @@ Seksuele gezondheid is een weerspiegeling van je algemene gezondheid (bloedvaten
 - **Check of je ochtenderecties hebt.** — Teken van gezonde bloedvaten, zenuwen en testosteron; ontbreken wijst op iets dat aandacht verdient. **Hoe:** Let erop of je 's ochtends met erectie wakker wordt; zo niet, ga naar de arts. `32:58` — [[Morning erection]]
 - **Verlaag stress met kleine intimiteitsrituelen en sociale contacten.** — Laat zenuwstelsel en cortisol zakken en geeft veiligheid. **Hoe:** 20 seconden knuffelen, 6 seconden kussen, beweging, praten met mensen (ook de kassier of barista), creatief zijn en verveling toelaten. `41:45` — [[Stress]], [[Parasympathetic nervous system]]
 - **Slaap voldoende en controleer op slaapapneu.** — Vijf uur slaap verlaagt testosteron 15 procent; behandelen van apneu verhoogt het met tot 200 ng/dL. **Hoe:** Meet je halsomtrek: boven 17 inch (man) of 16 inch (vrouw) is verdacht; let op ademstops die een partner meldt. `44:18` — [[Sleep]], [[Sleep apnea]]
-- **Beperk contact met hormoonverstorende plastics zonder er stress van te krijgen.** — Ftalaten, BPA en PFAS verlagen testosteron; stress zelf helpt ook niet. **Hoe:** Drink uit metaal of glas; laat plastic flessen niet warm worden; zet afhaaleten op een bord voor het opwarmen, bewaar eten in glas of metaal; stof vaak weg; draag meer katoen; kies keramische pannen. `45:22` — [[Endocrine disruptors]], [[Microplastics]]
+- **Beperk contact met hormoonverstorende plastics zonder er stress van te krijgen.** — Ftalaten, BPA en PFAS verlagen testosteron; stress zelf helpt ook niet. **Hoe:** Drink uit metaal of glas; laat plastic flessen niet warm worden; zet afhaaleten op een bord voor het opwarmen, bewaar eten in glas of metaal; stof vaak weg; draag meer katoen; kies keramische pannen. `45:22` — [[Endocrine disruptor]], [[Microplastics]]
 - **Kies vrienden die seks en relatie een prioriteit vinden.** — Normen van je omgeving werken aanstekelijk. **Hoe:** Let op hoe je omgeving over partner en intimiteit praat en zoek mensen die hun partner waarderen. `47:59` — [[Social influence]]
 - **Onderzoek je relatie tot porno als je er compulsief of schuldig mee omgaat.** — Het gevoel erbij bepaalt de schade, niet de hoeveelheid. **Hoe:** Vraag waarom je kijkt, vervang het door sport of wandelen, of werk aan de schuldgevoelens; diversifieer solo-seks of neem een pauze als je gewend raakt aan één stimulus. `51:04` — [[Pornography]]
 - **Praat met je partner over wat je fijn vindt en leer anatomie.** — Niemand is gedachtenlezer; vertrouwen komt uit kennis en nieuwsgierigheid. **Hoe:** Leer waar de clitoris zit en hoe vrouwen opgewonden raken; vraag in plaats van gokken; probeer een speeltje voor nieuwigheid. `55:08` — [[Communication]], [[Clitoris anatomy]]
@@ -125,7 +125,7 @@ Seksuele gezondheid is een weerspiegeling van je algemene gezondheid (bloedvaten
 - **Laat je testosteron en klachten samen beoordelen voor je therapie overweegt.** — Therapie is alleen zinvol bij lage waarden mét klachten. **Hoe:** Check totaal testosteron en SHBG (en indien nodig vrij testosteron), schildklier en prolactine; probeer eerst slaap, krachttraining en vermijden van chemicaliën. *(niet voor: Mannen die kinderen willen: therapie vermindert vruchtbaarheid (70 procent infertiel na circa 18 maanden, spermadaling al na 10 weken).)* `01:15:18` — [[Testosterone replacement therapy]], [[SHBG]]
 - **Laat je zaad testen.** — Het is een biomarker voor algemene gezondheid en sterfterisico. **Hoe:** Vraag een semenanalyse aan. `01:25:05` — [[Testosterone]]
 - **Gebruik geen operaties of jelqing om je penis te verlengen; overweeg alleen een tractieapparaat.** — Tractie gaf ongeveer 2 cm in onderzoek en kan Peyronie-kromming verbeteren; operaties geven veel complicaties en jelqing geeft microscheurtjes. **Hoe:** Tractie ongeveer 30 minuten, 2 keer per dag, 3-6 maanden, milde spanning; kost 100-500 dollar. *(niet voor: Jelqing (okay-handgreep) en drank zoals waterstofperoxide.)* `01:31:58` — [[Penis size]]
-- **Lees je dosis bij als je op een GLP-1-middel minder zin krijgt.** — Het beloningssysteem kan ook seksueel verlangen dempen. **Hoe:** Bespreek met je arts of de dosis te hoog is. `01:43:28` — [[GLP-1 agonists]]
+- **Lees je dosis bij als je op een GLP-1-middel minder zin krijgt.** — Het beloningssysteem kan ook seksueel verlangen dempen. **Hoe:** Bespreek met je arts of de dosis te hoog is. `01:43:28` — [[GLP-1 agonist]]
 - **Bespreek seks op een rustig moment en begin positief.** — Reacties gaan meestal over hoe de ander zich voelt, niet over jou. **Hoe:** Niet in de slaapkamer of vlak voor/na seks; liefst tijdens een wandeling of in de auto (zij aan zij); begin met iets waardeerds, plan een tijdstip, wees nieuwsgierig en laat de ander niet overvallen. `01:46:02` — [[Communication]]
 - **Bouw dagelijks intimiteit op.** — Seks wordt dan iets om naar uit te kijken en geen haastklus. **Hoe:** Lieve berichten, knuffel, rug aaien, compliment; deel video's of deze podcast om uit te leggen waarom het ertoe doet. `01:48:08` — [[Communication]], [[Responsive desire]]
 - **Schrijf fantasieën privé op en deel er desgewenst één.** — Veilig verkennen; een fantasie zegt niets over gevoelens voor je partner. **Hoe:** Beide partners schrijven apart; deel later een fantasie of een die je wilt proberen. `01:53:48` — [[Communication]]
@@ -251,7 +251,7 @@ Seksuele gezondheid is een weerspiegeling van je algemene gezondheid (bloedvaten
 - The Hard Truth: Everything Men Need to Know About Good Health, Great Sex, and Long Life - Reena Malik
 
 ## Concepten
-[[Erectile dysfunction]], [[Performance anxiety]], [[Sensate focus]], [[Parasympathetic nervous system]], [[Responsive desire]], [[Four pillars of sexual health]], [[Mediterranean diet]], [[Fiber]], [[Cardiovascular exercise]], [[Resistance training]], [[Sarcopenia]], [[Pelvic floor]], [[Kegel exercises]], [[Morning erection]], [[Testosterone]], [[Testosterone replacement therapy]], [[Anabolic steroids]], [[Sleep]], [[Sleep apnea]], [[Endocrine disruptors]], [[Microplastics]], [[Aromatase]], [[SHBG]], [[Androgen receptor sensitivity]], [[Pornography]], [[Clitoris anatomy]], [[C-tactile afferents]], [[Flow state]], [[GLP-1 agonists]], [[Communication]], [[Loneliness]], [[Stress]], [[Dopamine]], [[Social influence]], [[Penis size]]
+[[Erectile dysfunction]], [[Performance anxiety]], [[Sensate focus]], [[Parasympathetic nervous system]], [[Responsive desire]], [[Four pillars of sexual health]], [[Mediterranean diet]], [[Fiber]], [[Cardiovascular exercise]], [[Resistance training]], [[Sarcopenia]], [[Pelvic floor]], [[Kegel exercises]], [[Morning erection]], [[Testosterone]], [[Testosterone replacement therapy]], [[Anabolic steroids]], [[Sleep]], [[Sleep apnea]], [[Endocrine disruptor]], [[Microplastics]], [[Aromatase]], [[SHBG]], [[Androgen receptor sensitivity]], [[Pornography]], [[Clitoris anatomy]], [[C-tactile afferents]], [[Flow state]], [[GLP-1 agonist]], [[Communication]], [[Loneliness]], [[Stress]], [[Dopamine]], [[Social influence]], [[Penis size]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Slaap als eerste prioriteit]] *(22 afl.)*

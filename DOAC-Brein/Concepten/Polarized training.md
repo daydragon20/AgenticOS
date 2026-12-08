@@ -25,4 +25,4 @@ afleveringen: 2
 - **Weekplan met laagdrempelige gedragingen**: 2-4 dagen progressief zwaar tillen (zware gewichten, weinig herhalingen, één samengestelde oefening plus aanvullende). → Op andere dagen laag-intensief bewegen. → Een paar dagen per week sprintintervallen. → Eventueel eens per week een 4x4 voor VO2 max. → Bouw het gedrag gefaseerd op. — [[0523 - Longevity Debate The Truth About Weight Loss, Muscle, and Creatine!]] `1:11:41`
 
 ## Verwant
-[[Insulin resistance]], [[Time-restricted eating]], [[Intermittent fasting]], [[Sleep]], [[Circadian rhythm]], [[Circadian disruption]], [[Melatonin]], [[Discipline equation]], [[Intimacy]], [[Sleep debt]], [[Motivation]], [[Zone 2 training]], [[Parasympathetic nervous system]], [[Leadership]], [[Non-neutrality]]
+[[Time-restricted eating]], [[Intermittent fasting]], [[Insulin resistance]], [[Sleep]], [[Circadian rhythm]], [[Motivation]], [[Longevity]], [[Executive function]], [[Growth mindset]], [[Physiological sigh]], [[Psychological safety]], [[Chronotype]], [[Intimacy]], [[Dopamine]], [[Discipline equation]]

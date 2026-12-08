@@ -20,4 +20,4 @@ afleveringen: 1
 - Hij offerde 2022-voorbereiding deels op voor 2021 (grootste regelwijziging in 40 jaar) en nam een trage start in 2022 op de koop toe; het team had toch een concurrerende auto. — [[0186 - Christian Horner The Truth Behind Red Bull Racing's Success!]] `54:29`
 
 ## Verwant
-[[Attention to detail]], [[Delegation]], [[Stress]], [[Motivation]], [[Adaptability]], [[Youth in leadership]], [[Leadership]], [[Innovation]], [[Breathing]], [[Blame culture]], [[Work-life balance]], [[Team culture]], [[Comfort zone]], [[Complacency]], [[Visualization]]
+[[Motivation]], [[Pressure management]], [[Resilience]], [[Visualization]], [[Breathing]], [[Work-life balance]], [[Philanthropy]], [[Team culture]], [[Adaptability]], [[Anxiety]], [[Locus of control]], [[Continuous improvement]], [[Recruitment]], [[Comfort zone]], [[Youth in leadership]]

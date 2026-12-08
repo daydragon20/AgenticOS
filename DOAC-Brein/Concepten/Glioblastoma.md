@@ -19,4 +19,4 @@ afleveringen: 1
 - **Metabole therapie bij hersentumor (volgens de gast)**: Eerst metabole therapie: GKI laag houden en tumor laten krimpen → Chirurg verwijdert zoveel mogelijk (debulking) → Terug naar metabole staat om terugkeer te remmen → Eventueel glutaminedoelwit-medicijnen en lage-dosis chemo of bestraling, aangepast aan de situatie — [[0391 - The Cancer Doctor This Common Food Is Making Cancer Worse!]] `47:12`
 
 ## Verwant
-[[Paradigm shift]], [[Caloric restriction]], [[Reactive oxygen species]], [[Microplastics]], [[Stress]], [[Overall survival]], [[Fermentation]], [[Glutamine]], [[Fasting]], [[Progression-free survival]], [[Mitochondria]], [[Hyperbaric oxygen therapy]], [[Exercise]], [[Cancer]], [[Ketosis]]
+[[Paradigm shift]], [[Metabolic therapy]], [[Evolutionary mismatch]], [[Warburg effect]], [[Somatic mutation theory]], [[Caloric restriction]], [[Progression-free survival]], [[Exercise]], [[Mitochondria]], [[Obesity]], [[Overall survival]], [[Fasting]], [[Ketosis]], [[Cancer]], [[Hyperbaric oxygen therapy]]

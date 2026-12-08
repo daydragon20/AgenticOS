@@ -23,4 +23,4 @@ afleveringen: 3
 - Mensen kunnen denken over zaken gescheiden door ruimte en tijd en plannen voor onbeleefde behoeften; chimpansees en andere dieren kunnen dat niet. Bij dieren is opslaan van voedsel ingebouwd gedrag, geen planning. ⚠️ — [[0440 - Behavioural Psychologist We're Not Having Enough Sex! Fat Makes You Attra]] `1:21:54`
 
 ## Verwant
-[[Loneliness]], [[Marriage]], [[Dating apps]], [[Masculinity]], [[Social connection]], [[Sexual selection]], [[Happiness]], [[Men's sheds]], [[Need to be needed]], [[Male friendship]], [[Role models]], [[Exit power]], [[Couples therapy]], [[Overlapping distribution]], [[Male suicide]]
+[[Marriage]], [[Loneliness]], [[Masculinity]], [[Dating apps]], [[Social connection]], [[Sexual selection]], [[Happiness]], [[Role model]], [[Male suicide]], [[Fatherhood]], [[Men's sheds]], [[Mature masculinity]], [[Toxic masculinity]], [[Provider role]], [[Education]]

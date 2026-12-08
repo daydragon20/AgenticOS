@@ -40,4 +40,4 @@ afleveringen: 5
 - Een tienjarige studie bij één patiënt met type 1 (zes jaar standaard ADA-dieet, daarna keto vanaf 2013) liet met DEXA en gecontroleerde calorieën zien dat LDL bijna verdubbelde, maar glucose normaal bleef, insuline met ruim 40% daalde en de cardiovasculaire gezondheid beter was dan gemiddeld, ook beter dan bij mensen zonder type 1. ⚠️ — [[0509 - The Diabetes Doctor 80% Of Adults Are Heading For Chronic Disease! Keto’s]] `35:21`
 
 ## Verwant
-[[Sleep]], [[Exercise]], [[Insulin resistance]], [[Green tea]], [[Pregnancy]], [[Chronic inflammation]], [[Alzheimer's disease]], [[Erectile dysfunction]], [[Fertility]], [[Dopamine]], [[Obesity]], [[Exogenous ketones]], [[Cancer]], [[Cognition]], [[Vitamin D]]
+[[Sleep]], [[Exercise]], [[Insulin resistance]], [[Chronic inflammation]], [[Alzheimer's disease]], [[Fertility]], [[Erectile dysfunction]], [[Pregnancy]], [[Probiotic]], [[Green tea]], [[Dopamine]], [[Obesity]], [[Vitamin D]], [[Inflammation]], [[Muscle mass]]

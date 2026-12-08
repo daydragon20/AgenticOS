@@ -13,4 +13,4 @@ afleveringen: 1
 - Er is een optimale trouwleeftijd rond 25-30: onder 20 is het risico hoog; na ongeveer 32 stijgt de scheidingskans per jaar met 5%. Redenen: rigiditeit, negatieve ervaringen en bagage; 'je straft je huidige partner voor een misdaad die hij niet beging'. — [[0332 - The Relationship Therapist This Statistically Is The Best Age To Get Marr]] `01:00:35`
 
 ## Verwant
-[[Menopause]], [[Relationship expectations]], [[Rumination]], [[Flexibility]], [[Loneliness]], [[Vitality]], [[Gender roles]], [[Vulnerability]], [[Repetition compulsion]], [[Defense mechanism]], [[Heartbreak]], [[Satisficer vs maximizer]], [[Dating apps]], [[Social media]], [[Self-worth]]
+[[Regret]], [[Paradox of choice]], [[Repetition compulsion]], [[Loneliness]], [[Gender roles]], [[Emotional generosity]], [[Flexibility]], [[Dreams]], [[Relationship expectations]], [[Vitality]], [[Equality in relationships]], [[Vulnerability]], [[Social media]], [[Heartbreak]], [[Self-compassion]]

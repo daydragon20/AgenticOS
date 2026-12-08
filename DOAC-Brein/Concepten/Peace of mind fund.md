@@ -19,4 +19,4 @@ afleveringen: 1
 - **Stappenplan voor financiële volgorde**: Stap 1: rustfonds van 1 maand kernkosten → Stap 2: schulden boven ~8% rente aflossen, hoogste eerst → Stap 3: noodfonds van 3 (single, vast inkomen) of 6 maanden (gezin, hypotheek, wisselend inkomen) → Stap 4: beleggen via werkgeverspensioen tot de match, daarna ISA of Roth IRA, in indexfondsen en target date funds — [[0495 - Finance Expert The Truth About Buying a House and How Her 652015 Rule Bui]] `09:14`
 
 ## Verwant
-[[Compound interest]], [[Hedonic treadmill]], [[Debt repayment]], [[Behavioral finance]], [[Passive income]], [[Joint finances]], [[Index fund]], [[Emergency fund]], [[Target date fund]], [[Credit score]], [[652015 rule]], [[Money mindset]], [[Ostrich effect]], [[Artificial intelligence]], [[Identity]]
+[[Renting vs buying]], [[Tax-advantaged account]], [[Diminishing returns]], [[Money mindset]], [[Opportunity cost]], [[Decision reversibility]], [[Compound interest]], [[Identity]], [[Behavioral finance]], [[Passive income]], [[Artificial intelligence]], [[Income growth]], [[Ostrich effect]], [[Target date fund]], [[Joint finances]]

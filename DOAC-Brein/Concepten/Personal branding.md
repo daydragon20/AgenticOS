@@ -71,4 +71,4 @@ afleveringen: 12
 - **Profiel of datingfoto's samenstellen**: Bepaal wie je zoekt. → Kies foto's met activiteiten, plekken en props die die persoon aanspreken. → Toon warme en competente lichaamstaal: oprechte glimlach, symmetrische mond, oorlel ver van schouder. → Laat bewust ook 'allergieën' toe voor wie niet past. — [[0414 - The Body Language Expert Stop Using This, It’s Making People Dislike You,]] `1:57:34`
 
 ## Verwant
-[[Happiness]], [[Entrepreneurship]], [[Resilience]], [[Anxiety]], [[Failure]], [[Relationships]], [[Depression]], [[Authenticity]], [[Focus]], [[Mental health]], [[Communication]], [[Regret]], [[Privacy]], [[Imposter syndrome]], [[Sleep]]
+[[Entrepreneurship]], [[Happiness]], [[Resilience]], [[Anxiety]], [[Relationships]], [[Failure]], [[Depression]], [[Regret]], [[Habit]], [[Mental health]], [[Communication]], [[Authenticity]], [[Focus]], [[Privacy]], [[Imposter syndrome]]

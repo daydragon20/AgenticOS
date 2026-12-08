@@ -18,4 +18,4 @@ afleveringen: 1
 - Andere experimenten: Microsoft Japan zag productiviteit met 40% stijgen met een vierdaagse week; Toyota in Göteborg kreeg met een zesurige dag 114% meer productie in zes uur dan in acht en de winst steeg 25%. Pfeffer: een uitgeruste sportploeg presteert ook beter. ⚠️ — [[0114 - How To Fix Your Focus & Stop Procrastinating Johann Hari]] `51:46`
 
 ## Verwant
-[[Screen inferiority]], [[Attention crisis]], [[Task switching]], [[Business model]], [[Negativity bias]], [[Anger]], [[Surveillance capitalism]], [[Collective action]], [[Reading]], [[Flow state]], [[Mindfulness]], [[Attention economy]], [[Nutrition]], [[Social media]], [[Algorithm]]
+[[Attention economy]], [[Precommitment]], [[Creativity]], [[Play]], [[Exercise]], [[Mindfulness]], [[Local sleep]], [[Flow state]], [[Surveillance capitalism]], [[Attention]], [[Negativity bias]], [[Anger]], [[Attention crisis]], [[Reading]], [[Nutrition]]

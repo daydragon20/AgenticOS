@@ -70,4 +70,4 @@ afleveringen: 10
 - We reflecteren te weinig over de diepe regels van onze samenleving (meritocratie, vrije meningsuiting); stel je voor dat de enige weg vooruit een neef in de regerende partij is. Dat inbeeldingsvermogen helpt begrijpen wat we willen vermijden. — [[0579 - Pulitzer Prize Historian You Won't Notice Until It's Too Late!]] `1:40:37`
 
 ## Verwant
-[[Happiness]], [[Social media]], [[Parenting]], [[Resilience]], [[Masculinity]], [[Career]], [[Meaning]], [[Self-awareness]], [[Purpose]], [[Anxiety]], [[Cancel culture]], [[Echo chamber]], [[Grief]], [[Communication]], [[Loneliness]]
+[[Happiness]], [[Social media]], [[Resilience]], [[Parenting]], [[Masculinity]], [[Career]], [[Self-awareness]], [[Anxiety]], [[Purpose]], [[Meaning]], [[Echo chamber]], [[Cancel culture]], [[Grief]], [[Creativity]], [[Communication]]

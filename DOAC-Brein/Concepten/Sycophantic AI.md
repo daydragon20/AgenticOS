@@ -17,4 +17,4 @@ afleveringen: 1
 - Een relatie met een AI-robot die alles bevestigt is als cocaïne: het stimuleert het genotscentrum zonder succes; struggle doet ertoe en lijden moet je niet proberen weg te nemen. — [[0376 - The Professor Banned From Speaking Out We Need To Start Preparing! The Te]] `2:33:51`
 
 ## Verwant
-[[Parenting]], [[Insider information]], [[AI alignment]], [[Solar storm]], [[Collective intelligence]], [[Confirmation bias]], [[Existential risk]], [[Seed oil]], [[Adaptive landscape]], [[Vitamin D]], [[Nuclear safety]], [[Universal basic income]], [[Mating strategy]], [[Artificial intelligence]], [[Power grid resilience]]
+[[Pornography]], [[Seed oil]], [[Nuclear safety]], [[Evolutionary mismatch]], [[Power grid resilience]], [[Diminishing returns]], [[Universal basic income]], [[Cartesian crisis]], [[Neuralink]], [[Repurposed drugs]], [[Vitamin D]], [[Institutional trust]], [[Generalist skills]], [[Artificial intelligence]], [[Gain-of-function research]]

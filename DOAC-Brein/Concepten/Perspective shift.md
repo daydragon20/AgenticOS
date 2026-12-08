@@ -18,4 +18,4 @@ afleveringen: 1
 - Niet de baan of relatie is het probleem maar hoe je ernaar kijkt; als je alleen je omgeving verandert ben je op de volgende plek ook ontevreden. Zoek welke perspectiefverschuiving de situatie je probeert te geven. — [[0119 - Jay Shetty The 3 Simple Things A Happy Life Needs]] `58:56`
 
 ## Verwant
-[[Accountability]], [[Meditation]], [[Stress]], [[Public speaking]], [[Self-awareness]], [[Loneliness]], [[Purpose]], [[Validation]], [[Purposeful life]], [[Flow state]], [[Visualization]], [[Behavior change]], [[Solitude]], [[Middle path]], [[Happiness]]
+[[Solitude]], [[Visualization]], [[Fear]], [[Deliberate practice]], [[Breathwork]], [[Relationships]], [[Mindset]], [[Loneliness]], [[Flow state]], [[Purposeful life]], [[Meditation]], [[Self-awareness]], [[Public speaking]], [[Happiness]], [[Validation]]

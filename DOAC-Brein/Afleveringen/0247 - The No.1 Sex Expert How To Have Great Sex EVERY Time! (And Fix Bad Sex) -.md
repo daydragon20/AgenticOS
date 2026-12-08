@@ -78,7 +78,7 @@ Goede seks in een langdurige relatie ontstaat niet vanzelf: de hormonen van het 
 - Bij oudere stellen lost Viagra het probleem van de man op maar niet de pijnlijke atrofische vagina van de vrouw, wat tot frustratie of ontrouw kan leiden. `01:09:24` — [[Menopause]]
 - Midden in het leven is overspel vaker: dan zijn er keuzemogelijkheden, reizen, geld, verveling en vanzelfsprekendheid; het gaat om gelegenheid, verleiding en moraal, niet om liefde. `01:10:25` — [[Infidelity]]
 - Het stereotype dat mannen een hogere seksdrive hebben en dat monogamie voor hen moeilijker is, klopt volgens Cox niet: vrouwen hebben een ander soort verlangen, en bij heteroseks is er altijd een vrouw betrokken. `01:11:27` ⚠️ *betwist* — [[Sex drive]], [[Monogamy]]
-- De gelukkigste groepen zijn alleenstaande vrouwen en getrouwde mannen, volgens Cox omdat getrouwde vrouwen veel taken op zich nemen. `01:11:58` ⚠️ *betwist* — [[Relationship]]
+- De gelukkigste groepen zijn alleenstaande vrouwen en getrouwde mannen, volgens Cox omdat getrouwde vrouwen veel taken op zich nemen. `01:11:58` ⚠️ *betwist* — [[Relationships]]
 - Kinderen verbeteren de liefde maar zijn slecht voor seks; verwacht ongeveer vijf jaar een achterbankrol, en verwacht niet dat kinderen een wankele relatie redden. `01:12:30` — [[Parenting]], [[Sex drive]]
 - Na de menopauze bepaalde vooral de houding tegenover seks hoe goed de seks bleef, niet de menopauze zelf: wie van seks hield, vond oplossingen. `01:19:10` — [[Menopause]], [[Sexual confidence]]
 - Voor veel menopauzeklachten bestaan oplossingen (vaginale vochtinbrenger, oestrogeenpessarium); Engelsen en anderen accepteren ongemak te vaak, en wie niets doet, krijgt geen zin meer in seks. `01:18:40` — [[Menopause]]

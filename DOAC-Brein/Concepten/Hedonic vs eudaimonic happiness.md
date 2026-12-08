@@ -19,4 +19,4 @@ afleveringen: 1
 - **Een leven in een dag**: Spendeer een paar minuten aan kindertijd: spel of plezier om het plezier. → Spendeer tijd aan werk dat het gevoel geeft dat je moeilijke dingen aankunt. → Neem een paar minuten eenzaamheid. → Wees in gemeenschap met anderen. → Reflecteer 's avonds op je dag voor het slapen. — [[0555 - Are Short-Form Videos Destroying Your Brain The Science Behind Digital Ad]] `2:09:16`
 
 ## Verwant
-[[Sycophancy]], [[Parenting]], [[Precautionary principle]], [[Gewoonten]], [[Variable ratio reinforcement]], [[Self-awareness]], [[Loneliness]], [[Self-control]], [[Brain drain]], [[Executive function]], [[Collective action problem]], [[Trauma]], [[Enshittification]], [[Amygdala]], [[Attention economy]]
+[[Enshittification]], [[Slaap]], [[Attention economy]], [[AI companions]], [[Collective action problem]], [[Executive function]], [[Dopamine]], [[ADHD]], [[Loneliness]], [[Echo chamber of one]], [[Self-control]], [[Prefrontal cortex]], [[Brain drain]], [[Gewoonten]], [[Attachment system]]

@@ -15,4 +15,4 @@ afleveringen: 1
 - Ketose-achtige effecten zouden mogelijk ook via systemische ontstekingsremming met elektriciteit te bereiken zijn, wat de slechte therapietrouw bij het ketogeen dieet kan omzeilen; Ferriss investeerde in bedrijven hierin. ⚠️ — [[0528 - Tim Ferriss 4 Science-Backed Tools That Rewired Decades of Childhood Trau]] `55:58`
 
 ## Verwant
-[[Self-transcendence]], [[Compartmentalization]], [[Internal Family Systems]], [[Meta-learning]], [[MDMA-assisted psychotherapy]], [[Vagus nerve stimulation]], [[Social connection]], [[Compounding]], [[Metabolic psychiatry]], [[Gut-brain axis]], [[Childhood trauma]], [[Suicide prevention]], [[Fasting]], [[Ketones]], [[Energie boven passie]]
+[[Compounding]], [[Compartmentalization]], [[Accelerated TMS]], [[Major depressive disorder]], [[Paradox of choice]], [[Meta-learning]], [[Mini-retirement]], [[Childhood trauma]], [[Variable reward]], [[Energie boven passie]], [[Social connection]], [[Pareto principle]], [[Self-transcendence]], [[Suicide prevention]], [[Fasting]]

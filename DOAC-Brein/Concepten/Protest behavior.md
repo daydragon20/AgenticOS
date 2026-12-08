@@ -19,4 +19,4 @@ afleveringen: 1
 - **Angstig-gehecht triggerprotocol**: Merk de trigger op (bijvoorbeeld geen reactie op je bericht). → Herken je spiraalgedachten (hij is niet geïnteresseerd, hij heeft iemand anders). → Leid jezelf af: ga wandelen, film kijken, telefoon weg. → Stuur je boodschap naar een vriend in plaats van naar de crush. → Zoek disconfirming evidence: noem andere redenen waarom hij niet reageert. → Vermijd protestgedrag (tien appjes, boze voicemail, dichtklappen). — [[0293 - The Love Expert Why Women Are Addicted To Fk Boys & Why You Should Have A]] `39:20`
 
 ## Verwant
-[[Intimacy]], [[Attachment style]], [[Relationshopping]], [[Psychologie]], [[Ick]], [[Negativity bias]], [[Post-date eight]], [[Dating environment]], [[Vulnerability]], [[Distraction]], [[Storytelling]], [[Authenticity]], [[Flooding]], [[Slow burn]], [[Decide, don't slide]]
+[[Storytelling]], [[Digital body language]], [[Hesitator]], [[Intimacy]], [[Dopamine]], [[Secure attachment]], [[Mindset]], [[Pet peeve vs deal breaker]], [[Dating environment]], [[Hedonic adaptation]], [[Deactivating strategies]], [[Slow burn]], [[Decide, don't slide]], [[Attachment style]], [[Negativity bias]]

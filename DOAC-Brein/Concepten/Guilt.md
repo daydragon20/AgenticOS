@@ -33,4 +33,4 @@ afleveringen: 7
 - Aanpak voor zijn zoon: het offer niet ontkennen, maar contextualiseren en de voordelen benoemen; na ongeveer een jaar zei zijn zoon dat het eigenlijk wel goed is. Het schuldgevoel zette Vance aan tot bewuste keuzes (school, afgeschermde gemeenschap). — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `1:17:11`
 
 ## Verwant
-[[Therapy]], [[Addiction]], [[Authenticity]], [[Self-awareness]], [[Parenting]], [[Attachment]], [[Resilience]], [[Grief]], [[Self-worth]], [[Childhood trauma]], [[Motivation]], [[Hedonic adaptation]], [[Vulnerability]], [[Trauma]], [[Anxiety]]
+[[Therapy]], [[Addiction]], [[Parenting]], [[Authenticity]], [[Resilience]], [[Grief]], [[Self-awareness]], [[Attachment]], [[Self-worth]], [[Childhood trauma]], [[Boundaries]], [[Leadership]], [[Alcohol]], [[Motivation]], [[Emotional suppression]]

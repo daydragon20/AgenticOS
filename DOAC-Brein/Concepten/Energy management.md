@@ -31,4 +31,4 @@ afleveringen: 3
 - **Dagplanning op energie en controle**: Deel de dag op in 24 uurblokken → Markeer welke uren je meeste energie hebben → Markeer welke uren je het meest onder controle hebt → Plaats je belangrijkste nieuwe gewoonte daar — [[0536 - Discipline Expert The Habit That Will Make Or Break Your Entire 2026! Jam]] `1:46:16`
 
 ## Verwant
-[[Meditation]], [[Relevance]], [[Chip on the shoulder]], [[Disruption]], [[Self-love]], [[Purpose]], [[Authenticity]], [[Compromise]], [[Cancel culture]], [[Commitment]], [[Foundation]], [[Anxiety]], [[Empathy]], [[Nervous system]], [[Identity]]
+[[Relationships]], [[Enoughness]], [[Forgiveness]], [[Intuition]], [[Breathwork]], [[Commitment]], [[Proving yourself]], [[Labels]], [[Relevance]], [[Panic attack]], [[Disruption]], [[Identity]], [[Criticism]], [[Obsessive personality]], [[Meditation]]

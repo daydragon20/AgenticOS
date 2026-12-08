@@ -109,4 +109,4 @@ afleveringen: 20
 - **Uitstelstoring oplossen**: Bepaal de ene grote taak van vandaag → Definieer de volgende fysieke actie → Weet je niet hoe: zoek hulp (tool, expert, vriend) → Vier de kleine stap als overwinning — [[0541 - Chris Williamson If You Don't Fix This Now, 2026 Is Already Over!]] `52:20`
 
 ## Verwant
-[[Purpose]], [[Authenticity]], [[Decision making]], [[Social media]], [[Creativity]], [[Sleep]], [[Perspective]], [[Resilience]], [[Communication]], [[Regret]], [[Perfectionism]], [[Imposter syndrome]], [[Leadership]], [[Burnout]], [[Relationships]]
+[[Imposter syndrome]], [[Relationships]], [[Habit]], [[Decision making]], [[Social media]], [[Purpose]], [[Authenticity]], [[Creativity]], [[Sleep]], [[Resilience]], [[Regret]], [[Perspective]], [[Communication]], [[Perfectionism]], [[Emotional regulation]]

@@ -19,4 +19,4 @@ afleveringen: 1
 - **Model-Mimic-Master-Multiply**: Model: leg vast wat nu werkt. → Mimic: de medewerker doet het na. → Master: hij beheerst het en mag tweaks toevoegen. → Multiply: breid de rol uit of zet er iemand onder. — [[0527 - The Woman Who Makes Millionaires Only 1% of People Do This! The PPF Frame]] `55:40`
 
 ## Verwant
-[[Skill acquisition]], [[Delegation]], [[Escapism]], [[Respect versus liking]], [[Leadership]], [[Vision-Commitment-Execution]], [[Passive income]], [[Burnout]], [[Founder bottleneck]], [[Calendar]], [[Tell-Show-Let-Coach]], [[Growth market]], [[Women's wealth transfer]], [[Goal setting]], [[Stats]]
+[[Stats]], [[Hiring]], [[Calendar]], [[Founder bottleneck]], [[Respect versus liking]], [[Escapism]], [[Financial literacy]], [[Be-do-have]], [[Passive income]], [[Artificial intelligence]], [[Burnout]], [[Vision-Commitment-Execution]], [[Goal setting]], [[Skill acquisition]], [[Core values]]

@@ -27,7 +27,7 @@ concepten:
   - "[[Transition to parenthood]]"
   - "[[Neuroplasticity]]"
   - "[[Paradox of choice]]"
-  - "[[Dating app]]"
+  - "[[Dating apps]]"
   - "[[ADHD]]"
   - "[[Autism]]"
   - "[[Masking]]"
@@ -62,8 +62,8 @@ Liefde is volgens Machin de kern van het mens-zijn en de grootste voorspeller va
 - Bij aantrekking vuren de nucleus accumbens en oxytocine en dopamine: oxytocine dempt de amygdala (minder angst, meer vertrouwen), dopamine motiveert om actie te ondernemen; samen maken ze het brein plastisch. `20:38` — [[Oxytocin]], [[Dopamine]], [[Amygdala]]
 - Bij menselijke liefde werken het onbewuste striatum en de bewuste prefrontale cortex samen, plus empathie- en mentalizing-gebieden achteraan het brein (inschatten van intenties, ook om bedriegers te spotten). `24:14` — [[Mentalizing]], [[Prefrontal cortex]]
 - Wat telt voor langdurige compatibiliteit zijn persoonlijkheid en waarden; vriendelijkheid is wat mensen in een langetermijnpartner willen. Het brein is volgens Machin het sexyste orgaan. `25:47` — [[Attraction]], [[Kindness]]
-- De 'ick' is een recente, door sociale media aangejaagde trend. Online dating geeft weinig sensorische informatie, waardoor mensen obsessief focussen op irrelevante details zoals dozen op een kast. Datingapps zijn 'introductie-apps' en geen echte dates. `28:24` — [[Dating app]], [[Ick]]
-- Wie op 100 dates per jaar niemand vindt, heeft last van lage kosten per date, het ontbreken van een natuurlijke voorfilter (die het brein in een ruimte wel doet) en het paradox of choice. Investering verhoogt waardering: wat je meer kost, waardeer je meer. `29:56` — [[Paradox of choice]], [[Dating app]], [[Effort justification]]
+- De 'ick' is een recente, door sociale media aangejaagde trend. Online dating geeft weinig sensorische informatie, waardoor mensen obsessief focussen op irrelevante details zoals dozen op een kast. Datingapps zijn 'introductie-apps' en geen echte dates. `28:24` — [[Dating apps]], [[Ick]]
+- Wie op 100 dates per jaar niemand vindt, heeft last van lage kosten per date, het ontbreken van een natuurlijke voorfilter (die het brein in een ruimte wel doet) en het paradox of choice. Investering verhoogt waardering: wat je meer kost, waardeer je meer. `29:56` — [[Paradox of choice]], [[Dating apps]], [[Effort justification]]
 - Monogamie is vooral een sociale constructie; sociaal monogaam samenleven komt vaak voor maar seksueel monogaam zijn is zeldzaam. De ontrouwcijfers liggen rond 50% van de sociaal monogame huishoudens. Gibbons bleken bij nader onderzoek niet monogaam. `35:05` ⚠️ *betwist* — [[Monogamy]], [[Infidelity]]
 - Monogamie werd opgelegd als controlemiddel via religie en wet, zodat gezagsdragers gedrag konden voorspellen en erfrecht en legitimiteit konden regelen. `36:07` ⚠️ *betwist* — [[Monogamy]]
 - Andere huwelijksvormen volgen vaak economie: polyandrie in Nepal houdt familieland bijeen door een vrouw met alle broers te laten trouwen. `37:38` — [[Polyamory]], [[Marriage]]
@@ -116,7 +116,7 @@ Liefde is volgens Machin de kern van het mens-zijn en de grootste voorspeller va
 ## Concreet advies
 - **Kies voor een eerste date een activiteit die endorfine, dopamine en oxytocine vrijmaakt.** — Aanraking, beweging, lachen en pittig eten geven bèta-endorfine en dopamine; de ander krijgt dezelfde chemie en voelt zich meer aangetrokken. **Hoe:** Dans in een stel (ballroom, tango), lach veel, eet daarna iets pittigs zoals een curry, of ga naar een comedyshow voor een echte lachbui. `22:09` — [[Beta-endorphin]], [[Oxytocin]], [[Dopamine]]
 - **Zeg nooit iets onaardigs of kritisch over anderen of over wat belangrijk is voor je date.** — Vriendelijkheid is wat mensen in een langetermijnpartner zoeken; het ontkrachtbaar de onbewuste aantrekking. **Hoe:** Behandel ook obers en serveersters respectvol. *(niet voor: Strijdige waarden zoals racistische of homofobe uitspraken zijn terecht een directe nee.)* `26:19` — [[Kindness]], [[Attraction]]
-- **Gebruik datingapps als introductie en ontmoet snel in het echt.** — Apps geven weinig sensorische informatie en maken je kieskeurig op irrelevante zaken. **Hoe:** Ga de kamer in waar je brein 'half miljoen jaar evolutie' kan inzetten; laat je niet leiden door obsessieve details uit foto's. `28:54` — [[Dating app]], [[Ick]]
+- **Gebruik datingapps als introductie en ontmoet snel in het echt.** — Apps geven weinig sensorische informatie en maken je kieskeurig op irrelevante zaken. **Hoe:** Ga de kamer in waar je brein 'half miljoen jaar evolutie' kan inzetten; laat je niet leiden door obsessieve details uit foto's. `28:54` — [[Dating apps]], [[Ick]]
 - **Maak als pas gewordene vader iets eigens met je baby om de band te bouwen.** — Aanraking is de grootste vrijmaker van bindingshormonen; babymassage voorkomt ook postnatale depressie bij vaders. **Hoe:** Badtijd, voorlezen vanaf het begin of babymassage. Spelen met rough-and-tumble kan vanaf ongeveer zes maanden, zacht. *(voor: Vaders van pasgeborenen)* `01:26:36` — [[Paternal bonding]], [[Baby massage]]
 - **Neem je rol als vader serieus vanaf de eerste dag, niet pas na twee jaar.** — Competentie bepaalt hoe snel je de vaderidentiteit aanneemt; vroege betrokkenheid beschermt tegen postnatale depressie. **Hoe:** Zorg zoveel mogelijk zelf voor je baby, neem verlof indien mogelijk en deel taken. `01:24:31` — [[Transition to parenthood]], [[Paternal bonding]]
 - **Trek je niet terug als je niet meteen een band voelt met je baby.** — Vaderlijke binding groeit via interactie, niet via een hormoonvloed bij de geboorte. **Hoe:** Blijf interacteren: massage, spelen, zorgen; na ongeveer zes maanden komt de diepe liefde. `01:28:08` — [[Paternal bonding]]
@@ -250,7 +250,7 @@ Liefde is volgens Machin de kern van het mens-zijn en de grootste voorspeller va
 - Love Drugs (genoemd door Machin)
 
 ## Concepten
-[[Attachment style]], [[Oxytocin]], [[Dopamine]], [[Beta-endorphin]], [[Limbic system]], [[Prefrontal cortex]], [[Biological market value]], [[Major histocompatibility complex]], [[Monogamy]], [[Polyamory]], [[Fatherhood]], [[Rough-and-tumble play]], [[Testosterone]], [[Paternal bonding]], [[Transition to parenthood]], [[Neuroplasticity]], [[Paradox of choice]], [[Dating app]], [[ADHD]], [[Autism]], [[Masking]], [[Empathy]], [[Biobehavioral synchrony]], [[Artificial intelligence]], [[Love drugs]], [[Social connection]], [[Infidelity]], [[Father figure]]
+[[Attachment style]], [[Oxytocin]], [[Dopamine]], [[Beta-endorphin]], [[Limbic system]], [[Prefrontal cortex]], [[Biological market value]], [[Major histocompatibility complex]], [[Monogamy]], [[Polyamory]], [[Fatherhood]], [[Rough-and-tumble play]], [[Testosterone]], [[Paternal bonding]], [[Transition to parenthood]], [[Neuroplasticity]], [[Paradox of choice]], [[Dating apps]], [[ADHD]], [[Autism]], [[Masking]], [[Empathy]], [[Biobehavioral synchrony]], [[Artificial intelligence]], [[Love drugs]], [[Social connection]], [[Infidelity]], [[Father figure]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Omgaan met ADHD]] *(10 afl.)*

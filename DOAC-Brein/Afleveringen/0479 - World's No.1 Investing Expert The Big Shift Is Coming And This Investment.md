@@ -20,7 +20,7 @@ concepten:
   - "[[Stablecoin]]"
   - "[[Asset class]]"
   - "[[ETF]]"
-  - "[[Dollar-cost averaging]]"
+  - "[[Dollar cost averaging]]"
   - "[[Passive investing]]"
   - "[[Vibe coding]]"
   - "[[Digital assets]]"
@@ -31,9 +31,9 @@ concepten:
   - "[[Conviction]]"
   - "[[Initiative]]"
   - "[[Leadership]]"
-  - "[[Tariffs]]"
+  - "[[Tariff]]"
   - "[[Career]]"
-  - "[[Mentor]]"
+  - "[[Mentoring]]"
 status: samengevat
 ---
 # World's No.1 Investing Expert: The Big Shift Is Coming And  This Investment Could Be 15x in 5 Years! - Cathie Wood
@@ -77,17 +77,17 @@ Wood stelt dat vijf innovatieplatformen (robotica, energieopslag, AI, blockchain
 - Gaming is het enige entertainmentmedium dat niet is ingestort bij technologische overgangen; het groeit met elke golf omdat spelers hun oude spellen blijven spelen. Gebruikersgegenereerde content is de volgende stap, en Roblox leert kinderen bedrijf en code. `56:16` — [[Vibe coding]]
 - ARKK bevat de hoogste-overtuigingsposities en dekt alle innovatieplatformen. ARKI richt zich in Europa op AI en robotica, ARKG op gezondheidszorg-toepassingen van AI. `1:00:26` — [[ETF]]
 - Ethereum en Solana zijn samen met Bitcoin de grote drie. Wood verwacht dat alle drie slagen, Bitcoin het meest, en dat de meeste van de miljoenen andere cryptoactiva uiteindelijk verdwijnen. `1:02:34` ⚠️ *betwist* — [[Digital assets]], [[Bitcoin]]
-- Trumps verkiezing joeg aandelen en ARK's strategie omhoog op deregulering. Wood vond de tariefaanpak chaotisch en beangstigend voor het bedrijfsleven, maar denkt dat het doel lagere tarieven en minder niet-tarifaire handelsbarrières is. `1:06:44` ⚠️ *betwist* — [[Tariffs]]
+- Trumps verkiezing joeg aandelen en ARK's strategie omhoog op deregulering. Wood vond de tariefaanpak chaotisch en beangstigend voor het bedrijfsleven, maar denkt dat het doel lagere tarieven en minder niet-tarifaire handelsbarrières is. `1:06:44` ⚠️ *betwist* — [[Tariff]]
 - Wie een kans niet grijpt, wordt verrast door verstoring: vervoer, retail en gezondheidszorg gaan allemaal veranderen, en wie vasthoudt aan de oude manier loopt het meeste risico. `1:12:38` — [[Disruptive innovation]]
 - Initiatief bepaalt wie van de verandering profiteert: wie gezond is en zich verdiept in de nieuwe manieren van werken, vindt volgens Wood de kansen. Jonge mensen met verbeelding zijn niet gehinderd door vooroordelen. `1:15:14` — [[Initiative]]
 - Het AlphaGo-voorbeeld: de kampioen verloor van de machine, speelt nu tegen machines en is daardoor beter tegen mensen. Mensen kijken liever naar mensen, maar in werk telt productiviteit. `1:17:49` — [[Artificial intelligence]], [[Productivity]]
 - AI werkt met patroonherkenning uit het verleden. ARK kiest bewust het woord disruptief: bij origineel onderzoek is er geen historie, dus het begint op een wit blad. AGI zou dat in de toekomst misschien wel kunnen. `1:20:26` ⚠️ *betwist* — [[Disruptive innovation]], [[Artificial intelligence]]
 - DeepSeek's doorbraak zat in redeneren door steeds vragen te stellen. De claim van 6 miljoen dollar slaat alleen op de laatste trainstap; de voorafgaande training liep op een cluster van 50.000 GPU's. `1:23:34` ⚠️ *betwist* — [[Artificial intelligence]]
-- Een mentor gaf Wood vertrouwen: Art Laffer's economische kennis zorgde ervoor dat ze meer van economie wist dan de meeste mensen in de kamer, wat haar zelfverzekerdheid gaf. Daarna kreeg ze kansen door overtuiging en bereidheid om buiten de VS te onderzoeken. `1:27:48` — [[Conviction]], [[Mentor]]
+- Een mentor gaf Wood vertrouwen: Art Laffer's economische kennis zorgde ervoor dat ze meer van economie wist dan de meeste mensen in de kamer, wat haar zelfverzekerdheid gaf. Daarna kreeg ze kansen door overtuiging en bereidheid om buiten de VS te onderzoeken. `1:27:48` — [[Conviction]], [[Mentoring]]
 
 ## Concreet advies
-- **Maak je baas briljant.** — Het levert groeikansen op; geeft je baas die niet, ga dan naar de volgende baas die je briljant kunt maken. **Hoe:** Zoek uit wat je baas nodig heeft en los dat op met de beschikbare technologie, zoals Wood deed met grafieken via een time-sharingsysteem. Leer onderweg technologie en economie. *(voor: Jonge mensen in hun eerste of latere baan)* `1:25:43` — [[Career]], [[Mentor]]
-- **Beleg geleidelijk in plaats van alles ineens.** — Met een agressieve groeistrategie en volatiele activa spreid je het instapmoment. **Hoe:** Koop elke maand of elke betaaldag een klein bedrag, zoals een dochter van Wood elke week een stukje Bitcoin kocht. Houd het volume klein, sluit je ogen en denk lange termijn. *(voor: Beginnende beleggers met een klein bedrag, bijvoorbeeld 1000 dollar)* *(niet voor: Wood benadrukt dat je alles kunt verliezen; dit is geen beleggingsadvies)* `59:56` — [[Dollar-cost averaging]], [[ETF]]
+- **Maak je baas briljant.** — Het levert groeikansen op; geeft je baas die niet, ga dan naar de volgende baas die je briljant kunt maken. **Hoe:** Zoek uit wat je baas nodig heeft en los dat op met de beschikbare technologie, zoals Wood deed met grafieken via een time-sharingsysteem. Leer onderweg technologie en economie. *(voor: Jonge mensen in hun eerste of latere baan)* `1:25:43` — [[Career]], [[Mentoring]]
+- **Beleg geleidelijk in plaats van alles ineens.** — Met een agressieve groeistrategie en volatiele activa spreid je het instapmoment. **Hoe:** Koop elke maand of elke betaaldag een klein bedrag, zoals een dochter van Wood elke week een stukje Bitcoin kocht. Houd het volume klein, sluit je ogen en denk lange termijn. *(voor: Beginnende beleggers met een klein bedrag, bijvoorbeeld 1000 dollar)* *(niet voor: Wood benadrukt dat je alles kunt verliezen; dit is geen beleggingsadvies)* `59:56` — [[Dollar cost averaging]], [[ETF]]
 - **Overweeg een ETF om met een klein bedrag te spreiden.** — Een ETF behandelt een groep aandelen als één aandeel en geeft blootstelling aan alle innovatieplatformen. **Hoe:** Koop via een app op je telefoon één ETF, zoals ARKK (circa 35 aandelen), zodat je veel posities in één keer bezit. *(voor: Beginnende beleggers)* `59:56` — [[ETF]]
 - **Kom aan de goede kant van de verandering.** — Er zijn enorme beleggings- en carrièrekansen; wie niet meebeweegt wordt verrast. **Hoe:** Lees het gratis onderzoek op ark-invest.com (Big Ideas 2025), luister podcasts, begin met uitzoeken wat de nieuwe technologieën doen en experimenteer ermee. `24:29` — [[Initiative]], [[Disruptive innovation]]
 - **Leer en experimenteer met AI en vibe coding.** — Het maakt maatwerk en creativiteit mogelijk en volgens Wood spelen kinderen en jongeren hier al op in. **Hoe:** Gebruik tools als ChatGPT, Codex, Replit of Anthropic-modellen om in gewone taal te beschrijven wat je wilt bouwen. `20:22` — [[Vibe coding]], [[Initiative]]
@@ -106,7 +106,7 @@ Wood stelt dat vijf innovatieplatformen (robotica, energieopslag, AI, blockchain
 2. Koop via een mobiele app elke maand of betaaldag een klein bedrag.
 3. Houd het lang vast en kijk niet elke dag.
 4. Lees het onderzoek op ark-invest.com om te begrijpen waarom je erin zit en wees je bewust dat je alles kunt verliezen.
-[[Dollar-cost averaging]], [[ETF]]
+[[Dollar cost averaging]], [[ETF]]
 
 ## Cijfers & studies
 - ARK beheert nagenoeg 30 miljard dollar. `02:02`
@@ -185,7 +185,7 @@ Wood stelt dat vijf innovatieplatformen (robotica, energieopslag, AI, blockchain
 > Get on the right side of change.
 
 ## Concepten
-[[Disruptive innovation]], [[Wright's Law]], [[Innovation platform]], [[Convergence]], [[Artificial intelligence]], [[Robotaxi]], [[Humanoid robot]], [[Bitcoin]], [[Stablecoin]], [[Asset class]], [[ETF]], [[Dollar-cost averaging]], [[Passive investing]], [[Vibe coding]], [[Digital assets]], [[Productivity]], [[Real GDP growth]], [[Demographics]], [[Gene editing]], [[Conviction]], [[Initiative]], [[Leadership]], [[Tariffs]], [[Career]], [[Mentor]]
+[[Disruptive innovation]], [[Wright's Law]], [[Innovation platform]], [[Convergence]], [[Artificial intelligence]], [[Robotaxi]], [[Humanoid robot]], [[Bitcoin]], [[Stablecoin]], [[Asset class]], [[ETF]], [[Dollar cost averaging]], [[Passive investing]], [[Vibe coding]], [[Digital assets]], [[Productivity]], [[Real GDP growth]], [[Demographics]], [[Gene editing]], [[Conviction]], [[Initiative]], [[Leadership]], [[Tariff]], [[Career]], [[Mentoring]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[AI leren en bouwen]] *(12 afl.)*

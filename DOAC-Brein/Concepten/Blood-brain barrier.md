@@ -16,4 +16,4 @@ afleveringen: 2
 - Omega-3: 60% van de hersenen is vet, 70% daarvan is DHA. Omega-3 houdt celmembranen vloeibaar voor synaptische transmissie, werkt ontstekingsremmend en is volgens de gast het meest effectief bij milde cognitieve stoornis, APOE4-dragers en Alzheimer. Pericyten van de bloed-hersenbarrière hebben DHA nodig. — [[0552 - Cognitive Decline Expert The Disease That Starts in Your 30s but Kills Yo]] `01:11:09`
 
 ## Verwant
-[[Cognitive reserve]], [[Tau protein]], [[Sleep]], [[Alzheimer's disease]], [[Glymphatic system]], [[Cardiovascular health]], [[Frontal lobe]], [[Concussion]], [[Small vessel disease]], [[Neuroinflammation]], [[Contact sports]], [[Subconcussive impact]], [[Dementia]], [[Dose-response]], [[Brain donation]]
+[[Tau protein]], [[Sleep]], [[Cognitive reserve]], [[Glymphatic system]], [[Alzheimer's disease]], [[Concussion]], [[Small vessel disease]], [[Cardiovascular health]], [[Brain donation]], [[Frontal lobe]], [[Dose-response]], [[Neuroinflammation]], [[Subconcussive impact]], [[Contact sports]], [[Dementia]]

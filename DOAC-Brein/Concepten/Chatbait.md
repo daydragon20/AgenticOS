@@ -13,4 +13,4 @@ afleveringen: 1
 - 'Chatbait': chatbots eindigen vaak met 'wil je dat ik dit in een tabel zet?' om je langer te laten blijven. Advertentiemodellen bij AI zouden dit versterken omdat bevestiging van je bestaande ideeën aandacht vasthoudt. — [[0532 - AI Expert We Have 2 Years Before Everything Changes! We Need To Start Pro]] `1:30:49`
 
 ## Verwant
-[[Sycophancy]], [[Artificial general intelligence]], [[AI psychosis]], [[Meaning]], [[AI alignment]], [[Narrow AI]], [[AI race]], [[AI companion]], [[Montreal Protocol]], [[Recursive self-improvement]], [[Whistleblower protection]], [[Inevitability]], [[Attention economy]], [[Social media]], [[Universal basic income]]
+[[Whistleblower protection]], [[Attention economy]], [[AI psychosis]], [[AI companions]], [[Cognitive dissonance]], [[Inevitability]], [[Narrow AI]], [[Universal basic income]], [[Montreal Protocol]], [[Compute governance]], [[Artificial general intelligence]], [[Sycophancy]], [[Job displacement]], [[Humane technology]], [[Cognitive liberty]]

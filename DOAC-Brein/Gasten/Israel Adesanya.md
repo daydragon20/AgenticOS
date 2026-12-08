@@ -9,4 +9,4 @@ Regerend UFC-middengewichtkampioen, geboren in Nigeria en opgegroeid in Nieuw-Ze
 - [[0126 - Israel Adesanya Becoming World Champion Was The Lowest Day Of My Life]] — Adesanya vertelt hoe pesten, buitenstaander zijn en mensen willen pleasen zijn jeugd tekenden, en hoe hij daar via zelfreflectie en therapie mee leerde omgaan
 
 ## Belangrijkste concepten
-[[People pleasing]], [[Impostor syndrome]], [[Tall poppy syndrome]], [[Childhood trauma]], [[Therapy]], [[Self-talk]], [[Mental health]], [[Post-achievement crash]], [[Depression]], [[Purpose]], [[Identity]], [[Fame]], [[Boundaries]], [[Authenticity]], [[Cancel culture]]
+[[People pleasing]], [[Imposter syndrome]], [[Tall poppy syndrome]], [[Childhood trauma]], [[Therapy]], [[Self-talk]], [[Mental health]], [[Post-achievement crash]], [[Depression]], [[Purpose]], [[Identity]], [[Fame]], [[Boundaries]], [[Authenticity]], [[Cancel culture]]

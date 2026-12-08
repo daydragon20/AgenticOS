@@ -66,4 +66,4 @@ afleveringen: 11
 - **Verifieer vertrouwen bij vervalste media**: Ga er niet van uit dat een video of bericht echt is omdat het echt lijkt → Controleer of een betrouwbare instelling het verifieert (officiele site van een gerenommeerd medium) → Behandel anonieme bronnen op sociale media als niet-geverifieerd — [[0382 - Yuval Noah Harari This Election Will Tear The Country Apart! AI Will Cont]] `52:30`
 
 ## Verwant
-[[Social media]], [[Accountability]], [[Exercise]], [[Resilience]], [[Entrepreneurship]], [[Universal basic income]], [[Stress]], [[Leadership]], [[Trust]], [[Relationships]], [[Trauma]], [[Anxiety]], [[Marketing]], [[Attention]], [[Happiness]]
+[[Social media]], [[Accountability]], [[Relationships]], [[Resilience]], [[Exercise]], [[Entrepreneurship]], [[Universal basic income]], [[Leadership]], [[Stress]], [[Marketing]], [[Anxiety]], [[Trauma]], [[Trust]], [[Attention]], [[Happiness]]

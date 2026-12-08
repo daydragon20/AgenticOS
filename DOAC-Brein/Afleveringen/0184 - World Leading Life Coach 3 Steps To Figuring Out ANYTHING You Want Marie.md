@@ -33,7 +33,7 @@ concepten:
   - "[[Burnout]]"
   - "[[Self-compassion]]"
   - "[[Ten-year test]]"
-  - "[[Consumption vs creation]]"
+  - "[[Creation vs consumption]]"
 status: samengevat
 ---
 # World Leading Life Coach: 3 Steps To Figuring Out ANYTHING You Want: Marie Forleo
@@ -117,7 +117,7 @@ Marie Forleo betoogt dat bijna elk probleem of elke droom 'figureoutable' is: je
 - **Doe de tienjaarstest om te beslissen of je een interesse wilt nastreven.** — Ze nam daardoor dans erbij en dat bouwde haar uniciteit. **Hoe:** Vraag: zal ik over tien jaar spijt hebben als ik dit niet probeerde?. `01:05:57` — [[Ten-year test]], [[Multi-passionate]]
 - **Vraag hulp bij iets waar je mee worstelt, zoals podiumangst.** — 'Alles is figureoutable' betekent niet dat je het alleen moet doen. **Hoe:** Marie zoekt hulp bij het opbouwen van een talk (lengte, aanpak, verhalen) en wil er containers omheen zetten. `01:12:11` — [[Figureoutable mindset]], [[Imposter syndrome]]
 - **Gebruik sociale media bewust of dun het sterk af.** — Vergelijking zit in onze biologie en maakt je ongelukkig. **Hoe:** Laat een team of stagiair posten, zet limieten, verberg likes, demp accounts die je triggeren. *(voor: Wie online werk nodig heeft maar zich er slecht bij voelt.)* `01:19:28` — [[Social media]]
-- **Creëer voordat je consumeert, vooral 's ochtends.** — Het voorkomt dat je in andermans ideeën verdwijnt en leert je wat je echt wilt. **Hoe:** Doe iets creatiefs (maaltijd, wandeling, schrijven, een vriend een foto sturen) voor je je telefoon pakt; gebruik het als pauze bij onzekerheid. `01:24:38` — [[Consumption vs creation]], [[Social media]]
+- **Creëer voordat je consumeert, vooral 's ochtends.** — Het voorkomt dat je in andermans ideeën verdwijnt en leert je wat je echt wilt. **Hoe:** Doe iets creatiefs (maaltijd, wandeling, schrijven, een vriend een foto sturen) voor je je telefoon pakt; gebruik het als pauze bij onzekerheid. `01:24:38` — [[Creation vs consumption]], [[Social media]]
 - **Vecht voor een relatie in plaats van defensief te reageren als je partner zegt dat hij niet meer van je houdt.** — Ze zag zijn pijn en zijn hart barsten open; de diepere stem zei vechten. **Hoe:** Wees nederig, zeg dat je nog houdt van hem, vraag of hij een stap wil zetten (therapie) en laat zien dat je bereid bent. *(voor: Wie een relatie wil redden.)* `01:28:52` — [[Intuition]], [[Communication]]
 
 ## Protocollen
@@ -148,7 +148,7 @@ Marie Forleo betoogt dat bijna elk probleem of elke droom 'figureoutable' is: je
 2. Vraag: wat wil ik nu creëren?
 3. Kies een creatieve daad (maaltijd, wandeling, schrijven, een vriend een bericht).
 4. Ga daarna pas consumeren.
-[[Consumption vs creation]]
+[[Creation vs consumption]]
 
 ## Cijfers & studies
 - Studie in de VS onder ongeveer 14.000 ondernemers: wie zijn dagbaan hield terwijl hij een bedrijf startte, had 33% minder kans op falen (bron niet verder genoemd). `28:33` ⚠️
@@ -214,7 +214,7 @@ Marie Forleo betoogt dat bijna elk probleem of elke droom 'figureoutable' is: je
 - Getting the Love You Want - Harville Hendrix
 
 ## Concepten
-[[Figureoutable mindset]], [[Intuition]], [[Expansive vs contracted]], [[Action]], [[Quitting]], [[Risk aversion]], [[Perfectionism]], [[Procrastination]], [[Wanting to want]], [[Can't vs won't]], [[Priorities]], [[Time management]], [[Time stress]], [[Multi-passionate]], [[Workaholism]], [[Imago therapy]], [[Attachment style]], [[Imposter syndrome]], [[Social media]], [[Core belief]], [[Burnout]], [[Self-compassion]], [[Ten-year test]], [[Consumption vs creation]]
+[[Figureoutable mindset]], [[Intuition]], [[Expansive vs contracted]], [[Action]], [[Quitting]], [[Risk aversion]], [[Perfectionism]], [[Procrastination]], [[Wanting to want]], [[Can't vs won't]], [[Priorities]], [[Time management]], [[Time stress]], [[Multi-passionate]], [[Workaholism]], [[Imago therapy]], [[Attachment style]], [[Imposter syndrome]], [[Social media]], [[Core belief]], [[Burnout]], [[Self-compassion]], [[Ten-year test]], [[Creation vs consumption]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Altijd de waarheid vertellen]] *(8 afl.)*

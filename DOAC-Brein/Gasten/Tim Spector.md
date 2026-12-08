@@ -10,4 +10,4 @@ Professor Tim Spector OBE, epidemioloog en medisch hoogleraar, een van de meest 
 - [[0287 - The Food Doctor Extra Protein Is Making You Fatter! The 6 Food Lies Every]] — Spector stelt dat voedselkwaliteit, vezels en een gevarieerd darmmicrobioom veel belangrijker zijn dan eiwitsupplementen, calorieen tellen of losse supplementen
 
 ## Belangrijkste concepten
-[[Gut microbiome]], [[Plant diversity]], [[Ultra-processed food]], [[Calorie counting]], [[Fermented food]], [[Personalized nutrition]], [[Artificial sweetener]], [[Coffee]], [[Circadian rhythm]], [[Time restricted eating]], [[Intermittent fasting]], [[Polyphenols]], [[Probiotics]], [[Glucose spike]], [[Vitamin supplement]]
+[[Gut microbiome]], [[Plant diversity]], [[Ultra-processed food]], [[Calorie counting]], [[Fermented food]], [[Probiotic]], [[Personalized nutrition]], [[Artificial sweetener]], [[Coffee]], [[Circadian rhythm]], [[Time-restricted eating]], [[Intermittent fasting]], [[Polyphenols]], [[Glucose spike]], [[Vitamin supplement]]

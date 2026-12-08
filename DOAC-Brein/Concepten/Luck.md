@@ -76,4 +76,4 @@ afleveringen: 18
 - **Het zeilboot-model: bouw schip, werf bemanning, hijs zeil**: Bouw je schip: ken je kernwaarden (ballast), het verhaal over wie je bent, je risicoprofiel, je vaardigheden/kennis en je doel → Werf je bemanning: vraag om wat je wilt, help anderen, toon waardering, bouw vertrouwen, los conflicten op → Hijs het zeil: probeer nieuwe dingen en experimenteer, ontmoet nieuwe mensen, wees nieuwsgierig, leer terugveren van falen, prioriteer, ga om met impostor syndrome en angst om te falen — [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]] `17:39`
 
 ## Verwant
-[[Resilience]], [[Parenting]], [[Imposter syndrome]], [[Happiness]], [[Creativity]], [[Anxiety]], [[Entrepreneurship]], [[Work-life balance]], [[Failure]], [[Goal setting]], [[Grief]], [[Career]], [[Purpose]], [[Authenticity]], [[Loneliness]]
+[[Resilience]], [[Imposter syndrome]], [[Parenting]], [[Happiness]], [[Creativity]], [[Entrepreneurship]], [[Anxiety]], [[Work-life balance]], [[Goal setting]], [[Failure]], [[Grief]], [[Career]], [[Purpose]], [[Authenticity]], [[Regret]]

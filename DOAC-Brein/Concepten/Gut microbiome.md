@@ -197,4 +197,4 @@ afleveringen: 29
 - **Periodiek keto-reset (voorstel, niet bewezen)**: Ga elke drie tot zes maanden een paar dagen tot een week in ketose → Houd tijdens keto je darm gevoed, bijvoorbeeld met Daily 30 dat de ketose niet verstoort → Spector wil zichzelf later dit jaar testen; bewijs ontbreekt nog — [[0549 - The Microbiome Doctor Doctors Were Wrong! The 3 Foods You Should Eat For]] `1:16:42`
 
 ## Verwant
-[[Sleep]], [[Insulin resistance]], [[Intermittent fasting]], [[Ketogenic diet]], [[Exercise]], [[Ultra-processed food]], [[Inflammation]], [[Depression]], [[Circadian rhythm]], [[Visceral fat]], [[Vitamin D]], [[Alcohol]], [[Protein]], [[Cortisol]], [[Fiber]]
+[[Sleep]], [[Insulin resistance]], [[Intermittent fasting]], [[Ketogenic diet]], [[Exercise]], [[Ultra-processed food]], [[Inflammation]], [[Depression]], [[Circadian rhythm]], [[Visceral fat]], [[Vitamin D]], [[Alcohol]], [[Cortisol]], [[Protein]], [[Polyphenols]]

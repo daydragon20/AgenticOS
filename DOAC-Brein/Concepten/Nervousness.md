@@ -21,4 +21,4 @@ afleveringen: 1
 - **Warm-up voor het podium**: 30 keer Wim Hof-ademhaling en adem vasthouden → Diep inademen en 15 seconden vasthouden, drie cycli → Stevig wandelen en 10-20 push-ups → Denk aan het publiek in plaats van jezelf → Lip trills van 2-3 minuten op een liedje → Siren technique — [[0449 - The Public Speaking Expert This Speaking Mistake Makes People Ignore You!]] `1:03:27`
 
 ## Verwant
-[[Contextual confidence]], [[Executive presence]], [[Volume]], [[Yes and technique]], [[Vocal foundations]], [[Introversion]], [[Public speaking]], [[Rapport]], [[Tonality]], [[Storytelling]], [[Accent]], [[Pause]], [[Filler words]], [[Mirroring]], [[Social anxiety]]
+[[Body language]], [[Storytelling]], [[Improvisation]], [[Record and review]], [[Communication skills]], [[Tonality]], [[Pause]], [[VAKS]], [[Proxemics]], [[Identity]], [[Kaizen]], [[Yes and technique]], [[Accent]], [[Executive presence]], [[Vocal foundations]]

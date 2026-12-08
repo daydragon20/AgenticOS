@@ -27,4 +27,4 @@ afleveringen: 1
 - **Proof story (Daniel)**: Beschrijf iets bijzonders dat je met een bepaald soort persoon deed. → Noem het resultaat. → Bied aan stap voor stap uit te leggen hoe. — [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]] `28:26`
 
 ## Verwant
-[[First impression]], [[Arbitrage]], [[Status]], [[Mentorship]], [[Motivation]], [[Positioning]], [[Unfair advantage]], [[Pitching]], [[Total addressable market]], [[Friction]], [[Content creation]], [[Passive income]], [[Targeting]], [[Partnerships]], [[Confidence]]
+[[Active listening]], [[Motivation]], [[Arbitrage]], [[Marketing affinity loop]], [[Resilience]], [[Value metrics]], [[Private equity]], [[Hiring]], [[Franchise]], [[Total addressable market]], [[Marketing]], [[Positioning]], [[Preparation]], [[Targeting]], [[Frameworks]]

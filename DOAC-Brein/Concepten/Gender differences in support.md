@@ -20,4 +20,4 @@ afleveringen: 1
 - **Het menu bij een probleem van je partner**: Vraag wat de partner nodig heeft: alleen luisteren, oplossingen, afleiding, aanraking of samen wandelen. → Laat de partner kiezen; zegt ze 'ik weet het niet', kies er dan zelf een. → Vraag haar het aan te geven als het niet werkt en wees niet beledigd. — [[0554 - World No.1 Divorce Lawyer This Is A Sign You’ll Divorce In 10 Years!]] `40:01`
 
 ## Verwant
-[[Parenting]], [[Independence]], [[Discipline]], [[Attachment style]], [[Relationship expectations]], [[Presence]], [[Geluk]], [[Self-awareness]], [[Vulnerability]], [[Gray divorce]], [[Authenticity]], [[Intentional communication]], [[Emotional regulation]], [[Prenuptial agreement]], [[Petnup]]
+[[Emotional regulation]], [[Success metrics]], [[Presence]], [[Gray divorce]], [[Safety]], [[Divorce law]], [[Fear of intimacy]], [[Masculinity]], [[Humility]], [[Attachment style]], [[Commingling]], [[Relationship expectations]], [[Self-awareness]], [[Community property]], [[Slippage]]

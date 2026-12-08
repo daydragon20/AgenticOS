@@ -23,4 +23,4 @@ afleveringen: 1
 - Je kunt niet in een indexfonds wonen: je moet toch ergens wonen, dus huur is geld dat weg is terwijl een woning vermogen opbouwt. ⚠️ — [[0550 - Early Retirement Expert A House Vs Stocks, Here's The Truth!]] `35:06`
 
 ## Verwant
-[[Compound interest]], [[Estate planning]], [[Pay yourself first]], [[Automatic investing]], [[Latte factor]], [[Lifestyle creep]], [[Subscription]], [[Dream account]], [[Forced savings]], [[Index fund]], [[Emergency fund]], [[Prenuptial agreement]], [[Asset allocation]], [[Leverage]], [[Target date fund]]
+[[Estate planning]], [[Subscription]], [[Mortgage]], [[Debt]], [[Retirement account]], [[Automatic investing]], [[Financial literacy]], [[Compound interest]], [[Latte factor]], [[Leverage]], [[Asset allocation]], [[Forced savings]], [[Debt snowball]], [[Social Security]], [[Pay yourself first]]

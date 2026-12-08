@@ -17,4 +17,4 @@ afleveringen: 1
 - Voor elke 2,6 jaar American football verdubbelt het CTE-risico. Ook bij ijshockey en rugby is er een dosis-responsrelatie. — [[0540 - This Is The Fastest Way To Get Dementia...The 6 Science-Backed Brain Fixe]] `19:21`
 
 ## Verwant
-[[Cognitive reserve]], [[Tau protein]], [[Cardiovascular health]], [[Frontal lobe]], [[Blood-brain barrier]], [[Concussion]], [[Small vessel disease]], [[Sleep]], [[Neuroinflammation]], [[Contact sports]], [[Subconcussive impact]], [[Alzheimer's disease]], [[Dementia]], [[Glymphatic system]], [[Brain donation]]
+[[Concussion]], [[Tau protein]], [[Small vessel disease]], [[Cardiovascular health]], [[Brain donation]], [[Sleep]], [[Frontal lobe]], [[Cognitive reserve]], [[Glymphatic system]], [[Blood-brain barrier]], [[Neuroinflammation]], [[Subconcussive impact]], [[Contact sports]], [[Dementia]], [[CTE]]

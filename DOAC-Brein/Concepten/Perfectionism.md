@@ -143,4 +143,4 @@ afleveringen: 32
 - **Doelcijfer voor je werk**: Stel voor elk project een doelcijfer (bijvoorbeeld 6,5 voor een korte post, 9 voor een boek). → Werk tot het doel is bereikt. → Ga door naar het volgende of naar een moeilijker taak. — [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]] `30:38`
 
 ## Verwant
-[[Resilience]], [[Parenting]], [[Creativity]], [[Therapy]], [[Leadership]], [[Imposter syndrome]], [[Social media]], [[Mental health]], [[Happiness]], [[Communication]], [[Addiction]], [[Burnout]], [[Relationship]], [[Self-awareness]], [[Grief]]
+[[Resilience]], [[Creativity]], [[Parenting]], [[Relationships]], [[Imposter syndrome]], [[Therapy]], [[Mental health]], [[Social media]], [[Leadership]], [[Happiness]], [[Communication]], [[Addiction]], [[Burnout]], [[Self-awareness]], [[Grief]]

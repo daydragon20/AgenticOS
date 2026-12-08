@@ -9,4 +9,4 @@ Professor en commentator over geopolitiek en wereldgeschiedenis die zichzelf een
 - [[0615 - Professor Jiang Three Predictions On the Collapse of the World Order]] — Jiang stelt dat technologische vooruitgang gelijk staat aan specialisatie maal globalisering, en dat de oorlog rond Iran het petrodollarstelsel en de wereldhandel kan laten instorten
 
 ## Belangrijkste concepten
-[[Petrodollar]], [[Globalization]], [[Specialization]], [[Supply chain]], [[Semiconductor]], [[Bronze Age collapse]], [[Hegemony]], [[Pax Americana]], [[Geopolitics]], [[Game theory]], [[Choke point]], [[Water scarcity]], [[Demographics]], [[Migration]], [[Trauma]]
+[[Petrodollar]], [[Globalization]], [[Specialisation]], [[Supply chain]], [[Semiconductor]], [[Bronze Age collapse]], [[Hegemony]], [[Pax Americana]], [[Geopolitics]], [[Game theory]], [[Choke point]], [[Water scarcity]], [[Demographics]], [[Migration]], [[Trauma]]

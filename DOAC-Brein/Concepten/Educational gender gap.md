@@ -13,4 +13,4 @@ afleveringen: 1
 - Komisar: jongens zijn neurologisch kwetsbaarder (meer agressie, ADHD-achtig gedrag, stressgevoelig), hebben meer lichaamsbeweging nodig en moeten misschien apart van meisjes onderwezen worden; ze pleit voor 50/50-quota in onderwijs. ⚠️ — [[0485 - THE FEMINISM DEBATE Is Feminism Betraying Women The Hidden Risk Of Casual]] `2:17:10`
 
 ## Verwant
-[[Emotional freedom]], [[Gender roles]], [[Attachment]], [[Oxytocin]], [[Manosphere]], [[Emotional regulation]], [[Autonomy]], [[Parental leave]], [[Maternal feminism]], [[Vasopressin]], [[Narcissism]], [[Birth rate]], [[Pornography]], [[Guilt]], [[Sexual revolution]]
+[[Attachment]], [[Emotional regulation]], [[Pornography]], [[Sexual revolution]], [[Gender roles]], [[Sociosexuality]], [[Oxytocin]], [[Hookup culture]], [[Birth rate]], [[Parental leave]], [[Emotional freedom]], [[Vasopressin]], [[Narcissism]], [[Agency]], [[Chivalry]]

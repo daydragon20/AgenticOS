@@ -20,4 +20,4 @@ afleveringen: 2
 - Het meeste wat je ervaart komt niet van buiten maar van wat je geest eraan toevoegt (klishta, kleuring): een sms zonder antwoord kent duizend redenen, maar je brein kiest de pijnlijkste. — [[0331 - The Male Psychology Doctor “There Is A Crisis Going On With Men!, “We’ve]] `01:25:02`
 
 ## Verwant
-[[Social media]], [[Acceptance]], [[Present moment]], [[Leadership]], [[Inner voice]], [[Negativity bias]], [[Stoicism]], [[Relationships]], [[Mindfulness]], [[Neuroplasticity]], [[Artificial intelligence]], [[Algorithm]], [[Control]], [[Resilience]], [[Expectations]]
+[[Acceptance]], [[Social media]], [[Control]], [[Resilience]], [[Inner voice]], [[Ambition]], [[Personal responsibility]], [[Relationships]], [[Stoicism]], [[Mindfulness]], [[AI ethics]], [[Neuroplasticity]], [[Negativity bias]], [[Artificial intelligence]], [[Present moment]]

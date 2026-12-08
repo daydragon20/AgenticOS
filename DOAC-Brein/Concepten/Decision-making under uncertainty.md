@@ -23,4 +23,4 @@ afleveringen: 1
 - De hogere sterfte in de eerste golf schrijft Hancock toe aan een combinatie: de timing van de lockdown, de zwaarlijvigheid van de bevolking en de terugkerende skivakantiegangers uit Spanje en Italie die het virus verspreidden over het hele land. ⚠️ — [[0121 - Matt Hancock Opens Up About His Affair, Mistakes & The Pandemic]] `58:31`
 
 ## Verwant
-[[Misinformation]], [[Accountability]], [[Public communication]], [[Vaccine development]], [[Empathy]], [[Expertise vs representation]], [[Stress]], [[Psychological safety]], [[Elitism]], [[Hindsight bias]], [[Authenticity]], [[Dyslexia]], [[Leadership]], [[Herd immunity]]
+[[Leadership]], [[Dyslexia]], [[Hindsight bias]], [[Authenticity]], [[Herd immunity]], [[Vaccine development]], [[Public communication]], [[Stress]], [[Elitism]], [[Psychological safety]], [[Accountability]], [[Misinformation]], [[Empathy]], [[Expertise vs representation]]

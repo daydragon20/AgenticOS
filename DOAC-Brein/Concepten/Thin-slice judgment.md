@@ -14,4 +14,4 @@ afleveringen: 1
 - De eerste indruk wordt binnen ongeveer 3 milliseconden gemaakt, sneller dan een oogknippering; de oude adviezen van 20, 15 of 4 minuten zijn achterhaald. ⚠️ — [[0463 - Former FBI Agent If They Do This Please RUN! Narcissists Favourite Trick]] `35:03`
 
 ## Verwant
-[[Stress]], [[Synchrony]], [[Glabella furrowing]], [[Leadership]], [[Handshake]], [[Beauty dividend]], [[Self-mastery]], [[Observation]], [[Comfort and discomfort]], [[Confidence]], [[Psychopathy]], [[Eye contact]], [[Mirroring]], [[Height dividend]], [[Pacifying behavior]]
+[[Self-mastery]], [[Body language]], [[Psychological comfort]], [[Glabella furrowing]], [[Beauty dividend]], [[Suprasternal notch]], [[Nonverbal communication]], [[Confidence]], [[Observation]], [[Steepling]], [[Eye contact]], [[Comfort and discomfort]], [[Psychopathy]], [[Control of time]], [[Narcissism]]

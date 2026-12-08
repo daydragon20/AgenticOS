@@ -12,4 +12,4 @@ afleveringen: 1
 - Aminozuren (tryptofaan, fenylalanine, tyrosine) worden neurotransmitters (serotonine, dopamine); tekorten kunnen tot stemmingsproblemen leiden die als psychische ziekte worden benoemd. ⚠️ — [[0344 - World No. 1 Biohacking Expert I Tested 100,000 People's DNA. This Diet Wi]] `29:10`
 
 ## Verwant
-[[Sodium]], [[Catecholamine]], [[Habit]], [[Glycemic profile]], [[Omega-3]], [[SHBG]], [[Toxins]], [[Homocysteine]], [[Loneliness]], [[Inflammation]], [[Testosterone]], [[Methylation]], [[Insulin resistance]], [[Biomarkers]], [[MTHFR]]
+[[Hydrogen water]], [[Hypertension]], [[Vitamin B12]], [[Arthritis]], [[Breathwork]], [[Catecholamine]], [[Supplements]], [[Grounding]], [[ADHD]], [[Habit]], [[Loneliness]], [[Routine]], [[Strength training]], [[Scientific rigor]], [[Confidence]]

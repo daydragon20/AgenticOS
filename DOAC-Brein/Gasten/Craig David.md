@@ -9,4 +9,4 @@ Britse zanger, dj en songwriter die meer dan 15 miljoen platen verkocht en al ru
 - [[0135 - Craig David Opens Up About His Painful Rise, Fall & Redemption]] — Craig David vertelt hoe pesten, een gebrekkig voorbeeld van relaties thuis en een vroege liefdesbreuk hem afsloten, hoe snelle roem en commerciele druk hem van zijn eigen gevoel losmaakten, en hoe een zware rugblessure met depressie en donkere gedachten hem terugbracht bij zijn lichaam en zijn muziek
 
 ## Belangrijkste concepten
-[[Bullying]], [[Childhood imprint]], [[Body image]], [[Attachment style]], [[Heartbreak]], [[Relationship]], [[Fame]], [[Expectations]], [[Intuition]], [[Self-abandonment]], [[Depression]], [[Mental health]], [[Dark night of the soul]], [[Burnout]], [[Back pain]]
+[[Bullying]], [[Childhood imprint]], [[Body image]], [[Attachment style]], [[Heartbreak]], [[Relationships]], [[Fame]], [[Expectations]], [[Intuition]], [[Self-abandonment]], [[Depression]], [[Mental health]], [[Dark night of the soul]], [[Burnout]], [[Back pain]]

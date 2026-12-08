@@ -21,4 +21,4 @@ afleveringen: 1
 - **Opwinding-reappraisal vóór een spannend moment**: Benoem dat je nerveus bent → Zeg hardop 'ik ben opgewonden' → Stel je voor hoe het goed gaat → Herhaal het bij elk volgend spannend moment — [[0537 - Harvard’s Behaviour Expert The Psychology Of Why People Don't Like You!]] `13:20`
 
 ## Verwant
-[[Conversation]], [[Listening]], [[Strategic authenticity]], [[Follow-up question]], [[Self-awareness]], [[Loneliness]], [[Vulnerability]], [[Contribution score]], [[Callback]], [[Egocentrism]], [[Validation]], [[TALK framework]], [[Topics]], [[BATNA]], [[Levity]]
+[[Digital communication]], [[Strategic authenticity]], [[Listening]], [[Loneliness]], [[Boomerasking]], [[Egocentrism]], [[Question asking]], [[TALK framework]], [[Levity]], [[Topics]], [[Self-awareness]], [[BATNA]], [[Social portfolio]], [[Apology]], [[Conversation]]

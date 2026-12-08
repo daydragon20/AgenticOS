@@ -14,4 +14,4 @@ afleveringen: 1
 - Een man met normale testosteron en volledig verzadigde receptoren krijgt van therapie geen betere stemming, cognitie, libido of erecties, alleen grotere spieren; eerst een volledige evaluatie, ook van schildklier en prolactine. — [[0575 - Sex Scientist Phone Addiction Is Killing Your Sex Life More Than Porn!]] `01:21:28`
 
 ## Verwant
-[[Mediterranean diet]], [[Performance anxiety]], [[Microplastics]], [[Stress]], [[Sensate focus]], [[SHBG]], [[GLP-1 agonists]], [[Parasympathetic nervous system]], [[Loneliness]], [[Anabolic steroids]], [[Sleep apnea]], [[Testosterone]], [[Morning erection]], [[Endocrine disruptors]], [[Responsive desire]]
+[[Pornography]], [[Anabolic steroids]], [[Kegel exercises]], [[Penis size]], [[Cardiovascular exercise]], [[Dopamine]], [[Loneliness]], [[Sensate focus]], [[Fiber]], [[Parasympathetic nervous system]], [[Flow state]], [[Sarcopenia]], [[Social influence]], [[GLP-1 agonist]], [[SHBG]]

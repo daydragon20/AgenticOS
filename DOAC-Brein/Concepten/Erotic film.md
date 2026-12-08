@@ -20,4 +20,4 @@ afleveringen: 1
 - **Overstap van tube-porno naar erotiek**: Kies erotische film in plaats van korte clips. → Kijk bij voorkeur met je partner, met een glas wijn. → Gebruik de film als voorspel met aandacht voor anticipatie. → Beweeg langzaam en richt je minder op het orgasme. — [[0396 - The Big Porn Debate (3 Experts Debate) The Unseen Dangers Of Nofap, The A]] `44:41`
 
 ## Verwant
-[[Parenting]], [[Moral incongruence]], [[OnlyFans]], [[Supernormal stimulus]], [[Purpose]], [[Death grip syndrome]], [[Pornography addiction]], [[Parasocial relationship]], [[Desensitization]], [[Gaming addiction]], [[Social and emotional learning]], [[White-knuckling]], [[Body image]], [[Delayed gratification]], [[Dopamine]]
+[[Desensitization]], [[Kindling effect]], [[Emotional regulation]], [[Social media algorithm]], [[Sex education]], [[Variable reward]], [[NoFap]], [[Dopamine]], [[Celibacy]], [[Social and emotional learning]], [[Erectile dysfunction]], [[Shame cycle]], [[Parasocial relationship]], [[Body image]], [[Parenting]]

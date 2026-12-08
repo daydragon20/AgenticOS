@@ -128,4 +128,4 @@ afleveringen: 25
 - **Huberman's supplementenkeuze**: Magnesium threonaat of bisglycinaat voor slaap (niet nodig bij goede slaap) → Minstens 1 g EPA omega-3 per dag → 5.000 tot 10.000 IU vitamine D → Alpha-GPC 600 tot 900 mg met 600 mg knoflook → Creatine 5 tot 10 g — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `1:59:35`
 
 ## Verwant
-[[Sleep]], [[Circadian rhythm]], [[Insulin resistance]], [[Omega-3]], [[Creatine]], [[Intermittent fasting]], [[Cortisol]], [[Inflammation]], [[Menopause]], [[Protein]], [[Gut microbiome]], [[Magnesium]], [[Melatonin]], [[Mitochondria]], [[Caffeine]]
+[[Sleep]], [[Circadian rhythm]], [[Insulin resistance]], [[Omega-3]], [[Creatine]], [[Cortisol]], [[Intermittent fasting]], [[Inflammation]], [[Menopause]], [[Protein]], [[Gut microbiome]], [[Magnesium]], [[Melatonin]], [[Mitochondria]], [[Caffeine]]

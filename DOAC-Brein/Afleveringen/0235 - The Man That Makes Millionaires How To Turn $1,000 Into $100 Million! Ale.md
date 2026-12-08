@@ -19,7 +19,7 @@ concepten:
   - "[[Input-output thinking]]"
   - "[[Impulse control]]"
   - "[[Finite and infinite games]]"
-  - "[[Expectation]]"
+  - "[[Expectations]]"
   - "[[Hedonic adaptation]]"
   - "[[Niche]]"
   - "[[Market selection]]"
@@ -61,13 +61,13 @@ Hormozi vertelt hoe hij van een baan waar hij niet meer wakker wilde worden, via
 - Passie ontstaat meestal pas als je ergens goed in bent, en je wordt goed door het vaak te doen voordat je goed bent. Wie geen pijn voelt, hoeft niet te veranderen. `51:14` — [[Negative motivation]]
 - Een diepe behoefte aan macht (invloed op je eigen leven en mensen die je beschermt) dreef hem; hij voelde zich machteloos in een baan die door anderen werd goedgekeurd. `52:17` — —
 - Geld motiveerde hem niet echt; wat hem dreef was zijn vader niet gelijk geven. Hij werkte maanden extreem lang dagen in zijn gym en wist dat teruggaan betekende dat zijn vader hem zou 'bezitten'. `54:56` — [[Negative motivation]]
-- Misschien hoeven sommige mensen hun droom niet na te jagen; werk heeft eer en je kunt vreugde halen uit iets goed doen, zoals de beste mestschepper worden. Het idee van passie en doel is volgens Hormozi en Bartlett recent en versterkt door media en reclame. `56:28` — [[Expectation]]
+- Misschien hoeven sommige mensen hun droom niet na te jagen; werk heeft eer en je kunt vreugde halen uit iets goed doen, zoals de beste mestschepper worden. Het idee van passie en doel is volgens Hormozi en Bartlett recent en versterkt door media en reclame. `56:28` — [[Expectations]]
 - Als je niet in een extreme situatie zit, is verandering van omstandigheden minder belangrijk dan je denkt: mensen keren terug naar hun basisniveau van geluk, ook na ernstige tegenslagen. Een studie waarnaar hij verwijst: mensen op elk inkomensniveau zeggen drie keer zoveel te willen. `59:33` ⚠️ *betwist* — [[Hedonic adaptation]]
 - Bedrijf, gezondheid en huwelijk zijn oneindige spellen: je wint ze niet maar speelt ze door. Het is een fout er een eindige doelstelling op te plakken en steeds de doelpaal te verzetten. `01:01:09` — [[Finite and infinite games]]
-- Nadenken over de dood geeft hem vrijheid om grote risico's te nemen; niemand zal zich over een paar generaties herinneren wie hij was, en de angst voor wat anderen denken wordt daardoor kleiner. Bartlett gebruikt een video van de aarde die uitzoomt tot een stipje om zijn eigen belang te relativeren. `01:02:41` — [[Expectation]]
-- Verdriet over dood is grotendeels verwachting: als je verwacht dat iets 'zou moeten' langer leven, voel je pijn. Zijn kat stierf op twee jaar; door zich voor te stellen dat katten maar zes maanden leven, voelde de twee jaar als een geschenk. `01:06:22` — [[Expectation]]
-- Hij werkt tot zijn output per tijdseenheid scherp daalt, neemt dan een pauze (televisie) en gaat door. Hij sport vier keer per week en heeft verder geen hobby's; 'gezond' en 'in balans' zijn volgens hem definities die anderen hem opleggen. `01:09:30` — [[Expectation]]
-- Het woord 'zou moeten' is volgens hem de motor van veel maatschappelijke druk; er bestaat geen 'zou'. De juiste meetlat is je eigen geluk en voldoening. `01:10:32` — [[Expectation]]
+- Nadenken over de dood geeft hem vrijheid om grote risico's te nemen; niemand zal zich over een paar generaties herinneren wie hij was, en de angst voor wat anderen denken wordt daardoor kleiner. Bartlett gebruikt een video van de aarde die uitzoomt tot een stipje om zijn eigen belang te relativeren. `01:02:41` — [[Expectations]]
+- Verdriet over dood is grotendeels verwachting: als je verwacht dat iets 'zou moeten' langer leven, voel je pijn. Zijn kat stierf op twee jaar; door zich voor te stellen dat katten maar zes maanden leven, voelde de twee jaar als een geschenk. `01:06:22` — [[Expectations]]
+- Hij werkt tot zijn output per tijdseenheid scherp daalt, neemt dan een pauze (televisie) en gaat door. Hij sport vier keer per week en heeft verder geen hobby's; 'gezond' en 'in balans' zijn volgens hem definities die anderen hem opleggen. `01:09:30` — [[Expectations]]
+- Het woord 'zou moeten' is volgens hem de motor van veel maatschappelijke druk; er bestaat geen 'zou'. De juiste meetlat is je eigen geluk en voldoening. `01:10:32` — [[Expectations]]
 - Een oordeel over andermans leven is vaak een oordeel over jezelf: mensen zien een verschil met wat ze zelf hebben en bewonderen het of vallen het aan om hun ego te beschermen. `01:14:12` — —
 - Zorgen wat anderen denken neemt langzaam af; hij schat dat hij 30% beter is dan tien jaar geleden. Dat liet hem in acht dagen trouwen zonder ouders en met zijn vrouw dag en nacht samenwerken. `01:14:45` — —
 - Ondernemers met een drijfveer die voortkomt uit onzekerheid kunnen hun verwachting op medewerkers projecteren. Hormozi pakt dit aan met expliciete verwachtingen en waarden bij de selectie, zodat mensen zelf kiezen of ze passen. `01:15:15` — —
@@ -101,9 +101,9 @@ Hormozi vertelt hoe hij van een baan waar hij niet meer wakker wilde worden, via
 - **Verhoog bewust je pijn als je comfortabel maar ongelukkig bent.** — Zonder voldoende pijn is er geen motivatie om een comfortabele situatie te verlaten. **Hoe:** Denk vaak aan de dood en aan wat je mist; stook de pijn op totdat verandering minder erg voelt dan blijven. *(voor: Wie overweegt de stap te zetten maar blijft hangen in comfort)* `51:14` — [[Negative motivation]]
 - **Kies richting in plaats van een perfect plan.** — Het perfecte plan kost je de start. **Hoe:** Zet stappen weg van wat je niet wilt en pas aan onderweg ('ping-pong'). `44:58` — —
 - **Vraag jezelf wat het 'prijskaartje' van een gewenste eigenschap is en betaal die bewust.** — Het maakt hardere periodes draaglijker. **Hoe:** Zie de jaren van oefenen als geld uit je portemonnee in de vorm van tijd; stel je voor dat je op je 80e terugkijkt. `42:21` — [[Resilience]]
-- **Kies bewust wat je met een gebrek aan geluk wilt doen: verander of accepteer.** — Het idee dat iedereen een passie moet hebben is volgens hem een recent, media-gedreven ideaal. **Hoe:** Als je niet in een kooi zit, probeer dan te houden van het leven dat je hebt en het goed te doen; zo vind je vreugde in werk. `56:28` — [[Expectation]]
-- **Schrap het woord 'zou moeten' uit je denken en meet jezelf aan je eigen geluk en voldoening.** — Verwachtingen van anderen zijn willekeurig en vergroten druk. **Hoe:** Vraag bij elk 'zou' van anderen: volgens welke meetlat? Bepaal je eigen definitie van gezond en in balans. `01:10:32` — [[Expectation]]
-- **Pas je verwachtingen aan bij verlies door het als een geschenk te herformuleren.** — Verdriet komt grotendeels uit onvervulde verwachting. **Hoe:** Vraag: wat als het niet 'zou' langer geduurd hebben? Kijk naar de tijd die je wel kreeg. `01:06:22` — [[Expectation]]
+- **Kies bewust wat je met een gebrek aan geluk wilt doen: verander of accepteer.** — Het idee dat iedereen een passie moet hebben is volgens hem een recent, media-gedreven ideaal. **Hoe:** Als je niet in een kooi zit, probeer dan te houden van het leven dat je hebt en het goed te doen; zo vind je vreugde in werk. `56:28` — [[Expectations]]
+- **Schrap het woord 'zou moeten' uit je denken en meet jezelf aan je eigen geluk en voldoening.** — Verwachtingen van anderen zijn willekeurig en vergroten druk. **Hoe:** Vraag bij elk 'zou' van anderen: volgens welke meetlat? Bepaal je eigen definitie van gezond en in balans. `01:10:32` — [[Expectations]]
+- **Pas je verwachtingen aan bij verlies door het als een geschenk te herformuleren.** — Verdriet komt grotendeels uit onvervulde verwachting. **Hoe:** Vraag: wat als het niet 'zou' langer geduurd hebben? Kijk naar de tijd die je wel kreeg. `01:06:22` — [[Expectations]]
 - **Neem een pauze wanneer je output per tijdseenheid sterk begint te dalen.** — Het werkt voor hem, en 'gezond' is volgens hem persoonlijk. **Hoe:** Werk door tot de productiviteit scherp afneemt; kies dan een ontspanning die voor jou werkt (hij kijkt televisie). *(niet voor: Wie zijn werk niet leuk vindt of zichzelf uitput)* `01:09:30` — —
 - **Wees vooraf expliciet en eerlijk over verwachtingen in je team.** — Zo kiest iemand zelf of de cultuur past, en ontstaan er geen frustraties. **Hoe:** Stel bij sollicitaties situatievragen (bijvoorbeeld: werk je verder om 17.00 uur als een vraag van 30 minuten binnenkomt om 16.59?) en zeg duidelijk wat je verwacht. *(voor: Leidinggevenden)* `01:16:17` — —
 - **Maak je aanbod beter tot nee zeggen dom voelt.** — Het offer is de hoogste hefboom in elk bedrijf. **Hoe:** Ga langs de vier variabelen: maximaliseer droomresultaat, vergroot de waargenomen kans op succes, verkort de tijdsvertraging en verminder moeite en opoffering; voeg schaarsheid en urgentie toe. `01:17:52` — [[Offer]], [[Value equation]]
@@ -222,7 +222,7 @@ Hormozi vertelt hoe hij van een baan waar hij niet meer wakker wilde worden, via
 > Pain motivates significantly faster and stronger than pleasure does.
 
 ## Concepten
-[[Value equation]], [[Offer]], [[Leverage]], [[Skill stacking]], [[Sales]], [[Deliberate practice]], [[Negative motivation]], [[Input-output thinking]], [[Impulse control]], [[Finite and infinite games]], [[Expectation]], [[Hedonic adaptation]], [[Niche]], [[Market selection]], [[Scarcity and urgency]], [[Flow]], [[Capital]], [[Autonomy]], [[Resilience]], [[Empathy]]
+[[Value equation]], [[Offer]], [[Leverage]], [[Skill stacking]], [[Sales]], [[Deliberate practice]], [[Negative motivation]], [[Input-output thinking]], [[Impulse control]], [[Finite and infinite games]], [[Expectations]], [[Hedonic adaptation]], [[Niche]], [[Market selection]], [[Scarcity and urgency]], [[Flow]], [[Capital]], [[Autonomy]], [[Resilience]], [[Empathy]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Ga door pijn heen]] *(4 afl.)*

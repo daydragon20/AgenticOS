@@ -13,4 +13,4 @@ afleveringen: 1
 - Na zijn zege over Whittaker kocht hij een McLaren en toonde die alleen aan echte teamgenoten, om te delen dat als hij dit kan bereiken, zij het ook kunnen. Een opmerking van een naaste dat anderen het meer verdienden, bracht hem een week lang zo van slag dat hij niet reed; imposter syndrome kroop binnen. — [[0126 - Israel Adesanya Becoming World Champion Was The Lowest Day Of My Life]] `14:58`
 
 ## Verwant
-[[Parenting]], [[Boundaries]], [[Vulnerability]], [[Purpose]], [[Confirmation bias]], [[Childhood trauma]], [[Self-talk]], [[Relationships]], [[Authenticity]], [[Sport & topprestatie]], [[Cancel culture]], [[Fame]], [[Yes-men]], [[Post-achievement crash]], [[Social media]]
+[[Resilience]], [[Childhood trauma]], [[Post-achievement crash]], [[Relationships]], [[Martial arts]], [[Masculinity]], [[Identity]], [[Boundaries]], [[Fame]], [[Self-talk]], [[Education]], [[Imposter syndrome]], [[Mental health]], [[Sport & topprestatie]], [[Gratitude]]

@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 53
+afleveringen: 54
 ---
 # Motivation
 
-*Komt voor in 53 aflevering(en).*
+*Komt voor in 54 aflevering(en).*
 
 ## Hoe gasten het zien
 - Volgens Steven valt motivatie weg als de reden extern en tijdgebonden is. Hij herdefinieert zijn eigen verlies van motivatie als een doel- en zingevingsprobleem. — [[0056 - Why We're Getting More Depressed, Anxious and Lonely]]
@@ -87,6 +87,7 @@ afleveringen: 53
 - Steven citeert een psychologische studie waarin mensen een spel leuk vonden, maar dat plezier verloren zodra ze ervoor betaald kregen; Brian herkent dat uit boksen, maar zegt dat zijn passie voor video maken is gebleven. ⚠️ — [[0087 - The Rise, The Fall & The Rebuild Of True Geordie]] `13:59`
 - Een cynische tweet ('kan niet bij een betere kerel gebeuren') gaf hem brandstof; hij maakte er een screenshot van om te bewijzen dat hij niet verslagen was. — [[0087 - The Rise, The Fall & The Rebuild Of True Geordie]] `44:11`
 - Onzekerheid is raketbrandstof maar je moet haar beheersen; ze maakt hem obsessief over kwaliteit en ongeduldig met mensen die het minder willen dan hij. — [[0087 - The Rise, The Fall & The Rebuild Of True Geordie]] `1:16:22`
+- Een vriend met honderd ideeën startte een soort Etsy voor huisdierspullen en stopte na negen maanden omdat hij eigenlijk niet van honden en katten hield. Je kunt niet iets volhouden waar je niet echt in gelooft. — [[0088 - Deliveroo Founder - From £0 to £5 Billion Will Shu]] `10:28`
 - Dankbaarheid tegenover klanten (zij kiezen jou terwijl ze anderen kunnen sponsoren) houdt je gemotiveerd en maakt je beter; ze koppelt dit aan onderzoek over gratitude. — [[0099 - How I Built 5 Multi-Million Dollar Companies Marcia Kilgore]] `42:00`
 - Intrinsieke motivatie (mensen blij maken met een doos of behandeling) draagt je op moeilijke dagen, anders dan louter rijk willen worden, wat op de zware dagen niet vol te houden is. — [[0099 - How I Built 5 Multi-Million Dollar Companies Marcia Kilgore]] `48:46`
 - Het eerste teken dat je op de goede weg bent is plezier: als je er in de beginfase geen plezier in hebt, is de kans op succes onder 1%, en je doet het dan ook slecht omdat we ongemakkelijke dingen vermijden en uitstellen. ⚠️ — [[0103 - 6 BEST Pieces Of Business Advice That Made Me Millions]] `21:38`
@@ -185,4 +186,4 @@ afleveringen: 53
 - **Doel kiezen bij onzekerheid**: Neem eigenaarschap: erken dat jouw gedrag je situatie heeft veroorzaakt. → Stel jezelf de 'shower thought'-vraag: wat wil ik echt, zonder wat anderen vinden? → Kies iets dat genoeg vakjes afvinkt, geen perfect idee. → Begin meteen; een 80%-oplossing nu is beter dan 100% morgen. → Leer van wat mislukt en pas aan. — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]] `32:05`
 
 ## Verwant
-[[Resilience]], [[Happiness]], [[Communication]], [[Parenting]], [[Anxiety]], [[Self-awareness]], [[Leadership]], [[Mental health]], [[Exercise]], [[Relationships]], [[Entrepreneurship]], [[Trauma]], [[Purpose]], [[Social media]], [[Confidence]]
+[[Resilience]], [[Happiness]], [[Communication]], [[Parenting]], [[Anxiety]], [[Self-awareness]], [[Relationships]], [[Mental health]], [[Leadership]], [[Exercise]], [[Entrepreneurship]], [[Trauma]], [[Habit]], [[Purpose]], [[Social media]]

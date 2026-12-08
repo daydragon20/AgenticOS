@@ -31,7 +31,7 @@ concepten:
   - "[[Passion]]"
   - "[[Marriage]]"
   - "[[Emotional intelligence]]"
-  - "[[Emotion regulation]]"
+  - "[[Emotional regulation]]"
   - "[[Mortality]]"
   - "[[Life extension]]"
   - "[[Altruism]]"
@@ -83,10 +83,10 @@ Tyson laat zien hoe je met nieuwsgierigheid, wetenschappelijk denken en een kosm
 - Hang wetenschap aan de populaire cultuur die mensen al kennen: hij twitterde dat de rotatie van de aarde een veldgoal van de Cincinnati Bengals 1 cm naar rechts hielp; dat greep aan op iets dat mensen al kenden en maakte hen nieuwsgierig. `1:10:13` — [[Pop culture scaffold]], [[Science communication]]
 - Wie vraagt naar het geheim van een huwelijk is lui: het is geen enkel geheim maar werk. Mensen leren niet te communiceren en nemen elkaar makkelijk als vanzelfsprekend. `1:14:17` — [[Marriage]]
 - Houd een relatie nieuw door samen nieuwe dingen te doen en te reizen; hij zou geen partner zoeken die op hem lijkt maar iemand anders waar hij van kan leren. `1:15:50` — [[Marriage]]
-- Als tiener onderdrukte hij emoties bij een begrafenis van een jongen die hij niet kende, omdat hij rationeel redeneerde dat hij niet voor iedereen huilt; zo leefde hij tot zijn 19e. `1:18:27` — [[Emotion regulation]]
-- In een kunstcursus kreeg hij door pompoenen te tekenen en dan de ruimte ertussen te tekenen toegang tot abstract en emotioneel denken; zijn brein draaide binnenstebuiten. `1:22:04` — [[Art]], [[Emotion regulation]]
+- Als tiener onderdrukte hij emoties bij een begrafenis van een jongen die hij niet kende, omdat hij rationeel redeneerde dat hij niet voor iedereen huilt; zo leefde hij tot zijn 19e. `1:18:27` — [[Emotional regulation]]
+- In een kunstcursus kreeg hij door pompoenen te tekenen en dan de ruimte ertussen te tekenen toegang tot abstract en emotioneel denken; zijn brein draaide binnenstebuiten. `1:22:04` — [[Art]], [[Emotional regulation]]
 - Een kunstenaar moet je de wereld tonen zoals je hem niet ziet; Starry Night toont niet wat Van Gogh zag maar wat hij voelde. `1:26:46` — [[Art]]
-- Een gezonde mens heeft toegang tot zowel ratio als emotie en kan de deur ertussen openen en sluiten; je hebt ratio nodig voor beslissingen over gezondheid, geld en veiligheid, maar laat het je emoties niet verbergen. `1:28:52` — [[Emotion regulation]], [[Emotional intelligence]]
+- Een gezonde mens heeft toegang tot zowel ratio als emotie en kan de deur ertussen openen en sluiten; je hebt ratio nodig voor beslissingen over gezondheid, geld en veiligheid, maar laat het je emoties niet verbergen. `1:28:52` — [[Emotional regulation]], [[Emotional intelligence]]
 - Escape velocity: als de levensverwachting per jaar met een jaar stijgt, heeft de generatie op dat moment de dood ontlopen (behalve ongelukken). Levensverwachting steeg in 50 jaar met 20 jaar, in de laatste 10 jaar met 5. `1:35:38` ⚠️ *betwist* — [[Life extension]], [[Mortality]]
 - Net zoals bloemen die doodgaan een betekenisvol cadeau zijn en plastic bloemen niet, geeft sterfelijkheid het leven betekenis en urgentie; hij wil niets op zijn sterfbed betreuren. `1:36:42` — [[Mortality]], [[Meaning]]
 - Honden zijn blij omdat ze weten dat hun leven kort is en elke dag telt (een hondenjaar is zeven mensenjaren); hij wil de vreugde en urgentie van honden nabootsen. `1:42:53` ⚠️ *betwist* — [[Mortality]], [[Meaning]]
@@ -108,7 +108,7 @@ Tyson laat zien hoe je met nieuwsgierigheid, wetenschappelijk denken en een kosm
 - **Pak wetenschappelijke of ingewikkelde uitleg aan door aan te haken bij wat mensen al kennen uit de populaire cultuur.** — Het blijft hangen en je hoeft niet bij nul te beginnen. **Hoe:** Zoek een stukje kennis dat aansluit op iets waar ze al om geven en bouw van daaruit verder. `1:10:13` — [[Pop culture scaffold]], [[Science communication]]
 - **Houd je relatie nieuw door samen nieuwe dingen te doen.** — Het is makkelijk elkaar vanzelfsprekend te vinden en verveeld te raken. **Hoe:** Reis samen, begin een nieuwe hobby of sport, behandel elkaar als een nieuw persoon. `1:15:50` — [[Marriage]]
 - **Zoek een partner die anders is dan jij.** — Je kunt van iemand leren en groeien. **Hoe:** Kies niet op gelijkenis maar op verschillende interesses. `1:16:21` — [[Marriage]]
-- **Gebruik emotie en ratio allebei: wees in staat de deur ertussen te openen en te sluiten.** — Grote kunst komt voort uit emotie; beslissingen vragen rationaliteit. **Hoe:** Gebruik ratio bij gezondheids-, geld- en veiligheidsbeslissingen, maar verberg je emoties niet. `1:29:24` — [[Emotion regulation]]
+- **Gebruik emotie en ratio allebei: wees in staat de deur ertussen te openen en te sluiten.** — Grote kunst komt voort uit emotie; beslissingen vragen rationaliteit. **Hoe:** Gebruik ratio bij gezondheids-, geld- en veiligheidsbeslissingen, maar verberg je emoties niet. `1:29:24` — [[Emotional regulation]]
 
 ## Protocollen
 ### Interviewvoorbereiding naar Tyson `1:01:52`
@@ -205,7 +205,7 @@ Tyson laat zien hoe je met nieuwsgierigheid, wetenschappelijk denken en een kosm
 - Pale Blue Dot - Carl Sagan
 
 ## Concepten
-[[Cosmic perspective]], [[Stardust]], [[Meaning]], [[Wisdom]], [[Scientific method]], [[Objective truth]], [[Cognitive bias]], [[Polarization]], [[Social media]], [[Effective communication]], [[Science communication]], [[Soundbite]], [[Pop culture scaffold]], [[Active listening]], [[Resilience]], [[Racism]], [[Curiosity]], [[Passion]], [[Marriage]], [[Emotional intelligence]], [[Emotion regulation]], [[Mortality]], [[Life extension]], [[Altruism]], [[Art]], [[Progress]]
+[[Cosmic perspective]], [[Stardust]], [[Meaning]], [[Wisdom]], [[Scientific method]], [[Objective truth]], [[Cognitive bias]], [[Polarization]], [[Social media]], [[Effective communication]], [[Science communication]], [[Soundbite]], [[Pop culture scaffold]], [[Active listening]], [[Resilience]], [[Racism]], [[Curiosity]], [[Passion]], [[Marriage]], [[Emotional intelligence]], [[Emotional regulation]], [[Mortality]], [[Life extension]], [[Altruism]], [[Art]], [[Progress]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Partner die je aanvult]] *(9 afl.)*

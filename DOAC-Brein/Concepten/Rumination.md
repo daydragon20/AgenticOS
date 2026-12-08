@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 11
+afleveringen: 12
 ---
 # Rumination
 
-*Komt voor in 11 aflevering(en).*
+*Komt voor in 12 aflevering(en).*
 
 ## Hoe gasten het zien
 - Emotionele en analytische personen die gevoelens analyseren lopen het meest vast; herhaalde negatieve gedachten bepalen kwaliteit van leven. — [[0146 - Tom Bilyeu From Broke & Sleeping On The Floor To A $1 Billion Business]]
@@ -14,6 +14,7 @@ afleveringen: 11
 - Piekeren onderbreek je met een afgesproken tijdslot, waardoor je een stopbord inbouwt. — [[0332 - The Relationship Therapist This Statistically Is The Best Age To Get Marr]]
 - Zelfdestructieve gedachten komen nog steeds terug, zoals 'denk niet aan een blauwe eend'. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]]
 - Een gedachte (bijvoorbeeld dat leven zinloos is) blijft in een lus rondgaan en is niet los te laten. — [[0395 - Trevor Noah My Depression Was Linked To ADHD! Why I Left The Daily Show!]]
+- Een gedachte opnieuw denken zodat het emotionele en fysieke circuit steeds weer wordt aangewakkerd. — [[0526 - No.1 Brain Scientist Your Brain Is Lying To You! Here's How I Discovered]]
 - Dezelfde gedachte steeds herhalen verdiept het neurale netwerk; de uitweg is aandacht omleiden. — [[0624 - Neuroscientist Dr Sahar Yousef How to Break Phone Addiction and Focus]]
 
 ## Advies
@@ -24,6 +25,7 @@ afleveringen: 11
 - **Zet destructieve mentale energie om in een creatief project.** — Het geeft flow en betekenis zonder dat je je prestaties hoeft te promoten. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]] `1:25:28`
 - **Haal jezelf uit een piekerlus door hardop te beschrijven wat je ziet.** — Het brengt je brein uit de lus en verandert je stemming tegen het einde van de wandeling. — [[0395 - Trevor Noah My Depression Was Linked To ADHD! Why I Left The Daily Show!]] `2:09:09`
 - **Stop met het analyseren van waarom iets gebeurde.** — Herbeleven maakt de pijn groter. — [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]] `39:14`
+- **Laat een emotie door je heen lopen zonder erover te blijven piekeren.** — Piekeren start de emotionele en lichamelijke lus steeds opnieuw. — [[0526 - No.1 Brain Scientist Your Brain Is Lying To You! Here's How I Discovered]] `1:12:14`
 - **Onderbreek rumineren door je aandacht om te leiden.** — Praten over dezelfde trauma's op dezelfde manier verdiept het neurale netwerk. — [[0624 - Neuroscientist Dr Sahar Yousef How to Break Phone Addiction and Focus]] `1:34:06`
 
 ## Inzichten
@@ -45,6 +47,8 @@ afleveringen: 11
 - Bij Noah kwam depressie voort uit ADHD: hij kon niet kiezen waar zijn aandacht heen ging en hyperfocuste op een gedachte van zinloosheid, vergelijkbaar met een zoomlens die vastzit. — [[0395 - Trevor Noah My Depression Was Linked To ADHD! Why I Left The Daily Show!]] `2:03:24`
 - Het beeld van jezelf als waarnemer van je gedachten helpt: je bent niet je gedachten. Door in en uit te zoomen verandert hetzelfde moment van zinloos naar zeer betekenisvol. — [[0395 - Trevor Noah My Depression Was Linked To ADHD! Why I Left The Daily Show!]] `2:08:09`
 - Gebeurtenissen herbeleven en herhalen kan hetzelfde brein-gebied activeren als cocaïne en verslavend worden; Evy vraagt zich af of wat ze doet haar naar waar ze wil brengt. ⚠️ — [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]] `40:17`
+- Als je een emotie niet opnieuw voedt met gedachten, trekt de lus door lichaam en brein in minder dan 90 seconden; langer boos blijven komt doordat je de gedachten herhaalt. ⚠️ — [[0526 - No.1 Brain Scientist Your Brain Is Lying To You! Here's How I Discovered]] `1:12:14`
+- Trauma is bedoeld als informatie; het wordt problematisch wanneer je er een levensstijl van maakt en steeds hetzelfde circuit versterkt tot het automatisch draait. — [[0526 - No.1 Brain Scientist Your Brain Is Lying To You! Here's How I Discovered]] `1:22:44`
 - Rumineren en eindeloos herhalen van trauma in hetzelfde verhaal verdiept het neurale netwerk en kan identiteit worden; de uitweg is erkennen waarom het gebeurt en dan snel de aandacht omleiden. Wat je voedt wordt sterker en luider. ⚠️ — [[0624 - Neuroscientist Dr Sahar Yousef How to Break Phone Addiction and Focus]] `1:33:05`
 
 ## Protocollen
@@ -54,4 +58,4 @@ afleveringen: 11
 - **Zoomtechniek bij vastzittende gedachten**: Herken dat je zit in een lus (alles lijkt zinloos). → Zeg: ik ben de waarnemer, niet mijn gedachten. → Zoom uit: erken dat het zinloos kan lijken. → Zoom in: kies dit gesprek, deze omhelzing, deze maaltijd en voel het volledig. — [[0395 - Trevor Noah My Depression Was Linked To ADHD! Why I Left The Daily Show!]] `2:08:09`
 
 ## Verwant
-[[Resilience]], [[Therapy]], [[Grief]], [[Self-awareness]], [[Neuroplasticity]], [[Parenting]], [[Social media]], [[Empathy]], [[Leadership]], [[Trauma]], [[Motivation]], [[Vulnerability]], [[Confidence]], [[Anxiety]], [[Depression]]
+[[Resilience]], [[Neuroplasticity]], [[Therapy]], [[Grief]], [[Trauma]], [[Self-awareness]], [[Social media]], [[Parenting]], [[Empathy]], [[Gratitude]], [[Sleep]], [[Leadership]], [[Motivation]], [[Confidence]], [[Decision making]]

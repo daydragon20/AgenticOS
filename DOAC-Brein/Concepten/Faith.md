@@ -104,4 +104,4 @@ afleveringen: 13
 - **Zelf onderzoek doen naar Jezus**: Open het Evangelie van Matteüs en lees het. → Open het Evangelie van Johannes en lees het. → Onderzoek wie Jezus is en waarom dat ertoe doet. → Ga na wat zijn persoon betekent voor wie jij bent. — [[0561 - Christianity Expert The Historical Case for Jesus]] `2:06:25`
 
 ## Verwant
-[[Resilience]], [[Gratitude]], [[Authenticity]], [[Grief]], [[Fatherhood]], [[Social media]], [[Parenting]], [[Forgiveness]], [[Leadership]], [[Work-life balance]], [[Confidence]], [[Trauma]], [[Identity]], [[Communication]], [[Artificial intelligence]]
+[[Resilience]], [[Gratitude]], [[Authenticity]], [[Grief]], [[Fatherhood]], [[Social media]], [[Parenting]], [[Forgiveness]], [[Work-life balance]], [[Confidence]], [[Imposter syndrome]], [[Trauma]], [[Leadership]], [[Identity]], [[Communication]]

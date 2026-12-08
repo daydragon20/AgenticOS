@@ -25,4 +25,4 @@ afleveringen: 3
 - Pape schat dat de kans dat de vliegtuigpoging een zelfmoordaanslag was gestegen is van 75% naar 90%, omdat de poging tot overname pas kwam toen het toestel dicht bij Tel Aviv was, buiten bereik van Israelische jagers. ⚠️ — [[0630 - Iran War Expert If This Escalation Continues, 2027 Will Be Devastating!]] `38:02`
 
 ## Verwant
-[[Air power]], [[Escalation trap]], [[Strait of Hormuz]], [[Political violence]], [[Midterm elections]], [[Nuclear proliferation]], [[Intelligence]], [[Horizontal escalation]], [[Escalation of commitment]], [[Enriched uranium]], [[Sunk cost]], [[Regime change]], [[Adaptive systems]], [[Hegemonic transition]], [[Decapitation strike]]
+[[Air power]], [[Escalation trap]], [[Strait of Hormuz]], [[Political violence]], [[Midterm elections]], [[Escalation of commitment]], [[War of choice]], [[Hegemonic transition]], [[Regime change]], [[Nuclear proliferation]], [[Intelligence]], [[Nuclear deal]], [[Legacy]], [[Sunk cost]], [[Enriched uranium]]

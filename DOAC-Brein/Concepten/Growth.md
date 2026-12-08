@@ -22,4 +22,4 @@ afleveringen: 6
 - Groei en bijdrage zijn de spirituele behoeften: groei geeft het gevoel levend te zijn en iets te geven, wat betekenis creeert. Een relatie of bedrijf dat niet groeit, sterft. — [[0546 - Tony Robbins No One Is Ready For What's Coming! Why The Next Decade Will]] `1:01:37`
 
 ## Verwant
-[[Communication]], [[Leadership]], [[Identity]], [[Exercise]], [[Grief]], [[Purpose]], [[Parenting]], [[Career]], [[Social media]], [[Ego]], [[Focus]], [[Creativity]], [[Mental health]], [[Confidence]], [[Anxiety]]
+[[Communication]], [[Habit]], [[Exercise]], [[Identity]], [[Leadership]], [[Grief]], [[Purpose]], [[Relationships]], [[Creativity]], [[Career]], [[Mental health]], [[Social media]], [[Parenting]], [[Ego]], [[Focus]]

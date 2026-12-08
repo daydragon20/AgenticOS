@@ -32,4 +32,4 @@ afleveringen: 3
 - Patroonherkenning bij een persoon (bijvoorbeeld Stevens gasten die armen kruisen bij een moeilijke vraag) geeft je een signaal dat er emotie zit; benader dat met een vraag over het gevoel in plaats van 'waarom kruis je je armen?'. — [[0533 - Secret Service Agent Never Label Someone A Narcissist! This Habit Makes P]] `29:37`
 
 ## Verwant
-[[Stress]], [[Handshake]], [[Confidence]], [[Eye contact]], [[Communication]], [[Body language]], [[Leadership]], [[Narcissism]], [[Conversation]], [[First impression]], [[Attraction]], [[Affect labeling]], [[Warmth and competence]], [[Ambiversion]], [[Self-narrative]]
+[[Body language]], [[Confidence]], [[Eye contact]], [[Communication]], [[Stress]], [[Handshake]], [[Narcissism]], [[Leadership]], [[Fight or flight]], [[Emotional contagion]], [[Microexpression]], [[Personal branding]], [[Social strengths]], [[Hand gestures]], [[Intuition]]

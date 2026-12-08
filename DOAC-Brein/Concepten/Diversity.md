@@ -25,4 +25,4 @@ afleveringen: 6
 - CIA zocht in 2007, na de 9/11-commissie, meer diverse rekruten dan Ivy League-blanken; zijn etniciteit speelde mee. — [[0330 - CIA Spy Leave The USA Before 2030!, Why You Shouldn't Trust Your Gut!, I]] `34:39`
 
 ## Verwant
-[[Parenting]], [[Work-life balance]], [[Communication]], [[Entrepreneurship]], [[Leadership]], [[Imposter syndrome]], [[Authenticity]], [[Empathy]], [[Happiness]], [[Marketing]], [[Resilience]], [[Mental health]], [[Career]], [[Trust]], [[Purpose]]
+[[Work-life balance]], [[Entrepreneurship]], [[Parenting]], [[Communication]], [[Imposter syndrome]], [[Leadership]], [[Authenticity]], [[Marketing]], [[Happiness]], [[Empathy]], [[Resilience]], [[Mental health]], [[Relationships]], [[Career]], [[Family]]

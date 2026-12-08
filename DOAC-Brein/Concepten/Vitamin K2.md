@@ -21,4 +21,4 @@ afleveringen: 1
 - **Dagelijkse supplementen van de gast**: D3 en K2 → Omega-3 (visolie, twee capsules per dag) → Vitamine C 1 g → Inuline met FOS en kefir → Magnesium → Nattokinase circa 8.000 eenheden per dag → Sporenprobiotica (bacillus) — [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]] `01:43:02`
 
 ## Verwant
-[[Stem cell]], [[Omega-3]], [[Fatty liver]], [[Advanced glycation end products]], [[Toxins]], [[Resistant starch]], [[Inflammation]], [[Atherosclerosis]], [[Insulin resistance]], [[Vagus nerve]], [[Hyperinsulinemia]], [[Fasting]], [[Statin]], [[Mindfulness]], [[Small dense LDL]]
+[[Food]], [[Dietary fiber]], [[Vagus nerve]], [[Visceral fat]], [[Exercise]], [[Small dense LDL]], [[Mindfulness]], [[Intermittent fasting]], [[Omega-3]], [[Fatty liver]], [[Toxins]], [[Stem cell]], [[Mold]], [[Inflammation]], [[Fasting]]

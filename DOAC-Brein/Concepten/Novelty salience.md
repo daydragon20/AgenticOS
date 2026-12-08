@@ -21,4 +21,4 @@ afleveringen: 1
 - **Opmerkzaamheid van schoonheid**: Zoek actief iets moois elke dag → Wijs het aan anderen aan → Wissel gewoonten om habituatie te vermijden → Merk de beloning in oxytocine op — [[0502 - Neuroscience Expert Dr. Tara Swart on Evidence We Can Communicate After D]] `1:33:49`
 
 ## Verwant
-[[Altered states of consciousness]], [[Neuroaesthetics]], [[Latent inhibition]], [[Inflammation]], [[Signs]], [[Reticular activating system]], [[Hebbian learning]], [[Purpose]], [[Gut-brain axis]], [[Confirmation bias]], [[Vagus nerve]], [[Trauma]], [[Shared vulnerability model]], [[Fascia]], [[Sixth sense]]
+[[Fascia]], [[Vagus nerve]], [[Latent inhibition]], [[Terminal lucidity]], [[Intuition]], [[Hebbian learning]], [[Creativity]], [[Dark retreat]], [[Near-death experience]], [[Somatic therapy]], [[Dysbiosis]], [[Signs]], [[Neuroaesthetics]], [[Inflammation]], [[Gratitude]]

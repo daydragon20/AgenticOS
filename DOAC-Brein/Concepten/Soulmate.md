@@ -20,4 +20,4 @@ afleveringen: 2
 - Vergelijk je partner niet met een denkbeeldige ideale partner: die wint altijd. Zelfs de romantische film Titanic is perfect omdat het eindigde voordat het kon mislukken. Laat een ongelukkig stel vertellen hoe ze elkaar ontmoetten: dan worden ze zachter. — [[0352 - The Divorce Expert 86% of People Who Divorce Remarry! Why Sex Is Causing]] `1:41:20`
 
 ## Verwant
-[[Grief]], [[Communication]], [[Passion]], [[Career]], [[Leadership]], [[Thought observation]], [[Loneliness]], [[Vulnerability]], [[Social expectations]], [[Failure]], [[Relationships]], [[Heartbreak]], [[Emotional regulation]], [[Cancel culture]], [[Comparison]]
+[[Communication]], [[Grief]], [[Emotional regulation]], [[Love languages]], [[Comparison]], [[Resilience]], [[Ambition]], [[Social expectations]], [[Personal responsibility]], [[Relationships]], [[Loneliness]], [[Creativity]], [[Exercise]], [[External validation]], [[Identity]]

@@ -17,4 +17,4 @@ afleveringen: 1
 - Vraag je het iedereen, dan zeggen ze 500 dollar; vraag je het de top 1%, dan zeggen ze 5.000-20.000 dollar. Laat je prijs dus niet naar de luide 90% trekken. — [[0430 - The Money Making Expert The 7,11,4 Hack That Turns $1 Into $10K Per Month]] `49:36`
 
 ## Verwant
-[[Entrepreneurial pyramid]], [[Personal brand]], [[Dunbar's number]], [[Baby boomers]], [[Situational model]], [[Pitch publish product profile partnerships]], [[Product-market fit]], [[Work-life balance]], [[Parasocial relationship]], [[Power law]], [[Environment]], [[Entrepreneurial apprenticeship]], [[Leverage]], [[Intellectual property]], [[Goal setting]]
+[[Entrepreneurial apprenticeship]], [[Environment]], [[Intellectual property]], [[Work-life balance]], [[AI]], [[Product-market fit]], [[Situational model]], [[Dunbar's number]], [[Customer needs analysis]], [[Leverage]], [[Side hustle]], [[Compound growth]], [[Parasocial relationship]], [[Power law]], [[Personal brand]]

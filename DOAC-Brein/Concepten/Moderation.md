@@ -17,4 +17,4 @@ afleveringen: 1
 - Alles-of-niets-denken geeft schaamte; matigen is vaak succesvoller na een periode van onthouding, en zelfs minder gebruiken is lovenswaardig. — [[0543 - Dopamine Expert Short Form Videos Are Frying Your Brain! This Is A Dopami]] `1:38:52`
 
 ## Verwant
-[[Parenting]], [[Reward pathway]], [[Habit]], [[Stress]], [[Relapse]], [[Self-awareness]], [[Loneliness]], [[Habit stacking]], [[Narrative]], [[Craving]], [[Anhedonia]], [[Rat Park]], [[Relationships]], [[Neuroadaptation]], [[Withdrawal]]
+[[Rat Park]], [[Reward pathway]], [[Homeostasis]], [[Learning]], [[12-step program]], [[Relationships]], [[Willpower]], [[Environment]], [[Habit]], [[Self-binding]], [[Dopamine]], [[Loneliness]], [[ADHD]], [[Compulsive behavior]], [[Exercise]]

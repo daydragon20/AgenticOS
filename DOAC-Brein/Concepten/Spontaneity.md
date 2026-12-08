@@ -16,4 +16,4 @@ afleveringen: 1
 - Relatietijd hoeft niet strak ingepland: dagelijks ontbijten, bewust iets leuks in het vooruitzicht hebben, spontaan een half uur samen doorbrengen en meedoen aan iets wat de ander dierbaar is houdt de band sterk. — [[0191 - Gabby Logan Opens Up About Her Heartbreaking Past]] `1:14:50`
 
 ## Verwant
-[[Parenting]], [[Menopause]], [[Hobby]], [[Leadership]], [[Imposter syndrome]], [[Purpose]], [[Marriage]], [[Avoidance]], [[Hormone replacement therapy]], [[Trauma]], [[Empathy]], [[Dating]], [[Therapy]], [[Prostate cancer]], [[Hard work]]
+[[Resilience]], [[Marriage]], [[Dating]], [[Masculinity]], [[Midlife crisis]], [[Imposter syndrome]], [[Mental health]], [[Networking]], [[Hormone replacement therapy]], [[Parenting]], [[Avoidance]], [[Trauma]], [[Diversity]], [[Prostate cancer]], [[Cardiac arrest]]

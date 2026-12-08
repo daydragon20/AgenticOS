@@ -38,4 +38,4 @@ afleveringen: 8
 - Voor een gewone baan hoef je geen zeven dagen te werken, maar wie aan de top wil moet meer werken; Emma zegt eerlijk te zijn dat succesvolle mensen vaak elke dag werk doen en snel reageren. Wie zegt dat het zonder 150 procent kan, is niet eerlijk. ⚠️ — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]] `33:01`
 
 ## Verwant
-[[Leadership]], [[Focus]], [[Hiring]], [[Burnout]], [[Success]], [[Social media]], [[Empathy]], [[Identity]], [[Resilience]], [[Mental health]], [[Communication]], [[Work-life balance]], [[Career]], [[Sleep]], [[Money]]
+[[Leadership]], [[Burnout]], [[Focus]], [[Hiring]], [[Resilience]], [[Relationships]], [[Identity]], [[Mental health]], [[Social media]], [[Success]], [[Communication]], [[Empathy]], [[Work-life balance]], [[Career]], [[Sleep]]

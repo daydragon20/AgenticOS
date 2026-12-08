@@ -13,4 +13,4 @@ afleveringen: 1
 - 'Me-me-me syndrome': in dignity cultures als de VS draait alles om het eigen gevoel en eigen succes. We doen veel zelfreflectie en weinig reflectie op de ander; goede onderhandelaars besteden meer dan de helft van hun tijd aan het denken over de ander. — [[0533 - Secret Service Agent Never Label Someone A Narcissist! This Habit Makes P]] `39:54`
 
 ## Verwant
-[[Cognitive inhibition]], [[Multiple goals theory]], [[Theory of mind]], [[Trust]], [[Leadership]], [[Rapport]], [[Halo effect]], [[Gaslighting]], [[Emotional regulation]], [[Active listening]], [[Decision making]], [[Baseline behavior]], [[Empathy accuracy]], [[Self-congruence]], [[Influence]]
+[[Active listening]], [[Emotional regulation]], [[Multiple goals theory]], [[Gaslighting]], [[Hindsight bias]], [[Nonverbal communication]], [[Ambiguity]], [[Cognitive load]], [[Cognitive inhibition]], [[Self-congruence]], [[Baseline behavior]], [[Halo effect]], [[Self-trust]], [[Decision making]], [[Rapport]]

@@ -16,4 +16,4 @@ afleveringen: 1
 - Daniel pleit voor asset income: eerst een asset, dan opbrengst. Traditionele assets (kunst, wijn, horloges) zijn voor wie al geld heeft; performance assets (IP, media, code, data) bouw je zelf en zijn nu voor iedereen met telefoon en laptop mogelijk. — [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]] `37:42`
 
 ## Verwant
-[[First impression]], [[Arbitrage]], [[Status]], [[Mentorship]], [[Motivation]], [[Positioning]], [[Unfair advantage]], [[Pitching]], [[Total addressable market]], [[Friction]], [[Content creation]], [[Passive income]], [[Targeting]], [[Partnerships]], [[Confidence]]
+[[Proof]], [[Active listening]], [[Motivation]], [[Arbitrage]], [[Marketing affinity loop]], [[Resilience]], [[Value metrics]], [[Private equity]], [[Hiring]], [[Franchise]], [[Total addressable market]], [[Marketing]], [[Positioning]], [[Preparation]], [[Targeting]]

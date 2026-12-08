@@ -18,4 +18,4 @@ afleveringen: 1
 - Sociale regels zijn de 'spelregels van de headset': wie ze breekt (bijvoorbeeld niet betalen in de winkel) krijgt gevolgen. Hoffman zegt de headset te overstijgen maar zich te laten verliezen in het spel. — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]] `52:16`
 
 ## Verwant
-[[Meditation]], [[Perception]], [[Curiosity]], [[Non-attachment]], [[Ethics of technology]], [[Simulation theory]], [[Spacetime]], [[Suffering]], [[Conscious agent theory]], [[Christianity]], [[Meaning of life]], [[Dreaming]], [[Trauma]], [[Artificial intelligence]], [[Ego]]
+[[Conscious agent theory]], [[Christianity]], [[Society]], [[Active inference]], [[Creativity]], [[Non-attachment]], [[Suffering]], [[Fitness payoff]], [[Spirituality]], [[Identity]], [[Near-death experience]], [[Reality]], [[Meditation]], [[Acceptance]], [[Artificial intelligence]]

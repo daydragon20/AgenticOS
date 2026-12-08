@@ -26,4 +26,4 @@ afleveringen: 2
 - Venezuela bleef bij fase 1: Maduro werd weggenomen, het regime bleef en de olieontwikkeling stokte omdat oliebedrijven niet voor de VS wilden sterven; het toont wat gebeurt als men niet naar fase 2 gaat. ⚠️ — [[0562 - Are We Trapped In An Unwinnable War With Iran]] `1:11:27`
 
 ## Verwant
-[[Nuclear proliferation]], [[Intelligence]], [[Decapitation strike]], [[Legacy]], [[Uranium enrichment]], [[International law]], [[Burden sharing]], [[Strongman multipolar world]], [[Corroboration]], [[Autonomous weapons]], [[Proxy warfare]], [[War of attrition]], [[Title 10 vs Title 50]], [[Strong leader vs strong arm]], [[Circular reporting]]
+[[Nuclear proliferation]], [[Intelligence]], [[Legacy]], [[Decapitation strike]], [[War of attrition]], [[Echo chamber]], [[Cognitive dissonance]], [[Strong leader vs strong arm]], [[Circular reporting]], [[Disinformation]], [[Supply chain risk]], [[Nuclear deterrence]], [[Surveillance state]], [[Proxy warfare]], [[Strongman multipolar world]]

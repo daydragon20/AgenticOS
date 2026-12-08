@@ -17,4 +17,4 @@ afleveringen: 1
 - Hadza rusten en zitten even lang als wij (gemeten met versnellingsmeters), maar op de grond, gehurkt of geknield, waarbij je voortdurend wat spieractiviteit hebt. Stoelen halen die lage spieractiviteit weg; de oudste bekende stoelen zijn ongeveer 5000 jaar oud. — [[0323 - The Brain Professor Popular Treat Now Considered Deadlier Than Smoking!,]] `36:13`
 
 ## Verwant
-[[Hippocampus]], [[Mediterranean diet]], [[Air pollution]], [[Physical activity]], [[Social connection]], [[Cognitive reserve]], [[Exercise snacks]], [[Myokines]], [[Neurogenesis]], [[Endocannabinoid system]], [[Alzheimer's disease]], [[Alcohol]], [[Cognitively challenging exercise]], [[Sedentary behavior]], [[Habit formation]]
+[[Physical activity]], [[Myokines]], [[Endocannabinoid system]], [[Cognitively challenging exercise]], [[BDNF]], [[Social connection]], [[Air pollution]], [[Sedentary behavior]], [[Alzheimer's disease]], [[Mediterranean diet]], [[Cognitive reserve]], [[Exercise snacks]], [[Brain training]], [[Green exercise]], [[Habit formation]]

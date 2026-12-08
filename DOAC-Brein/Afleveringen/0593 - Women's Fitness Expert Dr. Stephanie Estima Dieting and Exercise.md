@@ -13,15 +13,15 @@ concepten:
   - "[[Progressive overload]]"
   - "[[Muscle mass]]"
   - "[[Bone density]]"
-  - "[[Caloric deficit]]"
-  - "[[Carbohydrates]]"
+  - "[[Calorie deficit]]"
+  - "[[Carbohydrate]]"
   - "[[Low-carb diet]]"
   - "[[Intermittent fasting]]"
   - "[[Menstrual cycle]]"
   - "[[Thyroid]]"
   - "[[Protein]]"
   - "[[Muscle protein synthesis]]"
-  - "[[Ketones]]"
+  - "[[Ketone]]"
   - "[[Magnesium]]"
   - "[[Omega-3]]"
   - "[[Vitamin D]]"
@@ -62,19 +62,19 @@ De gast wil vrouwen weghalen bij 'kleiner worden' als doel en richting 'winnen' 
 - Het getal op de weegschaal is slechts je verhouding met de zwaartekracht. Waarde van vrouwen zit niet in kleiner worden; de gast wil de focus verleggen van verliezen naar winnen (spier, botdichtheid, pezen/banden). `03:36` — [[Body composition]], [[Muscle mass]]
 - Het najagen van slank-zijn ten koste van al het andere maakt het onwaarschijnlijk dat je zwaar genoeg traint, genoeg eet en voldoende botdichtheid bouwt; op je 65e kun je osteoporose hebben ondanks een kleine kledingmaat. `05:12` — [[Bone density]], [[Strength training]]
 - Een gezond vetpercentage bij vrouwen is volgens de gast ongeveer 18-25%; essentieel vet is 10-13%. Zij stond op 11% bij een figure-wedstrijd, verloor haar menstruatie en kreeg hormonale problemen; ondertussen kreeg ze complimenten terwijl ze ongezond was. `07:19` — [[Body composition]], [[Menstrual cycle]]
-- Je kunt niet op één plek vet verliezen (spot reduce). Algemeen vet verlies vraagt krachttraining plus een calorietekort via minder eten of meer output. `14:32` — [[Caloric deficit]], [[Strength training]]
-- Alleen minder eten werkt op lange termijn niet: honger- en stresshormonen drijven je op een gegeven moment weer naar meer eten. Daarom kiest de gast voor vrouwen liever aan de uitgavenkant (meer bewegen) dan strikt meten en wegen. `15:04` — [[Caloric deficit]]
-- Wie train hard maar te weinig eet (exorcist Emily) mist de energie voor herstel; het onderscheid tussen inspanning en voeding is vaak de fout. `16:37` — [[Recovery]], [[Caloric deficit]]
+- Je kunt niet op één plek vet verliezen (spot reduce). Algemeen vet verlies vraagt krachttraining plus een calorietekort via minder eten of meer output. `14:32` — [[Calorie deficit]], [[Strength training]]
+- Alleen minder eten werkt op lange termijn niet: honger- en stresshormonen drijven je op een gegeven moment weer naar meer eten. Daarom kiest de gast voor vrouwen liever aan de uitgavenkant (meer bewegen) dan strikt meten en wegen. `15:04` — [[Calorie deficit]]
+- Wie train hard maar te weinig eet (exorcist Emily) mist de energie voor herstel; het onderscheid tussen inspanning en voeding is vaak de fout. `16:37` — [[Recovery]], [[Calorie deficit]]
 - Krachttraining traint ook je veerkracht: je zet jezelf vrijwillig in ongemak, wat grit en mentale weerbaarheid bouwt. Training hielp haar door een scheiding heen. `19:14` — [[Strength training]]
-- Een temporele laag-koolhydraat- of ketodiet is zinvol voor type 2 diabetes of PCOS (glucoseopname, cyclus), maar de gast vergelijkt blijvend schrappen van koolhydraten met voor altijd antibiotica blijven slikken na één kuur. `20:17` — [[Low-carb diet]], [[Carbohydrates]], [[PCOS]]
-- Te lang te weinig koolhydraten of calorieën remt de schildklier: koude handen, zeer zware menstruatie, haaruitval en het uitvallen van het buitenste derde deel van de wenkbrauw zijn signalen. Haar valt als eerste, want het is voor overleving onnodig. `22:26` — [[Thyroid]], [[Carbohydrates]]
-- Het koolhydraat-insulinemodel van obesitas is volgens haar grotendeels verlaten; het probleem is overconsumptie van calorieën (koolhydraten, vet, totaal), niet koolhydraten op zich. `23:29` ⚠️ *betwist* — [[Carbohydrates]], [[Caloric deficit]]
+- Een temporele laag-koolhydraat- of ketodiet is zinvol voor type 2 diabetes of PCOS (glucoseopname, cyclus), maar de gast vergelijkt blijvend schrappen van koolhydraten met voor altijd antibiotica blijven slikken na één kuur. `20:17` — [[Low-carb diet]], [[Carbohydrate]], [[PCOS]]
+- Te lang te weinig koolhydraten of calorieën remt de schildklier: koude handen, zeer zware menstruatie, haaruitval en het uitvallen van het buitenste derde deel van de wenkbrauw zijn signalen. Haar valt als eerste, want het is voor overleving onnodig. `22:26` — [[Thyroid]], [[Carbohydrate]]
+- Het koolhydraat-insulinemodel van obesitas is volgens haar grotendeels verlaten; het probleem is overconsumptie van calorieën (koolhydraten, vet, totaal), niet koolhydraten op zich. `23:29` ⚠️ *betwist* — [[Carbohydrate]], [[Calorie deficit]]
 - 97-98% van de vrouwen heeft de hormonale omgeving niet om te 'bulken'; mannen hebben 10-20 keer meer testosteron. Het gevoel van 'dikker' worden aan het begin is zwelling van de spier en een vetlaag erboven. `25:34` — [[Muscle mass]], [[Strength training]]
 - Het vrouwelijk lichaam is gevoeliger voor voedselbeschikbaarheid: de eierstokken (ongeveer 100.000 mitochondriën per eicel) scannen of het veilig is zwanger te worden. Te vaak of te lang vasten kan een hongersignaal geven en de eisprong uitschakelen. `27:40` — [[Intermittent fasting]], [[Menstrual cycle]]
 - Vasten leert je niet hoe je eet als je niet vast; in een beperkt eetvenster wordt het moeilijker genoeg eiwit, koolhydraten en vet binnen te krijgen. `28:40` — [[Intermittent fasting]], [[Protein]]
 - Spier opbouwen kan op meerdere manieren, niet alleen zwaar: meer volume, kortere rust (dichtheid) of dichter bij falen werken ook als progressieve overbelasting. `30:15` — [[Progressive overload]], [[Muscle mass]]
 - Het 15-minutenvenster na training voor eiwit is grotendeels onwaar: spieren bouwen 10-72 uur eiwitfabrieken. Totale eiwitten en calorieën over 24 uur tellen. `30:46` — [[Muscle protein synthesis]], [[Protein]]
-- Voor de training eten (een beetje eiwit en koolhydraten) is ideaal en verbetert altijd de prestatie volgens de eigen ervaring van de gast; als dat niet kan, gebruikt zij ketonen. `31:18` — [[Carbohydrates]], [[Ketones]]
+- Voor de training eten (een beetje eiwit en koolhydraten) is ideaal en verbetert altijd de prestatie volgens de eigen ervaring van de gast; als dat niet kan, gebruikt zij ketonen. `31:18` — [[Carbohydrate]], [[Ketone]]
 - Squats, deadlifts, presses en pull-ups zijn geen mannenoefeningen maar fundamentele bewegingspatronen voor iedereen. `33:23` — [[Strength training]]
 - Je kunt niet spot-reduceren, maar wel 'spot-bouwen': spiergroepen die een zandloperfiguur geven zijn de zijdelingse schouderspieren, lats, bilspieren, adductoren en de kern/bekkenbodem. `34:23` — [[Body composition]], [[Muscle mass]]
 - Het vrouwelijk bekken is breder en ondieper; de Q-hoek is groter en het dijbeen staat meer naar binnen. Daardoor komen vrouwen meer 'knock-kneed' en worden schuifkrachten op de binnenkant van de knie groter, met hoger risico op bandletsel (ACL), vooral bij vermoeidheid. `38:32` — [[ACL injury]]
@@ -110,13 +110,13 @@ De gast wil vrouwen weghalen bij 'kleiner worden' als doel en richting 'winnen' 
 ## Concreet advies
 - **Begin als je overweldigd bent met kleine winst: wandel 5.000-7.000 stappen per dag.** — Een snelle overwinning voorkomt analyse-paralyse en bevestigt niet het beeld van falen. **Hoe:** Eerst alleen stappen; bouw daarna geleidelijk meer lagen op. *(voor: Mensen die overweldigd zijn door informatie en nog niets doen)* `12:30` — [[Habit stacking]]
 - **Ga niet voor een kleiner getal maar voor meer spier, bot en pees/band-capaciteit.** — Skinny fat (TOFI) vrouwen verliezen bot en spier door angst voor gewichten en lage calorieën. **Hoe:** Eet voldoende en til zwaar genoeg in plaats van te beperken. `13:00` — [[Muscle mass]], [[Bone density]]
-- **Eet genoeg om je training te dragen als je veel traint.** — Onder-eten bij hard trainen is een mismatch en schaadt herstel. **Hoe:** Zorg dat inname past bij uitgave; vuur je lifts en herstel, straf jezelf niet. *(voor: Hard trainende vrouwen met angst om aan te komen)* `16:37` — [[Caloric deficit]], [[Recovery]]
-- **Gebruik krachttraining plus calorietekort om vet te verliezen; zoek het tekort vooral in meer beweging.** — Makkelijker volhouden en je blijft genoeg substraat houden voor spier, bot en collageen. **Hoe:** Bepaal je onderhoudscalorieën en overschrijd die met extra wandelen of iets dat honger en cortisol niet opjaagt. `15:36` — [[Caloric deficit]], [[Strength training]]
+- **Eet genoeg om je training te dragen als je veel traint.** — Onder-eten bij hard trainen is een mismatch en schaadt herstel. **Hoe:** Zorg dat inname past bij uitgave; vuur je lifts en herstel, straf jezelf niet. *(voor: Hard trainende vrouwen met angst om aan te komen)* `16:37` — [[Calorie deficit]], [[Recovery]]
+- **Gebruik krachttraining plus calorietekort om vet te verliezen; zoek het tekort vooral in meer beweging.** — Makkelijker volhouden en je blijft genoeg substraat houden voor spier, bot en collageen. **Hoe:** Bepaal je onderhoudscalorieën en overschrijd die met extra wandelen of iets dat honger en cortisol niet opjaagt. `15:36` — [[Calorie deficit]], [[Strength training]]
 - **Gebruik laag-koolhydraat alleen tijdelijk.** — Te lang laag-koolhydraat remt de schildklier. **Hoe:** Houd het aan tot het doel is bereikt (stofwisseling verbeteren, gewicht, cyclus), daarna weer koolhydraten. *(voor: Vrouwen met type 2 diabetes of PCOS, tijdelijk)* *(niet voor: Wie al koude handen, haaruitval of cyclusproblemen heeft)* `20:17` — [[Low-carb diet]], [[Thyroid]]
 - **Til zwaar of dicht bij falen; wees niet bang om bulky te worden.** — 97-98% van de vrouwen kan niet bulken. **Hoe:** Progressieve overbelasting via gewicht, volume of kortere rust, 1-3 herhalingen van falen. `25:04` — [[Progressive overload]], [[Muscle mass]]
 - **Vast niet lang; sluit de eetdag 2-3 uur voor het slapen en eet 's ochtends.** — Lange vasten kunnen de cyclus uitschakelen en maken genoeg eten moeilijk. **Hoe:** Etenstijd stoppen 2-3 uur voor bed, 8-9 uur slapen, dan ontbijten (circa 10-11 uur vast). *(voor: Vrouwen die vasten)* *(niet voor: Vrouwen met cyclusproblemen of te lage energie-inname)* `28:10` — [[Intermittent fasting]], [[Menstrual cycle]]
-- **Eet voor je traint indien mogelijk.** — Bloedsuiker en beschikbare brandstof voor de training; prestatie is altijd beter. **Hoe:** Een beetje eiwit en koolhydraten voor de training. `31:18` — [[Carbohydrates]], [[Protein]]
-- **Neem ketonen vóór de training als je 's ochtends vroeg niets kunt eten.** — Een brandstof die het lichaam kent en die neurale drive geeft bij grote spiergroepen. **Hoe:** Ketonen drank voor een vroege training; groot eten daarna. *(voor: Wie vroeg traint en geen maaltijd verdraagt)* `31:48` — [[Ketones]]
+- **Eet voor je traint indien mogelijk.** — Bloedsuiker en beschikbare brandstof voor de training; prestatie is altijd beter. **Hoe:** Een beetje eiwit en koolhydraten voor de training. `31:18` — [[Carbohydrate]], [[Protein]]
+- **Neem ketonen vóór de training als je 's ochtends vroeg niets kunt eten.** — Een brandstof die het lichaam kent en die neurale drive geeft bij grote spiergroepen. **Hoe:** Ketonen drank voor een vroege training; groot eten daarna. *(voor: Wie vroeg traint en geen maaltijd verdraagt)* `31:48` — [[Ketone]]
 - **Train 3-4 dagen per week kracht, afwisselend boven- en onderlichaam.** — Basis voor spier, bot en zandloperfiguur. **Hoe:** Wissel push en pull; denk in spiergroepen; ook 2 dagen per week geeft resultaat. `34:23` — [[Strength training]]
 - **Doe ongeveer 10 sets per spiergroep per week, 1-3 herhalingen van falen.** — Dat is voldoende prikkel om te groeien en niet veel. **Hoe:** Bijvoorbeeld hip thrusts: 4 sets telt als één van de 10; let op trager bewegen, minder bereik en een gewicht dat zwaarder voelt (inspanning 8-9 van 10). `35:57` — [[Progressive overload]], [[Muscle mass]]
 - **Probeer een bredere squatstand met uitgedraaide voeten als de standaardstand niet werkt.** — Vrouwelijk dijbeen is vaker naar binnen gedraaid; zo kom je dieper. **Hoe:** Voeten breder dan heupbreedte en naar buiten gedraaid; speel met wat prettig voelt. *(voor: Vrouwen die moeite hebben met de standaard squatinstructie)* `42:44` — [[Strength training]]
@@ -268,7 +268,7 @@ De gast wil vrouwen weghalen bij 'kleiner worden' als doel en richting 'winnen' 
 - Nothing to Lose: Build the Dream Body You Want Today, Gain the Strength and Mobility You'll Need Tomorrow - Dr. Stephanie Estima
 
 ## Concepten
-[[Strength training]], [[Progressive overload]], [[Muscle mass]], [[Bone density]], [[Caloric deficit]], [[Carbohydrates]], [[Low-carb diet]], [[Intermittent fasting]], [[Menstrual cycle]], [[Thyroid]], [[Protein]], [[Muscle protein synthesis]], [[Ketones]], [[Magnesium]], [[Omega-3]], [[Vitamin D]], [[Creatine]], [[Collagen]], [[Electrolytes]], [[Sprint training]], [[VO2 max]], [[HIIT]], [[Zone 2 training]], [[PCOS]], [[Cortisol]], [[Insulin resistance]], [[Pelvic floor]], [[ACL injury]], [[Deceleration training]], [[Tendon and ligament strength]], [[Fall prevention]], [[Menopause]], [[Hormone replacement therapy]], [[Recovery]], [[Sleep]], [[Sauna]], [[Habit stacking]], [[Body composition]]
+[[Strength training]], [[Progressive overload]], [[Muscle mass]], [[Bone density]], [[Calorie deficit]], [[Carbohydrate]], [[Low-carb diet]], [[Intermittent fasting]], [[Menstrual cycle]], [[Thyroid]], [[Protein]], [[Muscle protein synthesis]], [[Ketone]], [[Magnesium]], [[Omega-3]], [[Vitamin D]], [[Creatine]], [[Collagen]], [[Electrolytes]], [[Sprint training]], [[VO2 max]], [[HIIT]], [[Zone 2 training]], [[PCOS]], [[Cortisol]], [[Insulin resistance]], [[Pelvic floor]], [[ACL injury]], [[Deceleration training]], [[Tendon and ligament strength]], [[Fall prevention]], [[Menopause]], [[Hormone replacement therapy]], [[Recovery]], [[Sleep]], [[Sauna]], [[Habit stacking]], [[Body composition]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Vitamine D meten en aanvullen]] *(24 afl.)*

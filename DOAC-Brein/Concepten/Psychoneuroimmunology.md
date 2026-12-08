@@ -18,4 +18,4 @@ afleveringen: 2
 - Er is een grote kloof tussen onderzoek naar de mind-body-connectie en de medische praktijk; artsen en psychiaters zijn er nauwelijks in getraind. Eerste stap: zorgverleners opleiden zodat ze bij chronische klachten ook vragen wat er speelt. — [[0289 - Doctor Gabor Mate I Regret My Interview With Prince Harry! The Shocking L]] `59:46`
 
 ## Verwant
-[[Healthy anger]], [[Stress]], [[Attachment]], [[Workaholism]], [[Authenticity]], [[Trauma]], [[Limiting belief]], [[Trauma-triggering]], [[Compassion]], [[Awareness]], [[ADHD]], [[Big T trauma]], [[Medicalization]], [[Self-worth]], [[Epigenetics]]
+[[Attachment]], [[Workaholism]], [[Trauma]], [[Healthy anger]], [[Authenticity]], [[Stress]], [[Awareness]], [[Big T trauma]], [[Small t trauma]], [[Limiting belief]], [[ADHD]], [[Dopamine]], [[Creativity]], [[Trauma-triggering]], [[Acceptance]]

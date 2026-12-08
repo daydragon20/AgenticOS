@@ -21,4 +21,4 @@ afleveringen: 3
 - Te veel insuline veroorzaakt zelf insulineresistentie, omdat cellen bij overmatige stimulus ongevoelig worden. Een infuus met insuline maakt je binnen uren minder gevoelig. — [[0544 - Top Insulin Expert Insulin Is More Dangerous Than Sugar! This Will Strip]] `18:13`
 
 ## Verwant
-[[Insulin resistance]], [[Fatty liver]], [[Inflammation]], [[Fasting]], [[Autophagy]], [[Ketosis]], [[Visceral fat]], [[Carbohydrate]], [[Insulin]], [[Ketogenic diet]], [[Stem cell]], [[Omega-3]], [[Advanced glycation end products]], [[Toxins]], [[Resistant starch]]
+[[Insulin resistance]], [[Visceral fat]], [[Fatty liver]], [[Inflammation]], [[Fasting]], [[Autophagy]], [[Ketosis]], [[Carbohydrate]], [[Insulin]], [[Ketogenic diet]], [[Food]], [[Dietary fiber]], [[Vagus nerve]], [[Vitamin K2]], [[Exercise]]

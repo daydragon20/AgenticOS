@@ -14,4 +14,4 @@ afleveringen: 2
 - De pandemie maakte hem gelukkiger doordat het werkritme stilviel, ondanks het financiële effect; zijn drang tot werken komt voort uit angst dat anderen werken terwijl hij dat niet doet. — [[0102 - David Gandy Highest Paid Male Model Opens Up About Insecurities & Imposte]] `44:01`
 
 ## Verwant
-[[Gold medal depression]], [[Introversion]], [[Imposter syndrome]], [[Risk taking]], [[Cyberbullying]], [[Strategy]], [[Fashion]], [[Luck]], [[Self-criticism]], [[Work-life balance]], [[Failure]], [[Goal setting]], [[Anxiety]], [[Resilience]], [[Sustainability]]
+[[Luck]], [[Resilience]], [[Personal branding]], [[Work-life balance]], [[Self-criticism]], [[Cyberbullying]], [[Entrepreneurship]], [[Imposter syndrome]], [[Anxiety]], [[Goal setting]], [[Introversion]], [[Sustainability]], [[Strategy]], [[Fashion]], [[Risk taking]]

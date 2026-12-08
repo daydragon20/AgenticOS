@@ -31,4 +31,4 @@ afleveringen: 5
 - Zelf eerlijk en streng zijn over wat je goed en slecht doet leidt tot zelfwaardering; escapisme zoals reality-tv is even schadelijk als drugs omdat het het bouwen van je eigen leven vervangt. — [[0527 - The Woman Who Makes Millionaires Only 1% of People Do This! The PPF Frame]] `1:43:15`
 
 ## Verwant
-[[Trauma]], [[Therapy]], [[Alcohol]], [[Creativity]], [[Attachment style]], [[Self-awareness]], [[Anxiety]], [[Identity]], [[People pleasing]], [[Happiness]], [[Resentment]], [[Vulnerability]], [[Authenticity]], [[Resilience]], [[Meditation]]
+[[Trauma]], [[Therapy]], [[Creativity]], [[Alcohol]], [[Identity]], [[Attachment style]], [[Imposter syndrome]], [[Self-awareness]], [[Anxiety]], [[Happiness]], [[People pleasing]], [[Resentment]], [[Resilience]], [[Vulnerability]], [[Authenticity]]

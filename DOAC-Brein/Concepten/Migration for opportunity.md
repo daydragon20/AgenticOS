@@ -18,4 +18,4 @@ afleveringen: 1
 - De eerste vraag voor jonge mensen moet zijn: waar wil ik naartoe verhuizen? Blijf niet vanuit comfort bij familie en vrienden op je 23e; daar is later tijd voor. Wie een tech-bedrijf wil, moet naar de plek waar de kansen zijn en is anders sterk in het nadeel. — [[0162 - Malcolm Gladwell Working From Home Is Destroying Us!]] `16:16`
 
 ## Verwant
-[[Parenting]], [[Career]], [[Role models]], [[Curiosity]], [[Public speaking]], [[Innovation]], [[Insecurity as motivation]], [[Timing]], [[Remote work]], [[Anger]], [[Work-life balance]], [[Storytelling]], [[Relationships]], [[Management]], [[Peak-end rule]]
+[[Role model]], [[Steve Jobs]], [[Storytelling]], [[Contempt]], [[Hiring]], [[Work-life balance]], [[Relationships]], [[Creativity]], [[Neglect]], [[Benign neglect]], [[Podcasting]], [[Career]], [[Timing]], [[Humility]], [[Anger]]

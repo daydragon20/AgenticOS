@@ -16,4 +16,4 @@ afleveringen: 1
 - Geld uitgeven aan ervaringen maakt gelukkiger dan aan spullen: spullen zijn een onwinbare statusrace, ervaringen worden deel van wie je bent, zeker met vrienden. — [[0440 - Behavioural Psychologist We're Not Having Enough Sex! Fat Makes You Attra]] `1:31:14`
 
 ## Verwant
-[[Status]], [[Hunter-gatherers]], [[Neurodiversity]], [[Social connection]], [[Loneliness]], [[Justice]], [[Fertility rate]], [[Marriage]], [[Honest signals]], [[Autonomy]], [[Allomothering]], [[Dating apps]], [[Anxiety]], [[Kindness]], [[Sexual selection]]
+[[Pornography]], [[Honest signals]], [[Sexual plasticity]], [[Marriage]], [[Fertility rate]], [[Easterlin paradox]], [[Loneliness]], [[Social connection]], [[Justice]], [[Exercise]], [[Pets]], [[Evolutionary psychology]], [[Allomothering]], [[Sexual selection]], [[Neurodiversity]]

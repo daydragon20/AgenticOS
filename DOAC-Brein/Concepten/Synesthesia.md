@@ -15,4 +15,4 @@ afleveringen: 2
 - Synesthesie, vermenging van zintuigen (letters die kleuren oproepen), komt voor bij minstens 3% van de bevolking en is geen aandoening maar een alternatieve waarneming. — [[0574 - Stanford Neuroscientist What Forgetting Your Dreams Says About Your Brain]] `1:11:29`
 
 ## Verwant
-[[REM sleep]], [[Sleep]], [[Melatonin]], [[Weight gain]], [[Cognitive behavioral therapy for insomnia]], [[Sleep apnea]], [[Restless legs syndrome]], [[Insulin resistance]], [[Sleep hygiene]], [[Narcolepsy]], [[Chronotype]], [[Sleep reactivity]], [[Free will]], [[Blue light]], [[Sleepwalking]]
+[[REM sleep]], [[Sleep]], [[Weight gain]], [[Narcolepsy]], [[Smell]], [[Sleep hygiene]], [[Restless legs syndrome]], [[Genetics]], [[Sleepwalking]], [[Chronotype]], [[Local sleep]], [[Melatonin]], [[Alzheimer's disease]], [[Free will]], [[Sleep reactivity]]

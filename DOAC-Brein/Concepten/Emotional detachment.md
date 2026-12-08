@@ -17,4 +17,4 @@ afleveringen: 1
 - Een gezonde emotionele afstand tot je bedrijf, het besef dat jij niet hetzelfde bent als het bedrijf en dat het doorgaat of faalt zonder jou, zou hem eerder geholpen hebben. — [[0086 - Monzo CEO On Death Threats, Depression & Digital Banking Wars - Tom Blomf]] `1:07:30`
 
 ## Verwant
-[[Parenting]], [[Compartmentalization]], [[Cryptocurrency]], [[Leadership]], [[Customer service]], [[Risk taking]], [[Vulnerability]], [[Press]], [[Organizational politics]], [[Purpose]], [[Burnout]], [[Investor relations]], [[Product-market fit]], [[Work-life balance]], [[Fundraising]]
+[[Angel investing]], [[Resilience]], [[Compartmentalization]], [[Hiring]], [[Marketing]], [[Learning]], [[Safety]], [[Relationships]], [[Work-life balance]], [[Habit]], [[First principles thinking]], [[Financial crime]], [[Product-market fit]], [[Customer service]], [[Unit economics]]

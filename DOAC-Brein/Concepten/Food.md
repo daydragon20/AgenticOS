@@ -12,4 +12,4 @@ afleveringen: 1
 - Brood is volgens hem vooral lege calorieën; zuurdesem is beter omdat gist en fermentatie lectines verminderen, maar een snee een of twee keer per week is genoeg. Een snee witbrood is gelijk aan ongeveer 10 theelepels suiker. ⚠️ — [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]] `01:06:22`
 
 ## Verwant
-[[Stem cell]], [[Omega-3]], [[Fatty liver]], [[Advanced glycation end products]], [[Toxins]], [[Resistant starch]], [[Inflammation]], [[Atherosclerosis]], [[Insulin resistance]], [[Vagus nerve]], [[Hyperinsulinemia]], [[Fasting]], [[Statin]], [[Mindfulness]], [[Small dense LDL]]
+[[Dietary fiber]], [[Vagus nerve]], [[Visceral fat]], [[Vitamin K2]], [[Exercise]], [[Small dense LDL]], [[Mindfulness]], [[Intermittent fasting]], [[Omega-3]], [[Fatty liver]], [[Toxins]], [[Stem cell]], [[Mold]], [[Inflammation]], [[Fasting]]

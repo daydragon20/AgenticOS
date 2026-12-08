@@ -14,4 +14,4 @@ afleveringen: 1
 - Kinderen stellen divergente vragen (hoe ruikt het getal negen?) omdat ze twee onverbonden dingen koppelen; school en carriere maken ons convergent. Maar de meest succesvolle innovaties (Uber, Airbnb) komen van mensen die verbanden leggen tussen voorheen onverbonden zaken. — [[0062 - World Leading Psychologist How to Succeed in Life & Work - Jamil Qureshi]] `1:01:25`
 
 ## Verwant
-[[Reframing]], [[Marginal gains]], [[Multitasking]], [[Consistency]], [[Vision]], [[Leadership]], [[Innovation]], [[Purpose]], [[Circle of influence]], [[Perspective]], [[Failure]], [[Responsibility]], [[Comfort zone]], [[Decision making]], [[Practice]]
+[[Resilience]], [[Lifelong learning]], [[Community]], [[Mindset]], [[Creativity]], [[Procrastination]], [[Circle of influence]], [[Consistency]], [[Decision making]], [[Perspective]], [[Strengths]], [[Comfort zone]], [[Multitasking]], [[Practice]], [[Vision]]

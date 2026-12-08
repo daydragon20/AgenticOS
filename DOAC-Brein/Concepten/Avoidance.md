@@ -35,4 +35,4 @@ afleveringen: 7
 - Mensen vermijden slecht nieuws; Steven noemt een studie waarin collega's van iemand met borstkanker minder snel een check-up deden, en een procrastinatie-expert die zegt dat uitstel voortkomt uit psychologisch ongemak dat je ontloopt. ⚠️ — [[0221 - Richard Hammond The heartbreaking conversation that I am STILL avoiding!]] `1:11:29`
 
 ## Verwant
-[[Trauma]], [[Resilience]], [[Mental health]], [[Communication]], [[Therapy]], [[Social support]], [[Authenticity]], [[Mindfulness]], [[Burnout]], [[Comfort zone]], [[Cancel culture]], [[Social media]], [[Exercise]], [[Relationship]], [[Shame]]
+[[Resilience]], [[Relationships]], [[Trauma]], [[Mental health]], [[Communication]], [[Social support]], [[Therapy]], [[Mindfulness]], [[Authenticity]], [[Exercise]], [[Entrepreneurship]], [[Shame]], [[Burnout]], [[Social media]], [[Comfort zone]]

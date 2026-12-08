@@ -15,4 +15,4 @@ afleveringen: 1
 - Kurkuma/curcumine remt een specifiek cytokine en past volgens de gast bij mensen met chronische ontsteking; maar te veel supplement kan problemen geven. — [[0542 - Leaky Gut Expert This Gut Mistake Leads To Cancer. The Cheap Spice That H]] `1:07:27`
 
 ## Verwant
-[[Migrating motor complex]], [[Omega-3]], [[Melatonin]], [[Constipation]], [[Sympathetic nervous system]], [[Gut barrier]], [[Cirrhosis]], [[Blood sugar]], [[Antibiotics]], [[Parasympathetic nervous system]], [[Loneliness]], [[Human milk oligosaccharides]], [[Cognitive behavioral therapy]], [[Immune system]], [[Allergy]]
+[[Time-restricted eating]], [[Whole food]], [[Fructan]], [[Longevity]], [[Cytokines]], [[Healthy fats]], [[Loneliness]], [[Exercise]], [[Fiber]], [[Cirrhosis]], [[Parkinson's disease]], [[Zinc]], [[Breastfeeding]], [[Vitamin D]], [[Fermented food]]

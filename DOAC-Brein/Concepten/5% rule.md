@@ -19,4 +19,4 @@ afleveringen: 1
 - **5%-regel huren versus kopen**: Neem de huisprijs. → Vermenigvuldig met 5 procent (1% belasting, 1% onderhoud, 3% kapitaalkosten). → Deel door 12 voor de maandhuur waarbij je indifferent bent. → Kun je goedkoper huren, dan is huren financieel beter; pas aan voor belasting en allocatie. — [[0576 - Money Expert Buying A House Is A Mistake! Becoming Rich is Simple But You]] `31:35`
 
 ## Verwant
-[[Compound interest]], [[Home country bias]], [[Estate planning]], [[Cryptocurrency]], [[Inflation]], [[Behavioral finance]], [[Discount rate]], [[Tax planning]], [[Unrecoverable costs]], [[Home maintenance]], [[Index fund]], [[Asset allocation]], [[Prenuptial agreement]], [[Life insurance]], [[Disability insurance]]
+[[Estate planning]], [[Discount rate]], [[Tax planning]], [[Inflation]], [[Opportunity cost]], [[PERMA model]], [[Mental accounting]], [[Compound interest]], [[Life insurance]], [[Behavioral finance]], [[Cryptocurrency]], [[Leverage]], [[Asset allocation]], [[Disability insurance]], [[Technological revolutions]]

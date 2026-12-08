@@ -14,4 +14,4 @@ afleveringen: 1
 - Eet minder en beweeg meer maakt je juist hongerig, waardoor het niet houdbaar is. Bij The Biggest Loser-deelnemers bleef de stofwisseling laag terwijl het gewicht terugkwam. Een caloriearme maaltijd die insuline laat pieken maakt hongeriger dan een die dat niet doet (David Ludwig). — [[0544 - Top Insulin Expert Insulin Is More Dangerous Than Sugar! This Will Strip]] `1:42:17`
 
 ## Verwant
-[[Sweetener]], [[Stress hormones]], [[Inflammation]], [[PCOS]], [[Carbohydrate]], [[Insulin resistance]], [[Muscle mass]], [[Personal fat threshold]], [[GLP-1]], [[Hyperinsulinemia]], [[Fat cell size]], [[Fasting]], [[Ketone]], [[Metabolic flexibility]], [[Slow insulin resistance]]
+[[Microbiome]], [[Personal fat threshold]], [[Visceral fat]], [[Carbohydrate]], [[Fast insulin resistance]], [[Protein]], [[Slow insulin resistance]], [[Alzheimer's disease]], [[Subcutaneous fat]], [[Metabolic flexibility]], [[Erectile dysfunction]], [[Inflammation]], [[Sweetener]], [[Fasting]], [[Ketone]]

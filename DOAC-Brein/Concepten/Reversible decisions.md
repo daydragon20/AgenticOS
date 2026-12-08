@@ -17,4 +17,4 @@ afleveringen: 1
 - Weinig beslissingen zijn definitief. Zelfs een huis kopen en verkopen kost 80 duizend op een miljoen, niet het hele bedrag. Een grote uitgave kun je testen: eerst 100 duizend in plaats van een miljoen. — [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]] `55:13`
 
 ## Verwant
-[[Extreme ownership]], [[Habit]], [[Career]], [[Exposure therapy]], [[Delegation]], [[Discipline]], [[Self-deception]], [[Speed]], [[Motivation]], [[Uncertainty]], [[Nostalgia]], [[Grit]], [[Rumination]], [[Bias for action]], [[Public speaking]]
+[[Emotional regulation]], [[Motivation]], [[Nostalgia]], [[Resilience]], [[Bias for action]], [[Dichotomy of leadership]], [[Work-life balance]], [[Habit]], [[Career change]], [[Speed]], [[Dopamine]], [[Routine]], [[Masculinity]], [[Conflict]], [[Exercise]]

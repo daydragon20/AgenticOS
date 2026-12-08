@@ -18,4 +18,4 @@ afleveringen: 1
 - Als de vader thuisblijft moet hij leren zijn baby's emoties te spiegelen, huid-op-huid contact te geven en te troosten, en niet af te leiden of 'weerbaarheid' te forceren met 'het komt goed'. ⚠️ — [[0446 - Child Attachment Expert Hidden Dangers Of Daycare, It Might Be Causing Fu]] `31:24`
 
 ## Verwant
-[[Parenting]], [[Hippocampus]], [[ACE]], [[Stimulant medication]], [[Performance pressure]], [[Self-awareness]], [[Divorce]], [[Attachment]], [[Sleep training]], [[Broken record technique]], [[Fight or flight]], [[Emotional regulation]], [[Trauma]], [[Amygdala]], [[Fatherhood]]
+[[Attachment]], [[Fight or flight]], [[Emotional regulation]], [[Fatherhood]], [[Broken record technique]], [[Sleep training]], [[Divorce]], [[ADHD]], [[Performance pressure]], [[Values]], [[Cortisol]], [[Parent guidance]], [[Stimulant medication]], [[ACE]], [[Self-awareness]]

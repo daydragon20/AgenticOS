@@ -55,4 +55,4 @@ afleveringen: 5
 - Gemene deler van de succesvolste mensen is honger: een onblusbare honger om meer te zijn, te doen en te geven, niet puur intelligentie; weelde dooft die honger door gewenning. — [[0546 - Tony Robbins No One Is Ready For What's Coming! Why The Next Decade Will]] `1:45:46`
 
 ## Verwant
-[[Dopamine]], [[Attachment style]], [[Childhood trauma]], [[Depression]], [[Mental health]], [[Meaning]], [[Novelty]], [[Social media]], [[Creativity]], [[Learning]], [[Love]], [[Resilience]], [[Discipline]], [[Identity]], [[Nutritional psychiatry]]
+[[Dopamine]], [[Childhood trauma]], [[Attachment style]], [[Mental health]], [[Depression]], [[Learning]], [[Novelty]], [[Creativity]], [[Social media]], [[Meaning]], [[Resilience]], [[Love]], [[Identity]], [[Discipline]], [[Chronic stress]]

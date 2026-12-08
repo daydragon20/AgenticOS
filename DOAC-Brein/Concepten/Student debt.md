@@ -16,4 +16,4 @@ afleveringen: 1
 - Productiemedewerkers met wie hij werkt verlaten de universiteit soms met zo'n 40 duizend pond schuld; bij Steven's bedrijf met 700 werknemers wist hij niet wie wel of geen universiteit had gedaan omdat ervaring zwaarder woog. — [[0081 - Ben Fogle - Overcoming My Lifelong Battle With Self-doubt]] `20:16`
 
 ## Verwant
-[[Jealousy]], [[Fear of failure]], [[Independence]], [[Loss of control]], [[Education system]], [[Preventive therapy]], [[Purpose]], [[Narrative control]], [[Authenticity]], [[Mood]], [[Hedonic adaptation]], [[Self-confidence]], [[Human connection]], [[Default state]], [[Death anxiety]]
+[[Regret]], [[Nature therapy]], [[Growth mindset]], [[Relationships]], [[Endurance]], [[Online anonymity]], [[Confidence]], [[Fame]], [[Growth]], [[Honesty]], [[Movement]], [[SSRI]], [[Imposter syndrome]], [[Mental health]], [[Conflict resolution]]

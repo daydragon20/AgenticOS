@@ -34,4 +34,4 @@ afleveringen: 2
 - **Bedrijf overnemen zonder eigen geld**: Zoek een stoppende eigenaar met een dalend bedrijf → Laat een waardering van de eigenaar zien (bijvoorbeeld 1,2 miljoen) → Bied betaling in termijnen over zes tot zeven jaar met het bedrijf als onderpand → Maak een businessplan waarin de winst de afbetaling dekt → Stel de verkoper aan als voorzitter van de raad → Digitaliseer, haal het team terug, praat met klanten en bouw merk — [[0327 - The Money Making Expert The Exact Formula For Turning $100 Into $100k Per]] `01:33:29`
 
 ## Verwant
-[[Deal structuring]], [[Compound interest]], [[Mentorship]], [[Outbound sales]], [[Motivated seller]], [[Leadership]], [[Divorce]], [[Sweat equity]], [[Social comparison]], [[Ownership]], [[Goal setting]], [[Who not how]], [[Boring business]], [[Sales]], [[Money mindset]]
+[[Deal structuring]], [[Social comparison]], [[Fear]], [[Who not how]], [[A players]], [[Money mindset]], [[Divorce]], [[Compound interest]], [[Sweat equity]], [[Personal P&L review]], [[Networking]], [[Seller financing]], [[Content marketing]], [[Goal setting]], [[Earn-out]]

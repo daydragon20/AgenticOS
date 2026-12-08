@@ -19,4 +19,4 @@ afleveringen: 2
 - Wie zijn persoonlijkheid splitst in een rol (Oz de entertainer) en een privé-zelf, voelt afwijzing minder persoonlijk, zoals een plastic wand in een bak zout water één kant zoet houdt. — [[0522 - Oz Pearlman (Mentalist) This Small Mistake Makes People Dislike You! They]] `35:06`
 
 ## Verwant
-[[Accountability]], [[Parenting]], [[Extreme ownership]], [[Screen time]], [[Wealth]], [[Attraction]], [[Stress]], [[Ancestral health]], [[Public speaking anxiety]], [[Leadership]], [[Loneliness]], [[Emotional intelligence]], [[Sleep hygiene]], [[Beweging]], [[PANDAS]]
+[[Accountability]], [[Seed oil]], [[Sleep hygiene]], [[Resilience]], [[Ancestral health]], [[Wealth]], [[Cold exposure]], [[Relationships]], [[Grounding]], [[Loneliness]], [[Masculinity]], [[Attraction]], [[Emotional intelligence]], [[Entrepreneurship]], [[Public speaking anxiety]]

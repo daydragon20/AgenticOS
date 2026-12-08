@@ -17,4 +17,4 @@ afleveringen: 1
 - AI als emotionele steun is een gladde helling: AI's zijn geen mensen, maar mensen voelen ze zo aan, wat tot slechte uitkomsten leidt en het onmogelijk kan maken de stekker eruit te trekken. — [[0538 - Creator of AI We Have 2 Years Before Everything Changes! These Jobs Won't]] `1:01:13`
 
 ## Verwant
-[[Sycophancy]], [[Precautionary principle]], [[AI alignment]], [[Robotics]], [[Job automation]], [[AI therapy]], [[Public opinion]], [[Mirror life]], [[Cognitive bias]], [[AI regulation]], [[LawZero]], [[CBRN risk]], [[Self-preservation]], [[Liability insurance]], [[Superintelligence]]
+[[Superintelligence]], [[Race dynamics]], [[Concentration of power]], [[AI regulation]], [[LawZero]], [[CBRN risk]], [[Mirror life]], [[Public opinion]], [[AI therapy]], [[Liability insurance]], [[Human connection]], [[Sycophancy]], [[Chain of thought]], [[AI alignment]], [[AI safety]]

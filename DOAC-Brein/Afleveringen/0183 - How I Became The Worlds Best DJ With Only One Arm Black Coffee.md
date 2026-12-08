@@ -16,7 +16,7 @@ concepten:
   - "[[Childhood trauma]]"
   - "[[Brachial plexus injury]]"
   - "[[Music]]"
-  - "[[Intention]]"
+  - "[[Intent]]"
   - "[[Quality over popularity]]"
   - "[[Authenticity]]"
   - "[[Therapy]]"
@@ -59,7 +59,7 @@ Black Coffee groeide op bij zijn grootmoeder zonder vader, zonder elektriciteit 
 - Zijn beperking gaf hem een extra drijfveer: hij wilde zich niet laten afnemen wat hij het liefste deed; hij was bereid alles te doen om dj te worden, ondanks de uitdaging van platen met één hand uit hun hoes halen. `32:24` — [[Resilience]], [[Deliberate practice]]
 - Hij hield zich niet bezig met de vraag hoe het zou lukken maar deed het gewoon; hij oefende dagen lang minstens twee uur per dag zonder optredens, om klaar te zijn als iemand hem dj noemt. `33:25` — [[Deliberate practice]]
 - Zijn stijl is ontstaan uit het begrijpen van zichzelf en wat hij kan; nu doet hij minder, 'less is more', omdat ervaring betekent dat je niet meer alles hoeft te bewijzen. `34:28` — [[Deliberate practice]], [[Quality over popularity]]
-- Op de vraag waar hij over twee jaar wil staan antwoordde hij 'over vijf jaar een van de belangrijkste producers van het land'; dat uitspreken dwong hem ernaar te werken, en twee jaar later won hij zijn eerste prijs voor beste album. `39:08` — [[Intention]], [[Ambition]]
+- Op de vraag waar hij over twee jaar wil staan antwoordde hij 'over vijf jaar een van de belangrijkste producers van het land'; dat uitspreken dwong hem ernaar te werken, en twee jaar later won hij zijn eerste prijs voor beste album. `39:08` — [[Intent]], [[Ambition]]
 - Hij wordt gedreven door de jongen die koeien molk en wil bewijzen dat hij meer kan dan een prijs of prestatie, niet omdat hij de slimste of meest begaafde is. `40:43` — [[Ambition]]
 - Hij jaagt niet op nummer één of liedje van het jaar, omdat je dan het jaar daarop opnieuw moet scoren en bij tegenvallen valt; hij maakt wat hij comfortabel kan herhalen en verbeteren. `42:50` — [[Quality over popularity]], [[Authenticity]]
 - Hij is naar eigen zeggen 65% dj en 35% producer; dj-en betaalt de rekeningen, daarom is releasen bijzaak en is er geen druk om trends te volgen. `44:25` — [[Authenticity]], [[Quality over popularity]]
@@ -82,8 +82,8 @@ Black Coffee groeide op bij zijn grootmoeder zonder vader, zonder elektriciteit 
 - **Leer alles zelf te doen zodat je nergens om hulp hoeft te vragen.** — Hij wilde geen medelijden voor zichzelf voelen. **Hoe:** Als kind oefende hij zelfstandig tot hij zonder bijstand kon opstaan en handelen. *(voor: Mensen met een fysieke beperking of ingrijpend letsel.)* `28:09` — [[Resilience]]
 - **Oefen dagelijks voor een droom, ook als niemand erom vraagt.** — Hij wilde ooit gedurfd kunnen zeggen 'ja, dat ben ik'. **Hoe:** Hij oefende minstens twee uur per dag dj-en, zonder optreden, zodat hij klaar zou zijn als iemand hem dj noemt. `33:58` — [[Deliberate practice]]
 - **Denk niet te lang na hoe iets zal lukken; begin gewoon.** — Twijfel over hoe het kan blokkeerde meer dan het probleem zelf. **Hoe:** Hij vroeg zich als jongeman af hoe hij met één hand platen kon hanteren maar het lukte pas toen hij ophield te piekeren en het gewoon deed. `33:25` — [[Deliberate practice]], [[Resilience]]
-- **Spreek je ambitie hardop uit met een tijdshorizon.** — Uitspreken maakt het een verplichting om ernaartoe te werken. **Hoe:** Hij noemde 'over vijf jaar een van de belangrijkste producers' en realiseerde zich dat hij het moest waarmaken. `39:08` — [[Intention]], [[Ambition]]
-- **Maak muziek (of werk) die je comfortabel kunt herhalen en verbeteren in plaats van topposities na te jagen.** — Wie een nummer één jaagt moet dat elk jaar blijven halen en riskeert een dip. **Hoe:** Kies kwaliteit en 'less is more'; werk met mensen met hetzelfde doel. `42:50` — [[Quality over popularity]], [[Intention]]
+- **Spreek je ambitie hardop uit met een tijdshorizon.** — Uitspreken maakt het een verplichting om ernaartoe te werken. **Hoe:** Hij noemde 'over vijf jaar een van de belangrijkste producers' en realiseerde zich dat hij het moest waarmaken. `39:08` — [[Intent]], [[Ambition]]
+- **Maak muziek (of werk) die je comfortabel kunt herhalen en verbeteren in plaats van topposities na te jagen.** — Wie een nummer één jaagt moet dat elk jaar blijven halen en riskeert een dip. **Hoe:** Kies kwaliteit en 'less is more'; werk met mensen met hetzelfde doel. `42:50` — [[Quality over popularity]], [[Intent]]
 - **Bouw je zakelijke structuur zo op dat de gatekeepers geen invloed hebben op wat je maakt.** — Zo kan niemand je vragen nummers te veranderen of weg te laten. **Hoe:** Gebruik licentiedeals in plaats van labelcontracten, houd de kernactiviteit (optreden) apart van het creatieve bijproduct, en scheid releases voor verschillende markten. *(voor: Artiesten en creatieven.)* `45:25` — [[Authenticity]], [[Quality over popularity]]
 - **Ga in therapie als je van arm kind naar succes gaat.** — De overgang van onzichtbaar kind naar gevierde ster is een 'mind-ding' dat bewerkt moet worden. **Hoe:** Hij raadt het aan collega-artiesten met wie hij conflict had. *(voor: Mensen die plots succes of rijkdom krijgen na een armoedige jeugd.)* `52:19` — [[Therapy]], [[Identity]]
 - **Leer je kinderen en ouders 'ik hou van je' zeggen en knuffelen, ook al is het onwennig.** — Hij kreeg het zelf niet mee en ziet in dat je het kunt aanleren. **Hoe:** Doe het willekeurig en herhaaldelijk, ook al is het eerst ongemakkelijk; zo leren ouders het ook. `01:03:51` — [[Parenting]], [[Childhood trauma]]
@@ -141,7 +141,7 @@ Black Coffee groeide op bij zijn grootmoeder zonder vader, zonder elektriciteit 
 > it's not a destination
 
 ## Concepten
-[[Acceptance]], [[Resilience]], [[Work ethic]], [[Deliberate practice]], [[Childhood trauma]], [[Brachial plexus injury]], [[Music]], [[Intention]], [[Quality over popularity]], [[Authenticity]], [[Therapy]], [[Identity]], [[Happiness]], [[Loneliness]], [[Legacy]], [[Parenting]], [[Public speaking]], [[Role model]], [[Ambition]], [[Divorce]]
+[[Acceptance]], [[Resilience]], [[Work ethic]], [[Deliberate practice]], [[Childhood trauma]], [[Brachial plexus injury]], [[Music]], [[Intent]], [[Quality over popularity]], [[Authenticity]], [[Therapy]], [[Identity]], [[Happiness]], [[Loneliness]], [[Legacy]], [[Parenting]], [[Public speaking]], [[Role model]], [[Ambition]], [[Divorce]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Begin voordat je klaar bent]] *(3 afl.)*

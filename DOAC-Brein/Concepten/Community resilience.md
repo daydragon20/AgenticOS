@@ -17,4 +17,4 @@ afleveringen: 1
 - Wie het meest zal gedijen in de nieuwe wereld zijn mensen die buren opzoeken en gemeenschap organiseren: bij uitval van stroom en water komen 100 mensen in een flat samen en zoeken samen oplossingen. Historisch klopt dat wanneer rijken instorten. — [[0578 - WW3 Expert This Could Trigger Global Starvation]] `01:36:03`
 
 ## Verwant
-[[Draft]], [[Shadow fleet]], [[Fertilizer]], [[Shock and awe]], [[Hermetic philosophy]], [[Mosaic defense]], [[War of attrition]], [[Bronze Age collapse]], [[Digital currency]], [[Geopolitics]], [[Monroe Doctrine]], [[National Defense Strategy]], [[Choke point]], [[Petrodollar]], [[Plato's cave]]
+[[War of attrition]], [[Game theory]], [[Hermetic philosophy]], [[Shadow fleet]], [[Choke point]], [[Geopolitics]], [[Reserve currency]], [[Draft]], [[Surveillance state]], [[Plato's cave]], [[Empire cycle]], [[National Defense Strategy]], [[Shock and awe]], [[Digital currency]], [[Mosaic defense]]

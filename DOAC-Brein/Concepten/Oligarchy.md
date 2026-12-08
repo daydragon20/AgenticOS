@@ -26,4 +26,4 @@ afleveringen: 2
 - Hij wil dat de overheid 50% van grote AI-bedrijven bezit zodat de publieke zijde in de besturen zit en miljardairs geen eenzijdige beslissingen nemen die tientallen miljoenen levens raken. — [[0634 - Senator Bernie Sanders Iran Wasn't Trump's Idea. Someone Else Pushed Him]] `44:21`
 
 ## Verwant
-[[Leadership]], [[Paramilitary]], [[Civil service]], [[Autocracy]], [[Gerrymandering]], [[Hedging]], [[Free speech]], [[Democratic backsliding]], [[Corruption]], [[Wealth inequality]], [[Polarization]], [[Voter suppression]], [[Disinformation]], [[Rule of law]], [[Journalism]]
+[[Leadership]], [[Media ownership]], [[Autocracy]], [[Disinformation]], [[Gerrymandering]], [[Wealth inequality]], [[Liberal world order]], [[Democratic backsliding]], [[Free speech]], [[Hedging]], [[Civic nihilism]], [[Voter suppression]], [[Middle powers]], [[Political participation]], [[Paramilitary]]

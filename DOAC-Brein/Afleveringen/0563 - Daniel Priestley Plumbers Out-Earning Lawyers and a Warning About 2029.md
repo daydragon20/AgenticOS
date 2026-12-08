@@ -25,7 +25,7 @@ concepten:
   - "[[AI bubble]]"
   - "[[Universal basic income]]"
   - "[[Lifestyle business]]"
-  - "[[Generalism]]"
+  - "[[Generalist]]"
   - "[[Locus of control]]"
   - "[[Pause reflect document]]"
   - "[[Passive income]]"
@@ -89,8 +89,8 @@ AI en robotica veranderen de economie even fundamenteel als de overgang van land
 - Het verschil tussen werknemers- en ondernemersmindset: ondernemers zien problemen als kans en gebruiken alle tools, werknemers wijzen af omdat ze er niet voor getraind zijn. Een kernvaardigheid is figure-out-ability. `1:24:11` — [[Locus of control]], [[Entrepreneurship]]
 - Analyse van sales calls met AI toonde dat in 75% van de gesprekken de partner of familie meebeslist; een script om beslissers uit te nodigen verhoogde de conversie sterk. `1:23:09` — [[Marketing & sales]]
 - Schrijven is een proxy voor begrip; wie begrip uitbesteedt aan AI betaalt een belasting op inzicht. Goede vragen komen van mensen met veel referentiepunten, en wie veel schrijft leert sneller (Feynman: leren, condenseren, delen). `1:25:14` — [[Pause reflect document]]
-- Innovatie is de combinatie van twee ideeën die niemand eerder bij elkaar bracht (antiaanbak-pan, iPhone, Jobs' kalligrafie voor lettertypes); de toekomst is volgens hem voor de brede, niet de smalle mens. `1:29:22` — [[Generalism]]
-- Adam Smith zag al dat extreme specialisatie de menselijke geest schaadt; het industriële tijdperk vroeg een knop-in-de-fabriek-mentaliteit, nu moeten mensen zich weer verbreden. `1:30:23` — [[Generalism]]
+- Innovatie is de combinatie van twee ideeën die niemand eerder bij elkaar bracht (antiaanbak-pan, iPhone, Jobs' kalligrafie voor lettertypes); de toekomst is volgens hem voor de brede, niet de smalle mens. `1:29:22` — [[Generalist]]
+- Adam Smith zag al dat extreme specialisatie de menselijke geest schaadt; het industriële tijdperk vroeg een knop-in-de-fabriek-mentaliteit, nu moeten mensen zich weer verbreden. `1:30:23` — [[Generalist]]
 - Verbeter de wereld door je eigen situatie en bijdrage te verbeteren (500 klanten helpen); probeer niet iedereen te redden. Wie dat zelf lastig vindt, kan bij een inspirerend team aansluiten. `1:32:58` — [[Entrepreneurship]]
 - Het ideale bedrijf is klein (2-20 tot 10-50 mensen); meer mensen worden founder dan nu, omdat het van nature normaal is (de meeste bedrijven in de geschiedenis hadden minder dan 30 mensen). Voorbeeld: drie of vier mensen met 600-700k omzet en veel flexibiliteit. `1:35:03` — [[Lifestyle business]]
 - Passief inkomen is eigenlijk asset-inkomen; wie een lifestyle-bedrijf met plezier heeft, verliest de behoefte aan passief inkomen. `1:38:09` — [[Passive income]], [[Lifestyle business]]
@@ -114,7 +114,7 @@ AI en robotica veranderen de economie even fundamenteel als de overgang van land
 - **Overweeg een babyboomerbedrijf over te nemen of help kleine ondernemers met AI.** — Tweederde van de bedrijven wisselt de komende jaren van eigenaar en boomers financieren goede kopers. **Hoe:** Bestudeer hoe je een babyboomerbedrijf koopt (Codie Sanchez wordt genoemd); sluit aan bij een oprichterteam dat kleine bedrijven leert AI te gebruiken (Mark Cuban noemt dit gat). `1:19:30` — [[Entrepreneurship]]
 - **Kies een bedrijfsmodel dat niet aan een plaats gebonden is.** — Hoge belasting en pessimisme laten rijke producenten vertrekken. **Hoe:** Zoek een kans waarmee je overal ter wereld kunt verdienen zodat je kunt verhuizen als belastingen of klimaat tegenvallen. `1:04:59` — [[Lifestyle business]]
 - **Pauzeer, reflecteer en schrijf met pen en papier.** — Wie dit doet, vindt unieke inzichten en stelt betere vragen; mensen die het goed doen doen dit steeds meer. **Hoe:** Ga in de natuur zonder technologie op een bank zitten, laat verveling toe, schrijf stippen uit de afgelopen jaren op en bedenk wat-als-vragen; schrijf een memo. `1:26:15` — [[Pause reflect document]]
-- **Word breder: combineer uiteenlopende interesses en stap buiten je comfortzone.** — Innovatie is een zeldzame combinatie en je superkracht werkt extra in een nieuw domein. **Hoe:** Volg een rare passie, leer wat nieuws en combineer dat met je baan; verzet je tegen het identificeren met één label. `1:30:23` — [[Generalism]]
+- **Word breder: combineer uiteenlopende interesses en stap buiten je comfortzone.** — Innovatie is een zeldzame combinatie en je superkracht werkt extra in een nieuw domein. **Hoe:** Volg een rare passie, leer wat nieuws en combineer dat met je baan; verzet je tegen het identificeren met één label. `1:30:23` — [[Generalist]]
 - **Start met een apprenticeship of side hustle in plaats van een sprong.** — Je hoeft niet van nul naar honderd te springen; kleine stappen bouwen zelfvertrouwen. **Hoe:** Playbook 1: bijvoorbeeld vier startup-adviesrollen van 25k naast je 100k-baan, of een baan bij een kleiner, interessanter bedrijf; daarna een tweepersoons-scoutteam, vierpersoons vuurstartteam en achtpersoons kernteam. `1:39:10` — [[Lifestyle business]]
 - **Weet wanneer genoeg genoeg is.** — Groter maakt zelden gelukkiger en endless scrollen heeft geen stopsignaal. **Hoe:** Bepaal een vol vakje (bijv. 3 miljoen omzet met 10 mensen) en verdeel energie over een portfolio van interesses zoals gezondheid, reizen, kerk of jeugdwerk. `1:42:18` — [[Meaningful struggle]]
 - **Koester relaties en stuur kleine berichten.** — Het leven is onzeker, relaties zijn het hele spel en spraakberichten blijven als nalatenschap. **Hoe:** Stuur een spraakbericht of kort appje met waardering; behandel gelukkige momenten als iets om te koesteren. `1:59:25` — [[Meaningful struggle]]
@@ -242,7 +242,7 @@ AI en robotica veranderen de economie even fundamenteel als de overgang van land
 - Blue Ocean Strategy
 
 ## Concepten
-[[Jevons paradox]], [[Personal brand]], [[Entrepreneurship]], [[Value creation loop]], [[Validation]], [[Product-market fit]], [[Blue ocean strategy]], [[Personal intellectual property]], [[Relatability]], [[Parasocial relationship]], [[Algorithmic media]], [[Market distortion]], [[Price signal]], [[AI bubble]], [[Universal basic income]], [[Lifestyle business]], [[Generalism]], [[Locus of control]], [[Pause reflect document]], [[Passive income]], [[Survivorship bias]], [[Meaningful struggle]]
+[[Jevons paradox]], [[Personal brand]], [[Entrepreneurship]], [[Value creation loop]], [[Validation]], [[Product-market fit]], [[Blue ocean strategy]], [[Personal intellectual property]], [[Relatability]], [[Parasocial relationship]], [[Algorithmic media]], [[Market distortion]], [[Price signal]], [[AI bubble]], [[Universal basic income]], [[Lifestyle business]], [[Generalist]], [[Locus of control]], [[Pause reflect document]], [[Passive income]], [[Survivorship bias]], [[Meaningful struggle]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[AI als gereedschap]] *(7 afl.)*

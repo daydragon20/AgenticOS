@@ -19,4 +19,4 @@ afleveringen: 1
 - Mensen zitten niet vast omdat ze het niet zien, maar omdat ze in de war zijn; wisselend goed en slecht geeft een trauma-binding waarbij het idee van weggaan paniek oproept. — [[0329 - The Narcissism Doctor 1 In 6 People Are Narcissists!, Are Narcissists Bet]] `58:04`
 
 ## Verwant
-[[Privilege and entitlement]], [[Parenting]], [[Accountability]], [[Attraction]], [[Career]], [[Boundaries]], [[Politics]], [[Workplace narcissism]], [[Rumination]], [[Leadership]], [[Euphoric recall]], [[Geluk]], [[Self-awareness]], [[Radical acceptance]], [[Change]]
+[[Workplace narcissism]], [[Change]], [[Gaslighting]], [[Privilege and entitlement]], [[Euphoric recall]], [[Communal narcissism]], [[Radical acceptance]], [[Social perceptiveness]], [[Dissociation]], [[Diplomacy]], [[Attraction]], [[Domestic violence]], [[Boundaries]], [[Career]], [[Dark tetrad]]

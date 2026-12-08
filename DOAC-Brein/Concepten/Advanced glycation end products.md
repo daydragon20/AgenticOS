@@ -16,4 +16,4 @@ afleveringen: 1
 - Verbranden, bakken en airfryen vormt advanced glycation end products die ontsteking verhogen en de RAGE-receptoren overbelasten. ⚠️ — [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]] `01:09:26`
 
 ## Verwant
-[[Stem cell]], [[Omega-3]], [[Fatty liver]], [[Toxins]], [[Resistant starch]], [[Inflammation]], [[Atherosclerosis]], [[Insulin resistance]], [[Vagus nerve]], [[Hyperinsulinemia]], [[Fasting]], [[Statin]], [[Mindfulness]], [[Small dense LDL]], [[Lang leven]]
+[[Food]], [[Dietary fiber]], [[Vagus nerve]], [[Visceral fat]], [[Vitamin K2]], [[Exercise]], [[Small dense LDL]], [[Mindfulness]], [[Intermittent fasting]], [[Omega-3]], [[Fatty liver]], [[Toxins]], [[Stem cell]], [[Mold]], [[Inflammation]]

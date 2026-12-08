@@ -13,4 +13,4 @@ afleveringen: 1
 - Managers willen high performance en low maintenance. Wanneer iemand te veel gedoe geeft ten opzichte van zijn prestaties, moet hij weg. Ronaldo was het gedoe waard zolang hij presteerde. — [[0206 - Jamie Carragher The Untold Story of Liverpool Legend That Pushed Himself]] `1:03:26`
 
 ## Verwant
-[[Accountability]], [[Fear of failure]], [[Compartmentalization]], [[Delegation]], [[Mental toughness]], [[Rumination]], [[Leadership]], [[Character]], [[Halo effect]], [[Excuses]], [[Team culture]], [[Complacency]], [[Management style]], [[Fatherhood]], [[Winner mindset]]
+[[Resilience]], [[Fatherhood]], [[Compartmentalization]], [[Deliberate practice]], [[Emotional expression]], [[Winner mindset]], [[Fear of failure]], [[Team culture]], [[Mental toughness]], [[Halo effect]], [[Management style]], [[Sports psychology]], [[Imposter feelings]], [[Excuses]], [[Perfectionism]]

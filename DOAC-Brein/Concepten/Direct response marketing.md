@@ -13,4 +13,4 @@ afleveringen: 1
 - Direct response marketing draait om testen en analyse; Randolph zag dat het internet dat kon personaliseren per webpagina per persoon, 'direct marketing op steroïden'. Zijn eerdere mailorder- en abonnementservaring maakte Netflix mogelijk. — [[0372 - Former Netflix CEO “They're Lying To You About Hard Work!” Building a $27]] `05:46`
 
 ## Verwant
-[[Mentorship]], [[Timing]], [[Product-market fit]], [[Work-life balance]], [[Marriage]], [[Sunk cost fallacy]], [[Peak-end rule]], [[Loss aversion]], [[Empathy]], [[Experimentation]], [[Ego]], [[Layoffs]], [[Subscription model]], [[Hard work]], [[Customer acquisition cost]]
+[[Founder-CEO transition]], [[Marriage]], [[Innovator's dilemma]], [[Layoff]], [[Work-life balance]], [[Sunk cost fallacy]], [[Creativity]], [[Product-market fit]], [[Freedom and responsibility]], [[Timing]], [[Customer acquisition cost]], [[Radical candor]], [[Peak-end rule]], [[Subscription model]], [[Loss aversion]]

@@ -16,4 +16,4 @@ afleveringen: 1
 - Psychiatrie staat volgens hem nog in de middeleeuwen (te vergelijken met chirurgie 300 jaar geleden), maar sommige methoden helpen veel mensen zonder dat het mechanisme begrepen is. — [[0528 - Tim Ferriss 4 Science-Backed Tools That Rewired Decades of Childhood Trau]] `22:14`
 
 ## Verwant
-[[Self-transcendence]], [[Compartmentalization]], [[Internal Family Systems]], [[Meta-learning]], [[Vagus nerve stimulation]], [[Social connection]], [[Compounding]], [[Metabolic psychiatry]], [[Gut-brain axis]], [[Childhood trauma]], [[Suicide prevention]], [[Fasting]], [[Ketones]], [[Bioelectric medicine]], [[Energie boven passie]]
+[[Compounding]], [[Compartmentalization]], [[Accelerated TMS]], [[Major depressive disorder]], [[Paradox of choice]], [[Meta-learning]], [[Mini-retirement]], [[Childhood trauma]], [[Variable reward]], [[Energie boven passie]], [[Social connection]], [[Pareto principle]], [[Self-transcendence]], [[Suicide prevention]], [[Fasting]]

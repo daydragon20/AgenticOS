@@ -18,4 +18,4 @@ afleveringen: 1
 - Een langer leven verandert hoe je naar risico kijkt: hij raadt een 50-jarige collega met een motorfiets af met het argument dat longevity hem naar 90 of 100 kan brengen, dus hij riskeert veel meer dan twintig jaar. — [[0073 - A Billionaire’s Guide To Healing Your Mind And Extending Your Life - Chri]] `54:22`
 
 ## Verwant
-[[Psychedelics]], [[Inflation]], [[Psilocybin]], [[Purpose]], [[Ibogaine]], [[Work-life balance]], [[Scaling]], [[Visualization]], [[Rejuvenation]], [[Positive thinking]], [[Nature]], [[Aging]], [[Social media]], [[Bitcoin]], [[Law of attraction]]
+[[Nature]], [[Visualization]], [[Longevity]], [[Bitcoin]], [[Inflation]], [[Personal responsibility]], [[Work-life balance]], [[Community]], [[Self-knowledge]], [[Spirituality]], [[Rejuvenation]], [[Law of attraction]], [[Intermittent fasting]], [[Entrepreneurship]], [[Technological change]]

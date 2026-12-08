@@ -14,4 +14,4 @@ afleveringen: 1
 - Als je infectieziekten uit de top acht doodsoorzaken wegstreept, is onze levensverwachting nauwelijks beter dan in de 19e eeuw: de verdubbeling komt bijna geheel van minder snelle sterfte, niet van succes tegen trage sterfte. ⚠️ — [[0266 - The LIFE-EXTENSION Doctor The ONE thing that's increasing your chance of]] `10:29`
 
 ## Verwant
-[[Compound interest]], [[Zone 2 training]], [[Beweging & sport]], [[Healthspan]], [[Rucking]], [[Atherosclerosis]], [[ApoB]], [[Insulin resistance]], [[Muscle mass]], [[Eiwit]], [[Cardiorespiratory fitness]], [[VO2 max]], [[Eulogy virtues]], [[Muscle strength]], [[Calorierestrictie]]
+[[Slaap]], [[Medicine 3.0]], [[Voeding]], [[Healthspan]], [[VO2 max]], [[Cardiorespiratory fitness]], [[Lipoprotein(a)]], [[ApoB]], [[Beweging & sport]], [[Eiwit]], [[Comfort crisis]], [[Maladaptive behavior]], [[Compound interest]], [[Intermittent fasting]], [[Hormoonvervangende therapie]]

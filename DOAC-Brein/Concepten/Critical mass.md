@@ -17,4 +17,4 @@ afleveringen: 1
 - Blitzscaling is een reactie op wereldwijde concurrentie en inefficiënt (bijv. Uber bood de drie beste collega's van een kandidaat meteen een baan aan). Doe het alleen als concurrenten het doen en je kritieke massa nodig hebt, bijv. betalingsbedrijven met minstens ± 1 miljard dollar volume (in 2002). — [[0417 - Reid Hoffman, LinkedIn Founder It’s Time To Quit Your Job When You Feel T]] `2:21:55`
 
 ## Verwant
-[[Compound interest]], [[Parenting]], [[Career]], [[Meaning]], [[Politics]], [[Pitching]], [[Leadership]], [[Self-awareness]], [[Soft assets]], [[Contrarian bet]], [[Character]], [[Infinite learner]], [[Blitzscaling]], [[Tour of duty]], [[Pivot]]
+[[Resilience]], [[Marriage counseling]], [[Hiring]], [[Soft assets]], [[Pivot]], [[Default dead]], [[Work-life balance]], [[Relationships]], [[Culture]], [[Pitching]], [[Product-market fit]], [[Compound interest]], [[General purpose technology]], [[Career]], [[Entrepreneurship]]

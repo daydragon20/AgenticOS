@@ -13,4 +13,4 @@ afleveringen: 1
 - Het oplossen van de vruchtbaarheidscrisis heeft twee delen: giftige stoffen verbieden (makkelijk in te zien) en kapitalisme kindvriendelijk maken, zodat 2,1 gezonde, goed opgeleide kinderen per koppel als gemeenschappelijk goed wordt gezien. — [[0592 - Billionaire's WARNING I'm SELLING. The Crash Is Already Here!]] `1:31:13`
 
 ## Verwant
-[[Microplastics]], [[Cryptocurrency]], [[AI alignment]], [[Diversification]], [[Bond]], [[Real estate]], [[Extrapolation]], [[Career risk]], [[Asset bubble]], [[Value investing]], [[Economic inequality]], [[Social media]], [[Artificial intelligence]], [[Social contract]], [[Fertility]]
+[[Pesticide]], [[Resilience]], [[Economic inequality]], [[Extrapolation]], [[Real estate]], [[Career risk]], [[Sperm count]], [[Value investing]], [[Cryptocurrency]], [[Artificial intelligence]], [[Fertility]], [[Bond]], [[Diversification]], [[Birth rate]], [[Social media]]

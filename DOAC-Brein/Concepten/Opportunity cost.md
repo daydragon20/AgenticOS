@@ -66,4 +66,4 @@ afleveringen: 14
 - **Regret-keuze maken**: Erken dat spijt onvermijdelijk is door opportunity cost → Zet de opties naast elkaar → Vraag: met welke spijt kan ik leven, welke kan ik niet missen? → Kies de optie waarvan je de spijt kunt dragen — [[0237 - Chris Williamson The Shocking New Research On Why Men And Women Are No Lo]] `1:39:32`
 
 ## Verwant
-[[Compound interest]], [[Index fund]], [[Happiness]], [[Relationships]], [[Motivation]], [[Focus]], [[Self-awareness]], [[Loneliness]], [[Purpose]], [[Burnout]], [[Marriage]], [[Productivity]], [[Time management]], [[Status]], [[Communication]]
+[[Compound interest]], [[Index fund]], [[Happiness]], [[Relationships]], [[Motivation]], [[Focus]], [[Marriage]], [[Loneliness]], [[Self-awareness]], [[Burnout]], [[Purpose]], [[Productivity]], [[Time management]], [[Communication]], [[Status]]

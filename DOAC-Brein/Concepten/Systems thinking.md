@@ -22,4 +22,4 @@ afleveringen: 2
 - Brown vindt dat wetenschap geen zelfbevestigend systeem mag zijn, maar dat luisteraars weten wanneer een mening afwijkt van data respecteert hun cognitieve zelfbeschikking. — [[0525 - Brené Brown We're In A Spiritual Crisis! The Hidden Epidemic No One Wants]] `58:49`
 
 ## Verwant
-[[Resilience]], [[Spirituality]], [[Gratitude]], [[Habit]], [[Psychedelics]], [[Meditation]], [[Rumination]], [[Psilocybin]], [[Curiosity]], [[Social change]], [[Adenosine]], [[Placebo effect]], [[Neuroplasticity]], [[Anxiety]], [[Default mode network]]
+[[Resilience]], [[Spirituality]], [[Gratitude]], [[Breathwork]], [[Immersive journalism]], [[Habit]], [[Plants]], [[Ego dissolution]], [[Placebo effect]], [[Neuroplasticity]], [[Meditation]], [[Mental health]], [[Social change]], [[Anxiety]], [[Consciousness]]

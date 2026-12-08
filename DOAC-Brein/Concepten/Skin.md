@@ -15,4 +15,4 @@ afleveringen: 1
 - Zonschade is volgens Carr 90% van veroudering; blijf uit de zon. ⚠️ — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `01:35:35`
 
 ## Verwant
-[[Career]], [[Risk taking]], [[Purpose]], [[Diet]], [[Authenticity]], [[Drugs]], [[Flow state]], [[Focus]], [[Community]], [[Trade-offs]], [[Childhood]], [[Meaning]], [[Discipline]], [[Politics]], [[Hobby]]
+[[Regret]], [[Drugs]], [[Community]], [[Dopamine]], [[Confidence]], [[Blue zone]], [[Growth]], [[Free speech]], [[Artificial intelligence]], [[Imposter syndrome]], [[Education]], [[Mental health]], [[Entitlement]], [[Systems vs goals]], [[Gratitude]]

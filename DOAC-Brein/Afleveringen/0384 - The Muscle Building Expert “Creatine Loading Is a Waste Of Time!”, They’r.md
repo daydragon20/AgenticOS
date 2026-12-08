@@ -30,7 +30,7 @@ concepten:
   - "[[Caffeine]]"
   - "[[Anabolic steroids]]"
   - "[[Muscle dysmorphia]]"
-  - "[[Eating disorders]]"
+  - "[[Eating disorder]]"
   - "[[Dominance hierarchy]]"
   - "[[Self-concept]]"
   - "[[Gratitude]]"
@@ -70,7 +70,7 @@ Je kunt met heel weinig tijd (ongeveer een uur per week, in twee of drie sessies
 - Calorieen bepalen of je afvalt; eiwit, koolhydraten, vetten, voedselkwaliteit en timing bepalen vooral of het verlies uit vet of spier komt. `54:13` — [[Calories in calories out]], [[Protein]]
 - Reacties onder YouTube-video's zijn niet representatief; als een dieet bij 99% werkt, zijn de klachten van 1% zichtbaar. `55:13` — [[Calories in calories out]]
 - Beter dan blijven tellen is gezonde eetgewoonten aanleren (magere eiwitten, groente, fruit, volkoren, gezonde vetten, af en toe een cheatmeal) en je gewicht regelmatig controleren; dan kan je het resultaat onderhouden zonder tellen. `56:15` — [[Weight maintenance]], [[Habit]]
-- Eetstoornissen komen volgens hem vooral door genetische aanleg plus sociale omstandigheden en worden niet veroorzaakt door calorielabels op menu's. `57:49` ⚠️ *betwist* — [[Eating disorders]]
+- Eetstoornissen komen volgens hem vooral door genetische aanleg plus sociale omstandigheden en worden niet veroorzaakt door calorielabels op menu's. `57:49` ⚠️ *betwist* — [[Eating disorder]]
 - Spierdysmorfie is een vervormde zelfwaarneming waarbij je minder gespierd bent in je eigen beleving dan in werkelijkheid; veel neurotische personen blijven zichzelf klein vinden ook als ze zwaar getraind hebben. De vergelijkingsgroep (sportschool versus bank) beinvloedt je beeld. `58:50` — [[Muscle dysmorphia]]
 - Een veelgemaakte fout bij afvallen is 'perfect of mislukt': een cheeseburger maakt je dieet niet kapot en kan zelfs herstel helpen. `1:03:31` — [[Weight loss]], [[Psychology of dieting]]
 - Afvallen en onderhouden vragen een andere aanpak: na ongeveer 3 maanden hard diëten is 2 tot 3 maanden op onderhoud nodig, met wat 'junk' erbij, om diëtvermoeidheid te laten dalen. Geen enkel dieet dat 'voor altijd' beperkt is, is houdbaar. `1:05:33` — [[Weight maintenance]], [[Diet fatigue]]
@@ -221,7 +221,7 @@ Je kunt met heel weinig tijd (ongeveer een uur per week, in twee of drie sessies
 - Atomic Habits - James Clear
 
 ## Concepten
-[[Hypertrophy]], [[Specificity]], [[Progressive overload]], [[Training volume]], [[Training frequency]], [[Periodization]], [[Needs analysis]], [[Mechanical tension]], [[Muscle protein synthesis]], [[Muscle memory]], [[Warm-up]], [[Protein]], [[Calories in calories out]], [[Weight loss]], [[Weight maintenance]], [[Constrained energy hypothesis]], [[Creatine]], [[Caffeine]], [[Anabolic steroids]], [[Muscle dysmorphia]], [[Eating disorders]], [[Dominance hierarchy]], [[Self-concept]], [[Gratitude]], [[Progress]], [[Resistance training]], [[Supplements]]
+[[Hypertrophy]], [[Specificity]], [[Progressive overload]], [[Training volume]], [[Training frequency]], [[Periodization]], [[Needs analysis]], [[Mechanical tension]], [[Muscle protein synthesis]], [[Muscle memory]], [[Warm-up]], [[Protein]], [[Calories in calories out]], [[Weight loss]], [[Weight maintenance]], [[Constrained energy hypothesis]], [[Creatine]], [[Caffeine]], [[Anabolic steroids]], [[Muscle dysmorphia]], [[Eating disorder]], [[Dominance hierarchy]], [[Self-concept]], [[Gratitude]], [[Progress]], [[Resistance training]], [[Supplements]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Basis weekbeweging]] *(16 afl.)*

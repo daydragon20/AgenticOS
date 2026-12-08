@@ -13,4 +13,4 @@ afleveringen: 1
 - Rond het vruchtbare moment gaan vrouwen kritischer kijken en meer letten op signalen van testosteron en mannelijkheid: gezicht, stem en dominant gedrag. Testosteron onderdrukt het immuunsysteem, dus wie hoog zit en gezond blijft, laat sterke genen zien. — [[0408 - Oestrogen Expert Birth Control Changes Who You Are...Would You Still Love]] `28:11`
 
 ## Verwant
-[[Hormonal contraception]], [[Fertility awareness method]], [[Testosterone]], [[Copper IUD]], [[Mate preferences]], [[Sexual desire]], [[Sex hormone binding globulin]], [[Progestin]], [[Testosterone in men]], [[Anxiety]], [[Bateman's principle]], [[Intrasexual competition]], [[Risk tolerance]], [[Estrogen]], [[Father absence]]
+[[Sexual desire]], [[Risk tolerance]], [[Bateman's principle]], [[Libido]], [[Mate preferences]], [[Adolescent brain development]], [[Cortisol]], [[Father absence]], [[Progestin]], [[Hypergamy]], [[Muscle growth]], [[Sex hormone binding globulin]], [[Anxiety]], [[Estrogen]], [[Copper IUD]]

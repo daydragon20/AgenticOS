@@ -9,4 +9,4 @@ Oprichter van Heights (brain-care supplementen, aanvankelijk een nieuwsbrief) en
 - [[0055 - Overcoming Depression, Burnout, Anxiety and Insomnia with Dan Murray-Sert]] — Dan vertelt over zijn mentale gezondheidsreis: een verborgen boulimia (23-27), depressie na de dood van zijn vader waarop ayahuasca een keerpunt was, burn-out door werken aan een bedrijf dat niet bij zijn doel paste, en een half jaar angst en slapeloosheid die binnen twee weken verdween nadat een diëtist hem omega-3, B-vitamines en bosbessenextract voorschreef
 
 ## Belangrijkste concepten
-[[Depression]], [[Burnout]], [[Anxiety]], [[Insomnia]], [[Sleep]], [[Omega-3]], [[B vitamins]], [[Antioxidant]], [[Nutrition]], [[Supplement]], [[Brain care]], [[Habit formation]], [[Intrinsic motivation]], [[Imposter syndrome]], [[Personal branding]]
+[[Depression]], [[Burnout]], [[Anxiety]], [[Insomnia]], [[Sleep]], [[Omega-3]], [[B vitamins]], [[Antioxidant]], [[Nutrition]], [[Supplements]], [[Brain care]], [[Habit formation]], [[Intrinsic motivation]], [[Imposter syndrome]], [[Personal branding]]

@@ -143,4 +143,4 @@ afleveringen: 26
 - **Nee zeicellen oefenen**: Zeg niet meteen ja → Zeg 'laat me erover nadenken' → Ga weg, overweeg of het voor jou werkt → Oefen de formulering van je nee → Onthoud dat de wereld doorgaat en de ander een ander vindt — [[0466 - Former First Lady (Michelle Obama) This Is A Scam! People Were Running Fr]] `01:24:44`
 
 ## Verwant
-[[Therapy]], [[Parenting]], [[Relationships]], [[Authenticity]], [[Boundaries]], [[Social media]], [[Trauma]], [[Resilience]], [[Communication]], [[Vulnerability]], [[Grief]], [[Gratitude]], [[Anxiety]], [[Leadership]], [[Creativity]]
+[[Relationships]], [[Therapy]], [[Parenting]], [[Authenticity]], [[Boundaries]], [[Social media]], [[Trauma]], [[Resilience]], [[Communication]], [[Imposter syndrome]], [[Creativity]], [[Vulnerability]], [[Grief]], [[Gratitude]], [[Anxiety]]

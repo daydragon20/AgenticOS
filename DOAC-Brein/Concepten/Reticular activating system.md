@@ -21,4 +21,4 @@ afleveringen: 2
 - Het reticulaire activeringssysteem filtert wat niet overleven-cruciaal is en laat binnen wat je wilt zien; de kunst van het opmerken kan je helpen om te floreren in plaats van overleven. — [[0502 - Neuroscience Expert Dr. Tara Swart on Evidence We Can Communicate After D]] `29:27`
 
 ## Verwant
-[[Purpose]], [[Gut-brain axis]], [[Creativity]], [[Zeigarnik effect]], [[Habit]], [[Dominant question]], [[Six thinking hats]], [[Omega-3]], [[Methods]], [[Stress]], [[Limiting beliefs]], [[Motivation]], [[Mnemonics]], [[Speed reading]], [[Air pollution]]
+[[Creativity]], [[Gut-brain axis]], [[Purpose]], [[Motivation]], [[Microbiome]], [[Multiple intelligences]], [[Limiting belief]], [[Cognitive types]], [[Digital dementia]], [[Deliberate practice]], [[Learning]], [[Breathwork]], [[Environment]], [[Feynman technique]], [[Mnemonics]]

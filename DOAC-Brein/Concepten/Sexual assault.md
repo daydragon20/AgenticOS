@@ -17,4 +17,4 @@ afleveringen: 1
 - Het bureau (WME) schorste de agent slechts dertig dagen; na de #MeToo-golf nam Crews een advocaat en spande een zaak aan (kosten 500.000 dollar). Andere slachtoffers meldden zich en de agent werd gedwongen met pensioen. — [[0138 - Terry Crews How My Porn Addiction Nearly Ended My Marriage]] `1:07:20`
 
 ## Verwant
-[[Twelve-step program]], [[Accountability]], [[Boundaries]], [[Intimacy]], [[Self-awareness]], [[Competition]], [[Vulnerability]], [[Revenge]], [[Pornography addiction]], [[Workaholism]], [[Disclosure]], [[Trauma]], [[Self-worth]], [[Therapy]], [[People pleasing]]
+[[Workaholism]], [[Intimacy]], [[Disclosure]], [[Masculinity]], [[Domestic violence]], [[Competition]], [[Boundaries]], [[Anger management]], [[Shame]], [[Self-awareness]], [[Revenge]], [[Vulnerability]], [[Trauma]], [[People pleasing]], [[Therapy]]

@@ -29,4 +29,4 @@ afleveringen: 4
 - Geef je geld weg, dan verdien je statistisch gezien volgend jaar meer; wie eenzaam is, kan het best vrijwilligerswerk doen. Anderen helpen verschuift de aandacht van het drama in je eigen hoofd, geeft perspectief en bevestigt dat je de persoon bent die je wilt zijn. ⚠️ — [[0317 - No. 1 Happiness Expert If Your Friends Get Divorced So Will You! Single F]] `1:13:04`
 
 ## Verwant
-[[Meaning]], [[Jealousy]], [[Purpose]], [[Social connection]], [[Anxiety]], [[Social media]], [[Happiness]], [[Mindfulness]], [[Exercise]], [[Grief]], [[Wisdom]], [[Loneliness]], [[Oxytocin]], [[Gratitude]], [[Fear of failure]]
+[[Meaning]], [[Relationships]], [[Social connection]], [[Happiness]], [[Polarization]], [[Grief]], [[Exercise]], [[Mindfulness]], [[Social media]], [[Purpose]], [[Anxiety]], [[Jealousy]], [[Wisdom]], [[Loneliness]], [[Oxytocin]]

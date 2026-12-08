@@ -27,4 +27,4 @@ afleveringen: 4
 - De eerste aanschaf van iets (zoals een iPhone) geeft veel geluk, upgrades steeds minder (diminishing returns). — [[0495 - Finance Expert The Truth About Buying a House and How Her 652015 Rule Bui]] `1:05:24`
 
 ## Verwant
-[[Meaning]], [[Dopamine]], [[Novelty]], [[Relationships]], [[Creativity]], [[Depression]], [[Parenting]], [[Politics]], [[Loneliness]], [[Purpose]], [[Integrity]], [[Mindfulness]], [[Anxiety]], [[Delayed gratification]], [[Exercise]]
+[[Dopamine]], [[Meaning]], [[Relationships]], [[Novelty]], [[Creativity]], [[Depression]], [[Habit]], [[Loneliness]], [[Exercise]], [[Mindfulness]], [[Integrity]], [[Anxiety]], [[Gratitude]], [[Parenting]], [[Agency]]

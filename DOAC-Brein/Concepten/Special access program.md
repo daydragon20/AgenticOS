@@ -14,4 +14,4 @@ afleveringen: 1
 - Het gaat bij de dronevlucht en het sluiten van het luchtruim bij El Paso volgens hem niet om kartelrones: het is of een interne red-team/blue-team oefening met onbekend Amerikaans drone-vermogen, of iets dat we niet kennen. ⚠️ — [[0623 - Are We Living In A Managed Reality The Truth About AI, Iran & Human Extin]] `39:59`
 
 ## Verwant
-[[Parenting]], [[Coase theorem]], [[AI alignment]], [[Air gap]], [[Geometric Unity]], [[Leadership]], [[Hypocrisy budget]], [[Wetenschap]], [[Capitalism]], [[Recursive self-improvement]], [[Existential risk]], [[Transhumanism]], [[Mitochondria]], [[Geopolitics]], [[Normalization of deviance]]
+[[Superintelligence]], [[Race dynamics]], [[Maatschappij]], [[Managed reality]], [[Critical thinking]], [[Universal basic income]], [[Geopolitics]], [[Prompt engineering]], [[Mitochondria]], [[Normalization of deviance]], [[Wetenschap]], [[Artificial intelligence]], [[Geometric Unity]], [[Existential risk]], [[Parenting]]

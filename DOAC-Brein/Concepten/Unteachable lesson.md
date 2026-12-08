@@ -16,4 +16,4 @@ afleveringen: 1
 - De parabel van de Mexicaanse visser: de zakenman adviseert groeien om uiteindelijk te kunnen doen wat de visser al deed. Een reis die je terugbrengt waar je begon is niet hetzelfde als nooit zijn vertrokken. — [[0541 - Chris Williamson If You Don't Fix This Now, 2026 Is Already Over!]] `24:57`
 
 ## Verwant
-[[Habit consistency]], [[Emotional stability]], [[Type 1 and type 2 decisions]], [[Maximizing vs satisficing]], [[Productivity dysmorphia]], [[Imposter syndrome]], [[Regression to the mean]], [[Postprandial walk]], [[Big Five personality]], [[Goal setting]], [[Deferred life hypothesis]], [[Lonely chapter]], [[Hidden metrics]], [[Annual review]], [[Dating]]
+[[Maximizing vs satisficing]], [[Paradox of choice]], [[Habit consistency]], [[Mold toxicity]], [[Regression to the mean]], [[Big Five personality]], [[Dating]], [[Procrastination]], [[Lonely chapter]], [[Type 1 and type 2 decisions]], [[Deferred life hypothesis]], [[Imposter syndrome]], [[Birth rate]], [[Trade-offs]], [[Annual review]]

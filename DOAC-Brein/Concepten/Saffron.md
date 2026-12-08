@@ -20,4 +20,4 @@ afleveringen: 1
 - **Natuurlijke aanpak van depressie**: Wandel 45 minuten, 4 keer per week → Omega-3-supplement → Saffraan → Leer ANTs doven → Laat zo mogelijk de oorzaak onderzoeken — [[0437 - The No.1 Brain Doctor This Parenting Mistake Ruins Your Kids Brain!, Alco]] `35:11`
 
 ## Verwant
-[[Parenting]], [[Brain reserve]], [[Hippocampus]], [[Marihuana]], [[Psychedelics]], [[Meditation]], [[Omega-3]], [[Stress]], [[Negativity bias]], [[Inflammation]], [[Hearing]], [[Insulin resistance]], [[Purpose]], [[Childhood trauma]], [[Antidepressants]]
+[[Active listening]], [[Hope]], [[Automatic negative thoughts]], [[Learning]], [[Breathwork]], [[Childhood trauma]], [[Dopamine]], [[ADHD]], [[Brain reserve]], [[Marihuana]], [[Exercise]], [[Vitamin D]], [[Prefrontal cortex]], [[Omega-3]], [[Meditation]]

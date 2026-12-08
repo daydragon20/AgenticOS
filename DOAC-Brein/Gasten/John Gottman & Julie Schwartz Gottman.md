@@ -9,4 +9,4 @@ Echtpaar en wereldberoemde psychologen en onderzoekers (Julie is klinisch psycho
 - [[0385 - The Gottman Doctors Affairs Can Actually Save Your Relationship! But If Y]] — Volgens de Gottmans zijn compatibiliteit en 'de ene ware' mythes: elk stel heeft eeuwige problemen, en wat telt is gedrag, nieuwsgierigheid, vriendelijkheid en betrouwbaarheid
 
 ## Belangrijkste concepten
-[[Compatibility]], [[Perpetual problems]], [[Four Horsemen]], [[Contempt]], [[Criticism]], [[Defensiveness]], [[Stonewalling]], [[Flooding]], [[Positive to negative ratio]], [[Bids for connection]], [[Turning toward]], [[Gratitude]], [[Atone-Attune-Attach]], [[Infidelity]], [[Trust]]
+[[Compatibility]], [[Perpetual problem]], [[Four Horsemen]], [[Contempt]], [[Criticism]], [[Defensiveness]], [[Stonewalling]], [[Flooding]], [[Positive to negative ratio]], [[Bids for connection]], [[Turning toward]], [[Gratitude]], [[Atone-Attune-Attach]], [[Infidelity]], [[Trust]]

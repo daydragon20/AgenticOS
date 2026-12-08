@@ -9,4 +9,4 @@ Onderzoeker in kinesiologie en celbiologie (Canada) die over 120 artikelen allee
 - [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] — Creatine is het meest onderzochte supplement en veel veiliger en veelzijdiger dan de mythes doen geloven: nier-, haarverlies- en kramp-angst blijken ongegrond, en het werkt voor mannen en vrouwen
 
 ## Belangrijkste concepten
-[[Creatine]], [[ATP]], [[Creatine monohydrate]], [[Loading phase]], [[Creatinine]], [[Resistance training]], [[Lean mass]], [[Bone density]], [[Sarcopenia]], [[Brain bioenergetics]], [[Sleep deprivation]], [[Alzheimer's disease]], [[Depression]], [[Inflammation]], [[Menopause]]
+[[Creatine]], [[ATP]], [[Creatine monohydrate]], [[Loading phase]], [[Resistance training]], [[Lean mass]], [[Bone density]], [[Sarcopenia]], [[Brain bioenergetics]], [[Sleep deprivation]], [[Alzheimer's disease]], [[Depression]], [[Inflammation]], [[Menopause]], [[Protein]]

@@ -18,4 +18,4 @@ afleveringen: 2
 - Eén maaltijd per dag is volgens Pelz niet ideaal omdat het alleen een deel van het feast-famine-patroon nabootst; vrouwen die dit 90 dagen deden verloren hun cyclus en haar. Variatie in aantal maaltijden is beter. — [[0363 - The Fasting Expert The Truth About Ozempic, These 3 Foods Are Leading To]] `1:00:54`
 
 ## Verwant
-[[Insulin resistance]], [[Ketone]], [[Progesterone]], [[Dopamine]], [[Estrogen]], [[Autophagy]], [[Intermittent fasting]], [[Cortisol]], [[Obesogen]], [[Hormonal hierarchy]], [[Continuous glucose monitor]], [[Menstrual cycle]], [[Metabolic switching]], [[Menopause]], [[Blood sugar]]
+[[Metabolic switching]], [[Progesterone]], [[Dopamine]], [[Cortisol]], [[Intermittent fasting]], [[Ketone]], [[Estrogen]], [[Continuous glucose monitor]], [[Autophagy]], [[Obesogen]], [[Insulin resistance]], [[Hormonal hierarchy]], [[Menstrual cycle]], [[Perimenopause]], [[Microbiome]]

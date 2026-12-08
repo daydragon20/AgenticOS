@@ -13,4 +13,4 @@ afleveringen: 1
 - Jongeren grijpen naar socialisme omdat ze de toekomst als gestolen ervaren: onbetaalbare huizen, gebroken gezinsvorming, schulden van vorige generaties. Daarnaast speelt 'elite-overproductie': veel afgestudeerden, te weinig passende banen, zeker door AI. ⚠️ — [[0548 - The Man Warning The West Trump Is Changing The World Behind The Scenes!]] `25:12`
 
 ## Verwant
-[[Parenting]], [[Consequences over feelings]], [[GDP per capita]], [[Chaos and order]], [[Capital flight]], [[Socialism]], [[Net zero]], [[Leadership]], [[Nuclear proliferation]], [[Sphere of influence]], [[Welfare state]], [[Rules-based order]], [[Power vacuum]], [[Multipolar world]], [[Monroe Doctrine]]
+[[Immigration]], [[Net zero]], [[GDP per capita]], [[Socialism]], [[Automation]], [[Capital flight]], [[Nuclear deterrence]], [[Universal basic income]], [[Nuclear proliferation]], [[Tax base]], [[Accelerationism]], [[Multipolar world]], [[Artificial intelligence]], [[Rules-based order]], [[Demographic decline]]

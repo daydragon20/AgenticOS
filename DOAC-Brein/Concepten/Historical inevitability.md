@@ -22,4 +22,4 @@ afleveringen: 1
 - **Strategisch denken tegen democratische erosie**: Bepaal precies wat je wilt voorkomen. → Werk achteruit: welke stappen voorkomen het? → Kies daaruit het gedrag dat nu nuttig is. — [[0579 - Pulitzer Prize Historian You Won't Notice Until It's Too Late!]] `1:43:45`
 
 ## Verwant
-[[Paramilitary]], [[Civil service]], [[Autocracy]], [[Gerrymandering]], [[Hedging]], [[Free speech]], [[Democratic backsliding]], [[Leadership]], [[Corruption]], [[Wealth inequality]], [[Oligarchy]], [[Polarization]], [[Voter suppression]], [[Disinformation]], [[Rule of law]]
+[[Media ownership]], [[Autocracy]], [[Disinformation]], [[Gerrymandering]], [[Wealth inequality]], [[Liberal world order]], [[Democratic backsliding]], [[Free speech]], [[Hedging]], [[Civic nihilism]], [[Oligarchy]], [[Voter suppression]], [[Middle powers]], [[Political participation]], [[Paramilitary]]

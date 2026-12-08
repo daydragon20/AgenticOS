@@ -21,4 +21,4 @@ afleveringen: 1
 - **Terugrekenen naar je pensioen**: Bepaal je jaaruitgaven (bijvoorbeeld 120.000) → Vermenigvuldig met 15-25 (hier 20 = 2,4 miljoen) → Neem een rendement van circa 8% en reken uit hoeveel je per jaar moet sparen → Kun je dat niet, verlaag de uitgaven (naar 80.000 door te verhuizen) of werk langer — [[0367 - The Investing Expert We’re Raising The Most Unhappy Generation In History]] `18:43`
 
 ## Verwant
-[[Compound interest]], [[Wealth]], [[Mentorship]], [[Diversification]], [[Loneliness]], [[Real estate]], [[Super city]], [[Rejection]], [[Marriage]], [[Storytelling]], [[Forced savings]], [[Index fund]], [[Day trading]], [[Economic security]], [[Sales]]
+[[Fail fast]], [[Storytelling]], [[Marriage]], [[Mastery]], [[Risk tolerance]], [[Wealth]], [[Tax avoidance]], [[Real estate]], [[Loneliness]], [[Kitchen cabinet]], [[Compound interest]], [[Economic security]], [[Capital gains tax]], [[Forced savings]], [[Exchange-traded fund]]

@@ -20,4 +20,4 @@ afleveringen: 1
 - Ketens zijn veilig en voorspelbaar, onafhankelijke zaken zijn een kleine gok maar leveren vaak meer smaak; een zoekopdracht naar beste specialty coffee in een stad levert goede lijsten, en baristas geven tips voor restaurants en bakkers. — [[0300 - The Coffee Expert The Surprising Link Between Coffee, Mental Health, Depr]] `01:06:26`
 
 ## Verwant
-[[Habit]], [[Passion]], [[Decaf coffee]], [[Polyphenol]], [[Coffee grinder]], [[Epidemiology]], [[Caffeine withdrawal]], [[Caffeine tolerance]], [[Adenosine]], [[Freshness]], [[Anxiety]], [[Climate change]], [[Empathy]], [[Alzheimer's disease]], [[Gut microbiome]]
+[[Dietary fiber]], [[Climate change]], [[Epidemiology]], [[Communication skills]], [[Habit]], [[Freshness]], [[Coffee]], [[Caffeine tolerance]], [[Alzheimer's disease]], [[Anxiety]], [[Adenosine]], [[Cognitive decline]], [[Coffee grinder]], [[Empathy]], [[Cancer]]

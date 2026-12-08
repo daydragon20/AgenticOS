@@ -21,4 +21,4 @@ afleveringen: 1
 - **Dip of doodlopende weg**: Zie de Dip vooraf en pak in wat je nodig hebt. → Vraag of iemand erdoor is gekomen en wat het kost. → Vraag of je de middelen hebt en of meer investeren aantoonbaar helpt. → Zo niet: vergeef je oude zelf, bedank hem en stop. — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]] `1:09:53`
 
 ## Verwant
-[[Status]], [[Resistance]], [[Consistency]], [[Tension]], [[Imposter syndrome]], [[Purpose]], [[Pick yourself]], [[Authenticity]], [[Smallest viable audience]], [[Affiliation]], [[Sunk cost]], [[Traction]], [[Practice]], [[Loss aversion]], [[Buridan's donkey]]
+[[Regret]], [[Marketing]], [[Entanglement]], [[Problem versus situation]], [[Buridan's donkey]], [[Stuck]], [[Smallest viable audience]], [[Resistance]], [[Consistency]], [[Artificial intelligence]], [[Imposter syndrome]], [[Shame]], [[Locus of control]], [[Loss aversion]], [[Traction]]

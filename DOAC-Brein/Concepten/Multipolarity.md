@@ -16,4 +16,4 @@ afleveringen: 1
 - Het Amerikaanse voordeel op China en Rusland samen is ruwweg 25-30% en slinkt langzaam; voegt men Iran toe en laat men de drie samenwerken, dan worden ze sterker dan de VS en zijn abrupte verschuivingen in de wereldbalans mogelijk. ⚠️ — [[0571 - Are We Heading Into A Ground War With Iran The 70% Probability You Need T]] `01:03:35`
 
 ## Verwant
-[[Ground war]], [[Inflation]], [[Escalation trap]], [[Oil supply shock]], [[Decapitation strategy]], [[Horizontal escalation]], [[Air campaign]], [[Nuclear Non-Proliferation Treaty]], [[Sunk cost]], [[Polarization]], [[Legitimacy shock cycle]], [[Rally around the flag]], [[Nuclear deterrence]], [[Diplomatic spoiler]], [[Security guarantor]]
+[[Inflation]], [[Decapitation strategy]], [[Diplomatic spoiler]], [[Nuclear deterrence]], [[Ground war]], [[Nuclear enrichment]], [[Balance of power]], [[Oil supply shock]], [[Legitimacy shock cycle]], [[Air campaign]], [[Security guarantor]], [[Escalation trap]], [[NATO]], [[Nuclear Non-Proliferation Treaty]], [[Strait of Hormuz]]

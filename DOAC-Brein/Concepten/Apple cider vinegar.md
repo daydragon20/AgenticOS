@@ -15,4 +15,4 @@ afleveringen: 1
 - Appelazijn stabiliseert bloedsuiker door darmbacterien: die geven signalen aan de lever, die samen de glucoserespons van een maaltijd regelen. Vrouwen die decennia de pil slikken zouden bacterien hebben die een overdreven glucosepiek geven. ⚠️ — [[0363 - The Fasting Expert The Truth About Ozempic, These 3 Foods Are Leading To]] `59:18`
 
 ## Verwant
-[[Semaglutide]], [[Caloric restriction]], [[Stem cell]], [[Liver]], [[HbA1c]], [[Regenerative agriculture]], [[Personalized health]], [[Fasting mimicking diet]], [[Loneliness]], [[Insulin resistance]], [[Minerals]], [[Oxytocin]], [[Candida]], [[Ketone]], [[Progesterone]]
+[[Candida]], [[Estrobolome]], [[Glycation]], [[GABA]], [[Metabolic switching]], [[Caloric restriction]], [[Progesterone]], [[Dopamine]], [[Loneliness]], [[Semaglutide]], [[Cortisol]], [[Intermittent fasting]], [[Oxytocin]], [[Protein]], [[HbA1c]]

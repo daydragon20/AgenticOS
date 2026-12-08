@@ -16,4 +16,4 @@ afleveringen: 1
 - Verificatie van identiteit lost bots op, maar vraagt wie de gegevens beheert (bijvoorbeeld als het platform van eigenaar wisselt); Galloway noemt dat een 'illusie van complexiteit' en wil leeftijdsverificatie en geverifieerde accounts met een beperkt aantal anonieme. ⚠️ — [[0431 - EMERGENCY DEBATE What Trump’s Return Really Means for America & The Real]] `01:19:54`
 
 ## Verwant
-[[Parenting]], [[Inflation]], [[Free speech]], [[Net zero]], [[Loneliness]], [[Young men]], [[Surplus value]], [[Section 230]], [[Meritocracy]], [[Tax]], [[Echo chamber]], [[Social media]], [[Inequality]], [[Artificial intelligence]], [[DEI]]
+[[Section 230]], [[Energy]], [[Echo chamber]], [[Net zero]], [[Surplus value]], [[Inflation]], [[Society]], [[Loneliness]], [[Masculinity]], [[Entrepreneurship]], [[Free speech]], [[Education]], [[Artificial intelligence]], [[Social media]], [[Parenting]]

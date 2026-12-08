@@ -15,4 +15,4 @@ afleveringen: 1
 - Holly & Co helpt dromers doers te worden en doers door te laten gaan; je hebt geen businessplan nodig maar een plan, tot je geld moet ophalen. — [[0092 - NotOnTheHighStreet.com Founder Rapid Success Lead To My Darkest Days Holl]] `1:05:38`
 
 ## Verwant
-[[Patience]], [[Leadership]], [[Persistence]], [[Mortality awareness]], [[Good life business]], [[Imposter syndrome]], [[Curation]], [[Purpose]], [[Service]], [[Work-life balance]], [[Dyslexia]], [[Female founders]], [[Authenticity]], [[Brand heart]], [[Venture capital]]
+[[Good life business]], [[Hiring]], [[Marketplace]], [[Finite vs infinite game]], [[Work-life balance]], [[Founder burnout]], [[Creativity]], [[Identity]], [[Curation]], [[Patience]], [[Entrepreneurship]], [[Brand heart]], [[Imposter syndrome]], [[Social support]], [[Mortality awareness]]

@@ -16,4 +16,4 @@ afleveringen: 1
 - Gevaar voor ondoorzichtigheid: OpenAI laat modellen steeds meer denken zonder leesbare sporen omdat dat efficiënter is. Alle experts vinden dat dit niet te ver mag gaan en Soares wil een rode lijn bij bedrijven om het zicht op redeneersporen te behouden. — [[0616 - Are We Racing Toward Human Extinction The AI Scientists Who Say We Must S]] `1:55:31`
 
 ## Verwant
-[[AI alignment]], [[Sandbox escape]], [[Zero-day exploit]], [[Narrow AI]], [[Technological unemployment]], [[Fast takeoff]], [[P(doom)]], [[Recursive self-improvement]], [[Treacherous turn]], [[AI regulation]], [[Reward hacking]], [[S-curve]], [[Superintelligence]], [[AI agent]], [[Large language model]]
+[[Superintelligence]], [[Deception]], [[Sandbox escape]], [[Narrow AI]], [[P(doom)]], [[AI regulation]], [[Zero-day exploit]], [[Compute governance]], [[Technological unemployment]], [[AI control problem]], [[S-curve]], [[Recursive self-improvement]], [[Reward hacking]], [[Treacherous turn]], [[AI alignment]]

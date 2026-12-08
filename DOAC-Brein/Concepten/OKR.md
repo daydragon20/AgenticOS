@@ -23,4 +23,4 @@ afleveringen: 2
 - **Vijfjaarsplan met jaardoelen**: Schrijf op hoe de wereld er over vijf jaar uitziet → Bepaal wat je in een jaar gaat bereiken → Stel harde (geen simpele) doelen, zoals OKR's → Meet elk kwartaal en beschouw 70% als goed → Pas aan wat niet werkt en faal snel — [[0403 - Ex Google CEO AI Is Creating Deadly Viruses! If We See This, We Must Turn]] `1:05:30`
 
 ## Verwant
-[[Ikigai]], [[Psychedelics]], [[Omega-3]], [[Imposter syndrome]], [[Burnout]], [[Company values]], [[Failure]], [[Relationships]], [[Walking]], [[Nutrition]], [[Antioxidant]], [[Anxiety]], [[Default mode network]], [[Insomnia]], [[B vitamins]]
+[[Personal branding]], [[Brain care]], [[Relationships]], [[Supplements]], [[Omega-3]], [[Company values]], [[Entrepreneurship]], [[B vitamins]], [[Imposter syndrome]], [[Burnout]], [[Intrinsic motivation]], [[Anxiety]], [[Gratitude]], [[Nutrition]], [[Default mode network]]

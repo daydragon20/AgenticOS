@@ -15,4 +15,4 @@ afleveringen: 1
 - Hij haat het verleden: gisteren betekent niets voor vandaag. Hij leert van ervaringen maar reflecteert niet en kijkt naar wat er morgen komt. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `51:19`
 
 ## Verwant
-[[Parenting]], [[Role model]], [[Leadership]], [[Self-awareness]], [[Competition]], [[Timing]], [[Talent]], [[Innovation]], [[Customer obsession]], [[Signal vs noise]], [[Risk taking]], [[Entitlement]], [[Sleep apnea]], [[Strategy]], [[Luck]]
+[[Role model]], [[Luck]], [[Forgiveness]], [[Resilience]], [[Regret]], [[Karma]], [[Customer obsession]], [[Ambition]], [[Work-life balance]], [[Signal vs noise]], [[Health optimization]], [[Team building]], [[Product-market fit]], [[Competition]], [[Brand trust]]

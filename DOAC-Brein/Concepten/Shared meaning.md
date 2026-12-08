@@ -20,4 +20,4 @@ afleveringen: 1
 - **Jaarlijkse honeymoon**: Ga een of twee weken weg (bijv. met kajak). → Beantwoord: wat zuigde er dit jaar? → Wat vond je goed dit jaar? → Wat wil je dat volgend jaar wordt? — [[0337 - The Gottman Doctors Women Tend to Be More Unhappily Married, 96% Of Non-C]] `01:54:25`
 
 ## Verwant
-[[Love maps]], [[Attachment style]], [[Trust]], [[Loneliness]], [[Gender roles]], [[Physical touch]], [[Accepting influence]], [[Repair attempt]], [[Oxytocin]], [[Social epidemiology]], [[Flooding]], [[Compromise]], [[Active listening]], [[Commitment]], [[Gridlock]]
+[[Perpetual problem]], [[Active listening]], [[Slaap]], [[Contempt]], [[Conflict management]], [[Stonewalling]], [[Commitment]], [[Loneliness]], [[Gender roles]], [[Turning toward]], [[Accepting influence]], [[Cortisol]], [[Oxytocin]], [[Bid for connection]], [[Compromise]]

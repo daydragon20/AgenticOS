@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 20
+afleveringen: 23
 ---
 # Risk taking
 
-*Komt voor in 20 aflevering(en).*
+*Komt voor in 23 aflevering(en).*
 
 ## Hoe gasten het zien
 - Mensen met een vangnet nemen volgens Tom te weinig risico en kiezen te veilige carrières. — [[0086 - Monzo CEO On Death Threats, Depression & Digital Banking Wars - Tom Blomf]]
@@ -23,10 +23,13 @@ afleveringen: 20
 - Succesvolle ondernemers nemen gecalculeerde risico's en verkleinen het nadeel; ze houden niet van risico als zodanig. — [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]]
 - Jonge mensen krijgen in het echte leven te weinig risico en vrijheid, en zoeken die online. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]]
 - Beginnen met te weinig geld en zonder visum, in de overtuiging dat het onderweg wel oplost; hij had geen luxe om te wachten. — [[0347 - Russ Cook (Hardest Geezer) I Haven't Told The Whole Truth About Africa!,]]
+- Zijn eigen zwakte is dat hij te veilig leeft; hij wil meer risico nemen om te blijven leren. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]]
 - Alle beste dingen vragen risico; grootsheid en risico gaan hand in hand, zoals een koorddanser die slaagt of valt. — [[0617 - How Do You Know When Your Art Is Actually Finished]]
 - Het slechtste scenario is dat je terug moet naar een baan; niet proberen is erger. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]]
 
 ## Advies
+- **Zoek falen bewust op in kleine mate.** — Wie nooit faalt, neemt te kleine risico's; confrontatie vermindert de angst ervoor. — [[0081 - Ben Fogle - Overcoming My Lifelong Battle With Self-doubt]] `26:27`
+- **Zeg vaker ja tegen kansen en probeer nieuwe dingen.** — De mensdefault 'nee' zorgt dat je kansen mist; testen van jezelf houdt je in beweging. — [[0081 - Ben Fogle - Overcoming My Lifelong Battle With Self-doubt]] `1:29:29`
 - **Zoek bewust een element van risico in wat je doet.** — Zonder risico is het niet de moeite waard en leer je meer van falen dan van succes. — [[0102 - David Gandy Highest Paid Male Model Opens Up About Insecurities & Imposte]] `13:57`
 - **Back yourself: vertrouw op je eigen kunnen, ook tegenover een geduchte tegenstander.** — Zelfvertrouwen en zelfvertrouwen in risico's is de basis van succes en zichtbaarheid. — [[0137 - Piers Morgan Dealing With Repeat Failure, Death Threats & Regrets]] `39:27`
 - **Leer van falen en neem het mislukken niet persoonlijk.** — Morgan leert meer van falen dan van succes. — [[0137 - Piers Morgan Dealing With Repeat Failure, Death Threats & Regrets]] `39:58`
@@ -52,11 +55,13 @@ afleveringen: 20
 - **Laat jongeren in het echte leven risico's nemen en geef ze zoveel vrijheid als ze aankunnen.** — Anders zoeken ze vrijheid online. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `29:01`
 - **Stel jezelf de vraag wat het ergste is dat kan gebeuren en probeer het gewoon.** — Zo begon de Azië-Londen-run en later de Afrika-run. — [[0347 - Russ Cook (Hardest Geezer) I Haven't Told The Whole Truth About Africa!,]] `39:54`
 - **Als iets onmogelijks vastzit, ga voor het gedurfde plan en zoek de beslisser bovenaan.** — Dat leverde het Algerijnse visum op. — [[0347 - Russ Cook (Hardest Geezer) I Haven't Told The Whole Truth About Africa!,]] `1:40:57`
+- **Neem als vader nieuwe risico's en blijf de wereld in gaan.** — Alleen de vuren brandend houden is niet genoeg. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `01:57:27`
 - **Zet als groot bedrijf risico nemen actief aan.** — Groeiende bedrijven worden risicomijdend, terwijl ze meer fouten kunnen opvangen dankzij kasstroom. — [[0557 - Why Did 9 Million Uber Drivers Just Get This Warning From Their CEO]] `1:00:45`
 - **Leg de druk van geldverdienen niet op je kunst.** — Anders neem je kortetermijnbeslissingen die het eigenlijke werk beschadigen. — [[0617 - How Do You Know When Your Art Is Actually Finished]] `43:32`
 - **Neem een risico als je iets echt wilt.** — Niet proberen is erger dan falen. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `1:05:19`
 
 ## Inzichten
+- Wie nooit gefaald heeft, neemt zijn uitdagingen te voorzichtig; falen is een teken dat je hard genoeg probeert. — [[0081 - Ben Fogle - Overcoming My Lifelong Battle With Self-doubt]] `1:04:38`
 - Naiviteit en arrogantie waren nodig om een bank te beginnen; had hij geweten hoeveel pijn het zou kosten, dan was hij er nooit aan begonnen. — [[0086 - Monzo CEO On Death Threats, Depression & Digital Banking Wars - Tom Blomf]] `06:57`
 - Tom ziet zijn risicobereidheid als mogelijk gemaakt door privilege: een goede opleiding, steunende ouders en een vangnet. Hij vindt dat mensen met zo'n achtergrond in het VK te weinig risico nemen en te veilige carrières kiezen. — [[0086 - Monzo CEO On Death Threats, Depression & Digital Banking Wars - Tom Blomf]] `11:38`
 - De beslissing om in de zomer een cursus huidverzorging te volgen terwijl haar trainingsklanten naar de Hamptons vertrokken was een keerpunt; weinig mensen durven uit comfortabele zekerheid te springen. — [[0099 - How I Built 5 Multi-Million Dollar Companies Marcia Kilgore]] `1:11:19`
@@ -110,6 +115,9 @@ afleveringen: 20
 - Na de Azië-Londen-run bedacht hij dat content maken merken kan aantrekken die avonturen betalen; het duurde drie tot vier jaar om die puzzel te leggen. — [[0347 - Russ Cook (Hardest Geezer) I Haven't Told The Whole Truth About Africa!,]] `46:08`
 - Hij begon met 10.000 pond, ongeveer 4% van wat nodig was, omdat eerdere maanden en verkeerde mensen het budget van 50.000 hadden opgegeten; het was nu of nooit en hij vertrouwde erop dat het zou lukken. — [[0347 - Russ Cook (Hardest Geezer) I Haven't Told The Whole Truth About Africa!,]] `57:30`
 - Voor het visum in Algerije koos hij een gedurfde online campagne op Twitter ('Hail Mary') omdat alleen iemand bovenaan kon beslissen; die werd viraal, Elon Musk reageerde en Algerije bood een visum aan. — [[0347 - Russ Cook (Hardest Geezer) I Haven't Told The Whole Truth About Africa!,]] `1:40:57`
+- Galloway: er is te weinig drinken; alcohol was een sociaal smeermiddel dat de eerste drempels voor een romantische relatie verlaagt; Gen Z geeft ongeveer 2 miljard uit tegen 30 miljard door millennials, en neemt minder risico's. ⚠️ — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `1:17:43`
+- Een surveillancecultuur (overal camera's) remt het nemen van sociale risico's en het maken van fouten die bij jong zijn horen; dating en mate-selectie vragen om fouten maken. — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `1:19:16`
+- Zijn grootste kracht en zwakte zijn hetzelfde: als hij overtuigd is, kan hij zich volledig committeren, maar hij kan alternatieven blokkeren en gewonde mensen achterlaten door zijn zekerheid. Als vader moet hij ook risico blijven nemen en nieuwe dingen leren. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `01:56:56`
 - Succesvolle bedrijven horen risicovoller te worden omdat ze fouten kunnen opvangen met kasstroom; hij duwt zijn team actief naar risico nemen, zet de toon door te falen en door te gaan en neemt zelf risicovolle beslissingen. — [[0557 - Why Did 9 Million Uber Drivers Just Get This Warning From Their CEO]] `1:00:45`
 - Taxi's op Uber zetten ging tegen de oprichtingsgeschiedenis in en oprichters zeiden dat het idioot was, maar het is nu het snelst groeiende segment; een nieuwkomer die het niet beter wist plus een insider maakten het mogelijk. — [[0557 - Why Did 9 Million Uber Drivers Just Get This Warning From Their CEO]] `1:09:31`
 - Het beste werk daagt uit: de maker en de kijker. Echt revolutionair werk ontbreekt het eerst aan context, dus je vindt het bij eerste keer horen vaak niet leuk (voorbeeld: Kanye's Yeezus, Radiohead's Kid A). — [[0617 - How Do You Know When Your Art Is Actually Finished]] `09:44`
@@ -130,4 +138,4 @@ afleveringen: 20
 - **De 900 leren: voortgang in kleine, geïsoleerde stappen**: Ontdek eerst waar je in de lucht bent (jaren van pogingen) → Controleer snelheid en afzet (snap) en je zicht op de landingszone → Test aanpassingen aan je gewicht: eerst te ver naar voren, dan te ver naar achteren, dan het verschil splitsen → Herhaal tot het regelmatig lukt — [[0233 - Tony Hawk The Man With The $1.4 Billion Name! Burnout, Obsession & Regret]] `51:41`
 
 ## Verwant
-[[Resilience]], [[Leadership]], [[Purpose]], [[Mental health]], [[Parenting]], [[Failure]], [[Work-life balance]], [[Happiness]], [[Entrepreneurship]], [[Relationships]], [[Hiring]], [[Delegation]], [[Imposter syndrome]], [[Creativity]], [[Product-market fit]]
+[[Resilience]], [[Mental health]], [[Purpose]], [[Parenting]], [[Happiness]], [[Failure]], [[Leadership]], [[Relationships]], [[Imposter syndrome]], [[Work-life balance]], [[Entrepreneurship]], [[Hiring]], [[Depression]], [[Creativity]], [[Confidence]]

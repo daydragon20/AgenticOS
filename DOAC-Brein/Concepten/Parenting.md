@@ -530,4 +530,4 @@ afleveringen: 123
 - **Eerlijk een grote carrièrekeuze aan je vader voorleggen (zijn verhaal)**: Kies een moment waarop de ander ontvankelijk is (niet op het werk, niet na een stressdag; bij hem dinsdag 19:36) → Zeg direct wat je wilt in plaats van te vragen om permissie → Wacht op de reactie en laat de stilte werken → Luister naar de reactie van de ander als steun en vorm 'don't half-ass it' tot actie — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `27:10`
 
 ## Verwant
-[[Resilience]], [[Leadership]], [[Social media]], [[Communication]], [[Grief]], [[Mental health]], [[Relationships]], [[Self-awareness]], [[Entrepreneurship]], [[Anxiety]], [[Trauma]], [[Happiness]], [[Purpose]], [[Authenticity]], [[Creativity]]
+[[Resilience]], [[Relationships]], [[Leadership]], [[Social media]], [[Communication]], [[Grief]], [[Mental health]], [[Self-awareness]], [[Entrepreneurship]], [[Anxiety]], [[Trauma]], [[Creativity]], [[Happiness]], [[Purpose]], [[Therapy]]

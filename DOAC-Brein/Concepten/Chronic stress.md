@@ -36,4 +36,4 @@ afleveringen: 5
 - Standaardbehandelingen zelf (bestraling, chemo) duwen het lichaam in de rode zone doordat ze zoveel stress veroorzaken, wat de tumor versterkt; metabole voorbereiding moet dat compenseren. ⚠️ — [[0598 - Cancer Researcher The Overlooked Research Cancer Patients Should Know]] `1:28:03`
 
 ## Verwant
-[[Insulin resistance]], [[Chronic inflammation]], [[Attachment style]], [[Exercise]], [[Cortisol]], [[Ketogenic diet]], [[Ultra-processed food]], [[Visceral fat]], [[Sleep]], [[Hormesis]], [[Intergenerational trauma]], [[Intermittent fasting]], [[Microbiome]], [[Evolutionary mismatch]], [[Cancer]]
+[[Insulin resistance]], [[Chronic inflammation]], [[Visceral fat]], [[Exercise]], [[Cortisol]], [[Attachment style]], [[Ultra-processed food]], [[Sleep]], [[Ketogenic diet]], [[Hormesis]], [[Microbiome]], [[Evolutionary mismatch]], [[Intermittent fasting]], [[Intergenerational trauma]], [[Cancer]]

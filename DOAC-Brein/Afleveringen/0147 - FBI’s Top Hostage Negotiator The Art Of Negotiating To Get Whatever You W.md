@@ -27,10 +27,10 @@ concepten:
   - "[[Mentor advice]]"
   - "[[Decision making]]"
   - "[[Collaboration]]"
-  - "[[Emotion regulation]]"
+  - "[[Emotional regulation]]"
   - "[[Perspective]]"
   - "[[Psychology]]"
-  - "[[Relationship]]"
+  - "[[Relationships]]"
   - "[[Trauma]]"
 status: samengevat
 ---
@@ -70,14 +70,14 @@ Onderhandelen is geen gevecht maar samenwerking: je krijgt wat je wilt door de a
 - Mensen zijn grofweg in drie gelijke delen te verdelen: vechten, vluchten of vrienden maken (assertief, analytisch, vriendelijk). Elk type heeft een eigen stemstijl. Voss heeft hier veel data voor en Harvard en Wharton delen die ervaring. `37:46` ⚠️ *betwist* — [[Voice tone]], [[Psychology]]
 - De assertieve, directe stijl voelt als 'een baksteen in je gezicht' en is op lange termijn altijd contraproductief omdat mensen eraan uitgeput raken. `39:20` — [[Voice tone]], [[Negotiation]]
 - De kalme, zachte stem kalmeert neurochemisch en is onwillekeurig; een vriendelijke lachende stem roept een andere reactie op. In emotionele situaties combineer je de rustige stem met een glimlach, wat samenwerking oproept. `39:50` — [[Voice tone]], [[Tactical empathy]]
-- Een emotie die je benoemt (labelen) vermindert de activiteit van de negatieve emotie in de hersenen, blijkt uit fMRI-onderzoek; de mate verschilt maar de richting is altijd dezelfde. Je ontkent niet, je noemt de olifant in de kamer. `42:54` — [[Labeling]], [[Emotion regulation]]
+- Een emotie die je benoemt (labelen) vermindert de activiteit van de negatieve emotie in de hersenen, blijkt uit fMRI-onderzoek; de mate verschilt maar de richting is altijd dezelfde. Je ontkent niet, je noemt de olifant in de kamer. `42:54` — [[Labeling]], [[Emotional regulation]]
 - Als iemand 'dat klopt' (that's right) zegt, voelt hij zich begrepen; dit signaleert een doorbraak richting een goede oplossing. Dat verschilt van 'je hebt gelijk': hij stemt niet in maar bevestigt dat wat je zei waar is. `44:58` — [[That's right]], [[Empathy]]
 - Volgens Tahl Raz is 'dat klopt' een soort epiphany; daarbij komt oxytocine vrij, dat bindt en mensen eerlijker maakt. `45:29` ⚠️ *betwist* — [[Oxytocin]], [[That's right]]
-- In relaties wil iedereen begrepen worden, en bij een partner komt daar aanpassing van gedrag bij: laat zien dat je het snapt en doe er daarna iets mee. Hoe dichter iemand bij je staat, hoe moeilijker het is zijn perspectief te zien. `47:04` — [[Empathy]], [[Relationship]]
-- Luisteren om de ander het zwijgen op te leggen wordt na een paar keer doorzien. Luister je omdat je de relatie langdurig beter wilt maken, dan laat de ander zich graag horen omdat je je gedrag aanpast aan hoe hij zich voelt, niet alleen aan wat er gebeurde. `48:38` — [[Active listening]], [[Relationship]]
+- In relaties wil iedereen begrepen worden, en bij een partner komt daar aanpassing van gedrag bij: laat zien dat je het snapt en doe er daarna iets mee. Hoe dichter iemand bij je staat, hoe moeilijker het is zijn perspectief te zien. `47:04` — [[Empathy]], [[Relationships]]
+- Luisteren om de ander het zwijgen op te leggen wordt na een paar keer doorzien. Luister je omdat je de relatie langdurig beter wilt maken, dan laat de ander zich graag horen omdat je je gedrag aanpast aan hoe hij zich voelt, niet alleen aan wat er gebeurde. `48:38` — [[Active listening]], [[Relationships]]
 - Na een mislukte zaak kun je getraumatiseerd raken of er beter van worden (post-traumatic growth, volgens Taleb). Voss' eerste zaak met doden, de Burnham-ontvoering in de Filipijnen, eindigde met vriendelijk vuur op de gijzelaars. `50:10` — [[Post-traumatic growth]], [[Trauma]]
 - Voss merkte dat hij te veel op zich nam voor mensen die niet zijn familie waren; hij zette het in perspectief en vroeg zich af: stoppen of beter worden? De aanpassingen na de zaak redden later levens. `53:49` — [[Post-traumatic growth]], [[Perspective]]
-- Het is moeilijk om na zware gebeurtenissen thuis te komen; niet iedereen verwerkt door erover te praten. Voss moet eerst loskoppelen en een nacht slapen om het te laten bezinken, en praat er pas daarna over. `54:50` — [[Trauma]], [[Emotion regulation]]
+- Het is moeilijk om na zware gebeurtenissen thuis te komen; niet iedereen verwerkt door erover te praten. Voss moet eerst loskoppelen en een nacht slapen om het te laten bezinken, en praat er pas daarna over. `54:50` — [[Trauma]], [[Emotional regulation]]
 - Voss' zakelijke mirror is uitsluitend verbaal: de laatste een tot drie woorden of een kernwoord herhalen. Lichaamstaal spiegelen laat hij weg, omdat het zo vaak als manipulatietool wordt misbruikt; als het natuurlijk gebeurt is het prima. `56:22` — [[Mirroring]]
 - Mensen met een hoge IQ en EQ houden vaak van spiegelen omdat het met weinig moeite veel reactie oplevert: je stuurt het gesprek zacht zonder dat de ander zich gestuurd voelt. `57:25` — [[Mirroring]]
 
@@ -95,9 +95,9 @@ Onderhandelen is geen gevecht maar samenwerking: je krijgt wat je wilt door de a
 - **Gebruik een kalme, zachte stem met een glimlach in emotionele gesprekken.** — De kalme stem kalmeert neurochemisch en de lachende stem roept sympathie op; samen nodigt het uit tot samenwerking. **Hoe:** Mix de rustige, naar beneden eindigende stem met een lachende toon; wees niet kil of neerbuigend. `40:20` — [[Voice tone]], [[Tactical empathy]]
 - **Label de negatieve emotie van de ander hardop.** — Benoemen vermindert de negatieve emotie en laat de ander zich gezien en begrepen voelen. **Hoe:** Zeg dingen als 'het klinkt alsof je geen controle hebt' of 'het voelt alsof je iets moet doen wat je niet wilt'; denk aan de olifant in de kamer. `41:52` — [[Labeling]], [[Empathy]]
 - **Probeer 'dat klopt' uit de ander te krijgen.** — Dat is het signaal dat hij zich begrepen voelt; je bent op weg naar een goede uitkomst in elk soort onderhandeling. **Hoe:** Vat samen wat hij voelt (label/samenvatting) tot hij 'dat klopt' zegt. `44:58` — [[That's right]], [[Labeling]]
-- **Laat in een relatie zien dat je begrijpt hoe je partner zich voelt, en pas daarna je gedrag aan.** — Iedereen wil begrepen worden, en bij een partner komt daar nog aanpassing van gedrag bij. **Hoe:** Luister om de relatie beter te maken, niet om de ander het zwijgen op te leggen; raak aan hoe ze zich voelt, niet alleen wat er gebeurde. *(voor: Partners en andere nabije relaties)* `47:34` — [[Empathy]], [[Active listening]], [[Relationship]]
+- **Laat in een relatie zien dat je begrijpt hoe je partner zich voelt, en pas daarna je gedrag aan.** — Iedereen wil begrepen worden, en bij een partner komt daar nog aanpassing van gedrag bij. **Hoe:** Luister om de relatie beter te maken, niet om de ander het zwijgen op te leggen; raak aan hoe ze zich voelt, niet alleen wat er gebeurde. *(voor: Partners en andere nabije relaties)* `47:34` — [[Empathy]], [[Active listening]], [[Relationships]]
 - **Spiegel verbaal: herhaal de laatste een tot drie woorden of een kernwoord van wat de ander zei.** — Het levert met weinig moeite veel reactie en informatie op, en de ander voelt zich niet gestuurd. **Hoe:** Kies chirurgisch de kern en herhaal die in vraagtoon; laat lichaamstaal-spiegelen achterwege. *(niet voor: Wie het alleen als manipulatietechniek wil inzetten; lichaamstaal bewust nabootsen laat hij weg.)* `57:25` — [[Mirroring]]
-- **Geef jezelf ruimte om een zware gebeurtenis te verwerken op jouw manier.** — De ander wil je graag helpen maar jouw verwerkingsstijl kan anders zijn. **Hoe:** Als je niet door praten verwerkt: koppel los, slaap een nacht en praat er daarna over; leg dat uit aan je partner. *(voor: Mensen met een stressvolle of traumatische baan)* `55:21` — [[Trauma]], [[Emotion regulation]]
+- **Geef jezelf ruimte om een zware gebeurtenis te verwerken op jouw manier.** — De ander wil je graag helpen maar jouw verwerkingsstijl kan anders zijn. **Hoe:** Als je niet door praten verwerkt: koppel los, slaap een nacht en praat er daarna over; leg dat uit aan je partner. *(voor: Mensen met een stressvolle of traumatische baan)* `55:21` — [[Trauma]], [[Emotional regulation]]
 
 ## Protocollen
 ### Basis van zacht onderhandelen (labelen en spiegelen) `40:20`
@@ -182,7 +182,7 @@ Onderhandelen is geen gevecht maar samenwerking: je krijgt wat je wilt door de a
 - Thinking, Fast and Slow - Daniel Kahneman
 
 ## Concepten
-[[Negotiation]], [[Active listening]], [[Labeling]], [[Mirroring]], [[Loss aversion]], [[Empathy]], [[Tactical empathy]], [[Drama triangle]], [[Guided discovery]], [[Slow thinking]], [[That's right]], [[Oxytocin]], [[Voice tone]], [[Reputation]], [[Post-traumatic growth]], [[Mentor advice]], [[Decision making]], [[Collaboration]], [[Emotion regulation]], [[Perspective]], [[Psychology]], [[Relationship]], [[Trauma]]
+[[Negotiation]], [[Active listening]], [[Labeling]], [[Mirroring]], [[Loss aversion]], [[Empathy]], [[Tactical empathy]], [[Drama triangle]], [[Guided discovery]], [[Slow thinking]], [[That's right]], [[Oxytocin]], [[Voice tone]], [[Reputation]], [[Post-traumatic growth]], [[Mentor advice]], [[Decision making]], [[Collaboration]], [[Emotional regulation]], [[Perspective]], [[Psychology]], [[Relationships]], [[Trauma]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Kleine beloftes aan jezelf]] *(7 afl.)*

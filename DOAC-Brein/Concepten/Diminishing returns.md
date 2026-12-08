@@ -25,4 +25,4 @@ afleveringen: 4
 - S-curve: eerst duizend jaar geen vooruitgang bij vliegen, dan na 1903 in 66 jaar van 20 naar 300 mijl per uur; na de 737/747 uit de jaren 70 bleef de efficiëntie in 50 jaar maar ~15% verbeteren. Zo ging het ook bij de iPhone (versies 1-7 snel, daarna marginaal). Kies wat je studeert en bouwt vroeg op de curve, niet aan het einde. — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]] `39:28`
 
 ## Verwant
-[[Compound interest]], [[Artificial intelligence]], [[Index fund]], [[Accountability]], [[Status]], [[Consistency]], [[Money]], [[Effective altruism]], [[Friction]], [[Two-minute rule]], [[Social comparison]], [[Extrinsic motivation]], [[Counterfactual impact]], [[Authenticity]], [[Journey before destination]]
+[[Compound interest]], [[Artificial intelligence]], [[Index fund]], [[Social comparison]], [[Daily highlight]], [[Regret]], [[Extrinsic motivation]], [[Journey before destination]], [[Productivity]], [[Insecurity]], [[Time blocking]], [[Active recall]], [[Spaced repetition]], [[Procrastination]], [[Friction]]

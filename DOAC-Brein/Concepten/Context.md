@@ -23,4 +23,4 @@ afleveringen: 2
 - Zet een jury of publiek in een bepaald verhaal door steeds weer verwante scenario's te noemen; geheugenbestanden blijven dan open liggen en sturen latere beslissingen. — [[0564 - What Hidden Scripts Are Controlling Your Life Right Now]] `1:13:51`
 
 ## Verwant
-[[Accountability]], [[Holding space]], [[Meditation]], [[Trust]], [[Co-creation]], [[Loneliness]], [[Vulnerability]], [[Quarter-life crisis]], [[Purpose]], [[Emotional suppression]], [[Oxytocin]], [[Feedback]], [[Infinite game]], [[Relationship compatibility]], [[ADHD]]
+[[Contempt]], [[Co-creation]], [[Emotional suppression]], [[Holding space]], [[ADHD]], [[Loneliness]], [[Oxytocin]], [[Meditation]], [[Quarter-life crisis]], [[Feedback]], [[Servant leadership]], [[Vulnerability]], [[Infinite game]], [[Relationship compatibility]], [[Mental fitness]]

@@ -10,4 +10,4 @@ afleveringen: 1
 - Zie King Midas problem. — [[0534 - The Man Who Wrote The Book On AI 2030 Might Be The Point Of No Return! We]]
 
 ## Verwant
-[[Risk assessment]], [[Unemployment]], [[Uncanny valley]], [[Interpersonal roles]], [[AGI]], [[Intelligence explosion]], [[Purpose]], [[Human-compatible AI]], [[Language model]], [[Regulation]], [[Universal basic income]], [[Self-preservation]], [[Happiness]], [[King Midas problem]], [[Automation]]
+[[Risk assessment]], [[Automation]], [[Universal basic income]], [[Regulation]], [[Gorilla problem]], [[Accelerationism]], [[Language model]], [[Uncanny valley]], [[Interpersonal roles]], [[AGI]], [[Happiness]], [[Intelligence explosion]], [[AI safety]], [[Self-preservation]], [[Unemployment]]

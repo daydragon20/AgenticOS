@@ -16,4 +16,4 @@ afleveringen: 2
 - We erkennen onze dierlijke wortels niet; de mens ontkent zijn irrationele, agressieve en afgunstige kanten. Het gegiechel van bezoekers bij de chimpansees in Sydney illustreert dat ongemak. — [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]] `1:21:32`
 
 ## Verwant
-[[Life's task]], [[Learning by doing]], [[Self-control]], [[Vulnerability]], [[Confidence]], [[Mastery]], [[Resilience]], [[Creativity]], [[Narcissism]], [[Power]], [[Gratitude]], [[Body language]], [[Meditation]], [[Deep observation]], [[Attachment style]]
+[[Body language]], [[Resilience]], [[Mastery]], [[Life's task]], [[Creativity]], [[Confidence]], [[Self-control]], [[Learning by doing]], [[Gratitude]], [[Vulnerability]], [[Power]], [[Narcissism]], [[Deception]], [[Impression management]], [[Dating]]

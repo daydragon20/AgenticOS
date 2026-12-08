@@ -43,4 +43,4 @@ afleveringen: 6
 - **Rustige ochtendroutine van de gast**: Wakker worden zonder gedachten van gisteren → Op de bank zitten en ademen → Het lichaam van binnenuit scannen → Een uur alleen blijven indien mogelijk → Push-ups, sit-ups en standing practice — [[0464 - Shaolin Warrior Monk The Hidden Epidemic Nobody Is Talking About! This Mo]] `1:38:48`
 
 ## Verwant
-[[Relationships]], [[Identity]], [[Burnout]], [[Childhood trauma]], [[Mindfulness]], [[Social media]], [[Hedonic adaptation]], [[Ego]], [[Regret]], [[Parenting]], [[Gratitude]], [[Passion]], [[Discipline]], [[Money]], [[Motivation]]
+[[Relationships]], [[Identity]], [[Regret]], [[Childhood trauma]], [[Mindfulness]], [[Hedonic adaptation]], [[Burnout]], [[Social media]], [[Ego]], [[Parenting]], [[Gratitude]], [[Social comparison]], [[Emotional regulation]], [[Motivation]], [[Resilience]]

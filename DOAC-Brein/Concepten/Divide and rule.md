@@ -13,4 +13,4 @@ afleveringen: 1
 - Mensen zijn nog machtiger dan AI, maar we zijn verdeeld en algoritmes vergroten die verdeeldheid; 'verdeel en heers' gebeurt nu op soortniveau, met een 'Silicon Curtain' die niet alleen China en de VS maar ook Democraten en Republikeinen, individuen en alle mensen van de AI scheidt. We hebben mogelijk 5, 10 of 20 jaar om te voorkomen dat het een dystopische kant uitgaat; daarvoor is samenwerking nodig. — [[0382 - Yuval Noah Harari This Election Will Tear The Country Apart! AI Will Cont]] `1:44:23`
 
 ## Verwant
-[[Accountability]], [[Meditation]], [[Intimacy]], [[Free speech]], [[Trust]], [[Misinformation]], [[Anger]], [[Simulation theory]], [[Information diet]], [[Strength]], [[Echo chamber]], [[Polarization]], [[Social media]], [[Alignment problem]], [[Algorithm]]
+[[Echo chamber]], [[Fear]], [[Automation]], [[Information diet]], [[Intimacy]], [[Trump]], [[Lifelong learning]], [[Disgust]], [[Attention]], [[Meditation]], [[Bureaucracy]], [[Free speech]], [[Artificial intelligence]], [[Anger]], [[Human connection]]

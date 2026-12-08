@@ -19,4 +19,4 @@ afleveringen: 1
 - Voorgestelde beleidsoplossing voor de 63%: laat mensen via 401(k)'s direct eigendom hebben in AI en datacenters (via REITs/aandelen) zodat ze meeprofiteren; elk datacenter op een eigen net dat energie teruglevert. ⚠️ — [[0611 - David Friedberg US Decline and Why Socialism Is Coming Next]] `1:58:47`
 
 ## Verwant
-[[Compound interest]], [[Labor to capital transition]], [[National debt]], [[Student loan]], [[Inflation]], [[Housing]], [[UBI]], [[Socialism]], [[Government spending]], [[Term limits]], [[Private property]], [[Aging]], [[Inequality]], [[Artificial intelligence]], [[Job displacement]]
+[[Government spending]], [[Wealth tax]], [[Inflation]], [[Socialism]], [[Automation]], [[National debt]], [[Housing]], [[Compound interest]], [[Capital gains tax]], [[Epigenetic reprogramming]], [[Student loan]], [[Open source AI]], [[Yamanaka factors]], [[Artificial intelligence]], [[Term limits]]

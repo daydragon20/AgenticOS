@@ -16,4 +16,4 @@ afleveringen: 1
 - Hij houdt mensen van vóór zijn roem in zijn omgeving die hem gronden. Hij viel in de val van ja-knikkers, en zijn vriend Chance zegt nee tegen slechte ideeën, wat hij nodig heeft om zijn ego gezond te houden. — [[0126 - Israel Adesanya Becoming World Champion Was The Lowest Day Of My Life]] `59:36`
 
 ## Verwant
-[[Parenting]], [[Boundaries]], [[Vulnerability]], [[Purpose]], [[Confirmation bias]], [[Childhood trauma]], [[Self-talk]], [[Relationships]], [[Authenticity]], [[Sport & topprestatie]], [[Cancel culture]], [[Fame]], [[Tall poppy syndrome]], [[Post-achievement crash]], [[Social media]]
+[[Resilience]], [[Childhood trauma]], [[Post-achievement crash]], [[Relationships]], [[Martial arts]], [[Masculinity]], [[Identity]], [[Boundaries]], [[Fame]], [[Self-talk]], [[Education]], [[Imposter syndrome]], [[Mental health]], [[Sport & topprestatie]], [[Gratitude]]

@@ -32,7 +32,7 @@ concepten:
   - "[[Pharmaceutical industry]]"
   - "[[Circadian rhythm]]"
   - "[[Sleep]]"
-  - "[[Trade-off]]"
+  - "[[Trade-offs]]"
   - "[[Drug regulation]]"
   - "[[Weight loss]]"
   - "[[Enhanced Games]]"
@@ -99,7 +99,7 @@ Peptiden zijn korte aminozuurketens die als een gerichte sleutel op specifieke r
 - **Verdeel een grote wekelijkse GLP-1-dosis in meerdere kleine doses als je misselijk wordt of de honger aan het eind van de week terugkomt (in overleg met je arts).** — Tatem ziet dat dezelfde dosis, verdeeld, bijwerkingen voorkomt bij patiënten die zich ziek voelen na een grote dosis. **Hoe:** Gebruik een gecompoundeerde vial die een flexibele dosering toelaat, in plaats van de vaste wekelijkse pen. *(voor: Patiënten met bijwerkingen van de wekelijkse dosis)* `30:38` — [[Tirzepatide]], [[Compounding pharmacy]]
 - **Gebruik GHK-Cu als crème voor huidkwaliteit.** — Het peptide neemt af met de leeftijd; topisch is het effectief voor complexie. **Hoe:** Topische GHK-Cu is legaal te koop; vaak duur. Het verbetert collageen en elastine, geen vervanging voor laserbehandelingen. `38:54` — [[GHK-Cu]]
 - **Gebruik peptiden niet als vervanging van training.** — Er zijn geen echte shortcuts; GLP-1 komt het dichtstbij, maar tilt het gewicht niet voor je. **Hoe:** Blijf naar de sportschool gaan en werk met trainer en voedingsdeskundige; peptiden en testosteron geven zonder prikkel weinig spier. `50:18` — [[Muscle loss]], [[Beweging & sport]]
-- **Vraag bij elk medicijn of supplement dat alleen voordelen belooft altijd: wat is de prijs (trade-off)?** — Alles heeft een trade-off; ook relaties en kinderen. **Hoe:** Stel de vraag expliciet voordat je begint met een middel. `50:48` — [[Trade-off]]
+- **Vraag bij elk medicijn of supplement dat alleen voordelen belooft altijd: wat is de prijs (trade-off)?** — Alles heeft een trade-off; ook relaties en kinderen. **Hoe:** Stel de vraag expliciet voordat je begint met een middel. `50:48` — [[Trade-offs]]
 - **Pak groeihormoon-stimulerende middelen niet te hoog aan.** — Te veel geeft insulineresistentie, acromegalie en mogelijk slechter beloop bij kanker. **Hoe:** Houd de dosis laag; let op gevoelloze handen 's ochtends, glucose en gelaatsveranderingen. `58:09` — [[Growth hormone]], [[Insulin resistance]]
 - **Laat metabole problemen vroeg behandelen, voordat obesitas de hormonen beschadigt.** — Voorkomen is effectiever dan later een specialist nodig hebben; metabole ziekte ligt aan veel kwalen ten grondslag. **Hoe:** Een lage dosis GLP-1 bij beginnend overgewicht, via de huisarts. `1:10:01` — [[Metabolic syndrome]], [[GLP-1]]
 
@@ -191,7 +191,7 @@ Peptiden zijn korte aminozuurketens die als een gerichte sleutel op specifieke r
 > the question isn't what can peptides do, it's what can't they do
 
 ## Concepten
-[[Peptide]], [[Compounding pharmacy]], [[GLP-1]], [[Tirzepatide]], [[Retatrutide]], [[BPC-157]], [[TB-500]], [[GHK-Cu]], [[Growth hormone]], [[Growth hormone secretagogue]], [[Insulin resistance]], [[Metabolic syndrome]], [[Muscle loss]], [[Myostatin inhibitor]], [[Telomere]], [[Epithalon]], [[Testosterone]], [[Male fertility]], [[Erectile dysfunction]], [[Gray market]], [[Pharmaceutical industry]], [[Circadian rhythm]], [[Sleep]], [[Trade-off]], [[Drug regulation]], [[Weight loss]], [[Enhanced Games]]
+[[Peptide]], [[Compounding pharmacy]], [[GLP-1]], [[Tirzepatide]], [[Retatrutide]], [[BPC-157]], [[TB-500]], [[GHK-Cu]], [[Growth hormone]], [[Growth hormone secretagogue]], [[Insulin resistance]], [[Metabolic syndrome]], [[Muscle loss]], [[Myostatin inhibitor]], [[Telomere]], [[Epithalon]], [[Testosterone]], [[Male fertility]], [[Erectile dysfunction]], [[Gray market]], [[Pharmaceutical industry]], [[Circadian rhythm]], [[Sleep]], [[Trade-offs]], [[Drug regulation]], [[Weight loss]], [[Enhanced Games]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Spier beschermen tijdens GLP-1]] *(6 afl.)*

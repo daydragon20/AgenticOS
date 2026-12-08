@@ -34,4 +34,4 @@ afleveringen: 6
 - Steven citeert Huberman: de anterior midcingulate cortex activeert bij dingen die je niet wilt doen maar toch doet, groeit met discipline en is groter bij atleten, kleiner bij sedentaire mensen. Dit is Stevens weergave via Huberman, niet Honnolds eigen kennis. ⚠️ — [[0556 - Greatest Climber Alive The Climb That Should Never Have Been Attempted]] `1:09:43`
 
 ## Verwant
-[[Loneliness]], [[Neuroplasticity]], [[Trauma]], [[Dopamine]], [[Addiction]], [[Sleep]], [[Purpose]], [[Exposure therapy]], [[ADHD]], [[Parenting]], [[Food addiction]], [[Exercise]], [[Ultra-processed food]], [[Psychedelics]], [[Meditation]]
+[[Loneliness]], [[Neuroplasticity]], [[Dopamine]], [[Addiction]], [[Trauma]], [[Sleep]], [[Purpose]], [[Emotional regulation]], [[ADHD]], [[Exposure therapy]], [[Food addiction]], [[Exercise]], [[Parenting]], [[Ultra-processed food]], [[Artificial sweetener]]

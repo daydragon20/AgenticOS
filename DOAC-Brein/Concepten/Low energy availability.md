@@ -26,4 +26,4 @@ afleveringen: 2
 - Het probleem in de populatie is dat bijna niemand genoeg beweegt; tien air squats is al een begin. Maar in actieve groepen komen vrouwen in een hypothalame dysfunctie door overtrainen en te weinig eten: gradaties tussen gezond en afgeschakeld. — [[0523 - Longevity Debate The Truth About Weight Loss, Muscle, and Creatine!]] `1:01:48`
 
 ## Verwant
-[[Menopause]], [[Creatine]], [[Insulin resistance]], [[Vitamin D]], [[Resistance training]], [[Gut microbiome]], [[Sleep]], [[Perimenopause]], [[Circadian rhythm]], [[Menstrual cycle]], [[Omega-3]], [[Sauna]], [[Hormone therapy]], [[PCOS]], [[Q angle]]
+[[Perimenopause]], [[Vitamin D]], [[Creatine]], [[Resistance training]], [[Insulin resistance]], [[Menstrual cycle]], [[Sleep]], [[Circadian rhythm]], [[Gut microbiome]], [[Menopause]], [[Bone health]], [[Jet lag]], [[Hormone therapy]], [[Endometriosis]], [[ACL injury]]

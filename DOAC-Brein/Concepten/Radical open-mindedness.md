@@ -21,4 +21,4 @@ afleveringen: 1
 - **Beslissen in twee stappen**: Neem eerst informatie op en laat slimme mensen je denken stresstesten → Behandel tegenspraak als nieuwsgierigheid, niet als gevecht → Beslis daarna zelf — [[0510 - Ray Dalio We’re Heading Into Very, Very Dark Times! America & The UK’s De]] `1:04:14`
 
 ## Verwant
-[[Autocracy]], [[Geographic flexibility]], [[Diversification]], [[Principles]], [[Technology war]], [[Transcendental meditation]], [[Wealth gap]], [[Idea meritocracy]], [[Pain plus reflection]], [[Subconscious mind]], [[Leverage]], [[Geopolitics]], [[Meaningful work]], [[Universal basic income]], [[Artificial intelligence]]
+[[Pain plus reflection]], [[Technology war]], [[Hiring]], [[Autocracy]], [[Universal basic income]], [[Community]], [[Geopolitics]], [[Spirituality]], [[World order]], [[Principles]], [[Leverage]], [[Artificial intelligence]], [[Subconscious mind]], [[Diversification]], [[Radical transparency]]

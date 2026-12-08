@@ -14,4 +14,4 @@ afleveringen: 1
 - McAfee noemt het deceptie-argument niet falsifieerbaar; Soares antwoordt dat het wel falsifieerbaar is: als AI's veel nieuwe technologie uitvinden en op menselijk civilisatieniveau opereren zonder ons te doden, is het weerlegd. Het is als een generaal die om meer troepen vraagt: een ethiektest bewijst niets over een staatsgreep. — [[0616 - Are We Racing Toward Human Extinction The AI Scientists Who Say We Must S]] `1:57:03`
 
 ## Verwant
-[[AI alignment]], [[Sandbox escape]], [[Zero-day exploit]], [[Narrow AI]], [[Technological unemployment]], [[Fast takeoff]], [[P(doom)]], [[Recursive self-improvement]], [[Chain-of-thought monitoring]], [[AI regulation]], [[Reward hacking]], [[S-curve]], [[Superintelligence]], [[AI agent]], [[Large language model]]
+[[Superintelligence]], [[Deception]], [[Sandbox escape]], [[Chain-of-thought monitoring]], [[Narrow AI]], [[P(doom)]], [[AI regulation]], [[Zero-day exploit]], [[Compute governance]], [[Technological unemployment]], [[AI control problem]], [[S-curve]], [[Recursive self-improvement]], [[Reward hacking]], [[AI alignment]]

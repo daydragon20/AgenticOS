@@ -12,4 +12,4 @@ afleveringen: 1
 - Na dertig jaar in de media ziet hij een cyclus: artiesten of boybands worden nieuw, dan arrogant, dan vergeten; bij reality-tv duurt de cyclus nu drie jaar of zelfs drie maanden. — [[0090 - Reggie Yates Reveals The Secret To Staying Driven & Reaching Your Potenti]] `28:03`
 
 ## Verwant
-[[Geld]], [[Controle]], [[Ouderlijke invloed]], [[Geluk]], [[Mentale gezondheid]], [[Impostersyndroom]], [[Trigger]], [[Empathie en begrip]], [[Vergeving]], [[Teambuilding]], [[Zelfkennis]], [[Intentie versus impact]], [[Luisteren]], [[Shadow work]], [[Manifesteren]]
+[[Platform en verantwoordelijkheid]], [[Control]], [[Trigger]], [[Vooroordeel]], [[Manifesteren]], [[Hechting]], [[Veiligheid]], [[Empathie en begrip]], [[Zelfliefde]], [[Team building]], [[Vaderschap]], [[Intrinsic motivation]], [[Leiderschap]], [[Zelfkennis]], [[Identiteit]]

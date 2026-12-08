@@ -22,4 +22,4 @@ afleveringen: 3
 - Het idee dat ontbijt het belangrijkste maaltijd is kwam volgens Stevens bron voort uit marketing (Kellogg's cereal en bacon). Picard voelde zichzelf lusteloos na een groot bord granen door te veel snelle suikers. ⚠️ — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]] `1:21:07`
 
 ## Verwant
-[[Recovery]], [[Body recomposition]], [[Red light therapy]], [[VO2 max]], [[Vitamin D]], [[Progressive overload]], [[Protein]], [[Intermittent fasting]], [[Ketogenic diet]], [[Insulin resistance]], [[Mitochondria]], [[Melatonin]], [[Respiratory rate]], [[Sympathetic nervous system]], [[Sleep debt]]
+[[Recovery]], [[VO2 max]], [[Vitamin D]], [[Intermittent fasting]], [[Protein]], [[Progressive overload]], [[Body recomposition]], [[Ketogenic diet]], [[Red light therapy]], [[Mitochondria]], [[Insulin resistance]], [[First night effect]], [[Performance anchor]], [[Bone health]], [[Respiratory rate]]

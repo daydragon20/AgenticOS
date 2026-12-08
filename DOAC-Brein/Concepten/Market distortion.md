@@ -16,4 +16,4 @@ afleveringen: 1
 - Overheidsuitgaven in het VK zijn 45-50% van alle uitgaven; hij wil terug naar onder 35%. Voorbeeld: Birmingham City Council verwachtte 19 miljoen voor een software-migratie van SAP naar Oracle en betaalde 220 miljoen. ⚠️ — [[0563 - Daniel Priestley Plumbers Out-Earning Lawyers and a Warning About 2029]] `58:16`
 
 ## Verwant
-[[Technologie & AI]], [[Meaningful struggle]], [[Personal brand]], [[Value creation loop]], [[Marketing & sales]], [[Passive income]], [[Pause reflect document]], [[Product-market fit]], [[Algorithmic media]], [[Validation]], [[Relatability]], [[Parasocial relationship]], [[Carrière & werk]], [[Entrepreneurship]], [[Price signal]]
+[[Marketing & sales]], [[Carrière & werk]], [[Algorithmic media]], [[Personal intellectual property]], [[Relatability]], [[Universal basic income]], [[Lifestyle business]], [[Product-market fit]], [[Value creation loop]], [[Entrepreneurship]], [[AI bubble]], [[Passive income]], [[Pause reflect document]], [[Generalist]], [[Technologie & AI]]

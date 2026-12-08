@@ -15,4 +15,4 @@ afleveringen: 1
 - **First principles-kostenanalyse**: Bepaal de grondstofkosten van elk onderdeel (bijv. Inconel, koolstofvezel, brandstof) → Vergelijk de totale kosten van het product met de som der materialen → Zoek de factor waarmee je de productiekost kunt verlagen (bijv. 10x) → Bouw zelf als de berekening klopt — [[0303 - The Man Who Followed Elon Musk Everywhere Elon's Dad Abused Him, His Tran]] `26:40`
 
 ## Verwant
-[[Parenting]], [[Accountability]], [[Childhood]], [[Career]], [[Attention to detail]], [[Relationship patterns]], [[Delegation]], [[Disruption]], [[Mission]], [[Autism spectrum]], [[Iteration]], [[Reality distortion field]], [[Leadership]], [[Curiosity]], [[Loneliness]]
+[[Storytelling]], [[Hiring]], [[Relationship patterns]], [[Reputation]], [[Psychological safety]], [[Reality distortion field]], [[Work-life balance]], [[Mission]], [[Deadline]], [[Culture]], [[Loneliness]], [[First principles thinking]], [[Iteration]], [[Disruption]], [[Manufacturing]]

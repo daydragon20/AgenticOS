@@ -78,4 +78,4 @@ afleveringen: 7
 - **Bedrijfsbrede afspraken van de AI-labs**: Spreek gezamenlijk drempels af waar niemand overheen gaat → Verifieer die afspraken → Laat AI's geen AI-onderzoek doen → Verleg rekenkracht van smarter bouwen naar goedkoper bedienen van gebruikers — [[0637 - He Turned Down $200 Million To Warn You They Hid The 60-Page AI Report!]] `59:44`
 
 ## Verwant
-[[Universal basic income]], [[Superintelligence]], [[Existential risk]], [[AI alignment]], [[Artificial intelligence]], [[AI arms race]], [[Happiness]], [[Consciousness]], [[Purpose]], [[Capitalism]], [[AI regulation]], [[Black box]], [[Self-preservation]], [[Sycophancy]], [[Robotics]]
+[[Universal basic income]], [[Superintelligence]], [[Existential risk]], [[AI alignment]], [[Artificial intelligence]], [[Consciousness]], [[AI arms race]], [[Happiness]], [[AI regulation]], [[Purpose]], [[Capitalism]], [[Black box]], [[Self-preservation]], [[Race dynamics]], [[Sycophancy]]

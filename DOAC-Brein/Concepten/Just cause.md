@@ -13,4 +13,4 @@ afleveringen: 1
 - Sinek's persoonlijke why is mensen te inspireren om te doen wat hen inspireert; zijn cause is een wereld waarin de meeste mensen elke ochtend geïnspireerd naar werk gaan, zich veilig voelen en aan het eind van de dag vervuld zijn. Hij beschrijft 'why' als waar je vandaan komt en 'cause' als waar je heen gaat. — [[0145 - Simon Sinek The Number One Reason Why You’re Not Succeeding]] `1:19:29`
 
 ## Verwant
-[[Great Resignation]], [[Parenting]], [[Career]], [[Stress]], [[Trust]], [[Honesty]], [[Leadership]], [[Self-awareness]], [[Loneliness]], [[Vulnerability]], [[Metrics]], [[Remote work]], [[Purpose]], [[Feedback]], [[Mindfulness]]
+[[Active listening]], [[360 feedback]], [[Difficult conversations]], [[Learning]], [[Psychological safety]], [[Relationships]], [[Strengths and weaknesses]], [[Community]], [[ADHD]], [[Loneliness]], [[Generation Z]], [[Great Resignation]], [[Mindfulness]], [[Career]], [[Honesty]]

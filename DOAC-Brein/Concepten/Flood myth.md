@@ -16,4 +16,4 @@ afleveringen: 1
 - Het Noach-verhaal is bijna identiek aan de Sumerische mythe van Atrahasis, waarin de god Enki een man waarschuwt een boot te bouwen met zaden en dieren. Volgens Hancock is Noachs ark daarvan gekopieerd. — [[0588 - Archaeology WARNING They Secretly Found Antarctica 300 Years Before Us -]] `34:45`
 
 ## Verwant
-[[Psychedelics]], [[Göbekli Tepe]], [[DMT]], [[Shamanism]], [[Nationalism]], [[Precession of the equinoxes]], [[Marriage]], [[Existential risk]], [[Ancient maps]], [[Amazon geoglyphs]], [[Outsider]], [[Hubris]], [[Terra preta]], [[Mortality]], [[Younger Dryas impact hypothesis]]
+[[Hubris]], [[Terra preta]], [[Marriage]], [[Precession of the equinoxes]], [[Critical thinking]], [[Science]], [[Mortality]], [[Nationalism]], [[Younger Dryas impact hypothesis]], [[Lost civilization]], [[Existential risk]], [[Younger Dryas]], [[Nuclear war]], [[Consciousness]], [[DMT]]

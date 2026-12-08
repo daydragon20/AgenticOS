@@ -33,4 +33,4 @@ afleveringen: 3
 - **Bedrijfsbrede afspraken van de AI-labs**: Spreek gezamenlijk drempels af waar niemand overheen gaat → Verifieer die afspraken → Laat AI's geen AI-onderzoek doen → Verleg rekenkracht van smarter bouwen naar goedkoper bedienen van gebruikers — [[0637 - He Turned Down $200 Million To Warn You They Hid The 60-Page AI Report!]] `59:44`
 
 ## Verwant
-[[Robotics]], [[Universal basic income]], [[Artificial intelligence]], [[AI platforms]], [[Invention of more]], [[Surveillance]], [[Accountability]], [[Meditation]], [[Meaning]], [[Leadership]], [[Entropy]], [[Self-awareness]], [[Journaling]], [[AGI]], [[Future]]
+[[Universal basic income]], [[Artificial intelligence]], [[Robotics]], [[Military spending]], [[Invention of more]], [[Dystopia]], [[Game theory]], [[Mastery]], [[Learning]], [[FACE RIPS]], [[Self-evolving AI]], [[Work-life balance]], [[Critical thinking]], [[Ethics]], [[Evolution]]

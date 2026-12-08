@@ -23,4 +23,4 @@ afleveringen: 2
 - Flexibiliteit zonder kracht of kracht zonder flexibiliteit presteert slecht; de elastiekband-demonstratie laat zien dat je de juiste combinatie van spanning en bewegingsbereik nodig hebt. — [[0470 - The Truth About Creatine, Belly Fat, and Getting Shredded! Jeff Cavaliere]] `50:23`
 
 ## Verwant
-[[Menopause]], [[Relationship expectations]], [[Rumination]], [[Loneliness]], [[Vitality]], [[Gender roles]], [[Vulnerability]], [[Repetition compulsion]], [[Defense mechanism]], [[Heartbreak]], [[Satisficer vs maximizer]], [[Dating apps]], [[Social media]], [[Marriage age]], [[Self-worth]]
+[[Regret]], [[Paradox of choice]], [[Repetition compulsion]], [[Loneliness]], [[Gender roles]], [[Emotional generosity]], [[Dreams]], [[Relationship expectations]], [[Vitality]], [[Equality in relationships]], [[Vulnerability]], [[Social media]], [[Heartbreak]], [[Self-compassion]], [[Stages of change]]

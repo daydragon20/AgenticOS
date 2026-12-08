@@ -24,7 +24,7 @@ concepten:
   - "[[Sleeper agent]]"
   - "[[Counterintelligence]]"
   - "[[MK Ultra]]"
-  - "[[Whistleblowing]]"
+  - "[[Whistleblower]]"
   - "[[Torture]]"
   - "[[Ethics]]"
   - "[[Multipolar world]]"
@@ -55,7 +55,7 @@ Kiriakou geeft een kijkje in het werk van de CIA: spionnen werven via vertrouwen
 - Tot 9/11 was spioneren op Amerikanen verboden; nu worden miljarden uitgegeven aan toezicht door NSA, CIA, FBI en contractors, en niets is meer geheim. `43:06` ⚠️ *betwist* — [[Surveillance]]
 - Wetshandhaving heeft geen bevel meer nodig; ze kopen metadata gewoon van providers. `43:37` ⚠️ *betwist* — [[Metadata]], [[Surveillance]]
 - De gemiddelde Amerikaan pleegt dagelijks drie misdrijven (Harvey Silverglate), dus wie in het vizier komt, kan altijd vervolgd worden via zijn metadata. `44:09` ⚠️ *betwist* — [[Overcriminalization]], [[Metadata]]
-- Kiriakou werd door CIA-leiding (Brennan) vervolgd met drie spionagetellingen, ging na 10 maanden failliet met 2 miljoen aan advocaatkosten en nam een lichtere deal; hij zat 23 maanden. `45:12` — [[Whistleblowing]]
+- Kiriakou werd door CIA-leiding (Brennan) vervolgd met drie spionagetellingen, ging na 10 maanden failliet met 2 miljoen aan advocaatkosten en nam een lichtere deal; hij zat 23 maanden. `45:12` — [[Whistleblower]]
 - Alle landen met capaciteiten (Britten, Fransen, Russen, Chinezen, Israelis, Iraniers) kunnen communicatie onderscheppen; apparaten zijn niet veilig. `47:45` ⚠️ *betwist* — [[Digital privacy]]
 - Vault 7 (WikiLeaks, 2017): CIA-tools om een smart-tv als microfoon te gebruiken, auto's op afstand te besturen en hacks onder valse vlag (bv. Cyrillische sporen) uit te voeren. `48:49` ⚠️ *betwist* — [[Surveillance]], [[Digital privacy]]
 - Een slaperagent is van jongs af opgeleid als Amerikaan met een gestolen identiteit van een overleden baby, werkt jaren een gewoon beroep en wordt later geactiveerd. Alleen Rusland doet dit volgens hem. `52:24` ⚠️ *betwist* — [[Sleeper agent]]
@@ -75,7 +75,7 @@ Kiriakou geeft een kijkje in het werk van de CIA: spionnen werven via vertrouwen
 - China breidt invloed uit door infrastructuur te betalen in plaats van landen te binnenvallen; 'Chinese own Africa'. `1:33:24` ⚠️ *betwist* — [[Geopolitics]]
 - Het Pentagon-budget (een biljoen, mogelijk anderhalf biljoen) is groter dan de volgende acht landen samen en de rente op de staatsschuld is de derde grootste post; Kiriakou vreest een faillissement. `1:34:26` ⚠️ *betwist* — [[National debt]]
 - Na 2001 deed de VS wat het wilde ondanks wetten: waterboarding was ooit strafbaar (1946, 1968) en werd in 2002 plots legaal. Een CIA-station chief kan de mensenrechten-agenda ondermijnen. `1:37:02` ⚠️ *betwist* — [[Torture]], [[Ethics]]
-- Het martelprogramma stopte na de McCain-Feinstein-amendment in december 2014, volgens McCain mede dankzij Kiriakou. `1:39:06` ⚠️ *betwist* — [[Torture]], [[Whistleblowing]]
+- Het martelprogramma stopte na de McCain-Feinstein-amendment in december 2014, volgens McCain mede dankzij Kiriakou. `1:39:06` ⚠️ *betwist* — [[Torture]], [[Whistleblower]]
 - Stoppen met zelfmedelijden was voor Kiriakou de grootste verbetering: na depressie en gescheiden zijn koos hij ervoor te schrijven en te presenteren. `1:41:16` — [[Self-pity]]
 
 ## Concreet advies
@@ -188,7 +188,7 @@ Kiriakou geeft een kijkje in het werk van de CIA: spionnen werven via vertrouwen
 - Three Felonies a Day - Harvey Silverglate
 
 ## Concepten
-[[Surveillance]], [[Metadata]], [[Digital privacy]], [[Overcriminalization]], [[Asset acquisition cycle]], [[Rapport building]], [[Vulnerability]], [[Motivation]], [[Sociopathy]], [[Deception]], [[Compromat]], [[Access agent]], [[Sleeper agent]], [[Counterintelligence]], [[MK Ultra]], [[Whistleblowing]], [[Torture]], [[Ethics]], [[Multipolar world]], [[Geopolitics]], [[National debt]], [[Self-pity]], [[Intelligence agency]]
+[[Surveillance]], [[Metadata]], [[Digital privacy]], [[Overcriminalization]], [[Asset acquisition cycle]], [[Rapport building]], [[Vulnerability]], [[Motivation]], [[Sociopathy]], [[Deception]], [[Compromat]], [[Access agent]], [[Sleeper agent]], [[Counterintelligence]], [[MK Ultra]], [[Whistleblower]], [[Torture]], [[Ethics]], [[Multipolar world]], [[Geopolitics]], [[National debt]], [[Self-pity]], [[Intelligence agency]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Vertrouwen zorgvuldig delen]] *(5 afl.)*

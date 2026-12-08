@@ -13,4 +13,4 @@ afleveringen: 1
 - Poetin wil het oosten (Sloviansk, Kramatorsk, Droezjkivka) en verder Zaporizja, Cherson en Mykolajiv; prijsgeven opent de weg naar industriële centra (Kryvyi Rih, Nikopol), dus zonder veiligheidsgaranties is terugtrekken riskant. ⚠️ — [[0626 - President Zelenskyy Leading Ukraine Through War and the Cost of Peace]] `01:37:36`
 
 ## Verwant
-[[Ceasefire]], [[Energy ceasefire]], [[Empire]], [[Justice]], [[Air defense]], [[Crisis management]], [[Leadership under pressure]], [[Sanctions]], [[Disinformation]], [[Identity]], [[Nuclear deterrence]], [[Resilience]], [[Family]], [[Forgiveness]], [[Grief]]
+[[Empire]], [[Air defense]], [[Leadership under pressure]], [[Forgiveness]], [[Resilience]], [[Energy ceasefire]], [[Ceasefire]], [[Disinformation]], [[Nuclear deterrence]], [[Justice]], [[Identity]], [[Family]], [[Sanctions]], [[Crisis management]], [[Information warfare]]

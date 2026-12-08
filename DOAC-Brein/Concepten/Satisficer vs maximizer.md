@@ -17,4 +17,4 @@ afleveringen: 1
 - Satisficen in daten betekent hoge normen op wat telt maar stoppen met zoeken als iemand eraan voldoet; geen FOMO. — [[0332 - The Relationship Therapist This Statistically Is The Best Age To Get Marr]] `29:01`
 
 ## Verwant
-[[Menopause]], [[Relationship expectations]], [[Rumination]], [[Flexibility]], [[Loneliness]], [[Vitality]], [[Gender roles]], [[Vulnerability]], [[Repetition compulsion]], [[Defense mechanism]], [[Heartbreak]], [[Dating apps]], [[Social media]], [[Marriage age]], [[Self-worth]]
+[[Regret]], [[Paradox of choice]], [[Repetition compulsion]], [[Loneliness]], [[Gender roles]], [[Emotional generosity]], [[Flexibility]], [[Dreams]], [[Relationship expectations]], [[Vitality]], [[Equality in relationships]], [[Vulnerability]], [[Social media]], [[Heartbreak]], [[Self-compassion]]

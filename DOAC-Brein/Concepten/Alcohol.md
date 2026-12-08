@@ -1,16 +1,17 @@
 ---
 type: concept
-afleveringen: 55
+afleveringen: 58
 ---
 # Alcohol
 
-*Komt voor in 55 aflevering(en).*
+*Komt voor in 58 aflevering(en).*
 
 ## Hoe gasten het zien
 - Volgens de bekende schadeschaal van David Nutt de schadelijkste drug voor jou en anderen; Angermayer heeft nooit gedronken. — [[0073 - A Billionaire’s Guide To Healing Your Mind And Extending Your Life - Chri]]
 - Drinken als uitlaatklep voor frustratie en isolatie, in de band begonnen in hotelkamers en in lockdown opnieuw geëscaleerd. — [[0083 - Liam Payne Opens Up About His Darkest Moments, Failed Relationships & Ent]]
 - Gebruikt om te verdoven en in slaap te vallen, wat hij niet aanraadt. — [[0087 - The Rise, The Fall & The Rebuild Of True Geordie]]
 - Alcohol schakelt de rationele circuits uit, waardoor de chimp de leiding krijgt en impulsief handelt. — [[0096 - How To Take Full Control Of Your Mind Prof. Steve Peters, The Chimp Parad]]
+- Een ziekte, versterkt door een negatieve spiraal van anderen de schuld geven. — [[0098 - Klarna Founder From $0 to $46 Billion Sebastian Siemiatkowski]]
 - Doordrinken om de intrusieve gedachten niet terug te krijgen, als zelfmedicatie. — [[0127 - Jaackmaate The Untold Story Of My Battle With Health Anxiety & OCD]]
 - Alcohol is cultureel risicovol, vooral in binge-vorm en voor vrouwen door fysiologische verschillen. — [[0162 - Malcolm Gladwell Working From Home Is Destroying Us!]]
 - Gebotteld zelfvertrouwen: het verlaagt sociale remmen en laat mensen hun onzekerheid niet trainen. — [[0174 - James Smith Become Confident In 100 Minutes]]
@@ -22,6 +23,8 @@ afleveringen: 55
 - Lingard dronk een nachtmuts om de pijn te verdoven; het maakte het tien keer erger. — [[0214 - Jesse Lingard Reveals The Dark Reality Of Being A World Class Football Pl]]
 - Sederend, geen slaap: fragmenteert slaap en onderdrukt REM. — [[0228 - Matthew Walker The World’s No.1 Sleep Expert (The 6 Sleep Hacks You NEED!]]
 - Neurotoxine dat het microbioom, de darmwand en het brein schaadt. — [[0231 - The Food Doctor The 4 Foods You MUST Avoid If You Want To Be Healthy! - D]]
+- Een progressieve ziekte die alleen maar afdaalt; de wil tot herstel moet van binnenuit komen. — [[0254 - How To TRANSFORM Your Life At Any Moment The Alcoholic Lawyer That Became]]
+- Aanleg die in de familie van zijn moeder nooit een generatie oversloeg; kenmerkt zich door onrust, prikkelbaarheid en ontevredenheid. — [[0261 - JACKASS Star Steve-O A SHOCKING Story Of Unaddressed Childhood Trauma, 3-]]
 - Ethanol is toxisch met niet-lineaire toxiciteit; geen dosis is gezond volgens Attia. — [[0266 - The LIFE-EXTENSION Doctor The ONE thing that's increasing your chance of]]
 - Beïnvloedt slaap en HRV; hij drinkt niet meer. — [[0269 - The Man That’s Ageing Backwards “I Use My Son’s Blood To Reverse My Age!]]
 - Galloway raadt aan minder te drinken als je carrière maakt; alcohol vermindert momentum. — [[0286 - The Relationships Professor “This Is An Emergency!” The Number Of Men Hav]]
@@ -58,6 +61,7 @@ afleveringen: 55
 - **Creëer je eigen grenzen en routines wanneer niemand ze voor je opstelt.** — Zonder grenzen glijdt alcohol- en slaapgedrag af; routine is wat velen misten in lockdown. — [[0083 - Liam Payne Opens Up About His Darkest Moments, Failed Relationships & Ent]] `06:47`
 - **Combineer training niet met alcohol.** — Je kunt niet tegelijk intensief trainen en drinken. — [[0083 - Liam Payne Opens Up About His Darkest Moments, Failed Relationships & Ent]] `08:50`
 - **Onderzoek of je alcohol gepast gebruikt of een verslaving hebt.** — Een deel van de mensen heeft een brein dat op alcohol reageert met craving; een klein beetje zet het systeem opnieuw aan. — [[0096 - How To Take Full Control Of Your Mind Prof. Steve Peters, The Chimp Parad]] `58:26`
+- **Stel grenzen als een naaste verslaafd is en help alleen onder voorwaarden.** — Zonder grenzen blijf je in een patroon van geld geven en krenking zitten. — [[0098 - Klarna Founder From $0 to $46 Billion Sebastian Siemiatkowski]] `1:05:34`
 - **Behandel slaap met respect en ken je eigen slaapbehoefte.** — Slecht slapen vermindert creativiteit en geheugen en maakt je prikkelbaar. — [[0117 - Calm App Founder From $0 To $2 Billion By Making The World Meditate Micha]] `01:03:50`
 - **Stel een norm van matigheid in rond alcohol en praat open over alcoholmisbruik onder jongeren.** — Vrouwen verwerken alcohol fundamenteel anders dan mannen, ook bij gelijk gewicht. — [[0162 - Malcolm Gladwell Working From Home Is Destroying Us!]] `1:33:44`
 - **Ga op date met beweging en kort in plaats van met drank.** — Gesprekken worden natuurlijker en je drinkt je geen zelfvertrouwen aan. — [[0174 - James Smith Become Confident In 100 Minutes]] `47:27`
@@ -122,6 +126,12 @@ afleveringen: 55
 - Mensen met een verslavingsgevoelig brein reageren op medicatie die anderen niet nodig hebben; vergelijkbaar met lactose-intolerantie moeten ze afzien, want een klein beetje zet het systeem opnieuw in gang. Herkenning: bij één drankje kunnen ze niet meer stoppen. — [[0096 - How To Take Full Control Of Your Mind Prof. Steve Peters, The Chimp Parad]] `58:26`
 - Alcohol schakelt de rationele circuits uit zodat de chimp volledig de leiding heeft; beslissingen onder invloed zijn impulsief en worden later vaak betreurd. Mensen denken beter te zijn onder invloed, maar partners zeggen van niet. — [[0096 - How To Take Full Control Of Your Mind Prof. Steve Peters, The Chimp Parad]] `1:00:58`
 - Peters gebruikt liever 'allergie' of 'verslaving' dan 'alcoholist' om oordeel te vermijden en vraagt of je alcohol gepast of verkeerd gebruikt; is het een fysieke of psychologische verslaving? — [[0096 - How To Take Full Control Of Your Mind Prof. Steve Peters, The Chimp Parad]] `1:02:01`
+- Zijn vader groeide op met een alcoholische grootvader. Hij begon zelf in zijn tienerjaren te drinken en zag zijn eigen probleem niet terwijl zijn vader dat wel had. — [[0098 - Klarna Founder From $0 to $46 Billion Sebastian Siemiatkowski]] `1:03:30`
+- Mensen komen in een positieve spiraal (ik kan mijn leven beïnvloeden) of een negatieve (alles is de schuld van anderen). Alcohol versterkt de negatieve spiraal; verantwoordelijkheid nemen is de eerste stap van de twaalf stappen. — [[0098 - Klarna Founder From $0 to $46 Billion Sebastian Siemiatkowski]] `1:04:32`
+- Zijn vader belde om geld en werd dronken en agressief; counselors leerden Sebastian grenzen te stellen. De nacht dat hij een gemist telefoontje niet terugbelde en besloot toch te helpen, overleed zijn vader. — [[0098 - Klarna Founder From $0 to $46 Billion Sebastian Siemiatkowski]] `1:05:34`
+- Zijn vader was slim en bedacht efficiëntieverbeteringen maar kreeg geen waardering; zijn negatieve spiraal en verslaving maakten het moeilijk om zich te verhouden tot Sebastians succes. — [[0098 - Klarna Founder From $0 to $46 Billion Sebastian Siemiatkowski]] `1:07:06`
+- Sebastian is sinds negen jaar een nuchtere alcoholist. — [[0098 - Klarna Founder From $0 to $46 Billion Sebastian Siemiatkowski]] `1:08:11`
+- Hij ziet alcoholisme als een ziekte: zijn vader kon zichzelf genezen als hij in een positieve spiraal was gekomen, maar was ziek. De vader van de laatste jaren was niet zijn echte vader; de echte vader nam hem mee het bos in en liet hem sciencefiction ontdekken. — [[0098 - Klarna Founder From $0 to $46 Billion Sebastian Siemiatkowski]] `1:09:13`
 - Slaapbehoefte verschilt per persoon door genen, tussen 7 en 9 uur; hij heeft zelf ongeveer 8 uur en 15 minuten nodig. Slecht slapen of alcohol voor bed maakt je prikkelbaarder, minder creatief en geeft geheugenproblemen in een negatieve spiraal. — [[0117 - Calm App Founder From $0 To $2 Billion By Making The World Meditate Micha]] `01:03:20`
 - Alcohol werkt voor hem als zelfmedicatie: dronken is het alsof de rolluik van de OCD omhoog gaat; hij drinkt door om de gedachten niet terug te krijgen als hij nuchter wordt. — [[0127 - Jaackmaate The Untold Story Of My Battle With Health Anxiety & OCD]] `1:15:23`
 - Alcoholcultuur: aan de uitersten worden meer jongeren abstinent en neemt tegelijk binge-drinken toe; seksueel grensoverschrijdend gedrag onder jongeren hangt vaak samen met drank bij een of beide partijen. ⚠️ — [[0162 - Malcolm Gladwell Working From Home Is Destroying Us!]] `1:32:13`
@@ -140,6 +150,11 @@ afleveringen: 55
 - Drinken voor het slapen (nachtmutsen) om pijn te verdoven maakte het volgens Lingard tien keer erger. — [[0214 - Jesse Lingard Reveals The Dark Reality Of Being A World Class Football Pl]] `45:10`
 - Alcohol is een sedativum geen slaapmiddel: het fragmenteert de slaap met kleine ontwaakmomenten en blokkeert REM-slaap. — [[0228 - Matthew Walker The World’s No.1 Sleep Expert (The 6 Sleep Hacks You NEED!]] `1:41:14`
 - Alcohol is een neurotoxine dat het microbioom ontregelt, darmlekkage verhoogt en ontsteking in de maag opdrijft; ook kleine hoeveelheden enkele keren per week zouden samenhangen met lager hersenvolume en kleinere hippocampus. ⚠️ — [[0231 - The Food Doctor The 4 Foods You MUST Avoid If You Want To Be Healthy! - D]] `51:56`
+- Alcohol maakte hem sociaal functioneel, maar de kwaliteit van zijn leven en zijn waarden verslechterden. Hij was jarenlang functioneel alcoholist, verborg drankjes en lege flessen en kwam eenzaam en vervreemd van zijn familie terecht. — [[0254 - How To TRANSFORM Your Life At Any Moment The Alcoholic Lawyer That Became]] `17:09`
+- Zijn bodem kwam met een mislukt huwelijk dat op de huwelijksreis eindigde, na twee DUI's. Hij dronk nog ongeveer zes maanden door voor hij besloot verantwoordelijkheid te nemen. — [[0254 - How To TRANSFORM Your Life At Any Moment The Alcoholic Lawyer That Became]] `19:44`
+- Bij alcoholisme kan de alcoholist na een eerste drankje niet stoppen; hij zag als kind dat zijn moeder haar belofte 'dit keer maar een paar' telkens brak, en wist dat een enkel glas dagen of weken doordrinken betekende. — [[0261 - JACKASS Star Steve-O A SHOCKING Story Of Unaddressed Childhood Trauma, 3-]] `09:22`
+- De alcoholisme in zijn familie aan moederskant sloeg nooit een generatie over; hij ziet een genetische component, maar vindt het minder belangrijk waarom iemand het wordt dan dat het gebeurt. — [[0261 - JACKASS Star Steve-O A SHOCKING Story Of Unaddressed Childhood Trauma, 3-]] `10:25`
+- Als kind rekende hij uit dat hij bij het jaar 2000 25 zou zijn en dacht 'zo lang haal ik niet'; het gevoel dat er iets mis met hem was ('defective') werd sterker en past volgens hem bij alcoholisme. — [[0261 - JACKASS Star Steve-O A SHOCKING Story Of Unaddressed Childhood Trauma, 3-]] `27:17`
 - Alcohol is toxisch met niet-lineaire toxiciteit: bij één drankje per dag nauwelijks meetbaar, bij 2-3 per dag aanzienlijk; geen dosis is gunstig. De J-curve in onderzoek is volgens Attia vertekend door survivorship bias en doordat niet-drinkers vaak om gezondheidsreden niet drinken. ⚠️ — [[0266 - The LIFE-EXTENSION Doctor The ONE thing that's increasing your chance of]] `1:45:23`
 - Attia dronk zelf nog wel, alleen als het echt goed is; hij drinkt niet in vliegtuigen en schenkt een matige fles weg. — [[0266 - The LIFE-EXTENSION Doctor The ONE thing that's increasing your chance of]] `1:47:59`
 - Voeding triggert slaapverstoringen individueel: meel (zelfs amandelmeelkorst) verhoogt zijn rusthartslag naar de hoge 50 en kost zo'n 50% minder diepe slaap; drie ounce rode wijn na 12:00 verwoest zijn diepe slaap. — [[0269 - The Man That’s Ageing Backwards “I Use My Son’s Blood To Reverse My Age!]] `53:28`
@@ -203,4 +218,4 @@ afleveringen: 55
 - **Sinclairs lijst om tot 14 jaar langer te leven**: Niet roken. → Weinig of geen alcohol. → Gezond eten, niet overeten en geen ultra-bewerkt voedsel. → Regelmatig sporten. → Betrouwbare partner of huisdier. — [[0565 - Can You Really Reverse Aging The 8-Week Test That Made Cells 75% Younger]] `36:06`
 
 ## Verwant
-[[Sleep]], [[Trauma]], [[Exercise]], [[Parenting]], [[Happiness]], [[Loneliness]], [[Anxiety]], [[Resilience]], [[Insulin resistance]], [[Mental health]], [[Depression]], [[Purpose]], [[Intermittent fasting]], [[Grief]], [[Communication]]
+[[Sleep]], [[Trauma]], [[Exercise]], [[Parenting]], [[Happiness]], [[Anxiety]], [[Loneliness]], [[Resilience]], [[Insulin resistance]], [[Mental health]], [[Relationships]], [[Grief]], [[Depression]], [[Intermittent fasting]], [[Purpose]]

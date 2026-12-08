@@ -16,4 +16,4 @@ afleveringen: 1
 - Ongeveer 1 op 10 mensen heeft een verhoogde Lp(a) (en ApoB is ook eenvoudig te meten); vroege meting laat zien of je levenslang risico hoog is, ook als het 10-jaarsrisico bijna nul is. — [[0266 - The LIFE-EXTENSION Doctor The ONE thing that's increasing your chance of]] `13:06`
 
 ## Verwant
-[[Compound interest]], [[Zone 2 training]], [[Beweging & sport]], [[Healthspan]], [[Rucking]], [[Atherosclerosis]], [[Insulin resistance]], [[Muscle mass]], [[Eiwit]], [[Cardiorespiratory fitness]], [[VO2 max]], [[Eulogy virtues]], [[Muscle strength]], [[Calorierestrictie]], [[Comfort crisis]]
+[[Slaap]], [[Medicine 3.0]], [[Voeding]], [[Healthspan]], [[VO2 max]], [[Cardiorespiratory fitness]], [[Lipoprotein(a)]], [[Beweging & sport]], [[Eiwit]], [[Comfort crisis]], [[Maladaptive behavior]], [[Compound interest]], [[Intermittent fasting]], [[Hormoonvervangende therapie]], [[Fast death vs slow death]]

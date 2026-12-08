@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 3
+afleveringen: 4
 ---
 # Technologie & AI
 
-*Komt voor in 3 aflevering(en).*
+*Komt voor in 4 aflevering(en).*
 
 ## Hoe gasten het zien
 
@@ -16,6 +16,7 @@ afleveringen: 3
 
 ## Inzichten
 - Na de Super League werd de wil om te veranderen binnen 24 uur getoond; Evra ziet dat voor racisme dezelfde vastberadenheid ontbreekt omdat er geen geld mee gemoeid is. Sociale media laten racisme volgens hem te makkelijk bestaan. ⚠️ — [[0105 - Patrice Evra Learning How To Cry Saved My Life]] `1:22:57`
+- AI-vriendjes, sekspoppen en porn kunnen emotionele en seksuele behoeften vervullen zonder de wrijving en afwijzing van echte relaties; Ury waarschuwt voor gevolgen voor geboortecijfers en vaardigheden zoals afwijzing verdragen, humor en de situatie lezen. — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `1:04:51`
 - AI-uitrol is bijna instantaan omdat het op het bestaande internet draait: als een AI in één plek advocaat of arts wordt, is hij dat overal; hetzelfde geldt voor robots die elkaars leerervaring delen. — [[0563 - Daniel Priestley Plumbers Out-Earning Lawyers and a Warning About 2029]] `07:09`
 - Een volledig autonome taxi (Tesla Cybercab, zonder stuur en pedalen) wordt volgens de sprekers gemaakt voor ongeveer 30.000 dollar; ritprijs kan dalen van circa 50 naar 6-7 dollar. Het beroep chauffeur raakt daardoor honderd miljoen mensen. ⚠️ — [[0563 - Daniel Priestley Plumbers Out-Earning Lawyers and a Warning About 2029]] `08:11`
 - AI is goed in het midden van het proces (landbouw-metafoor: planten tot oogsten) maar niet in weten wat te beginnen en wanneer te stoppen. De ondernemer doet stap 1-2 en 9-10, AI doet 3-8. — [[0563 - Daniel Priestley Plumbers Out-Earning Lawyers and a Warning About 2029]] `14:55`
@@ -29,4 +30,4 @@ afleveringen: 3
 - Als AI-essays niet meer te herkennen zijn, wordt waarheid en onderwijs een groot probleem. Lennox noemt Anthony Seldons werk over AI en onderwijs. — [[0586 - Christian Apologist The Truth About Christianity (And Why Atheism Is Fadi]] `01:13:32`
 
 ## Verwant
-[[Forgiveness]], [[Psychologie & gedrag]], [[Communicatie & invloed]], [[Leadership]], [[Safe space]], [[Emotional intelligence]], [[Vulnerability]], [[Pressure]], [[Winning mentality]], [[Child sexual abuse]], [[Relaties & liefde]], [[Sport & topprestatie]], [[Active listening]], [[Trauma]], [[Fatherhood]]
+[[Forgiveness]], [[Resilience]], [[Emotional intelligence]], [[Self-care]], [[Mental health]], [[Conflict resolution]], [[Trauma]], [[Addiction]], [[Active listening]], [[Fatherhood]], [[Football]], [[Communicatie & invloed]], [[Toxic masculinity]], [[Identity]], [[Child sexual abuse]]

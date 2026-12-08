@@ -71,4 +71,4 @@ afleveringen: 15
 - Mensen zijn 'monogaam met voordelen': het grootteverschil tussen mannen en vrouwen ligt tussen dat van gorilla's en prairiewoelmuizen, en monogamie is cultureel het vaakst voorkomend omdat het goed is voor kinderen. — [[0609 - Testosterone Expert The Truth About DAD BOD & Why Women Find Fathers More]] `1:21:37`
 
 ## Verwant
-[[Loneliness]], [[Resilience]], [[Parenting]], [[Social connection]], [[Marriage]], [[Infidelity]], [[Attraction]], [[Masculinity]], [[Communication]], [[Empathy]], [[Oxytocin]], [[Anxiety]], [[Acceptance]], [[Forgiveness]], [[Grief]]
+[[Loneliness]], [[Resilience]], [[Relationships]], [[Parenting]], [[Marriage]], [[Social connection]], [[Infidelity]], [[Masculinity]], [[Attraction]], [[Communication]], [[Empathy]], [[Oxytocin]], [[Dating apps]], [[Anxiety]], [[Forgiveness]]

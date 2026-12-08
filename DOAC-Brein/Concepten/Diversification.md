@@ -1,13 +1,14 @@
 ---
 type: concept
-afleveringen: 15
+afleveringen: 16
 ---
 # Diversification
 
-*Komt voor in 15 aflevering(en).*
+*Komt voor in 16 aflevering(en).*
 
 ## Hoe gasten het zien
 - Door verschillende sectoren te blijven proberen overleefde Virgin technologische omwentelingen en COVID. — [[0203 - Richard Branson How A Dyslexic Drop-out Built A Billion Dollar Empire]]
+- Spreiden over veel aandelen via een fonds, omdat zelfs professionals slecht zijn in het kiezen van losse aandelen. — [[0265 - The Money Expert Do Not Buy A House!... The 10 Ways To Make REAL Money! R]]
 - Spreiden voorkomt dat één aandeel je opgebouwde vermogen vernietigt, zoals Amazon -90% in 24 maanden rond 1999. — [[0286 - The Relationships Professor “This Is An Emergency!” The Number Of Men Hav]]
 - Niet meer dan een klein deel van je vermogen in een ding en in niet-gecorreleerde dingen; Galloway noemt het zijn kogelvrije vest. — [[0367 - The Investing Expert We’re Raising The Most Unhappy Generation In History]]
 - Spreiding over veel aandelen via een fonds in plaats van zelf twintig aandelen te kiezen. — [[0423 - The Top 7 Money Making Hacks For 2025 That Are PROVEN To Work! Do Not Buy]]
@@ -21,6 +22,8 @@ afleveringen: 15
 - Spreiding van beleggingen in plaats van een AI-geconcentreerde portefeuille. — [[0638 - AI Bubble JPMorgan's Michael Cembalest on the Risk of a Market Crash]]
 
 ## Advies
+- **Kies één target date fund bij een goedkope broker en stort er elke maand automatisch geld in.** — Eén fonds is automatisch gespreid en wordt conservatiever; je hoeft zelf niets te kiezen. — [[0265 - The Money Expert Do Not Buy A House!... The 10 Ways To Make REAL Money! R]] `27:01`
+- **Beperk crypto of losse aandelen tot een klein 'plezier'-deel van een goed gespreide portefeuille.** — Je moet je risico beperken; je wilt 60-70 jaar kunnen blijven spelen. — [[0265 - The Money Expert Do Not Buy A House!... The 10 Ways To Make REAL Money! R]] `1:00:10`
 - **Beleg in goedkope indexfondsen en ETF's.** — Individuele aandelen verslaan de markt zelden; tijd en spreiding doen het werk. — [[0286 - The Relationships Professor “This Is An Emergency!” The Number Of Men Hav]] `41:08`
 - **Spreid zodra je kapitaal hebt.** — Het markt-effect verslaat individueel talent. — [[0367 - The Investing Expert We’re Raising The Most Unhappy Generation In History]] `16:35`
 - **Geef maximaal ongeveer 30% van je spaargeld aan eigen aandelenkeuzes.** — Je leert dat je de markt niet verslaat zonder je spaargeld te riskeren. — [[0367 - The Investing Expert We’re Raising The Most Unhappy Generation In History]] `01:22:42`
@@ -47,6 +50,8 @@ afleveringen: 15
 ## Inzichten
 - Door te diversifiëren overleefde Virgin: toen de iPod de muziekwinkels vernietigde, stapte hij op advies van twee ondernemers in mobiele telefonie. Alleen focussen op platenwinkels had het bedrijf doen verdwijnen. — [[0203 - Richard Branson How A Dyslexic Drop-out Built A Billion Dollar Empire]] `24:41`
 - Diversificatie redde de groep tijdens COVID: Virgin Atlantic werd geholpen door de verkoop van aandelen van Virgin Galactic. Het is ook leerzamer en nuttig in crises. — [[0203 - Richard Branson How A Dyslexic Drop-out Built A Billion Dollar Empire]] `26:12`
+- Meer rendement jagen is geen goed idee: 13% uit een PE-fonds najagen is hoogstwaarschijnlijk alles verliezen. Rekenen met 7% is conservatief en veilig; wat telt is vroeg starten en het bedrag. — [[0265 - The Money Expert Do Not Buy A House!... The 10 Ways To Make REAL Money! R]] `42:04`
+- Crypto: mensen die er helemaal op inzetten zagen diversificatie als saai en verloren veel. Delen van je portefeuille waar je plezier in hebt (crypto, een stuk, de bar van je vriend) mogen, maar beperkt. — [[0265 - The Money Expert Do Not Buy A House!... The 10 Ways To Make REAL Money! R]] `1:00:10`
 - Diversificatie voorkomt dat je alles verliest: zelfs Amazon verloor rond 1999 binnen 24 maanden 90%, maar wie vasthield was later 30-50x rijker. — [[0286 - The Relationships Professor “This Is An Emergency!” The Number Of Men Hav]] `43:14`
 - Hij ging na een ipo in 2002 'all in' op Red Envelope en leende tegen zijn aandelen: door een havenstaking, softwareprobleem en kredietcrisis ging het bedrijf in drie weken van 7 dollar naar faillissement en had hij min 2 miljoen. — [[0367 - The Investing Expert We’re Raising The Most Unhappy Generation In History]] `14:32`
 - De markt verslaat prestatie van individuen; wie kapitaal heeft, moet spreiden. Hij investeert nu niet meer dan 3% van zijn vermogen in een ding en overleefde zo het verlies van 5 miljoen in een gezondheidsstartup. — [[0367 - The Investing Expert We’re Raising The Most Unhappy Generation In History]] `16:04`
@@ -87,4 +92,4 @@ afleveringen: 15
 - **De vijf voorspellingen voor 2027**: AI-aandelen herstellen deels en leveren bescheiden rendement → Security and resilience investing (defensie, luchtvaart, scheepsbouw, landbouw, farma-grondstoffen, stroomnet) → Zorgaandelen aanhouden → AI-apparatuurbedrijven (net, stroom) zijn het interessantst binnen AI → Online sportweddenschappen en prediction markets lopen tegen een regelgevende terugslag aan — [[0638 - AI Bubble JPMorgan's Michael Cembalest on the Risk of a Market Crash]] `54:24`
 
 ## Verwant
-[[Compound interest]], [[Artificial intelligence]], [[Index fund]], [[Real estate]], [[Leverage]], [[Resilience]], [[Entrepreneurship]], [[Focus]], [[Social media]], [[Geopolitics]], [[Bitcoin]], [[Hiring]], [[Parenting]], [[Leadership]], [[Failure]]
+[[Compound interest]], [[Artificial intelligence]], [[Index fund]], [[Real estate]], [[Leverage]], [[Resilience]], [[Entrepreneurship]], [[Focus]], [[Cryptocurrency]], [[Social media]], [[Hiring]], [[Bitcoin]], [[Geopolitics]], [[Parenting]], [[Leadership]]

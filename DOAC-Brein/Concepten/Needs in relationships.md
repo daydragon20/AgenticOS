@@ -23,4 +23,4 @@ afleveringen: 1
 - **Drie-delig behoeften sorteren**: Groep 1: behoeften die je partner moet invullen (zoals eerlijkheid en weten waar die is). → Groep 2: behoeften die je zelf kunt invullen (zoals opruimen). → Groep 3: behoeften die je loslaat omdat ze de ruzie niet waard zijn. — [[0282 - The No.1 Celebrity Therapist The WEIRD Trick To Get Your Sex Life Back, F]] `38:26`
 
 ## Verwant
-[[Infidelity]], [[Intimacy]], [[Learned helplessness]], [[Emotion versus logic]], [[Subconscious mind]], [[Confirmation bias]], [[Self-labeling]], [[Hypnosis]], [[Belief]], [[Self-worth]], [[Eroticism]], [[Self-sabotage]], [[Self-esteem]], [[Erectile dysfunction]], [[Pornography]]
+[[Affirmation]], [[Pornography]], [[Parent-child dynamic in relationships]], [[Intimacy]], [[Eroticism]], [[Familiarity bias]], [[Subconscious mind]], [[Hypnosis]], [[Erectile dysfunction]], [[Self-labeling]], [[Emotion versus logic]], [[Learned helplessness]], [[Confirmation bias]], [[Repetition]], [[Self-esteem]]

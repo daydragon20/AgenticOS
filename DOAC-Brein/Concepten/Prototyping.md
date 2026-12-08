@@ -31,4 +31,4 @@ afleveringen: 3
 - **Idee valideren zonder veel geld**: Bepaal kritieke aannames → Maak prototype of wachtlijst → Vraag vooruitbetaling (pre-order) of intentieverklaring → Doe kleine eerste productierun → Verzamel feedback en schaal pas daarna op — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `38:29`
 
 ## Verwant
-[[Branding]], [[Storytelling]], [[Authenticity]], [[Creativity]], [[Hiring]], [[Constraints]], [[Curiosity]], [[Risk taking]], [[Creative collaboration]], [[Failure]], [[Team culture]], [[Brand identity]], [[Emotion]], [[Empathy]], [[Racism]]
+[[Storytelling]], [[Hiring]], [[Branding]], [[Creativity]], [[Authenticity]], [[Adoption]], [[Brand identity]], [[Social impact]], [[Constraints]], [[Team culture]], [[Creative collaboration]], [[Emotion]], [[Risk taking]], [[Design]], [[Empathy]]

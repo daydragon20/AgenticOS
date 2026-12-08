@@ -15,4 +15,4 @@ afleveringen: 1
 - Pal werd gedreven door 2008 en de Europese crisis in 2012: vrienden van zijn ouders verloren hun spaargeld toen banken 'bailed in' werden (spaartegoeden gebruikt om schulden te dekken) en vroegen 'waarom wisten we dit niet?'. Dat werd de aanleiding voor Real Vision: finance toegankelijk maken. — [[0401 - The Investing & Crypto Expert We Only Have 6 Years Until Everything Chang]] `03:08`
 
 ## Verwant
-[[Compound interest]], [[Saving]], [[Wealth]], [[Smart contract]], [[Career]], [[Exponential growth]], [[Fractional reserve banking]], [[Investing]], [[Niche market]], [[Cryptocurrency]], [[Inflation]], [[Suicide]], [[Central bank]], [[Housing]], [[Meaning]]
+[[Generational inequality]], [[Nature]], [[Experience]], [[Future self]], [[Ethereum]], [[Speculation]], [[Bitcoin]], [[Inflation]], [[Wealth]], [[Investing]], [[Debt]], [[Debasement]], [[Suicide]], [[Community]], [[Dopamine]]

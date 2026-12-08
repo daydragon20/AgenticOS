@@ -65,4 +65,4 @@ afleveringen: 10
 - **Koude duik van Robbins**: Gebruik eerst de jacuzzi om het lichaam te openen → Stap in de koude plons en duik direct onder water, voorbij je hoofd → Onderhandel niet en wacht niet; reageer op het commando 'go' → Doe het dagelijks, ook als je er niet naar uitkijkt — [[0546 - Tony Robbins No One Is Ready For What's Coming! Why The Next Decade Will]] `49:51`
 
 ## Verwant
-[[Resilience]], [[Circadian rhythm]], [[Sleep]], [[Stress]], [[Breathwork]], [[Cortisol]], [[Leadership]], [[Relationships]], [[Gratitude]], [[Grounding]], [[Blue light]], [[Meditation]], [[Emotional regulation]], [[Dopamine]], [[Comfort zone]]
+[[Resilience]], [[Circadian rhythm]], [[Sleep]], [[Stress]], [[Breathwork]], [[Cortisol]], [[Relationships]], [[Gratitude]], [[Leadership]], [[Grounding]], [[Blue light]], [[Emotional regulation]], [[Dopamine]], [[Meditation]], [[Fame]]

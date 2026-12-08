@@ -16,4 +16,4 @@ afleveringen: 1
 - Een prachtig leven zonder religie kan, maar niet zonder ontzag en verwondering; die kun je ontwerpen en inplannen. — [[0528 - Tim Ferriss 4 Science-Backed Tools That Rewired Decades of Childhood Trau]] `13:24`
 
 ## Verwant
-[[Compartmentalization]], [[Internal Family Systems]], [[Meta-learning]], [[MDMA-assisted psychotherapy]], [[Vagus nerve stimulation]], [[Social connection]], [[Compounding]], [[Metabolic psychiatry]], [[Gut-brain axis]], [[Childhood trauma]], [[Suicide prevention]], [[Fasting]], [[Ketones]], [[Bioelectric medicine]], [[Energie boven passie]]
+[[Compounding]], [[Compartmentalization]], [[Accelerated TMS]], [[Major depressive disorder]], [[Paradox of choice]], [[Meta-learning]], [[Mini-retirement]], [[Childhood trauma]], [[Variable reward]], [[Energie boven passie]], [[Social connection]], [[Pareto principle]], [[Suicide prevention]], [[Fasting]], [[Ketone]]

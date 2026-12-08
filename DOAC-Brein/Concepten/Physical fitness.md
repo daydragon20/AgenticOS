@@ -25,4 +25,4 @@ afleveringen: 2
 - **30 dagen terug in vorm met Dexter Jackson**: Contacteer een topbodybuilder en vraag om hulp → Blijf 30 dagen op locatie, laat partner en kinderen thuis → Huur een huis met alle voorzieningen (kok, masseur, recordingstudio, cameraman, assistent) → Train elke dag zwaar → Leid het resultaat: ongeveer 27 pond kwijt in 30 dagen — [[0302 - Busta Rhymes His Death Stopped My Career! Busta Rhymes Finally Opens Up A]] `1:25:03`
 
 ## Verwant
-[[Parenting]], [[Mentorship]], [[Community]], [[Mental health]], [[Attraction]], [[Branding]], [[Emotions]], [[Stress]], [[Politics]], [[Presence]], [[Social skills]], [[Grit]], [[Leadership]], [[Innovation]], [[Loneliness]]
+[[Community]], [[Mental health]], [[Parenting]], [[Mentorship]], [[Policy]], [[Luck]], [[Regret]], [[Hiring]], [[Presence]], [[Branding]], [[Work-life balance]], [[U-curve of happiness]], [[Relationships]], [[Dopamine]], [[Loneliness]]

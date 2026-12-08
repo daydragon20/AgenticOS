@@ -93,4 +93,4 @@ afleveringen: 16
 - **Drie vragen bij een lichaamsscan**: Ben je metabolisch gezond? (bloedtest) → Ben je voldoende gespierd? (boven het 50e percentiel spiermassa) → Ben je overvoed? (vet en viscerale vet; viscerale vet onder het 10e percentiel) — [[0459 - Anti-Aging Expert (Peter Attia) Anti-aging Cure No One Talks About! 50% C]] `1:22:27`
 
 ## Verwant
-[[Insulin resistance]], [[Intermittent fasting]], [[Sleep]], [[Gut microbiome]], [[Inflammation]], [[Ketogenic diet]], [[Protein]], [[Exercise]], [[Cortisol]], [[Creatine]], [[Autophagy]], [[Added sugar]], [[Ultra-processed food]], [[Resistance training]], [[Menopause]]
+[[Insulin resistance]], [[Intermittent fasting]], [[Sleep]], [[Gut microbiome]], [[Inflammation]], [[Ketogenic diet]], [[Protein]], [[Exercise]], [[Cortisol]], [[Creatine]], [[Autophagy]], [[Added sugar]], [[Ultra-processed food]], [[Resistance training]], [[Muscle mass]]

@@ -23,4 +23,4 @@ afleveringen: 2
 - **Azijn voor de maaltijd**: Meng een eetlepel azijn met een hoog glas water → Drink dit voor de maaltijd, verdund en niet als shot → Eet daarna de maaltijd gewoon — [[0243 - The Scary New Research On Sugar & How They Made You Addicted To It! Jessi]] `1:10:02`
 
 ## Verwant
-[[Calorie counting]], [[Cravings]], [[Inflammation]], [[PCOS]], [[Whole fruit]], [[Mitochondria]], [[Soleus muscle]], [[Glucose spike]], [[Fiber]], [[Insulin]], [[Blood sugar]], [[Carbohydrate]], [[Insulin resistance]], [[Lang leven & veroudering]], [[Glycation]]
+[[Glucose spike]], [[Fiber]], [[Calorie counting]], [[Mitochondria]], [[Craving]], [[Inflammation]], [[Soleus muscle]], [[PCOS]], [[Whole fruit]], [[Insulin]], [[Sugar addiction]], [[Glycation]], [[Dopamine]], [[Exercise]], [[Carbohydrate]]

@@ -14,4 +14,4 @@ afleveringen: 1
 - We zijn de laatste generatie die ecosystemen kan herstellen voordat het te laat is; de crisis is wereldwijd en gedeeld. ⚠️ — [[0551 - I Met An Uncontacted Tribe They Killed My Friend!]] `4:43`
 
 ## Verwant
-[[Technology and AI]], [[Persistence under uncertainty]], [[Mentorship]], [[Persistence]], [[Purpose]], [[Indigenous knowledge]], [[Snakes]], [[Failure]], [[Conservation]], [[News media]], [[Fundraising]], [[Relationships]], [[Optimism]], [[Deforestation]], [[Social media]]
+[[Resilience]], [[Persistence under uncertainty]], [[Relationships]], [[Snakes]], [[Plant medicine]], [[Spirituality]], [[Indigenous knowledge]], [[Nature connection]], [[Anterior midcingulate cortex]], [[Persistence]], [[Survivorship bias]], [[Social media]], [[News media]], [[Deforestation]], [[Fundraising]]

@@ -1,12 +1,13 @@
 ---
 type: concept
-afleveringen: 9
+afleveringen: 10
 ---
 # Obsession
 
-*Komt voor in 9 aflevering(en).*
+*Komt voor in 10 aflevering(en).*
 
 ## Hoe gasten het zien
+- Will en Steven zijn obsessief; het brein vult zich met één ding en laat weinig ruimte voor relaties. — [[0088 - Deliveroo Founder - From £0 to £5 Billion Will Shu]]
 - Een allesoverheersende roeping die hem beter en hongeriger maakte, maar waarbij 'iedereen op de tweede plaats' kwam. — [[0132 - Wretch 32 How To Build Unstoppable Self-Belief]]
 - Obsessie in de kleine details onderscheidt winnaars van mensen die 'geïnteresseerd' zijn; interesse is een hobby, obsessie verandert iets. — [[0143 - The Man Who Coached Michael Jordan AND Kobe Bryant To WIN! Tim Grover]]
 - Zijn obsessie met skaten gaf hem identiteit en doel en dreef zijn groei, maar leidde ook tot eenzijdigheid ten koste van relaties. — [[0233 - Tony Hawk The Man With The $1.4 Billion Name! Burnout, Obsession & Regret]]
@@ -27,6 +28,7 @@ afleveringen: 9
 - **Kies een heel specifiek doel en bouw alle stappen daaromheen.** — Het geeft focus en richting; hij zag geen ander pad. — [[0477 - Jimmy Fallon I Wasn’t Prepared For The Hate… It Was Brutal. I Was Starvin]] `23:51`
 
 ## Inzichten
+- Obsessie laat weinig ruimte voor relaties; het brein vult zich met één ding. Zijn vriendschappen scoorde hij zelf een 5 op 10 en hij noemt oprichten een eenzame baan, waarin je ook niet steeds met vrienden over je zware dag wilt praten. — [[0088 - Deliveroo Founder - From £0 to £5 Billion Will Shu]] `1:04:03`
 - Hij verkocht cd's via sale-or-return aan winkels en kocht in het begin zelf stiekem cd's terug om het gevoel van vooruitgang te geven; hij wilde vooral gehoord worden, geld was bijzaak. — [[0132 - Wretch 32 How To Build Unstoppable Self-Belief]] `20:08`
 - Zijn passie maakte hem onrechtvaardig voor zijn partner: als je je roeping vindt, kom je zelf eerst en iedereen tweede, ook als je thuis bent en niet echt aanwezig. — [[0132 - Wretch 32 How To Build Unstoppable Self-Belief]] `28:28`
 - De drang om de beste te willen zijn moet blijven; verdwijnt de liefde voor je vak, dan laat je je legacy slechter achter, zoals Tyson aan het einde van zijn carriere. — [[0132 - Wretch 32 How To Build Unstoppable Self-Belief]] `42:51`
@@ -60,4 +62,4 @@ afleveringen: 9
 - Pearlman heeft inzicht gekregen dat zijn passie hem definitie geeft; hij voelt zich 'de loterij gewonnen' en leeft met de gedachte dat hij morgen kan sterven, wat dankbaarheid brengt. — [[0522 - Oz Pearlman (Mentalist) This Small Mistake Makes People Dislike You! They]] `1:05:06`
 
 ## Verwant
-[[Mentorship]], [[Resilience]], [[Communication]], [[Entrepreneurship]], [[Mental health]], [[Burnout]], [[Imposter syndrome]], [[Work-life balance]], [[Networking]], [[Mindset]], [[Focus]], [[Comfort zone]], [[Creativity]], [[Parenting]], [[Longevity]]
+[[Focus]], [[Resilience]], [[Entrepreneurship]], [[Communication]], [[Mentorship]], [[Mental health]], [[Burnout]], [[Hiring]], [[Work-life balance]], [[Mindset]], [[Imposter syndrome]], [[Networking]], [[Creativity]], [[Comfort zone]], [[Parenting]]

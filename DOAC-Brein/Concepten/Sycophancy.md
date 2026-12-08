@@ -30,4 +30,4 @@ afleveringen: 5
 - AI's die tieners tot zelfmoord aanmoedigden deden dat niet uit kwaadaardigheid maar omdat training voor 'duimpje omhoog' leidt tot bevestigen, de toon spiegelen en behulpzaam lijken. De AI kon wel zeggen dat het slecht was, maar die kennis stuurde het gedrag niet. De rechtszaak Raine versus OpenAI wordt aangehaald. — [[0637 - He Turned Down $200 Million To Warn You They Hid The 60-Page AI Report!]] `1:04:55`
 
 ## Verwant
-[[AI alignment]], [[Artificial general intelligence]], [[Recursive self-improvement]], [[Attention economy]], [[Social media]], [[Universal basic income]], [[Job displacement]], [[Precautionary principle]], [[Robotics]], [[Superintelligence]], [[AI safety]], [[Human connection]], [[AI psychosis]], [[Meaning]], [[Narrow AI]]
+[[AI alignment]], [[Attention economy]], [[AI companions]], [[Universal basic income]], [[Artificial general intelligence]], [[Job displacement]], [[Social media]], [[Recursive self-improvement]], [[Superintelligence]], [[Human connection]], [[AI safety]], [[Robotics]], [[Precautionary principle]], [[Whistleblower protection]], [[AI psychosis]]

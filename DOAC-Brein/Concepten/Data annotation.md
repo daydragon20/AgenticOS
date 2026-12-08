@@ -18,4 +18,4 @@ afleveringen: 1
 - Het 'paard is al de stal uit'-argument klopt niet: bedrijven blijven meer data en annotatoren nodig hebben om up-to-date te blijven, dus er valt nog te weigeren. — [[0566 - AI Whistleblower How AI Companies Are Misleading the Public]] `1:57:04`
 
 ## Verwant
-[[Artificial general intelligence]], [[Career ladder]], [[Access journalism]], [[Open-source alternatives]], [[Narrow AI]], [[Autonomous vehicles]], [[AI hype]], [[Mythmaking]], [[Data center]], [[Labor displacement]], [[Existential risk]], [[Scaling]], [[Regulation]], [[Sam Altman]], [[Human-in-the-loop]]
+[[OpenAI]], [[Labor displacement]], [[Statistical model]], [[Jagged frontier]], [[Access journalism]], [[Environmental justice]], [[Reinforcement learning]], [[Narrow AI]], [[Regulation]], [[AI hype]], [[Governance]], [[Data center]], [[Artificial general intelligence]], [[Sam Altman]], [[Existential risk]]

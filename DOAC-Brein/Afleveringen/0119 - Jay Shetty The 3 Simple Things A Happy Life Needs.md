@@ -33,7 +33,7 @@ concepten:
   - "[[Purposeful life]]"
   - "[[Sleep]]"
   - "[[Stress]]"
-  - "[[Relationship]]"
+  - "[[Relationships]]"
 status: samengevat
 ---
 # Jay Shetty: The 3 Simple Things A Happy Life Needs
@@ -58,7 +58,7 @@ Een gelukkig leven rust volgens Jay Shetty op zelfkennis en verantwoordelijkheid
 - Solitude betekent niet dat je nooit met anderen bent; het gaat om tijd alleen en bewust kiezen met wie je tijd doorbrengt. We zijn slecht in het combineren van schijnbare tegenpolen. `19:38` — [[Solitude]]
 - Wie goddelijkheid in mensen zoekt, blijft onzeker; geen mens geeft alles. Er zijn vier pijlers: care, competence, consistency en character, en niemand geeft ze alle vier. Wij blijven vaak zeuren over wat een vriend níet biedt. `21:13` — [[Friendship]]
 - Mensen met karakter fungeren als je kompas; ze hoeven niet dagelijks aanwezig te zijn maar herinneren je aan hogere waarden. `23:16` — [[Friendship]]
-- Toen Jay's carrière opkwam wilde hij erkenning van zijn vrouw die er niet op reageerde; hij zag dat ze hem onvoorwaardelijk liefheeft, ook zonder prestaties, en dat dat is wat we allemaal willen. `26:22` — [[Validation]], [[Relationship]]
+- Toen Jay's carrière opkwam wilde hij erkenning van zijn vrouw die er niet op reageerde; hij zag dat ze hem onvoorwaardelijk liefheeft, ook zonder prestaties, en dat dat is wat we allemaal willen. `26:22` — [[Validation]], [[Relationships]]
 - Waar je partner enthousiast over is vertelt je iets over haar waarden; je kunt leren uit wat iemand in jouw succes waardeert. `29:30` — [[Validation]]
 - Iedereen heeft een innerlijke stem; die wordt als kind stilgezet door conformiteit ('word een machine'), tot je hem niet meer hoort en hem 'mumbojumbo' noemt. `32:35` — [[Self-awareness]]
 - Labels (monnik, worstelaar, computermaker) beperken wat mensen van je accepteren; Jay's werk lijkt een bedrijf maar is voor hem purpose met een organisatie eromheen om mentale gezondheid mainstream te maken. `36:42` — [[Purpose]], [[Middle path]]
@@ -226,7 +226,7 @@ Een gelukkig leven rust volgens Jay Shetty op zelfkennis en verantwoordelijkheid
 - Why the World Needs More Purple People - Kristen Bell
 
 ## Concepten
-[[Accountability]], [[Self-awareness]], [[Solitude]], [[Loneliness]], [[Childhood conditioning]], [[Friendship]], [[Meditation]], [[Breathwork]], [[Visualization]], [[Fear]], [[Flow state]], [[Purpose]], [[Happiness]], [[Perspective shift]], [[Validation]], [[Middle path]], [[Imperfection]], [[Behavior change]], [[Public speaking]], [[Deliberate practice]], [[Mindset]], [[Purposeful life]], [[Sleep]], [[Stress]], [[Relationship]]
+[[Accountability]], [[Self-awareness]], [[Solitude]], [[Loneliness]], [[Childhood conditioning]], [[Friendship]], [[Meditation]], [[Breathwork]], [[Visualization]], [[Fear]], [[Flow state]], [[Purpose]], [[Happiness]], [[Perspective shift]], [[Validation]], [[Middle path]], [[Imperfection]], [[Behavior change]], [[Public speaking]], [[Deliberate practice]], [[Mindset]], [[Purposeful life]], [[Sleep]], [[Stress]], [[Relationships]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Dagelijks mediteren]] *(7 afl.)*

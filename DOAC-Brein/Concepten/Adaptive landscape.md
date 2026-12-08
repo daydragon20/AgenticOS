@@ -16,4 +16,4 @@ afleveringen: 1
 - Met het adaptieve landschap als model: we gaan een adaptieve vallei in, wat niet garandeert dat er een hogere piek volgt, maar donker kijken betekent ook niet dat die ontbreekt. Je geloofsstrategie is soms nuttiger dan je kansschatting. — [[0376 - The Professor Banned From Speaking Out We Need To Start Preparing! The Te]] `2:44:46`
 
 ## Verwant
-[[Parenting]], [[Insider information]], [[AI alignment]], [[Solar storm]], [[Collective intelligence]], [[Confirmation bias]], [[Existential risk]], [[Seed oil]], [[Vitamin D]], [[Nuclear safety]], [[Universal basic income]], [[Mating strategy]], [[Artificial intelligence]], [[Power grid resilience]], [[Prepping]]
+[[Pornography]], [[Seed oil]], [[Nuclear safety]], [[Evolutionary mismatch]], [[Power grid resilience]], [[Diminishing returns]], [[Sycophantic AI]], [[Universal basic income]], [[Cartesian crisis]], [[Neuralink]], [[Repurposed drugs]], [[Vitamin D]], [[Institutional trust]], [[Generalist skills]], [[Artificial intelligence]]

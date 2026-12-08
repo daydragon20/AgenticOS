@@ -23,4 +23,4 @@ afleveringen: 1
 - **Zes behoeften-oefening**: Schrijf op welke twee behoeften je leven werkelijk sturen → Schrijf een alinea over het nadeel van die behoeften → Schrijf je gewenste top twee voor het volgende niveau → Train die prioriteiten door jezelf herhaaldelijk in die toestanden te brengen — [[0546 - Tony Robbins No One Is Ready For What's Coming! Why The Next Decade Will]] `1:07:11`
 
 ## Verwant
-[[Compound interest]], [[Asymmetric risk-reward]], [[Hunger]], [[Meaning]], [[Ray Dalio]], [[Habituation]], [[Discipline]], [[Mission]], [[Significance]], [[Diversification]], [[Reskilling]], [[Fulfillment]], [[Strategy story state]], [[Leadership]], [[Journaling]]
+[[Hunger]], [[Microlearning]], [[Resilience]], [[Seasons of life]], [[Private equity]], [[Ray Dalio]], [[Hiring]], [[Learning]], [[Cold exposure]], [[Commitment]], [[Significance]], [[Mission]], [[Creativity]], [[Strategy story state]], [[Spaced repetition]]

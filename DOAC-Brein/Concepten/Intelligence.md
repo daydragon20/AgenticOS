@@ -38,4 +38,4 @@ afleveringen: 6
 - Slim is informatie aggregeren, weten waar je moet zoeken en het probleem identificeren; AI is boekenslim maar mist zintuigen. Een dokter moet kijken, ervaring gebruiken en de juiste vraag stellen. ⚠️ — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]] `46:42`
 
 ## Verwant
-[[Happiness]], [[Cognitive dissonance]], [[Meditation]], [[Self-awareness]], [[Work-life balance]], [[Artificial intelligence]], [[Uranium enrichment]], [[Autonomous weapons]], [[Nuclear deterrence]], [[Nuclear proliferation]], [[Regime change]], [[Decapitation strike]], [[Legacy]], [[Dating market]], [[Money]]
+[[Happiness]], [[Cognitive dissonance]], [[Work-life balance]], [[Meditation]], [[Self-awareness]], [[Artificial intelligence]], [[Nuclear deterrence]], [[Autonomous weapons]], [[Uranium enrichment]], [[Regime change]], [[Nuclear proliferation]], [[Legacy]], [[Decapitation strike]], [[Attachment]], [[Dating market]]

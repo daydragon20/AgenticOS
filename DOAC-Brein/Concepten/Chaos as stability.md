@@ -14,4 +14,4 @@ afleveringen: 1
 - Eddie voelt zich het kalmst midden in problemen, zoals een geannuleerd gevecht; atleten voelen zich in de ring het meest op hun gemak. — [[0059 - Eddie Hearn on Selling Matchroom For 5 Billion]] `01:04:13`
 
 ## Verwant
-[[Parenting]], [[Fear of failure]], [[Competitiveness]], [[Short-term focus]], [[Passion]], [[Relentlessness]], [[Self-awareness]], [[Self-acceptance]], [[Success]], [[Work-life balance]], [[Family business]], [[Anxiety]], [[Social media]], [[Celebrity]], [[Boxing business]]
+[[Boxing business]], [[Work-life balance]], [[Fear of failure]], [[Competitiveness]], [[Self-awareness]], [[Mental health]], [[Relentlessness]], [[Celebrity]], [[Short-term focus]], [[Family business]], [[Anxiety]], [[Social media]], [[Parenting]], [[Success]], [[Self-acceptance]]

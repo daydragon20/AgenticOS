@@ -60,4 +60,4 @@ afleveringen: 7
 - **Creatineprotocol voor spier, bot en hersenen (Candow zelf)**: Neem dagelijks ongeveer 10 g creatine verspreid over de dag, bijvoorbeeld 5 g in je bidon tijdens het trainen en wat in de ochtend → Doe krachttraining drie tot vier dagen per week en gematigde cardio voor het bot-effect → Verhoog tijdelijk naar 20-25 g bij zware stress of tijdzone-reizen → Ga daarna terug naar de normale dosis — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `24:14`
 
 ## Verwant
-[[Alcohol]], [[Circadian rhythm]], [[Melatonin]], [[Glymphatic system]], [[Meditation]], [[Creativity]], [[Sleep]], [[Trauma]], [[Cognitive behavioral therapy for insomnia]], [[Insulin resistance]], [[Sleep hygiene]], [[Chronotype]], [[Insomnia]], [[Alzheimer's disease]], [[Depression]]
+[[Alcohol]], [[Circadian rhythm]], [[Melatonin]], [[Glymphatic system]], [[Creativity]], [[Meditation]], [[Sleep]], [[Trauma]], [[Sleep hygiene]], [[Chronotype]], [[Alzheimer's disease]], [[Insomnia]], [[Insulin resistance]], [[Cognitive behavioral therapy for insomnia]], [[Depression]]

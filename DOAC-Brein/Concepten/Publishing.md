@@ -24,4 +24,4 @@ afleveringen: 1
 - Uitstel komt vaak door te veel focus op hoe de eerste video presteert; stel het doel op 'video 1.000' in plaats van 'goede video's' en je gaat posten. — [[0430 - The Money Making Expert The 7,11,4 Hack That Turns $1 Into $10K Per Month]] `1:41:33`
 
 ## Verwant
-[[Entrepreneurial pyramid]], [[Personal brand]], [[Dunbar's number]], [[Baby boomers]], [[Situational model]], [[Pitch publish product profile partnerships]], [[Product-market fit]], [[Work-life balance]], [[Parasocial relationship]], [[Power law]], [[Environment]], [[Entrepreneurial apprenticeship]], [[Leverage]], [[Intellectual property]], [[Goal setting]]
+[[Entrepreneurial apprenticeship]], [[Environment]], [[Intellectual property]], [[Work-life balance]], [[AI]], [[Product-market fit]], [[Situational model]], [[Pareto distribution]], [[Dunbar's number]], [[Customer needs analysis]], [[Leverage]], [[Side hustle]], [[Compound growth]], [[Parasocial relationship]], [[Power law]]

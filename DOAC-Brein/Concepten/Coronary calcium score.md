@@ -21,4 +21,4 @@ afleveringen: 1
 - **Screening hartrisico**: Coronaire calciumscore laten maken → Cleveland Heart Labs-paneel met LDL-deeltjesgrootte, CRP, IL-6, TNF, HbA1c → Bij calcium: preventieprogramma bij cardioloog — [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]] `01:45:36`
 
 ## Verwant
-[[Stem cell]], [[Omega-3]], [[Fatty liver]], [[Advanced glycation end products]], [[Toxins]], [[Resistant starch]], [[Inflammation]], [[Atherosclerosis]], [[Insulin resistance]], [[Vagus nerve]], [[Hyperinsulinemia]], [[Fasting]], [[Statin]], [[Mindfulness]], [[Small dense LDL]]
+[[Food]], [[Dietary fiber]], [[Vagus nerve]], [[Visceral fat]], [[Vitamin K2]], [[Exercise]], [[Small dense LDL]], [[Mindfulness]], [[Intermittent fasting]], [[Omega-3]], [[Fatty liver]], [[Toxins]], [[Stem cell]], [[Mold]], [[Inflammation]]

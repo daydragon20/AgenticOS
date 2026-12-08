@@ -20,4 +20,4 @@ afleveringen: 4
 - Vrouwen die veel trainen, te weinig eten en niet bijtanken kunnen hormonen (FSH, LH) verstoren en amenorroe krijgen; de gast overkwam dit zelf in haar vroege twintig tijdens marathonwerk. — [[0567 - Are You Aging Faster Than You Think The Peak Span Test You've Never Heard]] `33:36`
 
 ## Verwant
-[[Loneliness]], [[Parenting]], [[Screen time]], [[Leadership]], [[Relationships]], [[Omega-3]], [[Inflammation]], [[Vitamin D]], [[Dopamine]], [[Happiness]], [[Cortisol]], [[Serotonin]], [[Prefrontal cortex]], [[Sleep]], [[Gratitude]]
+[[Loneliness]], [[Relationships]], [[Parenting]], [[Screen time]], [[Leadership]], [[Dopamine]], [[Vitamin D]], [[Prefrontal cortex]], [[Cortisol]], [[Omega-3]], [[Inflammation]], [[Gratitude]], [[Serotonin]], [[Happiness]], [[Sleep]]

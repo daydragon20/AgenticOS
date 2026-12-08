@@ -16,4 +16,4 @@ afleveringen: 2
 - Het tegendeel van depressie is niet geluk maar vitaliteit; mensen gaan vreemd omdat ze zelf geen levendigheid voelen en de oorzaak buiten zich zoeken, wat maar kort werkt. — [[0332 - The Relationship Therapist This Statistically Is The Best Age To Get Marr]] `01:27:24`
 
 ## Verwant
-[[Pitching]], [[Personal brand]], [[Business acquisition]], [[Social shedding]], [[Product-market fit]], [[Work-life balance]], [[Waiting list]], [[Asking]], [[Demand generation]], [[Team building]], [[Deal structuring]], [[Revenue per employee]], [[Fail fast]], [[Asset]], [[Artificial intelligence]]
+[[Fail fast]], [[Environment]], [[Work-life balance]], [[Pitching]], [[Team building]], [[Product-market fit]], [[Artificial intelligence]], [[Demand generation]], [[Personal brand]], [[With or without you energy]], [[Asset]], [[Social shedding]], [[Ego]], [[Vendor financing]], [[S&P 500 index]]

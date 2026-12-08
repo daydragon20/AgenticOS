@@ -14,4 +14,4 @@ afleveringen: 1
 - Hoge bloedsuiker laat de lens zwellen en de brilsterkte verschuiven (een plotselinge verandering van twee stappen kan een eerste teken van diabetes zijn). Chronisch hoge suiker beschadigt netvliesvaten: bloedingen, aneurysma's, macula-oedeem, littekenweefsel en netvliesloslating. — [[0390 - The No.1 Eye Doctor They’re Lying To You About Blue Light! The Truth Abou]] `1:16:44`
 
 ## Verwant
-[[Mediterranean diet]], [[Screen time]], [[Omega-3]], [[Stress]], [[Red light therapy]], [[Meibomian gland dysfunction]], [[Macular degeneration]], [[Myopia]], [[Outdoor time]], [[Dry eye disease]], [[UV protection]], [[Eye exam]], [[Blue light]], [[Retinal detachment]], [[Oxidative stress]]
+[[Eye exam]], [[Dry eye disease]], [[Meibomian gland dysfunction]], [[Presbyopia]], [[UV protection]], [[Omega-3]], [[Oxidative stress]], [[Macular degeneration]], [[Mediterranean diet]], [[Outdoor time]], [[Screen time]], [[Floaters]], [[Pseudomyopia]], [[Sleep]], [[Cataract]]

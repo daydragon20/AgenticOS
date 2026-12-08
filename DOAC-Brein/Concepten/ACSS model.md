@@ -13,4 +13,4 @@ afleveringen: 1
 - Mensen zoeken vaardigheden (scripts, technieken) terwijl hun echte probleem comfort of autoriteit is; een perfect script werkt niet als je je niet comfortabel voelt, net zoals een checklist je geen piloot maakt. — [[0421 - The Leading Body Language & Behaviour Expert Manipulation Tricks The Mili]] `07:16`
 
 ## Verwant
-[[Habit]], [[Discipline]], [[Habituation]], [[PCP model]], [[Bystander effect]], [[Loneliness]], [[FATE model]], [[Blink rate]], [[Milgram experiment]], [[Elicitation]], [[Confidence]], [[Novelty]], [[Mindfulness]], [[Comfort]], [[Composure]]
+[[Cognitive dissonance]], [[Social needs]], [[Novelty]], [[Habit]], [[Dopamine]], [[Blink rate]], [[Loneliness]], [[PCP model]], [[Confidence]], [[Identity]], [[Mindfulness]], [[Fractionation]], [[Composure]], [[Baseline]], [[Communication]]

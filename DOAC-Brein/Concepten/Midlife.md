@@ -21,4 +21,4 @@ afleveringen: 2
 - De grote ontwikkelingstaak van de middelbare leeftijd is loslaten wat je niet meer dient, inclusief het pantser; niet groeien naar je gaven is niet onschuldig. — [[0525 - Brené Brown We're In A Spiritual Crisis! The Hidden Epidemic No One Wants]] `1:23:00`
 
 ## Verwant
-[[Relationships]], [[Shame]], [[Communication]], [[Gratitude]], [[Meaning]], [[Motivation]], [[Introversion]], [[Narrative]], [[Skepticism]], [[Shadow]], [[Compassion]], [[Stoicism]], [[Authenticity]], [[Embarrassment]], [[Craft mastery]]
+[[Relationships]], [[Shame]], [[Gratitude]], [[Communication]], [[Motivation]], [[Stoicism]], [[Pride]], [[Law of attraction]], [[Placebo effect]], [[Misdirection]], [[Embarrassment]], [[Narrative]], [[Hypnosis]], [[Anxiety]], [[Locus of control]]

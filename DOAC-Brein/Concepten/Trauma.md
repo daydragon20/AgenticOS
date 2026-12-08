@@ -494,4 +494,4 @@ afleveringen: 101
 - **Trauma verzorgen**: Erken dat de pijn echt is en dat je haar niet kwijt kunt. → Bedank de pijn voor de informatie. → Laat karakter 4 je troosten: 'je bent geliefd, je bent oké'. → Stuur je energie naar andere delen van je brein en leven. → Gebruik de energie zo nodig constructief (bijvoorbeeld anderen helpen). — [[0526 - No.1 Brain Scientist Your Brain Is Lying To You! Here's How I Discovered]] `1:24:16`
 
 ## Verwant
-[[Resilience]], [[Communication]], [[Parenting]], [[Addiction]], [[Purpose]], [[Happiness]], [[Sleep]], [[Grief]], [[Self-awareness]], [[Anxiety]], [[Leadership]], [[Therapy]], [[Relationships]], [[Mental health]], [[Vulnerability]]
+[[Relationships]], [[Resilience]], [[Communication]], [[Parenting]], [[Addiction]], [[Purpose]], [[Happiness]], [[Grief]], [[Sleep]], [[Self-awareness]], [[Anxiety]], [[Therapy]], [[Leadership]], [[Mental health]], [[Vulnerability]]

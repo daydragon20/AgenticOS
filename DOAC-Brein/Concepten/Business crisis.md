@@ -12,4 +12,4 @@ afleveringen: 1
 - Bij de uitbraak van covid sloten al haar klanten (haar bedrijf van 21 jaar, 55 medewerkers) en één klantopdracht van £1,5 miljoen viel weg. Ze raakte in angst en schaamde zich dat haar eigen innerlijk werk niet sterker was; na ongeveer een maand kwam acceptatie en herstel. — [[0085 - Mary Portas - How To Stop Living A Life That Isn't True To You]] `19:24`
 
 ## Verwant
-[[Parenting]], [[Meditation]], [[Boundaries]], [[Stress]], [[Gen Z]], [[Somatic]], [[Presence]], [[Leadership]], [[Patience]], [[Kindness economy]], [[Loneliness]], [[Divorce]], [[Innovation]], [[Joy]], [[Personal brand]]
+[[Emotional regulation]], [[Government]], [[Resilience]], [[Regret]], [[Intuition]], [[Fear]], [[Presence]], [[Suppression]], [[Status symbols]], [[Environment]], [[Work-life balance]], [[Divorce]], [[Productivity]], [[Labels]], [[Relationships]]

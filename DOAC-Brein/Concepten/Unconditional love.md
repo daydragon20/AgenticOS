@@ -27,4 +27,4 @@ afleveringen: 4
 - Zijn eigen keerpunt: na decennia van falen en depressie gaf zijn vrouw hem onvoorwaardelijke liefde, een kind en vertrouwen; ze weerhield hem ervan Chinese studenten tegen betaling Yale in te loodsen en hij werd leraar en begon een YouTube-kanaal. Hij voelt zich gelukkig door zijn gezin, niet door roem. — [[0578 - WW3 Expert This Could Trigger Global Starvation]] `02:03:24`
 
 ## Verwant
-[[Resilience]], [[Grief]], [[Leadership]], [[Stoicism]], [[Relationships]], [[Mindfulness]], [[Social media]], [[Artificial intelligence]], [[Acceptance]], [[Gratitude]], [[Parenting]], [[Present moment]], [[Inner voice]], [[Negativity bias]], [[Neuroplasticity]]
+[[Resilience]], [[Grief]], [[Relationships]], [[Stoicism]], [[Mindfulness]], [[Acceptance]], [[Artificial intelligence]], [[Gratitude]], [[Social media]], [[Leadership]], [[Parenting]], [[Control]], [[Inner voice]], [[Ambition]], [[Personal responsibility]]

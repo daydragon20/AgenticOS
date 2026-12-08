@@ -13,4 +13,4 @@ afleveringen: 1
 - Hij verkiest natuurlijke duopolies die onmogelijk na te maken zijn (Visa/Mastercard, Moody's/S&P); FICO verloor zijn monopolie door arrogantie. — [[0635 - Financial Crash Expert Biggest Money Mistake You'll Make, Everyone Gets T]] `01:15:47`
 
 ## Verwant
-[[Management integrity]], [[Cryptocurrency]], [[Subprime mortgage]], [[Real estate]], [[Data center]], [[Credit default swap]], [[AI capex]], [[Asset bubble]], [[Index fund]], [[Token maxing]], [[Economic moat]], [[Gold]], [[Dollar-cost averaging]], [[Securitization]], [[Artificial intelligence]]
+[[Credit default swap]], [[Aptitude]], [[Real estate]], [[Dollar cost averaging]], [[Securitization]], [[Subprime mortgage]], [[Management integrity]], [[Economic moat]], [[Cryptocurrency]], [[Data center]], [[Concentration risk]], [[Artificial intelligence]], [[AI capex]], [[US Treasury]], [[Token maxing]]

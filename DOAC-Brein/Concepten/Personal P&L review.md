@@ -19,4 +19,4 @@ afleveringen: 1
 - **Persoonlijke P&L-review**: Lijst je uitgaven op → Kies een of twee kostenposten (bijv. productie, studio) → Zoek de leverancier en bepaal of je materieel bent voor hun omzet → Stel een belang of overname voor met sweat equity of omzetaandeel — [[0258 - The Money Expert From $0 to Millions In 2 Years Without Any Hard Work! Co]] `24:13`
 
 ## Verwant
-[[Compound interest]], [[Mentorship]], [[Outbound sales]], [[Motivated seller]], [[Leadership]], [[Divorce]], [[Sweat equity]], [[Business acquisition]], [[Social comparison]], [[Ownership]], [[Goal setting]], [[Deal structuring]], [[Who not how]], [[Boring business]], [[Sales]]
+[[Social comparison]], [[Fear]], [[Who not how]], [[A players]], [[Money mindset]], [[Divorce]], [[Compound interest]], [[Sweat equity]], [[Networking]], [[Seller financing]], [[Content marketing]], [[Goal setting]], [[Earn-out]], [[Leadership]], [[Delayed gratification]]

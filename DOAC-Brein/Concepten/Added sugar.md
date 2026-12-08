@@ -59,4 +59,4 @@ afleveringen: 7
 - **Drie voedingsgetallen (Yeo)**: 16% van de energie uit eiwit → 30 gram vezels per dag → Toegevoegde suikers maximaal 5% van de energie → Toepasbaar op elk dieet — [[0310 - The Top 7 Belly Fat Burning Hacks For 2024 That Are PROVEN To Work!]] `06:15`
 
 ## Verwant
-[[Protein]], [[Intermittent fasting]], [[Insulin resistance]], [[Cortisol]], [[Ultra-processed food]], [[Visceral fat]], [[Sleep]], [[Resistance training]], [[Fiber]], [[Ketogenic diet]], [[Mediterranean diet]], [[Dopamine]], [[Artificial sweeteners]], [[Satiety]], [[Leptin]]
+[[Intermittent fasting]], [[Protein]], [[Visceral fat]], [[Cortisol]], [[Ultra-processed food]], [[Insulin resistance]], [[Sleep]], [[Fiber]], [[Resistance training]], [[Ketogenic diet]], [[Dopamine]], [[Mediterranean diet]], [[Artificial sweetener]], [[Satiety]], [[Calorie]]

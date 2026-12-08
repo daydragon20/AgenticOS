@@ -22,4 +22,4 @@ afleveringen: 1
 - De meeste van onze overtuigingen komen van de samenleving: wat men honderden of duizenden jaren geleden moreel vond, vinden wij nu barbaars, dus we moeten onze huidige opvattingen kritisch bevragen. ⚠️ — [[0077 - Elizabeth Day Opens Up About Heartbreak, Miscarriage & Failure]] `1:07:14`
 
 ## Verwant
-[[Passion]], [[Career]], [[Leadership]], [[Thought observation]], [[Loneliness]], [[Vulnerability]], [[Failure]], [[Relationships]], [[Heartbreak]], [[Emotional regulation]], [[Soulmate]], [[Cancel culture]], [[Comparison]], [[Social media]], [[Self-worth]]
+[[Emotional regulation]], [[Love languages]], [[Comparison]], [[Resilience]], [[Ambition]], [[Personal responsibility]], [[Relationships]], [[Loneliness]], [[Creativity]], [[Exercise]], [[External validation]], [[Identity]], [[Career]], [[Soulmate]], [[Fertility]]

@@ -17,4 +17,4 @@ afleveringen: 1
 - Bij een pitch hoort benefit-gerichte taal: wat bezwaart de klant, wat is de weerstand, en bereid per bezwaar een antwoord voor. Je raadt niet kaarten maar de gedachten die de koop blokkeren. — [[0522 - Oz Pearlman (Mentalist) This Small Mistake Makes People Dislike You! They]] `17:33`
 
 ## Verwant
-[[Accountability]], [[Curiosity gap]], [[Heuristics]], [[Lie detection]], [[Curiosity]], [[Fear of rejection]], [[Vulnerability]], [[Benchmarking]], [[Social currency]], [[Confidence]], [[Storytelling]], [[Active listening]], [[Goal setting]], [[Memory malleability]], [[Memory]]
+[[Active listening]], [[Storytelling]], [[Social currency]], [[Fear of rejection]], [[Confidence]], [[Procrastination]], [[Misdirection]], [[Lie detection]], [[Curiosity gap]], [[Obsession]], [[Goal setting]], [[Memory]], [[Vulnerability]], [[Persuasion]], [[Benchmarking]]

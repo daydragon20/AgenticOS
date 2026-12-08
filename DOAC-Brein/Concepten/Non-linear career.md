@@ -10,4 +10,4 @@ afleveringen: 1
 - Loopbaan en leven verlopen niet rechtlijnig; een rode draad van nieuwsgierigheid en intensiteit telt. — [[0380 - Andrew Huberman You Must Control Your Dopamine! The Shocking Truth About]]
 
 ## Verwant
-[[Fear setting]], [[Meditation]], [[Abstinence]], [[Stress]], [[Motivation]], [[Prolactin]], [[Compassionate observer]], [[Loneliness]], [[Competition]], [[Yoga nidra]], [[Allostasis]], [[Burnout]], [[Diet]], [[Hydration]], [[Pornography addiction]]
+[[Motivation]], [[Emotional regulation]], [[Allostasis]], [[Resilience]], [[Visualization]], [[Heat]], [[Cold exposure]], [[Catecholamine]], [[Relationships]], [[Productivity]], [[Dopamine]], [[Loneliness]], [[Creativity]], [[Exercise]], [[Compassionate observer]]

@@ -13,4 +13,4 @@ afleveringen: 1
 - Kinderen die in Mischels experiment wachtten op de tweede marshmallow scoorden later hoger op examens, hadden minder middelenmisbruik, minder obesitas en betere sociale vaardigheden; ze reageerden ook beter op stress. Bartlett erkent dat causaliteit moeilijk vast te stellen is. ⚠️ — [[0208 - 5 Scientific Rules for Making & Breaking Habits!]] `23:22`
 
 ## Verwant
-[[Willpower depletion]], [[New Year's resolution]], [[Glycemic index]], [[Stress]], [[Delayed gratification]], [[Extrinsic motivation]], [[Dopamine]], [[Intrinsic motivation]], [[Thought suppression]], [[Habit replacement]], [[Cognitive dissonance]], [[Basal ganglia]], [[Sleep]], [[Habit loop]], [[Cue]]
+[[Intrinsic motivation]], [[Glycemic index]], [[New Year's resolution]], [[Delayed gratification]], [[Habit loop]], [[Thought suppression]], [[Extrinsic motivation]], [[Sleep]], [[Basal ganglia]], [[Question-behavior effect]], [[Cognitive dissonance]], [[Goal setting]], [[Stress]], [[Willpower depletion]], [[Cue]]

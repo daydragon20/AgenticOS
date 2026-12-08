@@ -21,4 +21,4 @@ afleveringen: 1
 - De smartphone is een 'masturbatiemachine' en dekt fysieke, emotionele, seksuele en intellectuele behoeften, waardoor we anderen minder nodig lijken te hebben, terwijl menselijke verbinding essentieel is om te floreren. — [[0424 - The Dopamine Expert Doing This Once A Day Fixes Your Dopamine! What Alcoh]] `1:50:52`
 
 ## Verwant
-[[Reward pathway]], [[Stress]], [[Relapse]], [[Dopamine fasting]], [[Pornography addiction]], [[Neuroadaptation]], [[Withdrawal]], [[Mindfulness]], [[Drug of choice]], [[Trauma]], [[Narrative identity]], [[Neuroplasticity]], [[Dopamine]], [[Acceptance]], [[Tolerance]]
+[[Sugar addiction]], [[Reward pathway]], [[Homeostasis]], [[Personal responsibility]], [[Self-binding]], [[Dopamine]], [[Exercise]], [[Pleasure-pain balance]], [[Mindfulness]], [[Neuroadaptation]], [[Neuroplasticity]], [[Tolerance]], [[Cue]], [[Acceptance]], [[Codependency]]

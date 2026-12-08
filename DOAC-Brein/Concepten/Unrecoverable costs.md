@@ -17,4 +17,4 @@ afleveringen: 1
 - Een veelgemaakte denkfout is hypotheekbetaling vergelijken met huur: eigendom kost veel meer dan de hypotheek door belasting, onderhoud, verbouwing en opportuniteitskosten. — [[0576 - Money Expert Buying A House Is A Mistake! Becoming Rich is Simple But You]] `40:18`
 
 ## Verwant
-[[Compound interest]], [[Home country bias]], [[Estate planning]], [[Cryptocurrency]], [[Inflation]], [[Behavioral finance]], [[Discount rate]], [[Tax planning]], [[Home maintenance]], [[Index fund]], [[Asset allocation]], [[Prenuptial agreement]], [[Life insurance]], [[Disability insurance]], [[Covered call ETF]]
+[[Estate planning]], [[Discount rate]], [[Tax planning]], [[Inflation]], [[Opportunity cost]], [[PERMA model]], [[Mental accounting]], [[Compound interest]], [[Life insurance]], [[Behavioral finance]], [[Cryptocurrency]], [[Leverage]], [[Asset allocation]], [[Disability insurance]], [[Technological revolutions]]

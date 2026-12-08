@@ -15,4 +15,4 @@ afleveringen: 1
 - Priestley: tot de jaren 70 maakte de koppeling van de dollar aan goud het drukken van geld lastiger; daarna blies geld drukken de waarde van activa zoals huizen op, waardoor ze buiten bereik kwamen en de financiële sector 20% van de economie werd. Technologie- en financiële 'industrial complexen' drijven volgens hem een wig door de samenleving. ⚠️ — [[0587 - Death of the Middle Class Billionaire vs Entrepreneur DEBATE - Daniel Pri]] `1:40:31`
 
 ## Verwant
-[[Compound interest]], [[Shareholder value]], [[Small business]], [[Baby bond]], [[Privilege]], [[Bargaining power]], [[Competition]], [[Innovation]], [[Minimum wage]], [[Ownership]], [[Engels' pause]], [[Human flourishing]], [[Ergodicity]], [[K-shaped economy]], [[Monopoly]]
+[[Baby bond]], [[Hiring]], [[Tax avoidance]], [[Automation]], [[Neoliberalism]], [[Minimum wage]], [[Universal basic income]], [[Shareholder value]], [[Bargaining power]], [[Middle class]], [[Personal agency]], [[Compound interest]], [[Competition]], [[Ergodicity]], [[Engels' pause]]

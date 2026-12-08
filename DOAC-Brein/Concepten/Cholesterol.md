@@ -47,4 +47,4 @@ afleveringen: 10
 - **Cholesterol-aanpak van een cliënt (voorbeeld)**: Meer vezels eten. → Forse stressreductie. → Controleer CRP en cholesterol (347 naar 223; CRP 2 naar 0,2). → Daarna via zijn medisch team een statine (naar 163). — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `1:10:46`
 
 ## Verwant
-[[Insulin resistance]], [[Sleep]], [[Longevity]], [[Ultra-processed food]], [[Inflammation]], [[Autophagy]], [[Mental health]], [[Mediterranean diet]], [[Protein]], [[Exercise]], [[Ketogenic diet]], [[Visceral fat]], [[Circadian rhythm]], [[Stress]], [[Loneliness]]
+[[Insulin resistance]], [[Sleep]], [[Longevity]], [[Ultra-processed food]], [[Inflammation]], [[Mental health]], [[Autophagy]], [[Visceral fat]], [[Exercise]], [[Protein]], [[Mediterranean diet]], [[Circadian rhythm]], [[Ketogenic diet]], [[Supplements]], [[Loneliness]]

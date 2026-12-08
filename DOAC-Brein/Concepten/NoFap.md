@@ -21,4 +21,4 @@ afleveringen: 1
 - Verbeten volhouden (white-knuckling) kan schadelijk zijn: bekkenspierspanning, pijn bij ejaculatie of erecties, en schaamte bij nachtelijke zaadlozing, die niet controleerbaar is. — [[0396 - The Big Porn Debate (3 Experts Debate) The Unseen Dangers Of Nofap, The A]] `1:33:32`
 
 ## Verwant
-[[Parenting]], [[Moral incongruence]], [[OnlyFans]], [[Supernormal stimulus]], [[Purpose]], [[Death grip syndrome]], [[Pornography addiction]], [[Parasocial relationship]], [[Desensitization]], [[Gaming addiction]], [[Social and emotional learning]], [[White-knuckling]], [[Body image]], [[Delayed gratification]], [[Dopamine]]
+[[Desensitization]], [[Kindling effect]], [[Emotional regulation]], [[Social media algorithm]], [[Sex education]], [[Variable reward]], [[Dopamine]], [[Celibacy]], [[Social and emotional learning]], [[Erectile dysfunction]], [[Shame cycle]], [[Parasocial relationship]], [[Body image]], [[Parenting]], [[Supernormal stimulus]]

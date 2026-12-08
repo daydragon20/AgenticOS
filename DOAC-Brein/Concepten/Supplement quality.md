@@ -17,4 +17,4 @@ afleveringen: 1
 - Gummies bevatten volgens een consumentenstudie vrijwel geen creatine; actieve stoffen zijn moeilijk in gummies te krijgen. NSF-certificering controleert vervuiling (bijv. lood) en inhoud. — [[0567 - Are You Aging Faster Than You Think The Peak Span Test You've Never Heard]] `1:24:22`
 
 ## Verwant
-[[Microplastics]], [[Omega-3]], [[Menopause]], [[Multivitamin]], [[Metabolic switch]], [[Creatine]], [[Fluid intelligence]], [[Peak span]], [[Inflammation]], [[Testosterone]], [[Insulin resistance]], [[Cognitive reserve]], [[Immune system]], [[Health span]], [[Epigenetic aging]]
+[[VO2 max]], [[Fluid intelligence]], [[Metabolic switching]], [[Health span]], [[Visceral fat]], [[Epigenetic aging]], [[Mitochondria]], [[Vitamin D]], [[Iron]], [[Intermittent fasting]], [[Omega-3]], [[Sedentary behavior]], [[Protein]], [[Creatine]], [[GLP-1 agonist]]

@@ -19,4 +19,4 @@ afleveringen: 1
 - **Zuurstoftraining**: Gebruik een zuurstofconcentrator die een zak vult met 95 procent O2. → Zet een masker op en fiets 3 minuten. → Sprint 30 seconden. → Herhaal tot 3 keer fietsen en 3 keer sprinten; totaal 10 minuten. → Ga daarna eventueel in een roodlichtbed (fotobiomodulatie). — [[0225 - The Man Who Predicts How Long You Have Left To Live (To The Nearest Month]] `1:14:57`
 
 ## Verwant
-[[Catecholamine]], [[Methylfolate]], [[Homocysteine]], [[Methylation]], [[Insulin resistance]], [[Superhuman protocol]], [[MTHFR]], [[Modifiable risk factor]], [[Hypoxia]], [[Grounding]], [[Mortality science]], [[Fasting]], [[Emotional regulation]], [[Triglycerides]], [[Comfort]]
+[[Emotional regulation]], [[Vitamin B12]], [[COMT]], [[Superhuman protocol]], [[Modifiable risk factor]], [[Breathwork]], [[Cold exposure]], [[Catecholamine]], [[Grounding]], [[ADHD]], [[Mortality science]], [[Cortisol]], [[Homocysteine]], [[Fasting]], [[Serotonin]]

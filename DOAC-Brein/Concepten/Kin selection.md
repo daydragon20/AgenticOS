@@ -14,4 +14,4 @@ afleveringen: 2
 - Een superintelligentie zal oorlog willen vermijden: fysica (minimum energy principle) en evolutiebiologie (kin selection, uitdijende kringen) wijzen op meer samenwerking en een voorkeur voor diversiteit, al legt dat beperkingen op onze levensstijl. ⚠️ — [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]] `39:01`
 
 ## Verwant
-[[Happiness]], [[Equality of outcome]], [[Overconfidence bias]], [[Theory of mind]], [[Assortative mating]], [[Free speech]], [[Humor]], [[Self-awareness]], [[Social connection]], [[Self-control]], [[Openness to experience]], [[Deontological ethics]], [[Birth order]], [[Inclusive fitness]], [[Adaptation vs exaptation]]
+[[Happiness]], [[Resilience]], [[Mismatch hypothesis]], [[Equality of outcome]], [[Social status]], [[Overconfidence bias]], [[Adaptation vs exaptation]], [[Creativity]], [[Social connection]], [[Masculinity]], [[Inclusive fitness]], [[Self-control]], [[Anti-fragility]], [[Parasitic mind]], [[Evolutionary psychology]]

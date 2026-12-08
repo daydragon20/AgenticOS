@@ -16,4 +16,4 @@ afleveringen: 1
 - Immersie plus gespreide herhaling is de beste leermethode; talen leer je in Rome in 90 dagen, niet op school. Een piekstaat slaat ervaringen op als 9/11 en niet als 8/11. — [[0546 - Tony Robbins No One Is Ready For What's Coming! Why The Next Decade Will]] `1:34:54`
 
 ## Verwant
-[[Compound interest]], [[Asymmetric risk-reward]], [[Hunger]], [[Meaning]], [[Ray Dalio]], [[Habituation]], [[Discipline]], [[Mission]], [[Significance]], [[Diversification]], [[Reskilling]], [[Fulfillment]], [[Strategy story state]], [[Leadership]], [[Journaling]]
+[[Hunger]], [[Microlearning]], [[Resilience]], [[Seasons of life]], [[Private equity]], [[Ray Dalio]], [[Hiring]], [[Learning]], [[Cold exposure]], [[Commitment]], [[Six human needs]], [[Significance]], [[Mission]], [[Creativity]], [[Strategy story state]]

@@ -15,4 +15,4 @@ afleveringen: 1
 - **Vraag je partner wekelijks 'wat kan ik volgend week doen zodat je je meer geliefd voelt?'** — Houdt verbinding en voorkomt aannames. — [[0337 - The Gottman Doctors Women Tend to Be More Unhappily Married, 96% Of Non-C]] `01:53:54`
 
 ## Verwant
-[[Love maps]], [[Attachment style]], [[Trust]], [[Loneliness]], [[Gender roles]], [[Physical touch]], [[Accepting influence]], [[Shared meaning]], [[Repair attempt]], [[Oxytocin]], [[Social epidemiology]], [[Flooding]], [[Compromise]], [[Active listening]], [[Commitment]]
+[[Perpetual problem]], [[Active listening]], [[Slaap]], [[Contempt]], [[Conflict management]], [[Stonewalling]], [[Commitment]], [[Loneliness]], [[Gender roles]], [[Turning toward]], [[Accepting influence]], [[Cortisol]], [[Oxytocin]], [[Shared meaning]], [[Bid for connection]]

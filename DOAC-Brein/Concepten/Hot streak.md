@@ -13,4 +13,4 @@ afleveringen: 1
 - Dashun Wang (Northwestern) vond in loopbanen van tienduizenden regisseurs, kunstenaars en wetenschappers dat hot streaks betrouwbaar worden voorafgegaan door een verkenningsfase met uiteenlopende stijlen, kleine teams en wisselen van team; daarna volgt verdieping en later opnieuw verkenning. — [[0381 - David Epstein 10,000 Hours Is A Lie! The Morning Habit That’s Secretly Ru]] `29:58`
 
 ## Verwant
-[[Zeigarnik effect]], [[Generation effect]], [[Constraints]], [[Match quality]], [[Task switching]], [[Grit]], [[Geluk]], [[Career development]], [[Transfer]], [[Openness to experience]], [[Prioritization]], [[Desirable difficulties]], [[Forecasting]], [[Product-market fit]], [[ADHD]]
+[[Desirable difficulties]], [[Relative age effect]], [[Trainability]], [[Hiring]], [[Deliberate practice]], [[Planning fallacy]], [[Automation]], [[Flow]], [[Psychological safety]], [[Constraints]], [[Lifelong learning]], [[ADHD]], [[Match quality]], [[Interleaving]], [[Creativity]]

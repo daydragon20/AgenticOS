@@ -14,4 +14,4 @@ afleveringen: 1
 - In de publieke ogen is er geen ruimte voor fouten omdat elke misstap tegen je wordt gebruikt; dat maakt je voorzichtig in het openbaar. — [[0570 - Ivanka Trump Her Dad Told Her He'd Run for President Two Weeks Before]] `1:19:54`
 
 ## Verwant
-[[Parenting]], [[Intentionality]], [[Trust]], [[Self-awareness]], [[Work-life balance]], [[Stoicism]], [[Authenticity]], [[Flow state]], [[Vocational training]], [[Therapy]], [[Being underestimated]], [[Food waste]], [[Signal and noise]], [[Resilience]], [[Negotiation]]
+[[Signal and noise]], [[Resilience]], [[Food waste]], [[Being underestimated]], [[Hiring]], [[Work-life balance]], [[Stoicism]], [[Flow state]], [[Entrepreneurship]], [[Self-awareness]], [[Vocational training]], [[Parenting]], [[Intentionality]], [[Agency]], [[Trust]]

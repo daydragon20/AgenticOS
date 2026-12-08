@@ -18,4 +18,4 @@ afleveringen: 2
 - Melkzuur en barnsteenzuur die de kankercel afscheidt, beschermen de tumor tegen chemo en bestraling. Als je glucose en glutamine tegelijk beperkt, valt dat schild weg en wordt de tumor gevoelig voor lage doses. ⚠️ — [[0598 - Cancer Researcher The Overlooked Research Cancer Patients Should Know]] `1:02:41`
 
 ## Verwant
-[[Reactive oxygen species]], [[Microplastics]], [[Glutamine]], [[Fasting]], [[Mitochondria]], [[Hyperbaric oxygen therapy]], [[Exercise]], [[Cancer]], [[Ketosis]], [[Metabolic therapy]], [[Somatic mutation theory]], [[Glucose ketone index]], [[Warburg effect]], [[Paradigm shift]], [[Caloric restriction]]
+[[Metabolic therapy]], [[Warburg effect]], [[Somatic mutation theory]], [[Exercise]], [[Mitochondria]], [[Fasting]], [[Ketosis]], [[Cancer]], [[Hyperbaric oxygen therapy]], [[Microplastics]], [[Glucose Ketone Index]], [[Glutamine]], [[Reactive oxygen species]], [[Paradigm shift]], [[Evolutionary mismatch]]

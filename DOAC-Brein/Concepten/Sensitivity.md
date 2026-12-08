@@ -14,4 +14,4 @@ afleveringen: 1
 - Gevoeligheid is een sterkte als ze met gevoeligheid wordt beantwoord; een gevoelig kind huilt meer, is moeilijker te troosten, kleeft, scheidt moeilijk, slaapt moeilijk alleen en is gevoelig voor geluid, geur en aanraking. — [[0446 - Child Attachment Expert Hidden Dangers Of Daycare, It Might Be Causing Fu]] `15:16`
 
 ## Verwant
-[[Parenting]], [[Hippocampus]], [[ACE]], [[Stimulant medication]], [[Performance pressure]], [[Self-awareness]], [[Divorce]], [[Primary attachment figure]], [[Attachment]], [[Sleep training]], [[Broken record technique]], [[Fight or flight]], [[Emotional regulation]], [[Trauma]], [[Amygdala]]
+[[Attachment]], [[Fight or flight]], [[Emotional regulation]], [[Fatherhood]], [[Broken record technique]], [[Sleep training]], [[Divorce]], [[ADHD]], [[Performance pressure]], [[Values]], [[Cortisol]], [[Parent guidance]], [[Primary attachment figure]], [[Stimulant medication]], [[ACE]]

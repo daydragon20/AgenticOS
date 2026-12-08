@@ -21,4 +21,4 @@ afleveringen: 1
 - Na de carrière werd alles wat hij wegdrukte zichtbaar: zonder cape begon hij zich af te vragen hoe hij met mensen omging en welk soort man hij wilde zijn; hij had alleen nog vragen, geen antwoorden. — [[0314 - Thierry Henry (EXCLUSIVE) I Cried Every Single Day, Dealing With Depressi]] `1:03:08`
 
 ## Verwant
-[[Parenting]], [[Leadership]], [[Self-awareness]], [[Vulnerability]], [[Mental health in men]], [[Attachment]], [[Emotional suppression]], [[Work-life balance]], [[Elite sport academy]], [[Empathy]], [[Therapy]], [[People pleasing]], [[Perfectionism]], [[Habit formation]], [[Masculinity]]
+[[Attachment]], [[Regret]], [[Emotional suppression]], [[Mental health in men]], [[Work-life balance]], [[Masculinity]], [[Familiarity bias]], [[Inner child]], [[Self-awareness]], [[Immigrant family pressure]], [[Vulnerability]], [[Parenting]], [[Elite sport academy]], [[Legacy]], [[Perfectionism]]

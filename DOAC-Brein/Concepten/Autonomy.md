@@ -73,4 +73,4 @@ afleveringen: 15
 - **Einddatum voor een startup of groot doel**: Schrijf bij de start op wat succes is (bijvoorbeeld inkomen). → Schrijf op hoeveel tijd je zonder inkomsten geeft voordat je het mislukt noemt. → Houd je aan die twee grenzen, ook als je 'nog een jaar' wilt. → Ga intussen wel op vrijdagavond uit met vrienden of ondernemers. — [[0440 - Behavioural Psychologist We're Not Having Enough Sex! Fat Makes You Attra]] `1:37:25`
 
 ## Verwant
-[[Loneliness]], [[Parenting]], [[Social comparison]], [[Purpose]], [[Relationships]], [[Social media]], [[Depression]], [[Resilience]], [[Happiness]], [[Meaning]], [[Self-awareness]], [[Childhood trauma]], [[Marriage]], [[Authenticity]], [[Emotional regulation]]
+[[Relationships]], [[Loneliness]], [[Social comparison]], [[Social media]], [[Parenting]], [[Purpose]], [[Depression]], [[Expectations]], [[Resilience]], [[Happiness]], [[Emotional regulation]], [[Marriage]], [[Childhood trauma]], [[Hedonic adaptation]], [[Entrepreneurship]]

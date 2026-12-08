@@ -15,4 +15,4 @@ afleveringen: 1
 - Jiang denkt dat de ramp voorkomen had kunnen worden als de VS in 1996 Israël tot vrede met de Arabische landen hadden gedwongen, in plaats van de Clean Break-strategie te volgen, maar dat het nu te laat is: de structurele krachten zijn al losgelaten. ⚠️ — [[0615 - Professor Jiang Three Predictions On the Collapse of the World Order]] `1:32:32`
 
 ## Verwant
-[[Parenting]], [[Surveillance]], [[Semiconductor]], [[Water scarcity]], [[Insurance]], [[Meritocracy]], [[Faith]], [[Trauma]], [[Bronze Age collapse]], [[Geopolitics]], [[Supply chain]], [[Artificial intelligence]], [[Hegemony]], [[Choke point]], [[Power and empathy]]
+[[Hegemony]], [[Game theory]], [[Pax Americana]], [[Choke point]], [[Geopolitics]], [[Migration]], [[Specialisation]], [[Supply chain]], [[Power and empathy]], [[Artificial intelligence]], [[Water scarcity]], [[Demographics]], [[Faith]], [[Parenting]], [[Trauma]]

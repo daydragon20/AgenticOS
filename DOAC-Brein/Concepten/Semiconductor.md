@@ -18,4 +18,4 @@ afleveringen: 2
 - Het is volgens Jiang in het strategische belang van de VS om de spanning tussen China en Japan op te voeren, omdat de Taiwanese chipindustrie dan naar de VS verhuist (TSMC bouwt volgens hem een fabriek in Arizona). ⚠️ — [[0615 - Professor Jiang Three Predictions On the Collapse of the World Order]] `1:19:57`
 
 ## Verwant
-[[Artificial intelligence]], [[Energy and GDP]], [[Mutually assured destruction]], [[Fertilizer]], [[Cooperation and competition]], [[Liquefied natural gas]], [[Samson doctrine]], [[Capitalism]], [[Universal basic income]], [[Inequality]], [[Self-sufficiency]], [[Jevons paradox]], [[Bitcoin]], [[Seneca cliff]], [[Decapitation strike]]
+[[Artificial intelligence]], [[Biosphere]], [[Helium]], [[Bitcoin]], [[Mutually assured destruction]], [[Universal basic income]], [[Famine]], [[Samson doctrine]], [[Boom and bust cycle]], [[Self-sufficiency]], [[Narcissistic personality disorder]], [[Strait of Hormuz]], [[Seneca cliff]], [[Inequality]], [[Cooperation and competition]]

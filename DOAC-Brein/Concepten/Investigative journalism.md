@@ -18,4 +18,4 @@ afleveringen: 1
 - Bronnen die 80 of 90 zijn kijken naar hun nalatenschap; ze vertrouwen een journalist hun verhaal toe op de openbare record, soms met 'off the record' stukken die ze respecteert. — [[0350 - Nuclear War Expert 72 Minutes To Wipe Out 60% Of Humans, In The Hands Of]] `1:52:02`
 
 ## Verwant
-[[Disarmament]], [[Mutually assured destruction]], [[Artificial intelligence]], [[Nuclear war]], [[Continuity of government]], [[Military-industrial complex]], [[Conspiracy theory]], [[Empathy]], [[Electromagnetic pulse]], [[Nuclear winter]], [[Strategic deception]], [[Sole presidential authority]], [[Nuclear deterrence]], [[Missile defense]], [[Nuclear triad]]
+[[Strategic deception]], [[Sole presidential authority]], [[Electromagnetic pulse]], [[Nuclear war]], [[Nuclear triad]], [[Military-industrial complex]], [[Missile defense]], [[Mad king logic]], [[Disarmament]], [[Mutually assured destruction]], [[Trust vs suspicion]], [[Artificial intelligence]], [[Conspiracy theory]], [[Nuclear deterrence]], [[Nuclear winter]]

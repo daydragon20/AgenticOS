@@ -19,4 +19,4 @@ afleveringen: 1
 - **Box breathing**: Adem in voor vier tellen. → Houd vier tellen vast. → Adem vier tellen uit. → Herhaal; combineer eventueel met visualisatie van het verloop. — [[0506 - Former CIA Spies The CIA Tried To Ban This Story! We're Leaving The US by]] `1:32:51`
 
 ## Verwant
-[[Risk assessment]], [[Living in the present]], [[Compartmentalization]], [[Need to know]], [[Double agent]], [[Head trash]], [[Trust]], [[Stress management]], [[Nationalism]], [[Ownership]], [[Rationalization]], [[Elicitation]], [[Espionage]], [[Counterintelligence]], [[Hiring]]
+[[Counterintelligence]], [[Compartmentalization]], [[Risk assessment]], [[Living in the present]], [[Hiring]], [[Cell model]], [[Geopolitics]], [[Counter-elicitation]], [[Double agent]], [[Nationalism]], [[Surveillance detection]], [[Political polarization]], [[Head trash]], [[Need to know]], [[Gridlock]]

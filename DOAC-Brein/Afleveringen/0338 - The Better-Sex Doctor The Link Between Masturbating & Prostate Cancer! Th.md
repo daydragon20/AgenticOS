@@ -23,7 +23,7 @@ concepten:
   - "[[Masturbation]]"
   - "[[Pornography]]"
   - "[[Dopamine]]"
-  - "[[Endocrine disruptors]]"
+  - "[[Endocrine disruptor]]"
   - "[[Sperm count]]"
   - "[[Trauma]]"
   - "[[Mindfulness]]"
@@ -66,7 +66,7 @@ Seksuele gezondheid is gezondheid: de meeste mensen weten niet wat normaal is om
 - Slaap onder 5-6 uur verlaagt testosteron met minstens 10-15%; testosteron is 's ochtends het hoogst en wordt 's nachts aangevuld. `32:39` — [[Sleep]], [[Testosterone]]
 - Krachttraining van grote spiergroepen (benen) verhoogt testosteron het meest; extreme duurinspanning (Ironman, marathons) verhoogt cortisol en kan testosteron verlagen. Matig cardio is wel goed. `33:10` — [[Testosterone]], [[Cortisol]]
 - Voeding: mediterraan dieet met groenten, fruit, noten en zaden, weinig bewerkt en suiker. Je hebt gezonde vetten nodig omdat testosteron uit cholesterol wordt gemaakt; te vetarm verlaagt het. `34:14` — [[Testosterone]], [[Voeding]]
-- Testosteron en zaadkwaliteit dalen volgens onderzoek; mogelijke oorzaken zijn zittend leven, metabole ziekten, microplastics en hormoonverstorende stoffen (correlationeel, niet bewezen causaal). `35:17` ⚠️ *betwist* — [[Endocrine disruptors]], [[Sperm count]]
+- Testosteron en zaadkwaliteit dalen volgens onderzoek; mogelijke oorzaken zijn zittend leven, metabole ziekten, microplastics en hormoonverstorende stoffen (correlationeel, niet bewezen causaal). `35:17` ⚠️ *betwist* — [[Endocrine disruptor]], [[Sperm count]]
 - Gemiddelde spermatelling is in 50 jaar bijna 50% gedaald; nog net boven vruchtbaarheidsgrens (ongeveer 50 miljoen bij vaders). `38:22` — [[Sperm count]]
 - Ongeveer de helft van onvruchtbaarheid komt van de vrouw, de helft van de man; leeftijd van de vrouw is een grote factor. `40:26` — [[Sperm count]]
 - Semenvolume hangt vooral af van de tijd sinds de laatste ejaculatie; hydratie helpt ook. Ejaculatiekracht daalt met de leeftijd door zwakkere bekkenbodemspieren (30-60 cm bij jongeren, 15-30 cm na 50). `42:00` — [[Pelvic floor]]
@@ -113,7 +113,7 @@ Seksuele gezondheid is gezondheid: de meeste mensen weten niet wat normaal is om
 - **Slaap voldoende.** — Minder slaap verlaagt testosteron met 10-15% of meer. **Hoe:** Meer dan 5-6 uur en goede kwaliteit. `32:39` — [[Sleep]], [[Testosterone]]
 - **Doe krachttraining voor de grote spiergroepen (benen) en beperk extreme duurtraining.** — Verhoogt testosteron; extreme duur verhoogt cortisol. **Hoe:** Weerstandstraining; matig cardio. *(voor: Mannen met laag testosteron of laag libido.)* `33:10` — [[Testosterone]], [[Cortisol]]
 - **Eet mediterraan met gezonde vetten en vermijd bewerkt voedsel en suiker.** — Testosteron wordt uit cholesterol gemaakt; te vetarm verlaagt het. **Hoe:** Groenten, fruit, noten, zaden, olijfolie-achtige vetten. `34:45` — [[Testosterone]], [[Voeding]]
-- **Beperk plastic en hoogverhitting in plastic.** — Vermindert blootstelling aan hormoonverstorende stoffen (waarschijnlijk additief). **Hoe:** Drink niet uit plastic flessen; warm eten in glas. `36:18` — [[Endocrine disruptors]], [[Sperm count]]
+- **Beperk plastic en hoogverhitting in plastic.** — Vermindert blootstelling aan hormoonverstorende stoffen (waarschijnlijk additief). **Hoe:** Drink niet uit plastic flessen; warm eten in glas. `36:18` — [[Endocrine disruptor]], [[Sperm count]]
 - **Houd telefoon uit de broekzak bij je geslachtsdelen en laptop van je schoot als je kinderen wilt.** — Warmte schaadt zaadproductie. **Hoe:** Telefoon in achter- of borstzak; vermijd sauna's en hot tubs als je vruchtbaarheidsproblemen hebt. *(voor: Mannen die kinderen proberen te krijgen of vruchtbaarheidsproblemen hebben.)* `46:08` — [[Sperm count]]
 - **Doe bekkenbodemoefeningen correct: spannen en ontspannen.** — Versterkt bekkenbodem en ejaculatiekracht; vergeet je te ontspannen, dan doe je jezelf pijn. **Hoe:** Knijp 5 seconden, ontspan 5 seconden. Begin liggend, daarna zittend, dan staand. Voel het door te stoppen met plassen, je penis zonder aanraken op te tillen of een wind op te houden. *(niet voor: Mensen met pijn of een gespannen bekkenbodem zonder begeleiding.)* `01:30:30` — [[Pelvic floor]]
 - **Ga naar een bekkenbodemfysiotherapeut bij klachten.** — Het kan te zwak of te gespannen zijn; een professional beoordeelt dat. **Hoe:** Laat de bekkenbodem onderzoeken (rectaal onderzoek bij mannen) bij lekkage, pijn bij seks, vaak plassen, rug- of heuppijn. `01:32:34` — [[Pelvic floor]]
@@ -241,7 +241,7 @@ Seksuele gezondheid is gezondheid: de meeste mensen weten niet wat normaal is om
 > Sexual health is health.
 
 ## Concepten
-[[Pelvic floor]], [[Erectile dysfunction]], [[Testosterone]], [[Cortisol]], [[Responsive desire]], [[Spontaneous desire]], [[Sexual communication]], [[Clitoris]], [[Orgasm]], [[Refractory period]], [[Post-nut clarity]], [[Masturbation]], [[Pornography]], [[Dopamine]], [[Endocrine disruptors]], [[Sperm count]], [[Trauma]], [[Mindfulness]], [[Lubricant]], [[Foreplay]], [[Sleep]], [[Stress]], [[Sex therapy]], [[Sex education]], [[Penile health]], [[Squirting]]
+[[Pelvic floor]], [[Erectile dysfunction]], [[Testosterone]], [[Cortisol]], [[Responsive desire]], [[Spontaneous desire]], [[Sexual communication]], [[Clitoris]], [[Orgasm]], [[Refractory period]], [[Post-nut clarity]], [[Masturbation]], [[Pornography]], [[Dopamine]], [[Endocrine disruptor]], [[Sperm count]], [[Trauma]], [[Mindfulness]], [[Lubricant]], [[Foreplay]], [[Sleep]], [[Stress]], [[Sex therapy]], [[Sex education]], [[Penile health]], [[Squirting]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Slaap als eerste prioriteit]] *(22 afl.)*

@@ -14,4 +14,4 @@ afleveringen: 1
 - Mensen koelen met zweet over het hele lichaam (ongeveer 10x de dichtheid van eccriene klieren van chimpansees, zonder vacht), waardoor we in de hitte kunnen doorjagen terwijl prooidieren oververhit raken. — [[0320 - World's No. 1 Exercise Professor Our Comfortable Lives Are Causing Cancer]] `21:38`
 
 ## Verwant
-[[Chronic stress]], [[Osteoporosis]], [[Hygiene hypothesis]], [[Sedentary behaviour]], [[Puberty]], [[Starvation response]], [[Physical activity]], [[Bone density]], [[Myopia]], [[Sleep apnea]], [[Insulin resistance]], [[Energy balance]], [[Allergy]], [[Dieting]], [[Paleo fantasy]]
+[[Microbiome]], [[Chronic stress]], [[Physical activity]], [[Prevention]], [[Body fat]], [[Evolutionary mismatch]], [[Paleo fantasy]], [[Osteoporosis]], [[Energy balance]], [[Autoimmune disease]], [[Visceral fat]], [[Back pain]], [[Nasal breathing]], [[Cortisol]], [[Intermittent fasting]]

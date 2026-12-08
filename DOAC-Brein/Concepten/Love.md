@@ -73,4 +73,4 @@ afleveringen: 15
 - Liefde is volgens hem datgene waarvoor je bereid bent te sterven; voor hem is dat zijn gezin. — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]] `1:37:37`
 
 ## Verwant
-[[Parenting]], [[Addiction]], [[Resilience]], [[Purpose]], [[Social media]], [[Mental health]], [[Emotional regulation]], [[Childhood trauma]], [[Trauma]], [[Entrepreneurship]], [[Communication]], [[Identity]], [[Marriage]], [[Mindfulness]], [[Ego]]
+[[Parenting]], [[Addiction]], [[Resilience]], [[Mental health]], [[Social media]], [[Purpose]], [[Emotional regulation]], [[Childhood trauma]], [[Entrepreneurship]], [[Trauma]], [[Communication]], [[Identity]], [[Marriage]], [[Mindfulness]], [[Ego]]

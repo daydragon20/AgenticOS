@@ -28,4 +28,4 @@ afleveringen: 3
 - **El Capitan: progressieve opbouw naar free solo**: Eerst gewoon proberen omhoog te komen → Daarna sneller omhoog → Daarna met alleen handen en voeten maar nog met bescherming → Over vele seizoenen ongeveer 60 keer verschillende routes klimmen → Pas dan denken aan free solo — [[0556 - Greatest Climber Alive The Climb That Should Never Have Been Attempted]] `20:15`
 
 ## Verwant
-[[Social media]], [[Resilience]], [[Addiction]], [[Risk management]], [[PTSD]], [[Emotional suppression]], [[Burnout]], [[Distraction]], [[Comfort zone]], [[Avoidance]], [[Fight or flight]], [[Cancel culture]], [[Trauma]], [[Anxiety]], [[Algorithm]]
+[[Resilience]], [[Social media]], [[Addiction]], [[Risk management]], [[Fight or flight]], [[PTSD]], [[Relationships]], [[Emotional suppression]], [[Exercise]], [[Entrepreneurship]], [[Social support]], [[Shame]], [[Burnout]], [[Depression]], [[Anxiety]]

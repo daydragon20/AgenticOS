@@ -10,7 +10,7 @@ themas:
   - "[[Geluk & welzijn]]"
 concepten:
   - "[[Addiction]]"
-  - "[[Alcoholism]]"
+  - "[[Alcohol]]"
   - "[[Recovery]]"
   - "[[Willingness]]"
   - "[[Rock bottom]]"
@@ -23,13 +23,13 @@ concepten:
   - "[[Work-life balance]]"
   - "[[Obsession]]"
   - "[[Intuition]]"
-  - "[[Habits]]"
+  - "[[Habit]]"
   - "[[Plant-based diet]]"
   - "[[Endurance sport]]"
   - "[[Burnout]]"
   - "[[Sustainability]]"
   - "[[Self-worth]]"
-  - "[[Partnership]]"
+  - "[[Partnerships]]"
   - "[[Mortality]]"
 status: samengevat
 ---
@@ -50,8 +50,8 @@ Rich vertelt hoe hij van een alcoholverslaafde, gepeste jongen en advocaat een v
 - Het is een binnenwerk: je moet de oorsprong van je ongemakken en triggers begrijpen, ze confronteren en erdoorheen werken om los te komen van de gedragsmatige afleiding. `11:26` — [[Addiction]], [[Intuition]]
 - Als je niet in stilte met je gedachten kunt zijn, leef je geen bewust, onderzocht leven. Constante afleiding berooft je van verveling en rumineren, wat juist de bron van creativiteit is. `13:34` — [[Boredom]], [[Digital addiction]]
 - Sociale media geven de illusie van verbinding terwijl je thuis zit; echte menselijkheid vraagt fysieke aanwezigheid, en een zoomgesprek voelt transactioneel. `14:35` — [[Digital addiction]]
-- Alcohol maakte hem sociaal functioneel, maar de kwaliteit van zijn leven en zijn waarden verslechterden. Hij was jarenlang functioneel alcoholist, verborg drankjes en lege flessen en kwam eenzaam en vervreemd van zijn familie terecht. `17:09` — [[Alcoholism]], [[Addiction]]
-- Zijn bodem kwam met een mislukt huwelijk dat op de huwelijksreis eindigde, na twee DUI's. Hij dronk nog ongeveer zes maanden door voor hij besloot verantwoordelijkheid te nemen. `19:44` — [[Rock bottom]], [[Alcoholism]]
+- Alcohol maakte hem sociaal functioneel, maar de kwaliteit van zijn leven en zijn waarden verslechterden. Hij was jarenlang functioneel alcoholist, verborg drankjes en lege flessen en kwam eenzaam en vervreemd van zijn familie terecht. `17:09` — [[Alcohol]], [[Addiction]]
+- Zijn bodem kwam met een mislukt huwelijk dat op de huwelijksreis eindigde, na twee DUI's. Hij dronk nog ongeveer zes maanden door voor hij besloot verantwoordelijkheid te nemen. `19:44` — [[Rock bottom]], [[Alcohol]]
 - Zijn ouders besloten na raad van Al-Anon en een therapeut het contact te verbreken tot hij klaar was voor herstel. Dat voelde als 'je bent een mislukking en onbeminnelijk', maar werkte als katalysator omdat de zachte aanpak niet werkte. `22:21` — [[Boundaries]], [[Rock bottom]], [[Codependency]]
 - Bereidheid tot herstel is zelfgegenereerd en niet van buitenaf in te blazen. Mensen die nuchter blijven, doen dat voor zichzelf als eerste prioriteit; wie het voor partner, kinderen of baas doet, houdt het zelden lang vol. `24:24` — [[Willingness]], [[Recovery]]
 - Verslaving is een progressieve ziekte: de lift gaat alleen omlaag. De wil tot verandering ontstaat pas als de pijn van het verslaafd zijn groter wordt dan de angst voor verandering. `26:30` — [[Addiction]], [[Willingness]], [[Rock bottom]]
@@ -62,28 +62,28 @@ Rich vertelt hoe hij van een alcoholverslaafde, gepeste jongen en advocaat een v
 - Na de rehab (op 31) besteedde hij tien jaar aan het herstellen van vertrouwen en relaties en probeerde hij de advocaat te worden die zijn ouders en de maatschappij wilden. Hij miste het innerlijke werk en schaamde zich nog te veel voor zijn verleden. `38:29` — [[Recovery]], [[Self-worth]]
 - Een goede startvraag voor wie leeft volgens verwachtingen van anderen: wie ben je, heb je dit pad zelf gekozen of word je gedreven door externe druk of onbewuste triggers uit je opvoeding? `41:03` — [[Intuition]], [[Self-worth]]
 - Het gaat niet om ontslag nemen; een onderzocht leven draait om begrijpen waarom je de beslissingen neemt die je neemt. Therapie, meditatie of andere methoden kunnen helpen; er is geen enkele route. `42:06` — [[Intuition]]
-- Stap voor stap het kind in jezelf terugvinden helpt: wat deed je graag op je achtste dat je niet meer doet, en waarom niet? Weer ruimte maken voor die dingen kan binnen een gewoon leven. `43:09` — [[Intuition]], [[Habits]]
+- Stap voor stap het kind in jezelf terugvinden helpt: wat deed je graag op je achtste dat je niet meer doet, en waarom niet? Weer ruimte maken voor die dingen kan binnen een gewoon leven. `43:09` — [[Intuition]], [[Habit]]
 - Vraag jezelf echt hoe je je voelt, los van wat anderen vinden, en blijf doorvragen tot het ongemakkelijk wordt; daar zit de waarheid. Het antwoord 'goed' is meestal te oppervlakkig. `43:39` — [[Intuition]]
-- Wie zich gevangen voelt in zijn leven (kinderen, huis, werk) mag trots zijn op wat hij opgebouwd heeft. Je hoeft het niet weg te gooien: door kleine dingen terug te laten komen die vreugde geven, ontstaan mogelijkheden en kan je leven over vijf jaar onherkenbaar zijn. `45:14` — [[Habits]], [[Intuition]]
-- We overschatten wat we in een jaar kunnen en onderschatten wat we in een decennium kunnen. Kleine, vreugdevolle gewoontes die tien jaar lang worden volgehouden, veranderen je leven gegarandeerd. `47:20` — [[Habits]]
-- Op zijn 40e was hij 50 pond (ongeveer 23 kilo) aangekomen en kon hij een trap niet oplopen zonder buiten adem te raken, met druk op de borst en hartziekten in de familie. Dat brak zijn ontkenning en herinnerde hem aan het moment van willingness bij rehab. `49:23` — [[Willingness]], [[Habits]]
+- Wie zich gevangen voelt in zijn leven (kinderen, huis, werk) mag trots zijn op wat hij opgebouwd heeft. Je hoeft het niet weg te gooien: door kleine dingen terug te laten komen die vreugde geven, ontstaan mogelijkheden en kan je leven over vijf jaar onherkenbaar zijn. `45:14` — [[Habit]], [[Intuition]]
+- We overschatten wat we in een jaar kunnen en onderschatten wat we in een decennium kunnen. Kleine, vreugdevolle gewoontes die tien jaar lang worden volgehouden, veranderen je leven gegarandeerd. `47:20` — [[Habit]]
+- Op zijn 40e was hij 50 pond (ongeveer 23 kilo) aangekomen en kon hij een trap niet oplopen zonder buiten adem te raken, met druk op de borst en hartziekten in de familie. Dat brak zijn ontkenning en herinnerde hem aan het moment van willingness bij rehab. `49:23` — [[Willingness]], [[Habit]]
 - Vage voornemens (beter eten, af en toe sporten) werken niet; hij had een directe, moeilijke, gestructureerde actie nodig die de ervaring van een behandelcentrum nabootst en zijn comfortzone doorbreekt. `50:57` — [[Comfort zone]], [[Willingness]]
 - Bedrijven en mensen moeten soms zelf een crisis organiseren ('stage a crisis') om te veranderen, bijvoorbeeld door duidelijk te maken waar het heen gaat als je niets doet, en door onaangename waarheden niet langer onder het tapijt te vegen. `52:00` — [[Rock bottom]], [[Willingness]]
 - Als je niet in lijn met je waarden leeft, 'klopt het universum' eerst zacht en steeds harder; hoeveel pijn moet je tolereren voordat je koerst corrigeert? Verandering is op elk moment mogelijk, we hoeven niet te lijden. `54:03` — [[Willingness]], [[Rock bottom]]
 - Veranderen is moeilijk omdat we onze comfortzone niet willen verlaten; anders zou er geen zelfhulpindustrie bestaan. Pas als de pijn groot genoeg is, zijn we bereid door de angst voor het onbekende te gaan. `55:06` — [[Comfort zone]], [[Willingness]]
 - Steven's discipline-vergelijking: hoe belangrijk je het doel vindt plus het plezier in het proces, minus de psychologische kosten. Rich vult aan dat discipline alleen niet volstaat als emotionele wonden (zelfwaarde, trauma) je blokkeren. `57:39` — [[Discipline]], [[Self-worth]]
-- Je kunt al een 'DJ' zijn zonder externe validatie: als iets vreugde geeft en in je leven past, hoeft het niet ook succes of erkenning op te leveren. `59:12` — [[Intuition]], [[Habits]]
+- Je kunt al een 'DJ' zijn zonder externe validatie: als iets vreugde geeft en in je leven past, hoeft het niet ook succes of erkenning op te leveren. `59:12` — [[Intuition]], [[Habit]]
 - Discipline kan je ver brengen, maar het hart (wat je beweegt) bepaalt hoe ver. Wie denkt het niet waard te zijn of wordt gedreven door trauma, blokkeert zichzelf ondanks alle discipline. `1:01:46` — [[Discipline]], [[Self-worth]]
 - Een zevendaagse sapkuur gaf hem een onverwachte boost aan energie en mentale scherpte. Hij gebruikte hem niet als detox maar om het moeilijke, ongemakkelijke gevoel van afkicken in rehab te herscheppen. `1:03:17` ⚠️ *betwist* — [[Comfort zone]], [[Plant-based diet]]
 - Na het uitproberen van meerdere diëten werd volledig plantaardig eten, al 16 jaar, wat voor hem werkte: het gaf vitaliteit en zin om te bewegen. Hij zegt uitdrukkelijk niet dat iedereen dat moet doen. `1:04:19` — [[Plant-based diet]]
-- Hij begon met hardlopen en zwemmen om zich goed te voelen en af te vallen, en na een half jaar liep hij spontaan bijna een marathon (24 mijl). Dat opende de vraag wat zijn potentieel was. `1:05:50` — [[Endurance sport]], [[Habits]]
+- Hij begon met hardlopen en zwemmen om zich goed te voelen en af te vallen, en na een half jaar liep hij spontaan bijna een marathon (24 mijl). Dat opende de vraag wat zijn potentieel was. `1:05:50` — [[Endurance sport]], [[Habit]]
 - David Goggins' verhaal over de Ultraman-race inspireerde hem: omdat Goggins geen traditionele triatleet was, geloofde Rich dat hij het ook kon. `1:07:22` — [[Endurance sport]]
 - Je groeit niet zonder je comfortzone te verlaten, op elk gebied. Ironisch genoeg maakt het opzoeken van moeilijke situaties (niet te zwaar) ons gelukkiger omdat het zelfvertrouwen, verbondenheid en levendigheid geeft. `1:08:26` — [[Comfort zone]], [[Endurance sport]]
 - De populariteit van 100-milewedstrijden, marathons, Spartan Races en ijsbaden laat zien dat mensen behoefte hebben aan hard werk; we hebben in het moderne leven weinig natuurlijke uitdagingen en moeten ze zelf zoeken. `1:10:00` — [[Comfort zone]], [[Endurance sport]]
 - Endurance sport leert je lijden, pijn beheersen en alleen zijn met je adem en je gedachten. Het is een sjabloon voor zelfontdekking, geen doel op zich. `1:13:06` — [[Endurance sport]], [[Intuition]]
 - Wie een bron van vreugde koestert en luistert naar subtiele signalen, kan terechtkomen op een plek die je niet kunt voorspellen. Rich noemt dat verbinding met het hart, buiten het verstand om. `1:14:38` — [[Intuition]]
-- Het loslaten van zijn advocatenpraktijk duurde jaren; je kunt moeilijk iets nieuws beginnen terwijl je het oude vasthoudt. Hij deed de podcast jaren zonder inkomsten en kwam bijna zijn huis kwijt en liet auto's terugnemen. `1:17:15` — [[Intuition]], [[Partnership]]
-- Zijn vrouw Julie bleef geloven in zijn pad toen hij wilde terugkeren naar een advocatenbaan en zei dat spullen komen en gaan. Iemand die jouw potentieel ziet en dat in zijn gedachten voor je vasthoudt, kan doorslaggevend zijn. `1:18:47` — [[Partnership]], [[Self-worth]]
+- Het loslaten van zijn advocatenpraktijk duurde jaren; je kunt moeilijk iets nieuws beginnen terwijl je het oude vasthoudt. Hij deed de podcast jaren zonder inkomsten en kwam bijna zijn huis kwijt en liet auto's terugnemen. `1:17:15` — [[Intuition]], [[Partnerships]]
+- Zijn vrouw Julie bleef geloven in zijn pad toen hij wilde terugkeren naar een advocatenbaan en zei dat spullen komen en gaan. Iemand die jouw potentieel ziet en dat in zijn gedachten voor je vasthoudt, kan doorslaggevend zijn. `1:18:47` — [[Partnerships]], [[Self-worth]]
 - Wie door de brand gaat (verlies, pijn, tegenslag), heeft daarna authentieker iets te delen; 'je kunt geen feniks zijn als je niet eerst in de vlammen brandt'. `1:24:00` — [[Recovery]], [[Self-worth]]
 - Rich's volgende uitdaging: loslaten van streven en vechten en leren vanuit vreugde en flow te creëren. Hij gelooft dat succes niet per se door pijn verdiend hoeft te worden, maar weet nog niet of dat waar is. `1:26:37` — [[Obsession]], [[Burnout]]
 - Hij kwam een paar keer dicht bij burn-out door perfectionisme en alles zelf doen, en loste dat op door getalenteerde mensen in te zetten. `1:30:17` — [[Burnout]], [[Delegation]]
@@ -93,13 +93,13 @@ Rich vertelt hoe hij van een alcoholverslaafde, gepeste jongen en advocaat een v
 ## Concreet advies
 - **Maak met een partner of vriend een expliciete, eerlijke 'crisis' van een probleem dat je al lang negeert.** — Mensen vermijden ongemak en uitstellen groeit; een gepresenteerde toekomst zonder verandering maakt het ongemak nu groot genoeg. **Hoe:** Zeg duidelijk wat het kost als er niets verandert, bijvoorbeeld 'als we dit niet oplossen, moet ik de relatie beëindigen', in plaats van het onder het tapijt te vegen. `52:32` — [[Rock bottom]], [[Willingness]]
 - **Vraag jezelf regelmatig 'Hoe voel ik me echt?' en blijf doorvragen tot het ongemakkelijk wordt.** — Dit is je interne kompas bij grote beslissingen zoals stoppen met iets. **Hoe:** Laat het antwoord 'goed' niet staan; peel de lagen af, los van wat ouders, collega's of de maatschappij van je vinden. `43:39` — [[Intuition]]
-- **Herstel een activiteit die je als kind graag deed.** — Het voedt vreugde en geeft subtiele signalen over waar je naartoe wilt. **Hoe:** Vraag jezelf wat je op je achtste graag deed (muziek, voetbal, tekenen) en bouw het in kleine hoeveelheden weer in je leven in, zonder je huidige leven te ontwrichten. `43:09` — [[Habits]], [[Intuition]]
-- **Bouw kleine, vreugdevolle gewoontes in en houd ze tien jaar vol.** — We onderschatten wat we in een decennium kunnen; kleine stappen cumuleren tot een onherkenbaar ander leven. **Hoe:** Micro-doses die je leven niet verstoren; geef ruimte voor de dingen die plezier, vervulling of doel geven. `47:20` — [[Habits]]
+- **Herstel een activiteit die je als kind graag deed.** — Het voedt vreugde en geeft subtiele signalen over waar je naartoe wilt. **Hoe:** Vraag jezelf wat je op je achtste graag deed (muziek, voetbal, tekenen) en bouw het in kleine hoeveelheden weer in je leven in, zonder je huidige leven te ontwrichten. `43:09` — [[Habit]], [[Intuition]]
+- **Bouw kleine, vreugdevolle gewoontes in en houd ze tien jaar vol.** — We onderschatten wat we in een decennium kunnen; kleine stappen cumuleren tot een onherkenbaar ander leven. **Hoe:** Micro-doses die je leven niet verstoren; geef ruimte voor de dingen die plezier, vervulling of doel geven. `47:20` — [[Habit]]
 - **Beschermd je verveling en stilte en zet grenzen om afleiding.** — Verveling en rumineren zijn de brandstof van creativiteit; wie ze mist, levert minder goed werk. **Hoe:** Plan tijd zonder telefoon, laat je gedachten rondzwerven en beperk sociale media. `13:34` — [[Boredom]], [[Digital addiction]]
 - **Zoek bewust ongemak op om te groeien.** — Succes of falen leert je wie je bent; je voelt zelfvertrouwen, verbondenheid en levendigheid. **Hoe:** Kies een uitdaging die moeilijk genoeg is om je te testen maar niet zo zwaar dat ze je leven omver gooit: een marathon, een Spartan Race, ijsbaden, een cursus. *(niet voor: Situaties die echt gevaarlijk zijn.)* `1:08:57` — [[Comfort zone]], [[Endurance sport]]
 - **Pak bij een noodzakelijke levensverandering iets moeilijks en structureels aan dat je comfortzone doorbreekt.** — Vage voornemens werken niet; een duidelijke, immediate actie breekt de ontkenning. **Hoe:** Hij deed een zevendaagse sapkuur om de afkickervaring na te bootsen en nam daarna stap voor stap voeding en beweging op. *(niet voor: Geen medisch advies; sapkuren zijn niet voor iedereen geschikt.)* `50:57` — [[Willingness]], [[Comfort zone]]
 - **Probeer verschillende voedingspatronen tot er eentje is waar je je energiek bij voelt.** — Wat voor hem werkte hoeft niet voor jou te werken. **Hoe:** Rich ging volledig plantaardig; zijn belangrijkste signaal was vitaliteit en zin om te bewegen. `1:04:19` — [[Plant-based diet]]
-- **Begin met beweging die vreugde geeft, zoals hardlopen of zwemmen, zonder prestatiedoel.** — Het geeft mentale ruimte en resultaten komen vanzelf. **Hoe:** Pak oude hobby's op, gewoon om je goed te voelen. `1:05:20` — [[Endurance sport]], [[Habits]]
+- **Begin met beweging die vreugde geeft, zoals hardlopen of zwemmen, zonder prestatiedoel.** — Het geeft mentale ruimte en resultaten komen vanzelf. **Hoe:** Pak oude hobby's op, gewoon om je goed te voelen. `1:05:20` — [[Endurance sport]], [[Habit]]
 - **Behandel een geliefde met verslaving vanuit neutraliteit en met een duidelijke grens.** — Willingness kan niet van buitenaf worden afgedwongen, en emotionele reacties verslechteren de relatie. **Hoe:** Zeg 'ik hou van je en ben er als je klaar bent voor hulp' en faciliteer geen excuses; scheid de persoon van de ziekte om compassie te houden. *(niet voor: Geen vervanging voor professionele hulp bij acuut gevaar.)* `26:30` — [[Boundaries]], [[Codependency]], [[Addiction]]
 - **Stel balans in op jaarniveau, niet per dag, en onderhoud je 'emmers'.** — Het geeft ruimte voor buitengewone prestaties zonder je leven te verwoesten. **Hoe:** Duik tijdelijk diep in een project maar zorg dat familie, relatie en vriendschappen niet te lang verwaarloosd raken. `32:46` — [[Work-life balance]], [[Obsession]]
 - **Laat taken los en delegeer aan getalenteerde mensen.** — Perfectionisme en alles zelf doen leidt tot burn-out. **Hoe:** Stel een team samen dat het werk overneemt dat je zelf deed. `1:30:17` — [[Burnout]], [[Delegation]]
@@ -178,7 +178,7 @@ Rich vertelt hoe hij van een alcoholverslaafde, gepeste jongen en advocaat een v
 - The Infinite Game
 
 ## Concepten
-[[Addiction]], [[Alcoholism]], [[Recovery]], [[Willingness]], [[Rock bottom]], [[Codependency]], [[Boundaries]], [[Comfort zone]], [[Discipline]], [[Boredom]], [[Digital addiction]], [[Work-life balance]], [[Obsession]], [[Intuition]], [[Habits]], [[Plant-based diet]], [[Endurance sport]], [[Burnout]], [[Sustainability]], [[Self-worth]], [[Partnership]], [[Mortality]]
+[[Addiction]], [[Alcohol]], [[Recovery]], [[Willingness]], [[Rock bottom]], [[Codependency]], [[Boundaries]], [[Comfort zone]], [[Discipline]], [[Boredom]], [[Digital addiction]], [[Work-life balance]], [[Obsession]], [[Intuition]], [[Habit]], [[Plant-based diet]], [[Endurance sport]], [[Burnout]], [[Sustainability]], [[Self-worth]], [[Partnerships]], [[Mortality]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Gedreven versus gesleept]] *(7 afl.)*

@@ -27,4 +27,4 @@ afleveringen: 1
 - **Uitgaven in kaart brengen**: Volg alle uitgaven 30, 60 of 90 dagen → Vergelijk met je schatting → Gebruik het verschil tussen inkomen en uitgaven om te sparen → Bel verzekeraars en vergelijk aanbieders — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]] `09:23`
 
 ## Verwant
-[[Compound interest]], [[Risk-adjusted return]], [[Cryptocurrency]], [[Inflation]], [[Diversification]], [[Financial independence]], [[Real estate]], [[Bankruptcy]], [[Passive income]], [[Currency debasement]], [[Index fund]], [[Leverage]], [[Mortgage]], [[Sales]], [[Delayed gratification]]
+[[Debt payoff]], [[Bitcoin]], [[Inflation]], [[Mortgage]], [[Real estate]], [[Dollar cost averaging]], [[Risk-adjusted return]], [[Bankruptcy]], [[Compound interest]], [[Cryptocurrency]], [[Drawdown]], [[Currency debasement]], [[Active vs passive investing]], [[Leverage]], [[Passive income]]

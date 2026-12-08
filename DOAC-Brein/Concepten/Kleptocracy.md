@@ -15,4 +15,4 @@ afleveringen: 1
 - Zelfs als de kinderen de bedrijven runnen, weet iedereen wie ze zijn: investeringen van landen in het fonds van de schoonzoon (2 miljard van Saoedi-Arabie) kloppen niet zonder de familiebanden, en de schoonzoon onderhandelt daarna als bewindspersoon met zijn zakenpartners. ⚠️ — [[0579 - Pulitzer Prize Historian You Won't Notice Until It's Too Late!]] `20:43`
 
 ## Verwant
-[[Paramilitary]], [[Civil service]], [[Autocracy]], [[Gerrymandering]], [[Hedging]], [[Free speech]], [[Democratic backsliding]], [[Leadership]], [[Corruption]], [[Wealth inequality]], [[Oligarchy]], [[Polarization]], [[Voter suppression]], [[Disinformation]], [[Rule of law]]
+[[Media ownership]], [[Autocracy]], [[Disinformation]], [[Gerrymandering]], [[Wealth inequality]], [[Liberal world order]], [[Democratic backsliding]], [[Free speech]], [[Hedging]], [[Civic nihilism]], [[Oligarchy]], [[Voter suppression]], [[Middle powers]], [[Political participation]], [[Paramilitary]]

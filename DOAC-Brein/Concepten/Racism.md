@@ -64,4 +64,4 @@ afleveringen: 10
 - **Omgaan met racistische vijandigheid zoals Harewoods moeder het leerde**: Houd je hoofd hoog en laat het je niet raken → Merk op dat dit niet altijd werkt en geef toe wat het met je doet → Praat er later over in plaats van het weg te stoppen → Zoek therapie als het zich ophoopt — [[0185 - David Harewood The Chilling Story Of How A Hollywood Star Lost His Mind]] `19:18`
 
 ## Verwant
-[[Resilience]], [[Parenting]], [[Leadership]], [[Fatherhood]], [[Marriage]], [[Grief]], [[Vulnerability]], [[Trauma]], [[Identity]], [[Mental health]], [[Creativity]], [[Therapy]], [[Fear]], [[Emotional intelligence]], [[Pressure]]
+[[Resilience]], [[Parenting]], [[Fatherhood]], [[Leadership]], [[Marriage]], [[Grief]], [[Identity]], [[Mental health]], [[Vulnerability]], [[Trauma]], [[Creativity]], [[Imposter syndrome]], [[Therapy]], [[Fear]], [[Active listening]]

@@ -198,4 +198,4 @@ afleveringen: 54
 - **Empathie-en-structuur bij een driftbui**: Benoem wat je kind voelt ('ik zie dat je dat echt wilt') → Erken hoe moeilijk het is → Stel de grens kalm ('maar dat kan niet voor het eten') → Herhaal zonder toe te geven als het kind weer schreeuwt (broken record) → Blijf bij het kind en wissel empathie en structuur af — [[0446 - Child Attachment Expert Hidden Dangers Of Daycare, It Might Be Causing Fu]] `23:38`
 
 ## Verwant
-[[Resilience]], [[Parenting]], [[Leadership]], [[Communication]], [[Self-awareness]], [[Trauma]], [[Authenticity]], [[Purpose]], [[Social media]], [[Relationships]], [[Anxiety]], [[Therapy]], [[Grief]], [[Happiness]], [[Mental health]]
+[[Resilience]], [[Parenting]], [[Communication]], [[Leadership]], [[Self-awareness]], [[Relationships]], [[Trauma]], [[Authenticity]], [[Social media]], [[Purpose]], [[Anxiety]], [[Therapy]], [[Grief]], [[Mental health]], [[Happiness]]

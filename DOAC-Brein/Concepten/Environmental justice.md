@@ -16,4 +16,4 @@ afleveringen: 2
 - In Memphis gebruikte xAI's supercomputer 35 methaangasturbines in een werkende, overwegend zwarte wijk, die het pas merkte door de gaslucht; dit verergert astma en luchtwegproblemen. ⚠️ — [[0566 - AI Whistleblower How AI Companies Are Misleading the Public]] `1:52:22`
 
 ## Verwant
-[[Habit]], [[Microplastics]], [[Precautionary principle]], [[Stress]], [[Transgenerational toxicity]], [[Cookware]], [[Non-monotonic dose response]], [[Fragrance]], [[Allergy]], [[PFAS]], [[Carcinogen]], [[Glutathione]], [[Diet]], [[Vaping]], [[Matcha]]
+[[Brain]], [[Habit]], [[Exercise]], [[Indoor air quality]], [[Fragrance]], [[Mitochondria]], [[Cookware]], [[Fertility]], [[Oxidative stress]], [[Transgenerational toxicity]], [[Epigenetics]], [[Non-monotonic dose response]], [[Cosmetics]], [[Diet]], [[Water filtration]]

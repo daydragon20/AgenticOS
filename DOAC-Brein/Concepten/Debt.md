@@ -55,4 +55,4 @@ afleveringen: 8
 - **DOLP schuldenafbouw**: Schrijf alle creditcards op met bedrag en rente, van klein naar groot → Zet op elke kaart een automatisch minimum → Zet alle extra geld op de kleinste kaart → Sluit de afbetaalde kaart niet maar gebruik hem niet meer → Ga door naar de volgende kleinste kaart → Onderhandel daarna over lagere rente of bel de uitgever voor een programma met stopgezette rente → Vier het niet met de creditcard — [[0550 - Early Retirement Expert A House Vs Stocks, Here's The Truth!]] `56:26`
 
 ## Verwant
-[[Compound interest]], [[Index fund]], [[Happiness]], [[Risk]], [[Mortgage]], [[Artificial intelligence]], [[Entrepreneurship]], [[Asset allocation]], [[Housing]], [[Opportunity cost]], [[Bitcoin]], [[Parenting]], [[Work-life balance]], [[Authenticity]], [[Resilience]]
+[[Compound interest]], [[Index fund]], [[Happiness]], [[Risk]], [[Mortgage]], [[Entrepreneurship]], [[Artificial intelligence]], [[Asset allocation]], [[Opportunity cost]], [[Housing]], [[Bitcoin]], [[Resilience]], [[Intuition]], [[Work-life balance]], [[Creativity]]

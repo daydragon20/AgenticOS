@@ -21,4 +21,4 @@ afleveringen: 2
 - Verlies van de frontale kwab betekent verlies van remming: je praat zonder filter, handelt impulsief en agressief, hebt slecht oordeel en slechte focus. McKee kan niet zeggen dat CTE zijn daden veroorzaakte, maar acht het onmogelijk dat het niet bijdroeg. — [[0540 - This Is The Fastest Way To Get Dementia...The 6 Science-Backed Brain Fixe]] `39:39`
 
 ## Verwant
-[[Meditation]], [[Non-judgmental listening]], [[Meaning]], [[Suicide]], [[Externalized attention]], [[Motivation]], [[Loneliness]], [[Motivational interviewing]], [[Anger]], [[Introspection]], [[Pornography addiction]], [[Emotional regulation]], [[Impulse control]], [[Ambivalence]], [[Trauma]]
+[[25% rule]], [[Emotional regulation]], [[Motivation]], [[Introspection]], [[Suicide]], [[Dopamine]], [[ADHD]], [[Loneliness]], [[Enabling]], [[Masculinity]], [[Body dysmorphia]], [[Cognitive distortion]], [[Meditation]], [[Trataka]], [[Acceptance]]

@@ -13,4 +13,4 @@ afleveringen: 1
 - Je omgeving trekt je terug naar het typische (Bezos' brief, Dawkins' lichaamstemperatuur): anders zijn kost voortdurend energie. Een verandering vraagt daarom dat je energie elders bespaart. — [[0541 - Chris Williamson If You Don't Fix This Now, 2026 Is Already Over!]] `1:47:20`
 
 ## Verwant
-[[Habit consistency]], [[Emotional stability]], [[Type 1 and type 2 decisions]], [[Maximizing vs satisficing]], [[Productivity dysmorphia]], [[Imposter syndrome]], [[Postprandial walk]], [[Big Five personality]], [[Goal setting]], [[Unteachable lesson]], [[Deferred life hypothesis]], [[Lonely chapter]], [[Hidden metrics]], [[Annual review]], [[Dating]]
+[[Maximizing vs satisficing]], [[Paradox of choice]], [[Habit consistency]], [[Mold toxicity]], [[Big Five personality]], [[Dating]], [[Procrastination]], [[Unteachable lesson]], [[Lonely chapter]], [[Type 1 and type 2 decisions]], [[Deferred life hypothesis]], [[Imposter syndrome]], [[Birth rate]], [[Trade-offs]], [[Annual review]]

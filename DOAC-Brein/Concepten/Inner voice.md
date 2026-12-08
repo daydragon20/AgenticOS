@@ -21,4 +21,4 @@ afleveringen: 2
 - Beslissingen op basis van boosheid, angst of jaloezie moet je niet alleen nemen; laat altijd iemand meedenken. — [[0281 - Ashley Walters (Top Boy) Me & Kano Didn't Have The Greatest Time!. The Un]] `1:01:53`
 
 ## Verwant
-[[Resilience]], [[Grief]], [[Present moment]], [[Leadership]], [[Negativity bias]], [[Stoicism]], [[Relationships]], [[Mindfulness]], [[Neuroplasticity]], [[Social media]], [[Artificial intelligence]], [[Algorithm]], [[Acceptance]], [[Control]], [[Expectations]]
+[[Resilience]], [[Grief]], [[Control]], [[Ambition]], [[Personal responsibility]], [[Relationships]], [[Stoicism]], [[Mindfulness]], [[AI ethics]], [[Cognitive distortion]], [[Neuroplasticity]], [[Negativity bias]], [[Acceptance]], [[Artificial intelligence]], [[Present moment]]

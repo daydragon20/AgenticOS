@@ -16,4 +16,4 @@ afleveringen: 1
 - Een checklist met eisen (carrière, uiterlijk) maakt dat je de connectie voor je neus mist; Vanessa had zelf geen lijst bij haar man. Daten wordt transactioneel (wat doe je? check). — [[0460 - NEW Body Language Expert When You Do This You Look like A Loser...(Sorry]] `53:01`
 
 ## Verwant
-[[First impression]], [[Seks & aantrekking]], [[Warmth and competence]], [[Extraversion]], [[Openness]], [[Lie detection]], [[Humor]], [[Loneliness]], [[Social connection]], [[Oxytocin]], [[Agreeableness]], [[Microexpression]], [[Big Five personality]], [[Eye contact]], [[Active listening]]
+[[Active listening]], [[Body language]], [[Microexpression]], [[Contempt]], [[Conversation hook]], [[Dopamine]], [[Loneliness]], [[Big Five personality]], [[Social connection]], [[Seks & aantrekking]], [[Oxytocin]], [[Eye contact]], [[Openness]], [[Conscientiousness]], [[First impression]]

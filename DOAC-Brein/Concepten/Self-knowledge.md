@@ -24,4 +24,4 @@ afleveringen: 1
 - Hij heeft geen einddoel, want dat zou verdrietig zijn; hij wil zijn leven opwindend houden en luistert naar zijn innerlijke stem, die kan veranderen (zoals de wens voor kinderen die hij 20 jaar geleden niet had). — [[0073 - A Billionaire’s Guide To Healing Your Mind And Extending Your Life - Chri]] `1:40:45`
 
 ## Verwant
-[[Psychedelics]], [[Inflation]], [[Psilocybin]], [[Purpose]], [[Ibogaine]], [[Work-life balance]], [[Scaling]], [[Risk and return]], [[Visualization]], [[Rejuvenation]], [[Positive thinking]], [[Nature]], [[Aging]], [[Social media]], [[Bitcoin]]
+[[Nature]], [[Visualization]], [[Longevity]], [[Bitcoin]], [[Inflation]], [[Personal responsibility]], [[Work-life balance]], [[Community]], [[Spirituality]], [[Rejuvenation]], [[Law of attraction]], [[Intermittent fasting]], [[Entrepreneurship]], [[Risk and return]], [[Technological change]]

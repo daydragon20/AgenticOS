@@ -14,4 +14,4 @@ afleveringen: 1
 - Drie standen: reptile (vechten, vluchten, bevriezen, uitvallen tegen helpers), autopilot (herhalen wat altijd werkte, 'ik heb het nooit gedaan dus ik doe het niet') en visionary (hoe kan het anders). Succes werkt als opwaartse spiraal: het e-mailtje werkt, dus je mailt vaker met meer overtuiging. — [[0327 - The Money Making Expert The Exact Formula For Turning $100 Into $100k Per]] `25:13`
 
 ## Verwant
-[[Pitching]], [[Personal brand]], [[Business acquisition]], [[Vitality]], [[Social shedding]], [[Product-market fit]], [[Work-life balance]], [[Waiting list]], [[Asking]], [[Demand generation]], [[Team building]], [[Deal structuring]], [[Revenue per employee]], [[Fail fast]], [[Asset]]
+[[Fail fast]], [[Environment]], [[Work-life balance]], [[Pitching]], [[Team building]], [[Product-market fit]], [[Artificial intelligence]], [[Demand generation]], [[Vitality]], [[Personal brand]], [[With or without you energy]], [[Asset]], [[Social shedding]], [[Ego]], [[Vendor financing]]

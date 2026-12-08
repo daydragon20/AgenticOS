@@ -93,4 +93,4 @@ afleveringen: 17
 - **Gecompoundeerde tirzepatide-vial met microdosering**: Trek de gewenste dosis op met een kleine spuit uit de vial → Verdeel de wekelijkse dosis in meerdere kleine doses door de week in plaats van één grote → Pas de dosis aan op honger en bijwerkingen onder begeleiding van een arts — [[0573 - Why Are Peptides Suddenly Everywhere The FDA Ban That Backfired]] `30:38`
 
 ## Verwant
-[[Insulin resistance]], [[Sleep]], [[Ultra-processed food]], [[Exercise]], [[Circadian rhythm]], [[Fasting]], [[Insulin]], [[Obesity]], [[Longevity]], [[Mitochondria]], [[Protein]], [[Gut microbiome]], [[Dopamine]], [[Cortisol]], [[Muscle mass]]
+[[Insulin resistance]], [[Sleep]], [[Ultra-processed food]], [[Exercise]], [[Circadian rhythm]], [[Obesity]], [[Fasting]], [[Insulin]], [[Longevity]], [[Mitochondria]], [[Protein]], [[Gut microbiome]], [[Dopamine]], [[Cortisol]], [[Muscle mass]]

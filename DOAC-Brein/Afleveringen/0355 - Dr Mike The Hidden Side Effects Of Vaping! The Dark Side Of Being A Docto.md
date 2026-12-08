@@ -16,7 +16,7 @@ concepten:
   - "[[Gray zone]]"
   - "[[Supplements]]"
   - "[[Gut microbiome]]"
-  - "[[Probiotics]]"
+  - "[[Probiotic]]"
   - "[[Perfectionism]]"
   - "[[Homeostasis]]"
   - "[[Vaping]]"
@@ -83,7 +83,7 @@ Dr. Mike wil in een zee van desinformatie eerlijke, genuanceerde en boeiende gez
 - Drie schaden van supplementen: ze werken meestal niet, je slaat gezonde dingen over omdat je een shortcut denkt te hebben, en je besteedt beperkt zorgbudget aan dure beloftes in plaats van echte behandeling. `59:22` — [[Supplements]]
 - Supplementen hebben bijwerkingen en interacties met medicijnen; te veel B-vitamines of antioxidanten kunnen pro-inflammatoir worden. Ze zijn niet FDA-gereguleerd: tests halen producten uit de schappen met ontbrekende ingrediënten of 5-10x het label (bijvoorbeeld vitamine A). `1:00:24` ⚠️ *betwist* — [[Supplements]]
 - Zonder goedkeuring kun je een 'wonderformule' verkopen zolang je geen ziekteclaim maakt en buzzwords gebruikt (immuunondersteuning, natuurlijk); dat levert veel geld op. `1:02:30` — [[Supplements]], [[Marketing claims]]
-- Microbioom: er is verband tussen bacteriesoorten, aandoeningen en voeding, maar manipuleren met pre- en probiotica is nauwelijks bewezen; vezels correleren met betere gezondheid, maar of een prebiotisch supplement hetzelfde doet is onbekend. `1:04:04` — [[Gut microbiome]], [[Probiotics]], [[Fiber]]
+- Microbioom: er is verband tussen bacteriesoorten, aandoeningen en voeding, maar manipuleren met pre- en probiotica is nauwelijks bewezen; vezels correleren met betere gezondheid, maar of een prebiotisch supplement hetzelfde doet is onbekend. `1:04:04` — [[Gut microbiome]], [[Probiotic]], [[Fiber]]
 - Microbioomtests en genetische consumententests zijn te voorlopig; we weten niet wat we met de uitkomst moeten doen. Alleen zinvol met een geneticus bij een specifieke aandoening. `1:05:38` — [[Gut microbiome]], [[Genetic testing]]
 - Hype loopt voor op bewijs; in de geneeskunde zijn shortcuts (noodgoedkeuring) bij dodelijke ziekten wel bewust afgewogen. `1:06:41` — [[Evidence-based medicine]]
 - Een claim hoef je niet te hebben weerlegd om hem te wantrouwen: wie ingaat tegen vastgestelde volksgezondheidsstandaarden moet goede redenen hebben. Stellig beweren dat hoofdpijn komt door gebrek aan roze Himalayazout (Gary Brecka) negeert de vele andere oorzaken. `1:08:44` — [[Misinformation]], [[Burden of proof]]
@@ -95,9 +95,9 @@ Dr. Mike wil in een zee van desinformatie eerlijke, genuanceerde en boeiende gez
 - Evolutionaire en antropologische kennis helpt begrijpen waarom een onnatuurlijke wereld problemen geeft (angst was een overlevingsvoordeel), maar conclusies over wat holbewoners aten zijn onbetrouwbaar. `1:20:18` — [[Evolutionary mismatch]]
 - Zijn eerste maatschappelijke ingreep: telefoons uit scholen en sociale media reguleren zoals sigaretten, vapen en alcohol (in lijn met Jonathan Haidt). `1:21:19` — [[Social media]], [[Parenting]]
 - Wie privéleven online deelt, leidt patiënten en kijkers af van gezondheid; hij houdt het daarom grotendeels privé. `1:22:53` — [[Social media]]
-- Als een partner constant zegt geen tijd te hebben, hoe druk ook, moet je evalueren of ze het echt willen; men maakt tijd voor wat men belangrijk vindt. `1:24:55` — [[Relationship]]
+- Als een partner constant zegt geen tijd te hebben, hoe druk ook, moet je evalueren of ze het echt willen; men maakt tijd voor wat men belangrijk vindt. `1:24:55` — [[Relationships]]
 - Terugspelen en piekeren veroorzaakt angst; cognitieve gedragstherapie daagt vervormingen (catastroferen, zwart-wit denken) uit door terug te praten: hoe waar is dit? Ook artsen zijn niet immuun. `1:27:03` — [[Cognitive behavioral therapy]], [[Anxiety]]
-- Bij gesprekken over stoppen met reanimatie of comfortzorg geeft hij eerlijke, onbevooroordeelde informatie; dat geeft families verantwoordelijkheid en twee verschillende keuzes kunnen beide goed zijn. `1:28:35` — [[End-of-life care]], [[Shared decision making]]
+- Bij gesprekken over stoppen met reanimatie of comfortzorg geeft hij eerlijke, onbevooroordeelde informatie; dat geeft families verantwoordelijkheid en twee verschillende keuzes kunnen beide goed zijn. `1:28:35` — [[End-of-life care]], [[Shared decision-making]]
 - Zijn missie kwam uit frustratie over steeds dezelfde gesprekken met patiënten die hun beperkte geld aan smoothies of supplementen uitgeven; via social media bereikt hij beleid en volksgezondheid. `1:30:38` — [[Misinformation]]
 - Zijn virale verhaal over een noodgeval tijdens een vlucht leidde tot een verzoek van de senaat; hij schat dat nu ongeveer 70% van de vliegtuigen epinefrine-auto-injectors aan boord heeft. `1:33:12` ⚠️ *betwist* — [[Anaphylaxis]], [[Social media]]
 - Het doel van CPR is niet iemand redden maar tijd kopen tot hulpverleners geavanceerde levensondersteuning geven; compressies circuleren resterend zuurstof naar vitale organen. `1:35:17` — [[CPR]]
@@ -204,7 +204,7 @@ Dr. Mike wil in een zee van desinformatie eerlijke, genuanceerde en boeiende gez
 > You want to be good not perfect
 
 ## Concepten
-[[Calorie balance]], [[Nutrition]], [[Exercise]], [[Misinformation]], [[Gray zone]], [[Supplements]], [[Gut microbiome]], [[Probiotics]], [[Perfectionism]], [[Homeostasis]], [[Vaping]], [[Nicotine]], [[Behavioral activation]], [[Grief]], [[Cognitive behavioral therapy]], [[Social media]], [[Anxiety]], [[CPR]], [[Evidence-based medicine]], [[Trust in science]], [[Loneliness]], [[Animal studies]], [[Medication side effects]]
+[[Calorie balance]], [[Nutrition]], [[Exercise]], [[Misinformation]], [[Gray zone]], [[Supplements]], [[Gut microbiome]], [[Probiotic]], [[Perfectionism]], [[Homeostasis]], [[Vaping]], [[Nicotine]], [[Behavioral activation]], [[Grief]], [[Cognitive behavioral therapy]], [[Social media]], [[Anxiety]], [[CPR]], [[Evidence-based medicine]], [[Trust in science]], [[Loneliness]], [[Animal studies]], [[Medication side effects]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Afvallen via voeding, sport als aanvulling]] *(15 afl.)*

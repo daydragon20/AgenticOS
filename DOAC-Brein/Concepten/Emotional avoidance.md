@@ -18,4 +18,4 @@ afleveringen: 2
 - Afleiding komt op twee manieren: externe pings, of wij zoeken zelf afleiding als een taak ongemakkelijk wordt. Het brein is een probleemoplosser die ongemak (overweldiging, stress, eenzaamheid) wil vermijden en gebruikt daarvoor de snelle, goedkope uitweg van de telefoon. — [[0624 - Neuroscientist Dr Sahar Yousef How to Break Phone Addiction and Focus]] `29:06`
 
 ## Verwant
-[[Cognitive behavioural therapy]], [[Boundaries]], [[Vulnerability]], [[Self-deprecation]], [[Authenticity]], [[Fame]], [[Anxiety]], [[Social media]], [[Hedonic adaptation]], [[Dating]], [[Health anxiety]], [[Therapy]], [[Catastrophizing]], [[Impostor syndrome]], [[Songwriting]]
+[[Catastrophizing]], [[Anticipatory anxiety]], [[Deliberate practice]], [[Overjustification effect]], [[Panic attack]], [[Dating]], [[Self-deprecation]], [[Boundaries]], [[Fame]], [[Hedonic adaptation]], [[Imposter syndrome]], [[Songwriting]], [[Anxiety]], [[Vulnerability]], [[Social media]]

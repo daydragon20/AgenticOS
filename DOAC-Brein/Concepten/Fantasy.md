@@ -21,4 +21,4 @@ afleveringen: 1
 - Het ene doen voor het andere hoort bij een relatie: wil je partner iets (niet gevaarlijk of pijnlijk), probeer het en ruil; seks weigeren omdat je moe bent en dan nooit meer seks toestaan is oneerlijk tegenover je partner. — [[0282 - The No.1 Celebrity Therapist The WEIRD Trick To Get Your Sex Life Back, F]] `28:01`
 
 ## Verwant
-[[Infidelity]], [[Intimacy]], [[Needs in relationships]], [[Learned helplessness]], [[Emotion versus logic]], [[Subconscious mind]], [[Confirmation bias]], [[Self-labeling]], [[Hypnosis]], [[Belief]], [[Self-worth]], [[Eroticism]], [[Self-sabotage]], [[Self-esteem]], [[Erectile dysfunction]]
+[[Affirmation]], [[Pornography]], [[Parent-child dynamic in relationships]], [[Intimacy]], [[Eroticism]], [[Familiarity bias]], [[Subconscious mind]], [[Hypnosis]], [[Erectile dysfunction]], [[Self-labeling]], [[Emotion versus logic]], [[Learned helplessness]], [[Confirmation bias]], [[Repetition]], [[Self-esteem]]

@@ -16,4 +16,4 @@ afleveringen: 1
 - Haar grootste zwakte als baas is betrokken raken waar het niet nodig is, uit angst dat iets misgaat en zij verantwoordelijk wordt gehouden. Een boek over Google-werkregels inspireerde haar om mensen eigenaar van hun project te laten zijn. — [[0070 - Grace Beverley How To Build A Multi-Million Pound Empire At 24]] `1:27:46`
 
 ## Verwant
-[[Delegation]], [[Privilege]], [[Leadership]], [[Personal brand]], [[Imposter syndrome]], [[Coping mechanism]], [[Announcement culture]], [[Burnout]], [[Work-life balance]], [[Gender bias]], [[Cancel culture]], [[Trauma]], [[Self-validation]], [[Toxic positivity]], [[Hustle culture]]
+[[Resilience]], [[Cognitive dissonance]], [[Hiring]], [[Work-life balance]], [[Relationships]], [[Self-care]], [[Hustle culture]], [[Toxic positivity]], [[Work culture]], [[Imposter syndrome]], [[Mental health]], [[Burnout]], [[Announcement culture]], [[Coping mechanism]], [[Personal brand]]

@@ -19,4 +19,4 @@ afleveringen: 1
 - **Beter onthouden**: Herlees wat belangrijk is → Koppel het aan iets dat je al weet → Overhoor jezelf of gok het antwoord voor je het opzoekt → Laat het gespreid terugkomen (spaced repetition) → Pas het zo snel mogelijk toe — [[0381 - David Epstein 10,000 Hours Is A Lie! The Morning Habit That’s Secretly Ru]] `38:15`
 
 ## Verwant
-[[Zeigarnik effect]], [[Constraints]], [[Match quality]], [[Task switching]], [[Grit]], [[Geluk]], [[Career development]], [[Transfer]], [[Openness to experience]], [[Prioritization]], [[Desirable difficulties]], [[Forecasting]], [[Product-market fit]], [[ADHD]], [[Kind and wicked learning environments]]
+[[Desirable difficulties]], [[Relative age effect]], [[Trainability]], [[Hiring]], [[Deliberate practice]], [[Planning fallacy]], [[Automation]], [[Flow]], [[Psychological safety]], [[Constraints]], [[Lifelong learning]], [[ADHD]], [[Match quality]], [[Interleaving]], [[Creativity]]

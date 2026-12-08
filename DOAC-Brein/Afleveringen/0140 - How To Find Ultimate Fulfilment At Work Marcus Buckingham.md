@@ -19,17 +19,17 @@ concepten:
   - "[[Check-in]]"
   - "[[Feedback]]"
   - "[[Idiosyncratic rater effect]]"
-  - "[[Teams]]"
+  - "[[Team]]"
   - "[[Burnout]]"
   - "[[Psychometrics]]"
-  - "[[Open-ended questions]]"
+  - "[[Open-ended question]]"
   - "[[Active listening]]"
   - "[[Stammering]]"
   - "[[Panic attack]]"
   - "[[Meditation]]"
   - "[[Peter principle]]"
   - "[[Promotion]]"
-  - "[[Relationship]]"
+  - "[[Relationships]]"
   - "[[Growth mindset]]"
   - "[[Theory X and Y]]"
   - "[[Love at work]]"
@@ -51,16 +51,16 @@ Buckingham stelt dat werkvreugde ontstaat als je dagelijks activiteiten doet waa
 - Een sterkte is geen wat je goed kunt maar wat je versterkt. Veel mensen zijn goed in dingen die ze haten; zo'n activiteit is een zwakte omdat je er leeg van wordt, hoe goed je er ook in bent. `12:28` — [[Strengths]], [[Weakness]]
 - Jij bent de beste rechter over je sterktes en zwaktes: anderen oordelen over je prestaties, maar niemand kan zeggen dat jij iets niet leuk vindt. `14:01` — [[Strengths]]
 - De meest empathische mensen antwoorden op de vraag hoe ze weten dat ze goed luisteren allemaal hetzelfde: als de ander blijft praten. De taak van een luisteraar is dus de ander aan het praten houden. `19:09` — [[Active listening]], [[Psychometrics]]
-- In sollicitatiegesprekken praat de interviewer ongeveer 60 procent van de tijd en beoordeelt de kandidaat hoger naarmate de interviewer meer praat; dat is precies verkeerd om. `20:13` — [[Open-ended questions]]
+- In sollicitatiegesprekken praat de interviewer ongeveer 60 procent van de tijd en beoordeelt de kandidaat hoger naarmate de interviewer meer praat; dat is precies verkeerd om. `20:13` — [[Open-ended question]]
 - Topverkopers zeggen allemaal dat het hen boos maakt als iemand aan hun woorden twijfelt; voor verkopers is hun eigen persoon het product. Bij goede leraren is het juist omgekeerd: twijfel van een leerling is leren. `22:15` — [[Psychometrics]], [[Marketing & sales]]
-- Herhaald gedrag uit het verleden voorspelt herhaald gedrag in de toekomst, niet gedrag in het algemeen. Open vragen met zwijgen laten zien wat iemand herhaaldelijk doet, denkt en voelt. `24:19` — [[Open-ended questions]]
+- Herhaald gedrag uit het verleden voorspelt herhaald gedrag in de toekomst, niet gedrag in het algemeen. Open vragen met zwijgen laten zien wat iemand herhaaldelijk doet, denkt en voelt. `24:19` — [[Open-ended question]]
 - De twee grootste voorspellers van betrokkenheid zijn person-job fit (dagelijks je sterktes gebruiken) en een manager die je kent en vertrouwt. Betrokken medewerkers blijven langer, zijn productiever, hebben minder verzuim en minder arbeidsongevallen. `26:21` — [[Employee engagement]], [[Person-job fit]], [[Manager]]
 - Elke functie die uitstekend wordt gedaan bevat liefde; gemiddeld uitgevoerd werk is liefdeloos. Zelfs bij housekeeping vind je mensen die hun werk liefhebben. `26:52` — [[Love at work]]
-- Bedrijven hebben niet één cultuur maar zoveel als er teams zijn. Binnen Tesla of Disney verschilt de ervaring enorm per team, dus wie het bedrijf verlaat, verlaat vaak een slechte manager. `29:25` — [[Employee engagement]], [[Manager]], [[Teams]]
-- Een duidelijk 'waarom' beschermt niet tegen opbranden als het dagelijkse 'wat' niet past. Verpleegkundigen en leraren zijn volgens zijn onderzoek de minst veerkrachtige beroepen, met een sterk doel maar geen teams, geen kennende manager en een controlespan van ongeveer 60 verpleegkundigen per supervisor. `30:26` — [[Burnout]], [[Teams]]
+- Bedrijven hebben niet één cultuur maar zoveel als er teams zijn. Binnen Tesla of Disney verschilt de ervaring enorm per team, dus wie het bedrijf verlaat, verlaat vaak een slechte manager. `29:25` — [[Employee engagement]], [[Manager]], [[Team]]
+- Een duidelijk 'waarom' beschermt niet tegen opbranden als het dagelijkse 'wat' niet past. Verpleegkundigen en leraren zijn volgens zijn onderzoek de minst veerkrachtige beroepen, met een sterk doel maar geen teams, geen kennende manager en een controlespan van ongeveer 60 verpleegkundigen per supervisor. `30:26` — [[Burnout]], [[Team]]
 - Verpleegkundigen zouden hogere PTSS-niveaus hebben dan veteranen die uit oorlogsgebieden terugkeren. `30:26` ⚠️ *betwist* — [[Burnout]]
-- Mensen werken al zo'n 50.000 jaar in teams. Een grotschildering in Sulawesi van ruim 44.000 jaar oud toont mensen met dierlijke kenmerken (therianthropen), alsof de kunstenaar de uiteenlopende talenten van een jachtteam herkende. `35:05` ⚠️ *betwist* — [[Teams]]
-- Freelancers en mensen die alleen werken zijn volgens zijn data de minst betrokken en minst veerkrachtige groep; wat werkt is behandeld worden als lid van het team. `34:33` — [[Employee engagement]], [[Teams]]
+- Mensen werken al zo'n 50.000 jaar in teams. Een grotschildering in Sulawesi van ruim 44.000 jaar oud toont mensen met dierlijke kenmerken (therianthropen), alsof de kunstenaar de uiteenlopende talenten van een jachtteam herkende. `35:05` ⚠️ *betwist* — [[Team]]
+- Freelancers en mensen die alleen werken zijn volgens zijn data de minst betrokken en minst veerkrachtige groep; wat werkt is behandeld worden als lid van het team. `34:33` — [[Employee engagement]], [[Team]]
 - Het jaarlijkse beoordelingsgesprek is te zeldzaam. Het jaar bestaat uit 52 sprints; goede managers doen elke week een korte check-in, omdat doelen aan het begin van het jaar al in week drie achterhaald zijn en minder dan 4 procent van de mensen ze later nog opent. `40:11` — [[Check-in]], [[Manager]]
 - Vraag je aan goede managers wat ze doen met een medewerker die steeds te laat komt, dan zeggen ze eerst: vragen waarom. Ze gaan uit van goede wil (Theory Y) en laten de ander zijn eigen werkelijkheid beschrijven. `41:42` — [[Manager]], [[Theory X and Y]]
 - Een manager moet niet erin stoppen wat God eruit liet maar uittrekken wat erin zit. Slechte prestatie is meestal een mismatch tussen persoon en rol; soms is liefde dat je iemand snel uit de rol haalt. `43:16` — [[Person-job fit]], [[Manager]]
@@ -78,12 +78,12 @@ Buckingham stelt dat werkvreugde ontstaat als je dagelijks activiteiten doet waa
 - Meditatie hielp hem als copingmechanisme: het gaf helderheid om te zien dat de baan niet bij hem paste, niet om te floreren. `1:19:25` — [[Meditation]], [[Panic attack]]
 - Het is bizar dat we iemand die goed is in zijn werk belonen door hem eruit te promoveren (Peter principle). Wie een promotie kan weigeren omdat hij van zijn huidige werk houdt, toont zelfkennis; organisaties zouden bredere salarisschalen moeten maken zonder verplicht naar management te hoeven. `1:21:30` — [[Peter principle]], [[Promotion]]
 - De vraag 'doe je liever zelf het werk of ben je liever verantwoordelijk voor andermans werk?' voorspelt volgens hem goed wie een goede manager wordt, omdat mensen er eerlijk op antwoorden (50.000 keer gesteld). `1:24:02` ⚠️ *betwist* — [[Manager]], [[Promotion]]
-- Het doel van elke goede relatie, ook tussen manager en medewerker, is de ander groter maken zonder te corrigeren of te perfectioneren. Je kunt best vrienden zijn met mensen die je managet als die intentie klopt, en je kunt nooit te veel om je mensen geven; tough love blijft liefde. `1:25:05` — [[Relationship]], [[Manager]]
-- Tussen 22 en 27 procent van de mensen ontmoet hun levenspartner op het werk, afhankelijk van de data. `1:28:12` ⚠️ *betwist* — [[Relationship]]
-- In de beste relaties beoordeelt je partner je hoger dan jij jezelf: je ziet elkaar met een roze bril. Dat geeft veiligheid, minder conflict en meer verlangen over de tijd. `1:29:12` ⚠️ *betwist* — [[Relationship]]
-- Zoek altijd de meest gulle verklaring voor het gedrag van je partner en geloof die; een detective of therapeut thuis die steeds de echte reden zoekt, doet je jezelf pantseren. `1:30:16` — [[Relationship]]
-- Zet de zwaktes van je partner niet als schurk apart ('hij is rommelig maar wel creatief'); zie ze als onderdeel van wat die persoon bijdraagt, anders kan de schurkenkaart in elke ruzie worden gespeeld. `1:31:48` — [[Relationship]]
-- Zijn eigen voorbeeld: zijn neiging ideeën meteen af te wijzen ziet zijn verloofde als onderdeel van zijn grondigheid, niet als schurk. Je kunt niet houden van wat je niet ziet; echt gezien worden is verleidelijk. `1:32:19` — [[Relationship]], [[Strengths]]
+- Het doel van elke goede relatie, ook tussen manager en medewerker, is de ander groter maken zonder te corrigeren of te perfectioneren. Je kunt best vrienden zijn met mensen die je managet als die intentie klopt, en je kunt nooit te veel om je mensen geven; tough love blijft liefde. `1:25:05` — [[Relationships]], [[Manager]]
+- Tussen 22 en 27 procent van de mensen ontmoet hun levenspartner op het werk, afhankelijk van de data. `1:28:12` ⚠️ *betwist* — [[Relationships]]
+- In de beste relaties beoordeelt je partner je hoger dan jij jezelf: je ziet elkaar met een roze bril. Dat geeft veiligheid, minder conflict en meer verlangen over de tijd. `1:29:12` ⚠️ *betwist* — [[Relationships]]
+- Zoek altijd de meest gulle verklaring voor het gedrag van je partner en geloof die; een detective of therapeut thuis die steeds de echte reden zoekt, doet je jezelf pantseren. `1:30:16` — [[Relationships]]
+- Zet de zwaktes van je partner niet als schurk apart ('hij is rommelig maar wel creatief'); zie ze als onderdeel van wat die persoon bijdraagt, anders kan de schurkenkaart in elke ruzie worden gespeeld. `1:31:48` — [[Relationships]]
+- Zijn eigen voorbeeld: zijn neiging ideeën meteen af te wijzen ziet zijn verloofde als onderdeel van zijn grondigheid, niet als schurk. Je kunt niet houden van wat je niet ziet; echt gezien worden is verleidelijk. `1:32:19` — [[Relationships]], [[Strengths]]
 
 ## Concreet advies
 - **Draag een week lang een blocnote met twee kolommen 'loved it' en 'loathed it'.** — Zo vind je je rode draden. Twee weken zonder rode draad betekent een liefdeloze baan. **Hoe:** Noteer elke activiteit, ook van twee tot tien minuten, die je energie geeft (je meldt je ervoor aan, de tijd vliegt, je voelt je daarna meester) en elke die je verzwakt (uitstellen, doorschuiven, tijd kruipt). Herhaal een tweede week als de kolom leeg blijft. `1:03:24` — [[Red threads]], [[Strengths]], [[Weakness]]
@@ -95,14 +95,14 @@ Buckingham stelt dat werkvreugde ontstaat als je dagelijks activiteiten doet waa
 - **Vraag eerst waarom als iemand ondermaats presteert of te laat komt.** — Je start met het uitgangspunt dat mensen goed werk willen doen. **Hoe:** Neem aan dat er iets speelt dat je niet weet, stel een open vraag, zwijg en laat de ander zijn werkelijkheid beschrijven; bouw wekelijks kleine strategieën. *(voor: Managers)* `41:42` — [[Manager]], [[Theory X and Y]]
 - **Zoek de juiste rol voor iemand in plaats van hem om te bouwen.** — Slechte prestatie is meestal mismatch en je kunt geen brein herbedraden. **Hoe:** Als de prestatie structureel laag blijft, verplaats iemand snel; zeg desnoods 'ik hou van je, en je bent ontslagen'. Pas de rol licht aan en kijk of de persoon opbloeit. *(voor: Managers)* `43:16` — [[Person-job fit]], [[Manager]]
 - **Geef je reactie en aandacht in plaats van feedback.** — Feedback betekent 'word zoals ik'; een reactie is waar en kan niet worden weerlegd. **Hoe:** Zeg wat jij voelde ('toen je te laat was dacht ik dat het je niet uitmaakt') zonder te zeggen hoe de ander het moet doen; als ontvanger sluit je adviserende feedback buiten. `50:29` — [[Feedback]], [[Manager]]
-- **Stel open vragen en zwijg daarna.** — Wat iemand ongevraagd noemt toont herhaald gedrag en wat hij echt liefheeft. **Hoe:** Vraag bijvoorbeeld 'wat vond je het leukst aan je vorige werk?' of 'vertel over een moment dat je iets bouwde dat je niet verwachtte'. Gebruik parry-zinnen als 'ik weet wat ik ermee bedoel, maar ik ben benieuwd wat jij ermee bedoelt'. *(voor: Interviewers en managers)* `17:07` — [[Open-ended questions]], [[Active listening]]
+- **Stel open vragen en zwijg daarna.** — Wat iemand ongevraagd noemt toont herhaald gedrag en wat hij echt liefheeft. **Hoe:** Vraag bijvoorbeeld 'wat vond je het leukst aan je vorige werk?' of 'vertel over een moment dat je iets bouwde dat je niet verwachtte'. Gebruik parry-zinnen als 'ik weet wat ik ermee bedoel, maar ik ben benieuwd wat jij ermee bedoelt'. *(voor: Interviewers en managers)* `17:07` — [[Open-ended question]], [[Active listening]]
 - **Praat minder dan de kandidaat in een sollicitatiegesprek.** — Interviewers praten nu meer en waarderen dat ten onrechte. **Hoe:** Laat de ander tot 60 procent van de tijd praten. *(voor: Interviewers)* `20:13` — [[Active listening]]
 - **Vraag een kandidaat voor management: doe je liever zelf het werk of ben je liever verantwoordelijk voor andermans werk?** — Mensen antwoorden eerlijk en het voorspelt succes als manager (volgens hem). **Hoe:** Luister naar het spontane antwoord. `1:24:02` — [[Manager]], [[Promotion]]
 - **Weiger een promotie als die je weghaalt van wat je liefhebt.** — Werk dat past is meer waard dan titel en geld. **Hoe:** Vraag jezelf af of je minder gaat doen van wat je invigoreert; bedrijven kunnen bredere salarisschalen aanbieden. `1:22:30` — [[Promotion]], [[Peter principle]]
 - **Vraag een vriend met een baan niet wat hij doet maar hoe zijn dag eruitziet.** — Het 'wat' bepaalt of werk past; dezelfde functie kan heel anders aanvoelen. **Hoe:** Wat doe je maandagochtend om tien uur, en donderdagmiddag om drie?. `1:02:22` — [[Person-job fit]]
-- **Behandel freelancers als leden van het team.** — Alleen werken is volgens zijn data de minst betrokken en veerkrachtige situatie. **Hoe:** Betrek ze in teamstructuren ook al blijven ze flexibel. *(voor: Werkgevers)* `34:33` — [[Teams]], [[Employee engagement]]
+- **Behandel freelancers als leden van het team.** — Alleen werken is volgens zijn data de minst betrokken en veerkrachtige situatie. **Hoe:** Betrek ze in teamstructuren ook al blijven ze flexibel. *(voor: Werkgevers)* `34:33` — [[Team]], [[Employee engagement]]
 - **Leer kinderen jong hun eigen emoties en wat hen energie geeft benoemen.** — Kinderen hebben meer taal voor meetkunde dan voor wat hen energie geeft. **Hoe:** Vraag welke video's of activiteiten hen versterken en wat ze leuk vinden aan mensen. *(voor: Ouders en leraren)* `1:12:08` — [[Strengths]], [[Ouderschap & opvoeding]]
-- **Zie je partner met een roze bril en zoek de meest gulle verklaring.** — Dit hield het langst en met minder conflict stand in de onderzoeken die hij noemt. **Hoe:** Beoordeel je partner hoger dan hij zichzelf; zoek het edelste motief achter gedrag en geloof het; weef zwaktes in wat iemand bijdraagt in plaats van een schurk te maken. `1:29:12` — [[Relationship]]
+- **Zie je partner met een roze bril en zoek de meest gulle verklaring.** — Dit hield het langst en met minder conflict stand in de onderzoeken die hij noemt. **Hoe:** Beoordeel je partner hoger dan hij zichzelf; zoek het edelste motief achter gedrag en geloof het; weef zwaktes in wat iemand bijdraagt in plaats van een schurk te maken. `1:29:12` — [[Relationships]]
 - **Probeer ademhaling of meditatie als je door stress overspoeld raakt.** — Het gaf hem helderheid, maar hij ziet het als coping en niet als oplossing. **Hoe:** Adem bewust in en uit, bijvoorbeeld 15 minuten. *(niet voor: Niet voor iedereen; hij zegt dat iedereen anders is.)* `1:18:24` — [[Meditation]], [[Panic attack]]
 
 ## Protocollen
@@ -209,7 +209,7 @@ Buckingham stelt dat werkvreugde ontstaat als je dagelijks activiteiten doet waa
 - Nine Lies About Work - Marcus Buckingham
 
 ## Concepten
-[[Strengths]], [[Weakness]], [[Red threads]], [[Flow]], [[Person-job fit]], [[Employee engagement]], [[Manager]], [[Check-in]], [[Feedback]], [[Idiosyncratic rater effect]], [[Teams]], [[Burnout]], [[Psychometrics]], [[Open-ended questions]], [[Active listening]], [[Stammering]], [[Panic attack]], [[Meditation]], [[Peter principle]], [[Promotion]], [[Relationship]], [[Growth mindset]], [[Theory X and Y]], [[Love at work]]
+[[Strengths]], [[Weakness]], [[Red threads]], [[Flow]], [[Person-job fit]], [[Employee engagement]], [[Manager]], [[Check-in]], [[Feedback]], [[Idiosyncratic rater effect]], [[Team]], [[Burnout]], [[Psychometrics]], [[Open-ended question]], [[Active listening]], [[Stammering]], [[Panic attack]], [[Meditation]], [[Peter principle]], [[Promotion]], [[Relationships]], [[Growth mindset]], [[Theory X and Y]], [[Love at work]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Ademhaling bij stress]] *(4 afl.)*

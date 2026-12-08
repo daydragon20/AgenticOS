@@ -15,4 +15,4 @@ afleveringen: 1
 - IKEA's oprichter dacht in 500 jaar, nam nooit schulden en bouwde elke winkel uit eigen kasstroom. Pabrai noemt leverage de grootste oorzaak van bedrijfsfalen; geen schulden betekent trager groeien maar een rotsvaste balans. — [[0504 - Mohnish Pabrai (Billionaire Investor) The $100 Investment Hack That's Dis]] `1:32:40`
 
 ## Verwant
-[[Compound interest]], [[Law of large numbers]], [[Dhandho]], [[Recruiting]], [[Givers and takers]], [[Leadership]], [[Customer feedback]], [[Rule of 72]], [[Integrity]], [[Risk management]], [[Index fund]], [[Offering gap]], [[Mental model]], [[Leverage]], [[Cloning]]
+[[Customer feedback]], [[Resilience]], [[Mental model]], [[Dollar cost averaging]], [[Law of large numbers]], [[Risk management]], [[Givers and takers]], [[Compound interest]], [[Margin of safety]], [[Offering gap]], [[Moat]], [[Leverage]], [[Rapid prototyping]], [[Dhandho]], [[Integrity]]

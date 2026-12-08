@@ -75,4 +75,4 @@ afleveringen: 14
 - **Hormoonsteun in de overgang (voorbeeld van Vonda Wright)**: Estradiol via een pleister (twee keer per week) → Extra half milligram oraal estradiol 's nachts als pleisterabsorptie laag is → Orale micronized progesteron wegens baarmoeder → Testosteron in lage dosis (gel) → Combineer met krachttraining, cardio, eiwit en slaap — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]] `3:18:33`
 
 ## Verwant
-[[Menopause]], [[Estrogen]], [[Insulin resistance]], [[Sleep]], [[Testosterone]], [[Vitamin D]], [[Intermittent fasting]], [[Cortisol]], [[Perimenopause]], [[Resistance training]], [[Dopamine]], [[Circadian rhythm]], [[Creatine]], [[Protein]], [[Alzheimer's disease]]
+[[Menopause]], [[Estrogen]], [[Insulin resistance]], [[Sleep]], [[Perimenopause]], [[Vitamin D]], [[Cortisol]], [[Intermittent fasting]], [[Testosterone]], [[Dopamine]], [[Resistance training]], [[Circadian rhythm]], [[Protein]], [[Creatine]], [[Alzheimer's disease]]

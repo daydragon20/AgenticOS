@@ -111,4 +111,4 @@ afleveringen: 15
 - **Vetcellen laten krimpen**: Verlaag insuline door koolhydraten te beperken → Eet eiwit en vet tot je verzadigd bent → Eet alleen bij honger → Laat de stofwisseling en honger zich aanpassen — [[0544 - Top Insulin Expert Insulin Is More Dangerous Than Sugar! This Will Strip]] `1:45:22`
 
 ## Verwant
-[[Insulin resistance]], [[Ketogenic diet]], [[Mitochondria]], [[Exercise]], [[Sleep]], [[Inflammation]], [[Dopamine]], [[Alzheimer's disease]], [[Intermittent fasting]], [[Ultra-processed food]], [[Fiber]], [[Sugar]], [[GLP-1]], [[Cortisol]], [[Continuous glucose monitor]]
+[[Insulin resistance]], [[Ketogenic diet]], [[Exercise]], [[Mitochondria]], [[Sleep]], [[Dopamine]], [[Alzheimer's disease]], [[Inflammation]], [[Intermittent fasting]], [[Ultra-processed food]], [[Fiber]], [[Sugar]], [[Cortisol]], [[GLP-1]], [[Continuous glucose monitor]]

@@ -24,4 +24,4 @@ afleveringen: 1
 - **Een liegende gesprekspartner testen**: Stel de vraag neutraal → Wacht 5 tot 7 seconden en herhaal hun antwoord langzaam → Zeg 'ik kom hier straks op terug' of 'ik denk even na' → Let op extreme woorden zoals 'nooit', snelle antwoorden en uitleg waar je niet om vroeg → Geef een uitweg ('als je het deed, is het oké') — [[0452 - The Speaking Coach The One Word All Liars Use! Stop Saying This Word, It']] `1:19:16`
 
 ## Verwant
-[[Parenting]], [[Boundaries]], [[Attachment style]], [[Trust]], [[Leadership]], [[Trigger]], [[Emotional intelligence]], [[Vulnerability]], [[Conversational frame]], [[Relationships]], [[Filler words]], [[Fight or flight]], [[Active listening]], [[Physiological sigh]], [[Trauma]]
+[[Active listening]], [[Fight or flight]], [[Body language]], [[Trigger]], [[Physiological sigh]], [[Relationships]], [[Dopamine]], [[Emotional intelligence]], [[Assertiveness]], [[Boundaries]], [[Prefrontal cortex]], [[Deception detection]], [[Conversational frame]], [[Attachment style]], [[Conflict resolution]]

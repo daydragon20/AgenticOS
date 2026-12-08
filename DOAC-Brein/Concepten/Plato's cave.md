@@ -15,4 +15,4 @@ afleveringen: 1
 - Volgens de gast zijn we in een strijd tussen de bankiers (Wall Street) en de 'tech bros' (Palantir, Larry Ellison, Peter Thiel, Sam Altman, Stargate) om de controle over ons voorstellingsvermogen. ⚠️ — [[0578 - WW3 Expert This Could Trigger Global Starvation]] `01:53:41`
 
 ## Verwant
-[[Draft]], [[Shadow fleet]], [[Community resilience]], [[Fertilizer]], [[Shock and awe]], [[Hermetic philosophy]], [[Mosaic defense]], [[War of attrition]], [[Bronze Age collapse]], [[Digital currency]], [[Geopolitics]], [[Monroe Doctrine]], [[National Defense Strategy]], [[Choke point]], [[Petrodollar]]
+[[War of attrition]], [[Game theory]], [[Hermetic philosophy]], [[Community resilience]], [[Shadow fleet]], [[Choke point]], [[Geopolitics]], [[Reserve currency]], [[Draft]], [[Surveillance state]], [[Empire cycle]], [[National Defense Strategy]], [[Shock and awe]], [[Digital currency]], [[Mosaic defense]]

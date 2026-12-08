@@ -16,4 +16,4 @@ afleveringen: 1
 - 80% van de bedrijven faalt volgens Alex vooral door cashflow; als je binnen 30 dagen twee keer CAC plus COGS aan brutowinst haalt, financiert elke klant de volgende en is cash geen beperking meer. ⚠️ — [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]] `02:17:49`
 
 ## Verwant
-[[First impression]], [[Arbitrage]], [[Status]], [[Mentorship]], [[Motivation]], [[Positioning]], [[Unfair advantage]], [[Pitching]], [[Total addressable market]], [[Friction]], [[Content creation]], [[Passive income]], [[Targeting]], [[Partnerships]], [[Confidence]]
+[[Proof]], [[Active listening]], [[Motivation]], [[Arbitrage]], [[Marketing affinity loop]], [[Resilience]], [[Value metrics]], [[Private equity]], [[Hiring]], [[Franchise]], [[Total addressable market]], [[Marketing]], [[Positioning]], [[Preparation]], [[Targeting]]

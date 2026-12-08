@@ -21,4 +21,4 @@ afleveringen: 2
 - Priestley: hoop komt van personal agency en het begrijpen van de regels van de nieuwe digitale economie (bedrijf starten, laten groeien, team bouwen). Wie die regels nooit uitgelegd kreeg, voelt zich hopeloos, bijvoorbeeld jongeren die cv's sturen naar bedrijven met 3.500 sollicitaties per dag. — [[0587 - Death of the Middle Class Billionaire vs Entrepreneur DEBATE - Daniel Pri]] `2:15:52`
 
 ## Verwant
-[[Monopoly]], [[Middle class]], [[Inflation]], [[Capital flight]], [[Monetary policy]], [[Technology disruption]], [[Education system]], [[Baby boomers]], [[Personal brand]], [[Profit shifting]], [[Social mobility]], [[Remote work]], [[Economic freedom]], [[Meritocracy]], [[Wealth inequality]]
+[[Middle class]], [[Monopoly]], [[Government spending]], [[Voting]], [[Wealth tax]], [[Austerity]], [[Monetary policy]], [[Economic freedom]], [[Inflation]], [[Capital flight]], [[Education system]], [[Wealth inequality]], [[Wealth creation]], [[Entrepreneurship]], [[Inheritance tax]]

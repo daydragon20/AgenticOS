@@ -20,4 +20,4 @@ afleveringen: 2
 - AI-bedrijven zitten in een collective action problem (tegen elkaar en China); volgens Haidt versnelt sneller richting AGI ook China omdat ze ontdekkingen overnemen. Vertrouwelijke geruchten spreken van 7 tot 25 procent existentieel risico (door Steven aangehaald via een vriend, secundair). ⚠️ — [[0555 - Are Short-Form Videos Destroying Your Brain The Science Behind Digital Ad]] `1:58:21`
 
 ## Verwant
-[[Creation vs consumption]], [[Meaning]], [[AGI]], [[Complex systems]], [[Containment]], [[Authenticity]], [[Autonomous weapons]], [[Hypernovelty]], [[Emergence]], [[One-on-one tutoring]], [[Misalignment]], [[Universal basic income]], [[Job displacement]], [[Distribution]], [[Lifelong learning]]
+[[Emergence]], [[Containment]], [[Vibe coding]], [[Complex systems]], [[One-on-one tutoring]], [[Universal basic income]], [[Lifelong learning]], [[Hypernovelty]], [[Moat]], [[Singularity]], [[Generalist]], [[High agency]], [[Prototyping]], [[Job displacement]], [[Distribution]]

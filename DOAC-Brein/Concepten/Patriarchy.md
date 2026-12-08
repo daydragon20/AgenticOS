@@ -10,4 +10,4 @@ afleveringen: 1
 - Hij noemt het oude patriarchale systeem van verdelen en heersen ineenstortend en pleit voor liefde en verbinding. — [[0135 - Craig David Opens Up About His Painful Rise, Fall & Redemption]]
 
 ## Verwant
-[[Dark night of the soul]], [[Childhood imprint]], [[Attachment style]], [[Self-abandonment]], [[Music industry]], [[Burnout]], [[Bullying]], [[Authenticity]], [[Heartbreak]], [[Rest]], [[Fame]], [[Body image]], [[Expectations]], [[Creativity]], [[Relationship]]
+[[Intuition]], [[Self-abandonment]], [[Relationships]], [[Dark night of the soul]], [[Back pain]], [[Creativity]], [[Music industry]], [[Childhood imprint]], [[Fame]], [[Bullying]], [[Entrepreneurship]], [[Attachment style]], [[Burnout]], [[Mental health]], [[Heartbreak]]

@@ -19,4 +19,4 @@ afleveringen: 1
 - De meeste professionele fondsbeheerders verslaan de markt niet en degene die dat wel doen, doen dat in de toekomst niet meer; neem het marktrendement en doe niets, kijk niet. — [[0576 - Money Expert Buying A House Is A Mistake! Becoming Rich is Simple But You]] `01:34:32`
 
 ## Verwant
-[[Compound interest]], [[Home country bias]], [[Estate planning]], [[Cryptocurrency]], [[Inflation]], [[Behavioral finance]], [[Discount rate]], [[Tax planning]], [[Unrecoverable costs]], [[Home maintenance]], [[Index fund]], [[Asset allocation]], [[Prenuptial agreement]], [[Life insurance]], [[Disability insurance]]
+[[Estate planning]], [[Discount rate]], [[Tax planning]], [[Inflation]], [[Opportunity cost]], [[PERMA model]], [[Mental accounting]], [[Compound interest]], [[Life insurance]], [[Behavioral finance]], [[Cryptocurrency]], [[Leverage]], [[Asset allocation]], [[Disability insurance]], [[Technological revolutions]]

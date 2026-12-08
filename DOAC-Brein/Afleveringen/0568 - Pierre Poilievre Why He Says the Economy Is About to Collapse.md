@@ -25,7 +25,7 @@ concepten:
   - "[[Stoicism]]"
   - "[[Locus of control]]"
   - "[[Resource wealth]]"
-  - "[[Tariffs]]"
+  - "[[Tariff]]"
   - "[[Geopolitics]]"
   - "[[Thucydides Trap]]"
   - "[[Wokeism]]"
@@ -50,7 +50,7 @@ Poilievre legt vanuit een vrijemarktperspectief uit waarom volgens hem de Canade
 ## Inzichten
 - De gast ziet de Amerikaanse neiging om 'alleen te gaan' als strategische fout: de VS zou sterker staan met traditionele bondgenoten zoals Canada en het VK, zoals NAVO de Koude Oorlog won. `05:05` ⚠️ *betwist* — [[Geopolitics]]
 - Canada heeft de vierde grootste oliereserves en is volgens de gast de betrouwbaarste leverancier voor de VS; het kan een strategische reserve opbouwen als de Straat van Hormuz sluit. `05:36` — [[Resource wealth]], [[Geopolitics]]
-- Canada moet zijn natuurlijke hulpbronnen (olie, strategische mineralen) als hefboom gebruiken voor tariefvrije handel in staal, aluminium, hout en auto's. `08:15` — [[Resource wealth]], [[Tariffs]]
+- Canada moet zijn natuurlijke hulpbronnen (olie, strategische mineralen) als hefboom gebruiken voor tariefvrije handel in staal, aluminium, hout en auto's. `08:15` — [[Resource wealth]], [[Tariff]]
 - Over Iran: de gast vindt de initiële acties om nucleaire capaciteit te vernietigen noodzakelijk omdat Iran terreur steunt en uraniumverrijking verder gaat dan voor energie nodig is; hij vergelijkt het gevaar met Noord-Korea, omdat Iran's theocratische ideologie minder door afschrikking wordt geleid. `09:17` ⚠️ *betwist* — [[Geopolitics]]
 - De gast noemt twee scenario's uit de geschiedenis: Bush senior stopte na de Golfoorlog, Bush junior zocht regimeverandering. Hij wil dat het doel beperkt blijft tot het voorkomen van een nucleaire Iraanse capaciteit, zonder permanent moeras. `13:26` ⚠️ *betwist* — [[Geopolitics]]
 - Vroeger steeg de Canadese dollar mee met olieprijzen en beschermde dat tegen duurdere import; omdat de sector kleiner is geworden werkt die bescherming niet meer. Hij wil olieproductie ontketenen. `16:33` — [[Resource wealth]], [[Monetary policy]]
@@ -178,7 +178,7 @@ Poilievre legt vanuit een vrijemarktperspectief uit waarom volgens hem de Canade
 - Invictus - William Ernest Henley
 
 ## Concepten
-[[Free market]], [[Theory of Moral Sentiments]], [[Inflation]], [[Cantillon effect]], [[Housing affordability]], [[Monetary policy]], [[Regulation]], [[Immigration]], [[Occupational licensing]], [[Artificial intelligence]], [[Universal basic income]], [[Stoicism]], [[Locus of control]], [[Resource wealth]], [[Tariffs]], [[Geopolitics]], [[Thucydides Trap]], [[Wokeism]], [[Meritocracy]], [[Autism]], [[Adoption]], [[Authenticity]], [[GDP per capita]], [[Fertility rate]], [[Government size]]
+[[Free market]], [[Theory of Moral Sentiments]], [[Inflation]], [[Cantillon effect]], [[Housing affordability]], [[Monetary policy]], [[Regulation]], [[Immigration]], [[Occupational licensing]], [[Artificial intelligence]], [[Universal basic income]], [[Stoicism]], [[Locus of control]], [[Resource wealth]], [[Tariff]], [[Geopolitics]], [[Thucydides Trap]], [[Wokeism]], [[Meritocracy]], [[Autism]], [[Adoption]], [[Authenticity]], [[GDP per capita]], [[Fertility rate]], [[Government size]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[AI leren en bouwen]] *(12 afl.)*

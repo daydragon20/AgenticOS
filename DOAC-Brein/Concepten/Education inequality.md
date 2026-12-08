@@ -18,4 +18,4 @@ afleveringen: 1
 - Aan kinderen uit de binnenstad zegt hij dat ze 'set up to fail' werden (onderinvestering, zonering, slecht voedsel, geen financiële educatie), dat AI dat niet deed maar mensen, en dat AI nu een gereedschap is om het zelf op te lossen en niet bang voor te zijn. — [[0268 - will.i.am Opens Up “I Would Have Had Children 10 Years Ago!!!” Guilt, Sha]] `1:03:41`
 
 ## Verwant
-[[Mental health stigma]], [[Parenting]], [[Shame and guilt]], [[Future thinking]], [[Mentorship]], [[Competition]], [[Generative AI]], [[Likeness rights]], [[Fatherhood]], [[Data ownership]], [[ADHD]], [[Anxiety]], [[Artificial intelligence]], [[Creativity]], [[Relationship]]
+[[Future thinking]], [[Fatherhood]], [[Shame and guilt]], [[Relationships]], [[ADHD]], [[Creativity]], [[Competition]], [[Humility]], [[Entrepreneurship]], [[Artificial intelligence]], [[Data ownership]], [[Anxiety]], [[Parenting]], [[Mental health stigma]], [[Likeness rights]]

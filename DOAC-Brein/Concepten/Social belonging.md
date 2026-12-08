@@ -13,4 +13,4 @@ afleveringen: 1
 - Mensen blijven in huwelijken, bedrijven en teams die niet bij hen passen omdat het verlaten van de groep voelt als je tribe verliezen; de drang om erbij te horen is sterker dan de wens jezelf te zijn. — [[0195 - Bumble Founder World’s Youngest Female Self-Made Billionaire Whitney Wolf]] `08:24`
 
 ## Verwant
-[[Stress]], [[Nature vs nurture]], [[Psychologie]], [[Leadership]], [[Loneliness]], [[Risk taking]], [[Cyberbullying]], [[Guerrilla marketing]], [[Vulnerability]], [[Opportunity]], [[Purpose]], [[Perspective taking]], [[Burnout]], [[Product-market fit]], [[Work-life balance]]
+[[Resilience]], [[Marketing]], [[Work-life balance]], [[Postpartum depression]], [[Loneliness]], [[First principles thinking]], [[Cyberbullying]], [[Product-market fit]], [[Women's safety online]], [[Opportunity]], [[Burnout]], [[Vulnerability]], [[Nature vs nurture]], [[Self-compassion]], [[Trauma]]

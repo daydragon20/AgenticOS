@@ -19,7 +19,7 @@ concepten:
   - "[[Inflammation]]"
   - "[[Dopamine]]"
   - "[[Sugar addiction]]"
-  - "[[Cravings]]"
+  - "[[Craving]]"
   - "[[Fiber]]"
   - "[[Acetic acid]]"
   - "[[Calorie counting]]"
@@ -49,9 +49,9 @@ Glucosepieken (snelle stijgingen van bloedsuiker) liggen volgens Inchauspé onde
 ## Inzichten
 - Glucose is de favoriete energiebron van elke cel (hart, hersenen, spieren). Het probleem is niet glucose zelf maar te veel en te snel binnenkrijgen, zoals een plant verdrinkt in te veel water. `35:40` — [[Blood sugar]], [[Glucose spike]]
 - Ook mensen zonder diabetes krijgen vaak dagelijks glucosepieken zonder het te merken; dit werd pas rond 2018 duidelijk in onderzoek. `19:09` — [[Glucose spike]], [[Blood sugar]]
-- De daling na een piek activeert het 'craving center' in de hersenen, dat je zegt weer iets zoets te zoeken. Cravings zijn dus een biologisch gevolg van een piek, niet van zwakke wil. `21:12` — [[Cravings]], [[Glucose spike]], [[Sugar addiction]]
-- Zoet geeft een dopaminestoot, net als seks, games of drugs. De combinatie van piek-daling en dopamine houdt een suikerverslavingscyclus in stand; als je zoet een tijd schrapt verdwijnen cravings omdat de pieken wegvallen. `22:44` — [[Dopamine]], [[Sugar addiction]], [[Cravings]]
-- Klachten als cravings, acne, wisselende energie en hormonale problemen zijn volgens de gast signalen van het lichaam dat een glucose-achtbaan aan de gang is, geen sabotage. `23:46` — [[Glucose spike]], [[Cravings]]
+- De daling na een piek activeert het 'craving center' in de hersenen, dat je zegt weer iets zoets te zoeken. Cravings zijn dus een biologisch gevolg van een piek, niet van zwakke wil. `21:12` — [[Craving]], [[Glucose spike]], [[Sugar addiction]]
+- Zoet geeft een dopaminestoot, net als seks, games of drugs. De combinatie van piek-daling en dopamine houdt een suikerverslavingscyclus in stand; als je zoet een tijd schrapt verdwijnen cravings omdat de pieken wegvallen. `22:44` — [[Dopamine]], [[Sugar addiction]], [[Craving]]
+- Klachten als cravings, acne, wisselende energie en hormonale problemen zijn volgens de gast signalen van het lichaam dat een glucose-achtbaan aan de gang is, geen sabotage. `23:46` — [[Glucose spike]], [[Craving]]
 - Moderne fruit is eeuwenlang gekweekt om zoeter, sappiger en vezelarmer te zijn; de natuur bedoelde glucose in kleine, minder zoete, vezelrijke vruchten. Daarna is suiker geëxtraheerd tot tafelsuiker en frisdrank, wat de voedselomgeving vol pieken zet. `25:21` — [[Fiber]], [[Whole fruit]], [[Glucose spike]]
 - Veel pieken geven hersenmist doordat neuronen minder snel communiceren; op lange termijn is er een sterke link met dementie en Alzheimer. `27:25` ⚠️ *betwist* — [[Alzheimer's disease]], [[Glucose spike]], [[Mental health]]
 - Meer pieken betekent minder diepe en rustige slaap, en verergert menopauzeklachten. `28:27` — [[Sleep]], [[Glucose spike]]
@@ -77,8 +77,8 @@ Glucosepieken (snelle stijgingen van bloedsuiker) liggen volgens Inchauspé onde
 - **Beweeg ongeveer 10 minuten na het eten.** — Contraherende spieren halen glucose uit het bloed zodat er minder piek is. **Hoe:** Wandelen, opruimen, met de hond spelen, sporten of zittend kuitheffingen doen (soleusspier). `1:12:36` — [[Exercise]], [[Soleus muscle]], [[Glucose spike]]
 - **Doe kuitheffingen aan je bureau of in het vliegtuig na een maaltijd.** — De soleusspier is extra goed in het opnemen van glucose. **Hoe:** Op je tenen gaan en weer zakken terwijl je zit; niemand ziet het. `1:13:06` — [[Soleus muscle]], [[Exercise]]
 - **Neem een hartig ontbijt met eiwit, wat vet en eventueel vezels, en laat zoet weg.** — Het ontbijt bepaalt de glucose van de hele dag en geeft stabiele energie en minder cravings. **Hoe:** Eieren, vis, vlees, avocado, groenten; brood of zetmeel alleen voor smaak, niet als hoofdbestanddeel; geen zoet behalve hele vrucht. Voorbeeld: twee-eieren omelet met feta en tomaat. `1:03:16` — [[Breakfast]], [[Protein]], [[Glucose spike]]
-- **Vermijd granola, ontbijtgranen en havermout met banaan of honing als je klachten hebt.** — Dit zijn zoete ontbijten met grote pieken die de dag verstoren. **Hoe:** Kies hartig; wil je zoet, eet het als dessert na lunch of diner. *(voor: Wie last heeft van cravings, vermoeidheid, huid- of hormoonklachten.)* *(niet voor: Wie geen symptomen heeft hoeft er volgens de gast niets aan te veranderen.)* `1:09:00` — [[Breakfast]], [[Cravings]]
-- **Eet zoetigheid als dessert na een maaltijd in plaats van op een lege maag.** — Zo blijft de piek klein en start je de craving-cyclus niet. **Hoe:** Plaats het zoete na lunch of diner; combineer met vezels, eiwit of vet. `1:18:49` — [[Glucose spike]], [[Cravings]]
+- **Vermijd granola, ontbijtgranen en havermout met banaan of honing als je klachten hebt.** — Dit zijn zoete ontbijten met grote pieken die de dag verstoren. **Hoe:** Kies hartig; wil je zoet, eet het als dessert na lunch of diner. *(voor: Wie last heeft van cravings, vermoeidheid, huid- of hormoonklachten.)* *(niet voor: Wie geen symptomen heeft hoeft er volgens de gast niets aan te veranderen.)* `1:09:00` — [[Breakfast]], [[Craving]]
+- **Eet zoetigheid als dessert na een maaltijd in plaats van op een lege maag.** — Zo blijft de piek klein en start je de craving-cyclus niet. **Hoe:** Plaats het zoete na lunch of diner; combineer met vezels, eiwit of vet. `1:18:49` — [[Glucose spike]], [[Craving]]
 - **Kleed zetmeel en suiker aan met eiwit, vet of vezels.** — Verlaagt de snelheid waarmee glucose binnenkomt. **Hoe:** Bijvoorbeeld chocoladecake met Griekse yoghurt, of noten voor het koekje. `1:16:42` — [[Protein]], [[Fiber]], [[Glucose spike]]
 - **Eet het koekje of dessert niet op een lege maag.** — Glucose op een lege maag passeert direct de darm. **Hoe:** Eet eerst iets anders, zoals noten, daarna het zoete. `1:14:07` — [[Glucose spike]]
 - **Drink geen vruchtensap, of zie het als dessert.** — Het geeft de suiker van twee appels in seconden zonder vezels, ongeveer net zoveel als cola. **Hoe:** Gebruik hele vrucht in plaats van sap, gemixt, gedroogd of gepureerd. `1:05:21` — [[Whole fruit]], [[Fiber]], [[Glucose spike]]
@@ -184,7 +184,7 @@ Glucosepieken (snelle stijgingen van bloedsuiker) liggen volgens Inchauspé onde
 - Glucose Goddess Method - Jessie Inchauspé
 
 ## Concepten
-[[Glucose spike]], [[Blood sugar]], [[Insulin]], [[Insulin resistance]], [[Type 2 diabetes]], [[Glycation]], [[Mitochondria]], [[Inflammation]], [[Dopamine]], [[Sugar addiction]], [[Cravings]], [[Fiber]], [[Acetic acid]], [[Calorie counting]], [[Breakfast]], [[Whole fruit]], [[Exercise]], [[Soleus muscle]], [[PCOS]], [[Depersonalization]], [[Mental health]], [[Sleep]], [[Fertility]], [[Alzheimer's disease]], [[Carbohydrate]], [[Protein]]
+[[Glucose spike]], [[Blood sugar]], [[Insulin]], [[Insulin resistance]], [[Type 2 diabetes]], [[Glycation]], [[Mitochondria]], [[Inflammation]], [[Dopamine]], [[Sugar addiction]], [[Craving]], [[Fiber]], [[Acetic acid]], [[Calorie counting]], [[Breakfast]], [[Whole fruit]], [[Exercise]], [[Soleus muscle]], [[PCOS]], [[Depersonalization]], [[Mental health]], [[Sleep]], [[Fertility]], [[Alzheimer's disease]], [[Carbohydrate]], [[Protein]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Gezond eten zonder suiker en junk]] *(22 afl.)*

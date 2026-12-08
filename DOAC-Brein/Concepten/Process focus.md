@@ -19,4 +19,4 @@ afleveringen: 1
 - **Eén stap tegelijk bij overweldiging**: Erken het eindpunt maar focus op het proces → Vraag: kan ik de volgende meter of de komende vijf minuten doen? → Doe dat en vraag daarna opnieuw → Los het volgende probleem (zoals de afdaling) op als het zover is — [[0066 - I Won 11 World Titles Because They Said I Couldn't - Anna Hemmings MBE]] `46:07`
 
 ## Verwant
-[[Limiting belief]], [[Trust]], [[Extroversion]], [[Chronic fatigue syndrome]], [[Leadership]], [[Social connection]], [[Vulnerability]], [[Emotional suppression]], [[Growth through adversity]], [[Growth mindset]], [[Sport & topprestatie]], [[Visualization]], [[Goal setting]], [[Self-confidence]], [[Identity]]
+[[Extroversion]], [[Limiting belief]], [[Visualization]], [[Resilience]], [[Growth mindset]], [[Emotional suppression]], [[Environment]], [[Career change]], [[Healthy conflict]], [[Social connection]], [[Identity]], [[Chronic fatigue syndrome]], [[Mind-body connection]], [[Intrinsic motivation]], [[Sport & topprestatie]]

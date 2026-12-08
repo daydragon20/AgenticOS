@@ -20,7 +20,7 @@ concepten:
   - "[[Large language model]]"
   - "[[Synthetic biology]]"
   - "[[Synthetic pathogens]]"
-  - "[[Choke points]]"
+  - "[[Choke point]]"
   - "[[Public benefit corporation]]"
   - "[[Nation state]]"
   - "[[Regulation]]"
@@ -62,7 +62,7 @@ AI en gelijktijdige golven in synthetische biologie en robotica gaan enorme voor
 - Intelligentie wordt een nieuw soort kapitaal: net als een run op land of olie willen bedrijven en staten intelligentie bezitten, en wie macht heeft krijgt er een tool bij om die te versterken. `22:24` — [[Artificial intelligence]], [[Existential risk]]
 - Een genoom sequencen kost een miljoen keer minder dan het eerste in 2000, en we kunnen DNA steeds beter synthetiseren en aanpassen (langer houdbaar fruit, meer eiwit in vlees). `24:32` — [[Synthetic biology]]
 - Donkerste scenario: mensen experimenteren met gesynthetiseerde ziekteverwekkers die per ongeluk of opzettelijk besmettelijker of dodelijker zijn; daarvoor is containment nodig door toegang te beperken tot tools en kennis. `25:36` — [[Synthetic pathogens]], [[Containment]]
-- Ruwe dreiging: de beste AI-tools kunnen over enkele jaren nieuwe synthetische pandemische ziekteverwekkers ontwerpen; daarom moet toegang tot rekenkracht, modelsoftware, cloud-API's en bepaalde stoffen worden beperkt, vergelijkbaar met anthrax dat je niet online kunt kopen. Kleine ontwikkelaars zullen daar last van hebben. `26:39` — [[Synthetic pathogens]], [[Choke points]]
+- Ruwe dreiging: de beste AI-tools kunnen over enkele jaren nieuwe synthetische pandemische ziekteverwekkers ontwerpen; daarom moet toegang tot rekenkracht, modelsoftware, cloud-API's en bepaalde stoffen worden beperkt, vergelijkbaar met anthrax dat je niet online kunt kopen. Kleine ontwikkelaars zullen daar last van hebben. `26:39` — [[Synthetic pathogens]], [[Choke point]]
 - Het voorzorgsprincipe is nieuw: nooit eerder heeft men bij een technologie vooraf gezegd dat we langzaam moeten gaan en eerst geen kwaad moeten doen, ook al betekent dat voordelen opgeven tot beheersbaarheid zeker is. `27:42` — [[Precautionary principle]]
 - De race condition ('als ik het niet doe, doet de ander het') is een zelfvervullende voorspelling; er is ruimte voor samenwerking omdat iedereen belang heeft bij gezondheid en welzijn. `29:47` — [[Race condition]], [[Containment]]
 - Non-proliferatie van kernwapens is redelijk succesvol: slechts negen kernstaten, drie landen gaven ze op door sancties en prikkels, kleine groepen zijn grotendeels mislukt; maar uranium is duur en moeilijk, software niet. `30:51` — [[Proliferation]], [[Containment]]
@@ -81,7 +81,7 @@ AI en gelijktijdige golven in synthetische biologie en robotica gaan enorme voor
 - Regulering is essentieel maar niet genoeg: wetgevers begrijpen details nog niet, dus is er ook beweging, cultuur en veel experimenten met containmentstrategieën nodig; blijdschap dat het gesprek in de laatste zes maanden (na ChatGPT) mainstream werd. `1:06:30` — [[Regulation]], [[Containment]]
 - Korte-termijndenken (verkiezingscycli) maakt dat niemand verantwoordelijk is voor de 20-jarige toekomst; er ontbreekt een instelling voor mondiale technologiestabiliteit met een containmentstrategie die frictie kan inbrengen. Zij zou lijken op VN-Veiligheidsraad plus WTO. `1:09:05` — [[Short-termism]], [[Regulation]]
 - Extreme samenwerking ontstond historisch alleen na catastrofes (Hiroshima, Holocaust, WOII) of bij wederzijds verzekerde vernietiging met weinig partijen (negen kernstaten); bij AI zijn er meer actoren. Daarom moet het aantal actoren met toegang tot existentiële technologieën tot een minimum worden beperkt. `1:12:17` — [[Mutually assured destruction]], [[Containment]]
-- Choke points: fysieke kabels van het internet, en toegang tot chips (GPU's), die overheden kunnen beperken; zijn supercomputer kostte ongeveer 1,3 miljard dollar en is binnen een paar jaar iPhone-prijs. `1:15:24` — [[Choke points]]
+- Choke points: fysieke kabels van het internet, en toegang tot chips (GPU's), die overheden kunnen beperken; zijn supercomputer kostte ongeveer 1,3 miljard dollar en is binnen een paar jaar iPhone-prijs. `1:15:24` — [[Choke point]]
 - Belasting op AI-bedrijven vertraagt en bestuurt de technologie, maar vereist internationale coördinatie; bedrijven kunnen naar Dubai verhuizen, al blijft de concentratie van talent (Silicon Valley) voorlopig sterker. `1:18:04` — [[Regulation]], [[Short-termism]]
 - Gain-of-function-onderzoek zou na COVID en het Wuhan-lab (waarover men het niet eens wordt: lab of vleermuizen) gesloten moeten worden: als dit onderzoek ontsnapt kunnen we de beheersing in de biologie niet claimen; voorbeeld is ook mond- en klauwzeer in de jaren 90. Het gaat niet over of het een lab was, maar dat het denkbaar is. `1:22:16` ⚠️ *betwist* — [[Synthetic pathogens]], [[Containment]]
 - Autonomie die we niet moeten nastreven: AI die zichzelf zonder menselijk toezicht verbetert, of autonome militaire robots met dodelijk geweld. Zelfrijdende auto's zijn minder zorgwekkend omdat ze in een beperkt fysiek domein werken met telemetrie. `1:24:20` — [[Autonomous weapons]], [[Containment]]
@@ -104,7 +104,7 @@ AI en gelijktijdige golven in synthetische biologie en robotica gaan enorme voor
 2. Audits: auditen wat in open-sourcemodellen wordt gebouwd
 3. Choke points: toegang tot kabels, chips en cloud beperken
 4. Belasting op AI-bedrijven om herscholing en onderwijs te financieren en de technologie af te remmen (internationaal gecoördineerd)
-[[Containment]], [[Choke points]], [[Regulation]]
+[[Containment]], [[Choke point]], [[Regulation]]
 ### Defensief tegen AI-oplichting `59:08`
 1. Wees sceptisch bij verzoeken om geld, ook als de stem bekend klinkt
 2. Gebruik tweefactor- of meerfactorauthenticatie
@@ -184,7 +184,7 @@ AI en gelijktijdige golven in synthetische biologie en robotica gaan enorme voor
 - The Coming Wave - Mustafa Suleyman
 
 ## Concepten
-[[Artificial intelligence]], [[Containment]], [[Pessimism aversion trap]], [[Precautionary principle]], [[Proliferation]], [[Omni-use technology]], [[Race condition]], [[Scaling laws]], [[Large language model]], [[Synthetic biology]], [[Synthetic pathogens]], [[Choke points]], [[Public benefit corporation]], [[Nation state]], [[Regulation]], [[Short-termism]], [[Quantum computing]], [[Transhumanism]], [[Deepfake]], [[Cybersecurity]], [[Autonomous weapons]], [[Radical abundance]], [[Universal basic income]], [[Unemployment]], [[Existential risk]], [[Mutually assured destruction]], [[Open source]], [[Superintelligence]]
+[[Artificial intelligence]], [[Containment]], [[Pessimism aversion trap]], [[Precautionary principle]], [[Proliferation]], [[Omni-use technology]], [[Race condition]], [[Scaling laws]], [[Large language model]], [[Synthetic biology]], [[Synthetic pathogens]], [[Choke point]], [[Public benefit corporation]], [[Nation state]], [[Regulation]], [[Short-termism]], [[Quantum computing]], [[Transhumanism]], [[Deepfake]], [[Cybersecurity]], [[Autonomous weapons]], [[Radical abundance]], [[Universal basic income]], [[Unemployment]], [[Existential risk]], [[Mutually assured destruction]], [[Open source]], [[Superintelligence]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[AI-gesprek en kritische sparring]] *(6 afl.)*

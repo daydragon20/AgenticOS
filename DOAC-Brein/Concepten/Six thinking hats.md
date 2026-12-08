@@ -19,4 +19,4 @@ afleveringen: 1
 - **Zes denkhoeden**: Wit: feiten en data → Rood: gevoel en buik → Zwart: risico en wat kan misgaan → Geel: optimisme en wat kan goed gaan → Groen: nieuwe mogelijkheden en derde opties → Blauw: overzicht en besluit — [[0259 - The Brain Coach To The World's Top Leaders & Billionaires! 10 Steps To Ne]] `22:15`
 
 ## Verwant
-[[Zeigarnik effect]], [[Habit]], [[Dominant question]], [[Omega-3]], [[Methods]], [[Stress]], [[Limiting beliefs]], [[Motivation]], [[Mnemonics]], [[Speed reading]], [[Air pollution]], [[Habit stacking]], [[Skill]], [[Reticular activating system]], [[Cognitive types]]
+[[Motivation]], [[Microbiome]], [[Multiple intelligences]], [[Limiting belief]], [[Cognitive types]], [[Digital dementia]], [[Deliberate practice]], [[Learning]], [[Breathwork]], [[Environment]], [[Feynman technique]], [[Mnemonics]], [[Lifelong learning]], [[Habit]], [[Mindset]]

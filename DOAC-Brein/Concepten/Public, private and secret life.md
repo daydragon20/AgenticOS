@@ -16,4 +16,4 @@ afleveringen: 1
 - Iedereen leeft drie levens: publiek, privé en geheim. Spionage verplaatst iemand van publiek naar privé naar geheim; in het geheime leven wil iedereen eigenlijk iemand die ze kunnen vertrouwen, dus wie daar komt wordt nooit meer losgelaten, zelfs na verraad. — [[0330 - CIA Spy Leave The USA Before 2030!, Why You Shouldn't Trust Your Gut!, I]] `1:15:45`
 
 ## Verwant
-[[Parenting]], [[Career]], [[Motivation]], [[Lying]], [[Trust]], [[Perception]], [[SADRAT]], [[Messaging and narrative]], [[Perspective]], [[Childhood trauma]], [[Work-life balance]], [[Action]], [[Espionage]], [[Active listening]], [[Ideology]]
+[[Active listening]], [[Motivation]], [[Customer lifetime value]], [[Intuition]], [[Fear]], [[Marketing]], [[Childhood trauma]], [[RICE]], [[Work-life balance]], [[Geopolitics]], [[Two-in-one technique]], [[Training]], [[Identity]], [[Career]], [[Ideology]]

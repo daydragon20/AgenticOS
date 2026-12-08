@@ -63,4 +63,4 @@ afleveringen: 6
 - **AI-leerplan voor meer inkomen**: Geef een AI je vaardigheden, interesses en huidige baan. → Noem je doel (bijvoorbeeld +100.000 in 12 maanden). → Vraag naar specifieke vaardigheden en een weekprogramma bij twee uur per dag. → Volg het plan en toon vaardigheden. — [[0527 - The Woman Who Makes Millionaires Only 1% of People Do This! The PPF Frame]] `1:15:53`
 
 ## Verwant
-[[Parenting]], [[Career]], [[Motivation]], [[Social media]], [[Resilience]], [[Happiness]], [[Mental health]], [[Communication]], [[Entrepreneurship]], [[Storytelling]], [[Focus]], [[Hiring]], [[Habit]], [[Leadership]], [[Personal brand]]
+[[Motivation]], [[Resilience]], [[Career]], [[Entrepreneurship]], [[Mental health]], [[Social media]], [[Parenting]], [[Happiness]], [[Communication]], [[Storytelling]], [[Focus]], [[Hiring]], [[Comparison]], [[Deliberate practice]], [[Growth mindset]]

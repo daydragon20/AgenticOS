@@ -20,4 +20,4 @@ afleveringen: 2
 - Bij endometriose kan koud water rond ovulatie de ontstekingsreactie en groei van endometriumweefsel buiten de baarmoeder verminderen (bewijs voor oorzaak nog onduidelijk). Bij PCOS draait het om insulineresistentie: intensiteit en krachttraining, en HRV in plaats van cyclus als stressmaat. ⚠️ — [[0426 - The Exercise & Nutrition Scientist The Truth About Exercising On Your Per]] `1:55:12`
 
 ## Verwant
-[[Omega-3]], [[Sauna]], [[Vitamin D]], [[Cortisol]], [[Sleep]], [[Brain reserve]], [[Screen time]], [[Gewoonten]], [[Traumatic brain injury]], [[Toxins]], [[Brain health]], [[Loneliness]], [[Inflammation]], [[Sleep apnea]], [[Beweging]]
+[[Vitamin D]], [[Cortisol]], [[Omega-3]], [[Sauna]], [[Sleep]], [[Automatic negative thoughts]], [[ADHD]], [[Cerebral blood flow]], [[Dopamine]], [[Loneliness]], [[Brain reserve]], [[Gender]], [[Media]], [[Prefrontal cortex]], [[Gewoonten]]

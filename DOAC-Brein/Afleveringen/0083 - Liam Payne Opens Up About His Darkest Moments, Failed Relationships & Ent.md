@@ -34,7 +34,7 @@ concepten:
   - "[[Meditation]]"
   - "[[Intrinsic motivation]]"
   - "[[Burnout]]"
-  - "[[Role models]]"
+  - "[[Role model]]"
   - "[[Happiness]]"
 status: samengevat
 ---
@@ -104,7 +104,7 @@ Liam Payne vertelt hoe jong beroemd worden hem een mensen-pleaser met weinig eig
 - Steven's formule voor geluk is een zinvolle uitdaging met mensen van wie je houdt; zonder doel na een topprestatie (Olympiërs, Tyson Fury, Gary Vee over zijn exit) raak je gedesoriënteerd. `1:27:20` — [[Purpose]], [[Happiness]]
 - Na de piek van One Direction (stadions van tientallen duizenden) is er een limbo en de druk om terug te komen; Liam zegt dat de einde van de band een opluchting was omdat het hem anders zou doden. `1:28:53` — [[Fame]], [[Mental health]], [[Purpose]]
 - Meditatie lukt Liam niet makkelijk, zijn gedachten blijven racen; hij blijft elke ochtend proberen, ook met trucs zoals twee zintuigen tegelijk focussen. `1:30:24` — [[Meditation]]
-- Zelfrespect betekent dat je 's ochtends en 's avonds tevreden bent; om te groeien kijk je naar je helden, bepaal je welke eigenschappen je bewondert en leen je die, zoals een dragon uit bestaande dieren is samengesteld. Liam wil de volledige inzet van Christian Bale leren. `1:34:32` — [[Self-respect]], [[Role models]]
+- Zelfrespect betekent dat je 's ochtends en 's avonds tevreden bent; om te groeien kijk je naar je helden, bepaal je welke eigenschappen je bewondert en leen je die, zoals een dragon uit bestaande dieren is samengesteld. Liam wil de volledige inzet van Christian Bale leren. `1:34:32` — [[Self-respect]], [[Role model]]
 
 ## Concreet advies
 - **Bouw je gym-routine langzaam op en kies kleine overwinningen.** — Als je meteen 45 minuten probeert, haak je af; de kleine overwinning dat je het voor jezelf deed telt. **Hoe:** Ga de eerste dag alleen kijken en beweeg wat; begin met 15 à 20 minuten en voeg telkens 5 minuten toe; reken op ongeveer drie maanden voor betekenisvolle verandering; Liam zit inmiddels op ongeveer een uur en 10 minuten. *(voor: Wie lang niet heeft gesport.)* `09:50` — [[Gym]], [[Small wins]]
@@ -127,7 +127,7 @@ Liam Payne vertelt hoe jong beroemd worden hem een mensen-pleaser met weinig eig
 - **Zoek een zinvolle uitdaging met mensen van wie je houdt.** — Dat is de combinatie die Steven als bron van geluk ziet; zonder doel desoriënteer je na een topprestatie. **Hoe:** Kies iets wat niet makkelijk is (anders is je motivatie laag) en doe het met geliefden; houd een nieuw doel klaar na een piek. `1:27:20` — [[Purpose]], [[Happiness]]
 - **Gebruik gratis, simpele momenten zoals een zonsopgang om het moment te voelen.** — Het is gratis en Liam noemt het een van zijn mooiste ervaringen. **Hoe:** Sta vroeg op, loop of ren buiten en kijk naar de zonsopgang zonder het spiritueel te hoeven maken. `1:25:44` — [[Happiness]], [[Meditation]]
 - **Blijf elke ochtend meditatie proberen, ook als je hoofd druk is.** — Het helpt om in het moment te zijn; Liam heeft het nog niet onder de knie maar blijft oefenen. **Hoe:** Probeer technieken zoals twee zintuigen tegelijk gebruiken (bijvoorbeeld horen en voelen) of kralen vasthouden; Liam oefent in de douche. `1:31:25` — [[Meditation]]
-- **Leen eigenschappen van je helden om jezelf te laten groeien.** — Zo bouw je zelfrespect, 's ochtends en 's avonds; dragons zijn ook samengesteld uit bestaande dieren. **Hoe:** Vraag bij elk idool wat je bewondert en wat je zelf nog niet hebt; bouw dat in je eigen karakter in. `1:34:32` — [[Role models]], [[Self-respect]]
+- **Leen eigenschappen van je helden om jezelf te laten groeien.** — Zo bouw je zelfrespect, 's ochtends en 's avonds; dragons zijn ook samengesteld uit bestaande dieren. **Hoe:** Vraag bij elk idool wat je bewondert en wat je zelf nog niet hebt; bouw dat in je eigen karakter in. `1:34:32` — [[Role model]], [[Self-respect]]
 
 ## Protocollen
 ### Gym-opbouw van Liam `09:50`
@@ -236,7 +236,7 @@ Liam Payne vertelt hoe jong beroemd worden hem een mensen-pleaser met weinig eig
 - Happy Sexy Millionaire - Steven Bartlett
 
 ## Concepten
-[[Fame]], [[Alcohol]], [[Sobriety]], [[Addiction]], [[Therapy]], [[Small wins]], [[Routine]], [[Gym]], [[Perfectionism]], [[People pleasing]], [[Relationships]], [[Loneliness]], [[Mental health]], [[Self-respect]], [[Purpose]], [[Money]], [[Investing]], [[Social media]], [[Cryptocurrency]], [[NFT]], [[Inner child]], [[Parenting]], [[Meditation]], [[Intrinsic motivation]], [[Burnout]], [[Role models]], [[Happiness]]
+[[Fame]], [[Alcohol]], [[Sobriety]], [[Addiction]], [[Therapy]], [[Small wins]], [[Routine]], [[Gym]], [[Perfectionism]], [[People pleasing]], [[Relationships]], [[Loneliness]], [[Mental health]], [[Self-respect]], [[Purpose]], [[Money]], [[Investing]], [[Social media]], [[Cryptocurrency]], [[NFT]], [[Inner child]], [[Parenting]], [[Meditation]], [[Intrinsic motivation]], [[Burnout]], [[Role model]], [[Happiness]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Redenen om in therapie te gaan]] *(8 afl.)*

@@ -140,4 +140,4 @@ afleveringen: 40
 - **Micro-moment van mindfulness**: Voel de grond onder je voeten. → Merk je schouders op en laat ze zakken. → Merk je ademhaling op. → Doe dit in wachtrijen en files in plaats van je telefoon te pakken. — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]] `1:25:00`
 
 ## Verwant
-[[Trauma]], [[Grief]], [[Relationships]], [[Purpose]], [[Communication]], [[Sleep]], [[Authenticity]], [[Happiness]], [[Parenting]], [[Exercise]], [[Stress]], [[Social media]], [[Resilience]], [[Leadership]], [[Loneliness]]
+[[Relationships]], [[Trauma]], [[Grief]], [[Purpose]], [[Communication]], [[Sleep]], [[Authenticity]], [[Happiness]], [[Exercise]], [[Parenting]], [[Stress]], [[Social media]], [[Resilience]], [[Leadership]], [[Creativity]]

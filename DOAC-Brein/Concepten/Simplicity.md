@@ -27,4 +27,4 @@ afleveringen: 4
 - Zeer goede ondernemers kunnen op en neer schakelen tussen detail en overzicht en complexe ideeën vereenvoudigen; Steve Jobs kon zich inleven in wat technische oplossingen betekenden zonder zelf te programmeren. — [[0285 - Spotify Founder “Spotify Was A Stupid Idea!” How A 23 Year Old Shy, Under]] `55:13`
 
 ## Verwant
-[[Purpose]], [[Depression]], [[Self-awareness]], [[Social connection]], [[Extrinsic motivation]], [[Conformity]], [[Anxiety]], [[Intrinsic motivation]], [[Fear of failure]], [[Hedonic adaptation]], [[Dyslexia]], [[Failure]], [[Hiring]], [[Delegation]], [[Leadership]]
+[[Purpose]], [[Depression]], [[Extrinsic motivation]], [[Social connection]], [[Self-awareness]], [[Conformity]], [[Intrinsic motivation]], [[Anxiety]], [[Relationships]], [[Dyslexia]], [[Risk taking]], [[Fear of failure]], [[Hedonic adaptation]], [[Failure]], [[Hiring]]

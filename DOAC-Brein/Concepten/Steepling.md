@@ -16,4 +16,4 @@ afleveringen: 1
 - Steepling is het krachtigste vertrouwensgebaar (Merkel, Musk, Steve Jobs), maar reserveer het voor nadrukpunten; kijk naar de spreker aan je eigen kant om zijn gewicht te vergroten. — [[0463 - Former FBI Agent If They Do This Please RUN! Narcissists Favourite Trick]] `1:03:49`
 
 ## Verwant
-[[Stress]], [[Synchrony]], [[Glabella furrowing]], [[Leadership]], [[Handshake]], [[Beauty dividend]], [[Self-mastery]], [[Observation]], [[Comfort and discomfort]], [[Confidence]], [[Psychopathy]], [[Thin-slice judgment]], [[Eye contact]], [[Mirroring]], [[Height dividend]]
+[[Self-mastery]], [[Body language]], [[Psychological comfort]], [[Glabella furrowing]], [[Beauty dividend]], [[Suprasternal notch]], [[Nonverbal communication]], [[Confidence]], [[Observation]], [[Eye contact]], [[Comfort and discomfort]], [[Psychopathy]], [[Control of time]], [[Narcissism]], [[Still face experiment]]

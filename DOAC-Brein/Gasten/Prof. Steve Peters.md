@@ -10,4 +10,4 @@ Psychiater, arts en hoogleraar, auteur van The Chimp Paradox en A Path Through t
 - [[0215 - The Mindset Doctor The Secret Man Behind The World's Top Performers Steve]] — Peters legt uit dat de geest uit drie systemen bestaat: de Human (logisch, traag), de Chimp (emotioneel, impulsief, snel) en de Computer (automatische overtuigingen en gewoonten)
 
 ## Belangrijkste concepten
-[[Chimp model]], [[Grief]], [[Self-image]], [[Emotional regulation]], [[Heartbreak]], [[Drives]], [[Belonging]], [[Social media]], [[Stress]], [[Cortisol]], [[Anxiety]], [[Uncertainty]], [[Trust]], [[Habit]], [[Beliefs]]
+[[Chimp model]], [[Emotional regulation]], [[Grief]], [[Self-image]], [[Heartbreak]], [[Drives]], [[Belonging]], [[Social media]], [[Stress]], [[Cortisol]], [[Anxiety]], [[Uncertainty]], [[Trust]], [[Habit]], [[Belief]]

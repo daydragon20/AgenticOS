@@ -17,4 +17,4 @@ afleveringen: 1
 - Te veel focus op wat nu werkt laat je nieuwe kansen missen (innovator's dilemma); beide, flaren en focussen, zijn nodig. Google's 20%-tijd werd later aangepast. — [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]] `1:04:06`
 
 ## Verwant
-[[Five-minute favor]], [[Constraints]], [[Positive labeling]], [[Luck]], [[Experience design]], [[Reputation]], [[Goal setting]], [[Narrative identity]], [[Conflict resolution]], [[Experimentation]], [[Failure resume]], [[Attention]], [[Networking]], [[Resilience]], [[Incentives]]
+[[Luck]], [[Resilience]], [[Reputation]], [[Experience design]], [[Constraints]], [[AI]], [[Mindset]], [[Positive labeling]], [[Values]], [[Risk profile]], [[Attention]], [[Conflict resolution]], [[Networking]], [[Gratitude]], [[Goal setting]]

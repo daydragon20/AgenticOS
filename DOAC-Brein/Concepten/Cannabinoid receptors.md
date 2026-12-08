@@ -14,4 +14,4 @@ afleveringen: 1
 - Hof's ademtechniek activeert het sympathische zenuwstelsel en het periaqueductale grijs in de hersenstam, wat cannabinoïden en opioïden vrijmaakt (gevoel van welzijn, minder angst). ⚠️ — [[0362 - Wim Hof They’re Lying To You About Disease & Inflammation!]] `51:02`
 
 ## Verwant
-[[Meditation]], [[Stress]], [[Autonomic nervous system]], [[Immune system]], [[Purpose]], [[Healthcare system]], [[Autoimmune disease]], [[Comfort zone]], [[Mindfulness]], [[Trauma]], [[Life force]], [[Psychiatry]], [[Intermittent fasting]], [[Resilience]], [[Interoception]]
+[[Resilience]], [[Life force]], [[Cold exposure]], [[Breathwork]], [[Personal responsibility]], [[Autoimmune disease]], [[Mindfulness]], [[Intermittent fasting]], [[Meditation]], [[Carbon dioxide]], [[Immune system]], [[Healthcare system]], [[Trauma]], [[Comfort zone]], [[Interoception]]

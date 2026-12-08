@@ -39,4 +39,4 @@ afleveringen: 5
 - **Verzadigingschecklist**: Eiwit prioriteren → Vezels toevoegen → Voedsel met veel water kiezen en op dorst letten — [[0223 - The No.1 Health Expert The One Food (WE ALL EAT) That's Slowly Hurting Us]] `43:15`
 
 ## Verwant
-[[Sleep]], [[Satiety]], [[Insulin resistance]], [[Gut microbiome]], [[Exercise]], [[Ultra-processed food]], [[Depression]], [[Caffeine]], [[Mediterranean diet]], [[Dopamine]], [[Cholesterol]], [[Cortisol]], [[Visceral fat]], [[Fasting]], [[Autophagy]]
+[[Sleep]], [[Exercise]], [[Satiety]], [[Ultra-processed food]], [[Insulin resistance]], [[Gut microbiome]], [[Depression]], [[Caffeine]], [[Visceral fat]], [[Dopamine]], [[Cortisol]], [[Mediterranean diet]], [[Cholesterol]], [[Intermittent fasting]], [[Fasting]]

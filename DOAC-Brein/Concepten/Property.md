@@ -16,4 +16,4 @@ afleveringen: 1
 - Hij verliet zijn gemeentewoning en kocht die niet toen hem dat werd aangeraden, omdat de adviseurs zelf geen huis bezaten; achteraf noemt hij dat een domme fout (korting en eerste trede op de ladder). Hij dacht ook dat vastgoed alleen was om in te wonen. — [[0132 - Wretch 32 How To Build Unstoppable Self-Belief]] `46:28`
 
 ## Verwant
-[[Investing]], [[Consistency]], [[Mentorship]], [[Presence]], [[Imposter syndrome]], [[Work-life balance]], [[Fame]], [[Fatherhood]], [[Gang violence]], [[Self-worth]], [[Obsession]], [[Networking]], [[Resilience]], [[Quality]], [[Legacy]]
+[[Resilience]], [[Fatherhood]], [[Presence]], [[Investing]], [[Work-life balance]], [[Quality]], [[Mindset]], [[Fame]], [[Entrepreneurship]], [[Consistency]], [[Imposter syndrome]], [[Networking]], [[Obsession]], [[Gang violence]], [[Calling]]

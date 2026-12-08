@@ -16,4 +16,4 @@ afleveringen: 1
 - Ze ging bij Fox News bewust naar een publiek met een andere kijk omdat open geesten kunnen luisteren; haar uitgangspunt is dat je nooit de luxe hebt oncomfortabele situaties te vermijden. — [[0524 - Kamala Harris America Is At Breaking Point & I'm Deeply Concerned About T]] `1:03:22`
 
 ## Verwant
-[[Self-actualization]], [[Mentorship]], [[Self-limiting beliefs]], [[Trust]], [[Imposter syndrome]], [[Stress management]], [[Gaslighting]], [[Misinformation]], [[Post-achievement depression]], [[Trauma]], [[Scapegoating]], [[Amygdala]], [[Misdirection]], [[Voting age]], [[Exercise]]
+[[Resilience]], [[Marketing]], [[Gaslighting]], [[Voting age]], [[Post-achievement depression]], [[Exercise]], [[Misdirection]], [[Entrepreneurship]], [[Imposter syndrome]], [[Social support]], [[First impression]], [[Return on investment]], [[Trauma]], [[Self-limiting beliefs]], [[Perfectionism]]

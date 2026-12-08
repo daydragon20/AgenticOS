@@ -18,4 +18,4 @@ afleveringen: 2
 - Ondanks vooruitgang op burgerrechten, vrouwenrechten en LGBT-rechten is er economisch weinig om trots op te zijn. — [[0634 - Senator Bernie Sanders Iran Wasn't Trump's Idea. Someone Else Pushed Him]] `1:17:28`
 
 ## Verwant
-[[Campaign finance]], [[Populism]], [[Artificial intelligence]], [[Wealth tax]], [[Lobbying]], [[Unemployment]], [[Drone warfare]], [[Robotics]], [[Trickle-down economics]], [[Socialism]], [[Midterm elections]], [[Data center]], [[Consumer demand]], [[Capitalism]], [[Middle-out economics]]
+[[Campaign finance]], [[Wealth tax]], [[Lobbying]], [[Artificial intelligence]], [[Populism]], [[Hiring]], [[Oil price]], [[Socialism]], [[Universal basic income]], [[Geopolitics]], [[Regulation]], [[Data center]], [[Drone warfare]], [[Humanoid robot]], [[Midterm elections]]

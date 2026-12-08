@@ -21,4 +21,4 @@ afleveringen: 1
 - Jungle Keepers gebruikt social media en podcasts voor fondsenwerving; kleine maandelijkse donaties beschermen land en geven werk aan locals. — [[0551 - I Met An Uncontacted Tribe They Killed My Friend!]] `2:27:20`
 
 ## Verwant
-[[Technology and AI]], [[Persistence under uncertainty]], [[Mentorship]], [[Persistence]], [[Purpose]], [[Indigenous knowledge]], [[Snakes]], [[Failure]], [[News media]], [[Fundraising]], [[Relationships]], [[Climate]], [[Optimism]], [[Deforestation]], [[Social media]]
+[[Resilience]], [[Persistence under uncertainty]], [[Relationships]], [[Snakes]], [[Plant medicine]], [[Spirituality]], [[Indigenous knowledge]], [[Nature connection]], [[Anterior midcingulate cortex]], [[Persistence]], [[Survivorship bias]], [[Social media]], [[News media]], [[Deforestation]], [[Climate]]

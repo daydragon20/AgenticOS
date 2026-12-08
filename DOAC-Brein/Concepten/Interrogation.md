@@ -25,4 +25,4 @@ afleveringen: 1
 - **Spraakvaardigheid afstemmen (Miranda-methode)**: Laat de ander een tekst hardop lezen → Stel vragen waarvan je het antwoord al weet (naam, geboortedatum) → Beoordeel taalniveau en tempo → Pas jouw taal en tempo aan hun niveau aan — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `1:24:50`
 
 ## Verwant
-[[Predators]], [[Abuse]], [[Career]], [[Boundaries]], [[Exposure therapy]], [[Paralinguistics]], [[Security]], [[Adaptability]], [[Trust]], [[Leadership]], [[Perspective]], [[Confidence]], [[Self-regulation]], [[Relationships]], [[Authenticity]]
+[[Body language]], [[Social media algorithm]], [[Cognitive dissonance]], [[Hiring]], [[Abuse]], [[Relationships]], [[Exercise]], [[Confidence]], [[Psychological reactance]], [[Adaptability]], [[Cognitive load]], [[Boundaries]], [[Low vibration]], [[Procrastination]], [[Career]]

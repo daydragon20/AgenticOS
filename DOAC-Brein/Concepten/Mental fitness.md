@@ -28,4 +28,4 @@ afleveringen: 3
 - Echte bedrijfsservice is niet een dag liefdadigheid maar werk herontwerpen zodat mensen zich veilig, gehoord en gezien voelen. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `1:33:27`
 
 ## Verwant
-[[Leadership]], [[Remote work]], [[Communication]], [[Trust]], [[Loneliness]], [[Role model]], [[Mentoring]], [[Air quality]], [[Emotion vs logic]], [[Family support]], [[Police reform]], [[Work-life balance]], [[Collective responsibility]], [[Online abuse]], [[Authenticity]]
+[[Communication]], [[Leadership]], [[Remote work]], [[Loneliness]], [[Trust]], [[Collective responsibility]], [[Role model]], [[Emotion vs logic]], [[Regret]], [[Ambition]], [[Work-life balance]], [[Islamophobia]], [[Exercise]], [[Online abuse]], [[Police reform]]

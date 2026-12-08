@@ -20,4 +20,4 @@ afleveringen: 3
 - Spelen in spellen die iedereen kan spelen (zoals een huis kopen) levert lage rendementen op; zoek een spel waar jij een oneerlijk voordeel hebt (kennis, contacten). — [[0401 - The Investing & Crypto Expert We Only Have 6 Years Until Everything Chang]] `30:00`
 
 ## Verwant
-[[Entrepreneurship]], [[Career]], [[Emotional intelligence]], [[Wealth]], [[Trust]], [[Happiness]], [[Underdog advantage]], [[Motivation]], [[Firing]], [[Publicity]], [[Imposter syndrome]], [[Praise]], [[Systems]], [[Work-life balance]], [[Gender bias]]
+[[Entrepreneurship]], [[Emotional intelligence]], [[Career]], [[Wealth]], [[Happiness]], [[Trust]], [[Motivation]], [[Resilience]], [[Negativity]], [[Praise]], [[Hiring]], [[Investing in founders]], [[Ambition]], [[Underdog advantage]], [[Marketing]]

@@ -31,4 +31,4 @@ afleveringen: 3
 - **Groene thee met munt**: Zet groene thee in een theepot. → Voeg wat munt toe voor de smaak. → Laat trekken en drink als regelmatige gewoonte. — [[0501 - No.1 Herbal Medicine Expert This Over The Counter Drug Is Quietly Killing]] `1:47:26`
 
 ## Verwant
-[[Cardiovascular disease]], [[Chronic inflammation]], [[Sleep]], [[Inflammation]], [[Gut microbiome]], [[Polyphenols]], [[Dry mouth]], [[Systemic disease]], [[Gingivitis]], [[Probiotic]], [[Periodontitis]], [[Fusobacterium nucleatum]], [[Rheumatoid arthritis]], [[Smoking]], [[Pregnancy]]
+[[Chronic inflammation]], [[Sleep]], [[Probiotic]], [[Cardiovascular disease]], [[Inflammation]], [[Polyphenols]], [[Gut microbiome]], [[Xylitol]], [[Smoking]], [[Tooth decay]], [[Saliva]], [[Genetic predisposition]], [[Rheumatoid arthritis]], [[Dry mouth]], [[Systemic disease]]

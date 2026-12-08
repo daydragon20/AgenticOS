@@ -10,4 +10,4 @@ Hoogleraar biologie, genetica en biochemie aan Boston College, die volgens eigen
 - [[0598 - Cancer Researcher The Overlooked Research Cancer Patients Should Know]] — Seyfried stelt dat kanker en andere chronische ziekten voortkomen uit chronische schade aan de mitochondrien, waardoor cellen terugvallen op oeroude fermentatie met glucose en glutamine
 
 ## Belangrijkste concepten
-[[Cancer]], [[Metabolic therapy]], [[Warburg effect]], [[Mitochondria]], [[Fermentation]], [[Ketosis]], [[Glucose ketone index]], [[Glutamine]], [[Somatic mutation theory]], [[Fasting]], [[Reactive oxygen species]], [[Hyperbaric oxygen therapy]], [[Exercise]], [[Microplastics]], [[Caloric restriction]]
+[[Cancer]], [[Metabolic therapy]], [[Warburg effect]], [[Mitochondria]], [[Fermentation]], [[Ketosis]], [[Glucose Ketone Index]], [[Glutamine]], [[Somatic mutation theory]], [[Fasting]], [[Reactive oxygen species]], [[Hyperbaric oxygen therapy]], [[Exercise]], [[Microplastics]], [[Caloric restriction]]

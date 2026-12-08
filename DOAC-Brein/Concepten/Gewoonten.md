@@ -16,4 +16,4 @@ afleveringen: 2
 - **Drie stappen om aandacht terug te winnen (Haidt)**: Pak je ochtend- en avondroutine aan: bepaal de eerste zeven dingen na het ontwaken, de telefoon komt later. → Zet bijna alle notificaties uit; alleen essentiele zoals taxi-apps. → Haal alle slotmachine-apps van je telefoon. — [[0555 - Are Short-Form Videos Destroying Your Brain The Science Behind Digital Ad]] `2:12:53`
 
 ## Verwant
-[[Loneliness]], [[Trauma]], [[ADHD]], [[Dopamine]], [[Prefrontal cortex]], [[Brain reserve]], [[Screen time]], [[Omega-3]], [[Sauna]], [[Traumatic brain injury]], [[Toxins]], [[Brain health]], [[Inflammation]], [[Sleep apnea]], [[Beweging]]
+[[ADHD]], [[Dopamine]], [[Loneliness]], [[Prefrontal cortex]], [[Trauma]], [[Automatic negative thoughts]], [[Cerebral blood flow]], [[Brain reserve]], [[Gender]], [[Vitamin D]], [[Media]], [[Cortisol]], [[EMDR]], [[Omega-3]], [[Toxins]]

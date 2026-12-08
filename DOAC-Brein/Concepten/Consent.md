@@ -23,4 +23,4 @@ afleveringen: 2
 - Mannen die vrouwen doden verdedigen zich soms met 'ruwe consensuele seks'; de Britse wet is aangepast zodat dit minder werkt. — [[0361 - Casual Sex Is Almost Always Dangerous For Women! This Is What Casual Sex]] `1:32:25`
 
 ## Verwant
-[[Parenting]], [[Monogamy]], [[Infidelity]], [[Performance anxiety]], [[Childhood experiences]], [[Menopause]], [[Sensate focus]], [[Otherness]], [[Honeymoon phase]], [[Initiation]], [[Vibrator]], [[Sexual confidence]], [[Sexless relationship]], [[Spontaneous desire]], [[Foreplay]]
+[[Monogamy]], [[Parenting]], [[Clitoris]], [[Relationships]], [[Porn]], [[Dopamine]], [[Dating]], [[Orgasm gap]], [[Sensate focus]], [[Artificial intelligence]], [[Body image]], [[Otherness]], [[Responsive desire]], [[Initiation]], [[Foreplay]]

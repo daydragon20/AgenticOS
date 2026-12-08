@@ -14,4 +14,4 @@ afleveringen: 1
 - Mensen zoeken een balans tussen bekend en nieuw: een liedje werkt als het nieuw genoeg is en vaak genoeg gehoord is, daarna is het te vertrouwd. Daarom komen er altijd nieuwe automodellen, kapsels en mode; Coca-Cola's 'New Coke' was te nieuw, BlackBerry te traag. — [[0574 - Stanford Neuroscientist What Forgetting Your Dreams Says About Your Brain]] `53:23`
 
 ## Verwant
-[[REM sleep]], [[Sensory substitution]], [[Motivation]], [[Fluid intelligence]], [[Cortex]], [[Social connection]], [[Cognitive reserve]], [[In-group and out-group]], [[Synesthesia]], [[Dreaming]], [[Effort heuristic]], [[Echo chamber]], [[Neuroplasticity]], [[Crystallized intelligence]], [[Social media]]
+[[Motivation]], [[Internal model]], [[Echo chamber]], [[Cognitive dissonance]], [[Synesthesia]], [[Fluid intelligence]], [[Ulysses contract]], [[Effort heuristic]], [[Critical thinking]], [[Creativity]], [[Social connection]], [[Exercise]], [[Dehumanization]], [[Neuroplasticity]], [[Artificial intelligence]]

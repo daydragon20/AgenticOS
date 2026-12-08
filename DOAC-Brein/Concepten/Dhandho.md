@@ -21,4 +21,4 @@ afleveringen: 1
 - 99,99% van de startups is niet door venture capital gefinancierd (wasserette, restaurant, eBay-verkoper). Je hoeft dus geen tech te doen; kijk naar offering gaps. ⚠️ — [[0504 - Mohnish Pabrai (Billionaire Investor) The $100 Investment Hack That's Dis]] `1:22:18`
 
 ## Verwant
-[[Compound interest]], [[Law of large numbers]], [[Recruiting]], [[Givers and takers]], [[Leadership]], [[Customer feedback]], [[Rule of 72]], [[Integrity]], [[Risk management]], [[Index fund]], [[Offering gap]], [[Mental model]], [[Leverage]], [[Cloning]], [[Cost discipline]]
+[[Customer feedback]], [[Resilience]], [[Mental model]], [[Dollar cost averaging]], [[Law of large numbers]], [[Risk management]], [[Givers and takers]], [[Compound interest]], [[Margin of safety]], [[Offering gap]], [[Moat]], [[Leverage]], [[Rapid prototyping]], [[Integrity]], [[Happiness]]

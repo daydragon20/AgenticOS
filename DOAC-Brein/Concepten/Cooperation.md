@@ -18,4 +18,4 @@ afleveringen: 1
 - Algoritmes nemen macht weg maar de meeste macht ligt nog bij mensen. Elk mens heeft agency en dus verantwoordelijkheid. — [[0315 - Yuval Noah Harari The Urgent Warning They Hope You Ignore, “More War Is C]] `1:37:16`
 
 ## Verwant
-[[War]], [[Meditation]], [[Intimacy]], [[Trust]], [[Reskilling]], [[AI arms race]], [[Fiction (shared myths)]], [[Intelligence]], [[Free will]], [[Information diet]], [[Boredom]], [[Attention economy]], [[Universal basic income]], [[Inequality]], [[Artificial intelligence]]
+[[Attention economy]], [[War]], [[Fiction (shared myths)]], [[Information diet]], [[Intimacy]], [[Universal basic income]], [[Immortality]], [[Global order]], [[Meditation]], [[Intelligence]], [[Artificial intelligence]], [[Free will]], [[Reskilling]], [[Consciousness]], [[AI arms race]]

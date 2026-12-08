@@ -22,4 +22,4 @@ afleveringen: 1
 - **Signaal-ruis voor de dag**: Kies 3-5 cruciale dingen voor de volgende 18 wakkere uren. → Doe die eerst en laat ruis genegeerd. → Streef naar 80% signaal (Jobs), idealiter meer. — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]] `1:31:27`
 
 ## Verwant
-[[Energy resistance]], [[Red light therapy]], [[Nature exposure]], [[Chronic fatigue syndrome]], [[Gray hair]], [[Insulin resistance]], [[Mitophagy]], [[Purpose]], [[Burnout]], [[Hierarchy of energy needs]], [[Amyloid hypothesis]], [[Ketones]], [[Mitochondria]], [[Sickness behavior]], [[Energy budget]]
+[[Cancer metabolism]], [[Mitophagy]], [[Warburg effect]], [[Recovery]], [[Visceral fat]], [[Blood glucose]], [[Sickness behavior]], [[Exercise]], [[Mitochondria]], [[Chronic fatigue syndrome]], [[Cortisol]], [[Diabetes]], [[Intermittent fasting]], [[Gray hair]], [[Alzheimer's disease]]

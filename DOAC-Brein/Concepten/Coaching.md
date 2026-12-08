@@ -23,4 +23,4 @@ afleveringen: 2
 - **Zelfvertrouwen opbouwen in kleine stappen (leider voor medewerker)**: Geef een taak die je zeker aankan, niet triviaal maar niet te zwaar. → Laat de persoon die twee tot vijf keer succesvol uitvoeren. → Verhoog de taak (bijvoorbeeld van één naar twee squads). → Bij falen: reset een stap terug. → Bij overmoed: geef een taak die te groot is en laat de persoon onderweg door een ervaren collega bijsturen. — [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]] `20:15`
 
 ## Verwant
-[[Empathy]], [[Dopamine]], [[Ego]], [[Pyramid of intimacy]], [[Role model]], [[Boundaries]], [[Intimacy]], [[Vulnerability]], [[Self-sacrifice]], [[Monk mindset]], [[Self-reflection]], [[Self-worth]], [[Delayed gratification]], [[Quality time]], [[Paradox of choice]]
+[[Dopamine]], [[Empathy]], [[Ego]], [[Role model]], [[Pornography]], [[Self-reflection]], [[Paradox of choice]], [[Intimacy]], [[Quality time]], [[Pyramid of intimacy]], [[Self-sacrifice]], [[Spirituality]], [[Boundaries]], [[Fixer and project roles]], [[Long-distance relationship]]

@@ -16,4 +16,4 @@ afleveringen: 1
 - PANAS-test: vier profielen op basis van de intensiteit van positief en negatief affect: mad scientists (beide hoog, een kwart van de bevolking, veel ondernemers), cheerleaders (hoog positief, laag negatief), poets (hoog negatief, rumineren, creatief en romantisch) en judges (beide laag, bijvoorbeeld chirurgen en rechters). Elk profiel heeft een rol. — [[0317 - No. 1 Happiness Expert If Your Friends Get Divorced So Will You! Single F]] `1:00:37`
 
 ## Verwant
-[[Parenting]], [[Jealousy]], [[Habit]], [[Meaning]], [[Hedonic treadmill]], [[Satisfaction]], [[Metacognition]], [[Politics]], [[Leadership]], [[Learned helplessness]], [[Loneliness]], [[Negativity bias]], [[Journaling]], [[Social network]], [[Limbic system]]
+[[Emotional contagion]], [[Homeostasis]], [[Altruism]], [[Arrival fallacy]], [[Relationships]], [[Habit]], [[Dopamine]], [[Loneliness]], [[Dating]], [[Enjoyment]], [[Exercise]], [[Spirituality]], [[Limbic system]], [[Mindfulness]], [[Prefrontal cortex]]

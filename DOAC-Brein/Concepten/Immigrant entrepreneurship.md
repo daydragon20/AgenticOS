@@ -15,4 +15,4 @@ afleveringen: 1
 - Als samenleving moet je de frustratie en energie van jongeren in immigrantenwijken kanaliseren naar productieve voorbeelden (voetbal, muziek, ondernemen), anders komt het er als vernieling uit. — [[0098 - Klarna Founder From $0 to $46 Billion Sebastian Siemiatkowski]] `11:23`
 
 ## Verwant
-[[Parenting]], [[Positive spiral]], [[Boundaries]], [[Stress]], [[Alcoholism]], [[Inheritance]], [[Competition]], [[Learning by doing]], [[Benchmarking]], [[Remote work]], [[Co-founder alignment]], [[CTO]], [[Media scrutiny]], [[Work-life balance]], [[Challenge]]
+[[Forgiveness]], [[Money and happiness]], [[Work-life balance]], [[Founder commitment]], [[Technical hiring]], [[Challenge]], [[Competition]], [[Boundaries]], [[Entrepreneurship]], [[Media scrutiny]], [[Alcohol]], [[Learning by doing]], [[Contracts]], [[Rules]], [[Equity]]

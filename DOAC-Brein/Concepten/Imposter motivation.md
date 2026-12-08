@@ -13,4 +13,4 @@ afleveringen: 1
 - Hij ging naar New York om zijn ambitie te testen: liever mislukken dan later in een schommelstoel denken dat hij het niet geprobeerd had. Mogelijk dreef hem ook de wens iets te bewijzen aan zijn broers. — [[0163 - Soho House Founder How I Built The World’s Most Exclusive Club Nick Jones]] `43:27`
 
 ## Verwant
-[[Shyness]], [[Delegation]], [[Public company]], [[Mentoring]], [[Simplicity]], [[Leadership]], [[Innovation]], [[Customer obsession]], [[Customer feedback]], [[Work-life balance]], [[Word of mouth]], [[Failure]], [[Fundraising]], [[Dyslexia]], [[Membership]]
+[[Customer feedback]], [[Public company]], [[Word of mouth]], [[Customer obsession]], [[Work-life balance]], [[Community]], [[Entrepreneurship]], [[Hospitality]], [[Simplicity]], [[Fundraising]], [[Leadership]], [[Dyslexia]], [[Shyness]], [[Mentoring]], [[Failure]]

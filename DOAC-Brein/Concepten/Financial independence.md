@@ -47,4 +47,4 @@ afleveringen: 6
 - **Is hij financieel onafhankelijk?**: Bereken je jaarlijkse uitgaven → Vermenigvuldig met 25 → Vergelijk met je belegd vermogen (4% van dat vermogen is wat je kunt opnemen) — [[0545 - Passive Income Expert Buying A House Makes You Poorer Than Renting! Crypt]] `56:31`
 
 ## Verwant
-[[Compound interest]], [[Index fund]], [[Purpose]], [[Mortgage]], [[Happiness]], [[Parenting]], [[Courage]], [[Leadership]], [[Cash flow]], [[Relationships]], [[Trauma]], [[Networking]], [[Resilience]], [[Community]], [[Grief]]
+[[Compound interest]], [[Index fund]], [[Relationships]], [[Purpose]], [[Mortgage]], [[Happiness]], [[Resilience]], [[Courage]], [[Community]], [[Networking]], [[Parenting]], [[Trauma]], [[Leadership]], [[Grief]], [[Cash flow]]

@@ -20,4 +20,4 @@ afleveringen: 1
 - Time-restricted eating: ontbijt binnen een half uur na wakker worden dempt ghreline en cortisol; eet regelmatig met eiwit en vezels bij elke maaltijd; 12 uur eten en 12 uur niet; stop 2-3 uur voor bed zodat je parasympathisch kunt slapen. — [[0523 - Longevity Debate The Truth About Weight Loss, Muscle, and Creatine!]] `1:45:23`
 
 ## Verwant
-[[Menopause]], [[Creatine]], [[Polarized training]], [[Adaptive stress]], [[GLP-1 agonists]], [[Bone density]], [[Inflammation]], [[Collagen]], [[Sleep apnea]], [[Insulin resistance]], [[Muscle mass]], [[VO2 max]], [[Endocrine disruptors]], [[Hypothalamic amenorrhea]], [[Vitamin D]]
+[[Perimenopause]], [[Time-restricted eating]], [[Sprint interval training]], [[VO2 max]], [[Visceral fat]], [[Vitamin D]], [[Intermittent fasting]], [[Polarized training]], [[Adaptive stress]], [[Bone density]], [[Creatine]], [[GLP-1 agonist]], [[Fertility]], [[HIIT]], [[Mobility]]

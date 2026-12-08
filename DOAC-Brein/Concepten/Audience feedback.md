@@ -28,4 +28,4 @@ afleveringen: 2
 - Een lach moet soms uit toeval komen: een verhaal van zijn broer over dierenartsen bleek een maand later waar toen hij een echte dierenarts in het publiek had; dat moment van magie is het enige wat mensen onthouden en lukt niet op papier. — [[0109 - Russell Howard How To Laugh Through Fear, Anxiety & Imposter Syndrome]] `1:24:23`
 
 ## Verwant
-[[Social media]], [[Dopamine]], [[Gratitude]], [[Money]], [[Loneliness]], [[Materialism]], [[Retention]], [[Purpose]], [[Burnout]], [[Bullying]], [[Product-market fit]], [[Storytelling]], [[Work smart]], [[Relationships]], [[Authenticity]]
+[[Dopamine]], [[Gratitude]], [[Social media]], [[Storytelling]], [[Career exploration]], [[Growth mindset]], [[Relationships]], [[Dopamine detox]], [[Loneliness]], [[Product-market fit]], [[Hedonic adaptation]], [[Data-driven decisions]], [[Bullying]], [[Retention]], [[Long-distance relationship]]

@@ -13,4 +13,4 @@ afleveringen: 1
 - Op Darwins theorie is de kans nul dat een zintuig ooit gevormd is om enig aspect van objectieve werkelijkheid waarheidsgetrouw te tonen; zintuigen sturen alleen gedrag zodat je niet te snel sterft en kinderen krijgt. ⚠️ — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]] `11:23`
 
 ## Verwant
-[[Meditation]], [[Perception]], [[Curiosity]], [[Non-attachment]], [[Ethics of technology]], [[Simulation theory]], [[Spacetime]], [[Suffering]], [[Conscious agent theory]], [[Christianity]], [[Meaning of life]], [[Dreaming]], [[Trauma]], [[Artificial intelligence]], [[Evolution by natural selection]]
+[[Conscious agent theory]], [[Christianity]], [[Society]], [[Active inference]], [[Creativity]], [[Non-attachment]], [[Suffering]], [[Spirituality]], [[Identity]], [[Near-death experience]], [[Reality]], [[Meditation]], [[Acceptance]], [[Artificial intelligence]], [[Perception]]

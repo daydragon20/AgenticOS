@@ -29,4 +29,4 @@ afleveringen: 3
 - 15 minuten sauna na fietsen gaf in studies een grotere verbetering van cardiorespiratoire fitheid, cholesterol/lipiden en bloeddruk dan fietsen alleen. Ook een hot tub verbeterde de bloeddruk volgens een recente studie. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `2:18:22`
 
 ## Verwant
-[[Alcohol]], [[Zone 2 training]], [[Healthspan]], [[Insulin resistance]], [[Muscle mass]], [[Lifespan]], [[Intermittent fasting]], [[Slaap]], [[Glucose metabolism]], [[Mitochondria]], [[Glymphatic system]], [[Compound interest]], [[Beweging & sport]], [[Rucking]], [[Atherosclerosis]]
+[[Alcohol]], [[Slaap]], [[Healthspan]], [[Intermittent fasting]], [[Lifespan]], [[Insulin resistance]], [[Zone 2 training]], [[Muscle mass]], [[Mitochondria]], [[Glucose metabolism]], [[Endocrine disruptor]], [[Glymphatic system]], [[Medicine 3.0]], [[Voeding]], [[VO2 max]]

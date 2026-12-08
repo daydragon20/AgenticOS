@@ -17,4 +17,4 @@ afleveringen: 1
 - Verslaving duurt niet altijd een leven lang; de identiteit 'verslaafde' sluit je op, terwijl mensen verschillende trajecten hebben. — [[0473 - How Alcohol Rewires Your Brain and Increases Cancer Risk by 40%! The Alco]] `1:42:24`
 
 ## Verwant
-[[J-shaped curve]], [[Alcohol use disorder]], [[Alcohol unit]], [[Psilocybin]], [[Habit change]], [[Social connection]], [[Craft]], [[Motivational interviewing]], [[GLP-1]], [[Rat Park]], [[Trauma]], [[Naltrexone]], [[Neuroplasticity]], [[Adverse childhood experiences]], [[Opioid system]]
+[[Rat Park]], [[Habit change]], [[Alcohol use disorder]], [[Liver disease]], [[Recovery]], [[Stigma]], [[Dopamine]], [[Social connection]], [[Binge drinking]], [[Cancer risk]], [[Naltrexone]], [[Neuroplasticity]], [[Adverse childhood experiences]], [[Craft]], [[Motivational interviewing]]

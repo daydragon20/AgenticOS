@@ -6,7 +6,7 @@ type: thema
 117 afleveringen.
 
 ## Kernconcepten
-[[Leadership]], [[Resilience]], [[Work-life balance]], [[Company culture]], [[Hiring]], [[Authenticity]], [[Entrepreneurship]], [[Loneliness]], [[Grief]], [[Artificial intelligence]], [[Social media]], [[Purpose]], [[Delegation]], [[Imposter syndrome]], [[Empathy]], [[Remote work]], [[Focus]], [[Mentorship]], [[Failure]], [[Burnout]], [[Parenting]], [[Identity]], [[Trust]], [[Product-market fit]], [[Self-awareness]], [[Creativity]], [[Vulnerability]], [[Innovation]], [[Storytelling]], [[Active listening]], [[Decision making]], [[Community]], [[Team culture]], [[Happiness]], [[Anxiety]], [[Mental health]], [[Perfectionism]], [[Communication]], [[Risk taking]], [[Boundaries]]
+[[Leadership]], [[Resilience]], [[Work-life balance]], [[Company culture]], [[Hiring]], [[Authenticity]], [[Entrepreneurship]], [[Loneliness]], [[Imposter syndrome]], [[Grief]], [[Artificial intelligence]], [[Social media]], [[Purpose]], [[Delegation]], [[Mentorship]], [[Empathy]], [[Remote work]], [[Burnout]], [[Focus]], [[Failure]], [[Parenting]], [[Decision making]], [[Identity]], [[Trust]], [[Product-market fit]], [[Self-awareness]], [[Creativity]], [[Vulnerability]], [[Innovation]], [[Storytelling]], [[Active listening]], [[Community]], [[Team culture]], [[Happiness]], [[Anxiety]], [[Mental health]], [[Perfectionism]], [[Communication]], [[Risk taking]], [[Boundaries]]
 
 ## Afleveringen
 - [[0628 - 90 Million People Why Iran Is The Most Incompetent War In Human History]]

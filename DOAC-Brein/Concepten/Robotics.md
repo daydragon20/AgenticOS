@@ -19,4 +19,4 @@ afleveringen: 4
 - Het hoofdprobleem voor AI is niet ons doden maar zelfvoorzienend worden: robots die erts delven, metaal raffineren, fabrieken, datacenters en energiecentrales bouwen. Tot dat punt kan het zich vriendelijk gedragen en mensen helpen betere robots te bouwen. — [[0637 - He Turned Down $200 Million To Warn You They Hid The 60-Page AI Report!]] `1:36:46`
 
 ## Verwant
-[[Capitalism]], [[Cognitive bias]], [[Universal basic income]], [[Artificial intelligence]], [[AI governance]], [[Human connection]], [[Sycophancy]], [[AI alignment]], [[Superintelligence]], [[AI safety]], [[AI platforms]], [[Invention of more]], [[Surveillance]], [[Accountability]], [[Meditation]]
+[[Universal basic income]], [[AI governance]], [[Artificial intelligence]], [[Human connection]], [[Cognitive bias]], [[Capitalism]], [[Superintelligence]], [[Sycophancy]], [[AI alignment]], [[AI safety]], [[Military spending]], [[Invention of more]], [[Dystopia]], [[Game theory]], [[Mastery]]

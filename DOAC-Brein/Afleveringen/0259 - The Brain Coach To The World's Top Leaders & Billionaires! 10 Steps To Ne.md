@@ -10,7 +10,7 @@ themas:
   - "[[Voeding]]"
 concepten:
   - "[[Memory]]"
-  - "[[Limiting beliefs]]"
+  - "[[Limiting belief]]"
   - "[[Neuroplasticity]]"
   - "[[Mnemonics]]"
   - "[[Speed reading]]"
@@ -46,9 +46,9 @@ status: samengevat
 Er bestaat geen slecht of goed geheugen, alleen een getraind of ongetraind geheugen. Beperkende overtuigingen over jezelf bepalen wat je brein doet, dus mindset is de eerste hefboom. Kwik geeft een praktisch geheel: tien sleutels voor brein-gezondheid (voeding, bewegen, slaap, stress, leren), de PIE-methode om te onthouden, tips om drie keer sneller te lezen, en het Limitless-model (mindset, motivatie, methoden) om vast te zitten te doorbreken. Leren leren is volgens hem de hefboom onder alle andere vaardigheden.
 
 ## Inzichten
-- Een geheugen is niet slecht of goed maar getraind of ongetraind. Wie zichzelf vertelt dat hij namen niet kan onthouden, programmeert zijn brein om dat precies zo uit te voeren. `00:30` — [[Memory]], [[Limiting beliefs]]
-- Kwik had als kind een hersenletsel en werd in de klas het jongetje met het kapotte brein genoemd. Dat label werd zijn verklaring voor alles wat misging en daarmee zijn grens, tot hij leerde hoe je leert. `08:45` — [[Limiting beliefs]]
-- Wat je tegen jezelf zegt is het programma dat je brein draait. Een enkele negatieve gedachte ruïneert niets, maar elke dag herhaald wordt het een richting, zoals een donut per dag. `07:11` — [[Limiting beliefs]], [[Mindset]]
+- Een geheugen is niet slecht of goed maar getraind of ongetraind. Wie zichzelf vertelt dat hij namen niet kan onthouden, programmeert zijn brein om dat precies zo uit te voeren. `00:30` — [[Memory]], [[Limiting belief]]
+- Kwik had als kind een hersenletsel en werd in de klas het jongetje met het kapotte brein genoemd. Dat label werd zijn verklaring voor alles wat misging en daarmee zijn grens, tot hij leerde hoe je leert. `08:45` — [[Limiting belief]]
+- Wat je tegen jezelf zegt is het programma dat je brein draait. Een enkele negatieve gedachte ruïneert niets, maar elke dag herhaald wordt het een richting, zoals een donut per dag. `07:11` — [[Limiting belief]], [[Mindset]]
 - Veel afhankelijkheid van technologie als opslag, zoals de telefoon als geheugen, heet volgens Kwik digitale dementie: delen van het brein worden niet meer geoefend. `10:50` ⚠️ *betwist* — [[Digital dementia]], [[Memory]]
 - Cognitief gezien zakt het niveau vaak na het verlaten van school en bij pensioen, omdat mensen dan stoppen met leren. Als het brein met pensioen gaat, volgt het lichaam volgens Kwik snel. `11:21` ⚠️ *betwist* — [[Lifelong learning]]
 - Kwik verwijst naar een langlevenstudie bij nonnen (Aging with Grace): de helft van hun lange leven werd toegeschreven aan geloof en dankbaarheid, de andere helft aan levenslang leren. `11:52` ⚠️ *betwist* — [[Lifelong learning]], [[Longevity]]
@@ -67,7 +67,7 @@ Er bestaat geen slecht of goed geheugen, alleen een getraind of ongetraind geheu
 - Ongeveer een derde van je breinprestatie en geheugen ligt vast door genen, twee derde heb je zelf in de hand. Genen laden het pistool, levensstijl haalt de trekker over (bij Alzheimer). `50:46` ⚠️ *betwist* — [[Genetics]], [[Alzheimer's disease]]
 - Voor een goed geheugen bestaat geen magische pil, maar tien gebieden waarop je jezelf 0 tot 10 kunt beoordelen: dieet, ants, beweging, nutriënten, schone omgeving, brein beschermen, slaap, nieuw leren, stress en darm. `51:50` — [[Memory]], [[Brain nutrition]]
 - Suiker, alcohol en bewerkt voedsel zijn slecht voor het brein. Alcohol maakt je bewusteloos maar geeft geen goede diepe slaap en REM-slaap. `53:23` — [[Brain nutrition]], [[Sugar]], [[Sleep]]
-- Automatische negatieve gedachten (ants, van Dr. Daniel Amen) uitroeien is goed voor het brein. Voeg yet toe: ik heb geen goed geheugen, nog niet. `54:26` — [[Limiting beliefs]], [[Mindset]]
+- Automatische negatieve gedachten (ants, van Dr. Daniel Amen) uitroeien is goed voor het brein. Voeg yet toe: ik heb geen goed geheugen, nog niet. `54:26` — [[Limiting belief]], [[Mindset]]
 - Ritmisch bewegen tijdens het luisteren, zoals wandelen of de crosstrainer, laat mensen volgens Kwik informatie beter begrijpen en onthouden. Bewegen maakt BDNF aan, een soort meststof voor het brein. `55:27` ⚠️ *betwist* — [[Exercise]], [[BDNF]], [[Neuroplasticity]]
 - Een tekort aan vitamine D, omega-3 (DHA), vitamine C of B-vitamines laat je brein niet optimaal presteren. Een nutriëntenprofiel laat zien wat je mist. `55:59` — [[Brain nutrition]], [[Vitamin D]], [[Omega-3]]
 - Veel biohacking, zoals rode lampen en koude baden, bootst volgens Kwik de natuur na. De vier elementen in de ochtend: aarde (blote voeten), lucht (diepe ademhaling), water, vuur (zonlicht). `56:31` ⚠️ *betwist* — [[Circadian rhythm]], [[Breathwork]]
@@ -80,7 +80,7 @@ Er bestaat geen slecht of goed geheugen, alleen een getraind of ongetraind geheu
 - Een visuele wijzer (vinger, pen, muis) tijdens lezen trekt je aandacht mee omdat de mens op beweging let, en koppelt zicht aan tastzin. Het zou 25 tot 50 procent sneller lezen opleveren met gelijk of beter begrip. `1:09:27` ⚠️ *betwist* — [[Speed reading]]
 - Een fixatie is een stop van je ogen; beginners stoppen bij elk woord, getrainde lezers pakken met perifeer zicht drie of vier woorden per stop en lezen minder vermoeiend sneller. `1:11:32` — [[Speed reading]]
 - Subvocalisatie, de innerlijke stem tijdens lezen, beperkt je lezen tot je spreeksnelheid. 95 procent van de woorden zijn bekende woorden die je niet hardop hoeft te zeggen om ze te begrijpen. `1:13:04` ⚠️ *betwist* — [[Subvocalization]], [[Speed reading]]
-- Zeg niet ik heb geen motivatie, focus of geheugen: dat zijn processen die je doet. Door zelfspraak te veranderen van zelfstandig naamwoord naar werkwoord geef je jezelf een proces om te volgen. `1:14:37` — [[Mindset]], [[Limiting beliefs]]
+- Zeg niet ik heb geen motivatie, focus of geheugen: dat zijn processen die je doet. Door zelfspraak te veranderen van zelfstandig naamwoord naar werkwoord geef je jezelf een proces om te volgen. `1:14:37` — [[Mindset]], [[Limiting belief]]
 - Flow ontstaat op de rand waar uitdaging en vaardigheid elkaar ontmoeten: te moeilijk geeft stress, te makkelijk verveling. Kenmerken: je verliest je zelfgevoel, het gaat moeiteloos en je verliest tijdsbesef. `1:14:06` — [[Flow state]]
 - Het Zeigarnik-effect: een gestarte taak blijft open staan en trekt je naar afronding. Wie uitstelt kan dus gewoon ergens beginnen; de open lus brengt je in beweging, zoals series suspense gebruiken. `1:17:44` — [[Zeigarnik effect]], [[Procrastination]]
 - Leren leren is de lead domino: als je kunt focussen, lezen, begrijpen en onthouden, wordt elke andere vaardigheid makkelijker. `1:19:15` — [[Lifelong learning]], [[Learning]]
@@ -90,7 +90,7 @@ Er bestaat geen slecht of goed geheugen, alleen een getraind of ongetraind geheu
 - Mensen verlagen hun dromen uit angst voor de huidige situatie; Kwik zegt dat je ze moet upgraden door mindset, motivatie en methoden te verbeteren. `1:32:43` — [[Mindset]]
 
 ## Concreet advies
-- **Vervang het etiket ik heb een slecht geheugen door een nieuw verhaal en voeg het woord nog toe.** — Wat je jezelf vertelt programmeert je brein; consistentie telt, net als dagelijks een donut. **Hoe:** Zeg: ik heb nog geen goed geheugen. Merk op wanneer je jezelf beperkt, en koppel het aan wat je wel kunt oefenen. `00:30` — [[Limiting beliefs]], [[Mindset]]
+- **Vervang het etiket ik heb een slecht geheugen door een nieuw verhaal en voeg het woord nog toe.** — Wat je jezelf vertelt programmeert je brein; consistentie telt, net als dagelijks een donut. **Hoe:** Zeg: ik heb nog geen goed geheugen. Merk op wanneer je jezelf beperkt, en koppel het aan wat je wel kunt oefenen. `00:30` — [[Limiting belief]], [[Mindset]]
 - **Gebruik zes denkhoeden bij een lastige beslissing.** — Je kunt alleen kiezen op basis van wat je bewust ziet; veel mensen dragen altijd dezelfde hoed. **Hoe:** Neem een beslissing en loop de kleuren langs: wit (feiten en data), rood (gevoel), zwart (risico en wat kan misgaan), geel (optimisme en wat kan goed gaan), groen (nieuwe opties), blauw als laatste (overzicht en besluit). Kan ook met een team: iedereen dezelfde kleur of verschillende hoeden verdelen. `22:15` — [[Six thinking hats]], [[Decision making]]
 - **Ontdek je dominante vraag en stel een betere.** — De vraag stuurt je aandacht via het RAS en dus je gevoel, gedrag en resultaat. **Hoe:** Noteer welke vraag je het vaakst stelt, ook onbewust. Vervang destructieve vragen (waarom lukt dit mij nooit) door vragen als hoe maak ik dit beter. `30:31` — [[Dominant question]], [[Reticular activating system]]
 - **Besteed na elk uur podcast of boek een uur aan toepassen.** — Leren is niet hetzelfde als luisteren; zonder toepassing verandert niets. **Hoe:** Stel jezelf drie vragen: hoe kan ik dit gebruiken, waarom moet ik dit gebruiken, wanneer ga ik dit gebruiken. Zet de uitvoering in je agenda. `36:44` — [[Learning]], [[Habit stacking]]
@@ -231,7 +231,7 @@ Er bestaat geen slecht of goed geheugen, alleen een getraind of ongetraind geheu
 - The Diary of a CEO: The 33 Laws of Business and Life - Steven Bartlett
 
 ## Concepten
-[[Memory]], [[Limiting beliefs]], [[Neuroplasticity]], [[Mnemonics]], [[Speed reading]], [[Subvocalization]], [[Flow state]], [[Reticular activating system]], [[Dominant question]], [[Motivation]], [[Mindset]], [[Six thinking hats]], [[Multiple intelligences]], [[Zeigarnik effect]], [[Feynman technique]], [[Explanation effect]], [[Brain nutrition]], [[Sleep]], [[BDNF]], [[Gut-brain axis]], [[Digital dementia]], [[Lifelong learning]], [[Reading]], [[Cognitive types]], [[Habit stacking]]
+[[Memory]], [[Limiting belief]], [[Neuroplasticity]], [[Mnemonics]], [[Speed reading]], [[Subvocalization]], [[Flow state]], [[Reticular activating system]], [[Dominant question]], [[Motivation]], [[Mindset]], [[Six thinking hats]], [[Multiple intelligences]], [[Zeigarnik effect]], [[Feynman technique]], [[Explanation effect]], [[Brain nutrition]], [[Sleep]], [[BDNF]], [[Gut-brain axis]], [[Digital dementia]], [[Lifelong learning]], [[Reading]], [[Cognitive types]], [[Habit stacking]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Vitamine D meten en aanvullen]] *(24 afl.)*

@@ -16,4 +16,4 @@ afleveringen: 1
 - Echte levenssucces zit in vier beslissingen die je intentioneel neemt: hoe je over jezelf denkt, wat je voor geld doet, aan wie je je liefde geeft en hoe je anderen dient. — [[0119 - Jay Shetty The 3 Simple Things A Happy Life Needs]] `1:44:56`
 
 ## Verwant
-[[Accountability]], [[Meditation]], [[Stress]], [[Public speaking]], [[Self-awareness]], [[Loneliness]], [[Purpose]], [[Validation]], [[Flow state]], [[Visualization]], [[Behavior change]], [[Solitude]], [[Middle path]], [[Happiness]], [[Fear]]
+[[Solitude]], [[Visualization]], [[Fear]], [[Deliberate practice]], [[Breathwork]], [[Relationships]], [[Mindset]], [[Loneliness]], [[Flow state]], [[Meditation]], [[Self-awareness]], [[Public speaking]], [[Perspective shift]], [[Happiness]], [[Validation]]

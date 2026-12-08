@@ -15,4 +15,4 @@ afleveringen: 2
 - Mensen kunnen maar ca. 1.500 gezichten en namen opslaan (ca. 150 goed, Dunbar-getallen), dus je moet een slot veroveren; daarvoor heb je herhaling in meerdere contexten nodig. — [[0430 - The Money Making Expert The 7,11,4 Hack That Turns $1 Into $10K Per Month]] `25:15`
 
 ## Verwant
-[[Status]], [[Satiety]], [[Uncertainty]], [[Scarcity]], [[Self-efficacy]], [[Rucking]], [[Loneliness]], [[Scarcity loop]], [[Comfort zone]], [[Hedonic adaptation]], [[Solitude]], [[Exercise]], [[Intermittent fasting]], [[Perceived exertion]], [[Hero's journey]]
+[[Solitude]], [[Evolutionary mismatch]], [[Near miss]], [[Variable reward]], [[Loneliness]], [[Exercise]], [[Uncertainty]], [[Snacking]], [[Hedonic adaptation]], [[Intermittent fasting]], [[Hero's journey]], [[Prevalence-induced concept change]], [[Gratitude]], [[Satiety]], [[Self-efficacy]]

@@ -16,4 +16,4 @@ afleveringen: 1
 - Het idee dat vrachtwagenchauffeurs of alleenstaande moeders met drie banen ondernemers worden is onrealistisch; maar de werkelijke dystopie hangt af van of we het slecht beheren, want hetzelfde AI kan een utopie zijn waarin zij geen drie banen nodig hebben. — [[0499 - Ex-Google Exec (Mo Gawdat) on AI The Next 15 Years Will Be Hell Before We]] `01:11:54`
 
 ## Verwant
-[[AI platforms]], [[Invention of more]], [[Surveillance]], [[Accountability]], [[Meditation]], [[Meaning]], [[Robotics]], [[Leadership]], [[Entropy]], [[Self-awareness]], [[Journaling]], [[AGI]], [[Future]], [[Mutually assured prosperity]], [[Intelligence explosion]]
+[[Military spending]], [[Invention of more]], [[Dystopia]], [[Game theory]], [[Mastery]], [[Learning]], [[FACE RIPS]], [[Self-evolving AI]], [[Work-life balance]], [[Critical thinking]], [[Universal basic income]], [[Ethics]], [[Evolution]], [[AI governance]], [[Spirituality]]

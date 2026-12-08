@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 8
+afleveringen: 9
 ---
 # Strengths
 
-*Komt voor in 8 aflevering(en).*
+*Komt voor in 9 aflevering(en).*
 
 ## Hoe gasten het zien
 - Beter worden door je sterke punten te begrijpen en uit te bouwen in plaats van zwaktes te repareren. — [[0062 - World Leading Psychologist How to Succeed in Life & Work - Jamil Qureshi]]
@@ -13,6 +13,7 @@ afleveringen: 8
 - Focus op sterktes eerst, later pak je zwaktes aan. — [[0112 - Gymshark CEO How I Built A $1.5 Billion Business At 19 Ben Francis]]
 - Zet in op waar je goed in bent en blij van wordt in plaats van je zwaktes te verbeteren. — [[0118 - Rochelle Humes Learning To Be At Peace With Uncertainty]]
 - Een sterkte is een activiteit die je versterkt: je leunt ernaartoe, de tijd vliegt en je voelt je daarna authentiek, los van of je er goed in bent. — [[0140 - How To Find Ultimate Fulfilment At Work Marcus Buckingham]]
+- Sterk zijn is de werkelijkheid accepteren zoals die is, ook de delen die je niet bevallen. — [[0382 - Yuval Noah Harari This Election Will Tear The Country Apart! AI Will Cont]]
 
 ## Advies
 - **Werk aan je sterke punten in plaats van je zwaktes.** — Teams die een zwakte probeerden te versterken verzwakten hun sterkte. — [[0062 - World Leading Psychologist How to Succeed in Life & Work - Jamil Qureshi]] `17:31`
@@ -52,6 +53,7 @@ afleveringen: 8
 - Zijn eigen voorbeeld: zijn neiging ideeën meteen af te wijzen ziet zijn verloofde als onderdeel van zijn grondigheid, niet als schurk. Je kunt niet houden van wat je niet ziet; echt gezien worden is verleidelijk. — [[0140 - How To Find Ultimate Fulfilment At Work Marcus Buckingham]] `1:32:19`
 - Je kernkracht vinden begint bij wat je leuk vindt en waar je intrinsiek goed in bent; je bent zelf niet de beste rechter, dus vraag familie, vrienden en collega's naar je sterke en zwakke punten. — [[0169 - VP Of Meta Running A Trillion Dollar Business With An Incurable Illness N]] `1:26:53`
 - Zijn zoon werd geen goede student maar bouwde met strikt eigen interesses een sportbedrijf en stripbedrijf op (Religion of Sports met Tom Brady, vijf Emmys); focus op sterktes dus, niet op zwaktes. — [[0241 - Stress Is Hurting You! 5 Proven Steps To Reverse Its Effects Deepak Chopr]] `01:04:35`
+- Sterkte is de werkelijkheid accepteren zoals die is, ook de delen die niet passen bij je wereldbeeld; oorlog is een deel van de werkelijkheid weg willen laten verdwijnen (een heel volk). Een sterke leider erkent dat die mensen bestaan en zoekt hoe je met hen leeft. — [[0382 - Yuval Noah Harari This Election Will Tear The Country Apart! AI Will Cont]] `1:51:13`
 
 ## Protocollen
 - **Beperkende overtuiging ombouwen**: Benoem de beperkende overtuiging (bijvoorbeeld 'ik ben niet goed in verkopen') → Onderzoek hoe de overtuiging je nu dient en hoe niet (pro's en con's), niet waar hij vandaan komt → Zoek je sterktes en het bewijs ervoor → Formuleer een nieuwe, helpende overtuiging — [[0066 - I Won 11 World Titles Because They Said I Couldn't - Anna Hemmings MBE]] `20:50`
@@ -60,4 +62,4 @@ afleveringen: 8
 - **Rode draden in je werk weven**: Word wakker en vraag: welke rode draden kan ik vandaag weven (misschien vijf)? → Kies later een dag die helemaal rood is. → Vraag om meer van dat werk voor meer klanten of collega's. → Leer de vaardigheid die erbij hoort (bijvoorbeeld software voor e-mails die mensen openen). → Als na zes maanden niets past, neem dan een grotere stap en laat je liefde je gids zijn. — [[0140 - How To Find Ultimate Fulfilment At Work Marcus Buckingham]] `1:09:02`
 
 ## Verwant
-[[Resilience]], [[Failure]], [[Leadership]], [[Perspective]], [[Decision making]], [[Vulnerability]], [[Growth mindset]], [[Self-awareness]], [[Work-life balance]], [[Parenting]], [[Relationships]], [[Social media]], [[Communication]], [[Reframing]], [[Consistency]]
+[[Resilience]], [[Decision making]], [[Failure]], [[Relationships]], [[Social media]], [[Perspective]], [[Leadership]], [[Growth mindset]], [[Vulnerability]], [[Trust]], [[Self-awareness]], [[Work-life balance]], [[Parenting]], [[Communication]], [[Meditation]]

@@ -10,7 +10,7 @@ themas:
   - "[[Geluk & welzijn]]"
 concepten:
   - "[[Addiction]]"
-  - "[[Alcoholism]]"
+  - "[[Alcohol]]"
   - "[[Recovery]]"
   - "[[Twelve-step program]]"
   - "[[Attention seeking]]"
@@ -44,12 +44,12 @@ Steve-O legt uit hoe een kindertijd met een alcoholistische moeder, een afwezige
 
 ## Inzichten
 - Zijn aandachtsbehoefte komt voort uit een kindertijd met afwezige vader (vaker weg dan thuis), een drinkende moeder, opvoeding door inwonende hulpen en steeds verhuizen en nieuwe scholen; gebrek aan aandacht en toezicht vormde hem. `06:16` — [[Childhood trauma]], [[Attention seeking]], [[Attachment]]
-- Bij alcoholisme kan de alcoholist na een eerste drankje niet stoppen; hij zag als kind dat zijn moeder haar belofte 'dit keer maar een paar' telkens brak, en wist dat een enkel glas dagen of weken doordrinken betekende. `09:22` — [[Alcoholism]], [[Addiction]]
+- Bij alcoholisme kan de alcoholist na een eerste drankje niet stoppen; hij zag als kind dat zijn moeder haar belofte 'dit keer maar een paar' telkens brak, en wist dat een enkel glas dagen of weken doordrinken betekende. `09:22` — [[Alcohol]], [[Addiction]]
 - Ondanks dat hij het verwoestende effect van alcohol van dichtbij zag, begon hij zelf op zijn zestiende regelmatig te drinken in de overtuiging dat hij het wel zou kunnen genieten; dat toont de gekte van verslaving. `10:59` — [[Addiction]]
-- De alcoholisme in zijn familie aan moederskant sloeg nooit een generatie over; hij ziet een genetische component, maar vindt het minder belangrijk waarom iemand het wordt dan dat het gebeurt. `10:25` — [[Alcoholism]], [[Genetics]]
+- De alcoholisme in zijn familie aan moederskant sloeg nooit een generatie over; hij ziet een genetische component, maar vindt het minder belangrijk waarom iemand het wordt dan dat het gebeurt. `10:25` — [[Alcohol]], [[Genetics]]
 - Zijn stunts begonnen met liefdesverdriet: hij wilde dat zijn ex dacht dat hij ging sterven, en de video's werden steeds gevaarlijker. `18:21` — [[Attention seeking]]
 - Zijn theorie: het menselijk bestaan is een catch-22 van een overlevingsinstinct en de zekerheid van sterven; mensen gaan er mee om via kinderen, religie of het achterlaten van werk. Hij miste die uitwegen en dacht jong te sterven, dus daagde hij de dood uit met stunts. `23:05` — [[Fear of death]], [[Mortality]]
-- Als kind rekende hij uit dat hij bij het jaar 2000 25 zou zijn en dacht 'zo lang haal ik niet'; het gevoel dat er iets mis met hem was ('defective') werd sterker en past volgens hem bij alcoholisme. `27:17` — [[Childhood trauma]], [[Alcoholism]]
+- Als kind rekende hij uit dat hij bij het jaar 2000 25 zou zijn en dacht 'zo lang haal ik niet'; het gevoel dat er iets mis met hem was ('defective') werd sterker en past volgens hem bij alcoholisme. `27:17` — [[Childhood trauma]], [[Alcohol]]
 - Het gevoel van defect-zijn en de standaardgedachte dat alles niet goed komt verdwijnt niet door succes of herstel; het wordt beter en fluctueert maar de angst en stress blijven als standaardinstelling. `29:24` — [[Anxiety]], [[Recovery]]
 - Therapie of medicatie lost deze diepe programmering vaak niet op; dat besef helpt mensen die zich tekortgeschoten voelen in hun herstel, omdat het hen menselijk maakt. `30:28` — [[Therapy]]
 - Succesvolle mensen waren vaak vredelievender voor hun succes; wie niets heeft hoeft alleen aan de volgende maaltijd te denken, wie alles heeft maakt zich zorgen over de laatste, en verlaat daardoor het hier en nu. `31:30` — [[Wealth]], [[Mindfulness]]
@@ -144,7 +144,7 @@ Steve-O legt uit hoe een kindertijd met een alcoholistische moeder, een afwezige
 - Professional Idiot
 
 ## Concepten
-[[Addiction]], [[Alcoholism]], [[Recovery]], [[Twelve-step program]], [[Attention seeking]], [[Fear of death]], [[Mortality]], [[Psychosis]], [[Grief]], [[Childhood trauma]], [[Attachment]], [[Hedonic adaptation]], [[Wealth]], [[Survivor guilt]], [[Self-worth]], [[Persona]], [[Relationships]], [[Honesty]], [[Stand-up comedy]], [[Driven vs dragged]], [[Parent-child relationship]], [[Fame]]
+[[Addiction]], [[Alcohol]], [[Recovery]], [[Twelve-step program]], [[Attention seeking]], [[Fear of death]], [[Mortality]], [[Psychosis]], [[Grief]], [[Childhood trauma]], [[Attachment]], [[Hedonic adaptation]], [[Wealth]], [[Survivor guilt]], [[Self-worth]], [[Persona]], [[Relationships]], [[Honesty]], [[Stand-up comedy]], [[Driven vs dragged]], [[Parent-child relationship]], [[Fame]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Gedreven versus gesleept]] *(7 afl.)*

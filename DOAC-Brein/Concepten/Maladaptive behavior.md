@@ -23,4 +23,4 @@ afleveringen: 1
 - **Vriendelijke-stem-oefening tegen innerlijke criticus**: Neem na een fout (bv. slecht schieten) je telefoon. → Spreek zoals je tegen je beste vriend zou praten die dezelfde fout maakte. → Doe dit meerdere keren per dag. → Stuur de opnames aan je therapeut. → Na ongeveer vier maanden verdween de stem. — [[0266 - The LIFE-EXTENSION Doctor The ONE thing that's increasing your chance of]] `40:23`
 
 ## Verwant
-[[Compound interest]], [[Zone 2 training]], [[Beweging & sport]], [[Healthspan]], [[Rucking]], [[Atherosclerosis]], [[ApoB]], [[Insulin resistance]], [[Muscle mass]], [[Eiwit]], [[Cardiorespiratory fitness]], [[VO2 max]], [[Eulogy virtues]], [[Muscle strength]], [[Calorierestrictie]]
+[[Slaap]], [[Medicine 3.0]], [[Voeding]], [[Healthspan]], [[VO2 max]], [[Cardiorespiratory fitness]], [[Lipoprotein(a)]], [[ApoB]], [[Beweging & sport]], [[Eiwit]], [[Comfort crisis]], [[Compound interest]], [[Intermittent fasting]], [[Hormoonvervangende therapie]], [[Fast death vs slow death]]

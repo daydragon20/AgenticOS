@@ -17,4 +17,4 @@ afleveringen: 2
 - Een 'superplaag' is een wiskundig-achtig ontwerpprobleem: eerst zeer besmettelijk en mild, later dodelijk. Evolutie komt daar niet op uit, maar AI wel; AI's hebben al virussen gemaakt die niet in de natuur voorkomen en er bestaan robotlabs. ⚠️ — [[0637 - He Turned Down $200 Million To Warn You They Hid The 60-Page AI Report!]] `1:48:39`
 
 ## Verwant
-[[Intrapreneurship]], [[Recommendation algorithm]], [[70-20-10 rule]], [[Leadership]], [[Emergent behavior]], [[Reinforcement learning from human feedback]], [[OKR]], [[Misinformation]], [[Remote work]], [[Healthcare]], [[Product-market fit]], [[Proliferation]], [[Future of work]], [[Social media]], [[Universal basic income]]
+[[Fail fast]], [[Warfare]], [[Critical thinking]], [[Universal basic income]], [[70-20-10 rule]], [[Product-market fit]], [[Artificial intelligence]], [[Education]], [[Healthcare]], [[Moore's law]], [[Social media]], [[Scale]], [[Emergent behavior]], [[Intrapreneurship]], [[Future of work]]

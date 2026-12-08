@@ -17,4 +17,4 @@ afleveringen: 1
 - Op de vraag wat je je kinderen aanraadt als AGI nabij is: keer terug naar de geesteswetenschappen, het laatst automatiseerbaar. Waar we in relatie willen staan met een bewuste persoon, willen we niet de simulacrum (nep-Churchill, nep-Alan Watts); waar we gewoon een oplossing willen (kankermedicijn, veilige vliegtuigen), is de bron irrelevant. ⚠️ — [[0270 - WARNING By Sam Harris ChatGPT Could Be The Start Of The End. AI Could Des]] `1:04:03`
 
 ## Verwant
-[[Artificial general intelligence]], [[Psychedelics]], [[Meditation]], [[AI alignment]], [[Narrow AI]], [[Honesty]], [[Misinformation]], [[Nuclear risk]], [[Belief change]], [[Echo chamber]], [[Social media]], [[Universal basic income]], [[Attention]], [[Deepfake]], [[Epistemic crisis]]
+[[Echo chamber]], [[Belief change]], [[Narrow AI]], [[Universal basic income]], [[Epistemic crisis]], [[Nuclear risk]], [[Substrate independence]], [[Attention]], [[Honesty]], [[Meditation]], [[Artificial general intelligence]], [[Provenance]], [[Social media]], [[Death]], [[Deepfake]]

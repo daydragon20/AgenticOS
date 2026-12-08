@@ -23,4 +23,4 @@ afleveringen: 4
 - Technologie heeft banen vaak vermenigvuldigd in plaats van vernietigd (ATM's gaven meer bankmedewerkers, Jevons paradox); de snelheid van AI is wel anders en waar mensen heen gaan is onbekend. — [[0576 - Money Expert Buying A House Is A Mistake! Becoming Rich is Simple But You]] `01:25:47`
 
 ## Verwant
-[[Universal basic income]], [[Artificial intelligence]], [[Exponential growth]], [[Shots on goal]], [[Reskilling]], [[Autonomous vehicles]], [[Leadership]], [[Curiosity]], [[Risk taking]], [[Compounding]], [[Purpose]], [[Work-life balance]], [[Stoicism]], [[Career planning]], [[Relationships]]
+[[Universal basic income]], [[Artificial intelligence]], [[Compounding]], [[Fatherhood]], [[Resilience]], [[Work-life balance]], [[Relationships]], [[Turnaround]], [[Productivity]], [[Stoicism]], [[Information flow]], [[Radical candor]], [[Pattern recognition]], [[Reskilling]], [[Job displacement]]

@@ -20,4 +20,4 @@ afleveringen: 3
 - Gemiddeld is er sinds 1945 ongeveer elke zes jaar een recessie geweest (12 sinds 1945), zonder vast ritme. — [[0638 - AI Bubble JPMorgan's Michael Cembalest on the Risk of a Market Crash]] `1:04:51`
 
 ## Verwant
-[[Compound interest]], [[Index fund]], [[Artificial intelligence]], [[Diversification]], [[Parenting]], [[Status]], [[Independence]], [[Cryptocurrency]], [[Housing]], [[Rapid growth]], [[Social comparison]], [[Tariff]], [[Savings]], [[Specialization of labor]], [[Contentment]]
+[[Compound interest]], [[Artificial intelligence]], [[Index fund]], [[Diversification]], [[Open-weight model]], [[Social comparison]], [[Regret]], [[Tariff]], [[Debt]], [[Rapid growth]], [[Endurance]], [[Housing]], [[Margin of safety]], [[Cryptocurrency]], [[Savings]]

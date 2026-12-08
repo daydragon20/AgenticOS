@@ -156,4 +156,4 @@ afleveringen: 28
 - **Eerste stappen om ondernemer te worden**: Richt een LLC of entiteit op → Open een bankrekening → Zorg voor een betaalverwerker (kaartbetalingen) → Vraag een vreemde of die iets voor je kan doen in ruil voor geld — [[0599 - Why Are You Still Letting Fear Control Your Future]] `24:36`
 
 ## Verwant
-[[Parenting]], [[Resilience]], [[Leadership]], [[Grief]], [[Trauma]], [[Meditation]], [[Purpose]], [[Therapy]], [[Anxiety]], [[Boundaries]], [[Relationships]], [[Social media]], [[Identity]], [[Communication]], [[Career]]
+[[Resilience]], [[Parenting]], [[Relationships]], [[Leadership]], [[Grief]], [[Trauma]], [[Meditation]], [[Purpose]], [[Therapy]], [[Anxiety]], [[Creativity]], [[Identity]], [[Boundaries]], [[Burnout]], [[Social media]]

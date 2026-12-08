@@ -22,7 +22,7 @@ concepten:
   - "[[Time-restricted eating]]"
   - "[[Sleep]]"
   - "[[Social jet lag]]"
-  - "[[Seed oils]]"
+  - "[[Seed oil]]"
   - "[[Omega-6]]"
   - "[[Trans fat]]"
   - "[[Saturated fat]]"
@@ -70,10 +70,10 @@ Berry zegt dat voeding meer is dan voedingsstoffen: de structuur van het voedsel
 - In de BIG IF-studie van Zoe (150.000 aanmeldingen) kon men een eetvenster van 10 uur goed volhouden; na twee weken voelden mensen zich beter met meer energie en betere stemming, en veel mensen vielen af. `56:16` — [[Time-restricted eating]]
 - Een consistent eetpatroon helpt; wie sterk wisselt in het aantal maaltijden per dag verstoort het lichaam. Wie niet snackt hoeft niet te beginnen. `59:25` ⚠️ *betwist* — [[Snacking]], [[Chrononutrition]]
 - Mensen met sociale jetlag (meer dan ongeveer 1,5 uur verschil in slaaptijd) maken slechtere voedselkeuzes, hebben meer ontsteking en een ander microbioom. `1:00:27` — [[Social jet lag]], [[Sleep]]
-- Er is geen geloofwaardig bewijs dat zaadoliën schadelijk zijn; de claim komt uit gelijktijdige trends (meer zaadolie en meer ziekte, waar ook inactiviteit en bewerkt voedsel toenamen) en uit theoretische biochemie die in trials niet standhoudt. `1:03:06` — [[Seed oils]], [[Omega-6]]
-- Omega-6 uit zaadolie is in gecontroleerde trials niet ontstekingsbevorderend; markers van ontsteking dalen eerder. `1:07:45` — [[Omega-6]], [[Seed oils]]
-- De Sydney Heart Study uit de jaren 70, vaak aangehaald tegen zaadolie, gaf margarine met transvetten door gedeeltelijke hydrogenering; dat verklaart de slechtere uitkomst en is niet vergelijkbaar met zaadolie nu. `1:08:48` — [[Trans fat]], [[Seed oils]]
-- Een meta-analyse van ongeveer 42 RCT's laat zien dat zaadolie in vergelijking met andere vetten het cardiovasculaire risico verlaagt, via cholesterolverlaging; rundertalg (veel palmitinezuur) is slechter. `1:11:26` — [[Seed oils]], [[Randomized controlled trial]], [[Saturated fat]]
+- Er is geen geloofwaardig bewijs dat zaadoliën schadelijk zijn; de claim komt uit gelijktijdige trends (meer zaadolie en meer ziekte, waar ook inactiviteit en bewerkt voedsel toenamen) en uit theoretische biochemie die in trials niet standhoudt. `1:03:06` — [[Seed oil]], [[Omega-6]]
+- Omega-6 uit zaadolie is in gecontroleerde trials niet ontstekingsbevorderend; markers van ontsteking dalen eerder. `1:07:45` — [[Omega-6]], [[Seed oil]]
+- De Sydney Heart Study uit de jaren 70, vaak aangehaald tegen zaadolie, gaf margarine met transvetten door gedeeltelijke hydrogenering; dat verklaart de slechtere uitkomst en is niet vergelijkbaar met zaadolie nu. `1:08:48` — [[Trans fat]], [[Seed oil]]
+- Een meta-analyse van ongeveer 42 RCT's laat zien dat zaadolie in vergelijking met andere vetten het cardiovasculaire risico verlaagt, via cholesterolverlaging; rundertalg (veel palmitinezuur) is slechter. `1:11:26` — [[Seed oil]], [[Randomized controlled trial]], [[Saturated fat]]
 - Zuivel is geen homogene groep: gefermenteerde zuivel (kaas, ongezoete yoghurt) verhoogt cholesterol niet, ondanks verzadigd vet, terwijl boter dat wel doet; de food matrix verklaart dit. `1:19:18` — [[Dairy]], [[Food matrix]], [[Saturated fat]]
 - Noten veroorzaken geen gewichtstoename in klinische trials; een portie van 170 kcal levert gemiddeld ongeveer 130 kcal op. Noten verzadigen en dempen de bloedsuikerrespons. `1:21:21` — [[Nuts]]
 - LDL is het cholesterol dat naar weefsels gaat en bij ontsteking aderverkalking kan veroorzaken; HDL helpt cholesterol terug naar de lever. Het LDL-niveau is belangrijk voor hart- en vaatrisico en sterfte. `1:23:26` — [[Cholesterol]]
@@ -97,7 +97,7 @@ Berry zegt dat voeding meer is dan voedingsstoffen: de structuur van het voedsel
 - **Eet gezonde snacks als je snackt, en houd de laatste snack voor 21:00.** — Frequentie maakt niet uit, type en tijdstip wel; consistentie telt. **Hoe:** Als je al snackt: ga door met gezonde snacks. Als je niet snackt: begin er niet mee voor consistentie. `59:55` — [[Snacking]], [[Chrononutrition]]
 - **Eet meer vezels, richting minstens 30 g per dag.** — 95% haalt de norm niet en vezel is consistent gekoppeld aan minder ziekte. **Hoe:** Kies hele voeding (volkoren, peulvruchten, fruit, groente, noten); toegevoegde vezel is beter dan niets. `26:35` — [[Dietary fiber]]
 - **Eet 30 verschillende planten per week en kies voor olijfolie.** — Basisprincipes werken beter dan obsessie met één voedingsmiddel. **Hoe:** Vergroot plantendiversiteit; Berry noemt olijfolie 'king en queen' van de oliën en benadrukt een gebalanceerd bord. `1:36:03` — [[Mediterranean diet]], [[Dietary fiber]]
-- **Gebruik zaadoliën (koolzaad, zonnebloem, soja) gerust in plaats van rundertalg of boter.** — Trials tonen verlaging van cholesterol en cardiovasculair risico. **Hoe:** Vervang verzadigd vet door onverzadigd; olijfolie is voorkeur. `1:11:26` — [[Seed oils]], [[Saturated fat]]
+- **Gebruik zaadoliën (koolzaad, zonnebloem, soja) gerust in plaats van rundertalg of boter.** — Trials tonen verlaging van cholesterol en cardiovasculair risico. **Hoe:** Vervang verzadigd vet door onverzadigd; olijfolie is voorkeur. `1:11:26` — [[Seed oil]], [[Saturated fat]]
 - **Beperk rundertalg, reuzel, veel boter, zichtbaar vleesvet en palmolie.** — Verzadigd vet verhoogt de leverproductie van cholesterol. **Hoe:** Snij zichtbaar vet af als dat kan; kleine hoeveelheden zijn oké. `1:32:21` — [[Saturated fat]], [[Cholesterol]]
 - **Eet kaas en ongezoete (Griekse) yoghurt met mate; wees voorzichtiger met boter.** — Gefermenteerde zuivel verhoogt cholesterol niet, boter wel. **Hoe:** Een paar porties per dag, geen 300 g kaas; boter in kleine hoeveelheid op toast is geen zorg. *(niet voor: Zwaar gezoete yoghurt)* `1:20:21` — [[Dairy]]
 - **Eet gerust 1 tot 2 eieren per dag, maar niet 10.** — Leverproductie, niet voedingscholesterol, stuurt het LDL. **Hoe:** Binnen normale hoeveelheden verandert dietair cholesterol je LDL nauwelijks. `1:26:03` — [[Cholesterol]]
@@ -218,7 +218,7 @@ Berry zegt dat voeding meer is dan voedingsstoffen: de structuur van het voedsel
 > If a food is too healthy to be enjoyed it's just not healthy at all.
 
 ## Concepten
-[[Food matrix]], [[Ultra-processed food]], [[Eating rate]], [[Satiety]], [[Blood sugar dip]], [[Nuts]], [[Bioaccessibility]], [[Dietary fiber]], [[Snacking]], [[Chrononutrition]], [[Time-restricted eating]], [[Sleep]], [[Social jet lag]], [[Seed oils]], [[Omega-6]], [[Trans fat]], [[Saturated fat]], [[Cholesterol]], [[Dairy]], [[Menopause]], [[Estrogen]], [[Hormone replacement therapy]], [[Soy isoflavones]], [[Mediterranean diet]], [[Nutrabolics]], [[Randomized controlled trial]]
+[[Food matrix]], [[Ultra-processed food]], [[Eating rate]], [[Satiety]], [[Blood sugar dip]], [[Nuts]], [[Bioaccessibility]], [[Dietary fiber]], [[Snacking]], [[Chrononutrition]], [[Time-restricted eating]], [[Sleep]], [[Social jet lag]], [[Seed oil]], [[Omega-6]], [[Trans fat]], [[Saturated fat]], [[Cholesterol]], [[Dairy]], [[Menopause]], [[Estrogen]], [[Hormone replacement therapy]], [[Soy isoflavones]], [[Mediterranean diet]], [[Nutrabolics]], [[Randomized controlled trial]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Vaste eettijden en vroeg stoppen]] *(9 afl.)*

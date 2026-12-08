@@ -22,7 +22,7 @@ concepten:
   - "[[Escapism]]"
   - "[[Money]]"
   - "[[Survivor guilt]]"
-  - "[[Impostor syndrome]]"
+  - "[[Imposter syndrome]]"
   - "[[People pleasing]]"
   - "[[Creativity]]"
   - "[[ADHD]]"
@@ -55,12 +55,12 @@ Maisie vertelt voor het eerst open over haar jeugd met een controlerende, mishan
 - Het gevoel dat alles fout is door jou leidt tot controleren van het oncontroleerbare: als je niet piekert valt alles in elkaar en dan geef je jezelf de schuld; dat wordt weer een manier om jezelf af te breken. `23:39` — [[Trauma]], [[Anxiety]]
 - Acteren geeft haar een plek om verwarring en pijn te voelen met volle kracht zonder gevolgen: de emotie is echt maar het is gespeeld. `25:44` — [[Escapism]], [[Creativity]]
 - Dansen en acteren gaven haar het eerste gevoel menselijk te zijn: lichaam dat zweeft, stem die kan veranderen, en bij acteren het twee-richtingsverkeer van mensen blij maken in plaats van teleurstellen. `31:01` — [[Escapism]], [[Creativity]]
-- Bij een grote kans heb je weinig te verliezen als je al uit het slechtste komt; Steven noemt mindset privilege: wie als kind continu hoorde dat hij het fout deed, verwacht ook kritiek bij elke nieuwe kans. `30:26` — [[Impostor syndrome]], [[Self-worth]]
+- Bij een grote kans heb je weinig te verliezen als je al uit het slechtste komt; Steven noemt mindset privilege: wie als kind continu hoorde dat hij het fout deed, verwacht ook kritiek bij elke nieuwe kans. `30:26` — [[Imposter syndrome]], [[Self-worth]]
 - Als tiener op beroemde leeftijd moest ze plotseling aangeven wie ze was en wat haar favoriete film was, terwijl ze dat niet wist. Later bleek dat je dat niet hoeft te weten: identiteit is een reis zonder eindpunt. `35:11` — [[Identity]]
 - Ze zou haar 13-jarige zelf zeggen om meer te trollen: je hoeft niet beholden te zijn aan wat je ooit zei of deed. Meningen mogen elke dag veranderen, net als water. `36:15` — [[Identity]]
 - Als je op je twaalfde financieel gezekerd bent, merk je dat geld je problemen niet laat verdwijnen. Je voelt schuld omdat je nu comfort hebt terwijl vrienden en familie dat niet hebben, en het wegnemen van andermans pijn neemt je eigen pijn niet weg. `39:48` — [[Money]], [[Survivor guilt]]
 - Geld neemt rekeningen en de angst om een huis te verliezen weg, maar het maakt geen trauma ongedaan en vervangt niet het geluk; het is alleen een andere reeks problemen. `41:21` — [[Money]], [[Trauma]]
-- Aan het einde van de serie voelde ze al dat ze een personage cosplayde en inauthentiek was om gewaardeerd te worden; de pandemie versnelde de breuk, en ze dacht niet meer wie ben ik maar wie kan ik zijn. `42:55` — [[Impostor syndrome]], [[People pleasing]], [[Identity]]
+- Aan het einde van de serie voelde ze al dat ze een personage cosplayde en inauthentiek was om gewaardeerd te worden; de pandemie versnelde de breuk, en ze dacht niet meer wie ben ik maar wie kan ik zijn. `42:55` — [[Imposter syndrome]], [[People pleasing]], [[Identity]]
 - Rond haar 20e hield ze zichzelf elke dag voor dat ze afschuwelijk, onaantrekkelijk en onaardig was, en ze werd er door verslagen: geest is krachtig in negatieve zin. `45:31` — [[Self-worth]]
 - Het zelfbeeld van te veel ruimte innemen is ontstaan door te zien hoe mensen om haar heen het gevoel hadden dat alleen al bestaan teveel was; ze nam dat deel over, ook al is het objectief niet waar. `49:43` — [[Self-worth]], [[Trauma]]
 - Een negatief zelfverhaal wordt volgens Steven nooit gewist; wat je kunt doen is nieuw bewijs bouwen zodat dat bewijs je beslissingen stuurt. Maisie: het is een vitaal deel van wie je bent, zonder zou je een totaal ander mens zijn. `50:14` — [[Trauma]], [[Self-worth]]
@@ -180,7 +180,7 @@ Maisie vertelt voor het eerst open over haar jeugd met een controlerende, mishan
 - The Body Keeps the Score
 
 ## Concepten
-[[Trauma]], [[Trigger]], [[Self-awareness]], [[Anxiety]], [[Identity]], [[Self-worth]], [[Self-sabotage]], [[Meditation]], [[Therapy]], [[Escapism]], [[Money]], [[Survivor guilt]], [[Impostor syndrome]], [[People pleasing]], [[Creativity]], [[ADHD]], [[Gratitude]], [[Time management]], [[Alcohol]], [[Cult]], [[Happiness]], [[Attachment style]]
+[[Trauma]], [[Trigger]], [[Self-awareness]], [[Anxiety]], [[Identity]], [[Self-worth]], [[Self-sabotage]], [[Meditation]], [[Therapy]], [[Escapism]], [[Money]], [[Survivor guilt]], [[Imposter syndrome]], [[People pleasing]], [[Creativity]], [[ADHD]], [[Gratitude]], [[Time management]], [[Alcohol]], [[Cult]], [[Happiness]], [[Attachment style]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Succes breed definiëren]] *(7 afl.)*

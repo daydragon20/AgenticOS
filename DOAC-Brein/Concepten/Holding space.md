@@ -40,4 +40,4 @@ afleveringen: 2
 - **Ruimte houden voor een vriend (in de modder zitten)**: Vraag hoe de ander zich voelt → Luister zonder te fixen of oplossingen te geven → Moedig aan met 'vertel meer', 'wat nog meer' en 'ga door' → Vraag pas later of tips welkom zijn → Zeg dat je er bent en blijft — [[0230 - Simon Sinek Opens Up About His Struggle with Loneliness, Love, Dating!]] `26:10`
 
 ## Verwant
-[[Accountability]], [[Vulnerability]], [[Feedback]], [[Infinite game]], [[Communication]], [[Quiet quitting]], [[Jealousy]], [[Career]], [[Listening]], [[Gender differences in leadership]], [[Honesty]], [[Leadership]], [[Human skills]], [[Remote work]], [[Service]]
+[[Feedback]], [[Vulnerability]], [[Infinite game]], [[Communication]], [[Accountability]], [[Individualism]], [[Expectation management]], [[Resilience]], [[Fear]], [[Listening]], [[Career]], [[Maslow's hierarchy of needs]], [[Honesty]], [[Work culture]], [[Gender differences in leadership]]

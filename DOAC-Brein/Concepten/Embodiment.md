@@ -18,4 +18,4 @@ afleveringen: 2
 - Cerebrale mensen leven te veel in hun hoofd; de Isle of Man TT-coureurs (McGilchrist) beslissen sneller dan de prefrontale cortex kan, dus lichamelijke flow is nodig. — [[0237 - Chris Williamson The Shocking New Research On Why Men And Women Are No Lo]] `1:54:58`
 
 ## Verwant
-[[Motivation]], [[Social skills]], [[Loneliness]], [[Pornography]], [[Communication]], [[Fertility window]], [[Fear of failure]], [[Status]], [[Discipline]], [[Young male syndrome]], [[Imposter syndrome]], [[Learning by teaching]], [[Relationships]], [[Authenticity]], [[Morning routine]]
+[[Motivation]], [[Pornography]], [[Loneliness]], [[Social skills]], [[Communication]], [[Tall girl problem]], [[Fertility window]], [[Anxiety cost]], [[Regret]], [[Mating market]], [[Relationships]], [[Fear of failure]], [[Opportunity cost]], [[Young male syndrome]], [[Hypergamy]]

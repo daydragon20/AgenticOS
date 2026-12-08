@@ -22,4 +22,4 @@ afleveringen: 1
 - **Tienjaarstest**: Stel je voor dat je over tien jaar terugkijkt. → Vraag: heb ik spijt als ik dit niet geprobeerd heb? → Als het antwoord ja is, begin klein (lessen, een uitlaatklep) en bouw erop voort. — [[0184 - World Leading Life Coach 3 Steps To Figuring Out ANYTHING You Want Marie]] `01:05:57`
 
 ## Verwant
-[[Imago therapy]], [[Attachment style]], [[Ten-year test]], [[Figureoutable mindset]], [[Imposter syndrome]], [[Burnout]], [[Consumption vs creation]], [[Action]], [[Childhood trauma]], [[Risk aversion]], [[Workaholism]], [[Authenticity]], [[Social media]], [[Can't vs won't]], [[Quitting]]
+[[Workaholism]], [[Intuition]], [[Ambition]], [[Childhood trauma]], [[Creativity]], [[Core belief]], [[Procrastination]], [[Ten-year test]], [[Can't vs won't]], [[Priorities]], [[Attachment style]], [[Imposter syndrome]], [[Burnout]], [[Risk aversion]], [[Time management]]

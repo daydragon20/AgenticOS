@@ -17,4 +17,4 @@ afleveringen: 1
 - Het vaak gehoorde 8-uursmythe is niet nodig: het advies is 7 tot 9 uur. Korter slapen voorspelt hogere sterfte. 7 uur is het minimum om te overleven, niet om te floreren. — [[0529 - No.1 Sleep Expert Magnesium Isn’t Helping You Sleep! This Sleep Habit Inc]] `36:13`
 
 ## Verwant
-[[REM sleep]], [[Melatonin]], [[Sleep debt]], [[Conflict]], [[PTSD]], [[Image rehearsal therapy]], [[DORA]], [[Fasting]], [[Suprachiasmatic nucleus]], [[Sleep banking]], [[Leptin and ghrelin]], [[Sleep regularity]], [[Deep sleep]], [[Insomnia]], [[Sleep efficiency]]
+[[Orexin]], [[Deep sleep]], [[PTSD]], [[Conditioned arousal]], [[Ashwagandha]], [[Conflict]], [[Sleep banking]], [[Melatonin]], [[Cortisol]], [[Dreams]], [[Sleep efficiency]], [[Fasting]], [[Image rehearsal therapy]], [[Magnesium]], [[REM sleep]]

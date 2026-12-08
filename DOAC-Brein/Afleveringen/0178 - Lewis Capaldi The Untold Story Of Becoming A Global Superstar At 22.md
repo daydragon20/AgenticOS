@@ -13,10 +13,10 @@ concepten:
   - "[[Panic attack]]"
   - "[[Anticipatory anxiety]]"
   - "[[Anxiety]]"
-  - "[[Cognitive behavioural therapy]]"
+  - "[[Cognitive behavioral therapy]]"
   - "[[Catastrophizing]]"
   - "[[Therapy]]"
-  - "[[Impostor syndrome]]"
+  - "[[Imposter syndrome]]"
   - "[[Fame]]"
   - "[[Self-deprecation]]"
   - "[[Tourette syndrome]]"
@@ -54,9 +54,9 @@ Lewis Capaldi vertelt hoe zijn succes hem juist onzekerder maakte: zijn angst en
 - Niemand kan je uit zo'n paniek praten terwijl je erin zit; door therapie kan hij het nu zelf, en zijn moeder kan hem het beste kalmeren. `18:09` — [[Panic attack]], [[Therapy]]
 - Op zijn arenatour in maart 2020 had hij elke avond een paniekaanval met tics; mensen op Twitter dachten dat hij onder invloed was. `22:19` — [[Panic attack]], [[Tourette syndrome]], [[Fame]]
 - De sprong van zalen van 2000 naar arena's van 16.000 is in het VK groot en maakte alles echt en overweldigend; als voorprogramma voelde hij minder druk omdat niemand voor hem kwam. `23:53` — [[Fame]], [[Anxiety]]
-- Hij voelde zich nooit onzekerder dan na zijn succes; het imposter-gevoel was sterker nu hij het moest overtreffen. `25:27` — [[Impostor syndrome]]
-- Bij het schrijven van nieuwe nummers twijfelde hij constant aan zichzelf; hij vergeleek zich met zijn eigen succes alsof iemand anders het had gedaan. `25:57` — [[Impostor syndrome]]
-- Bear Grylls zei eerder in de show dat zijn zelfvertrouwen daalde naarmate hij succesvoller werd, omdat hij concurreert met zijn eigen identiteit. `26:59` — [[Impostor syndrome]]
+- Hij voelde zich nooit onzekerder dan na zijn succes; het imposter-gevoel was sterker nu hij het moest overtreffen. `25:27` — [[Imposter syndrome]]
+- Bij het schrijven van nieuwe nummers twijfelde hij constant aan zichzelf; hij vergeleek zich met zijn eigen succes alsof iemand anders het had gedaan. `25:57` — [[Imposter syndrome]]
+- Bear Grylls zei eerder in de show dat zijn zelfvertrouwen daalde naarmate hij succesvoller werd, omdat hij concurreert met zijn eigen identiteit. `26:59` — [[Imposter syndrome]]
 - Hij gaat ervan uit dat mensen in een ruimte hem niet mogen; dit begon eind 2019, zonder vaste reden. `28:00` — [[Fame]], [[Anxiety]]
 - Kritiek op zijn muziek of persoonlijkheid neemt hij niet persoonlijk; hij ziet zijn Schotse cultuur van elkaar plagen als reden, al kan het ook ambitie remmen. `30:32` — [[Self-deprecation]]
 - Zelfspot werkt voor hem als verdediging: hij zegt het zelf eerst en neemt anderen de macht af; de echte schadelijke zelfkritiek zit in zijn hoofd bij een kater. `33:38` — [[Self-deprecation]]
@@ -66,13 +66,13 @@ Lewis Capaldi vertelt hoe zijn succes hem juist onzekerder maakte: zijn angst en
 - Een optreden bij de Grand Prix in Abu Dhabi zonder tics of paniek gaf hem het bewijs dat hij nog kan optreden. `41:26` — [[Panic attack]]
 - Hij kreeg paniekaanvallen omdat hij een paniekaanval verwachtte; zo'n cirkel van verwachtingsangst is volgens hem gevaarlijk omdat je vindt wat je zoekt. `42:57` — [[Anticipatory anxiety]], [[Panic attack]]
 - Therapie moet je niet uitstellen tot het slecht gaat; het werkt als preventie en je moet de juiste therapeut zoeken. `43:59` — [[Therapy]]
-- CBT leerde hem wat angst is en hoe zijn lichamelijke gevoelens paniek aanjagen; de therapeut vroeg naar het ergste scenario (ziekenhuis), waardoor het minder bedreigend werd. `45:01` — [[Cognitive behavioural therapy]], [[Catastrophizing]]
+- CBT leerde hem wat angst is en hoe zijn lichamelijke gevoelens paniek aanjagen; de therapeut vroeg naar het ergste scenario (ziekenhuis), waardoor het minder bedreigend werd. `45:01` — [[Cognitive behavioral therapy]], [[Catastrophizing]]
 - Een tweede therapeut legde de link tussen zijn vroege blootstelling aan dood en zijn hypochondrie. `46:03` — [[Therapy]], [[Health anxiety]]
 - Het hardop uitspreken van de gevreesde gevolgen maakt de angst direct logischer en kleiner; na therapie voelt hij een gewicht van zijn schouders. `46:34` — [[Therapy]], [[Catastrophizing]]
 - Steven stelt dat roem onmenselijk is omdat onze hersenen zijn gebouwd voor groepen van een man of tien en niet voor feedback van tienduizenden mensen. `47:38` ⚠️ *betwist* — [[Fame]]
 - Op zijn 16e wilde hij genoeg verdienen met muziek om geen echte baan te hoeven; zijn manager zei bij de eerste ontmoeting dat hij arena's kon vullen, wat hij onmogelijk vond. `48:41` — [[Deliberate practice]]
 - Het eigenlijke muziekwerk is makkelijk; de bekendheid en de druk die je jezelf oplegt veroorzaken de angst. `49:42` — [[Fame]], [[Anxiety]]
-- Hij was altijd glas-half-leeg en verwachtte dat het niet lang zou duren; ambitie komt vooral van mensen om hem heen die iets in hem zagen. `50:43` — [[Impostor syndrome]]
+- Hij was altijd glas-half-leeg en verwachtte dat het niet lang zou duren; ambitie komt vooral van mensen om hem heen die iets in hem zagen. `50:43` — [[Imposter syndrome]]
 - Optreden in pubs vanaf zijn elfde was onbetaalbare oefening; het voelde nooit als werk, hij bouwde een dikke huid op en zijn stem klinkt zoals hij klinkt doordat hij boven het lawaai uit moest zingen. `52:49` — [[Deliberate practice]]
 - Hij bracht nooit een nummer uit voor 'Bruises' (op zijn album), na ongeveer tien jaar schrijven; hij richtte zich op live spelen, en klasgenoten die technisch beter waren maar nooit live speelden misten podiumcomfort. `55:25` — [[Deliberate practice]]
 - Zijn social-mediastijl ontstond toen hij het mysterieuze imago van de 1975 losliet en gewoon dom en grappig filmde; een video met rare bril en de krantenkop 'no hiding place' sloeg aan. `59:01` — [[Social media]], [[Authenticity]]
@@ -97,9 +97,9 @@ Lewis Capaldi vertelt hoe zijn succes hem juist onzekerder maakte: zijn angst en
 - Hij moet nee leren zeggen en tijd nemen voor zichzelf; in zijn twintigers moet hij het leven niet voorbij laten gaan door alleen te werken. `1:39:29` — [[Boundaries]]
 
 ## Concreet advies
-- **Zoek therapie voordat het erg wordt en blijf eraan werken.** — Therapie als preventie voorkomt dat je pas helpt bij rock bottom; het voelt volgens hem als een gewicht dat valt. **Hoe:** Begin bijvoorbeeld met CBT voor angst; probeer verschillende therapeuten tot er een past. *(voor: Iedereen met angst, ook zonder crisis.)* `43:59` — [[Therapy]], [[Cognitive behavioural therapy]]
+- **Zoek therapie voordat het erg wordt en blijf eraan werken.** — Therapie als preventie voorkomt dat je pas helpt bij rock bottom; het voelt volgens hem als een gewicht dat valt. **Hoe:** Begin bijvoorbeeld met CBT voor angst; probeer verschillende therapeuten tot er een past. *(voor: Iedereen met angst, ook zonder crisis.)* `43:59` — [[Therapy]], [[Cognitive behavioral therapy]]
 - **Zoek de therapeut die bij je past in plaats van na een mislukte poging te stoppen.** — Een slechte match betekent niet dat therapie niet werkt. **Hoe:** Probeer meerdere mensen; Capaldi zoekt nog naar de juiste. `44:30` — [[Therapy]]
-- **Vraag bij angstgedachten wat het ergste is dat echt kan gebeuren en zeg het hardop.** — Hardop uitspreken maakt de angst direct logisch en minder bedreigend. **Hoe:** Voorbeeld: 'Wat als ik een aanval krijg?' - 'Ik ga naar het ziekenhuis' - 'Is dat niet de beste plek?'. Zo ontmantel je het catastrofe-scenario. `45:32` — [[Catastrophizing]], [[Cognitive behavioural therapy]]
+- **Vraag bij angstgedachten wat het ergste is dat echt kan gebeuren en zeg het hardop.** — Hardop uitspreken maakt de angst direct logisch en minder bedreigend. **Hoe:** Voorbeeld: 'Wat als ik een aanval krijg?' - 'Ik ga naar het ziekenhuis' - 'Is dat niet de beste plek?'. Zo ontmantel je het catastrofe-scenario. `45:32` — [[Catastrophizing]], [[Cognitive behavioral therapy]]
 - **Herken angstsymptomen als angst en laat de gedachte 'wat als het niet zo is' niet de overhand krijgen.** — De symptomen voeden de angst in een lus. **Hoe:** Zeg tegen jezelf: ik ben duizelig, dat is waarschijnlijk angst; je hoeft niet meteen aan een ziekte te denken. `19:43` — [[Health anxiety]], [[Panic attack]]
 - **Vertel mensen eerlijk dat je een paniekaanval hebt.** — Openheid haalt de schaamte weg; hij doet het ook op het podium. **Hoe:** Zeg het gewoon, 'ik heb een paniekaanval, doe ermee wat je wilt'. `21:17` — [[Panic attack]], [[Vulnerability]]
 - **Laat iemand die je vertrouwt je kalmeren tijdens een aanval.** — Een angstige helper (zijn vader) maakt het erger. **Hoe:** Zijn moeder is de enige die echt werkt; kies iemand zelf niet angstig. `18:41` — [[Panic attack]]
@@ -120,7 +120,7 @@ Lewis Capaldi vertelt hoe zijn succes hem juist onzekerder maakte: zijn angst en
 3. Vraag: is dat niet de beste plek om te zijn bij zo'n situatie?
 4. Zeg het hardop zodat de angst logisch en klein wordt
 5. Herken lichamelijke symptomen (duizelig) als angst
-[[Catastrophizing]], [[Cognitive behavioural therapy]]
+[[Catastrophizing]], [[Cognitive behavioral therapy]]
 
 ## Cijfers & studies
 - Zijn eerste optreden was op vierjarige leeftijd, na het luisteren naar Queen tijdens een autorit van Schotland naar Frankrijk. `02:32`
@@ -184,7 +184,7 @@ Lewis Capaldi vertelt hoe zijn succes hem juist onzekerder maakte: zijn angst en
 > No one has ever asked me the questions that you've asked me today
 
 ## Concepten
-[[Health anxiety]], [[Panic attack]], [[Anticipatory anxiety]], [[Anxiety]], [[Cognitive behavioural therapy]], [[Catastrophizing]], [[Therapy]], [[Impostor syndrome]], [[Fame]], [[Self-deprecation]], [[Tourette syndrome]], [[Deliberate practice]], [[Authenticity]], [[Songwriting]], [[Overjustification effect]], [[Social media]], [[Hedonic adaptation]], [[Alcohol]], [[Emotional avoidance]], [[Dating]], [[Boundaries]]
+[[Health anxiety]], [[Panic attack]], [[Anticipatory anxiety]], [[Anxiety]], [[Cognitive behavioral therapy]], [[Catastrophizing]], [[Therapy]], [[Imposter syndrome]], [[Fame]], [[Self-deprecation]], [[Tourette syndrome]], [[Deliberate practice]], [[Authenticity]], [[Songwriting]], [[Overjustification effect]], [[Social media]], [[Hedonic adaptation]], [[Alcohol]], [[Emotional avoidance]], [[Dating]], [[Boundaries]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Onvoltooibaar doel kiezen]] *(3 afl.)*

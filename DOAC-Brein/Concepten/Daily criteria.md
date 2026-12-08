@@ -20,4 +20,4 @@ afleveringen: 1
 - **Dagelijkse criteria (create, move, learn, connect, appreciate, contribute)**: Kies zes criteria voor een goede dag. → Bedenk voor elk meerdere manieren (schrijven of video maken; jiu-jitsu, boksen, wandelen; iets leren; iemand bellen; waardering; iemand helpen). → Raak elke dag elk vakje, ook kort (45-60 minuten schrijven volstaat). → Beoordeel je dag aan de criteria in plaats van aan externe resultaten. — [[0142 - Matthew Hussey The Secret To Building A Perfect Relationship]] `52:04`
 
 ## Verwant
-[[Habit]], [[Attraction]], [[Stress]], [[Attachment style]], [[Trust]], [[Curiosity]], [[Vulnerability]], [[Chronic pain]], [[Purpose]], [[Burnout]], [[Confidence]], [[Relationships]], [[Growth mindset]], [[Authenticity]], [[Trauma]]
+[[Comparison]], [[Resilience]], [[Hope]], [[Growth mindset]], [[Emotional buttons]], [[Commitment]], [[Personal responsibility]], [[Relationships]], [[Habit]], [[Insecurity]], [[Mortality]], [[Dating]], [[Attraction]], [[Settling]], [[Confidence]]

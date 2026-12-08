@@ -13,4 +13,4 @@ afleveringen: 1
 - Spierdysmorfie is een vervormde zelfwaarneming waarbij je minder gespierd bent in je eigen beleving dan in werkelijkheid; veel neurotische personen blijven zichzelf klein vinden ook als ze zwaar getraind hebben. De vergelijkingsgroep (sportschool versus bank) beinvloedt je beeld. — [[0384 - The Muscle Building Expert “Creatine Loading Is a Waste Of Time!”, They’r]] `58:50`
 
 ## Verwant
-[[Periodization]], [[Habit]], [[Needs analysis]], [[Creatine]], [[Motivation]], [[Dominance hierarchy]], [[Self-awareness]], [[Eating disorders]], [[Calories in calories out]], [[Anabolic steroids]], [[Muscle memory]], [[Weight loss]], [[Self-concept]], [[Cognitive function]], [[Potentiation]]
+[[Cognitive function]], [[Motivation]], [[Hypertrophy]], [[Constrained energy hypothesis]], [[Anabolic steroids]], [[Needs analysis]], [[Longevity]], [[Progress]], [[Muscle protein synthesis]], [[Weight maintenance]], [[Recovery]], [[Supplements]], [[Diet fatigue]], [[Habit]], [[Eating disorder]]

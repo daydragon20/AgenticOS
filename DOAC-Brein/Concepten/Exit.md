@@ -20,4 +20,4 @@ afleveringen: 3
 - Het Basepaws-bedrijf (kat-DNA) werd verkocht voor een niet-genoemd bedrag; de koper was niet geïnteresseerd in de DNA-test maar in de data over 110 miljoen katten. Voor O'Leary het bewijs dat dataplatforms de echte waarde zijn. — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `32:26`
 
 ## Verwant
-[[Creativity]], [[Entrepreneurship]], [[Pitching]], [[Leadership]], [[Work-life balance]], [[Decision making]], [[Hiring]], [[Luck]], [[Failure]], [[Management]], [[Authenticity]], [[Happiness]], [[Fear of failure]], [[Career]], [[Margin]]
+[[Creativity]], [[Entrepreneurship]], [[Hiring]], [[Work-life balance]], [[Pitching]], [[Decision making]], [[Leadership]], [[Luck]], [[Happiness]], [[Failure]], [[Authenticity]], [[Management]], [[Expectation management]], [[Money and happiness]], [[Customer retention]]

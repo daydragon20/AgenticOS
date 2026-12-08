@@ -25,4 +25,4 @@ afleveringen: 4
 - Veganisten en vegetariers krijgen nauwelijks creatine uit voeding en merken volgens Patrick vaak een groot effect (energie, minder slaapbehoefte) van 5-10 g suppletie. ⚠️ — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `1:44:14`
 
 ## Verwant
-[[Intermittent fasting]], [[Muscle mass]], [[Resistance training]], [[Fiber]], [[Protein]], [[Insulin resistance]], [[Metabolic flexibility]], [[Alcohol]], [[Body positivity]], [[Satiety]], [[Fruit juice]], [[Added sugar]], [[Gluten intolerance]], [[Leptin]], [[Set point]]
+[[Intermittent fasting]], [[Fiber]], [[Protein]], [[Resistance training]], [[Muscle mass]], [[Metabolic flexibility]], [[Insulin resistance]], [[Alcohol]], [[Safe fat carrying capacity]], [[Fruit juice]], [[Body positivity]], [[Lactose intolerance]], [[Orthorexia]], [[Obesity]], [[Metabolism]]

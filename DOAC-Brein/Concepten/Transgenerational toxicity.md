@@ -13,4 +13,4 @@ afleveringen: 1
 - Blootstelling van een zwangere moeder werkt door in kinderen, kleinkinderen (de eicellen van de dochter zitten al in de foetus) en via epigenetische veranderingen zelfs in achterkleinkinderen, ook als die schoon leven. — [[0405 - No.1 Toxicologist Stop Using Scented Candles! These Products Were Making]] `14:32`
 
 ## Verwant
-[[Habit]], [[Microplastics]], [[Precautionary principle]], [[Stress]], [[Cookware]], [[Non-monotonic dose response]], [[Fragrance]], [[Allergy]], [[PFAS]], [[Carcinogen]], [[Glutathione]], [[Diet]], [[Vaping]], [[Matcha]], [[Mitochondria]]
+[[Brain]], [[Environmental justice]], [[Habit]], [[Exercise]], [[Indoor air quality]], [[Fragrance]], [[Mitochondria]], [[Cookware]], [[Fertility]], [[Oxidative stress]], [[Epigenetics]], [[Non-monotonic dose response]], [[Cosmetics]], [[Diet]], [[Water filtration]]

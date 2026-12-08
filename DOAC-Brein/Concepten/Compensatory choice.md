@@ -16,4 +16,4 @@ afleveringen: 1
 - Partnerkeuze is compenserend: een man van 1,60 m die uitstraalt dat hij 'de wereld bezit' (Saads broer) wint het van een lange, onzekere man. Wie op sommige kenmerken laag scoort, kan het goedmaken met assertiviteit, ambitie, humor, taal en opleiding. — [[0383 - The Cancelled Professor Husbands Are More Dangerous Than You Think! Men A]] `1:07:15`
 
 ## Verwant
-[[Equality of outcome]], [[Overconfidence bias]], [[Theory of mind]], [[Assortative mating]], [[Free speech]], [[Humor]], [[Self-awareness]], [[Social connection]], [[Self-control]], [[Openness to experience]], [[Deontological ethics]], [[Birth order]], [[Inclusive fitness]], [[Adaptation vs exaptation]], [[Pornography addiction]]
+[[Resilience]], [[Mismatch hypothesis]], [[Equality of outcome]], [[Social status]], [[Overconfidence bias]], [[Adaptation vs exaptation]], [[Creativity]], [[Social connection]], [[Kin selection]], [[Masculinity]], [[Inclusive fitness]], [[Self-control]], [[Anti-fragility]], [[Parasitic mind]], [[Evolutionary psychology]]

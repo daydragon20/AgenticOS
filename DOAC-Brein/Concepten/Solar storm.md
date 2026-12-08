@@ -17,4 +17,4 @@ afleveringen: 1
 - Hij twijfelt of de aardkorst kan losraken van de mantel en over het oppervlak kan roteren, omdat de verspreiding van soorten (bijvoorbeeld de Amazone als aaneengesloten bos) daar niet bij past. ⚠️ — [[0376 - The Professor Banned From Speaking Out We Need To Start Preparing! The Te]] `24:06`
 
 ## Verwant
-[[Parenting]], [[Insider information]], [[AI alignment]], [[Collective intelligence]], [[Confirmation bias]], [[Existential risk]], [[Seed oil]], [[Adaptive landscape]], [[Vitamin D]], [[Nuclear safety]], [[Universal basic income]], [[Mating strategy]], [[Artificial intelligence]], [[Power grid resilience]], [[Prepping]]
+[[Pornography]], [[Seed oil]], [[Nuclear safety]], [[Evolutionary mismatch]], [[Power grid resilience]], [[Diminishing returns]], [[Sycophantic AI]], [[Universal basic income]], [[Cartesian crisis]], [[Neuralink]], [[Repurposed drugs]], [[Vitamin D]], [[Institutional trust]], [[Generalist skills]], [[Artificial intelligence]]

@@ -76,4 +76,4 @@ afleveringen: 14
 - Als ze de keuze heeft om aardig gevonden te worden of zichzelf te zijn, kiest ze zichzelf omdat ze degene is die ze als laatste wil verraden. — [[0525 - Brené Brown We're In A Spiritual Crisis! The Hidden Epidemic No One Wants]] `1:19:43`
 
 ## Verwant
-[[Resilience]], [[Grief]], [[Leadership]], [[Loneliness]], [[Parenting]], [[Relationships]], [[Therapy]], [[Trust]], [[Gratitude]], [[Work-life balance]], [[Company culture]], [[Imposter syndrome]], [[Addiction]], [[Remote work]], [[Storytelling]]
+[[Resilience]], [[Grief]], [[Leadership]], [[Loneliness]], [[Parenting]], [[Relationships]], [[Therapy]], [[Gratitude]], [[Trust]], [[Work-life balance]], [[Company culture]], [[Imposter syndrome]], [[Emotional regulation]], [[Addiction]], [[Storytelling]]

@@ -18,4 +18,4 @@ afleveringen: 2
 - Therapie werkt als 'tijdreizen': je herkent dat een gebeurtenis van nu niet dezelfde is als de oude pijn, bijvoorbeeld een vriendin die 'je mag komen' zegt voelt dan niet meer als buitengesloten worden op het schoolplein. — [[0248 - Mia Khalifa's Heart Breaking Reality Of Being Controlled By The Adult Ind]] `24:30`
 
 ## Verwant
-[[Parenting]], [[Infidelity]], [[Performance anxiety]], [[Menopause]], [[Sensate focus]], [[Otherness]], [[Honeymoon phase]], [[Initiation]], [[Vibrator]], [[Consent]], [[Sexual confidence]], [[Sexless relationship]], [[Spontaneous desire]], [[Foreplay]], [[Body image]]
+[[Relationships]], [[Clitoris]], [[Porn]], [[Dopamine]], [[Dating]], [[Orgasm gap]], [[Sensate focus]], [[Artificial intelligence]], [[Monogamy]], [[Body image]], [[Parenting]], [[Otherness]], [[Responsive desire]], [[Initiation]], [[Foreplay]]

@@ -13,4 +13,4 @@ afleveringen: 1
 - Volgens hem schakelt het zenuwstelsel in zeven dagen een apotheek aan stoffen aan die beter werkt dan welk medicijn ook; zijn data tonen 75 tot 85 procent respons tegenover ongeveer 25 procent bij een medicijnstudie; dit zijn zijn eigen cijfers en onder vuur van betwisting. ⚠️ — [[0272 - Doctor Joe Dispenza Your Thoughts Are Making You Sick! You MUST Do This B]] `1:42:13`
 
 ## Verwant
-[[Habit]], [[Meditation]], [[Metacognition]], [[Collective consciousness]], [[Personality]], [[Mental rehearsal]], [[Subconscious mind]], [[Free will]], [[Fight or flight]], [[Morning routine]], [[Trauma]], [[Brain waves]], [[Neuroplasticity]], [[Belief]], [[Emotion]]
+[[Fight or flight]], [[Personality]], [[Brain waves]], [[Brain coherence]], [[Habit]], [[Neuroplasticity]], [[Meditation]], [[Mind-body connection]], [[Free will]], [[Subconscious mind]], [[Wisdom]], [[Epigenetics]], [[Memory]], [[Trauma]], [[Emotion]]

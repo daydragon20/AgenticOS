@@ -17,4 +17,4 @@ afleveringen: 1
 - Een kaart toont dat je aan iemand hebt gedacht: relevant, met naam, humor en dubbele personalisatie (de kaart naar jezelf laten sturen en zelf erin schrijven). Focus op het product, maak het dan efficiënt, en de rest volgt; zonder productfocus is verkopen zwaar werk. — [[0097 - Moonpig Founder How I Built A $150 Million Business WITHOUT Sacrifice Nic]] `21:47`
 
 ## Verwant
-[[Fear of failure]], [[Career]], [[Margin]], [[Investing]], [[Delegation]], [[Hypothesis testing]], [[Business model]], [[Pitching]], [[Leadership]], [[Public speaking]], [[Competition]], [[Success]], [[Work-life balance]], [[Fundraising]], [[Conversion]]
+[[Expectation management]], [[Exit]], [[Hiring]], [[Money and happiness]], [[Customer retention]], [[Risk tolerance]], [[Learning]], [[Investing]], [[Retail]], [[Work-life balance]], [[Hypothesis testing]], [[Conversion]], [[Philanthropy]], [[Fear of failure]], [[Creativity]]

@@ -21,4 +21,4 @@ afleveringen: 1
 - **Frisdrank-koeling met bevroren flessen**: Vries twee plastic flessen water. → Stop ze in sokken. → Leg ze naast je lichaam onder het dekbed. — [[0553 - Human Sleep Expert Don't Pee In The Middle Of The Night & Why Night Time]] `02:17:54`
 
 ## Verwant
-[[Meditation]], [[Melatonin]], [[Progressive muscle relaxation]], [[Nightmares]], [[Cognitive behavioral therapy for insomnia]], [[Melatonin phase response curve]], [[Sleep apnea]], [[Sleep hygiene]], [[Chronotype]], [[CPAP]], [[Jet lag]], [[GABA]], [[Adenosine]], [[Sleep drive]], [[Non-sleep deep rest]]
+[[Sleep hygiene]], [[Jet lag]], [[GABA]], [[Heart rate]], [[Chronotype]], [[Vitamin D]], [[Sleep drive]], [[Melatonin]], [[Cortisol]], [[Dreams]], [[Dehydration]], [[Meditation]], [[Sleep tracker]], [[Progressive muscle relaxation]], [[Adenosine]]

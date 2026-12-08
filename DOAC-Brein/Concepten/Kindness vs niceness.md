@@ -16,4 +16,4 @@ afleveringen: 1
 - Nice is oppervlakkig, kind is verbonden (van 'kin'); nice zegt de waarheid niet, kind zegt hem uit zorg. — [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]] `1:17:12`
 
 ## Verwant
-[[Boundaries]], [[Attachment style]], [[Presence]], [[Leadership]], [[Emotional intelligence]], [[Active curiosity]], [[Gaslighting]], [[Conflict repair]], [[Childhood trauma]], [[Validation]], [[Time-out]], [[Authenticity]], [[Emotional regulation]], [[Active listening]], [[People pleasing]]
+[[Active listening]], [[Emotional regulation]], [[Cognitive dissonance]], [[Presence]], [[Gaslighting]], [[Childhood trauma]], [[Emotional intelligence]], [[Active curiosity]], [[Boundaries]], [[Time-out]], [[Attachment style]], [[Conflict repair]], [[Grief support]], [[Narcissism]], [[People pleasing]]

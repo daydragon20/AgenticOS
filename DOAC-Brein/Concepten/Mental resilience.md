@@ -18,4 +18,4 @@ afleveringen: 1
 - Na een zware nederlaag trekt hij zich terug, analyseert hij de wedstrijd tot laat en weet hij dat verlies leerzamer is maar niet zo voelt. — [[0263 - Frank Lampard Finally Speaks Out About What REALLY Happened At Chelsea (E]] `1:21:28`
 
 ## Verwant
-[[Parenting]], [[Fear of failure]], [[Boundaries]], [[Delegation]], [[Leadership]], [[Squad size]], [[Coping mechanism]], [[Team culture]], [[Comfort zone]], [[Relationships]], [[Authenticity]], [[Social media]], [[Work ethic]], [[Impostor syndrome]], [[Overthinking]]
+[[Bar raisers]], [[Relationships]], [[Overthinking]], [[Fear of failure]], [[Team culture]], [[Hindsight bias]], [[Boundaries]], [[Standards]], [[Imposter syndrome]], [[Man management]], [[Coping mechanism]], [[Social media]], [[Parenting]], [[Squad size]], [[Work ethic]]

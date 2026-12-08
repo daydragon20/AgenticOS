@@ -18,4 +18,4 @@ afleveringen: 1
 - Elke religie kan voor een netto positief effect op samenleving en individu zorgen door identiteit en gemeenschap, maar dat bewijst niet dat ze waar is; 'waarom geloof je dat het waar is' beantwoord je niet met je bekeringsverhaal. — [[0561 - Christianity Expert The Historical Case for Jesus]] `1:36:47`
 
 ## Verwant
-[[Prayer]], [[New atheism]], [[Repentance]], [[Historical reliability of the Bible]], [[Biblical manuscripts]], [[Loneliness]], [[Expressive individualism]], [[Mythological drift]], [[Simulation theory]], [[Problem of evil]], [[Grace]], [[Faith]], [[Evolution]], [[Artificial intelligence]], [[Identity]]
+[[Moral objectivism]], [[Repentance]], [[Community]], [[Evolution]], [[Loneliness]], [[Problem of evil]], [[Identity]], [[Grace]], [[Meaning and purpose]], [[Hell]], [[Intelligent design]], [[Artificial intelligence]], [[Prayer]], [[Gratitude]], [[Resurrection]]

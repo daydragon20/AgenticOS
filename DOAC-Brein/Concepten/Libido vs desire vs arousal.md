@@ -17,4 +17,4 @@ afleveringen: 1
 - Ziekte, emotioneel of lichamelijk, leidt er vaak toe dat stellen alles stopzetten, terwijl er veel manieren zijn om verbonden te blijven. — [[0412 - Orgasm Queen Do This For 20 Minutes Before Having Sex & Have Sex With The]] `1:30:18`
 
 ## Verwant
-[[Mercy sex]], [[Safety and novelty]], [[Expanded orgasm]], [[Non-monogamy]], [[Arousal]], [[Platinum rule]], [[Ejaculatory choice]], [[Oxytocin]], [[Dissociation]], [[STI testing]], [[Couples therapy]], [[Foreplay]], [[Sexual trauma]], [[Yoni massage]], [[Body image]]
+[[Ejaculatory choice]], [[Pornography]], [[Non-monogamy]], [[Sex education]], [[Safety and novelty]], [[Dissociation]], [[Orgasm gap]], [[Cortisol]], [[Oxytocin]], [[Yoni massage]], [[Pelvic floor]], [[Body image]], [[Couples therapy]], [[Foreplay]], [[Sexual trauma]]

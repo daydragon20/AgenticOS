@@ -69,4 +69,4 @@ afleveringen: 7
 - Pilates bouwt spieruithoudingsvermogen en is goed voor bekkenbodem en houding, maar is niet genoeg voor spiermassa en botbelasting; alleen Pilates kan leiden tot botziekte en verlies van belastbaarheid. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `1:26:13`
 
 ## Verwant
-[[Insulin resistance]], [[Menopause]], [[Intermittent fasting]], [[Menstrual cycle]], [[Muscle mass]], [[VO2 max]], [[Estrogen]], [[Protein]], [[Sleep]], [[Osteoporosis]], [[Cortisol]], [[Visceral fat]], [[Vitamin D]], [[Inflammation]], [[Circadian rhythm]]
+[[Insulin resistance]], [[Menopause]], [[Intermittent fasting]], [[Menstrual cycle]], [[VO2 max]], [[Protein]], [[Estrogen]], [[Muscle mass]], [[Sleep]], [[Osteoporosis]], [[Visceral fat]], [[Cortisol]], [[Vitamin D]], [[Inflammation]], [[Circadian rhythm]]

@@ -15,4 +15,4 @@ afleveringen: 2
 - Slapende agenten leven jaren onopgemerkt (voorbeeld: een lerares in Arlington en Jack Barsky in Brooklyn die uit de activering stapte en zich bij de FBI meldde). — [[0633 - How Did Jensen Huang Fall For A Chinese Spy]] `1:46:21`
 
 ## Verwant
-[[Motivation]], [[Counterintelligence]], [[Sociopathy]], [[Surveillance]], [[National debt]], [[Intelligence agency]], [[Access agent]], [[Torture]], [[Vulnerability]], [[Whistleblowing]], [[Ethics]], [[Metadata]], [[Digital privacy]], [[Self-pity]], [[Multipolar world]]
+[[Counterintelligence]], [[Motivation]], [[Sociopathy]], [[Deception]], [[Self-pity]], [[Ethics]], [[Money laundering]], [[Geopolitics]], [[National debt]], [[MK Ultra]], [[Asset acquisition cycle]], [[Multipolar world]], [[Intelligence agency]], [[Digital privacy]], [[Torture]]

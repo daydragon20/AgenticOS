@@ -20,4 +20,4 @@ afleveringen: 1
 - **Kans-filter**: Wees helder over wie je over jaren wilt zijn. → Vraag of de kans je dichter bij of verder van die persoon brengt, gegeven de tijd die het kost. → Vraag of de kans waarschijnlijk terugkomt als je trouw blijft aan je lange termijnbeeld. → Geef een uur van je tijd een hoge geldwaarde en weiger alles daaronder. — [[0056 - Why We're Getting More Depressed, Anxious and Lonely]] `41:14`
 
 ## Verwant
-[[Consistency]], [[Motivation]], [[Simplicity]], [[Self-awareness]], [[Loneliness]], [[Social connection]], [[Purpose]], [[Burnout]], [[Extrinsic motivation]], [[Marriage]], [[Conformity]], [[Value of time]], [[Nature]], [[Sedentary lifestyle]], [[Anxiety]]
+[[Motivation]], [[Nature]], [[Extrinsic motivation]], [[Marriage]], [[Evolutionary mismatch]], [[Insecurity]], [[Loneliness]], [[Social connection]], [[Opportunity cost]], [[Consistency]], [[Value of time]], [[Self-awareness]], [[Burnout]], [[Conformity]], [[Intrinsic motivation]]

@@ -23,4 +23,4 @@ afleveringen: 3
 - Dieren maken geen polyfenolen; die planten- (en wat schimmel-)stoffen activeren sirtuins, mTOR en AMPK, de drie routes die veroudering sturen, en maken groenten en fruit tot 'medicijn als voedsel'. ⚠️ — [[0565 - Can You Really Reverse Aging The 8-Week Test That Made Cells 75% Younger]] `1:27:58`
 
 ## Verwant
-[[Autophagy]], [[Intermittent fasting]], [[Insulin resistance]], [[Muscle mass]], [[Microbiome]], [[Magnesium]], [[AMPK]], [[Menopause]], [[Blood sugar]], [[Eating disorder]], [[Toxins]], [[Lymphatic system]], [[Testosterone]], [[Metabolic health]], [[Gut health]]
+[[Intermittent fasting]], [[Autophagy]], [[Microbiome]], [[Magnesium]], [[Insulin resistance]], [[Muscle mass]], [[AMPK]], [[Perimenopause]], [[Sugar addiction]], [[Evolutionary mismatch]], [[Metabolic switching]], [[Progesterone]], [[Gut health]], [[Metabolic health]], [[Dopamine]]

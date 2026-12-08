@@ -15,7 +15,7 @@ concepten:
   - "[[Observables]]"
   - "[[Instantaneous acceleration]]"
   - "[[Hypersonic velocity]]"
-  - "[[Trans-medium travel]]"
+  - "[[Transmedium travel]]"
   - "[[Sensor fusion]]"
   - "[[Classified information]]"
   - "[[Pre-publication review]]"
@@ -51,7 +51,7 @@ Luis Elizondo stelt dat de Amerikaanse overheid een serieus onderzoek naar onver
 - Elizondo zegt dat de overheid vijf kenmerken (observables) hanteerde om UAP's te onderscheiden; in het gesprek licht hij er vier toe: instantane versnelling, hypersonische snelheid, lage waarneembaarheid en trans-medium reizen. `24:47` ⚠️ *betwist* — [[Observables]]
 - Volgens hem bereiken objecten 2.000-3.000 G; een F-16 haalt ongeveer 17 G (structurele schade) en mensen kunnen kort ongeveer 9 G aan. `25:18` ⚠️ *betwist* — [[Instantaneous acceleration]]
 - Hypersonische technologie bestaat (SR-71 ~Mach 5), maar zo'n vliegtuig heeft voor een bocht een halve staat Ohio nodig; UAP's zouden 10.000-13.000 mph halen met onmiddellijke 180°-bochten. `26:21` ⚠️ *betwist* — [[Hypersonic velocity]]
-- Onze multi-domein-voertuigen (zeevliegtuig, denk aan een compromis) kennen ontwerpcompromissen; UAP's zouden in lucht, water en misschien ruimte opereren zonder zulke compromissen. `28:25` ⚠️ *betwist* — [[Trans-medium travel]]
+- Onze multi-domein-voertuigen (zeevliegtuig, denk aan een compromis) kennen ontwerpcompromissen; UAP's zouden in lucht, water en misschien ruimte opereren zonder zulke compromissen. `28:25` ⚠️ *betwist* — [[Transmedium travel]]
 - De bekende filmpjes zijn bij elkaar de minst overtuigende: ze zijn vrijgegeven omdat ze niet gevoelig waren, terwijl helderder beelden geheim blijven om bronnen en methoden te beschermen. `35:39` ⚠️ *betwist* — [[Classified information]]
 - Het Gimbal-beeld toont een object dat 120 knopen tegen de wind in gaat op ongeveer 20.000 voet en zich 90 graden draait; dat is geen ballon. `34:04` ⚠️ *betwist* — [[Observables]], [[UAP]]
 - Redenen voor geheimhouding: de Koude Oorlog (aandacht voor het Sovjet-gevaar), onwil om een probleem zonder oplossing toe te geven (vergelijking met de U-2), en studies die zeiden dat het publiek niet klaar was (religie, economie, onrust). `37:45` ⚠️ *betwist* — [[Classified information]], [[Stigma]]
@@ -153,7 +153,7 @@ Luis Elizondo stelt dat de Amerikaanse overheid een serieus onderzoek naar onver
 - Imminent: Inside the Pentagon's Hunt for UFOs - Luis Elizondo
 
 ## Concepten
-[[UAP]], [[AATIP]], [[Stigma]], [[Observables]], [[Instantaneous acceleration]], [[Hypersonic velocity]], [[Trans-medium travel]], [[Sensor fusion]], [[Classified information]], [[Pre-publication review]], [[Whistleblower protection]], [[Threat assessment]], [[Intelligence sharing]], [[Military-industrial complex]], [[Open-mindedness]], [[Anthropomorphism]], [[Scale of the universe]], [[Fear]], [[Pale blue dot]]
+[[UAP]], [[AATIP]], [[Stigma]], [[Observables]], [[Instantaneous acceleration]], [[Hypersonic velocity]], [[Transmedium travel]], [[Sensor fusion]], [[Classified information]], [[Pre-publication review]], [[Whistleblower protection]], [[Threat assessment]], [[Intelligence sharing]], [[Military-industrial complex]], [[Open-mindedness]], [[Anthropomorphism]], [[Scale of the universe]], [[Fear]], [[Pale blue dot]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Durf het vreemde te benoemen]] *(2 afl.)*

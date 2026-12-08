@@ -19,4 +19,4 @@ afleveringen: 1
 - Focus op wat je kunt beheersen: een passend plan, doelen, een allocatie waarmee je een daling aankunt, noodspaargeld en belastingplanning. — [[0576 - Money Expert Buying A House Is A Mistake! Becoming Rich is Simple But You]] `01:35:34`
 
 ## Verwant
-[[Compound interest]], [[Home country bias]], [[Estate planning]], [[Cryptocurrency]], [[Inflation]], [[Behavioral finance]], [[Discount rate]], [[Unrecoverable costs]], [[Home maintenance]], [[Index fund]], [[Asset allocation]], [[Prenuptial agreement]], [[Life insurance]], [[Disability insurance]], [[Covered call ETF]]
+[[Estate planning]], [[Discount rate]], [[Inflation]], [[Opportunity cost]], [[PERMA model]], [[Mental accounting]], [[Compound interest]], [[Life insurance]], [[Behavioral finance]], [[Cryptocurrency]], [[Leverage]], [[Asset allocation]], [[Disability insurance]], [[Technological revolutions]], [[Human capital]]

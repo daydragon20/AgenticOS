@@ -17,4 +17,4 @@ afleveringen: 1
 - Kinderen met deze trekken reageren slecht op straf maar goed op beloning; ouders leren kind en vriendelijk gedrag herhalen, benoemen en aandacht geven om het te versterken. — [[0613 - Can You Spot A Psychopath In 5 Seconds The Science Of Dark Personalities]] `43:02`
 
 ## Verwant
-[[Parenting]], [[Warmth and competence]], [[Boundaries]], [[Sadism]], [[Leadership]], [[Social connection]], [[Gaslighting]], [[Agreeableness]], [[Psychopathy]], [[Confidence versus competence]], [[Fundamental attribution error]], [[Amygdala]], [[Duchenne smile]], [[Grandiose narcissism]], [[Dark tetrad]]
+[[Gaslighting]], [[Fundamental attribution error]], [[Social connection]], [[Boundaries]], [[Cognitive load]], [[Dark tetrad]], [[Deception detection]], [[Vulnerable narcissism]], [[Machiavellianism]], [[Grandiose narcissism]], [[Sadism]], [[Confidence versus competence]], [[Duchenne smile]], [[Reward sensitivity]], [[Parenting]]

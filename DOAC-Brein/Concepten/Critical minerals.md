@@ -15,4 +15,4 @@ afleveringen: 1
 - China investeert in alles: kolen, zonne- en windenergie, EV's, batterijen en nucleair, terwijl Europa nucleair afbouwde en de VS slingert tussen groen en niet-groen; je hebt alle energiebronnen nodig. — [[0572 - Ian Bremmer Why the Real Crisis Comes After Trump]] `52:40`
 
 ## Verwant
-[[Prediction markets]], [[Unemployment]], [[Independence]], [[Inflation]], [[Midterm elections]], [[G-Zero]], [[Regulation]], [[Electric vehicles]], [[Supply chain risk]], [[Geopolitical risk]], [[Populism]], [[Universal basic income]], [[Inequality]], [[Artificial intelligence]], [[Algorithm]]
+[[Inflation]], [[Supply chain risk]], [[Universal basic income]], [[AI governance]], [[Prediction market]], [[Regulation]], [[Nuclear enrichment]], [[Geopolitical risk]], [[Balance of power]], [[Artificial intelligence]], [[Midterm elections]], [[Populism]], [[Electric vehicles]], [[Technological sovereignty]], [[Strait of Hormuz]]

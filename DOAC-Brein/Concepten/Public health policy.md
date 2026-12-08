@@ -23,4 +23,4 @@ afleveringen: 1
 - Schaarste door populariteit: diabetici kunnen hun voorgeschreven middel soms niet krijgen. Hari pleit voor rantsoenering zoals bij de covid-vaccins: eerst ernstig obese en diabetici, dan mensen met hartziekte in de familie, dan lichte overgewicht. — [[0346 - Ozempic Expert Ozempic Increases This Disease By A Factor Of 9! They're L]] `2:19:21`
 
 ## Verwant
-[[Semaglutide]], [[Comfort eating]], [[Satiety]], [[Thyroid cancer]], [[Eating disorder]], [[Diet culture]], [[Suicide risk]], [[Muscle mass]], [[Gut health]], [[GLP-1]], [[Obesogenic environment]], [[Yo-yo dieting]], [[Trauma]], [[Unknown unknowns]], [[Nutrition]]
+[[Set point theory]], [[Gut health]], [[Stigma]], [[Bariatric surgery]], [[Yo-yo dieting]], [[Semaglutide]], [[GLP-1]], [[Exercise]], [[Suicide risk]], [[Pancreatitis]], [[Eating disorder]], [[Obesogenic environment]], [[Diet culture]], [[Obesity]], [[Adverse childhood experiences]]

@@ -12,7 +12,7 @@ concepten:
   - "[[Alzheimer's disease]]"
   - "[[Dementia]]"
   - "[[Microglia]]"
-  - "[[Beta amyloid]]"
+  - "[[Amyloid beta]]"
   - "[[Mitochondria]]"
   - "[[Insulin resistance]]"
   - "[[Inflammation]]"
@@ -55,7 +55,7 @@ Perlmutter stelt dat Alzheimer en andere hersenziekten vooral metabole aandoenin
 ## Inzichten
 - Als je 85 wordt is de kans op dementie, meestal Alzheimer, bijna een muntworp (hoog 40%); Alzheimer is de derde doodsoorzaak in de VS en volgens Perlmutter grotendeels voorkombaar. Vrouwen hebben twee keer zoveel risico als mannen. `06:42` — [[Alzheimer's disease]], [[Dementia]]
 - Dementie is de overkoepelende term; onder de vormen vallen Alzheimer, vasculaire dementie (slechte bloedtoevoer), Lewy body en frontotemporale dementie. Ze delen één mechanisme: ontregeling van het immuunsysteem van de hersenen. `05:08` — [[Dementia]], [[Microglia]]
-- De gangbare opvatting dat bèta-amyloid de centrale oorzaak is klopt volgens hem niet: je kunt plaques hebben zonder symptomen. Het aandeel Alzheimer-onderzoek dat zich op amyloid richt zakte in 10 jaar van ±een derde naar ±14%. `06:11` — [[Beta amyloid]], [[Alzheimer's disease]]
+- De gangbare opvatting dat bèta-amyloid de centrale oorzaak is klopt volgens hem niet: je kunt plaques hebben zonder symptomen. Het aandeel Alzheimer-onderzoek dat zich op amyloid richt zakte in 10 jaar van ±een derde naar ±14%. `06:11` — [[Amyloid beta]], [[Alzheimer's disease]]
 - Alzheimer is primair een metabole aandoening: metabolisme (bloedsuiker, bloeddruk, lichaamsvet, bloedvetten) ligt stroomopwaarts van wat een goed brein slecht maakt. Een Brits onderzoek (AD SMART, 33 miljoen pond, ±1.000 mensen, 18 maanden) test metformine en Strattera. `08:15` — [[Alzheimer's disease]], [[Metformin]]
 - Beweging is een multi-tool voor het brein: het werkt op insuline, ontsteking, mitochondria en bloedtoevoer. `13:28` — [[Exercise]], [[Insulin resistance]]
 - Ongeveer 25% van de mensen draagt APOE4; één kopie verhoogt het Alzheimerrisico ±5x, twee kopieën tot ±12x; APOE2 beschermt, APOE3 is neutraal. Het is een predispositie, geen determinant. `14:29` — [[APOE4]]
@@ -84,13 +84,13 @@ Perlmutter stelt dat Alzheimer en andere hersenziekten vooral metabole aandoenin
 - Alzheimer wordt nu een synaptopathie genoemd: verlies van synapsen. Vrouwen hebben twee keer het risico omdat de daling van estradiol bij de menopauze synapsen markeert met een complement-'eat-me'-signaal (werk van Beth Stevens, Harvard) waarna M1-microglia ze afbreken; het komt niet alleen door langer leven. `1:08:17` — [[Synaptic pruning]], [[Microglia]]
 - Vervuilde lucht (PM2.5 uit bijvoorbeeld bosbranden) activeert ook microglia. `1:09:51` — [[Microglia]], [[Inflammation]]
 - Li-Huei Tsai (MIT) toonde aan dat een flikkerend licht en geluid van 40 Hz het gamma-ritme herstelt en microglia terug naar ondersteunend brengt; in muizen minder plaque en tangles, en in humane studies zou het beter werken dan amyloid-medicijnen. Perlmutter gebruikt zelf een 40 Hz-lamp maar kan niet bewijzen dat het hem helpt. `1:10:23` ⚠️ *betwist* — [[Gamma oscillation]], [[Microglia]]
-- Binge-alcohol gedurende 24 uur verlaagt het vermogen van microglia om bèta-amyloid op te ruimen met ±15%; één nacht slechte slaap doet hetzelfde of meer. `1:13:30` — [[Alcohol]], [[Sleep]], [[Beta amyloid]]
+- Binge-alcohol gedurende 24 uur verlaagt het vermogen van microglia om bèta-amyloid op te ruimen met ±15%; één nacht slechte slaap doet hetzelfde of meer. `1:13:30` — [[Alcohol]], [[Sleep]], [[Amyloid beta]]
 - Een studie bij vrouwen die zwanger waren in 1953 in Engeland, toen suikerrantsoenering nog gold: kinderen die in de eerste 1.000 dagen weinig suiker kregen hadden 60-80 jaar later ±40% minder kans op Alzheimer. `1:15:42` — [[Blood sugar]], [[Gut microbiome]]
 - De geboortewijze zaait het microbioom: vaginale geboorte geeft bacteriën uit de geboortekanaal; bij een keizersnede ontstaat het microbioom uit wat op de handschoen zit. Er wordt onderzoek gedaan naar het overbrengen van een swab. `1:17:15` — [[Gut microbiome]]
 - Maagzuurremmers (PPI's) veranderen de pH van de darm en de bacteriën, kunnen de darmwand lekkend maken, waardoor ontstekingsstoffen de hersenen bereiken en microglia verschuiven. `1:18:49` — [[Gut microbiome]], [[Inflammation]]
 - M1-microglia zijn nuttig bij acute infectie of letsel, maar problematisch als ze niet terugschakelen; dat verklaart progressieve degeneratie bij voetballers, boksers en een eerste F1-coureur met CTE, en slechtere uitkomsten bij hoofdletsel bij type 2-diabetes. `1:20:23` — [[Head trauma]], [[Microglia]], [[Insulin resistance]]
 - Metformine werkt deels zoals beweging, maar Perlmutter ziet liever beweging; de TAME-studie (Nir Barzilai, ±70 miljoen dollar) vindt geen financiering. Steven wijst op nadelen: metformine kan de voordelen van beweging dempen en B12-tekort geven; in Sinclairs ranglijst stond beweging bovenaan. `1:26:34` ⚠️ *betwist* — [[Metformin]], [[Exercise]]
-- Een Cochrane-analyse (20.342 deelnemers, 17 studies van 18 maanden) vond dat bèta-amyloid-medicijnen geen betekenisvolle vertraging geven; Perlmutter noemt ze grotendeels ineffectief en gevaarlijk en raadt ze af. `1:35:48` — [[Beta amyloid]], [[Alzheimer's disease]]
+- Een Cochrane-analyse (20.342 deelnemers, 17 studies van 18 maanden) vond dat bèta-amyloid-medicijnen geen betekenisvolle vertraging geven; Perlmutter noemt ze grotendeels ineffectief en gevaarlijk en raadt ze af. `1:35:48` — [[Amyloid beta]], [[Alzheimer's disease]]
 - Een intranasale behandeling met erytropoëtine uit Cuba verbeterde bij Alzheimerpatiënten een standaard schaal met 4 punten tegenover 4 punten verslechtering bij placebo; één enkele studie. `1:32:43` ⚠️ *betwist* — [[Alzheimer's disease]]
 - In een kleine studie (Tanzi, Ornish; 51 mensen met Alzheimer of MCI, 20 weken) met meer beweging, plantaardiger Mediterraan dieet, stressvermindering en een uur meditatie per dag verbeterde of stabiliseerde ±70%. `1:34:16` — [[Exercise]], [[Alzheimer's disease]]
 - Een ketogeen dieet of ketonen sturen mitochondria aan en omzeilen de energietekort van insulineresistente hersenen; de hersengebieden die insuline nodig hebben (hippocampus, hypothalamus, prefrontale cortex, reukbol) komen overeen met de klachten bij Alzheimer (geheugen, metabolisme, uitvoerende functie, reuk). `1:36:20` — [[Ketogenic diet]], [[Insulin resistance]], [[Mitochondria]]
@@ -225,7 +225,7 @@ Perlmutter stelt dat Alzheimer en andere hersenziekten vooral metabole aandoenin
 - Brain Defenders: Harness the Power of Your Immune Cells to Protect Your Brain for Life - David Perlmutter
 
 ## Concepten
-[[Alzheimer's disease]], [[Dementia]], [[Microglia]], [[Beta amyloid]], [[Mitochondria]], [[Insulin resistance]], [[Inflammation]], [[APOE4]], [[Myokines]], [[BDNF]], [[Oxytocin]], [[Social connection]], [[Sleep]], [[Glymphatic system]], [[Synaptic pruning]], [[Blood sugar]], [[Continuous glucose monitor]], [[Ultra-processed food]], [[Polyphenols]], [[Gut microbiome]], [[Metformin]], [[Ketogenic diet]], [[Gluten]], [[Glyphosate]], [[Visceral fat]], [[Alcohol]], [[Exercise]], [[Prefrontal cortex]], [[Gamma oscillation]], [[Head trauma]], [[Omega-3]], [[Homocysteine]]
+[[Alzheimer's disease]], [[Dementia]], [[Microglia]], [[Amyloid beta]], [[Mitochondria]], [[Insulin resistance]], [[Inflammation]], [[APOE4]], [[Myokines]], [[BDNF]], [[Oxytocin]], [[Social connection]], [[Sleep]], [[Glymphatic system]], [[Synaptic pruning]], [[Blood sugar]], [[Continuous glucose monitor]], [[Ultra-processed food]], [[Polyphenols]], [[Gut microbiome]], [[Metformin]], [[Ketogenic diet]], [[Gluten]], [[Glyphosate]], [[Visceral fat]], [[Alcohol]], [[Exercise]], [[Prefrontal cortex]], [[Gamma oscillation]], [[Head trauma]], [[Omega-3]], [[Homocysteine]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Slaap als eerste prioriteit]] *(22 afl.)*

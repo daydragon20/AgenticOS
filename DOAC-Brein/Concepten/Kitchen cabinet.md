@@ -17,4 +17,4 @@ afleveringen: 1
 - Grote beslissingen: voer geen belangrijke beslissing uit zonder minstens drie mensen te raadplegen; leiderschap is niet gelijk hebben maar tot de beste uitkomst komen. Hij weigerde 55 miljoen voor zijn bedrijf (18 keer omzet) en spijt dat. — [[0367 - The Investing Expert We’re Raising The Most Unhappy Generation In History]] `57:24`
 
 ## Verwant
-[[Compound interest]], [[Wealth]], [[Mentorship]], [[Diversification]], [[Loneliness]], [[Real estate]], [[Financial independence number]], [[Super city]], [[Rejection]], [[Marriage]], [[Storytelling]], [[Forced savings]], [[Index fund]], [[Day trading]], [[Economic security]]
+[[Fail fast]], [[Storytelling]], [[Marriage]], [[Mastery]], [[Risk tolerance]], [[Wealth]], [[Tax avoidance]], [[Real estate]], [[Loneliness]], [[Compound interest]], [[Economic security]], [[Capital gains tax]], [[Forced savings]], [[Exchange-traded fund]], [[Credentialing]]

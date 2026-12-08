@@ -20,4 +20,4 @@ afleveringen: 1
 - Bij 50/50 met langgekende partners kan het het leukste en best draaiende bedrijf opleveren, maar het faalpercentage is hoger. — [[0535 - Passive Income Expert How To Make 10k Per Month In 90 Days!]] `1:20:35`
 
 ## Verwant
-[[Ikigai]], [[AI agency]], [[Unfair advantage]], [[Surface area]], [[Mirage opportunity]], [[Real estate]], [[Passive income]], [[Vending machine]], [[Product-market fit]], [[Rejection]], [[Founder types]], [[Facebook ads]], [[Drop servicing]], [[Copying]], [[Side hustle]]
+[[Vibe coding]], [[Idea validation]], [[Vending machine]], [[Real estate]], [[AI agency]], [[Product-market fit]], [[Drop servicing]], [[Unfair advantage]], [[Copying]], [[Passive income]], [[Side hustle]], [[Burn the boats]], [[Trade-offs]], [[Seller financing]], [[Equity]]

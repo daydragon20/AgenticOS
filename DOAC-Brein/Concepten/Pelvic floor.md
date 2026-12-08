@@ -53,4 +53,4 @@ afleveringen: 6
 - **ME-breath (ejaculatory choice)**: Knijp de PC-spier samen. → Gebruik de 'cool draw'-ademhaling (Taoïstisch). → Maak een ontspannen bekkenrotatie in plaats van piston-beweging. → Oefen eerst tijdens masturbatie met trage tijd. → Pas het toe tijdens vrijen en blijf aanwezig, uit je hoofd. — [[0412 - Orgasm Queen Do This For 20 Minutes Before Having Sex & Have Sex With The]] `1:03:24`
 
 ## Verwant
-[[Testosterone]], [[Pornography]], [[Sleep]], [[Erectile dysfunction]], [[Cortisol]], [[Responsive desire]], [[Communication]], [[Sex therapy]], [[Stress]], [[Endocrine disruptors]], [[Foreplay]], [[Dopamine]], [[Sperm count]], [[Sex education]], [[Clitoris]]
+[[Pornography]], [[Testosterone]], [[Sleep]], [[Cortisol]], [[Erectile dysfunction]], [[Responsive desire]], [[Endocrine disruptor]], [[Communication]], [[Clitoris]], [[Sex education]], [[Sex therapy]], [[Dopamine]], [[Sperm count]], [[Foreplay]], [[Stress]]

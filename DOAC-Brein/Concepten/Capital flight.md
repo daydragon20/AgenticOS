@@ -19,4 +19,4 @@ afleveringen: 2
 - Belasten van wie vertrekt werkt niet: vertrek van de Revolut-oprichter kost volgens 'geloofwaardige rapporten' £3 miljard aan kapitaalwinstbelasting, wat gelijkstaat aan ongeveer 430.000 gemiddelde belastingbetalers (~£7.000 elk). ⚠️ — [[0548 - The Man Warning The West Trump Is Changing The World Behind The Scenes!]] `1:01:27`
 
 ## Verwant
-[[Inflation]], [[Monetary policy]], [[Technology disruption]], [[Education system]], [[Baby boomers]], [[Personal brand]], [[Profit shifting]], [[Social mobility]], [[Remote work]], [[Economic freedom]], [[Monopoly]], [[Meritocracy]], [[Wealth inequality]], [[Government spending]], [[Middle class]]
+[[Government spending]], [[Voting]], [[Wealth tax]], [[Austerity]], [[Monetary policy]], [[Economic freedom]], [[Inflation]], [[Education system]], [[Wealth inequality]], [[Personal agency]], [[Wealth creation]], [[Middle class]], [[Entrepreneurship]], [[Inheritance tax]], [[Mental health]]

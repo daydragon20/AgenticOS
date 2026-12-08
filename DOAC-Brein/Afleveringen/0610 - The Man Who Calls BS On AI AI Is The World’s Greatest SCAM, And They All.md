@@ -25,7 +25,7 @@ concepten:
   - "[[Innovator's dilemma]]"
   - "[[Dot-com bubble]]"
   - "[[Venture capital]]"
-  - "[[Autonomous vehicle]]"
+  - "[[Autonomous vehicles]]"
   - "[[Job displacement]]"
   - "[[Critical thinking]]"
   - "[[Open source]]"
@@ -69,8 +69,8 @@ Zitron stelt dat generatieve AI (LLM's) in de kern een con is: de bedrijven over
 - Google Zoeken werd slechter doordat leiding in 2019-2020 meer zoekopdrachten wilde (meer advertenties) en spamfilters terugschroefde; daarna werd AI bovenaan geplaatst zodat mensen op Google blijven. `53:21` ⚠️ *betwist* — [[Generative AI]]
 - Als mensen code laten schrijven door AI en het minder controleren, groeit complaceny (menselijke luiheid), terwijl het merk beloften van volledige autonomie blijft doen. `57:29` — [[Hallucination]], [[Generative AI]]
 - CEO's praten hun eigen boek: Nadella en Khosrowshahi beweren dat AI banen vervangt of juist werknemers sterker maakt, afhankelijk van wat voor hun aandeel past. `01:00:37` — [[Job displacement]]
-- Voor zelfrijdende auto's is het probleem niet de eerste 95% maar de randgevallen (regen, een kind in fluorescerende kleding); uitrol moet langzaam en gecontroleerd, met menselijke toezichthouders. `01:02:10` ⚠️ *betwist* — [[Autonomous vehicle]]
-- Steven citeert dat autonome voertuigen 68% minder betrokken zijn bij ongelukken en ongeveer 2,1 tegen 4,68 politie-geregistreerde ongelukken per miljoen mijl hebben; Zitron wantrouwt de steekproef en zegt dat dit niet over generatieve AI gaat. `01:04:13` ⚠️ *betwist* — [[Autonomous vehicle]]
+- Voor zelfrijdende auto's is het probleem niet de eerste 95% maar de randgevallen (regen, een kind in fluorescerende kleding); uitrol moet langzaam en gecontroleerd, met menselijke toezichthouders. `01:02:10` ⚠️ *betwist* — [[Autonomous vehicles]]
+- Steven citeert dat autonome voertuigen 68% minder betrokken zijn bij ongelukken en ongeveer 2,1 tegen 4,68 politie-geregistreerde ongelukken per miljoen mijl hebben; Zitron wantrouwt de steekproef en zegt dat dit niet over generatieve AI gaat. `01:04:13` ⚠️ *betwist* — [[Autonomous vehicles]]
 - Er is geen economisch bewijs dat AI alle witteboordenbanen vervangt: OpenAI publiceerde zelf een studie waarin geen verband bestaat tussen uitgaven aan tokens en omzet per werknemer; vooral goedkoop werk (artdirectors, transcribenten, vertalers) wordt geraakt. `01:05:46` ⚠️ *betwist* — [[Job displacement]]
 - Een Oxford-studie over jongeren die minder werk vinden door AI bleek volgens Zitron slechts een zin over correlatie zonder getal; journalisten citeerden het zonder het te lezen. `01:07:20` ⚠️ *betwist* — [[Job displacement]], [[Critical thinking]]
 - AI-bedrijven creeren een cultachtige fanbase en parasociale band; aanhangers verdedigen bedrijven religieus en citeren onbevestigde cijfers. `01:08:53` — [[Generative AI]]
@@ -196,7 +196,7 @@ Zitron stelt dat generatieve AI (LLM's) in de kern een con is: de bedrijven over
 - The Innovator's Dilemma - Clayton Christensen
 
 ## Concepten
-[[Generative AI]], [[Large language model]], [[AI bubble]], [[Rot-com bubble]], [[Capital expenditure]], [[GPU]], [[Data center]], [[Token]], [[Subsidized pricing]], [[Annualized run rate]], [[Circular financing]], [[Hallucination]], [[Agentic AI]], [[Innovator's dilemma]], [[Dot-com bubble]], [[Venture capital]], [[Autonomous vehicle]], [[Job displacement]], [[Critical thinking]], [[Open source]], [[Relationships]]
+[[Generative AI]], [[Large language model]], [[AI bubble]], [[Rot-com bubble]], [[Capital expenditure]], [[GPU]], [[Data center]], [[Token]], [[Subsidized pricing]], [[Annualized run rate]], [[Circular financing]], [[Hallucination]], [[Agentic AI]], [[Innovator's dilemma]], [[Dot-com bubble]], [[Venture capital]], [[Autonomous vehicles]], [[Job displacement]], [[Critical thinking]], [[Open source]], [[Relationships]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[AI-uitvoer controleren]] *(3 afl.)*

@@ -17,4 +17,4 @@ afleveringen: 1
 - Regel 3: ken je werkomgeving, zoals marktbeperkingen, concurrenten, overheid en instabiliteit; veel bedrijven doen dat niet. — [[0409 - Mike Baker (Ex-CIA Spy) China Is Preparing & We're Not Paying Attention!]] `29:32`
 
 ## Verwant
-[[Mission definition]], [[Intelligence gathering]], [[Confirmation bias]], [[Attrition warfare]], [[Recruitment cycle]], [[Loyalty]], [[Leverage]], [[Active listening]], [[Mirroring]], [[Risk appetite]], [[Geopolitics]], [[Decision making]], [[Rapport building]], [[Disinformation]], [[Asset]]
+[[Active listening]], [[Loyalty]], [[Disinformation]], [[Nuclear deterrence]], [[Geopolitics]], [[Attrition warfare]], [[Risk appetite]], [[Leverage]], [[Decision making]], [[Recruitment cycle]], [[Asset]], [[Work ethic]], [[Confirmation bias]], [[Rapport building]], [[Empathy]]

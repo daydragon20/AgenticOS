@@ -16,4 +16,4 @@ afleveringen: 1
 - Mensen hebben behoefte aan erkenning (Rio keek als speler naar de cijfers in de krant), en geven van erkenning aan teamleden werkt omdat ze erop gedijen. — [[0076 - Rio Ferdinand Reveals The Training Ground & Dressing Room Secrets That Ma]] `1:28:11`
 
 ## Verwant
-[[Parenting]], [[Habit]], [[Fear of failure]], [[Career]], [[Compartmentalization]], [[Consistency]], [[Mentoring]], [[Motivation]], [[High standards]], [[Presence]], [[Trust]], [[Leadership]], [[Curiosity]], [[Teamwork]], [[Health]]
+[[Motivation]], [[Compartmentalization]], [[Presence]], [[Emotional release]], [[Ambition]], [[Learning]], [[Relationships]], [[Stigma]], [[Habit]], [[Culture]], [[Creativity]], [[Fear of failure]], [[Emotional intelligence]], [[Exercise]], [[Identity]]

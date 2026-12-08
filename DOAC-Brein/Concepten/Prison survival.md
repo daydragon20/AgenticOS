@@ -17,4 +17,4 @@ afleveringen: 1
 - Naar de gevangenis gaan: zeg 'please', 'thank you' en 'excuse me'; mensen die op straat geen respect kregen eisen het binnen, en wie rondloopt als een bink botst met mensen die niets te verliezen hebben. — [[0377 - Former Mafia Boss I Was Running The Biggest Scam In The World! $1.4 Milli]] `1:33:26`
 
 ## Verwant
-[[Compartmentalization]], [[Delegation]], [[Wealth recovery]], [[Tax fraud]], [[Trust]], [[Respect]], [[Cash flow]], [[Work-life balance]], [[Marriage]], [[Punctuality]], [[Faith]], [[Active listening]], [[Trauma]], [[Racketeering]], [[Solitary confinement]]
+[[Active listening]], [[Solitary confinement]], [[Forgiveness]], [[Sit-down]], [[Compartmentalization]], [[Marriage]], [[Racketeering]], [[Personal responsibility]], [[Work-life balance]], [[Identity]], [[Organized crime]], [[Cash flow]], [[Faith]], [[Trauma]], [[Betrayal]]

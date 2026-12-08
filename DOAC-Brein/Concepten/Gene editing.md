@@ -14,4 +14,4 @@ afleveringen: 1
 - Een CRISPR-therapie geneest sikkelcelziekte en bèta-thalassemie met één behandeling. De voorbereiding is zwaar, bijna chemotherapie, maar patiënten die 10 tot 20 keer per jaar naar de spoedeisende hulp gaan voor transfusies nemen dat graag, en het levert al omzet. — [[0479 - World's No.1 Investing Expert The Big Shift Is Coming And This Investment]] `11:32`
 
 ## Verwant
-[[Career]], [[Conviction]], [[Leadership]], [[Tariffs]], [[ETF]], [[Convergence]], [[Productivity]], [[Passive investing]], [[Disruptive innovation]], [[Asset class]], [[Mentor]], [[Initiative]], [[Dollar-cost averaging]], [[Artificial intelligence]], [[Wright's Law]]
+[[Disruptive innovation]], [[Vibe coding]], [[Tariff]], [[Bitcoin]], [[Productivity]], [[Dollar cost averaging]], [[Initiative]], [[Career]], [[Artificial intelligence]], [[Innovation platform]], [[ETF]], [[Demographics]], [[Humanoid robot]], [[Real GDP growth]], [[Asset class]]

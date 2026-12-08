@@ -13,4 +13,4 @@ afleveringen: 1
 - Op het randje van leven en dood voelt Ant geen adrenaline maar vrede en euforie, omdat het leven dan simpel wordt: je leeft of je sterft en alle complicaties verdwijnen. Dat gevoel jaagt hij na. — [[0075 - Ant Middleton Opens Up About His Personal Demons, Being Cancelled & His S]] `11:52`
 
 ## Verwant
-[[Courage]], [[Meaning]], [[Leadership]], [[PTSD]], [[Change]], [[Purpose]], [[Work-life balance]], [[Failure]], [[Comfort zone]], [[Authenticity]], [[Self-honesty]], [[Cancel culture]], [[Trauma]], [[Ego]], [[Negativity]]
+[[Change]], [[Resilience]], [[Negativity]], [[PTSD]], [[Personal responsibility]], [[Courage]], [[Work-life balance]], [[Demons]], [[Masculinity]], [[Spirituality]], [[Mental health]], [[Self-honesty]], [[Trauma]], [[Comfort zone]], [[Happiness]]

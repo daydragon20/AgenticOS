@@ -31,4 +31,4 @@ afleveringen: 2
 - **Informatiedisciplne van Jacobsen**: Zet een timer voor de tijd op X of andere platforms → Lees analoge bronnen (boeken) → Ga buiten voor beweging en natuur — [[0492 - WW3 Threat Assessment The War Has Quietly Started & No One’s Trying to St]] `2:30:26`
 
 ## Verwant
-[[Parenting]], [[Resource allocation]], [[Habit]], [[Delegation]], [[Cryptocurrency]], [[Inflation]], [[Security]], [[Motivation]], [[Interview]], [[Introversion]], [[Leadership]], [[Innovation]], [[Fear-based motivation]], [[Executive coaching]], [[Vulnerability]]
+[[Motivation]], [[Y Combinator]], [[Resilience]], [[Self-doubt]], [[Hiring]], [[Layoff]], [[Risk tolerance]], [[Inflation]], [[Marketplace]], [[Relationships]], [[Habit]], [[Executive team]], [[Regulation]], [[Interview]], [[Product-market fit]]

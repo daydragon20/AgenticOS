@@ -26,4 +26,4 @@ afleveringen: 1
 - **Communicatie-audit**: Kies 20 tot 30 minuten → Transcribeer elk binnenkomend en uitgaand bericht in alle kanalen → Noteer welke voelen echt → Kijk wie je aandacht kreeg — [[0537 - Harvard’s Behaviour Expert The Psychology Of Why People Don't Like You!]] `2:08:52`
 
 ## Verwant
-[[Conversation]], [[Anxiety reappraisal]], [[Listening]], [[Strategic authenticity]], [[Follow-up question]], [[Self-awareness]], [[Loneliness]], [[Vulnerability]], [[Contribution score]], [[Callback]], [[Egocentrism]], [[Validation]], [[TALK framework]], [[Topics]], [[BATNA]]
+[[Strategic authenticity]], [[Listening]], [[Loneliness]], [[Boomerasking]], [[Egocentrism]], [[Question asking]], [[TALK framework]], [[Levity]], [[Topics]], [[Self-awareness]], [[BATNA]], [[Social portfolio]], [[Apology]], [[Conversation]], [[Vulnerability]]

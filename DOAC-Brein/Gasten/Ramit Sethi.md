@@ -10,4 +10,4 @@ Financieel auteur en podcastmaker (I Will Teach You To Be Rich, New York Times-b
 - [[0394 - Ramit Sethi Never Split The Bill, It's A Red Flag & Renting Isn't Wasting]] — Geld is een van de belangrijkste oorzaken van relatieproblemen, maar de meeste stellen praten er alleen over als er iets misgaat
 
 ## Belangrijkste concepten
-[[Conscious spending plan]], [[Compound interest]], [[Target date fund]], [[Index fund]], [[Opportunity cost]], [[Money psychology]], [[Prenup]], [[Rich life]], [[Diversificatie]], [[Phantom costs]], [[Buy vs rent]], [[Fees]], [[Automatisering]], [[Emergency fund]], [[Status]]
+[[Conscious spending plan]], [[Compound interest]], [[Target date fund]], [[Index fund]], [[Opportunity cost]], [[Rent vs buy]], [[Money psychology]], [[Prenup]], [[Rich life]], [[Diversification]], [[Phantom costs]], [[Fees]], [[Automatisering]], [[Emergency fund]], [[Status]]

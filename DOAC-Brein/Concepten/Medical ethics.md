@@ -12,4 +12,4 @@ afleveringen: 1
 - Als verzekeringsanalist las hij medische dossiers en zag wat tekorten en medicijnen doen, maar mocht patiënten niet waarschuwen, onder meer voor een gevaarlijke medicijninteractie, en werd bedreigd met vervolging. — [[0344 - World No. 1 Biohacking Expert I Tested 100,000 People's DNA. This Diet Wi]] `39:34`
 
 ## Verwant
-[[Sodium]], [[Catecholamine]], [[Habit]], [[Glycemic profile]], [[Omega-3]], [[SHBG]], [[Toxins]], [[Homocysteine]], [[Loneliness]], [[Inflammation]], [[Testosterone]], [[Methylation]], [[Insulin resistance]], [[Biomarkers]], [[MTHFR]]
+[[Hydrogen water]], [[Hypertension]], [[Vitamin B12]], [[Arthritis]], [[Breathwork]], [[Catecholamine]], [[Supplements]], [[Grounding]], [[ADHD]], [[Habit]], [[Loneliness]], [[Routine]], [[Strength training]], [[Scientific rigor]], [[Confidence]]

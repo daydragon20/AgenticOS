@@ -17,4 +17,4 @@ afleveringen: 1
 - Bij nieuwe floaters is ca. 5% kans op een gaatje of scheur aan de rand; die kan met een laser worden vastgezet om loslating te voorkomen. Een netvliesloslating is een spoedoperatie. — [[0390 - The No.1 Eye Doctor They’re Lying To You About Blue Light! The Truth Abou]] `1:30:12`
 
 ## Verwant
-[[Mediterranean diet]], [[Screen time]], [[Omega-3]], [[Stress]], [[Red light therapy]], [[Meibomian gland dysfunction]], [[Macular degeneration]], [[Myopia]], [[Outdoor time]], [[Dry eye disease]], [[UV protection]], [[Eye exam]], [[Blue light]], [[Diabetic retinopathy]], [[Oxidative stress]]
+[[Eye exam]], [[Dry eye disease]], [[Meibomian gland dysfunction]], [[Presbyopia]], [[UV protection]], [[Omega-3]], [[Oxidative stress]], [[Macular degeneration]], [[Mediterranean diet]], [[Diabetic retinopathy]], [[Outdoor time]], [[Screen time]], [[Floaters]], [[Pseudomyopia]], [[Sleep]]

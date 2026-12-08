@@ -21,4 +21,4 @@ afleveringen: 1
 - Een derde van de Amerikanen koos voor de huidige koers, een derde ertegen en een derde bleef thuis; herbeoordeling is geen zwakte maar nodig, zoals je een slechte pizza niet blijft verdedigen. — [[0628 - 90 Million People Why Iran Is The Most Incompetent War In Human History]] `1:09:24`
 
 ## Verwant
-[[Dictatorship]], [[Alliance system]], [[Half-court tennis]], [[Continentalism]], [[Nuclear proliferation]], [[Economic growth]], [[Monopsony]], [[Rules-based order]], [[Sanctions]], [[Disinformation]], [[Death ground]], [[American hubris]], [[Negative objective]], [[Problem vs situation]], [[Limited vs unlimited objectives]]
+[[Compounding wealth]], [[Problem vs situation]], [[Death ground]], [[Economic growth]], [[Pivotal error]], [[Disinformation]], [[Nuclear proliferation]], [[Opportunity cost]], [[Dictatorship]], [[Half-court tennis]], [[American hubris]], [[Continentalism]], [[Democratic core]], [[Rules-based order]], [[Monopsony]]

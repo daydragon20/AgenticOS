@@ -27,4 +27,4 @@ afleveringen: 1
 - **Tekens vragen en toetsen**: Kies een ongewoon, specifiek teken (bijvoorbeeld een feniks, een knoop of een figuur acht) → Vraag er in gedachten om → Maak het criterium strak, bijvoorbeeld drie keer voor 23.00 uur morgen → Tel alleen als je van je route afweek of het niet op een bekende plek hoort → Noteer wat je ziet en let op of het emotioneel resoneert — [[0502 - Neuroscience Expert Dr. Tara Swart on Evidence We Can Communicate After D]] `27:52`
 
 ## Verwant
-[[Altered states of consciousness]], [[Neuroaesthetics]], [[Latent inhibition]], [[Inflammation]], [[Novelty salience]], [[Reticular activating system]], [[Hebbian learning]], [[Purpose]], [[Gut-brain axis]], [[Confirmation bias]], [[Vagus nerve]], [[Trauma]], [[Shared vulnerability model]], [[Fascia]], [[Sixth sense]]
+[[Fascia]], [[Vagus nerve]], [[Latent inhibition]], [[Terminal lucidity]], [[Intuition]], [[Hebbian learning]], [[Creativity]], [[Dark retreat]], [[Near-death experience]], [[Somatic therapy]], [[Dysbiosis]], [[Neuroaesthetics]], [[Inflammation]], [[Gratitude]], [[Consciousness]]

@@ -13,4 +13,4 @@ afleveringen: 1
 - Een niet-gesloten kloof tussen verwachting en resultaat (expectation gap) drijft grote makers naar het volgende werk; je komt nooit aan en dat is het hele punt. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `01:07:19`
 
 ## Verwant
-[[Parenting]], [[Courage]], [[Habit]], [[Career]], [[Positivity]], [[Meaning]], [[Sin]], [[Cynicism]], [[Resistance]], [[Independence]], [[Self-awareness]], [[Talent]], [[Ownership mindset]], [[Intent]], [[Ethics]]
+[[Forgiveness]], [[Resilience]], [[Fatherhood]], [[Hope]], [[Commitment]], [[Courage]], [[Science]], [[Self-reliance]], [[Habit]], [[Ethics]], [[Creativity]], [[Cynicism]], [[Career]], [[Resistance]], [[Artificial intelligence]]

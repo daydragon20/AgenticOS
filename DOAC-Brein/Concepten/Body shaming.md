@@ -16,4 +16,4 @@ afleveringen: 1
 - Het woord 'body shaming' gaf hem een naam voor wat hij 30 jaar had ervaren; de jongere generatie benoemt dat en dat helpt. — [[0188 - Richard Osman The Untold Story Of A TV Legend's Addiction]] `29:29`
 
 ## Verwant
-[[Mental health stigma]], [[Parenting]], [[Reframing]], [[Career]], [[Boundaries]], [[Meaning]], [[Listening]], [[Intentionality]], [[Introversion]], [[Curiosity]], [[Innovation]], [[Masking]], [[Self-acceptance]], [[Luck]], [[Purpose]]
+[[Food addiction]], [[Luck]], [[Forgiveness]], [[Word of mouth]], [[Storytelling]], [[Idea validation]], [[Planning fallacy]], [[Childhood trauma]], [[Relationships]], [[Work-life balance]], [[Listening]], [[Creativity]], [[Dating]], [[Masking]], [[Boundaries]]

@@ -18,4 +18,4 @@ afleveringen: 1
 - Een hoge omega-3-index geeft 5 jaar hogere levensverwachting, een rokerseffect dat wordt opgeheven (rokers met hoge index leven even lang als niet-rokers met lage), en 66% minder kans op Alzheimer. In een Zwitserse studie vertraagde alleen omega-3 de epigenetische veroudering (vier maanden na een jaar) en gaf 60% minder kans op pre-fragiliteit. — [[0567 - Are You Aging Faster Than You Think The Peak Span Test You've Never Heard]] `1:17:44`
 
 ## Verwant
-[[Microplastics]], [[Omega-3]], [[Menopause]], [[Multivitamin]], [[Metabolic switch]], [[Creatine]], [[Fluid intelligence]], [[Peak span]], [[Inflammation]], [[Testosterone]], [[Insulin resistance]], [[Cognitive reserve]], [[Immune system]], [[Health span]], [[Glutamine]]
+[[VO2 max]], [[Fluid intelligence]], [[Supplement quality]], [[Metabolic switching]], [[Health span]], [[Visceral fat]], [[Mitochondria]], [[Vitamin D]], [[Iron]], [[Intermittent fasting]], [[Omega-3]], [[Sedentary behavior]], [[Protein]], [[Creatine]], [[GLP-1 agonist]]

@@ -9,4 +9,4 @@ Compilatie-aflevering: Steven Bartlett speelt de zeven meest herbekeken momenten
 - [[0310 - The Top 7 Belly Fat Burning Hacks For 2024 That Are PROVEN To Work!]] — Een bundel van zeven topmomenten over afvallen en gezondheid
 
 ## Belangrijkste concepten
-[[Weight gain with age]], [[Muscle mass]], [[Resistance training]], [[Protein]], [[Fiber]], [[Added sugar]], [[Intermittent fasting]], [[Autophagy]], [[Stem cells]], [[Dopamine]], [[Ketones]], [[Thrifty gene hypothesis]], [[Sleep]], [[Leptin and ghrelin]], [[Sleep hygiene]]
+[[Weight gain with age]], [[Muscle mass]], [[Resistance training]], [[Protein]], [[Fiber]], [[Added sugar]], [[Intermittent fasting]], [[Autophagy]], [[Stem cell]], [[Dopamine]], [[Ketone]], [[Thrifty gene hypothesis]], [[Sleep]], [[Leptin and ghrelin]], [[Sleep hygiene]]

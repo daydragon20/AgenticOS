@@ -488,4 +488,4 @@ afleveringen: 94
 - **Vier vragen om nee te leren zeggen**: Vraag je af: waar in mijn leven zeg ik geen nee terwijl nee gezegd wil worden? → Welk geloof zit achter het niet nee zeggen (bijv. ik wil de ander niet teleurstellen, ik ben afhankelijk van zijn liking)? → Waar heb ik dit geloof geleerd (als kind afhankelijk van ouders)? → Wie zou ik zijn zonder dit geloof? → Herhaal dit regelmatig en oefen. — [[0289 - Doctor Gabor Mate I Regret My Interview With Prince Harry! The Shocking L]] `53:35`
 
 ## Verwant
-[[Resilience]], [[Social media]], [[Leadership]], [[Communication]], [[Parenting]], [[Work-life balance]], [[Purpose]], [[Relationships]], [[Happiness]], [[Grief]], [[Creativity]], [[Anxiety]], [[Therapy]], [[Entrepreneurship]], [[Mental health]]
+[[Resilience]], [[Social media]], [[Relationships]], [[Leadership]], [[Communication]], [[Parenting]], [[Work-life balance]], [[Creativity]], [[Purpose]], [[Imposter syndrome]], [[Happiness]], [[Grief]], [[Anxiety]], [[Therapy]], [[Entrepreneurship]]

@@ -13,4 +13,4 @@ afleveringen: 1
 - De MAP/MAD-spectrum: samenwerking werkt als de wereld inziet dat gezamenlijke vernietiging (kernwapens) of gezamenlijke bloei (CERN) afhangt van mindset; hij pleit voor een 'CERN voor AI' met alle wetenschappers samen. — [[0499 - Ex-Google Exec (Mo Gawdat) on AI The Next 15 Years Will Be Hell Before We]] `01:17:41`
 
 ## Verwant
-[[AI platforms]], [[Invention of more]], [[Surveillance]], [[Accountability]], [[Meditation]], [[Meaning]], [[Robotics]], [[Leadership]], [[Entropy]], [[Self-awareness]], [[Journaling]], [[AGI]], [[Future]], [[Intelligence explosion]], [[Equality]]
+[[Military spending]], [[Invention of more]], [[Dystopia]], [[Game theory]], [[Mastery]], [[Learning]], [[FACE RIPS]], [[Self-evolving AI]], [[Work-life balance]], [[Critical thinking]], [[Universal basic income]], [[Ethics]], [[Evolution]], [[AI governance]], [[Spirituality]]

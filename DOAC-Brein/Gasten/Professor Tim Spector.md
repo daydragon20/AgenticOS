@@ -9,4 +9,4 @@ Epidemioloog en voormalig reumatoloog, medeoprichter van Zoe, genoemd als een va
 - [[0549 - The Microbiome Doctor Doctors Were Wrong! The 3 Foods You Should Eat For]] — Spector betoogt dat het brein geen apart orgaan is maar reageert op signalen van darm, immuunsysteem en stofwisseling; ontsteking en slecht gereguleerde bloedsuiker zijn volgens hem de gemeenschappelijke wortel van veel hersenziekten (depressie, dementie, Parkinson)
 
 ## Belangrijkste concepten
-[[Gut-brain axis]], [[Gut microbiome]], [[Inflammation]], [[Metabolic health]], [[Dementia]], [[Depression]], [[Parkinson's disease]], [[Plant diversity]], [[Prebiotic]], [[Probiotic]], [[Fermented food]], [[Postbiotic]], [[Ultra-processed food]], [[Hyperpalatable food]], [[Polyphenols]]
+[[Gut-brain axis]], [[Gut microbiome]], [[Inflammation]], [[Metabolic health]], [[Dementia]], [[Depression]], [[Parkinson's disease]], [[Plant diversity]], [[Prebiotics]], [[Probiotic]], [[Fermented food]], [[Postbiotics]], [[Ultra-processed food]], [[Hyperpalatable food]], [[Polyphenols]]

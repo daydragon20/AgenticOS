@@ -33,4 +33,4 @@ afleveringen: 3
 - **Verdragen op basis van wederzijdse verificatie**: Bereid technische maatregelen in software en hardware voor die verifieerbaar maken wat de ander ontwikkelt → Laat andere rijke landen onderzoek en voorbereiding financieren → Wacht tot publieke opinie in VS en China verschoven is → Teken dan snel een verdrag dat op controle rust in plaats van vertrouwen — [[0538 - Creator of AI We Have 2 Years Before Everything Changes! These Jobs Won't]] `33:34`
 
 ## Verwant
-[[AI alignment]], [[Superintelligence]], [[AI regulation]], [[Concentration of power]], [[AI safety]], [[Recursive self-improvement]], [[Existential risk]], [[Sycophancy]], [[Precautionary principle]], [[Robotics]], [[Job automation]], [[AI therapy]], [[Public opinion]], [[Mirror life]], [[Cognitive bias]]
+[[Superintelligence]], [[AI alignment]], [[Concentration of power]], [[AI regulation]], [[AI safety]], [[Existential risk]], [[Recursive self-improvement]], [[LawZero]], [[CBRN risk]], [[Mirror life]], [[Public opinion]], [[Emotional attachment to AI]], [[AI therapy]], [[Liability insurance]], [[Human connection]]

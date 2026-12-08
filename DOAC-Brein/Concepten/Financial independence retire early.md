@@ -13,4 +13,4 @@ afleveringen: 1
 - De FIRE-beweging: mensen die op 31 stopten waren na twee weken verveeld en na zes maanden depressief. Genoeg hebben betekent kiezen welk werk je doet, niet stoppen met werken. — [[0296 - The Savings Expert “Do Not Buy A House!”, How To Turn £100 Into £1.5m Wit]] `56:38`
 
 ## Verwant
-[[Compound interest]], [[Wealth]], [[Independence]], [[Long tail]], [[Savings rate]], [[Social comparison]], [[Exponential thinking]], [[Forecasting]], [[Home ownership]], [[Storytelling]], [[Index fund]], [[Cash buffer]], [[Complacency]], [[Autonomy]], [[Overconfidence]]
+[[Social comparison]], [[Storytelling]], [[Resilience]], [[Wealth]], [[Home ownership]], [[Endurance]], [[Dollar cost averaging]], [[Cash buffer]], [[Compound interest]], [[Hedonic adaptation]], [[Humility]], [[Savings rate]], [[Forecasting]], [[Exponential thinking]], [[Index fund]]

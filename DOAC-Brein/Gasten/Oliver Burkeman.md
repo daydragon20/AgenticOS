@@ -9,4 +9,4 @@ Journalist en schrijver, twintig jaar columnist bij The Guardian, auteur van Fou
 - [[0125 - How To Finally Stop Procrastinating Oliver Burkeman]] — Burkeman stelt dat veel van wat we doen (efficiëntie, uitstellen, altijd bezig zijn) een manier is om onze eindigheid niet te hoeven voelen
 
 ## Belangrijkste concepten
-[[Finitude]], [[Time management]], [[Productivity]], [[Efficiency trap]], [[Procrastination]], [[Displacement activity]], [[Perfectionism]], [[Prioritisation]], [[Middling priorities]], [[Opportunity cost]], [[Focus]], [[Attention]], [[Distraction]], [[Discomfort tolerance]], [[Meaning]]
+[[Finitude]], [[Time management]], [[Productivity]], [[Efficiency trap]], [[Procrastination]], [[Displacement activity]], [[Perfectionism]], [[Prioritization]], [[Middling priorities]], [[Opportunity cost]], [[Focus]], [[Attention]], [[Distraction]], [[Discomfort tolerance]], [[Meaning]]

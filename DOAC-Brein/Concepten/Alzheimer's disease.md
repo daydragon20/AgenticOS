@@ -124,4 +124,4 @@ afleveringen: 25
 - Zijn vader doorliep ±5 jaar van gedragsverandering tot overlijden; bewustzijn van het verlies is in het begin heel pijnlijk en verdwijnt later. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `1:41:58`
 
 ## Verwant
-[[Sleep]], [[Insulin resistance]], [[Exercise]], [[Dopamine]], [[Alcohol]], [[Inflammation]], [[Depression]], [[Mitochondria]], [[Ketogenic diet]], [[Glymphatic system]], [[Circadian rhythm]], [[Insulin]], [[Omega-3]], [[Parenting]], [[Anxiety]]
+[[Sleep]], [[Insulin resistance]], [[Exercise]], [[Dopamine]], [[Alcohol]], [[Inflammation]], [[Depression]], [[Mitochondria]], [[Ketogenic diet]], [[Circadian rhythm]], [[Glymphatic system]], [[Insulin]], [[Omega-3]], [[Anxiety]], [[Parenting]]

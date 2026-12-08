@@ -40,4 +40,4 @@ afleveringen: 7
 - Spieren geven bij samentrekking myokines af. Irisine helpt BDNF zich uit te drukken en nieuwe neuronen in de hippocampus te laten groeien; IL-6 werkt bij training ontstekingsremmend en remt tumorgroei. — [[0552 - Cognitive Decline Expert The Disease That Starts in Your 30s but Kills Yo]] `18:09`
 
 ## Verwant
-[[Sleep]], [[Alzheimer's disease]], [[Alcohol]], [[Sedentary behavior]], [[BDNF]], [[Depression]], [[Dementia]], [[Amygdala]], [[Neuroplasticity]], [[Anxiety]], [[Dopamine]], [[Exercise]], [[Omega-3]], [[Trauma]], [[Vitamin D]]
+[[Sleep]], [[Alzheimer's disease]], [[Alcohol]], [[BDNF]], [[Sedentary behavior]], [[Dementia]], [[Depression]], [[Dopamine]], [[Exercise]], [[Neuroplasticity]], [[Meditation]], [[Anxiety]], [[Amygdala]], [[Vitamin D]], [[Omega-3]]

@@ -16,4 +16,4 @@ afleveringen: 1
 - Ethereum en Solana zijn samen met Bitcoin de grote drie. Wood verwacht dat alle drie slagen, Bitcoin het meest, en dat de meeste van de miljoenen andere cryptoactiva uiteindelijk verdwijnen. ⚠️ — [[0479 - World's No.1 Investing Expert The Big Shift Is Coming And This Investment]] `1:02:34`
 
 ## Verwant
-[[Career]], [[Conviction]], [[Leadership]], [[Tariffs]], [[ETF]], [[Gene editing]], [[Convergence]], [[Productivity]], [[Passive investing]], [[Disruptive innovation]], [[Asset class]], [[Mentor]], [[Initiative]], [[Dollar-cost averaging]], [[Artificial intelligence]]
+[[Disruptive innovation]], [[Vibe coding]], [[Tariff]], [[Bitcoin]], [[Productivity]], [[Dollar cost averaging]], [[Initiative]], [[Career]], [[Artificial intelligence]], [[Innovation platform]], [[ETF]], [[Demographics]], [[Humanoid robot]], [[Real GDP growth]], [[Asset class]]

@@ -41,4 +41,4 @@ afleveringen: 12
 - Als je ellendig bent als je arm bent, ben je dat waarschijnlijk ook als je rijk bent: geld verandert niet wie je bent, je aanpak of hoe je over jezelf denkt. Hij houdt dezelfde vrienden. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]] `01:02:15`
 
 ## Verwant
-[[Parenting]], [[Resilience]], [[Entrepreneurship]], [[Purpose]], [[Relationships]], [[Compound interest]], [[Career]], [[Work-life balance]], [[Loneliness]], [[Masculinity]], [[Happiness]], [[Mentorship]], [[Leadership]], [[Self-awareness]], [[Persistence]]
+[[Resilience]], [[Relationships]], [[Career]], [[Entrepreneurship]], [[Parenting]], [[Purpose]], [[Compound interest]], [[Work-life balance]], [[Loneliness]], [[Masculinity]], [[Happiness]], [[Mentorship]], [[Self-awareness]], [[Persistence]], [[Company culture]]

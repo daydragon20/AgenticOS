@@ -10,7 +10,7 @@ themas:
   - "[[Geluk & welzijn]]"
 concepten:
   - "[[People pleasing]]"
-  - "[[Impostor syndrome]]"
+  - "[[Imposter syndrome]]"
   - "[[Tall poppy syndrome]]"
   - "[[Childhood trauma]]"
   - "[[Therapy]]"
@@ -53,8 +53,8 @@ Adesanya vertelt hoe pesten, buitenstaander zijn en mensen willen pleasen zijn j
 - Hij gokt het liefst op het hoogste niveau met de grootste inzet: een overwinning onder die druk voelt veel beter, ook omdat mensen die hem niet mogen hopen dat hij verliest. Mensen willen van nature zien dat je faalt. `03:38` — [[Sport & topprestatie]]
 - Als kind wilde hij erbij horen en werd daarom een people pleaser; het was een overlevingsmechanisme om te voorkomen dat anderen met hem rotzooiden. Hij zag later dat dit niet vol te houden is, omdat je niet iedereen blij kunt maken en iemand altijd iets vindt. `11:56` — [[People pleasing]]
 - Het kostte jaren zelfreflectie om te beseffen dat veel mensen op onverwerkte jeugdervaringen draaien. Therapie helpt als een soort reverse engineering: waar komt mijn gedrag en denken vandaan. `13:58` — [[Childhood trauma]], [[Therapy]]
-- Na zijn zege over Whittaker kocht hij een McLaren en toonde die alleen aan echte teamgenoten, om te delen dat als hij dit kan bereiken, zij het ook kunnen. Een opmerking van een naaste dat anderen het meer verdienden, bracht hem een week lang zo van slag dat hij niet reed; imposter syndrome kroop binnen. `14:58` — [[Impostor syndrome]], [[Tall poppy syndrome]]
-- Hij kwam eruit door in te zien dat andermans mening subjectief is en meer over hen zegt dan over hem. Niemand kan hem afnemen dat hij het verdiend heeft, en toen hij dat internaliseerde reed hij weer vrij rond. `17:34` — [[Impostor syndrome]]
+- Na zijn zege over Whittaker kocht hij een McLaren en toonde die alleen aan echte teamgenoten, om te delen dat als hij dit kan bereiken, zij het ook kunnen. Een opmerking van een naaste dat anderen het meer verdienden, bracht hem een week lang zo van slag dat hij niet reed; imposter syndrome kroop binnen. `14:58` — [[Imposter syndrome]], [[Tall poppy syndrome]]
+- Hij kwam eruit door in te zien dat andermans mening subjectief is en meer over hen zegt dan over hem. Niemand kan hem afnemen dat hij het verdiend heeft, en toen hij dat internaliseerde reed hij weer vrij rond. `17:34` — [[Imposter syndrome]]
 - Na zijn UFC-debuut, waar hij de show stal, kreeg hij thuis een crash vergelijkbaar met een cafeïne-crash na een stimulerende piek: hij was verdrietig zonder reden, ook al verdiende hij zes cijfers. Dat zette hem ertoe therapie serieus te nemen om geen slechte statistiek in entertainment te worden. `19:39` — [[Post-achievement crash]], [[Therapy]]
 - Die crash herhaalde zich na elk gevecht, dus hij besefte dat het niet gezond was en zocht gereedschap, waaronder het boek Shook One van Charlamagne tha God en zelfpraat in de spiegel. `21:13` — [[Post-achievement crash]], [[Self-talk]]
 - In de spiegel tegen jezelf praten, zoals je een ander advies geeft, vermenselijkt je en helpt tegen negatieve zelfpraat. Het ziet er gek uit maar is een onderschat hulpmiddel. `21:45` — [[Self-talk]], [[Mental health]]
@@ -98,7 +98,7 @@ Adesanya vertelt hoe pesten, buitenstaander zijn en mensen willen pleasen zijn j
 - **Verzorg je mentale gezondheid net als je lichamelijke gezondheid.** — Er is een spectrum van gezond tot ziek; wie er niet voor zorgt wordt ziek. **Hoe:** Doe er regelmatig iets aan, bijvoorbeeld therapie, en blijf het bijhouden ook als je soms uitglijdt. `23:20` — [[Mental health]], [[Therapy]]
 - **Zorg voor een uitlaatklep voor adrenaline en energie, zoals vechtsport of krachttraining.** — Zonder uitlaatklep sijpelt het op ongewenste manieren door in je leven; vooral voor jonge mannen. **Hoe:** Train, gewichtheffen en sparren of rollen met teamgenoten; plan desnoods een paar keer per jaar iets heftigs. `27:28` — [[Martial arts]], [[Masculinity]]
 - **Leg je identiteit niet in een titel, riem of rol.** — Wie zijn identiteit koppelt aan een titel valt na het einde leeg en zoekt verslavende aandacht. **Hoe:** Weet wie je bent zonder de riem; wees geen persoon die alleen bestaat via aandacht. `30:35` — [[Identity]], [[Fame]]
-- **Neem andermans mening over jouw succes niet aan als waarheid.** — Het neemt imposter syndrome weg dat door opmerkingen van mensen die je dierbaar zijn kan binnenkomen. **Hoe:** Bedenk dat een mening subjectief is en meer over de ander zegt; herinner jezelf eraan dat je het hebt verdiend. `17:34` — [[Impostor syndrome]]
+- **Neem andermans mening over jouw succes niet aan als waarheid.** — Het neemt imposter syndrome weg dat door opmerkingen van mensen die je dierbaar zijn kan binnenkomen. **Hoe:** Bedenk dat een mening subjectief is en meer over de ander zegt; herinner jezelf eraan dat je het hebt verdiend. `17:34` — [[Imposter syndrome]]
 - **Match niet de energie van anderen.** — Je hoeft niet net zo enthousiast te zijn als een ander, dat is niet jouw verplichting en het dreigt je uit te putten. **Hoe:** Reageer rustig als iemand op je afstormt; je mag kalm blijven. `57:32` — [[Boundaries]]
 - **Houd mensen van vóór je succes om je heen die je durven tegen te spreken.** — Ja-knikkers maken je ego ongezond; oude vrienden houden je geaard. **Hoe:** Houd vrienden die je kennen van vroeger, zoals je groepsapp van oude vrienden, en luister als ze nee zeggen. `1:00:08` — [[Yes-men]], [[Identity]]
 - **Volg bewust ook mensen met wie je het oneens bent.** — Voorkomt dat je alleen hoort wat je wilt horen (confirmation bias). **Hoe:** Volg op social media enkele personen met andere ideeën, om de andere kant te kennen. `36:42` — [[Confirmation bias]]
@@ -122,7 +122,7 @@ Adesanya vertelt hoe pesten, buitenstaander zijn en mensen willen pleasen zijn j
 2. Bedenk dat andermans mening subjectief is en over hen gaat
 3. Herinner jezelf dat je het hebt verdiend
 4. Pak je leven weer op
-[[Impostor syndrome]]
+[[Imposter syndrome]]
 ### Spiegel-zelfpraat `22:17`
 1. Ga voor de spiegel staan
 2. Praat tegen jezelf zoals je tegen iemand zou doen die je advies geeft
@@ -198,7 +198,7 @@ Adesanya vertelt hoe pesten, buitenstaander zijn en mensen willen pleasen zijn j
 - Shook One: Anxiety Playing Tricks on Me - Charlamagne tha God
 
 ## Concepten
-[[People pleasing]], [[Impostor syndrome]], [[Tall poppy syndrome]], [[Childhood trauma]], [[Therapy]], [[Self-talk]], [[Mental health]], [[Post-achievement crash]], [[Depression]], [[Purpose]], [[Identity]], [[Fame]], [[Boundaries]], [[Authenticity]], [[Cancel culture]], [[Vulnerability]], [[Legacy]], [[Manifestation]], [[Masculinity]], [[Martial arts]], [[Confirmation bias]], [[Social media]], [[Yes-men]], [[Gratitude]], [[Expectations]], [[Education]], [[Parenting]], [[Resilience]]
+[[People pleasing]], [[Imposter syndrome]], [[Tall poppy syndrome]], [[Childhood trauma]], [[Therapy]], [[Self-talk]], [[Mental health]], [[Post-achievement crash]], [[Depression]], [[Purpose]], [[Identity]], [[Fame]], [[Boundaries]], [[Authenticity]], [[Cancel culture]], [[Vulnerability]], [[Legacy]], [[Manifestation]], [[Masculinity]], [[Martial arts]], [[Confirmation bias]], [[Social media]], [[Yes-men]], [[Gratitude]], [[Expectations]], [[Education]], [[Parenting]], [[Resilience]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Praten met wie het oneens is]] *(9 afl.)*

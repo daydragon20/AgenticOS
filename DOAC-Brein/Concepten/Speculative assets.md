@@ -18,4 +18,4 @@ afleveringen: 1
 - De aandelenmarkt steeg onder zowel Democratische als Republikeinse presidenten en daalde ook onder beide; lange termijn beleggers hoeven verkiezingscycli niet te volgen. Overheidsuitgaven zijn ca. 30% van het bbp en kunnen sectoren verschuiven (olie en gas, financiële dienstverlening, defensie, crypto). ⚠️ — [[0406 - The Savings Expert Are You Under 45 You Probably Aren’t Getting A Pension]] `1:24:01`
 
 ## Verwant
-[[Compound interest]], [[Limiting belief]], [[Inflation]], [[Financial fitness]], [[Financial education]], [[Stereotype threat]], [[Cash-on-cash return]], [[Index fund]], [[75-15-10 rule]], [[Taxes]], [[Mortgage]], [[Gold]], [[Asset]], [[Real estate investing]], [[Delayed gratification]]
+[[Limiting belief]], [[Inflation]], [[Mortgage]], [[Debt]], [[Internal locus of control]], [[Mindset]], [[Dopamine]], [[Opportunity cost]], [[Compound interest]], [[Taxes]], [[Credit-based economy]], [[Entrepreneurship]], [[Financial education]], [[Retirement]], [[75-15-10 rule]]

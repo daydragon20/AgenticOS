@@ -13,4 +13,4 @@ afleveringen: 1
 - BICEP meende op de Zuidpool sporen van inflatie (de eerste schepping van ruimte en tijd) te zien, maar het signaal bleek kosmisch stof uit onze eigen melkweg. Het team moest de claim ongeveer zes maanden later intrekken (begin 2015). — [[0411 - Brian Keating I’m Spending $200 Million To Explore Why We Exist! How God]] `16:36`
 
 ## Verwant
-[[Prayer]], [[Parenting]], [[Correlation vs causation]], [[Big Bang]], [[Astrology]], [[Imposter syndrome]], [[Irreducible complexity]], [[Redshift]], [[Faith]], [[Meaning of life]], [[Infinite game]], [[Simulation hypothesis]], [[Fermi paradox]], [[Panspermia]], [[Experimentation]]
+[[Big Bang]], [[Ambiguity tolerance]], [[Redshift]], [[Panspermia]], [[Imposter syndrome]], [[Prayer]], [[Meaning of life]], [[Simulation hypothesis]], [[Gratitude]], [[Faith]], [[Infinite game]], [[Parenting]], [[Irreducible complexity]], [[Astrology]], [[Agnosticism]]

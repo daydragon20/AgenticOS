@@ -15,4 +15,4 @@ afleveringen: 2
 - Coolidge-effect: nieuwheid is nodig voor erotiek terwijl vertrouwdheid veiligheid geeft. Volgens de Gottmans is het minder simpel, want erotiek ontstaat ook door samen een erotische situatie te creëren. — [[0385 - The Gottman Doctors Affairs Can Actually Save Your Relationship! But If Y]] `55:00`
 
 ## Verwant
-[[Loneliness]], [[Friendship]], [[Gratitude]], [[Fear setting]], [[Meditation]], [[Abstinence]], [[Stress]], [[Motivation]], [[Prolactin]], [[Non-linear career]], [[Compassionate observer]], [[Competition]], [[Yoga nidra]], [[Allostasis]], [[Burnout]]
+[[Loneliness]], [[Gratitude]], [[Friendship]], [[Motivation]], [[Emotional regulation]], [[Allostasis]], [[Resilience]], [[Visualization]], [[Heat]], [[Cold exposure]], [[Catecholamine]], [[Relationships]], [[Productivity]], [[Dopamine]], [[Creativity]]

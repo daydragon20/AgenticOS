@@ -35,4 +35,4 @@ afleveringen: 4
 - Vrouwen zijn kiezer; mannen moeten zich kunnen bewijzen. Waar kunnen jonge mannen excellentie tonen als ze niet naar college, kantoor of kerk gaan? Tegelijk zijn eisen als 'meer dan 100.000 en 6 feet' voor slechts ongeveer 2,2% van de mannen haalbaar. ⚠️ — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `39:27`
 
 ## Verwant
-[[Loneliness]], [[Social media]], [[Parenting]], [[Attraction]], [[Relationships]], [[Dating]], [[Masculinity]], [[Mental health]], [[Mentorship]], [[Politics]], [[Social skills]], [[Grit]], [[Failure]], [[U-curve of happiness]], [[Generation Z]]
+[[Loneliness]], [[Social media]], [[Relationships]], [[Dating]], [[Masculinity]], [[Attraction]], [[Mental health]], [[Parenting]], [[Hiring]], [[U-curve of happiness]], [[Generation Z]], [[Social skills]], [[Grit]], [[Self-compassion]], [[Company culture]]

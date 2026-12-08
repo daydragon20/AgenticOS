@@ -15,4 +15,4 @@ afleveringen: 1
 - Grit ontstaat door worstelen en leren; langetermijnpotentiatie (het versterken van synapsen) gebeurt omdat nieuw leren moeilijk is. — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]] `36:21`
 
 ## Verwant
-[[Brain reserve]], [[Artificial sweeteners]], [[Multitasking]], [[Omega-3 fatty acids]], [[Artificial intimacy]], [[Loneliness]], [[Negativity bias]], [[Limbic system]], [[Basal ganglia]], [[Hope]], [[ADHD]], [[Social media]], [[Memory consolidation]], [[Dopamine]], [[Epigenetics]]
+[[Omega-3 fatty acids]], [[Cognitive debt]], [[Hope]], [[Memory consolidation]], [[Dopamine]], [[Basal ganglia]], [[Loneliness]], [[ADHD]], [[Brain reserve]], [[Exercise]], [[Limbic system]], [[Procrastination]], [[Cognitive load]], [[Prefrontal cortex]], [[Spacing effect]]

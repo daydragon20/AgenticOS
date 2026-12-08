@@ -12,4 +12,4 @@ afleveringen: 1
 - Zonder goedkeuring kun je een 'wonderformule' verkopen zolang je geen ziekteclaim maakt en buzzwords gebruikt (immuunondersteuning, natuurlijk); dat levert veel geld op. — [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]] `1:02:30`
 
 ## Verwant
-[[Mental health stigma]], [[Parenting]], [[Behavioral activation]], [[Anaphylaxis]], [[Calorie balance]], [[Loneliness]], [[Nicotine]], [[Cognitive behavioral therapy]], [[Misinformation]], [[Lifestyle medicine]], [[Animal studies]], [[Probiotics]], [[Trust in science]], [[Gender bias]], [[Burden of proof]]
+[[Resilience]], [[Gray zone]], [[Homeostasis]], [[Medication side effects]], [[Evolutionary mismatch]], [[Advance care planning]], [[Risk tolerance]], [[Relationships]], [[Supplements]], [[Nicotine]], [[Anaphylaxis]], [[Loneliness]], [[Exercise]], [[Fiber]], [[Genetic testing]]

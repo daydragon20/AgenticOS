@@ -17,9 +17,9 @@ concepten:
   - "[[Added sugar]]"
   - "[[Intermittent fasting]]"
   - "[[Autophagy]]"
-  - "[[Stem cells]]"
+  - "[[Stem cell]]"
   - "[[Dopamine]]"
-  - "[[Ketones]]"
+  - "[[Ketone]]"
   - "[[Thrifty gene hypothesis]]"
   - "[[Sleep]]"
   - "[[Leptin and ghrelin]]"
@@ -31,12 +31,12 @@ concepten:
   - "[[Breathwork]]"
   - "[[Cold exposure]]"
   - "[[Circadian rhythm]]"
-  - "[[Artificial sweeteners]]"
+  - "[[Artificial sweetener]]"
   - "[[Ultra-processed food]]"
   - "[[Cortisol]]"
   - "[[Stress]]"
   - "[[Happiness equation]]"
-  - "[[Expectation]]"
+  - "[[Expectations]]"
   - "[[Belly fat]]"
 status: samengevat
 ---
@@ -53,12 +53,12 @@ Een bundel van zeven topmomenten over afvallen en gezondheid. Rode draad: buikve
 - Gemiddeld komt iemand tussen 20 en 50 jaar zo'n 15 kilo aan (1-2 pond per jaar); sommigen weinig, anderen veel meer. `01:38` — [[Weight gain with age]]
 - Voor gezond ouder worden is niet het totale gewicht maar de spiermassa bepalend, los van vet. Daarom moet je weerstandstraining blijven doen op 60-70+. `04:12` — [[Muscle mass]], [[Resistance training]]
 - Te veel eiwit zonder te trainen belast de nieren, die stikstof moeten afvoeren; 16% van de energie is de sweet spot. `06:15` — [[Protein]]
-- Een 24-uurs vast zou darmstamcellen activeren (MIT-studie) en zo een beschadigd microbioom helpen herstellen; Pelz zag hiermee bijvoorbeeld vrouwen na pil of antibiotica verbeteren. `08:26` — [[Stem cells]], [[Intermittent fasting]]
+- Een 24-uurs vast zou darmstamcellen activeren (MIT-studie) en zo een beschadigd microbioom helpen herstellen; Pelz zag hiermee bijvoorbeeld vrouwen na pil of antibiotica verbeteren. `08:26` — [[Stem cell]], [[Intermittent fasting]]
 - Een 36-uurs vast zou vastgelopen gewichtsverlies losmaken en vooral buikvet laten dalen, omdat het lichaam extra gewicht afstoot als er geen voedsel komt. `10:01` ⚠️ *betwist* — [[Autophagy]], [[Belly fat]]
 - Een 48-uurs vast zou het dopaminesysteem resetten: nieuwe receptoren verschijnen, zodat je daarna meer plezier uit minder eten haalt. `11:03` ⚠️ *betwist* — [[Dopamine]]
-- Dopamine is het molecuul van 'meer', niet van 'genoeg'; suiker blijft dus meer vragen. Ketonen uit vasten of keto dempen die drang. `13:06` — [[Dopamine]], [[Ketones]]
+- Dopamine is het molecuul van 'meer', niet van 'genoeg'; suiker blijft dus meer vragen. Ketonen uit vasten of keto dempen die drang. `13:06` — [[Dopamine]], [[Ketone]]
 - Pelz (en Steven) ervaren dat suikertrek na drie tot vier dagen zonder significante suiker verdwijnt. `14:10` ⚠️ *betwist* — [[Dopamine]]
-- Na drie dagen vasten, gebaseerd op Valter Longo's werk bij chemo-patiënten, zouden oude witte bloedcellen worden afgebroken en nieuwe verschijnen, wat het immuunsysteem versterkt; er komen ook systemische stamcellen. `15:12` ⚠️ *betwist* — [[Stem cells]], [[Autophagy]]
+- Na drie dagen vasten, gebaseerd op Valter Longo's werk bij chemo-patiënten, zouden oude witte bloedcellen worden afgebroken en nieuwe verschijnen, wat het immuunsysteem versterkt; er komen ook systemische stamcellen. `15:12` ⚠️ *betwist* — [[Stem cell]], [[Autophagy]]
 - Pelz genas volgens eigen verhaal van een Achillespeesblessure na vijf dagen waterkuur; Steven ziet de evolutionaire logica dat honger herstel prioriteert. `16:13` ⚠️ *betwist* — [[Autophagy]]
 - De thrifty-gene-hypothese stelt dat we zijn gebouwd om lang zonder voedsel te kunnen; de hele dag eten activeert dat niet en zou bijdragen aan diabetes en metabool syndroom. `17:47` ⚠️ *betwist* — [[Thrifty gene hypothesis]]
 - Slaaptekort levert een driedelig verhaal op: hormonen, hersenen en endocannabinoïden die samen je eetlust vergroten. `19:50` — [[Sleep]], [[Leptin and ghrelin]]
@@ -79,14 +79,14 @@ Een bundel van zeven topmomenten over afvallen en gezondheid. Rode draad: buikve
 - Brecka beweert dat koud water meer vet verbrandt dan wat dan ook, want warmteverlies is calorieverlies. `45:34` ⚠️ *betwist* — [[Cold exposure]]
 - Sporten helpt nauwelijks bij afvallen: lichaam compenseert met honger en lagere stofwisseling. Wel helpt het gewichtsverlies te behouden na een dieetwijziging. `48:06` ⚠️ *betwist* — [[Weight gain with age]]
 - Onderzoek naar sport en gewicht is door frisdrankbedrijven gesponsord, waardoor suiker en ultrabewerkt eten onderbelicht bleven; de eerste gecontroleerde UPF-trial kwam pas ± 3 jaar geleden. `50:42` ⚠️ *betwist* — [[Ultra-processed food]]
-- Light-frisdrank geeft samenvattend geen verschil in gewicht of bloedwaarden; zoetstoffen veranderen smaakvoorkeur en het darmmicrobioom (ook stevia), en sacharine en sucralose verhogen bloedsuiker. `52:15` ⚠️ *betwist* — [[Artificial sweeteners]]
+- Light-frisdrank geeft samenvattend geen verschil in gewicht of bloedwaarden; zoetstoffen veranderen smaakvoorkeur en het darmmicrobioom (ook stevia), en sacharine en sucralose verhogen bloedsuiker. `52:15` ⚠️ *betwist* — [[Artificial sweetener]]
 - Het calorie-in-calorie-uitmodel dient de industrie, omdat het frisdrank en bewerkt eten verdedigbaar maakt. `54:18` ⚠️ *betwist* — [[Ultra-processed food]]
 - Managers behandelden hun lichaam als voertuig voor hun hoofd; slaap, dieet, hydratatie en beweging bepalen of het brein goed werkt. `56:53` — [[Stress]]
 - Chronisch hoog cortisol maakt dat hersenreceptoren een permanent bedreiging zien en geeft ontsteking van bloedvaten en hart; hartaanvallen bij beurshandelaren gebeurden zonder hoge bloeddruk, cholesterol of roken. `58:26` — [[Cortisol]], [[Stress]]
 - Stress is besmettelijk, vooral van hogere naar lagere hiërarchie: de stress van een leider heeft grote invloed op het team, ook als hij die probeert te verbergen. `1:04:08` ⚠️ *betwist* — [[Cortisol]], [[Stress]]
 - Cortisol helpt vet rond de buik op te slaan; zolang cortisol hoog blijft schuift buikvet niet, ook niet met meer sport of minder eten. `1:05:10` — [[Cortisol]], [[Belly fat]]
 - Vrouwen die samenwonen of werken zouden hun menstruatiecyclus synchroniseren via hormonen in zweet, geleid door het alfa-vrouwtje. `1:02:03` ⚠️ *betwist* — [[Stress]]
-- Geluk is perceptie van gebeurtenissen minus je verwachtingen; het is voorspelbaar en afhankelijk van hoe je het event interpreteert. `1:08:20` — [[Happiness equation]], [[Expectation]]
+- Geluk is perceptie van gebeurtenissen minus je verwachtingen; het is voorspelbaar en afhankelijk van hoe je het event interpreteert. `1:08:20` — [[Happiness equation]], [[Expectations]]
 - Plezier, feest en euforie noemt hij 'staten van ontsnapping'; echt geluk is rust bij het leven zoals het is. `1:09:55` — [[Happiness equation]]
 - Zes grote illusies (denken, zelf, kennis, tijd, controle, angst) en zeven blinde vlekken breken de gelukvergelijking. `1:11:28` — [[Happiness equation]]
 - Het brein is gebouwd om te zoeken wat er mis is en overdrijft gebeurtenissen om je tot actie aan te zetten; dan vergelijk je de verkeerde gebeurtenis met de verkeerde verwachting. `1:14:01` — [[Happiness equation]], [[Fear]]
@@ -94,10 +94,10 @@ Een bundel van zeven topmomenten over afvallen en gezondheid. Rode draad: buikve
 ## Concreet advies
 - **Houd je eten aan drie getallen: 16% eiwit, 30 gram vezels, maximaal 5% toegevoegde suikers.** — Werkt volgens Yeo bij elk dieet, ook keto, en is duurzaam. **Hoe:** Eiwit uit elke bron (bonen, tofu, vlees); verdubbel vezels van gemiddeld ± 15 g naar 30 g; zie toegevoegde suiker inclusief siropen en agave. `06:15` — [[Protein]], [[Fiber]], [[Added sugar]]
 - **Blijf weerstandstraining doen, voor spiermassa op latere leeftijd.** — Spiermassa is de beste voorspeller van gezondheid bij ouder worden. **Hoe:** Echt krachtwerk, niet alleen opstaan uit een stoel. `04:43` — [[Resistance training]], [[Muscle mass]]
-- **Probeer een 24-uurs vast (gut reset) eens per week of per paar weken.** — Volgens Pelz activeert het darmstamcellen die microbioom herstellen. **Hoe:** 24 uur zonder voedsel; voed daarna goed. `08:59` — [[Stem cells]]
+- **Probeer een 24-uurs vast (gut reset) eens per week of per paar weken.** — Volgens Pelz activeert het darmstamcellen die microbioom herstellen. **Hoe:** 24 uur zonder voedsel; voed daarna goed. `08:59` — [[Stem cell]]
 - **Probeer de 36-uurs 'fat burner'-vast bij vastgelopen afvallen.** — Ontklemt weerstand tegen gewichtsverlies, vooral buikvet. **Hoe:** 36 uur zonder eten, dan 12 uur eten, desgewenst herhaald. `10:01` — [[Belly fat]]
 - **Gebruik een 48-uurs vast om je dopaminesysteem te herstellen.** — Nieuwe receptoren, meer plezier uit minder voedsel. **Hoe:** 48 uur zonder voedsel. *(niet voor: Wie medisch kwetsbaar is; de gast noemt dit niet.)* `11:03` — [[Dopamine]]
-- **Kom van suiker af door drie tot vier dagen te zonderen, eventueel gecombineerd met vasten.** — Dopamine stopt dan met zeuren. **Hoe:** Vermijd significante suiker; combineer met vasten voor ketonen. `14:10` — [[Dopamine]], [[Ketones]]
+- **Kom van suiker af door drie tot vier dagen te zonderen, eventueel gecombineerd met vasten.** — Dopamine stopt dan met zeuren. **Hoe:** Vermijd significante suiker; combineer met vasten voor ketonen. `14:10` — [[Dopamine]], [[Ketone]]
 - **Slaap elke dag op dezelfde tijd en sta op dezelfde tijd op, ook in het weekend.** — Het brein houdt van regelmaat en verbetert kwantiteit en kwaliteit. **Hoe:** Geen uitzonderingen in weekends. `27:43` — [[Sleep hygiene]]
 - **Dim het licht in het laatste uur voor bed.** — Duisternis maakt slaperig en is een gedragstrigger. **Hoe:** Doe de helft tot driekwart van de lampen uit in alle kamers, veilig blijven. `28:13` — [[Sleep hygiene]]
 - **Maak je slaapkamer koel.** — Kerntemperatuur moet ± 1 °C dalen om in slaap te vallen. **Hoe:** 18-18,5 °C (65-68 °F); dikke sokken of kruik mag. `29:19` — [[Sleep hygiene]]
@@ -113,10 +113,10 @@ Een bundel van zeven topmomenten over afvallen en gezondheid. Rode draad: buikve
 - **Pak in de eerste 45 minuten van de dag natuurlijk daglicht.** — Reset het circadiaans ritme, geeft vitamine D3, beïnvloedt cortisol (Brecka). **Hoe:** Buiten naar het ochtendlicht. `41:55` — [[Circadian rhythm]]
 - **Neem een koude dompel van 3-6 minuten.** — Koudeschokproteïnen, bruin vet, stemming. **Hoe:** Water van ± 10 °C (50 °F), minimaal 3, maximaal 6 minuten; kouder is niet bewezen beter. `44:30` — [[Cold exposure]]
 - **Verander je dieet als je wilt afvallen; sport is geen primair middel.** — Het lichaam compenseert sport met honger en lagere stofwisseling. **Hoe:** Pas voeding aan en gebruik beweging om gewicht te behouden. `48:06` — [[Weight gain with age]]
-- **Vervang light-frisdrank door thee, kombucha en bittere smaken.** — Zoetstoffen houden de zoetbehoefte hoog en beïnvloeden het darmmicrobioom. **Hoe:** Train jezelf en kinderen op minder zoet. `54:18` — [[Artificial sweeteners]]
+- **Vervang light-frisdrank door thee, kombucha en bittere smaken.** — Zoetstoffen houden de zoetbehoefte hoog en beïnvloeden het darmmicrobioom. **Hoe:** Train jezelf en kinderen op minder zoet. `54:18` — [[Artificial sweetener]]
 - **Verlaag cortisol als je buikvet niet verdwijnt.** — Zolang cortisol hoog is, verandert eten of sporten het niet. **Hoe:** Zoek de oorzaak van stress, werk aan slaap, voeding en stressbeheer. `1:06:13` — [[Cortisol]], [[Belly fat]]
 - **Beheer als leider je eigen stress.** — Stress is besmettelijk naar lager in de hiërarchie. **Hoe:** Verbergen helpt niet; werk aan de oorzaak. *(voor: Leiders en managers)* `1:04:38` — [[Stress]], [[Cortisol]]
-- **Pas je verwachtingen aan in plaats van gebeurtenissen te willen beheersen.** — Geluk is perceptie minus verwachting. **Hoe:** Accepteer dat de wereld chaotisch is; kies selectief waar je controle uitoefent; stel jezelf de vraag waar je verwachting vandaan komt. `1:11:59` — [[Happiness equation]], [[Expectation]]
+- **Pas je verwachtingen aan in plaats van gebeurtenissen te willen beheersen.** — Geluk is perceptie minus verwachting. **Hoe:** Accepteer dat de wereld chaotisch is; kies selectief waar je controle uitoefent; stel jezelf de vraag waar je verwachting vandaan komt. `1:11:59` — [[Happiness equation]], [[Expectations]]
 
 ## Protocollen
 ### Drie voedingsgetallen (Yeo) `06:15`
@@ -232,7 +232,7 @@ Een bundel van zeven topmomenten over afvallen en gezondheid. Rode draad: buikve
 - Solve for Happy
 
 ## Concepten
-[[Weight gain with age]], [[Muscle mass]], [[Resistance training]], [[Protein]], [[Fiber]], [[Added sugar]], [[Intermittent fasting]], [[Autophagy]], [[Stem cells]], [[Dopamine]], [[Ketones]], [[Thrifty gene hypothesis]], [[Sleep]], [[Leptin and ghrelin]], [[Sleep hygiene]], [[Blood flow to the brain]], [[Inflammation]], [[Omega-3]], [[Grounding]], [[Breathwork]], [[Cold exposure]], [[Circadian rhythm]], [[Artificial sweeteners]], [[Ultra-processed food]], [[Cortisol]], [[Stress]], [[Happiness equation]], [[Expectation]], [[Belly fat]]
+[[Weight gain with age]], [[Muscle mass]], [[Resistance training]], [[Protein]], [[Fiber]], [[Added sugar]], [[Intermittent fasting]], [[Autophagy]], [[Stem cell]], [[Dopamine]], [[Ketone]], [[Thrifty gene hypothesis]], [[Sleep]], [[Leptin and ghrelin]], [[Sleep hygiene]], [[Blood flow to the brain]], [[Inflammation]], [[Omega-3]], [[Grounding]], [[Breathwork]], [[Cold exposure]], [[Circadian rhythm]], [[Artificial sweetener]], [[Ultra-processed food]], [[Cortisol]], [[Stress]], [[Happiness equation]], [[Expectations]], [[Belly fat]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Krachttraining als basis]] *(22 afl.)*

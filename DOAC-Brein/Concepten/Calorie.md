@@ -24,4 +24,4 @@ afleveringen: 3
 - Calorieën zijn gemeten door voedsel te verbranden in een doos in water en de temperatuurstijging te meten. Twee heel verschillende voedingsmiddelen kunnen dezelfde calorieën hebben en toch heel andere effecten op je lichaam, zoals twee boeken met evenveel pagina's. — [[0386 - Glucose Goddess The Scary New Research On Sugar!]] `10:20`
 
 ## Verwant
-[[Fiber]], [[Fruit juice]], [[Added sugar]], [[Leptin]], [[Mitochondria]], [[Insulin]], [[Glucose]], [[Body positivity]], [[Satiety]], [[Veganism]], [[Gluten intolerance]], [[Muscle mass]], [[Set point]], [[MC4R]], [[Weight stigma]]
+[[Fiber]], [[Fruit juice]], [[Added sugar]], [[Leptin]], [[Glucose]], [[Mitochondria]], [[Insulin]], [[Safe fat carrying capacity]], [[Body positivity]], [[Lactose intolerance]], [[Veganism]], [[Orthorexia]], [[Intermittent fasting]], [[Protein]], [[Obesity]]

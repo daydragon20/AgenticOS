@@ -32,7 +32,7 @@ concepten:
   - "[[Forgiveness]]"
   - "[[Artificial intelligence]]"
   - "[[Success]]"
-  - "[[Risk-taking]]"
+  - "[[Risk taking]]"
   - "[[Grief]]"
   - "[[Habit]]"
 status: samengevat
@@ -83,9 +83,9 @@ McConaughey stelt dat te veel mensen te vroeg opgeven omdat ze zichzelf te veel 
 - Door vol te houden dat Dallas Buyers Club in oktober zou beginnen, zonder te aarzelen, geloofde uiteindelijk iedereen het en kwam de film er. Dit is niet 'fake it till you make it' maar intentie; woorden zijn momentaan, intentie is momentous. `01:49:05` — [[Intent]], [[Commitment]]
 - Cancelcultuur straft woorden zonder rekening te houden met intentie en onwetendheid. We zijn de vaardigheid kwijt om 'mijn fout, ik wist het niet' te zeggen en laten juristen het overnemen. `01:50:39` ⚠️ *betwist* — [[Intent]], [[Forgiveness]], [[Communication]]
 - Als je vergeving krijgt, is je eerste taak je gedrag te veranderen zodat je niet opnieuw sorry hoeft te zeggen. Sorry zeggen is niet genoeg als je het daarna weer doet. `01:52:14` — [[Forgiveness]]
-- Likes, volgers en retweets geven een stimulans om mensen verkeerd te willen begrijpen; controverse maakt je significant. Alles menselijk gedrag volgt prikkels. `01:53:19` — [[Social media]], [[Incentive]]
+- Likes, volgers en retweets geven een stimulans om mensen verkeerd te willen begrijpen; controverse maakt je significant. Alles menselijk gedrag volgt prikkels. `01:53:19` — [[Social media]], [[Incentives]]
 - Vergelijk voor je contrasteert en verdubbel positieve punten: praat over het slechte uit het verleden in verleden tijd en het goede in de tegenwoordige en toekomende tijd, zodat het positieve blijft doorlopen. `01:54:19` — [[Communication]], [[Positivity]]
-- Zijn grootste kracht en zwakte zijn hetzelfde: als hij overtuigd is, kan hij zich volledig committeren, maar hij kan alternatieven blokkeren en gewonde mensen achterlaten door zijn zekerheid. Als vader moet hij ook risico blijven nemen en nieuwe dingen leren. `01:56:56` — [[Risk-taking]], [[Self-awareness]]
+- Zijn grootste kracht en zwakte zijn hetzelfde: als hij overtuigd is, kan hij zich volledig committeren, maar hij kan alternatieven blokkeren en gewonde mensen achterlaten door zijn zekerheid. Als vader moet hij ook risico blijven nemen en nieuwe dingen leren. `01:56:56` — [[Risk taking]], [[Self-awareness]]
 
 ## Concreet advies
 - **Begin bij je aangeboren talent en werk er hard aan.** — Talent plus vaardigheid plus vraag levert een carrière op; wie op aanleg leunt zonder te werken blijft middenmoot. **Hoe:** Kijk eerst waar je een natuurlijk vermogen voor hebt, kies dan wat je bereid bent voor te leren en hard te werken, en kijk of de wereld ernaar vraagt. *(voor: Jongeren en iedereen die een koers kiest)* `01:37:08` — [[Talent]], [[Career]]
@@ -104,7 +104,7 @@ McConaughey stelt dat te veel mensen te vroeg opgeven omdat ze zichzelf te veel 
 - **Stap uit iets wat goed betaalt maar je ziel niet voedt.** — Kwantiteit zonder kwaliteit houdt je gevangen; de afwijzing stuurt een signaal naar de markt. **Hoe:** Kies bewust weerstand, wijs aanbiedingen af die niet passen, en zet jezelf met je partner vast aan de beslissing. *(niet voor: Mensen die geen financiële buffer hebben of moeite hebben om rond te komen)* `01:40:43` — [[Career]], [[Commitment]]
 - **Blijf je voornemen zonder te aarzelen uitspreken tot anderen meegaan.** — Intentie en niet-aarzelen overtuigen anderen. **Hoe:** Spreek eensgezind met je team dezelfde datum en intentie uit en laat je niet afleiden door twijfelaars. `01:49:36` — [[Intent]], [[Commitment]]
 - **Verander je gedrag nadat je vergeving hebt gekregen.** — Vergeven is niet vertrouwen; het gedrag moet echt veranderen. **Hoe:** Zeg niet alleen sorry; zorg dat je het niet nog eens hoeft te zeggen, anders ben je een herhaaloverlater. `01:52:14` — [[Forgiveness]]
-- **Neem als vader nieuwe risico's en blijf de wereld in gaan.** — Alleen de vuren brandend houden is niet genoeg. **Hoe:** Verken fysieke of mentale grenzen en laat kinderen zien dat je werkt en met je partner uitgaat. *(voor: Ouders die veilig zijn geworden)* `01:57:27` — [[Risk-taking]], [[Parenting]]
+- **Neem als vader nieuwe risico's en blijf de wereld in gaan.** — Alleen de vuren brandend houden is niet genoeg. **Hoe:** Verken fysieke of mentale grenzen en laat kinderen zien dat je werkt en met je partner uitgaat. *(voor: Ouders die veilig zijn geworden)* `01:57:27` — [[Risk taking]], [[Parenting]]
 - **Geef anderen een kans om hun intentie uit te leggen.** — Onwetendheid verdient amnestie; slechte bedoelingen niet. **Hoe:** Begin met 'mijn fout, ik bedoelde het niet zo' en vraag naar de bedoeling voordat je oordeelt of rechtszaken begint. `01:51:11` — [[Intent]], [[Forgiveness]]
 
 ## Protocollen
@@ -187,7 +187,7 @@ McConaughey stelt dat te veel mensen te vroeg opgeven omdat ze zichzelf te veel 
 - The Greatest Salesman in the World
 
 ## Concepten
-[[Resilience]], [[Ownership mindset]], [[Commitment]], [[Optionality]], [[Cynicism]], [[Resistance]], [[Comfort]], [[Independence]], [[Gratitude]], [[Involvement]], [[Perfectionism]], [[Expectation gap]], [[Faith]], [[Religion]], [[Sin]], [[Self-reliance]], [[Fatherhood]], [[Parenting]], [[Intent]], [[Forgiveness]], [[Artificial intelligence]], [[Success]], [[Risk-taking]], [[Grief]], [[Habit]]
+[[Resilience]], [[Ownership mindset]], [[Commitment]], [[Optionality]], [[Cynicism]], [[Resistance]], [[Comfort]], [[Independence]], [[Gratitude]], [[Involvement]], [[Perfectionism]], [[Expectation gap]], [[Faith]], [[Religion]], [[Sin]], [[Self-reliance]], [[Fatherhood]], [[Parenting]], [[Intent]], [[Forgiveness]], [[Artificial intelligence]], [[Success]], [[Risk taking]], [[Grief]], [[Habit]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[AI voor saai werk]] *(3 afl.)*

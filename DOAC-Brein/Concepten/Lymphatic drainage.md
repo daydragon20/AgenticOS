@@ -16,4 +16,4 @@ afleveringen: 1
 - **Gezichtsmassage voor lymfe**: Maak met je vingers schaarbewegingen op en neer over het gezicht. → Wrijf links en rechts. → Leg de handen op de wangen en til de jukbeenderen snel op, ongeveer 12 keer. → Masseer rond de oren, naar achteren en naar beneden richting sleutelbeen om lymfe af te voeren. — [[0280 - Trinny Woodall How She Went From Drug Addict To Building A $300m Business]] `1:09:29`
 
 ## Verwant
-[[Meditation]], [[Career]], [[Suicide]], [[Delegation]], [[Personalisation]], [[Sunscreen]], [[Relapse]], [[Imposter syndrome]], [[Success]], [[Ageism]], [[Work-life balance]], [[Fundraising]], [[Perseverance]], [[Authenticity]], [[Brand mission]]
+[[Ageism]], [[Customer retention]], [[Work-life balance]], [[Recovery]], [[Suicide]], [[Single parenting]], [[Community]], [[Creativity]], [[Sunscreen]], [[Hedonic adaptation]], [[Career]], [[Entrepreneurship]], [[Personalization]], [[Meditation]], [[Imposter syndrome]]

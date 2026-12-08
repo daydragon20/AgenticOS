@@ -13,4 +13,4 @@ afleveringen: 1
 - Geloven dat God bestaat is niet genoeg (ook demonen geloven dat); redding houdt onderwerping aan Jezus als Heer en bekering in. Bekering (metanoia) is je denken veranderen, zodat je niet meer wilt wat schaadt. — [[0561 - Christianity Expert The Historical Case for Jesus]] `1:25:54`
 
 ## Verwant
-[[Prayer]], [[New atheism]], [[Historical reliability of the Bible]], [[Biblical manuscripts]], [[Loneliness]], [[Expressive individualism]], [[Mythological drift]], [[Simulation theory]], [[Problem of evil]], [[Grace]], [[Faith]], [[Evolution]], [[Artificial intelligence]], [[Identity]], [[Hell]]
+[[Moral objectivism]], [[Community]], [[Evolution]], [[Loneliness]], [[Problem of evil]], [[Identity]], [[Grace]], [[Meaning and purpose]], [[Hell]], [[Intelligent design]], [[Artificial intelligence]], [[Prayer]], [[Gratitude]], [[Resurrection]], [[New atheism]]

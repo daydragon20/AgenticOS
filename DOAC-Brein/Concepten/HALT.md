@@ -16,4 +16,4 @@ afleveringen: 1
 - HALT (hungry, angry, lonely, tired) verhoogt cravings; zorg dat je lichamelijke en emotionele behoeften vervuld zijn. — [[0543 - Dopamine Expert Short Form Videos Are Frying Your Brain! This Is A Dopami]] `1:42:29`
 
 ## Verwant
-[[Parenting]], [[Reward pathway]], [[Habit]], [[Stress]], [[Relapse]], [[Self-awareness]], [[Loneliness]], [[Habit stacking]], [[Narrative]], [[Moderation]], [[Craving]], [[Anhedonia]], [[Rat Park]], [[Relationships]], [[Neuroadaptation]]
+[[Rat Park]], [[Reward pathway]], [[Homeostasis]], [[Moderation]], [[Learning]], [[12-step program]], [[Relationships]], [[Willpower]], [[Environment]], [[Habit]], [[Self-binding]], [[Dopamine]], [[Loneliness]], [[ADHD]], [[Compulsive behavior]]

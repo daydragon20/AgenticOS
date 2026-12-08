@@ -39,4 +39,4 @@ afleveringen: 8
 - **Meet Becky (gedachten-dump)**: Laat je brein volledig los en schrijf elke gedachte op papier. → Regel 1: erken elke gedachte (bijvoorbeeld 'ik hoor je'). → Regel 2: herhaal nooit een gedachte. → Ga door tot je brein gaat herhalen en daarna stil wordt. → Lees terug: streep onzin door en maak plannen van wat actie vraagt. → Doe dit ongeveer elke paar weken. — [[0499 - Ex-Google Exec (Mo Gawdat) on AI The Next 15 Years Will Be Hell Before We]] `02:29:14`
 
 ## Verwant
-[[Meaning]], [[Self-awareness]], [[Gratitude]], [[Leadership]], [[Artificial intelligence]], [[Focus]], [[Happiness]], [[Parenting]], [[Relationships]], [[Mindfulness]], [[Resilience]], [[Compound interest]], [[Habit]], [[Authenticity]], [[Meditation]]
+[[Meaning]], [[Self-awareness]], [[Gratitude]], [[Artificial intelligence]], [[Leadership]], [[Habit]], [[Happiness]], [[Focus]], [[Resilience]], [[Relationships]], [[Mindfulness]], [[Parenting]], [[Compound interest]], [[Authenticity]], [[Workaholism]]

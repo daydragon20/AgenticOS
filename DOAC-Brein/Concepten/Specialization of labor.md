@@ -15,4 +15,4 @@ afleveringen: 1
 - China heeft niet goedkope arbeid maar expertise en schaal in uitvoering (tooling); Amerika is beter in ontwerp: 'ontworpen in Californië, gemaakt in China'. Specialisatie houdt producten goedkoper (iPhone ~$1000 in plaats van ~$4000). — [[0465 - The Savings Expert They're Lying To You About Buying A House! Tariffs Are]] `18:11`
 
 ## Verwant
-[[Compound interest]], [[Parenting]], [[Status]], [[Independence]], [[Cryptocurrency]], [[Housing]], [[Rapid growth]], [[Social comparison]], [[Tariff]], [[Savings]], [[Index fund]], [[Recession]], [[Contentment]], [[Margin of safety]], [[Artificial intelligence]]
+[[Social comparison]], [[Regret]], [[Tariff]], [[Debt]], [[Rapid growth]], [[Endurance]], [[Recession]], [[Housing]], [[Margin of safety]], [[Compound interest]], [[Cryptocurrency]], [[Artificial intelligence]], [[Savings]], [[Contentment]], [[Parenting]]

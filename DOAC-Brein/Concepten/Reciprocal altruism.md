@@ -14,4 +14,4 @@ afleveringen: 1
 - Wederkerigheid smeert sociale banden: waarom afwisselend trakteren in plaats van elk zijn eigen maaltijd te betalen? Omdat het ritueel de band onderhoudt. Het gaat terug op reciprocal grooming bij primaten en voedseldelen als verzekering tegen schaarste. — [[0383 - The Cancelled Professor Husbands Are More Dangerous Than You Think! Men A]] `43:11`
 
 ## Verwant
-[[Equality of outcome]], [[Overconfidence bias]], [[Theory of mind]], [[Assortative mating]], [[Free speech]], [[Humor]], [[Self-awareness]], [[Social connection]], [[Self-control]], [[Openness to experience]], [[Deontological ethics]], [[Birth order]], [[Inclusive fitness]], [[Adaptation vs exaptation]], [[Pornography addiction]]
+[[Resilience]], [[Mismatch hypothesis]], [[Equality of outcome]], [[Social status]], [[Overconfidence bias]], [[Adaptation vs exaptation]], [[Creativity]], [[Social connection]], [[Kin selection]], [[Masculinity]], [[Inclusive fitness]], [[Self-control]], [[Anti-fragility]], [[Parasitic mind]], [[Evolutionary psychology]]

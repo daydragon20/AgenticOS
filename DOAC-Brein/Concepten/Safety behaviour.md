@@ -18,4 +18,4 @@ afleveringen: 1
 - Gewoonten die direct verlichting geven zijn verslavend omdat ze werken, maar houden je op lange termijn vast; wat op lange termijn werkt is op het moment zelf het zwaarst: erbij blijven, voelen en vaardigheden gebruiken. — [[0122 - World Leading Psychologist How To Detach From Overthinking & Anxiety Dr J]] `59:31`
 
 ## Verwant
-[[Habit]], [[Mental filter]], [[Acceptance and commitment therapy]], [[Confidence]], [[Relationships]], [[Goals]], [[Breathing exercises]], [[Anxiety]], [[Emotion]], [[Overload]], [[Mortality]], [[Cognitive analytic therapy]], [[Self-esteem]], [[Intrusive thoughts]], [[Rules for living]]
+[[Affirmation]], [[Acceptance and commitment therapy]], [[Rules for living]], [[Intrusive thoughts]], [[Relationships]], [[Habit]], [[Mortality]], [[Confidence]], [[Core belief]], [[Values]], [[Human connection]], [[Intrinsic motivation]], [[Goals]], [[Anxiety]], [[Overload]]

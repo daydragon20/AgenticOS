@@ -180,4 +180,4 @@ afleveringen: 23
 - **Supermarktprotocol Jenny en Dave**: Ga niet hongerig naar binnen → Blijf aan de buitenrand (groente, vlees, zuivel, koelvak) → Beschouw alles met etiket als waarschuwing → Suiker in de eerste drie ingrediënten betekent dessert → Vermijd de middengangen en eindschappen — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `1:19:26`
 
 ## Verwant
-[[Exercise]], [[Sleep]], [[Gut microbiome]], [[Insulin resistance]], [[Ketogenic diet]], [[Intermittent fasting]], [[Dopamine]], [[Cortisol]], [[Fiber]], [[Depression]], [[Satiety]], [[Addiction]], [[GLP-1]], [[Fasting]], [[Insulin]]
+[[Exercise]], [[Sleep]], [[Gut microbiome]], [[Insulin resistance]], [[Ketogenic diet]], [[Intermittent fasting]], [[Dopamine]], [[Cortisol]], [[Fiber]], [[Artificial sweetener]], [[Depression]], [[Satiety]], [[Addiction]], [[GLP-1]], [[Fasting]]

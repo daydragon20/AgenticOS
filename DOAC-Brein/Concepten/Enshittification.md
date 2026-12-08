@@ -15,4 +15,4 @@ afleveringen: 1
 - Zodra één AI-bedrijf advertenties in de meest intieme relatie plaatst, volgen anderen door een collective action problem. — [[0555 - Are Short-Form Videos Destroying Your Brain The Science Behind Digital Ad]] `48:30`
 
 ## Verwant
-[[Sycophancy]], [[Parenting]], [[Precautionary principle]], [[Gewoonten]], [[Variable ratio reinforcement]], [[Self-awareness]], [[Loneliness]], [[Self-control]], [[Brain drain]], [[Executive function]], [[Collective action problem]], [[Trauma]], [[Amygdala]], [[Attention economy]], [[Gray scale]]
+[[Slaap]], [[Attention economy]], [[AI companions]], [[Collective action problem]], [[Executive function]], [[Dopamine]], [[ADHD]], [[Loneliness]], [[Echo chamber of one]], [[Self-control]], [[Prefrontal cortex]], [[Brain drain]], [[Gewoonten]], [[Attachment system]], [[Neuroplasticity]]

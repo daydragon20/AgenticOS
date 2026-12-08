@@ -18,4 +18,4 @@ afleveringen: 2
 - Twijfel hoort bij het geloof: een derde van de Psalmen zijn klaag- of klachtpsalmen (zoals Psalm 22), en Johannes de Doper twijfelt in de gevangenis of Jezus de Messias is, terwijl Jezus hem de grootste noemt. — [[0561 - Christianity Expert The Historical Case for Jesus]] `42:37`
 
 ## Verwant
-[[Mental health stigma]], [[Parenting]], [[Reframing]], [[Career]], [[Boundaries]], [[Meaning]], [[Listening]], [[Intentionality]], [[Introversion]], [[Curiosity]], [[Innovation]], [[Masking]], [[Self-acceptance]], [[Luck]], [[Purpose]]
+[[Food addiction]], [[Luck]], [[Forgiveness]], [[Word of mouth]], [[Storytelling]], [[Idea validation]], [[Planning fallacy]], [[Childhood trauma]], [[Relationships]], [[Work-life balance]], [[Listening]], [[Creativity]], [[Dating]], [[Masking]], [[Boundaries]]

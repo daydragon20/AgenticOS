@@ -17,4 +17,4 @@ afleveringen: 1
 - Neurofeedback: bij getraumatiseerden raakt de achterkant van het brein agressief actief zodra je de ogen sluit; trainen zodat de achterkant rustig wordt geeft rust en focus. Het is geen trauma-behandeling maar behandeling van breinorganisatie. — [[0420 - The Body Trauma Expert Medicating Kids Can Harm Brain Development! Eye Mo]] `1:24:28`
 
 ## Verwant
-[[Parenting]], [[Body awareness]], [[Synchrony]], [[Trigger]], [[Loneliness]], [[Relational trauma]], [[Cognitive behavioral therapy]], [[Attachment]], [[EMDR]], [[Medication]], [[Trauma]], [[Amygdala]], [[Mirror neuron]], [[ADHD]], [[Creativiteit]]
+[[Attachment]], [[Insula]], [[Trigger]], [[Community]], [[ADHD]], [[Dopamine]], [[Loneliness]], [[Creativity]], [[Strength training]], [[EMDR]], [[Relational trauma]], [[Yoga]], [[Somatic therapy]], [[Medication]], [[Parenting]]

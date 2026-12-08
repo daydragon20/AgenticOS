@@ -20,4 +20,4 @@ afleveringen: 5
 - Priestley loste een juridische kwestie die 50.000 pond zou kosten op met Claude (20 dollar per maand): beslisbomen, documenten en een zeg-dit-niet-dat-lijst. Advocaten moeten zich herdefiniëren als coach, jurist en promptspecialist. — [[0563 - Daniel Priestley Plumbers Out-Earning Lawyers and a Warning About 2029]] `44:49`
 
 ## Verwant
-[[Marketing & sales]], [[Active listening]], [[Validation]], [[Employee engagement]], [[Meditation]], [[Teams]], [[Communicatie & invloed]], [[Check-in]], [[Person-job fit]], [[Manager]], [[Burnout]], [[Open-ended questions]], [[Promotion]], [[Theory X and Y]], [[Feedback]]
+[[Active listening]], [[Marketing & sales]], [[Validation]], [[Employee engagement]], [[Check-in]], [[Growth mindset]], [[Flow]], [[Relationships]], [[Panic attack]], [[Idiosyncratic rater effect]], [[Communicatie & invloed]], [[Manager]], [[Ouderschap & opvoeding]], [[Red threads]], [[Love at work]]

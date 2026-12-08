@@ -27,4 +27,4 @@ afleveringen: 2
 - **NSDR (non-sleep deep rest)**: Ga liggen of zitten met gesloten ogen → Doe lange uitademingen → Doe een lichaamsscan: ontspan achtereenvolgens voeten, benen, handen → Blijf wakker maar zeer ontspannen; zet een wekker → Duur: 10, 20 of 30 minuten; audio gratis op YouTube — [[0380 - Andrew Huberman You Must Control Your Dopamine! The Shocking Truth About]] `1:42:51`
 
 ## Verwant
-[[Meditation]], [[Cortisol]], [[Circadian rhythm]], [[Fear setting]], [[Abstinence]], [[Stress]], [[Motivation]], [[Prolactin]], [[Non-linear career]], [[Compassionate observer]], [[Loneliness]], [[Competition]], [[Yoga nidra]], [[Allostasis]], [[Burnout]]
+[[Cortisol]], [[Meditation]], [[Circadian rhythm]], [[Motivation]], [[Emotional regulation]], [[Allostasis]], [[Resilience]], [[Visualization]], [[Heat]], [[Cold exposure]], [[Catecholamine]], [[Relationships]], [[Productivity]], [[Dopamine]], [[Loneliness]]

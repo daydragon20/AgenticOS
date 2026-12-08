@@ -16,4 +16,4 @@ afleveringen: 1
 - Zoals mensen zich 9/11 helder herinneren en een gewone dag niet, zo bleef het schokkende einde van hun rabbi door herhaald onderwijs en emotionele impact scherp bij de leerlingen. — [[0561 - Christianity Expert The Historical Case for Jesus]] `27:33`
 
 ## Verwant
-[[Prayer]], [[New atheism]], [[Repentance]], [[Historical reliability of the Bible]], [[Biblical manuscripts]], [[Loneliness]], [[Expressive individualism]], [[Simulation theory]], [[Problem of evil]], [[Grace]], [[Faith]], [[Evolution]], [[Artificial intelligence]], [[Identity]], [[Hell]]
+[[Moral objectivism]], [[Repentance]], [[Community]], [[Evolution]], [[Loneliness]], [[Problem of evil]], [[Identity]], [[Grace]], [[Meaning and purpose]], [[Hell]], [[Intelligent design]], [[Artificial intelligence]], [[Prayer]], [[Gratitude]], [[Resurrection]]

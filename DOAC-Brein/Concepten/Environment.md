@@ -52,4 +52,4 @@ afleveringen: 9
 - **Omgeving veranderen**: Ga naar de hoogste plek van de stad → Spreek iemand die 2-4 stappen voor is in een vijfsterrenhotel → Schrijf je in voor een cursus of accelerator waar iedereen hetzelfde leert → Zoek gelijkgestemden via de comments en plan een videobel — [[0430 - The Money Making Expert The 7,11,4 Hack That Turns $1 Into $10K Per Month]] `2:01:41`
 
 ## Verwant
-[[Leadership]], [[Parenting]], [[Work-life balance]], [[Relationships]], [[Decision making]], [[Resilience]], [[Stress]], [[Loneliness]], [[Personal brand]], [[Purpose]], [[Burnout]], [[Company culture]], [[Family]], [[Motivation]], [[Exercise]]
+[[Leadership]], [[Work-life balance]], [[Relationships]], [[Decision making]], [[Parenting]], [[Habit]], [[Resilience]], [[Loneliness]], [[Family]], [[Burnout]], [[Personal brand]], [[Company culture]], [[Purpose]], [[Stress]], [[Motivation]]

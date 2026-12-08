@@ -29,7 +29,7 @@ concepten:
   - "[[Perimenopause]]"
   - "[[Menopause]]"
   - "[[Hormone replacement therapy]]"
-  - "[[Wearables]]"
+  - "[[Wearable]]"
   - "[[Cold exposure]]"
   - "[[Genitourinary syndrome of menopause]]"
   - "[[Sleep]]"
@@ -78,7 +78,7 @@ De menstruatiecyclus is een vitaal teken voor de gezondheid van het hele lichaam
 - Op jonge leeftijd een spiraal met progestageen kan de eisprong en estrogeenproductie onderdrukken; omdat de baarmoederwand dun blijft, wordt het uitblijven van menstruatie als normale bijwerking gezien en wordt het estrogeentekort gemist. `1:46:35` — [[Hormonal contraception]], [[Amenorrhea]], [[Bone density]]
 - Natuurlijke gezinsplanning (cyclus tellen) is bij de meeste mensen geen betrouwbaar anticonceptiemiddel omdat het venster lang is en eisprongen verschuiven. `1:41:57` — [[Ovulation]]
 - Bij PMDD en stemmingsklachten in de luteale fase zijn laag estrogeen en veranderingen in GABA, serotonine en dopamine de drijfveer; lage dosis estrogeen in de luteale fase werkt volgens de panelleden beter dan alleen een SSRI. `1:51:50` ⚠️ *betwist* — [[Estrogen]], [[Luteal phase]]
-- Wearables lezen de normale post-ovulatoire stijging van ademhaling en ruststand en daling van HRV als slecht herstel, ook al is het gezonde fysiologie. Vergelijk daarom folliculair met folliculair en luteaal met luteaal. `1:57:01` — [[Wearables]], [[Luteal phase]]
+- Wearables lezen de normale post-ovulatoire stijging van ademhaling en ruststand en daling van HRV als slecht herstel, ook al is het gezonde fysiologie. Vergelijk daarom folliculair met folliculair en luteaal met luteaal. `1:57:01` — [[Wearable]], [[Luteal phase]]
 - Vrouwen worden geboren met alle eitjes: 6 tot 7 miljoen voor de geboorte, 1 tot 2 miljoen bij geboorte, ± 500.000 bij puberteit en slechts ± 400 komen tot eisprong. Natuurlijke vruchtbaarheid wordt bepaald door eikwaliteit, niet door aantal. `2:04:47` — [[Egg quality]], [[Ovulation]]
 - Chronische ontsteking en insulineresistentie beschadigen de mitochondriën van eitjes; dit versnelt achteruitgang van eikwaliteit, ook zonder PCOS of endometriose. `2:23:32` — [[Egg quality]], [[Inflammation]], [[Insulin resistance]]
 - Als een vrouw met PCOS later alsnog spontaan menstrueert, kan dat betekenen dat haar eitjesvoorraad laag genoeg is geworden en geen genezing, wat een rode vlag is voor naderende perimenopauze. `2:25:06` — [[PCOS]], [[Perimenopause]]
@@ -111,7 +111,7 @@ De menstruatiecyclus is een vitaal teken voor de gezondheid van het hele lichaam
 - **Als je de pil neemt: houd regelmatig de pilvrije week aan en stop minstens 6 maanden voor je zwanger wilt worden.** — Geeft de hersenen rust en laat zien wat je eigen cyclus doet; de pil is kort werkzaam (halfwaardetijd ± 28 uur). **Hoe:** Gebruik een pilvrije week zodat je hersenen even loslaten; stop ruim vóór een zwangerschapswens om je cyclus te leren kennen. `1:48:43` — [[Hormonal contraception]]
 - **Overweeg een lage dosis estrogeen in de luteale fase bij PMDD in plaats van alleen een SSRI of continue pil.** — Pakt het estrogeentekort aan zonder de eisprong te onderdrukken. **Hoe:** Estrogeen in lage dosis na de eisprong, in overleg met een arts. *(voor: Vrouwen met stemmingsklachten in de luteale fase)* `1:52:22` — [[Estrogen]], [[Luteal phase]]
 - **Plan taken die veel focus vragen in de folliculaire fase en lichtere taken in de late luteale fase, voor zover je cyclus dat laat zien.** — Voor de meeste vrouwen zijn focus en energie dan het hoogst; het blijft individueel. **Hoe:** Schrijf of studeer in dagen ± 7 tot 14; houd rekening met de piek van progesteron in het midden van de luteale fase. `2:38:05` — [[Follicular phase]], [[Luteal phase]]
-- **Lees wearable-scores in het licht van je cyclusfase.** — De algoritmes lezen normale luteale veranderingen als slecht herstel. **Hoe:** Vergelijk folliculair met folliculair en luteaal met luteaal; laat een lage herstelscore in de luteale fase je niet tegenhouden. `1:59:06` — [[Wearables]]
+- **Lees wearable-scores in het licht van je cyclusfase.** — De algoritmes lezen normale luteale veranderingen als slecht herstel. **Hoe:** Vergelijk folliculair met folliculair en luteaal met luteaal; laat een lage herstelscore in de luteale fase je niet tegenhouden. `1:59:06` — [[Wearable]]
 - **Vries eitjes in als je kinderen wilt en rond je 32e nog niet klaar bent om te conceiveren; eind twintig of begin dertig is ideaal.** — Eikwaliteit daalt in je dertiger jaren; invriezen houdt opties open. **Hoe:** Eitjes invriezen is geen garantie maar een optie; kosten ± 10.000 (de spreker noemt dit als bedrag). `2:08:25` — [[Egg freezing]], [[Egg quality]]
 - **Verlaag ontsteking en insulineresistentie vanaf jonge leeftijd als je later zwanger wilt worden.** — Dit zijn de variabelen die de eikwaliteit beïnvloeden en gelden ook tijdens IVF. **Hoe:** Voeding, beweging, slaap en stressreductie; vijf non-negotiables: meer slapen, stress verminderen, spier opbouwen, ontstekingsremmend eten met veel vezels en toxines uit je omgeving halen. `2:02:42` — [[Egg quality]], [[Inflammation]]
 - **Als man met kinderwens: stop met cannabis, roken en alcohol en vermijd hitte op de testikels.** — Testikels functioneren beter bij lagere temperatuur; cannabis verstoort FSH en LH en verhoogt DNA-fragmentatie. **Hoe:** Geen sauna's en hot tubs, geen intensief langdurig fietsen (een uur of meer, regelmatig), geen compressie; 72 + 18 dagen duurt het voor nieuwe zaadcellen. *(voor: Mannen met kinderwens)* `2:26:09` — [[Egg quality]]
@@ -236,7 +236,7 @@ De menstruatiecyclus is een vitaal teken voor de gezondheid van het hele lichaam
 > Your body is meant to work like clockwork.
 
 ## Concepten
-[[Menstrual cycle]], [[Estrogen]], [[Progesterone]], [[Luteal phase]], [[Follicular phase]], [[Ovulation]], [[PCOS]], [[Insulin resistance]], [[Inflammation]], [[Endometriosis]], [[Hormonal contraception]], [[Amenorrhea]], [[RED-S]], [[Ferritin]], [[Bone density]], [[Egg freezing]], [[Egg quality]], [[Perimenopause]], [[Menopause]], [[Hormone replacement therapy]], [[Wearables]], [[Cold exposure]], [[Genitourinary syndrome of menopause]], [[Sleep]], [[Cortisol]], [[Circadian rhythm]]
+[[Menstrual cycle]], [[Estrogen]], [[Progesterone]], [[Luteal phase]], [[Follicular phase]], [[Ovulation]], [[PCOS]], [[Insulin resistance]], [[Inflammation]], [[Endometriosis]], [[Hormonal contraception]], [[Amenorrhea]], [[RED-S]], [[Ferritin]], [[Bone density]], [[Egg freezing]], [[Egg quality]], [[Perimenopause]], [[Menopause]], [[Hormone replacement therapy]], [[Wearable]], [[Cold exposure]], [[Genitourinary syndrome of menopause]], [[Sleep]], [[Cortisol]], [[Circadian rhythm]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Te weinig eten stopt menstruatie]] *(8 afl.)*

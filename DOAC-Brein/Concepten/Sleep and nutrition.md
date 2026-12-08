@@ -22,4 +22,4 @@ afleveringen: 1
 - **Pre-sleep snack**: Kies een snack met ongeveer 50% complexe koolhydraten en 50% magere eiwitten. → Voorbeelden: volkoren granen met melk, kwark met fruit, volkorencrackers met pindakaas, noten met yoghurt en frambozen. → Eet het bij voorkeur niet te laat en vermijd zware, vette of gefrituurde maaltijden. — [[0373 - The Woman Who Helps Athletes Sleep Stop Having Showers Just Before Bed! N]] `27:39`
 
 ## Verwant
-[[REM sleep]], [[Melatonin]], [[Injury risk]], [[Sleep debt]], [[Parasympathetic nervous system]], [[Sleep apnea]], [[Sleep hygiene]], [[Sleep environment]], [[Chronotype]], [[Emotional regulation]], [[Jet lag]], [[Appetite hormones]], [[Decision making]], [[Sleep inertia]], [[Memory consolidation]]
+[[Power nap]], [[Emotional regulation]], [[Sleep hygiene]], [[Jet lag]], [[Memory consolidation]], [[Injury risk]], [[Deep sleep]], [[Sleep extension]], [[Chronotype]], [[Reaction time]], [[Parasympathetic nervous system]], [[Sleep inertia]], [[Melatonin]], [[Racing mind]], [[Appetite hormones]]

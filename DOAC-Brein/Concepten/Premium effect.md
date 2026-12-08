@@ -16,4 +16,4 @@ afleveringen: 1
 - Premium effect: wie schaars of anders is in een omgeving krijgt extra waarde. Zwarte vrouwen met weinig matches op reguliere apps kregen veel respons op J-Date; dat laat zien dat lage respons vaak van kleine pools komt, niet van lage aantrekkelijkheid. ⚠️ — [[0321 - Paul Brunson The 7030 Body Shape Is Scientifically The Most Sexy, The ONE]] `46:27`
 
 ## Verwant
-[[Chronic stress]], [[Psychological well-being]], [[Self-actualization]], [[Metacognition]], [[Assortative mating]], [[Attachment style]], [[Emotional intelligence]], [[Fertility rate]], [[Intergenerational trauma]], [[Self-acceptance]], [[Arranged marriage]], [[Gottman four horsemen]], [[Limerence]], [[Marriage]], [[Authenticity]]
+[[Arranged marriage]], [[Active listening]], [[Gottman four horsemen]], [[Chronic stress]], [[Contempt]], [[Marriage]], [[Cognitive dissonance]], [[Fertility rate]], [[Sex ratio]], [[Emotional intelligence]], [[Limerence]], [[Michelangelo effect]], [[Values]], [[Dark tetrad]], [[Hypergamy]]

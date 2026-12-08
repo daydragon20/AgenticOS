@@ -23,4 +23,4 @@ afleveringen: 1
 - **Leessnelheid test met visuele wijzer**: Markeer waar je begint en lees 60 seconden normaal → Lees nog 60 seconden vanaf het stoppunt terwijl je met een vinger of pen onder de regel meegaat zonder aan te raken → Tel de regels en vergelijk; verwacht 25 tot 50 procent meer → Oefen enkele dagen — [[0259 - The Brain Coach To The World's Top Leaders & Billionaires! 10 Steps To Ne]] `1:09:27`
 
 ## Verwant
-[[Zeigarnik effect]], [[Habit]], [[Dominant question]], [[Six thinking hats]], [[Omega-3]], [[Methods]], [[Stress]], [[Limiting beliefs]], [[Motivation]], [[Mnemonics]], [[Air pollution]], [[Habit stacking]], [[Skill]], [[Reticular activating system]], [[Cognitive types]]
+[[Motivation]], [[Microbiome]], [[Multiple intelligences]], [[Limiting belief]], [[Cognitive types]], [[Digital dementia]], [[Deliberate practice]], [[Learning]], [[Breathwork]], [[Environment]], [[Feynman technique]], [[Mnemonics]], [[Lifelong learning]], [[Habit]], [[Mindset]]

@@ -24,4 +24,4 @@ afleveringen: 2
 - Een recente theorie (volgens hem) is dat het brein bewustzijn filtert en ontvangt in plaats van creëert; hij zegt dat hij geen van deze theorieën onderschrijft. ⚠️ — [[0564 - What Hidden Scripts Are Controlling Your Life Right Now]] `1:40:28`
 
 ## Verwant
-[[Parenting]], [[Body awareness]], [[Neurofeedback]], [[Synchrony]], [[Trigger]], [[Loneliness]], [[Relational trauma]], [[Cognitive behavioral therapy]], [[Attachment]], [[EMDR]], [[Medication]], [[Trauma]], [[Amygdala]], [[Mirror neuron]], [[ADHD]]
+[[Attachment]], [[Insula]], [[Trigger]], [[Community]], [[ADHD]], [[Dopamine]], [[Loneliness]], [[Creativity]], [[Strength training]], [[EMDR]], [[Relational trauma]], [[Yoga]], [[Somatic therapy]], [[Medication]], [[Neurofeedback]]

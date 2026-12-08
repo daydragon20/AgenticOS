@@ -22,4 +22,4 @@ afleveringen: 1
 - **Drie categorieën peptiden (voor het kiezen van een route)**: Categorie 1: nu voorschrijfbaar via gewone apotheek, zoals GLP-1, PT-141, oxytocine → Categorie 2: zeven peptiden die hopelijk in juli bereidbaar worden door 503A-apotheken → Categorie 3: alleen 'research use only'; koop dit niet — [[0573 - Why Are Peptides Suddenly Everywhere The FDA Ban That Backfired]] `1:00:43`
 
 ## Verwant
-[[Peptide]], [[Myostatin inhibitor]], [[Beweging & sport]], [[Telomere]], [[Testosterone]], [[Insulin resistance]], [[BPC-157]], [[Growth hormone]], [[Weight loss]], [[GLP-1]], [[Enhanced Games]], [[Tirzepatide]], [[Growth hormone secretagogue]], [[Compounding pharmacy]], [[Gray market]]
+[[Peptide]], [[BPC-157]], [[Beweging & sport]], [[TB-500]], [[Metabolic syndrome]], [[Myostatin inhibitor]], [[Retatrutide]], [[Weight loss]], [[Growth hormone secretagogue]], [[Erectile dysfunction]], [[Trade-offs]], [[Telomere]], [[Pharmaceutical industry]], [[Male fertility]], [[Epithalon]]

@@ -20,4 +20,4 @@ afleveringen: 1
 - Het romantiseren van onbereikte stammen klopt niet: er is volgens Rosolie veel geweld, ziekte en nood; hij wil niet zo leven en geniet van moderne geneeskunde en FaceTime met zijn moeder. — [[0551 - I Met An Uncontacted Tribe They Killed My Friend!]] `1:07:31`
 
 ## Verwant
-[[Technology and AI]], [[Persistence under uncertainty]], [[Mentorship]], [[Persistence]], [[Purpose]], [[Indigenous knowledge]], [[Snakes]], [[Failure]], [[Conservation]], [[News media]], [[Fundraising]], [[Relationships]], [[Climate]], [[Optimism]], [[Deforestation]]
+[[Resilience]], [[Persistence under uncertainty]], [[Relationships]], [[Snakes]], [[Plant medicine]], [[Spirituality]], [[Indigenous knowledge]], [[Nature connection]], [[Anterior midcingulate cortex]], [[Persistence]], [[Survivorship bias]], [[Social media]], [[News media]], [[Deforestation]], [[Climate]]

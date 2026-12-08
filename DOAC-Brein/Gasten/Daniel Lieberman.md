@@ -10,4 +10,4 @@ Hoogleraar en hoofd van de afdeling Human Evolutionary Biology aan Harvard; onde
 - [[0320 - World's No. 1 Exercise Professor Our Comfortable Lives Are Causing Cancer]] — Veel van de ziekten waaraan we in het Westen sterven (hartziekten, veel kankers, diabetes, osteoporose, chronische stress) zijn 'mismatch'-ziekten: ons lichaam is evolutionair niet aangepast aan de comfortabele, zittende, energierijke en overgesaniteerde wereld die cultuur zo snel heeft gebouwd
 
 ## Belangrijkste concepten
-[[Mismatch disease]], [[Physical activity]], [[Cancer]], [[Prevention]], [[Evolutionary medicine]], [[Dysevolution]], [[Exercise]], [[Sedentary behavior]], [[Sleep]], [[Sarcopenia]], [[Strength training]], [[Senescence]], [[Inflammation]], [[Insulin]], [[Weight loss]]
+[[Mismatch disease]], [[Physical activity]], [[Sedentary behavior]], [[Cancer]], [[Prevention]], [[Evolutionary medicine]], [[Dysevolution]], [[Exercise]], [[Sleep]], [[Sarcopenia]], [[Strength training]], [[Senescence]], [[Inflammation]], [[Insulin]], [[Weight loss]]

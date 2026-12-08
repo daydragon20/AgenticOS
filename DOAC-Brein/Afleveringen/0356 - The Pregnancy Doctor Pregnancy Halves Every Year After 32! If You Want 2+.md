@@ -28,7 +28,7 @@ concepten:
   - "[[Sleep]]"
   - "[[Stress]]"
   - "[[Inflammation]]"
-  - "[[Endocrine disruptors]]"
+  - "[[Endocrine disruptor]]"
   - "[[Alcohol]]"
   - "[[Cannabis]]"
   - "[[Smoking]]"
@@ -78,7 +78,7 @@ Vruchtbaarheid is een gezondheidsmarker waar je preventief mee moet omgaan: eice
 - Eicellen invriezen is mogelijk met hoog succes (en was 10 jaar geleden niet beschikbaar), dus weten wat je voorraad is, is nu zinvol; bij lage spermatelling kunnen 3-6 maanden interventies helpen. `47:20` — [[Egg freezing]], [[Sperm health]]
 - Roken beschadigt eicel-DNA en doodt eicellen in de vault; rokers komen jaren eerder in de menopauze. `49:26` — [[Smoking]], [[Menopause]]
 - Matig tot hoog alcoholgebruik (~4 drankjes per week) hangt samen met verminderde eicelkwaliteit; een enkel drankje is minder goed onderzocht. `50:28` ⚠️ *betwist* — [[Alcohol]], [[Egg quality]]
-- Chemicaliën uit plastic, teflon, thermisch papier en warm opgewarmde takeaway-verpakkingen kunnen in voeding lekken; cohortstudies koppelen blootstelling aan lastiger zwanger worden. `51:29` — [[Endocrine disruptors]]
+- Chemicaliën uit plastic, teflon, thermisch papier en warm opgewarmde takeaway-verpakkingen kunnen in voeding lekken; cohortstudies koppelen blootstelling aan lastiger zwanger worden. `51:29` — [[Endocrine disruptor]]
 - Chronische ontsteking is giftig voor kwaliteit van eicel en sperma; acute ontsteking is normaal. `53:03` — [[Inflammation]]
 - Slaap is de simpelste hefboom: 7,5-8 uur laat het lichaam herstellen van normale ontsteking en ondersteunt hormoonproductie en -interpretatie. `54:08` — [[Sleep]], [[Inflammation]]
 - Stress is individueel; chronisch cortisol verstoort hoe de hersenen hormoonsignalen lezen; zoek eigen ontspanning (wandelen, therapie, meditatie, journaling) en neem elke dag 20 minuten zonder schermen. `55:11` — [[Stress]]
@@ -124,7 +124,7 @@ Vruchtbaarheid is een gezondheidsmarker waar je preventief mee moet omgaan: eice
 - Stop anticonceptie vóór je zwanger wilt worden om je cyclus en eventuele signalen te zien. `2:12:55` — [[Birth control pill]], [[Family planning]]
 - Zwangerschap is niet gezondheidsneutraal; elke zwangerschap kan complicaties hebben. `2:20:17` — [[Pregnancy]]
 - Vertel mensen om je heen over je kinderwens of verlies zodat ze kunnen steunen; stilte vergroot isolatie, schuld en schaamte. `12:29` — [[Loneliness]], [[Grief]]
-- Schuld en schaamte bij onvruchtbaarheid zijn zwaar; behandel het als een teamprobleem van beide partners, ongeacht wie de diagnose heeft. `17:07` — [[Infertility]], [[Relationship]]
+- Schuld en schaamte bij onvruchtbaarheid zijn zwaar; behandel het als een teamprobleem van beide partners, ongeacht wie de diagnose heeft. `17:07` — [[Infertility]], [[Relationships]]
 
 ## Concreet advies
 - **Laat vroeg je vruchtbaarheid in kaart brengen als je later kinderen wilt, via een vruchtbaarheidsarts.** — Je kunt alleen keuzes maken (invriezen, eerder proberen, gezonder leven) met data; zo verklein je spijt. **Hoe:** AMH-bloedtest en echo om antrale follikels te tellen; spermatest voor de man; bespreek ook gewenste gezinsgrootte. `45:48` — [[Ovarian reserve]], [[Regret]]
@@ -134,7 +134,7 @@ Vruchtbaarheid is een gezondheidsmarker waar je preventief mee moet omgaan: eice
 - **Heb elke dag of om de dag seks en spaar niet op als je zwanger wilt worden.** — Zaadcellen leven tot 5 dagen; sparen verslechtert de spermakwaliteit. **Hoe:** Elke 1-4 dagen is goed; langer dan 7 dagen onthouden verhoogt dode zaadcellen; seks vóór en tijdens de ovulatie. `22:22` — [[Sperm health]], [[Ovulation]]
 - **Bepaal je vruchtbare venster op basis van je eigen cycluslengte.** — Een eicel leeft ~24 uur; standaard app-venster van 28 dagen klopt niet voor iedereen. **Hoe:** Ovulatiedag = cycluslengte min 14; het venster is de 5 dagen ervoor plus de ovulatiedag; bij regelmatige cyclus kun je ook gewoon elke dag of om de dag seks hebben zonder tracken. `1:14:59` — [[Ovulation]], [[Menstrual cycle]]
 - **Stop met roken, cannabis en drugs en beperk alcohol.** — Verlaagt eicel- en zaadkwaliteit, verhoogt miskraam, versnelt menopauze. **Hoe:** Geen sigaretten, cannabis of cocaïne; alcohol minimaal (moderate = ~4 drankjes per week verlaagt eicelkwaliteit). `50:28` — [[Smoking]], [[Cannabis]], [[Alcohol]]
-- **Beperk toxines uit plastic en verpakking.** — Chemicaliën lekken met warmte in voedsel en worden gekoppeld aan lagere vruchtbaarheid. **Hoe:** Niet koken of magnetronnen in plastic; geen teflonpannen; vermijd thermisch papier (kassabonnen); haal afhaaleten uit de verpakking en eet van glas of bord, zeker bij warm eten. `51:29` — [[Endocrine disruptors]]
+- **Beperk toxines uit plastic en verpakking.** — Chemicaliën lekken met warmte in voedsel en worden gekoppeld aan lagere vruchtbaarheid. **Hoe:** Niet koken of magnetronnen in plastic; geen teflonpannen; vermijd thermisch papier (kassabonnen); haal afhaaleten uit de verpakking en eet van glas of bord, zeker bij warm eten. `51:29` — [[Endocrine disruptor]]
 - **Slaap 7,5 tot 8 uur per nacht.** — Slaap herstelt ontsteking en ondersteunt voortplantingshormonen; het simpelste wat je kunt doen. **Hoe:** Maak slaap prioriteit. `54:08` — [[Sleep]]
 - **Neem elke dag 20 minuten stressverlaging zonder schermen.** — Chronisch cortisol vertroebelt het signaal van de hersenen naar de geslachtsklieren. **Hoe:** Kies wat voor jou werkt: wandelen, yoga, therapie, meditatie, journaling, koffie op de veranda. `56:12` — [[Stress]]
 - **Eet vruchtbaarheidsvriendelijk: veel groente, fruit, vis; weinig bewerkt, suiker en rood vlees.** — Antioxidanten, vezels en ontstekingsremming; bewerkt vlees is klasse-1-carcinogeen; rood vlees gaf in een IVF-studie minder embryo's. **Hoe:** Meatless Monday; verder één portie vlees per dag, waarvan hooguit één rood vlees; vis tot 3 keer per week (kwik); bewerkte vleeswaren, geraffineerde koolhydraten en suikers hoogstens af en toe; gezonde vetten (noten, avocado, olie). `58:18` — [[Nutrition]]
@@ -148,7 +148,7 @@ Vruchtbaarheid is een gezondheidsmarker waar je preventief mee moet omgaan: eice
 - **Stop met anticonceptie vóór je zwanger wilt worden.** — De pil kan onderliggende problemen maskeren. **Hoe:** Zo ervaar je je natuurlijke cyclus en ontdek je problemen. `2:12:55` — [[Birth control pill]]
 - **Zoek een tweede mening als behandeling niet werkt.** — Je tijd en geld zijn beperkt; dit is je ene kans. **Hoe:** Vraag om een andere arts; wees alert als je geen informatie krijgt of nooit een arts spreekt. `2:13:57` — [[Fertility]]
 - **Deel je kinderwens en verlies met mensen om je heen.** — Isolatie maakt het zwaarder. **Hoe:** Vertel naasten wat je meemaakt zodat ze kunnen steunen. `12:29` — [[Loneliness]], [[Grief]]
-- **Beschouw onvruchtbaarheid als teamprobleem met je partner.** — Beide partners dragen bij; het delen verbetert de relatie. **Hoe:** Bespreek gezinsgrootte en opties open; geen schuldtoewijzing. `17:39` — [[Relationship]], [[Infertility]]
+- **Beschouw onvruchtbaarheid als teamprobleem met je partner.** — Beide partners dragen bij; het delen verbetert de relatie. **Hoe:** Bespreek gezinsgrootte en opties open; geen schuldtoewijzing. `17:39` — [[Relationships]], [[Infertility]]
 - **Zorg voor juridische bescherming bij donorsperma en kies liefst een spermabank.** — Spermabanken testen op infecties en regelen juridische rechten; informele donoren kunnen later ouderrechten opeisen. **Hoe:** Gebruik een officiële spermabank of kliniek in plaats van informele donoren. `1:22:21` — [[Third-party reproduction]]
 
 ## Protocollen
@@ -259,7 +259,7 @@ Vruchtbaarheid is een gezondheidsmarker waar je preventief mee moet omgaan: eice
 > It's not information to scare people
 
 ## Concepten
-[[Fertility]], [[Infertility]], [[Ovarian reserve]], [[Egg quality]], [[Egg freezing]], [[IVF]], [[Embryo banking]], [[Sperm health]], [[Testosterone replacement therapy]], [[PCOS]], [[Endometriosis]], [[Menstrual cycle]], [[Ovulation]], [[Hypothalamic dysfunction]], [[Estrogen]], [[Progesterone]], [[Sleep]], [[Stress]], [[Inflammation]], [[Endocrine disruptors]], [[Alcohol]], [[Cannabis]], [[Smoking]], [[Birth control pill]], [[Family planning]], [[Regret]], [[Miscarriage]], [[Preimplantation genetic testing]], [[Menopause]], [[Third-party reproduction]]
+[[Fertility]], [[Infertility]], [[Ovarian reserve]], [[Egg quality]], [[Egg freezing]], [[IVF]], [[Embryo banking]], [[Sperm health]], [[Testosterone replacement therapy]], [[PCOS]], [[Endometriosis]], [[Menstrual cycle]], [[Ovulation]], [[Hypothalamic dysfunction]], [[Estrogen]], [[Progesterone]], [[Sleep]], [[Stress]], [[Inflammation]], [[Endocrine disruptor]], [[Alcohol]], [[Cannabis]], [[Smoking]], [[Birth control pill]], [[Family planning]], [[Regret]], [[Miscarriage]], [[Preimplantation genetic testing]], [[Menopause]], [[Third-party reproduction]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Gezond eten zonder suiker en junk]] *(22 afl.)*

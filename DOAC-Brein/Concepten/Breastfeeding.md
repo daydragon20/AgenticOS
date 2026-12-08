@@ -14,4 +14,4 @@ afleveringen: 2
 - Antibiotica, flesvoeding en keizersnede zijn geassocieerd met een verhoogd risico op allergische, auto-immuun- en metabole ziekten bij kinderen. Moedermelk bevat 200+ menselijke melkoligosachariden (HMO's) die alleen de baby-microben voeden. — [[0542 - Leaky Gut Expert This Gut Mistake Leads To Cancer. The Cheap Spice That H]] `1:21:26`
 
 ## Verwant
-[[Loneliness]], [[Immune system]], [[Sleep]], [[Parenting]], [[Infidelity]], [[Meditation]], [[Boundaries]], [[Stress]], [[Mentorship]], [[Miscarriage]], [[Fitness]], [[Honesty]], [[Competition]], [[Self-medication]], [[Timing]]
+[[Loneliness]], [[Immune system]], [[Sleep]], [[Nature]], [[Resilience]], [[Marketing]], [[Breathwork]], [[Miscarriage]], [[Relationships]], [[Recovery]], [[ADHD]], [[Creativity]], [[Childbirth]], [[Spirituality]], [[Running]]

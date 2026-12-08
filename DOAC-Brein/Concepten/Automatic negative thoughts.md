@@ -28,4 +28,4 @@ afleveringen: 2
 - **ANT-vijf-vragen**: Schrijf de negatieve gedachte op en bepaal het type ANT → Is het waar? → Is het absoluut 100% waar? → Hoe voel ik, handel ik en wat is de uitkomst met deze gedachte? → Hoe voel ik, handel ik en wat is de uitkomst zonder deze gedachte? → Draai de gedachte om en toets of dat waar is — [[0437 - The No.1 Brain Doctor This Parenting Mistake Ruins Your Kids Brain!, Alco]] `54:05`
 
 ## Verwant
-[[Brain reserve]], [[Omega-3]], [[Inflammation]], [[Trauma]], [[Vitamin D]], [[ADHD]], [[Dopamine]], [[Alcohol]], [[Happiness]], [[Prefrontal cortex]], [[Sleep]], [[SPECT scan]], [[Screen time]], [[Sauna]], [[Gewoonten]]
+[[ADHD]], [[Dopamine]], [[Brain reserve]], [[Vitamin D]], [[Prefrontal cortex]], [[Omega-3]], [[Inflammation]], [[Trauma]], [[Happiness]], [[SPECT scan]], [[Sleep]], [[Alcohol]], [[Cerebral blood flow]], [[Loneliness]], [[Gender]]

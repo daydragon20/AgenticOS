@@ -18,4 +18,4 @@ afleveringen: 1
 - Verwachting voor 2027: een gediversifieerde S&P 500 levert met geluk 5-8%; de afgelopen jaren waren het 11-14% per jaar. Plan voor ongeveer de helft daarvan door populistische druk op rendementen van kapitaal. ⚠️ — [[0638 - AI Bubble JPMorgan's Michael Cembalest on the Risk of a Market Crash]] `1:47:19`
 
 ## Verwant
-[[Hyperscaler]], [[Kessler effect]], [[Diversification]], [[Means testing]], [[Nvidia]], [[AI capex boom]], [[Cost of capital]], [[Sports betting]], [[PEG ratio]], [[Credit spread]], [[Circular financing]], [[Recession]], [[Price discovery]], [[Entitlement spending]], [[Healthcare stocks]]
+[[Neocloud]], [[AI capex boom]], [[Total factor productivity]], [[Labor market AI impact]], [[Learning]], [[Sports betting]], [[Recession]], [[Hyperscaler]], [[Free cash flow]], [[PEG ratio]], [[Reserve currency]], [[Housing market]], [[Security and resilience investing]], [[Kessler effect]], [[Commodity prices]]

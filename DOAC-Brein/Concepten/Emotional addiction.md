@@ -22,4 +22,4 @@ afleveringen: 1
 - Een verslaving is iets doen waarvan je weet dat het niet goed is. Als je boosheid of verdriet niet kunt stoppen, ben je er volgens Dispenza aan verslaafd; erkennen is het aha-moment. — [[0450 - Dr. Joe Dispenza Secret To Living Without Fear & Anxiety Forever! Your Mi]] `58:53`
 
 ## Verwant
-[[Meditation]], [[Psychedelics]], [[Mystical experience]], [[Metacognition]], [[Autonomic nervous system]], [[Immune system]], [[Survival mode]], [[Oxytocin]], [[Mental rehearsal]], [[Subconscious mind]], [[Quantum field]], [[Trauma]], [[Brain waves]], [[Gamma waves]], [[Neuroplasticity]]
+[[Forgiveness]], [[Homeostasis]], [[Brain waves]], [[Mystical experience]], [[Gamma waves]], [[Survival mode]], [[Spirituality]], [[Identity]], [[Oxytocin]], [[Neuroplasticity]], [[Meditation]], [[Subconscious mind]], [[Epigenetics]], [[Immune system]], [[Trauma]]

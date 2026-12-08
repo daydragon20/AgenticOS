@@ -16,4 +16,4 @@ afleveringen: 1
 - Je kunt geen ketonen maken of vet verbranden zolang insuline hoog is en je glycogeenvoorraad niet leeg is; bij ernstige insulineresistentie kan dat tot 15 dagen op 20 g koolhydraten duren. — [[0531 - Insulin Doctor This Is The First Sign Of Dementia! The Shocking Link Betw]] `17:00`
 
 ## Verwant
-[[Omega-3]], [[Creatine]], [[Motivation]], [[Methylene blue]], [[Inflammation]], [[PCOS]], [[Insulin resistance]], [[GLP-1]], [[Butyrate]], [[Fat adaptation]], [[Ketones]], [[Mitochondria]], [[Vitamin D]], [[Time-restricted eating]], [[Insulin]]
+[[Time-restricted eating]], [[Motivation]], [[Brain fog]], [[Warburg effect]], [[Fat adaptation]], [[Spirituality]], [[Mitochondria]], [[Vitamin D]], [[Intermittent fasting]], [[Omega-3]], [[Butyrate]], [[Creatine]], [[Alzheimer's disease]], [[Inflammation]], [[Ketone]]

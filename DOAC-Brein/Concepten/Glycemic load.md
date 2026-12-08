@@ -17,4 +17,4 @@ afleveringen: 1
 - Glycemische load voorspelt beter dan glycemische index wat een portie met je bloedsuiker doet, omdat het naar de dichtheid van suiker in de portie kijkt. Voorbeeld: watermelon bevat veel water, dus je moet er veel van eten om bij een reep chocolade uit te komen. — [[0581 - Fatty Liver Expert Your Liver Is Filling With Fat Right Now - Dr David Un]] `15:09`
 
 ## Verwant
-[[Habit]], [[Ultra-processed food addiction]], [[Fatty liver]], [[GRIN model]], [[Carbohydrate]], [[Insulin resistance]], [[Metabolic health]], [[Health span]], [[Hyperinsulinemia]], [[Behavior change]], [[Insulin]], [[Cancer prevention]], [[Waist-to-height ratio]], [[Teaspoon of sugar equivalent]], [[Low-carb diet]]
+[[Health span]], [[Supplements]], [[Metabolic health]], [[Habit]], [[Low-carb diet]], [[Carbohydrate]], [[Ultra-processed food addiction]], [[Teaspoon of sugar equivalent]], [[GRIN model]], [[Fatty liver]], [[Type 2 diabetes]], [[Continuous glucose monitor]], [[Insulin]], [[Magnesium]], [[Cancer prevention]]

@@ -16,4 +16,4 @@ afleveringen: 1
 - **Geleidelijke start met ketogeen eten**: Begin niet abrupt; neem 1 tot 2 weken om te verschuiven → Volg een matig-koolhydraatplan om glucose en insuline geleidelijk te verlagen → Vul elektrolyten aan om de zoutbalans te houden → Meet beta-hydroxybutyraat; 0,5 mmol of hoger is ketose → Hou minstens 6 weken dagelijkse ketose vol; week drie is een keerpunt → Pas aan op persoonlijke energiebehoefte en voorkeuren met een team — [[0429 - Keto Diet Specialist What The Keto Diet Is Really Doing To Your Body! Can]] `43:40`
 
 ## Verwant
-[[Insulin resistance]], [[Epilepsy]], [[Metabolic psychiatry]], [[Bipolar disorder]], [[Weight loss]], [[Electrolytes]], [[Neuroinflammation]], [[Food addiction]], [[Dietary fibre]], [[Seed oils]], [[Metabolic flexibility]], [[Oxidative stress]], [[ADHD]], [[Anxiety]], [[Behavior change]]
+[[Food addiction]], [[Electrolytes]], [[Seed oil]], [[Ketone meter]], [[ADHD]], [[Elimination diet]], [[Cortisol]], [[Intermittent fasting]], [[Vegan diet]], [[Weight loss]], [[Oxidative stress]], [[Metabolic flexibility]], [[Anxiety]], [[Continuous glucose monitor]], [[Insulin]]

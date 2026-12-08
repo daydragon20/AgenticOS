@@ -17,4 +17,4 @@ afleveringen: 1
 - De drie principes van goede techniek voor spiergroei: beweging die de doelspier echt belast, consistente uitvoering herhaling na herhaling, en een volledige bewegingsuitslag met de spier in gestrekte positie. — [[0384 - The Muscle Building Expert “Creatine Loading Is a Waste Of Time!”, They’r]] `43:53`
 
 ## Verwant
-[[Periodization]], [[Habit]], [[Needs analysis]], [[Creatine]], [[Motivation]], [[Dominance hierarchy]], [[Self-awareness]], [[Eating disorders]], [[Calories in calories out]], [[Anabolic steroids]], [[Muscle memory]], [[Weight loss]], [[Self-concept]], [[Cognitive function]], [[Potentiation]]
+[[Cognitive function]], [[Motivation]], [[Hypertrophy]], [[Constrained energy hypothesis]], [[Anabolic steroids]], [[Needs analysis]], [[Muscle dysmorphia]], [[Longevity]], [[Progress]], [[Muscle protein synthesis]], [[Weight maintenance]], [[Recovery]], [[Supplements]], [[Diet fatigue]], [[Habit]]

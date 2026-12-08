@@ -18,4 +18,4 @@ afleveringen: 1
 - Stevens type-1-vraag: kun je terug als je het mis hebt? Bij veel grote keuzes wel, dan hoef je jaren niet voor de deur te blijven staan. — [[0495 - Finance Expert The Truth About Buying a House and How Her 652015 Rule Bui]] `2:04:51`
 
 ## Verwant
-[[Compound interest]], [[Hedonic treadmill]], [[Debt repayment]], [[Behavioral finance]], [[Passive income]], [[Joint finances]], [[Index fund]], [[Emergency fund]], [[Target date fund]], [[Credit score]], [[652015 rule]], [[Money mindset]], [[Ostrich effect]], [[Artificial intelligence]], [[Identity]]
+[[Renting vs buying]], [[Tax-advantaged account]], [[Diminishing returns]], [[Peace of mind fund]], [[Money mindset]], [[Opportunity cost]], [[Compound interest]], [[Identity]], [[Behavioral finance]], [[Passive income]], [[Artificial intelligence]], [[Income growth]], [[Ostrich effect]], [[Target date fund]], [[Joint finances]]

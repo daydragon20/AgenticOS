@@ -13,4 +13,4 @@ afleveringen: 1
 - Het 'game of please no' is het kernspel van alle menselijke interactie: de standaardantwoord op elk verzoek is nee, omdat verlangen niets kost en geven wel. Je krijgt ja door waarde te ruilen of door emotie, toon, gebaar en gezichtsuitdrukking te gebruiken; hoe iemand nee zegt, bevat een aanwijzing hoe hij ja zou kunnen zeggen. — [[0379 - The Dating Doctor Start Dating Like It's Your Job!, Dating Apps Are Impac]] `1:07:46`
 
 ## Verwant
-[[Attraction]], [[Status]], [[Crisis of disappointment]], [[Non-transactable goods]], [[Loneliness]], [[Vulnerability]], [[Attachment]], [[Functional analysis]], [[Pickup artistry]], [[Novelty]], [[Rejection]], [[Seduction]], [[Pornography addiction]], [[Compromise]], [[Contrarian thinking]]
+[[Attachment]], [[Forgiveness]], [[Cognitive dissonance]], [[Marketing]], [[Crisis of disappointment]], [[Novelty]], [[Loneliness]], [[Masculinity]], [[Attraction]], [[Functional analysis]], [[Foot-in-the-door]], [[Compromise]], [[Addiction]], [[Acceptance]], [[Artificial intelligence]]

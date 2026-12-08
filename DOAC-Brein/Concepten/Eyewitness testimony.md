@@ -22,4 +22,4 @@ afleveringen: 1
 - Het gesprek benadrukt dat bewijs nu vooral ooggetuigenis van ervaren mensen en geclassificeerd materiaal is. Bartlett zegt dat hij ooggetuigen minder overtuigend vindt (true crime-ervaringen) en meer bewijs wil; Puthoff vindt die houding redelijk zolang het bewijs niet openbaar is. — [[0580 - UFO Roundtable CIA Physicist Proves Aliens Exist]] `52:55`
 
 ## Verwant
-[[Imagination failure]], [[Non-human intelligence]], [[Legacy program]], [[Reverse engineering]], [[Transmedium travel]], [[Disclosure]], [[Quantum entanglement]], [[Fermi paradox]], [[Stargate project]], [[Remote viewing]], [[Whistleblower]], [[Warp drive]], [[General relativity]], [[UAP]], [[Stigma]]
+[[Warp drive]], [[Stigma]], [[Disclosure]], [[Stargate project]], [[Spirituality]], [[Government secrecy]], [[Non-human intelligence]], [[Reverse engineering]], [[UAP]], [[Imagination failure]], [[Consciousness]], [[Legacy program]], [[Fermi paradox]], [[Quantum entanglement]], [[Remote viewing]]

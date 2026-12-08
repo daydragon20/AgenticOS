@@ -108,4 +108,4 @@ afleveringen: 19
 - Als kind wist hij dat hij nooit meer klusjes zou doen zodra hij een dollar verdiende; zijn moeder zorgde dat hij en zijn zus klusjes deden terwijl zij werkte. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `08:44`
 
 ## Verwant
-[[Resilience]], [[Parenting]], [[Grief]], [[Mental health]], [[Authenticity]], [[Creativity]], [[Leadership]], [[Social media]], [[Exercise]], [[Role model]], [[Communication]], [[Ambition]], [[Work-life balance]], [[Happiness]], [[Identity]]
+[[Resilience]], [[Creativity]], [[Parenting]], [[Grief]], [[Mental health]], [[Role model]], [[Authenticity]], [[Imposter syndrome]], [[Relationships]], [[Exercise]], [[Social media]], [[Leadership]], [[Ambition]], [[Communication]], [[Work-life balance]]

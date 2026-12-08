@@ -16,4 +16,4 @@ afleveringen: 1
 - Drop servicing: je site genereert leads voor een lokale dienst (garage, olieverversing) en je geeft het werk aan een lokaal bedrijf door; jij verdient het verschil door betere UX en checkout. — [[0535 - Passive Income Expert How To Make 10k Per Month In 90 Days!]] `1:28:20`
 
 ## Verwant
-[[Ikigai]], [[AI agency]], [[Unfair advantage]], [[Surface area]], [[Business partner]], [[Mirage opportunity]], [[Real estate]], [[Passive income]], [[Vending machine]], [[Product-market fit]], [[Rejection]], [[Founder types]], [[Facebook ads]], [[Copying]], [[Side hustle]]
+[[Vibe coding]], [[Idea validation]], [[Vending machine]], [[Real estate]], [[AI agency]], [[Product-market fit]], [[Unfair advantage]], [[Copying]], [[Passive income]], [[Side hustle]], [[Burn the boats]], [[Trade-offs]], [[Seller financing]], [[Equity]], [[Business partner]]

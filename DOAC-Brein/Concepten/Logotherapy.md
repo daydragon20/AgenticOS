@@ -16,4 +16,4 @@ afleveringen: 1
 - Viktor Frankl: de eerste stap van logotherapie is uitzoomen; hoe meer je uitzoomt hoe meer betekenis je vindt, met de relatie tot God als ultieme uitzoom. Dr. K's eigen mislukte start als student bleek achteraf vormend. — [[0515 - Atheist vs Christian vs Spiritual Thinker The Paperclip Problem That Expo]] `2:30:14`
 
 ## Verwant
-[[Genetic fallacy]], [[The Fall]], [[Prayer]], [[Problem of suffering]], [[Psychedelics]], [[Meditation]], [[Naturalism]], [[Active vs passive challenges]], [[Panpsychism]], [[Purpose]], [[Meaning-making]], [[Gnosis]], [[Alexithymia]], [[Meaning in life]], [[Death denial]]
+[[Social media algorithm]], [[Panpsychism]], [[Karma]], [[Gnosis]], [[Meaning in life]], [[Meditation]], [[Nihilism]], [[Acceptance]], [[Naturalism]], [[Moral intuition]], [[Prayer]], [[Meaning-making]], [[Consciousness]], [[Self-determination theory]], [[Theism]]

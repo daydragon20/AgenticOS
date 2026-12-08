@@ -12,7 +12,7 @@ themas:
   - "[[Spiritualiteit & zingeving]]"
 concepten:
   - "[[Goal setting]]"
-  - "[[Trade-off]]"
+  - "[[Trade-offs]]"
   - "[[Annual review]]"
   - "[[Deferred life hypothesis]]"
   - "[[Unteachable lesson]]"
@@ -51,9 +51,9 @@ Aan het jaareinde is een goed moment om te reflecteren en te kiezen wat je het k
 
 ## Inzichten
 - De vraag wat er eind 2026 gebeurd moet zijn om het jaar een succes te noemen, laat meestal maar een paar dingen overblijven. Dat geeft focus omdat je niet alles kunt veranderen, al kun je gedragsmatig alles worden. `05:43` — [[Goal setting]]
-- Een onrealistisch hoge lat verhoogt je prestatie niet. Net als een buffetbord vergroot je capaciteit niet met wat je erop schept; ga uit van 'ik kan niet meer dan nu'. Om iets op te pakken moet je iets neerleggen. `06:14` — [[Trade-off]], [[Goal setting]]
+- Een onrealistisch hoge lat verhoogt je prestatie niet. Net als een buffetbord vergroot je capaciteit niet met wat je erop schept; ga uit van 'ik kan niet meer dan nu'. Om iets op te pakken moet je iets neerleggen. `06:14` — [[Trade-offs]], [[Goal setting]]
 - Motivatie is een brandstof waar je weinig controle over hebt; ze komt en gaat. Plan daarom niet op enthousiasme maar op iets stijvers. `07:15` — [[Goal setting]]
-- Mensen denken bij doelen aan optellen (meer rennen, sportschool) en niet aan aftrekken. Je hebt maar 24 uur en een eindig energiebudget, dus maak een lijst van toevoegingen en weglatingen die tegen elkaar opwegen. `07:46` — [[Trade-off]]
+- Mensen denken bij doelen aan optellen (meer rennen, sportschool) en niet aan aftrekken. Je hebt maar 24 uur en een eindig energiebudget, dus maak een lijst van toevoegingen en weglatingen die tegen elkaar opwegen. `07:46` — [[Trade-offs]]
 - Jaareinde is geen magisch moment, maar het leven vertraagt dan en je piekert toch al over verleden en toekomst; gestructureerde reflectie vervangt de ongeplande rumination. `03:39` — [[Annual review]]
 - Gewoonten die je bewust na een reviewmoment ontwerpt blijven hangen; die uit een willekeurige juli-impuls meestal niet. Sommige resoluties van tien jaar geleden doet hij nog steeds. `29:36` — [[Annual review]], [[Habit consistency]]
 - De deferred life hypothesis: je geluk gegijzeld houden tot de volgende mijlpaal. Omdat er altijd problemen zullen zijn, kom je nooit aan, dus moet je nu beginnen met leven. `12:25` — [[Deferred life hypothesis]]
@@ -93,9 +93,9 @@ Aan het jaareinde is een goed moment om te reflecteren en te kiezen wat je het k
 - Een volle agenda is een buffer tegen existentiële eenzaamheid: wie altijd nodig is hoeft niet naar zijn stille gedachten te luisteren, die diepe vragen komen pas op in stilte. `1:36:26` — [[Annual review]]
 - De 'lonely chapter': je bent te gegroeid voor je oude vrienden, maar hebt nog geen nieuwe. Verandering zorgt voor wrijving ('maar één biertje'); je spreekt een ander dialect. Het is geen oordeel over wie beter is, maar een realiteit die zich meermaals kan herhalen. `1:41:10` — [[Lonely chapter]]
 - Persoonlijke groei is doortrokken van twijfel en onzekerheid, niet van onwankelbaar geloof zoals in heldenverhalen. Die twijfel hoort erbij; elke persoon die van A naar B kwam ging hier doorheen. `1:44:15` — [[Lonely chapter]], [[Imposter syndrome]]
-- Je omgeving trekt je terug naar het typische (Bezos' brief, Dawkins' lichaamstemperatuur): anders zijn kost voortdurend energie. Een verandering vraagt daarom dat je energie elders bespaart. `1:47:20` — [[Regression to the mean]], [[Trade-off]]
+- Je omgeving trekt je terug naar het typische (Bezos' brief, Dawkins' lichaamstemperatuur): anders zijn kost voortdurend energie. Een verandering vraagt daarom dat je energie elders bespaart. `1:47:20` — [[Regression to the mean]], [[Trade-offs]]
 - Raketmetafoor: bij de lancering is de weerstand het grootst, dus gebruik wat je hebt (chip op je schouder, behoefte aan validatie). Maar die brandstof wordt toxisch als je haar te lang gebruikt; combineer later met zelfliefde. `1:50:26` — [[Self-compassion]]
-- Je kunt in een jaar waarschijnlijk twee grote dingen doen (bijvoorbeeld 9 kilo afvallen en een partner vinden), niet ook nog verhuizen, een bedrijf starten en piano leren. Rangschik en schrap tot een of twee over zijn. `1:51:57` — [[Goal setting]], [[Trade-off]]
+- Je kunt in een jaar waarschijnlijk twee grote dingen doen (bijvoorbeeld 9 kilo afvallen en een partner vinden), niet ook nog verhuizen, een bedrijf starten en piano leren. Rangschik en schrap tot een of twee over zijn. `1:51:57` — [[Goal setting]], [[Trade-offs]]
 - Emotionele stabiliteit in een partner: hoe snel keert iemand na een verstoring (geannuleerde vlucht) terug naar baseline? Het voorspelt relatieresultaten. Aanvullend: consciëntieus, matig aangenaam, matig open (te hoge openheid geeft dwalende ogen). `1:53:30` ⚠️ *betwist* — [[Emotional stability]], [[Big Five personality]]
 - Een relatie moet als een veilige haven voelen, waar iemand van je houdt om wie je bent, niet om wat je doet. `1:55:06` — [[Emotional stability]]
 - Om een relatie te vinden: eerst vraag je je af of je het soort persoon bent dat de gewenste partner zou willen. Zo niet, werk dan aan jezelf (garderobe, fitheid). Daarna ga je naar plekken waar jouw type mensen komt. `1:56:07` — [[Dating]]
@@ -107,8 +107,8 @@ Aan het jaareinde is een goed moment om te reflecteren en te kiezen wat je het k
 - Kleine, 'saaie' overwinningen (een wandeling, vriendelijk zijn, mild zijn voor jezelf) verdienen vreugde. Wachten tot de 'bankstorting' groot genoeg is om blij te zijn is geluk gegijzeld houden. `2:19:35` — [[Self-compassion]]
 
 ## Concreet advies
-- **Beantwoord: wat moet er eind volgend jaar gebeurd zijn om het jaar een succes te noemen?** — Voorkomt overlading; je kunt niet alles doen. **Hoe:** Schrijf de antwoorden op, rangschik ze en schrap tot één of twee grote dingen. Maak er dan stappen van. `05:43` — [[Goal setting]], [[Trade-off]]
-- **Voeg alleen toe wat je ergens anders weghaalt.** — Je hebt een eindig tijd- en energiebudget. **Hoe:** Maak een lijst van toevoegingen en weglatingen die tegen elkaar wegvallen, bijvoorbeeld minder scrollen, minder admin, later opstaan. `08:17` — [[Trade-off]]
+- **Beantwoord: wat moet er eind volgend jaar gebeurd zijn om het jaar een succes te noemen?** — Voorkomt overlading; je kunt niet alles doen. **Hoe:** Schrijf de antwoorden op, rangschik ze en schrap tot één of twee grote dingen. Maak er dan stappen van. `05:43` — [[Goal setting]], [[Trade-offs]]
+- **Voeg alleen toe wat je ergens anders weghaalt.** — Je hebt een eindig tijd- en energiebudget. **Hoe:** Maak een lijst van toevoegingen en weglatingen die tegen elkaar wegvallen, bijvoorbeeld minder scrollen, minder admin, later opstaan. `08:17` — [[Trade-offs]]
 - **Stel jezelf de reflectievraag: hoe zou ik mijn dag besteden om mijn 85-jarige zelf zo ongelukkig mogelijk te maken, en doe ik dat al?** — De overlap is groter dan je denkt. **Hoe:** Schrijf op waar je dat nu al doet (telefoon, isolatie, liegen, grenzen niet bewaken). Vraag ook wat je 85-jarige zelf meer zou willen (lichaam verzorgen). `08:49` — [[Annual review]]
 - **Vraag: als mijn leven een film was, wat zou het publiek mij toeroepen?** — Betrouwbare indicator waar je aandacht heen moet. **Hoe:** Wees eerlijk over het voor de hand liggende (relatie verlaten, baan niet werkt). `09:20` — [[Annual review]]
 - **Doe elk jaar een annual review met een vast format.** — Zonder structuur drijf je rond. **Hoe:** Sjabloon via chriswillx.com/re: wat ging goed en slecht, geleerde lessen, welk systeem leverde het meest op, herinneringen, plan, en vragen als 'wie moet ik worden' en 'welk advies zou ik mijn 12-maanden-geleden-zelf geven'. `30:38` — [[Annual review]]
@@ -247,7 +247,7 @@ Aan het jaareinde is een goed moment om te reflecteren en te kiezen wat je het k
 - The Paradox of Choice - Barry Schwartz
 
 ## Concepten
-[[Goal setting]], [[Trade-off]], [[Annual review]], [[Deferred life hypothesis]], [[Unteachable lesson]], [[Hidden metrics]], [[Region beta paradox]], [[Productivity dysmorphia]], [[Procrastination]], [[Next action]], [[Habit consistency]], [[Postprandial walk]], [[Sleep]], [[Alcohol]], [[Caffeine]], [[Lonely chapter]], [[Regression to the mean]], [[Maximizing vs satisficing]], [[Paradox of choice]], [[Type 1 and type 2 decisions]], [[Emotional stability]], [[Big Five personality]], [[Birth rate]], [[Self-compassion]], [[Agency]], [[Imposter syndrome]], [[Mold toxicity]]
+[[Goal setting]], [[Trade-offs]], [[Annual review]], [[Deferred life hypothesis]], [[Unteachable lesson]], [[Hidden metrics]], [[Region beta paradox]], [[Productivity dysmorphia]], [[Procrastination]], [[Next action]], [[Habit consistency]], [[Postprandial walk]], [[Sleep]], [[Alcohol]], [[Caffeine]], [[Lonely chapter]], [[Regression to the mean]], [[Maximizing vs satisficing]], [[Paradox of choice]], [[Type 1 and type 2 decisions]], [[Emotional stability]], [[Big Five personality]], [[Birth rate]], [[Self-compassion]], [[Agency]], [[Imposter syndrome]], [[Mold toxicity]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Eerst aan jezelf werken]] *(8 afl.)*

@@ -16,4 +16,4 @@ afleveringen: 1
 - Wanneer je verlangens loslaat, word je minder afhankelijk van erkenning; de Bhagavad Gita zegt dat wensen alleen teleurstelling uitnodigen. Ze merkt dat ze niets meer wil na de uitnodiging als Yale-commencementspreker. — [[0149 - How I Taught Millions Of Women The Most Important Skill Girls Who Code Fo]] `1:02:12`
 
 ## Verwant
-[[Career]], [[Boundaries]], [[Childcare]], [[Burn-out]], [[Systemic change]], [[Leadership]], [[Imposter syndrome]], [[Risk taking]], [[Representation]], [[Failure]], [[Storytelling]], [[Hiring]], [[Paid leave]], [[Hustle culture]], [[Intensive parenting]]
+[[Storytelling]], [[Hiring]], [[Paid leave]], [[Boundaries]], [[Hustle culture]], [[Career]], [[Imposter syndrome]], [[Mental health]], [[Burnout]], [[Childcare]], [[Systemic change]], [[Risk taking]], [[Gender gap]], [[Intensive parenting]], [[Leadership]]

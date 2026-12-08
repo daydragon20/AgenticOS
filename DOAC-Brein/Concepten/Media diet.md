@@ -22,4 +22,4 @@ afleveringen: 1
 - **Mediadieet (drie grenzen)**: Tijdslimiet: 20 minuten per dag slecht nieuws met een timer → Geografische limiet: telefoon 10 voet van je werkplek en buiten armbereik; niet op je nachtkastje → Logistieke limiet: stel een digitale grens vast — [[0316 - The Mental Health Doctor “Sitting Is Increasing Your Anxiety!”, Your Phon]] `1:44:05`
 
 ## Verwant
-[[Multitasking]], [[Emotional eating]], [[Therapeutic presence]], [[Stress]], [[Self-efficacy]], [[Parasympathetic nervous system]], [[Delayed stress reaction]], [[Loneliness]], [[Expressive writing]], [[Brain drain]], [[Burnout]], [[Gut-brain axis]], [[Fight or flight]], [[Amygdala]], [[HPA axis]]
+[[Fight or flight]], [[Microbiome]], [[Diaphragmatic breathing]], [[Resilience]], [[Time blocking]], [[Loneliness]], [[Exercise]], [[MOST goal]], [[Prefrontal cortex]], [[Hustle culture]], [[Cortisol]], [[Brain drain]], [[Parasympathetic nervous system]], [[Resilience rule of two]], [[Burnout]]

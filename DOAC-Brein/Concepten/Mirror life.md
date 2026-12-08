@@ -13,4 +13,4 @@ afleveringen: 1
 - Mirror life (organismen met gespiegelde moleculen) zou het immuunsysteem omzeilen en mogelijk binnen jaren tot een decennium te maken zijn; wereldwijde coordinatie is nodig. ⚠️ — [[0538 - Creator of AI We Have 2 Years Before Everything Changes! These Jobs Won't]] `46:39`
 
 ## Verwant
-[[Sycophancy]], [[Precautionary principle]], [[AI alignment]], [[Robotics]], [[Job automation]], [[AI therapy]], [[Public opinion]], [[Cognitive bias]], [[AI regulation]], [[LawZero]], [[CBRN risk]], [[Self-preservation]], [[Liability insurance]], [[Superintelligence]], [[Race dynamics]]
+[[Superintelligence]], [[Race dynamics]], [[Concentration of power]], [[AI regulation]], [[LawZero]], [[CBRN risk]], [[Public opinion]], [[Emotional attachment to AI]], [[AI therapy]], [[Liability insurance]], [[Human connection]], [[Sycophancy]], [[Chain of thought]], [[AI alignment]], [[AI safety]]

@@ -19,4 +19,4 @@ afleveringen: 1
 - **Dagelijkse peak-span-bewegingsroutine**: Doe minimaal 10 minuten per dag krachtige beweging (≥70% max hartslag), eventueel opgeknipt → Voeg 5 uur per week aerobe training met HIIT toe voor hart en VO2 max → Train met weerstand (deadlifts, rows) voor spier en bot → Onderbreek zitten elk uur met een minuut squats of jumping jacks — [[0567 - Are You Aging Faster Than You Think The Peak Span Test You've Never Heard]] `2:18:24`
 
 ## Verwant
-[[Microplastics]], [[Omega-3]], [[Menopause]], [[Multivitamin]], [[Metabolic switch]], [[Creatine]], [[Fluid intelligence]], [[Inflammation]], [[Testosterone]], [[Insulin resistance]], [[Cognitive reserve]], [[Immune system]], [[Health span]], [[Epigenetic aging]], [[Glutamine]]
+[[VO2 max]], [[Fluid intelligence]], [[Supplement quality]], [[Metabolic switching]], [[Health span]], [[Visceral fat]], [[Epigenetic aging]], [[Mitochondria]], [[Vitamin D]], [[Iron]], [[Intermittent fasting]], [[Omega-3]], [[Sedentary behavior]], [[Protein]], [[Creatine]]

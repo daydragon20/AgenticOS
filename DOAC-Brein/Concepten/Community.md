@@ -159,4 +159,4 @@ afleveringen: 33
 - **Vijf F's voor gezondheid (Daniel Plan)**: Faith (geloof/zingeving) → Friends (vrienden en gemeenschap) → Food (echt voedsel) → Fitness (beweging) → Focus (mindset en doel) → Doe het in een kleine wekelijkse groep met een curriculum — [[0341 - The Longevity Expert The Truth About Ozempic, The Magic Weight Loss Drug]] `58:20`
 
 ## Verwant
-[[Loneliness]], [[Leadership]], [[Work-life balance]], [[Purpose]], [[Parenting]], [[Entrepreneurship]], [[Grief]], [[Social media]], [[Resilience]], [[Creativity]], [[Innovation]], [[Company culture]], [[Gratitude]], [[Product-market fit]], [[Communication]]
+[[Loneliness]], [[Leadership]], [[Work-life balance]], [[Purpose]], [[Parenting]], [[Entrepreneurship]], [[Grief]], [[Social media]], [[Resilience]], [[Creativity]], [[Relationships]], [[Innovation]], [[Gratitude]], [[Company culture]], [[Product-market fit]]

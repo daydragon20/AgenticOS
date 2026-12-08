@@ -20,4 +20,4 @@ afleveringen: 2
 - Het brein gebruikt niet het cholesterol uit het bloed maar maakt zelf cholesterol; zorg dat een lage LDL de hersenen dus niet schaadt is volgens Sinclair onbewezen. ⚠️ — [[0565 - Can You Really Reverse Aging The 8-Week Test That Made Cells 75% Younger]] `1:35:13`
 
 ## Verwant
-[[Exercise]], [[Mediterranean diet]], [[Meditation]], [[Stress]], [[Saturated fat]], [[Added sugar]], [[Informed consent]], [[Loneliness]], [[Social connection]], [[Insulin resistance]], [[Myocarditis]], [[Absolute risk reduction]], [[Fasting]], [[Statin]], [[Chronic inflammation]]
+[[Exercise]], [[Breathwork]], [[Loneliness]], [[Social connection]], [[Myocardial infarction]], [[Meditation]], [[Relative risk reduction]], [[Chronic inflammation]], [[Metabolic syndrome]], [[Added sugar]], [[Conflict of interest]], [[Mediterranean diet]], [[Fasting]], [[Pharmaceutical industry]], [[Cholesterol]]

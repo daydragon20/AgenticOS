@@ -21,4 +21,4 @@ afleveringen: 1
 - **Habit shaping (halve marathon)**: Dag 1: hardloopschoenen aan → Dag 2: naar buiten lopen → Dag 3: rondje om het blok → Bouw geleidelijk op — [[0536 - Discipline Expert The Habit That Will Make Or Break Your Entire 2026! Jam]] `16:29`
 
 ## Verwant
-[[Compound interest]], [[Habit]], [[Consistency]], [[Motivation]], [[Friction]], [[Habit stacking]], [[Four burners theory]], [[Two-minute rule]], [[Confidence]], [[Relationships]], [[Habit loop]], [[Habit tracking]], [[Comparison]], [[Social norms]], [[Hats, haircuts and tattoos]]
+[[Motivation]], [[Comparison]], [[Reflection and review]], [[Hats, haircuts and tattoos]], [[Resilience]], [[Cognitive dissonance]], [[Identity-based habits]], [[Progress]], [[Habit scorecard]], [[Relationships]], [[Habit]], [[Energy management]], [[Compound interest]], [[Confidence]], [[Friction]]

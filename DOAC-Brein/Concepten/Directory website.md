@@ -16,4 +16,4 @@ afleveringen: 1
 - Directory-websites in niches waar Google Maps het niet doet, worden kopieerbaar gebouwd met Replit of Lovable; sommige verdienen 0, andere duizenden per maand; permissionless marketing: pas als je verkeer ziet, vraag je de bedrijven om prioriteitsplaatsing te betalen. — [[0535 - Passive Income Expert How To Make 10k Per Month In 90 Days!]] `1:31:28`
 
 ## Verwant
-[[Ikigai]], [[AI agency]], [[Unfair advantage]], [[Surface area]], [[Business partner]], [[Mirage opportunity]], [[Real estate]], [[Passive income]], [[Vending machine]], [[Product-market fit]], [[Rejection]], [[Founder types]], [[Facebook ads]], [[Drop servicing]], [[Copying]]
+[[Vibe coding]], [[Idea validation]], [[Vending machine]], [[Real estate]], [[AI agency]], [[Product-market fit]], [[Drop servicing]], [[Unfair advantage]], [[Copying]], [[Passive income]], [[Side hustle]], [[Burn the boats]], [[Trade-offs]], [[Seller financing]], [[Equity]]

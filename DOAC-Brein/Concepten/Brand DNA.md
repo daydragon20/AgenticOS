@@ -19,4 +19,4 @@ afleveringen: 1
 - Het belangrijkste principe is het merk-DNA vasthouden en niet met trends mee te gaan; 247 lijkt op Represent maar is actief. Het DNA komt uit persoonlijke smaak en producten die je zelf mist. — [[0336 - George Heaton (Represent Founder) From My Garden Shed To $100m Business E]] `1:21:03`
 
 ## Verwant
-[[Discipline]], [[Mission]], [[Motivation]], [[Attachment style]], [[75 Hard]], [[Loneliness]], [[Rock bottom]], [[Burnout]], [[Work-life balance]], [[Self-reinvention]], [[Mentor]], [[Anxiety]], [[Passion project]], [[Scarcity & drops]], [[Founder-led CEO transition]]
+[[Motivation]], [[Rock bottom]], [[Scarcity & drops]], [[Hiring]], [[Environment]], [[Work-life balance]], [[Quality]], [[Community]], [[Mission]], [[Habit]], [[Loneliness]], [[75 Hard]], [[Attachment style]], [[Trademark]], [[Imitation]]

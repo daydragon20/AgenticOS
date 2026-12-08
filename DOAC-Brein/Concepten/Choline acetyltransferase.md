@@ -13,4 +13,4 @@ afleveringen: 1
 - Mechanisme: D bindt de vitamine D-receptor in de celkern, het DNA drukt choline acetyltransferase uit, dat acetylcholine maakt. ⚠️ — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]] `39:24`
 
 ## Verwant
-[[REM sleep]], [[Coenzyme A]], [[Autonomic nervous system]], [[Pantothenic acid]], [[Nicotine]], [[Sleep apnea]], [[Probiotic]], [[Narcolepsy]], [[Chronotype]], [[Headache]], [[Infrared light]], [[Vitamin D]], [[Sunlight exposure]], [[Deep sleep]], [[Vitamin B12]]
+[[Coenzyme A]], [[Narcolepsy]], [[Vitamin B12]], [[Deep sleep]], [[Chronotype]], [[Supplements]], [[Nicotine]], [[Headache]], [[Vitamin D]], [[Vitamin B complex]], [[Fermented food]], [[Acetylcholine]], [[Sunlight exposure]], [[REM sleep]], [[Autonomic nervous system]]

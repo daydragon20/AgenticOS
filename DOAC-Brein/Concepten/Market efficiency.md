@@ -13,4 +13,4 @@ afleveringen: 1
 - Aandelenkoersen zijn psychologie, niet een rationele som van toekomstige winsten: stijgende koersen trekken kopers aan (momentum) en bubbels voeden zichzelf. — [[0592 - Billionaire's WARNING I'm SELLING. The Crash Is Already Here!]] `28:09`
 
 ## Verwant
-[[Microplastics]], [[Cryptocurrency]], [[AI alignment]], [[Diversification]], [[Bond]], [[Real estate]], [[Extrapolation]], [[Career risk]], [[Asset bubble]], [[Value investing]], [[Economic inequality]], [[Social media]], [[Artificial intelligence]], [[Social contract]], [[Fertility]]
+[[Pesticide]], [[Resilience]], [[Economic inequality]], [[Extrapolation]], [[Real estate]], [[Career risk]], [[Sperm count]], [[Value investing]], [[Cryptocurrency]], [[Artificial intelligence]], [[Fertility]], [[Bond]], [[Diversification]], [[Birth rate]], [[Social media]]

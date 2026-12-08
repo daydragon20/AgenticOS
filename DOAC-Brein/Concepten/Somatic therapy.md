@@ -32,4 +32,4 @@ afleveringen: 2
 - **Rouwverwerking in lagen**: Niveau 1: voel emoties, praattherapie of vrienden, plus lichaamstherapie → Niveau 2: tijd in de natuur en een creatieve uitlaatklep (maken of beschouwen) → Niveau 3: open staan voor tekenen zoals een witte veer of een vogel die iets voor je betekent — [[0502 - Neuroscience Expert Dr. Tara Swart on Evidence We Can Communicate After D]] `50:09`
 
 ## Verwant
-[[Trauma]], [[Parenting]], [[Body awareness]], [[Neurofeedback]], [[Synchrony]], [[Trigger]], [[Loneliness]], [[Relational trauma]], [[Cognitive behavioral therapy]], [[Attachment]], [[EMDR]], [[Medication]], [[Amygdala]], [[Mirror neuron]], [[ADHD]]
+[[Creativity]], [[Trauma]], [[Attachment]], [[Insula]], [[Trigger]], [[Community]], [[ADHD]], [[Dopamine]], [[Loneliness]], [[Strength training]], [[EMDR]], [[Relational trauma]], [[Yoga]], [[Medication]], [[Neurofeedback]]

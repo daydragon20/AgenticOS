@@ -15,4 +15,4 @@ afleveringen: 1
 - Bij hartziekte vormt zich plaque in de kransslagaders uit immuuncellen en cholesterol; door scheuring ontstaat een stolsel dat de bloedtoevoer afsluit. Hartspiercellen sterven na minuten tot een kwartier tot twintig minuten zonder zuurstof en worden littekenweefsel. — [[0370 - The Doctor That Got Banned For Speaking Out “We've Been Lied To About Med]] `1:12:00`
 
 ## Verwant
-[[Mediterranean diet]], [[Meditation]], [[Stress]], [[Saturated fat]], [[Added sugar]], [[Informed consent]], [[Loneliness]], [[Social connection]], [[Insulin resistance]], [[Myocarditis]], [[Absolute risk reduction]], [[Fasting]], [[Statin]], [[Chronic inflammation]], [[Cholesterol]]
+[[Breathwork]], [[Loneliness]], [[Social connection]], [[Exercise]], [[Meditation]], [[Relative risk reduction]], [[Chronic inflammation]], [[Metabolic syndrome]], [[Added sugar]], [[Conflict of interest]], [[Mediterranean diet]], [[Fasting]], [[Pharmaceutical industry]], [[LDL cholesterol]], [[Cholesterol]]

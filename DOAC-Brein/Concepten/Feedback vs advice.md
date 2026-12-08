@@ -16,4 +16,4 @@ afleveringen: 1
 - Als je om feedback vraagt krijg je cheerleaders (die je niet vertrouwt) en critici (die je slechtste zelf aanvallen); wie om advies vraagt, krijgt toekomstgerichte, specifieke en uitvoerbare tips. — [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]] `1:21:55`
 
 ## Verwant
-[[Execution]], [[Givers and takers]], [[Risk taking]], [[Learned industriousness]], [[Tempered radical]], [[Birth order]], [[Idea promotion]], [[Originality]], [[Team culture]], [[Growth mindset]], [[Brainwriting]], [[Delayed gratification]], [[Psychological safety]], [[Impostor syndrome]], [[Perfectionism]]
+[[Resilience]], [[Regret]], [[Disagreeable giver]], [[Challenge network]], [[Growth mindset]], [[Psychological safety]], [[Originality]], [[Execution]], [[Brainwriting]], [[Team culture]], [[Givers and takers]], [[Procrastination]], [[Scientific thinking]], [[Imposter syndrome]], [[Cognitive entrenchment]]

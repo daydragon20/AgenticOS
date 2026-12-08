@@ -28,4 +28,4 @@ afleveringen: 3
 - De recruitmentcyclus gaat van spotten en richten naar ontwikkelen, werven en runnen. Bij een belangrijke bron tikt een klok, want meewerken is corrosief voor iemands karakter. — [[0409 - Mike Baker (Ex-CIA Spy) China Is Preparing & We're Not Paying Attention!]] `06:21`
 
 ## Verwant
-[[Pitching]], [[Personal brand]], [[Business acquisition]], [[Vitality]], [[Social shedding]], [[Product-market fit]], [[Work-life balance]], [[Waiting list]], [[Asking]], [[Demand generation]], [[Team building]], [[Deal structuring]], [[Revenue per employee]], [[Fail fast]], [[Artificial intelligence]]
+[[Fail fast]], [[Environment]], [[Work-life balance]], [[Pitching]], [[Team building]], [[Product-market fit]], [[Artificial intelligence]], [[Demand generation]], [[Vitality]], [[Personal brand]], [[With or without you energy]], [[Social shedding]], [[Ego]], [[Vendor financing]], [[S&P 500 index]]

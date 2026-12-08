@@ -29,4 +29,4 @@ afleveringen: 5
 - Bumble wil mensen eerst van zichzelf leren houden voor ze een partner zoeken; Sinek stemt in dat zelfliefde vaak ontbreekt, maar het meeste is algemene kennis die we niet doen omdat 'goed' moeite kost. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `1:03:44`
 
 ## Verwant
-[[Meditation]], [[Purpose]], [[Relationship]], [[Friendship]], [[Self-awareness]], [[Work-life balance]], [[Disruption]], [[Authenticity]], [[Anxiety]], [[Empathy]], [[Identity]], [[Happiness]], [[Grief]], [[Gratitude]], [[Sacrifice]]
+[[Relationships]], [[Meditation]], [[Purpose]], [[Friendship]], [[Work-life balance]], [[Self-awareness]], [[Disruption]], [[Identity]], [[Anxiety]], [[Empathy]], [[Authenticity]], [[Gratitude]], [[Happiness]], [[Sacrifice]], [[Grief]]

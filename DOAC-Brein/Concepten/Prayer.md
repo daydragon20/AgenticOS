@@ -39,4 +39,4 @@ afleveringen: 5
 - **Gebed van Greg Koukl**: Zeg: 'God, als je echt bent zoals mijn broer de christen uitlegde, wil ik het weten; laat jezelf aan mij zien.' — [[0515 - Atheist vs Christian vs Spiritual Thinker The Paperclip Problem That Expo]] `3:09:05`
 
 ## Verwant
-[[Gratitude]], [[Meditation]], [[Ego]], [[Connection]], [[Faith]], [[Purpose]], [[Consciousness]], [[Mental health stigma]], [[Meaning]], [[Introversion]], [[Journaling]], [[Working mother]], [[Social comparison]], [[Gender bias]], [[Workaholism]]
+[[Gratitude]], [[Meditation]], [[Imposter syndrome]], [[Ego]], [[Connection]], [[Faith]], [[Consciousness]], [[Purpose]], [[Social comparison]], [[Workaholism]], [[Panic attack]], [[Law of attraction]], [[Working mother]], [[Journaling]], [[Introversion]]

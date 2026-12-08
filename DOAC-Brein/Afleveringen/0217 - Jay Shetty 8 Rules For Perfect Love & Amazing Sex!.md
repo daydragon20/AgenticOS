@@ -54,16 +54,16 @@ Jay Shetty legt uit dat liefdesrelaties pas gezond worden als je eerst je eigen 
 - Zijn leraar zei: je kunt niet inschenken uit een lege fles voor anderen. Geld, vaardigheden, netwerk en reputatie vullen je fles en maken meer impact mogelijk. `37:28` — [[Self-sacrifice]]
 - Wie denkt immuun te zijn voor illusie (Maya) of het donkere in zichzelf, zit er middenin; net zoals wie zegt nederig te zijn, zit in ego. Je hebt een dagelijkse strijd tegen vergelijking, jaloezie en ego. `40:15` — [[Ego]], [[Self-reflection]]
 - De metafoor van het zaad en het onkruid: onkruid ziet eruit als de plant en groeit mee; dagelijks wieden (meditatie, reflectie) is nodig, soms moet je met veel kracht wortelen verwijderen. `43:02` — [[Ego]], [[Self-reflection]]
-- Het onkruid dat Shetty het meest bewaakt is het geloof dat jouw manier van leven en jouw prioriteiten voor iedereen gelden; in een relatie leidt dat ertoe dat je denkt dat jij meer bereikt dan je partner, terwijl jullie gewoon andere waarden hebben. `44:43` — [[Ego]], [[Relaties]]
-- Een goede partner dicteert het tempo van de ander niet, net zoals een coach of goeroe niet bepaalt hoe snel de leerling gaat. Een gesprek over doelen moet een uitnodiging zijn, geen druk of vergelijking. `47:54` — [[Coaching]], [[Relaties]]
+- Het onkruid dat Shetty het meest bewaakt is het geloof dat jouw manier van leven en jouw prioriteiten voor iedereen gelden; in een relatie leidt dat ertoe dat je denkt dat jij meer bereikt dan je partner, terwijl jullie gewoon andere waarden hebben. `44:43` — [[Ego]], [[Relatie]]
+- Een goede partner dicteert het tempo van de ander niet, net zoals een coach of goeroe niet bepaalt hoe snel de leerling gaat. Een gesprek over doelen moet een uitnodiging zijn, geen druk of vergelijking. `47:54` — [[Coaching]], [[Relatie]]
 - Voorbeeld stellen inspireert meer dan woorden: partners veranderen door te zien hoe jij leeft, niet door te worden gecorrigeerd. Zijn vrouw leerde hem sporten en gezonder eten zonder hem aan te vallen. `49:37` — [[Coaching]], [[Role model]]
 - Als je partner niet meer aantrekkelijk lijkt, ligt de oorzaak meestal niet in uiterlijk maar in waarden, keuzes en afwezigheid van groei en openheid; zoek eerst de wortel en niet de bladeren. `58:40` — [[Empathy]], [[Intimacy]]
 - Bij pornogebruik van een partner is het probleem vaak gebrek aan transparantie en emotionele verbinding, niet de porn zelf; reageer op de wortel. `59:43` — [[Pornography]], [[Empathy]]
-- Mensen veranderen niet voor een ander maar voor zichzelf; wie probeert zijn partner te veranderen, houdt van diens potentieel in plaats van van de persoon zelf. `1:03:02` — [[Fixer and project roles]], [[Relaties]]
-- Relaties zijn meer leren respecteren van elkaars waarden dan de ander dezelfde waarden laten kiezen; forceren (bijvoorbeeld je partner een boek laten lezen) werkt averechts, zoals mensen atheïst worden omdat religie hen teleurstelde. `1:04:10` — [[Relaties]], [[Boundaries]]
+- Mensen veranderen niet voor een ander maar voor zichzelf; wie probeert zijn partner te veranderen, houdt van diens potentieel in plaats van van de persoon zelf. `1:03:02` — [[Fixer and project roles]], [[Relatie]]
+- Relaties zijn meer leren respecteren van elkaars waarden dan de ander dezelfde waarden laten kiezen; forceren (bijvoorbeeld je partner een boek laten lezen) werkt averechts, zoals mensen atheïst worden omdat religie hen teleurstelde. `1:04:10` — [[Relatie]], [[Boundaries]]
 - Mensen spelen drie rollen: fixer, project of de gezonde supporter/gelijke partner. Het diepste wat je partner kan vragen is: waar wil je naartoe en wil je mijn hulp? `1:05:14` — [[Fixer and project roles]]
-- Een relatie bestaat uit drie vragen: vind je de persoonlijkheid leuk (wil je 200 uur met hem doorbrengen?), respecteer je zijn waarden (zichtbaar in hoe hij tijd en geld besteedt) en wil je helpen zijn doelen te halen? `1:08:25` — [[Relaties]], [[Intimacy]]
-- Volgens een niet bij naam genoemde studie heb je 40 uur samen nodig voor een kennis, 100 uur voor een vriend en 200 uur voor een goede vriend. `1:08:25` ⚠️ *betwist* — [[Relaties]]
+- Een relatie bestaat uit drie vragen: vind je de persoonlijkheid leuk (wil je 200 uur met hem doorbrengen?), respecteer je zijn waarden (zichtbaar in hoe hij tijd en geld besteedt) en wil je helpen zijn doelen te halen? `1:08:25` — [[Relatie]], [[Intimacy]]
+- Volgens een niet bij naam genoemde studie heb je 40 uur samen nodig voor een kennis, 100 uur voor een vriend en 200 uur voor een goede vriend. `1:08:25` ⚠️ *betwist* — [[Relatie]]
 - Afstand kan gezond zijn als hij bewust is gepland: afspreken hoe je contact houdt en hoe je weer samenkomt. Zes maanden gescheiden in de Shetty's ervaring koste zes maanden om de band te herstellen. `1:11:11` — [[Long-distance relationship]]
 - Veel stellen doen alleen tv kijken samen; dat is de laagste vorm van intimiteit en laat een relatie langzaam afbrokkelen. `1:17:08` — [[Pyramid of intimacy]], [[Intimacy]]
 - Samen iets nieuws doen waar geen van beiden expert in is (escape room, surfen, wakeboarden, pottenbakken) schept kwetsbaarheid zonder een zwaar gesprek, en voorkomt de rol van expert en leerling. `1:17:44` — [[Vulnerability]], [[Pyramid of intimacy]]
@@ -84,7 +84,7 @@ Jay Shetty legt uit dat liefdesrelaties pas gezond worden als je eerst je eigen 
 - Stress en lage zelfwaardering maken het moeilijk om bevrediging uit te stellen; Steven noemt de marshmallowtest als voorbeeld dat een dopaminehit bij stress aantrekkelijk is. `1:37:10` — [[Delayed gratification]], [[Dopamine]]
 - Celibaat is volgens Shetty niet onderdrukking maar herbruik van energie (brahmacharya): de tijd, het geld en de aandacht die je steekt in het achtervolgen van iemand kun je creatief inzetten. `1:57:25` — [[Celibacy]]
 - Studies tonen volgens Shetty dat we geen goede beslissingen nemen na seks en dat seks gevoelens voor een partner herprogrammeert; daarom kan het helpen in nieuwe relaties de seks uit te stellen. `1:57:25` ⚠️ *betwist* — [[Celibacy]], [[Delayed gratification]]
-- Zijn vroege ontmoeting met monniken op zijn achttiende, die grenzeloze compassie en nederigheid belichaamden, is de reden waarom hij gelooft in menselijke goedheid. `2:00:12` — [[Role model]], [[Spiritualiteit]]
+- Zijn vroege ontmoeting met monniken op zijn achttiende, die grenzeloze compassie en nederigheid belichaamden, is de reden waarom hij gelooft in menselijke goedheid. `2:00:12` — [[Role model]], [[Spirituality]]
 
 ## Concreet advies
 - **Voer een regelmatige check-in met je partner: vraag of de relatie gaat waar jullie het willen en wat er goed gaat.** — Het opent het gesprek zonder beschuldiging en laat zien waar iemand staat. **Hoe:** Vraag eerst: gaat deze relatie de richting op die je wilde? Als ja: wat gaat goed? Als nee: wat heb je nodig en wat wil je doen? Vraag dan toestemming om zelf jouw kant te delen. `57:06` — [[Intimacy]], [[Empathy]]
@@ -131,7 +131,7 @@ Jay Shetty legt uit dat liefdesrelaties pas gezond worden als je eerst je eigen 
 1. Vind je de persoonlijkheid leuk (wil je 200 uur met hem?)
 2. Respecteer je zijn waarden (hoe besteedt hij tijd en geld)
 3. Wil je hem helpen zijn doelen te halen?
-[[Relaties]], [[Dharma]]
+[[Relatie]], [[Dharma]]
 ### Bewuste afstand `1:13:20`
 1. Zet reizen en afwezigheid in de gezamenlijke agenda
 2. Spreek af hoe je contact houdt

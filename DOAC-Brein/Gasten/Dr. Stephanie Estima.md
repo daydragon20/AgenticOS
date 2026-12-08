@@ -9,4 +9,4 @@ Canadese chiropractor met 20 jaar praktijk (tienduizenden patiënten), opleiding
 - [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] — De gast wil vrouwen weghalen bij 'kleiner worden' als doel en richting 'winnen' sturen: spier, botdichtheid en kracht van pezen/banden
 
 ## Belangrijkste concepten
-[[Strength training]], [[Progressive overload]], [[Muscle mass]], [[Bone density]], [[Caloric deficit]], [[Carbohydrates]], [[Low-carb diet]], [[Intermittent fasting]], [[Menstrual cycle]], [[Thyroid]], [[Protein]], [[Muscle protein synthesis]], [[Ketones]], [[Magnesium]], [[Omega-3]]
+[[Strength training]], [[Progressive overload]], [[Muscle mass]], [[Bone density]], [[Calorie deficit]], [[Carbohydrate]], [[Low-carb diet]], [[Intermittent fasting]], [[Menstrual cycle]], [[Thyroid]], [[Protein]], [[Muscle protein synthesis]], [[Ketone]], [[Magnesium]], [[Omega-3]]

@@ -17,4 +17,4 @@ afleveringen: 1
 - De meeste natuurkundigen kennen volgens hem de juridische kaders niet (restricted data, de Atomic Energy Acts, deemed exports); wie erover praat wordt een complotdenker genoemd. ⚠️ — [[0493 - Eric Weinstein (Ex-Harvard Physicist) The Collapse Has Already Started! J]] `01:50:05`
 
 ## Verwant
-[[Covert influence operation]], [[Career]], [[Epstein]], [[Elon Musk]], [[Optimization]], [[Hybrid warfare]], [[Meaning in life]], [[Lagrangian]], [[Creativiteit]], [[Space colonisation]], [[Artificial intelligence]], [[AI complementarity]], [[Extra dimensions]], [[Negotiation]], [[Large language model]]
+[[Optimization]], [[Meaning in life]], [[Creativity]], [[Physics]], [[Covert influence operation]], [[Career]], [[Hybrid warfare]], [[Family]], [[Artificial intelligence]], [[Space colonisation]], [[Lagrangian]], [[AI complementarity]], [[Legacy]], [[Proximate versus ultimate]], [[Peer review]]

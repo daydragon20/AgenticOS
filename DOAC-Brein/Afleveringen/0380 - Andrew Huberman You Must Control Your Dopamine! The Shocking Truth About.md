@@ -10,7 +10,7 @@ themas:
   - "[[Geluk & welzijn]]"
 concepten:
   - "[[Dopamine]]"
-  - "[[Catecholamines]]"
+  - "[[Catecholamine]]"
   - "[[Dopamine trough]]"
   - "[[Neuroplasticity]]"
   - "[[Non-sleep deep rest]]"
@@ -54,9 +54,9 @@ Huberman legt uit hoe dopamine en de andere catecholamines (epinefrine, norepine
 - Dopamine is als een golfslagbad: een reservoir dat je kunt uitputten. Een grote piek (cocaine, amfetamine, extreem werken, stimulantia) wordt gevolgd door een dal onder de basislijn waar hetzelfde minder voldoening geeft; hoe hoger de piek, hoe langer het dal. `1:13:12` — [[Dopamine]], [[Dopamine trough]]
 - Wie in het dal zit, probeert vaak de dopamineschakeling opnieuw te activeren, wat hem dieper en langer in het dal drijft. Een periode van wachten en onthouding laat hem terugkeren naar de basislijn. `1:17:49` — [[Dopamine trough]], [[Abstinence]]
 - Bijna alle verslavingen en dwangmatig gedrag zijn te genezen met een periode van abstinentie van ongeveer 30 tot 60 dagen, ook al lijkt dat een nachtmerrie voor wie het gedrag wil. `1:18:21` ⚠️ *betwist* — [[Addiction]], [[Abstinence]]
-- Dopamine gaat vooral over de motivatie om beloning te zoeken, niet over plezier; hetzelfde drietal (dopamine, epinefrine, norepinefrine) is al honderdduizenden jaren de valuta voor het najagen van voedsel, partners, onderdak en technologie. `1:10:01` — [[Dopamine]], [[Catecholamines]]
+- Dopamine gaat vooral over de motivatie om beloning te zoeken, niet over plezier; hetzelfde drietal (dopamine, epinefrine, norepinefrine) is al honderdduizenden jaren de valuta voor het najagen van voedsel, partners, onderdak en technologie. `1:10:01` — [[Dopamine]], [[Catecholamine]]
 - Stress is niet alleen slecht: het verscherpt leren, geeft energie en stimuleert het immuunsysteem op korte termijn. Je wordt vooral ziek wanneer je na lang hard werken stopt, omdat het immuunsysteem dan ontspant. `1:21:29` ⚠️ *betwist* — [[Stress]], [[Allostasis]]
-- Neuroplasticiteit bestaat levenslang: tot ongeveer 25 jaar vormt passieve ervaring het brein, daarna is een duidelijke neurochemische verschuiving nodig. Je moet alert zijn en focussen (catecholamines), en vervolgens slapen en rusten, want tijdens slaap en rust vindt de herbedrading plaats. `44:05` — [[Neuroplasticity]], [[Catecholamines]]
+- Neuroplasticiteit bestaat levenslang: tot ongeveer 25 jaar vormt passieve ervaring het brein, daarna is een duidelijke neurochemische verschuiving nodig. Je moet alert zijn en focussen (catecholamines), en vervolgens slapen en rusten, want tijdens slaap en rust vindt de herbedrading plaats. `44:05` — [[Neuroplasticity]], [[Catecholamine]]
 - Het brein verandert niet zomaar bij alles wat je meemaakt; het verandert alleen als het moet. Angst is een sterkere prikkel dan interesse, maar liefde, opwinding en waardering zijn ook sterke prikkels. Eenmalig leren (een plek met iets vreselijks associeren) kan door therapie van de emotionele lading worden ontdaan. `47:14` — [[Neuroplasticity]]
 - Je kunt een oude hond nieuwe kunstjes leren: studies van het Salk Institute vonden nieuwe neuronen in de hersenen van overleden 80- en 90-jarigen. Het meeste leren is echter herordening van verbindingen, niet nieuwe neuronen. `49:49` ⚠️ *betwist* — [[Neuroplasticity]]
 - Verhalen organiseren onze kennis, en een gewoonte verandert door het bestaande verhaal te ontmantelen met vragen en tegenverhalen (Byron Katie-achtig). Je gaat jezelf niet voorliegen; je onderbreekt de vlotheid van het verhaal en daarmee het gedrag. `54:58` — [[Habit formation]]
@@ -68,10 +68,10 @@ Huberman legt uit hoe dopamine en de andere catecholamines (epinefrine, norepine
 - Competitie verhoogt energie en uitkomsten (sport, markten), maar verleidt je af te wijken van je eigen visie; creatief werk gedijt vooral op pure liefde voor het vak. Bedrijven worden destructief als ze hun missie volgen op basis van wat concurrenten doen. `1:07:24` — [[Creativity]], [[Competition]]
 - Een studie liet zien dat NSDR de baseline-dopamine in de basale ganglia met ongeveer 60 procent verhoogt. Rust bouwt de capaciteit op om vooruit te gaan. `1:11:39` — [[Non-sleep deep rest]], [[Dopamine]]
 - Burn-out is te lang 'forward center of mass' zijn en je dopamine-circuits misbruiken; het reservoir is niet oneindig. Mensen in tech en finance die jarenlang stimulantia en werk stapelen, hebben tijd nodig om terug te komen naar de basislijn. `1:12:42` — [[Dopamine]], [[Burnout]]
-- Een pre-workout, espresso en muziek zijn prima, maar elke dag stapelen leidt ertoe dat je 's middags uitgeput bent en niet meer kunt denken: dopamine en adrenaline storten onder de basislijn. `1:15:15` — [[Dopamine trough]], [[Catecholamines]]
+- Een pre-workout, espresso en muziek zijn prima, maar elke dag stapelen leidt ertoe dat je 's middags uitgeput bent en niet meer kunt denken: dopamine en adrenaline storten onder de basislijn. `1:15:15` — [[Dopamine trough]], [[Catecholamine]]
 - Een continue glucosemeter had hetzelfde patroon: veel suiker geeft een piek en een dal onder de basislijn. Huberman noemt dit de perfecte analogie en wijst erop dat de menselijke fysiologie eerder op allostase dan op homeostase is gericht. `1:20:27` — [[Dopamine trough]], [[Allostasis]]
 - Beheers de overgangen tussen toestanden (forward center of mass, flat-footed, back on your heels): vlot kunnen afschakelen naar slaap en weer aanschakelen zonder overmatige cafeine, harde muziek of schokkende berichten is de sleutel voor een lang leven en lange carriere. `1:22:01` — [[Forward center of mass]], [[Sleep]]
-- Koude douches en ijsbaden verhogen metabolisme waarschijnlijk niet veel, maar geven een duidelijke, langdurige piek van adrenaline, dopamine en norepinefrine; dat is hun waarde: een toestandsverandering die je alerter en gemotiveerd maakt. `1:24:39` ⚠️ *betwist* — [[Cold exposure]], [[Catecholamines]]
+- Koude douches en ijsbaden verhogen metabolisme waarschijnlijk niet veel, maar geven een duidelijke, langdurige piek van adrenaline, dopamine en norepinefrine; dat is hun waarde: een toestandsverandering die je alerter en gemotiveerd maakt. `1:24:39` ⚠️ *betwist* — [[Cold exposure]], [[Catecholamine]]
 - Meer is niet beter: neem de minimaal effectieve dosis. Een vriend die 30 minuten naakt in een ijsbad zat, werd ziek en voelde zich laag. `1:25:42` — [[Cold exposure]]
 - Huberman vertrouwt ook op zijn eigen ervaring: 16 tot 20 sets per week per spiergroep putten hem uit, twee of drie zware sets per oefening werken beter voor hem; mensen verschillen (hij noemt dierenrassen als analogie: bulldog versus pitbull). `1:26:13` ⚠️ *betwist* — [[Exercise]]
 - Mensen hebben een 'groef' van energie die je ongeveer 4 tot 5 jaar in kaart kunt brengen; je kunt er 15 tot 20 procent van afwijken, extremer leidt tot problemen. Huberman kan 12 uur per dag werken, vijf of zes dagen per week, met een vrije zondag. `1:39:10` — [[Burnout]], [[Productivity]]
@@ -290,7 +290,7 @@ Huberman legt uit hoe dopamine en de andere catecholamines (epinefrine, norepine
 - Awakenings - Oliver Sacks
 
 ## Concepten
-[[Dopamine]], [[Catecholamines]], [[Dopamine trough]], [[Neuroplasticity]], [[Non-sleep deep rest]], [[Yoga nidra]], [[Forward center of mass]], [[Circadian rhythm]], [[Morning sunlight]], [[Cortisol]], [[Cold exposure]], [[Sleep]], [[Hydration]], [[Pornography addiction]], [[Addiction]], [[Abstinence]], [[Prolactin]], [[Coolidge effect]], [[Habit formation]], [[Fear setting]], [[Visualization]], [[Friendship]], [[Loneliness]], [[Non-linear career]], [[Stress]], [[Allostasis]], [[Compassionate observer]], [[Creativity]], [[Open monitoring meditation]], [[Gratitude]]
+[[Dopamine]], [[Catecholamine]], [[Dopamine trough]], [[Neuroplasticity]], [[Non-sleep deep rest]], [[Yoga nidra]], [[Forward center of mass]], [[Circadian rhythm]], [[Morning sunlight]], [[Cortisol]], [[Cold exposure]], [[Sleep]], [[Hydration]], [[Pornography addiction]], [[Addiction]], [[Abstinence]], [[Prolactin]], [[Coolidge effect]], [[Habit formation]], [[Fear setting]], [[Visualization]], [[Friendship]], [[Loneliness]], [[Non-linear career]], [[Stress]], [[Allostasis]], [[Compassionate observer]], [[Creativity]], [[Open monitoring meditation]], [[Gratitude]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Gezond eten zonder suiker en junk]] *(22 afl.)*

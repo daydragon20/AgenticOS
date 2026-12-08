@@ -21,4 +21,4 @@ afleveringen: 2
 - Hij aarzelde bij de formele interviewserie omdat het stressvol klonk; hij deed het omdat zijn team het verwachtte en hij de kans herkende. De dingen waar je het meest tegen opziet kunnen je beste werk worden. — [[0198 - Louis Theroux The Thing That Makes Me Great At Work, Makes Me Bad At Life]] `1:04:25`
 
 ## Verwant
-[[Imposter syndrome]], [[Workaholism]], [[Authenticity]], [[Imago therapy]], [[Attachment style]], [[Ten-year test]], [[Figureoutable mindset]], [[Multi-passionate]], [[Burnout]], [[Consumption vs creation]], [[Action]], [[Childhood trauma]], [[Social media]], [[Can't vs won't]], [[Quitting]]
+[[Workaholism]], [[Creativity]], [[Imposter syndrome]], [[Authenticity]], [[Intuition]], [[Ambition]], [[Childhood trauma]], [[Core belief]], [[Procrastination]], [[Ten-year test]], [[Can't vs won't]], [[Priorities]], [[Attachment style]], [[Burnout]], [[Time management]]

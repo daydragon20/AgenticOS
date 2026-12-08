@@ -2,7 +2,7 @@
 type: concept
 afleveringen: 2
 ---
-# Glucose ketone index
+# Glucose Ketone Index
 
 *Komt voor in 2 aflevering(en).*
 
@@ -33,4 +33,4 @@ afleveringen: 2
 - **GKI berekenen**: Prik je vinger met een meter die glucose en ketonen meet (bijv. KetoMojo). → Lees glucose in mg/dl af, deel door 18 voor mmol/l. → Lees ketonen in mmol/l af. → Deel glucose (mmol/l) door ketonen (mmol/l); dat is je GKI. → Voorbeeld: 90 mg/dl = 5 mmol/l; bij ketonen 0,4 is GKI 12,5. → Lees de zone af op de grafiek (groen/geel is preventie, rood is risico). — [[0598 - Cancer Researcher The Overlooked Research Cancer Patients Should Know]] `51:08`
 
 ## Verwant
-[[Reactive oxygen species]], [[Microplastics]], [[Fermentation]], [[Glutamine]], [[Fasting]], [[Mitochondria]], [[Hyperbaric oxygen therapy]], [[Exercise]], [[Cancer]], [[Ketosis]], [[Metabolic therapy]], [[Somatic mutation theory]], [[Warburg effect]], [[Paradigm shift]], [[Caloric restriction]]
+[[Metabolic therapy]], [[Warburg effect]], [[Somatic mutation theory]], [[Exercise]], [[Mitochondria]], [[Fasting]], [[Ketosis]], [[Cancer]], [[Hyperbaric oxygen therapy]], [[Microplastics]], [[Glutamine]], [[Fermentation]], [[Reactive oxygen species]], [[Paradigm shift]], [[Evolutionary mismatch]]

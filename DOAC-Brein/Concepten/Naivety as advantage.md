@@ -17,4 +17,4 @@ afleveringen: 1
 - Conventie creëert niets nieuws, het is meer van hetzelfde; mensen zeiden dat Ann Summers 'een rage' was die twee jaar zou duren. — [[0100 - Ann Summers CEO The Heartbreaking Story Of One Of Britain’s Richest Women]] `46:24`
 
 ## Verwant
-[[Parenting]], [[Courage]], [[Child protection]], [[Passion]], [[Emotional support]], [[Shyness]], [[Trust]], [[Financial independence]], [[Optimism bias]], [[Public speaking]], [[Leadership]], [[Innovation]], [[Customer feedback]], [[Sexual abuse]], [[Gender socialisation]]
+[[Customer feedback]], [[IVF]], [[Forgiveness]], [[Resilience]], [[Market insight]], [[Consent education]], [[Sexual abuse]], [[Tinnitus]], [[Childhood trauma]], [[Courage]], [[Relationships]], [[Child protection]], [[Community]], [[Team culture]], [[Product-market fit]]

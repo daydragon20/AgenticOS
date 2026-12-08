@@ -21,4 +21,4 @@ afleveringen: 2
 - Exogene stoffen zoals melatonine of testosteron kunnen het eigen systeem onderdrukken; alle sterk versterkende dingen leiden tot neuroadaptatie, maar sommige medicijnen geven geen tolerantie en waarom is onduidelijk. ⚠️ — [[0543 - Dopamine Expert Short Form Videos Are Frying Your Brain! This Is A Dopami]] `1:14:16`
 
 ## Verwant
-[[Reward pathway]], [[Stress]], [[Relapse]], [[Withdrawal]], [[Drug of choice]], [[Trauma]], [[Neuroplasticity]], [[Dopamine]], [[Tolerance]], [[Exercise]], [[Addiction]], [[Self-binding]], [[Homeostasis]], [[Dopamine fasting]], [[Pornography addiction]]
+[[Reward pathway]], [[Homeostasis]], [[Self-binding]], [[Dopamine]], [[Exercise]], [[Neuroplasticity]], [[Tolerance]], [[Drug of choice]], [[Trauma]], [[Withdrawal]], [[Stress]], [[Addiction]], [[Relapse]], [[Sugar addiction]], [[Personal responsibility]]

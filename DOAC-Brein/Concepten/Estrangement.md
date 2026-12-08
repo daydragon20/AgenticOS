@@ -14,4 +14,4 @@ afleveringen: 1
 - Verlies van zoon Sebastian verdiepte de kloof: zijn vader begon marihuana te gebruiken om de rouw te verdoven, wat volgens Eubank zijn denken veranderde en de afstand vergrootte. — [[0468 - Chris Eubank Jr I Was Paid $ For The Fight! The Night Before, My Dad Fina]] `34:21`
 
 ## Verwant
-[[Hunger]], [[Meaning]], [[Independence]], [[Mental toughness]], [[Motivation]], [[Mortality awareness]], [[Weight cutting]], [[Pain tolerance]], [[Rematch]], [[Public conflict]], [[Fatherhood]], [[Father-son relationship]], [[Dehydration]], [[Negotiation]], [[Forgiveness]]
+[[Hunger]], [[Motivation]], [[Pain tolerance]], [[Forgiveness]], [[Fatherhood]], [[Rehydration clause]], [[Public conflict]], [[Dehydration]], [[Mental toughness]], [[Father-son relationship]], [[Mortality awareness]], [[Gratitude]], [[Doping]], [[Rematch]], [[Independence]]

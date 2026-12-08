@@ -31,7 +31,7 @@ concepten:
   - "[[Gender equality]]"
   - "[[Couples therapy]]"
   - "[[Male therapists]]"
-  - "[[Role models]]"
+  - "[[Role model]]"
   - "[[Algorithm]]"
   - "[[Education]]"
 status: samengevat
@@ -88,8 +88,8 @@ Reeves betoogt dat jongens en mannen in ontwikkelde landen achterblijven (onderw
 - Veel jonge vrouwen vinden jonge mannen te passief: ze willen een gelijke partner die initiatief toont (een plan maken, boeken) ook als ze er niet altijd mee eens zijn. `1:41:00` — [[Masculinity]], [[Gender equality]]
 - Reeves noemt 'om vrouwen groter te laten worden moesten wij kleiner worden' een diepe intellectuele, emotionele en relationele fout; iedereen moet groter worden en elkaar uitdagen. `1:42:03` — [[Gender equality]], [[Masculinity]]
 - Dat vrouwen in surveys een partner willen die meer verdient, is volgens hem vaak een proxy voor 'iemand die zijn zaken op orde heeft' (agency, vaardigheden) en voor keuzevrijheid om thuis te blijven; we moeten co-providers zijn van geld, tijd, liefde en energie. `1:44:37` ⚠️ *betwist* — [[Provider role]], [[Gender equality]]
-- Als vader leert Reeves zijn zonen door voorbeeld, niet door curriculum: werk waarvoor je passie hebt (passie is aantrekkelijker dan salaris), de moed een meisje te vragen, de gratie 'nee' te accepteren en de verantwoordelijkheid dat ze veilig thuiskomt. `1:49:51` — [[Role models]], [[Mature masculinity]]
-- Het beste tegengif tegen reactionaire online figuren is een echte man in je leven (vader, leraar, coach, buurman); mannelijke leraren zijn schaars (ongeveer 1 op 10 in het basisonderwijs). `1:52:58` — [[Role models]]
+- Als vader leert Reeves zijn zonen door voorbeeld, niet door curriculum: werk waarvoor je passie hebt (passie is aantrekkelijker dan salaris), de moed een meisje te vragen, de gratie 'nee' te accepteren en de verantwoordelijkheid dat ze veilig thuiskomt. `1:49:51` — [[Role model]], [[Mature masculinity]]
+- Het beste tegengif tegen reactionaire online figuren is een echte man in je leven (vader, leraar, coach, buurman); mannelijke leraren zijn schaars (ongeveer 1 op 10 in het basisonderwijs). `1:52:58` — [[Role model]]
 - Het belangrijkste wat een leider kan doen is erkennen dat jongens en mannen een probleem hebben en dat zichtbaar en hoorbaar uitspreken, naast beleid zoals een gezondheidsstrategie voor mannen, mannelijke leraren en geestelijke zorg; onbehandelde problemen worden grieven. `1:55:03` — [[Gender gap]], [[Male suicide]]
 
 ## Concreet advies
@@ -99,9 +99,9 @@ Reeves betoogt dat jongens en mannen in ontwikkelde landen achterblijven (onderw
 - **Neem initiatief in je relatie en wees assertief, ook als het ruzie oplevert.** — Vrouwen willen een gelijke partner met agency; passiviteit maakt je geen betere partner of feminist. **Hoe:** Zeg 'ik wil dit, niet dat', maak plannen en boek ze, durf te zeggen wat je wilt in plaats van 'jij beslist maar'. *(voor: Mannen die conflict vermijden)* `1:43:06` — [[Masculinity]], [[Gender equality]]
 - **Draag bij als co-provider van geld, tijd, liefde en energie en neem verantwoordelijkheid in de relatie.** — De vrouwenbeweging ging over economische onafhankelijkheid voor vrouwen, niet over verlies ervan voor mannen. **Hoe:** Verdeel de rollen bewust met je partner; economische bijdrage is niet slecht; laat beide kanten kansen krijgen om thuis te zijn of carrière te maken. `1:47:15` — [[Provider role]]
 - **Kies werk waar je passie voor hebt en wees je bewust dat het ook moet betalen.** — Passie is aantrekkelijker dan salaris; we leven maar één keer. **Hoe:** Wees niet naïef over geld maar kies voor passie, agency en 'verve'. *(voor: Jongeren en jonge mannen)* `1:49:51` — [[Mature masculinity]]
-- **Vraag iemand uit met moed, accepteer 'nee' zonder aanspraak en zorg dat ze veilig thuiskomt.** — Dit combineert agency en zorg in een wereld zonder aanspraak of ongelijkheid. **Hoe:** Neem het risico van de vraag, toon geen recht, en zorg als het kan dat ze veilig thuis komt (hij stond zijn zonen zelfs een overschreden avondklok toe daarvoor). *(voor: Jonge mannen, ouders van zonen)* `1:50:53` — [[Mature masculinity]], [[Role models]]
-- **Leer je zonen door voorbeeld, niet door lessen.** — Kinderen geloven hun ogen eerder dan hun oren. **Hoe:** Laat zien hoe je met je partner, werk en anderen omgaat; benoem verschillen op gemiddelden, wees gelijkwaardig en 'be for others'. *(voor: Ouders)* `1:48:17` — [[Role models]], [[Mature masculinity]]
-- **Zorg dat jongens echte mannelijke rolmodellen hebben.** — Een echte man in je leven is een beter tegengif tegen reactionaire online figuren dan tegen-content. **Hoe:** Zet vaders, leraren, coaches, buren en broers in; stimuleer mannen om in basisonderwijs en zorg te werken. *(voor: Ouders, scholen, beleidsmakers)* `1:52:58` — [[Role models]]
+- **Vraag iemand uit met moed, accepteer 'nee' zonder aanspraak en zorg dat ze veilig thuiskomt.** — Dit combineert agency en zorg in een wereld zonder aanspraak of ongelijkheid. **Hoe:** Neem het risico van de vraag, toon geen recht, en zorg als het kan dat ze veilig thuis komt (hij stond zijn zonen zelfs een overschreden avondklok toe daarvoor). *(voor: Jonge mannen, ouders van zonen)* `1:50:53` — [[Mature masculinity]], [[Role model]]
+- **Leer je zonen door voorbeeld, niet door lessen.** — Kinderen geloven hun ogen eerder dan hun oren. **Hoe:** Laat zien hoe je met je partner, werk en anderen omgaat; benoem verschillen op gemiddelden, wees gelijkwaardig en 'be for others'. *(voor: Ouders)* `1:48:17` — [[Role model]], [[Mature masculinity]]
+- **Zorg dat jongens echte mannelijke rolmodellen hebben.** — Een echte man in je leven is een beter tegengif tegen reactionaire online figuren dan tegen-content. **Hoe:** Zet vaders, leraren, coaches, buren en broers in; stimuleer mannen om in basisonderwijs en zorg te werken. *(voor: Ouders, scholen, beleidsmakers)* `1:52:58` — [[Role model]]
 - **Gebruik 'onvolwassen versus volwassen mannelijkheid' in plaats van 'toxisch'.** — 'Toxic' demotiveert en werkt als erfzonde; volwassenheid nodigt tot groei uit. **Hoe:** Bespreek gedrag vanuit maturiteit en zorg voor anderen. `1:25:51` — [[Toxic masculinity]], [[Mature masculinity]]
 - **Bouw actief vriendschappen op en investeer in instellingen waar je mensen ontmoet.** — Vrouwen onderhielden vroeger het sociale netwerk; mannen moeten dat nu zelf doen en zijn er nog niet goed in. **Hoe:** Zoek activiteitengroepen, sport, vrijwilligerswerk, mannengroepen en sheds; plan zelf afspraken in plaats van het aan je partner over te laten. *(voor: Mannen die zeggen eenzaam te zijn)* `1:28:27` — [[Male friendship]], [[Loneliness]]
 - **Neem de eenzame man in je buurt serieus.** — Reeves is hierdoor geraakt: eenzaamheid breekt zijn hart, en een kleine uitnodiging maakt mensen nodig. **Hoe:** Maak een praatje, bied een kop thee aan, help een jongen met sollicitaties of studieaanvragen. `54:27` — [[Loneliness]], [[Need to be needed]]
@@ -113,7 +113,7 @@ Reeves betoogt dat jongens en mannen in ontwikkelde landen achterblijven (onderw
 1. Moed: neem het risico om iemand uit te vragen
 2. Gratie: accepteer 'nee' zonder aanspraak of ongemak
 3. Verantwoordelijkheid: zorg dat ze veilig thuiskomt
-[[Mature masculinity]], [[Role models]]
+[[Mature masculinity]], [[Role model]]
 ### Praten via shoulder-to-shoulder `1:32:06`
 1. Kies een gedeelde activiteit (wandelen, rijden, sport kijken, klussen)
 2. Laat gesprek ontstaan zonder recht in het gezicht te staren
@@ -216,7 +216,7 @@ Reeves betoogt dat jongens en mannen in ontwikkelde landen achterblijven (onderw
 - The Lion, the Witch and the Wardrobe - C.S. Lewis
 
 ## Concepten
-[[Masculinity]], [[Gender gap]], [[Male suicide]], [[Need to be needed]], [[Overlapping distribution]], [[Provider role]], [[Fatherhood]], [[Loneliness]], [[Male friendship]], [[Shoulder-to-shoulder communication]], [[Men's sheds]], [[Toxic masculinity]], [[Mature masculinity]], [[Dating apps]], [[Marriage]], [[Exit power]], [[Evolutionary psychology]], [[Gender equality]], [[Couples therapy]], [[Male therapists]], [[Role models]], [[Algorithm]], [[Education]]
+[[Masculinity]], [[Gender gap]], [[Male suicide]], [[Need to be needed]], [[Overlapping distribution]], [[Provider role]], [[Fatherhood]], [[Loneliness]], [[Male friendship]], [[Shoulder-to-shoulder communication]], [[Men's sheds]], [[Toxic masculinity]], [[Mature masculinity]], [[Dating apps]], [[Marriage]], [[Exit power]], [[Evolutionary psychology]], [[Gender equality]], [[Couples therapy]], [[Male therapists]], [[Role model]], [[Algorithm]], [[Education]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Werk kiezen op leren en liefde]] *(6 afl.)*

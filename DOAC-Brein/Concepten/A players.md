@@ -19,4 +19,4 @@ afleveringen: 2
 - Emma betwist deels dat je alleen A-spelers moet aannemen: een uitzonderlijke organisatie kan mensen opwaarderen (B-min naar A-plus), maar de persoon moet willen groeien. ⚠️ — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]] `01:32:43`
 
 ## Verwant
-[[Mentorship]], [[Leadership]], [[Sales]], [[Compound interest]], [[Outbound sales]], [[Motivated seller]], [[Divorce]], [[Sweat equity]], [[Business acquisition]], [[Social comparison]], [[Ownership]], [[Goal setting]], [[Deal structuring]], [[Who not how]], [[Boring business]]
+[[Leadership]], [[Mentorship]], [[Sales]], [[Social comparison]], [[Fear]], [[Who not how]], [[Money mindset]], [[Divorce]], [[Compound interest]], [[Sweat equity]], [[Personal P&L review]], [[Networking]], [[Seller financing]], [[Content marketing]], [[Goal setting]]

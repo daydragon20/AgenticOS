@@ -20,4 +20,4 @@ afleveringen: 2
 - Urolithine A versnelt mitofagie en een studie in JAMA Network Open (2022, 65-90 jaar, 4 maanden) liet betere spieruithoudingsvermogen zien, maar Picard neemt het niet en ziet het als mogelijk nieuwe hype; antioxidantenpillen bleken zelfs aanpassing te verstoren. ⚠️ — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]] `1:58:16`
 
 ## Verwant
-[[Insulin resistance]], [[Mitochondria]], [[Intermittent fasting]], [[Visceral fat]], [[Microplastics]], [[Omega-3]], [[Menopause]], [[Multivitamin]], [[Metabolic switch]], [[Creatine]], [[Fluid intelligence]], [[Peak span]], [[Inflammation]], [[Testosterone]], [[Cognitive reserve]]
+[[Visceral fat]], [[Mitochondria]], [[Intermittent fasting]], [[Insulin resistance]], [[VO2 max]], [[Fluid intelligence]], [[Supplement quality]], [[Metabolic switching]], [[Health span]], [[Epigenetic aging]], [[Vitamin D]], [[Iron]], [[Omega-3]], [[Sedentary behavior]], [[Protein]]

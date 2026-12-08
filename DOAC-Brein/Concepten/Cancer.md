@@ -81,4 +81,4 @@ afleveringen: 16
 - **Gepersonaliseerd kankervaccin (peptidevaccin)**: Neem een biopsie van de tumor en sequenceer het volledige genoom, plus normaal bloed/cellen → Laat AI/machine learning de normale mutaties aftrekken zodat ongeveer enkele honderden 'smoking gun'-mutaties overblijven → Kies mutaties en koppel ze aan elkaar (pearl necklace) → Print het als eiwit en injecteer het onder de huid om het eigen immuunsysteem te trainen — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]] `1:03:17`
 
 ## Verwant
-[[Exercise]], [[Sleep]], [[Cortisol]], [[Ketogenic diet]], [[Microplastics]], [[Mitochondria]], [[Inflammation]], [[Diet]], [[Aging]], [[Dopamine]], [[Insulin]], [[Alzheimer's disease]], [[Gut microbiome]], [[Insulin resistance]], [[Intermittent fasting]]
+[[Exercise]], [[Sleep]], [[Cortisol]], [[Ketogenic diet]], [[Mitochondria]], [[Microplastics]], [[Inflammation]], [[Dopamine]], [[Alzheimer's disease]], [[Aging]], [[Insulin]], [[Diet]], [[Polyphenols]], [[Gut microbiome]], [[Intermittent fasting]]

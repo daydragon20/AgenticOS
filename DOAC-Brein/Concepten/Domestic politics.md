@@ -19,4 +19,4 @@ afleveringen: 1
 - Het grootste gevaar is de normalisering van politiek geweld in de VS op rechts en links: toename van rellen en politieke moorden sinds de jaren zestig niet vertoond, en gemilitariseerde immigratiehandhaving (Operation Midway Blitz in Chicago, daarna Minneapolis). ⚠️ — [[0562 - Are We Trapped In An Unwinnable War With Iran]] `1:26:31`
 
 ## Verwant
-[[Air power]], [[Escalation trap]], [[Nuclear proliferation]], [[Intelligence]], [[Horizontal escalation]], [[Escalation of commitment]], [[Enriched uranium]], [[Sunk cost]], [[Suicide terrorism]], [[Regime change]], [[Adaptive systems]], [[Hegemonic transition]], [[Decapitation strike]], [[Political violence]], [[Strait of Hormuz]]
+[[Escalation of commitment]], [[War of choice]], [[Hegemonic transition]], [[Regime change]], [[Nuclear proliferation]], [[Air power]], [[Intelligence]], [[Escalation trap]], [[Nuclear deal]], [[Legacy]], [[Political violence]], [[Strait of Hormuz]], [[Sunk cost]], [[Enriched uranium]], [[Adaptive systems]]

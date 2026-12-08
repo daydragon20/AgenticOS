@@ -10,4 +10,4 @@ afleveringen: 1
 - Adverse childhood experiences; meer ervaringen geven meer kans op ADHD (cijfers van Steven). — [[0446 - Child Attachment Expert Hidden Dangers Of Daycare, It Might Be Causing Fu]]
 
 ## Verwant
-[[Parenting]], [[Hippocampus]], [[Stimulant medication]], [[Performance pressure]], [[Self-awareness]], [[Divorce]], [[Primary attachment figure]], [[Attachment]], [[Sleep training]], [[Broken record technique]], [[Fight or flight]], [[Emotional regulation]], [[Trauma]], [[Amygdala]], [[Fatherhood]]
+[[Attachment]], [[Fight or flight]], [[Emotional regulation]], [[Fatherhood]], [[Broken record technique]], [[Sleep training]], [[Divorce]], [[ADHD]], [[Performance pressure]], [[Values]], [[Cortisol]], [[Parent guidance]], [[Primary attachment figure]], [[Stimulant medication]], [[Self-awareness]]

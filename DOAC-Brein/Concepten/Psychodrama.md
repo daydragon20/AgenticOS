@@ -16,4 +16,4 @@ afleveringen: 1
 - **Psychodrama van de ouder**: Kies iemand uit de groep om je vader (of moeder) te spelen en plaats die in de ruimte. → Laat de gevoelens in 3D-ruimte opkomen en spreek of handel er virtueel op uit (bijv. een kussen slaan). → Kies iemand voor de vader die je altijd wilde. → Laat die persoon je vasthouden zoals je het wilde. → Ervaar de emotionele ontlading en de gemiste ervaring. — [[0420 - The Body Trauma Expert Medicating Kids Can Harm Brain Development! Eye Mo]] `1:44:15`
 
 ## Verwant
-[[Parenting]], [[Body awareness]], [[Neurofeedback]], [[Synchrony]], [[Trigger]], [[Loneliness]], [[Relational trauma]], [[Cognitive behavioral therapy]], [[Attachment]], [[EMDR]], [[Medication]], [[Trauma]], [[Amygdala]], [[Mirror neuron]], [[ADHD]]
+[[Attachment]], [[Insula]], [[Trigger]], [[Community]], [[ADHD]], [[Dopamine]], [[Loneliness]], [[Creativity]], [[Strength training]], [[EMDR]], [[Relational trauma]], [[Yoga]], [[Somatic therapy]], [[Medication]], [[Neurofeedback]]

@@ -22,4 +22,4 @@ afleveringen: 1
 - **Een CTO extern benchmarken**: Boek gesprekken met CTO's van vijf grote bedrijven → Leg dezelfde zorgen en vragen voor → Vergelijk hun antwoorden met die van je eigen CTO → Beoordeel aanpak, filosofie en optimisme — [[0098 - Klarna Founder From $0 to $46 Billion Sebastian Siemiatkowski]] `47:00`
 
 ## Verwant
-[[Parenting]], [[Positive spiral]], [[Boundaries]], [[Stress]], [[Alcoholism]], [[Inheritance]], [[Competition]], [[Learning by doing]], [[Benchmarking]], [[Remote work]], [[Co-founder alignment]], [[Media scrutiny]], [[Work-life balance]], [[Challenge]], [[Crisis management]]
+[[Immigrant entrepreneurship]], [[Forgiveness]], [[Money and happiness]], [[Work-life balance]], [[Founder commitment]], [[Technical hiring]], [[Challenge]], [[Competition]], [[Boundaries]], [[Entrepreneurship]], [[Media scrutiny]], [[Alcohol]], [[Learning by doing]], [[Contracts]], [[Rules]]

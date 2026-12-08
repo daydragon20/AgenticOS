@@ -26,4 +26,4 @@ afleveringen: 1
 - **Doorbreek de scarcity loop**: Word je bewust van het gedrag en observeer het (Hawthorne-effect) → Verwijder of verander de kans (opportunity) → Verwijder of verander de onvoorspelbare beloning → Verwijder of verander de snelle herhaalbaarheid: vertraag het — [[0295 - The Exercise Expert This Popular Lifestyle Is Killing 1 Person Every 33 S]] `35:49`
 
 ## Verwant
-[[Status]], [[Satiety]], [[Uncertainty]], [[Scarcity]], [[Self-efficacy]], [[Rucking]], [[Loneliness]], [[Dunbar's number]], [[Comfort zone]], [[Hedonic adaptation]], [[Solitude]], [[Exercise]], [[Intermittent fasting]], [[Perceived exertion]], [[Hero's journey]]
+[[Solitude]], [[Evolutionary mismatch]], [[Near miss]], [[Variable reward]], [[Loneliness]], [[Exercise]], [[Uncertainty]], [[Snacking]], [[Hedonic adaptation]], [[Intermittent fasting]], [[Dunbar's number]], [[Hero's journey]], [[Prevalence-induced concept change]], [[Gratitude]], [[Satiety]]

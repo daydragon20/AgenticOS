@@ -13,4 +13,4 @@ afleveringen: 1
 - **Gebruik whey als je moeite hebt met eiwit uit voeding.** — Handige, hoogwaardige, goed verteerbare eiwitbron. — [[0333 - The Calories Expert Health Experts Are Wrong About Calories! The Surprisi]] `1:17:34`
 
 ## Verwant
-[[Accountability]], [[Discipline]], [[Fitness industry]], [[Creatine]], [[Motivation]], [[NEAT]], [[Healthy user bias]], [[Appetite regulation]], [[Metabolic adaptation]], [[Energy balance]], [[Basal metabolic rate]], [[Adherence]], [[Habit identity]], [[Calorie deficit]], [[Failure]]
+[[Motivation]], [[Hypertrophy]], [[Sugar addiction]], [[Energy balance]], [[Calorie tracking]], [[Adherence]], [[Visceral fat]], [[Appetite regulation]], [[Exercise]], [[Healthy user bias]], [[Pain science]], [[Mindfulness]], [[Intermittent fasting]], [[Randomized controlled trial]], [[Creatine]]

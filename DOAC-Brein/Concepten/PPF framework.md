@@ -21,4 +21,4 @@ afleveringen: 1
 - **PPF-doelen opstellen**: Schrijf 'Persoonlijk' bovenaan en zet daaronder doelen voor 1, 3 en 5 jaar. → Doe hetzelfde voor 'Professioneel'. → Doe hetzelfde voor 'Financieel'. → Herhaal jaarlijks en vergelijk met je agenda. — [[0527 - The Woman Who Makes Millionaires Only 1% of People Do This! The PPF Frame]] `14:30`
 
 ## Verwant
-[[Skill acquisition]], [[Delegation]], [[Escapism]], [[Respect versus liking]], [[Leadership]], [[Vision-Commitment-Execution]], [[Passive income]], [[Burnout]], [[Founder bottleneck]], [[Calendar]], [[Tell-Show-Let-Coach]], [[Growth market]], [[Women's wealth transfer]], [[Goal setting]], [[Stats]]
+[[Stats]], [[Hiring]], [[Calendar]], [[Founder bottleneck]], [[Model-Mimic-Master-Multiply]], [[Respect versus liking]], [[Escapism]], [[Financial literacy]], [[Be-do-have]], [[Passive income]], [[Artificial intelligence]], [[Burnout]], [[Vision-Commitment-Execution]], [[Goal setting]], [[Skill acquisition]]

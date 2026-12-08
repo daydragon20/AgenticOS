@@ -41,4 +41,4 @@ afleveringen: 6
 - **Vijf onvergetelijke dingen**: Eng: aandacht door dreiging → Vreemd: valt op door anders te zijn (peacocking) → Sexy: trekt aan → Gratis waarde: iets waar mensen anders voor betalen, mooi verpakt → Vertrouwd: herhaling via 7-11-4 — [[0430 - The Money Making Expert The 7,11,4 Hack That Turns $1 Into $10K Per Month]] `29:25`
 
 ## Verwant
-[[Parenting]], [[Dopamine]], [[Personal brand]], [[Product-market fit]], [[Leverage]], [[Key person of influence]], [[Artificial intelligence]], [[Passive income]], [[Authenticity]], [[Entrepreneurship]], [[Locus of control]], [[Moral incongruence]], [[OnlyFans]], [[Supernormal stimulus]], [[Purpose]]
+[[Emotional regulation]], [[Dopamine]], [[Parenting]], [[Product-market fit]], [[Leverage]], [[Personal brand]], [[Key person of influence]], [[Artificial intelligence]], [[Entrepreneurship]], [[Passive income]], [[Authenticity]], [[Locus of control]], [[Desensitization]], [[Kindling effect]], [[Social media algorithm]]

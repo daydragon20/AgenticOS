@@ -25,4 +25,4 @@ afleveringen: 4
 - AI kan volgens Jiang niet doorgroeien naar AGI als ketens breken en wordt dan een controleraster in plaats van een middel tegen schaarste, ziekte of klimaat. Steven merkt op dat toenemende surveillance sowieso al gaande is. ⚠️ — [[0615 - Professor Jiang Three Predictions On the Collapse of the World Order]] `1:40:53`
 
 ## Verwant
-[[Artificial intelligence]], [[Geopolitics]], [[Meaning]], [[Leadership]], [[Self-awareness]], [[Ethics]], [[Game theory]], [[Parenting]], [[AI platforms]], [[Invention of more]], [[Accountability]], [[Meditation]], [[Robotics]], [[Entropy]], [[Journaling]]
+[[Artificial intelligence]], [[Geopolitics]], [[Game theory]], [[Ethics]], [[Self-awareness]], [[Leadership]], [[Meaning]], [[Parenting]], [[Military spending]], [[Invention of more]], [[Dystopia]], [[Mastery]], [[Learning]], [[FACE RIPS]], [[Self-evolving AI]]

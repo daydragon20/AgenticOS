@@ -465,4 +465,4 @@ afleveringen: 101
 - **Omgaan met een ongepaste nachtelijke post**: Hoor ervan via anderen → Breng het in de groep zonder de persoon uit te schelden → Vraag de persoon het zelf uit te leggen → Resultaat: niemand herhaalt het — [[0521 - Jürgen Klopp Would You Go Back To Manage LFC... The Real Reason I Fell In]] `39:02`
 
 ## Verwant
-[[Parenting]], [[Resilience]], [[Authenticity]], [[Loneliness]], [[Relationships]], [[Creativity]], [[Mental health]], [[Happiness]], [[Therapy]], [[Grief]], [[Leadership]], [[Anxiety]], [[Communication]], [[Depression]], [[Addiction]]
+[[Parenting]], [[Relationships]], [[Resilience]], [[Authenticity]], [[Loneliness]], [[Creativity]], [[Mental health]], [[Happiness]], [[Therapy]], [[Grief]], [[Anxiety]], [[Leadership]], [[Communication]], [[Depression]], [[Addiction]]

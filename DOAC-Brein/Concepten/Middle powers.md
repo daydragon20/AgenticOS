@@ -16,4 +16,4 @@ afleveringen: 1
 - De hele wereld hedget: nieuw EU-India-handelsakkoord, Canada zoekt veiligheidsbanden met de EU, middle powers (term van Mark Carney) bouwen nieuwe relaties, en in de NAVO wordt privé besproken wat te doen zonder de VS. Doorslaggevend voor Europa was de Groenland-episode. ⚠️ — [[0579 - Pulitzer Prize Historian You Won't Notice Until It's Too Late!]] `39:57`
 
 ## Verwant
-[[Paramilitary]], [[Civil service]], [[Autocracy]], [[Gerrymandering]], [[Hedging]], [[Free speech]], [[Democratic backsliding]], [[Leadership]], [[Corruption]], [[Wealth inequality]], [[Oligarchy]], [[Polarization]], [[Voter suppression]], [[Disinformation]], [[Rule of law]]
+[[Media ownership]], [[Autocracy]], [[Disinformation]], [[Gerrymandering]], [[Wealth inequality]], [[Liberal world order]], [[Democratic backsliding]], [[Free speech]], [[Hedging]], [[Civic nihilism]], [[Oligarchy]], [[Voter suppression]], [[Political participation]], [[Paramilitary]], [[Civil service]]

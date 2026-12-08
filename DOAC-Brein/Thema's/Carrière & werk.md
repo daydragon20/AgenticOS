@@ -6,7 +6,7 @@ type: thema
 154 afleveringen.
 
 ## Kernconcepten
-[[Resilience]], [[Imposter syndrome]], [[Authenticity]], [[Work-life balance]], [[Purpose]], [[Mentorship]], [[Social media]], [[Parenting]], [[Grief]], [[Entrepreneurship]], [[Artificial intelligence]], [[Burnout]], [[Loneliness]], [[Creativity]], [[Mental health]], [[Failure]], [[Therapy]], [[Leadership]], [[Self-awareness]], [[Gratitude]], [[Anxiety]], [[Happiness]], [[Goal setting]], [[Compound interest]], [[Empathy]], [[Storytelling]], [[Hiring]], [[Depression]], [[Perfectionism]], [[Fame]], [[Intuition]], [[Product-market fit]], [[Risk taking]], [[Index fund]], [[Delegation]], [[Focus]], [[Sales]], [[Luck]], [[Meditation]], [[Work ethic]]
+[[Resilience]], [[Imposter syndrome]], [[Authenticity]], [[Work-life balance]], [[Mentorship]], [[Purpose]], [[Social media]], [[Parenting]], [[Grief]], [[Entrepreneurship]], [[Burnout]], [[Creativity]], [[Therapy]], [[Artificial intelligence]], [[Loneliness]], [[Mental health]], [[Failure]], [[Leadership]], [[Self-awareness]], [[Gratitude]], [[Relationships]], [[Anxiety]], [[Happiness]], [[Goal setting]], [[Compound interest]], [[Empathy]], [[Storytelling]], [[Risk taking]], [[Hiring]], [[Depression]], [[Perfectionism]], [[Fame]], [[Intuition]], [[Product-market fit]], [[Index fund]], [[Delegation]], [[Focus]], [[Sales]], [[Luck]], [[Meditation]]
 
 ## Afleveringen
 - [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]]

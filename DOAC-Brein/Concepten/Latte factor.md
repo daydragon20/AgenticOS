@@ -13,4 +13,4 @@ afleveringen: 1
 - **Haal geld uit kleine dagelijkse uitgaven (latte factor): maak koffie thuis, neem je lunch mee.** — Kleine bedragen leveren over tientallen jaren veel op; zijn grootmoeder kon zo naar Californië verhuizen. — [[0550 - Early Retirement Expert A House Vs Stocks, Here's The Truth!]] `47:03`
 
 ## Verwant
-[[Compound interest]], [[Estate planning]], [[Pay yourself first]], [[Automatic investing]], [[Lifestyle creep]], [[Subscription]], [[Dream account]], [[Forced savings]], [[Index fund]], [[Emergency fund]], [[Prenuptial agreement]], [[Asset allocation]], [[Leverage]], [[Target date fund]], [[Mortgage]]
+[[Estate planning]], [[Subscription]], [[Mortgage]], [[Debt]], [[Retirement account]], [[Automatic investing]], [[Financial literacy]], [[Compound interest]], [[Leverage]], [[Asset allocation]], [[Forced savings]], [[Debt snowball]], [[Social Security]], [[Pay yourself first]], [[Target date fund]]

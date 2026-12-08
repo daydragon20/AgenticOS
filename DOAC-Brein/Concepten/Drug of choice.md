@@ -17,4 +17,4 @@ afleveringen: 2
 - Het ene middel geeft bij jou meer dopamine dan bij een ander; absolute dopaminewaarden zijn bij mensen niet meetbaar, alleen relatieve. — [[0424 - The Dopamine Expert Doing This Once A Day Fixes Your Dopamine! What Alcoh]] `54:56`
 
 ## Verwant
-[[Reward pathway]], [[Stress]], [[Relapse]], [[Neuroadaptation]], [[Withdrawal]], [[Trauma]], [[Neuroplasticity]], [[Dopamine]], [[Tolerance]], [[Exercise]], [[Addiction]], [[Self-binding]], [[Homeostasis]], [[Dopamine fasting]], [[Pornography addiction]]
+[[Reward pathway]], [[Homeostasis]], [[Self-binding]], [[Dopamine]], [[Exercise]], [[Neuroadaptation]], [[Neuroplasticity]], [[Tolerance]], [[Trauma]], [[Withdrawal]], [[Stress]], [[Addiction]], [[Relapse]], [[Sugar addiction]], [[Personal responsibility]]

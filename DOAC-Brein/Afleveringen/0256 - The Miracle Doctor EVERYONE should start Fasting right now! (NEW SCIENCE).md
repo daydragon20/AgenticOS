@@ -31,7 +31,7 @@ concepten:
   - "[[Menopause]]"
   - "[[Hormone replacement therapy]]"
   - "[[Toxins]]"
-  - "[[Endocrine disruptors]]"
+  - "[[Endocrine disruptor]]"
   - "[[Obesogen]]"
   - "[[Microbiome]]"
   - "[[Gut health]]"
@@ -71,10 +71,10 @@ Het lichaam is een zelfhelend systeem dat in de moderne wereld (suiker, toxines,
 - Nuchter trainen haalt opgeslagen glucose uit de spieren en geeft ketonen voor prestatie; volg daarna met ongeveer 30 g eiwit om mTOR en spiergroei te activeren. `17:39` — [[mTOR]], [[Resistance training]]
 - Een glucosepiek haalt je uit de vastenstaat; zwarte koffie verandert bij de meeste mensen de bloedsuiker niet, maar het hangt van het individu af, dus meet voor en na een halfuur. `48:10` — [[Blood sugar]], [[Intermittent fasting]]
 - Autofagie zet de intelligentie in de cel aan: virussen, bacteriën en defecte mitochondriën worden opgeruimd. Tijdens COVID liet een studie volgens Pelz zien dat een virus zich niet kan vermenigvuldigen in een cel in autofagie omdat er geen glucose is om op te teren. `21:47` ⚠️ *betwist* — [[Autophagy]]
-- Hypothalamus en hypofyse (hormoonregeling) hebben geen bloed-hersenbarrière en zijn kwetsbaar voor toxines; ze reageren goed op autofagie, evenals de cellen rond eierstokken en testes. Daarom helpt autofagie hormonen in balans te brengen, onder andere bij PCOS. `23:50` ⚠️ *betwist* — [[Autophagy]], [[Endocrine disruptors]]
-- Ftalaten in parfum, cologne, wasmiddel, luchtverfrissers en water zijn volgens Pelz (naar het boek Countdown) de chemische stof die de spermatelling het sterkst verlaagt. `26:27` ⚠️ *betwist* — [[Endocrine disruptors]], [[Toxins]]
+- Hypothalamus en hypofyse (hormoonregeling) hebben geen bloed-hersenbarrière en zijn kwetsbaar voor toxines; ze reageren goed op autofagie, evenals de cellen rond eierstokken en testes. Daarom helpt autofagie hormonen in balans te brengen, onder andere bij PCOS. `23:50` ⚠️ *betwist* — [[Autophagy]], [[Endocrine disruptor]]
+- Ftalaten in parfum, cologne, wasmiddel, luchtverfrissers en water zijn volgens Pelz (naar het boek Countdown) de chemische stof die de spermatelling het sterkst verlaagt. `26:27` ⚠️ *betwist* — [[Endocrine disruptor]], [[Toxins]]
 - Wat je op je huid doet, gaat je lichaam in en beïnvloedt het huidmicrobioom en daarmee de darm; geuren gaan via de reukzenuw direct naar de hippocampus. `27:29` ⚠️ *betwist* — [[Toxins]], [[Microbiome]]
-- BPA-plastic (flessen, bakjes) is een toxine: bij de agouti-muis kwamen genetisch identieke muizen die BPA kregen aan en veranderden van haarkleur; na detox verloren ze gewicht. Dat leidde tot het begrip obesogenen. `30:04` — [[Obesogen]], [[Endocrine disruptors]]
+- BPA-plastic (flessen, bakjes) is een toxine: bij de agouti-muis kwamen genetisch identieke muizen die BPA kregen aan en veranderden van haarkleur; na detox verloren ze gewicht. Dat leidde tot het begrip obesogenen. `30:04` — [[Obesogen]], [[Endocrine disruptor]]
 - We leven in de meest toxische periode in de mensheidsgeschiedenis; de combinatie van voeding, plastic, mentale stress en sociale media trekt ons uit koers (evolutionary mismatch). `31:07` — [[Toxins]], [[Evolutionary mismatch]]
 - Dr. Dale Bredesen (End of Alzheimer's) noemt zeven punten om Alzheimer te voorkomen: detox, metabool schakelen, slaap, menselijke verbinding, de beste oefening voor jou, enzovoort. `32:42` — [[Metabolic switching]]
 - De zes soorten vasten: intermittent (12-16 uur), autofagie (17-72 uur), gut reset (24 uur), fat burner (36 uur), dopamine reset (48 uur) en immune reset (3+ dagen). `19:12` — [[Fasting]], [[Intermittent fasting]]
@@ -135,7 +135,7 @@ Het lichaam is een zelfhelend systeem dat in de moderne wereld (suiker, toxines,
 - **Volg krachttraining, vast en breek je vast met eiwit om af te vallen en spier op te bouwen.** — Dit verandert je lichaamsvorm, ook als de weegschaal weinig beweegt. **Hoe:** Gewichten tillen voor insulinereceptoren, vasten om glucose uit de spier te verwijderen, en je vast verbreken met eiwit (ongeveer 30 g) voor mTOR. `1:54:55` — [[Resistance training]], [[mTOR]]
 - **Combineer nuchter sporten met een eiwitrijke maaltijd daarna.** — Je hebt leaner spieren en gebruikt vervolgens de groeiprikkel. **Hoe:** Train nuchter voor ketonen en spierglucoseverlies; eet daarna ongeveer 30 g eiwit. `18:10` — [[mTOR]], [[Fasting]]
 - **Gebruik MCT-olie in je koffie of een 'fasted snack' (keto cup met MCT en cacaoboter) als je een vastenvenster doet.** — Helpt sneller ketonen te maken en houdt je in vastenstaat. **Hoe:** Pure vetten, zonder koolhydraten of eiwit, zoals een keto cup. `2:06:20` — [[Ketone]], [[Fasting]]
-- **Stop met eten of drinken uit plastic (BPA) waar mogelijk.** — BPA is een obesogeen en hormoonverstoorder. **Hoe:** Kies glas of roestvrij staal voor flessen en bakjes. `29:03` — [[Obesogen]], [[Endocrine disruptors]]
+- **Stop met eten of drinken uit plastic (BPA) waar mogelijk.** — BPA is een obesogeen en hormoonverstoorder. **Hoe:** Kies glas of roestvrij staal voor flessen en bakjes. `29:03` — [[Obesogen]], [[Endocrine disruptor]]
 - **Pas de regel toe: wat je niet wilt eten, smeer je niet op je huid.** — Huid neemt stoffen op en het huidmicrobioom staat in verbinding met de darm. **Hoe:** Controleer ingrediënten van deodorant, parfum en wasmiddel. `27:29` — [[Toxins]], [[Microbiome]]
 - **Zorg voor dagelijkse stoelgang en houd je lymfe in beweging.** — Anders blijven toxines opgeslagen. **Hoe:** Elke dag stoelgang; schrob je oksels met een loofah tijdens het douchen en let op deodorant. `1:42:00` — [[Lymphatic system]]
 - **Laat je vitamine D testen en breng hem boven 30, voor hormoonbalans naar 60-70.** — Onder 30 is het immuunsysteem verzwakt en HRT werkt slechter. **Hoe:** Zon rond 12-13 uur met blote huid, sardines of supplement. `1:39:57` — [[Vitamin D]]
@@ -283,7 +283,7 @@ Het lichaam is een zelfhelend systeem dat in de moderne wereld (suiker, toxines,
 - The End of Alzheimer's - Dale Bredesen
 
 ## Concepten
-[[Fasting]], [[Intermittent fasting]], [[Autophagy]], [[Ketone]], [[Metabolic switching]], [[Metabolic health]], [[Insulin resistance]], [[Blood sugar]], [[Continuous glucose monitor]], [[Dopamine]], [[Sugar addiction]], [[Cortisol]], [[Progesterone]], [[Estrogen]], [[Testosterone]], [[Menstrual cycle]], [[Hormonal hierarchy]], [[Perimenopause]], [[Menopause]], [[Hormone replacement therapy]], [[Toxins]], [[Endocrine disruptors]], [[Obesogen]], [[Microbiome]], [[Gut health]], [[Muscle mass]], [[Resistance training]], [[mTOR]], [[Circadian rhythm]], [[Vitamin D]], [[Magnesium]], [[Zinc]], [[Lymphatic system]], [[Calorie set point]], [[Evolutionary mismatch]], [[Feast-famine cycling]], [[Eating disorder]]
+[[Fasting]], [[Intermittent fasting]], [[Autophagy]], [[Ketone]], [[Metabolic switching]], [[Metabolic health]], [[Insulin resistance]], [[Blood sugar]], [[Continuous glucose monitor]], [[Dopamine]], [[Sugar addiction]], [[Cortisol]], [[Progesterone]], [[Estrogen]], [[Testosterone]], [[Menstrual cycle]], [[Hormonal hierarchy]], [[Perimenopause]], [[Menopause]], [[Hormone replacement therapy]], [[Toxins]], [[Endocrine disruptor]], [[Obesogen]], [[Microbiome]], [[Gut health]], [[Muscle mass]], [[Resistance training]], [[mTOR]], [[Circadian rhythm]], [[Vitamin D]], [[Magnesium]], [[Zinc]], [[Lymphatic system]], [[Calorie set point]], [[Evolutionary mismatch]], [[Feast-famine cycling]], [[Eating disorder]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Vitamine D meten en aanvullen]] *(24 afl.)*

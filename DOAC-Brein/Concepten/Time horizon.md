@@ -34,4 +34,4 @@ afleveringen: 6
 - Napoleon zou noodgevallen laten wachten: 'breng het over twee weken terug'. 99% van de dringende problemen is dan vanzelf opgelost. ⚠️ — [[0617 - How Do You Know When Your Art Is Actually Finished]] `1:20:29`
 
 ## Verwant
-[[Compound interest]], [[Index fund]], [[Artificial intelligence]], [[Bitcoin]], [[Dollar cost averaging]], [[Inflation]], [[Leverage]], [[Wealth]], [[Risk]], [[Cryptocurrency]], [[Scarcity]], [[Asset allocation]], [[Entrepreneurship]], [[Debt]], [[Happiness]]
+[[Compound interest]], [[Index fund]], [[Bitcoin]], [[Artificial intelligence]], [[Dollar cost averaging]], [[Inflation]], [[Leverage]], [[Wealth]], [[Forecasting]], [[Risk]], [[Speculation]], [[Debt]], [[Entrepreneurship]], [[Cryptocurrency]], [[Asset allocation]]

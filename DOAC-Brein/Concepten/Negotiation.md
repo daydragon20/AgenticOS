@@ -122,4 +122,4 @@ afleveringen: 21
 - **Zeven regels voor omgang met donkere persoonlijkheden**: Leg duidelijke grenzen vast en maak regels expliciet → Geef hen geen macht over anderen → Zoek win-wins en gebruik wat hen motiveert (geld, status) → Gebruik de wortel (beloning), niet de stok (straf) → Benadruk jullie gemeenschappelijke identiteit voor feedback → Word detective: zoek ontbrekende verifieerbare details, vooral denkinspanning → Vermijd face-to-face onderhandelen, kies tekst — [[0613 - Can You Spot A Psychopath In 5 Seconds The Science Of Dark Personalities]] `1:16:17`
 
 ## Verwant
-[[Leadership]], [[Resilience]], [[Entrepreneurship]], [[Happiness]], [[Parenting]], [[Authenticity]], [[Self-awareness]], [[Trauma]], [[Communication]], [[Active listening]], [[Purpose]], [[Anxiety]], [[Empathy]], [[Work-life balance]], [[Confidence]]
+[[Leadership]], [[Resilience]], [[Entrepreneurship]], [[Happiness]], [[Parenting]], [[Authenticity]], [[Self-awareness]], [[Trauma]], [[Communication]], [[Active listening]], [[Career]], [[Anxiety]], [[Empathy]], [[Purpose]], [[Work-life balance]]

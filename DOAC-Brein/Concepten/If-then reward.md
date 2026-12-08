@@ -16,4 +16,4 @@ afleveringen: 1
 - Uit ongeveer 50 tot 60 jaar onderzoek: if-then beloningen werken voor simpele taken met korte horizon, maar vernauwen de focus bij complex werk dat oordeel, creativiteit en conceptueel denken vraagt. Betaal eerlijk en goed, en geef daarbovenop autonomie, mastery en purpose. — [[0130 - The Real Trick To Long Term Motivation Daniel Pink]] `12:46`
 
 ## Verwant
-[[Birth lottery]], [[Mimicry]], [[Counterfactual thinking]], [[Pitching]], [[Bias for action]], [[Leadership]], [[Persistence]], [[Social connection]], [[Social comparison]], [[Self-distancing]], [[Purpose]], [[Perspective taking]], [[Interrogative self-talk]], [[Chronotype]], [[Storytelling]]
+[[Social comparison]], [[Storytelling]], [[Regret]], [[Bias for action]], [[Mastery]], [[Counterfactual thinking]], [[Chronotype]], [[Pitching]], [[Creativity]], [[Social connection]], [[Mimicry]], [[Choice architecture]], [[Intrinsic motivation]], [[Persistence]], [[Birth lottery]]

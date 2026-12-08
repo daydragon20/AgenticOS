@@ -16,4 +16,4 @@ afleveringen: 1
 - Een nep-wifi-netwerk met een inlogpagina (captive portal) kan binnen seconden wachtwoorden afvangen en verdwijnt dan zonder spoor. Veel apparaten kunnen dit; op hotelwifi geef je soms ook je kamer- of kaartgegevens. — [[0636 - The Hacker Who Hunts Predators Do These 3 Things Before You Get Hacked!]] `38:03`
 
 ## Verwant
-[[Identity theft]], [[Mobile advertising ID]], [[Faraday bag]], [[Digital footprint]], [[Data breach]], [[Two-factor authentication]], [[Session cookie]], [[Credit freeze]], [[Data broker]], [[VLAN]], [[OSINT]], [[Sextortion]], [[Internet of things]], [[Artificial intelligence]], [[RFID]]
+[[Identity theft]], [[Digital footprint]], [[Remote access trojan]], [[Sextortion]], [[Parental monitoring]], [[RFID]], [[Faraday bag]], [[Data breach]], [[Mobile advertising ID]], [[OSINT]], [[Session cookie]], [[Hardware security key]], [[Zero-day exploit]], [[Internet of things]], [[Online grooming]]

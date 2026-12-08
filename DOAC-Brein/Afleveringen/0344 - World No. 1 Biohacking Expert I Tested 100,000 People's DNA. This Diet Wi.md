@@ -35,7 +35,7 @@ concepten:
   - "[[Social isolation]]"
   - "[[Life expectancy]]"
   - "[[Purpose]]"
-  - "[[Supplementation]]"
+  - "[[Supplements]]"
 status: samengevat
 ---
 # World No. 1 Biohacking Expert: "I Tested 100,000 People's DNA. This Diet Will Kill You!". Fix This Hormone And You'll Fix Your Anxiety! - Gary Brecka
@@ -48,10 +48,10 @@ status: samengevat
 Brecka stelt dat veel klachten (angst, brain fog, ADHD-achtige focusproblemen, hormonale en slaapklachten, hoge bloeddruk) niet 'ons overkomen' maar voortkomen uit voedingstekorten en gebrekkige methylering. Hij pleit voor basisdata (glycemisch profiel, hormonen, vitamine- en mineraaltekorten, eenmalige methyleringstest) in plaats van blind suppleren, en voor een ochtendroutine met mineraalwater met zout, omega-3, zonlicht, aarden/grounden en ademwerk. Veel van zijn mechanistische claims (grounding, alkalisch bloed, PEMF, rood licht, waterstofwater) zijn omstreden of weinig onderbouwd.
 
 ## Inzichten
-- Bij een rottend palmblad onderzoekt een botanicus de bodem op stikstof, niet het blad. Brecka past dit toe op mensen: ziekte komt vaak van binnenuit door een tekort aan grondstoffen. `03:37` — [[Mineral deficiency]], [[Supplementation]]
-- Blind suppleren leidt tot paralyse door analyse; zonder data weet je niet welke grondstof ontbreekt. Mensen kennen hun bedrijfscijfers beter dan hun bloedwaarden. `04:37` — [[Supplementation]], [[Biomarkers]]
+- Bij een rottend palmblad onderzoekt een botanicus de bodem op stikstof, niet het blad. Brecka past dit toe op mensen: ziekte komt vaak van binnenuit door een tekort aan grondstoffen. `03:37` — [[Mineral deficiency]], [[Supplements]]
+- Blind suppleren leidt tot paralyse door analyse; zonder data weet je niet welke grondstof ontbreekt. Mensen kennen hun bedrijfscijfers beter dan hun bloedwaarden. `04:37` — [[Supplements]], [[Biomarkers]]
 - ADD en ADHD zijn volgens Brecka geen aandachtstekort maar attention overload, een overactieve geest; stimulerende middelen zoals Adderall stimuleren het zenuwstelsel in plaats van de geest te kalmeren. `06:42` ⚠️ *betwist* — [[ADHD]]
-- Veel mensen zijn klinisch tekort aan basale grondstoffen (essentiële mineralen, 2 essentiële vetzuren, 8 essentiële aminozuren) maar zoeken eerst in exotische supplementen. `07:45` — [[Mineral deficiency]], [[Supplementation]]
+- Veel mensen zijn klinisch tekort aan basale grondstoffen (essentiële mineralen, 2 essentiële vetzuren, 8 essentiële aminozuren) maar zoeken eerst in exotische supplementen. `07:45` — [[Mineral deficiency]], [[Supplements]]
 - Een genetische methyleringstest doe je eenmaal in je leven en laat zien welke grondstoffen je lichaam wel of niet kan omzetten in bruikbare vorm. `08:51` — [[Methylation]]
 - Het lichaam is niet 'gebroken geboren' maar functioneert niet optimaal door genetische variaties (SNPs) in enzymen; je kunt vaak de functie suppleren in plaats van het gen te repareren. `09:21` — [[Methylation]], [[MTHFR]]
 - Foliumzuur uit groene groenten wordt methylfolaat, dat homocysteïne omzet in methionine dat de geest kalmeert; zo kan een groen blad indirect slaap verbeteren. Dit heet methylering. `09:53` — [[Methylation]], [[Homocysteine]]
@@ -63,12 +63,12 @@ Brecka stelt dat veel klachten (angst, brain fog, ADHD-achtige focusproblemen, h
 - Angst is volgens Brecka fysiologisch vaak een stijging van catecholamines door tekort aan B-vitaminen (methylcobalamin, methylfolaat) die deze stoffen dempen; daarom hebben veel mensen geen duidelijke trigger. `16:37` ⚠️ *betwist* — [[Anxiety]], [[Catecholamine]], [[Vitamin B12]]
 - Echte angststoornissen hebben meestal een duidelijke trigger (hoogtevrees, vliegangst), terwijl angst zonder trigger, levenslang aanwezig, past bij de COMT-variant. `17:38` ⚠️ *betwist* — [[Anxiety]], [[COMT]]
 - Een langzame COMT-variant ('worrier') geeft: 's nachts lichaam moe maar geest wakker, neiging tot worst-case denken, baseline-stressniveau 6 in plaats van 2, overreactie op kleine prikkels. `18:10` ⚠️ *betwist* — [[COMT]], [[Catecholamine]], [[Anxiety]], [[Sleep]]
-- Anti-angstmedicatie werkt bij deze groep vaak niet en maakt zombie-achtig; Brecka stelt dat men eerst moet zien of het lichaam de grondstoffen (B-vitaminen) heeft. `21:19` ⚠️ *betwist* — [[Anxiety]], [[Supplementation]]
+- Anti-angstmedicatie werkt bij deze groep vaak niet en maakt zombie-achtig; Brecka stelt dat men eerst moet zien of het lichaam de grondstoffen (B-vitaminen) heeft. `21:19` ⚠️ *betwist* — [[Anxiety]], [[Supplements]]
 - In een willekeurige groep heeft ongeveer 50 procent een klinisch D3-tekort, meestal ook B12 onder 500, en 25 tot 40 procent hormonale afwijkingen; veel mensen zijn prediabetisch. `22:20` ⚠️ *betwist* — [[Vitamin D3]], [[Vitamin B12]], [[Insulin resistance]]
 - Hoge bloeddruk is in ongeveer 85 procent van de gevallen idiopathisch; Brecka stelt dat verhoogd homocysteïne vaten vernauwt zodat de druk stijgt, terwijl het hart gezond is. `23:54` ⚠️ *betwist* — [[Homocysteine]], [[Hypertension]]
 - Vitamine D3 is het enige vitamine dat het lichaam zelf maakt (uit zon en cholesterol), heeft receptoren in elke cel; tekort geeft verzwakt immuunsysteem, osteopenie en osteoporose. Donkere huid verhoogt het risico op een tekort. `25:28` ⚠️ *betwist* — [[Vitamin D3]], [[Immune system]]
 - Bij lage testosteron helpt vaak herstel van DHEA, D3 en SHBG-factoren, zodat het lichaam zelf weer hormonen maakt zonder externe hormonen. `27:05` ⚠️ *betwist* — [[Testosterone]], [[SHBG]], [[Vitamin D3]]
-- Prediabetes ontstaat niet alleen door suiker; veel geraffineerde koolhydraten (wit meel, rijst, brood, pasta, aardappel, fruit) overbelasten de alvleesklier. `28:07` — [[Insulin resistance]], [[Refined carbohydrates]]
+- Prediabetes ontstaat niet alleen door suiker; veel geraffineerde koolhydraten (wit meel, rijst, brood, pasta, aardappel, fruit) overbelasten de alvleesklier. `28:07` — [[Insulin resistance]], [[Refined carbohydrate]]
 - Aminozuren (tryptofaan, fenylalanine, tyrosine) worden neurotransmitters (serotonine, dopamine); tekorten kunnen tot stemmingsproblemen leiden die als psychische ziekte worden benoemd. `29:10` ⚠️ *betwist* — [[Neurotransmitter]], [[Amino acids]], [[Mental health]]
 - Brecka erkent dat hij kritiek krijgt: hij zegt nooit te hebben beweerd arts te zijn, geeft toe vroeger artikelen te hebben aangehaald in plaats van onderzoek, en wil nu preciezer zijn. `33:19` — [[Scientific rigor]]
 - Levensverzekeraars voorspellen sterfte zeer nauwkeurig: bij de crisis van 2008 vielen 364 banken om en geen enkele levensverzekeraar. Ze hebben data van miljoenen levens inclusief dag, plaats en oorzaak van overlijden. `35:25` ⚠️ *betwist* — [[Life expectancy]]
@@ -91,11 +91,11 @@ Brecka stelt dat veel klachten (angst, brain fog, ADHD-achtige focusproblemen, h
 - Waterstofwater zou ontsteking verlagen en sportprestaties en herstel verbeteren; hij verwijst naar een website met circa 1350 studies; waterstof blijft ongeveer 5 uur in koud water. `1:12:08` ⚠️ *betwist* — [[Hydrogen water]], [[Inflammation]]
 - Ozempic en Wegovy (semaglutide) en tirzepatide (Mounjaro) zijn volgens Brecka geschikt voor ernstige obesitas en type 2 diabetes, maar worden gebruikt uit ijdelheid; risico's zijn vertraagde maaglediging, 'paralytic gut', en spierverlies van een derde tot de helft van het gewichtsverlies. `1:15:16` ⚠️ *betwist* — [[GLP-1]], [[Obesity]]
 - Isolatie halveert volgens zijn verzekeringsdata de levensverwachting; gebroken-hartsyndroom bij oudere partners is echt; zelfs cellen leven in gemeenschap. `1:23:03` ⚠️ *betwist* — [[Social isolation]], [[Loneliness]]
-- Sterfte versnelt volgens hem na pensioen; blue zones hebben verschillende diëten (Singapore veel vlees, Sardinië brood en pasta, Mediterraan olie en vis) maar delen mobiliteit op hoge leeftijd en doel. `1:27:15` ⚠️ *betwist* — [[Purpose]], [[Blue zones]], [[Longevity]]
+- Sterfte versnelt volgens hem na pensioen; blue zones hebben verschillende diëten (Singapore veel vlees, Sardinië brood en pasta, Mediterraan olie en vis) maar delen mobiliteit op hoge leeftijd en doel. `1:27:15` ⚠️ *betwist* — [[Purpose]], [[Blue zone]], [[Longevity]]
 - Levensverzekeraars willen dat je langer leeft, lijfrenteverstrekkers dat je eerder overlijdt; sommige bedrijven doen beide en combineren een lijfrente en levensverzekering op hetzelfde leven. `1:29:48` — [[Life expectancy]], [[Insurance]]
 
 ## Concreet advies
-- **Laat basisdata over je lichaam meten: glycemisch profiel, hormonen en voedingstekorten.** — Zo suppleer je op tekort in plaats van op hype. **Hoe:** Glucose, HbA1c en insuline; hormonen incl. DHEA en SHBG; vitamine D3, magnesium, kalium en B12. `11:57` — [[Biomarkers]], [[Supplementation]]
+- **Laat basisdata over je lichaam meten: glycemisch profiel, hormonen en voedingstekorten.** — Zo suppleer je op tekort in plaats van op hype. **Hoe:** Glucose, HbA1c en insuline; hormonen incl. DHEA en SHBG; vitamine D3, magnesium, kalium en B12. `11:57` — [[Biomarkers]], [[Supplements]]
 - **Doe eenmalig een genetische methyleringstest.** — Het toont welke grondstoffen je lichaam niet kan omzetten, zodat je gericht kunt suppleren. **Hoe:** Test vijf genen: MTHFR, MTR, MTRR, AHCY en COMT. `14:33` — [[Methylation]], [[MTHFR]], [[COMT]]
 - **Gebruik methylfolaat en methylcobalamine in plaats van foliumzuur als je de MTHFR-variant hebt.** — Je lichaam kan foliumzuur niet goed omzetten. **Hoe:** Neem de actieve vormen als supplement; ze zijn goedkoop. *(voor: Mensen met MTHFR-variant of angstklachten met B-vitaminetekort)* *(niet voor: Raadpleeg een arts bij medicijngebruik of aandoeningen; Brecka is geen arts)* `10:55` — [[MTHFR]], [[Vitamin B12]]
 - **Begin de dag met mineraalwater: 10 oz water met een mineraalrijk zout.** — Het levert sporenelementen en natrium; tafelzout bevat die niet. **Hoe:** Voeg Baja Gold zeezout, Celtic zout of als laatste keuze roze Himalayazout toe, roer en drink direct; laat tafelzout weg. `53:01` — [[Sodium]], [[Mineral deficiency]]
@@ -213,7 +213,7 @@ Brecka stelt dat veel klachten (angst, brain fog, ADHD-achtige focusproblemen, h
 > Disease is not happening to us, it's happening within us.
 
 ## Concepten
-[[Methylation]], [[MTHFR]], [[COMT]], [[Catecholamine]], [[Anxiety]], [[ADHD]], [[Homocysteine]], [[Vitamin D3]], [[Vitamin B12]], [[Insulin resistance]], [[Glycemic profile]], [[Testosterone]], [[SHBG]], [[Sodium]], [[Mineral deficiency]], [[Omega-3]], [[Grounding]], [[PEMF]], [[Breathwork]], [[Photobiomodulation]], [[Circadian rhythm]], [[Hydrogen water]], [[GLP-1]], [[Social isolation]], [[Life expectancy]], [[Purpose]], [[Supplementation]]
+[[Methylation]], [[MTHFR]], [[COMT]], [[Catecholamine]], [[Anxiety]], [[ADHD]], [[Homocysteine]], [[Vitamin D3]], [[Vitamin B12]], [[Insulin resistance]], [[Glycemic profile]], [[Testosterone]], [[SHBG]], [[Sodium]], [[Mineral deficiency]], [[Omega-3]], [[Grounding]], [[PEMF]], [[Breathwork]], [[Photobiomodulation]], [[Circadian rhythm]], [[Hydrogen water]], [[GLP-1]], [[Social isolation]], [[Life expectancy]], [[Purpose]], [[Supplements]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Omega-3 via voeding of supplement]] *(10 afl.)*

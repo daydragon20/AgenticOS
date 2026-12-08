@@ -16,4 +16,4 @@ afleveringen: 2
 - Veel mensen slepen zich door het leven met klachten (bijvoorbeeld brood- of pastagevoeligheid) en accepteren het; hij pleit voor educatie en proactiviteit in plaats van naar de dokter gaan als het al fout is. — [[0080 - Professor Green - How To Overcome Life’s Hardest Challenges & Find A Purp]] `1:26:02`
 
 ## Verwant
-[[Purpose]], [[Sleep]], [[Trauma]], [[Happiness]], [[Nutrition]], [[Grief]], [[Relationship patterns]], [[Motivation]], [[Conflict]], [[Gut-brain axis]], [[Authenticity]], [[Hedonic adaptation]], [[Cumulative trauma]], [[Self-diagnosis]], [[Catastrophizing]]
+[[Happiness]], [[Grief]], [[Purpose]], [[Sleep]], [[Nutrition]], [[Trauma]], [[Relationship patterns]], [[Learning]], [[Gut health]], [[Conflict]], [[Boundaries]], [[Opportunity]], [[Medication]], [[Parenting]], [[Gut-brain axis]]

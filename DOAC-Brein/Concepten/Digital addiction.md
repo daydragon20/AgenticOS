@@ -18,4 +18,4 @@ afleveringen: 1
 - Sociale media geven de illusie van verbinding terwijl je thuis zit; echte menselijkheid vraagt fysieke aanwezigheid, en een zoomgesprek voelt transactioneel. — [[0254 - How To TRANSFORM Your Life At Any Moment The Alcoholic Lawyer That Became]] `14:35`
 
 ## Verwant
-[[Plant-based diet]], [[Boundaries]], [[Delegation]], [[Discipline]], [[Alcoholism]], [[Rock bottom]], [[Burnout]], [[Endurance sport]], [[Work-life balance]], [[Comfort zone]], [[Boredom]], [[Partnership]], [[Willingness]], [[Self-worth]], [[Obsession]]
+[[Rock bottom]], [[Intuition]], [[Work-life balance]], [[Recovery]], [[Habit]], [[Mortality]], [[Endurance sport]], [[Boundaries]], [[Plant-based diet]], [[Codependency]], [[Burnout]], [[Partnerships]], [[Obsession]], [[Willingness]], [[Boredom]]

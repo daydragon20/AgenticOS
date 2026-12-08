@@ -17,4 +17,4 @@ afleveringen: 1
 - De cel bracht nieuwe bronnen op, bleef effectief toen de rest gecompromitteerd was, en leverde een zaak op die leidde tot de arrestatie van de mol door de FBI. Het celmodel werd later volgens hen de basis van een CIA-reorganisatie in 2014 onder Brennan. — [[0506 - Former CIA Spies The CIA Tried To Ban This Story! We're Leaving The US by]] `1:47:49`
 
 ## Verwant
-[[Risk assessment]], [[Living in the present]], [[Compartmentalization]], [[Need to know]], [[Double agent]], [[Head trash]], [[Trust]], [[Stress management]], [[Nationalism]], [[Ownership]], [[Rationalization]], [[Elicitation]], [[Espionage]], [[Counterintelligence]], [[Hiring]]
+[[Counterintelligence]], [[Compartmentalization]], [[Risk assessment]], [[Living in the present]], [[Hiring]], [[Geopolitics]], [[Counter-elicitation]], [[Double agent]], [[Nationalism]], [[Surveillance detection]], [[Political polarization]], [[Head trash]], [[Need to know]], [[Gridlock]], [[Espionage]]

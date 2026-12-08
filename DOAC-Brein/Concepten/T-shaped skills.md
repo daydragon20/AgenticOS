@@ -16,4 +16,4 @@ afleveringen: 1
 - Veel bedrijven maken van hun mensen 'rivierstenen' door ze overal beter in te willen maken. Finkelstein kiest voor spikey: uitblinken in één ding en breed genoeg begrijpen om het goed uit te dragen (T-vorm). — [[0245 - Shopify President How To Become A Millionaire For The Price Of A Starbuck]] `21:47`
 
 ## Verwant
-[[Parenting]], [[Rituals]], [[Ikigai]], [[Accountability]], [[Execution]], [[Mentorship]], [[Alpha]], [[Hobby]], [[Mission-driven work]], [[Self-awareness]], [[Skill stacking]], [[Loneliness]], [[Competition]], [[Imposter syndrome]], [[Creator economy]]
+[[Resilience]], [[AI]], [[Execution]], [[Loneliness]], [[Cost of failure]], [[Individual contributor track]], [[Creator economy]], [[Product-market fit]], [[Competition]], [[Anti-fragility]], [[Entrepreneurship]], [[Mission-driven work]], [[Prioritization]], [[Imposter syndrome]], [[Self-awareness]]

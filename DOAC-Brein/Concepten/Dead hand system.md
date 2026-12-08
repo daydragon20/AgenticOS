@@ -13,4 +13,4 @@ afleveringen: 1
 - Het Russische Dead Hand-systeem kan automatisch alle raketten lanceren als sensoren aanvallen detecteren, ook als de leiders dood zijn. — [[0492 - WW3 Threat Assessment The War Has Quietly Started & No One’s Trying to St]] `2:03:59`
 
 ## Verwant
-[[Uranium enrichment]], [[Launch on warning]], [[Open-source intelligence]], [[Rare earth minerals]], [[Unipolar world]], [[Nuclear threshold state]], [[Intelligence]], [[Nuclear attribution]], [[MIRV]], [[Autonomous weapons]], [[Polarization]], [[Media literacy]], [[Civic literacy]], [[Nuclear deterrence]], [[Tactical nuclear weapon]]
+[[Dirty bomb]], [[Nuclear attribution]], [[Cognitive dissonance]], [[Civic literacy]], [[Launch on warning]], [[Rare earth minerals]], [[Nuclear deterrence]], [[Unipolar world]], [[Media literacy]], [[Nuclear threshold state]], [[Tactical nuclear weapon]], [[Intelligence]], [[Autonomous weapons]], [[Deepfake]], [[Nuclear winter]]

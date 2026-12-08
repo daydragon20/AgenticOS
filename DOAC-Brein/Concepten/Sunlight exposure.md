@@ -21,4 +21,4 @@ afleveringen: 1
 - UVA (zonnebank) maakt wel bruin maar geen vitamine D; door glas maak je niets; bij licht bewolkt weer wel wat, bij zware bewolking vrijwel niets. — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]] `1:39:35`
 
 ## Verwant
-[[REM sleep]], [[Coenzyme A]], [[Choline acetyltransferase]], [[Autonomic nervous system]], [[Pantothenic acid]], [[Nicotine]], [[Sleep apnea]], [[Probiotic]], [[Narcolepsy]], [[Chronotype]], [[Headache]], [[Infrared light]], [[Vitamin D]], [[Deep sleep]], [[Vitamin B12]]
+[[Coenzyme A]], [[Narcolepsy]], [[Vitamin B12]], [[Deep sleep]], [[Chronotype]], [[Supplements]], [[Nicotine]], [[Headache]], [[Vitamin D]], [[Vitamin B complex]], [[Fermented food]], [[Acetylcholine]], [[Choline acetyltransferase]], [[REM sleep]], [[Autonomic nervous system]]

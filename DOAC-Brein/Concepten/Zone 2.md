@@ -20,4 +20,4 @@ afleveringen: 1
 - **Attia's wekelijkse trainingsschema**: Ma: onderlichaam, ± 90 minuten zwaar → Wo: armen en schouders → Vr: borst en rug (4 oefeningen elk, supersets, ± 5 werksets) → 3 dagen zone 2 op de fiets (± 140 slagen/min) → 1 dag zware VO2 max-sessie → Warm-up van 20 minuten vóór krachttraining → In de zomer erbij: 3 dagen zwemmen — [[0459 - Anti-Aging Expert (Peter Attia) Anti-aging Cure No One Talks About! 50% C]] `31:54`
 
 ## Verwant
-[[Osteoporosis]], [[Injury prevention]], [[Healthspan]], [[Bone density]], [[Heart rate recovery]], [[Testosterone]], [[Insulin resistance]], [[Muscle mass]], [[Fuel partitioning]], [[Centenarian decathlon]], [[VO2 max]], [[Marginal decade]], [[Electrolytes]], [[Aromatization]], [[Grip strength]]
+[[Heart rate recovery]], [[Electrolytes]], [[Healthspan]], [[VO2 max]], [[Osteoporosis]], [[Visceral fat]], [[Strength training]], [[Dynamic neuromuscular stabilization]], [[Intermittent fasting]], [[Protein]], [[Bone density]], [[Grip strength]], [[Estrogen]], [[Power]], [[Physiologic headroom]]

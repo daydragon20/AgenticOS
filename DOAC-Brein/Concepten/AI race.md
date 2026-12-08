@@ -37,4 +37,4 @@ afleveringen: 2
 - Trump zegt dat wie AI wint wint; Ladish hoopt dat hij van mening verandert, zoals bij COVID (eerst hoax, daarna de snelste vaccinatiecampagne) en dat leiders van AI-bedrijven samen zeggen dat het niet te controleren is. ⚠️ — [[0622 - AI Whistleblower We Haven't Trained Them To Be Good Or Ethical!]] `1:46:17`
 
 ## Verwant
-[[AI alignment]], [[Recursive self-improvement]], [[Universal basic income]], [[Sycophancy]], [[Artificial general intelligence]], [[AI psychosis]], [[Meaning]], [[Narrow AI]], [[AI companion]], [[Montreal Protocol]], [[Whistleblower protection]], [[Inevitability]], [[Attention economy]], [[Social media]], [[Job displacement]]
+[[Universal basic income]], [[Recursive self-improvement]], [[AI alignment]], [[Whistleblower protection]], [[Attention economy]], [[AI psychosis]], [[AI companions]], [[Cognitive dissonance]], [[Inevitability]], [[Narrow AI]], [[Montreal Protocol]], [[Compute governance]], [[Artificial general intelligence]], [[Sycophancy]], [[Job displacement]]

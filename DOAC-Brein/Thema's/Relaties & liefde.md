@@ -6,7 +6,7 @@ type: thema
 167 afleveringen.
 
 ## Kernconcepten
-[[Loneliness]], [[Authenticity]], [[Resilience]], [[Vulnerability]], [[Trauma]], [[Grief]], [[Social media]], [[Active listening]], [[Anxiety]], [[Parenting]], [[Attachment style]], [[Gratitude]], [[Self-awareness]], [[Imposter syndrome]], [[Therapy]], [[Empathy]], [[Work-life balance]], [[Purpose]], [[Marriage]], [[Addiction]], [[Pornography]], [[Boundaries]], [[Communication]], [[Leadership]], [[Sleep]], [[Identity]], [[Artificial intelligence]], [[Depression]], [[People pleasing]], [[Trust]], [[Dopamine]], [[Forgiveness]], [[Mental health]], [[Conflict resolution]], [[Stress]], [[Narcissism]], [[Emotional regulation]], [[Infidelity]], [[Friendship]], [[Alcohol]]
+[[Loneliness]], [[Authenticity]], [[Resilience]], [[Vulnerability]], [[Trauma]], [[Grief]], [[Social media]], [[Active listening]], [[Anxiety]], [[Imposter syndrome]], [[Parenting]], [[Attachment style]], [[Gratitude]], [[Therapy]], [[Self-awareness]], [[Relationships]], [[Empathy]], [[Work-life balance]], [[Purpose]], [[Marriage]], [[Addiction]], [[Pornography]], [[Boundaries]], [[Emotional regulation]], [[Communication]], [[Leadership]], [[Sleep]], [[Identity]], [[Artificial intelligence]], [[Depression]], [[People pleasing]], [[Trust]], [[Dopamine]], [[Forgiveness]], [[Mental health]], [[Conflict resolution]], [[Stress]], [[Narcissism]], [[Infidelity]], [[Friendship]]
 
 ## Afleveringen
 - [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]]

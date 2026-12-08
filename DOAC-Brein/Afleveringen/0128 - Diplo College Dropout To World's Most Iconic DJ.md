@@ -21,14 +21,14 @@ concepten:
   - "[[Work-life balance]]"
   - "[[Gold medal depression]]"
   - "[[Fatherhood]]"
-  - "[[Critics]]"
+  - "[[Criticism]]"
   - "[[Social media]]"
   - "[[Team]]"
   - "[[Mentorship]]"
   - "[[Songwriting]]"
   - "[[Resilience]]"
   - "[[Exercise]]"
-  - "[[Relationship]]"
+  - "[[Relationships]]"
   - "[[Gratitude]]"
 status: samengevat
 ---
@@ -55,7 +55,7 @@ Diplo, een slecht presterende scholier die van school werd gestuurd, bouwde zijn
 - Hij bracht zuidelijke muziek (Miami bass, Memphis rap, crunk) naar Philadelphia, mixte die met 80s-platen en bediende kunststudenten voor wie niemand feesten gaf. `15:27` — [[Niche market]], [[Uniqueness]]
 - Bij Major Lazer deed hij hetzelfde met reggae en dancehall: een genre dat in Amerikaanse clubs niet draaide naar een hoger niveau tillen. `16:27` — [[Niche market]]
 - Door overvloed aan informatie en kunstenaars die om aandacht vechten is een aanstekelijke melodie niet genoeg; je moet iets hebben waardoor mensen nog een keer kijken. `18:01` — [[Uniqueness]]
-- Hij ziet zichzelf als conceptueel kunstenaar die muziek als een wiskundeprobleem benadert, niet als technisch virtuoos; zijn debuutalbum maakte hij met slechte tools (Cool Edit Pro, een sampler) en dat gaf een eigen smaak. `19:02` — [[Imposter syndrome]], [[Creativiteit]]
+- Hij ziet zichzelf als conceptueel kunstenaar die muziek als een wiskundeprobleem benadert, niet als technisch virtuoos; zijn debuutalbum maakte hij met slechte tools (Cool Edit Pro, een sampler) en dat gaf een eigen smaak. `19:02` — [[Imposter syndrome]], [[Creativity]]
 - De technische kant van dj'en is in tien minuten te leren; wat het bijzonder maakt is historische kennis en kunnen aanvoelen wat een publiek nodig heeft (zoals David Rodigan). `21:37` — [[Curation]]
 - In het begin deed hij alsof om een voet tussen de deur te krijgen in de studio. `22:08` — [[Imposter syndrome]]
 - Brazilie: hij ontdekte funk carioca via een mixtape, ging met een tijdschriftbudget (The Fader) naar Brazilie en produceerde met M.I.A. een hit die het genre landelijk legitimeerde. `24:42` — [[Niche market]], [[Curation]]
@@ -69,7 +69,7 @@ Diplo, een slecht presterende scholier die van school werd gestuurd, bouwde zijn
 - Zijn eerste manager werkte een jaar gratis omdat hij erin geloofde en motiveerde hem groter te denken dan de grootste dj van Philadelphia te zijn; hij werkt al 20 jaar met hetzelfde team. `35:30` — [[Team]]
 - Zoek mensen die in je geloven maar je jezelf laten zijn; anders wissel je van manager en vind je geen succes, en kun je altijd opnieuw beginnen met jezelf. `36:32` — [[Team]]
 - Hij zegt ja op alles en zegt volgende keer nee als het slecht was; zijn management weet inmiddels welke vragen niet eens aan hem gesteld worden. `37:34` — [[Work-life balance]]
-- Beroemd zijn betekent dat je de 5% die je niet mag meer voelt dan de liefde; wat telt is de mening van je team en familie, niet van mensen die je niet kennen. `38:35` — [[Critics]], [[Social media]]
+- Beroemd zijn betekent dat je de 5% die je niet mag meer voelt dan de liefde; wat telt is de mening van je team en familie, niet van mensen die je niet kennen. `38:35` — [[Criticism]], [[Social media]]
 - Op sociale media moet je als merk aanwezig zijn (meer eyeballs op TikTok dan YouTube), maar je kunt het uitbesteden en regelmatig loskoppelen. `40:08` — [[Social media]]
 - Jonge rappers met wie hij werkte (Lil Peep, XXXTentacion) stierven; dat maakte hem pleitbezorger voor mentale gezondheid, omdat 20-jarigen nu door iedereen gekend en beoordeeld worden. `41:43` — [[Mental health]]
 - Blokkeer het geluid en concurreer elke dag alleen met jezelf, ook al klinkt het cliche. `42:44` — [[Mental health]]
@@ -83,8 +83,8 @@ Diplo, een slecht presterende scholier die van school werd gestuurd, bouwde zijn
 - Zijn album is een eigen project omdat solo-albums eigendom en volledige opbrengst opleveren, in tegenstelling tot werken voor andermans merk. `52:32` — [[Career]]
 - Het publiek van een dj vernieuwt zich elke drie jaar; hij heeft ongeveer zeven generaties meegemaakt. `54:05` — [[Career]]
 - Het beste advies voor zijn zonen: hen meenemen op tournee zodat ze zien wat het werk echt vraagt; George Foreman III vertelde dat dit hem veranderde. `54:36` — [[Fatherhood]]
-- Daten met een andere artiest is lastig omdat de artiest een façade is en iets anders dan de persoon in de slaapkamer. `56:39` — [[Relationship]]
-- Een emotieloze buitenkant beschermt, maar Diplo zegt dat het waarschijnlijk niet gezond is; hij voelde pas echte levensveranderende liefde bij de geboorte van zijn zoon. `58:14` — [[Relationship]], [[Fatherhood]]
+- Daten met een andere artiest is lastig omdat de artiest een façade is en iets anders dan de persoon in de slaapkamer. `56:39` — [[Relationships]]
+- Een emotieloze buitenkant beschermt, maar Diplo zegt dat het waarschijnlijk niet gezond is; hij voelde pas echte levensveranderende liefde bij de geboorte van zijn zoon. `58:14` — [[Relationships]], [[Fatherhood]]
 
 ## Concreet advies
 - **Vind iets echt unieks en ga er volledig in mee, ook als het vreemd voelt.** — Anders ben je een van honderd klonen van andere dj's of rappers. **Hoe:** Maak het logisch voor jezelf; gebruik wat je als eigen achtergrond hebt (zijn zuidelijke wortels). *(voor: Jonge makers.)* `17:29` — [[Uniqueness]]
@@ -94,7 +94,7 @@ Diplo, een slecht presterende scholier die van school werd gestuurd, bouwde zijn
 - **Volg geen trends maar voorspel de toekomst.** — Een plaat duurt maanden voor hij het publiek bereikt. **Hoe:** Maak iets dat over een half jaar tot een jaar relevant is, zoals Prince, Timbaland en Pharrell. `26:45` — [[Trendsetting]]
 - **Steek alle promo-energie alleen in de nummers die het waard zijn.** — Een goed nummer krijgt maar een kans. **Hoe:** Zet de rest uit en kijk of er iets op TikTok gebeurt. `33:57` — [[Songwriting]]
 - **Kies mensen die in je geloven maar je jezelf laten zijn.** — Anders wissel je van manager en vind je geen succes. **Hoe:** Zoek een manager of team met een passende visie; blijf lang samenwerken. `36:32` — [[Team]]
-- **Luister alleen naar de mening van mensen die je vertrouwt, niet van critici.** — Critici en haters geven een rush maar bepalen je waarde niet. **Hoe:** Hou je aan team en familie; beperk sociale media of laat het uitbesteden. `39:05` — [[Critics]], [[Social media]]
+- **Luister alleen naar de mening van mensen die je vertrouwt, niet van critici.** — Critici en haters geven een rush maar bepalen je waarde niet. **Hoe:** Hou je aan team en familie; beperk sociale media of laat het uitbesteden. `39:05` — [[Criticism]], [[Social media]]
 - **Blokkeer de ruis en concurreer elke dag alleen met jezelf.** — Het leven van een 20-jarige met publieke meningen is zwaar. **Hoe:** Vergelijk je niet met wat anderen online doen. `42:44` — [[Mental health]]
 - **Neem tijd voor jezelf en laat het tempo zakken.** — Anders word je een machine zoals Avicii. **Hoe:** Zeg tegen je team dat bepaalde verplichtingen voorbij zijn; strollen in plaats van 100 mijl per uur. `44:17` — [[Burnout]]
 - **Neem je kinderen mee naar je werk zodat ze zien wat het vraagt.** — Het leert ze het proces; George Foreman III zei dat dit hem veranderde. **Hoe:** Laat ze de dag zien: sportschool, studio, optreden. `54:36` — [[Fatherhood]]
@@ -184,7 +184,7 @@ Diplo, een slecht presterende scholier die van school werd gestuurd, bouwde zijn
 > lean into that so hard
 
 ## Concepten
-[[Discipline]], [[Work ethic]], [[Uniqueness]], [[Niche market]], [[Curation]], [[Imposter syndrome]], [[Trendsetting]], [[Mental health]], [[Burnout]], [[Work-life balance]], [[Gold medal depression]], [[Fatherhood]], [[Critics]], [[Social media]], [[Team]], [[Mentorship]], [[Songwriting]], [[Resilience]], [[Exercise]], [[Relationship]], [[Gratitude]]
+[[Discipline]], [[Work ethic]], [[Uniqueness]], [[Niche market]], [[Curation]], [[Imposter syndrome]], [[Trendsetting]], [[Mental health]], [[Burnout]], [[Work-life balance]], [[Gold medal depression]], [[Fatherhood]], [[Criticism]], [[Social media]], [[Team]], [[Mentorship]], [[Songwriting]], [[Resilience]], [[Exercise]], [[Relationships]], [[Gratitude]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Dankbaarheid als gewoonte]] *(18 afl.)*

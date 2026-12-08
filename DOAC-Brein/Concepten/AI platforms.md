@@ -13,4 +13,4 @@ afleveringen: 1
 - De meeste AI-apps zijn interfaces bovenop vijf of zes grote taalmodellen; je betaalt per gebruik aan OpenAI, Google, Anthropic enz., dus er zijn geen honderden onafhankelijke AI-bedrijven. — [[0499 - Ex-Google Exec (Mo Gawdat) on AI The Next 15 Years Will Be Hell Before We]] `28:07`
 
 ## Verwant
-[[Invention of more]], [[Surveillance]], [[Accountability]], [[Meditation]], [[Meaning]], [[Robotics]], [[Leadership]], [[Entropy]], [[Self-awareness]], [[Journaling]], [[AGI]], [[Future]], [[Mutually assured prosperity]], [[Intelligence explosion]], [[Equality]]
+[[Military spending]], [[Invention of more]], [[Dystopia]], [[Game theory]], [[Mastery]], [[Learning]], [[FACE RIPS]], [[Self-evolving AI]], [[Work-life balance]], [[Critical thinking]], [[Universal basic income]], [[Ethics]], [[Evolution]], [[AI governance]], [[Spirituality]]

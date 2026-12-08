@@ -27,7 +27,7 @@ concepten:
   - "[[Metformin]]"
   - "[[Spermidine]]"
   - "[[Glycine]]"
-  - "[[Telomeres]]"
+  - "[[Telomere]]"
   - "[[Heat shock proteins]]"
   - "[[Sauna]]"
   - "[[Exercise]]"
@@ -69,7 +69,7 @@ Sinclair stelt dat veroudering geen slijtage is maar verlies van epigenetische i
 - Sinclair gelooft niet meer dat een glas rode wijn per dag gezond is; een UK Biobank-hersenscanstudie liet kleinere grijze stof zien bij zelfs een glas per dag. `1:32:07` — [[Alcohol]], [[Polyphenols]]
 - Resveratrol werkte bij normale muizen niet significant als dagelijkse dosis, maar wel om de dag; vandaar zijn idee van 'pulsen' in plaats van dagelijks stapelen. `1:41:23` ⚠️ *betwist* — [[Hormesis]], [[Polyphenols]]
 - Metformine verminderde bij sporters het aantal herhalingen en de spiergroei met ongeveer 5%, vermoedelijk omdat het de energieproductie van mitochondria remt. `1:42:24` ⚠️ *betwist* — [[Metformin]], [[Exercise]]
-- Telomeren van wie regelmatig joggen lijken 10 jaar jonger, maar oorzakelijkheid is niet bewezen; gecontroleerde proeven bij mensen zijn nodig. Methyleringsklokken zijn nu de betere leeftijdsmaat. `1:45:33` — [[Telomeres]], [[DNA methylation]], [[Exercise]]
+- Telomeren van wie regelmatig joggen lijken 10 jaar jonger, maar oorzakelijkheid is niet bewezen; gecontroleerde proeven bij mensen zijn nodig. Methyleringsklokken zijn nu de betere leeftijdsmaat. `1:45:33` — [[Telomere]], [[DNA methylation]], [[Exercise]]
 - Regelmatig saunagebruik hangt samen met minder hart- en vaatziekten en een langer leven (Finse mannen); het mechanisme is onbekend, hitteschokeiwitten zijn een kandidaat. `1:47:05` — [[Sauna]], [[Heat shock proteins]]
 - Koude plons: weinig harde data; mogelijk wel spierherstel, en Sinclair voelt zich er helderder van. `1:48:07` ⚠️ *betwist* — [[Hormesis]]
 - Rood licht kan mitochondria verjongen of versterken, mits de golflengte klopt; het is volgens hem geen onzin. `1:50:09` ⚠️ *betwist* — [[Red light therapy]]
@@ -220,7 +220,7 @@ Sinclair stelt dat veroudering geen slijtage is maar verlies van epigenetische i
 - Now We Are Six - A. A. Milne
 
 ## Concepten
-[[Information theory of aging]], [[Epigenome]], [[DNA methylation]], [[Cellular reprogramming]], [[Sirtuins]], [[NAD]], [[NMN]], [[Hormesis]], [[Xenohormesis]], [[Polyphenols]], [[Intermittent fasting]], [[Autophagy]], [[Ketosis]], [[AMPK]], [[mTOR]], [[Metformin]], [[Spermidine]], [[Glycine]], [[Telomeres]], [[Heat shock proteins]], [[Sauna]], [[Exercise]], [[LDL cholesterol]], [[Sulforaphane]], [[Gerongenesis]], [[Alcohol]], [[Red light therapy]]
+[[Information theory of aging]], [[Epigenome]], [[DNA methylation]], [[Cellular reprogramming]], [[Sirtuins]], [[NAD]], [[NMN]], [[Hormesis]], [[Xenohormesis]], [[Polyphenols]], [[Intermittent fasting]], [[Autophagy]], [[Ketosis]], [[AMPK]], [[mTOR]], [[Metformin]], [[Spermidine]], [[Glycine]], [[Telomere]], [[Heat shock proteins]], [[Sauna]], [[Exercise]], [[LDL cholesterol]], [[Sulforaphane]], [[Gerongenesis]], [[Alcohol]], [[Red light therapy]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Basis weekbeweging]] *(16 afl.)*

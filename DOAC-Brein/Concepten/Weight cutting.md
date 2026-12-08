@@ -16,4 +16,4 @@ afleveringen: 2
 - Een rehydratieclausule beperkt herstel na de weging en 'neemt percentages af van je prestatie'. Hij accepteerde die uit zelfvertrouwen en neemt er volle verantwoordelijkheid voor. — [[0468 - Chris Eubank Jr I Was Paid $ For The Fight! The Night Before, My Dad Fina]] `52:02`
 
 ## Verwant
-[[Grief]], [[Boundaries]], [[Suicide]], [[Regenerative agriculture]], [[Eating disorder]], [[Miscarriage]], [[Rumination]], [[Burnout]], [[Dark side]], [[Childhood trauma]], [[Childhood apraxia of speech]], [[Concussion]], [[Relationships]], [[Flow state]], [[Professional wrestling]]
+[[Grief]], [[Chronic traumatic encephalopathy]], [[IVF]], [[Resilience]], [[Abusive coaching]], [[Mastery]], [[Miscarriage]], [[Childhood trauma]], [[Relationships]], [[Suicide]], [[Creativity]], [[Concussion]], [[Power imbalance]], [[Boundaries]], [[Flow state]]

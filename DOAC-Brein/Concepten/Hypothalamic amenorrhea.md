@@ -18,4 +18,4 @@ afleveringen: 1
 - Het vrouwelijk lichaam is complex en stressverdedigend omdat zwangerschap een zware belasting is; bij ziekte of stress wordt voortplanting uitgeschakeld en kan een zwangerschap eindigen. — [[0523 - Longevity Debate The Truth About Weight Loss, Muscle, and Creatine!]] `1:55:14`
 
 ## Verwant
-[[Menopause]], [[Protein intake]], [[Creatine]], [[Polarized training]], [[Adaptive stress]], [[GLP-1 agonists]], [[Bone density]], [[Inflammation]], [[Collagen]], [[Sleep apnea]], [[Insulin resistance]], [[Muscle mass]], [[VO2 max]], [[Endocrine disruptors]], [[Vitamin D]]
+[[Perimenopause]], [[Time-restricted eating]], [[Sprint interval training]], [[Protein intake]], [[VO2 max]], [[Visceral fat]], [[Vitamin D]], [[Intermittent fasting]], [[Polarized training]], [[Adaptive stress]], [[Bone density]], [[Creatine]], [[GLP-1 agonist]], [[Fertility]], [[HIIT]]

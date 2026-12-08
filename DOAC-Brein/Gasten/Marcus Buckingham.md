@@ -9,4 +9,4 @@ Brits onderzoeker en auteur van First, Break All The Rules, Nine Lies About Work
 - [[0140 - How To Find Ultimate Fulfilment At Work Marcus Buckingham]] — Buckingham stelt dat werkvreugde ontstaat als je dagelijks activiteiten doet waar je energie van krijgt (rode draden) en een manager hebt die jou echt ziet
 
 ## Belangrijkste concepten
-[[Strengths]], [[Weakness]], [[Red threads]], [[Flow]], [[Person-job fit]], [[Employee engagement]], [[Manager]], [[Check-in]], [[Feedback]], [[Idiosyncratic rater effect]], [[Teams]], [[Burnout]], [[Psychometrics]], [[Open-ended questions]], [[Active listening]]
+[[Strengths]], [[Weakness]], [[Red threads]], [[Flow]], [[Person-job fit]], [[Employee engagement]], [[Manager]], [[Check-in]], [[Feedback]], [[Idiosyncratic rater effect]], [[Team]], [[Burnout]], [[Psychometrics]], [[Open-ended question]], [[Active listening]]

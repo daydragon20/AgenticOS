@@ -38,4 +38,4 @@ afleveringen: 4
 - **Drie stappen om aandacht terug te winnen (Haidt)**: Pak je ochtend- en avondroutine aan: bepaal de eerste zeven dingen na het ontwaken, de telefoon komt later. → Zet bijna alle notificaties uit; alleen essentiele zoals taxi-apps. → Haal alle slotmachine-apps van je telefoon. — [[0555 - Are Short-Form Videos Destroying Your Brain The Science Behind Digital Ad]] `2:12:53`
 
 ## Verwant
-[[Social media]], [[Sleep]], [[Universal basic income]], [[Sycophancy]], [[Screen inferiority]], [[Attention crisis]], [[Task switching]], [[Business model]], [[Negativity bias]], [[Anger]], [[Surveillance capitalism]], [[Collective action]], [[Reading]], [[Flow state]], [[Mindfulness]]
+[[Social media]], [[Sleep]], [[Universal basic income]], [[AI companions]], [[Sycophancy]], [[Precommitment]], [[Four-day work week]], [[Creativity]], [[Play]], [[Exercise]], [[Mindfulness]], [[Local sleep]], [[Flow state]], [[Surveillance capitalism]], [[Attention]]

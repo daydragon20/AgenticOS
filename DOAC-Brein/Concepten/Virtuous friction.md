@@ -17,4 +17,4 @@ afleveringen: 1
 - Wie AI-antwoorden kopieert plakt zonder zelf te denken, mist het leereffect; dit is moeilijk te weten, want iemand kan met AI heen en weer hebben gewerkt. — [[0574 - Stanford Neuroscientist What Forgetting Your Dreams Says About Your Brain]] `35:12`
 
 ## Verwant
-[[REM sleep]], [[Sensory substitution]], [[Motivation]], [[Fluid intelligence]], [[Cortex]], [[Social connection]], [[Cognitive reserve]], [[In-group and out-group]], [[Synesthesia]], [[Dreaming]], [[Effort heuristic]], [[Echo chamber]], [[Neuroplasticity]], [[Crystallized intelligence]], [[Social media]]
+[[Motivation]], [[Internal model]], [[Echo chamber]], [[Cognitive dissonance]], [[Synesthesia]], [[Fluid intelligence]], [[Ulysses contract]], [[Effort heuristic]], [[Critical thinking]], [[Creativity]], [[Social connection]], [[Exercise]], [[Dehumanization]], [[Neuroplasticity]], [[Artificial intelligence]]

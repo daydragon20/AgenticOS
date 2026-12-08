@@ -21,4 +21,4 @@ afleveringen: 1
 - **Coastfire-berekening**: Projecteer je jaarlijkse uitgaven op pensioenleeftijd → Reken terug naar het benodigde eindbedrag → Bepaal hoeveel je nu nodig hebt zodat rendement (bijv. 8 procent) het groeit → Stop daarna met sparen voor pensioen en kies vrijer werk — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]] `1:35:27`
 
 ## Verwant
-[[Compound interest]], [[Risk-adjusted return]], [[Cryptocurrency]], [[Inflation]], [[Diversification]], [[Financial independence]], [[Real estate]], [[Bankruptcy]], [[Passive income]], [[Currency debasement]], [[Index fund]], [[Leverage]], [[Mortgage]], [[Sales]], [[Delayed gratification]]
+[[Debt payoff]], [[Bitcoin]], [[Inflation]], [[Mortgage]], [[Expense tracking]], [[Real estate]], [[Dollar cost averaging]], [[Risk-adjusted return]], [[Bankruptcy]], [[Compound interest]], [[Cryptocurrency]], [[Drawdown]], [[Currency debasement]], [[Active vs passive investing]], [[Leverage]]

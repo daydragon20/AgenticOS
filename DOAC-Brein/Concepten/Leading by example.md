@@ -16,4 +16,4 @@ afleveringen: 1
 - Johnson erkent dat hij zijn staf expliciet had moeten vragen niet alleen de regels te volgen maar ook gezien te worden dat ze die volgen, en dat hij het onderzoek naar partygate aan Sue Gray opdroeg die niet zo onpartijdig bleek als verteld. ⚠️ — [[0392 - (EXCLUSIVE) Boris Johnson They Were Looking at Engineering The Virus And]] `01:41:21`
 
 ## Verwant
-[[Infrastructure]], [[Levelling up]], [[Accountability]], [[Education policy]], [[Equality of opportunity]], [[Leadership]], [[Humor]], [[Divorce]], [[Lockdown]], [[Coping mechanism]], [[Sibling rivalry]], [[Purpose]], [[Economic growth]], [[Crisis management]], [[Evidence-based policy]]
+[[Political leadership]], [[Lab leak hypothesis]], [[Forgiveness]], [[Infrastructure]], [[Lockdown]], [[Economic growth]], [[Economic forecasting]], [[Relationships]], [[Divorce]], [[Education policy]], [[Bureaucracy]], [[Zoonotic disease]], [[Evidence-based policy]], [[Mental health]], [[Grief]]

@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 10
+afleveringen: 11
 ---
 # Gut-brain axis
 
-*Komt voor in 10 aflevering(en).*
+*Komt voor in 11 aflevering(en).*
 
 ## Hoe gasten het zien
 - Darmen en stemming, slaap en energie beïnvloeden elkaar wederzijds. — [[0080 - Professor Green - How To Overcome Life’s Hardest Challenges & Find A Purp]]
@@ -16,6 +16,7 @@ afleveringen: 10
 - De darm met zijn microbioom beinvloedt stemming en mentale gezondheid. — [[0316 - The Mental Health Doctor “Sitting Is Increasing Your Anxiety!”, Your Phon]]
 - Driewegsysteem van brein, darmneuronen en microbioom, verbonden via de nervus vagus, hormonen, cytokines en immuuncellen. — [[0502 - Neuroscience Expert Dr. Tara Swart on Evidence We Can Communicate After D]]
 - Het microbioom communiceert met de hersenen via de nervus vagus. — [[0528 - Tim Ferriss 4 Science-Backed Tools That Rewired Decades of Childhood Trau]]
+- Communicatie tussen brein en darm; stress en trauma werken via CRH en cortisol door op motiliteit, barriere en ontsteking. — [[0542 - Leaky Gut Expert This Gut Mistake Leads To Cancer. The Cheap Spice That H]]
 - De darm en het brein communiceren via de nervus vagus; 80% van de signalen gaat van darm naar brein en 20% terug. — [[0549 - The Microbiome Doctor Doctors Were Wrong! The 3 Foods You Should Eat For]]
 
 ## Advies
@@ -47,6 +48,9 @@ afleveringen: 10
 - Pre- en probiotica werken omdat ze ontsteking verminderen; het brein verbruikt minstens 20% van de energie en is gevoelig voor vrije radicalen, vooral de hippocampus, wat geheugenproblemen en dementie kan verklaren. — [[0502 - Neuroscience Expert Dr. Tara Swart on Evidence We Can Communicate After D]] `54:57`
 - Veel van wat over vagusnerfstimulatie rondgaat is pseudowetenschap; de nervus vagus bestaat uit twee bundels met elk ongeveer 100.000 vezels, die vrijwel alle organen raken, inclusief de darmen. — [[0528 - Tim Ferriss 4 Science-Backed Tools That Rewired Decades of Childhood Trau]] `45:08`
 - Bij muizen maakte een microbioomtransplantatie van dikke naar magere muizen de laatste dik, tenzij de nervus vagus eerder doorgesneden was; dat wijst op communicatie darmen-hersenen via de nervus vagus. — [[0528 - Tim Ferriss 4 Science-Backed Tools That Rewired Decades of Childhood Trau]] `54:24`
+- Parkinson begint waarschijnlijk in de darm: verstopping komt vaak jaren voor Parkinson, maar de meeste verstopte mensen krijgen het niet. Na een fecale transplantatie hielden Parkinsonpatienten een jaar later verbetering in beweging. ⚠️ — [[0542 - Leaky Gut Expert This Gut Mistake Leads To Cancer. The Cheap Spice That H]] `19:13`
+- Eenzaamheid heeft een effect op gezondheid en levensduur vergelijkbaar met dagelijks roken; het gaat om gevoelde verbinding, niet om alleen zijn. Stress door eenzaamheid werkt via de brein-darm-as door. — [[0542 - Leaky Gut Expert This Gut Mistake Leads To Cancer. The Cheap Spice That H]] `1:27:10`
+- Een sympathische zenuwstelsel in overdrive offert de darm op; trauma houdt de amygdala aan, zet via CRH en cortisol de stressrespons aan, en verstoort darmmotiliteit en barriere. Trauma van voor het tweede levensjaar kan later gezondheidsklachten geven zonder herinnering. — [[0542 - Leaky Gut Expert This Gut Mistake Leads To Cancer. The Cheap Spice That H]] `1:44:46`
 - Het brein is geen apart orgaan achter een 'ijzeren gordijn' maar reageert op de rest van het lichaam. Stemmingsproblemen en vermoeidheid zijn deels een verkeerde reactie van het brein op signalen uit lichaam en darm. — [[0549 - The Microbiome Doctor Doctors Were Wrong! The 3 Foods You Should Eat For]] `10:24`
 - De nervus vagus is de langste zenuw: 80% van de signalen gaat van darm naar brein, 20% terug. — [[0549 - The Microbiome Doctor Doctors Were Wrong! The 3 Foods You Should Eat For]] `10:55`
 - In alle Zoe-studies meldden deelnemers eerst betere stemming, meer energie en minder honger, nog vóór veranderingen in bloed of darm. Mensen leggen zelf geen verband tussen stemming en eten. — [[0549 - The Microbiome Doctor Doctors Were Wrong! The 3 Foods You Should Eat For]] `09:23`
@@ -56,4 +60,4 @@ afleveringen: 10
 - **Darmvriendelijke soepen en stoofpotten (GAPS-geïnspireerd)**: Kies vezelrijke groenten naar smaak → Voeg eiwit toe: kip, grasgevoerd rund, vis of plantaardig → Kies bouillon: bot, galangal/gember of zeewier → Kook alles zacht en batch-kook voor de week → Voeg langzaam gefermenteerd voedsel toe (zuurkool, kimchi, kefir) — [[0231 - The Food Doctor The 4 Foods You MUST Avoid If You Want To Be Healthy! - D]] `55:33`
 
 ## Verwant
-[[Sleep]], [[Purpose]], [[Gut microbiome]], [[Exercise]], [[Alcohol]], [[Depression]], [[Plant diversity]], [[Intermittent fasting]], [[Fermented food]], [[Ketogenic diet]], [[Sugar]], [[Ultra-processed food]], [[Microbiome]], [[Stress]], [[Social connection]]
+[[Sleep]], [[Exercise]], [[Gut microbiome]], [[Alcohol]], [[Purpose]], [[Fermented food]], [[Trauma]], [[Depression]], [[Time-restricted eating]], [[Plant diversity]], [[Intermittent fasting]], [[Ultra-processed food]], [[Sugar]], [[Polyphenols]], [[Circadian rhythm]]

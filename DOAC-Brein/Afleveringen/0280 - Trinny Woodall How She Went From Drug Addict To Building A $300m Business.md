@@ -17,13 +17,13 @@ concepten:
   - "[[Authenticity]]"
   - "[[Grief]]"
   - "[[Suicide]]"
-  - "[[Post-traumatic stress disorder]]"
+  - "[[Posttraumatic stress disorder]]"
   - "[[Entrepreneurship]]"
   - "[[Ageism]]"
   - "[[Perseverance]]"
   - "[[Fundraising]]"
   - "[[Customer retention]]"
-  - "[[Personalisation]]"
+  - "[[Personalization]]"
   - "[[Persuasion]]"
   - "[[Brand mission]]"
   - "[[Community]]"
@@ -60,19 +60,19 @@ Trinny vertelt hoe ze van verslaving en een leven waarin binnen en buiten niet m
 - We hebben ruimte nodig om de volle omvang van een gevoel te voelen zonder oordeel, schuld of externe factoren; soms kun je dat pas lang later. `23:51` — [[Grief]]
 - Bij overlijden door zelfmoord is rouw complexer: er komen complottheorieën, vragen en de vraag wat je had kunnen doen. Je moet loslaten wat je kunt oprakelen zodat het niet je rouwproces blokkeert. `25:56` — [[Grief]], [[Suicide]]
 - Wie besloten heeft zichzelf te doden, praat er volgens haar meestal niet meer over; ze leerde daardoor op stilte en internaliseren te letten en mensen aan het praten te krijgen. `26:58` — [[Suicide]]
-- Haar partner had hypervigilantie en onbehandelde PTSS uit zijn tijd als paramedicus in het Israëlische leger (pas 20 jaar later gediagnosticeerd); zijn zorg om zijn kinderen draaide om in de overtuiging dat de kinderen beter af waren zonder hem. `27:59` — [[Post-traumatic stress disorder]], [[Suicide]]
+- Haar partner had hypervigilantie en onbehandelde PTSS uit zijn tijd als paramedicus in het Israëlische leger (pas 20 jaar later gediagnosticeerd); zijn zorg om zijn kinderen draaide om in de overtuiging dat de kinderen beter af waren zonder hem. `27:59` — [[Posttraumatic stress disorder]], [[Suicide]]
 - Een rouwtherapeut (Julia Samuel) kwam meteen naar haar huis en gaf haar de woorden om het haar dochter te vertellen; goede begeleiding helpt. `30:39` — [[Grief]]
 - Veel mensen stoppen rouw of trauma weg en merken niet dat het hen verandert tot ze erbij stilstaan. `32:13` — [[Grief]]
 - Leeftijd is een getal; wie een bedrijf wil starten heeft energie, passie, drijfkracht, relentlessness, veerkracht en doorzettingsvermogen nodig; ze begon op 53 en op 16 met haarstrikken. `32:44` — [[Ageism]], [[Entrepreneurship]], [[Perseverance]]
 - Trinny pitchte van 2013 of 2014 af 48 keer en stuurde ongeveer 300 e-mails voordat één investeerder toehapte; het duurde drie jaar tot de lancering. Bezwaren: te weinig volgers (50.000), te oud, wie runt het bedrijf? `34:18` — [[Perseverance]], [[Fundraising]]
-- Ze bleef doorgaan omdat ze het idee goed wist: ze had meer dan 5000 vrouwen een make-over gegeven en kende hun frustratie aan de schoonheidsbalie en dat ze niet durven toegeven iets niet te kunnen. `35:19` — [[Perseverance]], [[Personalisation]]
+- Ze bleef doorgaan omdat ze het idee goed wist: ze had meer dan 5000 vrouwen een make-over gegeven en kende hun frustratie aan de schoonheidsbalie en dat ze niet durven toegeven iets niet te kunnen. `35:19` — [[Perseverance]], [[Personalization]]
 - Ze verkocht haar huis en al haar kleren (twee verkopen, 60.000 pond) om te starten; een groter beeld is belangrijker dan een huis, en wat ben je bereid op te geven om succesvol te zijn? `36:21` — [[Entrepreneurship]]
 - Twijfel is normaal, zelfs bij felle overtuiging; het overkoepelende gevoel is dat je niet terug kunt. `38:56` — [[Perseverance]], [[Entrepreneurship]]
 - Een investeerdersvergadering levert soms advies dat uit een totaal ander bedrijf komt (bijv. nadruk op groei boven retentie); haal er het goede uit. Trinny gelooft dat retentie de basis is waarop je groeit, zoals bij Five Guys. `39:26` — [[Customer retention]], [[Fundraising]]
 - Trinny noemt het een vrouwelijke eigenschap om het hele plaatje te schetsen; tegenover vooral mannelijke investeerders bouwde ze de pitch stap voor stap op (hiermee beginnen we, hieruit volgt dit, dan dat) zodat ze één punt hadden om de puntjes te verbinden. Mensen hebben informatie op verschillende manieren nodig. `40:58` ⚠️ *betwist* — [[Fundraising]], [[Persuasion]]
 - Investeerders vragen vrouwen vaker hoe je je downside beschermt en mannen hoe je je upside maximaliseert; Trinny leerde dit voor te zijn door drie risico-antwoorden kort te noemen en dan op groei in te gaan. `42:01` ⚠️ *betwist* — [[Fundraising]]
 - Toen een investeerder zei dat het alleen voor millennials werkte omdat vrouwen van haar leeftijd niet online make-up kopen, vertrok ze en wist ze dat ze die investeerder niet wilde. Je bepaalt ook of zij bij jou passen: vraag wat ze bijdragen aan andere bedrijven. `43:34` — [[Fundraising]], [[Ageism]]
-- Trinny London groeide volgens haar meer dan 100 procent per jaar over vijf jaar, verkoopt in 180 landen; skincare begon anderhalf jaar eerder en is 38 procent van de omzet met de hoogste retentie; verdeling ongeveer 50 procent VK, 23 procent Australië en 10 procent VS. `45:40` — [[Customer retention]], [[Personalisation]]
+- Trinny London groeide volgens haar meer dan 100 procent per jaar over vijf jaar, verkoopt in 180 landen; skincare begon anderhalf jaar eerder en is 38 procent van de omzet met de hoogste retentie; verdeling ongeveer 50 procent VK, 23 procent Australië en 10 procent VS. `45:40` — [[Customer retention]], [[Personalization]]
 - Haar sterkste punt is begrijpen hoe vrouwen reageren en hoe je iets zo zegt dat het aankomt; van Oprah leerde ze een boodschap drie keer in verschillende vormen te herhalen zodat ze blijft hangen. `47:13` — [[Persuasion]], [[Brand mission]]
 - Ze spreekt een brede doelgroep aan (van verpleegster met 18.000 pond per jaar tot iemand die tien producten koopt); haar eigen ernstige acne maakte haar obsessief over ingrediënten en een eigen lab in Engeland. `48:15` — [[Skincare]], [[Brand mission]]
 - Voor Steven en Trinny voelt voorwaartse beweging stabiel en voltooiing chaotisch; succes is niet een bestemming maar uitdaging, autonomie, een betekenisvol doel en mensen van wie je houdt. `51:23` — [[Success]], [[Hedonic adaptation]]
@@ -196,7 +196,7 @@ Trinny vertelt hoe ze van verslaving en een leven waarin binnen en buiten niet m
 - Grief Works - Julia Samuel
 
 ## Concepten
-[[Addiction]], [[Recovery]], [[Relapse]], [[Imposter syndrome]], [[Authenticity]], [[Grief]], [[Suicide]], [[Post-traumatic stress disorder]], [[Entrepreneurship]], [[Ageism]], [[Perseverance]], [[Fundraising]], [[Customer retention]], [[Personalisation]], [[Persuasion]], [[Brand mission]], [[Community]], [[Success]], [[Hedonic adaptation]], [[Work-life balance]], [[Delegation]], [[Meditation]], [[Skincare]], [[Sunscreen]], [[Lymphatic drainage]], [[Single parenting]]
+[[Addiction]], [[Recovery]], [[Relapse]], [[Imposter syndrome]], [[Authenticity]], [[Grief]], [[Suicide]], [[Posttraumatic stress disorder]], [[Entrepreneurship]], [[Ageism]], [[Perseverance]], [[Fundraising]], [[Customer retention]], [[Personalization]], [[Persuasion]], [[Brand mission]], [[Community]], [[Success]], [[Hedonic adaptation]], [[Work-life balance]], [[Delegation]], [[Meditation]], [[Skincare]], [[Sunscreen]], [[Lymphatic drainage]], [[Single parenting]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Succes breed definiëren]] *(7 afl.)*

@@ -13,4 +13,4 @@ afleveringen: 1
 - Jeugd is geen nadeel: Horner luisterde, leerde van gevestigde namen zoals Ron Dennis en Bernie Ecclestone, en sprak als hij iets te zeggen had, in plaats van tafels te bonken. — [[0186 - Christian Horner The Truth Behind Red Bull Racing's Success!]] `57:10`
 
 ## Verwant
-[[Attention to detail]], [[Delegation]], [[Stress]], [[Motivation]], [[Adaptability]], [[Leadership]], [[Innovation]], [[Breathing]], [[Blame culture]], [[Work-life balance]], [[Team culture]], [[Comfort zone]], [[Complacency]], [[Visualization]], [[Continuous improvement]]
+[[Motivation]], [[Pressure management]], [[Resilience]], [[Visualization]], [[Breathing]], [[Work-life balance]], [[Philanthropy]], [[Team culture]], [[Adaptability]], [[Decision-making speed]], [[Anxiety]], [[Locus of control]], [[Continuous improvement]], [[Recruitment]], [[Comfort zone]]

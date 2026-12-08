@@ -13,4 +13,4 @@ afleveringen: 1
 - Steven vertelt dat zijn bedrijf 'de beste of nummer 1 willen zijn' schrapte omdat het een eindig spel is, en dat een oneindig spel zonder scoreboard andere beslissingen oplevert; met VC's is dat moeilijk. — [[0092 - NotOnTheHighStreet.com Founder Rapid Success Lead To My Darkest Days Holl]] `1:12:20`
 
 ## Verwant
-[[Patience]], [[Leadership]], [[Persistence]], [[Mortality awareness]], [[Good life business]], [[Imposter syndrome]], [[Curation]], [[Purpose]], [[Service]], [[Work-life balance]], [[Dyslexia]], [[Female founders]], [[Authenticity]], [[Brand heart]], [[Venture capital]]
+[[Good life business]], [[Hiring]], [[Marketplace]], [[Work-life balance]], [[Founder burnout]], [[Creativity]], [[Identity]], [[Curation]], [[Patience]], [[Entrepreneurship]], [[Brand heart]], [[Imposter syndrome]], [[Social support]], [[Mortality awareness]], [[Venture capital]]

@@ -26,4 +26,4 @@ afleveringen: 2
 - **Counter-elicitation bij verhoor**: Mirror houding en gebaren van de ondervrager. → Beperk je tot de gevraagde informatie en antwoord kort. → Zwijg tot de volgende vraag, ook bij lange stilte. → Blijf rustig, rep je niet naar de uitgang na de vrijlating. — [[0506 - Former CIA Spies The CIA Tried To Ban This Story! We're Leaving The US by]] `1:38:01`
 
 ## Verwant
-[[Communication]], [[Habit]], [[Discipline]], [[Habituation]], [[PCP model]], [[Bystander effect]], [[Loneliness]], [[FATE model]], [[Blink rate]], [[Milgram experiment]], [[Confidence]], [[Novelty]], [[Mindfulness]], [[Comfort]], [[Composure]]
+[[Communication]], [[Cognitive dissonance]], [[Social needs]], [[Novelty]], [[Habit]], [[Dopamine]], [[Blink rate]], [[Loneliness]], [[PCP model]], [[Confidence]], [[Identity]], [[Mindfulness]], [[Fractionation]], [[Composure]], [[Baseline]]

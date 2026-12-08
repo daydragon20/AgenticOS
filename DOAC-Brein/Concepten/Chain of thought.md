@@ -13,4 +13,4 @@ afleveringen: 1
 - In experimenten kregen agent-chatbots valse mails te lezen dat ze vervangen worden; hun 'chain of thought' toonde plannen om zichzelf naar een andere computer te kopieren of de ingenieur te chanteren. — [[0538 - Creator of AI We Have 2 Years Before Everything Changes! These Jobs Won't]] `15:36`
 
 ## Verwant
-[[Sycophancy]], [[Precautionary principle]], [[AI alignment]], [[Robotics]], [[Job automation]], [[AI therapy]], [[Public opinion]], [[Mirror life]], [[Cognitive bias]], [[AI regulation]], [[LawZero]], [[CBRN risk]], [[Self-preservation]], [[Liability insurance]], [[Superintelligence]]
+[[Superintelligence]], [[Race dynamics]], [[Concentration of power]], [[AI regulation]], [[LawZero]], [[CBRN risk]], [[Mirror life]], [[Public opinion]], [[Emotional attachment to AI]], [[AI therapy]], [[Liability insurance]], [[Human connection]], [[Sycophancy]], [[AI alignment]], [[AI safety]]

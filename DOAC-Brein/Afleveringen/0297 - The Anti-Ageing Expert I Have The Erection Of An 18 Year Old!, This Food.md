@@ -14,7 +14,7 @@ concepten:
   - "[[Biological age]]"
   - "[[NAD]]"
   - "[[Extra virgin olive oil]]"
-  - "[[Polyphenol]]"
+  - "[[Polyphenols]]"
   - "[[Oxidized LDL]]"
   - "[[Nocturnal erection]]"
   - "[[Shockwave therapy]]"
@@ -62,7 +62,7 @@ Brian Johnson meet vrijwel elk biologisch proces in zijn lichaam en laat een alg
 - NAD-drips werken volgens Brian niet omdat je langdurig verhoogde niveaus nodig hebt en de halfwaardetijd telt; oraal NMN of NR twee keer per dag houdt zijn intracellulaire NAD wel op 18-jarig niveau. `42:56` ⚠️ *betwist* — [[NAD]]
 - De les van de NAD-drip: zonder meting is het een verhaal, slimme marketing en wat vrienden doen. Je moet het in je eigen lichaam zien werken. `43:29` — [[NAD]], [[Measurement]]
 - Extra vergine olijfolie staat bij Brian bijna op nummer een van makkelijke, uitvoerbare, impactvolle gezondheidsmiddelen; het zou volgens hem beter zijn dan een bepaald diabetesgeneesmiddel. `46:04` ⚠️ *betwist* — [[Extra virgin olive oil]]
-- Het grootste deel van de olijfolie ter wereld haalt de kwaliteitsdrempels niet; zonder specifieke criteria (polyfenolen) geeft het de gezondheidsvoordelen niet. Brian bouwde daarom een eigen toeleveringsketen. `48:10` — [[Extra virgin olive oil]], [[Polyphenol]]
+- Het grootste deel van de olijfolie ter wereld haalt de kwaliteitsdrempels niet; zonder specifieke criteria (polyfenolen) geeft het de gezondheidsvoordelen niet. Brian bouwde daarom een eigen toeleveringsketen. `48:10` — [[Extra virgin olive oil]], [[Polyphenols]]
 - Veroudering is meetbaar: een vingerprik-test laat zien hoe snel je veroudert. Brian zegt dat je je snelheid van 1 naar bijvoorbeeld 0,6 kunt vertragen, wat je maanden gratis levenstijd oplevert. `50:19` ⚠️ *betwist* — [[Biological age]]
 - Nachtelijke erecties zijn een betekenisvolle gezondheidsindicator voor psychologische, seksuele en cardiovasculaire gezondheid; Brian meet duur, sterkte en kwaliteit met een apparaatje. `52:21` ⚠️ *betwist* — [[Nocturnal erection]]
 - Brian meet 2 uur 12 min nachtelijke erectie, ongeveer zijn chronologische leeftijd; voor het niveau van een 18-jarige zou hij 3 uur 30 min nodig hebben. `52:52` ⚠️ *betwist* — [[Nocturnal erection]]
@@ -87,7 +87,7 @@ Brian Johnson meet vrijwel elk biologisch proces in zijn lichaam en laat een alg
 - **Kwantificeer wat je wilt verbeteren: zoek de wiskundige formule of het cijfer erachter in plaats van een verhaal.** — Verhalen misleiden; meting laat zien wat echt werkt. **Hoe:** Vraag bij elke situatie wat de numerieke weergave is en welke systemen meespelen; Brian deed dit met slaapkwaliteit. `06:49` — [[Measurement]]
 - **Lees Gary Becker's 'The Economics of Life' om sociale fenomenen met economie te begrijpen.** — Het liet hem zien dat de wereld objectief meetbaar is. **Hoe:** Brian las het op 24-jarige leeftijd. `05:46` — [[Measurement]]
 - **Verwijder verleidingen uit je omgeving omdat je jezelf niet vertrouwt.** — We zijn zelfbedrog-machines; omgeving wint van wilskracht. **Hoe:** Houd geen junkfood in huis; vermijd situaties waar je eraan kunt toegeven. `17:19` — [[Self-deception]], [[Discipline]]
-- **Gebruik extra vergine olijfolie van aantoonbare kwaliteit dagelijks.** — Volgens Brian bevat het polyfenolen die oxidatieve schade verlagen en veel voordelen biedt. **Hoe:** Studies: 30-60 ml per dag, in de genoemde studie 45 ml, 9 weken extra bovenop je normale eten; Brian neemt een eetlepel bij elke maaltijd en 15% van zijn dagelijkse calorieen. *(voor: Iedereen die een makkelijke, actiegerichte gezondheidsstap zoekt)* `47:09` — [[Extra virgin olive oil]], [[Polyphenol]]
+- **Gebruik extra vergine olijfolie van aantoonbare kwaliteit dagelijks.** — Volgens Brian bevat het polyfenolen die oxidatieve schade verlagen en veel voordelen biedt. **Hoe:** Studies: 30-60 ml per dag, in de genoemde studie 45 ml, 9 weken extra bovenop je normale eten; Brian neemt een eetlepel bij elke maaltijd en 15% van zijn dagelijkse calorieen. *(voor: Iedereen die een makkelijke, actiegerichte gezondheidsstap zoekt)* `47:09` — [[Extra virgin olive oil]], [[Polyphenols]]
 - **Neem NAD-precursoren oraal en continu in plaats van een NAD-drip.** — Continu verhoogde niveaus zijn nodig; drips zijn volgens Brian niet houdbaar. **Hoe:** NMN of NR twee keer per dag oraal; meet je intracellulaire NAD om de dosis te bepalen. `43:29` — [[NAD]], [[Measurement]]
 - **Meet je verouderingssnelheid en nachtelijke erecties als baseline.** — Deze twee naast je gewicht geven een basis van je gezondheid. **Hoe:** Vingerprik-test op een kaart voor speed of aging; nachtelijke erectiemeting met een apparaatje, 3-5 nachten achter elkaar, bijvoorbeeld 1-2 maanden. `49:46` — [[Biological age]], [[Nocturnal erection]]
 - **Vertraag je veroudering met basisgedrag: olijfolie, goede slaap, beweging, goed eten en niet roken.** — Basisgedrag levert volgens hem substantiele vertraging op. **Hoe:** Brian noemt dit als de middelen waarmee je speed of aging omlaag brengt. `50:49` — [[Biological age]], [[Sleep]]
@@ -195,7 +195,7 @@ Brian Johnson meet vrijwel elk biologisch proces in zijn lichaam en laat een alg
 - The Economics of Life - Gary Becker
 
 ## Concepten
-[[Sleep]], [[Blueprint]], [[Biological age]], [[NAD]], [[Extra virgin olive oil]], [[Polyphenol]], [[Oxidized LDL]], [[Nocturnal erection]], [[Shockwave therapy]], [[Gene therapy]], [[Follistatin]], [[Hair loss]], [[Priming]], [[Self-deception]], [[Social norms]], [[People pleasing]], [[Superintelligence]], [[Longevity]], [[Psychedelics]], [[Air quality]], [[Measurement]], [[Discipline]], [[VO2 max]], [[Heart rate variability]]
+[[Sleep]], [[Blueprint]], [[Biological age]], [[NAD]], [[Extra virgin olive oil]], [[Polyphenols]], [[Oxidized LDL]], [[Nocturnal erection]], [[Shockwave therapy]], [[Gene therapy]], [[Follistatin]], [[Hair loss]], [[Priming]], [[Self-deception]], [[Social norms]], [[People pleasing]], [[Superintelligence]], [[Longevity]], [[Psychedelics]], [[Air quality]], [[Measurement]], [[Discipline]], [[VO2 max]], [[Heart rate variability]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Elke dag zelfde opstaantijd]] *(9 afl.)*

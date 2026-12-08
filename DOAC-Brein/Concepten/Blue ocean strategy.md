@@ -13,4 +13,4 @@ afleveringen: 1
 - Blauwe oceanen duren in het AI-tijdperk maanden in plaats van jaren: marketing- en socialmediabureaus waren in 2014 blauw, nu concurreren ze marges weg; de grote vier-vijf bureaus verliezen winst en marktaandeel. — [[0563 - Daniel Priestley Plumbers Out-Earning Lawyers and a Warning About 2029]] `34:27`
 
 ## Verwant
-[[Technologie & AI]], [[Meaningful struggle]], [[Personal brand]], [[Value creation loop]], [[Marketing & sales]], [[Passive income]], [[Pause reflect document]], [[Product-market fit]], [[Algorithmic media]], [[Validation]], [[Relatability]], [[Parasocial relationship]], [[Carrière & werk]], [[Entrepreneurship]], [[Price signal]]
+[[Marketing & sales]], [[Carrière & werk]], [[Algorithmic media]], [[Personal intellectual property]], [[Relatability]], [[Universal basic income]], [[Lifestyle business]], [[Product-market fit]], [[Value creation loop]], [[Entrepreneurship]], [[AI bubble]], [[Passive income]], [[Pause reflect document]], [[Generalist]], [[Technologie & AI]]

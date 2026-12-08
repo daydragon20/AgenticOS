@@ -19,4 +19,4 @@ afleveringen: 1
 - **Dark retreat**: Kies 7 tot 49 dagen (korte versies van uren of een weekend bestaan) → Zit in een dubbelwandige kamer of grot, volledig donker → Dagen 1-2: veel slapen door melatonine uit de pijnappelklier → Na ca. twee dagen: lichtpulsen en vonken, daarna lichtgevende muren → Na 3-5 dagen: beelden van dieren en later wezens of godheden → Na afloop: meer levensvreugde, minder doodsangst, meer mededogen en bereidheid risico te nemen — [[0502 - Neuroscience Expert Dr. Tara Swart on Evidence We Can Communicate After D]] `1:00:08`
 
 ## Verwant
-[[Altered states of consciousness]], [[Neuroaesthetics]], [[Latent inhibition]], [[Inflammation]], [[Signs]], [[Novelty salience]], [[Reticular activating system]], [[Hebbian learning]], [[Purpose]], [[Gut-brain axis]], [[Confirmation bias]], [[Vagus nerve]], [[Trauma]], [[Shared vulnerability model]], [[Fascia]]
+[[Fascia]], [[Vagus nerve]], [[Latent inhibition]], [[Terminal lucidity]], [[Intuition]], [[Hebbian learning]], [[Creativity]], [[Near-death experience]], [[Somatic therapy]], [[Dysbiosis]], [[Signs]], [[Neuroaesthetics]], [[Inflammation]], [[Gratitude]], [[Consciousness]]

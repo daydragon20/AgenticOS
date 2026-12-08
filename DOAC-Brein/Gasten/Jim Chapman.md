@@ -9,4 +9,4 @@ Britse YouTuber, presentator, model en scenarioschrijver met zes tot acht miljoe
 - [[0078 - Jim Chapman Overcoming Failure Anxiety, Finding Love & Life-Changing Ther]] — Jim leerde uit een jeugd met een gewelddadige, onvoorspelbare vader dat je dezelfde kaarten kunt krijgen als een ander en toch anders reageert
 
 ## Belangrijkste concepten
-[[Domestic abuse]], [[Generational trauma]], [[Empathy]], [[Self-awareness]], [[Therapy]], [[Worry]], [[Workaholism]], [[Anxiety]], [[Independence]], [[Ego]], [[Identity]], [[Online harassment]], [[Money]], [[Contentment]], [[Love language]]
+[[Domestic abuse]], [[Generational trauma]], [[Empathy]], [[Self-awareness]], [[Therapy]], [[Worry]], [[Workaholism]], [[Anxiety]], [[Independence]], [[Ego]], [[Identity]], [[Online harassment]], [[Money]], [[Contentment]], [[Love languages]]

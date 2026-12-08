@@ -24,7 +24,7 @@ concepten:
   - "[[GLP-1 agonist]]"
   - "[[Coffee]]"
   - "[[Hydration]]"
-  - "[[Supplement]]"
+  - "[[Supplements]]"
   - "[[Alcohol]]"
   - "[[Circadian rhythm]]"
   - "[[Sleep]]"
@@ -47,9 +47,9 @@ Spector stelt dat voedselkwaliteit, vezels en een gevarieerd darmmicrobioom veel
 ## Inzichten
 - Slechte voeding leidt tot een epidemie van chronische ziekten (kanker, hart, diabetes, obesitas) en kost het VK bijna 60 miljard pond per jaar; het raakt ook mentale gezondheid en economie, niet alleen gewicht. `02:06` — [[Weight loss]], [[Gut microbiome]]
 - Zichtbaar fit zijn is geen bewijs van gezondheid: ziekte kan decennia vooruit groeien. Voor mensen van 20 en 30 werkt het argument van mentale gezondheid en energie beter dan dat van later risico. `04:41` — [[Gut microbiome]]
-- Minder dan 5 procent van de bevolking krijgt te weinig eiwit voor normale activiteit of spieropbouw, want eiwit zit in bijna al het eten, ook pasta en granen. De focus op eiwit is volgens hem marketing. `05:44` — [[Protein]], [[Supplement]]
+- Minder dan 5 procent van de bevolking krijgt te weinig eiwit voor normale activiteit of spieropbouw, want eiwit zit in bijna al het eten, ook pasta en granen. De focus op eiwit is volgens hem marketing. `05:44` — [[Protein]], [[Supplements]]
 - Teveel eiwit wordt niet gratis uitgeplast maar grotendeels omgezet in suikers en vet, omdat het lichaam eiwit niet als eiwit opslaat. `08:24` ⚠️ *betwist* — [[Protein]]
-- Wie echt extra eiwit nodig kan hebben: ouderen die weinig eten, zieken, mensen op medicatie, strikte vegetariers of veganisten die weinig eten, en bodybuilders die tegelijk willen afvallen. `07:22` — [[Protein]], [[Supplement]]
+- Wie echt extra eiwit nodig kan hebben: ouderen die weinig eten, zieken, mensen op medicatie, strikte vegetariers of veganisten die weinig eten, en bodybuilders die tegelijk willen afvallen. `07:22` — [[Protein]], [[Supplements]]
 - Vezel was vroeger 'roughage' die de darmen schoonschraapte; nu weten we dat het voedsel is voor darmmicroben en cruciaal voor gezondheid, kanker, mentale gezondheid en levensduur. `13:09` — [[Fiber]], [[Gut microbiome]]
 - Microben leven van diversiteit: als je ze niet de juiste voeding geeft, overleven nieuwe microben (van een partner, huisdier of buitenleven) niet. Vezelvariatie is de 'meststof'. `19:56` — [[Gut microbiome]], [[Plant diversity]]
 - Noten en zaden tellen als planten, zijn rijk aan vezel en eiwit en voeden honderden tot duizenden soorten microben; een pot met 10 soorten is een snelle manier om 10 planten per week binnen te krijgen. `16:49` — [[Plant diversity]], [[Fiber]], [[Protein]]
@@ -84,10 +84,10 @@ Spector stelt dat voedselkwaliteit, vezels en een gevarieerd darmmicrobioom veel
 - Calorie-tellen is volgens obesitasexperts achterhaald: voedselkwaliteit, structuur van voedsel en individuele verschillen maken het onbruikbaar; 80 procent van de mensen die calorieen beperkt komt snel weer aan. `1:17:54` ⚠️ *betwist* — [[Calorie counting]], [[Weight loss]]
 - Calorierestrictie en extra sporten laten het hongersignaal stijgen; alleen middelen die het hongersignaal in de hersenen uitschakelen werken, wat de jojo verklaart. `1:19:57` — [[Calorie counting]], [[GLP-1 agonist]], [[Weight loss]]
 - Sporten alleen is een slechte manier om overtollig vet kwijt te raken: studies tonen dat evenveel mensen aankomen als afvallen; het metabolisme vertraagt, honger stijgt en mensen compenseren onbewust met eten. Sport blijft goed voor hersenen, hart en ziekten. `1:21:30` ⚠️ *betwist* — [[Weight loss]], [[Calorie counting]]
-- De meeste supplementen zijn waardeloos; er is weinig bewijs dat gebruikers gezonder zijn dan niet-gebruikers en een 'verzekering' is net zo goed schadelijk als nuttig. `1:24:35` — [[Supplement]]
-- Vitamine D kan nuttig zijn voor mensen met een donkere huid die in noordelijke streken wonen (bijv. Schotland) en weinig zon krijgen, omdat ze minder vitamine D aanmaken. `1:25:05` — [[Supplement]]
-- Grote studies tonen dat vitamine D en calcium osteoporose niet voorkomen; calciumsupplementen geven geen bot- of spiervoordeel en kunnen het hart schaden, omdat je het in een klont binnenkrijgt in plaats van langzaam uit groenten. `1:26:10` ⚠️ *betwist* — [[Supplement]]
-- Omega-3 voorkomt volgens de trials geen hartziekte of andere grote ziekten, tenzij je net een hartaanval hebt gehad. `1:28:16` ⚠️ *betwist* — [[Supplement]]
+- De meeste supplementen zijn waardeloos; er is weinig bewijs dat gebruikers gezonder zijn dan niet-gebruikers en een 'verzekering' is net zo goed schadelijk als nuttig. `1:24:35` — [[Supplements]]
+- Vitamine D kan nuttig zijn voor mensen met een donkere huid die in noordelijke streken wonen (bijv. Schotland) en weinig zon krijgen, omdat ze minder vitamine D aanmaken. `1:25:05` — [[Supplements]]
+- Grote studies tonen dat vitamine D en calcium osteoporose niet voorkomen; calciumsupplementen geven geen bot- of spiervoordeel en kunnen het hart schaden, omdat je het in een klont binnenkrijgt in plaats van langzaam uit groenten. `1:26:10` ⚠️ *betwist* — [[Supplements]]
+- Omega-3 voorkomt volgens de trials geen hartziekte of andere grote ziekten, tenzij je net een hartaanval hebt gehad. `1:28:16` ⚠️ *betwist* — [[Supplements]]
 - Alcohol vergroot over het algemeen het risico op ziekten; rode wijn lijkt het hartrisico met ongeveer 30 procent te verlagen, maar niet kanker of sommige beroertes, en het venster is klein. Het positieve zit mogelijk in gefermenteerde druiven, niet in alcohol. `1:30:24` ⚠️ *betwist* — [[Alcohol]], [[Fermented food]]
 - Slecht slapen geeft een grotere suikerpiek van hetzelfde eten, meer suikerdip, meer honger en trek in koolhydraten; slechte slapers hebben ook minder gezonde darmmicroben, richting van oorzaak onbekend. `1:32:29` — [[Sleep]], [[Glycemic response]], [[Gut microbiome]]
 - Consistent slapen en wakker worden is goed voor suikerrespons en microben; twee uur verschil in het weekend verstoort beide. `1:33:31` — [[Sleep]], [[Circadian rhythm]], [[Gut microbiome]]
@@ -96,7 +96,7 @@ Spector stelt dat voedselkwaliteit, vezels en een gevarieerd darmmicrobioom veel
 - Zoe vond in korte tijd 4000 nieuwe microbensoorten; toekomstig onderzoek kan combinaties voorspellen die kanker of hartziekte voorkomen of de werking van medicatie en hormoontherapie versterken. `1:39:15` — [[Gut microbiome]], [[Personalized nutrition]]
 
 ## Concreet advies
-- **Eet in plaats van eiwitpoeder gewoon normaal voedsel met eiwit.** — De meeste mensen krijgen al ongeveer twee keer te veel; extra poeder wordt omgezet in suiker en vet. **Hoe:** Pasta, granen, noten, zaden, peulvruchten en gewone maaltijden leveren genoeg. Een ontbijt met ruim 30 gram eiwit is genoeg om herstel op gang te brengen. *(voor: Gezonde volwassenen met normaal eetpatroon)* *(niet voor: Ouderen die weinig eten, zieken, strikte vegetariers of veganisten met weinig intake, bodybuilders die willen afvallen)* `07:52` — [[Protein]], [[Supplement]]
+- **Eet in plaats van eiwitpoeder gewoon normaal voedsel met eiwit.** — De meeste mensen krijgen al ongeveer twee keer te veel; extra poeder wordt omgezet in suiker en vet. **Hoe:** Pasta, granen, noten, zaden, peulvruchten en gewone maaltijden leveren genoeg. Een ontbijt met ruim 30 gram eiwit is genoeg om herstel op gang te brengen. *(voor: Gezonde volwassenen met normaal eetpatroon)* *(niet voor: Ouderen die weinig eten, zieken, strikte vegetariers of veganisten met weinig intake, bodybuilders die willen afvallen)* `07:52` — [[Protein]], [[Supplements]]
 - **Verhoog je vezelinname met een handvol noten of zaden per dag.** — Vezel voedt darmmicroben en verlaagt risico op kanker en vroegtijdig overlijden. **Hoe:** 5 gram extra vezel (een handvol) verlaagt het risico op overlijden met 14-15 procent, twee handjes ongeveer 30 procent. Het gemiddelde is 20 gram per dag in het VK. `13:40` — [[Fiber]], [[Plant diversity]]
 - **Maak een diversiteitspot met noten en zaden.** — Telt direct voor 10 planten per week en geeft vezel en eiwit. **Hoe:** Ongeveer 10 soorten noten en zaden in een pot, aanvullen bij nieuwe vondsten, strooien over yoghurt, kefir of salade. `15:45` — [[Plant diversity]], [[Fiber]]
 - **Streef naar 30 verschillende planten per week.** — Meer diversiteit geeft meer microbensoorten en een beter immuunsysteem, minder allergieen en betere stemming. **Hoe:** Varieer maaltijden, eet niet elke dag dezelfde lunch, tel noten, zaden, kruiden, peulvruchten en granen mee. `17:20` — [[Plant diversity]], [[Gut microbiome]]
@@ -116,8 +116,8 @@ Spector stelt dat voedselkwaliteit, vezels en een gevarieerd darmmicrobioom veel
 - **Gebruik geen mondwater of zoetstofkauwgom als gewoonte.** — Vermindert goede microben en kan zoetvoorkeur verhogen. **Hoe:** Kies water en gewone mondhygiene; gebruik kauwgom niet compulsief. `1:13:14` — [[Mouthwash]], [[Artificial sweetener]]
 - **Breng je ultrabewerkt voedsel terug van ongeveer 60 procent naar minder dan 20 procent van je eten.** — Verandert hongersignalen en verbetert gewicht zonder jojo. **Hoe:** Vervang eerst snacks en kant-en-klaar, dan denk in 30 planten per week in plaats van calorieen. `1:16:54` — [[Ultra-processed food]], [[Weight loss]]
 - **Scheid sport van afvallen en pak het via voeding aan.** — Honger en compensatiegedrag nemen toe. **Hoe:** Blijf sporten voor hersenen en hart, maar verwacht geen vetverlies alleen via sport. `1:22:00` — [[Weight loss]]
-- **Neem vitamine D bij een donkere huid in een noordelijk land, vooral in de winter.** — Donkere huid maakt minder vitamine D aan bij weinig zon. **Hoe:** Alleen bij echte kans op tekort; overleg indien nodig. *(voor: Donkerhuidige mensen in noordelijke streken, mensen die zich bedekken)* `1:25:05` — [[Supplement]]
-- **Bouw een goed dieet in plaats van een multivitamine als verzekering.** — Geen aangetoonde voordelen van multivitaminen, calcium of omega-3 voor gezonde mensen. **Hoe:** Investeer in vezels en planten. `1:27:45` — [[Supplement]]
+- **Neem vitamine D bij een donkere huid in een noordelijk land, vooral in de winter.** — Donkere huid maakt minder vitamine D aan bij weinig zon. **Hoe:** Alleen bij echte kans op tekort; overleg indien nodig. *(voor: Donkerhuidige mensen in noordelijke streken, mensen die zich bedekken)* `1:25:05` — [[Supplements]]
+- **Bouw een goed dieet in plaats van een multivitamine als verzekering.** — Geen aangetoonde voordelen van multivitaminen, calcium of omega-3 voor gezonde mensen. **Hoe:** Investeer in vezels en planten. `1:27:45` — [[Supplements]]
 - **Houd consistente slaaptijden aan, ook in het weekend.** — Verbetert suikerrespons en microben. **Hoe:** Verschil tussen werkdagen en weekend liefst onder 1,5-2 uur. `1:33:31` — [[Sleep]], [[Circadian rhythm]]
 - **Gebruik eten en vasten om jetlag te verminderen.** — Eettijden stellen de klok mogelijk sterker dan licht. **Hoe:** Vast in het vliegtuig en eet in de tijdzone van bestemming. `1:35:38` — [[Circadian rhythm]]
 - **Denk bij elke maaltijd: wat zouden mijn darmmicroben willen?** — Als dat klopt, volgt de rest. **Hoe:** Kies voeding met vezels, variatie en weinig ultrabewerking. `1:40:50` — [[Gut microbiome]]
@@ -230,7 +230,7 @@ Spector stelt dat voedselkwaliteit, vezels en een gevarieerd darmmicrobioom veel
 - Spoon Fed - Tim Spector
 
 ## Concepten
-[[Gut microbiome]], [[Fiber]], [[Protein]], [[Plant diversity]], [[Fermented food]], [[Ultra-processed food]], [[Health halo]], [[Emulsifier]], [[Artificial sweetener]], [[Snacking]], [[Calorie counting]], [[Weight loss]], [[GLP-1 agonist]], [[Coffee]], [[Hydration]], [[Supplement]], [[Alcohol]], [[Circadian rhythm]], [[Sleep]], [[Glycemic response]], [[8020 rule]], [[Personalized nutrition]], [[Probiotic]], [[Mouthwash]]
+[[Gut microbiome]], [[Fiber]], [[Protein]], [[Plant diversity]], [[Fermented food]], [[Ultra-processed food]], [[Health halo]], [[Emulsifier]], [[Artificial sweetener]], [[Snacking]], [[Calorie counting]], [[Weight loss]], [[GLP-1 agonist]], [[Coffee]], [[Hydration]], [[Supplements]], [[Alcohol]], [[Circadian rhythm]], [[Sleep]], [[Glycemic response]], [[8020 rule]], [[Personalized nutrition]], [[Probiotic]], [[Mouthwash]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Afvallen via voeding, sport als aanvulling]] *(15 afl.)*

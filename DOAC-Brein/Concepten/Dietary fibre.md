@@ -13,4 +13,4 @@ afleveringen: 1
 - Ede weerlegt gangbare vezelclaims: vezel dempt glucosepieken bij een koolhydraatrijk dieet, maar je kunt de pieken beter vermijden. Het 'bezem van de darm'-idee is volgens haar onbewezen en vezel is per definitie niet verteerbaar. Butyraat voor darmcellen kan ook uit ketonen komen. ⚠️ — [[0429 - Keto Diet Specialist What The Keto Diet Is Really Doing To Your Body! Can]] `1:22:30`
 
 ## Verwant
-[[Keto flu]], [[Insulin resistance]], [[Epilepsy]], [[Metabolic psychiatry]], [[Bipolar disorder]], [[Weight loss]], [[Electrolytes]], [[Neuroinflammation]], [[Food addiction]], [[Seed oils]], [[Metabolic flexibility]], [[Oxidative stress]], [[ADHD]], [[Anxiety]], [[Behavior change]]
+[[Food addiction]], [[Electrolytes]], [[Seed oil]], [[Ketone meter]], [[ADHD]], [[Elimination diet]], [[Cortisol]], [[Intermittent fasting]], [[Vegan diet]], [[Weight loss]], [[Oxidative stress]], [[Metabolic flexibility]], [[Anxiety]], [[Keto flu]], [[Continuous glucose monitor]]

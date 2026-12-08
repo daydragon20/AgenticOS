@@ -15,4 +15,4 @@ afleveringen: 1
 - Jonge ondernemers maken van vertrek een persoonlijk verhaal vol angst; met meer ervaring zie je het als onvermijdelijk systeem. — [[0099 - How I Built 5 Multi-Million Dollar Companies Marcia Kilgore]] `34:18`
 
 ## Verwant
-[[Passion]], [[Delegation]], [[Discipline]], [[Idea filtering]], [[Motivation]], [[Scarcity]], [[Trust]], [[Deathbed test]], [[Honesty]], [[Leadership]], [[Innovation]], [[Customer experience]], [[Curiosity]], [[Imposter syndrome]], [[Emotional intelligence]]
+[[Active listening]], [[Motivation]], [[Resilience]], [[Word of mouth]], [[Hiring]], [[Growth mindset]], [[Retail]], [[Mental model]], [[Work-life balance]], [[Relationships]], [[Lifelong learning]], [[Community]], [[Career change]], [[Creativity]], [[Exit strategy]]

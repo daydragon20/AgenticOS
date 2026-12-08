@@ -51,4 +51,4 @@ afleveringen: 9
 - **Startup naast een baan**: Behoud je baan en zorg voor een stabiele kasstroom → Presteer net boven ontslagniveau en gebruik je vrije tijd en reistijd voor je bedrijf → Kloon een bestaand model en laat een prototype aan echte klanten zien → Luister naar waar de klant echt pijn heeft en bouw dat uit → Meet je funnel (brieven, gesprekken, afsluitingen) → Zeg pas op als de kasstroom ruim voldoende is, met een terugweg naar je oude werkgever — [[0504 - Mohnish Pabrai (Billionaire Investor) The $100 Investment Hack That's Dis]] `10:56`
 
 ## Verwant
-[[Resilience]], [[Mental health]], [[Leadership]], [[Purpose]], [[Failure]], [[Social media]], [[Focus]], [[Intrinsic motivation]], [[Honesty]], [[Success]], [[Personal branding]], [[Authenticity]], [[Anxiety]], [[Identity]], [[Happiness]]
+[[Resilience]], [[Mental health]], [[Intrinsic motivation]], [[Social media]], [[Leadership]], [[Purpose]], [[Failure]], [[Focus]], [[Personal branding]], [[Relationships]], [[Identity]], [[Honesty]], [[Anxiety]], [[Success]], [[Happiness]]

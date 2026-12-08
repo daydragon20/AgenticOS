@@ -78,4 +78,4 @@ afleveringen: 10
 - **Gedachten onderbreken**: Merk catastroferen of piekeren op. → Zeg hardop 'stop' of 'cancel, cancel'. → Spreek jezelf toe en kies de volgende stap. — [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]] `1:37:35`
 
 ## Verwant
-[[Addiction]], [[Parenting]], [[Career]], [[Anxiety]], [[Boundaries]], [[Habit]], [[Motivation]], [[Curiosity]], [[Relationships]], [[Social media]], [[Identity]], [[Resilience]], [[Grief]], [[Authenticity]], [[Therapy]]
+[[Addiction]], [[Habit]], [[Career]], [[Parenting]], [[Anxiety]], [[Boundaries]], [[Motivation]], [[Relationships]], [[Identity]], [[Social media]], [[Curiosity]], [[Resilience]], [[Grief]], [[Imposter syndrome]], [[Happiness]]

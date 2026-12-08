@@ -93,4 +93,4 @@ afleveringen: 16
 - **Verandering in volgorde: state, story, strategy**: Zet jezelf in een sterke toestand → Herschrijf het verhaal dat je tegenhoudt → Kies daarna de strategie → Zoek hefboom zodat verandering een must is en conditioneer het — [[0546 - Tony Robbins No One Is Ready For What's Coming! Why The Next Decade Will]] `47:20`
 
 ## Verwant
-[[Compound interest]], [[Artificial intelligence]], [[Diversification]], [[Index fund]], [[Hiring]], [[Inflation]], [[Resilience]], [[Product-market fit]], [[Cryptocurrency]], [[Asset allocation]], [[Entrepreneurship]], [[Bitcoin]], [[Dollar cost averaging]], [[Skill stacking]], [[Sales]]
+[[Compound interest]], [[Artificial intelligence]], [[Diversification]], [[Index fund]], [[Hiring]], [[Inflation]], [[Resilience]], [[Product-market fit]], [[Bitcoin]], [[Dollar cost averaging]], [[Entrepreneurship]], [[Cryptocurrency]], [[Asset allocation]], [[Skill stacking]], [[Sales]]

@@ -54,4 +54,4 @@ afleveringen: 19
 - Jongeren moeten agents leren; wie het doet is veel productiever. Met een smartphone of bibliotheek-pc is geen vraag onbeantwoord, maar je moet tijd nemen om te lezen en betere vragen te stellen. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]] `43:08`
 
 ## Verwant
-[[Leadership]], [[Parenting]], [[Relationships]], [[Exercise]], [[Happiness]], [[Communication]], [[Resilience]], [[Hiring]], [[Work-life balance]], [[Entrepreneurship]], [[Career]], [[Motivation]], [[Social media]], [[Creativity]], [[Purpose]]
+[[Leadership]], [[Relationships]], [[Parenting]], [[Exercise]], [[Happiness]], [[Habit]], [[Career]], [[Communication]], [[Resilience]], [[Hiring]], [[Work-life balance]], [[Entrepreneurship]], [[Motivation]], [[Creativity]], [[Social media]]

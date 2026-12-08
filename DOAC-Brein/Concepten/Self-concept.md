@@ -14,4 +14,4 @@ afleveringen: 1
 - Het vervangen van een kinderlijke overtuiging kost meer herhaling en bewijs op volwassen leeftijd, omdat er al veel tegenstrijdige 'boeken' staan (neuroplasticiteit is dan stugger). — [[0384 - The Muscle Building Expert “Creatine Loading Is a Waste Of Time!”, They’r]] `1:47:49`
 
 ## Verwant
-[[Periodization]], [[Habit]], [[Needs analysis]], [[Creatine]], [[Motivation]], [[Dominance hierarchy]], [[Self-awareness]], [[Eating disorders]], [[Calories in calories out]], [[Anabolic steroids]], [[Muscle memory]], [[Weight loss]], [[Cognitive function]], [[Potentiation]], [[Trauma]]
+[[Cognitive function]], [[Motivation]], [[Hypertrophy]], [[Constrained energy hypothesis]], [[Anabolic steroids]], [[Needs analysis]], [[Muscle dysmorphia]], [[Longevity]], [[Progress]], [[Muscle protein synthesis]], [[Weight maintenance]], [[Recovery]], [[Supplements]], [[Diet fatigue]], [[Habit]]

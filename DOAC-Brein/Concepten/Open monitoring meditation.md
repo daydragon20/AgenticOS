@@ -16,4 +16,4 @@ afleveringen: 1
 - Het werkgeheugen verbetert door 10 tot 13 minuten per dag concentratiemeditatie (Wendy Suzuki, NYU); open monitoring meditation wordt gekoppeld aan creatiever denken, gemeten in laboratoriumtaken. — [[0380 - Andrew Huberman You Must Control Your Dopamine! The Shocking Truth About]] `2:15:41`
 
 ## Verwant
-[[Fear setting]], [[Meditation]], [[Abstinence]], [[Stress]], [[Motivation]], [[Prolactin]], [[Non-linear career]], [[Compassionate observer]], [[Loneliness]], [[Competition]], [[Yoga nidra]], [[Allostasis]], [[Burnout]], [[Diet]], [[Hydration]]
+[[Motivation]], [[Emotional regulation]], [[Allostasis]], [[Resilience]], [[Visualization]], [[Heat]], [[Cold exposure]], [[Catecholamine]], [[Relationships]], [[Productivity]], [[Dopamine]], [[Loneliness]], [[Creativity]], [[Exercise]], [[Compassionate observer]]

@@ -14,4 +14,4 @@ afleveringen: 1
 - Wie het hardst naar succes in de media streeft, heeft er het meest moeite mee eenmaal succesvol te zijn, omdat alleen mensen met een sterke compenserende drang volhouden en daarvoor vrienden, tijd en waardigheid opofferen. Het beste is de behoefte weg te nemen in plaats van te voeden. — [[0221 - Richard Hammond The heartbreaking conversation that I am STILL avoiding!]] `13:58`
 
 ## Verwant
-[[Parenting]], [[Career]], [[Traumatic brain injury]], [[Work addiction]], [[Loneliness]], [[Imposter syndrome]], [[Masking]], [[Technology and brain]], [[Luck]], [[Purpose]], [[Survivor guilt]], [[Post-traumatic amnesia]], [[Authenticity]], [[Avoidance]], [[Mindfulness]]
+[[Luck]], [[Post-traumatic amnesia]], [[Regret]], [[Loneliness]], [[Mortality]], [[Masculinity]], [[Masking]], [[Mindfulness]], [[Procrastination]], [[Career]], [[Mind-body connection]], [[Traumatic brain injury]], [[Driven versus dragged]], [[Imposter syndrome]], [[Parenting]]

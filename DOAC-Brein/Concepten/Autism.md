@@ -37,4 +37,4 @@ afleveringen: 5
 - Voor ouders van autistische kinderen: focus op wat je kunt beheersen, zoek een logopedist, schaf speelstructuren aan en geniet van wat het kind bijzonder maakt; meltdowns komen door sensorische overbelasting, niet door slecht gedrag. — [[0568 - Pierre Poilievre Why He Says the Economy Is About to Collapse]] `1:48:58`
 
 ## Verwant
-[[Anxiety]], [[Leadership]], [[Imposter syndrome]], [[Empathy]], [[ADHD]], [[Sleep]], [[Parenting]], [[Social media]], [[Artificial intelligence]], [[Accountability]], [[Crowdfunding]], [[Stockdale paradox]], [[Motivation]], [[Politics]], [[Self-awareness]]
+[[Anxiety]], [[Imposter syndrome]], [[Empathy]], [[Leadership]], [[ADHD]], [[Sleep]], [[Social media]], [[Parenting]], [[Artificial intelligence]], [[Motivation]], [[Bootstrapping]], [[Marketing]], [[Bezos philosophy]], [[Breathwork]], [[Childhood trauma]]

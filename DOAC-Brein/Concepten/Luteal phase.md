@@ -24,4 +24,4 @@ afleveringen: 1
 - **Cyclusbewust plannen van taken**: Volg je cyclus en eisprong → Zet taken die veel focus vragen in de folliculaire fase (± dag 7 tot 14) → Zet lichtere taken of rust in de late luteale fase wanneer jouw ervaring dat laat zien → Schuif flexibel; het blijft individueel — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]] `2:38:05`
 
 ## Verwant
-[[Egg quality]], [[Menopause]], [[Hormonal contraception]], [[Genitourinary syndrome of menopause]], [[Bone density]], [[Inflammation]], [[PCOS]], [[RED-S]], [[Insulin resistance]], [[Ferritin]], [[Endometriosis]], [[Progesterone]], [[Ovulation]], [[Hormone replacement therapy]], [[Egg freezing]]
+[[Perimenopause]], [[Amenorrhea]], [[Cold exposure]], [[Progesterone]], [[Endometriosis]], [[Cortisol]], [[Bone density]], [[Egg quality]], [[Inflammation]], [[Hormone replacement therapy]], [[PCOS]], [[Estrogen]], [[Ferritin]], [[RED-S]], [[Egg freezing]]

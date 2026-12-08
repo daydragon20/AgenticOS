@@ -14,4 +14,4 @@ afleveringen: 1
 - Vier cirkels: biologie, psychologie (inclusief ANTs), sociaal (relaties, werk, geld) en spiritueel (zingeving). Optimaliseer ze tegelijk. — [[0236 - Doctor & Therapist To The Worlds Superstars Justin Bieber, Miley Cyrus &]] `11:01`
 
 ## Verwant
-[[Brain health]], [[Brain types]], [[Anterior cingulate gyrus]], [[Tiny habits]], [[SPECT imaging]], [[EMDR]], [[Myelination]], [[Progesterone]], [[Adenosine]], [[Hormone disruptors]], [[Vitamin D]], [[Neuroplasticity]], [[Delayed gratification]], [[Dopamine]], [[Intermittent fasting]]
+[[Hormone disruptors]], [[Forgiveness]], [[Cerebellum]], [[Anterior cingulate gyrus]], [[Progesterone]], [[Mild traumatic brain injury]], [[Dopamine]], [[Myelination]], [[Brain types]], [[Vitamin D]], [[Prefrontal cortex]], [[SPECT imaging]], [[Cortisol]], [[EMDR]], [[Intermittent fasting]]

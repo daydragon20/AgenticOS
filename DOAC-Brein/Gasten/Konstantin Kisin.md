@@ -9,4 +9,4 @@ Russisch-Brits satiricus en comedian, mede-host van de podcast TRIGGERnometry en
 - [[0387 - The Anti-Woke Expert “USA & UK Are Brainwashed!”]] — Kisin stelt dat het Westen niet van buitenaf maar van binnenuit wordt ondermijnd: woke-cultuur, slachtofferdenken en ideologisch tribalisme verzwakken het zelfvertrouwen en de samenhang, en andere grootmachten grijpen die zwakte aan
 
 ## Belangrijkste concepten
-[[Wokeness]], [[Victim mindset]], [[Perception]], [[Stereotype threat]], [[Marxism]], [[Intersectionality]], [[Political correctness]], [[Free speech]], [[Freedom of reach]], [[Trade-off]], [[Tradeoff denialism]], [[Ideology]], [[Tribalism]], [[Demoralization]], [[Disinformation]]
+[[Wokeness]], [[Victim mindset]], [[Perception]], [[Stereotype threat]], [[Marxism]], [[Intersectionality]], [[Political correctness]], [[Free speech]], [[Freedom of reach]], [[Trade-offs]], [[Tradeoff denialism]], [[Ideology]], [[Tribalism]], [[Demoralization]], [[Disinformation]]

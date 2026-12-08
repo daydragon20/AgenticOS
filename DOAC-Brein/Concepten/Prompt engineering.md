@@ -15,4 +15,4 @@ afleveringen: 1
 - De smaak in de wiskunde is veel minder vervuild dan in de natuurkunde: wat belangrijk was voor 1984 is goede smaak, daarna slechte smaak. Je kunt AI betere natuurkundige antwoorden laten geven door in de prompt te zeggen dat het alle opvattingen uit de literatuur sinds 1984 moet negeren. ⚠️ — [[0623 - Are We Living In A Managed Reality The Truth About AI, Iran & Human Extin]] `1:32:06`
 
 ## Verwant
-[[Parenting]], [[Coase theorem]], [[AI alignment]], [[Air gap]], [[Geometric Unity]], [[Special access program]], [[Leadership]], [[Hypocrisy budget]], [[Wetenschap]], [[Capitalism]], [[Recursive self-improvement]], [[Existential risk]], [[Transhumanism]], [[Mitochondria]], [[Geopolitics]]
+[[Superintelligence]], [[Race dynamics]], [[Maatschappij]], [[Managed reality]], [[Critical thinking]], [[Universal basic income]], [[Geopolitics]], [[Special access program]], [[Mitochondria]], [[Normalization of deviance]], [[Wetenschap]], [[Artificial intelligence]], [[Geometric Unity]], [[Existential risk]], [[Parenting]]

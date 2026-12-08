@@ -15,4 +15,4 @@ afleveringen: 1
 - Vaatschade ontstaat door trauma, hoge bloeddruk, hoog cholesterol, hoge bloedsuiker en hoog cortisol (stress). — [[0540 - This Is The Fastest Way To Get Dementia...The 6 Science-Backed Brain Fixe]] `50:35`
 
 ## Verwant
-[[Cognitive reserve]], [[Tau protein]], [[Cardiovascular health]], [[Frontal lobe]], [[Blood-brain barrier]], [[Concussion]], [[Sleep]], [[Neuroinflammation]], [[Contact sports]], [[Subconcussive impact]], [[Alzheimer's disease]], [[Dementia]], [[Glymphatic system]], [[Dose-response]], [[Brain donation]]
+[[Concussion]], [[Tau protein]], [[Cardiovascular health]], [[Brain donation]], [[Sleep]], [[Frontal lobe]], [[Cognitive reserve]], [[Dose-response]], [[Glymphatic system]], [[Blood-brain barrier]], [[Neuroinflammation]], [[Subconcussive impact]], [[Contact sports]], [[Dementia]], [[CTE]]

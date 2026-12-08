@@ -14,4 +14,4 @@ afleveringen: 1
 - Paine denkt dat Poetin onbeperkte doelen heeft (Sovjetrijk herstellen) en dat Rusland een falend economisch model heeft: primaire goederen, geen consumptieproducten; Rusland exporteerde ook communisme met honger en achterstand tot gevolg. ⚠️ — [[0628 - 90 Million People Why Iran Is The Most Incompetent War In Human History]] `22:22`
 
 ## Verwant
-[[Dictatorship]], [[Alliance system]], [[Half-court tennis]], [[Continentalism]], [[Nuclear proliferation]], [[Economic growth]], [[Monopsony]], [[Rules-based order]], [[Sanctions]], [[Disinformation]], [[Death ground]], [[Norms]], [[American hubris]], [[Negative objective]], [[Problem vs situation]]
+[[Compounding wealth]], [[Problem vs situation]], [[Death ground]], [[Economic growth]], [[Pivotal error]], [[Disinformation]], [[Nuclear proliferation]], [[Opportunity cost]], [[Norms]], [[Dictatorship]], [[Half-court tennis]], [[American hubris]], [[Continentalism]], [[Democratic core]], [[Rules-based order]]

@@ -20,4 +20,4 @@ afleveringen: 2
 - Wie vreugde consistent kan toelaten gebruikt de bevende kwetsbaarheid als signaal om dankbaar te zijn; dankbaarheid is een enabler van vreugde en moet geoefend worden. — [[0525 - Brené Brown We're In A Spiritual Crisis! The Hidden Epidemic No One Wants]] `1:16:35`
 
 ## Verwant
-[[Self-trust]], [[Marginal gains]], [[Chimp model]], [[Social connection]], [[Onboarding]], [[Milgram experiment]], [[Compassionate ruthlessness]], [[Work-life balance]], [[Gender bias]], [[Team culture]], [[Comfort zone]], [[Authenticity]], [[Compassionate honesty]], [[Emotional regulation]], [[Anxiety]]
+[[Self-trust]], [[Emotional regulation]], [[Winning behaviours]], [[Retail]], [[Work-life balance]], [[Career change]], [[Compassionate ruthlessness]], [[Compassionate honesty]], [[Mortality]], [[Social connection]], [[Team culture]], [[Identity]], [[Disagree and commit]], [[Radical candor]], [[Anxiety]]

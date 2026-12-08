@@ -20,4 +20,4 @@ afleveringen: 1
 - Een bombardement om Iran 'terug naar de stenen tijd' te brengen is geen oplossing: Iran houdt circa 1.000 pond 60%-verrijkt en 10.000 pond 5-20%-verrijkt uranium en 92 miljoen mensen krijgen daarbij wraak als motief, wat de druk voor een grondoorlog vergroot. — [[0571 - Are We Heading Into A Ground War With Iran The 70% Probability You Need T]] `01:11:53`
 
 ## Verwant
-[[Inflation]], [[Escalation trap]], [[Oil supply shock]], [[Decapitation strategy]], [[Horizontal escalation]], [[Air campaign]], [[Nuclear Non-Proliferation Treaty]], [[Sunk cost]], [[Polarization]], [[Legitimacy shock cycle]], [[Rally around the flag]], [[Nuclear deterrence]], [[Diplomatic spoiler]], [[Security guarantor]], [[Strait of Hormuz]]
+[[Inflation]], [[Decapitation strategy]], [[Diplomatic spoiler]], [[Nuclear deterrence]], [[Nuclear enrichment]], [[Balance of power]], [[Multipolarity]], [[Oil supply shock]], [[Legitimacy shock cycle]], [[Air campaign]], [[Security guarantor]], [[Escalation trap]], [[NATO]], [[Nuclear Non-Proliferation Treaty]], [[Strait of Hormuz]]

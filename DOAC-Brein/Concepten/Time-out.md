@@ -16,4 +16,4 @@ afleveringen: 1
 - Een pauze (time-out) vroeg nemen voorkomt dat je dingen zegt waarvoor je later excuses maakt; de frequentie van timeouts toont hoe goed een relatie communiceert. — [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]] `2:37:16`
 
 ## Verwant
-[[Boundaries]], [[Attachment style]], [[Presence]], [[Leadership]], [[Emotional intelligence]], [[Active curiosity]], [[Gaslighting]], [[Conflict repair]], [[Childhood trauma]], [[Validation]], [[Authenticity]], [[Emotional regulation]], [[Active listening]], [[People pleasing]], [[Grief support]]
+[[Active listening]], [[Emotional regulation]], [[Cognitive dissonance]], [[Presence]], [[Gaslighting]], [[Childhood trauma]], [[Kindness vs niceness]], [[Emotional intelligence]], [[Active curiosity]], [[Boundaries]], [[Attachment style]], [[Conflict repair]], [[Grief support]], [[Narcissism]], [[People pleasing]]

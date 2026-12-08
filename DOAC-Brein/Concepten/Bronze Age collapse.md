@@ -15,4 +15,4 @@ afleveringen: 2
 - De Bronstijd-ineenstorting is zijn analogie: een geglobaliseerde wereld (koper en tin uit verschillende regio's) kreeg ongelijkheid, schuld en polarisatie; klimaatverandering veroorzaakte hongersnood, migratie van de Zeevolken en instorting van orde. ⚠️ — [[0615 - Professor Jiang Three Predictions On the Collapse of the World Order]] `11:34`
 
 ## Verwant
-[[Geopolitics]], [[Choke point]], [[Petrodollar]], [[Game theory]], [[Draft]], [[Shadow fleet]], [[Community resilience]], [[Fertilizer]], [[Shock and awe]], [[Hermetic philosophy]], [[Mosaic defense]], [[War of attrition]], [[Digital currency]], [[Monroe Doctrine]], [[National Defense Strategy]]
+[[Game theory]], [[Choke point]], [[Geopolitics]], [[Petrodollar]], [[War of attrition]], [[Hermetic philosophy]], [[Community resilience]], [[Shadow fleet]], [[Reserve currency]], [[Draft]], [[Surveillance state]], [[Plato's cave]], [[Empire cycle]], [[National Defense Strategy]], [[Shock and awe]]

@@ -18,4 +18,4 @@ afleveringen: 1
 - Voor vroegtijdige zaadlozing is sekstherapie de echte genezing (start-stop- en knijptechniek) en pillen zijn een pleister. Antidepressiva (dagelijks, of op aanvraag 6 tot 8 uur van tevoren) werken via serotonine maar hebben bijwerkingen; lidocaine-sprays zonder recept verlagen de gevoeligheid. — [[0427 - Sex & Infertility Expert You Need To Grow Your Sex Span! This Is Killing]] `1:08:42`
 
 ## Verwant
-[[Mediterranean diet]], [[Sex therapy]], [[Performance anxiety]], [[Stress]], [[Menopause]], [[Female sexual dysfunction]], [[Cardiovascular disease]], [[Testosterone]], [[Male infertility]], [[Testosterone replacement therapy]], [[Hormone replacement therapy]], [[Dopamine]], [[Endothelium]], [[Semen analysis]], [[Exercise]]
+[[Psychogenic erectile dysfunction]], [[Pornography]], [[Penile prosthesis]], [[Shockwave therapy]], [[Sex therapy]], [[Dopamine]], [[Menopause]], [[Exercise]], [[Diabetes]], [[Obesity]], [[Erectile dysfunction]], [[Mediterranean diet]], [[Hormone replacement therapy]], [[Testosterone replacement therapy]], [[Serotonin]]

@@ -17,4 +17,4 @@ afleveringen: 1
 - Kapitaalmarkten zijn belangrijk omdat ze talentvolle mensen identificeren en financieren. Het enabelen van geweldige mensen is krachtiger dan geld zelf; bedrijven als Nvidia komen uit zulke mensen die zijn gesteund. — [[0510 - Ray Dalio We’re Heading Into Very, Very Dark Times! America & The UK’s De]] `12:25`
 
 ## Verwant
-[[Autocracy]], [[Geographic flexibility]], [[Diversification]], [[Principles]], [[Technology war]], [[Transcendental meditation]], [[Radical open-mindedness]], [[Wealth gap]], [[Idea meritocracy]], [[Pain plus reflection]], [[Subconscious mind]], [[Leverage]], [[Geopolitics]], [[Meaningful work]], [[Universal basic income]]
+[[Pain plus reflection]], [[Technology war]], [[Hiring]], [[Autocracy]], [[Universal basic income]], [[Community]], [[Geopolitics]], [[Spirituality]], [[World order]], [[Principles]], [[Leverage]], [[Artificial intelligence]], [[Subconscious mind]], [[Diversification]], [[Radical transparency]]

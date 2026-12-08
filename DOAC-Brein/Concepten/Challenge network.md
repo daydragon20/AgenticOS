@@ -22,4 +22,4 @@ afleveringen: 1
 - **Challenge network opbouwen**: Merk wie je al durft te corrigeren. → Vertel hen dat ze deel uitmaken van je challenge network en leg uit wat dat is. → Zeg dat eerlijkheid de hoogste vorm van loyaliteit is en dat je ze nodig hebt. → Bekritiseer jezelf hardop en benoem je tekortkomingen om het veilig te maken. → Vraag om advies voor de toekomst in plaats van feedback. — [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]] `1:05:16`
 
 ## Verwant
-[[Execution]], [[Feedback vs advice]], [[Givers and takers]], [[Risk taking]], [[Learned industriousness]], [[Tempered radical]], [[Birth order]], [[Idea promotion]], [[Originality]], [[Team culture]], [[Growth mindset]], [[Brainwriting]], [[Delayed gratification]], [[Psychological safety]], [[Impostor syndrome]]
+[[Resilience]], [[Regret]], [[Disagreeable giver]], [[Growth mindset]], [[Psychological safety]], [[Originality]], [[Execution]], [[Brainwriting]], [[Team culture]], [[Givers and takers]], [[Procrastination]], [[Scientific thinking]], [[Imposter syndrome]], [[Cognitive entrenchment]], [[Tempered radical]]

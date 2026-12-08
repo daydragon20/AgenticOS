@@ -14,4 +14,4 @@ afleveringen: 1
 - Een exponentiele verbetering in software komt altijd van hardware; de hardware-doorbraken (TPU's, Nvidia) hebben de LLM-economie niet winstgevend gemaakt, en hij ziet harde grenzen en afnemende meeropbrengst. ⚠️ — [[0610 - The Man Who Calls BS On AI AI Is The World’s Greatest SCAM, And They All]] `01:39:20`
 
 ## Verwant
-[[Autonomous vehicle]], [[Rot-com bubble]], [[Hallucination]], [[Annualized run rate]], [[Dot-com bubble]], [[Data center]], [[Generative AI]], [[Token]], [[Capital expenditure]], [[Circular financing]], [[Relationships]], [[Venture capital]], [[Open source]], [[Job displacement]], [[Subsidized pricing]]
+[[Innovator's dilemma]], [[Capital expenditure]], [[Relationships]], [[Critical thinking]], [[Dot-com bubble]], [[Data center]], [[AI bubble]], [[Hallucination]], [[Venture capital]], [[Circular financing]], [[Autonomous vehicles]], [[Job displacement]], [[Subsidized pricing]], [[Annualized run rate]], [[Rot-com bubble]]

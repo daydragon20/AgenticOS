@@ -13,7 +13,7 @@ themas:
   - "[[Geluk & welzijn]]"
 concepten:
   - "[[Chimp model]]"
-  - "[[Emotion regulation]]"
+  - "[[Emotional regulation]]"
   - "[[Belief system]]"
   - "[[Self-esteem]]"
   - "[[Trauma]]"
@@ -50,15 +50,15 @@ Peters legt uit dat de geest uit drie systemen bestaat: de Human (logisch, traag
 
 ## Inzichten
 - Peters werkt niet vanuit sport maar vanuit kennis van de menselijke geest; hij brengt mensen eerst naar zichzelf en pas daarna naar hun sport of leven (Pendleton en O'Sullivan zeiden dat hij hen naar zichzelf bracht). `09:26` — [[Chimp model]], [[Self-image]]
-- Geestelijke vaardigheid, zoals herkennen of een emotie helpt en bepalen of je hem verwijdert, gebruikt of verlegt, is een leerbare skill, geen proces dat anderen kunnen doen. `10:28` — [[Emotion regulation]]
+- Geestelijke vaardigheid, zoals herkennen of een emotie helpt en bepalen of je hem verwijdert, gebruikt of verlegt, is een leerbare skill, geen proces dat anderen kunnen doen. `10:28` — [[Emotional regulation]]
 - Het brein heeft drie systemen. De human is logisch maar traag; de chimp is emotioneel en snel; de computer is automatisch en ongeveer 20 keer sneller dan de human en 4 keer sneller dan de chimp. In snelle sport werkt computermodus het best. `13:37` ⚠️ *betwist* — [[Chimp model]]
 - De computer is autopilot: gewoonten en overtuigingen die automatisch lopen. Een overtuiging dat iedereen je leuk vindt maakt je open; een overtuiging dat niemand je leuk vindt laat je gespannen en onzeker doen. `15:12` — [[Belief system]], [[Habit formation]]
 - Veel overtuigingen zijn onbewust: we hebben duizenden ervan zonder te weten welke. `16:43` — [[Belief system]]
-- Bij Ronnie O'Sullivan botsten zijn human en chimp: hij wilde snooker spelen en genieten, maar een stem dwong hem tijdens een wereldkampioenschap weg te lopen. Het model hielp hem dat te zien. `17:44` — [[Chimp model]], [[Emotion regulation]]
+- Bij Ronnie O'Sullivan botsten zijn human en chimp: hij wilde snooker spelen en genieten, maar een stem dwong hem tijdens een wereldkampioenschap weg te lopen. Het model hielp hem dat te zien. `17:44` — [[Chimp model]], [[Emotional regulation]]
 - De chimp raadpleegt binnen een vijfde van een seconde de overtuigingen in de computer voordat hij reageert; daarom kun je iets niet doen als het tegen je overtuigingen ingaat (Bartlett schreeuwt nooit). `21:20` — [[Belief system]], [[Chimp model]]
 - Overtuigingen kun je niet opleggen; ze moeten resoneren met eigen ervaring. Je kunt niemand de hersenen wassen; laat ze het zelf ervaren. `22:22` — [[Belief system]]
 - Wees voorzichtig dat je overtuiging niet 'schreeuwen is falen' wordt, want dan sla je jezelf als je het toch doet. Een betere overtuiging is vergeving: de chimp kwam eruit, versterk de computer. `24:58` — [[Self-compassion]], [[Belief system]]
-- Je kunt de chimp beheren maar niet controleren; hij kan altijd uitbreken. Je bent wel verantwoordelijk, zoals een hondenbezitter voor zijn hond. `25:30` — [[Chimp model]], [[Emotion regulation]]
+- Je kunt de chimp beheren maar niet controleren; hij kan altijd uitbreken. Je bent wel verantwoordelijk, zoals een hondenbezitter voor zijn hond. `25:30` — [[Chimp model]], [[Emotional regulation]]
 - Jezelf afbreken na een uitbarsting escaleert: het wordt 'ik ben een incompetent mens' en deponeert bewijs van onwaarde in je computer, wat je chimp later gebruikt. `28:07` — [[Self-compassion]], [[Self-esteem]]
 - Moeite met sorry zeggen hangt af van overtuigingen (is sorry zwak of sterk?). De chimp wil winnen en eerlijkheid; de human wil oplossen. Sorry zeggen betekent niet schuld bekennen maar zeggen dat de ander belangrijker is dan het gelijk. `30:12` — [[Relationship with self]], [[Fairness]]
 - Chimpansees en kapucijnapen tonen sterke eerlijkheidsreacties; mensen eisen eerlijkheid vanuit de chimp. De human kan onrecht accepteren en doorgaan. `32:49` ⚠️ *betwist* — [[Fairness]]
@@ -108,11 +108,11 @@ Peters legt uit dat de geest uit drie systemen bestaat: de Human (logisch, traag
 
 ## Concreet advies
 - **Pak een blanco vel en schrijf op wie je wilt zijn.** — Dat is de human, het echte jij; wat je als angst of woede laat zien is interferentie. Alleen al dit verhoogt zelfbeeld. **Hoe:** Schrijf gedragingen en eigenschappen die je wilt hebben (kalm, zelfverzekerd, goede vriend), niet wat je niet wilt of wat je nu ervaart. Dit is volgens Peters de grootste stap uit het boek. `1:12:06` — [[Self-image]], [[Self-esteem]]
-- **Laat je chimp eerst uitpraten (uitoefenen) voordat je een probleem aanpakt.** — Hardop praten brengt perspectief via de human; de chimp wordt moe van zichzelf. **Hoe:** Stap 1: lucht de emotie, hardop of aan een vertrouweling. Stap 2: bepaal of je er iets aan kunt doen. Stap 3: maak een plan om verder te gaan. `1:36:59` — [[Exercising the chimp]], [[Emotion regulation]]
+- **Laat je chimp eerst uitpraten (uitoefenen) voordat je een probleem aanpakt.** — Hardop praten brengt perspectief via de human; de chimp wordt moe van zichzelf. **Hoe:** Stap 1: lucht de emotie, hardop of aan een vertrouweling. Stap 2: bepaal of je er iets aan kunt doen. Stap 3: maak een plan om verder te gaan. `1:36:59` — [[Exercising the chimp]], [[Emotional regulation]]
 - **Spreek je chimp aan en stel hem uit tot later als je moet presteren.** — Het brein gaat dan in computermodus; Peters deed het tijdens zijn uur rijden naar British Cycling. **Hoe:** Zeg bijvoorbeeld voor een drukke dag: ik wil je mening nu niet, thuis mag je praten; laat hem dan thuis uitpraten. `1:34:22` — [[Exercising the chimp]]
 - **Gebruik humor en sarcasme tegen je chimp.** — Lachen zet de chimp stil en brengt je in human-modus. **Hoe:** Vraag hem: wil je dit een minuut, een uur of de rest van ons leven? Lach echt om jezelf of de situatie. *(voor: Wie erop reageert zoals Peters)* `1:32:16` — [[Laughter]]
 - **Geef je chimp soms TLC en bevestiging.** — Troost helpt, maar het kan overgaan in zelfmedelijden. **Hoe:** Zeg: je hebt gelijk dat je boos bent; maar bepaal wanneer het genoeg is. `1:35:26` — [[Self-compassion]]
-- **Bied na een uitbarsting excuses aan en werk dan aan je beheer, zonder jezelf af te breken.** — Zelfafbraak deponeert bewijs van onwaarde en escaleert. **Hoe:** Eerst sorry zeggen en eventueel compenseren, daarna de chimp trainen; geef jezelf een kort moment van zelfkritiek en stop dan. `27:05` — [[Self-compassion]], [[Emotion regulation]]
+- **Bied na een uitbarsting excuses aan en werk dan aan je beheer, zonder jezelf af te breken.** — Zelfafbraak deponeert bewijs van onwaarde en escaleert. **Hoe:** Eerst sorry zeggen en eventueel compenseren, daarna de chimp trainen; geef jezelf een kort moment van zelfkritiek en stop dan. `27:05` — [[Self-compassion]], [[Emotional regulation]]
 - **Zeg sorry en zet de relatie boven winnen.** — De chimp wil winnen, de human wil oplossen; de ander is belangrijker dan gelijk. **Hoe:** Zeg: het spijt me dat je gekwetst bent en dat was niet mijn bedoeling; dat is geen schuld bekennen. `31:46` — [[Fairness]], [[Relationship with self]]
 - **Accepteer wat er is en maak direct een plan.** — Acceptatie is wat winnaars doen; de chimp verspilt tijd aan agitatie. **Hoe:** Stap 1 accepteren, stap 2 meteen: wat is het plan? Ga met hoop en niet met strikte verwachting op pad. `35:24` — [[Acceptance]]
 - **Bepaal wie je waardeert en investeer daarin; laat de rest.** — De chimp wil door iedereen geliefd zijn en trekt aandacht naar wie je niet mag; dat is irrationeel. **Hoe:** Kies de vrienden die je respecteren en geef ze je tijd; mensen die je niet mogen zijn buiten je wereld. `50:21` — [[People pleasing]], [[Social media]]
@@ -141,7 +141,7 @@ Peters legt uit dat de geest uit drie systemen bestaat: de Human (logisch, traag
 2. Bepaal of je er iets aan kunt veranderen
 3. Maak een plan om verder te gaan en kijk naar de feiten
 4. Val terug op vrienden en familie als het niet te veranderen is
-[[Exercising the chimp]], [[Emotion regulation]]
+[[Exercising the chimp]], [[Emotional regulation]]
 ### Wie ben ik: de blanco bladzijde `1:12:06`
 1. Pak een blanco vel papier
 2. Schrijf op wie je wilt zijn en welk gedrag je wilt, niet wat je niet wilt
@@ -257,7 +257,7 @@ Peters legt uit dat de geest uit drie systemen bestaat: de Human (logisch, traag
 - Women Who Love Too Much
 
 ## Concepten
-[[Chimp model]], [[Emotion regulation]], [[Belief system]], [[Self-esteem]], [[Trauma]], [[Gremlin and goblin]], [[Acceptance]], [[Psychological mindedness]], [[Cognitive dissonance]], [[Habit formation]], [[Self-image]], [[Motivation]], [[Commitment]], [[Values]], [[People pleasing]], [[Assertiveness]], [[Victim mentality]], [[Self-compassion]], [[Grief]], [[Peer pressure]], [[Brain development]], [[Fairness]], [[Relationship with self]], [[Laughter]], [[Exercising the chimp]]
+[[Chimp model]], [[Emotional regulation]], [[Belief system]], [[Self-esteem]], [[Trauma]], [[Gremlin and goblin]], [[Acceptance]], [[Psychological mindedness]], [[Cognitive dissonance]], [[Habit formation]], [[Self-image]], [[Motivation]], [[Commitment]], [[Values]], [[People pleasing]], [[Assertiveness]], [[Victim mentality]], [[Self-compassion]], [[Grief]], [[Peer pressure]], [[Brain development]], [[Fairness]], [[Relationship with self]], [[Laughter]], [[Exercising the chimp]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Verantwoordelijkheid boven slachtofferschap]] *(15 afl.)*

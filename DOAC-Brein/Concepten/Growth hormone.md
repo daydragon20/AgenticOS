@@ -28,4 +28,4 @@ afleveringen: 5
 - Groeihormoon 's avonds verbetert slaap, haar, huid en nagels en kan herstel en spieropbouw bevorderen, maar te veel geeft insulineresistentie, acromegalie (onomkeerbare gelaatsbotveranderingen), mogelijk slechtere uitkomst bij kanker en gevoelloze handen door gewrichtsvocht. — [[0573 - Why Are Peptides Suddenly Everywhere The FDA Ban That Backfired]] `58:09`
 
 ## Verwant
-[[Insulin resistance]], [[Dopamine]], [[Exercise]], [[Alcohol]], [[Sleep]], [[Longevity]], [[Intermittent fasting]], [[Circadian rhythm]], [[Sauna]], [[Motivation]], [[Blue light]], [[Heart rate variability]], [[Gratitude]], [[Melatonin]], [[Time-restricted eating]]
+[[Insulin resistance]], [[Dopamine]], [[Exercise]], [[Alcohol]], [[Sleep]], [[Longevity]], [[Intermittent fasting]], [[Circadian rhythm]], [[Motivation]], [[Gratitude]], [[Sauna]], [[Heart rate variability]], [[Blue light]], [[Time-restricted eating]], [[Melatonin]]

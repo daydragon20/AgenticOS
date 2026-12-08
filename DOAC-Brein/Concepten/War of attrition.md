@@ -17,4 +17,4 @@ afleveringen: 2
 - Zijn definitie van verliezen: Amerikaanse grondtroepen gaan in, Iran overleeft, politieke chaos in de VS volgt en de VS moet het Midden-Oosten verlaten. Fase 1 (decapitatie, 28 februari, 6 weken) mislukte; fase 3 is een blokkade van Irans blokkade. ⚠️ — [[0578 - WW3 Expert This Could Trigger Global Starvation]] `27:41`
 
 ## Verwant
-[[Surveillance state]], [[Uranium enrichment]], [[International law]], [[Nuclear proliferation]], [[Burden sharing]], [[Strongman multipolar world]], [[Intelligence]], [[Corroboration]], [[Autonomous weapons]], [[Proxy warfare]], [[Title 10 vs Title 50]], [[Strong leader vs strong arm]], [[Regime change]], [[Circular reporting]], [[Echo chamber]]
+[[Surveillance state]], [[Echo chamber]], [[Cognitive dissonance]], [[Strong leader vs strong arm]], [[Circular reporting]], [[Disinformation]], [[Supply chain risk]], [[Regime change]], [[Nuclear deterrence]], [[Nuclear proliferation]], [[Intelligence]], [[Proxy warfare]], [[Strongman multipolar world]], [[Sovereignty]], [[Title 10 vs Title 50]]

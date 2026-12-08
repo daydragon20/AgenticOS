@@ -18,4 +18,4 @@ afleveringen: 1
 - Amazon Prime als voorbeeld van een moat bouwen: een decennium verlies met gratis of goedkope verzending, daarna elke prijsverhoging van $10 per maand keer ~100 miljoen leden is ~$12 mrd extra kasstroom per jaar. 99% haakt af door gebrek aan geloof; de overlevers combineren geloof met aanpassen aan bedreigingen. ⚠️ — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]] `1:16:33`
 
 ## Verwant
-[[Compound interest]], [[Status hierarchy]], [[First-mover advantage]], [[Credibility]], [[Inflation]], [[Diversification]], [[Scarcity]], [[Digital transformation]], [[Capital asset]], [[Real estate]], [[Purpose]], [[Product-market fit]], [[Failure]], [[Index fund]], [[Convertible bond]]
+[[Keeping promises]], [[Fiat currency]], [[Digital transformation]], [[Diminishing returns]], [[Bitcoin]], [[Inflation]], [[Convertible bond]], [[Real estate]], [[Capital asset]], [[Creativity]], [[Virality]], [[Exercise]], [[Product-market fit]], [[Abundance]], [[Compound interest]]

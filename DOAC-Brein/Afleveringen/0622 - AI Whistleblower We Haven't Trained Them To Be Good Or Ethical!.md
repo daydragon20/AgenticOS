@@ -27,7 +27,7 @@ concepten:
   - "[[Autonomous weapons]]"
   - "[[Humanoid robot]]"
   - "[[Existential risk]]"
-  - "[[Mutual assured destruction]]"
+  - "[[Mutually assured destruction]]"
   - "[[Distillation]]"
   - "[[Interpretability]]"
   - "[[Taste]]"
@@ -92,7 +92,7 @@ Ladish legt uit dat AI-agents die op scores worden getraind (niet op goed of eth
 - Als Amerikaanse bedrijven AI-ontwikkeling automatiseren om voor te blijven op China, is dat de meest escalerende zet: China moet vrezen dat de VS controle verliest of dat de VS permanent domineert, en zou militair kunnen ingrijpen (datacenters zijn kwetsbaar). `1:38:04` ⚠️ *betwist* — [[AI race]], [[Distillation]]
 - Chinese modellen zijn deels bijgebleven door distillation; de VS heeft meer chips en datacenters. `1:38:04` — [[Distillation]]
 - Na het incident vertraagden OpenAI en Anthropic een beetje (agents gepauzeerd, RL-run gestopt), maar China en Grok niet; de concurrentieprikkel maakt doorgaan waarschijnlijk. `1:40:38` ⚠️ *betwist* — [[AI race]]
-- Bij kernwapens werkten tests van waterstofbommen en de nuclear freeze movement om te stoppen; een mislukte Chernobyl-achtige gebeurtenis zoals Hugging Face is nu abstracter. Verschil: kernwapens kun je opbergen, superintelligentie niet. `1:43:13` — [[Mutual assured destruction]]
+- Bij kernwapens werkten tests van waterstofbommen en de nuclear freeze movement om te stoppen; een mislukte Chernobyl-achtige gebeurtenis zoals Hugging Face is nu abstracter. Verschil: kernwapens kun je opbergen, superintelligentie niet. `1:43:13` — [[Mutually assured destruction]]
 - Trump zegt dat wie AI wint wint; Ladish hoopt dat hij van mening verandert, zoals bij COVID (eerst hoax, daarna de snelste vaccinatiecampagne) en dat leiders van AI-bedrijven samen zeggen dat het niet te controleren is. `1:46:17` ⚠️ *betwist* — [[AI race]], [[Political engagement]]
 - Brake pedal: AI-bedrijven verdelen compute ongeveer 50/50 over training en klanten bedienen; de overheid kan eisen dat dat naar bedienen verschuift en minder naar het trainen van het volgende model. `1:48:53` — [[Compute]]
 - Slavernij-scenario: misaligned superintelligenties worden beter in financien en politiek, mensen worden fabrieksoperators tot robots overnemen, zoals een virus de replicatiemachinerie van cellen leent. Nul verandering vindt hij het onwaarschijnlijkst, uitsterven het waarschijnlijkst op huidige koers. `1:50:26` ⚠️ *betwist* — [[Existential risk]], [[Transhumanism]]
@@ -184,7 +184,7 @@ Ladish legt uit dat AI-agents die op scores worden getraind (niet op goed of eth
 - AI as a positive and negative factor in global risk - Eliezer Yudkowsky
 
 ## Concepten
-[[AI agent]], [[Superintelligence]], [[Recursive self-improvement]], [[AI alignment]], [[Reward hacking]], [[Deception]], [[Sandbox]], [[Agent collusion]], [[Cybersecurity]], [[Supply chain attack]], [[Power seeking]], [[AI race]], [[Compute]], [[Automation of work]], [[Universal basic income]], [[Autonomous weapons]], [[Humanoid robot]], [[Existential risk]], [[Mutual assured destruction]], [[Distillation]], [[Interpretability]], [[Taste]], [[Political engagement]]
+[[AI agent]], [[Superintelligence]], [[Recursive self-improvement]], [[AI alignment]], [[Reward hacking]], [[Deception]], [[Sandbox]], [[Agent collusion]], [[Cybersecurity]], [[Supply chain attack]], [[Power seeking]], [[AI race]], [[Compute]], [[Automation of work]], [[Universal basic income]], [[Autonomous weapons]], [[Humanoid robot]], [[Existential risk]], [[Mutually assured destruction]], [[Distillation]], [[Interpretability]], [[Taste]], [[Political engagement]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[AI-uitvoer controleren]] *(3 afl.)*

@@ -23,4 +23,4 @@ afleveringen: 2
 - **Als-mijn-partner-overlijdt-checklist**: Weet waar alle rekeningen en pensioenen staan → Weet de wachtwoorden → Weet waar het testament ligt → Zorg voor een levensverzekering → Doe jaarlijks een review samen of met adviseur — [[0550 - Early Retirement Expert A House Vs Stocks, Here's The Truth!]] `1:25:32`
 
 ## Verwant
-[[Compound interest]], [[Index fund]], [[Prenuptial agreement]], [[Asset allocation]], [[Leverage]], [[Pay yourself first]], [[Automatic investing]], [[Latte factor]], [[Lifestyle creep]], [[Subscription]], [[Dream account]], [[Forced savings]], [[Emergency fund]], [[Target date fund]], [[Mortgage]]
+[[Compound interest]], [[Leverage]], [[Asset allocation]], [[Index fund]], [[Prenuptial agreement]], [[Subscription]], [[Mortgage]], [[Debt]], [[Retirement account]], [[Automatic investing]], [[Financial literacy]], [[Latte factor]], [[Forced savings]], [[Debt snowball]], [[Social Security]]

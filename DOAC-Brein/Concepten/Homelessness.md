@@ -20,4 +20,4 @@ afleveringen: 2
 - Hij leerde dat sommige daklozen slechte mensen zijn die bruggen hebben verbrand; veiligheid kun je op straat niet veronderstellen. — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]] `39:27`
 
 ## Verwant
-[[Leadership]], [[Glass box vs black box]], [[Narrative]], [[Loneliness]], [[Childhood trauma]], [[Abundance mindset]], [[Authenticity]], [[Dyslexia]], [[Loyalty]], [[Entrepreneurial mindset]], [[Purpose and meaning]], [[Populism]], [[Rule of law]], [[Empathy]], [[Fail forward]]
+[[Leadership]], [[Loyalty]], [[Childhood trauma]], [[Loneliness]], [[Fail forward]], [[Entrepreneurship]], [[Humility]], [[Meaning and purpose]], [[Narrative]], [[Populism]], [[Democracy]], [[Glass box vs black box]], [[Entrepreneurial mindset]], [[Empathy]], [[Dyslexia]]

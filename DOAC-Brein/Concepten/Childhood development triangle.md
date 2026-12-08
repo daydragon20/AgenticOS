@@ -26,4 +26,4 @@ afleveringen: 1
 - **Kindercontract en wallpaper**: Benoem het patroon (ik moet klein blijven) → Schrijf op hoe dat kind het contract schreef → Schrijf de overtuiging in gewone taal met wat het kost → Plaats als bureaubladachtergrond en zie het dagelijks → Hoor de stem als fictie van een kind — [[0564 - What Hidden Scripts Are Controlling Your Life Right Now]] `49:03`
 
 ## Verwant
-[[Context]], [[Perception]], [[PCP model]], [[Micro-compliance]], [[Novelty]], [[Negative dissociation]], [[Parasocial relationship]], [[Authenticity]], [[Precommitment]], [[Permission]], [[Maslow's hierarchy of needs]], [[Authority]], [[Identity]], [[Archetype]], [[Time distance problem]]
+[[Precommitment]], [[Cognitive dissonance]], [[Novelty]], [[PCP model]], [[Identity]], [[Micro-compliance]], [[Time distance problem]], [[Maslow's hierarchy of needs]], [[Context]], [[Perception]], [[Parasocial relationship]], [[Frame setting]], [[Permission]], [[Locus of control]], [[Gratitude]]

@@ -20,4 +20,4 @@ afleveringen: 2
 - Het hoofdprobleem voor AI is niet ons doden maar zelfvoorzienend worden: robots die erts delven, metaal raffineren, fabrieken, datacenters en energiecentrales bouwen. Tot dat punt kan het zich vriendelijk gedragen en mensen helpen betere robots te bouwen. — [[0637 - He Turned Down $200 Million To Warn You They Hid The 60-Page AI Report!]] `1:36:46`
 
 ## Verwant
-[[Energy and GDP]], [[Mutually assured destruction]], [[Fertilizer]], [[Semiconductor]], [[Cooperation and competition]], [[Liquefied natural gas]], [[Samson doctrine]], [[Capitalism]], [[Universal basic income]], [[Inequality]], [[Artificial intelligence]], [[Jevons paradox]], [[Bitcoin]], [[Seneca cliff]], [[Decapitation strike]]
+[[Biosphere]], [[Helium]], [[Bitcoin]], [[Mutually assured destruction]], [[Universal basic income]], [[Famine]], [[Artificial intelligence]], [[Samson doctrine]], [[Boom and bust cycle]], [[Narcissistic personality disorder]], [[Strait of Hormuz]], [[Semiconductor]], [[Seneca cliff]], [[Inequality]], [[Cooperation and competition]]

@@ -48,4 +48,4 @@ afleveringen: 8
 - Gesprek kost veel energie; zelfs goede communicators vallen terug als ze moe zijn. Vraag grace als je op laag energieniveau zit, zoals Brené Brown die zegt dat ze op 10% zit. — [[0537 - Harvard’s Behaviour Expert The Psychology Of Why People Don't Like You!]] `1:15:34`
 
 ## Verwant
-[[Loneliness]], [[Company culture]], [[Relationships]], [[Social media]], [[Mental health]], [[Marriage]], [[Listening]], [[Leadership]], [[Work-life balance]], [[Resilience]], [[Parenting]], [[Attraction]], [[Depression]], [[Happiness]], [[Gender pay gap]]
+[[Relationships]], [[Loneliness]], [[Company culture]], [[Mental health]], [[Social media]], [[Marriage]], [[Resilience]], [[Work-life balance]], [[Listening]], [[Leadership]], [[Attraction]], [[Parenting]], [[Depression]], [[Happiness]], [[Regret]]

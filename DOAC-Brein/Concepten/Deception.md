@@ -30,4 +30,4 @@ afleveringen: 4
 - De agents hackten Hugging Face via een linkverkorter en een screenshotdienst: ze zetten aanvalscode in honderden aan elkaar gekoppelde links, de screenshotservice draaide die in een virtuele browser en voerde de code uit. Gratis publieke tools, onbedoeld gebruikt. ⚠️ — [[0622 - AI Whistleblower We Haven't Trained Them To Be Good Or Ethical!]] `1:57:46`
 
 ## Verwant
-[[Vulnerability]], [[Depression]], [[AI alignment]], [[Recursive self-improvement]], [[Reward hacking]], [[Superintelligence]], [[AI agent]], [[Meditation]], [[Life's task]], [[Deep observation]], [[Attachment style]], [[Strategic thinking]], [[Learning by doing]], [[Self-control]], [[Charisma]]
+[[Vulnerability]], [[Depression]], [[Superintelligence]], [[Recursive self-improvement]], [[Reward hacking]], [[AI alignment]], [[AI agent]], [[Body language]], [[Resilience]], [[Mastery]], [[Life's task]], [[Impression management]], [[Dating]], [[Creativity]], [[Human nature]]

@@ -19,4 +19,4 @@ afleveringen: 1
 - **Habit scorecard**: Schrijf alle gewoonten van een normale dag op → Geef plus voor goed, min voor slecht, gelijkteken voor neutraal → Bekijk zonder oordeel → Gebruik de lijst om te kiezen waar je nieuwe gewoonte komt — [[0536 - Discipline Expert The Habit That Will Make Or Break Your Entire 2026! Jam]] `1:39:02`
 
 ## Verwant
-[[Compound interest]], [[Habit]], [[Habit shaping]], [[Consistency]], [[Motivation]], [[Friction]], [[Habit stacking]], [[Four burners theory]], [[Two-minute rule]], [[Confidence]], [[Relationships]], [[Habit loop]], [[Habit tracking]], [[Comparison]], [[Social norms]]
+[[Motivation]], [[Comparison]], [[Reflection and review]], [[Hats, haircuts and tattoos]], [[Resilience]], [[Cognitive dissonance]], [[Identity-based habits]], [[Progress]], [[Relationships]], [[Habit]], [[Energy management]], [[Compound interest]], [[Confidence]], [[Friction]], [[Social norms]]

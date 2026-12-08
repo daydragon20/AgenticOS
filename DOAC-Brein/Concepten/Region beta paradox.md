@@ -14,4 +14,4 @@ afleveringen: 1
 - Je relatie met onzekerheid bepaalt je leven. Williamson nam in grote momenten (stoppen met universiteit, Social Chain verlaten vlak voor de beursgang) beslissingen zonder zekerheid; zijn ervaring is dat grote sprongen geen zekerheid vereisen, maar de realisatie dat zekere ellende niet is wat hij wil. — [[0541 - Chris Williamson If You Don't Fix This Now, 2026 Is Already Over!]] `1:13:06`
 
 ## Verwant
-[[Habit consistency]], [[Emotional stability]], [[Type 1 and type 2 decisions]], [[Maximizing vs satisficing]], [[Productivity dysmorphia]], [[Imposter syndrome]], [[Regression to the mean]], [[Postprandial walk]], [[Big Five personality]], [[Goal setting]], [[Unteachable lesson]], [[Deferred life hypothesis]], [[Lonely chapter]], [[Hidden metrics]], [[Annual review]]
+[[Maximizing vs satisficing]], [[Paradox of choice]], [[Habit consistency]], [[Mold toxicity]], [[Regression to the mean]], [[Big Five personality]], [[Dating]], [[Procrastination]], [[Unteachable lesson]], [[Lonely chapter]], [[Type 1 and type 2 decisions]], [[Deferred life hypothesis]], [[Imposter syndrome]], [[Birth rate]], [[Trade-offs]]

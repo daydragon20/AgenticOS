@@ -17,4 +17,4 @@ afleveringen: 1
 - **Niveaus van urgentie van inlichtingenberichten**: Routine: lage prioriteit → Priority: vandaag oppakken → Immediate: eerst lezen → Flash: er is iets ergs gebeurd, wek de president → Critic: oorlog, wek de president en laat de jets opstijgen (9/11) — [[0547 - CIA Whistleblower They Can See All Your Messages! I Was Under Surveillanc]] `24:49`
 
 ## Verwant
-[[Surveillance]], [[National debt]], [[Motivation]], [[Access agent]], [[Torture]], [[Vulnerability]], [[Whistleblowing]], [[Ethics]], [[Metadata]], [[Digital privacy]], [[Self-pity]], [[Multipolar world]], [[Counterintelligence]], [[Sociopathy]], [[Geopolitics]]
+[[Counterintelligence]], [[Motivation]], [[Deception]], [[Self-pity]], [[Sociopathy]], [[Ethics]], [[Money laundering]], [[Geopolitics]], [[National debt]], [[MK Ultra]], [[Sleeper agent]], [[Asset acquisition cycle]], [[Multipolar world]], [[Digital privacy]], [[Torture]]

@@ -17,4 +17,4 @@ afleveringen: 1
 - Levensverzekeraars willen dat je langer leeft, lijfrenteverstrekkers dat je eerder overlijdt; sommige bedrijven doen beide en combineren een lijfrente en levensverzekering op hetzelfde leven. — [[0344 - World No. 1 Biohacking Expert I Tested 100,000 People's DNA. This Diet Wi]] `1:29:48`
 
 ## Verwant
-[[Sodium]], [[Catecholamine]], [[Habit]], [[Glycemic profile]], [[Omega-3]], [[SHBG]], [[Toxins]], [[Homocysteine]], [[Loneliness]], [[Inflammation]], [[Testosterone]], [[Methylation]], [[Insulin resistance]], [[Biomarkers]], [[MTHFR]]
+[[Hydrogen water]], [[Hypertension]], [[Vitamin B12]], [[Arthritis]], [[Breathwork]], [[Catecholamine]], [[Supplements]], [[Grounding]], [[ADHD]], [[Habit]], [[Loneliness]], [[Routine]], [[Strength training]], [[Scientific rigor]], [[Confidence]]

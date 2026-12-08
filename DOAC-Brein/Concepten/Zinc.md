@@ -14,4 +14,4 @@ afleveringen: 2
 - **Neem 's avonds zink en magnesium (en eventueel melatonine of een ander slaapmiddel) 60-90 minuten voor bed.** — Het duurt 60-90 minuten voor het werkt. — [[0542 - Leaky Gut Expert This Gut Mistake Leads To Cancer. The Cheap Spice That H]] `1:37:32`
 
 ## Verwant
-[[Blood sugar]], [[Vitamin D]], [[Cortisol]], [[Magnesium]], [[Circadian rhythm]], [[Menopause]], [[Eating disorder]], [[Toxins]], [[Lymphatic system]], [[Testosterone]], [[Insulin resistance]], [[Muscle mass]], [[Metabolic health]], [[mTOR]], [[Gut health]]
+[[Vitamin D]], [[Cortisol]], [[Magnesium]], [[Circadian rhythm]], [[Blood sugar]], [[Perimenopause]], [[Microbiome]], [[Sugar addiction]], [[Evolutionary mismatch]], [[Metabolic switching]], [[Progesterone]], [[Gut health]], [[Metabolic health]], [[Dopamine]], [[Intermittent fasting]]

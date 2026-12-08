@@ -9,4 +9,4 @@ Kruidengeneeskundige (herbalist) met bijna 50 jaar praktijkervaring en meer dan 
 - [[0501 - No.1 Herbal Medicine Expert This Over The Counter Drug Is Quietly Killing]] — Mills pleit ervoor planten en specerijen terug te brengen als eerste, goedkope en snel werkende steun voor de gezondheid, met de darmen en het microbioom als centrum
 
 ## Belangrijkste concepten
-[[Herbal medicine]], [[Gut microbiome]], [[Antibiotic resistance]], [[Inflammation]], [[Chronic inflammation]], [[Polyphenols]], [[Anthocyanins]], [[Prebiotics]], [[Probiotics]], [[Postbiotics]], [[Ginger]], [[Garlic]], [[Bitters]], [[Echinacea]], [[Curcumin]]
+[[Herbal medicine]], [[Gut microbiome]], [[Antibiotic resistance]], [[Inflammation]], [[Chronic inflammation]], [[Polyphenols]], [[Anthocyanins]], [[Prebiotics]], [[Probiotic]], [[Postbiotics]], [[Ginger]], [[Garlic]], [[Bitters]], [[Echinacea]], [[Curcumin]]

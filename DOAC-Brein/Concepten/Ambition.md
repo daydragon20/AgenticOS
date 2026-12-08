@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 20
+afleveringen: 21
 ---
 # Ambition
 
-*Komt voor in 20 aflevering(en).*
+*Komt voor in 21 aflevering(en).*
 
 ## Hoe gasten het zien
 - Zeer ambitieuze mensen kunnen een soort vloek ervaren: ze zijn niet tevreden zonder de volgende berg. — [[0071 - Extremely Honest Q&A]]
@@ -39,6 +39,7 @@ afleveringen: 20
 - Bartlett's conclusie over 'genoeg': het woord veronderstelt dat je minder of meer kunt worden, maar je blijft intrinsiek altijd dezelfde. De maat komt uit externe vergelijking; weten dat je genoeg bent is de basis van echte ambitie, want dan jaag je geen Lamborghini na maar doe je wat je zelf echt wilt (een boek, piano leren). — [[0077 - Elizabeth Day Opens Up About Heartbreak, Miscarriage & Failure]] `40:29`
 - Steven: wie beseft dat hij genoeg is, krijgt echte ambitie (iets najagen om intrinsieke redenen), niet om indruk te maken of anderen iets te bewijzen. — [[0087 - The Rise, The Fall & The Rebuild Of True Geordie]] `58:12`
 - Steven: de dag dat Brian zijn bewijsdrang loslaat is de dag dat hij zijn volle potentieel bereikt. Brian zegt dat zijn content zal veranderen zodra hij geen geld meer nodig heeft. — [[0087 - The Rise, The Fall & The Rebuild Of True Geordie]] `1:17:54`
+- Succes voedt ambitie: je raakt in een spiraal waarin elk succes meer ambitie geeft, in plaats van een groot masterplan zoals bij Bezos. — [[0088 - Deliveroo Founder - From £0 to £5 Billion Will Shu]] `41:17`
 - Ambitie en verwachting zijn twee verschillende dingen: ambitie mag enorm zijn (een miljard mensen gelukkig maken), maar de verwachting moet realistisch blijven (dat de luisteraars zelf gelukkig zijn). — [[0101 - The Happiness Expert That Made 51 Million People Happier Mo Gawdat]] `1:09:15`
 - Kies geen ambities in wat je beloofd werd dat je gelukkig zou maken en wat dat eerder niet deed. Mo kocht 16 auto's omdat de vorige telkens niet werkte, en na twee minuten rijden merk je het merk niet meer. — [[0101 - The Happiness Expert That Made 51 Million People Happier Mo Gawdat]] `1:11:18`
 - Een gewoon, voorspelbaar leven in haar geboortestad maakte haar vanaf ongeveer haar 15e bang; het besef dat iedereen dezelfde 24 uur heeft bracht haar ertoe alles uit de tijd te halen en op haar 18e naar Manchester te verhuizen. — [[0110 - Molly Mae How She Became Creative Director Of PLT At 22]] `06:43`
@@ -78,4 +79,4 @@ afleveringen: 20
 - Zijn doel voor de komende zeven jaar (Paramount-deal) is het grootste vechtsportmerk te bouwen op een niveau dat niet te kopiëren is; wie zegt dat iets niet kan, geeft hem brandstof. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `1:21:58`
 
 ## Verwant
-[[Resilience]], [[Parenting]], [[Leadership]], [[Happiness]], [[Communication]], [[Relationships]], [[Social media]], [[Grief]], [[Authenticity]], [[Work-life balance]], [[Imposter syndrome]], [[Identity]], [[Gratitude]], [[Creativity]], [[Entrepreneurship]]
+[[Resilience]], [[Parenting]], [[Leadership]], [[Happiness]], [[Relationships]], [[Communication]], [[Imposter syndrome]], [[Career]], [[Social media]], [[Grief]], [[Authenticity]], [[Work-life balance]], [[Identity]], [[Gratitude]], [[Creativity]]

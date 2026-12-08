@@ -14,4 +14,4 @@ afleveringen: 1
 - Een implantaat (Nexplanon in de VS) geeft dagelijks een progestine, dus alle hormonale effecten van de pil gelden ook daar, ook al hoef je er niet aan te denken. — [[0408 - Oestrogen Expert Birth Control Changes Who You Are...Would You Still Love]] `01:36:56`
 
 ## Verwant
-[[Hormonal contraception]], [[Fertility awareness method]], [[Immunocompetence]], [[Testosterone]], [[Copper IUD]], [[Mate preferences]], [[Sexual desire]], [[Sex hormone binding globulin]], [[Testosterone in men]], [[Anxiety]], [[Bateman's principle]], [[Intrasexual competition]], [[Risk tolerance]], [[Estrogen]], [[Father absence]]
+[[Immunocompetence]], [[Sexual desire]], [[Risk tolerance]], [[Bateman's principle]], [[Libido]], [[Mate preferences]], [[Adolescent brain development]], [[Cortisol]], [[Father absence]], [[Hypergamy]], [[Muscle growth]], [[Sex hormone binding globulin]], [[Anxiety]], [[Estrogen]], [[Copper IUD]]

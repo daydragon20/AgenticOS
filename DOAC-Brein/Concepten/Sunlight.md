@@ -39,4 +39,4 @@ afleveringen: 3
 - **Dagelijkse zonblootstelling voor mitochondria**: Ga elke dag ongeveer 15 minuten naar buiten (bij voorkeur in de lunch) → Draag bij weinig zonervaring en hoge zon een hoed of kleding → Probeer ochtend of avond voor minder UV — [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]] `37:51`
 
 ## Verwant
-[[Mitochondria]], [[Healthspan]], [[Insulin resistance]], [[Glycation]], [[Melatonin]], [[Sauna]], [[Vitamin D]], [[Circadian rhythm]], [[Dementia]], [[Tongue scraping]], [[Stem cell]], [[Hygiene hypothesis]], [[Telomere]], [[Nitric oxide]], [[Mouth taping]]
+[[Mitochondria]], [[Glycation]], [[Healthspan]], [[Insulin resistance]], [[Vitamin D]], [[Melatonin]], [[Sauna]], [[Circadian rhythm]], [[Dementia]], [[Fluoride]], [[Mouthwash]], [[Nasal breathing]], [[Stem cell]], [[Alzheimer's disease]], [[Erectile dysfunction]]

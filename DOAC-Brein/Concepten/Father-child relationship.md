@@ -15,4 +15,4 @@ afleveringen: 1
 - Twee ouderfiguren, van wie één de strenge kan spelen, zijn volgens hem sterker dan één; het geldt ongeacht geslacht. Hij erkent dat het oud-school klinkt. ⚠️ — [[0079 - Russell Kane How To Build Confidence & Stay Young]] `06:43`
 
 ## Verwant
-[[Infidelity]], [[Performance anxiety]], [[Self-awareness]], [[Social connection]], [[Black box thinking]], [[Luck]], [[Biohacking]], [[Comfort zone]], [[Cancel culture]], [[Objectivity]], [[Inequality]], [[Insight]], [[Cholesterol]], [[Autophagy]], [[Intermittent fasting]]
+[[Luck]], [[Relative age effect]], [[Genetics]], [[Deliberate practice]], [[Upward social comparison]], [[Personal responsibility]], [[Age discrimination]], [[Low-carb diet]], [[Social connection]], [[NAD]], [[Intermittent fasting]], [[Obesity]], [[Self-awareness]], [[Mental health]], [[Black box thinking]]

@@ -60,4 +60,4 @@ afleveringen: 8
 - **Advies voor oprichters die risicokapitaal willen ophalen**: Kom zo ver als kan zonder geld op te halen. → Valideer met het lelijkste, snelste product en zet het voor klanten. → Praat met elke potentiële klant. → Bootstrap zo lang mogelijk. → Haal pas dan geld op tegen een marktconforme waardering. — [[0239 - NastyGal Founder I Was A Stripper! A Shoplifter! Then Built A $400m Busin]] `1:20:47`
 
 ## Verwant
-[[Leadership]], [[Hiring]], [[Imposter syndrome]], [[Resilience]], [[Work-life balance]], [[Creativity]], [[Entrepreneurship]], [[Failure]], [[Focus]], [[Purpose]], [[Dyslexia]], [[Authenticity]], [[Happiness]], [[Gratitude]], [[Mentorship]]
+[[Leadership]], [[Hiring]], [[Imposter syndrome]], [[Resilience]], [[Work-life balance]], [[Creativity]], [[Entrepreneurship]], [[Failure]], [[Focus]], [[Gratitude]], [[Happiness]], [[Dyslexia]], [[Purpose]], [[Authenticity]], [[Valuation]]

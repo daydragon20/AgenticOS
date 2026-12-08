@@ -17,4 +17,4 @@ afleveringen: 1
 - Gebruik micro-compliance bij je eigen doelen: kleine regelmatige overwinningen, net als bij hypnose, cults en brainwashing; alles in invloed is een wig. — [[0564 - What Hidden Scripts Are Controlling Your Life Right Now]] `54:46`
 
 ## Verwant
-[[Context]], [[Childhood development triangle]], [[Perception]], [[PCP model]], [[Novelty]], [[Negative dissociation]], [[Parasocial relationship]], [[Authenticity]], [[Precommitment]], [[Permission]], [[Maslow's hierarchy of needs]], [[Authority]], [[Identity]], [[Archetype]], [[Time distance problem]]
+[[Precommitment]], [[Cognitive dissonance]], [[Novelty]], [[PCP model]], [[Identity]], [[Time distance problem]], [[Maslow's hierarchy of needs]], [[Context]], [[Perception]], [[Childhood development triangle]], [[Parasocial relationship]], [[Frame setting]], [[Permission]], [[Locus of control]], [[Gratitude]]

@@ -21,4 +21,4 @@ afleveringen: 2
 - Het is nooit te laat om te veranderen en laat bloeien is niet beschamend; ze nam haar maagdelijkheid tot 35 op in het boek zodat anderen zich minder schamen. — [[0348 - Rebel Wilson I Experimented With Ozempic! Childhood Trauma Was The Reason]] `1:30:11`
 
 ## Verwant
-[[Mentorship]], [[Regret]], [[Perspective]], [[Work-life balance]], [[Comfort zone]], [[Gatekeeper]], [[Perseverance]], [[Authenticity]], [[Faith]], [[Self-honesty]], [[Fatherhood]], [[Social media]], [[Mastery]], [[Ego]], [[Therapy]]
+[[Fatherhood]], [[Regret]], [[Personal branding]], [[Fear]], [[Mastery]], [[Work-life balance]], [[Gatekeeper]], [[Creativity]], [[Humility]], [[Entrepreneurship]], [[Priorities]], [[Family]], [[Imitation]], [[Self-honesty]], [[Social media]]

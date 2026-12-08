@@ -23,4 +23,4 @@ afleveringen: 1
 - **Automatische rijk-worden-structuur (drie rekeningen)**: Laat je loon automatisch op je bankrekening storten → Laat 12,5% bruto automatisch naar pensioen (401k/IRA) gaan, belegd ca. 70% aandelen en 30% obligaties of in een target date fund → Laat 5% automatisch naar een noodrekening gaan → Laat 5% automatisch naar een droomrekening gaan → Start desnoods met 1% en verhoog elke maand — [[0550 - Early Retirement Expert A House Vs Stocks, Here's The Truth!]] `1:05:50`
 
 ## Verwant
-[[Compound interest]], [[Estate planning]], [[Automatic investing]], [[Latte factor]], [[Lifestyle creep]], [[Subscription]], [[Dream account]], [[Forced savings]], [[Index fund]], [[Emergency fund]], [[Prenuptial agreement]], [[Asset allocation]], [[Leverage]], [[Target date fund]], [[Mortgage]]
+[[Estate planning]], [[Subscription]], [[Mortgage]], [[Debt]], [[Retirement account]], [[Automatic investing]], [[Financial literacy]], [[Compound interest]], [[Latte factor]], [[Leverage]], [[Asset allocation]], [[Forced savings]], [[Debt snowball]], [[Social Security]], [[Target date fund]]

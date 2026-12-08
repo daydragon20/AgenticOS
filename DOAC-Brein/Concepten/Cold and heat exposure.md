@@ -13,4 +13,4 @@ afleveringen: 1
 - **Sauna twee keer per week, eventueel gevolgd door koud.** — Werkt als training voor bloedvaten van lichaam en brein en voelt goed. — [[0549 - The Microbiome Doctor Doctors Were Wrong! The 3 Foods You Should Eat For]] `1:26:07`
 
 ## Verwant
-[[Microplastics]], [[GLP-1 agonists]], [[Social connection]], [[Inflammation]], [[Probiotic]], [[Metabolic health]], [[Gut-brain axis]], [[Short-chain fatty acids]], [[Postbiotic]], [[Plant diversity]], [[Prebiotic]], [[Time-restricted eating]], [[Fiber]], [[Gut microbiome]], [[Polyphenols]]
+[[Time-restricted eating]], [[Metabolic health]], [[Plant diversity]], [[Social connection]], [[Fiber]], [[Parkinson's disease]], [[Fermented food]], [[GLP-1 agonist]], [[Hyperpalatable food]], [[Postbiotics]], [[Inflammation]], [[Short-chain fatty acids]], [[Oral microbiome]], [[Gut-brain axis]], [[Enteric nervous system]]

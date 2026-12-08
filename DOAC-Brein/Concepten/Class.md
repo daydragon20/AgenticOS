@@ -16,4 +16,4 @@ afleveringen: 1
 - Sloth voelde jarenlang een klassencomplex in vergaderingen, vanwege zijn accent en kleding; pas ongeveer vijf jaar geleden accepteerde hij dat hij daar hoort en waarde brengt. — [[0199 - Charlie Sloth From Homeless, To Fire In The Booth, To An £800 Million Bus]] `53:35`
 
 ## Verwant
-[[Role model]], [[Branding]], [[Delegation]], [[Visualisation]], [[Imposter syndrome]], [[Ownership]], [[Integrity]], [[Work-life balance]], [[Workaholism]], [[Growth mindset]], [[Team building]], [[Audience understanding]], [[Reputation]], [[Intellectual property]], [[Creativiteit]]
+[[Role model]], [[Resilience]], [[Visualization]], [[Self-doubt]], [[Workaholism]], [[Growth mindset]], [[Branding]], [[Work-life balance]], [[Intellectual property]], [[Creativity]], [[Team building]], [[Imposter syndrome]], [[Integrity]], [[Work ethic]], [[Self-belief]]

@@ -14,4 +14,4 @@ afleveringen: 1
 - Onverwerkt trauma ben je volgens hem nooit helemaal klaar mee in één leven; hij heeft een flink deel verwerkt en er is altijd meer werk. Je kunt altijd naar een betere mentale plek proberen te komen. — [[0339 - Tim Dillon (Comedian) The Boomers Are A Selfish Generation!. Gen Z Has Ex]] `49:13`
 
 ## Verwant
-[[Quiet quitting]], [[Attachment style]], [[Honesty]], [[Loneliness]], [[Remote work]], [[Rock bottom]], [[Improvisation]], [[Alcoholics Anonymous]], [[Feedback]], [[Relationships]], [[Comedy]], [[Cancel culture]], [[Hope]], [[American dream]], [[Sobriety]]
+[[Rock bottom]], [[Forgiveness]], [[Comedy]], [[Resilience]], [[Hope]], [[Improvisation]], [[Relationships]], [[Community]], [[Loneliness]], [[Creativity]], [[Masculinity]], [[Spirituality]], [[American dream]], [[Honesty]], [[Attachment style]]

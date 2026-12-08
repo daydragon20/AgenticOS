@@ -23,4 +23,4 @@ afleveringen: 1
 - **Lokale nieuwsbrief**: Gratis proef van Beehiiv of ConvertKit. → Geef 1000 dollar aan Meta-ads in een stad (radius) voor ± 1000 abonnees à ± 1 dollar. → Schrijf zelf wekelijks lokaal nieuws en kortingen. → Verkoop sponsoring (± 500 per verzending; ± 10% van de abonnees is ondernemer). → Kopieer de formule naar andere steden. — [[0535 - Passive Income Expert How To Make 10k Per Month In 90 Days!]] `1:41:13`
 
 ## Verwant
-[[Ikigai]], [[AI agency]], [[Unfair advantage]], [[Surface area]], [[Business partner]], [[Mirage opportunity]], [[Real estate]], [[Passive income]], [[Vending machine]], [[Product-market fit]], [[Rejection]], [[Founder types]], [[Drop servicing]], [[Copying]], [[Side hustle]]
+[[Vibe coding]], [[Idea validation]], [[Vending machine]], [[Real estate]], [[AI agency]], [[Product-market fit]], [[Drop servicing]], [[Unfair advantage]], [[Copying]], [[Passive income]], [[Side hustle]], [[Burn the boats]], [[Trade-offs]], [[Seller financing]], [[Equity]]

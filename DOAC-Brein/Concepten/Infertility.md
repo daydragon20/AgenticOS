@@ -19,4 +19,4 @@ afleveringen: 1
 - Schuld en schaamte bij onvruchtbaarheid zijn zwaar; behandel het als een teamprobleem van beide partners, ongeacht wie de diagnose heeft. — [[0356 - The Pregnancy Doctor Pregnancy Halves Every Year After 32! If You Want 2+]] `17:07`
 
 ## Verwant
-[[Embryo banking]], [[Egg quality]], [[Ovarian reserve]], [[Sperm health]], [[Stress]], [[Menopause]], [[Miscarriage]], [[Loneliness]], [[Inflammation]], [[Hypothalamic dysfunction]], [[PCOS]], [[Insulin resistance]], [[Smoking]], [[Endocrine disruptors]], [[Vaping]]
+[[IVF]], [[Hypothalamic dysfunction]], [[Regret]], [[Sperm health]], [[Smoking]], [[Miscarriage]], [[Progesterone]], [[Relationships]], [[Loneliness]], [[Menopause]], [[Endometriosis]], [[Exercise]], [[Embryo banking]], [[Fertility]], [[Third-party reproduction]]

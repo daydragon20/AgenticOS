@@ -16,4 +16,4 @@ afleveringen: 1
 - Deals zijn geen nulsomspel, anders dan aandelen verhandelen: bij een bedrijfsverkoop kan een earn-out ervoor zorgen dat beide partijen winnen. — [[0258 - The Money Expert From $0 to Millions In 2 Years Without Any Hard Work! Co]] `19:00`
 
 ## Verwant
-[[Compound interest]], [[Mentorship]], [[Outbound sales]], [[Motivated seller]], [[Leadership]], [[Divorce]], [[Sweat equity]], [[Business acquisition]], [[Social comparison]], [[Ownership]], [[Goal setting]], [[Deal structuring]], [[Who not how]], [[Boring business]], [[Sales]]
+[[Social comparison]], [[Fear]], [[Who not how]], [[A players]], [[Money mindset]], [[Divorce]], [[Compound interest]], [[Sweat equity]], [[Personal P&L review]], [[Networking]], [[Seller financing]], [[Content marketing]], [[Goal setting]], [[Leadership]], [[Delayed gratification]]

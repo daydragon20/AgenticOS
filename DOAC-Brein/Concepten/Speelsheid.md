@@ -17,4 +17,4 @@ afleveringen: 1
 - Karakter 3 (rechts emotie): speels, jong, hier en nu, lichaam en zintuigen; mist het besef van gevolgen, waardoor impulsieve acties je in de problemen kunnen brengen. — [[0526 - No.1 Brain Scientist Your Brain Is Lying To You! Here's How I Discovered]] `51:16`
 
 ## Verwant
-[[Hippocampus]], [[Ruminatie]], [[Stress]], [[Beweging & sport]], [[Whole brain living]], [[Four characters]], [[Emotie]], [[Mindfulness]], [[Left brain]], [[Trauma]], [[Amygdala]], [[Neuroplasticity]], [[Hemorragische beroerte]], [[Gedachten-emotie-lichaam loop]], [[Right brain]]
+[[Left brain]], [[Emotional regulation]], [[Voeding]], [[Gedachten-emotie-lichaam loop]], [[Beweging & sport]], [[Right brain]], [[Hydratie]], [[Mindfulness]], [[Neuroplasticity]], [[Self-soothing]], [[Four characters]], [[Meditation]], [[Emotie]], [[Verslaving]], [[Gratitude]]

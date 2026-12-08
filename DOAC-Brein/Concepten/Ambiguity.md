@@ -17,4 +17,4 @@ afleveringen: 1
 - Veel mensen kiezen de zekere ellende van nu boven de onzekerheid van veranderen (baan opzeggen), omdat ze onzekerheid vermijden. — [[0533 - Secret Service Agent Never Label Someone A Narcissist! This Habit Makes P]] `1:00:12`
 
 ## Verwant
-[[Cognitive inhibition]], [[Multiple goals theory]], [[Theory of mind]], [[Trust]], [[Leadership]], [[Rapport]], [[Halo effect]], [[Gaslighting]], [[Dignity culture]], [[Emotional regulation]], [[Active listening]], [[Decision making]], [[Baseline behavior]], [[Empathy accuracy]], [[Self-congruence]]
+[[Active listening]], [[Emotional regulation]], [[Dignity culture]], [[Multiple goals theory]], [[Gaslighting]], [[Hindsight bias]], [[Nonverbal communication]], [[Cognitive load]], [[Cognitive inhibition]], [[Self-congruence]], [[Baseline behavior]], [[Halo effect]], [[Self-trust]], [[Decision making]], [[Rapport]]

@@ -55,4 +55,4 @@ afleveringen: 10
 - **Vijf eetprincipes van Berry**: Vind een eetpatroon dat plezier geeft en duurzaam is. → Eet langzamer, kauw meer, eet niet laat en gebruik een eetvenster van 10-12 uur. → Ga terug naar de basis: veel vezels, volkoren, fruit, gezonde oliën zoals olijfolie, een gebalanceerd bord. → Bekijk voeding samen met slaap, stress en beweging. → Ontzeg jezelf niets; denk aan wat je kunt toevoegen. — [[0432 - Leading Nutritional Scientist Seed Oils Are Not Bad For You! Eating This]] `1:33:27`
 
 ## Verwant
-[[Sleep]], [[Dopamine]], [[Exercise]], [[Stress]], [[Added sugar]], [[Cholesterol]], [[Ultra-processed food]], [[Dementia]], [[Social connection]], [[Alzheimer's disease]], [[Alcohol]], [[Loneliness]], [[Menopause]], [[Hormone replacement therapy]], [[Satiety]]
+[[Sleep]], [[Dopamine]], [[Exercise]], [[Stress]], [[Added sugar]], [[Cholesterol]], [[Ultra-processed food]], [[Dementia]], [[Social connection]], [[Alzheimer's disease]], [[Alcohol]], [[Loneliness]], [[Hormone replacement therapy]], [[Menopause]], [[Dietary fiber]]

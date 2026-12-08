@@ -19,4 +19,4 @@ afleveringen: 1
 - Er is eerder gecoördineerd over existentiële technologie: geen kobaltbommen, een verdrag tegen blindmakende laserwapens. De Microsoft AI-CEO zei dat toekomstige vooruitgang meer afhangt van wat we weigeren dan wat we toestaan. — [[0532 - AI Expert We Have 2 Years Before Everything Changes! We Need To Start Pro]] `2:07:12`
 
 ## Verwant
-[[Sycophancy]], [[Artificial general intelligence]], [[AI psychosis]], [[Meaning]], [[AI alignment]], [[Narrow AI]], [[AI race]], [[AI companion]], [[Recursive self-improvement]], [[Whistleblower protection]], [[Inevitability]], [[Attention economy]], [[Social media]], [[Universal basic income]], [[Job displacement]]
+[[Whistleblower protection]], [[Attention economy]], [[AI psychosis]], [[AI companions]], [[Cognitive dissonance]], [[Inevitability]], [[Narrow AI]], [[Universal basic income]], [[Compute governance]], [[Artificial general intelligence]], [[Sycophancy]], [[Job displacement]], [[Humane technology]], [[Cognitive liberty]], [[Social media]]

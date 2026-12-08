@@ -15,4 +15,4 @@ afleveringen: 1
 - Klokkenluiders zouden hun veiligheidsmachtiging verliezen of carrierestops ervaren (David Grusch noemt zijn eigen geval bij de inspecteur-generaal); Farah beweert dat mensen met de dood zijn bedreigd door mensen uit het legacy-programma, maar niemand die hij kent is gedood. ⚠️ — [[0580 - UFO Roundtable CIA Physicist Proves Aliens Exist]] `1:05:52`
 
 ## Verwant
-[[Imagination failure]], [[Non-human intelligence]], [[Reverse engineering]], [[Transmedium travel]], [[Disclosure]], [[Quantum entanglement]], [[Fermi paradox]], [[Stargate project]], [[Remote viewing]], [[Eyewitness testimony]], [[Whistleblower]], [[Warp drive]], [[General relativity]], [[UAP]], [[Stigma]]
+[[Warp drive]], [[Stigma]], [[Disclosure]], [[Stargate project]], [[Spirituality]], [[Government secrecy]], [[Non-human intelligence]], [[Reverse engineering]], [[Eyewitness testimony]], [[UAP]], [[Imagination failure]], [[Consciousness]], [[Fermi paradox]], [[Quantum entanglement]], [[Remote viewing]]

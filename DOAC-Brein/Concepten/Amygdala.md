@@ -67,4 +67,4 @@ afleveringen: 21
 - **3-seconden brein-reset: Stop, Breathe, Be (Nerurkar)**: Stop voordat je je apparaat checkt. → Adem rustig in en uit. → Wees in het nu: voel waar je bent en wat je nodig hebt in plaats van te checken. — [[0555 - Are Short-Form Videos Destroying Your Brain The Science Behind Digital Ad]] `2:14:25`
 
 ## Verwant
-[[Dopamine]], [[Trauma]], [[Loneliness]], [[Sleep]], [[Communication]], [[Stress]], [[Parenting]], [[Neuroplasticity]], [[Social media]], [[Exercise]], [[Prefrontal cortex]], [[Addiction]], [[Meditation]], [[Emotional regulation]], [[Relationships]]
+[[Dopamine]], [[Trauma]], [[Loneliness]], [[Communication]], [[Sleep]], [[Stress]], [[Parenting]], [[Neuroplasticity]], [[Emotional regulation]], [[Exercise]], [[Prefrontal cortex]], [[Meditation]], [[Social media]], [[Addiction]], [[Relationships]]

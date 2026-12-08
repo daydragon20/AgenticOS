@@ -16,4 +16,4 @@ afleveringen: 1
 - Mirage opportunities: sectoren die iedereen probeert op te lossen maar waar niemand slaagt (apps voor groepen, wachtwoordvervangers, campus-evenement-apps, tools voor podcasters) laat je liggen. — [[0535 - Passive Income Expert How To Make 10k Per Month In 90 Days!]] `1:56:43`
 
 ## Verwant
-[[Ikigai]], [[AI agency]], [[Unfair advantage]], [[Surface area]], [[Business partner]], [[Real estate]], [[Passive income]], [[Vending machine]], [[Product-market fit]], [[Rejection]], [[Founder types]], [[Facebook ads]], [[Drop servicing]], [[Copying]], [[Side hustle]]
+[[Vibe coding]], [[Idea validation]], [[Vending machine]], [[Real estate]], [[AI agency]], [[Product-market fit]], [[Drop servicing]], [[Unfair advantage]], [[Copying]], [[Passive income]], [[Side hustle]], [[Burn the boats]], [[Trade-offs]], [[Seller financing]], [[Equity]]

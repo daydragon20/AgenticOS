@@ -22,4 +22,4 @@ afleveringen: 3
 - **Circadiaans fundament (Holmes' dagroutine)**: Sta elke dag op dezelfde tijd op (Holmes rond 06:00). → Ga binnen 5-20 minuten naar buiten in fel daglicht. → Eet binnen een venster van ~10 uur, eiwitrijk en vroeg, stop 2-3 uur voor bed. → Beperk kunstlicht na zonsondergang en dim het huis. → Lig om 21:15-21:30 in bed, lees 30-45 minuten in zacht licht uit een gedrukt boek, slaap rond 22:00 met slaapmasker. → Kort dutje voor 13:30 (30-60 min) bij een korte nacht. — [[0313 - The Fitness Scientist Even A Little Alcohol Is Hurting Your Health!, Late]] `22:26`
 
 ## Verwant
-[[Alcohol]], [[Cortisol]], [[Sleep]], [[Circadian rhythm]], [[Melatonin]], [[Parasympathetic nervous system]], [[Insulin resistance]], [[Blue light]], [[Time-restricted eating]], [[Protein]], [[Heart rate variability]], [[Intermittent fasting]], [[Longevity]], [[Trauma]], [[Vitamin D]]
+[[Cortisol]], [[Sleep]], [[Circadian rhythm]], [[Alcohol]], [[Time-restricted eating]], [[Longevity]], [[Parasympathetic nervous system]], [[Melatonin]], [[Intermittent fasting]], [[Protein]], [[Insulin resistance]], [[Heart rate variability]], [[Blue light]], [[Fiber]], [[Vitamin D]]

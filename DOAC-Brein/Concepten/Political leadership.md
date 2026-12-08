@@ -17,4 +17,4 @@ afleveringen: 1
 - Politiek is volgens Johnson al sinds mensenheugenis factioneel, maar wie slaagt zijn degenen die dingen afkrijgen die mensen willen; je hebt een dikke huid nodig. — [[0392 - (EXCLUSIVE) Boris Johnson They Were Looking at Engineering The Virus And]] `01:05:52`
 
 ## Verwant
-[[Infrastructure]], [[Levelling up]], [[Accountability]], [[Education policy]], [[Equality of opportunity]], [[Leadership]], [[Humor]], [[Divorce]], [[Lockdown]], [[Coping mechanism]], [[Sibling rivalry]], [[Purpose]], [[Economic growth]], [[Crisis management]], [[Evidence-based policy]]
+[[Lab leak hypothesis]], [[Forgiveness]], [[Infrastructure]], [[Lockdown]], [[Economic growth]], [[Economic forecasting]], [[Relationships]], [[Divorce]], [[Leading by example]], [[Education policy]], [[Bureaucracy]], [[Zoonotic disease]], [[Evidence-based policy]], [[Mental health]], [[Grief]]

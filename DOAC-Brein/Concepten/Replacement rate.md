@@ -13,4 +13,4 @@ afleveringen: 1
 - Replacement rate ligt rond 2,1 kinderen per vrouw. Landen als Korea en Japan zitten er flink onder; een krimpende werkende bevolking bedreigt belastingstelsel en economie, vandaar beleid als dat van Hongarije. — [[0349 - The Fertility Expert Delaying Having Kids Is Impacting Your Future Childr]] `12:25`
 
 ## Verwant
-[[Microplastics]], [[Paternal age]], [[Testosterone]], [[GLP-1]], [[Testosterone replacement therapy]], [[Peyronie's disease]], [[Prostate cancer]], [[Antioxidants]], [[Male fertility]], [[Alcohol]], [[Erectile dysfunction]], [[Exercise]], [[Sperm count]], [[Testicular cancer]], [[Obesity]]
+[[Heat exposure]], [[Sperm count]], [[Exercise]], [[Obesity]], [[Peyronie's disease]], [[Paternal age]], [[Erectile dysfunction]], [[Varicocele]], [[Testosterone replacement therapy]], [[Pelvic floor]], [[Male fertility]], [[Endocrine disruptor]], [[Prostate cancer]], [[Testosterone]], [[Antioxidant]]

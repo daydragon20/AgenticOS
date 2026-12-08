@@ -42,4 +42,4 @@ afleveringen: 6
 - **CAPSTONE geplande pitch (Daniel)**: Clarity → Authority → Problem → Solution → Traction (of de why) → Opportunity → Next steps → Emotioneel einde — [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]] `01:27:19`
 
 ## Verwant
-[[Leadership]], [[Work-life balance]], [[Communication]], [[Entrepreneurship]], [[Hiring]], [[Artificial intelligence]], [[Sales]], [[Creativity]], [[Resilience]], [[Career]], [[Fundraising]], [[Decision making]], [[Exit]], [[Intrinsic motivation]], [[Personal brand]]
+[[Hiring]], [[Work-life balance]], [[Entrepreneurship]], [[Communication]], [[Leadership]], [[Artificial intelligence]], [[Creativity]], [[Sales]], [[Resilience]], [[Exit]], [[Career]], [[Intrinsic motivation]], [[Decision making]], [[Fundraising]], [[Team building]]

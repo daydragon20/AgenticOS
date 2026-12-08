@@ -19,4 +19,4 @@ afleveringen: 1
 - Bustamante vindt dat Amerika aan invloed verliest en dat je pas begrijpt wat je thuis hebt door in het buitenland te wonen: de lokale economie, taal en cultuur leren. ⚠️ — [[0492 - WW3 Threat Assessment The War Has Quietly Started & No One’s Trying to St]] `2:22:10`
 
 ## Verwant
-[[Uranium enrichment]], [[Launch on warning]], [[Open-source intelligence]], [[Rare earth minerals]], [[Dead hand system]], [[Unipolar world]], [[Nuclear threshold state]], [[Intelligence]], [[Nuclear attribution]], [[MIRV]], [[Autonomous weapons]], [[Polarization]], [[Media literacy]], [[Nuclear deterrence]], [[Tactical nuclear weapon]]
+[[Dirty bomb]], [[Nuclear attribution]], [[Cognitive dissonance]], [[Launch on warning]], [[Rare earth minerals]], [[Nuclear deterrence]], [[Unipolar world]], [[Media literacy]], [[Nuclear threshold state]], [[Tactical nuclear weapon]], [[Intelligence]], [[Autonomous weapons]], [[Deepfake]], [[Nuclear winter]], [[Information warfare]]

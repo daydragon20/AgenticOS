@@ -12,7 +12,7 @@ concepten:
   - "[[Gender gap]]"
   - "[[Intensive parenting]]"
   - "[[Hustle culture]]"
-  - "[[Burn-out]]"
+  - "[[Burnout]]"
   - "[[Imposter syndrome]]"
   - "[[Failure]]"
   - "[[Risk taking]]"
@@ -45,7 +45,7 @@ Saujani vertelt hoe ze van advocaat bij een hedgefonds via twee verloren verkiez
 - De belangrijkste vaardigheid uit campagnevoeren is verhalen vertellen en mensen inspireren; bij de tweede campagne sprak ze zonder uitgeschreven speech, zonder pak en zonder iets te bewijzen. `30:41` — [[Storytelling]]
 - Wie jouw verhaal niet zelf stuurt, verliest de verhaalstrijd; tegenstanders drukten haar in de verdediging en media schreven over haar schoenen in plaats van haar campagne. `21:49` — [[Storytelling]], [[Representation]]
 - Het echte risico is niet blijven in een baan die je ongelukkig maakt maar je dharma negeren; haar angst, niet haar vader, hield haar tegen, zodra ze toestemming kreeg had ze geen excuses meer. `17:11` — [[Risk taking]]
-- Ze veranderde pas toen ze op een dieptepunt van angst, depressie en wanhoop zat (33 jaar, elke avond huilend met wijn); ze noemt dit patroon van pas veranderen bij rock bottom zelf ongezond. `14:35` — [[Burn-out]]
+- Ze veranderde pas toen ze op een dieptepunt van angst, depressie en wanhoop zat (33 jaar, elke avond huilend met wijn); ze noemt dit patroon van pas veranderen bij rock bottom zelf ongezond. `14:35` — [[Burnout]]
 - Studieschuld dwingt mensen in banen die ze niet willen en laat goede ideeën sterven; zij had 300.000 dollar schuld en koos een advocatenkantoor in plaats van mensenrechtenwerk, en betaalt nog steeds af. `13:01` — [[Career]]
 - Een prestigieus diploma gaf haar toegang en inzicht in hoe machtige mensen navigeren, maar maakte haar ook onzeker en stil in de klas; ze zegt dat het diploma niet is wat haar maakte wie ze is. `11:58` — [[Imposter syndrome]]
 - Bij het aannemen kijkt ze nu naar grit, hustle en werkethiek, niet naar het diploma; de helft van haar team ging niet naar een topschool. `11:26` — [[Hiring]]
@@ -64,7 +64,7 @@ Saujani vertelt hoe ze van advocaat bij een hedgefonds via twee verloren verkiez
 ## Concreet advies
 - **Laat jezelf ruimte om te piekeren na een mislukking, maar zet daarna een einde eraan.** — De stof moet neerdalen en tranen moeten gehuild worden voor je kunt bouwen aan het volgende. **Hoe:** Bespreek het uitgebreid met je partner, analyseer welke fouten je maakte, laat evt. iemand eerlijke feedback geven en ga dan door; zij had er ongeveer een maand voor nodig. `26:29` — [[Failure]]
 - **Vraag jezelf af waarom je blijft in een baan die je niet wilt en neem de stap als je angst het enige obstakel is.** — De echte risico is een leven leiden dat niet bij je past. **Hoe:** Een vriendin zei simpelweg 'stop ermee'; haar vader gaf toestemming. Besef dat de beperking je eigen angst was. `16:40` — [[Risk taking]], [[Career]]
-- **Zet vroeg je mentale en fysieke gezondheid op de eerste plaats; wacht niet op rock bottom.** — De cultuur van girl boss en lean in verheerlijkt uitputting; ze betaalde daar zelf een zware prijs voor. **Hoe:** Herken de signalen, neem pauzes, neem een dutje, doe wat je nodig hebt en leef niet meer in de cyclus van opbranden en crashen. `45:09` — [[Burn-out]], [[Mental health]]
+- **Zet vroeg je mentale en fysieke gezondheid op de eerste plaats; wacht niet op rock bottom.** — De cultuur van girl boss en lean in verheerlijkt uitputting; ze betaalde daar zelf een zware prijs voor. **Hoe:** Herken de signalen, neem pauzes, neem een dutje, doe wat je nodig hebt en leef niet meer in de cyclus van opbranden en crashen. `45:09` — [[Burnout]], [[Mental health]]
 - **Stel tastbare grenzen thuis om onbetaald werk eerlijk te verdelen.** — Zo voorkom je dat je meer onbetaald werk doet dan nodig. **Hoe:** Bijvoorbeeld: haar man doet de nachten, zij de ochtenden; om zes uur gaat ze weg om alleen te eten of met vrienden te wandelen zodat ze niet in huishoudelijke taken wordt getrokken. *(voor: Werkende ouders, vooral moeders)* `1:03:45` — [[Boundaries]], [[Intensive parenting]]
 - **Zorg voor slaap en zelfzorg als basis.** — Met acht uur slaap is ze haar beste versie. **Hoe:** Gebruik een Whoop om slaap te meten, ga vroeg naar bed of verlaat een diner eerder voor acht uur slaap, speel drie keer per week tennis, plan date nights en vriendinnenreisjes. `57:32` — [[Sleep]], [[Mental health]]
 - **Zeg vaker nee tegen reizen en optredens; de kans komt later wel weer.** — Het is bevrijdend te beseffen dat de kans niet verdwijnt. **Hoe:** Ze reisde vroeger twee tot drie vluchten per week en nam nachtvluchten om thuis te zijn; nu zegt ze nee. `58:02` — [[Boundaries]]
@@ -151,7 +151,7 @@ Saujani vertelt hoe ze van advocaat bij een hedgefonds via twee verloren verkiez
 - The Confidence Code
 
 ## Concepten
-[[Gender gap]], [[Intensive parenting]], [[Hustle culture]], [[Burn-out]], [[Imposter syndrome]], [[Failure]], [[Risk taking]], [[Boundaries]], [[Childcare]], [[Paid leave]], [[Mental health]], [[Social entrepreneurship]], [[Leadership]], [[Systemic change]], [[Representation]], [[Storytelling]], [[Bhagavad Gita]], [[Sleep]]
+[[Gender gap]], [[Intensive parenting]], [[Hustle culture]], [[Burnout]], [[Imposter syndrome]], [[Failure]], [[Risk taking]], [[Boundaries]], [[Childcare]], [[Paid leave]], [[Mental health]], [[Social entrepreneurship]], [[Leadership]], [[Systemic change]], [[Representation]], [[Storytelling]], [[Bhagavad Gita]], [[Sleep]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Slaap als eerste prioriteit]] *(22 afl.)*

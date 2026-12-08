@@ -16,4 +16,4 @@ afleveringen: 1
 - Dual reality: mensen die een gebeurtenis anders ervaren dan een toeschouwer die midden in het gesprek binnenkomt; het verhaal dat later verteld wordt, is anders dan wat er echt gebeurde. — [[0522 - Oz Pearlman (Mentalist) This Small Mistake Makes People Dislike You! They]] `1:02:00`
 
 ## Verwant
-[[Accountability]], [[Curiosity gap]], [[Heuristics]], [[Lie detection]], [[Curiosity]], [[Fear of rejection]], [[Vulnerability]], [[Benchmarking]], [[Social currency]], [[Confidence]], [[Storytelling]], [[Active listening]], [[Goal setting]], [[Benefit-oriented language]], [[Memory]]
+[[Active listening]], [[Storytelling]], [[Social currency]], [[Fear of rejection]], [[Confidence]], [[Procrastination]], [[Misdirection]], [[Lie detection]], [[Curiosity gap]], [[Benefit-oriented language]], [[Obsession]], [[Goal setting]], [[Memory]], [[Vulnerability]], [[Persuasion]]

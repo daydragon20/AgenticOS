@@ -17,4 +17,4 @@ afleveringen: 1
 - Voeding is na roken de volgende grootste oorzaak van kanker; daarom zou de samenleving meer aan preventie moeten doen dan aan behandeling alleen. ⚠️ — [[0581 - Fatty Liver Expert Your Liver Is Filling With Fat Right Now - Dr David Un]] `1:42:20`
 
 ## Verwant
-[[Habit]], [[Ultra-processed food addiction]], [[Fatty liver]], [[GRIN model]], [[Carbohydrate]], [[Insulin resistance]], [[Metabolic health]], [[Health span]], [[Hyperinsulinemia]], [[Behavior change]], [[Insulin]], [[Waist-to-height ratio]], [[Teaspoon of sugar equivalent]], [[Low-carb diet]], [[Ketogenic diet]]
+[[Health span]], [[Supplements]], [[Metabolic health]], [[Habit]], [[Low-carb diet]], [[Carbohydrate]], [[Ultra-processed food addiction]], [[Teaspoon of sugar equivalent]], [[GRIN model]], [[Fatty liver]], [[Type 2 diabetes]], [[Continuous glucose monitor]], [[Insulin]], [[Magnesium]], [[Insulin resistance]]

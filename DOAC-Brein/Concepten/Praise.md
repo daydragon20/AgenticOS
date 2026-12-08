@@ -25,4 +25,4 @@ afleveringen: 3
 - Mensen willen de waarheid horen en te veel prijzen maakt zacht. Moyes prijst weinig maar werd met de jaren beter in prijzen omdat hij altijd beter van zijn spelers verwacht. — [[0213 - David Moyes Reveals The Truth About Managing The Worlds Greatest Teams]] `22:45`
 
 ## Verwant
-[[Resilience]], [[Motivation]], [[Career]], [[Work-life balance]], [[Hiring]], [[Reframing]], [[Consistency]], [[Chimp model]], [[Rumination]], [[One degree of change]], [[Rebound relationship]], [[Self-awareness]], [[Innovation]], [[Perception]], [[Negativity bias]]
+[[Resilience]], [[Motivation]], [[Decision making]], [[Hiring]], [[Work-life balance]], [[Career]], [[Comparison]], [[Visualization]], [[One degree of change]], [[Growth mindset]], [[Personal responsibility]], [[Radical acceptance]], [[Fixed mindset]], [[Confidence]], [[Consistency]]

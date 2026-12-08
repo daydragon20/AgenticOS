@@ -13,4 +13,4 @@ afleveringen: 1
 - Blockchain schept digitale schaarste: een digitaal object kan niet gekopieerd worden, en schaarste geeft waarde. Bitcoin is beperkt tot 21 miljoen. — [[0401 - The Investing & Crypto Expert We Only Have 6 Years Until Everything Chang]] `1:11:26`
 
 ## Verwant
-[[Compound interest]], [[Saving]], [[Wealth]], [[Smart contract]], [[Career]], [[Exponential growth]], [[Fractional reserve banking]], [[Investing]], [[Niche market]], [[Cryptocurrency]], [[Inflation]], [[Suicide]], [[Central bank]], [[Housing]], [[Meaning]]
+[[Generational inequality]], [[Nature]], [[Experience]], [[Future self]], [[Ethereum]], [[Speculation]], [[Bitcoin]], [[Inflation]], [[Wealth]], [[Investing]], [[Debt]], [[Debasement]], [[Suicide]], [[Community]], [[Dopamine]]

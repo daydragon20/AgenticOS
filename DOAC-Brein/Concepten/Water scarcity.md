@@ -13,4 +13,4 @@ afleveringen: 1
 - Water, niet olie, is het grootste conflictrisico voor de komende twintig jaar. Rode gebieden op de waterschaarstekaart (Midden-Oosten, India versus China, het westen van de VS rond de Colorado-rivier) zijn de waarschijnlijke brandhaarden. ⚠️ — [[0615 - Professor Jiang Three Predictions On the Collapse of the World Order]] `34:02`
 
 ## Verwant
-[[Parenting]], [[Surveillance]], [[Semiconductor]], [[Insurance]], [[Globalization]], [[Meritocracy]], [[Faith]], [[Trauma]], [[Bronze Age collapse]], [[Geopolitics]], [[Supply chain]], [[Artificial intelligence]], [[Hegemony]], [[Choke point]], [[Power and empathy]]
+[[Hegemony]], [[Game theory]], [[Pax Americana]], [[Choke point]], [[Geopolitics]], [[Migration]], [[Specialisation]], [[Supply chain]], [[Power and empathy]], [[Artificial intelligence]], [[Demographics]], [[Faith]], [[Parenting]], [[Globalization]], [[Trauma]]

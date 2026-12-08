@@ -28,4 +28,4 @@ afleveringen: 1
 - **Lifestyle-business groeipad**: Playbook 1: zijproject of apprenticeship (bijv. vier startup-rollen) → Twee mensen: scoutteam dat een kans verkent → Vier mensen: vuurstartteam dat iets op gang brengt → Acht mensen: kernteam dat het kleine bedrijf draait — [[0563 - Daniel Priestley Plumbers Out-Earning Lawyers and a Warning About 2029]] `1:39:10`
 
 ## Verwant
-[[Technologie & AI]], [[Meaningful struggle]], [[Personal brand]], [[Value creation loop]], [[Marketing & sales]], [[Passive income]], [[Pause reflect document]], [[Product-market fit]], [[Algorithmic media]], [[Validation]], [[Relatability]], [[Parasocial relationship]], [[Carrière & werk]], [[Entrepreneurship]], [[Price signal]]
+[[Marketing & sales]], [[Carrière & werk]], [[Algorithmic media]], [[Personal intellectual property]], [[Relatability]], [[Universal basic income]], [[Product-market fit]], [[Value creation loop]], [[Entrepreneurship]], [[AI bubble]], [[Passive income]], [[Pause reflect document]], [[Generalist]], [[Technologie & AI]], [[Parasocial relationship]]

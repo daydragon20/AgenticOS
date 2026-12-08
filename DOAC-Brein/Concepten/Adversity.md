@@ -17,4 +17,4 @@ afleveringen: 2
 - Wat je later mist, was vaak wat je vroeger als 'doorn' ervoer: de doornen van een roos afsnijden verkort zijn levensduur. Mensen die je hard aanpakten hebben je naar een hoger niveau gebracht. — [[0143 - The Man Who Coached Michael Jordan AND Kobe Bryant To WIN! Tim Grover]] `1:05:04`
 
 ## Verwant
-[[Leadership]], [[Success]], [[Decision making]], [[Focus]], [[Happiness]], [[Mental health]], [[Regret]], [[Mindset]], [[Mistakes]], [[Passion]], [[Positivity]], [[Present moment]], [[Consistency]], [[Probabilistic thinking]], [[Discipline]]
+[[Regret]], [[Mindset]], [[Mental health]], [[Decision making]], [[Success]], [[Happiness]], [[Leadership]], [[Focus]], [[Social comparison]], [[Emotional regulation]], [[Motivation]], [[Resilience]], [[Personal branding]], [[Probabilistic thinking]], [[Society]]

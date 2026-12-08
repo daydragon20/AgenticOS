@@ -17,4 +17,4 @@ afleveringen: 1
 - Hij nam zeven of acht jaar geen vakantie en vindt dat dom. Het kost hem drie dagen om te ontspannen en hij vindt een week afstand essentieel, ook voor het bedrijf. — [[0088 - Deliveroo Founder - From £0 to £5 Billion Will Shu]] `1:22:44`
 
 ## Verwant
-[[Dogfooding]], [[Beperking als voordeel]], [[Emotionele connectie met eten]], [[Geld en geluk]], [[Iteratie]], [[Ambitie]], [[Gig economy]], [[Identiteit en werk]], [[Mentale gezondheid]], [[Klantinzicht]], [[Doorzettingsvermogen]], [[Timing]], [[Respect]], [[Antitrust-onderzoek]], [[Product-market fit]]
+[[Motivation]], [[Schaal en cultuur]], [[Bootstrapping]], [[Schaamte]], [[Identiteit en werk]], [[Hiring]], [[Ambition]], [[Marketing]], [[Marketplace]], [[Rider welzijn]], [[Iteration]], [[Product-market fit]], [[Verantwoordelijkheid]], [[Beperking als voordeel]], [[Founder-problem fit]]

@@ -24,4 +24,4 @@ afleveringen: 2
 - Ongeoefende leugenaars zijn herkenbaar aan voortdurend bewegen, friemelen, vermijden van oogcontact en onduidelijke geluiden; bij geoefende leugenaars zijn er geen algemene tells. — [[0330 - CIA Spy Leave The USA Before 2030!, Why You Shouldn't Trust Your Gut!, I]] `47:11`
 
 ## Verwant
-[[Trust]], [[Anxiety]], [[Marketing]], [[Accountability]], [[Status]], [[Stress]], [[Delegation]], [[Uncertainty]], [[Honesty]], [[Long-term thinking]], [[Self-awareness]], [[Prison]], [[Imposter syndrome]], [[PTSD]], [[Misinformation]]
+[[Marketing]], [[Anxiety]], [[Trust]], [[Solitary confinement]], [[Timeline]], [[Community building]], [[Reintegration]], [[PTSD]], [[Planning fallacy]], [[Marketplace]], [[Relationships]], [[Sunk cost fallacy]], [[Insecurity]], [[Second chance]], [[Pride]]

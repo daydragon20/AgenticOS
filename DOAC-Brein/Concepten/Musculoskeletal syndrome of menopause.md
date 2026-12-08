@@ -13,4 +13,4 @@ afleveringen: 1
 - Zo'n 80% van de vrouwen in perimenopauze krijgt het musculoskeletaal syndroom van de menopauze; 25% wordt er zwaar door getroffen en bij 40% vindt beeldvorming niets structureels. ⚠️ — [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]] `1:37:33`
 
 ## Verwant
-[[Stem cells]], [[Habit]], [[Temporal disconnect]], [[Osteoporosis]], [[Menopause]], [[Body recomposition]], [[Motivation]], [[Zone 2 training]], [[Healthspan]], [[Balance training]], [[Bone density]], [[Insulin resistance]], [[Muscle mass]], [[VO2 max]], [[Cognitive function]]
+[[Motivation]], [[Sprint interval training]], [[Cognitive function]], [[Healthspan]], [[VO2 max]], [[Sedentary death syndrome]], [[Osteoporosis]], [[Recovery]], [[Habit]], [[Blood glucose]], [[Fiber]], [[Temporal disconnect]], [[Vitamin D]], [[Mitochondria]], [[Protein]]

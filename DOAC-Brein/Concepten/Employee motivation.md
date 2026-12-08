@@ -17,4 +17,4 @@ afleveringen: 1
 - Caudwell loste het dilemma op door medewerkers deel te laten voelen van een grote winnende organisatie, wealth-creation-schema's voor lange-termijn loyaliteit en prestatie, wedstrijden en andere waarderingsvormen. — [[0124 - Phones 4u Founder The Pain Of Becoming A Billionaire John Caudwell]] `19:48`
 
 ## Verwant
-[[Delegation]], [[Leadership]], [[Lyme disease]], [[Self-criticism]], [[Purpose]], [[Burnout]], [[Work-life balance]], [[Incentive design]], [[Relationships]], [[Empathy]], [[Fairness]], [[Ego]], [[Commercial intellect]], [[Philanthropy]], [[Resilience]]
+[[Incentive design]], [[Lyme disease]], [[Resilience]], [[Work-life balance]], [[Relationships]], [[Philanthropy]], [[Fairness]], [[Self-criticism]], [[Entrepreneurship]], [[Commercial intellect]], [[Burnout]], [[Mental health]], [[Risk diversification]], [[Generational trauma]], [[Happiness]]

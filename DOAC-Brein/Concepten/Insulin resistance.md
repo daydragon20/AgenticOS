@@ -236,4 +236,4 @@ afleveringen: 46
 - **Eenvoudige maaltijdopbouw bij insulineresistentie**: Kies een eiwitbron als basis (kip, eieren). → Voeg groene groente toe die je lekker vindt. → Maak het smakelijk met vet (boter, olijfolie, volvette mayonaise). → Check pakjes op koolhydraten: elke 4 g is bij benadering een theelepel suiker. — [[0581 - Fatty Liver Expert Your Liver Is Filling With Fat Right Now - Dr David Un]] `52:58`
 
 ## Verwant
-[[Sleep]], [[Intermittent fasting]], [[Inflammation]], [[Protein]], [[Cortisol]], [[Ketogenic diet]], [[Gut microbiome]], [[Circadian rhythm]], [[Visceral fat]], [[Alcohol]], [[Mitochondria]], [[Dopamine]], [[Alzheimer's disease]], [[Vitamin D]], [[Exercise]]
+[[Sleep]], [[Intermittent fasting]], [[Inflammation]], [[Cortisol]], [[Protein]], [[Ketogenic diet]], [[Circadian rhythm]], [[Gut microbiome]], [[Visceral fat]], [[Alcohol]], [[Mitochondria]], [[Dopamine]], [[Alzheimer's disease]], [[Vitamin D]], [[Exercise]]

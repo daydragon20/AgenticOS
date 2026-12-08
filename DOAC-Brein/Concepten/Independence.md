@@ -87,4 +87,4 @@ afleveringen: 13
 - **Sparen als onafhankelijkheid**: Zie sparen als stukje onafhankelijkheid → Bouw ruimte voor fouten (buffer, geen schulden) → Spaar extra als het goed gaat → Beheer verwachtingen — [[0465 - The Savings Expert They're Lying To You About Buying A House! Tariffs Are]] `1:20:28`
 
 ## Verwant
-[[Resilience]], [[Mental health]], [[Communication]], [[Parenting]], [[Grief]], [[Self-awareness]], [[Authenticity]], [[Social media]], [[Work-life balance]], [[Trauma]], [[Relationship]], [[Money]], [[Trust]], [[Therapy]], [[Endurance]]
+[[Resilience]], [[Mental health]], [[Communication]], [[Parenting]], [[Grief]], [[Self-awareness]], [[Authenticity]], [[Social media]], [[Work-life balance]], [[Relationships]], [[Trauma]], [[Trust]], [[Therapy]], [[Money]], [[Regret]]

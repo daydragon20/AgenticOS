@@ -14,4 +14,4 @@ afleveringen: 1
 - Visceraal vet is ongezond (beperkte ruimte, grote cellen); in dierstudies maakt overplanten van visceraal vet de ontvanger insulineresistent en diabetisch, overplanten van onderhuids vet niet. — [[0544 - Top Insulin Expert Insulin Is More Dangerous Than Sugar! This Will Strip]] `1:08:48`
 
 ## Verwant
-[[Sweetener]], [[Stress hormones]], [[Inflammation]], [[PCOS]], [[Carbohydrate]], [[Insulin resistance]], [[Muscle mass]], [[Personal fat threshold]], [[GLP-1]], [[Hyperinsulinemia]], [[Fat cell size]], [[Fasting]], [[Ketone]], [[Metabolic flexibility]], [[Slow insulin resistance]]
+[[Microbiome]], [[Personal fat threshold]], [[Visceral fat]], [[Carbohydrate]], [[Fast insulin resistance]], [[Protein]], [[Slow insulin resistance]], [[Alzheimer's disease]], [[Metabolic flexibility]], [[Erectile dysfunction]], [[Metabolic rate]], [[Inflammation]], [[Sweetener]], [[Fasting]], [[Ketone]]

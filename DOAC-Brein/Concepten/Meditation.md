@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 51
+afleveringen: 52
 ---
 # Meditation
 
-*Komt voor in 51 aflevering(en).*
+*Komt voor in 52 aflevering(en).*
 
 ## Hoe gasten het zien
 - Bewust aandacht richten (bij Steven op bladeren in de wind) om in het heden te zijn. — [[0002 - E2 Happiness, Meditation & Weird Wins]]
@@ -51,6 +51,7 @@ afleveringen: 51
 - Alle concepten loslaten en in stilte jezelf zijn; bron van Hoffmans creatieve ideeen. — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]]
 - Hij pleit voor een omgekeerde variant (Meet Becky): gedachten niet kalmeren maar volledig opschrijven. — [[0499 - Ex-Google Exec (Mo Gawdat) on AI The Next 15 Years Will Be Hell Before We]]
 - Specifieke praktijken (zoals chakra-meditaties, ohm-chanting, pranayama) kunnen volgens Dr. K gericht worden ingezet voor bepaalde problemen. — [[0515 - Atheist vs Christian vs Spiritual Thinker The Paperclip Problem That Expo]]
+- Een miljardenindustrie om het linkerbrein te kalmeren; moeilijk voor wie veel denkt of emotioneel geladen is. — [[0526 - No.1 Brain Scientist Your Brain Is Lying To You! Here's How I Discovered]]
 - Transcendente meditatie met een privémantra, 20 minuten, liefst twee keer per dag; elke sessie is volgens zijn leraar een storting op de bank. — [[0617 - How Do You Know When Your Art Is Actually Finished]]
 
 ## Advies
@@ -276,4 +277,4 @@ afleveringen: 51
 - **Transcendente meditatie (TM) zoals Rubin het beschrijft**: Leer het van een TM-leraar; je kunt het niet uit een boek leren → Je krijgt een privémantra (geluid) die je nooit hardop zegt of deelt → Zit met gesloten ogen en werk stil met de mantra zoals geleerd → Doe minstens 20 minuten, één keer per dag, bij voorkeur twee keer: bij het opstaan en voor het avondeten — [[0617 - How Do You Know When Your Art Is Actually Finished]] `23:14`
 
 ## Verwant
-[[Sleep]], [[Loneliness]], [[Happiness]], [[Gratitude]], [[Purpose]], [[Creativity]], [[Trauma]], [[Stress]], [[Anxiety]], [[Social media]], [[Addiction]], [[Neuroplasticity]], [[Identity]], [[Relationships]], [[Resilience]]
+[[Sleep]], [[Relationships]], [[Gratitude]], [[Trauma]], [[Loneliness]], [[Happiness]], [[Creativity]], [[Purpose]], [[Stress]], [[Neuroplasticity]], [[Anxiety]], [[Social media]], [[Addiction]], [[Identity]], [[Resilience]]

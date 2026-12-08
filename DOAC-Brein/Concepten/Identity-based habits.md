@@ -24,4 +24,4 @@ afleveringen: 1
 - Veel van onze identiteit hangt aan relaties en groepen; groepsnormen bepalen wat aantrekkelijk is, en meestal wint de behoefte om erbij te horen van de wens te verbeteren. — [[0536 - Discipline Expert The Habit That Will Make Or Break Your Entire 2026! Jam]] `51:29`
 
 ## Verwant
-[[Compound interest]], [[Habit]], [[Habit shaping]], [[Consistency]], [[Motivation]], [[Friction]], [[Habit stacking]], [[Four burners theory]], [[Two-minute rule]], [[Confidence]], [[Relationships]], [[Habit loop]], [[Habit tracking]], [[Comparison]], [[Social norms]]
+[[Motivation]], [[Comparison]], [[Reflection and review]], [[Hats, haircuts and tattoos]], [[Resilience]], [[Cognitive dissonance]], [[Progress]], [[Habit scorecard]], [[Relationships]], [[Habit]], [[Energy management]], [[Compound interest]], [[Confidence]], [[Friction]], [[Social norms]]

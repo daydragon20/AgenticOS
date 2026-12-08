@@ -16,4 +16,4 @@ afleveringen: 1
 - Donkere chocolade (75% cacao of meer) wordt door Mills als medicijn voorgeschreven (50 g per dag): bij studenten veranderde de bloedstroom binnen minuten tot een uur gunstig. Het werkt voor hart, circulatie en hersenen en heeft een opbeurend effect. — [[0501 - No.1 Herbal Medicine Expert This Over The Counter Drug Is Quietly Killing]] `1:51:43`
 
 ## Verwant
-[[Echinacea]], [[Green tea]], [[Antibiotic resistance]], [[PCOS]], [[Inflammation]], [[Cardiovascular disease]], [[Insulin resistance]], [[Probiotics]], [[Dietary diversity]], [[Herbal medicine]], [[Fasting]], [[Statin]], [[Chronic inflammation]], [[Bitters]], [[Vitamin D]]
+[[Anthocyanins]], [[Garlic]], [[Ginger]], [[Dietary diversity]], [[Vitamin D]], [[Antibiotic resistance]], [[Rosemary]], [[Chronic inflammation]], [[Herbal medicine]], [[Postbiotics]], [[Inflammation]], [[Neurovascular unit]], [[Fasting]], [[PCOS]], [[Proton pump inhibitor]]

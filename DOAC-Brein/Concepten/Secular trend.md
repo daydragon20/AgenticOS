@@ -17,4 +17,4 @@ afleveringen: 1
 - Een trend voelt in het moment cultureel: films, boeken en mythologie rondom Wall Street, Silicon Valley, crypto en AI duiden erop dat het persistent wordt. — [[0401 - The Investing & Crypto Expert We Only Have 6 Years Until Everything Chang]] `54:27`
 
 ## Verwant
-[[Compound interest]], [[Saving]], [[Wealth]], [[Smart contract]], [[Career]], [[Exponential growth]], [[Fractional reserve banking]], [[Investing]], [[Niche market]], [[Cryptocurrency]], [[Inflation]], [[Suicide]], [[Central bank]], [[Housing]], [[Meaning]]
+[[Generational inequality]], [[Nature]], [[Experience]], [[Future self]], [[Ethereum]], [[Speculation]], [[Bitcoin]], [[Inflation]], [[Wealth]], [[Investing]], [[Debt]], [[Debasement]], [[Suicide]], [[Community]], [[Dopamine]]

@@ -20,4 +20,4 @@ afleveringen: 1
 - Musk: ondernemen is 'in de afgrond staren en glas kauwen'. Je krijgt de ergste problemen die niemand anders wil of kan oplossen; moeilijkheid verdwijnt nooit, maar de 'valuta' (risico, gesprekken, juridisch) verandert. De meeste ondernemers stoppen niet, ze sudderen uit. — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]] `2:04:48`
 
 ## Verwant
-[[Courage]], [[Skill acquisition]], [[Wealth]], [[Career]], [[Mentorship]], [[Personal brand]], [[Prioritization]], [[Metrics]], [[Product-market fit]], [[Work-life balance]], [[Failure tolerance]], [[Feedback]], [[Responsibility]], [[Storytelling]], [[Leverage]]
+[[Storytelling]], [[Hiring]], [[Fear]], [[Learning]], [[Wealth]], [[Marketing]], [[Courage]], [[Work-life balance]], [[Customer success]], [[Training]], [[Opportunity cost]], [[Product-market fit]], [[Career]], [[First principles]], [[Leverage]]

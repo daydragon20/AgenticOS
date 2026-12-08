@@ -23,4 +23,4 @@ afleveringen: 2
 - **Sprintintervaltraining (30/2-3 min)**: Warm goed op; start niet koud. → 30 seconden zo hard mogelijk, hartslag zo hoog mogelijk (bij de spreker ~186). → Herstel volledig, 2-3 minuten. → Herhaal vier keer. — [[0523 - Longevity Debate The Truth About Weight Loss, Muscle, and Creatine!]] `54:33`
 
 ## Verwant
-[[Menopause]], [[Bone density]], [[Insulin resistance]], [[Muscle mass]], [[VO2 max]], [[Vitamin D]], [[Mobility]], [[Estrogen]], [[Stem cells]], [[Habit]], [[Temporal disconnect]], [[Osteoporosis]], [[Body recomposition]], [[Motivation]], [[Zone 2 training]]
+[[VO2 max]], [[Vitamin D]], [[Bone density]], [[Mobility]], [[Estrogen]], [[Insulin resistance]], [[Muscle mass]], [[Menopause]], [[Motivation]], [[Cognitive function]], [[Healthspan]], [[Sedentary death syndrome]], [[Osteoporosis]], [[Recovery]], [[Habit]]

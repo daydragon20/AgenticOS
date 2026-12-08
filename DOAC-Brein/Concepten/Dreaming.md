@@ -25,4 +25,4 @@ afleveringen: 3
 - Volgens Eagleman zijn de meeste dromen nutteloos en bizar; betekenis erin is als een willekeurige zin uit een willekeurig boek halen en daar iets in zien. ⚠️ — [[0574 - Stanford Neuroscientist What Forgetting Your Dreams Says About Your Brain]] `1:20:18`
 
 ## Verwant
-[[Creativity]], [[REM sleep]], [[Meditation]], [[Trauma]], [[Sleep]], [[Artificial intelligence]], [[Parenting]], [[Melatonin]], [[Sleep debt]], [[Cognitive behavioral therapy for insomnia]], [[Insulin resistance]], [[Sleep hygiene]], [[Chronotype]], [[Blue light]], [[Sleep divorce]]
+[[Creativity]], [[Meditation]], [[REM sleep]], [[Trauma]], [[Sleep]], [[Artificial intelligence]], [[Sleep hygiene]], [[Napping]], [[Sleep debt]], [[Longevity]], [[Deep sleep]], [[Sleep divorce]], [[Chronotype]], [[Productivity]], [[Melatonin]]

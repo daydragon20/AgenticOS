@@ -16,7 +16,7 @@ concepten:
   - "[[Curiosity]]"
   - "[[Personal brand]]"
   - "[[Venture capital]]"
-  - "[[Network]]"
+  - "[[Networking]]"
   - "[[Delegation]]"
   - "[[Leadership]]"
   - "[[Emotional regulation]]"
@@ -43,17 +43,17 @@ Kevin Hart legt uit dat doorzetten en afmaken belangrijker zijn dan snel resulta
 - De meeste mensen haken af in jaar twee of drie of zodra het geld niet snel komt; wie blijft, is een zeldzaamheid. Scooter Braun vergeleek het met een rij voor een fastball-pitch voor een miljoen: de rij wordt kleiner omdat bijna niemand na een misser opnieuw aansluit. `41:26` — [[Perseverance]]
 - Een carrière heeft vlakke periodes waarin je alleen met eten of 20 tot 25 dollar per optreden wordt betaald; de stagnatie hoort erbij. Vooruitgang kwam in sprongen: comedyfestival, holdingdeal, clubs, theaters, arena's en films. `23:14` — [[Perseverance]], [[Failure]]
 - Niemand heeft zoveel vertrouwen in jouw keuzes als jijzelf; als je wacht tot omstanders in je geloven, wacht je mogelijk eindeloos. Geld komt nooit snel, dus volg je eigen lijn. `33:08` — [[Perseverance]]
-- Hart bleef omdat hij had gevonden wat hij wilde doen en geloofde dat er licht aan het eind van de tunnel was; hij hoefde alleen nog uit te zoeken hoe. Daarom verhuisde hij naar LA, om dicht bij de industrie, acteerlessen en betere concurrenten te komen. `34:10` — [[Perseverance]], [[Network]]
+- Hart bleef omdat hij had gevonden wat hij wilde doen en geloofde dat er licht aan het eind van de tunnel was; hij hoefde alleen nog uit te zoeken hoe. Daarom verhuisde hij naar LA, om dicht bij de industrie, acteerlessen en betere concurrenten te komen. `34:10` — [[Perseverance]], [[Networking]]
 - Een doorbraakmoment kondig zich niet aan; je moet klaar zijn zodat je het raakt als het komt. Hij zag Kat Williams een perfecte set doen op de BET Comedy Awards en leerde dat voorbereiding zijn eigen moment zou maken. `36:19` — [[Perseverance]]
 - Zijn doorbraak was Shaq's All Star Comedy Jam; omdat zijn special twee weken later werd opgenomen, bouwde dat optreden direct publiek op voor Seriously Funny en daarna de arena's. `38:21` — [[Personal brand]]
 - Veel dingen tegelijk doen vergroot de kans op succes niet; het is andersom. Wie 17 projecten noemt waarvan er geen werkt, stopt steeds voor iets nieuws en maakt niets af. Eén ding afmaken geeft je iets om te analyseren, te verbeteren of te verlaten. `44:03` — [[Focus]]
 - Diepe expertise in één ding fungeert als sleutel tot andere kamers (Steven noemt het T-shaped). Voor Hart was die sleutel zichzelf als ster; die opende investeren, productie en merken. `45:34` — [[Focus]], [[Personal brand]]
-- Bekendheid zorgt dat mensen je zakelijke vraag laten uitleggen en partnerschappen aanbieden. Hart gebruikte zijn ster om gesprekken te openen waarin hij waarde kon toevoegen. `46:36` — [[Personal brand]], [[Network]]
+- Bekendheid zorgt dat mensen je zakelijke vraag laten uitleggen en partnerschappen aanbieden. Hart gebruikte zijn ster om gesprekken te openen waarin hij waarde kon toevoegen. `46:36` — [[Personal brand]], [[Networking]]
 - Hart kwam van 'alles is oplichting' naar investeren door zijn onwetendheid hardop te zeggen en uitleg te vragen. Kennis is niet gratis maar wel beschikbaar; het probleem is mensen die uit onzekerheid zwijgen en hopen dat iemand het ze ooit vertelt, wat nooit gebeurt. `49:12` — [[Curiosity]], [[Venture capital]]
 - De hoeveelheid how-to-content in golf, ondernemen en entertainment bewijst dat mensen in stilte willen leren zonder vragen te stellen; wie de kennis aanbiedt, bedient die stille behoefte. `50:44` — [[Curiosity]]
-- Grote investeerders investeren zelden alleen: ze roepen elkaar erbij, bundelen kapitaal en netwerken, laten bedrijven groeien en zetten mensen van onderaan op nieuwe posities. Eenmaal achter het gordijn is het volgens Hart geen rocket science. `54:25` — [[Venture capital]], [[Network]]
+- Grote investeerders investeren zelden alleen: ze roepen elkaar erbij, bundelen kapitaal en netwerken, laten bedrijven groeien en zetten mensen van onderaan op nieuwe posities. Eenmaal achter het gordijn is het volgens Hart geen rocket science. `54:25` — [[Venture capital]], [[Networking]]
 - Investeerders zeggen dat jouw naam en stem waarde toevoegen ook als je weinig geld inbrengt; beloofde multiples zijn 20x tot 30x. Hart verwerkte dit als een leerproces en kwam in rondes terecht. `56:28` ⚠️ *betwist* — [[Venture capital]], [[Personal brand]]
-- Je komt langs verkeerde mensen voor je de goede vindt; je kunt ze afschrijven of met hen groeien. Hart kiest voor groeien, maar onderweg vallen sommigen af omdat ze niet hetzelfde voor zichzelf willen. `59:38` — [[Network]]
+- Je komt langs verkeerde mensen voor je de goede vindt; je kunt ze afschrijven of met hen groeien. Hart kiest voor groeien, maar onderweg vallen sommigen af omdat ze niet hetzelfde voor zichzelf willen. `59:38` — [[Networking]]
 - Emoties zijn in zaken vaak je slechtste bezit: ze vertroebelen beslissingen. Door emotie los te koppelen en te denken aan wat het bedrijf en de mensen erin nodig hebben, kon hij afscheid nemen van dingen en de juiste mensen aantrekken. `1:00:41` — [[Emotional regulation]], [[Leadership]]
 - Hart moest leren stoppen met alles controleren en talent plaatsen in rollen waarvoor het is aangenomen. Er komt een plafond als je zelf alles blijft doen. `1:01:12` — [[Delegation]], [[Leadership]]
 - Als leider ben je dagelijks de harde schijf van andermans problemen en moet je een positieve bron van oplossingen zijn; wie niet oplost hoort niet in de stoel. Communicatie en herhaling (vijf, zes keer zeggen) zijn onvermijdelijk. `1:02:16` — [[Leadership]], [[Communication]]
@@ -75,7 +75,7 @@ Kevin Hart legt uit dat doorzetten en afmaken belangrijker zijn dan snel resulta
 - **Haal emotie uit zakelijke beslissingen.** — Emoties zijn in zaken vaak een nadeel en houden je bij een plafond. **Hoe:** Vraag bij elke keuze wat het bedrijf en de mensen die eraan werkten nodig hebben, niet wat je voelt of wilt vasthouden. `1:00:41` — [[Emotional regulation]]
 - **Laat taken los en plaats talent in de rol waarvoor het is aangenomen.** — Zonder de juiste mensen loop je tegen een plafond aan. **Hoe:** Stop met overal je handen in te hebben en geef verantwoordelijkheid aan mensen die het op hoog niveau kunnen. `1:01:12` — [[Delegation]]
 - **Gebruik je zichtbaarheid of expertise om eigenaar te worden, niet alleen ambassadeur.** — Het echte geld zit in bezit en langdurige opbrengst. **Hoe:** Zoek partnerschappen, ontwikkel eigen merken en bedrijven en bouw zo langetermijninkomen. `28:59` — [[Ownership]], [[Personal brand]]
-- **Ga fysiek naar waar je branche zit.** — Je ziet in het echt beter mensen en voedt je honger. **Hoe:** Verhuis naar het centrum van je vak (voor Hart LA), neem les en omring je met mensen die het ook proberen. `34:41` — [[Network]]
+- **Ga fysiek naar waar je branche zit.** — Je ziet in het echt beter mensen en voedt je honger. **Hoe:** Verhuis naar het centrum van je vak (voor Hart LA), neem les en omring je met mensen die het ook proberen. `34:41` — [[Networking]]
 - **Bereid je voor op je moment, ook al weet je niet wanneer het komt.** — Als je de bal laat vallen in het moment, verdwijnt het. **Hoe:** Blijf aan je vak werken zodat je materiaal en uitvoering klaar zijn als de kans komt. `37:51` — [[Perseverance]]
 - **Neem dagelijks een moment van stilte en stop eerder met werken.** — Gezondheid zit in stilte; te veel dingen laten je mentaal overlopen. **Hoe:** Zet de telefoon uit, schuif calls naar morgen en rij zonder muziek. `1:29:48` — [[Stress]], [[Boundaries]]
 - **Wen eraan dat anderen je grenzen niet begrijpen.** — Anders houd je je bord altijd vol en knap je uiteindelijk. **Hoe:** Schuif niet-urgente verzoeken naar morgen en wees erop dat er niets verandert tussen nu en dan. `1:30:50` — [[Boundaries]]
@@ -144,7 +144,7 @@ Kevin Hart legt uit dat doorzetten en afmaken belangrijker zijn dan snel resulta
 - Think Like a Man - Steve Harvey
 
 ## Concepten
-[[Perseverance]], [[Focus]], [[Ownership]], [[Failure]], [[Curiosity]], [[Personal brand]], [[Venture capital]], [[Network]], [[Delegation]], [[Leadership]], [[Emotional regulation]], [[Stress]], [[Boundaries]], [[Masculinity]], [[Parenting]], [[Due diligence]], [[Mentorship]], [[Passive income]]
+[[Perseverance]], [[Focus]], [[Ownership]], [[Failure]], [[Curiosity]], [[Personal brand]], [[Venture capital]], [[Networking]], [[Delegation]], [[Leadership]], [[Emotional regulation]], [[Stress]], [[Boundaries]], [[Masculinity]], [[Parenting]], [[Due diligence]], [[Mentorship]], [[Passive income]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Bewust rust nemen]] *(9 afl.)*

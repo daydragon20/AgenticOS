@@ -13,4 +13,4 @@ afleveringen: 1
 - Hij mist structuur; hij is 'geïnstitutionaliseerd': 20 jaar werd alles voor hem geregeld, nu moet hij beslissingen nemen en weet hij niet wat volgende week komt. — [[0196 - Peter Crouch Opens Up About His Dark Times & Crying Himself To Sleep]] `1:18:16`
 
 ## Verwant
-[[Accountability]], [[Mentality]], [[Support network]], [[Leadership]], [[Elite performance]], [[Pressure]], [[Self-deprecating humor]], [[Purpose]], [[Bullying]], [[Locker room culture]], [[Work-life balance]], [[Confidence]], [[Defense mechanism]], [[Authenticity]], [[Management style]]
+[[Resilience]], [[Work-life balance]], [[Confidence]], [[Bullying]], [[Family]], [[Retirement]], [[Management style]], [[Support network]], [[Anxiety]], [[Social media]], [[Pressure]], [[Men's mental health]], [[Mentality]], [[Elite performance]], [[Leadership]]

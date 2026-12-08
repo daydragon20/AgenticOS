@@ -25,4 +25,4 @@ afleveringen: 3
 - Ongelukkig zijn op je werk kan een symptoom zijn van het niet volgen van je roeping. Probeer dingen uit zoals je schoenen past, voer gedachte-experimenten en praat met vrienden. — [[0504 - Mohnish Pabrai (Billionaire Investor) The $100 Investment Hack That's Dis]] `27:06`
 
 ## Verwant
-[[Leadership]], [[Product-market fit]], [[Failure]], [[Word of mouth]], [[Resilience]], [[Happiness]], [[Hiring]], [[Passion]], [[Delegation]], [[Discipline]], [[Idea filtering]], [[Motivation]], [[Scarcity]], [[Trust]], [[Deathbed test]]
+[[Resilience]], [[Word of mouth]], [[Hiring]], [[Product-market fit]], [[Happiness]], [[Leadership]], [[Failure]], [[Active listening]], [[Motivation]], [[Growth mindset]], [[Retail]], [[Work-life balance]], [[Relationships]], [[Lifelong learning]], [[Community]]

@@ -200,4 +200,4 @@ afleveringen: 42
 - **Vertrouwen en kwetsbaarheid stapelen**: Deel een klein stukje van jezelf. → Kijk hoe de ander het ontvangt en eert. → Bouw gelijktijdig vertrouwen op en deel dan iets meer. → Herhaal; deel niet je zwaarste trauma bij kennismaking. — [[0525 - Brené Brown We're In A Spiritual Crisis! The Hidden Epidemic No One Wants]] `1:10:19`
 
 ## Verwant
-[[Resilience]], [[Communication]], [[Parenting]], [[Leadership]], [[Trauma]], [[Grief]], [[Relationships]], [[Purpose]], [[Entrepreneurship]], [[Social media]], [[Therapy]], [[Active listening]], [[Self-awareness]], [[Empathy]], [[Vulnerability]]
+[[Resilience]], [[Communication]], [[Parenting]], [[Leadership]], [[Relationships]], [[Trauma]], [[Grief]], [[Entrepreneurship]], [[Social media]], [[Therapy]], [[Purpose]], [[Active listening]], [[Self-awareness]], [[Empathy]], [[Identity]]

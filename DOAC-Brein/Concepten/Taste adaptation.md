@@ -14,4 +14,4 @@ afleveringen: 1
 - Taste neuroadaptation: na een vasten gaan hele plantaardige voeding goed smaken, en liever dan het zoute, vettige bewerkte eten. Niet koolhydraten maar geraffineerde koolhydraten desensibiliseren je. — [[0507 - Water Fasting Scientist Surprising Link Between Fasting & Cancer! Fasting]] `1:06:21`
 
 ## Verwant
-[[Refeeding syndrome]], [[Salt]], [[Autonomic nervous system]], [[Learned helplessness]], [[Inflammation]], [[PCOS]], [[Insulin resistance]], [[Whole food plant-based diet]], [[Autoimmune disease]], [[Fasting]], [[Ketones]], [[Delayed gratification]], [[Dopamine]], [[Detoxification]], [[Gut microbiome]]
+[[Whole food plant-based diet]], [[Refeeding syndrome]], [[Autoimmune disease]], [[Visceral fat]], [[Dopamine]], [[BDNF]], [[Lymphoma]], [[Salt]], [[Intermittent fasting]], [[Inflammation]], [[Fasting]], [[Ketone]], [[PCOS]], [[Learned helplessness]], [[Autophagy]]

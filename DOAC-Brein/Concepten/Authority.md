@@ -46,4 +46,4 @@ afleveringen: 6
 - **Short-form beïnvloedingspatroon herkennen**: Let op novelty die je aandacht trekt → Let op een autoriteitsfiguur → Let op een tribe-signaal (iedereen doet dit) → Let op een emotionele video → Na de emotie volgt een advertentie — [[0564 - What Hidden Scripts Are Controlling Your Life Right Now]] `1:00:29`
 
 ## Verwant
-[[Identity]], [[Resilience]], [[Leadership]], [[Trust]], [[Failure]], [[Hiring]], [[Authenticity]], [[PCP model]], [[Novelty]], [[Cognitive dissonance]], [[Psychologie & gedrag]], [[Communicatie & invloed]], [[Technologie & AI]], [[Safe space]], [[Emotional intelligence]]
+[[Resilience]], [[Identity]], [[Leadership]], [[Hiring]], [[Trust]], [[Failure]], [[Imposter syndrome]], [[Authenticity]], [[Cognitive dissonance]], [[Novelty]], [[PCP model]], [[Active listening]], [[Forgiveness]], [[Fatherhood]], [[Football]]

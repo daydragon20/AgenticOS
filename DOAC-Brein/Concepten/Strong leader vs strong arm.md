@@ -13,4 +13,4 @@ afleveringen: 1
 - Annie: presidenten veranderen na hun eerste briefing vaak van sterke leider naar sterke arm; wat ze te horen krijgen is geheim. ⚠️ — [[0560 - WW3 Threat Assessment How Trump Bombing Iran Raised the Nuclear War Threa]] `2:08:02`
 
 ## Verwant
-[[Uranium enrichment]], [[International law]], [[Nuclear proliferation]], [[Burden sharing]], [[Strongman multipolar world]], [[Intelligence]], [[Corroboration]], [[Autonomous weapons]], [[Proxy warfare]], [[War of attrition]], [[Title 10 vs Title 50]], [[Regime change]], [[Circular reporting]], [[Echo chamber]], [[Supply chain risk]]
+[[War of attrition]], [[Echo chamber]], [[Cognitive dissonance]], [[Circular reporting]], [[Disinformation]], [[Supply chain risk]], [[Regime change]], [[Nuclear deterrence]], [[Nuclear proliferation]], [[Surveillance state]], [[Intelligence]], [[Proxy warfare]], [[Strongman multipolar world]], [[Sovereignty]], [[Title 10 vs Title 50]]

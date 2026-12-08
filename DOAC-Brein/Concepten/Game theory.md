@@ -23,4 +23,4 @@ afleveringen: 4
 - De VS hebben volgens Jiang belang bij oorlog tussen Europa en Rusland, omdat Rusland dan geen energie kan verkopen en Europa afhankelijk wordt van Amerikaanse energie. ⚠️ — [[0615 - Professor Jiang Three Predictions On the Collapse of the World Order]] `1:25:12`
 
 ## Verwant
-[[Self-awareness]], [[Surveillance]], [[Artificial intelligence]], [[Bronze Age collapse]], [[Geopolitics]], [[Choke point]], [[Petrodollar]], [[Habit]], [[Career]], [[Experience good]], [[Uncertainty]], [[Scarcity]], [[Data]], [[Friction]], [[Psychological moonshot]]
+[[Self-awareness]], [[Artificial intelligence]], [[Surveillance]], [[Choke point]], [[Geopolitics]], [[Bronze Age collapse]], [[Petrodollar]], [[Ikea effect]], [[Storytelling]], [[Personal branding]], [[Experience good]], [[Data]], [[Signaling]], [[Communication skills]], [[Novelty]]

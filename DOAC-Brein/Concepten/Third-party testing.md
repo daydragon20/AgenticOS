@@ -17,4 +17,4 @@ afleveringen: 1
 - Een controle door James Smith vond dat veel commerciële creatineproducten geen of weinig creatine bevatten; daarom is derde-partijtesten essentieel. ⚠️ — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `59:15`
 
 ## Verwant
-[[Menopause]], [[Creatine]], [[Microdosing]], [[Bone density]], [[Inflammation]], [[Vegetarian diet]], [[Loading phase]], [[Concussion]], [[Lean mass]], [[ATP]], [[Aging]], [[Resistance training]], [[Creatinine]], [[Alzheimer's disease]], [[Protein]]
+[[Microdosing]], [[Creatine monohydrate]], [[Cardiovascular exercise]], [[Concussion]], [[Kidney function]], [[Vegetarian diet]], [[Protein]], [[Bone density]], [[Creatine]], [[Alzheimer's disease]], [[Aging]], [[Inflammation]], [[Resistance training]], [[Rehabilitation]], [[Sleep deprivation]]

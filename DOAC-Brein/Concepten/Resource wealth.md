@@ -15,4 +15,4 @@ afleveringen: 1
 - Vroeger steeg de Canadese dollar mee met olieprijzen en beschermde dat tegen duurdere import; omdat de sector kleiner is geworden werkt die bescherming niet meer. Hij wil olieproductie ontketenen. — [[0568 - Pierre Poilievre Why He Says the Economy Is About to Collapse]] `16:33`
 
 ## Verwant
-[[GDP per capita]], [[Inflation]], [[Occupational licensing]], [[Leadership]], [[Tariffs]], [[Monetary policy]], [[Fertility rate]], [[Cantillon effect]], [[Stoicism]], [[Wokeism]], [[Meritocracy]], [[Authenticity]], [[Regulation]], [[Government size]], [[Theory of Moral Sentiments]]
+[[Wokeism]], [[Adoption]], [[Monetary policy]], [[Immigration]], [[Tariff]], [[GDP per capita]], [[Inflation]], [[Fertility rate]], [[Universal basic income]], [[Geopolitics]], [[Regulation]], [[Government size]], [[Stoicism]], [[Thucydides Trap]], [[Artificial intelligence]]

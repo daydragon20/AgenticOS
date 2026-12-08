@@ -14,4 +14,4 @@ afleveringen: 1
 - In haar groep van ± 500 patienten (sept-dec 2009) waren alle vitamine D-spiegels laag; twee CPAP-gebruikers met aanhoudende hoofdpijn knapten pas op na vitamine D. ⚠️ — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]] `34:17`
 
 ## Verwant
-[[REM sleep]], [[Coenzyme A]], [[Choline acetyltransferase]], [[Autonomic nervous system]], [[Pantothenic acid]], [[Nicotine]], [[Sleep apnea]], [[Probiotic]], [[Narcolepsy]], [[Chronotype]], [[Infrared light]], [[Vitamin D]], [[Sunlight exposure]], [[Deep sleep]], [[Vitamin B12]]
+[[Coenzyme A]], [[Narcolepsy]], [[Vitamin B12]], [[Deep sleep]], [[Chronotype]], [[Supplements]], [[Nicotine]], [[Vitamin D]], [[Vitamin B complex]], [[Fermented food]], [[Acetylcholine]], [[Choline acetyltransferase]], [[Sunlight exposure]], [[REM sleep]], [[Autonomic nervous system]]

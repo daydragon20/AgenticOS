@@ -14,4 +14,4 @@ afleveringen: 1
 - Musks intensiteit komt uit een combinatie van trauma, autisme-achtige hardware (weinig emotionele receptoren, wel laserfocus) en stemmingswisselingen. — [[0303 - The Man Who Followed Elon Musk Everywhere Elon's Dad Abused Him, His Tran]] `24:34`
 
 ## Verwant
-[[Parenting]], [[Accountability]], [[Childhood]], [[Career]], [[Attention to detail]], [[Relationship patterns]], [[Delegation]], [[Disruption]], [[Mission]], [[Iteration]], [[Reality distortion field]], [[Leadership]], [[Curiosity]], [[Loneliness]], [[Health]]
+[[Storytelling]], [[Cost reduction]], [[Hiring]], [[Relationship patterns]], [[Reputation]], [[Psychological safety]], [[Reality distortion field]], [[Work-life balance]], [[Mission]], [[Deadline]], [[Culture]], [[Loneliness]], [[First principles thinking]], [[Iteration]], [[Disruption]]

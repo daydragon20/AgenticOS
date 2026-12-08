@@ -24,4 +24,4 @@ afleveringen: 2
 - De angst om anders te zijn betekent dat je hetzelfde bent als iedereen, want iedereen heeft die angst. — [[0282 - The No.1 Celebrity Therapist The WEIRD Trick To Get Your Sex Life Back, F]] `57:05`
 
 ## Verwant
-[[Accountability]], [[Meditation]], [[Stress]], [[Public speaking]], [[Self-awareness]], [[Loneliness]], [[Purpose]], [[Validation]], [[Purposeful life]], [[Flow state]], [[Visualization]], [[Behavior change]], [[Solitude]], [[Middle path]], [[Happiness]]
+[[Solitude]], [[Visualization]], [[Fear]], [[Deliberate practice]], [[Breathwork]], [[Relationships]], [[Mindset]], [[Loneliness]], [[Flow state]], [[Purposeful life]], [[Meditation]], [[Self-awareness]], [[Public speaking]], [[Perspective shift]], [[Happiness]]

@@ -65,4 +65,4 @@ afleveringen: 12
 - **Sprint-interval (SIT)**: 10-20 seconden alles geven (100%). → Herstel volledig. → Herhaal 4-6 keer. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `59:55`
 
 ## Verwant
-[[Insulin resistance]], [[Inflammation]], [[Protein]], [[Sleep]], [[Menopause]], [[Gut microbiome]], [[Ketogenic diet]], [[Insulin]], [[Menstrual cycle]], [[GLP-1]], [[Circadian rhythm]], [[Creatine]], [[Fasting]], [[Vitamin D]], [[Intermittent fasting]]
+[[Insulin resistance]], [[Inflammation]], [[Protein]], [[Sleep]], [[Menopause]], [[Gut microbiome]], [[Ketogenic diet]], [[Insulin]], [[Menstrual cycle]], [[GLP-1]], [[Circadian rhythm]], [[Vitamin D]], [[Creatine]], [[Fasting]], [[Intermittent fasting]]

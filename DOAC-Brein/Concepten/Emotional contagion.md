@@ -28,4 +28,4 @@ afleveringen: 4
 - Zweet van sportieve skydivers veroorzaakte bij onwetende ruikers amygdala-activatie (angst); zweet van loopbandsporters niet. We ruiken angst en nemen die over, wat het belang van intuitie onderstreept. ⚠️ — [[0414 - The Body Language Expert Stop Using This, It’s Making People Dislike You,]] `36:43`
 
 ## Verwant
-[[Confidence]], [[Attraction]], [[Meaning]], [[Stress]], [[Leadership]], [[Relationships]], [[Anxiety]], [[Exercise]], [[Happiness]], [[Gratitude]], [[Pygmalion effect]], [[Habit]], [[Politics]], [[Loneliness]], [[Purpose]]
+[[Confidence]], [[Relationships]], [[Attraction]], [[Exercise]], [[Pygmalion effect]], [[Anxiety]], [[Gratitude]], [[Happiness]], [[Leadership]], [[Stress]], [[Meaning]], [[Habit]], [[Loneliness]], [[Dating]], [[Politics]]

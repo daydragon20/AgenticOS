@@ -16,4 +16,4 @@ afleveringen: 1
 - **Cafeinetest bij mentale klachten**: Laat cafeine volledig weg gedurende een maand → Verwacht enkele zware dagen met hoofdpijn → Kijk of je klachten verbeteren → Besluit op basis van wat je merkt — [[0300 - The Coffee Expert The Surprising Link Between Coffee, Mental Health, Depr]] `17:48`
 
 ## Verwant
-[[Habit]], [[Passion]], [[Decaf coffee]], [[Polyphenol]], [[Coffee grinder]], [[Epidemiology]], [[Caffeine tolerance]], [[Adenosine]], [[Specialty coffee]], [[Freshness]], [[Anxiety]], [[Climate change]], [[Empathy]], [[Alzheimer's disease]], [[Gut microbiome]]
+[[Dietary fiber]], [[Climate change]], [[Epidemiology]], [[Communication skills]], [[Habit]], [[Freshness]], [[Coffee]], [[Caffeine tolerance]], [[Alzheimer's disease]], [[Anxiety]], [[Adenosine]], [[Cognitive decline]], [[Coffee grinder]], [[Empathy]], [[Cancer]]

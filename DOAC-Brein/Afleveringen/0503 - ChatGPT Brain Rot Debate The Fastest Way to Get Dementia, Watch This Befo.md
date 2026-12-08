@@ -28,7 +28,7 @@ concepten:
   - "[[Loneliness]]"
   - "[[Exercise]]"
   - "[[BRIGHT MINDS]]"
-  - "[[Artificial sweeteners]]"
+  - "[[Artificial sweetener]]"
   - "[[Gut microbiome]]"
   - "[[Sleep]]"
   - "[[Omega-3 fatty acids]]"
@@ -88,7 +88,7 @@ Beide experts waarschuwen dat grote taalmodellen als ChatGPT je brein verzwakken
 - Kauwen stimuleert hippocampusactiviteit; minder kauwen wordt gelinkt aan verminderd leren (dierstudies). Fastfood verwijdert vezels zodat je sneller slikt. `1:04:25` ⚠️ *betwist* — [[Dementia]]
 - Overmatig gebruik van GPS verzwakt de hippocampus en ruimtelijk geheugen; Amen ziet dementerende mensen nu minder verdwalen door Siri, waardoor diagnoses later komen. `1:04:56` ⚠️ *betwist* — [[Dementia]]
 - Stress en geuren kunnen mogelijk worden doorgegeven: in een muizenstudie werden muizen bang gemaakt voor kersenbloesem en hun kinderen en kleinkinderen waren ook bang. Sejnowski noemt dit plausibel via het reukssysteem. `1:05:59` ⚠️ *betwist* — [[Epigenetics]]
-- Kunstmatige zoetstoffen zijn niet gratis: Amens artritis verdween toen hij aspartaam stopte en kwam terug bij herstart. Sucralose (Splenda) verlaagt goede darmbacteriën, wat hersenfunctie schaadt. `1:07:31` ⚠️ *betwist* — [[Artificial sweeteners]], [[Gut microbiome]]
+- Kunstmatige zoetstoffen zijn niet gratis: Amens artritis verdween toen hij aspartaam stopte en kwam terug bij herstart. Sucralose (Splenda) verlaagt goede darmbacteriën, wat hersenfunctie schaadt. `1:07:31` ⚠️ *betwist* — [[Artificial sweetener]], [[Gut microbiome]]
 - Chronisch achtergrondlawaai (verkeer, stadsgezoem) verhoogt subtiel cortisol en verslechtert werkgeheugen en aandacht, vooral bij kinderen en ouderen, ook als je het niet meer opmerkt. `1:09:06` ⚠️ *betwist* — [[Dementia]]
 - Multitasken traint het brein tot afleidbaarheid en verlaagt grijze stofdichtheid in de anterieure cingulate en insula. Amen vond in een nieuwe studie met 7.500 patiënten dat lage hoop samenhangt met lagere prefrontale en vooral lagere insula-activiteit. `1:11:11` ⚠️ *betwist* — [[Multitasking]], [[Hope]]
 - Depressie is zoals pijn op de borst: niet één ding. Op hersenscans is soms de frontale kwab te actief, soms te weinig, soms het limbische systeem te actief; Amen onderscheidt zeven typen. `1:12:08` — [[Depression]]
@@ -119,7 +119,7 @@ Beide experts waarschuwen dat grote taalmodellen als ChatGPT je brein verzwakken
 - **Doe de 15-seconden-ademhaling bij stress of paniek.** — Verhoogt de parasympathische tonus en hartslagvariabiliteit en kalmeert direct. **Hoe:** Adem 4 seconden in (buikademhaling), houd 1,5 seconde vast, adem 8 seconden uit, houd 1,5 seconde vast; de uitademing duurt twee keer zo lang als de inademing. `1:03:54` — [[Heart rate variability]]
 - **Kauw rustig en eet niet te veel snelle, bewerkte voeding.** — Kauwen stimuleert hippocampusactiviteit (dierstudies). **Hoe:** Kies vezelrijke voeding waar je op moet kauwen. `1:04:25` — [[Dementia]]
 - **Beperk je gps-gebruik waar het kan en oefen navigeren zonder.** — Bescherm hippocampus en ruimtelijk geheugen. **Hoe:** Gebruik kaarten of onthoud routes. `1:04:56` — [[Dementia]]
-- **Vermijd kunstmatige zoetstoffen (aspartaam, sucralose).** — Beïnvloedt microbioom en mogelijk ontsteking en hersenfunctie. **Hoe:** Stop met dieetfrisdrank; observeer het effect. `1:07:31` — [[Artificial sweeteners]]
+- **Vermijd kunstmatige zoetstoffen (aspartaam, sucralose).** — Beïnvloedt microbioom en mogelijk ontsteking en hersenfunctie. **Hoe:** Stop met dieetfrisdrank; observeer het effect. `1:07:31` — [[Artificial sweetener]]
 - **Verminder chronisch achtergrondlawaai en multitasking.** — Lawaai verhoogt cortisol en schaadt aandacht; multitasken traint afleidbaarheid. **Hoe:** Zoek een stille omgeving; gebruik één scherm tegelijk. `1:09:06` — [[Multitasking]]
 - **Ga niet onvoorzichtig met ADHD-medicatie om: bespreek de optie met een arts als andere maatregelen niet werken.** — Een derde van ADHD-patiënten maakt de middelbare school niet af. **Hoe:** Probeer eerst voeding, supplementen en neurofeedback; vraag ook naar de bijwerkingen van niet behandelen. *(voor: Kinderen en volwassenen met bevestigde ADHD)* `1:14:41` — [[ADHD]]
 - **Begin elke dag met 'vandaag wordt een geweldige dag' en zoek wat goed gaat.** — Chronische negativiteit schaadt het brein. **Hoe:** Richt je brein op wat klopt in plaats van wat niet klopt; wees dankbaar en optimistisch. `1:18:17` — [[Negativity bias]]
@@ -253,7 +253,7 @@ Beide experts waarschuwen dat grote taalmodellen als ChatGPT je brein verzwakken
 - ChatGPT and the Future of AI - Terry Sejnowski
 
 ## Concepten
-[[Cognitive load]], [[Brain reserve]], [[Use it or lose it]], [[Cognitive debt]], [[Large language model]], [[Dementia]], [[Alzheimer's disease]], [[Spacing effect]], [[Procrastination]], [[Memory consolidation]], [[Basal ganglia]], [[Prefrontal cortex]], [[Limbic system]], [[Dopamine]], [[Social media]], [[Artificial intimacy]], [[Loneliness]], [[Exercise]], [[BRIGHT MINDS]], [[Artificial sweeteners]], [[Gut microbiome]], [[Sleep]], [[Omega-3 fatty acids]], [[ADHD]], [[Depression]], [[Negativity bias]], [[Multitasking]], [[Heart rate variability]], [[Hope]], [[Epigenetics]]
+[[Cognitive load]], [[Brain reserve]], [[Use it or lose it]], [[Cognitive debt]], [[Large language model]], [[Dementia]], [[Alzheimer's disease]], [[Spacing effect]], [[Procrastination]], [[Memory consolidation]], [[Basal ganglia]], [[Prefrontal cortex]], [[Limbic system]], [[Dopamine]], [[Social media]], [[Artificial intimacy]], [[Loneliness]], [[Exercise]], [[BRIGHT MINDS]], [[Artificial sweetener]], [[Gut microbiome]], [[Sleep]], [[Omega-3 fatty acids]], [[ADHD]], [[Depression]], [[Negativity bias]], [[Multitasking]], [[Heart rate variability]], [[Hope]], [[Epigenetics]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Omgaan met ADHD]] *(10 afl.)*

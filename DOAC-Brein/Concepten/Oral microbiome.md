@@ -42,4 +42,4 @@ afleveringen: 3
 - **Onderzoek naar mouthwash en bloeddruk (studie van de gast)**: Gezonde jongeren met normale bloeddruk nemen 7 dagen twee keer per dag antiseptisch mondwater. → Meet bloeddruk en tongschraapsels op dag 1 en dag 7. → Stop vier dagen en meet opnieuw. — [[0461 - The Silenced Scientist The Cure For Alzheimer's Already Exists! Doctors A]] `44:40`
 
 ## Verwant
-[[Probiotic]], [[Alzheimer's disease]], [[Erectile dysfunction]], [[Sugar]], [[Sleep]], [[Dry mouth]], [[Systemic disease]], [[Gingivitis]], [[Green tea]], [[Cardiovascular disease]], [[Periodontitis]], [[Fusobacterium nucleatum]], [[Rheumatoid arthritis]], [[Smoking]], [[Pregnancy]]
+[[Alzheimer's disease]], [[Erectile dysfunction]], [[Sugar]], [[Sleep]], [[Probiotic]], [[Xylitol]], [[Smoking]], [[Tooth decay]], [[Saliva]], [[Genetic predisposition]], [[Rheumatoid arthritis]], [[Dry mouth]], [[Systemic disease]], [[Gingivitis]], [[Chronic inflammation]]

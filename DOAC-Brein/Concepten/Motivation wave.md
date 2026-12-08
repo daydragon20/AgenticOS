@@ -16,4 +16,4 @@ afleveringen: 1
 - Motivatie volgt een golf (motivation wave): plan gedrag voor wanneer je motivatie laag is, niet wanneer die hoog is. — [[0129 - Dr Rangan Chatterjee 3 Steps To Core Happiness]] `1:23:19`
 
 ## Verwant
-[[REM sleep]], [[Alignment]], [[Career]], [[Stress]], [[Self-awareness]], [[Habit stacking]], [[Micro stress dose]], [[Loneliness]], [[Social connection]], [[Perspective taking]], [[Morning routine]], [[Trauma]], [[Vitamin D]], [[Behavior change]], [[Empathy]]
+[[Affirmation]], [[Solitude]], [[Alignment]], [[Loneliness]], [[Social connection]], [[External validation]], [[Identity]], [[Vitamin D]], [[Values]], [[Career]], [[Habit stacking]], [[Core happiness]], [[Junk happiness]], [[Self-awareness]], [[Locus of control]]

@@ -19,4 +19,4 @@ afleveringen: 1
 - Het zware werk van vriendschap, dating, solliciteren en afwijzing wordt omzeild door Reddit, Discord, crypto-handel en porno; romantische komedies duren twee uur 'omdat dit moeilijk is'. De manosfeer die 'verdien snel geld met mijn cursus' verkoopt, noemt hij diefstal. — [[0400 - Scott Galloway (US ELECTION SPECIAL) “I bet $358,000 That They Win The El]] `1:39:29`
 
 ## Verwant
-[[Prediction market]], [[Primary election]], [[Suicide]], [[Vibecession]], [[Loneliness]], [[Confirmation bias]], [[Storytelling]], [[Relationships]], [[Authenticity]], [[Deficit]], [[Cancel culture]], [[Affirmative action]], [[Polarization]], [[Social media]], [[Inequality]]
+[[Pornography]], [[Storytelling]], [[Marketing]], [[Relationships]], [[Suicide]], [[Prediction market]], [[Loneliness]], [[Dating]], [[Masculinity]], [[Primary election]], [[Podcasting]], [[Institutional trust]], [[Artificial intelligence]], [[Social media]], [[Narcissism]]

@@ -39,4 +39,4 @@ afleveringen: 4
 - **Driedaags krachtschema van een uur**: Elke sessie begint met ~10 minuten mobiliteit met weerstandsbanden. → Dag 1: knie-dominante squat (back/front/Bulgarian), met belasting en periodisering. → Dag 2: duw- en trekoefeningen voor het bovenlichaam. → Dag 3: achterste keten (hip thrust, deadlift). → Eindig met springwerk of sprints. → Andere dagen laag-intensief bewegen (wandelen, fietsen). — [[0523 - Longevity Debate The Truth About Weight Loss, Muscle, and Creatine!]] `20:22`
 
 ## Verwant
-[[Circadian rhythm]], [[Menopause]], [[Bone density]], [[Insulin resistance]], [[Muscle mass]], [[VO2 max]], [[Vitamin D]], [[Progressive overload]], [[Estrogen]], [[Protein]], [[Sugar]], [[Sprint interval training]], [[Sarcopenia]], [[Creatine]], [[Parenting]]
+[[Circadian rhythm]], [[Sprint interval training]], [[VO2 max]], [[Vitamin D]], [[Protein]], [[Bone density]], [[Estrogen]], [[Progressive overload]], [[Insulin resistance]], [[Sugar]], [[Muscle mass]], [[Menopause]], [[Sarcopenia]], [[Creatine]], [[Seed oil]]

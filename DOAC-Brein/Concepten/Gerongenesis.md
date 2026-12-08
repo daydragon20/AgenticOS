@@ -13,4 +13,4 @@ afleveringen: 1
 - Kankercellen hebben een eigen identiteitscrisis; in het lab sterven veel kankercellen of worden normaal als je ze verjongt met de genen of een chemische drank. ⚠️ — [[0565 - Can You Really Reverse Aging The 8-Week Test That Made Cells 75% Younger]] `59:26`
 
 ## Verwant
-[[DNA methylation]], [[Sauna]], [[Telomeres]], [[Red light therapy]], [[AMPK]], [[mTOR]], [[Information theory of aging]], [[Xenohormesis]], [[Spermidine]], [[Autophagy]], [[Intermittent fasting]], [[Exercise]], [[Polyphenols]], [[Ketosis]], [[Alcohol]]
+[[AMPK]], [[Cellular reprogramming]], [[NAD]], [[Exercise]], [[Heat shock proteins]], [[Intermittent fasting]], [[Spermidine]], [[Metformin]], [[DNA methylation]], [[mTOR]], [[Information theory of aging]], [[Telomere]], [[Sirtuins]], [[Glycine]], [[Xenohormesis]]

@@ -17,4 +17,4 @@ afleveringen: 1
 - Als je iets ongewoons doet, proberen mensen je terug naar normaal te trekken met oordelen en roddel; aan de andere kant vragen ze later vaak hoe je het deed. — [[0002 - E2 Happiness, Meditation & Weird Wins]] `31:26`
 
 ## Verwant
-[[Self-development]], [[Meditation]], [[Money]], [[Leadership]], [[Firing]], [[Loneliness]], [[Pleasure]], [[Relationships]], [[Authenticity]], [[Mindfulness]], [[Anxiety]], [[Hedonic adaptation]], [[Social media]], [[Discomfort]], [[Control]]
+[[Forgiveness]], [[Control]], [[Relationships]], [[Loneliness]], [[Philanthropy]], [[Firing]], [[Mindfulness]], [[Hedonic adaptation]], [[Entrepreneurship]], [[Meditation]], [[Self-development]], [[Discomfort]], [[Pleasure]], [[Anxiety]], [[Gratitude]]

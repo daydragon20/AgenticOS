@@ -27,4 +27,4 @@ afleveringen: 4
 - Algoritmes tonen je meer van wat je ziet; kijkers zien geen voorbereidend werk, dat levert geen engagement op, dus ze worden misleid. Cuban noemt Section 230 mede-oorzaak. ⚠️ — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]] `28:42`
 
 ## Verwant
-[[Parenting]], [[Purpose]], [[Delayed gratification]], [[Career]], [[Acceptance]], [[Family]], [[Cognitive dissonance]], [[Hiring]], [[Moral incongruence]], [[OnlyFans]], [[Supernormal stimulus]], [[Death grip syndrome]], [[Pornography addiction]], [[Parasocial relationship]], [[Desensitization]]
+[[Parenting]], [[Purpose]], [[Delayed gratification]], [[Cognitive dissonance]], [[Hiring]], [[Career]], [[Acceptance]], [[Family]], [[Desensitization]], [[Kindling effect]], [[Emotional regulation]], [[Sex education]], [[Variable reward]], [[NoFap]], [[Dopamine]]

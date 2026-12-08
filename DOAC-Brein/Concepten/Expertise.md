@@ -21,4 +21,4 @@ afleveringen: 1
 - **Reverse engineer je vijfjarenbeeld**: Stel je voor waar je over 5 jaar wilt staan (niet 30-40 jaar). → Kijk wat je dan moet kunnen of bezitten. → Deconstrueer terug: welke vaardigheden (management, boekhouden, marketing, sales, technologie) en welke werkervaring. → Leer van een groot bedrijf of leverancier in die sector om een voordeel te vinden. — [[0401 - The Investing & Crypto Expert We Only Have 6 Years Until Everything Chang]] `15:00`
 
 ## Verwant
-[[Compound interest]], [[Saving]], [[Wealth]], [[Smart contract]], [[Career]], [[Exponential growth]], [[Fractional reserve banking]], [[Investing]], [[Niche market]], [[Cryptocurrency]], [[Inflation]], [[Suicide]], [[Central bank]], [[Housing]], [[Meaning]]
+[[Generational inequality]], [[Nature]], [[Experience]], [[Future self]], [[Ethereum]], [[Speculation]], [[Bitcoin]], [[Inflation]], [[Wealth]], [[Investing]], [[Debt]], [[Debasement]], [[Suicide]], [[Community]], [[Dopamine]]

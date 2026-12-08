@@ -15,4 +15,4 @@ afleveringen: 1
 - De recente hoop komt uit een technische richting: AI trainen die per ontwerp niet schadelijk is, hij heeft hiervoor LawZero opgericht. — [[0538 - Creator of AI We Have 2 Years Before Everything Changes! These Jobs Won't]] `55:35`
 
 ## Verwant
-[[Sycophancy]], [[Precautionary principle]], [[AI alignment]], [[Robotics]], [[Job automation]], [[AI therapy]], [[Public opinion]], [[Mirror life]], [[Cognitive bias]], [[AI regulation]], [[CBRN risk]], [[Self-preservation]], [[Liability insurance]], [[Superintelligence]], [[Race dynamics]]
+[[Superintelligence]], [[Race dynamics]], [[Concentration of power]], [[AI regulation]], [[CBRN risk]], [[Mirror life]], [[Public opinion]], [[Emotional attachment to AI]], [[AI therapy]], [[Liability insurance]], [[Human connection]], [[Sycophancy]], [[Chain of thought]], [[AI alignment]], [[AI safety]]

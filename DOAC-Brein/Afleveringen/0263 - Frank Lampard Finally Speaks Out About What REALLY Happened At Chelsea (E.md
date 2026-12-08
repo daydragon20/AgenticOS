@@ -12,12 +12,12 @@ concepten:
   - "[[Fear of failure]]"
   - "[[Overthinking]]"
   - "[[Work ethic]]"
-  - "[[Impostor syndrome]]"
+  - "[[Imposter syndrome]]"
   - "[[Authenticity]]"
   - "[[Team culture]]"
   - "[[Standards]]"
   - "[[Bar raisers]]"
-  - "[[Man-management]]"
+  - "[[Man management]]"
   - "[[Delegation]]"
   - "[[Squad size]]"
   - "[[Recruitment]]"
@@ -45,14 +45,14 @@ Lampard vertelt hoe een streng, perfectionistisch ouderlijk huis en faalangst he
 - Faalangst kan een krachtige motor zijn voor prestatie, mits gecombineerd met nederigheid. De keerzijde: je doet dingen niet omdat je bang bent te falen (zijn voorbeeld: paddleboarden op vakantie). `13:55` — [[Fear of failure]]
 - Als je geen talent op Messi-niveau hebt, moet je het compenseren met obsessieve training. Zijn perfectionisme en overdenken waren de prijs en tegelijk de reden dat hij kwam waar hij kwam. `16:59` — [[Work ethic]], [[Overthinking]]
 - Hij put energie uit fysiek zware, stressvolle training; het gevoel na afloop is zijn 'drug'. Na zijn carriere is de drijfveer verschoven van records verbreken naar gewoon gezond blijven. `18:32` — [[Work ethic]]
-- Als beginnend trainer ervaar je imposter syndrome. Het wordt minder door zekerder te worden in jezelf, door thuis in een stabiele relatie te zitten en door in de rol te stappen en fouten te accepteren. `25:14` — [[Impostor syndrome]]
-- Fouten maken voor de groep is niet erg; spelers pikken kleine fouten wel op, maar je moet er vrede mee hebben en er eventueel om kunnen lachen. `26:16` — [[Impostor syndrome]], [[Mental resilience]]
+- Als beginnend trainer ervaar je imposter syndrome. Het wordt minder door zekerder te worden in jezelf, door thuis in een stabiele relatie te zitten en door in de rol te stappen en fouten te accepteren. `25:14` — [[Imposter syndrome]]
+- Fouten maken voor de groep is niet erg; spelers pikken kleine fouten wel op, maar je moet er vrede mee hebben en er eventueel om kunnen lachen. `26:16` — [[Imposter syndrome]], [[Mental resilience]]
 - Een jonge leider is vrijer en beslist sneller; een oudere heeft ervaring maar wordt cynischer en overdenkt meer. Een oude manager vertelde hem dat hij als jonge manager beter was. `22:39` — [[Overthinking]]
 - Je moet als leider jezelf zijn. Hij vond Mourinho krachtig omdat zijn zelfvertrouwen authentiek was; imitatoren werden doorzien. Lampard merkte dit ook aan zijn eigen uitspraak over zijn open deur, die hij had gezegd omdat hij dacht dat een manager dat hoorde te zeggen. `27:50` — [[Authenticity]]
-- Moderne topspelers stellen vragen en dagen je uit; je moet duidelijk de baas zijn en tegelijk openstaan voor goede inbreng. Het is een actief spel: een goede boodschap meegeven en de rest bij de spelers laten. `31:58` — [[Man-management]]
-- Er is geen blauwdruk voor een succesvolle manager; sommigen zijn tacticus, anderen man-manager. Wat de beste gemeen hebben is dat ze mensen iets geven om in te geloven en zij compromissen sluiten met wat ze hebben. `35:04` — [[Man-management]], [[Leadership]]
-- Spelers worden door verschillende dingen gemotiveerd (geld, beste spits worden, een concurrent voor willen blijven). Een goede trainer vindt per speler de hefboom en inspireert de groep als geheel. `35:04` — [[Man-management]]
-- Spelers onthouden geen tactische meetings maar een enkele zin van een trainer die hen deed denken: voor deze man ga ik rennen. Kleine persoonlijke momenten wegen zwaarder dan systemen. `37:06` — [[Man-management]]
+- Moderne topspelers stellen vragen en dagen je uit; je moet duidelijk de baas zijn en tegelijk openstaan voor goede inbreng. Het is een actief spel: een goede boodschap meegeven en de rest bij de spelers laten. `31:58` — [[Man management]]
+- Er is geen blauwdruk voor een succesvolle manager; sommigen zijn tacticus, anderen man-manager. Wat de beste gemeen hebben is dat ze mensen iets geven om in te geloven en zij compromissen sluiten met wat ze hebben. `35:04` — [[Man management]], [[Leadership]]
+- Spelers worden door verschillende dingen gemotiveerd (geld, beste spits worden, een concurrent voor willen blijven). Een goede trainer vindt per speler de hefboom en inspireert de groep als geheel. `35:04` — [[Man management]]
+- Spelers onthouden geen tactische meetings maar een enkele zin van een trainer die hen deed denken: voor deze man ga ik rennen. Kleine persoonlijke momenten wegen zwaarder dan systemen. `37:06` — [[Man management]]
 - In een selectie heb je ongeveer zes of zeven altijd actieve spelers, een middengroep en een groep die niet meewil. Je beschermt en benut de eerste groep, duwt de tweede en bespreekt de derde met de club (vertrek of vervanging). `41:12` — [[Team culture]], [[Bar raisers]]
 - Bar raisers verhogen langzaam het niveau, bar lowerers verlagen het snel; negativiteit is besmettelijk, vooral bij een club waar je maar 35 tot 40% van de wedstrijden wint. `42:44` — [[Bar raisers]], [[Team culture]]
 - Een manager heeft minder autoriteit dan een CEO-eigenaar, omdat het gezag bij de eigenaar ligt. Nieuwe managers vallen snel af (13 van 20 Premier League-clubs in een seizoen), waardoor ze geen autoriteit kunnen opbouwen. `44:47` — [[Leadership]]
@@ -84,7 +84,7 @@ Lampard vertelt hoe een streng, perfectionistisch ouderlijk huis en faalangst he
 - **Sluit rond de 70 procent van je gedachten over een gebeurtenis af.** — Wie geen vrede kan sluiten met die 70% raakt volgens hem in de war. **Hoe:** Accepteer dat je grotendeels (70%) vrede hebt met uitkomsten buiten je controle en bewaar je energie voor de resterende 30% (of 10%) die je kunt verbeteren. `04:10` — [[Overthinking]], [[Mental resilience]]
 - **Wees als je werkloos of in een pauze bent echt aanwezig bij je gezin.** — Hij leerde dit tijdens zijn jaar zonder baan na Chelsea. **Hoe:** Gebruik vrije tijd bewust voor familie en geniet ervan, ook al dwaalt je hoofd af naar werk. `03:08` — [[Work ethic]]
 - **Ga trainen of bewegen ook als je er geen zin in hebt.** — De opbrengst na afloop is voor hem de beloning. **Hoe:** Zeg tegen jezelf dat je het doet vanwege het goede gevoel erna. `18:32` — [[Work ethic]]
-- **Speel de rol als je ergens nerveus voor bent, zoals een kritisch gesprek.** — Het helpt tegen imposter syndrome in ongemakkelijke momenten. **Hoe:** Stap in een 'karakter' en doe het gewoon; hoe vaker je dat doet, hoe beter je ermee omgaat. `26:16` — [[Impostor syndrome]], [[Coping mechanism]]
+- **Speel de rol als je ergens nerveus voor bent, zoals een kritisch gesprek.** — Het helpt tegen imposter syndrome in ongemakkelijke momenten. **Hoe:** Stap in een 'karakter' en doe het gewoon; hoe vaker je dat doet, hoe beter je ermee omgaat. `26:16` — [[Imposter syndrome]], [[Coping mechanism]]
 - **Wees jezelf als leider in plaats van een succesvolle leider te kopieren.** — Imitatie wordt doorzien; Mourinho werkte omdat hij authentiek was. **Hoe:** Neem lessen mee van mentoren, maar zeg alleen wat bij jou past. `28:21` — [[Authenticity]]
 - **Delegeer aan je staf en probeer niet overal bovenop te zitten.** — Het bespaart je eigen energie; hij leerde dit na Chelsea. **Hoe:** Geef taken aan mensen die er beter in zijn en houd toezicht. `39:40` — [[Delegation]]
 - **Zet je team om in drie groepen en werk er bewust mee.** — Zo geven de bar raisers de toon aan. **Hoe:** Beschermen en benutten van de actieve zes of zeven, de middengroep blijven duwen, de groep die niet meekomt bespreken met de club. *(voor: Leiders van teams)* `41:12` — [[Bar raisers]], [[Team culture]]
@@ -158,7 +158,7 @@ Lampard vertelt hoe een streng, perfectionistisch ouderlijk huis en faalangst he
 > The fear of failure was a huge driving force.
 
 ## Concepten
-[[Fear of failure]], [[Overthinking]], [[Work ethic]], [[Impostor syndrome]], [[Authenticity]], [[Team culture]], [[Standards]], [[Bar raisers]], [[Man-management]], [[Delegation]], [[Squad size]], [[Recruitment]], [[Hindsight bias]], [[Grief]], [[Coping mechanism]], [[Comfort zone]], [[Social media]], [[Boundaries]], [[Mental resilience]], [[Parenting]]
+[[Fear of failure]], [[Overthinking]], [[Work ethic]], [[Imposter syndrome]], [[Authenticity]], [[Team culture]], [[Standards]], [[Bar raisers]], [[Man management]], [[Delegation]], [[Squad size]], [[Recruitment]], [[Hindsight bias]], [[Grief]], [[Coping mechanism]], [[Comfort zone]], [[Social media]], [[Boundaries]], [[Mental resilience]], [[Parenting]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Je eigen leiderschapsstijl kennen]] *(4 afl.)*

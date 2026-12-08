@@ -24,7 +24,7 @@ concepten:
   - "[[Bear market]]"
   - "[[Debt bubble]]"
   - "[[Artificial intelligence]]"
-  - "[[AI agents]]"
+  - "[[AI agent]]"
   - "[[Creative destruction]]"
   - "[[Cognitive dissonance]]"
   - "[[Latency]]"
@@ -87,9 +87,9 @@ Cuban stelt dat succes in zaken komt van één ding echt goed worden, verkopen k
 - Instellingen zullen hun IP beschermen als handelsgeheim in plaats van publiceren of patenteren, omdat het direct in elk model terechtkomt; modellen worden getraind op verschillende data en geven verschillende antwoorden. `36:26` — [[Intellectual property]], [[Artificial intelligence]]
 - De vaardigheid is de juiste vraag stellen aan meerdere bronnen en de antwoorden zelf tot een conclusie combineren, zoals vier slimme mensen naast je. `36:57` — [[Artificial intelligence]], [[Critical thinking]]
 - Creatieve destructie: nieuwe technologie vernietigt banen en maakt nieuwe, zoals na RCA in Terre Haute; het pad is pijnlijk, maar er komen nieuwe soorten banen. `40:01` — [[Creative destruction]]
-- AI-agents nemen vervelend werk over; Cuban las voor het eerst in 25 jaar weer non-fictie. Agents maken meer mogelijk, wat nieuwe business en nieuwe banen oplevert. `41:04` — [[AI agents]], [[Productivity]]
-- Cuban gebruikt agents voor Cost Plus Drugs: ze melden rechtszaken en biedingen van de grote zorgconglomeraten en helpen openbaarheidsverzoeken voor contracten op te stellen, iets dat hij anders nooit zou doen. `42:06` — [[AI agents]]
-- Jongeren moeten agents leren; wie het doet is veel productiever. Met een smartphone of bibliotheek-pc is geen vraag onbeantwoord, maar je moet tijd nemen om te lezen en betere vragen te stellen. `43:08` — [[AI agents]], [[Learning]]
+- AI-agents nemen vervelend werk over; Cuban las voor het eerst in 25 jaar weer non-fictie. Agents maken meer mogelijk, wat nieuwe business en nieuwe banen oplevert. `41:04` — [[AI agent]], [[Productivity]]
+- Cuban gebruikt agents voor Cost Plus Drugs: ze melden rechtszaken en biedingen van de grote zorgconglomeraten en helpen openbaarheidsverzoeken voor contracten op te stellen, iets dat hij anders nooit zou doen. `42:06` — [[AI agent]]
+- Jongeren moeten agents leren; wie het doet is veel productiever. Met een smartphone of bibliotheek-pc is geen vraag onbeantwoord, maar je moet tijd nemen om te lezen en betere vragen te stellen. `43:08` — [[AI agent]], [[Learning]]
 - De edge bij gelijke informatie is integreren en toepassen: jij beslist wat klopt en verkoopt. AI is niet slim, het grindt. `44:39` — [[Artificial intelligence]], [[Critical thinking]]
 - AI-hacks zijn volgens Cuban niets nieuws maar brute kracht met dezelfde lijst. Dezelfde brute kracht kan op de verdediging worden gebruikt om je eigen gaten te vinden. Hij is geen doomer maar vreest wat mensen doen uit onbegrip. `45:09` ⚠️ *betwist* — [[Artificial intelligence]], [[Cybersecurity]]
 - Slim is informatie aggregeren, weten waar je moet zoeken en het probleem identificeren; AI is boekenslim maar mist zintuigen. Een dokter moet kijken, ervaring gebruiken en de juiste vraag stellen. `46:42` ⚠️ *betwist* — [[Artificial intelligence]], [[Intelligence]]
@@ -133,8 +133,8 @@ Cuban stelt dat succes in zaken komt van één ding echt goed worden, verkopen k
 - **Geloof geen get-rich-quick-schema's op social media.** — Wie een voorsprong heeft verkoopt die niet; algoritmes tonen je meer van hetzelfde. **Hoe:** Vraag je af waarom iemand een goed businessmodel zou delen in plaats van er zelf mee te verdienen. `28:10` — [[Social media algorithm]]
 - **Houd cash achter en wacht tot de markt crasht voordat je echt investeert.** — Het echte geld wordt gemaakt na de omslag; Cuban deed dat in COVID. **Hoe:** Investeer een klein bedrag voor de lol, houd de rest in cash en koop op in een bear market. *(niet voor: Wie geen geduld of liquiditeit heeft)* `30:14` — [[Bear market]], [[Cash reserve]], [[Delayed gratification]]
 - **Gebruik meerdere AI's en bedenk zelf de conclusie.** — AI's geven verschillende antwoorden; de vaardigheid is de juiste vraag stellen en synthetiseren. **Hoe:** Stel dezelfde vraag aan meerdere modellen, vergelijk de antwoorden en beslis wat in jouw belang is. `36:57` — [[Artificial intelligence]], [[Critical thinking]]
-- **Zet AI-agents in voor saaie taken en nieuwe mogelijkheden.** — Je doet dingen die je anders nooit deed en houdt tijd voor werk op hoger niveau. **Hoe:** Laat agents zoeken, lezen, signaleren en conceptmails opstellen (bijvoorbeeld voor openbaarheidsverzoeken). `41:36` — [[AI agents]], [[Productivity]]
-- **Leer als jongere met agents werken.** — Wie het doet is veel productiever dan wie het niet doet. **Hoe:** Gebruik Claude, Gemini en dergelijke en leer steeds betere vragen stellen, ook via bibliotheek-pc. *(voor: Jongeren en studenten)* `43:38` — [[AI agents]], [[Learning]]
+- **Zet AI-agents in voor saaie taken en nieuwe mogelijkheden.** — Je doet dingen die je anders nooit deed en houdt tijd voor werk op hoger niveau. **Hoe:** Laat agents zoeken, lezen, signaleren en conceptmails opstellen (bijvoorbeeld voor openbaarheidsverzoeken). `41:36` — [[AI agent]], [[Productivity]]
+- **Leer als jongere met agents werken.** — Wie het doet is veel productiever dan wie het niet doet. **Hoe:** Gebruik Claude, Gemini en dergelijke en leer steeds betere vragen stellen, ook via bibliotheek-pc. *(voor: Jongeren en studenten)* `43:38` — [[AI agent]], [[Learning]]
 - **Beslis zelf of het antwoord klopt en verkoop het zelf.** — AI is niet slim en kan het probleem niet identificeren. **Hoe:** Gebruik AI om een businessplan en agents te maken, maar controleer, bepaal wat goed is en doe de verkoop. `44:39` — [[Artificial intelligence]], [[Sales]]
 - **Gebruik AI-brute-kracht ook aan de verdedigingskant.** — Brute kracht is aan beide kanten beschikbaar. **Hoe:** Laat agents je eigen gaten zoeken en proactief aanvallers aanpakken. `46:11` — [[Cybersecurity]], [[Artificial intelligence]]
 - **Bouw vaardigheden en mensenvaardigheden op.** — Niemand kan je kennis afnemen en mensenvaardigheden worden waardevoller bij agents. **Hoe:** Word goed in iets en blijf face-to-face communicatie en netwerk investeren. `56:31` — [[Skill development]], [[People skills]]
@@ -219,7 +219,7 @@ Cuban stelt dat succes in zaken komt van één ding echt goed worden, verkopen k
 - Why Men Rebel
 
 ## Concepten
-[[Sales]], [[Focus]], [[Deliberate practice]], [[Delayed gratification]], [[Preparation]], [[Compound interest]], [[Market bubble]], [[Meme stock]], [[Bear market]], [[Debt bubble]], [[Artificial intelligence]], [[AI agents]], [[Creative destruction]], [[Cognitive dissonance]], [[Latency]], [[Hiring]], [[Company culture]], [[Complementary partner]], [[Leadership style]], [[Profitability]], [[Fundraising]], [[Analytics]], [[Insecurity]], [[Work-life balance]], [[Healthcare]], [[Autonomy]], [[Social media algorithm]]
+[[Sales]], [[Focus]], [[Deliberate practice]], [[Delayed gratification]], [[Preparation]], [[Compound interest]], [[Market bubble]], [[Meme stock]], [[Bear market]], [[Debt bubble]], [[Artificial intelligence]], [[AI agent]], [[Creative destruction]], [[Cognitive dissonance]], [[Latency]], [[Hiring]], [[Company culture]], [[Complementary partner]], [[Leadership style]], [[Profitability]], [[Fundraising]], [[Analytics]], [[Insecurity]], [[Work-life balance]], [[Healthcare]], [[Autonomy]], [[Social media algorithm]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Partner die je aanvult]] *(9 afl.)*

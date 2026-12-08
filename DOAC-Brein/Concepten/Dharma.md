@@ -36,4 +36,4 @@ afleveringen: 3
 - **Verlangens ontleden naar de bron**: Kijk welke dingen je wilt en waar je ze vandaan hebt → Vraag wat erin je echt raakt (geliefd, veilig) → Verwijder externe 'moeten'-wensen → Zoek stilte en kijk wat opkomt — [[0491 - Dr K (Bad Habit Addiction Doctor) The Truth About Dopamine, Addiction, Po]] `1:25:39`
 
 ## Verwant
-[[Dopamine]], [[Ego]], [[Meditation]], [[Psychedelics]], [[Purpose]], [[Pyramid of intimacy]], [[Role model]], [[Boundaries]], [[Intimacy]], [[Vulnerability]], [[Self-sacrifice]], [[Monk mindset]], [[Self-reflection]], [[Empathy]], [[Self-worth]]
+[[Dopamine]], [[Ego]], [[Meditation]], [[Purpose]], [[Psychedelics]], [[Role model]], [[Pornography]], [[Self-reflection]], [[Paradox of choice]], [[Intimacy]], [[Quality time]], [[Pyramid of intimacy]], [[Self-sacrifice]], [[Spirituality]], [[Boundaries]]

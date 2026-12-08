@@ -15,4 +15,4 @@ afleveringen: 1
 - Beeldschermgebruik zorgt voor minder en onvolledig knipperen; dat draagt bij aan verstopte meibomklieren waarvan de olie van vloeibaar naar dikke was verandert. — [[0390 - The No.1 Eye Doctor They’re Lying To You About Blue Light! The Truth Abou]] `56:28`
 
 ## Verwant
-[[Mediterranean diet]], [[Screen time]], [[Omega-3]], [[Stress]], [[Red light therapy]], [[Macular degeneration]], [[Myopia]], [[Outdoor time]], [[Dry eye disease]], [[UV protection]], [[Eye exam]], [[Blue light]], [[Retinal detachment]], [[Diabetic retinopathy]], [[Oxidative stress]]
+[[Eye exam]], [[Dry eye disease]], [[Presbyopia]], [[UV protection]], [[Omega-3]], [[Oxidative stress]], [[Macular degeneration]], [[Mediterranean diet]], [[Diabetic retinopathy]], [[Outdoor time]], [[Screen time]], [[Floaters]], [[Pseudomyopia]], [[Sleep]], [[Cataract]]

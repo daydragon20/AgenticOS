@@ -16,4 +16,4 @@ afleveringen: 1
 - C-tactiele zenuwvezels reageren op traag strelen (3 cm/s) meer dan snel (18 cm/s) en alleen op menselijke aanraking, niet op een handschoen; in een kleine Londense studie met 19 koppels gaf traag strelen meer opwinding. ⚠️ — [[0575 - Sex Scientist Phone Addiction Is Killing Your Sex Life More Than Porn!]] `01:06:33`
 
 ## Verwant
-[[Mediterranean diet]], [[Performance anxiety]], [[Microplastics]], [[Stress]], [[Sensate focus]], [[SHBG]], [[Androgen receptor sensitivity]], [[GLP-1 agonists]], [[Parasympathetic nervous system]], [[Loneliness]], [[Anabolic steroids]], [[Sleep apnea]], [[Testosterone]], [[Morning erection]], [[Endocrine disruptors]]
+[[Pornography]], [[Anabolic steroids]], [[Kegel exercises]], [[Penis size]], [[Cardiovascular exercise]], [[Dopamine]], [[Loneliness]], [[Sensate focus]], [[Fiber]], [[Androgen receptor sensitivity]], [[Parasympathetic nervous system]], [[Flow state]], [[Sarcopenia]], [[Social influence]], [[GLP-1 agonist]]

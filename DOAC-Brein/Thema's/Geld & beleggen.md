@@ -6,7 +6,7 @@ type: thema
 62 afleveringen.
 
 ## Kernconcepten
-[[Artificial intelligence]], [[Compound interest]], [[Index fund]], [[Leverage]], [[Diversification]], [[Inflation]], [[Bitcoin]], [[Geopolitics]], [[Resilience]], [[Hiring]], [[Product-market fit]], [[Cryptocurrency]], [[Opportunity cost]], [[Real estate]], [[Wealth tax]], [[Passive income]], [[Universal basic income]], [[Grief]], [[Parenting]], [[Authenticity]], [[Leadership]], [[Mortgage]], [[Entrepreneurship]], [[Work-life balance]], [[Financial literacy]], [[Mentorship]], [[Regulation]], [[Ownership]], [[Social comparison]], [[Target date fund]], [[Social media]], [[Dollar cost averaging]], [[Prenuptial agreement]], [[Debt]], [[Automation]], [[Inequality]], [[Focus]], [[Job displacement]], [[Strait of Hormuz]], [[Delegation]]
+[[Artificial intelligence]], [[Compound interest]], [[Index fund]], [[Diversification]], [[Leverage]], [[Inflation]], [[Bitcoin]], [[Geopolitics]], [[Resilience]], [[Hiring]], [[Product-market fit]], [[Cryptocurrency]], [[Opportunity cost]], [[Dollar cost averaging]], [[Real estate]], [[Wealth tax]], [[Passive income]], [[Universal basic income]], [[Grief]], [[Parenting]], [[Authenticity]], [[Leadership]], [[Mortgage]], [[Entrepreneurship]], [[Work-life balance]], [[Financial literacy]], [[Mentorship]], [[Regulation]], [[Ownership]], [[Social comparison]], [[Target date fund]], [[Social media]], [[Prenuptial agreement]], [[Debt]], [[Automation]], [[Inequality]], [[Focus]], [[Job displacement]], [[Strait of Hormuz]], [[Networking]]
 
 ## Afleveringen
 - [[0638 - AI Bubble JPMorgan's Michael Cembalest on the Risk of a Market Crash]]

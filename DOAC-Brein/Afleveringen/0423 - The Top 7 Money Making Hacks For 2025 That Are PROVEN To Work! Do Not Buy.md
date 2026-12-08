@@ -50,7 +50,7 @@ De rode draad: rijk worden is vooral saai, automatisch en langdurig. Beleg elke 
 - Beleggen is geen zaak van rijken boven de 40 met een miljoen; de enige andere route die mensen leren, een huis kopen, is niet de beste. Je kunt klein en vroeg beginnen. `02:04` — [[Real estate]], [[Compound interest]]
 - Eén target date fund op je pensioenjaar is de eenvoudigste manier om te beleggen: het is automatisch gespreid en wordt conservatiever naarmate je ouder wordt. `03:06` — [[Target date fund]], [[Diversification]]
 - Een fonds bezit honderden aandelen, dus spreiding vraagt geen werk; de belegger hoeft alleen automatisch geld in te leggen. Zelfs professionals zijn slecht in zelf aandelen kiezen. `04:08` — [[Index fund]], [[Diversification]]
-- Beleggingsapps gamificeren je om te handelen, en handelaren verliezen geld. Beleggen moet saai en een beetje lelijk zijn, zodat je er niet de hele dag aan zit. `05:11` — [[Behavioural finance]]
+- Beleggingsapps gamificeren je om te handelen, en handelaren verliezen geld. Beleggen moet saai en een beetje lelijk zijn, zodat je er niet de hele dag aan zit. `05:11` — [[Behavioral finance]]
 - Een fonds kiezen is bij sommige brokers gratis, terwijl losse aandelen per transactie kosten (in het voorbeeld 1,22 pond bij een Britse broker; het transcript is hier onduidelijk). `06:45` ⚠️ *betwist* — [[Index fund]]
 - Een beleggingsrekening is een plek om vermogen op te bouwen en geen betaalrekening; wie er geld uit haalt voor rekeningen verliest het compounding-effect. `09:27` — [[Compound interest]], [[Automation]]
 - De historische beursrendementen in de VS zijn ongeveer 10 tot 11% per jaar, na inflatie 7 tot 8%. Met 7% rekenen is bewust conservatief. `11:32` — [[Compound interest]]

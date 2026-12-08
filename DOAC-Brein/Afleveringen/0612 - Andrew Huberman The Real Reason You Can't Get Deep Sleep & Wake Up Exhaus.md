@@ -34,7 +34,7 @@ concepten:
   - "[[Vitamin D]]"
   - "[[Omega-3]]"
   - "[[GLP-1]]"
-  - "[[Peptides]]"
+  - "[[Peptide]]"
   - "[[Prayer]]"
   - "[[Gratitude]]"
   - "[[Walking]]"
@@ -95,8 +95,8 @@ Huberman bespreekt tien dagelijkse protocollen uit zijn boek, geordend door de d
 - Om in slaap te vallen moet je ophouden je lichaamshouding te voelen; ooggebewegingen vermoeien de proprioceptie via een verbinding met het cerebellum, wat het opnieuw inslapen versnelt. `56:20` ⚠️ *betwist* — [[Sleep]], [[Cerebellum]]
 - Een slaapmasker met elektroden achter het oor kan oogbewegingen opwekken, REM direct meten en volgens Huberman binnen 12 tot 14 maanden gewenste hoeveelheden diepe slaap en REM mogelijk maken. `59:27` ⚠️ *betwist* — [[Sleep]]
 - GLP-1-medicijnen verhogen het hormoon duizendvoudig en onderdrukken honger en mogelijk ontsteking; retatrutide (GLP-1, glucagon en GIP) gaf in fase 3 ongeveer een derde gewichtsverlies; risico's zijn apathie en bij een structurele afwijking van de oogzenuw mogelijk slechtziendheid. `1:05:09` — [[GLP-1]]
-- Bij een vriendin met chronische vermoeidheid hielp microdosering tirzepatide (eens per 10 dagen) energie en ontstekingsmarkers; dit is anekdotisch en niet door RCT's gedekt. `1:05:40` ⚠️ *betwist* — [[GLP-1]], [[Peptides]]
-- Peptiden zijn een bovenbouw boven gedragsmatige fundamenten (slaap, licht, voeding, beweging); BPC-157 versnelt volgens dierdata en ervaringen herstel maar kan theoretisch tumoren vasculariseren; groeihormoon-secretagogen kunnen diepe slaap geven maar de gast vond dat zijn REM-slaap weg nam. `1:08:14` ⚠️ *betwist* — [[Peptides]]
+- Bij een vriendin met chronische vermoeidheid hielp microdosering tirzepatide (eens per 10 dagen) energie en ontstekingsmarkers; dit is anekdotisch en niet door RCT's gedekt. `1:05:40` ⚠️ *betwist* — [[GLP-1]], [[Peptide]]
+- Peptiden zijn een bovenbouw boven gedragsmatige fundamenten (slaap, licht, voeding, beweging); BPC-157 versnelt volgens dierdata en ervaringen herstel maar kan theoretisch tumoren vasculariseren; groeihormoon-secretagogen kunnen diepe slaap geven maar de gast vond dat zijn REM-slaap weg nam. `1:08:14` ⚠️ *betwist* — [[Peptide]]
 - Bij GLP-1-gebruik is een oogscan van de oogzenuwkop (eye pressure/optische zenuw) verstandig; de claim dat GLP-1 veel mensen blind maakt is volgens Huberman overdreven. `1:10:21` ⚠️ *betwist* — [[GLP-1]]
 - Menselijke biologie is gecompartimenteerde chemie en mechanica; toch ervaart Huberman dat geloof en gebed iets bieden wat psychologie en biologie niet kunnen: minder drang tot controle en meer betekenis. `1:15:01` — [[Prayer]], [[Spirituality]]
 - Huberman bidt elke avond (3 jaar zonder missen) en voor elk gesprek om ego uit de kamer te houden; hij ziet geloof als 'infraroodbril' voor wat buiten onze zintuigen valt. `1:22:18` — [[Prayer]]
@@ -283,7 +283,7 @@ Huberman bespreekt tien dagelijkse protocollen uit zijn boek, geordend door de d
 - Just Do It - Steven Bartlett
 
 ## Concepten
-[[Cortisol]], [[Cortisol awakening response]], [[Circadian rhythm]], [[Morning sunlight]], [[Melatonin]], [[Adenosine]], [[Long-wavelength light]], [[Mitochondria]], [[Physiological sigh]], [[Heart rate variability]], [[Vagus nerve]], [[Anterior midcingulate cortex]], [[Prefrontal cortex]], [[Neuroplasticity]], [[Self-testing]], [[Glymphatic system]], [[Deliberate cold exposure]], [[Stress tolerance]], [[Top-down inhibition]], [[Protein]], [[Starch]], [[Fermented food]], [[Vitamin D]], [[Omega-3]], [[GLP-1]], [[Peptides]], [[Prayer]], [[Gratitude]], [[Walking]], [[NEAT]]
+[[Cortisol]], [[Cortisol awakening response]], [[Circadian rhythm]], [[Morning sunlight]], [[Melatonin]], [[Adenosine]], [[Long-wavelength light]], [[Mitochondria]], [[Physiological sigh]], [[Heart rate variability]], [[Vagus nerve]], [[Anterior midcingulate cortex]], [[Prefrontal cortex]], [[Neuroplasticity]], [[Self-testing]], [[Glymphatic system]], [[Deliberate cold exposure]], [[Stress tolerance]], [[Top-down inhibition]], [[Protein]], [[Starch]], [[Fermented food]], [[Vitamin D]], [[Omega-3]], [[GLP-1]], [[Peptide]], [[Prayer]], [[Gratitude]], [[Walking]], [[NEAT]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Vitamine D meten en aanvullen]] *(24 afl.)*

@@ -19,4 +19,4 @@ afleveringen: 1
 - GDF15 stijgt gedurende de dag; slaap zou de weerstand kunnen verlagen. Het gaat niet om één optimaal weerstandsniveau maar om het wisselen van opbouw en afname. ⚠️ — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]] `1:53:07`
 
 ## Verwant
-[[Energy resistance]], [[Red light therapy]], [[Nature exposure]], [[Chronic fatigue syndrome]], [[Gray hair]], [[Insulin resistance]], [[Mitophagy]], [[Purpose]], [[Burnout]], [[Hierarchy of energy needs]], [[Amyloid hypothesis]], [[Ketones]], [[Mitochondria]], [[Sickness behavior]], [[Coherence]]
+[[Cancer metabolism]], [[Mitophagy]], [[Warburg effect]], [[Recovery]], [[Visceral fat]], [[Blood glucose]], [[Sickness behavior]], [[Exercise]], [[Mitochondria]], [[Chronic fatigue syndrome]], [[Cortisol]], [[Diabetes]], [[Intermittent fasting]], [[Gray hair]], [[Coherence]]

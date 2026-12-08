@@ -22,4 +22,4 @@ afleveringen: 1
 - **Principes ontwikkelen uit pijn**: Kalmeer en centreer jezelf (meditatie) → Pauzeer en reflecteer wat je zou doen als het opnieuw gebeurt → Schrijf of dicteer de regel op als principe, inclusief de criteria en je emoties → Controleer of die emoties je helpen of schaden → Computeriseer en backtest de regel waar mogelijk — [[0510 - Ray Dalio We’re Heading Into Very, Very Dark Times! America & The UK’s De]] `45:59`
 
 ## Verwant
-[[Autocracy]], [[Geographic flexibility]], [[Diversification]], [[Principles]], [[Technology war]], [[Transcendental meditation]], [[Radical open-mindedness]], [[Wealth gap]], [[Idea meritocracy]], [[Subconscious mind]], [[Leverage]], [[Geopolitics]], [[Meaningful work]], [[Universal basic income]], [[Artificial intelligence]]
+[[Technology war]], [[Hiring]], [[Autocracy]], [[Universal basic income]], [[Community]], [[Geopolitics]], [[Spirituality]], [[World order]], [[Principles]], [[Leverage]], [[Artificial intelligence]], [[Subconscious mind]], [[Diversification]], [[Radical transparency]], [[Meaningful work]]

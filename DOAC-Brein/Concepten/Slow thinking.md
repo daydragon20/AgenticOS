@@ -19,4 +19,4 @@ afleveringen: 1
 - **Hostage-onderhandeling tegen een eis die je niet kunt inwilligen**: Zeg eerlijk dat je het niet kunt, met begrip ('zelfs als ik wilde...'). → Stel vragen die de ander laten nadenken. → Wees zijn advocaat in plaats van tegenstander. → Help hem een toekomst zien waarin hij leeft. → Beloof alleen wat je kunt waarmaken en doe dat. — [[0147 - FBI’s Top Hostage Negotiator The Art Of Negotiating To Get Whatever You W]] `26:59`
 
 ## Verwant
-[[Collaboration]], [[Guided discovery]], [[That's right]], [[Oxytocin]], [[Perspective]], [[Drama triangle]], [[Mentor advice]], [[Active listening]], [[Reputation]], [[Mirroring]], [[Trauma]], [[Voice tone]], [[Decision making]], [[Loss aversion]], [[Empathy]]
+[[Active listening]], [[Collaboration]], [[Emotional regulation]], [[Tactical empathy]], [[Labeling]], [[Relationships]], [[That's right]], [[Oxytocin]], [[Voice tone]], [[Decision making]], [[Post-traumatic growth]], [[Loss aversion]], [[Drama triangle]], [[Mentor advice]], [[Psychology]]

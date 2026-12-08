@@ -17,4 +17,4 @@ afleveringen: 1
 - In de ruimte kan een conflict satellieten uitschakelen, zoals China's gerichte-energiewapens, waardoor gps en internet uitvallen. — [[0409 - Mike Baker (Ex-CIA Spy) China Is Preparing & We're Not Paying Attention!]] `01:33:47`
 
 ## Verwant
-[[Mission definition]], [[Intelligence gathering]], [[Confirmation bias]], [[Attrition warfare]], [[Recruitment cycle]], [[Loyalty]], [[Leverage]], [[Active listening]], [[Mirroring]], [[Risk appetite]], [[Geopolitics]], [[Decision making]], [[Rapport building]], [[Disinformation]], [[Asset]]
+[[Active listening]], [[Loyalty]], [[Disinformation]], [[Nuclear deterrence]], [[Geopolitics]], [[Attrition warfare]], [[Situational awareness]], [[Risk appetite]], [[Leverage]], [[Decision making]], [[Recruitment cycle]], [[Asset]], [[Work ethic]], [[Confirmation bias]], [[Rapport building]]

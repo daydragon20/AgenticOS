@@ -124,4 +124,4 @@ afleveringen: 17
 - **Cholesterol-aanpak van een cliënt (voorbeeld)**: Meer vezels eten. → Forse stressreductie. → Controleer CRP en cholesterol (347 naar 223; CRP 2 naar 0,2). → Daarna via zijn medisch team een statine (naar 163). — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `1:10:46`
 
 ## Verwant
-[[Sleep]], [[Protein]], [[Mitochondria]], [[Inflammation]], [[Gut microbiome]], [[Ultra-processed food]], [[Insulin resistance]], [[Exercise]], [[Circadian rhythm]], [[Vitamin D]], [[Omega-3]], [[Muscle mass]], [[Intermittent fasting]], [[Dopamine]], [[Insulin]]
+[[Sleep]], [[Protein]], [[Mitochondria]], [[Inflammation]], [[Ultra-processed food]], [[Gut microbiome]], [[Exercise]], [[Insulin resistance]], [[Circadian rhythm]], [[Vitamin D]], [[Omega-3]], [[Intermittent fasting]], [[Muscle mass]], [[Dopamine]], [[Insulin]]

@@ -18,4 +18,4 @@ afleveringen: 1
 - De bijdrage van John Bogle en de S&P 500: valuta is geen waardebehoud, vastgoed is illiquide en lastig, dus een liquide ETF (SPY) is het conventionele alternatief. Over 100 jaar ca. 10% per jaar, tegen ~7% geldontwaarding is dat een bescheiden plus voor de volatiliteit. — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]] `14:31`
 
 ## Verwant
-[[Compound interest]], [[Status hierarchy]], [[First-mover advantage]], [[Credibility]], [[Inflation]], [[Diversification]], [[Scarcity]], [[Digital transformation]], [[Capital asset]], [[Real estate]], [[Purpose]], [[Product-market fit]], [[Failure]], [[Index fund]], [[Convertible bond]]
+[[Keeping promises]], [[Fiat currency]], [[Digital transformation]], [[Diminishing returns]], [[Bitcoin]], [[Inflation]], [[Convertible bond]], [[Real estate]], [[Capital asset]], [[Creativity]], [[Virality]], [[Long-termism]], [[Exercise]], [[Product-market fit]], [[Abundance]]

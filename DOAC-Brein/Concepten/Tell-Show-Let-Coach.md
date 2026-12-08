@@ -16,4 +16,4 @@ afleveringen: 1
 - **Tell-Show-Let-Coach**: Vertel wat er moet gebeuren (het proces). → Laat zien hoe het in het echt wordt gedaan. → Laat de ander het doen. → Coach en geef feedback tot het niveau gehaald is. — [[0527 - The Woman Who Makes Millionaires Only 1% of People Do This! The PPF Frame]] `52:36`
 
 ## Verwant
-[[Skill acquisition]], [[Delegation]], [[Escapism]], [[Respect versus liking]], [[Leadership]], [[Vision-Commitment-Execution]], [[Passive income]], [[Burnout]], [[Founder bottleneck]], [[Calendar]], [[Growth market]], [[Women's wealth transfer]], [[Goal setting]], [[Stats]], [[Sales]]
+[[Stats]], [[Hiring]], [[Calendar]], [[Founder bottleneck]], [[Model-Mimic-Master-Multiply]], [[Respect versus liking]], [[Escapism]], [[Financial literacy]], [[Be-do-have]], [[Passive income]], [[Artificial intelligence]], [[Burnout]], [[Vision-Commitment-Execution]], [[Goal setting]], [[Skill acquisition]]

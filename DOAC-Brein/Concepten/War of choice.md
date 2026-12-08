@@ -14,4 +14,4 @@ afleveringen: 1
 - De staart kan met de hond kwispelen: Israël kondigde actie aan, en Rubio's uitleg dat de VS preventief aanvielen om hogere verliezen te vermijden toont dat. Ook in juni doodde Israël de onderhandelaars toen Trump bijna een akkoord had; Trump had hulp aan Israël kunnen opschorten, maar dat kost politiek binnen zijn achterban. ⚠️ — [[0562 - Are We Trapped In An Unwinnable War With Iran]] `49:59`
 
 ## Verwant
-[[Air power]], [[Escalation trap]], [[Nuclear proliferation]], [[Intelligence]], [[Horizontal escalation]], [[Escalation of commitment]], [[Enriched uranium]], [[Sunk cost]], [[Suicide terrorism]], [[Regime change]], [[Adaptive systems]], [[Hegemonic transition]], [[Decapitation strike]], [[Political violence]], [[Strait of Hormuz]]
+[[Escalation of commitment]], [[Hegemonic transition]], [[Regime change]], [[Nuclear proliferation]], [[Air power]], [[Intelligence]], [[Escalation trap]], [[Nuclear deal]], [[Legacy]], [[Political violence]], [[Strait of Hormuz]], [[Sunk cost]], [[Enriched uranium]], [[Domestic politics]], [[Adaptive systems]]

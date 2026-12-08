@@ -15,4 +15,4 @@ afleveringen: 1
 - In perioden van chaos en machteloosheid (pest, oorlogen, nu klimaat, globale economie en sociale media) grijpen mensen naar autoritaire figuren, sektes en eenzinnige oplossingen; sociale media versterken dit. — [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]] `1:49:43`
 
 ## Verwant
-[[Compound interest]], [[Appearance]], [[Parenting]], [[Skill acquisition]], [[Groupthink]], [[Acting]], [[Career]], [[Life's task]], [[Embodiment]], [[Human stupidity]], [[Tribalism]], [[Motivation]], [[Social skills]], [[Emulation]], [[Politics]]
+[[Motivation]], [[Emotional regulation]], [[Pornography]], [[Multiple intelligences]], [[Solitude]], [[Resilience]], [[Body language]], [[Embodiment]], [[Mastery]], [[Life's task]], [[Critical thinking]], [[Dopamine]], [[Career change]], [[Loneliness]], [[Creativity]]

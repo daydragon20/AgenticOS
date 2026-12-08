@@ -11,4 +11,4 @@ Belgisch-Amerikaanse psychotherapeut met ruim 40 jaar praktijk, auteur van Matin
 - [[0482 - The Sex Expert (Esther Perel) The Relationship Crisis No One Talks About]] — Perel waarschuwt voor sociale atrofie: we verliezen sociale vaardigheden omdat we minder oefenen en verbinding zoeken buiten de menselijke wereld (apps, schermen, AI)
 
 ## Belangrijkste concepten
-[[Infidelity]], [[Loneliness]], [[Relationship]], [[Ambiguous loss]], [[Conflict]], [[Eroticism]], [[Desire]], [[Maintenance sex]], [[Pornography]], [[Novelty]], [[Relational pattern]], [[Figure-eight loop]], [[Pursuer-distancer dynamic]], [[Outsourcing of needs]], [[Security vs freedom]]
+[[Infidelity]], [[Loneliness]], [[Relationships]], [[Ambiguous loss]], [[Conflict]], [[Eroticism]], [[Desire]], [[Maintenance sex]], [[Pornography]], [[Novelty]], [[Relational pattern]], [[Figure-eight loop]], [[Pursuer-distancer dynamic]], [[Outsourcing of needs]], [[Security vs freedom]]

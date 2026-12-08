@@ -17,4 +17,4 @@ afleveringen: 1
 - Er zijn meerdere winnaars: goud, S&P, tech-aandelen en Bitcoin. Maar wie in een land met instortende valuta woont (Turkije, Argentinië, Brazilië, Mexico, Venezuela, Afrika), heeft geen toegang tot goud, S&P of QQQ; Bitcoin is daar de realistische optie, en in een oorlogsgebied omdat je het niet door een checkpoint hoeft te dragen. — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]] `16:04`
 
 ## Verwant
-[[Compound interest]], [[Status hierarchy]], [[First-mover advantage]], [[Credibility]], [[Inflation]], [[Diversification]], [[Scarcity]], [[Digital transformation]], [[Capital asset]], [[Real estate]], [[Purpose]], [[Product-market fit]], [[Failure]], [[Index fund]], [[Convertible bond]]
+[[Keeping promises]], [[Digital transformation]], [[Diminishing returns]], [[Bitcoin]], [[Inflation]], [[Convertible bond]], [[Real estate]], [[Capital asset]], [[Creativity]], [[Virality]], [[Long-termism]], [[Exercise]], [[Product-market fit]], [[Abundance]], [[Compound interest]]

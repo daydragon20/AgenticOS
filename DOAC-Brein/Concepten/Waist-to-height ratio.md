@@ -19,4 +19,4 @@ afleveringen: 1
 - **Touwtjestest voor buikvet**: Neem een touwtje zo lang als je lichaam. → Vouw het dubbel. → Leg het om het dikste deel van je buik. → Past het niet, dan is je taille groter dan de helft van je lengte. — [[0581 - Fatty Liver Expert Your Liver Is Filling With Fat Right Now - Dr David Un]] `1:48:36`
 
 ## Verwant
-[[Habit]], [[Ultra-processed food addiction]], [[Fatty liver]], [[GRIN model]], [[Carbohydrate]], [[Insulin resistance]], [[Metabolic health]], [[Health span]], [[Hyperinsulinemia]], [[Behavior change]], [[Insulin]], [[Cancer prevention]], [[Teaspoon of sugar equivalent]], [[Low-carb diet]], [[Ketogenic diet]]
+[[Health span]], [[Supplements]], [[Metabolic health]], [[Habit]], [[Low-carb diet]], [[Carbohydrate]], [[Ultra-processed food addiction]], [[Teaspoon of sugar equivalent]], [[GRIN model]], [[Fatty liver]], [[Type 2 diabetes]], [[Continuous glucose monitor]], [[Insulin]], [[Magnesium]], [[Cancer prevention]]

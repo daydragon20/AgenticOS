@@ -19,4 +19,4 @@ afleveringen: 1
 - **Ideale eerste date (neurochemisch)**: Kies een activiteit met aanraking en beweging, bijvoorbeeld dansen in een stel → Zorg dat er gelachen wordt, bijvoorbeeld een comedyshow → Ga daarna iets pittigs eten (curry) voor extra endorfine → Laat beide partijen dezelfde chemie ervaren — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `22:09`
 
 ## Verwant
-[[Parenting]], [[Father figure]], [[Attraction]], [[Infidelity]], [[Jealousy]], [[Transition to parenthood]], [[Menopause]], [[Love drugs]], [[Attachment style]], [[Scaffolding]], [[Prolactin]], [[Mentalizing]], [[Ick]], [[Polyamory]], [[Social connection]]
+[[Individualism]], [[Attachment]], [[Emotional regulation]], [[Fatherhood]], [[Marriage]], [[Baby massage]], [[Executive function]], [[Paradox of choice]], [[Relationships]], [[Major histocompatibility complex]], [[Divorce]], [[ADHD]], [[Dopamine]], [[Paternal bonding]], [[Effort justification]]

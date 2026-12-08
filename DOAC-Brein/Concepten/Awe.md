@@ -44,4 +44,4 @@ afleveringen: 3
 - **Awe-wandeling**: Ga naar buiten en loop in een rustig tempo → Pauzeer en haal diep adem, synchroniseer met je voetstappen → Kijk naar kleine dingen, zoals de reflectie in een mok → Kijk daarna uit over de weidsheid van de stad, natuur of lucht → Herhaal wekelijks (in de studie acht weken) — [[0219 - The Happy Life Scientist How To FINALLY Beat Stress, Worry & Uncertainty!]] `12:22`
 
 ## Verwant
-[[Meditation]], [[Addiction]], [[Depression]], [[Sleep]], [[Consciousness]], [[Gratitude]], [[Meaning]], [[Inflammation]], [[Empathy]], [[Creativity]], [[Systems thinking]], [[Habit]], [[Psychedelics]], [[Rumination]], [[Psilocybin]]
+[[Spirituality]], [[Meditation]], [[Gratitude]], [[Consciousness]], [[Sleep]], [[Depression]], [[Addiction]], [[Creativity]], [[Inflammation]], [[Empathy]], [[Meaning]], [[Resilience]], [[Breathwork]], [[Immersive journalism]], [[Habit]]

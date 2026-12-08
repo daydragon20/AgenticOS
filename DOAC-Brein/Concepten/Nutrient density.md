@@ -12,4 +12,4 @@ afleveringen: 1
 - Dierlijke producten zijn de meest voedingsstofrijke voedingsmiddelen: volgens een paper van Ty Beall zijn de top zes allemaal dierlijk, op donkere bladgroente na. Lugavere pleit niet voor carnivoor maar vindt dierlijke producten een belangrijk onderdeel van een evenwichtig dieet; wat vlees is beter dan geen. ⚠️ — [[0223 - The No.1 Health Expert The One Food (WE ALL EAT) That's Slowly Hurting Us]] `36:00`
 
 ## Verwant
-[[Nutritional psychiatry]], [[Mediterranean diet]], [[Chronic stress]], [[Satiety]], [[Melatonin]], [[Sauna]], [[Habituation]], [[Attachment style]], [[Added sugar]], [[Healthspan]], [[Healthy user bias]], [[Insulin resistance]], [[Childhood trauma]], [[Iron]], [[Nutrition]]
+[[Chronic stress]], [[Choline]], [[Dietary fiber]], [[Nutritional psychiatry]], [[Healthspan]], [[Childhood trauma]], [[Insulin sensitivity]], [[Visceral fat]], [[Dopamine]], [[Exercise]], [[Healthy user bias]], [[Iron]], [[Cortisol]], [[Melatonin]], [[Protein]]

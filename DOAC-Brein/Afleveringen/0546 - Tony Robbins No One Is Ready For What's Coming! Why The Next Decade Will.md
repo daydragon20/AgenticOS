@@ -84,7 +84,7 @@ Tony Robbins stelt dat de snelle opkomst van AI en robots de grootste bron van l
 - Zelfde behoefte, andere regels: Osama bin Laden en de hulpverleners van 9/11 werden allebei door significantie gedreven; wat telt is het geloof over hoe je die vervult. `1:02:37` — [[Significance]], [[Belief]]
 - Liefde, groei en bijdrage hebben geen nadeel, terwijl zekerheid als topprioriteit tot stress leidt en variatie tot leegte als groei ontbreekt. `1:03:38` — [[Six human needs]]
 - AI-partners en online controle vervullen zekerheid, variatie, verbinding en significantie makkelijk, maar niet groei en bijdrage, waardoor mensen niet vervuld raken. `1:04:38` — [[Artificial intelligence]], [[Six human needs]]
-- Er is een wetenschap van succes en een kunst van vervulling; je hebt beide nodig, en succes zonder vervulling is falen. `1:05:09` — [[Fulfillment]]
+- Er is een wetenschap van succes en een kunst van vervulling; je hebt beide nodig, en succes zonder vervulling is falen. `1:05:09` — [[Fulfilment]]
 - Robbins zette liefde voor bijdrage: bijdrage als eerste prioriteit was zijn manier om liefde te verdienen en beschermt tegen afwijzing. Liefde eerst betekent geven omdat je wilt, niet omdat je moet. `1:11:17` — [[Love]], [[Contribution]]
 - Een groot deel van de zaal (50-60%) zet zekerheid in de top twee; als mensen hun behoeften herordenen, kiezen ze massaal voor liefde, bijdrage en groei. `1:14:24` ⚠️ *betwist* — [[Six human needs]], [[Certainty]]
 - Verandering vraagt hefboom: iets dat je belangrijker vindt dan je huidige gedrag. Verandering is nooit een kwestie van vermogen maar van sterke genoeg redenen. `1:16:58` — [[Leverage]]
@@ -104,7 +104,7 @@ Tony Robbins stelt dat de snelle opkomst van AI en robots de grootste bron van l
 - Een duurzaam bedrijf moet meer zijn dan een geldmachine; het heeft een missie nodig die mensen aantrekt, en leiders die slimmer zijn dan jij. `1:44:15` — [[Mission]], [[Leadership]]
 - Gemene deler van de succesvolste mensen is honger: een onblusbare honger om meer te zijn, te doen en te geven, niet puur intelligentie; weelde dooft die honger door gewenning. `1:45:46` — [[Hunger]], [[Habituation]]
 - Minder stress door te stoppen met managen en te creeren; leef met vaste kernwaarden en burn your boats zodat het brein niet kan terugkeren. `1:47:18` — [[Creativity]], [[Commitment]]
-- Voldoening is een kunst en verschilt per persoon, net als een Rothko-schilderij dat voor de een een rood vlak is en voor de ander een rijke ervaring; ontdek wat jou vervult. `1:48:51` — [[Fulfillment]]
+- Voldoening is een kunst en verschilt per persoon, net als een Rothko-schilderij dat voor de een een rood vlak is en voor de ander een rijke ervaring; ontdek wat jou vervult. `1:48:51` — [[Fulfilment]]
 - Invloed heeft niveaus: iemands staat veranderen, dat doen terwijl je er niet bent, en dat met velen; nalatenschap is wat je achterlaat. `1:52:59` — [[Leadership]], [[Legacy]]
 
 ## Concreet advies

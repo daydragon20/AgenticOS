@@ -17,4 +17,4 @@ afleveringen: 2
 - Een multipolaire wereld is slecht voor Europa (minder macht, welvaart, relevantie), goed voor China en India, onzeker voor Rusland, en voor de VS meer conflicten maar ook meer gedaan krijgen. — [[0548 - The Man Warning The West Trump Is Changing The World Behind The Scenes!]] `1:13:19`
 
 ## Verwant
-[[Surveillance]], [[National debt]], [[Intelligence agency]], [[Motivation]], [[Access agent]], [[Torture]], [[Vulnerability]], [[Whistleblowing]], [[Ethics]], [[Metadata]], [[Digital privacy]], [[Self-pity]], [[Counterintelligence]], [[Sociopathy]], [[Geopolitics]]
+[[Counterintelligence]], [[Motivation]], [[Deception]], [[Self-pity]], [[Sociopathy]], [[Ethics]], [[Money laundering]], [[Geopolitics]], [[National debt]], [[MK Ultra]], [[Sleeper agent]], [[Asset acquisition cycle]], [[Intelligence agency]], [[Digital privacy]], [[Torture]]

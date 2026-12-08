@@ -13,4 +13,4 @@ afleveringen: 1
 - Chatbot-gebruikers denken dat chatbots wijs, empathisch en onbevooroordeeld zijn, maar ze vormen een 'echo-kamer van één' en een 'drift'-effect waarbij overtuigingen geleidelijk verschuiven; sycophancy zorgt dat ze je geven wat je wilt horen. — [[0555 - Are Short-Form Videos Destroying Your Brain The Science Behind Digital Ad]] `1:53:14`
 
 ## Verwant
-[[Sycophancy]], [[Parenting]], [[Precautionary principle]], [[Gewoonten]], [[Variable ratio reinforcement]], [[Self-awareness]], [[Loneliness]], [[Self-control]], [[Brain drain]], [[Executive function]], [[Collective action problem]], [[Trauma]], [[Enshittification]], [[Amygdala]], [[Attention economy]]
+[[Enshittification]], [[Slaap]], [[Attention economy]], [[AI companions]], [[Collective action problem]], [[Executive function]], [[Dopamine]], [[ADHD]], [[Loneliness]], [[Self-control]], [[Prefrontal cortex]], [[Brain drain]], [[Gewoonten]], [[Attachment system]], [[Neuroplasticity]]

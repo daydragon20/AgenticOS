@@ -12,7 +12,7 @@ concepten:
   - "[[Fasting]]"
   - "[[Intermittent fasting]]"
   - "[[Ketosis]]"
-  - "[[Ketones]]"
+  - "[[Ketone]]"
   - "[[Visceral fat]]"
   - "[[Autophagy]]"
   - "[[BDNF]]"
@@ -50,11 +50,11 @@ Goldhamer stelt dat water-only vasten, in rust en onder medisch toezicht, een un
 ## Inzichten
 - In een studie van 174 opeenvolgende patiënten met hoge bloeddruk normaliseerden alle 174 hun bloeddruk zonder medicatie na water-only vasten. `03:06` ⚠️ *betwist* — [[Fasting]], [[Hypertension]]
 - Therapeutisch vasten is volledige onthouding van alle substanties in complete rust. Activiteit verhoogt de behoefte aan glucose en dwingt via gluconeogenese afbraak van spierweefsel; wie rust, verliest vooral vet. `03:36` — [[Fasting]], [[Gluconeogenesis]]
-- Na ongeveer 24 uur is het glycogeen op en moet het lichaam kiezen tussen vet verbranden of spier afbreken. Het brein schakelt over op ketonen (vooral bèta-hydroxyboterzuur), waardoor een man van 70 kg tot ongeveer 70 dagen kan vasten. `05:11` — [[Ketosis]], [[Ketones]]
+- Na ongeveer 24 uur is het glycogeen op en moet het lichaam kiezen tussen vet verbranden of spier afbreken. Het brein schakelt over op ketonen (vooral bèta-hydroxyboterzuur), waardoor een man van 70 kg tot ongeveer 70 dagen kan vasten. `05:11` — [[Ketosis]], [[Ketone]]
 - De ketonenadaptatie is een evolutionaire overlevingsfunctie omdat het menselijke brein zo groot en glucosehongerig is. `06:43` — [[Ketosis]]
 - Moderne ziekten van overmaat (hartziekte, diabetes, auto-immuun, sommige kankers) waren vroeger 'ziekten van koningen'; nu eet iedereen te veel. `08:15` — [[Inflammation]]
 - Visceraal vet gedraagt zich als een tumor: ontstekingsstoffen daarvan veroorzaken hartziekte, kanker, diabetes en auto-immuunziekten; weinig kilo visceraal vet kan veel schade doen. `08:46` — [[Visceral fat]], [[Inflammation]]
-- Hogere bèta-hydroxyboterzuur stimuleert BDNF; BDNF beschermt tegen oxidatieve schade (dementie) en stijgt ook bij beweging. Vasten en beweging delen cardiometabole effecten omdat ze beide de gevolgen van overmaat (visceraal vet, ontsteking) wegnemen. `10:18` — [[BDNF]], [[Ketones]], [[Inflammation]]
+- Hogere bèta-hydroxyboterzuur stimuleert BDNF; BDNF beschermt tegen oxidatieve schade (dementie) en stijgt ook bij beweging. Vasten en beweging delen cardiometabole effecten omdat ze beide de gevolgen van overmaat (visceraal vet, ontsteking) wegnemen. `10:18` — [[BDNF]], [[Ketone]], [[Inflammation]]
 - Autofagie ruimt senescente cellen, afval en kankercellen; vasten verhoogt dat. `11:52` — [[Autophagy]]
 - Bij knaagdieren verlengt periodiek vasten of 60%-voeding de levensduur 30% tot 100%. Goldhamer vindt dat verkeerd gelezen: niet vasten verdubbelt, maar overvoeding halveert de levensduur. `12:23` ⚠️ *betwist* — [[Autophagy]], [[Fasting]]
 - Het doel is overmatige inname te vermijden. Chemicaliën in voedsel (zout, olie, suiker) verstoren verzadiging; je eet meer voordat je je vol voelt. `13:26` — [[Ultra-processed food]], [[Salt]]
@@ -222,7 +222,7 @@ Goldhamer stelt dat water-only vasten, in rust en onder medisch toezicht, een un
 - Can Fasting Save Your Life - Alan Goldhamer
 
 ## Concepten
-[[Fasting]], [[Intermittent fasting]], [[Ketosis]], [[Ketones]], [[Visceral fat]], [[Autophagy]], [[BDNF]], [[Hypertension]], [[Insulin resistance]], [[Gut microbiome]], [[Hormesis]], [[Refeeding syndrome]], [[Ultra-processed food]], [[Dopamine]], [[Salt]], [[Taste adaptation]], [[Whole food plant-based diet]], [[Autoimmune disease]], [[PCOS]], [[Detoxification]], [[Autonomic nervous system]], [[Learned helplessness]], [[Delayed gratification]], [[Gluconeogenesis]], [[Lymphoma]], [[Longevity]], [[Inflammation]]
+[[Fasting]], [[Intermittent fasting]], [[Ketosis]], [[Ketone]], [[Visceral fat]], [[Autophagy]], [[BDNF]], [[Hypertension]], [[Insulin resistance]], [[Gut microbiome]], [[Hormesis]], [[Refeeding syndrome]], [[Ultra-processed food]], [[Dopamine]], [[Salt]], [[Taste adaptation]], [[Whole food plant-based diet]], [[Autoimmune disease]], [[PCOS]], [[Detoxification]], [[Autonomic nervous system]], [[Learned helplessness]], [[Delayed gratification]], [[Gluconeogenesis]], [[Lymphoma]], [[Longevity]], [[Inflammation]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Gezond eten zonder suiker en junk]] *(22 afl.)*

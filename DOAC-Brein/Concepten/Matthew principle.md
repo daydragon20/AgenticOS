@@ -19,4 +19,4 @@ afleveringen: 1
 - **Klein beginnen als je leven een puinhoop is**: Zit op de rand van je bed en bepaal wat niet klopt → Kies een klein ding dat je kunt en wilt fixen → Zorg dat de taak rekt maar haalbaar is → Herhaal; voortgang stapelt exponentieel — [[0428 - Jordan B Peterson You Need To Listen To Your Wife! We've Built A Lonely &]] `1:27:46`
 
 ## Verwant
-[[Meaning]], [[Hedonism]], [[Loneliness]], [[Adventure]], [[Marriage]], [[Confidence]], [[Short-term mating]], [[Suffering]], [[Faith]], [[Postmodernism]], [[Conflict avoidance]], [[Identity]], [[Fertility]], [[Self-consciousness]], [[Truth]]
+[[Individualism]], [[Pornography]], [[Marriage]], [[Hedonism]], [[Loneliness]], [[Suffering]], [[Confidence]], [[Identity]], [[Truth]], [[Humility]], [[Postmodernism]], [[Hypergamy]], [[Fertility]], [[Self-consciousness]], [[Faith]]

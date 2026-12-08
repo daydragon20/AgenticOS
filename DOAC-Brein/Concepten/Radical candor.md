@@ -32,4 +32,4 @@ afleveringen: 4
 - Zijn vrouw leerde hem eerlijkheid: ze behandelt iedereen hetzelfde ongeacht positie. — [[0557 - Why Did 9 Million Uber Drivers Just Get This Warning From Their CEO]] `1:42:15`
 
 ## Verwant
-[[Work-life balance]], [[Hard work]], [[Company culture]], [[Product-market fit]], [[Loss aversion]], [[Creativity]], [[Leadership]], [[Artificial intelligence]], [[Core values]], [[Marginal gains]], [[Chimp model]], [[Social connection]], [[Onboarding]], [[Milgram experiment]], [[Compassionate ruthlessness]]
+[[Work-life balance]], [[Hard work]], [[Company culture]], [[Creativity]], [[Product-market fit]], [[Loss aversion]], [[Artificial intelligence]], [[Core values]], [[Leadership]], [[Emotional regulation]], [[Winning behaviours]], [[Retail]], [[Career change]], [[Compassionate ruthlessness]], [[Compassionate honesty]]

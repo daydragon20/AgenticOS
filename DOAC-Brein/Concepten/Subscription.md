@@ -23,4 +23,4 @@ afleveringen: 2
 - **Abonnementen opruimen**: Open Apple Instellingen, tik op je naam, Abonnementen → Zet alles uit wat je niet gebruikt → Zet nieuwe proefabonnementen meteen uit → Stort het bespaarde bedrag in beleggingen — [[0550 - Early Retirement Expert A House Vs Stocks, Here's The Truth!]] `1:09:59`
 
 ## Verwant
-[[Meaning]], [[Consistency]], [[Gamification]], [[Friction]], [[Long-term thinking]], [[Leadership]], [[Competition]], [[Fulfillment]], [[Remote work]], [[Burnout]], [[Hybrid work]], [[Product-market fit]], [[Work-life balance]], [[Storytelling]], [[Relationships]]
+[[Gamification]], [[Storytelling]], [[Layoff]], [[Work-life balance]], [[Relationships]], [[Community]], [[Product-market fit]], [[Competition]], [[Identity]], [[Silicon Valley exit]], [[Friction]], [[Entrepreneurship]], [[Consistency]], [[Long-term thinking]], [[Burnout]]

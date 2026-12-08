@@ -18,4 +18,4 @@ afleveringen: 1
 - Lezen op papier en aandacht worden ook bedreigd doordat 57% van de Amerikanen nooit een boek leest; dat is deels symptoom en deels oorzaak van dalende aandacht. — [[0114 - How To Fix Your Focus & Stop Procrastinating Johann Hari]] `54:22`
 
 ## Verwant
-[[Screen inferiority]], [[Task switching]], [[Business model]], [[Negativity bias]], [[Anger]], [[Surveillance capitalism]], [[Collective action]], [[Reading]], [[Flow state]], [[Mindfulness]], [[Attention economy]], [[Nutrition]], [[Social media]], [[Algorithm]], [[Local sleep]]
+[[Attention economy]], [[Precommitment]], [[Four-day work week]], [[Creativity]], [[Play]], [[Exercise]], [[Mindfulness]], [[Local sleep]], [[Flow state]], [[Surveillance capitalism]], [[Attention]], [[Negativity bias]], [[Anger]], [[Reading]], [[Nutrition]]

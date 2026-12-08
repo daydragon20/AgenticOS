@@ -15,4 +15,4 @@ afleveringen: 1
 - Franzese werd made op Halloween 1975 met een ceremonie met een bloedeed en een brandend heiligenbeeld; hij was niet bang maar opgetogen. — [[0377 - Former Mafia Boss I Was Running The Biggest Scam In The World! $1.4 Milli]] `52:07`
 
 ## Verwant
-[[Compartmentalization]], [[Delegation]], [[Wealth recovery]], [[Tax fraud]], [[Trust]], [[Respect]], [[Cash flow]], [[Work-life balance]], [[Marriage]], [[Punctuality]], [[Faith]], [[Active listening]], [[Trauma]], [[Racketeering]], [[Solitary confinement]]
+[[Active listening]], [[Solitary confinement]], [[Forgiveness]], [[Sit-down]], [[Compartmentalization]], [[Marriage]], [[Racketeering]], [[Personal responsibility]], [[Work-life balance]], [[Identity]], [[Organized crime]], [[Cash flow]], [[Faith]], [[Prison survival]], [[Trauma]]

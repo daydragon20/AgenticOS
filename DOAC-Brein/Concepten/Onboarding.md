@@ -19,4 +19,4 @@ afleveringen: 1
 - **Eerste honderd dagen in een nieuwe leiderspositie**: Voer in de eerste maanden een gesprek met iedere medewerker. → Raadpleeg mentoren over wat je moet doen. → Leer de sector kennen als je er nieuw in bent. → Neem geen overhaaste beslissingen; maak daarna een proper plan. — [[0068 - How To Chase Your Dreams Without Fear Holding You Back with Fran Millar]] `1:09:26`
 
 ## Verwant
-[[Marginal gains]], [[Chimp model]], [[Social connection]], [[Milgram experiment]], [[Compassionate ruthlessness]], [[Work-life balance]], [[Foreboding joy]], [[Gender bias]], [[Team culture]], [[Comfort zone]], [[Authenticity]], [[Compassionate honesty]], [[Emotional regulation]], [[Anxiety]], [[Identity]]
+[[Emotional regulation]], [[Winning behaviours]], [[Retail]], [[Work-life balance]], [[Career change]], [[Compassionate ruthlessness]], [[Compassionate honesty]], [[Mortality]], [[Social connection]], [[Team culture]], [[Identity]], [[Disagree and commit]], [[Radical candor]], [[Self-trust]], [[Anxiety]]

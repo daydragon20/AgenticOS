@@ -20,4 +20,4 @@ afleveringen: 1
 - **Dana White-aanpak (10 weken)**: Voer een strikt keto reset-dieet uit volgens een vaste boodschappenlijst; alleen water en supplementen daarnaast. → Balanceer hormonen en controleer glycemische index. → Gebruik aminozuren om homocysteïne te verlagen en insulineresistentie en triglyceriden aan te pakken. → Voeg het superhuman protocol toe: PEMF-mat, zuurstoftraining, roodlichtbed, dagelijks, zeven dagen per week. — [[0225 - The Man Who Predicts How Long You Have Left To Live (To The Nearest Month]] `1:07:42`
 
 ## Verwant
-[[Catecholamine]], [[Methylfolate]], [[Homocysteine]], [[Methylation]], [[Insulin resistance]], [[MTHFR]], [[Modifiable risk factor]], [[Hypoxia]], [[Grounding]], [[Mortality science]], [[Fasting]], [[Emotional regulation]], [[Triglycerides]], [[Comfort]], [[ADHD]]
+[[Emotional regulation]], [[Vitamin B12]], [[COMT]], [[Modifiable risk factor]], [[Breathwork]], [[Cold exposure]], [[Catecholamine]], [[Grounding]], [[ADHD]], [[Oxygen therapy]], [[Mortality science]], [[Cortisol]], [[Homocysteine]], [[Fasting]], [[Serotonin]]

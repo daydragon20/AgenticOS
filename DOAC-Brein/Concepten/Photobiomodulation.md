@@ -25,4 +25,4 @@ afleveringen: 2
 - Het netvlies heeft de meeste mitochondria van het lichaam; drie minuten 670 nm licht 's ochtends verbeterde het zicht. — [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]] `1:05:16`
 
 ## Verwant
-[[Mitochondria]], [[Sleep]], [[Circadian rhythm]], [[Longevity]], [[Sodium]], [[Catecholamine]], [[Habit]], [[Glycemic profile]], [[Omega-3]], [[SHBG]], [[Toxins]], [[Homocysteine]], [[Loneliness]], [[Inflammation]], [[Testosterone]]
+[[Mitochondria]], [[Sleep]], [[Circadian rhythm]], [[Longevity]], [[Hydrogen water]], [[Hypertension]], [[Vitamin B12]], [[Arthritis]], [[Breathwork]], [[Catecholamine]], [[Supplements]], [[Grounding]], [[ADHD]], [[Habit]], [[Loneliness]]

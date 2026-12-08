@@ -26,4 +26,4 @@ afleveringen: 1
 - **Hemisferen schakelen met een bril (door Taylor getoond)**: Zet de bril op en wacht 20-30 seconden. → Klap één kant (rechter) omhoog zodat licht lateraal binnenkomt; wacht 20 seconden en voel wat er in je lichaam gebeurt. → Klap de andere kant omhoog en vergelijk (rechter kant voelde ontspannend, linker kant gefocust). — [[0526 - No.1 Brain Scientist Your Brain Is Lying To You! Here's How I Discovered]] `59:06`
 
 ## Verwant
-[[Hippocampus]], [[Ruminatie]], [[Stress]], [[Beweging & sport]], [[Whole brain living]], [[Speelsheid]], [[Four characters]], [[Emotie]], [[Mindfulness]], [[Trauma]], [[Amygdala]], [[Neuroplasticity]], [[Hemorragische beroerte]], [[Gedachten-emotie-lichaam loop]], [[Right brain]]
+[[Emotional regulation]], [[Voeding]], [[Gedachten-emotie-lichaam loop]], [[Beweging & sport]], [[Speelsheid]], [[Right brain]], [[Hydratie]], [[Mindfulness]], [[Neuroplasticity]], [[Self-soothing]], [[Four characters]], [[Meditation]], [[Emotie]], [[Verslaving]], [[Gratitude]]

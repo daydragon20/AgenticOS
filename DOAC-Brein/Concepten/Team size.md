@@ -17,4 +17,4 @@ afleveringen: 1
 - Rond 100 mensen is een goede teamgrootte: boven die grens gaat onderlinge band verloren, dus splits in twee teams die van elkaar houden maar aan aparte doelen werken (economies of engagement). ⚠️ — [[0067 - The Secret To Loving Your Work with Bruce Daisley]] `37:15`
 
 ## Verwant
-[[Employee engagement]], [[Career]], [[Loneliness]], [[Social connection]], [[Remote work]], [[Burnout]], [[Childhood trauma]], [[Autonomy]], [[Regulation]], [[Corporate culture]], [[Ego depletion]], [[Content moderation]], [[Collective effervescence]], [[Default mode network]], [[Meaning and purpose]]
+[[Content moderation]], [[Resilience]], [[Employee engagement]], [[Childhood trauma]], [[Loneliness]], [[Regulation]], [[Creativity]], [[Social connection]], [[Career]], [[Meaning and purpose]], [[Burnout]], [[Affect]], [[Default mode network]], [[Happiness]], [[Ego depletion]]

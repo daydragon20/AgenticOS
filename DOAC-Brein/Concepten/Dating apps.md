@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 11
+afleveringen: 12
 ---
 # Dating apps
 
-*Komt voor in 11 aflevering(en).*
+*Komt voor in 12 aflevering(en).*
 
 ## Hoe gasten het zien
 - Leveren oneindig veel opties maar weinig duurzame relaties; vrouwen krijgen er meer keuzecontrole. — [[0187 - World’s No.1 Matchmaker How To FIND And KEEP Real Love! Paul Brunson]]
@@ -17,6 +17,7 @@ afleveringen: 11
 - Een gereedschap dat een strategie en massale actie vraagt; casual gebruik leidt tot frustratie. — [[0379 - The Dating Doctor Start Dating Like It's Your Job!, Dating Apps Are Impac]]
 - Ongeveer 20% van de mannen krijgt 80% van de swipes; vrouwen krijgen veel swipes, maar niet van wie ze willen. — [[0440 - Behavioural Psychologist We're Not Having Enough Sex! Fat Makes You Attra]]
 - Een hulpmiddel dat je cirkel verbreedt, maar geen vervanging mag zijn voor echte ontmoetingen; semi-anonimiteit leidt tot ghosting en onbeleefdheid. — [[0482 - The Sex Expert (Esther Perel) The Relationship Crisis No One Talks About]]
+- Volgens Machin 'introductie-apps' die weinig sensorische informatie geven en snelle oordelen uitlokken. — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]]
 
 ## Advies
 - **Beperk je keuzes bij het daten en geef de gekozen persoon waarde.** — Te veel opties verminderen tevredenheid. — [[0187 - World’s No.1 Matchmaker How To FIND And KEEP Real Love! Paul Brunson]] `1:29:41`
@@ -31,6 +32,7 @@ afleveringen: 11
 - **Zoek echte ontmoetingen buiten de app.** — Je creëert situaties; apps verbreden je cirkel maar mogen niet het enige kanaal zijn. — [[0482 - The Sex Expert (Esther Perel) The Relationship Crisis No One Talks About]] `04:09`
 - **Schrijf een bericht met nieuwsgierigheid en energie.** — Het toont dat je een persoon met leven en interesse bent; flirten en interesse tonen trekken aan. — [[0482 - The Sex Expert (Esther Perel) The Relationship Crisis No One Talks About]] `12:01`
 - **Probeer iets anders als het swipen niet werkt.** — Vijf jaar swipen zonder resultaat wijst op rigiditeit; zoek een andere parkeerplek. — [[0482 - The Sex Expert (Esther Perel) The Relationship Crisis No One Talks About]] `08:57`
+- **Gebruik datingapps als introductie en ontmoet snel in het echt.** — Apps geven weinig sensorische informatie en maken je kieskeurig op irrelevante zaken. — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `28:54`
 
 ## Inzichten
 - Datingapps investeren enorm in matchingalgoritmen, maar minder dan 2 procent van de gebruikers eindigt in een relatie of huwelijk die 10 jaar standhoudt; dat bewijst dat algoritmen compatibiliteit niet kraken. ⚠️ — [[0187 - World’s No.1 Matchmaker How To FIND And KEEP Real Love! Paul Brunson]] `1:12:01`
@@ -71,9 +73,11 @@ afleveringen: 11
 - Wie alleen op een datingapp vertrouwt, raakt in een lus: uitgeput swipen, antwoorden met minimale moeite, geen matches, frustratie, pauze en dan weer terug naar de app, in plaats van echte ontmoetingen te zoeken. — [[0482 - The Sex Expert (Esther Perel) The Relationship Crisis No One Talks About]] `05:15`
 - De oorspronkelijke app was juist bedoeld om afwijzing te vermijden, maar afwijzing is een belangrijk onderdeel van relaties; leren leven met mensen die nee zeggen is essentieel. — [[0482 - The Sex Expert (Esther Perel) The Relationship Crisis No One Talks About]] `06:50`
 - De ellende van apps komt niet door het niet vinden van iemand, maar door de behandeling door semi-anonimiteit: ghosting en onbeleefdheid, waardoor mensen bitter en onzeker worden. — [[0482 - The Sex Expert (Esther Perel) The Relationship Crisis No One Talks About]] `10:30`
+- De 'ick' is een recente, door sociale media aangejaagde trend. Online dating geeft weinig sensorische informatie, waardoor mensen obsessief focussen op irrelevante details zoals dozen op een kast. Datingapps zijn 'introductie-apps' en geen echte dates. — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `28:24`
+- Wie op 100 dates per jaar niemand vindt, heeft last van lage kosten per date, het ontbreken van een natuurlijke voorfilter (die het brein in een ruimte wel doet) en het paradox of choice. Investering verhoogt waardering: wat je meer kost, waardeer je meer. — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `29:56`
 
 ## Protocollen
 - **Date als je baan**: Beslis wat je wilt (relatie versus casual) en waar de trechter breekt → Maak voldoende aanbod: profielen, afspraken, ontmoetingen in het echt → Behandel resultaten als experimenten (A/B-testen) → Oefen sociale en coachingvaardigheden → Houd de periode kort (drie tot vier maanden) om afwijzing en inertie te beperken — [[0379 - The Dating Doctor Start Dating Like It's Your Job!, Dating Apps Are Impac]] `1:47:26`
 
 ## Verwant
-[[Loneliness]], [[Marriage]], [[Pornography]], [[Communication]], [[Vulnerability]], [[Attachment style]], [[Conflict resolution]], [[Therapy]], [[Alcohol]], [[Status]], [[Authenticity]], [[Habit formation]], [[Hypergamy]], [[Fertility rate]], [[Monogamy]]
+[[Loneliness]], [[Marriage]], [[Pornography]], [[Communication]], [[Attachment style]], [[Conflict resolution]], [[Vulnerability]], [[Monogamy]], [[Paradox of choice]], [[Relationships]], [[Social connection]], [[Alcohol]], [[Parenting]], [[Therapy]], [[Oxytocin]]

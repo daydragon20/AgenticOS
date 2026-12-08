@@ -24,4 +24,4 @@ afleveringen: 3
 - **Leerlingschap volgens Mastery (drie stappen)**: Diepe observatie: wees naar buiten gericht, leer de codes, vaardigheden, de te volgen en te mijden mensen → Vaardigheden opbouwen door veel te doen → Leren door doen: zoek moeilijke, verantwoordelijke taken en herhaal → Kies de baan met de meeste leermogelijkheden boven het hoogste salaris — [[0232 - Robert Greene How To Seduce Anyone, Build Confidence & Become Powerful]] `1:21:19`
 
 ## Verwant
-[[Authenticity]], [[Confidence]], [[Dyslexia]], [[Happiness]], [[Depression]], [[Failure]], [[Hiring]], [[Charisma]], [[Resilience]], [[Creativity]], [[Jealousy]], [[Fear of failure]], [[Independence]], [[Loss of control]], [[Education system]]
+[[Confidence]], [[Dyslexia]], [[Authenticity]], [[Happiness]], [[Failure]], [[Hiring]], [[Depression]], [[Resilience]], [[Creativity]], [[Charisma]], [[Regret]], [[Nature therapy]], [[Growth mindset]], [[Relationships]], [[Endurance]]

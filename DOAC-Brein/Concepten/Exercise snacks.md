@@ -28,4 +28,4 @@ afleveringen: 2
 - **Dagelijkse peak-span-bewegingsroutine**: Doe minimaal 10 minuten per dag krachtige beweging (≥70% max hartslag), eventueel opgeknipt → Voeg 5 uur per week aerobe training met HIIT toe voor hart en VO2 max → Train met weerstand (deadlifts, rows) voor spier en bot → Onderbreek zitten elk uur met een minuut squats of jumping jacks — [[0567 - Are You Aging Faster Than You Think The Peak Span Test You've Never Heard]] `2:18:24`
 
 ## Verwant
-[[Cognitive reserve]], [[Sedentary behavior]], [[Sleep]], [[Hippocampus]], [[Mediterranean diet]], [[Air pollution]], [[Physical activity]], [[Social connection]], [[Myokines]], [[Neurogenesis]], [[Endocannabinoid system]], [[Alzheimer's disease]], [[Alcohol]], [[Cognitively challenging exercise]], [[Habit formation]]
+[[Sedentary behavior]], [[Cognitive reserve]], [[Sleep]], [[Physical activity]], [[Myokines]], [[Endocannabinoid system]], [[Cognitively challenging exercise]], [[BDNF]], [[Social connection]], [[Air pollution]], [[Alzheimer's disease]], [[Mediterranean diet]], [[Brain training]], [[Green exercise]], [[Habit formation]]

@@ -17,4 +17,4 @@ afleveringen: 1
 - Bij nieuwe technologie wil hij als een spons in het gesprek aanwezig zijn om te leren zonder alles te hoeven weten. — [[0083 - Liam Payne Opens Up About His Darkest Moments, Failed Relationships & Ent]] `37:17`
 
 ## Verwant
-[[Parenting]], [[Meditation]], [[Investing]], [[Money]], [[Cryptocurrency]], [[Role models]], [[Loneliness]], [[Gym]], [[Small wins]], [[Purpose]], [[Burnout]], [[Relationships]], [[Fame]], [[Self-respect]], [[Sobriety]]
+[[Gym]], [[Role model]], [[Investing]], [[Relationships]], [[Loneliness]], [[Routine]], [[Creativity]], [[Self-respect]], [[Fame]], [[Cryptocurrency]], [[Meditation]], [[Mental health]], [[Burnout]], [[Intrinsic motivation]], [[Social media]]

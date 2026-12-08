@@ -16,4 +16,4 @@ afleveringen: 1
 - Dankzij een eerdere financieringsronde kon elke oprichter voor 10 miljoen aandelen verkopen; zo hadden ze genoeg om voor groei te gaan in plaats van binnen te halen. Zakelijk: niet zwart-wit denken, er zijn creatieve constructies om wat geld veilig te stellen en toch voor de hoofdprijs te gaan. — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]] `1:10:14`
 
 ## Verwant
-[[Parenting]], [[Product design]], [[Career]], [[Platform strategy]], [[Public company]], [[Iteration]], [[Leadership]], [[Self-awareness]], [[Innovation]], [[Competition]], [[Hierarchy]], [[Imposter syndrome]], [[Remote work]], [[Product-market fit]], [[T-shaped leadership]]
+[[Content moderation]], [[Public company]], [[Hiring]], [[Psychological safety]], [[Creativity]], [[Platform strategy]], [[Iteration]], [[Product-market fit]], [[Competition]], [[Career]], [[Rapid prototyping]], [[Artificial intelligence]], [[Imposter syndrome]], [[Radical candor]], [[Feedback]]

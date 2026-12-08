@@ -14,4 +14,4 @@ afleveringen: 1
 - Het geluk of de houding van Sisyphus is mogelijk volgens Dr. K, bijvoorbeeld via radicale acceptatie en DGT; Alex vindt een conclusie als 'stel je Sisyphus gelukkig voor' filosofisch onbevredigend, hoewel hij erkent dat het kan. — [[0515 - Atheist vs Christian vs Spiritual Thinker The Paperclip Problem That Expo]] `1:22:00`
 
 ## Verwant
-[[Genetic fallacy]], [[The Fall]], [[Prayer]], [[Problem of suffering]], [[Psychedelics]], [[Meditation]], [[Naturalism]], [[Active vs passive challenges]], [[Panpsychism]], [[Purpose]], [[Meaning-making]], [[Gnosis]], [[Alexithymia]], [[Meaning in life]], [[Death denial]]
+[[Social media algorithm]], [[Panpsychism]], [[Karma]], [[Logotherapy]], [[Gnosis]], [[Meaning in life]], [[Meditation]], [[Nihilism]], [[Acceptance]], [[Naturalism]], [[Moral intuition]], [[Prayer]], [[Meaning-making]], [[Consciousness]], [[Self-determination theory]]

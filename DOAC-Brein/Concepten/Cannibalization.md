@@ -16,4 +16,4 @@ afleveringen: 1
 - Jobs was ook rusteloos: na de computer wilde hij duizend liedjes in je zak, en liet hij de iPhone zijn eigen iPod kannibaliseren om niet opgegeten te worden. — [[0303 - The Man Who Followed Elon Musk Everywhere Elon's Dad Abused Him, His Tran]] `1:15:01`
 
 ## Verwant
-[[Parenting]], [[Accountability]], [[Childhood]], [[Career]], [[Attention to detail]], [[Relationship patterns]], [[Delegation]], [[Disruption]], [[Mission]], [[Autism spectrum]], [[Iteration]], [[Reality distortion field]], [[Leadership]], [[Curiosity]], [[Loneliness]]
+[[Storytelling]], [[Cost reduction]], [[Hiring]], [[Relationship patterns]], [[Reputation]], [[Psychological safety]], [[Reality distortion field]], [[Work-life balance]], [[Mission]], [[Deadline]], [[Culture]], [[Loneliness]], [[First principles thinking]], [[Iteration]], [[Disruption]]

@@ -32,4 +32,4 @@ afleveringen: 5
 - Zijn eigen herstel: na een ongeluk in 1986 (zes gebroken wervels) weigerde hij Harrington-staafoperatie, 6,5 week donkere nacht om gedachten te sturen, en voelde toen zijn ledematen terugkeren. ⚠️ — [[0272 - Doctor Joe Dispenza Your Thoughts Are Making You Sick! You MUST Do This B]] `1:33:25`
 
 ## Verwant
-[[Parenting]], [[Trust]], [[Leadership]], [[Vulnerability]], [[Resilience]], [[Strengths]], [[Mindfulness]], [[Meditation]], [[Relationships]], [[Trauma]], [[Empathy]], [[Epigenetics]], [[Addiction]], [[Communication]], [[Limiting belief]]
+[[Parenting]], [[Resilience]], [[Vulnerability]], [[Strengths]], [[Trust]], [[Leadership]], [[Mindfulness]], [[Relationships]], [[Spirituality]], [[Meditation]], [[Epigenetics]], [[Trauma]], [[Communication]], [[Empathy]], [[Addiction]]

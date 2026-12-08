@@ -17,4 +17,4 @@ afleveringen: 1
 - Als hij zijn 18-jarige zelf iets kon zeggen: 'ik ben trots op je en ik hou van je'. Eén keer horen helpt niet, maar voortdurend bevestigd worden kan een mens veranderen; hij zocht zijn leven lang de goedkeuring van zijn moeder. — [[0458 - Corrupt Police Officer I Arrested Drug Dealers, Then Sold Their Drugs! Th]] `1:24:21`
 
 ## Verwant
-[[Moral disengagement]], [[Motivation]], [[Honesty]], [[Optimism bias]], [[Prison]], [[Corruption]], [[Police]], [[Authenticity]], [[Blue wall of silence]], [[Institutionalization]], [[Reintegration]], [[Incentives]], [[Addiction]], [[Guilt]], [[Cognitive dissonance]]
+[[Motivation]], [[Cognitive dissonance]], [[Reintegration]], [[Moral disengagement]], [[Blue wall of silence]], [[Honesty]], [[Consequences]], [[Social conformity]], [[Police]], [[Stress & anxiety]], [[Authenticity]], [[Guilt]], [[Corruption]], [[Incentives]], [[Optimism bias]]

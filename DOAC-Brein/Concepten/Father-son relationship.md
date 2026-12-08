@@ -22,4 +22,4 @@ afleveringen: 1
 - De scepsis van zijn vader werkte als een chip op de schouder en dreef hem om hem te bewijzen dat hij ongelijk had; hij vraagt zich af of dat bluf was om hem harder te laten werken. — [[0468 - Chris Eubank Jr I Was Paid $ For The Fight! The Night Before, My Dad Fina]] `1:40:40`
 
 ## Verwant
-[[Hunger]], [[Meaning]], [[Independence]], [[Mental toughness]], [[Motivation]], [[Mortality awareness]], [[Weight cutting]], [[Estrangement]], [[Pain tolerance]], [[Rematch]], [[Public conflict]], [[Fatherhood]], [[Dehydration]], [[Negotiation]], [[Forgiveness]]
+[[Hunger]], [[Motivation]], [[Pain tolerance]], [[Forgiveness]], [[Fatherhood]], [[Rehydration clause]], [[Public conflict]], [[Dehydration]], [[Mental toughness]], [[Estrangement]], [[Mortality awareness]], [[Gratitude]], [[Doping]], [[Rematch]], [[Independence]]

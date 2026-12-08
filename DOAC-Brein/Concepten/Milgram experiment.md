@@ -15,4 +15,4 @@ afleveringen: 2
 - In het Milgram-experiment gingen veel meer mensen door dan voorspeld; hij benadrukt dat novelty en eerdere kleine toezeggingen een rol speelden, niet alleen autoriteit. ⚠️ — [[0421 - The Leading Body Language & Behaviour Expert Manipulation Tricks The Mili]] `15:01`
 
 ## Verwant
-[[Identity]], [[Marginal gains]], [[Chimp model]], [[Social connection]], [[Onboarding]], [[Compassionate ruthlessness]], [[Work-life balance]], [[Foreboding joy]], [[Gender bias]], [[Team culture]], [[Comfort zone]], [[Authenticity]], [[Compassionate honesty]], [[Emotional regulation]], [[Anxiety]]
+[[Identity]], [[Emotional regulation]], [[Winning behaviours]], [[Retail]], [[Work-life balance]], [[Career change]], [[Compassionate ruthlessness]], [[Compassionate honesty]], [[Mortality]], [[Social connection]], [[Team culture]], [[Disagree and commit]], [[Radical candor]], [[Self-trust]], [[Anxiety]]

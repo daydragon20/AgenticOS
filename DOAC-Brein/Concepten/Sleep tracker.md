@@ -21,4 +21,4 @@ afleveringen: 2
 - Slaaptrackers meten geen hersengolven en gebruiken een proxy (hartslag); ze zijn niet nauwkeurig voor slaapfasen. Oplettend zijn voor grote afwijkingen, niet voor losse cijfers. Breus ziet de Aura Ring als het beste; Steven noemt dat Whoop hem alcoholeffecten liet zien. — [[0553 - Human Sleep Expert Don't Pee In The Middle Of The Night & Why Night Time]] `01:47:27`
 
 ## Verwant
-[[Melatonin]], [[Cognitive behavioral therapy for insomnia]], [[Sleep apnea]], [[Sleep hygiene]], [[Chronotype]], [[Insomnia]], [[Glymphatic system]], [[Alcohol]], [[Magnesium]], [[Circadian rhythm]], [[Sleep deprivation]], [[REM sleep]], [[Weight gain]], [[Restless legs syndrome]], [[Insulin resistance]]
+[[Sleep hygiene]], [[Chronotype]], [[Melatonin]], [[Magnesium]], [[Insomnia]], [[Sleep deprivation]], [[Circadian rhythm]], [[Cognitive behavioral therapy for insomnia]], [[Glymphatic system]], [[Sleep apnea]], [[Alcohol]], [[Weight gain]], [[Narcolepsy]], [[Smell]], [[Restless legs syndrome]]

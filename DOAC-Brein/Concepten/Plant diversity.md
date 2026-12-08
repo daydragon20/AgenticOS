@@ -50,4 +50,4 @@ afleveringen: 4
 - **Acht regels voor darmgezondheid (Spector)**: Eet bewust → Eet 30 planten per week → Eet drie porties gefermenteerd voedsel per dag → Pivot je eiwit naar bonen, peulvruchten, paddenstoelen en volle granen → Denk kwaliteit, niet calorieën → Vermijd ultrabewerkt voedsel met hoog risico → Eet veel kleuren en bittere planten (polyfenolen) → Geef je darm rust: 12-14 uur nachtelijk vasten, eetvenster ongeveer 10 uur — [[0549 - The Microbiome Doctor Doctors Were Wrong! The 3 Foods You Should Eat For]] `24:58`
 
 ## Verwant
-[[Gut microbiome]], [[Fermented food]], [[Ultra-processed food]], [[Gut-brain axis]], [[Fiber]], [[Calorie counting]], [[Probiotics]], [[Personalized nutrition]], [[Artificial sweetener]], [[Polyphenols]], [[Coffee]], [[Ketogenic diet]], [[Depression]], [[Circadian rhythm]], [[Probiotic]]
+[[Fermented food]], [[Ultra-processed food]], [[Probiotic]], [[Gut microbiome]], [[Gut-brain axis]], [[Fiber]], [[Time-restricted eating]], [[Calorie counting]], [[Coffee]], [[Personalized nutrition]], [[Artificial sweetener]], [[Polyphenols]], [[Circadian rhythm]], [[Ketogenic diet]], [[Depression]]

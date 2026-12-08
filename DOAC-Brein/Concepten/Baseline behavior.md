@@ -18,4 +18,4 @@ afleveringen: 1
 - Patroonherkenning bij een persoon (bijvoorbeeld Stevens gasten die armen kruisen bij een moeilijke vraag) geeft je een signaal dat er emotie zit; benader dat met een vraag over het gevoel in plaats van 'waarom kruis je je armen?'. — [[0533 - Secret Service Agent Never Label Someone A Narcissist! This Habit Makes P]] `29:37`
 
 ## Verwant
-[[Cognitive inhibition]], [[Multiple goals theory]], [[Theory of mind]], [[Trust]], [[Leadership]], [[Rapport]], [[Halo effect]], [[Gaslighting]], [[Dignity culture]], [[Emotional regulation]], [[Active listening]], [[Decision making]], [[Empathy accuracy]], [[Self-congruence]], [[Influence]]
+[[Active listening]], [[Emotional regulation]], [[Dignity culture]], [[Multiple goals theory]], [[Gaslighting]], [[Hindsight bias]], [[Nonverbal communication]], [[Ambiguity]], [[Cognitive load]], [[Cognitive inhibition]], [[Self-congruence]], [[Halo effect]], [[Self-trust]], [[Decision making]], [[Rapport]]

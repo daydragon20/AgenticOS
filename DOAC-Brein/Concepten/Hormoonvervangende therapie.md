@@ -19,4 +19,4 @@ afleveringen: 1
 - 5-alfa-reductaseremmers tegen haaruitval (finasteride, dutasteride) werken, maar een klein aantal mannen krijgt seksuele bijwerkingen die mogelijk blijven na stoppen. ⚠️ — [[0266 - The LIFE-EXTENSION Doctor The ONE thing that's increasing your chance of]] `1:57:52`
 
 ## Verwant
-[[Compound interest]], [[Zone 2 training]], [[Beweging & sport]], [[Healthspan]], [[Rucking]], [[Atherosclerosis]], [[ApoB]], [[Insulin resistance]], [[Muscle mass]], [[Eiwit]], [[Cardiorespiratory fitness]], [[VO2 max]], [[Eulogy virtues]], [[Muscle strength]], [[Calorierestrictie]]
+[[Slaap]], [[Medicine 3.0]], [[Voeding]], [[Healthspan]], [[VO2 max]], [[Cardiorespiratory fitness]], [[Lipoprotein(a)]], [[ApoB]], [[Beweging & sport]], [[Eiwit]], [[Comfort crisis]], [[Maladaptive behavior]], [[Compound interest]], [[Intermittent fasting]], [[Fast death vs slow death]]

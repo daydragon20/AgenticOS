@@ -13,4 +13,4 @@ afleveringen: 1
 - Sport telt wel mee bij afvallen maar minder dan toestellen suggereren; het lichaam kan het dagverbruik verlagen (adaptieve thermogenese), vooral als je al lean bent. Je kunt volledig via voeding afvallen, maar wie tijdens het afvallen blijft sporten houdt het vet er beter af op weken-tot-jaren. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `1:51:03`
 
 ## Verwant
-[[Omega-3]], [[Melatonin]], [[Stress]], [[Saturated fat]], [[Calorie counting]], [[Creatine]], [[SAID principle]], [[Muscle power]], [[Inflammation]], [[Coronary artery disease]], [[Sleep apnea]], [[Sleep resilience]], [[Mitochondria]], [[Goal setting]], [[Vitamin D]]
+[[Sleep resilience]], [[Supplements]], [[Light exposure]], [[Energy management]], [[Muscle power]], [[Coronary artery disease]], [[Exercise]], [[Fiber]], [[Calorie counting]], [[Vitamin D]], [[Mitochondria]], [[Melatonin]], [[Omega-3]], [[Creatine]], [[Aging]]

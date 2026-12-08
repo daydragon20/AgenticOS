@@ -29,4 +29,4 @@ afleveringen: 3
 - Seksuele problemen zijn altijd een koppelkwestie. Volgens Rosemary Basson is de vrouwelijke respons circulair: emotionele verbinding gaat vooraf aan ontvankelijkheid, terwijl mannen vaak seks nodig hebben om zich verbonden te voelen. Dat verklaart waarom dingen als de afwasmachine uitruimen invloed hebben. — [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]] `1:45:48`
 
 ## Verwant
-[[Relationships]], [[Trauma]], [[Attachment style]], [[Career]], [[Location strategy]], [[Mystery shopping]], [[Leadership]], [[Long-term thinking]], [[Firing]], [[Self-awareness]], [[Divorce]], [[Vulnerability]], [[Word of mouth]], [[Incentive compensation]], [[Shadow self]]
+[[Relationships]], [[Trauma]], [[Attachment style]], [[Operational leadership]], [[Word of mouth]], [[Hiring]], [[Technology in service]], [[Marketing]], [[Divorce]], [[Habit]], [[Firing]], [[Freshness]], [[Mystery shopping]], [[Career]], [[Long-term thinking]]

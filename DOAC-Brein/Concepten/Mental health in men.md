@@ -13,4 +13,4 @@ afleveringen: 1
 - Hij omschrijft dat zijn kinderen hem 'gered hebben'; hij weet niet waar hij mentaal naartoe ging. — [[0314 - Thierry Henry (EXCLUSIVE) I Cried Every Single Day, Dealing With Depressi]] `1:21:35`
 
 ## Verwant
-[[Parenting]], [[Leadership]], [[Self-awareness]], [[Vulnerability]], [[Attachment]], [[Emotional suppression]], [[Work-life balance]], [[Elite sport academy]], [[Empathy]], [[Therapy]], [[People pleasing]], [[Identity loss after sport]], [[Perfectionism]], [[Habit formation]], [[Masculinity]]
+[[Attachment]], [[Regret]], [[Emotional suppression]], [[Work-life balance]], [[Masculinity]], [[Familiarity bias]], [[Identity loss after sport]], [[Inner child]], [[Self-awareness]], [[Immigrant family pressure]], [[Vulnerability]], [[Parenting]], [[Elite sport academy]], [[Legacy]], [[Perfectionism]]

@@ -30,4 +30,4 @@ afleveringen: 7
 - Eerlijk en transparant zijn verlaagt je cognitieve belasting en bouwt geloofwaardigheid; invloed volgt uit hoe de ander jou voelt, niet uit technieken. O'Neal loopt niet rond om te beïnvloeden; hij is transparant en laat inspiratie het werk doen. — [[0533 - Secret Service Agent Never Label Someone A Narcissist! This Habit Makes P]] `47:42`
 
 ## Verwant
-[[Leadership]], [[Motivation]], [[Anxiety]], [[Trauma]], [[Parenting]], [[Depression]], [[Resilience]], [[Fear]], [[Marketing]], [[Entrepreneurship]], [[Geopolitics]], [[Sales]], [[Conflict]], [[Authenticity]], [[Hedonic adaptation]]
+[[Leadership]], [[Motivation]], [[Anxiety]], [[Parenting]], [[Resilience]], [[Trauma]], [[Depression]], [[Fear]], [[Marketing]], [[Entrepreneurship]], [[Geopolitics]], [[Sales]], [[Learning]], [[Conflict]], [[Boundaries]]

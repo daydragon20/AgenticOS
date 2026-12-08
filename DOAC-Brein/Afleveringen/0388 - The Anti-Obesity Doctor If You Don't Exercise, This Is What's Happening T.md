@@ -21,7 +21,7 @@ concepten:
   - "[[Glucose]]"
   - "[[Myokines]]"
   - "[[Myosteatosis]]"
-  - "[[GLP-1 agonists]]"
+  - "[[GLP-1 agonist]]"
   - "[[Ozempic]]"
   - "[[Testosterone]]"
   - "[[Hormone replacement therapy]]"
@@ -84,11 +84,11 @@ Lyon stelt dat het echte probleem niet obesitas maar te weinig en slechte skelet
 - Spier-lifespan: je wilt zo lang mogelijk kwalitatieve spier behouden; elke keer dat je de makkelijke weg kiest (lift, auto) is een volgende stap in voorspelbare achteruitgang. `58:13` — [[Muscle span]], [[Sedentary lifestyle]]
 - Voor afvallen eerst spiermassa en gedrag bekijken (emotioneel eten, slaap, alcohol) en dan recompositie met voeding en training; obsessie met lichaamsvet moet verschuiven naar gezonde skeletspier. `59:17` — [[Body composition]], [[Obesity]]
 - Lyon verwacht, op basis van nog niet gepubliceerde observatiedata van collega's, dat spier een rol heeft in eetlustregulatie via receptoren op spier. Nog niet gepubliceerd. `1:00:53` ⚠️ *betwist* — [[Skeletal muscle]]
-- GLP-1-medicijnen zijn er om te blijven en hebben een rol; opvallend is dat een medicijn tegen obesitas sociaal geaccepteerd is maar een anabool middel als testosteron voor meer spier schokkend wordt gevonden. `1:01:56` — [[GLP-1 agonists]], [[Testosterone]]
+- GLP-1-medicijnen zijn er om te blijven en hebben een rol; opvallend is dat een medicijn tegen obesitas sociaal geaccepteerd is maar een anabool middel als testosteron voor meer spier schokkend wordt gevonden. `1:01:56` — [[GLP-1 agonist]], [[Testosterone]]
 - Ozempic veroorzaakt volgens Lyon geen spierverlies; ze ziet geen direct mechanisme en eerder bewijs dat het spiergezondheid ondersteunt. Spierverlies komt door gebrek aan training en eiwit; er zijn maar twee manieren om spier te stimuleren: weerstandstraining en eiwit. Ze volgt dit in haar praktijk, zonder gepubliceerde bron. `1:04:33` ⚠️ *betwist* — [[Ozempic]], [[Protein]], [[Resistance training]]
-- Voor wie jarenlang tobt met gewicht, kunnen GLP-1-medicijnen mentale ruimte geven (minder drang tot eetbuien of drinken); Lyon denkt dat deze middelen samen met hormoonvervanging de toekomst van langleven zijn. `1:06:05` ⚠️ *betwist* — [[GLP-1 agonists]], [[Hormone replacement therapy]]
-- Na stoppen met GLP-1-medicijnen zou normale honger terugkomen, maar Lyon ziet in haar praktijk geen rebound bij intensieve leefstijlbegeleiding; ze stelt dat de 'kosten' het aanpakken van oude trauma's en coping zijn. `1:08:09` ⚠️ *betwist* — [[GLP-1 agonists]], [[Ozempic]]
-- Eiwit lijkt controversieel gemaakt door social media, maar is het fundament van elk goed voedingsplan; het verhoogt GLP-1, verzadigt en helpt bloedsuiker regelen. `1:09:44` — [[Protein]], [[GLP-1 agonists]]
+- Voor wie jarenlang tobt met gewicht, kunnen GLP-1-medicijnen mentale ruimte geven (minder drang tot eetbuien of drinken); Lyon denkt dat deze middelen samen met hormoonvervanging de toekomst van langleven zijn. `1:06:05` ⚠️ *betwist* — [[GLP-1 agonist]], [[Hormone replacement therapy]]
+- Na stoppen met GLP-1-medicijnen zou normale honger terugkomen, maar Lyon ziet in haar praktijk geen rebound bij intensieve leefstijlbegeleiding; ze stelt dat de 'kosten' het aanpakken van oude trauma's en coping zijn. `1:08:09` ⚠️ *betwist* — [[GLP-1 agonist]], [[Ozempic]]
+- Eiwit lijkt controversieel gemaakt door social media, maar is het fundament van elk goed voedingsplan; het verhoogt GLP-1, verzadigt en helpt bloedsuiker regelen. `1:09:44` — [[Protein]], [[GLP-1 agonist]]
 - De officiële eiwitaanbeveling (0,8 g per kg of 0,37 g per pound, bijvoorbeeld 45 g voor 115 lb) is een minimum om een tekort te voorkomen; ouderen hebben ongeveer het dubbele nodig door anabole resistentie van spier. `1:11:17` — [[Protein]], [[Anabolic resistance]]
 - Jongere mensen zijn zeer anabool; vanaf een bepaalde leeftijd wordt spier ongevoeliger voor voeding en training. `1:12:18` — [[Anabolic resistance]]
 - Lyon ziet klinisch steeds lagere testosteronwaarden bij jonge mannen; dat kan verklaren waarom sommigen moeilijk spier opbouwen. Training verhoogt vooral de androgeenreceptoren, niet het testosteron zelf. `1:13:21` ⚠️ *betwist* — [[Testosterone]], [[Anabolic resistance]]
@@ -123,7 +123,7 @@ Lyon stelt dat het echte probleem niet obesitas maar te weinig en slechte skelet
 - **Beschouw stress als meer dan vechten of vluchten en oefen moed.** — Het beperkt minder je fysiologie en je herstelt sneller. **Hoe:** Zoek de moedreactie (handelen) of tend and befriend (anderen helpen) bij stress. `20:07` — [[Stress]], [[Mindset]]
 - **Blijf neutraal na grote successen en celebreer niet elke winst.** — Voorkomt de dip die je gezondheidsplan ontspoort. **Hoe:** Gebruik intermitterende beloning, schakel intensiteit bewust aan en uit. *(voor: Type A-mensen en hoogpresteerders)* `09:54` — [[Dopamine]], [[Burnout]]
 - **Richt je op prestatie (kracht, vaardigheid) en niet op uiterlijk.** — Uiterlijke vergelijking is een spel dat je niet wint; prestaties blijven nuttig. **Hoe:** Kies markers zoals squat, deadlift, pull-up (minstens 10 push-ups), een mijl kunnen rennen. `37:22` — [[Mindset]], [[Skeletal muscle]]
-- **Zet GLP-1-medicijnen alleen in samen met training en voldoende eiwit en houd lichaamssamenstelling bij.** — Zo behoud je spier en voorkom je terugval na afbouw. **Hoe:** Dosering van eiwit en weerstandstraining; monitor spiermassa; combineer met leefstijl en traumawerk. *(voor: Wie na lange tijd worstelt met gewicht en eetbuien)* *(niet voor: Wie het niet nodig heeft (zoals Steven))* `1:05:34` — [[GLP-1 agonists]], [[Ozempic]]
+- **Zet GLP-1-medicijnen alleen in samen met training en voldoende eiwit en houd lichaamssamenstelling bij.** — Zo behoud je spier en voorkom je terugval na afbouw. **Hoe:** Dosering van eiwit en weerstandstraining; monitor spiermassa; combineer met leefstijl en traumawerk. *(voor: Wie na lange tijd worstelt met gewicht en eetbuien)* *(niet voor: Wie het niet nodig heeft (zoals Steven))* `1:05:34` — [[GLP-1 agonist]], [[Ozempic]]
 - **Controleer bij moeite met spieropbouw eerst calorieën, eiwit, slaap en voeding, en laat testosteron en blootstellingen (zware metalen) testen.** — Lage testosteron en slechte voeding verminderen anabole capaciteit. **Hoe:** Eet onbewerkt, slaap voldoende, vermijd recreatieve drugs en train. *(voor: Jonge mannen die moeilijk spier opbouwen)* `1:14:55` — [[Testosterone]], [[Anabolic resistance]]
 - **Begin met 100 g koolhydraten bij metabool ongezonde mensen en pas aan op activiteit.** — Koolhydraten worden verdiend door activiteit. **Hoe:** Titreer op of af naar activiteitsniveau. *(voor: Metabool ongezonde mensen)* `1:40:15` — [[Glucose]], [[Insulin resistance]]
 - **Betrek je kinderen bij je training en laat het zien in plaats van het te zeggen.** — Kinderen doen wat je doet, niet wat je zegt. **Hoe:** Neem ze mee naar de sportschool, geef ze kettlebells of jiu-jitsu, doe samen spelletjes. *(voor: Ouders)* `1:17:01` — [[Parenting]]
@@ -235,7 +235,7 @@ Lyon stelt dat het echte probleem niet obesitas maar te weinig en slechte skelet
 - Forever Strong: A New, Science-Based Strategy for Aging Well - Gabrielle Lyon
 
 ## Concepten
-[[Skeletal muscle]], [[Muscle-centric medicine]], [[Resistance training]], [[Hypertrophy]], [[Protein]], [[Anabolic resistance]], [[Sarcopenia]], [[Insulin resistance]], [[Glucose]], [[Myokines]], [[Myosteatosis]], [[GLP-1 agonists]], [[Ozempic]], [[Testosterone]], [[Hormone replacement therapy]], [[Longevity]], [[Muscle span]], [[Stress]], [[Mindset]], [[Self-worth]], [[Discipline]], [[Standards]], [[Fertility]], [[Alzheimer's disease]], [[Dopamine]], [[Burnout]], [[Sedentary lifestyle]], [[Obesity]], [[Body composition]]
+[[Skeletal muscle]], [[Muscle-centric medicine]], [[Resistance training]], [[Hypertrophy]], [[Protein]], [[Anabolic resistance]], [[Sarcopenia]], [[Insulin resistance]], [[Glucose]], [[Myokines]], [[Myosteatosis]], [[GLP-1 agonist]], [[Ozempic]], [[Testosterone]], [[Hormone replacement therapy]], [[Longevity]], [[Muscle span]], [[Stress]], [[Mindset]], [[Self-worth]], [[Discipline]], [[Standards]], [[Fertility]], [[Alzheimer's disease]], [[Dopamine]], [[Burnout]], [[Sedentary lifestyle]], [[Obesity]], [[Body composition]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Basis weekbeweging]] *(16 afl.)*

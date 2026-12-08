@@ -13,4 +13,4 @@ afleveringen: 1
 - Religie en gebed houden volgens hem het directe signaal (proximate) gekoppeld aan de diepe behoefte (ultimate); wie ze losmaakt kan een tijd lang plezier hebben, maar als iedereen dat doet stort de samenleving in. — [[0493 - Eric Weinstein (Ex-Harvard Physicist) The Collapse Has Already Started! J]] `17:01`
 
 ## Verwant
-[[Covert influence operation]], [[Career]], [[Epstein]], [[Restricted data]], [[Elon Musk]], [[Optimization]], [[Hybrid warfare]], [[Meaning in life]], [[Lagrangian]], [[Creativiteit]], [[Space colonisation]], [[Artificial intelligence]], [[AI complementarity]], [[Extra dimensions]], [[Negotiation]]
+[[Restricted data]], [[Optimization]], [[Meaning in life]], [[Creativity]], [[Physics]], [[Covert influence operation]], [[Career]], [[Hybrid warfare]], [[Family]], [[Artificial intelligence]], [[Space colonisation]], [[Lagrangian]], [[AI complementarity]], [[Legacy]], [[Peer review]]

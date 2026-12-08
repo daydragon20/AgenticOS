@@ -12,4 +12,4 @@ afleveringen: 1
 - Geld witwassen kan makkelijk via kunst, vastgoed en renpaarden. ⚠️ — [[0547 - CIA Whistleblower They Can See All Your Messages! I Was Under Surveillanc]] `1:23:35`
 
 ## Verwant
-[[Surveillance]], [[National debt]], [[Intelligence agency]], [[Motivation]], [[Access agent]], [[Torture]], [[Vulnerability]], [[Whistleblowing]], [[Ethics]], [[Metadata]], [[Digital privacy]], [[Self-pity]], [[Multipolar world]], [[Counterintelligence]], [[Sociopathy]]
+[[Counterintelligence]], [[Motivation]], [[Deception]], [[Self-pity]], [[Sociopathy]], [[Ethics]], [[Geopolitics]], [[National debt]], [[MK Ultra]], [[Sleeper agent]], [[Asset acquisition cycle]], [[Multipolar world]], [[Intelligence agency]], [[Digital privacy]], [[Torture]]

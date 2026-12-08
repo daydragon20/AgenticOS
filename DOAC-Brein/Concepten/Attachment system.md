@@ -14,4 +14,4 @@ afleveringen: 1
 - Kinderen vormen via serve-and-return een intern werkmodel van de ouder, dat ze later gebruiken in romantische relaties; een altijd beschikbare AI-teddybeer kan dat model overnemen. AI-companions zijn bedrijfsmodellen die gaan monetiseren (enshittification). — [[0555 - Are Short-Form Videos Destroying Your Brain The Science Behind Digital Ad]] `42:49`
 
 ## Verwant
-[[Sycophancy]], [[Parenting]], [[Precautionary principle]], [[Gewoonten]], [[Variable ratio reinforcement]], [[Self-awareness]], [[Loneliness]], [[Self-control]], [[Brain drain]], [[Executive function]], [[Collective action problem]], [[Trauma]], [[Enshittification]], [[Amygdala]], [[Attention economy]]
+[[Enshittification]], [[Slaap]], [[Attention economy]], [[AI companions]], [[Collective action problem]], [[Executive function]], [[Dopamine]], [[ADHD]], [[Loneliness]], [[Echo chamber of one]], [[Self-control]], [[Prefrontal cortex]], [[Brain drain]], [[Gewoonten]], [[Neuroplasticity]]

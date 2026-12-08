@@ -18,4 +18,4 @@ afleveringen: 1
 - **Jezelf uit het werk halen**: Bekijk je agenda en kies wat je kwijt wilt voor drie maanden. → Documenteer wat je doet met Vision-Commitment-Execution. → Train met tell-show-let-coach. → Meet dat de taak wordt gedaan zoals jij het deed. → Herhaal voor de volgende taak. — [[0527 - The Woman Who Makes Millionaires Only 1% of People Do This! The PPF Frame]] `51:32`
 
 ## Verwant
-[[Skill acquisition]], [[Delegation]], [[Escapism]], [[Respect versus liking]], [[Leadership]], [[Vision-Commitment-Execution]], [[Passive income]], [[Burnout]], [[Calendar]], [[Tell-Show-Let-Coach]], [[Growth market]], [[Women's wealth transfer]], [[Goal setting]], [[Stats]], [[Sales]]
+[[Stats]], [[Hiring]], [[Calendar]], [[Model-Mimic-Master-Multiply]], [[Respect versus liking]], [[Escapism]], [[Financial literacy]], [[Be-do-have]], [[Passive income]], [[Artificial intelligence]], [[Burnout]], [[Vision-Commitment-Execution]], [[Goal setting]], [[Skill acquisition]], [[Core values]]

@@ -28,7 +28,7 @@ concepten:
   - "[[Self-actualization]]"
   - "[[Leadership motivation]]"
   - "[[Voting age]]"
-  - "[[First impressions]]"
+  - "[[First impression]]"
 status: samengevat
 ---
 # Kamala Harris: America Is At Breaking Point & I'm Deeply Concerned About The State Of The Country!
@@ -53,7 +53,7 @@ Harris blikt terug op de 107 dagen van haar campagne en op haar relatie met Joe 
 - Beperk jezelf niet door het beperkte vermogen van anderen om te zien wie je bent; dat is hun beperking en niet de jouwe. `19:21` — [[Self-limiting beliefs]]
 - Kamer binnenlopen waar je de enige bent die er zo uitziet of zo ervaring heeft: kin omhoog, schouders naar achteren, en denk aan alle mensen die er niet zijn en trots op je zijn. Verwacht niet dat je waarde niet wordt gezien. `21:28` — [[Self-limiting beliefs]], [[Mentorship]]
 - Bijna iedereen die succes heeft, had minstens een iemand die hem of haar overtuigde dat hij bijzonder was; dat geloof, met middelen erbij, maakt een samenleving sterker. `23:34` — [[Mentorship]]
-- Uiterlijk doet er helaas toe voor de eerste indruk; mensen kijken of je op tijd bent en oordelen over je karakter. Kleden is voor haar een uiting van waardigheid en zelfrespect. `26:42` — [[First impressions]]
+- Uiterlijk doet er helaas toe voor de eerste indruk; mensen kijken of je op tijd bent en oordelen over je karakter. Kleden is voor haar een uiting van waardigheid en zelfrespect. `26:42` — [[First impression]]
 - Haar eerste presidentscampagne eindigde in december 2019 vooral omdat het geld op was. `27:43` — —
 - Bij een vicepresidentsselectie is de screening al gedaan en komt het uiteindelijk neer op chemie en vertrouwen; ze onderging een negen uur durend verhoor over belastingen en loopbaan. `30:56` — [[Trust]]
 - Volgens de overlevering krijgt een nieuwe stafchef de regel mee om de vicepresident in de gaten te houden; Harris moest daarom telkens haar loyaliteit bewijzen, juist omdat ze tegen Biden had gerund. `34:06` — [[Zero-sum thinking]]
@@ -88,7 +88,7 @@ Harris blikt terug op de 107 dagen van haar campagne en op haar relatie met Joe 
 - **Loop opgericht binnen in kamers waar je de enige bent, en denk aan de mensen die trots op je zijn.** — Het herinnert je aan wie je bent en verhindert dat je krimpt. **Hoe:** Kin omhoog, schouders naar achteren; roep mensen als je moeder of een oude leraar voor je geest. `21:28` — [[Self-limiting beliefs]], [[Mentorship]]
 - **Verwacht niet dat je waarde niet wordt erkend.** — Anders bevestig je zelf het oordeel dat je niet past. **Hoe:** Houd de beperkingen die je jezelf oplegt gescheiden van de beperkingen die anderen op je projecteren. `22:31` — [[Self-limiting beliefs]]
 - **Weet vooraf wat je wilt zeggen en ontleed een complex probleem voor je spreekt.** — Dan spreek je rustig en overtuigend zonder te haasten. **Hoe:** Je hoeft niet te oefenen wat je zegt, maar wel te weten wat je wilt overbrengen en het in je hoofd uit elkaar te halen zodat je logisch spreekt. `25:39` — [[Communication]]
-- **Kom op tijd en verzorg je verschijning voor belangrijke ontmoetingen.** — Eerste indrukken tellen en mensen letten op punctualiteit. **Hoe:** Kleed je op een manier die zelfrespect en waardigheid toont. `26:42` — [[First impressions]]
+- **Kom op tijd en verzorg je verschijning voor belangrijke ontmoetingen.** — Eerste indrukken tellen en mensen letten op punctualiteit. **Hoe:** Kleed je op een manier die zelfrespect en waardigheid toont. `26:42` — [[First impression]]
 - **Heb plezier in een confrontatie of debat.** — De persoon die plezier heeft wint en humor voorkomt dat zware dingen je uiteen laten vallen. **Hoe:** Zoek de humor in de situatie en geniet er echt van; doen alsof werkt niet. `49:18` — [[Resilience]]
 - **Blijf relentless gericht op wat er werkelijk gebeurt.** — Tegen een leider die een buitensporige uitspraak gebruikt om af te leiden helpt alleen consistente focus. **Hoe:** Ontleed misleiding (gaslighting, zondebokken, afleiding) en benoem de feiten en het praktische plan. `54:00` — [[Gaslighting]], [[Misdirection]]
 - **Ga het gesprek aan in omgevingen met een ander publiek dan het jouwe.** — Open geesten luisteren daar mee en je laat zien wie je bent. **Hoe:** Neem de afweging op basis van return on investment van tijd en stemmen. `1:03:22` — [[Media bias]], [[Return on investment]]
@@ -163,7 +163,7 @@ Harris blikt terug op de 107 dagen van haar campagne en op haar relatie met Joe 
 - 107 Days - Kamala Harris
 
 ## Concepten
-[[Imposter syndrome]], [[Self-limiting beliefs]], [[Mentorship]], [[Perfectionism]], [[Zero-sum thinking]], [[Gaslighting]], [[Misdirection]], [[Scapegoating]], [[Misinformation]], [[Media bias]], [[Return on investment]], [[Transparency]], [[Resilience]], [[Grief]], [[Post-achievement depression]], [[Social support]], [[Self-actualization]], [[Leadership motivation]], [[Voting age]], [[First impressions]]
+[[Imposter syndrome]], [[Self-limiting beliefs]], [[Mentorship]], [[Perfectionism]], [[Zero-sum thinking]], [[Gaslighting]], [[Misdirection]], [[Scapegoating]], [[Misinformation]], [[Media bias]], [[Return on investment]], [[Transparency]], [[Resilience]], [[Grief]], [[Post-achievement depression]], [[Social support]], [[Self-actualization]], [[Leadership motivation]], [[Voting age]], [[First impression]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Glass box en black box]] *(4 afl.)*

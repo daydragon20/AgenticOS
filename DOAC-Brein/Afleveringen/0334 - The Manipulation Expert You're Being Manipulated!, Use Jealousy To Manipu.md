@@ -23,7 +23,7 @@ concepten:
   - "[[Frenemy]]"
   - "[[Schadenfreude]]"
   - "[[Body language]]"
-  - "[[Micro-expression]]"
+  - "[[Microexpression]]"
   - "[[Emotional contagion]]"
   - "[[Confidence]]"
   - "[[Strategy]]"
@@ -73,7 +73,7 @@ Greene stelt dat de meeste mensen slecht zijn in omgaan met anderen omdat ze den
 - Lees lichaamstaal als vibe (een woord als angstig of extravert) en let daarna op details. Dode ogen die niet echt kijken wijzen vaak op psychopathie of narcisme. `52:23` — [[Body language]]
 - Stemtoon is het moeilijkst te faken, zelfs voor acteurs; aarzeling of stotteren verraadt veel over iemands zekerheid. `53:57` — [[Body language]]
 - Echte glimlach brengt ogen en wangen mee omhoog; bij een neppe gaat alleen de mond omhoog. Een lichaam dat van je af gericht staat betekent weinig interesse. `54:59` — [[Body language]]
-- Verras iemand van opzij om een micro-expressie van minachting te zien voordat de glimlach terugkomt; die duurt minder dan een seconde. `56:01` ⚠️ *betwist* — [[Micro-expression]]
+- Verras iemand van opzij om een micro-expressie van minachting te zien voordat de glimlach terugkomt; die duurt minder dan een seconde. `56:01` ⚠️ *betwist* — [[Microexpression]]
 - Drama-mensen die altijd slachtoffer zijn infecteren je met negatieve energie; wie onzeker is maakt jou onzeker. Omring je met mensen die dingen doen en bouwen. `57:34` — [[Emotional contagion]]
 - Jaloezie is oud en universeel, ook bij chimpansees en jagers-verzamelaars. Passieve jaloezie voelt iedereen; actieve jaloezie leidt tot sabotage. `1:00:42` — [[Envy]]
 - Frenemies zijn mensen die uit jaloezie je vriend worden om je te kunnen schaden; vaak haasten ze zich om beste vrienden te worden, en je eerste reactie is jezelf de schuld te geven. `1:01:46` — [[Frenemy]], [[Envy]]
@@ -109,7 +109,7 @@ Greene stelt dat de meeste mensen slecht zijn in omgaan met anderen omdat ze den
 - **Probeer in je twintiger jaren avontuurlijke dingen maar met enige richting.** — Zonder samenhang levert alleen novelty niets op. **Hoe:** Leer enkele echte vaardigheden en combineer ze op dertig. *(voor: Twintigers)* `37:08` — [[Purpose]], [[Mastery]]
 - **Vraag meer bij onderhandelingen en wees erover stellig.** — Mensen nemen je zekerheid als bewijs van waarde. **Hoe:** Noem een hoge prijs met een sterke stem en wees bereid dat een ander ja zegt als de eerste nee zegt. *(niet voor: Situaties waarin dit niet past; hij waarschuwt dat het niet overal geldt)* `47:38` — [[Confidence]]
 - **Lees eerst de algemene vibe van iemand en let dan op details.** — Non-verbale signalen liegen moeilijker dan woorden. **Hoe:** Let op ogen, stemtoon, of de glimlach de ogen bereikt en de richting van het lichaam. `52:23` — [[Body language]]
-- **Verras iemand van opzij om hun echte reactie te zien.** — De uitdrukking duurt minder dan een seconde en kan niet worden nagebootst. **Hoe:** Benader iemand van wie je twijfelt of ze oprecht zijn onverwacht en let op een micro-expressie voor de glimlach. `56:01` — [[Micro-expression]]
+- **Verras iemand van opzij om hun echte reactie te zien.** — De uitdrukking duurt minder dan een seconde en kan niet worden nagebootst. **Hoe:** Benader iemand van wie je twijfelt of ze oprecht zijn onverwacht en let op een micro-expressie voor de glimlach. `56:01` — [[Microexpression]]
 - **Onderzoek mensen voor je ze dichtbij laat komen en vermijd drama-mensen.** — Ze infecteren je met onzekerheid en negatieve energie. **Hoe:** Let op mensen die altijd het slachtoffer zijn en steeds over anderen klagen. *(niet voor: Mensen die echt ongelukkig getroffen zijn zonder eigen schuld)* `57:34` — [[Emotional contagion]]
 - **Omring je met doeners en zelfverzekerde mensen.** — Hun positieve energie is besmettelijk. **Hoe:** Zoek mensen die dingen maken en bereiken. `59:39` — [[Emotional contagion]]
 - **Wees alert op mensen die zich haasten om je vriend te worden.** — Haast is een teken van frenemy-jaloezie. **Hoe:** Neem het rustig aan en vet nieuwe contacten voordat je ze toelaat. `1:01:46` — [[Frenemy]]
@@ -135,7 +135,7 @@ Greene stelt dat de meeste mensen slecht zijn in omgaan met anderen omdat ze den
 2. Benader van opzij zodat hij zich niet kan voorbereiden
 3. Let op een micro-expressie van minder dan een seconde
 4. Vergelijk met de glimlach die erna komt
-[[Micro-expression]], [[Body language]]
+[[Microexpression]], [[Body language]]
 ### Strategisch reageren op provocatie `1:42:27`
 1. Beslis niet te reageren en neem afstand
 2. Vraag wat de ander wil en wat de situatie oplost
@@ -221,7 +221,7 @@ Greene stelt dat de meeste mensen slecht zijn in omgaan met anderen omdat ze den
 - Rules for Radicals - Saul Alinsky
 
 ## Concepten
-[[Self-awareness]], [[Shadow self]], [[Narcissism]], [[Persona]], [[Reinvention]], [[Death ground strategy]], [[Sense of urgency]], [[Purpose]], [[Mastery]], [[Envy]], [[Frenemy]], [[Schadenfreude]], [[Body language]], [[Micro-expression]], [[Emotional contagion]], [[Confidence]], [[Strategy]], [[Amor fati]], [[Mortality]], [[The sublime]], [[Emotional regulation]], [[Plan B]], [[Critical thinking]], [[Stoicism]], [[Politics]]
+[[Self-awareness]], [[Shadow self]], [[Narcissism]], [[Persona]], [[Reinvention]], [[Death ground strategy]], [[Sense of urgency]], [[Purpose]], [[Mastery]], [[Envy]], [[Frenemy]], [[Schadenfreude]], [[Body language]], [[Microexpression]], [[Emotional contagion]], [[Confidence]], [[Strategy]], [[Amor fati]], [[Mortality]], [[The sublime]], [[Emotional regulation]], [[Plan B]], [[Critical thinking]], [[Stoicism]], [[Politics]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Gezondheid niet voor lief nemen]] *(4 afl.)*

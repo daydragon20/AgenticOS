@@ -13,4 +13,4 @@ afleveringen: 1
 - Stresshormonen cortisol en adrenaline duwen bloedglucose omhoog, wat tegen insuline ingaat. Slaaptekort en veel cafeïne houden die hormonen verhoogd en maken je insulineresistent. — [[0544 - Top Insulin Expert Insulin Is More Dangerous Than Sugar! This Will Strip]] `16:08`
 
 ## Verwant
-[[Sweetener]], [[Inflammation]], [[PCOS]], [[Carbohydrate]], [[Insulin resistance]], [[Muscle mass]], [[Personal fat threshold]], [[GLP-1]], [[Hyperinsulinemia]], [[Fat cell size]], [[Fasting]], [[Ketone]], [[Metabolic flexibility]], [[Slow insulin resistance]], [[Metabolic rate]]
+[[Microbiome]], [[Personal fat threshold]], [[Visceral fat]], [[Carbohydrate]], [[Fast insulin resistance]], [[Protein]], [[Slow insulin resistance]], [[Alzheimer's disease]], [[Subcutaneous fat]], [[Metabolic flexibility]], [[Erectile dysfunction]], [[Metabolic rate]], [[Inflammation]], [[Sweetener]], [[Fasting]]

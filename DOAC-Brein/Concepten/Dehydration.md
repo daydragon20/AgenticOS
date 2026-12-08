@@ -23,4 +23,4 @@ afleveringen: 2
 - **Ochtendstart (hydrateer voor cafeïne)**: Opstaan. → Buiten zitten met 15 diepe ademhalingen. → 15 oz water drinken. → 15 minuten zon. → Pas na 90 minuten cafeïne. — [[0553 - Human Sleep Expert Don't Pee In The Middle Of The Night & Why Night Time]] `01:42:49`
 
 ## Verwant
-[[Hunger]], [[Meaning]], [[Independence]], [[Mental toughness]], [[Motivation]], [[Mortality awareness]], [[Weight cutting]], [[Estrangement]], [[Pain tolerance]], [[Rematch]], [[Public conflict]], [[Fatherhood]], [[Father-son relationship]], [[Negotiation]], [[Forgiveness]]
+[[Hunger]], [[Motivation]], [[Pain tolerance]], [[Forgiveness]], [[Fatherhood]], [[Rehydration clause]], [[Public conflict]], [[Mental toughness]], [[Estrangement]], [[Father-son relationship]], [[Mortality awareness]], [[Gratitude]], [[Doping]], [[Rematch]], [[Independence]]

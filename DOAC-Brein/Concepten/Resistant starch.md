@@ -21,4 +21,4 @@ afleveringen: 2
 - **Rijst bereiden met minder arseen en meer resistent zetmeel**: Rijst een nacht in water weken en het water weggooien → Koken met veel water en het water weggooien → Rijst in de koelkast laten afkoelen → De volgende dag opwarmen en eten — [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]] `01:07:23`
 
 ## Verwant
-[[Omega-3]], [[Inflammation]], [[Insulin resistance]], [[Gut microbiome]], [[Intermittent fasting]], [[Ketosis]], [[Visceral fat]], [[Sleep]], [[Stem cell]], [[Fatty liver]], [[Advanced glycation end products]], [[Toxins]], [[Atherosclerosis]], [[Vagus nerve]], [[Hyperinsulinemia]]
+[[Visceral fat]], [[Intermittent fasting]], [[Omega-3]], [[Inflammation]], [[Insulin resistance]], [[Ketosis]], [[Sleep]], [[Gut microbiome]], [[Food]], [[Dietary fiber]], [[Vagus nerve]], [[Vitamin K2]], [[Exercise]], [[Small dense LDL]], [[Mindfulness]]

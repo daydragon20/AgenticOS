@@ -16,4 +16,4 @@ afleveringen: 1
 - Ashley bereidt rollen verschillend voor: soms extreem (niet eten, apart slapen, afstand van geliefden) en soms minder, omdat te veel voorbereiding de kwetsbaarheid doodt. — [[0281 - Ashley Walters (Top Boy) Me & Kano Didn't Have The Greatest Time!. The Un]] `1:28:00`
 
 ## Verwant
-[[Inner voice]], [[Imposter syndrome]], [[Emotional communication]], [[Intergenerational trauma]], [[Typecasting]], [[Anger]], [[Rejection]], [[Workaholism]], [[Couples therapy]], [[Directing]], [[Reputation]], [[Fatherhood]], [[Self-worth]], [[Belonging]], [[Perfectionism]]
+[[Forgiveness]], [[Resilience]], [[Fatherhood]], [[Workaholism]], [[Typecasting]], [[Inner voice]], [[Emotional communication]], [[Father absence]], [[Anger]], [[Imposter syndrome]], [[Couples therapy]], [[Intergenerational trauma]], [[Directing]], [[Belonging]], [[Perfectionism]]

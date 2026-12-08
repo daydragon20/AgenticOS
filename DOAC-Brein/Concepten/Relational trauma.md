@@ -14,4 +14,4 @@ afleveringen: 1
 - De kern van wat kinderen schaadt is dat ze niet werden gezien en erkend, en dat niemand hen beschermde. Ook woorden ('als mensen je leren kennen verwerpen ze je') kunnen traumatisch zijn. — [[0420 - The Body Trauma Expert Medicating Kids Can Harm Brain Development! Eye Mo]] `17:50`
 
 ## Verwant
-[[Parenting]], [[Body awareness]], [[Neurofeedback]], [[Synchrony]], [[Trigger]], [[Loneliness]], [[Cognitive behavioral therapy]], [[Attachment]], [[EMDR]], [[Medication]], [[Trauma]], [[Amygdala]], [[Mirror neuron]], [[ADHD]], [[Creativiteit]]
+[[Attachment]], [[Insula]], [[Trigger]], [[Community]], [[ADHD]], [[Dopamine]], [[Loneliness]], [[Creativity]], [[Strength training]], [[EMDR]], [[Yoga]], [[Somatic therapy]], [[Medication]], [[Neurofeedback]], [[Parenting]]

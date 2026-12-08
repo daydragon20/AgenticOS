@@ -16,4 +16,4 @@ afleveringen: 1
 - Na het bereiken van zijn grote doel voelde Joe zich plat en verward, zoals sporters na de Spelen: 'gold medal syndrome'. Hij zat in een nieuw huis maar miste zijn oude woonkamer waar PE with Joe werd gefilmd en realiseerde zich dat hij zijn doel kwijt was. — [[0061 - Joe Wicks on Addiction, Childhood Trauma, Depression And World Domination]] `06:44`
 
 ## Verwant
-[[Parenting]], [[Psychedelics]], [[Meaning]], [[Intimacy]], [[Present moment]], [[Delegation]], [[Motivation]], [[Trust]], [[Self-awareness]], [[Moonshot]], [[Social comparison]], [[Purpose]], [[Burnout]], [[Emotional labor]], [[Childhood trauma]]
+[[Social comparison]], [[Emotional regulation]], [[Motivation]], [[Forgiveness]], [[Emotional labor]], [[Regret]], [[Marriage]], [[Seasons of life]], [[Money and happiness]], [[Commitment]], [[Childhood trauma]], [[Work-life balance]], [[Intimacy]], [[Relationships]], [[Moonshot]]

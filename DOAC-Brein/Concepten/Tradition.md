@@ -14,4 +14,4 @@ afleveringen: 1
 - Tradition is peer pressure van dode mensen; Sexton wil dat je regels kiest die bij jou passen. — [[0352 - The Divorce Expert 86% of People Who Divorce Remarry! Why Sex Is Causing]] `1:54:21`
 
 ## Verwant
-[[Attraction]], [[Infidelity]], [[Preventative maintenance]], [[Divorce]], [[Impermanence]], [[Social comparison]], [[Money and power]], [[Marriage]], [[Mindfulness]], [[Postnuptial agreement]], [[Prenuptial agreement]], [[Soulmate]], [[Gender differences]], [[Commitment]], [[Fidelity clause]]
+[[Social comparison]], [[Open relationship]], [[Marriage]], [[Commitment]], [[Divorce]], [[Attraction]], [[Domestic violence]], [[Mindfulness]], [[Soulmate]], [[Fidelity clause]], [[Gender differences]], [[Postnuptial agreement]], [[Preventative maintenance]], [[Hit send now]], [[Assets and liabilities]]

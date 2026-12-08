@@ -19,4 +19,4 @@ afleveringen: 2
 - Een huwelijk is een bundel relaties: huisgenoot, co-ouder, reisgenoot, familie. Partners kunnen verschillend over seks denken, en het is volgens hem oke om dingen te delegeren (zoals met een vriend naar het voetbal gaan); veel stellen hanteren een stilzwijgende afspraak. ⚠️ — [[0352 - The Divorce Expert 86% of People Who Divorce Remarry! Why Sex Is Causing]] `2:01:05`
 
 ## Verwant
-[[Mindfulness]], [[Communication]], [[Sexual script]], [[Stress]], [[Arousal non-concordance]], [[Conditions for good sex]], [[Sexual currency]], [[Initiation]], [[Parenthood]], [[Sex frequency]], [[Pressure]], [[Sexual desire]], [[Novelty]], [[Spontaneous desire]], [[Long-term relationship]]
+[[Mindfulness]], [[Communication]], [[Sexual currency]], [[Sex frequency]], [[Parenthood]], [[Arousal non-concordance]], [[Novelty]], [[Long-term relationship]], [[Orgasm gap]], [[Attention]], [[Sexual script]], [[Mental load]], [[Monogamy]], [[Responsive desire]], [[Initiation]]

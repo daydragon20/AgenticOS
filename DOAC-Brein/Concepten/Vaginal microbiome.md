@@ -13,4 +13,4 @@ afleveringen: 1
 - Hormonen (estrogeen en testosteron) houden de vagina zuur en de gezonde bacterien in leven; geen probiotica evenaart dat. Seks verandert dat milieu (sperma is niet zuur) en verhoogt UTI-risico. — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]] `32:06`
 
 ## Verwant
-[[Sex therapy]], [[Menopause]], [[Genitourinary syndrome of menopause]], [[Hormonal contraception]], [[Women's Health Initiative]], [[Informed consent]], [[Hormone therapy]], [[Testosterone]], [[Sex recession]], [[GLP-1]], [[Vaginal estrogen]], [[Progesterone]], [[Sexual pain]], [[Orgasm gap]], [[Urinary tract infection]]
+[[Perimenopause]], [[Clitoris]], [[Pornography]], [[Hormone therapy]], [[Progesterone]], [[Sex therapy]], [[Orgasm gap]], [[Sex recession]], [[Vaginal estrogen]], [[Women's Health Initiative]], [[Urinary tract infection]], [[Pelvic floor]], [[Estrogen]], [[Responsive desire]], [[Shared decision-making]]

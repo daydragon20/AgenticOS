@@ -26,4 +26,4 @@ afleveringen: 2
 - Leiders op het veld zijn niet per se goede managers; managerschap is nu meer iets voor studieuze types. Carragher denkt dat hij te veel zou lijden en te weinig geduld voor bluffers zou hebben, en vond het goed dat hij geen manager werd. — [[0206 - Jamie Carragher The Untold Story of Liverpool Legend That Pushed Himself]] `1:21:32`
 
 ## Verwant
-[[Accountability]], [[Leadership]], [[Resilience]], [[Mentality]], [[Support network]], [[Elite performance]], [[Pressure]], [[Self-deprecating humor]], [[Purpose]], [[Bullying]], [[Locker room culture]], [[Work-life balance]], [[Confidence]], [[Defense mechanism]], [[Authenticity]]
+[[Resilience]], [[Leadership]], [[Accountability]], [[Structure]], [[Work-life balance]], [[Confidence]], [[Bullying]], [[Family]], [[Retirement]], [[Support network]], [[Anxiety]], [[Social media]], [[Pressure]], [[Men's mental health]], [[Mentality]]

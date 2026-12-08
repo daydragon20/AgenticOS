@@ -15,4 +15,4 @@ afleveringen: 2
 - Opgroeien zonder een werkende relatie van dichtbij kan ertoe leiden dat je terugtrekt zodra iemand te dichtbij komt, als een omgekeerde magneet. — [[0618 - Druski They're Lying To You About Overnight Success!]] `18:39`
 
 ## Verwant
-[[Purpose]], [[Relationships]], [[Fame]], [[Resilience]], [[Role model]], [[Psychologie & gedrag]], [[Leadership]], [[Teamwork]], [[Risk taking]], [[Rock bottom]], [[Emotional suppression]], [[Ultra running]], [[Responsibility]], [[Compromise]], [[Relationship repair]]
+[[Resilience]], [[Relationships]], [[Fame]], [[Purpose]], [[Role model]], [[Rock bottom]], [[Regret]], [[Fear]], [[Safety]], [[Ultra running]], [[Emotional suppression]], [[Family relationships]], [[Routine]], [[Relationship repair]], [[Compromise]]

@@ -13,4 +13,4 @@ afleveringen: 1
 - Hij zegt publiekelijk dat hij zijn kinderen niets geeft vanaf 18 jaar, ook al is zijn vrouw het daar niet volledig mee eens. Geërfd vermogen maakt veel mensen ongelukkig door druk en verwachtingen; zelfvertrouwen en geloof in eigen invloed zijn de sleutel tot geluk. — [[0098 - Klarna Founder From $0 to $46 Billion Sebastian Siemiatkowski]] `1:14:22`
 
 ## Verwant
-[[Parenting]], [[Positive spiral]], [[Boundaries]], [[Stress]], [[Alcoholism]], [[Competition]], [[Learning by doing]], [[Benchmarking]], [[Remote work]], [[Co-founder alignment]], [[CTO]], [[Media scrutiny]], [[Work-life balance]], [[Challenge]], [[Crisis management]]
+[[Immigrant entrepreneurship]], [[Forgiveness]], [[Money and happiness]], [[Work-life balance]], [[Founder commitment]], [[Technical hiring]], [[Challenge]], [[Competition]], [[Boundaries]], [[Entrepreneurship]], [[Media scrutiny]], [[Alcohol]], [[Learning by doing]], [[Contracts]], [[Rules]]

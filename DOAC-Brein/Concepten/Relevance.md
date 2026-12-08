@@ -14,4 +14,4 @@ afleveringen: 1
 - Ze verliet YouTube omdat het van vrijheid een gevangenis werd (verplicht twee keer per week posten, het algoritme behagen); ze voelde zich stagnant en performatief. — [[0136 - Lilly Singh My Deepest Insecurities Led To My Greatest Achievements]] `34:14`
 
 ## Verwant
-[[Meditation]], [[Chip on the shoulder]], [[Disruption]], [[Self-love]], [[Purpose]], [[Authenticity]], [[Compromise]], [[Cancel culture]], [[Commitment]], [[Foundation]], [[Energy management]], [[Anxiety]], [[Empathy]], [[Nervous system]], [[Identity]]
+[[Enoughness]], [[Forgiveness]], [[Intuition]], [[Breathwork]], [[Commitment]], [[Proving yourself]], [[Labels]], [[Relationships]], [[Panic attack]], [[Energy management]], [[Disruption]], [[Identity]], [[Criticism]], [[Obsessive personality]], [[Meditation]]

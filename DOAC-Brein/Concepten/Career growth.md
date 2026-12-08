@@ -16,4 +16,4 @@ afleveringen: 1
 - **Kies werk waar je blij van wordt en laat die vraag leidend zijn.** — Kemps moeder dwong hem tot dit inzicht: maak je eigen baan en bewijs dat je het kunt. — [[0123 - Roman Kemp Why Communication Is More Important Than Ever]] `16:37`
 
 ## Verwant
-[[Male mental health]], [[Romantic relationships]], [[Imposter syndrome]], [[Luck]], [[Mental health education]], [[Mental health language]], [[Suicide prevention]], [[Grounding]], [[Work-life balance]], [[Fame]], [[Trauma]], [[Initiative]], [[Anxiety]], [[Digital detox]], [[Happiness]]
+[[Luck]], [[Mental health language]], [[Work-life balance]], [[Preparation]], [[Grounding]], [[Creativity]], [[Initiative]], [[Toxic masculinity]], [[Fame]], [[Digital detox]], [[Imposter syndrome]], [[Suicide prevention]], [[Depression]], [[Anxiety]], [[Trauma]]

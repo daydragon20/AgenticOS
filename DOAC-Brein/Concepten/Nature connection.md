@@ -20,4 +20,4 @@ afleveringen: 1
 - Mensen die niet langer in steden hoeven te werken zullen naar de natuur willen; de behoefte aan bomen en natuur blijft bestaan. ⚠️ — [[0551 - I Met An Uncontacted Tribe They Killed My Friend!]] `2:18:31`
 
 ## Verwant
-[[Technology and AI]], [[Persistence under uncertainty]], [[Mentorship]], [[Persistence]], [[Purpose]], [[Indigenous knowledge]], [[Snakes]], [[Failure]], [[Conservation]], [[News media]], [[Fundraising]], [[Relationships]], [[Climate]], [[Optimism]], [[Deforestation]]
+[[Resilience]], [[Persistence under uncertainty]], [[Relationships]], [[Snakes]], [[Plant medicine]], [[Spirituality]], [[Indigenous knowledge]], [[Anterior midcingulate cortex]], [[Persistence]], [[Survivorship bias]], [[Social media]], [[News media]], [[Deforestation]], [[Climate]], [[Fundraising]]

@@ -18,4 +18,4 @@ afleveringen: 1
 - PFAS gedragen zich als obesogenen: hogere blootstelling gaat samen met moeilijker afvallen, ongeacht het gekozen dieet. — [[0405 - No.1 Toxicologist Stop Using Scented Candles! These Products Were Making]] `54:10`
 
 ## Verwant
-[[Habit]], [[Microplastics]], [[Precautionary principle]], [[Stress]], [[Transgenerational toxicity]], [[Cookware]], [[Non-monotonic dose response]], [[Fragrance]], [[Allergy]], [[Carcinogen]], [[Glutathione]], [[Diet]], [[Vaping]], [[Matcha]], [[Mitochondria]]
+[[Brain]], [[Environmental justice]], [[Habit]], [[Exercise]], [[Indoor air quality]], [[Fragrance]], [[Mitochondria]], [[Cookware]], [[Fertility]], [[Oxidative stress]], [[Transgenerational toxicity]], [[Epigenetics]], [[Non-monotonic dose response]], [[Cosmetics]], [[Diet]]

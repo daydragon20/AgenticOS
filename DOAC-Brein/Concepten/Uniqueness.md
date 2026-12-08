@@ -21,4 +21,4 @@ afleveringen: 1
 - **Een onontgonnen markt openen (Philadelphia-methode)**: Ontdek muziek of een stijl die in jouw stad niet bestaat maar elders al leeft. → Haal de stijl naar jouw stad en mix die met bekende platen zodat het herkenbaar blijft. → Richt je op een publiek dat niemand bedient, zoals kunststudenten. → Organiseer en promoot zelf het feest zodat je alle opbrengst houdt. → Breid uit naar nieuwe nichestijlen en producties als je merk groeit (reggae, dancehall, funk). — [[0128 - Diplo College Dropout To World's Most Iconic DJ]] `15:27`
 
 ## Verwant
-[[Career]], [[Gold medal depression]], [[Niche market]], [[Discipline]], [[Mentorship]], [[Imposter syndrome]], [[Curation]], [[Burnout]], [[Work-life balance]], [[Critics]], [[Fatherhood]], [[Creativiteit]], [[Social media]], [[Work ethic]], [[Songwriting]]
+[[Fatherhood]], [[Resilience]], [[Work-life balance]], [[Relationships]], [[Creativity]], [[Exercise]], [[Curation]], [[Criticism]], [[Career]], [[Imposter syndrome]], [[Songwriting]], [[Mental health]], [[Burnout]], [[Niche market]], [[Team]]

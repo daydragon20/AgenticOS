@@ -27,4 +27,4 @@ afleveringen: 8
 - Leiderschap draait om respect en uitvoering, niet om aardig gevonden worden. Het team is geen vriendengroep; interpersoonlijke relaties belemmeren het ontslaan van mensen wanneer dat nodig is. Klanten gaan voor werknemers. ⚠️ — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `43:19`
 
 ## Verwant
-[[Hiring]], [[Work-life balance]], [[Happiness]], [[Creativity]], [[Entrepreneurship]], [[Leadership]], [[Resilience]], [[Product-market fit]], [[Failure]], [[Relationships]], [[Sales]], [[Communication]], [[Parenting]], [[Decision making]], [[Delegation]]
+[[Hiring]], [[Work-life balance]], [[Relationships]], [[Creativity]], [[Happiness]], [[Entrepreneurship]], [[Resilience]], [[Leadership]], [[Product-market fit]], [[Failure]], [[Sales]], [[Communication]], [[Decision making]], [[Parenting]], [[Active listening]]

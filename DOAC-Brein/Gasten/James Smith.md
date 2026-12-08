@@ -10,4 +10,4 @@ Britse personal trainer en online coach, auteur van Not a Diet Book en Not a Lif
 - [[0174 - James Smith Become Confident In 100 Minutes]] — James Smith betoogt dat zelfvertrouwen geen eigenschap of superkracht is maar een overtuiging die gebouwd wordt op bewijs: je krijgt het door te doen en een hoeveelheid keren te falen
 
 ## Belangrijkste concepten
-[[Imposter syndrome]], [[Sunk cost fallacy]], [[Confidence]], [[Calorie deficit]], [[Weight loss]], [[Personal training]], [[Education]], [[Consistency]], [[Compound growth]], [[Income satiety]], [[Dopamine]], [[Goal setting]], [[Expectation]], [[Polarization]], [[Personal branding]]
+[[Imposter syndrome]], [[Sunk cost fallacy]], [[Confidence]], [[Calorie deficit]], [[Weight loss]], [[Personal training]], [[Education]], [[Consistency]], [[Compound growth]], [[Income satiety]], [[Dopamine]], [[Goal setting]], [[Expectations]], [[Polarization]], [[Personal branding]]

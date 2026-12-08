@@ -36,4 +36,4 @@ afleveringen: 3
 - Een recessie door een AI-bubbelpop is niet hetzelfde als een financiële crisis: banken zijn beter gereguleerd en minder gehefboomd, dus de pijn is recessie en baanverlies, niet het verlies van spaargeld. — [[0635 - Financial Crash Expert Biggest Money Mistake You'll Make, Everyone Gets T]] `29:25`
 
 ## Verwant
-[[Artificial intelligence]], [[Diversification]], [[Index fund]], [[Grief]], [[Cryptocurrency]], [[Real estate]], [[Compound interest]], [[Billionaire]], [[Rejection resilience]], [[Loneliness]], [[Purpose]], [[GLP-1]], [[Storytelling]], [[Relationships]], [[Open-weight models]]
+[[Artificial intelligence]], [[Diversification]], [[Index fund]], [[Grief]], [[Real estate]], [[Cryptocurrency]], [[Storytelling]], [[Fatherhood]], [[Billionaire]], [[Relationships]], [[Loneliness]], [[Recession]], [[Regulation]], [[Geopolitics]], [[Masculinity]]

@@ -28,4 +28,4 @@ afleveringen: 2
 - Veel mensen willen eerst optimaliseren (beste strategie, ideaal dieet); beter is eerst een jaar elke week een artikel schrijven of twee jaar geen training missen en dan pas de aanpak evalueren. — [[0536 - Discipline Expert The Habit That Will Make Or Break Your Entire 2026! Jam]] `1:23:02`
 
 ## Verwant
-[[Confidence]], [[Happiness]], [[Resilience]], [[Career]], [[Risk taking]], [[Purpose]], [[Diet]], [[Authenticity]], [[Drugs]], [[Flow state]], [[Focus]], [[Community]], [[Trade-offs]], [[Childhood]], [[Meaning]]
+[[Confidence]], [[Resilience]], [[Happiness]], [[Habit]], [[Regret]], [[Drugs]], [[Community]], [[Dopamine]], [[Blue zone]], [[Growth]], [[Free speech]], [[Artificial intelligence]], [[Imposter syndrome]], [[Education]], [[Mental health]]

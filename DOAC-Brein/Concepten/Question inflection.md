@@ -17,4 +17,4 @@ afleveringen: 1
 - Chirurgen met laag gescoorde warmte en competentie in 10 seconden stemfragmenten (gemaskeerd zodat alleen toon hoorbaar was) hadden de meeste aansprakelijkheidsclaims; we klagen over onze indruk van vaardigheid, niet over de vaardigheid zelf. — [[0414 - The Body Language Expert Stop Using This, It’s Making People Dislike You,]] `1:11:16`
 
 ## Verwant
-[[Conversation]], [[First impression]], [[Attraction]], [[Affect labeling]], [[Warmth and competence]], [[Ambiversion]], [[Self-narrative]], [[Career]], [[Stress]], [[Habit]], [[Introversion]], [[Lie detection]], [[Public speaking]], [[Levels of intimacy]], [[Loneliness]]
+[[Fight or flight]], [[Emotional contagion]], [[Microexpression]], [[Body language]], [[Personal branding]], [[Social strengths]], [[Hand gestures]], [[Intuition]], [[Habit]], [[Mindset]], [[Ambivalent relationship]], [[Loneliness]], [[Cue cycle]], [[Dating]], [[Proxemics]]

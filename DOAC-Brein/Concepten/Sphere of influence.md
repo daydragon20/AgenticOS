@@ -15,4 +15,4 @@ afleveringen: 1
 - Het rijk bestaat altijd: de Koude Oorlog was een korte uitzondering. Trump zegt alleen dat hij niet meer meespeelt met nepregels die niemand anders volgt. ⚠️ — [[0548 - The Man Warning The West Trump Is Changing The World Behind The Scenes!]] `44:21`
 
 ## Verwant
-[[Parenting]], [[Consequences over feelings]], [[GDP per capita]], [[Chaos and order]], [[Capital flight]], [[Socialism]], [[Net zero]], [[Leadership]], [[Nuclear proliferation]], [[Welfare state]], [[Rules-based order]], [[Power vacuum]], [[Multipolar world]], [[Elite overproduction]], [[Monroe Doctrine]]
+[[Immigration]], [[Net zero]], [[Elite overproduction]], [[GDP per capita]], [[Socialism]], [[Automation]], [[Capital flight]], [[Nuclear deterrence]], [[Universal basic income]], [[Nuclear proliferation]], [[Tax base]], [[Accelerationism]], [[Multipolar world]], [[Artificial intelligence]], [[Rules-based order]]

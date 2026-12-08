@@ -62,13 +62,13 @@ Jane Wurwand vertelt hoe een vroeg vaderverlies, een gewelddadig kort huwelijk e
 - In de beginjaren werkte ze 24 uur per dag in feite; ze vindt work-life balance een mythe en ziet alles als één rommelig leven waarvan ze alles wil. Wie 'balans' roept haat volgens haar één van de twee delen. `51:34` ⚠️ *betwist* — [[Work-life balance]]
 - Zonder sociale media draaide groei op mond-tot-mondreclame: ze zat in de lobby van Condé Nast met een doos producten om redacteuren in de lift een sample te geven. Dit lukte ondanks eenzaamheid en angst. `52:36` — [[Marketing]], [[Persistence]]
 - De grootste prijs van het hardwerken was vriendschap: ze waren nooit beschikbaar voor brunch of zaterdagavond, verloren vrienden, en de vrienden die bleven begrepen het. `53:37` — [[Friendship]], [[Sacrifice]]
-- Zij en Raymond hebben nooit date nights gehad: ze praten voortdurend over alles en lossen conflicten direct op (de 'matrassen tegen de muur'-regel: je blijft in de kamer tot je overeenstemming hebt). Persoonlijke ruzies gingen niet mee naar het werk, werkgesprekken wel naar huis. `55:10` — [[Relationship]], [[Conflict resolution]]
+- Zij en Raymond hebben nooit date nights gehad: ze praten voortdurend over alles en lossen conflicten direct op (de 'matrassen tegen de muur'-regel: je blijft in de kamer tot je overeenstemming hebt). Persoonlijke ruzies gingen niet mee naar het werk, werkgesprekken wel naar huis. `55:10` — [[Relationships]], [[Conflict resolution]]
 - Na de verkoop van het bedrijf verloor ze in 2018 hun huis in Santa Barbara door een modderstroming. Ze sliep 41 nachten minder dan ± 4 uur (transcript onduidelijk) en lang niet alle slaapmedicatie werkte. De psychiater concludeerde: geen insomnia maar angst. `58:48` ⚠️ *betwist* — [[Insomnia]], [[Anxiety]], [[Grief]]
 - Het huis was niet het probleem maar stond voor elk verlies sinds het overlijden van haar vader. Door dat uit te pakken kon ze begrijpen waarom ze is wie ze is, en kiezen welke delen van de koffer in de kast mogen en welke ze moet blijven dragen. `1:01:24` — [[Grief]], [[Therapy]], [[Trauma]]
 - Therapie werkt voor haar door open vragen te krijgen in plaats van uitleg (hoe voelde dat, wat deed je daarna). Na dagen tot jaren zie je een patroon, krijg je tools en kun je gebeurtenissen herkaderen, bijvoorbeeld schaamte om haar moeder met alzheimer omzetten in trots. `1:02:58` — [[Therapy]], [[Reframing]]
 - Veel mensen wimpelen therapie af omdat het angstaanjagend is: je kijkt diep naar keuzes en gedrag. Het is makkelijker om alles weg te stoppen, maar echt jezelf leren kennen kan alleen zo; een ongeëxamineerd leven is niet geleefd. `1:04:31` — [[Therapy]], [[Self-awareness]]
 - Je weet wanneer je klaar bent voor hulp omdat je lichaam het zegt, niet je verstand: haar slapeloosheid dwong haar tot hulp vragen. Bij stigma of twijfel is het oké om te wachten tot een patroon zich vaak genoeg herhaalt. `1:06:36` — [[Therapy]], [[Mental health stigma]]
-- Uit angst om verlaten te worden verliet ze relaties eerst en saboteerde ze relaties; dat werkte tot ze kinderen kreeg, want dan word je gedwongen aanwezig te zijn. `1:08:12` — [[Attachment style]], [[Relationship]]
+- Uit angst om verlaten te worden verliet ze relaties eerst en saboteerde ze relaties; dat werkte tot ze kinderen kreeg, want dan word je gedwongen aanwezig te zijn. `1:08:12` — [[Attachment style]], [[Relationships]]
 - Bij het onderscheid tussen echt dringend en een adrenalinestoot: vraag of iets echt nu moet of dat het je ego voedt (relevant, nodig voelen). Kan het vier minuten, een uur, tot vanavond of volgende week wachten? Bijna alles wat via social media binnenkomt kan wachten. `1:12:19` — [[Attention]], [[Priorities]], [[Boundaries]]
 - Soms is degene die jouw tijd het meest nodig heeft jijzelf: neem de minuut voor jezelf als dat nodig is. `1:14:22` — [[Self-care]]
 - Ondernemerschap is niet voor iedereen; moed is functioneren met angst, besluiten op 70% en met eigen geld spelen. Een intrapreneur speelt in Vegas met andermans fiches. Er zijn serial entrepreneurs (bouwen en flippen) en langespelers die één bedrijf laten groeien tot overname. `1:14:52` — [[Entrepreneurship]], [[Intrapreneurship]], [[Courage]]
@@ -107,7 +107,7 @@ Jane Wurwand vertelt hoe een vroeg vaderverlies, een gewelddadig kort huwelijk e
 1. Blijf samen in de kamer.
 2. Praat door tot er overeenstemming is.
 3. Neem persoonlijke ruzies niet mee naar het werk.
-[[Conflict resolution]], [[Relationship]]
+[[Conflict resolution]], [[Relationships]]
 ### Detail-feedback geven `34:53`
 1. Vraag beleefd naar stoffer en blik.
 2. Veeg het detail zelf op.

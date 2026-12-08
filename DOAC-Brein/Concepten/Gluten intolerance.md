@@ -21,4 +21,4 @@ afleveringen: 2
 - Darmklachten hebben dezelfde presentatie bij gluten, lactose of pittige chilipepers. Mensen wijzen direct naar gluten omdat dat zichtbaar is, maar de echte oorzaak kan iets anders zijn. — [[0218 - The Weight Loss Scientist You've Been LIED To About Calories, Dieting & L]] `58:09`
 
 ## Verwant
-[[Intermittent fasting]], [[Ketogenic diet]], [[Calorie counting]], [[Food industry lobbying]], [[Gut-brain axis]], [[Epidemiology]], [[Probiotics]], [[Plant diversity]], [[Personalized nutrition]], [[Artificial sweetener]], [[ADHD]], [[Glucose spike]], [[Vitamin supplement]], [[Gut microbiome]], [[Exercise]]
+[[Intermittent fasting]], [[Ketogenic diet]], [[Time-restricted eating]], [[Vitamin supplement]], [[Epidemiology]], [[Glucose spike]], [[ADHD]], [[Plant diversity]], [[Food industry lobbying]], [[Blastocystis]], [[Exercise]], [[Calorie counting]], [[Coffee]], [[Fermented food]], [[Personalized nutrition]]

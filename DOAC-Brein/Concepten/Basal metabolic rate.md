@@ -13,4 +13,4 @@ afleveringen: 1
 - Calorieen uit bestaan uit BMR (50-70 procent), thermisch effect van voedsel (5-10 procent), NEAT en bewuste training. BMR hangt voor ongeveer 90 procent van de variatie samen met vetvrije massa. — [[0333 - The Calories Expert Health Experts Are Wrong About Calories! The Surprisi]] `36:01`
 
 ## Verwant
-[[Accountability]], [[Discipline]], [[Whey protein]], [[Fitness industry]], [[Creatine]], [[Motivation]], [[NEAT]], [[Healthy user bias]], [[Appetite regulation]], [[Metabolic adaptation]], [[Energy balance]], [[Adherence]], [[Habit identity]], [[Calorie deficit]], [[Failure]]
+[[Motivation]], [[Hypertrophy]], [[Sugar addiction]], [[Energy balance]], [[Calorie tracking]], [[Adherence]], [[Visceral fat]], [[Appetite regulation]], [[Exercise]], [[Healthy user bias]], [[Pain science]], [[Mindfulness]], [[Intermittent fasting]], [[Whey protein]], [[Randomized controlled trial]]

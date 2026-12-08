@@ -18,4 +18,4 @@ afleveringen: 3
 - Een studie (Renée Atel, Cerebral Cortex 2024) liet beperkte limbische activatie zien bij liefde voor huisdieren en natuur, wat Machin verbaasde omdat andere studies dierliefde gelijkstellen aan ouderliefde; romantische en ouderliefde activeren het meest complexe patroon, vriendschap iets minder. ⚠️ — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `02:11:37`
 
 ## Verwant
-[[Relationships]], [[Social connection]], [[Marriage]], [[Kindness]], [[Sex positivity]], [[Internal Family Systems]], [[Boundaries]], [[Escapism]], [[Politics]], [[Negativity bias]], [[Vulnerability]], [[Sexual abuse]], [[Rock bottom]], [[Authenticity]], [[Mindfulness]]
+[[Relationships]], [[Marriage]], [[Social connection]], [[Kindness]], [[Dating apps]], [[Rock bottom]], [[Methamphetamine]], [[Resilience]], [[Sexual abuse]], [[12-step program]], [[Escapism]], [[Secure attachment]], [[Creativity]], [[Boundaries]], [[Mindfulness]]

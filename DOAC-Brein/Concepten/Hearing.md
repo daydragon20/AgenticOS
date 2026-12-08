@@ -15,4 +15,4 @@ afleveringen: 1
 - Gehoorverlies is een risicofactor voor Alzheimer omdat het brein minder input krijgt en, met veel ANTs, lege plekken met negativiteit of paranoia opvult. — [[0437 - The No.1 Brain Doctor This Parenting Mistake Ruins Your Kids Brain!, Alco]] `1:56:34`
 
 ## Verwant
-[[Parenting]], [[Brain reserve]], [[Hippocampus]], [[Marihuana]], [[Psychedelics]], [[Meditation]], [[Omega-3]], [[Stress]], [[Saffron]], [[Negativity bias]], [[Inflammation]], [[Insulin resistance]], [[Purpose]], [[Childhood trauma]], [[Antidepressants]]
+[[Active listening]], [[Hope]], [[Automatic negative thoughts]], [[Learning]], [[Breathwork]], [[Childhood trauma]], [[Dopamine]], [[ADHD]], [[Brain reserve]], [[Marihuana]], [[Exercise]], [[Vitamin D]], [[Prefrontal cortex]], [[Omega-3]], [[Meditation]]

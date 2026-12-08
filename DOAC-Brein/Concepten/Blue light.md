@@ -49,4 +49,4 @@ afleveringen: 8
 - **Donkere slaapomgeving**: Zet schermen weg voor het slapen → Haal nachtlampjes en LED-displays uit de slaapkamer → Gebruik een slaapmasker als er toch licht is → Gebruik zo nodig kaarslicht of licht zonder blauw — [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]] `1:17:10`
 
 ## Verwant
-[[Sleep]], [[Circadian rhythm]], [[Alcohol]], [[Longevity]], [[Melatonin]], [[Stress]], [[Sleep hygiene]], [[Cold exposure]], [[REM sleep]], [[Insulin resistance]], [[Chronotype]], [[Trauma]], [[Parenting]], [[Screen time]], [[Leadership]]
+[[Sleep]], [[Circadian rhythm]], [[Alcohol]], [[Longevity]], [[Melatonin]], [[Sleep hygiene]], [[Cold exposure]], [[Stress]], [[REM sleep]], [[Chronotype]], [[Trauma]], [[Insulin resistance]], [[Resilience]], [[Loneliness]], [[Entrepreneurship]]

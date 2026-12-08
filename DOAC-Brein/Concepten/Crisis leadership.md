@@ -21,4 +21,4 @@ afleveringen: 1
 - **Crisiscommunicatie aan het team**: Praat regelmatig met je team over de situatie. → Stel mensen gerust en laat het plan en de weg door de crisis zien. → Neem moeilijke beslissingen (ook ontslagen) en breng mensen mee op de reis. → Blijf relevant en actief naar klanten (bijvoorbeeld sociale media). — [[0100 - Ann Summers CEO The Heartbreaking Story Of One Of Britain’s Richest Women]] `36:26`
 
 ## Verwant
-[[Parenting]], [[Courage]], [[Child protection]], [[Passion]], [[Emotional support]], [[Shyness]], [[Trust]], [[Financial independence]], [[Optimism bias]], [[Public speaking]], [[Leadership]], [[Innovation]], [[Customer feedback]], [[Naivety as advantage]], [[Sexual abuse]]
+[[Customer feedback]], [[IVF]], [[Forgiveness]], [[Resilience]], [[Market insight]], [[Consent education]], [[Sexual abuse]], [[Tinnitus]], [[Childhood trauma]], [[Courage]], [[Relationships]], [[Child protection]], [[Community]], [[Team culture]], [[Product-market fit]]

@@ -1,14 +1,15 @@
 ---
 type: concept
-afleveringen: 33
+afleveringen: 36
 ---
 # Decision making
 
-*Komt voor in 33 aflevering(en).*
+*Komt voor in 36 aflevering(en).*
 
 ## Hoe gasten het zien
 - Beoordeel beslissingen op de kwaliteit van het proces, niet op de uitkomst, want uitkomsten zijn mede geluk of pech. — [[0062 - World Leading Psychologist How to Succeed in Life & Work - Jamil Qureshi]]
 - Besluitvaardigheid: je moet kunnen kiezen zonder perfecte kennis, in plaats van eindeloos strategische opties te vergelijken. — [[0097 - Moonpig Founder How I Built A $150 Million Business WITHOUT Sacrifice Nic]]
+- Beoordeel de kwaliteit van een beslissing aan het proces, niet aan de uitkomst, want uitkomsten zijn deels geluk. — [[0104 - Life Changing Lessons From 100 Of The World’s Greatest Minds]]
 - Beslissen vanuit eigen waarden/principes en door de emotionele consequenties tijdelijk weg te denken ('robots'). — [[0115 - The “Winning Expert” How To Become The Best You Can Be Sir David Brailsfo]]
 - De 51%-regel: besluit bij ongeveer 51% zekerheid, want uitstel kost meer dan een mogelijk verkeerde keuze. — [[0118 - Rochelle Humes Learning To Be At Peace With Uncertainty]]
 - Moeilijke beslissingen over mensen of koers uitstellen kost steeds meer; Grover pleit voor snel handelen met hoofd boven gevoel. — [[0143 - The Man Who Coached Michael Jordan AND Kobe Bryant To WIN! Tim Grover]]
@@ -16,16 +17,19 @@ afleveringen: 33
 - Beslis bij ± 70% van de informatie; wachten op 100% is te laat. Niet beslissen is erger dan een verkeerde beslissing. — [[0151 - Dermalogica Founder Building A Billion Dollar Business While Looking Afte]]
 - Beslissers kunnen zich maar op een handvol dingen focussen; te veel info vervuilt. — [[0162 - Malcolm Gladwell Working From Home Is Destroying Us!]]
 - Besluiten snel nemen als iets niet klopt omdat besluiteloosheid het slechtste is. — [[0213 - David Moyes Reveals The Truth About Managing The Worlds Greatest Teams]]
+- Besluiten op uitgesproken principes, zodat anderen zelf kunnen beslissen en vertrouwen groeit. — [[0325 - Hinge Dating App CEO Everyone Said Hinge Was A TERRIBLE idea! The 7 Love]]
 - Uitgeruste mensen maken minder cognitieve fouten, beter oordeel en reageren sneller. — [[0373 - The Woman Who Helps Athletes Sleep Stop Having Showers Just Before Bed! N]]
 - Met de informatie die je hebt beslissen in plaats van wachten op perfecte data. — [[0409 - Mike Baker (Ex-CIA Spy) China Is Preparing & We're Not Paying Attention!]]
 - Beslissingen nemen, ook foute, bouwt zelfvertrouwen op; neem geen beslissingen in een emotionele toestand. — [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]]
 - Neem besluiten met de beste beschikbare informatie, accepteer onzekerheid (Obama's 51%) en veroordeel jezelf niet achteraf. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]]
 - Beslissen met onvolledige informatie en je beslissing 'owne'; hindsight bias vermijden. — [[0533 - Secret Service Agent Never Label Someone A Narcissist! This Habit Makes P]]
+- Hormozi's belangrijkste hefboom: ononderbroken onbeslist blijven kost het meest. — [[0599 - Why Are You Still Letting Fear Control Your Future]]
 - Hij bepaalt vooraf het beste en slechtste scenario en vraagt zich bij twijfel af wat de zwarte superheld zou doen. — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]]
 
 ## Advies
 - **Leg de avond ervoor je kleren klaar en kies geen beslissing die je later moet herstellen.** — Zo laat je geen 'kruimels' achter die je later moet opruimen. — [[0060 - Lessons From 50 Of The Worlds Greatest Minds with Jake Humphrey]] `02:03`
 - **Luister naar je intuïtie en onderdruk haar niet met logica en data.** — Haar grootste fouten kwamen door het negeren van het signaal. — [[0085 - Mary Portas - How To Stop Living A Life That Isn't True To You]] `51:02`
+- **Beoordeel je beslissingen op het proces waarmee je ze nam, niet op de uitkomst.** — Uitkomsten zijn deels geluk; zo houd je meer controle. — [[0104 - Life Changing Lessons From 100 Of The World’s Greatest Minds]] `04:39`
 - **Leg je eigen waarden vast en toets beslissingen eraan.** — Zonder duidelijk geloof word je in een storm meegezogen en wordt beslissen mentaal uitputtend; later kun je terugkijken dat je op principe handelde. — [[0115 - The “Winning Expert” How To Become The Best You Can Be Sir David Brailsfo]] `54:32`
 - **Verwoord grote beslissingen hardop aan vertrouwde mensen.** — Als je het niet kunt uitleggen, ben je er nog niet. — [[0115 - The “Winning Expert” How To Become The Best You Can Be Sir David Brailsfo]] `55:02`
 - **Pas de 'robot-oefening' toe bij een lastige beslissing.** — Angst voor reacties en gevolgen vertekent je denken; zonder die ruis kom je snel bij de objectief beste keuze. — [[0115 - The “Winning Expert” How To Become The Best You Can Be Sir David Brailsfo]] `56:35`
@@ -46,6 +50,9 @@ afleveringen: 33
 - **Gebruik zes denkhoeden bij een lastige beslissing.** — Je kunt alleen kiezen op basis van wat je bewust ziet; veel mensen dragen altijd dezelfde hoed. — [[0259 - The Brain Coach To The World's Top Leaders & Billionaires! 10 Steps To Ne]] `22:15`
 - **Neem je promotie of verhuizing niet mindless aan: stel eerst vragen.** — Je kunt vastzitten door succes: managen in plaats van doen. — [[0260 - The Psychology Master The Colour That Makes You Attractive, How Your Name]] `08:10`
 - **Controleer een beslissing op uitbreiding versus krimp.** — Een juiste keuze voelt expansief, ook als je nerveus bent. — [[0304 - Mel Robbins Saying These 2 Words Will Fix Your Anxiety! The New Trick For]] `10:52`
+- **Beslis op expliciete principes en leg die uit.** — Dat bouwt vertrouwen, laat anderen zonder jou beslissen en vervangt 'omdat de CEO het zegt'. — [[0325 - Hinge Dating App CEO Everyone Said Hinge Was A TERRIBLE idea! The 7 Love]] `59:29`
+- **Herzie je cultuurprincipes als het bedrijf groeit.** — Wat bij 100 mensen werkte, creëert in een bedrijf van 300 silo's. — [[0325 - Hinge Dating App CEO Everyone Said Hinge Was A TERRIBLE idea! The 7 Love]] `1:04:06`
+- **Vraag jezelf eerlijk af wat goed en slecht ging en vraag feedback, zodat je niet dezelfde fouten blijft maken.** — Zonder eerlijke zelfbeoordeling word je niet beter, zowel in herstel als in ondernemen. — [[0325 - Hinge Dating App CEO Everyone Said Hinge Was A TERRIBLE idea! The 7 Love]] `58:28`
 - **Als je vastzit of de weg kwijt bent, begin gewoon te lopen.** — Perspectief verandert alleen door beweging; stilstaan is wachten op de ondergang. — [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]] `50:34`
 - **Neem beslissingen met scenarioplanning.** — Dit is zijn basismethode. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `2:04:47`
 - **Vertrouw de beste informatie boven vage beloftes: wacht niet op iemand die je zegt dat het volgende week gebeurt.** — Wachten kostte hem eerder een kans toen anderen wel overstaken. — [[0374 - Francis Ngannou Breaks Down Sharing Heartbreaking Story I Don't Know The]] `51:13`
@@ -63,6 +70,9 @@ afleveringen: 33
 - **Gebruik het PLAN-model voor moeilijke gesprekken: Purpose, Listen, Ask, Next steps.** — Het houdt je op koers en vermindert piekeren achteraf. — [[0533 - Secret Service Agent Never Label Someone A Narcissist! This Habit Makes P]] `10:52`
 - **Neem een beslissing met de informatie die je hebt en eigen die als je niet in een emotionele toestand zit.** — Honderd procent zekerheid bestaat alleen achteraf; niet beslissen is vaak de slechtste keuze. — [[0533 - Secret Service Agent Never Label Someone A Narcissist! This Habit Makes P]] `59:41`
 - **Onderzoek je relatie met onzekerheid.** — Onzekerheid verlaagt het vermogen om te beslissen. — [[0533 - Secret Service Agent Never Label Someone A Narcissist! This Habit Makes P]] `1:00:12`
+- **Besteed je zwaarste denkwerk niet uit aan AI.** — Modellen stemmen met alles in, geven wisselende antwoorden en je wordt er dommer van. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `07:43`
+- **Maak een beslissing in plaats van opties open te houden.** — Onbeslist blijven kan eeuwig duren. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `42:28`
+- **Bepaal wat je wilt voordat je kiest tussen opties of een partner.** — Wanneer je weet wat je wilt, kun je de wereld daarop uitlijnen. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `1:47:18`
 - **Wees deliberaat én besluitvaardig.** — Dat zijn de twee eigenschappen die leiders in complexe tijden nodig hebben. — [[0603 - Pete Buttigieg Saving the American Dream Before Time Runs Out]] `17:28`
 - **Neem je besluit om een openbaar ambt te zoeken serieus, ook voor je gezin.** — Het gewicht is groot, vooral met kinderen. — [[0603 - Pete Buttigieg Saving the American Dream Before Time Runs Out]] `09:15`
 - **Bepaal bij elke beslissing het beste en slechtste scenario.** — Als je beide kent, voel je je beter bij elke onderneming. — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]] `1:36:16`
@@ -73,6 +83,7 @@ afleveringen: 33
 - Beoordeel een beslissing niet op de uitkomst: goede beslissingen kunnen slecht uitpakken en slechte goed. Teams verwarren zo geluk met genialiteit; kijk naar de kwaliteit van het besluitproces. — [[0062 - World Leading Psychologist How to Succeed in Life & Work - Jamil Qureshi]] `14:58`
 - Ondernemerstrekken zoals besluitvaardigheid en een gezonde houding tegenover risico zijn deels aangeboren, maar je kunt een ondernemer wel beter maken (zelf deed Nick een MBA). Wie risicomijdend is, begint niet. — [[0097 - Moonpig Founder How I Built A $150 Million Business WITHOUT Sacrifice Nic]] `02:36`
 - Bij de MBA zaten slimmere mensen die prachtige presentaties met vijf strategische opties maakten, maar soms moet je zonder perfecte kennis kiezen en gaan. Beslissen telt meer dan perfecte analyse. — [[0097 - Moonpig Founder How I Built A $150 Million Business WITHOUT Sacrifice Nic]] `03:07`
+- Consistentie van geest komt uit inzicht in de kwaliteit van je beslissingsproces. Een goede beslissing kan een slechte uitkomst hebben en andersom; wie beslissingen aan uitkomsten meet, verwart geluk met genialiteit. — [[0104 - Life Changing Lessons From 100 Of The World’s Greatest Minds]] `04:09`
 - Brailsford schrijft zijn waarden op en toetst elke zware beslissing daaraan, zodat hij later kan zeggen dat hij op principe handelde en niet op het moment. — [[0115 - The “Winning Expert” How To Become The Best You Can Be Sir David Brailsfo]] `54:32`
 - Een beslissing hardop uitleggen aan vertrouwde mensen helpt: kun je het niet uitleggen, dan ben je er nog niet. Hij neemt de beslissing pas als hij 'verankerd' is, dan zonder aarzelen. — [[0115 - The “Winning Expert” How To Become The Best You Can Be Sir David Brailsfo]] `55:02`
 - Beslissen zonder emotie en zonder consequenties ('robots', 'er gebeurt niets slechts') maakt de geest vrij; het toont wat de objectieve beste keuze is. Daarna weeg je de emotionele gevolgen apart mee. — [[0115 - The “Winning Expert” How To Become The Best You Can Be Sir David Brailsfo]] `56:35`
@@ -98,6 +109,9 @@ afleveringen: 33
 - Moyes brak met een goed team dat veroudering liet zien (Mark Noble en anderen) en haalde nieuwe spelers omdat zijn ervaring zei dat je anders achter de feiten aanloopt; hij zegt nu minder te geven om kritiek omdat hij niet veel kansen meer krijgt. — [[0213 - David Moyes Reveals The Truth About Managing The Worlds Greatest Teams]] `37:45`
 - Zes denkhoeden helpt vastzittende beslissingen: elke kleur dwingt je één invalshoek volledig in te nemen, zodat je besluit op alle informatie en niet vanuit één vaste bril. — [[0259 - The Brain Coach To The World's Top Leaders & Billionaires! 10 Steps To Ne]] `22:15`
 - Het gevoel bij een beslissing helpt: een juiste, bij je passende keuze geeft ook als ze eng is een gevoel van uitbreiding; een verkeerde geeft een gevoel van krimpen en leegloop. — [[0304 - Mel Robbins Saying These 2 Words Will Fix Your Anxiety! The New Trick For]] `10:21`
+- Beslissen vanuit uitgesproken principes in plaats van 'omdat de CEO het zegt' schept vertrouwen en laat anderen zelfstandig beslissen. De taak van de CEO wordt het bouwen van de cultuur die goede beslissingen maakt, omdat hij niet dicht genoeg bij de informatie kan blijven. — [[0325 - Hinge Dating App CEO Everyone Said Hinge Was A TERRIBLE idea! The 7 Love]] `58:59`
+- Wat bij 10-50 mensen werkt, werkt niet bij 300: radical trust (beslissingen naar beneden duwen) leidt in een groot bedrijf tot silo's en micro-optimalisaties. In een groot bedrijf moet beslissingsmacht deels worden binnengehaald en continu gesprek worden gevoerd; de oprichter bemoeide zich eerst onzichtbaar met junioren. — [[0325 - Hinge Dating App CEO Everyone Said Hinge Was A TERRIBLE idea! The 7 Love]] `1:04:06`
+- De beste beslissers zijn de mensen dicht bij het werk, maar strategie en grote sprongen moeten via voortdurend gesprek worden samengebracht; McLeod zit nu vaker met junioren in de kamer. — [[0325 - Hinge Dating App CEO Everyone Said Hinge Was A TERRIBLE idea! The 7 Love]] `1:06:40`
 - Emoties onderdrukken werkt niet, maar je laten leiden door emoties ook niet. Je gebruikt een rekensom waar emoties een component van zijn naast logica, toekomst, doelen, gezin, werk en financiën. 'Embrace your emotions, but don't let them embrace you.' — [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]] `47:28`
 - Als je geen richting weet, loop dan gewoon: je perspectief verandert pas als je beweegt, en de ergste uitkomst is dat je de andere kant op moet. Stilstaan is wachten tot je verhongert. — [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]] `50:34`
 - Overdenken en piekeren om zekerheid te krijgen werkt niet: in het leger heb je nooit alle informatie en tegen de tijd dat je alles weet is alles veranderd. Neem de kleinst mogelijke beslissing en de kleinst mogelijke stap. — [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]] `52:07`
@@ -129,6 +143,15 @@ afleveringen: 33
 - Veel mensen kiezen de zekere ellende van nu boven de onzekerheid van veranderen (baan opzeggen), omdat ze onzekerheid vermijden. — [[0533 - Secret Service Agent Never Label Someone A Narcissist! This Habit Makes P]] `1:00:12`
 - O'Neal belde als politieagent de vader van een dronken 16-jarige in plaats van hem te laten arresteren; zijn vrouw zou het omgekeerde gedaan hebben. Het punt: beiden eigenden hun beslissing met de info van dat moment. — [[0533 - Secret Service Agent Never Label Someone A Narcissist! This Habit Makes P]] `1:01:14`
 - Spijt hoort bij wie je geworden bent: als je het anders had gedaan, was je iemand anders. O'Neal ziet geen beslissing die hij anders zou doen en gebruikt fouten om te leren in plaats van hindsight bias; Steven ziet spijt als bron van zelfinzicht. — [[0533 - Secret Service Agent Never Label Someone A Narcissist! This Habit Makes P]] `1:17:09`
+- Het uitbesteden van denken aan AI is nu nog slecht: je krijgt hem overal toe om in te stemmen, verschillende modellen geven verschillende antwoorden, en onderzoek stelt dat delegeren je dommer maakt. ⚠️ — [[0599 - Why Are You Still Letting Fear Control Your Future]] `07:43`
+- De eerste ondernemersadvies: beslis of je meer geeft om jouw toekomst dan wat anderen daarvan vinden; er moet een versie van jou 'sterven'. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `26:07`
+- Later wordt het niet makkelijker maar het aantal deuren (keuzes) neemt toe; vroeg is het advies het meest specifiek en dus het eenvoudigst: entiteit, bankrekening, betaalverwerker. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `31:42`
+- De winst van een bestaande, onaangeroerde keuze (zoals vrijheid) is nietszeggend: de beste dingen komen na het nemen van een keuze en het achterlaten van andere deuren, dus 'optionsmaxxen' is een valkuil. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `41:57`
+- Vastlopen komt bijna altijd door onbeslisten: in een feedbacklus kom je vanzelf vooruit, een onbeslist besluit kan eeuwig blijven liggen. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `42:28`
+- Pivoteer als een fundamentele aanname van je bedrijf is weerlegd; blijf doorzetten als het alleen langzamer of lastiger gaat dan gewenst. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `1:04:32`
+- Als je partner je ambitie niet steunt: bepaal wat je wilt en welke ruil je accepteert; Arthur Brooks' voorbeeld: Ferrari naar een restaurant alleen versus Camry naar Denny's met vijf vrienden. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `1:45:46`
+- Uitzoeken wat je wilt is 99% van het werk; het halen is makkelijk (zijn vroegere baas). — [[0599 - Why Are You Still Letting Fear Control Your Future]] `1:47:18`
+- Gevoelens zijn als het weer; met 36 'bottom 10%'-dagen per jaar is een slechte dag statistisch normaal. Emotioneel ongemak is geen reden om je koers te veranderen. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `2:16:45`
 - Hij zou alleen kandideren als hij ziet wat het ambt op dat moment nodig heeft en wat hij daaraan toevoegt; een besluit om te kandideren weegt voor je gezin zwaarder sinds hij kinderen heeft. Op de vraag naar zijn inclinatie voor 2028 zei hij 'meer geneigd dan niet'. — [[0603 - Pete Buttigieg Saving the American Dream Before Time Runs Out]] `10:46`
 - Met psilocybine kreeg hij helderheid over zakelijke, familie- en relatieproblemen, inclusief de motieven van zakenpartners; hij geloofde dat het echt was. ⚠️ — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]] `55:17`
 - Tot het definitieve startsein is gegeven kan een president de koers nog omkeren, zegt Pape op basis van zijn adviezen aan het Witte Huis. — [[0630 - Iran War Expert If This Escalation Continues, 2027 Will Be Devastating!]] `26:37`
@@ -149,4 +172,4 @@ afleveringen: 33
 - **Beslissen met beste en slechtste scenario**: Bepaal het beste denkbare resultaat → Bepaal het slechtst denkbare resultaat → Weet je dan nog niet wat te doen: vraag wat de held in jouw verhaal zou doen → Doe dat met opgeheven hoofd, alsof het goed afloopt — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]] `1:36:16`
 
 ## Verwant
-[[Leadership]], [[Resilience]], [[Relationships]], [[Purpose]], [[Entrepreneurship]], [[Work-life balance]], [[Empathy]], [[Communication]], [[Career]], [[Happiness]], [[Parenting]], [[Motivation]], [[Mental health]], [[Creativity]], [[Family]]
+[[Leadership]], [[Relationships]], [[Resilience]], [[Purpose]], [[Entrepreneurship]], [[Empathy]], [[Work-life balance]], [[Communication]], [[Parenting]], [[Career]], [[Motivation]], [[Habit]], [[Happiness]], [[Hiring]], [[Emotional regulation]]

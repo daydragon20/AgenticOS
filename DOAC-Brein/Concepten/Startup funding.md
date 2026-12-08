@@ -16,4 +16,4 @@ afleveringen: 2
 - Ze dacht nooit dat het bedrijf zou mislukken, ook niet toen ze de salarissen met een creditcard betaalden en zonder verwarming werkten; geld is slechts geld, het bouwen is het moeilijke deel. — [[0092 - NotOnTheHighStreet.com Founder Rapid Success Lead To My Darkest Days Holl]] `32:02`
 
 ## Verwant
-[[Identity]], [[Courage]], [[Role model]], [[Marginal gains]], [[Trauma & rouw]], [[Entitlement]], [[PTSD]], [[Integrity]], [[Childhood trauma]], [[Validation]], [[Emotional regulation]], [[Running]], [[Suicidal ideation]], [[Decompression]], [[Cheerfulness]]
+[[Identity]], [[Role model]], [[Emotional regulation]], [[Resilience]], [[Sense of purpose]], [[PTSD]], [[Trauma & rouw]], [[Courage]], [[Childhood trauma]], [[Participation trophy]], [[Masculinity]], [[Running]], [[Striving]], [[Entitlement]], [[Integrity]]

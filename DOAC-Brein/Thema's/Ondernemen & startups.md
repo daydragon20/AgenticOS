@@ -6,7 +6,7 @@ type: thema
 110 afleveringen.
 
 ## Kernconcepten
-[[Work-life balance]], [[Entrepreneurship]], [[Resilience]], [[Leadership]], [[Hiring]], [[Product-market fit]], [[Company culture]], [[Authenticity]], [[Imposter syndrome]], [[Delegation]], [[Artificial intelligence]], [[Self-awareness]], [[Focus]], [[Mentorship]], [[Purpose]], [[Social media]], [[Failure]], [[Burnout]], [[Parenting]], [[Loneliness]], [[Grief]], [[Anxiety]], [[Therapy]], [[Sales]], [[Community]], [[Goal setting]], [[Happiness]], [[Gratitude]], [[Sleep]], [[Innovation]], [[Competition]], [[Empathy]], [[Relationships]], [[Mental health]], [[Ownership]], [[Risk taking]], [[Compound interest]], [[Remote work]], [[Trust]], [[Ego]]
+[[Work-life balance]], [[Entrepreneurship]], [[Resilience]], [[Leadership]], [[Hiring]], [[Product-market fit]], [[Company culture]], [[Authenticity]], [[Imposter syndrome]], [[Delegation]], [[Artificial intelligence]], [[Self-awareness]], [[Focus]], [[Mentorship]], [[Purpose]], [[Social media]], [[Failure]], [[Burnout]], [[Parenting]], [[Loneliness]], [[Grief]], [[Anxiety]], [[Therapy]], [[Sales]], [[Relationships]], [[Community]], [[Goal setting]], [[Happiness]], [[Gratitude]], [[Sleep]], [[Innovation]], [[Competition]], [[Empathy]], [[Mental health]], [[Ownership]], [[Networking]], [[Risk taking]], [[Compound interest]], [[Remote work]], [[Trust]]
 
 ## Afleveringen
 - [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]]

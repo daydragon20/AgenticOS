@@ -18,4 +18,4 @@ afleveringen: 3
 - 'Wie schiep God?' is volgens Huff een categoriefout: een God die van nature geen begin heeft is een onbewogen beweger, zoals vragen 'hoe ruikt blauw'. ⚠️ — [[0561 - Christianity Expert The Historical Case for Jesus]] `1:55:58`
 
 ## Verwant
-[[Artificial intelligence]], [[Consciousness]], [[Meditation]], [[Identity]], [[Accountability]], [[Intimacy]], [[Free speech]], [[Trust]], [[Misinformation]], [[Anger]], [[Information diet]], [[Divide and rule]], [[Strength]], [[Echo chamber]], [[Polarization]]
+[[Artificial intelligence]], [[Consciousness]], [[Meditation]], [[Identity]], [[Echo chamber]], [[Fear]], [[Automation]], [[Information diet]], [[Intimacy]], [[Trump]], [[Lifelong learning]], [[Disgust]], [[Attention]], [[Bureaucracy]], [[Free speech]]

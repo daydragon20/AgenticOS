@@ -22,4 +22,4 @@ afleveringen: 2
 - Binnen seconden schatten mensen je status in; wie zichzelf van 'worker' naar 'key person of influence' verschuift, krijgt ander gedrag en tarieven (voorbeeld financieel planner: 500 dollar vs. 10.000 per dag). — [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]] `01:43:15`
 
 ## Verwant
-[[Parasocial relationship]], [[Leverage]], [[Entrepreneurial pyramid]], [[Personal brand]], [[Dunbar's number]], [[Baby boomers]], [[Situational model]], [[Pitch publish product profile partnerships]], [[Product-market fit]], [[Work-life balance]], [[Power law]], [[Environment]], [[Entrepreneurial apprenticeship]], [[Intellectual property]], [[Goal setting]]
+[[Leverage]], [[Parasocial relationship]], [[Entrepreneurial apprenticeship]], [[Environment]], [[Intellectual property]], [[Work-life balance]], [[AI]], [[Product-market fit]], [[Situational model]], [[Pareto distribution]], [[Dunbar's number]], [[Customer needs analysis]], [[Side hustle]], [[Compound growth]], [[Power law]]

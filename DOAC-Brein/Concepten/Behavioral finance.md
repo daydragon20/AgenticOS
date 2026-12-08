@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 2
+afleveringen: 3
 ---
 # Behavioral finance
 
-*Komt voor in 2 aflevering(en).*
+*Komt voor in 3 aflevering(en).*
 
 ## Hoe gasten het zien
 - Beleggersgedrag (kopen en verkopen uit angst) bepaalt het rendement meer dan het fonds zelf. — [[0495 - Finance Expert The Truth About Buying a House and How Her 652015 Rule Bui]]
@@ -17,6 +17,7 @@ afleveringen: 2
 - **Bekijk je beleggingen niet continu.** — Wie vaak kijkt neemt minder risico en haalt lager rendement. — [[0576 - Money Expert Buying A House Is A Mistake! Becoming Rich is Simple But You]] `04:38`
 
 ## Inzichten
+- Beleggingsapps gamificeren je om te handelen, en handelaren verliezen geld. Beleggen moet saai en een beetje lelijk zijn, zodat je er niet de hele dag aan zit. — [[0423 - The Top 7 Money Making Hacks For 2025 That Are PROVEN To Work! Do Not Buy]] `05:11`
 - Beleggen vóór je buffer er is, dwingt je bij een noodgeval tegen verlies te verkopen of schulden aan te gaan; daarom komen stap 1 tot 3 eerst. — [[0495 - Finance Expert The Truth About Buying a House and How Her 652015 Rule Bui]] `16:26`
 - Beleggers die vaak kopen en verkopen presteren slechter dan het fonds zelf waarin ze zitten; Fidelity vond dat dode rekeninghouders het best presteerden omdat ze niets aanraken. ⚠️ — [[0495 - Finance Expert The Truth About Buying a House and How Her 652015 Rule Bui]] `49:55`
 - Kies een portefeuille waarvan je rustig kunt blijven houden tijdens dalingen; wat je kunt volhouden telt meer dan het rendement op papier. — [[0495 - Finance Expert The Truth About Buying a House and How Her 652015 Rule Bui]] `51:27`
@@ -28,4 +29,4 @@ afleveringen: 2
 - Vrouwen zijn waarschijnlijk betere beleggers: ze zijn minder overmoedig en handelen minder; mannen traden 45 procent vaker met 1,4 procent lager rendement (UC Berkeley). ⚠️ — [[0576 - Money Expert Buying A House Is A Mistake! Becoming Rich is Simple But You]] `01:36:05`
 
 ## Verwant
-[[Compound interest]], [[Index fund]], [[Opportunity cost]], [[Hedonic treadmill]], [[Debt repayment]], [[Passive income]], [[Joint finances]], [[Emergency fund]], [[Target date fund]], [[Credit score]], [[652015 rule]], [[Money mindset]], [[Ostrich effect]], [[Artificial intelligence]], [[Identity]]
+[[Compound interest]], [[Index fund]], [[Cryptocurrency]], [[Leverage]], [[Target date fund]], [[Lifestyle inflation]], [[Opportunity cost]], [[Qualified small business stock]], [[Tax avoidance]], [[Automation]], [[Endurance]], [[Real estate]], [[Dollar cost averaging]], [[Dopamine]], [[Conscious spending plan]]

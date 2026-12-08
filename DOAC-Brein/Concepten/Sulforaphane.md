@@ -15,4 +15,4 @@ afleveringen: 2
 - **Neem Brusselse spruiten of sulforafaan-supplement.** — Sulforafaan activeert de NRF-stressrespons. — [[0565 - Can You Really Reverse Aging The 8-Week Test That Made Cells 75% Younger]] `1:40:22`
 
 ## Verwant
-[[Sauna]], [[Autophagy]], [[Red light therapy]], [[Intermittent fasting]], [[Alcohol]], [[Exercise]], [[Ketosis]], [[Polyphenols]], [[Epigenome]], [[APOE4]], [[Veganism]], [[Traumatic brain injury]], [[Mitophagy]], [[DNA damage]], [[Bisphenol A]]
+[[Alcohol]], [[Intermittent fasting]], [[Epigenome]], [[Red light therapy]], [[Exercise]], [[Autophagy]], [[Sauna]], [[Ketosis]], [[Polyphenols]], [[Time-restricted eating]], [[Slaap]], [[Healthspan]], [[Mitophagy]], [[Tabata]], [[CBT]]

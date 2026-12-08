@@ -17,4 +17,4 @@ afleveringen: 1
 - Landen met veel kinderen zijn dynamischer en machtiger; Europa zit in een demografische doodsspiraal en moet veel meer kinderen krijgen. ⚠️ — [[0548 - The Man Warning The West Trump Is Changing The World Behind The Scenes!]] `48:30`
 
 ## Verwant
-[[Parenting]], [[Consequences over feelings]], [[GDP per capita]], [[Chaos and order]], [[Capital flight]], [[Socialism]], [[Net zero]], [[Leadership]], [[Nuclear proliferation]], [[Sphere of influence]], [[Welfare state]], [[Rules-based order]], [[Power vacuum]], [[Multipolar world]], [[Elite overproduction]]
+[[Immigration]], [[Net zero]], [[Elite overproduction]], [[GDP per capita]], [[Socialism]], [[Automation]], [[Capital flight]], [[Nuclear deterrence]], [[Universal basic income]], [[Nuclear proliferation]], [[Tax base]], [[Accelerationism]], [[Multipolar world]], [[Artificial intelligence]], [[Rules-based order]]

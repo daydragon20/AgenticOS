@@ -20,4 +20,4 @@ afleveringen: 1
 - **Anaconda vangen volgens Rosolie (en wat misging)**: Vang een slang bij de staart → Daarna pas de kop controleren → Pak nooit de kop eerst bij een grote anaconda: ze wikkelt zich om je armen — [[0551 - I Met An Uncontacted Tribe They Killed My Friend!]] `1:14:13`
 
 ## Verwant
-[[Technology and AI]], [[Persistence under uncertainty]], [[Mentorship]], [[Persistence]], [[Purpose]], [[Indigenous knowledge]], [[Failure]], [[Conservation]], [[News media]], [[Fundraising]], [[Relationships]], [[Climate]], [[Optimism]], [[Deforestation]], [[Social media]]
+[[Resilience]], [[Persistence under uncertainty]], [[Relationships]], [[Plant medicine]], [[Spirituality]], [[Indigenous knowledge]], [[Nature connection]], [[Anterior midcingulate cortex]], [[Persistence]], [[Survivorship bias]], [[Social media]], [[News media]], [[Deforestation]], [[Climate]], [[Fundraising]]

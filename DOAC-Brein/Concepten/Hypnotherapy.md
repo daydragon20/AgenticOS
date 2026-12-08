@@ -16,4 +16,4 @@ afleveringen: 1
 - **Hypnotherapiesessie zoals de gast doet**: Ga in een kamer liggen of zitten met gesloten ogen. → De therapeut zet een scène neer en vertelt een verhaal van ongeveer 45 minuten. → Je hoeft niet elk woord te volgen; dwalen of inslapen mag. → Doe het na de training; de gast bouwt op naar twee keer per week. — [[0488 - Tom Aspinall The UFC Doesn't Want You To Know This! Jon Jones Wasn't Livi]] `1:32:42`
 
 ## Verwant
-[[Parenting]], [[Toxic relationships]], [[Consistency]], [[Career transition]], [[Mental toughness]], [[Imposter syndrome]], [[Financial stress]], [[Self-defense]], [[Visualization]], [[Nutrition]], [[Anxiety]], [[Autism]], [[Social media]], [[OCD]], [[Ego]]
+[[Resilience]], [[Visualization]], [[Fear]], [[Ambition]], [[Recovery]], [[Martial arts]], [[OCD]], [[Consistency]], [[Mental toughness]], [[Imposter syndrome]], [[Anxiety]], [[Autism]], [[Nutrition]], [[Social media]], [[Parenting]]

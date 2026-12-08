@@ -17,4 +17,4 @@ afleveringen: 2
 - Bij lage testosteron helpt vaak herstel van DHEA, D3 en SHBG-factoren, zodat het lichaam zelf weer hormonen maakt zonder externe hormonen. ⚠️ — [[0344 - World No. 1 Biohacking Expert I Tested 100,000 People's DNA. This Diet Wi]] `27:05`
 
 ## Verwant
-[[Loneliness]], [[Testosterone]], [[Sleep]], [[Sodium]], [[Catecholamine]], [[Habit]], [[Glycemic profile]], [[Omega-3]], [[Toxins]], [[Homocysteine]], [[Inflammation]], [[Methylation]], [[Insulin resistance]], [[Biomarkers]], [[MTHFR]]
+[[Loneliness]], [[Testosterone]], [[Sleep]], [[Hydrogen water]], [[Hypertension]], [[Vitamin B12]], [[Arthritis]], [[Breathwork]], [[Catecholamine]], [[Supplements]], [[Grounding]], [[ADHD]], [[Habit]], [[Routine]], [[Strength training]]

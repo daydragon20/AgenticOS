@@ -19,4 +19,4 @@ afleveringen: 1
 - Zelfs als men materiaal vindt, weet men niet of er sinds de bombardementen elders meer is verrijkt, zoals bij de WMD-zoektocht in Irak; de angst voor overdracht aan Hezbollah of de Houthi's groeit. — [[0562 - Are We Trapped In An Unwinnable War With Iran]] `1:02:01`
 
 ## Verwant
-[[Air power]], [[Escalation trap]], [[Nuclear proliferation]], [[Intelligence]], [[Horizontal escalation]], [[Escalation of commitment]], [[Sunk cost]], [[Suicide terrorism]], [[Regime change]], [[Adaptive systems]], [[Hegemonic transition]], [[Decapitation strike]], [[Political violence]], [[Strait of Hormuz]], [[Nuclear deal]]
+[[Escalation of commitment]], [[War of choice]], [[Hegemonic transition]], [[Regime change]], [[Nuclear proliferation]], [[Air power]], [[Intelligence]], [[Escalation trap]], [[Nuclear deal]], [[Legacy]], [[Political violence]], [[Strait of Hormuz]], [[Sunk cost]], [[Domestic politics]], [[Adaptive systems]]

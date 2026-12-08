@@ -25,4 +25,4 @@ afleveringen: 1
 - **Aanpak voor spontane hersentypes**: Schrijf een plan voor je leven → Maak slaap prioriteit → Eet 4 tot 5 keer per dag, overweeg keto of weinig simpele koolhydraten → Doe intensief aeroob sporten → Overweeg supplementen: L-tyrosine of focus-mix met ashwagandha, ginseng, rhodiola en choline — [[0236 - Doctor & Therapist To The Worlds Superstars Justin Bieber, Miley Cyrus &]] `01:43:21`
 
 ## Verwant
-[[Brain health]], [[Anterior cingulate gyrus]], [[Tiny habits]], [[SPECT imaging]], [[EMDR]], [[Myelination]], [[Progesterone]], [[Adenosine]], [[Hormone disruptors]], [[Vitamin D]], [[Neuroplasticity]], [[Delayed gratification]], [[Dopamine]], [[Intermittent fasting]], [[Four circles]]
+[[Four circles]], [[Hormone disruptors]], [[Forgiveness]], [[Cerebellum]], [[Anterior cingulate gyrus]], [[Progesterone]], [[Mild traumatic brain injury]], [[Dopamine]], [[Myelination]], [[Vitamin D]], [[Prefrontal cortex]], [[SPECT imaging]], [[Cortisol]], [[EMDR]], [[Intermittent fasting]]

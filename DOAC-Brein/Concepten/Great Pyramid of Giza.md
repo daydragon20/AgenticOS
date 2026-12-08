@@ -21,4 +21,4 @@ afleveringen: 1
 - Robert Bauvals Orion-correlatie zegt dat de drie piramides van Gizeh in het patroon van de Orionriem zijn gelegd; Hancock vindt dat dit ten onrechte door archeologen wordt weggezet. ⚠️ — [[0588 - Archaeology WARNING They Secretly Found Antarctica 300 Years Before Us -]] `1:00:02`
 
 ## Verwant
-[[Psychedelics]], [[Göbekli Tepe]], [[DMT]], [[Shamanism]], [[Nationalism]], [[Precession of the equinoxes]], [[Marriage]], [[Existential risk]], [[Flood myth]], [[Ancient maps]], [[Amazon geoglyphs]], [[Outsider]], [[Hubris]], [[Terra preta]], [[Mortality]]
+[[Hubris]], [[Terra preta]], [[Marriage]], [[Precession of the equinoxes]], [[Critical thinking]], [[Science]], [[Mortality]], [[Nationalism]], [[Younger Dryas impact hypothesis]], [[Lost civilization]], [[Existential risk]], [[Younger Dryas]], [[Nuclear war]], [[Consciousness]], [[DMT]]

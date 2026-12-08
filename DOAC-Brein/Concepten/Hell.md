@@ -20,4 +20,4 @@ afleveringen: 2
 - Het gelijkenisverhaal van de rijke man toont volgens Lennox niemand die uit de hel weg wil, wat zijn opvatting van gekozen afwezigheid van God ondersteunt. Wie God niet wil, krijgt dat. ⚠️ — [[0586 - Christian Apologist The Truth About Christianity (And Why Atheism Is Fadi]] `01:06:18`
 
 ## Verwant
-[[Problem of evil]], [[Grace]], [[Resurrection]], [[Consciousness]], [[Prayer]], [[New atheism]], [[Repentance]], [[Historical reliability of the Bible]], [[Biblical manuscripts]], [[Loneliness]], [[Expressive individualism]], [[Mythological drift]], [[Simulation theory]], [[Faith]], [[Evolution]]
+[[Problem of evil]], [[Grace]], [[Resurrection]], [[Consciousness]], [[Moral objectivism]], [[Repentance]], [[Community]], [[Evolution]], [[Loneliness]], [[Identity]], [[Meaning and purpose]], [[Intelligent design]], [[Artificial intelligence]], [[Prayer]], [[Gratitude]]

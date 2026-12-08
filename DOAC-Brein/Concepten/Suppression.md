@@ -12,4 +12,4 @@ afleveringen: 1
 - Ze rouwde ongeveer vier jaar zonder hulp: ze liep huilend naar school en glimlachte in de bus. Niemand begeleidde haar, ook al bood de directrice een gesprek aan; ze onderdrukte het verdriet en stopte het in doorwerken. — [[0085 - Mary Portas - How To Stop Living A Life That Isn't True To You]] `08:21`
 
 ## Verwant
-[[Parenting]], [[Meditation]], [[Boundaries]], [[Stress]], [[Gen Z]], [[Somatic]], [[Presence]], [[Leadership]], [[Patience]], [[Kindness economy]], [[Loneliness]], [[Divorce]], [[Innovation]], [[Business crisis]], [[Joy]]
+[[Emotional regulation]], [[Government]], [[Resilience]], [[Regret]], [[Intuition]], [[Fear]], [[Presence]], [[Status symbols]], [[Environment]], [[Work-life balance]], [[Divorce]], [[Productivity]], [[Labels]], [[Relationships]], [[Community]]

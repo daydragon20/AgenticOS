@@ -20,4 +20,4 @@ afleveringen: 1
 - **Instappen met een klein bedrag volgens Wood**: Kies een ETF die meerdere aandelen in één keer bevat, bijvoorbeeld ARKK. → Koop via een mobiele app elke maand of betaaldag een klein bedrag. → Houd het lang vast en kijk niet elke dag. → Lees het onderzoek op ark-invest.com om te begrijpen waarom je erin zit en wees je bewust dat je alles kunt verliezen. — [[0479 - World's No.1 Investing Expert The Big Shift Is Coming And This Investment]] `59:56`
 
 ## Verwant
-[[Career]], [[Conviction]], [[Leadership]], [[Tariffs]], [[Gene editing]], [[Convergence]], [[Productivity]], [[Passive investing]], [[Disruptive innovation]], [[Asset class]], [[Mentor]], [[Initiative]], [[Dollar-cost averaging]], [[Artificial intelligence]], [[Wright's Law]]
+[[Disruptive innovation]], [[Vibe coding]], [[Tariff]], [[Bitcoin]], [[Productivity]], [[Dollar cost averaging]], [[Initiative]], [[Career]], [[Artificial intelligence]], [[Innovation platform]], [[Demographics]], [[Humanoid robot]], [[Real GDP growth]], [[Asset class]], [[Leadership]]

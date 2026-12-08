@@ -17,4 +17,4 @@ afleveringen: 1
 - Vragen stellen in plaats van terugslaan verandert het frame van agressie naar nieuwsgierigheid en ontwapent iemand; bij kwetsende woorden is het vaak 'ik ben niet ok'. — [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]] `2:29:28`
 
 ## Verwant
-[[Boundaries]], [[Attachment style]], [[Presence]], [[Leadership]], [[Emotional intelligence]], [[Gaslighting]], [[Conflict repair]], [[Childhood trauma]], [[Validation]], [[Time-out]], [[Authenticity]], [[Emotional regulation]], [[Active listening]], [[People pleasing]], [[Grief support]]
+[[Active listening]], [[Emotional regulation]], [[Cognitive dissonance]], [[Presence]], [[Gaslighting]], [[Childhood trauma]], [[Kindness vs niceness]], [[Emotional intelligence]], [[Boundaries]], [[Time-out]], [[Attachment style]], [[Conflict repair]], [[Grief support]], [[Narcissism]], [[People pleasing]]

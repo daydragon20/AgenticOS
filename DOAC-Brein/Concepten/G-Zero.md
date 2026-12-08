@@ -14,4 +14,4 @@ afleveringen: 1
 - Zonder Amerikaans leiderschap en zonder vervanger krijg je een G-Zero: de machtigen maken regels die voor hen werken en de zwakken moeten dat accepteren. — [[0572 - Ian Bremmer Why the Real Crisis Comes After Trump]] `08:21`
 
 ## Verwant
-[[Prediction markets]], [[Unemployment]], [[Independence]], [[Inflation]], [[Midterm elections]], [[Regulation]], [[Electric vehicles]], [[Supply chain risk]], [[Geopolitical risk]], [[Populism]], [[Universal basic income]], [[Inequality]], [[Artificial intelligence]], [[Algorithm]], [[Technological sovereignty]]
+[[Inflation]], [[Supply chain risk]], [[Universal basic income]], [[AI governance]], [[Prediction market]], [[Regulation]], [[Nuclear enrichment]], [[Geopolitical risk]], [[Balance of power]], [[Artificial intelligence]], [[Midterm elections]], [[Populism]], [[Electric vehicles]], [[Technological sovereignty]], [[Critical minerals]]

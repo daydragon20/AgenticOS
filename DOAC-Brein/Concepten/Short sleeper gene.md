@@ -17,4 +17,4 @@ afleveringen: 1
 - Je kunt je ruwe DNA-data uit een commerciële test uploaden bij een tool als Prometheus (Walker heeft er geen band mee en kent de betrouwbaarheid niet) om je DEC2- en ADRB1-variant te zien. ⚠️ — [[0529 - No.1 Sleep Expert Magnesium Isn’t Helping You Sleep! This Sleep Habit Inc]] `1:49:19`
 
 ## Verwant
-[[REM sleep]], [[Melatonin]], [[Sleep debt]], [[Conflict]], [[PTSD]], [[Image rehearsal therapy]], [[DORA]], [[Fasting]], [[Suprachiasmatic nucleus]], [[Sleep banking]], [[Leptin and ghrelin]], [[Sleep regularity]], [[Deep sleep]], [[QQRT]], [[Insomnia]]
+[[Orexin]], [[Deep sleep]], [[PTSD]], [[Conditioned arousal]], [[Ashwagandha]], [[Conflict]], [[Sleep banking]], [[Melatonin]], [[Cortisol]], [[Dreams]], [[QQRT]], [[Sleep efficiency]], [[Fasting]], [[Image rehearsal therapy]], [[Magnesium]]

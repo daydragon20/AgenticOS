@@ -9,4 +9,4 @@ Legendarisch muziekproducent en mede-oprichter van Def Jam, die veertig jaar wer
 - [[0617 - How Do You Know When Your Art Is Actually Finished]] — Rubin ziet creativiteit niet als talent van enkelen maar als een manier van leven die we in school en werk worden afgeleerd
 
 ## Belangrijkste concepten
-[[Creativity]], [[Intuition]], [[Risk taking]], [[Indefensibility]], [[Creative process]], [[Deadline]], [[Meditation]], [[Self-trust]], [[Comparison]], [[Identity]], [[Reset]], [[Quitting]], [[Perfectionism]], [[Procrastination]], [[Synchronicity]]
+[[Creativity]], [[Intuition]], [[Risk taking]], [[Indefensibility]], [[Creative process]], [[Deadline]], [[Meditation]], [[Self-trust]], [[Comparison]], [[Identity]], [[Reset]], [[Quitting]], [[Perfectionism]], [[Procrastination]], [[Synchrony]]

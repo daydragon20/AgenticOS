@@ -1,13 +1,15 @@
 ---
 type: concept
-afleveringen: 7
+afleveringen: 10
 ---
 # Belief
 
-*Komt voor in 7 aflevering(en).*
+*Komt voor in 10 aflevering(en).*
 
 ## Hoe gasten het zien
 - Om te kunnen opofferen moet je er vast in geloven dat de beloning komt. — [[0001 - E1 Sacrifice, WorkLife Balance & Purpose]]
+- Overtuigingen in de computer sturen de chimp; ze zijn aanpasbaar door ze te onderzoeken en te vervangen door feiten die voor jou resoneren. — [[0096 - How To Take Full Control Of Your Mind Prof. Steve Peters, The Chimp Parad]]
+- Overtuigingen bepalen je leven; de meeste zijn onbewuste aannames over wie je bent en wat mogelijk is. — [[0106 - Jimmy Carr The Easiest Way To Live A Happier Life]]
 - Iemand die in je gelooft op een kantelmoment kan je carrière redden. — [[0196 - Peter Crouch Opens Up About His Dark Times & Crying Himself To Sleep]]
 - Een gedachte die je steeds herhaalt tot hij vastligt in de hersenen; meestal gebaseerd op het verleden. — [[0272 - Doctor Joe Dispenza Your Thoughts Are Making You Sick! You MUST Do This B]]
 - Een overtuiging is volgens Peer gewoon een gedachte die je vaak genoeg denkt; je kunt ze kiezen en bijwerken. — [[0282 - The No.1 Celebrity Therapist The WEIRD Trick To Get Your Sex Life Back, F]]
@@ -16,6 +18,10 @@ afleveringen: 7
 
 ## Advies
 - **Geloof volledig in de uiteindelijke beloning van je opoffering.** — Opofferen lukt alleen als je zeker weet dat het gaat lonen. — [[0001 - E1 Sacrifice, WorkLife Balance & Purpose]] `04:34`
+- **Vervang valse gedachten door feiten die voor jou resoneren, geen lege geruststelling.** — De chimp is straatwijs; valse complimenten laten hem agiteren, feiten kalmeren hem. — [[0096 - How To Take Full Control Of Your Mind Prof. Steve Peters, The Chimp Parad]] `41:28`
+- **Noteer 'grade A hits' in je telefoon.** — Ze stabiliseren de chimp. — [[0096 - How To Take Full Control Of Your Mind Prof. Steve Peters, The Chimp Parad]] `46:37`
+- **Analyseer je gewoonten en herschrijf de onderliggende overtuiging.** — De chimp raadpleegt vóór elke actie de computer. — [[0096 - How To Take Full Control Of Your Mind Prof. Steve Peters, The Chimp Parad]] `1:05:07`
+- **Onderzoek hoe je partners kiest in plaats van jezelf de schuld te geven.** — Een slechte ervaring kan generaliseren tot 'alle vrouwen zijn onbetrouwbaar'. — [[0096 - How To Take Full Control Of Your Mind Prof. Steve Peters, The Chimp Parad]] `1:07:10`
 - **Bied als leider vertrouwen in plaats van alleen kritiek.** — Vertrouwen tilt mensen op; een arm om de schouder werkt beter dan alleen de zweep. — [[0196 - Peter Crouch Opens Up About His Dark Times & Crying Himself To Sleep]] `56:36`
 - **Bij terugval of twijfel: ga zitten en verander je staat opnieuw.** — Als je merkt dat je niet meer gelooft, ben je teruggevallen op de emotie van je verleden. — [[0272 - Doctor Joe Dispenza Your Thoughts Are Making You Sick! You MUST Do This B]] `28:53`
 - **Bevraag je overtuigingen en vervang ze door betere.** — Een belief is een herhaalde gedachte; de geest maakt wat je denkt waar. — [[0282 - The No.1 Celebrity Therapist The WEIRD Trick To Get Your Sex Life Back, F]] `02:36`
@@ -25,6 +31,22 @@ afleveringen: 7
 
 ## Inzichten
 - Om op te offeren moet je 100% geloven dat het loont; Steven geloofde dat altijd, ook toen hij als arme student eten zocht bij afhaalzaken en pizza's meenam zonder te betalen. — [[0001 - E1 Sacrifice, WorkLife Balance & Purpose]] `04:21`
+- Verhalen als 'ik ben niet goed genoeg' zijn indrukken en gevoelen van de chimp, geen feiten. Niet de chimp smoren maar vragen wat hij zegt en dan bevragen en vervangen door waarheid, niet door lege geruststelling ('je bent knap'). — [[0096 - How To Take Full Control Of Your Mind Prof. Steve Peters, The Chimp Parad]] `40:57`
+- Feiten helpen alleen als ze voor jou resoneren; vind waarheden die jij gelooft (bijv. 'als ik ga socializen verhoog ik mijn kans'). Een vriend die rationeel meedenkt fungeert als jouw 'mens'. — [[0096 - How To Take Full Control Of Your Mind Prof. Steve Peters, The Chimp Parad]] `42:29`
+- Het gaat om wie je bent, niet wie je wilt zijn: 90% van de mensen is in de kern goed, maar onbeheerde chimps en schadelijke overtuigingen ('gremlins') verstoren dat; kijk in de spiegel naar de 'mens', niet naar de chimp. ⚠️ — [[0096 - How To Take Full Control Of Your Mind Prof. Steve Peters, The Chimp Parad]] `44:33`
+- 'Grade A hits' zijn waarheden die voor jou resoneren (bijv. niet iedereen vindt je aardig, er zijn fantastische mensen, je bent nooit alleen); noteer ze in je telefoon (Peters raadt aan om er vijf te laten uitdagen tot ze sterk zijn); het is geen wondermiddel. — [[0096 - How To Take Full Control Of Your Mind Prof. Steve Peters, The Chimp Parad]] `46:37`
+- De chimp kan niet met onzekerheid omgaan, dus word je er nooit gelukkig van. Leven is een dobbelsteenworp: je kunt de kans veranderen maar niet garanderen. Volwassenen kunnen alles aan, en dat feit kun je in je computer zetten. — [[0096 - How To Take Full Control Of Your Mind Prof. Steve Peters, The Chimp Parad]] `51:13`
+- Oorzaken van stress zijn meervoudig: een huidig probleem (pesten, geen partner), maar ook oude onverwerkte ervaringen die als prikkelbaarheid opduiken; bovenhalen en 'de computer opruimen' helpt. — [[0096 - How To Take Full Control Of Your Mind Prof. Steve Peters, The Chimp Parad]] `55:21`
+- Gewoonten zijn bewust of onbewust, losgekoppeld of gekoppeld aan drijfveren (eten) of aan slechte ervaringen; onderzoek is deels tegenstrijdig. Een onbewuste slechte gewoonte (chagrijnig thuiskomen) verander je door een overtuiging in je computer te zetten waarom het schadelijk is. — [[0096 - How To Take Full Control Of Your Mind Prof. Steve Peters, The Chimp Parad]] `1:04:05`
+- Na herhaalde slechte ervaringen generaliseert de chimp ('alle vrouwen zijn onbetrouwbaar'), waardoor wantrouwen een gewoonte wordt; kijk hoe je partners kiest (uiterlijk, humor, waarden) en analyseer in plaats van jezelf de schuld te geven. — [[0096 - How To Take Full Control Of Your Mind Prof. Steve Peters, The Chimp Parad]] `1:07:10`
+- 'Angst voor falen' bestaat niet; het is de angst om de gevolgen van falen niet aan te kunnen. Dat laatste is aan te pakken door gevolgen te benoemen en een plan te maken ('ik kan het aan'), waarna de angst voor niet slagen verdwijnt. ⚠️ — [[0096 - How To Take Full Control Of Your Mind Prof. Steve Peters, The Chimp Parad]] `1:10:13`
+- Een bewuste ochtendreset (zittend op de rand van het bed zeggen 'dit wordt een goede dag') werkt niet als brainwashing maar programmeert je computer (haal het beste uit de dag, geen negativiteit), zodat de chimp bij een tegenslag (een rekening) wordt herinnerd dat stressen geen zin heeft. — [[0096 - How To Take Full Control Of Your Mind Prof. Steve Peters, The Chimp Parad]] `1:11:46`
+- Een wissel van school op zijn zestiende liet hem zien dat je een verhaal bent dat je jezelf vertelt: niemand kende hem daar, dus kon hij een andere versie van zichzelf worden. — [[0106 - Jimmy Carr The Easiest Way To Live A Happier Life]] `04:17`
+- De overtuigingen die ons beperken zijn onbewuste aannames, zoals: ik ken niemand in showbusiness dus wordt het niets. Je leven is zo goed als wat je gelooft dat mogelijk is; 95 procent is hoe je ernaar kijkt en 5 procent wat je overkomt. ⚠️ — [[0106 - Jimmy Carr The Easiest Way To Live A Happier Life]] `07:25`
+- De kwart-levenscrisis draait om verantwoordelijkheid nemen: de lijn waarna je anderen niet meer kunt blameren ligt voor ieder anders, maar ergens trek je hem. — [[0106 - Jimmy Carr The Easiest Way To Live A Happier Life]] `30:05`
+- Het verlies van zijn religieus geloof was geen droge intellectuele stap maar een rush: dit is het ene leven dat je hebt en er is geen seconde te verspillen. — [[0106 - Jimmy Carr The Easiest Way To Live A Happier Life]] `31:38`
+- NLP-uitgangspunt: de kaart is niet het gebied. Je beleving van de wereld is niet de wereld; het is moeilijk, maar gemakkelijker om hoe je denkt te veranderen dan de wereld. — [[0106 - Jimmy Carr The Easiest Way To Live A Happier Life]] `1:26:31`
+- Wat je gelooft, bepaalt je leven en jij bent de barriere; mensen die zich zorgen maken om anderen zijn zelf de rem. — [[0106 - Jimmy Carr The Easiest Way To Live A Happier Life]] `1:28:06`
 - Harry Redknapp gaf hem op een dieptepunt bij Southampton zijn vertrouwen met een vaste plek; Crouch scoorde 16 keer na Kerstmis en kwam in de Engelse selectie en bij Liverpool. Iemand die in je gelooft op het juiste moment kan alles keren. — [[0196 - Peter Crouch Opens Up About His Dark Times & Crying Himself To Sleep]] `55:03`
 - Beter dan op een crisis wachten: laat je definiëren door een visie van de toekomst en voel de emotie ervan voordat die komt; wacht niet op rijkdom of relatie om succes of liefde te voelen. — [[0272 - Doctor Joe Dispenza Your Thoughts Are Making You Sick! You MUST Do This B]] `24:40`
 - Het moeilijkste aan verandering is niet dezelfde keuze maken als gisteren; mensen houden liever vast aan zelfbeklag en het verhaal van hun verleden dan aan een verhaal over hun toekomst. — [[0272 - Doctor Joe Dispenza Your Thoughts Are Making You Sick! You MUST Do This B]] `26:13`
@@ -39,6 +61,7 @@ afleveringen: 7
 - Je hoeft gebeurtenissen niet te veranderen, wel hoe je erover denkt: lawaaiige buren of een drukke forens kunnen anders voelen als je het anders benoemt. — [[0282 - The No.1 Celebrity Therapist The WEIRD Trick To Get Your Sex Life Back, F]] `07:18`
 - Bij een visualisatie waarbij je arm 'soepel als pasta' wordt, reikt de arm verder; Peer ziet dit als bewijs dat geloof het lichaam verandert. ⚠️ — [[0282 - The No.1 Celebrity Therapist The WEIRD Trick To Get Your Sex Life Back, F]] `12:27`
 - Erectieproblemen kunnen gedachtegestuurd zijn: wie denkt 'ik kan niet' maakt het waar, en wie het tegendeel gelooft (bijvoorbeeld via een opname) kan verbetering ervaren. ⚠️ — [[0282 - The No.1 Celebrity Therapist The WEIRD Trick To Get Your Sex Life Back, F]] `13:28`
+- Angst om fout te zitten komt van een keten van gedachten: wat anderen zeggen, afwijzing, eenzaamheid, sterven. Een kleine overtuiging kan zo aan een reeks vervolgovertuigingen vastzitten. — [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]] `20:42`
 - Verandering vraagt bewustwording van onbewuste overtuigingen, gewoonten en emoties. Volgens Dispenza is rond het midden van het leven 95 procent van wie we zijn geprogrammeerd (houdingen, overtuigingen, gewoonten, emotionele reacties). ⚠️ — [[0450 - Dr. Joe Dispenza Secret To Living Without Fear & Anxiety Forever! Your Mi]] `19:14`
 - Een overtuiging is een gedachte die je steeds opnieuw denkt. In meditatie kun je mentaal repeteren hoe je wilt zijn (bijv. met je ex of baas); herhaling installeert hardware en uiteindelijk software. — [[0450 - Dr. Joe Dispenza Secret To Living Without Fear & Anxiety Forever! Your Mi]] `33:23`
 - Een besluit tot verandering werkt als je het met zo'n sterke emotie neemt dat het een langetermijngeheugen wordt (weten waar en wanneer je koos). Dan geeft het lichaam geen waarschuwing meer dat je liegt. — [[0450 - Dr. Joe Dispenza Secret To Living Without Fear & Anxiety Forever! Your Mi]] `43:17`
@@ -47,8 +70,11 @@ afleveringen: 7
 - Zonder geloof maak je niets uit niets; geloof wordt gemeten in moeilijke tijden, als zelfs vrienden twijfelen en de telefoon niet rinkelt. — [[0619 - Adam Neumann The Real Story Behind WeWork and a $4 Billion Cab Ride]] `30:41`
 
 ## Protocollen
+- **Chimp laten praten en feiten tegenover zetten**: Stop de strijd met je emotie. → Vraag je chimp: wat probeer je me te vertellen, waar ben je bang voor? → Spreek het hardop uit zonder te oordelen en luister. → Toets: is dit feit of indruk? → Vervang valse gedachten door feiten die voor jou resoneren (niet door lege geruststelling). — [[0096 - How To Take Full Control Of Your Mind Prof. Steve Peters, The Chimp Parad]] `49:42`
+- **Grade A hits-lijst**: Kies ongeveer vijf waarheden die voor jou kloppen en overal gelden. → Laat een ander ze uitdagen tot ze sterk zijn. → Noteer ze in je telefoon. → Lees ze als je chimp onrustig is. — [[0096 - How To Take Full Control Of Your Mind Prof. Steve Peters, The Chimp Parad]] `46:37`
+- **Gewoonte aanpassen**: Bepaal of de gewoonte bewust of onbewust is. → Check of ze aan een drijfveer of een slechte ervaring gekoppeld is. → Vraag: is dit hoe ik wil zijn? → Zet een nieuwe overtuiging in je computer. → Plan hoe je een drijfveer (bv. eten) vervult zonder de gewoonte. — [[0096 - How To Take Full Control Of Your Mind Prof. Steve Peters, The Chimp Parad]] `1:04:36`
 - **Arm-oefening (geloof maakt flexibeler)**: Strek je rechterarm en draai hem achter je zo ver als kan; let op waar hij komt. → Sluit je ogen en zeg tegen je geest dat de arm een derde verder gaat; stel je spieren soepel voor, als gekookte pasta. → Open je ogen en draai opnieuw; merk dat je verder komt. — [[0282 - The No.1 Celebrity Therapist The WEIRD Trick To Get Your Sex Life Back, F]] `12:27`
 - **Besluit tot verandering vastleggen**: Kies expliciet welk aspect van je identiteit je wilt veranderen → Neem de beslissing met intense emotie en onthoud wanneer en waar → Schrijf de keuzes op en herinner jezelf aan het waarom — [[0450 - Dr. Joe Dispenza Secret To Living Without Fear & Anxiety Forever! Your Mi]] `43:17`
 
 ## Verwant
-[[Leadership]], [[Resilience]], [[Subconscious mind]], [[Purpose]], [[Work-life balance]], [[Hard work]], [[Social media]], [[Meditation]], [[Metacognition]], [[Mental rehearsal]], [[Trauma]], [[Brain waves]], [[Neuroplasticity]], [[Epigenetics]], [[Heart coherence]]
+[[Resilience]], [[Anxiety]], [[Leadership]], [[Purpose]], [[Hard work]], [[Loneliness]], [[Habit]], [[Social media]], [[Addiction]], [[Identity]], [[Subconscious mind]], [[Trauma]], [[Work-life balance]], [[Uncertainty]], [[Self-talk]]

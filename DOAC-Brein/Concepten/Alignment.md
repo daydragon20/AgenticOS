@@ -30,4 +30,4 @@ afleveringen: 3
 - **Happiness habits en happy ending**: Noem drie dingen die je diepe rust, geluk en voldoening geven. → Stel je voor dat je op je sterfbed ligt en noem drie dingen die je gedaan wilt hebben. → Vergelijk beide lijsten en voeg de ontbrekende gewoonte toe. → Plan wekelijks concrete momenten voor elke gewoonte (bijv. vijf maaltijden zonder telefoon met gezin, een podcast opnemen, tijd voor gitaar). — [[0129 - Dr Rangan Chatterjee 3 Steps To Core Happiness]] `32:08`
 
 ## Verwant
-[[Loneliness]], [[REM sleep]], [[Career]], [[Stress]], [[Self-awareness]], [[Habit stacking]], [[Micro stress dose]], [[Social connection]], [[Perspective taking]], [[Morning routine]], [[Trauma]], [[Vitamin D]], [[Motivation wave]], [[Behavior change]], [[Empathy]]
+[[Loneliness]], [[Affirmation]], [[Solitude]], [[Motivation wave]], [[Social connection]], [[External validation]], [[Identity]], [[Vitamin D]], [[Values]], [[Career]], [[Habit stacking]], [[Core happiness]], [[Junk happiness]], [[Self-awareness]], [[Locus of control]]

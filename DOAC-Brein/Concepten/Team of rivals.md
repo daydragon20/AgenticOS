@@ -17,4 +17,4 @@ afleveringen: 1
 - 'Ken uzelf' wordt 'ken uwzelven': hoe beter je weet dat je meerdere stemmen hebt, hoe beter je kunt bijsturen naar wie je wilt zijn. — [[0574 - Stanford Neuroscientist What Forgetting Your Dreams Says About Your Brain]] `06:46`
 
 ## Verwant
-[[REM sleep]], [[Sensory substitution]], [[Motivation]], [[Fluid intelligence]], [[Cortex]], [[Social connection]], [[Cognitive reserve]], [[In-group and out-group]], [[Synesthesia]], [[Dreaming]], [[Effort heuristic]], [[Echo chamber]], [[Neuroplasticity]], [[Crystallized intelligence]], [[Social media]]
+[[Motivation]], [[Internal model]], [[Echo chamber]], [[Cognitive dissonance]], [[Synesthesia]], [[Fluid intelligence]], [[Ulysses contract]], [[Effort heuristic]], [[Critical thinking]], [[Creativity]], [[Social connection]], [[Exercise]], [[Dehumanization]], [[Neuroplasticity]], [[Artificial intelligence]]

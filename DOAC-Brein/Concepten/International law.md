@@ -15,4 +15,4 @@ afleveringen: 1
 - De aanval op de opperste leider kwam volgens het panel van Israël met Amerikaanse steun; of hij een legitiem doelwit is hangt af van of hij als combattant telt, omdat hij Hamas steunde en Hezbollah op 8 oktober inzette. ⚠️ — [[0560 - WW3 Threat Assessment How Trump Bombing Iran Raised the Nuclear War Threa]] `51:52`
 
 ## Verwant
-[[Uranium enrichment]], [[Nuclear proliferation]], [[Burden sharing]], [[Strongman multipolar world]], [[Intelligence]], [[Corroboration]], [[Autonomous weapons]], [[Proxy warfare]], [[War of attrition]], [[Title 10 vs Title 50]], [[Strong leader vs strong arm]], [[Regime change]], [[Circular reporting]], [[Echo chamber]], [[Supply chain risk]]
+[[War of attrition]], [[Echo chamber]], [[Cognitive dissonance]], [[Strong leader vs strong arm]], [[Circular reporting]], [[Disinformation]], [[Supply chain risk]], [[Regime change]], [[Nuclear deterrence]], [[Nuclear proliferation]], [[Surveillance state]], [[Intelligence]], [[Proxy warfare]], [[Strongman multipolar world]], [[Sovereignty]]

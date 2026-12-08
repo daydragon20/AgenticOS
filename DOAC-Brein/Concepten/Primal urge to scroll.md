@@ -20,4 +20,4 @@ afleveringen: 1
 - **3-seconden brein-reset: Stop, Breathe, Be (Nerurkar)**: Stop voordat je je apparaat checkt. → Adem rustig in en uit. → Wees in het nu: voel waar je bent en wat je nodig hebt in plaats van te checken. — [[0555 - Are Short-Form Videos Destroying Your Brain The Science Behind Digital Ad]] `2:14:25`
 
 ## Verwant
-[[Sycophancy]], [[Parenting]], [[Precautionary principle]], [[Gewoonten]], [[Variable ratio reinforcement]], [[Self-awareness]], [[Loneliness]], [[Self-control]], [[Brain drain]], [[Executive function]], [[Collective action problem]], [[Trauma]], [[Enshittification]], [[Amygdala]], [[Attention economy]]
+[[Enshittification]], [[Slaap]], [[Attention economy]], [[AI companions]], [[Collective action problem]], [[Executive function]], [[Dopamine]], [[ADHD]], [[Loneliness]], [[Echo chamber of one]], [[Self-control]], [[Prefrontal cortex]], [[Brain drain]], [[Gewoonten]], [[Attachment system]]

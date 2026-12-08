@@ -25,4 +25,4 @@ afleveringen: 2
 - Slaap wordt door twee systemen geregeld: slaapdruk (adenosine, stijgt hoe langer je wakker bent) en slaapritme (circadiaan). Slaap werkt pas goed als beide kloppen; staat er één af, dan krijg je gestoorde slaap. — [[0553 - Human Sleep Expert Don't Pee In The Middle Of The Night & Why Night Time]] `09:20`
 
 ## Verwant
-[[Sleep hygiene]], [[Insomnia]], [[Circadian rhythm]], [[Caffeine]], [[Fatigue vs sleepiness]], [[REM sleep]], [[Wake time]], [[CBT for insomnia]], [[Sleep debt]], [[Sleep restriction therapy]], [[Sleep opportunity]], [[Melatonin and cortisol]], [[Anxiety]], [[Lucid dreaming]], [[Sleeping pills]]
+[[Sleep hygiene]], [[Insomnia]], [[Circadian rhythm]], [[Caffeine]], [[Sleeping pills]], [[Wake time]], [[Mindset]], [[Melatonin and cortisol]], [[Routine]], [[Sleep restriction therapy]], [[Fatigue vs sleepiness]], [[Mental health]], [[Anxiety]], [[Sleep tracking]], [[REM sleep]]

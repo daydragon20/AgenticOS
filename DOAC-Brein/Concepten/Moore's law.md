@@ -13,4 +13,4 @@ afleveringen: 1
 - Schmidt's carriere werd bepaald door Moore's law: de computer van zijn universiteit was 100 miljoen keer trager dan een smartphone. Hij noemt zichzelf 'lucky' omdat hij geboren werd met een interesse in iets dat ging exploderen. — [[0403 - Ex Google CEO AI Is Creating Deadly Viruses! If We See This, We Must Turn]] `04:38`
 
 ## Verwant
-[[Intrapreneurship]], [[Recommendation algorithm]], [[70-20-10 rule]], [[Leadership]], [[Emergent behavior]], [[Reinforcement learning from human feedback]], [[OKR]], [[Misinformation]], [[Remote work]], [[Healthcare]], [[Product-market fit]], [[Proliferation]], [[Future of work]], [[Social media]], [[Universal basic income]]
+[[Fail fast]], [[Warfare]], [[Critical thinking]], [[Universal basic income]], [[70-20-10 rule]], [[Product-market fit]], [[Artificial intelligence]], [[Education]], [[Healthcare]], [[Social media]], [[Scale]], [[Emergent behavior]], [[Intrapreneurship]], [[Future of work]], [[Founder mode]]

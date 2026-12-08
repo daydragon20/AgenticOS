@@ -17,4 +17,4 @@ afleveringen: 4
 - Hoge cardiorespiratoire fitheid betekent ongeveer 5 jaar langer leven en ± 80% minder kans om aan veel doodsoorzaken te overlijden dan bij lage fitheid. Alleen al van sedentair naar laag-normaal gaan geeft ongeveer 2 jaar extra. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `19:39`
 
 ## Verwant
-[[Insulin resistance]], [[Muscle mass]], [[Trauma]], [[Intermittent fasting]], [[Alcohol]], [[Healthspan]], [[Cardiorespiratory fitness]], [[Slaap]], [[Sarcopenia]], [[Loneliness]], [[Purpose]], [[Mitochondria]], [[Neuroplasticity]], [[Protein]], [[Autophagy]]
+[[Intermittent fasting]], [[Alcohol]], [[Trauma]], [[Insulin resistance]], [[Muscle mass]], [[Slaap]], [[Healthspan]], [[Cardiorespiratory fitness]], [[Sarcopenia]], [[Community]], [[BDNF]], [[Loneliness]], [[Mitochondria]], [[Blue zone]], [[Protein]]

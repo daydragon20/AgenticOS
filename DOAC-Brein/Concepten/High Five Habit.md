@@ -22,4 +22,4 @@ afleveringen: 1
 - **High Five Habit (ochtend)**: Poets je tanden → Leg de tandenborstel neer en kijk jezelf in de ogen in de spiegel → Steek je hand op en geef jezelf een high five → Ga je dag in met het besef dat je je eigen rug dekt (woorden zijn niet nodig) — [[0108 - Mel Robbins This One Hack Will Unlock Your Happier Life]] `1:03:56`
 
 ## Verwant
-[[Habit]], [[Behavioral activation]], [[Self-forgiveness]], [[Reappraisal]], [[Purpose]], [[Dissociation]], [[Medication]], [[Fight or flight]], [[Emotional regulation]], [[Visualization]], [[Trauma]], [[Anxiety]], [[Nervous system]], [[Dopamine]], [[Psychological safety]]
+[[Affirmation]], [[Fight or flight]], [[Emotional regulation]], [[Resilience]], [[Visualization]], [[Psychological safety]], [[Habit]], [[Dopamine]], [[Panic attack]], [[Dissociation]], [[Reappraisal]], [[Stuck]], [[Procrastination]], [[Behavioral activation]], [[Cortisol]]

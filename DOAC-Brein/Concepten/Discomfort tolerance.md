@@ -19,4 +19,4 @@ afleveringen: 1
 - Echt luisteren naar een ander kost inspanning en wordt nooit helemaal makkelijk. Als je die moeite ziet als teken dat er iets mis is, kijk je eerder op je telefoon; de bereidheid om milde ongemakken te verdragen is een soort superkracht. — [[0125 - How To Finally Stop Procrastinating Oliver Burkeman]] `45:03`
 
 ## Verwant
-[[Finitude]], [[Passion]], [[Meaning]], [[Efficiency trap]], [[Addiction to speed]], [[Patience]], [[Self-awareness]], [[Journaling]], [[Distraction]], [[Deferred happiness]], [[Radical incrementalism]], [[Productivity]], [[Positive thinking]], [[Impatience]], [[Self-worth]]
+[[Deferred happiness]], [[Enoughness]], [[Middling priorities]], [[Addiction to speed]], [[Ambition]], [[Productivity]], [[Fixed mindset]], [[Mortality]], [[Opportunity cost]], [[Procrastination]], [[Patience]], [[Attention]], [[Journaling]], [[Prioritization]], [[Imposter syndrome]]

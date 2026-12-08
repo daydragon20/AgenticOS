@@ -23,4 +23,4 @@ afleveringen: 2
 - Een 'nee' is in haar ogen en die van Steven een 'ja' dat nog niet gebeurd is; wie niets te verliezen heeft en gewoon vraagt, krijgt vaak kansen. Als het ergste gebeurd is, ben je er niet meer bang voor. — [[0210 - Davina McCall “I was doing cocaine with my mum at 15!”]] `51:33`
 
 ## Verwant
-[[Career]], [[Cancel culture]], [[Fame]], [[Resilience]], [[Happiness]], [[Communication]], [[Parenting]], [[Complex problems]], [[Skill acquisition]], [[Habit]], [[Meaning]], [[Disruption]], [[Bias]], [[Collective intelligence]], [[Hypothesis testing]]
+[[Resilience]], [[Fame]], [[Career]], [[Happiness]], [[Communication]], [[Cancel culture]], [[Motivation]], [[Comparison]], [[Echo chamber]], [[Deliberate practice]], [[Growth mindset]], [[Psychological safety]], [[Fundamental attribution error]], [[Praise for effort]], [[Hypothesis testing]]

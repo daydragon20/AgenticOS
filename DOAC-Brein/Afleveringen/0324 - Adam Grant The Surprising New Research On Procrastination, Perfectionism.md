@@ -21,7 +21,7 @@ concepten:
   - "[[Brainwriting]]"
   - "[[Team culture]]"
   - "[[Cognitive entrenchment]]"
-  - "[[Impostor syndrome]]"
+  - "[[Imposter syndrome]]"
   - "[[Growth mindset]]"
   - "[[Resilience]]"
   - "[[Delayed gratification]]"
@@ -86,8 +86,8 @@ Potentieel is geen vaste eigenschap: late bloeiers, matige beginners en mensen d
 - Brainwriting: iedereen schrijft eigen ideeën, beoordeelt onafhankelijk, daarna wordt het beste uitgewerkt. Schrijven is ook een denkinstrument en toetst je logica, geen charisma. `1:11:27` — [[Brainwriting]]
 - Je potentieel wordt consistent onderschat: wereldklassemusici, atleten en wetenschappers vielen vroeg zelden op door talent, maar door motivatie. Potentieel bestaat deels en je schept het deels door je plafond te verleggen. `1:13:34` — [[Growth mindset]]
 - Zelfvertrouwen bouw je door de sprong te nemen, niet door erop te wachten: je wordt klaar door situaties aan te gaan waarin je nog niet uitblinkt. `1:17:14` — [[Growth mindset]], [[Risk taking]]
-- Het volledige imposter syndrome is zeldzaam; impostor-gedachten komen veel voor (onderzoek van Basima Tewfik) en kunnen motiveren om extra te leren en te luisteren om de kloof met verwachtingen te sluiten. `1:18:49` — [[Impostor syndrome]]
-- Je kent jezelf te goed en bent niet neutraal om jezelf juist te beoordelen; kijk naar jezelf door de ogen van mensen die je goed kennen, en geloof ze als meerdere mensen in je geloven. `1:20:21` — [[Impostor syndrome]]
+- Het volledige imposter syndrome is zeldzaam; impostor-gedachten komen veel voor (onderzoek van Basima Tewfik) en kunnen motiveren om extra te leren en te luisteren om de kloof met verwachtingen te sluiten. `1:18:49` — [[Imposter syndrome]]
+- Je kent jezelf te goed en bent niet neutraal om jezelf juist te beoordelen; kijk naar jezelf door de ogen van mensen die je goed kennen, en geloof ze als meerdere mensen in je geloven. `1:20:21` — [[Imposter syndrome]]
 - Op de lange duur zijn onze grootste spijt niet onze mislukkingen maar het niet proberen: gemiste acties. `1:21:24` — [[Regret]]
 - Als je om feedback vraagt krijg je cheerleaders (die je niet vertrouwt) en critici (die je slechtste zelf aanvallen); wie om advies vraagt, krijgt toekomstgerichte, specifieke en uitvoerbare tips. `1:21:55` — [[Feedback vs advice]], [[Challenge network]]
 - Zelfpromotie (kijk naar mij) komt narcistisch over; idee-promotie (ik heb iets waardevols te delen) wordt gezien als gulheid. Veel mensen delen hun ideeën niet uit angst voor zelfpromotie, en onthouden daarmee anderen hun kennis. `1:26:02` — [[Idea promotion]]
@@ -115,7 +115,7 @@ Potentieel is geen vaste eigenschap: late bloeiers, matige beginners en mensen d
 - **Vervang brainstormen door brainwriting.** — Voorkomt production blocking, ego-bedreiging en het hippo-effect. **Hoe:** Laat iedereen apart ideeën opschrijven, verzamel ze, laat onafhankelijk beoordelen, werk de beste uit; eventueel laat je teamleden elkaars ideeën pitchen om anonimiteit te bewaren. `1:11:27` — [[Brainwriting]]
 - **Schrijf ideeën eerst uit in een korte memo voordat je ze deelt.** — Schrijven toetst je logica en verfijnt ideeën; dit is Stevens eigen ervaring en Grant bevestigt het met onderzoek. **Hoe:** Een paar pagina's alleen schrijven, daarna delen. `1:09:24` — [[Brainwriting]]
 - **Zet door ondanks ongemak en neem de sprong zonder te wachten op zelfvertrouwen.** — Vertrouwen volgt op doen, niet andersom. **Hoe:** Vraag jezelf wat je wacht als je al weet dat je het gaat doen; begin met kleine stappen buiten je comfortzone, zoals publieke spreeksituaties herhalen. `1:17:14` — [[Growth mindset]], [[Learned industriousness]]
-- **Behandel impostor-gedachten als brandstof en toets jezelf via anderen.** — Je weet te veel van jezelf om objectief te zijn. **Hoe:** Zie hoe anderen jou beoordelen, vertrouw erop als meerdere mensen in je geloven, en dicht de kloof door te leren en te luisteren. `1:19:50` — [[Impostor syndrome]]
+- **Behandel impostor-gedachten als brandstof en toets jezelf via anderen.** — Je weet te veel van jezelf om objectief te zijn. **Hoe:** Zie hoe anderen jou beoordelen, vertrouw erop als meerdere mensen in je geloven, en dicht de kloof door te leren en te luisteren. `1:19:50` — [[Imposter syndrome]]
 - **Vraag om advies in plaats van om feedback.** — Advies is toekomstgericht, specifiek en uitvoerbaar; critici worden coaches. **Hoe:** Vraag cheerleaders en critici: wat zou ik de volgende keer anders doen? Je kunt ook de elephant in the room benoemen (Grants grap over de professor van 12 jaar). `1:22:58` — [[Feedback vs advice]]
 - **Deel je ideeën als gift, niet als zelfpromotie.** — Het wordt gezien als gulheid en je onthoudt anderen niets. **Hoe:** Zeg: ik heb iets dat de moeite waard is te delen; vermijd te laten zien wat je bereikt hebt. `1:26:32` — [[Idea promotion]]
 - **Denk als een wetenschapper en laat meningen geen deel van je identiteit zijn.** — Dan wordt van mening veranderen groei en kom je sneller bij de waarheid. Streef naar het juist krijgen, niet het gelijk hebben. **Hoe:** Zie meningen als hypothesen en besluiten als experimenten; baseer je identiteit op waarden (zoals leergierigheid) in plaats van overtuigingen. `1:32:47` — [[Scientific thinking]]
@@ -231,7 +231,7 @@ Potentieel is geen vaste eigenschap: late bloeiers, matige beginners en mensen d
 - Same as Ever - Morgan Housel
 
 ## Concepten
-[[Procrastination]], [[Perfectionism]], [[Originality]], [[Givers and takers]], [[Disagreeable giver]], [[Challenge network]], [[Psychological safety]], [[Brainwriting]], [[Team culture]], [[Cognitive entrenchment]], [[Impostor syndrome]], [[Growth mindset]], [[Resilience]], [[Delayed gratification]], [[Learned industriousness]], [[Birth order]], [[Scientific thinking]], [[Feedback vs advice]], [[Idea promotion]], [[Child prodigy]], [[Risk taking]], [[Execution]], [[Regret]], [[Tempered radical]]
+[[Procrastination]], [[Perfectionism]], [[Originality]], [[Givers and takers]], [[Disagreeable giver]], [[Challenge network]], [[Psychological safety]], [[Brainwriting]], [[Team culture]], [[Cognitive entrenchment]], [[Imposter syndrome]], [[Growth mindset]], [[Resilience]], [[Delayed gratification]], [[Learned industriousness]], [[Birth order]], [[Scientific thinking]], [[Feedback vs advice]], [[Idea promotion]], [[Child prodigy]], [[Risk taking]], [[Execution]], [[Regret]], [[Tempered radical]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Hardop uitspreken en ingrijpen]] *(3 afl.)*

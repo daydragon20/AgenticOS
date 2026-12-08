@@ -18,4 +18,4 @@ afleveringen: 1
 - Daniel Ek overtuigde hem Uber te nemen: het leven gaat niet over gelukkig zijn maar over impact. Zijn vader zei: als een bedrijf dat een werkwoord is je vraagt het te leiden, zeg je ja. — [[0557 - Why Did 9 Million Uber Drivers Just Get This Warning From Their CEO]] `1:38:37`
 
 ## Verwant
-[[Exponential growth]], [[Shots on goal]], [[Reskilling]], [[Autonomous vehicles]], [[Leadership]], [[Curiosity]], [[Risk taking]], [[Compounding]], [[Purpose]], [[Work-life balance]], [[Stoicism]], [[Relationships]], [[Turnaround]], [[Productivity]], [[Goal setting]]
+[[Compounding]], [[Fatherhood]], [[Resilience]], [[Work-life balance]], [[Relationships]], [[Universal basic income]], [[Turnaround]], [[Productivity]], [[Stoicism]], [[Information flow]], [[Artificial intelligence]], [[Radical candor]], [[Pattern recognition]], [[Reskilling]], [[Job displacement]]

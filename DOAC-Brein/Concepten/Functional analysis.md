@@ -21,4 +21,4 @@ afleveringen: 1
 - **Functionele analyse bij verslaving (porno, nicotine)**: Stop het gedrag volledig, per dag: 'vandaag niet' → Noteer wanneer je naar de trigger grijpt (verveling, behoefte aan beloning, eenzaamheid) → Vind alternatieven die dezelfde behoefte oplossen zonder schade (werk, vrienden, verbinding) → Plan vooraf wat je doet als de behoefte opkomt en sta de leegte toe — [[0379 - The Dating Doctor Start Dating Like It's Your Job!, Dating Apps Are Impac]] `1:41:43`
 
 ## Verwant
-[[Attraction]], [[Status]], [[Crisis of disappointment]], [[Non-transactable goods]], [[Loneliness]], [[Vulnerability]], [[Attachment]], [[Pickup artistry]], [[Novelty]], [[Rejection]], [[Seduction]], [[Pornography addiction]], [[Compromise]], [[Contrarian thinking]], [[Selection criteria]]
+[[Attachment]], [[Forgiveness]], [[Cognitive dissonance]], [[Marketing]], [[Crisis of disappointment]], [[Novelty]], [[Loneliness]], [[Masculinity]], [[Attraction]], [[Foot-in-the-door]], [[Compromise]], [[Addiction]], [[Acceptance]], [[Artificial intelligence]], [[Pickup artistry]]

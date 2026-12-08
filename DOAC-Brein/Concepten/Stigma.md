@@ -39,4 +39,4 @@ afleveringen: 8
 - Volgens de gasten is het stigma bewust gecreeerd: een CIA-bijeenkomst besloot desinformatie te verspreiden en films werden gefinancierd om aliens belachelijk te maken. Dat noemen ze de meest effectieve desinformatiecampagne in de geschiedenis van de Amerikaanse overheid. ⚠️ — [[0580 - UFO Roundtable CIA Physicist Proves Aliens Exist]] `17:07`
 
 ## Verwant
-[[Social media]], [[Exercise]], [[Addiction]], [[Fear of failure]], [[Vulnerability]], [[Growth]], [[Identity]], [[Mental health]], [[Grief]], [[Communication]], [[Authenticity]], [[Social connection]], [[Anxiety]], [[Relationship]], [[Depression]]
+[[Social media]], [[Relationships]], [[Exercise]], [[Addiction]], [[Fear of failure]], [[Identity]], [[Growth]], [[Mental health]], [[Vulnerability]], [[Communication]], [[Grief]], [[Authenticity]], [[Social connection]], [[Failure]], [[Hiring]]

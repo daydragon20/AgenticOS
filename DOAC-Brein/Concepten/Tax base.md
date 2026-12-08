@@ -15,4 +15,4 @@ afleveringen: 1
 - Belasten van wie vertrekt werkt niet: vertrek van de Revolut-oprichter kost volgens 'geloofwaardige rapporten' £3 miljard aan kapitaalwinstbelasting, wat gelijkstaat aan ongeveer 430.000 gemiddelde belastingbetalers (~£7.000 elk). ⚠️ — [[0548 - The Man Warning The West Trump Is Changing The World Behind The Scenes!]] `1:01:27`
 
 ## Verwant
-[[Parenting]], [[Consequences over feelings]], [[GDP per capita]], [[Chaos and order]], [[Capital flight]], [[Socialism]], [[Net zero]], [[Leadership]], [[Nuclear proliferation]], [[Sphere of influence]], [[Welfare state]], [[Rules-based order]], [[Power vacuum]], [[Multipolar world]], [[Elite overproduction]]
+[[Immigration]], [[Net zero]], [[Elite overproduction]], [[GDP per capita]], [[Socialism]], [[Automation]], [[Capital flight]], [[Nuclear deterrence]], [[Universal basic income]], [[Nuclear proliferation]], [[Accelerationism]], [[Multipolar world]], [[Artificial intelligence]], [[Rules-based order]], [[Demographic decline]]

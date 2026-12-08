@@ -16,4 +16,4 @@ afleveringen: 2
 - Zijn diagnose van het verlies van de Democraten: vijftig jaar stagnerende lonen waren draaglijk dankzij goedkope goederen; toen inflatie kwam zaten mensen tussen stagnerende lonen en stijgende kosten en zochten ze iemand die hielp. Dat was volgens hem een redelijke reactie. ⚠️ — [[0629 - James Talarico America's Corrupt System Is Designed To Keep You Poor!]] `57:23`
 
 ## Verwant
-[[Wealth tax]], [[Unemployment]], [[Drone warfare]], [[Robotics]], [[Socialism]], [[Midterm elections]], [[Data center]], [[Campaign finance]], [[Consumer demand]], [[Capitalism]], [[Middle-out economics]], [[Oil price]], [[Regulation]], [[Geopolitics]], [[Income inequality]]
+[[Wealth tax]], [[Campaign finance]], [[Hiring]], [[Oil price]], [[Socialism]], [[Universal basic income]], [[Geopolitics]], [[Regulation]], [[Lobbying]], [[Data center]], [[Artificial intelligence]], [[Drone warfare]], [[Humanoid robot]], [[Midterm elections]], [[Populism]]

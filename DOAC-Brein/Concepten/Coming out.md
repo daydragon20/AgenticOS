@@ -17,4 +17,4 @@ afleveringen: 1
 - Zijn ouders reageerden met liefde en acceptatie; zijn vader maakte zich zorgen over zijn toekomst en zijn moeder vroeg of hij iemand datete; hij vertelde het tijdens zondagdiner terwijl hij met zijn ijsje speelde. — [[0603 - Pete Buttigieg Saving the American Dream Before Time Runs Out]] `1:49:43`
 
 ## Verwant
-[[Parenting]], [[Courage]], [[Stein's law]], [[National debt]], [[Credibility]], [[Gerrymandering]], [[Security]], [[Policy entrepreneur]], [[Leadership]], [[Bias for action]], [[Proportional representation]], [[Glass box transparency]], [[Competition]], [[Alliances]], [[Founder mindset]]
+[[Policy]], [[Israel-Palestine]], [[Government]], [[Campaign finance]], [[Wealth tax]], [[Democratic Party]], [[Bias for action]], [[Policy entrepreneur]], [[Checks and balances]], [[Courage]], [[Gerrymandering]], [[Regulation]], [[Electoral College]], [[Diplomacy]], [[National debt]]

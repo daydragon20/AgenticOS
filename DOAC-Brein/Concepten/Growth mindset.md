@@ -76,4 +76,4 @@ afleveringen: 20
 - Vragen over doelen en groei ('wat wil je altijd al leren?', 'wat is je grootste doel nu?') activeren dopamine en toekomstig zelf; gebruik tijdsankers zoals verjaardag, nieuwjaar of een nieuw kwartaal. — [[0614 - Vanessa Van Edwards The Conversation Habit That Makes Smart People Unlika]] `30:30`
 
 ## Verwant
-[[Resilience]], [[Confidence]], [[Mental health]], [[Motivation]], [[Leadership]], [[Parenting]], [[Purpose]], [[Communication]], [[Failure]], [[Relationships]], [[Trust]], [[Identity]], [[Hedonic adaptation]], [[Social media]], [[Happiness]]
+[[Resilience]], [[Relationships]], [[Confidence]], [[Mental health]], [[Motivation]], [[Leadership]], [[Parenting]], [[Imposter syndrome]], [[Communication]], [[Purpose]], [[Failure]], [[Identity]], [[Trust]], [[Risk taking]], [[Happiness]]

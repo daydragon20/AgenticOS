@@ -18,4 +18,4 @@ afleveringen: 1
 - Het zelf is een verhaal; het leeft voort in kunst en het geheugen van anderen. Shakespeare, Bowie of Lennon bereiken ons zelf door hun werk, zo ben je in zekere zin onsterfelijk. — [[0201 - Stephen Fry “Lost, alone and I wanted to take my life”]] `36:33`
 
 ## Verwant
-[[Acting]], [[Gold medal depression]], [[Meaning]], [[Free speech]], [[Craft]], [[Prosopagnosia]], [[Bipolar disorder]], [[Free will]], [[Medication]], [[Flow state]], [[Mania]], [[Suicidal ideation]], [[Chronic illness]], [[Creativiteit]], [[Social media]]
+[[Mania]], [[Creativity]], [[Exercise]], [[Flow state]], [[Prosopagnosia]], [[Free speech]], [[Free will]], [[Medication]], [[Craft]], [[Social media]], [[Happiness]], [[Bipolar disorder]], [[Therapy]], [[Art]], [[Acting]]

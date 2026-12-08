@@ -18,4 +18,4 @@ afleveringen: 1
 - Perel wil niet zeggen dat jongeren 'minder veerkrachtig' zijn, maar ze zien wel meer angst, vroeger beginnende klachten (waaronder eetstoornissen), perfectionisme en 'manufactured insecurity' (ik ben niet genoeg). — [[0305 - Esther Perel (Love & Sex Expert) Why Men Love Porn More Than Their Partne]] `49:15`
 
 ## Verwant
-[[Outsourcing of needs]], [[Infidelity]], [[Sexual desire gender bias]], [[Conflict]], [[Loneliness]], [[Negative sentiment override]], [[Figure-eight loop]], [[Attachment]], [[Novelty]], [[Pursuer-distancer dynamic]], [[Trauma]], [[Maintenance sex]], [[Eroticism]], [[Interdependence]], [[Relationship]]
+[[Attachment]], [[Pornography]], [[Relationships]], [[Novelty]], [[Loneliness]], [[Eroticism]], [[Play]], [[Conflict]], [[Sexual desire gender bias]], [[Bids for connection]], [[Free play]], [[Figure-eight loop]], [[Pursuer-distancer dynamic]], [[Relational pattern]], [[Trauma]]

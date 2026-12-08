@@ -17,4 +17,4 @@ afleveringen: 1
 - Twee derde van alle economische groei in de komende 30 jaar gebeurt in ongeveer 20 steden; in een stad speel je elke dag tegen Serena Williams en word je beter. ⚠️ — [[0367 - The Investing Expert We’re Raising The Most Unhappy Generation In History]] `35:08`
 
 ## Verwant
-[[Compound interest]], [[Wealth]], [[Mentorship]], [[Diversification]], [[Loneliness]], [[Real estate]], [[Financial independence number]], [[Rejection]], [[Marriage]], [[Storytelling]], [[Forced savings]], [[Index fund]], [[Day trading]], [[Economic security]], [[Sales]]
+[[Fail fast]], [[Storytelling]], [[Marriage]], [[Mastery]], [[Risk tolerance]], [[Wealth]], [[Tax avoidance]], [[Real estate]], [[Loneliness]], [[Kitchen cabinet]], [[Compound interest]], [[Economic security]], [[Capital gains tax]], [[Forced savings]], [[Exchange-traded fund]]

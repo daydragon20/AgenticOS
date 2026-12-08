@@ -18,4 +18,4 @@ afleveringen: 1
 - Er bestaat geen perfecte 'clean sleeping'; zodra je weet hoeveel slaap je nodig hebt zorg je dat je die kans de meeste nachten hebt. — [[0065 - The Secret To A Good Nights Sleep with Stephanie Romiszewski]] `46:32`
 
 ## Verwant
-[[Fatigue vs sleepiness]], [[REM sleep]], [[Wake time]], [[CBT for insomnia]], [[Sleep debt]], [[Sleep restriction therapy]], [[Melatonin and cortisol]], [[Sleep hygiene]], [[Sleep drive]], [[Anxiety]], [[Insomnia]], [[Lucid dreaming]], [[Sleeping pills]], [[Routine]], [[Sleep]]
+[[Sleeping pills]], [[Sleep hygiene]], [[Wake time]], [[Mindset]], [[Melatonin and cortisol]], [[Routine]], [[Sleep drive]], [[Sleep restriction therapy]], [[Fatigue vs sleepiness]], [[Mental health]], [[Anxiety]], [[Sleep tracking]], [[REM sleep]], [[Insomnia]], [[CBT for insomnia]]

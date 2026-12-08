@@ -47,4 +47,4 @@ afleveringen: 7
 - **Vagus-activering**: Adem 4 tellen in en 8 tellen uit, circa 10 minuten per dag → Kijk rechts, links, boven en onder (oogbeweging) → Koud water of ijs op de voorkant van de nek → 10 minuten neuriën of zingen → Lachen of Valsalva-manoeuvre — [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]] `01:29:01`
 
 ## Verwant
-[[Inflammation]], [[Grief]], [[Gratitude]], [[Heart rate variability]], [[Sleep]], [[Omega-3]], [[Exercise]], [[Loneliness]], [[Oxytocin]], [[Creativity]], [[Meditation]], [[Insulin resistance]], [[Gut-brain axis]], [[Intermittent fasting]], [[Sugar]]
+[[Inflammation]], [[Gratitude]], [[Grief]], [[Sleep]], [[Heart rate variability]], [[Exercise]], [[Omega-3]], [[Loneliness]], [[Creativity]], [[Oxytocin]], [[Breathwork]], [[Intermittent fasting]], [[Meditation]], [[Gut-brain axis]], [[Insulin resistance]]

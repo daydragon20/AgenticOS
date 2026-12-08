@@ -25,4 +25,4 @@ afleveringen: 3
 - **Wekelijkse design-critique met eerste-dag-presentatie**: Plan een wekelijkse sessie van enkele uren waarin het team nieuw werk bekijkt → Laat nieuwe teamleden op dag een eigen idee presenteren → Bekijk veel ideeen rondom echte problemen (hoe maken we iets makkelijker?) → Selecteer de enkele goede ideeen en koppel ze aan de bredere engineering- en productorganisatie — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]] `42:21`
 
 ## Verwant
-[[Parenting]], [[Leadership]], [[Company culture]], [[Career]], [[Attention to detail]], [[Self-awareness]], [[Purpose]], [[Feedback]], [[Decision making]], [[Entrepreneurship]], [[Focus]], [[Hiring]], [[Mental health stigma]], [[Courage]], [[Execution]]
+[[Parenting]], [[Company culture]], [[Leadership]], [[Relationships]], [[Career]], [[Entrepreneurship]], [[Feedback]], [[Self-awareness]], [[Decision making]], [[Purpose]], [[Attention to detail]], [[Hiring]], [[Focus]], [[Resilience]], [[Self-funding]]

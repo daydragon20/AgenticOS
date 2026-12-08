@@ -45,4 +45,4 @@ afleveringen: 7
 - **Productfouten opsporen in de winkel**: Plaats verborgen camera's bij het schap om te zien wat er gebeurt. → Betaal iemand om wekelijks in elke winkel kapotte producten weg te halen (hij betaalde ± 28 dollar per winkel). → Huur een pakketingenieur voor verpakking en balans. → Controleer zelf schappen en verkoopcijfers. — [[0441 - MrBeast If You Want To Be Liked, Don't Help People! I Lost Tens Of Millio]] `1:12:33`
 
 ## Verwant
-[[Leadership]], [[Parenting]], [[Trauma]], [[Resilience]], [[Work-life balance]], [[Motivation]], [[Purpose]], [[Sleep]], [[Mentorship]], [[Anxiety]], [[Empathy]], [[Accountability]], [[Boundaries]], [[Therapy]], [[Happiness]]
+[[Leadership]], [[Parenting]], [[Resilience]], [[Trauma]], [[Work-life balance]], [[Boundaries]], [[Motivation]], [[Happiness]], [[Therapy]], [[Mentorship]], [[Purpose]], [[Sleep]], [[Accountability]], [[Hiring]], [[Anxiety]]

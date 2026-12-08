@@ -19,4 +19,4 @@ afleveringen: 1
 - **Volgorde van een maaltijd**: Begin met groenten (ongeveer 30% van de maaltijd) → Dan eiwit en vet → Eet zetmeel en suiker als laatste → Wachten tussen de onderdelen hoeft niet — [[0386 - Glucose Goddess The Scary New Research On Sugar!]] `02:04`
 
 ## Verwant
-[[Calorie counting]], [[Fruit juice]], [[Vinegar]], [[Cravings]], [[Inflammation]], [[PCOS]], [[Starch]], [[Whole fruit]], [[Mitochondria]], [[Acetic acid]], [[Vegetable starter]], [[Soleus muscle]], [[Glucose spike]], [[Fiber]], [[Insulin]]
+[[Vegetable starter]], [[Fruit juice]], [[Post-meal walk]], [[Starch]], [[Glucose spike]], [[Fiber]], [[Glucose]], [[Calorie counting]], [[Mitochondria]], [[Savory breakfast]], [[Vinegar]], [[Craving]], [[Inflammation]], [[Soleus muscle]], [[PCOS]]

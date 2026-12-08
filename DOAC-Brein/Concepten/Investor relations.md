@@ -17,4 +17,4 @@ afleveringen: 2
 - Een investeerder gaf hem een ultimatum van een betaling van zeven cijfers; hij kon dat niet betalen en dacht naïef dat hij 'zijn best had gedaan'. Zodra het strafproces begon, lag het in handen van justitie. — [[0202 - (EXCLUSIVE) Billy McFarland The Man Behind The Infamous Fyre Festival Dis]] `1:03:47`
 
 ## Verwant
-[[Burnout]], [[Product-market fit]], [[Relationships]], [[Anxiety]], [[Marketing]], [[Mental health]], [[Parenting]], [[Compartmentalization]], [[Cryptocurrency]], [[Leadership]], [[Customer service]], [[Risk taking]], [[Vulnerability]], [[Press]], [[Organizational politics]]
+[[Marketing]], [[Relationships]], [[Product-market fit]], [[Burnout]], [[Mental health]], [[Anxiety]], [[Angel investing]], [[Resilience]], [[Compartmentalization]], [[Hiring]], [[Learning]], [[Safety]], [[Work-life balance]], [[Habit]], [[First principles thinking]]

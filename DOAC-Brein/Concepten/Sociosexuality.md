@@ -13,4 +13,4 @@ afleveringen: 1
 - Perry: hookup-cultuur past beter bij mannelijke voorkeuren; op campussen met meer vrouwen is de hookup-cultuur sterker omdat mannen de schaarse partij zijn en de voorwaarden bepalen, en op campussen met meer mannen conservatiever. ⚠️ — [[0485 - THE FEMINISM DEBATE Is Feminism Betraying Women The Hidden Risk Of Casual]] `22:17`
 
 ## Verwant
-[[Emotional freedom]], [[Gender roles]], [[Attachment]], [[Oxytocin]], [[Manosphere]], [[Emotional regulation]], [[Autonomy]], [[Parental leave]], [[Maternal feminism]], [[Vasopressin]], [[Narcissism]], [[Birth rate]], [[Educational gender gap]], [[Pornography]], [[Guilt]]
+[[Attachment]], [[Emotional regulation]], [[Pornography]], [[Sexual revolution]], [[Educational gender gap]], [[Gender roles]], [[Oxytocin]], [[Hookup culture]], [[Birth rate]], [[Parental leave]], [[Emotional freedom]], [[Vasopressin]], [[Narcissism]], [[Agency]], [[Chivalry]]

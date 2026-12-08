@@ -131,4 +131,4 @@ afleveringen: 46
 - **Longevity-basis volgens Young Forever**: Eet echt voedsel; elimineer ultrabewerkt voedsel → Beperk suiker en bloemproducten drastisch → Houd 12-14 uur nachtvasten aan en eet 3 uur voor bedtijd niets → Begin de dag met 30-40 g eiwit → Bouw je bord op met circa 75% kleurrijke groenten en circa 25% eiwit, plus goede vetten → Doe krachttraining minstens 3 keer per week 20 minuten → Beheer stress (meditatie, natuur) → Investeer in gemeenschap en relaties → Heb plezier — [[0341 - The Longevity Expert The Truth About Ozempic, The Magic Weight Loss Drug]] `01:18:01`
 
 ## Verwant
-[[Sleep]], [[Resilience]], [[Parenting]], [[Mental health]], [[Relationships]], [[Gratitude]], [[Trauma]], [[Loneliness]], [[Exercise]], [[Anxiety]], [[Circadian rhythm]], [[Leadership]], [[Grief]], [[Stress]], [[Insulin resistance]]
+[[Sleep]], [[Resilience]], [[Relationships]], [[Parenting]], [[Mental health]], [[Gratitude]], [[Trauma]], [[Loneliness]], [[Exercise]], [[Anxiety]], [[Circadian rhythm]], [[Leadership]], [[Grief]], [[Stress]], [[Insulin resistance]]

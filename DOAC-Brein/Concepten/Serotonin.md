@@ -57,4 +57,4 @@ afleveringen: 10
 - **Vier C's voor contentment**: Connect: face-to-face sociaal contact → Contribute: geef aan anderen met een doel → Cope: slaap, mindfulness, beweging → Cook: tryptofaanrijk, weinig fructose, omega-3 — [[0351 - The Glucose Expert The Only Proven Way To Lose Weight Fast! Health Expert]] `1:42:43`
 
 ## Verwant
-[[Dopamine]], [[Cortisol]], [[Sleep]], [[Loneliness]], [[Omega-3]], [[Alcohol]], [[Fiber]], [[Exercise]], [[Addiction]], [[Circadian rhythm]], [[Trauma]], [[Short-chain fatty acids]], [[Ultra-processed food]], [[Oxytocin]], [[Stress]]
+[[Dopamine]], [[Cortisol]], [[Sleep]], [[Loneliness]], [[Omega-3]], [[Alcohol]], [[Fiber]], [[Exercise]], [[Addiction]], [[Circadian rhythm]], [[Trauma]], [[Short-chain fatty acids]], [[Ultra-processed food]], [[Oxytocin]], [[Communication]]

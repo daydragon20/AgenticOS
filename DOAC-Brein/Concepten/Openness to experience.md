@@ -19,4 +19,4 @@ afleveringen: 3
 - Sulloway's 'Born to Rebel': van de 28 meest radicale wetenschappelijke vernieuwingen kwamen er 23 van laatgeborenen. Mechanisme: kinderen concurreren om ouderlijke aandacht en bezetten een niche; laatgeborenen vinden minder vrije niches en worden open voor nieuwe ervaringen. Saad vond hetzelfde voor productinnovaties en vroege adopters. — [[0383 - The Cancelled Professor Husbands Are More Dangerous Than You Think! Men A]] `1:50:24`
 
 ## Verwant
-[[Free speech]], [[Self-awareness]], [[Happiness]], [[Creativity]], [[Habit]], [[Career]], [[Meaning]], [[Honesty]], [[Remote work]], [[Purpose]], [[Responsibility]], [[Suffering]], [[Authenticity]], [[Active listening]], [[Goal setting]]
+[[Free speech]], [[Self-awareness]], [[Happiness]], [[Creativity]], [[Active listening]], [[Habit]], [[Suffering]], [[Career]], [[Humility]], [[Persona]], [[Honesty]], [[Conscientiousness]], [[Conflict resolution]], [[Envy]], [[Anxiety]]

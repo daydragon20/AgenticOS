@@ -17,4 +17,4 @@ afleveringen: 1
 - Voetbal is nog niet goed onderzocht omdat er weinig hersendonaties van voetballers zijn; een dosis-responscurve voor jaren spelen ontbreekt. Er zijn wel een Amerikaanse studente met CTE, een scholier met vroege CTE en minstens vijf profvoetballers. — [[0540 - This Is The Fastest Way To Get Dementia...The 6 Science-Backed Brain Fixe]] `14:39`
 
 ## Verwant
-[[Cognitive reserve]], [[Tau protein]], [[Cardiovascular health]], [[Frontal lobe]], [[Blood-brain barrier]], [[Concussion]], [[Small vessel disease]], [[Sleep]], [[Neuroinflammation]], [[Subconcussive impact]], [[Alzheimer's disease]], [[Dementia]], [[Glymphatic system]], [[Dose-response]], [[Brain donation]]
+[[Concussion]], [[Tau protein]], [[Small vessel disease]], [[Cardiovascular health]], [[Brain donation]], [[Sleep]], [[Frontal lobe]], [[Cognitive reserve]], [[Dose-response]], [[Glymphatic system]], [[Blood-brain barrier]], [[Neuroinflammation]], [[Subconcussive impact]], [[Dementia]], [[CTE]]

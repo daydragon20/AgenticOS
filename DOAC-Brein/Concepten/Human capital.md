@@ -19,4 +19,4 @@ afleveringen: 1
 - Een zeldzame, complementaire combinatie van vaardigheden (zoals financiën plus video maken) maakt je schaars en verhoogt het inkomen; de markt waarin je ze verkoopt verandert je loon enorm (een biotech-schrijver verdient bijvoorbeeld 5 keer meer). — [[0576 - Money Expert Buying A House Is A Mistake! Becoming Rich is Simple But You]] `12:22`
 
 ## Verwant
-[[Compound interest]], [[Home country bias]], [[Estate planning]], [[Cryptocurrency]], [[Inflation]], [[Behavioral finance]], [[Discount rate]], [[Tax planning]], [[Unrecoverable costs]], [[Home maintenance]], [[Index fund]], [[Asset allocation]], [[Prenuptial agreement]], [[Life insurance]], [[Disability insurance]]
+[[Estate planning]], [[Discount rate]], [[Tax planning]], [[Inflation]], [[Opportunity cost]], [[PERMA model]], [[Mental accounting]], [[Compound interest]], [[Life insurance]], [[Behavioral finance]], [[Cryptocurrency]], [[Leverage]], [[Asset allocation]], [[Disability insurance]], [[Technological revolutions]]

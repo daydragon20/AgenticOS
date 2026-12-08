@@ -20,4 +20,4 @@ afleveringen: 2
 - Gemene deler van de succesvolste mensen is honger: een onblusbare honger om meer te zijn, te doen en te geven, niet puur intelligentie; weelde dooft die honger door gewenning. — [[0546 - Tony Robbins No One Is Ready For What's Coming! Why The Next Decade Will]] `1:45:46`
 
 ## Verwant
-[[Meaning]], [[Independence]], [[Mental toughness]], [[Motivation]], [[Mortality awareness]], [[Weight cutting]], [[Estrangement]], [[Pain tolerance]], [[Rematch]], [[Public conflict]], [[Fatherhood]], [[Father-son relationship]], [[Dehydration]], [[Negotiation]], [[Forgiveness]]
+[[Meaning]], [[Motivation]], [[Pain tolerance]], [[Forgiveness]], [[Fatherhood]], [[Rehydration clause]], [[Public conflict]], [[Dehydration]], [[Mental toughness]], [[Estrangement]], [[Father-son relationship]], [[Mortality awareness]], [[Gratitude]], [[Doping]], [[Rematch]]

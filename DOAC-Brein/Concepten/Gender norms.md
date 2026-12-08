@@ -13,4 +13,4 @@ afleveringen: 1
 - Koppels van hetzelfde geslacht hebben minder last van gendernormen, maar elke relatie worstelt met twee individuen die hun verschillen en overeenkomsten moeten managen: wat triggert ons, wat geeft veiligheid en nabijheid. — [[0074 - World Leading Sex Therapist - How To Avoid Having Bad Sex - Kate Moyle]] `49:45`
 
 ## Verwant
-[[Asexuality]], [[Performance anxiety]], [[Sexual motivation]], [[Sex therapy]], [[Intimacy]], [[Sexual self-confidence]], [[Independence]], [[Fight-or-flight response]], [[Sexual frequency]], [[Self-awareness]], [[Health]], [[Arousal]], [[Attachment]], [[Sexual desire]], [[Work-life balance]]
+[[Attachment]], [[Pornography]], [[Sex education]], [[Marriage]], [[Consensual non-monogamy]], [[Compatibility]], [[Work-life balance]], [[Novelty]], [[Intimacy]], [[Sex therapy]], [[Relationships]], [[Quality time]], [[Relationship breakup]], [[Routine]], [[Mindfulness]]

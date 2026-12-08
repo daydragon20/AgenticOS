@@ -17,4 +17,4 @@ afleveringen: 1
 - Een spreker houdt zijn vermogen bewust simpel: cash, een huis, indexfondsen en wat aandelen van een bedrijf waar hij in het bestuur zit, één bankrekening en één beleggingsrekening. — [[0423 - The Top 7 Money Making Hacks For 2025 That Are PROVEN To Work! Do Not Buy]] `44:47`
 
 ## Verwant
-[[Compound interest]], [[Cryptocurrency]], [[Diversification]], [[Financial danger zone]], [[Skill stacking]], [[Real estate]], [[Ownership]], [[Blockchain]], [[Index fund]], [[Leverage]], [[Target date fund]], [[Niche specialization]], [[Self-custody]], [[Deal structuring]], [[Buy borrow die]]
+[[Qualified small business stock]], [[Tax avoidance]], [[Automation]], [[Endurance]], [[Real estate]], [[Dollar cost averaging]], [[Dopamine]], [[Compound interest]], [[Conscious spending plan]], [[Financial danger zone]], [[Behavioral finance]], [[Cryptocurrency]], [[Leverage]], [[Diversification]], [[Self-custody]]

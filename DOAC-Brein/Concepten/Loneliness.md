@@ -392,4 +392,4 @@ afleveringen: 95
 - **Sociale spier trainen**: Leg je telefoon weg → Ga ongeveer tien keer per maand naar echte sociale situaties → Voel lichaamstaal en non-verbale signalen → Accepteer dat het in het begin moeilijk is — [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]] `1:00:30`
 
 ## Verwant
-[[Social media]], [[Sleep]], [[Parenting]], [[Communication]], [[Purpose]], [[Happiness]], [[Gratitude]], [[Relationships]], [[Resilience]], [[Addiction]], [[Dopamine]], [[Trauma]], [[Stress]], [[Leadership]], [[Anxiety]]
+[[Social media]], [[Relationships]], [[Sleep]], [[Parenting]], [[Communication]], [[Purpose]], [[Gratitude]], [[Happiness]], [[Resilience]], [[Addiction]], [[Dopamine]], [[Trauma]], [[Stress]], [[Creativity]], [[Anxiety]]

@@ -22,4 +22,4 @@ afleveringen: 1
 - **AI-bureau voor kleine bedrijven (500 dollar)**: Ongeveer 100 dollar: leer vibe-coding (Replit, Lindy) en bouw een site. → Rest in Meta-ads rond je stad met eenvoudige taal. → Voer ontdekkingsgesprekken en leer hun problemen. → Bouw gratis voorbeelden. → Verkoop eenmalig 500-5000 dollar plus 20% onderhoud. → Kopieer dezelfde app voor andere bedrijven in dezelfde branche. — [[0535 - Passive Income Expert How To Make 10k Per Month In 90 Days!]] `1:22:08`
 
 ## Verwant
-[[Ikigai]], [[Unfair advantage]], [[Surface area]], [[Business partner]], [[Mirage opportunity]], [[Real estate]], [[Passive income]], [[Vending machine]], [[Product-market fit]], [[Rejection]], [[Founder types]], [[Facebook ads]], [[Drop servicing]], [[Copying]], [[Side hustle]]
+[[Vibe coding]], [[Idea validation]], [[Vending machine]], [[Real estate]], [[Product-market fit]], [[Drop servicing]], [[Unfair advantage]], [[Copying]], [[Passive income]], [[Side hustle]], [[Burn the boats]], [[Trade-offs]], [[Seller financing]], [[Equity]], [[Business partner]]

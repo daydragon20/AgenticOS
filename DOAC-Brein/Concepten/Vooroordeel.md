@@ -12,4 +12,4 @@ afleveringen: 1
 - De documentaire over een Zuid-Afrikaanse predikant leerde hem dat hij met een vooroordeel was aangekomen; zijn taak was een film maken die iets kon onthullen, niet een persoonlijke ervaring hebben. — [[0090 - Reggie Yates Reveals The Secret To Staying Driven & Reaching Your Potenti]] `54:31`
 
 ## Verwant
-[[Geld]], [[Controle]], [[Ouderlijke invloed]], [[Geluk]], [[Mentale gezondheid]], [[Impostersyndroom]], [[Trigger]], [[Empathie en begrip]], [[Vergeving]], [[Teambuilding]], [[Zelfkennis]], [[Intentie versus impact]], [[Luisteren]], [[Shadow work]], [[Manifesteren]]
+[[Platform en verantwoordelijkheid]], [[Roem]], [[Control]], [[Trigger]], [[Manifesteren]], [[Hechting]], [[Veiligheid]], [[Empathie en begrip]], [[Zelfliefde]], [[Team building]], [[Vaderschap]], [[Intrinsic motivation]], [[Leiderschap]], [[Zelfkennis]], [[Identiteit]]

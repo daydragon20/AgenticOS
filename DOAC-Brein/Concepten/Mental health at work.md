@@ -18,4 +18,4 @@ afleveringen: 1
 - Een dagelijkse check-in met kleurindicator (zoals amber) laat teamleden elkaar zien zonder dat de hele organisatie meekijkt; collega's bellen elkaar nu vroeg. Zo hou je mensen vast en spaar je kosten. — [[0069 - Suicidal Drug Addict To Elite Military Commando with Ben Williams]] `1:52:41`
 
 ## Verwant
-[[Courage]], [[Role model]], [[Marginal gains]], [[Trauma & rouw]], [[Entitlement]], [[PTSD]], [[Integrity]], [[Childhood trauma]], [[Validation]], [[Emotional regulation]], [[Running]], [[Suicidal ideation]], [[Decompression]], [[Cheerfulness]], [[Identity]]
+[[Role model]], [[Emotional regulation]], [[Resilience]], [[Sense of purpose]], [[PTSD]], [[Trauma & rouw]], [[Courage]], [[Childhood trauma]], [[Participation trophy]], [[Masculinity]], [[Running]], [[Identity]], [[Striving]], [[Entitlement]], [[Integrity]]

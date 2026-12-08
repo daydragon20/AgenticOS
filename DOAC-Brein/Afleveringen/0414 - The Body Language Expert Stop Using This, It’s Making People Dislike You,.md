@@ -14,7 +14,7 @@ concepten:
   - "[[Charisma]]"
   - "[[Ambiversion]]"
   - "[[Resting face]]"
-  - "[[Micro-expression]]"
+  - "[[Microexpression]]"
   - "[[Facial feedback]]"
   - "[[Emotional contagion]]"
   - "[[Cue cycle]]"
@@ -56,8 +56,8 @@ Succesvolle mensen spreken een verborgen taal van cues: lichaamstaal, stem, woor
 - Stoicijns en 'poker face' worden is een gevaarzone: als anderen je niet kunnen lezen, vertrouwen ze je niet en krijg je geen steun voor ideeen. Het alternatief is je echte gevoel versterken met de juiste cues. `10:19` — [[Warmth and competence]], [[Nonverbal communication]]
 - Ring-oprichter Jamie Siminoff had een miljardenidee maar liep in Shark Tank zonder deal weg doordat hij te weinig warmte- en competentiecues liet zien en alleen op zijn cijfers leunde. `57:17` — [[Warmth and competence]]
 - Cues vertellen anderen hoe ze je moeten behandelen; geef je de juiste signalen, dan vind je je mensen zonder jezelf te verbergen. `12:23` — [[Nonverbal communication]]
-- Een neutrale of 'resting bothered' face wordt door een deel van de mensen gelezen als verdrietig, boos (kloof tussen wenkbrauwen, hangende oogleden) of bang (zichtbare witte oogranden). Zeer weinig mensen hebben een gezicht dat in rust blij oogt. `13:26` — [[Resting face]], [[Micro-expression]]
-- Facial feedback: een eenzijdige mondophaling (minachting) laat je ook neerbuigend voelen. Niet-oprechte glimlachen doen niets met de stemming van de kijker. `16:02` — [[Facial feedback]], [[Micro-expression]]
+- Een neutrale of 'resting bothered' face wordt door een deel van de mensen gelezen als verdrietig, boos (kloof tussen wenkbrauwen, hangende oogleden) of bang (zichtbare witte oogranden). Zeer weinig mensen hebben een gezicht dat in rust blij oogt. `13:26` — [[Resting face]], [[Microexpression]]
+- Facial feedback: een eenzijdige mondophaling (minachting) laat je ook neerbuigend voelen. Niet-oprechte glimlachen doen niets met de stemming van de kijker. `16:02` — [[Facial feedback]], [[Microexpression]]
 - Studie van Barbara Wild: foto's van echt blije mensen verbeterden de stemming van de kijker, foto's van nepglimlachen niet. Eerlijk neutraal is beter dan nepglimlachen. `17:33` — [[Facial feedback]]
 - Je hoeft niet alle 97 cues te beheersen: je kiest je eigen recept voor warmte en competentie. Een stille krachtige introvert of een empathische helper kunnen even charismatisch zijn. `19:06` — [[Charisma]], [[Warmth and competence]]
 - Onderzoeker Van Sloan vond dat de populairste scholieren de langste lijst met mensen hadden die ze leuk vonden en veel micro-momenten van aardig zijn. Aardig gevonden worden begint met zelf eerst mensen aardig vinden. `25:21` — [[Likability]], [[Weak ties]]
@@ -102,7 +102,7 @@ Succesvolle mensen spreken een verborgen taal van cues: lichaamstaal, stem, woor
 - Sympathieke mensen verdienen meer, krijgen meer promoties en hebben meer vrienden op werk; minder gelegenheden om je sympathie te tonen kost dus carriere. `2:21:27` — [[Likability]], [[Career]]
 - Mensen herkennen leugens met slechts ongeveer 54% nauwkeurigheid, dus gun anderen het voordeel van de twijfel. Er is geen enkele Pinokkio-cue, wel statistische signalen. `2:24:35` — [[Lie detection]]
 - Een plotseling volume- of ademverlies midden in een verhaal markeert vaak het onderwerp dat iemand spannend vindt; precies daar doorvragen levert de meeste informatie. `2:25:37` — [[Lie detection]], [[Vocal variety]]
-- Incongruente knik (ja zeggen en nee schudden) is een sterk signaal, behalve in India, Bulgarije en Pakistan waar knikken anders werkt. Onderzoek wijst walging (neusrimpel, snuffen) aan als meest voorkomende mismatch bij liegen. `2:27:08` — [[Lie detection]], [[Micro-expression]]
+- Incongruente knik (ja zeggen en nee schudden) is een sterk signaal, behalve in India, Bulgarije en Pakistan waar knikken anders werkt. Onderzoek wijst walging (neusrimpel, snuffen) aan als meest voorkomende mismatch bij liegen. `2:27:08` — [[Lie detection]], [[Microexpression]]
 - Ambivalente relaties (je weet niet of je ze leuk vindt of ze jou) zijn schadelijker dan duidelijk giftige: agenten met veel ambivalente banden waren ongelukkiger, hadden meer werkstress en minder balans dan agenten met giftige collega's. `2:30:13` — [[Ambivalent relationship]], [[Stress]]
 - Harry Truman (introvert, slechte spreker) won in 1944 de nominatie door in een gekoelde kelder één-op-één gesprekken te voeren in plaats van op het podium te strijden: creeer ruimtes waar je sociale sterkte werkt. `2:34:48` — [[Social strengths]], [[Introversion]]
 
@@ -110,7 +110,7 @@ Succesvolle mensen spreken een verborgen taal van cues: lichaamstaal, stem, woor
 - **Stel een lijst op van mensen en plekken die je energie geven of kosten en trek grenzen om de energievreters.** — Als ambivert (of introvert) heb je oplaadtijd nodig; zo optimaliseer je je sociale batterij. **Hoe:** Maak twee lijsten (mensen en plaatsen); beperk of weiger wat je uitput, kies voor wat je oplaadt. *(voor: Introverten en ambiverten)* `06:10` — [[Ambiversion]]
 - **Gebruik primende woorden in agenda-uitnodigingen, onderwerpregels en profielen.** — Woorden als 'collaborate' maken mensen echt meer samenwerkend. **Hoe:** Vervang 'meeting' door bijvoorbeeld 'collaborative session', 'strategy session' of 'goal overview'. `08:15` — [[Priming]], [[Communication]]
 - **Leer je standaardgezicht kennen en compenseer het in belangrijke momenten.** — Anderen lezen jouw rustgezicht als boos, verdrietig of angstig. **Hoe:** Kijk in een spiegel of op foto's: gaat je mond naar beneden, zie je kloofjes tussen de wenkbrauwen of witte oogranden? Zet voor een eerste indruk het gezicht licht omhoog (wangspieren), eventueel met oogmake-up. `13:26` — [[Resting face]]
-- **Controleer je profielfoto op de drie grootste fouten: angstogen, een eenzijdige glimlach (minachting) en een nepglimlach.** — Deze cues sturen onbedoeld angst, minachting of onoprechtheid. **Hoe:** Toon geen bovenste oogwit, glimlach symmetrisch en laat je wangspieren meedoen; of glimlach niet. `15:30` — [[Micro-expression]], [[Personal branding]]
+- **Controleer je profielfoto op de drie grootste fouten: angstogen, een eenzijdige glimlach (minachting) en een nepglimlach.** — Deze cues sturen onbedoeld angst, minachting of onoprechtheid. **Hoe:** Toon geen bovenste oogwit, glimlach symmetrisch en laat je wangspieren meedoen; of glimlach niet. `15:30` — [[Microexpression]], [[Personal branding]]
 - **Oefen een echte glimlach zonder tanden door je wangspieren te activeren.** — Alleen de wangspieren verraden echt geluk; een nepglimlach werkt averechts. **Hoe:** Houd een pen of vinger tussen je lippen en kijk hoe hoog je wangen gaan; laat dat in je ogen komen. *(voor: Wie zich niet prettig voelt bij een brede glimlach)* `17:03` — [[Facial feedback]]
 - **Wees de 'first liker' door actief meer mensen leuk te vinden en dat te laten merken.** — Wie meer mensen leuk vindt wordt zelf sympathieker. **Hoe:** Begroet mensen, geef kleine micro-momenten van aandacht; wees uitgesproken in verbale en non-verbale bevestiging. `25:52` — [[Likability]]
 - **Stuur 'I was just thinking of you' alleen als het waar is.** — Het bestrijdt de signal amplification bias en vraagt weinig tijd. **Hoe:** Stuur een sms of bericht als je tegen iets aan loopt dat je aan iemand doet denken (documentaire, mok), met een concrete verwijzing. *(niet voor: Mensen bij wie je niet wilt dat een gesprek volgt.)* `27:23` — [[Likability]], [[Signal amplification bias]]
@@ -321,7 +321,7 @@ Succesvolle mensen spreken een verborgen taal van cues: lichaamstaal, stem, woor
 - The Game - Neil Strauss
 
 ## Concepten
-[[Warmth and competence]], [[Nonverbal communication]], [[Charisma]], [[Ambiversion]], [[Resting face]], [[Micro-expression]], [[Facial feedback]], [[Emotional contagion]], [[Cue cycle]], [[Affect labeling]], [[Hand gestures]], [[Vocal variety]], [[Question inflection]], [[Proxemics]], [[Eye contact]], [[Lower lid flex]], [[Self-narrative]], [[Levels of intimacy]], [[Signal amplification bias]], [[Weak ties]], [[Ambivalent relationship]], [[Personal branding]], [[Imperfection]], [[Friendship]], [[Lie detection]], [[Public speaking]]
+[[Warmth and competence]], [[Nonverbal communication]], [[Charisma]], [[Ambiversion]], [[Resting face]], [[Microexpression]], [[Facial feedback]], [[Emotional contagion]], [[Cue cycle]], [[Affect labeling]], [[Hand gestures]], [[Vocal variety]], [[Question inflection]], [[Proxemics]], [[Eye contact]], [[Lower lid flex]], [[Self-narrative]], [[Levels of intimacy]], [[Signal amplification bias]], [[Weak ties]], [[Ambivalent relationship]], [[Personal branding]], [[Imperfection]], [[Friendship]], [[Lie detection]], [[Public speaking]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Oogcontact dat bij jou past]] *(4 afl.)*

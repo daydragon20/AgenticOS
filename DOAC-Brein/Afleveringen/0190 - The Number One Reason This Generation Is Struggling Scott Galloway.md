@@ -20,7 +20,7 @@ concepten:
   - "[[Masculinity]]"
   - "[[Physical fitness]]"
   - "[[Presence]]"
-  - "[[Emotions]]"
+  - "[[Emotion]]"
   - "[[Kindness]]"
   - "[[Self-compassion]]"
   - "[[Partner choice]]"
@@ -86,7 +86,7 @@ Galloway beargumenteert dat jongeren, en vooral jonge mannen, het zwaar hebben d
 - Je hoeft anderen niet te verlagen om je status te vergroten; correctie hoort onder vier ogen met concrete tips. Bescheidenheid en zelfbewustzijn komen met leeftijd. `59:15` — [[Leadership]], [[Feedback]]
 - De spanning tussen werk en aanwezigheid thuis is moeilijk: altijd aan werk denken geeft een voorsprong maar maakt je niet aanwezig bij je kinderen. `1:00:16` — [[Presence]], [[Parenting]]
 - De tijd vertraagt als je je volledig onderdompelt in wat je kind interessant vindt (bijvoorbeeld levensgrote Monopoly), ook als het cheesy voelt. Wie wacht tot het voorbij is, laat de tijd versnellen. `1:02:49` — [[Presence]], [[Parenting]]
-- Emoties toelaten vertraagt de tijd. Hij huilde en lachte van zijn 30e tot 44e niet; emoties moet je oefenen omdat ze tonen wat belangrijk voor je is. `1:04:23` — [[Emotions]], [[Presence]]
+- Emoties toelaten vertraagt de tijd. Hij huilde en lachte van zijn 30e tot 44e niet; emoties moet je oefenen omdat ze tonen wat belangrijk voor je is. `1:04:23` — [[Emotion]], [[Presence]]
 - Bewegen is zijn antidepressivum en de dichtstbijzijnde jeugdserum; zonder training wordt hij boos en voelt hij zich slechter. Mensen zijn het gelukkigst in beweging met anderen. `1:06:58` — [[Physical fitness]], [[Depression]]
 - Het brein heeft een bewakingscamera met lage resolutie die checkt of je waarde toevoegt: zorgverleners leven langer, en intensief sporten laat de camera denken dat je jaagt of bouwt, waardoor je lichaam je langer wil behouden. Dit is zijn eigen theorie. `1:08:00` ⚠️ *betwist* — [[Physical fitness]], [[Longevity]]
 - De meest voorkomende eigenschap bij Fortune 500-CEO's is dat ze vier tot vijf keer per week trainen, meer dan school of etniciteit. Zijn algoritme: zweet minstens evenveel als je naar zweten kijkt. `1:09:05` ⚠️ *betwist* — [[Physical fitness]], [[Leadership]]
@@ -105,7 +105,7 @@ Galloway beargumenteert dat jongeren, en vooral jonge mannen, het zwaar hebben d
 - **Sluit je aan bij iets groters dan jezelf.** — Het geeft vrienden, mentoren, kaders en leert je een kamer te lezen. **Hoe:** Baan, non-profit, kerk, sportliga, studentenvereniging; een plek waar je dagelijks anderen ziet. `16:45` — [[Community]], [[Mentorship]]
 - **Beweeg elke dag en zweet meer dan je naar zweten kijkt.** — Het werkt als antidepressivum en jeugdserum, maakt je vriendelijker en zelfverzekerder. **Hoe:** Hij traint een uur per dag, vaak crossfit; niet ripped zijn maar een sterkere versie van jezelf. `1:06:58` — [[Physical fitness]], [[Depression]]
 - **Onderdompel jezelf in wat je kind leuk vindt om de tijd te vertragen.** — Wie wacht tot het voorbij is laat tijd versnellen; onderdompelen vertraagt. **Hoe:** Ga volledig mee in hun interesse (zoals levensgrote Monopoly), juich luid, wees over the top. `1:03:51` — [[Presence]], [[Parenting]]
-- **Laat je emoties toe en oefen huilen en lachen.** — Emoties tonen wat je belangrijk vindt, en intens voelen vertraagt de tijd. **Hoe:** Registreer en absorbeer echte emoties, ook de rommelige kant van jezelf. `1:04:23` — [[Emotions]], [[Presence]]
+- **Laat je emoties toe en oefen huilen en lachen.** — Emoties tonen wat je belangrijk vindt, en intens voelen vertraagt de tijd. **Hoe:** Registreer en absorbeer echte emoties, ook de rommelige kant van jezelf. `1:04:23` — [[Emotion]], [[Presence]]
 - **Geef anderen direct een oprecht compliment.** — Het kost niets en maakt iemands dag; jongeren hebben water nodig ongeacht succes. **Hoe:** Pak je telefoon en stuur een bericht als iemand iets goed doet, vooral jonge mensen. `1:20:29` — [[Kindness]], [[Feedback]]
 - **Corrigeer mensen onder vier ogen, niet publiek.** — Publiek kleineren verhoogt jouw status ten koste van de ander en is zelfzuchtig. **Hoe:** Neem hem apart, zeg wat er mis was en hoe je het zou presenteren. `59:15` — [[Leadership]], [[Feedback]]
 - **Spreek je waardering voor anderen uit, vooral als man.** — Goede bedoelingen zijn de meest verspilde grondstof; uitspreken maakt je sterk, geen zwakte. **Hoe:** Zeg dat je iemand bewondert, vraag hoe ze het deden. `1:18:54` — [[Kindness]], [[Masculinity]]
@@ -123,7 +123,7 @@ Galloway beargumenteert dat jongeren, en vooral jonge mannen, het zwaar hebben d
 1. Duik volledig in wat je kind leuk vindt, ook als het cheesy voelt, juich luid en doe over the top mee
 2. Leun in je emoties: registreer en absorbeer echte emoties, ook de rommelige kant
 3. Oefen huilen en lachen; het vertoont wat belangrijk is voor je
-[[Presence]], [[Emotions]]
+[[Presence]], [[Emotion]]
 ### Zoveel mogelijk toevallige contacten voor een partner `26:33`
 1. Accepteer altijd uitnodigingen voor etentjes
 2. Praat met mensen in de koffierij en spreek interesse uit
@@ -216,7 +216,7 @@ Galloway beargumenteert dat jongeren, en vooral jonge mannen, het zwaar hebben d
 - Adrift: America in 100 Charts - Scott Galloway
 
 ## Concepten
-[[U-curve of happiness]], [[Loneliness]], [[Community]], [[Depression]], [[Imposter syndrome]], [[Grit]], [[Online dating]], [[Masculinity]], [[Physical fitness]], [[Presence]], [[Emotions]], [[Kindness]], [[Self-compassion]], [[Partner choice]], [[Economic security]], [[Branding]], [[Advertising]], [[Innovation]], [[Dopamine]], [[Mortality]], [[Parenting]], [[Mentorship]], [[Gender gap in education]], [[Leadership]], [[Data visualization]]
+[[U-curve of happiness]], [[Loneliness]], [[Community]], [[Depression]], [[Imposter syndrome]], [[Grit]], [[Online dating]], [[Masculinity]], [[Physical fitness]], [[Presence]], [[Emotion]], [[Kindness]], [[Self-compassion]], [[Partner choice]], [[Economic security]], [[Branding]], [[Advertising]], [[Innovation]], [[Dopamine]], [[Mortality]], [[Parenting]], [[Mentorship]], [[Gender gap in education]], [[Leadership]], [[Data visualization]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Partnerkeuze als grote beslissing]] *(4 afl.)*

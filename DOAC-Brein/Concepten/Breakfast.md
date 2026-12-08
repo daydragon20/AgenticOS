@@ -32,4 +32,4 @@ afleveringen: 4
 - **Hartig ontbijt**: Kies eiwit (eieren, vis, vlees, proteïnepoeder) → Voeg vet toe (avocado) en eventueel groenten → Gebruik brood of aardappel alleen voor smaak → Laat zoet weg behalve hele vrucht — [[0243 - The Scary New Research On Sugar & How They Made You Addicted To It! Jessi]] `1:03:16`
 
 ## Verwant
-[[Insulin resistance]], [[Protein]], [[Exercise]], [[Sleep]], [[Longevity]], [[Blood sugar]], [[Mitochondria]], [[Fiber]], [[Dopamine]], [[Insulin]], [[Type 2 diabetes]], [[Ozempic]], [[GLP-1]], [[Autophagy]], [[Intermittent fasting]]
+[[Exercise]], [[Protein]], [[Insulin resistance]], [[Sleep]], [[Longevity]], [[Dopamine]], [[Fiber]], [[Mitochondria]], [[Type 2 diabetes]], [[Insulin]], [[Blood sugar]], [[Community]], [[Ozempic]], [[Cortisol]], [[Intermittent fasting]]

@@ -18,4 +18,4 @@ afleveringen: 3
 - Woorden die je gebruikt priemen de gevoelens die je wilt opwekken: gebruik 'love', 'excited' en 'looking forward' op een date en noem een meeting 'collaboration meeting' of zeg 'team' om samenwerking te prikkelen. — [[0460 - NEW Body Language Expert When You Do This You Look like A Loser...(Sorry]] `46:49`
 
 ## Verwant
-[[First impression]], [[Warmth and competence]], [[Lie detection]], [[Loneliness]], [[Eye contact]], [[Communication]], [[Body language]], [[Parenting]], [[Psychedelics]], [[Self-deception]], [[Discipline]], [[Air quality]], [[Polyphenol]], [[Biological age]], [[VO2 max]]
+[[Microexpression]], [[Body language]], [[Loneliness]], [[Eye contact]], [[Lie detection]], [[First impression]], [[Warmth and competence]], [[Communication]], [[Superintelligence]], [[VO2 max]], [[Blueprint]], [[Measurement]], [[Nocturnal erection]], [[NAD]], [[Gene therapy]]

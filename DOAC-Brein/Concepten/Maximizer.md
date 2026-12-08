@@ -23,4 +23,4 @@ afleveringen: 1
 - **Optimal stopping bij daten**: Schat de periode waarin je datet (bijvoorbeeld 18 tot 40). → Bereken 37% daarvan (ca. 26 jaar). → Kies uit de tot dan toe ontmoete mensen de beste als benchmark. → Kies de eerste daarna die beter is dan de benchmark. → Bouw een relatie in plaats van verder te zoeken. — [[0293 - The Love Expert Why Women Are Addicted To Fk Boys & Why You Should Have A]] `35:14`
 
 ## Verwant
-[[Intimacy]], [[Protest behavior]], [[Attachment style]], [[Relationshopping]], [[Psychologie]], [[Ick]], [[Negativity bias]], [[Post-date eight]], [[Dating environment]], [[Vulnerability]], [[Distraction]], [[Storytelling]], [[Authenticity]], [[Flooding]], [[Slow burn]]
+[[Storytelling]], [[Digital body language]], [[Hesitator]], [[Intimacy]], [[Dopamine]], [[Secure attachment]], [[Mindset]], [[Pet peeve vs deal breaker]], [[Dating environment]], [[Hedonic adaptation]], [[Deactivating strategies]], [[Slow burn]], [[Decide, don't slide]], [[Attachment style]], [[Negativity bias]]

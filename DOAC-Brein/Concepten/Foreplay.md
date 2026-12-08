@@ -25,4 +25,4 @@ afleveringen: 3
 - Het verschil tussen voorspel en seks is een religieus gerepresseerd idee (seks voor voortplanting); echte seks is alles: zoenen, wrijven, woorden van waardering, tongen, strelen, orale seks, speelgoed, nieuwe plekken. — [[0412 - Orgasm Queen Do This For 20 Minutes Before Having Sex & Have Sex With The]] `15:00`
 
 ## Verwant
-[[Spontaneous desire]], [[Body image]], [[Orgasm gap]], [[Dopamine]], [[Clitoris]], [[Communication]], [[Responsive desire]], [[Cortisol]], [[Pornography]], [[Sex education]], [[Pelvic floor]], [[Parenting]], [[Infidelity]], [[Performance anxiety]], [[Childhood experiences]]
+[[Clitoris]], [[Relationships]], [[Dopamine]], [[Orgasm gap]], [[Body image]], [[Responsive desire]], [[Communication]], [[Spontaneous desire]], [[Pornography]], [[Sex education]], [[Cortisol]], [[Pelvic floor]], [[Porn]], [[Dating]], [[Sensate focus]]

@@ -16,4 +16,4 @@ afleveringen: 1
 - Rozemarijn ruiken geeft vluchtige oliën via de reukbol direct toegang tot het limbisch systeem. Een klinische proef van Mills met ouderen die worstelden met kruiswoordpuzzels toonde aanwijzingen voor betere cognitie, hoewel niet conclusief. ⚠️ — [[0501 - No.1 Herbal Medicine Expert This Over The Counter Drug Is Quietly Killing]] `1:49:01`
 
 ## Verwant
-[[Echinacea]], [[Green tea]], [[Antibiotic resistance]], [[PCOS]], [[Inflammation]], [[Cardiovascular disease]], [[Insulin resistance]], [[Cocoa]], [[Probiotics]], [[Dietary diversity]], [[Herbal medicine]], [[Fasting]], [[Statin]], [[Chronic inflammation]], [[Bitters]]
+[[Anthocyanins]], [[Garlic]], [[Ginger]], [[Dietary diversity]], [[Vitamin D]], [[Antibiotic resistance]], [[Chronic inflammation]], [[Herbal medicine]], [[Cocoa]], [[Postbiotics]], [[Inflammation]], [[Neurovascular unit]], [[Fasting]], [[PCOS]], [[Proton pump inhibitor]]

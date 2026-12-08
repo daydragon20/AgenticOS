@@ -14,4 +14,4 @@ afleveringen: 1
 - Als kind van drie tot twaalf vond hij verliezen zelfs leuk; hij wilde direct opnieuw spelen. Hij raakte geïnteresseerd in het spel, niet de uitkomst: hij stopte met kijken naar de Rangers en Yankees nadat ze wonnen. — [[0207 - Gary Vee’s Emotional Confession About His Success & Family!]] `1:00:51`
 
 ## Verwant
-[[Parenting]], [[Accountability]], [[Status]], [[Positivity]], [[Competitiveness]], [[Delusion]], [[Motivation]], [[Privilege]], [[Self-awareness]], [[Materialism]], [[Perspective]], [[Confidence]], [[Social media]], [[Self-esteem]], [[Resilience]]
+[[Motivation]], [[Resilience]], [[Regret]], [[Insecurity]], [[Confidence]], [[Criticism]], [[Entrepreneurship]], [[Family]], [[Competitiveness]], [[Self-awareness]], [[Delusion]], [[Gratitude]], [[Social media]], [[Parenting]], [[Privilege]]

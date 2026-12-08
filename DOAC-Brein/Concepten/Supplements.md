@@ -1,20 +1,30 @@
 ---
 type: concept
-afleveringen: 6
+afleveringen: 10
 ---
 # Supplements
 
-*Komt voor in 6 aflevering(en).*
+*Komt voor in 10 aflevering(en).*
 
 ## Hoe gasten het zien
+- Een vangnet naast eten, niet in plaats ervan; veel producten bevatten een fractie van de wetenschappelijke dosis. — [[0055 - Overcoming Depression, Burnout, Anxiety and Insomnia with Dan Murray-Sert]]
 - Een optimaal dieet zou geen supplementen mogen vragen. — [[0240 - No.1 Heart Surgeon Cardio Is A Waste Of Time For Weight Loss! Philip Ovad]]
+- De meeste supplementen zijn nutteloos bij een goed dieet; uitzonderingen zijn bijvoorbeeld vitamine D bij donkere huid in noordelijke streken. — [[0287 - The Food Doctor Extra Protein Is Making You Fatter! The 6 Food Lies Every]]
+- Suppleren op basis van meetdata en tekorten, niet op trends. — [[0344 - World No. 1 Biohacking Expert I Tested 100,000 People's DNA. This Diet Wi]]
 - Meestal niet nodig, niet gereguleerd, kunnen bijwerkingen en interacties hebben en leiden af van wat werkt. — [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]]
 - Overschat: slaap, stress, krachttraining en beweging zijn de grote rotsen. — [[0384 - The Muscle Building Expert “Creatine Loading Is a Waste Of Time!”, They’r]]
 - Voorkeur voor voeding eerst; supplementen waar voeding tekortschiet, en let op over-suppletie. — [[0581 - Fatty Liver Expert Your Liver Is Filling With Fat Right Now - Dr David Un]]
 - Volgens de gast net zo gevaarlijk als medicijnen zonder kennis; alleen nemen bij een aanwijsbaar probleem en met logboek. — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]]
+- Niemand heeft ze nodig om gezond te leven; als je ze neemt, kies derde-partij-geteste merken; onderscheid correcties van tekorten en prestatieverbeteraars. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]]
 
 ## Advies
+- **Controleer de dosis op supplementen en lees het kleine lettertje.** — Marketinghoeveelheden zijn veel lager dan wat wetenschappelijk effect heeft. — [[0055 - Overcoming Depression, Burnout, Anxiety and Insomnia with Dan Murray-Sert]] `01:05:38`
+- **Ritualiseer de inname van supplementen.** — De meeste mensen stoppen omdat ze het vergeten of geen effect voelen. — [[0055 - Overcoming Depression, Burnout, Anxiety and Insomnia with Dan Murray-Sert]] `01:10:11`
 - **Verbeter herstel met voeding, hydratatie, mindfulness en vaste tijden.** — De verkeerde supplementen zijn erger dan geen; routine laat het lichaam sneller herstellen. — [[0189 - Whoop Founder How I Built A $3.6 BILLION Company & BEAT Apple! Will Ahmed]] `1:00:29`
+- **Eet in plaats van eiwitpoeder gewoon normaal voedsel met eiwit.** — De meeste mensen krijgen al ongeveer twee keer te veel; extra poeder wordt omgezet in suiker en vet. — [[0287 - The Food Doctor Extra Protein Is Making You Fatter! The 6 Food Lies Every]] `07:52`
+- **Neem vitamine D bij een donkere huid in een noordelijk land, vooral in de winter.** — Donkere huid maakt minder vitamine D aan bij weinig zon. — [[0287 - The Food Doctor Extra Protein Is Making You Fatter! The 6 Food Lies Every]] `1:25:05`
+- **Bouw een goed dieet in plaats van een multivitamine als verzekering.** — Geen aangetoonde voordelen van multivitaminen, calcium of omega-3 voor gezonde mensen. — [[0287 - The Food Doctor Extra Protein Is Making You Fatter! The 6 Food Lies Every]] `1:27:45`
+- **Laat basisdata over je lichaam meten: glycemisch profiel, hormonen en voedingstekorten.** — Zo suppleer je op tekort in plaats van op hype. — [[0344 - World No. 1 Biohacking Expert I Tested 100,000 People's DNA. This Diet Wi]] `11:57`
 - **Gebruik alleen supplementen met een specifieke medische reden.** — Weinig bewijs, ongereguleerd, bijwerkingen en geldverspilling. — [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]] `58:51`
 - **Gebruik whey- of caseine-eiwit als het handig is, maar zie het als voedsel.** — Niet verplicht, wel handig. — [[0384 - The Muscle Building Expert “Creatine Loading Is a Waste Of Time!”, They’r]] `1:16:27`
 - **Neem magnesium en kies de vorm op je behoefte.** — Moeilijk te halen uit voeding; Unwin merkte minder spierkrampen en betere slaap. — [[0581 - Fatty Liver Expert Your Liver Is Filling With Fat Right Now - Dr David Un]] `1:52:13`
@@ -25,11 +35,30 @@ afleveringen: 6
 - **Houd een logboek bij van je klachten wanneer je begint met suppleren.** — Mensen vergeten dat klachten bestonden als ze weg zijn en denken dan dat het niet werkt. — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]] `1:29:17`
 - **Meet je vitamine D-bloedwaarde en pas je dosis aan op je bloedspiegel.** — Hormonen horen in een smalle band; iedereen heeft een eigen dosis nodig. — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]] `1:13:43`
 - **Neem na de B50-periode een multivitamine en bouw die uiteindelijk af.** — Ze gaat ervan uit dat het lichaam zichzelf weer ondersteunt als het microbioom hersteld is. — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]] `1:24:37`
+- **Vervang de podcast of tv als slaapmiddel door een afschakelmethode die niet doorloopt.** — Los de oorzaak (cognitief afschakelen) op in plaats van het te maskeren; doorlopend geluid kan later in de nacht storen. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `27:27`
+- **Neem magnesium in de vorm bisglycinaat als je magnesium voor slaap wilt proberen.** — Staat in het hoogste evidentieniveau voor slaaphulp. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `27:57`
+- **Koop supplementen alleen van derde-partij-geteste, transparante merken.** — Melatonine en vitamine D kunnen sterk afwijken van de dosis op het etiket. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `32:36`
+- **Haal vitamine D bij voorkeur uit zonlicht, anders uit een supplement.** — Vitamine D is nodig voor hersenen, bot, spier en immuunsysteem en vaak laag. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `1:15:24`
+- **Verbeter de kwaliteit van je omega-3-bron als omega-3 laag en kwik hoog is.** — Meer omega-3 uit slechte bronnen duwt kwik te hoog. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `1:17:28`
+- **Splits correctie van tekorten van prestatieverbeteraars in je supplementenbeleid.** — Verschillende doelen, verschillende rol. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `1:41:43`
 
 ## Inzichten
+- Dans slaapproblemen (om 2 uur 's nachts klaarwakker, zes maanden) verdwenen volgens hem binnen twee weken na drie door een diëtist voorgeschreven middelen; hij beschouwt placebo als mogelijke verklaring maar vond duizenden wetenschappelijke papers over voeding en hersenen. ⚠️ — [[0055 - Overcoming Depression, Burnout, Anxiety and Insomnia with Dan Murray-Sert]] `58:24`
+- Een supplement is een vangnet naast voeding, geen vervanging; veel producten bevatten legaal veel minder dan de wetenschappelijke dosis, met het kleine lettertje als enige waarschuwing. — [[0055 - Overcoming Depression, Burnout, Anxiety and Insomnia with Dan Murray-Sert]] `01:05:38`
+- Het grootste probleem bij supplementen is volhouden: mensen starten in januari massaal maar stoppen snel omdat ze geen effect voelen; kasten vol halve beloften geven schuldgevoel. De taak van een merk is van eerste koper een echte klant te maken. — [[0055 - Overcoming Depression, Burnout, Anxiety and Insomnia with Dan Murray-Sert]] `01:08:10`
 - Herstel buiten slaap verbeteren: voeding en hydratatie, de juiste supplementen (verkeerde supplementen zijn erger dan geen), mindfulness/meditatie/ademwerk, en slaapconsistentie, ook op vaste tijden trainen. — [[0189 - Whoop Founder How I Built A $3.6 BILLION Company & BEAT Apple! Will Ahmed]] `1:00:29`
 - Een goed samengesteld veganistisch dieet is beter dan het westerse dieet en verbetert aanvankelijk de metabole markers, maar is op lange termijn moeilijk vol te houden en vraagt supplementen en nauwkeurige eiwit- en aminozuurbalans. — [[0240 - No.1 Heart Surgeon Cardio Is A Waste Of Time For Weight Loss! Philip Ovad]] `43:13`
 - Een optimaal dieet zou geen supplementen mogen vragen omdat onze voorouders ze ook niet namen; carnivoren hebben zelden supplementen nodig. ⚠️ — [[0240 - No.1 Heart Surgeon Cardio Is A Waste Of Time For Weight Loss! Philip Ovad]] `44:47`
+- Minder dan 5 procent van de bevolking krijgt te weinig eiwit voor normale activiteit of spieropbouw, want eiwit zit in bijna al het eten, ook pasta en granen. De focus op eiwit is volgens hem marketing. — [[0287 - The Food Doctor Extra Protein Is Making You Fatter! The 6 Food Lies Every]] `05:44`
+- Wie echt extra eiwit nodig kan hebben: ouderen die weinig eten, zieken, mensen op medicatie, strikte vegetariers of veganisten die weinig eten, en bodybuilders die tegelijk willen afvallen. — [[0287 - The Food Doctor Extra Protein Is Making You Fatter! The 6 Food Lies Every]] `07:22`
+- De meeste supplementen zijn waardeloos; er is weinig bewijs dat gebruikers gezonder zijn dan niet-gebruikers en een 'verzekering' is net zo goed schadelijk als nuttig. — [[0287 - The Food Doctor Extra Protein Is Making You Fatter! The 6 Food Lies Every]] `1:24:35`
+- Vitamine D kan nuttig zijn voor mensen met een donkere huid die in noordelijke streken wonen (bijv. Schotland) en weinig zon krijgen, omdat ze minder vitamine D aanmaken. — [[0287 - The Food Doctor Extra Protein Is Making You Fatter! The 6 Food Lies Every]] `1:25:05`
+- Grote studies tonen dat vitamine D en calcium osteoporose niet voorkomen; calciumsupplementen geven geen bot- of spiervoordeel en kunnen het hart schaden, omdat je het in een klont binnenkrijgt in plaats van langzaam uit groenten. ⚠️ — [[0287 - The Food Doctor Extra Protein Is Making You Fatter! The 6 Food Lies Every]] `1:26:10`
+- Omega-3 voorkomt volgens de trials geen hartziekte of andere grote ziekten, tenzij je net een hartaanval hebt gehad. ⚠️ — [[0287 - The Food Doctor Extra Protein Is Making You Fatter! The 6 Food Lies Every]] `1:28:16`
+- Bij een rottend palmblad onderzoekt een botanicus de bodem op stikstof, niet het blad. Brecka past dit toe op mensen: ziekte komt vaak van binnenuit door een tekort aan grondstoffen. — [[0344 - World No. 1 Biohacking Expert I Tested 100,000 People's DNA. This Diet Wi]] `03:37`
+- Blind suppleren leidt tot paralyse door analyse; zonder data weet je niet welke grondstof ontbreekt. Mensen kennen hun bedrijfscijfers beter dan hun bloedwaarden. — [[0344 - World No. 1 Biohacking Expert I Tested 100,000 People's DNA. This Diet Wi]] `04:37`
+- Veel mensen zijn klinisch tekort aan basale grondstoffen (essentiële mineralen, 2 essentiële vetzuren, 8 essentiële aminozuren) maar zoeken eerst in exotische supplementen. — [[0344 - World No. 1 Biohacking Expert I Tested 100,000 People's DNA. This Diet Wi]] `07:45`
+- Anti-angstmedicatie werkt bij deze groep vaak niet en maakt zombie-achtig; Brecka stelt dat men eerst moet zien of het lichaam de grondstoffen (B-vitaminen) heeft. ⚠️ — [[0344 - World No. 1 Biohacking Expert I Tested 100,000 People's DNA. This Diet Wi]] `21:19`
 - Er bestaat geen shortcut in de zorg: alles heeft afwegingen (te veel water ontregelt elektrolyten, te veel wortelen maken je oranje); medicijnen of supplementen demoniseren of verheerlijken klopt dus niet. — [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]] `18:14`
 - Vitamines heb je nodig, maar supplementen zijn meestal niet nodig, worden vaak verkocht door mensen die geld willen verdienen, en het bewijs ontbreekt tenzij je een specifieke reden hebt. — [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]] `58:21`
 - Drie schaden van supplementen: ze werken meestal niet, je slaat gezonde dingen over omdat je een shortcut denkt te hebben, en je besteedt beperkt zorgbudget aan dure beloftes in plaats van echte behandeling. — [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]] `59:22`
@@ -42,9 +71,12 @@ afleveringen: 6
 - Screening helpt alleen als het leidt tot concrete acties; anders maakt het mensen alleen bang en belast het de zorg. Wat je wilt weten is waarop je kunt handelen. — [[0581 - Fatty Liver Expert Your Liver Is Filling With Fat Right Now - Dr David Un]] `1:58:58`
 - Vitamines zijn een vorm van biohacking en even gevaarlijk als medicijnen; wie niet weet wat hij doet, krijgt dezelfde klachten terug of erger. — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]] `19:19`
 - Studies met een vaste D-dosis (bijv. 4.000 IE) zonder bloedspiegel, seizoen of zonblootstelling gemeten zijn slecht opgezet, want hormonen horen in een smalle band te blijven. — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]] `47:39`
+- Slaapmiddelen vervullen dezelfde functie als de podcast: ze zetten de frontale cortex uit. Evidentieniveaus: melatonine, magnesium en kamille hebben veel gerandomiseerde studies; kiwi, apigenine en andere fytochemicaliën staan lager maar hebben genoeg data om op de tafel te staan. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `28:28`
+- Melatoninepillen kunnen tot 100 keer afwijken van het etiket; Galpin zag in ochtendurine melatoninewaarden van 100 keer de bovenkant van het referentiebereik, met sufheid (slaapinertie) en stimulantiagebruik als gevolg. ⚠️ — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `31:03`
+- Omega-3 en kwik lopen vaak samen op: veel omega-3-bronnen bevatten kwik. Wie een laag omega-3-getal en bijna te hoog kwik heeft, moet de bron veranderen in plaats van meer van hetzelfde slikken. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `1:16:57`
 
 ## Protocollen
 - **Magnesium kiezen**: Beslis of je darmen snel of traag zijn. → Bij verstopping: magnesiumcitraat. → Bij normale darmen en wens voor slaap of stemming: glycinaat of threonaat. → Voel zelf na enkele weken of het helpt (bloedmeting is niet betrouwbaar). — [[0581 - Fatty Liver Expert Your Liver Is Filling With Fat Right Now - Dr David Un]] `1:52:13`
 
 ## Verwant
-[[Sleep]], [[Longevity]], [[REM sleep]], [[Motivation]], [[Autonomic nervous system]], [[Behavior change]], [[Resilience]], [[Exercise]], [[Recovery]], [[Gratitude]], [[Calories in calories out]], [[Sleep apnea]], [[Insulin resistance]], [[Metabolic health]], [[Resistance training]]
+[[Sleep]], [[Longevity]], [[Habit]], [[Circadian rhythm]], [[Omega-3]], [[Anxiety]], [[Gratitude]], [[Exercise]], [[Behavior change]], [[Cholesterol]], [[Insulin resistance]], [[Sleep apnea]], [[Fiber]], [[Probiotic]], [[Gut microbiome]]

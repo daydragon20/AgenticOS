@@ -15,4 +15,4 @@ afleveringen: 1
 - Tijdens haar behandeling was haar man minder goed in emotionele steun, omdat hij haar gewend was als sterke, veerkrachtige vrouw; haar kwetsbaarheid (niet kunnen voelen van voeten, haarverlies) was voor hem moeilijk. Bij zakelijke problemen steunde hij haar wel. — [[0100 - Ann Summers CEO The Heartbreaking Story Of One Of Britain’s Richest Women]] `1:05:51`
 
 ## Verwant
-[[Parenting]], [[Courage]], [[Child protection]], [[Passion]], [[Shyness]], [[Trust]], [[Financial independence]], [[Optimism bias]], [[Public speaking]], [[Leadership]], [[Innovation]], [[Customer feedback]], [[Naivety as advantage]], [[Sexual abuse]], [[Gender socialisation]]
+[[Customer feedback]], [[IVF]], [[Forgiveness]], [[Resilience]], [[Market insight]], [[Consent education]], [[Sexual abuse]], [[Tinnitus]], [[Childhood trauma]], [[Courage]], [[Relationships]], [[Child protection]], [[Community]], [[Team culture]], [[Product-market fit]]

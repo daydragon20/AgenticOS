@@ -21,4 +21,4 @@ afleveringen: 1
 - **Paperclip-methode**: Zet 100 paperclips in een pot → Verplaats er één per verkoopgesprek → Het doel is 100 per dag naar de andere pot — [[0536 - Discipline Expert The Habit That Will Make Or Break Your Entire 2026! Jam]] `1:21:28`
 
 ## Verwant
-[[Compound interest]], [[Habit]], [[Habit shaping]], [[Consistency]], [[Motivation]], [[Friction]], [[Habit stacking]], [[Four burners theory]], [[Two-minute rule]], [[Confidence]], [[Relationships]], [[Habit loop]], [[Comparison]], [[Social norms]], [[Hats, haircuts and tattoos]]
+[[Motivation]], [[Comparison]], [[Reflection and review]], [[Hats, haircuts and tattoos]], [[Resilience]], [[Cognitive dissonance]], [[Identity-based habits]], [[Progress]], [[Habit scorecard]], [[Relationships]], [[Habit]], [[Energy management]], [[Compound interest]], [[Confidence]], [[Friction]]

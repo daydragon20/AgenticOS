@@ -21,4 +21,4 @@ afleveringen: 1
 - Extra vitamine C vertraagt staar alleen bij ondervoede mensen; bij voldoende voeding plas je het overschot uit. — [[0390 - The No.1 Eye Doctor They’re Lying To You About Blue Light! The Truth Abou]] `34:44`
 
 ## Verwant
-[[Mediterranean diet]], [[Screen time]], [[Omega-3]], [[Stress]], [[Red light therapy]], [[Meibomian gland dysfunction]], [[Macular degeneration]], [[Myopia]], [[Outdoor time]], [[Dry eye disease]], [[UV protection]], [[Eye exam]], [[Blue light]], [[Retinal detachment]], [[Diabetic retinopathy]]
+[[Eye exam]], [[Dry eye disease]], [[Meibomian gland dysfunction]], [[Presbyopia]], [[UV protection]], [[Omega-3]], [[Oxidative stress]], [[Macular degeneration]], [[Mediterranean diet]], [[Diabetic retinopathy]], [[Outdoor time]], [[Screen time]], [[Floaters]], [[Pseudomyopia]], [[Sleep]]

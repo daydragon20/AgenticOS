@@ -16,4 +16,4 @@ afleveringen: 2
 - Er is altijd een hiërarchie van welvaart: wie water kan betalen wil cola, dan wodka, dan speciale tequila, en $38 voor een drankje; als iedereen universele zorg krijgt, wil sommigen privézorg. Daarom verdwijnt de rol van geld niet. — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]] `25:27`
 
 ## Verwant
-[[Artificial intelligence]], [[Exercise]], [[Parenting]], [[Reward pathway]], [[Habit]], [[Stress]], [[Relapse]], [[Self-awareness]], [[Loneliness]], [[Habit stacking]], [[Narrative]], [[Moderation]], [[Craving]], [[Anhedonia]], [[Rat Park]]
+[[Exercise]], [[Artificial intelligence]], [[Rat Park]], [[Reward pathway]], [[Homeostasis]], [[Moderation]], [[Learning]], [[12-step program]], [[Relationships]], [[Willpower]], [[Environment]], [[Habit]], [[Self-binding]], [[Dopamine]], [[Loneliness]]

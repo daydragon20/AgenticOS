@@ -18,4 +18,4 @@ afleveringen: 1
 - Ook mannelijke hormonen schommelen: hoger in de ochtend en reagerend op mooie vrouwen, winst of verlies van sportploeg of politicus en de aanwezigheid van een wapen. Ze zijn onvoorspelbaarder dan de voorspelbare cyclus van vrouwen. — [[0408 - Oestrogen Expert Birth Control Changes Who You Are...Would You Still Love]] `01:48:58`
 
 ## Verwant
-[[Hormonal contraception]], [[Fertility awareness method]], [[Immunocompetence]], [[Testosterone]], [[Copper IUD]], [[Mate preferences]], [[Sexual desire]], [[Sex hormone binding globulin]], [[Progestin]], [[Anxiety]], [[Bateman's principle]], [[Intrasexual competition]], [[Risk tolerance]], [[Estrogen]], [[Father absence]]
+[[Immunocompetence]], [[Sexual desire]], [[Risk tolerance]], [[Bateman's principle]], [[Libido]], [[Mate preferences]], [[Adolescent brain development]], [[Cortisol]], [[Father absence]], [[Progestin]], [[Hypergamy]], [[Muscle growth]], [[Sex hormone binding globulin]], [[Anxiety]], [[Estrogen]]

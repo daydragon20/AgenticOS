@@ -16,4 +16,4 @@ afleveringen: 1
 - 'Dan trekken we de stekker eruit' werkt niet: computerwetenschappers hoopten het controleprobleem later op te lossen, maar tegen iets dat een miljard keer slimmer is lukt dat niet. — [[0252 - EMERGENCY EPISODE Ex-Google Officer Finally Speaks Out On The Dangers Of]] `1:03:27`
 
 ## Verwant
-[[Parenting]], [[Alignment]], [[Loneliness]], [[AGI]], [[Emergency]], [[Ethics]], [[Abundance mindset]], [[Prisoner's dilemma]], [[Emergent properties]], [[Sentience]], [[Regulation]], [[Hope]], [[Climate change]], [[Social media]], [[Universal basic income]]
+[[Hope]], [[Climate change]], [[Alignment]], [[Universal basic income]], [[Ethics]], [[Loneliness]], [[Creativity]], [[Regulation]], [[Emergency]], [[Prisoner's dilemma]], [[Detachment]], [[Artificial intelligence]], [[Singularity]], [[Human connection]], [[Job displacement]]

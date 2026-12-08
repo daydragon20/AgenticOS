@@ -22,4 +22,4 @@ afleveringen: 1
 - Onvruchtbaarheid treft 15 procent van de koppels; in 30 procent is de oorzaak mannelijk en in 20 procent gecombineerd, dus de man is in de helft betrokken. Veel koppels zoeken geen hulp (ongeveer de helft) en slechts 25 procent van wie hulp zoekt gaat door met behandeling. — [[0427 - Sex & Infertility Expert You Need To Grow Your Sex Span! This Is Killing]] `52:42`
 
 ## Verwant
-[[Mediterranean diet]], [[Sex therapy]], [[Performance anxiety]], [[Premature ejaculation]], [[Stress]], [[Menopause]], [[Female sexual dysfunction]], [[Cardiovascular disease]], [[Testosterone]], [[Testosterone replacement therapy]], [[Hormone replacement therapy]], [[Dopamine]], [[Endothelium]], [[Semen analysis]], [[Exercise]]
+[[Psychogenic erectile dysfunction]], [[Pornography]], [[Penile prosthesis]], [[Shockwave therapy]], [[Sex therapy]], [[Dopamine]], [[Menopause]], [[Exercise]], [[Diabetes]], [[Obesity]], [[Erectile dysfunction]], [[Mediterranean diet]], [[Hormone replacement therapy]], [[Testosterone replacement therapy]], [[Serotonin]]

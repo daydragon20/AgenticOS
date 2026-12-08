@@ -15,4 +15,4 @@ afleveringen: 2
 - Kleine onopgeloste afwijkingen groeien: Y2K werd in de jaren zestig al opgemerkt door een IBM-medewerker en kostte in de jaren negentig miljarden. Dat geldt ook in relaties: kleine wrijvingen stapelen negatief. ⚠️ — [[0260 - The Psychology Master The Colour That Makes You Attractive, How Your Name]] `1:13:20`
 
 ## Verwant
-[[Habit]], [[Spotlight effect]], [[Time chunking]], [[Motivation]], [[Hot-cold empathy gap]], [[Utility of deprivation]], [[Imposter syndrome]], [[Audacity]], [[Social comparison]], [[Confidence]], [[Failure]], [[Comfort zone]], [[Sunk cost fallacy]], [[Growth mindset]], [[Availability bias]]
+[[Relationships]], [[Habit]], [[Social comparison]], [[Motivation]], [[Spotlight effect]], [[Growth mindset]], [[Sunk cost fallacy]], [[Dating]], [[Utility of deprivation]], [[Hot-cold empathy gap]], [[Confidence]], [[Time chunking]], [[Procrastination]], [[Placebo effect]], [[Imposter syndrome]]

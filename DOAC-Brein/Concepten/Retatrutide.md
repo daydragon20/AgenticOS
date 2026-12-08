@@ -14,4 +14,4 @@ afleveringen: 1
 - Tatem verwacht dat retatrutide 20-25% van het lichaamsgewicht in korte tijd kan laten verliezen en 'de Ferrari van de GLP-1' wordt, en een 'trillion-dollar drug' wordt; Lilly houdt het patent en zal het handhaven. ⚠️ — [[0573 - Why Are Peptides Suddenly Everywhere The FDA Ban That Backfired]] `1:03:21`
 
 ## Verwant
-[[Peptide]], [[Myostatin inhibitor]], [[Beweging & sport]], [[Telomere]], [[Testosterone]], [[Insulin resistance]], [[BPC-157]], [[Growth hormone]], [[Weight loss]], [[GLP-1]], [[Drug regulation]], [[Enhanced Games]], [[Tirzepatide]], [[Growth hormone secretagogue]], [[Compounding pharmacy]]
+[[Peptide]], [[BPC-157]], [[Beweging & sport]], [[TB-500]], [[Metabolic syndrome]], [[Myostatin inhibitor]], [[Weight loss]], [[Growth hormone secretagogue]], [[Erectile dysfunction]], [[Trade-offs]], [[Telomere]], [[Pharmaceutical industry]], [[Male fertility]], [[Epithalon]], [[GHK-Cu]]

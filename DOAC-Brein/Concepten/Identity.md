@@ -369,4 +369,4 @@ afleveringen: 64
 - **Negatieve dissociatie**: Maak een observatie over de wereld over een groep die je ongewenst vindt → Laat de ander knikken (hij ziet zichzelf als niet zo) → Voeg een persoonlijke bekentenis toe en vraag hoe hij zo open is → De ander bevestigt zijn zelfbeeld en gedraagt zich daarna consistent — [[0564 - What Hidden Scripts Are Controlling Your Life Right Now]] `22:41`
 
 ## Verwant
-[[Resilience]], [[Trauma]], [[Gratitude]], [[Creativity]], [[Anxiety]], [[Mental health]], [[Grief]], [[Relationships]], [[Communication]], [[Authenticity]], [[Happiness]], [[Vulnerability]], [[Parenting]], [[Leadership]], [[Purpose]]
+[[Resilience]], [[Relationships]], [[Trauma]], [[Gratitude]], [[Creativity]], [[Mental health]], [[Anxiety]], [[Grief]], [[Communication]], [[Happiness]], [[Authenticity]], [[Vulnerability]], [[Parenting]], [[Emotional regulation]], [[Leadership]]

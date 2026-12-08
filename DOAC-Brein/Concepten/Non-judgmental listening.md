@@ -17,4 +17,4 @@ afleveringen: 1
 - Een brein dat iets doet haalt er meer voordeel dan nadeel uit; begrijp dus de reden voordat je oordeelt. — [[0331 - The Male Psychology Doctor “There Is A Crisis Going On With Men!, “We’ve]] `01:12:05`
 
 ## Verwant
-[[Meditation]], [[Meaning]], [[Suicide]], [[Externalized attention]], [[Motivation]], [[Loneliness]], [[Motivational interviewing]], [[Anger]], [[Introspection]], [[Pornography addiction]], [[Emotional regulation]], [[Impulse control]], [[Ambivalence]], [[Trauma]], [[Goal setting]]
+[[25% rule]], [[Emotional regulation]], [[Motivation]], [[Introspection]], [[Suicide]], [[Dopamine]], [[ADHD]], [[Loneliness]], [[Enabling]], [[Masculinity]], [[Body dysmorphia]], [[Cognitive distortion]], [[Meditation]], [[Trataka]], [[Acceptance]]

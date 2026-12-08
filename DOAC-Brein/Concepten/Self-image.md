@@ -38,4 +38,4 @@ afleveringen: 4
 - **Gewoonte via zelfbeeld**: Zeg wie je bent (bijv. tidy person) → Ervaar afwijking als niet normaal → Laat je chimp je aanzetten → Meet voortgang op papier — [[0215 - The Mindset Doctor The Secret Man Behind The World's Top Performers Steve]] `1:40:05`
 
 ## Verwant
-[[Grief]], [[Resilience]], [[Gratitude]], [[Parenting]], [[Chimp model]], [[Loneliness]], [[Emotional regulation]], [[Anxiety]], [[Social media]], [[Alcohol]], [[Discipline]], [[Motivation]], [[Confidence]], [[Aging]], [[Memory]]
+[[Grief]], [[Emotional regulation]], [[Resilience]], [[Gratitude]], [[Parenting]], [[Habit]], [[Loneliness]], [[Anxiety]], [[Social media]], [[Chimp model]], [[Alcohol]], [[Motivation]], [[Regret]], [[Confidence]], [[Identity]]

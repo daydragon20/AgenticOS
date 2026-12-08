@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 11
+afleveringen: 12
 ---
 # Team building
 
-*Komt voor in 11 aflevering(en).*
+*Komt voor in 12 aflevering(en).*
 
 ## Hoe gasten het zien
 - Een team van acht mensen voor producer, booker, pr, video, social, sponsors en assistent. — [[0094 - How I Make $1.2 Million A Year From This Podcast]]
@@ -31,6 +31,7 @@ afleveringen: 11
 - **Kies mensen die talent, drive en afstemming op de visie hebben en ontsla snel wie niet past.** — Het team bepaalt het succes meer dan je eigen inzet. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `20:40`
 
 ## Inzichten
+- Om de chemie tussen de drie jonge hoofdrolspelers te vormen, nodigde hij hen voor een weekend uit in het huis van Richard Curtis om samen te koken en coming-of-age-films te kijken. Daardoor leek het alsof ze al jaren bevriend waren. — [[0090 - Reggie Yates Reveals The Secret To Staying Driven & Reaching Your Potenti]] `50:25`
 - Tot tien maanden geleden was de podcast een hobby; daarna besloot Steven weekly en op YouTube (gefilmd) te gaan, wat apparatuur, locatie en team vroeg. Zijn doel was break-even. — [[0094 - How I Make $1.2 Million A Year From This Podcast]] `12:57`
 - Een eerste uitrustingslijst kwam op ongeveer 4.000 pond; Steven vroeg een ambitieuzere lijst en die werd 40.000 pond (circa 55.000 dollar), met zeven camera's (deels robots en sliders), GoPro's, topmicrofoons en licht. De setting is bewust gedetailleerd ontworpen. — [[0094 - How I Make $1.2 Million A Year From This Podcast]] `13:28`
 - Het team telt acht mensen: producer Jack, een fulltime podcastbooker Harry, pr-manager Emma, videoproducent Callum voor clips, Grace voor social media, manager Don voor sponsors en brand deals, en assistent Sophie. — [[0094 - How I Make $1.2 Million A Year From This Podcast]] `14:30`
@@ -69,4 +70,4 @@ afleveringen: 11
 - **CAOS naar tien miljoen**: Concept valideren met experimenten → Audience bouwen met wachtlijsten, dinners, scorecards, groepen → Offer verpakken zodat het koopbaar is → Sales voorspelbaar maken met wekelijkse leads, afspraken, presentaties, verkopen → Sleutelfiguur plus acht personen (GM, marketing en sales, financien, admin, IT, media, operaties) → Digitaliseer alles van waarde (CRM, IP, merk, cultuur, investeerdersrelaties, online systemen) → Verhoog omzet per persoon, voeg dan mensen toe → Van 12 naar 30: professionele recruitment en onboarding, vijfpersoons directieteam plus niet-uitvoerend directeur en adviseur → Doel: circa 10 miljoen omzet en 3 miljoen winst — [[0327 - The Money Making Expert The Exact Formula For Turning $100 Into $100k Per]] `01:21:23`
 
 ## Verwant
-[[Resilience]], [[Work-life balance]], [[Self-awareness]], [[Product-market fit]], [[Entrepreneurship]], [[Authenticity]], [[Leadership]], [[Imposter syndrome]], [[Vulnerability]], [[Networking]], [[Burnout]], [[Anxiety]], [[Motivation]], [[Strategy]], [[Happiness]]
+[[Resilience]], [[Work-life balance]], [[Self-awareness]], [[Product-market fit]], [[Entrepreneurship]], [[Authenticity]], [[Imposter syndrome]], [[Leadership]], [[Therapy]], [[Networking]], [[Vulnerability]], [[Creativity]], [[Burnout]], [[Anxiety]], [[Motivation]]

@@ -143,4 +143,4 @@ afleveringen: 15
 - **Oogcontact-driehoek**: Kijk een paar seconden naar het doelwit. → Kijk naar beneden, alsof je verlegen bent. → Kijk even weg en raak je lippen of wang aan. → Kijk weer naar het doelwit en dan naar zijn lippen en glimlach. → Herhaal in een driehoek. — [[0633 - How Did Jensen Huang Fall For A Chinese Spy]] `1:21:34`
 
 ## Verwant
-[[Communication]], [[Confidence]], [[Resilience]], [[Leadership]], [[Boundaries]], [[Narcissism]], [[Parenting]], [[Relationships]], [[Vulnerability]], [[Eye contact]], [[Active listening]], [[Negotiation]], [[Career]], [[Loneliness]], [[Dating]]
+[[Communication]], [[Confidence]], [[Resilience]], [[Leadership]], [[Boundaries]], [[Narcissism]], [[Relationships]], [[Parenting]], [[Vulnerability]], [[Active listening]], [[Eye contact]], [[Negotiation]], [[Career]], [[Loneliness]], [[Dating]]

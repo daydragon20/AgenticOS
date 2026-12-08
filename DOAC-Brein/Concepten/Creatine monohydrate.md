@@ -16,4 +16,4 @@ afleveringen: 1
 - Creatinemonohydraat is de enige vorm met bewezen veiligheid en werkzaamheid; marketingvormen als hydrochloride zijn nooit aangetoond beter of veiliger. — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `20:10`
 
 ## Verwant
-[[Menopause]], [[Creatine]], [[Microdosing]], [[Bone density]], [[Inflammation]], [[Vegetarian diet]], [[Loading phase]], [[Concussion]], [[Lean mass]], [[ATP]], [[Aging]], [[Resistance training]], [[Creatinine]], [[Alzheimer's disease]], [[Protein]]
+[[Microdosing]], [[Cardiovascular exercise]], [[Third-party testing]], [[Concussion]], [[Kidney function]], [[Vegetarian diet]], [[Protein]], [[Bone density]], [[Creatine]], [[Alzheimer's disease]], [[Aging]], [[Inflammation]], [[Resistance training]], [[Rehabilitation]], [[Sleep deprivation]]

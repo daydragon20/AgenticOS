@@ -712,4 +712,4 @@ afleveringen: 113
 - **Feedback aan talent**: Geef feedback onmiddellijk na de fout → Vraag ruimte voor feedback terug → Erken dat invloed verdiend is, geen controle — [[0619 - Adam Neumann The Real Story Behind WeWork and a $4 Billion Cab Ride]] `54:32`
 
 ## Verwant
-[[Resilience]], [[Parenting]], [[Communication]], [[Relationships]], [[Work-life balance]], [[Entrepreneurship]], [[Purpose]], [[Mental health]], [[Authenticity]], [[Happiness]], [[Grief]], [[Social media]], [[Hiring]], [[Trauma]], [[Career]]
+[[Resilience]], [[Parenting]], [[Relationships]], [[Communication]], [[Work-life balance]], [[Entrepreneurship]], [[Mental health]], [[Purpose]], [[Authenticity]], [[Happiness]], [[Grief]], [[Social media]], [[Hiring]], [[Career]], [[Trauma]]

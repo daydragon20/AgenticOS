@@ -19,4 +19,4 @@ afleveringen: 2
 - Zorgen voor een ouder met dementie is een enorme emotionele, fysieke en mentale last die vooral op werkende vrouwen valt; zelfs met middelen bijna dodelijk voor haar. Toen haar moeder overleed, voelde ze alleen opluchting omdat het verdriet jaren eerder begon. — [[0525 - Brené Brown We're In A Spiritual Crisis! The Hidden Epidemic No One Wants]] `1:42:43`
 
 ## Verwant
-[[Parenting]], [[Resilience]], [[Communication]], [[Compartmentalization]], [[Collaboration]], [[Persistence]], [[Imposter syndrome]], [[Financial insecurity]], [[Luck]], [[Product-market fit]], [[Marriage]], [[Fame]], [[Anxiety]], [[Social media]], [[Hard work]]
+[[Resilience]], [[Parenting]], [[Communication]], [[Luck]], [[Collaboration]], [[Compartmentalization]], [[Self-doubt]], [[Marriage]], [[Financial insecurity]], [[Community]], [[Creativity]], [[Product-market fit]], [[Criticism]], [[Fame]], [[Alzheimer's disease]]

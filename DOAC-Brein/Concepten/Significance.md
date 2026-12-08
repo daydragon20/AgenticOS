@@ -16,4 +16,4 @@ afleveringen: 1
 - Zelfde behoefte, andere regels: Osama bin Laden en de hulpverleners van 9/11 werden allebei door significantie gedreven; wat telt is het geloof over hoe je die vervult. — [[0546 - Tony Robbins No One Is Ready For What's Coming! Why The Next Decade Will]] `1:02:37`
 
 ## Verwant
-[[Compound interest]], [[Asymmetric risk-reward]], [[Hunger]], [[Meaning]], [[Ray Dalio]], [[Habituation]], [[Discipline]], [[Mission]], [[Diversification]], [[Reskilling]], [[Fulfillment]], [[Strategy story state]], [[Leadership]], [[Journaling]], [[Ownership mindset]]
+[[Hunger]], [[Microlearning]], [[Resilience]], [[Seasons of life]], [[Private equity]], [[Ray Dalio]], [[Hiring]], [[Learning]], [[Cold exposure]], [[Commitment]], [[Six human needs]], [[Mission]], [[Creativity]], [[Strategy story state]], [[Spaced repetition]]

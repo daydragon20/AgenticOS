@@ -13,4 +13,4 @@ afleveringen: 1
 - **Wees voorzichtig met condooms en cyclusmethoden bij tieners.** — De beste anticonceptie is er een waar je niet aan hoeft te denken. — [[0408 - Oestrogen Expert Birth Control Changes Who You Are...Would You Still Love]] `01:35:22`
 
 ## Verwant
-[[Hormonal contraception]], [[Immunocompetence]], [[Testosterone]], [[Copper IUD]], [[Mate preferences]], [[Sexual desire]], [[Sex hormone binding globulin]], [[Progestin]], [[Testosterone in men]], [[Anxiety]], [[Bateman's principle]], [[Intrasexual competition]], [[Risk tolerance]], [[Estrogen]], [[Father absence]]
+[[Immunocompetence]], [[Sexual desire]], [[Risk tolerance]], [[Bateman's principle]], [[Libido]], [[Mate preferences]], [[Adolescent brain development]], [[Cortisol]], [[Father absence]], [[Progestin]], [[Hypergamy]], [[Muscle growth]], [[Sex hormone binding globulin]], [[Anxiety]], [[Estrogen]]

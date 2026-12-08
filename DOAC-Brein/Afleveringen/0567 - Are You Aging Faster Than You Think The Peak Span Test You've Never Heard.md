@@ -14,7 +14,7 @@ concepten:
   - "[[Visceral fat]]"
   - "[[Insulin resistance]]"
   - "[[Intermittent fasting]]"
-  - "[[Metabolic switch]]"
+  - "[[Metabolic switching]]"
   - "[[Ketosis]]"
   - "[[Endocrine disruptor]]"
   - "[[Microplastics]]"
@@ -58,7 +58,7 @@ Rhonda Patrick introduceert 'peak span': niet alleen ziektevrij blijven (health 
 - Oestrogeen stuurt vetopslag naar heupen en billen in plaats van rond organen; bij daling in de peri-menopauze gaat vet binnen korte tijd naar de buik. Testosteron helpt visceraal vet te verbranden, dus de daling met leeftijd draagt bij bij mannen. `13:24` — [[Visceral fat]], [[Menopause]], [[Testosterone]]
 - Het SWAN-onderzoek toont dat vrouwen een versnelde toename van visceraal vet krijgen vanaf ongeveer twee jaar voor de laatste menstruatie; de gast ervoer dit zelf bijna van de ene dag op de andere. `35:40` — [[Menopause]], [[Visceral fat]]
 - Maaltijden activeren het sympathisch zenuwstelsel; eten vlak voor bed geeft daardoor gefragmenteerde slaap omdat je parasympathische rust nodig hebt. Drie uur voor bed is het 'magische getal' in studies. `18:00` — [[Sleep]]
-- Het metabole omschakelmoment treedt op wanneer leverglycogeen op is (na circa 10-12 uur zonder eten, afhankelijk van voeding en activiteit); dan komen vetzuren vrij en ontstaan ketonen die de hersenen voeden. `27:22` — [[Metabolic switch]], [[Ketosis]]
+- Het metabole omschakelmoment treedt op wanneer leverglycogeen op is (na circa 10-12 uur zonder eten, afhankelijk van voeding en activiteit); dan komen vetzuren vrij en ontstaan ketonen die de hersenen voeden. `27:22` — [[Metabolic switching]], [[Ketosis]]
 - Ketonen werken als signaalstof naar het brein: er is geen voedsel, wees scherp. Ze verhogen GABA (minder achtergrondangst) en BDNF, wat focus, leren en hersenveroudering ten goede komt. `28:56` — [[Ketosis]], [[Intermittent fasting]]
 - Een gevast lichaam zit in een herstelstand (onder andere autofagie); groei (gevoede toestand) veroorzaakt schade die hersteld moet worden, anders versnelt veroudering. `30:00` — [[Intermittent fasting]]
 - Duurtraining op nuchtere maag geeft volgens meerdere studies betere mitochondriale aanpassingen en vetverbranding dan gevoed trainen. `31:00` — [[Mitochondria]], [[Intermittent fasting]]
@@ -278,7 +278,7 @@ Rhonda Patrick introduceert 'peak span': niet alleen ziektevrij blijven (health 
 - Deskbound - Kelly Starrett
 
 ## Concepten
-[[Peak span]], [[Health span]], [[Visceral fat]], [[Insulin resistance]], [[Intermittent fasting]], [[Metabolic switch]], [[Ketosis]], [[Endocrine disruptor]], [[Microplastics]], [[Testosterone]], [[Menopause]], [[Omega-3]], [[Creatine]], [[Urolithin A]], [[Mitochondria]], [[Cognitive reserve]], [[Fluid intelligence]], [[Crystallized intelligence]], [[High-intensity interval training]], [[VO2 max]], [[Exercise snacks]], [[Sedentary behavior]], [[GLP-1 agonist]], [[Sleep]], [[Epigenetic aging]], [[Inflammation]], [[Continuous glucose monitor]], [[Artificial intelligence]]
+[[Peak span]], [[Health span]], [[Visceral fat]], [[Insulin resistance]], [[Intermittent fasting]], [[Metabolic switching]], [[Ketosis]], [[Endocrine disruptor]], [[Microplastics]], [[Testosterone]], [[Menopause]], [[Omega-3]], [[Creatine]], [[Urolithin A]], [[Mitochondria]], [[Cognitive reserve]], [[Fluid intelligence]], [[Crystallized intelligence]], [[High-intensity interval training]], [[VO2 max]], [[Exercise snacks]], [[Sedentary behavior]], [[GLP-1 agonist]], [[Sleep]], [[Epigenetic aging]], [[Inflammation]], [[Continuous glucose monitor]], [[Artificial intelligence]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Vitamine D meten en aanvullen]] *(24 afl.)*

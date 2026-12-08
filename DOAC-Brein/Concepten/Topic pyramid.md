@@ -19,4 +19,4 @@ afleveringen: 1
 - **Topic pyramid omhoog**: Open met small talk (één beat) → Ga naar tailored talk → Stel follow-upvragen → Kom bij deep talk wanneer het natuurlijk gaat — [[0537 - Harvard’s Behaviour Expert The Psychology Of Why People Don't Like You!]] `57:26`
 
 ## Verwant
-[[Conversation]], [[Anxiety reappraisal]], [[Listening]], [[Strategic authenticity]], [[Follow-up question]], [[Self-awareness]], [[Loneliness]], [[Vulnerability]], [[Contribution score]], [[Callback]], [[Egocentrism]], [[Validation]], [[TALK framework]], [[Topics]], [[BATNA]]
+[[Digital communication]], [[Strategic authenticity]], [[Listening]], [[Loneliness]], [[Boomerasking]], [[Egocentrism]], [[Question asking]], [[TALK framework]], [[Levity]], [[Topics]], [[Self-awareness]], [[BATNA]], [[Social portfolio]], [[Apology]], [[Conversation]]

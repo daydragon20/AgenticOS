@@ -16,4 +16,4 @@ afleveringen: 1
 - Mensen zijn door duizenden jaren roofdierontwijking gevoelig voor twee ogen die recht op hen af komen; naderen onder een kleine hoek (één oog zichtbaar) voelt minder bedreigend. Pearlman gebruikte dit als 14-jarige serveerder-goochelaar. ⚠️ — [[0522 - Oz Pearlman (Mentalist) This Small Mistake Makes People Dislike You! They]] `06:10`
 
 ## Verwant
-[[Accountability]], [[Curiosity gap]], [[Lie detection]], [[Curiosity]], [[Fear of rejection]], [[Vulnerability]], [[Benchmarking]], [[Social currency]], [[Confidence]], [[Storytelling]], [[Active listening]], [[Goal setting]], [[Memory malleability]], [[Benefit-oriented language]], [[Memory]]
+[[Active listening]], [[Storytelling]], [[Social currency]], [[Fear of rejection]], [[Confidence]], [[Procrastination]], [[Misdirection]], [[Lie detection]], [[Curiosity gap]], [[Benefit-oriented language]], [[Obsession]], [[Goal setting]], [[Memory]], [[Vulnerability]], [[Persuasion]]

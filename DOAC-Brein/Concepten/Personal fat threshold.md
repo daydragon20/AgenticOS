@@ -14,4 +14,4 @@ afleveringen: 1
 - Het zogeheten personal fat threshold bepaalt hoeveel vet je gezond kunt opslaan: meer vetcellen betekent een hogere drempel. Subcutaan vet kan nieuwe cellen maken, visceraal vet alleen groter worden. — [[0544 - Top Insulin Expert Insulin Is More Dangerous Than Sugar! This Will Strip]] `1:05:12`
 
 ## Verwant
-[[Sweetener]], [[Stress hormones]], [[Inflammation]], [[PCOS]], [[Carbohydrate]], [[Insulin resistance]], [[Muscle mass]], [[GLP-1]], [[Hyperinsulinemia]], [[Fat cell size]], [[Fasting]], [[Ketone]], [[Metabolic flexibility]], [[Slow insulin resistance]], [[Metabolic rate]]
+[[Microbiome]], [[Visceral fat]], [[Carbohydrate]], [[Fast insulin resistance]], [[Protein]], [[Slow insulin resistance]], [[Alzheimer's disease]], [[Subcutaneous fat]], [[Metabolic flexibility]], [[Erectile dysfunction]], [[Metabolic rate]], [[Inflammation]], [[Sweetener]], [[Fasting]], [[Ketone]]

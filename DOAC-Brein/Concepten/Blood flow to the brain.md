@@ -18,4 +18,4 @@ afleveringen: 1
 - Cafeïne, nicotine en marihuana vernauwen de bloedvaten of verlagen de doorbloeding; problemen met bloedstroom elders (erectiestoornissen) wijzen op problemen overal. — [[0310 - The Top 7 Belly Fat Burning Hacks For 2024 That Are PROVEN To Work!]] `34:31`
 
 ## Verwant
-[[Stem cells]], [[Artificial sweeteners]], [[Omega-3]], [[Stress]], [[Added sugar]], [[Inflammation]], [[Muscle mass]], [[Sleep hygiene]], [[Grounding]], [[Ketones]], [[Leptin and ghrelin]], [[Resistance training]], [[Fiber]], [[Dopamine]], [[Expectation]]
+[[Sleep hygiene]], [[Fear]], [[Cold exposure]], [[Breathwork]], [[Grounding]], [[Dopamine]], [[Fiber]], [[Weight gain with age]], [[Cortisol]], [[Intermittent fasting]], [[Protein]], [[Omega-3]], [[Stem cell]], [[Added sugar]], [[Thrifty gene hypothesis]]

@@ -16,4 +16,4 @@ afleveringen: 1
 - **Cijfers-en-letters-test voor switch cost**: Schrijf op de bovenste regel 'I'm a great multitasker' en op de onderste de cijfers 1 tot 20; tijd jezelf (voorbeeld: 31 seconden). → Herhaal, maar wissel af tussen letters en cijfers (I, 1, A, 2, M, 3, ...); stop na dezelfde tijd. → Vergelijk: Steven kwam in 30 seconden tot cijfer 8, ongeveer 40% van de snelheid. — [[0624 - Neuroscientist Dr Sahar Yousef How to Break Phone Addiction and Focus]] `2:00:42`
 
 ## Verwant
-[[Multitasking]], [[Most important tasks]], [[Rumination]], [[Social connection]], [[Default settings]], [[Chronotype]], [[Grayscale]], [[Parkinson's law]], [[VIP notifications]], [[Cognitive bias]], [[Meaning of life]], [[Short-form content]], [[Neuroplasticity]], [[Emotional avoidance]], [[Insight]]
+[[Digital hygiene]], [[Flow]], [[Chronotype]], [[Variable reward]], [[Emotional avoidance]], [[Infinite scroll]], [[Dopamine]], [[Social connection]], [[Strategic automaticity]], [[Attention]], [[Progress principle]], [[Neuroplasticity]], [[Artificial intelligence]], [[Focus sprint]], [[Meaning of life]]

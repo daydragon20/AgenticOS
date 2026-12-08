@@ -17,4 +17,4 @@ afleveringen: 2
 - Vroeg opstaan (3-4 uur 's nachts) kan als 'sociale jetlag' aanvoelen: maagdarmklachten, vermoeidheid en honger. Leptine en ghreline (honger) raken bij slaaptekort uit balans, wat leidt tot meer koolhydraatkeuzes en moeite met gewichtsdoelen; bij wie zijn gewichtsdoel niet haalt, vraagt Mah naar slaap. — [[0373 - The Woman Who Helps Athletes Sleep Stop Having Showers Just Before Bed! N]] `1:25:56`
 
 ## Verwant
-[[REM sleep]], [[Melatonin]], [[Sleep debt]], [[Sleep hygiene]], [[Chronotype]], [[Sleep inertia]], [[Deep sleep]], [[Alcohol]], [[Sleep]], [[Circadian rhythm]], [[Caffeine]], [[Parenting]], [[Meditation]], [[Cognitive behavioral therapy for insomnia]], [[Insulin resistance]]
+[[Sleep hygiene]], [[Sleep debt]], [[Deep sleep]], [[Chronotype]], [[Melatonin]], [[Sleep inertia]], [[REM sleep]], [[Sleep]], [[Circadian rhythm]], [[Caffeine]], [[Alcohol]], [[Napping]], [[Longevity]], [[Sleep divorce]], [[Productivity]]

@@ -15,4 +15,4 @@ afleveringen: 1
 - Poetin begint de Oekraïense geschiedenis in 1917 om te signaleren dat Rusland terug moet naar de Sovjet-Unie; Oekraïne is erfgenaam van Kievan Rus met duizend jaar oude kerken. ⚠️ — [[0626 - President Zelenskyy Leading Ukraine Through War and the Cost of Peace]] `33:59`
 
 ## Verwant
-[[Ceasefire]], [[Energy ceasefire]], [[Justice]], [[Air defense]], [[Crisis management]], [[Leadership under pressure]], [[Sanctions]], [[Disinformation]], [[Identity]], [[Nuclear deterrence]], [[Resilience]], [[Family]], [[Security guarantees]], [[Forgiveness]], [[Grief]]
+[[Air defense]], [[Leadership under pressure]], [[Forgiveness]], [[Resilience]], [[Energy ceasefire]], [[Ceasefire]], [[Disinformation]], [[Nuclear deterrence]], [[Justice]], [[Identity]], [[Family]], [[Sanctions]], [[Crisis management]], [[Security guarantees]], [[Information warfare]]

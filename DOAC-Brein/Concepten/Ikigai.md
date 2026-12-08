@@ -17,4 +17,4 @@ afleveringen: 3
 - Ikigai komt pas na ervaring: Bartletts marketingbedrijf leerde hem vaardigheden die later zijn podcast mogelijk maakten. — [[0535 - Passive Income Expert How To Make 10k Per Month In 90 Days!]] `44:57`
 
 ## Verwant
-[[Imposter syndrome]], [[Entrepreneurship]], [[Product-market fit]], [[Psychedelics]], [[Omega-3]], [[OKR]], [[Burnout]], [[Company values]], [[Failure]], [[Relationships]], [[Walking]], [[Nutrition]], [[Antioxidant]], [[Anxiety]], [[Default mode network]]
+[[Entrepreneurship]], [[Imposter syndrome]], [[Product-market fit]], [[Personal branding]], [[Brain care]], [[Relationships]], [[Supplements]], [[Omega-3]], [[Company values]], [[B vitamins]], [[Burnout]], [[Intrinsic motivation]], [[Anxiety]], [[Gratitude]], [[Nutrition]]

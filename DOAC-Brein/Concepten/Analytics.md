@@ -16,4 +16,4 @@ afleveringen: 1
 - Innoveren is nodig in sport en zaken: Cuban nam de eerste fulltime analytics-medewerker in de NBA aan (Wayne Winston). Je moet de eye test en data beide gebruiken; sommige spelers scoren lelijk maar winnen toch meer. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]] `01:21:47`
 
 ## Verwant
-[[Compound interest]], [[Meme stock]], [[Parenting]], [[Skill development]], [[Wealth]], [[Career]], [[Motivation]], [[Leadership style]], [[Diversification]], [[Market bubble]], [[Self-awareness]], [[Interest rate]], [[Innovation]], [[Latency]], [[Intelligence]]
+[[Motivation]], [[People skills]], [[Meme stock]], [[Debt bubble]], [[Social media algorithm]], [[Cognitive dissonance]], [[Hiring]], [[Deliberate practice]], [[Learning]], [[Wealth]], [[Work-life balance]], [[Preparation]], [[Intellectual property]], [[Critical thinking]], [[Productivity]]

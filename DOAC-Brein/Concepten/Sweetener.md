@@ -13,4 +13,4 @@ afleveringen: 1
 - **Kies aspartaam, stevia, monnikenfruit, allulose of erythritol als je zoet wilt zonder insulineeffect.** — Sucralose passeert de bloed-hersenbarrière en de effecten zijn onbekend; sorbitol-achtige suikeralcoholen geven buikklachten. — [[0544 - Top Insulin Expert Insulin Is More Dangerous Than Sugar! This Will Strip]] `2:08:07`
 
 ## Verwant
-[[Stress hormones]], [[Inflammation]], [[PCOS]], [[Carbohydrate]], [[Insulin resistance]], [[Muscle mass]], [[Personal fat threshold]], [[GLP-1]], [[Hyperinsulinemia]], [[Fat cell size]], [[Fasting]], [[Ketone]], [[Metabolic flexibility]], [[Slow insulin resistance]], [[Metabolic rate]]
+[[Microbiome]], [[Personal fat threshold]], [[Visceral fat]], [[Carbohydrate]], [[Fast insulin resistance]], [[Protein]], [[Slow insulin resistance]], [[Alzheimer's disease]], [[Subcutaneous fat]], [[Metabolic flexibility]], [[Erectile dysfunction]], [[Metabolic rate]], [[Inflammation]], [[Fasting]], [[Ketone]]

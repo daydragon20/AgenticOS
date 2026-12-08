@@ -20,4 +20,4 @@ afleveringen: 1
 - **Bedrijf overnemen zonder eigen geld**: Zoek een stoppende eigenaar met een dalend bedrijf → Laat een waardering van de eigenaar zien (bijvoorbeeld 1,2 miljoen) → Bied betaling in termijnen over zes tot zeven jaar met het bedrijf als onderpand → Maak een businessplan waarin de winst de afbetaling dekt → Stel de verkoper aan als voorzitter van de raad → Digitaliseer, haal het team terug, praat met klanten en bouw merk — [[0327 - The Money Making Expert The Exact Formula For Turning $100 Into $100k Per]] `01:33:29`
 
 ## Verwant
-[[Pitching]], [[Personal brand]], [[Business acquisition]], [[Vitality]], [[Social shedding]], [[Product-market fit]], [[Work-life balance]], [[Waiting list]], [[Asking]], [[Demand generation]], [[Team building]], [[Deal structuring]], [[Revenue per employee]], [[Fail fast]], [[Asset]]
+[[Fail fast]], [[Environment]], [[Work-life balance]], [[Pitching]], [[Team building]], [[Product-market fit]], [[Artificial intelligence]], [[Demand generation]], [[Vitality]], [[Personal brand]], [[With or without you energy]], [[Asset]], [[Social shedding]], [[Ego]], [[S&P 500 index]]

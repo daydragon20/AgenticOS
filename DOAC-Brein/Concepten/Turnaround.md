@@ -21,4 +21,4 @@ afleveringen: 1
 - **Bedrijfsturnaround zoals bij Expedia**: Constateer dat de technologie-engine kapot is (oude codebase, coasting leiderschap) → Handel snel en hard zodra je het patroon ziet → Ga naar de bron voor ongefilterde informatie → Vervang vrijwel het hele team door hongerige, missiegedreven mensen → Neem als het niet lukt zelf de operationele leiding om het werk te leren voordat je opnieuw aanneemt — [[0557 - Why Did 9 Million Uber Drivers Just Get This Warning From Their CEO]] `37:26`
 
 ## Verwant
-[[Exponential growth]], [[Shots on goal]], [[Reskilling]], [[Autonomous vehicles]], [[Leadership]], [[Curiosity]], [[Risk taking]], [[Compounding]], [[Purpose]], [[Work-life balance]], [[Stoicism]], [[Career planning]], [[Relationships]], [[Productivity]], [[Goal setting]]
+[[Compounding]], [[Fatherhood]], [[Resilience]], [[Work-life balance]], [[Relationships]], [[Universal basic income]], [[Productivity]], [[Stoicism]], [[Information flow]], [[Artificial intelligence]], [[Radical candor]], [[Pattern recognition]], [[Reskilling]], [[Job displacement]], [[Autonomous vehicles]]

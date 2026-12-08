@@ -12,7 +12,7 @@ themas:
   - "[[Geluk & welzijn]]"
 concepten:
   - "[[Compatibility]]"
-  - "[[Perpetual problems]]"
+  - "[[Perpetual problem]]"
   - "[[Four Horsemen]]"
   - "[[Contempt]]"
   - "[[Criticism]]"
@@ -68,7 +68,7 @@ Volgens de Gottmans zijn compatibiliteit en 'de ene ware' mythes: elk stel heeft
 - Reciprociteit in nieuwsgierigheid: beantwoord vragen en vraag dan terug, in plaats van alleen vragen te stellen of alleen over jezelf te praten. `34:06` — [[Communication]]
 - In een grote speeddating-studie (Finkel) bepaalde de ervaring van de 5 minuten (hoe leuk was het) de voorkeur; mannen en vrouwen verschilden niet, terwijl de gangbare aanname is dat mannen schoonheid en vrouwen status zoeken. `38:15` ⚠️ *betwist* — [[Compatibility]]
 - Alcohol vervormt het oordeel en schakelt delen van de hersenen deels uit; je mist signalen zoals een trouwring. Een evaluatieve context (als een sollicitatiegesprek) is het tegengestelde van liefde; kies een ontspannen, niet-evaluatieve setting. `39:50` — [[Compatibility]]
-- Er is geen 'de ene': elk stel heeft eeuwige problemen door verschillen in levensstijl en persoonlijkheid; ± 69% van de conflicten is perpetual. John schat dat er in de VS ± 500.000 van 350 miljoen mensen zijn die je geweldig zou vinden. `16:08` ⚠️ *betwist* — [[Perpetual problems]], [[Compatibility]]
+- Er is geen 'de ene': elk stel heeft eeuwige problemen door verschillen in levensstijl en persoonlijkheid; ± 69% van de conflicten is perpetual. John schat dat er in de VS ± 500.000 van 350 miljoen mensen zijn die je geweldig zou vinden. `16:08` ⚠️ *betwist* — [[Perpetual problem]], [[Compatibility]]
 - Grote leeftijdsverschillen geven problemen door verschillende sociale geschiedenis en ontwikkelingsfase (40-jarige die wil settelen versus 23-jarige); bij oudere partners (bijv. 40 en 50 of 55) is het makkelijker. `42:28` — [[Compatibility]]
 - 'Goed genoeg' kan gezond zijn: wie een perfecte relatie zoekt wordt teleurgesteld; wat goed genoeg is, verschilt per mens, voor John vertrouwen en commitment. `45:03` — [[Good enough relationship]]
 - Seksuele aantrekking moet er volgens de gasten in het begin zijn; hoe belangrijk seks is verschilt enorm per persoon (van bijna aseksueel tot erg actief) en moet je zelf bepalen. `49:11` — [[Sex]]
@@ -86,7 +86,7 @@ Volgens de Gottmans zijn compatibiliteit en 'de ene ware' mythes: elk stel heeft
 - Wie problemen aankaart is volgens de Gottmans de 'manager van intimiteit'; zonder die klachten zou de relatie niet zo goed zijn. `1:07:36` — [[Emotional connection]]
 - Dankbaarheid is een denkgewoonte die je in het moment brengt en negativiteit tegengaat; volgens onderzoek van Robinson zien ongelukkige stellen slechts ± 50% van wat de partner doet, gelukkige stellen alles. `1:11:46` ⚠️ *betwist* — [[Gratitude]]
 - Wie zich voorstelt dat hij nog 6 maanden heeft, herprioriteert en kiest voor liefde boven geld verdienen; Julie gebruikt dit bij stellen die langs elkaar heen leven. `1:13:51` — [[Gratitude]]
-- De meeste mensen leren niet hoe ze conflict moeten oplossen of kwetsbaar moeten zijn; daarom zakken stellen steeds in dezelfde 'zwarte-gat'-patronen. Die patronen zijn te veranderen met therapie. `1:17:00` — [[Perpetual problems]]
+- De meeste mensen leren niet hoe ze conflict moeten oplossen of kwetsbaar moeten zijn; daarom zakken stellen steeds in dezelfde 'zwarte-gat'-patronen. Die patronen zijn te veranderen met therapie. `1:17:00` — [[Perpetual problem]]
 - Als het systeem van genegenheid en respect is vervangen door vernedering, kleinering en minachting is dat een signaal om te vertrekken; maar ook die patronen kunnen veranderen. `1:18:33` — [[Contempt]], [[Four Horsemen]]
 - Gelukkige, stabiele stellen hebben tijdens conflict gemiddeld 5 positieve op 1 negatieve interactie; stellen die op een ramp afstevenen 0,8 op 1. `1:21:42` — [[Positive to negative ratio]]
 - Positieve interacties zijn knikken, glimlachen, vragen stellen, humor, validatie en interesse; gedeelde humor bleek zeer belangrijk. Negatieve zijn woede, ergernis, pijn, walging en minachting. `1:21:42` — [[Positive to negative ratio]]
@@ -139,7 +139,7 @@ Volgens de Gottmans zijn compatibiliteit en 'de ene ware' mythes: elk stel heeft
 - **Als je bent bedrogen: vraag niet naar de seksuele details.** — Details versterken de flashbacks en beelden van PTSD. **Hoe:** Praat over je gevoelens en laat de therapeut helpen die van kritiek naar kwetsbare taal te brengen. *(voor: De gekwetste partner)* `1:49:57` — [[PTSD]], [[Infidelity]]
 - **Eis geen vergeving na een affaire; werk aan atonement.** — Vergeving eisen legt de schuld bij de gekwetste. `1:58:27` — [[Atone-Attune-Attach]]
 - **Doe de 6-maanden-oefening om prioriteiten helder te krijgen.** — Brengt liefde boven geld verdienen in beeld. **Hoe:** Breng mensen in een ontspannen toestand en vraag met wie en hoe ze 6 maanden zouden willen doorbrengen. *(voor: Stellen die langs elkaar heen leven)* `1:14:21` — [[Gratitude]]
-- **Zoek therapie als jij en je partner steeds in dezelfde patronen zakken.** — De meeste mensen weten niet hoe ze conflict aanpakken of kwetsbaar worden. **Hoe:** Leer alternatieve patronen en oefen ze. `1:17:00` — [[Perpetual problems]]
+- **Zoek therapie als jij en je partner steeds in dezelfde patronen zakken.** — De meeste mensen weten niet hoe ze conflict aanpakken of kwetsbaar worden. **Hoe:** Leer alternatieve patronen en oefen ze. `1:17:00` — [[Perpetual problem]]
 - **Verlaat bij karakterologisch geweld de relatie, in het geheim en gepland.** — Het slachtoffer kan gedood worden; niets wat zij doet verandert het geweld. **Hoe:** Plan het, vooral als er kinderen zijn. *(voor: Slachtoffers van mishandeling met een duidelijke dader)* `1:41:37` — [[Domestic violence]]
 
 ## Protocollen
@@ -256,7 +256,7 @@ Volgens de Gottmans zijn compatibiliteit en 'de ene ware' mythes: elk stel heeft
 - Eight Dates - John & Julie Gottman
 
 ## Concepten
-[[Compatibility]], [[Perpetual problems]], [[Four Horsemen]], [[Contempt]], [[Criticism]], [[Defensiveness]], [[Stonewalling]], [[Flooding]], [[Positive to negative ratio]], [[Bids for connection]], [[Turning toward]], [[Gratitude]], [[Atone-Attune-Attach]], [[Infidelity]], [[Trust]], [[PTSD]], [[Gaslighting]], [[Narcissism]], [[Domestic violence]], [[Coolidge effect]], [[Emotional connection]], [[Friendship]], [[Loneliness]], [[Self-esteem]], [[State of the Union meeting]], [[Non-defensive listening]], [[Good enough relationship]], [[Attachment style]], [[Sex]], [[Communication]], [[Longevity]]
+[[Compatibility]], [[Perpetual problem]], [[Four Horsemen]], [[Contempt]], [[Criticism]], [[Defensiveness]], [[Stonewalling]], [[Flooding]], [[Positive to negative ratio]], [[Bids for connection]], [[Turning toward]], [[Gratitude]], [[Atone-Attune-Attach]], [[Infidelity]], [[Trust]], [[PTSD]], [[Gaslighting]], [[Narcissism]], [[Domestic violence]], [[Coolidge effect]], [[Emotional connection]], [[Friendship]], [[Loneliness]], [[Self-esteem]], [[State of the Union meeting]], [[Non-defensive listening]], [[Good enough relationship]], [[Attachment style]], [[Sex]], [[Communication]], [[Longevity]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Nieuwsgierig in plaats van oordelen]] *(7 afl.)*

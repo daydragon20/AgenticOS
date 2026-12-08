@@ -1,14 +1,15 @@
 ---
 type: concept
-afleveringen: 2
+afleveringen: 3
 ---
 # Metabolic switching
 
-*Komt voor in 2 aflevering(en).*
+*Komt voor in 3 aflevering(en).*
 
 ## Hoe gasten het zien
 - Het vermogen om van suikerverbrander naar vetverbrander te schakelen; vraagt stabiele bloedsuiker. — [[0256 - The Miracle Doctor EVERYONE should start Fasting right now! (NEW SCIENCE)]]
 - Het omschakelen van suiker verbranden naar vet verbranden en ketonen maken zodra glucose daalt en er geen voedingsstoffen binnenkomen. — [[0363 - The Fasting Expert The Truth About Ozempic, These 3 Foods Are Leading To]]
+- De omschakeling van glucoseverbranding naar vetverbranding en ketonen zodra leverglycogeen op is, na ongeveer 10-12 uur zonder eten. — [[0567 - Are You Aging Faster Than You Think The Peak Span Test You've Never Heard]]
 
 ## Advies
 - **Houd je bloedsuiker stabiel met minimale pieken zodat je kunt schakelen naar vetverbranding.** — Metabolic switching werkt alleen bij stabiele glucose. — [[0256 - The Miracle Doctor EVERYONE should start Fasting right now! (NEW SCIENCE)]] `55:56`
@@ -22,9 +23,10 @@ afleveringen: 2
 - Het menselijk lichaam werkt als een hybride auto: jager-verzamelaars schakelden bij dalende bloedsuiker over op vet en ketonen, wat hun focus scherper maakte. Wij schakelen nooit meer om doordat we altijd eten. — [[0363 - The Fasting Expert The Truth About Ozempic, These 3 Foods Are Leading To]] `10:22`
 - Via de 'thrifty gene'-hypothese zou het gen dat ons liet overschakelen op vetverbranding de overlevers kenmerken; wie die route niet gebruikt, werkt tegen zijn eigen biologie. Pelz zegt zelf dat het een hypothese is. ⚠️ — [[0363 - The Fasting Expert The Truth About Ozempic, These 3 Foods Are Leading To]] `11:24`
 - Ongeveer acht uur zonder eten begint de omschakeling, maar ze rekent op 12 uur om echt in het vasten te zitten. Sommigen schakelen traag ('sluggish metabolic switch') en maken na 12 uur geen ketonen, alleen honger. — [[0363 - The Fasting Expert The Truth About Ozempic, These 3 Foods Are Leading To]] `34:22`
+- Het metabole omschakelmoment treedt op wanneer leverglycogeen op is (na circa 10-12 uur zonder eten, afhankelijk van voeding en activiteit); dan komen vetzuren vrij en ontstaan ketonen die de hersenen voeden. — [[0567 - Are You Aging Faster Than You Think The Peak Span Test You've Never Heard]] `27:22`
 
 ## Protocollen
 - **Metabolic switching met tijdsvenster**: Kies een eetvenster en een vastenvenster van minstens 12 uur, bij voorkeur bij daglicht. → Drink in het vastenvenster alleen water, zwarte koffie of thee. → Meet eventueel ketonen met een vingerprik. → Breek het vasten met een maaltijd rijk aan probiotica, prebiotica en polyfenolen, bv. avocado met zuurkool en hennepzaad. — [[0363 - The Fasting Expert The Truth About Ozempic, These 3 Foods Are Leading To]] `34:22`
 
 ## Verwant
-[[Insulin resistance]], [[Ketone]], [[Progesterone]], [[Feast-famine cycling]], [[Dopamine]], [[Estrogen]], [[Autophagy]], [[Intermittent fasting]], [[Cortisol]], [[Obesogen]], [[Hormonal hierarchy]], [[Continuous glucose monitor]], [[Menstrual cycle]], [[Menopause]], [[Blood sugar]]
+[[Intermittent fasting]], [[Continuous glucose monitor]], [[Insulin resistance]], [[Progesterone]], [[Dopamine]], [[Vitamin D]], [[Cortisol]], [[Ketone]], [[Estrogen]], [[Magnesium]], [[Autophagy]], [[Endocrine disruptor]], [[Obesogen]], [[Testosterone]], [[Feast-famine cycling]]

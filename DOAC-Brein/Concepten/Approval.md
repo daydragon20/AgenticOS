@@ -15,4 +15,4 @@ afleveringen: 1
 - Zijn vader is het moeilijkste publiek ooit; een glimlach brengt hem terug naar zijn 12e. Hij wil hem nog steeds imponeren. — [[0250 - Jack Whitehall's Emotional Confession About His Dad, His Biggest Fear & H]] `18:12`
 
 ## Verwant
-[[Fatherhood]], [[Anxiety]], [[Emotional suppression]], [[Social media]], [[Parent-child relationship]], [[Collaboration]], [[Work-life balance]], [[Confidence]], [[Social anxiety]], [[Criticism]], [[Workaholism]], [[Authenticity]], [[Resilience]], [[Imposter syndrome]], [[Comparison]]
+[[Collaboration]], [[Comparison]], [[Anxiety]], [[Authenticity]], [[Resilience]], [[Fatherhood]], [[Workaholism]], [[Social media]], [[Criticism]], [[Social anxiety]], [[Confidence]], [[Work-life balance]], [[Emotional suppression]], [[Imposter syndrome]], [[Parent-child relationship]]

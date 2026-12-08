@@ -18,4 +18,4 @@ afleveringen: 1
 - Voor Amerikanen is hedgen slecht nieuws: de naoorlogse welvaart stoelde op dominante handel, NAVO-bases dienen ook machtsprojectie naar het Midden-Oosten en Afrika, en de dollar- en techdominantie en consumentenvertrouwen (boycot van Amerikaanse producten via een app) staan op het spel. ⚠️ — [[0579 - Pulitzer Prize Historian You Won't Notice Until It's Too Late!]] `44:06`
 
 ## Verwant
-[[Paramilitary]], [[Civil service]], [[Autocracy]], [[Gerrymandering]], [[Hedging]], [[Free speech]], [[Democratic backsliding]], [[Leadership]], [[Corruption]], [[Wealth inequality]], [[Oligarchy]], [[Polarization]], [[Voter suppression]], [[Disinformation]], [[Rule of law]]
+[[Media ownership]], [[Autocracy]], [[Disinformation]], [[Gerrymandering]], [[Wealth inequality]], [[Democratic backsliding]], [[Free speech]], [[Hedging]], [[Civic nihilism]], [[Oligarchy]], [[Voter suppression]], [[Middle powers]], [[Political participation]], [[Paramilitary]], [[Civil service]]

@@ -37,4 +37,4 @@ afleveringen: 7
 - **Omgaan met afdwalen tijdens meditatie**: Merk dat je afdwaalt of onrustig wordt → Breng je aandacht bewust terug naar het huidige moment → Zie dit als een overwinning en herhaal dit — [[0450 - Dr. Joe Dispenza Secret To Living Without Fear & Anxiety Forever! Your Mi]] `23:54`
 
 ## Verwant
-[[Psychedelics]], [[Anxiety]], [[Happiness]], [[Gratitude]], [[Loneliness]], [[Meditation]], [[Neuroplasticity]], [[Addiction]], [[Spirituality]], [[Burnout]], [[Relationships]], [[Habit formation]], [[Depression]], [[Sleep]], [[Meaning and purpose]]
+[[Psychedelics]], [[Anxiety]], [[Gratitude]], [[Happiness]], [[Loneliness]], [[Spirituality]], [[Neuroplasticity]], [[Meditation]], [[Addiction]], [[Relationships]], [[Burnout]], [[Habit formation]], [[Sleep]], [[Depression]], [[Resilience]]

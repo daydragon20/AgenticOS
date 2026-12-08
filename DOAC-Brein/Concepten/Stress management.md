@@ -28,4 +28,4 @@ afleveringen: 3
 - **Box breathing**: Adem in voor vier tellen. → Houd vier tellen vast. → Adem vier tellen uit. → Herhaal; combineer eventueel met visualisatie van het verloop. — [[0506 - Former CIA Spies The CIA Tried To Ban This Story! We're Leaving The US by]] `1:32:51`
 
 ## Verwant
-[[Trust]], [[Communication]], [[Melatonin]], [[Respiratory rate]], [[Sympathetic nervous system]], [[Sleep debt]], [[Body recomposition]], [[Red light therapy]], [[Creatine]], [[Conditioning]], [[SAID principle]], [[Inflammation]], [[Carbohydrate]], [[Testosterone]], [[Adherence]]
+[[Communication]], [[Trust]], [[First night effect]], [[Performance anchor]], [[Bone health]], [[Respiratory rate]], [[VO2 max]], [[Sleep extension]], [[Adherence]], [[Recovery]], [[Blood glucose]], [[Strength training]], [[Carbohydrate]], [[Genetic testing]], [[Vitamin D]]

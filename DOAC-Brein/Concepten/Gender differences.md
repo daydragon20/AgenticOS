@@ -22,4 +22,4 @@ afleveringen: 6
 - De drie meestgenoemde momenten van drawn-zijn naar je partner zijn: (1) je partner in zijn element zien, (2) herenigen na afstand, (3) je partner door de ogen van een derde zien. Alleen één antwoord is sekseafhankelijk: vrouwen noemen vaker dat hun man met de kinderen speelt. — [[0439 - Notable Moment Love Expert Reveals Why 80% Of Modern Relationships Fail]] `09:21`
 
 ## Verwant
-[[Loneliness]], [[Communication]], [[Boundaries]], [[Social comparison]], [[Marriage]], [[Relationships]], [[Dating apps]], [[Therapy]], [[Dating]], [[Weak ties]], [[Expectations]], [[Pornography]], [[Body language]], [[Friendship]], [[Longevity]]
+[[Loneliness]], [[Communication]], [[Relationships]], [[Social comparison]], [[Pornography]], [[Body language]], [[Marriage]], [[Dating]], [[Boundaries]], [[Gratitude]], [[Therapy]], [[Weak ties]], [[Dating apps]], [[Friendship]], [[Expectations]]

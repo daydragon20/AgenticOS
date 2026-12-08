@@ -28,7 +28,7 @@ concepten:
   - "[[Regulation]]"
   - "[[Algorithm]]"
   - "[[Independence]]"
-  - "[[Prediction markets]]"
+  - "[[Prediction market]]"
   - "[[Balance of power]]"
 status: samengevat
 ---
@@ -83,7 +83,7 @@ Bremmer noemt drie risico's uit zijn Top Risks 2026: de VS als grootste bron van
 - Bremmer wil drie vormen van AI-governance: AI-wapenbeheersing tussen VS en China, een AI Stability Board van onafhankelijke technocraten zoals de Financial Stability Board, en gefinancierde toegang tot AI voor mensen die dat anders niet kunnen betalen, zowel wereldwijd als binnenlands. `01:23:44` — [[AI governance]]
 - Zonder toegang ontstaat een kloof tussen mensen die AI als hoofdrelatie inzetten (hybride individuen) en mensen die we niet meer als mens behandelen; dit is onaanvaardbaar. `01:25:49` — [[AI governance]], [[Inequality]]
 - Wereldwijd groeide de levensduur, het onderwijs en de welvaart de afgelopen 50 jaar; Bremmer ziet geen reden waarom mensen met zulke tools geen utopie zouden kunnen bouwen. `01:28:26` — [[Artificial intelligence]]
-- Bremmer is niet bang voor AGI maar voor mensen die computerachtig worden: wie al zijn tijd op de smartphone doorbrengt, wordt door een computer geprogrammeerd. Hij haat prediction markets omdat ze politiek tot een casino maken. `01:29:28` — [[Algorithm]], [[Prediction markets]]
+- Bremmer is niet bang voor AGI maar voor mensen die computerachtig worden: wie al zijn tijd op de smartphone doorbrengt, wordt door een computer geprogrammeerd. Hij haat prediction markets omdat ze politiek tot een casino maken. `01:29:28` — [[Algorithm]], [[Prediction market]]
 - Wie onafhankelijk is en niet ontslagen kan worden (zoals Steven als podcaster), heeft de plicht om niet bij te draaien voor de 50% die je haat, en moet authentiek blijven in plaats van terugkrabbelen zoals mainstream media. `01:32:03` — [[Independence]]
 - De digitale wereld is geen menselijke wereld; offline ontmoetingen zijn overwegend vriendelijk. Weerstand tegen het algoritme door live en lange gesprekken te doen helpt de samenleving. `01:33:07` — [[Algorithm]]
 - Wie dezelfde opvattingen houdt terwijl de wereld verandert, heeft ongelijk; het algoritme wil juist niet dat je van mening verandert. `01:34:40` — [[Algorithm]]
@@ -171,7 +171,7 @@ Bremmer noemt drie risico's uit zijn Top Risks 2026: de VS als grootste bron van
 - The Power of Crisis - Ian Bremmer
 
 ## Concepten
-[[Geopolitical risk]], [[G-Zero]], [[Critical minerals]], [[Electric vehicles]], [[Supply chain risk]], [[Strait of Hormuz]], [[Nuclear enrichment]], [[Midterm elections]], [[Populism]], [[Artificial intelligence]], [[Cybersecurity]], [[AI governance]], [[Technological sovereignty]], [[Unemployment]], [[Universal basic income]], [[Inequality]], [[Regulation]], [[Algorithm]], [[Independence]], [[Prediction markets]], [[Balance of power]]
+[[Geopolitical risk]], [[G-Zero]], [[Critical minerals]], [[Electric vehicles]], [[Supply chain risk]], [[Strait of Hormuz]], [[Nuclear enrichment]], [[Midterm elections]], [[Populism]], [[Artificial intelligence]], [[Cybersecurity]], [[AI governance]], [[Technological sovereignty]], [[Unemployment]], [[Universal basic income]], [[Inequality]], [[Regulation]], [[Algorithm]], [[Independence]], [[Prediction market]], [[Balance of power]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Telefoon weg bij gezin en werk]] *(8 afl.)*

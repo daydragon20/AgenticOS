@@ -21,4 +21,4 @@ afleveringen: 1
 - **Rouwende steunen**: Zeg niet 'laat me weten' → Doe iets concreets (eten, was, grasmaaien) → Valideer: 'dit is niet eerlijk, niemand verdient dit' → Wees specifiek in aanbod of bericht — [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]] `2:17:57`
 
 ## Verwant
-[[Boundaries]], [[Attachment style]], [[Presence]], [[Leadership]], [[Emotional intelligence]], [[Active curiosity]], [[Gaslighting]], [[Conflict repair]], [[Childhood trauma]], [[Validation]], [[Time-out]], [[Authenticity]], [[Emotional regulation]], [[Active listening]], [[People pleasing]]
+[[Active listening]], [[Emotional regulation]], [[Cognitive dissonance]], [[Presence]], [[Gaslighting]], [[Childhood trauma]], [[Kindness vs niceness]], [[Emotional intelligence]], [[Active curiosity]], [[Boundaries]], [[Time-out]], [[Attachment style]], [[Conflict repair]], [[Narcissism]], [[People pleasing]]

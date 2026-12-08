@@ -18,4 +18,4 @@ afleveringen: 1
 - Zonder helder doel ben je niet verankerd, en dan draai je 'in de wasmachine': je raakt in een cyclus en loopt weg met een slechtere relatie. — [[0533 - Secret Service Agent Never Label Someone A Narcissist! This Habit Makes P]] `39:24`
 
 ## Verwant
-[[Cognitive inhibition]], [[Theory of mind]], [[Trust]], [[Leadership]], [[Rapport]], [[Halo effect]], [[Gaslighting]], [[Dignity culture]], [[Emotional regulation]], [[Active listening]], [[Decision making]], [[Baseline behavior]], [[Empathy accuracy]], [[Self-congruence]], [[Influence]]
+[[Active listening]], [[Emotional regulation]], [[Dignity culture]], [[Gaslighting]], [[Hindsight bias]], [[Nonverbal communication]], [[Ambiguity]], [[Cognitive load]], [[Cognitive inhibition]], [[Self-congruence]], [[Baseline behavior]], [[Halo effect]], [[Self-trust]], [[Decision making]], [[Rapport]]

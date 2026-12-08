@@ -20,4 +20,4 @@ afleveringen: 1
 - **Leren met spacing**: Leer iets nieuws. → Herhaal de volgende dag. → Herhaal beter nog een week later. — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]] `46:47`
 
 ## Verwant
-[[Brain reserve]], [[Artificial sweeteners]], [[Multitasking]], [[Omega-3 fatty acids]], [[Artificial intimacy]], [[Loneliness]], [[Negativity bias]], [[Limbic system]], [[Basal ganglia]], [[Hope]], [[ADHD]], [[Social media]], [[Use it or lose it]], [[Memory consolidation]], [[Dopamine]]
+[[Omega-3 fatty acids]], [[Cognitive debt]], [[Hope]], [[Memory consolidation]], [[Dopamine]], [[Basal ganglia]], [[Loneliness]], [[ADHD]], [[Brain reserve]], [[Exercise]], [[Limbic system]], [[Procrastination]], [[Cognitive load]], [[Prefrontal cortex]], [[Negativity bias]]

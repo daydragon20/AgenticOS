@@ -10,4 +10,4 @@ afleveringen: 1
 - Brein doet maar drie dingen: gedachten denken, emoties voelen en fysieke lussen daarbij draaien. — [[0526 - No.1 Brain Scientist Your Brain Is Lying To You! Here's How I Discovered]]
 
 ## Verwant
-[[Hippocampus]], [[Ruminatie]], [[Stress]], [[Beweging & sport]], [[Whole brain living]], [[Speelsheid]], [[Four characters]], [[Emotie]], [[Mindfulness]], [[Left brain]], [[Trauma]], [[Amygdala]], [[Neuroplasticity]], [[Hemorragische beroerte]], [[Right brain]]
+[[Left brain]], [[Emotional regulation]], [[Voeding]], [[Beweging & sport]], [[Speelsheid]], [[Right brain]], [[Hydratie]], [[Mindfulness]], [[Neuroplasticity]], [[Self-soothing]], [[Four characters]], [[Meditation]], [[Emotie]], [[Verslaving]], [[Gratitude]]

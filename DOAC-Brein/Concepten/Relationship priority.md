@@ -19,4 +19,4 @@ afleveringen: 1
 - Zijn vrouw Lisa heeft Bilyeu's overtuigingen en motivaties gevormd; ze geloofde in hem toen niemand dat deed en duwde hem om dingen te vragen die hij oncomfortabel vond. Hij zegt dat zij zijn grootste invloed is, zelfs meer dan zijn moeder. — [[0146 - Tom Bilyeu From Broke & Sleeping On The Floor To A $1 Billion Business]] `1:17:09`
 
 ## Verwant
-[[Parenting]], [[Skill acquisition]], [[Meditation]], [[Passion]], [[Motivation]], [[Trust]], [[Rumination]], [[Fulfillment]], [[Self-awareness]], [[Diet]], [[Storytelling]], [[Growth mindset]], [[Communication in relationships]], [[Comparison]], [[Self-respect]]
+[[Affirmation]], [[Motivation]], [[Comparison]], [[Forgiveness]], [[Resilience]], [[Storytelling]], [[Growth mindset]], [[Value system]], [[Personal responsibility]], [[Insecurity]], [[Self-respect]], [[Hedonic adaptation]], [[Detachment]], [[Neuroplasticity]], [[Meditation]]

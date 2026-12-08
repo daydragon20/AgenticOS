@@ -17,4 +17,4 @@ afleveringen: 1
 - AI-startups krijgen buitensporige waarderingen op basis van het woord AI; als iedereen tegelijk papieren winst ziet verdampen, volgt een samentrekking met ontslagen en bezuinigen. De gast verwacht binnen ongeveer 24 maanden een pittige correctie die niet alleen techbazen raakt. ⚠️ — [[0569 - Will Iran's War Trigger A Global Famine In 3 Months]] `1:07:00`
 
 ## Verwant
-[[Energy and GDP]], [[Mutually assured destruction]], [[Fertilizer]], [[Semiconductor]], [[Cooperation and competition]], [[Liquefied natural gas]], [[Samson doctrine]], [[Capitalism]], [[Universal basic income]], [[Inequality]], [[Artificial intelligence]], [[Self-sufficiency]], [[Jevons paradox]], [[Bitcoin]], [[Seneca cliff]]
+[[Biosphere]], [[Helium]], [[Bitcoin]], [[Mutually assured destruction]], [[Universal basic income]], [[Famine]], [[Artificial intelligence]], [[Samson doctrine]], [[Self-sufficiency]], [[Narcissistic personality disorder]], [[Strait of Hormuz]], [[Semiconductor]], [[Seneca cliff]], [[Inequality]], [[Cooperation and competition]]

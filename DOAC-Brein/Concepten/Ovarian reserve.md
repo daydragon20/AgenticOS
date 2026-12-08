@@ -21,4 +21,4 @@ afleveringen: 1
 - Gynaecologen adviseren vaak niet te testen op AMH bij niet-proberenden; Crawford is het daarmee oneens: je kunt geen keuzes maken op data die je niet kent, en weten stimuleert eerder proberen, invriezen of gezonder leven. ⚠️ — [[0356 - The Pregnancy Doctor Pregnancy Halves Every Year After 32! If You Want 2+]] `45:48`
 
 ## Verwant
-[[Embryo banking]], [[Egg quality]], [[Sperm health]], [[Stress]], [[Menopause]], [[Miscarriage]], [[Loneliness]], [[Inflammation]], [[Hypothalamic dysfunction]], [[PCOS]], [[Insulin resistance]], [[Smoking]], [[Endocrine disruptors]], [[Vaping]], [[Endometriosis]]
+[[IVF]], [[Hypothalamic dysfunction]], [[Regret]], [[Sperm health]], [[Smoking]], [[Miscarriage]], [[Progesterone]], [[Relationships]], [[Loneliness]], [[Menopause]], [[Infertility]], [[Endometriosis]], [[Exercise]], [[Embryo banking]], [[Fertility]]

@@ -17,4 +17,4 @@ afleveringen: 1
 - Alle leren is emotioneel; zonder emotionele band met de stof onthoud je het niet. — [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]] `1:28:55`
 
 ## Verwant
-[[Five-minute favor]], [[Constraints]], [[Positive labeling]], [[Luck]], [[Flaring and focusing]], [[Reputation]], [[Goal setting]], [[Narrative identity]], [[Conflict resolution]], [[Experimentation]], [[Failure resume]], [[Attention]], [[Networking]], [[Resilience]], [[Incentives]]
+[[Luck]], [[Flaring and focusing]], [[Resilience]], [[Reputation]], [[Constraints]], [[AI]], [[Mindset]], [[Positive labeling]], [[Values]], [[Risk profile]], [[Attention]], [[Conflict resolution]], [[Networking]], [[Gratitude]], [[Goal setting]]

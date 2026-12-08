@@ -9,4 +9,4 @@ Internationale popster, geboren in Kosovo en opgegroeid in West-Londen, op haar 
 - [[0264 - Rita Ora “I Lived With Constant Anxiety”…After Being Signed By Jay-Z At 1]] — Rita Ora vertelt hoe de vluchtelingenachtergrond van haar ouders haar een extreme werkethiek en een diepe angst om alles te verliezen meegaf
 
 ## Belangrijkste concepten
-[[Resilience]], [[Fear of loss]], [[Work ethic]], [[Anxiety]], [[Panic attack]], [[Therapy]], [[Impostor syndrome]], [[Compartmentalization]], [[Authenticity]], [[Longevity]], [[Ownership]], [[Authority]], [[Craft]], [[Consistency]], [[Sacrifice]]
+[[Resilience]], [[Fear of loss]], [[Work ethic]], [[Anxiety]], [[Panic attack]], [[Therapy]], [[Imposter syndrome]], [[Compartmentalization]], [[Authenticity]], [[Longevity]], [[Ownership]], [[Authority]], [[Craft]], [[Consistency]], [[Sacrifice]]

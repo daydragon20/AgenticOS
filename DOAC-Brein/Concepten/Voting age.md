@@ -16,4 +16,4 @@ afleveringen: 1
 - Politici luisteren naar twee groepen: wie het meest stemt en wie de meeste cheques schrijft. Ze kiest voor de eerste; een derde van het electoraat stemde in 2024 niet en dat vraagt om bolder oplossingen voor directe behoeften. — [[0524 - Kamala Harris America Is At Breaking Point & I'm Deeply Concerned About T]] `1:22:19`
 
 ## Verwant
-[[Self-actualization]], [[Mentorship]], [[Self-limiting beliefs]], [[Media bias]], [[Trust]], [[Imposter syndrome]], [[Stress management]], [[Gaslighting]], [[Misinformation]], [[Post-achievement depression]], [[Trauma]], [[Scapegoating]], [[Amygdala]], [[Misdirection]], [[Exercise]]
+[[Resilience]], [[Marketing]], [[Gaslighting]], [[Post-achievement depression]], [[Exercise]], [[Misdirection]], [[Entrepreneurship]], [[Imposter syndrome]], [[Social support]], [[First impression]], [[Media bias]], [[Return on investment]], [[Trauma]], [[Self-limiting beliefs]], [[Perfectionism]]

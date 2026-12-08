@@ -31,4 +31,4 @@ afleveringen: 6
 - Beloon operators met winstdeling per kwartaal in plaats van equity; equity gaat meestal naar nul. — [[0535 - Passive Income Expert How To Make 10k Per Month In 90 Days!]] `1:51:36`
 
 ## Verwant
-[[Work-life balance]], [[Entrepreneurship]], [[Hiring]], [[Mentorship]], [[Resilience]], [[Parenting]], [[Competition]], [[Company culture]], [[Wealth]], [[Status]], [[Leadership]], [[Team building]], [[Distribution]], [[Networking]], [[Learning]]
+[[Work-life balance]], [[Entrepreneurship]], [[Hiring]], [[Resilience]], [[Mentorship]], [[Competition]], [[Parenting]], [[Company culture]], [[Learning]], [[Wealth]], [[Team building]], [[Career]], [[Networking]], [[Distribution]], [[Leadership]]

@@ -15,4 +15,4 @@ afleveringen: 1
 - NAVO is volgens Pape praktisch dood: artikel 5 plaatst een Amerikaanse generaal aan het hoofd van de operatie, en niemand in Europa zal na deze oorlog Amerikaanse bevelen volgen. Trump wil Europese troepen in Hormuz sturen, het omgekeerde van bescherming, wat politieke zelfmoord is voor Europese leiders. ⚠️ — [[0571 - Are We Heading Into A Ground War With Iran The 70% Probability You Need T]] `01:21:13`
 
 ## Verwant
-[[Ground war]], [[Inflation]], [[Escalation trap]], [[Oil supply shock]], [[Decapitation strategy]], [[Horizontal escalation]], [[Air campaign]], [[Nuclear Non-Proliferation Treaty]], [[Sunk cost]], [[Polarization]], [[Legitimacy shock cycle]], [[Rally around the flag]], [[Nuclear deterrence]], [[Diplomatic spoiler]], [[Strait of Hormuz]]
+[[Inflation]], [[Decapitation strategy]], [[Diplomatic spoiler]], [[Nuclear deterrence]], [[Ground war]], [[Nuclear enrichment]], [[Balance of power]], [[Multipolarity]], [[Oil supply shock]], [[Legitimacy shock cycle]], [[Air campaign]], [[Escalation trap]], [[NATO]], [[Nuclear Non-Proliferation Treaty]], [[Strait of Hormuz]]

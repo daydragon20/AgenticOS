@@ -16,4 +16,4 @@ afleveringen: 1
 - Basisgoederen die bijna gratis zijn kunnen UBI vervangen: gratis energie, voedsel verbouwen in woestijnen, ontzilting; dat verandert steden en landen en maakt mensen minder afhankelijk van inkomen. Het meest creatieve moment als je meer macht over eigen leven krijgt. ⚠️ — [[0278 - Google DeepMind Co-founder AI Could Release A Deadly Virus - It’s Getting]] `1:39:37`
 
 ## Verwant
-[[Mutually assured destruction]], [[Unemployment]], [[Precautionary principle]], [[Race condition]], [[Synthetic pathogens]], [[Public benefit corporation]], [[Pessimism aversion trap]], [[Quantum computing]], [[Containment]], [[Existential risk]], [[Autonomous weapons]], [[Transhumanism]], [[Regulation]], [[Proliferation]], [[Omni-use technology]]
+[[Superintelligence]], [[Energy]], [[Synthetic biology]], [[Mutually assured destruction]], [[Public benefit corporation]], [[Universal basic income]], [[Choke point]], [[Geopolitics]], [[Regulation]], [[Short-termism]], [[Scaling laws]], [[Quantum computing]], [[Artificial intelligence]], [[Existential risk]], [[Transhumanism]]

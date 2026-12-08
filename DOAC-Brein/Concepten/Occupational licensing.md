@@ -13,4 +13,4 @@ afleveringen: 1
 - Canada heeft 20.000 immigrantenartsen en 32.000 verpleegkundigen die niet in hun vak mogen werken door licentieregels; hij wil een merit-based toets. — [[0568 - Pierre Poilievre Why He Says the Economy Is About to Collapse]] `1:12:07`
 
 ## Verwant
-[[GDP per capita]], [[Inflation]], [[Leadership]], [[Tariffs]], [[Monetary policy]], [[Fertility rate]], [[Cantillon effect]], [[Stoicism]], [[Wokeism]], [[Meritocracy]], [[Authenticity]], [[Regulation]], [[Government size]], [[Theory of Moral Sentiments]], [[Geopolitics]]
+[[Wokeism]], [[Adoption]], [[Monetary policy]], [[Immigration]], [[Tariff]], [[GDP per capita]], [[Inflation]], [[Fertility rate]], [[Resource wealth]], [[Universal basic income]], [[Geopolitics]], [[Regulation]], [[Government size]], [[Stoicism]], [[Thucydides Trap]]

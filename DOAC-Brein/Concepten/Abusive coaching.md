@@ -18,4 +18,4 @@ afleveringen: 1
 - Haar relatie met haar coach Edmond herstelde door duidelijke grenzen; je kunt niet tegelijk coach en familie (of ouder) zijn, en daarom wilde haar moeder haar niet coachen. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]] `41:44`
 
 ## Verwant
-[[Boundaries]], [[Suicide]], [[Regenerative agriculture]], [[Eating disorder]], [[Miscarriage]], [[Rumination]], [[Weight cutting]], [[Burnout]], [[Dark side]], [[Childhood trauma]], [[Childhood apraxia of speech]], [[Concussion]], [[Relationships]], [[Flow state]], [[Professional wrestling]]
+[[Chronic traumatic encephalopathy]], [[IVF]], [[Resilience]], [[Mastery]], [[Miscarriage]], [[Childhood trauma]], [[Relationships]], [[Suicide]], [[Creativity]], [[Concussion]], [[Power imbalance]], [[Boundaries]], [[Flow state]], [[Hedonic adaptation]], [[Eating disorder]]

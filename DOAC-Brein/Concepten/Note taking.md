@@ -21,4 +21,4 @@ afleveringen: 1
 - **Notities na elke ontmoeting**: Schrijf direct na afloop op: namen, familie, details, wie je introduceerde, wat er gebeurde. → Gebruik een korte notatie in je telefoon of agenda. → Bekijk de notities vlak voor een volgende ontmoeting. → Noem later een detail om mensen te verrassen. — [[0522 - Oz Pearlman (Mentalist) This Small Mistake Makes People Dislike You! They]] `21:10`
 
 ## Verwant
-[[Accountability]], [[Curiosity gap]], [[Heuristics]], [[Lie detection]], [[Curiosity]], [[Fear of rejection]], [[Vulnerability]], [[Benchmarking]], [[Social currency]], [[Confidence]], [[Storytelling]], [[Active listening]], [[Goal setting]], [[Memory malleability]], [[Benefit-oriented language]]
+[[Active listening]], [[Storytelling]], [[Social currency]], [[Fear of rejection]], [[Confidence]], [[Procrastination]], [[Misdirection]], [[Lie detection]], [[Curiosity gap]], [[Benefit-oriented language]], [[Obsession]], [[Goal setting]], [[Memory]], [[Vulnerability]], [[Persuasion]]

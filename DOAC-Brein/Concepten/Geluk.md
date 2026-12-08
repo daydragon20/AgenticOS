@@ -23,4 +23,4 @@ afleveringen: 6
 - We zijn geleerd het succes te meten aan geld en bezit; in plaats daarvan kan 'hoe voel ik me?' de maatstaf zijn, wat de interne kompas is dat de wereld uit ons heeft geslagen. — [[0554 - World No.1 Divorce Lawyer This Is A Sign You’ll Divorce In 10 Years!]] `1:09:07`
 
 ## Verwant
-[[Self-awareness]], [[Discipline]], [[Prioritization]], [[Hedonic adaptation]], [[Identity]], [[Addiction]], [[Carrière]], [[Vulnerability]], [[Boundaries]], [[Parenting]], [[Authenticity]], [[Trauma]], [[Social media]], [[Imposter syndrome]], [[Social comparison]]
+[[Self-awareness]], [[Identity]], [[Hedonic adaptation]], [[Prioritization]], [[Carrière]], [[Discipline]], [[Addiction]], [[Therapy]], [[Vulnerability]], [[Boundaries]], [[Social media]], [[Parenting]], [[Trauma]], [[Authenticity]], [[Social comparison]]

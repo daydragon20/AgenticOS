@@ -23,4 +23,4 @@ afleveringen: 2
 - **Crypto starten en bewaren**: Open een account bij een grote beurs of via je bank → Koop klein en ervaar de koersschommelingen → Zet langetermijnbedragen op een hardware-wallet → Bewaar de 24-woorden seed phrase op papier op meerdere plekken — [[0423 - The Top 7 Money Making Hacks For 2025 That Are PROVEN To Work! Do Not Buy]] `1:04:27`
 
 ## Verwant
-[[Compound interest]], [[Cryptocurrency]], [[Blockchain]], [[Leverage]], [[Dopamine]], [[Dollar cost averaging]], [[Saving]], [[Wealth]], [[Smart contract]], [[Career]], [[Exponential growth]], [[Fractional reserve banking]], [[Investing]], [[Niche market]], [[Inflation]]
+[[Dopamine]], [[Dollar cost averaging]], [[Compound interest]], [[Cryptocurrency]], [[Leverage]], [[Blockchain]], [[Generational inequality]], [[Nature]], [[Experience]], [[Future self]], [[Ethereum]], [[Speculation]], [[Bitcoin]], [[Inflation]], [[Wealth]]

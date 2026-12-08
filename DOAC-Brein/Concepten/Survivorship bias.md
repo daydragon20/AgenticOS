@@ -25,4 +25,4 @@ afleveringen: 5
 - Ervaring leert dat er geen gegarandeerd happy end bestaat; iemand dichtbij kreeg een beroerte. Het gevolg is relaties koesteren: spraakberichten en kleine berichtjes blijven als nalatenschap en relaties zijn het hele spel. — [[0563 - Daniel Priestley Plumbers Out-Earning Lawyers and a Warning About 2029]] `1:55:47`
 
 ## Verwant
-[[Relationships]], [[Entrepreneurship]], [[Purpose]], [[Failure]], [[Social media]], [[Happiness]], [[Resilience]], [[Mental health]], [[Personal brand]], [[Mistakes]], [[Passion]], [[Positivity]], [[Present moment]], [[Consistency]], [[Probabilistic thinking]]
+[[Relationships]], [[Entrepreneurship]], [[Resilience]], [[Mental health]], [[Social media]], [[Happiness]], [[Purpose]], [[Failure]], [[Personal brand]], [[Social comparison]], [[Emotional regulation]], [[Motivation]], [[Regret]], [[Personal branding]], [[Probabilistic thinking]]

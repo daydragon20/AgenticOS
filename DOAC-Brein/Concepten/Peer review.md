@@ -16,4 +16,4 @@ afleveringen: 2
 - In de academische wereld wordt gedrag als plagiaat, idee-diefstal en het afremmen van jonge onderzoekers die AI gebruiken genormaliseerd; hij citeert Grothendieck en Perelman als getuigen van de achteruitgang van de wetenschappelijke ethiek. ⚠️ — [[0623 - Are We Living In A Managed Reality The Truth About AI, Iran & Human Extin]] `54:05`
 
 ## Verwant
-[[Artificial intelligence]], [[Nuclear weapons]], [[Covert influence operation]], [[Career]], [[Epstein]], [[Restricted data]], [[Elon Musk]], [[Optimization]], [[Hybrid warfare]], [[Meaning in life]], [[Lagrangian]], [[Creativiteit]], [[Space colonisation]], [[AI complementarity]], [[Extra dimensions]]
+[[Artificial intelligence]], [[Nuclear weapons]], [[Restricted data]], [[Optimization]], [[Meaning in life]], [[Creativity]], [[Physics]], [[Covert influence operation]], [[Career]], [[Hybrid warfare]], [[Family]], [[Space colonisation]], [[Lagrangian]], [[AI complementarity]], [[Legacy]]

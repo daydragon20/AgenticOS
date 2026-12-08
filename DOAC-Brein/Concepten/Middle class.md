@@ -22,4 +22,4 @@ afleveringen: 2
 - Een markteconomie is niet-ergodisch zoals Monopoly: geluk, startpositie en compounding maken dat één speler uiteindelijk alles heeft. Een bloeiende middenklasse is daarom nooit het automatische gevolg van groei maar altijd een bewuste constructie door beleid. — [[0587 - Death of the Middle Class Billionaire vs Entrepreneur DEBATE - Daniel Pri]] `1:37:57`
 
 ## Verwant
-[[Monopoly]], [[Personal agency]], [[Inflation]], [[Capital flight]], [[Monetary policy]], [[Technology disruption]], [[Education system]], [[Baby boomers]], [[Personal brand]], [[Profit shifting]], [[Social mobility]], [[Remote work]], [[Economic freedom]], [[Meritocracy]], [[Wealth inequality]]
+[[Personal agency]], [[Monopoly]], [[Government spending]], [[Voting]], [[Wealth tax]], [[Austerity]], [[Monetary policy]], [[Economic freedom]], [[Inflation]], [[Capital flight]], [[Education system]], [[Wealth inequality]], [[Wealth creation]], [[Entrepreneurship]], [[Inheritance tax]]

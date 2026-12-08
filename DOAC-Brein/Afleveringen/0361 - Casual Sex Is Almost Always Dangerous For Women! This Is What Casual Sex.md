@@ -14,7 +14,7 @@ concepten:
   - "[[Sex differences]]"
   - "[[Casual sex]]"
   - "[[Monogamy]]"
-  - "[[Polygamy]]"
+  - "[[Polyamory]]"
   - "[[Hypergamy]]"
   - "[[Dating apps]]"
   - "[[Intuition]]"
@@ -60,9 +60,9 @@ Perry stelt dat de pil en de seksuele revolutie vooral een kleine groep aantrekk
 - Veel vrouwen voelen zich na casual seks slecht of fysiek ongemakkelijk (walging), ook bij wettige maar ongewenste seks. Vrouwen hebben gemiddeld een lagere walgdrempel, wat past bij het risico van seks met iemand van wie je niet zwanger wilt worden. `30:11` — [[Casual sex]], [[Sex differences]]
 - Het onderbuikgevoel (de ick, vibes) is volgens Perry vaak een evolutionair afgestemd waarschuwingssysteem; vrouwen wijzen gevaarlijke straten aan die overeenkomen met echte misdaadcijfers zonder die statistieken te kennen. Het negeren van slechte vibes is gevaarlijk (verhaal uit The Gift of Fear). `34:22` — [[Intuition]], [[Sex differences]]
 - Daar tegenover staat een sociale, mimetische versie van de ick (bijvoorbeeld 'alleen mannen boven 1,83 m') die mensen onnodig kieskeurig maakt; je sluit zo een groot deel van de mannen uit die je in het echt niet eens opvalt als kleiner. Aantrekking draait ook om pheromonen en vibe, wat apps niet vangen. `49:41` — [[Dating apps]], [[Mimetic behavior]], [[Attraction]]
-- Culturen hebben overal huwelijksgebruiken; ongeveer 80% staat polygamie toe. Perry concludeert dat een samenleving zonder conventies niet werkt: mensen hebben structuur, kaders en sjablonen nodig, ook als die soms beperkend voelen. `52:19` — [[Marriage]], [[Polygamy]], [[Sexual revolution]]
+- Culturen hebben overal huwelijksgebruiken; ongeveer 80% staat polygamie toe. Perry concludeert dat een samenleving zonder conventies niet werkt: mensen hebben structuur, kaders en sjablonen nodig, ook als die soms beperkend voelen. `52:19` — [[Marriage]], [[Polyamory]], [[Sexual revolution]]
 - Zonder verwachting dat mensen wachten en zonder monogamie kunnen aantrekkelijke high-status mannen met meerdere vrouwen tegelijk zijn zonder te committeren; vrouwen hopen op commitment dat niet komt en minder aantrekkelijke mannen houden niets over. Dating-appdata laat dit patroon zien. `56:28` — [[Hypergamy]], [[Dating apps]], [[Monogamy]]
-- Monogamie werkt als 'seksueel socialisme': high-status mannen kunnen niet meerdere vrouwen verzamelen. Polygame systemen zijn instabieler: veel gefrustreerde, seksloze mannen met weinig te verliezen, meer huiselijk geweld en meer conflict. `58:33` — [[Monogamy]], [[Polygamy]]
+- Monogamie werkt als 'seksueel socialisme': high-status mannen kunnen niet meerdere vrouwen verzamelen. Polygame systemen zijn instabieler: veel gefrustreerde, seksloze mannen met weinig te verliezen, meer huiselijk geweld en meer conflict. `58:33` — [[Monogamy]], [[Polyamory]]
 - Wanneer mannen vader worden en voor hun kind zorgen daalt hun testosteron, plegen ze minder misdaad en zijn ze minder promiscue; dat kanaliseert mannelijke energie op maatschappelijk niveau. `1:00:07` — [[Testosterone]], [[Marriage]], [[Parenting]]
 - Vrouwen raken emotioneel sterker gebonden door seks (oxytocine); dat geeft een asymmetrie waarbij zij meer voelt dan hij. Uitstel van seks houdt je helder om rode vlaggen te zien en is een test van commitment, ook omdat zwangerschap altijd mogelijk blijft. `1:01:42` — [[Oxytocin]], [[Casual sex]], [[Marriage]]
 - Er bestaan artikelen die vrouwen adviseren hoe ze casual seks kunnen hebben zonder ellendig te zijn, bijvoorbeeld door ecstasy te nemen om emotionele binding te dempen. Perry vindt dat dystopisch: je hoeft je hersenen niet te hacken om iets te doorstaan wat je niet wilt. `1:02:14` — [[Casual sex]], [[Oxytocin]]
@@ -184,7 +184,7 @@ Perry stelt dat de pil en de seksuele revolutie vooral een kleine groep aantrekk
 - The Gift of Fear - Gavin de Becker
 
 ## Concepten
-[[Sexual revolution]], [[Contraception]], [[Sex differences]], [[Casual sex]], [[Monogamy]], [[Polygamy]], [[Hypergamy]], [[Dating apps]], [[Intuition]], [[Oxytocin]], [[Marriage]], [[Divorce]], [[Stepparent]], [[Pornography]], [[Addiction]], [[Fertility rate]], [[Testosterone]], [[Peer pressure]], [[Consent]], [[Gender roles]], [[Attraction]], [[Parenting]], [[Mimetic behavior]]
+[[Sexual revolution]], [[Contraception]], [[Sex differences]], [[Casual sex]], [[Monogamy]], [[Polyamory]], [[Hypergamy]], [[Dating apps]], [[Intuition]], [[Oxytocin]], [[Marriage]], [[Divorce]], [[Stepparent]], [[Pornography]], [[Addiction]], [[Fertility rate]], [[Testosterone]], [[Peer pressure]], [[Consent]], [[Gender roles]], [[Attraction]], [[Parenting]], [[Mimetic behavior]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Pornogebruik beperken of stoppen]] *(8 afl.)*

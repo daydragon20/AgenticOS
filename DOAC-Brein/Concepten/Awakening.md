@@ -14,4 +14,4 @@ afleveringen: 1
 - Verlichting herken je aan vrijheid, zoals zee aan zout (Boeddha); sommige dingen moet je doen omdat het je vrijer maakt, niet omdat anderen het willen. — [[0418 - Dr. Martha Beck (Oprah's Life Coach) I Nearly Died, So I Stopped Lying! W]] `1:26:28`
 
 ## Verwant
-[[Career]], [[Suicide]], [[Negativity bias]], [[Expressive writing]], [[Purpose]], [[Socialization]], [[Integrity]], [[Suffering]], [[Sensory imagination]], [[Ubuntu]], [[One degree turns]], [[Trauma]], [[Nature]], [[True nature]], [[Amygdala]]
+[[Nature]], [[Forgiveness]], [[Sensory imagination]], [[Hemispheric lateralization]], [[Resilience]], [[Fear]], [[Flow]], [[Relationships]], [[One degree turns]], [[Suicide]], [[True nature]], [[Creativity]], [[Suffering]], [[Career]], [[Near-death experience]]

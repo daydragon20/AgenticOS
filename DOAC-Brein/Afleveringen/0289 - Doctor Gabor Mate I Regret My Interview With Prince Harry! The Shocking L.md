@@ -18,7 +18,7 @@ concepten:
   - "[[Psychoneuroimmunology]]"
   - "[[Autoimmune disease]]"
   - "[[Gut feeling]]"
-  - "[[Triggers]]"
+  - "[[Trigger]]"
   - "[[Trauma response]]"
   - "[[Mindfulness]]"
   - "[[Breathing]]"
@@ -45,7 +45,7 @@ Maté betoogt dat trauma niet draait om gruwelijke gebeurtenissen maar om het ve
 ## Inzichten
 - Maté gaf zelf toe dat hij adviezen uit zijn boek niet opvolgde; zijn stress en kritiek op zichzelf maakten zijn huwelijk gespannen. Zijn vrouw Rae dwong hem de kloof tussen publiek en privé te dichten. `06:46` — [[Stress]], [[Self-compassion]]
 - Succes is een tweede manier om wakker te worden: de tegenvaller dat bereikte doelen innerlijk niets oplossen. Hoe meer Maté met zijn bestseller bezig was en buiten zichzelf zocht, hoe ellendiger hij zich van binnen voelde. `08:52` — [[Workaholism]], [[Inner peace]]
-- Een onderliggende pijn (niet gezien worden) is bij Maté een oude wond uit zijn babytijd, toen hij als Joods kind in Boedapest letterlijk onzichtbaar was en bijna stierf. Als dit wordt herkend, hoeft een hedendaagse kritiek niet meer zo te raken. `13:35` — [[Trauma]], [[Triggers]]
+- Een onderliggende pijn (niet gezien worden) is bij Maté een oude wond uit zijn babytijd, toen hij als Joods kind in Boedapest letterlijk onzichtbaar was en bijna stierf. Als dit wordt herkend, hoeft een hedendaagse kritiek niet meer zo te raken. `13:35` — [[Trauma]], [[Trigger]]
 - Prins Harry was volgens Maté een getraumatiseerd kind, ook al groeide hij op in rijkdom: trauma is het gemis aan gezien, gehoord en vastgehouden worden, niet de aanwezigheid van armoede. De manier waarop hij op 12-jarige leeftijd over de dood van zijn moeder werd verteld (een tik op de knie) illustreert dit. `14:39` — [[Trauma]], [[Childhood development]]
 - Aanraking is biologisch essentieel voor zoogdieren: rattenmoeders die hun jongen likken geven hen betere hersenen als volwassenen, prematuren die dagelijks 10 minuten over hun rug worden gestreeld ontwikkelen hun brein beter, en olifanten strelen een pasgeboren kalf met hun slurf. `16:11` — [[Childhood development]], [[Attachment]]
 - Trauma betekent niet dat je een gruwelijke gebeurtenis nodig hebt; een gevoelig kind raakt gewond als ouders te gestrest en emotioneel onbereikbaar zijn om het te zien. `19:47` — [[Trauma]], [[Attachment]]
@@ -76,10 +76,10 @@ Maté betoogt dat trauma niet draait om gruwelijke gebeurtenissen maar om het ve
 - In Canada is 50% van de vrouwen in de gevangenis inheems terwijl zij 6% van de bevolking vormen; Maté ziet dit als bewijs dat een samenleving de meest getraumatiseerden straft voor hun uitgespeelde trauma's. `01:02:20` — [[Trauma]]
 - Het begrip 'recovery' betekent iets terugvinden; mensen vinden hun ware zelf, dat nooit verdween. Niemand is beschadigd of kapot, en praten over trauma maakt mensen sterker, niet zwakker. `01:05:28` — [[Healing]], [[Trauma]]
 - Trauma is geen excuus: het inzicht dat je eisen aan je partner een trauma-reactie zijn, geeft je macht om ze los te laten omdat je geen hulpeloze baby meer bent. `01:06:30` — [[Trauma response]], [[Healing]]
-- Gezonde boosheid is in het moment en verdwijnt zodra hij zijn werk deed (grensverdediging, zoals een moederbeer). Een woedeaanval (red mist) groeit door zichzelf, rekruteert steeds meer hersencircuits, vergelijkbaar met een epileptische aanval, en komt voort uit onverwerkte lading zoals nooit gevalideerd zijn. `01:07:32` — [[Healthy anger]], [[Triggers]]
+- Gezonde boosheid is in het moment en verdwijnt zodra hij zijn werk deed (grensverdediging, zoals een moederbeer). Een woedeaanval (red mist) groeit door zichzelf, rekruteert steeds meer hersencircuits, vergelijkbaar met een epileptische aanval, en komt voort uit onverwerkte lading zoals nooit gevalideerd zijn. `01:07:32` — [[Healthy anger]], [[Trigger]]
 - Na een woede-uitbarsting verdubbelt het risico op een hartaanval of beroerte gedurende de volgende 2 uur volgens studies, omdat bloeddruk stijgt, bloedvaten vernauwen en stollingsfactoren toenemen. `01:10:35` — [[Healthy anger]], [[Stress]]
-- Een trigger werkt alleen als er 'explosief materiaal' aanwezig is: de vriend die getriggerd werd door tegenspraak droeg het gevoel dat hij dom was gevonden als kind. Mensen zien de trigger van buitenaf maar de lading zit al binnen. `01:11:07` — [[Triggers]], [[Trauma response]]
-- Maté reageert alleen op 'niet gezien worden', niet op beledigingen over zijn intelligentie. Het antwoord is zelf jezelf zien: als je jezelf volledig ziet, maakt het niet uit of anderen je zien of verdraaien. `01:14:16` — [[Self-compassion]], [[Triggers]]
+- Een trigger werkt alleen als er 'explosief materiaal' aanwezig is: de vriend die getriggerd werd door tegenspraak droeg het gevoel dat hij dom was gevonden als kind. Mensen zien de trigger van buitenaf maar de lading zit al binnen. `01:11:07` — [[Trigger]], [[Trauma response]]
+- Maté reageert alleen op 'niet gezien worden', niet op beledigingen over zijn intelligentie. Het antwoord is zelf jezelf zien: als je jezelf volledig ziet, maakt het niet uit of anderen je zien of verdraaien. `01:14:16` — [[Self-compassion]], [[Trigger]]
 - Meditatie is leren zonder oordeel waarnemen wat er in je gebeurt; het herstelt de executieve functie die uitvalt bij emotionele overname, zeker bij mensen met veel jeugdtrauma. `01:16:20` — [[Mindfulness]]
 - Je hoeft sociale media niet te verlaten maar wel je gehechtheid eraan: gebruiken zonder dat het jou gebruikt, zoals niet de reacties lezen. `01:17:21` — [[Mindfulness]], [[Self-compassion]]
 - Maté beschouwt de huidige stressvolle cultuur als 'normaal' maar niet als ok: de gevolgen zijn serieus (stijgende psychische klachten, auto-immuunziekten, meer conflict, verdeeldheid en intolerantie). `01:22:01` — [[Stress]]
@@ -226,7 +226,7 @@ Maté betoogt dat trauma niet draait om gruwelijke gebeurtenissen maar om het ve
 - The Top Five Regrets of the Dying - Bronnie Ware
 
 ## Concepten
-[[Trauma]], [[Attachment]], [[Authenticity]], [[People pleasing]], [[Healthy anger]], [[Emotional repression]], [[Psychoneuroimmunology]], [[Autoimmune disease]], [[Gut feeling]], [[Triggers]], [[Trauma response]], [[Mindfulness]], [[Breathing]], [[Vulnerability]], [[Inner peace]], [[Workaholism]], [[Stress]], [[Childhood development]], [[Gender dynamics]], [[Intimacy]], [[Self-compassion]], [[Healing]]
+[[Trauma]], [[Attachment]], [[Authenticity]], [[People pleasing]], [[Healthy anger]], [[Emotional repression]], [[Psychoneuroimmunology]], [[Autoimmune disease]], [[Gut feeling]], [[Trigger]], [[Trauma response]], [[Mindfulness]], [[Breathing]], [[Vulnerability]], [[Inner peace]], [[Workaholism]], [[Stress]], [[Childhood development]], [[Gender dynamics]], [[Intimacy]], [[Self-compassion]], [[Healing]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Sociale media beperken als suiker]] *(10 afl.)*

@@ -16,4 +16,4 @@ afleveringen: 1
 - Als je een emotie niet opnieuw voedt met gedachten, trekt de lus door lichaam en brein in minder dan 90 seconden; langer boos blijven komt doordat je de gedachten herhaalt. ⚠️ — [[0526 - No.1 Brain Scientist Your Brain Is Lying To You! Here's How I Discovered]] `1:12:14`
 
 ## Verwant
-[[Hippocampus]], [[Ruminatie]], [[Stress]], [[Beweging & sport]], [[Whole brain living]], [[Speelsheid]], [[Four characters]], [[Mindfulness]], [[Left brain]], [[Trauma]], [[Amygdala]], [[Neuroplasticity]], [[Hemorragische beroerte]], [[Gedachten-emotie-lichaam loop]], [[Right brain]]
+[[Left brain]], [[Emotional regulation]], [[Voeding]], [[Gedachten-emotie-lichaam loop]], [[Beweging & sport]], [[Speelsheid]], [[Right brain]], [[Hydratie]], [[Mindfulness]], [[Neuroplasticity]], [[Self-soothing]], [[Four characters]], [[Meditation]], [[Verslaving]], [[Gratitude]]

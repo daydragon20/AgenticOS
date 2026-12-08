@@ -24,4 +24,4 @@ afleveringen: 1
 - Passie is geen enkele verstopte paaseitje; je ontdekt interesses door te proberen. In het Amerikaanse leger veranderde 90% van de cadetten van carrièrevoorkeur na een beetje proeven van verschillende paden (talent-based branching), wat de retentie verbeterde. — [[0381 - David Epstein 10,000 Hours Is A Lie! The Morning Habit That’s Secretly Ru]] `1:15:57`
 
 ## Verwant
-[[Zeigarnik effect]], [[Generation effect]], [[Constraints]], [[Match quality]], [[Task switching]], [[Grit]], [[Geluk]], [[Career development]], [[Transfer]], [[Openness to experience]], [[Prioritization]], [[Desirable difficulties]], [[Forecasting]], [[Product-market fit]], [[ADHD]]
+[[Desirable difficulties]], [[Relative age effect]], [[Trainability]], [[Hiring]], [[Deliberate practice]], [[Planning fallacy]], [[Automation]], [[Flow]], [[Psychological safety]], [[Constraints]], [[Lifelong learning]], [[ADHD]], [[Match quality]], [[Interleaving]], [[Creativity]]

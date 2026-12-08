@@ -15,4 +15,4 @@ afleveringen: 1
 - De cortex is een 'one-trick pony' met uitwisselbare onderdelen: bij blinden wordt de visuele cortex overgenomen door andere functies, bij doven de auditieve cortex. — [[0574 - Stanford Neuroscientist What Forgetting Your Dreams Says About Your Brain]] `21:20`
 
 ## Verwant
-[[REM sleep]], [[Sensory substitution]], [[Motivation]], [[Fluid intelligence]], [[Social connection]], [[Cognitive reserve]], [[In-group and out-group]], [[Synesthesia]], [[Dreaming]], [[Effort heuristic]], [[Echo chamber]], [[Neuroplasticity]], [[Crystallized intelligence]], [[Social media]], [[Hyperphantasia]]
+[[Motivation]], [[Internal model]], [[Echo chamber]], [[Cognitive dissonance]], [[Synesthesia]], [[Fluid intelligence]], [[Ulysses contract]], [[Effort heuristic]], [[Critical thinking]], [[Creativity]], [[Social connection]], [[Exercise]], [[Dehumanization]], [[Neuroplasticity]], [[Artificial intelligence]]

@@ -14,4 +14,4 @@ afleveringen: 1
 - Vanaf ongeveer zes medewerkers heb je systemen nodig; haar bedrijf draaide als een Zwitsers uurwerk, wat snelle groei tegen grotere concurrenten mogelijk maakte. — [[0204 - Barbara Corcoran Turning $1,000 to $1 Billion!]] `24:25`
 
 ## Verwant
-[[Underdog advantage]], [[Career]], [[Motivation]], [[Firing]], [[Publicity]], [[Imposter syndrome]], [[Praise]], [[Emotional intelligence]], [[Work-life balance]], [[Gender bias]], [[Self-talk]], [[Individualized management]], [[Dyslexia]], [[Team building]], [[Competitive advantage]]
+[[Motivation]], [[Resilience]], [[Negativity]], [[Praise]], [[Hiring]], [[Investing in founders]], [[Ambition]], [[Underdog advantage]], [[Marketing]], [[Work-life balance]], [[Firing]], [[Emotional intelligence]], [[Incumbent disruption]], [[Team building]], [[Career]]

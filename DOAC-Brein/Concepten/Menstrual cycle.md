@@ -87,4 +87,4 @@ afleveringen: 9
 - **Warmte-acclimatisatie voor vrouwen**: Hoge hormoonfase: 9 dagen achter elkaar sauna, geen primer nodig → Lage hormoonfase: 5 minuten erin, eruit, weer erin; 9 dagen achter elkaar → Mannen kunnen 7 dagen achter elkaar — [[0426 - The Exercise & Nutrition Scientist The Truth About Exercising On Your Per]] `08:51`
 
 ## Verwant
-[[Insulin resistance]], [[Cortisol]], [[Menopause]], [[Estrogen]], [[Sleep]], [[Intermittent fasting]], [[Progesterone]], [[Vitamin D]], [[Perimenopause]], [[Circadian rhythm]], [[Bone density]], [[PCOS]], [[Muscle mass]], [[Endocrine disruptors]], [[Hormone replacement therapy]]
+[[Insulin resistance]], [[Cortisol]], [[Estrogen]], [[Menopause]], [[Sleep]], [[Intermittent fasting]], [[Perimenopause]], [[Progesterone]], [[Vitamin D]], [[Circadian rhythm]], [[Bone density]], [[PCOS]], [[Ketone]], [[Hormone replacement therapy]], [[Resistance training]]

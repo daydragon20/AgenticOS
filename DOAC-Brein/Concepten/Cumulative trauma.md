@@ -14,4 +14,4 @@ afleveringen: 1
 - Zijn woede in het laatste gesprek met zijn vader was gerechtvaardigd en hij heeft er geen spijt van; het was het resultaat van jaren teleurstelling, niet van één moment. — [[0080 - Professor Green - How To Overcome Life’s Hardest Challenges & Find A Purp]] `47:46`
 
 ## Verwant
-[[Relationship patterns]], [[Motivation]], [[Conflict]], [[Purpose]], [[Gut-brain axis]], [[Authenticity]], [[Hedonic adaptation]], [[Self-diagnosis]], [[Catastrophizing]], [[Wellness culture]], [[Gut microbiome]], [[Guilt]], [[Sleep]], [[Reframing]], [[Mentorship]]
+[[Relationship patterns]], [[Learning]], [[Gut health]], [[Conflict]], [[Boundaries]], [[Opportunity]], [[Medication]], [[Parenting]], [[Gut-brain axis]], [[Privilege]], [[Breakup]], [[Leadership]], [[Authenticity]], [[Curiosity]], [[Alcohol]]

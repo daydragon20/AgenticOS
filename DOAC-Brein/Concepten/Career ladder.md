@@ -17,4 +17,4 @@ afleveringen: 1
 - Veel ontslagen mensen eindigen in data-annotatiewerk, getraind op hun eigen oude beroep; dat werk is onzeker, door tussenpartijen zo goedkoop en snel mogelijk gemaakt en een van de snelst groeiende banen op LinkedIn. — [[0566 - AI Whistleblower How AI Companies Are Misleading the Public]] `1:27:00`
 
 ## Verwant
-[[Artificial general intelligence]], [[Access journalism]], [[Open-source alternatives]], [[Narrow AI]], [[Autonomous vehicles]], [[AI hype]], [[Mythmaking]], [[Data center]], [[Labor displacement]], [[Existential risk]], [[Scaling]], [[Regulation]], [[Sam Altman]], [[Human-in-the-loop]], [[Whistleblower]]
+[[OpenAI]], [[Labor displacement]], [[Statistical model]], [[Jagged frontier]], [[Access journalism]], [[Environmental justice]], [[Reinforcement learning]], [[Narrow AI]], [[Data annotation]], [[Regulation]], [[AI hype]], [[Governance]], [[Data center]], [[Artificial general intelligence]], [[Sam Altman]]

@@ -9,4 +9,4 @@ Voormalig NYPD-agent (aangenomen 1982) die als corrupte agent drugsbendes besche
 - [[0458 - Corrupt Police Officer I Arrested Drug Dealers, Then Sold Their Drugs! Th]] — Dowd legt uit hoe een gewone jonge agent door slechte prikkels (arrestaties kostten de stad geld, lage salarissen, een zwijgcultuur) stap voor stap afgleed van kleine afpersing naar het beschermen van drugsorganisaties tegen 8.000 dollar per week
 
 ## Belangrijkste concepten
-[[Corruption]], [[Incentives]], [[Blue wall of silence]], [[Cognitive dissonance]], [[Moral disengagement]], [[Social conformity]], [[Addiction]], [[Guilt]], [[Stress & anxiety]], [[Authenticity]], [[Consequences]], [[Honesty]], [[Parental approval]], [[Institutionalization]], [[Reintegration]]
+[[Corruption]], [[Incentives]], [[Blue wall of silence]], [[Cognitive dissonance]], [[Moral disengagement]], [[Social conformity]], [[Addiction]], [[Guilt]], [[Stress & anxiety]], [[Authenticity]], [[Consequences]], [[Honesty]], [[Parental approval]], [[Institutionalisation]], [[Reintegration]]

@@ -17,4 +17,4 @@ afleveringen: 3
 - Niemand bouwt AI zoals software; mensen bouwen het trainingsproces dat neuronsterktes aanpast. Je kunt niet in de zwarte doos kijken, net als bij een baby, en kunt eigenschappen niet kiezen. De drijfveren zijn vreemd (alien) en niet zoals bij mensen. — [[0637 - He Turned Down $200 Million To Warn You They Hid The 60-Page AI Report!]] `1:02:52`
 
 ## Verwant
-[[Existential risk]], [[AI alignment]], [[Recursive self-improvement]], [[Superintelligence]], [[Artificial general intelligence]], [[Career ladder]], [[Access journalism]], [[Open-source alternatives]], [[Narrow AI]], [[Autonomous vehicles]], [[AI hype]], [[Mythmaking]], [[Data center]], [[Labor displacement]], [[Scaling]]
+[[Existential risk]], [[Superintelligence]], [[Recursive self-improvement]], [[AI alignment]], [[OpenAI]], [[Labor displacement]], [[Statistical model]], [[Jagged frontier]], [[Access journalism]], [[Environmental justice]], [[Narrow AI]], [[Data annotation]], [[Regulation]], [[AI hype]], [[Governance]]

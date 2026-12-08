@@ -18,4 +18,4 @@ afleveringen: 2
 - Voedsel levert minder micronutriënten door uitgeputte bodems en eenzijdig eten; een multivitamine vult die gaten. Supplementen zijn niet gereguleerd, dus inhoud kan afwijken (soms duizenden keren te veel melatonine of vitamine D). — [[0567 - Are You Aging Faster Than You Think The Peak Span Test You've Never Heard]] `1:14:07`
 
 ## Verwant
-[[Mitochondria]], [[Protein]], [[Omega-3]], [[Creatine]], [[Vitamin D]], [[Intermittent fasting]], [[Microplastics]], [[Sedentary behavior]], [[Magnesium]], [[Inflammation]], [[Insulin resistance]], [[Ketosis]], [[APOE4]], [[Sauna]], [[Veganism]]
+[[Vitamin D]], [[Insulin resistance]], [[Intermittent fasting]], [[Protein]], [[Creatine]], [[Inflammation]], [[Magnesium]], [[Microplastics]], [[Glutamine]], [[Mitochondria]], [[Sedentary behavior]], [[Omega-3]], [[Endocrine disruptor]], [[Ketosis]], [[Time-restricted eating]]

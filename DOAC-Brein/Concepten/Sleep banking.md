@@ -20,4 +20,4 @@ afleveringen: 1
 - **Slaap sparen**: Verleng in de week voor de belasting de tijd in bed naar 10 uur → Slaap ongeveer 8,5 tot 9 uur → Ga daarna de periode van slaaptekort in — [[0529 - No.1 Sleep Expert Magnesium Isn’t Helping You Sleep! This Sleep Habit Inc]] `16:07`
 
 ## Verwant
-[[REM sleep]], [[Melatonin]], [[Sleep debt]], [[Conflict]], [[PTSD]], [[Image rehearsal therapy]], [[DORA]], [[Fasting]], [[Suprachiasmatic nucleus]], [[Leptin and ghrelin]], [[Sleep regularity]], [[Deep sleep]], [[QQRT]], [[Insomnia]], [[Sleep efficiency]]
+[[Orexin]], [[Deep sleep]], [[PTSD]], [[Conditioned arousal]], [[Ashwagandha]], [[Conflict]], [[Melatonin]], [[Cortisol]], [[Dreams]], [[QQRT]], [[Sleep efficiency]], [[Fasting]], [[Image rehearsal therapy]], [[Magnesium]], [[REM sleep]]

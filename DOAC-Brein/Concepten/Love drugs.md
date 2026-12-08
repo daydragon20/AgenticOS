@@ -14,4 +14,4 @@ afleveringen: 1
 - SSRI's verlagen emotie, libido en gevoelens van liefde; Machin waarschuwt voor misbruik (zoals het onderdrukken van homoseksualiteit) en wil nu het ethische gesprek over liefdesdrugs en AI. ⚠️ — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `01:36:56`
 
 ## Verwant
-[[Parenting]], [[Father figure]], [[Attraction]], [[Infidelity]], [[Jealousy]], [[Transition to parenthood]], [[Menopause]], [[Attachment style]], [[Scaffolding]], [[Prolactin]], [[Mentalizing]], [[Ick]], [[Polyamory]], [[Social connection]], [[Divorce]]
+[[Individualism]], [[Attachment]], [[Emotional regulation]], [[Fatherhood]], [[Marriage]], [[Baby massage]], [[Executive function]], [[Paradox of choice]], [[Relationships]], [[Major histocompatibility complex]], [[Divorce]], [[ADHD]], [[Dopamine]], [[Paternal bonding]], [[Effort justification]]

@@ -24,4 +24,4 @@ afleveringen: 2
 - Twee tegenstrijdige aannames zijn gevaarlijk: dat het huwelijk de ander zal veranderen, en dat het huwelijk niets zal veranderen. Het enige wat helpt is erover blijven praten, zonder oordeel, en benoemen wanneer iets verandert. — [[0554 - World No.1 Divorce Lawyer This Is A Sign You’ll Divorce In 10 Years!]] `1:53:00`
 
 ## Verwant
-[[Vulnerability]], [[Social media]], [[Menopause]], [[Rumination]], [[Flexibility]], [[Loneliness]], [[Vitality]], [[Gender roles]], [[Repetition compulsion]], [[Defense mechanism]], [[Heartbreak]], [[Satisficer vs maximizer]], [[Dating apps]], [[Marriage age]], [[Self-worth]]
+[[Vulnerability]], [[Social media]], [[Regret]], [[Paradox of choice]], [[Repetition compulsion]], [[Loneliness]], [[Gender roles]], [[Emotional generosity]], [[Flexibility]], [[Dreams]], [[Vitality]], [[Equality in relationships]], [[Heartbreak]], [[Self-compassion]], [[Stages of change]]

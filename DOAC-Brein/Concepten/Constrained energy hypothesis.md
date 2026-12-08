@@ -16,4 +16,4 @@ afleveringen: 1
 - Afvallen is ongeveer 80% voeding en 20% beweging. Door de 'constrained energy hypothesis' (Pontzer) compenseert het lichaam extra beweging; en een donut van 300 kcal eet je in 5 seconden, terwijl je gemiddeld 100-150 kcal per mijl verbrandt, dus je kunt een slecht dieet niet wegtrainen. — [[0384 - The Muscle Building Expert “Creatine Loading Is a Waste Of Time!”, They’r]] `1:07:06`
 
 ## Verwant
-[[Periodization]], [[Habit]], [[Needs analysis]], [[Creatine]], [[Motivation]], [[Dominance hierarchy]], [[Self-awareness]], [[Eating disorders]], [[Calories in calories out]], [[Anabolic steroids]], [[Muscle memory]], [[Weight loss]], [[Self-concept]], [[Cognitive function]], [[Potentiation]]
+[[Cognitive function]], [[Motivation]], [[Hypertrophy]], [[Anabolic steroids]], [[Needs analysis]], [[Muscle dysmorphia]], [[Longevity]], [[Progress]], [[Muscle protein synthesis]], [[Weight maintenance]], [[Recovery]], [[Supplements]], [[Diet fatigue]], [[Habit]], [[Eating disorder]]

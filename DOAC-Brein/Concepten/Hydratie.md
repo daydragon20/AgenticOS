@@ -16,4 +16,4 @@ afleveringen: 1
 - Hersengezondheid hangt volgens Taylor honderd procent af van de gezondheid van de hersencellen, daarom benadert ze het brein op celniveau. — [[0526 - No.1 Brain Scientist Your Brain Is Lying To You! Here's How I Discovered]] `17:46`
 
 ## Verwant
-[[Hippocampus]], [[Ruminatie]], [[Stress]], [[Beweging & sport]], [[Whole brain living]], [[Speelsheid]], [[Four characters]], [[Emotie]], [[Mindfulness]], [[Left brain]], [[Trauma]], [[Amygdala]], [[Neuroplasticity]], [[Hemorragische beroerte]], [[Gedachten-emotie-lichaam loop]]
+[[Left brain]], [[Emotional regulation]], [[Voeding]], [[Gedachten-emotie-lichaam loop]], [[Beweging & sport]], [[Speelsheid]], [[Right brain]], [[Mindfulness]], [[Neuroplasticity]], [[Self-soothing]], [[Four characters]], [[Meditation]], [[Emotie]], [[Verslaving]], [[Gratitude]]

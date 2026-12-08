@@ -15,4 +15,4 @@ afleveringen: 1
 - Een expert in jongleren heeft minder hersenactiviteit dan een beginner; het brein brandt geoefende dingen dieper in de circuits zodat het minder energie hoeft te kosten. Bij beginners is de activiteit overal groot. — [[0574 - Stanford Neuroscientist What Forgetting Your Dreams Says About Your Brain]] `18:47`
 
 ## Verwant
-[[REM sleep]], [[Sensory substitution]], [[Motivation]], [[Fluid intelligence]], [[Cortex]], [[Social connection]], [[Cognitive reserve]], [[In-group and out-group]], [[Synesthesia]], [[Dreaming]], [[Effort heuristic]], [[Echo chamber]], [[Neuroplasticity]], [[Crystallized intelligence]], [[Social media]]
+[[Motivation]], [[Echo chamber]], [[Cognitive dissonance]], [[Synesthesia]], [[Fluid intelligence]], [[Ulysses contract]], [[Effort heuristic]], [[Critical thinking]], [[Creativity]], [[Social connection]], [[Exercise]], [[Dehumanization]], [[Neuroplasticity]], [[Artificial intelligence]], [[Hyperphantasia]]

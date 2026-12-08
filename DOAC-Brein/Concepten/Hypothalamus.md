@@ -23,4 +23,4 @@ afleveringen: 1
 - **Eiwit voor en na training voor vrouwen**: Voor kracht: 15 g eiwit; voor cardio plus kracht: 15 g eiwit met 30 g koolhydraten → Na training: ongeveer 35 g eiwit binnen 45 minuten (vruchtbare leeftijd) → Na hoogintensieve training na ovulatie extra koolhydraten voor en na → Minimaal 15 kcal/kg vetvrije massa voor mannen; 30 kcal/kg voor vrouwen als basis — [[0426 - The Exercise & Nutrition Scientist The Truth About Exercising On Your Per]] `37:04`
 
 ## Verwant
-[[Omega-3]], [[Menopause]], [[Sauna]], [[Creatine]], [[Hormone therapy]], [[PCOS]], [[Q angle]], [[Insulin resistance]], [[GLP-1]], [[Iron]], [[Fasting]], [[Endometriosis]], [[Jet lag]], [[Vitamin D]], [[Sex differences]]
+[[Perimenopause]], [[Bone health]], [[Jet lag]], [[Hormone therapy]], [[Endometriosis]], [[ACL injury]], [[Vitamin D]], [[Iron]], [[Cortisol]], [[Protein]], [[Omega-3]], [[Creatine]], [[Cold plunge]], [[Sex differences]], [[Fasting]]

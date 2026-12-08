@@ -24,4 +24,4 @@ afleveringen: 1
 - **Positiviteit uit negativiteit halen**: Erken de negativiteit in plaats van haar af te weren of ervoor weg te rennen → Duik erin en werk door, het kost tijd → Zoek het kleinste positieve zaadje en pak het → Bank dat en laat het groeien tot je het volgende vindt → Herhaal; trek je zo nodig terug tot je het licht ziet — [[0075 - Ant Middleton Opens Up About His Personal Demons, Being Cancelled & His S]] `1:10:10`
 
 ## Verwant
-[[Courage]], [[Meaning]], [[Leadership]], [[PTSD]], [[Change]], [[Purpose]], [[Work-life balance]], [[Failure]], [[Comfort zone]], [[Authenticity]], [[Self-honesty]], [[Cancel culture]], [[Trauma]], [[Adrenaline and peace]], [[Ego]]
+[[Change]], [[Resilience]], [[Negativity]], [[PTSD]], [[Personal responsibility]], [[Courage]], [[Work-life balance]], [[Demons]], [[Adrenaline and peace]], [[Masculinity]], [[Spirituality]], [[Mental health]], [[Self-honesty]], [[Trauma]], [[Comfort zone]]

@@ -29,4 +29,4 @@ afleveringen: 5
 - Als de overheid echt iets levert, zoals zorg voor iedereen, herstelt dat het vertrouwen in de democratie; zonder resultaat verliezen mensen het geloof in alles en gaan ze naar de 'sterke man'. — [[0634 - Senator Bernie Sanders Iran Wasn't Trump's Idea. Someone Else Pushed Him]] `15:01`
 
 ## Verwant
-[[Artificial intelligence]], [[Leadership]], [[Democracy]], [[Regulation]], [[Campaign finance]], [[Wealth tax]], [[Unemployment]], [[Midterm elections]], [[Universal basic income]], [[Inequality]], [[Strait of Hormuz]], [[Income inequality]], [[Lobbying]], [[Healthcare]], [[Glass box vs black box]]
+[[Artificial intelligence]], [[Democracy]], [[Leadership]], [[Regulation]], [[Campaign finance]], [[Wealth tax]], [[Universal basic income]], [[Midterm elections]], [[Strait of Hormuz]], [[Unemployment]], [[Inequality]], [[Lobbying]], [[Income inequality]], [[Healthcare]], [[Homelessness]]

@@ -19,4 +19,4 @@ afleveringen: 1
 - Chronische psychische stoornissen zijn metabole stoornissen die de hersenen aantasten; de gelijktijdige stijging van obesitas, overgewicht en diabetes past daarbij. Ook slanke mensen kunnen metabole problemen hebben, en soms begint de psychische ziekte eerst omdat het een uiting is van metabole disfunctie in de hersenen. — [[0319 - Harvard Psychiatrist THIS Food Is Causing The Mental Health Crisis! - Chr]] `25:22`
 
 ## Verwant
-[[Inflammation]], [[Insulin resistance]], [[Epilepsy]], [[Metabolic health]], [[Bipolar disorder]], [[Antidepressants]], [[Fasting]], [[Fight or flight]], [[Mitochondria]], [[Trauma]], [[Oxidative stress]], [[ADHD]], [[Anxiety]], [[Autism]], [[Epigenetics]]
+[[Fight or flight]], [[Ketone bodies]], [[Metabolic health]], [[ADHD]], [[Mitochondria]], [[Cortisol]], [[Obesity]], [[Metabolic syndrome]], [[Oxidative stress]], [[Inflammation]], [[Anxiety]], [[Autism]], [[Fasting]], [[Epigenetics]], [[Epilepsy]]

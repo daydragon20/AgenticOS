@@ -124,4 +124,4 @@ afleveringen: 29
 - **Klantenproces voor het werven van personeel**: Applicatie-leadgen (sollicitatietekst) → Nurture (snel plannen, case studies, VSL van 13 minuten) → Interview als verkoop (interviewscript en role play) → Onboarding (30-60-90 plan) → Retentie en groei (loopbaanpad, vraag 'wat zou je hier voor altijd houden') — [[0599 - Why Are You Still Letting Fear Control Your Future]] `1:34:24`
 
 ## Verwant
-[[Resilience]], [[Leadership]], [[Entrepreneurship]], [[Parenting]], [[Mental health]], [[Authenticity]], [[Happiness]], [[Product-market fit]], [[Work-life balance]], [[Hiring]], [[Communication]], [[Anxiety]], [[Trauma]], [[Storytelling]], [[Grief]]
+[[Resilience]], [[Leadership]], [[Entrepreneurship]], [[Mental health]], [[Parenting]], [[Happiness]], [[Authenticity]], [[Hiring]], [[Relationships]], [[Work-life balance]], [[Product-market fit]], [[Communication]], [[Anxiety]], [[Career]], [[Trauma]]

@@ -49,4 +49,4 @@ afleveringen: 8
 - Cognitieve vermogens (aandachtsspanne) zijn niet constant en verschillen per tijd van de dag; de wereld is gebouwd rond AM-mensen, dus plan belangrijke meetings op je beste tijd waar mogelijk. Yousef en Steven vinden hun prestaties bij een 7-uurs meeting of een ochtendpodcast slecht. — [[0624 - Neuroscientist Dr Sahar Yousef How to Break Phone Addiction and Focus]] `1:44:31`
 
 ## Verwant
-[[Circadian rhythm]], [[Sleep]], [[Melatonin]], [[Alcohol]], [[REM sleep]], [[Sleep hygiene]], [[Caffeine]], [[Sleep apnea]], [[Sleep debt]], [[Cognitive behavioral therapy for insomnia]], [[Insulin resistance]], [[Blue light]], [[Deep sleep]], [[Insomnia]], [[Glymphatic system]]
+[[Circadian rhythm]], [[Sleep]], [[Melatonin]], [[Alcohol]], [[Sleep hygiene]], [[REM sleep]], [[Caffeine]], [[Sleep apnea]], [[Sleep debt]], [[Deep sleep]], [[Insomnia]], [[Sleep deprivation]], [[Insulin resistance]], [[Cognitive behavioral therapy for insomnia]], [[Glymphatic system]]

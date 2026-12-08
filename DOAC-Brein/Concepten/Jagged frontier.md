@@ -14,4 +14,4 @@ afleveringen: 1
 - AI-modellen zijn niet algemeen intelligent zoals mensen: ze leren niet vanzelf nieuwe taken en moeten per locatie of taak opnieuw trainen; mensen leren zelf en verspreiden hun fouten niet allemaal tegelijk. ⚠️ — [[0566 - AI Whistleblower How AI Companies Are Misleading the Public]] `1:11:31`
 
 ## Verwant
-[[Artificial general intelligence]], [[Career ladder]], [[Access journalism]], [[Open-source alternatives]], [[Narrow AI]], [[Autonomous vehicles]], [[AI hype]], [[Mythmaking]], [[Data center]], [[Labor displacement]], [[Existential risk]], [[Scaling]], [[Regulation]], [[Sam Altman]], [[Human-in-the-loop]]
+[[OpenAI]], [[Labor displacement]], [[Statistical model]], [[Access journalism]], [[Environmental justice]], [[Reinforcement learning]], [[Narrow AI]], [[Data annotation]], [[Regulation]], [[AI hype]], [[Governance]], [[Data center]], [[Artificial general intelligence]], [[Sam Altman]], [[Existential risk]]

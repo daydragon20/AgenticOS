@@ -21,4 +21,4 @@ afleveringen: 2
 - De anticonceptiepil is volgens Szal te vaak voorgeschreven zonder volledige informed consent: ze noemt een twee- tot drievoudige stijging van ontsteking, meer auto-immuunrisico (vooral Crohn), minder flexibele hormoonregeling, lagere vrije testosteron en 'tot 20% kleinere clitoris'. ⚠️ — [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]] `1:16:21`
 
 ## Verwant
-[[Stress]], [[Menopause]], [[Insulin resistance]], [[Estrogen]], [[Alcohol]], [[Sleep]], [[Embryo banking]], [[Egg quality]], [[Ovarian reserve]], [[Sperm health]], [[Miscarriage]], [[Loneliness]], [[Inflammation]], [[Hypothalamic dysfunction]], [[PCOS]]
+[[Relationships]], [[Menopause]], [[Estrogen]], [[Endocrine disruptor]], [[Insulin resistance]], [[Sleep]], [[Stress]], [[Alcohol]], [[IVF]], [[Hypothalamic dysfunction]], [[Regret]], [[Sperm health]], [[Smoking]], [[Miscarriage]], [[Progesterone]]

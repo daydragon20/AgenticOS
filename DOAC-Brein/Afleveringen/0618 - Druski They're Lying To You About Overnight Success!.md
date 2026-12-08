@@ -19,7 +19,7 @@ concepten:
   - "[[Avoidant attachment]]"
   - "[[Fame]]"
   - "[[Greatness]]"
-  - "[[Fulfillment]]"
+  - "[[Fulfilment]]"
   - "[[Relationships]]"
   - "[[Small steps]]"
   - "[[Investing in yourself]]"
@@ -59,9 +59,9 @@ Druski vertelt hoe een moeilijke jeugd met een strenge, fysiek harde vader en ee
 - De meeste mensen willen grootsheid zeggen maar verschijnen niet dag na dag; wie dat wel doet, zit in een eigen baan. `55:34` — [[Consistency]], [[Greatness]]
 - Grootsheid heeft geen vaste geld- of tourwaarde; het is hoe ver je de lat legt en bijdraagt aan het gesprek over legendes. `57:39` — [[Greatness]]
 - Het duurde jaren van niets zien voordat inkomen kwam; mensen onderschatten de eenzame jaren achter succes. `59:42` — [[Consistency]]
-- Bij streven naar grootsheid vier je nauwelijks wat je bereikt; direct na een prijs vloog hij door naar de volgende opname. `1:00:12` — [[Greatness]], [[Fulfillment]]
+- Bij streven naar grootsheid vier je nauwelijks wat je bereikt; direct na een prijs vloog hij door naar de volgende opname. `1:00:12` — [[Greatness]], [[Fulfilment]]
 - Zijn ouders vroegen altijd om beter en andere wegen naar een antwoord, waardoor hij nooit in één medium stopt maar live, sketch, film, tv en reclame doet. `1:02:17` — [[Greatness]]
-- Tevredenheid en streven botsen: wie grootsheid najaagt zegt nooit dat de honger gestopt is; hij is blij maar niet voldaan. `1:07:00` — [[Fulfillment]]
+- Tevredenheid en streven botsen: wie grootsheid najaagt zegt nooit dat de honger gestopt is; hij is blij maar niet voldaan. `1:07:00` — [[Fulfilment]]
 - Het keerpunt was Drake die hem in de video Laugh Now Cry Later zette: daarna namen merken hem serieus en werden deals transactioneel in plaats van gratis kleding. `1:08:31` — [[Relationships]], [[Fame]]
 - In de industrie draait het om relaties: merken willen weten hoe je bent als persoon buiten je celebrity-persona voordat ze je hun merk toevertrouwen. `1:11:08` — [[Relationships]]
 - Zijn kader voor grenzen in humor: nooit omlaag trappen, altijd uit een goedhartige plek, en niet politiek zijn; hij laat zien wat mensen zien maar niet opmerken. `1:14:43` — [[Comedy]]
@@ -151,7 +151,7 @@ Druski vertelt hoe een moeilijke jeugd met een strenge, fysiek harde vader en ee
 > Everybody wants to be top of the list, but nobody really wants to do the work.
 
 ## Concepten
-[[Purpose]], [[Forgiveness]], [[Childhood trauma]], [[Hypervigilance]], [[Resilience]], [[Self-belief]], [[Consistency]], [[Avoidant attachment]], [[Fame]], [[Greatness]], [[Fulfillment]], [[Relationships]], [[Small steps]], [[Investing in yourself]], [[Self-awareness]], [[Solitude]], [[Comedy]], [[Rejection]], [[Healthy lifestyle]]
+[[Purpose]], [[Forgiveness]], [[Childhood trauma]], [[Hypervigilance]], [[Resilience]], [[Self-belief]], [[Consistency]], [[Avoidant attachment]], [[Fame]], [[Greatness]], [[Fulfilment]], [[Relationships]], [[Small steps]], [[Investing in yourself]], [[Self-awareness]], [[Solitude]], [[Comedy]], [[Rejection]], [[Healthy lifestyle]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Vergeven voor jezelf]] *(7 afl.)*

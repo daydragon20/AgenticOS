@@ -16,4 +16,4 @@ afleveringen: 1
 - Dowd zegt dat hij werd wat de omgeving was ('ik werd de omgeving'): geen excuus, maar een verklaring. Hij voelde zich God, onkwetsbaar, terwijl hij zijn eigen verval zag. — [[0458 - Corrupt Police Officer I Arrested Drug Dealers, Then Sold Their Drugs! Th]] `49:58`
 
 ## Verwant
-[[Motivation]], [[Honesty]], [[Optimism bias]], [[Prison]], [[Corruption]], [[Police]], [[Authenticity]], [[Blue wall of silence]], [[Parental approval]], [[Institutionalization]], [[Reintegration]], [[Incentives]], [[Addiction]], [[Guilt]], [[Cognitive dissonance]]
+[[Motivation]], [[Cognitive dissonance]], [[Reintegration]], [[Blue wall of silence]], [[Honesty]], [[Consequences]], [[Social conformity]], [[Police]], [[Stress & anxiety]], [[Authenticity]], [[Guilt]], [[Parental approval]], [[Corruption]], [[Incentives]], [[Optimism bias]]

@@ -19,4 +19,4 @@ afleveringen: 1
 - **Ondernemersproces (value creation loop)**: Founder-opportunity fit: vind iets wat je zelf wilt doen → Validatie: kan ik het bouwen en kan ik het verkopen? → Product-market fit: laat het product aan verwachtingen voldoen zodat kopers tevreden zijn → Go-to-market: eerste verkopen maken → Opschalen naar je bereikbare markt → Exit en daarna een nieuw idee — [[0563 - Daniel Priestley Plumbers Out-Earning Lawyers and a Warning About 2029]] `23:10`
 
 ## Verwant
-[[Technologie & AI]], [[Meaningful struggle]], [[Personal brand]], [[Marketing & sales]], [[Passive income]], [[Pause reflect document]], [[Product-market fit]], [[Algorithmic media]], [[Validation]], [[Relatability]], [[Parasocial relationship]], [[Carrière & werk]], [[Entrepreneurship]], [[Price signal]], [[Universal basic income]]
+[[Marketing & sales]], [[Carrière & werk]], [[Algorithmic media]], [[Personal intellectual property]], [[Relatability]], [[Universal basic income]], [[Lifestyle business]], [[Product-market fit]], [[Entrepreneurship]], [[AI bubble]], [[Passive income]], [[Pause reflect document]], [[Generalist]], [[Technologie & AI]], [[Parasocial relationship]]

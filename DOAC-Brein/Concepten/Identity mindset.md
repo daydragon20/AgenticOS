@@ -14,4 +14,4 @@ afleveringen: 1
 - Identity en instrumental herkennen helpt in gesprekken: bij identity-mensen eerst laten uitpraten, bij instrumentele mensen direct ter zake komen. — [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]] `1:56:18`
 
 ## Verwant
-[[Predators]], [[Parenting]], [[Career]], [[Boundaries]], [[Special mindset]], [[Illustrators]], [[Mentorship]], [[Paralinguistics]], [[Red flags]], [[Uncertainty]], [[Lie detection]], [[Rumination]], [[Leadership]], [[Conflict]], [[Self-awareness]]
+[[Body language]], [[Resilience]], [[Intuition]], [[Fear]], [[Environment]], [[Relationships]], [[Habit]], [[Conflict]], [[Confidence]], [[Red flags]], [[Uncertainty]], [[Boundaries]], [[Predators]], [[Cognitive load]], [[Career]]

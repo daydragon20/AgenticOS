@@ -15,4 +15,4 @@ afleveringen: 1
 - Zelfvertrouwen komt zowel van zelfbevestiging als van nieuw bewijs verzamelen door buiten je comfortzone te gaan (zelfperceptietheorie); mindset alleen, zoals op sociale media gepresenteerd, is misleidend omdat veel 'succesvolle' mensen veel hulp kregen of ongelukkig zijn. — [[0277 - The Body Language Expert 4 Body Language Tricks That Will Make Them Love]] `34:26`
 
 ## Verwant
-[[Surge capacity]], [[Behavioral approach system]], [[Upward spiral]], [[Habit]], [[Status]], [[Attraction]], [[Stress]], [[Workplace]], [[Trust]], [[Leadership]], [[Public speaking]], [[Sense of power]], [[Imposter syndrome]], [[Posttraumatic stress disorder]], [[Bullying]]
+[[Active listening]], [[Body language]], [[Resilience]], [[Complementarity]], [[Habit]], [[Culture]], [[Attraction]], [[Embodied cognition]], [[Power pose]], [[Self-affirmation]], [[Sense of power]], [[Confidence]], [[Bullying]], [[Upward spiral]], [[Deception detection]]

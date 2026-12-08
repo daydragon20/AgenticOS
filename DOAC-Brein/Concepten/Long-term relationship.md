@@ -17,4 +17,4 @@ afleveringen: 1
 - Wrok in de manier waarop partners met elkaar praten is volgens de Gottmans (vier ruiters) een teken dat herstel moeilijk is. Soms is 'onherstelbaar' een goede uitkomst, bijvoorbeeld een goede scheiding. — [[0326 - The Orgasm Expert Women Don’t Like Penetrative Sex As Much As Men! This I]] `1:18:21`
 
 ## Verwant
-[[Sexual script]], [[Stress]], [[Arousal non-concordance]], [[Conditions for good sex]], [[Sexual currency]], [[Initiation]], [[Parenthood]], [[Sex frequency]], [[Pressure]], [[Sexual desire]], [[Novelty]], [[Spontaneous desire]], [[Mindfulness]], [[Sexual satisfaction]], [[Orgasm gap]]
+[[Open relationship]], [[Sexual currency]], [[Sex frequency]], [[Parenthood]], [[Arousal non-concordance]], [[Novelty]], [[Orgasm gap]], [[Mindfulness]], [[Attention]], [[Sexual script]], [[Mental load]], [[Monogamy]], [[Responsive desire]], [[Initiation]], [[Sexual satisfaction]]

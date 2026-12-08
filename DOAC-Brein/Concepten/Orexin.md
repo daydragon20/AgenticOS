@@ -17,4 +17,4 @@ afleveringen: 1
 - Narcolepsie komt door te weinig orexine; slapeloosheid is in dit opzicht het tegenovergestelde. Dat leidde tot DORA-medicijnen. — [[0529 - No.1 Sleep Expert Magnesium Isn’t Helping You Sleep! This Sleep Habit Inc]] `1:55:02`
 
 ## Verwant
-[[REM sleep]], [[Melatonin]], [[Sleep debt]], [[Conflict]], [[PTSD]], [[Image rehearsal therapy]], [[DORA]], [[Fasting]], [[Suprachiasmatic nucleus]], [[Sleep banking]], [[Leptin and ghrelin]], [[Sleep regularity]], [[Deep sleep]], [[QQRT]], [[Insomnia]]
+[[Deep sleep]], [[PTSD]], [[Conditioned arousal]], [[Ashwagandha]], [[Conflict]], [[Sleep banking]], [[Melatonin]], [[Cortisol]], [[Dreams]], [[QQRT]], [[Sleep efficiency]], [[Fasting]], [[Image rehearsal therapy]], [[Magnesium]], [[REM sleep]]

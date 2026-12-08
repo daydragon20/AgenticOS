@@ -1,12 +1,13 @@
 ---
 type: concept
-afleveringen: 10
+afleveringen: 11
 ---
 # Polarization
 
-*Komt voor in 10 aflevering(en).*
+*Komt voor in 11 aflevering(en).*
 
 ## Hoe gasten het zien
+- Debat is verhard tot in of uit, zwart of wit; er is te weinig ruimte voor een gemoedelijk gesprek in het midden. — [[0081 - Ben Fogle - Overcoming My Lifelong Battle With Self-doubt]]
 - Bewust een mening hebben waardoor een deel je haat en een deel je trouw volgt; je hebt maar tien mensen nodig. — [[0120 - James Smith How To Create The Life You’ve Always Wanted]]
 - Mensen racen naar de extremen; Bilyeu pleit voor ontmoeting in het midden met respect en waardering van verschillen. — [[0146 - Tom Bilyeu From Broke & Sleeping On The Floor To A $1 Billion Business]]
 - Links-rechts-binair denken en cancel culture, door Brooke 'collectieve sabotage' genoemd, belemmert nuance. — [[0160 - Victimhood & Self-sabotage Is Destroying The World In 2022 Africa Brooke]]
@@ -27,6 +28,7 @@ afleveringen: 10
 - **Zorg dat er in je omgeving betrouwbare, feitelijke bronnen blijven bestaan en blijf in contact met de werkelijkheid buiten je telefoon.** — Persoonlijke algoritmes en AI kunnen je een compleet eigen, vertekende werkelijkheid voorschotelen. — [[0579 - Pulitzer Prize Historian You Won't Notice Until It's Too Late!]] `1:32:21`
 
 ## Inzichten
+- Het debat is gepolariseerd: je mag je niet vergissen in woorden, anders volgt 'othering' of 'toe-eigening'-kritiek, en aan de andere kant staan xenofobie en racisme. Hij mist een gemoedelijk gesprek in het midden en vindt dat controversiële onderwerpen nauwelijks meer besproken kunnen worden. ⚠️ — [[0081 - Ben Fogle - Overcoming My Lifelong Battle With Self-doubt]] `40:26`
 - Op sociale media heb je tien seconden aandacht; polariseren zorgt dat mensen je onthouden. Hij hoeft maar tien mensen die zaken met hem doen. — [[0120 - James Smith How To Create The Life You’ve Always Wanted]] `20:03`
 - Niet de zesbuiken of kipbroccoli maar gepassioneerd zijn zonder compromis werkte het best; hij ontdekte dat zijn agressievere video's meer gedeeld werden. — [[0120 - James Smith How To Create The Life You’ve Always Wanted]] `21:05`
 - Selectief gehaat worden is een kracht; kies tegenstanders wiens aanhang niet bij je past, zodat hun volgers naar jou toekomen. — [[0120 - James Smith How To Create The Life You’ve Always Wanted]] `24:12`
@@ -68,4 +70,4 @@ afleveringen: 10
 - Niets is giftiger voor democratie dan polarisatie waarbij de andere kant je existentiele vijand is en een machtswissel het einde van de wereld betekent. — [[0579 - Pulitzer Prize Historian You Won't Notice Until It's Too Late!]] `1:33:22`
 
 ## Verwant
-[[Social media]], [[Cancel culture]], [[Personal responsibility]], [[Resilience]], [[Attachment style]], [[Anxiety]], [[Happiness]], [[Personal branding]], [[Meditation]], [[Passion]], [[Trust]], [[Self-awareness]], [[Storytelling]], [[Inequality]], [[Victimhood]]
+[[Social media]], [[Relationships]], [[Happiness]], [[Anxiety]], [[Personal responsibility]], [[Cancel culture]], [[Resilience]], [[Regret]], [[Growth mindset]], [[Confidence]], [[Honesty]], [[Imposter syndrome]], [[Mental health]], [[Authenticity]], [[Altruism]]

@@ -20,4 +20,4 @@ afleveringen: 1
 - **Transcendentale meditatie**: Zit stil → Herhaal in gedachten een betekenisloos mantra zoals 'om' met je ademhaling → Als gedachten opkomen, keer terug naar het mantra → Laat het mantra verdwijnen en transcendeer naar een subbewuste toestand → Leer het van een leraar — [[0510 - Ray Dalio We’re Heading Into Very, Very Dark Times! America & The UK’s De]] `50:10`
 
 ## Verwant
-[[Autocracy]], [[Geographic flexibility]], [[Diversification]], [[Principles]], [[Technology war]], [[Radical open-mindedness]], [[Wealth gap]], [[Idea meritocracy]], [[Pain plus reflection]], [[Subconscious mind]], [[Leverage]], [[Geopolitics]], [[Meaningful work]], [[Universal basic income]], [[Artificial intelligence]]
+[[Pain plus reflection]], [[Technology war]], [[Hiring]], [[Autocracy]], [[Universal basic income]], [[Community]], [[Geopolitics]], [[Spirituality]], [[World order]], [[Principles]], [[Leverage]], [[Artificial intelligence]], [[Subconscious mind]], [[Diversification]], [[Radical transparency]]

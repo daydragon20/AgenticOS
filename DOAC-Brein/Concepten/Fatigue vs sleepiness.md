@@ -13,4 +13,4 @@ afleveringen: 1
 - Vermoeidheid is niet hetzelfde als slaperigheid; slaperigheid betekent dat je je ogen kunt sluiten en binnen minuten indut. Als je 's avonds niet slaperig bent, geef jezelf dan toestemming om langer op te blijven. — [[0065 - The Secret To A Good Nights Sleep with Stephanie Romiszewski]] `12:20`
 
 ## Verwant
-[[REM sleep]], [[Wake time]], [[CBT for insomnia]], [[Sleep debt]], [[Sleep restriction therapy]], [[Sleep opportunity]], [[Melatonin and cortisol]], [[Sleep hygiene]], [[Sleep drive]], [[Anxiety]], [[Insomnia]], [[Lucid dreaming]], [[Sleeping pills]], [[Routine]], [[Sleep]]
+[[Sleeping pills]], [[Sleep hygiene]], [[Wake time]], [[Mindset]], [[Melatonin and cortisol]], [[Routine]], [[Sleep drive]], [[Sleep restriction therapy]], [[Mental health]], [[Anxiety]], [[Sleep tracking]], [[REM sleep]], [[Insomnia]], [[CBT for insomnia]], [[Sleep opportunity]]

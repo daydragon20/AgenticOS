@@ -18,7 +18,7 @@ concepten:
   - "[[Emotion]]"
   - "[[Self-compassion]]"
   - "[[Self-esteem]]"
-  - "[[Affirmations]]"
+  - "[[Affirmation]]"
   - "[[Confidence]]"
   - "[[Breathing exercises]]"
   - "[[Anxiety]]"
@@ -69,8 +69,8 @@ Smith wil therapievaardigheden uit de behandelkamer halen en beschikbaar maken a
 - Emotie is informatie, de beste gok van je brein over wat er gebeurt; soms klopt die, soms niet, en het is jouw taak dat uit te zoeken en te kiezen hoe je reageert. `1:05:08` — [[Emotion]]
 - Gedachten die opkomen zijn geen weergave van wie je bent; ze zijn ideeen, meningen en herinneringen van je brein. Wie intrusieve gedachten probeert te onderdrukken heeft ze al, dus laat ze er zijn en kies wat je ermee doet. `1:06:09` — [[Intrusive thoughts]]
 - Zelfwaardering is een lastig onderwerp: hoge zelfwaardering is niet altijd nuttig als je het niet goed doet. Zelfcompassie (doen wat op lange termijn het beste voor je is) werkt ook als je zelfwaardering laag is. `1:08:11` — [[Self-esteem]], [[Self-compassion]]
-- Het brein werkt als een wetenschapper die evidentie zoekt via actie; je voelt je beter over jezelf door uitdagende maar haalbare stappen, niet door spiegelmantra's. `1:10:49` — [[Confidence]], [[Affirmations]]
-- Affirmaties als 'ik ben liefdeswaardig' kunnen averechts werken bij wie het tegendeel gelooft, omdat het brein er een innerlijk argument tegenover zet; instructieve affirmaties ('doe dit') werken beter voor prestatiemomenten. `1:11:19` — [[Affirmations]], [[Core belief]]
+- Het brein werkt als een wetenschapper die evidentie zoekt via actie; je voelt je beter over jezelf door uitdagende maar haalbare stappen, niet door spiegelmantra's. `1:10:49` — [[Confidence]], [[Affirmation]]
+- Affirmaties als 'ik ben liefdeswaardig' kunnen averechts werken bij wie het tegendeel gelooft, omdat het brein er een innerlijk argument tegenover zet; instructieve affirmaties ('doe dit') werken beter voor prestatiemomenten. `1:11:19` — [[Affirmation]], [[Core belief]]
 - Bij angst wordt de adem snel en oppervlakkig, wat paniek versterkt omdat hart en longen gekoppeld zijn; vertragen van de adem vertraagt het hele proces. Ademhaling wordt onderschat omdat het te simpel lijkt. `1:13:22` — [[Breathing exercises]], [[Anxiety]]
 - Recent onderzoek zegt dat het helpt de uitademing langer en krachtiger te maken dan de inademing; de exacte getallen doen er minder toe. `1:14:57` — [[Breathing exercises]]
 - Menselijk contact is ons ingebouwde stressresilientiemechanisme: bij stress verandert goed contact hoe je lichaam ermee omgaat. `1:25:53` — [[Human connection]]
@@ -95,7 +95,7 @@ Smith wil therapievaardigheden uit de behandelkamer halen en beschikbaar maken a
 - **Kies op basis van waarden in plaats van het gevoel van het moment.** — Handelen op gevoel houdt je vast; waarden geven betekenis. **Hoe:** Vraag: hoe wil ik reageren, en hoe zou ik over een jaar terugkijken als ik trots ben op mijn aanpak?. `1:04:37` — [[Values]], [[Emotion]]
 - **Laat gedachten komen en kies bewust wat je ermee doet.** — Onderdrukken maakt dat je er al aan denkt. **Hoe:** Probeer ze niet te onderdrukken; kies hoeveel tijd je aan elke gedachte geeft. *(voor: Ook bij opdringerige gedachten)* `1:07:10` — [[Intrusive thoughts]]
 - **Behandel jezelf met zelfcompassie, ook bij lage zelfwaardering.** — Het is eerlijker en effectiever dan jezelf opblazen. **Hoe:** Vraag wat op lange termijn het beste voor je is, zoals een kind met compassie naar school brengen om het probleem aan te pakken. `1:09:14` — [[Self-compassion]]
-- **Gebruik alleen instructieve affirmaties.** — Bij een tegengestelde kernovertuiging ontstaat een innerlijk gevecht. **Hoe:** Zeg tegen jezelf wat je moet doen ('doe dit') in drukke momenten, zoals sporters doen; vermijd 'ik ben liefdeswaardig' als je het niet gelooft. *(niet voor: Mensen met zwakke zelfwaardering en tegengestelde kernovertuigingen.)* `1:11:50` — [[Affirmations]]
+- **Gebruik alleen instructieve affirmaties.** — Bij een tegengestelde kernovertuiging ontstaat een innerlijk gevecht. **Hoe:** Zeg tegen jezelf wat je moet doen ('doe dit') in drukke momenten, zoals sporters doen; vermijd 'ik ben liefdeswaardig' als je het niet gelooft. *(niet voor: Mensen met zwakke zelfwaardering en tegengestelde kernovertuigingen.)* `1:11:50` — [[Affirmation]]
 - **Doe boxademhaling bij angst.** — Het vertraagt de angstreactie snel en geeft een visueel focuspunt. **Hoe:** Kies een rechthoekig voorwerp (deur, raam); volg met je ogen: 4 seconden in, 4 vasthouden, 4 uit, 4 vasthouden. Of maak de uitademing langer en krachtiger dan de inademing. `1:14:23` — [[Breathing exercises]], [[Anxiety]]
 - **Maak keuzes waar je de keuze hebt vanuit je eigen waarden.** — Niet alle stress is te kiezen, maar waar je kunt kiezen help je jezelf. **Hoe:** Zeg ja of nee aan wat je kunt kiezen en baseer dat op je eigen waarden, niet op die van anderen. `1:19:34` — [[Values]], [[Overload]]
 - **Stel de vraag 'hoe zie je jezelf terugkijken op 104-jarige leeftijd?'.** — Het is een oefening uit ACT die helpt keuzes te filteren. **Hoe:** Beschrijf hoe je zou willen leven en welke houding je tegenover het leven had. `1:23:16` — [[Acceptance and commitment therapy]], [[Mortality]]
@@ -181,7 +181,7 @@ Smith wil therapievaardigheden uit de behandelkamer halen en beschikbaar maken a
 - The Body Keeps the Score
 
 ## Concepten
-[[Core belief]], [[Rules for living]], [[Cognitive analytic therapy]], [[Values]], [[Goals]], [[Safety behaviour]], [[Emotion]], [[Self-compassion]], [[Self-esteem]], [[Affirmations]], [[Confidence]], [[Breathing exercises]], [[Anxiety]], [[Intrusive thoughts]], [[Mental filter]], [[Overload]], [[Sleep]], [[Human connection]], [[Mortality]], [[Intrinsic motivation]], [[Acceptance and commitment therapy]], [[Relationships]], [[Habit]]
+[[Core belief]], [[Rules for living]], [[Cognitive analytic therapy]], [[Values]], [[Goals]], [[Safety behaviour]], [[Emotion]], [[Self-compassion]], [[Self-esteem]], [[Affirmation]], [[Confidence]], [[Breathing exercises]], [[Anxiety]], [[Intrusive thoughts]], [[Mental filter]], [[Overload]], [[Sleep]], [[Human connection]], [[Mortality]], [[Intrinsic motivation]], [[Acceptance and commitment therapy]], [[Relationships]], [[Habit]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Slaap als eerste prioriteit]] *(22 afl.)*

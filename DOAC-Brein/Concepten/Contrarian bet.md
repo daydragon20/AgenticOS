@@ -22,4 +22,4 @@ afleveringen: 1
 - Risico is een kans: als anderen de kans op slagen op 0% schatten en jij op 20-25% omdat je een idee hebt waarom het risico overkoombaar is, dan is dat risicovenster je voorsprong (LinkedIn's netwerkeffect-probleem). — [[0417 - Reid Hoffman, LinkedIn Founder It’s Time To Quit Your Job When You Feel T]] `2:29:41`
 
 ## Verwant
-[[Compound interest]], [[Parenting]], [[Career]], [[Meaning]], [[Politics]], [[Critical mass]], [[Pitching]], [[Leadership]], [[Self-awareness]], [[Soft assets]], [[Character]], [[Infinite learner]], [[Blitzscaling]], [[Tour of duty]], [[Pivot]]
+[[Resilience]], [[Marriage counseling]], [[Hiring]], [[Soft assets]], [[Pivot]], [[Default dead]], [[Work-life balance]], [[Relationships]], [[Culture]], [[Pitching]], [[Product-market fit]], [[Compound interest]], [[General purpose technology]], [[Career]], [[Entrepreneurship]]

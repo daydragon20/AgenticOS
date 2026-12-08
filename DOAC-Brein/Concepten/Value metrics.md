@@ -17,4 +17,4 @@ afleveringen: 1
 - Typeform is een voorbeeld van value metrics: dezelfde tool kostte 50 dollar per maand, daarna ruim 1.000 dollar toen gebruik en team groeiden. — [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]] `19:35`
 
 ## Verwant
-[[First impression]], [[Arbitrage]], [[Status]], [[Mentorship]], [[Motivation]], [[Positioning]], [[Unfair advantage]], [[Pitching]], [[Total addressable market]], [[Friction]], [[Content creation]], [[Passive income]], [[Targeting]], [[Partnerships]], [[Confidence]]
+[[Proof]], [[Active listening]], [[Motivation]], [[Arbitrage]], [[Marketing affinity loop]], [[Resilience]], [[Private equity]], [[Hiring]], [[Franchise]], [[Total addressable market]], [[Marketing]], [[Positioning]], [[Preparation]], [[Targeting]], [[Frameworks]]

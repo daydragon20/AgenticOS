@@ -14,4 +14,4 @@ afleveringen: 1
 - Zijn eigen tweelingbroer nam 30 kilo toe nadat hij met stress naar Boston verhuisde en boven een burgerzaak woonde, terwijl Chris in het stabiele VK niet aankwam: zelfde genen, andere omgeving en toeval. — [[0292 - The Junk Food Doctor This Food Is Worse Than Smoking! & This Diet Prevent]] `1:05:24`
 
 ## Verwant
-[[Parenting]], [[Satiety]], [[Food industry]], [[Marketing to children]], [[Energy density]], [[Calorie deficit]], [[Food addiction]], [[Artificial sweetener]], [[Poverty]], [[Whole food]], [[Willpower]], [[Gut microbiome]], [[Exercise]], [[Constrained energy expenditure]], [[Dietary supplement]]
+[[Food addiction]], [[Whole food]], [[Marketing to children]], [[Exercise]], [[Processed food]], [[Obesity]], [[Food industry]], [[Satiety]], [[Parenting]], [[Calorie deficit]], [[Poverty]], [[Ultra-processed food]], [[Nagging]], [[Artificial sweetener]], [[Food environment]]

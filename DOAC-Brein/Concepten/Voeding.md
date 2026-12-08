@@ -24,4 +24,4 @@ afleveringen: 4
 - Hersengezondheid hangt volgens Taylor honderd procent af van de gezondheid van de hersencellen, daarom benadert ze het brein op celniveau. — [[0526 - No.1 Brain Scientist Your Brain Is Lying To You! Here's How I Discovered]] `17:46`
 
 ## Verwant
-[[Trauma]], [[Alcohol]], [[Sleep]], [[Beweging & sport]], [[Testosterone]], [[Relationships]], [[Stress]], [[Mindfulness]], [[Compound interest]], [[Zone 2 training]], [[Healthspan]], [[Rucking]], [[Atherosclerosis]], [[ApoB]], [[Insulin resistance]]
+[[Alcohol]], [[Trauma]], [[Sleep]], [[Beweging & sport]], [[Relationships]], [[Testosterone]], [[Mindfulness]], [[Stress]], [[Slaap]], [[Medicine 3.0]], [[Healthspan]], [[VO2 max]], [[Cardiorespiratory fitness]], [[Lipoprotein(a)]], [[ApoB]]

@@ -16,4 +16,4 @@ afleveringen: 1
 - Er zijn geen langetermijndata voor welk dieet ook, dus kritiek dat ketogeen of carnivoor 'over 20 jaar misschien' schade doet, geldt ook voor andere diëten. Veel voedingsadvies komt van vragenlijst-epidemiologie, wat Ede 'onbewezen theorieën' noemt. ⚠️ — [[0429 - Keto Diet Specialist What The Keto Diet Is Really Doing To Your Body! Can]] `1:25:40`
 
 ## Verwant
-[[Keto flu]], [[Insulin resistance]], [[Epilepsy]], [[Metabolic psychiatry]], [[Bipolar disorder]], [[Weight loss]], [[Electrolytes]], [[Neuroinflammation]], [[Food addiction]], [[Dietary fibre]], [[Seed oils]], [[Metabolic flexibility]], [[Oxidative stress]], [[ADHD]], [[Anxiety]]
+[[Food addiction]], [[Electrolytes]], [[Seed oil]], [[Ketone meter]], [[ADHD]], [[Elimination diet]], [[Cortisol]], [[Intermittent fasting]], [[Vegan diet]], [[Weight loss]], [[Oxidative stress]], [[Metabolic flexibility]], [[Anxiety]], [[Keto flu]], [[Continuous glucose monitor]]

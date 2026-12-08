@@ -23,4 +23,4 @@ afleveringen: 1
 - **Klein starten met een idee uit de douche**: Merk dat een idee meerdere dagen terugkomt → Open een winkel (kosten ongeveer een paar koffies) → Vertel niemand en stel verwachtingen uit → Bedenk de naam en registreer het bedrijf later → Werkt het niet, probeer iets anders — [[0245 - Shopify President How To Become A Millionaire For The Price Of A Starbuck]] `37:18`
 
 ## Verwant
-[[Parenting]], [[Rituals]], [[Ikigai]], [[Accountability]], [[Execution]], [[Mentorship]], [[Alpha]], [[Hobby]], [[Mission-driven work]], [[Self-awareness]], [[Skill stacking]], [[Loneliness]], [[Competition]], [[Imposter syndrome]], [[Creator economy]]
+[[Resilience]], [[T-shaped skills]], [[AI]], [[Execution]], [[Loneliness]], [[Individual contributor track]], [[Creator economy]], [[Product-market fit]], [[Competition]], [[Anti-fragility]], [[Entrepreneurship]], [[Mission-driven work]], [[Prioritization]], [[Imposter syndrome]], [[Self-awareness]]

@@ -18,4 +18,4 @@ afleveringen: 2
 - De hel is het domein van de leugen. Je vecht tegen kwaad door te stoppen met liegen in je eigen leven, op je woorden te letten of ze je stevig of zwak maken en korte-termijn controle los te laten. Dan opent je leven zich als dat van Abraham, onuitputtelijk en onbedaarlijk vermakelijk (zoals James Bond), waarbij verdriet erbij hoort. — [[0428 - Jordan B Peterson You Need To Listen To Your Wife! We've Built A Lonely &]] `2:07:23`
 
 ## Verwant
-[[Loneliness]], [[Confidence]], [[Identity]], [[Narcissism]], [[Pornography]], [[Communication]], [[Meaning]], [[Hedonism]], [[Marriage]], [[Short-term mating]], [[Suffering]], [[Faith]], [[Postmodernism]], [[Conflict avoidance]], [[Fertility]]
+[[Pornography]], [[Loneliness]], [[Confidence]], [[Identity]], [[Narcissism]], [[Communication]], [[Individualism]], [[Marriage]], [[Hedonism]], [[Suffering]], [[Truth]], [[Humility]], [[Postmodernism]], [[Hypergamy]], [[Fertility]]

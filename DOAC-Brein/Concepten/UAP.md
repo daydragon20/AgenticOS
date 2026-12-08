@@ -37,4 +37,4 @@ afleveringen: 3
 - Als aliens ons wilden vernietigen, hadden ze het al lang kunnen doen; hij vergelijkt het met een levensechte dierentuin waarin ze ons observeren. ⚠️ — [[0582 - World-Renowned Physicist The Truth About Aliens! UFOs Are Definitely Robo]] `1:31:59`
 
 ## Verwant
-[[Stigma]], [[Fermi paradox]], [[Warp drive]], [[Consciousness]], [[Hypersonic velocity]], [[Sensor fusion]], [[Pre-publication review]], [[Pale blue dot]], [[Trans-medium travel]], [[Military-industrial complex]], [[Intelligence sharing]], [[Instantaneous acceleration]], [[Whistleblower protection]], [[Scale of the universe]], [[Observables]]
+[[Stigma]], [[Transmedium travel]], [[Warp drive]], [[Consciousness]], [[Fermi paradox]], [[Pre-publication review]], [[Whistleblower protection]], [[Fear]], [[Intelligence sharing]], [[Anthropomorphism]], [[Scale of the universe]], [[AATIP]], [[Sensor fusion]], [[Classified information]], [[Observables]]

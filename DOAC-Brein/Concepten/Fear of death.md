@@ -24,4 +24,4 @@ afleveringen: 3
 - **Angst waarnemen zonder ermee te versmelten**: Merk de angstreactie op. → Accepteer dat je lichaam beschermt. → Stap terug en wees de waarnemer van de angst. → Laat de theorie over wie je bent los om gehechtheid te verminderen. — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]] `55:50`
 
 ## Verwant
-[[Relationships]], [[Anxiety]], [[Spirituality]], [[Ikigai]], [[Psychedelics]], [[Omega-3]], [[Imposter syndrome]], [[OKR]], [[Burnout]], [[Company values]], [[Failure]], [[Walking]], [[Nutrition]], [[Antioxidant]], [[Default mode network]]
+[[Relationships]], [[Anxiety]], [[Spirituality]], [[Personal branding]], [[Brain care]], [[Supplements]], [[Omega-3]], [[Company values]], [[Entrepreneurship]], [[B vitamins]], [[Imposter syndrome]], [[Burnout]], [[Intrinsic motivation]], [[Gratitude]], [[Nutrition]]

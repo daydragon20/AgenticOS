@@ -16,4 +16,4 @@ afleveringen: 1
 - Haters houden je scherp, maar de media die over zijn sport schrijven blokkeert hij en alles wat ze zeggen vindt hij fout. Hij wil horen wat echte fans denken. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `33:12`
 
 ## Verwant
-[[Parenting]], [[Role model]], [[Past]], [[Leadership]], [[Self-awareness]], [[Competition]], [[Timing]], [[Talent]], [[Innovation]], [[Customer obsession]], [[Risk taking]], [[Entitlement]], [[Sleep apnea]], [[Strategy]], [[Luck]]
+[[Role model]], [[Luck]], [[Forgiveness]], [[Resilience]], [[Regret]], [[Karma]], [[Customer obsession]], [[Ambition]], [[Work-life balance]], [[Health optimization]], [[Team building]], [[Product-market fit]], [[Competition]], [[Brand trust]], [[Criticism]]

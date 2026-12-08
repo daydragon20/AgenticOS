@@ -13,4 +13,4 @@ afleveringen: 1
 - Intelligentie van AI is gekarteld: betere dan mensen in 200 talen en PhD-examens, maar zwak in plannen langer dan een uur; IQ meet het dus niet. — [[0538 - Creator of AI We Have 2 Years Before Everything Changes! These Jobs Won't]] `44:33`
 
 ## Verwant
-[[Sycophancy]], [[Precautionary principle]], [[AI alignment]], [[Robotics]], [[Job automation]], [[AI therapy]], [[Public opinion]], [[Mirror life]], [[Cognitive bias]], [[AI regulation]], [[LawZero]], [[CBRN risk]], [[Self-preservation]], [[Liability insurance]], [[Superintelligence]]
+[[Superintelligence]], [[Race dynamics]], [[Concentration of power]], [[AI regulation]], [[LawZero]], [[CBRN risk]], [[Mirror life]], [[Public opinion]], [[Emotional attachment to AI]], [[AI therapy]], [[Liability insurance]], [[Human connection]], [[Sycophancy]], [[Chain of thought]], [[AI alignment]]

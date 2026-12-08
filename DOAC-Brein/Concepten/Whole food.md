@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 2
+afleveringen: 3
 ---
 # Whole food
 
-*Komt voor in 2 aflevering(en).*
+*Komt voor in 3 aflevering(en).*
 
 ## Hoe gasten het zien
 - Eet wat in de grond groeit en wat dat eet: plantaardige en dierlijke producten. — [[0240 - No.1 Heart Surgeon Cardio Is A Waste Of Time For Weight Loss! Philip Ovad]]
@@ -22,9 +22,10 @@ afleveringen: 2
 - Mensen verwerken voedsel al meer dan een miljoen jaar; koken en hakken vormden onze kaken, tanden en darmen. Elk traditioneel dieet, van Arctisch tot Frans of Zuid-Aziatisch vegetarisch, hangt samen met goede gezondheid; alleen het UPF-dieet is aantoonbaar schadelijk. — [[0292 - The Junk Food Doctor This Food Is Worse Than Smoking! & This Diet Prevent]] `15:31`
 - Atleten in topteams eten echt voedsel: chefs maken een flapjack met keukeningrediënten en ze drinken melk tijdens het fietsen. — [[0292 - The Junk Food Doctor This Food Is Worse Than Smoking! & This Diet Prevent]] `1:00:18`
 - We hebben een beetje 'pijn' in ons dieet nodig: echt, kauwbaar, bereidingsintensief eten; kook of bereid het samen met anderen en zie voedselbereiding als verbinding met voorouders in plaats van een corvee. — [[0292 - The Junk Food Doctor This Food Is Worse Than Smoking! & This Diet Prevent]] `1:31:53`
+- Dieettrends wisselen hevig (vegan in 2020, carnivoor in 2023) terwijl de biologie en wetenschap niet veranderen. Hoe restrictiever, hoe verder van 'heel voedsel in balans'; zowel een 100% vlees- als een fruitdieet is onverstandig. — [[0542 - Leaky Gut Expert This Gut Mistake Leads To Cancer. The Cheap Spice That H]] `48:17`
 
 ## Protocollen
 - **Basisregel echt voedsel**: Eet wat in de grond groeit (plantaardig). → Eet wat die planten eet (dierlijk). → Laat bewerkt, verpakt voedsel en suiker staan. → Kies binnen dat kader het dieet dat bij je past (carnivoor, keto, Mediterraan, paleo, vegan). — [[0240 - No.1 Heart Surgeon Cardio Is A Waste Of Time For Weight Loss! Philip Ovad]] `39:06`
 
 ## Verwant
-[[Processed food]], [[Calories in calories out]], [[Atherosclerosis]], [[Fasting glucose]], [[Sleep apnea]], [[Insulin resistance]], [[Metabolic health]], [[HDL cholesterol]], [[Cardio]], [[Triglycerides]], [[Blood pressure]], [[Resistance training]], [[Vegan diet]], [[Cholesterol]], [[Heart disease]]
+[[Processed food]], [[Sleep]], [[Longevity]], [[Exercise]], [[Gut microbiome]], [[Sugar addiction]], [[Blood pressure]], [[Supplements]], [[Visceral fat]], [[Metabolic health]], [[Vegan diet]], [[Calories in calories out]], [[Cardio]], [[Fasting glucose]], [[Continuous glucose monitor]]

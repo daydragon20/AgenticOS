@@ -13,4 +13,4 @@ afleveringen: 1
 - China is volgens de gast een bedreiging als het kiest voor agressie, spionage en een invasie van Taiwan, maar een partner als het wereldhandel kiest; het patroon van de Thucydides-val hoeft volgens Allison niet in oorlog te eindigen. ⚠️ — [[0568 - Pierre Poilievre Why He Says the Economy Is About to Collapse]] `1:16:46`
 
 ## Verwant
-[[GDP per capita]], [[Inflation]], [[Occupational licensing]], [[Leadership]], [[Tariffs]], [[Monetary policy]], [[Fertility rate]], [[Cantillon effect]], [[Stoicism]], [[Wokeism]], [[Meritocracy]], [[Authenticity]], [[Regulation]], [[Government size]], [[Theory of Moral Sentiments]]
+[[Wokeism]], [[Adoption]], [[Monetary policy]], [[Immigration]], [[Tariff]], [[GDP per capita]], [[Inflation]], [[Fertility rate]], [[Resource wealth]], [[Universal basic income]], [[Geopolitics]], [[Regulation]], [[Government size]], [[Stoicism]], [[Artificial intelligence]]

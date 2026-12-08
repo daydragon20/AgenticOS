@@ -14,4 +14,4 @@ afleveringen: 1
 - Lage serotonine gaat met hoge activiteit in de anterior cingulate; zijn grootmoeder werd na medicatie voor serotonine vriendelijker. Dat doet hem vragen hoeveel scheidingen door behandelbare hersenproblemen komen. ⚠️ — [[0236 - Doctor & Therapist To The Worlds Superstars Justin Bieber, Miley Cyrus &]] `44:22`
 
 ## Verwant
-[[Brain health]], [[Brain types]], [[Tiny habits]], [[SPECT imaging]], [[EMDR]], [[Myelination]], [[Progesterone]], [[Adenosine]], [[Hormone disruptors]], [[Vitamin D]], [[Neuroplasticity]], [[Delayed gratification]], [[Dopamine]], [[Intermittent fasting]], [[Four circles]]
+[[Four circles]], [[Hormone disruptors]], [[Forgiveness]], [[Cerebellum]], [[Progesterone]], [[Mild traumatic brain injury]], [[Dopamine]], [[Myelination]], [[Brain types]], [[Vitamin D]], [[Prefrontal cortex]], [[SPECT imaging]], [[Cortisol]], [[EMDR]], [[Intermittent fasting]]

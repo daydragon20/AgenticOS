@@ -6,7 +6,7 @@ type: thema
 70 afleveringen.
 
 ## Kernconcepten
-[[Sleep]], [[Insulin resistance]], [[Intermittent fasting]], [[Alcohol]], [[Circadian rhythm]], [[Inflammation]], [[Gut microbiome]], [[Alzheimer's disease]], [[Protein]], [[Vitamin D]], [[Ketogenic diet]], [[Cortisol]], [[Menopause]], [[Mitochondria]], [[GLP-1]], [[Ultra-processed food]], [[Visceral fat]], [[Fasting]], [[Dopamine]], [[Exercise]], [[PCOS]], [[Sarcopenia]], [[Creatine]], [[Omega-3]], [[Longevity]], [[Autophagy]], [[Estrogen]], [[Testosterone]], [[Muscle mass]], [[Dementia]], [[Hormone replacement therapy]], [[Ketosis]], [[Melatonin]], [[Insulin]], [[Fiber]], [[VO2 max]], [[Obesity]], [[Glymphatic system]], [[Menstrual cycle]], [[Magnesium]]
+[[Sleep]], [[Insulin resistance]], [[Intermittent fasting]], [[Alcohol]], [[Circadian rhythm]], [[Inflammation]], [[Gut microbiome]], [[Alzheimer's disease]], [[Protein]], [[Vitamin D]], [[Ketogenic diet]], [[Cortisol]], [[Menopause]], [[Mitochondria]], [[Creatine]], [[GLP-1]], [[Ultra-processed food]], [[Visceral fat]], [[Fasting]], [[Dopamine]], [[Exercise]], [[PCOS]], [[Sarcopenia]], [[Omega-3]], [[Longevity]], [[Autophagy]], [[Estrogen]], [[Testosterone]], [[Muscle mass]], [[Dementia]], [[Hormone replacement therapy]], [[Ketosis]], [[Melatonin]], [[Insulin]], [[Fiber]], [[VO2 max]], [[Obesity]], [[Glymphatic system]], [[Ketone]], [[Menstrual cycle]]
 
 ## Afleveringen
 - [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]]

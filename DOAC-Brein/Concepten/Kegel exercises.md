@@ -16,4 +16,4 @@ afleveringen: 1
 - Kegels zijn alleen goed bij een normale bekkenbodem; wie klachten heeft kan het erger maken door al-aangespannen spieren verder aan te spannen. — [[0575 - Sex Scientist Phone Addiction Is Killing Your Sex Life More Than Porn!]] `27:17`
 
 ## Verwant
-[[Mediterranean diet]], [[Performance anxiety]], [[Microplastics]], [[Stress]], [[Sensate focus]], [[SHBG]], [[Androgen receptor sensitivity]], [[GLP-1 agonists]], [[Parasympathetic nervous system]], [[Loneliness]], [[Anabolic steroids]], [[Sleep apnea]], [[Testosterone]], [[Morning erection]], [[Endocrine disruptors]]
+[[Pornography]], [[Anabolic steroids]], [[Penis size]], [[Cardiovascular exercise]], [[Dopamine]], [[Loneliness]], [[Sensate focus]], [[Fiber]], [[Androgen receptor sensitivity]], [[Parasympathetic nervous system]], [[Flow state]], [[Sarcopenia]], [[Social influence]], [[GLP-1 agonist]], [[SHBG]]

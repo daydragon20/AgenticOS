@@ -39,4 +39,4 @@ afleveringen: 5
 - **Rapport bouwen**: Lees de kamer en zie de emotionele toestand van de ander. → Zet je eigen lijst opzij en vraag wat er in zijn hoofd speelt. → Help met wat hij nodig heeft en verklein onzekerheid. → Doe wat je beloofde en kom terug met een terugkoppeling. — [[0533 - Secret Service Agent Never Label Someone A Narcissist! This Habit Makes P]] `1:08:26`
 
 ## Verwant
-[[Framing]], [[Entrepreneurship]], [[Leadership]], [[Influence]], [[Gaslighting]], [[Manipulation]], [[Habit]], [[Career]], [[Experience good]], [[Uncertainty]], [[Scarcity]], [[Data]], [[Friction]], [[Psychological moonshot]], [[Self-awareness]]
+[[Entrepreneurship]], [[Framing]], [[Leadership]], [[Influence]], [[Gaslighting]], [[Manipulation]], [[Ikea effect]], [[Storytelling]], [[Personal branding]], [[Game theory]], [[Experience good]], [[Data]], [[Signaling]], [[Communication skills]], [[Novelty]]

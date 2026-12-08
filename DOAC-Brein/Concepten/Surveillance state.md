@@ -19,4 +19,4 @@ afleveringen: 2
 - Volgens de gast zijn we in een strijd tussen de bankiers (Wall Street) en de 'tech bros' (Palantir, Larry Ellison, Peter Thiel, Sam Altman, Stargate) om de controle over ons voorstellingsvermogen. ⚠️ — [[0578 - WW3 Expert This Could Trigger Global Starvation]] `01:53:41`
 
 ## Verwant
-[[War of attrition]], [[Uranium enrichment]], [[International law]], [[Nuclear proliferation]], [[Burden sharing]], [[Strongman multipolar world]], [[Intelligence]], [[Corroboration]], [[Autonomous weapons]], [[Proxy warfare]], [[Title 10 vs Title 50]], [[Strong leader vs strong arm]], [[Regime change]], [[Circular reporting]], [[Echo chamber]]
+[[War of attrition]], [[Echo chamber]], [[Cognitive dissonance]], [[Strong leader vs strong arm]], [[Circular reporting]], [[Disinformation]], [[Supply chain risk]], [[Regime change]], [[Nuclear deterrence]], [[Nuclear proliferation]], [[Intelligence]], [[Proxy warfare]], [[Strongman multipolar world]], [[Sovereignty]], [[Title 10 vs Title 50]]

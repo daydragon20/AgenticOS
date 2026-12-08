@@ -19,4 +19,4 @@ afleveringen: 1
 - **Liegen herkennen via afwijkingen**: Observeer eerst hoe iemand normaal praat en gebaart. → Stel een vraag die de persoon mogelijk niet wil beantwoorden. → Let op plotse veranderingen: handen weg, stilvallen, minder bewegen. → Stel vervolgvragen in plaats van door te gaan; zie het niet als bewijs. — [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]] `1:25:10`
 
 ## Verwant
-[[Predators]], [[Parenting]], [[Career]], [[Boundaries]], [[Special mindset]], [[Mentorship]], [[Paralinguistics]], [[Red flags]], [[Uncertainty]], [[Lie detection]], [[Rumination]], [[Leadership]], [[Conflict]], [[Self-awareness]], [[Self-focus]]
+[[Body language]], [[Resilience]], [[Intuition]], [[Fear]], [[Environment]], [[Relationships]], [[Habit]], [[Identity mindset]], [[Conflict]], [[Confidence]], [[Red flags]], [[Uncertainty]], [[Boundaries]], [[Predators]], [[Cognitive load]]

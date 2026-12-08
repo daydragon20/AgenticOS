@@ -20,4 +20,4 @@ afleveringen: 1
 - AI is een krachtig hulpmiddel, zoals vuur en de drukpers: goed en slecht gebruik. AI heeft geen eigen standpunt (ze geeft per dag andere antwoorden) en zal de kunstenaar niet vervangen, maar kan mensen helpen die denken dat ze niet creatief zijn. — [[0617 - How Do You Know When Your Art Is Actually Finished]] `1:28:45`
 
 ## Verwant
-[[Meditation]], [[Synchronicity]], [[Risk taking]], [[Creative process]], [[Feedback]], [[Comparison]], [[Indefensibility]], [[Artificial intelligence]], [[Identity]], [[Work ethic]], [[Quitting]], [[Perfectionism]], [[Time horizon]], [[Reset]], [[Procrastination]]
+[[Indefensibility]], [[Comparison]], [[Creative process]], [[Intuition]], [[Deadline]], [[Creativity]], [[Spirituality]], [[Identity]], [[Procrastination]], [[Meditation]], [[Artificial intelligence]], [[Feedback]], [[Self-trust]], [[Mental health]], [[Intrinsic motivation]]

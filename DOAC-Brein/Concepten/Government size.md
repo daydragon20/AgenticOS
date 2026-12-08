@@ -15,4 +15,4 @@ afleveringen: 1
 - Zijn grootste angst voor Canada is een 'kikker in kokend water': geblokkeerd potentieel en verdwijnende kansen; voor het Westen dat het zijn fundamentele principes (Magna Carta) verlaat; persoonlijk dat zijn kinderen iets overkomt. — [[0568 - Pierre Poilievre Why He Says the Economy Is About to Collapse]] `1:52:35`
 
 ## Verwant
-[[GDP per capita]], [[Inflation]], [[Occupational licensing]], [[Leadership]], [[Tariffs]], [[Monetary policy]], [[Fertility rate]], [[Cantillon effect]], [[Stoicism]], [[Wokeism]], [[Meritocracy]], [[Authenticity]], [[Regulation]], [[Theory of Moral Sentiments]], [[Geopolitics]]
+[[Wokeism]], [[Adoption]], [[Monetary policy]], [[Immigration]], [[Tariff]], [[GDP per capita]], [[Inflation]], [[Fertility rate]], [[Resource wealth]], [[Universal basic income]], [[Geopolitics]], [[Regulation]], [[Stoicism]], [[Thucydides Trap]], [[Artificial intelligence]]

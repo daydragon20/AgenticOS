@@ -17,4 +17,4 @@ afleveringen: 1
 - Een Chinese waarnemer waarschuwde het Westen dat het enige verschil met China is dat het Westen geen centrale regering heeft die de technologie oplegt, nog niet. ⚠️ — [[0586 - Christian Apologist The Truth About Christianity (And Why Atheism Is Fadi]] `01:13:00`
 
 ## Verwant
-[[Artificial general intelligence]], [[Trauma & rouw]], [[Technologie & AI]], [[Narrow AI]], [[Image of God]], [[Problem of evil]], [[Evidence-based trust]], [[Grace]], [[Transhumanism]], [[Meaning of life]], [[Job displacement]], [[Hell]], [[Resurrection]], [[Reductionism]], [[Atheism]]
+[[Forgiveness]], [[Reductionism]], [[Atheism]], [[Trauma & rouw]], [[Narrow AI]], [[Creativity]], [[Image of God]], [[Problem of evil]], [[Grace]], [[Evidence-based trust]], [[Hell]], [[Artificial general intelligence]], [[Technologie & AI]], [[Brain hemispheres]], [[Meaning of life]]

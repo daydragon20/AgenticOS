@@ -17,4 +17,4 @@ afleveringen: 1
 - **Moeders beleggingsstrategie (Georgette)**: Neem 20% van je wekelijkse inkomen opzij → Zet het in twee soorten bezit: dividendbetalende large caps en lange Telco-obligaties (7 jaar, 6,5-8%) → Houd maximaal 5% in een enkel aandeel of obligatie en verkoop terug als het eroverheen loopt → Houd maximaal 20% in een sector → Raak het hoofdbedrag niet aan, leef alleen van dividend en rente → Houd dit tientallen jaren vol — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `49:43`
 
 ## Verwant
-[[Compound interest]], [[First impression]], [[Discipline]], [[Platform ecosystem]], [[Budgeting]], [[Motivation]], [[Diversification]], [[Alternative assets]], [[Pitching]], [[Leadership]], [[Data]], [[Divorce]], [[Personal brand]], [[Prioritization]], [[Technology policy]]
+[[Active listening]], [[Luck]], [[Emotional regulation]], [[Signal-to-noise ratio]], [[Motivation]], [[Resilience]], [[Exit]], [[Hiring]], [[Intuition]], [[Data]], [[Negotiation]], [[Bitcoin]], [[Mortgage]], [[Frugality]], [[Work-life balance]]

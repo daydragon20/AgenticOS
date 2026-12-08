@@ -21,4 +21,4 @@ afleveringen: 1
 - Geld motiveerde hem niet echt; wat hem dreef was zijn vader niet gelijk geven. Hij werkte maanden extreem lang dagen in zijn gym en wist dat teruggaan betekende dat zijn vader hem zou 'bezitten'. — [[0235 - The Man That Makes Millionaires How To Turn $1,000 Into $100 Million! Ale]] `54:56`
 
 ## Verwant
-[[Market selection]], [[Finite and infinite games]], [[Capital]], [[Skill stacking]], [[Input-output thinking]], [[Impulse control]], [[Leverage]], [[Autonomy]], [[Niche]], [[Sales]], [[Hedonic adaptation]], [[Empathy]], [[Expectation]], [[Value equation]], [[Resilience]]
+[[Niche]], [[Resilience]], [[Deliberate practice]], [[Input-output thinking]], [[Flow]], [[Scarcity and urgency]], [[Finite and infinite games]], [[Offer]], [[Hedonic adaptation]], [[Leverage]], [[Skill stacking]], [[Empathy]], [[Value equation]], [[Market selection]], [[Sales]]

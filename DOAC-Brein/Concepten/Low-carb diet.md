@@ -29,4 +29,4 @@ afleveringen: 3
 - **Eenvoudige maaltijdopbouw bij insulineresistentie**: Kies een eiwitbron als basis (kip, eieren). → Voeg groene groente toe die je lekker vindt. → Maak het smakelijk met vet (boter, olijfolie, volvette mayonaise). → Check pakjes op koolhydraten: elke 4 g is bij benadering een theelepel suiker. — [[0581 - Fatty Liver Expert Your Liver Is Filling With Fat Right Now - Dr David Un]] `52:58`
 
 ## Verwant
-[[Intermittent fasting]], [[Insulin resistance]], [[Magnesium]], [[Infidelity]], [[Performance anxiety]], [[Self-awareness]], [[Social connection]], [[Black box thinking]], [[Luck]], [[Biohacking]], [[Comfort zone]], [[Cancel culture]], [[Objectivity]], [[Father-child relationship]], [[Inequality]]
+[[Intermittent fasting]], [[Carbohydrate]], [[Magnesium]], [[Insulin resistance]], [[Luck]], [[Relative age effect]], [[Genetics]], [[Deliberate practice]], [[Upward social comparison]], [[Personal responsibility]], [[Age discrimination]], [[Social connection]], [[NAD]], [[Obesity]], [[Self-awareness]]

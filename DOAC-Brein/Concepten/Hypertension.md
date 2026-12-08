@@ -34,4 +34,4 @@ afleveringen: 5
 - In de SPRINT-trial bleef bij actieve bloeddrukverlaging met medicatie (ACE-remmer) grijze stof en cognitie behouden; 120/80 is de gouden standaard. — [[0552 - Cognitive Decline Expert The Disease That Starts in Your 30s but Kills Yo]] `37:54`
 
 ## Verwant
-[[Inflammation]], [[Dopamine]], [[Alzheimer's disease]], [[Sleep]], [[Insulin resistance]], [[Aging]], [[Sedentary behavior]], [[Sugar]], [[Strength training]], [[Omega-3]], [[Mitochondria]], [[Cortisol]], [[Circadian rhythm]], [[Longevity]], [[Hormone replacement therapy]]
+[[Dopamine]], [[Alzheimer's disease]], [[Inflammation]], [[Sleep]], [[Insulin resistance]], [[Strength training]], [[Sedentary behavior]], [[Aging]], [[Sugar]], [[Mitochondria]], [[Cortisol]], [[Omega-3]], [[Circadian rhythm]], [[Longevity]], [[Hormone replacement therapy]]

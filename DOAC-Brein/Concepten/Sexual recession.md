@@ -16,4 +16,4 @@ afleveringen: 1
 - Het aantal koppels dat geen seks wil is niet fundamenteel veranderd; wat verandert is de aandacht. Seks is het gevolg van zeven andere dingen: praten, lachen, kussen, kijken, aanraken en belang voor elkaar. — [[0482 - The Sex Expert (Esther Perel) The Relationship Crisis No One Talks About]] `45:59`
 
 ## Verwant
-[[Infidelity]], [[Trust]], [[Conflict]], [[Loneliness]], [[Workplace culture]], [[Social atrophy]], [[Rejection]], [[Confidence]], [[Trauma]], [[Dating apps]], [[Empathic witness]], [[Identity]], [[Eroticism]], [[Attention]], [[Belonging]]
+[[Pornography]], [[Resilience]], [[Loneliness]], [[Eroticism]], [[Masculinity]], [[Conflict]], [[Confidence]], [[Identity]], [[Self-care]], [[Workplace culture]], [[Attention]], [[Social atrophy]], [[Monogamy]], [[Trauma]], [[Ambiguous loss]]

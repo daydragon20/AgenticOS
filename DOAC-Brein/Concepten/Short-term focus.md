@@ -23,4 +23,4 @@ afleveringen: 1
 - **Marathon in mijlpalen denken**: Denk niet aan de volle 26 mijl → Richt je op de eerstvolgende mijlmarkering → Bij 18-19 mijl: ga naar 20 → Na 20: nog 21, 22, 23 → Kijk pas na afloop terug — [[0059 - Eddie Hearn on Selling Matchroom For 5 Billion]] `41:32`
 
 ## Verwant
-[[Parenting]], [[Fear of failure]], [[Competitiveness]], [[Passion]], [[Relentlessness]], [[Self-awareness]], [[Self-acceptance]], [[Success]], [[Work-life balance]], [[Chaos as stability]], [[Family business]], [[Anxiety]], [[Social media]], [[Celebrity]], [[Boxing business]]
+[[Boxing business]], [[Work-life balance]], [[Fear of failure]], [[Competitiveness]], [[Self-awareness]], [[Mental health]], [[Relentlessness]], [[Celebrity]], [[Family business]], [[Anxiety]], [[Social media]], [[Parenting]], [[Success]], [[Self-acceptance]], [[Legacy]]

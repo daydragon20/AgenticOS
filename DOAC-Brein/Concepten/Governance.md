@@ -20,4 +20,4 @@ afleveringen: 1
 - Het doel is niet technologie afschaffen maar dat de bedrijven geen imperia blijven: een eerlijke waardeuitwisseling tussen bedrijf en werker, gebruiker en toeleverancier. — [[0566 - AI Whistleblower How AI Companies Are Misleading the Public]] `1:59:38`
 
 ## Verwant
-[[Artificial general intelligence]], [[Career ladder]], [[Access journalism]], [[Open-source alternatives]], [[Narrow AI]], [[Autonomous vehicles]], [[AI hype]], [[Mythmaking]], [[Data center]], [[Labor displacement]], [[Existential risk]], [[Scaling]], [[Regulation]], [[Sam Altman]], [[Human-in-the-loop]]
+[[OpenAI]], [[Labor displacement]], [[Statistical model]], [[Jagged frontier]], [[Access journalism]], [[Environmental justice]], [[Reinforcement learning]], [[Narrow AI]], [[Data annotation]], [[Regulation]], [[AI hype]], [[Data center]], [[Artificial general intelligence]], [[Sam Altman]], [[Existential risk]]

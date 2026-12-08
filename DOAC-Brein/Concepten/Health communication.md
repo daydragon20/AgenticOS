@@ -12,4 +12,4 @@ afleveringen: 1
 - Ze schreef Menopausing omdat documentaires niet genoeg mensen bereikten; ze wilde een naslagwerk met gecontroleerde feiten, geschreven met een arts. — [[0210 - Davina McCall “I was doing cocaine with my mum at 15!”]] `1:21:19`
 
 ## Verwant
-[[Career]], [[Narcotics Anonymous]], [[Boundaries]], [[Menopause]], [[Self-discovery]], [[Attachment style]], [[Hypothyroidism]], [[Free speech]], [[Breast cancer]], [[Touch]], [[Purpose]], [[Relationships]], [[Hormone replacement therapy]], [[Cancel culture]], [[Fame]]
+[[Brain fog]], [[Forgiveness]], [[Resilience]], [[Regret]], [[Narcotics Anonymous]], [[Proactivity]], [[Society]], [[Relationships]], [[Breast cancer]], [[Hypothyroidism]], [[Terminal illness]], [[Boundaries]], [[Self-care]], [[Fame]], [[Career]]

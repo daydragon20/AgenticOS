@@ -29,4 +29,4 @@ afleveringen: 4
 - **Sociale spier trainen**: Leg je telefoon weg → Ga ongeveer tien keer per maand naar echte sociale situaties → Voel lichaamstaal en non-verbale signalen → Accepteer dat het in het begin moeilijk is — [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]] `1:00:30`
 
 ## Verwant
-[[Loneliness]], [[Parenting]], [[Politics]], [[Relationships]], [[Social media]], [[Masculinity]], [[Mental health]], [[Motivation]], [[Pornography]], [[Communication]], [[Attraction]], [[Imposter syndrome]], [[U-curve of happiness]], [[Generation Z]], [[Inequality]]
+[[Loneliness]], [[Relationships]], [[Masculinity]], [[Mental health]], [[Social media]], [[Parenting]], [[Politics]], [[Motivation]], [[Pornography]], [[Communication]], [[Regret]], [[U-curve of happiness]], [[Dopamine]], [[Dating]], [[Generation Z]]

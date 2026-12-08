@@ -17,4 +17,4 @@ afleveringen: 2
 - Geldhoeveelheid in Canada verdubbelde in tien jaar (1,4 naar 2,8 biljoen) tegen 13% meer woningen; hij noemt dit de reden dat dingen duurder worden, en het Cantillon-effect zorgt dat eerste ontvangers van nieuw geld profiteren. ⚠️ — [[0568 - Pierre Poilievre Why He Says the Economy Is About to Collapse]] `42:38`
 
 ## Verwant
-[[Inflation]], [[Meritocracy]], [[Housing affordability]], [[Capital flight]], [[Technology disruption]], [[Education system]], [[Baby boomers]], [[Personal brand]], [[Profit shifting]], [[Social mobility]], [[Remote work]], [[Economic freedom]], [[Monopoly]], [[Wealth inequality]], [[Government spending]]
+[[Inflation]], [[Housing affordability]], [[Meritocracy]], [[Government spending]], [[Voting]], [[Wealth tax]], [[Austerity]], [[Economic freedom]], [[Capital flight]], [[Education system]], [[Wealth inequality]], [[Personal agency]], [[Wealth creation]], [[Middle class]], [[Entrepreneurship]]

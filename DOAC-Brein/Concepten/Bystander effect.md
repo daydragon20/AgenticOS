@@ -13,4 +13,4 @@ afleveringen: 1
 - Het brein is gemaakt voor kleine stammen van enkele honderden mensen; in grote steden verdwijnt empathie en het bystander-effect treedt op, en verwijdering van de natuur hangt volgens hem samen met meer mentale en fysieke ziekte. ⚠️ — [[0421 - The Leading Body Language & Behaviour Expert Manipulation Tricks The Mili]] `1:54:37`
 
 ## Verwant
-[[Habit]], [[Discipline]], [[Habituation]], [[PCP model]], [[Loneliness]], [[FATE model]], [[Blink rate]], [[Milgram experiment]], [[Elicitation]], [[Confidence]], [[Novelty]], [[Mindfulness]], [[Comfort]], [[Composure]], [[Authority]]
+[[Cognitive dissonance]], [[Social needs]], [[Novelty]], [[Habit]], [[Dopamine]], [[Blink rate]], [[Loneliness]], [[PCP model]], [[Confidence]], [[Identity]], [[Mindfulness]], [[Fractionation]], [[Composure]], [[Baseline]], [[Communication]]

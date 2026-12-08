@@ -12,4 +12,4 @@ afleveringen: 1
 - Zijn angst voor de dood is niet aanwezig; wel angst voor het gemis voor wie hij liefheeft. Hij heeft meerdere bijna-doodervaringen gehad en ziet zijn beslissingen als bron van iets goeds, dus geen spijt. — [[0081 - Ben Fogle - Overcoming My Lifelong Battle With Self-doubt]] `1:34:45`
 
 ## Verwant
-[[Jealousy]], [[Fear of failure]], [[Independence]], [[Loss of control]], [[Education system]], [[Preventive therapy]], [[Purpose]], [[Narrative control]], [[Authenticity]], [[Mood]], [[Hedonic adaptation]], [[Self-confidence]], [[Human connection]], [[Default state]], [[Social connection]]
+[[Regret]], [[Nature therapy]], [[Growth mindset]], [[Relationships]], [[Endurance]], [[Online anonymity]], [[Confidence]], [[Fame]], [[Growth]], [[Honesty]], [[Movement]], [[SSRI]], [[Imposter syndrome]], [[Mental health]], [[Conflict resolution]]

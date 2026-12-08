@@ -14,4 +14,4 @@ afleveringen: 2
 - Een nucleair Iran moet worden voorkomen, bij voorkeur via diplomatie; het regime heeft nu minder capaciteit maar meer motivatie. Aan een uitweg is volgens hem een regionaal en internationaal partnerschap nodig voor vrije doorvaart zonder Amerikaanse troepen. ⚠️ — [[0603 - Pete Buttigieg Saving the American Dream Before Time Runs Out]] `22:11`
 
 ## Verwant
-[[Parenting]], [[Leadership]], [[Privilege and entitlement]], [[Accountability]], [[Attraction]], [[Career]], [[Boundaries]], [[Politics]], [[Workplace narcissism]], [[Rumination]], [[Euphoric recall]], [[Geluk]], [[Self-awareness]], [[Radical acceptance]], [[Change]]
+[[Parenting]], [[Leadership]], [[Workplace narcissism]], [[Change]], [[Gaslighting]], [[Privilege and entitlement]], [[Euphoric recall]], [[Communal narcissism]], [[Radical acceptance]], [[Social perceptiveness]], [[Dissociation]], [[Attraction]], [[Domestic violence]], [[Boundaries]], [[Career]]

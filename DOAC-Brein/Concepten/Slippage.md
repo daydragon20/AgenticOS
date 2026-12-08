@@ -37,4 +37,4 @@ afleveringen: 2
 - **Wekelijks ritueel van drie dingen**: Zet eenmaal per week (bijvoorbeeld op maandag) vijf minuten opzij. → Schrijf of stuur je partner drie dingen op die je aan haar of hem waardeert; elke week andere dingen. → Geavanceerd: noem drie momenten die week waarop je je geliefd voelde door de partner. → Noem drie dingen die de partner beter had kunnen doen, of vraag ernaar. → Eindig met iets leuks: drie dingen die zin in seks gaven. → Doe het schriftelijk als hardop te veel druk geeft. — [[0554 - World No.1 Divorce Lawyer This Is A Sign You’ll Divorce In 10 Years!]] `41:36`
 
 ## Verwant
-[[Parenting]], [[Prenuptial agreement]], [[Communication]], [[Infidelity]], [[Uncertainty]], [[Divorce]], [[Social comparison]], [[Gaslighting]], [[Wedding]], [[Marriage]], [[Alimony]], [[Wealth structuring]], [[Identity]], [[Acceptance]], [[Hospice care]]
+[[Parenting]], [[Communication]], [[Prenuptial agreement]], [[Social comparison]], [[Resilience]], [[Marriage]], [[Gaslighting]], [[Divorce]], [[Wedding]], [[Identity]], [[Uncertainty]], [[Memento mori]], [[Sexual intimacy]], [[Acceptance]], [[Wealth structuring]]

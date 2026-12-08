@@ -14,4 +14,4 @@ afleveringen: 1
 - Zijn verslaving was dezelfde als eten: sinds hij negen of tien was verving hij het ene met het andere; niets vult het gat in de ziel, ook succes niet. — [[0238 - Josh Peck The Drake & Josh Child Star Opens Up + Shares The Truth Behind]] `50:00`
 
 ## Verwant
-[[Emotional eating]], [[Attachment style]], [[Humor]], [[Cause and effect]], [[Service]], [[Alcoholics Anonymous]], [[Absent father]], [[Action]], [[Rejection]], [[Fatherhood]], [[Sobriety]], [[Therapy]], [[Self-esteem]], [[Addiction]], [[Forgiveness]]
+[[Gradual change]], [[Forgiveness]], [[Fatherhood]], [[Cause and effect]], [[Attachment style]], [[Emotional eating]], [[Sobriety]], [[Action]], [[Self-esteem]], [[Therapy]], [[Humor]], [[Alcoholics Anonymous]], [[Imperfection]], [[Absent father]], [[Rejection]]

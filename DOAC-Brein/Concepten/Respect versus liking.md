@@ -20,4 +20,4 @@ afleveringen: 1
 - Kies door wie je gemogen wilt worden: wil je gewaardeerd worden door respectabele mensen, dan win je; offers en identiteitsverlies horen daarbij. — [[0527 - The Woman Who Makes Millionaires Only 1% of People Do This! The PPF Frame]] `1:41:41`
 
 ## Verwant
-[[Skill acquisition]], [[Delegation]], [[Escapism]], [[Leadership]], [[Vision-Commitment-Execution]], [[Passive income]], [[Burnout]], [[Founder bottleneck]], [[Calendar]], [[Tell-Show-Let-Coach]], [[Growth market]], [[Women's wealth transfer]], [[Goal setting]], [[Stats]], [[Sales]]
+[[Stats]], [[Hiring]], [[Calendar]], [[Founder bottleneck]], [[Model-Mimic-Master-Multiply]], [[Escapism]], [[Financial literacy]], [[Be-do-have]], [[Passive income]], [[Artificial intelligence]], [[Burnout]], [[Vision-Commitment-Execution]], [[Goal setting]], [[Skill acquisition]], [[Core values]]

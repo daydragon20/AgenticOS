@@ -14,10 +14,10 @@ concepten:
   - "[[Compound interest]]"
   - "[[Target date fund]]"
   - "[[Index fund]]"
-  - "[[Diversificatie]]"
+  - "[[Diversification]]"
   - "[[Opportunity cost]]"
   - "[[Phantom costs]]"
-  - "[[Buy vs rent]]"
+  - "[[Rent vs buy]]"
   - "[[Fees]]"
   - "[[Automatisering]]"
   - "[[Emergency fund]]"
@@ -26,7 +26,7 @@ concepten:
   - "[[Prenup]]"
   - "[[Income growth]]"
   - "[[Scarcity of skills]]"
-  - "[[Impulsiviteit]]"
+  - "[[Impulsivity]]"
   - "[[Cryptocurrency]]"
   - "[[Trader vs investor]]"
 status: samengevat
@@ -44,19 +44,19 @@ Rijk worden vraagt geen genialiteit maar een paar eenvoudige gewoonten: vroeg be
 - Een rijk leven begint bij specifiek weten wat je wilt. Ramit schat dat minder dan 1% van de mensen dat scherp heeft; de meesten zeggen 'doen wat ik wil, wanneer ik wil'. Zonder concreet beeld klopt je uitgavenpatroon vaak niet met je bedoelingen. `09:50` — [[Rich life]]
 - Cijfers verraden onverenigbaarheid: iemand die 'vrijheid' wil maar een hypotheek van 30 jaar, autolening en schulden heeft, heeft zichzelf vastgeketend. Dat dissonantiemoment is nuttig om je waarden te onderzoeken. `07:45` — [[Rich life]], [[Conscious spending plan]]
 - Een rijk leven is een 'handgemaakte handschoen': wie het scherp ontwerpt, geeft extravagant uit aan wat hij liefheeft en snijdt meedogenloos in wat hem niet raakt. Voorbeeld: Ramit geeft veel uit aan hotels maar rijdt een auto van bijna 20 jaar oud. `10:22` — [[Rich life]]
-- Mensen kopen dingen deels op status; ontkennen is absurd. Maar voor grote aankopen (huis, auto) moet je de cijfers narekenen zodat je weet wat je werkelijk betaalt voor het gevoel. `14:34` — [[Status]], [[Buy vs rent]]
-- Het geloof dat een huis de beste belegging is komt uit decennia van maatschappelijke boodschap. Het 'oma kocht voor 100k en verkocht voor 1 miljoen'-verhaal vergeet onderhoud, inflatie, opportunity cost van de aanbetaling en rente. `16:08` — [[Buy vs rent]], [[Phantom costs]], [[Opportunity cost]]
-- In Ramits eigen voorbeeld zou kopen van dezelfde woning in New York zo'n 2,2 keer zo duur zijn als huren (bv. 6.400 per maand tegenover 3.000 huur). Hij belegde het verschil van ongeveer 3.400 en verdiende daarmee meer dan met kopen. `17:09` — [[Buy vs rent]], [[Opportunity cost]]
-- Een huis is een van de meest profielbepalende beslissingen. Verkopen brengt grote transactiekosten en werk met zich mee; je moet weten dat je er minstens 10 jaar blijft zodat die kosten uitgesmeerd worden, net als een dure jas die je 10 jaar draagt. `20:20` — [[Buy vs rent]]
-- Een huis kopen is niet verkeerd: Ramit zegt dat hij er zelf ooit een koopt, ook als dat een slechte financiële beslissing is. De kern: reken de grootste aankoop van je leven door en voel je nooit schuldig over huren. `19:15` — [[Buy vs rent]]
+- Mensen kopen dingen deels op status; ontkennen is absurd. Maar voor grote aankopen (huis, auto) moet je de cijfers narekenen zodat je weet wat je werkelijk betaalt voor het gevoel. `14:34` — [[Status]], [[Rent vs buy]]
+- Het geloof dat een huis de beste belegging is komt uit decennia van maatschappelijke boodschap. Het 'oma kocht voor 100k en verkocht voor 1 miljoen'-verhaal vergeet onderhoud, inflatie, opportunity cost van de aanbetaling en rente. `16:08` — [[Rent vs buy]], [[Phantom costs]], [[Opportunity cost]]
+- In Ramits eigen voorbeeld zou kopen van dezelfde woning in New York zo'n 2,2 keer zo duur zijn als huren (bv. 6.400 per maand tegenover 3.000 huur). Hij belegde het verschil van ongeveer 3.400 en verdiende daarmee meer dan met kopen. `17:09` — [[Rent vs buy]], [[Opportunity cost]]
+- Een huis is een van de meest profielbepalende beslissingen. Verkopen brengt grote transactiekosten en werk met zich mee; je moet weten dat je er minstens 10 jaar blijft zodat die kosten uitgesmeerd worden, net als een dure jas die je 10 jaar draagt. `20:20` — [[Rent vs buy]]
+- Een huis kopen is niet verkeerd: Ramit zegt dat hij er zelf ooit een koopt, ook als dat een slechte financiële beslissing is. De kern: reken de grootste aankoop van je leven door en voel je nooit schuldig over huren. `19:15` — [[Rent vs buy]]
 - Jongeren die net afstuderen: verhuis naar waar de actie is, meestal een grote stad, voor banen, relaties en stilzwijgende kennis. Wie vastzit aan een gekocht huis kan dat niet. `21:52` — [[Carrière & werk]]
-- Over ongeveer 100 jaar zou vastgoed ruwweg inflatie hebben gevolgd, licht erboven; dat is verrassend omdat mensen inflatie en kosten niet meerekenen. `22:55` ⚠️ *betwist* — [[Buy vs rent]]
+- Over ongeveer 100 jaar zou vastgoed ruwweg inflatie hebben gevolgd, licht erboven; dat is verrassend omdat mensen inflatie en kosten niet meerekenen. `22:55` ⚠️ *betwist* — [[Rent vs buy]]
 - Een adviseur van 1% per jaar neemt over een heel leven ongeveer 28% van je beleggingsrendement; 2% neemt meer dan 55%. Geld werkt tegen-intuïtief: meer betalen levert hier juist slechter rendement op. `23:25` — [[Fees]]
 - Het gaat bij beleggen niet om entertainment: traders verliezen geld, beleggers behandelen het als verf zien drogen. Beleggingsapps die tot handelen aanzetten zijn gamificatie die je schaadt. `29:06` — [[Trader vs investor]]
 - Beleggingen horen niet als pinrekening te worden gezien. Een vriendin trok na twee maanden haar fonds leeg voor een creditcardrekening; Ramit zegt dat de mentale houding en de rekeningstructuur het probleem zijn. `33:47` — [[Emergency fund]], [[Automatisering]]
 - Beurs-rendement over ~100 jaar: ongeveer 10-11% per jaar, ~7-8% na inflatie. Ramit rekent zelf met 7% om nooit teleurgesteld te raken. `35:48` — [[Compound interest]], [[Index fund]]
 - Tijd weegt zwaarder dan bedrag: bij beleggen is het vroeg beginnen de belangrijkste factor, en menselijke intuïtie begrijpt compounding niet, dus rekenmachines blazen mensen om. `57:03` — [[Compound interest]]
-- Meer rendement jagen is geen goed idee: 13% uit een PE-fonds najagen is hoogstwaarschijnlijk alles verliezen. Rekenen met 7% is conservatief en veilig; wat telt is vroeg starten en het bedrag. `42:04` — [[Compound interest]], [[Diversificatie]]
+- Meer rendement jagen is geen goed idee: 13% uit een PE-fonds najagen is hoogstwaarschijnlijk alles verliezen. Rekenen met 7% is conservatief en veilig; wat telt is vroeg starten en het bedrag. `42:04` — [[Compound interest]], [[Diversification]]
 - Warren Buffett heeft volgens Ramit (via Morgan Housel) het overgrote deel van zijn vermogen na zijn 60e verdiend, door heel jong te beginnen en 60+ jaar te laten compounderen. `43:08` ⚠️ *betwist* — [[Compound interest]]
 - Vermogen opbouwen kost geen genialiteit: vroeg beginnen, elke maand fors beleggen en kosten laag houden. Wie 30, 40 of 45 is moet nu beginnen. `43:41` — [[Compound interest]], [[Fees]], [[Automatisering]]
 - Wie over 30 jaar arm zal zijn: belegt niet, voelt zich overweldigd, praat veel over geld maar leest nooit een boek erover, en gelooft dat alleen rijken beleggen. `44:13` — [[Money psychology]]
@@ -67,7 +67,7 @@ Rijk worden vraagt geen genialiteit maar een paar eenvoudige gewoonten: vroeg be
 - Een grafisch ontwerper in Manchester die nachtclubflyers maakte voor 50-100 dollar verdiende na verhuizen naar Dubai en luxe-ontwerp ordes van grootte meer (50.000 in plaats van 500 per project). `56:01` — [[Scarcity of skills]], [[Income growth]]
 - Inkomen groeit via discontinue sprongen (nieuwe markt, nieuwe vaardigheid, partnerschap), beleggen groeit via tijd. We denken fout over beide: 20% erbij is niets vergeleken met 5x. `57:03` — [[Income growth]], [[Compound interest]]
 - Zodra je de basistaal van geld kent en je eigen gevoelens (status, luxe, veiligheid), kun je als van een afstand naar het schaakbord kijken en 'wat als'-vragen stellen die bij je rijke leven passen. `58:37` — [[Rich life]], [[Money psychology]]
-- Crypto: mensen die er helemaal op inzetten zagen diversificatie als saai en verloren veel. Delen van je portefeuille waar je plezier in hebt (crypto, een stuk, de bar van je vriend) mogen, maar beperkt. `1:00:10` — [[Cryptocurrency]], [[Diversificatie]]
+- Crypto: mensen die er helemaal op inzetten zagen diversificatie als saai en verloren veel. Delen van je portefeuille waar je plezier in hebt (crypto, een stuk, de bar van je vriend) mogen, maar beperkt. `1:00:10` — [[Cryptocurrency]], [[Diversification]]
 - We delen successen, bijna nooit verliezen: schaamte over geldverlies is het tegenovergestelde van status. Daardoor lijkt het alsof iedereen iets weet wat jij niet weet. `1:02:15` — [[Status]], [[Money psychology]]
 - Na de crypto-hype van 2023 vroeg Ramit op Twitter wie geld had verloren; hij kreeg minder dan drie reacties. Mensen delen successen, nauwelijks verliezen. `1:01:13` ⚠️ *betwist* — [[Cryptocurrency]], [[Status]]
 - Geld op mensen en gezondheid uitgeven is wat je zegt dat je belangrijk vindt: als relaties en gezondheid belangrijk zijn, moeten ze in je uitgaven terug te vinden zijn. Ramits regel: geen limiet op gezondheid en onderwijs. `1:09:59` — [[Rich life]], [[Conscious spending plan]]
@@ -82,15 +82,15 @@ Rijk worden vraagt geen genialiteit maar een paar eenvoudige gewoonten: vroeg be
 - Als je partner weigert een prenup zelfs te bespreken, is er mogelijk een groter waardeverschil. Je mag iemand niet afrekenen op één eerste reactie; zoek eerst de achterliggende reden. `1:23:24` — [[Prenup]]
 - Mannen beleggen volgens Ramit vaker agressiever en vrouwen conservatiever (veiligheid en zekerheid); maar sociaal-economische klasse is een andere belangrijke as. `1:25:59` — [[Money psychology]]
 - Rijke mensen zijn vaak in meerdere domeinen heel goed: ze zijn op tijd, bereiden zich voor en zijn sociaal vaardig. Het idee dat topmensen thuis een ramp zijn is een geruststellend verhaal. `1:29:01` — [[Money psychology]]
-- Wie waarschijnlijk nooit zijn rijke leven bereikt: omringd door mensen die je kleinhouden, impulsief zonder lange termijn en zonder persoonlijke visie ('ik wil een rode Ferrari, gewoon omdat het cool is'). `1:30:34` — [[Impulsiviteit]], [[Rich life]]
+- Wie waarschijnlijk nooit zijn rijke leven bereikt: omringd door mensen die je kleinhouden, impulsief zonder lange termijn en zonder persoonlijke visie ('ik wil een rode Ferrari, gewoon omdat het cool is'). `1:30:34` — [[Impulsivity]], [[Rich life]]
 - Een rijk leven overkomt je niet: je moet het ontwerpen. Door geld in te zetten kun je taken die je niet wilt (zoals wassen of bagage) oplossen en je ideale week intentioneel inrichten. `1:34:12` — [[Rich life]]
 
 ## Concreet advies
 - **Schrijf op een napje je vier kerngetallen: vaste lasten, sparen, beleggen en guilt-free spending.** — De getallen tonen waar je prioriteiten en je uitgaven niet kloppen. **Hoe:** Neem 15 minuten, schat bij benadering je bedragen als percentage van je nettoloon. Streef: vaste lasten 50-60%, sparen 5-10%, beleggen 5-10% (of meer), guilt-free spending 20-35%. `06:12` — [[Conscious spending plan]]
 - **Formuleer je rijke leven zo specifiek mogelijk, ook welke dingen je extravagant wilt uitgeven en waar je mercilessly op bezuinigt.** — Zonder concreet beeld spaar of geef je blind uit. **Hoe:** Beschrijf concreet (waar, met wie, welke stoel in het vliegtuig, wat doe je op een perfecte zaterdag) in plaats van 'vrijheid'; gebruik geld om taken weg te nemen die je niet wilt doen. `09:19` — [[Rich life]]
-- **Reken voor je een huis koopt de volledige kosten en vergelijk met huren plus beleggen.** — Een huis is vaak een slechtere belegging dan mensen denken; het kan wel een gevoelsmatig goede beslissing zijn. **Hoe:** Tel 50% extra op de hypotheek voor onderhoud, rente, belasting en dakreparatie over de tijd (Ramits schatting). Plan minimaal 10 jaar in dezelfde plek te blijven. Bij verhuur: alleen als de cashflow positief is. *(voor: Iedereen die overweegt te kopen)* `17:40` — [[Buy vs rent]], [[Phantom costs]], [[Opportunity cost]]
+- **Reken voor je een huis koopt de volledige kosten en vergelijk met huren plus beleggen.** — Een huis is vaak een slechtere belegging dan mensen denken; het kan wel een gevoelsmatig goede beslissing zijn. **Hoe:** Tel 50% extra op de hypotheek voor onderhoud, rente, belasting en dakreparatie over de tijd (Ramits schatting). Plan minimaal 10 jaar in dezelfde plek te blijven. Bij verhuur: alleen als de cashflow positief is. *(voor: Iedereen die overweegt te kopen)* `17:40` — [[Rent vs buy]], [[Phantom costs]], [[Opportunity cost]]
 - **Gebruik een compound-interestcalculator om te zien wat vroeg beleggen doet.** — De mens begrijpt compounding niet intuïtief; de uitkomst is verrassend groot. **Hoe:** Zoek 'compound interest calculator' (bv. MoneyChimp), vul begin, jaarlijks bedrag, jaren en 7% in. `36:20` — [[Compound interest]]
-- **Kies één target date fund bij een goedkope broker en stort er elke maand automatisch geld in.** — Eén fonds is automatisch gespreid en wordt conservatiever; je hoeft zelf niets te kiezen. **Hoe:** Zoek bij Vanguard, Fidelity, Schwab (of in het VK bv. Hargreaves Lansdown) het fonds dat bij je pensioenjaar past (bv. 2065). Open een account, stort een eerste bedrag en zet een automatische maandelijkse overschrijving op. *(voor: Beginnende beleggers)* `27:01` — [[Target date fund]], [[Index fund]], [[Diversificatie]], [[Automatisering]]
+- **Kies één target date fund bij een goedkope broker en stort er elke maand automatisch geld in.** — Eén fonds is automatisch gespreid en wordt conservatiever; je hoeft zelf niets te kiezen. **Hoe:** Zoek bij Vanguard, Fidelity, Schwab (of in het VK bv. Hargreaves Lansdown) het fonds dat bij je pensioenjaar past (bv. 2065). Open een account, stort een eerste bedrag en zet een automatische maandelijkse overschrijving op. *(voor: Beginnende beleggers)* `27:01` — [[Target date fund]], [[Index fund]], [[Diversification]], [[Automatisering]]
 - **Beleg minstens 5-10% van je nettoloon automatisch; begin met 5% als dat al krap voelt.** — Ramit zegt dat hij in elk budget minstens 5% kan vinden; automatisch is makkelijker dan tandenpoetsen. **Hoe:** Stel een automatische maandelijkse overboeking in van je betaalrekening naar je beleggingsrekening. Heb je geen idee hoeveel, begin met 5% en verhoog met inkomen. `32:14` — [[Automatisering]], [[Compound interest]]
 - **Controleer je beleggingen hooguit elke drie tot zes maanden, op desktop, en verwijder beleggingsapps van je telefoon.** — Dagelijks kijken en handelen is gokken en leidt tot verlies. **Hoe:** Log in, kijk, en pas niets aan. Vergelijk met het laten garen van een kalkoen in de oven: niet in prutsen. `30:09` — [[Trader vs investor]]
 - **Richt een geautomatiseerde rekeningstructuur in voor al je geld.** — Dan hoef je er niet meer over na te denken en blijft beleggingsgeld onaangeroerd. **Hoe:** Loon naar betaalrekening; automatisch naar spaarrekeningen per doel (vakantie, auto, aanbetaling), naar de beleggingsrekening, naar guilt-free spending, en je creditcardrekening wordt automatisch betaald. Instellen kost een paar weken. `34:17` — [[Automatisering]], [[Emergency fund]]
@@ -98,7 +98,7 @@ Rijk worden vraagt geen genialiteit maar een paar eenvoudige gewoonten: vroeg be
 - **Houd je kosten laag: kies goedkope fondsen en reken adviseurkosten door.** — Bij beleggen krijg je niet beter door meer te betalen. **Hoe:** Zoek een 'investment cost calculator' en vul een fee van 1% in om te zien dat dit zo'n 28% van je levenslange rendement kost. `23:56` — [[Fees]]
 - **Verhoog je inkomen: vraag klanten om verwijzingen, bied extra diensten, organiseer groepssessies en verleng de duur van klanten met een aanbod voor een langere periode.** — Zo verhoog je zowel nieuwe klanten als de waarde per klant en dus je omzet per uur. **Hoe:** Voorbeeld personal trainer: meal planning voor +200 per maand of een samenwerking met een bezorgdienst, een gratis zaterdagsessie met vrienden, en een zesmaandsplan met 5% korting. *(voor: Zelfstandigen en dienstverleners)* `48:50` — [[Income growth]]
 - **Zet je vaardigheden in waar ze schaars en dus meer waard zijn.** — Dezelfde uren leveren vaak veelvoud op. **Hoe:** Zoek een markt, branche of locatie waar jouw skill zeldzaam is (bv. schrijver in biotech, ontwerper in Dubai) en pas aan. `52:56` — [[Scarcity of skills]], [[Income growth]]
-- **Beperk crypto of losse aandelen tot een klein 'plezier'-deel van een goed gespreide portefeuille.** — Je moet je risico beperken; je wilt 60-70 jaar kunnen blijven spelen. **Hoe:** Ramit noemt 1, 2 of maximaal 5% van de portefeuille. *(niet voor: Mensen die alles in één munt willen stoppen)* `1:00:10` — [[Cryptocurrency]], [[Diversificatie]]
+- **Beperk crypto of losse aandelen tot een klein 'plezier'-deel van een goed gespreide portefeuille.** — Je moet je risico beperken; je wilt 60-70 jaar kunnen blijven spelen. **Hoe:** Ramit noemt 1, 2 of maximaal 5% van de portefeuille. *(niet voor: Mensen die alles in één munt willen stoppen)* `1:00:10` — [[Cryptocurrency]], [[Diversification]]
 - **Houd een noodfonds van een jaar aan in een gewone spaarrekening.** — Voor echte noodgevallen. **Hoe:** Contant geld op een liquide spaarrekening; Ramit noemt een jaar conservatief maar geeft hem slaap. `1:04:18` — [[Emergency fund]]
 - **Betaal grote doelen die je belangrijk vindt (bruiloft, reis, ring) met opgebouwd geld in plaats van schuld.** — Voor wat belangrijk is wil je dat prijs niet de eerste zorg is. **Hoe:** Zet maandelijks automatisch geld opzij voor het doel, jaren van tevoren. `1:04:50` — [[Automatisering]]
 - **Maak persoonlijke geldregels zodat je niet elke keer opnieuw hoeft te beslissen.** — Een regel scheelt voortdurende afwegingen en past bij jouw rijke leven. **Hoe:** Voorbeelden van Ramit: koop elk boek dat je interesseert zonder te twijfelen; businessclass bij vluchten boven 4 uur; koop het beste en gebruik het zo lang mogelijk; geen limiet op gezondheid en onderwijs. `1:05:20` — [[Rich life]], [[Conscious spending plan]]
@@ -217,7 +217,7 @@ Rijk worden vraagt geen genialiteit maar een paar eenvoudige gewoonten: vroeg be
 - The Diary of a CEO: The 33 Laws of Business and Life - Steven Bartlett
 
 ## Concepten
-[[Conscious spending plan]], [[Rich life]], [[Compound interest]], [[Target date fund]], [[Index fund]], [[Diversificatie]], [[Opportunity cost]], [[Phantom costs]], [[Buy vs rent]], [[Fees]], [[Automatisering]], [[Emergency fund]], [[Status]], [[Money psychology]], [[Prenup]], [[Income growth]], [[Scarcity of skills]], [[Impulsiviteit]], [[Cryptocurrency]], [[Trader vs investor]]
+[[Conscious spending plan]], [[Rich life]], [[Compound interest]], [[Target date fund]], [[Index fund]], [[Diversification]], [[Opportunity cost]], [[Phantom costs]], [[Rent vs buy]], [[Fees]], [[Automatisering]], [[Emergency fund]], [[Status]], [[Money psychology]], [[Prenup]], [[Income growth]], [[Scarcity of skills]], [[Impulsivity]], [[Cryptocurrency]], [[Trader vs investor]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Nieuwsgierig in plaats van oordelen]] *(7 afl.)*

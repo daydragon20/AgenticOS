@@ -21,4 +21,4 @@ afleveringen: 2
 - Bezuinigen op federale uitgaven blijkt politiek bijna onmogelijk: zelfs Elon Musks poging stuitte op een Congres dat niet wil bezuinigen, in beide partijen. — [[0611 - David Friedberg US Decline and Why Socialism Is Coming Next]] `1:34:32`
 
 ## Verwant
-[[Inflation]], [[Wealth tax]], [[Capital flight]], [[Monetary policy]], [[Technology disruption]], [[Education system]], [[Baby boomers]], [[Personal brand]], [[Profit shifting]], [[Social mobility]], [[Remote work]], [[Economic freedom]], [[Monopoly]], [[Meritocracy]], [[Wealth inequality]]
+[[Wealth tax]], [[Inflation]], [[Voting]], [[Austerity]], [[Monetary policy]], [[Economic freedom]], [[Capital flight]], [[Education system]], [[Wealth inequality]], [[Personal agency]], [[Wealth creation]], [[Middle class]], [[Entrepreneurship]], [[Inheritance tax]], [[Mental health]]

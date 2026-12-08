@@ -14,4 +14,4 @@ afleveringen: 1
 - Arme ondernemers slagen vaker: ze hebben iets te bewijzen en gaan zorgvuldig met geld om. Rijke kinderen halen makkelijk geld op en spenderen minder zorgvuldig; geen enkele rijke ondernemer in haar portfolio slaagde. ⚠️ — [[0204 - Barbara Corcoran Turning $1,000 to $1 Billion!]] `58:30`
 
 ## Verwant
-[[Career]], [[Motivation]], [[Firing]], [[Publicity]], [[Imposter syndrome]], [[Praise]], [[Emotional intelligence]], [[Systems]], [[Work-life balance]], [[Gender bias]], [[Self-talk]], [[Individualized management]], [[Dyslexia]], [[Team building]], [[Competitive advantage]]
+[[Motivation]], [[Resilience]], [[Negativity]], [[Praise]], [[Hiring]], [[Investing in founders]], [[Ambition]], [[Marketing]], [[Work-life balance]], [[Firing]], [[Emotional intelligence]], [[Incumbent disruption]], [[Team building]], [[Career]], [[Entrepreneurship]]

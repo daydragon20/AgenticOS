@@ -21,4 +21,4 @@ afleveringen: 3
 - De nagellaklijn faalde omdat hij de markt niet juist zag; bij Onnit zag hij het wel goed. Wat je niet kunt zien (adversity) komt als monsters uit het gras en bepaalt of je bedrijf overleeft. — [[0242 - How I Built A $400 Million Company With Joe Rogan! (Incredible Story) Aub]] `39:38`
 
 ## Verwant
-[[Leadership]], [[Failure]], [[Purpose]], [[Decision making]], [[Resilience]], [[Community]], [[Strengths]], [[Parenting]], [[Relationships]], [[Networking]], [[Sleep]], [[Communication]], [[Entrepreneurship]], [[Reframing]], [[Marginal gains]]
+[[Leadership]], [[Failure]], [[Resilience]], [[Community]], [[Decision making]], [[Strengths]], [[Purpose]], [[Relationships]], [[Habit]], [[Entrepreneurship]], [[Networking]], [[Parenting]], [[Communication]], [[Sleep]], [[Lifelong learning]]

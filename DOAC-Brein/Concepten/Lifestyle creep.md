@@ -14,4 +14,4 @@ afleveringen: 1
 - Mensen die huren beleggen het verschil meestal niet: ze huren een duurder appartement en geven alles uit, en hebben in hun midden-30 geen vermogen. ⚠️ — [[0550 - Early Retirement Expert A House Vs Stocks, Here's The Truth!]] `29:25`
 
 ## Verwant
-[[Compound interest]], [[Estate planning]], [[Pay yourself first]], [[Automatic investing]], [[Latte factor]], [[Subscription]], [[Dream account]], [[Forced savings]], [[Index fund]], [[Emergency fund]], [[Prenuptial agreement]], [[Asset allocation]], [[Leverage]], [[Target date fund]], [[Mortgage]]
+[[Estate planning]], [[Subscription]], [[Mortgage]], [[Debt]], [[Retirement account]], [[Automatic investing]], [[Financial literacy]], [[Compound interest]], [[Latte factor]], [[Leverage]], [[Asset allocation]], [[Forced savings]], [[Debt snowball]], [[Social Security]], [[Pay yourself first]]

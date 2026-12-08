@@ -14,4 +14,4 @@ afleveringen: 1
 - Hancock zegt dat hij het idee van groepsimmuniteit actief heeft gedood in de interne discussie, en dat hij vanaf het begin op een vaccin vertrouwde omdat er al een ebolavaccin was uit hetzelfde Oxford-werk. ⚠️ — [[0121 - Matt Hancock Opens Up About His Affair, Mistakes & The Pandemic]] `1:04:14`
 
 ## Verwant
-[[Misinformation]], [[Accountability]], [[Public communication]], [[Vaccine development]], [[Empathy]], [[Expertise vs representation]], [[Stress]], [[Psychological safety]], [[Elitism]], [[Hindsight bias]], [[Authenticity]], [[Dyslexia]], [[Leadership]], [[Decision-making under uncertainty]]
+[[Leadership]], [[Dyslexia]], [[Hindsight bias]], [[Authenticity]], [[Vaccine development]], [[Public communication]], [[Stress]], [[Elitism]], [[Psychological safety]], [[Decision-making under uncertainty]], [[Accountability]], [[Misinformation]], [[Empathy]], [[Expertise vs representation]]

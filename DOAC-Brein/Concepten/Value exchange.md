@@ -18,4 +18,4 @@ afleveringen: 1
 - Zelfs sterk communiceren compenseert niet als je de partner niet geeft wat ze nodig heeft, en als je dat wel geeft is weinig communicatie nodig; veel kan non-verbaal. Als je moeite hebt op de datingmarkt, ben je te kieskeurig of is je waardeaanbod onvoldoende voor wat je wilt: wil je meer, dan moet je meer geven. — [[0379 - The Dating Doctor Start Dating Like It's Your Job!, Dating Apps Are Impac]] `2:15:06`
 
 ## Verwant
-[[Attraction]], [[Status]], [[Crisis of disappointment]], [[Non-transactable goods]], [[Loneliness]], [[Vulnerability]], [[Attachment]], [[Functional analysis]], [[Pickup artistry]], [[Novelty]], [[Rejection]], [[Seduction]], [[Pornography addiction]], [[Compromise]], [[Contrarian thinking]]
+[[Attachment]], [[Forgiveness]], [[Cognitive dissonance]], [[Marketing]], [[Crisis of disappointment]], [[Novelty]], [[Loneliness]], [[Masculinity]], [[Attraction]], [[Functional analysis]], [[Foot-in-the-door]], [[Compromise]], [[Addiction]], [[Acceptance]], [[Artificial intelligence]]

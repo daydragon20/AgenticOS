@@ -14,4 +14,4 @@ afleveringen: 1
 - Over discriminatie: hij stelt dat overheidsbarrières (huisvesting, licenties, zachte misdaadbeleid) minderheden het hardst raken en dat een vrije markt de beste kans geeft; op een vraag over 200% hogere hypotheekafwijzing voor zwarte aanvragers zegt hij dat zulke bankiers 'dom' zijn, waarop de host terugwerpt dat DEI al decennia bestaat. ⚠️ — [[0568 - Pierre Poilievre Why He Says the Economy Is About to Collapse]] `1:39:05`
 
 ## Verwant
-[[GDP per capita]], [[Inflation]], [[Occupational licensing]], [[Leadership]], [[Tariffs]], [[Monetary policy]], [[Fertility rate]], [[Cantillon effect]], [[Stoicism]], [[Meritocracy]], [[Authenticity]], [[Regulation]], [[Government size]], [[Theory of Moral Sentiments]], [[Geopolitics]]
+[[Adoption]], [[Monetary policy]], [[Immigration]], [[Tariff]], [[GDP per capita]], [[Inflation]], [[Fertility rate]], [[Resource wealth]], [[Universal basic income]], [[Geopolitics]], [[Regulation]], [[Government size]], [[Stoicism]], [[Thucydides Trap]], [[Artificial intelligence]]

@@ -13,4 +13,4 @@ afleveringen: 1
 - Ongeveer 97% van het onderzoek naar verlangen gaat over vrouwen. Dat laat veel mannen onbehandeld en legt een oneerlijke last bij vrouwen, terwijl de aanname dat mannen altijd willen niet klopt. ⚠️ — [[0305 - Esther Perel (Love & Sex Expert) Why Men Love Porn More Than Their Partne]] `1:09:04`
 
 ## Verwant
-[[Outsourcing of needs]], [[Infidelity]], [[Conflict]], [[Loneliness]], [[Negative sentiment override]], [[Figure-eight loop]], [[Attachment]], [[Novelty]], [[Uncertainty tolerance]], [[Pursuer-distancer dynamic]], [[Trauma]], [[Maintenance sex]], [[Eroticism]], [[Interdependence]], [[Relationship]]
+[[Attachment]], [[Pornography]], [[Relationships]], [[Novelty]], [[Loneliness]], [[Eroticism]], [[Play]], [[Conflict]], [[Bids for connection]], [[Free play]], [[Figure-eight loop]], [[Pursuer-distancer dynamic]], [[Relational pattern]], [[Trauma]], [[Ambiguous loss]]

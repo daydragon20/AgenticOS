@@ -23,7 +23,7 @@ concepten:
   - "[[Online harassment]]"
   - "[[Money]]"
   - "[[Contentment]]"
-  - "[[Love language]]"
+  - "[[Love languages]]"
   - "[[Trust]]"
   - "[[Codependency]]"
   - "[[Relationship breakup]]"
@@ -85,8 +85,8 @@ Jim leerde uit een jeugd met een gewelddadige, onvoorspelbare vader dat je dezel
 - Anonimiteit haalt gevolgen weg; zodra iemand gevolgen ziet (een reactie, een bericht), verandert zijn gedrag, zoals de Facebook-troll die geen toestemming gaf zijn bericht te delen. `1:08:03` — [[Online harassment]]
 - Een vaste identificatie bij het aanmaken van een account (paspoort) zou volgens Steven en Jim het grootste deel van online haat wegnemen omdat gevolgen aan gedrag worden gekoppeld. `1:04:26` ⚠️ *betwist* — [[Online harassment]]
 - Mild negatieve reacties met humor beantwoorden (ik leef nog, wie ben jij?) ontwapent mensen: ze voelen zich gezien en keren vaak om, zonder dat hij echte negativiteit beantwoordt. `1:06:29` — [[Online harassment]]
-- Als je partner jou echt waardeert, volstaat een klein bericht; Jim heeft het nodig te weten dat zijn inzet gewaardeerd wordt, en gedoogd worden is zijn nachtmerrie. `1:16:22` — [[Love language]], [[Trust]]
-- In een gezonde relatie wil je de ander, je hebt haar niet nodig; dat verschil scheidt gezonde liefde van codependency, en beide partners leven onafhankelijk maar vormen een goed team. `1:20:34` — [[Codependency]], [[Love language]]
+- Als je partner jou echt waardeert, volstaat een klein bericht; Jim heeft het nodig te weten dat zijn inzet gewaardeerd wordt, en gedoogd worden is zijn nachtmerrie. `1:16:22` — [[Love languages]], [[Trust]]
+- In een gezonde relatie wil je de ander, je hebt haar niet nodig; dat verschil scheidt gezonde liefde van codependency, en beide partners leven onafhankelijk maar vormen een goed team. `1:20:34` — [[Codependency]], [[Love languages]]
 - Succes is voor Jim niet meer roem maar tevredenheid: eruit komen zonder onnodige stress en tevreden zijn met wat hij heeft, met zijn gezin en vrienden in overvloed maar zijn carrière nog onrustig. `1:23:08` — [[Contentment]]
 - Je faalt alleen als je het nooit probeert; wie een goede poging deed heeft beter gepresteerd dan de meesten, en niemand kan meer doen dan zijn best (ook een slechte dag is je best van die dag). `1:24:39` — [[Failure]]
 - Je baan is wat je doet, niet wie je bent; labels (YouTuber, ondernemer) pasten in een hokje omdat media een woord nodig hebben, en onze hersenen categoriseren om te kunnen functioneren. `1:26:12` — [[Identity]], [[Stereotyping]]
@@ -106,7 +106,7 @@ Jim leerde uit een jeugd met een gewelddadige, onvoorspelbare vader dat je dezel
 - **Wees prettig om mee te werken.** — Dat levert herhaalopdrachten en houdt je langer in de business. **Hoe:** Kom op tijd, zeg alsjeblieft en dankjewel, laat ego thuis. `37:50` — [[Ego]], [[Hard work]]
 - **Kies bij online haat voor 'never explain, never complain' en ga niet in de modder met varkens.** — Verdedigen kost energie en de trollen genieten ervan. **Hoe:** Reageer niet op de meeste haat; als een grens wordt overschreden (bedreiging tegen je naasten) maak je een bewust voorbeeld zonder namen. `1:02:21` — [[Online harassment]]
 - **Beantwoord milde negatieve reacties met humor.** — Mensen worden ontwapend als ze gezien worden. **Hoe:** Citeer of retweet het bericht en reageer luchtig. `1:06:29` — [[Online harassment]]
-- **Kies een partner die je waardeert en verlaat een partner die je alleen tolereert.** — Wie zijn waarde niet erkend ziet, geeft zichzelf voor niets weg. **Hoe:** Vraag erkenning en ontvang het, ook in kleine berichten. *(niet voor: Wie zijn eigenwaarde vooral van de ander laat afhangen (codependent))* `1:16:22` — [[Love language]], [[Trust]]
+- **Kies een partner die je waardeert en verlaat een partner die je alleen tolereert.** — Wie zijn waarde niet erkend ziet, geeft zichzelf voor niets weg. **Hoe:** Vraag erkenning en ontvang het, ook in kleine berichten. *(niet voor: Wie zijn eigenwaarde vooral van de ander laat afhangen (codependent))* `1:16:22` — [[Love languages]], [[Trust]]
 - **Bespreek geen oud conflict herhaaldelijk met de buitenwereld; laat ongefundeerde geruchten los.** — Het bewijst niets en het definieert niemand. **Hoe:** Houd het kort ('we zijn uit elkaar gegroeid') en respecteer de ex. `1:10:08` — [[Relationship breakup]]
 - **Zie de wereld als neutraal in plaats van gevaarlijk.** — Het levert in de moderne samenleving meer op dan catastrofaal denken. **Hoe:** Neem aan dat iemand die rent een bus wil halen, niet vlucht. `1:27:44` — [[Anxiety]]
 - **Weet je waarde en wees er bescheiden over.** — Dat voorkomt ego-problemen en geeft vrijheid om te stoppen. **Hoe:** Bepaal wat je tijd en werk waard zijn, maar onthoud dat de wereld zonder jou doorgaat. `40:59` — [[Ego]], [[Identity]]
@@ -193,7 +193,7 @@ Jim leerde uit een jeugd met een gewelddadige, onvoorspelbare vader dat je dezel
 > Never explain, never complain.
 
 ## Concepten
-[[Domestic abuse]], [[Generational trauma]], [[Empathy]], [[Self-awareness]], [[Therapy]], [[Worry]], [[Workaholism]], [[Anxiety]], [[Independence]], [[Ego]], [[Identity]], [[Online harassment]], [[Money]], [[Contentment]], [[Love language]], [[Trust]], [[Codependency]], [[Relationship breakup]], [[Parenting]], [[Social media]], [[Imposter syndrome]], [[Stereotyping]], [[Failure]], [[Hard work]], [[Resilience]], [[Mental health]], [[Work-life balance]]
+[[Domestic abuse]], [[Generational trauma]], [[Empathy]], [[Self-awareness]], [[Therapy]], [[Worry]], [[Workaholism]], [[Anxiety]], [[Independence]], [[Ego]], [[Identity]], [[Online harassment]], [[Money]], [[Contentment]], [[Love languages]], [[Trust]], [[Codependency]], [[Relationship breakup]], [[Parenting]], [[Social media]], [[Imposter syndrome]], [[Stereotyping]], [[Failure]], [[Hard work]], [[Resilience]], [[Mental health]], [[Work-life balance]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Partner die je aanvult]] *(9 afl.)*

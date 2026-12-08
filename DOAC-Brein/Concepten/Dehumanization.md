@@ -20,4 +20,4 @@ afleveringen: 2
 - Polarisatie: onderken dat je out-group-leden ook in een andere groep (surfen, honden, geboorteplaats) met je deelt; dit houdt het sociale circuit actief, terwijl dehumanisering (dakloze, vijand) dat circuit dempt. — [[0574 - Stanford Neuroscientist What Forgetting Your Dreams Says About Your Brain]] `1:21:20`
 
 ## Verwant
-[[Social media]], [[Compound interest]], [[Status]], [[Attachment style]], [[Financial independence]], [[Self-awareness]], [[Future self]], [[Social comparison]], [[Passive income]], [[Purpose]], [[Savings]], [[Index fund]], [[Contentment]], [[Reasonable versus rational]], [[Regret minimization]]
+[[Social media]], [[Social comparison]], [[Future self]], [[Reasonable versus rational]], [[Arrival fallacy]], [[Signaling]], [[Dopamine]], [[Compound interest]], [[Attachment style]], [[Passive income]], [[Savings]], [[Regret minimization]], [[Self-awareness]], [[Contentment]], [[Trade-offs]]

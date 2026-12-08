@@ -46,4 +46,4 @@ afleveringen: 6
 - **Kleine-stappen-verandering (schoenen naar de deur)**: Dag 1: zet je sneakers voor je bed → Dag 2: zet ze buiten je slaapkamerdeur → Dag 3: zet ze in de keuken → Dag 4: trek ze aan → Dag 5: loop ermee naar buiten → Daarna: loop naar de hoek en terug; bouw uit — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `1:02:04`
 
 ## Verwant
-[[Trauma]], [[Confidence]], [[Dopamine]], [[Communication]], [[Chronic pain]], [[Willpower]], [[Emotion regulation]], [[Psychological reactance]], [[Procrastination]], [[Addiction]], [[Sleep]], [[Identity]], [[Career]], [[Leadership]], [[Purpose]]
+[[Trauma]], [[Dopamine]], [[Confidence]], [[Communication]], [[Emotional regulation]], [[Psychological reactance]], [[Procrastination]], [[Addiction]], [[Chronic pain]], [[Sleep]], [[Willpower]], [[Identity]], [[Exercise]], [[Career]], [[Decision making]]

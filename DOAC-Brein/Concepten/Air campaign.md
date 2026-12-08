@@ -16,4 +16,4 @@ afleveringen: 1
 - Alles wat bovengronds staat (launchers, schepen) kan de VS binnen dagen vernietigen. Iran heeft zijn drones en raketten diep begraven, waardoor de laatste 10-20% of meer niet te raken is en de aanvallen op schepen in Hormuz doorgaan. — [[0571 - Are We Heading Into A Ground War With Iran The 70% Probability You Need T]] `10:57`
 
 ## Verwant
-[[Ground war]], [[Inflation]], [[Escalation trap]], [[Oil supply shock]], [[Decapitation strategy]], [[Horizontal escalation]], [[Nuclear Non-Proliferation Treaty]], [[Sunk cost]], [[Polarization]], [[Legitimacy shock cycle]], [[Rally around the flag]], [[Nuclear deterrence]], [[Diplomatic spoiler]], [[Security guarantor]], [[Strait of Hormuz]]
+[[Inflation]], [[Decapitation strategy]], [[Diplomatic spoiler]], [[Nuclear deterrence]], [[Ground war]], [[Nuclear enrichment]], [[Balance of power]], [[Multipolarity]], [[Oil supply shock]], [[Legitimacy shock cycle]], [[Security guarantor]], [[Escalation trap]], [[NATO]], [[Nuclear Non-Proliferation Treaty]], [[Strait of Hormuz]]

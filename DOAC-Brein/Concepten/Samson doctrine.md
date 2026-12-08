@@ -13,4 +13,4 @@ afleveringen: 1
 - Zijn voorkeursuitkomst is dat Iran Israëls kernwapens uitschakelt, want dat haalt de nucleaire optie uit de regio. Hij noemt dit ook het waarschijnlijkste scenario en geeft toe dat hij hoopt dat hij gelijk heeft. ⚠️ — [[0569 - Will Iran's War Trigger A Global Famine In 3 Months]] `59:12`
 
 ## Verwant
-[[Energy and GDP]], [[Mutually assured destruction]], [[Fertilizer]], [[Semiconductor]], [[Cooperation and competition]], [[Liquefied natural gas]], [[Capitalism]], [[Universal basic income]], [[Inequality]], [[Artificial intelligence]], [[Self-sufficiency]], [[Jevons paradox]], [[Bitcoin]], [[Seneca cliff]], [[Decapitation strike]]
+[[Biosphere]], [[Helium]], [[Bitcoin]], [[Mutually assured destruction]], [[Universal basic income]], [[Famine]], [[Artificial intelligence]], [[Boom and bust cycle]], [[Self-sufficiency]], [[Narcissistic personality disorder]], [[Strait of Hormuz]], [[Semiconductor]], [[Seneca cliff]], [[Inequality]], [[Cooperation and competition]]

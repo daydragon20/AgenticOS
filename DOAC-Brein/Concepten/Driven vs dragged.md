@@ -17,4 +17,4 @@ afleveringen: 1
 - Emotioneel trekt het litteken uit armoede en schaamte Bartlett naar de hustle, ook al weet hij logisch dat relaties belangrijker zijn; onderscheid tussen gedreven (intentioneel) en gesleept (angst). — [[0261 - JACKASS Star Steve-O A SHOCKING Story Of Unaddressed Childhood Trauma, 3-]] `1:34:30`
 
 ## Verwant
-[[Twelve-step program]], [[Stand-up comedy]], [[Wealth]], [[Alcoholism]], [[Honesty]], [[Attachment]], [[Survivor guilt]], [[Psychosis]], [[Childhood trauma]], [[Relationships]], [[Mindfulness]], [[Fame]], [[Anxiety]], [[Hedonic adaptation]], [[Self-worth]]
+[[Attachment]], [[Longevity]], [[Genetics]], [[Wealth]], [[Childhood trauma]], [[Relationships]], [[Recovery]], [[Parent-child relationship]], [[Mortality]], [[Resentment]], [[Spirituality]], [[Attention seeking]], [[Mindfulness]], [[Fame]], [[Hedonic adaptation]]

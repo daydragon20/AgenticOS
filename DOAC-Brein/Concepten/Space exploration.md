@@ -14,4 +14,4 @@ afleveringen: 1
 - Er is geen businesscase voor Mars; het is ongeveer een biljoen dollar, een reis van negen maanden met minimale energie en een retour van drie tot vijf jaar. Toerisme naar de maan (een week) vindt hij wel denkbaar. ⚠️ — [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]] `58:52`
 
 ## Verwant
-[[Parenting]], [[Meaning]], [[Astrology]], [[Curiosity]], [[Black hole]], [[God of the gaps]], [[Free will]], [[Extraterrestrial life]], [[Stardust]], [[Simulation hypothesis]], [[Longevity escape velocity]], [[Cosmic perspective]], [[Social media]], [[Artificial intelligence]], [[Mortality]]
+[[Regret]], [[Critical thinking]], [[Community]], [[Mortality]], [[Creativity]], [[Objective truth]], [[Cosmic perspective]], [[God of the gaps]], [[Artificial intelligence]], [[Free will]], [[Wisdom]], [[Simulation hypothesis]], [[Basic research]], [[Social media]], [[Parenting]]

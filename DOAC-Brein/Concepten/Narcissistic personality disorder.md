@@ -18,4 +18,4 @@ afleveringen: 3
 - Het patroon van dreigen, pauzeren en 'ze bellen mij' bij Iran lijkt op wat Trump bij de tariefplannen deed; de gast denkt dat hij een gouden brug zoekt om weg te komen en dat hij projecteert dat Iran net als hij reageert. ⚠️ — [[0569 - Will Iran's War Trigger A Global Famine In 3 Months]] `50:23`
 
 ## Verwant
-[[Parenting]], [[Career]], [[Boundaries]], [[Rumination]], [[Leadership]], [[Self-awareness]], [[Capitalism]], [[Authenticity]], [[Trauma]], [[Empathy]], [[Privilege and entitlement]], [[Accountability]], [[Attraction]], [[Politics]], [[Workplace narcissism]]
+[[Boundaries]], [[Career]], [[Self-awareness]], [[Parenting]], [[Trauma]], [[Empathy]], [[Leadership]], [[Rumination]], [[Authenticity]], [[Capitalism]], [[Workplace narcissism]], [[Change]], [[Gaslighting]], [[Privilege and entitlement]], [[Euphoric recall]]

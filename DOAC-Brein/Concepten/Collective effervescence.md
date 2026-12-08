@@ -13,4 +13,4 @@ afleveringen: 1
 - Brené Brown spreekt van collectieve effervescentie: ook introverte mensen halen meer energie uit de groep dan ze toegeven. — [[0067 - The Secret To Loving Your Work with Bruce Daisley]] `02:34`
 
 ## Verwant
-[[Employee engagement]], [[Career]], [[Loneliness]], [[Social connection]], [[Remote work]], [[Burnout]], [[Childhood trauma]], [[Autonomy]], [[Regulation]], [[Corporate culture]], [[Ego depletion]], [[Content moderation]], [[Team size]], [[Default mode network]], [[Meaning and purpose]]
+[[Content moderation]], [[Resilience]], [[Employee engagement]], [[Childhood trauma]], [[Loneliness]], [[Regulation]], [[Creativity]], [[Social connection]], [[Career]], [[Meaning and purpose]], [[Burnout]], [[Affect]], [[Default mode network]], [[Happiness]], [[Ego depletion]]

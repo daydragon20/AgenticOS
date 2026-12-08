@@ -14,4 +14,4 @@ afleveringen: 1
 - Verslavende dingen worden snel genuttigd (shots, crystal meth, tabak); langzaam vrijkomende middelen (methylfenidaat) niet. De zachtheid van UPF geeft een snelle voedingsinhit. — [[0292 - The Junk Food Doctor This Food Is Worse Than Smoking! & This Diet Prevent]] `1:11:07`
 
 ## Verwant
-[[Parenting]], [[Satiety]], [[Food industry]], [[Marketing to children]], [[Calorie deficit]], [[Food addiction]], [[Artificial sweetener]], [[Poverty]], [[Whole food]], [[Willpower]], [[Gut microbiome]], [[Exercise]], [[Constrained energy expenditure]], [[Dietary supplement]], [[Nagging]]
+[[Food addiction]], [[Whole food]], [[Marketing to children]], [[Exercise]], [[Processed food]], [[Obesity]], [[Food industry]], [[Gene-environment interaction]], [[Satiety]], [[Parenting]], [[Calorie deficit]], [[Poverty]], [[Ultra-processed food]], [[Nagging]], [[Artificial sweetener]]

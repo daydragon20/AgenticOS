@@ -29,4 +29,4 @@ afleveringen: 2
 - **Blueprint basisprincipe (meet, ingrijp, meet opnieuw)**: Meet baseline: fitness, bloedwaarden, biologische leeftijd, hersenen, slaap → Grijp in met de beste wetenschappelijk onderbouwde interventies → Meet opnieuw en pas dosering aan op de data → Houd een vaste dag aan: 100% slaap, perfecte voeding (Kate: 1.700 kcal), meer dan 60 supplementen, cardio en kracht per week — [[0297 - The Anti-Ageing Expert I Have The Erection Of An 18 Year Old!, This Food]] `1:10:03`
 
 ## Verwant
-[[Biological age]], [[Social norms]], [[Heart rate variability]], [[NAD]], [[Hair loss]], [[Sleep]], [[Longevity]], [[Caloric restriction]], [[Habit]], [[AI alignment]], [[Testosterone]], [[Relationships]], [[Posture]], [[Time-restricted eating]], [[Mortality]]
+[[Longevity]], [[NAD]], [[Social norms]], [[Hair loss]], [[Sleep]], [[Biological age]], [[Heart rate variability]], [[Time-restricted eating]], [[Voeding]], [[Caloric restriction]], [[Relationships]], [[Habit]], [[Mortality]], [[Creativity]], [[AI alignment]]

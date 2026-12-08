@@ -122,4 +122,4 @@ afleveringen: 29
 - **Jezelf uit het werk halen**: Bekijk je agenda en kies wat je kwijt wilt voor drie maanden. → Documenteer wat je doet met Vision-Commitment-Execution. → Train met tell-show-let-coach. → Meet dat de taak wordt gedaan zoals jij het deed. → Herhaal voor de volgende taak. — [[0527 - The Woman Who Makes Millionaires Only 1% of People Do This! The PPF Frame]] `51:32`
 
 ## Verwant
-[[Leadership]], [[Work-life balance]], [[Resilience]], [[Parenting]], [[Entrepreneurship]], [[Communication]], [[Purpose]], [[Imposter syndrome]], [[Focus]], [[Hiring]], [[Self-awareness]], [[Burnout]], [[Relationships]], [[Trauma]], [[Mental health]]
+[[Leadership]], [[Work-life balance]], [[Resilience]], [[Relationships]], [[Entrepreneurship]], [[Parenting]], [[Communication]], [[Imposter syndrome]], [[Purpose]], [[Hiring]], [[Focus]], [[Self-awareness]], [[Burnout]], [[Mental health]], [[Trauma]]

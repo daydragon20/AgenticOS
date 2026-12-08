@@ -42,4 +42,4 @@ afleveringen: 6
 - **Emotionele munt opbouwen**: Stuur liefdevolle berichtjes zonder verwachting → Geef een knuffel van 30 seconden → Geef een kus van 6 seconden → Plan een date night → Pas daarna eventueel om intimiteit vragen — [[0433 - Paul Brunson Women Need To Lower Their Standards! If They Have These 3 Tr]] `1:50:54`
 
 ## Verwant
-[[Communication]], [[Sleep]], [[Spontaneous desire]], [[Orgasm gap]], [[Dopamine]], [[Clitoris]], [[Stress]], [[Testosterone]], [[Pornography]], [[Pelvic floor]], [[Infidelity]], [[Performance anxiety]], [[Menopause]], [[Sensate focus]], [[Initiation]]
+[[Communication]], [[Sleep]], [[Clitoris]], [[Dopamine]], [[Orgasm gap]], [[Spontaneous desire]], [[Stress]], [[Pornography]], [[Pelvic floor]], [[Testosterone]], [[Relationships]], [[Sensate focus]], [[Monogamy]], [[Initiation]], [[Foreplay]]

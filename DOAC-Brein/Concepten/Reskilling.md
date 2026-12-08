@@ -23,4 +23,4 @@ afleveringen: 3
 - De meest onderschatte investering is een omscholingsmachine: de maatschappij kan grote groepen niet op schaal omscholen en niemand bouwt die capaciteit. — [[0557 - Why Did 9 Million Uber Drivers Just Get This Warning From Their CEO]] `1:34:26`
 
 ## Verwant
-[[Artificial intelligence]], [[Universal basic income]], [[Leadership]], [[Pattern recognition]], [[Job displacement]], [[Resilience]], [[War]], [[Meditation]], [[Intimacy]], [[Trust]], [[AI arms race]], [[Fiction (shared myths)]], [[Intelligence]], [[Free will]], [[Information diet]]
+[[Artificial intelligence]], [[Universal basic income]], [[Resilience]], [[Pattern recognition]], [[Job displacement]], [[Leadership]], [[Attention economy]], [[War]], [[Fiction (shared myths)]], [[Information diet]], [[Intimacy]], [[Cooperation]], [[Immortality]], [[Global order]], [[Meditation]]

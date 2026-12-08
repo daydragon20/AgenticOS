@@ -9,4 +9,4 @@ Britse oud-profvoetballer, manager en tv-presentator/pundit (jarenlang Sky Sport
 - [[0177 - Chris Kamara The Untold Heartbreaking Story Of A Football Legend]] — Chris Kamara vertelt over een moeilijke jeugd (armoede, gokkende vader, racisme, geweld thuis) en hoe hij zich door voetbal en hard werken omhoog werkte tot tv-icoon
 
 ## Belangrijkste concepten
-[[Apraxia of speech]], [[Hypothyroidism]], [[Racism]], [[Impostor syndrome]], [[Anxiety]], [[Domestic violence]], [[Gambling]], [[Resilience]], [[Work ethic]], [[Luck]], [[Marriage]], [[Parenting]], [[Vulnerability]], [[Grief]], [[Rehabilitation]]
+[[Apraxia of speech]], [[Hypothyroidism]], [[Racism]], [[Imposter syndrome]], [[Anxiety]], [[Domestic violence]], [[Gambling]], [[Resilience]], [[Work ethic]], [[Luck]], [[Marriage]], [[Parenting]], [[Vulnerability]], [[Grief]], [[Rehabilitation]]

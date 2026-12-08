@@ -19,4 +19,4 @@ afleveringen: 1
 - De vragen die mensen stellen verschuiven van 'is God echt?' naar 'is God goed?', mede door recente schandalen die laten zien dat kwaad echt is; C.S. Lewis: je noemt een lijn pas krom als je weet hoe een rechte eruitziet. — [[0561 - Christianity Expert The Historical Case for Jesus]] `2:07:29`
 
 ## Verwant
-[[Prayer]], [[New atheism]], [[Repentance]], [[Historical reliability of the Bible]], [[Biblical manuscripts]], [[Loneliness]], [[Expressive individualism]], [[Mythological drift]], [[Simulation theory]], [[Problem of evil]], [[Grace]], [[Faith]], [[Evolution]], [[Artificial intelligence]], [[Identity]]
+[[Repentance]], [[Community]], [[Evolution]], [[Loneliness]], [[Problem of evil]], [[Identity]], [[Grace]], [[Meaning and purpose]], [[Hell]], [[Intelligent design]], [[Artificial intelligence]], [[Prayer]], [[Gratitude]], [[Resurrection]], [[New atheism]]

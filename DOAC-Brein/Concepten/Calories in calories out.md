@@ -31,4 +31,4 @@ afleveringen: 3
 - Beweging verhoogt de honger in de meeste mensen niet betrouwbaar; de echte valkuil is psychologisch ('ik heb gerend dus ik verdien pizza en bier'). — [[0384 - The Muscle Building Expert “Creatine Loading Is a Waste Of Time!”, They’r]] `1:10:13`
 
 ## Verwant
-[[Longevity]], [[Insulin resistance]], [[Resistance training]], [[Supplements]], [[Sleep]], [[Intermittent fasting]], [[Metabolism]], [[Atherosclerosis]], [[Fasting glucose]], [[Sleep apnea]], [[Metabolic health]], [[HDL cholesterol]], [[Cardio]], [[Triglycerides]], [[Blood pressure]]
+[[Longevity]], [[Supplements]], [[Resistance training]], [[Insulin resistance]], [[Sleep]], [[Intermittent fasting]], [[Metabolism]], [[Whole food]], [[Sugar addiction]], [[Blood pressure]], [[Visceral fat]], [[Metabolic health]], [[Processed food]], [[Vegan diet]], [[Cardio]]

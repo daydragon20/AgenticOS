@@ -34,4 +34,4 @@ afleveringen: 6
 - Koude plons: weinig harde data; mogelijk wel spierherstel, en Sinclair voelt zich er helderder van. ⚠️ — [[0565 - Can You Really Reverse Aging The 8-Week Test That Made Cells 75% Younger]] `1:48:07`
 
 ## Verwant
-[[Intermittent fasting]], [[Insulin resistance]], [[Autonomic nervous system]], [[Chronic stress]], [[Melatonin]], [[Sauna]], [[Dopamine]], [[Protein]], [[Gut microbiome]], [[Exercise]], [[Ketogenic diet]], [[Ultra-processed food]], [[Visceral fat]], [[Sleep]], [[Circadian rhythm]]
+[[Intermittent fasting]], [[Insulin resistance]], [[Autonomic nervous system]], [[Chronic stress]], [[Visceral fat]], [[Dopamine]], [[Exercise]], [[Melatonin]], [[Protein]], [[Sauna]], [[Ultra-processed food]], [[Sleep]], [[Circadian rhythm]], [[Gut microbiome]], [[Ketogenic diet]]

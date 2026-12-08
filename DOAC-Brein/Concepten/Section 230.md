@@ -14,4 +14,4 @@ afleveringen: 1
 - Galloway: je zou Sectie 230-bescherming moeten schrappen voor algoritmisch versterkte inhoud; wie boven organisch bereik versterkt, maakt een redactionele keuze en is aansprakelijk bij laster. Kisin vindt platforms geen uitgevers en wil dat niet gelijkstellen. ⚠️ — [[0431 - EMERGENCY DEBATE What Trump’s Return Really Means for America & The Real]] `01:14:14`
 
 ## Verwant
-[[Parenting]], [[Inflation]], [[Free speech]], [[Net zero]], [[Loneliness]], [[Young men]], [[Surplus value]], [[Age verification]], [[Meritocracy]], [[Tax]], [[Echo chamber]], [[Social media]], [[Inequality]], [[Artificial intelligence]], [[DEI]]
+[[Energy]], [[Echo chamber]], [[Net zero]], [[Surplus value]], [[Inflation]], [[Society]], [[Loneliness]], [[Masculinity]], [[Entrepreneurship]], [[Free speech]], [[Education]], [[Artificial intelligence]], [[Social media]], [[Parenting]], [[Psychology]]

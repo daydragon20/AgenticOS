@@ -32,4 +32,4 @@ afleveringen: 3
 - Waarom Silicon Valley peptiden omarmt: mensen willen maximaal presteren, anabole steroïden hebben ernstige bijwerkingen, en peptiden zijn flexibeler te combineren, maar vergen nog veel doe-het-zelf. — [[0573 - Why Are Peptides Suddenly Everywhere The FDA Ban That Backfired]] `1:04:23`
 
 ## Verwant
-[[Insulin resistance]], [[Metabolic syndrome]], [[Sleep]], [[Telomere]], [[Erectile dysfunction]], [[Mediterranean diet]], [[Meditation]], [[Stress]], [[Saturated fat]], [[Added sugar]], [[Informed consent]], [[Loneliness]], [[Social connection]], [[Myocarditis]], [[Absolute risk reduction]]
+[[Insulin resistance]], [[Metabolic syndrome]], [[Sleep]], [[Erectile dysfunction]], [[Telomere]], [[Breathwork]], [[Loneliness]], [[Social connection]], [[Exercise]], [[Myocardial infarction]], [[Meditation]], [[Relative risk reduction]], [[Chronic inflammation]], [[Added sugar]], [[Conflict of interest]]

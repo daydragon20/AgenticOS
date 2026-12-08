@@ -15,4 +15,4 @@ afleveringen: 1
 - Een vermeende CIA-asset die in zijn show plots over Russische kernkoppen in de VS begon, vond hij verdacht: het kwam uit het niets en zou een ingevoegde zin kunnen zijn. ⚠️ — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]] `30:08`
 
 ## Verwant
-[[Courage]], [[Alignment]], [[Psychedelics]], [[Psilocybin]], [[Persistence]], [[Misinformation]], [[Purpose]], [[Ibogaine]], [[Integrity]], [[Work-life balance]], [[Adrenaline addiction]], [[Christianity]], [[Mindfulness]], [[Media influence]], [[Exorcism]]
+[[Fatherhood]], [[Christianity]], [[Alignment]], [[Courage]], [[Work-life balance]], [[Exorcism]], [[Geopolitics]], [[Mindfulness]], [[Entrepreneurship]], [[5-MeO-DMT]], [[Family]], [[Networking]], [[Integrity]], [[Decision making]], [[Persistence]]

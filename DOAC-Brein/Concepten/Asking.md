@@ -24,4 +24,4 @@ afleveringen: 1
 - **Netwerkdiner om joint ventures te boeken**: Nodig circa 30 invloedrijke mensen in jouw branche uit voor een diner dat sowieso plaatsvindt → Houd een korte speech over wie je bent en wat je lanceert → Loop rond met je agenda en boek een-op-eenafspraken → Laat die partners je lanceringsmail sturen naar hun databases → Voer meerdere lanceringsevenementen achter elkaar uit — [[0327 - The Money Making Expert The Exact Formula For Turning $100 Into $100k Per]] `34:03`
 
 ## Verwant
-[[Pitching]], [[Personal brand]], [[Business acquisition]], [[Vitality]], [[Social shedding]], [[Product-market fit]], [[Work-life balance]], [[Waiting list]], [[Demand generation]], [[Team building]], [[Deal structuring]], [[Revenue per employee]], [[Fail fast]], [[Asset]], [[Artificial intelligence]]
+[[Fail fast]], [[Environment]], [[Work-life balance]], [[Pitching]], [[Team building]], [[Product-market fit]], [[Artificial intelligence]], [[Demand generation]], [[Vitality]], [[Personal brand]], [[With or without you energy]], [[Asset]], [[Social shedding]], [[Ego]], [[Vendor financing]]

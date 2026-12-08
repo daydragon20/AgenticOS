@@ -11,4 +11,4 @@ Gedragsonderzoeker en bestsellerauteur (Captivate) van het lab Science of People
 - [[0614 - Vanessa Van Edwards The Conversation Habit That Makes Smart People Unlika]] — Gesprekken volgen een blauwdruk van drie niveaus (Dan McAdams): algemene feiten, persoonlijke zorgen en dromen, en je zelfnarratief
 
 ## Belangrijkste concepten
-[[Warmth and competence]], [[Eye contact]], [[Charisma]], [[Self-narrative]], [[Loneliness]], [[Active listening]], [[Nonverbal communication]], [[Ambiversion]], [[Resting face]], [[Micro-expression]], [[Facial feedback]], [[Emotional contagion]], [[Cue cycle]], [[Affect labeling]], [[Hand gestures]]
+[[Warmth and competence]], [[Eye contact]], [[Charisma]], [[Microexpression]], [[Self-narrative]], [[Loneliness]], [[Active listening]], [[Nonverbal communication]], [[Ambiversion]], [[Resting face]], [[Facial feedback]], [[Emotional contagion]], [[Cue cycle]], [[Affect labeling]], [[Hand gestures]]

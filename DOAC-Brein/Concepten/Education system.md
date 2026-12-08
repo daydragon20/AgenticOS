@@ -24,4 +24,4 @@ afleveringen: 3
 - Onderwijs mist de nieuwe economie: Priestley werd op school in een exclusion unit gezet door zijn zakendeals en vindt dat kinderen over online ondernemen, shops en YouTube moeten leren, niet Pythagoras. Stevenson zegt dat dat voor de meesten niet werkt omdat het succespercentage klein is. — [[0453 - EMERGENCY DEBATE They Lied About The Economy Recovering! Is A Financial A]] `1:56:07`
 
 ## Verwant
-[[Mental health]], [[Purpose]], [[Social media]], [[Exercise]], [[Remote work]], [[Jealousy]], [[Fear of failure]], [[Independence]], [[Loss of control]], [[Preventive therapy]], [[Narrative control]], [[Authenticity]], [[Mood]], [[Hedonic adaptation]], [[Self-confidence]]
+[[Mental health]], [[Relationships]], [[Exercise]], [[Social media]], [[Purpose]], [[Remote work]], [[Regret]], [[Nature therapy]], [[Growth mindset]], [[Endurance]], [[Online anonymity]], [[Confidence]], [[Fame]], [[Growth]], [[Honesty]]

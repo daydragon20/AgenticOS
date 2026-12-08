@@ -16,4 +16,4 @@ afleveringen: 1
 - Vaak denken we dat we onmotivatie hebben terwijl we in feite iets willen willen: we zouden het moeten willen maar willen het niet echt. — [[0184 - World Leading Life Coach 3 Steps To Figuring Out ANYTHING You Want Marie]] `35:19`
 
 ## Verwant
-[[Imago therapy]], [[Attachment style]], [[Ten-year test]], [[Figureoutable mindset]], [[Imposter syndrome]], [[Multi-passionate]], [[Burnout]], [[Consumption vs creation]], [[Action]], [[Childhood trauma]], [[Risk aversion]], [[Workaholism]], [[Authenticity]], [[Social media]], [[Can't vs won't]]
+[[Workaholism]], [[Intuition]], [[Ambition]], [[Childhood trauma]], [[Creativity]], [[Core belief]], [[Procrastination]], [[Ten-year test]], [[Can't vs won't]], [[Priorities]], [[Attachment style]], [[Imposter syndrome]], [[Burnout]], [[Risk aversion]], [[Time management]]

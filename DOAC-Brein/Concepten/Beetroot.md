@@ -16,4 +16,4 @@ afleveringen: 1
 - Bietensap werd bekend door de Olympische Spelen 2012; maar atleten dronken liters, kregen maagklachten en rode ontlasting. Veel bietenpoeders bevatten geen nitraat of nitriet ('dead beats') en dienden als placebo in de trials van de gast. Hij zegt dat je niet genoeg bieten kunt eten voor effect. ⚠️ — [[0461 - The Silenced Scientist The Cure For Alzheimer's Already Exists! Doctors A]] `1:07:51`
 
 ## Verwant
-[[Tongue scraping]], [[Stem cell]], [[Hygiene hypothesis]], [[Sunlight]], [[Healthspan]], [[Telomere]], [[Nitric oxide]], [[Insulin resistance]], [[Mouth taping]], [[Nasal breathing]], [[Nitrate]], [[Hormone replacement therapy]], [[Mitochondria]], [[Glycation]], [[Endothelium]]
+[[Glycation]], [[Healthspan]], [[Fluoride]], [[Mouthwash]], [[Nasal breathing]], [[Mitochondria]], [[Stem cell]], [[Alzheimer's disease]], [[Erectile dysfunction]], [[Telomere]], [[Hormone replacement therapy]], [[Nitrate]], [[Oral microbiome]], [[Pharmaceutical industry]], [[Proton pump inhibitor]]

@@ -36,4 +36,4 @@ afleveringen: 3
 - **100 dagen 10 dollar**: Spaar 10 dollar per dag → Doe dat 100 dagen → Je hebt 1000 dollar als eerste buffer — [[0550 - Early Retirement Expert A House Vs Stocks, Here's The Truth!]] `52:49`
 
 ## Verwant
-[[Compound interest]], [[Index fund]], [[Target date fund]], [[Opportunity cost]], [[Income growth]], [[Status]], [[Buy vs rent]], [[Cryptocurrency]], [[Automatisering]], [[Phantom costs]], [[Fees]], [[Prenup]], [[Impulsiviteit]], [[Scarcity of skills]], [[Conscious spending plan]]
+[[Compound interest]], [[Target date fund]], [[Index fund]], [[Opportunity cost]], [[Income growth]], [[Fees]], [[Rich life]], [[Carrière & werk]], [[Phantom costs]], [[Impulsivity]], [[Conscious spending plan]], [[Money psychology]], [[Cryptocurrency]], [[Prenup]], [[Diversification]]

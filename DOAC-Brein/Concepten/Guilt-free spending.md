@@ -13,4 +13,4 @@ afleveringen: 1
 - **Gebruik het conscious spending plan met vier getallen.** — Het kijkt vooruit en laat je kiezen waaraan je extravagant uitgeeft en waarop je bezuinigt. — [[0394 - Ramit Sethi Never Split The Bill, It's A Red Flag & Renting Isn't Wasting]] `01:07:59`
 
 ## Verwant
-[[Compound interest]], [[Investing]], [[Generosity]], [[Automatic investing]], [[Housing]], [[Diversification]], [[Identity spending]], [[Financial independence]], [[Gender roles]], [[Prenup]], [[Fixed costs]], [[Children and money]], [[Marriage]], [[Index fund]], [[Relationships]]
+[[Marriage]], [[Mortgage]], [[Investing]], [[Debt]], [[Relationships]], [[Budgeting]], [[Gender roles]], [[Opportunity cost]], [[Automatic investing]], [[Housing]], [[Compound interest]], [[Conscious spending plan]], [[Money psychology]], [[Identity spending]], [[Generosity]]

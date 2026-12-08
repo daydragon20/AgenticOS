@@ -23,4 +23,4 @@ afleveringen: 1
 - Zelfvertrouwen is geen voorwaarde; je kunt moe, zonder zelfbeeld of zonder geloof dingen doen. Genereer bewijs (Ryan Holiday) door klein te beginnen, zoals 500 woorden per week schrijven. — [[0541 - Chris Williamson If You Don't Fix This Now, 2026 Is Already Over!]] `1:08:54`
 
 ## Verwant
-[[Emotional stability]], [[Type 1 and type 2 decisions]], [[Maximizing vs satisficing]], [[Productivity dysmorphia]], [[Imposter syndrome]], [[Regression to the mean]], [[Postprandial walk]], [[Big Five personality]], [[Goal setting]], [[Unteachable lesson]], [[Deferred life hypothesis]], [[Lonely chapter]], [[Hidden metrics]], [[Annual review]], [[Dating]]
+[[Maximizing vs satisficing]], [[Paradox of choice]], [[Mold toxicity]], [[Regression to the mean]], [[Big Five personality]], [[Dating]], [[Procrastination]], [[Unteachable lesson]], [[Lonely chapter]], [[Type 1 and type 2 decisions]], [[Deferred life hypothesis]], [[Imposter syndrome]], [[Birth rate]], [[Trade-offs]], [[Annual review]]

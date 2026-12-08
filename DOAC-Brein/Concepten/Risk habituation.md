@@ -17,4 +17,4 @@ afleveringen: 1
 - Gewenning aan risico verklaart mogelijk waarom atleten later in hun loopbaan en bouwvakkers later in een project meer ongelukken hebben, en waarom schadelijk gedrag escaleert zolang de uitkomsten onzichtbaar zijn. ⚠️ — [[0299 - No.1 Neuroscientist NEW Research Explains Why Life, Work & Your Sex Life]] `1:22:37`
 
 ## Verwant
-[[Meaning]], [[Hedonic treadmill]], [[Habituation]], [[Explore-exploit]], [[Novelty]], [[Commitment device]], [[Comfort zone]], [[Relationships]], [[Autonomy]], [[Anticipation]], [[Social media]], [[Dishabituation]], [[Expectation]], [[Dopamine]], [[Attention]]
+[[Commitment device]], [[Progress]], [[Learning]], [[Relationships]], [[Novelty]], [[Dopamine]], [[Creativity]], [[Anticipation]], [[Midlife crisis]], [[Present bias]], [[Attention]], [[Social media]], [[Explore-exploit]], [[Dishabituation]], [[Comfort zone]]

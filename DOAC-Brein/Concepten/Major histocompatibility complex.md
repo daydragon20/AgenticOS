@@ -13,4 +13,4 @@ afleveringen: 1
 - Vrouwen ruiken onbewust hoe genetisch verschillend de MHC van een man is van die van hen; een groter verschil geeft een divers immuunsysteem bij het kind. Dit werd getest met de T-shirt-test, en parfum of aftershave verandert dit niet. — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `14:52`
 
 ## Verwant
-[[Parenting]], [[Father figure]], [[Attraction]], [[Infidelity]], [[Jealousy]], [[Transition to parenthood]], [[Menopause]], [[Love drugs]], [[Attachment style]], [[Scaffolding]], [[Prolactin]], [[Mentalizing]], [[Ick]], [[Polyamory]], [[Social connection]]
+[[Individualism]], [[Attachment]], [[Emotional regulation]], [[Fatherhood]], [[Marriage]], [[Baby massage]], [[Executive function]], [[Paradox of choice]], [[Relationships]], [[Divorce]], [[ADHD]], [[Dopamine]], [[Paternal bonding]], [[Effort justification]], [[Social connection]]

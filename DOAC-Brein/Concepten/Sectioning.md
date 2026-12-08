@@ -18,4 +18,4 @@ afleveringen: 1
 - Zwarte mensen worden in een psychotische crisis vaker gecriminaliseerd: aangehouden of neergeschoten in plaats van behandeld. Hij kreeg volgens zijn consulent driemaal de wettelijke dosis kalmeringsmiddel; een lezer vertelde dat dat standaard is omdat men bang is voor grote zwarte mannen. ⚠️ — [[0185 - David Harewood The Chilling Story Of How A Hollywood Star Lost His Mind]] `1:10:37`
 
 ## Verwant
-[[Mental health stigma]], [[Stress]], [[Escapism]], [[Male emotional expression]], [[Role models]], [[Self-medication]], [[Vulnerability]], [[Psychosis]], [[Authenticity]], [[Trauma]], [[Adverse childhood experiences]], [[Dopamine]], [[Identity]], [[Therapy]], [[Acceptance]]
+[[Role model]], [[Labeling theory]], [[Resilience]], [[Assimilation]], [[Escapism]], [[Male emotional expression]], [[Dopamine]], [[Creativity]], [[Masculinity]], [[Resentment]], [[Identity]], [[Entrepreneurship]], [[Self-medication]], [[Acceptance]], [[Adverse childhood experiences]]

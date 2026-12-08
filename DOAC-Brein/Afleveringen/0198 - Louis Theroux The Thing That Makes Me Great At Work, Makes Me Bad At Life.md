@@ -15,7 +15,7 @@ concepten:
   - "[[Imposter syndrome]]"
   - "[[Curiosity]]"
   - "[[Humility]]"
-  - "[[Interviewing]]"
+  - "[[Interview]]"
   - "[[Validation seeking]]"
   - "[[Anhedonia]]"
   - "[[Risk aversion]]"
@@ -30,9 +30,9 @@ concepten:
   - "[[Psychedelics]]"
   - "[[Mentorship]]"
   - "[[Fulfilment]]"
-  - "[[Creativiteit]]"
+  - "[[Creativity]]"
   - "[[Self-awareness]]"
-  - "[[Relationship]]"
+  - "[[Relationships]]"
 status: samengevat
 ---
 # Louis Theroux: "The Thing That Makes Me Great At Work, Makes Me Bad At Life!"
@@ -54,15 +54,15 @@ Louis Theroux legt uit dat zijn eigenschappen die hem goed maken in zijn werk (a
 - Zijn ouders beschouwden hem en zijn broer soms als bijproduct van hun eigen werk en relatie. Dat gaf autonomie en vrijheid, maar liet hem ook worstelen met intimiteit. `26:09` — [[Parenting]], [[Intimacy]]
 - Wat je zwakte lijkt, is ook je superkracht en andersom: de afstandelijkheid die hem in staat stelt mensen te interviewen, maakt hem slechter in aanwezigheid en vriendschap. `28:22` — [[Intimacy]], [[Workaholism]]
 - Zijn werk is een licentie tot intimiteit zonder consequenties: hij pelt lagen terug in iemands psyche en vliegt daarna naar huis voor een minder intiem leven. Vandaar de grap dat wat hem goed maakt in zijn werk hem slecht maakt in het leven. `29:56` — [[Intimacy]], [[Workaholism]]
-- Vrienden zouden hem afwezig noemen; hij maakt geen sociale afspraken en trekt zich terug in zijn schuur van schroeven sorteren. Vrouwen zijn volgens hem gemiddeld beter in contact onderhouden, en zijn vrouw betrekt hem bij het leven. `31:05` — [[Intimacy]], [[Relationship]]
+- Vrienden zouden hem afwezig noemen; hij maakt geen sociale afspraken en trekt zich terug in zijn schuur van schroeven sorteren. Vrouwen zijn volgens hem gemiddeld beter in contact onderhouden, en zijn vrouw betrekt hem bij het leven. `31:05` — [[Intimacy]], [[Relationships]]
 - Zelfs op de avond van een prijsuitreiking voelde hij angst voor het praten met mensen op een hoog niveau; je mindsetaanpassing met visualisatie hielp pas na een uur. Het blijft in hem aanwezig en je gaat er mee om. `33:44` — [[Anxiety]]
 - Vermijding door angst kostte hem kansen, zoals het afwijzen van David Letterman rond 2001. Hij wou later dat hij ja had gezegd. `35:50` — [[Anxiety]], [[Risk aversion]]
 - Hij koos tv-schrijven om niet met zijn vader (een literaire auteur) te worden vergeleken; televisie voelde democratisch en bereikt iedereen. `36:55` — [[Parenting]]
 - Zijn drijfveer is goed werk leveren en goedkeuring krijgen, meer dan connectie: een tien op tien halen. Hij zocht na een uitzending op Twitter naar reacties en voelde zich daarna de grubby needy versie van zichzelf. `39:34` — [[Validation seeking]]
 - Een goede review in de Times gaf een echte boost, terwijl hij had gedacht dat het hem niet meer uitmaakte. De behoefte aan waardering blijft altijd aanwezig, ook al doe je alsof niet. `41:43` — [[Validation seeking]]
 - In de mediawereld is dunken op werk dat slecht is gezelliger dan lof geven; wie iets goed noemt doet dat bijna met tegenzin. Het meeste is maar zo goed als nodig. `44:27` — [[Validation seeking]]
-- Academisch werk is minder allesbepalend dan we denken. Het vrijgevochten, ondeugende deel dat hem in de problemen bracht droeg ook bij aan succes; je hebt het yin en yang van discipline en speelsheid nodig. `47:05` — [[Education]], [[Creativiteit]]
-- Hard werken, voorbereiding en op tijd komen zijn 90% van het succes, maar het mysterieuze deel van humor en lef om dwars te zijn maakt het verschil bij tv-segmenten. `48:41` — [[Workaholism]], [[Creativiteit]]
+- Academisch werk is minder allesbepalend dan we denken. Het vrijgevochten, ondeugende deel dat hem in de problemen bracht droeg ook bij aan succes; je hebt het yin en yang van discipline en speelsheid nodig. `47:05` — [[Education]], [[Creativity]]
+- Hard werken, voorbereiding en op tijd komen zijn 90% van het succes, maar het mysterieuze deel van humor en lef om dwars te zijn maakt het verschil bij tv-segmenten. `48:41` — [[Workaholism]], [[Creativity]]
 - Hij is overdreven conventioneel en zoekt daarom onconventionele werelden op (sekswerk, sekten, haatgroepen) om de verdrukte impulsen te begrijpen die we allemaal delen en beschaafd hebben onderdrukt. `49:15` — [[Curiosity]]
 - Hij werkte jaren in loondienst bij de BBC uit voorkeur voor structuur en gewoonte, en begon pas drie of vier jaar geleden een eigen bedrijf op aandringen van zijn vrouw. Achteraf had hij dat eerder moeten doen: er was een creatievere, lucratievere wereld die hij niet kende. `51:27` — [[Entrepreneurship]], [[Risk aversion]]
 - Ostentatieve bescheidenheid is ook een gif: zijn anti-flash houding (goedkope Casio) kan een vorm van opscheppen zijn over niet opscheppen. `54:09` — [[Authenticity]]
@@ -75,15 +75,15 @@ Louis Theroux legt uit dat zijn eigenschappen die hem goed maken in zijn werk (a
 - Hij herkent in zichzelf anhedonie: hij voelt niet altijd plezier en ziet eerst nadelen. Bij prijzen denkt hij eerst aan de dankwoordspeech; goed nieuws merkt hij soms niet op. `1:08:44` — [[Anhedonia]]
 - Zijn geluk zit in kleine dingen: Match of the Day, Loose Ends op Radio 4 tijdens het koken, familietijd. Een grote vakantie voelt eerder als stress. `1:10:56` — [[Anhedonia]], [[Fulfilment]]
 - Werk is een bron van vreugde in de vakkundigheid: aanwezig zijn in het interview, ervaren dat het goed gaat, het monteren en samenvoegen. Eenvoudige ambachtelijke plezieren verbinden hem met zijn eigen geluk. `1:13:06` — [[Fulfilment]]
-- Hij wordt vaak gevraagd hoe hij niet boos wordt op mensen die haat verspreiden; zijn antwoord is dat hij oprecht nieuwsgierig is wat iemand naar die plek brengt, en dat confronteren niet zijn standaardmodus is. `1:14:45` — [[Curiosity]], [[Interviewing]]
-- Wie begrip zoekt bouwt bruggen; confronteren zet de muur omhoog. Politici hebben hun guard op en zijn minder interessant dan mensen die iets denken te hebben uitgevogeld of in een zelfdestructieve situatie zitten. `1:15:48` — [[Interviewing]], [[Curiosity]]
-- Een interview als gedeeld onderzoek en win-win is aanstekelijk. Nederigheid (misschien heeft de ander het uitgevogeld en ik niet) en niet proberen iemand te pakken maakt dat mensen zich openen; intimiteiten afdwingen werkt nooit, ruimte maken wel. `1:17:29` — [[Interviewing]], [[Humility]]
+- Hij wordt vaak gevraagd hoe hij niet boos wordt op mensen die haat verspreiden; zijn antwoord is dat hij oprecht nieuwsgierig is wat iemand naar die plek brengt, en dat confronteren niet zijn standaardmodus is. `1:14:45` — [[Curiosity]], [[Interview]]
+- Wie begrip zoekt bouwt bruggen; confronteren zet de muur omhoog. Politici hebben hun guard op en zijn minder interessant dan mensen die iets denken te hebben uitgevogeld of in een zelfdestructieve situatie zitten. `1:15:48` — [[Interview]], [[Curiosity]]
+- Een interview als gedeeld onderzoek en win-win is aanstekelijk. Nederigheid (misschien heeft de ander het uitgevogeld en ik niet) en niet proberen iemand te pakken maakt dat mensen zich openen; intimiteiten afdwingen werkt nooit, ruimte maken wel. `1:17:29` — [[Interview]], [[Humility]]
 - De vaardigheid van luisteren en empathie op het werk past hij thuis lang niet altijd toe; hij geeft zijn huwelijk een vijf maar zegt dat hij kan verbeteren. `1:19:07` — [[Intimacy]], [[Work-life balance]]
 - De kritiek van zijn ex-vrouw en van Jimmy Savile dat hij onoprecht was, legt hij uit als pijn van een eindigende relatie en als zijn humor: hij zegt soms bewust iets onwaars als zelfparodie (tegen Christine Hamilton: ik ben geen journalist maar een vriend), om hypocrisie bloot te leggen. `1:22:17` — [[Authenticity]]
 - Journalistiek vraagt je te verblijven in intimiteit en je daarna af te sluiten, wat kil kan voelen. Het geloof in je eigen verhaal is bijna universeel: de beste bedrieger gelooft zijn eigen leugen (Nietzsche), zelfs Casanova werd verliefd bij elke verleiding. Hij is zelf niet de beste getuige van zijn authenticiteit. `1:25:00` — [[Self-deception]], [[Authenticity]]
 - In zijn twintiger en dertiger jaren zag hij relaties als levensondersteuning van zijn werkzelf, in plaats van andersom. Hij kreeg dit verwijt consistent tot vier à zes jaar geleden. `1:29:30` — [[Workaholism]], [[Work-life balance]]
-- Zijn vrouw eiste dat hij zijn werk aanpaste na de geboorte van kinderen; hij stelde eerst dat ze hulp (au pairs) konden nemen zoals in zijn jeugd. Ze wilde dat een van hen er was en dat hij dat zou zijn. Het werd een impasse tot hij toegaf. `1:31:46` — [[Work-life balance]], [[Relationship]]
-- Het kostte de juiste persoon, relatie en levensfase om zijn inflexibiliteit te laten buigen; de ander moet kwaliteitstijd als gelijke prioriteit kunnen aantonen. `1:34:31` — [[Work-life balance]], [[Relationship]]
+- Zijn vrouw eiste dat hij zijn werk aanpaste na de geboorte van kinderen; hij stelde eerst dat ze hulp (au pairs) konden nemen zoals in zijn jeugd. Ze wilde dat een van hen er was en dat hij dat zou zijn. Het werd een impasse tot hij toegaf. `1:31:46` — [[Work-life balance]], [[Relationships]]
+- Het kostte de juiste persoon, relatie en levensfase om zijn inflexibiliteit te laten buigen; de ander moet kwaliteitstijd als gelijke prioriteit kunnen aantonen. `1:34:31` — [[Work-life balance]], [[Relationships]]
 - Oudere kinderen hebben meer sturing en aanwezigheid nodig dan jongere. Door nu meer in het VK te filmen is hij vaker thuis, en gezinsbetrokkenheid blijkt een creatieve steun in plaats van een vijand van succes. `1:35:04` — [[Work-life balance]], [[Parenting]]
 - Hij onderscheidt nerveus zijn (stage fright, trillende stem) van echte angst; paniekaanvallen heeft hij nooit gehad. Wat hij vooral kent is een algemeen gevoel van bezorgdheid. `1:36:10` — [[Anxiety]]
 - Mentale gezondheid is een continuüm; we moeten onze angst beheren en onze beste zelf nastreven. Veel mannen herkennen niet dat het minder goed gaat. Je steunnetwerk, sociale interactie, blootstelling aan dingen buiten werk en bevestiging op werk moeten in dezelfde richting trekken. `1:38:18` — [[Mental health]]
@@ -93,7 +93,7 @@ Louis Theroux legt uit dat zijn eigenschappen die hem goed maken in zijn werk (a
 ## Concreet advies
 - **Betrek een partner of vriend die sociaal vaardiger is bij het onderhouden van je sociale leven.** — Hij en Steven trekken zich terug in werk en missen het weefsel van het leven; zijn vrouw haalde hem eruit. **Hoe:** Laat hen afspraken maken en je meenemen; reik zelf uit met korte berichten zoals 'het is een tijd geleden, laten we afspreken'. *(voor: werkverslaafde introverte mensen)* `31:05` — [[Intimacy]], [[Work-life balance]]
 - **Pas je werk aan als je kinderen krijgt en maak vaste regels over afwezigheid.** — Een partner die hetzelfde wil, en oudere kinderen hebben meer aanwezigheid nodig. **Hoe:** Hij sprak af nooit langer dan twee weken weg te zijn (meestal tussen een week en 10 à 12 dagen) en werkt nu meer in het VK voor een voorspelbaarder schema. *(voor: ouders met een veeleisende carrière)* `1:33:27` — [[Work-life balance]], [[Parenting]]
-- **Benader een gesprekspartner met oprechte nieuwsgierigheid en nederigheid in plaats van confrontatie.** — Mensen openen zich als ze veiligheid voelen; confronteren zet de muur omhoog. **Hoe:** Doe grondig onderzoek, ga uit van gedeeld onderzoek, neem aan dat de ander iets begrijpt wat jij niet weet, en maak ruimte in plaats van intimiteiten af te dwingen. `1:17:29` — [[Interviewing]], [[Humility]], [[Curiosity]]
+- **Benader een gesprekspartner met oprechte nieuwsgierigheid en nederigheid in plaats van confrontatie.** — Mensen openen zich als ze veiligheid voelen; confronteren zet de muur omhoog. **Hoe:** Doe grondig onderzoek, ga uit van gedeeld onderzoek, neem aan dat de ander iets begrijpt wat jij niet weet, en maak ruimte in plaats van intimiteiten af te dwingen. `1:17:29` — [[Interview]], [[Humility]], [[Curiosity]]
 - **Beperk hoeveel verzoeken je aanneemt en schrijf een commitmentgrens.** — Hij zegt te vaak ja, doet onrealistische beloften en komt in de problemen. **Hoe:** Trek een grens om je verplichtingen; vraag jezelf of de som van je 'ja's reëel is. *(voor: mensen die hun beste kant niet kunnen weigeren)* `1:02:10` — [[People pleasing]]
 - **Doe ook dingen die je stressen als ze een kans zijn en laat een team of naaste je daarbij steunen.** — Hij had zonder zulke duwtjes nooit tv-presentator geworden of een eigen bedrijf gestart. **Hoe:** Neem de kans ook als het eng voelt, zoals een nieuwe interviewserie of een eigen bedrijf; je team en partner kunnen dingen in je zien die jij niet ziet. `1:05:58` — [[Risk aversion]], [[Entrepreneurship]]
 - **Zoek kleine, betrouwbare dagelijkse plezieren op en neem ze bewust waar.** — Hij voelt grote prestaties vaak niet, kleine dingen wel. **Hoe:** Plan vaste rituelen zoals Match of the Day of een radioprogramma tijdens het koken; stop even om goed nieuws op te merken. `1:10:56` — [[Anhedonia]], [[Fulfilment]]
@@ -165,7 +165,7 @@ Louis Theroux legt uit dat zijn eigenschappen die hem goed maken in zijn werk (a
 - Gotta Get Theroux This: My Life and Strange Times in Television - Louis Theroux
 
 ## Concepten
-[[Workaholism]], [[Anxiety]], [[Intimacy]], [[Imposter syndrome]], [[Curiosity]], [[Humility]], [[Interviewing]], [[Validation seeking]], [[Anhedonia]], [[Risk aversion]], [[People pleasing]], [[Work-life balance]], [[Mental health]], [[Authenticity]], [[Self-deception]], [[Parenting]], [[Education]], [[Entrepreneurship]], [[Psychedelics]], [[Mentorship]], [[Fulfilment]], [[Creativiteit]], [[Self-awareness]], [[Relationship]]
+[[Workaholism]], [[Anxiety]], [[Intimacy]], [[Imposter syndrome]], [[Curiosity]], [[Humility]], [[Interview]], [[Validation seeking]], [[Anhedonia]], [[Risk aversion]], [[People pleasing]], [[Work-life balance]], [[Mental health]], [[Authenticity]], [[Self-deception]], [[Parenting]], [[Education]], [[Entrepreneurship]], [[Psychedelics]], [[Mentorship]], [[Fulfilment]], [[Creativity]], [[Self-awareness]], [[Relationships]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Nederig en zelfverzekerd]] *(4 afl.)*

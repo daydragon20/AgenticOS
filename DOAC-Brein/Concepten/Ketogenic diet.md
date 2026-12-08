@@ -148,4 +148,4 @@ afleveringen: 25
 - **Metabole flexibiliteit via ketose**: Vast af en toe een dag, twee dagen of één maaltijd. → Eet in die periode zeer koolhydraatarm (weinig koolhydraten, goede vetten zoals olijfolie, noten en zaden). → Doel: snel in ketose kunnen komen zonder weken aanpassing. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `1:38:53`
 
 ## Verwant
-[[Insulin resistance]], [[Gut microbiome]], [[Sleep]], [[Intermittent fasting]], [[Cortisol]], [[Insulin]], [[Exercise]], [[Circadian rhythm]], [[Ultra-processed food]], [[Fasting]], [[Protein]], [[Visceral fat]], [[Inflammation]], [[Mitochondria]], [[Continuous glucose monitor]]
+[[Insulin resistance]], [[Gut microbiome]], [[Sleep]], [[Intermittent fasting]], [[Cortisol]], [[Insulin]], [[Exercise]], [[Ultra-processed food]], [[Circadian rhythm]], [[Fasting]], [[Protein]], [[Visceral fat]], [[Mitochondria]], [[Inflammation]], [[Continuous glucose monitor]]

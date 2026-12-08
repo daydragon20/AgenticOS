@@ -1,30 +1,48 @@
 ---
 type: concept
-afleveringen: 3
+afleveringen: 9
 ---
 # Ketone
 
-*Komt voor in 3 aflevering(en).*
+*Komt voor in 9 aflevering(en).*
 
 ## Hoe gasten het zien
 - Bijproduct van vetverbranding dat de hersenen voedt, honger onderdrukt en het GABA-systeem kalmeert. — [[0256 - The Miracle Doctor EVERYONE should start Fasting right now! (NEW SCIENCE)]]
+- Door vasten gemaakt; onderdrukken honger en geven mentale helderheid. — [[0310 - The Top 7 Belly Fat Burning Hacks For 2024 That Are PROVEN To Work!]]
 - Brandstof uit vetverbranding die honger onderdrukt, ontsteking verlaagt en het brein scherper en rustiger maakt. — [[0363 - The Fasting Expert The Truth About Ozempic, These 3 Foods Are Leading To]]
+- Producten van vetmetabolisme; bèta-hydroxyboterzuur wordt de hoofdbrandstof van het brein. — [[0507 - Water Fasting Scientist Surprising Link Between Fasting & Cancer! Fasting]]
+- Alternatieve hersenbrandstof naast glucose, ook als supplement (exogene ketonen) te gebruiken. — [[0528 - Tim Ferriss 4 Science-Backed Tools That Rewired Decades of Childhood Trau]]
+- Schone brandstof uit vet (bèta-hydroxybutyraat) die de bloed-hersenbarrière passeert en minder 'afval' maakt. — [[0531 - Insulin Doctor This Is The First Sign Of Dementia! The Shocking Link Betw]]
 - Brandstof gemaakt door de lever uit overtollige vetverbranding; het brein gebruikt het bij voorkeur. — [[0544 - Top Insulin Expert Insulin Is More Dangerous Than Sugar! This Will Strip]]
+- Ketonen gebruikt de gast als brandstof vóór vroege training als ze niet kan eten (ze is mede-eigenaar van het merk). — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]]
+- Ketonen gemaakt door levermitochondria kunnen via een korter pad door hersenmitochondria worden gebruikt. — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]]
 
 ## Advies
 - **Gebruik MCT-olie in je koffie of een 'fasted snack' (keto cup met MCT en cacaoboter) als je een vastenvenster doet.** — Helpt sneller ketonen te maken en houdt je in vastenstaat. — [[0256 - The Miracle Doctor EVERYONE should start Fasting right now! (NEW SCIENCE)]] `2:06:20`
+- **Kom van suiker af door drie tot vier dagen te zonderen, eventueel gecombineerd met vasten.** — Dopamine stopt dan met zeuren. — [[0310 - The Top 7 Belly Fat Burning Hacks For 2024 That Are PROVEN To Work!]] `14:10`
 - **Vast minimaal 12 uur om echt over te schakelen op vetverbranding.** — Vanaf ongeveer 12 uur zonder voedingsstoffen en met gedaalde glucose maakt het lichaam ketonen. — [[0363 - The Fasting Expert The Truth About Ozempic, These 3 Foods Are Leading To]] `34:22`
 - **Meet ketonen met een vingerprik als je wilt weten of je lever en omschakeling goed werken.** — Maak je na 20-48 uur geen ketonen, dan kan de lever de oorzaak zijn. — [[0363 - The Fasting Expert The Truth About Ozempic, These 3 Foods Are Leading To]] `1:27:05`
+- **Meet je ketonen en bloedsuiker.** — Zonder data weet je niet of je in ketose bent; ketonen en glucose samen zijn de Dr. Boz-ratio. — [[0531 - Insulin Doctor This Is The First Sign Of Dementia! The Shocking Link Betw]] `38:19`
+- **Neem ketonen vóór de training als je 's ochtends vroeg niets kunt eten.** — Een brandstof die het lichaam kent en die neurale drive geeft bij grote spiergroepen. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `31:48`
+- **Overweeg een ketogeen dieet en monitor ketonen als je therapieresistente mentale klachten hebt.** — Ketonen voeden hersenmitochondria via een korter pad; sommige mensen voelen zich beter. — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]] `2:16:25`
 
 ## Inzichten
 - Je hebt twee energiesystemen: suikerverbrander (na eten) en vetverbrander (als de bloedsuiker daalt). In het vetsysteem maakt het lichaam ketonen, die de hersenen repareren; de hersenen werken op ongeveer 50% ketonen en 50% glucose. — [[0256 - The Miracle Doctor EVERYONE should start Fasting right now! (NEW SCIENCE)]] `07:46`
 - Tijdlijn van vasten: na ongeveer 8 uur begint de omschakeling, bij 12 uur maakt het lichaam goede doses ketonen (mentale helderheid, hongerhormoon uit), bij 13-15 uur stijgen groeihormoon en testosteron en daalt ontsteking, bij 17 uur start autofagie. — [[0256 - The Miracle Doctor EVERYONE should start Fasting right now! (NEW SCIENCE)]] `09:19`
 - We eten op de klok, niet op honger; onze voorouders kenden feast-famine cycling en bij voedselschaarste schakelden ze naar ketonen waardoor ze gefocust, kalm (GABA) en sterk werden om voedsel te vinden. — [[0256 - The Miracle Doctor EVERYONE should start Fasting right now! (NEW SCIENCE)]] `14:32`
 - Sugarcraving verdwijnt na ongeveer 3 dagen zonder significante suiker; met vasten komen ketonen die honger doden en een euforisch gevoel geven. ⚠️ — [[0256 - The Miracle Doctor EVERYONE should start Fasting right now! (NEW SCIENCE)]] `43:01`
+- Dopamine is het molecuul van 'meer', niet van 'genoeg'; suiker blijft dus meer vragen. Ketonen uit vasten of keto dempen die drang. — [[0310 - The Top 7 Belly Fat Burning Hacks For 2024 That Are PROVEN To Work!]] `13:06`
 - Het menselijk lichaam werkt als een hybride auto: jager-verzamelaars schakelden bij dalende bloedsuiker over op vet en ketonen, wat hun focus scherper maakte. Wij schakelen nooit meer om doordat we altijd eten. — [[0363 - The Fasting Expert The Truth About Ozempic, These 3 Foods Are Leading To]] `10:22`
 - Vasten onderdrukt honger doordat ketonen het hongerhormoon uitzetten; je betaalt als het ware met je eigen vet in plaats van met een injectie. Daarom zegt ze dat bij vasten de honger verdwijnt. — [[0363 - The Fasting Expert The Truth About Ozempic, These 3 Foods Are Leading To]] `24:29`
 - Als elke oplossing, ook voor gewichtsverlies, een pil wordt, geloof je niet meer in je eigen lichaam; Pelz noemt dat uitbesteden van je gezondheid, ook bij exogene ketonen. — [[0363 - The Fasting Expert The Truth About Ozempic, These 3 Foods Are Leading To]] `29:09`
 - Het grootste niet-bekende voordeel van vasten is mentaal: helderheid en geluk, doordat ketonen ontsteking verlagen, honger dempen en het brein scherp maken; GABA stijgt mee en kalmeert. — [[0363 - The Fasting Expert The Truth About Ozempic, These 3 Foods Are Leading To]] `48:27`
+- Na ongeveer 24 uur is het glycogeen op en moet het lichaam kiezen tussen vet verbranden of spier afbreken. Het brein schakelt over op ketonen (vooral bèta-hydroxyboterzuur), waardoor een man van 70 kg tot ongeveer 70 dagen kan vasten. — [[0507 - Water Fasting Scientist Surprising Link Between Fasting & Cancer! Fasting]] `05:11`
+- Hogere bèta-hydroxyboterzuur stimuleert BDNF; BDNF beschermt tegen oxidatieve schade (dementie) en stijgt ook bij beweging. Vasten en beweging delen cardiometabole effecten omdat ze beide de gevolgen van overmaat (visceraal vet, ontsteking) wegnemen. — [[0507 - Water Fasting Scientist Surprising Link Between Fasting & Cancer! Fasting]] `10:18`
+- Bij hoge Alzheimer-aanleg overweegt Ferriss een maand strikte ketose per jaar en een week water vasten per jaar voor mitochondriën, cellulaire opruiming en minder plaque. ⚠️ — [[0528 - Tim Ferriss 4 Science-Backed Tools That Rewired Decades of Childhood Trau]] `43:04`
+- Ketonen zijn schonere brandstof met minder afvalproducten en werken als antioxidant waar het nodig is (in de cel); ze passeren de bloed-hersenbarrière ook bij insulineresistente hersenen die moeilijk glucose opnemen. — [[0531 - Insulin Doctor This Is The First Sign Of Dementia! The Shocking Link Betw]] `23:41`
+- Steven citeert dat studies bij Alzheimer verminderd glucosegebruik, betere mitochondriale functie en minder ontsteking met ketonen beschrijven, maar dat bewijs vroeg is, kleine studies en het dieet niet voor iedereen geschikt is. ⚠️ — [[0531 - Insulin Doctor This Is The First Sign Of Dementia! The Shocking Link Betw]] `37:15`
+- Ketonen 0,1 tot 0,3 mmol/l bij veel van het team wijst volgens haar op chronisch afval maken; ketose begint vanaf ongeveer 0,5 met een bloedsuiker onder 100. ⚠️ — [[0531 - Insulin Doctor This Is The First Sign Of Dementia! The Shocking Link Betw]] `45:36`
+- Ketonen signaleren het lichaam om vet te gebruiken en spiermassa te sparen; zo blijft de spiermassa beter behouden tijdens chemo. ⚠️ — [[0531 - Insulin Doctor This Is The First Sign Of Dementia! The Shocking Link Betw]] `1:21:52`
 - Bij gelijke calorieën leidt een lagere-koolhydraat, vetrijkere maaltijd tot lagere insulinerespons en minder vetopslag. Je stofwisseling ligt dan bijna 300 calorieën per dag hoger en je verliest energie via ketonen in adem en urine. ⚠️ — [[0544 - Top Insulin Expert Insulin Is More Dangerous Than Sugar! This Will Strip]] `32:35`
 - Het brein gebruikt vooral glucose of ketonen; na ongeveer 24 uur vasten (circa 1 mmol ketonen) haalt het al meer dan de helft van zijn energie uit ketonen, ook al is glucose vijf keer hoger. Het idee dat het brein glucose prefereert is volgens hem fout. — [[0544 - Top Insulin Expert Insulin Is More Dangerous Than Sugar! This Will Strip]] `38:19`
 - De 'expensive tissue hypothesis': vleesrijke, voedingsdichte kost liet onze darmen krimpen en onze hersenen groeien, mede dankzij ketonen. Bikman noemt ook dat vegetariërs kleinere hersenen zouden hebben en dat depressie toeneemt bij het schrappen van dierlijke voeding, wat hij zelf controversieel noemt. ⚠️ — [[0544 - Top Insulin Expert Insulin Is More Dangerous Than Sugar! This Will Strip]] `35:14`
@@ -32,9 +50,13 @@ afleveringen: 3
 - Insuline bepaalt of het lichaam suiker of vet verbrandt (hoge insuline = suikerverbranding, gemeten via de RER). Na ongeveer 16 uur lage insuline begint de lever ketonen te maken als overloop van vetverbranding. — [[0544 - Top Insulin Expert Insulin Is More Dangerous Than Sugar! This Will Strip]] `1:31:59`
 - In Bikmans lab verhoogde ketose de stofwisseling van buikvet driemaal, en ketonen maakten spiercellen bestendiger tegen schade. Ketonen werken als beschermer van spier en als ontstekingsremmer. ⚠️ — [[0544 - Top Insulin Expert Insulin Is More Dangerous Than Sugar! This Will Strip]] `1:35:37`
 - Ketoneesters en bio-identiek BHB verhogen ketonen effectiever dan ketonzouten, die veel mineralen bevatten (tandplak, nierstenen). Een shot kan ketonen binnen een uur naar ongeveer 1 mmol brengen; topsporters gebruiken het. — [[0544 - Top Insulin Expert Insulin Is More Dangerous Than Sugar! This Will Strip]] `1:39:14`
+- Voor de training eten (een beetje eiwit en koolhydraten) is ideaal en verbetert altijd de prestatie volgens de eigen ervaring van de gast; als dat niet kan, gebruikt zij ketonen. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `31:18`
+- Beschermende factoren tegen Alzheimer laten energie stromen: beweging, niet te veel eten (vooral suiker) en ketonen. ⚠️ — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]] `1:09:16`
+- Ketonen worden door levermitochondria gemaakt uit vet en zijn voor hersenmitochondria via een veel korter pad bruikbaar dan glucose; mensen voelen zich op keto vaak energieker, niet door meer calorieën maar door soepelere stroom. — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]] `1:09:47`
+- Het is moeilijk de hersenen te overbelasten met vet of ketonen; suiker plus vet maakt eten zo beloonend dat de regulatie verdwijnt. GLP-1-medicijnen werken daarom krachtig omdat ze de hoeveelheid voedsel verminderen. ⚠️ — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]] `1:11:22`
 
 ## Protocollen
 - **Metabolic switching met tijdsvenster**: Kies een eetvenster en een vastenvenster van minstens 12 uur, bij voorkeur bij daglicht. → Drink in het vastenvenster alleen water, zwarte koffie of thee. → Meet eventueel ketonen met een vingerprik. → Breek het vasten met een maaltijd rijk aan probiotica, prebiotica en polyfenolen, bv. avocado met zuurkool en hennepzaad. — [[0363 - The Fasting Expert The Truth About Ozempic, These 3 Foods Are Leading To]] `34:22`
 
 ## Verwant
-[[Insulin resistance]], [[Autophagy]], [[Muscle mass]], [[Fasting]], [[Progesterone]], [[Feast-famine cycling]], [[Dopamine]], [[Estrogen]], [[Intermittent fasting]], [[Microbiome]], [[Cortisol]], [[Obesogen]], [[Hormonal hierarchy]], [[Continuous glucose monitor]], [[Menstrual cycle]]
+[[Intermittent fasting]], [[Insulin resistance]], [[Cortisol]], [[Autophagy]], [[Ketogenic diet]], [[Dopamine]], [[Fasting]], [[Muscle mass]], [[Protein]], [[Inflammation]], [[PCOS]], [[Vitamin D]], [[Magnesium]], [[Menstrual cycle]], [[Circadian rhythm]]

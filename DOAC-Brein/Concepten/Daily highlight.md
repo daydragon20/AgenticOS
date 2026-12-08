@@ -19,4 +19,4 @@ afleveringen: 1
 - **Daily highlight**: Bepaal 's ochtends het ene belangrijkste ding van vandaag. → Plan er een slot voor in de agenda. → Doe dat eerst; de rest van de takenlijst is bijzaak. — [[0093 - Productivity Expert How To Finally Stay Productive Ali Abdaal]] `47:34`
 
 ## Verwant
-[[Compound interest]], [[Accountability]], [[Status]], [[Consistency]], [[Money]], [[Effective altruism]], [[Friction]], [[Two-minute rule]], [[Social comparison]], [[Extrinsic motivation]], [[Counterfactual impact]], [[Authenticity]], [[Journey before destination]], [[Productivity]], [[Virtue signaling]]
+[[Social comparison]], [[Regret]], [[Extrinsic motivation]], [[Journey before destination]], [[Diminishing returns]], [[Productivity]], [[Insecurity]], [[Time blocking]], [[Active recall]], [[Spaced repetition]], [[Compound interest]], [[Procrastination]], [[Friction]], [[Hedonic adaptation]], [[Values]]

@@ -17,14 +17,14 @@ concepten:
   - "[[Short-chain fatty acids]]"
   - "[[Butyrate]]"
   - "[[Fiber]]"
-  - "[[Prebiotic]]"
+  - "[[Prebiotics]]"
   - "[[Polyphenols]]"
   - "[[Fermented food]]"
   - "[[Constipation]]"
   - "[[Gut motility]]"
   - "[[Circadian rhythm]]"
   - "[[Cortisol]]"
-  - "[[Brain-gut axis]]"
+  - "[[Gut-brain axis]]"
   - "[[Fecal transplant]]"
   - "[[Dysbiosis]]"
   - "[[Antibiotics]]"
@@ -55,11 +55,11 @@ Chronische laaggradige ontsteking is het gezondheidsverhaal van deze tijd en beg
 - Immuuncellen sturen cytokines uit als communicatiesignalen; die zetten een cascade in gang die weefsel beschadigt. Ontsteking in de lever heet hepatitis; in de hersenen is het geassocieerd met depressie, Alzheimer en Parkinson. `10:54` — [[Chronic inflammation]], [[Cytokines]]
 - Het lichaam maakt 3,8 miljoen cellen per seconde; het immuunsysteem moet afwijkende cellen steeds opruimen, wat een onmogelijk perfecte taak is en kanker verklaart. `15:36` — [[Immune system]], [[Cancer]]
 - Bij melanoom deden mensen die voor immunotherapie (checkpointremmers) antibiotica kregen het slechter; fecale transplantatie van een responder gaf volgens de gast ruim twee keer zoveel mensen die kanker versloegen dan verwacht. `17:09` ⚠️ *betwist* — [[Fecal transplant]], [[Immunotherapy]], [[Antibiotics]]
-- Parkinson begint waarschijnlijk in de darm: verstopping komt vaak jaren voor Parkinson, maar de meeste verstopte mensen krijgen het niet. Na een fecale transplantatie hielden Parkinsonpatienten een jaar later verbetering in beweging. `19:13` ⚠️ *betwist* — [[Parkinson's disease]], [[Brain-gut axis]], [[Fecal transplant]]
+- Parkinson begint waarschijnlijk in de darm: verstopping komt vaak jaren voor Parkinson, maar de meeste verstopte mensen krijgen het niet. Na een fecale transplantatie hielden Parkinsonpatienten een jaar later verbetering in beweging. `19:13` ⚠️ *betwist* — [[Parkinson's disease]], [[Gut-brain axis]], [[Fecal transplant]]
 - Een fecale transplantatie is geen snelle fix; je moet het microbioom op lange termijn herstellen met voeding en leefstijl. Doe het nooit zelf thuis, zoals een Netflix-special suggereerde. `20:16` — [[Fecal transplant]]
 - Constipatie is niet alleen frequentie: wie elke dag poept maar het niet volledig leegt (partiele poepjes, gevoel dat je nog moet) is ook verstopt. Een patroon van elke tweede dag zonder klachten is prima. `24:55` — [[Constipation]]
 - Gas reist met de ontlasting: bij verstopping fermenteren microben alles wat ze tegenkomen (vezel, eiwit) met onbeperkte tijd, wat gas en opgeblazenheid geeft; na een goede ochtendstoelgang verdwijnt het. `26:30` — [[Constipation]], [[Gut microbiome]], [[Bloating]]
-- 60% van het gewicht van ontlasting is microbieel. Oplosbare vezel in je drinken geeft een grotere, gezondere stoelgang omdat je de microben voedt en ze zich vermenigvuldigen. `27:01` — [[Gut microbiome]], [[Prebiotic]], [[Fiber]]
+- 60% van het gewicht van ontlasting is microbieel. Oplosbare vezel in je drinken geeft een grotere, gezondere stoelgang omdat je de microben voedt en ze zich vermenigvuldigen. `27:01` — [[Gut microbiome]], [[Prebiotics]], [[Fiber]]
 - Gas en opgeblazenheid hebben drie hoofdoorzaken: motiliteit (verstopping), een beschadigd microbioom dat vezels slecht verwerkt, en voeding zoals lactose en fructanen. Microben hebben ca. 60.000 enzymen die wij niet hebben. `29:36` — [[Gut motility]], [[Gut microbiome]], [[Bloating]], [[Fructan]]
 - Veel 'glutenintolerantie' is waarschijnlijk fructaanintolerantie: in een studie in Gastroenterology gaven mensen die zichzelf glutengevoelig vonden minder klachten op een glutenbar dan op placebo, maar wel klachten op de fructaanbar. `35:50` — [[Fructan]], [[Gluten]]
 - Gefermenteerd brood (zuurdesem) bevat minder fructanen en wordt daardoor beter verdragen door mensen met een licht beschadigde darm. `34:47` — [[Fructan]], [[Fermented food]]
@@ -68,7 +68,7 @@ Chronische laaggradige ontsteking is het gezondheidsverhaal van deze tijd en beg
 - IBD kwam vroeger zelden voor en groeit mee met industrialisatie; in de VS steeg het van 1970 tot 2010 met tot 55%. `41:34` — [[Inflammatory bowel disease]]
 - Een antibioticakuur verdubbelt het risico op IBD in het volgende jaar en verlaagt de darmdiversiteit en barriere met ongeveer 50% tijdens de kuur; zowel bij volwassenen als kinderen. `42:36` — [[Antibiotics]], [[Inflammatory bowel disease]], [[Gut barrier]]
 - Clindamycine kan de darm zo leegvegen dat C. diff opbloeit en een levensbedreigende colonontsteking geeft. Bij de patient Michelle was een fecale transplantatie in plaats van colonverwijdering genoeg: de volgende dag was ze normaal. `43:38` — [[Antibiotics]], [[Fecal transplant]], [[C. difficile]]
-- Dieettrends wisselen hevig (vegan in 2020, carnivoor in 2023) terwijl de biologie en wetenschap niet veranderen. Hoe restrictiever, hoe verder van 'heel voedsel in balans'; zowel een 100% vlees- als een fruitdieet is onverstandig. `48:17` — [[Diet]], [[Whole foods]]
+- Dieettrends wisselen hevig (vegan in 2020, carnivoor in 2023) terwijl de biologie en wetenschap niet veranderen. Hoe restrictiever, hoe verder van 'heel voedsel in balans'; zowel een 100% vlees- als een fruitdieet is onverstandig. `48:17` — [[Diet]], [[Whole food]]
 - Het darmmicrobioom reageert snel: keuzes van vandaag zijn morgen zichtbaar, microben kunnen zich in ongeveer 20 minuten vermenigvuldigen en de barriere wordt elke 3-5 dagen vernieuwd. `50:22` — [[Gut microbiome]], [[Gut barrier]]
 - Vezels zijn de belangrijkste voeding voor goede bacterien en de voorloper van korteketenvetzuren (acetaat, propionaat, butyraat), de meest ontstekingsremmende stoffen die de gast kent. `52:26` — [[Fiber]], [[Short-chain fatty acids]]
 - Alleen olie bevat geen vezels; alles wat van een plant komt (fruit, groente, volkoren, zaden, noten, peulvruchten, paddenstoelen) wel. Vlees heeft geen vezel. `55:01` — [[Fiber]]
@@ -82,12 +82,12 @@ Chronische laaggradige ontsteking is het gezondheidsverhaal van deze tijd en beg
 - Het microbioom van de moeder tijdens de zwangerschap voorspelt allergie bij het kind, en meer vezels tijdens de zwangerschap verlaagt de kans op allergische ziekte. `1:20:25` — [[Gut microbiome]], [[Pregnancy]], [[Allergy]]
 - Antibiotica, flesvoeding en keizersnede zijn geassocieerd met een verhoogd risico op allergische, auto-immuun- en metabole ziekten bij kinderen. Moedermelk bevat 200+ menselijke melkoligosachariden (HMO's) die alleen de baby-microben voeden. `1:21:26` — [[Gut microbiome]], [[Breastfeeding]], [[Antibiotics]], [[Human milk oligosaccharides]]
 - In een Finse studie van ~1.100 kinderen voorspelden antibioticagebruik in het eerste jaar, flesvoeding en een tekort aan korteketenvetzuur-producerende bacterien op 12 maanden wie allergie kreeg voor het vijfde jaar. `1:22:29` — [[Allergy]], [[Short-chain fatty acids]], [[Gut microbiome]]
-- Eenzaamheid heeft een effect op gezondheid en levensduur vergelijkbaar met dagelijks roken; het gaat om gevoelde verbinding, niet om alleen zijn. Stress door eenzaamheid werkt via de brein-darm-as door. `1:27:10` — [[Loneliness]], [[Brain-gut axis]], [[Longevity]]
+- Eenzaamheid heeft een effect op gezondheid en levensduur vergelijkbaar met dagelijks roken; het gaat om gevoelde verbinding, niet om alleen zijn. Stress door eenzaamheid werkt via de brein-darm-as door. `1:27:10` — [[Loneliness]], [[Gut-brain axis]], [[Longevity]]
 - Een wandeling van 10 minuten verbetert de bloedsuikercontrole met 30-40% doordat de grote beenspieren suiker uit het bloed trekken; en een buitenwandeling activeert de darm en vermindert opgeblazenheid na het eten. `1:31:50` — [[Exercise]], [[Blood sugar]], [[Bloating]]
 - De migrating motor complex veegt de darm tussen maaltijden schoon maar wordt verstoord door eten; ongeveer 4 uur tussen maaltijden laat de darm in ritme komen. `1:34:55` — [[Gut motility]], [[Migrating motor complex]]
 - Licht in huis na zonsondergang kan melatonine met 30% verlagen. Ochtendlicht en beweging verhogen serotonine, de voorloper van melatonine, en zetten zo de slaap 14 uur later klaar. `1:36:00` ⚠️ *betwist* — [[Melatonin]], [[Serotonin]], [[Sleep]], [[Circadian rhythm]]
 - Late-avond eten is de niet-onderhandelbare fout: het raakt je metabolisme, slaat door naar de volgende dag en beinvloedt je slaap. Waarde van een etensvenster zit in 12+ uur darmrust en in consistente maaltijdtijden. `1:39:38` — [[Time-restricted eating]], [[Sleep]], [[Circadian rhythm]]
-- Een sympathische zenuwstelsel in overdrive offert de darm op; trauma houdt de amygdala aan, zet via CRH en cortisol de stressrespons aan, en verstoort darmmotiliteit en barriere. Trauma van voor het tweede levensjaar kan later gezondheidsklachten geven zonder herinnering. `1:44:46` — [[Trauma]], [[Brain-gut axis]], [[Cortisol]], [[Sympathetic nervous system]]
+- Een sympathische zenuwstelsel in overdrive offert de darm op; trauma houdt de amygdala aan, zet via CRH en cortisol de stressrespons aan, en verstoort darmmotiliteit en barriere. Trauma van voor het tweede levensjaar kan later gezondheidsklachten geven zonder herinnering. `1:44:46` — [[Trauma]], [[Gut-brain axis]], [[Cortisol]], [[Sympathetic nervous system]]
 - Cortisol is goed 's ochtends maar schadelijk als het 's avonds hoog blijft: het ontregelt slaap en circadiaans ritme en breekt de darmbarriere af. `1:48:22` — [[Cortisol]], [[Circadian rhythm]], [[Gut barrier]]
 - In een UK-enquete over bowel habits van 140.000 mensen (Zoe) had ongeveer 40% problemen met de stoelgang. `1:52:30` — [[Bristol stool scale]], [[Constipation]]
 - Fibers helpen niet altijd alleen: bij ernstige verstopping is vezel plus magnesium nodig; magnesium trekt water in de darm en maakt de ontlasting zacht maar gevormd. `1:53:32` — [[Fiber]], [[Magnesium]], [[Constipation]]
@@ -96,7 +96,7 @@ Chronische laaggradige ontsteking is het gezondheidsverhaal van deze tijd en beg
 - Het beste dieet is het dieet dat je werkelijk volhoudt; geen eenheidsworst en niet 100% plantaardig. `1:55:04` — [[Diet]]
 
 ## Concreet advies
-- **Drink bij het opstaan water en voeg een prebiotische vezelsupplement toe, voordat je koffie neemt.** — Voedt de microben en zet de darm aan. **Hoe:** Rond 7:05, binnen de eerste minuten na het opstaan; water wekt darm, brein en nieren. `1:11:05` — [[Hydration]], [[Prebiotic]]
+- **Drink bij het opstaan water en voeg een prebiotische vezelsupplement toe, voordat je koffie neemt.** — Voedt de microben en zet de darm aan. **Hoe:** Rond 7:05, binnen de eerste minuten na het opstaan; water wekt darm, brein en nieren. `1:11:05` — [[Hydration]], [[Prebiotics]]
 - **Ga binnen ~15 minuten na het opstaan naar buiten voor daglicht en lichte beweging.** — Verhoogt de ochtendcortisolpiek met 50% (licht) en 25-50% extra (beweging), geeft focus, uithoudingsvermogen en betere slaap die nacht. **Hoe:** ca. 20 minuten (bijv. 7:15-7:35), buiten, bril af, niet recht in de zon kijken. In de winter een lichtbox van 10.000 lux gebruiken met squats, lunges, push-ups, jumping jacks of yoga. `1:12:07` — [[Morning light]], [[Circadian rhythm]], [[Exercise]]
 - **Drink je koffie met 10 minuten rustmoment om je parasympathische zenuwstelsel te activeren.** — Dagelijks tempo is te snel; je zenuwstelsel heeft een rem nodig. **Hoe:** Na het buitengaan, bijv. 7:35-7:45: meditatie, ademwerk, bijbel lezen of journaling. `1:16:18` — [[Parasympathetic nervous system]]
 - **Eet ontbijt met veel vezels en matig eiwit en weinig of geen suiker en geraffineerde koolhydraten.** — Het metabolisme is 's ochtends het sterkst; vezel plus eiwit geeft verzadiging en voedt de darm. **Hoe:** Voorbeelden: avocadotoost op zuurdesem, yoghurt met bessen, bessen en noten, overnight oats, chiapudding. Haver biologisch en minimaal bewerkt, geen instant. Eet zelf ook gezond voor je kinderen om het voor te leven. *(voor: ook kinderen)* `1:17:50` — [[Breakfast]], [[Fiber]], [[Protein]]
@@ -241,7 +241,7 @@ Chronische laaggradige ontsteking is het gezondheidsverhaal van deze tijd en beg
 - The Body Keeps the Score
 
 ## Concepten
-[[Chronic inflammation]], [[Gut microbiome]], [[Gut barrier]], [[Leaky gut]], [[Short-chain fatty acids]], [[Butyrate]], [[Fiber]], [[Prebiotic]], [[Polyphenols]], [[Fermented food]], [[Constipation]], [[Gut motility]], [[Circadian rhythm]], [[Cortisol]], [[Brain-gut axis]], [[Fecal transplant]], [[Dysbiosis]], [[Antibiotics]], [[Fructan]], [[Glyphosate]], [[Loneliness]], [[Trauma]], [[Parasympathetic nervous system]], [[Time-restricted eating]], [[Bristol stool scale]], [[Magnesium]], [[Sleep]], [[Melatonin]]
+[[Chronic inflammation]], [[Gut microbiome]], [[Gut barrier]], [[Leaky gut]], [[Short-chain fatty acids]], [[Butyrate]], [[Fiber]], [[Prebiotics]], [[Polyphenols]], [[Fermented food]], [[Constipation]], [[Gut motility]], [[Circadian rhythm]], [[Cortisol]], [[Gut-brain axis]], [[Fecal transplant]], [[Dysbiosis]], [[Antibiotics]], [[Fructan]], [[Glyphosate]], [[Loneliness]], [[Trauma]], [[Parasympathetic nervous system]], [[Time-restricted eating]], [[Bristol stool scale]], [[Magnesium]], [[Sleep]], [[Melatonin]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Vitamine D meten en aanvullen]] *(24 afl.)*

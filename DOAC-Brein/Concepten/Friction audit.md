@@ -22,4 +22,4 @@ afleveringen: 1
 - **Friction audit voor jezelf**: Schrijf de drie dingen op die nu de meeste wrijving in je leven veroorzaken → Vraag je af hoeveel beter je leven zou zijn zonder → Elimineer ze, of verklein ze zo ver mogelijk → Investeer je middelen daar → Vraag het ook aan partner, vrienden en team en bied hulp — [[0260 - The Psychology Master The Colour That Makes You Attractive, How Your Name]] `1:10:44`
 
 ## Verwant
-[[Weather]], [[Attraction]], [[Habit]], [[Career]], [[Meaning]], [[Exploration and exploitation]], [[Recombination]], [[Nostalgia]], [[Grit]], [[Leadership]], [[Curiosity]], [[Social facilitation]], [[Loneliness]], [[Luck]], [[Pivot]]
+[[Luck]], [[Nostalgia]], [[Nature]], [[Well-being]], [[Discrimination]], [[Pivot]], [[Learning]], [[Relationships]], [[Habit]], [[Mindset]], [[Loneliness]], [[Creativity]], [[Anticipation]], [[Attraction]], [[Exploration and exploitation]]

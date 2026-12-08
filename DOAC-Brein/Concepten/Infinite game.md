@@ -28,4 +28,4 @@ afleveringen: 6
 - Zijn werk is als sporten: elke dag 20 minuten bewegen werkt altijd, maar je weet niet wanneer; bedrijven willen resultaat binnen het kwartaal en passen het daarom niet toe. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `1:05:16`
 
 ## Verwant
-[[Leadership]], [[Loneliness]], [[Vulnerability]], [[Purpose]], [[Feedback]], [[Trauma]], [[Communication]], [[Parenting]], [[Career]], [[Trust]], [[Honesty]], [[Remote work]], [[Active listening]], [[ADHD]], [[Social media]]
+[[Loneliness]], [[Feedback]], [[Vulnerability]], [[Trauma]], [[Communication]], [[Leadership]], [[Purpose]], [[Active listening]], [[Relationships]], [[Community]], [[ADHD]], [[Career]], [[Honesty]], [[Social media]], [[Parenting]]

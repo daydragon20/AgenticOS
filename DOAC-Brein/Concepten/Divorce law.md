@@ -17,4 +17,4 @@ afleveringen: 1
 - De officiële scheidingscijfers tellen alleen afgeronde scheidingen; wie fysiek uit elkaar gaat zonder af te ronden of ongelukkig samenblijft, zit er niet in. Het aantal scheidingen is na de pandemie weer stijgend. ⚠️ — [[0554 - World No.1 Divorce Lawyer This Is A Sign You’ll Divorce In 10 Years!]] `1:47:22`
 
 ## Verwant
-[[Parenting]], [[Independence]], [[Discipline]], [[Attachment style]], [[Relationship expectations]], [[Presence]], [[Geluk]], [[Self-awareness]], [[Vulnerability]], [[Gray divorce]], [[Authenticity]], [[Intentional communication]], [[Emotional regulation]], [[Prenuptial agreement]], [[Petnup]]
+[[Emotional regulation]], [[Success metrics]], [[Presence]], [[Gray divorce]], [[Safety]], [[Fear of intimacy]], [[Masculinity]], [[Humility]], [[Attachment style]], [[Commingling]], [[Relationship expectations]], [[Self-awareness]], [[Community property]], [[Slippage]], [[Vulnerability]]

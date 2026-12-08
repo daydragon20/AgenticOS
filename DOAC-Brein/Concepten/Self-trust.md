@@ -51,4 +51,4 @@ afleveringen: 6
 - **Raadplegen voor een beslissing zonder je eigen stem kwijt te raken**: Duik diep in het medium of onderwerp → Verzamel zoveel mogelijk (liefst tegenstrijdige) informatie van anderen → Neem de tijd om naar binnen te luisteren → Kies pas als je weet wat voor jou het juiste antwoord is; weet je het niet, dan is er nog meer onderzoek nodig — [[0617 - How Do You Know When Your Art Is Actually Finished]] `2:10:54`
 
 ## Verwant
-[[Authenticity]], [[Relationships]], [[Communication]], [[Leadership]], [[Foreboding joy]], [[Emotional regulation]], [[Anxiety]], [[Identity]], [[Quitting]], [[Shame]], [[Parenting]], [[Boundaries]], [[Decision making]], [[Empathy]], [[Resilience]]
+[[Authenticity]], [[Relationships]], [[Communication]], [[Leadership]], [[Emotional regulation]], [[Identity]], [[Anxiety]], [[Quitting]], [[Foreboding joy]], [[Shame]], [[Resilience]], [[Intuition]], [[Boundaries]], [[Cognitive load]], [[Influence]]

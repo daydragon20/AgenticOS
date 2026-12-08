@@ -6,7 +6,7 @@ type: thema
 35 afleveringen.
 
 ## Kernconcepten
-[[Creativity]], [[Authenticity]], [[Resilience]], [[Social media]], [[Imposter syndrome]], [[Therapy]], [[Parenting]], [[Gratitude]], [[Happiness]], [[Fame]], [[Burnout]], [[Anxiety]], [[Mentorship]], [[Artificial intelligence]], [[Self-awareness]], [[Purpose]], [[Fatherhood]], [[Storytelling]], [[Work-life balance]], [[Grief]], [[Mental health]], [[Relationship]], [[Entrepreneurship]], [[Addiction]], [[ADHD]], [[Perfectionism]], [[Luck]], [[Consistency]], [[Vulnerability]], [[Loneliness]], [[People pleasing]], [[Persistence]], [[Work ethic]], [[Legacy]], [[Curiosity]], [[Risk taking]], [[Alcohol]], [[Deliberate practice]], [[Trauma]], [[Identity]]
+[[Creativity]], [[Authenticity]], [[Imposter syndrome]], [[Resilience]], [[Social media]], [[Therapy]], [[Parenting]], [[Burnout]], [[Gratitude]], [[Relationships]], [[Happiness]], [[Fame]], [[Anxiety]], [[Mentorship]], [[Artificial intelligence]], [[Self-awareness]], [[Purpose]], [[Fatherhood]], [[Storytelling]], [[Work-life balance]], [[Grief]], [[Mental health]], [[Entrepreneurship]], [[Addiction]], [[ADHD]], [[Perfectionism]], [[Luck]], [[Consistency]], [[Vulnerability]], [[Loneliness]], [[People pleasing]], [[Persistence]], [[Work ethic]], [[Legacy]], [[Curiosity]], [[Risk taking]], [[Spirituality]], [[Alcohol]], [[Deliberate practice]], [[Trauma]]
 
 ## Afleveringen
 - [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]]

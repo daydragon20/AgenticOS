@@ -20,4 +20,4 @@ afleveringen: 4
 - De Federal Reserve koopt de staatsschuld en schept daarvoor nieuwe dollars; dat is de bron van inflatie en volgens hem niet vol te houden. Het gevolg is een golf van socialisme omdat mensen alleen nog bij de overheid om meer geld kunnen aankloppen. ⚠️ — [[0611 - David Friedberg US Decline and Why Socialism Is Coming Next]] `16:06`
 
 ## Verwant
-[[Parenting]], [[Responsibility]], [[Inequality]], [[Artificial intelligence]], [[Wealth tax]], [[Capital gains tax]], [[Western civilization]], [[Nuclear power]], [[Tribalism]], [[Free speech]], [[Perception]], [[Loneliness]], [[Tradeoff denialism]], [[Capitalism]], [[Stereotype threat]]
+[[Parenting]], [[Responsibility]], [[Wealth tax]], [[Capital gains tax]], [[Artificial intelligence]], [[Inequality]], [[Nuclear power]], [[Immigration]], [[Climate change]], [[Disinformation]], [[Political correctness]], [[Loneliness]], [[Western civilization]], [[Masculinity]], [[Tradeoff denialism]]

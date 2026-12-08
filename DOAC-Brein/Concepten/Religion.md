@@ -74,4 +74,4 @@ afleveringen: 13
 - Bijna-doodervaringen verklaart hij met de verbeeldingskracht van het brein; hij ziet geen voorbeeld waar een bovennatuurlijke verklaring beter is dan een logische. — [[0607 - Are We Living In A Simulation The Physics That Proves We Might Be]] `37:28`
 
 ## Verwant
-[[Artificial intelligence]], [[Meaning]], [[Creativity]], [[Resilience]], [[Loneliness]], [[Parenting]], [[Grief]], [[Simulation hypothesis]], [[Marriage]], [[Identity]], [[Mental health]], [[Career]], [[Communication]], [[Social media]], [[Longevity]]
+[[Artificial intelligence]], [[Creativity]], [[Meaning]], [[Resilience]], [[Parenting]], [[Grief]], [[Loneliness]], [[Simulation hypothesis]], [[Marriage]], [[Identity]], [[Mental health]], [[Career]], [[Communication]], [[Social media]], [[Longevity]]

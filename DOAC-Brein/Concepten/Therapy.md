@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 67
+afleveringen: 70
 ---
 # Therapy
 
-*Komt voor in 67 aflevering(en).*
+*Komt voor in 70 aflevering(en).*
 
 ## Hoe gasten het zien
 - Een neutrale buitenstaander kan helderheid geven; Joe noemt sport zijn therapie en deed een sessie. — [[0061 - Joe Wicks on Addiction, Childhood Trauma, Depression And World Domination]]
@@ -15,6 +15,7 @@ afleveringen: 67
 - Werkt het best proactief, vóór een crisis; zelf eerst werk doen maakte hem klaar voor therapie. — [[0080 - Professor Green - How To Overcome Life’s Hardest Challenges & Find A Purp]]
 - Praten met een therapeut en het delen van het verhaal vermindert schaamte; Hari gebruikte het zelf. — [[0082 - Johann Hari - Everything You Think You Know About Meaning & Happiness Is]]
 - Werkt alleen als je het zelf kiest; een momentum uit zijn jeugd bleek een sleutel tot zijn zelfbeeld. — [[0083 - Liam Payne Opens Up About His Darkest Moments, Failed Relationships & Ent]]
+- Reggie volgt al meer dan tien jaar therapie en noemt het nieuwe gereedschap voor de gereedschapskist. — [[0090 - Reggie Yates Reveals The Secret To Staying Driven & Reaching Your Potenti]]
 - Therapiesessies legden de link bloot tussen haar jeugd en haar gedrag als volwassene. — [[0091 - Patricia Bright How She Made Her Millions]]
 - Hulp zoeken, via therapie, een vriend, een hulplijn of Samaritans, is een waardevolle stap in een neerwaartse spiraal. — [[0104 - Life Changing Lessons From 100 Of The World’s Greatest Minds]]
 - Russell ziet een gewone therapeut (geen sjamaan of psychedelica) om zijn paniek en manische momenten te managen zodat hij efficiënt kan werken zonder uitgeput te raken. — [[0109 - Russell Howard How To Laugh Through Fear, Anxiety & Imposter Syndrome]]
@@ -26,6 +27,7 @@ afleveringen: 67
 - Therapie als manier om patronen en onverwerkt verlies te zien en te herkaderen. — [[0151 - Dermalogica Founder Building A Billion Dollar Business While Looking Afte]]
 - Inzicht in eigen standaardpatronen uit je vroege leven helpt je bewust te reageren; ook voor een CEO. — [[0157 - Brewdog Founder The Untold Story Of One Britain’s Fastest Growing Compani]]
 - Hij moedigt anderen aan, maar heeft het zelf nog niet gedaan en vermoedt dat hij bang is dat het alles naar boven brengt. — [[0164 - Krept From Rapper To Building A £17.5 Million Baby Business!]]
+- Praten met een therapeut en songwriting helpen de stemmen te bevragen in plaats van ze te onderdrukken. — [[0166 - James Bay Imposter Syndrome, Trauma & Controlling The Voice In Your Head]]
 - Therapie is een investering in mentale gezondheid waarbij je volgens Eckbert niet te veel kunt uitgeven. — [[0168 - Building A Business Empire WITHOUT ANY Marketing Five Guys CEO John Eckbe]]
 - Via zijn zus bij een therapeut terechtgekomen; werkt aan mensen-pleasen en angst. — [[0172 - Growing A 10+ Million Youtube Following At The Age of 22 Joe Sugg]]
 - Therapie als preventie en onderhoud, zoals sporten voor de geest; je moet de juiste therapeut zoeken. — [[0178 - Lewis Capaldi The Untold Story Of Becoming A Global Superstar At 22]]
@@ -38,6 +40,7 @@ afleveringen: 67
 - Praten met een counselor of therapeut hielp haar het verlies te verwerken en een destructief denkpatroon te herkaderen. — [[0191 - Gabby Logan Opens Up About Her Heartbreaking Past]]
 - Hij zoekt therapeuten die zijn taal en ervaring delen en belt zijn therapeut dagelijks bij twijfel over zijn kinderen. — [[0192 - Dame Dash The Man That DISCOVERED & Built Jay-z & Kanye West!]]
 - Na zijn crisis begon zijn weg langs psychiaters, wat zijn inzicht in zijn stemming opende. — [[0201 - Stephen Fry “Lost, alone and I wanted to take my life”]]
+- Hij volgde als student gratis therapie nadat hij besefte dat zijn overreactie een signaal was dat het niet goed ging. — [[0220 - Romesh Ranganathan There's A Dark Voice In My Head That I've Learnt To Co]]
 - Cole ziet therapie als menselijke verbinding: iemand die je ziet en je hoort, liefst hands-on in plaats van afstandelijk. — [[0229 - Cole Sprouse My Narcissistic Mum Sacrificed My Childhood For Fame!]]
 - Hij zocht hulp en leunde op therapie om compulsief gedrag te verwerken en in lijn met zijn waarden te leven; dat gebeurde in zijn veertiger jaren. — [[0233 - Tony Hawk The Man With The $1.4 Billion Name! Burnout, Obsession & Regret]]
 - Therapie hielp pas toen ze haar façade liet vallen en eerlijk werd; haar therapeut moest eerst door haar pantser heen. — [[0234 - Alex Cooper The World's No.1 Female Podcaster Finally Opens Up! (Call Her]]
@@ -75,6 +78,7 @@ afleveringen: 67
 - **Als iemand je vertelt over trauma, erken dat het gebeurd is en zeg dat het nooit had mogen gebeuren.** — Al vijf minuten van zo'n erkenning door een autoriteit verlaagde depressie en angst significant. — [[0082 - Johann Hari - Everything You Think You Know About Meaning & Happiness Is]] `57:03`
 - **Praat over wat je is overkomen om schaamte los te laten, liefst met een therapeut.** — Schaamte, niet het trauma zelf, is wat je ziek maakt; het delen ervan is een antidepressivum. — [[0082 - Johann Hari - Everything You Think You Know About Meaning & Happiness Is]] `58:36`
 - **Kies zelf voor therapie in plaats van er door anderen in geduwd te worden.** — Gedwongen therapie leidt tot regressie; zelfgekozen werkt. — [[0083 - Liam Payne Opens Up About His Darkest Moments, Failed Relationships & Ent]] `17:05`
+- **Zoek een therapeut en leer je schaduwkant kennen.** — Zo heb je een plan als iets je raakt. — [[0090 - Reggie Yates Reveals The Secret To Staying Driven & Reaching Your Potenti]] `31:43`
 - **Verwerk een moeilijke jeugdervaring met therapie.** — Ze ontdekte dat haar drang tot werken uit angst voor verlies kwam; bewust zijn helpt het positief in te zetten. — [[0091 - Patricia Bright How She Made Her Millions]] `07:43`
 - **Zoek counseling en praat open over het verlies van je rol als je een bedrijf verlaat.** — Het is rouw, geen zwakte, en veel oprichters verzwijgen het. — [[0092 - NotOnTheHighStreet.com Founder Rapid Success Lead To My Darkest Days Holl]] `1:01:29`
 - **Neem na falen een stap terug en vraag hoeveel van je gedachte feit is.** — Dit is alleen moeilijk op eigen kracht als je op een dieptepunt zit. — [[0104 - Life Changing Lessons From 100 Of The World’s Greatest Minds]] `10:20`
@@ -93,6 +97,8 @@ afleveringen: 67
 - **Zoek hulp als je lichaam een signaal geeft dat je niet kunt negeren.** — Slapeloosheid bleek angst door onverwerkt verlies; hulp liet haar zien waarom ze is wie ze is. — [[0151 - Dermalogica Founder Building A Billion Dollar Business While Looking Afte]] `1:02:58`
 - **Ga in therapie of doe een intensieve retraite om je standaardpatronen te begrijpen.** — Als je weet waarom je zo denkt, kun je bewust reageren in plaats van autopiloot. — [[0157 - Brewdog Founder The Untold Story Of One Britain’s Fastest Growing Compani]] `1:34:01`
 - **Praat over je gevoelens en overweeg therapie, zeker als je verlies hebt geleden.** — Zijn vriend Nash liet niets zien; het stigma kost levens. — [[0164 - Krept From Rapper To Building A £17.5 Million Baby Business!]] `18:57`
+- **Neem aan dat negatieve stemmen nooit helemaal verdwijnen en leer ze in plaats daarvan bevragen.** — Het doel is de macht ervan te verkleinen, niet te elimineren; zoeken naar 100% leidt tot extra frustratie. — [[0166 - James Bay Imposter Syndrome, Trauma & Controlling The Voice In Your Head]] `1:08:30`
+- **Gebruik schrijven of kunst als therapie om gevoelens en dankbaarheid uit te spreken.** — Hij vond zo woorden die thuis niet vrij gebruikt werden en veranderde zijn eigen leefomgeving. — [[0166 - James Bay Imposter Syndrome, Trauma & Controlling The Voice In Your Head]] `1:21:56`
 - **Investeer zonder limiet in je mentale gezondheid, zoals therapie.** — Het onthult blinde vlekken en onbewuste motieven. — [[0168 - Building A Business Empire WITHOUT ANY Marketing Five Guys CEO John Eckbe]] `1:29:08`
 - **Benoem en erken angst en het gevoel van mensen-pleasen eerst, en onderzoek daarna waar het vandaan komt.** — Erkenning brengt al begrip en verlicht; daarna kun je het aanpakken. — [[0172 - Growing A 10+ Million Youtube Following At The Age of 22 Joe Sugg]] `44:16`
 - **Praat met iemand die het kent over angst en overweeg therapie.** — Het gevoel wordt herkend en er komt begrip. — [[0172 - Growing A 10+ Million Youtube Following At The Age of 22 Joe Sugg]] `42:43`
@@ -114,6 +120,7 @@ afleveringen: 67
 - **Herkader het idee dat er een volgende ramp aankomt.** — Het sloopt je relaties en zelfbeeld. — [[0191 - Gabby Logan Opens Up About Her Heartbreaking Past]] `32:45`
 - **Zoek een therapeut die je ervaring en taal deelt.** — Therapie is gebaseerd op anderen en past niet altijd bij jouw trauma. — [[0192 - Dame Dash The Man That DISCOVERED & Built Jay-z & Kanye West!]] `1:20:57`
 - **Zoek hulp bij een professional en vertel naasten over je crisis.** — Naasten zijn nooit boos omdat je het zegt, maar wel omdat je het niet zei. — [[0201 - Stephen Fry “Lost, alone and I wanted to take my life”]] `1:06:20`
+- **Zoek hulp bij een therapeut als je merkt dat je disproportioneel reageert of je niet goed voelt.** — Een overreactie is een teken dat je niet in een goede mentale toestand bent. — [[0220 - Romesh Ranganathan There's A Dark Voice In My Head That I've Learnt To Co]] `25:21`
 - **Zoek een therapeut of vertrouwenspersoon bij wie je je echt gehoord voelt, en praat over wat je niet zelf kunt oplossen.** — Je brein kan zichzelf niet uit sommige knoop denken; verbinding is de kern van therapie. — [[0229 - Cole Sprouse My Narcissistic Mum Sacrificed My Childhood For Fame!]] `1:04:21`
 - **Neem inventaris op als je vastzit in een patroon dat je relaties schaadt, en zoek hulp of therapie.** — Het patroon hielp zijn relaties met zijn gezin niet; therapie leidde tot verandering. — [[0233 - Tony Hawk The Man With The $1.4 Billion Name! Burnout, Obsession & Regret]] `1:06:48`
 - **Wees eerlijk in therapie en laat je façade vallen.** — Zonder eerlijkheid kun je de schade niet ongedaan maken; therapie werkte pas toen de muur eraf ging. — [[0234 - Alex Cooper The World's No.1 Female Podcaster Finally Opens Up! (Call Her]] `22:17`
@@ -161,6 +168,7 @@ afleveringen: 67
 - Zijn leven werd gestuurd door dagplanningen en beveiligers; daardoor werd hij een people pleaser en deed hij niets voor zichzelf, wat hem in een slechte plek bracht. Zelf controle nemen was de omslag. — [[0083 - Liam Payne Opens Up About His Darkest Moments, Failed Relationships & Ent]] `17:35`
 - Een enkel inzicht in therapie over een familiegrapje uit zijn jeugd liet hem zien dat hij zijn hele leven dat karakter speelde. — [[0083 - Liam Payne Opens Up About His Darkest Moments, Failed Relationships & Ent]] `18:38`
 - Door open te zijn over therapie, lows en twijfel over in leven blijven helpt Liam anderen; hij benadrukt dat hij niet klaagt, het leven is goed, hij vertelt zoals het was. — [[0083 - Liam Payne Opens Up About His Darkest Moments, Failed Relationships & Ent]] `1:00:01`
+- Therapie leert je je schaduw kennen: je triggers kennen en jezelf op je slechtst accepteren, zodat weinig je nog kan raken zonder dat je een plan hebt. — [[0090 - Reggie Yates Reveals The Secret To Staying Driven & Reaching Your Potenti]] `36:53`
 - Een kindertijd met verlies (vader gedeporteerd toen ze 5-6 was, zeven jaar zonder hem) wordt pas als volwassene echt verwerkt; Patricia ontdekte in therapie dat haar drang om hard te werken deels voortkomt uit angst voor verlies. — [[0091 - Patricia Bright How She Made Her Millions]] `07:10`
 - Holly beschrijft het als rouw, met de zeven stadia, niet als depressie, en ze zocht counseling en omringde zich met mensen die haar 'uit de as' hielpen herrijzen. — [[0092 - NotOnTheHighStreet.com Founder Rapid Success Lead To My Darkest Days Holl]] `1:01:29`
 - Zit je in een neerwaartse cyclus, dan is dat soms een verkeerde omgeving (te weinig ruimte om te falen of jezelf te zijn) en dan moet je weg; of het is een kwestie van mindset: hoeveel van je gedachte is feit? Dat is alleen moeilijk op eigen kracht, dus zoek hulp. — [[0104 - Life Changing Lessons From 100 Of The World’s Greatest Minds]] `09:49`
@@ -190,6 +198,9 @@ afleveringen: 67
 - Je weet wanneer je klaar bent voor hulp omdat je lichaam het zegt, niet je verstand: haar slapeloosheid dwong haar tot hulp vragen. Bij stigma of twijfel is het oké om te wachten tot een patroon zich vaak genoeg herhaalt. — [[0151 - Dermalogica Founder Building A Billion Dollar Business While Looking Afte]] `1:06:36`
 - Therapie helpt hem eigen standaardpatronen te begrijpen die uit vroege ervaringen komen en te kiezen hoe hij reageert; hij deed vijf dagen intensieve therapie en gaat al jaren, ook om een betere vader en leider te zijn. — [[0157 - Brewdog Founder The Untold Story Of One Britain’s Fastest Growing Compani]] `1:34:01`
 - Hij heeft nooit therapie gedaan omdat hij op een tredmolen zit en vreest dat therapie hem dwingt alles te voelen; hij erkent dat hij het misschien moet doen. — [[0164 - Krept From Rapper To Building A £17.5 Million Baby Business!]] `01:43:03`
+- Therapie en songwriting leerden hem dat negatieve stemmen nooit 100% verdwijnen; er is niets dat je honderd procent kunt oplossen en alles is een zachte balans. Het doel is de macht ervan te verkleinen, niet te elimineren. — [[0166 - James Bay Imposter Syndrome, Trauma & Controlling The Voice In Your Head]] `1:04:23`
+- Therapie leert dat het proces niet is de stemmen kwijt te raken maar met ze te praten: redeneren, meer context en perspectief erbij halen en jezelf eerlijk vragen of ze kloppen. — [[0166 - James Bay Imposter Syndrome, Trauma & Controlling The Voice In Your Head]] `1:08:30`
+- Songwriting is een therapie voor hem: persoonlijke zaken komen zo naar buiten en veranderen zijn directe omgeving. Kwetsbaar zijn in teksten vraagt directer en opener zijn. — [[0166 - James Bay Imposter Syndrome, Trauma & Controlling The Voice In Your Head]] `1:21:56`
 - Zijn therapeut stelde de vraag waarom hij de volgende 'grote golf' nodig heeft; hij mag ook op het strand blijven. De drang naar groot succes kan een straf zijn waarmee je de dingen die je echt blij maken opzijschuift. — [[0172 - Growing A 10+ Million Youtube Following At The Age of 22 Joe Sugg]] `14:54`
 - Praten met zijn zus (die zelf angst kent) maakte meteen verschil: het benoemen en erkennen gaf begrip. Dat zij al in therapie zat verlaagde de drempel voor hem. — [[0172 - Growing A 10+ Million Youtube Following At The Age of 22 Joe Sugg]] `42:43`
 - Therapie liet hem zien dat hij een people pleaser is: hij is bang iemand te beledigen en kan daardoor niet volledig zichzelf zijn; hij werkt eraan om het eerst te erkennen en daarna te onderzoeken waarom hij zo bezorgd is over wat anderen denken. — [[0172 - Growing A 10+ Million Youtube Following At The Age of 22 Joe Sugg]] `44:16`
@@ -222,6 +233,7 @@ afleveringen: 67
 - Na de dood van Aaliyah bleef hij sterk uit leiderschap: hij vond dat zijn reactie voorbeeld was voor iedereen die naar hem opkeek. Hij leest en doet therapie om professioneel te blijven functioneren. — [[0192 - Dame Dash The Man That DISCOVERED & Built Jay-z & Kanye West!]] `1:24:35`
 - Zijn vader zei in Amsterdam dat het goed was; zijn vriend Hugh Laurie haalde hem via e-mail terug. Achteraf was het een noodzakelijke stap om psychiatrische hulp te zoeken. — [[0201 - Stephen Fry “Lost, alone and I wanted to take my life”]] `48:33`
 - Zijn 'genitale wrat'-theorie: je toont een wrat niet aan je beste vriend of moeder maar wel aan een arts. Zo is het ook moeilijk mentale pijn met nabije mensen te delen, terwijl ze later boos zijn dat je het niet vertelde. — [[0201 - Stephen Fry “Lost, alone and I wanted to take my life”]] `1:06:20`
+- Een kleine overreactie (zijn stereo werd verplaatst) werd voor hem een signaal dat het psychisch niet goed ging; daarop zocht hij binnen twee dagen studententherapie. — [[0220 - Romesh Ranganathan There's A Dark Voice In My Head That I've Learnt To Co]] `25:21`
 - Cole is voorzichtig met mentale gezondheidsadvies op internet: alleen opgeleide professionals zouden diagnoses of adviezen moeten geven, en dit is een disclaimer bij zijn eigen tips. — [[0229 - Cole Sprouse My Narcissistic Mum Sacrificed My Childhood For Fame!]] `43:06`
 - Een goede therapeut werkt als menselijke verbinding: je wilt gehoord worden. Therapie is dus meer mens zijn, en natuur ingaan werkt voor Cole ook als therapie. — [[0229 - Cole Sprouse My Narcissistic Mum Sacrificed My Childhood For Fame!]] `1:04:21`
 - Een therapeut die afstandelijk is of na een uur klokkend afbreekt voelt als een geldtransactie en maakt het gevoel van afstand groter; Cole heeft een hands-on therapeut nodig. — [[0229 - Cole Sprouse My Narcissistic Mum Sacrificed My Childhood For Fame!]] `1:07:28`
@@ -300,4 +312,4 @@ afleveringen: 67
 - **Ochtendroutine voor mentaal herstel**: Sta vroeg op → Lees iets → Schrijf in je dagboek → Drink koffie en zit rustig → Doe iets moeilijks in de ochtend — [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]] `18:16`
 
 ## Verwant
-[[Resilience]], [[Parenting]], [[Social media]], [[Grief]], [[Authenticity]], [[Trauma]], [[Relationships]], [[Anxiety]], [[Vulnerability]], [[Creativity]], [[Boundaries]], [[Self-awareness]], [[Addiction]], [[Happiness]], [[Depression]]
+[[Resilience]], [[Parenting]], [[Relationships]], [[Grief]], [[Social media]], [[Trauma]], [[Authenticity]], [[Creativity]], [[Imposter syndrome]], [[Vulnerability]], [[Anxiety]], [[Boundaries]], [[Self-awareness]], [[Addiction]], [[Happiness]]

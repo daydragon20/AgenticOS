@@ -17,4 +17,4 @@ afleveringen: 1
 - Foliumzuur voorkomt zelf geen neurale-buisdefecten; pas methylfolaat doet dat. Hij vindt geen studie die hormonen in de zwangerschap aan postpartum depressie koppelt, maar stelt dat 1400 procent van de dagelijkse dosis foliumzuur bij niet-omzetters tot problemen leidt. ⚠️ — [[0225 - The Man Who Predicts How Long You Have Left To Live (To The Nearest Month]] `54:17`
 
 ## Verwant
-[[Catecholamine]], [[Methylfolate]], [[Homocysteine]], [[Methylation]], [[Insulin resistance]], [[Superhuman protocol]], [[MTHFR]], [[Modifiable risk factor]], [[Hypoxia]], [[Grounding]], [[Mortality science]], [[Fasting]], [[Emotional regulation]], [[Triglycerides]], [[Comfort]]
+[[Emotional regulation]], [[Vitamin B12]], [[COMT]], [[Superhuman protocol]], [[Modifiable risk factor]], [[Breathwork]], [[Cold exposure]], [[Catecholamine]], [[Grounding]], [[ADHD]], [[Oxygen therapy]], [[Mortality science]], [[Cortisol]], [[Homocysteine]], [[Fasting]]

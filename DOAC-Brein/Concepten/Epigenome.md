@@ -16,4 +16,4 @@ afleveringen: 2
 - Leefstijl bepaalt volgens Sinclair 80-90% van je verouderingstempo, want DNA is niet je lot maar het epigenoom; identieke tweelingen waarvan een rookt, zwaar is en veel zon neemt, zien er veel ouder uit. ⚠️ — [[0565 - Can You Really Reverse Aging The 8-Week Test That Made Cells 75% Younger]] `35:04`
 
 ## Verwant
-[[Sauna]], [[Autophagy]], [[Red light therapy]], [[Intermittent fasting]], [[Alcohol]], [[Exercise]], [[Ketosis]], [[Polyphenols]], [[Sulforaphane]], [[APOE4]], [[Veganism]], [[Traumatic brain injury]], [[Mitophagy]], [[DNA damage]], [[Bisphenol A]]
+[[Alcohol]], [[Intermittent fasting]], [[Red light therapy]], [[Exercise]], [[Autophagy]], [[Sulforaphane]], [[Sauna]], [[Ketosis]], [[Polyphenols]], [[Time-restricted eating]], [[Slaap]], [[Healthspan]], [[Mitophagy]], [[Tabata]], [[CBT]]

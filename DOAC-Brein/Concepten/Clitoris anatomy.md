@@ -19,4 +19,4 @@ afleveringen: 1
 - Voor het plezier van een partner heb je geen lange penis nodig: de clitoris is de betrouwbaarste route naar orgasme en kan met mond, vingers of speeltje worden gestimuleerd; volgens Reena komt maar ongeveer 85 procent van de vrouwen niet tot orgasme via penetratie alleen en hebben de meesten directe clitorisstimulatie nodig (zoals genoemd, de formulering in het gesprek is onduidelijk). ⚠️ — [[0575 - Sex Scientist Phone Addiction Is Killing Your Sex Life More Than Porn!]] `01:38:14`
 
 ## Verwant
-[[Mediterranean diet]], [[Performance anxiety]], [[Microplastics]], [[Stress]], [[Sensate focus]], [[SHBG]], [[Androgen receptor sensitivity]], [[GLP-1 agonists]], [[Parasympathetic nervous system]], [[Loneliness]], [[Anabolic steroids]], [[Sleep apnea]], [[Testosterone]], [[Morning erection]], [[Endocrine disruptors]]
+[[Pornography]], [[Anabolic steroids]], [[Kegel exercises]], [[Penis size]], [[Cardiovascular exercise]], [[Dopamine]], [[Loneliness]], [[Sensate focus]], [[Fiber]], [[Androgen receptor sensitivity]], [[Parasympathetic nervous system]], [[Flow state]], [[Sarcopenia]], [[Social influence]], [[GLP-1 agonist]]

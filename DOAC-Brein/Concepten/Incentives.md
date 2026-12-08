@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 6
+afleveringen: 7
 ---
 # Incentives
 
-*Komt voor in 6 aflevering(en).*
+*Komt voor in 7 aflevering(en).*
 
 ## Hoe gasten het zien
 - Het systeem beloonde niet-arresteren: arrestaties kostten de stad overtijd en haalden agenten van straat, dus gedrag volgde de prikkel. — [[0458 - Corrupt Police Officer I Arrested Drug Dealers, Then Sold Their Drugs! Th]]
@@ -26,6 +26,7 @@ afleveringen: 6
 - De prikkelstructuur beloonde niet-arresteren: één crackarrest betekende gemiddeld 18 uur overtijd (anderhalf keer betaald), verstopte rechtbanken en cellen en haalde agenten uit de patrouille. De stad liet liever crack verkopen dan meer rapportage en minder agenten op straat. — [[0458 - Corrupt Police Officer I Arrested Drug Dealers, Then Sold Their Drugs! Th]] `16:17`
 - Dowd maakte in 10 jaar slechts 43 arrestaties, terwijl hij schat dat het er ongeveer 500 hadden moeten zijn; zonder arrestaties werd het straatbeeld oncontroleerbaar en nam een ondernemende agent de plaats in met belasting innen in plaats van arresteren. ⚠️ — [[0458 - Corrupt Police Officer I Arrested Drug Dealers, Then Sold Their Drugs! Th]] `15:45`
 - Voor Adam Diaz (een grote Dominicaanse dealer) vroeg hij 24.000 dollar alleen voor een gesprek en daarna 8.000 per week; hij kon bijna niets doen maar beloofde veel, en waarschuwde één keer voor een inval en greep één keer in bij een overval. Hij verdiende meer dan de president. — [[0458 - Corrupt Police Officer I Arrested Drug Dealers, Then Sold Their Drugs! Th]] `41:10`
+- Likes, volgers en retweets geven een stimulans om mensen verkeerd te willen begrijpen; controverse maakt je significant. Alles menselijk gedrag volgt prikkels. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `01:53:19`
 - Informatie is niet genoeg: als alleen kennis het antwoord was, waren we allemaal miljardair met sixpack. Prikkels (stakes) sturen gedrag, zelfs een goed systeem volstaat niet. — [[0528 - Tim Ferriss 4 Science-Backed Tools That Rewired Decades of Childhood Trau]] `06:08`
 - Wanneer succes wordt gemeten als aandacht en engagement, worden verslaving, afleiding, eenzaamheid, polarisatie en verlies van gedeelde werkelijkheid allemaal succesgevallen van het systeem. Wie de prikkel kent, kan de toekomst dus voorspellen. — [[0532 - AI Expert We Have 2 Years Before Everything Changes! We Need To Start Pro]] `06:44`
 - Voor een bedrijf is AI aantrekkelijker dan een mens: geen zorgkosten, klachten, slaap of klokkenluiden. Dat prikkelt iedereen om AI te kiezen boven mensen. — [[0532 - AI Expert We Have 2 Years Before Everything Changes! We Need To Start Pro]] `15:02`
@@ -45,4 +46,4 @@ afleveringen: 6
 - Steven leest gedrag als incentive-vergelijking: wat geef ik, wat kost het hen. Is dat netto negatief, dan houdt gedrag niet stand. — [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]] `26:57`
 
 ## Verwant
-[[Cognitive dissonance]], [[Artificial intelligence]], [[Grief]], [[Moral disengagement]], [[Motivation]], [[Honesty]], [[Optimism bias]], [[Prison]], [[Corruption]], [[Police]], [[Authenticity]], [[Blue wall of silence]], [[Parental approval]], [[Institutionalization]], [[Reintegration]]
+[[Artificial intelligence]], [[Grief]], [[Cognitive dissonance]], [[Resilience]], [[Self-awareness]], [[Gratitude]], [[Social media]], [[Parenting]], [[Meaning]], [[Motivation]], [[Reintegration]], [[Moral disengagement]], [[Blue wall of silence]], [[Honesty]], [[Consequences]]

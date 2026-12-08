@@ -14,4 +14,4 @@ afleveringen: 1
 - Topverkopers zeggen allemaal dat het hen boos maakt als iemand aan hun woorden twijfelt; voor verkopers is hun eigen persoon het product. Bij goede leraren is het juist omgekeerd: twijfel van een leerling is leren. — [[0140 - How To Find Ultimate Fulfilment At Work Marcus Buckingham]] `22:15`
 
 ## Verwant
-[[Employee engagement]], [[Meditation]], [[Teams]], [[Communicatie & invloed]], [[Marketing & sales]], [[Check-in]], [[Person-job fit]], [[Manager]], [[Burnout]], [[Open-ended questions]], [[Promotion]], [[Theory X and Y]], [[Feedback]], [[Growth mindset]], [[Active listening]]
+[[Active listening]], [[Marketing & sales]], [[Carrière & werk]], [[Employee engagement]], [[Check-in]], [[Growth mindset]], [[Flow]], [[Relationships]], [[Panic attack]], [[Idiosyncratic rater effect]], [[Communicatie & invloed]], [[Manager]], [[Ouderschap & opvoeding]], [[Red threads]], [[Love at work]]

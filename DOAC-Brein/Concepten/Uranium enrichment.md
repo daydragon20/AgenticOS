@@ -18,4 +18,4 @@ afleveringen: 2
 - Benjamin: satellietbeelden tonen wederopbouw bij Isfahan en Natanz; Andrew en anderen waarschuwen dat gedeelde beelden selectief zijn en eerdere beoordelingen fout bleken. ⚠️ — [[0560 - WW3 Threat Assessment How Trump Bombing Iran Raised the Nuclear War Threa]] `1:31:42`
 
 ## Verwant
-[[Intelligence]], [[Autonomous weapons]], [[Nuclear deterrence]], [[Cognitive dissonance]], [[Launch on warning]], [[Open-source intelligence]], [[Rare earth minerals]], [[Dead hand system]], [[Unipolar world]], [[Nuclear threshold state]], [[Nuclear attribution]], [[MIRV]], [[Polarization]], [[Media literacy]], [[Civic literacy]]
+[[Cognitive dissonance]], [[Nuclear deterrence]], [[Intelligence]], [[Autonomous weapons]], [[Dirty bomb]], [[Nuclear attribution]], [[Civic literacy]], [[Launch on warning]], [[Rare earth minerals]], [[Unipolar world]], [[Media literacy]], [[Nuclear threshold state]], [[Tactical nuclear weapon]], [[Deepfake]], [[Nuclear winter]]

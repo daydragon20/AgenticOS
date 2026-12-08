@@ -16,4 +16,4 @@ afleveringen: 1
 - Zijn eis bij vastgoed is minimaal 7% cash-on-cash rendement (7.000 dollar per jaar op een pand van 100.000 zonder schuld); hij kiest eengezinswoningen of appartementen omdat die bestendiger zijn dan kantoor of retail, en laat een beheerder het beheer doen. — [[0406 - The Savings Expert Are You Under 45 You Probably Aren’t Getting A Pension]] `1:28:09`
 
 ## Verwant
-[[Compound interest]], [[Limiting belief]], [[Inflation]], [[Financial fitness]], [[Financial education]], [[Stereotype threat]], [[Speculative assets]], [[Index fund]], [[75-15-10 rule]], [[Taxes]], [[Mortgage]], [[Gold]], [[Asset]], [[Real estate investing]], [[Delayed gratification]]
+[[Limiting belief]], [[Inflation]], [[Mortgage]], [[Debt]], [[Internal locus of control]], [[Mindset]], [[Dopamine]], [[Opportunity cost]], [[Compound interest]], [[Taxes]], [[Credit-based economy]], [[Entrepreneurship]], [[Financial education]], [[Speculative assets]], [[Retirement]]

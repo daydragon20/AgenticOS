@@ -11,4 +11,4 @@ Amerikaanse ondernemer en investeerder (Acquisition.com), bouwde gym-licentiebed
 - [[0599 - Why Are You Still Letting Fear Control Your Future]] — Hormozi vat 14 jaar ondernemersadvies samen: beslis of je meer geeft om je eigen toekomst dan om wat anderen ervan vinden, denk langetermijn (focus en geduld zijn anti-menselijk en dus een blijvend voordeel), bouw eerst een product waar klanten blijven, en gebruik AI voor je bedrijf maar besteed het denken niet uit
 
 ## Belangrijkste concepten
-[[Value equation]], [[Offer]], [[Leverage]], [[Fear]], [[Focus]], [[Hiring]], [[Product-market fit]], [[Skill stacking]], [[Sales]], [[Deliberate practice]], [[Negative motivation]], [[Input-output thinking]], [[Impulse control]], [[Finite and infinite games]], [[Expectation]]
+[[Value equation]], [[Offer]], [[Leverage]], [[Fear]], [[Focus]], [[Hiring]], [[Product-market fit]], [[Skill stacking]], [[Sales]], [[Deliberate practice]], [[Negative motivation]], [[Input-output thinking]], [[Impulse control]], [[Finite and infinite games]], [[Expectations]]

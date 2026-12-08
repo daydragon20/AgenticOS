@@ -15,4 +15,4 @@ afleveringen: 1
 - Hij verdiende volgens hemzelf 7 tot 10 miljoen per week en verkocht een half miljard gallons per maand met 30-40 cent winst per gallon. ⚠️ — [[0377 - Former Mafia Boss I Was Running The Biggest Scam In The World! $1.4 Milli]] `50:03`
 
 ## Verwant
-[[Compartmentalization]], [[Delegation]], [[Wealth recovery]], [[Trust]], [[Respect]], [[Cash flow]], [[Work-life balance]], [[Marriage]], [[Punctuality]], [[Faith]], [[Active listening]], [[Trauma]], [[Racketeering]], [[Solitary confinement]], [[Identity]]
+[[Active listening]], [[Solitary confinement]], [[Forgiveness]], [[Sit-down]], [[Compartmentalization]], [[Marriage]], [[Racketeering]], [[Personal responsibility]], [[Work-life balance]], [[Identity]], [[Organized crime]], [[Cash flow]], [[Faith]], [[Prison survival]], [[Trauma]]

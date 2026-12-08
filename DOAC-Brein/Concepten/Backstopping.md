@@ -15,4 +15,4 @@ afleveringen: 1
 - Een goede dekmantel is backstopped: als iemand je bedrijf googelt en belt, moet er een telefoon opgenomen worden en een echt kantoor bestaan; de Chinezen namen het risico dat niemand zou checken voordat ze de chips hadden. — [[0633 - How Did Jensen Huang Fall For A Chinese Spy]] `06:14`
 
 ## Verwant
-[[Deep cover]], [[Pillow talk]], [[Motivation]], [[Love bombing]], [[Isolation]], [[Gaslighting]], [[Reverse engineering]], [[Emotional dependency]], [[Social engineering]], [[Anchoring]], [[Due diligence]], [[Dissociation]], [[Espionage]], [[Counterintelligence]], [[Sociopathy]]
+[[Counterintelligence]], [[Motivation]], [[Body language]], [[Gaslighting]], [[Sociopathy]], [[Dissociation]], [[Information control]], [[Sleeper agent]], [[Reverse engineering]], [[Emotional dependency]], [[Anchoring]], [[Isolation]], [[Espionage]], [[Love bombing]], [[Archetype]]

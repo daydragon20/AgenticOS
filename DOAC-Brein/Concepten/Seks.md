@@ -13,4 +13,4 @@ afleveringen: 2
 - Narcisten zijn in bed performatief en bijna applaus-zoekend, soms zelfzuchtig of 'porno-achtig', en soms tot coërcief. Gevaarlijk wordt het als je seks hebt om de relatie draaiende te houden. — [[0329 - The Narcissism Doctor 1 In 6 People Are Narcissists!, Are Narcissists Bet]] `1:23:17`
 
 ## Verwant
-[[Trauma]], [[Brain reserve]], [[Screen time]], [[Omega-3]], [[Sauna]], [[Gewoonten]], [[Traumatic brain injury]], [[Toxins]], [[Brain health]], [[Loneliness]], [[Inflammation]], [[Sleep apnea]], [[Beweging]], [[EMDR]], [[Vitamin D]]
+[[Trauma]], [[Automatic negative thoughts]], [[ADHD]], [[Cerebral blood flow]], [[Dopamine]], [[Loneliness]], [[Brain reserve]], [[Gender]], [[Vitamin D]], [[Media]], [[Prefrontal cortex]], [[Gewoonten]], [[Cortisol]], [[EMDR]], [[Omega-3]]

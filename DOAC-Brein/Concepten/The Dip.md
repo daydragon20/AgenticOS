@@ -25,4 +25,4 @@ afleveringen: 1
 - **Quitting-framework (uit Stevens boek)**: Als iets moeilijk is, is dat geen reden om te stoppen (marathon mijl 23 voor een goed doel). → Als iets slecht is én de moeite om het te veranderen is het niet waard, stop dan (toxische baas). — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]] `1:16:33`
 
 ## Verwant
-[[Status]], [[Resistance]], [[Consistency]], [[Tension]], [[Imposter syndrome]], [[Purpose]], [[Pick yourself]], [[Cul-de-sac]], [[Authenticity]], [[Smallest viable audience]], [[Affiliation]], [[Sunk cost]], [[Traction]], [[Practice]], [[Loss aversion]]
+[[Regret]], [[Marketing]], [[Entanglement]], [[Problem versus situation]], [[Buridan's donkey]], [[Stuck]], [[Smallest viable audience]], [[Resistance]], [[Consistency]], [[Artificial intelligence]], [[Imposter syndrome]], [[Shame]], [[Cul-de-sac]], [[Locus of control]], [[Loss aversion]]

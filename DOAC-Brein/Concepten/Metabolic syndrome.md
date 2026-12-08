@@ -27,4 +27,4 @@ afleveringen: 4
 - Bij erectiestoornissen door langdurige metabole en vasculaire schade falen de bloedvaten en kan er zelfs atrofie van de penis optreden. Als Viagra en Cialis niet werken, is een penisprothese (cilinders in de natuurlijke zwellichamen, pomp in het scrotum, reservoir in de buik) de beste optie op tevredenheid en duurzaamheid; het gevoel blijft behouden. — [[0573 - Why Are Peptides Suddenly Everywhere The FDA Ban That Backfired]] `1:22:27`
 
 ## Verwant
-[[Insulin resistance]], [[Sleep]], [[Ultra-processed food]], [[Fasting]], [[Mitochondria]], [[Addiction]], [[Cortisol]], [[Added sugar]], [[Pharmaceutical industry]], [[Mental health epidemic]], [[Inflammation]], [[Epilepsy]], [[Metabolic health]], [[Bipolar disorder]], [[Antidepressants]]
+[[Insulin resistance]], [[Ultra-processed food]], [[Sleep]], [[Mitochondria]], [[Cortisol]], [[Fasting]], [[Addiction]], [[Added sugar]], [[Pharmaceutical industry]], [[Fight or flight]], [[Ketone bodies]], [[Metabolic health]], [[ADHD]], [[Mental health epidemic]], [[Obesity]]

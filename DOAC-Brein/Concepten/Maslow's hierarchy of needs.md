@@ -21,4 +21,4 @@ afleveringen: 3
 - Het sociale niveau van Maslow (belonging) kan niet door AI, Twitter of parasociale apps worden vervuld; brein is al 200.000 jaar gelijk en heeft driedimensionale mensen nodig. — [[0564 - What Hidden Scripts Are Controlling Your Life Right Now]] `1:43:03`
 
 ## Verwant
-[[Trauma]], [[Resilience]], [[Communication]], [[Gratitude]], [[Meditation]], [[Self-narrative]], [[Negativity bias]], [[Personal growth]], [[Purpose]], [[Sexual shame]], [[Perseverance]], [[Tantra]], [[Neurogenesis]], [[Neuroplasticity]], [[Anxiety]]
+[[Resilience]], [[Gratitude]], [[Trauma]], [[Communication]], [[Sexual shame]], [[Love languages]], [[Pornography]], [[Self-narrative]], [[Neuroplasticity]], [[Meditation]], [[Negativity bias]], [[Anxiety]], [[Tantra]], [[Happiness]], [[Nervous system regulation]]

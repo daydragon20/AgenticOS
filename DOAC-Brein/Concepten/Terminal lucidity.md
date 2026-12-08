@@ -15,4 +15,4 @@ afleveringen: 1
 - Ze stelt dat de enige verklaring voor terminal lucidity is dat de geest niet uit fysieke materie voortkomt; neurochemicalien verklaren het niet omdat de neuronen beschadigd zijn. ⚠️ — [[0502 - Neuroscience Expert Dr. Tara Swart on Evidence We Can Communicate After D]] `38:49`
 
 ## Verwant
-[[Altered states of consciousness]], [[Neuroaesthetics]], [[Latent inhibition]], [[Inflammation]], [[Signs]], [[Novelty salience]], [[Reticular activating system]], [[Hebbian learning]], [[Purpose]], [[Gut-brain axis]], [[Confirmation bias]], [[Vagus nerve]], [[Trauma]], [[Shared vulnerability model]], [[Fascia]]
+[[Fascia]], [[Vagus nerve]], [[Latent inhibition]], [[Intuition]], [[Hebbian learning]], [[Creativity]], [[Dark retreat]], [[Near-death experience]], [[Somatic therapy]], [[Dysbiosis]], [[Signs]], [[Neuroaesthetics]], [[Inflammation]], [[Gratitude]], [[Consciousness]]

@@ -16,4 +16,4 @@ afleveringen: 1
 - Het veranderde leven van een bekeerling is volgens Alex alleen bewijs dat geloof mensen vervuld laat voelen en niets zegt over of bijvoorbeeld de opstanding plaatsvond; Greg ziet het wel als ondersteunend bewijs naast andere, historische en filosofische argumenten. ⚠️ — [[0515 - Atheist vs Christian vs Spiritual Thinker The Paperclip Problem That Expo]] `1:02:19`
 
 ## Verwant
-[[The Fall]], [[Prayer]], [[Problem of suffering]], [[Psychedelics]], [[Meditation]], [[Naturalism]], [[Active vs passive challenges]], [[Panpsychism]], [[Purpose]], [[Meaning-making]], [[Gnosis]], [[Alexithymia]], [[Meaning in life]], [[Death denial]], [[Default mode network]]
+[[Social media algorithm]], [[Panpsychism]], [[Karma]], [[Logotherapy]], [[Gnosis]], [[Meaning in life]], [[Meditation]], [[Nihilism]], [[Acceptance]], [[Naturalism]], [[Moral intuition]], [[Prayer]], [[Meaning-making]], [[Consciousness]], [[Self-determination theory]]

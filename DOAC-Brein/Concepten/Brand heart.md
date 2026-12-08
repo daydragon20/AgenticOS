@@ -20,4 +20,4 @@ afleveringen: 1
 - **Brand heart-oefening**: Vraag jezelf wat jou doet bestaan en levend maakt. → Verdeel dat in vijf dingen waar je op wilt concentreren om jezelf te herstellen. → Laat die vijf het hart van je bedrijf of leven zijn waaruit alles voortkomt. → Omring jezelf met mensen die je daarbij helpen. — [[0092 - NotOnTheHighStreet.com Founder Rapid Success Lead To My Darkest Days Holl]] `17:37`
 
 ## Verwant
-[[Patience]], [[Leadership]], [[Persistence]], [[Mortality awareness]], [[Good life business]], [[Imposter syndrome]], [[Curation]], [[Purpose]], [[Service]], [[Work-life balance]], [[Dyslexia]], [[Female founders]], [[Authenticity]], [[Venture capital]], [[Optimism]]
+[[Good life business]], [[Hiring]], [[Marketplace]], [[Finite vs infinite game]], [[Work-life balance]], [[Founder burnout]], [[Creativity]], [[Identity]], [[Curation]], [[Patience]], [[Entrepreneurship]], [[Imposter syndrome]], [[Social support]], [[Mortality awareness]], [[Venture capital]]

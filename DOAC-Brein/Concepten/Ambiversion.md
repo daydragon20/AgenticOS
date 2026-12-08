@@ -16,4 +16,4 @@ afleveringen: 1
 - Introverte en ambiverte mensen kunnen extraversie 'opschroeven' voor een doel, maar moeten opladen. Daarom helpt een lijst van mensen en plekken die je energie geven of kosten. — [[0414 - The Body Language Expert Stop Using This, It’s Making People Dislike You,]] `05:08`
 
 ## Verwant
-[[Conversation]], [[First impression]], [[Attraction]], [[Affect labeling]], [[Warmth and competence]], [[Self-narrative]], [[Career]], [[Stress]], [[Habit]], [[Introversion]], [[Lie detection]], [[Public speaking]], [[Levels of intimacy]], [[Loneliness]], [[Priming]]
+[[Fight or flight]], [[Emotional contagion]], [[Microexpression]], [[Body language]], [[Personal branding]], [[Social strengths]], [[Hand gestures]], [[Intuition]], [[Habit]], [[Mindset]], [[Ambivalent relationship]], [[Loneliness]], [[Cue cycle]], [[Dating]], [[Proxemics]]

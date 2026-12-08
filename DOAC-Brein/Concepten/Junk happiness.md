@@ -15,4 +15,4 @@ afleveringen: 1
 - Gedragspatronen ontstaan in de kindertijd om liefde en veiligheid van verzorgers te krijgen. Chatterjee's woede bij verlies (ludobord omgooien, poolen) bleek geen competitiedrang maar de pijn van niet geliefd voelen als je verliest; de compensatie zat in suiker, bier en casino. — [[0129 - Dr Rangan Chatterjee 3 Steps To Core Happiness]] `59:32`
 
 ## Verwant
-[[REM sleep]], [[Alignment]], [[Career]], [[Stress]], [[Self-awareness]], [[Habit stacking]], [[Micro stress dose]], [[Loneliness]], [[Social connection]], [[Perspective taking]], [[Morning routine]], [[Trauma]], [[Vitamin D]], [[Motivation wave]], [[Behavior change]]
+[[Affirmation]], [[Solitude]], [[Alignment]], [[Motivation wave]], [[Loneliness]], [[Social connection]], [[External validation]], [[Identity]], [[Vitamin D]], [[Values]], [[Career]], [[Habit stacking]], [[Core happiness]], [[Self-awareness]], [[Locus of control]]

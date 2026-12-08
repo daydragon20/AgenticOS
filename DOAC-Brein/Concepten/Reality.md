@@ -17,4 +17,4 @@ afleveringen: 1
 - Ruimte-tijd en alle natuurkunde (kwantumveldentheorie, relativiteit, standaardmodel) moeten volgens Hoffman uit zo'n theorie volgen als een kleine projectie van een rijkere dynamiek; hij erkent dat dit nog moet. ⚠️ — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]] `1:29:37`
 
 ## Verwant
-[[Meditation]], [[Perception]], [[Curiosity]], [[Non-attachment]], [[Ethics of technology]], [[Simulation theory]], [[Spacetime]], [[Suffering]], [[Conscious agent theory]], [[Christianity]], [[Meaning of life]], [[Dreaming]], [[Trauma]], [[Artificial intelligence]], [[Evolution by natural selection]]
+[[Conscious agent theory]], [[Christianity]], [[Society]], [[Active inference]], [[Creativity]], [[Non-attachment]], [[Suffering]], [[Fitness payoff]], [[Spirituality]], [[Identity]], [[Near-death experience]], [[Meditation]], [[Acceptance]], [[Artificial intelligence]], [[Perception]]

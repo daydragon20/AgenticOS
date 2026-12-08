@@ -16,4 +16,4 @@ afleveringen: 1
 - Russell Foster werd uitgelachen toen hij een nieuw celtype in het oog voorstelde; het bleken melanopsine-cellen die het circadiaans ritme regelen, bewijs dat de wetenschap dingen mist. — [[0502 - Neuroscience Expert Dr. Tara Swart on Evidence We Can Communicate After D]] `1:31:46`
 
 ## Verwant
-[[Altered states of consciousness]], [[Neuroaesthetics]], [[Latent inhibition]], [[Inflammation]], [[Signs]], [[Novelty salience]], [[Reticular activating system]], [[Hebbian learning]], [[Purpose]], [[Gut-brain axis]], [[Confirmation bias]], [[Vagus nerve]], [[Trauma]], [[Shared vulnerability model]], [[Fascia]]
+[[Fascia]], [[Vagus nerve]], [[Latent inhibition]], [[Terminal lucidity]], [[Intuition]], [[Hebbian learning]], [[Creativity]], [[Dark retreat]], [[Near-death experience]], [[Somatic therapy]], [[Dysbiosis]], [[Signs]], [[Neuroaesthetics]], [[Inflammation]], [[Gratitude]]

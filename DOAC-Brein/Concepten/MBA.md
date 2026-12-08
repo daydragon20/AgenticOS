@@ -14,4 +14,4 @@ afleveringen: 1
 - Onderzoek aan Stanford (Pfeffer en Fong) vond geen verband tussen een MBA-diploma en succes als leidinggevende; de selectie bij toelating verklaart het. Wie goed genoeg is om binnen te komen, redt het ook zonder. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `13:05`
 
 ## Verwant
-[[Gall's law]], [[Skill acquisition]], [[Habit]], [[Social signaling]], [[Exploration]], [[Branding]], [[Product strategy]], [[Budgeting]], [[Repeat customer]], [[Friction]], [[Competition]], [[Scenario planning]], [[Finance]], [[Behavioral psychology]], [[Storytelling]]
+[[Profit]], [[Customer lifetime value]], [[Storytelling]], [[Precommitment]], [[Hiring]], [[Deliberate practice]], [[Marketing]], [[Branding]], [[Exploration]], [[Frustration barrier]], [[Habit]], [[Human drives]], [[Creativity]], [[Budgeting]], [[Idea generation]]

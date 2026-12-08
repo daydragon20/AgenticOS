@@ -13,4 +13,4 @@ afleveringen: 1
 - 'Theory of Moral Sentiments' toont dat eigenbelang en altruïsme samenvallen: we voelen ons goed als anderen het goed doen (zoals zijn zoon die blij rondrende na het geven van een speeltje). — [[0568 - Pierre Poilievre Why He Says the Economy Is About to Collapse]] `34:19`
 
 ## Verwant
-[[GDP per capita]], [[Inflation]], [[Occupational licensing]], [[Leadership]], [[Tariffs]], [[Monetary policy]], [[Fertility rate]], [[Cantillon effect]], [[Stoicism]], [[Wokeism]], [[Meritocracy]], [[Authenticity]], [[Regulation]], [[Government size]], [[Geopolitics]]
+[[Wokeism]], [[Adoption]], [[Monetary policy]], [[Immigration]], [[Tariff]], [[GDP per capita]], [[Inflation]], [[Fertility rate]], [[Resource wealth]], [[Universal basic income]], [[Geopolitics]], [[Regulation]], [[Government size]], [[Stoicism]], [[Thucydides Trap]]

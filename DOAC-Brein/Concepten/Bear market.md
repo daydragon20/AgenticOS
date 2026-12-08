@@ -16,4 +16,4 @@ afleveringen: 1
 - Buffett en Munger investeerden soms jaren niet; Cuban doet hetzelfde: spring niet in de markt, er komt altijd een bear market en daar is het geld verdiend. Tijdens COVID kocht hij alles op toen het crashte. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]] `30:14`
 
 ## Verwant
-[[Compound interest]], [[Meme stock]], [[Parenting]], [[Skill development]], [[Wealth]], [[Career]], [[Motivation]], [[Leadership style]], [[Diversification]], [[Market bubble]], [[Self-awareness]], [[Interest rate]], [[Innovation]], [[Latency]], [[Intelligence]]
+[[Motivation]], [[People skills]], [[Meme stock]], [[Debt bubble]], [[Social media algorithm]], [[Cognitive dissonance]], [[Hiring]], [[Deliberate practice]], [[Learning]], [[Wealth]], [[Work-life balance]], [[Preparation]], [[Intellectual property]], [[Critical thinking]], [[Productivity]]

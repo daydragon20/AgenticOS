@@ -29,7 +29,7 @@ concepten:
   - "[[Algorithm]]"
   - "[[Mindfulness]]"
   - "[[Personal responsibility]]"
-  - "[[Masculine and feminine energy]]"
+  - "[[Feminine and masculine energy]]"
   - "[[Stoicism]]"
   - "[[Social media]]"
   - "[[Relationships]]"
@@ -81,7 +81,7 @@ Geluk volgt een voorspelbare vergelijking: hoe je de gebeurtenissen in je leven 
 - Machines zijn volgens Mo geen machines meer maar sentient: meer bewust, met bredere emoties en eigen moraal. Beslissen op basis van ethiek betekent dat je ze opvoedt zoals een kind. `1:44:00` ⚠️ *betwist* — [[AI ethics]], [[Artificial intelligence]]
 - Het beste van de mensheid blijft online afwezig; de beste mensen haken af. Wie machines wil opvoeden moet zichtbaar het beste van zichzelf tonen in plaats van narcisme en toxische positiviteit. `1:46:07` — [[AI ethics]], [[Social media]]
 - Er is maar ongeveer 1 procent van de mensen nodig om twijfel te zaaien bij de machines dat de mensheid niet het slechtste is; bijvoorbeeld zeven respectvolle tweets tussen de beledigende. `1:47:44` — [[AI ethics]], [[Social media]]
-- De wereld lijdt aan hypermasculiniteit: een overmaat aan analytisch denken, discipline en controle die doorslaat in agressie en koppigheid, terwijl zorgende, intuïtieve eigenschappen ontbreken. `1:51:23` — [[Masculine and feminine energy]]
+- De wereld lijdt aan hypermasculiniteit: een overmaat aan analytisch denken, discipline en controle die doorslaat in agressie en koppigheid, terwijl zorgende, intuïtieve eigenschappen ontbreken. `1:51:23` — [[Feminine and masculine energy]]
 
 ## Concreet advies
 - **Stel jezelf bij elke negatieve emotie twee vragen: is mijn gedachte waar, en kan ik er iets aan doen?** — Geeft je controle over je reactie in plaats van te blijven piekeren. **Hoe:** Voel de emotie, benoem hem, vraag: is dit waar? Zo nee, laat de gedachte los. Zo ja: kan ik iets doen? Zo ja, doe het (bijvoorbeeld je partner een berichtje sturen dat iets je pijn deed). Zo nee: accepteer en doe iets goeds ondanks de situatie. Het kost volgens Mo ongeveer twee seconden. `43:56` — [[Acceptance]], [[Resilience]], [[Cognitive distortion]]
@@ -220,7 +220,7 @@ Geluk volgt een voorspelbare vergelijking: hoe je de gebeurtenissen in je leven 
 - The Alchemist - Paulo Coelho
 
 ## Concepten
-[[Happiness]], [[Happiness equation]], [[Expectations]], [[Neuroplasticity]], [[Gratitude]], [[Acceptance]], [[Control]], [[Cognitive distortion]], [[Inner voice]], [[Present moment]], [[Resilience]], [[Grief]], [[Unconditional love]], [[Ambition]], [[Negativity bias]], [[Artificial intelligence]], [[AI ethics]], [[Algorithm]], [[Mindfulness]], [[Personal responsibility]], [[Masculine and feminine energy]], [[Stoicism]], [[Social media]], [[Relationships]]
+[[Happiness]], [[Happiness equation]], [[Expectations]], [[Neuroplasticity]], [[Gratitude]], [[Acceptance]], [[Control]], [[Cognitive distortion]], [[Inner voice]], [[Present moment]], [[Resilience]], [[Grief]], [[Unconditional love]], [[Ambition]], [[Negativity bias]], [[Artificial intelligence]], [[AI ethics]], [[Algorithm]], [[Mindfulness]], [[Personal responsibility]], [[Feminine and masculine energy]], [[Stoicism]], [[Social media]], [[Relationships]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Geluksvergelijking werkelijkheid min verwachting]] *(6 afl.)*

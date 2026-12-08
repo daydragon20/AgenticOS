@@ -12,4 +12,4 @@ afleveringen: 1
 - Tijdens zware onzekerheid hielp de 150k-seedcheque van Y Combinator hem het meest, omdat hij YC respecteerde. — [[0161 - Coinbase Founder The Crazy Journey Of Building A $100 Billion Company Bri]] `52:01`
 
 ## Verwant
-[[Parenting]], [[Resource allocation]], [[Habit]], [[Delegation]], [[Cryptocurrency]], [[Inflation]], [[Security]], [[Motivation]], [[Interview]], [[Introversion]], [[Leadership]], [[Innovation]], [[Fear-based motivation]], [[Executive coaching]], [[Vulnerability]]
+[[Motivation]], [[Resilience]], [[Self-doubt]], [[Hiring]], [[Layoff]], [[Risk tolerance]], [[Inflation]], [[Marketplace]], [[Relationships]], [[Habit]], [[Executive team]], [[Regulation]], [[Media literacy]], [[Interview]], [[Product-market fit]]

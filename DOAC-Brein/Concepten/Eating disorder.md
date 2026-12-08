@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 6
+afleveringen: 7
 ---
 # Eating disorder
 
-*Komt voor in 6 aflevering(en).*
+*Komt voor in 7 aflevering(en).*
 
 ## Hoe gasten het zien
 - Mel beschrijft anorexie met eliminatie van voedselgroepen, later eetbuien, als reactie op controleverlies en kritiek op haar lichaam. — [[0179 - Mel C The Harsh Reality Of Being In The World’s Biggest Girl Band]]
@@ -13,6 +13,7 @@ afleveringen: 6
 - Boulimia vanaf 16 door gewichtseisen: hamsteren tijdens afvallen, vreten en braken. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]]
 - Carr voelt een laaggradige gevoeligheid voor gewicht en uiterlijk door schermtijd en tv. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]]
 - Anorexia en boulimia; Hari vreest dat de middelen het ultieme middel tot zelfuithongering zijn voor jonge vrouwen. — [[0346 - Ozempic Expert Ozempic Increases This Disease By A Factor Of 9! They're L]]
+- Vooral genetisch en sociaal bepaald; calorie-informatie op menu's is volgens hem geen grote oorzaak. — [[0384 - The Muscle Building Expert “Creatine Loading Is a Waste Of Time!”, They’r]]
 
 ## Advies
 - **Cureer wat je op sociale media ziet en beperk het.** — Het beschermt je mind, ziel en geest tegen vergelijking en lichaamsdruk. — [[0224 - Lucy Hale Opens Up For The First Time About Eating Disorders, Relationshi]] `32:34`
@@ -35,9 +36,10 @@ afleveringen: 6
 - Een groeiend meisje dat spier opbouwt, groter wordt en tegelijk hetzelfde gewicht moet houden, vecht tegen de natuur. Ze droeg capuchontruien omdat klasgenoten spottend aan haar spieren trokken in een tijd waarin gespierd niet als aantrekkelijk gold. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]] `24:36`
 - Het middel is makkelijk te krijgen: online artsen via Zoom zijn nauwelijks in staat BMI te controleren, en nagemaakte middelen zijn online te koop. De criteria voor voorschrijven zijn BMI boven 27. — [[0346 - Ozempic Expert Ozempic Increases This Disease By A Factor Of 9! They're L]] `1:06:05`
 - Met eetstoornissen: sinds maart 2020 liggen anorexia en boulimia 42% hoger dan verwacht voor meisjes van 13-16 en 32% hoger voor 17-19 (Lancet, volgens Steven; Hari relativeert: lockdownstress). De middelen zijn het meest effectieve zelfuithongeringsmiddel ooit en historisch leidden amfetamine-dieetmiddelen tot sterfgevallen bij jonge vrouwen met eetstoornissen. ⚠️ — [[0346 - Ozempic Expert Ozempic Increases This Disease By A Factor Of 9! They're L]] `1:53:01`
+- Eetstoornissen komen volgens hem vooral door genetische aanleg plus sociale omstandigheden en worden niet veroorzaakt door calorielabels op menu's. ⚠️ — [[0384 - The Muscle Building Expert “Creatine Loading Is a Waste Of Time!”, They’r]] `57:49`
 
 ## Protocollen
 - **Eetstoornis-pad**: Betrek therapeut en arts → Stabiliseer eerst de bloedsuiker met eiwit, vet en vezels → Gebruik een glucosemonitor om te sturen → Voeg pas daarna vasten toe als aanvulling — [[0256 - The Miracle Doctor EVERYONE should start Fasting right now! (NEW SCIENCE)]] `2:00:38`
 
 ## Verwant
-[[Resilience]], [[Childhood trauma]], [[Authenticity]], [[Exercise]], [[Depression]], [[Parenting]], [[Self-worth]], [[Therapy]], [[Control]], [[Social media]], [[Hedonic adaptation]], [[Identity]], [[Addiction]], [[Gratitude]], [[Muscle mass]]
+[[Resilience]], [[Childhood trauma]], [[Exercise]], [[Therapy]], [[Authenticity]], [[Depression]], [[Gratitude]], [[Trauma]], [[Control]], [[Parenting]], [[Self-worth]], [[Identity]], [[Hedonic adaptation]], [[Imposter syndrome]], [[Social media]]

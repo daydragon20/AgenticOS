@@ -128,4 +128,4 @@ afleveringen: 14
 - **Weekritme voor beweging (Candow zelf)**: Maandag, woensdag en vrijdag: krachttraining → Dinsdag en donderdag: 20-30 minuten matige cardio of spinning → Weekend: wandelen of hiken → Gebalanceerd eten en cafeïne na de middag beperken voor slaap — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `1:07:01`
 
 ## Verwant
-[[Protein]], [[Intermittent fasting]], [[Sleep]], [[Creatine]], [[Insulin resistance]], [[Circadian rhythm]], [[Menopause]], [[Muscle mass]], [[Ketogenic diet]], [[Vitamin D]], [[Dopamine]], [[Autophagy]], [[Fiber]], [[Visceral fat]], [[Endocrine disruptors]]
+[[Intermittent fasting]], [[Protein]], [[Sleep]], [[Creatine]], [[Insulin resistance]], [[Circadian rhythm]], [[Menopause]], [[Muscle mass]], [[Ketogenic diet]], [[Dopamine]], [[Vitamin D]], [[Autophagy]], [[GLP-1 agonist]], [[Fiber]], [[Visceral fat]]

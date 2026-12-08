@@ -18,4 +18,4 @@ afleveringen: 2
 - Het verhaal van de oudheid zegt volgens Hancock dat verdelende verschillen ons zullen doden: een moeder in Afrika en een moeder in New York houden op dezelfde manier van hun kinderen. We moeten ons als één mensheid zien, divers maar niet verdeeld. — [[0588 - Archaeology WARNING They Secretly Found Antarctica 300 Years Before Us -]] `1:42:02`
 
 ## Verwant
-[[Risk assessment]], [[Living in the present]], [[Compartmentalization]], [[Need to know]], [[Double agent]], [[Head trash]], [[Trust]], [[Stress management]], [[Ownership]], [[Rationalization]], [[Elicitation]], [[Espionage]], [[Counterintelligence]], [[Hiring]], [[Geopolitics]]
+[[Counterintelligence]], [[Compartmentalization]], [[Risk assessment]], [[Living in the present]], [[Hiring]], [[Cell model]], [[Geopolitics]], [[Counter-elicitation]], [[Double agent]], [[Surveillance detection]], [[Political polarization]], [[Head trash]], [[Need to know]], [[Gridlock]], [[Espionage]]

@@ -1,12 +1,13 @@
 ---
 type: concept
-afleveringen: 38
+afleveringen: 39
 ---
 # Mentorship
 
-*Komt voor in 38 aflevering(en).*
+*Komt voor in 39 aflevering(en).*
 
 ## Hoe gasten het zien
+- Het kiezen van goede mannen om van te leren; en andersom zelf als grote broer fungeren. — [[0090 - Reggie Yates Reveals The Secret To Staying Driven & Reaching Your Potenti]]
 - Een mentor vragen werkt als je hun belangen begrijpt en bijna niets vraagt en iets teruggeeft. — [[0103 - 6 BEST Pieces Of Business Advice That Made Me Millions]]
 - Wees voorzichtig met mentoren die nooit zelf een bedrijf runden: ze geven liever advies dan toe te geven dat ze het niet weten. — [[0107 - Starling Bank Building a $1.5 Billion Business Against The Odds Anne Bode]]
 - Manager Fran fungeert als gids, tweede moeder en filter voor kansen en ambities. — [[0110 - Molly Mae How She Became Creative Director Of PLT At 22]]
@@ -44,6 +45,9 @@ afleveringen: 38
 
 ## Advies
 - **Pak kansen aan om van meer ervaren mensen te leren, ook als je dan de ondergeschikte bent.** — Onzekerheid die je van kansen weerhoudt houdt je klein. — [[0080 - Professor Green - How To Overcome Life’s Hardest Challenges & Find A Purp]] `58:33`
+- **Kies bewust goede mannen of vrouwen als mentoren als je thuis geen voorbeeld had.** — Stukjes vader volstonden voor hem. — [[0090 - Reggie Yates Reveals The Secret To Staying Driven & Reaching Your Potenti]] `42:36`
+- **Laat mensen hun eigen antwoorden vinden met jouw begeleiding.** — Het maakt de band sterker. — [[0090 - Reggie Yates Reveals The Secret To Staying Driven & Reaching Your Potenti]] `40:29`
+- **Aanvaard dat je anderen niet kunt controleren en dat zij hun eigen fouten moeten maken.** — Het is hun journey. — [[0090 - Reggie Yates Reveals The Secret To Staying Driven & Reaching Your Potenti]] `1:38:27`
 - **Zet je in de schoenen van de persoon die je als mentor wilt en schrijf op hoe hun dag eruitziet.** — Wie dat niet kan, mist empathie, die de basis is van sales en relaties. — [[0103 - 6 BEST Pieces Of Business Advice That Made Me Millions]] `17:29`
 - **Schrijf een koude mail die hun tijd respecteert, hun ego raakt en iets terugbiedt.** — Het is een propositie: de ander voelt zich gezien, hoeft bijna niets te geven en krijgt bereik terug. — [[0103 - 6 BEST Pieces Of Business Advice That Made Me Millions]] `19:03`
 - **Wees voorzichtig met adviseurs en mentoren die nooit zelf een bedrijf hebben gerund.** — Mensen die het niet weten durven dat niet te zeggen en geven daarom slecht advies. — [[0107 - Starling Bank Building a $1.5 Billion Business Against The Odds Anne Bode]] `1:24:11`
@@ -94,6 +98,10 @@ afleveringen: 38
 
 ## Inzichten
 - Leer van mensen die verder zijn en neem kansen aan zonder je onzeker te voelen over een ondergeschikte rol; wie te onzeker is om te leren of te steunen blijft kleiner. — [[0080 - Professor Green - How To Overcome Life’s Hardest Challenges & Find A Purp]] `58:33`
+- Zonder vader groeide hij op met stukjes vader: mentoren op school, zijn tv-producent Billy McQueen en anderen, en een moeder die hem leerde een goede man te herkennen zodat hij de juiste voorbeelden koos. — [[0090 - Reggie Yates Reveals The Secret To Staying Driven & Reaching Your Potenti]] `42:06`
+- Hij mentort een paar jongeren als jongere broers en zussen en ziet dat als succes: de afstand verkleinen tussen begeleider en begeleide, die hij zelf miste. — [[0090 - Reggie Yates Reveals The Secret To Staying Driven & Reaching Your Potenti]] `1:33:50`
+- Je kunt niet boos zijn op mensen die jouw advies niet opvolgen; het is hun journey en soms moeten ze via fouten uitzoeken wat ze willen. Hij liet zelf een muziekcontract schieten na advies van zijn mentor en verspilde jaren van producers. — [[0090 - Reggie Yates Reveals The Secret To Staying Driven & Reaching Your Potenti]] `1:38:27`
+- Als je anderen jouw wereldbeeld oplegt over wat geluk is, projecteer je je eigen waarden; de waarheid is dat je een ander niet kunt controleren. — [[0090 - Reggie Yates Reveals The Secret To Staying Driven & Reaching Your Potenti]] `1:41:31`
 - Vragen om mentorschap is simpel maar we maken het ingewikkeld: wie zich niet kan verplaatsen in de ander (tijd, belangen, wat zij willen) mist empathie, die de kern van sales en het leven is. — [[0103 - 6 BEST Pieces Of Business Advice That Made Me Millions]] `16:58`
 - Kies voor outreach het minst verzadigde kanaal van de ander. Steven krijgt duizenden DM's, dus Instagram-DM's zijn zinloos; de post of Twitter zijn minder druk en daar reageert hij meer. — [[0103 - 6 BEST Pieces Of Business Advice That Made Me Millions]] `18:01`
 - Veel mensen geven slecht advies omdat ze niet durven zeggen dat ze het niet weten. In de VC-wereld lopen mensen rond die nooit een bedrijf hebben geleid en toch vertellen hoe het werkt; veel daarvan is onzin. — [[0107 - Starling Bank Building a $1.5 Billion Business Against The Odds Anne Bode]] `1:24:11`
@@ -190,4 +198,4 @@ afleveringen: 38
 - **Een medewerker opleiden voor tien jaar**: Kies iemand die coachbaar en geobsedeerd is en een lange carrière ziet. → Besteed jarenlang uren per dag aan hem (voorbeeld Tyler: 5-6 uur per dag, ± 4 jaar). → Betaal steeds meer naarmate hij waardevoller wordt. → Laat hem het werk doen waar jij zelf maar 5% van je tijd aan kunt besteden. — [[0441 - MrBeast If You Want To Be Liked, Don't Help People! I Lost Tens Of Millio]] `25:00`
 
 ## Verwant
-[[Resilience]], [[Parenting]], [[Leadership]], [[Work-life balance]], [[Imposter syndrome]], [[Entrepreneurship]], [[Purpose]], [[Authenticity]], [[Communication]], [[Mental health]], [[Social media]], [[Happiness]], [[Hiring]], [[Networking]], [[Creativity]]
+[[Resilience]], [[Parenting]], [[Leadership]], [[Work-life balance]], [[Imposter syndrome]], [[Entrepreneurship]], [[Purpose]], [[Relationships]], [[Authenticity]], [[Communication]], [[Creativity]], [[Mental health]], [[Social media]], [[Networking]], [[Happiness]]

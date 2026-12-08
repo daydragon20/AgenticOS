@@ -6,7 +6,7 @@ type: thema
 86 afleveringen.
 
 ## Kernconcepten
-[[Artificial intelligence]], [[Universal basic income]], [[Social media]], [[Job displacement]], [[Loneliness]], [[AI alignment]], [[Superintelligence]], [[Geopolitics]], [[Consciousness]], [[Regulation]], [[Existential risk]], [[Inequality]], [[Entrepreneurship]], [[Parenting]], [[Resilience]], [[Deepfake]], [[Large language model]], [[Autonomous weapons]], [[Purpose]], [[Product-market fit]], [[Inflation]], [[Wealth tax]], [[Recursive self-improvement]], [[Grief]], [[Algorithm]], [[Leadership]], [[Creativity]], [[Cybersecurity]], [[Artificial general intelligence]], [[Narrow AI]], [[Echo chamber]], [[Meditation]], [[AI safety]], [[Authenticity]], [[Automation]], [[Bitcoin]], [[Capitalism]], [[Religion]], [[Simulation hypothesis]], [[Sleep]]
+[[Artificial intelligence]], [[Universal basic income]], [[Social media]], [[Job displacement]], [[Loneliness]], [[AI alignment]], [[Superintelligence]], [[Geopolitics]], [[Consciousness]], [[Regulation]], [[Existential risk]], [[Inequality]], [[Entrepreneurship]], [[Parenting]], [[Resilience]], [[Deepfake]], [[Large language model]], [[Autonomous weapons]], [[Purpose]], [[Product-market fit]], [[Inflation]], [[Wealth tax]], [[Recursive self-improvement]], [[Grief]], [[Algorithm]], [[Leadership]], [[Creativity]], [[Cybersecurity]], [[Artificial general intelligence]], [[Narrow AI]], [[Echo chamber]], [[Meditation]], [[AI safety]], [[Authenticity]], [[Automation]], [[Bitcoin]], [[Capitalism]], [[Religion]], [[Simulation hypothesis]], [[Relationships]]
 
 ## Afleveringen
 - [[0638 - AI Bubble JPMorgan's Michael Cembalest on the Risk of a Market Crash]]

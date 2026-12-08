@@ -28,7 +28,7 @@ concepten:
   - "[[Self-worth]]"
   - "[[Regret]]"
   - "[[Gratitude]]"
-  - "[[Relationship]]"
+  - "[[Relationships]]"
   - "[[Burnout]]"
 status: samengevat
 ---
@@ -65,14 +65,14 @@ Wilkinson vertelt hoe een allesoverheersende angst en de drang om perfect te zij
 - Het verleden is geheugen waar je emotionele betrokkenheid bij kunt veranderen; wie het als vast ziet draait in cirkels als een trein op een spoor dat naar zichzelf terugbuigt. `55:41` — [[Regret]], [[Acceptance]]
 - Het onbekende was voor hem een bedreiging, nu is het juist waar potentieel zit; hoe minder vaste ideeen hij heeft, hoe meer hij met het leven in lijn komt en hoe sneller inzichten komen (de laatste 15 jaar sneller, de laatste 5 veel sneller). `57:15` — [[Acceptance]], [[Present moment]]
 - Openheid is voor hem geen bewuste keuze; zijn gesprekken zijn nu geinspireerd door het moment in plaats van vooraf gepland om een uitkomst te bereiken die zijn identiteit bevestigt. `58:48` — [[Identity]], [[Vulnerability]]
-- Echt er zijn voor iemand betekent volledig in het nu zijn en geen idee hebben wat goed voor de ander is; zorgen betekent je ideeen over de ander loslaten, wat begint met je ideeen over jezelf loslaten. `1:00:51` — [[Relationship]], [[Present moment]]
-- Veel mentoring is een rol die je speelt om bevestigd te worden (bedankjes, terugbelletjes); echte uitwisseling gebeurt als je de rol loslaat en luistert naar wat werkelijk gevraagd wordt. `1:03:26` — [[Identity]], [[Relationship]]
+- Echt er zijn voor iemand betekent volledig in het nu zijn en geen idee hebben wat goed voor de ander is; zorgen betekent je ideeen over de ander loslaten, wat begint met je ideeen over jezelf loslaten. `1:00:51` — [[Relationships]], [[Present moment]]
+- Veel mentoring is een rol die je speelt om bevestigd te worden (bedankjes, terugbelletjes); echte uitwisseling gebeurt als je de rol loslaat en luistert naar wat werkelijk gevraagd wordt. `1:03:26` — [[Identity]], [[Relationships]]
 - Paniek, angst en depressie hangen samen: het onoverkomelijke lijkt vast te zitten met twee stemmen (ik wil het zo graag en ik wil het niet) en de 'niet'-stem is de identiteit die zichzelf wil redden; het zijn oude ideeen, geen externe waarheid. `1:06:35` — [[Fear]], [[Identity]]
 - Veranderen van energie/identiteit zag hij vroeger niet als kans; daardoor zat hij vast in het onoverkomelijke en volgde de depressie ('wat is het punt'). `1:07:36` — [[Identity]], [[Fear]]
 - Stil zitten voelt als niets gebeuren, net als de sportschool waar je de verandering in de spiegel niet ziet; iemand anders merkt het eerder op. `1:09:40` — [[Meditation]]
 - Op de vraag 'ben je gelukkig' antwoordt hij met dankbaarheid dat hij leeft, ook voor zijn donkerste momenten omdat die tot diepere verbinding leidden. `1:12:46` — [[Gratitude]]
 - Onder rugby, prestatie en 'redder'-gedrag lag steeds 'ik ben niet genoeg'; de vraag 'ben je gelukkig' betekent: voel je dat je genoeg bent en recht hebt om hier te zijn? `1:13:47` — [[Self-worth]], [[Gratitude]]
-- Een goede relatie is geestelijk werk waarin je de ander laat zijn wie hij of zij is; niemand probeert de ander te sturen maar beiden ontdekken meer van zichzelf. Werken aan een ander werkt niet, werken aan jezelf werkt voor iedereen. `1:16:23` — [[Relationship]]
+- Een goede relatie is geestelijk werk waarin je de ander laat zijn wie hij of zij is; niemand probeert de ander te sturen maar beiden ontdekken meer van zichzelf. Werken aan een ander werkt niet, werken aan jezelf werkt voor iedereen. `1:16:23` — [[Relationships]]
 - Hij was lang fit maar niet gezond. Wie te specifiek aanstuurt op fitheid raakt los van het geheel; je moet eerst voor gezondheid zorgen en dan pas verkennen hoe fit je kunt zijn, niet andersom. `1:19:29` — [[Health]], [[Fitness]]
 - Gezondheid omvat wat je eet, drinkt, hoe je ademt, beweegt, slaapt, herstelt en rust; het is een eindeloze ontdekkingsreis, geen kwestie van niet te dik worden. `1:26:15` — [[Health]]
 - Wie jarenlang vooral zit, wordt er goed in en het lichaam vormt zich ernaar; af en toe de armen strekken herinnert het lichaam aan wat het kan. Wie maar een ding doet, vergeet alles wat hij ook is. `1:25:13` — [[Health]], [[Exercise]]
@@ -86,8 +86,8 @@ Wilkinson vertelt hoe een allesoverheersende angst en de drang om perfect te zij
 - **Ga uit van gezondheid en laat fitheid daaruit voortkomen.** — Fitheid nastreven leidt niet automatisch tot gezondheid en kan gevaarlijk zijn. **Hoe:** Zorg voor eten, drinken, ademhaling, beweging, slaap, herstel en rust; voeg fermenteerde dranken toe en ga naar buiten (handen in de aarde); verken daarna pas hoe fit je wilt worden. `1:20:32` — [[Health]], [[Gut microbiome]]
 - **Bewaar je beweeglijkheid en doe af en toe iets anders dan je gewone beweging.** — Wie alleen een ding doet, verliest zijn algehele functie. **Hoe:** Rek je bijvoorbeeld uit (armen strekken), doe yoga; zorg dat alledaagse bewegingen zoals bukken of in en uit de auto stappen soepel blijven (levensfitheid). `1:25:13` — [[Health]], [[Fitness]]
 - **Sta open voor wat je past in plaats van te willen controleren hoe iets uitpakt.** — Een gegarandeerd resultaat eisen is controle en blokkeert nieuwe dingen. **Hoe:** Laat het resultaat los; vraag jezelf hoe creatief je je nu voelt en zorg voor ontspanning, opwinding en passie voor je begint. `39:43` — [[Creativity]], [[Passion]]
-- **Laat je ideeen over een ander los als je naar hem of haar luistert of ernaast staat.** — Dan ontstaat echte uitwisseling en wordt zorg geen manier om bevestiging te halen. **Hoe:** Speel geen mentor- of expertrol; wees nieuwsgierig en luister naar wat werkelijk gevraagd wordt, en laat de ander zijn zoals hij is. `1:03:26` — [[Relationship]], [[Identity]]
-- **Probeer niet je partner te veranderen; werk aan jezelf.** — Werken aan een ander werkt voor niemand; werken aan jezelf werkt voor iedereen. **Hoe:** Laat de ander zijn wie hij of zij is en zie uitdagingen in de relatie als wat je nodig hebt. `1:17:25` — [[Relationship]]
+- **Laat je ideeen over een ander los als je naar hem of haar luistert of ernaast staat.** — Dan ontstaat echte uitwisseling en wordt zorg geen manier om bevestiging te halen. **Hoe:** Speel geen mentor- of expertrol; wees nieuwsgierig en luister naar wat werkelijk gevraagd wordt, en laat de ander zijn zoals hij is. `1:03:26` — [[Relationships]], [[Identity]]
+- **Probeer niet je partner te veranderen; werk aan jezelf.** — Werken aan een ander werkt voor niemand; werken aan jezelf werkt voor iedereen. **Hoe:** Laat de ander zijn wie hij of zij is en zie uitdagingen in de relatie als wat je nodig hebt. `1:17:25` — [[Relationships]]
 - **Verwerk een mislukking en ga dan door naar wat je wilt, in plaats van jezelf te straffen.** — De les is al geleerd; piekeren verandert niets. **Hoe:** Zie na een verloren wedstrijd wat je geleerd hebt; je hoeft niet als laatste de kleedkamer uit om je betrokkenheid te bewijzen. Ga naar wat je graag doet (vrienden, gezin). `1:29:52` — [[Regret]], [[Present moment]]
 - **Vraag je af of je voldoende dankbaar bent dat je leeft in plaats van of je 'gelukkig' bent.** — Geluk als bestemming (ja/nee) werkt minder dan dankbaarheid en eigenwaarde. **Hoe:** Voel waar je je zorgen om maakt en ga na of je vindt dat je genoeg bent en hier mag zijn. `1:12:14` — [[Gratitude]], [[Self-worth]]
 
@@ -168,7 +168,7 @@ Wilkinson vertelt hoe een allesoverheersende angst en de drang om perfect te zij
 > Working on someone else really doesn't work for anyone.
 
 ## Concepten
-[[Identity]], [[Fear]], [[Perfectionism]], [[Flow state]], [[Present moment]], [[Acceptance]], [[Survival mode]], [[Passion]], [[Creativity]], [[Meditation]], [[Vulnerability]], [[Humiliation]], [[Challenge]], [[Health]], [[Fitness]], [[Gut microbiome]], [[Self-worth]], [[Regret]], [[Gratitude]], [[Relationship]], [[Burnout]]
+[[Identity]], [[Fear]], [[Perfectionism]], [[Flow state]], [[Present moment]], [[Acceptance]], [[Survival mode]], [[Passion]], [[Creativity]], [[Meditation]], [[Vulnerability]], [[Humiliation]], [[Challenge]], [[Health]], [[Fitness]], [[Gut microbiome]], [[Self-worth]], [[Regret]], [[Gratitude]], [[Relationships]], [[Burnout]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Trauma niet als excuus gebruiken]] *(4 afl.)*

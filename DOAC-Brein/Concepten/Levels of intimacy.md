@@ -20,4 +20,4 @@ afleveringen: 1
 - **Relatie-audit in drie niveaus**: Schrijf de top 20 mensen op met wie je de meeste tijd doorbrengt. → Zet ze op niveau 1 (algemene feiten), 2 (persoonlijke zorgen en doelen) of 3 (zelfnarratief). → Zet onzekere of ambivalente mensen onderaan. → Stel in de volgende 30 dagen vragen als 'werk je aan iets spannends?' en 'wat is je grootste doel?'. → Beslis: verplaats ze omhoog of uit je leven. — [[0414 - The Body Language Expert Stop Using This, It’s Making People Dislike You,]] `30:30`
 
 ## Verwant
-[[Conversation]], [[First impression]], [[Attraction]], [[Affect labeling]], [[Warmth and competence]], [[Ambiversion]], [[Self-narrative]], [[Career]], [[Stress]], [[Habit]], [[Introversion]], [[Lie detection]], [[Public speaking]], [[Loneliness]], [[Priming]]
+[[Fight or flight]], [[Emotional contagion]], [[Microexpression]], [[Body language]], [[Personal branding]], [[Social strengths]], [[Hand gestures]], [[Intuition]], [[Habit]], [[Mindset]], [[Ambivalent relationship]], [[Loneliness]], [[Cue cycle]], [[Dating]], [[Proxemics]]

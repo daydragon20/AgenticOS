@@ -49,4 +49,4 @@ afleveringen: 8
 - Het volgens hem 'vrijwillige netwerk' van keuzes dat zin en signalen geeft aan ons dagelijks leven is wat we verliezen als AI de markt breekt. — [[0623 - Are We Living In A Managed Reality The Truth About AI, Iran & Human Extin]] `28:31`
 
 ## Verwant
-[[Artificial intelligence]], [[Universal basic income]], [[Parenting]], [[Leadership]], [[Strait of Hormuz]], [[Geopolitics]], [[Accountability]], [[Career]], [[Self-awareness]], [[Social media]], [[Narcissistic personality disorder]], [[Work-life balance]], [[Existential risk]], [[Superintelligence]], [[AI safety]]
+[[Artificial intelligence]], [[Universal basic income]], [[Parenting]], [[Leadership]], [[Strait of Hormuz]], [[Geopolitics]], [[Career]], [[Self-awareness]], [[Social media]], [[Narcissistic personality disorder]], [[Accountability]], [[Superintelligence]], [[Work-life balance]], [[Existential risk]], [[Consciousness]]

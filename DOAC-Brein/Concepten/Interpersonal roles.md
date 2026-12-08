@@ -17,4 +17,4 @@ afleveringen: 1
 - Therapeuten zijn bijna allemaal zelfstandig; als 80% van de bevolking naar zelfstandigheid gaat, verandert dat de overheidsfinanciën en het onderwijs voor alle professies. — [[0534 - The Man Who Wrote The Book On AI 2030 Might Be The Point Of No Return! We]] `1:28:01`
 
 ## Verwant
-[[Risk assessment]], [[Unemployment]], [[Uncanny valley]], [[AGI]], [[Intelligence explosion]], [[Purpose]], [[Human-compatible AI]], [[Language model]], [[Regulation]], [[Universal basic income]], [[Self-preservation]], [[Happiness]], [[King Midas problem]], [[Midas touch]], [[Automation]]
+[[Risk assessment]], [[Automation]], [[Universal basic income]], [[Regulation]], [[Gorilla problem]], [[Accelerationism]], [[Midas touch]], [[Language model]], [[Uncanny valley]], [[AGI]], [[Happiness]], [[Intelligence explosion]], [[AI safety]], [[Self-preservation]], [[Unemployment]]

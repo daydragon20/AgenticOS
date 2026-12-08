@@ -18,4 +18,4 @@ afleveringen: 1
 - Werf (voor een deel) aan voor wat je moeilijk kunt aanleren, niet voor wat je makkelijk leert: de Schotse beleggingsfirma Baillie Gifford neemt volgens Epstein bijvoorbeeld niemand met een MBA aan en leert hen de financiele kant zelf aan. ⚠️ — [[0381 - David Epstein 10,000 Hours Is A Lie! The Morning Habit That’s Secretly Ru]] `1:47:24`
 
 ## Verwant
-[[Zeigarnik effect]], [[Generation effect]], [[Constraints]], [[Match quality]], [[Task switching]], [[Grit]], [[Geluk]], [[Career development]], [[Transfer]], [[Openness to experience]], [[Prioritization]], [[Desirable difficulties]], [[Forecasting]], [[Product-market fit]], [[ADHD]]
+[[Desirable difficulties]], [[Relative age effect]], [[Hiring]], [[Deliberate practice]], [[Planning fallacy]], [[Automation]], [[Flow]], [[Psychological safety]], [[Constraints]], [[Lifelong learning]], [[ADHD]], [[Match quality]], [[Interleaving]], [[Creativity]], [[Generation effect]]

@@ -14,4 +14,4 @@ afleveringen: 1
 - Een geweldig persoon herken je aan succes, eer, loyaliteit, woord houden en slecht nieuws ook zeggen, plus talent en hard werken. — [[0557 - Why Did 9 Million Uber Drivers Just Get This Warning From Their CEO]] `19:22`
 
 ## Verwant
-[[Exponential growth]], [[Shots on goal]], [[Reskilling]], [[Autonomous vehicles]], [[Leadership]], [[Curiosity]], [[Risk taking]], [[Compounding]], [[Purpose]], [[Work-life balance]], [[Stoicism]], [[Career planning]], [[Relationships]], [[Turnaround]], [[Productivity]]
+[[Compounding]], [[Fatherhood]], [[Resilience]], [[Work-life balance]], [[Relationships]], [[Universal basic income]], [[Turnaround]], [[Productivity]], [[Stoicism]], [[Information flow]], [[Artificial intelligence]], [[Radical candor]], [[Pattern recognition]], [[Reskilling]], [[Job displacement]]

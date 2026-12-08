@@ -13,4 +13,4 @@ afleveringen: 1
 - Kana Software was de 'Silicon Valley Olympics': in vier jaar naar de beurs of verkopen, anders geen medaille. Het gaf weinig voldoening omdat het niet echt hun eigen creatie bleef zodra anderen het overnamen. — [[0148 - Strava Founder How I Motivated 100 Million People To Stay Active Michael]] `14:32`
 
 ## Verwant
-[[Meaning]], [[Consistency]], [[Gamification]], [[Friction]], [[Long-term thinking]], [[Leadership]], [[Competition]], [[Fulfillment]], [[Remote work]], [[Subscription]], [[Burnout]], [[Hybrid work]], [[Product-market fit]], [[Work-life balance]], [[Storytelling]]
+[[Gamification]], [[Storytelling]], [[Subscription]], [[Layoff]], [[Work-life balance]], [[Relationships]], [[Community]], [[Product-market fit]], [[Competition]], [[Identity]], [[Friction]], [[Entrepreneurship]], [[Consistency]], [[Long-term thinking]], [[Burnout]]

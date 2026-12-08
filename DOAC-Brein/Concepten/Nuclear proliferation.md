@@ -27,4 +27,4 @@ afleveringen: 4
 - Een gebroken belofte aan Oekraïne (nucleaire ontwapening tegen bescherming) ondermijnt het vertrouwen; win-winstrategieën zijn het sterkst en daarom is de maritieme orde robuust. — [[0628 - 90 Million People Why Iran Is The Most Incompetent War In Human History]] `1:35:17`
 
 ## Verwant
-[[Rules-based order]], [[Nuclear deterrence]], [[Intelligence]], [[Regime change]], [[Disinformation]], [[Decapitation strike]], [[Legacy]], [[Deterrence]], [[Parenting]], [[Consequences over feelings]], [[GDP per capita]], [[Chaos and order]], [[Capital flight]], [[Socialism]], [[Net zero]]
+[[Nuclear deterrence]], [[Rules-based order]], [[Disinformation]], [[Regime change]], [[Intelligence]], [[Legacy]], [[Decapitation strike]], [[Deterrence]], [[Immigration]], [[Net zero]], [[Elite overproduction]], [[GDP per capita]], [[Socialism]], [[Automation]], [[Capital flight]]

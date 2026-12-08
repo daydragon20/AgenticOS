@@ -25,4 +25,4 @@ afleveringen: 1
 - **Beslissingstest uitbreiding of krimp**: Word stil en ga naar binnen → Stel de vraag: voelt deze keuze als iets groots of kleins → Ga af op gevoel van groei of verschrompeling — [[0304 - Mel Robbins Saying These 2 Words Will Fix Your Anxiety! The New Trick For]] `11:25`
 
 ## Verwant
-[[Courage]], [[Jealousy]], [[Habit]], [[Career]], [[Relationship patterns]], [[Boundaries]], [[Menopause]], [[Discipline]], [[Motivation]], [[Drive]], [[Women's health]], [[Temporal landmark]], [[Self-awareness]], [[Change]], [[Rock bottom]]
+[[Motivation]], [[Rock bottom]], [[Women's health]], [[Change]], [[Control]], [[Hope]], [[Relationship patterns]], [[Executive function]], [[Courage]], [[Behavior first approach]], [[Habit]], [[ADHD]], [[Let Them theory]], [[Identity]], [[Boundaries]]

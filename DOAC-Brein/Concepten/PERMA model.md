@@ -21,4 +21,4 @@ afleveringen: 1
 - **PERMA-doelen bepalen**: Schrijf je doelen op, ook ongebruikelijke. → Plaats elk doel in een PERMA-categorie (positieve emotie, engagement, relaties, meaning, accomplishment). → Vraag of het doel echt iets toevoegt of dat het kortlevend is. — [[0576 - Money Expert Buying A House Is A Mistake! Becoming Rich is Simple But You]] `18:36`
 
 ## Verwant
-[[Compound interest]], [[Home country bias]], [[Estate planning]], [[Cryptocurrency]], [[Inflation]], [[Behavioral finance]], [[Discount rate]], [[Tax planning]], [[Unrecoverable costs]], [[Home maintenance]], [[Index fund]], [[Asset allocation]], [[Prenuptial agreement]], [[Life insurance]], [[Disability insurance]]
+[[Estate planning]], [[Discount rate]], [[Tax planning]], [[Inflation]], [[Opportunity cost]], [[Mental accounting]], [[Compound interest]], [[Life insurance]], [[Behavioral finance]], [[Cryptocurrency]], [[Leverage]], [[Asset allocation]], [[Disability insurance]], [[Technological revolutions]], [[Human capital]]

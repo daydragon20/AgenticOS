@@ -14,4 +14,4 @@ afleveringen: 1
 - De nieuwe leider is veel agressiever (hij leidde de Basij die protesten neersloeg) en kreeg de steun van het Revolutionaire Garde-blok. Met het doden van 20 tot 30 mogelijke alternatieven maakte de aanval zijn benoeming waarschijnlijker. ⚠️ — [[0562 - Are We Trapped In An Unwinnable War With Iran]] `15:15`
 
 ## Verwant
-[[Air power]], [[Escalation trap]], [[Nuclear proliferation]], [[Intelligence]], [[Horizontal escalation]], [[Escalation of commitment]], [[Enriched uranium]], [[Sunk cost]], [[Suicide terrorism]], [[Regime change]], [[Hegemonic transition]], [[Decapitation strike]], [[Political violence]], [[Strait of Hormuz]], [[Nuclear deal]]
+[[Escalation of commitment]], [[War of choice]], [[Hegemonic transition]], [[Regime change]], [[Nuclear proliferation]], [[Air power]], [[Intelligence]], [[Escalation trap]], [[Nuclear deal]], [[Legacy]], [[Political violence]], [[Strait of Hormuz]], [[Sunk cost]], [[Enriched uranium]], [[Domestic politics]]

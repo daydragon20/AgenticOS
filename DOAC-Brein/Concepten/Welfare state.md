@@ -14,4 +14,4 @@ afleveringen: 1
 - Een groot deel van de welvaartsbetalers houdt mensen vast in uitkeringen; de Labour-regering durfde niet hervormen en koos voor belasting op rijken. Kisin ziet dit deels als iets dat mensen tegen hun wil buiten werk en betekenis houdt. ⚠️ — [[0548 - The Man Warning The West Trump Is Changing The World Behind The Scenes!]] `56:18`
 
 ## Verwant
-[[Parenting]], [[Consequences over feelings]], [[GDP per capita]], [[Chaos and order]], [[Capital flight]], [[Socialism]], [[Net zero]], [[Leadership]], [[Nuclear proliferation]], [[Sphere of influence]], [[Rules-based order]], [[Power vacuum]], [[Multipolar world]], [[Elite overproduction]], [[Monroe Doctrine]]
+[[Immigration]], [[Net zero]], [[Elite overproduction]], [[GDP per capita]], [[Socialism]], [[Automation]], [[Capital flight]], [[Nuclear deterrence]], [[Universal basic income]], [[Nuclear proliferation]], [[Tax base]], [[Accelerationism]], [[Multipolar world]], [[Artificial intelligence]], [[Rules-based order]]

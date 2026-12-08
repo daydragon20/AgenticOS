@@ -17,4 +17,4 @@ afleveringen: 1
 - Bij iemand die in een verwarde toestand gelukkig is, is het enige wat je kunt doen die gelukkige toestand ondersteunen; het doet er niet toe of ze je herkennen. — [[0221 - Richard Hammond The heartbreaking conversation that I am STILL avoiding!]] `56:59`
 
 ## Verwant
-[[Parenting]], [[Career]], [[Traumatic brain injury]], [[Work addiction]], [[Loneliness]], [[Imposter syndrome]], [[Masking]], [[Technology and brain]], [[Luck]], [[Purpose]], [[Survivor guilt]], [[Authenticity]], [[Avoidance]], [[Mindfulness]], [[Health anxiety]]
+[[Luck]], [[Regret]], [[Loneliness]], [[Mortality]], [[Masculinity]], [[Masking]], [[Mindfulness]], [[Procrastination]], [[Career]], [[Mind-body connection]], [[Traumatic brain injury]], [[Compensation]], [[Driven versus dragged]], [[Imposter syndrome]], [[Parenting]]

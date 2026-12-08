@@ -24,4 +24,4 @@ afleveringen: 1
 - **Koude acquisitie-funnel**: Stuur wekelijks 200 gepersonaliseerde brieven met de verkorte voornaam van de ontvanger → Bel alle 200 een week na bezorging en laat een bericht achter bij voicemail → Volg opnieuw op na 1 week, dan 2, 4, 8 en 16 weken → Houd de prospect in de funnel tot hij expliciet nee zegt → Meet verhouding brieven-reacties-gesprekken-verkopen — [[0504 - Mohnish Pabrai (Billionaire Investor) The $100 Investment Hack That's Dis]] `29:39`
 
 ## Verwant
-[[Compound interest]], [[Dhandho]], [[Recruiting]], [[Givers and takers]], [[Leadership]], [[Customer feedback]], [[Rule of 72]], [[Integrity]], [[Risk management]], [[Index fund]], [[Offering gap]], [[Mental model]], [[Leverage]], [[Cloning]], [[Cost discipline]]
+[[Customer feedback]], [[Resilience]], [[Mental model]], [[Dollar cost averaging]], [[Risk management]], [[Givers and takers]], [[Compound interest]], [[Margin of safety]], [[Offering gap]], [[Moat]], [[Leverage]], [[Rapid prototyping]], [[Dhandho]], [[Integrity]], [[Happiness]]

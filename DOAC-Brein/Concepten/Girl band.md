@@ -15,4 +15,4 @@ afleveringen: 1
 - De groep ging nooit officieel uit elkaar; prioriteiten verschoven (baby's, eigen dagen vrij) en 'iedereen ging zijn eigen weg'. Een reünie ziet ze niet gebeuren omdat haar leven anders is. — [[0118 - Rochelle Humes Learning To Be At Peace With Uncertainty]] `27:06`
 
 ## Verwant
-[[Parenting]], [[Ambition]], [[Childhood]], [[Career]], [[Passion]], [[Boundaries]], [[Branding]], [[Money]], [[Security]], [[Trust]], [[Honesty]], [[Teamwork]], [[Gender double standard]], [[Self-acceptance]], [[Purpose]]
+[[Nuance]], [[Forgiveness]], [[Control]], [[Regret]], [[Ambition]], [[Product development]], [[Branding]], [[Colorism]], [[Work-life balance]], [[Relationships]], [[Resentment]], [[Boundaries]], [[Procrastination]], [[Fame]], [[Career]]

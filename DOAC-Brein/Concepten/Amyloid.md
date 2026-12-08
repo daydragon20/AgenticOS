@@ -13,4 +13,4 @@ afleveringen: 1
 - Tijdens diepe slaap (slow wave sleep) activeert het glymfatisch systeem en spoelt hersenvloeistof afval zoals amyloid weg. Wie jaren slecht slaapt, bouwt dus meer plaques op en heeft hoger Alzheimerrisico. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `48:11`
 
 ## Verwant
-[[APOE4]], [[Sauna]], [[Veganism]], [[Traumatic brain injury]], [[Mitophagy]], [[DNA damage]], [[Bisphenol A]], [[Folate]], [[Causation]], [[Mitochondria]], [[Pregnancy]], [[Pesticides]], [[Neuroplasticity]], [[Beta-hydroxybutyrate]], [[Resistance training]]
+[[Time-restricted eating]], [[Slaap]], [[Healthspan]], [[Mitophagy]], [[Tabata]], [[CBT]], [[Veganism]], [[Vitamin D]], [[Neuroplasticity]], [[Vitamin K]], [[Traumatic brain injury]], [[Metabolic flexibility]], [[Memory]], [[Insulin resistance]], [[Skin aging]]

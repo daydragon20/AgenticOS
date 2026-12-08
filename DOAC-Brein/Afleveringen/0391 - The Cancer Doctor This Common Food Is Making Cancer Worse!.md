@@ -15,7 +15,7 @@ concepten:
   - "[[Mitochondria]]"
   - "[[Fermentation]]"
   - "[[Ketosis]]"
-  - "[[Glucose ketone index]]"
+  - "[[Glucose Ketone Index]]"
   - "[[Glutamine]]"
   - "[[Somatic mutation theory]]"
   - "[[Caloric restriction]]"
@@ -72,26 +72,26 @@ Seyfried stelt dat kanker geen genetische maar een metabole ziekte is: beschadig
 - Metabole therapie kan een tumor verkleinen zodat een chirurg meer kan verwijderen; daarna kan het terugkeer voorkomen. `47:12` ⚠️ *betwist* — [[Metabolic therapy]]
 - Ter preventie (zonder tumor) doe je alleen het dieet- en leefstijldeel; de glutaminemedicijnen voegen ze erbij bij behandeling. `47:42` ⚠️ *betwist* — [[Metabolic therapy]]
 - De gast sprak mensen in de dertig, veertig met darm- en borstkanker; hij verklaart de toename door inactiviteit, stress, slaaptekort en slecht eten. `49:45` ⚠️ *betwist* — [[Stress]], [[Exercise]]
-- Glucose-ketone-index (GKI): glucose (mmol/L) gedeeld door ketonen (mmol/L). Een stabiele index van 2,0 of lager remt volgens de gast tumorgroei; ontwikkeld op Boston College voor hersenkankerpatiënten, nu ook gebruikt door gezonde mensen. `50:47` ⚠️ *betwist* — [[Glucose ketone index]]
+- Glucose-ketone-index (GKI): glucose (mmol/L) gedeeld door ketonen (mmol/L). Een stabiele index van 2,0 of lager remt volgens de gast tumorgroei; ontwikkeld op Boston College voor hersenkankerpatiënten, nu ook gebruikt door gezonde mensen. `50:47` ⚠️ *betwist* — [[Glucose Ketone Index]]
 - Vitamine C zonder bloedsuikerpiek: grapefruit is volgens epilepsie-literatuur gunstig; bananen hebben een hoge glycemische index. `53:22` ⚠️ *betwist* — [[Ketogenic diet]]
-- Een gezonde dertiger kan zonder kanker de Paleolithic zone zoeken door lage GKI; dat zou kanker voorkomen omdat mitochondriën gezond blijven. `54:23` ⚠️ *betwist* — [[Glucose ketone index]], [[Cancer]]
+- Een gezonde dertiger kan zonder kanker de Paleolithic zone zoeken door lage GKI; dat zou kanker voorkomen omdat mitochondriën gezond blijven. `54:23` ⚠️ *betwist* — [[Glucose Ketone Index]], [[Cancer]]
 - Dog-casus: een pitbull van 7 jaar met een mestceltumor op de lip kreeg van zijn eigenaresse rauwe kip, visolie, ei en minder calorieën (5% gewichtsverlies); de tumor verdween en de hond stierf op 15,5 jaar aan hartziekte. Gepubliceerd met een dierenarts als medeauteur. `55:26` ⚠️ *betwist* — [[Metabolic therapy]], [[Caloric restriction]]
-- Casus Pablo Kelly: glioblastoom in 2014 zonder chemo, radiotherapie of steroïden; alleen metabole therapie met GKI-meting; 10 jaar overleving en drie operaties, overleed in augustus 2024 aan een bloeding na chirurgie, niet aan kanker. De gast noemt hem zijn 'poster child'. `57:29` ⚠️ *betwist* — [[Glioblastoma]], [[Metabolic therapy]], [[Glucose ketone index]]
+- Casus Pablo Kelly: glioblastoom in 2014 zonder chemo, radiotherapie of steroïden; alleen metabole therapie met GKI-meting; 10 jaar overleving en drie operaties, overleed in augustus 2024 aan een bloeding na chirurgie, niet aan kanker. De gast noemt hem zijn 'poster child'. `57:29` ⚠️ *betwist* — [[Glioblastoma]], [[Metabolic therapy]], [[Glucose Ketone Index]]
 - Bij lage GKI (2,0 of lager) kan chemotherapie in lagere dosis volgens collega's in Istanbul sterker werken; metabole therapie kan ook gecombineerd worden met chirurgie, radiotherapie en immunotherapie. `1:05:12` ⚠️ *betwist* — [[Metabolic therapy]], [[Ketosis]]
 - Hoe meer van een hersentumor je kunt verwijderen (debulking), hoe langer de overleving; een verkleinde, omschreven tumor is makkelijker te opereren. `1:06:47` — [[Glioblastoma]], [[Metabolic therapy]]
 - Ketogeen eten plus hyperbare zuurstof verhoogde bij muizen de overlevingstijd met ca. 80% of meer. Mechanisme volgens de gast: glucose en glutamine beschermen tumorcellen tegen hun eigen zuurstofradicalen; zonder die brandstoffen en met extra zuurstof gaan alleen de tumorcellen dood. `1:07:48` ⚠️ *betwist* — [[Hyperbaric oxygen therapy]], [[Reactive oxygen species]], [[Ketosis]]
 - Bij metabole therapie draag je zelf de verantwoordelijkheid: jij meet je GKI en past je leefstijl aan. `1:10:27` — [[Metabolic therapy]]
 - Erfelijke kankers (kiembaanmutaties) bestaan, maar familiegeschiedenis komt vaak door gedeelde omgeving; echt genetisch zijn ziekten als Huntington en Tay-Sachs. `1:11:59` — [[Cancer]]
 - Vasten brengt je in ketose maar is moeilijk (dag 2-3 is lastig); alternatief is 10-14 dagen zonder koolhydraten (alleen vlees, vis, kip enz.). `1:13:01` ⚠️ *betwist* — [[Fasting]], [[Ketogenic diet]], [[Ketosis]]
-- Ketose controleer je het best met een bloedmeter; adem- en urinestrips zijn indirect. Voorbeeld: Keto-Mojo, GKI wordt na twee vingerprikken berekend. `1:14:03` — [[Glucose ketone index]], [[Ketosis]]
+- Ketose controleer je het best met een bloedmeter; adem- en urinestrips zijn indirect. Voorbeeld: Keto-Mojo, GKI wordt na twee vingerprikken berekend. `1:14:03` — [[Glucose Ketone Index]], [[Ketosis]]
 - Obesitas is volgens de gast 'evolutie in actie': mensen met efficiënte energieopslag in een omgeving met overvloed. `1:15:06` ⚠️ *betwist* — [[Obesity]], [[Evolutionary mismatch]]
 - Vasten komt in elke grote religie voor; George Cahill (Joslin Diabetes Center) onderzocht lange vasten; Angus Barbieri vastte 377 dagen. Ketonen verhogen de efficiëntie van de mitochondriën, wat focus geeft. `1:17:11` ⚠️ *betwist* — [[Fasting]], [[Ketosis]]
 - Een casus van prostaatkanker (Gaetano): enkele 18-daagse watervasten, diabetes en hypertensie verdwenen, kanker niet meer te vinden; volgens de gast beheerst, niet bewezen genezen. `1:30:07` ⚠️ *betwist* — [[Fasting]], [[Metabolic therapy]]
 - Artsen riskeren volgens de gast hun licentie als ze afwijken van de standaardzorg; verandering moet van onderop komen. `1:31:40` ⚠️ *betwist* — [[Paradigm shift]]
 
 ## Concreet advies
-- **Meet je glucose-ketone-index (GKI) met een bloedmeter en streef naar een lage waarde, bij kankerpatiënten 2,0 of lager.** — Een lage GKI geeft volgens de gast een toestand waarin tumorcellen slecht kunnen groeien en mitochondriën gezond blijven. **Hoe:** Prik in je vinger, meet glucose met een glucosestrip en ketonen met een ketonenstrip (bijv. Keto-Mojo, via Amazon), de meter toont de GKI. Streef naar 2,0 of lager. `1:14:03` — [[Glucose ketone index]], [[Ketosis]]
-- **Eet weinig sterk bewerkte, snelle koolhydraten en kies voedsel met lage glycemische index.** — Houdt de GKI laag en beperkt brandstof voor tumorgroei. **Hoe:** Bladgroente, vlees en fruit als grapefruit; vermijd bananen en andere pieken in bloedsuiker. Check wat je GKI doet na het eten. `53:52` — [[Ketogenic diet]], [[Glucose ketone index]]
+- **Meet je glucose-ketone-index (GKI) met een bloedmeter en streef naar een lage waarde, bij kankerpatiënten 2,0 of lager.** — Een lage GKI geeft volgens de gast een toestand waarin tumorcellen slecht kunnen groeien en mitochondriën gezond blijven. **Hoe:** Prik in je vinger, meet glucose met een glucosestrip en ketonen met een ketonenstrip (bijv. Keto-Mojo, via Amazon), de meter toont de GKI. Streef naar 2,0 of lager. `1:14:03` — [[Glucose Ketone Index]], [[Ketosis]]
+- **Eet weinig sterk bewerkte, snelle koolhydraten en kies voedsel met lage glycemische index.** — Houdt de GKI laag en beperkt brandstof voor tumorgroei. **Hoe:** Bladgroente, vlees en fruit als grapefruit; vermijd bananen en andere pieken in bloedsuiker. Check wat je GKI doet na het eten. `53:52` — [[Ketogenic diet]], [[Glucose Ketone Index]]
 - **Beweeg veel en train hard.** — Verlaagt bloedsuiker en glutamine en houdt mitochondriën efficiënt. **Hoe:** Vigorous exercise; de gast gaat zelf naar de sportschool op de universiteit. `24:27` — [[Exercise]], [[Mitochondria]]
 - **Probeer periodiek te vasten of maaltijden over te slaan.** — Brengt je in ketose en houdt mitochondriën gezond. **Hoe:** De gast doet zelf intermittent fasting: 18-20 uur niet eten; af en toe water-only vasten. *(niet voor: De gast zegt zelf geen arts te zijn en dat het niet makkelijk is; mensen met een ziekte of medicatie moeten medisch advies vragen.)* `50:17` — [[Fasting]], [[Ketosis]]
 - **Probeer een zero-carb periode van 10 tot 14 dagen in plaats van direct langdurig vasten.** — Makkelijker alternatief om in ketose te komen. **Hoe:** Eet vlees, vis, kip enz., maar geen brood, pasta of andere koolhydraten. `1:13:31` — [[Ketogenic diet]], [[Ketosis]]
@@ -107,7 +107,7 @@ Seyfried stelt dat kanker geen genetische maar een metabole ziekte is: beschadig
 3. Knijp opnieuw, leg bloed op een ketonenstrip, lees ketonen af
 4. Druk op de knop: het apparaat berekent glucose (mmol/L) gedeeld door ketonen (mmol/L)
 5. Streef naar een GKI van 2,0 of lager
-[[Glucose ketone index]], [[Ketosis]]
+[[Glucose Ketone Index]], [[Ketosis]]
 ### Zero-carb inleiding naar ketose `1:13:31`
 1. 10 tot 14 dagen geen koolhydraten (geen brood, pasta)
 2. Eet vlees, vis, kip en wat je wilt binnen die regel
@@ -198,7 +198,7 @@ Seyfried stelt dat kanker geen genetische maar een metabole ziekte is: beschadig
 > Cancer is very preventable.
 
 ## Concepten
-[[Cancer]], [[Metabolic therapy]], [[Warburg effect]], [[Mitochondria]], [[Fermentation]], [[Ketosis]], [[Glucose ketone index]], [[Glutamine]], [[Somatic mutation theory]], [[Caloric restriction]], [[Fasting]], [[Ketogenic diet]], [[Reactive oxygen species]], [[Hyperbaric oxygen therapy]], [[Glioblastoma]], [[Progression-free survival]], [[Overall survival]], [[Paradigm shift]], [[Evolutionary mismatch]], [[Obesity]], [[Exercise]], [[Microplastics]], [[Stress]]
+[[Cancer]], [[Metabolic therapy]], [[Warburg effect]], [[Mitochondria]], [[Fermentation]], [[Ketosis]], [[Glucose Ketone Index]], [[Glutamine]], [[Somatic mutation theory]], [[Caloric restriction]], [[Fasting]], [[Ketogenic diet]], [[Reactive oxygen species]], [[Hyperbaric oxygen therapy]], [[Glioblastoma]], [[Progression-free survival]], [[Overall survival]], [[Paradigm shift]], [[Evolutionary mismatch]], [[Obesity]], [[Exercise]], [[Microplastics]], [[Stress]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Gezond eten zonder suiker en junk]] *(22 afl.)*

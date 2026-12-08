@@ -21,4 +21,4 @@ afleveringen: 1
 - **Question-behavior effect toepassen**: Kies het gedrag dat je wilt → Formuleer een vraag die alleen met ja of nee te beantwoorden is, bijvoorbeeld 'Ga je naar de sportschool?' → Stel de vraag aan jezelf of aan de ander, het liefst op papier of scherm → Antwoord zonder uitleg of excuus — [[0208 - 5 Scientific Rules for Making & Breaking Habits!]] `48:51`
 
 ## Verwant
-[[Willpower depletion]], [[New Year's resolution]], [[Glycemic index]], [[Stress]], [[Delayed gratification]], [[Extrinsic motivation]], [[Dopamine]], [[Intrinsic motivation]], [[Thought suppression]], [[Habit replacement]], [[Cognitive dissonance]], [[Marshmallow experiment]], [[Basal ganglia]], [[Sleep]], [[Habit loop]]
+[[Intrinsic motivation]], [[Glycemic index]], [[New Year's resolution]], [[Delayed gratification]], [[Habit loop]], [[Thought suppression]], [[Extrinsic motivation]], [[Sleep]], [[Marshmallow experiment]], [[Basal ganglia]], [[Cognitive dissonance]], [[Goal setting]], [[Stress]], [[Willpower depletion]], [[Cue]]

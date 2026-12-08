@@ -38,4 +38,4 @@ afleveringen: 5
 - **Doel kiezen bij onzekerheid**: Neem eigenaarschap: erken dat jouw gedrag je situatie heeft veroorzaakt. → Stel jezelf de 'shower thought'-vraag: wat wil ik echt, zonder wat anderen vinden? → Kies iets dat genoeg vakjes afvinkt, geen perfect idee. → Begin meteen; een 80%-oplossing nu is beter dan 100% morgen. → Leer van wat mislukt en pas aan. — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]] `32:05`
 
 ## Verwant
-[[Communication]], [[Leadership]], [[Purpose]], [[Persistence]], [[Storytelling]], [[Regret]], [[Motivation]], [[Public speaking]], [[Imposter syndrome]], [[Trauma]], [[Decision making]], [[Ego]], [[Resilience]], [[Networking]], [[Responsibility]]
+[[Communication]], [[Leadership]], [[Purpose]], [[Storytelling]], [[Regret]], [[Persistence]], [[Motivation]], [[Resilience]], [[Imposter syndrome]], [[Decision making]], [[Public speaking]], [[Trauma]], [[Ego]], [[Networking]], [[Responsibility]]

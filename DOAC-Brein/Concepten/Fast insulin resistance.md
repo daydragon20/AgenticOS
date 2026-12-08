@@ -13,4 +13,4 @@ afleveringen: 1
 - Snelle insulineresistentie kan in zes uur ontstaan door drie oorzaken: stress, ontsteking en te veel insuline, en verdwijnt even snel als de oorzaak wegvalt. — [[0544 - Top Insulin Expert Insulin Is More Dangerous Than Sugar! This Will Strip]] `14:36`
 
 ## Verwant
-[[Sweetener]], [[Stress hormones]], [[Inflammation]], [[PCOS]], [[Carbohydrate]], [[Insulin resistance]], [[Muscle mass]], [[Personal fat threshold]], [[GLP-1]], [[Hyperinsulinemia]], [[Fat cell size]], [[Fasting]], [[Ketone]], [[Metabolic flexibility]], [[Slow insulin resistance]]
+[[Microbiome]], [[Personal fat threshold]], [[Visceral fat]], [[Carbohydrate]], [[Protein]], [[Slow insulin resistance]], [[Alzheimer's disease]], [[Subcutaneous fat]], [[Metabolic flexibility]], [[Erectile dysfunction]], [[Metabolic rate]], [[Inflammation]], [[Sweetener]], [[Fasting]], [[Ketone]]

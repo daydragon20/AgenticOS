@@ -15,4 +15,4 @@ afleveringen: 1
 - Technologie verandert de oorlog: Oekraine, de grootste dronenproducent, nam in drie maanden weer gebied terug, en de VS vroeg Zelensky om hulp tegen Iraanse drones. ⚠️ — [[0572 - Ian Bremmer Why the Real Crisis Comes After Trump]] `01:05:36`
 
 ## Verwant
-[[Prediction markets]], [[Unemployment]], [[Independence]], [[Inflation]], [[Midterm elections]], [[G-Zero]], [[Regulation]], [[Electric vehicles]], [[Supply chain risk]], [[Geopolitical risk]], [[Populism]], [[Universal basic income]], [[Inequality]], [[Artificial intelligence]], [[Algorithm]]
+[[Inflation]], [[Supply chain risk]], [[Universal basic income]], [[AI governance]], [[Prediction market]], [[Regulation]], [[Nuclear enrichment]], [[Geopolitical risk]], [[Balance of power]], [[Artificial intelligence]], [[Midterm elections]], [[Populism]], [[Electric vehicles]], [[Critical minerals]], [[Strait of Hormuz]]

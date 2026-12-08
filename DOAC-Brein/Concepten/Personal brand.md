@@ -86,4 +86,4 @@ afleveringen: 13
 - **Persoonlijk merk opbouwen**: Ontdek wat alleen jij kunt zeggen (persoonlijke playbooks en verhalen) → Bepaal wie je ideale klanten of gemeenschap is → Wanneer deze twee elkaar raken ontstaat een personal brand → Productiseer in een ecosysteem van producten en diensten — [[0563 - Daniel Priestley Plumbers Out-Earning Lawyers and a Warning About 2029]] `43:16`
 
 ## Verwant
-[[Work-life balance]], [[Leadership]], [[Mental health]], [[Social media]], [[Resilience]], [[Happiness]], [[Focus]], [[Parenting]], [[Failure]], [[Entrepreneurship]], [[Mentorship]], [[Product-market fit]], [[Cancel culture]], [[Hiring]], [[Ego]]
+[[Work-life balance]], [[Mental health]], [[Leadership]], [[Resilience]], [[Social media]], [[Happiness]], [[Focus]], [[Entrepreneurship]], [[Parenting]], [[Failure]], [[Mentorship]], [[Product-market fit]], [[Hiring]], [[Cancel culture]], [[Ego]]

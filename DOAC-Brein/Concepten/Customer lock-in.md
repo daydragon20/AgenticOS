@@ -13,4 +13,4 @@ afleveringen: 1
 - Lidmaatschappen (Prime, Costco, Erewhon) creeren lock-in en verstoren prijsvergelijking; Bill Gates zou volgens Pabrai zeggen dat dit model eigenlijk illegaal zou moeten zijn, maar de FTC ziet dat niet zo. ⚠️ — [[0504 - Mohnish Pabrai (Billionaire Investor) The $100 Investment Hack That's Dis]] `1:28:32`
 
 ## Verwant
-[[Compound interest]], [[Law of large numbers]], [[Dhandho]], [[Recruiting]], [[Givers and takers]], [[Leadership]], [[Customer feedback]], [[Rule of 72]], [[Integrity]], [[Risk management]], [[Index fund]], [[Offering gap]], [[Mental model]], [[Leverage]], [[Cloning]]
+[[Customer feedback]], [[Resilience]], [[Mental model]], [[Dollar cost averaging]], [[Law of large numbers]], [[Risk management]], [[Givers and takers]], [[Compound interest]], [[Margin of safety]], [[Offering gap]], [[Moat]], [[Leverage]], [[Rapid prototyping]], [[Dhandho]], [[Integrity]]

@@ -16,4 +16,4 @@ afleveringen: 1
 - Via hermetische filosofie: realiteit is bewustzijn en energie, ieder mens een fractal van het geheel. Je kunt oorlogen niet stoppen of je geld optimaliseren, maar je kunt je leven vol leven, creatief zijn en goedheid verspreiden, waarmee je de wereld dagelijks verandert. — [[0578 - WW3 Expert This Could Trigger Global Starvation]] `01:57:15`
 
 ## Verwant
-[[Draft]], [[Shadow fleet]], [[Community resilience]], [[Fertilizer]], [[Shock and awe]], [[Mosaic defense]], [[War of attrition]], [[Bronze Age collapse]], [[Digital currency]], [[Geopolitics]], [[Monroe Doctrine]], [[National Defense Strategy]], [[Choke point]], [[Petrodollar]], [[Plato's cave]]
+[[War of attrition]], [[Game theory]], [[Community resilience]], [[Shadow fleet]], [[Choke point]], [[Geopolitics]], [[Reserve currency]], [[Draft]], [[Surveillance state]], [[Plato's cave]], [[Empire cycle]], [[National Defense Strategy]], [[Shock and awe]], [[Digital currency]], [[Mosaic defense]]

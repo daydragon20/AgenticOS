@@ -10,4 +10,4 @@ afleveringen: 1
 - Unwins eigen systeem waarin de glycemische load wordt uitgedrukt in theelepels (4 g) suiker, zodat iedereen het meteen begrijpt. — [[0581 - Fatty Liver Expert Your Liver Is Filling With Fat Right Now - Dr David Un]]
 
 ## Verwant
-[[Habit]], [[Ultra-processed food addiction]], [[Fatty liver]], [[GRIN model]], [[Carbohydrate]], [[Insulin resistance]], [[Metabolic health]], [[Health span]], [[Hyperinsulinemia]], [[Behavior change]], [[Insulin]], [[Cancer prevention]], [[Waist-to-height ratio]], [[Low-carb diet]], [[Ketogenic diet]]
+[[Health span]], [[Supplements]], [[Metabolic health]], [[Habit]], [[Low-carb diet]], [[Carbohydrate]], [[Ultra-processed food addiction]], [[GRIN model]], [[Fatty liver]], [[Type 2 diabetes]], [[Continuous glucose monitor]], [[Insulin]], [[Magnesium]], [[Cancer prevention]], [[Insulin resistance]]

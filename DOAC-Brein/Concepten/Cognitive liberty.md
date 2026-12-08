@@ -13,4 +13,4 @@ afleveringen: 1
 - Wanneer macht toeneemt, moeten tegenrechten meegroeien: het recht om vergeten te worden kwam er toen technologie ons eeuwig kon onthouden, en nu is er een recht op eigen gelijkenis en cognitieve vrijheid nodig. — [[0532 - AI Expert We Have 2 Years Before Everything Changes! We Need To Start Pro]] `1:59:28`
 
 ## Verwant
-[[Sycophancy]], [[Artificial general intelligence]], [[AI psychosis]], [[Meaning]], [[AI alignment]], [[Narrow AI]], [[AI race]], [[AI companion]], [[Montreal Protocol]], [[Recursive self-improvement]], [[Whistleblower protection]], [[Inevitability]], [[Attention economy]], [[Social media]], [[Universal basic income]]
+[[Whistleblower protection]], [[Attention economy]], [[AI psychosis]], [[AI companions]], [[Cognitive dissonance]], [[Inevitability]], [[Narrow AI]], [[Universal basic income]], [[Montreal Protocol]], [[Compute governance]], [[Artificial general intelligence]], [[Sycophancy]], [[Job displacement]], [[Humane technology]], [[Social media]]

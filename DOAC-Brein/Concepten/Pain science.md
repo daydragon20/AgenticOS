@@ -16,4 +16,4 @@ afleveringen: 1
 - Pijn betekent geen schade en schade betekent geen pijn: bijna de helft van mensen boven de 40 zonder rugpijn heeft uitstulpende of hernia-schijven op een MRI. Weefsels genezen meestal in 6-12 maanden; aanhoudende pijn komt door gesensibiliseerd zenuwstelsel. Inactiviteit is een van de slechtste dingen voor pijn. — [[0333 - The Calories Expert Health Experts Are Wrong About Calories! The Surprisi]] `2:10:37`
 
 ## Verwant
-[[Accountability]], [[Discipline]], [[Whey protein]], [[Fitness industry]], [[Creatine]], [[Motivation]], [[NEAT]], [[Healthy user bias]], [[Appetite regulation]], [[Metabolic adaptation]], [[Energy balance]], [[Basal metabolic rate]], [[Adherence]], [[Habit identity]], [[Calorie deficit]]
+[[Motivation]], [[Hypertrophy]], [[Sugar addiction]], [[Energy balance]], [[Calorie tracking]], [[Adherence]], [[Visceral fat]], [[Appetite regulation]], [[Exercise]], [[Healthy user bias]], [[Mindfulness]], [[Intermittent fasting]], [[Whey protein]], [[Randomized controlled trial]], [[Creatine]]

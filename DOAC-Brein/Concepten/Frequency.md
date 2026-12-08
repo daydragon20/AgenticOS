@@ -10,4 +10,4 @@ afleveringen: 1
 - Zijn beeld dat gelijkgestemde mensen elkaar aantrekken, en dat een lage frequentie (slachtofferschap, boosheid, jaloezie) mensen vastzet. — [[0283 - Nick Cannon How I ACCIDENTALLY Built A $1.3 Billion Business & My Ex-Wife]]
 
 ## Verwant
-[[Flow]], [[Parenting]], [[Stress]], [[Perspective]], [[Mentorship]], [[Talent incubation]], [[Mortality]], [[Hard work]], [[Grief]], [[Gratitude]], [[Legacy]], [[Networking]], [[Business model]], [[Resilience]], [[Lupus]]
+[[Gratitude]], [[Resilience]], [[Parenting]], [[Mentorship]], [[Business model]], [[Lupus]], [[Narcissism]], [[Stress]], [[Flow]], [[Perspective]], [[Legacy]], [[Hard work]], [[Intellectual property]], [[Talent incubation]], [[Mortality]]

@@ -22,4 +22,4 @@ afleveringen: 1
 - **De drie vuurbreuken tegen escalatie**: Congres: geen escalatie in Iran tot het nieuwe Congres zit, tenzij Iran eerst aanvalt → Gouverneurs en burgemeesters: twee maanden moratorium op federale gewapende agenten in steden tenzij zij erom vragen → Bemiddelaars (Pakistan, Qatar, India): roep alle landen op tot 'handen af van burgers' → Burgers: mail, sms of bel politici en vraag deze stappen te nemen — [[0630 - Iran War Expert If This Escalation Continues, 2027 Will Be Devastating!]] `1:17:11`
 
 ## Verwant
-[[Air power]], [[Escalation trap]], [[World War III]], [[Violent populism]], [[Midterm elections]], [[Lame duck Congress]], [[Transfer of power]], [[Sunk cost fallacy]], [[Checks and balances]], [[Instant Thunder]], [[Suicide terrorism]], [[Insurrection Act]], [[Decision making]], [[Ukraine war]], [[Political violence]]
+[[Lame duck Congress]], [[World War III]], [[Violent populism]], [[Checks and balances]], [[Cyber warfare]], [[Sunk cost fallacy]], [[Inspired terrorism]], [[Air power]], [[Ukraine war]], [[Insurrection Act]], [[Midterm elections]], [[Decision making]], [[Escalation trap]], [[Emergency preparedness]], [[Political violence]]

@@ -13,4 +13,4 @@ afleveringen: 1
 - Geheugen is niet één ding: declaratief geheugen zit in de hippocampus, motorisch geheugen in het striatum, werkgeheugen in de prefrontale cortex. Iedereen is goed in sommige soorten en minder in andere, deels door aanleg en omgeving. — [[0353 - The Exercise Neuroscientist The Shocking Link Between Exercise And Dement]] `26:29`
 
 ## Verwant
-[[Hippocampus]], [[Mediterranean diet]], [[Meditation]], [[Romantic love]], [[Growth factor]], [[Parasympathetic nervous system]], [[Loneliness]], [[Social connection]], [[Novelty]], [[Amygdala]], [[Neuroplasticity]], [[Anxiety]], [[Social media]], [[Memory]], [[Dopamine]]
+[[Novelty]], [[Dopamine]], [[Loneliness]], [[Social connection]], [[Exercise]], [[Prefrontal cortex]], [[Parasympathetic nervous system]], [[Neuroplasticity]], [[Meditation]], [[Memory palace]], [[Cold shower]], [[Alzheimer's disease]], [[Romantic love]], [[Grief]], [[Anxiety]]

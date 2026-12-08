@@ -24,4 +24,4 @@ afleveringen: 2
 - Als je een mens met volle kracht in het gezicht raakt, gaat hij volgens de gast bewusteloos; dat is op elite-niveau herhaaldelijk bewezen, dus hij hoeft maar één klap. ⚠️ — [[0488 - Tom Aspinall The UFC Doesn't Want You To Know This! Jon Jones Wasn't Livi]] `1:23:54`
 
 ## Verwant
-[[Parenting]], [[Social media]], [[Resilience]], [[Boundaries]], [[Vulnerability]], [[Purpose]], [[Confirmation bias]], [[Childhood trauma]], [[Self-talk]], [[Relationships]], [[Authenticity]], [[Sport & topprestatie]], [[Cancel culture]], [[Fame]], [[Tall poppy syndrome]]
+[[Resilience]], [[Imposter syndrome]], [[Social media]], [[Parenting]], [[Childhood trauma]], [[Post-achievement crash]], [[Relationships]], [[Masculinity]], [[Identity]], [[Boundaries]], [[Fame]], [[Self-talk]], [[Education]], [[Mental health]], [[Sport & topprestatie]]

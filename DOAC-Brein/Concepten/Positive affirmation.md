@@ -14,4 +14,4 @@ afleveringen: 1
 - **Spreek tegen jezelf zoals je tegen mensen spreekt van wie je houdt.** — Ze is lief voor haar vrienden maar hard voor zichzelf; de innerlijke criticus is wreed. — [[0224 - Lucy Hale Opens Up For The First Time About Eating Disorders, Relationshi]] `1:24:36`
 
 ## Verwant
-[[Attachment style]], [[Eating disorder]], [[Coping mechanism]], [[Joy]], [[Childhood trauma]], [[Authenticity]], [[Sobriety]], [[Social media]], [[Digital detox]], [[Hedonic adaptation]], [[Self-worth]], [[Identity]], [[Impostor syndrome]], [[People pleasing]], [[Control]]
+[[Control]], [[Resilience]], [[Childhood trauma]], [[Identity]], [[Hedonic adaptation]], [[Eating disorder]], [[Attachment style]], [[Digital detox]], [[Imposter syndrome]], [[Codependency]], [[Joy]], [[Coping mechanism]], [[Gratitude]], [[Social media]], [[Self-compassion]]

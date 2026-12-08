@@ -28,7 +28,7 @@ concepten:
   - "[[Collective action problem]]"
   - "[[Hedonic vs eudaimonic happiness]]"
   - "[[Dopamine]]"
-  - "[[Gray scale]]"
+  - "[[Grayscale]]"
   - "[[Brain drain]]"
   - "[[Social media]]"
   - "[[AI companions]]"
@@ -100,7 +100,7 @@ Korte, verslavende video's en sociale media herprogrammeren de hersenen, verzwak
 ## Concreet advies
 - **Verwijder minstens een korte-video-app (vooral TikTok) van je telefoon en gebruik het alleen op een computer.** — Dit is volgens Haidt het belangrijkste dat je kunt doen voor je intelligentie; het geeft uren per dag terug. **Hoe:** Check het eventueel een keer per weekend op je computer; de telefoon is altijd bij je, dus daar werkt het 'attention fracking'. *(voor: Iedereen, vooral jongeren)* `23:08` — [[Social media]], [[Brain drain]]
 - **Verwijder alle 'slotmachine-apps' van je telefoon, de apps waar je compulsief heen gaat.** — Dan is de telefoon geen dopaminetrigger meer; je kunt hem dan zelfs naast je bed hebben. **Hoe:** Behoud de telefoon als Zwitsers zakmes (bellen, kaart, muziek); ga op je computer naar sociale media. `2:13:55` — [[Social media]], [[Dopamine]]
-- **Zet je telefoon in grijstinten (grayscale), vooral 's avonds en tijdens diepe focus.** — Zonder kleur is de prikkel minder verslavend, zoals een supermarkt in zwart-wit in plaats van technicolor junkfood. **Hoe:** Schakel de kleurmodus uit via de instellingen; toggelen kan snel. *(voor: Wie niet zijn apps wil verwijderen)* `25:15` — [[Gray scale]], [[Revenge bedtime procrastination]]
+- **Zet je telefoon in grijstinten (grayscale), vooral 's avonds en tijdens diepe focus.** — Zonder kleur is de prikkel minder verslavend, zoals een supermarkt in zwart-wit in plaats van technicolor junkfood. **Hoe:** Schakel de kleurmodus uit via de instellingen; toggelen kan snel. *(voor: Wie niet zijn apps wil verwijderen)* `25:15` — [[Grayscale]], [[Revenge bedtime procrastination]]
 - **Houd je telefoon buiten handbereik, zeker bij werk of studie.** — Alleen al de aanwezigheid veroorzaakt 'brain drain' en bij nabijheid grijp je erheen. **Hoe:** In een bureaula of een andere kamer; Nerurkar slaapt met haar telefoon buiten de slaapkamer. `25:45` — [[Brain drain]], [[Prefrontal cortex]]
 - **Laat de telefoon 's nachts niet in je slaapkamer en bepaal bewust waar hij ligt.** — Het eerste wat je ziet bij het wakker worden en het laatste voor het slapen bepaalt je dag en nacht. **Hoe:** Leg hem buiten de slaapkamer; Angela Duckworth zou zeggen dat de plek 's nachts misschien je belangrijkste beslissing is. `1:06:06` — [[Slaap]], [[Self-control]]
 - **Bouw een goede ochtend- en avondroutine zonder telefoon.** — Anders wordt je dag gestuurd door je telefoon. **Hoe:** Bepaal de eerste zeven dingen die je na het ontwaken doet; pas daarna de telefoon. `2:12:53` — [[Gewoonten]], [[Slaap]]
@@ -231,7 +231,7 @@ Korte, verslavende video's en sociale media herprogrammeren de hersenen, verzwak
 - The Adolescence of Technology - Dario Amodei
 
 ## Concepten
-[[Neuroplasticity]], [[Amygdala]], [[Prefrontal cortex]], [[Executive function]], [[Primal urge to scroll]], [[Revenge bedtime procrastination]], [[Brain rot]], [[Popcorn brain]], [[Variable ratio reinforcement]], [[Attention economy]], [[Attachment system]], [[Enshittification]], [[Sycophancy]], [[Echo chamber of one]], [[Default mode network]], [[Collective action problem]], [[Hedonic vs eudaimonic happiness]], [[Dopamine]], [[Gray scale]], [[Brain drain]], [[Social media]], [[AI companions]], [[Meaning and purpose]], [[Precautionary principle]]
+[[Neuroplasticity]], [[Amygdala]], [[Prefrontal cortex]], [[Executive function]], [[Primal urge to scroll]], [[Revenge bedtime procrastination]], [[Brain rot]], [[Popcorn brain]], [[Variable ratio reinforcement]], [[Attention economy]], [[Attachment system]], [[Enshittification]], [[Sycophancy]], [[Echo chamber of one]], [[Default mode network]], [[Collective action problem]], [[Hedonic vs eudaimonic happiness]], [[Dopamine]], [[Grayscale]], [[Brain drain]], [[Social media]], [[AI companions]], [[Meaning and purpose]], [[Precautionary principle]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Telefoon weg bij gezin en werk]] *(8 afl.)*

@@ -23,4 +23,4 @@ afleveringen: 4
 - Een tekort aan vitamine D komt voor bij ongeveer 70-80% van de mensen volgens Szal; het heeft 400 functies, waaronder de tight junctions van de darm intact houden (tegen leaky gut). ⚠️ — [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]] `32:14`
 
 ## Verwant
-[[Trauma]], [[Gut microbiome]], [[Sleep]], [[Alcohol]], [[Happiness]], [[Nutrition]], [[Exercise]], [[Menopause]], [[Eating disorder]], [[Testosterone]], [[Insulin resistance]], [[Muscle mass]], [[Hormone replacement therapy]], [[Vitamin D]], [[Estrogen]]
+[[Trauma]], [[Alcohol]], [[Happiness]], [[Exercise]], [[Sleep]], [[Gut microbiome]], [[Nutrition]], [[Perimenopause]], [[Vitamin D]], [[Cortisol]], [[Intermittent fasting]], [[Eating disorder]], [[Hormone replacement therapy]], [[Estrogen]], [[Continuous glucose monitor]]

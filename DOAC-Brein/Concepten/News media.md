@@ -16,4 +16,4 @@ afleveringen: 1
 - We leven in de vreedzaamste tijd, met meer compassie dan ooit; nieuwsconsumptie die duizend tragedies per dag laat zien is voor tribale hersenen te veel. Cureer je feed en vermijd de pagina die het hele internet toont. ⚠️ — [[0551 - I Met An Uncontacted Tribe They Killed My Friend!]] `2:21:05`
 
 ## Verwant
-[[Technology and AI]], [[Persistence under uncertainty]], [[Mentorship]], [[Persistence]], [[Purpose]], [[Indigenous knowledge]], [[Snakes]], [[Failure]], [[Conservation]], [[Fundraising]], [[Relationships]], [[Climate]], [[Optimism]], [[Deforestation]], [[Social media]]
+[[Resilience]], [[Persistence under uncertainty]], [[Relationships]], [[Snakes]], [[Plant medicine]], [[Spirituality]], [[Indigenous knowledge]], [[Nature connection]], [[Anterior midcingulate cortex]], [[Persistence]], [[Survivorship bias]], [[Social media]], [[Deforestation]], [[Climate]], [[Fundraising]]

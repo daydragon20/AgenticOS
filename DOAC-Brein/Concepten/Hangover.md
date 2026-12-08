@@ -14,4 +14,4 @@ afleveringen: 1
 - Weinig kater betekent niet minder schade: mensen die alcohol snel afbreken of weinig merken lopen nog steeds risico op lever-, kanker-, hart- en slokdarmschade. — [[0473 - How Alcohol Rewires Your Brain and Increases Cancer Risk by 40%! The Alco]] `50:12`
 
 ## Verwant
-[[J-shaped curve]], [[Alcohol use disorder]], [[Alcohol unit]], [[Psilocybin]], [[Habit change]], [[Social connection]], [[Craft]], [[Motivational interviewing]], [[GLP-1]], [[Rat Park]], [[Trauma]], [[Person-first language]], [[Naltrexone]], [[Neuroplasticity]], [[Adverse childhood experiences]]
+[[Rat Park]], [[Habit change]], [[Alcohol use disorder]], [[Person-first language]], [[Liver disease]], [[Recovery]], [[Stigma]], [[Dopamine]], [[Social connection]], [[Binge drinking]], [[Cancer risk]], [[Naltrexone]], [[Neuroplasticity]], [[Adverse childhood experiences]], [[Craft]]

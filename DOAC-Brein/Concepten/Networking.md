@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 22
+afleveringen: 25
 ---
 # Networking
 
-*Komt voor in 22 aflevering(en).*
+*Komt voor in 25 aflevering(en).*
 
 ## Hoe gasten het zien
 - Weten hoe je iets vraagt aan iemand die geen reden heeft om ja te zeggen: specifiek, onderzocht, met respect voor hun tijd. — [[0060 - Lessons From 50 Of The Worlds Greatest Minds with Jake Humphrey]]
@@ -18,6 +18,7 @@ afleveringen: 22
 - Een lange, gedetailleerde DM aan Steven twee jaar eerder plantte een zaadje dat later sponsoring opleverde. — [[0347 - Russ Cook (Hardest Geezer) I Haven't Told The Whole Truth About Africa!,]]
 - Een gerichte strategie wie je moet kennen en van wie je kunt leren; geen massaal visitekaartjes uitdelen. — [[0417 - Reid Hoffman, LinkedIn Founder It’s Time To Quit Your Job When You Feel T]]
 - Een netwerk dat je voedt zonder iets terug te eisen, waarbij karma terugvloeit en waarde zit in kennis van de juiste mensen. — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]]
+- De juiste mensen verzamelen en omgaan met wrong people; vaak investeren de grootste investeerders samen. — [[0530 - Kevin Hart They're Lying To You About How To Become A Millionaire! I Was]]
 - Beter te zien als het opbouwen van vertrouwensrelaties over tijd. — [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]]
 
 ## Advies
@@ -44,6 +45,7 @@ afleveringen: 22
 - **Investeer in je netwerk en kies mensen die hun inkomen ook vergroten.** — Je bent een functie van wie je omringt en netwerken geven op termijn kansen. — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]] `03:37`
 - **Bouw een systeem om relaties te onderhouden en geef zonder te vragen.** — Karma stroomt terug en een netwerk geeft kansen op lange termijn. — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]] `1:57:41`
 - **Leer, begin en gebruik fouten om te leren.** — Je kunt niet falen als je jezelf blijft opleiden. — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]] `2:06:31`
+- **Ga fysiek naar waar je branche zit.** — Je ziet in het echt beter mensen en voedt je honger. — [[0530 - Kevin Hart They're Lying To You About How To Become A Millionaire! I Was]] `34:41`
 - **Ga naar de bruiloft van een vriend die jou ooit hielp.** — Loyaliteit en timing leiden soms tot levensveranderende ontmoetingen. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `1:08:27`
 - **Investeer in positieve interacties voor je iets groots vraagt.** — Een grote poel positieve ervaringen maakt ja zeggen makkelijker. — [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]] `28:29`
 - **Bouw vertrouwensrelaties op lange termijn in plaats van te 'netwerken'.** — Luck is een lang spel en zaadjes ontkiemen later. — [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]] `1:06:40`
@@ -59,6 +61,8 @@ afleveringen: 22
 - Ze heeft weinig spijt, maar wilde meer hebben genetwerkt: elke kamer met vreemden is een kans. Steven bevestigt dit met zijn eigen ervaring: een gesprek in de wachtrij van The Apprentice leidde later tot een investering in zijn bedrijf. — [[0100 - Ann Summers CEO The Heartbreaking Story Of One Of Britain’s Richest Women]] `1:27:38`
 - Muzikant zijn voelde onrealistisch omdat niemand in zijn omgeving het deed; hij kocht de krant The Stage voor een pond om te zien wat er buiten de flat bestond. — [[0132 - Wretch 32 How To Build Unstoppable Self-Belief]] `14:32`
 - Groei mat hij door wie hij ontmoette: elke persoon (producer, PR, fotograaf, radio-dj) stelde hem aan de volgende voor; 'alles was een persoon verder'. — [[0132 - Wretch 32 How To Build Unstoppable Self-Belief]] `26:23`
+- Waar je woont telt voor je ambitie: je omgeeft jezelf met talent, kapitaal en inspiratie. Armstrong ziet in Silicon Valley (toen) een voordeel in filosofie, ambitie, financiering en talent ten opzichte van elders. — [[0161 - Coinbase Founder The Crazy Journey Of Building A $100 Billion Company Bri]] `21:33`
+- Maak voortgang openbaar (blog, prototype, social) zodat de juiste mensen je kunnen vinden; 'bat signal' en je wordt een magneet in plaats van een pauw. — [[0161 - Coinbase Founder The Crazy Journey Of Building A $100 Billion Company Bri]] `54:39`
 - Ze zegt altijd ja tegen een kop koffie met interessante mensen, want 'interessante dingen gebeuren als je interessante mensen ontmoet'; zo kwamen Gray en Karmarama op haar pad. — [[0169 - VP Of Meta Running A Trillion Dollar Business With An Incurable Illness N]] `20:11`
 - Oprah en zijn baas Enver hielden grote diners met 20-30 uiteenlopende mensen waar ze nieuwe perspectieven opdeden en ideeën toetsten; dit was hun 'opleiding'. Het principe is Keith Ferrazzi's 'Never Eat Alone'. — [[0187 - World’s No.1 Matchmaker How To FIND And KEEP Real Love! Paul Brunson]] `51:43`
 - Zwakke banden (kennissen, de 120e-140e 'vriend' van de ongeveer 150 van Dunbar) leveren de meeste kansen: zaken, partners, kaartjes. Investeer in je zwakke banden, voeg nieuwe toe en laat anderen gaan. — [[0187 - World’s No.1 Matchmaker How To FIND And KEEP Real Love! Paul Brunson]] `53:14`
@@ -85,6 +89,11 @@ afleveringen: 22
 - Je bent een functie van wie je omringt; zoek mensen die hun inkomen en kansen ook willen vergroten, dan wordt het veel makkelijker. — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]] `03:37`
 - Relaties zijn onderschat als rijkdomshefboom: Harry Stubbings (20VC) verzamelde 750 miljoen aan fondsgeld door lange gesprekken met rijke mensen; Desh Mackan bouwde Iconic op vriendschappen in Silicon Valley. ⚠️ — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]] `1:54:36`
 - Een netwerk werkt als je erin stopt: vraag hoe je kunt helpen, introduceer mensen en wacht niet op wat je eruit haalt; karma stroomt terug en wie alleen onttrekt, laat het netwerk instorten. — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]] `1:57:41`
+- Hart bleef omdat hij had gevonden wat hij wilde doen en geloofde dat er licht aan het eind van de tunnel was; hij hoefde alleen nog uit te zoeken hoe. Daarom verhuisde hij naar LA, om dicht bij de industrie, acteerlessen en betere concurrenten te komen. — [[0530 - Kevin Hart They're Lying To You About How To Become A Millionaire! I Was]] `34:10`
+- Bekendheid zorgt dat mensen je zakelijke vraag laten uitleggen en partnerschappen aanbieden. Hart gebruikte zijn ster om gesprekken te openen waarin hij waarde kon toevoegen. — [[0530 - Kevin Hart They're Lying To You About How To Become A Millionaire! I Was]] `46:36`
+- Grote investeerders investeren zelden alleen: ze roepen elkaar erbij, bundelen kapitaal en netwerken, laten bedrijven groeien en zetten mensen van onderaan op nieuwe posities. Eenmaal achter het gordijn is het volgens Hart geen rocket science. — [[0530 - Kevin Hart They're Lying To You About How To Become A Millionaire! I Was]] `54:25`
+- Je komt langs verkeerde mensen voor je de goede vindt; je kunt ze afschrijven of met hen groeien. Hart kiest voor groeien, maar onderweg vallen sommigen af omdat ze niet hetzelfde voor zichzelf willen. — [[0530 - Kevin Hart They're Lying To You About How To Become A Millionaire! I Was]] `59:38`
+- Hij nam zorgvuldig zorg voor de portier van zijn gebouw met cadeaus en fooien; dat netwerk waarschuwde hem toen de politie zijn appartement had afgeluisterd. — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]] `43:48`
 - Luck zeilt zelden solo: het komt via andere mensen, dus je moet een bemanning werven. — [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]] `18:42`
 - Elke interactie is een druppel water: helder positief, rood negatief. Bij een lange relatie met veel heldere druppels telt één rode nauwelijks; bij een vreemde kleurt een ongepaste vraag meteen de hele poel. — [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]] `27:58`
 - Als vuistregel zijn vijf positieve interacties nodig voor elke negatieve (door Steven toegeschreven aan het 'Losada-principe'), zodat feedback beter aankomt. ⚠️ — [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]] `29:00`
@@ -94,4 +103,4 @@ afleveringen: 22
 - **Een drukke persoon goed benaderen**: Doe onderzoek naar de persoon → Maak je vraag specifiek en passiegedreven → Erken dat de persoon weinig tijd heeft → Overweeg een spraakbericht → Neem het voordeel van de twijfel als iets onhandig overkomt — [[0060 - Lessons From 50 Of The Worlds Greatest Minds with Jake Humphrey]] `1:17:00`
 
 ## Verwant
-[[Resilience]], [[Leadership]], [[Communication]], [[Entrepreneurship]], [[Parenting]], [[Purpose]], [[Relationships]], [[Mentorship]], [[Self-awareness]], [[Gratitude]], [[Motivation]], [[Mental health]], [[Product-market fit]], [[Competition]], [[Culture]]
+[[Resilience]], [[Entrepreneurship]], [[Communication]], [[Leadership]], [[Parenting]], [[Relationships]], [[Purpose]], [[Mentorship]], [[Motivation]], [[Self-awareness]], [[Product-market fit]], [[Gratitude]], [[Habit]], [[Mental health]], [[Happiness]]

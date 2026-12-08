@@ -14,4 +14,4 @@ afleveringen: 1
 - De gast vergelijkt ouderschap met sudoku voor het sociale brein: oefenen met andermans geest en intenties begrijpen, plus een volledige lichamelijke workout. — [[0609 - Testosterone Expert The Truth About DAD BOD & Why Women Find Fathers More]] `40:36`
 
 ## Verwant
-[[Alloparenting]], [[Weaponized incompetence]], [[Maternal gatekeeping]], [[Fertility rate]], [[Testosterone]], [[Sleep hygiene]], [[Oxytocin]], [[Validation]], [[Gray matter]], [[Parental leave]], [[Fatherhood]], [[Neuroplasticity]], [[Facultative adaptation]], [[Conflict resolution]], [[Matrescence]]
+[[Matrescence]], [[Fatherhood]], [[Weaponized incompetence]], [[Sleep hygiene]], [[Fertility rate]], [[Postpartum depression]], [[Dad bod]], [[Maternal gatekeeping]], [[Facultative adaptation]], [[Alloparenting]], [[Cortisol]], [[Oxytocin]], [[Neuroplasticity]], [[Relationship satisfaction]], [[Social support]]

@@ -32,4 +32,4 @@ afleveringen: 4
 - **Radicale eerlijkheid en zitten met gevoelens**: Stop met wegvluchten voor een emotie (drank, blowen, schermen) → Zit stil en laat angst, stress of waardeloosheid opkomen → Blijf er eerst enkele minuten, daarna 10 en 15 minuten bij → Merk op dat het tijdelijk is en je niet overneemt — [[0255 - Yung Pueblo How To Let Go Of The Past, Connect With The Present, & Expand]] `11:22`
 
 ## Verwant
-[[Self-awareness]], [[Addiction]], [[Parenting]], [[Delegation]], [[Relationships]], [[Emotional regulation]], [[Shame]], [[Sleep]], [[Communication]], [[Craving]], [[Trauma]], [[Jealousy]], [[Accountability]], [[Psychedelics]], [[Approval seeking]]
+[[Relationships]], [[Self-awareness]], [[Addiction]], [[Emotional regulation]], [[Habit]], [[Shame]], [[Parenting]], [[Communication]], [[Sleep]], [[Delegation]], [[Craving]], [[Trauma]], [[Awareness]], [[Role model]], [[Forgiveness]]

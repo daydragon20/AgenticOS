@@ -16,4 +16,4 @@ afleveringen: 1
 - **PANDAS-aanpak van het gezin**: Strikt keto/carnivoor eten → Haal 100% cacaochocolade en rauwe honing weg → Laat het kind door honger vanzelf de andere voeding eten → Zes tot acht weken doorzetten en omgeving testen — [[0171 - Making $100 Million A Year Eating Raw Liver Liver King]] `53:43`
 
 ## Verwant
-[[Parenting]], [[Extreme ownership]], [[Accountability]], [[Screen time]], [[Wealth]], [[Attraction]], [[Stress]], [[Ancestral health]], [[Public speaking anxiety]], [[Leadership]], [[Loneliness]], [[Emotional intelligence]], [[Fear of rejection]], [[Sleep hygiene]], [[Beweging]]
+[[Seed oil]], [[Sleep hygiene]], [[Resilience]], [[Ancestral health]], [[Wealth]], [[Cold exposure]], [[Relationships]], [[Grounding]], [[Fear of rejection]], [[Loneliness]], [[Masculinity]], [[Attraction]], [[Emotional intelligence]], [[Entrepreneurship]], [[Public speaking anxiety]]

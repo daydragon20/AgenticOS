@@ -19,4 +19,4 @@ afleveringen: 1
 - **Praten via shoulder-to-shoulder**: Kies een gedeelde activiteit (wandelen, rijden, sport kijken, klussen) → Laat gesprek ontstaan zonder recht in het gezicht te staren → Overweeg walk-and-talk therapie of een men's shed — [[0366 - The Gender Expert Men Are Emotionally Dependent On Women & We're Treating]] `1:32:06`
 
 ## Verwant
-[[Need to be needed]], [[Male friendship]], [[Role models]], [[Loneliness]], [[Exit power]], [[Marriage]], [[Couples therapy]], [[Overlapping distribution]], [[Male suicide]], [[Gender equality]], [[Mature masculinity]], [[Fatherhood]], [[Dating apps]], [[Algorithm]], [[Provider role]]
+[[Role model]], [[Male suicide]], [[Fatherhood]], [[Marriage]], [[Loneliness]], [[Masculinity]], [[Mature masculinity]], [[Toxic masculinity]], [[Provider role]], [[Evolutionary psychology]], [[Education]], [[Male therapists]], [[Need to be needed]], [[Couples therapy]], [[Male friendship]]

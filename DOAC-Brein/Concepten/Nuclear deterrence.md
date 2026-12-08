@@ -47,4 +47,4 @@ afleveringen: 7
 - Zelenskyy denkt niet dat Rusland kernwapens inzet omdat het dan alle bondgenoten (zelfs VS en China) verliest, maar waarschuwt dat Poetin en het systeem tot het einde aan elkaar vastzitten. ⚠️ — [[0626 - President Zelenskyy Leading Ukraine Through War and the Cost of Peace]] `01:39:41`
 
 ## Verwant
-[[Disinformation]], [[Artificial intelligence]], [[Empathy]], [[Nuclear winter]], [[Proxy war]], [[Uranium enrichment]], [[Intelligence]], [[Autonomous weapons]], [[Polarization]], [[Cognitive dissonance]], [[Information warfare]], [[Nuclear proliferation]], [[Disarmament]], [[Mutually assured destruction]], [[Nuclear war]]
+[[Disinformation]], [[Artificial intelligence]], [[Nuclear winter]], [[Empathy]], [[Proxy war]], [[Cognitive dissonance]], [[Intelligence]], [[Autonomous weapons]], [[Information warfare]], [[Uranium enrichment]], [[Polarization]], [[Nuclear proliferation]], [[Investigative journalism]], [[Strategic deception]], [[Sole presidential authority]]

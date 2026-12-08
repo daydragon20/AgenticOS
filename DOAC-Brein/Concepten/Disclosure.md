@@ -30,4 +30,4 @@ afleveringen: 2
 - **Herstel na bedrog (disclosure en herstelwerk)**: Vertel je partner alles, ook de tien jaar oude zaken. → Beantwoord elke vraag eerlijk in therapie (disclosure). → Zeg niet alleen sorry maar doe het werk en draag de gevolgen. → Blijf bij je partner tot echte vergeving en vertrouwen terugkomen. — [[0138 - Terry Crews How My Porn Addiction Nearly Ended My Marriage]] `37:48`
 
 ## Verwant
-[[Twelve-step program]], [[Accountability]], [[Boundaries]], [[Intimacy]], [[Self-awareness]], [[Competition]], [[Sexual assault]], [[Vulnerability]], [[Revenge]], [[Pornography addiction]], [[Workaholism]], [[Trauma]], [[Self-worth]], [[Therapy]], [[People pleasing]]
+[[Workaholism]], [[Intimacy]], [[Masculinity]], [[Domestic violence]], [[Competition]], [[Boundaries]], [[Anger management]], [[Shame]], [[Self-awareness]], [[Revenge]], [[Sexual assault]], [[Vulnerability]], [[Trauma]], [[People pleasing]], [[Therapy]]

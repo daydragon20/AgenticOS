@@ -16,4 +16,4 @@ afleveringen: 1
 - De transitie naar vaderschap duurt bij werkende vaders ongeveer twee jaar en bij moeders negen maanden, vooral doordat vaders minder snel competent worden. Wie vroeg zorgt, past sneller aan en loopt minder risico op postnatale depressie. — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `01:24:31`
 
 ## Verwant
-[[Parenting]], [[Father figure]], [[Attraction]], [[Infidelity]], [[Jealousy]], [[Menopause]], [[Love drugs]], [[Attachment style]], [[Scaffolding]], [[Prolactin]], [[Mentalizing]], [[Ick]], [[Polyamory]], [[Social connection]], [[Divorce]]
+[[Individualism]], [[Attachment]], [[Emotional regulation]], [[Fatherhood]], [[Marriage]], [[Baby massage]], [[Executive function]], [[Paradox of choice]], [[Relationships]], [[Major histocompatibility complex]], [[Divorce]], [[ADHD]], [[Dopamine]], [[Paternal bonding]], [[Effort justification]]

@@ -26,4 +26,4 @@ afleveringen: 4
 - Haidt's iPhone heeft nooit verslavende apps gehad, dus heeft de telefoon geen macht over hem (behalve een crypto-verslaving die hij verloor); zonder slotmachine-apps kan de telefoon ook naast het bed liggen. — [[0555 - Are Short-Form Videos Destroying Your Brain The Science Behind Digital Ad]] `1:05:04`
 
 ## Verwant
-[[Resilience]], [[Creativity]], [[Self-awareness]], [[Life's task]], [[Learning by doing]], [[Vulnerability]], [[Confidence]], [[Neuroplasticity]], [[Empathy]], [[Mastery]], [[Narcissism]], [[Power]], [[Human nature]], [[Gratitude]], [[Body language]]
+[[Resilience]], [[Creativity]], [[Self-awareness]], [[Body language]], [[Mastery]], [[Life's task]], [[Human nature]], [[Confidence]], [[Neuroplasticity]], [[Learning by doing]], [[Gratitude]], [[Vulnerability]], [[Power]], [[Narcissism]], [[Empathy]]

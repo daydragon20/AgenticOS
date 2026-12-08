@@ -17,4 +17,4 @@ afleveringen: 1
 - Een wandeling van 10 minuten verbetert de bloedsuikercontrole met 30-40% doordat de grote beenspieren suiker uit het bloed trekken; en een buitenwandeling activeert de darm en vermindert opgeblazenheid na het eten. — [[0542 - Leaky Gut Expert This Gut Mistake Leads To Cancer. The Cheap Spice That H]] `1:31:50`
 
 ## Verwant
-[[Migrating motor complex]], [[Omega-3]], [[Melatonin]], [[Constipation]], [[Sympathetic nervous system]], [[Gut barrier]], [[Cirrhosis]], [[Blood sugar]], [[Antibiotics]], [[Parasympathetic nervous system]], [[Loneliness]], [[Human milk oligosaccharides]], [[Cognitive behavioral therapy]], [[Immune system]], [[Allergy]]
+[[Time-restricted eating]], [[Whole food]], [[Fructan]], [[Longevity]], [[Cytokines]], [[Healthy fats]], [[Loneliness]], [[Exercise]], [[Fiber]], [[Cirrhosis]], [[Parkinson's disease]], [[Zinc]], [[Breastfeeding]], [[Vitamin D]], [[Fermented food]]

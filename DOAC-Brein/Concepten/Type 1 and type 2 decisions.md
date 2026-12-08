@@ -16,4 +16,4 @@ afleveringen: 1
 - Een bruikbare test voor beslissingen: kun je terug als je het mis hebt? Een goedpresterende bankier kan vrijwel altijd terug naar zijn baan; dan is de sprong laag risico. — [[0541 - Chris Williamson If You Don't Fix This Now, 2026 Is Already Over!]] `1:16:41`
 
 ## Verwant
-[[Habit consistency]], [[Emotional stability]], [[Maximizing vs satisficing]], [[Productivity dysmorphia]], [[Imposter syndrome]], [[Regression to the mean]], [[Postprandial walk]], [[Big Five personality]], [[Goal setting]], [[Unteachable lesson]], [[Deferred life hypothesis]], [[Lonely chapter]], [[Hidden metrics]], [[Annual review]], [[Dating]]
+[[Maximizing vs satisficing]], [[Paradox of choice]], [[Habit consistency]], [[Mold toxicity]], [[Regression to the mean]], [[Big Five personality]], [[Dating]], [[Procrastination]], [[Unteachable lesson]], [[Lonely chapter]], [[Deferred life hypothesis]], [[Imposter syndrome]], [[Birth rate]], [[Trade-offs]], [[Annual review]]

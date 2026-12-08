@@ -18,4 +18,4 @@ afleveringen: 2
 - Dat ons brein, geëvolueerd voor voedsel en overleven, de vergelijkingen van de natuurkunde kan uitrekenen, noemt Greene een wonder; de voorspelling van het magnetisch moment van het elektron klopt tot 15 decimalen. — [[0607 - Are We Living In A Simulation The Physics That Proves We Might Be]] `32:46`
 
 ## Verwant
-[[Big Bang]], [[Meaning of life]], [[Simulation hypothesis]], [[Artificial intelligence]], [[Multiverse]], [[Religion]], [[Wormhole]], [[Consciousness]], [[Longevity]], [[Antimatter]], [[Telomere]], [[Quantum computer]], [[Black hole]], [[Telomerase]], [[Dark matter]]
+[[Big Bang]], [[Wormhole]], [[Artificial intelligence]], [[Meaning of life]], [[Simulation hypothesis]], [[Multiverse]], [[Consciousness]], [[Religion]], [[Longevity]], [[Telomerase]], [[Resilience]], [[Warp drive]], [[Evolution]], [[Theory of everything]], [[Antimatter]]

@@ -19,4 +19,4 @@ afleveringen: 2
 - Nieuwe vaders hebben ongeveer twee keer zoveel kans op depressie als mannen die geen vader zijn, maar lager dan nieuwe moeders; oorzaken zijn hormonen, slaap, identiteit, relatieconflict en heropende jeugdtrauma's. — [[0609 - Testosterone Expert The Truth About DAD BOD & Why Women Find Fathers More]] `55:08`
 
 ## Verwant
-[[Stress]], [[Nature vs nurture]], [[Psychologie]], [[Leadership]], [[Loneliness]], [[Risk taking]], [[Cyberbullying]], [[Guerrilla marketing]], [[Vulnerability]], [[Opportunity]], [[Purpose]], [[Perspective taking]], [[Burnout]], [[Product-market fit]], [[Work-life balance]]
+[[Resilience]], [[Marketing]], [[Work-life balance]], [[Loneliness]], [[First principles thinking]], [[Cyberbullying]], [[Product-market fit]], [[Women's safety online]], [[Social belonging]], [[Opportunity]], [[Burnout]], [[Vulnerability]], [[Nature vs nurture]], [[Self-compassion]], [[Trauma]]

@@ -19,4 +19,4 @@ afleveringen: 2
 - Het probleem van proliferatie: bij een handvol krachtige modellen kunnen overheden afschrikking en non-proliferatie regelen; als ze breed toegankelijk worden, bijvoorbeeld voor terroristen, is het onopgelost. Modellen zouden mogelijk beschermd moeten worden zoals plutonium. — [[0403 - Ex Google CEO AI Is Creating Deadly Viruses! If We See This, We Must Turn]] `1:24:16`
 
 ## Verwant
-[[Universal basic income]], [[Artificial intelligence]], [[Large language model]], [[Cybersecurity]], [[Mutually assured destruction]], [[Radical abundance]], [[Unemployment]], [[Precautionary principle]], [[Race condition]], [[Synthetic pathogens]], [[Public benefit corporation]], [[Pessimism aversion trap]], [[Quantum computing]], [[Containment]], [[Existential risk]]
+[[Universal basic income]], [[Artificial intelligence]], [[Cybersecurity]], [[Large language model]], [[Superintelligence]], [[Energy]], [[Synthetic biology]], [[Mutually assured destruction]], [[Public benefit corporation]], [[Choke point]], [[Geopolitics]], [[Regulation]], [[Short-termism]], [[Radical abundance]], [[Scaling laws]]

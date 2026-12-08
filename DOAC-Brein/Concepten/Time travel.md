@@ -13,4 +13,4 @@ afleveringen: 1
 - Reizen naar de toekomst is volgens relativiteit zeker mogelijk (zes maanden heen en terug dicht bij de lichtsnelheid kan 60 jaar op Aarde betekenen); terugreizen heeft zeer laag vertrouwen. — [[0607 - Are We Living In A Simulation The Physics That Proves We Might Be]] `1:19:41`
 
 ## Verwant
-[[String theory]], [[Animal consciousness]], [[Denial of death]], [[Big Bang]], [[Time perspective]], [[Veganism]], [[Entropy]], [[Free will]], [[Recursive self-improvement]], [[Existential anxiety]], [[Meaning of life]], [[Extraterrestrial life]], [[World model]], [[Simulation hypothesis]], [[Artificial intelligence]]
+[[Big Bang]], [[Wormhole]], [[String theory]], [[Creativity]], [[Veganism]], [[World model]], [[Artificial intelligence]], [[Entropy]], [[Free will]], [[Animal consciousness]], [[Meaning of life]], [[Simulation hypothesis]], [[Denial of death]], [[Multiverse]], [[Consciousness]]

@@ -18,4 +18,4 @@ afleveringen: 1
 - Je betaalt voor een LLM per gebruik, ook als het resultaat fout is of code kapotmaakt; abonnementen maskeren dit. — [[0610 - The Man Who Calls BS On AI AI Is The World’s Greatest SCAM, And They All]] `15:35`
 
 ## Verwant
-[[Autonomous vehicle]], [[Rot-com bubble]], [[Hallucination]], [[Annualized run rate]], [[Dot-com bubble]], [[Data center]], [[Generative AI]], [[Capital expenditure]], [[Circular financing]], [[Relationships]], [[Venture capital]], [[GPU]], [[Open source]], [[Job displacement]], [[Subsidized pricing]]
+[[Innovator's dilemma]], [[Capital expenditure]], [[Relationships]], [[Critical thinking]], [[Dot-com bubble]], [[GPU]], [[Data center]], [[AI bubble]], [[Hallucination]], [[Venture capital]], [[Circular financing]], [[Autonomous vehicles]], [[Job displacement]], [[Subsidized pricing]], [[Annualized run rate]]

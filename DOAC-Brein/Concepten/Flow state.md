@@ -61,4 +61,4 @@ afleveringen: 11
 - **Leren-lanceren-liefhebben jaarplan**: Kies iets om te leren. → Kies iets om te lanceren op basis van die vaardigheid. → Kies iets om lief te hebben. — [[0119 - Jay Shetty The 3 Simple Things A Happy Life Needs]] `1:21:44`
 
 ## Verwant
-[[Happiness]], [[Creativity]], [[Purpose]], [[Mindfulness]], [[Resilience]], [[Exercise]], [[Sleep]], [[Social media]], [[Grief]], [[Passion]], [[Self-awareness]], [[Burnout]], [[Childhood trauma]], [[Relationships]], [[Authenticity]]
+[[Creativity]], [[Happiness]], [[Resilience]], [[Relationships]], [[Mindfulness]], [[Purpose]], [[Exercise]], [[Sleep]], [[Social media]], [[Therapy]], [[Grief]], [[Regret]], [[Childhood trauma]], [[Habit]], [[Mindset]]

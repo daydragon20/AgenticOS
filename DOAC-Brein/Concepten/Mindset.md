@@ -125,4 +125,4 @@ afleveringen: 19
 - **Limitless-model**: Kies een gebied waar je vastzit en noteer het doel → Mindset: wat geloof je mogelijk, wat kun jij, wat verdien je → Motivatie: purpose x energy x small simple steps → Methoden: kies of upgrade de aanpak die nu werkt — [[0259 - The Brain Coach To The World's Top Leaders & Billionaires! 10 Steps To Ne]] `1:24:22`
 
 ## Verwant
-[[Resilience]], [[Leadership]], [[Decision making]], [[Gratitude]], [[Purpose]], [[Focus]], [[Mental health]], [[Entrepreneurship]], [[Stress]], [[Motivation]], [[Relationships]], [[Networking]], [[Happiness]], [[Communication]], [[Sleep]]
+[[Resilience]], [[Decision making]], [[Leadership]], [[Gratitude]], [[Entrepreneurship]], [[Mental health]], [[Purpose]], [[Focus]], [[Relationships]], [[Habit]], [[Stress]], [[Motivation]], [[Networking]], [[Happiness]], [[Communication]]

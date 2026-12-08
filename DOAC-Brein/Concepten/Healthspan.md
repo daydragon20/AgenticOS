@@ -47,4 +47,4 @@ afleveringen: 7
 - Mensen leven wereldwijd gemiddeld circa een decennium in slechte gezondheid (healthspan 66-68 jaar), daarom is healthspan belangrijker dan lifespan. — [[0625 - What Do 1,500 Dying Patients Reveal About Love, Regret & The Afterlife]] `41:52`
 
 ## Verwant
-[[Insulin resistance]], [[Protein]], [[Muscle mass]], [[Sleep]], [[VO2 max]], [[Intermittent fasting]], [[Alcohol]], [[Mitochondria]], [[Melatonin]], [[Sauna]], [[Attachment style]], [[Neuroplasticity]], [[Exercise]], [[Depression]], [[Visceral fat]]
+[[Insulin resistance]], [[Protein]], [[Muscle mass]], [[Sleep]], [[VO2 max]], [[Intermittent fasting]], [[Alcohol]], [[Mitochondria]], [[Choline]], [[Visceral fat]], [[Exercise]], [[Melatonin]], [[Neuroplasticity]], [[Attachment style]], [[Sauna]]

@@ -25,4 +25,4 @@ afleveringen: 2
 - **Time blocking (Pomodoro)**: Zet een timer op 20-30 minuten → Doe een taak → Neem vijf minuten pauze → Doe de volgende taak 25 minuten → Herhaal; na ongeveer een tot anderhalf uur is alles gedaan zonder taakwisselen — [[0316 - The Mental Health Doctor “Sitting Is Increasing Your Anxiety!”, Your Phon]] `1:28:03`
 
 ## Verwant
-[[Sleep]], [[Compound interest]], [[Accountability]], [[Status]], [[Consistency]], [[Money]], [[Effective altruism]], [[Friction]], [[Two-minute rule]], [[Social comparison]], [[Extrinsic motivation]], [[Counterfactual impact]], [[Authenticity]], [[Journey before destination]], [[Productivity]]
+[[Sleep]], [[Social comparison]], [[Daily highlight]], [[Regret]], [[Extrinsic motivation]], [[Journey before destination]], [[Diminishing returns]], [[Productivity]], [[Insecurity]], [[Active recall]], [[Spaced repetition]], [[Compound interest]], [[Procrastination]], [[Friction]], [[Hedonic adaptation]]

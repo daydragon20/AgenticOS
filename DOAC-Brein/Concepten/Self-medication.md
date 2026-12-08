@@ -18,4 +18,4 @@ afleveringen: 2
 - Zware kritiek van de pers, deels om ras, en een zwarte recensent die opriep tot protest tegen zijn rolkeuze, plus het weglopen van zwart publiek tijdens zijn voorstelling, dreven hem tot drinken en roken om het stuk door te komen. — [[0185 - David Harewood The Chilling Story Of How A Hollywood Star Lost His Mind]] `54:32`
 
 ## Verwant
-[[Stress]], [[Authenticity]], [[Resilience]], [[Creativity]], [[Sleep deprivation]], [[Parenting]], [[Infidelity]], [[Meditation]], [[Boundaries]], [[Mentorship]], [[Miscarriage]], [[Fitness]], [[Honesty]], [[Loneliness]], [[Competition]]
+[[Resilience]], [[Creativity]], [[Sleep deprivation]], [[Authenticity]], [[Stress]], [[Nature]], [[Marketing]], [[Breathwork]], [[Miscarriage]], [[Relationships]], [[Recovery]], [[ADHD]], [[Loneliness]], [[Childbirth]], [[Spirituality]]

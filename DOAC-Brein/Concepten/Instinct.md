@@ -21,4 +21,4 @@ afleveringen: 2
 - Haar recept voor stabiliteit: 70% alleen-tijd, 20% tijd met mensen die energie geven en 10% 'doe het gewoon' door je gut te volgen. — [[0248 - Mia Khalifa's Heart Breaking Reality Of Being Controlled By The Adult Ind]] `01:00:16`
 
 ## Verwant
-[[Resilience]], [[Depression]], [[Entrepreneurship]], [[Parenting]], [[Delegation]], [[Listening]], [[Brand extension]], [[Diversification]], [[Leadership]], [[Innovation]], [[Customer experience]], [[Competition]], [[Risk taking]], [[Failure]], [[Crisis management]]
+[[Resilience]], [[Entrepreneurship]], [[Depression]], [[Personal branding]], [[Marketing]], [[Brand extension]], [[Listening]], [[Pride]], [[Risk management]], [[Competition]], [[Family]], [[Mental health]], [[Diversification]], [[Parenting]], [[Risk taking]]

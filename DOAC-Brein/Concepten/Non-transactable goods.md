@@ -13,4 +13,4 @@ afleveringen: 1
 - In goede relaties is de ruil onzichtbaar: behoeften worden moeiteloos vervuld. Loyaliteit, vriendschap en liefde zijn niet-transactiegoederen: je kunt ze niet kopen of verdienen, ze zijn spontane geschenken. Liefde en relatie zijn onafhankelijk: je kunt iemand liefhebben zonder relatie en relaties hebben zonder liefde. — [[0379 - The Dating Doctor Start Dating Like It's Your Job!, Dating Apps Are Impac]] `1:26:02`
 
 ## Verwant
-[[Attraction]], [[Status]], [[Crisis of disappointment]], [[Loneliness]], [[Vulnerability]], [[Attachment]], [[Functional analysis]], [[Pickup artistry]], [[Novelty]], [[Rejection]], [[Seduction]], [[Pornography addiction]], [[Compromise]], [[Contrarian thinking]], [[Selection criteria]]
+[[Attachment]], [[Forgiveness]], [[Cognitive dissonance]], [[Marketing]], [[Crisis of disappointment]], [[Novelty]], [[Loneliness]], [[Masculinity]], [[Attraction]], [[Functional analysis]], [[Foot-in-the-door]], [[Compromise]], [[Addiction]], [[Acceptance]], [[Artificial intelligence]]

@@ -19,4 +19,4 @@ afleveringen: 3
 - Hij ontmoette zijn biologische moeder op 21-22 jaar, na toestemming te hebben gevraagd aan zijn adoptiemoeder, die zei dat ze altijd wil dat hij een moeder heeft; hij is niet verbitterd omdat zijn moeder op 16 een onzelfzuchtig besluit nam. — [[0568 - Pierre Poilievre Why He Says the Economy Is About to Collapse]] `23:21`
 
 ## Verwant
-[[Authenticity]], [[Consistency]], [[Attachment style]], [[Imposter syndrome]], [[Luck]], [[Weight loss]], [[Calorie deficit]], [[Confidence]], [[Validation]], [[Pleasure]], [[Sunk cost fallacy]], [[Cancel culture]], [[Goal setting]], [[Fatherhood]], [[Polarization]]
+[[Authenticity]], [[Luck]], [[Fatherhood]], [[Personal branding]], [[Personal training]], [[Personal responsibility]], [[Sunk cost fallacy]], [[Dopamine]], [[Mental prison]], [[Confidence]], [[Consistency]], [[Attachment style]], [[Education]], [[Imposter syndrome]], [[Compound growth]]

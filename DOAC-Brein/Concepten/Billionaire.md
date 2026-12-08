@@ -23,4 +23,4 @@ afleveringen: 2
 - Steven wijst op de belastingvrije lening tegen aandelenpositie als manier waarop miljardairs inkomen krijgen zonder belasting; Sanders erkent dat dit gat gesloten kan worden. — [[0634 - Senator Bernie Sanders Iran Wasn't Trump's Idea. Someone Else Pushed Him]] `33:05`
 
 ## Verwant
-[[Artificial intelligence]], [[Compound interest]], [[Rejection resilience]], [[Diversification]], [[Loneliness]], [[Purpose]], [[GLP-1]], [[Asset bubble]], [[Storytelling]], [[Relationships]], [[Index fund]], [[Open-weight models]], [[Recession]], [[Regulation]], [[Fatherhood]]
+[[Artificial intelligence]], [[Storytelling]], [[Fatherhood]], [[Relationships]], [[Loneliness]], [[Recession]], [[Regulation]], [[Geopolitics]], [[Masculinity]], [[Compound interest]], [[Humility]], [[Diversification]], [[Open-weight model]], [[Job displacement]], [[Rejection resilience]]

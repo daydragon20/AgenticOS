@@ -14,4 +14,4 @@ afleveringen: 1
 - Religie is een gezond deugdspel dat status, zingeving en doel geeft. — [[0167 - The More Successful You Are The Longer You’ll Live Will Storr]] `1:39:37`
 
 ## Verwant
-[[Parenting]], [[Status]], [[Career]], [[Copy flatter conform]], [[Status game]], [[Leadership]], [[Inner critic]], [[Competition]], [[Loneliness]], [[Social connection]], [[Self-acceptance]], [[Personality]], [[Storytelling]], [[Male suicide]], [[Neoliberalism]]
+[[Copy flatter conform]], [[Individualism]], [[Personality]], [[Virtue dominance game]], [[Storytelling]], [[Rivalry]], [[Male suicide]], [[Genetics]], [[Marketing]], [[Inner critic]], [[Neoliberalism]], [[Habit]], [[Loneliness]], [[Creativity]], [[Social connection]]

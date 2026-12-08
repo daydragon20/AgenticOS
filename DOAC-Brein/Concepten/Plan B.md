@@ -27,4 +27,4 @@ afleveringen: 3
 - Een aangehaald studentenexperiment: wie wist dat ze de beloning ook uit een automaat konden halen werkten minder hard aan de puzzel; een plan B verzwakt plan A. ⚠️ — [[0535 - Passive Income Expert How To Make 10k Per Month In 90 Days!]] `37:40`
 
 ## Verwant
-[[Parenting]], [[Self-efficacy]], [[Privilege]], [[Patience]], [[Daily vlog]], [[Persistence]], [[Fearlessness]], [[Luck]], [[Compounding]], [[Burnout]], [[Originality]], [[Failure]], [[Management]], [[Authenticity]], [[Fame]]
+[[Luck]], [[Fearlessness]], [[Compounding]], [[Exit]], [[Hustle]], [[Originality]], [[Creativity]], [[Patience]], [[Fame]], [[Entrepreneurship]], [[Burnout]], [[High agency]], [[Persistence]], [[Social media]], [[Parenting]]

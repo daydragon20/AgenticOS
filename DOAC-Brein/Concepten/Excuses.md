@@ -25,4 +25,4 @@ afleveringen: 2
 - Een traumatische ervaring is geen vrijbrief voor slechte beslissingen. Jocko stelt dan de vraag 'hoe kan ik helpen?' en herinnert mensen eraan te onthouden maar niet in het verleden te blijven hangen. — [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]] `48:30`
 
 ## Verwant
-[[Delegation]], [[Rumination]], [[Leadership]], [[Resilience]], [[Communication]], [[Accountability]], [[Fear of failure]], [[Compartmentalization]], [[Mental toughness]], [[Character]], [[Halo effect]], [[Team culture]], [[Complacency]], [[Management style]], [[Fatherhood]]
+[[Resilience]], [[Communication]], [[Leadership]], [[Rumination]], [[Delegation]], [[Fatherhood]], [[Compartmentalization]], [[Deliberate practice]], [[Emotional expression]], [[Winner mindset]], [[Fear of failure]], [[Team culture]], [[Mental toughness]], [[Halo effect]], [[Management style]]

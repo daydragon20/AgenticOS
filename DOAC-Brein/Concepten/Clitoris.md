@@ -32,4 +32,4 @@ afleveringen: 3
 - De clitoris heeft 10.000 zenuwuiteinden; directe stimulatie kan te gevoelig zijn, dus sommigen willen meer stimulatie rondom of met vibratie. — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]] `1:02:04`
 
 ## Verwant
-[[Responsive desire]], [[Menopause]], [[Spontaneous desire]], [[Foreplay]], [[Orgasm gap]], [[Dopamine]], [[Communication]], [[Sex therapy]], [[Testosterone]], [[Pornography]], [[Pelvic floor]], [[Parenting]], [[Infidelity]], [[Performance anxiety]], [[Childhood experiences]]
+[[Responsive desire]], [[Relationships]], [[Dopamine]], [[Orgasm gap]], [[Foreplay]], [[Communication]], [[Menopause]], [[Spontaneous desire]], [[Pornography]], [[Sex therapy]], [[Pelvic floor]], [[Testosterone]], [[Porn]], [[Dating]], [[Sensate focus]]

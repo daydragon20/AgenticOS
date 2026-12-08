@@ -16,4 +16,4 @@ afleveringen: 1
 - Nieuw onderzoek: vrouwen op de pil die twaalf weken dezelfde training deden als natuurlijk cyclerende vrouwen, bouwden minder spier op en hadden lager testosteron; ook AMPK, dat bij hoog estrogeen stijgt en spiergroei helpt, is lager. — [[0408 - Oestrogen Expert Birth Control Changes Who You Are...Would You Still Love]] `01:37:28`
 
 ## Verwant
-[[Hormonal contraception]], [[Fertility awareness method]], [[Immunocompetence]], [[Testosterone]], [[Copper IUD]], [[Mate preferences]], [[Sexual desire]], [[Sex hormone binding globulin]], [[Progestin]], [[Testosterone in men]], [[Anxiety]], [[Bateman's principle]], [[Intrasexual competition]], [[Risk tolerance]], [[Estrogen]]
+[[Immunocompetence]], [[Sexual desire]], [[Risk tolerance]], [[Bateman's principle]], [[Libido]], [[Mate preferences]], [[Adolescent brain development]], [[Cortisol]], [[Father absence]], [[Progestin]], [[Hypergamy]], [[Sex hormone binding globulin]], [[Anxiety]], [[Estrogen]], [[Copper IUD]]

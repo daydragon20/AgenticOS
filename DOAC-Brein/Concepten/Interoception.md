@@ -17,4 +17,4 @@ afleveringen: 1
 - Mensen die extreme dingen doen (ultramarathon, koude duik) reageren volgens Hof op te veel comfort; het doel is niet extreem zijn maar emotioneel altijd 'bovenop' blijven en dat doorgeven aan kinderen. — [[0362 - Wim Hof They’re Lying To You About Disease & Inflammation!]] `1:28:26`
 
 ## Verwant
-[[Meditation]], [[Stress]], [[Autonomic nervous system]], [[Immune system]], [[Purpose]], [[Healthcare system]], [[Autoimmune disease]], [[Comfort zone]], [[Mindfulness]], [[Trauma]], [[Cannabinoid receptors]], [[Life force]], [[Psychiatry]], [[Intermittent fasting]], [[Resilience]]
+[[Resilience]], [[Life force]], [[Cold exposure]], [[Breathwork]], [[Personal responsibility]], [[Autoimmune disease]], [[Mindfulness]], [[Intermittent fasting]], [[Meditation]], [[Carbon dioxide]], [[Immune system]], [[Healthcare system]], [[Trauma]], [[Comfort zone]], [[Autonomic nervous system]]

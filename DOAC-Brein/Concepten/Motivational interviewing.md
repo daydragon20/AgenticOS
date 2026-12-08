@@ -27,4 +27,4 @@ afleveringen: 2
 - **Motiverend gesprek met iemand met een drinkprobleem**: Luister naar de zorgen en doelen die de persoon zelf noemt (change talk) → Spiegel die in hun eigen woorden terug en versterk ze → Negeer sustain talk en argumenteer niet → Bij weerstand: omschakelen naar een ander punt → Vraag naar hun doelen en laat de keuze bij hen — [[0473 - How Alcohol Rewires Your Brain and Increases Cancer Risk by 40%! The Alco]] `1:18:35`
 
 ## Verwant
-[[Trauma]], [[Dopamine]], [[Addiction]], [[Meditation]], [[Non-judgmental listening]], [[Meaning]], [[Suicide]], [[Externalized attention]], [[Motivation]], [[Loneliness]], [[Anger]], [[Introspection]], [[Pornography addiction]], [[Emotional regulation]], [[Impulse control]]
+[[Dopamine]], [[Trauma]], [[Addiction]], [[25% rule]], [[Emotional regulation]], [[Motivation]], [[Introspection]], [[Suicide]], [[ADHD]], [[Loneliness]], [[Enabling]], [[Masculinity]], [[Body dysmorphia]], [[Cognitive distortion]], [[Meditation]]

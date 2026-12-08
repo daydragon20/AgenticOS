@@ -21,4 +21,4 @@ afleveringen: 2
 - De term sheet met Iran: Hormuz en blokkade snel open, ontmijnen, verrijkt materiaal vernietigen door VS, Iran en IAEA samen, langdurig toezicht en in ruil daarvoor reïntegratie in de wereldeconomie en afbouw van een circa 60 pagina's sancties. ⚠️ — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `54:04`
 
 ## Verwant
-[[Air power]], [[Escalation trap]], [[Nuclear proliferation]], [[Intelligence]], [[Horizontal escalation]], [[Escalation of commitment]], [[Enriched uranium]], [[Sunk cost]], [[Suicide terrorism]], [[Regime change]], [[Adaptive systems]], [[Hegemonic transition]], [[Decapitation strike]], [[Political violence]], [[Strait of Hormuz]]
+[[Escalation of commitment]], [[War of choice]], [[Hegemonic transition]], [[Regime change]], [[Nuclear proliferation]], [[Air power]], [[Intelligence]], [[Escalation trap]], [[Legacy]], [[Political violence]], [[Strait of Hormuz]], [[Sunk cost]], [[Enriched uranium]], [[Domestic politics]], [[Adaptive systems]]

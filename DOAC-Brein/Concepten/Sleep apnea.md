@@ -67,4 +67,4 @@ afleveringen: 13
 - Het programma van Gary Brecka veranderde zijn leven: na zes weken voelde hij zich beter, kreeg hij helderheid en verdween zijn slaapapneu waarvoor hij bijna elke nacht moest braken. ⚠️ — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `37:21`
 
 ## Verwant
-[[Sleep]], [[Circadian rhythm]], [[Vitamin D]], [[Alcohol]], [[Insulin resistance]], [[Caffeine]], [[Melatonin]], [[Chronotype]], [[Resistance training]], [[Visceral fat]], [[Longevity]], [[Stress]], [[Parasympathetic nervous system]], [[Inflammation]], [[Glymphatic system]]
+[[Sleep]], [[Circadian rhythm]], [[Vitamin D]], [[Alcohol]], [[Insulin resistance]], [[Caffeine]], [[Chronotype]], [[Melatonin]], [[Supplements]], [[Visceral fat]], [[Resistance training]], [[Longevity]], [[Parasympathetic nervous system]], [[Stress]], [[Cortisol]]

@@ -6,7 +6,7 @@ type: thema
 144 afleveringen.
 
 ## Kernconcepten
-[[Resilience]], [[Gratitude]], [[Social media]], [[Purpose]], [[Anxiety]], [[Grief]], [[Loneliness]], [[Authenticity]], [[Happiness]], [[Imposter syndrome]], [[Hedonic adaptation]], [[Burnout]], [[Therapy]], [[Work-life balance]], [[Parenting]], [[Identity]], [[Trauma]], [[Meditation]], [[Depression]], [[Addiction]], [[Creativity]], [[Relationships]], [[Sleep]], [[Fame]], [[Self-awareness]], [[Childhood trauma]], [[Mental health]], [[Dopamine]], [[Artificial intelligence]], [[Stress]], [[Social comparison]], [[Meaning]], [[Friendship]], [[Self-compassion]], [[Entrepreneurship]], [[Leadership]], [[Comfort zone]], [[Vulnerability]], [[Boundaries]], [[Self-esteem]]
+[[Resilience]], [[Gratitude]], [[Social media]], [[Purpose]], [[Anxiety]], [[Grief]], [[Loneliness]], [[Authenticity]], [[Happiness]], [[Imposter syndrome]], [[Hedonic adaptation]], [[Burnout]], [[Therapy]], [[Work-life balance]], [[Meditation]], [[Parenting]], [[Identity]], [[Trauma]], [[Depression]], [[Relationships]], [[Addiction]], [[Creativity]], [[Sleep]], [[Fame]], [[Self-awareness]], [[Childhood trauma]], [[Mental health]], [[Dopamine]], [[Artificial intelligence]], [[Stress]], [[Social comparison]], [[Meaning]], [[Friendship]], [[Alcohol]], [[Self-compassion]], [[Entrepreneurship]], [[Leadership]], [[Comfort zone]], [[Vulnerability]], [[Boundaries]]
 
 ## Afleveringen
 - [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]]

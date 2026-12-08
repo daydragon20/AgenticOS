@@ -32,4 +32,4 @@ afleveringen: 3
 - **Melk-techniek**: Vraag een associatie bij een woord (melk, koe). → Leid uit de antwoorden het gemis of de behoefte af (moeder, stabiliteit). → Neem het archetype aan dat dat tekort invult. — [[0633 - How Did Jensen Huang Fall For A Chinese Spy]] `1:23:08`
 
 ## Verwant
-[[Locus of control]], [[Context]], [[Childhood development triangle]], [[Perception]], [[PCP model]], [[Micro-compliance]], [[Novelty]], [[Negative dissociation]], [[Parasocial relationship]], [[Authenticity]], [[Precommitment]], [[Permission]], [[Maslow's hierarchy of needs]], [[Authority]], [[Identity]]
+[[Locus of control]], [[Precommitment]], [[Cognitive dissonance]], [[Novelty]], [[PCP model]], [[Identity]], [[Micro-compliance]], [[Time distance problem]], [[Maslow's hierarchy of needs]], [[Context]], [[Perception]], [[Childhood development triangle]], [[Parasocial relationship]], [[Frame setting]], [[Permission]]

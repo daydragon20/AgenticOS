@@ -13,4 +13,4 @@ afleveringen: 1
 - Puthoff vertelt dat een zogenaamde paranormaal begaafde persoon in Stanford een afgeschermd kwantumapparaat (superconducterend afgeschermd) beinvloedde zodat de oscillatie stopte of tweemaal zo snel ging; Amerikaanse en Sovjet-remote viewers wisselden later ervaringen uit. Dit is zijn eigen verhaal en niet onafhankelijk geverifieerd. ⚠️ — [[0580 - UFO Roundtable CIA Physicist Proves Aliens Exist]] `1:18:15`
 
 ## Verwant
-[[Imagination failure]], [[Non-human intelligence]], [[Legacy program]], [[Reverse engineering]], [[Transmedium travel]], [[Disclosure]], [[Fermi paradox]], [[Stargate project]], [[Remote viewing]], [[Eyewitness testimony]], [[Whistleblower]], [[Warp drive]], [[General relativity]], [[UAP]], [[Stigma]]
+[[Warp drive]], [[Stigma]], [[Disclosure]], [[Stargate project]], [[Spirituality]], [[Government secrecy]], [[Non-human intelligence]], [[Reverse engineering]], [[Eyewitness testimony]], [[UAP]], [[Imagination failure]], [[Consciousness]], [[Legacy program]], [[Fermi paradox]], [[Remote viewing]]

@@ -31,4 +31,4 @@ afleveringen: 2
 - **Toewenden als je het druk hebt**: Zeg dat je graag wilt luisteren → Noem wat je eerst moet afmaken en spreek een moment af → Draai je lichaam naar je partner en spreek liefdevol — [[0385 - The Gottman Doctors Affairs Can Actually Save Your Relationship! But If Y]] `2:07:30`
 
 ## Verwant
-[[Infidelity]], [[Loneliness]], [[Outsourcing of needs]], [[Sexual desire gender bias]], [[Conflict]], [[Negative sentiment override]], [[Figure-eight loop]], [[Attachment]], [[Novelty]], [[Uncertainty tolerance]], [[Pursuer-distancer dynamic]], [[Trauma]], [[Maintenance sex]], [[Eroticism]], [[Interdependence]]
+[[Loneliness]], [[Infidelity]], [[Attachment]], [[Pornography]], [[Relationships]], [[Novelty]], [[Eroticism]], [[Play]], [[Conflict]], [[Sexual desire gender bias]], [[Free play]], [[Figure-eight loop]], [[Pursuer-distancer dynamic]], [[Relational pattern]], [[Trauma]]

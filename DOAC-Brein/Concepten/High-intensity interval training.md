@@ -28,4 +28,4 @@ afleveringen: 2
 - **Noorse 4x4**: Warm op. → 4 minuten op 90-95% van je maximale hartslag. → 4 minuten volledig rusten. → Herhaal in totaal 4 keer. → Doe dit 1-2 keer per week. — [[0552 - Cognitive Decline Expert The Disease That Starts in Your 30s but Kills Yo]] `32:44`
 
 ## Verwant
-[[Omega-3]], [[Menopause]], [[Creatine]], [[Cognitive reserve]], [[VO2 max]], [[Vitamin D]], [[Sedentary behavior]], [[Sleep]], [[Hippocampus]], [[Melatonin]], [[APOE4]], [[Zone 2 training]], [[Cystatin C]], [[Adaptogen]], [[Amyloid beta]]
+[[VO2 max]], [[Vitamin D]], [[Sedentary behavior]], [[Omega-3]], [[Creatine]], [[Cognitive reserve]], [[Sleep]], [[Menopause]], [[Tau protein]], [[Lipoprotein(a)]], [[Myokines]], [[GABA]], [[Blood-brain barrier]], [[Dopamine]], [[BDNF]]

@@ -18,4 +18,4 @@ afleveringen: 1
 - De biosfeer begrenst hoeveel energie we kunnen gebruiken omdat we de restwarmte en het afval erin dumpen; economen bagatelliseren dat volgens de gast. Productie zou op termijn van de planeet af moeten. ⚠️ — [[0569 - Will Iran's War Trigger A Global Famine In 3 Months]] `1:24:26`
 
 ## Verwant
-[[Energy and GDP]], [[Mutually assured destruction]], [[Fertilizer]], [[Semiconductor]], [[Cooperation and competition]], [[Liquefied natural gas]], [[Samson doctrine]], [[Capitalism]], [[Universal basic income]], [[Inequality]], [[Artificial intelligence]], [[Self-sufficiency]], [[Jevons paradox]], [[Bitcoin]], [[Seneca cliff]]
+[[Helium]], [[Bitcoin]], [[Mutually assured destruction]], [[Universal basic income]], [[Famine]], [[Artificial intelligence]], [[Samson doctrine]], [[Boom and bust cycle]], [[Self-sufficiency]], [[Narcissistic personality disorder]], [[Strait of Hormuz]], [[Semiconductor]], [[Seneca cliff]], [[Inequality]], [[Cooperation and competition]]

@@ -29,4 +29,4 @@ afleveringen: 4
 - **Insuline-voorbeeld: dezelfde 1500 calorieen, andere uitkomst**: Eet 1500 calorieen verspreid over de hele dag met veel koolhydraten: insuline blijft hoog en je verbruik zakt mee → Eet dezelfde 1500 calorieen met intermittent fasting: insuline daalt → Het lichaam verbrandt 2000 en haalt 500 uit lichaamsvet → Terug naar 2000 geeft geen gewichtstoename — [[0318 - The Fasting Doctor “Fasting Cures Obesity!”, This Controversial New Drug]] `29:24`
 
 ## Verwant
-[[Protein]], [[Intermittent fasting]], [[Longevity]], [[Satiety]], [[Leptin]], [[Weight stigma]], [[Resistance training]], [[Fiber]], [[Genetics]], [[Obesity]], [[Calories in calories out]], [[Exercise]], [[Breakfast]], [[Cortisol]], [[Trauma]]
+[[Intermittent fasting]], [[Protein]], [[Longevity]], [[Fiber]], [[Obesity]], [[Satiety]], [[Resistance training]], [[Leptin]], [[Genetics]], [[Weight stigma]], [[Exercise]], [[Cortisol]], [[Calories in calories out]], [[Breakfast]], [[Trauma]]

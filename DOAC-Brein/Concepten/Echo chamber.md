@@ -37,4 +37,4 @@ afleveringen: 10
 - Eagleman denkt dat sociale media niet slechts slot-machines zijn: wat mensen echt willen is betekenisvolle verbinding; hij voorspelt in 2026 een marktkans voor een netwerk dat eerst verbindt op gedeelde interesses voor politieke verschillen zichtbaar worden. ⚠️ — [[0574 - Stanford Neuroscientist What Forgetting Your Dreams Says About Your Brain]] `1:29:06`
 
 ## Verwant
-[[Social media]], [[Communication]], [[Parenting]], [[Artificial intelligence]], [[Social connection]], [[Confidence]], [[Mental health]], [[Failure]], [[Resilience]], [[Free speech]], [[Purpose]], [[Authenticity]], [[Hedonic adaptation]], [[Self-confidence]], [[Human connection]]
+[[Social media]], [[Communication]], [[Parenting]], [[Artificial intelligence]], [[Confidence]], [[Mental health]], [[Social connection]], [[Failure]], [[Resilience]], [[Free speech]], [[Growth mindset]], [[Fame]], [[Honesty]], [[Authenticity]], [[Intrinsic motivation]]

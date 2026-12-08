@@ -16,4 +16,4 @@ afleveringen: 1
 - **Piekstaat voor het podium**: Spreek een gebed uit ('use me') en visualiseer zoveel mogelijk mensen dienen → Zie ze niet alleen waar ze nu zijn maar waar ze straks zijn → Doe krachtige lichaamsbewegingen en explosieve ademhaling → Stap naar buiten op intensiteit 20 op 10 zodat een 9 als ontspanning voelt — [[0546 - Tony Robbins No One Is Ready For What's Coming! Why The Next Decade Will]] `50:52`
 
 ## Verwant
-[[Compound interest]], [[Asymmetric risk-reward]], [[Hunger]], [[Meaning]], [[Ray Dalio]], [[Habituation]], [[Discipline]], [[Mission]], [[Significance]], [[Diversification]], [[Reskilling]], [[Fulfillment]], [[Strategy story state]], [[Leadership]], [[Journaling]]
+[[Hunger]], [[Microlearning]], [[Resilience]], [[Seasons of life]], [[Private equity]], [[Ray Dalio]], [[Hiring]], [[Learning]], [[Cold exposure]], [[Commitment]], [[Six human needs]], [[Significance]], [[Mission]], [[Creativity]], [[Strategy story state]]

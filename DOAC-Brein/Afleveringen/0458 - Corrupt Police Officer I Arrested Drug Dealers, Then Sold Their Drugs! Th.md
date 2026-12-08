@@ -22,7 +22,7 @@ concepten:
   - "[[Consequences]]"
   - "[[Honesty]]"
   - "[[Parental approval]]"
-  - "[[Institutionalization]]"
+  - "[[Institutionalisation]]"
   - "[[Reintegration]]"
   - "[[Optimism bias]]"
   - "[[Motivation]]"
@@ -67,7 +67,7 @@ Dowd legt uit hoe een gewone jonge agent door slechte prikkels (arrestaties kost
 - De tweede arrestatie voelde anders: woede. Desperaat is als een rat in de hoek die toehapt bij de eerste kaas, ook als die vergiftigd is. `1:06:04` — [[Stress & anxiety]], [[Consequences]]
 - In de gevangenis kwam hij beter terecht dan verwacht omdat hij als racketeer kwam en niet als 'smeris die mensen mishandelde'; veel gevangenen waren Dominicaanse en Puerto Ricaanse drugsdealers met wie hij had gewerkt. `1:08:40` — [[Prison]]
 - Zijn ouders: zijn moeder bleef 12 jaar elke dag naar de kerk gaan om voor hem te bidden en vertelde hem dat pas 20 jaar na zijn vrijlating. Hij ervoer dat als diepe dankbaarheid, schuld en trots tegelijk. `1:15:29` — [[Parental approval]], [[Guilt]]
-- Op zijn 44e vrij had hij niets: geen auto, geld of kleren, en kende hij zijn kinderen en neefjes niet; zijn enige bezit waren zijn ouders. Hij kon aanvankelijk niet eens een hotdog bestellen en wilde terug naar de gevangenis. `1:21:14` — [[Institutionalization]], [[Reintegration]]
+- Op zijn 44e vrij had hij niets: geen auto, geld of kleren, en kende hij zijn kinderen en neefjes niet; zijn enige bezit waren zijn ouders. Hij kon aanvankelijk niet eens een hotdog bestellen en wilde terug naar de gevangenis. `1:21:14` — [[Institutionalisation]], [[Reintegration]]
 - Werk vinden als ex-gedetineerde corrupte agent is bijna onmogelijk: niemand neemt iemand aan die het publieke vertrouwen schond. `1:22:15` — [[Reintegration]]
 - Als hij zijn 18-jarige zelf iets kon zeggen: 'ik ben trots op je en ik hou van je'. Eén keer horen helpt niet, maar voortdurend bevestigd worden kan een mens veranderen; hij zocht zijn leven lang de goedkeuring van zijn moeder. `1:24:21` — [[Parental approval]]
 - De corruptie van nu zit volgens Dowd hoog in de top (budgetten, macht), terwijl hij zelf corruptie op straatniveau deed; systematische drugscorruptie is nu zeldzaam, het is eerder hit-and-miss. `1:26:27` ⚠️ *betwist* — [[Corruption]], [[Police]]
@@ -142,7 +142,7 @@ Dowd legt uit hoe een gewone jonge agent door slechte prikkels (arrestaties kost
 > Everybody needs more love.
 
 ## Concepten
-[[Corruption]], [[Incentives]], [[Blue wall of silence]], [[Cognitive dissonance]], [[Moral disengagement]], [[Social conformity]], [[Addiction]], [[Guilt]], [[Stress & anxiety]], [[Authenticity]], [[Consequences]], [[Honesty]], [[Parental approval]], [[Institutionalization]], [[Reintegration]], [[Optimism bias]], [[Motivation]], [[Prison]], [[Police]]
+[[Corruption]], [[Incentives]], [[Blue wall of silence]], [[Cognitive dissonance]], [[Moral disengagement]], [[Social conformity]], [[Addiction]], [[Guilt]], [[Stress & anxiety]], [[Authenticity]], [[Consequences]], [[Honesty]], [[Parental approval]], [[Institutionalisation]], [[Reintegration]], [[Optimism bias]], [[Motivation]], [[Prison]], [[Police]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Het juiste moment kiezen]] *(5 afl.)*

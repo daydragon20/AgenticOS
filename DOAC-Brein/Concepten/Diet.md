@@ -31,4 +31,4 @@ afleveringen: 7
 - Het beste dieet is het dieet dat je werkelijk volhoudt; geen eenheidsworst en niet 100% plantaardig. — [[0542 - Leaky Gut Expert This Gut Mistake Leads To Cancer. The Cheap Spice That H]] `1:55:04`
 
 ## Verwant
-[[Exercise]], [[Cancer]], [[Resilience]], [[Aging]], [[Dopamine]], [[Sleep]], [[Allergy]], [[Cortisol]], [[Loneliness]], [[Parenting]], [[Meditation]], [[Motivation]], [[Neuroplasticity]], [[Anxiety]], [[Social media]]
+[[Exercise]], [[Cancer]], [[Resilience]], [[Dopamine]], [[Aging]], [[Sleep]], [[Cortisol]], [[Allergy]], [[Loneliness]], [[Motivation]], [[Neuroplasticity]], [[Meditation]], [[Mental health]], [[Anxiety]], [[Social media]]

@@ -16,4 +16,4 @@ afleveringen: 2
 - Een jeugd in India bij een zendingschirurg-vader (dissecties van opgehangen gevangenen vanaf zijn vierde/vijfde, de dood van zijn drie broers/zussen) gaf Hancock een gevoel van eenzaamheid en verlating en maakte hem tot buitenstaander, ook op een wrede kostschool in Durham. Hij ziet dat nu als voorrecht, omdat het hem een andere blik gaf. — [[0588 - Archaeology WARNING They Secretly Found Antarctica 300 Years Before Us -]] `1:14:08`
 
 ## Verwant
-[[Grief]], [[Parenting]], [[Career]], [[Role models]], [[Curiosity]], [[Public speaking]], [[Innovation]], [[Insecurity as motivation]], [[Timing]], [[Remote work]], [[Anger]], [[Work-life balance]], [[Storytelling]], [[Relationships]], [[Management]]
+[[Grief]], [[Role model]], [[Steve Jobs]], [[Storytelling]], [[Contempt]], [[Hiring]], [[Work-life balance]], [[Relationships]], [[Creativity]], [[Neglect]], [[Benign neglect]], [[Podcasting]], [[Career]], [[Timing]], [[Humility]]

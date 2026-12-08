@@ -16,4 +16,4 @@ afleveringen: 1
 - Gedragsgerichte sollicitatievragen leveren meer op dan 'wat is je grootste zwakte': vraag wat de vorige manager zou zeggen en vraag naar het meest recente project (laatste 2-3 maanden) in plaats van het beste voorbeeld. — [[0614 - Vanessa Van Edwards The Conversation Habit That Makes Smart People Unlika]] `1:06:32`
 
 ## Verwant
-[[Conversation]], [[Self-narrative]], [[Redemption narrative]], [[Warmth and competence]], [[Boundaries]], [[Introversion]], [[Curiosity]], [[Loneliness]], [[Vulnerability]], [[Luck]], [[Charisma]], [[Growth mindset]], [[Eye contact]], [[Active listening]], [[Dream killing]]
+[[Redemption narrative]], [[Luck]], [[Active listening]], [[Conversation levels]], [[Growth mindset]], [[Psychological safety]], [[Dopamine]], [[Loneliness]], [[Peak-end effect]], [[Boundaries]], [[Self-narrative]], [[Dream building]], [[Vocal tone]], [[Eye contact]], [[Artificial intelligence]]

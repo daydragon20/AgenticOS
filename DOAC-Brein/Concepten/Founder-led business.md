@@ -19,4 +19,4 @@ afleveringen: 1
 - Hij hield Itsu volledig privé zodat hij nooit meer een minderheidsaandeelhouder zou zijn die moet leveren wat anderen willen. — [[0173 - Pret & Itsu Founder How I Built TWO Billion Dollar Brands At The Same Tim]] `57:26`
 
 ## Verwant
-[[Generosity]], [[Trust]], [[Long-term thinking]], [[Customer service]], [[Childhood trauma]], [[Work-life balance]], [[Failure]], [[Validation]], [[Carrière & werk]], [[Naivety]], [[Authority]], [[Food waste]], [[Happiness]], [[Company culture]], [[Minority ownership]]
+[[Carrière & werk]], [[Food waste]], [[Hiring]], [[Private equity]], [[Ambition]], [[Childhood trauma]], [[Work-life balance]], [[Generosity]], [[Customer service]], [[Long-term thinking]], [[Fear of commitment]], [[Company culture]], [[Happiness]], [[Validation]], [[Authority]]

@@ -14,4 +14,4 @@ afleveringen: 1
 - Vetcellen worden groter en kleiner, ze veranderen niet in aantal. Vet is veilig in vetcellen, maar bij overschrijding van je veilige capaciteit gaat het naar lever en spieren en word je ziek. Die capaciteit verschilt per persoon en etniciteit. — [[0218 - The Weight Loss Scientist You've Been LIED To About Calories, Dieting & L]] `1:38:16`
 
 ## Verwant
-[[Body positivity]], [[Satiety]], [[Fruit juice]], [[Added sugar]], [[Veganism]], [[Gluten intolerance]], [[Leptin]], [[Muscle mass]], [[Set point]], [[MC4R]], [[Weight stigma]], [[Resistance training]], [[Fiber]], [[Calorie]], [[Protein]]
+[[Fruit juice]], [[Body positivity]], [[Fiber]], [[Lactose intolerance]], [[Veganism]], [[Orthorexia]], [[Intermittent fasting]], [[Protein]], [[Obesity]], [[Metabolism]], [[Added sugar]], [[MC4R]], [[Satiety]], [[Resistance training]], [[Calorie]]

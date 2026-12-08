@@ -13,4 +13,4 @@ afleveringen: 1
 - Cultuur is niet genoeg: je hebt ook een hoge talentdrempel en gedreven mensen nodig die op zoek zijn naar waarheid, plus een leiderschap dat tegenspraak toestaat. — [[0557 - Why Did 9 Million Uber Drivers Just Get This Warning From Their CEO]] `1:07:57`
 
 ## Verwant
-[[Exponential growth]], [[Shots on goal]], [[Reskilling]], [[Autonomous vehicles]], [[Leadership]], [[Curiosity]], [[Risk taking]], [[Compounding]], [[Purpose]], [[Work-life balance]], [[Stoicism]], [[Career planning]], [[Relationships]], [[Turnaround]], [[Productivity]]
+[[Compounding]], [[Fatherhood]], [[Resilience]], [[Work-life balance]], [[Relationships]], [[Universal basic income]], [[Turnaround]], [[Productivity]], [[Stoicism]], [[Information flow]], [[Artificial intelligence]], [[Radical candor]], [[Pattern recognition]], [[Reskilling]], [[Job displacement]]

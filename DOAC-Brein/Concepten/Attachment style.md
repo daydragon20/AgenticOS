@@ -164,4 +164,4 @@ afleveringen: 42
 - **Hechtingsstijl veranderen**: Kom te weten welke stijl je hebt en merk herhalende patronen op → Bespreek het met je partner en laat anderen je attenderen op je patroon → Zoek steun bij vrienden of familie → Zoek een hechtingscounselor bij ernstige patronen → Zoek, indien mogelijk, een secure partner die bewijs levert dat je angst niet klopt — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `01:47:19`
 
 ## Verwant
-[[Trauma]], [[Resilience]], [[Communication]], [[Gratitude]], [[Happiness]], [[Therapy]], [[Relationships]], [[Parenting]], [[Self-awareness]], [[Addiction]], [[Loneliness]], [[Sleep]], [[Authenticity]], [[Purpose]], [[Conflict resolution]]
+[[Trauma]], [[Resilience]], [[Communication]], [[Relationships]], [[Gratitude]], [[Happiness]], [[Therapy]], [[Parenting]], [[Self-awareness]], [[Addiction]], [[Loneliness]], [[Sleep]], [[Authenticity]], [[Purpose]], [[Conflict resolution]]

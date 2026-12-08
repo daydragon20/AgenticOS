@@ -14,4 +14,4 @@ afleveringen: 1
 - Uygur: zelfs als de optimistische toekomst klopt, is er een 'interregnum' van minstens 20 jaar waarin mensen hun baan kwijt zijn zonder terecht te kunnen in nieuwe vakken (een 61-jarige uit Cleveland wordt geen Mars-ingenieur). — [[0584 - EMERGENCY DEBATE The Economy Is About To Collapse! The 2026 AI Crisis Nob]] `43:05`
 
 ## Verwant
-[[Unemployment]], [[Drone warfare]], [[Robotics]], [[Trickle-down economics]], [[Socialism]], [[Midterm elections]], [[Data center]], [[Campaign finance]], [[Consumer demand]], [[Capitalism]], [[Middle-out economics]], [[Oil price]], [[Regulation]], [[Geopolitics]], [[Income inequality]]
+[[Campaign finance]], [[Wealth tax]], [[Hiring]], [[Oil price]], [[Socialism]], [[Universal basic income]], [[Geopolitics]], [[Regulation]], [[Lobbying]], [[Data center]], [[Artificial intelligence]], [[Drone warfare]], [[Humanoid robot]], [[Midterm elections]], [[Populism]]

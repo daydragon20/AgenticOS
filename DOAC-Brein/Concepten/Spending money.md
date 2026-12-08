@@ -13,4 +13,4 @@ afleveringen: 1
 - Veel geld uitgeven garandeert geen succes. Manchester United gaf bijna een miljard uit zonder uitkomst; Moyes wil goede spelers met goed karakter die hard werken en in een goede cultuur terechtkomen, zoals Newcastle deed. — [[0213 - David Moyes Reveals The Truth About Managing The Worlds Greatest Teams]] `1:14:26`
 
 ## Verwant
-[[Team vs individual]], [[Career]], [[Discipline]], [[Gut feeling]], [[Leadership]], [[Effort]], [[Praise]], [[Succession]], [[Work-life balance]], [[Due diligence]], [[Team culture]], [[Relationships]], [[Reputation]], [[Decision making]], [[Delivering bad news]]
+[[Resilience]], [[Gut feeling]], [[Team vs individual]], [[Winning habit]], [[Hiring]], [[Praise]], [[Owner interference]], [[Work-life balance]], [[Relationships]], [[Planning]], [[Team culture]], [[Succession]], [[Career]], [[Decision making]], [[Effort]]

@@ -6,7 +6,7 @@ type: thema
 82 afleveringen.
 
 ## Kernconcepten
-[[Purpose]], [[Meditation]], [[Identity]], [[Artificial intelligence]], [[Trauma]], [[Consciousness]], [[Addiction]], [[Gratitude]], [[Ego]], [[Meaning]], [[Grief]], [[Resilience]], [[Loneliness]], [[Spirituality]], [[Social media]], [[Happiness]], [[Psychedelics]], [[Creativity]], [[Forgiveness]], [[Religion]], [[Faith]], [[Work-life balance]], [[Self-awareness]], [[Sleep]], [[Authenticity]], [[Therapy]], [[Meaning of life]], [[Depression]], [[Vulnerability]], [[Fear]], [[Goal setting]], [[Community]], [[Anxiety]], [[Simulation hypothesis]], [[Relationships]], [[Longevity]], [[Entrepreneurship]], [[Burnout]], [[Suffering]], [[Perfectionism]]
+[[Purpose]], [[Meditation]], [[Identity]], [[Artificial intelligence]], [[Trauma]], [[Consciousness]], [[Addiction]], [[Gratitude]], [[Ego]], [[Meaning]], [[Grief]], [[Resilience]], [[Loneliness]], [[Spirituality]], [[Social media]], [[Happiness]], [[Psychedelics]], [[Creativity]], [[Forgiveness]], [[Religion]], [[Faith]], [[Work-life balance]], [[Self-awareness]], [[Relationships]], [[Sleep]], [[Authenticity]], [[Therapy]], [[Meaning of life]], [[Depression]], [[Vulnerability]], [[Fear]], [[Goal setting]], [[Community]], [[Anxiety]], [[Emotional regulation]], [[Simulation hypothesis]], [[Imposter syndrome]], [[Longevity]], [[Entrepreneurship]], [[Burnout]]
 
 ## Afleveringen
 - [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]]

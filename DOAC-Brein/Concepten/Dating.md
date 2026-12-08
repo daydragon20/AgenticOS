@@ -98,4 +98,4 @@ afleveringen: 18
 - **Zoveel mogelijk toevallige contacten voor een partner**: Accepteer altijd uitnodigingen voor etentjes → Praat met mensen in de koffierij en spreek interesse uit → Vraag iemand die je leuk vindt voor een koffie → Geef geen balans meer op voor die periode en investeer je overige energie in veel willekeurige contacten — [[0190 - The Number One Reason This Generation Is Struggling Scott Galloway]] `26:33`
 
 ## Verwant
-[[Parenting]], [[Relationships]], [[Purpose]], [[Resilience]], [[Communication]], [[Alcohol]], [[Loneliness]], [[Attraction]], [[Vulnerability]], [[Confidence]], [[Trauma]], [[Empathy]], [[Social media]], [[Authenticity]], [[Mental health]]
+[[Relationships]], [[Parenting]], [[Resilience]], [[Communication]], [[Purpose]], [[Alcohol]], [[Loneliness]], [[Attraction]], [[Confidence]], [[Vulnerability]], [[Trauma]], [[Empathy]], [[Social media]], [[Authenticity]], [[Imposter syndrome]]

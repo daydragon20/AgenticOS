@@ -42,4 +42,4 @@ afleveringen: 5
 - Werkloosheid heeft twee oorzaken: de technologische vervanging en het knappen van de zeepbel, waarbij bedrijven overleven door mensen te ontslaan. — [[0602 - Ray Dalio I Predicted The 2008 Crash, I Know What Comes Next]] `37:06`
 
 ## Verwant
-[[Regulation]], [[Universal basic income]], [[Artificial intelligence]], [[Geopolitics]], [[Strait of Hormuz]], [[Cybersecurity]], [[Inflation]], [[Midterm elections]], [[Populism]], [[Capitalism]], [[Wealth tax]], [[Mutually assured destruction]], [[Radical abundance]], [[Precautionary principle]], [[Race condition]]
+[[Universal basic income]], [[Regulation]], [[Artificial intelligence]], [[Geopolitics]], [[Strait of Hormuz]], [[Cybersecurity]], [[Inflation]], [[Midterm elections]], [[Populism]], [[Wealth tax]], [[Capitalism]], [[Superintelligence]], [[Energy]], [[Synthetic biology]], [[Mutually assured destruction]]

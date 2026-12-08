@@ -14,4 +14,4 @@ afleveringen: 1
 - Oekraine is een loopgravenoorlog zoals de Eerste Wereldoorlog; mensen zijn niet veranderd en maken dezelfde fouten. — [[0409 - Mike Baker (Ex-CIA Spy) China Is Preparing & We're Not Paying Attention!]] `01:35:18`
 
 ## Verwant
-[[Mission definition]], [[Intelligence gathering]], [[Confirmation bias]], [[Recruitment cycle]], [[Loyalty]], [[Leverage]], [[Active listening]], [[Mirroring]], [[Risk appetite]], [[Geopolitics]], [[Decision making]], [[Rapport building]], [[Disinformation]], [[Asset]], [[Algorithm]]
+[[Active listening]], [[Loyalty]], [[Disinformation]], [[Nuclear deterrence]], [[Geopolitics]], [[Situational awareness]], [[Risk appetite]], [[Leverage]], [[Decision making]], [[Recruitment cycle]], [[Asset]], [[Work ethic]], [[Confirmation bias]], [[Rapport building]], [[Empathy]]

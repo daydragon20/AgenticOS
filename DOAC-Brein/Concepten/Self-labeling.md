@@ -16,4 +16,4 @@ afleveringen: 1
 - Je handelt altijd in lijn met hoe je jezelf definieert; zeg je 'ik ben nu eenmaal rommelig', dan maak je dat waar. Door te zeggen dat je ordelijk zijn heerlijk vindt, verandert het gedrag. — [[0282 - The No.1 Celebrity Therapist The WEIRD Trick To Get Your Sex Life Back, F]] `09:20`
 
 ## Verwant
-[[Infidelity]], [[Intimacy]], [[Needs in relationships]], [[Learned helplessness]], [[Emotion versus logic]], [[Subconscious mind]], [[Confirmation bias]], [[Hypnosis]], [[Belief]], [[Self-worth]], [[Eroticism]], [[Self-sabotage]], [[Self-esteem]], [[Erectile dysfunction]], [[Pornography]]
+[[Affirmation]], [[Pornography]], [[Parent-child dynamic in relationships]], [[Intimacy]], [[Eroticism]], [[Familiarity bias]], [[Subconscious mind]], [[Hypnosis]], [[Erectile dysfunction]], [[Emotion versus logic]], [[Learned helplessness]], [[Confirmation bias]], [[Repetition]], [[Self-esteem]], [[Infidelity]]

@@ -20,4 +20,4 @@ afleveringen: 3
 - Greene is werkzaam aan modellen van een eindig heelal; zijn gevoel is dat het heelal met matig vertrouwen oneindig is. ⚠️ — [[0607 - Are We Living In A Simulation The Physics That Proves We Might Be]] `1:12:50`
 
 ## Verwant
-[[Big Bang]], [[Meaning of life]], [[Simulation hypothesis]], [[String theory]], [[Black hole]], [[Dark matter]], [[Artificial intelligence]], [[Religion]], [[Wormhole]], [[Consciousness]], [[Longevity]], [[Extraterrestrial life]], [[Antimatter]], [[Telomere]], [[Quantum computer]]
+[[Big Bang]], [[Meaning of life]], [[Simulation hypothesis]], [[Wormhole]], [[String theory]], [[Artificial intelligence]], [[Consciousness]], [[Dark matter]], [[Religion]], [[Black hole]], [[Longevity]], [[Extraterrestrial life]], [[Telomerase]], [[Resilience]], [[Warp drive]]

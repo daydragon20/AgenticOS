@@ -16,4 +16,4 @@ afleveringen: 1
 - **Omgaan met afgunst**: Geef toe dat je afgunst voelt → Vraag of de ander het verdient en erken dat hij hard werkt → Zet afgunst om in emulatie: wil net zo goed of beter worden → Oefen mudita: gun de ander zijn succes met de als-of-strategie — [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]] `51:10`
 
 ## Verwant
-[[Compound interest]], [[Appearance]], [[Parenting]], [[Skill acquisition]], [[Authoritarianism]], [[Groupthink]], [[Acting]], [[Career]], [[Life's task]], [[Embodiment]], [[Human stupidity]], [[Tribalism]], [[Motivation]], [[Social skills]], [[Politics]]
+[[Motivation]], [[Emotional regulation]], [[Pornography]], [[Multiple intelligences]], [[Solitude]], [[Resilience]], [[Body language]], [[Embodiment]], [[Mastery]], [[Life's task]], [[Critical thinking]], [[Dopamine]], [[Career change]], [[Loneliness]], [[Creativity]]

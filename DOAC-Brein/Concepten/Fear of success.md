@@ -18,4 +18,4 @@ afleveringen: 2
 - Mensen blijven plannen en nadenken omdat ze bang zijn voor falen (en voor succes, 'Erfolgsangst'): zonder te proberen hoef je nooit verantwoordelijkheid of oordeel te dragen. — [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]] `15:41`
 
 ## Verwant
-[[Self-awareness]], [[Vulnerability]], [[Emotional regulation]], [[Identity]], [[Resilience]], [[Happiness]], [[Pornography]], [[Critical thinking]], [[Communication]], [[Accountability]], [[Intimacy]], [[Attachment style]], [[Honesty]], [[Representation]], [[Healing]]
+[[Emotional regulation]], [[Pornography]], [[Resilience]], [[Critical thinking]], [[Identity]], [[Self-awareness]], [[Vulnerability]], [[Happiness]], [[Communication]], [[Sexual shame]], [[Love languages]], [[Nuance]], [[Labeling theory]], [[Personal branding]], [[Regret]]

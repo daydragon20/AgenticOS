@@ -83,4 +83,4 @@ afleveringen: 12
 - Als je een superintelligentie bouwt, is de mens niet meer de top-roofdier. Slimheid hangt samen met dogged streven naar doelen, dus een heel slimme AI zonder eigen doelen is moeilijk. Maak dat besluit niet blind. — [[0637 - He Turned Down $200 Million To Warn You They Hid The 60-Page AI Report!]] `1:51:43`
 
 ## Verwant
-[[Superintelligence]], [[Universal basic income]], [[Existential risk]], [[Recursive self-improvement]], [[Narrow AI]], [[AI safety]], [[Artificial general intelligence]], [[Social media]], [[Artificial intelligence]], [[Technological unemployment]], [[Sycophancy]], [[AI regulation]], [[Race dynamics]], [[Reward hacking]], [[Longevity]]
+[[Superintelligence]], [[Universal basic income]], [[Existential risk]], [[Recursive self-improvement]], [[Narrow AI]], [[AI safety]], [[Artificial general intelligence]], [[Social media]], [[Artificial intelligence]], [[Technological unemployment]], [[Sycophancy]], [[Race dynamics]], [[AI regulation]], [[Reward hacking]], [[Longevity]]

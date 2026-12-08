@@ -150,4 +150,4 @@ afleveringen: 23
 - **Mosconi's persoonlijke menopauze-voorbereiding**: Eet voedzaam en mediterraan met veel antioxidanten → Beweeg regelmatig op matige intensiteit → Zorg voor slaaphygiëne en neem decaf → Verminder stress → Vermijd plastic en andere toxines (glas in de keuken, gefilterd huiswater) → Laat regelmatig medische controles doen → Overweeg op het juiste moment hormoontherapie (nog niet besloten) — [[0359 - The Menopause Doctor This Diet Delays Menopause! They're Lying To You Abo]] `52:10`
 
 ## Verwant
-[[Estrogen]], [[Hormone replacement therapy]], [[Sleep]], [[Insulin resistance]], [[Vitamin D]], [[Perimenopause]], [[Creatine]], [[Testosterone]], [[Intermittent fasting]], [[Circadian rhythm]], [[Protein]], [[Resistance training]], [[Cortisol]], [[Menstrual cycle]], [[Inflammation]]
+[[Estrogen]], [[Hormone replacement therapy]], [[Sleep]], [[Insulin resistance]], [[Vitamin D]], [[Perimenopause]], [[Creatine]], [[Intermittent fasting]], [[Testosterone]], [[Circadian rhythm]], [[Protein]], [[Cortisol]], [[Resistance training]], [[Endocrine disruptor]], [[Menstrual cycle]]

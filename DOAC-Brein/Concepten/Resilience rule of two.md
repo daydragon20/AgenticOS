@@ -20,4 +20,4 @@ afleveringen: 1
 - **Resilience rule of two**: Kies twee kleine veranderingen → Bouw ze ongeveer acht weken in tot gewoonte → Voeg daarna twee nieuwe toe → Herhaal tot je lijst afgewerkt is — [[0316 - The Mental Health Doctor “Sitting Is Increasing Your Anxiety!”, Your Phon]] `46:59`
 
 ## Verwant
-[[Multitasking]], [[Emotional eating]], [[Therapeutic presence]], [[Stress]], [[Self-efficacy]], [[Parasympathetic nervous system]], [[Delayed stress reaction]], [[Loneliness]], [[Expressive writing]], [[Brain drain]], [[Burnout]], [[Gut-brain axis]], [[Fight or flight]], [[Amygdala]], [[Media diet]]
+[[Fight or flight]], [[Microbiome]], [[Diaphragmatic breathing]], [[Resilience]], [[Media diet]], [[Time blocking]], [[Loneliness]], [[Exercise]], [[MOST goal]], [[Prefrontal cortex]], [[Hustle culture]], [[Cortisol]], [[Brain drain]], [[Parasympathetic nervous system]], [[Burnout]]

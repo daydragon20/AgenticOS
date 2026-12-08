@@ -26,4 +26,4 @@ afleveringen: 3
 - **Joe's reset na een drukke periode**: Werk 2-3 maanden in een blok → Plan daarna enkele weken weg (bijv. Costa Rica, Santa Monica, Dubai) zonder camera → Laat telefoons thuis of uit → Kom terug 'reset' en klaar voor het volgende blok — [[0061 - Joe Wicks on Addiction, Childhood Trauma, Depression And World Domination]] `35:10`
 
 ## Verwant
-[[Delegation]], [[Motivation]], [[Trust]], [[Purpose]], [[Burnout]], [[Work-life balance]], [[Relationships]], [[Authenticity]], [[Mindfulness]], [[Entrepreneurship]], [[Behavioral economics]], [[Exercise]], [[Expectations]], [[Depression]], [[Mental health]]
+[[Relationships]], [[Motivation]], [[Work-life balance]], [[Exercise]], [[Mindfulness]], [[Entrepreneurship]], [[Burnout]], [[Mental health]], [[Delegation]], [[Trust]], [[Purpose]], [[Authenticity]], [[Depression]], [[Expectations]], [[Behavioral economics]]

@@ -14,4 +14,4 @@ afleveringen: 1
 - Jiang ziet crisis als middel voor spiritueel ontwaken: rijkdom, roem en macht verhinderen empathie en liefde, en een wereld in crisis dwingt mensen te vragen wat echt belangrijk is, wat volgens hem een spirituele ontwaking van de mensheid kan inluiden. — [[0615 - Professor Jiang Three Predictions On the Collapse of the World Order]] `1:39:19`
 
 ## Verwant
-[[Parenting]], [[Surveillance]], [[Semiconductor]], [[Water scarcity]], [[Insurance]], [[Globalization]], [[Meritocracy]], [[Faith]], [[Trauma]], [[Bronze Age collapse]], [[Geopolitics]], [[Supply chain]], [[Artificial intelligence]], [[Hegemony]], [[Choke point]]
+[[Hegemony]], [[Game theory]], [[Pax Americana]], [[Choke point]], [[Geopolitics]], [[Migration]], [[Specialisation]], [[Supply chain]], [[Artificial intelligence]], [[Water scarcity]], [[Demographics]], [[Faith]], [[Parenting]], [[Globalization]], [[Trauma]]

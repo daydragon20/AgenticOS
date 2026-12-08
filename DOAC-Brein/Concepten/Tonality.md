@@ -20,4 +20,4 @@ afleveringen: 1
 - Een monotone stem komt van een monotoon lichaam: wanneer Steven met handen omlaag (leveler) melodie, stop ermee zei, daalde zijn stem vanzelf. Lichaam en stem zijn gekoppeld. — [[0449 - The Public Speaking Expert This Speaking Mistake Makes People Ignore You!]] `1:09:09`
 
 ## Verwant
-[[Contextual confidence]], [[Executive presence]], [[Volume]], [[Yes and technique]], [[Vocal foundations]], [[Introversion]], [[Public speaking]], [[Rapport]], [[Storytelling]], [[Accent]], [[Pause]], [[Filler words]], [[Mirroring]], [[Social anxiety]], [[Neutral ears]]
+[[Body language]], [[Storytelling]], [[Improvisation]], [[Nervousness]], [[Record and review]], [[Communication skills]], [[Pause]], [[VAKS]], [[Proxemics]], [[Identity]], [[Kaizen]], [[Yes and technique]], [[Accent]], [[Executive presence]], [[Vocal foundations]]

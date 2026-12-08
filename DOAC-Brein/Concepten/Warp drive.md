@@ -17,4 +17,4 @@ afleveringen: 2
 - Naar de maan en Mars gaan is waarschijnlijk; voor sterren is een warp drive nodig omdat Alpha Centauri 4,5 lichtjaar weg is. Kaku denkt dat het binnen deze eeuw bij het zonnestelsel blijft. — [[0582 - World-Renowned Physicist The Truth About Aliens! UFOs Are Definitely Robo]] `1:05:23`
 
 ## Verwant
-[[Fermi paradox]], [[UAP]], [[Consciousness]], [[Imagination failure]], [[Non-human intelligence]], [[Legacy program]], [[Reverse engineering]], [[Transmedium travel]], [[Disclosure]], [[Quantum entanglement]], [[Stargate project]], [[Remote viewing]], [[Eyewitness testimony]], [[Whistleblower]], [[General relativity]]
+[[UAP]], [[Consciousness]], [[Fermi paradox]], [[Stigma]], [[Disclosure]], [[Stargate project]], [[Spirituality]], [[Government secrecy]], [[Non-human intelligence]], [[Reverse engineering]], [[Eyewitness testimony]], [[Imagination failure]], [[Legacy program]], [[Quantum entanglement]], [[Remote viewing]]

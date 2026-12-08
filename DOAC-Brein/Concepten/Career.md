@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 51
+afleveringen: 54
 ---
 # Career
 
-*Komt voor in 51 aflevering(en).*
+*Komt voor in 54 aflevering(en).*
 
 ## Hoe gasten het zien
 - Het idee van een carrière als stijgend pad is volgens Bruce een recente constructie. — [[0067 - The Secret To Loving Your Work with Bruce Daisley]]
@@ -47,6 +47,13 @@ afleveringen: 51
 - **Laat je niet leiden door titels bij loopbaankeuzes.** — Een titel geeft geen macht of respect. — [[0271 - CMO Of Netflix, Uber & Apple! Work Life Balance Is BAD Advice! I Lost My]] `10:25`
 - **Leer wat je niet weet als je je onzeker voelt op werk.** — Kennis geeft het gevoel meer bij te dragen en vermindert het gevoel een bedrieger te zijn. — [[0280 - Trinny Woodall How She Went From Drug Addict To Building A $300m Business]] `10:53`
 - **Verlaat een baan die je haat, maar heb een plan.** — We besteden meer tijd aan werk dan aan slaap. — [[0280 - Trinny Woodall How She Went From Drug Addict To Building A $300m Business]] `11:23`
+- **Kies een route die bij jou past in plaats van één standaardpad te volgen.** — Er is niet één pad; vaak zijn de beste levensverhalen niet de voor de hand liggende. — [[0285 - Spotify Founder “Spotify Was A Stupid Idea!” How A 23 Year Old Shy, Under]] `15:41`
+- **Ontwerp werk waar je van leert, dat je aan het hart gaat en waar plezier bij hoort.** — Dat bracht Ek terug uit zijn depressie en leidde tot Spotify. — [[0285 - Spotify Founder “Spotify Was A Stupid Idea!” How A 23 Year Old Shy, Under]] `26:03`
+- **Begin met geld verdienen, ook klein.** — Wie klein begint krijgt de honger om meer te verdienen. — [[0286 - The Relationships Professor “This Is An Emergency!” The Number Of Men Hav]] `23:26`
+- **Kies een beroep waar je goed in bent en waar >90% werk is.** — Passie volgen leidt vaak naar hobby's met weinig inkomen; economische zekerheid maakt je aantrekkelijk. — [[0286 - The Relationships Professor “This Is An Emergency!” The Number Of Men Hav]] `36:30`
+- **Heb een plan.** — Een plan is aantrekkelijker voor partners dan geld of een dure auto. — [[0286 - The Relationships Professor “This Is An Emergency!” The Number Of Men Hav]] `38:03`
+- **Drink minder alcohol tijdens een snelle carrièrefase.** — Alcohol past niet bij maximale inzet; raket-vergelijking. — [[0286 - The Relationships Professor “This Is An Emergency!” The Number Of Men Hav]] `01:05:33`
+- **Ga als jongere naar kantoor.** — Promoties volgen relaties en nabijheid. — [[0286 - The Relationships Professor “This Is An Emergency!” The Number Of Men Hav]] `01:37:10`
 - **Probeer binnen een groot bedrijf van team te wisselen of zoek ander werk.** — Je kunt een narcistische manager meestal niet uitzitten. — [[0329 - The Narcissism Doctor 1 In 6 People Are Narcissists!, Are Narcissists Bet]] `1:17:07`
 - **Weet dat je niet nu al hoeft te weten wie je bent; probeer dingen uit.** — In de juiste stroom voelt het makkelijk. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `53:11`
 - **Zet het team en de missie boven jezelf als je wilt doorgroeien.** — Wie credit eist verliest het; wie anderen helpt wordt gewaardeerd en gepromoveerd. — [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]] `1:04:34`
@@ -77,6 +84,7 @@ afleveringen: 51
 - Rio wil na het voetbal herkend worden om wat hij daarna bouwt. Zijn ouders leerden hem dat er geen barrieres zijn om iets van jezelf te maken. — [[0076 - Rio Ferdinand Reveals The Training Ground & Dressing Room Secrets That Ma]] `08:16`
 - Na zijn carriere probeerde Rio vier-vijf jaar verschillende dingen en begint hij nu te focussen op een paar terreinen: zijn YouTube-kanaal, zijn stichting voor kansarme jongeren, en een managementbureau voor 85-95 spelers waar hij speler mentort. — [[0076 - Rio Ferdinand Reveals The Training Ground & Dressing Room Secrets That Ma]] `1:12:41`
 - Op werk zei ze overal ja tegen en vroeg ze nooit om opslag, waardoor ze 8 jaar op The Observer niet werd doorgeschoven: wie zichzelf onmisbaar maakt en nooit klaagt wordt een makkelijk uit te buiten kracht. — [[0077 - Elizabeth Day Opens Up About Heartbreak, Miscarriage & Failure]] `22:17`
+- Bij het verlaten van het duikwerk raakte hij licht depressief doordat hij geen richting meer had; YouTube gaf een venster van hoop. Hij koos bewust voor een leven met minder geld maar meer geluk. — [[0087 - The Rise, The Fall & The Rebuild Of True Geordie]] `11:25`
 - Een saaie baan verbetert als je erin leert hoe het werkt en het werk van je baas probeert te leren; werkgevers selecteren onder tien mensen degene die oprecht beter wil worden. — [[0097 - Moonpig Founder How I Built A $150 Million Business WITHOUT Sacrifice Nic]] `1:01:55`
 - Focus op je sterke punten: ze weet dat ze geen actrice of soloartiest is en kiest media en televisie als iets waar ze goed in is en passie voor heeft. — [[0118 - Rochelle Humes Learning To Be At Peace With Uncertainty]] `43:13`
 - Competentie en passie zijn beide nodig: Steven vertelt over een mentee van 35 die accountant werd omdat ze goed was in wiskunde maar er nooit om gaf; kansen volgen zonder te vragen wat je belangrijk vindt leidt tot spijt. — [[0118 - Rochelle Humes Learning To Be At Peace With Uncertainty]] `44:15`
@@ -114,6 +122,10 @@ afleveringen: 51
 - Peters dood maakte haar ongeduldig met het leven: ze verspilt geen tijd of energie meer aan wat haar niet dient. — [[0271 - CMO Of Netflix, Uber & Apple! Work Life Balance Is BAD Advice! I Lost My]] `1:23:13`
 - Er is geen vast pad naar een carrière als de hare; luister naar je intuïtie, doe waar je goed in bent, en wees niet iemand anders, want de grootste versie is de beste versie van jezelf. — [[0271 - CMO Of Netflix, Uber & Apple! Work Life Balance Is BAD Advice! I Lost My]] `1:31:30`
 - Knelt het op werk omdat anderen meer weten, leer het dan: kennis geeft het gevoel meer bij te dragen. Haat je je baan, ga dan weg maar met een plan; we werken meer dan we slapen dus je moet er van houden. — [[0280 - Trinny Woodall How She Went From Drug Addict To Building A $300m Business]] `10:53`
+- Wil je in startups investeren zonder veel geld, dan kun je beter op jezelf wedden: werk voor een startup en neem meer aandelen en minder salaris. — [[0285 - Spotify Founder “Spotify Was A Stupid Idea!” How A 23 Year Old Shy, Under]] `59:56`
+- Een plan is aantrekkelijker voor potentiële partners dan welvaart: je hoeft geen Porsche te hebben als je een plan hebt dat kan veranderen. — [[0286 - The Relationships Professor “This Is An Emergency!” The Number Of Men Hav]] `38:03`
+- Carrière is als een raket: de meeste brandstof gaat op in het verlaten van de atmosfeer; in die fase is minder drinken verstandig. — [[0286 - The Relationships Professor “This Is An Emergency!” The Number Of Men Hav]] `01:05:33`
+- Het vooruitzicht op promotie hangt af van relaties en nabijheid; remote werkers verdienen waarschijnlijk minder, en wie naar het buitenland uitbesteed kan worden is ook minder veilig. ⚠️ — [[0286 - The Relationships Professor “This Is An Emergency!” The Number Of Men Hav]] `01:37:10`
 - Musk studeerde ook business omdat hij niet voor een bedrijfskundige zonder wetenschapskennis wilde werken; wie de business niet snapt, werkt uiteindelijk voor een ander. — [[0303 - The Man Who Followed Elon Musk Everywhere Elon's Dad Abused Him, His Tran]] `25:36`
 - Op elke leeftijd kun je van richting veranderen; Robbins begon op 54 haar podcastbedrijf. Zie het leven als een roadtrip: stop als je verdwaald bent in plaats van in cirkels te rijden. — [[0304 - Mel Robbins Saying These 2 Words Will Fix Your Anxiety! The New Trick For]] `04:07`
 - In zijn eerste aha-moment bevestigde de training dat hij 'gebroken' was en toch nuttig; het tweede kwam toen hij na CIA 6 maanden werkloos was en door CIA-vaardigheden bij een Fortune 10-bedrijf binnenkwam. — [[0330 - CIA Spy Leave The USA Before 2030!, Why You Shouldn't Trust Your Gut!, I]] `58:04`
@@ -156,4 +168,4 @@ afleveringen: 51
 - **Feitelijk gesprek met je baas voeren**: Schrijf aantekeningen op voor je erheen gaat → Noem een specifiek project, uren en resultaat of een specifiek moment → Vraag om een concrete uitleg of een concreet doel (hogere functie, project) → Lees je notities voor zodat je helder blijft → Vermijd 'ik denk/voel/geloof' — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `1:45:04`
 
 ## Verwant
-[[Parenting]], [[Leadership]], [[Communication]], [[Resilience]], [[Happiness]], [[Social media]], [[Entrepreneurship]], [[Work-life balance]], [[Creativity]], [[Grief]], [[Self-awareness]], [[Purpose]], [[Trauma]], [[Relationships]], [[Loneliness]]
+[[Parenting]], [[Leadership]], [[Resilience]], [[Communication]], [[Relationships]], [[Creativity]], [[Purpose]], [[Happiness]], [[Social media]], [[Entrepreneurship]], [[Work-life balance]], [[Grief]], [[Trauma]], [[Self-awareness]], [[Loneliness]]

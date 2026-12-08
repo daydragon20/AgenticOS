@@ -17,4 +17,4 @@ afleveringen: 1
 - Brexit won volgens hem door emotie: een poster met een rij Syriërs speelde op angst voor immigratie in, terwijl het rationeel niet in het belang was van bijvoorbeeld Nissan-medewerkers in Sunderland. — [[0216 - Sadiq Khan Why Are Police Officers Attacking Women How Safe Are We REALLY]] `1:14:39`
 
 ## Verwant
-[[Role model]], [[Mentoring]], [[Air quality]], [[Leadership]], [[Remote work]], [[Family support]], [[Police reform]], [[Work-life balance]], [[Collective responsibility]], [[Online abuse]], [[Authenticity]], [[Islamophobia]], [[Public service]], [[Mental fitness]], [[Work ethic]]
+[[Collective responsibility]], [[Role model]], [[Regret]], [[Ambition]], [[Work-life balance]], [[Islamophobia]], [[Exercise]], [[Online abuse]], [[Police reform]], [[Air quality]], [[Terrorism response]], [[Family support]], [[Work ethic]], [[Public health approach to crime]], [[Mental fitness]]

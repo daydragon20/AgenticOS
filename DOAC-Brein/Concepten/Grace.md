@@ -23,4 +23,4 @@ afleveringen: 2
 - Aan het kruis kreeg één van twee moordenaars vergeving omdat hij erkende dat hij het verdiende. Ook Paulus was een moordenaar en werd vergeven; Lennox ontmoette een Russische ter dood veroordeelde die zei dat Jezus hem vergeven had. — [[0586 - Christian Apologist The Truth About Christianity (And Why Atheism Is Fadi]] `01:07:51`
 
 ## Verwant
-[[Problem of evil]], [[Hell]], [[Resurrection]], [[Consciousness]], [[Prayer]], [[New atheism]], [[Repentance]], [[Historical reliability of the Bible]], [[Biblical manuscripts]], [[Loneliness]], [[Expressive individualism]], [[Mythological drift]], [[Simulation theory]], [[Faith]], [[Evolution]]
+[[Problem of evil]], [[Hell]], [[Resurrection]], [[Consciousness]], [[Moral objectivism]], [[Repentance]], [[Community]], [[Evolution]], [[Loneliness]], [[Identity]], [[Meaning and purpose]], [[Intelligent design]], [[Artificial intelligence]], [[Prayer]], [[Gratitude]]

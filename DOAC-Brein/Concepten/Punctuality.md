@@ -17,4 +17,4 @@ afleveringen: 2
 - Wie wil toetreden moet worden voorgedragen; er volgt een proeftijd (bij hem ruim twee en een half jaar) van 24/7 beschikbaarheid, eerst voor de familie vóór alles, vaak met kleine opdrachten en nooit te laat komen. — [[0377 - Former Mafia Boss I Was Running The Biggest Scam In The World! $1.4 Milli]] `37:08`
 
 ## Verwant
-[[Respect]], [[Identity]], [[Mistakes]], [[Passion]], [[Positivity]], [[Present moment]], [[Consistency]], [[Probabilistic thinking]], [[Discipline]], [[Money]], [[Motivation]], [[Mentoring]], [[Honesty]], [[Leadership]], [[Self-awareness]]
+[[Identity]], [[Respect]], [[Social comparison]], [[Emotional regulation]], [[Motivation]], [[Resilience]], [[Regret]], [[Personal branding]], [[Probabilistic thinking]], [[Society]], [[Childhood trauma]], [[Relationships]], [[Habit]], [[Mindset]], [[Culture]]

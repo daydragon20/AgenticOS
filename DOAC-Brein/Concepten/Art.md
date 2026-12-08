@@ -27,4 +27,4 @@ afleveringen: 3
 - Een kunstenaar moet je de wereld tonen zoals je hem niet ziet; Starry Night toont niet wat Van Gogh zag maar wat hij voelde. — [[0205 - Neil deGrasse Tyson DO THIS Every Morning To Find Happiness & Meaning In]] `1:26:46`
 
 ## Verwant
-[[Therapy]], [[Racism]], [[Resilience]], [[Meaning]], [[Social media]], [[Parenting]], [[Branding]], [[Independence]], [[Money]], [[Trust]], [[Leadership]], [[Ownership]], [[Visualization]], [[Trauma]], [[Honor]]
+[[Resilience]], [[Therapy]], [[Racism]], [[Social media]], [[Meaning]], [[Fatherhood]], [[Visualization]], [[Negativity]], [[Hiring]], [[Fear]], [[Branding]], [[Mindset]], [[Financial literacy]], [[Honor]], [[Entrepreneurship]]

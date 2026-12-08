@@ -20,4 +20,4 @@ afleveringen: 1
 - Bij alzheimer groeien abnormale bloedvaten die geen bloed leveren maar een neurotoxine en een voorloper van plaque afscheiden (hypothese van Li in The Lancet). ⚠️ — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]] `1:50:45`
 
 ## Verwant
-[[Sodium]], [[Mediterranean diet]], [[Microplastics]], [[Added sugar]], [[Akkermansia]], [[Green tea]], [[Anti-angiogenic foods]], [[Inflammation]], [[Nitric oxide]], [[Immune system]], [[Cancer stem cell]], [[Health defense systems]], [[Vascular dementia]], [[Brown fat]], [[Immunotherapy]]
+[[Brown fat]], [[Cancer stem cell]], [[Lycopene]], [[Visceral fat]], [[Coffee]], [[Cortisol]], [[Health defense systems]], [[Intermittent fasting]], [[Vascular dementia]], [[Added sugar]], [[Food as medicine]], [[Inflammation]], [[Mediterranean diet]], [[Immunotherapy]], [[Immune system]]

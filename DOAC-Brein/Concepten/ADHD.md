@@ -138,4 +138,4 @@ afleveringen: 28
 - **Reageren op een ADHD-diagnose**: Ga met je partner naar een therapeut voor parent guidance → Onderzoek psychosociale stressoren thuis, op school en met vrienden → Overweeg medicatie pas na alles geprobeerd te hebben — [[0446 - Child Attachment Expert Hidden Dangers Of Daycare, It Might Be Causing Fu]] `07:59`
 
 ## Verwant
-[[Trauma]], [[Loneliness]], [[Sleep]], [[Parenting]], [[Dopamine]], [[Depression]], [[Anxiety]], [[Addiction]], [[Self-awareness]], [[Social media]], [[Stress]], [[Happiness]], [[Creativity]], [[Cortisol]], [[Prefrontal cortex]]
+[[Trauma]], [[Loneliness]], [[Sleep]], [[Parenting]], [[Dopamine]], [[Depression]], [[Anxiety]], [[Addiction]], [[Creativity]], [[Self-awareness]], [[Social media]], [[Relationships]], [[Stress]], [[Happiness]], [[Emotional regulation]]

@@ -20,4 +20,4 @@ afleveringen: 1
 - **Vetverlies met spierbehoud**: Verlies 0,5-1% van je lichaamsgewicht per week → Train weerstand → Eet voldoende eiwit (1,6-2,2 g/kg) → Pas zo nodig het tempo aan bij perimenopauze of hooggetraind — [[0505 - Fat Burning Expert The Real Reason You Can’t Lose Weight! PCOS, Menopause]] `1:04:22`
 
 ## Verwant
-[[Artificial sweeteners]], [[Menopause]], [[Training to failure]], [[Creatine]], [[Added sugar]], [[Weight loss plateau]], [[PCOS]], [[NEAT]], [[Protein distribution]], [[Insulin resistance]], [[Metabolic adaptation]], [[Discretionary calories]], [[Priority]], [[Muscle memory]], [[Diet break]]
+[[Microbiome]], [[Hypertrophy]], [[Muscle protein synthesis]], [[Visceral fat]], [[Intermittent fasting]], [[Protein]], [[Weight loss plateau]], [[Creatine]], [[GLP-1 agonist]], [[Added sugar]], [[Discretionary calories]], [[Priority]], [[Protein distribution]], [[Alcohol addiction]], [[Hormone replacement therapy]]

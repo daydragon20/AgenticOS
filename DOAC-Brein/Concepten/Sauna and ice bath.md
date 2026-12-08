@@ -19,4 +19,4 @@ afleveringen: 1
 - **Sauna-ijsbad-routine**: 10 minuten sauna. → 2 minuten ijsbad. → Twee of drie keer per week, na het naar bed brengen van de kinderen. — [[0152 - Example The Dark Side Of Money & Fame]] `38:43`
 
 ## Verwant
-[[Parenting]], [[Infidelity]], [[Meditation]], [[Boundaries]], [[Stress]], [[Mentorship]], [[Miscarriage]], [[Fitness]], [[Honesty]], [[Loneliness]], [[Competition]], [[Self-medication]], [[Timing]], [[Immune system]], [[Music industry]]
+[[Nature]], [[Resilience]], [[Marketing]], [[Breathwork]], [[Miscarriage]], [[Relationships]], [[Recovery]], [[ADHD]], [[Loneliness]], [[Creativity]], [[Childbirth]], [[Spirituality]], [[Running]], [[Music industry]], [[Competition]]

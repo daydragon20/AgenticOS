@@ -428,4 +428,4 @@ afleveringen: 93
 - **Rouwverwerking in lagen**: Niveau 1: voel emoties, praattherapie of vrienden, plus lichaamstherapie → Niveau 2: tijd in de natuur en een creatieve uitlaatklep (maken of beschouwen) → Niveau 3: open staan voor tekenen zoals een witte veer of een vogel die iets voor je betekent — [[0502 - Neuroscience Expert Dr. Tara Swart on Evidence We Can Communicate After D]] `50:09`
 
 ## Verwant
-[[Resilience]], [[Parenting]], [[Creativity]], [[Purpose]], [[Leadership]], [[Relationships]], [[Social media]], [[Therapy]], [[Trauma]], [[Gratitude]], [[Authenticity]], [[Communication]], [[Happiness]], [[Exercise]], [[Mental health]]
+[[Resilience]], [[Parenting]], [[Relationships]], [[Creativity]], [[Purpose]], [[Leadership]], [[Therapy]], [[Social media]], [[Trauma]], [[Gratitude]], [[Authenticity]], [[Communication]], [[Happiness]], [[Exercise]], [[Mental health]]

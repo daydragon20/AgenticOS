@@ -19,4 +19,4 @@ afleveringen: 1
 - **70/20/10 resource allocation**: Stuur 70% van de middelen naar de huidige kernactiviteit die schaalt en de meeste omzet maakt. → Stuur 20% naar aanpalende weddenschappen die de kern uitbreiden. → Stuur 10% naar venture-weddenschappen: gekke ideeën met hoge faalkans. → Houd dit vast in goede en slechte markten. — [[0161 - Coinbase Founder The Crazy Journey Of Building A $100 Billion Company Bri]] `37:00`
 
 ## Verwant
-[[Parenting]], [[Habit]], [[Delegation]], [[Cryptocurrency]], [[Inflation]], [[Security]], [[Motivation]], [[Interview]], [[Introversion]], [[Leadership]], [[Innovation]], [[Fear-based motivation]], [[Executive coaching]], [[Vulnerability]], [[Executive team]]
+[[Motivation]], [[Y Combinator]], [[Resilience]], [[Self-doubt]], [[Hiring]], [[Layoff]], [[Risk tolerance]], [[Inflation]], [[Marketplace]], [[Relationships]], [[Habit]], [[Executive team]], [[Regulation]], [[Media literacy]], [[Interview]]

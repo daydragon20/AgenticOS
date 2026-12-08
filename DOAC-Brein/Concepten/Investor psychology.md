@@ -18,4 +18,4 @@ afleveringen: 1
 - Mannen handelen volgens Vanguard-cijfers meer, nemen meer risico en presteren op lange termijn slechter door overhandelen en timingfouten; Collins noemt ze 'tinkerers'. ⚠️ — [[0545 - Passive Income Expert Buying A House Makes You Poorer Than Renting! Crypt]] `52:51`
 
 ## Verwant
-[[Compound interest]], [[Financial independence]], [[Self-cleansing]], [[Interest rate]], [[Bond]], [[Divorce]], [[Volatility]], [[Index fund]], [[Asset allocation]], [[Cap-weighted index]], [[4% rule]], [[Financial advisor]], [[F you money]], [[Mortgage]], [[Tyranny of must-haves]]
+[[Cap-weighted index]], [[Tax-advantaged account]], [[Speculation]], [[Bitcoin]], [[Mortgage]], [[Debt]], [[Divorce]], [[Opportunity cost]], [[Self-cleansing]], [[Compound interest]], [[Interest rate]], [[Asset allocation]], [[Bond]], [[Happiness]], [[F you money]]

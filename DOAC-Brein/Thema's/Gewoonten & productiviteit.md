@@ -6,7 +6,7 @@ type: thema
 53 afleveringen.
 
 ## Kernconcepten
-[[Motivation]], [[Loneliness]], [[Sleep]], [[Habit]], [[Circadian rhythm]], [[Procrastination]], [[Gratitude]], [[Stress]], [[Addiction]], [[Resilience]], [[Trauma]], [[Dopamine]], [[Intrinsic motivation]], [[Exercise]], [[Goal setting]], [[Neuroplasticity]], [[Burnout]], [[Anxiety]], [[Compound interest]], [[Social media]], [[Cortisol]], [[Alcohol]], [[Self-compassion]], [[Habit formation]], [[Caffeine]], [[Confidence]], [[Imposter syndrome]], [[Melatonin]], [[Consistency]], [[Self-awareness]], [[Opportunity cost]], [[Purpose]], [[Comfort zone]], [[Identity]], [[Values]], [[Psychological safety]], [[Vitamin D]], [[Discipline]], [[Artificial intelligence]], [[Social connection]]
+[[Motivation]], [[Loneliness]], [[Sleep]], [[Habit]], [[Circadian rhythm]], [[Procrastination]], [[Gratitude]], [[Stress]], [[Addiction]], [[Resilience]], [[Trauma]], [[Dopamine]], [[Imposter syndrome]], [[Intrinsic motivation]], [[Exercise]], [[Emotional regulation]], [[Goal setting]], [[Neuroplasticity]], [[Burnout]], [[Anxiety]], [[Compound interest]], [[Social media]], [[Cortisol]], [[Alcohol]], [[Self-compassion]], [[Habit formation]], [[Caffeine]], [[Confidence]], [[Melatonin]], [[Consistency]], [[Self-awareness]], [[Opportunity cost]], [[Purpose]], [[Comfort zone]], [[Identity]], [[Values]], [[Psychological safety]], [[Vitamin D]], [[Discipline]], [[Artificial intelligence]]
 
 ## Afleveringen
 - [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]]

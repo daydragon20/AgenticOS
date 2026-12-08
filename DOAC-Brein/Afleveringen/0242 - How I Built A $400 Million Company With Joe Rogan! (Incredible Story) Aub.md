@@ -14,7 +14,7 @@ concepten:
   - "[[Breathwork]]"
   - "[[Entrepreneurship]]"
   - "[[Product-market fit]]"
-  - "[[Partnership]]"
+  - "[[Partnerships]]"
   - "[[Radical honesty]]"
   - "[[Failure]]"
   - "[[Cash flow]]"
@@ -47,7 +47,7 @@ status: samengevat
 Aubrey Marcus vertelt hoe hij na jaren falen en feesten met Joe Rogan als partner en het product Alpha BRAIN in vier jaar een bedrijf van nul naar zo'n 60 miljoen omzet bouwde. Zijn les voor ondernemers: zie de markt realistisch, ga dan all-in, en gebruik eerlijkheid en een waardenstructuur als leidraad bij crises. Het tweede deel gaat over relaties: kinderpatronen (goedkeuring zoeken, woede) doorbreken, een poging tot polyamorie die hem niet lukte, en wat hij nu doet met zijn vrouw Vilona (radicaal eigenaarschap, snelle herstelgesprekken, geen opgekropte wrok). Hij sluit af met eerlijkheid over zijn afhankelijkheid van slaapmedicatie en stimulanten, de kracht van gemeenschap, en vergeving.
 
 ## Inzichten
-- Marcus kreeg modellen van grootheid en zelfonderzoek van vier ouders (moeder tennisprofiel, vader commodity-trader, stiefmoeder naturopaat, stiefvader SWAT-agent), plus een grootmoeder die zijn kennisdrang voedde. De scheiding van zijn ouders vergrootte het aantal rolmodellen. `02:37` — [[Parenting]], [[Role models]]
+- Marcus kreeg modellen van grootheid en zelfonderzoek van vier ouders (moeder tennisprofiel, vader commodity-trader, stiefmoeder naturopaat, stiefvader SWAT-agent), plus een grootmoeder die zijn kennisdrang voedde. De scheiding van zijn ouders vergrootte het aantal rolmodellen. `02:37` — [[Parenting]], [[Role model]]
 - Zijn eerste psychedelische ervaring op 18 gaf hem het gevoel dat zijn lichaam verdween en iets als bewustzijn of ziel online kwam; dat was het begin van zijn zoektocht naar innerlijke kennis. `04:12` — [[Psychedelics]], [[Psychonautics]]
 - Vroeger was zijn missie vooral groot zijn; nu vraagt hij wat de wereld nodig heeft en wat hij kan bijdragen, met het motto para el bien de todos (voor het goed van allen). `07:19` — [[Purpose]], [[Success]]
 - Een uitbarsting van woede naar een vriendelijke baliemedewerker die in tranen achterbleef, was het keerpunt waarop hij besloot nooit meer in woede te vliegen en het patroon van zijn vader te stoppen. `12:02` — [[Anger]], [[Intergenerational trauma]]
@@ -59,9 +59,9 @@ Aubrey Marcus vertelt hoe hij na jaren falen en feesten met Joe Rogan als partne
 - Ook zonder middelen bestaan veel psychonautische technologieën: isolatietanks, sweatlodges, ademwerk en psychologische methoden als Internal Family Systems die met psychedelische therapie worden gecombineerd. `20:55` — [[Psychonautics]], [[Internal Family Systems]]
 - Na zijn eerste medicijnervaring bleef hij tien jaar relatief verloren: innerlijk groeide hij, extern faalde hij (marketingbedrijf, klanten die hem ontsloegen, een mislukte nagellaklijn voor mannen). `24:02` — [[Failure]], [[Entrepreneurship]]
 - Hij zegt dat hij nog niet klaar was om het grote vast te houden; hij moest eerst rennen (feesten, MMA, verkennen) voordat succes kon komen. `26:38` — [[Failure]], [[Timing]]
-- Zijn strategie om Joe Rogan te ontmoeten: als marketingbureau een klant als podcastsponsor aanbieden en als voorwaarde 30 minuten koffie vragen; de koffie werd diner, vriendschap en uiteindelijk partnerschap. `28:43` — [[Partnership]], [[Networking]]
+- Zijn strategie om Joe Rogan te ontmoeten: als marketingbureau een klant als podcastsponsor aanbieden en als voorwaarde 30 minuten koffie vragen; de koffie werd diner, vriendschap en uiteindelijk partnerschap. `28:43` — [[Partnerships]], [[Networking]]
 - Hij sloeg het Kentucky Derby-feest met zijn beste vriend Bode Miller over om koffie te drinken met Rogan; hij koos de lange termijn boven plezier op dat moment. `29:47` — [[Priorities]], [[Networking]]
-- De combinatie van kennis van zijn stiefmoeder over supplementen, zijn marketingervaring en Rogans bereik gaf Onnit een voorsprong; hij haalde 110.000 dollar op (50.000 + 60.000) van twee investeerders. `30:49` — [[Product-market fit]], [[Partnership]], [[Fundraising]]
+- De combinatie van kennis van zijn stiefmoeder over supplementen, zijn marketingervaring en Rogans bereik gaf Onnit een voorsprong; hij haalde 110.000 dollar op (50.000 + 60.000) van twee investeerders. `30:49` — [[Product-market fit]], [[Partnerships]], [[Fundraising]]
 - Hij vroeg Rogan welk supplement hij het liefst zou willen en maakte op die vraag een natuurlijke nootropic (Alpha BRAIN); de eerste versie was te sterk en werd teruggeschroefd. `31:21` — [[Product-market fit]], [[Customer development]]
 - Alpha BRAIN was binnen 12 uur uitverkocht; de eerste batch werd gefinancierd door net-30 betalingsvoorwaarden zodat ze twee orders verkochten voordat de eerste factuur betaald moest worden. `32:24` — [[Cash flow]], [[Product-market fit]]
 - Onnit begon als mislukkend bedrijf met veel voorraad; Alpha BRAIN keerde dat om. Omzet ging in vier jaar naar ruwweg 12, 24, 34/35, 45 miljoen en vlakte uit rond 60 miljoen per jaar; Inc. 500; verkocht aan Unilever in 2021. `34:29` — [[Entrepreneurship]], [[Growth]]
@@ -89,7 +89,7 @@ Aubrey Marcus vertelt hoe hij na jaren falen en feesten met Joe Rogan als partne
 - Hij beschrijft dat excuses niet gelijk zijn aan schaamte: erkennen dat je fout zat maakt je meer, en je moet niet extra schaamte stapelen; een evolutieproces betekent dat je later op je oude zelf terugkijkt. `01:22:17` — [[Apology]], [[Shame]], [[Growth]]
 - Hersteltijd na conflict wordt korter naarmate je groeit: van maanden naar uren en dan minuten; zijn laatste ruzie over een zonnebruine rug werd in ongeveer 15 minuten na zijn bericht opgelost en eindigde met lachen. `01:24:22` — [[Conflict resolution]], [[Emotional regulation]]
 - Marcus zegt dat hij op slaapmedicatie leunt (en cafeïne, nicotine, kratom) en dat de medicatie schadelijk is; hij raakt gevangen in een lus waarbij hij ze neemt voor belangrijke verplichtingen de dag erna. `01:30:06` — [[Sleep]], [[Stimulants]], [[Addiction]]
-- Zijn plan om los te komen: ruimte maken om neurochemie te laten resetten, een holistische mindsetverschuiving naar de hele levensboog boven individuele verplichtingen, en alles tijdelijk uitzetten. `01:33:13` — [[Sleep]], [[Addiction]], [[Habits]]
+- Zijn plan om los te komen: ruimte maken om neurochemie te laten resetten, een holistische mindsetverschuiving naar de hele levensboog boven individuele verplichtingen, en alles tijdelijk uitzetten. `01:33:13` — [[Sleep]], [[Addiction]], [[Habit]]
 - Fit for Service biedt psychedelische praktijken zonder middelen (shamanistisch ademwerk, extatische dans, visioenzoektochten, sweatlodges, circling) waarbij 100 procent van de bezoekers van minimaal twee events zegt een levenslange vriend te hebben gemaakt. `01:35:50` ⚠️ *betwist* — [[Community]], [[Breathwork]], [[Friendship]]
 - Echte vergeving is een staat van liefde waarin je geen grief meer ziet; hij kan het vaderverhaal zo bekijken dat hij het niet anders zou willen omdat het zijn superkracht gaf. `01:40:59` — [[Forgiveness]], [[Gratitude]]
 - Marcus geeft toe dat hij 'het empire' (verstrengeling van media, politiek, farma en oorlog) nog niet heeft vergeven; hij noemt het een kracht die niet in het belang van soevereine mensen is. `01:43:04` ⚠️ *betwist* — [[Forgiveness]], [[Politics]]
@@ -215,7 +215,7 @@ Aubrey Marcus vertelt hoe hij na jaren falen en feesten met Joe Rogan als partne
 - Own the Day, Own Your Life - Aubrey Marcus
 
 ## Concepten
-[[Psychonautics]], [[Psychedelics]], [[Breathwork]], [[Entrepreneurship]], [[Product-market fit]], [[Partnership]], [[Radical honesty]], [[Failure]], [[Cash flow]], [[Equity sharing]], [[Intergenerational trauma]], [[Anger]], [[Approval seeking]], [[Polyamory]], [[Jealousy]], [[Ego]], [[Conflict resolution]], [[Radical ownership]], [[Contempt]], [[Forgiveness]], [[Community]], [[Sleep]], [[Stimulants]], [[Awareness]], [[Attachment style]], [[Vision]]
+[[Psychonautics]], [[Psychedelics]], [[Breathwork]], [[Entrepreneurship]], [[Product-market fit]], [[Partnerships]], [[Radical honesty]], [[Failure]], [[Cash flow]], [[Equity sharing]], [[Intergenerational trauma]], [[Anger]], [[Approval seeking]], [[Polyamory]], [[Jealousy]], [[Ego]], [[Conflict resolution]], [[Radical ownership]], [[Contempt]], [[Forgiveness]], [[Community]], [[Sleep]], [[Stimulants]], [[Awareness]], [[Attachment style]], [[Vision]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Excuses aanbieden]] *(7 afl.)*

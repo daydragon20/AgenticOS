@@ -22,4 +22,4 @@ afleveringen: 2
 - **Vier fasen van een creatief proces**: Zaad: probeer veel dingen uit en wacht tot er iets blijft hangen → Experiment: kijk wat het zaad wil worden, geef tijd → Vormgeven (crafting): snoei en vorm het zoals je het ziet → Afronden: pas dan een deadline stellen, als het ongeveer 90% klaar is en je weet wat het is; deel het zodra het goed is voor jou — [[0617 - How Do You Know When Your Art Is Actually Finished]] `38:20`
 
 ## Verwant
-[[Risk taking]], [[Mental health]], [[Parenting]], [[Accountability]], [[Childhood]], [[Career]], [[Attention to detail]], [[Relationship patterns]], [[Delegation]], [[Disruption]], [[Mission]], [[Autism spectrum]], [[Iteration]], [[Reality distortion field]], [[Leadership]]
+[[Mental health]], [[Risk taking]], [[Storytelling]], [[Cost reduction]], [[Hiring]], [[Relationship patterns]], [[Reputation]], [[Psychological safety]], [[Reality distortion field]], [[Work-life balance]], [[Mission]], [[Culture]], [[Loneliness]], [[First principles thinking]], [[Iteration]]

@@ -17,4 +17,4 @@ afleveringen: 1
 - **Marines-Leger-Politie strategie**: Marines: neem het strand: eerste product-market fit met een klein product → Leger: verover het land: bereik schaal-product-market fit en versla concurrentie → Politie: bestuur het land: verdedig en vergroot je positie tegen nieuwe, zware concurrenten → Leer bij elke fase het nieuwe spel; pivot groot als nieuw plan A slechter is dan het eerste — [[0417 - Reid Hoffman, LinkedIn Founder It’s Time To Quit Your Job When You Feel T]] `21:23`
 
 ## Verwant
-[[Compound interest]], [[Parenting]], [[Career]], [[Meaning]], [[Politics]], [[Critical mass]], [[Pitching]], [[Leadership]], [[Self-awareness]], [[Soft assets]], [[Contrarian bet]], [[Character]], [[Blitzscaling]], [[Tour of duty]], [[Pivot]]
+[[Resilience]], [[Marriage counseling]], [[Hiring]], [[Soft assets]], [[Pivot]], [[Default dead]], [[Work-life balance]], [[Relationships]], [[Culture]], [[Pitching]], [[Product-market fit]], [[Compound interest]], [[General purpose technology]], [[Career]], [[Entrepreneurship]]

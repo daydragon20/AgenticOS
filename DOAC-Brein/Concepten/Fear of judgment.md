@@ -16,4 +16,4 @@ afleveringen: 1
 - Als je je zorgen maakt over wat mensen denken, ben je volgens Will geen echte creatieveling; creëren is absorberen en uitwringen als een spons, en rommel hoort erbij net als mest voor een boer. — [[0268 - will.i.am Opens Up “I Would Have Had Children 10 Years Ago!!!” Guilt, Sha]] `18:42`
 
 ## Verwant
-[[Mental health stigma]], [[Parenting]], [[Shame and guilt]], [[Future thinking]], [[Mentorship]], [[Competition]], [[Generative AI]], [[Likeness rights]], [[Education inequality]], [[Fatherhood]], [[Data ownership]], [[ADHD]], [[Anxiety]], [[Artificial intelligence]], [[Creativity]]
+[[Future thinking]], [[Fatherhood]], [[Shame and guilt]], [[Relationships]], [[ADHD]], [[Creativity]], [[Competition]], [[Humility]], [[Entrepreneurship]], [[Artificial intelligence]], [[Data ownership]], [[Anxiety]], [[Parenting]], [[Mental health stigma]], [[Likeness rights]]

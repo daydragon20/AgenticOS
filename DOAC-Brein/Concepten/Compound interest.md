@@ -168,4 +168,4 @@ afleveringen: 32
 - **Automatisch beleggen in indexfondsen**: Zorg dat een deel van je inkomen nooit in je handen komt (matching, automatische afdracht) → Stop het maandelijks in goedkope indexfondsen → Begin vroeg met kleine bedragen: 25 per maand, later 100, 500, 1000 → Houd maximaal 30% apart voor eigen aandelenkeuzes → Laat de tijd het werk doen — [[0577 - Scott Galloway AI Wasn’t Built For You. The Rich Don’t Need You Anymore!]] `01:35:40`
 
 ## Verwant
-[[Index fund]], [[Artificial intelligence]], [[Resilience]], [[Diversification]], [[Happiness]], [[Leverage]], [[Risk]], [[Debt]], [[Entrepreneurship]], [[Self-awareness]], [[Leadership]], [[Delayed gratification]], [[Cryptocurrency]], [[Opportunity cost]], [[Parenting]]
+[[Index fund]], [[Artificial intelligence]], [[Diversification]], [[Resilience]], [[Happiness]], [[Leverage]], [[Risk]], [[Debt]], [[Entrepreneurship]], [[Self-awareness]], [[Leadership]], [[Delayed gratification]], [[Opportunity cost]], [[Cryptocurrency]], [[Motivation]]

@@ -14,4 +14,4 @@ afleveringen: 1
 - Als er een grote overgangsperiode is waarin mensen geen werk vinden, verwacht hij socialistische maatregelen: UBI, meer overheidsbanen, meer uitkeringen, die niet productief zijn en daardoor schade doen. ⚠️ — [[0611 - David Friedberg US Decline and Why Socialism Is Coming Next]] `1:29:21`
 
 ## Verwant
-[[Compound interest]], [[Labor to capital transition]], [[National debt]], [[Student loan]], [[Inflation]], [[Housing]], [[Socialism]], [[Government spending]], [[Term limits]], [[Private property]], [[Aging]], [[Inequality]], [[Artificial intelligence]], [[Job displacement]], [[Epigenetics]]
+[[Government spending]], [[Wealth tax]], [[Inflation]], [[Socialism]], [[Automation]], [[Retirement planning]], [[National debt]], [[Housing]], [[Compound interest]], [[Capital gains tax]], [[Epigenetic reprogramming]], [[Student loan]], [[Open source AI]], [[Yamanaka factors]], [[Artificial intelligence]]

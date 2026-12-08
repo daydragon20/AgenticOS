@@ -13,4 +13,4 @@ afleveringen: 1
 - Veel afhankelijkheid van technologie als opslag, zoals de telefoon als geheugen, heet volgens Kwik digitale dementie: delen van het brein worden niet meer geoefend. ⚠️ — [[0259 - The Brain Coach To The World's Top Leaders & Billionaires! 10 Steps To Ne]] `10:50`
 
 ## Verwant
-[[Zeigarnik effect]], [[Habit]], [[Dominant question]], [[Six thinking hats]], [[Omega-3]], [[Methods]], [[Stress]], [[Limiting beliefs]], [[Motivation]], [[Mnemonics]], [[Speed reading]], [[Air pollution]], [[Habit stacking]], [[Skill]], [[Reticular activating system]]
+[[Motivation]], [[Microbiome]], [[Multiple intelligences]], [[Limiting belief]], [[Cognitive types]], [[Deliberate practice]], [[Learning]], [[Breathwork]], [[Environment]], [[Feynman technique]], [[Mnemonics]], [[Lifelong learning]], [[Habit]], [[Mindset]], [[BDNF]]

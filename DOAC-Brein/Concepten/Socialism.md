@@ -26,4 +26,4 @@ afleveringen: 3
 - Voorspelling 2028: AOC wint de presidentsverkiezing, omdat mensen wanhopig zijn over rekeningen, zorg en kinderopvang en minder om vrijheid geven; dit is zijn meningsvoorspelling. ⚠️ — [[0611 - David Friedberg US Decline and Why Socialism Is Coming Next]] `1:54:40`
 
 ## Verwant
-[[Artificial intelligence]], [[Universal basic income]], [[Automation]], [[Wealth tax]], [[Parenting]], [[Consequences over feelings]], [[GDP per capita]], [[Chaos and order]], [[Capital flight]], [[Net zero]], [[Leadership]], [[Nuclear proliferation]], [[Sphere of influence]], [[Welfare state]], [[Rules-based order]]
+[[Artificial intelligence]], [[Automation]], [[Universal basic income]], [[Wealth tax]], [[Immigration]], [[Net zero]], [[Elite overproduction]], [[GDP per capita]], [[Capital flight]], [[Nuclear deterrence]], [[Nuclear proliferation]], [[Tax base]], [[Accelerationism]], [[Multipolar world]], [[Rules-based order]]

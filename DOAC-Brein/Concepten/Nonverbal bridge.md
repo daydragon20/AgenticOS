@@ -15,4 +15,4 @@ afleveringen: 1
 - **Vijf warmtecues**: Triple nod, langzaam. → Hoofd lichtjes kantelen. → Authentieke glimlach tot in de ogen. → Leun korte tijd naar voren op belangrijke punten. → Non-verbale bruggen (reiken, lichte aanraking, iets aanbieden). — [[0414 - The Body Language Expert Stop Using This, It’s Making People Dislike You,]] `1:16:24`
 
 ## Verwant
-[[Conversation]], [[First impression]], [[Attraction]], [[Affect labeling]], [[Warmth and competence]], [[Ambiversion]], [[Self-narrative]], [[Career]], [[Stress]], [[Habit]], [[Introversion]], [[Lie detection]], [[Public speaking]], [[Levels of intimacy]], [[Loneliness]]
+[[Fight or flight]], [[Emotional contagion]], [[Microexpression]], [[Body language]], [[Personal branding]], [[Social strengths]], [[Hand gestures]], [[Intuition]], [[Habit]], [[Mindset]], [[Ambivalent relationship]], [[Loneliness]], [[Cue cycle]], [[Dating]], [[Proxemics]]

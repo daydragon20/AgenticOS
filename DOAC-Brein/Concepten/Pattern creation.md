@@ -13,4 +13,4 @@ afleveringen: 1
 - De drie belangrijkste vaardigheden zijn die waarmee je snel leert: patroonherkenning, patroongebruik en patroon scheppen. — [[0546 - Tony Robbins No One Is Ready For What's Coming! Why The Next Decade Will]] `28:50`
 
 ## Verwant
-[[Compound interest]], [[Asymmetric risk-reward]], [[Hunger]], [[Meaning]], [[Ray Dalio]], [[Habituation]], [[Discipline]], [[Mission]], [[Significance]], [[Diversification]], [[Reskilling]], [[Fulfillment]], [[Strategy story state]], [[Leadership]], [[Journaling]]
+[[Hunger]], [[Microlearning]], [[Resilience]], [[Seasons of life]], [[Private equity]], [[Ray Dalio]], [[Hiring]], [[Learning]], [[Cold exposure]], [[Commitment]], [[Six human needs]], [[Significance]], [[Mission]], [[Creativity]], [[Strategy story state]]

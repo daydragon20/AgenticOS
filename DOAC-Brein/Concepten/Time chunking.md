@@ -19,4 +19,4 @@ afleveringen: 2
 - **Tijd in blokken (bij angst)**: Bepaal hoe lang de situatie maximaal duurt. → Deel een lang blok op in kleine stukken (zoals 4 x 30 minuten bij een examen van twee uur). → Denk aan wat je na afloop gaat doen. — [[0174 - James Smith Become Confident In 100 Minutes]] `46:21`
 
 ## Verwant
-[[Imposter syndrome]], [[Anxiety]], [[Procrastination]], [[Relationship]], [[Mentoring]], [[Burnout]], [[Fame]], [[Nature]], [[Safety net]], [[Social media]], [[Therapy]], [[Catastrophizing]], [[People pleasing]], [[Perfectionism]], [[Self-doubt]]
+[[Relationships]], [[Procrastination]], [[Imposter syndrome]], [[Anxiety]], [[Nature]], [[Catastrophizing]], [[Self-doubt]], [[Creativity]], [[Burnout recovery]], [[Routine]], [[Fame]], [[Burnout]], [[Social media]], [[Perfectionism]], [[People pleasing]]

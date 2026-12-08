@@ -13,4 +13,4 @@ afleveringen: 1
 - Huff vindt dat het nieuwe atheïsme beter werkte in boeken dan in de praktijk: als je jezelf ziet als tijd plus materie plus toeval, geeft dat weinig antwoord op identiteit en betekenis. — [[0561 - Christianity Expert The Historical Case for Jesus]] `04:11`
 
 ## Verwant
-[[Prayer]], [[Repentance]], [[Historical reliability of the Bible]], [[Biblical manuscripts]], [[Loneliness]], [[Expressive individualism]], [[Mythological drift]], [[Simulation theory]], [[Problem of evil]], [[Grace]], [[Faith]], [[Evolution]], [[Artificial intelligence]], [[Identity]], [[Hell]]
+[[Moral objectivism]], [[Repentance]], [[Community]], [[Evolution]], [[Loneliness]], [[Problem of evil]], [[Identity]], [[Grace]], [[Meaning and purpose]], [[Hell]], [[Intelligent design]], [[Artificial intelligence]], [[Prayer]], [[Gratitude]], [[Resurrection]]

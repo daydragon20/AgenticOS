@@ -9,4 +9,4 @@ Britse onderzoeksjournalist en presentator van de Netflix-serie Inside the World
 - [[0194 - The Man Wrongfully Convicted Of A Murder He Didn’t Commit Raphael Rowe]] — Rowe groeide op in een arme wijk in Zuidoost-Londen met een gewelddadige vader, belandde in kleine criminaliteit en werd op 20 jaar ten onrechte veroordeeld voor moord en gewapende overvallen (de M25-zaak)
 
 ## Belangrijkste concepten
-[[Wrongful conviction]], [[Hope]], [[Resilience]], [[Agency]], [[Peer pressure]], [[Childhood trauma]], [[Role models]], [[Forgiveness]], [[Miscarriage of justice]], [[Racism]], [[Media]], [[Education]], [[Rehabilitation]], [[Prison reform]], [[Fatherhood]]
+[[Wrongful conviction]], [[Hope]], [[Resilience]], [[Agency]], [[Peer pressure]], [[Childhood trauma]], [[Role model]], [[Forgiveness]], [[Miscarriage of justice]], [[Racism]], [[Media]], [[Education]], [[Rehabilitation]], [[Prison reform]], [[Fatherhood]]

@@ -45,4 +45,4 @@ afleveringen: 4
 - Dankbaarheid is het inzicht dat vroegere verwachtingen nu worden gehaald; zoom uit (antibiotica) om dat te voelen; zonder dat word je niet tevreden. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `1:58:03`
 
 ## Verwant
-[[Parenting]], [[Independence]], [[Trust]], [[Self-awareness]], [[Social media]], [[Ego]], [[Purpose]], [[Happiness]], [[Compound interest]], [[Status]], [[Social comparison]], [[Savings]], [[Index fund]], [[Money]], [[Stereotyping]]
+[[Parenting]], [[Self-awareness]], [[Social media]], [[Trust]], [[Ego]], [[Independence]], [[Happiness]], [[Purpose]], [[Social comparison]], [[Compound interest]], [[Savings]], [[Index fund]], [[Status]], [[Online harassment]], [[Love languages]]

@@ -1,12 +1,13 @@
 ---
 type: concept
-afleveringen: 10
+afleveringen: 11
 ---
 # Criticism
 
-*Komt voor in 10 aflevering(en).*
+*Komt voor in 11 aflevering(en).*
 
 ## Hoe gasten het zien
+- Je houdt je aan de 5% die je niet leuk vindt vast terwijl de liefde van de rest niet blijft hangen. — [[0128 - Diplo College Dropout To World's Most Iconic DJ]]
 - Neem geen advies van mensen die het vanuit hun comfortzone geven; weeg kritiek op wie het zelf gedaan heeft. — [[0136 - Lilly Singh My Deepest Insecurities Led To My Greatest Achievements]]
 - Online haat en onjuiste artikelen raakten hem, maar hij houdt het kort door perspectief. — [[0207 - Gary Vee’s Emotional Confession About His Success & Family!]]
 - Kritiek raakt spelers altijd, zeker van pundits; veel spelers maskeren dat. Lingard leest niets online. — [[0214 - Jesse Lingard Reveals The Dark Reality Of Being A World Class Football Pl]]
@@ -16,6 +17,7 @@ afleveringen: 10
 - Kritiek doet hem niet pijn en verandert zijn gedrag niet, maar hij gebruikt het om te zien wat nog te verbeteren is. — [[0583 - Bruno Fernandes Roy Keane Twisted My Words. They Offered Me £200M, I Said]]
 
 ## Advies
+- **Luister alleen naar de mening van mensen die je vertrouwt, niet van critici.** — Critici en haters geven een rush maar bepalen je waarde niet. — [[0128 - Diplo College Dropout To World's Most Iconic DJ]] `39:05`
 - **Neem geen advies aan van mensen die het zelf nooit gedaan hebben.** — Wie vanuit zijn comfortzone adviseert, weet niet waar hij het over heeft. — [[0136 - Lilly Singh My Deepest Insecurities Led To My Greatest Achievements]] `45:04`
 - **Zet kritiek in perspectief met een denkoefening.** — Het maakt de kritiek klein; daarom houdt hij het niet langer dan een dag vol. — [[0207 - Gary Vee’s Emotional Confession About His Success & Family!]] `26:22`
 - **Lees geen online kritiek over jezelf.** — Het is volgens Lingard het slechtste wat je kunt doen: je zoekt in een riool zonder winst. — [[0214 - Jesse Lingard Reveals The Dark Reality Of Being A World Class Football Pl]] `45:40`
@@ -26,6 +28,7 @@ afleveringen: 10
 
 ## Inzichten
 - Externe kritiek is voor Jake moeilijker te dragen dan eigen falen, omdat hij oprecht wil dat mensen er beter van worden; dat hij zich om één negatieve reactie bekommert, hangt volgens Steven samen met dat hij een goed mens is. — [[0060 - Lessons From 50 Of The Worlds Greatest Minds with Jake Humphrey]] `17:04`
+- Beroemd zijn betekent dat je de 5% die je niet mag meer voelt dan de liefde; wat telt is de mening van je team en familie, niet van mensen die je niet kennen. — [[0128 - Diplo College Dropout To World's Most Iconic DJ]] `38:35`
 - Als enige in een groep word je verwacht iedereen te vertegenwoordigen, wat onrealistisch is; je kunt alleen je eigen ervaring delen. — [[0136 - Lilly Singh My Deepest Insecurities Led To My Greatest Achievements]] `44:01`
 - Neem geen advies van mensen die kritiek geven vanuit hun comfortzone zonder het zelf gedaan te hebben; weeg kritiek van ervaren mensen wel. — [[0136 - Lilly Singh My Deepest Insecurities Led To My Greatest Achievements]] `45:04`
 - Een nieuw stem krijgt weinig kans: als je niet meteen indruk maakt, geven mensen je op, terwijl elke show jaren nodig heeft om zijn stem te vinden. — [[0136 - Lilly Singh My Deepest Insecurities Led To My Greatest Achievements]] `50:13`
@@ -54,4 +57,4 @@ afleveringen: 10
 - **Perspectiefoefening bij kritiek**: Merk dat een negatief verhaal of kritiek in je hoofd blijft hangen. → Stel je voor dat alle acht miljard mensen publiek zeggen dat je waardeloos bent. → Vergelijk dat met je ouders verliezen bij een ongeluk. → Concludeer dat het kleiner is en laat het los; doe dit voor het slapengaan en direct na het wakker worden. — [[0207 - Gary Vee’s Emotional Confession About His Success & Family!]] `26:22`
 
 ## Verwant
-[[Resilience]], [[Social media]], [[Parenting]], [[Leadership]], [[Anxiety]], [[Happiness]], [[Communication]], [[Entrepreneurship]], [[Motivation]], [[Self-awareness]], [[Authenticity]], [[Focus]], [[Regret]], [[Self-esteem]], [[Positivity]]
+[[Resilience]], [[Social media]], [[Parenting]], [[Entrepreneurship]], [[Anxiety]], [[Happiness]], [[Communication]], [[Leadership]], [[Motivation]], [[Regret]], [[Relationships]], [[Self-awareness]], [[Authenticity]], [[Focus]], [[Work-life balance]]

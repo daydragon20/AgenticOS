@@ -18,4 +18,4 @@ afleveringen: 3
 - Overheidsvangnetten zoals Social Security kunnen niet alles betalen: rond 2033 volgt een verwachte korting van circa 20% volgens overheidsdata; je moet zelf voor je toekomst zorgen. — [[0550 - Early Retirement Expert A House Vs Stocks, Here's The Truth!]] `1:35:24`
 
 ## Verwant
-[[Compound interest]], [[Index fund]], [[Mortgage]], [[Inflation]], [[Delayed gratification]], [[Debt]], [[Cash flow]], [[Leverage]], [[Limiting belief]], [[Financial fitness]], [[Financial education]], [[Stereotype threat]], [[Cash-on-cash return]], [[Speculative assets]], [[75-15-10 rule]]
+[[Mortgage]], [[Compound interest]], [[Index fund]], [[Inflation]], [[Debt]], [[Delayed gratification]], [[Cash flow]], [[Leverage]], [[Limiting belief]], [[Internal locus of control]], [[Mindset]], [[Dopamine]], [[Opportunity cost]], [[Taxes]], [[Credit-based economy]]

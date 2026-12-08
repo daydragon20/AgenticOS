@@ -45,4 +45,4 @@ afleveringen: 8
 - Merk en distributie zijn nog steeds ondergewaardeerd: een publiek dat je bezit en dat je verzoeken opvolgt. — [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]] `02:06:26`
 
 ## Verwant
-[[Resilience]], [[Leadership]], [[Work-life balance]], [[Marketing]], [[Entrepreneurship]], [[Hiring]], [[Authenticity]], [[Failure]], [[Parenting]], [[Purpose]], [[Active listening]], [[Artificial intelligence]], [[Risk taking]], [[Product-market fit]], [[Fundraising]]
+[[Resilience]], [[Leadership]], [[Hiring]], [[Marketing]], [[Work-life balance]], [[Entrepreneurship]], [[Authenticity]], [[Failure]], [[Parenting]], [[Purpose]], [[Active listening]], [[Artificial intelligence]], [[Angel investing]], [[Relationships]], [[First principles thinking]]

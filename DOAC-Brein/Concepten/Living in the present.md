@@ -18,4 +18,4 @@ afleveringen: 1
 - Een goed leven is nu doen wat vreugde geeft zolang je energie en leeftijd er voor hebt; kinderen en partner zijn tijdelijke vensters. — [[0506 - Former CIA Spies The CIA Tried To Ban This Story! We're Leaving The US by]] `2:06:08`
 
 ## Verwant
-[[Risk assessment]], [[Compartmentalization]], [[Need to know]], [[Double agent]], [[Head trash]], [[Trust]], [[Stress management]], [[Nationalism]], [[Ownership]], [[Rationalization]], [[Elicitation]], [[Espionage]], [[Counterintelligence]], [[Hiring]], [[Geopolitics]]
+[[Counterintelligence]], [[Compartmentalization]], [[Risk assessment]], [[Hiring]], [[Cell model]], [[Geopolitics]], [[Counter-elicitation]], [[Double agent]], [[Nationalism]], [[Surveillance detection]], [[Political polarization]], [[Head trash]], [[Need to know]], [[Gridlock]], [[Espionage]]

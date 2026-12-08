@@ -34,4 +34,4 @@ afleveringen: 5
 - Hij zegt boos te zijn op de politieke leiders en het systeem dat mensen aanmoedigt regels te breken, niet op de migranten zelf; hij zegt dat een beetje 'spice' goed is, maar te veel verandert de dynamiek. ⚠️ — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `29:52`
 
 ## Verwant
-[[Parenting]], [[Leadership]], [[Artificial intelligence]], [[Authenticity]], [[Social media]], [[GDP per capita]], [[Universal basic income]], [[Automation]], [[Geopolitics]], [[Discipline]], [[Presence]], [[Representation]], [[Self-criticism]], [[Bullying]], [[Work-life balance]]
+[[Parenting]], [[Artificial intelligence]], [[Leadership]], [[Social media]], [[Authenticity]], [[GDP per capita]], [[Automation]], [[Universal basic income]], [[Geopolitics]], [[Regret]], [[Co-founder relationship]], [[Presence]], [[Work-life balance]], [[Community]], [[Self-criticism]]

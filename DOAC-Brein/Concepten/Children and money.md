@@ -24,4 +24,4 @@ afleveringen: 1
 - **Kind leren over geld per leeftijd**: Rond 3 jaar: laat ze de betaalknop indrukken en vier het → 8-10 jaar: geef 100 dollar voor boodschappen en laat ze fouten maken → Daarna: laat ze een etentje of vakantie plannen → 16 jaar: laat ze een gezinsvakantie plannen en bij de aankoop van een auto helpen → Vertel wat je zelf geleerd hebt — [[0394 - Ramit Sethi Never Split The Bill, It's A Red Flag & Renting Isn't Wasting]] `01:26:15`
 
 ## Verwant
-[[Compound interest]], [[Investing]], [[Generosity]], [[Automatic investing]], [[Housing]], [[Diversification]], [[Identity spending]], [[Financial independence]], [[Gender roles]], [[Prenup]], [[Fixed costs]], [[Marriage]], [[Index fund]], [[Relationships]], [[Target date fund]]
+[[Marriage]], [[Mortgage]], [[Investing]], [[Debt]], [[Relationships]], [[Budgeting]], [[Gender roles]], [[Opportunity cost]], [[Automatic investing]], [[Housing]], [[Compound interest]], [[Conscious spending plan]], [[Money psychology]], [[Identity spending]], [[Generosity]]

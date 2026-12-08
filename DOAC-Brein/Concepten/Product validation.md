@@ -16,4 +16,4 @@ afleveringen: 1
 - **Advies voor oprichters die risicokapitaal willen ophalen**: Kom zo ver als kan zonder geld op te halen. → Valideer met het lelijkste, snelste product en zet het voor klanten. → Praat met elke potentiële klant. → Bootstrap zo lang mogelijk. → Haal pas dan geld op tegen een marktconforme waardering. — [[0239 - NastyGal Founder I Was A Stripper! A Shoplifter! Then Built A $400m Busin]] `1:20:47`
 
 ## Verwant
-[[Leadership]], [[Valuation]], [[Imposter syndrome]], [[Self-criticism]], [[Reverse engineering]], [[Imposter advantage]], [[Product-market fit]], [[Failure]], [[Magical thinking]], [[Brand]], [[Venture capital]], [[Pre-existing condition]], [[ADHD]], [[Authority]], [[Resilience]]
+[[Angel investing]], [[Hoffman process]], [[Resilience]], [[Bootstrapping]], [[Hiring]], [[Intuition]], [[Marketing]], [[ADHD]], [[First principles thinking]], [[Self-criticism]], [[Product-market fit]], [[Reverse engineering]], [[Imposter syndrome]], [[Magical thinking]], [[Imposter advantage]]

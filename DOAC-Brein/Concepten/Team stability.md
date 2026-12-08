@@ -20,4 +20,4 @@ afleveringen: 1
 - **Een nieuw team in korte tijd organiseren**: Zorg eerst voor stabiliteit en een duidelijke organisatie → Geef een paar concrete ideeën per moment (waar pressen, hoe verdedigen) → Vraag om hard werken en laat zien dat je iets wilt veranderen → Bespreek na afloop hoe het werkte → Bouw stap voor stap een eigen stijl en haal nieuwe spelers met karakter — [[0521 - Jürgen Klopp Would You Go Back To Manage LFC... The Real Reason I Fell In]] `1:08:15`
 
 ## Verwant
-[[Intensity]], [[Discipline]], [[Leadership]], [[Respect]], [[Succession]], [[Burnout]], [[Confidence]], [[Team culture]], [[Individualized management]], [[Failure]], [[Authenticity]], [[Faith]], [[Fatherhood]], [[Social media]], [[Resilience]]
+[[Resilience]], [[Fatherhood]], [[Preparation]], [[Intensity]], [[Team culture]], [[Confidence]], [[Succession]], [[Burnout]], [[Individualized management]], [[Social media]], [[Faith]], [[Communication]], [[Leadership]], [[Failure]], [[Authenticity]]

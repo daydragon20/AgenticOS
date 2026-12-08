@@ -39,4 +39,4 @@ afleveringen: 7
 - De stichting vult jaarlijks ± 1.300 rugzakken met alle schoolspullen en houdt alles zo goedkoop mogelijk, zonder betaalde krachten, door in bulk te kopen en zelf in te pakken. — [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]] `1:30:42`
 
 ## Verwant
-[[Leadership]], [[Relationships]], [[Entrepreneurship]], [[Resilience]], [[Anxiety]], [[Depression]], [[Gratitude]], [[Delegation]], [[Work-life balance]], [[Purpose]], [[Meditation]], [[Authenticity]], [[Social media]], [[Happiness]], [[Company culture]]
+[[Leadership]], [[Relationships]], [[Entrepreneurship]], [[Resilience]], [[Anxiety]], [[Gratitude]], [[Depression]], [[Work-life balance]], [[Delegation]], [[Purpose]], [[Meditation]], [[Social media]], [[Happiness]], [[Company culture]], [[Authenticity]]

@@ -15,4 +15,4 @@ afleveringen: 1
 - Rijke families houden hun vermogen vaak niet vast: volgens Priestley zouden er 16.000 extra miljardairs zijn als de rijkste families van 1900 hun geld hadden behouden; wealth succession is moeilijk. Stevenson: twee wereldoorlogen en de Holocaust herverdeelden vermogen in de 20e eeuw en dat wil niemand opnieuw. ⚠️ — [[0453 - EMERGENCY DEBATE They Lied About The Economy Recovering! Is A Financial A]] `2:08:32`
 
 ## Verwant
-[[Inflation]], [[Capital flight]], [[Monetary policy]], [[Technology disruption]], [[Education system]], [[Baby boomers]], [[Personal brand]], [[Profit shifting]], [[Social mobility]], [[Remote work]], [[Economic freedom]], [[Monopoly]], [[Meritocracy]], [[Wealth inequality]], [[Government spending]]
+[[Government spending]], [[Voting]], [[Wealth tax]], [[Austerity]], [[Monetary policy]], [[Economic freedom]], [[Inflation]], [[Capital flight]], [[Education system]], [[Wealth inequality]], [[Personal agency]], [[Wealth creation]], [[Middle class]], [[Entrepreneurship]], [[Mental health]]

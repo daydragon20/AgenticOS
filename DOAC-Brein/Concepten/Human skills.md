@@ -24,4 +24,4 @@ afleveringen: 2
 - Investeer in de relatie (reis) en niet in het transactioneel oplossen van het probleem (bestemming); wie de vaardigheid leert, komt er geloofwaardig uit. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `52:22`
 
 ## Verwant
-[[Leadership]], [[Infinite game]], [[Accountability]], [[Holding space]], [[Quiet quitting]], [[Jealousy]], [[Career]], [[Listening]], [[Gender differences in leadership]], [[Honesty]], [[Vulnerability]], [[Remote work]], [[Service]], [[Feedback]], [[Maslow's hierarchy of needs]]
+[[Infinite game]], [[Leadership]], [[Individualism]], [[Expectation management]], [[Resilience]], [[Fear]], [[Listening]], [[Holding space]], [[Career]], [[Maslow's hierarchy of needs]], [[Honesty]], [[Work culture]], [[Feedback]], [[Gender differences in leadership]], [[Monogamy]]

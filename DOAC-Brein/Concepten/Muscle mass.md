@@ -117,4 +117,4 @@ afleveringen: 15
 - **GLP-1-medicijn als hulpmiddel**: Gebruik de laagste effectieve dosis → Pas macronutriënten toe: koolhydraten beperken, eiwit en vet prioriteit → Til gewichten → Verlaag de dosis en stop ten slotte — [[0544 - Top Insulin Expert Insulin Is More Dangerous Than Sugar! This Will Strip]] `2:33:37`
 
 ## Verwant
-[[Insulin resistance]], [[Intermittent fasting]], [[Protein]], [[Sleep]], [[Vitamin D]], [[Inflammation]], [[Sarcopenia]], [[Resistance training]], [[Fiber]], [[Menopause]], [[Estrogen]], [[Autophagy]], [[Strength training]], [[VO2 max]], [[Dopamine]]
+[[Insulin resistance]], [[Intermittent fasting]], [[Protein]], [[Sleep]], [[Vitamin D]], [[Inflammation]], [[Sarcopenia]], [[Fiber]], [[Resistance training]], [[Estrogen]], [[Autophagy]], [[Menopause]], [[Strength training]], [[VO2 max]], [[Dopamine]]

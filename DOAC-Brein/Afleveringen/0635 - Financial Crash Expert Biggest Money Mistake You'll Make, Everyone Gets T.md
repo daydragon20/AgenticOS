@@ -22,7 +22,7 @@ concepten:
   - "[[AI capex]]"
   - "[[Data center]]"
   - "[[Index fund]]"
-  - "[[Dollar-cost averaging]]"
+  - "[[Dollar cost averaging]]"
   - "[[Cryptocurrency]]"
   - "[[Gold]]"
   - "[[US Treasury]]"
@@ -78,7 +78,7 @@ Eisman stelt dat de markt en de Amerikaanse economie extreem afhankelijk zijn ge
 - Na het verlies van Max werd hij woedend en zocht hij mensen om te haten; dat is volgens hem een reden voor zijn rol in de financiële crisis. `01:26:08` — [[Grief]]
 
 ## Concreet advies
-- **Koop een S&P 500-indexfonds en koop met regelmaat bij.** — De VS is op lange termijn de dynamischste economie; een horizon van 40-50 jaar levert een mooi vermogen op. **Hoe:** Beleg elke één, twee of drie maanden het bedrag dat je kunt missen, koop door, kijk er niet naar, verkoop niet, trade niet, doe geen opties en probeer de markt niet te timen. *(voor: gewone beleggers met een baan en weinig tijd)* `59:19` — [[Index fund]], [[Dollar-cost averaging]]
+- **Koop een S&P 500-indexfonds en koop met regelmaat bij.** — De VS is op lange termijn de dynamischste economie; een horizon van 40-50 jaar levert een mooi vermogen op. **Hoe:** Beleg elke één, twee of drie maanden het bedrag dat je kunt missen, koop door, kijk er niet naar, verkoop niet, trade niet, doe geen opties en probeer de markt niet te timen. *(voor: gewone beleggers met een baan en weinig tijd)* `59:19` — [[Index fund]], [[Dollar cost averaging]]
 - **Overweeg half S&P 500 en half Nasdaq 100 als je meer volatiliteit aankunt.** — Nasdaq 100 groeit sneller maar is volatieler. **Hoe:** Verdeel 50/50. *(voor: mensen die volatiliteit kunnen verdragen)* `01:12:41` — [[Index fund]]
 - **Beleg niet in crypto.** — De hedge-thesis klopt niet: het beweegt gelijk met risicovolle aandelen. **Hoe:** Vermijd het als hedge. `01:00:21` — [[Cryptocurrency]]
 - **Wees voorzichtig met een huis kopen.** — Kosten zijn sterk gestegen en prijzen kunnen dalen. **Hoe:** Zorg dat je alle kosten kunt dragen en ga ervan uit dat je bij verkoop hoogstens je geld terugkrijgt; overweeg huren en het verschil beleggen. *(voor: vooral jonge kopers)* `01:10:08` — [[Real estate]]
@@ -96,7 +96,7 @@ Eisman stelt dat de markt en de Amerikaanse economie extreem afhankelijk zijn ge
 4. Verkoop niet en probeer niet te timen
 5. Doe geen opties en trade niet
 6. Kijk er niet naar
-[[Index fund]], [[Dollar-cost averaging]]
+[[Index fund]], [[Dollar cost averaging]]
 ### Credit default swap als verzekering `10:16`
 1. Kies een obligatie (bijv. GE-bonds)
 2. Vraag bij een bank de prijs voor verzekering tegen faillissement, bijv. 0,5% per jaar
@@ -176,7 +176,7 @@ Eisman stelt dat de markt en de Amerikaanse economie extreem afhankelijk zijn ge
 - The Big Short - Michael Lewis
 
 ## Concepten
-[[Incentives]], [[Subprime mortgage]], [[Securitization]], [[Credit default swap]], [[Short selling]], [[Asset bubble]], [[Economic moat]], [[Concentration risk]], [[Artificial intelligence]], [[Token maxing]], [[AI capex]], [[Data center]], [[Index fund]], [[Dollar-cost averaging]], [[Cryptocurrency]], [[Gold]], [[US Treasury]], [[Real estate]], [[Management integrity]], [[Aptitude]], [[Duopoly]], [[Grief]]
+[[Incentives]], [[Subprime mortgage]], [[Securitization]], [[Credit default swap]], [[Short selling]], [[Asset bubble]], [[Economic moat]], [[Concentration risk]], [[Artificial intelligence]], [[Token maxing]], [[AI capex]], [[Data center]], [[Index fund]], [[Dollar cost averaging]], [[Cryptocurrency]], [[Gold]], [[US Treasury]], [[Real estate]], [[Management integrity]], [[Aptitude]], [[Duopoly]], [[Grief]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Crypto vermijden of klein houden]] *(7 afl.)*

@@ -18,4 +18,4 @@ afleveringen: 1
 - Wittgenstein: de grenzen van mijn taal zijn de grenzen van mijn wereld. Een idee is vaag als een geur totdat je het in woorden, tekst of tekening vormt; een rijkere woordenschat laat je het preciezer uitdrukken en gaten ontdekken. — [[0237 - Chris Williamson The Shocking New Research On Why Men And Women Are No Lo]] `40:51`
 
 ## Verwant
-[[Fertility window]], [[Fear of failure]], [[Status]], [[Discipline]], [[Young male syndrome]], [[Embodiment]], [[Motivation]], [[Social skills]], [[Loneliness]], [[Imposter syndrome]], [[Relationships]], [[Authenticity]], [[Morning routine]], [[Gender differences]], [[Tall girl problem]]
+[[Motivation]], [[Tall girl problem]], [[Fertility window]], [[Anxiety cost]], [[Pornography]], [[Regret]], [[Embodiment]], [[Mating market]], [[Relationships]], [[Loneliness]], [[Fear of failure]], [[Opportunity cost]], [[Young male syndrome]], [[Social skills]], [[Hypergamy]]

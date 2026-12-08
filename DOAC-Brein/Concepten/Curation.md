@@ -25,4 +25,4 @@ afleveringen: 2
 - **Plaatverzamelaar-hack**: Zoek platen in plaatsen waar ze goedkoop zijn (India, flea markets, Philadelphia, New Jersey). → Herken waardevolle platen via kennis van catalogus (soundtracks met breakbeats). → Verkoop aan verzamelaars of in Londen, bijvoorbeeld Poland Street, of via eBay. — [[0128 - Diplo College Dropout To World's Most Iconic DJ]] `11:21`
 
 ## Verwant
-[[Imposter syndrome]], [[Work-life balance]], [[Gratitude]], [[Patience]], [[Leadership]], [[Persistence]], [[Mortality awareness]], [[Good life business]], [[Purpose]], [[Service]], [[Dyslexia]], [[Female founders]], [[Authenticity]], [[Brand heart]], [[Venture capital]]
+[[Work-life balance]], [[Creativity]], [[Imposter syndrome]], [[Gratitude]], [[Good life business]], [[Hiring]], [[Marketplace]], [[Finite vs infinite game]], [[Founder burnout]], [[Identity]], [[Patience]], [[Entrepreneurship]], [[Brand heart]], [[Social support]], [[Mortality awareness]]

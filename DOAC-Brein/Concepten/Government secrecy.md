@@ -26,4 +26,4 @@ afleveringen: 1
 - Farah verwachtte bij het maken van de film dat mensen zouden zeggen dat het dekmantel was voor geheime Amerikaanse projecten; hij probeerde dat uit mensen te halen, maar niemand zei dat. Het onderwerp is volgens hem het meest tweepartijdige in Washington. ⚠️ — [[0580 - UFO Roundtable CIA Physicist Proves Aliens Exist]] `1:23:24`
 
 ## Verwant
-[[Imagination failure]], [[Non-human intelligence]], [[Legacy program]], [[Reverse engineering]], [[Transmedium travel]], [[Disclosure]], [[Quantum entanglement]], [[Fermi paradox]], [[Stargate project]], [[Remote viewing]], [[Eyewitness testimony]], [[Whistleblower]], [[Warp drive]], [[General relativity]], [[UAP]]
+[[Warp drive]], [[Stigma]], [[Disclosure]], [[Stargate project]], [[Spirituality]], [[Non-human intelligence]], [[Reverse engineering]], [[Eyewitness testimony]], [[UAP]], [[Imagination failure]], [[Consciousness]], [[Legacy program]], [[Fermi paradox]], [[Quantum entanglement]], [[Remote viewing]]

@@ -13,4 +13,4 @@ afleveringen: 1
 - Rigide genderstereotypen onthouden mannen aanraking, dankbaarheid en kwetsbaarheid, wat bijdraagt aan eenzaamheid, kortere levensduur en hogere suïciderisico's. — [[0219 - The Happy Life Scientist How To FINALLY Beat Stress, Worry & Uncertainty!]] `1:25:26`
 
 ## Verwant
-[[Loving-kindness meditation]], [[Meaning]], [[Touch]], [[Loneliness]], [[Social connection]], [[Inflammation]], [[Gossip]], [[Social class]], [[Breathing]], [[Oxytocin]], [[Vagus nerve]], [[Compassion]], [[Allo-parenting]], [[Nature]], [[Evolution]]
+[[Allo-parenting]], [[Nature]], [[Vagus nerve]], [[Altruism]], [[Breathing]], [[Evolution]], [[Loneliness]], [[Creativity]], [[Social connection]], [[Oxytocin]], [[Touch]], [[Inflammation]], [[Gratitude]], [[Monogamy]], [[Loving-kindness meditation]]

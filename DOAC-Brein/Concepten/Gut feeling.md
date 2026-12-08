@@ -20,4 +20,4 @@ afleveringen: 2
 - De meeste mensen in Maté's zaal (2.100) hebben een sterk gut feeling genegeerd en spijt gehad; dat is een teken van wonden uit de kindertijd, want baby's zijn niet losgekoppeld van hun gut feelings. — [[0289 - Doctor Gabor Mate I Regret My Interview With Prince Harry! The Shocking L]] `23:22`
 
 ## Verwant
-[[Relationships]], [[Team vs individual]], [[Career]], [[Discipline]], [[Leadership]], [[Effort]], [[Praise]], [[Succession]], [[Spending money]], [[Work-life balance]], [[Due diligence]], [[Team culture]], [[Reputation]], [[Decision making]], [[Delivering bad news]]
+[[Relationships]], [[Resilience]], [[Team vs individual]], [[Winning habit]], [[Hiring]], [[Praise]], [[Owner interference]], [[Work-life balance]], [[Planning]], [[Team culture]], [[Succession]], [[Career]], [[Spending money]], [[Decision making]], [[Effort]]

@@ -17,4 +17,4 @@ afleveringen: 1
 - Zinnen in groot, vet lettertype of in rood worden eerder geloofd en geven meer kliks; alles wat makkelijker te verwerken is lijkt waarder. ⚠️ — [[0299 - No.1 Neuroscientist NEW Research Explains Why Life, Work & Your Sex Life]] `53:04`
 
 ## Verwant
-[[Meaning]], [[Hedonic treadmill]], [[Habituation]], [[Explore-exploit]], [[Novelty]], [[Commitment device]], [[Comfort zone]], [[Relationships]], [[Autonomy]], [[Risk habituation]], [[Anticipation]], [[Social media]], [[Dishabituation]], [[Expectation]], [[Dopamine]]
+[[Commitment device]], [[Progress]], [[Learning]], [[Relationships]], [[Novelty]], [[Dopamine]], [[Creativity]], [[Anticipation]], [[Midlife crisis]], [[Present bias]], [[Attention]], [[Risk habituation]], [[Social media]], [[Explore-exploit]], [[Dishabituation]]

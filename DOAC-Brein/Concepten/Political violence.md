@@ -20,4 +20,4 @@ afleveringen: 3
 - Wildvuur-analogie: de hoeveelheid brandbaar materiaal (mensen die geweld steunen) is voorspelbaar, de vonk niet; Pape ziet meer dan 40 miljoen Amerikanen die geweld steunen voor Trump en meer dan 60 miljoen die geweld steunen tegen Trump. ⚠️ — [[0630 - Iran War Expert If This Escalation Continues, 2027 Will Be Devastating!]] `54:17`
 
 ## Verwant
-[[Air power]], [[Escalation trap]], [[Suicide terrorism]], [[Strait of Hormuz]], [[Checks and balances]], [[Decision making]], [[Nuclear proliferation]], [[Intelligence]], [[Horizontal escalation]], [[Escalation of commitment]], [[Enriched uranium]], [[Sunk cost]], [[Regime change]], [[Adaptive systems]], [[Hegemonic transition]]
+[[Air power]], [[Escalation trap]], [[Strait of Hormuz]], [[Suicide terrorism]], [[Checks and balances]], [[Decision making]], [[Escalation of commitment]], [[War of choice]], [[Hegemonic transition]], [[Regime change]], [[Nuclear proliferation]], [[Intelligence]], [[Nuclear deal]], [[Legacy]], [[Sunk cost]]

@@ -19,4 +19,4 @@ afleveringen: 2
 - Het bloed kan nu Alzheimer-kenmerken oppikken (p-tau 217 en amyloid beta) met ± 90% van de nauwkeurigheid van een PET-scan, althans in de VS. — [[0552 - Cognitive Decline Expert The Disease That Starts in Your 30s but Kills Yo]] `01:27:26`
 
 ## Verwant
-[[Cognitive reserve]], [[Blood-brain barrier]], [[Sleep]], [[Alzheimer's disease]], [[Glymphatic system]], [[Cardiovascular health]], [[Frontal lobe]], [[Concussion]], [[Small vessel disease]], [[Neuroinflammation]], [[Contact sports]], [[Subconcussive impact]], [[Dementia]], [[Dose-response]], [[Brain donation]]
+[[Sleep]], [[Cognitive reserve]], [[Glymphatic system]], [[Blood-brain barrier]], [[Alzheimer's disease]], [[Concussion]], [[Small vessel disease]], [[Cardiovascular health]], [[Brain donation]], [[Frontal lobe]], [[Dose-response]], [[Neuroinflammation]], [[Subconcussive impact]], [[Contact sports]], [[Dementia]]

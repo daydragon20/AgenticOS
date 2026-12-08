@@ -25,9 +25,9 @@ concepten:
   - "[[Short-chain fatty acids]]"
   - "[[Ultra-processed food]]"
   - "[[Added sugar]]"
-  - "[[Artificial sweeteners]]"
+  - "[[Artificial sweetener]]"
   - "[[Obesogens]]"
-  - "[[Endocrine disruptors]]"
+  - "[[Endocrine disruptor]]"
   - "[[Metabolic syndrome]]"
   - "[[Calorie]]"
   - "[[Corporate interference]]"
@@ -57,9 +57,9 @@ Lustig stelt dat calorieen niet het probleem zijn: de toxiciteit van fructose (d
 - De kinderen waren de eerste 5 dagen lastig door onttrekking aan suiker; daarna verbeterden concentratie, schoolprestaties en humeur. Suiker is volgens Lustig een primaire drijver van ADD en depressie. `21:09` ⚠️ *betwist* — [[Addiction]], [[Fructose]]
 - De suikerindustrie betaalde in 1965 twee Harvard-wetenschappers ongeveer 50.000 dollar (in huidig geld) voor artikelen in het New England Journal die verzadigd vet beschuldigden en suiker vrijpleitten. Dit staat in de UCSF-documentenbibliotheek van de voedingsindustrie. `23:17` — [[Corporate interference]]
 - Causaliteit tussen suiker en diabetes is volgens Lustig bewezen met econometrische analyse (zoals bij roken en longkanker): verandert de suikerbeschikbaarheid in een land, dan verandert de diabetesprevalentie 3 jaar later, zowel omhoog als omlaag. `28:30` ⚠️ *betwist* — [[Added sugar]], [[Insulin resistance]]
-- Dieetfrisdrank is half zo schadelijk als gesuikerde frisdrank, wat niet betekent dat het goed is: de zoetsmaak veroorzaakt toch een insulinerespons (onderzoek van Yanina Pepino, 2013). `30:05` ⚠️ *betwist* — [[Artificial sweeteners]], [[Insulin]]
+- Dieetfrisdrank is half zo schadelijk als gesuikerde frisdrank, wat niet betekent dat het goed is: de zoetsmaak veroorzaakt toch een insulinerespons (onderzoek van Yanina Pepino, 2013). `30:05` ⚠️ *betwist* — [[Artificial sweetener]], [[Insulin]]
 - Glucose beschadigt kleine bloedvaten (oog, nier, zenuwen) terwijl insuline celgroei stimuleert en daardoor hartziekte en kanker bevordert. Een diabeet met goede A1c kan toch sterven door insuline-gedreven grote-vatziekte of kanker. `31:41` — [[Insulin]], [[Metabolic syndrome]]
-- Niet-voedende zoetstoffen veranderen het microbioom; zonder voeding eten bacterien de slijmlaag van de darm op, waardoor de darm lek wordt en endotoxinen in het bloed komen. Dat geeft systemische ontsteking, mentale problemen, cognitieve achteruitgang en vroegtijdig overlijden. `33:14` ⚠️ *betwist* — [[Microbiome]], [[Artificial sweeteners]]
+- Niet-voedende zoetstoffen veranderen het microbioom; zonder voeding eten bacterien de slijmlaag van de darm op, waardoor de darm lek wordt en endotoxinen in het bloed komen. Dat geeft systemische ontsteking, mentale problemen, cognitieve achteruitgang en vroegtijdig overlijden. `33:14` ⚠️ *betwist* — [[Microbiome]], [[Artificial sweetener]]
 - Glucose stimuleert twee mitochondriale enzymen; fructose remt er drie (onder meer AMP-kinase en CPT1) en remt zo de ATP-productie. Het levert wel warmte (calorieen) maar geen bruikbare cellulaire energie. `37:59` — [[Mitochondria]], [[Fructose]], [[Calorie]]
 - Lustig wil de calorie als eenheid afschaffen: het meet warmte in een bomcalorimeter, terwijl het lichaam werkt via mitochondrien en hormonen. Wie het over calorieen heeft, begrijpt volgens hem het probleem niet. `35:52` ⚠️ *betwist* — [[Calorie]]
 - Het jojo-effect ontstaat niet door calorierestrictie zelf maar door insulineresistentie: hoge insuline blokkeert leptine, waardoor de hersenen het gewichtsset-point hoger zetten. Gewicht komt terug door brood, rijst, pasta, aardappel en suiker, niet door vis en groente. `40:38` ⚠️ *betwist* — [[Insulin]], [[Leptin]], [[Insulin resistance]]
@@ -73,7 +73,7 @@ Lustig stelt dat calorieen niet het probleem zijn: de toxiciteit van fructose (d
 - Leptine werkt als thermostaat met een vloer maar geen plafond: valt het onder een drempel dan ziet het brein dat als hongersnood, je krijgt honger en beweegt minder. Leptine injecteren helpt niet bij resistentie, alleen bij de zeldzame genetische deficientie (ongeveer 14 patienten). `58:26` — [[Leptin]]
 - Obesitas is zelden genetisch (zeldzame mutaties in leptine- of MC4R-gen); gewone obesitas is een omgevingsprobleem. `1:01:37` — [[Leptin]], [[Obesogens]]
 - Er zijn drie vetdepots: onderhuids vet is beschermend (schadelijk pas na ongeveer 10 kilo extra), buikvet is cortisolgedreven (schadelijk bij ongeveer 2 kilo) en leververvetting is schadelijk bij ongeveer een kwart kilo. Je kunt dus dun zijn en metabool ziek (TOFI, thin outside fat inside, term van Jimmy Bell). `1:03:44` — [[Visceral fat]], [[Fatty liver]], [[Cortisol]]
-- Obesogenen zoals PFAS (teflon), tributyltin, BPA, ftalaten, parabenen en vlamvertragers bootsen hormonen na en laten vetcellen groeien los van calorieen. DDE (afbraakproduct van DDT) in de urine van zwangere vrouwen voorspelt obesitas bij het kind 11 jaar later. `1:12:07` ⚠️ *betwist* — [[Obesogens]], [[Endocrine disruptors]]
+- Obesogenen zoals PFAS (teflon), tributyltin, BPA, ftalaten, parabenen en vlamvertragers bootsen hormonen na en laten vetcellen groeien los van calorieen. DDE (afbraakproduct van DDT) in de urine van zwangere vrouwen voorspelt obesitas bij het kind 11 jaar later. `1:12:07` ⚠️ *betwist* — [[Obesogens]], [[Endocrine disruptor]]
 - Voedsel is volgens Lustig een substraat dat groei of verbranding bevordert; ultrabewerkt voedsel remt groei (lagere lengte in populaties met veel UPF) en door fructose ook verbranding, dus is het geen voedsel maar een toxine. `1:17:56` ⚠️ *betwist* — [[Ultra-processed food]], [[Fructose]]
 - Vezels zijn essentieel voor het microbioom, niet voor jou: ze voeden diverse bacterien die de darmbarriere (slijmlaag, tight junctions) in stand houden. Voorouders aten 50 tot 100 gram vezels per dag, de USDA adviseert 25 gram en Amerikanen eten ongeveer 12 gram. `1:22:42` — [[Fiber]], [[Microbiome]]
 - Vezels worden door bacterien omgezet in korteketenvetzuren zoals butyraat, die het immuunsysteem dempen; gebrek hieraan hielp verklaren waarom covid erger was bij mensen met metabool syndroom. `1:25:22` ⚠️ *betwist* — [[Short-chain fatty acids]], [[Fiber]]
@@ -87,7 +87,7 @@ Lustig stelt dat calorieen niet het probleem zijn: de toxiciteit van fructose (d
 
 ## Concreet advies
 - **Beperk toegevoegde suiker tot hooguit 6 theelepels (ongeveer 25 gram) per dag; voor kinderen ongeveer een derde daarvan.** — De lever kan maar een beperkte hoeveelheid fructose aan voordat het toxisch en vetvormend wordt. **Hoe:** Lees etiketten, tel suiker uit alle bewerkte voeding mee en houd een volwassen grens van ongeveer 12 gram fructose; voor kinderen 4 tot 6 gram fructose. *(voor: Volwassenen en kinderen)* `15:50` — [[Added sugar]], [[Fructose]]
-- **Drink geen gesuikerde of dieetfrisdrank.** — Een gesuikerde drank per dag verhoogt het diabetesrisico met 29%, twee met 58%; dieetdrank is half zo schadelijk door insulinerespons en microbioomschade. **Hoe:** Kies water; vermijd ook zoete dranken met toegevoegde vitamines of 'juice beverage'. `27:28` — [[Artificial sweeteners]], [[Added sugar]], [[Insulin]]
+- **Drink geen gesuikerde of dieetfrisdrank.** — Een gesuikerde drank per dag verhoogt het diabetesrisico met 29%, twee met 58%; dieetdrank is half zo schadelijk door insulinerespons en microbioomschade. **Hoe:** Kies water; vermijd ook zoete dranken met toegevoegde vitamines of 'juice beverage'. `27:28` — [[Artificial sweetener]], [[Added sugar]], [[Insulin]]
 - **Verlaag je insuline door geraffineerde koolhydraten en suiker te schrappen.** — Insuline is de energieopslaghormoon; zonder insuline geen gewichtstoename en minder honger. **Hoe:** Laat brood, rijst, pasta, aardappel en suiker weg of beperk ze en eet echt eten; Lustig draaide zijn obesitaskliniek om naar een 'insulineverlagingskliniek'. `41:42` — [[Insulin]], [[Insulin resistance]]
 - **Eet echt voedsel: dat wat uit de grond komt of van dieren die dat aten.** — De supermarkt is een mijnenveld; toegevoegde suiker maakt voedsel metabool schadelijk, ook al is het verrijkt met vitamines. **Hoe:** Kies onbewerkt, kook zelf of gebruik filters; vermijd producten met toegevoegde suiker. `46:25` — [[Ultra-processed food]], [[Added sugar]]
 - **Eet het fruit zelf in plaats van sap.** — Bij sap verdwijnt de vezel, die je microbioom nodig heeft, terwijl de suiker blijft. **Hoe:** Hele appel in plaats van appelsap; was commercieel fruit eerst vanwege pesticiden. `1:10:32` — [[Fiber]], [[Fructose]]
@@ -97,7 +97,7 @@ Lustig stelt dat calorieen niet het probleem zijn: de toxiciteit van fructose (d
 - **Pas de vier C's toe: connect, contribute, cope, cook.** — Verlaagt dopamine en cortisol en verhoogt serotonine, en is gratis. **Hoe:** Connect: echte, face-to-face sociale contacten (geen schermen). Contribute: geef met een doel aan anderen. Cope: slaap, mindfulness en beweging om cortisol te verlagen. Cook: kook zelf met tryptofaanrijk voedsel, weinig fructose en omega-3. `1:42:43` — [[Serotonin]], [[Dopamine]], [[Cortisol]]
 - **Zorg voor echt oogcontact en sociale verbinding in plaats van alleen digitale.** — Echte sociale verbinding genereert het serotoninesignaal dat tevredenheid geeft. **Hoe:** Spiegelneuronen in de occipitale cortex lezen gezichtsuitdrukking; dit gaat verloren op een scherm. `1:43:14` — [[Serotonin]]
 - **Probeer de app 'Perfect' om voedsel te filteren op jouw metabole gezondheid.** — Je hoeft niet meer door het mijnenveld van de supermarkt. **Hoe:** Pas filters toe (glutenvrij, metabool syndroom, ultrabewerkt vermijden); dit vermindert de zichtbare producten met ongeveer 80%. `1:20:03` — [[Ultra-processed food]], [[Metabolic Matrix]]
-- **Vermijd obesogenen waar mogelijk.** — Deze stoffen bootsen hormonen na en laten vetcellen groeien. **Hoe:** Kies glas boven plastic en conserven (witte binnenkant van blik is BPA), vermijd teflonpannen en vinylvloeren, was fruit tegen pesticiden en let op parabenen en ftalaten. `1:16:49` — [[Obesogens]], [[Endocrine disruptors]]
+- **Vermijd obesogenen waar mogelijk.** — Deze stoffen bootsen hormonen na en laten vetcellen groeien. **Hoe:** Kies glas boven plastic en conserven (witte binnenkant van blik is BPA), vermijd teflonpannen en vinylvloeren, was fruit tegen pesticiden en let op parabenen en ftalaten. `1:16:49` — [[Obesogens]], [[Endocrine disruptor]]
 
 ## Protocollen
 ### Metabolic Matrix: voedsel beoordelen `1:38:02`
@@ -202,7 +202,7 @@ Lustig stelt dat calorieen niet het probleem zijn: de toxiciteit van fructose (d
 - The Courage to Be Disliked
 
 ## Concepten
-[[Fructose]], [[Glucose]], [[Insulin resistance]], [[Insulin]], [[Leptin]], [[Dopamine]], [[Serotonin]], [[Addiction]], [[Mitochondria]], [[Fatty liver]], [[Visceral fat]], [[Microbiome]], [[Fiber]], [[Short-chain fatty acids]], [[Ultra-processed food]], [[Added sugar]], [[Artificial sweeteners]], [[Obesogens]], [[Endocrine disruptors]], [[Metabolic syndrome]], [[Calorie]], [[Corporate interference]], [[Amygdala]], [[Cortisol]], [[Free will]], [[Omega-3]], [[Metabolic Matrix]]
+[[Fructose]], [[Glucose]], [[Insulin resistance]], [[Insulin]], [[Leptin]], [[Dopamine]], [[Serotonin]], [[Addiction]], [[Mitochondria]], [[Fatty liver]], [[Visceral fat]], [[Microbiome]], [[Fiber]], [[Short-chain fatty acids]], [[Ultra-processed food]], [[Added sugar]], [[Artificial sweetener]], [[Obesogens]], [[Endocrine disruptor]], [[Metabolic syndrome]], [[Calorie]], [[Corporate interference]], [[Amygdala]], [[Cortisol]], [[Free will]], [[Omega-3]], [[Metabolic Matrix]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Eet fruit, drink geen sap]] *(12 afl.)*

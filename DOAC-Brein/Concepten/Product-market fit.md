@@ -188,4 +188,4 @@ afleveringen: 36
 - **Ondernemersproces (value creation loop)**: Founder-opportunity fit: vind iets wat je zelf wilt doen → Validatie: kan ik het bouwen en kan ik het verkopen? → Product-market fit: laat het product aan verwachtingen voldoen zodat kopers tevreden zijn → Go-to-market: eerste verkopen maken → Opschalen naar je bereikbare markt → Exit en daarna een nieuw idee — [[0563 - Daniel Priestley Plumbers Out-Earning Lawyers and a Warning About 2029]] `23:10`
 
 ## Verwant
-[[Leadership]], [[Resilience]], [[Entrepreneurship]], [[Work-life balance]], [[Hiring]], [[Company culture]], [[Parenting]], [[Purpose]], [[Focus]], [[Communication]], [[Burnout]], [[Relationships]], [[Happiness]], [[Marketing]], [[Imposter syndrome]]
+[[Leadership]], [[Resilience]], [[Entrepreneurship]], [[Hiring]], [[Work-life balance]], [[Company culture]], [[Relationships]], [[Parenting]], [[Purpose]], [[Focus]], [[Communication]], [[Marketing]], [[Burnout]], [[Happiness]], [[Imposter syndrome]]

@@ -18,4 +18,4 @@ afleveringen: 3
 - In een Finse studie van ~1.100 kinderen voorspelden antibioticagebruik in het eerste jaar, flesvoeding en een tekort aan korteketenvetzuur-producerende bacterien op 12 maanden wie allergie kreeg voor het vijfde jaar. — [[0542 - Leaky Gut Expert This Gut Mistake Leads To Cancer. The Cheap Spice That H]] `1:22:29`
 
 ## Verwant
-[[Diet]], [[Cancer]], [[Chronic inflammation]], [[Cortisol]], [[Matcha]], [[Exercise]], [[Chronic stress]], [[Osteoporosis]], [[Hygiene hypothesis]], [[Sedentary behaviour]], [[Puberty]], [[Starvation response]], [[Physical activity]], [[Bone density]], [[Myopia]]
+[[Diet]], [[Cancer]], [[Cortisol]], [[Chronic inflammation]], [[Exercise]], [[Matcha]], [[Microbiome]], [[Chronic stress]], [[Physical activity]], [[Prevention]], [[Body fat]], [[Evolutionary mismatch]], [[Paleo fantasy]], [[Osteoporosis]], [[Energy balance]]

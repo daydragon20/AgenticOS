@@ -24,4 +24,4 @@ afleveringen: 2
 - **Weekplan push / conditie / legs / pull**: Maandag: push (borst, schouders, triceps) → Dinsdag: conditie → Woensdag: benen (quads, hamstrings, billen) → Donderdag: conditie → Vrijdag: pull → Zaterdag: optioneel totaal lichaam (lichter op pull) of cardio → Zondag: rust — [[0470 - The Truth About Creatine, Belly Fat, and Getting Shredded! Jeff Cavaliere]] `1:26:04`
 
 ## Verwant
-[[Creatine]], [[Training volume]], [[Progressive overload]], [[Protein]], [[Hypertrophy]], [[Periodization]], [[Habit]], [[Needs analysis]], [[Motivation]], [[Dominance hierarchy]], [[Self-awareness]], [[Eating disorders]], [[Calories in calories out]], [[Anabolic steroids]], [[Muscle memory]]
+[[Hypertrophy]], [[Protein]], [[Creatine]], [[Progressive overload]], [[Training volume]], [[Cognitive function]], [[Motivation]], [[Constrained energy hypothesis]], [[Anabolic steroids]], [[Needs analysis]], [[Muscle dysmorphia]], [[Longevity]], [[Progress]], [[Muscle protein synthesis]], [[Weight maintenance]]

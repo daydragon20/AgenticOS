@@ -124,4 +124,4 @@ afleveringen: 19
 - **Ochtendstart (hydrateer voor cafeïne)**: Opstaan. → Buiten zitten met 15 diepe ademhalingen. → 15 oz water drinken. → 15 minuten zon. → Pas na 90 minuten cafeïne. — [[0553 - Human Sleep Expert Don't Pee In The Middle Of The Night & Why Night Time]] `01:42:49`
 
 ## Verwant
-[[Sleep]], [[Circadian rhythm]], [[Melatonin]], [[Alcohol]], [[Longevity]], [[Trauma]], [[Vitamin D]], [[Depression]], [[Cortisol]], [[Sleep debt]], [[Anxiety]], [[Adenosine]], [[Gratitude]], [[Insulin resistance]], [[Protein]]
+[[Sleep]], [[Circadian rhythm]], [[Melatonin]], [[Alcohol]], [[Longevity]], [[Vitamin D]], [[Trauma]], [[Depression]], [[Cortisol]], [[Anxiety]], [[Sleep debt]], [[Gratitude]], [[Adenosine]], [[Exercise]], [[Protein]]

@@ -13,4 +13,4 @@ afleveringen: 1
 - **Probeer methylene blue in de ochtendkoffie.** — Ondersteunt mitochondriën in het brein. — [[0531 - Insulin Doctor This Is The First Sign Of Dementia! The Shocking Link Betw]] `1:23:57`
 
 ## Verwant
-[[Omega-3]], [[Creatine]], [[Motivation]], [[Inflammation]], [[PCOS]], [[Insulin resistance]], [[GLP-1]], [[Butyrate]], [[Fat adaptation]], [[Ketones]], [[Mitochondria]], [[Vitamin D]], [[Time-restricted eating]], [[Insulin]], [[Alzheimer's disease]]
+[[Time-restricted eating]], [[Motivation]], [[Brain fog]], [[Warburg effect]], [[Fat adaptation]], [[Spirituality]], [[Mitochondria]], [[Vitamin D]], [[Intermittent fasting]], [[Omega-3]], [[Butyrate]], [[Creatine]], [[Alzheimer's disease]], [[Glycogen]], [[Inflammation]]

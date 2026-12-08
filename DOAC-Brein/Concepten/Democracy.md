@@ -40,4 +40,4 @@ afleveringen: 5
 - Over de oorlog in Iran claimt hij dat Netanyahu decennia geprobeerd heeft Amerikaanse presidenten tot oorlog tegen Iran te bewegen en dat Israël de oorlog bij Trump heeft aangedrongen; de claim dat Iran de VS zou aanvallen noemt hij een leugen. ⚠️ — [[0634 - Senator Bernie Sanders Iran Wasn't Trump's Idea. Someone Else Pushed Him]] `1:23:05`
 
 ## Verwant
-[[Leadership]], [[Artificial intelligence]], [[Bureaucracy]], [[Populism]], [[Accountability]], [[Social media]], [[Automation]], [[Decision making]], [[Grief]], [[Campaign finance]], [[Healthcare]], [[Wealth tax]], [[Meditation]], [[Intimacy]], [[Free speech]]
+[[Leadership]], [[Bureaucracy]], [[Artificial intelligence]], [[Populism]], [[Automation]], [[Social media]], [[Accountability]], [[Grief]], [[Decision making]], [[Campaign finance]], [[Wealth tax]], [[Healthcare]], [[Echo chamber]], [[Fear]], [[Information diet]]

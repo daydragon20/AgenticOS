@@ -33,4 +33,4 @@ afleveringen: 4
 - **Handpalm-ademexperiment**: Ga zitten met je ogen dicht en leg je handpalmen naar beneden op je dijen. → Adem 10-15% dieper dan normaal, niet geforceerd. → Merk waar de maximale uitzetting en samentrekking zit. → Draai op signaal je handen om (palmen omhoog) en merk wat verandert. → Draai weer terug en vergelijk. — [[0291 - Sadhguru (World’s No.1 Guru) PREDICTS There Is A Mental Health Pandemic C]] `35:50`
 
 ## Verwant
-[[Stress]], [[Trauma]], [[Attention to detail]], [[Delegation]], [[Motivation]], [[Adaptability]], [[Youth in leadership]], [[Leadership]], [[Innovation]], [[Blame culture]], [[Work-life balance]], [[Team culture]], [[Comfort zone]], [[Complacency]], [[Visualization]]
+[[Stress]], [[Trauma]], [[Motivation]], [[Pressure management]], [[Resilience]], [[Visualization]], [[Work-life balance]], [[Philanthropy]], [[Team culture]], [[Adaptability]], [[Decision-making speed]], [[Anxiety]], [[Locus of control]], [[Continuous improvement]], [[Recruitment]]

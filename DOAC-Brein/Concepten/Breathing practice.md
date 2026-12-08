@@ -19,4 +19,4 @@ afleveringen: 1
 - **Resonante ademhaling**: Adem in door je neus → Adem uit door je mond alsof je blaast, hoorbaar → Tel en verleng geleidelijk de inademing en de uitademing → Adem vanuit je buik (diafragma), zoals een baby — [[0180 - The Speaking Expert How To Speak So Everyone Hears You Julian Treasure]] `17:13`
 
 ## Verwant
-[[Parenting]], [[Listening]], [[Sound design]], [[Judgment]], [[Public speaking]], [[Confidence]], [[Validation]], [[Storytelling]], [[Authenticity]], [[Prosody]], [[Active listening]], [[Echo chamber]], [[Conflict avoidance]], [[Empathy]], [[Acceptance]]
+[[Active listening]], [[Storytelling]], [[Open-plan office]], [[Resilience]], [[Echo chamber]], [[Marketing]], [[Listening]], [[Confidence]], [[Values]], [[Prosody]], [[Vocal toolbox]], [[Acceptance]], [[Sound design]], [[Public speaking]], [[Gratitude]]

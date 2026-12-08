@@ -13,4 +13,4 @@ afleveringen: 1
 - Vroeg trauma verhoogt het risico op vrijwel alle hersenziekten en houdt ontstekingswaarden in het bloed verhoogd; praattherapie verlaagt ontsteking en stress, vergelijkbaar met vriendschap. ⚠️ — [[0549 - The Microbiome Doctor Doctors Were Wrong! The 3 Foods You Should Eat For]] `1:27:39`
 
 ## Verwant
-[[Microplastics]], [[GLP-1 agonists]], [[Social connection]], [[Inflammation]], [[Probiotic]], [[Metabolic health]], [[Gut-brain axis]], [[Short-chain fatty acids]], [[Postbiotic]], [[Plant diversity]], [[Prebiotic]], [[Cold and heat exposure]], [[Time-restricted eating]], [[Fiber]], [[Gut microbiome]]
+[[Time-restricted eating]], [[Metabolic health]], [[Plant diversity]], [[Social connection]], [[Fiber]], [[Parkinson's disease]], [[Fermented food]], [[Cold and heat exposure]], [[GLP-1 agonist]], [[Hyperpalatable food]], [[Postbiotics]], [[Inflammation]], [[Short-chain fatty acids]], [[Oral microbiome]], [[Gut-brain axis]]

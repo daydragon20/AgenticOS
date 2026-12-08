@@ -15,4 +15,4 @@ afleveringen: 1
 - Pijn is een alarmsysteem: zonder pijnsensoren leef je blind. Mentale pijn zoals wakker liggen om 4 uur is het onderbewuste dat zegt dat er een probleem is dat je overdag niet aanpakt. — [[0117 - Calm App Founder From $0 To $2 Billion By Making The World Meditate Micha]] `01:31:22`
 
 ## Verwant
-[[Sleep story]], [[Basics]], [[Meditation]], [[Psychedelics]], [[Branding]], [[Stress]], [[Disruption]], [[Presence]], [[Business model]], [[Leadership]], [[Curiosity]], [[Friction]], [[Loneliness]], [[Reactivity]], [[Timing]]
+[[Active listening]], [[Emotional regulation]], [[Nuance]], [[Storytelling]], [[Brain]], [[Well-being]], [[Bootstrapping]], [[Sleep story]], [[Presence]], [[Idea validation]], [[Pivot]], [[Marketing]], [[Subscription pricing]], [[Platform shift]], [[Branding]]

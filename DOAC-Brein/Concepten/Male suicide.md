@@ -29,4 +29,4 @@ afleveringen: 2
 - **Beleidsstap: laat jongens en mannen zien dat ze gezien worden**: Erken publiekelijk het probleem en toon empathie → Zeg dat we doorgaan met vrouwen en meisjes steunen → Voer een gezondheidsstrategie voor mannen in → Werf meer mannelijke leraren → Financier geestelijke zorg voor mannen — [[0366 - The Gender Expert Men Are Emotionally Dependent On Women & We're Treating]] `1:55:03`
 
 ## Verwant
-[[Loneliness]], [[Parenting]], [[Status]], [[Career]], [[Copy flatter conform]], [[Status game]], [[Leadership]], [[Inner critic]], [[Competition]], [[Social connection]], [[Self-acceptance]], [[Personality]], [[Storytelling]], [[Neoliberalism]], [[Trauma]]
+[[Loneliness]], [[Copy flatter conform]], [[Individualism]], [[Personality]], [[Virtue dominance game]], [[Storytelling]], [[Rivalry]], [[Genetics]], [[Marketing]], [[Inner critic]], [[Neoliberalism]], [[Habit]], [[Creativity]], [[Social connection]], [[Spirituality]]

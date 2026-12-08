@@ -15,4 +15,4 @@ afleveringen: 1
 - Een deel van de zoomers heeft volgens Tim door dat het systeem een truc is en gebruikt dezelfde spelregels: mentale gezondheid inroepen, dagen vrij nemen, superieuren bang maken zodat ze lagere kwaliteit tolereren. Hij ziet het als destabiliserend en deels begrijpelijk, maar ook als iets wat leidinggevenden zelf mogelijk hebben gemaakt. ⚠️ — [[0339 - Tim Dillon (Comedian) The Boomers Are A Selfish Generation!. Gen Z Has Ex]] `1:20:55`
 
 ## Verwant
-[[Quiet quitting]], [[Unprocessed trauma]], [[Attachment style]], [[Honesty]], [[Loneliness]], [[Remote work]], [[Rock bottom]], [[Improvisation]], [[Alcoholics Anonymous]], [[Feedback]], [[Relationships]], [[Comedy]], [[Cancel culture]], [[Hope]], [[American dream]]
+[[Rock bottom]], [[Forgiveness]], [[Comedy]], [[Resilience]], [[Hope]], [[Improvisation]], [[Unprocessed trauma]], [[Relationships]], [[Community]], [[Loneliness]], [[Creativity]], [[Masculinity]], [[Spirituality]], [[American dream]], [[Honesty]]

@@ -18,4 +18,4 @@ afleveringen: 2
 - Darmherstel hangt af van het beginpunt. Bij IBD (colitis ulcerosa, Crohn) valt het immuunsysteem het microbioom aan, wat technisch geen auto-immuun is; er is ook een genetische component. — [[0542 - Leaky Gut Expert This Gut Mistake Leads To Cancer. The Cheap Spice That H]] `38:28`
 
 ## Verwant
-[[Trauma]], [[Altered states of consciousness]], [[Neuroaesthetics]], [[Latent inhibition]], [[Inflammation]], [[Signs]], [[Novelty salience]], [[Reticular activating system]], [[Hebbian learning]], [[Purpose]], [[Gut-brain axis]], [[Confirmation bias]], [[Vagus nerve]], [[Shared vulnerability model]], [[Fascia]]
+[[Trauma]], [[Gut-brain axis]], [[Fascia]], [[Vagus nerve]], [[Latent inhibition]], [[Terminal lucidity]], [[Intuition]], [[Hebbian learning]], [[Creativity]], [[Dark retreat]], [[Near-death experience]], [[Somatic therapy]], [[Signs]], [[Neuroaesthetics]], [[Inflammation]]

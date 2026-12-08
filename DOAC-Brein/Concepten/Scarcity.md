@@ -27,4 +27,4 @@ afleveringen: 5
 - Technologie geeft de middenklasse wat de koning vroeger niet had (Henry VIII had geen schoon water, verwarming, tandkronen of röntgen), maar niet iedereen krijgt een Hampton's-huis, jet of jacht. Elke generatie vindt een nieuw luxe- of troffee-asset uit (iedereen een auto, maar hoeveel een Porsche). — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]] `22:50`
 
 ## Verwant
-[[Exercise]], [[Entrepreneurship]], [[Trust]], [[Innovation]], [[Curiosity]], [[Purpose]], [[Customer loyalty]], [[Product-market fit]], [[Failure]], [[Happiness]], [[Creativity]], [[Community]], [[Pricing]], [[Gratitude]], [[Career]]
+[[Exercise]], [[Entrepreneurship]], [[Community]], [[Creativity]], [[Product-market fit]], [[Customer loyalty]], [[Gratitude]], [[Happiness]], [[Trust]], [[Purpose]], [[Failure]], [[Curiosity]], [[Pricing]], [[Innovation]], [[Uncertainty]]

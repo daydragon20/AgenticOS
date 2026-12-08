@@ -15,4 +15,4 @@ afleveringen: 1
 - Will rijdt nog steeds zelf als rider om de app te testen, beweging te krijgen, te ontspannen en restaurants in actie te zien. Hij bleef bij een onbeschofte restaurantervaring anoniem en nam het mee als verbeterpunt voor processen. — [[0088 - Deliveroo Founder - From £0 to £5 Billion Will Shu]] `1:10:16`
 
 ## Verwant
-[[Beperking als voordeel]], [[Rust nemen]], [[Emotionele connectie met eten]], [[Geld en geluk]], [[Iteratie]], [[Ambitie]], [[Gig economy]], [[Identiteit en werk]], [[Mentale gezondheid]], [[Klantinzicht]], [[Doorzettingsvermogen]], [[Timing]], [[Respect]], [[Antitrust-onderzoek]], [[Product-market fit]]
+[[Motivation]], [[Schaal en cultuur]], [[Bootstrapping]], [[Schaamte]], [[Identiteit en werk]], [[Hiring]], [[Ambition]], [[Marketing]], [[Marketplace]], [[Rider welzijn]], [[Iteration]], [[Product-market fit]], [[Verantwoordelijkheid]], [[Beperking als voordeel]], [[Founder-problem fit]]

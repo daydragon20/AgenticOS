@@ -45,4 +45,4 @@ afleveringen: 6
 - Turing en Norvig (het 'AI-handboek') streven volgens Lennox niet naar een bewuste machine maar naar imitatie. Hij denkt dat een machine een menselijke geest nooit volledig kan simuleren, maar noemt dat moeilijke, omstreden wiskunde. ⚠️ — [[0586 - Christian Apologist The Truth About Christianity (And Why Atheism Is Fadi]] `01:19:11`
 
 ## Verwant
-[[Narrow AI]], [[Universal basic income]], [[AI alignment]], [[Deepfake]], [[Job displacement]], [[Misinformation]], [[Social media]], [[Death]], [[Existential risk]], [[Religion]], [[Sycophancy]], [[Psychedelics]], [[Meditation]], [[Honesty]], [[Nuclear risk]]
+[[Narrow AI]], [[Universal basic income]], [[Deepfake]], [[AI alignment]], [[Job displacement]], [[Social media]], [[Death]], [[Misinformation]], [[Existential risk]], [[Religion]], [[Sycophancy]], [[Echo chamber]], [[Belief change]], [[Epistemic crisis]], [[Nuclear risk]]

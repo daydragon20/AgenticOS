@@ -15,4 +15,4 @@ afleveringen: 2
 - Een superintelligentie zal oorlog willen vermijden: fysica (minimum energy principle) en evolutiebiologie (kin selection, uitdijende kringen) wijzen op meer samenwerking en een voorkeur voor diversiteit, al legt dat beperkingen op onze levensstijl. ⚠️ — [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]] `39:01`
 
 ## Verwant
-[[Autonomous weapons]], [[Universal basic income]], [[Happiness]], [[Human connection]], [[Labor arbitrage]], [[AI platforms]], [[Invention of more]], [[Surveillance]], [[Accountability]], [[Meditation]], [[Meaning]], [[Robotics]], [[Leadership]], [[Entropy]], [[Self-awareness]]
+[[Universal basic income]], [[Human connection]], [[Labor arbitrage]], [[Happiness]], [[Autonomous weapons]], [[Military spending]], [[Invention of more]], [[Dystopia]], [[Game theory]], [[Mastery]], [[Learning]], [[FACE RIPS]], [[Self-evolving AI]], [[Work-life balance]], [[Critical thinking]]

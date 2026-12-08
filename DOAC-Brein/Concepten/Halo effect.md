@@ -15,4 +15,4 @@ afleveringen: 2
 - Mensen geven vertrouwen te makkelijk weg door het halo-effect: ze zijn goed op één punt en daarom vertrouw je ze overal. Verbroken vertrouwen voelt als een schending en komt moeilijk terug. — [[0533 - Secret Service Agent Never Label Someone A Narcissist! This Habit Makes P]] `53:59`
 
 ## Verwant
-[[Leadership]], [[Accountability]], [[Fear of failure]], [[Compartmentalization]], [[Delegation]], [[Mental toughness]], [[Rumination]], [[Character]], [[Excuses]], [[Team culture]], [[Complacency]], [[Management style]], [[Fatherhood]], [[Winner mindset]], [[Perfectionism]]
+[[Leadership]], [[Resilience]], [[Fatherhood]], [[Compartmentalization]], [[Deliberate practice]], [[Emotional expression]], [[Winner mindset]], [[Fear of failure]], [[Team culture]], [[Mental toughness]], [[Management style]], [[Sports psychology]], [[Imposter feelings]], [[High performance low maintenance]], [[Excuses]]

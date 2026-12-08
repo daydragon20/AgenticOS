@@ -28,4 +28,4 @@ afleveringen: 2
 - Latergeborenen nemen mogelijk meer risico omdat de niche van conventionele prestatie al bezet is door de oudste, dus ze zoeken een minder begaanbaar pad. — [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]] `45:37`
 
 ## Verwant
-[[Parenting]], [[Self-efficacy]], [[Privilege]], [[Patience]], [[Daily vlog]], [[Persistence]], [[Fearlessness]], [[Luck]], [[Compounding]], [[Burnout]], [[Failure]], [[Management]], [[Authenticity]], [[Fame]], [[Social media]]
+[[Luck]], [[Fearlessness]], [[Compounding]], [[Exit]], [[Hustle]], [[Creativity]], [[Patience]], [[Fame]], [[Entrepreneurship]], [[Burnout]], [[High agency]], [[Persistence]], [[Social media]], [[Parenting]], [[Self-efficacy]]

@@ -19,4 +19,4 @@ afleveringen: 1
 - DORA's kosten tot ongeveer 400 dollar per maand zonder vergoeding en zijn niet overal in Europa beschikbaar; Walker raadt ze en CBT-I aan bij slapeloosheid. — [[0529 - No.1 Sleep Expert Magnesium Isn’t Helping You Sleep! This Sleep Habit Inc]] `2:00:16`
 
 ## Verwant
-[[REM sleep]], [[Melatonin]], [[Sleep debt]], [[Conflict]], [[PTSD]], [[Image rehearsal therapy]], [[Fasting]], [[Suprachiasmatic nucleus]], [[Sleep banking]], [[Leptin and ghrelin]], [[Sleep regularity]], [[Deep sleep]], [[QQRT]], [[Insomnia]], [[Sleep efficiency]]
+[[Orexin]], [[Deep sleep]], [[PTSD]], [[Conditioned arousal]], [[Ashwagandha]], [[Conflict]], [[Sleep banking]], [[Melatonin]], [[Cortisol]], [[Dreams]], [[QQRT]], [[Sleep efficiency]], [[Fasting]], [[Image rehearsal therapy]], [[Magnesium]]

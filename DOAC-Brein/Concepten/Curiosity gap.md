@@ -16,4 +16,4 @@ afleveringen: 1
 - Een open, positieve vraag zonder ja/nee-uitweg ('Heb je gehoord wat er vanavond gaat gebeuren? Het is je geluksavond') geeft de ander geen punt om nee te zeggen en wekt nieuwsgierigheid; dit lijkt op de hook van MrBeast-video's. — [[0522 - Oz Pearlman (Mentalist) This Small Mistake Makes People Dislike You! They]] `07:44`
 
 ## Verwant
-[[Accountability]], [[Heuristics]], [[Lie detection]], [[Curiosity]], [[Fear of rejection]], [[Vulnerability]], [[Benchmarking]], [[Social currency]], [[Confidence]], [[Storytelling]], [[Active listening]], [[Goal setting]], [[Memory malleability]], [[Benefit-oriented language]], [[Memory]]
+[[Active listening]], [[Storytelling]], [[Social currency]], [[Fear of rejection]], [[Confidence]], [[Procrastination]], [[Misdirection]], [[Lie detection]], [[Benefit-oriented language]], [[Obsession]], [[Goal setting]], [[Memory]], [[Vulnerability]], [[Persuasion]], [[Benchmarking]]

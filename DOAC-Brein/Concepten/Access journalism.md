@@ -16,4 +16,4 @@ afleveringen: 1
 - Journalisten wordt toegang als wortel voorgehouden en bij kritische onderwerpen ontnomen; Hao werd door OpenAI jaren buitengesloten na haar profiel uit 2020 en gaf het bedrijf 40 pagina's aan verzoeken om commentaar, zonder antwoord. — [[0566 - AI Whistleblower How AI Companies Are Misleading the Public]] `38:16`
 
 ## Verwant
-[[Artificial general intelligence]], [[Career ladder]], [[Open-source alternatives]], [[Narrow AI]], [[Autonomous vehicles]], [[AI hype]], [[Mythmaking]], [[Data center]], [[Labor displacement]], [[Existential risk]], [[Scaling]], [[Regulation]], [[Sam Altman]], [[Human-in-the-loop]], [[Whistleblower]]
+[[OpenAI]], [[Labor displacement]], [[Statistical model]], [[Jagged frontier]], [[Environmental justice]], [[Reinforcement learning]], [[Narrow AI]], [[Data annotation]], [[Regulation]], [[AI hype]], [[Governance]], [[Data center]], [[Artificial general intelligence]], [[Sam Altman]], [[Existential risk]]

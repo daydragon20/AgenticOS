@@ -24,4 +24,4 @@ afleveringen: 1
 - **Menselijke proef: epigenetische verjonging van het oog**: Een virusachtig AAV2-pakketje met de drie genen wordt via een snelle injectie in het oog gebracht. → Het pakket infecteert specifiek de zenuwen aan de achterkant van het oog. → De genen zitten er permanent in maar zijn uit. → Met doxycycline gaan de genen ongeveer 8 weken aan. → Artsen meten het zicht voor en na; met een of twee patiënten is het duidelijk of het werkt. — [[0565 - Can You Really Reverse Aging The 8-Week Test That Made Cells 75% Younger]] `2:06:03`
 
 ## Verwant
-[[DNA methylation]], [[Sauna]], [[Telomeres]], [[Red light therapy]], [[AMPK]], [[mTOR]], [[Information theory of aging]], [[Gerongenesis]], [[Xenohormesis]], [[Spermidine]], [[Autophagy]], [[Intermittent fasting]], [[Exercise]], [[Polyphenols]], [[Ketosis]]
+[[AMPK]], [[Gerongenesis]], [[NAD]], [[Exercise]], [[Heat shock proteins]], [[Intermittent fasting]], [[Spermidine]], [[Metformin]], [[DNA methylation]], [[mTOR]], [[Information theory of aging]], [[Telomere]], [[Sirtuins]], [[Glycine]], [[Xenohormesis]]

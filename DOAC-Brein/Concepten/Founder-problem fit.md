@@ -19,4 +19,4 @@ afleveringen: 1
 - Will is geobsedeerd door het bedrijf dat hij bouwt, niet door het idee van een bedrijf bouwen. Hij wedt tegen mensen die bouwen voor status in plaats van waarde. — [[0088 - Deliveroo Founder - From £0 to £5 Billion Will Shu]] `46:59`
 
 ## Verwant
-[[Dogfooding]], [[Beperking als voordeel]], [[Rust nemen]], [[Emotionele connectie met eten]], [[Geld en geluk]], [[Iteratie]], [[Ambitie]], [[Gig economy]], [[Identiteit en werk]], [[Mentale gezondheid]], [[Klantinzicht]], [[Doorzettingsvermogen]], [[Timing]], [[Respect]], [[Antitrust-onderzoek]]
+[[Motivation]], [[Schaal en cultuur]], [[Bootstrapping]], [[Schaamte]], [[Identiteit en werk]], [[Hiring]], [[Ambition]], [[Marketing]], [[Marketplace]], [[Rider welzijn]], [[Iteration]], [[Product-market fit]], [[Verantwoordelijkheid]], [[Beperking als voordeel]], [[Timing]]

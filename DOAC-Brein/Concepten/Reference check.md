@@ -22,4 +22,4 @@ afleveringen: 1
 - **Referentiegesprek**: Bel een referent, bij voorkeur ook iemand die niet door de kandidaat is opgegeven → Zeg dat iedereen sterktes en zwaktes heeft en vraag naar de zwakte → Accepteer 'geen zwaktes' niet; dan wordt de kandidaat niet aangenomen → Vraag door (bijv. 'perfectionist' kan betekenen: te langzaam) → Gebruik wat je hoorde om referent 2 gerichter te bevragen — [[0417 - Reid Hoffman, LinkedIn Founder It’s Time To Quit Your Job When You Feel T]] `52:40`
 
 ## Verwant
-[[Compound interest]], [[Parenting]], [[Career]], [[Meaning]], [[Politics]], [[Critical mass]], [[Pitching]], [[Leadership]], [[Self-awareness]], [[Soft assets]], [[Contrarian bet]], [[Character]], [[Infinite learner]], [[Blitzscaling]], [[Tour of duty]]
+[[Resilience]], [[Marriage counseling]], [[Hiring]], [[Soft assets]], [[Pivot]], [[Default dead]], [[Work-life balance]], [[Relationships]], [[Culture]], [[Pitching]], [[Product-market fit]], [[Compound interest]], [[General purpose technology]], [[Career]], [[Entrepreneurship]]

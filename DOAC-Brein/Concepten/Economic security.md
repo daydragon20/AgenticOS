@@ -30,4 +30,4 @@ afleveringen: 2
 - Meritocratie-denken geeft schaamte; elk werk heeft waardigheid. Wie hard werkt en als eigenaar handelt, kan bij snelle ketens in twee jaar manager zijn met 60.000-80.000. ⚠️ — [[0367 - The Investing Expert We’re Raising The Most Unhappy Generation In History]] `40:51`
 
 ## Verwant
-[[Mentorship]], [[Loneliness]], [[Social media]], [[Parenting]], [[Attraction]], [[Branding]], [[Emotions]], [[Stress]], [[Politics]], [[Presence]], [[Social skills]], [[Grit]], [[Leadership]], [[Innovation]], [[Misogyny]]
+[[Loneliness]], [[Social media]], [[Mentorship]], [[Policy]], [[Luck]], [[Regret]], [[Hiring]], [[Presence]], [[Branding]], [[Work-life balance]], [[U-curve of happiness]], [[Relationships]], [[Community]], [[Dopamine]], [[Mortality]]

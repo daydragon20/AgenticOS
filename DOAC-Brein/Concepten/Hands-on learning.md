@@ -16,4 +16,4 @@ afleveringen: 1
 - Wie groots wil beginnen moet hands-on starten: veel vaardigheden leren, het werk zelf doen, zodat je als teamlid weggaat kunt invallen; die vaardigheid geeft vertrouwen en maakt je royaler. — [[0099 - How I Built 5 Multi-Million Dollar Companies Marcia Kilgore]] `1:19:04`
 
 ## Verwant
-[[Passion]], [[Delegation]], [[Discipline]], [[Idea filtering]], [[Motivation]], [[Scarcity]], [[Trust]], [[Deathbed test]], [[Honesty]], [[Leadership]], [[Innovation]], [[Customer experience]], [[Curiosity]], [[Imposter syndrome]], [[Emotional intelligence]]
+[[Active listening]], [[Motivation]], [[Resilience]], [[Word of mouth]], [[Hiring]], [[Growth mindset]], [[Retail]], [[Mental model]], [[Work-life balance]], [[Relationships]], [[Lifelong learning]], [[Community]], [[Career change]], [[Creativity]], [[Exit strategy]]

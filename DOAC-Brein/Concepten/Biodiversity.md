@@ -14,4 +14,4 @@ afleveringen: 1
 - De jungle is een energie-economie; minder dan 3% van het zonlicht haalt de grond, bomen groeien naar het licht en alles wordt gerecycled; het leven is een moment van stasis tussen de dood. — [[0551 - I Met An Uncontacted Tribe They Killed My Friend!]] `2:39:21`
 
 ## Verwant
-[[Technology and AI]], [[Persistence under uncertainty]], [[Mentorship]], [[Persistence]], [[Purpose]], [[Indigenous knowledge]], [[Snakes]], [[Failure]], [[Conservation]], [[News media]], [[Fundraising]], [[Relationships]], [[Climate]], [[Optimism]], [[Deforestation]]
+[[Resilience]], [[Persistence under uncertainty]], [[Relationships]], [[Snakes]], [[Plant medicine]], [[Spirituality]], [[Indigenous knowledge]], [[Nature connection]], [[Anterior midcingulate cortex]], [[Persistence]], [[Survivorship bias]], [[Social media]], [[News media]], [[Deforestation]], [[Climate]]

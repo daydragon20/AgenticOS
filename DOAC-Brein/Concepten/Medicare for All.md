@@ -19,4 +19,4 @@ afleveringen: 1
 - **Medicare for All invoeren in vier jaar**: Jaar 1: verlaag de toegangsleeftijd van 65 naar 55, neem alle kinderen op en breid dekking uit met tand, gehoor en zicht → Jaar 2: verlaag naar 45 → Jaar 3: verlaag naar 35 → Jaar 4: iedereen is gedekt — [[0634 - Senator Bernie Sanders Iran Wasn't Trump's Idea. Someone Else Pushed Him]] `21:43`
 
 ## Verwant
-[[Billionaire]], [[Presidential veto]], [[Leadership]], [[Minimum wage]], [[Campaign finance]], [[Healthcare]], [[Oligarchy]], [[Income inequality]], [[Populism]], [[Privacy]], [[Artificial intelligence]], [[Superintelligence]], [[Wealth tax]], [[Corporate media]], [[Automation]]
+[[Superintelligence]], [[Campaign finance]], [[Wealth tax]], [[Automation]], [[Billionaire]], [[Minimum wage]], [[Lobbying]], [[Corporate media]], [[Artificial intelligence]], [[Healthcare]], [[Presidential veto]], [[Oligarchy]], [[Income inequality]], [[Populism]], [[Democracy]]

@@ -22,4 +22,4 @@ afleveringen: 2
 - **Teamspel na zware verliespartij**: Bij een pick-upwedstrijd die je 11-1 verliest: niet nieuwe teams kiezen. → Haal de vier teamgenoten bij elkaar en zeg dat jullie er zijn. → Spreek af dat jullie de ander overtreffen op wil en strategie. → Speel opnieuw. — [[0207 - Gary Vee’s Emotional Confession About His Success & Family!]] `1:03:58`
 
 ## Verwant
-[[Parenting]], [[Self-awareness]], [[Social media]], [[Fear of failure]], [[Short-term focus]], [[Passion]], [[Relentlessness]], [[Self-acceptance]], [[Success]], [[Work-life balance]], [[Chaos as stability]], [[Family business]], [[Anxiety]], [[Celebrity]], [[Boxing business]]
+[[Self-awareness]], [[Social media]], [[Parenting]], [[Boxing business]], [[Work-life balance]], [[Fear of failure]], [[Mental health]], [[Relentlessness]], [[Celebrity]], [[Short-term focus]], [[Family business]], [[Anxiety]], [[Success]], [[Self-acceptance]], [[Legacy]]

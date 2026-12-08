@@ -14,4 +14,4 @@ afleveringen: 1
 - Perry: jonge mannen raken in de manosphere door technologie en economie, niet door feminisme: fysieke kracht verloor economische waarde, dienstverlening en onderwijs (vrouwvriendelijk) groeiden. ⚠️ — [[0485 - THE FEMINISM DEBATE Is Feminism Betraying Women The Hidden Risk Of Casual]] `1:04:10`
 
 ## Verwant
-[[Emotional freedom]], [[Gender roles]], [[Attachment]], [[Oxytocin]], [[Emotional regulation]], [[Autonomy]], [[Parental leave]], [[Maternal feminism]], [[Vasopressin]], [[Narcissism]], [[Birth rate]], [[Educational gender gap]], [[Pornography]], [[Guilt]], [[Sexual revolution]]
+[[Attachment]], [[Emotional regulation]], [[Pornography]], [[Sexual revolution]], [[Educational gender gap]], [[Gender roles]], [[Sociosexuality]], [[Oxytocin]], [[Hookup culture]], [[Birth rate]], [[Parental leave]], [[Emotional freedom]], [[Vasopressin]], [[Narcissism]], [[Agency]]

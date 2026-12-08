@@ -18,4 +18,4 @@ afleveringen: 2
 - Mensen met sociale jetlag (meer dan ongeveer 1,5 uur verschil in slaaptijd) maken slechtere voedselkeuzes, hebben meer ontsteking en een ander microbioom. — [[0432 - Leading Nutritional Scientist Seed Oils Are Not Bad For You! Eating This]] `1:00:27`
 
 ## Verwant
-[[Time-restricted eating]], [[Sleep]], [[Circadian disruption]], [[Melatonin]], [[Discipline equation]], [[Intimacy]], [[Sleep debt]], [[Motivation]], [[Polarized training]], [[Zone 2 training]], [[Parasympathetic nervous system]], [[Leadership]], [[Non-neutrality]], [[Insulin resistance]], [[Growth hormone]]
+[[Time-restricted eating]], [[Sleep]], [[Motivation]], [[Longevity]], [[Executive function]], [[Growth mindset]], [[Physiological sigh]], [[Psychological safety]], [[Chronotype]], [[Intimacy]], [[Dopamine]], [[Discipline equation]], [[Parasympathetic nervous system]], [[Melatonin]], [[Cortisol]]

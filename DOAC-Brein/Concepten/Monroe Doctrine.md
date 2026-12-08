@@ -15,4 +15,4 @@ afleveringen: 2
 - Het National Defense Strategy-document uit het Pentagon beschrijft vier punten: het Westelijk Halfrond controleren, bondgenoten (NATO, Zuid-Korea, Japan) meer laten betalen, China economisch wurgen via de Straat van Malakka en het eerste eilandenketen, en de Amerikaanse defensie-industrie versterken (bijv. autofabrikanten in Detroit op wapens laten overschakelen). ⚠️ — [[0578 - WW3 Expert This Could Trigger Global Starvation]] `19:19`
 
 ## Verwant
-[[Parenting]], [[Consequences over feelings]], [[GDP per capita]], [[Chaos and order]], [[Capital flight]], [[Socialism]], [[Net zero]], [[Leadership]], [[Nuclear proliferation]], [[Sphere of influence]], [[Welfare state]], [[Rules-based order]], [[Power vacuum]], [[Multipolar world]], [[Elite overproduction]]
+[[Immigration]], [[Net zero]], [[Elite overproduction]], [[GDP per capita]], [[Socialism]], [[Automation]], [[Capital flight]], [[Nuclear deterrence]], [[Universal basic income]], [[Nuclear proliferation]], [[Tax base]], [[Accelerationism]], [[Multipolar world]], [[Artificial intelligence]], [[Rules-based order]]

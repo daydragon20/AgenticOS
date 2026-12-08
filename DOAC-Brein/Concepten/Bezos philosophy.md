@@ -12,4 +12,4 @@ afleveringen: 1
 - Hij pakte bits uit Bezos' filosofie dat normen onredelijk hoog moeten zijn, zonder het hele raamwerk, waardoor hij onrealistische deadlines stelde. De intentie was goed, het effect was dat hij mensen te ver duwde. — [[0157 - Brewdog Founder The Untold Story Of One Britain’s Fastest Growing Compani]] `1:08:19`
 
 ## Verwant
-[[Accountability]], [[Crowdfunding]], [[Stockdale paradox]], [[Motivation]], [[Politics]], [[Leadership]], [[Self-awareness]], [[Loneliness]], [[Imposter syndrome]], [[Strategy]], [[Finance]], [[Vulnerability]], [[Burnout]], [[Product-market fit]], [[Childhood trauma]]
+[[Motivation]], [[Bootstrapping]], [[Marketing]], [[Breathwork]], [[Childhood trauma]], [[Constraints]], [[Community]], [[Loneliness]], [[Team building]], [[Product-market fit]], [[Entrepreneurship]], [[Mistakes]], [[Imposter syndrome]], [[Self-awareness]], [[Burnout]]

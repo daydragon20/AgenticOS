@@ -1,14 +1,15 @@
 ---
 type: concept
-afleveringen: 5
+afleveringen: 6
 ---
 # First impression
 
-*Komt voor in 5 aflevering(en).*
+*Komt voor in 6 aflevering(en).*
 
 ## Hoe gasten het zien
 - Eerst fun, trust en respect tonen (binnen ~60 seconden), daarna pas interesse tonen. — [[0435 - Charisma Teacher Psychology Of Why People Don't Like You! People Are Attr]]
 - Een eerste indruk ontstaat zodra iemand je ziet (niet pas als je praat) en is voor persoonlijkheidstrekken ongeveer 76% accuraat volgens onderzoek dat Vanessa noemt. — [[0460 - NEW Body Language Expert When You Do This You Look like A Loser...(Sorry]]
+- Uiterlijk en tijdigheid bepalen eerste indrukken; kleding is volgens haar een uiting van waardigheid en zelfrespect. — [[0524 - Kamala Harris America Is At Breaking Point & I'm Deeply Concerned About T]]
 
 ## Advies
 - **Toon fun, trust en respect voor je interesse toont.** — Oprechte interesse zonder status levert geen goede indruk op. — [[0435 - Charisma Teacher Psychology Of Why People Don't Like You! People Are Attr]] `18:04`
@@ -22,6 +23,7 @@ afleveringen: 5
 - **Gebruik een echte achtergrond met gespreksprikkels en niet een vervaagde of nep-achtergrond.** — Nepachtergronden zijn afleidend en kunnen onauthentiek overkomen. — [[0460 - NEW Body Language Expert When You Do This You Look like A Loser...(Sorry]] `34:58`
 - **Ga naar plekken en activiteiten waar je gedijt.** — Anderen voelen je vibe; je kunt je ongemak niet verbergen. — [[0460 - NEW Body Language Expert When You Do This You Look like A Loser...(Sorry]] `2:01:36`
 - **Kleed je professioneel.** — Studies (volgens Codie) tonen 20-40% meer inkomen voor vrouwen met make-up en 15-18% voor mannen in pak. — [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]] `01:45:18`
+- **Kom op tijd en verzorg je verschijning voor belangrijke ontmoetingen.** — Eerste indrukken tellen en mensen letten op punctualiteit. — [[0524 - Kamala Harris America Is At Breaking Point & I'm Deeply Concerned About T]] `26:42`
 
 ## Inzichten
 - Chirurgen met laag gescoorde warmte en competentie in 10 seconden stemfragmenten (gemaskeerd zodat alleen toon hoorbaar was) hadden de meeste aansprakelijkheidsclaims; we klagen over onze indruk van vaardigheid, niet over de vaardigheid zelf. — [[0414 - The Body Language Expert Stop Using This, It’s Making People Dislike You,]] `1:11:16`
@@ -41,6 +43,7 @@ afleveringen: 5
 - Vertrouw je 'vibe' of intuïtie bij een date, een sollicitant of een team; zoek situaties waarin je gedijt zodat je uitstraling klopt. — [[0460 - NEW Body Language Expert When You Do This You Look like A Loser...(Sorry]] `2:01:36`
 - Aura is te leren: kijk jezelf in de spiegel, kleed je voor het doel en houd oogcontact met wie praat. De eerste 60 seconden bepalen de verdere relatie, of het nu een bankier, partner of echtgenoot is. — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `27:18`
 - Studies (Harvard, Stanford, Oxford of Cambridge, volgens Codie) tonen dat vrouwen die make-up dragen 20-40% meer verdienen; mannen in pak 15-18% meer; vrouwen halen meer uit professionele kleding dan mannen. ⚠️ — [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]] `01:45:18`
+- Uiterlijk doet er helaas toe voor de eerste indruk; mensen kijken of je op tijd bent en oordelen over je karakter. Kleden is voor haar een uiting van waardigheid en zelfrespect. — [[0524 - Kamala Harris America Is At Breaking Point & I'm Deeply Concerned About T]] `26:42`
 
 ## Protocollen
 - **Eerste indruk (competentie en warmte)**: Zwaai met open handpalm bij binnenkomst. → Zet je gezicht licht omhoog met oprechte glimlach. → Schouders naar beneden en achter, oorlel ver van schouder. → Hoek je lichaam en tenen naar de ander. → Maak oogcontact aan het einde van je zinnen (60-70%). → Spreek je naam of prijs uit met neerwaartse intonatie. — [[0414 - The Body Language Expert Stop Using This, It’s Making People Dislike You,]] `43:25`
@@ -48,4 +51,4 @@ afleveringen: 5
 - **Zoom-eerste-indruk**: Camera aan en minstens 90 cm van je neus. → Lichaam naar camera, zwaai of zeg een warme begroeting. → Heb een korte anekdote of vraag klaar. → Mik op 50% oogcontact met de persoon en 50% met camera. → Gebruik een echte achtergrond met gespreksprikkels. — [[0460 - NEW Body Language Expert When You Do This You Look like A Loser...(Sorry]] `30:18`
 
 ## Verwant
-[[Communication]], [[Active listening]], [[Charisma]], [[Confidence]], [[Intuition]], [[Body language]], [[Authenticity]], [[Resilience]], [[Entrepreneurship]], [[Attraction]], [[Warmth and competence]], [[Career]], [[Lie detection]], [[Public speaking]], [[Loneliness]]
+[[Communication]], [[Active listening]], [[Resilience]], [[Entrepreneurship]], [[Body language]], [[Intuition]], [[Confidence]], [[Charisma]], [[Authenticity]], [[Microexpression]], [[Loneliness]], [[Dating]], [[Attraction]], [[Career]], [[Eye contact]]

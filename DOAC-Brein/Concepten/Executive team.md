@@ -15,4 +15,4 @@ afleveringen: 1
 - Na vertrek van Fred moest hij een professioneel executive team bouwen; bedrijven hebben meerdere 'oprichtingsmomenten'. Door extreme volatiliteit (500% groei, dan -100%) zat het jonge team boven zijn macht en haalde hij ervaren executives, wat tot botsingen en vertrek leidde. — [[0161 - Coinbase Founder The Crazy Journey Of Building A $100 Billion Company Bri]] `1:03:23`
 
 ## Verwant
-[[Parenting]], [[Resource allocation]], [[Habit]], [[Delegation]], [[Cryptocurrency]], [[Inflation]], [[Security]], [[Motivation]], [[Interview]], [[Introversion]], [[Leadership]], [[Innovation]], [[Fear-based motivation]], [[Executive coaching]], [[Vulnerability]]
+[[Motivation]], [[Y Combinator]], [[Resilience]], [[Self-doubt]], [[Hiring]], [[Layoff]], [[Risk tolerance]], [[Inflation]], [[Marketplace]], [[Relationships]], [[Habit]], [[Regulation]], [[Media literacy]], [[Interview]], [[Product-market fit]]

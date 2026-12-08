@@ -68,4 +68,4 @@ afleveringen: 10
 - **Plastic uit de keuken halen**: Gooi zwart plastic en plastic spatels weg → Zet hete en zure producten (saus, ketchup, mosterd) in glas → Gebruik pannen zonder antiaanbaklaag en een roestvrijstalen blender → Kies glazen of papieren verpakking voor afhaaleten → Plaats een omgekeerde-osmosefilter en vul mineralen aan → Vermijd kassabonnen en blikvoedsel — [[0567 - Are You Aging Faster Than You Think The Peak Span Test You've Never Heard]] `55:25`
 
 ## Verwant
-[[Sleep]], [[Exercise]], [[Mitochondria]], [[Cancer]], [[Endocrine disruptor]], [[Ketosis]], [[Inflammation]], [[Testosterone]], [[Alcohol]], [[Stress]], [[Glutamine]], [[Fertility]], [[Gut microbiome]], [[Intermittent fasting]], [[Polyphenols]]
+[[Endocrine disruptor]], [[Sleep]], [[Exercise]], [[Mitochondria]], [[Cancer]], [[Glutamine]], [[Ketosis]], [[Inflammation]], [[Testosterone]], [[Alcohol]], [[Stress]], [[Fertility]], [[Intermittent fasting]], [[Polyphenols]], [[Gut microbiome]]

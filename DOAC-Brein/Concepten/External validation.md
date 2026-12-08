@@ -17,4 +17,4 @@ afleveringen: 2
 - Zichzelf gelukkig laten maken door lof of kritiek van anderen is fragiel: bij complimenten voel je je geweldig, bij kritiek waardeloos, en dan grijp je naar een 'junk happiness'-gewoonte (Instagram, gokken, drank, porno). — [[0129 - Dr Rangan Chatterjee 3 Steps To Core Happiness]] `50:14`
 
 ## Verwant
-[[Career]], [[Loneliness]], [[Identity]], [[Passion]], [[Leadership]], [[Thought observation]], [[Vulnerability]], [[Social expectations]], [[Failure]], [[Relationships]], [[Heartbreak]], [[Emotional regulation]], [[Soulmate]], [[Cancel culture]], [[Comparison]]
+[[Loneliness]], [[Identity]], [[Career]], [[Emotional regulation]], [[Love languages]], [[Comparison]], [[Resilience]], [[Ambition]], [[Social expectations]], [[Personal responsibility]], [[Relationships]], [[Creativity]], [[Exercise]], [[Soulmate]], [[Fertility]]

@@ -17,4 +17,4 @@ afleveringen: 1
 - Bij de ADHD-studies uit de jaren 80 tot 2000 in Europa had een weinig-voedingsmiddelendieet een respons van 62 tot 82%; in sommige studies verdween de ADHD bij ongeveer 70% binnen weken. Het toont niet welk voedsel het probleem was, maar dat voeding het probleem kan zijn. ⚠️ — [[0429 - Keto Diet Specialist What The Keto Diet Is Really Doing To Your Body! Can]] `54:35`
 
 ## Verwant
-[[Keto flu]], [[Insulin resistance]], [[Epilepsy]], [[Metabolic psychiatry]], [[Bipolar disorder]], [[Weight loss]], [[Electrolytes]], [[Neuroinflammation]], [[Food addiction]], [[Dietary fibre]], [[Seed oils]], [[Metabolic flexibility]], [[Oxidative stress]], [[ADHD]], [[Anxiety]]
+[[Food addiction]], [[Electrolytes]], [[Seed oil]], [[Ketone meter]], [[ADHD]], [[Cortisol]], [[Intermittent fasting]], [[Vegan diet]], [[Weight loss]], [[Oxidative stress]], [[Metabolic flexibility]], [[Anxiety]], [[Keto flu]], [[Continuous glucose monitor]], [[Insulin]]

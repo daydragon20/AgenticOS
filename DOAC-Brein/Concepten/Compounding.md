@@ -25,4 +25,4 @@ afleveringen: 5
 - Hard werken is volgens hem de belangrijkste vaardigheid voor jongeren, belangrijker dan programmeur of arts worden; topatleten verschillen van de rest doordat ze keihard en gedisciplineerd werken, en het voordeel stapelt zich op. — [[0557 - Why Did 9 Million Uber Drivers Just Get This Warning From Their CEO]] `51:28`
 
 ## Verwant
-[[Goal setting]], [[Relationships]], [[Resilience]], [[Purpose]], [[Loss aversion]], [[Discipline]], [[Geluk]], [[Self-awareness]], [[Imposter syndrome]], [[Prioritization]], [[Social comparison]], [[Comfort zone]], [[Meaning of life]], [[Optimism]], [[Hobbies]]
+[[Goal setting]], [[Resilience]], [[Relationships]], [[Loss aversion]], [[Purpose]], [[Social comparison]], [[Ambition]], [[Hobbies]], [[Identity]], [[Hedonic adaptation]], [[Prioritization]], [[Acceptance]], [[Imposter syndrome]], [[Self-awareness]], [[Envy]]

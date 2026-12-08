@@ -1,12 +1,13 @@
 ---
 type: concept
-afleveringen: 8
+afleveringen: 9
 ---
 # Time-restricted eating
 
-*Komt voor in 8 aflevering(en).*
+*Komt voor in 9 aflevering(en).*
 
 ## Hoe gasten het zien
+- Je eetvenster inkorten tot ongeveer 10 uur per dag zonder te veranderen wat je eet. — [[0209 - Doctor Tim Spector The Shocking New Truth About Weight Loss, Calories & D]]
 - Alleen eten tussen 06:00 en 11:00 zodat er meer dan 8 uur vasten is voor bedtijd. — [[0269 - The Man That’s Ageing Backwards “I Use My Son’s Blood To Reverse My Age!]]
 - Alle calorieën binnen een vast venster van 8-12 uur eten, afgestemd op de licht-donkercyclus; geen calorierestrictie. — [[0313 - The Fitness Scientist Even A Little Alcohol Is Hurting Your Health!, Late]]
 - Binnen een beperkt tijdvenster eten; helpt vooral door onbewust minder calorieën, met een klein extra effect onafhankelijk van calorieën. — [[0432 - Leading Nutritional Scientist Seed Oils Are Not Bad For You! Eating This]]
@@ -17,6 +18,7 @@ afleveringen: 8
 - Een nachtelijke vastenperiode van 12-14 uur geeft de darm rust en verbetert de darmwand en stofwisseling. — [[0549 - The Microbiome Doctor Doctors Were Wrong! The 3 Foods You Should Eat For]]
 
 ## Advies
+- **Probeer time restricted eating: eet binnen ongeveer 10 uur per dag.** — Geeft de darm rust, met mogelijk betere stemming, energie, minder ontsteking en minder reflux. — [[0209 - Doctor Tim Spector The Shocking New Truth About Weight Loss, Calories & D]] `35:04`
 - **Eet de laatste maaltijd uren voor het slapen.** — Slapen op een lege maag geeft hem een lage rusthartslag (~45) en betere diepe slaap. — [[0269 - The Man That’s Ageing Backwards “I Use My Son’s Blood To Reverse My Age!]] `45:08`
 - **Eet binnen een venster van 8-10 uur en stop 2-3 uur voor het slapen.** — Betere metabole uitkomsten en betere slaap-herstelmarkers. — [[0313 - The Fitness Scientist Even A Little Alcohol Is Hurting Your Health!, Late]] `27:13`
 - **Eet het grootste deel van je calorieën en veel eiwit vroeg op de dag.** — Lichaam metaboliseert voedsel beter na het opstaan. — [[0313 - The Fitness Scientist Even A Little Alcohol Is Hurting Your Health!, Late]] `1:26:34`
@@ -31,6 +33,10 @@ afleveringen: 8
 - **Geef je darm een nachtelijke rustperiode.** — Verbetert de darmwand en stofwisseling; wees flexibel, een derde vindt het te zwaar. — [[0549 - The Microbiome Doctor Doctors Were Wrong! The 3 Foods You Should Eat For]] `1:08:53`
 
 ## Inzichten
+- Time restricted eating (eetvenster van ongeveer 10 uur) geeft volgens Spector een kleine gewichtsdaling, lagere ontsteking en meer energie en betere stemming; in de Zoe Health-studie (130.000 aanmeldingen) verbeterden stemming en energie en daalde de honger in twee weken, vooral doordat mensen minder snackten. — [[0209 - Doctor Tim Spector The Shocking New Truth About Weight Loss, Calories & D]] `35:04`
+- Mechanisme: het lichaam herstelt 's nachts; als je de darm circa 14 uur laat rusten, kunnen microben als schoonmaakteam de darmwand opruimen en ontsteking verlagen. ⚠️ — [[0209 - Doctor Tim Spector The Shocking New Truth About Weight Loss, Calories & D]] `36:35`
+- Time restricted eating past niet bij iedereen: snackers vinden het moeilijk, anderen merken dat ze 's ochtends geen honger hebben. Spector zelf sliep beter en kreeg meer reflux-klachten door laat eten. — [[0209 - Doctor Tim Spector The Shocking New Truth About Weight Loss, Calories & D]] `37:39`
+- Koffie verbetert sportprestaties met ongeveer 1% en is toegestaan tijdens vasten als je het zwart drinkt. — [[0209 - Doctor Tim Spector The Shocking New Truth About Weight Loss, Calories & D]] `56:49`
 - Voor hem werkt een laatste maaltijd om 11:00 het best: meer dan acht uur spijsvertering voor bedtijd, na honderden zelfexperimenten. Anderen slapen volgens hem beter met later eten, dus het is een datapunt en geen wet. — [[0269 - The Man That’s Ageing Backwards “I Use My Son’s Blood To Reverse My Age!]] `45:08`
 - Time-restricted eating is iets anders dan intermittent fasting: het gaat om timing ten opzichte van licht en donker, niet om minder calorieën. Eten binnen een venster van 8-12 uur geeft duidelijk betere metabole uitkomsten. — [[0313 - The Fitness Scientist Even A Little Alcohol Is Hurting Your Health!, Late]] `25:37`
 - In Whoop-data zijn slaap en herstel 'exponentieel' beter als je minstens 3 uur voor het slapen stopt met eten. Het lichaam metaboliseert voedsel beter dicht bij het opstaan. — [[0313 - The Fitness Scientist Even A Little Alcohol Is Hurting Your Health!, Late]] `26:41`
@@ -47,6 +53,7 @@ afleveringen: 8
 - Een lange nachtelijke vastenperiode geeft de darm rust, verbetert de darmwand (minder lek en ontsteking) en laat microben opruimen. In een Zoe-studie met meer dan 100.000 mensen haakte een derde af bij 14 uur, een derde bleef het na twee jaar doen en een derde deed het soms. — [[0549 - The Microbiome Doctor Doctors Were Wrong! The 3 Foods You Should Eat For]] `1:08:22`
 
 ## Protocollen
+- **Time restricted eating**: Kies een eetvenster van ongeveer 10 uur (bijv. 11:00-21:00 of 08:00-18:00) → Verander niet wat je eet, alleen wanneer → Drink buiten het venster alleen zwarte koffie of thee → Eet niet vlak voor het slapen → Pas aan op je ritme en volgens je eigen reactie — [[0209 - Doctor Tim Spector The Shocking New Truth About Weight Loss, Calories & D]] `35:04`
 - **Blueprint dagritme**: Drink 's ochtends als eerste de 'Green Giant'-drank → Neem ongeveer 60 pillen → Train een uur → Eet 'super veggie' (broccoli, bloemkool, zwarte linzen, knoflook, gember, hennepzaad, olijfolie, donkere chocolade, maitake) → Wacht een uur, eet nutty pudding (macadamia, lijnzaad, zonnebloem, granaatappelsap, bessen, erwteneiwit) → Wacht nog een uur en eet de derde maaltijd (o.a. 3 eetlepels olijfolie, avocado) → Klaar voor de dag om 11:00; ongeveer 2.250 kcal; naar bed om 20:30 — [[0269 - The Man That’s Ageing Backwards “I Use My Son’s Blood To Reverse My Age!]] `1:14:21`
 - **Circadiaans fundament (Holmes' dagroutine)**: Sta elke dag op dezelfde tijd op (Holmes rond 06:00). → Ga binnen 5-20 minuten naar buiten in fel daglicht. → Eet binnen een venster van ~10 uur, eiwitrijk en vroeg, stop 2-3 uur voor bed. → Beperk kunstlicht na zonsondergang en dim het huis. → Lig om 21:15-21:30 in bed, lees 30-45 minuten in zacht licht uit een gedrukt boek, slaap rond 22:00 met slaapmasker. → Kort dutje voor 13:30 (30-60 min) bij een korte nacht. — [[0313 - The Fitness Scientist Even A Little Alcohol Is Hurting Your Health!, Late]] `22:26`
 - **Eetvenster van 10 uur (BIG IF)**: Kies je eerste en laatste maaltijd binnen 10 uur, bijvoorbeeld 10:00 tot 20:00. → Houd het consistent en pas het aan je sociale leven aan. → Na twee weken kan je energie en stemming verbeteren. — [[0432 - Leading Nutritional Scientist Seed Oils Are Not Bad For You! Eating This]] `56:47`
@@ -55,4 +62,4 @@ afleveringen: 8
 - **Acht regels voor darmgezondheid (Spector)**: Eet bewust → Eet 30 planten per week → Eet drie porties gefermenteerd voedsel per dag → Pivot je eiwit naar bonen, peulvruchten, paddenstoelen en volle granen → Denk kwaliteit, niet calorieën → Vermijd ultrabewerkt voedsel met hoog risico → Eet veel kleuren en bittere planten (polyfenolen) → Geef je darm rust: 12-14 uur nachtelijk vasten, eetvenster ongeveer 10 uur — [[0549 - The Microbiome Doctor Doctors Were Wrong! The 3 Foods You Should Eat For]] `24:58`
 
 ## Verwant
-[[Sleep]], [[Circadian rhythm]], [[Alcohol]], [[Insulin resistance]], [[Intermittent fasting]], [[Vitamin D]], [[Inflammation]], [[Gut microbiome]], [[Depression]], [[Longevity]], [[Melatonin]], [[Protein]], [[Parkinson's disease]], [[Dementia]], [[Omega-3]]
+[[Circadian rhythm]], [[Sleep]], [[Intermittent fasting]], [[Gut microbiome]], [[Polyphenols]], [[Depression]], [[Alcohol]], [[Insulin resistance]], [[Vitamin D]], [[Inflammation]], [[Exercise]], [[Fermented food]], [[Gut-brain axis]], [[Ultra-processed food]], [[Ketogenic diet]]

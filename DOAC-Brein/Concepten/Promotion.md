@@ -18,4 +18,4 @@ afleveringen: 1
 - De vraag 'doe je liever zelf het werk of ben je liever verantwoordelijk voor andermans werk?' voorspelt volgens hem goed wie een goede manager wordt, omdat mensen er eerlijk op antwoorden (50.000 keer gesteld). ⚠️ — [[0140 - How To Find Ultimate Fulfilment At Work Marcus Buckingham]] `1:24:02`
 
 ## Verwant
-[[Employee engagement]], [[Meditation]], [[Teams]], [[Communicatie & invloed]], [[Marketing & sales]], [[Check-in]], [[Person-job fit]], [[Manager]], [[Burnout]], [[Open-ended questions]], [[Theory X and Y]], [[Feedback]], [[Psychometrics]], [[Growth mindset]], [[Active listening]]
+[[Active listening]], [[Marketing & sales]], [[Carrière & werk]], [[Employee engagement]], [[Check-in]], [[Growth mindset]], [[Flow]], [[Relationships]], [[Panic attack]], [[Idiosyncratic rater effect]], [[Communicatie & invloed]], [[Manager]], [[Ouderschap & opvoeding]], [[Red threads]], [[Love at work]]

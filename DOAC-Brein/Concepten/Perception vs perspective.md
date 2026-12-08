@@ -20,4 +20,4 @@ afleveringen: 1
 - Een koffiezaak moet denken vanuit de klant (bijvoorbeeld een nieuwe moeder) in plaats van vanuit het eigen product; anders bouw je je eigen kleine shed. — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]] `38:23`
 
 ## Verwant
-[[Courage]], [[Sense making]], [[Know-like-trust]], [[Leadership]], [[Get quiet]], [[Trauma]], [[Windows and doors]], [[Polarization]], [[Geopolitics]], [[RICE framework]], [[Sales]], [[Four Cs of influence]], [[Mortality]], [[Labeling theory]], [[Transactional relationships]]
+[[Sense making]], [[Labeling theory]], [[Four Cs of influence]], [[Marketing]], [[Social capital]], [[Courage]], [[Transactional relationships]], [[Know-like-trust]], [[Excellence through execution]], [[Geopolitics]], [[Mortality]], [[Windows and doors]], [[Entrepreneurship]], [[Conspiracy theory]], [[RICE framework]]

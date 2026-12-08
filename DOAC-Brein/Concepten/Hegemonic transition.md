@@ -14,4 +14,4 @@ afleveringen: 1
 - Het werkelijke langetermijngevolg is erosie van Amerika's voorrangspositie: tarieven, druk op Groenland, het weghalen van Maduro, 40 biljoen dollar schuld en bondgenoten die zich afkeren, terwijl China in AI doorgroeit. ⚠️ — [[0562 - Are We Trapped In An Unwinnable War With Iran]] `1:23:23`
 
 ## Verwant
-[[Air power]], [[Escalation trap]], [[Nuclear proliferation]], [[Intelligence]], [[Horizontal escalation]], [[Escalation of commitment]], [[Enriched uranium]], [[Sunk cost]], [[Suicide terrorism]], [[Regime change]], [[Adaptive systems]], [[Decapitation strike]], [[Political violence]], [[Strait of Hormuz]], [[Nuclear deal]]
+[[Escalation of commitment]], [[War of choice]], [[Regime change]], [[Nuclear proliferation]], [[Air power]], [[Intelligence]], [[Escalation trap]], [[Nuclear deal]], [[Legacy]], [[Political violence]], [[Strait of Hormuz]], [[Sunk cost]], [[Enriched uranium]], [[Domestic politics]], [[Adaptive systems]]

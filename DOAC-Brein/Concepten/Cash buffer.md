@@ -24,4 +24,4 @@ afleveringen: 1
 - **Eenvoudige beleggingsroutine (Housel)**: Hou je vermogen in cash, een huis en indexfondsen (eventueel een paar aandelen) → Gebruik één bankrekening en één brokerrekening → Koop elke maand hetzelfde bedrag indexfondsen, wat de markt ook doet → Houd bewust meer cash dan comfortabel voelt → Kijk er zo min mogelijk naar en verkoop nooit uit emotie — [[0296 - The Savings Expert “Do Not Buy A House!”, How To Turn £100 Into £1.5m Wit]] `45:53`
 
 ## Verwant
-[[Compound interest]], [[Wealth]], [[Independence]], [[Long tail]], [[Savings rate]], [[Social comparison]], [[Exponential thinking]], [[Forecasting]], [[Home ownership]], [[Storytelling]], [[Index fund]], [[Complacency]], [[Autonomy]], [[Overconfidence]], [[Hedonic adaptation]]
+[[Social comparison]], [[Storytelling]], [[Resilience]], [[Wealth]], [[Home ownership]], [[Financial independence retire early]], [[Endurance]], [[Dollar cost averaging]], [[Compound interest]], [[Hedonic adaptation]], [[Humility]], [[Savings rate]], [[Forecasting]], [[Exponential thinking]], [[Index fund]]

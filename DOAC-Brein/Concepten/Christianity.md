@@ -25,4 +25,4 @@ afleveringen: 3
 - Hij start een Bijbelserie op zijn podcast, begonnen met Kardinaal Burke, na de nacht ervoor met bovennatuurlijke gebeurtenissen; hij beschouwt dat als een teken. ⚠️ — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]] `1:18:16`
 
 ## Verwant
-[[Artificial intelligence]], [[Love]], [[Geopolitics]], [[Fatherhood]], [[Therapy]], [[Addiction]], [[Meditation]], [[Perception]], [[Curiosity]], [[Non-attachment]], [[Ethics of technology]], [[Simulation theory]], [[Spacetime]], [[Suffering]], [[Conscious agent theory]]
+[[Artificial intelligence]], [[Love]], [[Fatherhood]], [[Geopolitics]], [[Therapy]], [[Addiction]], [[Conscious agent theory]], [[Society]], [[Active inference]], [[Creativity]], [[Non-attachment]], [[Suffering]], [[Fitness payoff]], [[Spirituality]], [[Identity]]

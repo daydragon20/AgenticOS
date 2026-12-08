@@ -9,4 +9,4 @@ Ultra-endurance atleet, voormalig advocaat en gastheer van The Rich Roll Podcast
 - [[0254 - How To TRANSFORM Your Life At Any Moment The Alcoholic Lawyer That Became]] — Rich vertelt hoe hij van een alcoholverslaafde, gepeste jongen en advocaat een van de fitste mannen ter wereld werd, en wat hij uit 800 gesprekken leerde over transformatie
 
 ## Belangrijkste concepten
-[[Addiction]], [[Alcoholism]], [[Recovery]], [[Willingness]], [[Rock bottom]], [[Codependency]], [[Boundaries]], [[Comfort zone]], [[Discipline]], [[Boredom]], [[Digital addiction]], [[Work-life balance]], [[Obsession]], [[Intuition]], [[Habits]]
+[[Addiction]], [[Alcohol]], [[Recovery]], [[Willingness]], [[Rock bottom]], [[Codependency]], [[Boundaries]], [[Comfort zone]], [[Discipline]], [[Boredom]], [[Digital addiction]], [[Work-life balance]], [[Obsession]], [[Intuition]], [[Habit]]

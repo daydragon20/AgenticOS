@@ -56,4 +56,4 @@ afleveringen: 9
 - **Notities na elke ontmoeting**: Schrijf direct na afloop op: namen, familie, details, wie je introduceerde, wat er gebeurde. → Gebruik een korte notatie in je telefoon of agenda. → Bekijk de notities vlak voor een volgende ontmoeting. → Noem later een detail om mensen te verrassen. — [[0522 - Oz Pearlman (Mentalist) This Small Mistake Makes People Dislike You! They]] `21:10`
 
 ## Verwant
-[[Exercise]], [[Confidence]], [[Neuroplasticity]], [[Motivation]], [[Aging]], [[Attention]], [[Resilience]], [[Happiness]], [[Grief]], [[Gratitude]], [[Anxiety]], [[Depression]], [[Entrepreneurship]], [[Creativity]], [[Sleep]]
+[[Exercise]], [[Confidence]], [[Neuroplasticity]], [[Motivation]], [[Resilience]], [[Attention]], [[Aging]], [[Gratitude]], [[Happiness]], [[Grief]], [[Entrepreneurship]], [[Anxiety]], [[Depression]], [[Habit]], [[Creativity]]

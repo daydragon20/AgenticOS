@@ -21,4 +21,4 @@ afleveringen: 1
 - **Verlies behandelen**: Erken dat je hebt verloren en zeg het → Analyseer waarom → Ga door naar de volgende poging (losing, learning, next) — [[0557 - Why Did 9 Million Uber Drivers Just Get This Warning From Their CEO]] `21:59`
 
 ## Verwant
-[[Exponential growth]], [[Reskilling]], [[Autonomous vehicles]], [[Leadership]], [[Curiosity]], [[Risk taking]], [[Compounding]], [[Purpose]], [[Work-life balance]], [[Stoicism]], [[Career planning]], [[Relationships]], [[Turnaround]], [[Productivity]], [[Goal setting]]
+[[Compounding]], [[Fatherhood]], [[Resilience]], [[Work-life balance]], [[Relationships]], [[Universal basic income]], [[Turnaround]], [[Productivity]], [[Stoicism]], [[Information flow]], [[Artificial intelligence]], [[Radical candor]], [[Pattern recognition]], [[Reskilling]], [[Job displacement]]

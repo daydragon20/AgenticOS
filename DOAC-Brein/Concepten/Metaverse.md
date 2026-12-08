@@ -16,4 +16,4 @@ afleveringen: 1
 - Bewust ontworpen vangrails in de metaverse: een persoonlijke grensruimte van ongeveer 1,2 meter die anderen wegduwt, en een avatar-systeem met enorme diversiteit. — [[0169 - VP Of Meta Running A Trillion Dollar Business With An Incurable Illness N]] `1:14:27`
 
 ## Verwant
-[[Parenting]], [[Habit]], [[Vision]], [[Mentorship]], [[Intentionality]], [[Adaptability]], [[Leadership]], [[Curiosity]], [[Workplace culture]], [[Career development]], [[Inflammation]], [[Imposter syndrome]], [[Vulnerability]], [[Personalized advertising]], [[Ethics]]
+[[Peer support]], [[Expectation management]], [[Resilience]], [[Catastrophizing]], [[Learning]], [[Psychological safety]], [[Work-life balance]], [[Preparation]], [[Relationships]], [[Habit]], [[Ethics]], [[Vision writing]], [[Exercise]], [[Confidence]], [[Adaptability]]

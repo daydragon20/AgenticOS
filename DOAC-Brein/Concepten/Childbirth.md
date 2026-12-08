@@ -12,4 +12,4 @@ afleveringen: 1
 - Bevallen staand of op handen en knieën zou beter zijn omdat het stuitbeen anders de weg blokkeert; zijn vrouw beviel staand, zonder pijnstilling. ⚠️ — [[0152 - Example The Dark Side Of Money & Fame]] `43:20`
 
 ## Verwant
-[[Parenting]], [[Infidelity]], [[Meditation]], [[Boundaries]], [[Stress]], [[Mentorship]], [[Miscarriage]], [[Fitness]], [[Honesty]], [[Loneliness]], [[Competition]], [[Self-medication]], [[Timing]], [[Immune system]], [[Music industry]]
+[[Nature]], [[Resilience]], [[Marketing]], [[Breathwork]], [[Miscarriage]], [[Relationships]], [[Recovery]], [[ADHD]], [[Loneliness]], [[Creativity]], [[Spirituality]], [[Running]], [[Music industry]], [[Competition]], [[Breastfeeding]]

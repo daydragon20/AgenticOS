@@ -22,4 +22,4 @@ afleveringen: 3
 - Wie in de lente en zomer plant en werkt, oogst in de herfst met meer kennis, relaties en efficientie; wie dat niet deed, 'weent' in de herfst. — [[0546 - Tony Robbins No One Is Ready For What's Coming! Why The Next Decade Will]] `32:27`
 
 ## Verwant
-[[Meaning]], [[Self-awareness]], [[Work-life balance]], [[Relationships]], [[Commitment]], [[Social media]], [[Ego]], [[Addiction]], [[Legacy]], [[Love]], [[Parenting]], [[Psychedelics]], [[Intimacy]], [[Present moment]], [[Delegation]]
+[[Commitment]], [[Work-life balance]], [[Relationships]], [[Self-awareness]], [[Social media]], [[Legacy]], [[Love]], [[Ego]], [[Meaning]], [[Addiction]], [[Social comparison]], [[Emotional regulation]], [[Motivation]], [[Gold medal syndrome]], [[Forgiveness]]

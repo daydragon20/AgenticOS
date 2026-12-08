@@ -10,4 +10,4 @@ afleveringen: 1
 - Assets, intelligentie en kapitaal worden digitaal; Saylor noemt digitaal kapitaal, digitale intelligentie en een digitale treasury. — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]]
 
 ## Verwant
-[[Compound interest]], [[Status hierarchy]], [[First-mover advantage]], [[Credibility]], [[Inflation]], [[Diversification]], [[Scarcity]], [[Capital asset]], [[Real estate]], [[Purpose]], [[Product-market fit]], [[Failure]], [[Index fund]], [[Convertible bond]], [[Engineering]]
+[[Keeping promises]], [[Fiat currency]], [[Diminishing returns]], [[Bitcoin]], [[Inflation]], [[Convertible bond]], [[Real estate]], [[Capital asset]], [[Creativity]], [[Virality]], [[Long-termism]], [[Exercise]], [[Product-market fit]], [[Abundance]], [[Compound interest]]

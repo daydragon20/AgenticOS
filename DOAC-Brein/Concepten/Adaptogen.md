@@ -13,4 +13,4 @@ afleveringen: 2
 - **Gebruik ashwagandha en rhodiola bij stress of verhoogd cortisol.** — Adaptogenen die cortisol stabiliseren. — [[0552 - Cognitive Decline Expert The Disease That Starts in Your 30s but Kills Yo]] `01:06:57`
 
 ## Verwant
-[[Menopause]], [[Hormone replacement therapy]], [[Vitamin D]], [[Estrogen]], [[Cortisol]], [[Ketogenic diet]], [[Sleep]], [[Circadian rhythm]], [[Sexual response]], [[Meditation]], [[Stress]], [[Women's health gap]], [[Attachment style]], [[Autonomic nervous system]], [[Precision medicine]]
+[[Vitamin D]], [[Cortisol]], [[Hormone replacement therapy]], [[Estrogen]], [[Sleep]], [[Circadian rhythm]], [[Ketogenic diet]], [[Menopause]], [[Perimenopause]], [[Sexual desire]], [[Athletic performance]], [[Intuition]], [[Hormone balance]], [[Breathwork]], [[Gut health]]

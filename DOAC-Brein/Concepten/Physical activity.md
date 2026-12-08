@@ -58,4 +58,4 @@ afleveringen: 3
 - **Stap voor stap van nul naar meer beweging**: Begin met ongeveer 1000 stappen en ga naar 2-4 duizend per dag. → Loop bijvoorbeeld naar de lunch in plaats van te bestellen. → Bouw rustig op naar 4-5 duizend stappen; vermijd te snel te intens beginnen. → Hou het vol tot de fitheid de beloning (goed gevoel) laat komen. — [[0323 - The Brain Professor Popular Treat Now Considered Deadlier Than Smoking!,]] `26:27`
 
 ## Verwant
-[[Diet]], [[Prevention]], [[Alzheimer's disease]], [[Cancer]], [[Sedentary behavior]], [[Habit formation]], [[Mismatch disease]], [[Depression]], [[Sleep]], [[Senescence]], [[Workplace]], [[Blood sugar]], [[Commitment contract]], [[Inflammation]], [[Muscle mass]]
+[[Sedentary behavior]], [[Prevention]], [[Alzheimer's disease]], [[Diet]], [[Habit formation]], [[Cancer]], [[Sleep]], [[Depression]], [[Mismatch disease]], [[Genetics]], [[Dopamine]], [[Strength training]], [[Play]], [[Exercise]], [[Plantar fasciitis]]

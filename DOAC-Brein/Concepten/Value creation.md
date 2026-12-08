@@ -25,4 +25,4 @@ afleveringen: 3
 - Jongeren vragen 'wat krijg ik' terwijl het leven vraagt 'wat geef ik, en wat hebben mensen nodig'; geef eerst wat mensen willen, dan wat ze nodig hebben. — [[0546 - Tony Robbins No One Is Ready For What's Coming! Why The Next Decade Will]] `42:09`
 
 ## Verwant
-[[Hiring]], [[Creativity]], [[Leverage]], [[Gall's law]], [[Skill acquisition]], [[Habit]], [[Social signaling]], [[Exploration]], [[Branding]], [[Product strategy]], [[Budgeting]], [[Repeat customer]], [[Friction]], [[Competition]], [[Scenario planning]]
+[[Hiring]], [[Creativity]], [[Leverage]], [[Profit]], [[Customer lifetime value]], [[Storytelling]], [[Precommitment]], [[Deliberate practice]], [[Marketing]], [[Branding]], [[Exploration]], [[Frustration barrier]], [[Habit]], [[Human drives]], [[Budgeting]]

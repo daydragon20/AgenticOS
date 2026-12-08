@@ -53,4 +53,4 @@ afleveringen: 14
 - Vermogen (kracht maal snelheid) is belangrijk; de term powerpenia beschrijft sneller dan normaal dalend vermogen, wat samenhangt met vallen en botbreuken na 60-65. Trainen op vermogen betekent een lichte tot matige last explosief bewegen; langzaam wordt je niet sterker of sneller. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `1:34:28`
 
 ## Verwant
-[[Protein]], [[Muscle mass]], [[Sleep]], [[Insulin resistance]], [[Exercise]], [[Intermittent fasting]], [[Creatine]], [[Inflammation]], [[Dopamine]], [[Strength training]], [[Trauma]], [[Fiber]], [[Resistance training]], [[Progressive overload]], [[Stress]]
+[[Protein]], [[Muscle mass]], [[Sleep]], [[Insulin resistance]], [[Exercise]], [[Intermittent fasting]], [[Creatine]], [[Dopamine]], [[Strength training]], [[Inflammation]], [[Trauma]], [[Fiber]], [[Progressive overload]], [[Resistance training]], [[Stress]]

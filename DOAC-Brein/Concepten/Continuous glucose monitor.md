@@ -50,4 +50,4 @@ afleveringen: 10
 - **Glucosemeting met CGM**: Draag een CGM (sensor op de arm met telefoonkoppeling). → Eet en beweeg normaal en kijk naar de pieken. → Pas voeding aan op wat je persoonlijke pieken veroorzaakt (bij hem cashewnoten). — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `44:56`
 
 ## Verwant
-[[Insulin resistance]], [[Ketogenic diet]], [[Sleep]], [[Intermittent fasting]], [[Cortisol]], [[Gut microbiome]], [[Insulin]], [[Metabolic health]], [[Sugar]], [[Dopamine]], [[Ultra-processed food]], [[Mitochondria]], [[Visceral fat]], [[Menopause]], [[Testosterone]]
+[[Insulin resistance]], [[Ketogenic diet]], [[Sleep]], [[Cortisol]], [[Intermittent fasting]], [[Gut microbiome]], [[Insulin]], [[Metabolic health]], [[Sugar]], [[Dopamine]], [[Ultra-processed food]], [[Mitochondria]], [[Visceral fat]], [[Metabolic switching]], [[Vitamin D]]

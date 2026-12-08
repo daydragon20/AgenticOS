@@ -17,4 +17,4 @@ afleveringen: 1
 - In het VK liet de regering-Blair in 2003 in het geheim alle voedselfabrikanten het zout met 10% per jaar verlagen gedurende 3 jaar; een BMJ-studie van 2011 toonde een daling van 40% in hypertensie en beroerte. Zo'n gezamenlijke regel zonder concurrentienadeel kan ook voor suiker. ⚠️ — [[0351 - The Glucose Expert The Only Proven Way To Lose Weight Fast! Health Expert]] `1:34:53`
 
 ## Verwant
-[[Artificial sweeteners]], [[Omega-3]], [[Obesogens]], [[Fatty liver]], [[Metabolic Matrix]], [[Added sugar]], [[Insulin resistance]], [[Leptin]], [[Free will]], [[Endocrine disruptors]], [[Short-chain fatty acids]], [[Fructose]], [[Mitochondria]], [[Amygdala]], [[Fiber]]
+[[Microbiome]], [[Fructose]], [[Visceral fat]], [[Dopamine]], [[Fiber]], [[Glucose]], [[Obesogens]], [[Mitochondria]], [[Cortisol]], [[Omega-3]], [[Fatty liver]], [[Metabolic syndrome]], [[Added sugar]], [[Free will]], [[Short-chain fatty acids]]

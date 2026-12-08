@@ -21,4 +21,4 @@ afleveringen: 1
 - Pabrai eist drie eigenschappen: intelligentie, integriteit en bereidheid hard te werken. Integriteit is voor hem absolute eerlijkheid en hoge ethiek naar klanten en intern. — [[0504 - Mohnish Pabrai (Billionaire Investor) The $100 Investment Hack That's Dis]] `1:01:58`
 
 ## Verwant
-[[Compound interest]], [[Law of large numbers]], [[Dhandho]], [[Givers and takers]], [[Leadership]], [[Customer feedback]], [[Rule of 72]], [[Integrity]], [[Risk management]], [[Index fund]], [[Offering gap]], [[Mental model]], [[Leverage]], [[Cloning]], [[Cost discipline]]
+[[Customer feedback]], [[Resilience]], [[Mental model]], [[Dollar cost averaging]], [[Law of large numbers]], [[Risk management]], [[Givers and takers]], [[Compound interest]], [[Margin of safety]], [[Offering gap]], [[Moat]], [[Leverage]], [[Rapid prototyping]], [[Dhandho]], [[Integrity]]

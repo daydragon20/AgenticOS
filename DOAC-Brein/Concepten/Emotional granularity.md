@@ -17,4 +17,4 @@ afleveringen: 1
 - De grenzen van onze taal zijn de grenzen van onze wereld: uit onderzoek van 15 jaar blijkt dat de gemiddelde persoon maar drie emoties accuraat kan benoemen (blij, verdrietig, boos). Daarom beschrijft ze 87 emoties in Atlas of the Heart. — [[0525 - Brené Brown We're In A Spiritual Crisis! The Hidden Epidemic No One Wants]] `10:22`
 
 ## Verwant
-[[Systems thinking]], [[Courage]], [[Parenting]], [[Power within]], [[Domain shifting]], [[Moral exclusion]], [[Boundaries]], [[Caregiving]], [[Fitting in]], [[Trust]], [[Leadership]], [[Vulnerability]], [[Power with]], [[Foreboding joy]], [[Mind-body connection]]
+[[Cognitive sovereignty]], [[Control]], [[Resilience]], [[Pocket presence]], [[Moral exclusion]], [[Commitment]], [[Courage]], [[Relationships]], [[Hypervigilance]], [[Counterfeit connection]], [[Media responsibility]], [[Spirituality]], [[Exercise]], [[Boundaries]], [[Caregiving]]

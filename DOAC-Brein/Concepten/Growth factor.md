@@ -17,4 +17,4 @@ afleveringen: 1
 - Het beste type beweging voor het brein is alles wat aerobe activiteit is (hartslag omhoog); die intensiteit laat de groeifactor maximaal vrij en laat nieuwe hippocampuscellen groeien. De favoriete activiteit telt zolang de hartslag omhoog gaat. — [[0353 - The Exercise Neuroscientist The Shocking Link Between Exercise And Dement]] `37:58`
 
 ## Verwant
-[[Hippocampus]], [[Mediterranean diet]], [[Meditation]], [[Romantic love]], [[Parasympathetic nervous system]], [[Loneliness]], [[Social connection]], [[Working memory]], [[Novelty]], [[Amygdala]], [[Neuroplasticity]], [[Anxiety]], [[Social media]], [[Memory]], [[Dopamine]]
+[[Working memory]], [[Novelty]], [[Dopamine]], [[Loneliness]], [[Social connection]], [[Exercise]], [[Prefrontal cortex]], [[Parasympathetic nervous system]], [[Neuroplasticity]], [[Meditation]], [[Memory palace]], [[Cold shower]], [[Alzheimer's disease]], [[Romantic love]], [[Grief]]

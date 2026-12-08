@@ -28,4 +28,4 @@ afleveringen: 3
 - **Fysiologische sigh**: Adem in door de neus → Adem kort bij om de longblaasjes open te klappen → Adem lang uit tot de longen leeg zijn → Herhaal één tot enkele keren — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `54:15`
 
 ## Verwant
-[[Gratitude]], [[Melatonin]], [[Leadership]], [[Dopamine]], [[Protein]], [[Heart rate variability]], [[Habit formation]], [[Cortisol]], [[Sleep]], [[Circadian rhythm]], [[Caffeine]], [[Prefrontal cortex]], [[Circadian disruption]], [[Discipline equation]], [[Intimacy]]
+[[Gratitude]], [[Dopamine]], [[Melatonin]], [[Cortisol]], [[Protein]], [[Habit formation]], [[Leadership]], [[Sleep]], [[Circadian rhythm]], [[Heart rate variability]], [[Caffeine]], [[Prefrontal cortex]], [[Time-restricted eating]], [[Motivation]], [[Longevity]]

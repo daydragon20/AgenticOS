@@ -17,4 +17,4 @@ afleveringen: 1
 - Een gespecialiseerde schrijver (medisch of financieel) verdient veel meer dan een generieke copywriter: een medisch schrijver 150.000 dollar of meer, tegenover instap rond 25.000 pond (ongeveer 35.000 dollar). Volgens de spreker is het in een maand te leren. ⚠️ — [[0423 - The Top 7 Money Making Hacks For 2025 That Are PROVEN To Work! Do Not Buy]] `31:49`
 
 ## Verwant
-[[Compound interest]], [[Cryptocurrency]], [[Diversification]], [[Financial danger zone]], [[Skill stacking]], [[Real estate]], [[Ownership]], [[Blockchain]], [[Index fund]], [[Leverage]], [[Target date fund]], [[Capital allocation]], [[Self-custody]], [[Deal structuring]], [[Buy borrow die]]
+[[Qualified small business stock]], [[Tax avoidance]], [[Automation]], [[Endurance]], [[Real estate]], [[Dollar cost averaging]], [[Dopamine]], [[Compound interest]], [[Conscious spending plan]], [[Financial danger zone]], [[Behavioral finance]], [[Cryptocurrency]], [[Leverage]], [[Capital allocation]], [[Diversification]]

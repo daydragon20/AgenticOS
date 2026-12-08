@@ -18,4 +18,4 @@ afleveringen: 1
 - Een wereld van vriendelijke fortressen werkt niet, want elk fort wil altijd iets meer land, welvaart en veiligheid ten koste van de buren. — [[0315 - Yuval Noah Harari The Urgent Warning They Hope You Ignore, “More War Is C]] `1:21:06`
 
 ## Verwant
-[[War]], [[Meditation]], [[Intimacy]], [[Trust]], [[Reskilling]], [[AI arms race]], [[Fiction (shared myths)]], [[Intelligence]], [[Free will]], [[Information diet]], [[Boredom]], [[Attention economy]], [[Cooperation]], [[Universal basic income]], [[Inequality]]
+[[Attention economy]], [[War]], [[Fiction (shared myths)]], [[Information diet]], [[Intimacy]], [[Universal basic income]], [[Cooperation]], [[Immortality]], [[Meditation]], [[Intelligence]], [[Artificial intelligence]], [[Free will]], [[Reskilling]], [[Consciousness]], [[AI arms race]]

@@ -17,4 +17,4 @@ afleveringen: 3
 - Samenvattingen en aforismen zijn eenrichtingsverkeer: Feynman kan het aan een kind uitleggen, maar het kind kan het niet afleiden. Wie het afleidde (founder mode) kan het bij een nieuw probleem opnieuw afleiden. — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]] `2:45:37`
 
 ## Verwant
-[[Product-market fit]], [[Company culture]], [[Mentorship]], [[Leadership]], [[Time perspective]], [[Work addiction]], [[Loneliness]], [[Purpose]], [[Introspection]], [[Industrial design]], [[Validation]], [[Word of mouth]], [[Crisis management]], [[Service design]], [[Startup]]
+[[Product-market fit]], [[Company culture]], [[Leadership]], [[Mentorship]], [[Word of mouth]], [[Regret]], [[Industrial design]], [[Introspection]], [[Layoff]], [[Loneliness]], [[Creativity]], [[Hedonic adaptation]], [[Belonging]], [[Validation]], [[Crisis management]]

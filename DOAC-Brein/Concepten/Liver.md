@@ -22,4 +22,4 @@ afleveringen: 1
 - **Dagelijkse lichaamschecklist**: Kijk bij het opstaan naar de binnenhoek van het oog (geel = leverstagnatie volgens iridologie). → Kijk naar je tong (wit of zwart = candida). → Kijk naar de voetzolen (droog en gebarsten = circulatie of lever). → Bekijk nagels (ribbels = mineralen) en hoe snel haar en nagels groeien. → Noteer cyclus, bloeding en kleverigheid van bloed. — [[0363 - The Fasting Expert The Truth About Ozempic, These 3 Foods Are Leading To]] `1:29:11`
 
 ## Verwant
-[[Semaglutide]], [[Caloric restriction]], [[Stem cell]], [[HbA1c]], [[Regenerative agriculture]], [[Apple cider vinegar]], [[Personalized health]], [[Fasting mimicking diet]], [[Loneliness]], [[Insulin resistance]], [[Minerals]], [[Oxytocin]], [[Candida]], [[Ketone]], [[Progesterone]]
+[[Candida]], [[Estrobolome]], [[Glycation]], [[GABA]], [[Metabolic switching]], [[Caloric restriction]], [[Progesterone]], [[Dopamine]], [[Loneliness]], [[Semaglutide]], [[Cortisol]], [[Intermittent fasting]], [[Oxytocin]], [[Protein]], [[HbA1c]]

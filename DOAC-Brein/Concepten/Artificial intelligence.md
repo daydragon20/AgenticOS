@@ -600,4 +600,4 @@ afleveringen: 77
 - **Eerste stappen om met AI je bestaande product te verbeteren**: Besteed intensief tijd met de AI om alle manieren te vinden waarop je product beter kan. → Vraag: kan ik het beter marketen of distribueren? → Vraag: maak ik iets dat over een decennium of eeuw waardevol is? → Meet engagement en monetisatie en bijsturen binnen 6 tot 12 maanden. — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]] `1:01:29`
 
 ## Verwant
-[[Parenting]], [[Social media]], [[Creativity]], [[Leadership]], [[Universal basic income]], [[Resilience]], [[Loneliness]], [[Entrepreneurship]], [[Compound interest]], [[Hiring]], [[Relationships]], [[Grief]], [[Communication]], [[Happiness]], [[Meaning]]
+[[Parenting]], [[Social media]], [[Creativity]], [[Leadership]], [[Universal basic income]], [[Resilience]], [[Relationships]], [[Loneliness]], [[Entrepreneurship]], [[Compound interest]], [[Hiring]], [[Grief]], [[Communication]], [[Happiness]], [[Self-awareness]]

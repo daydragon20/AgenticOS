@@ -41,4 +41,4 @@ afleveringen: 5
 - **Sensate focus-opbouw**: Verken het lichaam van elkaar zonder erectie of penetratie als doel. → Zodra de erectie vanzelf komt, raak ook genitaliën aan maar wacht met penetratie. → Pas als genitale respons zonder stress werkt, voeg penetratie toe, bewust en aandachtig. — [[0575 - Sex Scientist Phone Addiction Is Killing Your Sex Life More Than Porn!]] `13:17`
 
 ## Verwant
-[[Communication]], [[Pornography]], [[Dopamine]], [[Sex therapy]], [[Self-awareness]], [[Relationship]], [[Mental health]], [[Infidelity]], [[Obesity]], [[Menopause]], [[Sensate focus]], [[Responsive desire]], [[Mediterranean diet]], [[Stress]], [[Testosterone]]
+[[Communication]], [[Pornography]], [[Dopamine]], [[Sex therapy]], [[Relationships]], [[Self-awareness]], [[Mental health]], [[Obesity]], [[Infidelity]], [[Sensate focus]], [[Responsive desire]], [[Menopause]], [[Erectile dysfunction]], [[Mediterranean diet]], [[Testosterone replacement therapy]]

@@ -13,4 +13,4 @@ afleveringen: 1
 - Zijn bedrijf is een public benefit corporation: directeuren zijn wettelijk verplicht winst af te wegen tegen gevolgen voor milieu, gebruikers en niet-gebruikers; geen wondermiddel, maar een stap. — [[0278 - Google DeepMind Co-founder AI Could Release A Deadly Virus - It’s Getting]] `1:28:02`
 
 ## Verwant
-[[Mutually assured destruction]], [[Radical abundance]], [[Unemployment]], [[Precautionary principle]], [[Race condition]], [[Synthetic pathogens]], [[Pessimism aversion trap]], [[Quantum computing]], [[Containment]], [[Existential risk]], [[Autonomous weapons]], [[Transhumanism]], [[Regulation]], [[Proliferation]], [[Omni-use technology]]
+[[Superintelligence]], [[Energy]], [[Synthetic biology]], [[Mutually assured destruction]], [[Universal basic income]], [[Choke point]], [[Geopolitics]], [[Regulation]], [[Short-termism]], [[Radical abundance]], [[Scaling laws]], [[Quantum computing]], [[Artificial intelligence]], [[Existential risk]], [[Transhumanism]]

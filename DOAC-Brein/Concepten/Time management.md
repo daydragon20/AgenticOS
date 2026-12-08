@@ -56,4 +56,4 @@ afleveringen: 9
 - **15-minutentijdlog**: Maak een Google-sheet met vakken van 15 minuten → Zet een timer; schrijf bij elk signaal 1-2 woorden op → Doe het een week → Bereken welk percentage van je tijd waaraan gaat → Kies welke rol je kunt uitbesteden en bepaal de prijs — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]] `2:12:33`
 
 ## Verwant
-[[Happiness]], [[Social media]], [[Creativity]], [[Motivation]], [[Relationships]], [[Identity]], [[Focus]], [[Alcohol]], [[Ambition]], [[Authenticity]], [[Opportunity cost]], [[Compound interest]], [[Index fund]], [[Artificial intelligence]], [[Parenting]]
+[[Happiness]], [[Creativity]], [[Social media]], [[Motivation]], [[Ambition]], [[Relationships]], [[Identity]], [[Career]], [[Focus]], [[Alcohol]], [[Authenticity]], [[Opportunity cost]], [[Prioritization]], [[Imposter syndrome]], [[Compound interest]]

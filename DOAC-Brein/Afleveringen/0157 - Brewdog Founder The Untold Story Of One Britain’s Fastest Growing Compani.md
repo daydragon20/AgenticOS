@@ -11,7 +11,7 @@ themas:
 concepten:
   - "[[Entrepreneurship]]"
   - "[[Stockdale paradox]]"
-  - "[[Constraint]]"
+  - "[[Constraints]]"
   - "[[Community]]"
   - "[[Crowdfunding]]"
   - "[[Marketing]]"
@@ -74,7 +74,7 @@ James Watt vertelt hoe hij met zijn vriend Martin BrewDog opbouwde uit niets, me
 - De Blueprint bevat een openbaar transparantiedashboard: de werknemersscore (3,49 van 5), jaarlijks herhaald met een anonieme, door een derde partij beheerde enquete. Eerder gaf BrewDog al alle bierrecepten weg (DIY Dog, 2014). `1:13:57` — [[Radical transparency]], [[Company culture]]
 - Als CEO ligt alles wat misgaat bij jou, ook het gedrag van een manager die een medewerkster telkens over kinderen ondervraagde. Zondebokken zoeken verhult het echte probleem en schaadt de cultuur; vraag liever wat jij had kunnen doen. `1:17:00` — [[Accountability]], [[Company culture]]
 - Cultuur kun je niet verklaren door te zeggen dat die zo is; ze is hoe mensen zich voelen en gedragen en wordt samen gebouwd. Een onafhankelijke ethiekhotline en een diversiteitsforum helpen daarbij. `1:19:05` — [[Company culture]], [[Diversity]]
-- Watt kocht Heineken-aandelen (500.000 pond volgens de BBC) om een distributiedeal te krijgen: 'dan kan ik jullie niet te erg haten'. De deal kwam er niet; hij noemt het het domste dat hij deed omdat het tegen zijn waarden indruist. `1:22:43` ⚠️ *betwist* — [[Strategy]], [[Mistake]]
+- Watt kocht Heineken-aandelen (500.000 pond volgens de BBC) om een distributiedeal te krijgen: 'dan kan ik jullie niet te erg haten'. De deal kwam er niet; hij noemt het het domste dat hij deed omdat het tegen zijn waarden indruist. `1:22:43` ⚠️ *betwist* — [[Strategy]], [[Mistakes]]
 - Na de Sunday Times-feedback over zijn gebrekkige empathie en sociale signalen onderzoekt hij of hij licht autistisch is en werkt hij met een specialist aan een diagnose. Hij had eerdere feedback genegeerd omdat hij empathie als overbodig zag. `1:25:47` — [[Autism]], [[Empathy]]
 - Onder aanhoudende aanvallen ervaarde hij hypervigilantie en vecht-of-vluchtreacties met cortisol; in die staat neemt hij slechtere beslissingen. Hij kalmeert met ademwerk en let op schermtijd. `1:29:54` — [[Anxiety]], [[Breathwork]]
 - Tijdens covid bleek persoonlijke transparantie naar je team vertrouwen te bouwen: zeggen dat het moeilijk is en dat je het zelf ook voelt. 'Slik het weg' heeft een houdbaarheidsdatum. `1:31:58` — [[Leadership]], [[Vulnerability]]
@@ -82,7 +82,7 @@ James Watt vertelt hoe hij met zijn vriend Martin BrewDog opbouwde uit niets, me
 - BrewDog werd carbon-negatief (twee keer zoveel CO2 uit de lucht dan uitstoot, incl. toeleveringsketen), investeerde 12 miljoen in een bio-energie-installatie en kocht 9.500 acre in de Schotse Hooglanden voor aanplant van bos. `1:37:09` ⚠️ *betwist* — [[Sustainability]]
 - Watt vindt dat bedrijven met wetenschappers de klimaatcrisis moeten oplossen omdat politiek op te lange tijdschalen werkt, en dat consumenten met hun uitgaven meer invloed hebben dan met hun stem. `1:39:14` ⚠️ *betwist* — [[Sustainability]], [[Politics]]
 - Financien zijn de taal en het scoresysteem van een bedrijf; wie geen score bijhoudt weet niet hoe het gaat. Ze leerden zelf barcodes, douane en boekhouding omdat uitbesteden niet kon met 200 pond op de rekening. `1:40:47` — [[Finance]], [[Bootstrapping]]
-- Een constraint is geen beperking maar een katalysator: vraag hoe je het op een nieuwe manier doet. Equity for Punks, de recepten weggeven en veel intern doen kwamen uit constraints. `1:43:20` — [[Constraint]], [[Entrepreneurship]]
+- Een constraint is geen beperking maar een katalysator: vraag hoe je het op een nieuwe manier doet. Equity for Punks, de recepten weggeven en veel intern doen kwamen uit constraints. `1:43:20` — [[Constraints]], [[Entrepreneurship]]
 - Besteed in de beginfase niet uit aan bureaus: een partner geeft niet om je zaak zoals jij, kent je klant minder, is niet gealigneerd en levert antwoorden die concurrenten ook krijgen. Host: je bent ook dichter bij data en leren, en bij mislukking geeft het bureau het product de schuld. `1:44:20` — [[Outsourcing]], [[Marketing]]
 
 ## Concreet advies
@@ -101,7 +101,7 @@ James Watt vertelt hoe hij met zijn vriend Martin BrewDog opbouwde uit niets, me
 - **Kalmeer jezelf bij hypervigilantie met een dagelijkse ademwerkpraktijk.** — In een vecht-of-vluchtstaat neem je slechtere beslissingen en ben je geen goede leider. **Hoe:** Doe dagelijks ademwerk; monitor je schermtijd op je telefoon. `1:30:25` — [[Anxiety]], [[Breathwork]]
 - **Ga in therapie of doe een intensieve retraite om je standaardpatronen te begrijpen.** — Als je weet waarom je zo denkt, kun je bewust reageren in plaats van autopiloot. **Hoe:** Watt deed vijf dagen intensieve therapie in een hut in de bossen bij Nashville en gaat daarnaast door met reguliere therapie. `1:34:01` — [[Therapy]], [[Self-awareness]]
 - **Leer de basis van financien zelf.** — Financien zijn het scoresysteem; negeren is de zaadkiem van de ondergang van veel ondernemers. **Hoe:** Leer zelf boekhouding, papierwerk en administratie in de beginfase en houd bij hoe je bedrijf scoort. `1:40:47` — [[Finance]], [[Bootstrapping]]
-- **Gebruik een constraint als katalysator.** — Wie een beperking als limiet ziet, verliest voor hij start. **Hoe:** Vraag bij elke beperking: kunnen we dit niet op de normale manier, hoe vinden we dan een nieuwe en betere manier?. `1:43:20` — [[Constraint]]
+- **Gebruik een constraint als katalysator.** — Wie een beperking als limiet ziet, verliest voor hij start. **Hoe:** Vraag bij elke beperking: kunnen we dit niet op de normale manier, hoe vinden we dan een nieuwe en betere manier?. `1:43:20` — [[Constraints]]
 - **Houd kernwerk als marketing in de beginfase intern.** — Partners zorgen minder, kennen je klant minder, zijn niet gealigneerd en leveren generieke antwoorden. **Hoe:** Gebruik partners alleen voor uitvoering, bereik en losse onderdelen. *(voor: Vroege startups)* `1:45:22` — [[Outsourcing]], [[Marketing]]
 
 ## Protocollen
@@ -201,7 +201,7 @@ James Watt vertelt hoe hij met zijn vriend Martin BrewDog opbouwde uit niets, me
 - Good to Great - Jim Collins
 
 ## Concepten
-[[Entrepreneurship]], [[Stockdale paradox]], [[Constraint]], [[Community]], [[Crowdfunding]], [[Marketing]], [[Brand building]], [[Leadership]], [[Incentive alignment]], [[Company culture]], [[Radical transparency]], [[Accountability]], [[Empathy]], [[Finance]], [[Outsourcing]], [[Imposter syndrome]], [[Goal setting]], [[Anxiety]], [[Therapy]], [[Loneliness]], [[Sustainability]], [[Autism]]
+[[Entrepreneurship]], [[Stockdale paradox]], [[Constraints]], [[Community]], [[Crowdfunding]], [[Marketing]], [[Brand building]], [[Leadership]], [[Incentive alignment]], [[Company culture]], [[Radical transparency]], [[Accountability]], [[Empathy]], [[Finance]], [[Outsourcing]], [[Imposter syndrome]], [[Goal setting]], [[Anxiety]], [[Therapy]], [[Loneliness]], [[Sustainability]], [[Autism]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Verantwoordelijkheid boven slachtofferschap]] *(15 afl.)*

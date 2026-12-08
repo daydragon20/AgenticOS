@@ -24,4 +24,4 @@ afleveringen: 2
 - Een bodem van onderwijs, huisvesting en zorg is nodig; zonder worden mensen een last voor de samenleving (Singapore, Scandinavische landen als voorbeeld). — [[0602 - Ray Dalio I Predicted The 2008 Crash, I Know What Comes Next]] `58:24`
 
 ## Verwant
-[[Diversification]], [[Leverage]], [[Geopolitics]], [[Artificial intelligence]], [[Autocracy]], [[Geographic flexibility]], [[Principles]], [[Technology war]], [[Transcendental meditation]], [[Radical open-mindedness]], [[Idea meritocracy]], [[Pain plus reflection]], [[Subconscious mind]], [[Meaningful work]], [[Universal basic income]]
+[[Geopolitics]], [[Leverage]], [[Artificial intelligence]], [[Diversification]], [[Pain plus reflection]], [[Technology war]], [[Hiring]], [[Autocracy]], [[Universal basic income]], [[Community]], [[Spirituality]], [[World order]], [[Principles]], [[Subconscious mind]], [[Radical transparency]]

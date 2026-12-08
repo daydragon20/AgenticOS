@@ -13,4 +13,4 @@ afleveringen: 1
 - Media verdienen aan nepverontwaardiging (woke-kopstukken, Scrabble-verbod op woorden); het werkt makkelijk maar voedt niet. Echte menselijke humor verenigt mensen met verschillende politieke achtergronden. — [[0109 - Russell Howard How To Laugh Through Fear, Anxiety & Imposter Syndrome]] `1:37:57`
 
 ## Verwant
-[[Parenting]], [[Passion]], [[Humor]], [[Persistence]], [[Superstition]], [[Negativity bias]], [[Imposter syndrome]], [[Work-life balance]], [[Anxiety]], [[Social media]], [[Dopamine]], [[Therapy]], [[Fear as motivator]], [[Self-esteem]], [[Happiness]]
+[[Fear as motivator]], [[Work-life balance]], [[Dopamine]], [[Creativity]], [[Audience feedback]], [[Negativity bias]], [[Imposter syndrome]], [[Anxiety]], [[Persistence]], [[Gratitude]], [[Social media]], [[Parenting]], [[Validation seeking]], [[Superstition]], [[Happiness]]

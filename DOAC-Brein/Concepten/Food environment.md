@@ -30,4 +30,4 @@ afleveringen: 3
 - Zijn eigen tweelingbroer nam 30 kilo toe nadat hij met stress naar Boston verhuisde en boven een burgerzaak woonde, terwijl Chris in het stabiele VK niet aankwam: zelfde genen, andere omgeving en toeval. — [[0292 - The Junk Food Doctor This Food Is Worse Than Smoking! & This Diet Prevent]] `1:05:24`
 
 ## Verwant
-[[Satiety]], [[Fiber]], [[Ketogenic diet]], [[Obesity]], [[Gut microbiome]], [[Depression]], [[Ultra-processed food]], [[Body positivity]], [[Fruit juice]], [[Added sugar]], [[Veganism]], [[Gluten intolerance]], [[Leptin]], [[Muscle mass]], [[Set point]]
+[[Fiber]], [[Obesity]], [[Satiety]], [[Ketogenic diet]], [[Ultra-processed food]], [[Gut microbiome]], [[Depression]], [[Safe fat carrying capacity]], [[Fruit juice]], [[Body positivity]], [[Lactose intolerance]], [[Veganism]], [[Orthorexia]], [[Intermittent fasting]], [[Protein]]

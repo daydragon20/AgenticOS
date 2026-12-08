@@ -18,4 +18,4 @@ afleveringen: 1
 - Blijf niet jaren in een baan zonder groei: ze bleef max. 1,5 tot 2 jaar per baan, behalve vijf jaar bij First Trust waar ze eigendom had. Ondernemerschap te vroeg is gevaarlijk; werk 5 tot 7 jaar voor ondernemers en leer op andermans kosten. — [[0375 - Codie Sanchez They're Lying To You About How To Get Rich! How To Turn $1,]] `33:48`
 
 ## Verwant
-[[Startup investing]], [[Mentorship]], [[Gateway drug business]], [[Reality distortion field]], [[Bias for action]], [[Skill stacking]], [[Persistence]], [[Imposter syndrome]], [[Sweat equity]], [[Retention]], [[Passive income]], [[Succession]], [[Ownership]], [[Product-market fit]], [[Due diligence]]
+[[Gateway drug business]], [[Bias for action]], [[Hiring]], [[Reality distortion field]], [[Product-market fit]], [[Succession]], [[First principles]], [[Retention]], [[Leverage]], [[Passive income]], [[Sweat equity]], [[Imposter syndrome]], [[Networking]], [[Value creation]], [[Seller financing]]

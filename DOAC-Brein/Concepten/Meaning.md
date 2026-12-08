@@ -201,4 +201,4 @@ afleveringen: 35
 - **Twee zingevingsvragen**: Beantwoord: waarom leef je (wie schiep je of wat moet je op aarde doen)? → Beantwoord: waarvoor ben je bereid vandaag te sterven? → Als je geen antwoord hebt: zie het als begin van de zoektocht. — [[0317 - No. 1 Happiness Expert If Your Friends Get Divorced So Will You! Single F]] `39:19`
 
 ## Verwant
-[[Social media]], [[Happiness]], [[Addiction]], [[Gratitude]], [[Parenting]], [[Relationships]], [[Communication]], [[Leadership]], [[Artificial intelligence]], [[Resilience]], [[Grief]], [[Creativity]], [[Self-awareness]], [[Authenticity]], [[Trauma]]
+[[Social media]], [[Happiness]], [[Relationships]], [[Addiction]], [[Gratitude]], [[Parenting]], [[Communication]], [[Leadership]], [[Creativity]], [[Artificial intelligence]], [[Resilience]], [[Grief]], [[Self-awareness]], [[Authenticity]], [[Entrepreneurship]]

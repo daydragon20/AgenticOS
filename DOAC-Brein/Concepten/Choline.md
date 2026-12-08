@@ -18,4 +18,4 @@ afleveringen: 2
 - Zwangere vrouwen die ± 930 mg choline per dag kregen in plaats van ± 480 mg kregen kinderen die beter scoorden op IQ-tests. Choline zit vooral in eidooier en is nodig voor acetylcholine, methylering en celmembranen. ⚠️ — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `2:43:15`
 
 ## Verwant
-[[Melatonin]], [[Sauna]], [[Healthspan]], [[Insulin resistance]], [[Neuroplasticity]], [[Protein]], [[Exercise]], [[Depression]], [[Circadian rhythm]], [[Dementia]], [[Nutritional psychiatry]], [[Mediterranean diet]], [[Chronic stress]], [[Satiety]], [[Habituation]]
+[[Healthspan]], [[Exercise]], [[Melatonin]], [[Protein]], [[Neuroplasticity]], [[Sauna]], [[Insulin resistance]], [[Circadian rhythm]], [[Dementia]], [[Depression]], [[Chronic stress]], [[Dietary fiber]], [[Nutritional psychiatry]], [[Childhood trauma]], [[Insulin sensitivity]]

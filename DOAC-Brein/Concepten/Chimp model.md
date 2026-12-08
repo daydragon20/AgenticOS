@@ -56,4 +56,4 @@ afleveringen: 4
 - **Feiten tegen een emotionele schok (Steve Peters)**: Laat de chimp zijn gevoel uiten en onderdruk het niet. → Onderscheid feiten van impressies en gevoelens. → Zoek feiten die voor jou als feit resoneren (bijv. de meeste mensen vinden uiteindelijk een partner; er is altijd een toekomst). → Laat een vriend dit voor je doen als je het zelf niet kunt. → Geef rouw ongeveer 12 weken en ga ondertussen door met gezonde gewoonten. — [[0104 - Life Changing Lessons From 100 Of The World’s Greatest Minds]] `39:43`
 
 ## Verwant
-[[Grief]], [[Emotional regulation]], [[Anxiety]], [[Social media]], [[Self-image]], [[Resilience]], [[Motivation]], [[Self-esteem]], [[Marginal gains]], [[Social connection]], [[Onboarding]], [[Milgram experiment]], [[Compassionate ruthlessness]], [[Work-life balance]], [[Foreboding joy]]
+[[Emotional regulation]], [[Grief]], [[Anxiety]], [[Resilience]], [[Social media]], [[Self-image]], [[Motivation]], [[Self-esteem]], [[Winning behaviours]], [[Retail]], [[Work-life balance]], [[Career change]], [[Compassionate ruthlessness]], [[Compassionate honesty]], [[Mortality]]

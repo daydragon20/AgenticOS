@@ -20,4 +20,4 @@ afleveringen: 1
 - **Twintig-minutenregel**: Lig je ongeveer 20 minuten wakker, sta op → Ga naar een andere kamer met gedimd licht → Lees of luister iets rustigs → Ga pas terug als je slaperig bent → Herhaal zo nodig, zonder tijdlimiet — [[0529 - No.1 Sleep Expert Magnesium Isn’t Helping You Sleep! This Sleep Habit Inc]] `57:57`
 
 ## Verwant
-[[REM sleep]], [[Melatonin]], [[Sleep debt]], [[Conflict]], [[PTSD]], [[Image rehearsal therapy]], [[DORA]], [[Fasting]], [[Suprachiasmatic nucleus]], [[Sleep banking]], [[Leptin and ghrelin]], [[Sleep regularity]], [[Deep sleep]], [[QQRT]], [[Insomnia]]
+[[Orexin]], [[Deep sleep]], [[PTSD]], [[Ashwagandha]], [[Conflict]], [[Sleep banking]], [[Melatonin]], [[Cortisol]], [[Dreams]], [[QQRT]], [[Sleep efficiency]], [[Fasting]], [[Image rehearsal therapy]], [[Magnesium]], [[REM sleep]]

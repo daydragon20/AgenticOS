@@ -23,7 +23,7 @@ concepten:
   - "[[Quitting]]"
   - "[[Perfectionism]]"
   - "[[Procrastination]]"
-  - "[[Synchronicity]]"
+  - "[[Synchrony]]"
   - "[[Spirituality]]"
   - "[[Artificial intelligence]]"
   - "[[Point of view]]"
@@ -46,7 +46,7 @@ Rubin ziet creativiteit niet als talent van enkelen maar als een manier van leve
 ## Inzichten
 - Creativiteit wordt ons afgeleerd door school: we leren regels volgen en terugzeggen wat ons verteld wordt, en regels zijn er volgens Rubin om te controleren, niet om te helpen. Het doel is weer vrij te leren denken en uitdrukken. `01:00` — [[Creativity]]
 - 'Onverdedigbaar' werk is goed: je moet iets maken dat je niet met redenen kunt verklaren. Redenering is een klein deel van hoe beslissingen ontstaan; intuïtie en openheid voor leiding spelen een grotere rol. `04:07` — [[Indefensibility]], [[Intuition]]
-- Rubin kreeg honderden memes over 'vibe coding' toegestuurd na een foto van hem met koptelefoon. Hij zag dat als een uitnodiging: hij schreef een grapjestweet die 1,5 miljoen weergaven kreeg en daarna een boek, 'The Way of Code', zonder rationele reden. Als meerdere signalen dezelfde kant op wijzen, neem het dan serieus. `05:39` — [[Indefensibility]], [[Synchronicity]]
+- Rubin kreeg honderden memes over 'vibe coding' toegestuurd na een foto van hem met koptelefoon. Hij zag dat als een uitnodiging: hij schreef een grapjestweet die 1,5 miljoen weergaven kreeg en daarna een boek, 'The Way of Code', zonder rationele reden. Als meerdere signalen dezelfde kant op wijzen, neem het dan serieus. `05:39` — [[Indefensibility]], [[Synchrony]]
 - Elk label dat je op jezelf plakt of dat je krijgt maakt je kleiner; wie zich niet laat vastzetten mist minder uitnodigingen. Succes maakt mensen vaak smaller. `08:42` — [[Identity]]
 - Het beste werk daagt uit: de maker en de kijker. Echt revolutionair werk ontbreekt het eerst aan context, dus je vindt het bij eerste keer horen vaak niet leuk (voorbeeld: Kanye's Yeezus, Radiohead's Kid A). `09:44` — [[Risk taking]], [[Creativity]]
 - Rubin overweegt nooit de korte termijn: niet de verkoop, het label of de radio. Alles wat je maakt is een dagboekfragment, een persoonlijke uitdrukking van hoe jij de wereld ziet; niemand kan zeggen dat jouw dagboek verkeerd is. `11:50` — [[Intrinsic motivation]], [[Point of view]]
@@ -77,7 +77,7 @@ Rubin ziet creativiteit niet als talent van enkelen maar als een manier van leve
 - Wil je een interessanter perspectief, kijk dan buiten je vakgebied: musea, grote literatuur, klassieke films, vooral oude boeken. Wie dezelfde boeken leest heeft hetzelfde perspectief; Steve Jobs' typografie is het voorbeeld. `1:17:22` — [[Point of view]], [[Creativity]]
 - Lessen uit de Tao Te Ching: 'het zachte overwint het harde' en niet handelen is vaak de beste actie. Het boek leest elke keer als een ander boek. `1:19:27` — [[Spirituality]]
 - Napoleon zou noodgevallen laten wachten: 'breng het over twee weken terug'. 99% van de dringende problemen is dan vanzelf opgelost. `1:20:29` ⚠️ *betwist* — [[Time horizon]]
-- Rubin gelooft dat synchroniciteit en innerlijk weten meer van het leven bepalen dan data; wie zichzelf niet vertrouwt heeft een roestige antenne. Gebruik je intuïtie zo vaak mogelijk, zoals bij het kiezen van een partner (daar waren geen metrics voor). `1:23:05` ⚠️ *betwist* — [[Intuition]], [[Synchronicity]]
+- Rubin gelooft dat synchroniciteit en innerlijk weten meer van het leven bepalen dan data; wie zichzelf niet vertrouwt heeft een roestige antenne. Gebruik je intuïtie zo vaak mogelijk, zoals bij het kiezen van een partner (daar waren geen metrics voor). `1:23:05` ⚠️ *betwist* — [[Intuition]], [[Synchrony]]
 - Rubin noemt rationaliteit overschat: de rationele wereld is klein. De host merkt dat zijn verloofde hem helpt buiten rationaliteit te denken, en dat zichtbaar goed doet. `1:26:10` — [[Intuition]]
 - AI is een krachtig hulpmiddel, zoals vuur en de drukpers: goed en slecht gebruik. AI heeft geen eigen standpunt (ze geeft per dag andere antwoorden) en zal de kunstenaar niet vervangen, maar kan mensen helpen die denken dat ze niet creatief zijn. `1:28:45` — [[Artificial intelligence]], [[Point of view]]
 - De creativiteit zit in het idee: Hitchcock en Wes Anderson storyboarden alles vooraf, Warhol liet zijn zeefdrukken door anderen maken, Renaissance-schilders hadden ateliers. De prompt is de plek waar de creativiteit zit en de drempel is laag. `1:33:24` — [[Artificial intelligence]], [[Creativity]]
@@ -217,7 +217,7 @@ Rubin ziet creativiteit niet als talent van enkelen maar als een manier van leve
 - Tao Te Ching
 
 ## Concepten
-[[Creativity]], [[Intuition]], [[Risk taking]], [[Indefensibility]], [[Creative process]], [[Deadline]], [[Meditation]], [[Self-trust]], [[Comparison]], [[Identity]], [[Reset]], [[Quitting]], [[Perfectionism]], [[Procrastination]], [[Synchronicity]], [[Spirituality]], [[Artificial intelligence]], [[Point of view]], [[Work ethic]], [[Feedback]], [[Time horizon]], [[Mental health]], [[Intrinsic motivation]]
+[[Creativity]], [[Intuition]], [[Risk taking]], [[Indefensibility]], [[Creative process]], [[Deadline]], [[Meditation]], [[Self-trust]], [[Comparison]], [[Identity]], [[Reset]], [[Quitting]], [[Perfectionism]], [[Procrastination]], [[Synchrony]], [[Spirituality]], [[Artificial intelligence]], [[Point of view]], [[Work ethic]], [[Feedback]], [[Time horizon]], [[Mental health]], [[Intrinsic motivation]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[AI leren en bouwen]] *(12 afl.)*

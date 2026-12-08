@@ -14,4 +14,4 @@ afleveringen: 1
 - Europese publieke opinie keert zich tegen de VS omdat Trump's tariefbeleid en oorlog de olieprijs en economie raken; dit is nog maar het begin van de economische schade. Politici die Trump bijstaan riskeren verlies bij verkiezingen. — [[0571 - Are We Heading Into A Ground War With Iran The 70% Probability You Need T]] `01:27:24`
 
 ## Verwant
-[[Ground war]], [[Inflation]], [[Escalation trap]], [[Oil supply shock]], [[Decapitation strategy]], [[Horizontal escalation]], [[Air campaign]], [[Nuclear Non-Proliferation Treaty]], [[Sunk cost]], [[Polarization]], [[Legitimacy shock cycle]], [[Rally around the flag]], [[Nuclear deterrence]], [[Diplomatic spoiler]], [[Security guarantor]]
+[[Inflation]], [[Decapitation strategy]], [[Diplomatic spoiler]], [[Nuclear deterrence]], [[Ground war]], [[Nuclear enrichment]], [[Balance of power]], [[Multipolarity]], [[Oil supply shock]], [[Legitimacy shock cycle]], [[Air campaign]], [[Security guarantor]], [[Escalation trap]], [[Nuclear Non-Proliferation Treaty]], [[Strait of Hormuz]]

@@ -30,4 +30,4 @@ afleveringen: 2
 - **Product valideren zoals Snap deed**: Bouw een simpel prototype in enkele maanden → Laat vrienden en gebruikers het dagelijks gebruiken en luister naar wat ze willen toevoegen → Implementeer feedback zo snel en eenvoudig mogelijk (bijschrift: tik, typ, enter) → Verzamel een jaar aan gebruiksdata om investeerders te overtuigen (drie tot vijf dia's met data) — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]] `19:37`
 
 ## Verwant
-[[Leadership]], [[Parenting]], [[Product design]], [[Career]], [[Platform strategy]], [[Public company]], [[Iteration]], [[Founder liquidity]], [[Self-awareness]], [[Innovation]], [[Competition]], [[Hierarchy]], [[Imposter syndrome]], [[Remote work]], [[Product-market fit]]
+[[Leadership]], [[Content moderation]], [[Public company]], [[Hiring]], [[Psychological safety]], [[Founder liquidity]], [[Creativity]], [[Platform strategy]], [[Iteration]], [[Product-market fit]], [[Competition]], [[Career]], [[Artificial intelligence]], [[Imposter syndrome]], [[Radical candor]]

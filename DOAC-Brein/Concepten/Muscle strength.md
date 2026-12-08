@@ -17,4 +17,4 @@ afleveringen: 1
 - Alleen heel zwaar tillen stimuleert type 2-spiervezels; licht bewegen volstaat daarvoor niet. — [[0266 - The LIFE-EXTENSION Doctor The ONE thing that's increasing your chance of]] `1:07:59`
 
 ## Verwant
-[[Compound interest]], [[Zone 2 training]], [[Beweging & sport]], [[Healthspan]], [[Rucking]], [[Atherosclerosis]], [[ApoB]], [[Insulin resistance]], [[Muscle mass]], [[Eiwit]], [[Cardiorespiratory fitness]], [[VO2 max]], [[Eulogy virtues]], [[Calorierestrictie]], [[Comfort crisis]]
+[[Slaap]], [[Medicine 3.0]], [[Voeding]], [[Healthspan]], [[VO2 max]], [[Cardiorespiratory fitness]], [[Lipoprotein(a)]], [[ApoB]], [[Beweging & sport]], [[Eiwit]], [[Comfort crisis]], [[Maladaptive behavior]], [[Compound interest]], [[Intermittent fasting]], [[Hormoonvervangende therapie]]

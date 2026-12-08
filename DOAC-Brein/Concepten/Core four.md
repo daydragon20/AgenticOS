@@ -13,4 +13,4 @@ afleveringen: 1
 - **Adverteer meer: gebruik de core four en vergroot je volume ruim.** — Kleine bedrijven doen veel te weinig; volume is wat een merk groot maakt. — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]] `2:17:42`
 
 ## Verwant
-[[Courage]], [[Skill acquisition]], [[Wealth]], [[Career]], [[Mentorship]], [[Personal brand]], [[Prioritization]], [[Metrics]], [[Product-market fit]], [[Work-life balance]], [[Failure tolerance]], [[Feedback]], [[Responsibility]], [[Storytelling]], [[Leverage]]
+[[Storytelling]], [[Hiring]], [[Fear]], [[Learning]], [[Wealth]], [[Marketing]], [[Courage]], [[Work-life balance]], [[Customer success]], [[Training]], [[Opportunity cost]], [[Product-market fit]], [[Career]], [[First principles]], [[Leverage]]

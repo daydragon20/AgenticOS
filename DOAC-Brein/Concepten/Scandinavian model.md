@@ -13,4 +13,4 @@ afleveringen: 1
 - De Scandinavische landen doen het volgens hem het best: weinig armoede, bijna gratis onderwijs en zorg, minder corrupte campagnesystemen. Op de tegenwerping van GDP-groei zegt hij dat iemand die 50 uur per week werkt voor zijn gezin zich daar niet mee bezighoudt. — [[0634 - Senator Bernie Sanders Iran Wasn't Trump's Idea. Someone Else Pushed Him]] `54:18`
 
 ## Verwant
-[[Billionaire]], [[Presidential veto]], [[Leadership]], [[Minimum wage]], [[Campaign finance]], [[Healthcare]], [[Medicare for All]], [[Oligarchy]], [[Income inequality]], [[Populism]], [[Privacy]], [[Artificial intelligence]], [[Superintelligence]], [[Wealth tax]], [[Corporate media]]
+[[Superintelligence]], [[Campaign finance]], [[Wealth tax]], [[Automation]], [[Billionaire]], [[Minimum wage]], [[Lobbying]], [[Corporate media]], [[Artificial intelligence]], [[Healthcare]], [[Presidential veto]], [[Oligarchy]], [[Income inequality]], [[Populism]], [[Democracy]]

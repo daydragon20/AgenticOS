@@ -19,4 +19,4 @@ afleveringen: 1
 - Een partner die steeds meer bids doet nadat je haar afwijst, test vaak of de verbinding er nog is: het gaat om pure behoefte aan contact, niet om inhoud. — [[0337 - The Gottman Doctors Women Tend to Be More Unhappily Married, 96% Of Non-C]] `26:14`
 
 ## Verwant
-[[Love maps]], [[Attachment style]], [[Trust]], [[Loneliness]], [[Gender roles]], [[Physical touch]], [[Accepting influence]], [[Shared meaning]], [[Repair attempt]], [[Oxytocin]], [[Social epidemiology]], [[Flooding]], [[Compromise]], [[Active listening]], [[Commitment]]
+[[Perpetual problem]], [[Active listening]], [[Slaap]], [[Contempt]], [[Conflict management]], [[Stonewalling]], [[Commitment]], [[Loneliness]], [[Gender roles]], [[Turning toward]], [[Accepting influence]], [[Cortisol]], [[Oxytocin]], [[Shared meaning]], [[Compromise]]

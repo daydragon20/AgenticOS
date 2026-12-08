@@ -19,4 +19,4 @@ afleveringen: 1
 - **Gedachten voor de rechter brengen**: Benoem de emotie en onderliggende angst → Vraag waarvoor je precies bang bent → Verzamel feiten die de angst ondersteunen of weerleggen → Stel je perspectief bij — [[0433 - Paul Brunson Women Need To Lower Their Standards! If They Have These 3 Tr]] `48:38`
 
 ## Verwant
-[[Selective disclosure]], [[Jealousy]], [[Attraction]], [[Infidelity]], [[Boundaries]], [[Metacognition]], [[Attachment style]], [[Earned secure attachment]], [[Loneliness]], [[Investment model]], [[Social network]], [[Arranged marriage]], [[Marriage]], [[Bids for attention]], [[Conflict management]]
+[[Arranged marriage]], [[Expectation management]], [[Well-being]], [[Selective disclosure]], [[Conflict management]], [[Marriage]], [[Resilience]], [[Paradox of choice]], [[Investment model]], [[Loneliness]], [[Attraction]], [[Boundaries]], [[Hypergamy]], [[Attachment style]], [[Relationship satisfaction]]

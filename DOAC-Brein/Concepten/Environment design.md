@@ -38,4 +38,4 @@ afleveringen: 3
 - **Een leven omgooien in een destructieve omgeving**: Stel de vraag: wat als ik binnen een maand sterf? → Zoek het 180-gradenpunt van wat je doet. → Ga uit de oude omgeving weg voor een periode zonder afleiding. → Kies een dienstbaar doel en solliciteer of begin ermee. → Kies een onomkeerbaar moment om het oude achter te laten. — [[0153 - How I Raised $700 Million Charity Water Founder]] `22:14`
 
 ## Verwant
-[[Storytelling]], [[Resilience]], [[Addiction]], [[Happiness]], [[Fear of failure]], [[Generosity]], [[Mentorship]], [[Early adopters]], [[Nonprofit business model]], [[Marketing & sales]], [[Service]], [[Dark side]], [[Integrity]], [[Work-life balance]], [[Fundraising]]
+[[Storytelling]], [[Resilience]], [[Addiction]], [[Habit]], [[Happiness]], [[Marketing & sales]], [[Work-life balance]], [[Fundraising ask]], [[Fear of failure]], [[Nonprofit business model]], [[Early adopters]], [[Generosity]], [[Identity]], [[Dark side]], [[Integrity]]

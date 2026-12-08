@@ -13,4 +13,4 @@ afleveringen: 1
 - Gepersonaliseerde advertenties zijn goed voor kleine bedrijven, klanten en degenen die irrelevante ads niet zien; Apple's iOS-wijziging schaadde kleine bedrijven. Ze stelt dat privacy en personalisering samen kunnen. ⚠️ — [[0169 - VP Of Meta Running A Trillion Dollar Business With An Incurable Illness N]] `1:23:17`
 
 ## Verwant
-[[Parenting]], [[Habit]], [[Vision]], [[Mentorship]], [[Intentionality]], [[Adaptability]], [[Leadership]], [[Curiosity]], [[Workplace culture]], [[Career development]], [[Inflammation]], [[Imposter syndrome]], [[Vulnerability]], [[Ethics]], [[Healthcare]]
+[[Peer support]], [[Expectation management]], [[Resilience]], [[Catastrophizing]], [[Learning]], [[Psychological safety]], [[Work-life balance]], [[Preparation]], [[Relationships]], [[Habit]], [[Ethics]], [[Vision writing]], [[Exercise]], [[Confidence]], [[Adaptability]]

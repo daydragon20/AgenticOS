@@ -81,4 +81,4 @@ afleveringen: 15
 - Dementie is de overkoepelende term; onder de vormen vallen Alzheimer, vasculaire dementie (slechte bloedtoevoer), Lewy body en frontotemporale dementie. Ze delen één mechanisme: ontregeling van het immuunsysteem van de hersenen. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `05:08`
 
 ## Verwant
-[[Sleep]], [[Exercise]], [[Depression]], [[Circadian rhythm]], [[Melatonin]], [[Neuroplasticity]], [[Gut microbiome]], [[Social connection]], [[Alzheimer's disease]], [[Inflammation]], [[Vitamin D]], [[Insulin resistance]], [[Protein]], [[Ketogenic diet]], [[Alcohol]]
+[[Sleep]], [[Exercise]], [[Circadian rhythm]], [[Depression]], [[Melatonin]], [[Neuroplasticity]], [[Gut microbiome]], [[Social connection]], [[Alzheimer's disease]], [[Vitamin D]], [[Inflammation]], [[Protein]], [[Insulin resistance]], [[Ketogenic diet]], [[Alcohol]]

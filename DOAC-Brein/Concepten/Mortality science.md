@@ -14,4 +14,4 @@ afleveringen: 1
 - Levensverzekeraars hebben data over datum, tijd, plaats en doodsoorzaak van honderden miljoenen mensen; als die vrijgegeven werd zou het de moderne geneeskunde omgooien. Hij mocht in zijn werk geen contact met patiënten hebben. ⚠️ — [[0225 - The Man Who Predicts How Long You Have Left To Live (To The Nearest Month]] `06:13`
 
 ## Verwant
-[[Catecholamine]], [[Methylfolate]], [[Homocysteine]], [[Methylation]], [[Insulin resistance]], [[Superhuman protocol]], [[MTHFR]], [[Modifiable risk factor]], [[Hypoxia]], [[Grounding]], [[Fasting]], [[Emotional regulation]], [[Triglycerides]], [[Comfort]], [[ADHD]]
+[[Emotional regulation]], [[Vitamin B12]], [[COMT]], [[Superhuman protocol]], [[Modifiable risk factor]], [[Breathwork]], [[Cold exposure]], [[Catecholamine]], [[Grounding]], [[ADHD]], [[Oxygen therapy]], [[Cortisol]], [[Homocysteine]], [[Fasting]], [[Serotonin]]

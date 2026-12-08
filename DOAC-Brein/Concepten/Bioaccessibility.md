@@ -13,4 +13,4 @@ afleveringen: 1
 - Bij amandelen zitten vetten opgesloten in stevige celwanden (cellen ongeveer 50 micron); bij kauwen blijft het meeste intact, waardoor ongeveer 20 tot 30% van de calorieën onbenut de darm verlaat en het microbioom voedt. Industrieel vermalen maakt 100% beschikbaar. — [[0432 - Leading Nutritional Scientist Seed Oils Are Not Bad For You! Eating This]] `20:44`
 
 ## Verwant
-[[Mediterranean diet]], [[Satiety]], [[Menopause]], [[Saturated fat]], [[Nutrabolics]], [[Food matrix]], [[Omega-6]], [[Soy isoflavones]], [[Eating rate]], [[Trans fat]], [[Seed oils]], [[Hormone replacement therapy]], [[Blood sugar dip]], [[Randomized controlled trial]], [[Nuts]]
+[[Time-restricted eating]], [[Dietary fiber]], [[Seed oil]], [[Omega-6]], [[Blood sugar dip]], [[Soy isoflavones]], [[Social jet lag]], [[Snacking]], [[Randomized controlled trial]], [[Eating rate]], [[Dairy]], [[Mediterranean diet]], [[Satiety]], [[Hormone replacement therapy]], [[Estrogen]]

@@ -12,7 +12,7 @@ themas:
 concepten:
   - "[[Insulin resistance]]"
   - "[[Ketosis]]"
-  - "[[Ketones]]"
+  - "[[Ketone]]"
   - "[[Insulin]]"
   - "[[Glycogen]]"
   - "[[Ketogenic diet]]"
@@ -53,15 +53,15 @@ Bosworth stelt dat chronisch te hoge insuline (vaak jarenlang onopgemerkt) de ge
 - Je kunt geen ketonen maken of vet verbranden zolang insuline hoog is en je glycogeenvoorraad niet leeg is; bij ernstige insulineresistentie kan dat tot 15 dagen op 20 g koolhydraten duren. `17:00` — [[Glycogen]], [[Ketosis]]
 - Tekenen van hoge insuline: buikomvang, huidflapjes (skin tags) in oksels en lies, donkere verdikte huid in nek en elleboogplooien (acanthosis nigricans), haarverlies op de tenen, grijs haar dat soms omkeert, PCOS, laag vitamine D. `18:33` ⚠️ *betwist* — [[Insulin resistance]], [[PCOS]]
 - Laat eten is slecht omdat insuline na een late grote maaltijd minstens ongeveer 8 uur hoog blijft, en 's ochtends laat cortisol bij zonsopgang de lever glucose vrijgeven; wie laat eet start de dag met nog veel insuline en dus geen ketonen. `42:59` — [[Circadian rhythm]], [[Insulin]]
-- Ketonen zijn schonere brandstof met minder afvalproducten en werken als antioxidant waar het nodig is (in de cel); ze passeren de bloed-hersenbarrière ook bij insulineresistente hersenen die moeilijk glucose opnemen. `23:41` — [[Ketones]], [[Mitochondria]], [[Brain fog]]
+- Ketonen zijn schonere brandstof met minder afvalproducten en werken als antioxidant waar het nodig is (in de cel); ze passeren de bloed-hersenbarrière ook bij insulineresistente hersenen die moeilijk glucose opnemen. `23:41` — [[Ketone]], [[Mitochondria]], [[Brain fog]]
 - Bosworth en andere sprekers merken dat concentratie, stemming en uithoudingsvermogen veel beter zijn in ketose; Steven herkent het bij lange gesprekken. `25:14` — [[Ketosis]]
 - Zodra mensen weer koolhydraten eten, keren pijn, wazig zicht en prikkelbaarheid binnen een tot twee weken terug; insuline en water zwellen volgens haar het brein als een lichte hersenschudding. `29:55` ⚠️ *betwist* — [[Ketosis]], [[Inflammation]]
 - Spierherstel gaat sneller in ketose omdat de ontstekingsreactie die ouder wordt (30 en 40) overschiet en pijn en vertraagd herstel geeft; ketose dempt dat. `31:01` ⚠️ *betwist* — [[Inflammation]]
 - Vetadaptatie duurt lang: na een maand weinig verschil in kracht, na 6 maanden ongeveer 20 procent meer kracht en na 18 maanden bijna 50 procent meer bij soldaten op keto volgens haar. Wie 3 tot 4 weken voor een marathon staat, moet er niet aan beginnen. `32:33` ⚠️ *betwist* — [[Fat adaptation]]
 - Bij ontbrekende cijfers over Alzheimer-omkering zegt Bosworth eerlijk dat ze het niet kan voorspellen; wel ziet ze patiënten verbeteren. Een casus van een vrouw met Down-syndroom (Alzheimer) verbeterde in weken taal en functioneren op keto. `34:38` ⚠️ *betwist* — [[Alzheimer's disease]], [[Ketogenic diet]]
-- Steven citeert dat studies bij Alzheimer verminderd glucosegebruik, betere mitochondriale functie en minder ontsteking met ketonen beschrijven, maar dat bewijs vroeg is, kleine studies en het dieet niet voor iedereen geschikt is. `37:15` ⚠️ *betwist* — [[Alzheimer's disease]], [[Ketones]]
+- Steven citeert dat studies bij Alzheimer verminderd glucosegebruik, betere mitochondriale functie en minder ontsteking met ketonen beschrijven, maar dat bewijs vroeg is, kleine studies en het dieet niet voor iedereen geschikt is. `37:15` ⚠️ *betwist* — [[Alzheimer's disease]], [[Ketone]]
 - Bloedsuiker en ketonen samen zeggen meer: de Dr. Boz-ratio (glucose gedeeld door ketonen) rond 95 of lager betekent dat je vet verbrandt; Jack met 88/0,1 (ratio ca. 880) maakt veel afval en geen ketonen. `40:24` — [[Ketosis]], [[Insulin resistance]]
-- Ketonen 0,1 tot 0,3 mmol/l bij veel van het team wijst volgens haar op chronisch afval maken; ketose begint vanaf ongeveer 0,5 met een bloedsuiker onder 100. `45:36` ⚠️ *betwist* — [[Ketones]], [[Ketosis]]
+- Ketonen 0,1 tot 0,3 mmol/l bij veel van het team wijst volgens haar op chronisch afval maken; ketose begint vanaf ongeveer 0,5 met een bloedsuiker onder 100. `45:36` ⚠️ *betwist* — [[Ketone]], [[Ketosis]]
 - Het Ketone Continuum heeft 12 stappen: stap 1 eten om de 2 tot 3 uur, stap 2 koolhydraten onder 20 g, dan vasten 16:8, 23:1 en uiteindelijk 36 tot 72 uur vasten; mensen schuiven geleidelijk een uur per keer op. `47:38` — [[Ketogenic diet]], [[Intermittent fasting]]
 - Gemiddeld plast iemand na een week op 20 g koolhydraten ketonen uit en slaat rond dag 10 de eerste maaltijd over; bij ernstige insulineresistentie kan dit twee weken of langer duren. `48:39` — [[Ketosis]]
 - Vrouwen houden vet vaak langer vast (voorbeeld: het tv-programma Alone); dat is volgens haar geen reden om ketose te mijden, mits eerst insuline genormaliseerd wordt. Hormonen zoals oestrogeen en vitamine D zitten in vet en komen vrij als insuline daalt. `51:13` ⚠️ *betwist* — [[Insulin resistance]], [[Ketosis]]
@@ -73,7 +73,7 @@ Bosworth stelt dat chronisch te hoge insuline (vaak jarenlang onopgemerkt) de ge
 - Exogene ketonen geven de lever een signaal om meer ketonen te maken ('ketonen leiden tot ketonen'); ze helpen terug in ketose na een misstap en beschermen spiermassa. `1:12:04` ⚠️ *betwist* — [[Exogenous ketones]], [[Ketosis]]
 - Moeder met T-celkanker: Bosworth zegt dat een ketogeen dieet de kankercijfers in 6 weken met 70 procent liet dalen, tegen 30 procent verwacht van chemo; het is een anekdote van de gast zelf. `1:16:43` ⚠️ *betwist* — [[Warburg effect]], [[Ketogenic diet]]
 - Steven vat samen: kankercellen leunen op glucose (Warburg-effect), dierstudies tonen vertraagde tumorgroei en betere respons op chemo, maar resultaten zijn gemengd en er zijn risico's (ondervoeding). Bosworth zegt: je keert kanker niet om, maar je lichaam gaat er beter mee om. `1:19:19` ⚠️ *betwist* — [[Warburg effect]], [[Inflammation]]
-- Ketonen signaleren het lichaam om vet te gebruiken en spiermassa te sparen; zo blijft de spiermassa beter behouden tijdens chemo. `1:21:52` ⚠️ *betwist* — [[Ketones]]
+- Ketonen signaleren het lichaam om vet te gebruiken en spiermassa te sparen; zo blijft de spiermassa beter behouden tijdens chemo. `1:21:52` ⚠️ *betwist* — [[Ketone]]
 - Creatine verhoogt creatinine in bloed en lijkt zo op nierschade, maar dat is een vals signaal; er zijn andere nierproeven. Creatine helpt concentratie, ADHD en jetlag (20 g na een vlucht). `1:25:01` ⚠️ *betwist* — [[Creatine]]
 - GLP-1-medicijnen zijn krachtig en horen kortdurend en met mate; ze verhogen niet de natuurlijke productie. Bosworth wil mensen eerst in ketose en gebruikt dan minimale dosis. `1:27:05` — [[GLP-1]]
 - Motivatie komt van uit de crisismodus stappen en je diepste onzekerheid omzetten in kracht; zij gebruikt een 21-dagen programma met 'beste en slechtste dag'-oefeningen. `1:31:13` — [[Motivation]]
@@ -81,7 +81,7 @@ Bosworth stelt dat chronisch te hoge insuline (vaak jarenlang onopgemerkt) de ge
 ## Concreet advies
 - **Stop met laat 's avonds eten en eet je calorieën vroeg in de dag.** — Late maaltijden houden insuline minstens ongeveer 8 uur hoog en onderdrukken ketonen. **Hoe:** Verplaats maaltijden naar de ochtend; Bosworth stopt zelf rond 15:00; niet eten na 22:00. *(voor: Iedereen vanaf ongeveer 40, vooral met insulineresistentie)* `08:44` — [[Time-restricted eating]], [[Insulin]]
 - **Houd koolhydraten laag en vet hoog om ketonen te maken.** — Pas onder ongeveer 20 g daalt insuline genoeg voor ketonen. **Hoe:** Begin met minder dan 20 g totale koolhydraten per dag in de eerste 6 weken; kies eieren, beefbrisket, ribben, spekvlees; gebruik totale, niet netto koolhydraten. *(niet voor: Ondergewicht en bepaalde medische aandoeningen)* `21:38` — [[Ketogenic diet]], [[Ketosis]]
-- **Meet je ketonen en bloedsuiker.** — Zonder data weet je niet of je in ketose bent; ketonen en glucose samen zijn de Dr. Boz-ratio. **Hoe:** Prik in de zijkant van de vinger; bloedmeter met ketonen- en glucosestrips (kit ongeveer 60 tot 70 dollar voor 50 strips). Streef naar ketonen vanaf 0,5 met glucose onder 100. Urinestrips bij het begin. `38:19` — [[Ketones]], [[Insulin resistance]]
+- **Meet je ketonen en bloedsuiker.** — Zonder data weet je niet of je in ketose bent; ketonen en glucose samen zijn de Dr. Boz-ratio. **Hoe:** Prik in de zijkant van de vinger; bloedmeter met ketonen- en glucosestrips (kit ongeveer 60 tot 70 dollar voor 50 strips). Streef naar ketonen vanaf 0,5 met glucose onder 100. Urinestrips bij het begin. `38:19` — [[Ketone]], [[Insulin resistance]]
 - **Controleer huid- en lichaamssignalen van hoge insuline.** — Vroege tekenen die jaren voor de diagnose komen. **Hoe:** Kijk naar buikomvang, huidflapjes in oksels en lies, donkere verdikte huid in nek en ellebogen, haargroei op tenen. `18:33` — [[Insulin resistance]]
 - **Bouw vasten op in stappen.** — Het geeft de alvleesklier tijd om minder insuline te maken. **Hoe:** Eerst 20 g koolhydraten, dan 16:8, schuif het eetvenster elk een uur op richting 23:1; gebruik vet vooraf; uiteindelijk 36 tot 72 uur vasten voor mensen met jarenlang hoge insuline. *(voor: Ook ouderen en vrouwen, aldus de gast)* `47:38` — [[Intermittent fasting]], [[Ketogenic diet]]
 - **Gebruik sardines of boter om ketose te forceren.** — Vet en eiwit, volle voeding, voor verzadiging; ketonen binnen 48 tot 72 uur. **Hoe:** Dag 6 van haar 21-dagenprogramma: drie dagen alleen sardines (3 blikjes per dag, in olie), zo veel je wilt; alternatief een dag alleen boter. `55:26` — [[Ketosis]]
@@ -195,7 +195,7 @@ Bosworth stelt dat chronisch te hoge insuline (vaak jarenlang onopgemerkt) de ge
 - The Continuum Workbook - Annette Bosworth
 
 ## Concepten
-[[Insulin resistance]], [[Ketosis]], [[Ketones]], [[Insulin]], [[Glycogen]], [[Ketogenic diet]], [[Intermittent fasting]], [[Time-restricted eating]], [[Circadian rhythm]], [[Alzheimer's disease]], [[Brain fog]], [[Inflammation]], [[Mitochondria]], [[Fat adaptation]], [[GLP-1]], [[Butyrate]], [[Gut microbiome]], [[Vitamin D]], [[Magnesium]], [[Creatine]], [[Methylene blue]], [[Exogenous ketones]], [[Warburg effect]], [[PCOS]], [[Motivation]]
+[[Insulin resistance]], [[Ketosis]], [[Ketone]], [[Insulin]], [[Glycogen]], [[Ketogenic diet]], [[Intermittent fasting]], [[Time-restricted eating]], [[Circadian rhythm]], [[Alzheimer's disease]], [[Brain fog]], [[Inflammation]], [[Mitochondria]], [[Fat adaptation]], [[GLP-1]], [[Butyrate]], [[Gut microbiome]], [[Vitamin D]], [[Magnesium]], [[Creatine]], [[Methylene blue]], [[Exogenous ketones]], [[Warburg effect]], [[PCOS]], [[Motivation]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Vitamine D meten en aanvullen]] *(24 afl.)*

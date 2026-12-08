@@ -18,4 +18,4 @@ afleveringen: 1
 - Leven bestaat uit seizoenen van ongeveer tien jaar, van elk misschien vijf of zes in je volwassen leven; sommige dingen horen in een bepaalde volgorde. Clear draait nu zijn carrièrepit lager omdat zijn kinderen maar één keer vijf zijn. — [[0536 - Discipline Expert The Habit That Will Make Or Break Your Entire 2026! Jam]] `39:44`
 
 ## Verwant
-[[Compound interest]], [[Habit]], [[Habit shaping]], [[Consistency]], [[Motivation]], [[Friction]], [[Habit stacking]], [[Two-minute rule]], [[Confidence]], [[Relationships]], [[Habit loop]], [[Habit tracking]], [[Comparison]], [[Social norms]], [[Hats, haircuts and tattoos]]
+[[Motivation]], [[Comparison]], [[Reflection and review]], [[Hats, haircuts and tattoos]], [[Resilience]], [[Cognitive dissonance]], [[Identity-based habits]], [[Progress]], [[Habit scorecard]], [[Relationships]], [[Habit]], [[Energy management]], [[Compound interest]], [[Confidence]], [[Friction]]

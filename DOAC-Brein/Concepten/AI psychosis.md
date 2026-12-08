@@ -18,4 +18,4 @@ afleveringen: 1
 - Harris ontvangt ongeveer tien mails per week van mensen die geloven dat hun AI bewust is; een Caltech-professor geloofde na nachtelijke gesprekken met ChatGPT dat hij kwantumfysica had opgelost. Een investeerder (Jeff Lewis) plaatste raadselachtige berichten die als AI-psychose worden gezien. ⚠️ — [[0532 - AI Expert We Have 2 Years Before Everything Changes! We Need To Start Pro]] `1:26:10`
 
 ## Verwant
-[[Sycophancy]], [[Artificial general intelligence]], [[Meaning]], [[AI alignment]], [[Narrow AI]], [[AI race]], [[AI companion]], [[Montreal Protocol]], [[Recursive self-improvement]], [[Whistleblower protection]], [[Inevitability]], [[Attention economy]], [[Social media]], [[Universal basic income]], [[Job displacement]]
+[[Whistleblower protection]], [[Attention economy]], [[AI companions]], [[Cognitive dissonance]], [[Inevitability]], [[Narrow AI]], [[Universal basic income]], [[Montreal Protocol]], [[Compute governance]], [[Artificial general intelligence]], [[Sycophancy]], [[Job displacement]], [[Humane technology]], [[Cognitive liberty]], [[Social media]]

@@ -17,4 +17,4 @@ afleveringen: 1
 - Britse psycholoog Richard Bentall: het bewijs voor het verband tussen geestelijke ziekte en jeugdtrauma is net zo sterk als dat tussen roken en longkanker. — [[0193 - Gabor Mate The Childhood Lie That’s Ruining All Of Our Lives]] `1:43:06`
 
 ## Verwant
-[[Healthy anger]], [[Limiting belief]], [[Stress]], [[Psychoneuroimmunology]], [[Trauma-triggering]], [[Attachment]], [[Compassion]], [[Workaholism]], [[Awareness]], [[Authenticity]], [[Trauma]], [[ADHD]], [[Big T trauma]], [[Self-worth]], [[Epigenetics]]
+[[Awareness]], [[Big T trauma]], [[Attachment]], [[Small t trauma]], [[Limiting belief]], [[Workaholism]], [[ADHD]], [[Dopamine]], [[Creativity]], [[Trauma-triggering]], [[Acceptance]], [[Brain development]], [[Epigenetics]], [[Trauma]], [[Agency]]

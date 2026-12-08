@@ -13,7 +13,7 @@ concepten:
   - "[[Money types]]"
   - "[[Rich life vision]]"
   - "[[Conscious spending plan]]"
-  - "[[Budget]]"
+  - "[[Budgeting]]"
   - "[[Fixed costs]]"
   - "[[Guilt-free spending]]"
   - "[[Index fund]]"
@@ -72,7 +72,7 @@ Geld is een van de belangrijkste oorzaken van relatieproblemen, maar de meeste s
 - Een beter geldgesprek begint positief: een korte agenda, zeg hoe je je over geld voelt en hoe je je wilt voelen, en eindig met 'ik hou van je'. Doel is praten over geld te associëren met positiviteit. `48:46` — [[Money conversations]]
 - Een gezamenlijke rekening voor alle inkomen, vanwaar de gezamenlijke kosten en gelijke vrije bedragen naar elk individu gaan, is eenvoudiger dan proportionele verdeling die elk kwartaal herberekend moet worden. Proportioneel kan bij zeer grote verschillen. `54:27` — [[Joint account]]
 - Als je een prenup hebt, geldt tijdens het huwelijk verdiend geld als gemeenschappelijk; de prenup gaat alleen over wat vóór het huwelijk bestond. `58:08` ⚠️ *betwist* — [[Prenup]], [[Joint account]]
-- Dagelijks koffie bezuinigen is een 3-dollar-vraag: je moet elke dag besluiten, het geld ook nog juist beleggen, terwijl vijf grote beslissingen (spaarpercentage, beleggingspercentage) veel meer opleveren. `59:11` — [[Budget]], [[Investing]]
+- Dagelijks koffie bezuinigen is een 3-dollar-vraag: je moet elke dag besluiten, het geld ook nog juist beleggen, terwijl vijf grote beslissingen (spaarpercentage, beleggingspercentage) veel meer opleveren. `59:11` — [[Budgeting]], [[Investing]]
 - Verhoog je beleggingspercentage elke december met 1%; vanaf 5-10% van je netto inkomen levert dat honderdduizenden dollars op, meer dan alle koffie samen. `59:41` — [[Investing]], [[Automatic investing]]
 - Huren is geen weggegooid geld: je betaalt voor waarde, net als bij een sushirestaurant. Kopen kan een goede financiële beslissing zijn, maar huren en het verschil beleggen ook. `01:01:13` — [[Rent vs buy]]
 - In de top 50 Amerikaanse steden is huren nu goedkoper dan kopen. Voorbeeld: huur 3.000 per maand, eigendom naast de deur 6.600, dus 3.600 extra, waarbij mensen onderhoud, belastingen, transactie- en opportuniteitskosten vergeten. `01:01:46` ⚠️ *betwist* — [[Rent vs buy]], [[Opportunity cost]]
@@ -85,7 +85,7 @@ Geld is een van de belangrijkste oorzaken van relatieproblemen, maar de meeste s
 - Een vrouw met een dubbele longtransplantatie en een levensverwachting van 5-10 jaar kon met haar miljoenen stoppen met werken maar durfde het niet omdat ze het inkomen en de baan wilde houden; stabiel inkomen is sterk emotioneel. `01:17:21` — [[Money psychology]]
 - Stellen met een uitgavenprobleem zeggen altijd dat ze meer moeten verdienen; maar vaak verdienen ze al meer dan ze denken en maakt het niets uit omdat er een gat in de emmer zit. Ze beweren grote veranderingen te willen maar worstelen om zelfs Netflix te schrappen. `01:20:01` — [[Debt]], [[Money psychology]]
 - Wees voorzichtig met aankopen die deel van je identiteit worden (bv. een luxe auto); die zijn moeilijk terug te schroeven. Koop mooie dingen als je ze blijvend kunt betalen. `01:22:04` — [[Identity spending]]
-- Een budget kijkt achterwaarts en volgt elke regel; het vertelt je niet of je genoeg hebt of wanneer je miljonair bent. Een conscious spending plan kijkt vooruit. `01:23:09` — [[Budget]], [[Conscious spending plan]]
+- Een budget kijkt achterwaarts en volgt elke regel; het vertelt je niet of je genoeg hebt of wanneer je miljonair bent. Een conscious spending plan kijkt vooruit. `01:23:09` — [[Budgeting]], [[Conscious spending plan]]
 - Het belangrijkste dat gezinnen in geldnood vertellen: hun ouders praatten nooit over geld. Een dochter van een stel dat 130.000 per jaar verdiende vroeg op school gratis eten omdat de ouders steeds zeiden dat ze het zich niet konden permitteren. `01:24:43` — [[Children and money]]
 - Kinderen merken al vanaf drie, vier jaar hoe hun ouders over geld voelen; ouders die hun kinderen willen beschermen tegen geld maken het erger. Betrek ze zoals je fietsen leert: laten zien, laten vallen, helpen opstaan. `01:25:45` — [[Children and money]]
 - Reageer met nieuwsgierigheid als een kind zegt rijk te willen zijn ('wat betekent rijk voor jou?') en niet met 'dat is niet voor mensen zoals wij'; kinderen die geld ontdekken zonder schaamte worden niet verwend. `01:30:20` — [[Children and money]]
@@ -250,7 +250,7 @@ Geld is een van de belangrijkste oorzaken van relatieproblemen, maar de meeste s
 - I Will Teach You to Be Rich - Ramit Sethi
 
 ## Concepten
-[[Money psychology]], [[Money types]], [[Rich life vision]], [[Conscious spending plan]], [[Budget]], [[Fixed costs]], [[Guilt-free spending]], [[Index fund]], [[Target date fund]], [[Automatic investing]], [[Opportunity cost]], [[Rent vs buy]], [[Mortgage]], [[Compound interest]], [[Financial advisor fees]], [[Prenup]], [[Money dials]], [[Joint account]], [[Money conversations]], [[Shame]], [[Children and money]], [[Survivorship bias]], [[Identity spending]], [[Debt]]
+[[Money psychology]], [[Money types]], [[Rich life vision]], [[Conscious spending plan]], [[Budgeting]], [[Fixed costs]], [[Guilt-free spending]], [[Index fund]], [[Target date fund]], [[Automatic investing]], [[Opportunity cost]], [[Rent vs buy]], [[Mortgage]], [[Compound interest]], [[Financial advisor fees]], [[Prenup]], [[Money dials]], [[Joint account]], [[Money conversations]], [[Shame]], [[Children and money]], [[Survivorship bias]], [[Identity spending]], [[Debt]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Conscious spending plan]] *(3 afl.)*

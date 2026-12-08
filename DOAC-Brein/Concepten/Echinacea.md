@@ -18,4 +18,4 @@ afleveringen: 1
 - Harsen zoals mirre en wierook (Boswellia), eventueel met echinacea en zoethout, helpen infecties in mond, keel en sinussen te verminderen en beslaan het slijmvlies. ⚠️ — [[0501 - No.1 Herbal Medicine Expert This Over The Counter Drug Is Quietly Killing]] `1:30:17`
 
 ## Verwant
-[[Green tea]], [[Antibiotic resistance]], [[PCOS]], [[Inflammation]], [[Cardiovascular disease]], [[Insulin resistance]], [[Cocoa]], [[Probiotics]], [[Dietary diversity]], [[Herbal medicine]], [[Fasting]], [[Statin]], [[Chronic inflammation]], [[Bitters]], [[Vitamin D]]
+[[Anthocyanins]], [[Garlic]], [[Ginger]], [[Dietary diversity]], [[Vitamin D]], [[Antibiotic resistance]], [[Rosemary]], [[Chronic inflammation]], [[Herbal medicine]], [[Cocoa]], [[Postbiotics]], [[Inflammation]], [[Neurovascular unit]], [[Fasting]], [[PCOS]]

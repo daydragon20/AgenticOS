@@ -24,7 +24,7 @@ concepten:
   - "[[Screen time]]"
   - "[[Trauma]]"
   - "[[Emotional maturity]]"
-  - "[[Relationship]]"
+  - "[[Relationships]]"
   - "[[Dating]]"
   - "[[Addiction]]"
   - "[[Delegation]]"
@@ -34,7 +34,7 @@ concepten:
   - "[[Compassionate design]]"
   - "[[Shame]]"
   - "[[Happiness]]"
-  - "[[Expectation]]"
+  - "[[Expectations]]"
   - "[[Productivity]]"
   - "[[Vulnerability]]"
 status: samengevat
@@ -64,7 +64,7 @@ Genezen en loslaten is mogelijk, ook van oude emoties die zich als patronen in d
 - Je hoeft de oorzaak of het verhaal van een gevoel niet te kennen: heling gebeurt in het heden door ruimte te houden voor opkomende gevoelens, die vaak echo's van het verleden zijn. Daardoor ontknopen ze zich. `27:32` ⚠️ *betwist* — [[Healing]], [[Trauma]]
 - Vipassana in de Goenka-traditie leer je in een stil 10-daags retraite: de eerste 3 dagen observeer je de ademhaling (Anapana), daarna het lichaam, waardoor je steeds fijnere sensaties voelt. `28:33` — [[Vipassana]]
 - Dagelijks twee uur mediteren (8 jaar lang) noemt hij zijn grootste investering; zijn relaties, creativiteit en schrijven ontstonden uit het opruimen van zijn geest. `31:07` — [[Meditation]]
-- Voor de meditatie was zijn relatie met zijn vrouw zes jaar lang chaos; met zijn ouders, broer en zus en vrienden was het oppervlakkig. Na het beginnen met meditatie veranderde alles. `31:37` — [[Relationship]], [[Meditation]]
+- Voor de meditatie was zijn relatie met zijn vrouw zes jaar lang chaos; met zijn ouders, broer en zus en vrienden was het oppervlakkig. Na het beginnen met meditatie veranderde alles. `31:37` — [[Relationships]], [[Meditation]]
 - Technieken als deze leer je niet van een video: je hebt een kalme geest nodig om het lichaam diep te voelen, daarom is de 10-daagse cursus één lange begeleide meditatie, vergelijkbaar met trainen voor een marathon. `33:11` — [[Vipassana]]
 - Zelfbewustzijn, compassie en gelijkmoedigheid zijn capaciteiten die je al hebt maar die onontwikkeld zijn; meditatiecursussen (20, 30, 45 dagen) werken als mentale sportschool. `34:44` — [[Self-awareness]], [[Meditation]], [[Compassion]]
 - Als je alleen buiten jezelf zoekt, kun je alle boeken lezen en toch ongelukkig blijven; je hebt zelfbewustzijn nodig om geluk te ontsluiten. `34:13` — [[Self-awareness]]
@@ -80,21 +80,21 @@ Genezen en loslaten is mogelijk, ook van oude emoties die zich als patronen in d
 - Het leven is inherent onbevredigend: je kunt blijven winnen en er is altijd meer te willen. Een bestsellerstatus voelde maar een paar minuten goed; acceptatie van dit gegeven helpt. `51:21` — [[Dissatisfaction]], [[Impermanence]]
 - Steven formuleert vijf voorwaarden voor werkgeluk: zinvolle doelen, autonomie, voldoende uitdaging (niet te makkelijk, niet te moeilijk), gevoel van vooruitgang en werken met mensen van wie je houdt; het gevoel van vooruitgang is volgens hem de meest genoten werkdag. `48:46` — [[Happiness]]
 - Zijn beweegreden om door te gaan is kunnen geven: voor zijn ouders zorgen, compassie als goede business bewijzen via Wisdom Ventures en boeken alleen schrijven als hij iets te zeggen heeft. `53:26` — [[Compassion]]
-- Een goede partner komt neer op de intuïtieve klik plus de bereidheid om te groeien; samen leren maakt een relatie gezond en productief. `58:34` — [[Relationship]]
-- Zijn conflict met zijn vrouw kwam voort uit nul emotionele volwassenheid: ieder gaf de ander de schuld. Meditatie liet hen zien dat het gevoel bij henzelf zat en dat verhalen vooral de eigen verantwoordelijkheid ontlopen. `1:00:08` — [[Emotional maturity]], [[Relationship]]
-- Ruzie veranderde van strijd om gelijk in een moment van wederzijds begrip ('hoe voel je je?') en jullie samen tegen het probleem in plaats van tegen elkaar. `1:01:10` — [[Relationship]], [[Emotional maturity]]
+- Een goede partner komt neer op de intuïtieve klik plus de bereidheid om te groeien; samen leren maakt een relatie gezond en productief. `58:34` — [[Relationships]]
+- Zijn conflict met zijn vrouw kwam voort uit nul emotionele volwassenheid: ieder gaf de ander de schuld. Meditatie liet hen zien dat het gevoel bij henzelf zat en dat verhalen vooral de eigen verantwoordelijkheid ontlopen. `1:00:08` — [[Emotional maturity]], [[Relationships]]
+- Ruzie veranderde van strijd om gelijk in een moment van wederzijds begrip ('hoe voel je je?') en jullie samen tegen het probleem in plaats van tegen elkaar. `1:01:10` — [[Relationships]], [[Emotional maturity]]
 - Zelfliefde is doen wat nodig is om jezelf te genezen en te bevrijden, een energie om te evolueren; consumptieve zelfzorg zoals een bubbelbad is vooral afleiding en gaat niet naar de kern. `1:02:44` — [[Self-love]]
 - Heling vraagt dat je in je innerlijk durft te kijken (wat heb ik doorgemaakt, waar zijn mijn blokkades) en dat je jezelf tijdens paniek of angst kalm en liefdevol begeleidt; zonder uitdaging geen overwinning. `1:04:47` — [[Healing]], [[Self-love]]
 - Twee grote problemen bij daten zijn perfectionisme (de ander moet foutloos zijn) en craving (er kan wel iets beters zijn); zo gooien mensen goede relaties weg bij de eerste onenigheid. `1:06:20` — [[Dating]], [[Perfectionism]], [[Craving]]
-- Een partner is een heldere spiegel: je tekortkomingen komen naar boven en daar moet je iets mee. `1:06:51` — [[Relationship]]
+- Een partner is een heldere spiegel: je tekortkomingen komen naar boven en daar moet je iets mee. `1:06:51` — [[Relationships]]
 - Wie veel date maar niet tot een relatie komt, moet zichzelf analyseren (angst voor kwetsbaarheid?) en uit het vaste patroon stappen: andere plekken, andere vragen, andere interactie. `1:08:55` — [[Dating]], [[Vulnerability]]
-- Door de speelsituatie te veranderen verbeterde de band met zijn vader: een spontane knuffel en 'ik hou van je' brak het stale patroon en maakte zijn vader emotioneel opener. `1:11:31` — [[Relationship]], [[Relationship]]
+- Door de speelsituatie te veranderen verbeterde de band met zijn vader: een spontane knuffel en 'ik hou van je' brak het stale patroon en maakte zijn vader emotioneel opener. `1:11:31` — [[Relationships]], [[Relationships]]
 - Hij kon zijn verbinding met anderen niet goed opbouwen omdat zijn aandacht volledig op vluchten voor zichzelf gericht was; dat maakte hem hyper zelfgericht. `1:14:07` — [[Distraction]], [[Addiction]]
 - Apps zijn verkocht met de belofte van verbinding, maar maken ons afgeleid en losgekoppeld; de internet moet hervormd worden met compassionate design. Wisdom Ventures investeert in pre-seed en seed bedrijven die daarop letten. `1:16:43` — [[Screen time]], [[Compassionate design]]
 - In een samenleving gericht op snelheid is langzaam gaan een radicale daad; je moet leven op je eigen tempo, en het kapitalisme jaagt materiële groei aan, geen innerlijke. `1:18:48` — [[Productivity]]
 - De samenleving komt voort uit individuen en hun relaties; als mensen echte zelfliefde ontwikkelen, willen ze elkaar minder schaden. Collectief beheersen we de basisregels uit onze jeugd (delen, eerlijk zijn, niet slaan) nog niet. `1:20:52` — [[Self-love]], [[Healing]]
 - Bij nieuwe projecten geeft hij geen uren op maar zegt wat hij kan opleveren, en werkt alleen als gelijkwaardige partner, nooit met een baas. `1:23:28` — [[Productivity]]
-- Steven: 'who, not how': leg wat je niet zelf hoeft te doen bij anderen en besteed je tijd aan het ene waar alleen jij goed in bent; expectations zijn de oorzaak van onvrede in zaken en relaties dus wees helder over verwachtingen. `1:25:03` — [[Delegation]], [[Expectation]]
+- Steven: 'who, not how': leg wat je niet zelf hoeft te doen bij anderen en besteed je tijd aan het ene waar alleen jij goed in bent; expectations zijn de oorzaak van onvrede in zaken en relaties dus wees helder over verwachtingen. `1:25:03` — [[Delegation]], [[Expectations]]
 - Perfectie bestaat niet: een rommelig, gebalanceerd chaotisch leven is goed genoeg om te bereiken wat je wilt; mensen met zwakke punten (rommelig, geen manager) zijn vaak de meest creatieve teamleden en moeten worden gekoesterd. `1:26:07` — [[Perfectionism]], [[Delegation]]
 
 ## Concreet advies
@@ -106,12 +106,12 @@ Genezen en loslaten is mogelijk, ook van oude emoties die zich als patronen in d
 - **Blijf oefenen als meditatie in het begin slecht gaat.** — Een geest die van afleiding houdt, zal in het begin falen; je moet dat accepteren. **Hoe:** Probeer kalm en zonder jezelf te veroordelen opnieuw, geef het jaren, zoals je een taal of spieren traint. `39:25` — [[Meditation]]
 - **Check of een doel craving is door te letten op hoe je reageert als je het niet krijgt.** — Craving veroorzaakt lijden; een doel zonder craving laat je kalm bijsturen. **Hoe:** Merk je spanning, huilen of boosheid bij falen, dan was het craving; werk dan aan een doel zonder spanning. `44:36` — [[Craving]]
 - **Bouw je ambities vanuit gevoel van genoeg zijn in plaats van schaamte en bewijsdrang.** — Materiële prestaties repareren schaamte niet en leveren een anticlimax op. **Hoe:** Vraag jezelf af waarom je een doel hebt en welke oneerlijke motivatie erachter zit (bijvoorbeeld de wens om een Rolls-Royce te kopen). `46:42` — [[Shame]], [[Self-awareness]]
-- **Laat in je relatie conflict een poging tot begrip zijn.** — Het neemt de drama weg en leidt tot wederzijds begrip. **Hoe:** Vraag 'hoe voel je je, wat zie je?' en leg zelf uit wat jij ziet, in plaats van schuld te wijzen of gelijk te halen; sta samen tegenover het probleem. `1:01:10` — [[Relationship]], [[Emotional maturity]]
+- **Laat in je relatie conflict een poging tot begrip zijn.** — Het neemt de drama weg en leidt tot wederzijds begrip. **Hoe:** Vraag 'hoe voel je je, wat zie je?' en leg zelf uit wat jij ziet, in plaats van schuld te wijzen of gelijk te halen; sta samen tegenover het probleem. `1:01:10` — [[Relationships]], [[Emotional maturity]]
 - **Gooi perfectionisme overboord bij daten en blijf niet zoeken naar iets beters.** — Perfectie en craving naar iets beters verwoesten goede relaties. **Hoe:** Wacht niet met afkappen bij de eerste onenigheid; accepteer dat je partner je spiegel is. `1:06:20` — [[Dating]], [[Perfectionism]]
 - **Als je vaak datet zonder relatie, analyseer jezelf en doorbreek je datingpatroon.** — Dezelfde omgeving en antwoorden brengen dezelfde uitkomst en je staat niet open voor de ander zoals die is. **Hoe:** Check of je bang bent voor kwetsbaarheid; verander de setting (park in plaats van bar, 50 blokken wandelen), stel andere vragen. `1:08:55` — [[Dating]], [[Vulnerability]]
-- **Verander jouw rol in een vastgelopen relatie met een ouder, bijvoorbeeld met een oprechte knuffel en 'ik hou van je'.** — Jijzelf veranderen verandert het spel tussen jullie; bij hem leidde het tot een veel diepere band. **Hoe:** Breek het patroon van dezelfde oppervlakkige gesprekken door zelf iets nieuws te doen. `1:11:31` — [[Relationship]]
+- **Verander jouw rol in een vastgelopen relatie met een ouder, bijvoorbeeld met een oprechte knuffel en 'ik hou van je'.** — Jijzelf veranderen verandert het spel tussen jullie; bij hem leidde het tot een veel diepere band. **Hoe:** Breek het patroon van dezelfde oppervlakkige gesprekken door zelf iets nieuws te doen. `1:11:31` — [[Relationships]]
 - **Creëer ruimte in je leven en vermijd constante afleiding door je telefoon.** — Constante afleiding koppelt je los van het leven; langzamer leven op je eigen tempo is een radicale daad. **Hoe:** Plan tijd voor jezelf, ga wandelen of mediteren; zeg tegen jezelf dat je niet alle mails hoeft te beantwoorden. `1:19:20` — [[Distraction]], [[Screen time]]
-- **Spreek bij een nieuw project of partnerschap af wat je levert, en wees duidelijk over verwachtingen.** — Verwachtingen zijn de wortel van onvrede in zaken en relaties. **Hoe:** Yung Pueblo: noem wat je kunt bijdragen in plaats van een aantal uren; werk als gelijke, niet onder een baas. Steven: leg ook deliverables en tijdsplanning vast. `1:24:31` — [[Expectation]], [[Productivity]]
+- **Spreek bij een nieuw project of partnerschap af wat je levert, en wees duidelijk over verwachtingen.** — Verwachtingen zijn de wortel van onvrede in zaken en relaties. **Hoe:** Yung Pueblo: noem wat je kunt bijdragen in plaats van een aantal uren; werk als gelijke, niet onder een baas. Steven: leg ook deliverables en tijdsplanning vast. `1:24:31` — [[Expectations]], [[Productivity]]
 - **Delegeer: denk 'wie' in plaats van 'hoe' en besteed je uren aan het ene waar jij goed in bent.** — Je hoeft niet alles te kunnen (je huurt de MBA in); focus maakt je onvervangbaar. **Hoe:** Stel teams samen voor het overige; koester het talent van mensen in plaats van hun zwakke punten te willen repareren. `1:25:35` — [[Delegation]]
 
 ## Protocollen
@@ -196,7 +196,7 @@ Genezen en loslaten is mogelijk, ook van oude emoties die zich als patronen in d
 - Lighter - Yung Pueblo
 
 ## Concepten
-[[Vipassana]], [[Meditation]], [[Equanimity]], [[Craving]], [[Impermanence]], [[Self-awareness]], [[Radical honesty]], [[Emotional regulation]], [[Healing]], [[Self-love]], [[Identity]], [[Distraction]], [[Screen time]], [[Trauma]], [[Emotional maturity]], [[Relationship]], [[Dating]], [[Addiction]], [[Delegation]], [[Perfectionism]], [[Compassion]], [[Dissatisfaction]], [[Compassionate design]], [[Shame]], [[Happiness]], [[Expectation]], [[Productivity]], [[Vulnerability]]
+[[Vipassana]], [[Meditation]], [[Equanimity]], [[Craving]], [[Impermanence]], [[Self-awareness]], [[Radical honesty]], [[Emotional regulation]], [[Healing]], [[Self-love]], [[Identity]], [[Distraction]], [[Screen time]], [[Trauma]], [[Emotional maturity]], [[Relationships]], [[Dating]], [[Addiction]], [[Delegation]], [[Perfectionism]], [[Compassion]], [[Dissatisfaction]], [[Compassionate design]], [[Shame]], [[Happiness]], [[Expectations]], [[Productivity]], [[Vulnerability]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Dagelijks mediteren]] *(7 afl.)*

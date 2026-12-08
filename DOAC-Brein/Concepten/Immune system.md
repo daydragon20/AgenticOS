@@ -28,4 +28,4 @@ afleveringen: 7
 - Glutamine voedt immuuncellen en darmcellen; bij duursporters verminderde het luchtweginfecties. De gast neemt het zelf en merkt minder ziekte, maar erkent een mogelijk placebo-effect. — [[0567 - Are You Aging Faster Than You Think The Peak Span Test You've Never Heard]] `1:39:19`
 
 ## Verwant
-[[Sleep]], [[Meditation]], [[Loneliness]], [[Breathwork]], [[Omega-3]], [[Inflammation]], [[Cortisol]], [[Trauma]], [[Intermittent fasting]], [[Gut microbiome]], [[Stress]], [[ADHD]], [[Anxiety]], [[Breastfeeding]], [[Resilience]]
+[[Sleep]], [[Breathwork]], [[Loneliness]], [[Meditation]], [[Cortisol]], [[Omega-3]], [[Inflammation]], [[Intermittent fasting]], [[Trauma]], [[Gut microbiome]], [[Resilience]], [[ADHD]], [[Spirituality]], [[Breastfeeding]], [[Mental health]]

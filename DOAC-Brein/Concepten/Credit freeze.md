@@ -16,4 +16,4 @@ afleveringen: 1
 - **Basisbescherming tegen identiteitsfraude (VS)**: Check op npd.pentester.com of je in het National Public Data-lek zit → Bevries je krediet bij de kredietbureaus → Verwijder je gegevens bij databrokers → Wees alert op phishing met je gelekte gegevens — [[0636 - The Hacker Who Hunts Predators Do These 3 Things Before You Get Hacked!]] `21:36`
 
 ## Verwant
-[[Identity theft]], [[Mobile advertising ID]], [[Faraday bag]], [[Digital footprint]], [[Data breach]], [[Two-factor authentication]], [[Session cookie]], [[Data broker]], [[VLAN]], [[OSINT]], [[Sextortion]], [[Internet of things]], [[Artificial intelligence]], [[RFID]], [[Phishing]]
+[[Identity theft]], [[Digital footprint]], [[Remote access trojan]], [[Sextortion]], [[Parental monitoring]], [[RFID]], [[Faraday bag]], [[Data breach]], [[Mobile advertising ID]], [[OSINT]], [[Session cookie]], [[Hardware security key]], [[Zero-day exploit]], [[Internet of things]], [[Online grooming]]

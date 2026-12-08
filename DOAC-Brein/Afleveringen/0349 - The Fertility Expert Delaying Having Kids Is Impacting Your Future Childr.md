@@ -27,7 +27,7 @@ concepten:
   - "[[GLP-1]]"
   - "[[Peyronie's disease]]"
   - "[[Replacement rate]]"
-  - "[[Antioxidants]]"
+  - "[[Antioxidant]]"
   - "[[Pelvic floor]]"
 status: samengevat
 ---
@@ -84,7 +84,7 @@ Mannelijke vruchtbaarheid is een venster op de algemene gezondheid: zaadkwalitei
 - Slaap heeft een U-vormig verband met zaadkwaliteit: 7-9 uur is het best; wie veel te veel slaapt (12-14 uur) heeft vaak onderliggende problemen zoals depressie en lagere zaadkwaliteit. `1:20:27` — [[Sleep]]
 - Afvallen via een zeer laagcalorisch programma (800 kcal/dag, enkele weken) verbeterde zaadkwaliteit, maar alleen bij mannen die het gewicht eraf hielden. Een arm met GLP-1 hield het gewicht en daarmee de zaadkwaliteit vast; dat is nog maar één studie. `1:21:27` ⚠️ *betwist* — [[Obesity]], [[GLP-1]]
 - Maagomleidingsoperaties (bariatrisch) verlagen paradoxaal soms de zaadtelling, zelfs tot nul, mogelijk door trauma en vitamine- en mineraaltekorten. GLP-1 middelen lijken dit niet te doen. `1:22:31` ⚠️ *betwist* — [[Obesity]], [[GLP-1]]
-- Antioxidanten (o.a. berries, coenzym Q10) kunnen vruchtbaarheid verbeteren; speciale mannelijke vruchtbaarheidsblends bestaan. Eiwit hoort bij een gebalanceerd dieet. `1:23:33` — [[Antioxidants]]
+- Antioxidanten (o.a. berries, coenzym Q10) kunnen vruchtbaarheid verbeteren; speciale mannelijke vruchtbaarheidsblends bestaan. Eiwit hoort bij een gebalanceerd dieet. `1:23:33` — [[Antioxidant]]
 - Er is nog geen door de FDA goedgekeurde therapie voor mannelijke onvruchtbaarheid, terwijl de problemen toenemen. `1:25:04` — [[Male fertility]]
 - Zaadkwaliteit kan een barometer zijn voor algehele gezondheid; vaders worden ouder met meer comorbiditeit (hoge bloeddruk, hoge vetten, obesitas) wat mogelijk transgenerationele effecten op kinderen heeft. Het risico is klein. `1:26:05` — [[Paternal age]], [[Male fertility]]
 - In Denemarken wordt ongeveer 10% van de kinderen via IVF verwekt (VS ~2%) en zou slechts ~25% van de Deense mannen normale zaadkwaliteit hebben; oorzaak onbekend. `31:07` ⚠️ *betwist* — [[Sperm count]]
@@ -111,7 +111,7 @@ Mannelijke vruchtbaarheid is een venster op de algemene gezondheid: zaadkwalitei
 - **Laat medische aandoeningen behandelen, ook hoge bloeddruk.** — In een Japanse studie steeg zaadaantal ongeveer 25% bij bloeddruk onder controle; medicatie hoeft niet gevreesd te worden. **Hoe:** Check bloeddruk, bloedsuiker, cholesterol; behandel wat afwijkt. `1:17:16` — [[Varicocele]]
 - **Slaap 7-9 uur per nacht.** — U-vormig verband met zaadkwaliteit. **Hoe:** Streef naar 7-9 uur; erg veel slaap kan wijzen op een onderliggend probleem. `1:20:27` — [[Sleep]]
 - **Val af en houd het gewicht eraf als je overgewicht hebt.** — Zaadkwaliteit verbeterde alleen bij mannen die het gewicht eraf hielden. **Hoe:** In de studie: 800 kcal per dag enkele weken, daarna een jaar volgen; ook GLP-1 kan het gewicht helpen vasthouden. *(niet voor: Maagomleidingsoperaties kunnen zaadtelling juist verlagen)* `1:21:27` — [[Obesity]], [[GLP-1]]
-- **Neem een multivitamine en overweeg coenzym Q10 of antioxidantenrijk voedsel.** — Antioxidanten kunnen zaadkwaliteit verbeteren. **Hoe:** Multivitamine, berries en een mannelijke vruchtbaarheidsblend; coenzym Q10 heeft enig voordeel getoond. `1:24:04` — [[Antioxidants]]
+- **Neem een multivitamine en overweeg coenzym Q10 of antioxidantenrijk voedsel.** — Antioxidanten kunnen zaadkwaliteit verbeteren. **Hoe:** Multivitamine, berries en een mannelijke vruchtbaarheidsblend; coenzym Q10 heeft enig voordeel getoond. `1:24:04` — [[Antioxidant]]
 - **Ga naar een uroloog of mannelijk-vruchtbaarheidsspecialist bij problemen.** — Er is bijna altijd een behandeling; schaamte is de grootste drempel. **Hoe:** Praat met vrienden en huisarts; stellen die alleen bij een gynaecoloog zijn geweest zouden ook een mannelijke specialist moeten zien. `1:27:07` — [[Male fertility]]
 - **Werk bij ontspannen bekkenbodemklachten met een bekkenbodemtherapeut.** — Een te gespannen bekkenbodem geeft plas- en scrotale klachten. **Hoe:** Leer ontspannen, versterken en rekken van de spieren. `1:04:46` — [[Pelvic floor]]
 
@@ -231,7 +231,7 @@ Mannelijke vruchtbaarheid is een venster op de algemene gezondheid: zaadkwalitei
 > Anything that's good for your heart is going to be good for fertility.
 
 ## Concepten
-[[Male fertility]], [[Sperm count]], [[Testosterone]], [[Testosterone replacement therapy]], [[Endocrine disruptor]], [[Microplastics]], [[Heat exposure]], [[Paternal age]], [[Obesity]], [[Erectile dysfunction]], [[Prostate cancer]], [[Testicular cancer]], [[Varicocele]], [[Sleep]], [[Alcohol]], [[GLP-1]], [[Peyronie's disease]], [[Replacement rate]], [[Antioxidants]], [[Pelvic floor]]
+[[Male fertility]], [[Sperm count]], [[Testosterone]], [[Testosterone replacement therapy]], [[Endocrine disruptor]], [[Microplastics]], [[Heat exposure]], [[Paternal age]], [[Obesity]], [[Erectile dysfunction]], [[Prostate cancer]], [[Testicular cancer]], [[Varicocele]], [[Sleep]], [[Alcohol]], [[GLP-1]], [[Peyronie's disease]], [[Replacement rate]], [[Antioxidant]], [[Pelvic floor]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Gezond eten zonder suiker en junk]] *(22 afl.)*

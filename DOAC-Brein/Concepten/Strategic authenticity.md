@@ -17,4 +17,4 @@ afleveringen: 1
 - Een vraag stellen waarvan je het antwoord niet perse wilt weten is niet onoprecht; je dient het doel van het gesprek en zoekt dan oprecht iets interessants in het antwoord. — [[0537 - Harvard’s Behaviour Expert The Psychology Of Why People Don't Like You!]] `2:21:15`
 
 ## Verwant
-[[Conversation]], [[Anxiety reappraisal]], [[Listening]], [[Follow-up question]], [[Self-awareness]], [[Loneliness]], [[Vulnerability]], [[Contribution score]], [[Callback]], [[Egocentrism]], [[Validation]], [[TALK framework]], [[Topics]], [[BATNA]], [[Levity]]
+[[Digital communication]], [[Listening]], [[Loneliness]], [[Boomerasking]], [[Egocentrism]], [[Question asking]], [[TALK framework]], [[Levity]], [[Topics]], [[Self-awareness]], [[BATNA]], [[Social portfolio]], [[Apology]], [[Conversation]], [[Vulnerability]]

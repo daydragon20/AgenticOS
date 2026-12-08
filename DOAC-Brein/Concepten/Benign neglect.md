@@ -13,4 +13,4 @@ afleveringen: 1
 - Goedaardige verwaarlozing is geen gebrek aan ouderlijke betrokkenheid: ouders zijn gestopt met boven je hangen maar de veilige structuur blijft. Jongsten beschrijven hun ouders vaak als afwezig terwijl ze juist wijzer zijn. — [[0162 - Malcolm Gladwell Working From Home Is Destroying Us!]] `06:47`
 
 ## Verwant
-[[Parenting]], [[Career]], [[Role models]], [[Curiosity]], [[Public speaking]], [[Innovation]], [[Insecurity as motivation]], [[Timing]], [[Remote work]], [[Anger]], [[Work-life balance]], [[Storytelling]], [[Relationships]], [[Management]], [[Peak-end rule]]
+[[Role model]], [[Steve Jobs]], [[Storytelling]], [[Contempt]], [[Hiring]], [[Work-life balance]], [[Relationships]], [[Creativity]], [[Neglect]], [[Podcasting]], [[Career]], [[Timing]], [[Humility]], [[Anger]], [[Peak-end rule]]

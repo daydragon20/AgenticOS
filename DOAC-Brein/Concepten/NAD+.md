@@ -17,4 +17,4 @@ afleveringen: 2
 - NAD+ is een elektronendrager en een van de beter ondersteunde middelen om ontsteking te verlagen, maar de meeste mensen zijn niet deficiënt; orale precursors zijn nodig omdat NAD zelf slecht opneembaar is. ⚠️ — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]] `1:56:12`
 
 ## Verwant
-[[Insulin resistance]], [[Intermittent fasting]], [[Visceral fat]], [[Menopause]], [[Protein intake]], [[Creatine]], [[Polarized training]], [[Adaptive stress]], [[GLP-1 agonists]], [[Bone density]], [[Inflammation]], [[Collagen]], [[Sleep apnea]], [[Muscle mass]], [[VO2 max]]
+[[Visceral fat]], [[Intermittent fasting]], [[Insulin resistance]], [[Perimenopause]], [[Time-restricted eating]], [[Sprint interval training]], [[Protein intake]], [[VO2 max]], [[Vitamin D]], [[Polarized training]], [[Adaptive stress]], [[Bone density]], [[Creatine]], [[GLP-1 agonist]], [[Fertility]]

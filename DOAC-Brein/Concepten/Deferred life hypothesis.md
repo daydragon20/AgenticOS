@@ -15,4 +15,4 @@ afleveringen: 1
 - Zes lessen over problemen: ze zijn een kenmerk van het leven, de negativiteit die je bezighoudt zal over drie maanden niet meer tellen, verandering is ongemakkelijk en groei komt van de randen (proximale ontwikkelzone), en je bent doorgaans ook gegroeid door je diepste punten. — [[0541 - Chris Williamson If You Don't Fix This Now, 2026 Is Already Over!]] `1:20:50`
 
 ## Verwant
-[[Habit consistency]], [[Emotional stability]], [[Type 1 and type 2 decisions]], [[Maximizing vs satisficing]], [[Productivity dysmorphia]], [[Imposter syndrome]], [[Regression to the mean]], [[Postprandial walk]], [[Big Five personality]], [[Goal setting]], [[Unteachable lesson]], [[Lonely chapter]], [[Hidden metrics]], [[Annual review]], [[Dating]]
+[[Maximizing vs satisficing]], [[Paradox of choice]], [[Habit consistency]], [[Mold toxicity]], [[Regression to the mean]], [[Big Five personality]], [[Dating]], [[Procrastination]], [[Unteachable lesson]], [[Lonely chapter]], [[Type 1 and type 2 decisions]], [[Imposter syndrome]], [[Birth rate]], [[Trade-offs]], [[Annual review]]

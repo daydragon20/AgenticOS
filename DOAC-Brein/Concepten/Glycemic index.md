@@ -26,4 +26,4 @@ afleveringen: 4
 - Glycemische load voorspelt beter dan glycemische index wat een portie met je bloedsuiker doet, omdat het naar de dichtheid van suiker in de portie kijkt. Voorbeeld: watermelon bevat veel water, dus je moet er veel van eten om bij een reep chocolade uit te komen. — [[0581 - Fatty Liver Expert Your Liver Is Filling With Fat Right Now - Dr David Un]] `15:09`
 
 ## Verwant
-[[Insulin resistance]], [[Ketogenic diet]], [[Dopamine]], [[Sleep]], [[Metabolic health]], [[Insulin]], [[Type 2 diabetes]], [[Continuous glucose monitor]], [[Willpower depletion]], [[New Year's resolution]], [[Stress]], [[Delayed gratification]], [[Extrinsic motivation]], [[Intrinsic motivation]], [[Thought suppression]]
+[[Insulin resistance]], [[Ketogenic diet]], [[Sleep]], [[Dopamine]], [[Metabolic health]], [[Type 2 diabetes]], [[Continuous glucose monitor]], [[Insulin]], [[Intrinsic motivation]], [[New Year's resolution]], [[Delayed gratification]], [[Habit loop]], [[Thought suppression]], [[Extrinsic motivation]], [[Marshmallow experiment]]

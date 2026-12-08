@@ -16,4 +16,4 @@ afleveringen: 1
 - Praten met iemand (ook een telefoonlijn met een vreemde) is maar de helft; de rest is een donkere nacht van de ziel waarin je alles onder het tapijt vandaan haalt en onderzoekt hoe je jezelf waarde gaf (uiterlijk, goedkeuring). — [[0135 - Craig David Opens Up About His Painful Rise, Fall & Redemption]] `1:15:55`
 
 ## Verwant
-[[Childhood imprint]], [[Attachment style]], [[Patriarchy]], [[Self-abandonment]], [[Music industry]], [[Burnout]], [[Bullying]], [[Authenticity]], [[Heartbreak]], [[Rest]], [[Fame]], [[Body image]], [[Expectations]], [[Creativity]], [[Relationship]]
+[[Intuition]], [[Self-abandonment]], [[Relationships]], [[Back pain]], [[Creativity]], [[Music industry]], [[Childhood imprint]], [[Fame]], [[Bullying]], [[Entrepreneurship]], [[Attachment style]], [[Burnout]], [[Mental health]], [[Heartbreak]], [[Body image]]

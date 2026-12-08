@@ -20,4 +20,4 @@ afleveringen: 3
 - Curcumine verlaagt TNF-alfa (een ontstekingsstof die veroudering aanjaagt) zonder, in tegenstelling tot NSAID's, trainingsaanpassing te blokkeren; TNF-alfa-remmers geven 50% minder Alzheimer bij reumapatiënten. Fytosoom-curcumine wordt langzamer door de lever afgebroken en is dus biologisch beter beschikbaar. — [[0567 - Are You Aging Faster Than You Think The Peak Span Test You've Never Heard]] `1:31:09`
 
 ## Verwant
-[[Vitamin D]], [[Gut microbiome]], [[Inflammation]], [[Insulin resistance]], [[Chronic inflammation]], [[Polyphenols]], [[Omega-3]], [[Immune system]], [[Protein]], [[Magnesium]], [[Sleep]], [[Echinacea]], [[Green tea]], [[Antibiotic resistance]], [[PCOS]]
+[[Vitamin D]], [[Gut microbiome]], [[Chronic inflammation]], [[Inflammation]], [[Prebiotics]], [[Insulin resistance]], [[Polyphenols]], [[Protein]], [[Omega-3]], [[Immune system]], [[Magnesium]], [[Sleep]], [[Anthocyanins]], [[Garlic]], [[Ginger]]

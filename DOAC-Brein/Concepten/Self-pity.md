@@ -21,4 +21,4 @@ afleveringen: 2
 - Stoppen met zelfmedelijden was voor Kiriakou de grootste verbetering: na depressie en gescheiden zijn koos hij ervoor te schrijven en te presenteren. — [[0547 - CIA Whistleblower They Can See All Your Messages! I Was Under Surveillanc]] `1:41:16`
 
 ## Verwant
-[[Parenting]], [[Free speech]], [[Self-awareness]], [[Mental illness]], [[Personal brand]], [[Risk taking]], [[Bullying]], [[Perspective]], [[Failure]], [[Cancel culture]], [[Echo chamber]], [[Anxiety]], [[Social media]], [[Self-confidence]], [[Resetting]]
+[[Resilience]], [[Echo chamber]], [[Long COVID]], [[Resetting]], [[Bullying]], [[Free speech]], [[Self-awareness]], [[Mental health]], [[Anxiety]], [[Personal brand]], [[Social media]], [[Parenting]], [[Risk taking]], [[Perspective]], [[Mental illness]]

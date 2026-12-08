@@ -15,4 +15,4 @@ afleveringen: 1
 - Als leider kun je helpen door te letten op de vrouw die niet spreekt, haar uit te nodigen haar mening te geven en zelf je leermomenten te delen; ook zichtbare rolmodellen en middelen helpen. — [[0169 - VP Of Meta Running A Trillion Dollar Business With An Incurable Illness N]] `1:41:51`
 
 ## Verwant
-[[Parenting]], [[Habit]], [[Vision]], [[Mentorship]], [[Intentionality]], [[Adaptability]], [[Leadership]], [[Curiosity]], [[Workplace culture]], [[Career development]], [[Inflammation]], [[Imposter syndrome]], [[Vulnerability]], [[Personalized advertising]], [[Ethics]]
+[[Peer support]], [[Expectation management]], [[Resilience]], [[Catastrophizing]], [[Learning]], [[Psychological safety]], [[Work-life balance]], [[Preparation]], [[Relationships]], [[Habit]], [[Ethics]], [[Vision writing]], [[Exercise]], [[Confidence]], [[Adaptability]]

@@ -24,7 +24,7 @@ concepten:
   - "[[Value equation]]"
   - "[[Van Westendorp price sensitivity]]"
   - "[[Offer]]"
-  - "[[Decision-making]]"
+  - "[[Decision making]]"
   - "[[Fear]]"
   - "[[Incentives]]"
   - "[[Operant conditioning]]"
@@ -41,7 +41,7 @@ concepten:
   - "[[Marketing]]"
   - "[[Unscalable work]]"
   - "[[Self-awareness]]"
-  - "[[Relationship]]"
+  - "[[Relationships]]"
   - "[[Parenting]]"
 status: samengevat
 ---
@@ -59,7 +59,7 @@ Hormozi vat 14 jaar ondernemersadvies samen: beslis of je meer geeft om je eigen
 - Een bedrijf gaf 350.000 dollar uit om 11 virtuele assistenten (11.000 dollar per maand) te vervangen door AI, terwijl dat proces niet de beperkende factor was: ze misten vraag. `03:33` — [[Artificial intelligence]], [[Marketing]]
 - Start geen AI-bedrijf en adverteer niet als AI-bedrijf: gebruik AI in je bedrijf en adverteer de oplossing en uitkomst waar je klant om geeft; veel mensen zijn bang voor AI. `04:37` — [[Artificial intelligence]], [[Marketing]]
 - Waarde blijft in een wereld van goedkope intelligentie in verantwoordelijkheid en inzet: iemand moet de beslissing, het risico en de aansprakelijkheid dragen, en mensen willen echte inzet (stakes). `05:38` — [[Stakes]], [[Artificial intelligence]]
-- Het uitbesteden van denken aan AI is nu nog slecht: je krijgt hem overal toe om in te stemmen, verschillende modellen geven verschillende antwoorden, en onderzoek stelt dat delegeren je dommer maakt. `07:43` ⚠️ *betwist* — [[Artificial intelligence]], [[Decision-making]]
+- Het uitbesteden van denken aan AI is nu nog slecht: je krijgt hem overal toe om in te stemmen, verschillende modellen geven verschillende antwoorden, en onderzoek stelt dat delegeren je dommer maakt. `07:43` ⚠️ *betwist* — [[Artificial intelligence]], [[Decision making]]
 - Een langere tijdshorizon verandert je fundament: wie een bedrijf voor 'altijd' bouwt kiest andere materialen en dieper fundament, zoals Elon Musk met eigen batterijen en laadnetwerk. `09:15` — [[Long-term thinking]]
 - De snelste weg naar 10 miljoen is niet de snelste weg naar 100 miljoen; wie bij de eerste verdieping al een groter gebouw wil, moet vaak twee stappen terug en het fundament herbouwen. `11:48` — [[Long-term thinking]], [[Product-market fit]]
 - Focus en geduld zijn blijvende concurrentievoordelen precies omdat ze anti-menselijk en anti-Instagram zijn. `12:51` — [[Focus]], [[Patience]]
@@ -74,14 +74,14 @@ Hormozi vat 14 jaar ondernemersadvies samen: beslis of je meer geeft om je eigen
 - Zijn eigen fout bij het inhuren: de lat lag niet hoog genoeg; de persoon met de hoogste standaard in een afdeling moet die afdeling leiden. `22:35` — [[Hiring]]
 - Beginnen voelt vormeloos; breek het op: een LLC, een bankrekening, het kunnen ontvangen van geld en een vreemde om geld vragen. Daarmee ben je al ondernemer en voorbij 95% die alleen erover praten. `24:36` — [[Fear]]
 - Als iemand voor het eerst koopt verandert zijn identiteit: hij is nu klant en koopt veel makkelijker nog eens. `25:06` — [[Customer retention]]
-- De eerste ondernemersadvies: beslis of je meer geeft om jouw toekomst dan wat anderen daarvan vinden; er moet een versie van jou 'sterven'. `26:07` — [[Fear]], [[Decision-making]]
+- De eerste ondernemersadvies: beslis of je meer geeft om jouw toekomst dan wat anderen daarvan vinden; er moet een versie van jou 'sterven'. `26:07` — [[Fear]], [[Decision making]]
 - Je hoeft niet de hele weg naar boven te kennen; zoals bij mist op een berg zie je steeds de eerstvolgende stappen, en wie zekerheid wil van een wereld die die niet geeft, past niet bij ondernemen. `27:08` — [[Fear]]
 - Angst bestaat alleen in het vage, nooit in het specifieke: maak 'falen' concreet (honderd keer nee, bij vrienden of ouders slapen) en je ziet dat de uitkomst te dragen is. `28:41` — [[Fear]]
 - Veel mensen offeren hun korte-termijn levensstijl niet op en zijn 'handgeboeid' aan hun lifestyle; je kunt met veel minder leven dan je denkt (Hormozi betaalde 400 dollar per maand voor een halve kamer). `30:11` — [[Long-term thinking]]
-- Later wordt het niet makkelijker maar het aantal deuren (keuzes) neemt toe; vroeg is het advies het meest specifiek en dus het eenvoudigst: entiteit, bankrekening, betaalverwerker. `31:42` — [[Decision-making]]
+- Later wordt het niet makkelijker maar het aantal deuren (keuzes) neemt toe; vroeg is het advies het meest specifiek en dus het eenvoudigst: entiteit, bankrekening, betaalverwerker. `31:42` — [[Decision making]]
 - Wees specifiek over wiens stem je vreest: als je die een naam geeft (bijvoorbeeld twee personen) verliest het zijn macht; Hormozi aarzelde met de verkoop van Gym Launch (46 miljoen) uit angst voor het oordeel van één persoon. `32:45` — [[Fear]]
-- De winst van een bestaande, onaangeroerde keuze (zoals vrijheid) is nietszeggend: de beste dingen komen na het nemen van een keuze en het achterlaten van andere deuren, dus 'optionsmaxxen' is een valkuil. `41:57` — [[Decision-making]]
-- Vastlopen komt bijna altijd door onbeslisten: in een feedbacklus kom je vanzelf vooruit, een onbeslist besluit kan eeuwig blijven liggen. `42:28` — [[Decision-making]]
+- De winst van een bestaande, onaangeroerde keuze (zoals vrijheid) is nietszeggend: de beste dingen komen na het nemen van een keuze en het achterlaten van andere deuren, dus 'optionsmaxxen' is een valkuil. `41:57` — [[Decision making]]
+- Vastlopen komt bijna altijd door onbeslisten: in een feedbacklus kom je vanzelf vooruit, een onbeslist besluit kan eeuwig blijven liggen. `42:28` — [[Decision making]]
 - Veel mensen stappen niet over omdat ze te veel 'wortels' hebben en te weinig 'stokken'; je verandert pas als de pijn van hetzelfde blijven groter is dan de pijn van veranderen. `43:59` — [[Incentives]]
 - Een miljonair worden vraagt geen moeilijk probleem op te lossen; doe het beter dan concurrenten die klanten slecht bedienen, bijvoorbeeld een zwembadreiniger die op tijd komt. `47:05` — [[Offer]], [[Customer retention]]
 - Reality is the moat: reputatie, merk en bewezen resultaat kan AI niet kopiëren. Dezelfde Buffett-quote van een onbekende leraar krijgt niet hetzelfde bereik. `48:36` — [[Credibility]], [[Artificial intelligence]]
@@ -93,7 +93,7 @@ Hormozi vat 14 jaar ondernemersadvies samen: beslis of je meer geeft om je eigen
 - Mensen verdisconteren een toekomstig voordeel dat ver weg ligt naar nul, zelfs als het gegarandeerd is (bijvoorbeeld een indexfonds over 30-40 jaar). `1:00:25` — [[Patience]], [[Long-term thinking]]
 - Consistentie en geduld zijn onzichtbaar voor anderen: je moet ze zelf meemaken; mensen zien alleen de gemaakte keuzes, niet de opties die je had. `1:01:26` — [[Patience]], [[Focus]]
 - Groei is eerst langzaam en dan snel: Steven kreeg 1.000 posts voor 1.000 volgers en later 300.000 volgers uit drie posts; de podcast had jaren geen luisteraars. Er zijn meer fouten in het verlaten van het juiste pad dan in het kiezen van het verkeerde. `1:03:30` — [[Patience]]
-- Pivoteer als een fundamentele aanname van je bedrijf is weerlegd; blijf doorzetten als het alleen langzamer of lastiger gaat dan gewenst. `1:04:32` — [[Product-market fit]], [[Decision-making]]
+- Pivoteer als een fundamentele aanname van je bedrijf is weerlegd; blijf doorzetten als het alleen langzamer of lastiger gaat dan gewenst. `1:04:32` — [[Product-market fit]], [[Decision making]]
 - Zoek bij het kiezen van een richting iets dat 'schaarse waarde' levert, zelfs als het niet schaalbaar is; een vriend die vraagt wanneer de volgende aflevering komt is een signaal. `1:05:33` — [[Unscalable work]]
 - Begin met een absurd haalbaar premium aanbod: voeg een of twee nullen toe aan je prijs, bedenk wat je zou moeten doen om dat waard te zijn, en je hebt er maar vijf klanten nodig. `1:07:07` — [[Offer]], [[Pricing]], [[Unscalable work]]
 - Niet-schaalbaar werk levert betere klanten, contact met rijkere mensen die je wereldbeeld veranderen, en echte data om later te schalen; anker daarna hoog (Tesla Roadster-model) en werk naar beneden. `1:08:08` — [[Unscalable work]], [[Pricing]]
@@ -115,10 +115,10 @@ Hormozi vat 14 jaar ondernemersadvies samen: beslis of je meer geeft om je eigen
 - Elk probleem is een marketingprobleem: lead gen, nurture, sales, onboarding en retentie gelden ook voor het werven van personeel (sollicitatie-leadgen, VSL, interviewscript, 30-60-90 onboarding, loopbaan). `1:33:52` — [[Marketing]], [[Hiring]]
 - Verhoog je verwijsprikkel: een bedrijf betaalde 500 dollar per aangebrachte agent terwijl een productieve agent 250.000 dollar brutowinst per jaar opleverde; na verhoging naar 25.000 dollar groeide het van 10 naar 400 miljoen (verhaal uit tweede hand). `1:37:59` ⚠️ *betwist* — [[Marketing]], [[Hiring]], [[Incentives]]
 - Zijn standaard voor talent is veel hoger en zijn tolerantie voor middelmaat lager dan vroeger; mensen zijn de beste en slechtste beslissingen. `1:38:31` — [[Hiring]]
-- Zijn echtgenote Leila steunde hem, geloofde in hem, is een pure operator die talent aantrok en hield; de partner verhoogt of verlaagt de kans dat je je doelen haalt. `1:40:04` — [[Relationship]]
+- Zijn echtgenote Leila steunde hem, geloofde in hem, is een pure operator die talent aantrok en hield; de partner verhoogt of verlaagt de kans dat je je doelen haalt. `1:40:04` — [[Relationships]]
 - Bij hogere inzet voelt de druk hetzelfde, maar je hebt meer middelen: eerst vecht je met een beer met blote handen, later tegen een draak maar met een leger. `1:41:05` — [[Fear]]
-- Als je partner je ambitie niet steunt: bepaal wat je wilt en welke ruil je accepteert; Arthur Brooks' voorbeeld: Ferrari naar een restaurant alleen versus Camry naar Denny's met vijf vrienden. `1:45:46` — [[Decision-making]], [[Relationship]]
-- Uitzoeken wat je wilt is 99% van het werk; het halen is makkelijk (zijn vroegere baas). `1:47:18` — [[Decision-making]]
+- Als je partner je ambitie niet steunt: bepaal wat je wilt en welke ruil je accepteert; Arthur Brooks' voorbeeld: Ferrari naar een restaurant alleen versus Camry naar Denny's met vijf vrienden. `1:45:46` — [[Decision making]], [[Relationships]]
+- Uitzoeken wat je wilt is 99% van het werk; het halen is makkelijk (zijn vroegere baas). `1:47:18` — [[Decision making]]
 - We willen alleen wat we niet hebben: straf vervaagt, beloning blijft (kater, ex-vriendin, zwangerschap). `1:49:54` — [[Persuasion]]
 - Ouderschap: sturen op input (vaardigheden meegeven) in plaats van op output; veel verschilt per kind door genen en omgeving, maar het gaat om de beheersbare dingen. `1:54:31` — [[Parenting]]
 - Nadenken over de dood helpt: oudere mensen en kinderen geven minder om wat anderen denken, en Hormozi probeert dat standpunt vroeger te bereiken. Welzijn volgt een U-vorm met een dieptepunt rond 45-55 jaar. `1:58:36` — [[Subjective well-being]]
@@ -126,11 +126,11 @@ Hormozi vat 14 jaar ondernemersadvies samen: beslis of je meer geeft om je eigen
 - Mensen beoordelen liefde naar hoeveel je lijdt, maar de overledene wil waarschijnlijk niet dat je lijdt; veranderde zo min mogelijk aan zijn leven en rouwt op zijn eigen manier. `2:06:52` — [[Grief]]
 - Vier maten van mentale taaiheid: fortitude (hoeveel kun je aan), tolerance (hoe diep val je), resilience (hoe snel herstel je), adaptability (kom je sterker terug). `2:03:47` — [[Mental toughness]]
 - Ongeveer de helft van het subjectieve welzijn is genetisch (Arthur Brooks); strivers leren in hun jeugd dat liefde verdiend moet worden en raken verslaafd aan werken. `2:10:35` ⚠️ *betwist* — [[Subjective well-being]]
-- Gevoelens zijn als het weer; met 36 'bottom 10%'-dagen per jaar is een slechte dag statistisch normaal. Emotioneel ongemak is geen reden om je koers te veranderen. `2:16:45` — [[Subjective well-being]], [[Decision-making]]
+- Gevoelens zijn als het weer; met 36 'bottom 10%'-dagen per jaar is een slechte dag statistisch normaal. Emotioneel ongemak is geen reden om je koers te veranderen. `2:16:45` — [[Subjective well-being]], [[Decision making]]
 
 ## Concreet advies
 - **Stel jezelf bij elke AI-toepassing de vraag of je er meer geld mee verdient.** — Voorbeeld van 350.000 dollar uitgave voor een proces van 11.000 per maand dat de knelpunt niet was. **Hoe:** Meet het resultaat; bouw geen AI-systeem voor een proces dat je groei niet beperkt. `03:33` — [[Artificial intelligence]]
-- **Besteed je zwaarste denkwerk niet uit aan AI.** — Modellen stemmen met alles in, geven wisselende antwoorden en je wordt er dommer van. **Hoe:** Leg een beslissing aan meerdere modellen voor en vergelijk, maar beslis zelf. `07:43` — [[Artificial intelligence]], [[Decision-making]]
+- **Besteed je zwaarste denkwerk niet uit aan AI.** — Modellen stemmen met alles in, geven wisselende antwoorden en je wordt er dommer van. **Hoe:** Leg een beslissing aan meerdere modellen voor en vergelijk, maar beslis zelf. `07:43` — [[Artificial intelligence]], [[Decision making]]
 - **Bouw je fundament voor een langere tijdshorizon.** — Foundations bepalen hoe hoog je kunt bouwen zonder opnieuw te beginnen. **Hoe:** Vraag je af welke beslissingen je neemt als je het bedrijf 50 jaar wilt houden. `09:15` — [[Long-term thinking]]
 - **Los eerst retentie op voordat je agressief schaalt.** — Dan groeit je bedrijf alleen maar; zonder dat moet je elk jaar opnieuw verkopen. **Hoe:** Zorg dat klanten blijven kopen of abonneren voordat je meer distributie toevoegt. `13:53` — [[Customer retention]], [[Product-market fit]]
 - **Controleer eerst je marge als je tijd tekortkomt.** — Dunne marges zijn het symptoom van een verkeerd aanbod of prijs. **Hoe:** Bij dunne marge: verhoog prijs of verbeter aanbod en marketing/sales; bij 70% marge: huur hulp in. `17:58` — [[Pricing]], [[Delegation]]
@@ -140,7 +140,7 @@ Hormozi vat 14 jaar ondernemersadvies samen: beslis of je meer geeft om je eigen
 - **Maak je angst en falen specifiek.** — Angst bestaat in het vage, niet in het specifieke. **Hoe:** Vraag: wat betekent falen concreet, wat kan ik dan doen (honderd gesprekken, goedkoop wonen)?. `28:41` — [[Fear]]
 - **Houd je levensonderhoud laag in de beginfase.** — Je kunt met veel minder leven dan je denkt en je bent niet 'handgeboeid' aan je levensstijl. **Hoe:** Deel een kamer of woon met meerdere mensen, spaar runway. `30:11` — [[Long-term thinking]]
 - **Geef de stem die je vreest een naam.** — Dan zie je dat je hun oordeel laat bepalen en kun je een beslissing nemen. **Hoe:** Benoem welke persoon of personen je angst voor oordeel veroorzaken. `32:45` — [[Fear]]
-- **Maak een beslissing in plaats van opties open te houden.** — Onbeslist blijven kan eeuwig duren. **Hoe:** Kies bewust wat je meer wilt en accepteer wat je opgeeft. `42:28` — [[Decision-making]]
+- **Maak een beslissing in plaats van opties open te houden.** — Onbeslist blijven kan eeuwig duren. **Hoe:** Kies bewust wat je meer wilt en accepteer wat je opgeeft. `42:28` — [[Decision making]]
 - **Toon bewijs van inspanning als je nog geen resultaat hebt.** — Geloofwaardigheid maakt consumeren minder inspanning. **Hoe:** Documenteer je werkdag (bijvoorbeeld een dag verkopen) en knip de beste momenten. `55:15` — [[Credibility]]
 - **Doe alleen wat alleen jij kunt doen als creator.** — AI-content is gemakkelijk te vervangen, geloofwaardigheid niet. **Hoe:** Live, echte ondernemers en risicovolle onderwerpen waar jouw ervaring telt. `49:36` — [[Credibility]]
 - **Pivoteer alleen als een fundamentele aanname is weerlegd.** — De meeste fouten zijn het verlaten van het juiste pad. **Hoe:** Test je kernhypothese; klopt die nog, dan duw door. `1:04:32` — [[Product-market fit]]
@@ -153,7 +153,7 @@ Hormozi vat 14 jaar ondernemersadvies samen: beslis of je meer geeft om je eigen
 - **Gebruik de Van Westendorp-analyse bij een nieuw aanbod.** — Je vindt het prijsbereik met de meeste verkopen. **Hoe:** Vraag vier prijsvragen (te duur, te goedkoop, grens, koopje) en laat AI de analyse doen, eventueel per klantsegment. `1:30:44` — [[Van Westendorp price sensitivity]], [[Pricing]]
 - **Pas het klantenproces toe op het werven van personeel.** — Elk probleem is een marketingprobleem. **Hoe:** Ontwikkel een vacaturetekst, een VSL, een interviewscript, een 30-60-90 onboarding en vraag: 'wat zou ervoor zorgen dat je hier voor altijd werkt?'. `1:35:57` — [[Marketing]], [[Hiring]]
 - **Verhoog je referralvergoeding naar een bedrag in verhouding tot de waarde.** — Het voorbeeld ging van 500 naar 25.000 dollar en 10 naar 400 miljoen omzet. **Hoe:** Reken terug wat een productieve werknemer of klant per jaar oplevert en bied een fractie daarvan. `1:37:59` — [[Incentives]], [[Hiring]]
-- **Bepaal wat je wilt voordat je kiest tussen opties of een partner.** — Wanneer je weet wat je wilt, kun je de wereld daarop uitlijnen. **Hoe:** Vraag eerst: wat wil ik laten gebeuren, en wat verandert er in mijn dagelijks leven?. `1:47:18` — [[Decision-making]]
+- **Bepaal wat je wilt voordat je kiest tussen opties of een partner.** — Wanneer je weet wat je wilt, kun je de wereld daarop uitlijnen. **Hoe:** Vraag eerst: wat wil ik laten gebeuren, en wat verandert er in mijn dagelijks leven?. `1:47:18` — [[Decision making]]
 - **Focus op inputs en geef je kind zoveel mogelijk vaardigheden mee.** — Genen en omgeving verschillen; je kunt niet bepalen wie ze worden. **Hoe:** Richt je op wat je kunt beheersen, niet op de uitkomst. *(voor: Ouders)* `1:57:05` — [[Parenting]]
 - **Bij een slechte periode: neem de stappen die je nu kunt zetten.** — Je kunt het niet in één dag oplossen; vooruitgang ontstaat stapsgewijs. **Hoe:** Houd je routines (werk, sport), focus op kleine vooruitgang en verander zo min mogelijk. `2:02:45` — [[Mental toughness]]
 - **Verander je gedrag niet vanwege een slechte dag.** — Emotioneel ongemak is geen goede reden om je bedrijf of relatie te veranderen. **Hoe:** Vraag je af of dit gewoon een 'bottom 10%'-dag is. `2:18:17` — [[Subjective well-being]]
@@ -267,7 +267,7 @@ Hormozi vat 14 jaar ondernemersadvies samen: beslis of je meer geeft om je eigen
 - The Innovator's Dilemma
 
 ## Concepten
-[[Long-term thinking]], [[Focus]], [[Patience]], [[Product-market fit]], [[Customer retention]], [[Pricing]], [[Value equation]], [[Van Westendorp price sensitivity]], [[Offer]], [[Decision-making]], [[Fear]], [[Incentives]], [[Operant conditioning]], [[Persuasion]], [[Hiring]], [[Delegation]], [[Market positioning]], [[Credibility]], [[Artificial intelligence]], [[Stakes]], [[Mental toughness]], [[Grief]], [[Subjective well-being]], [[Marketing]], [[Unscalable work]], [[Self-awareness]], [[Relationship]], [[Parenting]]
+[[Long-term thinking]], [[Focus]], [[Patience]], [[Product-market fit]], [[Customer retention]], [[Pricing]], [[Value equation]], [[Van Westendorp price sensitivity]], [[Offer]], [[Decision making]], [[Fear]], [[Incentives]], [[Operant conditioning]], [[Persuasion]], [[Hiring]], [[Delegation]], [[Market positioning]], [[Credibility]], [[Artificial intelligence]], [[Stakes]], [[Mental toughness]], [[Grief]], [[Subjective well-being]], [[Marketing]], [[Unscalable work]], [[Self-awareness]], [[Relationships]], [[Parenting]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Denkwerk niet uitbesteden]] *(5 afl.)*

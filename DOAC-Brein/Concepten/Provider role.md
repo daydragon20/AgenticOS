@@ -19,4 +19,4 @@ afleveringen: 1
 - Dat vrouwen in surveys een partner willen die meer verdient, is volgens hem vaak een proxy voor 'iemand die zijn zaken op orde heeft' (agency, vaardigheden) en voor keuzevrijheid om thuis te blijven; we moeten co-providers zijn van geld, tijd, liefde en energie. ⚠️ — [[0366 - The Gender Expert Men Are Emotionally Dependent On Women & We're Treating]] `1:44:37`
 
 ## Verwant
-[[Men's sheds]], [[Need to be needed]], [[Male friendship]], [[Role models]], [[Loneliness]], [[Exit power]], [[Marriage]], [[Couples therapy]], [[Overlapping distribution]], [[Male suicide]], [[Gender equality]], [[Mature masculinity]], [[Fatherhood]], [[Dating apps]], [[Algorithm]]
+[[Role model]], [[Male suicide]], [[Fatherhood]], [[Marriage]], [[Men's sheds]], [[Loneliness]], [[Masculinity]], [[Mature masculinity]], [[Toxic masculinity]], [[Evolutionary psychology]], [[Education]], [[Male therapists]], [[Need to be needed]], [[Couples therapy]], [[Male friendship]]

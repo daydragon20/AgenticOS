@@ -50,4 +50,4 @@ afleveringen: 13
 - Herstellende slaap consolideert herinneringen (REM), activeert het glymfatisch systeem als 'straatvegers' van de hersenen (vooral in diepe slaap, later in de nacht, bij hem rond uur 5,5), verbetert insuline en vermindert ontsteking; zelfs één slechte nacht verstoort insuline, bloedsuiker en besluitvorming. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `35:09`
 
 ## Verwant
-[[Sleep]], [[Alcohol]], [[Melatonin]], [[Circadian rhythm]], [[Cortisol]], [[Alzheimer's disease]], [[Caffeine]], [[Omega-3]], [[Vitamin D]], [[Magnesium]], [[Insulin resistance]], [[Insomnia]], [[Sleep deprivation]], [[BDNF]], [[Inflammation]]
+[[Sleep]], [[Alcohol]], [[Melatonin]], [[Circadian rhythm]], [[Cortisol]], [[Alzheimer's disease]], [[Caffeine]], [[Vitamin D]], [[Omega-3]], [[Magnesium]], [[Insomnia]], [[Sleep deprivation]], [[Insulin resistance]], [[BDNF]], [[Inflammation]]

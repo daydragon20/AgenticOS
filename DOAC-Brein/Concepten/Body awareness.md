@@ -18,4 +18,4 @@ afleveringen: 1
 - Rolfing (intense massage die spieren van fascia scheurt) liet hem in een nieuw lichaam leven en was voor hem het meest helpende wat hij deed; trauma wordt een gewoonte in het lichaam. ⚠️ — [[0420 - The Body Trauma Expert Medicating Kids Can Harm Brain Development! Eye Mo]] `1:09:44`
 
 ## Verwant
-[[Parenting]], [[Neurofeedback]], [[Synchrony]], [[Trigger]], [[Loneliness]], [[Relational trauma]], [[Cognitive behavioral therapy]], [[Attachment]], [[EMDR]], [[Medication]], [[Trauma]], [[Amygdala]], [[Mirror neuron]], [[ADHD]], [[Creativiteit]]
+[[Attachment]], [[Insula]], [[Trigger]], [[Community]], [[ADHD]], [[Dopamine]], [[Loneliness]], [[Creativity]], [[Strength training]], [[EMDR]], [[Relational trauma]], [[Yoga]], [[Somatic therapy]], [[Medication]], [[Neurofeedback]]

@@ -13,4 +13,4 @@ afleveringen: 1
 - Je wordt niet fitter tijdens maar na de training door prikkel en herstel; HIIT elke dag geeft geen herstel en dus geen adaptatie. — [[0523 - Longevity Debate The Truth About Weight Loss, Muscle, and Creatine!]] `11:58`
 
 ## Verwant
-[[Menopause]], [[Protein intake]], [[Creatine]], [[Polarized training]], [[GLP-1 agonists]], [[Bone density]], [[Inflammation]], [[Collagen]], [[Sleep apnea]], [[Insulin resistance]], [[Muscle mass]], [[VO2 max]], [[Endocrine disruptors]], [[Hypothalamic amenorrhea]], [[Vitamin D]]
+[[Perimenopause]], [[Time-restricted eating]], [[Sprint interval training]], [[Protein intake]], [[VO2 max]], [[Visceral fat]], [[Vitamin D]], [[Intermittent fasting]], [[Polarized training]], [[Bone density]], [[Creatine]], [[GLP-1 agonist]], [[Fertility]], [[HIIT]], [[Mobility]]

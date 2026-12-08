@@ -61,4 +61,4 @@ afleveringen: 12
 - **Vier vaardigheden van moed**: Identificeer en begrijp je kernwaarden. → Begrijp wat je in de weg zit om met kwetsbaarheid om te gaan en leer er constructief doorheen te gaan. → Bouw vertrouwen op, ook zelfvertrouwen: een van de eerste slachtoffers van falen. → Leer opstaan na falen en teleurstelling en manage je eigen bounce. — [[0525 - Brené Brown We're In A Spiritual Crisis! The Hidden Epidemic No One Wants]] `1:26:08`
 
 ## Verwant
-[[Resilience]], [[Leadership]], [[Parenting]], [[Work-life balance]], [[Trauma]], [[Happiness]], [[Grief]], [[Therapy]], [[Addiction]], [[Purpose]], [[Communication]], [[Career]], [[Decision making]], [[Marketing]], [[Entrepreneurship]]
+[[Resilience]], [[Leadership]], [[Parenting]], [[Work-life balance]], [[Trauma]], [[Happiness]], [[Grief]], [[Therapy]], [[Addiction]], [[Communication]], [[Purpose]], [[Marketing]], [[Career]], [[Entrepreneurship]], [[Decision making]]

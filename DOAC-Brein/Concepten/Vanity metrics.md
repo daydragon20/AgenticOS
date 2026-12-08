@@ -17,4 +17,4 @@ afleveringen: 1
 - Veel founders houden vast aan hun eerste hypothese uit ego en gebrek aan runway, terwijl ze eigenlijk zouden moeten luisteren naar wat de markt zegt (vierkant in driehoek duwen); wees missie-geobsedeerd, niet product-geobsedeerd. — [[0141 - Classpass Founder Quitting My 9-5 Led To A $1 Billion Business Payal Kada]] `45:06`
 
 ## Verwant
-[[Financial runway]], [[Delegation]], [[Conformity vs rebellion]], [[Loneliness]], [[Risk taking]], [[Purpose]], [[Product-market fit]], [[Confidence]], [[Failure]], [[Reputation]], [[Goal setting]], [[Mission obsession]], [[Therapy]], [[Subscription model]], [[Expectations]]
+[[Financial runway]], [[Community]], [[Loneliness]], [[Product-market fit]], [[Confidence]], [[Subscription model]], [[Goal setting]], [[Customer discovery]], [[Risk taking]], [[Communication]], [[Mission obsession]], [[Therapy]], [[Purpose]], [[Failure]], [[Delegation]]

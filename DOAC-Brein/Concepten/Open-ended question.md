@@ -1,17 +1,19 @@
 ---
 type: concept
-afleveringen: 3
+afleveringen: 4
 ---
 # Open-ended question
 
-*Komt voor in 3 aflevering(en).*
+*Komt voor in 4 aflevering(en).*
 
 ## Hoe gasten het zien
+- Open vragen met een 'listen for' onthullen herhaald gedrag; de vrager moet zwijgen. — [[0140 - How To Find Ultimate Fulfilment At Work Marcus Buckingham]]
 - Vraag waarop iemand moet antwoorden vanuit zijn eigen werkelijkheid, bijvoorbeeld in een gespreksopening of verkoopbel. — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]]
 - Vragen die beginnen met hoe, wat, wanneer of waar nodigen uit tot een verhaal; gesloten vragen geven ja of nee. — [[0452 - The Speaking Coach The One Word All Liars Use! Stop Saying This Word, It']]
 - Open vragen en 'vertel me meer' dwingen een leugenaar tot extra details; gesloten vragen laten hem makkelijk ontsnappen. — [[0613 - Can You Spot A Psychopath In 5 Seconds The Science Of Dark Personalities]]
 
 ## Advies
+- **Stel open vragen en zwijg daarna.** — Wat iemand ongevraagd noemt toont herhaald gedrag en wat hij echt liefheeft. — [[0140 - How To Find Ultimate Fulfilment At Work Marcus Buckingham]] `17:07`
 - **Gebruik windows and doors om gesprekken te sturen.** — Je leert wat de ander echt beweegt. — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]] `39:56`
 - **Begin verkoopgesprekken met een open vraag in plaats van een script.** — Je leert de behoefte kennen en bouwt meer vertrouwen dan met kale cijfers of scripts. — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]] `42:59`
 - **Begin gesprekken met een brede, open vraag en laat de ander leiden.** — Het levert de meest eerlijke en diepe gesprekken op. — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]] `44:03`
@@ -22,6 +24,8 @@ afleveringen: 3
 - **Stel open vragen en vraag 'vertel me meer' als je denkt dat iemand liegt.** — Liegers hebben moeite om op de plek extra, verifieerbare details te verzinnen; een waarheidsvertellers kan er makkelijk meer bij vertellen. — [[0613 - Can You Spot A Psychopath In 5 Seconds The Science Of Dark Personalities]] `16:03`
 
 ## Inzichten
+- In sollicitatiegesprekken praat de interviewer ongeveer 60 procent van de tijd en beoordeelt de kandidaat hoger naarmate de interviewer meer praat; dat is precies verkeerd om. — [[0140 - How To Find Ultimate Fulfilment At Work Marcus Buckingham]] `20:13`
+- Herhaald gedrag uit het verleden voorspelt herhaald gedrag in de toekomst, niet gedrag in het algemeen. Open vragen met zwijgen laten zien wat iemand herhaaldelijk doet, denkt en voelt. — [[0140 - How To Find Ultimate Fulfilment At Work Marcus Buckingham]] `24:19`
 - Windows and doors: in gesprekken geeft iemand hints (windows) en kies jij welke doors je volgt om de informatie te krijgen die je wilt, bijvoorbeeld bij verkoop de uitdagingen van de klant. — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]] `39:56`
 - Verkopers oefenen vaak een script en de wet van de gemiddelden (100 bellen voor 12% conversie) in plaats van een open vraag als opening die de ander vanuit zijn realiteit laat praten. — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]] `42:59`
 - Steven opent gesprekken met een brede vraag als 'wat staat er nu vooraan in je hoofd' en laat het gesprek gaan waar de gast heen gaat; dat leverde de beste gesprekken (onder andere met Simon Sinek die eenzaamheid noemde). — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]] `44:03`
@@ -38,4 +42,4 @@ afleveringen: 3
 - **Leugens ontmaskeren met vragen**: Stel een open vraag in plaats van een gesloten vraag → Vraag naar details en 'vertel me meer' → Let op de hoeveelheid en verifieerbaarheid van de details ten opzichte van hun normale verhaal → Let op zichtbare denkinspanning als bevestiging, niet als bewijs → Vraag onverwachte vervolgvragen — [[0613 - Can You Spot A Psychopath In 5 Seconds The Science Of Dark Personalities]] `16:03`
 
 ## Verwant
-[[Leadership]], [[Trauma]], [[Sales]], [[Negotiation]], [[Persuasion]], [[Parenting]], [[Boundaries]], [[Amygdala]], [[Deception detection]], [[Communication]], [[Courage]], [[Sense making]], [[Know-like-trust]], [[Perception vs perspective]], [[Get quiet]]
+[[Leadership]], [[Active listening]], [[Relationships]], [[Trauma]], [[Persuasion]], [[Sales]], [[Negotiation]], [[Boundaries]], [[Deception detection]], [[Parenting]], [[Communication]], [[Amygdala]], [[Marketing & sales]], [[Carrière & werk]], [[Employee engagement]]

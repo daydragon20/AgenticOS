@@ -22,4 +22,4 @@ afleveringen: 2
 - Managers nemen vaak mensen aan met dezelfde persoonlijkheid, waardoor het team dezelfde blinde vlekken heeft (bijvoorbeeld niemand maakt iets af); balanceer rollen, een CFO moet niet hoog open zijn. — [[0460 - NEW Body Language Expert When You Do This You Look like A Loser...(Sorry]] `1:40:24`
 
 ## Verwant
-[[Geld]], [[Controle]], [[Ouderlijke invloed]], [[Geluk]], [[Mentale gezondheid]], [[Impostersyndroom]], [[Trigger]], [[Empathie en begrip]], [[Vergeving]], [[Teambuilding]], [[Zelfkennis]], [[Intentie versus impact]], [[Luisteren]], [[Shadow work]], [[Manifesteren]]
+[[Platform en verantwoordelijkheid]], [[Roem]], [[Control]], [[Trigger]], [[Vooroordeel]], [[Manifesteren]], [[Hechting]], [[Veiligheid]], [[Empathie en begrip]], [[Zelfliefde]], [[Team building]], [[Vaderschap]], [[Intrinsic motivation]], [[Zelfkennis]], [[Identiteit]]

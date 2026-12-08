@@ -19,4 +19,4 @@ afleveringen: 1
 - In complexe systemen werkt een blauwdruk niet; prototypen en navigeren (zoals een surfer feedback absorberen) werkt wel, en monitor onbedoelde gevolgen. — [[0469 - AI AGENTS EMERGENCY DEBATE These Jobs Won't Exist In 24 Months! Containme]] `1:28:02`
 
 ## Verwant
-[[Creation vs consumption]], [[Meaning]], [[AGI]], [[Containment]], [[Authenticity]], [[Autonomous weapons]], [[Collective action problem]], [[Hypernovelty]], [[Emergence]], [[One-on-one tutoring]], [[Misalignment]], [[Universal basic income]], [[Job displacement]], [[Distribution]], [[Lifelong learning]]
+[[Emergence]], [[Containment]], [[Collective action problem]], [[Vibe coding]], [[One-on-one tutoring]], [[Universal basic income]], [[Lifelong learning]], [[Hypernovelty]], [[Moat]], [[Singularity]], [[Generalist]], [[High agency]], [[Prototyping]], [[Job displacement]], [[Distribution]]

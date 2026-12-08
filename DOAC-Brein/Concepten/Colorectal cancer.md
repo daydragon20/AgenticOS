@@ -18,4 +18,4 @@ afleveringen: 1
 - Elke 5 gram extra vezel per dag geeft een significante daling van het risico op darmkanker (Reynolds-studie): hoe meer, hoe beter. — [[0312 - The Poo Scientist If Your Poo Looks Like This Go To A Doctor!, Your Gut H]] `1:21:21`
 
 ## Verwant
-[[Semaglutide]], [[Gut barrier]], [[Calorie balance]], [[Social connection]], [[F-goals]], [[Gut-brain axis]], [[Gut transit time]], [[GLP-1]], [[Probiotics]], [[Childhood trauma]], [[Short-chain fatty acids]], [[Plant diversity]], [[Legumes]], [[Chronic inflammation]], [[Lipopolysaccharide]]
+[[Estrobolome]], [[Bristol stool chart]], [[Legumes]], [[Childhood trauma]], [[Plant diversity]], [[Social connection]], [[Semaglutide]], [[Fiber]], [[Calorie balance]], [[Fermented food]], [[Chronic inflammation]], [[Lipopolysaccharide]], [[Postbiotics]], [[Short-chain fatty acids]], [[Serotonin]]

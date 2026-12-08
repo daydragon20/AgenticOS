@@ -13,4 +13,4 @@ afleveringen: 1
 - Afwijzing raakt het hardst als ze een kernovertuiging aanraakt, bijvoorbeeld 'niet liefdeswaardig' door inconsistente zorg; mensen stellen regels op (word de perfecte ondernemer, vriend, vader) die de overtuiging op afstand houden, en breken die regels leidt tot hevige psychische pijn. — [[0122 - World Leading Psychologist How To Detach From Overthinking & Anxiety Dr J]] `17:09`
 
 ## Verwant
-[[Habit]], [[Mental filter]], [[Safety behaviour]], [[Acceptance and commitment therapy]], [[Confidence]], [[Relationships]], [[Goals]], [[Breathing exercises]], [[Anxiety]], [[Emotion]], [[Overload]], [[Mortality]], [[Cognitive analytic therapy]], [[Self-esteem]], [[Intrusive thoughts]]
+[[Affirmation]], [[Acceptance and commitment therapy]], [[Intrusive thoughts]], [[Relationships]], [[Habit]], [[Mortality]], [[Confidence]], [[Core belief]], [[Values]], [[Human connection]], [[Intrinsic motivation]], [[Goals]], [[Anxiety]], [[Overload]], [[Cognitive analytic therapy]]

@@ -18,4 +18,4 @@ afleveringen: 1
 - Mensen besteden veel moeite aan iets verwerven (geld, eeuwig leven) zonder te weten wat ze ermee willen doen. Wat je met duizend jaar bewustzijn zou doen, kun je nu al doen; wie nu geen tijd voor familie heeft omdat hij een wondermiddel ontwikkelt om er over 200 jaar tijd voor te hebben, denkt verkeerd. — [[0315 - Yuval Noah Harari The Urgent Warning They Hope You Ignore, “More War Is C]] `58:26`
 
 ## Verwant
-[[War]], [[Meditation]], [[Intimacy]], [[Trust]], [[Reskilling]], [[AI arms race]], [[Fiction (shared myths)]], [[Intelligence]], [[Free will]], [[Information diet]], [[Boredom]], [[Attention economy]], [[Cooperation]], [[Universal basic income]], [[Inequality]]
+[[Attention economy]], [[War]], [[Fiction (shared myths)]], [[Information diet]], [[Intimacy]], [[Universal basic income]], [[Cooperation]], [[Global order]], [[Meditation]], [[Intelligence]], [[Artificial intelligence]], [[Free will]], [[Reskilling]], [[Consciousness]], [[AI arms race]]

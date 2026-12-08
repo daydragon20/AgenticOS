@@ -14,4 +14,4 @@ afleveringen: 1
 - Mensen begrijpen niet hoe moderne AI werkt: een netwerk met ± een biljoen parameters wordt door kwintiljoenen kleine aanpassingen op data afgestemd. Het is niet ontworpen onderdeel voor onderdeel. — [[0534 - The Man Who Wrote The Book On AI 2030 Might Be The Point Of No Return! We]] `28:29`
 
 ## Verwant
-[[Risk assessment]], [[Unemployment]], [[Uncanny valley]], [[Interpersonal roles]], [[AGI]], [[Intelligence explosion]], [[Purpose]], [[Human-compatible AI]], [[Regulation]], [[Universal basic income]], [[Self-preservation]], [[Happiness]], [[King Midas problem]], [[Midas touch]], [[Automation]]
+[[Risk assessment]], [[Automation]], [[Universal basic income]], [[Regulation]], [[Gorilla problem]], [[Accelerationism]], [[Midas touch]], [[Uncanny valley]], [[Interpersonal roles]], [[AGI]], [[Happiness]], [[Intelligence explosion]], [[AI safety]], [[Self-preservation]], [[Unemployment]]

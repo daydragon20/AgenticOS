@@ -60,4 +60,4 @@ afleveringen: 11
 - Spionnen worden zelden door geld gedreven; ze zoeken validatie. Een vijandige dienst vult die leegte en biedt geld, burgerschap, studie voor de kinderen en levenslange bescherming. — [[0506 - Former CIA Spies The CIA Tried To Ban This Story! We're Leaving The US by]] `1:53:33`
 
 ## Verwant
-[[Parenting]], [[Authenticity]], [[Self-awareness]], [[Anxiety]], [[Happiness]], [[Social media]], [[Boundaries]], [[Therapy]], [[Communication]], [[Mindfulness]], [[Imposter syndrome]], [[Creativity]], [[Motivation]], [[Purpose]], [[Burnout]]
+[[Parenting]], [[Authenticity]], [[Creativity]], [[Self-awareness]], [[Anxiety]], [[Happiness]], [[Social media]], [[Burnout]], [[Boundaries]], [[Therapy]], [[Mindfulness]], [[Communication]], [[Imposter syndrome]], [[Motivation]], [[Insecurity]]

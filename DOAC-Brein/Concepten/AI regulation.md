@@ -65,4 +65,4 @@ afleveringen: 4
 - **Verdragen op basis van wederzijdse verificatie**: Bereid technische maatregelen in software en hardware voor die verifieerbaar maken wat de ander ontwikkelt → Laat andere rijke landen onderzoek en voorbereiding financieren → Wacht tot publieke opinie in VS en China verschoven is → Teken dan snel een verdrag dat op controle rust in plaats van vertrouwen — [[0538 - Creator of AI We Have 2 Years Before Everything Changes! These Jobs Won't]] `33:34`
 
 ## Verwant
-[[Superintelligence]], [[AI alignment]], [[Neural network]], [[Existential risk]], [[AI safety]], [[Race dynamics]], [[Concentration of power]], [[Technological unemployment]], [[Recursive self-improvement]], [[Lethal autonomous weapons]], [[Subjective experience]], [[Purpose]], [[Capitalism]], [[Cyber attack]], [[Work-life balance]]
+[[Superintelligence]], [[AI alignment]], [[Existential risk]], [[Neural network]], [[AI safety]], [[Race dynamics]], [[Concentration of power]], [[Technological unemployment]], [[Recursive self-improvement]], [[Echo chamber]], [[Intuition]], [[Work-life balance]], [[Universal basic income]], [[Wealth inequality]], [[Creativity]]

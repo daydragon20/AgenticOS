@@ -15,4 +15,4 @@ afleveringen: 1
 - Hij werd MC bijna per ongeluk: hij beatboxte voor Charlie Brown, die hem diste; als reactie schreef hij thuis een rijm, kwam terug en vernietigde Brown, wat de geboorte van Busta Rhymes was en leidde tot een groep. — [[0302 - Busta Rhymes His Death Stopped My Career! Busta Rhymes Finally Opens Up A]] `28:23`
 
 ## Verwant
-[[Parenting]], [[Passion]], [[Collaboration]], [[Mentorship]], [[Divorce]], [[Sleep apnea]], [[Fatherhood]], [[Addiction to applause]], [[Substance abuse]], [[Mastery]], [[Self-belief]], [[Showmanship]], [[Resilience]], [[Physical fitness]], [[Creativity]]
+[[Collaboration]], [[Showmanship]], [[Fatherhood]], [[Resilience]], [[Mastery]], [[Divorce]], [[Community]], [[Creativity]], [[Substance abuse]], [[Physical fitness]], [[Spirituality]], [[Mental health]], [[Parenting]], [[Self-belief]], [[Addiction to applause]]

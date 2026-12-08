@@ -25,4 +25,4 @@ afleveringen: 3
 - Hij beheerst verlies in zijn zakelijke leven maar kan afwijzing en conflict in zijn privéleven moeilijk aan; werk voelt als een masker waar agressie wel mag. Hij vecht ertegen omdat onuitgesproken wrok relaties vergiftigt. — [[0557 - Why Did 9 Million Uber Drivers Just Get This Warning From Their CEO]] `23:00`
 
 ## Verwant
-[[Confidence]], [[Resilience]], [[Communication]], [[Parenting]], [[Listening]], [[Sound design]], [[Judgment]], [[Public speaking]], [[Validation]], [[Storytelling]], [[Authenticity]], [[Prosody]], [[Active listening]], [[Echo chamber]], [[Empathy]]
+[[Resilience]], [[Confidence]], [[Communication]], [[Active listening]], [[Storytelling]], [[Open-plan office]], [[Echo chamber]], [[Marketing]], [[Breathing practice]], [[Listening]], [[Values]], [[Prosody]], [[Vocal toolbox]], [[Acceptance]], [[Sound design]]

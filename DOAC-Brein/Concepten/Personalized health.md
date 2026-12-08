@@ -15,4 +15,4 @@ afleveringen: 1
 - Gezondheid is een gereedschapskist: krachttraining, cardio, vasten, eieren, avocado, broccoli, supplementen en verbinding zijn allemaal gereedschap voor het moment. Geen enkel gereedschap is altijd beter. — [[0363 - The Fasting Expert The Truth About Ozempic, These 3 Foods Are Leading To]] `1:50:07`
 
 ## Verwant
-[[Semaglutide]], [[Caloric restriction]], [[Stem cell]], [[Liver]], [[HbA1c]], [[Regenerative agriculture]], [[Apple cider vinegar]], [[Fasting mimicking diet]], [[Loneliness]], [[Insulin resistance]], [[Minerals]], [[Oxytocin]], [[Candida]], [[Ketone]], [[Progesterone]]
+[[Candida]], [[Estrobolome]], [[Glycation]], [[GABA]], [[Metabolic switching]], [[Caloric restriction]], [[Progesterone]], [[Dopamine]], [[Loneliness]], [[Semaglutide]], [[Cortisol]], [[Intermittent fasting]], [[Oxytocin]], [[Protein]], [[HbA1c]]

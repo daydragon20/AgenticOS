@@ -29,4 +29,4 @@ afleveringen: 3
 - Het 70-20-10-principe van Google (70% kern, 20% aangrenzend, 10% nieuw) leidde tot Google Brain; een team van 10-15 mensen leverde tientallen miljarden extra winst op, wat veel mislukkingen betaalt. ⚠️ — [[0403 - Ex Google CEO AI Is Creating Deadly Viruses! If We See This, We Must Turn]] `57:13`
 
 ## Verwant
-[[Product-market fit]], [[Artificial intelligence]], [[Social media]], [[Pitching]], [[Personal brand]], [[Business acquisition]], [[Vitality]], [[Social shedding]], [[Work-life balance]], [[Waiting list]], [[Asking]], [[Demand generation]], [[Team building]], [[Deal structuring]], [[Revenue per employee]]
+[[Product-market fit]], [[Artificial intelligence]], [[Social media]], [[Environment]], [[Work-life balance]], [[Pitching]], [[Team building]], [[Demand generation]], [[Vitality]], [[Personal brand]], [[With or without you energy]], [[Asset]], [[Social shedding]], [[Ego]], [[Vendor financing]]

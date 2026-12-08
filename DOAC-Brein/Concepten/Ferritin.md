@@ -16,4 +16,4 @@ afleveringen: 1
 - Menstruerende vrouwen zijn vaak ijzergedeficiënt; ferritine daalt eerst, lang voor bloedarmoede. Normaalwaarden zijn naar beneden bijgesteld omdat de bevolking zieker is; 'normaal' betekent 'veelvoorkomend', niet 'optimaal'. — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]] `59:39`
 
 ## Verwant
-[[Egg quality]], [[Menopause]], [[Hormonal contraception]], [[Genitourinary syndrome of menopause]], [[Bone density]], [[Inflammation]], [[PCOS]], [[RED-S]], [[Insulin resistance]], [[Endometriosis]], [[Progesterone]], [[Ovulation]], [[Hormone replacement therapy]], [[Egg freezing]], [[Estrogen]]
+[[Perimenopause]], [[Amenorrhea]], [[Cold exposure]], [[Progesterone]], [[Endometriosis]], [[Cortisol]], [[Bone density]], [[Egg quality]], [[Inflammation]], [[Hormone replacement therapy]], [[PCOS]], [[Estrogen]], [[Luteal phase]], [[RED-S]], [[Egg freezing]]

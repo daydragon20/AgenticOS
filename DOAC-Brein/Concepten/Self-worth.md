@@ -173,4 +173,4 @@ afleveringen: 30
 - **Lijst voor zelfwaarde buiten werk**: Maak twee kolommen → Kolom 1: wat anderen het meest waarderen aan je, los van werk → Kolom 2: wat jij aan jezelf waardeert dat anderen niet zien → Zoek kleine dingen (humor, kalm blijven, opletten op je partner) → Let vaker op deze gebieden — [[0332 - The Relationship Therapist This Statistically Is The Best Age To Get Marr]] `01:08:50`
 
 ## Verwant
-[[Resilience]], [[Addiction]], [[Leadership]], [[Parenting]], [[Social media]], [[Relationships]], [[Creativity]], [[Work-life balance]], [[Authenticity]], [[Therapy]], [[Exercise]], [[Grief]], [[Communication]], [[Trauma]], [[Entrepreneurship]]
+[[Resilience]], [[Addiction]], [[Relationships]], [[Leadership]], [[Parenting]], [[Social media]], [[Creativity]], [[Work-life balance]], [[Authenticity]], [[Exercise]], [[Communication]], [[Therapy]], [[Grief]], [[Trauma]], [[Imposter syndrome]]

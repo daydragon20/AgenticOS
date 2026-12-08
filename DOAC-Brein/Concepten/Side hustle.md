@@ -26,4 +26,4 @@ afleveringen: 2
 - Trouwverhuur: steeds meer buitenhuwelijken (± 75%); een zelfgebouwde boog van 200-300 dollar kan 1000 per bruiloft opleveren; verkoop aan wedding planners, niet aan bruiden. ⚠️ — [[0535 - Passive Income Expert How To Make 10k Per Month In 90 Days!]] `1:38:40`
 
 ## Verwant
-[[Product-market fit]], [[Entrepreneurial pyramid]], [[Personal brand]], [[Dunbar's number]], [[Baby boomers]], [[Situational model]], [[Pitch publish product profile partnerships]], [[Work-life balance]], [[Parasocial relationship]], [[Power law]], [[Environment]], [[Entrepreneurial apprenticeship]], [[Leverage]], [[Intellectual property]], [[Goal setting]]
+[[Product-market fit]], [[Entrepreneurial apprenticeship]], [[Environment]], [[Intellectual property]], [[Work-life balance]], [[AI]], [[Situational model]], [[Pareto distribution]], [[Dunbar's number]], [[Customer needs analysis]], [[Leverage]], [[Compound growth]], [[Parasocial relationship]], [[Power law]], [[Personal brand]]

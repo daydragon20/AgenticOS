@@ -29,4 +29,4 @@ afleveringen: 1
 - **10 Questions to Fall in Like**: Wat maakt je de laatste tijd enthousiast? → Waar ben je goed in maar doe je niet graag? → Waar ben je slecht in maar doe je graag? → Is er iets dat je meer wilt leren? → Is er iets dat je wilt leren doen? → Wat kunnen we vieren aan jou? → Heeft iemand je laatst laten lachen? → Wat doet je kind, vriend, huisdier of partner schattigs? → Ben je in een stad opgegroeid? → Nieuwe muziek, boeken, films of series die je geraakt hebben? — [[0537 - Harvard’s Behaviour Expert The Psychology Of Why People Don't Like You!]] `1:53:24`
 
 ## Verwant
-[[Conversation]], [[Anxiety reappraisal]], [[Listening]], [[Strategic authenticity]], [[Follow-up question]], [[Self-awareness]], [[Loneliness]], [[Vulnerability]], [[Contribution score]], [[Callback]], [[Egocentrism]], [[Validation]], [[TALK framework]], [[Topics]], [[BATNA]]
+[[Digital communication]], [[Strategic authenticity]], [[Listening]], [[Loneliness]], [[Boomerasking]], [[Egocentrism]], [[TALK framework]], [[Levity]], [[Topics]], [[Self-awareness]], [[BATNA]], [[Social portfolio]], [[Apology]], [[Conversation]], [[Vulnerability]]

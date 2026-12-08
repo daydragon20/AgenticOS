@@ -9,4 +9,4 @@ Amerikaanse actrice en zangeres, bekend van Pretty Little Liars (8 jaar, 170+ af
 - [[0224 - Lucy Hale Opens Up For The First Time About Eating Disorders, Relationshi]] — Lucy Hale vertelt dat vroeg succes en een druk werkleven haar echte problemen (laag zelfwaarde, eetstoornis, drankverslaving, people pleasing) niet oplosten maar versnelden
 
 ## Belangrijkste concepten
-[[Eating disorder]], [[Self-worth]], [[Addiction]], [[Sobriety]], [[People pleasing]], [[Impostor syndrome]], [[Inner child work]], [[Attachment style]], [[Codependency]], [[Control]], [[Coping mechanism]], [[Authenticity]], [[Social media]], [[Digital detox]], [[Self-compassion]]
+[[Eating disorder]], [[Self-worth]], [[Addiction]], [[Sobriety]], [[People pleasing]], [[Imposter syndrome]], [[Inner child work]], [[Attachment style]], [[Codependency]], [[Control]], [[Coping mechanism]], [[Authenticity]], [[Social media]], [[Digital detox]], [[Self-compassion]]

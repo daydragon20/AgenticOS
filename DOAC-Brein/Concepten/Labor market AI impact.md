@@ -31,4 +31,4 @@ afleveringen: 1
 - Wie in witteboordenwerk wil blijven moet AI-tools leren: vibe coding, Python, prompting en analyse zijn voorwaarden. Cembalest hanteert dit als eis voor iedereen die hij aanneemt. — [[0638 - AI Bubble JPMorgan's Michael Cembalest on the Risk of a Market Crash]] `1:55:07`
 
 ## Verwant
-[[Hyperscaler]], [[Kessler effect]], [[Retirement savings rate]], [[Diversification]], [[Means testing]], [[Nvidia]], [[AI capex boom]], [[Cost of capital]], [[Sports betting]], [[PEG ratio]], [[Credit spread]], [[Circular financing]], [[Recession]], [[Price discovery]], [[Entitlement spending]]
+[[Neocloud]], [[AI capex boom]], [[Total factor productivity]], [[Learning]], [[Sports betting]], [[Recession]], [[Hyperscaler]], [[Free cash flow]], [[PEG ratio]], [[Reserve currency]], [[Housing market]], [[Security and resilience investing]], [[Kessler effect]], [[Commodity prices]], [[Credit spread]]

@@ -19,4 +19,4 @@ afleveringen: 2
 - Bartlett: vertrouwen is bewijs en kan niet gespeeld worden; hij laat los waar hij bewijs heeft dat iemand het beter kan dan hijzelf, en blijft op details zitten als dat vertrouwen er nog niet is. — [[0377 - Former Mafia Boss I Was Running The Biggest Scam In The World! $1.4 Milli]] `2:00:00`
 
 ## Verwant
-[[Delegation]], [[Work-life balance]], [[Trauma]], [[Privilege]], [[Leadership]], [[Personal brand]], [[Imposter syndrome]], [[Coping mechanism]], [[Announcement culture]], [[Burnout]], [[Gender bias]], [[Cancel culture]], [[Self-validation]], [[Toxic positivity]], [[Hustle culture]]
+[[Work-life balance]], [[Trauma]], [[Delegation]], [[Resilience]], [[Cognitive dissonance]], [[Hiring]], [[Relationships]], [[Self-care]], [[Hustle culture]], [[Toxic positivity]], [[Work culture]], [[Imposter syndrome]], [[Mental health]], [[Burnout]], [[Announcement culture]]

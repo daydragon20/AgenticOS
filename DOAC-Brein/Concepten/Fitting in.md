@@ -17,4 +17,4 @@ afleveringen: 1
 - Als ze de keuze heeft om aardig gevonden te worden of zichzelf te zijn, kiest ze zichzelf omdat ze degene is die ze als laatste wil verraden. — [[0525 - Brené Brown We're In A Spiritual Crisis! The Hidden Epidemic No One Wants]] `1:19:43`
 
 ## Verwant
-[[Systems thinking]], [[Courage]], [[Parenting]], [[Power within]], [[Domain shifting]], [[Moral exclusion]], [[Boundaries]], [[Caregiving]], [[Trust]], [[Leadership]], [[Vulnerability]], [[Power with]], [[Foreboding joy]], [[Mind-body connection]], [[Relationships]]
+[[Cognitive sovereignty]], [[Control]], [[Resilience]], [[Pocket presence]], [[Moral exclusion]], [[Commitment]], [[Courage]], [[Relationships]], [[Hypervigilance]], [[Counterfeit connection]], [[Media responsibility]], [[Spirituality]], [[Exercise]], [[Boundaries]], [[Emotional granularity]]

@@ -26,4 +26,4 @@ afleveringen: 5
 - Voor de zomer zegt hij dat de club recrutering nodig heeft (Casemiro vertrekt), met spelers van goed karakter die het project geloven, niet per se de beste spelers ter wereld. — [[0583 - Bruno Fernandes Roy Keane Twisted My Words. They Offered Me £200M, I Said]] `1:30:29`
 
 ## Verwant
-[[Resilience]], [[Leadership]], [[Communication]], [[Focus]], [[Happiness]], [[Entrepreneurship]], [[Perfectionism]], [[Parenting]], [[Discipline]], [[Self-awareness]], [[Respect]], [[Purpose]], [[Culture]], [[Failure]], [[Feedback]]
+[[Resilience]], [[Communication]], [[Leadership]], [[Entrepreneurship]], [[Happiness]], [[Focus]], [[Perfectionism]], [[Parenting]], [[Regret]], [[Relationships]], [[Habit]], [[Culture]], [[Identity]], [[Mindfulness]], [[Flow state]]

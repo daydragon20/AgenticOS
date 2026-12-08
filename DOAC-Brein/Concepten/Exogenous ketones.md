@@ -24,4 +24,4 @@ afleveringen: 3
 - Exogene ketonen geven de lever een signaal om meer ketonen te maken ('ketonen leiden tot ketonen'); ze helpen terug in ketose na een misstap en beschermen spiermassa. ⚠️ — [[0531 - Insulin Doctor This Is The First Sign Of Dementia! The Shocking Link Betw]] `1:12:04`
 
 ## Verwant
-[[Insulin resistance]], [[Mitochondria]], [[Cancer]], [[Cognition]], [[Omega-3]], [[Creatine]], [[Vitamin D]], [[Intermittent fasting]], [[Muscle mass]], [[Time-restricted eating]], [[Magnesium]], [[Circadian rhythm]], [[Inflammation]], [[Cardiovascular disease]], [[Exercise]]
+[[Insulin resistance]], [[Time-restricted eating]], [[Vitamin D]], [[Circadian rhythm]], [[Intermittent fasting]], [[Creatine]], [[Inflammation]], [[Magnesium]], [[Muscle mass]], [[Exercise]], [[Cognition]], [[Mitochondria]], [[Omega-3]], [[Ketosis]], [[Cancer]]

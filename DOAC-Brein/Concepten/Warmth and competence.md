@@ -48,4 +48,4 @@ afleveringen: 5
 - **30-dagen challenge**: Doorbreek autopilot in gesprekken (geen standaardvragen). → Doe de warmte- en competentiequiz en een e-mailaudit. → Laat iemand die je goed kent de quiz over jou invullen en vergelijk. — [[0414 - The Body Language Expert Stop Using This, It’s Making People Dislike You,]] `2:36:50`
 
 ## Verwant
-[[Eye contact]], [[Communication]], [[Boundaries]], [[Lie detection]], [[Active listening]], [[Body language]], [[Loneliness]], [[Parenting]], [[Stress]], [[Leadership]], [[Confidence]], [[Growth mindset]], [[Conversation]], [[First impression]], [[Self-narrative]]
+[[Eye contact]], [[Communication]], [[Active listening]], [[Body language]], [[Boundaries]], [[Lie detection]], [[Loneliness]], [[Growth mindset]], [[Habit]], [[Confidence]], [[Parenting]], [[Leadership]], [[Stress]], [[Microexpression]], [[Self-narrative]]

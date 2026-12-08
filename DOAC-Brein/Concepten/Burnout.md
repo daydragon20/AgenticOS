@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 50
+afleveringen: 52
 ---
 # Burnout
 
-*Komt voor in 50 aflevering(en).*
+*Komt voor in 52 aflevering(en).*
 
 ## Hoe gasten het zien
 - Treedt vooral op bij extrinsieke motivatie of een bedrijf dat niet bij je doel past; bij Dan een maand niet uit bed komen. — [[0055 - Overcoming Depression, Burnout, Anxiety and Insomnia with Dan Murray-Sert]]
@@ -27,11 +27,13 @@ afleveringen: 50
 - Emotionele uitputting die haar ertoe bracht om te stoppen met muziek en een pauze van vier jaar te nemen. — [[0139 - Jessie J I Quit Music, Deleted An Album, Then Changed My Mind]]
 - Opbranden komt volgens hem vooral door weinig passende activiteiten, ook bij mensen met een duidelijk doel. — [[0140 - How To Find Ultimate Fulfilment At Work Marcus Buckingham]]
 - Wie alleen commitment heeft, brandt uit en verliest de liefde voor het werk; productiviteit zakt ver voor het zover is. — [[0148 - Strava Founder How I Motivated 100 Million People To Stay Active Michael]]
+- Uitputting door onhoudbaar gedrag; Saujani zegt: wacht niet tot rock bottom maar pak vroeg rust. — [[0149 - How I Taught Millions Of Women The Most Important Skill Girls Who Code Fo]]
 - Een week van non-stop optredens en promotie zonder slaap, met alcohol als doping. — [[0152 - Example The Dark Side Of Money & Fame]]
 - Uitputting door te lang hard werken; leiders moeten rust en herstel serieus nemen en afdwingen. — [[0161 - Coinbase Founder The Crazy Journey Of Building A $100 Billion Company Bri]]
 - Een lichamelijke instorting als signaal dat je te veel doet; het lichaam geeft eerder op dan het hoofd. — [[0170 - Gary Neville From Football Legend To Building A Business Empire]]
 - Overbelasting rond 2016-17 door drie kanalen, boek, film en alles zelf doen. — [[0172 - Growing A 10+ Million Youtube Following At The Age of 22 Joe Sugg]]
 - Eind 2020 raakte ze zo uitgeput dat ze het opstaan vreesde; dit leidde tot Time Genius. — [[0184 - World Leading Life Coach 3 Steps To Figuring Out ANYTHING You Want Marie]]
+- Lichamelijke uitputting door jarenlang jezelf wegcijferen, bij hem zichtbaar als haaruitval en paniek. — [[0197 - Labrinth The Musical Genius Behind Euphoria]]
 - Hawk kreeg burn-out in de competitie door zelfopgelegde druk en het gevoel een winnende machine te zijn; het plezier verdween, hij zag op tegen elk evenement. — [[0233 - Tony Hawk The Man With The $1.4 Billion Name! Burnout, Obsession & Regret]]
 - Elke week een uur nieuwe soloinhoud verzinnen en altijd beschikbaar zijn leidde tot ongezonde druk en de overstap naar interviews. — [[0234 - Alex Cooper The World's No.1 Female Podcaster Finally Opens Up! (Call Her]]
 - Ontstaat bij hoge verwachtingen gecombineerd met weinig controle, niet bij hard werken op zich. — [[0249 - No.1 Habit & Procrastination Expert We've Got ADHD Wrong! Break Any Habit]]
@@ -73,12 +75,14 @@ afleveringen: 50
 - **Zorg dat minstens ongeveer 20 procent van je activiteiten liefde is.** — Onder 20 procent wordt het psychisch schadelijk; erboven levert meer weinig extra veerkracht. — [[0140 - How To Find Ultimate Fulfilment At Work Marcus Buckingham]] `56:40`
 - **Combineer balans en commitment bewust, en probeer telkens terug te keren naar balans.** — Alleen balans levert minder streven; alleen commitment brandt uit. — [[0148 - Strava Founder How I Motivated 100 Million People To Stay Active Michael]] `09:51`
 - **Vraag jezelf af waarom je iets doet als je de lol in je sport of werk verliest.** — Als je er op de startlijn tegenop ziet, ben je het waarom kwijtgeraakt. — [[0148 - Strava Founder How I Motivated 100 Million People To Stay Active Michael]] `08:50`
+- **Zet vroeg je mentale en fysieke gezondheid op de eerste plaats; wacht niet op rock bottom.** — De cultuur van girl boss en lean in verheerlijkt uitputting; ze betaalde daar zelf een zware prijs voor. — [[0149 - How I Taught Millions Of Women The Most Important Skill Girls Who Code Fo]] `45:09`
 - **Neem rust en pauze als je schema onhoudbaar wordt.** — Hij kwam op een punt dat hij zich afvroeg waarom hij dit deed. — [[0152 - Example The Dark Side Of Money & Fame]] `26:21`
 - **Plan elk kwartaal een week vrij in.** — Anders is er nooit een goed moment en loop je risico op burn-out. — [[0161 - Coinbase Founder The Crazy Journey Of Building A $100 Billion Company Bri]] `33:55`
 - **Begin de dag zonder telefoon en met een vaste ochtendroutine.** — Wakker worden met telefoon, zonder eten of beweging geeft lage bloedsuiker en irritatie. — [[0161 - Coinbase Founder The Crazy Journey Of Building A $100 Billion Company Bri]] `34:56`
 - **Dwing herstel af in je team.** — Hoogpresteerders nemen uit zichzelf geen rust en vertrekken uitgeput. — [[0161 - Coinbase Founder The Crazy Journey Of Building A $100 Billion Company Bri]] `35:58`
 - **Stel ruimte en rust in met 'mini-pensioenen' in plaats van op een grote sabbatical te wachten.** — Echte gedrevenen houden niet zes maanden vol; korte pauzes zijn haalbaar en leveren ideeen op. — [[0170 - Gary Neville From Football Legend To Building A Business Empire]] `13:54`
 - **Combineer dankbaarheid met drive.** — Voorkomt de dopaminejojo en maakt het volhouden mogelijk voor decennia. — [[0189 - Whoop Founder How I Built A $3.6 BILLION Company & BEAT Apple! Will Ahmed]] `1:41:49`
+- **Laat een partner of vertrouweling helpen met grenzen en professionele hulp zoeken.** — Zonder haar was hij volgens zichzelf niet meer geweest. — [[0197 - Labrinth The Musical Genius Behind Euphoria]] `51:33`
 - **Laat perfectie los en neem meer creatieve risico's als je vastzit in prestatiedruk.** — Het gaf hem plezier terug en maakte dat hij niet 'het deed om het te doen'. — [[0233 - Tony Hawk The Man With The $1.4 Billion Name! Burnout, Obsession & Regret]] `33:19`
 - **Ga weg uit een situatie waarin je je moraal en geestelijke gezondheid inlevert.** — Het is het niet waard je gezond verstand te verliezen; het kan voor beide partijen goed zijn om te vertrekken. — [[0234 - Alex Cooper The World's No.1 Female Podcaster Finally Opens Up! (Call Her]] `27:28`
 - **Probeer bij een creatief werk waar je elke week iets nieuws moet leveren een ander format als je opraakt.** — Wekelijks een uur alleen vullen is ongezond en dwingt je tot overdrijven. — [[0234 - Alex Cooper The World's No.1 Female Podcaster Finally Opens Up! (Call Her]] `53:53`
@@ -159,6 +163,7 @@ afleveringen: 50
 - Strijden naar het verkeerde resultaat maakt dat je je sport gaat haten: tegen de startlijn wilde Horvath er niet meer zijn. Een sport moet bijdragen aan je leven en je in andere opzichten beter maken; anders ben je het waarom kwijt. — [[0148 - Strava Founder How I Motivated 100 Million People To Stay Active Michael]] `08:50`
 - Balans en commitment zijn tegengesteld maar je hebt beide nodig: alleen balans levert minder streven op, alleen commitment brandt je op. Er is geen recept; iedereen moet er zelf aan werken. — [[0148 - Strava Founder How I Motivated 100 Million People To Stay Active Michael]] `09:51`
 - Een bedrijf dat honderd jaar mee wil gaan heeft mensen nodig die langer blijven dan een of twee jaar. Als je pas ingrijpt wanneer iemand 'opgebrand' is, is er al lang productiviteit verloren. — [[0148 - Strava Founder How I Motivated 100 Million People To Stay Active Michael]] `11:53`
+- Ze veranderde pas toen ze op een dieptepunt van angst, depressie en wanhoop zat (33 jaar, elke avond huilend met wijn); ze noemt dit patroon van pas veranderen bij rock bottom zelf ongezond. — [[0149 - How I Taught Millions Of Women The Most Important Skill Girls Who Code Fo]] `14:35`
 - Een week op het dieptepunt: uit elkaar met zijn ex, wonend bij zijn 93-jarige stiefopa, dag en nacht werk (tv, radio, shoots, optredens) op weinig slaap; hij dronk om de week door te komen en wilde niets liever dan een knuffel. — [[0152 - Example The Dark Side Of Money & Fame]] `24:17`
 - De host stelt dat mensen die niet vrijwillig meegaan burn-out, druk en stress ervaren, en dat vrijwillige inzet volgens studies die hij kent psychologisch veel beter uitpakt. — [[0157 - Brewdog Founder The Untold Story Of One Britain’s Fastest Growing Compani]] `43:36`
 - Oprichters branden vaak op en uiten stress in ongezonde dingen (gewichtstoename, gewichtsverlies, verslaving aan medicijnen). Wie begon uit angst of woede moet overgaan op vreugde en liefde als motor, anders stop je zodra je succes hebt. — [[0161 - Coinbase Founder The Crazy Journey Of Building A $100 Billion Company Bri]] `29:21`
@@ -176,6 +181,7 @@ afleveringen: 50
 - Marie's pijn ontstond eind 2020 uit burn-out en het ochtend-opstaan vrezen; ze ontwikkelde 'Time Genius' om tijdstress te genezen: wakker worden zonder te weten waar te beginnen en schuldig voelen bij rust. — [[0184 - World Leading Life Coach 3 Steps To Figuring Out ANYTHING You Want Marie]] `01:01:19`
 - Op mijlpalen leven draait op een dopaminemotor: anticipatie geeft dopamine, het resultaat valt vaak tegen. Dankbaarheid voor de stappen onderweg vermindert de drive niet; zo blijft de reis duurzaam en voorkom je burn-out. — [[0189 - Whoop Founder How I Built A $3.6 BILLION Company & BEAT Apple! Will Ahmed]] `1:41:49`
 - Startups voelen als een sekte: je spreekt niet meer dezelfde taal als familie en vrienden, isoleert jezelf en later geeft je lichaam signalen (paniekaanvallen, eenzaamheid, gezondheid die het begeeft). — [[0195 - Bumble Founder World’s Youngest Female Self-Made Billionaire Whitney Wolf]] `45:20`
+- Zijn vrouw zag de manipulatie rond hem (druk om te optreden voor honderdduizend pond terwijl hij moe was), stelde grenzen en werd als kwaadaardige aangemerkt. Zij bracht hem bij een psycholoog en coach en hielp hem eruit. — [[0197 - Labrinth The Musical Genius Behind Euphoria]] `49:59`
 - Het lichamelijk effect van de druk: overgewicht, hartritme dat sloeg, geen interesse in seks of vriendschappen die niet transactioneel waren, het hele leven werd werk. Hij weigerde dit zichzelf toe te geven en noemde zichzelf 'zacht'. — [[0202 - (EXCLUSIVE) Billy McFarland The Man Behind The Infamous Fyre Festival Dis]] `51:18`
 - Op het hoogtepunt van succes verloor hij het plezier: judges beoordeelden hem naar wat ze dachten dat hij kon, en concurrenten hoopten alleen op de tweede plek. Dat voelde als uitsluiting uit de groep die hij liefhad. — [[0233 - Tony Hawk The Man With The $1.4 Billion Name! Burnout, Obsession & Regret]] `30:11`
 - Burn-out leerde hem dat ook wat je liefhebt niet altijd leuk is door succesdruk en zelfopgelegde druk. De les was loslaten: toen hij de competitie verliet, kwam de waardering voor leren en creativiteit terug. — [[0233 - Tony Hawk The Man With The $1.4 Billion Name! Burnout, Obsession & Regret]] `31:45`
@@ -230,4 +236,4 @@ afleveringen: 50
 - **Terugkomen uit een burn-out in competitie (Hawk)**: Erken dat je in een richting vastloopt die je niet vol kunt houden → Stap uit de competitieve rol, ook als sponsors zeggen dat het einde betekent → Waardeer het proces van leren en creatief zijn weer → Kom op eigen voorwaarden terug en laat het idee van perfectie los → Neem meer risico's en voer uit op een niveau waar je trots op bent — [[0233 - Tony Hawk The Man With The $1.4 Billion Name! Burnout, Obsession & Regret]] `32:16`
 
 ## Verwant
-[[Resilience]], [[Relationships]], [[Leadership]], [[Social media]], [[Sleep]], [[Entrepreneurship]], [[Loneliness]], [[Purpose]], [[Authenticity]], [[Mental health]], [[Creativity]], [[Happiness]], [[Therapy]], [[Anxiety]], [[Communication]]
+[[Relationships]], [[Resilience]], [[Leadership]], [[Creativity]], [[Sleep]], [[Mental health]], [[Social media]], [[Authenticity]], [[Entrepreneurship]], [[Loneliness]], [[Purpose]], [[Happiness]], [[Work-life balance]], [[Parenting]], [[Therapy]]

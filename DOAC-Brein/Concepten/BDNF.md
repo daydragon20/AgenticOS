@@ -35,4 +35,4 @@ afleveringen: 8
 - Spieren zijn een endocriene klier: ze maken myokines die naar de brein gaan en BDNF stimuleren, de synapsen onderhouden; beweging verbetert ook insuline, vermindert ontsteking en verhoogt bloedtoevoer. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `18:08`
 
 ## Verwant
-[[Sleep]], [[Omega-3]], [[Neuroplasticity]], [[Alzheimer's disease]], [[Glymphatic system]], [[Intermittent fasting]], [[Insulin resistance]], [[Stress]], [[Purpose]], [[Vitamin D]], [[Exercise]], [[Circadian rhythm]], [[Longevity]], [[Neurogenesis]], [[Hippocampus]]
+[[Sleep]], [[Neuroplasticity]], [[Omega-3]], [[Alzheimer's disease]], [[Intermittent fasting]], [[Glymphatic system]], [[Insulin resistance]], [[Exercise]], [[Vitamin D]], [[Purpose]], [[Circadian rhythm]], [[Stress]], [[Longevity]], [[Neurogenesis]], [[Myokines]]

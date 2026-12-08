@@ -1,17 +1,21 @@
 ---
 type: concept
-afleveringen: 3
+afleveringen: 5
 ---
 # Meaning and purpose
 
-*Komt voor in 3 aflevering(en).*
+*Komt voor in 5 aflevering(en).*
 
 ## Hoe gasten het zien
 - Wie al zijn doelen bereikt heeft kan in leegte vallen; doelen vooruit houden geeft richting. — [[0067 - The Secret To Loving Your Work with Bruce Daisley]]
+- Zingeving komt uit scheppend werk en tijdvrijheid; bewustzijn vraagt om meer dan overleven en voortplanten. — [[0383 - The Cancelled Professor Husbands Are More Dangerous Than You Think! Men A]]
+- Zin, missie en gemeenschap als kern van wat jongeren zoeken. — [[0496 - Gavin Newsom, The Next President Of The US America's At Breaking Point &]]
 - Nut hebben voor anderen, werk dat ertoe doet en iets groters dan jezelf; wegvallen leidt tot een gevoel van zinloosheid bij jongeren. — [[0555 - Are Short-Form Videos Destroying Your Brain The Science Behind Digital Ad]]
 - Huff stelt dat betekenis niet uit prestaties of relaties komt maar uit het geschapen zijn als beeld van God, met een doel dat verder reikt dan hier en nu. — [[0561 - Christianity Expert The Historical Case for Jesus]]
 
 ## Advies
+- **Kies je partner en je beroep bewust.** — Dit zijn de twee beslissingen die het meeste geluk of ongeluk opleveren. — [[0383 - The Cancelled Professor Husbands Are More Dangerous Than You Think! Men A]] `1:38:30`
+- **Zorg voor werk waarin je iets kunt scheppen en waarin je je eigen tijd indeelt.** — Scheppen is een directe weg naar zingeving; tijdsvrijheid verhoogt welzijn. — [[0383 - The Cancelled Professor Husbands Are More Dangerous Than You Think! Men A]] `1:46:17`
 - **Leef 'a lifetime in a day': neem dagelijks tijd voor vijf dingen.** — Het brengt je naar eudaimonisch geluk en vermijdt de hedonische tredmolen; het alles-of-niets-denken blokkeert. — [[0555 - Are Short-Form Videos Destroying Your Brain The Science Behind Digital Ad]] `2:09:16`
 - **Zoek betekenis door nuttig te zijn voor anderen en met echte verbinding.** — Mensen moeten zich nuttig voelen; consumeren maakt nutteloos. — [[0555 - Are Short-Form Videos Destroying Your Brain The Science Behind Digital Ad]] `2:01:58`
 - **Onderzoek zelf wie Jezus is door de evangeliën te lezen.** — Huff vindt dat Jezus meer is dan een historische figuur en dat kennis van hem je leven verandert. — [[0561 - Christianity Expert The Historical Case for Jesus]] `2:06:25`
@@ -21,6 +25,12 @@ afleveringen: 3
 - Een goede werkdag hangt af van trots op de organisatie en het gevoel van betekenisvolle voortgang. In lockdown ontbreekt voortgang vaak. — [[0067 - The Secret To Loving Your Work with Bruce Daisley]] `43:27`
 - Gouden-medaille-depressie: wie alle doelen haalt kan in een leegte vallen. Steven houdt doelen bewust ver vooruit; Bruce legt koppeling met de levensverwachting en een tekort aan zingeving (opioïdencrisis). ⚠️ — [[0067 - The Secret To Loving Your Work with Bruce Daisley]] `46:02`
 - Het Great British Medalists-onderzoek vergeleek 'super-elite' atleten met elite atleten; de eerste groep had meer jeugdtrauma (Kelly Holmes pesten, Tom Daley verloor zijn vader, Andy Murray overleefde Dunblane). Trauma geeft een leegte die ze met topsport vullen. ⚠️ — [[0067 - The Secret To Loving Your Work with Bruce Daisley]] `47:36`
+- Voor beroepsgeluk telt tijdsvrijheid (geen 'scheduling asphyxia', in tegenstelling tot een piloot die 16 uur vastzit) en de mogelijkheid je creatieve impuls te uiten (stand-upper, kok, architect, auteur): scheppen is een directe weg naar zingeving. — [[0383 - The Cancelled Professor Husbands Are More Dangerous Than You Think! Men A]] `1:46:17`
+- Geld was thuis een bron van stress, maar hij zag ook bij kinderen van de rijken hoe te veel geld motivatie en zingeving kan doden; zijn bedrijven draaiden daarom om het maken van een verschil, niet om geld. — [[0496 - Gavin Newsom, The Next President Of The US America's At Breaking Point &]] `12:19`
+- Een klant die zijn champagne kwam bedanken na een aanzoek liet hem inzien dat zijn werk betekenis had en dat een transactie een relatie is. — [[0496 - Gavin Newsom, The Next President Of The US America's At Breaking Point &]] `23:38`
+- Hij beseft pas als vader hoe moeilijk haar opvoeding was; wat telt zijn herinneringen en momenten, niet wat mensen zeiden. — [[0496 - Gavin Newsom, The Next President Of The US America's At Breaking Point &]] `40:16`
+- Jongeren zoeken zin en gemeenschap; Republikeinen en de manosphere speelden daarop in en gebruikten het als wapen, terwijl de Democraten empathie misten. ⚠️ — [[0496 - Gavin Newsom, The Next President Of The US America's At Breaking Point &]] `51:16`
+- Kirk had een plan, deadline en doel, ging naar onverwachte plekken en bouwde gemeenschap; verbondenheid met iets groters is een kernbehoefte. ⚠️ — [[0496 - Gavin Newsom, The Next President Of The US America's At Breaking Point &]] `57:31`
 - Jongeren voelen zich nutteloos omdat ze consumeren in plaats van nuttig te zijn voor anderen; de grafiek 'life often feels meaningless' schiet omhoog vanaf ongeveer 2013. UBI zonder werk zou 'hell on earth' zijn volgens Haidt. — [[0555 - Are Short-Form Videos Destroying Your Brain The Science Behind Digital Ad]] `2:01:58`
 - Een betekenisvol leven komt uit drie 'betweens': tussen jezelf en anderen (liefde, vriendschap), tussen jezelf en je werk, en tussen jezelf en iets groters dan jezelf; sociale media en AI verstoren alle drie. — [[0555 - Are Short-Form Videos Destroying Your Brain The Science Behind Digital Ad]] `2:05:06`
 - Huff vindt dat het nieuwe atheïsme beter werkte in boeken dan in de praktijk: als je jezelf ziet als tijd plus materie plus toeval, geeft dat weinig antwoord op identiteit en betekenis. — [[0561 - Christianity Expert The Historical Case for Jesus]] `04:11`
@@ -41,4 +51,4 @@ afleveringen: 3
 - **Een leven in een dag**: Spendeer een paar minuten aan kindertijd: spel of plezier om het plezier. → Spendeer tijd aan werk dat het gevoel geeft dat je moeilijke dingen aankunt. → Neem een paar minuten eenzaamheid. → Wees in gemeenschap met anderen. → Reflecteer 's avonds op je dag voor het slapen. — [[0555 - Are Short-Form Videos Destroying Your Brain The Science Behind Digital Ad]] `2:09:16`
 
 ## Verwant
-[[Loneliness]], [[Default mode network]], [[Employee engagement]], [[Career]], [[Social connection]], [[Remote work]], [[Burnout]], [[Childhood trauma]], [[Autonomy]], [[Regulation]], [[Corporate culture]], [[Ego depletion]], [[Content moderation]], [[Collective effervescence]], [[Team size]]
+[[Loneliness]], [[Resilience]], [[Childhood trauma]], [[Creativity]], [[Social connection]], [[Default mode network]], [[Happiness]], [[Self-control]], [[Self-awareness]], [[Empathy]], [[Content moderation]], [[Employee engagement]], [[Regulation]], [[Career]], [[Burnout]]

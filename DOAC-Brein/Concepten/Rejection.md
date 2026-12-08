@@ -78,4 +78,4 @@ afleveringen: 15
 - **Nee-telmethode in verkoop**: Bepaal je ratio, bijvoorbeeld 300 nee's per 30 ja's → Stel een dagdoel van nee's (bijvoorbeeld 900 voor 90 verkopen) → Verzamel nee's zonder je ergens aan te storen → Meet alleen volume, niet het gevoel — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]] `1:01:17`
 
 ## Verwant
-[[Resilience]], [[Communication]], [[Forgiveness]], [[Parenting]], [[Loneliness]], [[Leadership]], [[Sales]], [[Confidence]], [[Addiction]], [[Grief]], [[Mental health]], [[Mentorship]], [[Purpose]], [[Masculinity]], [[Creativity]]
+[[Resilience]], [[Communication]], [[Forgiveness]], [[Parenting]], [[Loneliness]], [[Relationships]], [[Leadership]], [[Sales]], [[Confidence]], [[Addiction]], [[Grief]], [[Mental health]], [[Masculinity]], [[Purpose]], [[Mentorship]]

@@ -17,4 +17,4 @@ afleveringen: 1
 - Je brein hoort 'rook' als je zegt 'niet roken' (Elliot Berkman); een actiegerichte vervanging zoals kauwgom geeft de hersenen een positief doel. — [[0208 - 5 Scientific Rules for Making & Breaking Habits!]] `33:46`
 
 ## Verwant
-[[Willpower depletion]], [[New Year's resolution]], [[Glycemic index]], [[Stress]], [[Delayed gratification]], [[Extrinsic motivation]], [[Dopamine]], [[Intrinsic motivation]], [[Habit replacement]], [[Cognitive dissonance]], [[Marshmallow experiment]], [[Basal ganglia]], [[Sleep]], [[Habit loop]], [[Cue]]
+[[Intrinsic motivation]], [[Glycemic index]], [[New Year's resolution]], [[Delayed gratification]], [[Habit loop]], [[Extrinsic motivation]], [[Sleep]], [[Marshmallow experiment]], [[Basal ganglia]], [[Question-behavior effect]], [[Cognitive dissonance]], [[Goal setting]], [[Stress]], [[Willpower depletion]], [[Cue]]

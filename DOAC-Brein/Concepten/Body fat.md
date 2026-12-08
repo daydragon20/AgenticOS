@@ -21,4 +21,4 @@ afleveringen: 2
 - Buikspieren komen niet zichtbaar door crunches maar doordat het vet erboven weggaat (voeding). Pas bij voldoende magerheid helpt het trainen van buikspieren (hypertrofie) ze zichtbaarder te maken: de pezige linea alba blijft hetzelfde en de spier groeit eruit. — [[0470 - The Truth About Creatine, Belly Fat, and Getting Shredded! Jeff Cavaliere]] `39:26`
 
 ## Verwant
-[[Back pain]], [[Chronic stress]], [[Osteoporosis]], [[Hygiene hypothesis]], [[Sedentary behaviour]], [[Puberty]], [[Starvation response]], [[Physical activity]], [[Bone density]], [[Myopia]], [[Sleep apnea]], [[Insulin resistance]], [[Energy balance]], [[Allergy]], [[Dieting]]
+[[Back pain]], [[Sedentary behavior]], [[Microbiome]], [[Chronic stress]], [[Physical activity]], [[Prevention]], [[Evolutionary mismatch]], [[Paleo fantasy]], [[Osteoporosis]], [[Energy balance]], [[Autoimmune disease]], [[Visceral fat]], [[Nasal breathing]], [[Cortisol]], [[Intermittent fasting]]

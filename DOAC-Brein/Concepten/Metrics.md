@@ -16,4 +16,4 @@ afleveringen: 2
 - Experts denken in metrieken en gedrag, beginners binair ('werkte niet'). Een kandidaat valt te beoordelen aan kwaliteit en kwantiteit van metrieken die hij bijhoudt, gedragingen die ze beïnvloeden en hun effect op omzet; doorvragen tot concrete acties. — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]] `1:20:20`
 
 ## Verwant
-[[Career]], [[Feedback]], [[Company culture]], [[Learning]], [[Great Resignation]], [[Parenting]], [[Stress]], [[Trust]], [[Honesty]], [[Leadership]], [[Self-awareness]], [[Loneliness]], [[Vulnerability]], [[Remote work]], [[Purpose]]
+[[Learning]], [[Career]], [[Feedback]], [[Company culture]], [[Active listening]], [[360 feedback]], [[Difficult conversations]], [[Psychological safety]], [[Relationships]], [[Strengths and weaknesses]], [[Community]], [[ADHD]], [[Loneliness]], [[Generation Z]], [[Great Resignation]]

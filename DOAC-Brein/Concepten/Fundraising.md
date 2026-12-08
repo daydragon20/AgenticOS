@@ -73,4 +73,4 @@ afleveringen: 13
 - **Geld ophalen: Midas Touch (Codie)**: Profit: gebruik huidige winst. → Growth: gebruik groei als er geen winst is. → History: gebruik eerdere successen. → Story: gebruik een overtuigend verhaal als je niets hebt. — [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]] `01:28:22`
 
 ## Verwant
-[[Entrepreneurship]], [[Work-life balance]], [[Resilience]], [[Hiring]], [[Leadership]], [[Product-market fit]], [[Focus]], [[Delegation]], [[Parenting]], [[Purpose]], [[Relationships]], [[Authenticity]], [[Communication]], [[Mentorship]], [[Motivation]]
+[[Entrepreneurship]], [[Resilience]], [[Hiring]], [[Work-life balance]], [[Leadership]], [[Product-market fit]], [[Motivation]], [[Focus]], [[Delegation]], [[Relationships]], [[Habit]], [[Parenting]], [[Purpose]], [[Authenticity]], [[Communication]]

@@ -16,4 +16,4 @@ afleveringen: 1
 - De voordelen van vragen komen bijna volledig uit follow-upvragen: je laat zien dat je het antwoord wilt weten en krijgt informatie voor betere vragen. — [[0537 - Harvard’s Behaviour Expert The Psychology Of Why People Don't Like You!]] `1:03:09`
 
 ## Verwant
-[[Conversation]], [[Anxiety reappraisal]], [[Listening]], [[Strategic authenticity]], [[Self-awareness]], [[Loneliness]], [[Vulnerability]], [[Contribution score]], [[Callback]], [[Egocentrism]], [[Validation]], [[TALK framework]], [[Topics]], [[BATNA]], [[Levity]]
+[[Digital communication]], [[Strategic authenticity]], [[Listening]], [[Loneliness]], [[Boomerasking]], [[Egocentrism]], [[Question asking]], [[TALK framework]], [[Levity]], [[Topics]], [[Self-awareness]], [[BATNA]], [[Social portfolio]], [[Apology]], [[Conversation]]

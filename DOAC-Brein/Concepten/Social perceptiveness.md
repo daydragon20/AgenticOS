@@ -13,4 +13,4 @@ afleveringen: 1
 - Sociale perceptiviteit is niet empathie: narcisten lezen de kamer scherp en gebruiken dat om mensen vast te houden, zonder iets te voelen. — [[0329 - The Narcissism Doctor 1 In 6 People Are Narcissists!, Are Narcissists Bet]] `59:36`
 
 ## Verwant
-[[Privilege and entitlement]], [[Parenting]], [[Accountability]], [[Attraction]], [[Career]], [[Boundaries]], [[Politics]], [[Workplace narcissism]], [[Rumination]], [[Leadership]], [[Euphoric recall]], [[Geluk]], [[Self-awareness]], [[Radical acceptance]], [[Change]]
+[[Workplace narcissism]], [[Change]], [[Gaslighting]], [[Privilege and entitlement]], [[Euphoric recall]], [[Communal narcissism]], [[Radical acceptance]], [[Dissociation]], [[Diplomacy]], [[Attraction]], [[Domestic violence]], [[Boundaries]], [[Career]], [[Dark tetrad]], [[Vulnerable narcissism]]

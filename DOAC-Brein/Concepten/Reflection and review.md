@@ -19,4 +19,4 @@ afleveringen: 1
 - **Gewoonte-selectie via upstream-gewoonten**: Vraag wat deel is van een goede dag → Boor dit terug tot de weinige gewoonten die andere goede dingen veroorzaken → Kies die als ankergewoonten → Voeg een tijd voor reflectie en review toe — [[0536 - Discipline Expert The Habit That Will Make Or Break Your Entire 2026! Jam]] `33:02`
 
 ## Verwant
-[[Compound interest]], [[Habit]], [[Habit shaping]], [[Consistency]], [[Motivation]], [[Friction]], [[Habit stacking]], [[Four burners theory]], [[Two-minute rule]], [[Confidence]], [[Relationships]], [[Habit loop]], [[Habit tracking]], [[Comparison]], [[Social norms]]
+[[Motivation]], [[Comparison]], [[Hats, haircuts and tattoos]], [[Resilience]], [[Cognitive dissonance]], [[Identity-based habits]], [[Progress]], [[Habit scorecard]], [[Relationships]], [[Habit]], [[Energy management]], [[Compound interest]], [[Confidence]], [[Friction]], [[Social norms]]

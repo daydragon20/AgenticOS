@@ -22,4 +22,4 @@ afleveringen: 1
 - **Hands-only CPR**: Controleer: bewusteloos, geen ademhaling, geen pols (niet pratend of bewegend) → Wijs een specifiek persoon aan om te bellen, of bel zelf → Start direct met compressies midden op de borst, één hand op de andere → Duw hard en snel, ongeveer 5 cm (2 inch) diep, met je lichaamsgewicht → Wissel elke 2 minuten van persoon → Ga door tot de hulpverleners komen — [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]] `1:37:20`
 
 ## Verwant
-[[Mental health stigma]], [[Parenting]], [[Behavioral activation]], [[Anaphylaxis]], [[Calorie balance]], [[Loneliness]], [[Nicotine]], [[Cognitive behavioral therapy]], [[Misinformation]], [[Lifestyle medicine]], [[Animal studies]], [[Probiotics]], [[Trust in science]], [[Gender bias]], [[Burden of proof]]
+[[Resilience]], [[Gray zone]], [[Homeostasis]], [[Medication side effects]], [[Evolutionary mismatch]], [[Advance care planning]], [[Marketing claims]], [[Risk tolerance]], [[Relationships]], [[Supplements]], [[Nicotine]], [[Anaphylaxis]], [[Loneliness]], [[Exercise]], [[Fiber]]

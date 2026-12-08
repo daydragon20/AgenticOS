@@ -15,4 +15,4 @@ afleveringen: 2
 - Botmassa piekt rond 20 jaar en wordt door oestrogeen en progesteron gestuurd; zonder cyclus of met pil verandert dat. Belasting (springen, krachttraining) en vitamine D zijn nodig. — [[0426 - The Exercise & Nutrition Scientist The Truth About Exercising On Your Per]] `1:24:32`
 
 ## Verwant
-[[Creatine]], [[Vitamin D]], [[Protein]], [[Ketogenic diet]], [[Sleep]], [[Circadian rhythm]], [[Melatonin]], [[Respiratory rate]], [[Sympathetic nervous system]], [[Sleep debt]], [[Body recomposition]], [[Red light therapy]], [[Conditioning]], [[SAID principle]], [[Inflammation]]
+[[Vitamin D]], [[Protein]], [[Creatine]], [[Sleep]], [[Circadian rhythm]], [[Ketogenic diet]], [[First night effect]], [[Performance anchor]], [[Respiratory rate]], [[VO2 max]], [[Sleep extension]], [[Adherence]], [[Recovery]], [[Blood glucose]], [[Strength training]]

@@ -14,4 +14,4 @@ afleveringen: 1
 - Obsessie laat weinig ruimte voor relaties; het brein vult zich met één ding. Zijn vriendschappen scoorde hij zelf een 5 op 10 en hij noemt oprichten een eenzame baan, waarin je ook niet steeds met vrienden over je zware dag wilt praten. — [[0088 - Deliveroo Founder - From £0 to £5 Billion Will Shu]] `1:04:03`
 
 ## Verwant
-[[Dogfooding]], [[Beperking als voordeel]], [[Rust nemen]], [[Emotionele connectie met eten]], [[Geld en geluk]], [[Iteratie]], [[Ambitie]], [[Gig economy]], [[Identiteit en werk]], [[Mentale gezondheid]], [[Klantinzicht]], [[Doorzettingsvermogen]], [[Timing]], [[Respect]], [[Antitrust-onderzoek]]
+[[Motivation]], [[Schaal en cultuur]], [[Bootstrapping]], [[Schaamte]], [[Identiteit en werk]], [[Hiring]], [[Ambition]], [[Marketing]], [[Marketplace]], [[Rider welzijn]], [[Iteration]], [[Product-market fit]], [[Verantwoordelijkheid]], [[Beperking als voordeel]], [[Founder-problem fit]]

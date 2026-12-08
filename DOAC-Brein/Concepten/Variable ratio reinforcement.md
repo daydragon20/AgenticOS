@@ -15,4 +15,4 @@ afleveringen: 1
 - Compulsief gebruik werkt via hetzelfde dopamine-systeem als drugs, met onttrekkingsverschijnselen; Meta-onderzoekers schreven zelf dat sommige gebruikers 'verslaafd' zijn en dat intermitterende beloning (slotmachines) het gedrag moeilijk uitdoofbaar maakt. — [[0555 - Are Short-Form Videos Destroying Your Brain The Science Behind Digital Ad]] `1:10:47`
 
 ## Verwant
-[[Sycophancy]], [[Parenting]], [[Precautionary principle]], [[Gewoonten]], [[Self-awareness]], [[Loneliness]], [[Self-control]], [[Brain drain]], [[Executive function]], [[Collective action problem]], [[Trauma]], [[Enshittification]], [[Amygdala]], [[Attention economy]], [[Gray scale]]
+[[Enshittification]], [[Slaap]], [[Attention economy]], [[AI companions]], [[Collective action problem]], [[Executive function]], [[Dopamine]], [[ADHD]], [[Loneliness]], [[Echo chamber of one]], [[Self-control]], [[Prefrontal cortex]], [[Brain drain]], [[Gewoonten]], [[Attachment system]]

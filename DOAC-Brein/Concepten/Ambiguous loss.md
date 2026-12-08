@@ -25,4 +25,4 @@ afleveringen: 2
 - **Schone tijd na een periode van afwezigheid**: Kies een half uur tot een uur dat afgebakend is. → Sluit de telefoon en laat anderen een uur later bellen. → Wees volledig aanwezig bij je partner, niet half. — [[0482 - The Sex Expert (Esther Perel) The Relationship Crisis No One Talks About]] `25:31`
 
 ## Verwant
-[[Infidelity]], [[Conflict]], [[Loneliness]], [[Trauma]], [[Eroticism]], [[Pornography]], [[Desire]], [[Outsourcing of needs]], [[Sexual desire gender bias]], [[Negative sentiment override]], [[Figure-eight loop]], [[Attachment]], [[Novelty]], [[Uncertainty tolerance]], [[Pursuer-distancer dynamic]]
+[[Pornography]], [[Loneliness]], [[Eroticism]], [[Conflict]], [[Trauma]], [[Desire]], [[Infidelity]], [[Attachment]], [[Relationships]], [[Novelty]], [[Play]], [[Sexual desire gender bias]], [[Bids for connection]], [[Free play]], [[Figure-eight loop]]

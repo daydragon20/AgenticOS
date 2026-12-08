@@ -14,4 +14,4 @@ afleveringen: 1
 - Obligaties zijn riskanter dan gedacht voor langetermijnbeleggers: bij hoge inflatie worden ze verwoest, en aandelen zijn veiliger. ⚠️ — [[0576 - Money Expert Buying A House Is A Mistake! Becoming Rich is Simple But You]] `01:05:46`
 
 ## Verwant
-[[Compound interest]], [[Home country bias]], [[Estate planning]], [[Cryptocurrency]], [[Inflation]], [[Behavioral finance]], [[Discount rate]], [[Tax planning]], [[Unrecoverable costs]], [[Home maintenance]], [[Index fund]], [[Asset allocation]], [[Prenuptial agreement]], [[Life insurance]], [[Disability insurance]]
+[[Estate planning]], [[Discount rate]], [[Tax planning]], [[Inflation]], [[Opportunity cost]], [[PERMA model]], [[Mental accounting]], [[Compound interest]], [[Life insurance]], [[Behavioral finance]], [[Cryptocurrency]], [[Leverage]], [[Asset allocation]], [[Disability insurance]], [[Technological revolutions]]

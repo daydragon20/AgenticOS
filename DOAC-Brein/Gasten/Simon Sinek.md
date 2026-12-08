@@ -13,4 +13,4 @@ Auteur en spreker over leiderschap en bedrijfsvoering (Start With Why, Leaders E
 - [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] — Sinek stelt dat we bij AI alleen naar het eindresultaat kijken en vergeten dat de worsteling zelf ons laat groeien
 
 ## Belangrijkste concepten
-[[Infinite game]], [[Leadership]], [[Loneliness]], [[Vulnerability]], [[Active listening]], [[Remote work]], [[Trust]], [[Purpose]], [[Why]], [[Honesty]], [[Individualism]], [[Service]], [[Accountability]], [[Holding space]], [[Human skills]]
+[[Infinite game]], [[Leadership]], [[Loneliness]], [[Vulnerability]], [[Active listening]], [[Remote work]], [[Trust]], [[Purpose]], [[Why]], [[Honesty]], [[Difficult conversations]], [[Individualism]], [[Service]], [[Accountability]], [[Holding space]]

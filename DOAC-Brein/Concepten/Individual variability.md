@@ -17,4 +17,4 @@ afleveringen: 1
 - Studiegemiddelden verbergen responders en non-responders. Je weet pas of keto of ketonen voor jou werkt als je het probeert. In de SOCOM-studie steeg bij vrijwel iedereen de zuurstofsaturatie (SpO2), wat zeldzaam is. — [[0509 - The Diabetes Doctor 80% Of Adults Are Heading For Chronic Disease! Keto’s]] `1:23:51`
 
 ## Verwant
-[[HbA1c]], [[Cognition]], [[Cardiovascular disease]], [[Insulin resistance]], [[Type 1 diabetes]], [[Muscle mass]], [[Metabolic health]], [[GLP-1]], [[Fat oxidation]], [[Fasting]], [[Dopamine]], [[Insulin]], [[Glucose]], [[Alzheimer's disease]], [[Exogenous ketones]]
+[[Ketone bodies]], [[Type 1 diabetes]], [[Metabolic health]], [[Dopamine]], [[Exercise]], [[Glucose]], [[HbA1c]], [[Obesity]], [[Alzheimer's disease]], [[Type 2 diabetes]], [[Fasting]], [[Continuous glucose monitor]], [[Insulin]], [[Ultra-processed food]], [[Insulin resistance]]

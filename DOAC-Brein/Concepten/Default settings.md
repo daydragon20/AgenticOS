@@ -17,4 +17,4 @@ afleveringen: 1
 - Een tool zoals Slack of Outlook toont bij contractverlenging hoge engagement, wat tegenstrijdig is met jouw focus; het label 'productiviteitssoftware' klopt daardoor vaak niet. — [[0624 - Neuroscientist Dr Sahar Yousef How to Break Phone Addiction and Focus]] `18:13`
 
 ## Verwant
-[[Multitasking]], [[Most important tasks]], [[Rumination]], [[Social connection]], [[Chronotype]], [[Grayscale]], [[Parkinson's law]], [[VIP notifications]], [[Cognitive bias]], [[Meaning of life]], [[Short-form content]], [[Neuroplasticity]], [[Emotional avoidance]], [[Insight]], [[Signal versus noise]]
+[[Digital hygiene]], [[Flow]], [[Chronotype]], [[Variable reward]], [[Emotional avoidance]], [[Infinite scroll]], [[Dopamine]], [[Social connection]], [[Strategic automaticity]], [[Attention]], [[Progress principle]], [[Neuroplasticity]], [[Artificial intelligence]], [[Focus sprint]], [[Meaning of life]]

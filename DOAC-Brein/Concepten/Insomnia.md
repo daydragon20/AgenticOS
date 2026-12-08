@@ -92,4 +92,4 @@ afleveringen: 8
 - **Weer in slaap vallen na nachtelijk ontwaken**: Kijk niet op de klok → Kies meditatie, boxademhaling (bijvoorbeeld 5 in, 6 vast, 7 uit), een lichaamsscan of een gedetailleerde mentale wandeling → Tel geen schapen — [[0529 - No.1 Sleep Expert Magnesium Isn’t Helping You Sleep! This Sleep Habit Inc]] `59:31`
 
 ## Verwant
-[[Sleep]], [[Circadian rhythm]], [[Anxiety]], [[REM sleep]], [[Sleep hygiene]], [[Melatonin]], [[Glymphatic system]], [[Sleep debt]], [[Caffeine]], [[Trauma]], [[Cognitive behavioral therapy for insomnia]], [[Chronotype]], [[Alcohol]], [[Sleep deprivation]], [[Magnesium]]
+[[Sleep]], [[Circadian rhythm]], [[Anxiety]], [[Sleep hygiene]], [[REM sleep]], [[Melatonin]], [[Glymphatic system]], [[Sleep debt]], [[Caffeine]], [[Trauma]], [[Chronotype]], [[Sleep deprivation]], [[Cognitive behavioral therapy for insomnia]], [[Alcohol]], [[Magnesium]]

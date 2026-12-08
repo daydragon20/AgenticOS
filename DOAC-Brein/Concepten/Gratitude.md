@@ -314,4 +314,4 @@ afleveringen: 78
 - **Shut up, suit up, show up**: Shut up: oefen dankbaarheid, er lijdt altijd iemand meer → Suit up: verzorg je gezondheid en bereid je voor → Show up: vervul je rollen voor de wereld → Eens per dag uit rol stappen voor jezelf — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `1:50:17`
 
 ## Verwant
-[[Resilience]], [[Relationships]], [[Happiness]], [[Grief]], [[Parenting]], [[Purpose]], [[Loneliness]], [[Leadership]], [[Social media]], [[Authenticity]], [[Anxiety]], [[Sleep]], [[Identity]], [[Creativity]], [[Trauma]]
+[[Resilience]], [[Relationships]], [[Happiness]], [[Grief]], [[Parenting]], [[Purpose]], [[Loneliness]], [[Social media]], [[Leadership]], [[Authenticity]], [[Anxiety]], [[Imposter syndrome]], [[Sleep]], [[Creativity]], [[Identity]]

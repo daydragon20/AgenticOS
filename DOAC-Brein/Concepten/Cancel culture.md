@@ -88,4 +88,4 @@ afleveringen: 19
 - **Carr's plan bij de volgende cancel-golf**: Maak op de dag zelf een publieke verklaring: 'Het spijt me' → Als men zegt dat je het niet meent, antwoord: 'Dan geef je toe dat ik iets kan zeggen zonder het te menen' → Bedenk wie je bent en schaal het terug naar de feiten — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `01:48:31`
 
 ## Verwant
-[[Resilience]], [[Social media]], [[Mental health]], [[Happiness]], [[Purpose]], [[Failure]], [[Communication]], [[Relationships]], [[Trauma]], [[Anxiety]], [[Authenticity]], [[Masculinity]], [[Identity]], [[Therapy]], [[Addiction]]
+[[Resilience]], [[Relationships]], [[Mental health]], [[Social media]], [[Happiness]], [[Communication]], [[Purpose]], [[Failure]], [[Trauma]], [[Therapy]], [[Anxiety]], [[Masculinity]], [[Authenticity]], [[Identity]], [[Imposter syndrome]]

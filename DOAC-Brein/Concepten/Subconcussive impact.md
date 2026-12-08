@@ -20,4 +20,4 @@ afleveringen: 1
 - Een klap waar je niet op rekent (blindsided) is schadelijker dan een verwachte klap, omdat je nek niet gespannen is en de zweepslag groter is. — [[0540 - This Is The Fastest Way To Get Dementia...The 6 Science-Backed Brain Fixe]] `53:10`
 
 ## Verwant
-[[Cognitive reserve]], [[Tau protein]], [[Cardiovascular health]], [[Frontal lobe]], [[Blood-brain barrier]], [[Concussion]], [[Small vessel disease]], [[Sleep]], [[Neuroinflammation]], [[Contact sports]], [[Alzheimer's disease]], [[Dementia]], [[Glymphatic system]], [[Dose-response]], [[Brain donation]]
+[[Concussion]], [[Tau protein]], [[Small vessel disease]], [[Cardiovascular health]], [[Brain donation]], [[Sleep]], [[Frontal lobe]], [[Cognitive reserve]], [[Dose-response]], [[Glymphatic system]], [[Blood-brain barrier]], [[Neuroinflammation]], [[Contact sports]], [[Dementia]], [[CTE]]

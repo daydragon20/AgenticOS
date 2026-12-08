@@ -9,4 +9,4 @@ Amerikaanse dj en producer, een van 's werelds grootste solo-dj's en deel van Ma
 - [[0128 - Diplo College Dropout To World's Most Iconic DJ]] — Diplo, een slecht presterende scholier die van school werd gestuurd, bouwde zijn carrière op nieuwsgierigheid, kennis van muziekgeschiedenis en het zoeken naar onontgonnen markten (Zuid-Amerikaanse en Jamaicaanse muziek in Philadelphia, funk uit Brazilië)
 
 ## Belangrijkste concepten
-[[Discipline]], [[Work ethic]], [[Uniqueness]], [[Niche market]], [[Curation]], [[Imposter syndrome]], [[Trendsetting]], [[Mental health]], [[Burnout]], [[Work-life balance]], [[Gold medal depression]], [[Fatherhood]], [[Critics]], [[Social media]], [[Team]]
+[[Discipline]], [[Work ethic]], [[Uniqueness]], [[Niche market]], [[Curation]], [[Imposter syndrome]], [[Trendsetting]], [[Mental health]], [[Burnout]], [[Work-life balance]], [[Gold medal depression]], [[Fatherhood]], [[Criticism]], [[Social media]], [[Team]]

@@ -14,4 +14,4 @@ afleveringen: 1
 - Op 13 jaar ging hij naar de elite-academie Clairefontaine (ongeveer 1600 kandidaten, 23 geselecteerd per jaar volgens de host); daardoor had hij nooit een normale jeugd. — [[0314 - Thierry Henry (EXCLUSIVE) I Cried Every Single Day, Dealing With Depressi]] `26:22`
 
 ## Verwant
-[[Parenting]], [[Leadership]], [[Self-awareness]], [[Vulnerability]], [[Mental health in men]], [[Attachment]], [[Emotional suppression]], [[Work-life balance]], [[Empathy]], [[Therapy]], [[People pleasing]], [[Identity loss after sport]], [[Perfectionism]], [[Habit formation]], [[Masculinity]]
+[[Attachment]], [[Regret]], [[Emotional suppression]], [[Mental health in men]], [[Work-life balance]], [[Masculinity]], [[Familiarity bias]], [[Identity loss after sport]], [[Inner child]], [[Self-awareness]], [[Immigrant family pressure]], [[Vulnerability]], [[Parenting]], [[Legacy]], [[Perfectionism]]

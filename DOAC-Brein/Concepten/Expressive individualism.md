@@ -14,4 +14,4 @@ afleveringen: 1
 - Het weghalen van God uit de samenleving heeft volgens Huff angst, depressie en gebrek aan betekenis niet verminderd maar vergroot; beroemdheidscultuur en een eigen 'merk' voeden zelfgerichtheid die samenhangt met slechtere mentale gezondheid. ⚠️ — [[0561 - Christianity Expert The Historical Case for Jesus]] `08:20`
 
 ## Verwant
-[[Prayer]], [[New atheism]], [[Repentance]], [[Historical reliability of the Bible]], [[Biblical manuscripts]], [[Loneliness]], [[Mythological drift]], [[Simulation theory]], [[Problem of evil]], [[Grace]], [[Faith]], [[Evolution]], [[Artificial intelligence]], [[Identity]], [[Hell]]
+[[Moral objectivism]], [[Repentance]], [[Community]], [[Evolution]], [[Loneliness]], [[Problem of evil]], [[Identity]], [[Grace]], [[Meaning and purpose]], [[Hell]], [[Intelligent design]], [[Artificial intelligence]], [[Prayer]], [[Gratitude]], [[Resurrection]]

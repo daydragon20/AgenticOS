@@ -16,4 +16,4 @@ afleveringen: 1
 - Ze wilde bij Joe Rogan op de show maar er werden spelletjes gespeeld rond de planning; haar afweging was return on investment, vijf uur reizen versus tijd in een swing state, niet trots. Ze heeft er achteraf spijt van dat het niet doorging. — [[0524 - Kamala Harris America Is At Breaking Point & I'm Deeply Concerned About T]] `1:02:52`
 
 ## Verwant
-[[Self-actualization]], [[Mentorship]], [[Self-limiting beliefs]], [[Media bias]], [[Trust]], [[Imposter syndrome]], [[Stress management]], [[Gaslighting]], [[Misinformation]], [[Post-achievement depression]], [[Trauma]], [[Scapegoating]], [[Amygdala]], [[Misdirection]], [[Voting age]]
+[[Resilience]], [[Marketing]], [[Gaslighting]], [[Voting age]], [[Post-achievement depression]], [[Exercise]], [[Misdirection]], [[Entrepreneurship]], [[Imposter syndrome]], [[Social support]], [[First impression]], [[Media bias]], [[Trauma]], [[Self-limiting beliefs]], [[Perfectionism]]

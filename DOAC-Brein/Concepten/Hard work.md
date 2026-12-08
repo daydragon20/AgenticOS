@@ -85,4 +85,4 @@ afleveringen: 14
 - Wanneer je 100 procent erin zit is er geen tijd voor twijfel en angst; dat kan ook met een open agenda, zoals Buffett, zolang je volledig aanwezig bent. — [[0619 - Adam Neumann The Real Story Behind WeWork and a $4 Billion Cab Ride]] `45:39`
 
 ## Verwant
-[[Resilience]], [[Work-life balance]], [[Parenting]], [[Purpose]], [[Anxiety]], [[Imposter syndrome]], [[Mental health]], [[Leadership]], [[Happiness]], [[Creativity]], [[Grief]], [[Identity]], [[Social media]], [[Empathy]], [[Therapy]]
+[[Resilience]], [[Work-life balance]], [[Parenting]], [[Purpose]], [[Anxiety]], [[Imposter syndrome]], [[Mental health]], [[Creativity]], [[Happiness]], [[Leadership]], [[Grief]], [[Identity]], [[Social media]], [[Empathy]], [[Therapy]]

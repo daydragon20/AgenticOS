@@ -15,4 +15,4 @@ afleveringen: 1
 - Eendimensionale creators (alleen YouTube plus AdSense) verliezen; defendable is een ecosysteem van boeken, live events, podcast en gemeenschap, omdat mensen dat gebundeld willen. — [[0563 - Daniel Priestley Plumbers Out-Earning Lawyers and a Warning About 2029]] `13:54`
 
 ## Verwant
-[[Technologie & AI]], [[Meaningful struggle]], [[Personal brand]], [[Value creation loop]], [[Marketing & sales]], [[Passive income]], [[Pause reflect document]], [[Product-market fit]], [[Validation]], [[Relatability]], [[Parasocial relationship]], [[Carrière & werk]], [[Entrepreneurship]], [[Price signal]], [[Universal basic income]]
+[[Marketing & sales]], [[Carrière & werk]], [[Personal intellectual property]], [[Relatability]], [[Universal basic income]], [[Lifestyle business]], [[Product-market fit]], [[Value creation loop]], [[Entrepreneurship]], [[AI bubble]], [[Passive income]], [[Pause reflect document]], [[Generalist]], [[Technologie & AI]], [[Parasocial relationship]]

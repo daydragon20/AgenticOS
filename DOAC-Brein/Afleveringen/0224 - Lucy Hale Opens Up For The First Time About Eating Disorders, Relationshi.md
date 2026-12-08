@@ -14,7 +14,7 @@ concepten:
   - "[[Addiction]]"
   - "[[Sobriety]]"
   - "[[People pleasing]]"
-  - "[[Impostor syndrome]]"
+  - "[[Imposter syndrome]]"
   - "[[Inner child work]]"
   - "[[Attachment style]]"
   - "[[Codependency]]"
@@ -54,7 +54,7 @@ Lucy Hale vertelt dat vroeg succes en een druk werkleven haar echte problemen (l
 - Ze trok zich uit de eetstoornis niet via therapie, maar via een vriend die van eten hield en haar meenam naar diners, waardoor ze eten weer leerde te genieten. `34:07` — [[Eating disorder]]
 - De eetstoornis begon al op 13 of 14 jaar, vóór het succes. Succes veroorzaakte het niet; het zette het wel op 10 doordat haar leven onder een vergrootglas lag en ze weer controle zocht over haar uiterlijk. `37:15` — [[Eating disorder]], [[Control]]
 - Echt zelfvertrouwen is niet hopen dat ze je aardig vinden, maar weten wie je bent en oké zijn als ze je niet leuk vinden. Accepteer jezelf en waardeer jezelf, dan hoef je dat niet extern te halen. `39:20` — [[Self-worth]], [[Authenticity]]
-- Het diepere probleem was niet dat ze zichzelf haatte maar dat ze zich het succes, de carrière en de mensen in haar leven niet waardig voelde. Een onderliggende overtuiging van fraude liet haar steeds dezelfde fouten maken. `40:23` — [[Impostor syndrome]], [[Self-worth]]
+- Het diepere probleem was niet dat ze zichzelf haatte maar dat ze zich het succes, de carrière en de mensen in haar leven niet waardig voelde. Een onderliggende overtuiging van fraude liet haar steeds dezelfde fouten maken. `40:23` — [[Imposter syndrome]], [[Self-worth]]
 - People pleasing werkt als volgt: je doet onauthentieke dingen, dat bouwt woede en wrok op, onderdrukte woede komt er op een andere manier uit. Bij haar waren dat zelfdestructieve en zelfsaboterende coping mechanismen. `42:00` — [[People pleasing]], [[Coping mechanism]]
 - Alcohol gaf haar het gevoel haar echte, grappige, populaire zelf te zijn, maar dat was onwaar. De echte Lucy die naar buiten kwam was de woede en pijn, en alcohol bracht tegelijk haar rusteloze brein tot zwijgen. `43:34` — [[Addiction]], [[Coping mechanism]]
 - Ze ziet haar alcoholprobleem als een allergie: haar brein reageert anders dan bij mensen die een glas wijn kunnen nemen. Ze was een binge-drinker met blackouts, zonder een periode van gematigd drinken. `45:08` — [[Addiction]], [[Sobriety]]
@@ -62,7 +62,7 @@ Lucy Hale vertelt dat vroeg succes en een druk werkleven haar echte problemen (l
 - Alcohol was niet het probleem maar de oplossing voor een gevoel van binnen. Het werkte lang, tot het haar depressief, angstig, eenzaam en waardeloos achterliet. Verslaving is meer dan zwakte of feesten. `49:15` — [[Addiction]], [[Coping mechanism]]
 - Openlijk spreken over haar donkere kant en verslaving haalt de kracht weg bij de schaamte; ze is niet meer geketend. Ze laat zien dat ze ook schaduwkanten heeft. `50:21` — [[Authenticity]], [[Addiction]]
 - Een gerealiseerde droom (succes, geld) lost niet op wat je intern voelt. Ze dacht dat succes veel problemen zou oplossen, maar het versnelde ze juist: haar zelfwaarde en lichaamsbeeld stonden op een dieptepunt. `59:12` — [[Hedonic adaptation]], [[Self-worth]]
-- Ze had tientallen momenten waarvan ze dacht dat ze het emotionele dieptepunt waren. Haar buitenkant en binnenkant kwamen niet overeen, wat haar het gevoel van een fraude gaf. `1:01:16` — [[Impostor syndrome]]
+- Ze had tientallen momenten waarvan ze dacht dat ze het emotionele dieptepunt waren. Haar buitenkant en binnenkant kwamen niet overeen, wat haar het gevoel van een fraude gaf. `1:01:16` — [[Imposter syndrome]]
 - Ze trok in relaties mensen aan die bij haar lage zelfwaarde en chaos pasten, of mensen die ze kon proberen te fixen. Dat gaf een gevoel van overwicht en kwam in plaats van naar zichzelf kijken. `1:06:26` — [[Attachment style]], [[Codependency]]
 - Ze denkt dat ze meer liefdesvermijdend is: komt iemand te dichtbij, dan verwacht ze dat die haar echte zelf ziet en vertrekt, dus ze saboteert eerst. Als de ander zelf afstand houdt, glijdt ze in liefdesverslaafd gedrag. `1:07:27` — [[Attachment style]]
 - Het eerste model van liefde is je ouders. Omdat ze niet wist hoe een relatie eruit hoort te zien, trok ze mogelijk mensen aan die op haar vader leken. `1:08:27` — [[Attachment style]], [[Childhood trauma]]
@@ -153,7 +153,7 @@ Lucy Hale vertelt dat vroeg succes en een druk werkleven haar echte problemen (l
 > Alcohol isn't the problem, the problem is this feeling inside of me.
 
 ## Concepten
-[[Eating disorder]], [[Self-worth]], [[Addiction]], [[Sobriety]], [[People pleasing]], [[Impostor syndrome]], [[Inner child work]], [[Attachment style]], [[Codependency]], [[Control]], [[Coping mechanism]], [[Authenticity]], [[Social media]], [[Digital detox]], [[Self-compassion]], [[Identity]], [[Manifestation]], [[Positive affirmation]], [[Childhood trauma]], [[Resilience]], [[Hedonic adaptation]], [[Gratitude]], [[Joy]]
+[[Eating disorder]], [[Self-worth]], [[Addiction]], [[Sobriety]], [[People pleasing]], [[Imposter syndrome]], [[Inner child work]], [[Attachment style]], [[Codependency]], [[Control]], [[Coping mechanism]], [[Authenticity]], [[Social media]], [[Digital detox]], [[Self-compassion]], [[Identity]], [[Manifestation]], [[Positive affirmation]], [[Childhood trauma]], [[Resilience]], [[Hedonic adaptation]], [[Gratitude]], [[Joy]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Dankbaarheid als gewoonte]] *(18 afl.)*

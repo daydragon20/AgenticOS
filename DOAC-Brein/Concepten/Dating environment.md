@@ -20,4 +20,4 @@ afleveringen: 1
 - Ontwerp een date die het deel van jou laat zien dat normaal niet naar voren komt (grappig, speels) zoals pingpong, schaatsen of stand-up bekijken en daarna de grappen bespreken. Mensen willen vooral een speelmaatje en iemand die ze doet lachen, niet 'de rol van echtgenoot invullen'. — [[0293 - The Love Expert Why Women Are Addicted To Fk Boys & Why You Should Have A]] `57:17`
 
 ## Verwant
-[[Intimacy]], [[Protest behavior]], [[Attachment style]], [[Relationshopping]], [[Psychologie]], [[Ick]], [[Negativity bias]], [[Post-date eight]], [[Vulnerability]], [[Distraction]], [[Storytelling]], [[Authenticity]], [[Flooding]], [[Slow burn]], [[Decide, don't slide]]
+[[Storytelling]], [[Digital body language]], [[Hesitator]], [[Intimacy]], [[Dopamine]], [[Secure attachment]], [[Mindset]], [[Pet peeve vs deal breaker]], [[Hedonic adaptation]], [[Deactivating strategies]], [[Slow burn]], [[Decide, don't slide]], [[Attachment style]], [[Negativity bias]], [[Anxious-avoidant loop]]

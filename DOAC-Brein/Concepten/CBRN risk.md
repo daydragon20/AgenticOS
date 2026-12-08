@@ -13,4 +13,4 @@ afleveringen: 1
 - AI democratiseert gevaarlijke kennis: mensen zonder expertise kunnen met hulp van AI chemische, biologische, radiologische en nucleaire wapens in handbereik krijgen. — [[0538 - Creator of AI We Have 2 Years Before Everything Changes! These Jobs Won't]] `43:00`
 
 ## Verwant
-[[Sycophancy]], [[Precautionary principle]], [[AI alignment]], [[Robotics]], [[Job automation]], [[AI therapy]], [[Public opinion]], [[Mirror life]], [[Cognitive bias]], [[AI regulation]], [[LawZero]], [[Self-preservation]], [[Liability insurance]], [[Superintelligence]], [[Race dynamics]]
+[[Superintelligence]], [[Race dynamics]], [[Concentration of power]], [[AI regulation]], [[LawZero]], [[Mirror life]], [[Public opinion]], [[Emotional attachment to AI]], [[AI therapy]], [[Liability insurance]], [[Human connection]], [[Sycophancy]], [[Chain of thought]], [[AI alignment]], [[AI safety]]

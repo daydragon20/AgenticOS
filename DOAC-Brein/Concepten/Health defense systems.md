@@ -14,4 +14,4 @@ afleveringen: 1
 - Af en toe een burger of ultraverwerkt eten schaadt niet als je verdediging sterk is; het gaat om de gewoonte ten koste van gezonder eten, die je kansen kantelt. — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]] `16:39`
 
 ## Verwant
-[[Sodium]], [[Mediterranean diet]], [[Microplastics]], [[Angiogenesis]], [[Added sugar]], [[Akkermansia]], [[Green tea]], [[Anti-angiogenic foods]], [[Inflammation]], [[Nitric oxide]], [[Immune system]], [[Cancer stem cell]], [[Vascular dementia]], [[Brown fat]], [[Immunotherapy]]
+[[Brown fat]], [[Cancer stem cell]], [[Lycopene]], [[Visceral fat]], [[Coffee]], [[Cortisol]], [[Intermittent fasting]], [[Vascular dementia]], [[Added sugar]], [[Food as medicine]], [[Inflammation]], [[Mediterranean diet]], [[Immunotherapy]], [[Immune system]], [[Anti-angiogenic foods]]

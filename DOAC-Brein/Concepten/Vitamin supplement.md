@@ -19,4 +19,4 @@ afleveringen: 1
 - Het grootste gevaar van supplementen is dat mensen denken met een pil de voeding te kunnen overslaan; een placebo-effect kan meespelen. — [[0209 - Doctor Tim Spector The Shocking New Truth About Weight Loss, Calories & D]] `42:51`
 
 ## Verwant
-[[Calorie counting]], [[Food industry lobbying]], [[Gluten intolerance]], [[Gut-brain axis]], [[Epidemiology]], [[Probiotics]], [[Plant diversity]], [[Personalized nutrition]], [[Artificial sweetener]], [[ADHD]], [[Glucose spike]], [[Gut microbiome]], [[Intermittent fasting]], [[Exercise]], [[Polyphenols]]
+[[Time-restricted eating]], [[Epidemiology]], [[Glucose spike]], [[ADHD]], [[Plant diversity]], [[Food industry lobbying]], [[Blastocystis]], [[Exercise]], [[Calorie counting]], [[Coffee]], [[Fermented food]], [[Intermittent fasting]], [[Personalized nutrition]], [[Gut-brain axis]], [[Olive oil]]

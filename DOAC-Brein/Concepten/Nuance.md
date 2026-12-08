@@ -20,4 +20,4 @@ afleveringen: 4
 - Nuance en beide kanten horen is de enige manier om waarheid te vinden; de mensen die op een kandidaat stemmen zijn niet monolithisch en hebben allemaal eigen redenen. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `1:07:24`
 
 ## Verwant
-[[Relationships]], [[Social media]], [[Communication]], [[Honesty]], [[Meditation]], [[Branding]], [[Work-life balance]], [[Perspective]], [[Avoidance]], [[Emotional regulation]], [[Self-worth]], [[Identity]], [[Entrepreneurship]], [[Parenting]], [[Career]]
+[[Relationships]], [[Social media]], [[Communication]], [[Honesty]], [[Emotional regulation]], [[Branding]], [[Work-life balance]], [[Identity]], [[Entrepreneurship]], [[Meditation]], [[Avoidance]], [[Perspective]], [[Self-worth]], [[Regret]], [[Career]]

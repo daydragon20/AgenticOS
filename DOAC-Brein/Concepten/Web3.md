@@ -15,4 +15,4 @@ afleveringen: 2
 - Gebruikscases bestaan al: Web3-games met eigendom van assets (zwaard, Messi-kaart), DocuSign dat contracthashes op de blockchain zet, en grondstoffenhandelaren die volgens een bron van Pal sinds 2020 hun scheepsdocumenten en kredietbrieven op Ethereum zetten. ⚠️ — [[0401 - The Investing & Crypto Expert We Only Have 6 Years Until Everything Chang]] `1:18:09`
 
 ## Verwant
-[[Trust]], [[Inequality]], [[Parenting]], [[Skill acquisition]], [[Meditation]], [[Passion]], [[Motivation]], [[Rumination]], [[Fulfillment]], [[Self-awareness]], [[Diet]], [[Storytelling]], [[Growth mindset]], [[Communication in relationships]], [[Comparison]]
+[[Trust]], [[Inequality]], [[Affirmation]], [[Motivation]], [[Comparison]], [[Forgiveness]], [[Resilience]], [[Storytelling]], [[Relationship priority]], [[Growth mindset]], [[Value system]], [[Personal responsibility]], [[Insecurity]], [[Self-respect]], [[Hedonic adaptation]]

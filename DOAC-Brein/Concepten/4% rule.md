@@ -16,4 +16,4 @@ afleveringen: 1
 - **Is hij financieel onafhankelijk?**: Bereken je jaarlijkse uitgaven → Vermenigvuldig met 25 → Vergelijk met je belegd vermogen (4% van dat vermogen is wat je kunt opnemen) — [[0545 - Passive Income Expert Buying A House Makes You Poorer Than Renting! Crypt]] `56:31`
 
 ## Verwant
-[[Compound interest]], [[Investor psychology]], [[Financial independence]], [[Self-cleansing]], [[Interest rate]], [[Bond]], [[Divorce]], [[Volatility]], [[Index fund]], [[Asset allocation]], [[Cap-weighted index]], [[Financial advisor]], [[F you money]], [[Mortgage]], [[Tyranny of must-haves]]
+[[Cap-weighted index]], [[Tax-advantaged account]], [[Speculation]], [[Bitcoin]], [[Mortgage]], [[Debt]], [[Investor psychology]], [[Divorce]], [[Opportunity cost]], [[Self-cleansing]], [[Compound interest]], [[Interest rate]], [[Asset allocation]], [[Bond]], [[Happiness]]

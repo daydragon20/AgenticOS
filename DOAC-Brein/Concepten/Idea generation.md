@@ -15,4 +15,4 @@ afleveringen: 1
 - Zoek ideeën door eerst je eigen ergernissen op te schrijven en dan met open ogen frictie en irritaties in het leven van anderen te zien. Er zijn miljoenen kansen om iets prettiger, veiliger of leuker te maken; Amazon Prime kwam voort uit het verlagen van frictie. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `29:10`
 
 ## Verwant
-[[Gall's law]], [[Skill acquisition]], [[Habit]], [[Social signaling]], [[Exploration]], [[Branding]], [[Product strategy]], [[Budgeting]], [[Repeat customer]], [[Friction]], [[Competition]], [[Scenario planning]], [[Finance]], [[Behavioral psychology]], [[Storytelling]]
+[[Profit]], [[Customer lifetime value]], [[Storytelling]], [[Precommitment]], [[Hiring]], [[Deliberate practice]], [[Marketing]], [[Branding]], [[Exploration]], [[Frustration barrier]], [[Habit]], [[Human drives]], [[Creativity]], [[Budgeting]], [[Market validation]]

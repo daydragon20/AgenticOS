@@ -22,4 +22,4 @@ afleveringen: 1
 - Een tegenbeweging groeit: de ontvangst van deze gesprekken bij het publiek, mensen die reclameborden voor AI-companions bekladden met 'AI is not inevitable'. Harris ziet daarin hoop. — [[0532 - AI Expert We Have 2 Years Before Everything Changes! We Need To Start Pro]] `2:11:51`
 
 ## Verwant
-[[Sycophancy]], [[Artificial general intelligence]], [[AI psychosis]], [[Meaning]], [[AI alignment]], [[Narrow AI]], [[AI race]], [[AI companion]], [[Montreal Protocol]], [[Recursive self-improvement]], [[Whistleblower protection]], [[Attention economy]], [[Social media]], [[Universal basic income]], [[Job displacement]]
+[[Whistleblower protection]], [[Attention economy]], [[AI psychosis]], [[AI companions]], [[Cognitive dissonance]], [[Narrow AI]], [[Universal basic income]], [[Montreal Protocol]], [[Compute governance]], [[Artificial general intelligence]], [[Sycophancy]], [[Job displacement]], [[Humane technology]], [[Cognitive liberty]], [[Social media]]

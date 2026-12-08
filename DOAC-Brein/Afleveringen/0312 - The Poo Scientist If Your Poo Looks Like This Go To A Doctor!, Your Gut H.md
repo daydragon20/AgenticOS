@@ -13,7 +13,7 @@ concepten:
   - "[[Short-chain fatty acids]]"
   - "[[Fiber]]"
   - "[[Prebiotics]]"
-  - "[[Probiotics]]"
+  - "[[Probiotic]]"
   - "[[Postbiotics]]"
   - "[[Fermented food]]"
   - "[[Gut barrier]]"
@@ -61,7 +61,7 @@ Bulsiewicz stelt dat het darmmicrobioom (38 biljoen microben in de dikke darm) d
 - Uit de American/British Gut Project kwam het getal 30 verschillende planten per week, grotendeels een gevolg van de meettechniek; 29 is niet slecht, het is een spectrum. Fruit, groente, volkoren granen, zaden, noten en peulvruchten tellen allemaal. `21:45` — [[Plant diversity]]
 - Een randomised controlled trial van Stanford toonde dat 8 weken fermentatievoedsel toevoegen de microbioomdiversiteit verhoogde bij mensen die dat niet aten. `25:20` — [[Fermented food]], [[Gut microbiome]]
 - Een appel bevat ~100 miljoen microben; microben zijn ook verantwoordelijk voor het bederf. Fermentatie is het controleren van dat proces: microben transformeren voedsel en beschermen het tegen bederf. `25:51` — [[Fermented food]]
-- Prebiotica voeden de microben, probiotica zijn de levende microben, postbiotica zijn de stoffen die zij maken. Een stof telt alleen als pre- of probioticum als er klinisch bewezen voordeel voor de mens is (suiker is geen prebioticum). `29:00` — [[Prebiotics]], [[Probiotics]], [[Postbiotics]]
+- Prebiotica voeden de microben, probiotica zijn de levende microben, postbiotica zijn de stoffen die zij maken. Een stof telt alleen als pre- of probioticum als er klinisch bewezen voordeel voor de mens is (suiker is geen prebioticum). `29:00` — [[Prebiotics]], [[Probiotic]], [[Postbiotics]]
 - Korte-keten vetzuren (butyraat, acetaat, propionaat) uit vezels bouwen de darmbarrière, beïnvloeden direct immuunsysteem en metabolisme, passeren de bloed-hersenbarrière en verklaren waarom vezel gezond is. Postbiotica-supplementen zijn niet hetzelfde als een vezelrijk dieet. `30:33` — [[Short-chain fatty acids]], [[Fiber]], [[Postbiotics]]
 - Korte-keten vetzuren verhogen insulinegevoeligheid, verminderen vetopslag en verhogen vetverbranding; het microbioom speelt een essentiële rol in bloedsuiker- en bloedvetrespons (Zoe Predict-onderzoek). `33:38` — [[Short-chain fatty acids]], [[Gut microbiome]]
 - Ontlasting bestaat voor ~60% uit microben. Wat je poept is dus een venster op je microbioom, vergelijkbaar met polsslag voor een cardioloog. `35:11` — [[Gut transit time]], [[Bristol stool chart]]
@@ -255,7 +255,7 @@ Bulsiewicz stelt dat het darmmicrobioom (38 biljoen microben in de dikke darm) d
 - Fiber Fueled: The Plant-Based Gut Health Plan to Lose Weight, Restore Health and Optimise Your Microbiome - Will Bulsiewicz
 
 ## Concepten
-[[Gut microbiome]], [[Short-chain fatty acids]], [[Fiber]], [[Prebiotics]], [[Probiotics]], [[Postbiotics]], [[Fermented food]], [[Gut barrier]], [[Chronic inflammation]], [[Plant diversity]], [[Gut transit time]], [[Bristol stool chart]], [[Calorie balance]], [[GLP-1]], [[Ultra-processed food]], [[Semaglutide]], [[Fecal microbiota transplant]], [[Gut-brain axis]], [[Serotonin]], [[Legumes]], [[Alcohol]], [[Lipopolysaccharide]], [[Childhood trauma]], [[Estrobolome]], [[Colorectal cancer]], [[Social connection]], [[F-goals]]
+[[Gut microbiome]], [[Short-chain fatty acids]], [[Fiber]], [[Prebiotics]], [[Probiotic]], [[Postbiotics]], [[Fermented food]], [[Gut barrier]], [[Chronic inflammation]], [[Plant diversity]], [[Gut transit time]], [[Bristol stool chart]], [[Calorie balance]], [[GLP-1]], [[Ultra-processed food]], [[Semaglutide]], [[Fecal microbiota transplant]], [[Gut-brain axis]], [[Serotonin]], [[Legumes]], [[Alcohol]], [[Lipopolysaccharide]], [[Childhood trauma]], [[Estrobolome]], [[Colorectal cancer]], [[Social connection]], [[F-goals]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Gezond eten zonder suiker en junk]] *(22 afl.)*

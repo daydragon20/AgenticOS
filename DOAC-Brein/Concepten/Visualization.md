@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 11
+afleveringen: 13
 ---
 # Visualization
 
-*Komt voor in 11 aflevering(en).*
+*Komt voor in 13 aflevering(en).*
 
 ## Hoe gasten het zien
 - Een race of doel levendig met alle zintuigen voor je zien, inclusief tegenslagen en herstel, zodat je voorbereid bent en gelooft dat het kan. — [[0066 - I Won 11 World Titles Because They Said I Couldn't - Anna Hemmings MBE]]
@@ -15,6 +15,7 @@ afleveringen: 11
 - Wat je voelt komt door de beelden die je in je hoofd maakt en de woorden die je tegen jezelf zegt. — [[0154 - World Leading Therapist 3 Simple Steps To Remove Your Negative Thoughts M]]
 - Jezelf op het podium zien en echt geloven in je doel, praktisch opgevat als stuurmiddel, niet bovennatuurlijk. — [[0186 - Christian Horner The Truth Behind Red Bull Racing's Success!]]
 - Je moet winnen kunnen voor je zien; hij bezocht huizen die hij zich nog niet kon veroorloven en zag zijn dromen vooraf. — [[0192 - Dame Dash The Man That DISCOVERED & Built Jay-z & Kanye West!]]
+- Doelen zichtbaar in de eigen omgeving plaatsen zodat je ze onbewust achterna gaat. — [[0199 - Charlie Sloth From Homeless, To Fire In The Booth, To An £800 Million Bus]]
 - Doelen voorstellen helpt, maar het is nuttiger de brein- en lichaamstoestand te leren die bij het werk past. — [[0380 - Andrew Huberman You Must Control Your Dopamine! The Shocking Truth About]]
 - Mentaal 'drillen': de walk-out 10.000 keer in je hoofd doen, plus opschrijven wat je wilt en dat herlezen. — [[0488 - Tom Aspinall The UFC Doesn't Want You To Know This! Jon Jones Wasn't Livi]]
 - Helder visualiseren wat er bij een val gebeurt laat je weten wanneer je veilig bent en wanneer niet. — [[0556 - Greatest Climber Alive The Climb That Should Never Have Been Attempted]]
@@ -30,6 +31,9 @@ afleveringen: 11
 - **Verander het beeld in je hoofd van iets dat je wilt vermijden.** — Hoe je je voelt over eten komt uit de beelden in je hoofd. — [[0154 - World Leading Therapist 3 Simple Steps To Remove Your Negative Thoughts M]] `1:03:37`
 - **Visualiseer je winst en laat niemand je droom blokkeren.** — Wat je in je geest ziet kun je laten gebeuren; wie niet kan visualiseren wint niet. — [[0192 - Dame Dash The Man That DISCOVERED & Built Jay-z & Kanye West!]] `31:03`
 - **Droom groot en egoïstisch.** — Dromen kosten niets en je kunt anderen alleen helpen als je zelf 100% bent. — [[0192 - Dame Dash The Man That DISCOVERED & Built Jay-z & Kanye West!]] `40:55`
+- **Stel een richting (sat nav) in én zet door (gaspedaal).** — De host introduceerde de analogie en Sloth herkende dat hij beide deed. — [[0199 - Charlie Sloth From Homeless, To Fire In The Booth, To An £800 Million Bus]] `18:12`
+- **Hang je doelen zichtbaar in je omgeving.** — Hij bereikte zijn doelen zo onbewust, omdat je omgeving je gedrag vormt. — [[0199 - Charlie Sloth From Homeless, To Fire In The Booth, To An £800 Million Bus]] `16:40`
+- **Visualiseer succes voor je een kans krijgt: zie jezelf scoren.** — Wie in zijn hoofd 'ik ga dit doen' heeft, heeft meer kans. — [[0274 - Ivan Toney I’m Finally Ready To Speak! The Truth About His Football Ban A]] `1:18:24`
 - **Schrijf op wat je wilt bereiken en lees het regelmatig.** — Het is geen woo-woo; het zet je mindset vast en tegengaat dat je in negatieve verhalen en complotdenken schiet. — [[0488 - Tom Aspinall The UFC Doesn't Want You To Know This! Jon Jones Wasn't Livi]] `37:20`
 - **Doe mentale 'drills': beleef belangrijke momenten vele malen in gedachten.** — Als het zover is voelt het normaal en kost het minder angst. — [[0488 - Tom Aspinall The UFC Doesn't Want You To Know This! Jon Jones Wasn't Livi]] `35:18`
 - **Visualiseer de gevolgen van een mogelijke fout helder en realistisch.** — Zo weet je wanneer je veilig bent en wanneer niet, en mitigeer je beter. — [[0556 - Greatest Climber Alive The Climb That Should Never Have Been Attempted]] `1:26:04`
@@ -53,6 +57,8 @@ afleveringen: 11
 - Wie niet kan zien dat hij wint, wint niet. Hij stelt dat 99% van de mensen is geprogrammeerd om niet te winnen en dat angst vaak is aangeleerd, juist voor succes en onafhankelijkheid. ⚠️ — [[0192 - Dame Dash The Man That DISCOVERED & Built Jay-z & Kanye West!]] `31:03`
 - Dromen leren is het eerste wat hij zijn zoon vraagt; dromen moeten groot en egoïstisch zijn omdat je anderen niet kunt helpen als je zelf niet 100% bent. — [[0192 - Dame Dash The Man That DISCOVERED & Built Jay-z & Kanye West!]] `39:54`
 - Hij voelt zich op dit moment achter op zijn schema; hij wil mode terug, 100 acres met studio, schoolgebouwen en een Web3-cultuur die creatiever is. — [[0192 - Dame Dash The Man That DISCOVERED & Built Jay-z & Kanye West!]] `1:28:11`
+- Zijn zelfvertrouwen was het enige dat hem onderscheidde van oude vrienden. Doelbeelden in zijn studio hielpen hem ze onbewust te bereiken, omdat zijn omgeving net zo bepalend werd als eerder zijn buurt. — [[0199 - Charlie Sloth From Homeless, To Fire In The Booth, To An £800 Million Bus]] `16:10`
+- Hij visualiseert vooraf dat de eerstvolgende kans een goal wordt; hij gelooft dat dit helpt. — [[0274 - Ivan Toney I’m Finally Ready To Speak! The Truth About His Football Ban A]] `1:17:52`
 - Doelen visualiseren helpt, maar je kent het eindpunt vaak niet; belangrijker is leren welke brein- en lichaamstoestand bij het werk past. Huberman sluit zijn ogen drie minuten en volgt zijn ademhaling voor hij gaat schrijven. — [[0380 - Andrew Huberman You Must Control Your Dopamine! The Shocking Truth About]] `1:03:16`
 - Doelen aan mensen vertellen werkt als je er verantwoordelijkheid of angst door voelt, maar kan gevaarlijk zijn omdat sociale goedkeuring al een beloning geeft zodat je het niet meer doet. Of tegenstand motiveert is onduidelijk; je hebt waarschijnlijk zowel angst of competitie als plezier in het vak nodig. ⚠️ — [[0380 - Andrew Huberman You Must Control Your Dopamine! The Shocking Truth About]] `1:03:46`
 - Helder visualiseren van de gevolgen van een val is ook hoe je weet dat je veilig bent: de meeste mensen zien automatisch het ergste scenario, terwijl een val met touw vaak prima afloopt. — [[0556 - Greatest Climber Alive The Climb That Should Never Have Been Attempted]] `1:26:04`
@@ -67,4 +73,4 @@ afleveringen: 11
 - **Een enorm doel voorbereiden zoals Taipei 101**: Verken eerst of het mogelijk is voordat je je committeert → Klim of oefen elk onderdeel apart met zekering → Maak notities per onderdeel en overgang (bijvoorbeeld welke verdieping, welke hoek) → Schat je uithoudingsvermogen via eerdere uitputtende ervaringen (24 uur-klims, 54 uur in Patagonië) → Voer uit pas als de stukken je vertrouwd zijn en de geplande tijd (circa 1,5-2 uur) ruim binnen je reserve ligt — [[0556 - Greatest Climber Alive The Climb That Should Never Have Been Attempted]] `38:47`
 
 ## Verwant
-[[Resilience]], [[Purpose]], [[Sleep]], [[Fear]], [[Leadership]], [[Social media]], [[Addiction]], [[Motivation]], [[Neuroplasticity]], [[Therapy]], [[Self-esteem]], [[Emotional regulation]], [[Anxiety]], [[Stress]], [[Parenting]]
+[[Resilience]], [[Fear]], [[Growth mindset]], [[Leadership]], [[Purpose]], [[Sleep]], [[Motivation]], [[Parenting]], [[Work-life balance]], [[Social media]], [[Addiction]], [[Neuroplasticity]], [[Self-esteem]], [[Therapy]], [[Emotional regulation]]

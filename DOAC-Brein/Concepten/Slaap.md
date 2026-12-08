@@ -31,4 +31,4 @@ afleveringen: 4
 - **Eten voor betere slaap en glucose**: Eet binnen een venster (Patrick meestal 10 uur). → Stop minstens 3 uur voor bedtijd. → Houd 14-16 uur vasten aan; krachttraining en 1,2-1,6 g eiwit per kg. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `2:03:22`
 
 ## Verwant
-[[Healthspan]], [[Insulin resistance]], [[Muscle mass]], [[Cardiorespiratory fitness]], [[Trauma]], [[Lifespan]], [[Intermittent fasting]], [[Alcohol]], [[Loneliness]], [[Neuroplasticity]], [[Compound interest]], [[Zone 2 training]], [[Beweging & sport]], [[Rucking]], [[Atherosclerosis]]
+[[Healthspan]], [[Cardiorespiratory fitness]], [[Intermittent fasting]], [[Alcohol]], [[Lifespan]], [[Trauma]], [[Insulin resistance]], [[Muscle mass]], [[Loneliness]], [[Neuroplasticity]], [[Medicine 3.0]], [[Voeding]], [[VO2 max]], [[Lipoprotein(a)]], [[ApoB]]

@@ -49,4 +49,4 @@ afleveringen: 8
 - Het leven als agent laat schuld, pijn, een zelfmoordpoging en onvermogen tot liefde achter; Alya wil nu mensen leren manipulatie te zien en droomt van een eiland met een weeshuis zonder internet. — [[0633 - How Did Jensen Huang Fall For A Chinese Spy]] `1:57:49`
 
 ## Verwant
-[[Trust]], [[Parenting]], [[Career]], [[Confidence]], [[Emotional regulation]], [[Active listening]], [[Happiness]], [[Entrepreneurship]], [[Leadership]], [[Gaslighting]], [[Narcissism]], [[Motivation]], [[Communication]], [[Body language]], [[Accountability]]
+[[Trust]], [[Parenting]], [[Career]], [[Active listening]], [[Emotional regulation]], [[Confidence]], [[Entrepreneurship]], [[Happiness]], [[Gaslighting]], [[Narcissism]], [[Leadership]], [[Motivation]], [[Body language]], [[Communication]], [[Reputation]]

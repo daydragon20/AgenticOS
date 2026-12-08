@@ -13,4 +13,4 @@ afleveringen: 1
 - Vegetariërs en veganisten krijgen geen creatine uit eten en reageren daardoor het sterkst op een supplement. — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `06:41`
 
 ## Verwant
-[[Menopause]], [[Creatine]], [[Microdosing]], [[Bone density]], [[Inflammation]], [[Loading phase]], [[Concussion]], [[Lean mass]], [[ATP]], [[Aging]], [[Resistance training]], [[Creatinine]], [[Alzheimer's disease]], [[Protein]], [[Brain bioenergetics]]
+[[Microdosing]], [[Creatine monohydrate]], [[Cardiovascular exercise]], [[Third-party testing]], [[Concussion]], [[Kidney function]], [[Protein]], [[Bone density]], [[Creatine]], [[Alzheimer's disease]], [[Aging]], [[Inflammation]], [[Resistance training]], [[Rehabilitation]], [[Sleep deprivation]]

@@ -18,4 +18,4 @@ afleveringen: 2
 - Toegang zelf is een van de grootste risicofactoren voor verslaving; verslavende middelen en gedrag laten in een keer veel dopamine vrijkomen, waardoor de ervaring heel salient en memorabel wordt. — [[0543 - Dopamine Expert Short Form Videos Are Frying Your Brain! This Is A Dopami]] `05:08`
 
 ## Verwant
-[[Stress]], [[Relapse]], [[Neuroadaptation]], [[Withdrawal]], [[Drug of choice]], [[Trauma]], [[Neuroplasticity]], [[Dopamine]], [[Tolerance]], [[Exercise]], [[Addiction]], [[Self-binding]], [[Homeostasis]], [[Dopamine fasting]], [[Pornography addiction]]
+[[Homeostasis]], [[Self-binding]], [[Dopamine]], [[Exercise]], [[Neuroadaptation]], [[Neuroplasticity]], [[Tolerance]], [[Drug of choice]], [[Trauma]], [[Withdrawal]], [[Stress]], [[Addiction]], [[Relapse]], [[Sugar addiction]], [[Personal responsibility]]

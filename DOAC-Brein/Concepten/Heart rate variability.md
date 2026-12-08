@@ -86,4 +86,4 @@ afleveringen: 15
 - **Vagusnerfstimulatie voor HRV**: Gebruik een voorgeschreven halsapparaat (gammaCore) of oor-stimulatie (tragus) → Stimuleer 2 tot 5 minuten, twee keer per dag → Doe dit 2 tot 4 weken en volg je HRV — [[0528 - Tim Ferriss 4 Science-Backed Tools That Rewired Decades of Childhood Trau]] `48:42`
 
 ## Verwant
-[[Sleep]], [[Longevity]], [[Alcohol]], [[Intermittent fasting]], [[Stress]], [[Exercise]], [[Cortisol]], [[Caffeine]], [[Meditation]], [[Dopamine]], [[Gratitude]], [[Depression]], [[Loneliness]], [[Vitamin D]], [[Happiness]]
+[[Sleep]], [[Longevity]], [[Alcohol]], [[Intermittent fasting]], [[Exercise]], [[Stress]], [[Cortisol]], [[Caffeine]], [[Dopamine]], [[Meditation]], [[Gratitude]], [[Depression]], [[Loneliness]], [[Vitamin D]], [[Happiness]]

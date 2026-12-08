@@ -13,4 +13,4 @@ afleveringen: 1
 - Paracetamol (Tylenol) veroorzaakt veel ziekenhuisopnames door leverfalen maar leidt niet tot ophef, terwijl anticonceptie emotioneel geladen is; elk medicijn heeft bijwerkingen. — [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]] `1:16:36`
 
 ## Verwant
-[[Mental health stigma]], [[Parenting]], [[Behavioral activation]], [[Anaphylaxis]], [[Calorie balance]], [[Loneliness]], [[Nicotine]], [[Cognitive behavioral therapy]], [[Misinformation]], [[Lifestyle medicine]], [[Animal studies]], [[Probiotics]], [[Trust in science]], [[Gender bias]], [[Burden of proof]]
+[[Resilience]], [[Gray zone]], [[Homeostasis]], [[Evolutionary mismatch]], [[Advance care planning]], [[Marketing claims]], [[Risk tolerance]], [[Relationships]], [[Supplements]], [[Nicotine]], [[Anaphylaxis]], [[Loneliness]], [[Exercise]], [[Fiber]], [[Genetic testing]]

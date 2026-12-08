@@ -42,4 +42,4 @@ afleveringen: 5
 - **Tennisbal-hersentraining**: Gooi overhand tegen de muur en vang met dezelfde hand. → Gooi met rechts, vang met links, wissel. → Dek één oog af met een pleister. → Wissel van hand. → Sta op één been. — [[0552 - Cognitive Decline Expert The Disease That Starts in Your 30s but Kills Yo]] `01:30:30`
 
 ## Verwant
-[[Sleep]], [[Alzheimer's disease]], [[Sedentary behavior]], [[Dementia]], [[Hippocampus]], [[Social connection]], [[Exercise snacks]], [[Myokines]], [[Alcohol]], [[BDNF]], [[Tau protein]], [[Blood-brain barrier]], [[Glymphatic system]], [[Omega-3]], [[Menopause]]
+[[Sleep]], [[Sedentary behavior]], [[Alzheimer's disease]], [[Dementia]], [[Myokines]], [[BDNF]], [[Social connection]], [[Exercise snacks]], [[Hippocampus]], [[Alcohol]], [[Tau protein]], [[Glymphatic system]], [[Blood-brain barrier]], [[VO2 max]], [[Vitamin D]]

@@ -23,4 +23,4 @@ afleveringen: 1
 - **Dutje**: Maximaal ongeveer 20 minuten → Niet na ongeveer 14.00-15.00 uur → Niet doen bij slapeloosheid 's nachts — [[0228 - Matthew Walker The World’s No.1 Sleep Expert (The 6 Sleep Hacks You NEED!]] `53:17`
 
 ## Verwant
-[[Parenting]], [[REM sleep]], [[Meditation]], [[Melatonin]], [[Sleep debt]], [[Cognitive behavioral therapy for insomnia]], [[Insulin resistance]], [[Sleep hygiene]], [[Chronotype]], [[Blue light]], [[Sleep divorce]], [[Productivity]], [[Dreaming]], [[Adenosine]], [[Appetite hormones]]
+[[Sleep hygiene]], [[Sleep debt]], [[Longevity]], [[Deep sleep]], [[Sleep divorce]], [[Chronotype]], [[Productivity]], [[Creativity]], [[Melatonin]], [[Sleep inertia]], [[Meditation]], [[Appetite hormones]], [[Obesity]], [[Alzheimer's disease]], [[Anxiety]]

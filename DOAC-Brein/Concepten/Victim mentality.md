@@ -37,4 +37,4 @@ afleveringen: 6
 - **Ondernemers beoordelen na tegenslag**: Wacht 3-4 maanden na de deal → Kijk hoe de ondernemer reageert op tegenslag → Zegt hij 'hij beloofde het me': foto op de kop, geen tijd meer investeren → Zegt hij 'ik heb een fout gemaakt, wat nu': blijf helpen — [[0204 - Barbara Corcoran Turning $1,000 to $1 Billion!]] `1:01:05`
 
 ## Verwant
-[[Resilience]], [[Leadership]], [[Work-life balance]], [[Trauma]], [[Communication]], [[Parenting]], [[Product-market fit]], [[Networking]], [[Courage]], [[Purpose]], [[Comfort zone]], [[Authenticity]], [[Negativity]], [[Happiness]], [[Addiction]]
+[[Resilience]], [[Work-life balance]], [[Trauma]], [[Communication]], [[Leadership]], [[Product-market fit]], [[Networking]], [[Parenting]], [[Negativity]], [[Courage]], [[Comfort zone]], [[Happiness]], [[Purpose]], [[Authenticity]], [[Addiction]]

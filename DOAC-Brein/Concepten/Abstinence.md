@@ -21,4 +21,4 @@ afleveringen: 1
 - **Dopamine-dal herstellen**: Erken dat je in een dal zit → Vermijd extra prikkels (stimulantia, porno, suiker, scrollen) → Wacht en zoek beloning in kleine dingen (vakantie, hond) → Houd 30 tot 60 dagen onthouding voor verslavend gedrag → Keer dan terug naar je basislijn voor je weer voluit gaat — [[0380 - Andrew Huberman You Must Control Your Dopamine! The Shocking Truth About]] `1:17:49`
 
 ## Verwant
-[[Fear setting]], [[Meditation]], [[Stress]], [[Motivation]], [[Prolactin]], [[Non-linear career]], [[Compassionate observer]], [[Loneliness]], [[Competition]], [[Yoga nidra]], [[Allostasis]], [[Burnout]], [[Diet]], [[Hydration]], [[Pornography addiction]]
+[[Motivation]], [[Emotional regulation]], [[Allostasis]], [[Resilience]], [[Visualization]], [[Heat]], [[Cold exposure]], [[Catecholamine]], [[Relationships]], [[Productivity]], [[Dopamine]], [[Loneliness]], [[Creativity]], [[Exercise]], [[Compassionate observer]]

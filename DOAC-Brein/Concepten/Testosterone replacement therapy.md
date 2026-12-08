@@ -41,4 +41,4 @@ afleveringen: 5
 - **Testosterontherapie met vruchtbaarheidsbewaking**: Vraag naar kinderwens → Bij kinderwens: eerst medicijnen die eigen testosteron stimuleren (off-label) → Zonder kinderwens: gel of pleister (dagelijks), injectie (elke 1-3 weken), pellets (3-6 maanden), lange-werking injectie (~10 weken) of orale vorm → Monitor hematocriet, haar, huid, borst → Stop als er geen merkbaar voordeel is — [[0349 - The Fertility Expert Delaying Having Kids Is Impacting Your Future Childr]] `52:20`
 
 ## Verwant
-[[Sleep]], [[Testosterone]], [[Erectile dysfunction]], [[Exercise]], [[Stress]], [[Microplastics]], [[Alcohol]], [[Obesity]], [[Pelvic floor]], [[Menopause]], [[Loneliness]], [[Endocrine disruptors]], [[Mediterranean diet]], [[Performance anxiety]], [[Dopamine]]
+[[Sleep]], [[Exercise]], [[Erectile dysfunction]], [[Endocrine disruptor]], [[Testosterone]], [[Stress]], [[Obesity]], [[Pelvic floor]], [[Microplastics]], [[Alcohol]], [[Loneliness]], [[Menopause]], [[Pornography]], [[Dopamine]], [[Mediterranean diet]]

@@ -33,4 +33,4 @@ afleveringen: 5
 - **Rode-lichttherapie tegen bijziendheid (onderzoeksopzet bij kinderen)**: Bureauapparaat in kliniek of thuis → 2 keer per dag, 's ochtends en 's avonds → Ca. 3 minuten per keer inkijken → Alleen onder medisch toezicht; zorg om te hoge lichtdichtheid — [[0390 - The No.1 Eye Doctor They’re Lying To You About Blue Light! The Truth Abou]] `58:06`
 
 ## Verwant
-[[Intermittent fasting]], [[Alcohol]], [[Exercise]], [[Melatonin]], [[Creatine]], [[Inflammation]], [[Vitamin D]], [[Aging]], [[Protein]], [[Recovery]], [[Hormesis]], [[Ketogenic diet]], [[Sleep]], [[Blood glucose]], [[Circadian rhythm]]
+[[Intermittent fasting]], [[Alcohol]], [[Exercise]], [[Recovery]], [[Blood glucose]], [[Vitamin D]], [[Melatonin]], [[Protein]], [[Creatine]], [[Hormesis]], [[Aging]], [[Inflammation]], [[Sleep]], [[Circadian rhythm]], [[Ketogenic diet]]

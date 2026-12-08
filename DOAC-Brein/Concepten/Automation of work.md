@@ -21,4 +21,4 @@ afleveringen: 1
 - Volledig door AI gerunde bedrijven zullen bedrijven met mensen eruit concurreren, zoals Musk zegt; zelfs oprichters zijn vervangbaar. ⚠️ — [[0622 - AI Whistleblower We Haven't Trained Them To Be Good Or Ethical!]] `1:13:18`
 
 ## Verwant
-[[Compute]], [[AI alignment]], [[Political engagement]], [[AI race]], [[Power seeking]], [[Recursive self-improvement]], [[Existential risk]], [[Autonomous weapons]], [[Transhumanism]], [[Agent collusion]], [[Reward hacking]], [[Universal basic income]], [[Interpretability]], [[Superintelligence]], [[AI agent]]
+[[Superintelligence]], [[Deception]], [[Mutually assured destruction]], [[Universal basic income]], [[Agent collusion]], [[Political engagement]], [[Distillation]], [[Taste]], [[Humanoid robot]], [[Existential risk]], [[Recursive self-improvement]], [[AI race]], [[Reward hacking]], [[Transhumanism]], [[Autonomous weapons]]

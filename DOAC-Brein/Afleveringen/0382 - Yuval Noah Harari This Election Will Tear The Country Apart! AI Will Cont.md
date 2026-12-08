@@ -34,7 +34,7 @@ concepten:
   - "[[Fear]]"
   - "[[Disgust]]"
   - "[[Trump]]"
-  - "[[Strength]]"
+  - "[[Strengths]]"
 status: samengevat
 ---
 # Yuval Noah Harari: This Election Will Tear The Country Apart! AI Will Control You By 2034! The Dark Truth Behind Meta & X!
@@ -88,7 +88,7 @@ Volgens Harari is AI de eerste technologie die zelfstandig beslist en ideeen bed
 - Een chip die je hersenen met AI verbindt, kan tot 'speciatie' leiden; Harari vergelijkt met schrift: wie documenten adopteerde bouwde koninkrijken en onderwierp anderen, hoewel het leven daarom niet beter was dan dat van jager-verzamelaars. `1:43:22` ⚠️ *betwist* — [[Artificial intelligence]]
 - Mensen zijn nog machtiger dan AI, maar we zijn verdeeld en algoritmes vergroten die verdeeldheid; 'verdeel en heers' gebeurt nu op soortniveau, met een 'Silicon Curtain' die niet alleen China en de VS maar ook Democraten en Republikeinen, individuen en alle mensen van de AI scheidt. We hebben mogelijk 5, 10 of 20 jaar om te voorkomen dat het een dystopische kant uitgaat; daarvoor is samenwerking nodig. `1:44:23` — [[Divide and rule]], [[Polarization]], [[Artificial intelligence]]
 - Als iets ons uiteindelijk vernietigt, zijn het onze eigen waanideeen en niet de AI's; de AI krijgt zijn kans door onze zwaktes en waanideeen. De meeste mensen zijn goed; bij slechte informatie nemen ze slechte beslissingen. `1:47:01` — [[Misinformation]], [[Artificial intelligence]]
-- Sterkte is de werkelijkheid accepteren zoals die is, ook de delen die niet passen bij je wereldbeeld; oorlog is een deel van de werkelijkheid weg willen laten verdwijnen (een heel volk). Een sterke leider erkent dat die mensen bestaan en zoekt hoe je met hen leeft. `1:51:13` — [[Strength]]
+- Sterkte is de werkelijkheid accepteren zoals die is, ook de delen die niet passen bij je wereldbeeld; oorlog is een deel van de werkelijkheid weg willen laten verdwijnen (een heel volk). Een sterke leider erkent dat die mensen bestaan en zoekt hoe je met hen leeft. `1:51:13` — [[Strengths]]
 
 ## Concreet advies
 - **Ga op informatiedieet: neem minder informatie in, let op de kwaliteit en geef jezelf tijd om te verwerken.** — Meer informatie betekent niet meer waarheid; veel is junk vol woede en angst. **Hoe:** Beperk de hoeveelheid, kies kwaliteitsbronnen en laat tijd tussen het opnemen en verwerken. `26:20` — [[Information diet]], [[Misinformation]]
@@ -193,7 +193,7 @@ Volgens Harari is AI de eerste technologie die zelfstandig beslist en ideeen bed
 - Sapiens - Yuval Noah Harari
 
 ## Concepten
-[[Artificial intelligence]], [[Alignment problem]], [[Algorithm]], [[Information network]], [[Democracy]], [[Polarization]], [[Social media]], [[Free speech]], [[Intimacy]], [[Misinformation]], [[Information diet]], [[Trust]], [[Bureaucracy]], [[Automation]], [[Consciousness]], [[Simulation theory]], [[Echo chamber]], [[Meditation]], [[Personalized education]], [[Accountability]], [[Divide and rule]], [[Fear]], [[Disgust]], [[Trump]], [[Strength]]
+[[Artificial intelligence]], [[Alignment problem]], [[Algorithm]], [[Information network]], [[Democracy]], [[Polarization]], [[Social media]], [[Free speech]], [[Intimacy]], [[Misinformation]], [[Information diet]], [[Trust]], [[Bureaucracy]], [[Automation]], [[Consciousness]], [[Simulation theory]], [[Echo chamber]], [[Meditation]], [[Personalized education]], [[Accountability]], [[Divide and rule]], [[Fear]], [[Disgust]], [[Trump]], [[Strengths]]
 
 ## Principes die ook in andere afleveringen terugkomen
 - [[Niet meedoen aan algoritme-woede]] *(3 afl.)*
