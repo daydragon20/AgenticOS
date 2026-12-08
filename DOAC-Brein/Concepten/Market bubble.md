@@ -16,4 +16,4 @@ afleveringen: 1
 - Er komen winnaars uit een bubbel: Amazon en Dell werden gemold na 2000 maar wie vasthield won. Wie de winnaar van AI wordt weet Cuban niet. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]] `32:18`
 
 ## Verwant
-[[Intellectual property]], [[AI agents]], [[Critical thinking]], [[Autonomy]], [[Mortality]], [[Interest rate]], [[Latency]], [[Preparation]], [[Deliberate practice]], [[Hiring]], [[People skills]], [[Leadership style]], [[Meme stock]], [[Cybersecurity]], [[Wealth]]
+[[Focus]], [[Fame]], [[Innovation]], [[Intelligence]], [[Sales]], [[Artificial intelligence]], [[Meme stock]], [[Insecurity]], [[Preparation]], [[Fundraising]], [[Motivation]], [[Self-awareness]], [[Parenting]], [[Cognitive dissonance]], [[AI agents]]

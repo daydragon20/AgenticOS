@@ -20,4 +20,4 @@ afleveringen: 1
 - **Surge**: Stel een extreem korte deadline (bijv. stapel de raket vrijdag) → Haal tijdelijk extra mensen binnen → Werk dag en nacht door → Evalueer en laat team herstellen — [[0303 - The Man Who Followed Elon Musk Everywhere Elon's Dad Abused Him, His Tran]] `1:12:55`
 
 ## Verwant
-[[Psychological safety]], [[Culture]], [[Accountability]], [[Relationship patterns]], [[Intermittent fasting]], [[Hiring]], [[Leadership]], [[Mental health]], [[Deadline]], [[Leadership team]], [[Bipolar disorder]], [[Empathy]], [[Mission]], [[Career]], [[Cost reduction]]
+[[Mission]], [[Culture]], [[Know thyself]], [[Mental health]], [[Delegation]], [[Loneliness]], [[Surge]], [[Cannibalization]], [[Iteration]], [[Disruption]], [[Parenting]], [[Storytelling]], [[Bipolar disorder]], [[Cost reduction]], [[Career]]

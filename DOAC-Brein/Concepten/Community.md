@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 20
+afleveringen: 25
 ---
 # Community
 
-*Komt voor in 20 aflevering(en).*
+*Komt voor in 25 aflevering(en).*
 
 ## Hoe gasten het zien
 - Ze noemt haar volgers 'familia'; een community bouwen waarin elke stem gehoord wordt via een steunteam. — [[0058 - How She Built Her Confidence, and Then an Empire with Krissy Cela]]
@@ -22,6 +22,10 @@ afleveringen: 20
 - Haar online community van rond een miljoen vrouwen is voor haar de kern; ze beantwoordt zelf Instagram. — [[0280 - Trinny Woodall How She Went From Drug Addict To Building A $300m Business]]
 - Buurtbewoners in Brooklyn disciplineerden elkaars kinderen; die sociale controle hield hem op het rechte pad. — [[0302 - Busta Rhymes His Death Stopped My Career! Busta Rhymes Finally Opens Up A]]
 - Samen eten, bidden en vasten verlaagt stress en cortisol en maakt gezonder. — [[0318 - The Fasting Doctor “Fasting Cures Obesity!”, This Controversial New Drug]]
+- Een cult rond een merk via run clubs en Owners Club-gevoel, naast producten die verwachtingen overtreffen. — [[0336 - George Heaton (Represent Founder) From My Garden Shed To $100m Business E]]
+- Sociale netwerken bepalen gezondheid en gedrag; gezondheid is 'besmettelijk' via vrienden. — [[0341 - The Longevity Expert The Truth About Ozempic, The Magic Weight Loss Drug]]
+- Carr stelt dat blue zone-mensen oud worden door samen eten, gesprek en samenhorigheid, niet door olijfolie. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]]
+- Gemeenschap geeft saamhorigheid maar is niet genoeg; de vriend is de laatste stap voor echte verbondenheid. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]]
 
 ## Advies
 - **Luister en erken mensen die je persoonlijke berichten sturen, maar probeer geen mentale problemen op te lossen.** — Verkeerd advies kan schade doen; luisteren geeft het gevoel erbij te horen. — [[0058 - How She Built Her Confidence, and Then an Empire with Krissy Cela]] `45:12`
@@ -42,6 +46,10 @@ afleveringen: 20
 - **Deel equity met mensen die bijdragen aan je bedrijf.** — Het bouwt energie op en velen deelden mee in de uitkomst. — [[0242 - How I Built A $400 Million Company With Joe Rogan! (Incredible Story) Aub]] `35:30`
 - **Probeer een psychedelisch pad zonder middelen, zoals ademwerk, sweatlodge of isolatietank.** — Ze geven toegang tot het innerlijke universum en bouwen vriendschappen. — [[0242 - How I Built A $400 Million Company With Joe Rogan! (Incredible Story) Aub]] `20:55`
 - **Zoek gemeenschap en verlaag stress.** — Het verlaagt cortisol en ondersteunt gezondheid. — [[0318 - The Fasting Doctor “Fasting Cures Obesity!”, This Controversial New Drug]] `01:16:39`
+- **Overtref verwachtingen van klanten en beperk je distributie.** — Zo ontstaat de cult en voorkom je dat het merk te mainstream wordt. — [[0336 - George Heaton (Represent Founder) From My Garden Shed To $100m Business E]] `57:37`
+- **Bouw een gemeenschap op gedeelde waarden in plaats van op tribalisme.** — Mensen overtuigen dezelfde gedachten te hebben is tijdverspilling; het splitsen in groepen voedt isolatie. — [[0339 - Tim Dillon (Comedian) The Boomers Are A Selfish Generation!. Gen Z Has Ex]] `1:32:56`
+- **Bouw een sociaal netwerk en doe gezondheid in een groep.** — Gezondheid is sociaal besmettelijk; gemeenschap voorkomt eenzaamheid. — [[0341 - The Longevity Expert The Truth About Ozempic, The Magic Weight Loss Drug]] `57:49`
+- **Maak tijd voor plezier, rust en diepe gesprekken.** — Plezier hoort bij lang leven; gezien en gehoord worden werkt als medicijn. — [[0341 - The Longevity Expert The Truth About Ozempic, The Magic Weight Loss Drug]] `01:30:29`
 
 ## Inzichten
 - Na een viral video over depressie (30 miljoen views) kreeg ze 8000 dm's in een week; ze is niet gekwalificeerd om mentale problemen op te lossen en kan alleen luisteren en erkennen. — [[0058 - How She Built Her Confidence, and Then an Empire with Krissy Cela]] `43:40`
@@ -91,9 +99,23 @@ afleveringen: 20
 - De straatjongens met wie hij dealde wilden niet dat hij dat deed en moedigden hem aan rap te doen toen ze zagen dat hij potentieel had; ze beschermden hem zolang het niet anders kon. — [[0302 - Busta Rhymes His Death Stopped My Career! Busta Rhymes Finally Opens Up A]] `07:50`
 - Bijna elke grote religie kent vasten; Fung ziet dat als ervaringskennis dat periodiek niet eten goed is, en dat samen vasten ook gemeenschap en lagere cortisol opleverde. — [[0318 - The Fasting Doctor “Fasting Cures Obesity!”, This Controversial New Drug]] `01:00:28`
 - Stress, eenzaamheid en cortisol spelen mee; gemeenschap en samen eten of vasten verlaagt cortisol. — [[0318 - The Fasting Doctor “Fasting Cures Obesity!”, This Controversial New Drug]] `01:16:39`
+- Represent werd een cult doordat twee broers uit Manchester die niet in de mode horen bewezen dat je het regelboek niet hoeft te volgen, door klanten meer te geven dan ze verwachten (kwaliteit, levering in één dag in plaats van drie) en door een community zoals de Owners Club en run clubs. — [[0336 - George Heaton (Represent Founder) From My Garden Shed To $100m Business E]] `56:33`
+- Fysieke winkels zijn een voordeel in een digitale wereld: de community kan het merk voelen en ruiken. In de coronatijd namen ze productiecapaciteit over en bouwden ze zo relaties met fabrieken op. — [[0336 - George Heaton (Represent Founder) From My Garden Shed To $100m Business E]] `1:33:00`
+- In de blue zones eet men zelf geteeld, onbewerkt, fytochemisch rijk voedsel (o.a. geit- en schaapproducten van dieren die wilde planten eten), beweegt men natuurlijk, ervaart men weinig stress en heeft men sterke gemeenschap en geen verpleeghuizen of eenzaamheid. — [[0341 - The Longevity Expert The Truth About Ozempic, The Magic Weight Loss Drug]] `49:05`
+- Eenzaamheid is volgens Hyman net zo dodelijk als twee pakjes sigaretten per dag; de Amerikaanse Surgeon General lanceerde er een initiatief tegen. Moderne mobiliteit, schermen en een prestatiecultuur hebben gemeenschap uitgehold. ⚠️ — [[0341 - The Longevity Expert The Truth About Ozempic, The Magic Weight Loss Drug]] `53:12`
+- Chronische ziekte is niet besmettelijk maar wel 'contagious': je loopt meer kans op overgewicht als je vrienden dat hebben dan als familieleden dat hebben; je sociale netwerk is belangrijker dan je genetisch netwerk voor je gezondheid. ⚠️ — [[0341 - The Longevity Expert The Truth About Ozempic, The Magic Weight Loss Drug]] `57:18`
+- Het Daniel Plan, een kerkgebaseerd programma met kleine groepen (Faith, Friends, Food, Fitness, Focus), liet in het eerste jaar een kwart miljoen pond afvallen bij 15.000 aanmeldingen in de eerste week, zonder coach of voedingsdeskundige. — [[0341 - The Longevity Expert The Truth About Ozempic, The Magic Weight Loss Drug]] `58:20`
+- We zijn te veel 'human doings' en te weinig 'human beings'; vertragen en diepe gesprekken zijn volgens Hyman wat blue zone-bewoners onderscheidt en een vorm van medicijn: gezien en gehoord worden. — [[0341 - The Longevity Expert The Truth About Ozempic, The Magic Weight Loss Drug]] `01:29:56`
+- Maslow is omgekeerd: we hebben de basisbehoeften (voedsel, warmte) geregeld maar verloren de top (identiteit, doel, verbondenheid) die vroeger via groepen vaststond. Er bestaat geen baby zonder moeder; we hebben allemaal verbindingen nodig. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `29:31`
+- Mensen in blue zones worden oud doordat ze samen eten, praten en onderdeel zijn van een gemeenschap; de olijfolie doet er volgens Carr niet toe. Podcasts voeden dezelfde behoefte aan connectie en lange gesprekken. ⚠️ — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `01:20:04`
+- Bij AA is de 12e stap (een andere alcoholist helpen als sponsor) de belangrijkste; van gemeenschap naar een echte vriend is wat het verschil maakt. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `08:18`
+- Religie bood een code en morele plicht; Victoriaanse weldoeners gaven zonder belastingvoordeel uit morele verplichting. Nu religie afneemt zoeken mensen elders naar gemeenschap en betekenis. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `31:50`
+- Kerken verliezen leden door irrelevantie; moderniseren (muziek, kleding, taal) zonder het geloof te veranderen trekt jongeren aan, zoals Hillsong en de Sunday Service van Kanye. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `33:23`
+- Een groot zakelijk gat: gemeenschap, geloof en waarden bieden waar mensen naar zoeken en nu bij het eerste het beste aanhaken. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `36:33`
 
 ## Protocollen
 - **Fysieke community laten ontstaan als lidmaatschapsbedrijf**: Bel mensen zelf en leg uit wat je wilt doen om een eerste commissie te vormen → Verzamel de eerste 500 leden via die commissie → Luister naar wat leden vragen (een huis op het platteland, een pop-up in Cannes, een huis in New York) → Laat leden mee investeren om nieuwe locaties te financieren → Begin elke nieuwe locatie met een leeg vel papier en verbeter wat je kunt voor het lid — [[0163 - Soho House Founder How I Built The World’s Most Exclusive Club Nick Jones]] `25:46`
+- **Vijf F's voor gezondheid (Daniel Plan)**: Faith (geloof/zingeving) → Friends (vrienden en gemeenschap) → Food (echt voedsel) → Fitness (beweging) → Focus (mindset en doel) → Doe het in een kleine wekelijkse groep met een curriculum — [[0341 - The Longevity Expert The Truth About Ozempic, The Magic Weight Loss Drug]] `58:20`
 
 ## Verwant
-[[Leadership]], [[Work-life balance]], [[Entrepreneurship]], [[Purpose]], [[Parenting]], [[Product-market fit]], [[Social media]], [[Resilience]], [[Grief]], [[Creativity]], [[Innovation]], [[Failure]], [[Company culture]], [[Relationships]], [[Communication]]
+[[Leadership]], [[Work-life balance]], [[Purpose]], [[Entrepreneurship]], [[Grief]], [[Loneliness]], [[Resilience]], [[Parenting]], [[Social media]], [[Creativity]], [[Product-market fit]], [[Innovation]], [[Failure]], [[Relationships]], [[Company culture]]

@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 12
+afleveringen: 16
 ---
 # Gut microbiome
 
-*Komt voor in 12 aflevering(en).*
+*Komt voor in 16 aflevering(en).*
 
 ## Hoe gasten het zien
 - Voeding voor darmbacteriën en vitaminen voor de darmwand als basis van zijn product. — [[0080 - Professor Green - How To Overcome Life’s Hardest Challenges & Find A Purp]]
@@ -17,6 +17,9 @@ afleveringen: 12
 - Voedt zich met oplosbare vezels; gezonde microben maken butyraten die ziektes verlagen. — [[0308 - The No.1 Menopause Doctor They’re Lying To You About Menopause! Brand New]]
 - De ~38 biljoen microben (vooral bacteriën) in de dikke darm die samen met ons co-evolueerden en spijsvertering, immuunsysteem, stofwisseling, hormonen en stemming beïnvloeden. — [[0312 - The Poo Scientist If Your Poo Looks Like This Go To A Doctor!, Your Gut H]]
 - Speelt een rol in de verbinding tussen metabolisme en psychische ziekte; het ketogeen dieet verandert het gunstig. — [[0319 - Harvard Psychiatrist THIS Food Is Causing The Mental Health Crisis! - Chr]]
+- Samenhang met gezondheid is duidelijk, maar manipuleren via pillen of tests is nog niet bewezen. — [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]]
+- Darmbacterien die volgens Pelz mede je trek, bloedsuikerreactie en hormoonafbraak sturen. — [[0363 - The Fasting Expert The Truth About Ozempic, These 3 Foods Are Leading To]]
+- De darmflora; verstoord door antibiotica en voeding, volgens Moore gunstig te verschuiven door GLP-1 bij voorzichtige dosering. — [[0365 - The Ozempic Expert Ozempic Transforms Your Gut Microbiome! People Are Bei]]
 - Darmbacterien die als commensalen B-vitamines produceren in ruil voor vitamine D van de gastheer. — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]]
 - Darmbacteriën maken stoffen zoals korteketenvetzuren die genexpressie en hersenfunctie beïnvloeden. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]]
 
@@ -27,6 +30,9 @@ afleveringen: 12
 - **Streef naar 30 verschillende planten per week.** — Meer diversiteit geeft meer microbensoorten en een beter immuunsysteem, minder allergieen en betere stemming. — [[0287 - The Food Doctor Extra Protein Is Making You Fatter! The 6 Food Lies Every]] `17:20`
 - **Denk bij elke maaltijd: wat zouden mijn darmmicroben willen?** — Als dat klopt, volgt de rest. — [[0287 - The Food Doctor Extra Protein Is Making You Fatter! The 6 Food Lies Every]] `1:40:50`
 - **Eet minimaal 25 g vezels per dag.** — De meeste vrouwen halen ongeveer 12 g; vezels verlagen insuline en voeden het microbioom. — [[0308 - The No.1 Menopause Doctor They’re Lying To You About Menopause! Brand New]] `33:56`
+- **Eet vezelrijk en plantaardig en leef gezond voor een goed microbioom.** — Dit is wat werkt; consumententests zijn te voorlopig. — [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]] `1:05:38`
+- **Maak de eerste maaltijd na het vasten rijk aan probiotica, prebiotica en polyfenolen.** — De eerste maaltijd voedt de goede bacterien nadat slechte zijn uitgehongerd. — [[0363 - The Fasting Expert The Truth About Ozempic, These 3 Foods Are Leading To]] `42:14`
+- **Probeer appelazijn voor of na een maaltijd, of in je vastenvenster, om je glucosepiek te verlagen.** — Het voedt darmbacterien die de lever aansturen om de glucosereactie te stabiliseren. — [[0363 - The Fasting Expert The Truth About Ozempic, These 3 Foods Are Leading To]] `59:18`
 - **Neem na het opbouwen van vitamine D een B50-complex gedurende 3 maanden.** — Het geeft het microbioom de groeifactoren om weer zelf B's te maken. — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]] `1:08:01`
 - **Eet gefermenteerd voedsel (kimchi, zuurkool, kefir, yoghurt) voor een gezonder microbioom.** — Het levert bacterien die B-vitamines en reuteri maken. — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]] `1:34:26`
 - **Eet het dieet dat bij jou past en kijk hoe je darmen reageren.** — Je klachten tonen of je bacterien tevreden zijn. — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]] `1:43:42`
@@ -82,6 +88,18 @@ afleveringen: 12
 - Microben beïnvloeden hormonen: de estrobolome bepaalt of oestrogeen wordt uitgescheiden of hergebruikt; oestrogeengedreven aandoeningen (borst-, eierstok-, baarmoederkanker, endometriose) hangen samen met een beschadigd microbioom. Clostridium scindens beïnvloedt testosteron, en PCOS wordt gekoppeld aan een disbalans tussen oestrogeen en androgenen. ⚠️ — [[0312 - The Poo Scientist If Your Poo Looks Like This Go To A Doctor!, Your Gut H]] `1:50:51`
 - De gast is ervan overtuigd (niet bewezen) dat microben meespelen in aantrekking, geur, kussen, libido en erectie; pheromoonniveaus zijn bij dieren aan microben gekoppeld, en gezondheid is een universeel aantrekkelijke kwaliteit. ⚠️ — [[0312 - The Poo Scientist If Your Poo Looks Like This Go To A Doctor!, Your Gut H]] `1:53:29`
 - Mitochondriën verbinden volgens Palmer alle puzzelstukken: neurotransmitterdisbalans, hormonen, ontsteking, darmmicrobioom, stress en trauma. Ze zijn meer dan de krachtcentrale van de cel: ze delen, fuseren, bewegen en sturen genexpressie rond de celkern. — [[0319 - Harvard Psychiatrist THIS Food Is Causing The Mental Health Crisis! - Chr]] `29:30`
+- Sommige zoetstoffen veranderen het darmmicrobioom, maar het is onduidelijk of dat goed of slecht is; bij sucralose steeg een bacterie gekoppeld aan magerheid, insulinegevoeligheid en butyraatproductie. ⚠️ — [[0333 - The Calories Expert Health Experts Are Wrong About Calories! The Surprisi]] `1:12:24`
+- Microbioom: er is verband tussen bacteriesoorten, aandoeningen en voeding, maar manipuleren met pre- en probiotica is nauwelijks bewezen; vezels correleren met betere gezondheid, maar of een prebiotisch supplement hetzelfde doet is onbekend. — [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]] `1:04:04`
+- Microbioomtests en genetische consumententests zijn te voorlopig; we weten niet wat we met de uitkomst moeten doen. Alleen zinvol met een geneticus bij een specifieke aandoening. — [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]] `1:05:38`
+- Darmschimmels en bacterien kunnen volgens Pelz signalen naar je smaakpapillen sturen dat je suiker wilt; voedingsmiddelen hijacken ook je dopamine, zodat al het zien van chips trek geeft. — [[0363 - The Fasting Expert The Truth About Ozempic, These 3 Foods Are Leading To]] `12:55`
+- Een studie met een dag-om-dag-dieet liet mensen met slechte metabole waarden een jaar lang elke tweede dag vasten; waarden verbeterden, ze vielen af en hun smaak veranderde van hamburger naar salade. Een derde viel uit. — [[0363 - The Fasting Expert The Truth About Ozempic, These 3 Foods Are Leading To]] `39:35`
+- Smaakveranderingen komen volgens Pelz deels uit de microbiota: als slechte bacteriën uitgehongerd en goede gevoed worden, veranderen trek en eetpatroon binnen weken, al toonde de dag-om-dag-studie pas na circa zes maanden effect. ⚠️ — [[0363 - The Fasting Expert The Truth About Ozempic, These 3 Foods Are Leading To]] `41:09`
+- Een 24-uurs vast (MIT-studie, zoals Pelz noemt) activeert darmstamcellen die de darm herstellen; vasten doodt wel slechte bacterien, maar de eerste maaltijd bepaalt welke goede bacterien groeien. — [[0363 - The Fasting Expert The Truth About Ozempic, These 3 Foods Are Leading To]] `41:42`
+- Appelazijn stabiliseert bloedsuiker door darmbacterien: die geven signalen aan de lever, die samen de glucoserespons van een maaltijd regelen. Vrouwen die decennia de pil slikken zouden bacterien hebben die een overdreven glucosepiek geven. ⚠️ — [[0363 - The Fasting Expert The Truth About Ozempic, These 3 Foods Are Leading To]] `59:18`
+- De lever zet T4 (onbruikbaar) om in T3 (bruikbaar) samen met de darm; bij een trage lever of na veel antibiotica of anticonceptie werkt de schildklier 'goed' maar bereikt hij je cellen niet. — [[0363 - The Fasting Expert The Truth About Ozempic, These 3 Foods Are Leading To]] `1:25:31`
+- Chronische gutontsteking gaat volgens Moore gepaard met neuro-inflammatie ('als de darm ontstoken is, is de hersenen ontstoken'); haar moeder (Crohn) verloor angst en stress zodra ze een zeer lage dosis semaglutide nam. ⚠️ — [[0365 - The Ozempic Expert Ozempic Transforms Your Gut Microbiome! People Are Bei]] `16:10`
+- Naast voeding noemt Moore verstoring van de microbioom door antibiotica, eenzaamheid, sedentair leven, gebrek aan zonlicht en het verdwijnen van gemeenschap (kerken, pubs, sportscholen) als bouwstenen van een ongezonde mens. — [[0365 - The Ozempic Expert Ozempic Transforms Your Gut Microbiome! People Are Bei]] `1:05:22`
+- Moore denkt dat haar jeugdklachten (maagpijn, depressie, ADHD-achtige 'hyperkinetic') deels voortkwamen uit ultrabewerkt voedsel; het advies van haar oude arts was een hond, veel beweging en vermijden van 'witte' bewerkte voeding. — [[0365 - The Ozempic Expert Ozempic Transforms Your Gut Microbiome! People Are Bei]] `1:49:51`
 - De acht B-vitamines worden door darmbacterien gemaakt (als groeifactoren) en door ons opgenomen; het microbioom is volgens de gast het productiesysteem van B-vitamines. — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]] `1:01:16`
 - Het menselijk microbioom heeft ± 200 normale bacterien in vier groepen, waarvan we slechts ± 2% kennen, maar het genetische profiel van alle is bekend. ⚠️ — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]] `1:02:50`
 - Vitamine D beinvloedt het microbioom (pas sinds 2020 onderzocht); in haar hypothese leveren mensen D en leveren bacterien in ruil de B-vitamines, als commensalen. ⚠️ — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]] `1:05:24`
@@ -101,4 +119,4 @@ afleveringen: 12
 - Maagzuurremmers (PPI's) veranderen de pH van de darm en de bacteriën, kunnen de darmwand lekkend maken, waardoor ontstekingsstoffen de hersenen bereiken en microglia verschuiven. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `1:18:49`
 
 ## Verwant
-[[Sleep]], [[Ultra-processed food]], [[Depression]], [[Exercise]], [[Alcohol]], [[Circadian rhythm]], [[Ketogenic diet]], [[Fermented food]], [[Insulin resistance]], [[Gut-brain axis]], [[Anxiety]], [[Artificial sweetener]], [[Plant diversity]], [[Coffee]], [[Protein]]
+[[Sleep]], [[Exercise]], [[Ultra-processed food]], [[Depression]], [[Ketogenic diet]], [[Insulin resistance]], [[Alcohol]], [[Circadian rhythm]], [[Protein]], [[Trauma]], [[Anxiety]], [[Artificial sweetener]], [[Fermented food]], [[Intermittent fasting]], [[Visceral fat]]

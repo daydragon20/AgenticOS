@@ -19,4 +19,4 @@ afleveringen: 1
 - **Zuurstoftraining**: Gebruik een zuurstofconcentrator die een zak vult met 95 procent O2. → Zet een masker op en fiets 3 minuten. → Sprint 30 seconden. → Herhaal tot 3 keer fietsen en 3 keer sprinten; totaal 10 minuten. → Ga daarna eventueel in een roodlichtbed (fotobiomodulatie). — [[0225 - The Man Who Predicts How Long You Have Left To Live (To The Nearest Month]] `1:14:57`
 
 ## Verwant
-[[MTHFR]], [[Cortisol]], [[Grounding]], [[First light]], [[Sleep]], [[Catecholamine]], [[Gut motility]], [[Circadian rhythm]], [[Vitamin D3]], [[Insulin resistance]], [[Homocysteine]], [[Ketogenic diet]], [[Hypoxia]], [[Folic acid]], [[Methylfolate]]
+[[Cortisol]], [[Folic acid]], [[Emotional regulation]], [[Circadian rhythm]], [[Comfort]], [[Vitamin D3]], [[Homocysteine]], [[Ketogenic diet]], [[Sleep]], [[Catecholamine]], [[COMT]], [[Serotonin]], [[Insulin resistance]], [[Triglycerides]], [[Mortality science]]

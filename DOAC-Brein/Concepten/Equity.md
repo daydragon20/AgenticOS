@@ -19,4 +19,4 @@ afleveringen: 2
 - Wil je in startups investeren zonder veel geld, dan kun je beter op jezelf wedden: werk voor een startup en neem meer aandelen en minder salaris. — [[0285 - Spotify Founder “Spotify Was A Stupid Idea!” How A 23 Year Old Shy, Under]] `59:56`
 
 ## Verwant
-[[Competition]], [[Entrepreneurship]], [[Work-life balance]], [[Parenting]], [[Alcoholism]], [[Rules]], [[Boundaries]], [[Forgiveness]], [[Contracts]], [[Crisis management]], [[Money and happiness]], [[Inheritance]], [[Founder commitment]], [[Agile]], [[Company culture]]
+[[Competition]], [[Parenting]], [[Work-life balance]], [[Entrepreneurship]], [[Forgiveness]], [[CTO]], [[Agile]], [[Rules]], [[Advisors]], [[Challenge]], [[Immigrant entrepreneurship]], [[Boundaries]], [[Alcoholism]], [[Remote work]], [[Money and happiness]]

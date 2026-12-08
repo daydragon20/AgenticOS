@@ -21,4 +21,4 @@ afleveringen: 2
 - De misvatting bij jonge ondernemers is dat je geld moet ophalen en dat grote omzet het einddoel is. Winstgevend zijn is belangrijker; MicroSolutions was in acht jaar elke maand winstgevend. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]] `10:01`
 
 ## Verwant
-[[Hiring]], [[Entrepreneurship]], [[Happiness]], [[Work-life balance]], [[Learning]], [[Parenting]], [[Fundraising]], [[Customer service]], [[Organizational politics]], [[Brand]], [[Purpose]], [[Angel investing]], [[Press]], [[Safety]], [[Vulnerability]]
+[[Fundraising]], [[Parenting]], [[Work-life balance]], [[Happiness]], [[Entrepreneurship]], [[Learning]], [[Hiring]], [[Compartmentalization]], [[Naivety]], [[Mental health]], [[Purpose]], [[Relationships]], [[Customer service]], [[Feedback]], [[Press]]

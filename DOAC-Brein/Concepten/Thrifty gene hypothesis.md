@@ -13,4 +13,4 @@ afleveringen: 1
 - De thrifty-gene-hypothese stelt dat we zijn gebouwd om lang zonder voedsel te kunnen; de hele dag eten activeert dat niet en zou bijdragen aan diabetes en metabool syndroom. ⚠️ — [[0310 - The Top 7 Belly Fat Burning Hacks For 2024 That Are PROVEN To Work!]] `17:47`
 
 ## Verwant
-[[Cortisol]], [[Protein]], [[Grounding]], [[Happiness equation]], [[Fear]], [[Intermittent fasting]], [[Expectation]], [[Fiber]], [[Stem cells]], [[Omega-3]], [[Sleep]], [[Resistance training]], [[Sleep hygiene]], [[Circadian rhythm]], [[Ultra-processed food]]
+[[Cortisol]], [[Circadian rhythm]], [[Added sugar]], [[Expectation]], [[Ketones]], [[Leptin and ghrelin]], [[Sleep]], [[Fiber]], [[Blood flow to the brain]], [[Sleep hygiene]], [[Fear]], [[Protein]], [[Autophagy]], [[Inflammation]], [[Stem cells]]

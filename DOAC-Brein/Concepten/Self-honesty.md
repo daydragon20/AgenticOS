@@ -28,4 +28,4 @@ afleveringen: 2
 - Zelfonderzoek: vraag of je jezelf mag, vertrouwt en respecteert; verwacht je dat van een ander terwijl je dat zelf niet doet, dan vraag je te veel. Liegen tegen jezelf is makkelijker dan tegen anderen. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]] `47:42`
 
 ## Verwant
-[[Ego]], [[Authenticity]], [[Work-life balance]], [[Comfort zone]], [[Meaning]], [[Purpose]], [[Longevity]], [[Personal responsibility]], [[Adrenaline and peace]], [[Leadership]], [[Mental health]], [[Spirituality]], [[Cancel culture]], [[Trauma]], [[Victim mentality]]
+[[Comfort zone]], [[Ego]], [[Authenticity]], [[Work-life balance]], [[Mental health]], [[Purpose]], [[Negativity]], [[Communication]], [[Courage]], [[Adrenaline and peace]], [[PTSD]], [[Leadership]], [[Trauma]], [[Resilience]], [[Change]]

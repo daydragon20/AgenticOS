@@ -1,19 +1,30 @@
 ---
 type: concept
-afleveringen: 5
+afleveringen: 10
 ---
 # Testosterone
 
-*Komt voor in 5 aflevering(en).*
+*Komt voor in 10 aflevering(en).*
 
 ## Hoe gasten het zien
 - Hormoon voor motivatie, spier en libido; bij vrouwen piekt het rond de ovulatie. — [[0256 - The Miracle Doctor EVERYONE should start Fasting right now! (NEW SCIENCE)]]
 - Aanvullen met een pleister om in het normale bereik te blijven omdat calorierestrictie het verlaagt. — [[0269 - The Man That’s Ageing Backwards “I Use My Son’s Blood To Reverse My Age!]]
 - Neemt ook af bij vrouwen en beïnvloedt spiermassa, libido en cognitie. — [[0308 - The No.1 Menopause Doctor They’re Lying To You About Menopause! Brand New]]
+- Lage testosteron is vaak een symptoom van iets anders; Galpin zoekt eerst de oorzaak voordat hij aan hormonen denkt. — [[0328 - The Muscle Growth Doctor The Anti-Ageing Cure No One Is Talking About!, E]]
+- Belangrijkste hormoon voor libido bij mannen en vrouwen; hoger bij slaap, krachttraining en gezonde vetten, lager bij chronische stress. — [[0338 - The Better-Sex Doctor The Link Between Masturbating & Prostate Cancer! Th]]
+- Hormoon dat volgens Brecka vaak te herstellen is door tekorten (DHEA, D3) en SHBG aan te pakken. — [[0344 - World No. 1 Biohacking Expert I Tested 100,000 People's DNA. This Diet Wi]]
+- Mannelijk hormoon dat spier, bot, energie, libido en stemming ondersteunt; daalt met leeftijd en obesitas. — [[0349 - The Fertility Expert Delaying Having Kids Is Impacting Your Future Childr]]
+- Piekt in tienerjaren en twintig-plus en valt samen met de piekleeftijd van geweld, maar ook met durf en energie. — [[0361 - Casual Sex Is Almost Always Dangerous For Women! This Is What Casual Sex]]
 - Geen mannelijk hormoon; ook vrouwen maken het, het daalt al in de dertig en helpt libido, opwinding, orgasme en lichaamsbeeld. — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]]
 - Testosteron daalt bij betrokken vaders gemiddeld zo'n 25%; een middenwaarde die kan meebewegen blijkt het gunstigst. — [[0609 - Testosterone Expert The Truth About DAD BOD & Why Women Find Fathers More]]
 
 ## Advies
+- **Test of te weinig koolhydraten je slaap en testosteron drukken.** — Koolhydraten verhogen insuline, serotonine en testosteron en verbeteren slaap. — [[0328 - The Muscle Growth Doctor The Anti-Ageing Cure No One Is Talking About!, E]] `1:17:00`
+- **Laat testosteron en verwante hormonen (schildklier, prolactine) meten bij laag libido.** — Het is het eerste dat je kunt controleren. — [[0338 - The Better-Sex Doctor The Link Between Masturbating & Prostate Cancer! Th]] `30:36`
+- **Slaap voldoende.** — Minder slaap verlaagt testosteron met 10-15% of meer. — [[0338 - The Better-Sex Doctor The Link Between Masturbating & Prostate Cancer! Th]] `32:39`
+- **Doe krachttraining voor de grote spiergroepen (benen) en beperk extreme duurtraining.** — Verhoogt testosteron; extreme duur verhoogt cortisol. — [[0338 - The Better-Sex Doctor The Link Between Masturbating & Prostate Cancer! Th]] `33:10`
+- **Eet mediterraan met gezonde vetten en vermijd bewerkt voedsel en suiker.** — Testosteron wordt uit cholesterol gemaakt; te vetarm verlaagt het. — [[0338 - The Better-Sex Doctor The Link Between Masturbating & Prostate Cancer! Th]] `34:45`
+- **Loop veel: 4.000 tot 8.000 stappen per dag.** — Staptelling correleert met testosteron en helpt obesitas voorkomen. — [[0349 - The Fertility Expert Delaying Having Kids Is Impacting Your Future Childr]] `41:33`
 - **Overweeg testosteron als je libido, opwinding en orgasme zijn gedaald.** — Testosteron daalt al in de dertig en helpt bij libido, opwinding, orgasme, tevredenheid en lichaamsbeeld. — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]] `19:07`
 - **Bespreek andere anticonceptie als de pil je libido of seks verslechtert.** — De pil laat de eierstokken stilvallen en verlaagt testosteron. — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]] `14:25`
 - **Bescherm slaap, beweging en sociaal contact in plaats van testosteron te willen optimaliseren.** — Dat verlaagt het risico op problemen veel beter dan jagen op een hormoonwaarde. — [[0609 - Testosterone Expert The Truth About DAD BOD & Why Women Find Fathers More]] `15:03`
@@ -26,6 +37,24 @@ afleveringen: 5
 - Testosteron daalt bij vrouwen ook en veroorzaakt spierverlies, minder libido en lagere kracht; het heeft ook invloed op stemming en cognitie. — [[0308 - The No.1 Menopause Doctor They’re Lying To You About Menopause! Brand New]] `13:00`
 - Vrouwelijke seksuele klachten vallen in categorieën: relatiestoornis (geen medicijn helpt), opwindingsstoornis, orgasmestoornis en verlangensstoornis; verlangen vermindert vaak door menopauze en testosteron kan helpen. — [[0308 - The No.1 Menopause Doctor They’re Lying To You About Menopause! Brand New]] `55:19`
 - Mannen krijgen geen echte menopauze: testosteron piekt rond 19, daalt langzaam en stabiliseert rond 35-40; normale waarden liggen tussen circa 236 en 1000. — [[0308 - The No.1 Menopause Doctor They’re Lying To You About Menopause! Brand New]] `1:03:06`
+- Een lage testosteron is vaak een symptoom van iets anders (immuunonderdrukking, allergie, stress, te weinig koolhydraten). Als je de oorzaak vindt en wegneemt, kan testosteron verdubbelen zonder hormonen; Galpin is niet tegen hormoontherapie maar wil eerst de oorzaak zoeken. — [[0328 - The Muscle Growth Doctor The Anti-Ageing Cure No One Is Talking About!, E]] `28:24`
+- Een patroon van lage testosteron, hoge SHBG en lage insuline kan wijzen op te weinig koolhydraten. Aanvulling van koolhydraten (bijvoorbeeld 50 gram extra 's avonds) verhoogt insuline en testosteron en verbetert slaap, zonder vet aan te komen als je elders calorieën terugtrekt. — [[0328 - The Muscle Growth Doctor The Anti-Ageing Cure No One Is Talking About!, E]] `1:14:26`
+- Testosteron is de bekendste libido-hormoon bij mannen én vrouwen (vrouwen hebben meer testosteron dan oestrogeen); schildklier en prolactine beïnvloeden het ook. — [[0338 - The Better-Sex Doctor The Link Between Masturbating & Prostate Cancer! Th]] `30:06`
+- Chronische stress verhoogt cortisol en verlaagt testosteron; los de stress op, niet alleen de hormonen. — [[0338 - The Better-Sex Doctor The Link Between Masturbating & Prostate Cancer! Th]] `31:07`
+- Extra testosteron helpt niet als je al normale niveaus hebt: de receptoren zijn verzadigd en meer kan gevaarlijk zijn. — [[0338 - The Better-Sex Doctor The Link Between Masturbating & Prostate Cancer! Th]] `31:37`
+- Slaap onder 5-6 uur verlaagt testosteron met minstens 10-15%; testosteron is 's ochtends het hoogst en wordt 's nachts aangevuld. — [[0338 - The Better-Sex Doctor The Link Between Masturbating & Prostate Cancer! Th]] `32:39`
+- Krachttraining van grote spiergroepen (benen) verhoogt testosteron het meest; extreme duurinspanning (Ironman, marathons) verhoogt cortisol en kan testosteron verlagen. Matig cardio is wel goed. — [[0338 - The Better-Sex Doctor The Link Between Masturbating & Prostate Cancer! Th]] `33:10`
+- Voeding: mediterraan dieet met groenten, fruit, noten en zaden, weinig bewerkt en suiker. Je hebt gezonde vetten nodig omdat testosteron uit cholesterol wordt gemaakt; te vetarm verlaagt het. — [[0338 - The Better-Sex Doctor The Link Between Masturbating & Prostate Cancer! Th]] `34:14`
+- Masturbatie verlaagt testosteron niet; het bekende onderzoek (10 mannen, 21 dagen onthouding) liet ongeveer 50 ng/dl stijging zien, wat klein en door anticipatie verklaarbaar is. ⚠️ — [[0338 - The Better-Sex Doctor The Link Between Masturbating & Prostate Cancer! Th]] `48:12`
+- Bij lage testosteron helpt vaak herstel van DHEA, D3 en SHBG-factoren, zodat het lichaam zelf weer hormonen maakt zonder externe hormonen. ⚠️ — [[0344 - World No. 1 Biohacking Expert I Tested 100,000 People's DNA. This Diet Wi]] `27:05`
+- Onvruchtbare mannen hebben gemiddeld lagere testosteronwaarden dan vruchtbare mannen, en lagere testosteron gaat samen met lagere overleving. Hormonale verbanden kunnen mannen dus op een ander gezondheidstraject zetten. — [[0349 - The Fertility Expert Delaying Having Kids Is Impacting Your Future Childr]] `04:10`
+- Obesitas verlaagt zaadkwaliteit via isolatie en hitte én via het hormonale as (hypofyse-testis). Ook wordt testosteron in vetweefsel omgezet in oestrogeen, dus effectief testosteron daalt. — [[0349 - The Fertility Expert Delaying Having Kids Is Impacting Your Future Childr]] `33:44`
+- Gemiddeld testosteron daalt over decennia in cohorten; de CDC-data tonen een daling van 50-100 punten. Na je twintigste daalt testosteron ongeveer 1% per jaar. — [[0349 - The Fertility Expert Delaying Having Kids Is Impacting Your Future Childr]] `40:28`
+- Staptelling correleert direct met testosteron; 4.000 tot 8.000 stappen per dag kunnen al veel schelen. Beweging helpt ook obesitas te voorkomen. — [[0349 - The Fertility Expert Delaying Having Kids Is Impacting Your Future Childr]] `41:33`
+- Testosteron geeft energie, libido, stemming, slaap, concentratie, spier- en botgezondheid. Pas bij zeer lage waarden (onder ongeveer 200 of 100) ontstaan botverlies en spierproblemen; rond 300 ng/dl ervaren sommige mannen klachten. — [[0349 - The Fertility Expert Delaying Having Kids Is Impacting Your Future Childr]] `43:05`
+- Haaruitval hangt meestal samen met hogere androgenen. Zijn advies: 'alles wat goed is voor je hart is goed voor je haarlijn'. Overtraining tot uitputting kan wel zaad en hormonen verlagen. — [[0349 - The Fertility Expert Delaying Having Kids Is Impacting Your Future Childr]] `53:55`
+- De piekleeftijd van daders van seksueel geweld valt samen met de testosteronpiek (midden tienerjaren tot dertig); dezelfde curve zie je bij ander geweld. Ook de piekleeftijd van slachtoffers valt samen met de vruchtbaarheidspiek. Perry concludeert dat verkrachting deels biologisch is en niet louter een machtsspel. ⚠️ — [[0361 - Casual Sex Is Almost Always Dangerous For Women! This Is What Casual Sex]] `08:54`
+- Wanneer mannen vader worden en voor hun kind zorgen daalt hun testosteron, plegen ze minder misdaad en zijn ze minder promiscue; dat kanaliseert mannelijke energie op maatschappelijk niveau. — [[0361 - Casual Sex Is Almost Always Dangerous For Women! This Is What Casual Sex]] `1:00:07`
 - Testosteron is geen mannelijk hormoon: vrouwen maken het en het daalt al in de dertig, niet pas bij de menopauze. Dat verklaart waarom libido, opwinding en zwelling van de clitoris rond 35 al kunnen afnemen. — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]] `12:22`
 - De anticonceptiepil bevat zoveel kunsthormonen dat de eierstokken stilvallen en geen eigen estrogeen, progesteron en testosteron maken; daardoor kan testosteron dalen en libido of seksuele pijn ontstaan bij een deel van de gebruiksters. — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]] `15:27`
 - Er is wereldwijde consensus dat testosteron helpt bij libido na de menopauze en er is ook data bij perimenopauze; het helpt ook bij opwinding, orgasme, tevredenheid en lichaamsbeeld. Het effect duurt 3 tot 6 maanden voordat het 'klikt'. — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]] `18:37`
@@ -42,4 +71,4 @@ afleveringen: 5
 - **Hormoontherapie stap voor stap (voorbeeldpatient)**: Start met vaginale hormonen bij droogte, pijn, UTI's → Voeg bij opvliegers, nachtzweet en botverlies estrogeen toe, met progesteron 's avonds als je een baarmoeder hebt → Voeg bij aanhoudend laag libido testosteron toe; verwacht 4-6 maanden voor effect → Controleer botdichtheid en bespreek gedeeld besluit — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]] `41:21`
 
 ## Verwant
-[[Estrogen]], [[Perimenopause]], [[Menopause]], [[Cortisol]], [[Progesterone]], [[Intermittent fasting]], [[Insulin resistance]], [[Muscle mass]], [[Vitamin D]], [[Hormone replacement therapy]], [[Sleep]], [[Women's Health Initiative]], [[Genitourinary syndrome of menopause]], [[Menstrual cycle]], [[Calorie set point]]
+[[Sleep]], [[Cortisol]], [[Circadian rhythm]], [[Estrogen]], [[Insulin resistance]], [[Vitamin D]], [[Menopause]], [[Intermittent fasting]], [[Perimenopause]], [[Longevity]], [[Inflammation]], [[Strength training]], [[Pornography]], [[Pelvic floor]], [[GLP-1]]

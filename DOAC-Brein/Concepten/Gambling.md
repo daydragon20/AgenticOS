@@ -15,4 +15,4 @@ afleveringen: 2
 - Op zijn achtste moest hij zelf het kolenvuur aansteken om het huis te verwarmen en haalde hij sigaretten voor zijn ouders; zo vroeg werd hij zich van de moeilijkheden bewust. — [[0177 - Chris Kamara The Untold Heartbreaking Story Of A Football Legend]] `08:24`
 
 ## Verwant
-[[Resilience]], [[Impostor syndrome]], [[Work ethic]], [[Luck]], [[Racism]], [[Domestic violence]], [[Career change]], [[Parenting]], [[Vulnerability]], [[Anxiety]], [[Grief]], [[Rehabilitation]], [[Marriage]], [[Apraxia of speech]], [[Hypothyroidism]]
+[[Resilience]], [[Impostor syndrome]], [[Apraxia of speech]], [[Marriage]], [[Parenting]], [[Vulnerability]], [[Rehabilitation]], [[Grief]], [[Domestic violence]], [[Anxiety]], [[Career change]], [[Luck]], [[Hypothyroidism]], [[Work ethic]], [[Racism]]

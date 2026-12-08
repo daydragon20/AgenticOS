@@ -16,4 +16,4 @@ afleveringen: 1
 - Verschuif de vraag van 'wat is er mis met mij' naar 'wat is voor mij het belangrijkst'; een extern 'waarom' geeft richting. Stress is geen ja-nee-vraag en moet meetbaar zijn, zoals bloeddruk. — [[0316 - The Mental Health Doctor “Sitting Is Increasing Your Anxiety!”, Your Phon]] `50:09`
 
 ## Verwant
-[[Cortisol]], [[Fight or flight]], [[Hustle culture]], [[Resilience rule of two]], [[Self-efficacy]], [[Expressive writing]], [[Brain drain]], [[Emotional eating]], [[Therapeutic presence]], [[Delayed stress reaction]], [[Parasympathetic nervous system]], [[Sleep]], [[Toxic resilience]], [[HPA axis]], [[Gut-brain axis]]
+[[HPA axis]], [[Cortisol]], [[Gut-brain axis]], [[Yerkes-Dodson (Goldilocks principle)]], [[Doomscrolling]], [[Resilience rule of two]], [[Exercise]], [[Toxic resilience]], [[Popcorn brain]], [[Loneliness]], [[Self-efficacy]], [[Sleep]], [[Microbiome]], [[Expressive writing]], [[Amygdala]]

@@ -19,4 +19,4 @@ afleveringen: 1
 - **Eerst zij, dan hij**: Geef haar een orgasme met oraal, vingers of vibrator. → Ga daarna over op geslachtsgemeenschap. → Laat hem klaarkomen aan het eind. — [[0247 - The No.1 Sex Expert How To Have Great Sex EVERY Time! (And Fix Bad Sex) -]] `14:30`
 
 ## Verwant
-[[Monogamy]], [[Dating]], [[Body image]], [[Relationship]], [[Otherness]], [[Consent]], [[Sexual confidence]], [[Orgasm gap]], [[Artificial intelligence]], [[Initiation]], [[Childhood experiences]], [[Porn]], [[Spontaneous desire]], [[Performance anxiety]], [[Compliment sandwich]]
+[[Sexless relationship]], [[Foreplay]], [[Sensate focus]], [[Artificial intelligence]], [[Otherness]], [[Sexual confidence]], [[Communication]], [[Sex drive]], [[Compliment sandwich]], [[Initiation]], [[Porn]], [[Parenting]], [[Infidelity]], [[Spontaneous desire]], [[Honeymoon phase]]

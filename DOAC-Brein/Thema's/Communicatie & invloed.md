@@ -3,16 +3,25 @@ type: thema
 ---
 # Communicatie & invloed
 
-21 afleveringen.
+30 afleveringen.
 
 ## Kernconcepten
-[[Active listening]], [[Resilience]], [[Empathy]], [[Authenticity]], [[Communication]], [[Vulnerability]], [[Pornography]], [[Work-life balance]], [[Marriage]], [[Imposter syndrome]], [[Leadership]], [[Negotiation]], [[Relationship]], [[Storytelling]], [[Gratitude]], [[Attachment style]], [[Loneliness]], [[Curiosity]], [[Depression]], [[Body language]], [[Novelty]], [[Intimacy]], [[Entrepreneurship]], [[Decision making]], [[Personalization]], [[Delegation]], [[Sales]], [[Public speaking]], [[Focus]], [[Expectation management]], [[Humility]], [[Ego]], [[Self-awareness]], [[Mentorship]], [[Validation]], [[Motivation]], [[Purpose]], [[Accountability]], [[Stress]], [[Mirroring]]
+[[Active listening]], [[Resilience]], [[Empathy]], [[Leadership]], [[Communication]], [[Imposter syndrome]], [[Authenticity]], [[Loneliness]], [[Body language]], [[Marriage]], [[Public speaking]], [[Motivation]], [[Negotiation]], [[Trauma]], [[Storytelling]], [[Vulnerability]], [[Gratitude]], [[Confidence]], [[Attachment style]], [[Conflict resolution]], [[Mortality]], [[Trust]], [[Pornography]], [[Work-life balance]], [[Entrepreneurship]], [[Persuasion]], [[Sales]], [[Identity]], [[Ego]], [[Self-awareness]], [[Validation]], [[Purpose]], [[Accountability]], [[Mirroring]], [[Relationship]], [[Reciprocity]], [[Fear]], [[Boundaries]], [[Anxiety]], [[Curiosity]]
 
 ## Afleveringen
 - [[0633 - How Did Jensen Huang Fall For A Chinese Spy]]
 - [[0614 - Vanessa Van Edwards The Conversation Habit That Makes Smart People Unlika]]
 - [[0613 - Can You Spot A Psychopath In 5 Seconds The Science Of Dark Personalities]]
 - [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]]
+- [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]]
+- [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]]
+- [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]]
+- [[0352 - The Divorce Expert 86% of People Who Divorce Remarry! Why Sex Is Causing]]
+- [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]]
+- [[0337 - The Gottman Doctors Women Tend to Be More Unhappily Married, 96% Of Non-C]]
+- [[0334 - The Manipulation Expert You're Being Manipulated!, Use Jealousy To Manipu]]
+- [[0330 - CIA Spy Leave The USA Before 2030!, Why You Shouldn't Trust Your Gut!, I]]
+- [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]]
 - [[0305 - Esther Perel (Love & Sex Expert) Why Men Love Porn More Than Their Partne]]
 - [[0293 - The Love Expert Why Women Are Addicted To Fk Boys & Why You Should Have A]]
 - [[0277 - The Body Language Expert 4 Body Language Tricks That Will Make Them Love]]

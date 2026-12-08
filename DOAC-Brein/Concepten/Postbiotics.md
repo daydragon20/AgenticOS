@@ -17,4 +17,4 @@ afleveringen: 1
 - Korte-keten vetzuren (butyraat, acetaat, propionaat) uit vezels bouwen de darmbarrière, beïnvloeden direct immuunsysteem en metabolisme, passeren de bloed-hersenbarrière en verklaren waarom vezel gezond is. Postbiotica-supplementen zijn niet hetzelfde als een vezelrijk dieet. — [[0312 - The Poo Scientist If Your Poo Looks Like This Go To A Doctor!, Your Gut H]] `30:33`
 
 ## Verwant
-[[Fecal microbiota transplant]], [[Estrobolome]], [[Gut transit time]], [[Alcohol]], [[Fiber]], [[Plant diversity]], [[Calorie balance]], [[Probiotics]], [[Gut-brain axis]], [[Ultra-processed food]], [[Prebiotics]], [[Lipopolysaccharide]], [[Colorectal cancer]], [[Social connection]], [[Fermented food]]
+[[Gut-brain axis]], [[Alcohol]], [[Prebiotics]], [[Chronic inflammation]], [[Semaglutide]], [[Social connection]], [[Fermented food]], [[Serotonin]], [[Fiber]], [[Colorectal cancer]], [[Childhood trauma]], [[Gut transit time]], [[Short-chain fatty acids]], [[Legumes]], [[Plant diversity]]

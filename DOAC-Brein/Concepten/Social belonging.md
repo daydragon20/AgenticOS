@@ -13,4 +13,4 @@ afleveringen: 1
 - Mensen blijven in huwelijken, bedrijven en teams die niet bij hen passen omdat het verlaten van de groep voelt als je tribe verliezen; de drang om erbij te horen is sterker dan de wens jezelf te zijn. — [[0195 - Bumble Founder World’s Youngest Female Self-Made Billionaire Whitney Wolf]] `08:24`
 
 ## Verwant
-[[Gender equality]], [[Purpose]], [[Women's safety online]], [[Vulnerability]], [[Marketing]], [[Sleep]], [[Self-compassion]], [[Leadership]], [[Brand building]], [[Psychologie]], [[Authenticity]], [[Influencer marketing]], [[Guerrilla marketing]], [[First principles thinking]], [[Postpartum depression]]
+[[Naivety]], [[Guerrilla marketing]], [[Purpose]], [[Network effect]], [[Brand building]], [[Loneliness]], [[Postpartum depression]], [[Sleep]], [[Perspective taking]], [[Authenticity]], [[Self-compassion]], [[Cyberbullying]], [[Leadership]], [[Nature vs nurture]], [[Gender equality]]

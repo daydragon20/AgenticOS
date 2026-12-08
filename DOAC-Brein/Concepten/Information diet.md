@@ -23,4 +23,4 @@ afleveringen: 1
 - **Harari's dagelijkse en jaarlijkse mentale hygiene**: Hou een gebalanceerd informatiedieet aan met bewuste informatievasten → Mediteer elke dag twee uur → Ga jaarlijks 30 tot 60 dagen op retraite zonder telefoon, e-mail of zelfs boeken → Observeer tijdens de retraite lichaam en geest om de opgedane informatie te verteren — [[0315 - Yuval Noah Harari The Urgent Warning They Hope You Ignore, “More War Is C]] `1:22:42`
 
 ## Verwant
-[[Manipulation]], [[Meditation]], [[Global order]], [[War]], [[AI safety]], [[Sleep]], [[Reskilling]], [[AI arms race]], [[Artificial intelligence]], [[Intimacy]], [[Attention economy]], [[Free will]], [[Cooperation]], [[Immortality]], [[Universal basic income]]
+[[Cooperation]], [[Intelligence]], [[Artificial intelligence]], [[Global order]], [[AI safety]], [[Sleep]], [[Manipulation]], [[Immortality]], [[Intimacy]], [[Trust]], [[Fiction (shared myths)]], [[Bioengineering]], [[Inequality]], [[Free will]], [[Happiness]]

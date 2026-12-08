@@ -29,4 +29,4 @@ afleveringen: 3
 - **Ochtendroutine van Chatterjee (3 M's)**: Mindfulness: ademwerk en meditatie. → Movement: bij het koffiezetten (15 g koffie, 250 g water, 5 min timer) een korte bodyweight- of kettlebelworkout in pyjama. → Koffie drinken en ongeveer 10 min iets positiefs lezen. → Mindset: affirmaties ('ik ben gelukkig, ik ben kalm, ik ben stressvrij') ongeveer een minuut. — [[0129 - Dr Rangan Chatterjee 3 Steps To Core Happiness]] `1:15:33`
 
 ## Verwant
-[[Sleep]], [[Vitamin D]], [[Morning routine]], [[Circadian rhythm]], [[Stress]], [[Omega-3]], [[REM sleep]], [[Identity]], [[Caffeine]], [[Stress threshold]], [[External validation]], [[Junk happiness]], [[Self-compassion]], [[Affirmations]], [[Empathy]]
+[[Sleep]], [[Vitamin D]], [[Circadian rhythm]], [[Morning routine]], [[Stress]], [[Omega-3]], [[Behavior change]], [[Loneliness]], [[Alignment]], [[Stress threshold]], [[Social connection]], [[Perspective taking]], [[Self-awareness]], [[Self-compassion]], [[Victimhood]]

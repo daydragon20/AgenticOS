@@ -18,4 +18,4 @@ afleveringen: 1
 - De arrestatie kostte hem sponsors en opdrachten, naast schaamte; hij wacht af wie blijft. — [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]] `59:12`
 
 ## Verwant
-[[Codependency]], [[Purpose]], [[Accountability]], [[Athlete retirement]], [[Therapy]], [[Financial planning]], [[Gambling]], [[Honesty in relationships]], [[Identity loss]], [[Humility]], [[Alcohol addiction]], [[Childhood trauma]], [[CTE]], [[Philanthropy]], [[Legacy]]
+[[Purpose]], [[Philanthropy]], [[CTE]], [[Relationship support]], [[Athlete retirement]], [[Identity loss]], [[Absent father]], [[Childhood trauma]], [[Resilience]], [[Humility]], [[Impulsivity]], [[Gambling]], [[Accountability]], [[Alcohol addiction]], [[Therapy]]

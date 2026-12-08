@@ -36,4 +36,4 @@ afleveringen: 7
 - Mensen zijn betekenis-zoekende wezens; 'live a lifetime in a day' (zes levensgebieden in een dag) is het tegengif voor hustle: je voelt voldoening wanneer je hoofd op het kussen ligt. — [[0316 - The Mental Health Doctor “Sitting Is Increasing Your Anxiety!”, Your Phon]] `1:40:28`
 
 ## Verwant
-[[Leadership]], [[Identity]], [[Mental health]], [[Social media]], [[Focus]], [[Success]], [[Resilience]], [[Burnout]], [[Communication]], [[Hiring]], [[Sleep]], [[Competition]], [[Mindfulness]], [[Decision making]], [[Hedonic adaptation]]
+[[Leadership]], [[Mental health]], [[Communication]], [[Resilience]], [[Success]], [[Burnout]], [[Identity]], [[Social media]], [[Focus]], [[Hiring]], [[Sleep]], [[Competition]], [[Mindfulness]], [[Relationships]], [[Intrinsic motivation]]

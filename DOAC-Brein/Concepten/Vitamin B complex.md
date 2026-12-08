@@ -32,4 +32,4 @@ afleveringen: 1
 - **Herstel na jarenlang alleen vitamine D**: Ga terug op vitamine D (met controle van je niveau). → Neem 3 maanden B50. → Stop B50 daarna en ga naar een veel lagere dosis (multivitamine). — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]] `1:14:14`
 
 ## Verwant
-[[REM sleep]], [[Infrared light]], [[Nicotine]], [[Probiotic]], [[Sleep]], [[Chronotype]], [[Circadian rhythm]], [[Acetylcholine]], [[Narcolepsy]], [[Sleep apnea]], [[Vitamin D]], [[Sunlight exposure]], [[Fermented food]], [[Vitamin B12]], [[Gestational diabetes]]
+[[Sleep apnea]], [[Circadian rhythm]], [[Supplements]], [[Narcolepsy]], [[Pantothenic acid]], [[Sleep]], [[Fermented food]], [[Headache]], [[Acetylcholine]], [[Vitamin D]], [[Sunlight exposure]], [[Deep sleep]], [[Gut microbiome]], [[Probiotic]], [[Gestational diabetes]]

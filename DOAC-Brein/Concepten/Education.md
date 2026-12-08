@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 14
+afleveringen: 16
 ---
 # Education
 
-*Komt voor in 14 aflevering(en).*
+*Komt voor in 16 aflevering(en).*
 
 ## Hoe gasten het zien
 - Mensen leren hoe iets werkt in plaats van een oplossing zonder uitleg te geven (teach a man to fish). — [[0120 - James Smith How To Create The Life You’ve Always Wanted]]
@@ -13,6 +13,7 @@ afleveringen: 14
 - Zelfstudie van recht en schrijven in de gevangenis als middel om zich te verdedigen. — [[0194 - The Man Wrongfully Convicted Of A Murder He Didn’t Commit Raphael Rowe]]
 - Academisch werk is minder allesbepalend dan gedacht; vrijgevochtenheid en ongehoorzaamheid dragen ook bij aan succes. — [[0198 - Louis Theroux The Thing That Makes Me Great At Work, Makes Me Bad At Life]]
 - Peterson Academy brengt de beste hoogleraren online tegen lage kosten bij een groot publiek. — [[0301 - Doctor Jordan Peterson The NUMBER ONE Reason For Divorce! & The One Small]]
+- Jongens en mannen blijven achter in onderwijs; de kloof in hoger onderwijs is nu omgekeerd aan die uit de jaren 70. — [[0366 - The Gender Expert Men Are Emotionally Dependent On Women & We're Treating]]
 - Bodem die niemand mag onderschrijden: onderwijs, huisvesting en zorg. — [[0602 - Ray Dalio I Predicted The 2008 Crash, I Know What Comes Next]]
 
 ## Advies
@@ -21,6 +22,7 @@ afleveringen: 14
 - **Leer je kinderen financiële basis zelf als school het niet doet.** — School leert dit niet en 'ze verwachten niet dat je het krijgt'. — [[0192 - Dame Dash The Man That DISCOVERED & Built Jay-z & Kanye West!]] `36:16`
 - **Gebruik je tijd in beperkte omstandigheden constructief: studeer en ontwikkel vaardigheden.** — Wie alleen naar de tralies kijkt verandert niets; wie de tijd gebruikt kan de persoon veranderen die hem in de cel bracht. — [[0194 - The Man Wrongfully Convicted Of A Murder He Didn’t Commit Raphael Rowe]] `55:01`
 - **Kies een route die bij jou past in plaats van één standaardpad te volgen.** — Er is niet één pad; vaak zijn de beste levensverhalen niet de voor de hand liggende. — [[0285 - Spotify Founder “Spotify Was A Stupid Idea!” How A 23 Year Old Shy, Under]] `15:41`
+- **Kies een realistische loopbaan en geef kinderen kritisch denken mee.** — Niemand weet wat banen over 30 jaar zijn. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `01:53:42`
 - **Train je geest: leer lezen, schrijven, rekenen en bouw een culturele basis.** — Basis voor alle verdere keuzes (regel 3 van zijn 10). — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]] `1:18:39`
 
 ## Inzichten
@@ -46,6 +48,9 @@ afleveringen: 14
 - Universiteit is niet goed of slecht; het werkt voor mensen die gedijen op structuur en die een brede basis willen. Wie ondernemer wil worden kan evengoed zoveel mogelijk bedrijfsexposure opdoen en vooral bij geweldige mensen werken. — [[0285 - Spotify Founder “Spotify Was A Stupid Idea!” How A 23 Year Old Shy, Under]] `12:34`
 - Hij verklaart zijn impact uit het feit dat hij een eeuw aan klinisch onderzoek en ervaring van anderen samenbrengt en begrijpelijk overbrengt, en niet uit eigen genialiteit. — [[0301 - Doctor Jordan Peterson The NUMBER ONE Reason For Divorce! & The One Small]] `02:34`
 - Peterson Academy biedt Oxford- en Cambridge-hoogleraren een goede financiële regeling en vrijheid om hun droomcursus te geven voor een publiek dat wil luisteren; doel is de beste lessen tegen bijna nul kosten voor iedereen. — [[0301 - Doctor Jordan Peterson The NUMBER ONE Reason For Divorce! & The One Small]] `1:21:25`
+- Universiteit is volgens Carr een luxeartikel geworden dat vooral signaleert (een Cambridge-diploma als Louis Vuitton-tas); je kunt ook de leeslijst lezen. STEM-opleidingen zouden gratis moeten zijn. ⚠️ — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `01:52:07`
+- Statistieken die hem overtuigden: de kloof in hoger onderwijs is nu groter dan in de jaren 70 maar omgekeerd; zelfmoord is vier keer hoger bij mannen en jongens en stijgend; tijdens covid daalde in de VS de collegeinschrijving zeven keer sterker bij mannen dan bij vrouwen. — [[0366 - The Gender Expert Men Are Emotionally Dependent On Women & We're Treating]] `07:20`
+- In ontwikkelde landen lopen jongens en mannen achter in onderwijs, lonen van de arbeidersklasse stagneren en zelfmoord is de grootste doodsoorzaak voor mannen onder de 45 in het VK. — [[0366 - The Gender Expert Men Are Emotionally Dependent On Women & We're Treating]] `09:26`
 - Een bodem van onderwijs, huisvesting en zorg is nodig; zonder worden mensen een last voor de samenleving (Singapore, Scandinavische landen als voorbeeld). — [[0602 - Ray Dalio I Predicted The 2008 Crash, I Know What Comes Next]] `58:24`
 - De kracht van een land hangt af van hoe het zich opvoedt en geld uitgeeft; verval komt van binnenuit (schuld, conflict). — [[0602 - Ray Dalio I Predicted The 2008 Crash, I Know What Comes Next]] `1:18:07`
 - De economische oplossingen zijn niet radicaal (hogere belasting op bedrijfswinsten en de rijkste individuen, moeilijker verbergen van vermogen, zorg, onderwijs, betaald ouderschapsverlof, belastingkrediet voor mantelzorg), maar vereisen radicale politieke verandering. Zorg die niet aan een baan hangt laat mensen ondernemer worden. — [[0603 - Pete Buttigieg Saving the American Dream Before Time Runs Out]] `1:35:43`
@@ -54,4 +59,4 @@ afleveringen: 14
 - **Afvallen met het principe**: Schat je dagelijkse energieverbruik. → Eet ongeveer 15 procent minder. → Stel een eiwitdoel. → Werkt het niet, dan zit je nog te hoog; word je zwaarder, dan heb je het gemist. → Leer begrijpen hoe het werkt zodat je coach overbodig wordt. — [[0120 - James Smith How To Create The Life You’ve Always Wanted]] `31:54`
 
 ## Verwant
-[[Parenting]], [[Entrepreneurship]], [[Resilience]], [[Leadership]], [[Self-awareness]], [[Happiness]], [[Purpose]], [[Mental health]], [[Social media]], [[Relationships]], [[Depression]], [[Trauma]], [[Artificial intelligence]], [[Fatherhood]], [[Imposter syndrome]]
+[[Parenting]], [[Entrepreneurship]], [[Resilience]], [[Happiness]], [[Mental health]], [[Purpose]], [[Depression]], [[Self-awareness]], [[Leadership]], [[Trauma]], [[Artificial intelligence]], [[Fatherhood]], [[Imposter syndrome]], [[Relationships]], [[Authenticity]]

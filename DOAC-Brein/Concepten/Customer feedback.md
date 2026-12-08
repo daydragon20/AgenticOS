@@ -24,4 +24,4 @@ afleveringen: 3
 - Klanten zijn goed in het benoemen van problemen, slecht in oplossingen. Atleten vroegen om sporttechnologie (GPS, video) maar hun echte probleem was beschikbaarheid (blessure, overtraining); dus mat hij de overige 20 uur van de dag. — [[0189 - Whoop Founder How I Built A $3.6 BILLION Company & BEAT Apple! Will Ahmed]] `1:30:07`
 
 ## Verwant
-[[Shyness]], [[Leadership]], [[Innovation]], [[Product-market fit]], [[Resilience]], [[Community]], [[Networking]], [[Entrepreneurship]], [[Fundraising]], [[Crisis leadership]], [[Purpose]], [[Entrepreneurial mindset]], [[Grief]], [[People pleasing]], [[Passion]]
+[[Innovation]], [[Leadership]], [[Resilience]], [[Networking]], [[Shyness]], [[Product-market fit]], [[Community]], [[Fundraising]], [[Entrepreneurship]], [[Comfort zone]], [[Forgiveness]], [[Crisis leadership]], [[Cancer]], [[People pleasing]], [[Public speaking]]

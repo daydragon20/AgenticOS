@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 15
+afleveringen: 16
 ---
 # Networking
 
-*Komt voor in 15 aflevering(en).*
+*Komt voor in 16 aflevering(en).*
 
 ## Hoe gasten het zien
 - Weten hoe je iets vraagt aan iemand die geen reden heeft om ja te zeggen: specifiek, onderzocht, met respect voor hun tijd. — [[0060 - Lessons From 50 Of The Worlds Greatest Minds with Jake Humphrey]]
@@ -15,6 +15,7 @@ afleveringen: 15
 - Voor haar is content netwerken; ze gaat liever niet naar netwerkevents. — [[0258 - The Money Expert From $0 to Millions In 2 Years Without Any Hard Work! Co]]
 - Hij gelooft meer in 'het beste zijn in je eigen ding' zodat anderen jou vinden dan in actief netwerken. — [[0283 - Nick Cannon How I ACCIDENTALLY Built A $1.3 Billion Business & My Ex-Wife]]
 - Relaties met assistenten van CEO's en consistente vriendelijkheid ontsluiten toegang. — [[0285 - Spotify Founder “Spotify Was A Stupid Idea!” How A 23 Year Old Shy, Under]]
+- Een lange, gedetailleerde DM aan Steven twee jaar eerder plantte een zaadje dat later sponsoring opleverde. — [[0347 - Russ Cook (Hardest Geezer) I Haven't Told The Whole Truth About Africa!,]]
 - Beter te zien als het opbouwen van vertrouwensrelaties over tijd. — [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]]
 
 ## Advies
@@ -32,6 +33,7 @@ afleveringen: 15
 - **Wees het beste in je eigen ding in plaats van te netwerken.** — Hij haat small talk en gelooft dat de technologie het werk van tussenpersonen overneemt. — [[0283 - Nick Cannon How I ACCIDENTALLY Built A $1.3 Billion Business & My Ex-Wife]] `1:10:30`
 - **Wees de makkelijkste persoon om mee te werken en maak vrienden met assistenten van beslissers.** — Assistenten zijn invloedrijk en relaties bepalen veel uitkomsten. — [[0285 - Spotify Founder “Spotify Was A Stupid Idea!” How A 23 Year Old Shy, Under]] `57:51`
 - **Zorg voor contexten waar je vreemden ontmoet.** — Het levert vrienden en mentors op en de moed om risico's te nemen. — [[0286 - The Relationships Professor “This Is An Emergency!” The Number Of Men Hav]] `23:58`
+- **Stuur een lang, doordacht bericht aan mensen die je kunnen helpen en blijf zaadjes planten.** — Russ' uitgebreide DM aan Steven en zijn werk plantten een zaadje dat later sponsors opleverde. — [[0347 - Russ Cook (Hardest Geezer) I Haven't Told The Whole Truth About Africa!,]] `47:40`
 - **Ga naar de bruiloft van een vriend die jou ooit hielp.** — Loyaliteit en timing leiden soms tot levensveranderende ontmoetingen. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `1:08:27`
 - **Investeer in positieve interacties voor je iets groots vraagt.** — Een grote poel positieve ervaringen maakt ja zeggen makkelijker. — [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]] `28:29`
 - **Bouw vertrouwensrelaties op lange termijn in plaats van te 'netwerken'.** — Luck is een lang spel en zaadjes ontkiemen later. — [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]] `1:06:40`
@@ -58,6 +60,9 @@ afleveringen: 15
 - Cannon gelooft niet in geluk maar in afstemming: je zet jezelf actief in de juiste ruimtes en stelt jezelf voor. Zo ontmoette hij Jamie Foxx op zijn 15e door hem gewoon aan te spreken. — [[0283 - Nick Cannon How I ACCIDENTALLY Built A $1.3 Billion Business & My Ex-Wife]] `14:42`
 - Platforms als YouTube geven artiesten het eigenaarschap over hun publiek, waardoor tussenpersonen minder macht hebben. Daarom denkt hij dat netwerken minder nodig wordt en je beter het beste kunt zijn in je eigen ding. — [[0283 - Nick Cannon How I ACCIDENTALLY Built A $1.3 Billion Business & My Ex-Wife]] `1:10:00`
 - Assistenten van CEO's zijn de sleutel tot het koninkrijk; door ze als mens te behandelen, beschikbaar te zijn op korte termijn en vriendelijk te blijven kreeg Ek toegang. De wereld is minder logisch en meer relationeel dan gedacht. — [[0285 - Spotify Founder “Spotify Was A Stupid Idea!” How A 23 Year Old Shy, Under]] `57:20`
+- Na de Azië-Londen-run bedacht hij dat content maken merken kan aantrekken die avonturen betalen; het duurde drie tot vier jaar om die puzzel te leggen. — [[0347 - Russ Cook (Hardest Geezer) I Haven't Told The Whole Truth About Africa!,]] `46:08`
+- Hij had Steven twee jaar eerder een lange DM gestuurd; die zag het pas later, maar het liet zien dat zaadjes planten en iets opmerkelijks doen kansen opent. Steven bracht daarna Huel en Perfect Ted in als sponsors. — [[0347 - Russ Cook (Hardest Geezer) I Haven't Told The Whole Truth About Africa!,]] `1:00:35`
+- Voor het visum in Algerije koos hij een gedurfde online campagne op Twitter ('Hail Mary') omdat alleen iemand bovenaan kon beslissen; die werd viraal, Elon Musk reageerde en Algerije bood een visum aan. — [[0347 - Russ Cook (Hardest Geezer) I Haven't Told The Whole Truth About Africa!,]] `1:40:57`
 - Luck zeilt zelden solo: het komt via andere mensen, dus je moet een bemanning werven. — [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]] `18:42`
 - Elke interactie is een druppel water: helder positief, rood negatief. Bij een lange relatie met veel heldere druppels telt één rode nauwelijks; bij een vreemde kleurt een ongepaste vraag meteen de hele poel. — [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]] `27:58`
 - Als vuistregel zijn vijf positieve interacties nodig voor elke negatieve (door Steven toegeschreven aan het 'Losada-principe'), zodat feedback beter aankomt. ⚠️ — [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]] `29:00`
@@ -67,4 +72,4 @@ afleveringen: 15
 - **Een drukke persoon goed benaderen**: Doe onderzoek naar de persoon → Maak je vraag specifiek en passiegedreven → Erken dat de persoon weinig tijd heeft → Overweeg een spraakbericht → Neem het voordeel van de twijfel als iets onhandig overkomt — [[0060 - Lessons From 50 Of The Worlds Greatest Minds with Jake Humphrey]] `1:17:00`
 
 ## Verwant
-[[Resilience]], [[Parenting]], [[Leadership]], [[Entrepreneurship]], [[Relationships]], [[Communication]], [[Purpose]], [[Mentorship]], [[Competition]], [[Self-awareness]], [[Alcohol]], [[Gratitude]], [[Culture]], [[Mental health]], [[Feedback]]
+[[Resilience]], [[Leadership]], [[Parenting]], [[Relationships]], [[Entrepreneurship]], [[Purpose]], [[Communication]], [[Mentorship]], [[Gratitude]], [[Competition]], [[Mental health]], [[Self-awareness]], [[Alcohol]], [[Culture]], [[Feedback]]

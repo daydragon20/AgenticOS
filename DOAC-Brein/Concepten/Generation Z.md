@@ -18,4 +18,4 @@ afleveringen: 2
 - Hij vindt het cliche dat Gen Z lui is niet bevestigd: zijn studenten zijn vaak getalenteerder, harder werkend en sociaal bewuster, hoewel wat verwachtingsvol; kinderen van welvarende ouders missen echter de motivatie van gebrek. — [[0190 - The Number One Reason This Generation Is Struggling Scott Galloway]] `21:22`
 
 ## Verwant
-[[Leadership]], [[Social media]], [[Company culture]], [[Technology]], [[Stress]], [[Community]], [[Loneliness]], [[Depression]], [[Feedback]], [[Parenting]], [[Why]], [[Infinite game]], [[Psychological safety]], [[360 feedback]], [[Purpose]]
+[[Feedback]], [[Loneliness]], [[Parenting]], [[Leadership]], [[Technology]], [[Company culture]], [[Depression]], [[Community]], [[Stress]], [[Social media]], [[Service to others]], [[Mindfulness]], [[Purpose]], [[360 feedback]], [[Ethical fading]]

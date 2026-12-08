@@ -13,4 +13,4 @@ afleveringen: 1
 - De periode na de verkiezingen (stemmen tellen, certificeren, nieuw Congres zetten) is het gevaarlijkst voor politiek geweld; Pape linkt dat aan januari 2021 (6 januari). — [[0630 - Iran War Expert If This Escalation Continues, 2027 Will Be Devastating!]] `03:10`
 
 ## Verwant
-[[Insurrection Act]], [[Political violence]], [[Media and government]], [[Cyber warfare]], [[Lame duck Congress]], [[Ukraine war]], [[Decision making]], [[Emergency preparedness]], [[Escalation trap]], [[Checks and balances]], [[Strait of Hormuz]], [[Air power]], [[Suicide terrorism]], [[World War III]], [[Violent populism]]
+[[Checks and balances]], [[Insurrection Act]], [[Suicide terrorism]], [[Inspired terrorism]], [[Sunk cost fallacy]], [[Lame duck Congress]], [[Violent populism]], [[Emergency preparedness]], [[Ukraine war]], [[Media and government]], [[Proxy war]], [[Decision making]], [[Strait of Hormuz]], [[Political violence]], [[Escalation trap]]

@@ -14,4 +14,4 @@ afleveringen: 2
 - Hij keek de documentaires niet: te bang voor aantijgingen waar hij niets mee kon doen, omdat ze voor ongeveer 70% waar en 30% onwaar zouden zijn en hij zich op het onware zou storten. — [[0202 - (EXCLUSIVE) Billy McFarland The Man Behind The Infamous Fyre Festival Dis]] `37:48`
 
 ## Verwant
-[[Anxiety]], [[Insecurity]], [[Accountability]], [[Trauma]], [[Self-awareness]], [[Envy]], [[Purpose]], [[Relationship patterns]], [[Leadership]], [[IBS]], [[Distress tolerance]], [[Gut-brain axis]], [[Reframing]], [[Preventive health]], [[Nutrition]]
+[[Trauma]], [[Accountability]], [[Anxiety]], [[Insecurity]], [[Self-awareness]], [[Resentment]], [[Purpose]], [[Feedback]], [[Communication]], [[Hedonic adaptation]], [[Sleep]], [[Preventive health]], [[Parenting]], [[Authenticity]], [[Friendship]]

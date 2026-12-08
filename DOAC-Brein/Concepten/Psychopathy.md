@@ -1,18 +1,20 @@
 ---
 type: concept
-afleveringen: 1
+afleveringen: 2
 ---
 # Psychopathy
 
-*Komt voor in 1 aflevering(en).*
+*Komt voor in 2 aflevering(en).*
 
 ## Hoe gasten het zien
+- Andere conditie dan malignant narcisme: geen schuldgevoel of empathie, ook niet echt begrijpen wat er fout was. — [[0329 - The Narcissism Doctor 1 In 6 People Are Narcissists!, Are Narcissists Bet]]
 - Samenstel van trekken: oppervlakkige charme, manipulatie, grandiositeit, oppervlakkige emoties, gebrek aan wroeging, impulsiviteit en regelovertreding; niet per se gewelddadig. — [[0613 - Can You Spot A Psychopath In 5 Seconds The Science Of Dark Personalities]]
 
 ## Advies
 - **Verwacht niet dat je hen verandert.** — Persoonlijkheid is duurzaam en motivatie ontbreekt. — [[0613 - Can You Spot A Psychopath In 5 Seconds The Science Of Dark Personalities]] `1:40:13`
 
 ## Inzichten
+- Malignant narcisme deelt trekken met psychopathie (kil, berekenend, genieten van andermans pijn) maar de malignante narcist weet dat hij iets verkeerds deed, de psychopaat niet; psychopathie verschilt ook in de hersenen en genetisch. — [[0329 - The Narcissism Doctor 1 In 6 People Are Narcissists!, Are Narcissists Bet]] `21:19`
 - Een kern van iemands psychopathische persoonlijkheid is in ongeveer 5 seconden af te lezen: naïeve studenten die 5 seconden van een interview met een gedetineerde zagen, scoorden redelijk gelijk aan klinici die uren interviewden. — [[0613 - Can You Spot A Psychopath In 5 Seconds The Science Of Dark Personalities]] `04:39`
 - Mensen met hoge scores op deze trekken lachten vaker met Duchenne-glimlachen terwijl ze vijandige dingen zeiden, en gebruikten veel handgebaren (illustrators); een vreemde combinatie van vrolijk gezicht en vijandige taal. — [[0613 - Can You Spot A Psychopath In 5 Seconds The Science Of Dark Personalities]] `05:42`
 - Persoonlijkheid is een patroon over tijd en context; een eerste indruk geeft een korrel waarheid, maar meer data over verschillende situaties maakt het beeld beter. — [[0613 - Can You Spot A Psychopath In 5 Seconds The Science Of Dark Personalities]] `06:46`
@@ -35,4 +37,4 @@ afleveringen: 1
 - **Vroege signalen bij een date of in een relatie**: Onderbreekt vaak maar tolereert jouw onderbreking niet → Negeert herhaaldelijk persoonlijke of professionele grenzen → Lijkt vreemd kalm zonder angst of verdriet → Treedt op als autoriteit over alles → Geeft impulsieve antwoorden → Komt hard, vijandig of wreed over → Maakt intens oogcontact alsof hij in je ziel kijkt → Mist schaamte of schuld → Praat veel over zichzelf en weinig interesse in jou → Vindt andermans moeite leuk, vervelend of saai — [[0613 - Can You Spot A Psychopath In 5 Seconds The Science Of Dark Personalities]] `1:11:04`
 
 ## Verwant
-[[Callous-unemotional traits]], [[Cognitive load]], [[Duchenne smile]], [[Confidence versus competence]], [[Boundaries]], [[Open-ended question]], [[Negotiation]], [[Leadership]], [[Fundamental attribution error]], [[Gaslighting]], [[Reward sensitivity]], [[Deception detection]], [[Social connection]], [[Grandiose narcissism]], [[Agreeableness]]
+[[Grandiose narcissism]], [[Boundaries]], [[Narcissism]], [[Parenting]], [[Gaslighting]], [[Leadership]], [[Vulnerable narcissism]], [[Dark tetrad]], [[Radical acceptance]], [[Euphoric recall]], [[Feedback]], [[Grief]], [[Workplace narcissism]], [[Malignant narcissism]], [[Verslaving]]

@@ -20,4 +20,4 @@ afleveringen: 1
 - Rio was bij West Ham en Leeds inconsistent: hij trainde hard maar ging 4-5 keer per week uit en wist weinig van wedstrijden. Door te kopieren van winnaars bij United besefte hij dat hij met een uitgaansleven altijd van lager niveau zou starten dan zijn concurrenten, en veranderde hij. — [[0076 - Rio Ferdinand Reveals The Training Ground & Dressing Room Secrets That Ma]] `52:28`
 
 ## Verwant
-[[Ego]], [[Teamwork]], [[Self-talk]], [[Culture]], [[Mentoring]], [[Identity]], [[Pressure]], [[Vulnerability]], [[Grief]], [[Alcohol]], [[Consistency]], [[Creativity]], [[Leadership]], [[Time management]], [[Mental health]]
+[[Compartmentalization]], [[Culture]], [[Alcohol]], [[Mental health]], [[Relationships]], [[Ego]], [[Grief]], [[Exercise]], [[Non-negotiables]], [[Mentoring]], [[Communication]], [[Consistency]], [[Motivation]], [[Parenting]], [[Creativity]]

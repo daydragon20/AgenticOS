@@ -23,4 +23,4 @@ afleveringen: 2
 - Zoe vond in korte tijd 4000 nieuwe microbensoorten; toekomstig onderzoek kan combinaties voorspellen die kanker of hartziekte voorkomen of de werking van medicatie en hormoontherapie versterken. — [[0287 - The Food Doctor Extra Protein Is Making You Fatter! The 6 Food Lies Every]] `1:39:15`
 
 ## Verwant
-[[Artificial sweetener]], [[Plant diversity]], [[Coffee]], [[Ultra-processed food]], [[Circadian rhythm]], [[Fermented food]], [[Gut microbiome]], [[Calorie counting]], [[Intermittent fasting]], [[Vitamin supplement]], [[Probiotics]], [[Gut-brain axis]], [[Glucose spike]], [[Food industry lobbying]], [[Ketogenic diet]]
+[[Circadian rhythm]], [[Artificial sweetener]], [[Fermented food]], [[Coffee]], [[Plant diversity]], [[Gut microbiome]], [[Calorie counting]], [[Ultra-processed food]], [[Gut-brain axis]], [[Exercise]], [[Glucose spike]], [[Ketogenic diet]], [[Epidemiology]], [[Gluten intolerance]], [[Sugar]]

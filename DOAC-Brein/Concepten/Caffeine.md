@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 11
+afleveringen: 14
 ---
 # Caffeine
 
-*Komt voor in 11 aflevering(en).*
+*Komt voor in 14 aflevering(en).*
 
 ## Hoe gasten het zien
 - Gevoeligheid is genetisch; een hoge halfwaardetijd, maar niet per se problematisch in de ochtend. — [[0065 - The Secret To A Good Nights Sleep with Stephanie Romiszewski]]
@@ -16,6 +16,8 @@ afleveringen: 11
 - Psychoactieve stof met ongeveer 5 uur halfwaardetijd; de gast ziet cafeine, niet koffie, als de bron van toekomstige maatschappelijke twijfel. — [[0300 - The Coffee Expert The Surprising Link Between Coffee, Mental Health, Depr]]
 - Binnen 8-12 uur voor het slapengaan verstoort het inslapen en fragmenteert het de slaap. — [[0313 - The Fitness Scientist Even A Little Alcohol Is Hurting Your Health!, Late]]
 - Blokkeert adenosinereceptor en stimuleert metabolisme; matig gebruik is prima, te veel kan oxidatieve stress veroorzaken. — [[0319 - Harvard Psychiatrist THIS Food Is Causing The Mental Health Crisis! - Chr]]
+- Verbetert cognitie en prestaties; voorzichtig timen omdat het slaap kan verstoren. — [[0333 - The Calories Expert Health Experts Are Wrong About Calories! The Surprisi]]
+- Blijft lang in lichaam en brein hangen (halfwaardetijd ± 6 uur) en verstoort daardoor de slaap van veel vrouwen. — [[0359 - The Menopause Doctor This Diet Delays Menopause! They're Lying To You Abo]]
 - Ergogeen hulpmiddel dat slaaptekort deels compenseert maar niet de volle prestatie terugbrengt; goed uitgerust plus cafeïne is het best. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]]
 
 ## Advies
@@ -36,6 +38,9 @@ afleveringen: 11
 - **Overweeg de eerste koffie uit te stellen na het opstaan.** — Om de adenosinecrash te verzachten door eerst de opgebouwde adenosine te laten wegvloeien. — [[0300 - The Coffee Expert The Surprising Link Between Coffee, Mental Health, Depr]] `23:29`
 - **Drink geen cafeïne binnen 8-12 uur voor je beoogde slaaptijd.** — Voorkomt vertraagd inslapen en gefragmenteerde slaap. — [[0313 - The Fitness Scientist Even A Little Alcohol Is Hurting Your Health!, Late]] `1:00:01`
 - **Gebruik cafeïne in matige hoeveelheid en niet in de middag.** — Te veel stimulatie kan oxidatieve stress geven; middagcafeïne verstoort slaap. — [[0319 - Harvard Psychiatrist THIS Food Is Causing The Mental Health Crisis! - Chr]] `1:28:26`
+- **Stop met melatonine en overmatig laat cafeïne als je in een cyclus van slecht slapen zit.** — Hoge melatonine de ochtend erna zorgt voor sedatie. — [[0328 - The Muscle Growth Doctor The Anti-Ageing Cure No One Is Talking About!, E]] `39:13`
+- **Gebruik cafeine als prestatie- of denkhulp en stop ongeveer negen uur voor het slapen.** — Verbetert cognitie en prestatie; de meeste cafeine is na negen uur uit je systeem, al kan een ochtenddosis slaap nog beinvloeden. — [[0333 - The Calories Expert Health Experts Are Wrong About Calories! The Surprisi]] `1:18:36`
+- **Drink geen koffie na de vroege middag en overweeg decaf.** — Cafeïne verstoort slaap en daarmee de hersenreiniging. — [[0359 - The Menopause Doctor This Diet Delays Menopause! They're Lying To You Abo]] `1:14:28`
 - **Wees uitgerust én gecafeïneerd als je beste prestatie wilt, en vertrouw niet op cafeïne om slaaptekort goed te maken.** — Cafeïne brengt je terug naar normaal, niet naar het niveau van uitgerust plus cafeïne. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `35:41`
 
 ## Inzichten
@@ -79,6 +84,8 @@ afleveringen: 11
 - Hoffmann verwacht dat we in de toekomst bewuster met cafeine omgaan en minder, maar betere koffie drinken, wat hij prima vindt. — [[0300 - The Coffee Expert The Surprising Link Between Coffee, Mental Health, Depr]] `01:04:53`
 - Cafeïne binnen 8-12 uur voor bedtijd verstoort inslapen en fragmenteert slaap, zelfs als je moe genoeg bent om in te slapen. — [[0313 - The Fitness Scientist Even A Little Alcohol Is Hurting Your Health!, Late]] `1:00:01`
 - Cafeïne blokkeert de adenosinereceptor en stimuleert hersenmetabolisme, wat bij sloomheid kan helpen; te veel kan oxidatieve stress en mitochondriale disfunctie geven. Palmer vergelijkt het met gas en rem: cafeïne, glucose, alcohol en marihuana zijn gas of rem voor cellen en je kunt overschieten. — [[0319 - Harvard Psychiatrist THIS Food Is Causing The Mental Health Crisis! - Chr]] `1:25:15`
+- Cafeine zou cortisol verhogen en buikvet geven, maar de uitkomstdata laten een neutraal tot positief effect op lichaams-, visceraal en leververvet zien. — [[0333 - The Calories Expert Health Experts Are Wrong About Calories! The Surprisi]] `1:44:50`
+- Cafeïne verlaat het lichaam langzaam (halfwaardetijd 6 uur, volledig weg na ± 12 uur); koffie om 14:00 zit om 22:00 nog voor een kwart in het systeem en verstoort slaap. ⚠️ — [[0359 - The Menopause Doctor This Diet Delays Menopause! They're Lying To You Abo]] `1:14:28`
 - Cafeïne herstelt prestatie bij slaaptekort naar normaal, maar niet naar het hogere niveau van uitgerust plus cafeïne; je voelt je even goed, maar presteert slechter (meta-analyse onder leiding van collega Ben House). — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `35:41`
 - Kafeïne van 200 tot 400 mg per dag hangt correlatief samen met minder dementie, niet causaal bewezen. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `2:03:11`
 
@@ -89,4 +96,4 @@ afleveringen: 11
 - **Cafeïne-reset**: Neem af en toe een week vrij van cafeïnehoudende koffie en drink decaf → Zie hoe het afhankelijkheid doorbreekt en gevoeligheid herstelt → Introduceer cafeïne daarna weer — [[0223 - The No.1 Health Expert The One Food (WE ALL EAT) That's Slowly Hurting Us]] `1:20:11`
 
 ## Verwant
-[[Sleep]], [[Circadian rhythm]], [[Anxiety]], [[Depression]], [[Cortisol]], [[Melatonin]], [[Longevity]], [[Mental health]], [[Vitamin D]], [[Trauma]], [[Adenosine]], [[Gratitude]], [[Insulin resistance]], [[REM sleep]], [[Sleep debt]]
+[[Sleep]], [[Circadian rhythm]], [[Melatonin]], [[Anxiety]], [[Longevity]], [[Trauma]], [[Vitamin D]], [[Depression]], [[Cortisol]], [[Mental health]], [[Sleep debt]], [[Adenosine]], [[Gratitude]], [[Exercise]], [[Ketogenic diet]]

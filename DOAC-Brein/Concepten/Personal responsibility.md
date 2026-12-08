@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 13
+afleveringen: 14
 ---
 # Personal responsibility
 
-*Komt voor in 13 aflevering(en).*
+*Komt voor in 14 aflevering(en).*
 
 ## Hoe gasten het zien
 - Nemen van verantwoordelijkheid voor je eigen leven en reactie; niemand kan je kwetsen als je besluit dat niet toe te laten. — [[0073 - A Billionaire’s Guide To Healing Your Mind And Extending Your Life - Chri]]
@@ -20,6 +20,7 @@ afleveringen: 13
 - Weten dat je iets kunt doen en veranderen; waar en optimistisch; 'booze don't block dunks'. — [[0146 - Tom Bilyeu From Broke & Sleeping On The Floor To A $1 Billion Business]]
 - Zelf bepalen wat je nu doet met wat je overkwam; de sleutel tot haar blijvende nuchterheid. — [[0160 - Victimhood & Self-sabotage Is Destroying The World In 2022 Africa Brooke]]
 - Je moet zelf aan het stuur zitten; manifestatie als idee ontneemt mensen volgens hem het besef dat werk en verantwoordelijkheid nodig zijn. — [[0229 - Cole Sprouse My Narcissistic Mum Sacrificed My Childhood For Fame!]]
+- Verantwoordelijkheid als 'ability to respond', het tegenovergestelde van slachtofferschap. — [[0362 - Wim Hof They’re Lying To You About Disease & Inflammation!]]
 
 ## Advies
 - **Beslis zelf of je je gekwetst voelt en werk aan jezelf en je omgeving, niet aan het veranderen van anderen.** — Niets kan je kwetsen als je besluit dat niet toe te laten. — [[0073 - A Billionaire’s Guide To Healing Your Mind And Extending Your Life - Chri]] `27:24`
@@ -37,6 +38,7 @@ afleveringen: 13
 - **Neem persoonlijke verantwoordelijkheid voor wat je nu doet, zonder de omstandigheden te ontkennen.** — Externe schuld hield haar in verslaving; verantwoordelijkheid hielp haar de achtste keer nuchter blijven. — [[0160 - Victimhood & Self-sabotage Is Destroying The World In 2022 Africa Brooke]] `43:39`
 - **Vecht tegen etiketten en gatekeeping en zoek de zijdeur.** — Niemand anders vecht voor je als je het zelf niet doet. — [[0229 - Cole Sprouse My Narcissistic Mum Sacrificed My Childhood For Fame!]] `1:15:09`
 - **Kies richting maar werk er zelf aan in plaats van alleen te manifesteren.** — Manifestatie alleen is onvoldoende; geluk, omstandigheden en werk bepalen het resultaat. — [[0229 - Cole Sprouse My Narcissistic Mum Sacrificed My Childhood For Fame!]] `1:11:33`
+- **Neem verantwoordelijkheid (ability to respond) in plaats van slachtofferschap.** — Het geeft een gevoel van regie dat naar andere levensgebieden doorwerkt. — [[0362 - Wim Hof They’re Lying To You About Disease & Inflammation!]] `1:16:06`
 
 ## Inzichten
 - Hij ziet toxic positivity en een victimhood-cultuur als misplaatst: je kunt in elk moment beslissen of je gekwetst raakt, en niets kan je kwetsen als je dat besluit. — [[0073 - A Billionaire’s Guide To Healing Your Mind And Extending Your Life - Chri]] `27:24`
@@ -85,10 +87,11 @@ afleveringen: 13
 - Verantwoordelijkheid is politiek beladen geraakt, terwijl de gedachte dat er niets te controleren valt het engste is; geloven dat je iets kunt doen is bevrijdend en goed voor je optimisme. — [[0160 - Victimhood & Self-sabotage Is Destroying The World In 2022 Africa Brooke]] `45:40`
 - Een ander kan niet worden gered tenzij die zelf kiest; het kost twee om te dansen. Cole gaf zichzelf vroeger de schuld van alle gestuurde relaties tot hij inzag dat de ander ook moet meedoen. — [[0229 - Cole Sprouse My Narcissistic Mum Sacrificed My Childhood For Fame!]] `52:56`
 - Manifesteren is overschat: een richting kiezen helpt, maar je moet daarna zelf rijden; geluk, omstandigheden en hard werk spelen mee. Het idee ontneemt mensen het besef van persoonlijke verantwoordelijkheid. ⚠️ — [[0229 - Cole Sprouse My Narcissistic Mum Sacrificed My Childhood For Fame!]] `1:11:03`
+- Slachtofferschap verdwijnt als je ervaart dat je zelf het stuur hebt: één ademsessie plus een ijsbad geeft mensen het gevoel dat ze op stress kunnen reageren, wat een dominoeffect heeft op andere uitdagingen. — [[0362 - Wim Hof They’re Lying To You About Disease & Inflammation!]] `1:16:06`
 
 ## Protocollen
 - **De drie vragen van de geluksflowchart (Mo Gawdat)**: Voel en benoem de emotie (bijv. ik ben boos). → Vraag 1: is mijn gedachte waar? Zo niet, laat los. → Vraag 2: kan ik er iets aan doen? Zo ja, doe het nu (bijv. vraag je partner te praten). → Vraag 3: kan ik het accepteren zonder me over te geven? Accepteer en commit je om je leven beter te maken ondanks of dankzij wat er gebeurde. — [[0104 - Life Changing Lessons From 100 Of The World’s Greatest Minds]] `53:40`
 - **Beslissen of je moet breken met baan of relatie**: Erken je risico en kijk waar je over vijf jaar staat. → Vraag of je twee maanden kunt overleven. → Als het niet kan, minimaliseer risico en leer je kinderen om hun leven niet te verspillen. — [[0120 - James Smith How To Create The Life You’ve Always Wanted]] `43:47`
 
 ## Verwant
-[[Resilience]], [[Communication]], [[Vulnerability]], [[Mental health]], [[Social media]], [[Cancel culture]], [[Trauma]], [[Happiness]], [[Identity]], [[Therapy]], [[Emotional regulation]], [[Comparison]], [[Relationships]], [[Self-awareness]], [[Victimhood]]
+[[Resilience]], [[Communication]], [[Trauma]], [[Vulnerability]], [[Mental health]], [[Social media]], [[Cancel culture]], [[Purpose]], [[Happiness]], [[Emotional regulation]], [[Relationships]], [[Grief]], [[Comparison]], [[Therapy]], [[Identity]]

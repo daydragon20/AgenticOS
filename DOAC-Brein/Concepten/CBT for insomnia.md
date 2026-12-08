@@ -20,4 +20,4 @@ afleveringen: 1
 - **Sleep restriction therapy (CBT voor insomnia)**: Bepaal hoeveel tijd je in bed ligt versus slaapt → Beperk tijd in bed tot de werkelijke slaaptijd, nooit onder 5 uur → Houd dit ongeveer een week strikt vol → Als je ongeveer 90 procent van die tijd slaapt, voeg langzaam tijd toe → Leer ondertussen de mythen en feiten over slaap en werk daarna aan balans overdag — [[0065 - The Secret To A Good Nights Sleep with Stephanie Romiszewski]] `24:49`
 
 ## Verwant
-[[Mindset]], [[Sleep restriction therapy]], [[REM sleep]], [[Insomnia]], [[Lucid dreaming]], [[Caffeine]], [[Longevity]], [[Sleep drive]], [[Sleep]], [[Sleeping pills]], [[Sleep hygiene]], [[Mental health]], [[Circadian rhythm]], [[Anxiety]], [[Routine]]
+[[Circadian rhythm]], [[Mental health]], [[Sleep drive]], [[Lucid dreaming]], [[Sleep opportunity]], [[Sleep restriction therapy]], [[Sleep]], [[Sleep hygiene]], [[Caffeine]], [[Sleep debt]], [[Anxiety]], [[Sleep tracking]], [[Sleeping pills]], [[Melatonin and cortisol]], [[Longevity]]

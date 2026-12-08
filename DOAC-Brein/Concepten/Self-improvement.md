@@ -16,4 +16,4 @@ afleveringen: 2
 - Voortgang is wat telt: kijk of je de laatste vijf jaar beter bent geworden in je zwakke punten; je wordt nooit perfect. — [[0286 - The Relationships Professor “This Is An Emergency!” The Number Of Men Hav]] `01:00:52`
 
 ## Verwant
-[[Dating]], [[Alcohol]], [[Pornography]], [[Resilience]], [[Relationships]], [[Loneliness]], [[Parenting]], [[Networking]], [[Sexual communication]], [[Body language]], [[Cognitive bias]], [[Customer avatar]], [[Mortality]], [[Therapy]], [[Compatibility]]
+[[Alcohol]], [[Relationships]], [[Loneliness]], [[Pornography]], [[Resilience]], [[Networking]], [[Dating]], [[Parenting]], [[Lagging metrics]], [[Stress response]], [[Paradox of choice]], [[Chemistry]], [[Social comparison]], [[Communication]], [[Social connection]]

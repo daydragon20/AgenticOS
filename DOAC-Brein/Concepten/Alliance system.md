@@ -27,4 +27,4 @@ afleveringen: 1
 - **Een situatie beheersen (Koude Oorlog-model)**: Erken dat je het probleem niet kunt oplossen. → Gebruik sancties om de groei van de tegenstander te beperken. → Maximaliseer de groei binnen je eigen bondgenotensysteem. → Verspreid accurate informatie, geen propaganda. → Wacht op een generatiewissel waarin de ander kan herbeoordelen. — [[0628 - 90 Million People Why Iran Is The Most Incompetent War In Human History]] `12:27`
 
 ## Verwant
-[[Democratic core]], [[Economic growth]], [[Dictatorship]], [[Deterrence]], [[Problem vs situation]], [[Levels of war]], [[Sanctions]], [[Limited vs unlimited objectives]], [[Disinformation]], [[Maritime order]], [[Pivotal error]], [[American hubris]], [[Rules-based order]], [[Death ground]], [[Compounding wealth]]
+[[American hubris]], [[Death ground]], [[Norms]], [[Problem vs situation]], [[Democratic core]], [[Nuclear proliferation]], [[Compounding wealth]], [[Half-court tennis]], [[Monopsony]], [[Institution building]], [[Economic growth]], [[Levels of war]], [[Disinformation]], [[Continentalism]], [[Maritime order]]

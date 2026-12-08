@@ -15,4 +15,4 @@ afleveringen: 2
 - AGI is vaag en volgens de gast zeker al min of meer bereikt (Claude Code als kleine medewerker); superintelligentie is scherper gedefinieerd als beter dan de beste mensen op alles, sneller en goedkoper. — [[0597 - Will AI Take Your Job Before 2030 OpenAI Whistleblower's Warning!]] `26:19`
 
 ## Verwant
-[[Control problem]], [[Job displacement]], [[Climate change]], [[Emergent properties]], [[Creativity]], [[Cybersecurity]], [[Ethics]], [[Artificial intelligence]], [[Abundance mindset]], [[Social media]], [[Singularity]], [[Universal basic income]], [[Prisoner's dilemma]], [[Regulation]], [[Hope]]
+[[Artificial intelligence]], [[Loneliness]], [[Alignment]], [[Prisoner's dilemma]], [[Detachment]], [[Parenting]], [[Hope]], [[Creativity]], [[Abundance mindset]], [[Singularity]], [[Emergent properties]], [[Emergency]], [[Cybersecurity]], [[Control problem]], [[Ethics]]

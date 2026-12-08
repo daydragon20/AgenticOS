@@ -17,4 +17,4 @@ afleveringen: 1
 - Pesten kan veranderen als mensen de anatomie ervan begrijpen en vroeg ingrijpen; Cuddy vergelijkt het met racisme en seksisme, waar culturele acceptatie veranderde. — [[0277 - The Body Language Expert 4 Body Language Tricks That Will Make Them Love]] `1:22:05`
 
 ## Verwant
-[[Body language]], [[Facial feedback]], [[Attraction]], [[Culture]], [[Scarcity mindset]], [[Longevity]], [[Negotiation]], [[Confidence]], [[Leadership]], [[Power pose]], [[Active listening]], [[Bullying]], [[Sense of power]], [[Self-affirmation]], [[Upward spiral]]
+[[Self-story]], [[Self-perception theory]], [[Sense of power]], [[Culture]], [[Workplace]], [[Upward spiral]], [[Power pose]], [[Public speaking]], [[Self-affirmation]], [[Surge capacity]], [[Deception detection]], [[Facial feedback]], [[Body language]], [[Authenticity]], [[Leadership]]

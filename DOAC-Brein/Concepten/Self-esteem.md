@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 19
+afleveringen: 22
 ---
 # Self-esteem
 
-*Komt voor in 19 aflevering(en).*
+*Komt voor in 22 aflevering(en).*
 
 ## Hoe gasten het zien
 - Volgens Syed overschat en fragiel: wie alleen succes ervaart, stort in bij het eerste echte falen. — [[0084 - World Leading Mindset Expert How To Reach Your Full Potential - Matthew S]]
@@ -23,6 +23,9 @@ afleveringen: 19
 - Laag zelfbeeld leidt tot keuzes voor externe bevestiging die je anders niet had gemaakt. — [[0248 - Mia Khalifa's Heart Breaking Reality Of Being Controlled By The Adult Ind]]
 - Wie zijn eigen waarden schendt, verliest zelfvertrouwen en zelfrespect in omgekeerde verhouding. — [[0273 - How I Manipulated The World's Richest Men “They Lost $100 Million In One]]
 - Wat je van jezelf vindt; mensen prikken er gaten in met 'niet goed genoeg'. — [[0282 - The No.1 Celebrity Therapist The WEIRD Trick To Get Your Sex Life Back, F]]
+- Zelfwaardering; hoge zelfwaardering vermindert behoefte aan externe validatie en leidt tot betere partnerkeuze. — [[0321 - Paul Brunson The 7030 Body Shape Is Scientifically The Most Sexy, The ONE]]
+- Zelfwaardering komt uit de persoon worden die dingen doet (naar de sportschool gaan), niet uit het resultaat. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]]
+- Rebel haalde zelfwaarde vooral uit prestaties en lof (tien op alles, prijzen), omdat emoties thuis niet werden uitgesproken. — [[0348 - Rebel Wilson I Experimented With Ozempic! Childhood Trauma Was The Reason]]
 
 ## Advies
 - **Bouw veerkracht op in plaats van zelfvertrouwen, bij jezelf en je kinderen.** — Zelfvertrouwen gebaseerd op steeds slagen is fragiel; veerkracht laat je blijven proberen. — [[0084 - World Leading Mindset Expert How To Reach Your Full Potential - Matthew S]] `01:27:30`
@@ -44,6 +47,8 @@ afleveringen: 19
 - **Zoek zelfwaarde in jezelf, niet in anderen of succes buiten je.** — Zelfwaarde kun je niet vinden bij anderen en kun je niet faken; anderen voelen het. — [[0282 - The No.1 Celebrity Therapist The WEIRD Trick To Get Your Sex Life Back, F]] `52:29`
 - **Voed kinderen op met zelfwaardering als hoofddoel.** — Kinderen met goede zelfwaarde kiezen partners en relaties met goede zelfwaarde. — [[0282 - The No.1 Celebrity Therapist The WEIRD Trick To Get Your Sex Life Back, F]] `53:30`
 - **Zeg dagelijks 'ik ben genoeg'.** — Zonder die overtuiging zoek je meer chocola, volgers, drank en shopping. — [[0282 - The No.1 Celebrity Therapist The WEIRD Trick To Get Your Sex Life Back, F]] `1:18:54`
+- **Bouw zelfwaardering op met kleine, haalbare acties.** — Zelfwaardering verkleint behoefte aan externe validatie en verbetert partnerkeuze. — [[0321 - Paul Brunson The 7030 Body Shape Is Scientifically The Most Sexy, The ONE]] `55:52`
+- **Houd kleine beloften aan jezelf.** — Elke gehouden of gebroken belofte schrijft aan je zelfbeeld; consistentie bouwt gewoonten. — [[0321 - Paul Brunson The 7030 Body Shape Is Scientifically The Most Sexy, The ONE]] `57:28`
 
 ## Inzichten
 - Een enkele negatieve opmerking uit je jeugd kan je leven lang je grootste zwakte worden; Joe droeg jaren geen bril nadat een meisje zei dat hij er suf mee uitzag, en zijn tanden werden een complex. — [[0061 - Joe Wicks on Addiction, Childhood Trauma, Depression And World Domination]] `21:43`
@@ -113,9 +118,22 @@ afleveringen: 19
 - De taak van school en ouderschap is kinderen met goede zelfwaardering opvoeden; dat is belangrijker dan Latijn, sport of een goede school. — [[0282 - The No.1 Celebrity Therapist The WEIRD Trick To Get Your Sex Life Back, F]] `53:30`
 - Peer leerde 16.000 therapeuten dat er maar drie dingen mis zijn bij elke cliënt: 'ik ben anders en kan niet verbinden', 'ik wil iets dat niet beschikbaar is' en 'ik ben niet genoeg'. — [[0282 - The No.1 Celebrity Therapist The WEIRD Trick To Get Your Sex Life Back, F]] `55:33`
 - De zin 'ik ben genoeg' verandert levens; zonder die overtuiging zoek je meer chocola, volgers, drank of shopping. — [[0282 - The No.1 Celebrity Therapist The WEIRD Trick To Get Your Sex Life Back, F]] `1:18:54`
+- Mannen worstelen: eenzaamheid, werkloosheid, lage opleiding en 'sedatie' (drugs, porno). Uit Tinder-onderzoek: het grootste obstakel voor mannen om een partner te vinden is angst voor afwijzing, wat wijst op zelfwaardering. — [[0321 - Paul Brunson The 7030 Body Shape Is Scientifically The Most Sexy, The ONE]] `31:48`
+- Hoge zelfwaardering verkleint de behoefte aan een uiterlijk 'trofee'-partner; wie lage zelfwaardering heeft, zoekt validatie van de maatschappij via het uiterlijk van een partner. — [[0321 - Paul Brunson The 7030 Body Shape Is Scientifically The Most Sexy, The ONE]] `52:12`
+- Zelfwaardering bouw je door acties: kleine beloften aan jezelf nakomen (op tijd opstaan), zelfcompassie, kleine meesterschap en omgang met mensen met hoge zelfwaardering. Elke gebroken belofte is een regel in je levensverhaal. — [[0321 - Paul Brunson The 7030 Body Shape Is Scientifically The Most Sexy, The ONE]] `55:21`
+- Narcissisten en psychopaten zijn het succesvolst in speed dating omdat ze zelfverzekerd lijken en willen liegen. Mensen met lage zelfwaardering zijn het meest vatbaar. ⚠️ — [[0321 - Paul Brunson The 7030 Body Shape Is Scientifically The Most Sexy, The ONE]] `1:48:59`
+- Niet het bereiken maar het najagen maakt gelukkig: het gaat om wie je wordt onderweg, niet om het doel of de reis zelf. Het leven is zelf-opgelegd werk na school. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `05:42`
+- Zelfwaardering komt niet van de zespack maar van het soort mens zijn dat naar de sportschool gaat; niet van de special maar van de persoon die hem maakt. Het gewicht wordt niet lichter, je rug wordt sterker. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `11:56`
+- Je zelfwaardering moet vooral op karakter (wat je zelf van jezelf weet) rusten en weinig op reputatie (wat de wereld denkt). — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `01:01:27`
+- Zelfwaarde haalde ze uit prestaties en lof, omdat gevoelens thuis niet werden uitgesproken; Steven stelt dat kinderen niet met perfect zelfvertrouwen geboren worden en dat het ontbreken van bevestiging genoeg kan zijn. — [[0348 - Rebel Wilson I Experimented With Ozempic! Childhood Trauma Was The Reason]] `20:26`
+- Kleine microervaringen (niet gekozen worden, altijd achteraan staan, opmerkingen) tellen op tot het gevoel dat je niet goed genoeg bent, zonder één specifieke aanleiding. — [[0348 - Rebel Wilson I Experimented With Ozempic! Childhood Trauma Was The Reason]] `21:30`
+- Ze deed bewust brutale dingen op school om aandacht en reputatie te krijgen, tegen haar natuur in; volgens haar was dit nodig om gezien te worden en leidde het tot populariteit, waarna ze dat niet meer nodig had. — [[0348 - Rebel Wilson I Experimented With Ozempic! Childhood Trauma Was The Reason]] `25:42`
+- Na het afvallen kreeg ze veel positieve aandacht (deuren die opengehouden werden, boodschappen gedragen) wat ze zag als 'positief vooroordeel' voor aantrekkelijke mensen; ze vond het moeilijk om niet van die validatie te gaan houden. — [[0348 - Rebel Wilson I Experimented With Ozempic! Childhood Trauma Was The Reason]] `1:16:09`
+- Het donkerste punt in haar leven was op 13: ze voelde zich onbemind en onwaardig en leefde geïsoleerd in de bush. — [[0348 - Rebel Wilson I Experimented With Ozempic! Childhood Trauma Was The Reason]] `1:25:34`
 
 ## Protocollen
 - **Wie ben ik: de blanco bladzijde**: Pak een blanco vel papier → Schrijf op wie je wilt zijn en welk gedrag je wilt, niet wat je niet wilt → Herken dat afwijkingen interferentie zijn van chimp of computer → Bouw daarop: identificeer wat niet bij jou past en pak dat aan — [[0215 - The Mindset Doctor The Secret Man Behind The World's Top Performers Steve]] `1:12:06`
+- **Zelfwaardering opbouwen**: Oefen zelfcompassie: journalen, mediteren of bewegen → Zet haalbare doelen en haal ze → Leer iets kleins tot meesterschap (bijvoorbeeld piano) → Omring je met mensen met hoge zelfwaardering → Houd dagelijks kleine beloften aan jezelf — [[0321 - Paul Brunson The 7030 Body Shape Is Scientifically The Most Sexy, The ONE]] `55:52`
 
 ## Verwant
-[[Parenting]], [[Resilience]], [[Trauma]], [[Therapy]], [[Social media]], [[Communication]], [[Grief]], [[Happiness]], [[Purpose]], [[Motivation]], [[Emotional regulation]], [[Relationships]], [[Anxiety]], [[Confidence]], [[Mental health]]
+[[Parenting]], [[Resilience]], [[Trauma]], [[Purpose]], [[Communication]], [[Therapy]], [[Happiness]], [[Grief]], [[Social media]], [[Anxiety]], [[Confidence]], [[Emotional regulation]], [[Mental health]], [[Relationships]], [[Motivation]]

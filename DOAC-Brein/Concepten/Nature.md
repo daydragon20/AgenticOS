@@ -36,4 +36,4 @@ afleveringen: 6
 - **Awe-wandeling**: Ga naar buiten en loop in een rustig tempo → Pauzeer en haal diep adem, synchroniseer met je voetstappen → Kijk naar kleine dingen, zoals de reflectie in een mok → Kijk daarna uit over de weidsheid van de stad, natuur of lucht → Herhaal wekelijks (in de studie acht weken) — [[0219 - The Happy Life Scientist How To FINALLY Beat Stress, Worry & Uncertainty!]] `12:22`
 
 ## Verwant
-[[Loneliness]], [[Creativity]], [[Anxiety]], [[Burnout]], [[Addiction]], [[Monogamy]], [[Purpose]], [[Social connection]], [[Sleep]], [[Mental health]], [[Spirituality]], [[Social media]], [[Entrepreneurship]], [[Relationship]], [[Fame]]
+[[Loneliness]], [[Creativity]], [[Anxiety]], [[Burnout]], [[Addiction]], [[Purpose]], [[Social connection]], [[Monogamy]], [[Mental health]], [[Sleep]], [[Entrepreneurship]], [[Spirituality]], [[Social media]], [[Fame]], [[Relationship]]

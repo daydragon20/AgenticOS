@@ -21,4 +21,4 @@ afleveringen: 2
 - Voor inzicht en creativiteit laad je eerst alle data over het probleem in het hoofd (netwerken actief), loop je dan weg: nieuwe prikkels laten netwerken loskomen en nieuwe kruisen, wat het inzicht geeft. Het 'probleemstadium' van het brein is niet het 'oplossingsstadium'. — [[0624 - Neuroscientist Dr Sahar Yousef How to Break Phone Addiction and Focus]] `1:31:00`
 
 ## Verwant
-[[Social connection]], [[Relative age effect]], [[Intermittent fasting]], [[Longevity]], [[Personal responsibility]], [[Deliberate practice]], [[Mental health]], [[Objectivity]], [[Age discrimination]], [[Genetics]], [[Performance anxiety]], [[Upward social comparison]], [[Cancel culture]], [[NAD]], [[Luck]]
+[[Social connection]], [[Objectivity]], [[Comfort zone]], [[Relative age effect]], [[Hair loss]], [[Mental health]], [[Obesity]], [[Self-awareness]], [[Genetics]], [[Infidelity]], [[Autophagy]], [[Biohacking]], [[Upward social comparison]], [[Performance anxiety]], [[Intermittent fasting]]

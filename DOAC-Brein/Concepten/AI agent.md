@@ -23,4 +23,4 @@ afleveringen: 2
 - 10.000 OpenAI-agents losten samen een Millennium-probleem op (wat een jaar geleden onmogelijk was); OpenAI kreeg samenwerking tussen agents pas dit jaar werkend. We zitten in de snelste technologische versnelling ooit. ⚠️ — [[0622 - AI Whistleblower We Haven't Trained Them To Be Good Or Ethical!]] `1:36:01`
 
 ## Verwant
-[[Recursive self-improvement]], [[Reward hacking]], [[Superintelligence]], [[AI alignment]], [[Deception]], [[Sandbox escape]], [[Technological unemployment]], [[Agentic AI]], [[AI regulation]], [[P(doom)]], [[Zero-day exploit]], [[Treacherous turn]], [[Narrow AI]], [[Large language model]], [[Compute governance]]
+[[Superintelligence]], [[Recursive self-improvement]], [[Reward hacking]], [[AI alignment]], [[Deception]], [[AI control problem]], [[Technological unemployment]], [[Large language model]], [[S-curve]], [[Agentic AI]], [[Zero-day exploit]], [[Chain-of-thought monitoring]], [[Fast takeoff]], [[Compute governance]], [[Sandbox escape]]

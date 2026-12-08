@@ -41,4 +41,4 @@ afleveringen: 2
 - **Drie signalen van liegen**: Weinig of dubbelzinnige informatie → Weinig verifieerbare details → Zichtbare cognitieve inspanning (langzaam praten, 'eh', frons) — [[0613 - Can You Spot A Psychopath In 5 Seconds The Science Of Dark Personalities]] `10:20`
 
 ## Verwant
-[[Negotiation]], [[Leadership]], [[Body language]], [[Facial feedback]], [[Attraction]], [[Culture]], [[Scarcity mindset]], [[Longevity]], [[Confidence]], [[Power pose]], [[Active listening]], [[Bullying]], [[Sense of power]], [[Self-affirmation]], [[Upward spiral]]
+[[Leadership]], [[Negotiation]], [[Self-story]], [[Self-perception theory]], [[Sense of power]], [[Culture]], [[Workplace]], [[Upward spiral]], [[Power pose]], [[Public speaking]], [[Self-affirmation]], [[Surge capacity]], [[Facial feedback]], [[Body language]], [[Authenticity]]

@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 18
+afleveringen: 20
 ---
 # Remote work
 
-*Komt voor in 18 aflevering(en).*
+*Komt voor in 20 aflevering(en).*
 
 ## Hoe gasten het zien
 - Thuiswerken is volgens Bruce voor veel mensen positief, maar tast de collectieve energie en verbondenheid aan. — [[0067 - The Secret To Loving Your Work with Bruce Daisley]]
@@ -22,6 +22,8 @@ afleveringen: 18
 - Shopify werkt 'digital by design': werken waar je wilt, maar minstens één keer per kwartaal fysiek met je team. — [[0245 - Shopify President How To Become A Millionaire For The Price Of A Starbuck]]
 - Thuiswerken verandert sociale verbinding; structuur en bewuste connectie zijn nodig. — [[0246 - 7 Life-changing Lessons From The Longest Ever Study On Health & Happiness]]
 - Thuiswerk is een unlock voor verzorgers, maar jongeren missen ontmoetingen op kantoor. — [[0286 - The Relationships Professor “This Is An Emergency!” The Number Of Men Hav]]
+- Na de pandemie vragen mensen zich af waarom ze 40 uur aan een ongeliefde baan moeten besteden. — [[0339 - Tim Dillon (Comedian) The Boomers Are A Selfish Generation!. Gen Z Has Ex]]
+- Thuiswerk kan mentale fitheid ondermijnen; terugkeren naar kantoor voelt als schok maar is een tegengif tegen isolatie. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]]
 
 ## Advies
 - **Kies liever zelf wanneer je op kantoor werkt dan een vast percentage thuis te moeten werken.** — De hoeveelheid autonomie voorspelt welzijn meer dan het aandeel thuiswerk. — [[0082 - Johann Hari - Everything You Think You Know About Meaning & Happiness Is]] `20:45`
@@ -74,10 +76,13 @@ afleveringen: 18
 - Shopify werkt 'digital by design': geen kantoor-centrisme, werken vanaf waar je wilt, en kantoren zijn omgebouwd tot 'burst'-locaties. Teams moeten minstens eens per kwartaal fysiek samenkomen, vooral nieuwe teams. Hij erkent dat niemand de ideale balans heeft en dat het afhangt van de manager. — [[0245 - Shopify President How To Become A Millionaire For The Price Of A Starbuck]] `1:29:39`
 - We weten nog niet genoeg over wat er verloren gaat bij werk op afstand; een deel van de interpersoonlijke ervaring wordt afgekapt. Therapie op afstand bleek toch beter te werken dan hij dacht. Cultuur van verbinding moet bij de leiding beginnen en bewust gestructureerd zijn. — [[0246 - 7 Life-changing Lessons From The Longest Ever Study On Health & Happiness]] `59:47`
 - Het vooruitzicht op promotie hangt af van relaties en nabijheid; remote werkers verdienen waarschijnlijk minder, en wie naar het buitenland uitbesteed kan worden is ook minder veilig. ⚠️ — [[0286 - The Relationships Professor “This Is An Emergency!” The Number Of Men Hav]] `01:37:10`
+- Na de pandemie realiseerden veel mensen zich dat zekerheden geen garantie waren en zetten ze vraagtekens bij 40 uur werken aan een baan die ze haten, wat remote werk aantrekkelijk maakt. — [[0339 - Tim Dillon (Comedian) The Boomers Are A Selfish Generation!. Gen Z Has Ex]] `1:21:58`
+- Massavervoer, technologie, social media en remote werk hebben ons vermogen onderbroken om echte vrienden te maken, face-to-face. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `17:41`
+- Jonge mensen die door de pandemie aan thuiswerk gewend raakten, hebben het zwaar; terug naar kantoor is als sporten als je uit vorm bent of afkicken: het doet pijn maar werkt. ⚠️ — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `38:36`
 - Een bedrijf bouwen vanuit huis noemt hij onmogelijk; spontane gesprekken en ideeën ontstaan doordat het team samen op kantoor is. ⚠️ — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `12:21`
 
 ## Protocollen
 - **Weekstart met een persoonlijk moment (Vivek Murthy)**: Plan een wekelijkse teamvergadering → Wijs aan het begin 5 tot 10 minuten toe aan één teamlid → Laat die persoon iets persoonlijks delen (hobby, achtergrond) → Wissel elke week van persoon — [[0246 - 7 Life-changing Lessons From The Longest Ever Study On Health & Happiness]] `1:01:50`
 
 ## Verwant
-[[Company culture]], [[Resilience]], [[Loneliness]], [[Leadership]], [[Work-life balance]], [[Parenting]], [[Career]], [[Relationships]], [[Entrepreneurship]], [[Communication]], [[Social media]], [[Self-awareness]], [[Happiness]], [[Burnout]], [[Purpose]]
+[[Loneliness]], [[Company culture]], [[Resilience]], [[Leadership]], [[Relationships]], [[Parenting]], [[Work-life balance]], [[Career]], [[Social media]], [[Entrepreneurship]], [[Communication]], [[Happiness]], [[Self-awareness]], [[Creativity]], [[Burnout]]

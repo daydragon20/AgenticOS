@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 17
+afleveringen: 22
 ---
 # Masculinity
 
-*Komt voor in 17 aflevering(en).*
+*Komt voor in 22 aflevering(en).*
 
 ## Hoe gasten het zien
 - Het verlangen naar een macho/alfa-identiteit vulde bij Ben de afwezigheid van een vaderfiguur. — [[0069 - Suicidal Drug Addict To Elite Military Commando with Ben Williams]]
@@ -21,6 +21,9 @@ afleveringen: 17
 - Mannen delen moeilijk emoties; hij ziet verbetering en vindt dat het tegelijk grappig en liefdevol kan blijven. — [[0221 - Richard Hammond The heartbreaking conversation that I am STILL avoiding!]]
 - Drie pijlers: beschermer, kostwinner en initiatiefnemer in romantische relaties. — [[0286 - The Relationships Professor “This Is An Emergency!” The Number Of Men Hav]]
 - Het idee dat een man sterk moet zijn en niet mag huilen; Henry stelt de vraag wat 'be a man' betekent. — [[0314 - Thierry Henry (EXCLUSIVE) I Cried Every Single Day, Dealing With Depressi]]
+- Mannen krijgen tegenstrijdige signalen van buiten over wat een man is; toxische masculiniteit ontstaat volgens de gast vaak uit trauma en onbeluisterd lijden. — [[0331 - The Male Psychology Doctor “There Is A Crisis Going On With Men!, “We’ve]]
+- Jonge mannen willen respect en status; wie hen alleen als toxisch afschildert, duwt hen naar figuren als Andrew Tate. — [[0339 - Tim Dillon (Comedian) The Boomers Are A Selfish Generation!. Gen Z Has Ex]]
+- Reeves wil mannelijkheid niet afschaffen noch terug naar de oude rollen, maar herdefiniëren als volwassen, dienstbare mannelijkheid die 'voor anderen' is. — [[0366 - The Gender Expert Men Are Emotionally Dependent On Women & We're Treating]]
 - In een stoere sport voelde therapie eerst zwak, achteraf ziet hij het als kracht. — [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]]
 
 ## Advies
@@ -32,6 +35,8 @@ afleveringen: 17
 - **Negeer pijntjes niet door ze aan oude blessures toe te schrijven.** — Een vriend van haar man dacht aan oude sportblessures, maar had darmkanker en overleed. — [[0191 - Gabby Logan Opens Up About Her Heartbreaking Past]] `1:05:30`
 - **Deel gevoelens met vrienden in een ontspannen setting.** — Het voelt natuurlijk en is belangrijk, vooral voor mannen die er slecht in zijn. — [[0221 - Richard Hammond The heartbreaking conversation that I am STILL avoiding!]] `1:18:46`
 - **Neem het initiatief en leer het verschil tussen nastreven en predatie.** — Het vermogen contact te initiëren is fundamenteel voor succes. — [[0286 - The Relationships Professor “This Is An Emergency!” The Number Of Men Hav]] `01:22:07`
+- **Vraag een gamende of influencer-volgende jongere wat hij eraan heeft in plaats van het te verbieden.** — Verbieden en demoniseren versterkt de aantrekkingskracht; eerst begrijpen. — [[0331 - The Male Psychology Doctor “There Is A Crisis Going On With Men!, “We’ve]] `31:59`
+- **Neem initiatief in je relatie en wees assertief, ook als het ruzie oplevert.** — Vrouwen willen een gelijke partner met agency; passiviteit maakt je geen betere partner of feminist. — [[0366 - The Gender Expert Men Are Emotionally Dependent On Women & We're Treating]] `1:43:06`
 - **Zoek hulp en praat erover, ook als het zwak voelt.** — Wat eerst zwak voelde bleek achteraf kracht. — [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]] `20:18`
 
 ## Inzichten
@@ -76,8 +81,33 @@ afleveringen: 17
 - Galloway's visie op mannelijkheid: beschermer, kostwinner en initiatiefnemer; beschermen betekent ook mensen helpen die je niet begrijpt, zoals de trans-gemeenschap. ⚠️ — [[0286 - The Relationships Professor “This Is An Emergency!” The Number Of Men Hav]] `01:15:54`
 - Het onderscheid tussen nastreven en predatie is belangrijk; een man als initiatiefnemer in romantiek is volgens Galloway onderdeel van succes. ⚠️ — [[0286 - The Relationships Professor “This Is An Emergency!” The Number Of Men Hav]] `01:21:34`
 - Zijn grootste uitdaging nu: een betere vader en partner zijn; hij vraagt zich af wat 'be a man' betekent als emotie verbergen daarvan wordt gezien. — [[0314 - Thierry Henry (EXCLUSIVE) I Cried Every Single Day, Dealing With Depressi]] `1:43:10`
+- De mannencrisis is niet nieuw: al zo'n 100 jaar zijn ongeveer 80% van de zelfdodingen man; het valt nu pas op omdat het erger lijkt te worden. — [[0331 - The Male Psychology Doctor “There Is A Crisis Going On With Men!, “We’ve]] `13:57`
+- Als je zelf geen innerlijke bron hebt, ga je van buiten halen wat het betekent een man te zijn, en daar zijn de signalen tegenstrijdig (fit, kostwinner, veel seks, één vrouw, toxisch, bevoorrecht). — [[0331 - The Male Psychology Doctor “There Is A Crisis Going On With Men!, “We’ve]] `16:33`
+- Mannen mogen niet klagen: wie succesvol is wordt als arrogant gezien. Niet kunnen uiten van lijden is psychologisch hetzelfde als opgroeien in een gezin waar je pijn wordt weggeslagen. — [[0331 - The Male Psychology Doctor “There Is A Crisis Going On With Men!, “We’ve]] `17:34`
+- Mannen mogen huilen maar niet boos zijn, terwijl ze opgroeien met woede als enige toegestane emotie. Woede wordt een paraplu-emotie: verdriet, schaamte en angst worden allemaal omgezet in woede, en dat wordt later gedemoniseerd. — [[0331 - The Male Psychology Doctor “There Is A Crisis Going On With Men!, “We’ve]] `23:15`
+- Het demoniseren van toxische mannelijke influencers versterkt ze juist: ze zijn de enige groep die zegt dat het leven van mannen echt moeilijk is en een weg beloven. — [[0331 - The Male Psychology Doctor “There Is A Crisis Going On With Men!, “We’ve]] `28:57`
+- Mannen die klagen krijgen te horen dat ze privileges hebben; deze onbegrepenheid duwt hen richting de groep die hun ervaring wel valideert, vergelijkbaar met een vrouw met onzichtbare pijn die niet wordt geloofd. — [[0331 - The Male Psychology Doctor “There Is A Crisis Going On With Men!, “We’ve]] `30:29`
+- Volgens de gast begint elke weg naar incel- of toxische masculiniteit met trauma: gekwetst, uitgebuit of opgeofferd zonder iets terug te krijgen. Wie liefde en verbinding krijgt, gaat die weg niet op. ⚠️ — [[0331 - The Male Psychology Doctor “There Is A Crisis Going On With Men!, “We’ve]] `34:01`
+- De verdeling van mensen in belangengroepen (man-vrouw, ras, religie) voedt isolatie en breekt af in plaats van op te bouwen. Jongens die op school horen dat ze toxisch of inherent racistisch zijn, voelen zich verloren; Tim bepleit een gemeenschap op gedeelde waarden en respect voor verschillen. ⚠️ — [[0339 - Tim Dillon (Comedian) The Boomers Are A Selfish Generation!. Gen Z Has Ex]] `1:30:51`
+- Andrew Tate trekt jonge mannen omdat die respect willen en voor status, geld en fitheid worden afgekeurd terwijl hetzelfde voor vrouwen wordt toegejuicht; Tim ziet daar een dubbele standaard, hoewel sommige van Tates boodschappen negatieve gevolgen kunnen hebben. ⚠️ — [[0339 - Tim Dillon (Comedian) The Boomers Are A Selfish Generation!. Gen Z Has Ex]] `1:33:56`
+- Jonge mannen missen oudere mannelijke rolmodellen; we leren scheren van YouTube. Andrew Tate is een 14-jarigenidee van mannelijkheid; natuur vermijdt een vacuüm. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `26:27`
+- Video games zijn een proxy voor carrière en online porno een proxy voor seks; 'we geven onze macht weg voor goedkope dopamine' en dat staat het echte leven in de weg. ⚠️ — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `27:59`
+- Elke eigenschap, mannelijk of vrouwelijk, wordt een probleem als je haar tot het uiterste drijft: competitiviteit, agressie, stoïcisme, ja zelfs vrijgevigheid. Het doel is balans, en feedback van je omgeving helpt je bij te sturen. — [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]] `1:26:50`
+- Veel mannen zoeken doel en broederschap, en vinden die nu in videogames. Jocko noemt jiu-jitsu (of klimmen, CrossFit, voetbal): discipline om te gaan terwijl je moe bent, dopamine achteraf, en gedeelde pijn met anderen. — [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]] `1:34:07`
+- Reeves schreef het boek ondanks waarschuwingen omdat het onderwerp als te riskant werd gezien; door er niet over te praten laat je het veld over aan anderen. Hij wilde het 'saaier' en meer databased maken. — [[0366 - The Gender Expert Men Are Emotionally Dependent On Women & We're Treating]] `02:36`
+- Vrouwen waren vroeger economisch afhankelijk van mannen en mannen emotioneel afhankelijk van vrouwen; de economische emancipatie (huwelijk als keuze in plaats van noodzaak) is volgens Reeves de grootste economische bevrijding in de geschiedenis, maar liet een vraagteken achter bij de rol van mannen. — [[0366 - The Gender Expert Men Are Emotionally Dependent On Women & We're Treating]] `10:28`
+- Het script voor vrouwen is in één generatie veranderd van 'echtgenote en moeder' naar 'sta op eigen benen', terwijl het script voor mannen ('zorg voor een gezin, verdien geld') is weggehaald en niet vervangen is door een lijst met 'do's', vooral 'don'ts'. — [[0366 - The Gender Expert Men Are Emotionally Dependent On Women & We're Treating]] `11:31`
+- Terug naar het verleden is niet het antwoord; Reeves ziet dat conservatieven de klok terug willen draaien terwijl progressieven problemen van jongens en mannen negeren, waardoor jonge mannen twee onaantrekkelijke opties krijgen ('wees als je opa' of 'wees meer als je zus'). — [[0366 - The Gender Expert Men Are Emotionally Dependent On Women & We're Treating]] `14:37`
+- Er is een gevaar dat we mannen behandelen als 'malfunctioning women' (niet zorgzaam, niet emotioneel genoeg); als positieve mannelijkheid synoniem is met vrouwelijkheid, kiezen jonge mannen eerder het reactionaire alternatief. — [[0366 - The Gender Expert Men Are Emotionally Dependent On Women & We're Treating]] `16:10`
+- Een patriarchaat is een systeem waarin typisch mannelijke deugden als beter gelden; een gelijke samenleving is niet androgyn maar waardeert beide als gelijkwaardig. — [[0366 - The Gender Expert Men Are Emotionally Dependent On Women & We're Treating]] `29:03`
+- Symbolische gender-gebaren zoals een deur openhouden of aan de kant van de weg lopen kunnen waardevol zijn zolang ze geen macht geven; test: je houdt de deur voor je vrouwelijke baas en zij gaat daarna naar de CEO-suite. — [[0366 - The Gender Expert Men Are Emotionally Dependent On Women & We're Treating]] `32:12`
+- Reflexen als jezelf tussen gevaar en je partner plaatsen zitten volgens hem diep in mannen (hij noemt voorbeelden uit massaschietpartijen en een honkbalfoto); ze zijn niet doordacht maar beschermend. ⚠️ — [[0366 - The Gender Expert Men Are Emotionally Dependent On Women & We're Treating]] `31:10`
+- Mannelijkheid betekent historisch meer genereren dan je zelf nodig hebt (David Gilmore: 'surplus generators'); 'going your own way' en de Lone Ranger zijn daarom het minst mannelijk. — [[0366 - The Gender Expert Men Are Emotionally Dependent On Women & We're Treating]] `1:08:33`
+- Reeves worstelde jarenlang met zijn eigen mannelijkheid omdat die niet paste in zijn feministische zelfbeeld; zijn vrouw zei in koppelstherapie dat hij niet masculien genoeg was (niet te weinig feministisch), en na het toelaten van assertiviteit bloeide hun relatie. — [[0366 - The Gender Expert Men Are Emotionally Dependent On Women & We're Treating]] `1:36:48`
+- Veel jonge vrouwen vinden jonge mannen te passief: ze willen een gelijke partner die initiatief toont (een plan maken, boeken) ook als ze er niet altijd mee eens zijn. — [[0366 - The Gender Expert Men Are Emotionally Dependent On Women & We're Treating]] `1:41:00`
+- Reeves noemt 'om vrouwen groter te laten worden moesten wij kleiner worden' een diepe intellectuele, emotionele en relationele fout; iedereen moet groter worden en elkaar uitdagen. — [[0366 - The Gender Expert Men Are Emotionally Dependent On Women & We're Treating]] `1:42:03`
 - Therapie voelde eerst zwak voor een vechter, achteraf is het kracht; de sportschool en het vechten waren zelf ook een soort therapie. — [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]] `20:18`
 - Steven's reflectie: mannen voelen zich sterk en stabiel te moeten zijn, maar verbergen vindt toch een uitweg en schaadt de relatie; eerlijkheid is volgens hem beter. — [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]] `53:02`
 
 ## Verwant
-[[Resilience]], [[Purpose]], [[Parenting]], [[Therapy]], [[Leadership]], [[Trauma]], [[Depression]], [[Mental health]], [[Authenticity]], [[Vulnerability]], [[Happiness]], [[Communication]], [[Alcohol]], [[Accountability]], [[Boundaries]]
+[[Resilience]], [[Purpose]], [[Trauma]], [[Parenting]], [[Mental health]], [[Therapy]], [[Leadership]], [[Depression]], [[Loneliness]], [[Communication]], [[Authenticity]], [[Happiness]], [[Grief]], [[Addiction]], [[Alcohol]]

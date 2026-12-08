@@ -16,4 +16,4 @@ afleveringen: 1
 - Een succesvolle eerste plaat kun je nooit precies herhalen; de wereld is ook veranderd (platen verkopen via TikTok). De vraag is hoe je jezelf vindt zonder authenticiteit te verliezen. — [[0197 - Labrinth The Musical Genius Behind Euphoria]] `56:14`
 
 ## Verwant
-[[Fulfilment]], [[Fear]], [[Mindfulness]], [[Relationship]], [[People pleasing]], [[Boundaries]], [[Father absence]], [[Suppressed anger]], [[Authenticity]], [[Validation seeking]], [[Imposter syndrome]], [[Spiritualiteit]], [[Creativiteit]], [[Work-life balance]], [[ADHD]]
+[[People pleasing]], [[Father absence]], [[Mindfulness]], [[Acceptance]], [[Boundaries]], [[Self-awareness]], [[Authenticity]], [[Parenting]], [[Fear]], [[Imposter syndrome]], [[Spiritualiteit]], [[Work-life balance]], [[ADHD]], [[Fulfilment]], [[Validation seeking]]

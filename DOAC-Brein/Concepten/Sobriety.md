@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 6
+afleveringen: 7
 ---
 # Sobriety
 
-*Komt voor in 6 aflevering(en).*
+*Komt voor in 7 aflevering(en).*
 
 ## Hoe gasten het zien
 - Liam is ongeveer een maand nuchter; hij benadrukt dat je het zelf moet willen en dat hij dit niet voor anderen voorschrijft. — [[0083 - Liam Payne Opens Up About His Darkest Moments, Failed Relationships & Ent]]
@@ -12,6 +12,7 @@ afleveringen: 6
 - Cole is ongeveer een jaar nuchter en gebruikt dat als context bij het maken van excuses. — [[0229 - Cole Sprouse My Narcissistic Mum Sacrificed My Childhood For Fame!]]
 - Zijn nuchterheid begon op 21-jarige leeftijd na een persoonlijk dieptepunt. — [[0238 - Josh Peck The Drake & Josh Child Star Opens Up + Shares The Truth Behind]]
 - Sinds ± 2002 14 jaar nuchter, met AA en dienstbaar zijn als basis. — [[0251 - Editor Of Vogue (Edward Enninful OBE) How To Become No.1 In Your Industry]]
+- Nuchterheid is voor Tim het begin van de reis, niet het einde: nu pas kan hij leren omgaan met leven, gezondheid en relaties. — [[0339 - Tim Dillon (Comedian) The Boomers Are A Selfish Generation!. Gen Z Has Ex]]
 - Besluit om alcohol helemaal te schrappen in plaats van te matigen. — [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]]
 
 ## Advies
@@ -20,6 +21,7 @@ afleveringen: 6
 - **Wees transparant als je iemand uit je verleden wilt ontmoeten om excuses te maken.** — Anders kunnen anderen zich ongemakkelijk voelen of gevolgen ondervinden; het is een les uit Coles eigen ervaring. — [[0229 - Cole Sprouse My Narcissistic Mum Sacrificed My Childhood For Fame!]] `1:01:15`
 - **Overweeg een twaalfstappenprogramma als je verslaafd bent.** — Het werkte voor hem en hij voelde snel verbetering; hij spreekt niet namens het programma. — [[0238 - Josh Peck The Drake & Josh Child Star Opens Up + Shares The Truth Behind]] `54:41`
 - **Neem verslaving serieus en zoek gestructureerde steun.** — Het gaf hem spirituele basis, gewone mensen om zich heen en 14 jaar nuchterheid. — [[0251 - Editor Of Vogue (Edward Enninful OBE) How To Become No.1 In Your Industry]] `39:03`
+- **Verbeeld een beter leven en zet de eerste stap, ook als je nog geen stappenplan hebt.** — De hoop of verbeelding van een beter leven is de belangrijkste motivator om iets te veranderen. — [[0339 - Tim Dillon (Comedian) The Boomers Are A Selfish Generation!. Gen Z Has Ex]] `22:46`
 - **Drink niet als je je mentaal slecht voelt.** — Alcohol heeft hem in die momenten nooit geholpen. — [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]] `12:30`
 - **Schrap alcohol volledig als matigen nooit lukt.** — Voor hem begint één drankje altijd een rit tot de fles op is. — [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]] `27:40`
 
@@ -34,7 +36,10 @@ afleveringen: 6
 - Twaalfstappenprogramma: voor Peck 'eeuwenoude waarheden herverpakt', die helpen zijn karakterfouten te beperken, het verleden op te ruimen, wroeging te herstellen en dankbaarheid, overgave en acceptatie toe te passen. Hij vertegenwoordigt het niet; het werkt voor hem omdat hij snel verbetering voelde. — [[0238 - Josh Peck The Drake & Josh Child Star Opens Up + Shares The Truth Behind]] `54:41`
 - Hij stopte met drinken en ontwikkelde spiritualiteit zodat hij zichzelf kon aankijken zonder zelfhaat. — [[0251 - Editor Of Vogue (Edward Enninful OBE) How To Become No.1 In Your Industry]] `35:26`
 - Dienstbaar zijn bij AA (thee zetten, hulp aan daklozen, een sponsor hebben) haalde hem uit de modebubbel en gaf perspectief door gewone mensen te ontmoeten. — [[0251 - Editor Of Vogue (Edward Enninful OBE) How To Become No.1 In Your Industry]] `39:03`
+- De belangrijkste drijfveer om iets te veranderen is de overtuiging dat een beter leven mogelijk is. Je hoeft nog niet te weten hoe het eruit ziet; je moet het je kunnen voorstellen. — [[0339 - Tim Dillon (Comedian) The Boomers Are A Selfish Generation!. Gen Z Has Ex]] `22:46`
+- Tim wist dat zijn beter leven nuchterheid en eerlijkheid inhield, zonder verder stappenplan. Dat was voldoende om te beginnen. — [[0339 - Tim Dillon (Comedian) The Boomers Are A Selfish Generation!. Gen Z Has Ex]] `23:16`
+- Nuchter worden is niet het einde van de reis maar het begin: pas dan kun je leren omgaan met geestelijke en lichamelijke gezondheid en balans. Je faalt daarna nog vaak, maar je begint niet opnieuw met gebruiken, liegen of de oude gedragingen. — [[0339 - Tim Dillon (Comedian) The Boomers Are A Selfish Generation!. Gen Z Has Ex]] `1:04:18`
 - Hij besloot volledig te stoppen met alcohol: het geeft slechts een snelle dopaminekick en dient niets; zijn vrouw en vriend kunnen wel matigen. — [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]] `27:09`
 
 ## Verwant
-[[Therapy]], [[People pleasing]], [[Creativity]], [[Social media]], [[Addiction]], [[Parenting]], [[Purpose]], [[Meditation]], [[Mental health]], [[Perfectionism]], [[Burnout]], [[Loneliness]], [[Codependency]], [[Manifestation]], [[Authenticity]]
+[[Therapy]], [[Creativity]], [[Addiction]], [[Social media]], [[People pleasing]], [[Mental health]], [[Loneliness]], [[Parenting]], [[Resilience]], [[Attachment style]], [[Grief]], [[Purpose]], [[Relationships]], [[Perfectionism]], [[Happiness]]

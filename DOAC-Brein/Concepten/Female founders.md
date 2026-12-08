@@ -14,4 +14,4 @@ afleveringen: 1
 - Als vrouwelijke tech-oprichter voelde ze druk om zich op een bepaalde manier te gedragen; haar zoon zat als baby onder haar bureau met een dvd-speler en haar relatie stond onder druk. — [[0092 - NotOnTheHighStreet.com Founder Rapid Success Lead To My Darkest Days Holl]] `55:49`
 
 ## Verwant
-[[Persistence]], [[Purpose]], [[Identity]], [[Good life business]], [[Curation]], [[Therapy]], [[Grief]], [[Hiring]], [[Gratitude]], [[Creativity]], [[Leadership]], [[Founder burnout]], [[Dyslexia]], [[Startup funding]], [[Authenticity]]
+[[Good life business]], [[Dyslexia]], [[Naivety]], [[Purpose]], [[Grief]], [[Optimism]], [[Service]], [[Authenticity]], [[Startup funding]], [[Creativity]], [[Leadership]], [[Business plan]], [[Imposter syndrome]], [[Work-life balance]], [[Venture capital]]

@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 20
+afleveringen: 21
 ---
 # Innovation
 
-*Komt voor in 20 aflevering(en).*
+*Komt voor in 21 aflevering(en).*
 
 ## Hoe gasten het zien
 - Vereist variatie en experimenten; verschilt van Six Sigma dat variatie juist wegpoetst. — [[0084 - World Leading Mindset Expert How To Reach Your Full Potential - Matthew S]]
@@ -73,6 +73,7 @@ afleveringen: 20
 - Neem inspiratie van buiten je eigen branche: als je naar andere beautymerken kijkt, doe je hetzelfde met minder middelen. The Ordinary leende van farmacie en gezondheidszorg. — [[0253 - A Billion dollar NIGHTMARE! The Disturbing Drama Behind The Scenes Of A B]] `1:35:41`
 - Innovatie is bijna nooit iets geheel nieuws: het is twee of meer dingen in een nieuwe context samenbrengen. Daarom is breed studeren (bedrijf, product, drijfveren) nuttig. — [[0285 - Spotify Founder “Spotify Was A Stupid Idea!” How A 23 Year Old Shy, Under]] `14:06`
 - Ek zag Spotify als haalbaar na ruim 500 uur onderzoek naar het probleem; de schaarste is tijd, en wie duizenden uren op een probleem zet vindt nieuwe oplossingen. — [[0285 - Spotify Founder “Spotify Was A Stupid Idea!” How A 23 Year Old Shy, Under]] `45:56`
+- The Innovator's Dilemma: gevestigde bedrijven richten zich op de 'upward' kans (snellere paarden) en negeren de 'downward' kans (auto's); YouTube nam de tv-markt zonder dat de BBC het merkte. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `01:18:00`
 - Hanauer: innovatie is combinatorisch (rots plus stok geeft hamer, speer, bijl). Diverse groepen presteren aantoonbaar consistent beter dan homogene groepen van topspelers, dus inclusie in de economie versnelt innovatie. — [[0587 - Death of the Middle Class Billionaire vs Entrepreneur DEBATE - Daniel Pri]] `2:07:36`
 - Bij de UFC is het enige wat je niet mag zeggen 'nee'; onmogelijke ideeën worden gerealiseerd op een niveau dat mensen verbaast, zoals een concert in de Sphere en een mogelijk gevecht bij het Witte Huis. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `1:23:01`
 - Innoveren is nodig in sport en zaken: Cuban nam de eerste fulltime analytics-medewerker in de NBA aan (Wayne Winston). Je moet de eye test en data beide gebruiken; sommige spelers scoren lelijk maar winnen toch meer. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]] `01:21:47`
@@ -81,4 +82,4 @@ afleveringen: 20
 - **70/20/10 resource allocation**: Stuur 70% van de middelen naar de huidige kernactiviteit die schaalt en de meeste omzet maakt. → Stuur 20% naar aanpalende weddenschappen die de kern uitbreiden. → Stuur 10% naar venture-weddenschappen: gekke ideeën met hoge faalkans. → Houd dit vast in goede en slechte markten. — [[0161 - Coinbase Founder The Crazy Journey Of Building A $100 Billion Company Bri]] `37:00`
 
 ## Verwant
-[[Leadership]], [[Resilience]], [[Parenting]], [[Work-life balance]], [[Entrepreneurship]], [[Happiness]], [[Relationships]], [[Focus]], [[Failure]], [[Motivation]], [[Grief]], [[Company culture]], [[Hiring]], [[Delegation]], [[Purpose]]
+[[Leadership]], [[Resilience]], [[Parenting]], [[Entrepreneurship]], [[Work-life balance]], [[Happiness]], [[Relationships]], [[Failure]], [[Focus]], [[Grief]], [[Delegation]], [[Purpose]], [[Community]], [[Motivation]], [[Company culture]]

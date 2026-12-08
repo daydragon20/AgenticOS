@@ -41,4 +41,4 @@ afleveringen: 5
 - **Eismans basisplan voor gewone beleggers**: Neem de euro's of dollars die je kunt missen → Koop een S&P 500-indexfonds → Koop elke 1-3 maanden bij wat je kunt sparen → Verkoop niet en probeer niet te timen → Doe geen opties en trade niet → Kijk er niet naar — [[0635 - Financial Crash Expert Biggest Money Mistake You'll Make, Everyone Gets T]] `59:19`
 
 ## Verwant
-[[Compound interest]], [[Artificial intelligence]], [[Cryptocurrency]], [[Purpose]], [[Wealth]], [[Diversification]], [[Resilience]], [[Exercise]], [[Time horizon]], [[Real estate]], [[Conscious spending plan]], [[Scarcity of skills]], [[Income growth]], [[Trader vs investor]], [[Money psychology]]
+[[Compound interest]], [[Artificial intelligence]], [[Cryptocurrency]], [[Purpose]], [[Exercise]], [[Resilience]], [[Diversification]], [[Wealth]], [[Time horizon]], [[Real estate]], [[Emergency fund]], [[Impulsiviteit]], [[Conscious spending plan]], [[Income growth]], [[Fees]]

@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 4
+afleveringen: 6
 ---
 # Career change
 
-*Komt voor in 4 aflevering(en).*
+*Komt voor in 6 aflevering(en).*
 
 ## Hoe gasten het zien
 - Wie langer leeft heeft meerdere carrières; vaardigheden zijn overdraagbaar en groei vraagt dat je de comfortzone verlaat. — [[0066 - I Won 11 World Titles Because They Said I Couldn't - Anna Hemmings MBE]]
@@ -17,6 +17,7 @@ afleveringen: 4
 - **Stap uit je comfortzone zodra je merkt dat je niet meer groeit.** — Wie blijft omdat het comfortabel is, verliest zijn eigen ontwikkeling. — [[0068 - How To Chase Your Dreams Without Fear Holding You Back with Fran Millar]] `33:29`
 - **Volg je eigen weg en neem kansen, ook als ze eng zijn.** — Je kunt andermans pad niet kopiëren en veranderen is vaak het beste wat je kan overkomen. — [[0068 - How To Chase Your Dreams Without Fear Holding You Back with Fran Millar]] `1:04:48`
 - **Werk hard en wijs nooit werk af.** — In tv wordt hard werken meestal beloond, in voetbal speelt geluk meer mee. — [[0177 - Chris Kamara The Untold Heartbreaking Story Of A Football Legend]] `52:19`
+- **Als je moet blijven in een baan of studie, geef jezelf een einddatum en herinvesteer je uren.** — We houden van vertrouwde pijn; zo neem je gecalculeerde risico's in plaats van wachten tot de wereld je duwt. — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `41:39`
 
 ## Inzichten
 - Na haar sportcarrière merkte Anna dat ze zich nog 'atleet, geen zakenvrouw' noemde terwijl ze al elf jaar een bedrijf runde. Mensen zullen door langer leven meerdere carrières hebben; vaardigheden zijn overdraagbaar. — [[0066 - I Won 11 World Titles Because They Said I Couldn't - Anna Hemmings MBE]] `31:12`
@@ -27,6 +28,10 @@ afleveringen: 4
 - Zijn vader dwong hem de marine in te gaan uit angst dat hij in Middlesbrough in de problemen zou komen; dat leidde ironisch tot zijn voetbaldoorbraak in het marineteam. — [[0177 - Chris Kamara The Untold Heartbreaking Story Of A Football Legend]] `15:12`
 - Hij wilde alles opgeven, maar zenders hielden aan dat het er niet toe deed; hij is daarna drukker dan ooit. — [[0177 - Chris Kamara The Untold Heartbreaking Story Of A Football Legend]] `37:10`
 - Zijn tv-doorbraak was deels toeval: hij was pundit bij Sky, een collega zat vast op de snelweg en hij deed zes uur live tv; daarna werd hij de vaste inval. — [[0177 - Chris Kamara The Untold Heartbreaking Story Of A Football Legend]] `54:55`
+- Iteratief beslissen: onaangenaam werk betekent niet meteen opzeggen, maar cv bijwerken, LinkedIn bekijken, benodigde kwalificaties checken, solliciteren, contacten opbouwen. Zo groei je naar een betere situatie zonder impulsieve emotionele sprong. — [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]] `53:08`
+
+## Protocollen
+- **Iteratief beslissen over een baanwissel**: Werk je cv bij. → Bekijk LinkedIn en vacatures. → Ga na welke kwalificaties je zou kunnen halen. → Begin met solliciteren. → Bouw relaties op. → Pas aan tot er een betere aanbieding is; niet impulsief opzeggen. — [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]] `53:08`
 
 ## Verwant
-[[Identity]], [[Resilience]], [[Vulnerability]], [[Leadership]], [[Social connection]], [[Trust]], [[Growth mindset]], [[Hard work]], [[Anxiety]], [[Team culture]], [[Work-life balance]], [[Retail]], [[Grief]], [[Extroversion]], [[Limiting belief]]
+[[Resilience]], [[Grief]], [[Social connection]], [[Leadership]], [[Identity]], [[Anxiety]], [[Work-life balance]], [[Purpose]], [[Gratitude]], [[Growth mindset]], [[Vulnerability]], [[Trust]], [[Comfort zone]], [[Retail]], [[Team culture]]

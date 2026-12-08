@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 7
+afleveringen: 10
 ---
 # Responsibility
 
-*Komt voor in 7 aflevering(en).*
+*Komt voor in 10 aflevering(en).*
 
 ## Hoe gasten het zien
 - Eigenaarschap nemen over je keuzes binnen je invloedssfeer is een voorspeller van succes, onafhankelijk van omstandigheden. — [[0062 - World Leading Psychologist How to Succeed in Life & Work - Jamil Qureshi]]
@@ -13,6 +13,7 @@ afleveringen: 7
 - Fouten erkennen verhoogt waardering en vertrouwen; verantwoordelijkheid is het vermogen om te reageren. — [[0154 - World Leading Therapist 3 Simple Steps To Remove Your Negative Thoughts M]]
 - Vrijwillig verantwoordelijkheid nemen geeft betekenis; zelfgerichtheid niet. — [[0301 - Doctor Jordan Peterson The NUMBER ONE Reason For Divorce! & The One Small]]
 - Eigen verantwoordelijkheid opeisen voor je gevoelens, waarheid en grenzen. — [[0304 - Mel Robbins Saying These 2 Words Will Fix Your Anxiety! The New Trick For]]
+- Het keerpunt van 19-jarige Russ was stoppen met anderen de schuld geven en erkennen dat niemand hem zou komen redden. — [[0347 - Russ Cook (Hardest Geezer) I Haven't Told The Whole Truth About Africa!,]]
 
 ## Advies
 - **Neem verantwoordelijkheid en richt je op je invloedssfeer.** — Omstandigheden voorspellen succes niet; reageren op omstandigheden wel. — [[0062 - World Leading Psychologist How to Succeed in Life & Work - Jamil Qureshi]] `21:41`
@@ -24,6 +25,7 @@ afleveringen: 7
 - **Neem aan dat jij (mede) het probleem kunt zijn en wees bereid te veranderen.** — De beloning is dat je het probleem kunt stoppen en niet opnieuw hoeft te vechten. — [[0301 - Doctor Jordan Peterson The NUMBER ONE Reason For Divorce! & The One Small]] `37:57`
 - **Neem vrijwillig verantwoordelijkheid: bouw een vaste relatie, krijg kinderen, dien de gemeenschap.** — Zelfgerichtheid maakt je ongelukkig; buiten jezelf treden verlaagt angst. — [[0301 - Doctor Jordan Peterson The NUMBER ONE Reason For Divorce! & The One Small]] `1:18:21`
 - **Gebruik Let Them bij uitsluiting of irritaties en kijk dan in de spiegel.** — Het dwingt je verantwoordelijkheid te nemen voor wat je wilt. — [[0304 - Mel Robbins Saying These 2 Words Will Fix Your Anxiety! The New Trick For]] `47:04`
+- **Neem verantwoordelijkheid voor je situatie in plaats van anderen de schuld te geven.** — Dit forceerde Russ tot actie vanuit zijn dieptepunt op 18-19 jaar. — [[0347 - Russ Cook (Hardest Geezer) I Haven't Told The Whole Truth About Africa!,]] `32:06`
 - **Laat het gewicht van verantwoordelijkheid je beter maken.** — Elke serieuze functie brengt gevolgen voor anderen mee. — [[0603 - Pete Buttigieg Saving the American Dream Before Time Runs Out]] `1:12:54`
 
 ## Inzichten
@@ -51,10 +53,13 @@ afleveringen: 7
 - Let Them is niet 'het kan me niet schelen': de emotie bewijst dat het je raakt; je erkent de situatie en jezelf, en moet dan terugkijken naar wat jij zelf kunt doen. — [[0304 - Mel Robbins Saying These 2 Words Will Fix Your Anxiety! The New Trick For]] `47:35`
 - Slechtste advies: dat iemand anders je gelukkig kan maken; trek energie terug en neem verantwoordelijkheid. — [[0304 - Mel Robbins Saying These 2 Words Will Fix Your Anxiety! The New Trick For]] `51:15`
 - Anderen niet controleren is geen egoïsme: je ontneemt hen anders de doorbraken en verantwoordelijkheid die ze nodig hebben. — [[0304 - Mel Robbins Saying These 2 Words Will Fix Your Anxiety! The New Trick For]] `52:49`
+- Het keerpunt was geen medelijden maar verantwoordelijkheid: hij had iemand nodig die zei dat de wereld hard is en dat hij er zelf iets aan moest doen, want niemand zou hem redden. — [[0347 - Russ Cook (Hardest Geezer) I Haven't Told The Whole Truth About Africa!,]] `32:06`
+- Veel mensen willen niet horen dat ze hun leven kunnen veranderen omdat slachtofferschap hun ongeluk rechtvaardigt; Mo Gawdat zag dat ongeveer 10% afhaakte bij het hoofdstuk over persoonlijke verantwoordelijkheid. ⚠️ — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]] `1:26:37`
+- Geef anderen niet de schuld als het misgaat, vertrouw je instinct en heb een sterke werkethos. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `1:45:39`
 - Op de vraag over twijfel: het is op zich eng dat één persoon zoveel macht heeft, daarom bouwde de VS checks and balances; bij elk ambt (hij was burgemeester op zijn 20e met sneeuw ruimen) moet je het gewicht op je schouders laten duwen om beter te worden. — [[0603 - Pete Buttigieg Saving the American Dream Before Time Runs Out]] `1:11:51`
 
 ## Protocollen
 - **Het verhaal dat je jezelf vertelt**: Zeg tegen de ander: het verhaal dat ik mezelf vertel is ... → Laat de ander zijn eigen verhaal vertellen. → Vergelijk beide verhalen en los het misverstand op. — [[0154 - World Leading Therapist 3 Simple Steps To Remove Your Negative Thoughts M]] `53:43`
 
 ## Verwant
-[[Purpose]], [[Leadership]], [[Decision making]], [[Active listening]], [[Habit]], [[Identity]], [[Perspective]], [[Resilience]], [[Meaning]], [[Career]], [[Anxiety]], [[Honesty]], [[Happiness]], [[Conflict resolution]], [[Goal setting]]
+[[Leadership]], [[Resilience]], [[Purpose]], [[Active listening]], [[Parenting]], [[Identity]], [[Decision making]], [[Conflict resolution]], [[Habit]], [[Anxiety]], [[Happiness]], [[Trauma]], [[Courage]], [[Therapy]], [[Mental health]]

@@ -12,4 +12,4 @@ afleveringen: 1
 - Wat voelt als zelfverdediging kan zelfbeschadiging zijn: je wijst veiligheid af omdat je er niet aan gewend bent. — [[0090 - Reggie Yates Reveals The Secret To Staying Driven & Reaching Your Potenti]] `1:25:33`
 
 ## Verwant
-[[Vaderschap]], [[Therapie]], [[Manifesteren]], [[Ego]], [[Klasse]], [[Vergeving]], [[Mentale gezondheid]], [[Mentorschap]], [[Zelfliefde]], [[Teambuilding]], [[Intentie versus impact]], [[Geld]], [[Impostersyndroom]], [[Zelfkennis]], [[Geluk]]
+[[Zelfkennis]], [[Relatie]], [[Geld]], [[Klasse]], [[Ego]], [[Roem]], [[Identiteit]], [[Trigger]], [[Leiderschap]], [[Zelfliefde]], [[Shadow work]], [[Therapie]], [[Familie en cultuur]], [[Carrière]], [[Manifesteren]]

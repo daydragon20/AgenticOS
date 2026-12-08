@@ -13,4 +13,4 @@ afleveringen: 2
 - Nike's Fuelband mislukte volgens Ahmed omdat het geen product was dat Nike's eigen topatleten droegen: het schoot een shortcut naar de massamarkt en brak met Nike's identiteit (authenticiteit via mensen die sneller rennen). Whoop koos de omgekeerde route: eerst de beste atleten, dan het verhaal vertellen. — [[0189 - Whoop Founder How I Built A $3.6 BILLION Company & BEAT Apple! Will Ahmed]] `1:19:13`
 
 ## Verwant
-[[Decision making]], [[Entrepreneurship]], [[Company culture]], [[Resilience]], [[Feedback]], [[Persistence]], [[Self-love]], [[Insomnia]], [[Brand]], [[Product design]], [[Purpose]], [[Sacrifice]], [[Therapy]], [[Relationship]], [[Self-funding]]
+[[Feedback]], [[Resilience]], [[Company culture]], [[Decision making]], [[Entrepreneurship]], [[Exit strategy]], [[Succession]], [[Purpose]], [[Grief]], [[Validation]], [[Self-care]], [[Boundaries]], [[Courage]], [[Disruption]], [[Self-awareness]]

@@ -17,4 +17,4 @@ afleveringen: 1
 - Sap is in zekere zin erger dan cola, omdat mensen denken dat het gezond is. Drink het als traktatie, zoals cola. — [[0218 - The Weight Loss Scientist You've Been LIED To About Calories, Dieting & L]] `1:18:55`
 
 ## Verwant
-[[Protein]], [[Satiety]], [[Orthorexia]], [[Body positivity]], [[Veganism]], [[Intermittent fasting]], [[Calorie]], [[Fiber]], [[Lactose intolerance]], [[Resistance training]], [[BMI]], [[Leptin]], [[Muscle mass]], [[Set point]], [[Genetics]]
+[[Weight stigma]], [[Obesity]], [[Added sugar]], [[Ketogenic diet]], [[Body positivity]], [[Orthorexia]], [[BMI]], [[Gluten intolerance]], [[MC4R]], [[Fiber]], [[Genetics]], [[Veganism]], [[Alkaline diet]], [[Lactose intolerance]], [[Set point]]

@@ -3,10 +3,10 @@ type: thema
 ---
 # Voeding
 
-32 afleveringen.
+44 afleveringen.
 
 ## Kernconcepten
-[[Sleep]], [[Insulin resistance]], [[Intermittent fasting]], [[Circadian rhythm]], [[Gut microbiome]], [[Ultra-processed food]], [[Cortisol]], [[Depression]], [[Protein]], [[Alcohol]], [[Inflammation]], [[Ketogenic diet]], [[Fiber]], [[Omega-3]], [[Fasting]], [[Exercise]], [[Sugar]], [[Muscle mass]], [[Vitamin D]], [[Dopamine]], [[Mitochondria]], [[Resistance training]], [[Visceral fat]], [[Caffeine]], [[Alzheimer's disease]], [[Anxiety]], [[Calorie counting]], [[Fermented food]], [[Gut-brain axis]], [[ADHD]], [[Obesity]], [[Satiety]], [[Sleep apnea]], [[Menopause]], [[Sarcopenia]], [[Creatine]], [[Supplement]], [[Grounding]], [[Cold exposure]], [[Plant diversity]]
+[[Insulin resistance]], [[Sleep]], [[Intermittent fasting]], [[Ultra-processed food]], [[Gut microbiome]], [[Circadian rhythm]], [[Cortisol]], [[Protein]], [[Alcohol]], [[Ketogenic diet]], [[Muscle mass]], [[Depression]], [[Omega-3]], [[Exercise]], [[Fiber]], [[Visceral fat]], [[Dopamine]], [[Mitochondria]], [[Inflammation]], [[Sarcopenia]], [[Fasting]], [[Sugar]], [[Caffeine]], [[Vitamin D]], [[GLP-1]], [[Anxiety]], [[Resistance training]], [[Alzheimer's disease]], [[Autophagy]], [[Menopause]], [[ADHD]], [[Obesity]], [[Added sugar]], [[Satiety]], [[Addiction]], [[Breathwork]], [[Chronic inflammation]], [[Sleep apnea]], [[Estrogen]], [[Trauma]]
 
 ## Afleveringen
 - [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]]
@@ -16,6 +16,18 @@ type: thema
 - [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]]
 - [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]]
 - [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]]
+- [[0370 - The Doctor That Got Banned For Speaking Out “We've Been Lied To About Med]]
+- [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]]
+- [[0365 - The Ozempic Expert Ozempic Transforms Your Gut Microbiome! People Are Bei]]
+- [[0363 - The Fasting Expert The Truth About Ozempic, These 3 Foods Are Leading To]]
+- [[0359 - The Menopause Doctor This Diet Delays Menopause! They're Lying To You Abo]]
+- [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]]
+- [[0351 - The Glucose Expert The Only Proven Way To Lose Weight Fast! Health Expert]]
+- [[0346 - Ozempic Expert Ozempic Increases This Disease By A Factor Of 9! They're L]]
+- [[0344 - World No. 1 Biohacking Expert I Tested 100,000 People's DNA. This Diet Wi]]
+- [[0341 - The Longevity Expert The Truth About Ozempic, The Magic Weight Loss Drug]]
+- [[0333 - The Calories Expert Health Experts Are Wrong About Calories! The Surprisi]]
+- [[0320 - World's No. 1 Exercise Professor Our Comfortable Lives Are Causing Cancer]]
 - [[0319 - Harvard Psychiatrist THIS Food Is Causing The Mental Health Crisis! - Chr]]
 - [[0318 - The Fasting Doctor “Fasting Cures Obesity!”, This Controversial New Drug]]
 - [[0312 - The Poo Scientist If Your Poo Looks Like This Go To A Doctor!, Your Gut H]]

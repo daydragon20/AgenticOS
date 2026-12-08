@@ -1,14 +1,15 @@
 ---
 type: concept
-afleveringen: 3
+afleveringen: 4
 ---
 # Healthspan
 
-*Komt voor in 3 aflevering(en).*
+*Komt voor in 4 aflevering(en).*
 
 ## Hoe gasten het zien
 - Het aantal jaren dat je gezond leeft, in tegenstelling tot levensduur; we leven langer maar zijn langer ziek. — [[0223 - The No.1 Health Expert The One Food (WE ALL EAT) That's Slowly Hurting Us]]
 - De kwaliteit van de jaren die je leeft, bepaald door cognitieve, fysieke en emotionele gezondheid, in tegenstelling tot lifespan (lengte van leven). — [[0266 - The LIFE-EXTENSION Doctor The ONE thing that's increasing your chance of]]
+- Aantal jaren in goede gezondheid, gemiddeld ongeveer 63, terwijl levensverwachting rond 77-81 ligt. — [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]]
 - Aantal gezonde levensjaren; stervenden willen zo goed mogelijk leven, niet zo lang mogelijk. — [[0625 - What Do 1,500 Dying Patients Reveal About Love, Regret & The Afterlife]]
 
 ## Advies
@@ -23,8 +24,12 @@ afleveringen: 3
 - Healthspan heeft drie componenten: cognitief (verwerkingssnelheid, geheugen), fysiek (kracht, pijnvrij, uithoudingsvermogen) en emotioneel (relaties, vreugde, doel, emotieregulatie). — [[0266 - The LIFE-EXTENSION Doctor The ONE thing that's increasing your chance of]] `24:04`
 - Attia was fysiek perfect gezond maar emotioneel ellendig: woede, workaholisme, afstand tot anderen. Een therapeut wees op de ironie dat hij anderen langer liet leven maar zijn eigen ellende negeerde; hij vindt nu dat emotionele gezondheid alles bepaalt. — [[0266 - The LIFE-EXTENSION Doctor The ONE thing that's increasing your chance of]] `25:07`
 - Dood is abstract; motiveer jezelf met de kwaliteit van leven die je wilt (wat wil je kunnen doen op 80?), bijvoorbeeld door te denken aan hoe grootouders aan het eind waren. — [[0266 - The LIFE-EXTENSION Doctor The ONE thing that's increasing your chance of]] `1:11:35`
+- De aanname dat veroudering onvermijdelijke achteruitgang is, komt uit populatiestudies waarin tot 70% van de mensen niet extra beweegt; wat we over veroudering weten is eigenlijk kennis over zittend leven. — [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]] `04:10`
+- Levensverwachting is ongeveer 81 in het VK en 77,6 in de VS, maar de gezonde levensjaren eindigen rond 63. Volgens Wright wordt 70-90% van gezondheid en veroudering bepaald door leefstijl, niet door genen. ⚠️ — [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]] `06:44`
+- Gemiddeld verschijnen de grote ziekten rond 63 jaar, vrijwel gelijk met pensioen. Tussen 40 en 63 is er tijd voor koerscorrectie; beginnen op 63 is veel moeilijker. ⚠️ — [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]] `08:18`
+- Prestatie als biomarker: pas in de midden-70 slaan atleten significant af (voor 70 minder dan 1,2% per jaar). Voorbeeld: winnaar 50-plus mijl in 4:34, 70-plus in 7:00. — [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]] `1:26:12`
 - Een dying patiënt wil niet zo lang mogelijk leven maar zo goed mogelijk zo lang mogelijk; dat staat haaks op het medische 'doorgaan tegen elke prijs'. Ziek zijn is hard werk, ook voor wie van je houdt. — [[0625 - What Do 1,500 Dying Patients Reveal About Love, Regret & The Afterlife]] `41:22`
 - Mensen leven wereldwijd gemiddeld circa een decennium in slechte gezondheid (healthspan 66-68 jaar), daarom is healthspan belangrijker dan lifespan. — [[0625 - What Do 1,500 Dying Patients Reveal About Love, Regret & The Afterlife]] `41:52`
 
 ## Verwant
-[[Sleep]], [[Insulin resistance]], [[Attachment style]], [[Trauma]], [[Cortisol]], [[Protein]], [[Satiety]], [[Melatonin]], [[Choline]], [[Caffeine]], [[Hormesis]], [[Chronic stress]], [[Nutrient density]], [[Iron]], [[Neuroplasticity]]
+[[Insulin resistance]], [[Sleep]], [[Protein]], [[Attachment style]], [[Sarcopenia]], [[VO2 max]], [[Trauma]], [[Muscle mass]], [[Zone 2 training]], [[Sauna]], [[Cortisol]], [[Circadian rhythm]], [[Neuroplasticity]], [[Mental health]], [[Added sugar]]

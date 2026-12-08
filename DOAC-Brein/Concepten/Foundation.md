@@ -17,4 +17,4 @@ afleveringen: 1
 - Een driehoek is structureel de sterkste vorm en blijft een driehoek als je eraan toevoegt, dus een goede metafoor voor een fundament waarop alles gebouwd kan worden zonder het te veranderen. — [[0136 - Lilly Singh My Deepest Insecurities Led To My Greatest Achievements]] `1:02:08`
 
 ## Verwant
-[[Obsessive personality]], [[Self-love]], [[Purpose]], [[Identity]], [[Meditation]], [[Relationship]], [[Proving yourself]], [[Nervous system]], [[Compromise]], [[Forgiveness]], [[Chip on the shoulder]], [[Empathy]], [[Anxiety]], [[Authenticity]], [[Energy management]]
+[[Forgiveness]], [[Compromise]], [[Purpose]], [[Energy management]], [[Criticism]], [[Intuition]], [[Disruption]], [[Authenticity]], [[Friendship]], [[Proving yourself]], [[Anxiety]], [[Nervous system]], [[Chip on the shoulder]], [[Cancel culture]], [[Enoughness]]

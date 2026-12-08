@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 16
+afleveringen: 18
 ---
 # Growth mindset
 
-*Komt voor in 16 aflevering(en).*
+*Komt voor in 18 aflevering(en).*
 
 ## Hoe gasten het zien
 - De overtuiging dat je altijd kunt blijven leren en verbeteren; Anna's moeder zette dit vroeg in haar neer door steeds te vragen wie of wat er nog meer kan helpen. — [[0066 - I Won 11 World Titles Because They Said I Couldn't - Anna Hemmings MBE]]
@@ -18,6 +18,7 @@ afleveringen: 16
 - Carol Dweck: een open versus een fixed mindset; James was in relaties fixed en in zaken open. — [[0174 - James Smith Become Confident In 100 Minutes]]
 - Zelfeducatie en nieuwsgierigheid als drijfveer bij gebrek aan formele kansen. — [[0199 - Charlie Sloth From Homeless, To Fire In The Booth, To An £800 Million Bus]]
 - Geloof dat groei mogelijk is; volgens Holmes rust het op een fysiologisch fundament van goede gewoonten. — [[0313 - The Fitness Scientist Even A Little Alcohol Is Hurting Your Health!, Late]]
+- Potentieel is niet vast: vaardigheden en plafonds zijn verlegbaar door uitdaging en oefening. — [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]]
 - Zijn vader wees altijd op wat beter kon, ook na twee of drie doelpunten; er is altijd marge voor verbetering. — [[0583 - Bruno Fernandes Roy Keane Twisted My Words. They Offered Me £200M, I Said]]
 
 ## Advies
@@ -27,6 +28,8 @@ afleveringen: 16
 - **Prijs inspanning en proces in plaats van talent of uitkomst.** — Het stemt motivatie af op de reis die nodig is om potentieel waar te maken. — [[0104 - Life Changing Lessons From 100 Of The World’s Greatest Minds]] `23:47`
 - **Beoordeel jezelf als kok, niet op je ingrediënten.** — Ingrediënten zijn toeval; kokskills kun je je leven lang verbeteren en zijn het tegengif tegen wat je overkomt. — [[0142 - Matthew Hussey The Secret To Building A Perfect Relationship]] `33:20`
 - **Accepteer dat je gemiddeld bent en haal je trots uit leren.** — Het brein is ontworpen om te veranderen, dus onvermogen is niet permanent. — [[0146 - Tom Bilyeu From Broke & Sleeping On The Floor To A $1 Billion Business]] `05:41`
+- **Stel realistische doelen per taak in plaats van perfectie na te streven.** — Er bestaat geen perfecte 10 en je groeit door moeilijker te oefenen. — [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]] `29:35`
+- **Zet door ondanks ongemak en neem de sprong zonder te wachten op zelfvertrouwen.** — Vertrouwen volgt op doen, niet andersom. — [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]] `1:17:14`
 - **Geef lof en maak duidelijk dat je meer verwacht.** — Hij heeft die lof nodig om naar het volgende niveau te gaan (zoals zijn vader deed). — [[0583 - Bruno Fernandes Roy Keane Twisted My Words. They Offered Me £200M, I Said]] `39:08`
 - **Stel kennismakingsvragen over niveau 2 pas nadat niveau 1 is geslaagd.** — Doelen activeren dopamine en motivatie en laten mensen zich gehoord voelen. — [[0614 - Vanessa Van Edwards The Conversation Habit That Makes Smart People Unlika]] `30:30`
 
@@ -56,8 +59,17 @@ afleveringen: 16
 - Hij vindt zijn 20 goals goed, maar kijkt terug op 15-16 gemiste kansen en denkt dat hij meer had kunnen scoren. — [[0274 - Ivan Toney I’m Finally Ready To Speak! The Truth About His Football Ban A]] `32:45`
 - Groeimindset rust op een fysiologisch fundament: als slaap, eten, training en stressbeheer niet kloppen, is het moeilijk jezelf naar een betere toekomst te praten. — [[0313 - The Fitness Scientist Even A Little Alcohol Is Hurting Your Health!, Late]] `1:33:19`
 - Shawn Achor vond dat artsen in positieve stemming diagnoses 19% sneller en nauwkeuriger stelden en dat positieve werknemers 31% productiever zijn (aangehaald door Steven, niet gecontroleerd). ⚠️ — [[0313 - The Fitness Scientist Even A Little Alcohol Is Hurting Your Health!, Late]] `1:32:17`
+- Videospelletjes hebben volgens het onderzoek meer voordelen dan nadelen: kinderen die een paar uur per dag gamen krijgen meer zelfbeheersing, beter werkgeheugen en meer doorzettingsvermogen doordat ze steeds uitdagingen overwinnen. — [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]] `04:08`
+- Uit data van 50.000 mensen (Michael Housman): gebruikers van Chrome of Firefox presteren gemiddeld beter en blijven langer in hun baan dan gebruikers van Safari of Internet Explorer. Grants interpretatie: het draait niet om de browser maar om de bereidheid de standaard in twijfel te trekken. ⚠️ — [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]] `19:12`
+- Wonderkinderen worden zelden volwassen genieën: ze oefenen veel en leren snel, maar leren geen eigen werk creëren, falen of risico's nemen, en worden beloond voor het perfect beheersen van wat anderen al deden. — [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]] `23:20`
+- Mensen met verborgen potentieel hebben karaktervaardigheden: ze maken zichzelf bewust ongemakkelijk, absorberen veel informatie en filteren die, en zijn imperfectionisten die weten wanneer te streven naar het beste en wanneer goed genoeg volstaat. — [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]] `24:25`
+- Als springplankduiker bleef Grant jarenlang kleine verbeteringen aan zijn simpelste sprong doen en nam hij nooit moeilijkere sprongen: een gevangen perfectionist. Zijn coach zei dat er geen perfecte 10 bestaat en liet hem per sprong een realistisch doel stellen. — [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]] `28:32`
+- Je potentieel wordt consistent onderschat: wereldklassemusici, atleten en wetenschappers vielen vroeg zelden op door talent, maar door motivatie. Potentieel bestaat deels en je schept het deels door je plafond te verleggen. — [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]] `1:13:34`
+- Zelfvertrouwen bouw je door de sprong te nemen, niet door erop te wachten: je wordt klaar door situaties aan te gaan waarin je nog niet uitblinkt. — [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]] `1:17:14`
+- Basering van je identiteit op wat je denkt dat waar is maakt ongelijk toegeven bedreigend; baseer je identiteit op waarden (zoals nieuwsgierigheid) dan is van mening veranderen groei. Houd principes vast en wees flexibel over praktijken en beleid. — [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]] `1:34:22`
+- Zie jezelf als iets dat steeds verandert (becoming): je bent niet de ervaring die je hebt gehad, en wie denkt alles te weten, is volgens haar achterhaald. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]] `1:39:01`
 - Zijn vader wees na een wedstrijd met twee of drie doelpunten juist op wat slechter ging. Daardoor leerde Fernandes jong met kritiek omgaan: het doet geen pijn, verandert zijn gedrag niet, maar laat hem zien wat te verbeteren valt. — [[0583 - Bruno Fernandes Roy Keane Twisted My Words. They Offered Me £200M, I Said]] `03:38`
 - Vragen over doelen en groei ('wat wil je altijd al leren?', 'wat is je grootste doel nu?') activeren dopamine en toekomstig zelf; gebruik tijdsankers zoals verjaardag, nieuwjaar of een nieuw kwartaal. — [[0614 - Vanessa Van Edwards The Conversation Habit That Makes Smart People Unlika]] `30:30`
 
 ## Verwant
-[[Resilience]], [[Confidence]], [[Motivation]], [[Leadership]], [[Mental health]], [[Trust]], [[Purpose]], [[Hedonic adaptation]], [[Failure]], [[Parenting]], [[Identity]], [[Vulnerability]], [[Intrinsic motivation]], [[Social media]], [[Happiness]]
+[[Resilience]], [[Confidence]], [[Motivation]], [[Leadership]], [[Mental health]], [[Parenting]], [[Trust]], [[Identity]], [[Purpose]], [[Communication]], [[Hedonic adaptation]], [[Imposter syndrome]], [[Failure]], [[Relationships]], [[Active listening]]

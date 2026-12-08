@@ -13,4 +13,4 @@ afleveringen: 1
 - **Toon je kinderen dagelijks liefde en respect.** — Zijn vader liet geen tederheid zien; hij wil dat zijn kinderen weten dat ze geliefd en gerespecteerd worden. — [[0185 - David Harewood The Chilling Story Of How A Hollywood Star Lost His Mind]] `09:23`
 
 ## Verwant
-[[Assimilation]], [[Identity]], [[Racism]], [[Labeling theory]], [[Self-medication]], [[Therapy]], [[Vulnerability]], [[Alcohol]], [[Role models]], [[Creativity]], [[Authenticity]], [[Entrepreneurship]], [[Sleep deprivation]], [[Trauma]], [[Escapism]]
+[[Alcohol]], [[Resentment]], [[Psychosis]], [[Racism]], [[Acceptance]], [[Authenticity]], [[Sleep deprivation]], [[Creativity]], [[Trauma]], [[Resilience]], [[Escapism]], [[Mental health stigma]], [[Adverse childhood experiences]], [[Vulnerability]], [[Self-medication]]

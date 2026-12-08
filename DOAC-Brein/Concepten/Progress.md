@@ -24,4 +24,4 @@ afleveringen: 2
 - Doelen liggen in de toekomst, maar motivatie vraagt een directe beloning: overbrug de temporele kloof met iets nu (tv kijken op de loopband, een compliment, je gemoedstoestand registreren). — [[0299 - No.1 Neuroscientist NEW Research Explains Why Life, Work & Your Sex Life]] `1:06:28`
 
 ## Verwant
-[[Meaning]], [[Social media]], [[Cognitive bias]], [[Science communication]], [[Pop culture scaffold]], [[Cosmic perspective]], [[Racism]], [[Mortality]], [[Wisdom]], [[Passion]], [[Marriage]], [[Life extension]], [[Art]], [[Emotional intelligence]], [[Active listening]]
+[[Social media]], [[Meaning]], [[Emotion regulation]], [[Racism]], [[Polarization]], [[Wisdom]], [[Resilience]], [[Art]], [[Altruism]], [[Soundbite]], [[Stardust]], [[Mortality]], [[Science communication]], [[Effective communication]], [[Pop culture scaffold]]

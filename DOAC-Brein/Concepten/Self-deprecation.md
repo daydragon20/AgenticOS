@@ -14,4 +14,4 @@ afleveringen: 1
 - Zelfspot werkt voor hem als verdediging: hij zegt het zelf eerst en neemt anderen de macht af; de echte schadelijke zelfkritiek zit in zijn hoofd bij een kater. — [[0178 - Lewis Capaldi The Untold Story Of Becoming A Global Superstar At 22]] `33:38`
 
 ## Verwant
-[[Dating]], [[Overjustification effect]], [[Anticipatory anxiety]], [[Therapy]], [[Cognitive behavioural therapy]], [[Tourette syndrome]], [[Alcohol]], [[Vulnerability]], [[Deliberate practice]], [[Boundaries]], [[Catastrophizing]], [[Impostor syndrome]], [[Hedonic adaptation]], [[Songwriting]], [[Social media]]
+[[Tourette syndrome]], [[Alcohol]], [[Fame]], [[Catastrophizing]], [[Hedonic adaptation]], [[Boundaries]], [[Cognitive behavioural therapy]], [[Authenticity]], [[Anticipatory anxiety]], [[Anxiety]], [[Songwriting]], [[Dating]], [[Health anxiety]], [[Vulnerability]], [[Therapy]]

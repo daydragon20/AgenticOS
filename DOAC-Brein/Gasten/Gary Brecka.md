@@ -7,6 +7,7 @@ Humaan bioloog en biohacker die 22 jaar als sterfteonderzoeker in de levensverze
 
 ## Afleveringen
 - [[0225 - The Man Who Predicts How Long You Have Left To Live (To The Nearest Month]] — Brecka stelt dat de meeste veelvoorkomende klachten (angst, depressie, brain fog, slecht slapen, darmklachten, hoge bloeddruk) geen genetisch lot zijn maar het gevolg van een tekort aan grondstoffen doordat het lichaam stoffen niet goed omzet (methylatie)
+- [[0344 - World No. 1 Biohacking Expert I Tested 100,000 People's DNA. This Diet Wi]] — Brecka stelt dat veel klachten (angst, brain fog, ADHD-achtige focusproblemen, hormonale en slaapklachten, hoge bloeddruk) niet 'ons overkomen' maar voortkomen uit voedingstekorten en gebrekkige methylering
 
 ## Belangrijkste concepten
-[[Methylation]], [[MTHFR]], [[COMT]], [[Catecholamine]], [[Serotonin]], [[Homocysteine]], [[Gut motility]], [[Vitamin D3]], [[Modifiable risk factor]], [[Hypoxia]], [[Breathwork]], [[Cold exposure]], [[Grounding]], [[Circadian rhythm]], [[First light]]
+[[Methylation]], [[MTHFR]], [[COMT]], [[Catecholamine]], [[Homocysteine]], [[Vitamin D3]], [[Breathwork]], [[Grounding]], [[Circadian rhythm]], [[Insulin resistance]], [[Vitamin B12]], [[ADHD]], [[Serotonin]], [[Gut motility]], [[Modifiable risk factor]]

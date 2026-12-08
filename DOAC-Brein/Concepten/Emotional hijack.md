@@ -23,4 +23,4 @@ afleveringen: 1
 - **Droom en targets scheiden**: Benoem je droom (bijv. de Tour winnen) en zet die opzij → Schrijf op wat je zelf kunt beïnvloeden: gewicht, training, voeding, tactiek, team → Bouw je plan rond die targets → Als je emotioneel gekaapt raakt: herken het als emotie, zet het opzij en keer terug naar het proces van nu — [[0115 - The “Winning Expert” How To Become The Best You Can Be Sir David Brailsfo]] `41:30`
 
 ## Verwant
-[[Performance]], [[CORE model]], [[Decision making]], [[Intrinsic motivation]], [[Empathy]], [[Process vs outcome]], [[Marginal gains]], [[First principles thinking]], [[Success and complacency]], [[Team culture]], [[Fear of failure]], [[Mortality awareness]], [[Resilience]], [[Core values]], [[Choking under pressure]]
+[[Intrinsic motivation]], [[Performance]], [[Success and complacency]], [[Self-awareness]], [[Ownership]], [[Compound interest]], [[Resilience]], [[Team culture]], [[Core values]], [[Habit formation]], [[Decision making]], [[Fear of failure]], [[Choking under pressure]], [[First principles thinking]], [[Mental skills training]]

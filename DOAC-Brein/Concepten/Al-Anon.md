@@ -19,4 +19,4 @@ afleveringen: 1
 - **Steun bij verslaving van een naaste**: Ga naar een Al-Anon-meeting (gratis) → Leer taal en vaardigheden en laat verwachtingen los → Kom vanuit compassie, niet woede → Accepteer dat de ander zelf genoeg pijn moet voelen om te veranderen — [[0244 - Macklemore How I Destroyed My Addiction & Overcame My Darkest Times]] `13:07`
 
 ## Verwant
-[[Ego]], [[Meaning]], [[Relapse]], [[Gratitude]], [[Creativity]], [[Rock bottom]], [[Rehab]], [[Shame]], [[Gaslighting]], [[Surrender]], [[Enabling]], [[Social media]], [[Authenticity]], [[Twelve-step program]], [[Spiritual practice]]
+[[Surrender]], [[Twelve-step program]], [[Ego]], [[Fentanyl]], [[Exercise]], [[Service]], [[Rock bottom]], [[Authenticity]], [[Victimhood]], [[Rehab]], [[Gaslighting]], [[Creativity]], [[Compassion]], [[Fear of missing out]], [[Trauma]]

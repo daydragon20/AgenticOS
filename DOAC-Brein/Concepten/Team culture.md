@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 10
+afleveringen: 11
 ---
 # Team culture
 
-*Komt voor in 10 aflevering(en).*
+*Komt voor in 11 aflevering(en).*
 
 ## Hoe gasten het zien
 - De gedeelde gedragsnormen die bepalen wat het betekent om bij een team te horen, en die je actief levend moet houden. — [[0068 - How To Chase Your Dreams Without Fear Holding You Back with Fran Millar]]
@@ -17,6 +17,7 @@ afleveringen: 10
 - Een cultuur waarin spelers elkaar corrigeren en nieuwkomers zich aanpassen; bij Manchester United kwam Ferguson volgens Neville maar twee keer in de kleedkamer. — [[0213 - David Moyes Reveals The Truth About Managing The Worlds Greatest Teams]]
 - De ongeschreven normen van een groep die bepalen wat vanzelfsprekend is; sterk als nieuwkomers erin meegaan. — [[0263 - Frank Lampard Finally Speaks Out About What REALLY Happened At Chelsea (E]]
 - Brentford: gezamenlijkheid, nederigheid, iedereen praat met iedereen, geen onderlinge groepjes. — [[0274 - Ivan Toney I’m Finally Ready To Speak! The Truth About His Football Ban A]]
+- Commitment-culturen zijn succesvoller in startups, maar cultural fit kan diversiteit van denken wegnemen. — [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]]
 
 ## Advies
 - **Leg de gedragsnormen van je team vast en houd ze levend.** — Succes verandert wie zich aanmeldt; zonder codering raakt de cultuur beschadigd. — [[0068 - How To Chase Your Dreams Without Fear Holding You Back with Fran Millar]] `40:45`
@@ -33,6 +34,8 @@ afleveringen: 10
 - **Zet je team om in drie groepen en werk er bewust mee.** — Zo geven de bar raisers de toon aan. — [[0263 - Frank Lampard Finally Speaks Out About What REALLY Happened At Chelsea (E]] `41:12`
 - **Kies een werkgever waar je een vaste rol krijgt en waar de cultuur klopt.** — Spelen is cruciaal; Brentford beloofde hem de hoofdrol. — [[0274 - Ivan Toney I’m Finally Ready To Speak! The Truth About His Football Ban A]] `26:33`
 - **Bouw een cultuur van samenwerking en nederigheid.** — Dit verklaart volgens hem het succes van Brentford. — [[0274 - Ivan Toney I’m Finally Ready To Speak! The Truth About His Football Ban A]] `29:39`
+- **Kies leiders op generositeit en nederigheid, niet op wie het meest praat.** — Het babble-effect: wie veel praat wordt vaker leider, maar is niet beter. — [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]] `52:22`
+- **Gebruik culture fit alleen voor kernwaarden, niet voor gelijkenis.** — Commitment helpt in het begin, maar homogeniteit leidt tot stagnatie en groepsdenken. — [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]] `55:28`
 
 ## Inzichten
 - De mensen om een jonge talentvolle atleet zien hem vaak als handelswaar, niet als mens. Zijn teamleiding beloofde zijn moeder dat ze voor hem zouden zorgen en keek vervolgens weg en schoof hem later onder de bus. — [[0068 - How To Chase Your Dreams Without Fear Holding You Back with Fran Millar]] `07:46`
@@ -80,6 +83,12 @@ afleveringen: 10
 - Brentfords kracht is hard werken, niemand vrezen maar iedereen respecteren, en weten wat de manager wil en bereid zijn voor je teamgenoot te lopen. — [[0274 - Ivan Toney I’m Finally Ready To Speak! The Truth About His Football Ban A]] `27:35`
 - Bij Brentford praat iedereen met iedereen en zijn er geen groepjes; de manager bewaakt 'togetherness' en nederigheid, ook als je topscorer bent. — [[0274 - Ivan Toney I’m Finally Ready To Speak! The Truth About His Football Ban A]] `29:08`
 - Een goede kleedkamer: iedereen kent zijn taak, helpt elkaar en ruimt op wat op de grond ligt; kleine dingen zijn de sleutel tot iets groots. — [[0274 - Ivan Toney I’m Finally Ready To Speak! The Truth About His Football Ban A]] `31:11`
+- In NBA-data verbeteren teams met meer egoïstische nemers of narcisten niet gedurende het seizoen; vooral als de grootste ster zelfgericht is. Daarom redeneert hij dat een individuele superster niet noodzakelijk een team beter maakt (Ronaldo versus Messi als illustratie). ⚠️ — [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]] `08:16`
+- Het babble-effect: wie meer praat in een vergadering wordt eerder tot leider gekozen, ook al is die niet beter. We verwarren vertrouwen met competentie; leiders zouden vrijgevigheid en nederigheid moeten tonen. — [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]] `51:52`
+- Baron en Hannan volgden honderden startups 15 jaar: commitment-culturen faalden veel minder vaak en gingen vaker naar de beurs dan star-culturen; maar na beursgang groeiden ze trager, doordat cultural fit eenzijdigheid en groepsdenken kan geven. — [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]] `53:54`
+- Wall Street-analisten die van firma wisselen hebben gemiddeld 5 jaar nodig om hun topprestatie terug te krijgen, tenzij ze hun team meenemen (Boris Groysberg). Chirurgen presteren slechter in een ziekenhuis waar ze weinig oefenen; teamgeschiedenis telt zwaar. — [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]] `56:00`
+- Profbasketbalteams hebben gemiddeld 3 tot 4 jaar nodig om samen optimaal te presteren; daarna vlakt het voordeel af omdat routines voorspelbaar worden voor tegenstanders. — [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]] `57:01`
+- In een NASA-vliegsimulatie maakten uitgeruste maar onbekende bemanningen meer potentieel catastrofale fouten dan uitgeputte bemanningen die al samen gevlogen hadden: gedeelde geschiedenis woog zwaarder dan alertheid. — [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]] `57:32`
 
 ## Protocollen
 - **Gedragscharter voor een team (Team Sky)**: Merk dat succes nieuwe verwachtingen en kampen geeft en dat codificeren nodig is. → Stel samen met het team vast wat het betekent om dit shirt te dragen: gedrag, niet alleen resultaat. → Verdeel in vijf gebieden: zelf, team, communicatie, continue verbetering en een vijfde (niet onthouden). → Benoem per gebied 'losing behaviours' (bijvoorbeeld roddelen, kampen, onbeheerste emotie, niet buy-in na beslissing). → Bied naast de eisen ook veiligheid en steun zodat mensen onder druk hun best kunnen doen. → Houd de gedragscode actief levend in het dagelijkse werk. — [[0068 - How To Chase Your Dreams Without Fear Holding You Back with Fran Millar]] `40:45`
@@ -87,4 +96,4 @@ afleveringen: 10
 - **Een falend team ombuigen (Horners aanpak bij Red Bull)**: Luister enkele maanden en loop rond om je eigen beeld te vormen → Identificeer waar talent zit en waar een blamecultuur samenwerking blokkeert → Haal een leidinggevende technische topfiguur binnen die richting geeft → Bouw collectieve verantwoordelijkheid en duidelijke doelen op → Trek verder talent aan, ruim een paar zwakke plekken op en zorg voor een eigenaar die stabiliteit geeft → Weiger tevreden te zijn met de 'verwachte' positie — [[0186 - Christian Horner The Truth Behind Red Bull Racing's Success!]] `24:06`
 
 ## Verwant
-[[Leadership]], [[Resilience]], [[Work-life balance]], [[Comfort zone]], [[Delegation]], [[Relationships]], [[Hard work]], [[Authenticity]], [[Discipline]], [[Grief]], [[Hiring]], [[Innovation]], [[Self-belief]], [[Motivation]], [[Parenting]]
+[[Resilience]], [[Leadership]], [[Comfort zone]], [[Work-life balance]], [[Relationships]], [[Delegation]], [[Authenticity]], [[Hard work]], [[Innovation]], [[Grief]], [[Self-belief]], [[Motivation]], [[Growth mindset]], [[Risk taking]], [[Discipline]]

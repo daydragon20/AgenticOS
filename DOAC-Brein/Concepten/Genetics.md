@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 7
+afleveringen: 8
 ---
 # Genetics
 
-*Komt voor in 7 aflevering(en).*
+*Komt voor in 8 aflevering(en).*
 
 ## Hoe gasten het zien
 - Genen zijn geen lot: eeneiige tweelingen kunnen verschillen in lengte en gedrag door omgeving en keuzes. — [[0079 - Russell Kane How To Build Confidence & Stay Young]]
@@ -30,6 +30,7 @@ afleveringen: 7
 - De alcoholisme in zijn familie aan moederskant sloeg nooit een generatie over; hij ziet een genetische component, maar vindt het minder belangrijk waarom iemand het wordt dan dat het gebeurt. — [[0261 - JACKASS Star Steve-O A SHOCKING Story Of Unaddressed Childhood Trauma, 3-]] `10:25`
 - Genen laden het geweer, omgeving haalt de trekker over: onze voorouders kregen veel van deze ziekten veel minder; omgeving is belangrijker dan we denken. — [[0262 - Harvard Professor 10,000 Steps A Day Is A LIE! Revealing The 7 BIG LIES A]] `20:22`
 - Ongeveer 70% van het individuele risico op obesitas is erfelijk, gebaseerd op tweelingstudies van gescheiden tweelingen. Maar genetica kan niet verklaren waarom de hele wereldbevolking in 40-50 jaar zwaarder werd, want die is niet veranderd; dat is de voedselomgeving. — [[0318 - The Fasting Doctor “Fasting Cures Obesity!”, This Controversial New Drug]] `19:36`
+- Slaap verschilt per persoon: er zijn zeldzame families die genetisch bepaald 4 uur slapen zonder nadelen, maar wie 4 uur slaapt is daar zelden zo een van. — [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]] `21:26`
 
 ## Verwant
-[[Longevity]], [[Intermittent fasting]], [[Addiction]], [[Obesity]], [[Exercise]], [[Deliberate practice]], [[Mental health]], [[Social connection]], [[Autophagy]], [[Creativity]], [[Spirituality]], [[Satiety]], [[Leptin]], [[Muscle mass]], [[Metabolism]]
+[[Longevity]], [[Obesity]], [[Intermittent fasting]], [[Addiction]], [[Exercise]], [[Sleep]], [[Alzheimer's disease]], [[Mental health]], [[Social connection]], [[Autophagy]], [[Deliberate practice]], [[Creativity]], [[Trauma]], [[Spirituality]], [[Weight stigma]]

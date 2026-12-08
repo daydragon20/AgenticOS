@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 24
+afleveringen: 26
 ---
 # Delegation
 
-*Komt voor in 24 aflevering(en).*
+*Komt voor in 26 aflevering(en).*
 
 ## Hoe gasten het zien
 - Experts aannemen die beter zijn dan jij, zodat het bedrijf niet beperkt blijft tot de grootte van één persoon. — [[0070 - Grace Beverley How To Build A Multi-Million Pound Empire At 24]]
@@ -52,6 +52,8 @@ afleveringen: 24
 - **Delegeer: denk 'wie' in plaats van 'hoe' en besteed je uren aan het ene waar jij goed in bent.** — Je hoeft niet alles te kunnen (je huurt de MBA in); focus maakt je onvervangbaar. — [[0255 - Yung Pueblo How To Let Go Of The Past, Connect With The Present, & Expand]] `1:25:35`
 - **Delegeer aan je staf en probeer niet overal bovenop te zitten.** — Het bespaart je eigen energie; hij leerde dit na Chelsea. — [[0263 - Frank Lampard Finally Speaks Out About What REALLY Happened At Chelsea (E]] `39:40`
 - **Plan je agenda door en kijk wat je kunt schrappen of delegeren.** — Anders loopt je jaar over. — [[0280 - Trinny Woodall How She Went From Drug Addict To Building A $300m Business]] `1:01:44`
+- **Kies een enkel ding en word er goed in in plaats van portfolio-werk.** — Halve inzet verliest van volle inzet en leidt tot wrok. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `52:09`
+- **Laat je team of onderleiders zelf de plannen maken.** — Eigenaarschap, jij ziet vanaf afstand de gaten, en je kunt omhoog en naar buiten kijken. — [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]] `27:02`
 - **Controleer eerst je marge als je tijd tekortkomt.** — Dunne marges zijn het symptoom van een verkeerd aanbod of prijs. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `17:58`
 - **Zoek drie mensen in plaats van een eenhoorn.** — Een kloon van jezelf bestaat niet. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `20:31`
 
@@ -99,8 +101,13 @@ afleveringen: 24
 - Tegen 69 wil ze minder operationeel en creatiever werken, met meer vrije vrijdagen; na vijf jaar nam ze eindelijk vijf dagen vrij en deed ze maar acht e-mails. — [[0280 - Trinny Woodall How She Went From Drug Addict To Building A $300m Business]] `1:03:47`
 - Spotify is een tiener die zich losmaakt van Ek; productleider Gustav en bedrijfsleider Alex geven nu hun eigen waarden aan het bedrijf, wat Ek accepteert. — [[0285 - Spotify Founder “Spotify Was A Stupid Idea!” How A 23 Year Old Shy, Under]] `01:11:57`
 - Musk delegeert minder en heeft minder diepe bank dan Jobs; zonder hem is Tesla minder zeker, maar zijn maniakale detailzin leert hem raketten in een baan te brengen waar Boeing faalt. — [[0303 - The Man Who Followed Elon Musk Everywhere Elon's Dad Abused Him, His Tran]] `1:05:11`
+- Goede SEAL-leiders staan open voor ideeën en laten onderleiders de plannen maken. Redenen: ze krijgen eigenaarschap, de leider kan als buitenstaander gaten zien, en hij kan omhoog en naar buiten kijken (vervolgacties, inlichtingen, andere eenheden) terwijl het team naar binnen en omlaag kijkt. — [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]] `26:30`
+- Bij delegeren geldt een bijsturing naar kwaliteit: een 80-procentsplan van je medewerker loop je gewoon uit; bij 70 procent stel je een vraag; bij 20 procent stel je een paar vragen en laat je hem opnieuw bouwen. Het trainen van medewerkers kost nu tijd maar levert na maanden betere plannen dan de leider zelf. — [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]] `30:12`
 - 'Ik kan niemand vertrouwen' is vaak ego: bedrijven bestaan voor klanten, niet voor onze emotionele behoefte om nodig te zijn; je kunt het in een tiende van de tijd leren overdragen. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `19:30`
 - Wie een kloon van zichzelf zoekt (eenhoorn) vindt niemand; zoek drie mensen die samen die rol dekken, zoals een neushoorn voor de hoorn, een paard en vuurvliegjes voor de glans. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `20:31`
 
+## Protocollen
+- **Delegeren van planning met kwaliteitscheck**: Vraag het team een plan te maken en te verdedigen. → Beoordeel waar het plan staat: 80 procent, laat staan; 70 procent, stel een bijsturende vraag; 20 procent, stel enkele vragen en laat opnieuw bouwen. → Gebruik de tijd om vooruit en naar buiten te kijken (vervolgacties, inlichtingen, andere eenheden). → Blijf coachen zodat ze zelf steeds betere plannen maken. — [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]] `27:02`
+
 ## Verwant
-[[Work-life balance]], [[Leadership]], [[Resilience]], [[Entrepreneurship]], [[Relationships]], [[Self-awareness]], [[Parenting]], [[Hiring]], [[Purpose]], [[Mental health]], [[Burnout]], [[Imposter syndrome]], [[Focus]], [[Innovation]], [[Product-market fit]]
+[[Work-life balance]], [[Leadership]], [[Resilience]], [[Entrepreneurship]], [[Purpose]], [[Parenting]], [[Imposter syndrome]], [[Mental health]], [[Relationships]], [[Communication]], [[Self-awareness]], [[Hiring]], [[Focus]], [[Innovation]], [[Trauma]]

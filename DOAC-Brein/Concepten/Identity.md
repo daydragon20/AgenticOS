@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 43
+afleveringen: 46
 ---
 # Identity
 
-*Komt voor in 43 aflevering(en).*
+*Komt voor in 46 aflevering(en).*
 
 ## Hoe gasten het zien
 - Een label (atleet, social-media-ceo) geeft comfort en gemeenschap maar kan beperken; je mag meerdere carrières en identiteiten hebben. — [[0066 - I Won 11 World Titles Because They Said I Couldn't - Anna Hemmings MBE]]
@@ -38,6 +38,8 @@ afleveringen: 43
 - Identiteit groeit als hiërarchie van verantwoordelijkheid: jezelf, partner, gezin, gemeenschap, land, het hoogste goed. — [[0301 - Doctor Jordan Peterson The NUMBER ONE Reason For Divorce! & The One Small]]
 - Het verhaal dat je over jezelf schrijft werkt als instructiehandleiding voor je gedrag. — [[0304 - Mel Robbins Saying These 2 Words Will Fix Your Anxiety! The New Trick For]]
 - Conflict tussen Dynamo (voelt zich in staat tot alles) en Steven (de falende mens); zonder magie voelt hij zich een lege huls. — [[0307 - “Dynamo Is Dead!” - The Heartbreaking True Story Of Why Dynamo The Magici]]
+- Je ziet jezelf door een vergrootglas; anderen zien je van een afstand en anders dan jij denkt. — [[0330 - CIA Spy Leave The USA Before 2030!, Why You Shouldn't Trust Your Gut!, I]]
+- Mensen die zichzelf definieren via een trauma of slachtofferrol blijven vastzitten; de gast vindt dat iets wat je overkwam niet bepaalt wie je bent. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]]
 - Labels zoals beroep of titel maken je kleiner en sluiten je op; zonder label sta je open voor uitnodigingen. — [[0617 - How Do You Know When Your Art Is Actually Finished]]
 - Kinderen van onafhankelijk Oekraïne zien het zwart-wit; Zelenskyy's generatie groeide op tussen twee werelden. — [[0626 - President Zelenskyy Leading Ukraine Through War and the Cost of Peace]]
 
@@ -75,6 +77,7 @@ afleveringen: 43
 - **Identificeer je niet met een misser; stap weer op de 'wagon' zodra je kunt.** — Alles-of-niets is een handige uitvlucht; één mislukte week zegt niets over nu of morgen. — [[0275 - The Discipline Expert The 4 Surprising & Easy Habits ALL High Achievers H]] `17:40`
 - **Doe het werkwoord in plaats van het zelfstandig naamwoord te willen zijn.** — Identiteit en gedrag voeden elkaar; kleine, haalbare dagelijkse bijdragen houden je in beweging. — [[0275 - The Discipline Expert The 4 Surprising & Easy Habits ALL High Achievers H]] `20:18`
 - **Neem vrijwillig verantwoordelijkheid: bouw een vaste relatie, krijg kinderen, dien de gemeenschap.** — Zelfgerichtheid maakt je ongelukkig; buiten jezelf treden verlaagt angst. — [[0301 - Doctor Jordan Peterson The NUMBER ONE Reason For Divorce! & The One Small]] `1:18:21`
+- **Laat een trauma niet je identiteit worden.** — Wie erin blijft hangen, laat zijn leven erdoor bepalen. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]] `1:29:45`
 
 ## Inzichten
 - Johnny Wilkinson zegt dat het winnen van de rugby-wereldbeker niet belangrijker is dan afwassen: beide zijn je lichaam bewegen naar een doel. Maak je het ene waardevoller, dan ben je minder waard zodra je het niet meer doet. — [[0060 - Lessons From 50 Of The Worlds Greatest Minds with Jake Humphrey]] `19:40`
@@ -214,6 +217,13 @@ afleveringen: 43
 - Zijn Crohn begon met achterblijvende groei; ziekenhuistests maakten voor een kind dat toch al niet bij de groep hoorde het gevoel 'kapot' te zijn alleen maar sterker. — [[0307 - “Dynamo Is Dead!” - The Heartbreaking True Story Of Why Dynamo The Magici]] `22:20`
 - Dynamo is het deel dat denkt alles te kunnen, Steven het gebrekkige mens dat weet van niet; de vervaging tussen beide gaf verwarring, en als alles wegvalt blijft een lege huls over. — [[0307 - “Dynamo Is Dead!” - The Heartbreaking True Story Of Why Dynamo The Magici]] `59:36`
 - Het begraven van zichzelf in zijn show is voor hem geen stunt maar een reiniging en afsluiting van het oude Dynamo-identiteit na het overlijden van zijn nana. — [[0307 - “Dynamo Is Dead!” - The Heartbreaking True Story Of Why Dynamo The Magici]] `1:24:28`
+- Je bent de slechtste rechter van wie je bent: je ziet je eigen identiteit door een vergrootglas, anderen zien je van 3 meter afstand en anders dan jij denkt. — [[0330 - CIA Spy Leave The USA Before 2030!, Why You Shouldn't Trust Your Gut!, I]] `1:58:20`
+- Maslow is omgekeerd: we hebben de basisbehoeften (voedsel, warmte) geregeld maar verloren de top (identiteit, doel, verbondenheid) die vroeger via groepen vaststond. Er bestaat geen baby zonder moeder; we hebben allemaal verbindingen nodig. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `29:31`
+- Een therapeut wilde haar trauma blijven bespreken en reageerde woedend toen de gast voorstelde het achter te laten, omdat het haar identiteit was. De gast vergelijkt het met een Porsche met een zware aanhanger eraan. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]] `1:28:12`
+- Een gebeurtenis (zoals 9/11) is iets wat je overkwam en niet wie je bent; wie het als identiteit draagt, wordt er bang door. Zij stapte drie weken later in een vliegtuig om angst klein te houden. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]] `1:32:18`
+- Een identiteitsgerichte taal (veel ik, ik, ik; klagen; drama) wijst volgens de gast op depressie, angst en emotionele focus; sommige mensen raken verslaafd aan cortisol- en adrenalinepieken van drama of het herbeleven van trauma. ⚠️ — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]] `1:35:22`
+- Een trauma geeft gemeenschap, doel en erkenning; dat maakt het kleverig. Tegenwoordig is trauma bijna een statussymbool of wedstrijd geworden. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]] `1:37:28`
+- Zie jezelf als iets dat steeds verandert (becoming): je bent niet de ervaring die je hebt gehad, en wie denkt alles te weten, is volgens haar achterhaald. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]] `1:39:01`
 - Elk label dat je op jezelf plakt of dat je krijgt maakt je kleiner; wie zich niet laat vastzetten mist minder uitnodigingen. Succes maakt mensen vaak smaller. — [[0617 - How Do You Know When Your Art Is Actually Finished]] `08:42`
 - Hij had een jaar nodig na het uit huis gaan om te scheiden wat in zijn hoofd van hem was en wat van zijn ouders. Mensen herhalen vaak ambities van Instagram of ouders; zoek een praktijk die je in jezelf grondt (meditatie, therapie), en weet dat er geen snelle weg is. — [[0617 - How Do You Know When Your Art Is Actually Finished]] `2:12:28`
 - De serie Servant of the People kwam voort uit een idee van 10-12 jaar oud: een gewone man zonder politiek verleden wordt president. De politieke partij was geen berekend plan maar een samenvallen van maatschappelijke stemming en zijn eigen motivatie na de bezetting van Krim en Donbas. — [[0626 - President Zelenskyy Leading Ukraine Through War and the Cost of Peace]] `16:09`
@@ -227,4 +237,4 @@ afleveringen: 43
 - **Cyclus van zelfsabotage doorbreken**: Zie je zelfsabotage als zelfbescherming. → Vraag welke beloning of bevestiging je eruit haalt. → Blijf in het ongemak van de overgang. → Verzamel nieuw bewijs voor de nieuwe identiteit en voed dat bewust. — [[0160 - Victimhood & Self-sabotage Is Destroying The World In 2022 Africa Brooke]] `22:22`
 
 ## Verwant
-[[Resilience]], [[Relationships]], [[Gratitude]], [[Creativity]], [[Mental health]], [[Vulnerability]], [[Leadership]], [[Authenticity]], [[Happiness]], [[Emotional regulation]], [[Grief]], [[Anxiety]], [[Therapy]], [[Purpose]], [[Social media]]
+[[Resilience]], [[Mental health]], [[Relationships]], [[Gratitude]], [[Creativity]], [[Anxiety]], [[Emotional regulation]], [[Authenticity]], [[Leadership]], [[Happiness]], [[Vulnerability]], [[Grief]], [[Parenting]], [[Therapy]], [[Trauma]]

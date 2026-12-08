@@ -22,4 +22,4 @@ afleveringen: 2
 - Weten waar je vandaan komt (van je vader) geeft een referentiepunt; zonder dat ben je 'lost'. Vaders moeten hun kinderen hun waarden en achtergrond laten kennen. — [[0281 - Ashley Walters (Top Boy) Me & Kano Didn't Have The Greatest Time!. The Un]] `32:22`
 
 ## Verwant
-[[Imposter syndrome]], [[Fulfilment]], [[Fear]], [[Mindfulness]], [[Relationship]], [[People pleasing]], [[Boundaries]], [[Suppressed anger]], [[Authenticity]], [[Validation seeking]], [[Spiritualiteit]], [[Creativiteit]], [[Difficult second album]], [[Work-life balance]], [[ADHD]]
+[[Imposter syndrome]], [[People pleasing]], [[Mindfulness]], [[Acceptance]], [[Boundaries]], [[Self-awareness]], [[Authenticity]], [[Parenting]], [[Fear]], [[Spiritualiteit]], [[Work-life balance]], [[ADHD]], [[Fulfilment]], [[Validation seeking]], [[Suppressed anger]]

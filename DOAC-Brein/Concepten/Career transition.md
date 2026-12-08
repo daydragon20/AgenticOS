@@ -31,4 +31,4 @@ afleveringen: 2
 - **Overstap van baan naar creator volgens Patricia**: Maak een Excel-projectie van je inkomen en levensstijl in de huidige baan. → Maak dezelfde projectie voor de nieuwe route en vergelijk. → Kies pas bij gezonde cijfers, ook als het maar voor twee jaar is. → Zeg je baan op maar neem een parttimebaan om te blijven verdienen. → Maak ondertussen content en bouw door. — [[0091 - Patricia Bright How She Made Her Millions]] `31:33`
 
 ## Verwant
-[[Social media]], [[Attachment style]], [[Social responsibility]], [[Scaling]], [[Personal branding]], [[Fear of loss]], [[Creator economy]], [[Therapy]], [[Role models]], [[Boundaries]], [[Marriage]], [[Immigrant mindset]], [[Consistency]], [[Intrinsic motivation]], [[Money psychology]]
+[[Attachment style]], [[Social media]], [[Creator economy]], [[Fame]], [[Intrinsic motivation]], [[Real estate]], [[Social responsibility]], [[Immigrant mindset]], [[Double standard]], [[Consistency]], [[Boundaries]], [[Gender bias]], [[Authenticity]], [[Scaling]], [[Personal branding]]

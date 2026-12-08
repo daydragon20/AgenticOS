@@ -1,14 +1,16 @@
 ---
 type: concept
-afleveringen: 4
+afleveringen: 6
 ---
 # Body language
 
-*Komt voor in 4 aflevering(en).*
+*Komt voor in 6 aflevering(en).*
 
 ## Hoe gasten het zien
 - Onze oudste taal, ingebakken in onze hersenen; woorden kunnen liegen, lichaam en stem veel minder. — [[0232 - Robert Greene How To Seduce Anyone, Build Confidence & Become Powerful]]
 - Non-verbale signalen die ongeveer de helft van de eerste indruk bepalen en ook terugwerken op het gevoel van de afzender zelf. — [[0277 - The Body Language Expert 4 Body Language Tricks That Will Make Them Love]]
+- Non-verbale communicatie, stem en glimlach liegen moeilijker dan woorden; lees de algemene vibe en specifieke signalen. — [[0334 - The Manipulation Expert You're Being Manipulated!, Use Jealousy To Manipu]]
+- Houding en oogcontact tonen vertrouwen en aanwezigheid; waarde zit vooral in veranderingen ten opzichte van de baseline. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]]
 - Open houding, oogcontact, onbedekte nek en polsen en ontspannen schouders worden als uitnodiging gelezen. — [[0633 - How Did Jensen Huang Fall For A Chinese Spy]]
 
 ## Advies
@@ -22,6 +24,8 @@ afleveringen: 4
 - **Wees open en ontspannen in gesprekken, met name als leider.** — Anderen spiegelen dat en gaan zich openstellen; bij machtsverschil moet de machtige bewust niet dominant overkomen. — [[0277 - The Body Language Expert 4 Body Language Tricks That Will Make Them Love]] `44:25`
 - **Vermijd 'penguin arms' bij presenteren.** — Het is een teken van angst voor spreken en besmet het publiek. — [[0277 - The Body Language Expert 4 Body Language Tricks That Will Make Them Love]] `46:02`
 - **Leer lichaamstaal lezen via goede boeken.** — Het gaat om echt begrip van mensen en interacties. — [[0277 - The Body Language Expert 4 Body Language Tricks That Will Make Them Love]] `50:11`
+- **Lees eerst de algemene vibe van iemand en let dan op details.** — Non-verbale signalen liegen moeilijker dan woorden. — [[0334 - The Manipulation Expert You're Being Manipulated!, Use Jealousy To Manipu]] `52:23`
+- **Maak oogcontact dat bij jou past.** — Het laat zien dat jij en de ander ertoe doen. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]] `51:14`
 - **Gebruik open lichaamstaal en oogcontact als je iemand wilt ontmoeten.** — Dat signaleert openheid zonder opdringerig te zijn. — [[0633 - How Did Jensen Huang Fall For A Chinese Spy]] `1:20:01`
 
 ## Inzichten
@@ -42,12 +46,21 @@ afleveringen: 4
 - Een spreker die zich ongemakkelijk voelt maakt het publiek ongemakkelijk, wat de spreker weer ongemakkelijker maakt: versterkende lus tussen spreker en publiek. — [[0277 - The Body Language Expert 4 Body Language Tricks That Will Make Them Love]] `47:04`
 - Op een date wijzen te veel praten, geen vragen stellen en in de ruimte van de ander leunen op een slechte afloop; de ander maakt zich kleiner en perst de lippen op elkaar. Goede tekenen: naar elkaar toe leunen, balans in gesprek, oprechte nieuwsgierigheid, en een glimlach die de ander niet kan tegenhouden zodra de partner even weg is. — [[0277 - The Body Language Expert 4 Body Language Tricks That Will Make Them Love]] `52:16`
 - Rechtop zitten kun je kinderen beter leren als teken van respect voor zichzelf dan voor anderen: het maakt minder defensief en geeft de moed om jezelf onder ogen te zien. — [[0277 - The Body Language Expert 4 Body Language Tricks That Will Make Them Love]] `1:01:08`
+- Technologie en tijd achter schermen (95 procent) maken ons slechter in empathie, lezen en verbinding met echte mensen. — [[0334 - The Manipulation Expert You're Being Manipulated!, Use Jealousy To Manipu]] `04:08`
+- Iedereen liegt en acteert vanaf de kindertijd; beleefdheid is nodig voor sociale gladheid. Lichaamstaal, ogen en stemtoon liegen niet. — [[0334 - The Manipulation Expert You're Being Manipulated!, Use Jealousy To Manipu]] `43:57`
+- Lees lichaamstaal als vibe (een woord als angstig of extravert) en let daarna op details. Dode ogen die niet echt kijken wijzen vaak op psychopathie of narcisme. — [[0334 - The Manipulation Expert You're Being Manipulated!, Use Jealousy To Manipu]] `52:23`
+- Stemtoon is het moeilijkst te faken, zelfs voor acteurs; aarzeling of stotteren verraadt veel over iemands zekerheid. — [[0334 - The Manipulation Expert You're Being Manipulated!, Use Jealousy To Manipu]] `53:57`
+- Echte glimlach brengt ogen en wangen mee omhoog; bij een neppe gaat alleen de mond omhoog. Een lichaam dat van je af gericht staat betekent weinig interesse. — [[0334 - The Manipulation Expert You're Being Manipulated!, Use Jealousy To Manipu]] `54:59`
+- Een leugenaar herken je via intuitie en een baseline: noteer hoe iemand zich normaal gedraagt (houding, handen, oogcontact) en let op een verandering bij een bepaalde vraag. Die verandering zegt alleen dat er iets speelt. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]] `46:04`
+- Oogcontact toont dat je jezelf waard vindt, straalt gezag uit zonder dat je het zegt, en laat de ander voelen dat hij ertoe doet en dat je luistert. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]] `51:14`
 - Naast vermomming (pruiken, make-up, kleding) gebruikt de agent mirroring: woorden, stem, houding en zelfs ademhaling overnemen om verbondenheid te creëren; het is bij Alya geautomatiseerd. — [[0633 - How Did Jensen Huang Fall For A Chinese Spy]] `1:11:44`
 - Aantrekkingssignalen in de agententraining: open lichaam (niet met je rug naar het doelwit of een barrière voor je), ontspannen schouders, onbedekte nek en polsen (kwetsbaarheid), haar aanraken, benen niet gekruist en oogcontact dat afwisselt tussen kijken, wegkijken en naar de lippen. — [[0633 - How Did Jensen Huang Fall For A Chinese Spy]] `1:20:01`
 
 ## Protocollen
 - **Ochtendroutine tegen foetushouding**: Strek je uit in een sterrenhouding voor je je voeten op de grond zet → Eventueel hand op heup tijdens tandenpoetsen — [[0277 - The Body Language Expert 4 Body Language Tricks That Will Make Them Love]] `17:45`
+- **Nepvriend testen met een verrassing**: Kies iemand van wie je twijfelt → Benader van opzij zodat hij zich niet kan voorbereiden → Let op een micro-expressie van minder dan een seconde → Vergelijk met de glimlach die erna komt — [[0334 - The Manipulation Expert You're Being Manipulated!, Use Jealousy To Manipu]] `56:01`
+- **Baseline-methode voor het herkennen van onoprechtheid**: Praat eerst over neutrale onderwerpen en noteer hoe iemand zich gedraagt: houding, handen, oogcontact. → Stel daarna een vraag die ongemak kan oproepen. → Let op verandering in houding, oogcontact of gedrag. → Stel meerdere vervolgvragen om te zien wat er speelt; wees nieuwsgierig, niet bemoeiziek. → Zie een afwijking niet als bewijs maar als aanleiding om door te vragen. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]] `46:04`
 - **Oogcontact-driehoek**: Kijk een paar seconden naar het doelwit. → Kijk naar beneden, alsof je verlegen bent. → Kijk even weg en raak je lippen of wang aan. → Kijk weer naar het doelwit en dan naar zijn lippen en glimlach. → Herhaal in een driehoek. — [[0633 - How Did Jensen Huang Fall For A Chinese Spy]] `1:21:34`
 
 ## Verwant
-[[Resilience]], [[Dating]], [[Longevity]], [[Gratitude]], [[Attachment style]], [[Communication]], [[Confidence]], [[Depression]], [[Sexual communication]], [[Cognitive bias]], [[Customer avatar]], [[Mortality]], [[Therapy]], [[Compatibility]], [[Erotic blueprint]]
+[[Resilience]], [[Confidence]], [[Communication]], [[Relationships]], [[Boundaries]], [[Conflict resolution]], [[Attachment style]], [[Politics]], [[Dating]], [[Mortality]], [[Parenting]], [[Therapy]], [[Gratitude]], [[Longevity]], [[Narcissism]]

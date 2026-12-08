@@ -10,4 +10,4 @@ afleveringen: 1
 - Rijkdom is een last als je er niets mee doet voor anderen; verantwoordelijkheid en doel meegeven. — [[0151 - Dermalogica Founder Building A Billion Dollar Business While Looking Afte]]
 
 ## Verwant
-[[Persistence]], [[Self-love]], [[Insomnia]], [[Brand]], [[Product design]], [[Purpose]], [[Sacrifice]], [[Therapy]], [[Relationship]], [[Self-funding]], [[Grief]], [[Marketing]], [[Boundaries]], [[Customer loyalty]], [[Financial independence]]
+[[Exit strategy]], [[Succession]], [[Purpose]], [[Feedback]], [[Grief]], [[Validation]], [[Self-care]], [[Boundaries]], [[Courage]], [[Disruption]], [[Self-awareness]], [[Parenting]], [[Friendship]], [[Career]], [[Leadership]]

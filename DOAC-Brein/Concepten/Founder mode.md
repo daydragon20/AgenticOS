@@ -13,4 +13,4 @@ afleveringen: 1
 - Een oprichter heeft drie voordelen op een manager: de passie van een biologische ouder, toestemming om alles te veranderen en kennis van hoe je het opnieuw kunt bouwen. Nadelen: velen kunnen niet opschalen en ze leven niet eeuwig, dus opvolging is cruciaal. — [[0288 - Airbnb CEO “IT WAS SO DARK WE NEARLY DIED!”. I Was Lonely, Deeply Sad & W]] `48:57`
 
 ## Verwant
-[[Belonging]], [[Purpose]], [[Work addiction]], [[Layoff]], [[Word of mouth]], [[Creativity]], [[Leadership]], [[Hedonic adaptation]], [[Mentorship]], [[Validation]], [[Crisis management]], [[Industrial design]], [[Product-market fit]], [[Service design]], [[Company culture]]
+[[Purpose]], [[Loneliness]], [[Validation]], [[Introspection]], [[Hedonic adaptation]], [[Creativity]], [[Friendship]], [[Leadership]], [[Mentorship]], [[Time perspective]], [[Word of mouth]], [[Company culture]], [[Product-market fit]], [[Service design]], [[Belonging]]

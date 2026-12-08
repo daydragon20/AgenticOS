@@ -1,0 +1,24 @@
+---
+type: concept
+afleveringen: 1
+---
+# Fatty liver
+
+*Komt voor in 1 aflevering(en).*
+
+## Hoe gasten het zien
+- Vet in de lever door suiker en alcohol; al een kwart kilo is metabool schadelijk en het drijft insulineresistentie. — [[0351 - The Glucose Expert The Only Proven Way To Lose Weight Fast! Health Expert]]
+
+## Advies
+- **Geef de lever rust door suiker en geraffineerde koolhydraten te beperken, eventueel met intermittent fasting, keto of paleo.** — Zo herstelt de insulinegevoeligheid en kan type 2 diabetes omkeren. — [[0351 - The Glucose Expert The Only Proven Way To Lose Weight Fast! Health Expert]] `57:25`
+
+## Inzichten
+- Bij 45% van de volwassen Amerikanen en 25% van de kinderen zit vet in de lever; dit wordt veroorzaakt door suiker, ontstaat dus zonder alcohol, en veroorzaakt insulineresistentie. — [[0351 - The Glucose Expert The Only Proven Way To Lose Weight Fast! Health Expert]] `54:18`
+- Type 2 diabetes is omkeerbaar door de lever te laten rusten: minder geraffineerde koolhydraten en suiker, keto, paleo of intermittent fasting. Wat artsen leren (chronisch en progressief) noemt Lustig onjuist. ⚠️ — [[0351 - The Glucose Expert The Only Proven Way To Lose Weight Fast! Health Expert]] `56:23`
+- Er zijn drie vetdepots: onderhuids vet is beschermend (schadelijk pas na ongeveer 10 kilo extra), buikvet is cortisolgedreven (schadelijk bij ongeveer 2 kilo) en leververvetting is schadelijk bij ongeveer een kwart kilo. Je kunt dus dun zijn en metabool ziek (TOFI, thin outside fat inside, term van Jimmy Bell). — [[0351 - The Glucose Expert The Only Proven Way To Lose Weight Fast! Health Expert]] `1:03:44`
+
+## Protocollen
+- **Metabolic Matrix: voedsel beoordelen**: Beschermt het de lever (weinig fructose/geraffineerde koolhydraten)? → Voedt het de darm (voldoende vezels)? → Ondersteunt het de hersenen (tryptofaan, omega-3, weinig fructose)? → Doet het alle drie: gezond, ook als bewerkt; doet het geen van drie: gif — [[0351 - The Glucose Expert The Only Proven Way To Lose Weight Fast! Health Expert]] `1:38:02`
+
+## Verwant
+[[Cortisol]], [[Corporate interference]], [[Added sugar]], [[Visceral fat]], [[Fructose]], [[Serotonin]], [[Microbiome]], [[Fiber]], [[Endocrine disruptors]], [[Amygdala]], [[Glucose]], [[Obesogens]], [[Insulin resistance]], [[Artificial sweeteners]], [[Calorie]]

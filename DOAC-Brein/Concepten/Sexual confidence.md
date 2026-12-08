@@ -26,4 +26,4 @@ afleveringen: 1
 - **Lichaamsonzekerheid in bed verminderen**: Sluit je ogen en voel in plaats van kijken. → Of word actiever: oogcontact, dirty talk, leiding nemen. → Initieer zelf seks. → Oefen en leer technieken om je zelfvertrouwen als minnaar te vergroten. — [[0247 - The No.1 Sex Expert How To Have Great Sex EVERY Time! (And Fix Bad Sex) -]] `52:46`
 
 ## Verwant
-[[Monogamy]], [[Dating]], [[Body image]], [[Relationship]], [[Otherness]], [[Consent]], [[Orgasm gap]], [[Artificial intelligence]], [[Initiation]], [[Childhood experiences]], [[Porn]], [[Spontaneous desire]], [[Performance anxiety]], [[Compliment sandwich]], [[Vibrator]]
+[[Sexless relationship]], [[Foreplay]], [[Sensate focus]], [[Artificial intelligence]], [[Otherness]], [[Communication]], [[Sex drive]], [[Compliment sandwich]], [[Initiation]], [[Porn]], [[Parenting]], [[Infidelity]], [[Spontaneous desire]], [[Honeymoon phase]], [[Technology]]

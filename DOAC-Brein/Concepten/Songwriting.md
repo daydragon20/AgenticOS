@@ -23,4 +23,4 @@ afleveringen: 2
 - Zijn songs werden pas goed toen een medeschrijver vroeg hoe het met hem ging; echte verhalen en emoties maken betere nummers. — [[0178 - Lewis Capaldi The Untold Story Of Becoming A Global Superstar At 22]] `1:07:24`
 
 ## Verwant
-[[Social media]], [[Discipline]], [[Curation]], [[Niche market]], [[Relationship]], [[Uniqueness]], [[Sleep]], [[Gratitude]], [[Mental health]], [[Mentorship]], [[Career]], [[Fatherhood]], [[Imposter syndrome]], [[Creativiteit]], [[Trendsetting]]
+[[Social media]], [[Mental health]], [[Exercise]], [[Gold medal depression]], [[Sleep]], [[Fatherhood]], [[Career]], [[Imposter syndrome]], [[Resilience]], [[Team]], [[Mentorship]], [[Uniqueness]], [[Work-life balance]], [[Trendsetting]], [[Critics]]

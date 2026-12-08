@@ -32,4 +32,4 @@ afleveringen: 6
 - Zijn moeder at slecht, bewoog niet en werkte zonder te slapen; haar beroerte (die in de familie loopt) was een teken zelf beter voor zijn gezondheid te zorgen. — [[0251 - Editor Of Vogue (Edward Enninful OBE) How To Become No.1 In Your Industry]] `1:00:25`
 
 ## Verwant
-[[Leadership]], [[Trauma]], [[Resilience]], [[Therapy]], [[Grief]], [[Boundaries]], [[Friendship]], [[Purpose]], [[Forgiveness]], [[Parenting]], [[Relationship]], [[Hiring]], [[Mental health]], [[Cancel culture]], [[Imposter syndrome]]
+[[Leadership]], [[Resilience]], [[Trauma]], [[Therapy]], [[Boundaries]], [[Grief]], [[Friendship]], [[Purpose]], [[Parenting]], [[Forgiveness]], [[Mental health]], [[Perfectionism]], [[Imposter syndrome]], [[Privilege]], [[Work-life balance]]

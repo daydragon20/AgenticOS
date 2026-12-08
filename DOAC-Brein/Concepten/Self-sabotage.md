@@ -35,4 +35,4 @@ afleveringen: 3
 - **Cyclus van zelfsabotage doorbreken**: Zie je zelfsabotage als zelfbescherming. → Vraag welke beloning of bevestiging je eruit haalt. → Blijf in het ongemak van de overgang. → Verzamel nieuw bewijs voor de nieuwe identiteit en voed dat bewust. — [[0160 - Victimhood & Self-sabotage Is Destroying The World In 2022 Africa Brooke]] `22:22`
 
 ## Verwant
-[[Identity]], [[Pornography]], [[Self-esteem]], [[Intimacy]], [[Trauma]], [[Happiness]], [[Attachment style]], [[Self-awareness]], [[Self-worth]], [[Critical thinking]], [[Personal branding]], [[Accountability]], [[Labeling theory]], [[Sexual shame]], [[Vulnerability]]
+[[Self-awareness]], [[Pornography]], [[Trauma]], [[Attachment style]], [[Intimacy]], [[Happiness]], [[Self-esteem]], [[Identity]], [[Self-worth]], [[Emotional regulation]], [[Fear of success]], [[Relationships]], [[Avoidance]], [[Communication]], [[Shadow work]]

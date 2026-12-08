@@ -18,4 +18,4 @@ afleveringen: 1
 - Het denken over 'calm within the chaos' liet hem de mensenproblemen aan kunnen ondanks snelle groei van het bedrijf. — [[0001 - E1 Sacrifice, WorkLife Balance & Purpose]] `10:47`
 
 ## Verwant
-[[Belief]], [[Fear of commitment]], [[Quality of relationships]], [[Purpose]], [[Hard work]], [[Sacrifice]], [[Responsibility for employees]], [[Loneliness]], [[Work-life balance]], [[Materialism]]
+[[Responsibility for employees]], [[Purpose]], [[Belief]], [[Fear of commitment]], [[Sacrifice]], [[Loneliness]], [[Quality of relationships]], [[Materialism]], [[Hard work]], [[Work-life balance]]

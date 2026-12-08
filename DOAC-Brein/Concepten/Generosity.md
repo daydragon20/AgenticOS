@@ -35,4 +35,4 @@ afleveringen: 4
 - **Joy of Pret: giveaway-controle**: Laat elke medewerker dagelijks producten weggeven aan wie ze willen (buddy days, 5 tot 10 per dag) → Laat weggeven op de kassa registreren via een aparte knop → Bekijk per winkel welke managers te weinig weggeven → Spreek die managers aan op lange termijn denken richting klant en personeel — [[0173 - Pret & Itsu Founder How I Built TWO Billion Dollar Brands At The Same Tim]] `46:01`
 
 ## Verwant
-[[Hedonic adaptation]], [[Mentorship]], [[Happiness]], [[Ambition]], [[Identity]], [[Work-life balance]], [[Safety]], [[Creative direction]], [[Gratitude]], [[Investing]], [[Cosmetic filler]], [[Social media]], [[Long-distance relationship]], [[Authenticity]], [[Influencer marketing]]
+[[Hedonic adaptation]], [[Mentorship]], [[Happiness]], [[Ambition]], [[Identity]], [[Work-life balance]], [[Long-distance relationship]], [[Fame]], [[Cosmetic filler]], [[Social comparison]], [[Investing]], [[Safety]], [[Authenticity]], [[Cyberbullying]], [[Friendship]]

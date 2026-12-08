@@ -17,4 +17,4 @@ afleveringen: 1
 - Bestemming staat niet vast; constante beweging en ontdekking brengen je erheen (sliding doors), en de keuzes die je maakt leiden naar wat voor jou is. — [[0271 - CMO Of Netflix, Uber & Apple! Work Life Balance Is BAD Advice! I Lost My]] `19:09`
 
 ## Verwant
-[[Psychological safety]], [[Grief]], [[Marketing]], [[Marriage]], [[Interracial relationship]], [[Leadership]], [[Forgiveness]], [[Mental health]], [[Titles]], [[Career]], [[Selfishness]], [[Reputation]], [[Trust]], [[Suicide]], [[Success]]
+[[Forgiveness]], [[Interracial relationship]], [[Mental health]], [[Suicide]], [[Grief]], [[Selfishness]], [[Intuition]], [[Parenting]], [[Storytelling]], [[Survivor's guilt]], [[Leadership]], [[Psychological safety]], [[Career]], [[Reputation]], [[Resilience]]

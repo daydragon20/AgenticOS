@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 12
+afleveringen: 15
 ---
 # Breathwork
 
-*Komt voor in 12 aflevering(en).*
+*Komt voor in 15 aflevering(en).*
 
 ## Hoe gasten het zien
 - Bewust ademhalen om lichaam en geest op één lijn te brengen; inademen even lang als uitademen kalmeert, langer uitademen ontspant, korter uitademen geeft energie. — [[0119 - Jay Shetty The 3 Simple Things A Happy Life Needs]]
@@ -17,6 +17,9 @@ afleveringen: 12
 - Diepe ademwerk kan net zo psychedelisch zijn; Marcus noemt studies waarin dit endogene DMT zou opwekken. — [[0242 - How I Built A $400 Million Company With Joe Rogan! (Incredible Story) Aub]]
 - Bewuste ademoefeningen, van rustig en langzaam tot vigoureus (holotropisch, kundalini), om het zenuwstelsel te sturen. — [[0279 - The Breathing Expert Breathing Through Your Mouth Can Cause ADHD, Diabete]]
 - Wim-Hof-achtige ademhaling: drie rondes van 30 diepe ademhalingen met uitgestelde adempauze. — [[0310 - The Top 7 Belly Fat Burning Hacks For 2024 That Are PROVEN To Work!]]
+- Wim Hof-stijl ademhaling (3 rondes van 30 ademhalingen met hold) elke ochtend. — [[0344 - World No. 1 Biohacking Expert I Tested 100,000 People's DNA. This Diet Wi]]
+- Bewuste diepe ademhaling om voorbij het automatische ademhalingspatroon te gaan en lichaam en emotie te sturen. — [[0362 - Wim Hof They’re Lying To You About Disease & Inflammation!]]
+- Ademwerk dat hij zelf dagelijks 20-40 minuten doet en bij patiënten inzet tegen stress. — [[0370 - The Doctor That Got Banned For Speaking Out “We've Been Lied To About Med]]
 
 ## Advies
 - **Begin met ademwerk van twee tot drie minuten.** — Brengt lichaam en geest in lijn en is tastbaar voor iedereen. — [[0119 - Jay Shetty The 3 Simple Things A Happy Life Needs]] `50:43`
@@ -35,6 +38,12 @@ afleveringen: 12
 - **Adem als standaardritme 5 tot 6 seconden in en 5 tot 6 uit.** — Dit bleek bij onderzoekers het meest gunstig. — [[0279 - The Breathing Expert Breathing Through Your Mouth Can Cause ADHD, Diabete]] `1:41:12`
 - **Bouw eerst een ademfundament voor je aan vigoureuze ademsessies begint.** — Dan haal je er meer uit en begrijp je de stressrespons. — [[0279 - The Breathing Expert Breathing Through Your Mouth Can Cause ADHD, Diabete]] `1:44:51`
 - **Doe elke ochtend ademwerk (Wim-Hof-stijl).** — Verandert zuurstofspanning; duizeligheid, tintelingen en warmte in de nek zijn volgens hem goede tekens. — [[0310 - The Top 7 Belly Fat Burning Hacks For 2024 That Are PROVEN To Work!]] `40:16`
+- **Doe elke ochtend Wim Hof-ademwerk.** — Consistentie, energie en zelfvertrouwen. — [[0344 - World No. 1 Biohacking Expert I Tested 100,000 People's DNA. This Diet Wi]] `1:02:17`
+- **Combineer grounding, ademwerk en zonlicht in 15 tot 20 minuten en probeer dit 7 dagen.** — Het slaap- en energieresultaat zie je snel. — [[0344 - World No. 1 Biohacking Expert I Tested 100,000 People's DNA. This Diet Wi]] `1:11:38`
+- **Doe de Wim Hof-ademhaling alleen veilig: nooit tijdens autorijden, zwemmen, in bad of op een plek waar je controle nodig hebt.** — Je kunt flauwvallen; het is een krachtige therapeutische oefening. — [[0362 - Wim Hof They’re Lying To You About Disease & Inflammation!]] `1:02:11`
+- **Begin elke dag met ademoefeningen en kou, zodat je stressweerbaarheid opbouwt.** — Buffer tegen stress, sterker immuunsysteem en hart-vaatsysteem, meer energie. — [[0362 - Wim Hof They’re Lying To You About Disease & Inflammation!]] `1:23:38`
+- **Doe de oefening 's ochtends.** — Je bent dan klaar voor de dag; ook bij drukke dagen ademt hij 's ochtends in bed diep uit zichzelf te 'reinigen'. — [[0362 - Wim Hof They’re Lying To You About Disease & Inflammation!]] `1:31:35`
+- **Beperk chronische stress met ademwerk, meditatie of ontspannende beweging.** — Chronische stress verhoogt stol- en ontstekingsfactoren en daarmee hartrisico. — [[0370 - The Doctor That Got Banned For Speaking Out “We've Been Lied To About Med]] `1:44:17`
 
 ## Inzichten
 - Er bestaan drie soorten meditatie: ademwerk (lichaam), visualisatie en mantra/klank; elk past bij een ander doel. — [[0119 - Jay Shetty The 3 Simple Things A Happy Life Needs]] `43:28`
@@ -63,6 +72,17 @@ afleveringen: 12
 - Vigoureuze ademsessies zouden volgens Nestor helpen bij depressie, angst en autoimmuunklachten, maar er is weinig onderzoek; hij wil dat hersenonderzoek hierop doorgaat. ⚠️ — [[0279 - The Breathing Expert Breathing Through Your Mouth Can Cause ADHD, Diabete]] `1:50:04`
 - Leg eerst een fundament (neusademhaling, langzaam ademen, biomechanica) voordat je aan vigoureuze ademoefeningen begint; je haalt er dan meer uit. — [[0279 - The Breathing Expert Breathing Through Your Mouth Can Cause ADHD, Diabete]] `1:44:51`
 - Brecka's gratis alternatief voor het dure protocol van Dana White: grounding, ademwerk en ochtendlicht. ⚠️ — [[0310 - The Top 7 Belly Fat Burning Hacks For 2024 That Are PROVEN To Work!]] `38:41`
+- Na 35 jaar zou 90 procent nooit meer sprinten; Brecka erkent dat deze claim uit een artikel kwam dat geen studie bleek en dat hij de bron niet kan vinden. Wel stelt hij dat mensen hun hulpademhalingsspieren niet meer gebruiken en CO2 verkeerd reguleren. ⚠️ — [[0344 - World No. 1 Biohacking Expert I Tested 100,000 People's DNA. This Diet Wi]] `1:01:16`
+- De ademhalingsoefeningen zouden toegang geven tot het autonome zenuwstelsel en aangeboren immuunsysteem, wat in 2014 in een vergelijkende studie werd aangetoond en daarvoor als onmogelijk gold. — [[0362 - Wim Hof They’re Lying To You About Disease & Inflammation!]] `32:36`
+- Een adempauze na uitademing van ongeveer anderhalve minuut zou volgens cardiologen vijf keer meer bloed naar hersenen en hart laten stromen (Hof noemt dit uit hartfilms). ⚠️ — [[0362 - Wim Hof They’re Lying To You About Disease & Inflammation!]] `34:10`
+- Door snel diep ademhalen blaas je CO2 af, stijgt de pH van het bloed en valt de ademprikkel weg, omdat die van CO2 afhangt; daarom kun je lang zonder adem en voel je je licht in het hoofd. — [[0362 - Wim Hof They’re Lying To You About Disease & Inflammation!]] `35:14`
+- Trauma is volgens Hof opgeslagen biochemie in diep weefsel die je denkend niet bereikt; door de conditionering van gewone ademhaling te doorbreken komt dat naar boven. ⚠️ — [[0362 - Wim Hof They’re Lying To You About Disease & Inflammation!]] `40:28`
+- Een recente Detroit-studie (prof. Divar, volgens Hof) laat zien dat cannabinoïde-receptoren deel zijn van het salience network, dat hersennetwerken laat samenwerken; ademhaling zou ze activeren en zo stemming reguleren. ⚠️ — [[0362 - Wim Hof They’re Lying To You About Disease & Inflammation!]] `41:33`
+- Hof bekritiseert psychiatrische medicatie: zijn vrouw werd er volgens hem 'zombie-achtig' door. Psychologen zouden aan ademwerk beginnen als cognitieve therapie niet meer werkt; ademen levert minder geld op voor farmaceuten. ⚠️ — [[0362 - Wim Hof They’re Lying To You About Disease & Inflammation!]] `42:36`
+- Hof's ademtechniek activeert het sympathische zenuwstelsel en het periaqueductale grijs in de hersenstam, wat cannabinoïden en opioïden vrijmaakt (gevoel van welzijn, minder angst). ⚠️ — [[0362 - Wim Hof They’re Lying To You About Disease & Inflammation!]] `51:02`
+- In 2010 (Radboud, Nederland) werd Hof ingespoten met dode E. coli-endotoxine en had hij nauwelijks een griepachtige reactie (alleen lichte hoofdpijn), met hoge cortisol, adrenaline en IL-10. Hij trainde 18 vrijwilligers in 4 dagen in Polen en zij hadden ten opzichte van een controlegroep van 12 minder ziekteverschijnselen en herstelden sneller. ⚠️ — [[0362 - Wim Hof They’re Lying To You About Disease & Inflammation!]] `54:46`
+- In een studie met 540 mensen in Australië zou de Wim Hof-methode beter werken dan meditatie en mindfulness: stressresilientie en cognitief bewustzijn omhoog, ervaren stress omlaag, met maar één ronde. ⚠️ — [[0362 - Wim Hof They’re Lying To You About Disease & Inflammation!]] `1:10:16`
+- Hof ontdekte zelf dat dieper en langzamer ademen hem de kou veel langer liet doorstaan; daaruit leidde hij de methode af. — [[0362 - Wim Hof They’re Lying To You About Disease & Inflammation!]] `1:11:19`
 
 ## Protocollen
 - **Ademwerk voor drie doelen**: Kalmeren: vier tellen in, vier uit gedurende twee tot drie minuten. → Slapen of ontspannen: langer uitademen dan inademen. → Energie: kort uitademen na een langere inademing. — [[0119 - Jay Shetty The 3 Simple Things A Happy Life Needs]] `50:43`
@@ -75,6 +95,10 @@ afleveringen: 12
 - **Ochtend met vier elementen**: Aarde: voeten op het gras → Lucht: diepe ademhaling of Wim Hof → Water: drinken of koude douche → Vuur: zonlicht als eerste — [[0259 - The Brain Coach To The World's Top Leaders & Billionaires! 10 Steps To Ne]] `56:31`
 - **Ademwerk (Brecka)**: Begin met drie rondes van 5 ademhalingen → Bouw op naar 10, 15, 20, 25 en 30 → Trek de navel naar de wand en vul van onder naar boven → Op de 30e: uitademen en vasthouden → Als het niet meer gaat: diep inademen, kort vasthouden, loslaten → Herhaal drie rondes, ± 8 minuten per dag — [[0310 - The Top 7 Belly Fat Burning Hacks For 2024 That Are PROVEN To Work!]] `40:48`
 - **Zuurstoftraining (Brecka)**: Zuurstofconcentrator tot 95% O2 in zak → Masker op → 3 minuten fietsen, 30 seconden sprint → Herhaal drie keer, totaal 10 minuten → Daarna rood-lichttherapie — [[0310 - The Top 7 Belly Fat Burning Hacks For 2024 That Are PROVEN To Work!]] `42:56`
+- **Ochtendroutine van Gary Brecka**: Bij het opstaan 10 oz water met Baja Gold zeezout, Celtic zout of roze Himalayazout drinken. → Een omega-3 (DHA/EPA) of MCT-olie supplement nemen. → Naar buiten gaan met blote voeten op aarde, gras of zand (grounding). → Drie rondes van 30 Wim Hof-ademhalingen met een verlengde adempauze, ten minste binnen 30 minuten na het opstaan. → Zonlicht in de eerste 45 minuten van de dag; optioneel koude douche. → Optioneel rood licht (panel of bed) en 's avonds opnieuw rood licht. — [[0344 - World No. 1 Biohacking Expert I Tested 100,000 People's DNA. This Diet Wi]] `53:01`
+- **Wim Hof-ademhaling (één ronde, zoals gedemonstreerd)**: Zorg voor een veilige plek: zittend of liggend op zachte ondergrond, nooit in of bij water, niet tijdens autorijden. → Adem diep in met buik en borst, door mond of neus, zoals het voelt; laat dan direct los zonder te forceren. → Doe ongeveer 30-40 diepe ademhalingen achter elkaar (in de demonstratie telt hij af met 'tien meer', 'vijf meer'): volledig in, loslaten; volg de ademhaling. → Je voelt wat duizeligheid of tintelingen omdat CO2 weggaat en de pH stijgt; dat is normaal in deze oefening. → Na de laatste ademhaling, volledig uitademen en dan de adem inhouden zonder te ademen de eerste ronde ongeveer een minuut; adem niet door. → Wanneer de drang komt, adem één keer helemaal in, houd ongeveer 15 seconden vast (hij telt 5-4-3-2-1) en druk de adem naar je hoofd, laat dan los. → Volgende ronden: houd de adem na uitademing 2, 2,5, 3 minuten vast; bouw geleidelijk op, nooit te veel forceren. — [[0362 - Wim Hof They’re Lying To You About Disease & Inflammation!]] `1:02:11`
+- **IJsbad volgens Hof**: Doe eerst de ademoefening. → Ga in het ijskoude water, stuur je lichaam innerlijk aan om sterk te zijn. → Blijf bij je adem: lange uitademingen, blijf rustig. → Na ongeveer 20 seconden past het lichaam zich aan; blijf 2-3 minuten (Bartlett zat 6 minuten). → Doe het liefst 's ochtends. — [[0362 - Wim Hof They’re Lying To You About Disease & Inflammation!]] `1:19:26`
+- **Malhotra's dagelijkse hartgezonde routine**: Slaap minstens 7 uur → Begin de dag met 20-40 minuten ademwerk of meditatie → Eet twee tot drie maaltijden van echt voedsel tot je vol zit; geen ultrabewerkt voedsel → Bouw maaltijden rond extra vierge olijfolie, noten en zaden, vette vis (minstens 2 keer per week), 5-7 porties fruit en groente, weinig zetmeel en suiker → Beweeg ± 150 minuten per week matig (bijvoorbeeld 30 minuten fietsen met hartslag ± 115, vijf keer per week) → Onderhoud sociale contacten en knuffel — [[0370 - The Doctor That Got Banned For Speaking Out “We've Been Lied To About Med]] `1:48:28`
 
 ## Verwant
-[[Sleep]], [[Meditation]], [[Stress]], [[Anxiety]], [[Purpose]], [[Circadian rhythm]], [[Accountability]], [[Relationship]], [[Happiness]], [[Friendship]], [[Self-awareness]], [[Loneliness]], [[Competition]], [[Company culture]], [[Addiction]]
+[[Sleep]], [[Meditation]], [[Stress]], [[Purpose]], [[Anxiety]], [[Loneliness]], [[Circadian rhythm]], [[Resilience]], [[ADHD]], [[Longevity]], [[Cold exposure]], [[Insulin resistance]], [[Self-awareness]], [[Friendship]], [[Accountability]]

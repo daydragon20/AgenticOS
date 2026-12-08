@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 13
+afleveringen: 14
 ---
 # Deliberate practice
 
-*Komt voor in 13 aflevering(en).*
+*Komt voor in 14 aflevering(en).*
 
 ## Hoe gasten het zien
 - Jarenlange saaie, herhaalde oefening is de enige weg naar vaardigheid; geen shortcuts. — [[0079 - Russell Kane How To Build Confidence & Stay Young]]
@@ -15,6 +15,7 @@ afleveringen: 13
 - Zijn jeugd vol voetbalpraat en spelen vormde de 10.000 uur die hem ook als analist helpen. — [[0206 - Jamie Carragher The Untold Story of Liverpool Legend That Pushed Himself]]
 - Elke sessie een klein stapje beter worden; ook honderden of duizenden keren dezelfde trick herhalen en alle varianten onderzoeken. — [[0233 - Tony Hawk The Man With The $1.4 Billion Name! Burnout, Obsession & Regret]]
 - Veel herhalingen met snelle feedback, bij voorkeur met mentor, om een vaardigheid snel op te bouwen. — [[0235 - The Man That Makes Millionaires How To Turn $1,000 Into $100 Million! Ale]]
+- Gerichte, bewuste oefening waar de vaardigheid daadwerkelijk wordt opgebouwd, niet in onderzoek. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]]
 - Train afwerken en passes in de laatste derde als je moe bent, zodat je brein in de laatste 20 minuten blijft werken. — [[0583 - Bruno Fernandes Roy Keane Twisted My Words. They Offered Me £200M, I Said]]
 - Je wordt goed in wat je veel tijd geeft, niet per se in je passie; beter worden voedt zelfvertrouwen en leerhonger. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]]
 - Hij behandelde stand-up als een echte baan van acht uur per dag, zeven dagen per week, en telde bij concurrenten hoeveel lachers ze in een set haalden. — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]]
@@ -30,6 +31,7 @@ afleveringen: 13
 - **Wacht niet tot je het kan: begin en leer door te doen, schakel op als je merkt dat het niet werkt.** — Hij koos halfpipe boven street om zijn carrière lang vol te houden. — [[0233 - Tony Hawk The Man With The $1.4 Billion Name! Burnout, Obsession & Regret]] `18:10`
 - **Als je ouder wordt, verlegg je focus naar lage-impact technische vaardigheden om gezond door te kunnen gaan.** — Het houdt hem gezond en hij houdt van doorgaan. — [[0233 - Tony Hawk The Man With The $1.4 Billion Name! Burnout, Obsession & Regret]] `42:16`
 - **Doe een periode hoog-volume sales en stel jezelf bloot aan veel afwijzing.** — Veel herhaling en snelle feedback bouwen de vaardigheid en leren je met afwijzing om te gaan; het helpt later bij marketing en teamcommunicatie. — [[0235 - The Man That Makes Millionaires How To Turn $1,000 Into $100 Million! Ale]] `39:45`
+- **Beperk onderzoek en begin snel met gerichte oefening.** — De vaardigheid ontstaat in oefening. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `1:49:38`
 - **Train de gevoelige onderdelen als je moe bent.** — In de laatste 20 minuten van de wedstrijd werkt je hoofd langzamer; zo wen je brein en lichaam eraan. — [[0583 - Bruno Fernandes Roy Keane Twisted My Words. They Offered Me £200M, I Said]] `59:50`
 - **Word echt goed in één ding en bouw daar je bedrijf op.** — Als je uitblinkt gaan deuren open en kun je er een bedrijf van maken. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]] `12:07`
 - **Behandel je roeping als een echte baan.** — Zo kan geen concurrent je bijbenen. — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]] `1:02:54`
@@ -66,6 +68,10 @@ afleveringen: 13
 - Een vaardigheid leer je door veel herhaling met snelle feedback. Hoog-volume transactionele sales (deur-aan-deur, cold calling, gym-balie) levert die condities; wie de eerste drie maanden overleeft, zit meestal goed. — [[0235 - The Man That Makes Millionaires How To Turn $1,000 Into $100 Million! Ale]] `39:45`
 - Als kind speelde hij hetzelfde level steeds opnieuw om vol ervaringspunten naar het volgende te gaan; hij past die logica toe op werk en leren. — [[0235 - The Man That Makes Millionaires How To Turn $1,000 Into $100 Million! Ale]] `48:05`
 - Tijd doet iemand niet beter lezen: 30 jaar ervaring is soms één jaar ervaring dertig keer herhaald. Net als typen met twee vingers is er een plafond zonder training. — [[0259 - The Brain Coach To The World's Top Leaders & Billionaires! 10 Steps To Ne]] `1:06:21`
+- De eerste uren van een nieuwe vaardigheid leveren de grootste vooruitgang per uur op; met ongeveer 20 uur gerichte oefening (circa 40 minuten per dag, een maand) word je redelijk goed. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `1:39:44`
+- De 10.000-uren-regel (Anders Ericsson) betreft meesterschap in zeer competitieve prestatieactiviteiten, zoals eerste viool in een orkest; de meeste volwassen leerdoelen zijn iets nieuws voor het eerst kunnen, waarvoor 20 uur volstaat. ⚠️ — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `1:42:21`
+- Doe slechts genoeg onderzoek voor context en begin dan met gerichte oefening; de vaardigheid ontstaat in oefenen, niet in onderzoeken. Veel mensen blijven in onderzoek hangen uit ongemak. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `1:49:06`
+- Benadruk kwantiteit en snelheid vroeg: veel nummers niet perfect spelen of mixen leert meer dan één stuk perfect maken, omdat je de gemeenschappelijke fundamenten (akkoorden, tempo) leert. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `1:57:27`
 - Hij traint altijd op 100% en doet extra als de training niet genoeg was. Hij oefent afwerken en passes in de laatste derde juist als hij moe is, zodat zijn lichaam en brein in de laatste 20 minuten blijven werken. — [[0583 - Bruno Fernandes Roy Keane Twisted My Words. They Offered Me £200M, I Said]] `59:19`
 - Om miljonair te worden moet je echt goed zijn in iets (verkopen, programmeren, tekenen, creëren) en dat tot een bedrijf maken; zonder echte vaardigheid lukt geen bedrijf. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]] `11:06`
 - Je wordt goed in waar je tijd aan besteedt, niet in je passie. Als je merkt beter te zijn dan de mensen om je heen stijgt je zelfvertrouwen en leerhonger. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]] `12:38`
@@ -86,4 +92,4 @@ afleveringen: 13
 - **Concurrentie passeren op lachers**: Schrijf de namen op van ongeveer 300 werkende concurrenten → Tel in hun set van 15 minuten hoe vaak er gelachen wordt → Doel: meer lachers in dezelfde tijd → Schrap iemands naam pas als je hem voorbij bent — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]] `1:01:51`
 
 ## Verwant
-[[Resilience]], [[Perfectionism]], [[Mental health]], [[Leadership]], [[Fame]], [[Happiness]], [[Parenting]], [[Self-awareness]], [[Hedonic adaptation]], [[Entrepreneurship]], [[Motivation]], [[Public speaking]], [[Purpose]], [[Vulnerability]], [[Work ethic]]
+[[Resilience]], [[Perfectionism]], [[Mental health]], [[Fame]], [[Parenting]], [[Leadership]], [[Happiness]], [[Entrepreneurship]], [[Creativity]], [[Sales]], [[Self-awareness]], [[Public speaking]], [[Hedonic adaptation]], [[Motivation]], [[Habit]]

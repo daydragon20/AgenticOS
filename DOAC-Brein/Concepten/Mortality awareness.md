@@ -23,4 +23,4 @@ afleveringen: 2
 - Brailsford negeerde acht tot negen maanden pijn bij inspanning; een CT-scan toonde een volledig geblokkeerde linker voorste kransslagader, plaatsing van een stent volgde en hij voelde zich 'als 10 man' en won 50 watt. — [[0115 - The “Winning Expert” How To Become The Best You Can Be Sir David Brailsfo]] `1:17:39`
 
 ## Verwant
-[[Persistence]], [[Purpose]], [[Identity]], [[Good life business]], [[Curation]], [[Therapy]], [[Grief]], [[Female founders]], [[Hiring]], [[Gratitude]], [[Creativity]], [[Leadership]], [[Founder burnout]], [[Dyslexia]], [[Startup funding]]
+[[Good life business]], [[Dyslexia]], [[Naivety]], [[Purpose]], [[Grief]], [[Optimism]], [[Service]], [[Authenticity]], [[Startup funding]], [[Creativity]], [[Leadership]], [[Business plan]], [[Imposter syndrome]], [[Work-life balance]], [[Venture capital]]

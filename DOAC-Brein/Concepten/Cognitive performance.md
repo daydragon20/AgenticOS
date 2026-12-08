@@ -17,4 +17,4 @@ afleveringen: 1
 - Tijdens het interview liep CO2 in de studio op van 700 naar 1100 ppm; zulke waarden zouden de denk- en lichamelijke prestatie verlagen. — [[0279 - The Breathing Expert Breathing Through Your Mouth Can Cause ADHD, Diabete]] `1:18:54`
 
 ## Verwant
-[[Carbon dioxide]], [[Autoimmune disease]], [[Asthma]], [[Posture]], [[Longevity]], [[Lung capacity]], [[Parasympathetic nervous system]], [[Sleep]], [[Facial development]], [[Diaphragm]], [[Sleep apnea]], [[Industrial food]], [[Sympathetic nervous system]], [[Diabetes]], [[Nitric oxide]]
+[[Sleep apnea]], [[Vagus nerve]], [[Heart rate variability]], [[Email apnea]], [[Diabetes]], [[Nasal breathing]], [[Industrial food]], [[BOLT score]], [[Hyperventilation]], [[Facial development]], [[Indoor air quality]], [[Sleep]], [[Posture]], [[Asthma]], [[Lung capacity]]

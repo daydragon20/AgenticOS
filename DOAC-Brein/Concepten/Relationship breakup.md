@@ -19,4 +19,4 @@ afleveringen: 2
 - Een relatie die eindigt is daarom niet mislukt: ze vinkten samen alle hokjes af, en de volgende stap die hij nu met Sarah zet had met zijn ex niet gekund. — [[0078 - Jim Chapman Overcoming Failure Anxiety, Finding Love & Life-Changing Ther]] `1:12:42`
 
 ## Verwant
-[[Mental health]], [[Independence]], [[Work-life balance]], [[Self-awareness]], [[Attachment]], [[Sexual frequency]], [[Sex therapy]], [[Sexual self-confidence]], [[Sex education]], [[Mindfulness]], [[Relationship]], [[Fight-or-flight response]], [[Compatibility]], [[Vaginismus]], [[Marriage]]
+[[Mental health]], [[Self-awareness]], [[Independence]], [[Work-life balance]], [[Adaptation]], [[Vaginismus]], [[Compromise]], [[Mindfulness]], [[Asexuality]], [[Feedback]], [[Fight-or-flight response]], [[Technology distraction]], [[Sexual self-confidence]], [[Avoidance]], [[Communication]]

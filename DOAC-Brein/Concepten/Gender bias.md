@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 7
+afleveringen: 8
 ---
 # Gender bias
 
-*Komt voor in 7 aflevering(en).*
+*Komt voor in 8 aflevering(en).*
 
 ## Hoe gasten het zien
 - Hetzelfde gedrag wordt bij mannen als assertief en bij vrouwen als agressief of arrogant beoordeeld. — [[0068 - How To Chase Your Dreams Without Fear Holding You Back with Fran Millar]]
@@ -41,6 +41,7 @@ afleveringen: 7
 - De vraag naar 'werk-privebalans' wordt bijna alleen aan vrouwen gesteld en veronderstelt dat een werkende moeder een slechte moeder is; dat is vooroordeel dat extra schuldgevoel veroorzaakt. — [[0169 - VP Of Meta Running A Trillion Dollar Business With An Incurable Illness N]] `1:44:56`
 - Als mannen haar onzichtbaar vonden of onderschatten, zag ze dat als kans: het maakte concurreren makkelijker. Ze erkent dat ze met ontwikkelaars speelde door te flirten en complimenten te geven. ⚠️ — [[0204 - Barbara Corcoran Turning $1,000 to $1 Billion!]] `40:54`
 - Toen ze het inkomen van haar man Bill ging overstijgen kostte dat ego en gevoel van vrouwelijkheid; ze loog eerst dat het een boekhoudfout was. — [[0204 - Barbara Corcoran Turning $1,000 to $1 Billion!]] `1:07:21`
+- Mensen durven niet hard genoeg te drukken uit angst voor schade, wat tot slechtere uitkomsten leidt; bij vrouwen krijgen omstanders minder vaak CPR uit schroom bij de borsten. — [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]] `1:38:24`
 
 ## Verwant
-[[Work-life balance]], [[Authenticity]], [[Imposter syndrome]], [[Resilience]], [[Hiring]], [[Leadership]], [[Social media]], [[Entrepreneurship]], [[Therapy]], [[Self-compassion]], [[Mental health]], [[Privilege]], [[Privacy]], [[Habit]], [[Goal setting]]
+[[Work-life balance]], [[Resilience]], [[Authenticity]], [[Imposter syndrome]], [[Social media]], [[Leadership]], [[Hiring]], [[Entrepreneurship]], [[Anxiety]], [[Mental health]], [[Self-compassion]], [[Perfectionism]], [[Privilege]], [[Trauma]], [[Therapy]]

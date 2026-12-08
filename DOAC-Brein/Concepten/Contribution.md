@@ -18,4 +18,4 @@ afleveringen: 1
 - De Bomber Mafia-piloten offerden hun carrière en geluk voor een visie op precisiebombardement die pas zestig jaar later werkte; Gladwell denkt dat ze het zouden hebben gedaan als ze het van tevoren wisten. — [[0162 - Malcolm Gladwell Working From Home Is Destroying Us!]] `26:39`
 
 ## Verwant
-[[Insecurity as motivation]], [[Neglect]], [[Belonging]], [[Steve Jobs]], [[Management]], [[Emotion]], [[Grief]], [[Alcohol]], [[Role models]], [[Hiring]], [[Gratitude]], [[Creativity]], [[Decision making]], [[Cannabis]], [[Career]]
+[[Neglect]], [[Alcohol]], [[Public speaking]], [[Relationships]], [[Innovation]], [[Grief]], [[Writing]], [[Benign neglect]], [[Anger]], [[Cannabis]], [[Communication]], [[Serendipity]], [[Podcasting]], [[Parenting]], [[Storytelling]]

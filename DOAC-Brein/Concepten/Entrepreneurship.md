@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 57
+afleveringen: 63
 ---
 # Entrepreneurship
 
-*Komt voor in 57 aflevering(en).*
+*Komt voor in 63 aflevering(en).*
 
 ## Hoe gasten het zien
 - Het CEO-schap als eenzaam werk, maar niet noodzakelijk een gevoel van eenzaamheid. — [[0002 - E2 Happiness, Meditation & Weird Wins]]
@@ -42,6 +42,8 @@ afleveringen: 57
 - Een bedrijf starten kost geld, vrienden en comfort; je moet bereid zijn veel op te geven. — [[0280 - Trinny Woodall How She Went From Drug Addict To Building A $300m Business]]
 - Beginnen zonder kwalificaties of kennis (geen code geschreven) en zelf de tools bouwen. — [[0306 - Casey Neistat (The Untold Story) I was a homeless dad at 15 & had $200k d]]
 - Hij bouwde met experts en familie een whiskymerk op eerlijke waarde en een authentiek verhaal. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]]
+- Zelf eigenaar worden om niet afhankelijk te zijn van een baas of bedrijf. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]]
+- Op jezelf wedden in plaats van op het systeem; ervaring van de gast als verschil met de 'shed'. — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]]
 - Gawdat noemt ondernemen de interessantste baan: AI-tools gebruiken om bestaande softwareindustrie te vervangen. — [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]]
 - Private bedrijven zijn doorgaans productiever dan overheden; je hebt capaciteit om dingen efficient te runnen nodig. — [[0602 - Ray Dalio I Predicted The 2008 Crash, I Know What Comes Next]]
 - Zoek power plays, zeg nee tot deals die niet kloppen, start bedrijven die een echt probleem oplossen. — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]]
@@ -86,6 +88,9 @@ afleveringen: 57
 - **Financier een start door wat je hebt te verkopen.** — Volgens haar heeft iedereen iets te verkopen; vraag hoeveel je het wilt. — [[0280 - Trinny Woodall How She Went From Drug Addict To Building A $300m Business]] `37:54`
 - **Werk voor geweldige mensen en leer van hen als je ondernemer wilt worden.** — Je ziet ondernemerschap van dichtbij en leert veel uiteenlopende skills; mensen die in je geloven openen deuren. — [[0285 - Spotify Founder “Spotify Was A Stupid Idea!” How A 23 Year Old Shy, Under]] `13:05`
 - **Prijs een product eerlijk zodat klanten waar voor hun geld krijgen.** — Tevreden klanten komen terug, bedrogen klanten nooit. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]] `1:03:18`
+- **Zet iets beters in plaats van continu meer: kies kwaliteit boven aantal.** — Op lange termijn kom je op dezelfde plek, zonder je gezondheid te verkopen. — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `1:36:29`
+- **Stel logo en visitekaartjes uit en richt je eerst op wat het bedrijf laat slagen of falen.** — Business doen, niet business spelen. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `39:31`
+- **Doe wat je vreest en wed op jezelf.** — Ondernemers verschillen van aspirant-ondernemers doordat ze durven proberen. — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]] `45:36`
 - **Los een echt groot probleem op in plaats van alleen te concurreren.** — Winst en ethiek hoeven niet te botsen; je hoeft niemand te verslaan als je iets dagelijks nuttigs maakt. — [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]] `01:55:31`
 - **Gebruik een model-agnostische aanpak als je op AI bouwt.** — Je weet niet wat compute straks kost en wat Amerikaanse modellen doen. — [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]] `01:14:38`
 - **Als jonge ondernemer: bouw grenzeloos en wees aanwezig op plekken met kapitaal, onderwijs, beschaving.** — Het ene land kan verslechteren. — [[0602 - Ray Dalio I Predicted The 2008 Crash, I Know What Comes Next]] `1:09:13`
@@ -249,6 +254,27 @@ afleveringen: 57
 - Hij wist dat er 'een snack in de gang' lag (zijn eerdere succes), en koos toch om alles te verbranden en iets nieuws te beginnen: een techbedrijf zonder ooit code te schrijven. — [[0306 - Casey Neistat (The Untold Story) I was a homeless dad at 15 & had $200k d]] `1:06:19`
 - 'Hoe moeilijk kan het zijn' is een levensmantra met naïviteit; hij zou nooit meer een softwarebedrijf beginnen als hij had geweten hoe moeilijk het is. — [[0306 - Casey Neistat (The Untold Story) I was a homeless dad at 15 & had $200k d]] `1:15:06`
 - Waarde voor geld was zijn principe: zijn vader zei dat klanten terugkomen als ze waar voor hun geld krijgen en nooit meer als ze zich bedrogen voelen; daarom koos hij een prijs van circa 35-40 dollar. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]] `1:03:18`
+- Mensen die te bang zijn om risico te nemen houden de economie draaiende als consumenten; wie wel de eerste stap zet en op die angsten inspeelt, levert hun de diensten. — [[0330 - CIA Spy Leave The USA Before 2030!, Why You Shouldn't Trust Your Gut!, I]] `1:46:52`
+- Jongeren missen agency; serial entrepreneurs slagen vaak pas bij hun tweede of derde bedrijf. Leren om zelfstarter te zijn is te weinig onderwezen. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `38:48`
+- Volg je nieuwsgierigheid en wees authentiek (zoals Joe Rogan): je moet de markt niet 'snellere paarden' geven maar doen wat je echt bezighoudt. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `01:21:05`
+- Een bedrijf van een miljard bouwen is volgens Mo het verkeerde doel; als je dat nastreeft gebruik je mensen en middelen voor eigen rijkdom. Mikken op bijvoorbeeld een miljard mensen gelukkiger maken en daar rijk door worden is iets anders. ⚠️ — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `2:02:51`
+- Zijn werkethos komt uit het zien dat zijn vader loyaal voor een groot bedrijf werkte, op zijn 65e werd weggestuurd zonder geld; daardoor wilde hij voor zichzelf werken. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `05:44`
+- Hij begon te vroeg een eigen bedrijf tegen zijn gevoel in en dat mislukte (kantoor in een parkeergarage); zijn buikgevoel had hem gewaarschuwd. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `25:36`
+- Zijn advocaat zei dat de ineenstorting het beste was wat hem kon overkomen en dat hij beter mede-eigenaar van een label kon worden; BMG nam hem aan met een jaar de tijd om aan verkoopcijfers te voldoen. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `42:24`
+- Business is complex (veel bewegende delen) maar niet ingewikkeld: de meeste ideeën zijn gezond verstand en simpele rekenkunde. Complexiteit wordt soms als statussignaal gebruikt. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `14:37`
+- Zoek ideeën door eerst je eigen ergernissen op te schrijven en dan met open ogen frictie en irritaties in het leven van anderen te zien. Er zijn miljoenen kansen om iets prettiger, veiliger of leuker te maken; Amazon Prime kwam voort uit het verlagen van frictie. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `29:10`
+- Het verschil tussen ondernemer en niet-ondernemer: de ondernemer zegt 'ik ga dit probleem oplossen' in plaats van te hopen dat iemand anders het doet. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `32:51`
+- Vroege ondernemersfases zijn prototypen, voorleggen aan mogelijke gebruikers en kritieke aannames testen; is een idee geen levensvatbaar bedrijf, dan gooi je het weg en ga je door. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `33:21`
+- Er is verschil tussen business doen en business spelen: logo en visitekaartjes zijn signalering. Doen is waardecreatie, marketing, verkoop, levering en financiën; haal eerst uit wat het bedrijf laat slagen of falen. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `39:31`
+- Een onderneming die geen echte waarde voor anderen levert, is een scam; een goed draaiend bedrijf is een generatieve daad: probleem vinden, oplossing maken, aandacht trekken, overtuigen, betaald krijgen. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `40:35`
+- Als kind en bij de Air Force Academy en CIA geloofde hij dat succes uit meritocratie kwam, maar hij zag dat connecties, geld en achtergrond vaak meer bepaalden dan prestatie. — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]] `07:18`
+- Iedereen wil een voordeel maar wil niet toegeven dat hij een 'unfair advantage' wil. Ondernemers die ongebruikelijk handelen worden eerst als valsspeler en later als disruptor gezien, zoals Napster/MP3. — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]] `23:23`
+- Omdat niets eerlijk is, is er ook niets 'oneerlijks' dat je niet mag doen om jezelf te verbeteren; hij ziet dit als bevrijding. ⚠️ — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]] `25:59`
+- Courage is doen wat je vreest. Ondernemers hebben moed om te proberen; aspirant-ondernemers praten over de dag dat ze die moed hebben. — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]] `45:36`
+- Bustamante noemt 'vertrouwen in jezelf' eigenlijk gokken op kansen die je geleerd hebt; zoals Schwarzenegger weet dat niemand zijn mislukte films onthoudt, onthoudt men alleen successen. — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]] `47:12`
+- In de 'shed' leer je gokken op het systeem (de beurs); ondernemers leren op zichzelf te wedden. Zijn schoonmoeder spaarde 50 jaar in CD's met lage rente, terwijl hij op zijn eigen bedrijf 300% rendement haalde en ondernemers 12-20% zien. ⚠️ — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]] `48:44`
+- Wired for success betekent weten dat er een barrière is en die willen overwinnen; spionnen worden gerekruteerd omdat ze hunkeren naar iets beters, terwijl goede cliënten kritisch zijn en willen testen. — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]] `1:28:14`
+- Verhaal van een 24-jarige brouwerijwerker wiens moeder een catering-onderneming van drie jaar had gehad: omdat ze 'faalde', ziet hij geen zin in ondernemen. Ondernemers die twee of drie keer falen en stoppen missen vaak de doorbraak bij poging vier. — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]] `1:31:21`
 - Gawdat vindt dat landen niet afhankelijk moeten blijven van geïmporteerde technologie: de open-source modellen doen ongeveer 80% van wat frontier-modellen doen en je hebt niet het ultieme model nodig voor 90% van de taken. ⚠️ — [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]] `01:15:09`
 - Het interessantste werk voorwaarts is ondernemer zijn: AI gebruiken om bestaande softwareindustrie te vervangen (ERP, Word, CRM). Bij universeel basisinkomen verwacht hij een terugkeer naar ruilhandel, kleinere gemeenschappen en zelfstandigen. ⚠️ — [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]] `01:16:43`
 - Steven betwist dat landen eigen software kunnen maken: ondernemers gaan naar waar talent en geld zijn, gebruikers kiezen het betere product ongeacht herkomst. — [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]] `01:26:30`
@@ -270,4 +296,4 @@ afleveringen: 57
 - **Whiskycocktail van Bublé**: Schenk een klein beetje uit de fles → Meng bruine suiker met vanille en een scheutje bitters → Pers een sinaasappel erin → Zet in de vriezer — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]] `1:03:18`
 
 ## Verwant
-[[Work-life balance]], [[Resilience]], [[Leadership]], [[Parenting]], [[Happiness]], [[Relationships]], [[Social media]], [[Authenticity]], [[Depression]], [[Purpose]], [[Communication]], [[Anxiety]], [[Imposter syndrome]], [[Burnout]], [[Mental health]]
+[[Resilience]], [[Work-life balance]], [[Parenting]], [[Leadership]], [[Happiness]], [[Relationships]], [[Authenticity]], [[Anxiety]], [[Depression]], [[Social media]], [[Purpose]], [[Communication]], [[Mental health]], [[Creativity]], [[Imposter syndrome]]

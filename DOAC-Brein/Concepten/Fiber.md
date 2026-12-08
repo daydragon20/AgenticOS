@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 7
+afleveringen: 10
 ---
 # Fiber
 
-*Komt voor in 7 aflevering(en).*
+*Komt voor in 10 aflevering(en).*
 
 ## Hoe gasten het zien
 - Vezels vertragen opname, verhogen verzadiging en zijn een van de drie getallen die Yeo adviseert. — [[0218 - The Weight Loss Scientist You've Been LIED To About Calories, Dieting & L]]
@@ -13,6 +13,7 @@ afleveringen: 7
 - Minimaal 25 g per dag; verlaagt glucosepieken en voedt het microbioom. — [[0308 - The No.1 Menopause Doctor They’re Lying To You About Menopause! Brand New]]
 - Streef naar 30 gram per dag; gemiddeld wordt nu ongeveer 15 gram gegeten. — [[0310 - The Top 7 Belly Fat Burning Hacks For 2024 That Are PROVEN To Work!]]
 - Plantaardige vezel die we zelf niet kunnen verteren; microben breken ze af. Elke plant heeft unieke vezels en voedt andere microbenfamilies. — [[0312 - The Poo Scientist If Your Poo Looks Like This Go To A Doctor!, Your Gut H]]
+- Voedsel voor darmbacterien, dat korteketenvetzuren oplevert; wordt bij bewerking (sap, vriezen) uit voedsel gehaald. — [[0351 - The Glucose Expert The Only Proven Way To Lose Weight Fast! Health Expert]]
 - Bindt cholesterol en verlaagt het mee; ook handig onderweg als groente schaars is. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]]
 
 ## Advies
@@ -35,6 +36,10 @@ afleveringen: 7
 - **Verhoog je vezelinname richting aanbevolen niveau.** — Meeste mensen zitten ver onder de norm. — [[0312 - The Poo Scientist If Your Poo Looks Like This Go To A Doctor!, Your Gut H]] `1:00:40`
 - **Eet kiemen, vooral broccolikiemen.** — 50-100 keer meer sulforafaan dan volgroeide broccoli. — [[0312 - The Poo Scientist If Your Poo Looks Like This Go To A Doctor!, Your Gut H]] `1:46:16`
 - **Eet zeewier en paddenstoelen.** — Paddenstoelen zijn 'ereplanten' met vezels; zeewier geeft unieke vezels. — [[0312 - The Poo Scientist If Your Poo Looks Like This Go To A Doctor!, Your Gut H]] `1:45:14`
+- **Eet het fruit zelf in plaats van sap.** — Bij sap verdwijnt de vezel, die je microbioom nodig heeft, terwijl de suiker blijft. — [[0351 - The Glucose Expert The Only Proven Way To Lose Weight Fast! Health Expert]] `1:10:32`
+- **Eet meer vezels, richting 25 gram per dag of meer.** — Vezels voeden diverse darmbacterien, versterken de darmbarriere en leveren butyraat dat ontsteking remt. — [[0351 - The Glucose Expert The Only Proven Way To Lose Weight Fast! Health Expert]] `1:24:20`
+- **Eet vezelrijk en plantaardig en leef gezond voor een goed microbioom.** — Dit is wat werkt; consumententests zijn te voorlopig. — [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]] `1:05:38`
+- **Verwijder simpele suikers uit je voeding.** — Voorkomt glucosepieken, ontsteking en insulineresistentie. — [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]] `1:08:36`
 - **Probeer meer vezels en minder stress als eerste stap bij verhoogd cholesterol, onder begeleiding van je arts.** — Vezels binden cholesterol; stress en CRP drukken markers omhoog. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `1:10:46`
 - **Splits correctie van tekorten van prestatieverbeteraars in je supplementenbeleid.** — Verschillende doelen, verschillende rol. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `1:41:43`
 
@@ -69,6 +74,10 @@ afleveringen: 7
 - Fruit is ten onrechte gedemoniseerd: wie meer fruit eet heeft minder diabetes en valt af. — [[0312 - The Poo Scientist If Your Poo Looks Like This Go To A Doctor!, Your Gut H]] `1:43:38`
 - Broccolikiemen bevatten 50 tot 100 keer meer kankerbestrijdende stof (sulforafaan) dan volgroeide broccoli; een snufje levert evenveel op als een kropje. — [[0312 - The Poo Scientist If Your Poo Looks Like This Go To A Doctor!, Your Gut H]] `1:46:16`
 - Muizen op een vezelarm dieet verliezen diversiteit en geven die door aan nakomelingen (Justin Sonnenburg, Stanford); vezels terugbrengen herstelt een deel maar niet alles. ⚠️ — [[0312 - The Poo Scientist If Your Poo Looks Like This Go To A Doctor!, Your Gut H]] `1:47:17`
+- Vezels zijn essentieel voor het microbioom, niet voor jou: ze voeden diverse bacterien die de darmbarriere (slijmlaag, tight junctions) in stand houden. Voorouders aten 50 tot 100 gram vezels per dag, de USDA adviseert 25 gram en Amerikanen eten ongeveer 12 gram. — [[0351 - The Glucose Expert The Only Proven Way To Lose Weight Fast! Health Expert]] `1:22:42`
+- Vezels worden door bacterien omgezet in korteketenvetzuren zoals butyraat, die het immuunsysteem dempen; gebrek hieraan hielp verklaren waarom covid erger was bij mensen met metabool syndroom. ⚠️ — [[0351 - The Glucose Expert The Only Proven Way To Lose Weight Fast! Health Expert]] `1:25:22`
+- De industrie perst en vriest fruit tot sap omdat de vezels kapotgaan bij bevriezen; zo wordt een bederfelijk voedingsmiddel een opslagbare handelswaar. — [[0351 - The Glucose Expert The Only Proven Way To Lose Weight Fast! Health Expert]] `1:26:27`
+- Microbioom: er is verband tussen bacteriesoorten, aandoeningen en voeding, maar manipuleren met pre- en probiotica is nauwelijks bewezen; vezels correleren met betere gezondheid, maar of een prebiotisch supplement hetzelfde doet is onbekend. — [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]] `1:04:04`
 - Een cliënt met totaal cholesterol 347 ging naar 223 met meer vezels en forse stressreductie, en CRP van 2 naar 0,2; van 223 naar 163 kwam er een statine van zijn medisch team bij. Leefstijl én geneeskunde samen werkten beter dan één van beide. ⚠️ — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `1:10:46`
 
 ## Protocollen
@@ -79,7 +88,9 @@ afleveringen: 7
 - **Haver's dagelijkse eetschema**: Pak de avond ervoor maaltijden en snacks in → Breek het vasten rond 12:00 → Eet veel eiwit, groene groente, fruit, noten en zaden → Snack tussen patiënten door; eiwitreep of shake → Avond: zalm, burger of dergelijk met salade van avocado en kikkererwten → Klaar met eten voor 20:00 — [[0308 - The No.1 Menopause Doctor They’re Lying To You About Menopause! Brand New]] `1:10:14`
 - **Drie voedingsgetallen (Yeo)**: 16% van de energie uit eiwit → 30 gram vezels per dag → Toegevoegde suikers maximaal 5% van de energie → Toepasbaar op elk dieet — [[0310 - The Top 7 Belly Fat Burning Hacks For 2024 That Are PROVEN To Work!]] `06:15`
 - **Vezels opbouwen (start laag, ga langzaam)**: Begin met een kleine extra hoeveelheid vezels → Verhoog over weken tot maanden → Varieer planten zodat microben leren — [[0312 - The Poo Scientist If Your Poo Looks Like This Go To A Doctor!, Your Gut H]] `41:30`
+- **Metabolic Matrix: voedsel beoordelen**: Beschermt het de lever (weinig fructose/geraffineerde koolhydraten)? → Voedt het de darm (voldoende vezels)? → Ondersteunt het de hersenen (tryptofaan, omega-3, weinig fructose)? → Doet het alle drie: gezond, ook als bewerkt; doet het geen van drie: gif — [[0351 - The Glucose Expert The Only Proven Way To Lose Weight Fast! Health Expert]] `1:38:02`
+- **Thuisproef: wat vriezen met vezels doet**: Leg een appel een nacht in de vriezer → Haal hem 's ochtends eruit en laat dooien → Probeer hem te eten: hij is een mus — [[0351 - The Glucose Expert The Only Proven Way To Lose Weight Fast! Health Expert]] `1:25:54`
 - **Cholesterol-aanpak van een cliënt (voorbeeld)**: Meer vezels eten. → Forse stressreductie. → Controleer CRP en cholesterol (347 naar 223; CRP 2 naar 0,2). → Daarna via zijn medisch team een statine (naar 163). — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `1:10:46`
 
 ## Verwant
-[[Protein]], [[Sleep]], [[Inflammation]], [[Intermittent fasting]], [[Muscle mass]], [[Calorie counting]], [[Circadian rhythm]], [[Ultra-processed food]], [[Gut microbiome]], [[Resistance training]], [[Added sugar]], [[Fat loss]], [[Insulin resistance]], [[Mitochondria]], [[Dopamine]]
+[[Protein]], [[Sleep]], [[Ultra-processed food]], [[Muscle mass]], [[Insulin resistance]], [[Inflammation]], [[Mitochondria]], [[Gut microbiome]], [[Added sugar]], [[Intermittent fasting]], [[Exercise]], [[Calorie counting]], [[Dopamine]], [[Circadian rhythm]], [[Sarcopenia]]

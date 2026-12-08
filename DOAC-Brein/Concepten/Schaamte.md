@@ -13,4 +13,4 @@ afleveringen: 1
 - Schaamte en gezichtsverlies zijn een grote drempel voor starten. Will zegt dat hij weinig geeft om wat anderen denken, wat hij als voordeel ziet voor geluk en doelen. — [[0088 - Deliveroo Founder - From £0 to £5 Billion Will Shu]] `43:20`
 
 ## Verwant
-[[Angst en stress]], [[Eenzaamheid]], [[Rust nemen]], [[Dogfooding]], [[Obsessie]], [[Iteratie]], [[Relaties]], [[Emotieregulatie]], [[Marketing]], [[Marktpenetratie]], [[Gig economy]], [[Emotionele connectie met eten]], [[Doorzettingsvermogen]], [[Hiring]], [[Mentale gezondheid]]
+[[Focus]], [[Verantwoordelijkheid]], [[Identiteit en werk]], [[Emotieregulatie]], [[Network effect]], [[Medeoprichter]], [[Gig economy]], [[Schaal en cultuur]], [[Fundraising]], [[Beperking als voordeel]], [[Rust nemen]], [[Iteratie]], [[Dogfooding]], [[Relaties]], [[Emotionele connectie met eten]]

@@ -17,4 +17,4 @@ afleveringen: 1
 - Specialisten in elk vakgebied raken vastgelokt in een referentiekader en verdedigen dat territoriaal; elke schep in een opgraving kan het hele verhaal veranderen. Wie een groot publiek bereikt, wordt gesmeerd, aldus Hancock (hij verwijst naar een journalist en kritische archeologen die hem als fraude neerzetten en van racisme beschuldigen). ⚠️ — [[0588 - Archaeology WARNING They Secretly Found Antarctica 300 Years Before Us -]] `1:39:28`
 
 ## Verwant
-[[Critical thinking]], [[Mortality]], [[Ancient maps]], [[Terra preta]], [[Younger Dryas]], [[Grief]], [[Göbekli Tepe]], [[Marriage]], [[Great Pyramid of Giza]], [[Ayahuasca]], [[Amazon geoglyphs]], [[Psychedelics]], [[Hunter-gatherer]], [[Shamanism]], [[Consciousness]]
+[[Hubris]], [[Flood myth]], [[Psychedelics]], [[Grief]], [[Great Pyramid of Giza]], [[Shamanism]], [[Ayahuasca]], [[Nationalism]], [[DMT]], [[Precession of the equinoxes]], [[Ancient maps]], [[Lost civilization]], [[Younger Dryas impact hypothesis]], [[Mortality]], [[Terra preta]]

@@ -18,4 +18,4 @@ afleveringen: 1
 - Zowel de hype als de afbrekende pers zijn niet de echte wereld; Tom stopte met lezen, wat hem hielp omdat vrienden anders vroegen of het goed met hem ging en hij hen gerust moest stellen. — [[0086 - Monzo CEO On Death Threats, Depression & Digital Banking Wars - Tom Blomf]] `44:13`
 
 ## Verwant
-[[Customer service]], [[Organizational politics]], [[Brand]], [[Purpose]], [[Angel investing]], [[Safety]], [[Vulnerability]], [[Cryptocurrency]], [[Marketing]], [[Hiring]], [[Sleep]], [[Habits]], [[Leadership]], [[Mental health]], [[Unit economics]]
+[[Compartmentalization]], [[Naivety]], [[Mental health]], [[Purpose]], [[Relationships]], [[Customer service]], [[Feedback]], [[Safety]], [[Sleep]], [[Fundraising]], [[Authenticity]], [[Parenting]], [[Leadership]], [[Co-founder]], [[Anxiety]]

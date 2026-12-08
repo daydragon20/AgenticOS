@@ -27,4 +27,4 @@ afleveringen: 2
 - Sinek houdt de prijzen van zijn online why-cursus laag omdat hij iedereen zijn why wil laten ontdekken, niet alleen wie 1500 dollar kan betalen. — [[0176 - Simon Sinek The Advice Young People NEED To Hear]] `1:41:46`
 
 ## Verwant
-[[Infinite game]], [[Vulnerability]], [[Leadership]], [[Career]], [[Honesty]], [[Trauma]], [[Remote work]], [[Feedback]], [[Communication]], [[Psychological safety]], [[360 feedback]], [[Purpose]], [[Mindfulness]], [[Relationship]], [[Active listening]]
+[[Feedback]], [[Communication]], [[Leadership]], [[Career]], [[Trauma]], [[Remote work]], [[Vulnerability]], [[Honesty]], [[Infinite game]], [[Service to others]], [[Mindfulness]], [[Purpose]], [[360 feedback]], [[Ethical fading]], [[Loneliness]]

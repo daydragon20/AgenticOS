@@ -14,4 +14,4 @@ afleveringen: 2
 - Hyperbare zuurstof veroorzaakt oxidatieve stress die selectief kankercellen kan doden omdat zij geen efficiente oxidatieve fosforylering hebben; in muizen werkte dit samen met een ketogeen dieet synergetisch (studie met Dominic D'Agostino). ⚠️ — [[0598 - Cancer Researcher The Overlooked Research Cancer Patients Should Know]] `1:27:32`
 
 ## Verwant
-[[Forgiveness]], [[Disability stigma]], [[Toxic shock syndrome]], [[Prosthetics]], [[Peer support]], [[Tampon safety]], [[Purpose]], [[Sepsis]], [[Suicidal ideation]], [[Amputation]], [[Family trauma]], [[Women's health advocacy]], [[Vulnerability]], [[Healthcare inequality]], [[Depression]]
+[[Amputation]], [[Forgiveness]], [[Family trauma]], [[Vulnerability]], [[Suicidal ideation]], [[Peer support]], [[Purpose]], [[Women's health advocacy]], [[Healthcare inequality]], [[Toxic shock syndrome]], [[Tampon safety]], [[Resilience]], [[Depression]], [[Acceptance]], [[Prosthetics]]

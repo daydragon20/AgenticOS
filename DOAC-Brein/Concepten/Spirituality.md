@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 16
+afleveringen: 17
 ---
 # Spirituality
 
-*Komt voor in 16 aflevering(en).*
+*Komt voor in 17 aflevering(en).*
 
 ## Hoe gasten het zien
 - Faith als noodzakelijke bron van rust over de dood; hij gelooft in een eeuwige ziel en een cyclus van ervaringen. — [[0073 - A Billionaire’s Guide To Healing Your Mind And Extending Your Life - Chri]]
@@ -15,6 +15,7 @@ afleveringen: 16
 - Een innerlijke basis ontwikkelen om jezelf te kunnen aankijken zonder zelfhaat. — [[0251 - Editor Of Vogue (Edward Enninful OBE) How To Become No.1 In Your Industry]]
 - Een focus op de niet-materiële aspecten van het leven: hart, ziel, verbondenheid en deugden als liefde, compassie, eerlijkheid en nederigheid. — [[0276 - Rainn Wilson I was so unhappy during The Office! (Dwight Schrute)]]
 - Hij ziet zichzelf als God-achtig in lijn met de 5% Nation en gelooft dat de Allerhoogste je niet meer geeft dan je aankunt. — [[0302 - Busta Rhymes His Death Stopped My Career! Busta Rhymes Finally Opens Up A]]
+- Zijn groeiende geloof dat mensen meer zijn dan hun lichaam, en dat een spirituele dimensie waardevol is. — [[0339 - Tim Dillon (Comedian) The Boomers Are A Selfish Generation!. Gen Z Has Ex]]
 - Rubin ziet maken als een geschenk aan God en zingeving als zelfexpressie; hij noemt dat zijn overtuiging, niet een eis. — [[0617 - How Do You Know When Your Art Is Actually Finished]]
 - Zijn praktijk (kabbala, sjabbat, meditatie) geeft hem kader, zin en een manier om tegenslag te herinterpreteren. — [[0619 - Adam Neumann The Real Story Behind WeWork and a $4 Billion Cab Ride]]
 - Stervenden zoeken vrede met iets groters, meestal los van een specifiek geloof; religieus zijn verandert hun ervaringen niet. — [[0625 - What Do 1,500 Dying Patients Reveal About Love, Regret & The Afterlife]]
@@ -26,6 +27,7 @@ afleveringen: 16
 - **Zie het heilige in je dagelijks leven en gesprekken.** — Het helpt je leven te verrijken en betekenis te vinden. — [[0276 - Rainn Wilson I was so unhappy during The Office! (Dwight Schrute)]] `39:32`
 - **Richt je op liefde als je met spiritualiteit worstelt.** — Iedereen wil meer liefde; meer liefde is hetzelfde als meer spiritualiteit. — [[0276 - Rainn Wilson I was so unhappy during The Office! (Dwight Schrute)]] `42:38`
 - **Luister naar je innerlijke stem en volg je gave.** — Het kan de hele richting van je leven veranderen. — [[0302 - Busta Rhymes His Death Stopped My Career! Busta Rhymes Finally Opens Up A]] `54:02`
+- **Gebruik lange wandelingen, gesprekken en mensen helpen als mentale gezondheidsmechanismen.** — Dit zijn de dingen die Tim zelf doet om mentaal gezond te blijven. — [[0339 - Tim Dillon (Comedian) The Boomers Are A Selfish Generation!. Gen Z Has Ex]] `1:05:21`
 - **Heb een meditatiepraktijk om ruis te dempen.** — Het helpt je in een situatie met veel meningen signaal te vinden. — [[0619 - Adam Neumann The Real Story Behind WeWork and a $4 Billion Cab Ride]] `1:15:45`
 
 ## Inzichten
@@ -51,6 +53,8 @@ afleveringen: 16
 - Surrender betekent loslaten wat je denkt te zijn en te weten en overgave aan een hogere macht; dit is een dagelijkse praktijk. — [[0290 - Jada Pinkett Smith (EXCLUSIVE) “I just wanted to stay ALIVE until 4pm!”,]] `01:32:26`
 - Iedereen heeft een gave en een innerlijke stem (instinct, vibe); luister ernaar, sluit je aan en loop in je doel. — [[0302 - Busta Rhymes His Death Stopped My Career! Busta Rhymes Finally Opens Up A]] `54:02`
 - Wie zijn geloof verliet hoeft de oefening niet te verliezen: gebed als dankbaarheid kan blijven. Volgens de data keren mensen met de leeftijd vaak terug naar interesse in hun geloof, maar niet in dezelfde kindvorm. ⚠️ — [[0317 - No. 1 Happiness Expert If Your Friends Get Divorced So Will You! Single F]] `55:25`
+- Rouw om zijn moeder bestond uit verdriet én opluchting: als iemand in pijn overlijdt, voelt het ook als verlossing. Hij gelooft dat mensen meer zijn dan hun lichaam en ziet de dood van zijn moeder als bevrijding van een geest die vastzat in een lichaam en brein dat tegen haar werkte. — [[0339 - Tim Dillon (Comedian) The Boomers Are A Selfish Generation!. Gen Z Has Ex]] `52:26`
+- Een spirituele dimensie in je leven is volgens hem waardevol, ook als religie als instituut fouten kent. Hij raakt meer geïnteresseerd in het idee dat het fysieke niet alles is. — [[0339 - Tim Dillon (Comedian) The Boomers Are A Selfish Generation!. Gen Z Has Ex]] `51:23`
 - Menselijke biologie is gecompartimenteerde chemie en mechanica; toch ervaart Huberman dat geloof en gebed iets bieden wat psychologie en biologie niet kunnen: minder drang tot controle en meer betekenis. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `1:15:01`
 - Lessen uit de Tao Te Ching: 'het zachte overwint het harde' en niet handelen is vaak de beste actie. Het boek leest elke keer als een ander boek. — [[0617 - How Do You Know When Your Art Is Actually Finished]] `1:19:27`
 - Wat er daarna gebeurt met het werk is 'niet jouw zaak': nadenken over singles of verkoop tijdens het maken ondermijnt het proces. Hij maakt 'het beste dat we kunnen' en ziet het als een offer aan God. — [[0617 - How Do You Know When Your Art Is Actually Finished]] `1:47:31`
@@ -61,4 +65,4 @@ afleveringen: 16
 - Kerr gelooft niet dat we fysiek doorgaan, maar ziet aanwijzingen voor een soort collectief bewustzijn: wie ons onvoorwaardelijk liefhad, wordt aanwezig als we ons lichaam verlaten. ⚠️ — [[0625 - What Do 1,500 Dying Patients Reveal About Love, Regret & The Afterlife]] `48:03`
 
 ## Verwant
-[[Addiction]], [[Mental health]], [[Meditation]], [[Creativity]], [[Parenting]], [[Sleep]], [[Leadership]], [[Resilience]], [[Grief]], [[Gratitude]], [[Relationships]], [[Loneliness]], [[Purpose]], [[Happiness]], [[Anxiety]]
+[[Addiction]], [[Mental health]], [[Creativity]], [[Resilience]], [[Relationships]], [[Grief]], [[Loneliness]], [[Parenting]], [[Meditation]], [[Sleep]], [[Leadership]], [[Happiness]], [[Gratitude]], [[Purpose]], [[Anxiety]]

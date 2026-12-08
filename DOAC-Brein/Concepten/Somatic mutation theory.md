@@ -16,4 +16,4 @@ afleveringen: 1
 - Waarom oncologen het niet doen: ze zijn opgeleid in de somatische mutatietheorie, er is weinig financiering voor dieetstudies, en standaardzorg vereist grote fase-3-trials; de gast ziet dit als systeemprobleem, niet als slechte wil. ⚠️ — [[0598 - Cancer Researcher The Overlooked Research Cancer Patients Should Know]] `1:06:17`
 
 ## Verwant
-[[Microplastics]], [[Insulin]], [[Press-pulse strategy]], [[Ketone bodies]], [[Chronic stress]], [[Forever chemicals]], [[Sleep]], [[Glucose]], [[Metabolic therapy]], [[Lang leven & veroudering]], [[Ultra-processed food]], [[Fermentation]], [[Glucose Ketone Index]], [[Warburg effect]], [[Mitochondria]]
+[[Cachexia]], [[Cancer]], [[Press-pulse strategy]], [[Exercise]], [[Chronic inflammation]], [[Sleep]], [[Ketosis]], [[Glucose]], [[Hyperbaric oxygen therapy]], [[Insulin]], [[Lang leven & veroudering]], [[Forever chemicals]], [[Microplastics]], [[Metabolic therapy]], [[Metastasis]]

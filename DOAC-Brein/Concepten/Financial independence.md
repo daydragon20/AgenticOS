@@ -21,4 +21,4 @@ afleveringen: 2
 - Na een gewelddadige echtscheiding in Zuid-Afrika (haar spullen uit het raam gegooid, rekening leeggehaald) beloofde ze zichzelf nooit meer zo kwetsbaar te zijn. Die belofte dreef haar naar harde, gerichte carrièreopbouw. — [[0151 - Dermalogica Founder Building A Billion Dollar Business While Looking Afte]] `14:38`
 
 ## Verwant
-[[Purpose]], [[Grief]], [[Leadership]], [[Trauma]], [[Resilience]], [[Community]], [[Courage]], [[Parenting]], [[Crisis leadership]], [[Entrepreneurial mindset]], [[People pleasing]], [[Passion]], [[Network effects]], [[Sexual abuse]], [[Naivety as advantage]]
+[[Purpose]], [[Grief]], [[Courage]], [[Parenting]], [[Leadership]], [[Trauma]], [[Resilience]], [[Community]], [[Comfort zone]], [[Forgiveness]], [[Crisis leadership]], [[Cancer]], [[People pleasing]], [[Public speaking]], [[Optimism bias]]

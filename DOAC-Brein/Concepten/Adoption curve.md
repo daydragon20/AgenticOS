@@ -15,4 +15,4 @@ afleveringen: 1
 - De vraag over elektrische auto's is niet hoeveel er verkocht worden, maar of kopers ooit teruggaan naar benzine; als bijna niemand terugkeert, is groei gegarandeerd ook al ken je de exacte S-curve niet. — [[0165 - The Marketing Secrets Apple & Tesla Always Use Rory Sutherland]] `01:06:18`
 
 ## Verwant
-[[Customer service]], [[Personal branding]], [[Game theory]], [[Customer need]], [[Ikea effect]], [[Price elasticity]], [[Data]], [[Brand building]], [[Counter-signaling]], [[Placebo effect]], [[Career]], [[Scarcity]], [[Innovation]], [[Psychological moonshot]], [[Reciprocity]]
+[[Customer service]], [[Innovation]], [[Perceived value]], [[Brand building]], [[Counter-signaling]], [[Friction]], [[Uncertainty]], [[Communication skills]], [[Serendipity]], [[Self-awareness]], [[Storytelling]], [[Scarcity]], [[Personal branding]], [[Novelty]], [[Career]]

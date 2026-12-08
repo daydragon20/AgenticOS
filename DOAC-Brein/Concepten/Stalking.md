@@ -17,4 +17,4 @@ afleveringen: 1
 - Bij een groot bereik is het statistisch onvermijdelijk dat je enkele obsessieve volgers krijgt; ze herkende haar stalker aan taalpatronen en volgde die op forums. — [[0091 - Patricia Bright How She Made Her Millions]] `59:58`
 
 ## Verwant
-[[Social responsibility]], [[Scaling]], [[Personal branding]], [[Fear of loss]], [[Creator economy]], [[Therapy]], [[Role models]], [[Boundaries]], [[Marriage]], [[Immigrant mindset]], [[Consistency]], [[Intrinsic motivation]], [[Money psychology]], [[Gender bias]], [[Social media]]
+[[Creator economy]], [[Fame]], [[Intrinsic motivation]], [[Real estate]], [[Social responsibility]], [[Immigrant mindset]], [[Double standard]], [[Consistency]], [[Boundaries]], [[Gender bias]], [[Authenticity]], [[Scaling]], [[Personal branding]], [[Childhood trauma]], [[Habit]]

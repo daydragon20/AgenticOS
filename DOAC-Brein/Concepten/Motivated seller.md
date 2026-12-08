@@ -18,4 +18,4 @@ afleveringen: 1
 - Wat je wel moet aantonen is dat je een goede beheerder wordt: als je het pensioenplan van de verkoper bent, mag je niet failliet gaan. — [[0258 - The Money Expert From $0 to Millions In 2 Years Without Any Hard Work! Co]] `22:05`
 
 ## Verwant
-[[Boring business]], [[Fear]], [[Sweat equity]], [[Skin in the game]], [[Divorce]], [[Earn-out]], [[Outbound sales]], [[Leadership]], [[Personal P&L review]], [[Mentorship]], [[Sales]], [[Money mindset]], [[A players]], [[Identity change]], [[Business acquisition]]
+[[Outbound sales]], [[Sales]], [[Identity change]], [[Boring business]], [[Business acquisition]], [[Who not how]], [[Social comparison]], [[Skin in the game]], [[Leadership]], [[Ownership]], [[Fear]], [[Compound interest]], [[Content marketing]], [[Networking]], [[Delayed gratification]]

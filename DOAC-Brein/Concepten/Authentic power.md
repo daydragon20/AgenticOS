@@ -19,4 +19,4 @@ afleveringen: 1
 - De relatie kan alleen zo werken als hij bereid is op elk moment weg te lopen als de waarden, visie en levensstijl niet passen; zo houdt hij de relatie los vast: committed, maar zonder te verstikken. ⚠️ — [[0134 - The Single Biggest Killer Of Relationships Lewis Howes]] `38:58`
 
 ## Verwant
-[[Codependency]], [[Fear]], [[Mortality]], [[Therapy]], [[Vulnerability]], [[Personal responsibility]], [[People pleasing]], [[Boundaries]], [[Inner peace]], [[Shame]], [[Mission]], [[Trauma]], [[Trust]], [[Priorities]], [[Emotional regulation]]
+[[Mission]], [[Emotional regulation]], [[Inner peace]], [[People pleasing]], [[Public speaking]], [[Communication]], [[Boundaries]], [[Preventive therapy]], [[Inner child]], [[Fear]], [[Trauma]], [[Shame]], [[Mortality]], [[Reframing risk]], [[Vulnerability]]

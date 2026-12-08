@@ -25,4 +25,4 @@ afleveringen: 1
 - **Je levensverhaal drie keer vertellen**: Vertel het als slachtoffer → Vertel het met alle voordelen en geluk → Vertel het met de grappige gebeurtenissen → Kies bewust welk verhaal je gebruikt — [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]] `52:46`
 
 ## Verwant
-[[Mindset]], [[Five-minute favor]], [[Constraints]], [[Fortune]], [[Flaring and focusing]], [[Failure resume]], [[Gratitude]], [[Experience design]], [[AI]], [[Manifestation]], [[Incentives]], [[Reciprocity]], [[Agency]], [[Positive labeling]], [[Attention]]
+[[Fortune]], [[Flaring and focusing]], [[Experience design]], [[Values]], [[Positive labeling]], [[Conflict resolution]], [[Reputation]], [[Resilience]], [[Framing]], [[Networking]], [[AI]], [[Incentives]], [[Constraints]], [[Failure resume]], [[Gratitude]]

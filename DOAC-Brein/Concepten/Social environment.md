@@ -12,4 +12,4 @@ afleveringen: 1
 - **Kies je vrienden bewust en richt je omgeving prettig in.** — Je wordt wie je omringt; negatieve, cynische mensen trekken je omlaag. — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]] `1:19:41`
 
 ## Verwant
-[[Engineering]], [[Free market]], [[Purpose]], [[Bitcoin]], [[Digital transformation]], [[Compound interest]], [[Inflation]], [[Creativity]], [[Credibility]], [[Diminishing returns]], [[Convertible bond]], [[Artificial intelligence]], [[Scarcity]], [[Fiat currency]], [[Abundance]]
+[[Preferred stock]], [[Purpose]], [[Engineering]], [[Real estate]], [[Exercise]], [[Artificial intelligence]], [[First-mover advantage]], [[Credibility]], [[Digital transformation]], [[S-curve]], [[Time horizon]], [[Attitude]], [[Free market]], [[Capital asset]], [[Fiat currency]]

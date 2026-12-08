@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 25
+afleveringen: 26
 ---
 # Self-worth
 
-*Komt voor in 25 aflevering(en).*
+*Komt voor in 26 aflevering(en).*
 
 ## Hoe gasten het zien
 - Wie zichzelf niet waardig vindt, zoekt geluk bij anderen en blijft ontevreden in relaties. — [[0058 - How She Built Her Confidence, and Then an Empire with Krissy Cela]]
@@ -26,6 +26,7 @@ afleveringen: 25
 - Zelfwaarde die uit prestaties en glorie wordt gehaald werkt niet; je bent inherent waardevol. — [[0273 - How I Manipulated The World's Richest Men “They Lost $100 Million In One]]
 - Steven en Ashley herkennen dat eigenwaarde via werk en succes wordt gevoed, wat volgens Steven een illusie is die stabiliteit geeft. — [[0281 - Ashley Walters (Top Boy) Me & Kano Didn't Have The Greatest Time!. The Un]]
 - Een innerlijk gevoel van waarde dat anderen aanvoelen; je kunt het niet faken en niet buiten jezelf vinden. — [[0282 - The No.1 Celebrity Therapist The WEIRD Trick To Get Your Sex Life Back, F]]
+- Zelfwaarde moet uit meerdere emmers komen, niet alleen uit werk. — [[0332 - The Relationship Therapist This Statistically Is The Best Age To Get Marr]]
 - Je zelfwaarde is iets wat je zelf bepaalt en mag opkrikken, desnoods door tegen jezelf te liegen; er bestaan geen waardeloze mensen. — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]]
 
 ## Advies
@@ -47,6 +48,8 @@ afleveringen: 25
 - **Zoek liefde actief: maak een lijst van kwaliteiten en ga naar plaatsen waar die mensen zijn.** — Wie de liefde zoekt maar naar plaatsen gaat waar die niet is, zoekt niet echt. — [[0282 - The No.1 Celebrity Therapist The WEIRD Trick To Get Your Sex Life Back, F]] `42:03`
 - **Herhaal dagelijks dat je liefde waard bent tot het niet meer gek klinkt.** — Je zelfwaarde bepaalt of je liefde aantrekt; 80% van je succes zou aan zo'n mindset liggen. — [[0282 - The No.1 Celebrity Therapist The WEIRD Trick To Get Your Sex Life Back, F]] `42:34`
 - **Zoek zelfwaarde in jezelf, niet in anderen of succes buiten je.** — Zelfwaarde kun je niet vinden bij anderen en kun je niet faken; anderen voelen het. — [[0282 - The No.1 Celebrity Therapist The WEIRD Trick To Get Your Sex Life Back, F]] `52:29`
+- **Maak een lijst voor zelfwaarde buiten werk.** — Wie zelfwaarde alleen in werk heeft, mist relaties. — [[0332 - The Relationship Therapist This Statistically Is The Best Age To Get Marr]] `01:08:50`
+- **Doe kleine positieve interacties met je partner en noteer eigen deposito's.** — Relatie en zelfwaarde werken als een bank van goodwill. — [[0332 - The Relationship Therapist This Statistically Is The Best Age To Get Marr]] `01:10:52`
 - **Weet wat je waard bent in je vakgebied.** — Dan kun je opportunistische aanbieders (de aasgieren) weerstaan. — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]] `1:18:30`
 - **Bepaal zelf je zelfwaarde, desnoods door tegen jezelf te liegen.** — Je brein is niet zo slim als je denkt; er zijn geen waardeloze mensen. — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]] `1:19:34`
 
@@ -144,6 +147,9 @@ afleveringen: 25
 - Zelfwaarde kun je niet faken: mensen voelen instinctief een laag of hoog zelfgevoel aan, ook beneden het bewuste niveau. Pas toen Stevens eigen mening over zichzelf veranderde, veranderde zijn leven. — [[0282 - The No.1 Celebrity Therapist The WEIRD Trick To Get Your Sex Life Back, F]] `47:49`
 - Peer vond haar man pas toen ze gelukkig alleen was (in een huwelijksvertrekken in Zimbabwe) en niemand najoeg; ze kwam thuis en trouwde binnen een jaar. — [[0282 - The No.1 Celebrity Therapist The WEIRD Trick To Get Your Sex Life Back, F]] `48:52`
 - Succes verhoogde Stevens zelfbeeld; zelfvertrouwen en een gevoel van wie je bent zijn aantrekkelijk voor mannen en vrouwen. — [[0282 - The No.1 Celebrity Therapist The WEIRD Trick To Get Your Sex Life Back, F]] `50:25`
+- Wie steeds eenmalige contacten met wisselende partners zoekt, is vaak bang voor intimiteit en voelt zich niet lief te hebben: 'je kunt me niet ontslaan, ik ga zelf'. Werk aan zelfwaarde en word kiezer in plaats van gekozen. — [[0332 - The Relationship Therapist This Statistically Is The Best Age To Get Marr]] `34:43`
+- Een defensiemechanisme stopt iets ongezonds in iets dat gezond oogt: zelfwaarde in succes, woede in boksen of chirurgie. — [[0332 - The Relationship Therapist This Statistically Is The Best Age To Get Marr]] `01:07:15`
+- Een gezonde relatie heeft ongeveer 20 positieve interacties per negatieve (in slechte tijden 5 op 1); zelfwaarde werkt als bank met deposito's die je ook voor jezelf moet maken. ⚠️ — [[0332 - The Relationship Therapist This Statistically Is The Best Age To Get Marr]] `01:10:21`
 - Hij noemt zichzelf niet geweldig; hij gelooft dat iedereen hetzelfde potentieel heeft en dat sommigen er door omstandigheden van beroofd worden. — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]] `1:11:45`
 - Zelfwaarde: ken je marktwaarde in je peer-groep, zoals een running back weet welke contracten bij zijn positie horen. — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]] `1:18:30`
 - Als je geen hoge zelfwaarde voelt, mag je desnoods tegen jezelf liegen; je brein is niet zo slim als je denkt en jij bepaalt je zelfwaarde. — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]] `1:19:34`
@@ -152,6 +158,7 @@ afleveringen: 25
 
 ## Protocollen
 - **Zinnen voor zelfwaarde en liefde**: Maak een lijst met kwaliteiten van de persoon die je zoekt en wat die zoekt. → Bepaal waar die persoon te vinden is en ga daarheen. → Zeg elke dag: 'ik ben liefde waard, ik verdien diepe liefde' tot het niet meer gek voelt. → Draai de vraag om: is hij of zij goed genoeg voor mij? — [[0282 - The No.1 Celebrity Therapist The WEIRD Trick To Get Your Sex Life Back, F]] `42:03`
+- **Lijst voor zelfwaarde buiten werk**: Maak twee kolommen → Kolom 1: wat anderen het meest waarderen aan je, los van werk → Kolom 2: wat jij aan jezelf waardeert dat anderen niet zien → Zoek kleine dingen (humor, kalm blijven, opletten op je partner) → Let vaker op deze gebieden — [[0332 - The Relationship Therapist This Statistically Is The Best Age To Get Marr]] `01:08:50`
 
 ## Verwant
-[[Resilience]], [[Addiction]], [[Authenticity]], [[Creativity]], [[Leadership]], [[Relationships]], [[Entrepreneurship]], [[Work-life balance]], [[Grief]], [[Exercise]], [[Communication]], [[Purpose]], [[Boundaries]], [[Forgiveness]], [[Trauma]]
+[[Resilience]], [[Addiction]], [[Authenticity]], [[Relationships]], [[Grief]], [[Creativity]], [[Leadership]], [[Work-life balance]], [[Entrepreneurship]], [[Social media]], [[Exercise]], [[Communication]], [[Vulnerability]], [[Therapy]], [[Forgiveness]]

@@ -14,4 +14,4 @@ afleveringen: 1
 - Ruil van moeite voor gemak kost iets neurologisch nuttigs; het is prima, mits je weet wat je inruilt en wat je met de tijd doet. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `37:13`
 
 ## Verwant
-[[Cortisol]], [[Protein]], [[Adenosine]], [[Melatonin]], [[Purpose]], [[Meditation]], [[Caffeine]], [[Starch]], [[Creatine]], [[Sleep]], [[Omega-3]], [[Gratitude]], [[Neuroplasticity]], [[Spirituality]], [[Magnesium]]
+[[Cortisol]], [[Top-down inhibition]], [[Cortisol awakening response]], [[Vagus nerve]], [[Self-testing]], [[Circadian rhythm]], [[Neuroplasticity]], [[Cerebellum]], [[Stress tolerance]], [[Purpose]], [[Creatine]], [[Long-wavelength light]], [[Heart rate variability]], [[Exercise]], [[Morning sunlight]]

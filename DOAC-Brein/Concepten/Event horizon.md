@@ -10,4 +10,4 @@ afleveringen: 1
 - De grens rond een zwart gat waarbinnen de ontsnappingssnelheid groter is dan de lichtsnelheid. — [[0596 - Neil deGrasse Tyson Aliens, Simulation Theory and Black Holes]]
 
 ## Verwant
-[[Multiverse]], [[Cognitive bias]], [[Dark matter]], [[Pay it forward]], [[Scaling laws]], [[Simulation hypothesis]], [[Psychedelics]], [[Dark energy]], [[Big Bang]], [[Belief system]], [[Black hole]], [[Time dilation]], [[Exoplanet]], [[Agnosticism]], [[Meaning of life]]
+[[Psychedelics]], [[Exponential growth]], [[Meaning of life]], [[Tidal force]], [[Space law]], [[Multiverse]], [[Time dilation]], [[Extraterrestrial life]], [[Exoplanet]], [[Escape velocity]], [[Scaling laws]], [[Simulation hypothesis]], [[Surface tension]], [[Photosynthesis]], [[Space debris]]

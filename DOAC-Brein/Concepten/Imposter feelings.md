@@ -15,4 +15,4 @@ afleveringen: 2
 - Naarmate haar show groeide, vonden mannen het moeilijk met haar te daten omdat ze onzeker werden (en ze soms de volgende dag over hen praatte); ze wilde dat ze de Alex zouden zien die aan zichzelf werkte, én haar baan zouden respecteren. — [[0234 - Alex Cooper The World's No.1 Female Podcaster Finally Opens Up! (Call Her]] `59:04`
 
 ## Verwant
-[[Leadership]], [[Compartmentalization]], [[Complacency]], [[High performance low maintenance]], [[Accountability]], [[Management style]], [[Winner mindset]], [[Deliberate practice]], [[Emotional expression]], [[Fatherhood]], [[Mental toughness]], [[Delegation]], [[Fear of failure]], [[Team culture]], [[Excuses]]
+[[Compartmentalization]], [[Leadership]], [[Delegation]], [[Character]], [[Communication]], [[Perfectionism]], [[Fatherhood]], [[Resilience]], [[Mental toughness]], [[Team culture]], [[Accountability]], [[High performance low maintenance]], [[Winner mindset]], [[Fear of failure]], [[Management style]]

@@ -29,4 +29,4 @@ afleveringen: 1
 - **Kwartaaldag voor het stel**: Blokkeer een vrijdag per kwartaal in beide agenda's → Plan iets samen (wandeling, hike, bad, massage) → Praat over iets anders dan de kinderen → Seks hoeft niet het doel te zijn — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]] `1:31:00`
 
 ## Verwant
-[[Progesterone]], [[Sex therapy]], [[Vaginal microbiome]], [[Estrogen]], [[Hormonal contraception]], [[Pornography]], [[Orgasm gap]], [[Testosterone]], [[Sex recession]], [[Urinary tract infection]], [[Perimenopause]], [[Sexual pain]], [[Pelvic floor]], [[Vaginal estrogen]], [[Women's Health Initiative]]
+[[Hormonal contraception]], [[Progesterone]], [[Informed consent]], [[Communication]], [[Sex recession]], [[Pornography]], [[Vaginal estrogen]], [[Pelvic floor]], [[Estrogen]], [[Shared decision-making]], [[Testosterone]], [[Hormone therapy]], [[Genitourinary syndrome of menopause]], [[Sex therapy]], [[Menopause]]

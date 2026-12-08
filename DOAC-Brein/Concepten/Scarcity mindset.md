@@ -18,4 +18,4 @@ afleveringen: 2
 - Pesters delen een scarcity mindset: de wereld is zero-sum en vijandig. Het is een mythe dat gepeste mensen vaak pesters worden; velen worden juist 'bravehearts' die opkomen tegen pesters, en pesters slapen prima. — [[0277 - The Body Language Expert 4 Body Language Tricks That Will Make Them Love]] `1:16:50`
 
 ## Verwant
-[[Leadership]], [[Resilience]], [[Oversharing]], [[Identity]], [[Therapy]], [[Grief]], [[Personal responsibility]], [[Vulnerability]], [[People pleasing]], [[Passion]], [[Expectation]], [[External validation]], [[Creativity]], [[Career]], [[Social media]]
+[[Leadership]], [[Resilience]], [[Emotional regulation]], [[People pleasing]], [[Fertility]], [[Relationships]], [[Expectation]], [[Grief]], [[Comparison]], [[Exercise]], [[Loneliness]], [[Communication]], [[External validation]], [[Thought observation]], [[Creativity]]

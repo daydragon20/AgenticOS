@@ -15,4 +15,4 @@ afleveringen: 2
 - In een Stanford-studie van Lewis Terman (1.541 tienjarigen in 1921, 90 jaar gevolgd) stierven de 'maak je niet druk' mensen het vroegst aan ongelukken en vermijdbare ziekten; zorgvuldige mensen leefden het langst. — [[0236 - Doctor & Therapist To The Worlds Superstars Justin Bieber, Miley Cyrus &]] `27:05`
 
 ## Verwant
-[[Envy]], [[Meaning]], [[Purpose]], [[Negotiation]], [[Active listening]], [[Persona]], [[Career]], [[Authenticity]], [[Anxiety]], [[Humility]], [[Suffering]], [[Honesty]], [[Responsibility]], [[Alienation]], [[Free speech]]
+[[Purpose]], [[Alienation]], [[Free speech]], [[Self-awareness]], [[Authenticity]], [[Openness to experience]], [[Conflict resolution]], [[Career]], [[Suffering]], [[Habit]], [[Anxiety]], [[Humility]], [[Envy]], [[Persona]], [[Remote work]]

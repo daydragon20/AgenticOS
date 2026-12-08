@@ -1,14 +1,15 @@
 ---
 type: concept
-afleveringen: 2
+afleveringen: 3
 ---
 # Food addiction
 
-*Komt voor in 2 aflevering(en).*
+*Komt voor in 3 aflevering(en).*
 
 ## Hoe gasten het zien
 - Verslaving aan voedsel met eetbuien en strenge controle, vergelijkbaar met vodka na vodka, volgens Osman het laatste taboe. — [[0188 - Richard Osman The Untold Story Of A TV Legend's Addiction]]
 - Voortgezet gebruik ondanks kennis van schade en herhaalde pogingen om te stoppen; volgens hem het kenmerk van veel UPF-gebruik. — [[0292 - The Junk Food Doctor This Food Is Worse Than Smoking! & This Diet Prevent]]
+- Volgens de Yale Food Addiction Scale voldoet 14% van volwassenen en 12% van kinderen aan de criteria. — [[0341 - The Longevity Expert The Truth About Ozempic, The Magic Weight Loss Drug]]
 
 ## Advies
 - **Stel grenzen en regels bij eten als je voedselverslaving hebt.** — Anders dan alcohol kun je eten niet weglaten. — [[0188 - Richard Osman The Untold Story Of A TV Legend's Addiction]] `49:06`
@@ -32,9 +33,11 @@ afleveringen: 2
 - Verslavende dingen worden snel genuttigd (shots, crystal meth, tabak); langzaam vrijkomende middelen (methylfenidaat) niet. De zachtheid van UPF geeft een snelle voedingsinhit. — [[0292 - The Junk Food Doctor This Food Is Worse Than Smoking! & This Diet Prevent]] `1:11:07`
 - Ongeveer 40% van de mensen heeft een problematische relatie met UPF; voor hen is abstinentie vaak makkelijker dan matigen. Anderen kunnen het als traktatie op vrijdagavond houden. ⚠️ — [[0292 - The Junk Food Doctor This Food Is Worse Than Smoking! & This Diet Prevent]] `1:10:35`
 - Verslaving overwin je niet door te weerstaan maar door van aangetrokken naar walging te gaan; liefde en walging liggen volgens hem neurologisch dicht bij elkaar, zoals bij 'uitverliefd' of rokers die walgen. ⚠️ — [[0292 - The Junk Food Doctor This Food Is Worse Than Smoking! & This Diet Prevent]] `1:18:23`
+- Ibogaine zet onthoudingsverschijnselen bij verslaving in één dosis uit; Hyman speculeert dat noribogaine ook voedselverslaving zou kunnen aanpakken. Het grootste risico is verlenging van het QT-interval (hartritmestoornis), te mitigeren met magnesium en monitoring. ⚠️ — [[0341 - The Longevity Expert The Truth About Ozempic, The Magic Weight Loss Drug]] `01:07:07`
+- Volgens de Yale Food Addiction Scale voldoet 14% van de volwassenen en 12% van de kinderen wereldwijd aan de criteria voor voedselverslaving aan ultrabewerkt voedsel, suiker en geraffineerde koolhydraten. — [[0341 - The Longevity Expert The Truth About Ozempic, The Magic Weight Loss Drug]] `01:08:10`
 
 ## Protocollen
 - **Eet-mee-methode tegen UPF-verslaving**: Verbied het UPF niet; eet het gewoon terwijl je het boek leest. → Lees bij elke maaltijd de ingrediëntenlijst. → Merk op dat alle producten hetzelfde smaakprofiel hebben (zout, zoet, zuur). → Wacht tot de walging komt; dit is geen belofte, maar het gebeurde bij hem en bij veel lezers. → Eet daarna de rest van je leven nauwelijks meer UPF; sociaal eet je het nog beleefd mee. — [[0292 - The Junk Food Doctor This Food Is Worse Than Smoking! & This Diet Prevent]] `39:12`
 
 ## Verwant
-[[Parenting]], [[Microaggression]], [[Intentionality]], [[Monogamy]], [[Doubt]], [[Trade-offs]], [[Self-talk]], [[Meaning]], [[Dating]], [[Masking]], [[Purpose]], [[Risk]], [[Hard work]], [[Therapy]], [[Grief]]
+[[Purpose]], [[Grief]], [[Parenting]], [[Happiness]], [[Willpower]], [[Ultra-processed food]], [[Forgiveness]], [[Doubt]], [[Idea validation]], [[Relationships]], [[Innovation]], [[Sales]], [[Self-acceptance]], [[Risk]], [[Validation]]

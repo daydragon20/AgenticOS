@@ -27,4 +27,4 @@ afleveringen: 2
 - Evolutie geeft ons alleen waarnemingen die voor overleving nodig zijn (Dode Zee bevat microben die onze voorouders niet zagen); wetenschap heeft dat voorgoed veranderd. — [[0596 - Neil deGrasse Tyson Aliens, Simulation Theory and Black Holes]] `1:18:49`
 
 ## Verwant
-[[Cognitive bias]], [[Curiosity]], [[Meaning]], [[Science communication]], [[Progress]], [[Pop culture scaffold]], [[Cosmic perspective]], [[Racism]], [[Mortality]], [[Wisdom]], [[Passion]], [[Marriage]], [[Life extension]], [[Art]], [[Emotional intelligence]]
+[[Cognitive bias]], [[Curiosity]], [[Progress]], [[Emotion regulation]], [[Racism]], [[Polarization]], [[Wisdom]], [[Resilience]], [[Art]], [[Altruism]], [[Soundbite]], [[Stardust]], [[Mortality]], [[Science communication]], [[Effective communication]]

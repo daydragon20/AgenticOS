@@ -18,4 +18,4 @@ afleveringen: 1
 - Cortisol helpt vet rond de buik op te slaan; zolang cortisol hoog blijft schuift buikvet niet, ook niet met meer sport of minder eten. — [[0310 - The Top 7 Belly Fat Burning Hacks For 2024 That Are PROVEN To Work!]] `1:05:10`
 
 ## Verwant
-[[Cortisol]], [[Protein]], [[Grounding]], [[Happiness equation]], [[Fear]], [[Intermittent fasting]], [[Expectation]], [[Fiber]], [[Stem cells]], [[Omega-3]], [[Sleep]], [[Resistance training]], [[Sleep hygiene]], [[Circadian rhythm]], [[Ultra-processed food]]
+[[Cortisol]], [[Circadian rhythm]], [[Added sugar]], [[Expectation]], [[Ketones]], [[Leptin and ghrelin]], [[Sleep]], [[Fiber]], [[Blood flow to the brain]], [[Sleep hygiene]], [[Fear]], [[Protein]], [[Autophagy]], [[Inflammation]], [[Stem cells]]

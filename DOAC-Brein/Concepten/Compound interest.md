@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 12
+afleveringen: 13
 ---
 # Compound interest
 
-*Komt voor in 12 aflevering(en).*
+*Komt voor in 13 aflevering(en).*
 
 ## Hoe gasten het zien
 - Kleine dagelijkse acties stapelen zich op: resultaten komen eerst heel langzaam en dan plotseling, zoals bij een viraal YouTube-succes. — [[0093 - Productivity Expert How To Finally Stay Productive Ali Abdaal]]
@@ -54,6 +54,7 @@ afleveringen: 12
 - Ronald Read, een conciërge bij een benzinestation, liet in 2014 meer dan 8 miljoen dollar na door weinig te sparen, in aandelen te zetten en 70 jaar met rust te laten. Housel noemt hem geen rolmodel (hij leefde armoedig) maar bewijs dat endurance werkt. — [[0296 - The Savings Expert “Do Not Buy A House!”, How To Turn £100 Into £1.5m Wit]] `52:00`
 - Goed nieuws gebeurt langzaam (compounding, bijv. ± 2% per jaar betere hartziektemortaliteit sinds 70 jaar), slecht nieuws snel (9/11, Covid); daarom is nieuws negatief. Slechte gewoonten compounden ook: één sigaret niets, één per dag 30 jaar catastrofaal; 6 uur slaap per nacht jarenlang verlaagt de levensverwachting. — [[0296 - The Savings Expert “Do Not Buy A House!”, How To Turn £100 Into £1.5m Wit]] `1:46:04`
 - Mensen denken lineair (8+8+8+8) en niet exponentieel (8x8x8x8); daarom onderschatten we zowel wat compounding kan opbouwen als wat het kan kosten. Compounding vergt bijna een leap of faith. — [[0296 - The Savings Expert “Do Not Buy A House!”, How To Turn £100 Into £1.5m Wit]] `1:48:08`
+- Er is geen magische oplossing: verandering is het resultaat van veel kleine dingen, zoals samengestelde rente of vellen papier die samen gewicht krijgen. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]] `56:20`
 - Focus en committeer: succes in minder dan 4 jaar is geluk, 4-10 jaar is normaal, na 10 jaar zonder succes ben je waarschijnlijk niet geschikt. Wie 12 maanden voor loopt kan een blijvend voordeel opbouwen dat compoundt. — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]] `1:03:02`
 - Kapitaal dat compound groeit wordt niet belast zolang je niet verkoopt, terwijl loon elke keer wordt belast; wie geen kapitaal opbouwt haalt dus nooit de achterstand in. Daarom zou arbeid nooit hoger belast moeten worden dan rendement op kapitaal. — [[0611 - David Friedberg US Decline and Why Socialism Is Coming Next]] `18:09`
 - De S&P 500 levert gemiddeld 10-11% per jaar zonder onroerendgoedbelasting, verzekering of onderhoud; voor veel mensen was dat de afgelopen 30 jaar beter dan het eigen huis. ⚠️ — [[0611 - David Friedberg US Decline and Why Socialism Is Coming Next]] `27:23`
@@ -63,4 +64,4 @@ afleveringen: 12
 - **Basisalgoritme voor financiële zekerheid**: Focus: kies iets waar je goed in bent met >90% werkgelegenheid en waarvoor mensen betalen → Investeer ongeveer 10.000 uur en zet door → Leef onder je stand zoals een stoïcijn → Beleg minstens twee derde in goedkope indexfondsen en diversifieer → Handel niet en laat tijd werken — [[0286 - The Relationships Professor “This Is An Emergency!” The Number Of Men Hav]] `36:30`
 
 ## Verwant
-[[Artificial intelligence]], [[Index fund]], [[Intrinsic motivation]], [[Social comparison]], [[Content marketing]], [[Autonomy]], [[Self-awareness]], [[Networking]], [[Resilience]], [[Ownership]], [[Wealth]], [[Diversification]], [[Accountability]], [[Consistency]], [[Hedonic adaptation]]
+[[Artificial intelligence]], [[Resilience]], [[Index fund]], [[Intrinsic motivation]], [[Social comparison]], [[Content marketing]], [[Accountability]], [[Self-awareness]], [[Networking]], [[Autonomy]], [[Ownership]], [[Exercise]], [[Motivation]], [[Parenting]], [[Diversification]]

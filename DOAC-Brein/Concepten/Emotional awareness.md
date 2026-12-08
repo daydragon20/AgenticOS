@@ -16,4 +16,4 @@ afleveringen: 1
 - Hij hield zijn gedachten, emoties en gebeurtenissen 'voor zich uit', alsof het iemand anders overkwam, in plaats van erin vergroeid te zijn; zo ben je de conducteur van de achtbaan in plaats van een passagier. — [[0057 - E56 She Cheated On Me and Thats Not All - with Dr. Aria]] `12:30`
 
 ## Verwant
-[[Monogamy]], [[Ego]], [[Mindfulness]], [[Grief]], [[Enmeshment]], [[Marriage]], [[Desire]], [[Forgiveness]], [[Cognitive defusion]], [[Intimacy]], [[Prefrontal cortex]], [[Authenticity]], [[First principles thinking]], [[Social script]], [[Attachment to outcomes]]
+[[Emotional regulation]], [[Forgiveness]], [[Social script]], [[Mindfulness]], [[Ego]], [[Attachment to outcomes]], [[Grief]], [[Acceptance]], [[Cognitive defusion]], [[Authenticity]], [[Infidelity]], [[Resilience]], [[Love]], [[Intimacy]], [[Enmeshment]]

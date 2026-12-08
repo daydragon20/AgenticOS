@@ -14,4 +14,4 @@ afleveringen: 2
 - James wil kinderen: hij zou de enige biologische verwant zijn die hij kent, en zijn vader zei spijt te hebben dat hij te weinig tijd met hem doorbracht. — [[0120 - James Smith How To Create The Life You’ve Always Wanted]] `1:12:42`
 
 ## Verwant
-[[Personal branding]], [[Expectation]], [[Personal responsibility]], [[Calorie deficit]], [[Income satiety]], [[Consistency]], [[Confidence]], [[Pleasure]], [[Polarization]], [[Fatherhood]], [[Validation]], [[Compound growth]], [[Anxiety]], [[Mental prison]], [[Personal training]]
+[[Brazilian jiu-jitsu]], [[Expectation]], [[Personal training]], [[Validation]], [[Income satiety]], [[Sunk cost fallacy]], [[Consistency]], [[Polarization]], [[Personal branding]], [[Fatherhood]], [[Anxiety]], [[Imposter syndrome]], [[Attachment style]], [[Weight loss]], [[Confidence]]

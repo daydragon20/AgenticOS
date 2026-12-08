@@ -23,4 +23,4 @@ afleveringen: 3
 - Joe Rogan werkt volgens Gladwell omdat hij zich volledig in de positie van zijn luisteraars plaatst en het gesprek voert dat zij zouden willen voeren. — [[0162 - Malcolm Gladwell Working From Home Is Destroying Us!]] `12:31`
 
 ## Verwant
-[[Purpose]], [[Decision making]], [[Social media]], [[Authenticity]], [[Happiness]], [[Focus]], [[Money]], [[Burnout]], [[Relationships]], [[Communication]], [[Alcohol]], [[Career]], [[Anger]], [[Performance]], [[Mindset]]
+[[Purpose]], [[Relationships]], [[Communication]], [[Authenticity]], [[Decision making]], [[Happiness]], [[Burnout]], [[Money]], [[Social media]], [[Focus]], [[Alcohol]], [[Anger]], [[Career]], [[Emotional regulation]], [[Culture]]

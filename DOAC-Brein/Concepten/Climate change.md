@@ -15,4 +15,4 @@ afleveringen: 2
 - Koffieteelt wordt bedreigd door klimaatverandering: koffie heeft koelere temperaturen nodig, de teelt gaat al op 1500-2000 m, en hoger is er minder ruimte. Hoogwaardige koffie wordt schaarser en duurder, gewone koffie niet meteen. — [[0300 - The Coffee Expert The Surprising Link Between Coffee, Mental Health, Depr]] `51:28`
 
 ## Verwant
-[[Control problem]], [[Job displacement]], [[Emergent properties]], [[Creativity]], [[Cybersecurity]], [[Ethics]], [[Artificial intelligence]], [[Abundance mindset]], [[Social media]], [[Singularity]], [[Universal basic income]], [[Prisoner's dilemma]], [[Regulation]], [[Hope]], [[Sentience]]
+[[Artificial intelligence]], [[Loneliness]], [[Alignment]], [[Prisoner's dilemma]], [[Detachment]], [[Parenting]], [[Hope]], [[Creativity]], [[Abundance mindset]], [[Singularity]], [[Emergent properties]], [[Emergency]], [[Cybersecurity]], [[Control problem]], [[Ethics]]

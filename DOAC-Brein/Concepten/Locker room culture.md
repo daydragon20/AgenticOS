@@ -19,4 +19,4 @@ afleveringen: 1
 - Standaarden die worden toegelaten te vervagen leiden tot een glijdende schaal; spelers gaven op toen ze achterstonden ('we waren met drie achter') en dat was het teken dat ze in grote problemen zaten. — [[0196 - Peter Crouch Opens Up About His Dark Times & Crying Himself To Sleep]] `1:10:03`
 
 ## Verwant
-[[Purpose]], [[Accountability]], [[Pressure]], [[Management style]], [[Sleep]], [[Leadership]], [[Confidence]], [[Retirement]], [[Bullying]], [[Social media]], [[Authenticity]], [[Anxiety]], [[Self-deprecating humor]], [[Support network]], [[Family]]
+[[Men's mental health]], [[Purpose]], [[Belief]], [[Defense mechanism]], [[Sleep]], [[Authenticity]], [[Mentality]], [[Leadership]], [[Retirement]], [[Anxiety]], [[Resilience]], [[Self-deprecating humor]], [[Support network]], [[Work-life balance]], [[Confidence]]

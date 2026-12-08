@@ -21,4 +21,4 @@ afleveringen: 2
 - Drie oorzaken: biologie (de prefrontale cortex van mannen rijpt later, een 18-jarige vrouw lijkt executief op een 20-jarige man), een onderwijssysteem dat jongens benadeelt, en economisch beleid dat rijkdom naar ouderen verschuift. ⚠️ — [[0286 - The Relationships Professor “This Is An Emergency!” The Number Of Men Hav]] `04:36`
 
 ## Verwant
-[[Purpose]], [[Social media]], [[Mental health]], [[Exercise]], [[Advice]], [[Online anonymity]], [[Confidence]], [[Narrative control]], [[Intrinsic motivation]], [[Risk management]], [[Social comparison]], [[Fame]], [[Nature therapy]], [[Growth]], [[Endurance]]
+[[Mental health]], [[Purpose]], [[Social media]], [[Exercise]], [[Jealousy]], [[Communication]], [[Hedonic adaptation]], [[Preventive therapy]], [[Authenticity]], [[Self-fulfilling prophecy]], [[Independence]], [[Building blocks]], [[Altruism]], [[Confidence]], [[Skill]]

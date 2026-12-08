@@ -19,4 +19,4 @@ afleveringen: 2
 - Na het uitproberen van meerdere diëten werd volledig plantaardig eten, al 16 jaar, wat voor hem werkte: het gaf vitaliteit en zin om te bewegen. Hij zegt uitdrukkelijk niet dat iedereen dat moet doen. — [[0254 - How To TRANSFORM Your Life At Any Moment The Alcoholic Lawyer That Became]] `1:04:19`
 
 ## Verwant
-[[Boundaries]], [[Burnout]], [[Intuition]], [[Team building]], [[Identity]], [[Grief]], [[Vulnerability]], [[Miscarriage]], [[Humor]], [[Gratitude]], [[Creativity]], [[Pandemic]], [[Anxiety]], [[Authenticity]], [[Fame]]
+[[Intuition]], [[Boundaries]], [[Burnout]], [[Men's mental health]], [[Fame]], [[Grief]], [[Loneliness]], [[Endometriosis]], [[Chronic illness]], [[Authenticity]], [[Miscarriage]], [[Creativity]], [[Anxiety]], [[Vulnerability]], [[Social support]]

@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 2
+afleveringen: 3
 ---
 # Toxins
 
-*Komt voor in 2 aflevering(en).*
+*Komt voor in 3 aflevering(en).*
 
 ## Hoe gasten het zien
 - Chemicaliën in plastic, parfum, huidproducten en voedsel die hormonen, microbioom en metabolisme verstoren. — [[0256 - The Miracle Doctor EVERYONE should start Fasting right now! (NEW SCIENCE)]]
@@ -23,6 +23,7 @@ afleveringen: 2
 - Het lymfesysteem draagt toxines af; dagelijkse stoelgang is nodig, en een bolle (pof) oksel in plaats van een holle zou stilstaande lymfe en toxines in de borst betekenen. Deodorant zou het systeem verstoppen. ⚠️ — [[0256 - The Miracle Doctor EVERYONE should start Fasting right now! (NEW SCIENCE)]] `1:42:00`
 - Toxines (alcohol, marihuana, schimmel, zware metalen, infecties) zijn een bekende oorzaak van een 'bobbelig' scanpatroon. Amen had zelf hoge kwikwaarden en een toxisch ogend brein terwijl hij nooit dronk of drugs gebruikte. — [[0294 - The ADHD Doctor “I’ve Scanned 250,000 Brains” You (Steven Bartlett) Have]] `07:30`
 - Dagelijkse producten (deodorant, scheerschuim, shampoo) kunnen toxisch zijn. Amen gebruikt de app Think Dirty om producten van 0 tot 10 te scoren (0 is goed, 10 is slecht). Zijn Barbasol kreeg een 9, de vervanger 'Kiss My Face' een 2. Hij noemt een epidemie van laag testosteron bij mannen door toxines. ⚠️ — [[0294 - The ADHD Doctor “I’ve Scanned 250,000 Brains” You (Steven Bartlett) Have]] `29:25`
+- Je kunt het lichaam laten filteren of de omgeving filteren: kraanwater kan fluoride, chloor, microplastics en medicijnresten bevatten, dus filter je water vooraf (het onzichtbare hek). ⚠️ — [[0344 - World No. 1 Biohacking Expert I Tested 100,000 People's DNA. This Diet Wi]] `52:30`
 
 ## Verwant
-[[Cortisol]], [[Vitamin D]], [[Dopamine]], [[Progesterone]], [[Menstrual cycle]], [[Calorie set point]], [[Intermittent fasting]], [[Hormonal hierarchy]], [[Estrogen]], [[Lymphatic system]], [[Ketone]], [[Resistance training]], [[Metabolic health]], [[Endocrine disruptors]], [[Magnesium]]
+[[Cortisol]], [[Circadian rhythm]], [[Testosterone]], [[Insulin resistance]], [[Vitamin D]], [[Dopamine]], [[Obesity]], [[Loneliness]], [[Sleep]], [[Inflammation]], [[ADHD]], [[Omega-3]], [[Calorie set point]], [[mTOR]], [[Continuous glucose monitor]]

@@ -19,4 +19,4 @@ afleveringen: 2
 - Steven bouwde zijn bedrijf van nul naar 700 mensen zonder verkoopteam door te vertellen in plaats van te pitchen en te openen met een onafgemaakt verhaal over zijn moeder dat het publiek op het puntje van de stoel hield. — [[0130 - The Real Trick To Long Term Motivation Daniel Pink]] `43:44`
 
 ## Verwant
-[[Creativity]], [[Leadership]], [[Intrinsic motivation]], [[Sales]], [[Communication]], [[Competition]], [[Hustle culture]], [[Hypothesis testing]], [[Identity]], [[Risk tolerance]], [[Market research]], [[Business model]], [[Hiring]], [[Decision making]], [[Career]]
+[[Intrinsic motivation]], [[Sales]], [[Communication]], [[Creativity]], [[Leadership]], [[Customer retention]], [[Competition]], [[Self-delusion]], [[Retail]], [[Public speaking]], [[Product focus]], [[Delegation]], [[Philanthropy]], [[Market research]], [[Investing]]

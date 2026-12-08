@@ -18,4 +18,4 @@ afleveringen: 1
 - Google en Amazon zijn cashflow-negatief geworden en de drie giganten hebben meer dan $700 miljard aan nieuwe vaste activa toegevoegd in vier jaar: van cashmachines naar cashovens. ⚠️ — [[0610 - The Man Who Calls BS On AI AI Is The World’s Greatest SCAM, And They All]] `01:51:45`
 
 ## Verwant
-[[Job displacement]], [[Critical thinking]], [[Generative AI]], [[Autonomous vehicle]], [[Dot-com bubble]], [[Rot-com bubble]], [[Agentic AI]], [[GPU]], [[Open source]], [[AI bubble]], [[Circular financing]], [[Venture capital]], [[Large language model]], [[Annualized run rate]], [[Data center]]
+[[Autonomous vehicle]], [[Circular financing]], [[Relationships]], [[Large language model]], [[Dot-com bubble]], [[Token]], [[Data center]], [[Agentic AI]], [[GPU]], [[Annualized run rate]], [[Subsidized pricing]], [[Venture capital]], [[Hallucination]], [[Rot-com bubble]], [[AI bubble]]

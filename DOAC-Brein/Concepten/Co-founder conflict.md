@@ -18,4 +18,4 @@ afleveringen: 1
 - Boden bood aan op te stappen uit Starling omdat ze dacht dat het bedrijf anders niet zou slagen. Ze noemt dat een zeer domme beslissing: het was haar idee en haar bedrijf, en het overleven van het bedrijf en haar rol erin zijn allebei belangrijk. — [[0107 - Starling Bank Building a $1.5 Billion Business Against The Odds Anne Bode]] `36:28`
 
 ## Verwant
-[[Imposter syndrome]], [[Responsibility]], [[Mentorship]], [[Venture capital]], [[Resilience]], [[Purpose]], [[Ethics]], [[Perspective]], [[Gender bias]], [[Entrepreneurship]], [[Work-life balance]], [[Hiring]], [[Fintech]], [[Gratitude]], [[Valuation]]
+[[Valuation]], [[Fundraising]], [[Gender bias]], [[Responsibility]], [[Purpose]], [[Leadership]], [[Fintech]], [[Entrepreneurship]], [[Resilience]], [[Gratitude]], [[Hiring]], [[Mentorship]], [[Imposter syndrome]], [[Ethics]], [[Work-life balance]]

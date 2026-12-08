@@ -16,4 +16,4 @@ afleveringen: 1
 - Een executive coach in therapeutische stijl vond hij waardevoller dan de tactische ex-CEO-coach die hij eerst wilde. — [[0161 - Coinbase Founder The Crazy Journey Of Building A $100 Billion Company Bri]] `34:56`
 
 ## Verwant
-[[Scaling]], [[Disagreeableness]], [[Risk tolerance]], [[Vulnerability]], [[Cryptocurrency]], [[Layoff]], [[Inflation]], [[Hiring]], [[Leadership]], [[Fear-based motivation]], [[Resource allocation]], [[Intrinsic motivation]], [[Failure tolerance]], [[Network]], [[Innovation]]
+[[Fame]], [[Delegation]], [[Relationships]], [[Innovation]], [[Intrinsic motivation]], [[Founder-led company]], [[Media literacy]], [[Validation]], [[Communication]], [[Motivation]], [[Fundraising]], [[Parenting]], [[Authenticity]], [[Scaling]], [[Disagreeableness]]

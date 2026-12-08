@@ -18,4 +18,4 @@ afleveringen: 1
 - Steven: PE with Joe is een 'valse top' zoals bij bergbeklimmers; Joe heeft nu meer macht en verantwoordelijkheid dan ooit om mensen te helpen en moet die niet verspillen. — [[0061 - Joe Wicks on Addiction, Childhood Trauma, Depression And World Domination]] `1:18:28`
 
 ## Verwant
-[[Seasons of life]], [[Rest]], [[Ego]], [[Autonomy]], [[Meaning]], [[Purpose]], [[Mindfulness]], [[Therapy]], [[Marriage]], [[Brand building]], [[Forgiveness]], [[Mental health]], [[Hedonic adaptation]], [[Intrinsic motivation]], [[Self-esteem]]
+[[Emotional regulation]], [[Forgiveness]], [[Psychedelics]], [[Mental health]], [[Mindfulness]], [[Purpose]], [[Delegation]], [[Relationships]], [[Ego]], [[Intrinsic motivation]], [[Exercise]], [[Brand building]], [[Seasons of life]], [[Social comparison]], [[Communication]]

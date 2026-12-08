@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 10
+afleveringen: 13
 ---
 # Habit formation
 
-*Komt voor in 10 aflevering(en).*
+*Komt voor in 13 aflevering(en).*
 
 ## Hoe gasten het zien
 - Een gewoonte opbouwen via ritualisering, zichtbaarheid (de fles op het nachtkastje), tijdstip kiezen en terugkoppeling. — [[0055 - Overcoming Depression, Burnout, Anxiety and Insomnia with Dan Murray-Sert]]
@@ -13,6 +13,8 @@ afleveringen: 10
 - Gewoontes ontstaan door zelfbeeld, beloning en pijn, en door commitment. — [[0215 - The Mindset Doctor The Secret Man Behind The World's Top Performers Steve]]
 - Maak de eerste stap zo klein dat je er niet nee tegen kunt zeggen en bouw stap voor stap op; mis nooit twee dagen op rij. — [[0237 - Chris Williamson The Shocking New Research On Why Men And Women Are No Lo]]
 - Gewoonten gevormd op jonge leeftijd houden vaker je hele leven stand. — [[0262 - Harvard Professor 10,000 Steps A Day Is A LIE! Revealing The 7 BIG LIES A]]
+- Kleine beloften aan jezelf nakomen bouwt zelfwaardering en grotere gewoonten. — [[0321 - Paul Brunson The 7030 Body Shape Is Scientifically The Most Sexy, The ONE]]
+- Klein beginnen en de beloning van beweging ervaren houdt je erbij. — [[0323 - The Brain Professor Popular Treat Now Considered Deadlier Than Smoking!,]]
 - Consistentie hangt af van praktische hulpmiddelen: supplementen zichtbaar neerzetten, in koffie of yoghurt, of als gummy. — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]]
 
 ## Advies
@@ -39,6 +41,12 @@ afleveringen: 10
 - **Neem de trap in plaats van de lift of roltrap.** — Alles is beter dan niets en het wordt uiteindelijk zelfbelonend. — [[0262 - Harvard Professor 10,000 Steps A Day Is A LIE! Revealing The 7 BIG LIES A]] `1:17:50`
 - **Maak beweging sociaal.** — De sociale kant maakt beweging belonend en houdt je aan je afspraak. — [[0262 - Harvard Professor 10,000 Steps A Day Is A LIE! Revealing The 7 BIG LIES A]] `1:21:31`
 - **Wees mild voor jezelf en anderen over beweging.** — Schaamte maakt mensen minder bereid; het is een instinct, geen luiheid. — [[0262 - Harvard Professor 10,000 Steps A Day Is A LIE! Revealing The 7 BIG LIES A]] `1:15:47`
+- **Houd kleine beloften aan jezelf.** — Elke gehouden of gebroken belofte schrijft aan je zelfbeeld; consistentie bouwt gewoonten. — [[0321 - Paul Brunson The 7030 Body Shape Is Scientifically The Most Sexy, The ONE]] `57:28`
+- **Begin met wandelen als je nu weinig beweegt.** — De grootste winst zit bij de eerste kleine stappen; 4-5 duizend stappen geeft al een groot hart- en hersenvoordeel. — [[0323 - The Brain Professor Popular Treat Now Considered Deadlier Than Smoking!,]] `26:27`
+- **Kies de activiteit die je leuk vindt en volhoudt.** — De activiteit die je blijft doen is de beste; tennis is prima als je het levenslang doet. — [[0323 - The Brain Professor Popular Treat Now Considered Deadlier Than Smoking!,]] `55:16`
+- **Volg je zittijd een paar weken.** — Besef van hoeveel je zit motiveert tot verandering. — [[0323 - The Brain Professor Popular Treat Now Considered Deadlier Than Smoking!,]] `01:01:29`
+- **Doe op drukke dagen toch een klein beetje stevige beweging.** — Geen alles-of-niets: elke kleine hoeveelheid geeft voordeel en bouwt de basis voor meer. — [[0323 - The Brain Professor Popular Treat Now Considered Deadlier Than Smoking!,]] `01:05:04`
+- **Beweeg 's ochtends als dat bij je past.** — De gast voelt zich de hele dag beter en gebruikt dat gevoel als motivatie; het is persoonlijk, geen onderzoeksbewijs. — [[0323 - The Brain Professor Popular Treat Now Considered Deadlier Than Smoking!,]] `25:25`
 - **Maak creatine onderdeel van je routine door het zichtbaar en op je route te leggen.** — Consistentie is de grootste drempel; het effect is niet direct voelbaar. — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `1:03:24`
 
 ## Inzichten
@@ -71,6 +79,11 @@ afleveringen: 10
 - De sociale kant maakt beweging belonend (samen lopen, een afspraak met een loopmaatje, dansen) en geeft verantwoordelijkheid; dat is waarschijnlijk de effectiefste aanpak. — [[0262 - Harvard Professor 10,000 Steps A Day Is A LIE! Revealing The 7 BIG LIES A]] `1:21:31`
 - Opwaartse en neerwaartse spiralen: goed gedrag geeft energie en maakt volgende goede keuzes makkelijker; een kleine bewuste keuze kan de spiraal keren. — [[0313 - The Fitness Scientist Even A Little Alcohol Is Hurting Your Health!, Late]] `1:38:28`
 - Henry was snel maar technisch beperkt; zijn linkervoet was zwak. Hij bouwde zijn niveau op door herhaling: 'herhaling creëert gewoonte'. — [[0314 - Thierry Henry (EXCLUSIVE) I Cried Every Single Day, Dealing With Depressi]] `43:11`
+- Zelfwaardering bouw je door acties: kleine beloften aan jezelf nakomen (op tijd opstaan), zelfcompassie, kleine meesterschap en omgang met mensen met hoge zelfwaardering. Elke gebroken belofte is een regel in je levensverhaal. — [[0321 - Paul Brunson The 7030 Body Shape Is Scientifically The Most Sexy, The ONE]] `55:21`
+- De grootste volksgezondheidswinst zit bij wie van bijna niets naar een beetje beweging gaat (van 0 naar 2-4 duizend stappen). Daarna nemen de opbrengsten af. Vier tot vijfduizend stappen per dag geeft al een groot cardiovasculair en hersenvoordeel. — [[0323 - The Brain Professor Popular Treat Now Considered Deadlier Than Smoking!,]] `26:57`
+- De beloningen van beweging komen niet meteen. Wie onfit begint, schiet vaak door in intensiteit en mist het goede gevoel; houd het lang genoeg vol om wat fitheid op te bouwen. — [[0323 - The Brain Professor Popular Treat Now Considered Deadlier Than Smoking!,]] `57:20`
+- De gevaarlijkste misvatting is hoeveel beweging nodig is voor voordeel: het stelt een onhaalbare lat (12.000 stappen) en wordt een drempel. Kleine hoeveelheden geven al grote winst. — [[0323 - The Brain Professor Popular Treat Now Considered Deadlier Than Smoking!,]] `01:03:01`
+- Voor creatief werk stelt Grant bij elk project een doelcijfer: een boek een 9, een Instagrampost een 6,5. De investering volgt de impact die het werk kan hebben; duurzaam werk (boek, TED-talk) levert meer op dan een snelle hit. — [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]] `30:05`
 - Creatine voel je niet meteen zoals cafeïne: spiereffecten merk je na een tot twee weken training, 3-5 g duurt ongeveer een maand; bij cognitie merk je het pas bij stress of slaaptekort. — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `1:04:25`
 
 ## Protocollen
@@ -80,6 +93,8 @@ afleveringen: 10
 - **Gewoonte via zelfbeeld**: Zeg wie je bent (bijv. tidy person) → Ervaar afwijking als niet normaal → Laat je chimp je aanzetten → Meet voortgang op papier — [[0215 - The Mindset Doctor The Secret Man Behind The World's Top Performers Steve]] `1:40:05`
 - **Williamsons ochtendfundament**: Telefoon buiten de slaapkamer; gebruik een gewone wekker → Elke dag rond 7:00-7:30 opstaan op tijd → Direct een wandeling maken, zonlicht voor schermlicht → Pas daarna telefoon → Meditatie/ademwerk en lezen of content absorberen — [[0237 - Chris Williamson The Shocking New Research On Why Men And Women Are No Lo]] `36:09`
 - **Vertrouwen opbouwen met beloftes aan jezelf**: Kies een belofte die zo klein is dat je niet nee kunt zeggen (bijvoorbeeld niet op snooze drukken) → Houd deze een maand vol → Mis je een dag, doe de volgende dag perfect en mis nooit twee dagen op rij → Bouw geleidelijk uit naar een volgende belofte — [[0237 - Chris Williamson The Shocking New Research On Why Men And Women Are No Lo]] `29:23`
+- **Zelfwaardering opbouwen**: Oefen zelfcompassie: journalen, mediteren of bewegen → Zet haalbare doelen en haal ze → Leer iets kleins tot meesterschap (bijvoorbeeld piano) → Omring je met mensen met hoge zelfwaardering → Houd dagelijks kleine beloften aan jezelf — [[0321 - Paul Brunson The 7030 Body Shape Is Scientifically The Most Sexy, The ONE]] `55:52`
+- **Stap voor stap van nul naar meer beweging**: Begin met ongeveer 1000 stappen en ga naar 2-4 duizend per dag. → Loop bijvoorbeeld naar de lunch in plaats van te bestellen. → Bouw rustig op naar 4-5 duizend stappen; vermijd te snel te intens beginnen. → Hou het vol tot de fitheid de beloning (goed gevoel) laat komen. — [[0323 - The Brain Professor Popular Treat Now Considered Deadlier Than Smoking!,]] `26:27`
 
 ## Verwant
-[[Depression]], [[Sleep]], [[Intrinsic motivation]], [[Social media]], [[Regret]], [[Empathy]], [[Self-awareness]], [[Leadership]], [[Parenting]], [[Motivation]], [[Gratitude]], [[Entrepreneurship]], [[Imposter syndrome]], [[Relationships]], [[Discipline]]
+[[Depression]], [[Sleep]], [[Regret]], [[Intrinsic motivation]], [[Authenticity]], [[Social media]], [[Self-awareness]], [[Empathy]], [[Communication]], [[Parenting]], [[Leadership]], [[Psychological safety]], [[Motivation]], [[Sedentary behavior]], [[Alzheimer's disease]]

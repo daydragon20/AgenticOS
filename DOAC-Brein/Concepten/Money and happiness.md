@@ -22,4 +22,4 @@ afleveringen: 3
 - Hij zegt publiekelijk dat hij zijn kinderen niets geeft vanaf 18 jaar, ook al is zijn vrouw het daar niet volledig mee eens. Geërfd vermogen maakt veel mensen ongelukkig door druk en verwachtingen; zelfvertrouwen en geloof in eigen invloed zijn de sleutel tot geluk. — [[0098 - Klarna Founder From $0 to $46 Billion Sebastian Siemiatkowski]] `1:14:22`
 
 ## Verwant
-[[Entrepreneurship]], [[Work-life balance]], [[Forgiveness]], [[Intrinsic motivation]], [[Delegation]], [[Parenting]], [[Communication]], [[Competition]], [[Seasons of life]], [[Rest]], [[Ego]], [[Autonomy]], [[Meaning]], [[Purpose]], [[Mindfulness]]
+[[Work-life balance]], [[Entrepreneurship]], [[Forgiveness]], [[Delegation]], [[Intrinsic motivation]], [[Communication]], [[Parenting]], [[Competition]], [[Emotional regulation]], [[Psychedelics]], [[Mental health]], [[Mindfulness]], [[Purpose]], [[Relationships]], [[Ego]]

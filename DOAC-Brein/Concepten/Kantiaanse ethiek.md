@@ -17,4 +17,4 @@ afleveringen: 1
 - Lange termijn wint het van snelle winst: sleazy verkoopbrieven leveren een groot bedrag bij de lancering op maar vernietigen je merk, terwijl goede waarde klanten voor altijd bindt. — [[0111 - The Subtle Art Of Not Giving A Fck Mark Manson]] `46:39`
 
 ## Verwant
-[[Generosity]], [[Hedonic adaptation]], [[Victimhood]], [[Self-esteem]], [[Hustle culture]], [[Existential crisis]], [[Status]], [[Identity]], [[Community]], [[Vulnerability]], [[Personal responsibility]], [[Anxiety]], [[Expectations]], [[Waarom-vraag]], [[Boundaries]]
+[[Hedonic adaptation]], [[Geluk]], [[Boundaries]], [[Hustle culture]], [[Vulnerability]], [[Victimhood]], [[Status]], [[Honesty]], [[Identity]], [[Anxiety]], [[Existential crisis]], [[Generosity]], [[Expectations]], [[Community]], [[Personal responsibility]]

@@ -27,4 +27,4 @@ afleveringen: 2
 - **Bakken-eerst voedselkennis**: Weeg en meet alles twee weken (of scan met een app). → Noteer wat verrassend is (vet, koolhydraten, eiwit). → Schakel terug naar schatten met één tot drie regels. → Controleer je gewicht dagelijks of wekelijks. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `1:48:29`
 
 ## Verwant
-[[Fiber]], [[Sleep]], [[Mitochondria]], [[Inflammation]], [[Calorie counting]], [[Exercise]], [[Protein]], [[Insulin]], [[Soleus muscle]], [[Carbohydrate]], [[Mental health]], [[Lang leven & veroudering]], [[PCOS]], [[Cravings]], [[Insulin resistance]]
+[[Exercise]], [[Sleep]], [[Fiber]], [[Inflammation]], [[Calorie counting]], [[Mitochondria]], [[Mental health]], [[Fertility]], [[Carbohydrate]], [[PCOS]], [[Breakfast]], [[Glucose spike]], [[Acetic acid]], [[Alzheimer's disease]], [[Protein]]

@@ -13,4 +13,4 @@ afleveringen: 1
 - Het deathbed-perspectief verandert wat je belangrijk vindt, maar je moet handelen naar wat nu juist voelt; je kunt niet plannen op toekomstige gevoelens. — [[0059 - Eddie Hearn on Selling Matchroom For 5 Billion]] `20:45`
 
 ## Verwant
-[[Passion]], [[Repetition]], [[Mental health]], [[Chaos as stability]], [[Social media]], [[Anxiety]], [[Self-acceptance]], [[Competitiveness]], [[Fear of failure]], [[Short-term focus]], [[Relentlessness]], [[Family business]], [[Work-life balance]], [[Success]], [[Legacy]]
+[[Mental health]], [[Boxing business]], [[Short-term focus]], [[Self-acceptance]], [[Celebrity]], [[Relentlessness]], [[Self-awareness]], [[Parenting]], [[Repetition]], [[Anxiety]], [[Competitiveness]], [[Work-life balance]], [[Fear of failure]], [[Chaos as stability]], [[Family business]]

@@ -10,4 +10,4 @@ afleveringen: 1
 - Twaalfstappenprogramma's gaf hem veel steun, al past volledige abstinentie niet bij hem. — [[0257 - Queer Eye Star Opens Up About Hitting Rock Bottom Jonathan Van Ness]]
 
 ## Verwant
-[[Sex addiction]], [[Intersex]], [[Mindfulness]], [[Therapy]], [[PACT therapy]], [[Grief]], [[Vulnerability]], [[Boundaries]], [[Sexual abuse]], [[Politics]], [[Secure attachment]], [[Rock bottom]], [[Creativity]], [[Internal Family Systems]], [[Shame]]
+[[Mindfulness]], [[Internal Family Systems]], [[Secure attachment]], [[Relationships]], [[Grief]], [[Boundaries]], [[Rock bottom]], [[Pets]], [[Authenticity]], [[Sexual abuse]], [[Creativity]], [[Sex addiction]], [[Trauma]], [[PACT therapy]], [[Resilience]]

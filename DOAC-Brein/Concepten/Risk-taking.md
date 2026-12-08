@@ -16,4 +16,4 @@ afleveringen: 1
 - Wie nooit gefaald heeft, neemt zijn uitdagingen te voorzichtig; falen is een teken dat je hard genoeg probeert. — [[0081 - Ben Fogle - Overcoming My Lifelong Battle With Self-doubt]] `1:04:38`
 
 ## Verwant
-[[Education system]], [[Advice]], [[Purpose]], [[Online anonymity]], [[Confidence]], [[Narrative control]], [[Intrinsic motivation]], [[Risk management]], [[Social comparison]], [[Fame]], [[Nature therapy]], [[Growth]], [[Endurance]], [[Extrinsic motivation]], [[Reality TV]]
+[[Mental health]], [[Jealousy]], [[Purpose]], [[Education system]], [[Communication]], [[Hedonic adaptation]], [[Preventive therapy]], [[Authenticity]], [[Self-fulfilling prophecy]], [[Independence]], [[Building blocks]], [[Altruism]], [[Confidence]], [[Skill]], [[Narrative control]]

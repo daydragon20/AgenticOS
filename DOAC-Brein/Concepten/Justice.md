@@ -15,4 +15,4 @@ afleveringen: 1
 - Een rechtvaardige vrede betekent dat de schuldigen gestraft worden of dat er minstens een pad is naar bestraffing; mensen die alles verloren hebben hebben een proces of morele troost nodig. — [[0626 - President Zelenskyy Leading Ukraine Through War and the Cost of Peace]] `01:24:12`
 
 ## Verwant
-[[Identity]], [[Grief]], [[Air defense]], [[Information warfare]], [[Deterrence]], [[Forgiveness]], [[Mobilization]], [[Ceasefire]], [[Sanctions]], [[Crisis management]], [[Energy ceasefire]], [[Disinformation]], [[Family]], [[Security guarantees]], [[Nuclear deterrence]]
+[[Forgiveness]], [[Information warfare]], [[Ceasefire]], [[Grief]], [[Energy ceasefire]], [[Air defense]], [[Leadership under pressure]], [[Nuclear deterrence]], [[Disinformation]], [[Resilience]], [[Crisis management]], [[Family]], [[Security guarantees]], [[Mobilization]], [[Empire]]

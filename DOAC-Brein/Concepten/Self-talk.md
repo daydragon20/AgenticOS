@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 8
+afleveringen: 9
 ---
 # Self-talk
 
-*Komt voor in 8 aflevering(en).*
+*Komt voor in 9 aflevering(en).*
 
 ## Hoe gasten het zien
 - Hardop uitspreken laat de mens luisteren naar de chimp, waardoor je rationaliseert; basis van veel therapieën. — [[0096 - How To Take Full Control Of Your Mind Prof. Steve Peters, The Chimp Parad]]
@@ -13,6 +13,7 @@ afleveringen: 8
 - Ze verving de innerlijke stem van een non die haar dom noemde door een eigen stem die zegt dat ze geweldig is; dat kostte jaren. — [[0204 - Barbara Corcoran Turning $1,000 to $1 Billion!]]
 - De innerlijke dialoog, vooral op het moment dat plannen mislukken. Wie die leert horen, opschrijven en toetsen op waarheid, kan hem bijstellen. — [[0222 - Behaviour Change Scientist How I Lost 120lbs With Kindness Shahroo Izadi]]
 - De innerlijke criticus die ons voortdurend vertelt dat we falen en dat bepaalt wat we over onszelf denken en doen. — [[0304 - Mel Robbins Saying These 2 Words Will Fix Your Anxiety! The New Trick For]]
+- De negatieve innerlijke stem wordt door herhaling sterker en vertelt niet de waarheid. — [[0335 - The Childhood Trauma Doctor Your Childhood Trauma Changes The Shape Of Yo]]
 
 ## Advies
 - **Praat hardop tegen jezelf als iets blijft malen.** — Als het drie uur later nog speelt, kan het schaden als je het niet adresseert; Bartlett merkte dat dit hielp (Rio bespreekt het met zijn vrouw). — [[0076 - Rio Ferdinand Reveals The Training Ground & Dressing Room Secrets That Ma]] `1:04:51`
@@ -27,6 +28,8 @@ afleveringen: 8
 - **Schrijf op wat je tegen jezelf zegt als je van je pad valt en vraag je af of je dat tegen een ander zou zeggen.** — Veel zinnen blijken niet je eigen taal te zijn en vaak niet waar; dat maakt bijstellen overtuigend. — [[0222 - Behaviour Change Scientist How I Lost 120lbs With Kindness Shahroo Izadi]] `46:34`
 - **Schrijf een brief aan jezelf voor een spannend moment en speel de tape vooruit.** — Dat maakt de angst voorspelbaar en minder persoonlijk; je bent er niet alleen mee maar met jezelf. — [[0222 - Behaviour Change Scientist How I Lost 120lbs With Kindness Shahroo Izadi]] `50:11`
 - **Probeer een evenwichtige combinatie van affirmaties en andere hulpmiddelen en houd het licht.** — Affirmaties helpen sommigen; mensen hebben toestemming nodig om te kiezen wat bij hen past. — [[0222 - Behaviour Change Scientist How I Lost 120lbs With Kindness Shahroo Izadi]] `19:11`
+- **Herken negatieve zelfpraat en spreek haar tegen.** — Elke herhaling versterkt de gedachte alsof ze waar is; tegenspraak laat haar verzwakken. — [[0335 - The Childhood Trauma Doctor Your Childhood Trauma Changes The Shape Of Yo]] `1:36:13`
+- **Reageer op een trigger met nieuwsgierigheid en een schouderophaal, niet met zelfverwijt.** — Zelfverwijt versterkt het trauma; een trigger betekent niet dat het werk faalde. — [[0335 - The Childhood Trauma Doctor Your Childhood Trauma Changes The Shape Of Yo]] `1:38:46`
 
 ## Inzichten
 - Hardop praten laat de chimp zijn gedachten uiten terwijl de mens luistert; je rationaliseert door te luisteren, en dit is de basis van veel therapieën. In zakelijke teams zeggen mensen na het uitspreken vaak dat ze het er niet mee eens zijn. — [[0096 - How To Take Full Control Of Your Mind Prof. Steve Peters, The Chimp Parad]] `46:37`
@@ -55,6 +58,8 @@ afleveringen: 8
 - Neem aan dat je plannen niet volgens plan lopen en dat je niet elke trigger kunt voorzien. Zie een uitdaging als kans om vrijwillig je vermogen aan te tonen; het enige wat je dan hebt is het advies dat je een ander zou geven en het gesprek met jezelf. — [[0222 - Behaviour Change Scientist How I Lost 120lbs With Kindness Shahroo Izadi]] `31:32`
 - Het eerste actiepunt voor verandering is luisteren naar hoe je tegen jezelf praat. Een kleine gewoonte proberen te veranderen is een effectieve manier om dat volume omhoog te draaien. Daarna vraag je je af wat je aannames over jezelf zijn, of je dat tegen een ander zou zeggen, waar het vandaan komt en of het waar is. — [[0222 - Behaviour Change Scientist How I Lost 120lbs With Kindness Shahroo Izadi]] `46:34`
 - Angst kalmeerde bij haar doordat ze zorgen waarvan ze vreesde dat ze zouden uitkomen opschreef en later zag dat ze niet uitkwamen. Hierdoor werd angst voorspelbaarder en minder persoonlijk, en voelde ze zich niet meer alleen maar met zichzelf bezig. — [[0222 - Behaviour Change Scientist How I Lost 120lbs With Kindness Shahroo Izadi]] `48:39`
+- We zijn wezens van neuronale gewoonte: gedachten die vaak herhaald worden worden sterker en verdwijnen alleen door verval in de tijd. Als we een negatieve leugen steeds herhalen, behandelt het brein haar als waar. — [[0335 - The Childhood Trauma Doctor Your Childhood Trauma Changes The Shape Of Yo]] `1:35:11`
+- Een trigger op een slechte dag betekent niet dat het werk mislukte. Kijk met verwondering hoe sterk de inprenting is en haal er de schouders over op: het komt in je hoofd maar vertelt niet de waarheid. — [[0335 - The Childhood Trauma Doctor Your Childhood Trauma Changes The Shape Of Yo]] `1:38:46`
 
 ## Protocollen
 - **Chimp laten praten en feiten tegenover zetten**: Stop de strijd met je emotie. → Vraag je chimp: wat probeer je me te vertellen, waar ben je bang voor? → Spreek het hardop uit zonder te oordelen en luister. → Toets: is dit feit of indruk? → Vervang valse gedachten door feiten die voor jou resoneren (niet door lege geruststelling). — [[0096 - How To Take Full Control Of Your Mind Prof. Steve Peters, The Chimp Parad]] `49:42`
@@ -65,6 +70,7 @@ afleveringen: 8
 - **Schaamte laten uitbranden (Osmans therapeut Bruce)**: Merk dat je je schaamt, paniekerig of angstig voelt → Laat het zijn wat het is en oordeel niet; het heeft je jaren beschermd → Voer een gesprek met jezelf: herken de schadelijke stem en de stem die je wil redden → Geef de beschermende stem iedere keer wat meer zendtijd en argumenten → Praat met mensen die je vertrouwt en schijn het licht erop — [[0188 - Richard Osman The Untold Story Of A TV Legend's Addiction]] `45:59`
 - **Vriendentest voor zelfpraat**: Schrijf de naam van iemand van wie je houdt midden op een pagina → Schrijf op wat je tegen die persoon zou zeggen als hij van zijn pad was geraakt en je hem erdoorheen moest helpen → Streep zijn naam door en schrijf je eigen naam → Neem dat advies over en gebruik het bij je eigen terugval — [[0222 - Behaviour Change Scientist How I Lost 120lbs With Kindness Shahroo Izadi]] `21:45`
 - **Luisteren naar zelfpraat**: Probeer een kleine gewoonte te veranderen om het volume van je zelfpraat omhoog te zetten → Vraag nieuwsgierig en meelevend wat je tegen jezelf zegt en wat je aannames zijn over wat je verdient → Schrijf het op en vraag of je dat tegen een ander zou zeggen → Zoek waar het vandaan komt en of het waar is → Stel bij met echt bewijs — [[0222 - Behaviour Change Scientist How I Lost 120lbs With Kindness Shahroo Izadi]] `46:34`
+- **Een verborgen trauma openleggen en verwerken**: Herken dat er symptomen zijn (stemming, slaap, gedrag, verslaving) en vraag waarom. → Bouw het levensnarratief op: vorige generaties, ouders, broers en zussen, vroege ervaringen. → Spreek het trauma uit tegenover een veilig persoon of therapeut en voel schaamte en schuld zonder ze als waarheid te nemen. → Geef de gebeurtenis een nieuwe betekenis zodat schaamte naar de juiste plek gaat. → Herzie oude lessen en spreek negatieve zelfpraat tegen; herhaal tot de gedachte afneemt. → Verwacht triggers en reageer met nieuwsgierigheid, niet met zelfverwijt. — [[0335 - The Childhood Trauma Doctor Your Childhood Trauma Changes The Shape Of Yo]] `1:22:11`
 
 ## Verwant
-[[Addiction]], [[Identity]], [[Career]], [[Social media]], [[Motivation]], [[Habit]], [[Parenting]], [[Anxiety]], [[Boundaries]], [[Grief]], [[Relationships]], [[Curiosity]], [[Resilience]], [[Therapy]], [[Happiness]]
+[[Addiction]], [[Motivation]], [[Parenting]], [[Career]], [[Habit]], [[Curiosity]], [[Identity]], [[Social media]], [[Anxiety]], [[Boundaries]], [[Relationships]], [[Grief]], [[Resilience]], [[Therapy]], [[Happiness]]

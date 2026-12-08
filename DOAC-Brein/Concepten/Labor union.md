@@ -16,4 +16,4 @@ afleveringen: 1
 - De daling van de middenklasse loopt parallel met de daling van georganiseerde arbeid; vakbonden herbouwen is volgens hem geen overheidsoplossing maar versterkt werknemers bij onderhandelingen. — [[0629 - James Talarico America's Corrupt System Is Designed To Keep You Poor!]] `23:11`
 
 ## Verwant
-[[Job displacement]], [[Loving your neighbor]], [[Term limits]], [[Gerrymandering]], [[Health care monopoly]], [[Systemic reform]], [[Faith]], [[Artificial intelligence regulation]], [[Tax policy]], [[Trickle-down economics]], [[Checks and balances]], [[Wealth inequality]], [[Crony capitalism]], [[Wealth tax]], [[Burnout]]
+[[Checks and balances]], [[Campaign finance reform]], [[Term limits]], [[Wealth inequality]], [[Systemic reform]], [[Gerrymandering]], [[AI dividend]], [[Artificial intelligence regulation]], [[Child tax credit]], [[Carried interest loophole]], [[Crony capitalism]], [[Powell Memo]], [[Wealth tax]], [[Job displacement]], [[Trickle-down economics]]

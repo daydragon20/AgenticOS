@@ -18,4 +18,4 @@ afleveringen: 3
 - Bij een prijsstijging van grondstof (katoen) hoeft een bedrijf niet alles te veranderen; presenteer de verandering zo dat klanten niet weglopen en minimaliseer verandering. — [[0260 - The Psychology Master The Colour That Makes You Attractive, How Your Name]] `1:25:19`
 
 ## Verwant
-[[Ego]], [[Empathy]], [[Product-market fit]], [[Creativity]], [[Leadership]], [[Entrepreneurship]], [[Relationships]], [[Loneliness]], [[Curiosity]], [[Sprints]], [[Purpose]], [[Someday shelf]], [[Mentorship]], [[Sales]], [[Validation]]
+[[Ego]], [[Product-market fit]], [[Empathy]], [[Relationships]], [[Loneliness]], [[Creativity]], [[Leadership]], [[Entrepreneurship]], [[Curiosity]], [[Comfort zone]], [[Sprints]], [[Purpose]], [[Delegation]], [[Self-belief]], [[Sales]]

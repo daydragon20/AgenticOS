@@ -18,4 +18,4 @@ afleveringen: 1
 - Een interview als gedeeld onderzoek en win-win is aanstekelijk. Nederigheid (misschien heeft de ander het uitgevogeld en ik niet) en niet proberen iemand te pakken maakt dat mensen zich openen; intimiteiten afdwingen werkt nooit, ruimte maken wel. — [[0198 - Louis Theroux The Thing That Makes Me Great At Work, Makes Me Bad At Life]] `1:17:29`
 
 ## Verwant
-[[Fulfilment]], [[Relationship]], [[People pleasing]], [[Mental health]], [[Mentorship]], [[Psychedelics]], [[Intimacy]], [[Anxiety]], [[Authenticity]], [[Entrepreneurship]], [[Humility]], [[Anhedonia]], [[Workaholism]], [[Validation seeking]], [[Imposter syndrome]]
+[[People pleasing]], [[Mental health]], [[Psychedelics]], [[Risk aversion]], [[Self-awareness]], [[Authenticity]], [[Parenting]], [[Anxiety]], [[Imposter syndrome]], [[Humility]], [[Mentorship]], [[Work-life balance]], [[Fulfilment]], [[Intimacy]], [[Workaholism]]

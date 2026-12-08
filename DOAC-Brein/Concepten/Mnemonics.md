@@ -16,4 +16,4 @@ afleveringen: 1
 - **PIE-methode voor onthouden**: Place: kies een vaste plek of context waar je de informatie opbergt → Imagine: maak er een levendig beeld van → Entwine: verbind beeld en plek aan elkaar — [[0259 - The Brain Coach To The World's Top Leaders & Billionaires! 10 Steps To Ne]] `48:43`
 
 ## Verwant
-[[Speed reading]], [[Mindset]], [[Purpose]], [[Reticular activating system]], [[Reading]], [[Mindfulness]], [[Longevity]], [[Air pollution]], [[Deliberate practice]], [[Sleep]], [[Omega-3]], [[Creativity]], [[Zeigarnik effect]], [[Dominant question]], [[Flow state]]
+[[Gut-brain axis]], [[Neuroplasticity]], [[Circadian rhythm]], [[Memory]], [[Explanation effect]], [[Mindfulness]], [[Purpose]], [[Reticular activating system]], [[Exercise]], [[Procrastination]], [[Six thinking hats]], [[Motivation]], [[Sleep]], [[Alzheimer's disease]], [[Sugar]]

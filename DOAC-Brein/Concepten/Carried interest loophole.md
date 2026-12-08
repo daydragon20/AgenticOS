@@ -16,4 +16,4 @@ afleveringen: 1
 - Veel rijkdom zit in aandelen, niet in cash, en wordt belastingvrij beleend; daarom pleit hij voor belastingmazen dichten (privéjet en jacht als zakelijke kosten, carried interest, kapitaalwinst) en onderzoeken van een vermogensbelasting. — [[0629 - James Talarico America's Corrupt System Is Designed To Keep You Poor!]] `32:00`
 
 ## Verwant
-[[Job displacement]], [[Loving your neighbor]], [[Term limits]], [[Gerrymandering]], [[Health care monopoly]], [[Systemic reform]], [[Faith]], [[Artificial intelligence regulation]], [[Tax policy]], [[Trickle-down economics]], [[Labor union]], [[Checks and balances]], [[Wealth inequality]], [[Crony capitalism]], [[Wealth tax]]
+[[Checks and balances]], [[Campaign finance reform]], [[Term limits]], [[Wealth inequality]], [[Systemic reform]], [[Gerrymandering]], [[AI dividend]], [[Labor union]], [[Artificial intelligence regulation]], [[Child tax credit]], [[Crony capitalism]], [[Powell Memo]], [[Wealth tax]], [[Job displacement]], [[Trickle-down economics]]

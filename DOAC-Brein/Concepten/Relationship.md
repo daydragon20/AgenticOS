@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 27
+afleveringen: 29
 ---
 # Relationship
 
-*Komt voor in 27 aflevering(en).*
+*Komt voor in 29 aflevering(en).*
 
 ## Hoe gasten het zien
 - Een eerste relatie bracht Jack comfort en rust in situaties die hij eerder ongemakkelijk vond. — [[0072 - Jack Maynard The Untold Story How Being Thrown Out The Jungle Changed My]]
@@ -45,6 +45,7 @@ afleveringen: 27
 - **Kies drie dingen die je anders gaat doen in je relatie en houd je eraan.** — Een relatie is iets waar je creatief zelf verantwoordelijk voor bent, zoals een bedrijf. — [[0305 - Esther Perel (Love & Sex Expert) Why Men Love Porn More Than Their Partne]] `40:45`
 - **Vraag jezelf voor je iets zegt of doet wat het doet met de relatie.** — Verlicht eigenbelang: de relatie is een derde partij die jou dient. — [[0305 - Esther Perel (Love & Sex Expert) Why Men Love Porn More Than Their Partne]] `1:52:55`
 - **Schrijf je partner een brief vol waardering.** — Het vult de tank, doorbreekt verkalking en maakt weer fris wat vanzelfsprekend werd. — [[0305 - Esther Perel (Love & Sex Expert) Why Men Love Porn More Than Their Partne]] `1:54:30`
+- **Beschouw onvruchtbaarheid als teamprobleem met je partner.** — Beide partners dragen bij; het delen verbetert de relatie. — [[0356 - The Pregnancy Doctor Pregnancy Halves Every Year After 32! If You Want 2+]] `17:39`
 
 ## Inzichten
 - Dat succesvolle vrouwen mannen kunnen intimideren ziet Grace als een nuttige filter: ze wil geen partner die haar werk een bedreiging vindt. Het echte probleem in een relatie zal tijd zijn; een partner met dezelfde werkwaarden betekent dat jullie elkaar nog minder zien. — [[0070 - Grace Beverley How To Build A Multi-Million Pound Empire At 24]] `52:01`
@@ -116,6 +117,8 @@ afleveringen: 27
 - Seks en intimiteit zijn een parallel proces, niet alleen een metafoor van elkaar: relatieverbetering lost seks niet altijd op, terwijl verandering in de seksualiteit een relatie wel kan transformeren. — [[0305 - Esther Perel (Love & Sex Expert) Why Men Love Porn More Than Their Partne]] `52:52`
 - Verbinding zonder conflict ontstaat als je actief risico, kwetsbaarheid en verantwoordelijkheid neemt. Vraag je af wat je kunt doen om het beter te maken en doe het uit 'verlichte eigenbelang': de relatie is de derde, en ze dient jou. — [[0305 - Esther Perel (Love & Sex Expert) Why Men Love Porn More Than Their Partne]] `1:52:25`
 - Een brief schrijven aan je partner over wat je waardeert en mist werkt als 'tanken': het doorbreekt verkalking en maakt van vanzelfsprekendheid weer aandacht. — [[0305 - Esther Perel (Love & Sex Expert) Why Men Love Porn More Than Their Partne]] `1:54:30`
+- Als een partner constant zegt geen tijd te hebben, hoe druk ook, moet je evalueren of ze het echt willen; men maakt tijd voor wat men belangrijk vindt. — [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]] `1:24:55`
+- Schuld en schaamte bij onvruchtbaarheid zijn zwaar; behandel het als een teamprobleem van beide partners, ongeacht wie de diagnose heeft. — [[0356 - The Pregnancy Doctor Pregnancy Halves Every Year After 32! If You Want 2+]] `17:07`
 - Zijn echtgenote Leila steunde hem, geloofde in hem, is een pure operator die talent aantrok en hield; de partner verhoogt of verlaagt de kans dat je je doelen haalt. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `1:40:04`
 - Als je partner je ambitie niet steunt: bepaal wat je wilt en welke ruil je accepteert; Arthur Brooks' voorbeeld: Ferrari naar een restaurant alleen versus Camry naar Denny's met vijf vrienden. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `1:45:46`
 
@@ -125,4 +128,4 @@ afleveringen: 27
 - **Liefdesbrief als tanken**: Schrijf 's avonds een brief aan je partner over het gesprek van die dag. → Noem wat je herinnert van het begin en wat je mist. → Zeg wat je waardeert en dat je het vanzelfsprekend bent gaan vinden. → Deel het. — [[0305 - Esther Perel (Love & Sex Expert) Why Men Love Porn More Than Their Partne]] `1:54:30`
 
 ## Verwant
-[[Mental health]], [[Trauma]], [[Anxiety]], [[Burnout]], [[Social media]], [[Imposter syndrome]], [[Self-awareness]], [[Parenting]], [[Work-life balance]], [[Resilience]], [[Authenticity]], [[Entrepreneurship]], [[Depression]], [[Communication]], [[Meditation]]
+[[Trauma]], [[Anxiety]], [[Mental health]], [[Burnout]], [[Social media]], [[Parenting]], [[Imposter syndrome]], [[Resilience]], [[Self-awareness]], [[Work-life balance]], [[Exercise]], [[Depression]], [[Authenticity]], [[Loneliness]], [[Perfectionism]]

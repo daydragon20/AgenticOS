@@ -22,4 +22,4 @@ afleveringen: 2
 - Tijdens de crisis hield adrenaline de eenzaamheid weg; na de IPO kwam de leegte en een diepe somberheid, wat hem deed beseffen dat hij zijn tijd bewust kan inrichten en vrienden moet opzoeken. — [[0288 - Airbnb CEO “IT WAS SO DARK WE NEARLY DIED!”. I Was Lonely, Deeply Sad & W]] `1:22:44`
 
 ## Verwant
-[[Purpose]], [[Loneliness]], [[Regret]], [[Post-traumatic amnesia]], [[Masking]], [[Mortality]], [[Mindfulness]], [[Career]], [[Technology and brain]], [[Authenticity]], [[Procrastination]], [[Validation seeking]], [[Imposter syndrome]], [[Luck]], [[Survivor guilt]]
+[[Purpose]], [[Loneliness]], [[Regret]], [[Compensation]], [[Mindfulness]], [[Procrastination]], [[Traumatic brain injury]], [[Avoidance]], [[Mind-body connection]], [[Authenticity]], [[Parenting]], [[Career]], [[Technology and brain]], [[Imposter syndrome]], [[Survivor guilt]]

@@ -22,4 +22,4 @@ afleveringen: 2
 - **EMDR-sessie**: Bouw vertrouwen en geschiedenis op → Maak een tijdlijn per 5 jaar: de mooiste en de ergste gebeurtenissen → Schrijf de top-10 trauma's op → Begin met het ergste → Laat de ogen links-rechts bewegen terwijl je het oproept en laat het brein sturen — [[0236 - Doctor & Therapist To The Worlds Superstars Justin Bieber, Miley Cyrus &]] `53:47`
 
 ## Verwant
-[[Cortisol]], [[Prefrontal cortex]], [[Brain health]], [[Vitamin D]], [[Dopamine]], [[Adenosine]], [[Progesterone]], [[Intermittent fasting]], [[ACE score]], [[Forgiveness]], [[Neuroplasticity]], [[Mild traumatic brain injury]], [[Conscientiousness]], [[BRIGHT MINDS]], [[Brain envy]]
+[[Cortisol]], [[Brain health]], [[Vitamin D]], [[Dopamine]], [[Prefrontal cortex]], [[Cerebellum]], [[Forgiveness]], [[ANTs]], [[Neuroplasticity]], [[Four circles]], [[ACE score]], [[Conscientiousness]], [[Progesterone]], [[Adenosine]], [[Brain envy]]

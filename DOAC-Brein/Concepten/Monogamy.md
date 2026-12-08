@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 9
+afleveringen: 11
 ---
 # Monogamy
 
-*Komt voor in 9 aflevering(en).*
+*Komt voor in 11 aflevering(en).*
 
 ## Hoe gasten het zien
 - Steven betwijfelt of mensen van nature monogaam zijn, maar wil zelf geen partner die met anderen slaapt. — [[0056 - Why We're Getting More Depressed, Anxious and Lonely]]
@@ -15,11 +15,14 @@ afleveringen: 9
 - Of je er geschikt voor bent, is jouw verantwoordelijkheid; maak er geen natuurwet van. — [[0188 - Richard Osman The Untold Story Of A TV Legend's Addiction]]
 - Volgens Keltner is serieel monogamie de standaard en is het eeuwige enkele-partnermodel slecht gedocumenteerd gelukkig. — [[0219 - The Happy Life Scientist How To FINALLY Beat Stress, Worry & Uncertainty!]]
 - Voor de seksdrive is het niet natuurlijk; het is een afweging tussen liefde en geborgenheid enerzijds en seksuele variatie anderzijds. — [[0247 - The No.1 Sex Expert How To Have Great Sex EVERY Time! (And Fix Bad Sex) -]]
+- Volgens Gurney een sociale constructie waar mensen zonder nadenken in rollen; werkt alleen met inspanning. — [[0326 - The Orgasm Expert Women Don’t Like Penetrative Sex As Much As Men! This I]]
+- Eén partner per persoon; haalt high-status mannen uit de datingpool en brengt stabiliteit en gelijkheid. — [[0361 - Casual Sex Is Almost Always Dangerous For Women! This Is What Casual Sex]]
 - Mensen zijn volgens de gast 'monogaam met voordelen'; monogamie is het meest voorkomend en goed voor kinderen. — [[0609 - Testosterone Expert The Truth About DAD BOD & Why Women Find Fathers More]]
 
 ## Advies
 - **Neem verantwoordelijkheid voor je keuze over monogamie.** — Het is geen menselijke natuur maar een keuze op een bepaald moment. — [[0188 - Richard Osman The Untold Story Of A TV Legend's Addiction]] `1:27:52`
 - **Zoek een nieuwe partner als je partner niet wil werken aan seks en je ook niet elders seks mag zoeken.** — Monogamie belooft seks met één persoon; als die wordt ingetrokken, blijf je met niets zitten. — [[0247 - The No.1 Sex Expert How To Have Great Sex EVERY Time! (And Fix Bad Sex) -]] `01:06:15`
+- **Test het water voor een open relatie met een gesprek of jullie bewust voor monogamie kozen.** — Zo vermijd je dat de ander het als bedreiging ervaart. — [[0326 - The Orgasm Expert Women Don’t Like Penetrative Sex As Much As Men! This I]] `1:30:46`
 
 ## Inzichten
 - Hij betwijfelt of mensen van nature monogaam zijn. Veel mensen zouden volgens hem anoniem toegeven dat ze met iemand anders zouden slapen als het geen gevolgen had, maar bijna niemand wil dat zijn partner dat doet; hij zelf wil het niet. ⚠️ — [[0056 - Why We're Getting More Depressed, Anxious and Lonely]] `46:21`
@@ -46,8 +49,13 @@ afleveringen: 9
 - Het afnemen van lust in een lange relatie heeft een evolutionair doel: stellen kalmeren zodat ze kinderen opvoeden en andere dingen doen. ⚠️ — [[0247 - The No.1 Sex Expert How To Have Great Sex EVERY Time! (And Fix Bad Sex) -]] `01:31:41`
 - Monogamie is niet natuurlijk voor de seksdrive; het is een ruil waarbij je liefde en gezelschap kiest boven de hete seks van het begin. — [[0247 - The No.1 Sex Expert How To Have Great Sex EVERY Time! (And Fix Bad Sex) -]] `01:32:43`
 - Polyamorie lost het dilemma in theorie op, maar bezit en jaloezie maken het in de praktijk lastig; wie vooral seks zoekt kan beter niet settelen. — [[0247 - The No.1 Sex Expert How To Have Great Sex EVERY Time! (And Fix Bad Sex) -]] `01:33:44`
+- Mensen zijn niet ontworpen voor monogamie: hersenen vervelen zich en willen novelty. Wie monogaam kiest moet beseffen dat spontaan verlangen en currency zullen dalen en dat je moet werken aan novelty, aan andere versies van jezelf en aan 'het buffet in plaats van het vaste menu'. Gurney is zelf monogaam. ⚠️ — [[0326 - The Orgasm Expert Women Don’t Like Penetrative Sex As Much As Men! This I]] `1:27:05`
+- Open relaties werken ook alleen met werk: ze vragen om grenzen, communicatie en omgang met voortdurende verandering. Het idee dat liefde voor je partner eindig is en naar een ander verdwijnt, geldt alleen voor romantische liefde, niet voor kinderen of vrienden. ⚠️ — [[0326 - The Orgasm Expert Women Don’t Like Penetrative Sex As Much As Men! This I]] `1:30:14`
+- Evolutionair is seks voor een vrouw het meest ingrijpende wat ze kan doen (zwangerschap, bevalling, ± 15 jaar zorg), terwijl mannen in theorie duizenden keren per jaar kunnen voortplanten zonder betrokkenheid. Daarom zijn vrouwen kieskeuriger en willen ze signalen van commitment. — [[0361 - Casual Sex Is Almost Always Dangerous For Women! This Is What Casual Sex]] `18:52`
+- Zonder verwachting dat mensen wachten en zonder monogamie kunnen aantrekkelijke high-status mannen met meerdere vrouwen tegelijk zijn zonder te committeren; vrouwen hopen op commitment dat niet komt en minder aantrekkelijke mannen houden niets over. Dating-appdata laat dit patroon zien. — [[0361 - Casual Sex Is Almost Always Dangerous For Women! This Is What Casual Sex]] `56:28`
+- Monogamie werkt als 'seksueel socialisme': high-status mannen kunnen niet meerdere vrouwen verzamelen. Polygame systemen zijn instabieler: veel gefrustreerde, seksloze mannen met weinig te verliezen, meer huiselijk geweld en meer conflict. — [[0361 - Casual Sex Is Almost Always Dangerous For Women! This Is What Casual Sex]] `58:33`
 - Mensen verbergen ovulatie; dat stimuleert paarbinding, vermindert rivaliteit tussen vrouwen en maakt iedereen een beetje belanghebbend bij kinderen omdat vaderschap onzeker is. — [[0609 - Testosterone Expert The Truth About DAD BOD & Why Women Find Fathers More]] `1:01:25`
 - Mensen zijn 'monogaam met voordelen': het grootteverschil tussen mannen en vrouwen ligt tussen dat van gorilla's en prairiewoelmuizen, en monogamie is cultureel het vaakst voorkomend omdat het goed is voor kinderen. — [[0609 - Testosterone Expert The Truth About DAD BOD & Why Women Find Fathers More]] `1:21:37`
 
 ## Verwant
-[[Anxiety]], [[Loneliness]], [[Grief]], [[Resilience]], [[Parenting]], [[Dating]], [[Purpose]], [[Marriage]], [[Social connection]], [[Motivation]], [[Evolutionary mismatch]], [[Nature]], [[Forgiveness]], [[Authenticity]], [[Infidelity]]
+[[Parenting]], [[Loneliness]], [[Anxiety]], [[Marriage]], [[Grief]], [[Resilience]], [[Dating]], [[Communication]], [[Oxytocin]], [[Purpose]], [[Social connection]], [[Motivation]], [[Evolutionary mismatch]], [[Nature]], [[Forgiveness]]

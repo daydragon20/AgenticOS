@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 24
+afleveringen: 25
 ---
 # Mentorship
 
-*Komt voor in 24 aflevering(en).*
+*Komt voor in 25 aflevering(en).*
 
 ## Hoe gasten het zien
 - Een mentor vragen werkt als je hun belangen begrijpt en bijna niets vraagt en iets teruggeeft. — [[0103 - 6 BEST Pieces Of Business Advice That Made Me Millions]]
@@ -28,6 +28,7 @@ afleveringen: 24
 - Obama's advies dat Chesky vrienden nodig had, niet een relatie. — [[0288 - Airbnb CEO “IT WAS SO DARK WE NEARLY DIED!”. I Was Lonely, Deeply Sad & W]]
 - Oudere artiesten (Chuck D, Big Daddy Kane) gaven hem kennis; hij geeft dat nu door aan jonge artiesten. — [[0302 - Busta Rhymes His Death Stopped My Career! Busta Rhymes Finally Opens Up A]]
 - Humberto Gatica, Paul Anka en Ryan Reynolds gaven hem cruciale adviezen op kantelmomenten. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]]
+- Mensen als Peter Waterman en advocaat Tony Russell namen hem onder hun hoede nadat hij liet zien dat hij werk wilde verzetten. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]]
 - Prince leerde hem dat onafhankelijkheid het waardevolste bezit van een artiest is. — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]]
 
 ## Advies
@@ -57,6 +58,8 @@ afleveringen: 24
 - **Bij een dal: blijf trouw aan je merk en raak niet in paniek.** — Alles gaat in pieken en dalen. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]] `39:30`
 - **Huur de beste experts in wanneer je een nieuw bedrijf start waar je niets van weet, maar blijf betrokken en weiger te lanceren wat je niet geweldig vindt.** — Kwaliteit en passie bepalen het product. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]] `1:00:41`
 - **Als je een machtig iemand moet overtuigen: toon wat je al hebt, vraag één kans en beloof dat je daarna nooit meer vraagt.** — Het is een kleine, afgebakende vraag die confrontatieschuwe mensen kunnen inwilligen. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]] `32:12`
+- **Win een mentor door te laten zien dat je bereid bent het werk te doen.** — Wie slimmer is, neemt je onder zijn hoede als je werk wilt verzetten. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `46:34`
+- **Zoek iemand die slimmer is dan jij en laat zien dat je werkt.** — Slim zijn is de juiste mentor vinden. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `1:47:43`
 
 ## Inzichten
 - Leer van mensen die verder zijn en neem kansen aan zonder je onzeker te voelen over een ondergeschikte rol; wie te onzeker is om te leren of te steunen blijft kleiner. — [[0080 - Professor Green - How To Overcome Life’s Hardest Challenges & Find A Purp]] `58:33`
@@ -109,6 +112,9 @@ afleveringen: 24
 - Na jaren vechten is er angst om het te verliezen, maar alles gaat in pieken en dalen. In dalen moet je trouw blijven aan jezelf en niet in paniek raken (advies van Paul Anka). — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]] `39:00`
 - Voor zijn whiskymerk werkte hij drie jaar met een gerenommeerde whiskyexpert en weigerde iets te lanceren dat hij niet geweldig vond. Als je het niet weet, huur de beste mensen in. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]] `1:00:10`
 - Ryan Reynolds adviseerde hem: je hoeft het niet te weten, laat de makers het weten, wees jezelf en heb plezier. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]] `1:05:22`
+- Zijn advocaat zei dat de ineenstorting het beste was wat hem kon overkomen en dat hij beter mede-eigenaar van een label kon worden; BMG nam hem aan met een jaar de tijd om aan verkoopcijfers te voldoen. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `42:24`
+- Peter Waterman was het belangrijkste moment van zijn carriere; hij kwam bijna elke dag langs in zijn studio, zette thee en keek hoe hij werkte, anderhalf jaar lang. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `46:34`
+- Slim zijn is iemand vinden die slimmer is dan jij en bereid is je onder zijn hoede te nemen; laat zien dat je bereid bent het werk te doen. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `1:47:43`
 - Prince leerde hem dat artiesten uiteindelijk onafhankelijk willen zijn: wie begint als zijn eigen enige geloofde, verkoopt stukken van zijn onafhankelijkheid zodra anderen investeren. — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]] `1:14:22`
 
 ## Protocollen
@@ -116,6 +122,7 @@ afleveringen: 24
 - **Mentoren per levensgebied**: Kies de verticalen waarin je wilt groeien (opvoeding, huwelijk, leiderschap, filantropie, vaardigheden) → Noteer wie je daarin bewondert en bel drie of vier mensen per gebied → Neem niet alles over maar leid af wat voor jou past → Herzie na een paar jaar wie nog bij dit levensstadium past en wissel — [[0245 - Shopify President How To Become A Millionaire For The Price Of A Starbuck]] `1:02:06`
 - **Het perfecte bericht aan iemand van wie je iets wilt**: Vraag zo weinig mogelijk → Bied vooraf iets van waarde, ook als het symbolisch is → Erken hun drukte en tijdsgebrek → Doe onderzoek (interesses, hond, club) en toon dat → Bied aan een dag mee te kijken of een klein klusje te doen — [[0258 - The Money Expert From $0 to Millions In 2 Years Without Any Hard Work! Co]] `1:02:32`
 - **Eén kans vragen bij een machtig persoon**: Zorg dat je al iets concreets hebt (vier of vijf songs/demo's) → Vraag een persoonlijk gesprek op een rustige plek → Vraag niets meer dan één kans om bij de besluitvormer te pitchen → Beloof dat je nooit meer vraagt als het nee is → Bied aan nuttig werk voor hem te doen — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]] `31:41`
+- **Het opbouwen van een mentorrelatie**: Zoek wie het beste is in je vak. → Neem contact op en kom regelmatig langs. → Doe nuttig werk (thee zetten, kijken, leren). → Laat zien dat je bereid bent te werken zonder betaling. → Vraag na verloop van tijd om samenwerking. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `46:34`
 
 ## Verwant
-[[Resilience]], [[Parenting]], [[Imposter syndrome]], [[Leadership]], [[Work-life balance]], [[Entrepreneurship]], [[Mental health]], [[Purpose]], [[Creativity]], [[Sleep]], [[Authenticity]], [[Happiness]], [[Social media]], [[Networking]], [[Loneliness]]
+[[Resilience]], [[Parenting]], [[Imposter syndrome]], [[Work-life balance]], [[Leadership]], [[Entrepreneurship]], [[Mental health]], [[Purpose]], [[Creativity]], [[Sleep]], [[Authenticity]], [[Happiness]], [[Social media]], [[Grief]], [[Networking]]

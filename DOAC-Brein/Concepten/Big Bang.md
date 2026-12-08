@@ -21,4 +21,4 @@ afleveringen: 2
 - De toekomst volgens de natuurkunde (Empire State Building-metafoor): de zon zwelt en maakt leven onmogelijk, verre sterrenstelsels verdwijnen achter de horizon, de Aarde spiraalt in de dode zon, sterren in zwarte gaten, protonen vervallen, denken wordt onmogelijk wegens warmte, zwarte gaten verdampen. ⚠️ — [[0607 - Are We Living In A Simulation The Physics That Proves We Might Be]] `1:57:33`
 
 ## Verwant
-[[Multiverse]], [[Simulation hypothesis]], [[Meaning of life]], [[Extraterrestrial life]], [[Cognitive bias]], [[Dark matter]], [[Event horizon]], [[Pay it forward]], [[Scaling laws]], [[Psychedelics]], [[Dark energy]], [[Belief system]], [[Black hole]], [[Time dilation]], [[Exoplanet]]
+[[Meaning of life]], [[Multiverse]], [[Extraterrestrial life]], [[Simulation hypothesis]], [[Psychedelics]], [[Exponential growth]], [[Tidal force]], [[Space law]], [[Time dilation]], [[Exoplanet]], [[Event horizon]], [[Escape velocity]], [[Scaling laws]], [[Surface tension]], [[Photosynthesis]]

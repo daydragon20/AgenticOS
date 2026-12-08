@@ -27,4 +27,4 @@ afleveringen: 1
 - **Luisteren naar zelfpraat**: Probeer een kleine gewoonte te veranderen om het volume van je zelfpraat omhoog te zetten → Vraag nieuwsgierig en meelevend wat je tegen jezelf zegt en wat je aannames zijn over wat je verdient → Schrijf het op en vraag of je dat tegen een ander zou zeggen → Zoek waar het vandaan komt en of het waar is → Stel bij met echt bewijs — [[0222 - Behaviour Change Scientist How I Lost 120lbs With Kindness Shahroo Izadi]] `46:34`
 
 ## Verwant
-[[All-or-nothing thinking]], [[Imposter syndrome]], [[Self-worth]], [[Self-talk]], [[Shame]], [[Dieting]], [[Self-efficacy]], [[Motivation]], [[Binge eating]], [[Trigger and response]], [[Craving]], [[Addiction]], [[Anxiety]], [[Boundaries]], [[Friction]]
+[[Motivation]], [[Boundaries]], [[Self-compassion]], [[Shame]], [[Binge eating]], [[Dieting]], [[Trauma response]], [[Self-talk]], [[All-or-nothing thinking]], [[Anxiety]], [[Imposter syndrome]], [[Self-efficacy]], [[Friction]], [[Addiction]], [[Trigger and response]]

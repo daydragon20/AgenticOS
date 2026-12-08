@@ -13,4 +13,4 @@ afleveringen: 1
 - We zitten in een 'seksrecessie': mensen hebben minder seks en scrollen of praten met AI-chatbots in plaats van menselijke verbinding. ⚠️ — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]] `1:33:04`
 
 ## Verwant
-[[Progesterone]], [[Sex therapy]], [[Vaginal microbiome]], [[Estrogen]], [[Hormonal contraception]], [[Pornography]], [[Orgasm gap]], [[Testosterone]], [[Libido]], [[Urinary tract infection]], [[Perimenopause]], [[Sexual pain]], [[Pelvic floor]], [[Vaginal estrogen]], [[Women's Health Initiative]]
+[[Hormonal contraception]], [[Progesterone]], [[Informed consent]], [[Communication]], [[Pornography]], [[Vaginal estrogen]], [[Libido]], [[Pelvic floor]], [[Estrogen]], [[Shared decision-making]], [[Testosterone]], [[Hormone therapy]], [[Genitourinary syndrome of menopause]], [[Sex therapy]], [[Menopause]]

@@ -16,4 +16,4 @@ afleveringen: 1
 - **Vision writing (jaarlijkse visie opschrijven)**: Schrijf alsof het een jaar vanaf nu is en je terugkijkt op wat je bereikt hebt. → Doe het apart voor je persoonlijke leven, je werk en je gemeenschap. → Betrek mensen, zoals je gezin, in het proces en vraag wat zij dit jaar willen doen. → Deel het met anderen zodat je het eerder doet. — [[0169 - VP Of Meta Running A Trillion Dollar Business With An Incurable Illness N]] `56:23`
 
 ## Verwant
-[[Intentionality]], [[Psychological safety]], [[Vulnerability]], [[Metaverse]], [[Adaptability]], [[Career development]], [[Preparation]], [[Sleep]], [[Leadership]], [[Catastrophizing]], [[Confidence]], [[Mental health]], [[Decision making]], [[Mentorship]], [[Empathy]]
+[[Salary negotiation]], [[Cancer]], [[Mental health]], [[Peer support]], [[Relationships]], [[Feedback]], [[Exercise]], [[Communication]], [[Catastrophizing]], [[Chronic illness]], [[Intentionality]], [[Preparation]], [[Sleep]], [[Gender bias]], [[Parenting]]

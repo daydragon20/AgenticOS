@@ -16,4 +16,4 @@ afleveringen: 1
 - Een gebroken belofte aan Oekraïne (nucleaire ontwapening tegen bescherming) ondermijnt het vertrouwen; win-winstrategieën zijn het sterkst en daarom is de maritieme orde robuust. — [[0628 - 90 Million People Why Iran Is The Most Incompetent War In Human History]] `1:35:17`
 
 ## Verwant
-[[Democratic core]], [[Economic growth]], [[Dictatorship]], [[Deterrence]], [[Problem vs situation]], [[Levels of war]], [[Sanctions]], [[Limited vs unlimited objectives]], [[Disinformation]], [[Maritime order]], [[Alliance system]], [[Pivotal error]], [[American hubris]], [[Rules-based order]], [[Death ground]]
+[[American hubris]], [[Death ground]], [[Norms]], [[Problem vs situation]], [[Democratic core]], [[Compounding wealth]], [[Half-court tennis]], [[Monopsony]], [[Institution building]], [[Economic growth]], [[Levels of war]], [[Disinformation]], [[Continentalism]], [[Alliance system]], [[Maritime order]]

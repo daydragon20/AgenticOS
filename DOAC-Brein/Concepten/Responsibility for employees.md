@@ -14,4 +14,4 @@ afleveringen: 1
 - Het grootste probleem van een CEO zijn mensen: onvoorspelbare zaken als relatiebreuken, psychische problemen of verlies van een naaste bij medewerkers neem je als zorgzame CEO mee, en dit schaalt mee met de groei. — [[0001 - E1 Sacrifice, WorkLife Balance & Purpose]] `09:04`
 
 ## Verwant
-[[Belief]], [[Fear of commitment]], [[Calm within the chaos]], [[Quality of relationships]], [[Purpose]], [[Hard work]], [[Sacrifice]], [[Loneliness]], [[Work-life balance]], [[Materialism]]
+[[Calm within the chaos]], [[Purpose]], [[Belief]], [[Fear of commitment]], [[Sacrifice]], [[Loneliness]], [[Quality of relationships]], [[Materialism]], [[Hard work]], [[Work-life balance]]

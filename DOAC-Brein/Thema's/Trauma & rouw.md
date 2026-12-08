@@ -3,10 +3,10 @@ type: thema
 ---
 # Trauma & rouw
 
-82 afleveringen.
+96 afleveringen.
 
 ## Kernconcepten
-[[Grief]], [[Resilience]], [[Therapy]], [[Trauma]], [[Parenting]], [[Authenticity]], [[Forgiveness]], [[Childhood trauma]], [[Addiction]], [[Anxiety]], [[Depression]], [[Identity]], [[Vulnerability]], [[Gratitude]], [[Happiness]], [[Purpose]], [[Social media]], [[Work-life balance]], [[Shame]], [[People pleasing]], [[Self-awareness]], [[Imposter syndrome]], [[Boundaries]], [[Emotional regulation]], [[Mental health]], [[Self-worth]], [[Loneliness]], [[Trust]], [[Alcohol]], [[Acceptance]], [[Empathy]], [[Masculinity]], [[Entrepreneurship]], [[Relationships]], [[Fatherhood]], [[Attachment style]], [[Marriage]], [[Fame]], [[Mindfulness]], [[Work ethic]]
+[[Grief]], [[Resilience]], [[Therapy]], [[Trauma]], [[Parenting]], [[Authenticity]], [[Childhood trauma]], [[Anxiety]], [[Depression]], [[Addiction]], [[Forgiveness]], [[Social media]], [[Identity]], [[Vulnerability]], [[Purpose]], [[Loneliness]], [[Imposter syndrome]], [[Boundaries]], [[Gratitude]], [[Happiness]], [[Work-life balance]], [[Shame]], [[People pleasing]], [[Emotional regulation]], [[Mental health]], [[Self-awareness]], [[Self-worth]], [[Empathy]], [[Masculinity]], [[Entrepreneurship]], [[Trust]], [[Alcohol]], [[Fatherhood]], [[Attachment style]], [[Acceptance]], [[Curiosity]], [[Workaholism]], [[Meditation]], [[Sleep]], [[Relationships]]
 
 ## Afleveringen
 - [[0635 - Financial Crash Expert Biggest Money Mistake You'll Make, Everyone Gets T]]
@@ -19,6 +19,20 @@ type: thema
 - [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]]
 - [[0588 - Archaeology WARNING They Secretly Found Antarctica 300 Years Before Us -]]
 - [[0586 - Christian Apologist The Truth About Christianity (And Why Atheism Is Fadi]]
+- [[0362 - Wim Hof They’re Lying To You About Disease & Inflammation!]]
+- [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]]
+- [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]]
+- [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]]
+- [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]]
+- [[0353 - The Exercise Neuroscientist The Shocking Link Between Exercise And Dement]]
+- [[0348 - Rebel Wilson I Experimented With Ozempic! Childhood Trauma Was The Reason]]
+- [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]]
+- [[0341 - The Longevity Expert The Truth About Ozempic, The Magic Weight Loss Drug]]
+- [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]]
+- [[0339 - Tim Dillon (Comedian) The Boomers Are A Selfish Generation!. Gen Z Has Ex]]
+- [[0335 - The Childhood Trauma Doctor Your Childhood Trauma Changes The Shape Of Yo]]
+- [[0332 - The Relationship Therapist This Statistically Is The Best Age To Get Marr]]
+- [[0329 - The Narcissism Doctor 1 In 6 People Are Narcissists!, Are Narcissists Bet]]
 - [[0319 - Harvard Psychiatrist THIS Food Is Causing The Mental Health Crisis! - Chr]]
 - [[0314 - Thierry Henry (EXCLUSIVE) I Cried Every Single Day, Dealing With Depressi]]
 - [[0307 - “Dynamo Is Dead!” - The Heartbreaking True Story Of Why Dynamo The Magici]]

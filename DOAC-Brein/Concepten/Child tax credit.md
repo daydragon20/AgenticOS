@@ -13,4 +13,4 @@ afleveringen: 1
 - De GI Bill hielp de middenklasse bouwen; sindsdien is er geen investering in hoger onderwijs op die schaal meer geweest, en de uitgebreide child tax credit halveerde kinderarmoede voordat die verviel. ⚠️ — [[0629 - James Talarico America's Corrupt System Is Designed To Keep You Poor!]] `24:14`
 
 ## Verwant
-[[Job displacement]], [[Loving your neighbor]], [[Term limits]], [[Gerrymandering]], [[Health care monopoly]], [[Systemic reform]], [[Faith]], [[Artificial intelligence regulation]], [[Tax policy]], [[Trickle-down economics]], [[Labor union]], [[Checks and balances]], [[Wealth inequality]], [[Crony capitalism]], [[Wealth tax]]
+[[Checks and balances]], [[Campaign finance reform]], [[Term limits]], [[Wealth inequality]], [[Systemic reform]], [[Gerrymandering]], [[AI dividend]], [[Labor union]], [[Artificial intelligence regulation]], [[Carried interest loophole]], [[Crony capitalism]], [[Powell Memo]], [[Wealth tax]], [[Job displacement]], [[Trickle-down economics]]

@@ -16,4 +16,4 @@ afleveringen: 1
 - Mensen verwarren pet peeves (ergernissen zoals een klittenbandportemonnee) met deal breakers (fundamentele onverenigbaarheid zoals astma versus roker). De 'ick' is meestal een excuus om niet dichterbij te komen, versterkt door sociale media waar dating-horrorverhalen sociale beloning opleveren ('dater-tainment'). — [[0293 - The Love Expert Why Women Are Addicted To Fk Boys & Why You Should Have A]] `47:32`
 
 ## Verwant
-[[Mindset]], [[Dating environment]], [[Maximizer]], [[Vulnerability]], [[Post-date eight]], [[Alcohol]], [[Dating apps]], [[Gratitude]], [[Secure attachment]], [[Hedonic adaptation]], [[Relationshopping]], [[Psychologie]], [[Ick]], [[Dating like a scientist]], [[Decide, don't slide]]
+[[Anxious-avoidant loop]], [[Partial reward schedule]], [[Alcohol]], [[Secure attachment]], [[Ick]], [[Deactivating strategies]], [[Distraction]], [[Communication]], [[Hedonic adaptation]], [[Authenticity]], [[Storytelling]], [[Conflict resolution]], [[Digital body language]], [[Attachment style]], [[Hesitator]]

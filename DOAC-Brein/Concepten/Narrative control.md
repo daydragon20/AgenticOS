@@ -17,4 +17,4 @@ afleveringen: 1
 - Je bent als persoon uniek; wie een ander wil zijn of een ander verhaal volgt, raakt van zichzelf vervreemd. Je eigen verhaal erkennen is de helft van zelfvertrouwen. — [[0081 - Ben Fogle - Overcoming My Lifelong Battle With Self-doubt]] `1:37:20`
 
 ## Verwant
-[[Education system]], [[Advice]], [[Purpose]], [[Online anonymity]], [[Confidence]], [[Intrinsic motivation]], [[Risk management]], [[Social comparison]], [[Fame]], [[Nature therapy]], [[Growth]], [[Endurance]], [[Extrinsic motivation]], [[Reality TV]], [[Self-confidence]]
+[[Mental health]], [[Jealousy]], [[Purpose]], [[Education system]], [[Communication]], [[Hedonic adaptation]], [[Preventive therapy]], [[Authenticity]], [[Self-fulfilling prophecy]], [[Independence]], [[Building blocks]], [[Altruism]], [[Confidence]], [[Skill]], [[Reality TV]]

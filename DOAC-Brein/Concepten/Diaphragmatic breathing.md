@@ -23,4 +23,4 @@ afleveringen: 2
 - **Buikademhaling (diafragmatisch)**: Leg een of beide handen op je buik → Adem diep in door je neus en laat je buik uitzetten, niet je borst → Adem langzaam uit door de mond met getuite lippen of door de neus → Maak de uitademing zo langzaam mogelijk (in sommige tradities dubbel zo lang als de inademing) → Laat het naarmate je beter wordt een natuurlijk ritme worden — [[0316 - The Mental Health Doctor “Sitting Is Increasing Your Anxiety!”, Your Phon]] `1:30:38`
 
 ## Verwant
-[[Parasympathetic nervous system]], [[Sleep]], [[Stress]], [[Carbon dioxide]], [[Autoimmune disease]], [[Asthma]], [[Posture]], [[Longevity]], [[Lung capacity]], [[Facial development]], [[Diaphragm]], [[Sleep apnea]], [[Industrial food]], [[Sympathetic nervous system]], [[Diabetes]]
+[[Sleep]], [[Parasympathetic nervous system]], [[Stress]], [[Sleep apnea]], [[Vagus nerve]], [[Heart rate variability]], [[Email apnea]], [[Diabetes]], [[Nasal breathing]], [[Industrial food]], [[BOLT score]], [[Hyperventilation]], [[Facial development]], [[Indoor air quality]], [[Posture]]

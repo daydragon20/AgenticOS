@@ -3,10 +3,10 @@ type: thema
 ---
 # Creativiteit
 
-29 afleveringen.
+31 afleveringen.
 
 ## Kernconcepten
-[[Authenticity]], [[Creativity]], [[Social media]], [[Resilience]], [[Therapy]], [[Parenting]], [[Happiness]], [[Fame]], [[Gratitude]], [[Imposter syndrome]], [[Mentorship]], [[Burnout]], [[Anxiety]], [[Work-life balance]], [[Mental health]], [[Fatherhood]], [[Relationship]], [[Entrepreneurship]], [[Addiction]], [[ADHD]], [[Consistency]], [[Self-awareness]], [[Loneliness]], [[Purpose]], [[Storytelling]], [[People pleasing]], [[Persistence]], [[Work ethic]], [[Legacy]], [[Curiosity]], [[Deliberate practice]], [[Perfectionism]], [[Artificial intelligence]], [[Vulnerability]], [[Networking]], [[Bullying]], [[Hedonic adaptation]], [[Money]], [[Relationships]], [[Validation seeking]]
+[[Authenticity]], [[Creativity]], [[Resilience]], [[Social media]], [[Gratitude]], [[Imposter syndrome]], [[Therapy]], [[Parenting]], [[Happiness]], [[Fame]], [[Mentorship]], [[Burnout]], [[Anxiety]], [[Work-life balance]], [[Mental health]], [[Fatherhood]], [[Relationship]], [[Entrepreneurship]], [[Addiction]], [[ADHD]], [[Perfectionism]], [[Artificial intelligence]], [[Consistency]], [[Self-awareness]], [[Loneliness]], [[Purpose]], [[Storytelling]], [[People pleasing]], [[Grief]], [[Persistence]], [[Work ethic]], [[Legacy]], [[Curiosity]], [[Risk taking]], [[Alcohol]], [[Deliberate practice]], [[Luck]], [[Vulnerability]], [[Networking]], [[Bullying]]
 
 ## Afleveringen
 - [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]]
@@ -14,6 +14,8 @@ type: thema
 - [[0618 - Druski They're Lying To You About Overnight Success!]]
 - [[0617 - How Do You Know When Your Art Is Actually Finished]]
 - [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]]
+- [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]]
+- [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]]
 - [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]]
 - [[0306 - Casey Neistat (The Untold Story) I was a homeless dad at 15 & had $200k d]]
 - [[0302 - Busta Rhymes His Death Stopped My Career! Busta Rhymes Finally Opens Up A]]

@@ -29,4 +29,4 @@ afleveringen: 4
 - Vrouwen in de muziekindustrie krijgen minder snel erkenning voor werkethiek en moeten consistenter zijn om credits te krijgen; opvallender dat vrouwen meningen hebben. — [[0264 - Rita Ora “I Lived With Constant Anxiety”…After Being Signed By Jay-Z At 1]] `1:15:40`
 
 ## Verwant
-[[Resilience]], [[Leadership]], [[Hiring]], [[Trust]], [[Failure]], [[Pressure]], [[Child sexual abuse]], [[Racism]], [[Identity]], [[Vulnerability]], [[Relaties & liefde]], [[Forgiveness]], [[Mental health]], [[Emotional intelligence]], [[Active listening]]
+[[Resilience]], [[Leadership]], [[Trust]], [[Failure]], [[Hiring]], [[Forgiveness]], [[Child sexual abuse]], [[Mental health]], [[Technologie & AI]], [[Communicatie & invloed]], [[Racism]], [[Self-care]], [[Psychologie & gedrag]], [[Relaties & liefde]], [[Fatherhood]]

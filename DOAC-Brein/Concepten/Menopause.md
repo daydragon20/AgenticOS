@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 9
+afleveringen: 13
 ---
 # Menopause
 
-*Komt voor in 9 aflevering(en).*
+*Komt voor in 13 aflevering(en).*
 
 ## Hoe gasten het zien
 - Perimenopauze gaf haar lage eigenwaarde, angst, hersenmist en minder plezier; ze herkende het pas door een gast in haar podcast. — [[0191 - Gabby Logan Opens Up About Her Heartbreaking Past]]
@@ -13,6 +13,9 @@ afleveringen: 9
 - Een jaar zonder menstruatie (gemiddeld ongeveer 52); daarna worden veel vrouwen stabieler en stressbestendiger. — [[0256 - The Miracle Doctor EVERYONE should start Fasting right now! (NEW SCIENCE)]]
 - Een periode van hormonale verandering (estrogeen) met veel onduidelijk advies en een gebrek aan onderzoek. — [[0304 - Mel Robbins Saying These 2 Words Will Fix Your Anxiety! The New Trick For]]
 - Definitie: één jaar na de laatste menstruatie (gemiddeld op 51), daarna begint de postmenopauze. — [[0308 - The No.1 Menopause Doctor They’re Lying To You About Menopause! Brand New]]
+- Wanneer eicellen op zijn; gemiddeld 51-52 jaar; roken versnelt het. — [[0356 - The Pregnancy Doctor Pregnancy Halves Every Year After 32! If You Want 2+]]
+- Medisch het moment 12 opeenvolgende maanden zonder menstruatie; Mosconi definieert het ruimer als een neuro-endocriene overgang die vruchtbaarheid beëindigt en ook hersenen en andere systemen verandert. — [[0359 - The Menopause Doctor This Diet Delays Menopause! They're Lying To You Abo]]
+- Wegvallen van oestrogeen; beïnvloedt ontsteking, spier, bot en kraakbeen. — [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]]
 - Estrogeen speelt een rol in creatinemetabolisme; creatine kan spier- en botverlies rond de overgang helpen vertragen. — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]]
 - Volgens Rubin een soort castratie-event: estrogeen zakt naar nul en dat raakt bot, brein, hart, blaas en seksuele gezondheid. — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]]
 - In perimenopauze verandert slaap, zoutregulatie en trainingsrespons; hormoontherapie vervangt leefstijl niet. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]]
@@ -27,6 +30,10 @@ afleveringen: 9
 - **Neem je partner mee naar het consult en vertel je verhaal aan naasten.** — Het normaliseert de overgang en maakt hulp thuis mogelijk. — [[0308 - The No.1 Menopause Doctor They’re Lying To You About Menopause! Brand New]] `1:02:05`
 - **Zeg als partner het voorzichtig en liefdevol, en help een zorgverlener te vinden.** — Als het taboe verdwijnt ontploft ze niet; het gesprek wordt een steun. — [[0308 - The No.1 Menopause Doctor They’re Lying To You About Menopause! Brand New]] `1:01:04`
 - **Pak voor uitleg bij je arts een symptoomlijst of dagboek en gedrukte artikelen mee.** — Het systeem is niet gebouwd voor de menopauzale vrouw; je moet voor jezelf opkomen. — [[0308 - The No.1 Menopause Doctor They’re Lying To You About Menopause! Brand New]] `1:12:52`
+- **Zoek een gecertificeerde menopauzespecialist met persoonlijke ervaring en liefst met hersenkennis.** — De meeste artsen zijn niet getraind en de klachten zijn neurologisch. — [[0359 - The Menopause Doctor This Diet Delays Menopause! They're Lying To You Abo]] `1:03:33`
+- **Vraag je moeder hoe zij de overgang beleefde.** — Beste voorspeller van timing en symptomen. — [[0359 - The Menopause Doctor This Diet Delays Menopause! They're Lying To You Abo]] `1:54:08`
+- **Neem klachten van vrouwen in de overgang serieus en praat erover, zeker als partner of familie.** — Vermindert onbegrip, isolatie en risico op ernstige gevolgen. — [[0359 - The Menopause Doctor This Diet Delays Menopause! They're Lying To You Abo]] `3:06`
+- **Neem een bewuste beslissing over oestrogeenvervanging (vrouwen in perimenopauze).** — Oestrogen beschermt tegen ontsteking, spier- en botverlies. — [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]] `1:49:28`
 
 ## Inzichten
 - Menopauze kan vrouwen met topcarrières doen stoppen door angst, lage eigenwaarde en hersenmist. Een hedgefondsvriendin nam testosteron om haar baan niet kwijt te raken; vrouwen hebben testosteron nodig dat daalt in de midlife. ⚠️ — [[0191 - Gabby Logan Opens Up About Her Heartbreaking Past]] `56:08`
@@ -56,6 +63,29 @@ afleveringen: 9
 - Vrouwelijke seksuele klachten vallen in categorieën: relatiestoornis (geen medicijn helpt), opwindingsstoornis, orgasmestoornis en verlangensstoornis; verlangen vermindert vaak door menopauze en testosteron kan helpen. — [[0308 - The No.1 Menopause Doctor They’re Lying To You About Menopause! Brand New]] `55:19`
 - Menopauze kan relaties onder druk zetten: vrouwen laten onbetaalde emotionele en organisatorische arbeid vallen; volgens een scheidingsadvocaat speelt menopauze in een groot deel van de scheidingen mee. ⚠️ — [[0308 - The No.1 Menopause Doctor They’re Lying To You About Menopause! Brand New]] `26:06`
 - Een vrouw die gewicht aankomt zonder iets te veranderen heeft vaak menopauze als oorzaak, maar wordt afgewimpeld en krijgt zeven tot negen specialisten en medicijnen waar één hormoonbehandeling kon volstaan. — [[0308 - The No.1 Menopause Doctor They’re Lying To You About Menopause! Brand New]] `20:21`
+- Menopauze maakt vrouwen die lang voor anderen zorgden bewuster van de beperkte tijd, waardoor ze hun huwelijk herzien. — [[0332 - The Relationship Therapist This Statistically Is The Best Age To Get Marr]] `01:29:27`
+- Roken beschadigt eicel-DNA en doodt eicellen in de vault; rokers komen jaren eerder in de menopauze. — [[0356 - The Pregnancy Doctor Pregnancy Halves Every Year After 32! If You Want 2+]] `49:26`
+- 'Genezen' van PCOS is vaak dat je bij ~38 minder eicellen hebt waardoor het signaal weer werkt; PCOS-vrouwen komen op normale leeftijd in menopauze. — [[0356 - The Pregnancy Doctor Pregnancy Halves Every Year After 32! If You Want 2+]] `1:32:42`
+- Menopauze verandert de functie én structuur van de hersenen aantoonbaar (energie, volume, connectiviteit, bloedstroom); het is dus een neurologisch actieve toestand, geen kwestie van alleen de eierstokken. — [[0359 - The Menopause Doctor This Diet Delays Menopause! They're Lying To You Abo]] `05:11`
+- Hete vlagen, nachtzweten, slapeloosheid, angst, depressie en hersenmist komen niet van de eierstokken maar van de manier waarop de menopauze de hersenen verandert. — [[0359 - The Menopause Doctor This Diet Delays Menopause! They're Lying To You Abo]] `05:44`
+- Menopauze is geen enkele dag op de kalender maar een proces van jaren; hersensymptomen starten vóór de laatste menstruatie, niet erna. — [[0359 - The Menopause Doctor This Diet Delays Menopause! They're Lying To You Abo]] `18:13`
+- Bij een getoonde scan van één vrouw (naar Mosconi gemiddeld) daalt het breinenergieverbruik na de menopauze met ongeveer 30 procent; neuronen hebben glucose maar verbranden die minder snel of efficiënt. ⚠️ — [[0359 - The Menopause Doctor This Diet Delays Menopause! They're Lying To You Abo]] `31:07`
+- Niet elke vrouw toont deze hersenveranderingen: sommigen nauwelijks, anderen veel erger dan het getoonde voorbeeld. — [[0359 - The Menopause Doctor This Diet Delays Menopause! They're Lying To You Abo]] `33:13`
+- Hete vlagen ontstaan doordat de hypothalamus (temperatuurregeling) afhankelijk is van oestrogeen en progesteron; schommelen die, dan raakt de thermostaat ontregeld. — [[0359 - The Menopause Doctor This Diet Delays Menopause! They're Lying To You Abo]] `40:34`
+- Het woord hysterie komt van het Griekse woord voor baarmoeder; sinds de oudheid werden hersen- en psychische klachten van vrouwen weggezet, terwijl er echt een verband tussen eierstokken en brein blijkt te zijn. — [[0359 - The Menopause Doctor This Diet Delays Menopause! They're Lying To You Abo]] `36:25`
+- De zwaarste periode zijn de 3-4 jaar vóór en de 3-4 jaar na de laatste menstruatie. — [[0359 - The Menopause Doctor This Diet Delays Menopause! They're Lying To You Abo]] `58:51`
+- Zwarte en Latina-vrouwen hebben mogelijk zwaardere menopauzale klachten; waarom is onbekend en er is nauwelijks onderzoek. ⚠️ — [[0359 - The Menopause Doctor This Diet Delays Menopause! They're Lying To You Abo]] `57:19`
+- Zelfmoordcijfers stijgen bij vrouwen in de middelbare leeftijd en worden gelinkt aan de menopauze; ook het aantal scheidingen is hoger rond deze overgang (volgens Mosconi als correlaat). ⚠️ — [[0359 - The Menopause Doctor This Diet Delays Menopause! They're Lying To You Abo]] `58:21`
+- Menopauze hoort volgens haar in één categorie met puberteit en zwangerschap (neuro-endocriene overgangen), niet bij 'ouder worden' of 'ziekte'. Bij zwangerschap zijn er screeningssystemen voor postpartumdepressie; voor menopauze bestaat dat niet. — [[0359 - The Menopause Doctor This Diet Delays Menopause! They're Lying To You Abo]] `1:00:23`
+- Artsen krijgen weinig menopauzetraining: zes tot acht uur in de hele opleiding gynaecologie, en slechts één op vijf aios kent het onderwerp goed; bovendien is een gynaecoloog geen hersenspecialist terwijl de klachten neurologisch zijn. — [[0359 - The Menopause Doctor This Diet Delays Menopause! They're Lying To You Abo]] `1:03:03`
+- Een dieet rijk aan peulvruchten en vette vis is geassocieerd met een menopauze die ± 3 jaar later begint; het westerse patroon met suikerhoudende drank, bewerkt vlees en bewerkte voeding met 3-4 jaar eerder. ⚠️ — [[0359 - The Menopause Doctor This Diet Delays Menopause! They're Lying To You Abo]] `1:28:36`
+- Levenstevredenheid volgt een U-curve rond de menopauze: een dip tijdens de transitie, daarna herstel en gemiddeld hoger in de late postmenopauze, al is het niet universeel. — [[0359 - The Menopause Doctor This Diet Delays Menopause! They're Lying To You Abo]] `1:39:00`
+- Drie vrouwen van 50 (regelmatige cyclus, perimenopauze, postmenopauze) hadden zichtbaar verschillende hersenscans, wat tegen het argument 'het is gewoon veroudering' pleit; dit zijn voorlopig drie casussen. ⚠️ — [[0359 - The Menopause Doctor This Diet Delays Menopause! They're Lying To You Abo]] `1:47:23`
+- De beste voorspeller van wanneer je in de overgang komt en hoe heftig is de ervaring van je moeder; roken, ongezond eten en niet bewegen brengen de menopauze eerder, en stemmingsproblemen bij puberteit of zwangerschap voorspellen ze ook in de overgang. — [[0359 - The Menopause Doctor This Diet Delays Menopause! They're Lying To You Abo]] `1:53:05`
+- Zelfmoordcijfers in de leeftijdsgroep 55+ zijn volgens Steven mede hoog doordat vrouwen en hun omgeving geen antwoorden hebben; begrip en gesprek kan helpen. ⚠️ — [[0359 - The Menopause Doctor This Diet Delays Menopause! They're Lying To You Abo]] `1:55:39`
+- Wright zorgt voor de hele persoon: bij een atleet met knieblessure let ze ook op eiwitinname en sociale steun; bij een midlifevrouw met een bevroren schouder vraagt ze naar slaap en opvliegers omdat oestrogeenverlies meespeelt. — [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]] `15:02`
+- Zo'n 80% van de vrouwen in perimenopauze krijgt het musculoskeletaal syndroom van de menopauze; 25% wordt er zwaar door getroffen en bij 40% vindt beeldvorming niets structureels. ⚠️ — [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]] `1:37:33`
+- De Women's Health Initiative-studie is volgens Wright grotendeels weerlegd; een vrouw moet haar oestrogenbeslissing nemen op basis van wetenschap, niet angst. Zij gebruikt het om bot, spier, brein en hart te beschermen. ⚠️ — [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]] `1:49:28`
 - Bij postmenopauzale vrouwen verminderde creatine plus krachttraining het verlies van botdichtheid rond de heup en hield de botstructuur beter intact, maar het bouwt geen bot op en is geen osteoporosebehandeling. — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `26:17`
 - Estrogeen is betrokken bij creatinemetabolisme in spier en brein; rond de overgang kan creatine botverlies, spierverlies en cognitie ondersteunen, en jongere vrouwen zouden misschien weefselreserves kunnen opbouwen. — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `55:09`
 - Zelfs de rijkste en beroemdste vrouwen krijgen geen goede hormoon- en seksuele zorg, omdat artsen er niet voor zijn opgeleid. De opleiding in medische school en residentie bevat het nauwelijks. — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]] `03:35`
@@ -63,5 +93,8 @@ afleveringen: 9
 - Waarom wachten tot de eierstokken volledig falen en je 12 maanden lijdt? Bij andere organen (ogen, nieren, lever) grijpen we eerder in. — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]] `43:27`
 - Medicijnen, ook hormoontherapie, worden vaak met voordelen gekoppeld en bijwerkingen ontkend; hormonen helpen slaap, stemming en opvliegers maar gaan niet voor je trainen of grenzen stellen. Combineer menopauzale hormoontherapie met leefstijl. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `1:22:07`
 
+## Protocollen
+- **Mosconi's persoonlijke menopauze-voorbereiding**: Eet voedzaam en mediterraan met veel antioxidanten → Beweeg regelmatig op matige intensiteit → Zorg voor slaaphygiëne en neem decaf → Verminder stress → Vermijd plastic en andere toxines (glas in de keuken, gefilterd huiswater) → Laat regelmatig medische controles doen → Overweeg op het juiste moment hormoontherapie (nog niet besloten) — [[0359 - The Menopause Doctor This Diet Delays Menopause! They're Lying To You Abo]] `52:10`
+
 ## Verwant
-[[Hormone replacement therapy]], [[Estrogen]], [[Communication]], [[Trauma]], [[Intermittent fasting]], [[Testosterone]], [[Insulin resistance]], [[Muscle mass]], [[Perimenopause]], [[Vitamin D]], [[Protein]], [[Creatine]], [[Dating]], [[Purpose]], [[Therapy]]
+[[Estrogen]], [[Hormone replacement therapy]], [[Insulin resistance]], [[Grief]], [[Communication]], [[Vitamin D]], [[Perimenopause]], [[Muscle mass]], [[Sleep]], [[Protein]], [[Alcohol]], [[Trauma]], [[Therapy]], [[Regret]], [[Progesterone]]

@@ -13,4 +13,4 @@ afleveringen: 1
 - Als je leert op een manier die niet bij jouw voorkeur past, voelt het als schrijven met je andere hand: trager, minder goed en ongemakkelijk. Wie zijn sterke kanten kent, kan daarop leunen en zwakkere kanten gericht verbeteren. — [[0259 - The Brain Coach To The World's Top Leaders & Billionaires! 10 Steps To Ne]] `20:42`
 
 ## Verwant
-[[Speed reading]], [[Mindset]], [[Purpose]], [[Reticular activating system]], [[Reading]], [[Mindfulness]], [[Longevity]], [[Air pollution]], [[Deliberate practice]], [[Sleep]], [[Omega-3]], [[Creativity]], [[Zeigarnik effect]], [[Dominant question]], [[Flow state]]
+[[Gut-brain axis]], [[Neuroplasticity]], [[Circadian rhythm]], [[Memory]], [[Explanation effect]], [[Mindfulness]], [[Purpose]], [[Reticular activating system]], [[Exercise]], [[Procrastination]], [[Six thinking hats]], [[Motivation]], [[Sleep]], [[Alzheimer's disease]], [[Sugar]]

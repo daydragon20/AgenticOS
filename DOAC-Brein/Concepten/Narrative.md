@@ -17,4 +17,4 @@ afleveringen: 1
 - Stories zijn handig maar je mag er niet te veel van houden: een verhaal sluit dingen uit, zoals het kampvuur met het donkere bos waar de monsters wonen. Wat we begraven in onze eigen verhalen of in dat van een samenleving komt terug en bijt ons. — [[0212 - Derren Brown UNLOCK The Secret Power Of Your Mind!]] `35:13`
 
 ## Verwant
-[[Embarrassment]], [[Meaning]], [[Stoicism]], [[Hypnosis]], [[Craft mastery]], [[Gratitude]], [[Shadow]], [[Placebo effect]], [[Shame]], [[Anxiety]], [[Authenticity]], [[Introversion]], [[Midlife]], [[Trauma]], [[Skepticism]]
+[[Shadow]], [[Embarrassment]], [[Relationships]], [[Law of attraction]], [[Midlife]], [[Misdirection]], [[Communication]], [[Motivation]], [[Authenticity]], [[Compassion]], [[Anxiety]], [[Trauma]], [[Hypnosis]], [[Delayed gratification]], [[Shame]]

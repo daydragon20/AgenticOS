@@ -18,4 +18,4 @@ afleveringen: 1
 - Ze weigert voorstellen van executives die het publiek niet zou waarderen, ook als er veel geld of merkdeals tegenover staan; inhoud gaat voor publieke erkenning. — [[0234 - Alex Cooper The World's No.1 Female Podcaster Finally Opens Up! (Call Her]] `45:05`
 
 ## Verwant
-[[Intellectual property]], [[Therapy]], [[Vulnerability]], [[People pleasing]], [[Boundaries]], [[Confidence]], [[Leadership]], [[Bullying]], [[Business partnership]], [[Authenticity]], [[Compartmentalization]], [[Fame]], [[Co-dependency]], [[Asking for help]], [[Content creation]]
+[[Compartmentalization]], [[Business partnership]], [[People pleasing]], [[Fame]], [[Relationships]], [[Boundaries]], [[Authenticity]], [[Think big]], [[Leadership]], [[Public perception]], [[Confidence]], [[Vulnerability]], [[Therapy]], [[Intellectual property]], [[Content creation]]

@@ -45,4 +45,4 @@ afleveringen: 3
 - **Groeien in ordes van grootte**: Zorg eerst voor 100 mensen die dol zijn op je product. → Groei naar 1.000, dan 10.000, dan 100.000. → Pas je rol aan op elke stap. — [[0288 - Airbnb CEO “IT WAS SO DARK WE NEARLY DIED!”. I Was Lonely, Deeply Sad & W]] `38:34`
 
 ## Verwant
-[[Leadership]], [[Grief]], [[Mental health]], [[Resilience]], [[Belonging]], [[Company culture]], [[Rules]], [[Culture]], [[Mortality]], [[Relationship]], [[Boundaries with technology]], [[Role model]], [[Sleep]], [[Social media]], [[Coping mechanism]]
+[[Leadership]], [[Mental health]], [[Grief]], [[Resilience]], [[Company culture]], [[Belonging]], [[Culture]], [[Rules]], [[Exercise]], [[Insecurity]], [[Sleep]], [[Ownership]], [[Habit]], [[Mortality]], [[Trust]]

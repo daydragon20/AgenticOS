@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 2
+afleveringen: 3
 ---
 # Childhood
 
-*Komt voor in 2 aflevering(en).*
+*Komt voor in 3 aflevering(en).*
 
 ## Hoe gasten het zien
 - De jeugd als fundament van wie iemand is; Isaacson begint elke biografie daar. — [[0303 - The Man Who Followed Elon Musk Everywhere Elon's Dad Abused Him, His Tran]]
@@ -17,6 +17,7 @@ afleveringen: 2
 - Errol Musk wisselt tussen een briljante, behulpzame kant en een demonmodus waarvan hij zich weinig herinnert; Isaacson ziet hetzelfde patroon van stemmingswisselingen terug bij Elon. — [[0303 - The Man Who Followed Elon Musk Everywhere Elon's Dad Abused Him, His Tran]] `14:04`
 - Musks broer Kimbal zegt dat Elon pijn met liefde associeert; hij zoekt drama op omdat het de turbulente jeugd in apartheids-Zuid-Afrika nabootst, ook in zijn relaties. — [[0303 - The Man Who Followed Elon Musk Everywhere Elon's Dad Abused Him, His Tran]] `17:47`
 - Een moeilijke jeugd correleert niet een-op-een met succes, maar wel niet-nul: iets te bewijzen hebben en demonen om te benutten geeft extra drive. — [[0303 - The Man Who Followed Elon Musk Everywhere Elon's Dad Abused Him, His Tran]] `20:23`
+- Carr's motivatie komt uit zijn jeugd: zijn depressieve, grappige moeder aan het lachen maken, wat zijn hele kindertijd richtte op humor. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `19:12`
 
 ## Verwant
-[[Career]], [[Family]], [[Work-life balance]], [[Parenting]], [[Teamwork]], [[Self-management]], [[Purpose]], [[Passion]], [[Boundaries]], [[Nuance]], [[Forgiveness]], [[Control]], [[Decision making]], [[Branding]], [[Product development]]
+[[Parenting]], [[Career]], [[Purpose]], [[Communication]], [[Authenticity]], [[Work-life balance]], [[Priorities]], [[Entrepreneurship]], [[Cancel culture]], [[Family]], [[Ambition]], [[Regret]], [[Mental health]], [[Delegation]], [[Loneliness]]

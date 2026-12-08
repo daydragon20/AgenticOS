@@ -19,4 +19,4 @@ afleveringen: 1
 - **Leerprotocol**: Wees alert (licht, beweging, eventueel cafeïne) → Telefoon de kamer uit → Doe effortful pogingen met ongeveer 15 procent fout → Stop en herhaal na een of twee dagen → Toets jezelf (zelftoetsing) — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `1:41:27`
 
 ## Verwant
-[[Cortisol]], [[Protein]], [[Adenosine]], [[Melatonin]], [[Purpose]], [[Meditation]], [[Caffeine]], [[Starch]], [[Creatine]], [[Sleep]], [[Omega-3]], [[Gratitude]], [[Neuroplasticity]], [[Anterior midcingulate cortex]], [[Spirituality]]
+[[Cortisol]], [[Top-down inhibition]], [[Cortisol awakening response]], [[Vagus nerve]], [[Circadian rhythm]], [[Neuroplasticity]], [[Cerebellum]], [[Stress tolerance]], [[Purpose]], [[Creatine]], [[Long-wavelength light]], [[Heart rate variability]], [[Exercise]], [[Morning sunlight]], [[Melatonin]]

@@ -49,4 +49,4 @@ afleveringen: 7
 - Betekenis zit in de beleving, niet in doen of presteren, zoals Frankl beschrijft: gevangenen die samen naar een zonsondergang kijken. — [[0625 - What Do 1,500 Dying Patients Reveal About Love, Regret & The Afterlife]] `1:15:27`
 
 ## Verwant
-[[Consciousness]], [[Artificial intelligence]], [[Gratitude]], [[Relationships]], [[Acceptance]], [[Trauma]], [[Creativity]], [[Forgiveness]], [[Religion]], [[Agnosticism]], [[Multiverse]], [[Cognitive bias]], [[Simulation hypothesis]], [[Psychedelics]], [[Big Bang]]
+[[Consciousness]], [[Artificial intelligence]], [[Relationships]], [[Acceptance]], [[Gratitude]], [[Trauma]], [[Forgiveness]], [[Creativity]], [[Religion]], [[Agnosticism]], [[Psychedelics]], [[Multiverse]], [[Extraterrestrial life]], [[Simulation hypothesis]], [[Cognitive bias]]

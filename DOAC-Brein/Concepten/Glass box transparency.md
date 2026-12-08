@@ -17,4 +17,4 @@ afleveringen: 1
 - Als minister van Transport leidde hij 55.000 mensen en $145 mrd; om wantrouwen tegen de overheid te verminderen moest hij transparanter zijn (bijv. eigen video's), maar de bureaucratie was daar niet op ingesteld. — [[0603 - Pete Buttigieg Saving the American Dream Before Time Runs Out]] `1:10:17`
 
 ## Verwant
-[[Electoral College]], [[Time stewardship]], [[Competition]], [[Civic engagement]], [[Populism]], [[Israel-Palestine]], [[Stein's law]], [[Political violence]], [[Gerrymandering]], [[American dream]], [[Policy entrepreneur]], [[Leadership]], [[Dialogue across divides]], [[Decision making]], [[Identity and work]]
+[[Campaign finance]], [[Checks and balances]], [[Dialogue across divides]], [[Identity and work]], [[Founder mindset]], [[National debt]], [[Public dividend]], [[Competition]], [[Billionaire power]], [[Alliances]], [[Artificial intelligence]], [[Credibility]], [[Foreign policy]], [[Conflict of interest]], [[American dream]]

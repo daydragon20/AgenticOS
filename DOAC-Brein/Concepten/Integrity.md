@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 6
+afleveringen: 8
 ---
 # Integrity
 
-*Komt voor in 6 aflevering(en).*
+*Komt voor in 8 aflevering(en).*
 
 ## Hoe gasten het zien
 - In de Marines ook: durven zeggen dat je je niet goed voelt, zodat anderen je kunnen steunen. — [[0069 - Suicidal Drug Addict To Elite Military Commando with Ben Williams]]
@@ -44,9 +44,11 @@ afleveringen: 6
 - Haar advocaat Jim Walden koos integriteit als strategie. Het zien van zijn onvoorwaardelijke integriteit deed haar besluiten zichzelf nooit meer te verloochenen. — [[0273 - How I Manipulated The World's Richest Men “They Lost $100 Million In One]] `1:01:14`
 - De aanklagers wilden dat zij als informant aangaf wie wat deed (sportsbetting, miljardairs, bankiers, beroemdheden). Ze weigerde omdat ze niet het leven van mensen wilde ruïneren om haar eigen keuzes te ontlopen, ook al kreeg ze miljoenen en een uitgestelde vervolging aangeboden. — [[0273 - How I Manipulated The World's Richest Men “They Lost $100 Million In One]] `1:02:46`
 - Carl Jung: de basis van geluk is uitzoeken wat je gelooft en daarnaar leven; de basis van ongeluk is leven tegen je eigen moraal in. Ook de religieuze notie van zonde is volgens Brooks zelfbeschadiging, niet God beledigen. — [[0317 - No. 1 Happiness Expert If Your Friends Get Divorced So Will You! Single F]] `48:35`
+- Zorg ook voor wat niemand ziet (Steve Jobs en het circuitbord, de achterkant van het hek); je self-story schrijft zich door wat je doet, ook als niemand kijkt (Chris Eubank Jr. die de laatste 8 km kreupel rent). — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `01:40:15`
+- De Secret Service zoekt vooral betrouwbaarheid en integriteit: wie liegt over een formulier of een domme fout op zijn negentiende, wordt ook later niet vertrouwd. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]] `44:30`
 - Hij zond sommige interviews niet uit omdat hij twijfelde aan de feiten, bijvoorbeeld een gast die wisselde tussen COVID-19- en SARS-vaccinpatent, een nepexpert over het World Economic Forum en een gast die alleen over de polygraaf sprak. Hij wil niet bewust onjuiste informatie verspreiden. — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]] `32:44`
 - Zijn publieke ervaringen verstevigden zijn geloof; hij ziet het als een strijd tussen goed en kwaad. Een adverteerder (levensverzekeraar) zegde af omdat hij niet adverteert op geloofsgerichte content, wat hij als beïnvloeding ziet. ⚠️ — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]] `1:20:22`
 - Zijn show draait om geen angst voor vragen en niet te tribaal zijn; hij kan zeggen dat hij fouten maakt en verbetert publiekelijk. — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]] `1:24:31`
 
 ## Verwant
-[[Addiction]], [[Resilience]], [[Work-life balance]], [[Purpose]], [[Happiness]], [[Identity]], [[Role model]], [[Emotional regulation]], [[Courage]], [[Growth mindset]], [[Reputation]], [[Persistence]], [[Entrepreneurship]], [[Relationships]], [[Parenting]]
+[[Resilience]], [[Addiction]], [[Identity]], [[Purpose]], [[Parenting]], [[Happiness]], [[Emotional regulation]], [[Work-life balance]], [[Growth mindset]], [[Imposter syndrome]], [[Relationships]], [[Trauma]], [[Confidence]], [[Entrepreneurship]], [[Mindfulness]]

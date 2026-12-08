@@ -20,4 +20,4 @@ afleveringen: 2
 - Tussen ongeveer 19 en 25 jaar jaagt het brein op status om een partner te vinden; daarna volwassen worden betekent beseffen dat dat leeg is. In de dertiger jaren rijpen we en kijken we meer naar waarden, vriendschap en kwaliteit van leven. — [[0215 - The Mindset Doctor The Secret Man Behind The World's Top Performers Steve]] `1:05:20`
 
 ## Verwant
-[[Trauma]], [[Acceptance]], [[Attachment]], [[Small t trauma]], [[Medicalization]], [[Psychoneuroimmunology]], [[Creativity]], [[Limiting belief]], [[Epigenetics]], [[Awareness]], [[Authenticity]], [[Agency]], [[Five Rs]], [[Workaholism]], [[Big T trauma]]
+[[Acceptance]], [[Trauma]], [[Healthy anger]], [[Awareness]], [[Big T trauma]], [[Small t trauma]], [[Limiting belief]], [[Psychoneuroimmunology]], [[Attachment]], [[Authenticity]], [[Trauma-triggering]], [[Creativity]], [[Compassion]], [[ADHD]], [[Workaholism]]

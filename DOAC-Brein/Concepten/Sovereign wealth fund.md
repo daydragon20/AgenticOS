@@ -18,4 +18,4 @@ afleveringen: 1
 - **Eigendomsprogramma voor burgers (Priestley)**: Richt een sovereign wealth fund op voor natuurlijke en strategische bezittingen → Geef elke pasgeborene aandelen die 18 jaar kunnen groeien → Stop de financialization van woningen door grote fondsen → Maak het eenvoudig om een huis, een bedrijf en aandelen te bezitten — [[0587 - Death of the Middle Class Billionaire vs Entrepreneur DEBATE - Daniel Pri]] `36:23`
 
 ## Verwant
-[[Baby bond]], [[Competition]], [[Regulation trade-offs]], [[Bargaining power]], [[K-shaped economy]], [[Hiring]], [[Marginal productivity theory]], [[Middle class]], [[Artificial intelligence]], [[Innovation]], [[Monopoly]], [[Personal agency]], [[Ergodicity]], [[Human flourishing]], [[Universal basic income]]
+[[Competition]], [[Optionality]], [[Innovation]], [[Artificial intelligence]], [[Baby bond]], [[K-shaped economy]], [[Minimum wage]], [[Bargaining power]], [[Ownership]], [[Automation]], [[Regulation trade-offs]], [[Marginal productivity theory]], [[Compound interest]], [[Privilege]], [[Neoliberalism]]

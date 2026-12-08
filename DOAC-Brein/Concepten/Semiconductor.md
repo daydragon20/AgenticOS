@@ -15,4 +15,4 @@ afleveringen: 1
 - Het is volgens Jiang in het strategische belang van de VS om de spanning tussen China en Japan op te voeren, omdat de Taiwanese chipindustrie dan naar de VS verhuist (TSMC bouwt volgens hem een fabriek in Arizona). ⚠️ — [[0615 - Professor Jiang Three Predictions On the Collapse of the World Order]] `1:19:57`
 
 ## Verwant
-[[Geopolitics]], [[Game theory]], [[Globalization]], [[Faith]], [[Supply chain]], [[Artificial intelligence]], [[Demographics]], [[Hegemony]], [[Trauma]], [[Power and empathy]], [[Water scarcity]], [[Meritocracy]], [[Petrodollar]], [[Pax Americana]], [[Choke point]]
+[[Surveillance]], [[Geopolitics]], [[Artificial intelligence]], [[Insurance]], [[Petrodollar]], [[Water scarcity]], [[Supply chain]], [[Power and empathy]], [[Parenting]], [[Meritocracy]], [[Bronze Age collapse]], [[Trauma]], [[Pax Americana]], [[Hegemony]], [[Specialization]]

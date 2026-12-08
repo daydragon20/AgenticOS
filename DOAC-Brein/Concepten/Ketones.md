@@ -24,4 +24,4 @@ afleveringen: 3
 - Het is moeilijk de hersenen te overbelasten met vet of ketonen; suiker plus vet maakt eten zo beloonend dat de regulatie verdwijnt. GLP-1-medicijnen werken daarom krachtig omdat ze de hoeveelheid voedsel verminderen. ⚠️ — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]] `1:11:22`
 
 ## Verwant
-[[Cortisol]], [[Intermittent fasting]], [[Protein]], [[Omega-3]], [[Sleep]], [[Muscle mass]], [[Insulin resistance]], [[Recovery]], [[Grounding]], [[Happiness equation]], [[Fear]], [[Expectation]], [[Fiber]], [[Stem cells]], [[Resistance training]]
+[[Cortisol]], [[Intermittent fasting]], [[Sleep]], [[Protein]], [[Muscle mass]], [[Omega-3]], [[Insulin resistance]], [[Recovery]], [[Circadian rhythm]], [[Added sugar]], [[Expectation]], [[Leptin and ghrelin]], [[Fiber]], [[Blood flow to the brain]], [[Sleep hygiene]]

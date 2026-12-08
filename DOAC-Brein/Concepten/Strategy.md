@@ -1,14 +1,15 @@
 ---
 type: concept
-afleveringen: 6
+afleveringen: 7
 ---
 # Strategy
 
-*Komt voor in 6 aflevering(en).*
+*Komt voor in 7 aflevering(en).*
 
 ## Hoe gasten het zien
 - Gandy ziet zijn sleutelmomenten (Dolce & Gabbana, M&S) als uitkomst van bewuste strategie met een team in plaats van geluk. — [[0102 - David Gandy Highest Paid Male Model Opens Up About Insecurities & Imposte]]
 - Deciem had lange tijd geen strategie ('strategy is overrated') en bleef proberen tot iets werkte; later werd het 'build growth, power good'. — [[0253 - A Billion dollar NIGHTMARE! The Disturbing Drama Behind The Scenes Of A B]]
+- Emoties onder controle houden, situaties doordenken en vooraf uitspelen wat anderen zullen doen. — [[0334 - The Manipulation Expert You're Being Manipulated!, Use Jealousy To Manipu]]
 
 ## Advies
 - **Observeer de besten en stel hun vragen voordat je je route kiest.** — Zo ontdekte Gandy dat succesvolle modellen hun carrière als bedrijf voerden. — [[0102 - David Gandy Highest Paid Male Model Opens Up About Insecurities & Imposte]] `03:37`
@@ -18,6 +19,7 @@ afleveringen: 6
 - **Zeg nee tegen een partner of retailer als de deal tegen je kernvisie ingaat, als je het kunt dragen.** — Dan kun je je intuïtie volgen en een product maken dat echt anders is. — [[0253 - A Billion dollar NIGHTMARE! The Disturbing Drama Behind The Scenes Of A B]] `40:07`
 - **Neem inspiratie uit andere branches dan de jouwe.** — Wie alleen de eigen branche volgt, doet hetzelfde als de grote spelers maar met minder middelen. — [[0253 - A Billion dollar NIGHTMARE! The Disturbing Drama Behind The Scenes Of A B]] `1:35:41`
 - **Speel scenario's van een concurrent door voor je ze tegenkomt.** — Als de dag komt ben je voorbereid en reageer je rustig. — [[0285 - Spotify Founder “Spotify Was A Stupid Idea!” How A 23 Year Old Shy, Under]] `01:04:02`
+- **Speel situaties vooraf door en reageer niet emotioneel.** — Emotie leidt tot slechte strategie. — [[0334 - The Manipulation Expert You're Being Manipulated!, Use Jealousy To Manipu]] `1:42:27`
 
 ## Inzichten
 - Gandy zag een gat in de markt omdat mannelijke modellen nooit de roem en beloning van vrouwelijke supermodellen hadden, en nam hun businessmodel over. — [[0102 - David Gandy Highest Paid Male Model Opens Up About Insecurities & Imposte]] `02:35`
@@ -36,10 +38,14 @@ afleveringen: 6
 - Het boek verkocht slecht (ongeveer 100 lezers, niet genoeg om het voorschot terug te verdienen), maar ze geloofde in het verhaal en zocht een topfilmmaker; ze maakte een shortlist van zeer succesvolle en onverschrokken mensen en koos Aaron Sorkin. — [[0273 - How I Manipulated The World's Richest Men “They Lost $100 Million In One]] `1:13:11`
 - Publieke perceptie loopt 6 tot 12 maanden achter op wat er echt gebeurt; Spotify wist een jaar dat Apple iets zou lanceren en had scenario's doorgespeeld. — [[0285 - Spotify Founder “Spotify Was A Stupid Idea!” How A 23 Year Old Shy, Under]] `01:03:32`
 - Ek's visie verschoof met leeftijd: op 23 was cultuur een tafeltennistafel, op 30 strategie boven cultuur, op 40 is cultuur bijna alles en strategie secundair. — [[0285 - Spotify Founder “Spotify Was A Stupid Idea!” How A 23 Year Old Shy, Under]] `01:13:31`
+- Met een echt doel valt veel op zijn plek en kun je nee zeggen tegen afleiding. Greene wijst de vele aanbiedingen af, bijvoorbeeld een tv-serie van de 48 Laws, omdat hij van tevoren doorspeelt wat het hem kost. — [[0334 - The Manipulation Expert You're Being Manipulated!, Use Jealousy To Manipu]] `32:21`
+- Het leven is een spel van regels en strategie. Wie alleen moraliseert en niet strategiseert is slechts bezig met schijn; Saul Alinsky stelt organiseren centraal. — [[0334 - The Manipulation Expert You're Being Manipulated!, Use Jealousy To Manipu]] `1:39:53`
+- Strategisch zijn betekent emoties beheersen, afstand nemen, doorspelen hoe de ander reageert en de situatie sturen; het tegendeel is domheid, die volgens hem de meeste schade aanricht. — [[0334 - The Manipulation Expert You're Being Manipulated!, Use Jealousy To Manipu]] `1:42:27`
 - White denkt dat hij in boxing wint omdat de sport kapot is, hij weet hoe hij het moet repareren, en de huidige promoters het slecht doen; hij ziet zichzelf twee jaar voor op schema. ⚠️ — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `1:24:36`
 
 ## Protocollen
 - **Gandy's loopbaanstrategie**: Observeer en bevraag de top van je vak → Stel een team samen (agent, PR, partners) → Stop met werk dat niet bij je gewenste positie past → Stel doelen voor drie jaar en pas tactiek aan → Zoek zelf de samenwerkingen die bij je passen en bewijs eerst je waarde (M&S twee jaar) → Start daarna een eigen merk met volledige creatieve controle — [[0102 - David Gandy Highest Paid Male Model Opens Up About Insecurities & Imposte]] `04:41`
+- **Strategisch reageren op provocatie**: Beslis niet te reageren en neem afstand → Vraag wat de ander wil en wat de situatie oplost → Speel door hoe ze reageren op jouw zet → Kies de zet die jou controle geeft → Schrijf een emotionele reactie, bewaar die als concept en lees na een week — [[0334 - The Manipulation Expert You're Being Manipulated!, Use Jealousy To Manipu]] `1:42:27`
 
 ## Verwant
-[[Entrepreneurship]], [[Work-life balance]], [[Resilience]], [[Risk taking]], [[Leadership]], [[Happiness]], [[Imposter syndrome]], [[Team building]], [[Negotiation]], [[Company culture]], [[Self-awareness]], [[Innovation]], [[Parenting]], [[Anxiety]], [[Introversion]]
+[[Entrepreneurship]], [[Resilience]], [[Risk taking]], [[Work-life balance]], [[Self-awareness]], [[Leadership]], [[Happiness]], [[Imposter syndrome]], [[Company culture]], [[Team building]], [[Negotiation]], [[Innovation]], [[Purpose]], [[Parenting]], [[Sustainability]]

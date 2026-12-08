@@ -1,15 +1,17 @@
 ---
 type: concept
-afleveringen: 3
+afleveringen: 5
 ---
 # Domestic violence
 
-*Komt voor in 3 aflevering(en).*
+*Komt voor in 5 aflevering(en).*
 
 ## Hoe gasten het zien
 - Zijn vader sloeg zijn moeder; destijds was er volgens hem geen term of erkenning voor huiselijk geweld. — [[0138 - Terry Crews How My Porn Addiction Nearly Ended My Marriage]]
 - Mannen waren in zijn jeugd fysiek tegen vrouwen; hij worstelt met hoe hij zijn vader daarin laat zien. — [[0177 - Chris Kamara The Untold Heartbreaking Story Of A Football Legend]]
 - Huiselijk geweld met controle waarbij zelfs knuffelen en spreken verboden was; het werk begint pas na het vertrek van de dader. — [[0182 - Alex Scott I’ve Never Told The FULL Truth About My Past]]
+- Volgens de gast gaat het altijd om narcistische daders; het gedrag is nooit te excuseren. — [[0329 - The Narcissism Doctor 1 In 6 People Are Narcissists!, Are Narcissists Bet]]
+- Sexton ziet veel partnergeweld; een uitzonderlijk geval eindigde bijna fataal bij een cliente. — [[0352 - The Divorce Expert 86% of People Who Divorce Remarry! Why Sex Is Causing]]
 
 ## Advies
 - **Zeg wat je moet zeggen op tijd tegen een ouder, niet pas op het sterfbed.** — Hij vindt achteraf dat hij het beter had laten of eerder had gezegd. — [[0177 - Chris Kamara The Untold Heartbreaking Story Of A Football Legend]] `11:32`
@@ -29,6 +31,7 @@ afleveringen: 3
 - Haar vader reageerde alleen met tickets-verzoeken; ze zag in de Elton John-film haar eigen ervaring terug; nadat ze eindelijk een boze reactie durfde te sturen sprak ze hem niet meer. Ze wil hem vooraf over het boek vertellen, zonder hem te willen vernietigen. — [[0182 - Alex Scott I’ve Never Told The FULL Truth About My Past]] `1:29:26`
 - Steven vindt dat het haar verhaal is en dat zij het recht heeft over haar eigen ervaringen te spreken, ongeacht hoe een ander zich daarbij voelt. Alex wil hem toch eerst spreken. ⚠️ — [[0182 - Alex Scott I’ve Never Told The FULL Truth About My Past]] `1:34:40`
 - Ze eindigt het boek met een brief aan haar moeder, zodat die zich bevrijdt van het verleden en niet meer de sterke hoeft te zijn; ze hoopt dat de woorden haar moeder aanzetten tot een eigen weg van genezing, maar die moet ze zelf willen. — [[0182 - Alex Scott I’ve Never Told The FULL Truth About My Past]] `1:36:45`
+- Ze gelooft dat alle huiselijke geweldplegers narcistisch zijn (nul empathie, aanspraakdenken); dit is controversieel in het veld omdat het de focus van het gedrag zou weghalen. Gedrag is onacceptabel, narcisme is geen excuus, en interventieprogramma's werken volgens haar mede daarom slecht. ⚠️ — [[0329 - The Narcissism Doctor 1 In 6 People Are Narcissists!, Are Narcissists Bet]] `1:14:01`
 
 ## Verwant
-[[Therapy]], [[Vulnerability]], [[People pleasing]], [[Trauma]], [[Self-awareness]], [[Anxiety]], [[Pornography addiction]], [[Competition]], [[Accountability]], [[Boundaries]], [[Shame]], [[Intimacy]], [[Twelve-step program]], [[Anger management]], [[Workaholism]]
+[[Self-awareness]], [[Trauma]], [[Therapy]], [[Grief]], [[People pleasing]], [[Boundaries]], [[Shame]], [[Vulnerability]], [[Accountability]], [[Marriage]], [[Parenting]], [[Anxiety]], [[Attraction]], [[Sexual assault]], [[Disclosure]]

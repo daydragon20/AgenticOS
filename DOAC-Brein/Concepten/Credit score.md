@@ -16,4 +16,4 @@ afleveringen: 1
 - Op school leer je niets over geld, krediet of overdrafts. Krept kon later geen eigen krediet krijgen (zelfs voor 200 pond) door een studie-overdraft en moest zijn auto op naam van een zakenpartner zetten. — [[0164 - Krept From Rapper To Building A £17.5 Million Baby Business!]] `49:18`
 
 ## Verwant
-[[Team building]], [[Therapy]], [[Grief]], [[Role model]], [[Mental health]], [[Product development]], [[Authenticity]], [[Overdelivery]], [[Product-market fit]], [[Lifestyle inflation]], [[Trust]], [[Independence]], [[Suicide]], [[Financial literacy]], [[Startup valuation]]
+[[Comfort zone]], [[Mental health]], [[Overdelivery]], [[Suicide]], [[Grief]], [[Avoidance]], [[EISSEIS]], [[Authenticity]], [[Conflict resolution]], [[Independence]], [[Startup valuation]], [[Resilience]], [[Product-market fit]], [[Trust]], [[Team building]]

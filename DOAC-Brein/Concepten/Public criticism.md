@@ -17,4 +17,4 @@ afleveringen: 1
 - Kritiek is veranderd: vroeger waren het vier of vijf lezersbrieven, nu komt het via sociale media en raakt het families. Een familielid van een veel bekritiseerde speler vertelde Moyes hoeveel het gezin eronder lijdt. — [[0213 - David Moyes Reveals The Truth About Managing The Worlds Greatest Teams]] `1:06:12`
 
 ## Verwant
-[[Discipline]], [[Longevity]], [[Gut feeling]], [[Organizational culture]], [[Hiring]], [[Leadership]], [[Decision making]], [[Career]], [[Due diligence]], [[Team culture]], [[Reputation]], [[Owner interference]], [[Work-life balance]], [[Delivering bad news]], [[Resilience]]
+[[Owner interference]], [[Succession]], [[Relationships]], [[Due diligence]], [[Planning]], [[Winning habit]], [[Leadership]], [[Career]], [[Reputation]], [[Resilience]], [[Team culture]], [[Work-life balance]], [[Delivering bad news]], [[Team vs individual]], [[Gut feeling]]

@@ -32,4 +32,4 @@ afleveringen: 2
 - **Zinnen voor verboden eten**: Zeg: 'ik kan elke dag chocola hebben, voor de rest van mijn leven'. → Zeg: 'ik kies ervoor nee te zeggen en ik kies ervan te houden'. — [[0282 - The No.1 Celebrity Therapist The WEIRD Trick To Get Your Sex Life Back, F]] `1:02:15`
 
 ## Verwant
-[[Self-esteem]], [[Self-forgiveness]], [[Cortisol]], [[Fight or flight]], [[Psychological safety]], [[Purpose]], [[Nervous system]], [[Gratitude]], [[Self-compassion]], [[Anxiety]], [[Procrastination]], [[Behavioral activation]], [[Trauma]], [[Panic attack]], [[Reappraisal]]
+[[Self-esteem]], [[Cortisol]], [[Emotional regulation]], [[Visualization]], [[Purpose]], [[Stuck]], [[Behavioral activation]], [[Procrastination]], [[Reappraisal]], [[Self-compassion]], [[Psychological safety]], [[Habit]], [[5 Second Rule]], [[Anxiety]], [[Trauma]]

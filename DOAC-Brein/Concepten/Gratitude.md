@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 54
+afleveringen: 59
 ---
 # Gratitude
 
-*Komt voor in 54 aflevering(en).*
+*Komt voor in 59 aflevering(en).*
 
 ## Hoe gasten het zien
 - Dankbaarheid voor wat je nu hebt, ongeacht hoeveel; volgens Steven onverenigbaar met verlangen en een bron van groei van wat je al hebt. — [[0002 - E2 Happiness, Meditation & Weird Wins]]
@@ -49,6 +49,8 @@ afleveringen: 54
 - Ongemak en contrast met comfort maken dankbaarheid voor gewone dingen (warm water) voelbaar. — [[0295 - The Exercise Expert This Popular Lifestyle Is Killing 1 Person Every 33 S]]
 - Dankbaarheid ontvangen heeft het sterkste effect op welzijn, geven helpt ook. — [[0313 - The Fitness Scientist Even A Little Alcohol Is Hurting Your Health!, Late]]
 - Dankbaarheidslijstjes en contemplatie van je dankbronnen tegen de negativiteitsbias. — [[0317 - No. 1 Happiness Expert If Your Friends Get Divorced So Will You! Single F]]
+- Carr noemt dankbaarheid de moeder van alle deugden en een manier om de wereld te herkaderen; denk aan wat je over 30 jaar zou betalen om nu zo gezond te zijn. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]]
+- Dankbaar voor podcasts en online bronnen die hem begeleiding gaven toen niemand in zijn omgeving dat kon. — [[0347 - Russ Cook (Hardest Geezer) I Haven't Told The Whole Truth About Africa!,]]
 - Het verschil tussen goede mensen en mensen die worstelen is volgens hem een goed gevoel van dankbaarheid. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]]
 - Gratitude geven én ontvangen, niet alleen opsommen wat goed is. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]]
 - Een bedankje laat zien dat je de moeite waardeert en plant zaadjes voor later. — [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]]
@@ -104,6 +106,9 @@ afleveringen: 54
 - **Zoek regelmatig vrijwillig ongemak en nieuwe ervaringen buiten je comfortzone, groot en klein.** — Het geeft perspectief, dankbaarheid en leert je wat je kunt. — [[0295 - The Exercise Expert This Popular Lifestyle Is Killing 1 Person Every 33 S]] `56:01`
 - **Geef en ontvang dankbaarheid.** — Sterkste effect op welzijn en HRV. — [[0313 - The Fitness Scientist Even A Little Alcohol Is Hurting Your Health!, Late]] `1:30:11`
 - **Oefen dankbaarheid door de bronnen van je dankbaarheid te overpeinzen.** — Tegenwicht tegen de negativiteitsbias. — [[0317 - No. 1 Happiness Expert If Your Friends Get Divorced So Will You! Single F]] `54:19`
+- **Oefen dankbaarheid door je te realiseren wat je bezit.** — Het herkadert je wereld en bestrijdt gewenning en 'life dysmorphia'. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `02:36`
+- **Verlicht een harde situatie met kleine dingen.** — Het neemt de hardheid niet weg maar vermindert stress; minder stress is beter dan meer. — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `2:15:16`
+- **Wees dankbaar voor ex-partners en houd contact over wat blijft.** — Ego en boosheid sloopt waardevolle relaties; je bent mede gevormd door je ex. — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `2:48:05`
 - **Wees dankbaar en blijf nederig, ook als je succes of een titel hebt.** — Dankbaarheid scheidt volgens hem goede mensen van worstelende mensen; hoogmoed maakt besturen onmogelijk. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `1:40:56`
 - **Neem eens per dag tijd om uit de rolmodus te stappen.** — Je kernzelf en diepste verlangens komen zo naar boven. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `1:52:19`
 - **Draag rouw in de ene hand en dankbaarheid in de andere.** — Daar zit volgens Kerr de vrede in. — [[0625 - What Do 1,500 Dying Patients Reveal About Love, Regret & The Afterlife]] `1:01:23`
@@ -201,6 +206,13 @@ afleveringen: 54
 - De Dalai Lama zei tegen Brooks: wil je blijvende voldoening, wil dan wat je hebt in plaats van te hebben wat je wilt. — [[0317 - No. 1 Happiness Expert If Your Friends Get Divorced So Will You! Single F]] `29:56`
 - We hebben een negativiteitsbias: we letten disproportioneel op negatieve dingen, nuttig voor overleving. Tegenwicht is contempleren wat je dankbaar maakt; gratitude lijstjes helpen daarbij. — [[0317 - No. 1 Happiness Expert If Your Friends Get Divorced So Will You! Single F]] `54:19`
 - Wie zijn geloof verliet hoeft de oefening niet te verliezen: gebed als dankbaarheid kan blijven. Volgens de data keren mensen met de leeftijd vaak terug naar interesse in hun geloof, maar niet in dezelfde kindvorm. ⚠️ — [[0317 - No. 1 Happiness Expert If Your Friends Get Divorced So Will You! Single F]] `55:25`
+- Dankbaarheid helpt: je zou in de toekomst alles wat je bezit geven om nu zo jong en gezond te zijn. Wij lijden aan 'life dysmorphia': ons leven is objectief nooit beter geweest maar voelt subjectief slechter door gewenning en afgunst. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `02:04`
+- Het tegenovergestelde van dankbaarheid is wrok; Nietzsche: als je denkt dat iemand je leven heeft verpest, heb je gelijk, het ben jij. Ambitie is zelf actie ondernemen om de kloof te dichten; recht (entitlement) is denken dat het andermans probleem is. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `50:05`
+- In zijn tijd bij de SEALs was Jocko uit balans maar het gezin bleef in balans doordat zijn vrouw de thuisfront overnam (financiën, kinderen, reparaties). Dat is teamwerk volgens het principe 'cover and move' en verdient grote waardering. — [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]] `1:41:23`
+- Ook wie weinig keuze heeft (fabriek, twee banen) kan de manier veranderen waarop hij met stress omgaat: voeg niet nog een obsessie toe ('mijn leven blijft hard, mijn kinderen gaan verhongeren'), want die stress is zelfgemaakt. Mo adviseert eerst dankbaarheid voor wie niet in oorlog of armoede leeft. — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `1:08:42`
+- Een romantische relatie bestaat uit meer dan liefde: Mo's lijstje 'PP rfcs': partnership, passion, romance, friendship, companionship, tenderness, support. Als het romantische deel niet werkt hoeven de andere delen niet te eindigen; hij is nog dagelijks dankbaar en in contact met zijn ex-vrouw na 27 jaar samen. — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `2:46:27`
+- Podcasts (Joe Rogan, Jordan Peterson) gaven hem de begeleiding die hij in zijn directe omgeving miste; hij is dankbaar dat online bronnen dit mogelijk maken. — [[0347 - Russ Cook (Hardest Geezer) I Haven't Told The Whole Truth About Africa!,]] `29:01`
+- Zijn moeder gaf hem de raad dat hij blij moet zijn dat hij zijn brood kan verdienen; dat houdt je nederig, want voor veel mensen is dat al moeilijk. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `40:59`
 - Het verschil tussen goede mensen en mensen die worstelen is volgens hem een goed gevoel van dankbaarheid; zijn grootmoeder zei hem ook niet te groot voor zijn broek te worden, omdat een titel je niet beter maakt en je dan niet meer democratisch kunt besturen. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `1:40:25`
 - James Hollis' regel: shut up (gratitude, er lijdt altijd iemand meer), suit up (voorbereiding en zorg voor jezelf) en show up (rollen vervullen); plus eens per dag uit de rolmodus stappen om je onbewuste te laten spreken. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `1:50:17`
 - Een goede aanvrager had een specifieke vraag, deed huiswerk, vroeg om vijf minuten, bedankte, en bood zelf waarde aan; Seelig huurde hem daarop in als onderzoeksassistent en wijdde een hoofdstuk aan hem. — [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]] `22:21`
@@ -224,4 +236,4 @@ afleveringen: 54
 - **Shut up, suit up, show up**: Shut up: oefen dankbaarheid, er lijdt altijd iemand meer → Suit up: verzorg je gezondheid en bereid je voor → Show up: vervul je rollen voor de wereld → Eens per dag uit rol stappen voor jezelf — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `1:50:17`
 
 ## Verwant
-[[Resilience]], [[Relationships]], [[Happiness]], [[Grief]], [[Authenticity]], [[Leadership]], [[Social media]], [[Anxiety]], [[Loneliness]], [[Parenting]], [[Identity]], [[Purpose]], [[Meditation]], [[Depression]], [[Sleep]]
+[[Resilience]], [[Relationships]], [[Happiness]], [[Grief]], [[Authenticity]], [[Anxiety]], [[Purpose]], [[Parenting]], [[Leadership]], [[Loneliness]], [[Social media]], [[Depression]], [[Identity]], [[Entrepreneurship]], [[Meditation]]

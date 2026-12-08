@@ -49,4 +49,4 @@ afleveringen: 2
 - **Azijn voor de maaltijd**: Meng een eetlepel azijn met een hoog glas water → Drink dit voor de maaltijd, verdund en niet als shot → Eet daarna de maaltijd gewoon — [[0243 - The Scary New Research On Sugar & How They Made You Addicted To It! Jessi]] `1:10:02`
 
 ## Verwant
-[[Calorie counting]], [[Exercise]], [[Intermittent fasting]], [[Artificial sweetener]], [[Plant diversity]], [[Coffee]], [[Vitamin supplement]], [[Probiotics]], [[Gut-brain axis]], [[Ultra-processed food]], [[Circadian rhythm]], [[Food industry lobbying]], [[Ketogenic diet]], [[Fermented food]], [[Blastocystis]]
+[[Exercise]], [[Calorie counting]], [[Gut-brain axis]], [[Circadian rhythm]], [[Artificial sweetener]], [[Ketogenic diet]], [[Epidemiology]], [[Gluten intolerance]], [[Sugar]], [[Fermented food]], [[Vitamin supplement]], [[Coffee]], [[Food industry lobbying]], [[ADHD]], [[Olive oil]]

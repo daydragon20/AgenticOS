@@ -18,4 +18,4 @@ afleveringen: 1
 - Beide partners droegen bij: zij wilde een stabiele, betrouwbare man zonder te beseffen dat ze onbewust viel voor de man die hij was, hij wilde haar gelukkig maken en spanning voorkomen, terwijl spanning juist vuur geeft. — [[0057 - E56 She Cheated On Me and Thats Not All - with Dr. Aria]] `01:07:12`
 
 ## Verwant
-[[Monogamy]], [[Ego]], [[Mindfulness]], [[Grief]], [[Marriage]], [[Desire]], [[Forgiveness]], [[Cognitive defusion]], [[Intimacy]], [[Prefrontal cortex]], [[Authenticity]], [[First principles thinking]], [[Social script]], [[Emotional awareness]], [[Attachment to outcomes]]
+[[Emotional regulation]], [[Forgiveness]], [[Social script]], [[Mindfulness]], [[Ego]], [[Attachment to outcomes]], [[Grief]], [[Acceptance]], [[Emotional awareness]], [[Cognitive defusion]], [[Authenticity]], [[Infidelity]], [[Resilience]], [[Love]], [[Intimacy]]

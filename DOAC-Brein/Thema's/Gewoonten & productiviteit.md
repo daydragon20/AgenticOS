@@ -3,16 +3,21 @@ type: thema
 ---
 # Gewoonten & productiviteit
 
-30 afleveringen.
+35 afleveringen.
 
 ## Kernconcepten
-[[Motivation]], [[Loneliness]], [[Habit]], [[Gratitude]], [[Sleep]], [[Resilience]], [[Trauma]], [[Intrinsic motivation]], [[Self-awareness]], [[Anxiety]], [[Exercise]], [[Procrastination]], [[Values]], [[Social media]], [[Stress]], [[Addiction]], [[Self-compassion]], [[Circadian rhythm]], [[Burnout]], [[Consistency]], [[Mindset]], [[Comfort zone]], [[Fear of failure]], [[Identity]], [[Cortisol]], [[Dopamine]], [[Imposter syndrome]], [[Goal setting]], [[Neuroplasticity]], [[Extrinsic motivation]], [[Social connection]], [[Opportunity cost]], [[Purpose]], [[Multitasking]], [[Grief]], [[Time management]], [[Compound interest]], [[Authenticity]], [[Status]], [[Journaling]]
+[[Motivation]], [[Loneliness]], [[Habit]], [[Gratitude]], [[Sleep]], [[Resilience]], [[Trauma]], [[Burnout]], [[Anxiety]], [[Procrastination]], [[Stress]], [[Intrinsic motivation]], [[Self-awareness]], [[Comfort zone]], [[Exercise]], [[Values]], [[Social media]], [[Addiction]], [[Self-compassion]], [[Circadian rhythm]], [[Imposter syndrome]], [[Consistency]], [[Social connection]], [[Opportunity cost]], [[Purpose]], [[Mindset]], [[Fear of failure]], [[Identity]], [[Grief]], [[Cortisol]], [[Dopamine]], [[Psychological safety]], [[Goal setting]], [[Neuroplasticity]], [[Extrinsic motivation]], [[Multitasking]], [[Time management]], [[Compound interest]], [[Authenticity]], [[Status]]
 
 ## Afleveringen
 - [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]]
 - [[0624 - Neuroscientist Dr Sahar Yousef How to Break Phone Addiction and Focus]]
 - [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]]
 - [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]]
+- [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]]
+- [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]]
+- [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]]
+- [[0336 - George Heaton (Represent Founder) From My Garden Shed To $100m Business E]]
+- [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]]
 - [[0316 - The Mental Health Doctor “Sitting Is Increasing Your Anxiety!”, Your Phon]]
 - [[0313 - The Fitness Scientist Even A Little Alcohol Is Hurting Your Health!, Late]]
 - [[0304 - Mel Robbins Saying These 2 Words Will Fix Your Anxiety! The New Trick For]]

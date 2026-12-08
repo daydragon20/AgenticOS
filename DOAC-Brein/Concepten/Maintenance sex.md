@@ -13,4 +13,4 @@ afleveringen: 1
 - Erotische stellen hebben veel onderhoudsseks en af en toe iets bijzonder hots. Ze zien elkaar als mensen met eigen erotische binnenwereld en voelen zich daardoor niet bedreigd. — [[0305 - Esther Perel (Love & Sex Expert) Why Men Love Porn More Than Their Partne]] `1:50:49`
 
 ## Verwant
-[[Attachment]], [[Sexual communication]], [[Eroticism]], [[Interdependence]], [[Relationship]], [[Ambiguous loss]], [[Pornography]], [[Desire]], [[Gender socialization]], [[Free play]], [[Uncertainty tolerance]], [[Conflict]], [[Security vs freedom]], [[Play]], [[Trauma]]
+[[Sexual desire gender bias]], [[Negative sentiment override]], [[Pursuer-distancer dynamic]], [[Interdependence]], [[Loneliness]], [[Uncertainty tolerance]], [[Ambiguous loss]], [[Gender socialization]], [[Conflict]], [[Bids for connection]], [[Attachment]], [[Pornography]], [[Figure-eight loop]], [[Relational pattern]], [[Novelty]]

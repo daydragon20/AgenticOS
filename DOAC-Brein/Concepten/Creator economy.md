@@ -21,4 +21,4 @@ afleveringen: 3
 - De beste 'creators' die merken bouwen verbeteren iets wat al bestaat voor hun publiek, in plaats van hun logo op bestaand product te zetten. Voorbeelden: Kylie Jenner met Kylie Cosmetics en MrBeast met Feastables en Beast Burger. Hij zou in zo'n creator, in een nichespecialist (James Perse en zwarte t-shirts) en in iemand die een duur kwaliteitsproduct betaalbaar maakt (een goedkopere Shure-microfoon) investeren. — [[0245 - Shopify President How To Become A Millionaire For The Price Of A Starbuck]] `1:06:16`
 
 ## Verwant
-[[Personal branding]], [[Boundaries]], [[Empathy]], [[Authenticity]], [[Privacy]], [[Resilience]], [[Parenting]], [[Communication]], [[Therapy]], [[Product-market fit]], [[Intellectual property]], [[Overjustification effect]], [[Purpose]], [[Grief]], [[Alcohol]]
+[[Communication]], [[Boundaries]], [[Parenting]], [[Personal branding]], [[Authenticity]], [[Resilience]], [[Empathy]], [[Privacy]], [[Product-market fit]], [[Therapy]], [[Forgiveness]], [[Boxing]], [[Alcohol]], [[Mental health]], [[Purpose]]

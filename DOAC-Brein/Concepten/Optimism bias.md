@@ -21,4 +21,4 @@ afleveringen: 2
 - Pessimisme is een symptoom van depressie: bij ernstige depressie is de toekomstverwachting te somber, bij milde depressie is er geen bias in beide richtingen. — [[0211 - No.1 Neuroscientist Age 30 to 50 Will Be Your Unhappiest, Here's How To F]] `1:01:37`
 
 ## Verwant
-[[Leadership]], [[Innovation]], [[Resilience]], [[Relationships]], [[Crisis leadership]], [[Purpose]], [[Entrepreneurial mindset]], [[Grief]], [[People pleasing]], [[Passion]], [[Network effects]], [[Sexual abuse]], [[Financial independence]], [[Naivety as advantage]], [[Shyness]]
+[[Relationships]], [[Innovation]], [[Leadership]], [[Resilience]], [[Comfort zone]], [[Forgiveness]], [[Crisis leadership]], [[Cancer]], [[People pleasing]], [[Public speaking]], [[Purpose]], [[Grief]], [[Customer feedback]], [[Consent education]], [[Self-belief]]

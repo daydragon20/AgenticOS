@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 3
+afleveringen: 4
 ---
 # Recruitment
 
-*Komt voor in 3 aflevering(en).*
+*Komt voor in 4 aflevering(en).*
 
 ## Hoe gasten het zien
 - Een sleutelfiguur aantrekken (Adrian Newey) wekt vertrouwen en trekt meer talent aan. — [[0186 - Christian Horner The Truth Behind Red Bull Racing's Success!]]
@@ -25,6 +25,8 @@ afleveringen: 3
 - Chelsea haalde in een transferperiode veel dure spelers met lange contracten; Lampard noemt dat onervaren en naief, maar de intenties van de eigenaren goed. Hij vindt dat er tijd moet zijn en dat de spelers talent hebben. ⚠️ — [[0263 - Frank Lampard Finally Speaks Out About What REALLY Happened At Chelsea (E]] `57:44`
 - Goede recruitment begint met identiteit: welk spel wil de club spelen, welke trainer past daarbij, en dan een gezamenlijke keuze van eigenaar, directeur voetbalzaken, trainer en data-analyse, inclusief de persoonlijkheid van de speler. — [[0263 - Frank Lampard Finally Speaks Out About What REALLY Happened At Chelsea (E]] `1:02:24`
 - Een snelle en meedogenloze competitie straft stilstand: een topclub komt niet vanzelf terug in de Champions League, zoals Arsenal jaren moest werken voor terugkeer. — [[0263 - Frank Lampard Finally Speaks Out About What REALLY Happened At Chelsea (E]] `1:06:29`
+- CIA rekruteerde hem na een algoritme op overheidswebsites: een pop-up tijdens zijn sollicitatie bij het Peace Corps en een telefoontje binnen 24 uur. Het wervingsproces duurde 9 maanden in plaats van de gebruikelijke 18, omdat hij al een groot overheidsdossier had. — [[0330 - CIA Spy Leave The USA Before 2030!, Why You Shouldn't Trust Your Gut!, I]] `26:25`
+- CIA zocht in 2007, na de 9/11-commissie, meer diverse rekruten dan Ivy League-blanken; zijn etniciteit speelde mee. — [[0330 - CIA Spy Leave The USA Before 2030!, Why You Shouldn't Trust Your Gut!, I]] `34:39`
 - Volgens Fernandes was de grootste fout van de club die van manager tot manager van strategie wisselde: spelers die bij de ene manager passen, passen niet bij de volgende, en de selectie moet telkens opnieuw. — [[0583 - Bruno Fernandes Roy Keane Twisted My Words. They Offered Me £200M, I Said]] `28:21`
 - Karakter is belangrijker dan kwaliteit in recrutering: kwaliteiten heeft elke speler bij een topclub, maar karakter bepaalt hoe je reageert op een dip en of je anderen optilt. — [[0583 - Bruno Fernandes Roy Keane Twisted My Words. They Offered Me £200M, I Said]] `29:23`
 - Spelers moeten naar de club willen omdat ze het project geloven, niet omdat het een grote naam is. Klopp en Pep slaagden doordat ze spelers kozen die bij hun systeem en club pasten. — [[0583 - Bruno Fernandes Roy Keane Twisted My Words. They Offered Me £200M, I Said]] `30:23`
@@ -34,4 +36,4 @@ afleveringen: 3
 - **Een falend team ombuigen (Horners aanpak bij Red Bull)**: Luister enkele maanden en loop rond om je eigen beeld te vormen → Identificeer waar talent zit en waar een blamecultuur samenwerking blokkeert → Haal een leidinggevende technische topfiguur binnen die richting geeft → Bouw collectieve verantwoordelijkheid en duidelijke doelen op → Trek verder talent aan, ruim een paar zwakke plekken op en zorg voor een eigenaar die stabiliteit geeft → Weiger tevreden te zijn met de 'verwachte' positie — [[0186 - Christian Horner The Truth Behind Red Bull Racing's Success!]] `24:06`
 
 ## Verwant
-[[Leadership]], [[Team culture]], [[Delegation]], [[Comfort zone]], [[Resilience]], [[Work ethic]], [[Parenting]], [[Youth in leadership]], [[Complacency]], [[Adaptability]], [[Continuous improvement]], [[Blame culture]], [[Innovation]], [[Anxiety]], [[Philanthropy]]
+[[Leadership]], [[Parenting]], [[Comfort zone]], [[Delegation]], [[Motivation]], [[Anxiety]], [[Resilience]], [[Work-life balance]], [[Team culture]], [[Work ethic]], [[Visualization]], [[Philanthropy]], [[Innovation]], [[Youth in leadership]], [[Pressure management]]

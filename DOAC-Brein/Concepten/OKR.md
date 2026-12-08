@@ -19,4 +19,4 @@ afleveringen: 1
 - **OKR voor je huwelijk**: Bepaal het objectief: een lang, duurzaam, gelukkig en vervullend huwelijk. → Splits in geest, lichaam en ziel. → Maak meetbare resultaten als gewoontes (bijvoorbeeld elkaar vragen hoe de dag was en luisteren, dagelijks iets nieuws leren en aan elkaar leren, samen mediteren, intimiteit, persoonlijke ruimte, 30 minuten sporten). → Zet ze in een gewoontelijst in je dagboek en vink elke avond af. — [[0055 - Overcoming Depression, Burnout, Anxiety and Insomnia with Dan Murray-Sert]] `01:32:20`
 
 ## Verwant
-[[Personal branding]], [[Insomnia]], [[Default mode network]], [[Sleep]], [[Gratitude]], [[Omega-3]], [[Intrinsic motivation]], [[Psychedelics]], [[Ikigai]], [[Anxiety]], [[Company values]], [[Walking]], [[Entrepreneurship]], [[Imposter syndrome]], [[B vitamins]]
+[[Psychedelics]], [[Relationships]], [[Intrinsic motivation]], [[Sleep]], [[Ikigai]], [[Antioxidant]], [[Personal branding]], [[Company values]], [[Anxiety]], [[Imposter syndrome]], [[Nutrition]], [[Habit formation]], [[Fear of death]], [[Failure]], [[Happiness]]

@@ -18,4 +18,4 @@ afleveringen: 1
 - Kinderen zijn nieuwsgierig; ouders die zeggen 'niet staren' leren hen dat er iets mis is. Beter dat kinderen vragen stellen, zegt Lauren, en dat je er open over bent. — [[0267 - Shocking TRUE Story “I Lost Both Of My Legs Because Of A Tampon” (Health]] `1:16:21`
 
 ## Verwant
-[[Forgiveness]], [[Toxic shock syndrome]], [[Prosthetics]], [[Peer support]], [[Tampon safety]], [[Purpose]], [[Sepsis]], [[Suicidal ideation]], [[Amputation]], [[Family trauma]], [[Women's health advocacy]], [[Vulnerability]], [[Healthcare inequality]], [[Depression]], [[Hyperbaric oxygen therapy]]
+[[Amputation]], [[Forgiveness]], [[Family trauma]], [[Hyperbaric oxygen therapy]], [[Vulnerability]], [[Suicidal ideation]], [[Peer support]], [[Purpose]], [[Women's health advocacy]], [[Healthcare inequality]], [[Toxic shock syndrome]], [[Tampon safety]], [[Resilience]], [[Depression]], [[Acceptance]]

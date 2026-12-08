@@ -13,4 +13,4 @@ afleveringen: 1
 - Ze bouwde Dermalogica niet om te verkopen maar als langetermijnspel: zelfgefinancierd op 14.000 dollar, zeer winstgevend, tot een overname door Unilever in 2015. Ze is er nog betrokken als chief visionary en zegt wat ze denkt, ook als niemand luistert, zodat ze weet dat ze het gezegd heeft. — [[0151 - Dermalogica Founder Building A Billion Dollar Business While Looking Afte]] `37:29`
 
 ## Verwant
-[[Persistence]], [[Self-love]], [[Insomnia]], [[Brand]], [[Product design]], [[Purpose]], [[Sacrifice]], [[Therapy]], [[Relationship]], [[Grief]], [[Marketing]], [[Boundaries]], [[Customer loyalty]], [[Financial independence]], [[Leadership]]
+[[Exit strategy]], [[Succession]], [[Purpose]], [[Feedback]], [[Grief]], [[Validation]], [[Self-care]], [[Boundaries]], [[Courage]], [[Disruption]], [[Self-awareness]], [[Parenting]], [[Friendship]], [[Career]], [[Leadership]]

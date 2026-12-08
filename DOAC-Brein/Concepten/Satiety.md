@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 5
+afleveringen: 6
 ---
 # Satiety
 
-*Komt voor in 5 aflevering(en).*
+*Komt voor in 6 aflevering(en).*
 
 ## Hoe gasten het zien
 - Verzadiging; eiwit, vezels en heel voedsel verhogen die, vloeibare suiker niet. — [[0218 - The Weight Loss Scientist You've Been LIED To About Calories, Dieting & L]]
@@ -12,6 +12,7 @@ afleveringen: 5
 - Het verzadigingsmechanisme met hormonen dat zegt 'stop met eten'; bij zijn UPF-dieet bleven zijn hongerhormonen aan het eind van de maaltijd hoog. — [[0292 - The Junk Food Doctor This Food Is Worse Than Smoking! & This Diet Prevent]]
 - Verzadiging per calorie; onverwerkt eten vult meer, sterk verwerkt eten vult veel minder. — [[0295 - The Exercise Expert This Popular Lifestyle Is Killing 1 Person Every 33 S]]
 - Eiwit activeert peptide YY, vet cholecystokinine en maaguitrekking geeft een stopsignaal; geraffineerde koolhydraten en frisdrank activeren dat nauwelijks. — [[0318 - The Fasting Doctor “Fasting Cures Obesity!”, This Controversial New Drug]]
+- Het gevoel van verzadiging; volgens Paul Kenny heeft de hersenen naast het beloningssysteem een apart verzadigingssysteem dat ultrabewerkt voedsel uitschakelt en dat de middelen weer aanzetten. — [[0346 - Ozempic Expert Ozempic Increases This Disease By A Factor Of 9! They're L]]
 
 ## Advies
 - **Gebruik eiwit en vezels om verzadigd te blijven.** — Eiwit verteert langzaam en kost veel energie. — [[0218 - The Weight Loss Scientist You've Been LIED To About Calories, Dieting & L]] `43:04`
@@ -20,6 +21,7 @@ afleveringen: 5
 - **Geef voorrang aan eiwit, vezels en water als je meer verzadiging wilt.** — Dit zijn de drie dingen die voedsel verzadigend maken; eiwit is het meest verzadigend en voor mensen met gezonde nieren geen zorg. — [[0223 - The No.1 Health Expert The One Food (WE ALL EAT) That's Slowly Hurting Us]] `43:15`
 - **Kies onverwerkt eten met weinig ingrediënten en eet verzadigend voedsel.** — Onverwerkt voedsel verzadigt meer per calorie, waardoor je minder eet (500 kcal minder per dag in de NIH-studie). — [[0295 - The Exercise Expert This Popular Lifestyle Is Killing 1 Person Every 33 S]] `46:13`
 - **Ga na bij overgewicht niet voor calorieen tellen maar voor het beheersen van honger en hormonen.** — Zo blijft insuline laag en heb je minder honger zonder wilskracht. — [[0318 - The Fasting Doctor “Fasting Cures Obesity!”, This Controversial New Drug]] `07:12`
+- **Eet langzamer en tot ± 80% vol, gebruik kleine hapjes uit verschillende gerechten door elkaar (Japanse methode).** — Het lichaam heeft tijd nodig om volheid te voelen; het vertraagt het eten. — [[0346 - Ozempic Expert Ozempic Increases This Disease By A Factor Of 9! They're L]] `1:01:25`
 
 ## Inzichten
 - Een studie van Alexandra Johnstone (Rowett Institute, Aberdeen) liet deelnemers dezelfde calorieen eten, vooral bij ontbijt of vooral bij avondeten. Het gewichtsverlies was gelijk; wie vroeg meer at voelde zich overdag minder hongerig. — [[0218 - The Weight Loss Scientist You've Been LIED To About Calories, Dieting & L]] `36:51`
@@ -44,9 +46,15 @@ afleveringen: 5
 - Eten gaat gepaard met een terugkoppeling (GLP-1) die tijd nodig heeft; heel snel eten geeft het systeem mogelijk te weinig tijd om je tegen te houden. ⚠️ — [[0318 - The Fasting Doctor “Fasting Cures Obesity!”, This Controversial New Drug]] `51:07`
 - Voedsel is niet alleen energie maar ook instructie: het bepaalt via hormonen wat het lichaam doet. — [[0318 - The Fasting Doctor “Fasting Cures Obesity!”, This Controversial New Drug]] `52:10`
 - Calorieen tellen kan voor sommigen werken (denk aan personal trainers), maar het blijft eerste-orde-denken; het tweede-orde-denken vraagt waarom je honger hebt en waarom calorieen direct in opslag gaan. — [[0318 - The Fasting Doctor “Fasting Cures Obesity!”, This Controversial New Drug]] `01:11:58`
+- Het lichaam maakt na eten GLP-1 aan, een natuurlijk stopsignaal dat enkele minuten blijft. De middelen simuleren GLP-1 maar blijven een week in het lichaam, dus je systeem zegt de hele tijd dat je vol zit. — [[0346 - Ozempic Expert Ozempic Increases This Disease By A Factor Of 9! They're L]] `10:14`
+- Drie theorieën over de hersenen: (1) de middelen dempen het beloningssysteem, wat risico's op depressie en suïcidale gedachten geeft (FDA-waarschuwing); (2) ze 'resetten' voorkeuren naar gezondere (Aurelio Galli); (3) ze zetten het verzadigingssysteem harder aan zonder de beloning te dempen (Paul Kenny). ⚠️ — [[0346 - Ozempic Expert Ozempic Increases This Disease By A Factor Of 9! They're L]] `18:28`
+- Paul Kenny's 'Cheesecake Park'-experiment: ratten met natuurlijk rattenvoer eten precies genoeg; krijgen ze Amerikaans eten (cheesecake, spek, Snickers) dan raken ze binnen weken obees, verliezen verzadiging en blijven eten ondanks elektrische schokken. Als het natuurlijke voer terugkomt weigeren ze het en verhongeren bijna. — [[0346 - Ozempic Expert Ozempic Increases This Disease By A Factor Of 9! They're L]] `23:40`
+- Het eten dat we eten ondermijnt ons gevoel van verzadiging; de middelen herstellen dat gevoel, ze lossen dus een kunstmatig probleem kunstmatig op (Michael Lowe), terwijl het voedselsysteem het eigenlijke probleem is. — [[0346 - Ozempic Expert Ozempic Increases This Disease By A Factor Of 9! They're L]] `27:17`
+- In Japanse scholen werkt wettelijk een gekwalificeerde voedingsdeskundige, is verwerkt eten verboden, wordt alles dagelijks vers gekookt, is meebrengen van lunch niet toegestaan, leren kinderen tot 80% vol te eten (hara hachi bu) en eten ze in kleine hapjes afwisselend van verschillende gerechten, wat de eetsnelheid vertraagt. — [[0346 - Ozempic Expert Ozempic Increases This Disease By A Factor Of 9! They're L]] `1:00:23`
 
 ## Protocollen
 - **Verzadigingschecklist**: Eiwit prioriteren → Vezels toevoegen → Voedsel met veel water kiezen en op dorst letten — [[0223 - The No.1 Health Expert The One Food (WE ALL EAT) That's Slowly Hurting Us]] `43:15`
+- **Japanse schoollunch-principes**: Gekwalificeerde voedingsdeskundige ontwerpt de maaltijd → Alles verse bereiding op dezelfde dag, geen verwerkt voedsel → Vijf kleine onderdelen per maaltijd → Wissel af tussen onderdelen en eet tot 80% vol → Leer kinderen waarom (bijv. calcium) elke voedingsgroep belangrijk is — [[0346 - Ozempic Expert Ozempic Increases This Disease By A Factor Of 9! They're L]] `1:00:23`
 
 ## Verwant
-[[Ultra-processed food]], [[Exercise]], [[Intermittent fasting]], [[Obesity]], [[Protein]], [[Leptin]], [[Genetics]], [[Ketogenic diet]], [[Metabolism]], [[Weight stigma]], [[Food environment]], [[Added sugar]], [[Cortisol]], [[Insulin resistance]], [[Dietary fiber]]
+[[Exercise]], [[Ultra-processed food]], [[Obesity]], [[Intermittent fasting]], [[Weight stigma]], [[Added sugar]], [[Ketogenic diet]], [[Genetics]], [[Protein]], [[Metabolism]], [[Food environment]], [[Muscle mass]], [[Leptin]], [[Cortisol]], [[Insulin resistance]]

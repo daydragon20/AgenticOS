@@ -16,4 +16,4 @@ afleveringen: 1
 - Infrarood zit in zonlicht, vuur en gloeilampen en dringt enkele centimeters door en voedt mitochondrien; LED en halogeen geven dit niet. ⚠️ — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]] `1:41:08`
 
 ## Verwant
-[[REM sleep]], [[Nicotine]], [[Probiotic]], [[Sleep]], [[Chronotype]], [[Circadian rhythm]], [[Acetylcholine]], [[Narcolepsy]], [[Sleep apnea]], [[Vitamin D]], [[Sunlight exposure]], [[Fermented food]], [[Vitamin B12]], [[Gestational diabetes]], [[Autonomic nervous system]]
+[[Sleep apnea]], [[Circadian rhythm]], [[Supplements]], [[Narcolepsy]], [[Pantothenic acid]], [[Sleep]], [[Fermented food]], [[Headache]], [[Acetylcholine]], [[Vitamin D]], [[Sunlight exposure]], [[Deep sleep]], [[Gut microbiome]], [[Probiotic]], [[Gestational diabetes]]

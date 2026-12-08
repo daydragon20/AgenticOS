@@ -1,16 +1,26 @@
 ---
 type: concept
-afleveringen: 1
+afleveringen: 3
 ---
 # Physical activity
 
-*Komt voor in 1 aflevering(en).*
+*Komt voor in 3 aflevering(en).*
 
 ## Hoe gasten het zien
 - Mensen evolueerden om actief te zijn als het nodig of belonend is; nu moet je zelf beloning of noodzaak creeren. — [[0262 - Harvard Professor 10,000 Steps A Day Is A LIE! Revealing The 7 BIG LIES A]]
+- Beweging als sleutelfactor voor botopbouw, hartgezondheid, kankerrisico, stemming en energiebalans. — [[0320 - World's No. 1 Exercise Professor Our Comfortable Lives Are Causing Cancer]]
+- Beweging als hoeksteen van hersengezondheid; de richtlijn is 150 minuten matig tot stevig per week. — [[0323 - The Brain Professor Popular Treat Now Considered Deadlier Than Smoking!,]]
 
 ## Advies
 - **Neem de trap in plaats van de lift of roltrap.** — Alles is beter dan niets en het wordt uiteindelijk zelfbelonend. — [[0262 - Harvard Professor 10,000 Steps A Day Is A LIE! Revealing The 7 BIG LIES A]] `1:17:50`
+- **Onderbreek zitten vaak.** — Opstaan zet spieren en stofwisseling aan, als een motor starten; de Hadza zitten evenveel maar staan voortdurend op. — [[0320 - World's No. 1 Exercise Professor Our Comfortable Lives Are Causing Cancer]] `1:17:42`
+- **Train rugspieren op uithoudingsvermogen.** — De beste voorspeller van rugpijn is rug-endurance. — [[0320 - World's No. 1 Exercise Professor Our Comfortable Lives Are Causing Cancer]] `1:19:17`
+- **Laat kinderen veel bewegen en rennen.** — Voor een gezond skelet en andere voordelen; kinderen die minder bewegen zijn minder fit en bouwen minder bot. — [[0320 - World's No. 1 Exercise Professor Our Comfortable Lives Are Causing Cancer]] `1:10:55`
+- **Kies beweging boven alleen vasten als je energiebalans wilt beïnvloeden.** — Beweging zet dezelfde genen aan en heeft aantoonbaar brede voordelen. — [[0320 - World's No. 1 Exercise Professor Our Comfortable Lives Are Causing Cancer]] `1:07:20`
+- **Blijf fysiek actief, vooral als je zittend werk doet.** — Sport beschermt, maar langdurig onafgebroken zitten blijft een risico. — [[0320 - World's No. 1 Exercise Professor Our Comfortable Lives Are Causing Cancer]] `1:17:42`
+- **Begin met wandelen als je nu weinig beweegt.** — De grootste winst zit bij de eerste kleine stappen; 4-5 duizend stappen geeft al een groot hart- en hersenvoordeel. — [[0323 - The Brain Professor Popular Treat Now Considered Deadlier Than Smoking!,]] `26:27`
+- **Beweeg 's ochtends als dat bij je past.** — De gast voelt zich de hele dag beter en gebruikt dat gevoel als motivatie; het is persoonlijk, geen onderzoeksbewijs. — [[0323 - The Brain Professor Popular Treat Now Considered Deadlier Than Smoking!,]] `25:25`
+- **Doe aan zowel aerobe als krachttraining.** — Beide helpen mogelijk via verschillende routes. — [[0323 - The Brain Professor Popular Treat Now Considered Deadlier Than Smoking!,]] `42:20`
 
 ## Inzichten
 - De 10.000 stappen kwamen uit een Japans stappenteller-marketingnummer (jaren 60, rond de Olympische Spelen in Tokio) zonder wetenschap erachter; toch blijkt het redelijk, want het gezondheidseffect vlakt af rond 7-8000 stappen. — [[0262 - Harvard Professor 10,000 Steps A Day Is A LIE! Revealing The 7 BIG LIES A]] `10:30`
@@ -25,6 +35,27 @@ afleveringen: 1
 - Elke beweging is beter dan niets: een paar minuten per dag geeft al grote winst en de curve vlakt af ruim voor jagers-verzamelaarsniveau. — [[0262 - Harvard Professor 10,000 Steps A Day Is A LIE! Revealing The 7 BIG LIES A]] `36:52`
 - De beloning van sporten (dopamine) krijg je pas na maanden tot jaren, omdat overgewicht gevoeligheid voor hormonen en neurotransmitters verlaagt, net als bij insuline. Daarom moeten we compassie hebben met beginners. ⚠️ — [[0262 - Harvard Professor 10,000 Steps A Day Is A LIE! Revealing The 7 BIG LIES A]] `1:18:22`
 - Maar 50% van de Amerikanen beweegt ooit en slechts 20% haalt de minimale WHO-norm. — [[0262 - Harvard Professor 10,000 Steps A Day Is A LIE! Revealing The 7 BIG LIES A]] `1:26:47`
+- Sedentaire vrouwen hebben abnormaal hoge oestrogeen- en progesteronspiegels, wat mogelijk een reden is dat beweging het risico op borstkanker sterk verlaagt. — [[0320 - World's No. 1 Exercise Professor Our Comfortable Lives Are Causing Cancer]] `36:02`
+- Intermittent fasting en beweging zetten deels dezelfde genen aan via negatieve energiebalans, maar Lieberman denkt dat beweging meer oplevert en hij is niet overtuigd van de grote gezondheidsclaims voor vasten; je moet daarna ook weer in positieve balans. ⚠️ — [[0320 - World's No. 1 Exercise Professor Our Comfortable Lives Are Causing Cancer]] `1:06:19`
+- Comfort is niet automatisch gezond: kinderen die niet rennen en spelen, groeien minder sterk, en moderne fitheid van kinderen en rekruten neemt af. — [[0320 - World's No. 1 Exercise Professor Our Comfortable Lives Are Causing Cancer]] `1:09:54`
+- Botten reageren op belasting: tot ± 25-30 jaar bouw je botmassa op, daarna verlies je. Meer piekmassa door gewichtdragende beweging in de jeugd beschermt tegen osteoporose; beweging remt ook botafbraak. — [[0320 - World's No. 1 Exercise Professor Our Comfortable Lives Are Causing Cancer]] `1:11:26`
+- Het bovenarmbot van tennissers kan ± 40% dikker zijn in de slagarm, wat laat zien dat weefsel zich aanpast aan belasting. — [[0320 - World's No. 1 Exercise Professor Our Comfortable Lives Are Causing Cancer]] `1:12:59`
+- Het gezondheidsrisico van zitten zit vooral in zitten in vrije tijd bovenop zittend werk, en in lange ononderbroken zitperiodes. Hadza zitten ook ± 10 uur per dag maar staan voortdurend op. — [[0320 - World's No. 1 Exercise Professor Our Comfortable Lives Are Causing Cancer]] `1:17:10`
+- Bewijs voor nieuwe neuronen door beweging komt vooral uit knaagdieren met loopwielen of loopbanden. Bij mensen is het lastiger te meten, maar je ziet volume of behoud van volume in de hippocampus en de frontale kwab (plannen, beslissen). — [[0323 - The Brain Professor Popular Treat Now Considered Deadlier Than Smoking!,]] `04:35`
+- Ons lichaam is een energieminimalist: weefsel dat niet gebruikt wordt (spieren, bloedvaten, hart, en blijkbaar het brein) krijgt minder onderhoud. Daarom is bewegen nodig om het brein te beschermen; evolutie heeft geen aanpassing aan inactiviteit opgebouwd. — [[0323 - The Brain Professor Popular Treat Now Considered Deadlier Than Smoking!,]] `14:30`
+- Zowel krachttraining als duurtraining lijkt het brein te helpen, mogelijk via verschillende mechanismen; er is meer onderzoek naar duurtraining omdat dat makkelijker in knaagdiermodellen te doen is. Een duidelijke winnaar is er niet. — [[0323 - The Brain Professor Popular Treat Now Considered Deadlier Than Smoking!,]] `15:33`
+- Na sporten functioneer je beter doordat beloningscentra worden geactiveerd en je alerter en zelfverzekerder bent; dit zijn moleculaire beloningen die lijken op (veel zwakkere) effecten van bepaalde drugs. — [[0323 - The Brain Professor Popular Treat Now Considered Deadlier Than Smoking!,]] `24:24`
+- De grootste volksgezondheidswinst zit bij wie van bijna niets naar een beetje beweging gaat (van 0 naar 2-4 duizend stappen). Daarna nemen de opbrengsten af. Vier tot vijfduizend stappen per dag geeft al een groot cardiovasculair en hersenvoordeel. — [[0323 - The Brain Professor Popular Treat Now Considered Deadlier Than Smoking!,]] `26:57`
+- De Hadza in Tanzania (onderzocht sinds 2009) zetten 15-20 duizend stappen per dag, ook op 70-80-jarige leeftijd 60-80 minuten matige tot stevige activiteit per dag, tegenover 2-4 minuten bij Amerikaanse ouderen. Ze halen de wekelijkse richtlijn in ongeveer twee dagen. — [[0323 - The Brain Professor Popular Treat Now Considered Deadlier Than Smoking!,]] `29:02`
+- Vigorous intermittent physical activity (niet-doelgerichte korte stevige bewegingen zoals een minuut of twee trap of flink doorstappen) hangt samen met lagere sterfte en hart- en vaatziekte, los van gewoon sporten. — [[0323 - The Brain Professor Popular Treat Now Considered Deadlier Than Smoking!,]] `40:17`
+- Aerobe activiteit leent zich het makkelijkst voor extra cognitieve uitdaging (nieuwe omgeving, navigatie), waardoor de gast die vorm zoekt voor het brein, al zijn beide vormen belangrijk. — [[0323 - The Brain Professor Popular Treat Now Considered Deadlier Than Smoking!,]] `42:20`
+- Luchtvervuiling is gekoppeld aan hersenveroudering en hoger Alzheimerrisico. In UK-data verminderde bewegen in gebied met zelfs matige vervuiling de hersenvoordelen van beweging; het maakt de uitkomst niet slechter, het dempt de winst. — [[0323 - The Brain Professor Popular Treat Now Considered Deadlier Than Smoking!,]] `51:09`
+- Maar 25% van de volwassenen in de VS haalt de richtlijn van 150 minuten per week, en dat is in zo'n 20 jaar niet veranderd, ondanks alle boodschappen. Mensen zitten gemiddeld 9-10 uur per dag. — [[0323 - The Brain Professor Popular Treat Now Considered Deadlier Than Smoking!,]] `12:57`
+- De gevaarlijkste misvatting is hoeveel beweging nodig is voor voordeel: het stelt een onhaalbare lat (12.000 stappen) en wordt een drempel. Kleine hoeveelheden geven al grote winst. — [[0323 - The Brain Professor Popular Treat Now Considered Deadlier Than Smoking!,]] `01:03:01`
+- De VS geeft mogelijk een biljoen dollar per jaar uit aan Alzheimer in 2050; preventie door meer bewegen en minder zitten heeft dus ook maatschappelijk effect. Er zijn geen medicijnen met groot effect; nieuwe zijn hooguit veelbelovend. — [[0323 - The Brain Professor Popular Treat Now Considered Deadlier Than Smoking!,]] `01:12:47`
+
+## Protocollen
+- **Stap voor stap van nul naar meer beweging**: Begin met ongeveer 1000 stappen en ga naar 2-4 duizend per dag. → Loop bijvoorbeeld naar de lunch in plaats van te bestellen. → Bouw rustig op naar 4-5 duizend stappen; vermijd te snel te intens beginnen. → Hou het vol tot de fitheid de beloning (goed gevoel) laat komen. — [[0323 - The Brain Professor Popular Treat Now Considered Deadlier Than Smoking!,]] `26:27`
 
 ## Verwant
-[[Steps]], [[Insulin]], [[Sarcopenia]], [[Sleep]], [[Plantar fasciitis]], [[Commitment contract]], [[Aging]], [[Retirement]], [[Muscle mass]], [[Running]], [[Genetics]], [[Diet]], [[Osteoarthritis]], [[Strength training]], [[Play]]
+[[Cancer]], [[Sedentary behavior]], [[Diet]], [[Sleep]], [[Alzheimer's disease]], [[Habit formation]], [[Depression]], [[Prevention]], [[Mismatch disease]], [[Workplace]], [[Senescence]], [[Sarcopenia]], [[Running]], [[Steps]], [[Hypertension]]

@@ -15,4 +15,4 @@ afleveringen: 2
 - Fermentatie levert veel minder energie dan verbranding met zuurstof (ruwweg 2 versus 34-36 ATP), dus de cel moet enorm veel brandstof opnemen; dat verklaart de gulzigheid van kankercellen. — [[0598 - Cancer Researcher The Overlooked Research Cancer Patients Should Know]] `24:16`
 
 ## Verwant
-[[Mitochondria]], [[Exercise]], [[Cortisol]], [[Energy budget]], [[Gray hair]], [[Amyloid hypothesis]], [[Nature exposure]], [[Purpose]], [[Intermittent fasting]], [[Red light therapy]], [[Alcohol]], [[Coherence]], [[Cancer metabolism]], [[Chronic fatigue syndrome]], [[Insulin resistance]]
+[[Exercise]], [[Mitochondria]], [[Cortisol]], [[Gray hair]], [[Stress response]], [[Alcohol]], [[Purpose]], [[GDF15]], [[Ketogenic diet]], [[Diabetes]], [[Ketones]], [[Visceral fat]], [[NAD+]], [[Sickness behavior]], [[Alzheimer's disease]]

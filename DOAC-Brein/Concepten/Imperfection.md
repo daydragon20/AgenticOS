@@ -20,4 +20,4 @@ afleveringen: 2
 - Werk aan jezelf alleen heeft grenzen: we kunnen geen Fabergé-eieren zijn. Een relatie dwingt je dieper te gaan en een kind nog dieper, waardoor je minder zelfgericht wordt. — [[0238 - Josh Peck The Drake & Josh Child Star Opens Up + Shares The Truth Behind]] `1:11:55`
 
 ## Verwant
-[[Mindset]], [[Middle path]], [[Purpose]], [[Accountability]], [[Fear]], [[Meditation]], [[Relationship]], [[Deliberate practice]], [[Sleep]], [[Flow state]], [[Purposeful life]], [[Validation]], [[Perspective shift]], [[Breathwork]], [[Behavior change]]
+[[Perspective shift]], [[Visualization]], [[Behavior change]], [[Public speaking]], [[Purpose]], [[Loneliness]], [[Childhood conditioning]], [[Validation]], [[Sleep]], [[Self-awareness]], [[Friendship]], [[Purposeful life]], [[Fear]], [[Accountability]], [[Middle path]]

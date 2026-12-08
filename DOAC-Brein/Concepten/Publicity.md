@@ -13,4 +13,4 @@ afleveringen: 1
 - Gebrek aan serieuze concurrentie op het gebied van ideeën in een contactenspel liet haar met creatieve publiciteit en rapporten opvallen. — [[0204 - Barbara Corcoran Turning $1,000 to $1 Billion!]] `34:42`
 
 ## Verwant
-[[Team building]], [[Self-talk]], [[Incumbent disruption]], [[Competitive advantage]], [[Servant leadership]], [[Marketing]], [[Hiring]], [[Emotional intelligence]], [[Dyslexia]], [[Career]], [[Underdog advantage]], [[Gender bias]], [[Entrepreneurship]], [[Individualized management]], [[Imposter syndrome]]
+[[Competitive advantage]], [[Dyslexia]], [[Firing]], [[Negativity]], [[Parental influence]], [[Motivation]], [[Gender bias]], [[Conflict resolution]], [[Career]], [[Self-talk]], [[Underdog advantage]], [[Imposter syndrome]], [[Resilience]], [[Work-life balance]], [[Company culture]]

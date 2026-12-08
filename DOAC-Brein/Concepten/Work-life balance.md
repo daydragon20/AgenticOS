@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 60
+afleveringen: 64
 ---
 # Work-life balance
 
-*Komt voor in 60 aflevering(en).*
+*Komt voor in 64 aflevering(en).*
 
 ## Hoe gasten het zien
 - Volgens Steven past de traditionele opvatting niet op wie van zijn werk houdt; werk is voor hem een hobby en dus 'life life balance'. — [[0001 - E1 Sacrifice, WorkLife Balance & Purpose]]
@@ -57,6 +57,8 @@ afleveringen: 60
 - Isaacson kiest bewust voor balans en een huwelijk van bijna 40 jaar; Musk doet dat niet. — [[0303 - The Man Who Followed Elon Musk Everywhere Elon's Dad Abused Him, His Tran]]
 - Tourschema van drie weken op, twee weken af, afgestemd op de filmplanning van zijn vrouw. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]]
 - Henry vlucht in werk uit angst om thuis onhandig te zijn; zoekt een balans. — [[0314 - Thierry Henry (EXCLUSIVE) I Cried Every Single Day, Dealing With Depressi]]
+- Heaton noemt het onzin voor wie iets groots wil bouwen; hij kiest voor volledige toewijding met de erkende prijs. — [[0336 - George Heaton (Represent Founder) From My Garden Shed To $100m Business E]]
+- Na zijn zoon: geen e-mail na 17.30-18.00, geen telefoon, drie dagen weekend. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]]
 - Zakelijke drukte kan een gezin kosten; kinderen weten wanneer je er wel of niet echt bent. — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]]
 - Cuban heeft spijt van gemiste kleine momenten met zijn kinderen. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]]
 
@@ -121,6 +123,9 @@ afleveringen: 60
 - **Bepaal bewust welke balans werk-leven jij wilt en betaal niet de prijs van een ander.** — De donkere kant van succes zit in de lichte kant verweven. — [[0303 - The Man Who Followed Elon Musk Everywhere Elon's Dad Abused Him, His Tran]] `1:18:42`
 - **Pas je werkritme aan op je gezin: plan afwezigheid samen met je partner vooraf.** — Zo laat hij met daden zien dat gezin voorgaat, ook al kost het geld. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]] `05:44`
 - **Zeg nee tegen werk als je gezinstijd kunt kiezen.** — Werk is een vluchtroute voor ongemak thuis. — [[0314 - Thierry Henry (EXCLUSIVE) I Cried Every Single Day, Dealing With Depressi]] `1:40:02`
+- **Wees gebalanceerd en stuur bij met feedback van je omgeving.** — Elke eigenschap die tot het uiterste gaat wordt een probleem. — [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]] `1:30:30`
+- **Stel grenzen aan e-mail en telefoon.** — Je hoort alleen wat belangrijk is en je bent gelukkiger. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `1:23:15`
+- **Probeer het uit om vier dagen te werken of een drie-daagse weekend te nemen.** — Het maakt volgens hem weinig verschil voor het resultaat. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `1:28:28`
 - **Wees er echt voor je kinderen, niet alleen fysiek aanwezig.** — Kinderen merken wanneer je er wel en niet bent. — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]] `1:31:17`
 - **Plan tijd voor wat je leuk vindt voordat het te laat is.** — Mensen worden softer met de leeftijd en stellen uit. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `1:20:57`
 - **Wees er voor je kinderen bij, ook bij kleine momenten.** — Cuban heeft er spijt van en verliet Shark Tank en de Mavs mede daarom. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]] `01:24:22`
@@ -257,6 +262,16 @@ afleveringen: 60
 - De prijs van Musks succes is voor Isaacson te hoog; ieder moet zelf bepalen welke balans werk-leven past, en de goede en slechte eigenschappen van topmensen zijn niet te scheiden. — [[0303 - The Man Who Followed Elon Musk Everywhere Elon's Dad Abused Him, His Tran]] `1:18:42`
 - Zijn vader was als visser weken weg en liet briefjes achter; Bublé herhaalt als artiest hetzelfde patroon maar kan de reden niet meer 'brood op tafel' noemen, dus antwoordt hij met actie in plaats van woorden. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]] `05:12`
 - Als vader vlucht hij in werk en reizen omdat thuis onbekend en ongemakkelijk voelt; dat is een comfortzone ondanks dat het gezin dat het minst zou moeten zijn. — [[0314 - Thierry Henry (EXCLUSIVE) I Cried Every Single Day, Dealing With Depressi]] `1:37:20`
+- Hij en zijn vrouw (ook CIA) stapten in 2014 op, vooral voor het gezin: 12 tot 16-urige werkdagen in een afgeschermde ruimte lieten geen plek voor hun kind van 1. — [[0330 - CIA Spy Leave The USA Before 2030!, Why You Shouldn't Trust Your Gut!, I]] `1:48:59`
+- Tien jaar lang had hij geen leven buiten Represent; zondagen waren zijn slechtste dagen en hij vulde weekenden met zinloos werk. Pas achteraf zag hij dat hij eenzaam was. — [[0336 - George Heaton (Represent Founder) From My Garden Shed To $100m Business E]] `1:07:03`
+- Dating gaf Heaton schuldgevoel en iets dat op angst leek, omdat vier uur met iemand 'verloren' werktijd voelt. Hij noemt het een zelfopgelegde gevangenis die hij leert los te laten; Steven legt attachment styles uit. — [[0336 - George Heaton (Represent Founder) From My Garden Shed To $100m Business E]] `1:11:43`
+- Werk-privébalans is volgens Heaton onzin als je iets blijvends en groots wilt bouwen: het kost alles en kan geen bijproject zijn. Hij noemt het Kobe Bryant-argument en erkent de prijs: geen gezin voorlopig. ⚠️ — [[0336 - George Heaton (Represent Founder) From My Garden Shed To $100m Business E]] `1:15:50`
+- Hij bouwt de spier om te accepteren dat het niet instort als hij even van het gas gaat, terwijl hij nog steeds alles geeft als hij werkt. — [[0336 - George Heaton (Represent Founder) From My Garden Shed To $100m Business E]] `1:16:51`
+- Hard werken is alles; veel mensen hebben in te veel bedrijven een klein belang en slagen nergens. Ga all-in op iets dat je zelf bezit. — [[0336 - George Heaton (Represent Founder) From My Garden Shed To $100m Business E]] `1:22:05`
+- Burn-out kom je volgens Heaton doorheen: hoe meer je doet, hoe meer je kunt; als iets begint te werken komt je energie terug. Hij vindt de negativiteit rond hard werken onterecht. ⚠️ — [[0336 - George Heaton (Represent Founder) From My Garden Shed To $100m Business E]] `1:23:09`
+- In zijn tijd bij de SEALs was Jocko uit balans maar het gezin bleef in balans doordat zijn vrouw de thuisfront overnam (financiën, kinderen, reparaties). Dat is teamwerk volgens het principe 'cover and move' en verdient grote waardering. — [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]] `1:41:23`
+- Een vijfde werkdag levert volgens hem nauwelijks iets op; een driedaags weekend is beter dan twee dagen. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `1:28:28`
+- Als je jong bent en leert, zijn 18-urige dagen prima; later, als je groove er is, moet je jezelf niet kapotmaken. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `1:30:02`
 - Zakelijk succes kan een gezin kosten: kinderen merken of je er echt bent, ook als je speelt met een trein terwijl je hoofd bij het werk is. Hij voelt schuld en wil nauwer met zijn kinderen verbonden zijn. — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]] `1:29:08`
 - Bartlett: afwezigheid uit noodzaak (ouders die werken om te voeden) is anders dan afwezigheid uit overvloed. — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]] `1:33:27`
 - Vakantie kost hem een paar dagen om af te schakelen en aan het eind wil hij weer aan het werk. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `1:18:50`
@@ -270,4 +285,4 @@ afleveringen: 60
 - **Tourritme met gezin**: Neem aan het begin van het jaar met je partner en beide managers de kalenders door → Plan drie weken werk, twee weken vrij → Blokkeer maanden waarin je partner films draait zodat jij mee kunt → Accepteer lagere inkomsten daarvoor — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]] `05:44`
 
 ## Verwant
-[[Leadership]], [[Entrepreneurship]], [[Resilience]], [[Authenticity]], [[Parenting]], [[Imposter syndrome]], [[Mental health]], [[Happiness]], [[Social media]], [[Purpose]], [[Relationships]], [[Hiring]], [[Delegation]], [[Grief]], [[Anxiety]]
+[[Entrepreneurship]], [[Leadership]], [[Resilience]], [[Authenticity]], [[Parenting]], [[Imposter syndrome]], [[Mental health]], [[Happiness]], [[Social media]], [[Purpose]], [[Hiring]], [[Relationships]], [[Grief]], [[Anxiety]], [[Delegation]]

@@ -18,4 +18,4 @@ afleveringen: 2
 - People pleasers vaak met laag zelfbeeld, nooit nee zeggen en niet assertief zijn; mensen houden meer van assertieve mensen dan van iemand die zich opdringt, en pleasers zijn kwetsbaar voor misbruik. — [[0215 - The Mindset Doctor The Secret Man Behind The World's Top Performers Steve]] `54:28`
 
 ## Verwant
-[[Social media]], [[Motivation]], [[Criticism]], [[Performance]], [[Mindset]], [[Competition]], [[Ego]], [[Hustle culture]], [[Personal branding]], [[Purpose]], [[Culture]], [[Identity]], [[Mentoring]], [[Discipline]], [[Mindfulness]]
+[[Criticism]], [[Motivation]], [[Social media]], [[Emotional regulation]], [[Culture]], [[Competition]], [[Mental health]], [[Hindsight bias]], [[Mindfulness]], [[Purpose]], [[Relationships]], [[Journey vs destination]], [[Ego]], [[Intrinsic motivation]], [[Feedback]]

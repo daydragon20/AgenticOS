@@ -23,4 +23,4 @@ afleveringen: 2
 - Zoomen naar de kleinheid van de Aarde (Pale Blue Dot, Sagan) bevrijdt van zorgen in plaats van onbeduidend te maken; Steven vertelt dat het hem hielp meer risico's te nemen. — [[0607 - Are We Living In A Simulation The Physics That Proves We Might Be]] `59:19`
 
 ## Verwant
-[[Creativity]], [[Belonging]], [[Purpose]], [[Work addiction]], [[Layoff]], [[Word of mouth]], [[Leadership]], [[Hedonic adaptation]], [[Mentorship]], [[Validation]], [[Crisis management]], [[Industrial design]], [[Product-market fit]], [[Service design]], [[Company culture]]
+[[Creativity]], [[Purpose]], [[Loneliness]], [[Validation]], [[Introspection]], [[Hedonic adaptation]], [[Friendship]], [[Leadership]], [[Mentorship]], [[Word of mouth]], [[Company culture]], [[Product-market fit]], [[Service design]], [[Belonging]], [[Data-driven decision making]]

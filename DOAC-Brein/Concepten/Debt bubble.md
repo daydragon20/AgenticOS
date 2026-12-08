@@ -17,4 +17,4 @@ afleveringen: 1
 - Het is een race: als de 10-jaarsrente van 5,2% naar 6-10% gaat moet er iets geven. De VS betaalt nu een biljoen dollar rente per jaar; hyperscalers concurreren om dezelfde geldbron, iets wordt verdrongen. ⚠️ — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]] `55:00`
 
 ## Verwant
-[[Intellectual property]], [[AI agents]], [[Critical thinking]], [[Autonomy]], [[Mortality]], [[Interest rate]], [[Latency]], [[Preparation]], [[Deliberate practice]], [[Hiring]], [[People skills]], [[Leadership style]], [[Meme stock]], [[Cybersecurity]], [[Wealth]]
+[[Focus]], [[Fame]], [[Innovation]], [[Intelligence]], [[Sales]], [[Artificial intelligence]], [[Meme stock]], [[Insecurity]], [[Preparation]], [[Fundraising]], [[Motivation]], [[Self-awareness]], [[Parenting]], [[Cognitive dissonance]], [[AI agents]]

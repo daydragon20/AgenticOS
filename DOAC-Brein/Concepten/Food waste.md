@@ -16,4 +16,4 @@ afleveringen: 1
 - Onverkocht eten niet weggooien (maar naar daklozen brengen, ook toen het bedrijf nog geen winst maakte) laat medewerkers met trots werken en dwingt tot goed eten. — [[0173 - Pret & Itsu Founder How I Built TWO Billion Dollar Brands At The Same Tim]] `43:27`
 
 ## Verwant
-[[Customer service]], [[Authority]], [[Hiring]], [[Generosity]], [[Founder-led business]], [[Validation]], [[Minority ownership]], [[Childhood trauma]], [[Fear of commitment]], [[Company culture]], [[Trust]], [[Happiness]], [[Work-life balance]], [[Private equity]], [[Naivety]]
+[[Authority]], [[Naivety]], [[Transparency]], [[Customer service]], [[Fear of commitment]], [[Generosity]], [[Validation]], [[Minority ownership]], [[Childhood trauma]], [[Work-life balance]], [[Company culture]], [[Trust]], [[Failure]], [[Carrière & werk]], [[Happiness]]

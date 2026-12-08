@@ -18,4 +18,4 @@ afleveringen: 1
 - 50 Cent speelt bewust een rol van hard persoon, maar is in het echt zacht en nuchter; vijandschap met Kanye bleek een spel. Geniet van de rol, maar verwar die niet met je kern. — [[0232 - Robert Greene How To Seduce Anyone, Build Confidence & Become Powerful]] `20:23`
 
 ## Verwant
-[[Body language]], [[Dating]], [[Meditation]], [[Human nature]], [[Vulnerability]], [[Gratitude]], [[Confidence]], [[Creativity]], [[Shadow]], [[Neuroplasticity]], [[Seduction]], [[Life's task]], [[Empathy]], [[Outer-directedness]], [[Deep observation]]
+[[Shadow]], [[Human nature]], [[Neuroplasticity]], [[Outer-directedness]], [[Life's task]], [[Acceptance]], [[Power]], [[Narcissism]], [[Body language]], [[Creativity]], [[Self-control]], [[Resilience]], [[Mastery]], [[Attachment style]], [[Confidence]]

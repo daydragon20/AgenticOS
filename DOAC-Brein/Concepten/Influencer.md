@@ -18,4 +18,4 @@ afleveringen: 1
 - Als je een afwijkend standpunt hebt word je afgestraft; Patricia en Steven worden als vertegenwoordiger van hun huidskleur verwacht te spreken, terwijl ze het zelf nog verwerken. — [[0091 - Patricia Bright How She Made Her Millions]] `37:49`
 
 ## Verwant
-[[Social responsibility]], [[Scaling]], [[Personal branding]], [[Fear of loss]], [[Creator economy]], [[Therapy]], [[Role models]], [[Boundaries]], [[Marriage]], [[Immigrant mindset]], [[Consistency]], [[Intrinsic motivation]], [[Money psychology]], [[Gender bias]], [[Social media]]
+[[Creator economy]], [[Fame]], [[Intrinsic motivation]], [[Real estate]], [[Social responsibility]], [[Immigrant mindset]], [[Double standard]], [[Consistency]], [[Boundaries]], [[Gender bias]], [[Authenticity]], [[Scaling]], [[Personal branding]], [[Childhood trauma]], [[Stalking]]

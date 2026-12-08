@@ -16,4 +16,4 @@ afleveringen: 1
 - Slaap is herstel nummer één: groeihormoon en IGF-1 pieken, spieren groeien en de hersenen ruimen op. Sauna noemt ze 'lazy cardio' en verlies van oestrogeen maakt zoutregulatie slechter. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `1:23:09`
 
 ## Verwant
-[[Cortisol]], [[Protein]], [[Menstrual cycle]], [[Sprint training]], [[Intermittent fasting]], [[Menopause]], [[Creatine]], [[ACL injury]], [[Caloric deficit]], [[Omega-3]], [[Sleep]], [[Magnesium]], [[PCOS]], [[Carbohydrates]], [[Insulin resistance]]
+[[Cortisol]], [[Sauna]], [[Tendon and ligament strength]], [[Creatine]], [[Deceleration training]], [[PCOS]], [[Fall prevention]], [[Ketones]], [[Progressive overload]], [[Sprint training]], [[Sleep]], [[VO2 max]], [[Collagen]], [[Magnesium]], [[Pelvic floor]]

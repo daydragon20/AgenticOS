@@ -13,4 +13,4 @@ afleveringen: 1
 - Alles wat hij nu doet moet bij zijn doel passen; hij maakte een BBC-drama over roem, sociale media en zelfmoord en heeft een zuivelvrij ijsmerk in Ghana dat 3000+ mensen werk geeft. — [[0090 - Reggie Yates Reveals The Secret To Staying Driven & Reaching Your Potenti]] `1:04:23`
 
 ## Verwant
-[[Vaderschap]], [[Therapie]], [[Manifesteren]], [[Ego]], [[Klasse]], [[Hechting]], [[Vergeving]], [[Mentale gezondheid]], [[Mentorschap]], [[Zelfliefde]], [[Teambuilding]], [[Intentie versus impact]], [[Geld]], [[Impostersyndroom]], [[Zelfkennis]]
+[[Zelfkennis]], [[Relatie]], [[Geld]], [[Klasse]], [[Ego]], [[Roem]], [[Identiteit]], [[Trigger]], [[Leiderschap]], [[Zelfliefde]], [[Shadow work]], [[Therapie]], [[Familie en cultuur]], [[Carrière]], [[Manifesteren]]

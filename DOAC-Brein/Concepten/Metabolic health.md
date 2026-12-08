@@ -55,4 +55,4 @@ afleveringen: 3
 - **Vijf metabole markers controleren**: Meet je tailleomvang. → Laat je bloeddruk meten. → Laat nuchtere glucose bepalen. → Laat HDL-cholesterol meten. → Laat triglyceriden meten; kijk niet alleen naar LDL. — [[0240 - No.1 Heart Surgeon Cardio Is A Waste Of Time For Weight Loss! Philip Ovad]] `32:52`
 
 ## Verwant
-[[Insulin resistance]], [[Sleep]], [[Resistance training]], [[Sugar]], [[Sugar addiction]], [[Continuous glucose monitor]], [[Cortisol]], [[Fasting]], [[Fasting glucose]], [[Cardio]], [[Whole food]], [[Longevity]], [[HDL cholesterol]], [[Meal frequency]], [[Atherosclerosis]]
+[[Insulin resistance]], [[Continuous glucose monitor]], [[Sleep]], [[Sugar]], [[Sugar addiction]], [[Resistance training]], [[Cortisol]], [[Fasting]], [[Fasting glucose]], [[Sleep apnea]], [[HDL cholesterol]], [[Supplements]], [[Gary Taubes]], [[Heart disease]], [[Cardio]]

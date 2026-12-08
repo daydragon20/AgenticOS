@@ -12,4 +12,4 @@ afleveringen: 1
 - **Draag een helm of bescherm je hoofd bij risicosporten en laat hoofdletsel door een arts beoordelen.** — Het brein is veerkrachtig maar kwetsbaar. — [[0259 - The Brain Coach To The World's Top Leaders & Billionaires! 10 Steps To Ne]] `1:01:10`
 
 ## Verwant
-[[Speed reading]], [[Mindset]], [[Purpose]], [[Reticular activating system]], [[Reading]], [[Mindfulness]], [[Longevity]], [[Air pollution]], [[Deliberate practice]], [[Sleep]], [[Omega-3]], [[Creativity]], [[Zeigarnik effect]], [[Dominant question]], [[Flow state]]
+[[Gut-brain axis]], [[Neuroplasticity]], [[Circadian rhythm]], [[Memory]], [[Explanation effect]], [[Mindfulness]], [[Purpose]], [[Reticular activating system]], [[Exercise]], [[Procrastination]], [[Six thinking hats]], [[Motivation]], [[Sleep]], [[Alzheimer's disease]], [[Sugar]]

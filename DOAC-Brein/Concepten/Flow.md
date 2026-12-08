@@ -39,4 +39,4 @@ afleveringen: 7
 - Marginal gains en 'pedals over podiums' (Dave Brailsford volgens Steven): als atleten niet aan het podium dachten maar aan de dagelijkse pedalen, verbeterde hun tijd en kwamen ze in flow; kleine doelen lieten mensen tot 1 uur 's nachts blijven. ⚠️ — [[0624 - Neuroscientist Dr Sahar Yousef How to Break Phone Addiction and Focus]] `1:15:33`
 
 ## Verwant
-[[Gratitude]], [[Meditation]], [[Purpose]], [[Hard work]], [[Panic attack]], [[Happiness]], [[Money]], [[Depression]], [[Loneliness]], [[Grief]], [[Neuroplasticity]], [[Relationships]], [[Autonomy]], [[Resilience]], [[Multitasking]]
+[[Gratitude]], [[Meditation]], [[Purpose]], [[Loneliness]], [[Happiness]], [[Depression]], [[Hard work]], [[Money]], [[Panic attack]], [[Neuroplasticity]], [[Relationships]], [[Grief]], [[Resilience]], [[Autonomy]], [[Multitasking]]

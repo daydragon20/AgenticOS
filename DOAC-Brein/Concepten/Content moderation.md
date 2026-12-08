@@ -13,4 +13,4 @@ afleveringen: 1
 - Veiligheidstechnologie (AI voor moderatie) zou volgens Bruce voor alle platforms beschikbaar moeten zijn en geen concurrentievoordeel; hij ziet daarin ruimte voor nieuwe producten. ⚠️ — [[0067 - The Secret To Loving Your Work with Bruce Daisley]] `1:05:34`
 
 ## Verwant
-[[Autonomy]], [[Default mode network]], [[Affect]], [[Team size]], [[Employee engagement]], [[Meaning and purpose]], [[Creativity]], [[Career]], [[Social connection]], [[Childhood trauma]], [[Regulation]], [[Collective effervescence]], [[Happiness]], [[Resilience]], [[Ego depletion]]
+[[Loneliness]], [[Ego depletion]], [[Social connection]], [[Creativity]], [[Career]], [[Childhood trauma]], [[Resilience]], [[Autonomy]], [[Collective effervescence]], [[Remote work]], [[Meaning and purpose]], [[Happiness]], [[Decision fatigue]], [[Employee engagement]], [[Burnout]]

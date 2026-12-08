@@ -21,4 +21,4 @@ afleveringen: 2
 - Vroegtijdig ingrijpen bij signalen van autisme of metabole problemen bij kinderen kan helpen, mogelijk via voedingsaanpassing en gezond leven: slaap, minder schermtijd, meer menselijk contact, doel en familiecontact. — [[0319 - Harvard Psychiatrist THIS Food Is Causing The Mental Health Crisis! - Chr]] `1:33:37`
 
 ## Verwant
-[[Anxiety]], [[Team building]], [[Accountability]], [[Risk]], [[Therapy]], [[Vulnerability]], [[Marketing]], [[Politics]], [[Negotiation]], [[Leadership]], [[Brand building]], [[Constraint]], [[Empathy]], [[Entrepreneurship]], [[Bootstrapping]]
+[[Anxiety]], [[Radical transparency]], [[Incentive alignment]], [[Brand building]], [[Loneliness]], [[Risk]], [[Sustainability]], [[Communication]], [[Motivation]], [[Self-awareness]], [[Leadership]], [[Childhood trauma]], [[Imposter syndrome]], [[Politics]], [[Constraint]]

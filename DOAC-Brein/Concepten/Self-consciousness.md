@@ -14,4 +14,4 @@ afleveringen: 1
 - Mensen van 19-35 zijn volgens Simon Gunning (CALM) twee keer zo vaak in een crisis als andere groepen; Peterson: hoe meer je op jezelf gericht bent, hoe ongelukkiger. — [[0301 - Doctor Jordan Peterson The NUMBER ONE Reason For Divorce! & The One Small]] `1:14:44`
 
 ## Verwant
-[[Meaning]], [[Evil]], [[Identity]], [[Exposure therapy]], [[Marriage]], [[Collaborative empiricism]], [[Small steps]], [[Active listening]], [[Bullying]], [[Religion]], [[Honesty]], [[Trauma]], [[Responsibility]], [[Geluk & welzijn]], [[Problem definition]]
+[[Problem definition]], [[Exposure therapy]], [[Conflict resolution]], [[Trauma]], [[Attachment style]], [[Small steps]], [[Collaborative empiricism]], [[Listening in business]], [[Responsibility]], [[Geluk & welzijn]], [[Free association]], [[Carrière & werk]], [[Religion]], [[Marriage]], [[Active listening]]

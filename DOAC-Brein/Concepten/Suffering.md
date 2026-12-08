@@ -23,4 +23,4 @@ afleveringen: 2
 - Op je 5e was je van nature blij en moest iemand moeite doen om je ongelukkig te maken; nu moet iemand moeite doen om je gelukkig te maken. Hij ziet dat als opgebouwde bagage, niet als noodzakelijk gevolg van ouder worden. — [[0291 - Sadhguru (World’s No.1 Guru) PREDICTS There Is A Mental Health Pandemic C]] `46:21`
 
 ## Verwant
-[[Purpose]], [[Envy]], [[Meaning]], [[Negotiation]], [[Active listening]], [[Persona]], [[Conscientiousness]], [[Career]], [[Authenticity]], [[Anxiety]], [[Humility]], [[Honesty]], [[Responsibility]], [[Alienation]], [[Free speech]]
+[[Purpose]], [[Conscientiousness]], [[Alienation]], [[Free speech]], [[Self-awareness]], [[Authenticity]], [[Openness to experience]], [[Conflict resolution]], [[Career]], [[Habit]], [[Anxiety]], [[Humility]], [[Envy]], [[Persona]], [[Remote work]]

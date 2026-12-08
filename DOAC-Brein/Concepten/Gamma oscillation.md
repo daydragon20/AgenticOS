@@ -16,4 +16,4 @@ afleveringen: 1
 - Li-Huei Tsai (MIT) toonde aan dat een flikkerend licht en geluid van 40 Hz het gamma-ritme herstelt en microglia terug naar ondersteunend brengt; in muizen minder plaque en tangles, en in humane studies zou het beter werken dan amyloid-medicijnen. Perlmutter gebruikt zelf een 40 Hz-lamp maar kan niet bewijzen dat het hem helpt. ⚠️ — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `1:10:23`
 
 ## Verwant
-[[APOE4]], [[Microglia]], [[Gluten]], [[Alcohol]], [[Sleep]], [[Omega-3]], [[Myokines]], [[Ultra-processed food]], [[Synaptic pruning]], [[Insulin resistance]], [[Metformin]], [[Prefrontal cortex]], [[Homocysteine]], [[Dementia]], [[Ketogenic diet]]
+[[Metformin]], [[Oxytocin]], [[Myokines]], [[Alcohol]], [[Homocysteine]], [[Exercise]], [[Ketogenic diet]], [[Visceral fat]], [[Continuous glucose monitor]], [[Social connection]], [[APOE4]], [[Sleep]], [[Microglia]], [[Gluten]], [[Alzheimer's disease]]

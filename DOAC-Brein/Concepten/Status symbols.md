@@ -13,4 +13,4 @@ afleveringen: 1
 - Mode die goedkoop en overal verkrijgbaar is eindigt op de vuilnisbelt. Portas wil dat 'sexy' wordt: iets kopen dat lang meegaat, recyclet en gedeeld wordt; status moet verschuiven van symbolen naar verbinding, ervaring en vrijgevigheid. — [[0085 - Mary Portas - How To Stop Living A Life That Isn't True To You]] `01:17:34`
 
 ## Verwant
-[[Ego]], [[Purpose]], [[Identity]], [[Meditation]], [[Fear]], [[Mindfulness]], [[Grief]], [[Boundaries]], [[Divorce]], [[Gratitude]], [[Creativity]], [[Leadership]], [[Mental health]], [[Decision making]], [[Social infrastructure]]
+[[Emotional regulation]], [[Kindness economy]], [[Mental health]], [[Mindfulness]], [[Purpose]], [[Business]], [[Relationships]], [[Ego]], [[Innovation]], [[Grief]], [[Loneliness]], [[Anger]], [[Intuition]], [[High street]], [[Sustainability]]

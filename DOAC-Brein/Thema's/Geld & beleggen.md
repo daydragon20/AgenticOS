@@ -3,10 +3,10 @@ type: thema
 ---
 # Geld & beleggen
 
-30 afleveringen.
+31 afleveringen.
 
 ## Kernconcepten
-[[Artificial intelligence]], [[Resilience]], [[Compound interest]], [[Wealth tax]], [[Index fund]], [[Geopolitics]], [[Inflation]], [[Grief]], [[Hiring]], [[Cryptocurrency]], [[Diversification]], [[Mental health]], [[Alcohol]], [[Entrepreneurship]], [[Work-life balance]], [[Bitcoin]], [[Parenting]], [[Financial literacy]], [[Product-market fit]], [[Regulation]], [[Minimum wage]], [[Universal basic income]], [[Data center]], [[Campaign finance]], [[Capitalism]], [[Strait of Hormuz]], [[Inequality]], [[Automation]], [[Real estate]], [[Focus]], [[Job displacement]], [[Addiction]], [[Aging]], [[Sleep]], [[Scaling]], [[Depression]], [[Trauma]], [[Insecurity]], [[Privacy]], [[Personal branding]]
+[[Artificial intelligence]], [[Resilience]], [[Compound interest]], [[Wealth tax]], [[Grief]], [[Index fund]], [[Geopolitics]], [[Inflation]], [[Hiring]], [[Cryptocurrency]], [[Diversification]], [[Mental health]], [[Alcohol]], [[Entrepreneurship]], [[Work-life balance]], [[Bitcoin]], [[Parenting]], [[Financial literacy]], [[Product-market fit]], [[Regulation]], [[Social comparison]], [[Minimum wage]], [[Universal basic income]], [[Data center]], [[Campaign finance]], [[Capitalism]], [[Strait of Hormuz]], [[Inequality]], [[Automation]], [[Real estate]], [[Focus]], [[Job displacement]], [[Addiction]], [[Aging]], [[Sleep]], [[Love]], [[Scaling]], [[Depression]], [[Trauma]], [[Insecurity]]
 
 ## Afleveringen
 - [[0638 - AI Bubble JPMorgan's Michael Cembalest on the Risk of a Market Crash]]
@@ -27,6 +27,7 @@ type: thema
 - [[0592 - Billionaire's WARNING I'm SELLING. The Crash Is Already Here!]]
 - [[0587 - Death of the Middle Class Billionaire vs Entrepreneur DEBATE - Daniel Pri]]
 - [[0584 - EMERGENCY DEBATE The Economy Is About To Collapse! The 2026 AI Crisis Nob]]
+- [[0352 - The Divorce Expert 86% of People Who Divorce Remarry! Why Sex Is Causing]]
 - [[0296 - The Savings Expert “Do Not Buy A House!”, How To Turn £100 Into £1.5m Wit]]
 - [[0286 - The Relationships Professor “This Is An Emergency!” The Number Of Men Hav]]
 - [[0274 - Ivan Toney I’m Finally Ready To Speak! The Truth About His Football Ban A]]

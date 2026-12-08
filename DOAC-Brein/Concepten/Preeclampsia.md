@@ -14,4 +14,4 @@ afleveringen: 1
 - Het verlies van de baby bracht verdriet over iets dat ze nooit had, boosheid op God en op Peter (die in de kritieke keuze haar koos) en een gevoel van falen. — [[0271 - CMO Of Netflix, Uber & Apple! Work Life Balance Is BAD Advice! I Lost My]] `1:06:53`
 
 ## Verwant
-[[Psychological safety]], [[Grief]], [[Marketing]], [[Marriage]], [[Interracial relationship]], [[Leadership]], [[Forgiveness]], [[Mental health]], [[Titles]], [[Career]], [[Selfishness]], [[Reputation]], [[Trust]], [[Suicide]], [[Success]]
+[[Forgiveness]], [[Interracial relationship]], [[Mental health]], [[Suicide]], [[Grief]], [[Selfishness]], [[Intuition]], [[Parenting]], [[Storytelling]], [[Survivor's guilt]], [[Leadership]], [[Psychological safety]], [[Career]], [[Reputation]], [[Resilience]]

@@ -18,4 +18,4 @@ afleveringen: 1
 - Positief zijn en luisteren naar alles wat positief en nuttig is, maar gegrond in praktijk: schep geen zelfbedrog; eighth place trophies leiden tot recht-hebbendheid en angst om te verliezen. — [[0207 - Gary Vee’s Emotional Confession About His Success & Family!]] `38:29`
 
 ## Verwant
-[[Accountability]], [[Gratitude]], [[Materialism]], [[Confidence]], [[Self-esteem]], [[Winning]], [[Social media]], [[Entrepreneurship]], [[Competitiveness]], [[Validation seeking]], [[Family]], [[Status]], [[Perspective]], [[Motivation]], [[Positivity]]
+[[Insecurity]], [[Criticism]], [[Communication]], [[Motivation]], [[Self-awareness]], [[Parenting]], [[Resilience]], [[Privilege]], [[Materialism]], [[Competitiveness]], [[Confidence]], [[Accountability]], [[Happiness]], [[Entrepreneurship]], [[Validation seeking]]

@@ -23,4 +23,4 @@ afleveringen: 3
 - **Bedrijfsbrede afspraken van de AI-labs**: Spreek gezamenlijk drempels af waar niemand overheen gaat → Verifieer die afspraken → Laat AI's geen AI-onderzoek doen → Verleg rekenkracht van smarter bouwen naar goedkoper bedienen van gebruikers — [[0637 - He Turned Down $200 Million To Warn You They Hid The 60-Page AI Report!]] `59:44`
 
 ## Verwant
-[[AI arms race]], [[Artificial intelligence]], [[Universal basic income]], [[Recursive self-improvement]], [[Superintelligence]], [[AI alignment]], [[Existential risk]], [[Manipulation]], [[Meditation]], [[Global order]], [[War]], [[Sleep]], [[Reskilling]], [[Intimacy]], [[Attention economy]]
+[[Artificial intelligence]], [[AI arms race]], [[Universal basic income]], [[Superintelligence]], [[Recursive self-improvement]], [[AI alignment]], [[Existential risk]], [[Cooperation]], [[Intelligence]], [[Global order]], [[Sleep]], [[Manipulation]], [[Immortality]], [[Intimacy]], [[Trust]]

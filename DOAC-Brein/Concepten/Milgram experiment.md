@@ -13,4 +13,4 @@ afleveringen: 1
 - Mensen oordelen over wie in een corrupte cultuur meegaat alsof zij zelf wel de uitzondering zouden zijn. Fran verwijst naar een studie waarin 65 procent van de mensen een knop indrukte die iemand zou kunnen doden, om te laten zien dat omgeving gedrag stuurt. ⚠️ — [[0068 - How To Chase Your Dreams Without Fear Holding You Back with Fran Millar]] `09:20`
 
 ## Verwant
-[[Identity]], [[Hard work]], [[Mortality]], [[Self-trust]], [[Foreboding joy]], [[Doping]], [[Chimp model]], [[Career change]], [[Gender bias]], [[Authenticity]], [[Anxiety]], [[Societal pressure]], [[Marginal gains]], [[Compassionate ruthlessness]], [[Social connection]]
+[[Emotional regulation]], [[Comfort zone]], [[Retail]], [[Compassionate ruthlessness]], [[Chimp model]], [[Social connection]], [[Societal pressure]], [[Gender bias]], [[Authenticity]], [[Radical candor]], [[Self-trust]], [[Onboarding]], [[Anxiety]], [[Work-life balance]], [[Team culture]]

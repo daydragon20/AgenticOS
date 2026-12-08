@@ -19,4 +19,4 @@ afleveringen: 1
 - Zelfvalidatie verbeteren gaat volgens Grace door jezelf te begrijpen, te accepteren dat je fouten maakt en dat je soms iets denkt en iets anders doet. Dat was een reden om sociale media te verlaten, omdat zowel lof als haat je van jezelf losmaakt. — [[0070 - Grace Beverley How To Build A Multi-Million Pound Empire At 24]] `1:35:36`
 
 ## Verwant
-[[Hustle culture]], [[Announcement culture]], [[Empowerment]], [[Therapy]], [[Relationship]], [[Toxic positivity]], [[Hiring]], [[Self-compassion]], [[Leadership]], [[Mental health]], [[Gender bias]], [[Social media]], [[Coping mechanism]], [[Cancel culture]], [[Imposter syndrome]]
+[[Mental health]], [[Delegation]], [[Toxic positivity]], [[Self-care]], [[Gender bias]], [[Self-compassion]], [[Perfectionism]], [[Micromanagement]], [[Cognitive dissonance]], [[Announcement culture]], [[Work culture]], [[Leadership]], [[Friendship]], [[Imposter syndrome]], [[Resilience]]

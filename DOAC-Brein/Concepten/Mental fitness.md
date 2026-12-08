@@ -1,14 +1,15 @@
 ---
 type: concept
-afleveringen: 2
+afleveringen: 3
 ---
 # Mental fitness
 
-*Komt voor in 2 aflevering(en).*
+*Komt voor in 3 aflevering(en).*
 
 ## Hoe gasten het zien
 - Dagelijkse gewoonten zoals sport en contact met collega's houden hem mentaal gezond, los van lichamelijke conditie. — [[0216 - Sadiq Khan Why Are Police Officers Attacking Women How Safe Are We REALLY]]
 - Een term die Simon verkiest boven mentale gezondheid: net als lichamelijke fitheid heb je goede en slechte dagen en moet je er voortdurend aan werken. — [[0230 - Simon Sinek Opens Up About His Struggle with Loneliness, Love, Dating!]]
+- Mentale gezondheid als te trainen vermogen; verbonden met verbinding en menselijke vaardigheden. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]]
 
 ## Advies
 - **Beweeg en zoek mensen op om je mentale gezondheid te beschermen, ook als je een goede reden hebt thuis te blijven.** — Zonder die routines ervoer hij verminderde energie en motivatie tijdens de lockdown. — [[0216 - Sadiq Khan Why Are Police Officers Attacking Women How Safe Are We REALLY]] `59:38`
@@ -23,6 +24,8 @@ afleveringen: 2
 - Er is een hele afdeling zelfhulp in de boekwinkel maar geen afdeling voor anderen helpen; we leren niet luisteren, moeilijke gesprekken voeren of een vriend bijstaan. — [[0230 - Simon Sinek Opens Up About His Struggle with Loneliness, Love, Dating!]] `13:06`
 - Je kunt tegelijk eenzaam en optimistisch zijn; optimisme betekent dat er licht is aan het eind van de tunnel, niet dat je de tunnel leuk vindt. — [[0230 - Simon Sinek Opens Up About His Struggle with Loneliness, Love, Dating!]] `23:35`
 - Gevoelens onderdrukken laat ze langer duren; het zijn signalen en misschien zegt eenzaamheid alleen dat je slecht slaapt of slecht eet. — [[0230 - Simon Sinek Opens Up About His Struggle with Loneliness, Love, Dating!]] `29:46`
+- Jonge mensen die door de pandemie aan thuiswerk gewend raakten, hebben het zwaar; terug naar kantoor is als sporten als je uit vorm bent of afkicken: het doet pijn maar werkt. ⚠️ — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `38:36`
+- Echte bedrijfsservice is niet een dag liefdadigheid maar werk herontwerpen zodat mensen zich veilig, gehoord en gezien voelen. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `1:33:27`
 
 ## Verwant
-[[Communication]], [[Mentoring]], [[Islamophobia]], [[Grief]], [[Role model]], [[Public health approach to crime]], [[Leadership]], [[Authenticity]], [[Collective responsibility]], [[Online abuse]], [[Work-life balance]], [[Public service]], [[Family support]], [[Emotion vs logic]], [[Work ethic]]
+[[Communication]], [[Leadership]], [[Remote work]], [[Loneliness]], [[Trust]], [[Air quality]], [[Grief]], [[Exercise]], [[Mentoring]], [[Authenticity]], [[Islamophobia]], [[Collective responsibility]], [[Emotion vs logic]], [[Work-life balance]], [[Police reform]]

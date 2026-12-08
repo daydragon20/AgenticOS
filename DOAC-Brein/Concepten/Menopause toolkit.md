@@ -10,4 +10,4 @@ afleveringen: 1
 - Voeding, beweging, slaap, stressreductie en eventueel hormoontherapie samen. — [[0308 - The No.1 Menopause Doctor They’re Lying To You About Menopause! Brand New]]
 
 ## Verwant
-[[Protein]], [[Meditation]], [[Intermittent fasting]], [[Creatine]], [[Fiber]], [[Estrogen]], [[Sarcopenia]], [[Sleep]], [[Testosterone]], [[Insulin resistance]], [[Muscle mass]], [[Osteoporosis]], [[Perimenopause]], [[Strength training]], [[Vitamin D]]
+[[Sarcopenia]], [[Creatine]], [[Visceral fat]], [[Sleep]], [[Fiber]], [[Estrogen]], [[Testosterone]], [[Protein]], [[Insulin resistance]], [[Genitourinary syndrome of menopause]], [[Inflammation]], [[Vitamin D]], [[Menopause]], [[Intermittent fasting]], [[Gut microbiome]]

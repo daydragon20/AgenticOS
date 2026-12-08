@@ -18,4 +18,4 @@ afleveringen: 1
 - Dynamo wil zijn platform gebruiken om open over trauma en 'niet goed genoeg zijn' te praten, in de hoop dat dit iemands leven redt; Steven bevestigt dat zulke openheid levens redt. — [[0307 - “Dynamo Is Dead!” - The Heartbreaking True Story Of Why Dynamo The Magici]] `1:22:23`
 
 ## Verwant
-[[Purpose]], [[Identity]], [[Therapy]], [[Grief]], [[Sleep]], [[Shame]], [[Bullying]], [[Crohn's disease]], [[Twelve-step program]], [[Self-harm]], [[Sound therapy]], [[Imposter syndrome]], [[Trauma]], [[Asking for help]], [[Gratitude and connection]]
+[[Twelve-step program]], [[Resentment]], [[Purpose]], [[Grief]], [[Sleep]], [[Imposter syndrome]], [[Trauma]], [[Attachment style]], [[Shame]], [[Reactive arthritis]], [[Self-harm]], [[Therapy]], [[Crohn's disease]], [[Identity]], [[Asking for help]]

@@ -19,4 +19,4 @@ afleveringen: 2
 - Bij Tinder gebruikte ze de campus waar ze net was afgestudeerd als insider: eerst de sororities, dan de fraternities, zodat vrouwen en mannen elkaar op de app tegenkwamen en een dichte community ontstond voor product-market fit; netwerkeffecten zijn in dating beslissend. — [[0195 - Bumble Founder World’s Youngest Female Self-Made Billionaire Whitney Wolf]] `25:03`
 
 ## Verwant
-[[Marketing]], [[Product-market fit]], [[Angst en stress]], [[Eenzaamheid]], [[Rust nemen]], [[Dogfooding]], [[Obsessie]], [[Iteratie]], [[Relaties]], [[Emotieregulatie]], [[Marktpenetratie]], [[Gig economy]], [[Emotionele connectie met eten]], [[Doorzettingsvermogen]], [[Hiring]]
+[[Product-market fit]], [[Marketing]], [[Focus]], [[Verantwoordelijkheid]], [[Identiteit en werk]], [[Emotieregulatie]], [[Medeoprichter]], [[Schaamte]], [[Gig economy]], [[Schaal en cultuur]], [[Fundraising]], [[Beperking als voordeel]], [[Rust nemen]], [[Iteratie]], [[Dogfooding]]

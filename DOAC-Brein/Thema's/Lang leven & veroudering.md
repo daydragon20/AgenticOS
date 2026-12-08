@@ -3,10 +3,10 @@ type: thema
 ---
 # Lang leven & veroudering
 
-26 afleveringen.
+39 afleveringen.
 
 ## Kernconcepten
-[[Sleep]], [[Intermittent fasting]], [[Insulin resistance]], [[Alcohol]], [[Circadian rhythm]], [[Longevity]], [[Ultra-processed food]], [[Protein]], [[Cortisol]], [[Inflammation]], [[Exercise]], [[Gut microbiome]], [[Alzheimer's disease]], [[Vitamin D]], [[Dopamine]], [[Mitochondria]], [[Fiber]], [[Menopause]], [[Muscle mass]], [[Sarcopenia]], [[Aging]], [[Ketogenic diet]], [[Visceral fat]], [[Fasting]], [[Insulin]], [[Creatine]], [[Mental health]], [[Obesity]], [[Social connection]], [[Autophagy]], [[NAD]], [[Hair loss]], [[Melatonin]], [[Caffeine]], [[Blood sugar]], [[Calorie counting]], [[Artificial intelligence]], [[Testosterone]], [[Hormone replacement therapy]], [[Strength training]]
+[[Sleep]], [[Insulin resistance]], [[Intermittent fasting]], [[Alcohol]], [[Protein]], [[Circadian rhythm]], [[Sarcopenia]], [[Ultra-processed food]], [[Cortisol]], [[Alzheimer's disease]], [[Menopause]], [[Muscle mass]], [[GLP-1]], [[Gut microbiome]], [[Vitamin D]], [[Dopamine]], [[Inflammation]], [[Exercise]], [[Longevity]], [[Mitochondria]], [[Estrogen]], [[Testosterone]], [[Obesity]], [[Social connection]], [[Autophagy]], [[Ketogenic diet]], [[Visceral fat]], [[Fiber]], [[Menstrual cycle]], [[Strength training]], [[VO2 max]], [[Heart rate variability]], [[Creatine]], [[Addiction]], [[Aging]], [[Purpose]], [[Caffeine]], [[Dementia]], [[Fasting]], [[Progesterone]]
 
 ## Afleveringen
 - [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]]
@@ -17,6 +17,19 @@ type: thema
 - [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]]
 - [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]]
 - [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]]
+- [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]]
+- [[0365 - The Ozempic Expert Ozempic Transforms Your Gut Microbiome! People Are Bei]]
+- [[0363 - The Fasting Expert The Truth About Ozempic, These 3 Foods Are Leading To]]
+- [[0359 - The Menopause Doctor This Diet Delays Menopause! They're Lying To You Abo]]
+- [[0356 - The Pregnancy Doctor Pregnancy Halves Every Year After 32! If You Want 2+]]
+- [[0353 - The Exercise Neuroscientist The Shocking Link Between Exercise And Dement]]
+- [[0349 - The Fertility Expert Delaying Having Kids Is Impacting Your Future Childr]]
+- [[0346 - Ozempic Expert Ozempic Increases This Disease By A Factor Of 9! They're L]]
+- [[0344 - World No. 1 Biohacking Expert I Tested 100,000 People's DNA. This Diet Wi]]
+- [[0341 - The Longevity Expert The Truth About Ozempic, The Magic Weight Loss Drug]]
+- [[0328 - The Muscle Growth Doctor The Anti-Ageing Cure No One Is Talking About!, E]]
+- [[0323 - The Brain Professor Popular Treat Now Considered Deadlier Than Smoking!,]]
+- [[0320 - World's No. 1 Exercise Professor Our Comfortable Lives Are Causing Cancer]]
 - [[0318 - The Fasting Doctor “Fasting Cures Obesity!”, This Controversial New Drug]]
 - [[0312 - The Poo Scientist If Your Poo Looks Like This Go To A Doctor!, Your Gut H]]
 - [[0308 - The No.1 Menopause Doctor They’re Lying To You About Menopause! Brand New]]

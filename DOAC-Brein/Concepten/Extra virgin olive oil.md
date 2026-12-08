@@ -17,4 +17,4 @@ afleveringen: 1
 - Het grootste deel van de olijfolie ter wereld haalt de kwaliteitsdrempels niet; zonder specifieke criteria (polyfenolen) geeft het de gezondheidsvoordelen niet. Brian bouwde daarom een eigen toeleveringsketen. — [[0297 - The Anti-Ageing Expert I Have The Erection Of An 18 Year Old!, This Food]] `48:10`
 
 ## Verwant
-[[Discipline]], [[Longevity]], [[People pleasing]], [[Social norms]], [[Polyphenol]], [[Sleep]], [[Measurement]], [[Priming]], [[Nocturnal erection]], [[Psychedelics]], [[VO2 max]], [[Superintelligence]], [[NAD]], [[Oxidized LDL]], [[Self-deception]]
+[[Air quality]], [[People pleasing]], [[Hair loss]], [[Psychedelics]], [[Biological age]], [[Nocturnal erection]], [[Heart rate variability]], [[Priming]], [[Blueprint]], [[Shockwave therapy]], [[Oxidized LDL]], [[Sleep]], [[VO2 max]], [[Parenting]], [[Measurement]]

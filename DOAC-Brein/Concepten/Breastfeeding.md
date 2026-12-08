@@ -13,4 +13,4 @@ afleveringen: 1
 - Volgens zijn verhaal past moedermelk zich aan via speeksel van de baby aan het nipple (ijzer, zink, vitamine D), waardoor borstgevoede baby's een beter immuunsysteem hebben. Geen bron genoemd. ⚠️ — [[0152 - Example The Dark Side Of Money & Fame]] `42:19`
 
 ## Verwant
-[[Child health]], [[Competition]], [[Immune system]], [[Meditation]], [[Pregnancy exercise]], [[Yoga]], [[Self-medication]], [[Relationship]], [[Marketing]], [[Boundaries]], [[Miscarriage]], [[Sleep]], [[Creativity]], [[Fitness]], [[Mental health]]
+[[Men's mental health]], [[Sauna and ice bath]], [[Running]], [[Competition]], [[Fitness]], [[Mental health]], [[Fame]], [[Audience research]], [[Loneliness]], [[Validation]], [[Communication]], [[Sleep]], [[Boundaries]], [[Childbirth]], [[Parenting]]

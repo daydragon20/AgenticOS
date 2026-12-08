@@ -18,4 +18,4 @@ afleveringen: 1
 - Zijn diagnose van het verlies van de Democraten: vijftig jaar stagnerende lonen waren draaglijk dankzij goedkope goederen; toen inflatie kwam zaten mensen tussen stagnerende lonen en stijgende kosten en zochten ze iemand die hielp. Dat was volgens hem een redelijke reactie. ⚠️ — [[0629 - James Talarico America's Corrupt System Is Designed To Keep You Poor!]] `57:23`
 
 ## Verwant
-[[Job displacement]], [[Loving your neighbor]], [[Term limits]], [[Gerrymandering]], [[Health care monopoly]], [[Systemic reform]], [[Faith]], [[Artificial intelligence regulation]], [[Tax policy]], [[Trickle-down economics]], [[Labor union]], [[Checks and balances]], [[Crony capitalism]], [[Wealth tax]], [[Burnout]]
+[[Checks and balances]], [[Campaign finance reform]], [[Term limits]], [[Systemic reform]], [[Gerrymandering]], [[AI dividend]], [[Labor union]], [[Artificial intelligence regulation]], [[Child tax credit]], [[Carried interest loophole]], [[Crony capitalism]], [[Powell Memo]], [[Wealth tax]], [[Job displacement]], [[Trickle-down economics]]

@@ -13,4 +13,4 @@ afleveringen: 1
 - Als beursgenoteerd bedrijf profiteert Soho House van lidmaatschappen: ongeveer een derde van de omzet is terugkerend, en de hotelkamers zitten vol zonder boekingsplatforms. — [[0163 - Soho House Founder How I Built The World’s Most Exclusive Club Nick Jones]] `01:04:37`
 
 ## Verwant
-[[Imposter motivation]], [[Simplicity]], [[Mentoring]], [[Hospitality]], [[Shyness]], [[Word of mouth]], [[Leadership]], [[Dyslexia]], [[Innovation]], [[Entrepreneurship]], [[Customer feedback]], [[Delegation]], [[Work-life balance]], [[Membership]], [[Customer obsession]]
+[[Dyslexia]], [[Delegation]], [[Innovation]], [[Customer feedback]], [[Simplicity]], [[Mentoring]], [[Membership]], [[Fundraising]], [[Hospitality]], [[Leadership]], [[Shyness]], [[Work-life balance]], [[Word of mouth]], [[Failure]], [[Entrepreneurship]]

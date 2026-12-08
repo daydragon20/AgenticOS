@@ -13,4 +13,4 @@ afleveringen: 1
 - Steve Jobs was nooit een pionier en altijd laat in elke markt die hij won (smartphone, Macintosh uit Xerox PARC); zijn genialiteit was begrijpen dat eerst zijn overschat is en dat consumenten een volwassen ervaring willen, dus tweaken (zoals Palm Pilot) en commercieel naar de massamarkt brengen. — [[0162 - Malcolm Gladwell Working From Home Is Destroying Us!]] `44:55`
 
 ## Verwant
-[[Insecurity as motivation]], [[Neglect]], [[Belonging]], [[Management]], [[Emotion]], [[Grief]], [[Alcohol]], [[Role models]], [[Hiring]], [[Gratitude]], [[Creativity]], [[Decision making]], [[Cannabis]], [[Career]], [[Innovation]]
+[[Neglect]], [[Alcohol]], [[Public speaking]], [[Contribution]], [[Relationships]], [[Innovation]], [[Grief]], [[Writing]], [[Benign neglect]], [[Anger]], [[Cannabis]], [[Communication]], [[Serendipity]], [[Podcasting]], [[Parenting]]

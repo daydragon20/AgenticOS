@@ -17,4 +17,4 @@ afleveringen: 1
 - Een markteconomie is niet-ergodisch zoals Monopoly: geluk, startpositie en compounding maken dat één speler uiteindelijk alles heeft. Een bloeiende middenklasse is daarom nooit het automatische gevolg van groei maar altijd een bewuste constructie door beleid. — [[0587 - Death of the Middle Class Billionaire vs Entrepreneur DEBATE - Daniel Pri]] `1:37:57`
 
 ## Verwant
-[[Baby bond]], [[Competition]], [[Regulation trade-offs]], [[Bargaining power]], [[K-shaped economy]], [[Hiring]], [[Marginal productivity theory]], [[Sovereign wealth fund]], [[Artificial intelligence]], [[Innovation]], [[Monopoly]], [[Personal agency]], [[Ergodicity]], [[Human flourishing]], [[Universal basic income]]
+[[Competition]], [[Optionality]], [[Innovation]], [[Artificial intelligence]], [[Baby bond]], [[K-shaped economy]], [[Sovereign wealth fund]], [[Minimum wage]], [[Bargaining power]], [[Ownership]], [[Automation]], [[Regulation trade-offs]], [[Marginal productivity theory]], [[Compound interest]], [[Privilege]]

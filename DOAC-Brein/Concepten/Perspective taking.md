@@ -36,4 +36,4 @@ afleveringen: 4
 - **Terugspiegelen in een conflict**: Vraag: 'mag ik herhalen wat je zei?' → Zeg terug wat de ander bedoelt en voelt. → Wacht op bevestiging ('ja, dat is het'). → Geef dan je eigen reactie. — [[0130 - The Real Trick To Long Term Motivation Daniel Pink]] `37:00`
 
 ## Verwant
-[[Sleep]], [[Self-compassion]], [[Purpose]], [[Circadian rhythm]], [[Career]], [[Social connection]], [[Trauma]], [[Locus of control]], [[Stress]], [[Loneliness]], [[Creativity]], [[Leadership]], [[Happiness]], [[Resilience]], [[Risk taking]]
+[[Sleep]], [[Self-compassion]], [[Purpose]], [[Circadian rhythm]], [[Loneliness]], [[Social connection]], [[Career]], [[Trauma]], [[Locus of control]], [[Stress]], [[Creativity]], [[Leadership]], [[Resilience]], [[Risk taking]], [[Happiness]]

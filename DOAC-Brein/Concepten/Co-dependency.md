@@ -14,4 +14,4 @@ afleveringen: 1
 - Ze besefte pas bij het breekpunt hoeveel ze mensen-pleasde: ze haalde mensen uit bed en beheerde drank- en drugsgebruik om de show draaiende te houden. — [[0234 - Alex Cooper The World's No.1 Female Podcaster Finally Opens Up! (Call Her]] `35:11`
 
 ## Verwant
-[[Intellectual property]], [[Therapy]], [[Vulnerability]], [[People pleasing]], [[Boundaries]], [[Confidence]], [[Leadership]], [[Bullying]], [[Business partnership]], [[Authenticity]], [[Compartmentalization]], [[Fame]], [[Asking for help]], [[Content creation]], [[Public perception]]
+[[Compartmentalization]], [[Business partnership]], [[People pleasing]], [[Fame]], [[Relationships]], [[Boundaries]], [[Authenticity]], [[Think big]], [[Leadership]], [[Public perception]], [[Confidence]], [[Vulnerability]], [[Therapy]], [[Intellectual property]], [[Content creation]]

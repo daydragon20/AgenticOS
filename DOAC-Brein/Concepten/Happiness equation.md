@@ -29,4 +29,4 @@ afleveringen: 3
 - Het brein is gebouwd om te zoeken wat er mis is en overdrijft gebeurtenissen om je tot actie aan te zetten; dan vergelijk je de verkeerde gebeurtenis met de verkeerde verwachting. — [[0310 - The Top 7 Belly Fat Burning Hacks For 2024 That Are PROVEN To Work!]] `1:14:01`
 
 ## Verwant
-[[Grief]], [[Personal responsibility]], [[Neuroplasticity]], [[Negativity bias]], [[Resilience]], [[Expectations]], [[Algorithm]], [[Mindfulness]], [[Stoicism]], [[Masculine and feminine energy]], [[Gratitude]], [[Leadership]], [[Control]], [[Inner voice]], [[Artificial intelligence]]
+[[Neuroplasticity]], [[Grief]], [[Resilience]], [[Expectations]], [[Negativity bias]], [[Personal responsibility]], [[Mindfulness]], [[Relationships]], [[Artificial intelligence]], [[Acceptance]], [[Inner voice]], [[Cognitive distortion]], [[Leadership]], [[Algorithm]], [[Unconditional love]]

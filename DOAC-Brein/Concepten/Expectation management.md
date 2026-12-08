@@ -26,4 +26,4 @@ afleveringen: 3
 - Mensen blijven langer als werk een gesprek is in plaats van een speech: vraag wat iemand uit zijn leven en werk wil, ook als het later verandert, en wees eerlijk over wat past. — [[0176 - Simon Sinek The Advice Young People NEED To Hear]] `49:42`
 
 ## Verwant
-[[Leadership]], [[Communication]], [[Decision making]], [[Career]], [[Entrepreneurship]], [[Work-life balance]], [[Learning]], [[Vulnerability]], [[Salary negotiation]], [[Resilience]], [[Feedback]], [[Competition]], [[Hustle culture]], [[Hypothesis testing]], [[Identity]]
+[[Communication]], [[Leadership]], [[Career]], [[Work-life balance]], [[Decision making]], [[Entrepreneurship]], [[Learning]], [[Salary negotiation]], [[Feedback]], [[Resilience]], [[Vulnerability]], [[Pitching]], [[Customer retention]], [[Competition]], [[Self-delusion]]

@@ -17,4 +17,4 @@ afleveringen: 1
 - **Ontwerpprincipes samen publiceren**: Publiceer wat je gelooft (ethos, manifesto of principes). → Nodig mensen met andere meningen uit voor het opstellen. → Bouw consensus. → Zorg dat iedereen het heeft. — [[0150 - The Marketing Genius Behind Nike Greg Hoffman]] `55:58`
 
 ## Verwant
-[[Constraints]], [[Social impact]], [[Racism]], [[Brand identity]], [[Emotion]], [[Hiring]], [[Creativity]], [[Branding]], [[Empathy]], [[Prototyping]], [[Authenticity]], [[Team culture]], [[Adoption]], [[Risk taking]], [[Creative collaboration]]
+[[Social impact]], [[Racism]], [[Authenticity]], [[Brand identity]], [[Storytelling]], [[Creativity]], [[Creative collaboration]], [[Risk taking]], [[Adoption]], [[Team culture]], [[Constraints]], [[Failure]], [[Branding]], [[Emotion]], [[Curiosity]]

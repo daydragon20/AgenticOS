@@ -16,4 +16,4 @@ afleveringen: 1
 - NAD+ is een elektronendrager en een van de beter ondersteunde middelen om ontsteking te verlagen, maar de meeste mensen zijn niet deficiënt; orale precursors zijn nodig omdat NAD zelf slecht opneembaar is. ⚠️ — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]] `1:56:12`
 
 ## Verwant
-[[Cortisol]], [[Energy budget]], [[Gray hair]], [[Amyloid hypothesis]], [[Nature exposure]], [[Purpose]], [[Intermittent fasting]], [[Red light therapy]], [[Alcohol]], [[Coherence]], [[Cancer metabolism]], [[Chronic fatigue syndrome]], [[Insulin resistance]], [[GDF15]], [[Ketones]]
+[[Cortisol]], [[Gray hair]], [[Stress response]], [[Alcohol]], [[Purpose]], [[GDF15]], [[Exercise]], [[Ketogenic diet]], [[Diabetes]], [[Ketones]], [[Visceral fat]], [[Sickness behavior]], [[Alzheimer's disease]], [[Cancer metabolism]], [[Urolithin A]]

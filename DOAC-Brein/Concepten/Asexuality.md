@@ -13,4 +13,4 @@ afleveringen: 1
 - Aseksualiteit is een identiteit waarbij iemand geen seksuele aantrekking ervaart; het verschilt van aromantiek. Aseksuele mensen kunnen succesvolle relaties hebben met verbondenheid en intimiteit. — [[0074 - World Leading Sex Therapist - How To Avoid Having Bad Sex - Kate Moyle]] `32:01`
 
 ## Verwant
-[[Attachment]], [[Sexual frequency]], [[Sex therapy]], [[Sexual self-confidence]], [[Sex education]], [[Mindfulness]], [[Relationship]], [[Fight-or-flight response]], [[Compatibility]], [[Vaginismus]], [[Marriage]], [[Pornography]], [[Assumption]], [[Compromise]], [[Technology distraction]]
+[[Adaptation]], [[Vaginismus]], [[Mental health]], [[Compromise]], [[Mindfulness]], [[Feedback]], [[Fight-or-flight response]], [[Technology distraction]], [[Sexual self-confidence]], [[Avoidance]], [[Communication]], [[Attachment]], [[Self-awareness]], [[Pornography]], [[Authenticity]]

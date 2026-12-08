@@ -21,4 +21,4 @@ afleveringen: 1
 - **Funnel-optimalisatievolgorde**: Optimaliseer eerst herhaalaankoop → Verbeter dan conversie van bezoekers → Maak daarna lifetime value hoger → Pas daarna meer reclame en merkopbouw opschalen — [[0165 - The Marketing Secrets Apple & Tesla Always Use Rory Sutherland]] `01:05:47`
 
 ## Verwant
-[[Customer service]], [[Personal branding]], [[Game theory]], [[Customer need]], [[Ikea effect]], [[Price elasticity]], [[Data]], [[Brand building]], [[Counter-signaling]], [[Placebo effect]], [[Career]], [[Scarcity]], [[Innovation]], [[Psychological moonshot]], [[Reciprocity]]
+[[Adoption curve]], [[Customer service]], [[Innovation]], [[Perceived value]], [[Brand building]], [[Counter-signaling]], [[Friction]], [[Uncertainty]], [[Communication skills]], [[Serendipity]], [[Self-awareness]], [[Storytelling]], [[Scarcity]], [[Personal branding]], [[Novelty]]

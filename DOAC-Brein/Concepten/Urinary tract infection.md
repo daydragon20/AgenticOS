@@ -18,4 +18,4 @@ afleveringen: 1
 - De gebruikelijke UTI-tips (plassen na seks, van voor naar achter afvegen) zijn volgens Rubin folklore zonder data; cranberry en veel water helpen een beetje, maar vaginale hormonen werken veel beter. ⚠️ — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]] `37:45`
 
 ## Verwant
-[[Progesterone]], [[Sex therapy]], [[Vaginal microbiome]], [[Estrogen]], [[Hormonal contraception]], [[Pornography]], [[Orgasm gap]], [[Testosterone]], [[Sex recession]], [[Libido]], [[Perimenopause]], [[Sexual pain]], [[Pelvic floor]], [[Vaginal estrogen]], [[Women's Health Initiative]]
+[[Hormonal contraception]], [[Progesterone]], [[Informed consent]], [[Communication]], [[Sex recession]], [[Pornography]], [[Vaginal estrogen]], [[Libido]], [[Pelvic floor]], [[Estrogen]], [[Shared decision-making]], [[Testosterone]], [[Hormone therapy]], [[Genitourinary syndrome of menopause]], [[Sex therapy]]

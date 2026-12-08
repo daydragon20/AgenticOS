@@ -1,12 +1,13 @@
 ---
 type: concept
-afleveringen: 9
+afleveringen: 11
 ---
 # Geopolitics
 
-*Komt voor in 9 aflevering(en).*
+*Komt voor in 11 aflevering(en).*
 
 ## Hoe gasten het zien
+- Bustamante's visie: de VS blijft liefst de enige supermacht; machtsovergang met een 'near peer' maakt de wereld instabieler. — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]]
 - AI-race met China, oorlog met Iran en invloed van Israël als hoofdthema's van het gesprek. — [[0584 - EMERGENCY DEBATE The Economy Is About To Collapse! The 2026 AI Crisis Nob]]
 - De AI-wedloop tussen de VS en China, waarbij andere landen risico lopen derdewereldland te worden. — [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]]
 - Zijn uitleg van Iran, Hormuz, het akkoord en de verhouding VS-Israël vanuit zijn insiderpositie. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]]
@@ -23,6 +24,15 @@ afleveringen: 9
 
 ## Inzichten
 - Het 'andere' verhaal van China als nieuwe vijand voedt competitie en paranoia, de prikkels die zelfbeschadiging veroorzaken; de paranoia moet worden teruggebracht. — [[0278 - Google DeepMind Co-founder AI Could Release A Deadly Virus - It’s Getting]] `39:11`
+- Hij wil de VS verlaten in 2027: het land is volgens hem in zijn adolescentie, worstelt met identiteit en biedt de komende 5 tot 10 jaar kinderen niet gelijke kansen. Europa, Midden-Oosten of Latijns-Amerika zouden beter zijn voor zijn zoon. ⚠️ — [[0330 - CIA Spy Leave The USA Before 2030!, Why You Shouldn't Trust Your Gut!, I]] `1:50:32`
+- Het meest waarschijnlijk is dat VS en China naar economische gelijkheid groeien; juist die pariteit is het gevaarlijkst, met twee supermachten, twee valuta, en elk als hoofddoelwit van de ander. ⚠️ — [[0330 - CIA Spy Leave The USA Before 2030!, Why You Shouldn't Trust Your Gut!, I]] `1:52:37`
+- Hij vindt dat de Derde Wereldoorlog al bezig is als proxy-oorlog (Oekraine, mogelijk Taiwan), met kleine landen gefinancierd door grote machten. ⚠️ — [[0330 - CIA Spy Leave The USA Before 2030!, Why You Shouldn't Trust Your Gut!, I]] `1:54:43`
+- Zijn motivatie: een toekomst voor zijn kinderen waarin de VS de sterkste economie en het sterkste leger blijft. Hij verwacht rond 2035 pariteit met China, waardoor de VS een 'near peer' wordt, wat meer onzekerheid en risico brengt. ⚠️ — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]] `51:54`
+- Machtsovergangen zijn volgens hem historisch gevaarlijk (Rome, nazi-Duitsland, Sovjet-Unie); de metafoor van één pestkop versus twee pestkoppen op het schoolplein. Hij erkent dat hij niet altruïstisch is: hij geeft om zijn familie en vrienden. ⚠️ — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]] `55:07`
+- Oorlog in Oekraïne en Gaza zijn volgens hem geen symptomen maar een strategie: een proxy war waarmee de VS Rusland kan uitputten zonder Amerikaanse levens te verliezen. ⚠️ — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]] `57:42`
+- Het echte conflict VS-China gaat niet over goedkope goederen maar over de positie van netto-exporteur van hoogtechnologie (elektrische voertuigen, telecom) en het bieden van een alternatief aan de ontwikkelingslanden. ⚠️ — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]] `59:47`
+- Zijn voorspelling: alleen Michelle Obama kan Donald Trump verslaan, en na de aanslag in Butler (13 juli) zou ze moeten kiezen. Het is een persoonlijke mening; hij vindt het mogelijk maar niet waarschijnlijk. ⚠️ — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]] `1:00:48`
+- Hij meent dat de Amerikaanse 'bullystrategie' sinds 1950 een spel van afnemende opbrengsten is; Trump zou die verdubbelen, terwijl Michelle Obama het anders kan doen. ⚠️ — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]] `1:04:27`
 - O'Leary: oorlog wordt in de toekomst met AI gevoerd en het land met de beste AI wint; daarom moet de VS de compute-race met China winnen, niet stoppen. ⚠️ — [[0584 - EMERGENCY DEBATE The Economy Is About To Collapse! The 2026 AI Crisis Nob]] `13:29`
 - O'Leary: China bouwde in 19 maanden 400 gigawatt kolenstroom en kan daardoor snel datacenters neerzetten; in de VS blokkeren vergunningen en lokaal verzet nieuwe stroom. ⚠️ — [[0584 - EMERGENCY DEBATE The Economy Is About To Collapse! The 2026 AI Crisis Nob]] `14:02`
 - Uygur ziet in 2028 een dubbele crisis: werkloosheid door AI en gevolgen van de oorlog. Zijn enige hoop is het verkiezen van een slimme, voorbereide leider. ⚠️ — [[0584 - EMERGENCY DEBATE The Economy Is About To Collapse! The 2026 AI Crisis Nob]] `25:31`
@@ -79,4 +89,4 @@ afleveringen: 9
 - Het goede gesprek is niet 'hoe lossen we alle problemen op', maar 'kunnen we het gevaar erkennen en onze vijandschap begraven', zoals Egypte en Israel (een koude, maar echte vrede). — [[0623 - Are We Living In A Managed Reality The Truth About AI, Iran & Human Extin]] `1:47:41`
 
 ## Verwant
-[[Artificial intelligence]], [[Universal basic income]], [[Unemployment]], [[Capitalism]], [[Strait of Hormuz]], [[Entrepreneurship]], [[Parenting]], [[Autonomous weapons]], [[Transhumanism]], [[Mutually assured destruction]], [[Superintelligence]], [[Regulation]], [[Existential risk]], [[Midterm elections]], [[Wealth tax]]
+[[Artificial intelligence]], [[Entrepreneurship]], [[Universal basic income]], [[Parenting]], [[Unemployment]], [[Leadership]], [[Strait of Hormuz]], [[Capitalism]], [[Transhumanism]], [[Mutually assured destruction]], [[Autonomous weapons]], [[Superintelligence]], [[Regulation]], [[Existential risk]], [[Sales]]

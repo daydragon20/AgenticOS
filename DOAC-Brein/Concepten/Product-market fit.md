@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 24
+afleveringen: 25
 ---
 # Product-market fit
 
-*Komt voor in 24 aflevering(en).*
+*Komt voor in 25 aflevering(en).*
 
 ## Hoe gasten het zien
 - Will merkte dat vrienden bleven bestellen ook als hij zelf niet bezorgde; toen wist hij dat het idee werkte. — [[0088 - Deliveroo Founder - From £0 to £5 Billion Will Shu]]
@@ -19,6 +19,7 @@ afleveringen: 24
 - Via een kleine, dichte community (campus, sororities, fraternities) kreeg Tinder en later Bumble zijn eerste gebruikers. — [[0195 - Bumble Founder World’s Youngest Female Self-Made Billionaire Whitney Wolf]]
 - Alpha BRAIN sloeg aan omdat een product gebouwd werd voor de wens van een bekende gebruiker en een bestaand publiek. — [[0242 - How I Built A $400 Million Company With Joe Rogan! (Incredible Story) Aub]]
 - Door eerst 100 mensen zo te laten houden van je product dat ze het doorvertellen, bouw je woord-van-mond groei. — [[0288 - Airbnb CEO “IT WAS SO DARK WE NEARLY DIED!”. I Was Lonely, Deeply Sad & W]]
+- Pas toen de app dood simpel was en iedereen elkaar hem zag gebruiken, kwam de groei op gang. — [[0325 - Hinge Dating App CEO Everyone Said Hinge Was A TERRIBLE idea! The 7 Love]]
 - Klanten die blijven en blijven kopen; zonder dit werkt hard verkopen als een lekke emmer. — [[0599 - Why Are You Still Letting Fear Control Your Future]]
 
 ## Advies
@@ -40,6 +41,8 @@ afleveringen: 24
 - **Ken je klant diep voor je breed gaat inkopen of schalen.** — Dat gaf haar de zekerheid dat nieuwe producten zouden verkopen. — [[0239 - NastyGal Founder I Was A Stripper! A Shoplifter! Then Built A $400m Busin]] `53:25`
 - **Bouw een product op wat een bekend iemand of je publiek echt wil en test het.** — Product-market fit komt uit een echte wens. — [[0242 - How I Built A $400 Million Company With Joe Rogan! (Incredible Story) Aub]] `31:21`
 - **Begin klein en richt je eerst op 100 mensen die van je product houden.** — Fans vertellen het door; een klein probleem is hanteerbaar. — [[0288 - Airbnb CEO “IT WAS SO DARK WE NEARLY DIED!”. I Was Lonely, Deeply Sad & W]] `38:34`
+- **Wees als oprichter kritisch op het negeren van kritiek: kies een idee dat je diep raakt en blijf trouw aan je these ondanks naysayers.** — Alle feedback op Hinge was negatief (prijsvraag, paper, vrienden, VC's) maar de these klopte. — [[0325 - Hinge Dating App CEO Everyone Said Hinge Was A TERRIBLE idea! The 7 Love]] `16:31`
+- **Maak een product dood simpel en laat je eerste gebruikers elkaar het zien gebruiken.** — Zichtbaar gebruik door de coole mensen doorbrak het stigma en gaf een sneeuwbaleffect. — [[0325 - Hinge Dating App CEO Everyone Said Hinge Was A TERRIBLE idea! The 7 Love]] `22:15`
 - **Los eerst retentie op voordat je agressief schaalt.** — Dan groeit je bedrijf alleen maar; zonder dat moet je elk jaar opnieuw verkopen. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `13:53`
 - **Pivoteer alleen als een fundamentele aanname is weerlegd.** — De meeste fouten zijn het verlaten van het juiste pad. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `1:04:32`
 
@@ -106,6 +109,10 @@ afleveringen: 24
 - Grote bedrijven begonnen klein, vaak als iets wat op een hobby of speelgoed lijkt; doorbraken lijken eerst onzinnig, dus iedereen zal je idee afwijzen. — [[0288 - Airbnb CEO “IT WAS SO DARK WE NEARLY DIED!”. I Was Lonely, Deeply Sad & W]] `35:29`
 - Beter 100 mensen die van je houden dan een miljoen die je wel aardig vinden: fans vertellen het door en worden je marketingafdeling. — [[0288 - Airbnb CEO “IT WAS SO DARK WE NEARLY DIED!”. I Was Lonely, Deeply Sad & W]] `37:32`
 - Maak het probleem klein door te focussen op de eerste 100 klanten, dan 1.000, dan 10.000; alle wegen leiden naar 100. — [[0288 - Airbnb CEO “IT WAS SO DARK WE NEARLY DIED!”. I Was Lonely, Deeply Sad & W]] `38:34`
+- Wat een idee de moeite waard maakt, was voor McLeod een gevoel van bezetenheid: andere ideeën waren intellectueel goed maar voelden als huiswerk, Hinge voelde alsof het uit hem zou komen. Je moet wel open blijven en proberen om dat moment te herkennen. — [[0325 - Hinge Dating App CEO Everyone Said Hinge Was A TERRIBLE idea! The 7 Love]] `16:00`
+- Een verzadigde markt is het vaak niet; als bijna niemand uit jouw doelgroep het product gebruikt, is er een onopgelost probleem (hier stigma) dat de markt klein houdt. — [[0325 - Hinge Dating App CEO Everyone Said Hinge Was A TERRIBLE idea! The 7 Love]] `18:06`
+- Hinge kreeg tractie door een dood simpele mobiele app (foto, leeftijd, ja/nee) en een lanceerfeest waar mensen zich in het openbaar de app zagen downloaden en gebruiken; dat doorbrak het stigma. Steden werden daarna een voor een geopend via een wachtlijst en een feest. — [[0325 - Hinge Dating App CEO Everyone Said Hinge Was A TERRIBLE idea! The 7 Love]] `21:44`
+- Op het moment dat de datingapp-categorie door Tinder groeide, ging het geld van VC's van 'markt verzadigd' naar het moeten afwijzen van investeringen: het succes van de categorie hielp Hinges groei en financiering. — [[0325 - Hinge Dating App CEO Everyone Said Hinge Was A TERRIBLE idea! The 7 Love]] `24:50`
 - De snelste weg naar 10 miljoen is niet de snelste weg naar 100 miljoen; wie bij de eerste verdieping al een groter gebouw wil, moet vaak twee stappen terug en het fundament herbouwen. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `11:48`
 - Wie tussen 1 en 10 miljoen vastloopt heeft meestal te kort in de product-market-fit-fase gezeten; als klanten blijven stapelt de omzet vanzelf, anders moet je elk jaar opnieuw verkopen. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `13:53`
 - Pivoteer als een fundamentele aanname van je bedrijf is weerlegd; blijf doorzetten als het alleen langzamer of lastiger gaat dan gewenst. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `1:04:32`
@@ -124,4 +131,4 @@ afleveringen: 24
 - **Groeien in ordes van grootte**: Zorg eerst voor 100 mensen die dol zijn op je product. → Groei naar 1.000, dan 10.000, dan 100.000. → Pas je rol aan op elke stap. — [[0288 - Airbnb CEO “IT WAS SO DARK WE NEARLY DIED!”. I Was Lonely, Deeply Sad & W]] `38:34`
 
 ## Verwant
-[[Leadership]], [[Resilience]], [[Purpose]], [[Entrepreneurship]], [[Burnout]], [[Relationships]], [[Marketing]], [[Parenting]], [[Focus]], [[Community]], [[Communication]], [[Work-life balance]], [[Loneliness]], [[Imposter syndrome]], [[Delegation]]
+[[Leadership]], [[Resilience]], [[Purpose]], [[Entrepreneurship]], [[Relationships]], [[Burnout]], [[Parenting]], [[Marketing]], [[Focus]], [[Community]], [[Loneliness]], [[Communication]], [[Company culture]], [[Authenticity]], [[Work-life balance]]

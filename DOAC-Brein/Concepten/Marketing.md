@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 20
+afleveringen: 24
 ---
 # Marketing
 
-*Komt voor in 20 aflevering(en).*
+*Komt voor in 24 aflevering(en).*
 
 ## Hoe gasten het zien
 - Twee toetsen: kan een ander bedrijf dit ook doen, en levert een pond hier 10x meer op dan bij een concurrent. — [[0157 - Brewdog Founder The Untold Story Of One Britain’s Fastest Growing Compani]]
@@ -12,6 +12,8 @@ afleveringen: 20
 - Zijn sterkste kant: hype maken en mensen samenbrengen rond bijzondere ervaringen. — [[0202 - (EXCLUSIVE) Billy McFarland The Man Behind The Infamous Fyre Festival Dis]]
 - Avonturen zoals de Atlantische bootoversteek zetten Virgin op de kaart tegen lage kosten. — [[0203 - Richard Branson How A Dyslexic Drop-out Built A Billion Dollar Empire]]
 - Vereist nieuwsgierigheid naar waarom mensen kiezen wat ze kiezen, en het grote geheel zien in plaats van losse problemen. — [[0271 - CMO Of Netflix, Uber & Apple! Work Life Balance Is BAD Advice! I Lost My]]
+- Aandacht trekken van mensen die mogelijk geïnteresseerd zijn en nieuwsgierigheid wekken; los van verkoop. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]]
+- Vier P's (product, price, place, promotion); promotie met een emotionele, persuasieve boodschap weegt het zwaarst. — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]]
 - Alle bedrijfsproblemen zijn marketingproblemen: leads, nurture, sales, onboarding, retentie. — [[0599 - Why Are You Still Letting Fear Control Your Future]]
 - Een waar verhaal vertellen aan de juiste mensen op een manier die hen helpt waar ze heen willen en dat ze doorvertellen. — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]]
 
@@ -30,6 +32,11 @@ afleveringen: 20
 - **Begin presentaties of boodschappen op een onverwachte manier.** — Het omzeilt het wallpaper-filter van het brein. — [[0211 - No.1 Neuroscientist Age 30 to 50 Will Be Your Unhappiest, Here's How To F]] `1:26:57`
 - **Ken je klant diep voor je breed gaat inkopen of schalen.** — Dat gaf haar de zekerheid dat nieuwe producten zouden verkopen. — [[0239 - NastyGal Founder I Was A Stripper! A Shoplifter! Then Built A $400m Busin]] `53:25`
 - **Wees nieuwsgierig naar waarom mensen kiezen wat ze kiezen.** — Zonder nieuwsgierigheid ben je slecht in marketing. — [[0271 - CMO Of Netflix, Uber & Apple! Work Life Balance Is BAD Advice! I Lost My]] `1:30:28`
+- **Gebruik messaging voor narratief: begin met een emotionele boodschap en volg met een logische oplossing.** — Emotie trekt aandacht, logica geeft het verhaal. — [[0330 - CIA Spy Leave The USA Before 2030!, Why You Shouldn't Trust Your Gut!, I]] `55:30`
+- **Richt je op de kleine groep die veel om je aanbod geeft, niet op iedereen.** — Vanille-merken zonder polarisatie vallen niet op. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `57:23`
+- **Maak het belangrijkste, interessantste voordeel meteen duidelijk om aandacht te vangen.** — Mensen zijn overbelast en hebben weinig tijd en aandacht. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `59:26`
+- **Overtuig met een emotionele boodschap gericht op een specifieke doelgroep, niet met productkenmerken.** — Rationele voordelen zijn niet overtuigend; emotie triggert de beslissing. — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]] `1:57:16`
+- **Systematiseer en meet je boodschappen voordat je je advertentiebudget opschaalt.** — Veel bureaus gooien 'spaghetti tegen de muur' zonder systeem. — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]] `2:00:22`
 - **Test op volume.** — Bij 300 weet je niet of iets werkt. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `1:16:19`
 - **Pas het klantenproces toe op het werven van personeel.** — Elk probleem is een marketingprobleem. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `1:35:57`
 - **Kies bewust de belofte die je voor een kleine doelgroep waarmaakt.** — Afhankelijk zijn van een platform verhoogt weerstand en verlies van vrijheid. — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]] `11:54`
@@ -70,6 +77,19 @@ afleveringen: 20
 - Met de Uber-crisis zag ze het grote geheel: het ging niet om losse kwesties maar om vertrouwen in CEO, chauffeur en product; zonder vertrouwen werkt geen campagne. — [[0271 - CMO Of Netflix, Uber & Apple! Work Life Balance Is BAD Advice! I Lost My]] `1:28:24`
 - Grote marketeers zijn verhalenvertellers: een goed verhaal ligt dicht genoeg bij de waarheid om geloofd te worden, zoals Nike je een betere versie van jezelf laat voelen. — [[0271 - CMO Of Netflix, Uber & Apple! Work Life Balance Is BAD Advice! I Lost My]] `1:29:26`
 - Voor een goede marketeer: wees nieuwsgierig naar mensen en waarom ze kiezen wat ze kiezen; gebruik jezelf als focusgroep van één, maar laat het daar niet bij. — [[0271 - CMO Of Netflix, Uber & Apple! Work Life Balance Is BAD Advice! I Lost My]] `1:30:28`
+- Zijn bedrijf groeide 300% per jaar de laatste 3 jaar doordat mensen willen worden gehoord, bevestigd en gevalideerd, en dat proces is te automatiseren in marketing. ⚠️ — [[0330 - CIA Spy Leave The USA Before 2030!, Why You Shouldn't Trust Your Gut!, I]] `1:26:08`
+- Een tactiek om in de top 40 te komen was bestellingen terughouden door het product tijdelijk als niet leverbaar te melden, zodat de achterstand in een week tegelijk geleverd werd en het in de hitlijst stond. ⚠️ — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `36:05`
+- Als de gebruikelijke route dichtzit (radio wilde zijn plaat niet draaien), zoek een andere route om het systeem te dwingen, zoals de hitlijst. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `1:01:13`
+- Elk bedrijf bestaat uit vijf delen: waarde creëren, marketing, verkoop, waarde leveren en financiën. Dit kader laat je elk bedrijf ontleden en vormt de basis van elk businessplan. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `00:00`
+- Marketing en verkoop zijn verschillend: marketing trekt aandacht en wekt interesse, verkoop overtuigt tot kopen en zet de klant op. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `42:39`
+- Mensen hebben vijf drijfveren (verwerven, binden, leren, verdedigen, voelen; de eerste vier komen uit het boek Drive, de vijfde is Kaufmans toevoeging). Hoe meer drijfveren een aanbod raakt, hoe aantrekkelijker; sociale media raken er vermoedelijk vier of vijf. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `44:13`
+- Emotie kan ver dragen zonder technisch beter product; bij kaarsen zijn verpakking, geur, unboxing en anticipatie vrijwel de hele waarde. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `48:58`
+- Controverse is een goede marketingtactiek mits verantwoord gebruikt; polarisatie betekent dat het onderscheidend genoeg is, en je hebt niet iedereen nodig maar de kleine groep hyperresponders die veel en vaak koopt. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `56:19`
+- De kernvaardigheid van marketing is begrijpen dat mensen overbelast zijn met informatie en dus het belangrijkste, meest interessante en waardevolle snel naar voren brengen om aandacht te grijpen en vast te houden. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `58:56`
+- Een koffiezaak moet denken vanuit de klant (bijvoorbeeld een nieuwe moeder) in plaats van vanuit het eigen product; anders bouw je je eigen kleine shed. — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]] `38:23`
+- Op YouTube trekken polariserende reacties meer engagement, en platforms belonen dat. Jane (oprichter van het merk 'Dermal', spelling uit transcript) zei: je moet 80% tegen je in het harnas jagen om je 20% te krijgen; liefde of haat betekent dat mensen in de vertrouwensfase zitten. — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]] `1:52:06`
+- Voorbeeld Whoop: niet op features verkopen (hartslag, slaap) maar via emotionele boodschappen voor een doelgroep, zoals mannen in een relatie die hun partner willen begrijpen en bedtijdruzie willen voorkomen. Resultaten kun je meten via klikken en kijktijd. — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]] `1:57:16`
+- Jonge ondernemers focussen te veel op het product, terwijl van de vier P's promotie (persuasief) belangrijker is; rationele voordelen zijn niet overtuigend, emotie wel. — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]] `2:01:24`
 - Een bedrijf gaf 350.000 dollar uit om 11 virtuele assistenten (11.000 dollar per maand) te vervangen door AI, terwijl dat proces niet de beperkende factor was: ze misten vraag. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `03:33`
 - Start geen AI-bedrijf en adverteer niet als AI-bedrijf: gebruik AI in je bedrijf en adverteer de oplossing en uitkomst waar je klant om geeft; veel mensen zijn bang voor AI. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `04:37`
 - Twee bedrijven met even veel nieuwe klanten per jaar: A houdt klanten, B verliest ze. Beide tonen op papier 3 miljoen, maar B moet in jaar vier 600 klanten werven en krijgt hogere acquisitiekosten. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `15:25`
@@ -86,7 +106,8 @@ afleveringen: 20
 ## Protocollen
 - **Marketing-dubbeltoets**: Vraag: zou of kan een ander bedrijf dit ook doen? Zo ja, overweeg ernstig waarom je het doet. → Vraag: geeft een pond hier 10x rendement vergeleken met hoe een concurrent dat pond zou besteden? → Controleer of de actie terugkoppelt aan wat je gelooft en waarvoor je bedrijf bestaat. — [[0157 - Brewdog Founder The Untold Story Of One Britain’s Fastest Growing Compani]] `27:03`
 - **Business storytelling met de klant als held**: Onderzoek eerst het publiek: groepen, helden, schurken, waarden en motivatie. → Begin met een emotioneel, persoonlijk verhaal. → Zet de klant als held met een doel. → Positioneer jezelf als hulpfiguur (light figure) die hem helpt zijn doel te bereiken. → Gebruik feiten alleen om het gevoel te ondersteunen, niet als opening. — [[0167 - The More Successful You Are The Longer You’ll Live Will Storr]] `32:30`
+- **Persuasion in vier stappen**: Kies een doelgroep → Schrijf drie tot vijf emotionele boodschappen die bij hen passen → Laat hen daaromheen zelf een rationele conclusie trekken → Meet de respons (klikken, open rates, kijktijd) en systematiseer → Schaal pas daarna je budget op — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]] `1:57:16`
 - **Klantenproces voor het werven van personeel**: Applicatie-leadgen (sollicitatietekst) → Nurture (snel plannen, case studies, VSL van 13 minuten) → Interview als verkoop (interviewscript en role play) → Onboarding (30-60-90 plan) → Retentie en groei (loopbaanpad, vraag 'wat zou je hier voor altijd houden') — [[0599 - Why Are You Still Letting Fear Control Your Future]] `1:34:24`
 
 ## Verwant
-[[Leadership]], [[Resilience]], [[Mental health]], [[Parenting]], [[Product-market fit]], [[Happiness]], [[Authenticity]], [[Anxiety]], [[Entrepreneurship]], [[Hiring]], [[Work-life balance]], [[Burnout]], [[Trauma]], [[Communication]], [[Company culture]]
+[[Leadership]], [[Resilience]], [[Mental health]], [[Parenting]], [[Entrepreneurship]], [[Happiness]], [[Authenticity]], [[Anxiety]], [[Work-life balance]], [[Product-market fit]], [[Hiring]], [[Trauma]], [[Sleep]], [[Burnout]], [[Grief]]

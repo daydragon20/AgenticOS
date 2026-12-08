@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 15
+afleveringen: 18
 ---
 # Friendship
 
-*Komt voor in 15 aflevering(en).*
+*Komt voor in 18 aflevering(en).*
 
 ## Hoe gasten het zien
 - Echte vrienden zijn eerlijk en hinderen je groei niet; sommige vriendschappen moet je afbouwen. — [[0080 - Professor Green - How To Overcome Life’s Hardest Challenges & Find A Purp]]
@@ -17,6 +17,7 @@ afleveringen: 15
 - Vluchtige, mooie momenten rond een tafel zijn het beste dat er is, maar we jagen werk en reizen na en laten vrienden verwaarlozen. — [[0201 - Stephen Fry “Lost, alone and I wanted to take my life”]]
 - Echte vrienden zijn mensen die je kunt bellen zonder bij te praten; Chesky wil zowel oude als nieuwe vrienden met dezelfde ervaring. — [[0288 - Airbnb CEO “IT WAS SO DARK WE NEARLY DIED!”. I Was Lonely, Deeply Sad & W]]
 - Haar vriendschap met Tupac was emotioneel en intellectueel intiem, nooit romantisch. — [[0290 - Jada Pinkett Smith (EXCLUSIVE) “I just wanted to stay ALIVE until 4pm!”,]]
+- Volgens Sinek fundamenteel een daad van dienstbaarheid: een vriend is er in slechte én goede tijden en je moet leren een vriend te zijn voor je er een maakt. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]]
 
 ## Advies
 - **Omring je met vrienden die je eerlijk de waarheid zeggen en bij wie je niet de superieure partij bent.** — Ze houden je met beide benen op de grond. — [[0070 - Grace Beverley How To Build A Multi-Million Pound Empire At 24]] `57:10`
@@ -39,6 +40,14 @@ afleveringen: 15
 - **Maak elke week tijd voor de mensen van wie je houdt.** — Het is het grootste spijtpunt; extra werkuren maken je niet productiever. — [[0288 - Airbnb CEO “IT WAS SO DARK WE NEARLY DIED!”. I Was Lonely, Deeply Sad & W]] `17:20`
 - **Plan na een grote prestatie bewust je tijd en je mensen.** — Prestaties vullen niet; dagelijkse dingen en mensen wel. — [[0288 - Airbnb CEO “IT WAS SO DARK WE NEARLY DIED!”. I Was Lonely, Deeply Sad & W]] `1:24:18`
 - **Bied steun aan mensen met een vergelijkbaar verlies en blijf dichterbij komen ook als ze defensief zijn.** — Gedeeld verlies creëert diepe verbinding. — [[0290 - Jada Pinkett Smith (EXCLUSIVE) “I just wanted to stay ALIVE until 4pm!”,]] `01:10:07`
+- **Gebruik tegenslag om te zien wie je echte vrienden zijn.** — Vriendschap in moeilijke tijden is het echte werk. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `01:04:01`
+- **Beëindig of verminder relaties die je leegzuigen, en zeg het zonder verwijt.** — Mensen blijven uit verplichting, terwijl de kosten voor je welzijn groter zijn dan het gemak. — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `36:26`
+- **Plan tijd met vrienden zoals zakelijke afspraken en zeg niet af voor werk.** — Vrienden krijgen nu het restje omdat ze het begrijpen. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `11:26`
+- **Bel een vriend in rouw elke dag op een vaste tijd zonder verplichting om op te nemen.** — Laat zien dat hij niet alleen is. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `12:28`
+- **Help een ander met het probleem waar jij mee worstelt.** — Je lost je eigen probleem op door het voor een ander op te lossen. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `21:21`
+- **Zeg tegen mannelijke vrienden dat je van ze houdt.** — Verdiept de band en maakt verbinding mogelijk. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `28:13`
+- **Gebruik preciezere woorden voor relaties: kennis, werkvriend, dealvriend.** — Verwachtingen en investeringen worden helderder. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `29:47`
+- **Ontmoet mensen naast elkaar in plaats van tegenover elkaar.** — Minder tegengesteld en stilte is niet ongemakkelijk. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `57:28`
 
 ## Inzichten
 - Ze heeft weinig echte vrienden, maar een online community voelt voor haar als familie die haar beter begrijpt dan sommige mensen in haar omgeving; kwaliteit boven kwantiteit. — [[0058 - How She Built Her Confidence, and Then an Empire with Krissy Cela]] `01:34:11`
@@ -82,10 +91,24 @@ afleveringen: 15
 - Haar vriendschap met Tupac was emotioneel en intellectueel intiem maar niet fysiek; ze probeerden twee keer te zoenen en het werkte niet. Fysieke intimiteit kan een vriendschap in de weg staan. — [[0290 - Jada Pinkett Smith (EXCLUSIVE) “I just wanted to stay ALIVE until 4pm!”,]] `32:14`
 - Toen Tupac in de gevangenis zat (Rikers, daarna Dannemora) stuurde hij haar een huwelijksaanzoek; het bezoek in Rikers was zwaar. — [[0290 - Jada Pinkett Smith (EXCLUSIVE) “I just wanted to stay ALIVE until 4pm!”,]] `55:47`
 - Haar eigen verliezen stellen haar in staat anderen te vergezellen, zoals Lauren London, weduwe van Nipsey Hussle; pijn schept verbinding. — [[0290 - Jada Pinkett Smith (EXCLUSIVE) “I just wanted to stay ALIVE until 4pm!”,]] `01:10:07`
+- Tegenslag is een filter dat laat zien wie echte vrienden zijn; vriendschap is een groot deel van een goed leven en mensen delen zich het meest met wie ze het minste filter voor hebben. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `01:04:01`
+- Vriendschap is het sterkste 'biohack': mensen met hechte vriendschappen zijn gezonder, leven langer, gaan beter met stress om en raken minder snel verslaafd. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `06:43`
+- Er is een industrie voor leiders, relaties en ouders maar geen voor vriendschap; we nemen vrienden voor lief terwijl het een vaardigheid is. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `09:21`
+- Wie een goede vriend heeft voelt zich niet eenzaam; momenten van eenzaamheid worden opgelost door te bellen en te zeggen dat je iemand nodig hebt. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `10:54`
+- We schuiven vriendschapsafspraken sneller af dan werkafspraken omdat vrienden het begrijpen; dat is een prioriteitenfout. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `11:26`
+- Een goede vriend is niet alleen aanwezig in slechte tijden; een 'Mr Schadenfreude' die alleen verschijnt als het misgaat creëert codependentie, net zo verdacht als de schoonweervriend. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `13:31`
+- Een toets van vriendschap: hoeveel mensen bel je als er iets geweldigs gebeurt zonder dat het opschepperig voelt? Dat zijn er veel minder dan voor een crisis (ongeveer 4 versus 12). — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `14:34`
+- Blue Zones: mensen eten samen; sommige longevity-biohackers zijn eenzaam en ongelukkig en leven vermoedelijk niet lang. ⚠️ — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `15:35`
+- Jonge mannen vragen vaak hoe ze vrienden maken; het antwoord is dat de vaardigheid is verloren, niet dat het simpel is. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `18:13`
+- Door een ander te helpen met het probleem waar je zelf mee worstelt los je dat van jou ook op; Sinek ruilde coaching met een vriendin en zij herstelde snel door hem te helpen. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `19:47`
+- Zeg 'ik hou van je' tegen mannelijke vrienden: ook koele vrienden gingen het binnen korte tijd terugzeggen en de relatie veranderde. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `27:09`
+- Je kunt geen vriend maken tot je leert te dienen; vriendschap is een daad van service en je moet leren een vriend te zijn voor je er een maakt. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `29:15`
+- We gebruiken het woord vriend te breed; kennis, werkvriend of deal-vriend geven verschillende diepte aan. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `29:47`
+- Verbinden is makkelijker naast elkaar dan tegenover elkaar (museum, wandelen, buffet); stilte is dan niet ongemakkelijk. Ideale persoonlijke afstand ± 18 inch. ⚠️ — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `57:28`
 
 ## Protocollen
 - **Twee keer vragen (twee-oké-regel)**: Kies drie mensen die je regelmatig spreekt. → Begin het gesprek met 'Ben je oké?'. → Voer het gesprek en keer er daarna naar terug. → Vraag opnieuw: 'Vertel, ben je écht oké?'. → Neem de uitkomst serieus en blijf in contact. — [[0123 - Roman Kemp Why Communication Is More Important Than Ever]] `47:04`
 - **Eenzaamheid doorbreken**: Begin met therapie om vaardigheden en lichaamstaal te trainen (Brunson: 3 tot 6 maanden) → Zoek één persoon om rapport mee op te bouwen, heel langzaam → Bouw van daaruit een community — [[0187 - World’s No.1 Matchmaker How To FIND And KEEP Real Love! Paul Brunson]] `1:05:41`
 
 ## Verwant
-[[Authenticity]], [[Purpose]], [[Therapy]], [[Leadership]], [[Social media]], [[Work-life balance]], [[Depression]], [[Trauma]], [[Resilience]], [[Sleep]], [[Grief]], [[Anxiety]], [[Happiness]], [[Gratitude]], [[Relationships]]
+[[Purpose]], [[Authenticity]], [[Leadership]], [[Resilience]], [[Trauma]], [[Anxiety]], [[Grief]], [[Gratitude]], [[Entrepreneurship]], [[Depression]], [[Therapy]], [[Communication]], [[Sleep]], [[Parenting]], [[Happiness]]

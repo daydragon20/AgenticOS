@@ -45,4 +45,4 @@ afleveringen: 9
 - Hij heeft zijn eigen vader nooit een gezond stel zien zijn en kon dat dus niet nadoen; een voorbeeld ontbrak, niet per se een slecht voorbeeld. — [[0314 - Thierry Henry (EXCLUSIVE) I Cried Every Single Day, Dealing With Depressi]] `1:37:52`
 
 ## Verwant
-[[Trauma]], [[Mindfulness]], [[Authenticity]], [[Self-awareness]], [[Therapy]], [[Relationships]], [[Work-life balance]], [[Vulnerability]], [[Grief]], [[Hedonic adaptation]], [[Anxiety]], [[Parenting]], [[Addiction]], [[Relationship]], [[Pornography]]
+[[Trauma]], [[Mindfulness]], [[Self-awareness]], [[Authenticity]], [[Therapy]], [[Relationships]], [[Work-life balance]], [[Hedonic adaptation]], [[Parenting]], [[Anxiety]], [[Grief]], [[Vulnerability]], [[Addiction]], [[Feedback]], [[Communication]]

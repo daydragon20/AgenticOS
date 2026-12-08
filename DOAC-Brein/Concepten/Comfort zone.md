@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 19
+afleveringen: 21
 ---
 # Comfort zone
 
-*Komt voor in 19 aflevering(en).*
+*Komt voor in 21 aflevering(en).*
 
 ## Hoe gasten het zien
 - We leven vooral in het vermijden van ongemak; dat verklaart uitstel, geen lastige gesprekken en afkeer van verandering. — [[0062 - World Leading Psychologist How to Succeed in Life & Work - Jamil Qureshi]]
@@ -25,6 +25,8 @@ afleveringen: 19
 - De gemakkelijke omgeving die we gebouwd hebben haalt fysieke en mentale inspanning uit ons leven; wie er nooit uit stapt wordt zwakker en ontevredener. — [[0295 - The Exercise Expert This Popular Lifestyle Is Killing 1 Person Every 33 S]]
 - Klein beginnen en de bubbel verbreden, zoals klimmer Alex Honnold. — [[0299 - No.1 Neuroscientist NEW Research Explains Why Life, Work & Your Sex Life]]
 - Twintig jaar dezelfde cyclus (schrijven, promoten, touren) is succesvol maar mist uitdaging; hij wil iets anders doen. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]]
+- Mensen houden van consistentie en haten verandering, zelfs als die goed is; het vertrouwde lijdt men liever dan het onbekende. — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]]
+- Een samenleving die ongemak wegoptimaliseert maakt mensen zwakker; bewust ongemak zoekt dat weer op. — [[0362 - Wim Hof They’re Lying To You About Disease & Inflammation!]]
 
 ## Advies
 - **Vraag je bij uitstel af welk ongemak je vermijdt.** — Uitstel komt door ongemak vermijden; benoemen maakt het zichtbaar. — [[0062 - World Leading Psychologist How to Succeed in Life & Work - Jamil Qureshi]] `44:49`
@@ -48,6 +50,8 @@ afleveringen: 19
 - **Zoek regelmatig vrijwillig ongemak en nieuwe ervaringen buiten je comfortzone, groot en klein.** — Het geeft perspectief, dankbaarheid en leert je wat je kunt. — [[0295 - The Exercise Expert This Popular Lifestyle Is Killing 1 Person Every 33 S]] `56:01`
 - **Wees een 'two-percenter': neem de trap en andere kleine ongemakken.** — Kleine inspanningen stapelen op tot grote opbrengst; 30 minuten sporten compenseert geen 23,5 uur gemak. — [[0295 - The Exercise Expert This Popular Lifestyle Is Killing 1 Person Every 33 S]] `1:20:19`
 - **Probeer kleine stappen om je comfortzone te vergroten.** — Wat gek leek, komt dan binnen bereik. — [[0299 - No.1 Neuroscientist NEW Research Explains Why Life, Work & Your Sex Life]] `1:20:34`
+- **Als je moet blijven in een baan of studie, geef jezelf een einddatum en herinvesteer je uren.** — We houden van vertrouwde pijn; zo neem je gecalculeerde risico's in plaats van wachten tot de wereld je duwt. — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `41:39`
+- **Neem gecalculeerde risico's en maak zelf de keuze voordat het leven je dwingt.** — De wereld dwingt je anders te veranderen of te helen; de dingen die je verliest openen vaak ruimte voor iets nieuws. — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `42:43`
 
 ## Inzichten
 - Mensen houden niet van verandering omdat ze niet weten wat het oplevert en omdat het hun gewoontepatronen doorbreekt. Beloof je ze een miljoen voor het verhuizen van hun bureau, dan gaan ze direct; het gaat dus om het onbekende resultaat. — [[0062 - World Leading Psychologist How to Succeed in Life & Work - Jamil Qureshi]] `28:25`
@@ -86,6 +90,9 @@ afleveringen: 19
 - Mensen worden gelukkig van het bereiken van iets dat niet altijd makkelijk was. Wie eenzaam is kan blijven zitten of lid worden van een team; ongemakkelijk, maar het verrijkt je leven. — [[0295 - The Exercise Expert This Popular Lifestyle Is Killing 1 Person Every 33 S]] `1:37:55`
 - Een comfortzone groeit als je kleine stappen zet (Alex Honnold): wat gek leek komt binnen bereik. — [[0299 - No.1 Neuroscientist NEW Research Explains Why Life, Work & Your Sex Life]] `1:20:02`
 - Twintig jaar lang dezelfde cyclus (schrijven, promoten in 40 landen, een jaar touren) maakt dat hij uitdaging zoekt: acteren, televisie, 'Mike zijn' in plaats van de pakman. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]] `53:25`
+- Een moderne comfortcultuur (warme auto, warme douche) haalt ongemak uit het leven; wie niet zelf het ongemak opzoekt, wordt er later door verrast en is niet voorbereid. — [[0362 - Wim Hof They’re Lying To You About Disease & Inflammation!]] `09:32`
+- De eerste twintig seconden in koud water zijn een paniekpiek: een muur die je zelf maakt. Als je erdoorheen gaat is de rest minder erg; dat leert je dat veel zelfbeperkende overtuigingen constructies zijn. — [[0362 - Wim Hof They’re Lying To You About Disease & Inflammation!]] `1:24:12`
+- Mensen die extreme dingen doen (ultramarathon, koude duik) reageren volgens Hof op te veel comfort; het doel is niet extreem zijn maar emotioneel altijd 'bovenop' blijven en dat doorgeven aan kinderen. — [[0362 - Wim Hof They’re Lying To You About Disease & Inflammation!]] `1:28:26`
 
 ## Protocollen
 - **Zenuwen trainen door risicoloze oefening**: Boek na je tournee of project de kleinste, moeilijkste, onaangekondigde gelegenheden. → Loop zonder aankondiging op. → Richt je op de sceptische middengroep, niet op de fans. → Herhaal om de spier om te overtuigen scherp te houden. — [[0079 - Russell Kane How To Build Confidence & Stay Young]] `1:00:10`
@@ -93,4 +100,4 @@ afleveringen: 19
 - **Two-percenter dag**: Neem de trap in plaats van de roltrap → Neem telefoongesprekken wandelend, eventueel met een rugzak van 10-20 lb → Parkeer ver weg → Draag je boodschappen → Zit regelmatig op de grond — [[0295 - The Exercise Expert This Popular Lifestyle Is Killing 1 Person Every 33 S]] `1:20:50`
 
 ## Verwant
-[[Resilience]], [[Authenticity]], [[Mental health]], [[Leadership]], [[Work-life balance]], [[Imposter syndrome]], [[Addiction]], [[Purpose]], [[Failure]], [[Anxiety]], [[Relationships]], [[Social media]], [[Trauma]], [[Grief]], [[Creativity]]
+[[Resilience]], [[Purpose]], [[Authenticity]], [[Trauma]], [[Mental health]], [[Grief]], [[Leadership]], [[Anxiety]], [[Work-life balance]], [[Relationships]], [[Imposter syndrome]], [[Addiction]], [[Creativity]], [[Failure]], [[Social media]]

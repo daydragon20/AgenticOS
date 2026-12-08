@@ -1,15 +1,16 @@
 ---
 type: concept
-afleveringen: 3
+afleveringen: 4
 ---
 # Sleep debt
 
-*Komt voor in 3 aflevering(en).*
+*Komt voor in 4 aflevering(en).*
 
 ## Hoe gasten het zien
 - Slaapschuld wordt verkeerd begrepen als oog-om-oog; het brein herstelt vaak door het gemiste slaapstadium te versterken. — [[0065 - The Secret To A Good Nights Sleep with Stephanie Romiszewski]]
 - Slaapschuld is niet volledig in te halen en stapelt zich op als samengestelde rente. — [[0228 - Matthew Walker The World’s No.1 Sleep Expert (The 6 Sleep Hacks You NEED!]]
 - Verschil tussen wat je nodig hebt en wat je kreeg aan slaap; per persoon verschillend. — [[0313 - The Fitness Scientist Even A Little Alcohol Is Hurting Your Health!, Late]]
+- Je kunt verloren uren niet terughalen, maar wel uit een periode van structureel te weinig slaap herstellen. — [[0328 - The Muscle Growth Doctor The Anti-Ageing Cure No One Is Talking About!, E]]
 
 ## Advies
 - **Compenseer verloren slaap niet.** — Overcompenseren verdunt je slaapdruk en houdt het probleem in stand. — [[0065 - The Secret To A Good Nights Sleep with Stephanie Romiszewski]] `58:54`
@@ -25,6 +26,7 @@ afleveringen: 3
 - Onderschatting is sluipend: je past je aan een lager functioneringsniveau aan en voelt het niet, terwijl je omgeving het merkt aan gezicht, oogcontact en tolerantie. — [[0313 - The Fitness Scientist Even A Little Alcohol Is Hurting Your Health!, Late]] `1:11:29`
 - Meer slaapschuld betekent meer ongelukken en meer risico nemen; minder dan 7 uur slaap gedurende minstens 14 dagen geeft 1,7 keer meer kans op spier- en botblessures (2021-studie). ⚠️ — [[0313 - The Fitness Scientist Even A Little Alcohol Is Hurting Your Health!, Late]] `1:13:34`
 - Wie 4-5 uur per nacht slaapt had 5,4 keer het aanrijdingsrisico van wie 7 uur of meer slaapt (studie 2016, Foundation for Traffic Safety). ⚠️ — [[0313 - The Fitness Scientist Even A Little Alcohol Is Hurting Your Health!, Late]] `1:13:34`
+- Slaapschuld bestaat: je kunt de uren niet 'terugtijdreizen' maar je kunt wel uit een periode van chronisch te weinig slaap herstellen. Korte, wisselende slaap met weekendinhaal is volgens Galpin een slechte strategie waar geen slaapwetenschapper het mee eens is. — [[0328 - The Muscle Growth Doctor The Anti-Ageing Cure No One Is Talking About!, E]] `48:31`
 
 ## Verwant
-[[Caffeine]], [[Longevity]], [[Sleep]], [[Circadian rhythm]], [[REM sleep]], [[Insomnia]], [[Sleep hygiene]], [[Mental health]], [[Anxiety]], [[Melatonin]], [[Alcohol]], [[Chronotype]], [[Insulin resistance]], [[Blue light]], [[Mindset]]
+[[Circadian rhythm]], [[Sleep]], [[Caffeine]], [[Longevity]], [[Melatonin]], [[Mental health]], [[Sleep hygiene]], [[Anxiety]], [[Insomnia]], [[REM sleep]], [[Alcohol]], [[Insulin resistance]], [[Chronotype]], [[Blue light]], [[Heart rate variability]]

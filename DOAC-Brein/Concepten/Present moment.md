@@ -38,4 +38,4 @@ afleveringen: 5
 - **Passie volgen binnen verplichtingen**: Neem de verplichting (werk, rit, taak) als gegeven. → Vraag je af: wat is nu mijn hoogste opwinding of passie? → Volg dat intuitief en impulsief, ook in kleine dingen (iets luisteren, iemand bellen, iets dromen). → Herhaal elk moment; zo ontstaat momentum en nieuwe kansen. — [[0131 - Jonny Wilkinson Winning The World Cup Led To My Darkest Days]] `45:23`
 
 ## Verwant
-[[Relationships]], [[Ego]], [[Identity]], [[Mindfulness]], [[Hedonic adaptation]], [[Social media]], [[Childhood trauma]], [[Regret]], [[Burnout]], [[Gratitude]], [[Purpose]], [[Passion]], [[Leadership]], [[Flow state]], [[Mental health]]
+[[Relationships]], [[Mindfulness]], [[Ego]], [[Hedonic adaptation]], [[Childhood trauma]], [[Burnout]], [[Identity]], [[Regret]], [[Social media]], [[Gratitude]], [[Emotional regulation]], [[Mental health]], [[Purpose]], [[Intrinsic motivation]], [[Social comparison]]

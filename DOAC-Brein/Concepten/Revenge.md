@@ -17,4 +17,4 @@ afleveringen: 1
 - Je kunt succes of wraak hebben, niet beide. Succes had betekend dat hij zijn moeder daar weggehaald had; wraak maakt de wereld blind. — [[0138 - Terry Crews How My Porn Addiction Nearly Ended My Marriage]] `52:43`
 
 ## Verwant
-[[Pornography addiction]], [[Competition]], [[Accountability]], [[Therapy]], [[Vulnerability]], [[People pleasing]], [[Boundaries]], [[Shame]], [[Intimacy]], [[Twelve-step program]], [[Anger management]], [[Workaholism]], [[Disclosure]], [[Trauma]], [[Addiction]]
+[[Sexual assault]], [[People pleasing]], [[Disclosure]], [[Competition]], [[Twelve-step program]], [[Anger management]], [[Boundaries]], [[Self-awareness]], [[Inner child]], [[Trauma]], [[Pornography addiction]], [[Shame]], [[Intimacy]], [[Vulnerability]], [[Workaholism]]

@@ -21,4 +21,4 @@ afleveringen: 1
 - **Drie-tests voor een maatschappelijke boodschap**: Vraag of de kwestie raakt aan jullie waarden en missie. → Bepaal welk nieuw en uniek inzicht jullie toevoegen dat nog niet besproken wordt. → Controleer of het duidelijk uit jullie merk en bijdrage komt; zo niet, ga naar een andere arena. → Overweeg niet-reclame vormen zoals donaties. — [[0150 - The Marketing Genius Behind Nike Greg Hoffman]] `22:47`
 
 ## Verwant
-[[Constraints]], [[Racism]], [[Brand identity]], [[Emotion]], [[Hiring]], [[Creativity]], [[Branding]], [[Empathy]], [[Prototyping]], [[Authenticity]], [[Team culture]], [[Design]], [[Adoption]], [[Risk taking]], [[Creative collaboration]]
+[[Racism]], [[Authenticity]], [[Brand identity]], [[Storytelling]], [[Design]], [[Creativity]], [[Creative collaboration]], [[Risk taking]], [[Adoption]], [[Team culture]], [[Constraints]], [[Failure]], [[Branding]], [[Emotion]], [[Curiosity]]

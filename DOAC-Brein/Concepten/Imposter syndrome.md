@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 50
+afleveringen: 53
 ---
 # Imposter syndrome
 
-*Komt voor in 50 aflevering(en).*
+*Komt voor in 53 aflevering(en).*
 
 ## Hoe gasten het zien
 - Interne stem dat je niet goed genoeg bent; blijft bestaan en kan worden gecompenseerd met concrete structuren zoals een wekelijkse nieuwsbrief. — [[0055 - Overcoming Depression, Burnout, Anxiety and Insomnia with Dan Murray-Sert]]
@@ -55,6 +55,9 @@ afleveringen: 50
 - Trinny haat het label; ze ziet het als een kloof tussen wat je projecteert en wat je voelt, of als nog niet genoeg weten. — [[0280 - Trinny Woodall How She Went From Drug Addict To Building A $300m Business]]
 - De constante twijfel dat anderen hem zullen ontmaskeren en dat hij zijn kansen niet verdient; Steven noemt de term zelf niet geschikt. — [[0281 - Ashley Walters (Top Boy) Me & Kano Didn't Have The Greatest Time!. The Un]]
 - Een magiër die geen magie kan doen voelt zich een bedrieger. — [[0307 - “Dynamo Is Dead!” - The Heartbreaking True Story Of Why Dynamo The Magici]]
+- Een gezond teken dat je jezelf uitdaagt; je zou het ongeveer elke 18 maanden moeten voelen. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]]
+- Volgens Jocko echt, maar niet slecht: het wijst op nederigheid en openheid om te leren. — [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]]
+- De gast verwerpt het label en laat het gevoel geen ruimte innemen: je hebt het verdiend. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]]
 - Het gevoel een fraude te zijn bij iets nieuws; vergelijk met een lifeguard die niet aarzelt omdat iemand verdrinkt. — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]]
 
 ## Advies
@@ -75,6 +78,8 @@ afleveringen: 50
 - **Sta jezelf toe iets moeilijk te vinden, ook als anderen het makkelijk vinden.** — Het neemt schaamte weg en laat je prestaties echt binnenkomen. — [[0222 - Behaviour Change Scientist How I Lost 120lbs With Kindness Shahroo Izadi]] `24:22`
 - **Laat je werk zien en wees eerlijk over de inspanning achter je resultaat.** — Het is eerlijker en helpt anderen realistisch naar succes te kijken. — [[0245 - Shopify President How To Become A Millionaire For The Price Of A Starbuck]] `1:43:40`
 - **Leer wat je niet weet als je je onzeker voelt op werk.** — Kennis geeft het gevoel meer bij te dragen en vermindert het gevoel een bedrieger te zijn. — [[0280 - Trinny Woodall How She Went From Drug Addict To Building A $300m Business]] `10:53`
+- **Zie imposter syndrome als teken van groei en blijf jezelf uitdagen.** — Comfort betekent stagnatie. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `15:32`
+- **Zeg het hardop als je nieuw bent in een rol, en vraag om hulp.** — Dat haalt de druk van imposter syndrome en toont nederigheid. — [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]] `25:59`
 
 ## Inzichten
 - Een angst om op internet te komen komt vaak van een angst voor het oordeel van oude schoolvrienden; Dan schat dat 90% van zijn angst voor wat mensen denken daarop gebaseerd is. Je identiteit verandert en je moet wie je weg wilt laten uit je leven afwegen. — [[0055 - Overcoming Depression, Burnout, Anxiety and Insomnia with Dan Murray-Sert]] `35:43`
@@ -157,7 +162,10 @@ afleveringen: 50
 - Zijn vroege pijn voedt zijn drive: de neiging nooit goed genoeg te zijn leidt tot extra uren en perfectionisme; Steven herkent dat 'imposter'-gevoel vaak beter werk oplevert. — [[0281 - Ashley Walters (Top Boy) Me & Kano Didn't Have The Greatest Time!. The Un]] `38:05`
 - Dynamo is het deel dat denkt alles te kunnen, Steven het gebrekkige mens dat weet van niet; de vervaging tussen beide gaf verwarring, en als alles wegvalt blijft een lege huls over. — [[0307 - “Dynamo Is Dead!” - The Heartbreaking True Story Of Why Dynamo The Magici]] `59:36`
 - Zijn hoofd zat zo vol lawaai dat er geen ruimte was voor creativiteit: een soort 'magisch schrijversblok'. Zijn gastheer vergelijkt het met schrijven bij luide muziek met tekst. — [[0307 - “Dynamo Is Dead!” - The Heartbreaking True Story Of Why Dynamo The Magici]] `1:01:40`
+- Imposter syndrome heeft een slechte naam: het hoort bij groei en je zou het elke 18 maanden moeten voelen. Als je het een jaar niet voelde, duw jezelf verder. Zelfs Lou Reed voelde het. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `15:01`
+- Imposter syndrome is echt, maar volgens Jocko niet slecht: het toont nederigheid en een open geest. Iemand die zegt 'ik weet nog niet alles' is veiliger dan iemand die te overmoedig begint. — [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]] `24:56`
+- De gast verwerpt imposter syndrome: ze heeft haar plaats verdiend en laat het gevoel niet in haar hoofd wonen; naiviteit hielp omdat ze het verhaal dat ze er niet thuishoorde niet had. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]] `1:17:55`
 - Imposter syndrome verdwijnt als de behoefte voor je ogen staat: een lifeguard springt en verontschuldigt zich niet voor zijn slag; een nieuwsbrief aan wie erom vroeg is hetzelfde. — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]] `31:08`
 
 ## Verwant
-[[Resilience]], [[Work-life balance]], [[Anxiety]], [[Mental health]], [[Authenticity]], [[Happiness]], [[Entrepreneurship]], [[Leadership]], [[Therapy]], [[Social media]], [[Grief]], [[Failure]], [[Parenting]], [[Purpose]], [[Creativity]]
+[[Resilience]], [[Work-life balance]], [[Anxiety]], [[Mental health]], [[Authenticity]], [[Happiness]], [[Leadership]], [[Entrepreneurship]], [[Grief]], [[Therapy]], [[Parenting]], [[Purpose]], [[Failure]], [[Gratitude]], [[Social media]]

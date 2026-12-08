@@ -20,4 +20,4 @@ afleveringen: 1
 - Zeg niet ik heb geen motivatie, focus of geheugen: dat zijn processen die je doet. Door zelfspraak te veranderen van zelfstandig naamwoord naar werkwoord geef je jezelf een proces om te volgen. — [[0259 - The Brain Coach To The World's Top Leaders & Billionaires! 10 Steps To Ne]] `1:14:37`
 
 ## Verwant
-[[Speed reading]], [[Mindset]], [[Purpose]], [[Reticular activating system]], [[Reading]], [[Mindfulness]], [[Longevity]], [[Air pollution]], [[Deliberate practice]], [[Sleep]], [[Omega-3]], [[Creativity]], [[Zeigarnik effect]], [[Dominant question]], [[Flow state]]
+[[Gut-brain axis]], [[Neuroplasticity]], [[Circadian rhythm]], [[Memory]], [[Explanation effect]], [[Mindfulness]], [[Purpose]], [[Reticular activating system]], [[Exercise]], [[Procrastination]], [[Six thinking hats]], [[Motivation]], [[Sleep]], [[Alzheimer's disease]], [[Sugar]]

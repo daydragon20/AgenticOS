@@ -22,4 +22,4 @@ afleveringen: 2
 - De meeste mensen beginnen een bedrijf met mensen die ze op de middelbare school als vriend zouden hebben gehad. Dat is volgens hem slecht: zoek mede-oprichters in een andere faculteit zodat vaardigheden complementair zijn. — [[0245 - Shopify President How To Become A Millionaire For The Price Of A Starbuck]] `30:05`
 
 ## Verwant
-[[Empathy]], [[Resilience]], [[Impulse control]], [[Autonomy]], [[Expectation]], [[Market selection]], [[Deliberate practice]], [[Offer]], [[Hedonic adaptation]], [[Sales]], [[Negative motivation]], [[Flow]], [[Capital]], [[Niche]], [[Input-output thinking]]
+[[Resilience]], [[Empathy]], [[Expectation]], [[Negative motivation]], [[Sales]], [[Hedonic adaptation]], [[Scarcity and urgency]], [[Impulse control]], [[Autonomy]], [[Leverage]], [[Value equation]], [[Deliberate practice]], [[Market selection]], [[Flow]], [[Niche]]

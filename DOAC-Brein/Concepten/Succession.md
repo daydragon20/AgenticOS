@@ -22,4 +22,4 @@ afleveringen: 2
 - Na Moyes faalden ook Van Gaal, Mourinho en Solskjaer bij Manchester United, wat tijd in zijn voordeel liet werken; Moyes ziet Manchester City als het grootste probleem. — [[0213 - David Moyes Reveals The Truth About Managing The Worlds Greatest Teams]] `1:12:25`
 
 ## Verwant
-[[Leadership]], [[Decision making]], [[Career]], [[Work-life balance]], [[Resilience]], [[Persistence]], [[Self-love]], [[Insomnia]], [[Brand]], [[Product design]], [[Purpose]], [[Sacrifice]], [[Therapy]], [[Relationship]], [[Self-funding]]
+[[Career]], [[Leadership]], [[Resilience]], [[Work-life balance]], [[Decision making]], [[Exit strategy]], [[Purpose]], [[Feedback]], [[Grief]], [[Validation]], [[Self-care]], [[Boundaries]], [[Courage]], [[Disruption]], [[Self-awareness]]

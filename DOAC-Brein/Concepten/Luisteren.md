@@ -18,4 +18,4 @@ afleveringen: 1
 - Het zoeken naar de perfecte partner is een contradictie; de vraag verschuift van perfect naar waard het: je erkent dat er moeilijke momenten komen, en je hoeft het niet eens te zijn maar moet luisteren. — [[0090 - Reggie Yates Reveals The Secret To Staying Driven & Reaching Your Potenti]] `1:17:14`
 
 ## Verwant
-[[Vaderschap]], [[Therapie]], [[Manifesteren]], [[Ego]], [[Klasse]], [[Hechting]], [[Vergeving]], [[Mentale gezondheid]], [[Mentorschap]], [[Zelfliefde]], [[Teambuilding]], [[Intentie versus impact]], [[Geld]], [[Impostersyndroom]], [[Zelfkennis]]
+[[Zelfkennis]], [[Relatie]], [[Geld]], [[Klasse]], [[Ego]], [[Roem]], [[Identiteit]], [[Trigger]], [[Leiderschap]], [[Zelfliefde]], [[Shadow work]], [[Therapie]], [[Familie en cultuur]], [[Carrière]], [[Manifesteren]]

@@ -19,4 +19,4 @@ afleveringen: 1
 - Publiek profiel heeft voordelen (werving, directe communicatie bij aanvallen) en nadelen (veiligheid voor kinderen, privacy). Armstrong wijst 95% van media af en zoekt een redelijke tussenweg zonder beroemd te willen worden. — [[0161 - Coinbase Founder The Crazy Journey Of Building A $100 Billion Company Bri]] `1:23:06`
 
 ## Verwant
-[[Scaling]], [[Disagreeableness]], [[Risk tolerance]], [[Vulnerability]], [[Cryptocurrency]], [[Layoff]], [[Inflation]], [[Hiring]], [[Leadership]], [[Fear-based motivation]], [[Resource allocation]], [[Intrinsic motivation]], [[Failure tolerance]], [[Network]], [[Innovation]]
+[[Fame]], [[Delegation]], [[Relationships]], [[Innovation]], [[Executive coaching]], [[Intrinsic motivation]], [[Founder-led company]], [[Validation]], [[Communication]], [[Motivation]], [[Fundraising]], [[Parenting]], [[Authenticity]], [[Scaling]], [[Disagreeableness]]

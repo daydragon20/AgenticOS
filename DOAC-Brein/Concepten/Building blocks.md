@@ -18,4 +18,4 @@ afleveringen: 1
 - **Zelfvertrouwen opbouwen met bouwstenen**: Begin met een haalbare uitdaging die je zelf kunt dragen → Laat het slagen een fundament zijn en leg de volgende uitdaging iets hoger → Houd de sprong tussen opeenvolgende uitdagingen realistisch, niet te groot → Bouw de vaardigheid die bij het doel hoort → Verhoog geleidelijk tot je einddoel (Fogle: eiland, Sahara-marathon, oceaan, Everest) — [[0081 - Ben Fogle - Overcoming My Lifelong Battle With Self-doubt]] `59:01`
 
 ## Verwant
-[[Education system]], [[Advice]], [[Purpose]], [[Online anonymity]], [[Confidence]], [[Narrative control]], [[Intrinsic motivation]], [[Risk management]], [[Social comparison]], [[Fame]], [[Nature therapy]], [[Growth]], [[Endurance]], [[Extrinsic motivation]], [[Reality TV]]
+[[Mental health]], [[Jealousy]], [[Purpose]], [[Education system]], [[Communication]], [[Hedonic adaptation]], [[Preventive therapy]], [[Authenticity]], [[Self-fulfilling prophecy]], [[Independence]], [[Altruism]], [[Confidence]], [[Skill]], [[Narrative control]], [[Reality TV]]

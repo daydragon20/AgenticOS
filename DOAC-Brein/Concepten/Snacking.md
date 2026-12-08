@@ -20,4 +20,4 @@ afleveringen: 2
 - Snacken is een categorie die de voedingsindustrie in de jaren 70 bedacht: snacks moeten 'value, variety, velocity' hebben (de scarcity loop). Sindsdien stijgt obesitas, doordat we over de dag meer eten terwijl activiteit daalt. — [[0295 - The Exercise Expert This Popular Lifestyle Is Killing 1 Person Every 33 S]] `41:34`
 
 ## Verwant
-[[Ultra-processed food]], [[Protein]], [[Mouthwash]], [[Alcohol]], [[Probiotic]], [[Fiber]], [[Artificial sweetener]], [[Sleep]], [[Plant diversity]], [[Coffee]], [[Circadian rhythm]], [[Hydration]], [[GLP-1 agonist]], [[Fermented food]], [[Weight loss]]
+[[Ultra-processed food]], [[Lang leven]], [[Circadian rhythm]], [[Alcohol]], [[Artificial sweetener]], [[Mouthwash]], [[Glycemic response]], [[Sleep]], [[Fermented food]], [[Fiber]], [[Coffee]], [[Health halo]], [[Protein]], [[8020 rule]], [[Weight loss]]

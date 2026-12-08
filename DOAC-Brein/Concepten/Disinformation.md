@@ -28,4 +28,4 @@ afleveringen: 2
 - De claim dat Trump een dieseldeal met Poetin sloot, noemt ze desinformatie: Rusland kan niet genoeg diesel exporteren, en de dieselprijs volgt de Iran-oorlog door raffinage-eigenschappen van de olie. ⚠️ — [[0628 - 90 Million People Why Iran Is The Most Incompetent War In Human History]] `1:22:50`
 
 ## Verwant
-[[Deterrence]], [[Sanctions]], [[Identity]], [[Grief]], [[Air defense]], [[Information warfare]], [[Forgiveness]], [[Mobilization]], [[Ceasefire]], [[Crisis management]], [[Energy ceasefire]], [[Family]], [[Security guarantees]], [[Nuclear deterrence]], [[Empire]]
+[[Sanctions]], [[Deterrence]], [[Forgiveness]], [[Information warfare]], [[Ceasefire]], [[Grief]], [[Energy ceasefire]], [[Air defense]], [[Leadership under pressure]], [[Nuclear deterrence]], [[Resilience]], [[Crisis management]], [[Family]], [[Security guarantees]], [[Mobilization]]

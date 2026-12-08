@@ -1,18 +1,20 @@
 ---
 type: concept
-afleveringen: 2
+afleveringen: 3
 ---
 # Exposure therapy
 
-*Komt voor in 2 aflevering(en).*
+*Komt voor in 3 aflevering(en).*
 
 ## Hoe gasten het zien
 - Geleidelijke blootstelling aan wat ongemak geeft zodat de hersenen de reactie afbouwen; ook toegepast op pijn en faalangst. — [[0249 - No.1 Habit & Procrastination Expert We've Got ADHD Wrong! Break Any Habit]]
 - Geleidelijk en in kleine doses de gevreesde situatie opzoeken tot net aan de grens van wat te verdragen is. — [[0301 - Doctor Jordan Peterson The NUMBER ONE Reason For Divorce! & The One Small]]
+- Stapsgewijs blootstellen aan iets wat je beangstigt, zonder te overweldigen, zodat zelfvertrouwen groeit in plaats van krimpt. — [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]]
 
 ## Advies
 - **Als je pijn hebt zonder acute verwonding, herhaal de pijnlijke beweging drie keer.** — Pijn vereist aandacht; vermijding verergert het. — [[0249 - No.1 Habit & Procrastination Expert We've Got ADHD Wrong! Break Any Habit]] `1:16:01`
 - **Pak een angst aan met blootstelling in kleine doses.** — Je wordt vaardiger en ziet jezelf als iemand die zijn leven kan veranderen. — [[0301 - Doctor Jordan Peterson The NUMBER ONE Reason For Divorce! & The One Small]] `16:38`
+- **Bouw zelfvertrouwen door taken die je net aankunt, en vergroot ze geleidelijk.** — Zo groeit vertrouwen zonder te worden overweldigd (exposure therapy). — [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]] `20:15`
 
 ## Inzichten
 - Pijn vereist aandacht; chronische pijn blijft vaak na genezing bestaan. Overfocus op pijn maakt het erger, en vermijden van de pijnlijke beweging versterkt het. Het advies verandert van rusten naar blootstelling. ⚠️ — [[0249 - No.1 Habit & Procrastination Expert We've Got ADHD Wrong! Break Any Habit]] `1:14:28`
@@ -20,10 +22,11 @@ afleveringen: 2
 - Het voordeel van kleine uitdagende taken is tweeledig: je wordt vaardiger en je ziet jezelf als iemand die de richting van zijn leven kan veranderen. — [[0301 - Doctor Jordan Peterson The NUMBER ONE Reason For Divorce! & The One Small]] `14:00`
 - De twee grote categorieën angsten zijn pijnlijke dood en publieke vernedering; de lift is bij agorafobie een poort naar beide, de angst gaat dus niet echt over de lift. — [[0301 - Doctor Jordan Peterson The NUMBER ONE Reason For Divorce! & The One Small]] `16:38`
 - Hoe groter de draak, hoe meer we wegkijken; dat geldt ook voor het kijken naar eigen donkere kanten. Je moet er uiteindelijk naar kijken, maar stap voor stap. — [[0301 - Doctor Jordan Peterson The NUMBER ONE Reason For Divorce! & The One Small]] `18:14`
+- Zelfvertrouwen bouw je door iemand taken te geven die hij net aankan, een paar keer herhaald, en dan stapsgewijs zwaarder. Te zware taken breken vertrouwen verder af; overmoed wordt gecorrigeerd door een taak die iemand bewust te groot is. — [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]] `20:15`
 
 ## Protocollen
 - **Exposure bij fobie (voorbeeld hond)**: Foto van een puppy → Foto van een volwassen hond → Video → Kamer met een puppy op 20 voet afstand → Geleidelijk dichterbij tot de reactie afneemt — [[0249 - No.1 Habit & Procrastination Expert We've Got ADHD Wrong! Break Any Habit]] `1:16:31`
 - **Blootstelling aan een angst**: Doe een probleemanalyse en vind de kernangst (bijvoorbeeld lift) → Kijk eerst naar afbeeldingen en stel je afstand voor → Zoek de afstand waar de persoon het net aankan → Blijf kijken, vermijd niet → Ga een voet verder en wacht tot de angst afneemt — [[0301 - Doctor Jordan Peterson The NUMBER ONE Reason For Divorce! & The One Small]] `16:38`
 
 ## Verwant
-[[Trauma]], [[Schedule syncing]], [[Psychological safety]], [[Timeboxing]], [[Pre-commitment]], [[Sleep]], [[Confidence]], [[Prioritization]], [[Procrastination]], [[Distraction]], [[Reframing the trigger]], [[Traction]], [[Ten-minute rule]], [[Locus of control]], [[Values]]
+[[Trauma]], [[Emotion regulation]], [[Confidence]], [[Dopamine]], [[Pre-commitment]], [[Procrastination]], [[Loneliness]], [[Ego depletion]], [[Learned helplessness]], [[Distraction]], [[Sunk cost fallacy]], [[Sleep]], [[Values]], [[Psychological safety]], [[External triggers]]

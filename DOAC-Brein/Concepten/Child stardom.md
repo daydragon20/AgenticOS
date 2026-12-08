@@ -17,4 +17,4 @@ afleveringen: 1
 - Cole en zijn tweelingbroer redden het omdat ze elkaar hadden als referentiekader en zich nooit eenzaam voelden. — [[0229 - Cole Sprouse My Narcissistic Mum Sacrificed My Childhood For Fame!]] `1:19:50`
 
 ## Verwant
-[[Mindfulness]], [[Therapy]], [[Personal responsibility]], [[People pleasing]], [[Boundaries]], [[Creativity]], [[Mental health]], [[Manifestation]], [[Art vs commerce]], [[Social media]], [[Anxiety]], [[Authenticity]], [[Workaholism]], [[Validation seeking]], [[Trauma]]
+[[Emotional regulation]], [[People pleasing]], [[Mental health]], [[Mindfulness]], [[Communication]], [[Boundaries]], [[Narcissism]], [[Authenticity]], [[Victimhood]], [[Parenting]], [[Creativity]], [[Anxiety]], [[Trauma]], [[Connection]], [[Workaholism]]

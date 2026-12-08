@@ -16,4 +16,4 @@ afleveringen: 1
 - Ouderschapsstress is slecht voor kinderen; duurzame zorg met hulp is dus belangrijker dan één strikt model, en wie weinig opvang wil, heeft betaald verlof nodig. — [[0609 - Testosterone Expert The Truth About DAD BOD & Why Women Find Fathers More]] `46:49`
 
 ## Verwant
-[[Cortisol]], [[Monogamy]], [[Facultative adaptation]], [[Relationship satisfaction]], [[Mentalizing network]], [[Neuroplasticity]], [[Sleep hygiene]], [[Paternity uncertainty]], [[Testosterone]], [[Fatherhood]], [[Brain age]], [[Validation]], [[Fertility rate]], [[Matrescence]], [[Postpartum depression]]
+[[Cortisol]], [[Oxytocin]], [[Neuroplasticity]], [[Validation]], [[Postpartum depression]], [[Mentalizing network]], [[Gray matter]], [[Fatherhood]], [[Conflict resolution]], [[Sleep hygiene]], [[Testosterone]], [[Facultative adaptation]], [[Dad bod]], [[Parental leave]], [[Social support]]

@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 19
+afleveringen: 21
 ---
 # Curiosity
 
-*Komt voor in 19 aflevering(en).*
+*Komt voor in 21 aflevering(en).*
 
 ## Hoe gasten het zien
 - Vragen stellen en leren van iedereen, ook van jongeren, houdt je groeiende. — [[0076 - Rio Ferdinand Reveals The Training Ground & Dressing Room Secrets That Ma]]
@@ -19,6 +19,8 @@ afleveringen: 19
 - Elke dag iets leren dat je gisteren niet wist maakt een dag niet verloren. — [[0205 - Neil deGrasse Tyson DO THIS Every Morning To Find Happiness & Meaning In]]
 - Een experimenteerhouding (waarom, wat als) is trainbaar door vragen te stellen en een basis van kennis op te bouwen. — [[0260 - The Psychology Master The Colour That Makes You Attractive, How Your Name]]
 - Nieuwsgierigheid naar mensen en cultuur als overlevingsstrategie, later de basis van haar marketingwerk. — [[0271 - CMO Of Netflix, Uber & Apple! Work Life Balance Is BAD Advice! I Lost My]]
+- Steeds 'waarom' vragen bij symptomen en gedrag; de sleutel om trauma op te sporen. — [[0335 - The Childhood Trauma Doctor Your Childhood Trauma Changes The Shape Of Yo]]
+- Cowell stelde in de postkamer steeds vragen aan elke afdeling en leerde zo hoe de muziekindustrie werkte. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]]
 - Scholen horen nieuwsgierigheid te voeden; wie nieuwsgierig blijft wil niet uit school weg. — [[0596 - Neil deGrasse Tyson Aliens, Simulation Theory and Black Holes]]
 - Assertieve nieuwsgierigheid (wat, hoe, waarom, wanneer) als remedie tegen te veel praten. — [[0614 - Vanessa Van Edwards The Conversation Habit That Makes Smart People Unlika]]
 
@@ -39,6 +41,8 @@ afleveringen: 19
 - **Investeer in medewerkers die willen groeien en niet in wie alleen het minimum doet.** — De eerste groep pakt het op en wordt beter; de tweede heeft een extrinsieke houding. — [[0260 - The Psychology Master The Colour That Makes You Attractive, How Your Name]] `42:18`
 - **Maak iemand eerst 10 tot 15 procent deskundig om nieuwsgierigheid te wekken.** — Vanaf nul zie je niet wat interessant is. — [[0260 - The Psychology Master The Colour That Makes You Attractive, How Your Name]] `44:24`
 - **Wees nieuwsgierig naar waarom mensen kiezen wat ze kiezen.** — Zonder nieuwsgierigheid ben je slecht in marketing. — [[0271 - CMO Of Netflix, Uber & Apple! Work Life Balance Is BAD Advice! I Lost My]] `1:30:28`
+- **Wees nieuwsgierig naar het waarom achter klachten en gedrag.** — Zo vind je de wortel en niet alleen het oppervlak; zonder nieuwsgierigheid ontdek je het trauma niet. — [[0335 - The Childhood Trauma Doctor Your Childhood Trauma Changes The Shape Of Yo]] `44:48`
+- **Stel vragen en leer elke afdeling kennen als je laag in een organisatie begint.** — Zo leerde Cowell hoe de industrie werkt en werd hij opgemerkt. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `19:17`
 - **Creëer zelf betekenis in je leven.** — Dat vergroot kennis, wijsheid en geluk, en je maakt de wereld beter door je bestaan. — [[0596 - Neil deGrasse Tyson Aliens, Simulation Theory and Black Holes]] `1:35:57`
 - **Vraag bij een overpraat-situatie 'Is het mijn beurt?' en wees nieuwsgierig.** — Het doorbreekt een patroon en test of er wederzijdse nieuwsgierigheid is. — [[0614 - Vanessa Van Edwards The Conversation Habit That Makes Smart People Unlika]] `56:42`
 
@@ -79,6 +83,9 @@ afleveringen: 19
 - Als kind van immigranten leerde ze mensen razendsnel lezen en pop cultuur kennen om erbij te horen; dat werd overleven, later het fundament van haar marketingtalent. — [[0271 - CMO Of Netflix, Uber & Apple! Work Life Balance Is BAD Advice! I Lost My]] `04:39`
 - Voor een goede marketeer: wees nieuwsgierig naar mensen en waarom ze kiezen wat ze kiezen; gebruik jezelf als focusgroep van één, maar laat het daar niet bij. — [[0271 - CMO Of Netflix, Uber & Apple! Work Life Balance Is BAD Advice! I Lost My]] `1:30:28`
 - Curiositeit en observatiegave (Franklin) zijn te kweken, maar Musks maniakale intensiteit en urgentie zijn niet aan te leren, ook niet met 50 koppen koffie. — [[0303 - The Man Who Followed Elon Musk Everywhere Elon's Dad Abused Him, His Tran]] `23:32`
+- De geneeskunde kijkt naar het oppervlak (u drinkt te veel, u bent depressief) in plaats van naar het waarom. Nieuwsgierigheid, bijvoorbeeld door te zien wanneer de klachten begonnen, leidt vaak naar een gebeurtenis die eerder onopgemerkt bleef. Sommige depressie is puur biologisch (een familie die elke 9-12 maanden depressief wordt), maar dat is de minderheid. — [[0335 - The Childhood Trauma Doctor Your Childhood Trauma Changes The Shape Of Yo]] `44:48`
+- In de postkamer stelde hij aan elke afdeling vragen en leerde zo hoe muziekuitgeverij werkte; hij zag ook de grote cheques binnenkomen. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `19:17`
+- Hij was charmant irritant: beleefd, op tijd en altijd vragend of hij nog iets kon doen, waardoor hij het gezelschapsdier van het bedrijf werd. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `20:19`
 - Mensen slapen op hun rug en zien dan 's nachts de hemel; Tyson speculeert dat nieuwsgierigheid naar de nachthemel en goden in de lucht daaruit voortkomt. Hij noemt het nadrukkelijk speculatie. ⚠️ — [[0596 - Neil deGrasse Tyson Aliens, Simulation Theory and Black Holes]] `03:39`
 - Scholen leren geen nieuwsgierigheid: kinderen tellen af tot het einde van de les, de dag en de school; als school nieuwsgierigheid voedde, zouden ze niet weg willen en blijven leren. — [[0596 - Neil deGrasse Tyson Aliens, Simulation Theory and Black Holes]] `1:43:39`
 - Howard Stern maakt information gaps ('het gekste dat je ooit deed') die het brein moeten dichten; Vanessa analyseerde duizenden transcripten van hem. — [[0614 - Vanessa Van Edwards The Conversation Habit That Makes Smart People Unlika]] `15:26`
@@ -92,4 +99,4 @@ afleveringen: 19
 - **Nieuwsgierigheid trainen**: Laat iemand één ding noemen dat niet klopt of beter kan → Vraag een tweede en een derde → Coach als het niet lukt → Herhaal met tien voorbeelden (bijvoorbeeld advertenties) — [[0260 - The Psychology Master The Colour That Makes You Attractive, How Your Name]] `38:41`
 
 ## Verwant
-[[Parenting]], [[Leadership]], [[Relationships]], [[Creativity]], [[Mental health]], [[Career]], [[Habit]], [[Empathy]], [[Resilience]], [[Work-life balance]], [[Storytelling]], [[Grief]], [[Communication]], [[Authenticity]], [[Happiness]]
+[[Parenting]], [[Mental health]], [[Relationships]], [[Creativity]], [[Leadership]], [[Resilience]], [[Work-life balance]], [[Grief]], [[Career]], [[Habit]], [[Authenticity]], [[Happiness]], [[Empathy]], [[Storytelling]], [[Exercise]]

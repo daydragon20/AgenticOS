@@ -13,4 +13,4 @@ afleveringen: 1
 - De Bronstijd-ineenstorting is zijn analogie: een geglobaliseerde wereld (koper en tin uit verschillende regio's) kreeg ongelijkheid, schuld en polarisatie; klimaatverandering veroorzaakte hongersnood, migratie van de Zeevolken en instorting van orde. ⚠️ — [[0615 - Professor Jiang Three Predictions On the Collapse of the World Order]] `11:34`
 
 ## Verwant
-[[Geopolitics]], [[Game theory]], [[Globalization]], [[Faith]], [[Supply chain]], [[Artificial intelligence]], [[Demographics]], [[Hegemony]], [[Trauma]], [[Power and empathy]], [[Water scarcity]], [[Meritocracy]], [[Semiconductor]], [[Petrodollar]], [[Pax Americana]]
+[[Surveillance]], [[Geopolitics]], [[Artificial intelligence]], [[Insurance]], [[Petrodollar]], [[Water scarcity]], [[Supply chain]], [[Power and empathy]], [[Parenting]], [[Meritocracy]], [[Trauma]], [[Pax Americana]], [[Hegemony]], [[Specialization]], [[Globalization]]

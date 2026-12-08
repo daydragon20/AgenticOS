@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 23
+afleveringen: 28
 ---
 # Confidence
 
-*Komt voor in 23 aflevering(en).*
+*Komt voor in 28 aflevering(en).*
 
 ## Hoe gasten het zien
 - Zelfvertrouwen is voor James deels een noodzakelijke façade, en iedereen heeft gaten in zijn zelfvertrouwen. — [[0120 - James Smith How To Create The Life You’ve Always Wanted]]
@@ -20,6 +20,9 @@ afleveringen: 23
 - Zelfvertrouwen is per domein verschillend; ze adviseert een kompas van wat je wilt als houvast. — [[0234 - Alex Cooper The World's No.1 Female Podcaster Finally Opens Up! (Call Her]]
 - Zelfvertrouwen komt volgens Khalifa niet uit het niets maar uit het bereiken van doelen waar je trots op bent; die trots maakt je zeker. — [[0248 - Mia Khalifa's Heart Breaking Reality Of Being Controlled By The Adult Ind]]
 - Komt voort uit het herinterpreteren van triggers en uit loskomen van een oud script. — [[0249 - No.1 Habit & Procrastination Expert We've Got ADHD Wrong! Break Any Habit]]
+- Zelfverzekerde presentatie bij onderhandelen wordt als echt gezien en geeft leverage. — [[0334 - The Manipulation Expert You're Being Manipulated!, Use Jealousy To Manipu]]
+- Het resultaat van gehouden beloften aan jezelf en 'onweerlegbaar bewijs' dat je bent wie je zegt dat je bent. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]]
+- Zelfvertrouwen bouw je met taken die je net aankunt en die geleidelijk zwaarder worden, en met trainen, studeren, werken en oefenen. — [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]]
 
 ## Advies
 - **Wees nederig tijdens het evalueren en zelfverzekerd tijdens het uitvoeren.** — Dat is het hybride model van de beste leiders; zonder evaluatie verbeter je niet. — [[0084 - World Leading Mindset Expert How To Reach Your Full Potential - Matthew S]] `01:32:09`
@@ -47,6 +50,11 @@ afleveringen: 23
 - **Neem elke spreekkans aan om te oefenen.** — Advies van haar promotor Susan Fiske toen ze bijna stopte met haar studie. — [[0277 - The Body Language Expert 4 Body Language Tricks That Will Make Them Love]] `38:09`
 - **Richt je op wat je kunt controleren zodat je met tevredenheid uit een situatie komt.** — Een negatieve uitkomst is makkelijker te accepteren als je gedaan hebt wat je kon. — [[0277 - The Body Language Expert 4 Body Language Tricks That Will Make Them Love]] `39:13`
 - **Bouw naast zelfbevestiging ook nieuw bewijs over jezelf op.** — Zelfperceptie: als je jezelf het ziet doen, word je het. — [[0277 - The Body Language Expert 4 Body Language Tricks That Will Make Them Love]] `34:26`
+- **Vraag meer bij onderhandelingen en wees erover stellig.** — Mensen nemen je zekerheid als bewijs van waarde. — [[0334 - The Manipulation Expert You're Being Manipulated!, Use Jealousy To Manipu]] `47:38`
+- **Kom kleine beloften aan jezelf na en maak geen nieuwjaarsvoornemens die je niet haalt.** — Zelfvertrouwen is het bewijs van gehouden commitments; falen schaadt meer. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `01:42:17`
+- **Bouw zelfvertrouwen door taken die je net aankunt, en vergroot ze geleidelijk.** — Zo groeit vertrouwen zonder te worden overweldigd (exposure therapy). — [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]] `20:15`
+- **Houd kleine beloftes aan jezelf.** — Breken ervan ondermijnt zelfvertrouwen en vertrouwen in jezelf. — [[0344 - World No. 1 Biohacking Expert I Tested 100,000 People's DNA. This Diet Wi]] `1:02:48`
+- **Werk geduldig aan jezelf met kleine stappen in plaats van trucs.** — Echt zelfvertrouwen en soevereiniteit komen uit opgebouwde lagen; trucs werken niet. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]] `56:20`
 
 ## Inzichten
 - Met een lage zelfverwachting faal je: bij elk rijexamen hoorde hij een stem die zei dat hij zou falen, en hij botste dan op de stoeprand. Werken met olympiërs leerde hem dat je een zelfvertrouwen nodig hebt dat verwant is aan arrogantie om een berg te beklimmen. — [[0081 - Ben Fogle - Overcoming My Lifelong Battle With Self-doubt]] `51:53`
@@ -123,12 +131,25 @@ afleveringen: 23
 - Zelfvertrouwen komt zowel van zelfbevestiging als van nieuw bewijs verzamelen door buiten je comfortzone te gaan (zelfperceptietheorie); mindset alleen, zoals op sociale media gepresenteerd, is misleidend omdat veel 'succesvolle' mensen veel hulp kregen of ongelukkig zijn. — [[0277 - The Body Language Expert 4 Body Language Tricks That Will Make Them Love]] `34:26`
 - Zelfvertrouwen en machteloosheid werken als op- of neerwaartse spiralen: goed optreden leidt tot betere reactie en betere volgende keer; wie in overlevingsmodus zit, vermijdt elke dreiging en komt nooit omhoog. — [[0277 - The Body Language Expert 4 Body Language Tricks That Will Make Them Love]] `39:44`
 - Verandering gaat van binnenuit naar buiten, niet andersom: trucjes werken niet; echte verandering van je zelfbeeld verandert hoe je staat en spreekt. — [[0277 - The Body Language Expert 4 Body Language Tricks That Will Make Them Love]] `58:31`
+- Bij onderhandelen krijg je wat je vraagt: wie weinig vraagt krijgt weinig. Vraag een hoge prijs met een stevige stem en geloof erin; als ze nee zeggen vindt een ander wel. — [[0334 - The Manipulation Expert You're Being Manipulated!, Use Jealousy To Manipu]] `47:38`
+- Zekerheid en onzekerheid zijn besmettelijk; omgang met zelfverzekerde mensen als 50 Cent liet hem zelf sterker voelen. Voor vrouwen is dit genuanceerder omdat zij anders beoordeeld worden. — [[0334 - The Manipulation Expert You're Being Manipulated!, Use Jealousy To Manipu]] `49:45`
+- Zelfvertrouwen zonder bewijs is waanzin: je moet de wereld 'onweerlegbaar bewijs' geven dat je bent wie je zegt dat je bent. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `48:31`
+- Zelfvertrouwen is de optelsom van de beloften die je aan jezelf nakwam; als je kleine beloften nakomt, kun je jezelf vertrouwen. Maak geen grote nieuwjaarsbeloften omdat falen meer schade doet. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `01:42:17`
+- Mensen met weinig zelfvertrouwen gebruiken excuses en schuld vaak als zelfverdediging; meestal komt de omslag bij 'rock bottom', wanneer de excuses wegvallen. — [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]] `17:41`
+- Zelfvertrouwen bouw je door iemand taken te geven die hij net aankan, een paar keer herhaald, en dan stapsgewijs zwaarder. Te zware taken breken vertrouwen verder af; overmoed wordt gecorrigeerd door een taak die iemand bewust te groot is. — [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]] `20:15`
+- Voor jezelf geldt hetzelfde: train, studeer, werk, oefen, en bouw op. Jocko begon met kleine publieken om beter te leren spreken en groeide zo tot het punt waarop geen publiek hem nog van zijn stuk bracht. — [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]] `22:53`
+- Kleine beloftes aan jezelf breken vreet aan zelfvertrouwen; een vaste ochtendroutine binnen 30 minuten na het opstaan geeft het lichaam een signaal en consistentie. — [[0344 - World No. 1 Biohacking Expert I Tested 100,000 People's DNA. This Diet Wi]] `1:02:48`
+- Zelfvertrouwen is niet te faken met trucs: echt succes komt als je jezelf innerlijk waardevol vindt. Steven beschrijft dat hij pas succes in relaties had toen hij echt geloofde dat hij goed genoeg was. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]] `53:46`
+- Wie soeverein is (je hebt niemand nodig om je compleet te maken, je jaagt niet op goedkeuring en vraagt niet ieders mening) wordt een magneet voor anderen. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]] `56:51`
+- De gast verwerpt imposter syndrome: ze heeft haar plaats verdiend en laat het gevoel niet in haar hoofd wonen; naiviteit hielp omdat ze het verhaal dat ze er niet thuishoorde niet had. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]] `1:17:55`
+- Of onderschatting een nadeel is, hangt af van hoe je het ziet: ze bleef kalm toen een collega haar voor stagiaire aanzag en zei rustig wie ze was. Soms hoef je er niet om te geven. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]] `1:45:41`
 
 ## Protocollen
 - **Zin vinden via de vraag 'als geld geen rol speelde'**: Vraag jezelf hoe je morgen zou besteden als je alle geld van de wereld had → Noteer wat je energie geeft en wat je als kind liefhad → Let op naar wie of wat je langer dan een paar seconden kijkt en met wie je langer wilt praten → Probeer die richting uit in kleine experimenten (les, ontmoeting, optreden) → Schaal alleen op als de vorige stap slaagde — [[0141 - Classpass Founder Quitting My 9-5 Led To A $1 Billion Business Payal Kada]] `24:24`
 - **10%-kortingsoefening**: Bestel een koffie in een drukke zaak. → Vraag om 10 procent korting zonder dat je verwacht dat het lukt. → Merk op wat je lichaam doet (zweet, adrenaline). → Realiseer je dat het ongemak groter is dan het gevaar en bedenk wat je nog meer kunt durven. — [[0174 - James Smith Become Confident In 100 Minutes]] `1:19:27`
 - **Helpen om vooruit te komen zonder alles zelf te weten**: Bepaal wat je wilt of denkt te willen en zet één doel op de kaart → Neem dit mee als kompas naar gesprekken → Vraag mensen om een koffie of een gesprek om hun kijk → Neem de vragen en perspectieven mee, ook als ze je een andere richting op sturen → Houd onbeschermd IP voor jezelf — [[0234 - Alex Cooper The World's No.1 Female Podcaster Finally Opens Up! (Call Her]] `1:13:05`
 - **Vertrouwen opbouwen**: Neem een klein risico. → Leer van de uitkomst. → Zeg nee tegen kansen die niet bij je doelen passen. → Houd vast aan je grenzen. → Zie de verzamelde successen als bewijs. — [[0248 - Mia Khalifa's Heart Breaking Reality Of Being Controlled By The Adult Ind]] `06:20`
+- **Zelfvertrouwen opbouwen in kleine stappen (leider voor medewerker)**: Geef een taak die je zeker aankan, niet triviaal maar niet te zwaar. → Laat de persoon die twee tot vijf keer succesvol uitvoeren. → Verhoog de taak (bijvoorbeeld van één naar twee squads). → Bij falen: reset een stap terug. → Bij overmoed: geef een taak die te groot is en laat de persoon onderweg door een ervaren collega bijsturen. — [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]] `20:15`
 
 ## Verwant
-[[Resilience]], [[Relationships]], [[Authenticity]], [[Anxiety]], [[Happiness]], [[Imposter syndrome]], [[Leadership]], [[Social media]], [[Failure]], [[Communication]], [[Growth mindset]], [[Motivation]], [[Gratitude]], [[Purpose]], [[Mental health]]
+[[Resilience]], [[Anxiety]], [[Imposter syndrome]], [[Relationships]], [[Purpose]], [[Communication]], [[Authenticity]], [[Happiness]], [[Leadership]], [[Mental health]], [[Motivation]], [[Gratitude]], [[Failure]], [[Growth mindset]], [[Parenting]]

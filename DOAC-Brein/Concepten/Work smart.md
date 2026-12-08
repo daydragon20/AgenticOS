@@ -16,4 +16,4 @@ afleveringen: 1
 - Arun maakte een half jaar elke dag een video en brak op camera in tranen uit; de uitputting (lichamelijk en emotioneel, geen tijd voor vrienden en familie) werd een omslagpunt van hard werken naar slim werken: bepalen welke taken hij zelf moet doen en data gebruiken. — [[0095 - How To Build A Following Of 10 Million + Mrwhosetheboss]] `23:41`
 
 ## Verwant
-[[Purpose]], [[People pleasing]], [[Retention]], [[Sleep]], [[Gratitude]], [[Materialism]], [[Time management]], [[Hedonic adaptation]], [[Bullying]], [[Career decisions]], [[Social media]], [[Long-distance relationship]], [[Authenticity]], [[Career exploration]], [[Product-market fit]]
+[[Marathon vs sprint]], [[People pleasing]], [[Long-distance relationship]], [[Purpose]], [[Relationships]], [[Audience feedback]], [[Loneliness]], [[Sponsorship]], [[Hedonic adaptation]], [[Sleep]], [[Authenticity]], [[Career exploration]], [[Storytelling]], [[Data-driven decisions]], [[Friendship]]

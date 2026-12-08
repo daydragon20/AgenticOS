@@ -14,4 +14,4 @@ afleveringen: 1
 - Hij blijft werken omdat hij het leuk vindt en omdat het bij hem hoort, niet uit geldnood: hij zou nooit meer hoeven werken. Zijn financiële onzekerheid als drijfveer is weg, wat misschien verklaart waarom hij minder maakt dan vroeger. — [[0227 - Seth Rogen Opens Up About His Self-Doubt & Struggles That Nobody Sees!]] `38:33`
 
 ## Verwant
-[[Persistence]], [[Hard work]], [[Tourette syndrome]], [[Marriage]], [[Creativity]], [[Caregiving]], [[Collaboration]], [[Social media]], [[Anxiety]], [[Compartmentalization]], [[Fame]], [[Imposter syndrome]], [[Product-market fit]], [[Luck]], [[Resilience]]
+[[Compartmentalization]], [[Tourette syndrome]], [[Fame]], [[Criticism]], [[Communication]], [[Alzheimer's disease]], [[Parenting]], [[Creativity]], [[Anxiety]], [[Imposter syndrome]], [[Resilience]], [[Caregiving]], [[Product-market fit]], [[Collaboration]], [[Hard work]]

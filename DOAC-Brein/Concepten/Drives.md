@@ -15,4 +15,4 @@ afleveringen: 1
 - Eten is moeilijker dan andere gewoonten omdat je ook een sterke overlevingsdrijfveer moet bevredigen; je moet de nieuwe gewoonte, overtuigingen en vervulling van de drive plannen. Het is een grote strijd maar te winnen. — [[0096 - How To Take Full Control Of Your Mind Prof. Steve Peters, The Chimp Parad]] `1:06:09`
 
 ## Verwant
-[[Cortisol]], [[Mindset]], [[Self-talk]], [[Belonging]], [[Grief]], [[Alcohol]], [[Gratitude]], [[Beliefs]], [[Chimp model]], [[Social media]], [[Anxiety]], [[Self-image]], [[Fear of failure]], [[Trust]], [[Addiction]]
+[[Cortisol]], [[Emotional regulation]], [[Alcohol]], [[Chimp model]], [[Grief]], [[Loneliness]], [[Uncertainty]], [[Sport psychology]], [[Self-talk]], [[Habit]], [[Anxiety]], [[Resilience]], [[Trust]], [[Fear of failure]], [[Belonging]]

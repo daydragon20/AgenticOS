@@ -24,4 +24,4 @@ afleveringen: 2
 - **Terugval behandelen als leerkans**: Zie de terugval als een moment in de reis, niet als mislukking → Vraag wat je er dit keer van kunt leren → Vergelijk met eerdere keren dat het wel lukte → Observeer zonder oordeel waar het heen gaat → Kies opnieuw voor aan jezelf werken — [[0181 - Maisie Williams The Painful Past Of A Game Of Thrones Star]] `52:19`
 
 ## Verwant
-[[Vaderschap]], [[Therapie]], [[Manifesteren]], [[Ego]], [[Klasse]], [[Hechting]], [[Vergeving]], [[Mentale gezondheid]], [[Mentorschap]], [[Zelfliefde]], [[Teambuilding]], [[Intentie versus impact]], [[Geld]], [[Impostersyndroom]], [[Zelfkennis]]
+[[Zelfkennis]], [[Relatie]], [[Geld]], [[Klasse]], [[Ego]], [[Roem]], [[Identiteit]], [[Leiderschap]], [[Zelfliefde]], [[Shadow work]], [[Therapie]], [[Familie en cultuur]], [[Carrière]], [[Manifesteren]], [[Ouderlijke invloed]]

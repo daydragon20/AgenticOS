@@ -22,4 +22,4 @@ afleveringen: 5
 - Eetgewoonten zijn emotioneel en komen uit de jeugd (voedsel als beloning); een therapeut kan duurzamer helpen dan een dieet. — [[0180 - The Speaking Expert How To Speak So Everyone Hears You Julian Treasure]] `1:16:35`
 
 ## Verwant
-[[Marketing]], [[Parenting]], [[Communication]], [[Creativity]], [[Mental health]], [[Empathy]], [[Validation]], [[Authenticity]], [[Trauma]], [[Happiness]], [[Resilience]], [[Boundaries]], [[Sleep]], [[Negotiation]], [[Leadership]]
+[[Communication]], [[Parenting]], [[Marketing]], [[Mental health]], [[Validation]], [[Authenticity]], [[Creativity]], [[Trauma]], [[Resilience]], [[Happiness]], [[Empathy]], [[Sleep]], [[Boundaries]], [[Leadership]], [[Anxiety]]

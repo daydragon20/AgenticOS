@@ -36,4 +36,4 @@ afleveringen: 6
 - Een persoonlijk merk bouw je door beter te presteren dan anderen; het merk bouwt zichzelf dan. Als je fundament en principes sterk zijn, kun je geluk en succes steeds opnieuw creëren, ook in andere ondernemingen. — [[0143 - The Man Who Coached Michael Jordan AND Kobe Bryant To WIN! Tim Grover]] `53:08`
 
 ## Verwant
-[[Mental health]], [[Social media]], [[Leadership]], [[Resilience]], [[Cancel culture]], [[Work-life balance]], [[Happiness]], [[Parenting]], [[Imposter syndrome]], [[Trauma]], [[Work culture]], [[Focus]], [[Perfectionism]], [[Friendship]], [[Burnout]]
+[[Mental health]], [[Social media]], [[Leadership]], [[Resilience]], [[Work-life balance]], [[Cancel culture]], [[Parenting]], [[Happiness]], [[Perfectionism]], [[Work culture]], [[Friendship]], [[Imposter syndrome]], [[Trauma]], [[Burnout]], [[Focus]]

@@ -23,4 +23,4 @@ afleveringen: 1
 - **Pendels in volgorde van prioriteit**: Noem je levensdomeinen (werk, relatie, impact, vrienden, gezondheid). → Rangschik ze op prioriteit. → Breng de belangrijkste in evenwicht (waar minimale inspanning nodig is). → Accepteer dat de rest tijdelijk uit balans is, zonder klagen of schuldgevoel. → Kies: eerst zeven jaar niets doen, of dagelijks een stap zetten, of bewust zo houden. — [[0144 - Happiness Expert Returns Retrain Your Brain For Maximum Happiness Mo Gawd]] `43:31`
 
 ## Verwant
-[[Attachment]], [[Seasons of life]], [[Mindset]], [[Ego]], [[Self-love]], [[Safety]], [[Meditation]], [[Sacrifice]], [[Grief]], [[Gratitude]], [[Neuroplasticity]], [[Observation]], [[Conditioning]], [[Paradoxical thinking]], [[Awareness]]
+[[Conditioning]], [[Neuroplasticity]], [[Awareness]], [[Relationships]], [[Ego]], [[Grief]], [[Intelligence]], [[Compartment model]], [[Seasons of life]], [[Safety]], [[Attachment]], [[Time]], [[Self-awareness]], [[Paradoxical thinking]], [[Work-life balance]]

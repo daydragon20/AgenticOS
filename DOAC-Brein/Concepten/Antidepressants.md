@@ -34,4 +34,4 @@ afleveringen: 4
 - **Herstel uit een depressie volgens Khalifa**: Blijf in therapie (twee sessies per week in 2019-2020). → Laat je therapeut je doorverwijzen naar een psychiater. → Gebruik medicatie onder begeleiding (zij gebruikte Lexapro en propranolol). → Houd een steunsysteem van vrienden en collega's. → Houd werk en doelen die je aanmoedigen. → Bouw langzaam nieuwe successen op waar je trots op bent. — [[0248 - Mia Khalifa's Heart Breaking Reality Of Being Controlled By The Adult Ind]] `53:37`
 
 ## Verwant
-[[Anxiety]], [[Depression]], [[Shame]], [[Therapy]], [[Empathy]], [[Social media]], [[Addiction]], [[Loneliness]], [[Boundaries]], [[Sleep]], [[Bipolar disorder]], [[Trauma]], [[Resilience]], [[Advertising]], [[Meaning]]
+[[Anxiety]], [[Depression]], [[Shame]], [[Loneliness]], [[Therapy]], [[Addiction]], [[Empathy]], [[Social media]], [[Sleep]], [[Boundaries]], [[Bipolar disorder]], [[Trauma]], [[Resilience]], [[Collective action]], [[Psychedelics]]

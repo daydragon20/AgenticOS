@@ -18,4 +18,4 @@ afleveringen: 1
 - De mens groeit alleen als hij pijn heeft, zoals spiervezels: veel wat Steven bereikte komt uit volgehouden moeite. Hij raadt aan bewust te blijven worstelen in plaats van terug te gaan naar de comfortzone. — [[0002 - E2 Happiness, Meditation & Weird Wins]] `33:02`
 
 ## Verwant
-[[Meditation]], [[Mindfulness]], [[Nonconformity]], [[Gratitude]], [[Leadership]], [[Forgiveness]], [[Control]], [[Hedonic adaptation]], [[Pleasure]], [[Social media]], [[Anxiety]], [[Authenticity]], [[Entrepreneurship]], [[Philanthropy]], [[Company culture]]
+[[Forgiveness]], [[Mindfulness]], [[Philanthropy]], [[Relationships]], [[Firing]], [[Loneliness]], [[Hedonic adaptation]], [[Authenticity]], [[Leadership]], [[Anxiety]], [[Company culture]], [[Pleasure]], [[Control]], [[Happiness]], [[Entrepreneurship]]

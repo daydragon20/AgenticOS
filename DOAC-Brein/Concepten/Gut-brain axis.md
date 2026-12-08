@@ -42,4 +42,4 @@ afleveringen: 7
 - **Darmvriendelijke soepen en stoofpotten (GAPS-geïnspireerd)**: Kies vezelrijke groenten naar smaak → Voeg eiwit toe: kip, grasgevoerd rund, vis of plantaardig → Kies bouillon: bot, galangal/gember of zeewier → Kook alles zacht en batch-kook voor de week → Voeg langzaam gefermenteerd voedsel toe (zuurkool, kimchi, kefir) — [[0231 - The Food Doctor The 4 Foods You MUST Avoid If You Want To Be Healthy! - D]] `55:33`
 
 ## Verwant
-[[Sleep]], [[Exercise]], [[Purpose]], [[Alcohol]], [[Gut microbiome]], [[Intermittent fasting]], [[Sugar]], [[Microbiome]], [[Stress]], [[Nutrition]], [[Depression]], [[Motivation]], [[Resilience]], [[Learning]], [[Accountability]]
+[[Sleep]], [[Exercise]], [[Purpose]], [[Gut microbiome]], [[Alcohol]], [[Sugar]], [[Intermittent fasting]], [[Microbiome]], [[Stress]], [[Depression]], [[Nutrition]], [[Accountability]], [[Mindfulness]], [[Boundaries]], [[Learning]]

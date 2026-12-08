@@ -1,16 +1,17 @@
 ---
 type: concept
-afleveringen: 4
+afleveringen: 5
 ---
 # Co-founder
 
-*Komt voor in 4 aflevering(en).*
+*Komt voor in 5 aflevering(en).*
 
 ## Hoe gasten het zien
 - De keuze van mede-oprichters en het kernteam bepaalt volgens Tom het meest of een bedrijf slaagt of faalt. — [[0086 - Monzo CEO On Death Threats, Depression & Digital Banking Wars - Tom Blomf]]
 - Het vinden van een medeoprichter via zichtbare voortgang ('bat signal') in plaats van zoeken. — [[0161 - Coinbase Founder The Crazy Journey Of Building A $100 Billion Company Bri]]
 - Kies medeoprichters op commitment, intensiteit en bescheidenheid, met duidelijke, complementaire verantwoordelijkheden. — [[0189 - Whoop Founder How I Built A $3.6 BILLION Company & BEAT Apple! Will Ahmed]]
 - Een medeoprichter die steun geeft en een vangnet biedt maakt dat de oprichter doorzet. — [[0285 - Spotify Founder “Spotify Was A Stupid Idea!” How A 23 Year Old Shy, Under]]
+- Een medeoprichter is een buffer tegen eenzaamheid en geeft de reden waarom je doorgaat. — [[0336 - George Heaton (Represent Founder) From My Garden Shed To $100m Business E]]
 
 ## Advies
 - **Leer programmeren als je later een bedrijf wilt starten.** — Technisch zijn is een groot voordeel, en het vinden van een technische mede-oprichter is het grootste vroege probleem. — [[0086 - Monzo CEO On Death Threats, Depression & Digital Banking Wars - Tom Blomf]] `09:03`
@@ -35,6 +36,7 @@ afleveringen: 4
 - Voor een medeoprichter zijn drie eigenschappen cruciaal: commitment, intensiteit en bescheidenheid. Startups falen volgens hem alleen als de oprichters stoppen of het geld op is, dus commitment is het fundament. — [[0189 - Whoop Founder How I Built A $3.6 BILLION Company & BEAT Apple! Will Ahmed]] `29:19`
 - Oprichters moeten duidelijk verschillende, complementaire verantwoordelijkheden hebben. Bij Whoop was elk gebied zo moeilijk (technologie, kapitaal) dat niemand de ander verweet, en niemand dacht het beter te kunnen. — [[0189 - Whoop Founder How I Built A $3.6 BILLION Company & BEAT Apple! Will Ahmed]] `28:15`
 - Medeoprichter Martin was een anker: hij bleef optimistisch, zei dat ze iets anders zouden vinden als dit mislukte, en gaf Ek zo het vangnet om door te gaan. — [[0285 - Spotify Founder “Spotify Was A Stupid Idea!” How A 23 Year Old Shy, Under]] `51:38`
+- Een medeoprichter is een groot buffer tegen eenzaamheid en de reden dat je doorgaat. Hij weet niet of hij zou doorgaan zonder zijn broer Mike. — [[0336 - George Heaton (Represent Founder) From My Garden Shed To $100m Business E]] `1:27:51`
 
 ## Verwant
-[[Entrepreneurship]], [[Resilience]], [[Hiring]], [[Leadership]], [[Product-market fit]], [[Burnout]], [[Relationships]], [[Parenting]], [[Fundraising]], [[Purpose]], [[Vulnerability]], [[Cryptocurrency]], [[Sleep]], [[Habits]], [[Authenticity]]
+[[Resilience]], [[Entrepreneurship]], [[Burnout]], [[Hiring]], [[Relationships]], [[Fundraising]], [[Parenting]], [[Leadership]], [[Work-life balance]], [[Product-market fit]], [[Habits]], [[Motivation]], [[Company culture]], [[Purpose]], [[Feedback]]

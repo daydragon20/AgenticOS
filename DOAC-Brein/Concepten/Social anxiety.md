@@ -14,4 +14,4 @@ afleveringen: 2
 - Achter zijn uitbundige imago is hij stil en introvert met sociale angst; hij steunt te veel op alcohol. Het imago volhouden is vermoeiend. — [[0250 - Jack Whitehall's Emotional Confession About His Dad, His Biggest Fear & H]] `1:01:53`
 
 ## Verwant
-[[Confidence]], [[Social media]], [[Anxiety]], [[Resilience]], [[Self-forgiveness]], [[Therapy]], [[Instinct]], [[People pleasing]], [[Boundaries]], [[Deepfake]], [[Adult entertainment industry]], [[Contracts]], [[Self-esteem]], [[Shame]], [[Childhood experiences]]
+[[Anxiety]], [[Resilience]], [[Confidence]], [[Social media]], [[People pleasing]], [[Relationships]], [[Loneliness]], [[Boundaries]], [[Internalized racism]], [[Colorism]], [[Grooming]], [[Adult entertainment industry]], [[Shame]], [[Childhood experiences]], [[Therapy]]

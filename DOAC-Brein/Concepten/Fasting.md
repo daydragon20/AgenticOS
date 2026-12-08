@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 7
+afleveringen: 8
 ---
 # Fasting
 
-*Komt voor in 7 aflevering(en).*
+*Komt voor in 8 aflevering(en).*
 
 ## Hoe gasten het zien
 - De gast doet elk kwartaal een vijfdaagse watervast om energie en geest te resetten. — [[0171 - Making $100 Million A Year Eating Raw Liver Liver King]]
@@ -13,6 +13,7 @@ afleveringen: 7
 - Ze vast veel en let op wat ze eet om kalm te blijven. — [[0264 - Rita Ora “I Lived With Constant Anxiety”…After Being Signed By Jay-Z At 1]]
 - Vasten laat het lichaam lichaamsvet als energie gebruiken; 2000 jaar religieuze praktijk en medisch gebruikelijk vóór operaties en bloedtesten. — [[0318 - The Fasting Doctor “Fasting Cures Obesity!”, This Controversial New Drug]]
 - Vasten werkt ongeveer als een ketogeen dieet maar is niet geschikt voor ondergewicht. — [[0319 - Harvard Psychiatrist THIS Food Is Causing The Mental Health Crisis! - Chr]]
+- Gemengd bewijs; kan bij actieve mensen met slechte slaap het stresshormoon cortisol verhogen. — [[0370 - The Doctor That Got Banned For Speaking Out “We've Been Lied To About Med]]
 - Vasten (inclusief fasting-mimicking diet) brengt de GKI omlaag; gast beschrijft hoe een zero-carbweek de overgang naar water-vasten verlicht. — [[0598 - Cancer Researcher The Overlooked Research Cancer Patients Should Know]]
 
 ## Advies
@@ -31,6 +32,7 @@ afleveringen: 7
 - **Eet niet automatisch meteen na het opstaan.** — De gast stelt dat honger in de ochtend het laagst is en dat 'eet meteen na het opstaan' onjuist is. — [[0318 - The Fasting Doctor “Fasting Cures Obesity!”, This Controversial New Drug]] `43:51`
 - **Neem bij sapvasten alleen groentesap met weinig suiker.** — Veel sap geeft duizenden calorieen en suiker en is minder effectief dan echt vasten. — [[0318 - The Fasting Doctor “Fasting Cures Obesity!”, This Controversial New Drug]] `57:52`
 - **Vast niet als je ondergewicht hebt of eetstoornis, ernstige depressie met gewichtsverlies of kanker.** — Vasten kan hen schaden terwijl het voor anderen metabole voordelen heeft. — [[0319 - Harvard Psychiatrist THIS Food Is Causing The Mental Health Crisis! - Chr]] `1:22:11`
+- **Pas vasten toe naar je eigen reactie, niet automatisch.** — Het bewijs is gemengd; sommige patiënten voelen baat, anderen meer stress. — [[0370 - The Doctor That Got Banned For Speaking Out “We've Been Lied To About Med]] `1:48:58`
 - **Streef naar de preventie- of groene zone van de GKI en bezoek de rode zone alleen af en toe.** — In de zone met lage glucose en hogere ketonen blijven de mitochondrien gezond en is het volgens de gast moeilijk om chronische ziekte of kanker te krijgen. — [[0598 - Cancer Researcher The Overlooked Research Cancer Patients Should Know]] `52:42`
 - **Begin een vastenperiode met een week zonder koolhydraten (alleen vlees of eiwit/vet) voordat je naar water-vasten gaat.** — Glucose werkt op de hersenen als een verslavende stof; zonder carbs vooraf is overschakelen minder traumatisch. — [[0598 - Cancer Researcher The Overlooked Research Cancer Patients Should Know]] `1:22:52`
 - **Overleg bij fasting-mimicking diets met je arts als je kanker behandelt.** — Het neemt het metabole schild van kankercellen weg. — [[0598 - Cancer Researcher The Overlooked Research Cancer Patients Should Know]] `1:24:26`
@@ -66,4 +68,4 @@ afleveringen: 7
 - **Vasten met een zero-carb aanloop**: Eet ongeveer een week lang zonder koolhydraten (vlees e.d.). → Ga daarna naar water-only vasten. → Bij de muur rond dag 3: eventueel kleine slokjes druivensap (aanpak van Valter Longo). — [[0598 - Cancer Researcher The Overlooked Research Cancer Patients Should Know]] `1:22:52`
 
 ## Verwant
-[[Cortisol]], [[Insulin resistance]], [[Circadian rhythm]], [[Sleep]], [[Exercise]], [[Ultra-processed food]], [[Grounding]], [[Resilience]], [[Cold exposure]], [[Ketogenic diet]], [[ADHD]], [[Intermittent fasting]], [[Metabolic health]], [[Dopamine]], [[Autophagy]]
+[[Insulin resistance]], [[Cortisol]], [[Sleep]], [[Exercise]], [[Ultra-processed food]], [[Circadian rhythm]], [[Loneliness]], [[Resilience]], [[Stress]], [[Cold exposure]], [[Grounding]], [[Ketogenic diet]], [[ADHD]], [[Breathwork]], [[Autophagy]]

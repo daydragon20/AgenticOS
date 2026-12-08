@@ -29,4 +29,4 @@ afleveringen: 4
 - Zijn voorbeelden uit boeken: niemand die succesvol werd had alles gekregen; hij had nooit een boek gelezen waarin iemand zonder tegenslag goed uitpakte. — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]] `1:22:45`
 
 ## Verwant
-[[Mindfulness]], [[Sleep]], [[Exercise]], [[Creativity]], [[Flow state]], [[Social media]], [[Attention]], [[Nutrition]], [[Purpose]], [[Deliberate practice]], [[Decision making]], [[Procrastination]], [[Self-worth]], [[Leadership]], [[Resilience]]
+[[Mindfulness]], [[Exercise]], [[Sleep]], [[Creativity]], [[Nutrition]], [[Attention]], [[Flow state]], [[Social media]], [[Purpose]], [[Procrastination]], [[Decision making]], [[Deliberate practice]], [[Self-worth]], [[Leadership]], [[Resilience]]

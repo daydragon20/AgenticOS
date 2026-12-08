@@ -22,4 +22,4 @@ afleveringen: 1
 - **Signaal-ruis voor de dag**: Kies 3-5 cruciale dingen voor de volgende 18 wakkere uren. → Doe die eerst en laat ruis genegeerd. → Streef naar 80% signaal (Jobs), idealiter meer. — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]] `1:31:27`
 
 ## Verwant
-[[Cortisol]], [[Energy budget]], [[Gray hair]], [[Amyloid hypothesis]], [[Nature exposure]], [[Purpose]], [[Intermittent fasting]], [[Red light therapy]], [[Alcohol]], [[Cancer metabolism]], [[Chronic fatigue syndrome]], [[Insulin resistance]], [[GDF15]], [[Ketones]], [[Ketogenic diet]]
+[[Cortisol]], [[Gray hair]], [[Stress response]], [[Alcohol]], [[Purpose]], [[GDF15]], [[Exercise]], [[Ketogenic diet]], [[Diabetes]], [[Ketones]], [[Visceral fat]], [[NAD+]], [[Sickness behavior]], [[Alzheimer's disease]], [[Cancer metabolism]]

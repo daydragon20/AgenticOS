@@ -19,4 +19,4 @@ afleveringen: 1
 - **Sprint-aanpak voor een nieuw idee**: Zet het idee eerst op de someday shelf. → Als het na 6-12 maanden nog knaagt, trek het naar voren. → Stel een team samen en geef het een vaste periode (3 of 6 maanden) volledige focus. → Beoordeel na die periode brutaal eerlijk en zonder ego of het doorgaat. — [[0103 - 6 BEST Pieces Of Business Advice That Made Me Millions]] `03:34`
 
 ## Verwant
-[[Sprints]], [[Ego]], [[Purpose]], [[Pivot]], [[Mentorship]], [[Empathy]], [[Sales]], [[Validation]], [[Marginal gains]], [[Humility]], [[Self-belief]], [[Imposter syndrome]], [[Interpretation]], [[Delegation]], [[Product-market fit]]
+[[Comfort zone]], [[Sprints]], [[Purpose]], [[Delegation]], [[Ego]], [[Self-belief]], [[Sales]], [[Validation]], [[Motivation]], [[Self-awareness]], [[Pivot]], [[Interpretation]], [[Imposter syndrome]], [[Resilience]], [[Humility]]

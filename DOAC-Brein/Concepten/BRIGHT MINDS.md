@@ -26,4 +26,4 @@ afleveringen: 1
 - Een lekkende darm ontstaat door antibiotica, alcohol, bestrijdingsmiddelen en geen vezels en schaadt de immuniteit. — [[0236 - Doctor & Therapist To The Worlds Superstars Justin Bieber, Miley Cyrus &]] `01:14:40`
 
 ## Verwant
-[[Cortisol]], [[EMDR]], [[Adenosine]], [[Progesterone]], [[Intermittent fasting]], [[ACE score]], [[Forgiveness]], [[Neuroplasticity]], [[Mild traumatic brain injury]], [[Conscientiousness]], [[Prefrontal cortex]], [[Brain health]], [[Brain envy]], [[Vitamin D]], [[ANTs]]
+[[Cortisol]], [[Cerebellum]], [[Forgiveness]], [[ANTs]], [[Neuroplasticity]], [[Four circles]], [[ACE score]], [[Brain health]], [[Conscientiousness]], [[Progesterone]], [[Adenosine]], [[Brain envy]], [[Myelination]], [[Delayed gratification]], [[Brain types]]

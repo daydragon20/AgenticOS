@@ -15,4 +15,4 @@ afleveringen: 1
 - Om te motiveren werken zowel verhalen als cijfers; vooruitgang zien (cijfers die stijgen, stappentellers) motiveert sterk. — [[0211 - No.1 Neuroscientist Age 30 to 50 Will Be Your Unhappiest, Here's How To F]] `38:25`
 
 ## Verwant
-[[Meaning]], [[Cognitive bias]], [[Attraction]], [[Risk]], [[Fear]], [[Emotion]], [[Common ground]], [[Choice rationalization]], [[Marketing]], [[Go and no-go response]], [[Divorce]], [[Psychologically rich life]], [[Gratitude]], [[Leadership]], [[Confidence]]
+[[Anticipation]], [[Memory]], [[Optimism bias]], [[Relationships]], [[Innovation]], [[Misinformation]], [[Exercise]], [[Sense of control]], [[Optimism]], [[Risk]], [[Uncertainty]], [[Explanatory style]], [[Investing]], [[Hedonic adaptation]], [[Motivation]]

@@ -21,4 +21,4 @@ afleveringen: 2
 - **Avondreflectie op de eigen geest**: Ga 's avonds in een half verduisterde kamer zitten → Vraag: wat komt er in me op, wat is er echt in me gebeurd → Vraag: wie ben ik boos op, waar ben ik door opgewonden → Vraag het lichaam: als mijn rug/schouders/maag konden spreken, wat zouden ze zeggen? — [[0311 - The Love Expert We've Built A Loveless Society & It's Making Us Depressed]] `04:39`
 
 ## Verwant
-[[Childhood trauma]], [[Resilience]], [[Crisis leadership]], [[Purpose]], [[Entrepreneurial mindset]], [[Grief]], [[People pleasing]], [[Passion]], [[Network effects]], [[Sexual abuse]], [[Financial independence]], [[Naivety as advantage]], [[Shyness]], [[Leadership]], [[Forgiveness]]
+[[Childhood trauma]], [[Resilience]], [[Comfort zone]], [[Forgiveness]], [[Crisis leadership]], [[Cancer]], [[People pleasing]], [[Public speaking]], [[Optimism bias]], [[Relationships]], [[Innovation]], [[Purpose]], [[Grief]], [[Customer feedback]], [[Consent education]]

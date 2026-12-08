@@ -14,4 +14,4 @@ afleveringen: 1
 - We zijn niet bijzonder omdat we verschillen maar omdat we hetzelfde zijn: alle mensen delen chemie en DNA met alle leven op aarde, zelfs met een banaan. — [[0205 - Neil deGrasse Tyson DO THIS Every Morning To Find Happiness & Meaning In]] `46:11`
 
 ## Verwant
-[[Meaning]], [[Cognitive bias]], [[Science communication]], [[Progress]], [[Pop culture scaffold]], [[Cosmic perspective]], [[Racism]], [[Mortality]], [[Wisdom]], [[Passion]], [[Marriage]], [[Life extension]], [[Art]], [[Emotional intelligence]], [[Active listening]]
+[[Progress]], [[Emotion regulation]], [[Racism]], [[Polarization]], [[Wisdom]], [[Resilience]], [[Art]], [[Altruism]], [[Soundbite]], [[Mortality]], [[Science communication]], [[Effective communication]], [[Pop culture scaffold]], [[Cognitive bias]], [[Scientific method]]

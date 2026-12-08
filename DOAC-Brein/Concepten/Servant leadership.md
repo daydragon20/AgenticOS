@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 2
+afleveringen: 3
 ---
 # Servant leadership
 
-*Komt voor in 2 aflevering(en).*
+*Komt voor in 3 aflevering(en).*
 
 ## Hoe gasten het zien
 - De kernregel: ik werk voor jou, jij werkt niet voor mij; de baas dient de mensen en groeit mee als zij groeien. — [[0204 - Barbara Corcoran Turning $1,000 to $1 Billion!]]
@@ -13,6 +13,7 @@ afleveringen: 2
 ## Advies
 - **Werk voor je mensen: vraag wat ze nodig hebben en maak hun werk makkelijker.** — Als zij groeien, groeit de baas mee. — [[0204 - Barbara Corcoran Turning $1,000 to $1 Billion!]] `43:00`
 - **Vraag actief om hulp en laat je vrienden weten dat ze je mogen bellen.** — Wie niet belt ontneemt de ander de eer om te dienen. — [[0230 - Simon Sinek Opens Up About His Struggle with Loneliness, Love, Dating!]] `1:26:22`
+- **Zet het team en de missie boven jezelf als je wilt doorgroeien.** — Wie credit eist verliest het; wie anderen helpt wordt gewaardeerd en gepromoveerd. — [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]] `1:04:34`
 
 ## Inzichten
 - De kernregel van een goede baas is: ik werk voor jou, jij werkt niet voor mij. Haar mensen krijgen alles wat ze nodig hebben en de baas groeit mee. — [[0204 - Barbara Corcoran Turning $1,000 to $1 Billion!]] `42:28`
@@ -23,6 +24,8 @@ afleveringen: 2
 - In Afghanistan, vlak na paniek zonder doel, ontdekte Simon dat zijn ware doel dienen is: wie anderen dient helpen. Hij werd er rustig en blij van; een arts vertelde dat missies met gewonde militairen meer betekenis geven dan zijn spoedeisende hulp thuis. — [[0230 - Simon Sinek Opens Up About His Struggle with Loneliness, Love, Dating!]] `1:40:50`
 - In de privesector zeggen mensen 'neem de tijd' en laten je alleen; de generaal zei 'ga door' en bleef bij hem. Zo besloot Simon zijn vrienden die moeilijk hebben 'go on' te zeggen, met de boodschap dat hij bij ze in de modder zit. — [[0230 - Simon Sinek Opens Up About His Struggle with Loneliness, Love, Dating!]] `1:47:38`
 - Als iemand die jou dient, heb je de morele plicht om diegene te dienen; zo gedraagt Simon zich bij mensen die een leven van dienstbaarheid leiden. — [[0230 - Simon Sinek Opens Up About His Struggle with Loneliness, Love, Dating!]] `1:49:10`
+- Een goede SEAL zet het team boven zichzelf; wie voor zichzelf zorgt, graaft zijn eigen graf. Hij krijgt misschien een paar promoties, maar niemand wil met hem werken. Wie voor anderen zorgt, wordt verzorgd. — [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]] `1:01:28`
+- Promotie krijg je niet door erom te vragen: concentreer je op team, missie en goed werk; zodra je zelf credit eist, daalt je credit, want iedereen ruikt eigenbelang. — [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]] `1:04:34`
 
 ## Verwant
-[[Team building]], [[Self-talk]], [[Incumbent disruption]], [[Competitive advantage]], [[Marketing]], [[Hiring]], [[Emotional intelligence]], [[Dyslexia]], [[Publicity]], [[Career]], [[Underdog advantage]], [[Gender bias]], [[Entrepreneurship]], [[Individualized management]], [[Imposter syndrome]]
+[[Motivation]], [[Career]], [[Imposter syndrome]], [[Resilience]], [[Work-life balance]], [[Company culture]], [[Purpose]], [[Communication]], [[Balance]], [[Competitive advantage]], [[Dyslexia]], [[Firing]], [[Negativity]], [[Publicity]], [[Parental influence]]

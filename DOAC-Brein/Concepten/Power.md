@@ -26,4 +26,4 @@ afleveringen: 2
 - Verleiding is een hoge vorm van macht: door plezier en subtiliteit zakt iemands weerstand en volgt men je richting zonder dat het opgemerkt wordt, anders dan bij bevelen. — [[0232 - Robert Greene How To Seduce Anyone, Build Confidence & Become Powerful]] `42:16`
 
 ## Verwant
-[[Gratitude]], [[Creativity]], [[Empathy]], [[Monogamy]], [[Meaning]], [[Grief]], [[Touch]], [[Altruism]], [[Gossip]], [[Allo-parenting]], [[Social connection]], [[Social class]], [[Inequality]], [[Loving-kindness meditation]], [[Gender stereotypes]]
+[[Creativity]], [[Gratitude]], [[Empathy]], [[Vagus nerve]], [[Oxytocin]], [[Gossip]], [[Evolution]], [[Grief]], [[Loneliness]], [[Social class]], [[Social connection]], [[Compassion]], [[Allo-parenting]], [[Gender stereotypes]], [[Awe]]

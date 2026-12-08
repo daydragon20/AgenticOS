@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 5
+afleveringen: 6
 ---
 # Journaling
 
-*Komt voor in 5 aflevering(en).*
+*Komt voor in 6 aflevering(en).*
 
 ## Hoe gasten het zien
 - Reflecteren op ervaringen en daar lessen uit halen maakt je slimmer en vergroot je zelfinzicht. — [[0094 - How I Make $1.2 Million A Year From This Podcast]]
@@ -19,6 +19,7 @@ afleveringen: 5
 - **Schrijf over je problemen of verpak je gedachten voor een publiek.** — Het dwingt je de waarheid in je eigen ervaring te zoeken; journaling werkt aantoonbaar, ook zonder dat je oplossingen vindt. — [[0125 - How To Finally Stop Procrastinating Oliver Burkeman]] `49:17`
 - **Houd een dagelijks reflectiemoment om te evalueren en bij te sturen.** — Onderhoud is goedkoper en makkelijker dan een totale herbouw; de informatie weet je diep vanbinnen vaak al. — [[0275 - The Discipline Expert The 4 Surprising & Easy Habits ALL High Achievers H]] `33:57`
 - **Pas metacognitie toe: schrijf je angsten op en focus ze elke dag tien minuten.** — Verplaatst ongerichte angst van de amygdala naar de prefrontale cortex en verkleint die tot een logische angst. — [[0317 - No. 1 Happiness Expert If Your Friends Get Divorced So Will You! Single F]] `1:23:26`
+- **Schrijf de gedachte op die je 's nachts wakker houdt.** — Als de gedachte op papier staat, blijft ze meestal niet in je hoofd rondspoken. — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `58:18`
 
 ## Inzichten
 - Door de podcast moest Steven een dagboek bijhouden en aan het einde van de week reflecteren; wie stilstaat bij wat hij meemaakt leert meer in dezelfde tijd. Dit maakte hem slimmer en vergrootte zijn zelfinzicht. — [[0094 - How I Make $1.2 Million A Year From This Podcast]] `24:53`
@@ -35,4 +36,4 @@ afleveringen: 5
 - **Metacognitief schrijven tegen angst**: Pak papier en schrijf op wat je op dit moment het meest vreest. → Schrijf waarom het gebeurt. → Schrijf wat het ergste is dat kan gebeuren. → Schrijf wat je dan zou doen. → Herhaal dagelijks 10 minuten; houd een lopende lijst van angsten en een faallijst. — [[0317 - No. 1 Happiness Expert If Your Friends Get Divorced So Will You! Single F]] `1:23:26`
 
 ## Verwant
-[[Meaning]], [[Self-awareness]], [[Gratitude]], [[Authenticity]], [[Habit]], [[Ego]], [[Impostor syndrome]], [[Procrastination]], [[Attention]], [[Happiness]], [[Mindfulness]], [[Leadership]], [[Relationships]], [[Exercise]], [[Parenting]]
+[[Gratitude]], [[Meaning]], [[Self-awareness]], [[Relationships]], [[Parenting]], [[Authenticity]], [[Habit]], [[Ego]], [[Workaholism]], [[Impostor syndrome]], [[Procrastination]], [[Productivity]], [[Happiness]], [[Opportunity cost]], [[Attention]]

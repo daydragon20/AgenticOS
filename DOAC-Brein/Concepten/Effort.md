@@ -17,4 +17,4 @@ afleveringen: 2
 - Ek's moeder duwde hem op inspanning in plaats van cijfers: ook met alle tienen vroeg ze of hij zijn potentieel echt had benut. Zo werd ambitie voor hem een kwestie van inzet, niet van uitkomst. — [[0285 - Spotify Founder “Spotify Was A Stupid Idea!” How A 23 Year Old Shy, Under]] `05:15`
 
 ## Verwant
-[[Hiring]], [[Leadership]], [[Work-life balance]], [[Resilience]], [[Relationships]], [[Discipline]], [[Public criticism]], [[Longevity]], [[Gut feeling]], [[Organizational culture]], [[Decision making]], [[Career]], [[Due diligence]], [[Team culture]], [[Reputation]]
+[[Relationships]], [[Leadership]], [[Resilience]], [[Work-life balance]], [[Hiring]], [[Public criticism]], [[Owner interference]], [[Succession]], [[Due diligence]], [[Planning]], [[Winning habit]], [[Career]], [[Reputation]], [[Team culture]], [[Delivering bad news]]

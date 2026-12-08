@@ -18,4 +18,4 @@ afleveringen: 2
 - Brian houdt de luchtkwaliteit in huis zuiver met monitoren en filters; fijnstof (PM2.5) kan in de longen blijven zitten en veroorzaakt blijvende schade die moeilijk terug te draaien is. — [[0297 - The Anti-Ageing Expert I Have The Erection Of An 18 Year Old!, This Food]] `1:02:43`
 
 ## Verwant
-[[Mentoring]], [[Islamophobia]], [[Grief]], [[Role model]], [[Public health approach to crime]], [[Leadership]], [[Authenticity]], [[Collective responsibility]], [[Online abuse]], [[Work-life balance]], [[Public service]], [[Mental fitness]], [[Family support]], [[Emotion vs logic]], [[Work ethic]]
+[[Grief]], [[Exercise]], [[Mentoring]], [[Communication]], [[Authenticity]], [[Islamophobia]], [[Leadership]], [[Collective responsibility]], [[Emotion vs logic]], [[Work-life balance]], [[Police reform]], [[Remote work]], [[Terrorism response]], [[Depression]], [[Online abuse]]

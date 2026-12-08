@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 7
+afleveringen: 9
 ---
 # Flow state
 
-*Komt voor in 7 aflevering(en).*
+*Komt voor in 9 aflevering(en).*
 
 ## Hoe gasten het zien
 - Jake wil terugkijken op periodes waarin hij floweerde en onderzoeken wat hij toen at, sliep en met wie hij omging. — [[0060 - Lessons From 50 Of The Worlds Greatest Minds with Jake Humphrey]]
@@ -14,6 +14,8 @@ afleveringen: 7
 - Rowan Atkinson's regel: pas als je tegelijk gefocust en ontspannen bent, werkt het; sporters noemen dat 'in the zone'. — [[0201 - Stephen Fry “Lost, alone and I wanted to take my life”]]
 - Je kunt niet loom en in de pocket zijn als een stem in je hoofd zegt dat je slecht bent; zelftwijfel blokkeert de flow. — [[0220 - Romesh Ranganathan There's A Dark Voice In My Head That I've Learnt To Co]]
 - Toestand waarin je het zelf, de tijd en inspanning kwijt bent; ontstaat als uitdaging en vaardigheid op elkaar aansluiten. — [[0259 - The Brain Coach To The World's Top Leaders & Billionaires! 10 Steps To Ne]]
+- Zo opgaan in een taak dat je niets anders voelt en tijd vergeet; haar favoriete plek. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]]
+- Een hobby of werk waarin je volledig opgaat; niet alles hoeft een business te worden. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]]
 
 ## Advies
 - **Onderzoek je goede periodes en doe daar meer van.** — Richten op wat goed werkt levert meer op dan alleen problemen analyseren. — [[0060 - Lessons From 50 Of The Worlds Greatest Minds with Jake Humphrey]] `07:46`
@@ -23,6 +25,9 @@ afleveringen: 7
 - **Plan je jaar met leren, lanceren en liefhebben.** — Zorgt voor flow, spanning en liefde. — [[0119 - Jay Shetty The 3 Simple Things A Happy Life Needs]] `1:21:44`
 - **Doe iets creatiefs of ambachtelijks met je handen.** — Het geeft geconcentreerde ontspanning (flow) en is een therapie zonder dat het 'kunst' hoeft te zijn. — [[0201 - Stephen Fry “Lost, alone and I wanted to take my life”]] `1:23:56`
 - **Creëer flow door uitdaging en vaardigheid op elkaar af te stemmen.** — Flow ontstaat op de rand van competentie en uitdaging. — [[0259 - The Brain Coach To The World's Top Leaders & Billionaires! 10 Steps To Ne]] `1:15:39`
+- **Zet destructieve mentale energie om in een creatief project.** — Het geeft flow en betekenis zonder dat je je prestaties hoeft te promoten. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]] `1:25:28`
+- **Vind iets waarin je volledig opgaat en leer vakmanschap.** — Flow en meesterschap geven blijvend plezier, onafhankelijk van publiek of roem. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]] `1:29:06`
+- **Laat hobby's hobby's blijven.** — Niet alles hoeft winstgevend te zijn. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `54:14`
 
 ## Inzichten
 - Jake's aanpak voor 2021: kijk naar de periodes waarin je floweerde en je geweldig voelde, en onderzoek wat je toen at, hoe je sliep, met wie je omging en wat je voedde; doe daar meer van. — [[0060 - Lessons From 50 Of The Worlds Greatest Minds with Jake Humphrey]] `07:46`
@@ -37,6 +42,11 @@ afleveringen: 7
 - Zijn innerlijke stem saboteert zijn werk: tijdens een reeks van zes panelshows geloofde hij steeds dat hij slecht was en moest hij ermee wegkomen. Je kunt niet in de flow zijn met een stem die zegt dat je slecht bent. — [[0220 - Romesh Ranganathan There's A Dark Voice In My Head That I've Learnt To Co]] `24:18`
 - Zijn eerste echt grote optreden was het omdraaien van een stille zaal: hij moest in het moment blijven en de adrenaline verbergen, want zodra je denkt dat het goed gaat ben je uit het moment. — [[0220 - Romesh Ranganathan There's A Dark Voice In My Head That I've Learnt To Co]] `40:21`
 - Flow ontstaat op de rand waar uitdaging en vaardigheid elkaar ontmoeten: te moeilijk geeft stress, te makkelijk verveling. Kenmerken: je verliest je zelfgevoel, het gaat moeiteloos en je verliest tijdsbesef. — [[0259 - The Brain Coach To The World's Top Leaders & Billionaires! 10 Steps To Ne]] `1:14:06`
+- Judo trok haar omdat er geen enkele juiste manier is en je als in een puzzel of gesprek iets moet uitzoeken; mentale uitdaging hield haar vast, en de eerste overwinning gaf een verslavend gevoel dat zwemmen niet gaf. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]] `14:06`
+- Pro wrestling noemt ze de zuiverste vorm van gevechtsverhalen vertellen; ze raakte erin verloren (5 uur trainen zonder het te merken) en zag het als roeping. Ze wil 'passie is mijn passie' zijn: het gevoel van opgaan in iets. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]] `1:07:42`
+- Haar favoriete plek is flow: volledig opgaan in een taak waarin niets anders bestaat; dat vindt ze nu in schrijven. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]] `1:29:06`
+- Wat voor anderen werk lijkt, voelt voor jou als spel: Carr werkt ruim 300 dagen per jaar op podia en ziet dat als een gelukkig leven. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `17:36`
+- Het hoeft niet meteen duidelijk te zijn wie je bent; probeer dingen uit, want in de juiste stroom voelt alles makkelijk. Wat je de hele tijd denkt, is waarschijnlijk je roeping; niet elke hobby hoeft een business te worden. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `53:11`
 
 ## Protocollen
 - **Eigen goede periodes analyseren**: Kies een periode waarin je floweerde → Noteer wat je at en hoe je sliep → Noteer met wie je tijd doorbracht en wat je voedde → Doe daar bewust meer van — [[0060 - Lessons From 50 Of The Worlds Greatest Minds with Jake Humphrey]] `07:46`
@@ -44,4 +54,4 @@ afleveringen: 7
 - **Leren-lanceren-liefhebben jaarplan**: Kies iets om te leren. → Kies iets om te lanceren op basis van die vaardigheid. → Kies iets om lief te hebben. — [[0119 - Jay Shetty The 3 Simple Things A Happy Life Needs]] `1:21:44`
 
 ## Verwant
-[[Purpose]], [[Mindfulness]], [[Happiness]], [[Sleep]], [[Creativity]], [[Exercise]], [[Mindset]], [[Passion]], [[Social media]], [[Identity]], [[Mental health]], [[Decision making]], [[Procrastination]], [[Present moment]], [[Childhood trauma]]
+[[Happiness]], [[Creativity]], [[Mindfulness]], [[Purpose]], [[Exercise]], [[Resilience]], [[Social media]], [[Sleep]], [[Mental health]], [[Relationships]], [[Childhood trauma]], [[Mindset]], [[Burnout]], [[Identity]], [[Regret]]

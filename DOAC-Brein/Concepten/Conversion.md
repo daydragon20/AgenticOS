@@ -16,4 +16,4 @@ afleveringen: 1
 - Zonder acquisitiebudget besteedde hij al het geld aan retentie en aan het polijsten van het koopproces: waar raken klanten verward, welke knop begrijpen ze niet. — [[0097 - Moonpig Founder How I Built A $150 Million Business WITHOUT Sacrifice Nic]] `20:45`
 
 ## Verwant
-[[Competition]], [[Hustle culture]], [[Hypothesis testing]], [[Identity]], [[Risk tolerance]], [[Market research]], [[Business model]], [[Hiring]], [[Creativity]], [[Leadership]], [[Decision making]], [[Intrinsic motivation]], [[Sales]], [[Career]], [[Investing]]
+[[Pitching]], [[Customer retention]], [[Competition]], [[Self-delusion]], [[Retail]], [[Public speaking]], [[Product focus]], [[Delegation]], [[Philanthropy]], [[Intrinsic motivation]], [[Sales]], [[Communication]], [[Market research]], [[Investing]], [[Fundraising]]

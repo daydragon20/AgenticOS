@@ -19,4 +19,4 @@ afleveringen: 1
 - Zitron: de echte regulering nu is compute afknijpen en mensen aansprakelijk stellen voor 'felony hacking'; als de industrie vertraagt is er het probleem van 1,3 biljoen dollar aan compute-verplichtingen, dat in het gesprek niet aan bod kwam. — [[0616 - Are We Racing Toward Human Extinction The AI Scientists Who Say We Must S]] `2:18:52`
 
 ## Verwant
-[[AI agent]], [[Recursive self-improvement]], [[Sandbox escape]], [[Technological unemployment]], [[Agentic AI]], [[AI regulation]], [[P(doom)]], [[Reward hacking]], [[Zero-day exploit]], [[Treacherous turn]], [[Narrow AI]], [[Superintelligence]], [[Large language model]], [[AI alignment]], [[Deception]]
+[[AI control problem]], [[Technological unemployment]], [[Large language model]], [[S-curve]], [[Agentic AI]], [[Zero-day exploit]], [[Chain-of-thought monitoring]], [[Fast takeoff]], [[Superintelligence]], [[Sandbox escape]], [[Recursive self-improvement]], [[Reward hacking]], [[AI regulation]], [[Narrow AI]], [[AI alignment]]

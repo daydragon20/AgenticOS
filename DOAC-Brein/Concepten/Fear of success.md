@@ -13,4 +13,4 @@ afleveringen: 1
 - Brooke weerstaat een droomproject (een jaarlijks evenement voor 'ondenkbare gedachten') uit angst voor succes: slagen vraagt een identiteitssprong, dezelfde als bij het laten liggen van goed betaalde aanbiedingen. — [[0160 - Victimhood & Self-sabotage Is Destroying The World In 2022 Africa Brooke]] `1:41:19`
 
 ## Verwant
-[[Critical thinking]], [[Personal branding]], [[Accountability]], [[Identity]], [[Labeling theory]], [[Sexual shame]], [[Vulnerability]], [[Personal responsibility]], [[Pornography]], [[Nuance]], [[Self-esteem]], [[Polarization]], [[Intimacy]], [[Money mindset]], [[Self-sabotage]]
+[[Emotional regulation]], [[Relationships]], [[Avoidance]], [[Communication]], [[Shadow work]], [[Self-awareness]], [[Polarization]], [[Holding multiple truths]], [[Victimhood]], [[Pornography]], [[Personal branding]], [[Tantric sex]], [[Sexual shame]], [[Trauma]], [[Resilience]]

@@ -28,4 +28,4 @@ afleveringen: 2
 - Soares gebruikt de paard-en-auto-analogie: eerst vulden auto's paarden aan, tot de auto beter werd en veel paarden naar de lijmfabriek gingen. Zo kan AI een grens van 'beter dan mensen' overschrijden, in sommige velden wel en in andere niet; het wordt chaos. — [[0616 - Are We Racing Toward Human Extinction The AI Scientists Who Say We Must S]] `1:05:09`
 
 ## Verwant
-[[Recursive self-improvement]], [[AI regulation]], [[Superintelligence]], [[AI alignment]], [[Rationalization]], [[Forecasting]], [[Intelligence explosion]], [[Race dynamics]], [[Neural network]], [[Pre-training]], [[Lie detection]], [[AI 2027]], [[Interpretability]], [[Existential risk]], [[Loss of control]]
+[[Superintelligence]], [[Recursive self-improvement]], [[AI regulation]], [[AI alignment]], [[Pre-training]], [[AI 2040 Plan A]], [[Transparency]], [[AI 2027]], [[Loss of control]], [[Rationalization]], [[Concentration of power]], [[Intelligence explosion]], [[Inference]], [[Safety case]], [[Neural network]]

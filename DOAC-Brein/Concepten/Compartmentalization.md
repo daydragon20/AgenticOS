@@ -27,4 +27,4 @@ afleveringen: 6
 - Werk als bron van veiligheid is een zegen en een vloek: als iets misgaat, stort er meer in dan nodig, omdat haar werk haar geluk regelt. Therapie leert haar compartimentaliseren. — [[0264 - Rita Ora “I Lived With Constant Anxiety”…After Being Signed By Jay-Z At 1]] `15:10`
 
 ## Verwant
-[[Leadership]], [[Resilience]], [[Vulnerability]], [[Creativity]], [[Relationships]], [[Parenting]], [[Communication]], [[Authenticity]], [[Anxiety]], [[Grief]], [[Consistency]], [[Mental health]], [[Social media]], [[Fear of failure]], [[Trust]]
+[[Leadership]], [[Resilience]], [[Relationships]], [[Communication]], [[Parenting]], [[Creativity]], [[Vulnerability]], [[Authenticity]], [[Anxiety]], [[Mental health]], [[Grief]], [[Exercise]], [[Consistency]], [[Trust]], [[Fear of failure]]

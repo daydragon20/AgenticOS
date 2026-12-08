@@ -16,4 +16,4 @@ afleveringen: 1
 - Vaak is het antwoord op vrijheid een wie, niet een hoe: kies een rijke of ondernemende persoon in je omgeving en word hun hustler, en wees relentless. — [[0258 - The Money Expert From $0 to Millions In 2 Years Without Any Hard Work! Co]] `45:54`
 
 ## Verwant
-[[Motivated seller]], [[Boring business]], [[Fear]], [[Sweat equity]], [[Skin in the game]], [[Divorce]], [[Earn-out]], [[Outbound sales]], [[Leadership]], [[Personal P&L review]], [[Mentorship]], [[Sales]], [[Money mindset]], [[A players]], [[Identity change]]
+[[Motivated seller]], [[Outbound sales]], [[Sales]], [[Identity change]], [[Boring business]], [[Business acquisition]], [[Social comparison]], [[Skin in the game]], [[Leadership]], [[Ownership]], [[Fear]], [[Compound interest]], [[Content marketing]], [[Networking]], [[Delayed gratification]]

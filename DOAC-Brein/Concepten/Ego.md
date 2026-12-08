@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 23
+afleveringen: 26
 ---
 # Ego
 
-*Komt voor in 23 aflevering(en).*
+*Komt voor in 26 aflevering(en).*
 
 ## Hoe gasten het zien
 - Woede ontstaat wanneer je vergroeit met je ego (mijn vrouw, mijn huis); je kunt je ego zien in plaats van het te zijn. — [[0057 - E56 She Cheated On Me and Thats Not All - with Dr. Aria]]
@@ -25,6 +25,9 @@ afleveringen: 23
 - Zowel opgeblazen als zelfveroordelend ego (jezelf constant bezig houden) zijn egotisme; tegenslag dwingt je het ego onder ogen te zien. — [[0275 - The Discipline Expert The 4 Surprising & Easy Habits ALL High Achievers H]]
 - De oudste spirituele strijd: zolang je de zelf-wil en ego-bevrediging promoot word je nooit gelukkig; het ego wil uitkomsten en anderen beheersen. — [[0276 - Rainn Wilson I was so unhappy during The Office! (Dwight Schrute)]]
 - Hij noemt het zijn 'fault self': de stem van ambitie en ego die negatieve boodschappen geeft en prioriteiten vertroebelt. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]]
+- Alles over hoe iemand zichzelf ziet, ook bij mensen zonder groot ego; bijvoorbeeld Moeder Teresa wilde gezien worden als opofferend. — [[0330 - CIA Spy Leave The USA Before 2030!, Why You Shouldn't Trust Your Gut!, I]]
+- Het deel dat vergelijkt (ahamkara); social media versterkt het en leidt tot minderwaardigheid. — [[0331 - The Male Psychology Doctor “There Is A Crisis Going On With Men!, “We’ve]]
+- Een sterke kracht die in de militaire geschiedenis en in bedrijven tot fatale fouten leidt. — [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]]
 - Ego en verlangen zijn hetzelfde woord: groot verlangen is nodig om groots te bouwen, maar moet beheerst worden omdat het blind maakt voor fouten. — [[0619 - Adam Neumann The Real Story Behind WeWork and a $4 Billion Cab Ride]]
 
 ## Advies
@@ -105,6 +108,10 @@ afleveringen: 23
 - Hij noemt de negatieve innerlijke stem zijn 'fault self' (ego) en leerde dat hij kan beslissen er geen grip op toe te staan. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]] `41:34`
 - Voor de diagnose van zijn zoon leefde hij met een gordijn voor zijn ogen: ambitie, ego, meer macht en geld. In één moment verdween dat filter en zag hij wat belangrijk is. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]] `44:36`
 - In een toilet van het kinderziekenhuis beloofde hij: komen we hier doorheen, dan leef ik anders, vriendelijker en empathischer, en laat ik ego niet winnen. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]] `46:40`
+- De vier kernmotivaties zijn RICE: reward, ideology, coercion, ego. Rangorde van sterkte: ideologie, ego, beloning, dwang. Dwang werkt slecht: wie een pistool op je hoofd houdt, verliest je vertrouwen en krijgt het niet twee keer; ideologie houdt mensen lang bij je. — [[0330 - CIA Spy Leave The USA Before 2030!, Why You Shouldn't Trust Your Gut!, I]] `49:16`
+- Mensen denken dat externe dingen (promotie, partner, geld) innerlijke problemen oplossen; maar het brein verplaatst de doelpalen steeds en blijvend geluk komt daar niet van. — [[0331 - The Male Psychology Doctor “There Is A Crisis Going On With Men!, “We’ve]] `03:06`
+- Extreme ownership is pijnlijk omdat je ego ertegen vecht, maar ook bevrijdend: als de problemen door jou komen, kun jij ze ook oplossen. Zo krijg je controle over je lot. — [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]] `16:38`
+- Ego is zo sterk dat mensen er in de militaire geschiedenis door zijn omgekomen, en in bedrijven maakt het dramatische fouten. — [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]] `1:07:10`
 - Het grote aanbod van 4,2 miljard dollar (terwijl hij 300-400 miljoen zocht) liet zijn ego omhoog komen onderweg naar kantoor; hij vergat de missie en het ging om geld. — [[0619 - Adam Neumann The Real Story Behind WeWork and a $4 Billion Cab Ride]] `1:09:01`
 - Ego is hetzelfde als verlangen: groot verlangen is nodig voor grote dingen, maar als het je overneemt word je blind en maak je meer fouten in een bedrijf waar 98 van de 100 beslissingen goed moeten zijn. — [[0619 - Adam Neumann The Real Story Behind WeWork and a $4 Billion Cab Ride]] `1:10:02`
 - Als de leider zijn koers verliest, verliest iedereen de koers; dat was het begin van het einde dat drie jaar later uitkwam. — [[0619 - Adam Neumann The Real Story Behind WeWork and a $4 Billion Cab Ride]] `1:11:05`
@@ -115,4 +122,4 @@ afleveringen: 23
 - **Meditatie plus gebed**: Zit of loop zonder afleiding → Luister naar de stem van je ego zonder haar te geloven of te volgen → Noteer wat ze zei (bijvoorbeeld 'ik ben waardeloos') → Spreek na afloop een niet-religieus gebed om hulp je eigen waarde te herkennen — [[0116 - Fearne Cotton THIS Is How To Build Confidence & Set Yourself Free]] `59:05`
 
 ## Verwant
-[[Relationships]], [[Resilience]], [[Leadership]], [[Social media]], [[Authenticity]], [[Purpose]], [[Mental health]], [[Parenting]], [[Emotional regulation]], [[Identity]], [[Empathy]], [[Entrepreneurship]], [[Communication]], [[Work-life balance]], [[Happiness]]
+[[Resilience]], [[Relationships]], [[Leadership]], [[Social media]], [[Mental health]], [[Purpose]], [[Parenting]], [[Work-life balance]], [[Emotional regulation]], [[Authenticity]], [[Communication]], [[Entrepreneurship]], [[Empathy]], [[Identity]], [[Motivation]]

@@ -16,4 +16,4 @@ afleveringen: 1
 - Simon gelooft niet in sterktes en zwaktes maar in context: hardop denken is een voordeel op een podium en een nadeel in een teamoverleg. — [[0230 - Simon Sinek Opens Up About His Struggle with Loneliness, Love, Dating!]] `1:00:26`
 
 ## Verwant
-[[Infinite game]], [[Co-creation]], [[Purpose]], [[Accountability]], [[Meditation]], [[Vulnerability]], [[Dating apps]], [[Quarter-life crisis]], [[Relationship compatibility]], [[Victimhood]], [[Trust]], [[Contempt]], [[Oxytocin]], [[Emotional suppression]], [[Mental fitness]]
+[[Oxytocin]], [[Holding space]], [[Purpose]], [[Emotional suppression]], [[Feedback]], [[Loneliness]], [[Communication]], [[Victimhood]], [[Co-creation]], [[Dating apps]], [[ADHD]], [[Accountability]], [[Vulnerability]], [[Trust]], [[Quarter-life crisis]]

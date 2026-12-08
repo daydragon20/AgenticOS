@@ -3,10 +3,10 @@ type: thema
 ---
 # Geluk & welzijn
 
-105 afleveringen.
+114 afleveringen.
 
 ## Kernconcepten
-[[Resilience]], [[Social media]], [[Gratitude]], [[Anxiety]], [[Authenticity]], [[Purpose]], [[Happiness]], [[Grief]], [[Loneliness]], [[Hedonic adaptation]], [[Imposter syndrome]], [[Therapy]], [[Work-life balance]], [[Meditation]], [[Burnout]], [[Identity]], [[Depression]], [[Parenting]], [[Relationships]], [[Addiction]], [[Trauma]], [[Fame]], [[Creativity]], [[Entrepreneurship]], [[Self-awareness]], [[Childhood trauma]], [[Social comparison]], [[Failure]], [[Meaning]], [[Vulnerability]], [[Mental health]], [[Sleep]], [[Leadership]], [[Intrinsic motivation]], [[Mortality]], [[Ego]], [[Boundaries]], [[Money]], [[Comfort zone]], [[Regret]]
+[[Resilience]], [[Social media]], [[Anxiety]], [[Gratitude]], [[Authenticity]], [[Grief]], [[Purpose]], [[Happiness]], [[Loneliness]], [[Hedonic adaptation]], [[Imposter syndrome]], [[Therapy]], [[Burnout]], [[Work-life balance]], [[Meditation]], [[Depression]], [[Parenting]], [[Identity]], [[Trauma]], [[Childhood trauma]], [[Addiction]], [[Creativity]], [[Relationships]], [[Fame]], [[Entrepreneurship]], [[Self-awareness]], [[Vulnerability]], [[Boundaries]], [[Leadership]], [[Social comparison]], [[Failure]], [[Comfort zone]], [[Mortality]], [[Meaning]], [[Mental health]], [[Sleep]], [[Self-esteem]], [[Intrinsic motivation]], [[Ego]], [[Self-compassion]]
 
 ## Afleveringen
 - [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]]
@@ -17,6 +17,15 @@ type: thema
 - [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]]
 - [[0599 - Why Are You Still Letting Fear Control Your Future]]
 - [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]]
+- [[0362 - Wim Hof They’re Lying To You About Disease & Inflammation!]]
+- [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]]
+- [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]]
+- [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]]
+- [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]]
+- [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]]
+- [[0336 - George Heaton (Represent Founder) From My Garden Shed To $100m Business E]]
+- [[0332 - The Relationship Therapist This Statistically Is The Best Age To Get Marr]]
+- [[0321 - Paul Brunson The 7030 Body Shape Is Scientifically The Most Sexy, The ONE]]
 - [[0317 - No. 1 Happiness Expert If Your Friends Get Divorced So Will You! Single F]]
 - [[0306 - Casey Neistat (The Untold Story) I was a homeless dad at 15 & had $200k d]]
 - [[0304 - Mel Robbins Saying These 2 Words Will Fix Your Anxiety! The New Trick For]]

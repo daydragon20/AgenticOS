@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 8
+afleveringen: 10
 ---
 # Mental health stigma
 
-*Komt voor in 8 aflevering(en).*
+*Komt voor in 10 aflevering(en).*
 
 ## Hoe gasten het zien
 - Over depressie praten was lang taboe, zelfs binnen gezinnen. — [[0116 - Fearne Cotton THIS Is How To Build Confidence & Set Yourself Free]]
@@ -14,12 +14,14 @@ afleveringen: 8
 - Zijn moeder schrok toen hij naar een therapeut ging omdat ze dacht dat hij gek was; dat beeld is veranderd. — [[0220 - Romesh Ranganathan There's A Dark Voice In My Head That I've Learnt To Co]]
 - Mannen, zeker zwarte mannen, praten weinig over mentale gezondheid. — [[0268 - will.i.am Opens Up “I Would Have Had Children 10 Years Ago!!!” Guilt, Sha]]
 - In haar gemeenschap werd mentale gezondheid gezien als iets voor witte mensen; ze voelde zich daardoor alleen. — [[0290 - Jada Pinkett Smith (EXCLUSIVE) “I just wanted to stay ALIVE until 4pm!”,]]
+- Zwarte Amerikanen zoeken veel minder vaak hulp voor geestelijke gezondheid dan witte Amerikanen. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]]
 
 ## Advies
 - **Praat open over mentale problemen met mensen die je vertrouwt.** — Schaamte houdt gezinnen stil; openheid haalt het taboe weg en geeft anderen hoop. — [[0185 - David Harewood The Chilling Story Of How A Hollywood Star Lost His Mind]] `1:08:01`
 - **Praat met iemand die je vertrouwt over wat er speelt, voordat je het verbergt.** — Pas als je zegt wat er is, kunnen anderen steun geven; masker en alleen dragen maakt het zwaarder. — [[0214 - Jesse Lingard Reveals The Dark Reality Of Being A World Class Football Pl]] `43:36`
 - **Praat over je mentale dips, ook als je man bent.** — Mannen praten er weinig over; openheid helpt jezelf en anderen. — [[0268 - will.i.am Opens Up “I Would Have Had Children 10 Years Ago!!!” Guilt, Sha]] `46:48`
 - **Praat over mentale klachten ook als je uiterlijk 'alles' hebt, en zoek hulp.** — Uiterlijk succes voorkomt geen innerlijke pijn en schaamte houdt je alleen. — [[0290 - Jada Pinkett Smith (EXCLUSIVE) “I just wanted to stay ALIVE until 4pm!”,]] `01:27:13`
+- **Zoek professionele hulp bij mentale problemen.** — Het stigma is onterecht. — [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]] `49:28`
 
 ## Inzichten
 - Ook in haar familie speelde depressie (haar moeder en grootmoeder) maar werd er niet over gesproken; haar moeder schreef binnen 10 minuten een stuk toen ze erom vroeg. — [[0116 - Fearne Cotton THIS Is How To Build Confidence & Set Yourself Free]] `30:32`
@@ -33,6 +35,8 @@ afleveringen: 8
 - Zwarte mannen praten weinig over mentale gezondheid; Will schreef daarom het nummer Be Nice om anderen te helpen en zichzelf te herinneren aan zijn eigen dip. — [[0268 - will.i.am Opens Up “I Would Have Had Children 10 Years Ago!!!” Guilt, Sha]] `46:48`
 - Het lichaam gaf signaal dat ze niet kon blijven doorgaan; ze voelde zich alleen omdat mentale gezondheid als iets voor witte mensen werd gezien. — [[0290 - Jada Pinkett Smith (EXCLUSIVE) “I just wanted to stay ALIVE until 4pm!”,]] `49:00`
 - Niemand wist waarom ze ongelukkig was en zij zelf schaamde zich ('je hebt alles, waarover ben je ongelukkig?'); er was weinig gesprek over mentale gezondheid. Ze voelde zich 'broken geboren' omdat haar gevoel niet matchte met haar leven. — [[0290 - Jada Pinkett Smith (EXCLUSIVE) “I just wanted to stay ALIVE until 4pm!”,]] `01:27:13`
+- Het verschil in therapiegebruik is groot: er is bijna 100 procent verschil tussen witte en zwarte Amerikanen in het zoeken van geestelijke zorg. Gesprekken met Neil Brennan, Pete Davidson en Debbie Brown, en tv-serie Girlfriends, normaliseerden therapie voor hem. ⚠️ — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `58:34`
+- Hulp zoeken voor mentale gezondheid is geen zwakte; het stigma bestaat niet bij een gebroken bot. — [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]] `49:28`
 
 ## Verwant
-[[Parenting]], [[Creativity]], [[Authenticity]], [[Depression]], [[Therapy]], [[Grief]], [[Entrepreneurship]], [[Resilience]], [[Purpose]], [[Career]], [[Validation]], [[Anxiety]], [[Childhood trauma]], [[Happiness]], [[Relationships]]
+[[Parenting]], [[Depression]], [[Grief]], [[Resilience]], [[Authenticity]], [[Anxiety]], [[Therapy]], [[Creativity]], [[Career]], [[Entrepreneurship]], [[Relationships]], [[Childhood trauma]], [[Social media]], [[Purpose]], [[Validation]]

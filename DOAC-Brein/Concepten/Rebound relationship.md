@@ -16,4 +16,4 @@ afleveringen: 1
 - Een rebound-relatie kan het rouwproces omzeilen maar is zelden goed: je hebt tijd nodig om te herstellen zodat je er klaar voor bent als je iemand anders ontmoet. — [[0104 - Life Changing Lessons From 100 Of The World’s Greatest Minds]] `37:09`
 
 ## Verwant
-[[Performance]], [[Happiness equation]], [[Cognitive bias]], [[Radical acceptance]], [[Therapy]], [[Vulnerability]], [[Grief]], [[Personal responsibility]], [[Decision-making]], [[Consistency]], [[Confidence]], [[Neuroplasticity]], [[Self-esteem]], [[Chimp model]], [[Innovation]]
+[[Neuroplasticity]], [[Radical acceptance]], [[Visualization]], [[Perception]], [[Chimp model]], [[Innovation]], [[Grief]], [[Comparison]], [[Performance]], [[Fixed mindset]], [[Isolation]], [[One degree of change]], [[Optimism]], [[Consistency]], [[Motivation]]

@@ -17,4 +17,4 @@ afleveringen: 1
 - Prijs kinderen voor inzet en proces ('ik vind die kleurencombinatie mooi') in plaats van talent ('je bent de nieuwe Picasso'). Dat richt hun motivatie op de reis die nodig is om te groeien en maakt ze minder kwetsbaar bij kritiek. — [[0084 - World Leading Mindset Expert How To Reach Your Full Potential - Matthew S]] `01:28:32`
 
 ## Verwant
-[[Minimum viable product]], [[Psychological safety]], [[Meaning]], [[Ego]], [[Complacency]], [[Hypothesis testing]], [[Proactivity]], [[Blind spots]], [[Deliberate practice]], [[Training]], [[Skill acquisition]], [[Wisdom of the crowd]], [[Open-mindedness]], [[Leadership]], [[Forecasting]]
+[[Proactivity]], [[Meetings]], [[Hierarchy]], [[Mental health]], [[Fame]], [[Public speaking]], [[Complex problems]], [[Innovation]], [[Six Sigma]], [[Intrinsic motivation]], [[Ego]], [[Feedback]], [[Due process]], [[Comparison]], [[Conformity]]

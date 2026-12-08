@@ -17,4 +17,4 @@ afleveringen: 1
 - Sneller werken lost het aanbod niet op, want er is een effectief oneindig aantal e-mails, eisen en kansen. Daarom is Stephanie Browns advies te experimenteren met vertragen tot de snelheid die dingen echt kosten. — [[0125 - How To Finally Stop Procrastinating Oliver Burkeman]] `59:11`
 
 ## Verwant
-[[Meaning]], [[Positive thinking]], [[Mortality]], [[Deferred happiness]], [[Passion]], [[Cosmic insignificance]], [[Time management]], [[Impostor syndrome]], [[Procrastination]], [[Fixed mindset]], [[Distraction]], [[Impatience]], [[Attention]], [[Patience]], [[Radical incrementalism]]
+[[Efficiency trap]], [[Cosmic insignificance]], [[Middling priorities]], [[Procrastination]], [[Fixed mindset]], [[Deferred happiness]], [[Radical incrementalism]], [[Distraction]], [[Self-awareness]], [[Prioritisation]], [[Finitude]], [[Perfectionism]], [[Impatience]], [[Mortality]], [[Productivity]]

@@ -15,4 +15,4 @@ afleveringen: 1
 - Ondernemerschap is niet voor iedereen; moed is functioneren met angst, besluiten op 70% en met eigen geld spelen. Een intrapreneur speelt in Vegas met andermans fiches. Er zijn serial entrepreneurs (bouwen en flippen) en langespelers die één bedrijf laten groeien tot overname. — [[0151 - Dermalogica Founder Building A Billion Dollar Business While Looking Afte]] `1:14:52`
 
 ## Verwant
-[[Persistence]], [[Self-love]], [[Insomnia]], [[Brand]], [[Product design]], [[Purpose]], [[Sacrifice]], [[Therapy]], [[Relationship]], [[Self-funding]], [[Grief]], [[Marketing]], [[Boundaries]], [[Customer loyalty]], [[Financial independence]]
+[[Exit strategy]], [[Succession]], [[Purpose]], [[Feedback]], [[Grief]], [[Validation]], [[Self-care]], [[Boundaries]], [[Courage]], [[Disruption]], [[Self-awareness]], [[Parenting]], [[Friendship]], [[Career]], [[Leadership]]

@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 62
+afleveringen: 72
 ---
 # Social media
 
-*Komt voor in 62 aflevering(en).*
+*Komt voor in 72 aflevering(en).*
 
 ## Hoe gasten het zien
 - Toont alleen de gefilterde hoogtepunten, geen tweede dimensie; authenticiteit resoneert daarom sterk. — [[0002 - E2 Happiness, Meditation & Weird Wins]]
@@ -60,6 +60,14 @@ afleveringen: 62
 - Kan ongemerkt angst en onrealistische verwachtingen veroorzaken; pauze maakt effect zichtbaar. — [[0299 - No.1 Neuroscientist NEW Research Explains Why Life, Work & Your Sex Life]]
 - Sociale media en kinderen: oorzaak van mentale gezondheidsproblemen en eetstoornissen volgens Neistat. — [[0306 - Casey Neistat (The Untold Story) I was a homeless dad at 15 & had $200k d]]
 - TikTok laat hem onbekend talent ontdekken en rechtstreeks reageren; het verdrijft poortwachters. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]]
+- Begon als verbinding maar draait om aandacht en advertenties met sensationele inhoud, niet om echte momenten tussen mensen. — [[0325 - Hinge Dating App CEO Everyone Said Hinge Was A TERRIBLE idea! The 7 Love]]
+- Volgens de gast een versterker van bestaand narcisme en vooral van vulnerable narcissism, geen schepper. — [[0329 - The Narcissism Doctor 1 In 6 People Are Narcissists!, Are Narcissists Bet]]
+- Onbegrensde invasieve soort die vergelijking, FOMO en lichaamsdysmorfie voedt. — [[0331 - The Male Psychology Doctor “There Is A Crisis Going On With Men!, “We’ve]]
+- Online zijn is voor hem een recept voor ongeluk; minder schermtijd en meer echte mensen helpen. — [[0339 - Tim Dillon (Comedian) The Boomers Are A Selfish Generation!. Gen Z Has Ex]]
+- Ze checkte reacties als een ochtendkrant, stopte cold turkey na haar eerste verlies en vindt het ongezond. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]]
+- Gekoppeld aan meer angst en depressie, vooral bij jonge meisjes, deels via vergelijking, stress en verdringing van echte contacten. — [[0353 - The Exercise Neuroscientist The Shocking Link Between Exercise And Dement]]
+- Maakt mensen hun eigen oordeel kwijt en laat hen hun leven op online relaties richten; Charlamagne ziet het als hamer, niet als god. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]]
+- Passief consumeren kan ongelukkig maken; gebruik met intentie, gemeenschap en leren is beter. — [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]]
 - Voorbeeld van goedbedoelde technologie met onbedoelde schadelijke gevolgen. — [[0592 - Billionaire's WARNING I'm SELLING. The Crash Is Already Here!]]
 
 ## Advies
@@ -128,6 +136,13 @@ afleveringen: 62
 - **Behandel je tijd als kapitaal en verdeel je online uren opnieuw.** — Jongeren hebben weinig geld maar veel tijd. — [[0286 - The Relationships Professor “This Is An Emergency!” The Number Of Men Hav]] `22:56`
 - **Doe een experiment in leven: neem een pauze van iets om het effect te zien.** — Je merkt schadelijke invloeden pas als je stopt. — [[0299 - No.1 Neuroscientist NEW Research Explains Why Life, Work & Your Sex Life]] `1:25:45`
 - **Gebruik platforms als TikTok om je werk te laten zien en reageer persoonlijk op makers.** — De gatekeeper is verdwenen; het publiek kiest. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]] `1:20:54`
+- **Besteed minder tijd online en zoek echte mensen en echte plekken op.** — Online zijn en piekeren over dingen die je niet kunt beheersen is een recept voor ongeluk; echte menselijke interactie verbetert je mentale gezondheid sterk. — [[0339 - Tim Dillon (Comedian) The Boomers Are A Selfish Generation!. Gen Z Has Ex]] `1:05:21`
+- **Stop met dagelijks reacties en tags op sociale media controleren als je er emotioneel afhankelijk van bent.** — Ze gaf er te veel waarde aan voor haar emotionele toestand; het hielp haar los te komen van externe bevestiging. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]] `1:11:18`
+- **Doe een telefoondetox van twee weken als je verslaafd bent aan je telefoon.** — Je leert opnieuw alleen te zijn met je gedachten, en scherpt creativiteit en echte verbinding. — [[0353 - The Exercise Neuroscientist The Shocking Link Between Exercise And Dement]] `56:42`
+- **Blokkeer de ruis van anderen en vorm je eigen oordeel.** — Je oordeel wordt anders gestuurd door sociale media. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `1:04:49`
+- **Gebruik je telefoon als gereedschap en niet als god.** — Online lezen over wat anderen van je vinden voedt pijn en onzekerheid. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `1:28:16`
+- **Zet je telefoon op bepaalde tijden uit en kijk niet naar social media vlak voor het slapen.** — Voortdurend reacties checken veroorzaakt angst en verstoort herstel en slaap. — [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]] `54:42`
+- **Gebruik social media actief voor gemeenschap en leren, niet passief.** — Passief gebruik maakt ongelukkig. — [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]] `55:44`
 
 ## Inzichten
 - Als je je verhaal naar buiten brengt, werkt authentiek en ongefilterd het sterkst: social media toont alleen één dimensie (de hoogtepunten, niet de avond onder het dekbed), dus wie ook de tweede dimensie laat zien, raakt mensen harder dan gescript materiaal. — [[0002 - E2 Happiness, Meditation & Weird Wins]] `00:54`
@@ -282,11 +297,37 @@ afleveringen: 62
 - Zijn dochter van acht mag video's maken maar niet delen en heeft een account zonder volgers; ouders volgen het niet, zodat ze niet leert dat likes de reden zijn. Hij maakt zich zorgen over sociale media voor kinderen: mentale gezondheid en eetstoornissen. — [[0306 - Casey Neistat (The Untold Story) I was a homeless dad at 15 & had $200k d]] `52:15`
 - TikTok is voor hem een gemeenschap van makers: hij ontdekt talent dat de oude labelstructuur nooit zou zien en schrijft ze persoonlijk; beroemdheden horen er alleen thuis als ze begrijpen dat het over de makers gaat. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]] `1:20:54`
 - De muziekindustrie is nog altijd een live business, maar labels tekenen nu acts die nooit buiten hun slaapkamer hebben opgetreden. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]] `1:25:37`
+- Sociale netwerken beloofden verbinding maar werden mediabedrijven, omdat influencers en sensationele inhoud meer aandacht en advertentietijd opleveren dan echte momenten met vrienden. Hinge wil een bedrijf blijven over één-op-één intieme verbinding. — [[0325 - Hinge Dating App CEO Everyone Said Hinge Was A TERRIBLE idea! The 7 Love]] `50:46`
+- Eenzaamheid groeit omdat tijd met vrienden in het echt over 20 jaar bijna volledig is verdrongen door digitale media; doomscrollen vervangt gesprekken. — [[0325 - Hinge Dating App CEO Everyone Said Hinge Was A TERRIBLE idea! The 7 Love]] `1:08:13`
+- Sociale media creëren geen narcisten, want narcisme is een ontwikkelingsfenomeen vanaf de kindertijd, maar zijn een versneller voor wie het al heeft en een megafoon voor bevestiging zonder het huis uit te hoeven. — [[0329 - The Narcissism Doctor 1 In 6 People Are Narcissists!, Are Narcissists Bet]] `27:33`
+- Sociale media verergeren vulnerable narcisme (wrok bij het zien van andermans mooie leven; de internettrol) en laten niet-narcistische mensen zich minderwaardig voelen. Gewoon vakantiefoto's posten of communiceren maakt niemand narcistisch. — [[0329 - The Narcissism Doctor 1 In 6 People Are Narcissists!, Are Narcissists Bet]] `30:09`
+- Social media laat de mooiste mensen zien, waardoor je brein dat als normaal gaat zien en je je lelijk voelt. Het toont ook iedereen als feestend omdat je 365 mensen ziet die elk één verjaardag per jaar hebben; dat voedt FOMO. — [[0331 - The Male Psychology Doctor “There Is A Crisis Going On With Men!, “We’ve]] `42:19`
+- Technologie is niet kwaad maar onbegrensd, zoals vuur dat we nog moeten leren beheersen; het antwoord is regulering plus training van het eigen zelf, niet vluchten. — [[0331 - The Male Psychology Doctor “There Is A Crisis Going On With Men!, “We’ve]] `45:26`
+- Mannen hebben hoge verwachtingen over uiterlijk, aangewakkerd door gefilterde social-mediabeelden; vrouwen hebben criteria die niet menselijk zijn, deels vermengd met feminisme. — [[0332 - The Relationship Therapist This Statistically Is The Best Age To Get Marr]] `25:53`
+- Celebrity-podcasts mislukken volgens Tim omdat veel beroemdheden door bureaus, juristen en pr zijn gevormd; wie al zijn gedachten door zo'n filter haalt, heeft weinig te zeggen voor een uur microfoon. ⚠️ — [[0339 - Tim Dillon (Comedian) The Boomers Are A Selfish Generation!. Gen Z Has Ex]] `36:49`
+- Veel tijd online, in je hoofd zitten en piekeren over dingen die je niet kunt beheersen is een recept voor ongeluk. Een wandeling, het strand of een boek heeft meer waarde dan eindeloos scrollen, en echte menselijke interactie verbetert de mentale gezondheid sterk. — [[0339 - Tim Dillon (Comedian) The Boomers Are A Selfish Generation!. Gen Z Has Ex]] `1:05:21`
+- Tim stelt dat techbedrijven ontkennen dat hun apps schade doen terwijl iedereen, ook de kinderen, weet hoe toxisch het is; hij ziet er het effect van bij jongeren. ⚠️ — [[0339 - Tim Dillon (Comedian) The Boomers Are A Selfish Generation!. Gen Z Has Ex]] `1:06:24`
+- Na haar eerste verlies stopte ze cold turkey met het dagelijks lezen van reacties en tags, omdat ze te veel emotionele waarde aan de internetreacties hechtte. Een publiek bij wrestling is als een live commentaarsectie, en ze was gelukkigst als heel (de slechterik) die het publiek niet probeerde te behagen. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]] `1:11:18`
+- Social media is niet gelijk aan face-to-face contact. Grote stijging van gebruik correleert met veel meer depressie en angst, vooral bij jonge meisjes sinds smartphones. Psychologische stress laat stresshormoon vrij, dat bij te hoge en constante niveaus eerst verbindingen beschadigt en later cellen doodt. — [[0353 - The Exercise Neuroscientist The Shocking Link Between Exercise And Dement]] `52:33`
+- Het probleem van telefoonverslaving is vooral wat je ervoor opoffert: slaap, sociale contacten en beweging. Het trekt aan de gokkast-dopamine, beperkt het hersengroeipotentieel en vervangt echt contact niet. — [[0353 - The Exercise Neuroscientist The Shocking Link Between Exercise And Dement]] `54:38`
+- Alleen kunnen zijn met je gedachten is de kern van meditatie. Suzuki merkt dat ze creatiever is als ze dat doet en dat het moeilijker wordt als ze meer sociale media gebruikt; fantasie hangt ook van de hippocampus af. — [[0353 - The Exercise Neuroscientist The Shocking Link Between Exercise And Dement]] `58:17`
+- Alledaagse angst nam toe voor de pandemie; in de pandemie steeg angst wereldwijd met ongeveer 20 procent. Bij jonge meisjes via social media nog sterker; vergelijking, zoals studenten die hun rang direct zien, speelt mee. ⚠️ — [[0353 - The Exercise Neuroscientist The Shocking Link Between Exercise And Dement]] `1:02:27`
+- Als je niet eerlijk wordt tegen jezelf, sterf je als leugenaar. Veel mensen liegen tegen zichzelf en brengen die leugens ongevraagd naar anderen, uit onzekerheid of angst, en social media versterkt dat. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `02:34`
+- Slimme, hoogopgeleide mensen verliezen zichzelf aan social media; hun denken wordt door het platform gestuurd en ze zijn meer met online relaties bezig dan met echte. Wie zich zo laat sturen heeft een lage emotionele intelligentie. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `1:02:44`
+- Zijn eigen oordeel vormen vraagt afstand: hij luistert een album vijf, zes keer en blokkeert de mening van anderen. Wie op social media reageert op wat anderen over hem zeggen, bewatert de tuin van een ander en blijft zelf stilstaan. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `1:04:49`
+- Hij noemt de internet in American Gods een god die gevoed wordt door de zeven hoofdzonden. Wie zijn wil aan het internet geeft, wordt daar ook door gevoed, wat angst, onzekerheid en depressie verklaart. Zie je telefoon als gereedschap, zoals een hamer die je niet de hele dag in je hand houdt. ⚠️ — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `1:27:45`
+- Elke negatieve reactie lezen gaf hem angst en dwangmatig controleren: constant fight-or-flight, geen rust, herstel of goede slaap. — [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]] `51:34`
+- Kijk alleen naar reacties als er waarde in zit en met intentie; passief consumeren maakt ongelukkig, gebruik voor gemeenschap en leren niet (verwijzing naar Waldinger). — [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]] `54:42`
+- Zijn eerste maatschappelijke ingreep: telefoons uit scholen en sociale media reguleren zoals sigaretten, vapen en alcohol (in lijn met Jonathan Haidt). — [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]] `1:21:19`
+- Wie privéleven online deelt, leidt patiënten en kijkers af van gezondheid; hij houdt het daarom grotendeels privé. — [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]] `1:22:53`
+- Zijn virale verhaal over een noodgeval tijdens een vlucht leidde tot een verzoek van de senaat; hij schat dat nu ongeveer 70% van de vliegtuigen epinefrine-auto-injectors aan boord heeft. ⚠️ — [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]] `1:33:12`
+- Hij ziet pesten toenemen door social media en mensen die denken dat bezit hen gelukkig maakt; hij heeft zowel rijk als arm gekend en geld is niet alles. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `1:50:51`
 
 ## Protocollen
 - **Omgaan met een negatieve reactie online**: Reageer niet direct; wacht 24 uur → Bespreek het met iemand die niet op sociale media zit of een therapeute-vriend → Vraag je af welke pijn de ander heeft die zo reageert → Demp reacties op virale berichten de eerste 48 uur en cureer je feed → Reageer alleen kalm en feitelijk als het je integriteit raakt — [[0077 - Elizabeth Day Opens Up About Heartbreak, Miscarriage & Failure]] `11:56`
 - **Briefje dat je niet verstuurt**: Als iemand je boos maakt, open dan je notities-app. → Schrijf je reactie alsof je een brief aan de ander schrijft. → Verstuur niets en laat het los. — [[0083 - Liam Payne Opens Up About His Darkest Moments, Failed Relationships & Ent]] `13:27`
 - **Audit van je leven**: Stap na het gesprek terug en loop de mensen langs met wie je tijd doorbrengt. → Kijk naar familie, vrienden en iedereen die je volgt. → Vraag per persoon of die je onzekerheid triggert voor eigenbelang. → Snijd een uur negativiteit weg en voeg een uur positiviteit toe. — [[0207 - Gary Vee’s Emotional Confession About His Success & Family!]] `37:58`
+- **Eigen oordeel behouden tegenover social media**: Luister of lees zelf meerdere keren → Vorm je eigen mening en let op wat je geest je zegt → Blokkeer berichten die je mening willen sturen → Doe meditatie om je gedachten helder te houden — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `1:04:49`
 
 ## Verwant
-[[Parenting]], [[Resilience]], [[Authenticity]], [[Relationships]], [[Mental health]], [[Anxiety]], [[Happiness]], [[Creativity]], [[Work-life balance]], [[Therapy]], [[Leadership]], [[Depression]], [[Entrepreneurship]], [[Purpose]], [[Gratitude]]
+[[Parenting]], [[Resilience]], [[Authenticity]], [[Relationships]], [[Mental health]], [[Therapy]], [[Anxiety]], [[Happiness]], [[Grief]], [[Creativity]], [[Depression]], [[Loneliness]], [[Work-life balance]], [[Leadership]], [[Entrepreneurship]]

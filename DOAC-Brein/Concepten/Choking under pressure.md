@@ -13,4 +13,4 @@ afleveringen: 1
 - Een penalty is in training bijna altijd raak; met publiek verandert fysiek niets. Het zit allemaal tussen de oren, en dat kun je trainen. — [[0115 - The “Winning Expert” How To Become The Best You Can Be Sir David Brailsfo]] `43:33`
 
 ## Verwant
-[[Performance]], [[CORE model]], [[Decision making]], [[Intrinsic motivation]], [[Emotional hijack]], [[Empathy]], [[Process vs outcome]], [[Marginal gains]], [[First principles thinking]], [[Success and complacency]], [[Team culture]], [[Fear of failure]], [[Mortality awareness]], [[Resilience]], [[Core values]]
+[[Emotional hijack]], [[Intrinsic motivation]], [[Performance]], [[Success and complacency]], [[Self-awareness]], [[Ownership]], [[Compound interest]], [[Resilience]], [[Team culture]], [[Core values]], [[Habit formation]], [[Decision making]], [[Fear of failure]], [[First principles thinking]], [[Mental skills training]]

@@ -14,4 +14,4 @@ afleveringen: 1
 - Metformine werkt deels zoals beweging, maar Perlmutter ziet liever beweging; de TAME-studie (Nir Barzilai, ±70 miljoen dollar) vindt geen financiering. Steven wijst op nadelen: metformine kan de voordelen van beweging dempen en B12-tekort geven; in Sinclairs ranglijst stond beweging bovenaan. ⚠️ — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `1:26:34`
 
 ## Verwant
-[[APOE4]], [[Microglia]], [[Gluten]], [[Alcohol]], [[Sleep]], [[Omega-3]], [[Myokines]], [[Ultra-processed food]], [[Synaptic pruning]], [[Insulin resistance]], [[Prefrontal cortex]], [[Homocysteine]], [[Dementia]], [[Ketogenic diet]], [[Social connection]]
+[[Oxytocin]], [[Myokines]], [[Alcohol]], [[Homocysteine]], [[Exercise]], [[Ketogenic diet]], [[Visceral fat]], [[Continuous glucose monitor]], [[Gamma oscillation]], [[Social connection]], [[APOE4]], [[Sleep]], [[Microglia]], [[Gluten]], [[Alzheimer's disease]]

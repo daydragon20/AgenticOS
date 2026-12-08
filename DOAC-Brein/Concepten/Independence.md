@@ -56,4 +56,4 @@ afleveringen: 8
 - Hij was dankbaar dat niemand in hem geloofde, want daardoor bleef het product van hem. — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]] `1:16:25`
 
 ## Verwant
-[[Resilience]], [[Mental health]], [[Relationship]], [[Authenticity]], [[Work-life balance]], [[Communication]], [[Therapy]], [[Trust]], [[Money]], [[Hiring]], [[Grief]], [[Leadership]], [[Mindfulness]], [[Trauma]], [[Avoidance]]
+[[Resilience]], [[Mental health]], [[Communication]], [[Authenticity]], [[Work-life balance]], [[Relationship]], [[Trust]], [[Therapy]], [[Money]], [[Grief]], [[Hiring]], [[Leadership]], [[Mindfulness]], [[Avoidance]], [[Self-awareness]]

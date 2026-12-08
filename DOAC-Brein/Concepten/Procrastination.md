@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 14
+afleveringen: 16
 ---
 # Procrastination
 
-*Komt voor in 14 aflevering(en).*
+*Komt voor in 16 aflevering(en).*
 
 ## Hoe gasten het zien
 - Overdenken en alle antwoorden willen voor je begint is het grootste risico bij starten. — [[0060 - Lessons From 50 Of The Worlds Greatest Minds with Jake Humphrey]]
@@ -16,6 +16,7 @@ afleveringen: 14
 - Wachten tot alles perfect is houdt je tegen; begin rommelig en leer onderweg. — [[0184 - World Leading Life Coach 3 Steps To Figuring Out ANYTHING You Want Marie]]
 - Steven noemt het vermijden als gevolg van psychologisch ongemak dat je wilt ontlopen. — [[0221 - Richard Hammond The heartbreaking conversation that I am STILL avoiding!]]
 - Uitstellen is een manier om psychologisch ongemak van een taak te ontlopen, geen tijdbeheersprobleem. — [[0249 - No.1 Habit & Procrastination Expert We've Got ADHD Wrong! Break Any Habit]]
+- Gematigd uitstellen kan creativiteit verhogen via incubatie en afstand, maar alleen als je intrinsiek gemotiveerd bent; vaak ontwijk je negatieve emoties, niet de moeite zelf. — [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]]
 - Bij artiesten vooral angst om te publiceren; hoe langer je wacht, hoe zwaarder de verwachting wordt. — [[0617 - How Do You Know When Your Art Is Actually Finished]]
 
 ## Advies
@@ -38,6 +39,9 @@ afleveringen: 14
 - **Plan zorgtijd in je agenda.** — Ongeveer 9 van de 10 zorgen verdwijnen; de ene echte krijgt aandacht. — [[0249 - No.1 Habit & Procrastination Expert We've Got ADHD Wrong! Break Any Habit]] `20:37`
 - **Begin elke taak met een kleine simpele stap.** — Het Zeigarnik-effect trekt je naar afronding; een verward brein doet niets. — [[0259 - The Brain Coach To The World's Top Leaders & Billionaires! 10 Steps To Ne]] `1:30:07`
 - **Gebruik memento mori om te prioriteren en uitstel te doorbreken.** — We stellen uit en verwaarlozen onze gezondheid omdat we denken dat we eeuwig leven. — [[0275 - The Discipline Expert The 4 Surprising & Easy Habits ALL High Achievers H]] `1:02:31`
+- **Zie uitstellen als een signaal en onderzoek welke emoties erachter zitten.** — Je ontwijkt negatieve emoties, niet inspanning; een deel uitstel is creatief nuttig. — [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]] `17:11`
+- **Gebruik gematigd uitstel voor creatief werk.** — Incubatie en afstand verhogen creativiteit. — [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]] `15:04`
+- **Beperk onderzoek en begin snel met gerichte oefening.** — De vaardigheid ontstaat in oefening. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `1:49:38`
 
 ## Inzichten
 - Steven: het grootste risico bij een bedrijf of podcast is dat je nooit begint en denkt dat je alle antwoorden vooraf nodig hebt. Hij begon op zijn 18e zonder geld en googelde drie maanden hoe je een website bouwt. — [[0060 - Lessons From 50 Of The Worlds Greatest Minds with Jake Humphrey]] `1:05:40`
@@ -75,6 +79,11 @@ afleveringen: 14
 - Een hobby die professioneel wordt kost plezier, omdat er nu stakes en ongemakkelijke bijtaken bij komen. — [[0249 - No.1 Habit & Procrastination Expert We've Got ADHD Wrong! Break Any Habit]] `40:15`
 - Het Zeigarnik-effect: een gestarte taak blijft open staan en trekt je naar afronding. Wie uitstelt kan dus gewoon ergens beginnen; de open lus brengt je in beweging, zoals series suspense gebruiken. — [[0259 - The Brain Coach To The World's Top Leaders & Billionaires! 10 Steps To Ne]] `1:17:44`
 - Memento mori: we stellen uit en verwaarlozen onze gezondheid omdat we denken dat we eeuwig leven. Je hebt al een terminale diagnose vanaf je geboorte; leven in ontkenning daarvan verspilt je leven. Marcus herinnerde zichzelf eraan na zes kinderen te hebben begraven; wij leven in een nog beschutter bubbel. — [[0275 - The Discipline Expert The 4 Surprising & Easy Habits ALL High Achievers H]] `1:02:01`
+- Sommige van de beste originelen zijn procrastinators die hun beste idee afwachten in plaats van het eerste meteen uit te voeren, terwijl ze toetsen en itereren. — [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]] `12:58`
+- Mensen die een beetje uitstellen zijn creatiever dan mensen die nooit of altijd uitstellen (survey met leidinggevenden en experimenten met grappige video's). Mechanismen: incubatie van ideeën en afstand om te herformuleren. — [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]] `14:02`
+- Uitstellen werkt alleen creatief als je intrinsiek gemotiveerd bent voor het probleem (je zit vast of wilt eerst 10-12 ideeën), niet als je je verveelt of er niet om geeft. — [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]] `15:04`
+- Volgens onderzoek van Fuschia Sirois ontwijk je bij uitstellen niet inspanning maar negatieve emoties (frustratie, verwarring, verveling, angst); veel uitstelgedrag komt voort uit angst om niet goed genoeg te zijn. — [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]] `17:11`
+- Doe slechts genoeg onderzoek voor context en begin dan met gerichte oefening; de vaardigheid ontstaat in oefenen, niet in onderzoeken. Veel mensen blijven in onderzoek hangen uit ongemak. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `1:49:06`
 - Perfectionisten werken door omdat het beter moet worden (Tom Petty werkte 2,5 jaar aan Wildflowers); uitstellers wachten uit angst om te publiceren en hoe langer ze wachten, hoe zwaarder de verwachting. — [[0617 - How Do You Know When Your Art Is Actually Finished]] `2:27:29`
 
 ## Protocollen
@@ -84,4 +93,4 @@ afleveringen: 14
 - **Zorgtijd**: Schrijf de zorg of sensatie op een briefje → Ga direct terug naar de taak → Plan zorgtijd in je agenda → Bekijk de briefjes en besluit wat echt aandacht nodig heeft — [[0249 - No.1 Habit & Procrastination Expert We've Got ADHD Wrong! Break Any Habit]] `20:37`
 
 ## Verwant
-[[Purpose]], [[Social media]], [[Authenticity]], [[Creativity]], [[Mindfulness]], [[Decision making]], [[Anxiety]], [[Perspective]], [[Regret]], [[Resilience]], [[Burnout]], [[Sleep]], [[Perfectionism]], [[Imposter syndrome]], [[Mindset]]
+[[Purpose]], [[Creativity]], [[Authenticity]], [[Resilience]], [[Decision making]], [[Regret]], [[Social media]], [[Perfectionism]], [[Mindfulness]], [[Communication]], [[Anxiety]], [[Perspective]], [[Burnout]], [[Sleep]], [[Habit]]

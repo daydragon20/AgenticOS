@@ -46,4 +46,4 @@ afleveringen: 9
 - Vergelijken is appels en peren: Michael Jackson is beter in Michael Jackson, Prince in Prince. Wie wat je het liefst hoort is aan jou; competitie tussen kunstenaars is een rare gedachte. — [[0617 - How Do You Know When Your Art Is Actually Finished]] `34:10`
 
 ## Verwant
-[[Resilience]], [[Mental health]], [[Identity]], [[Personal responsibility]], [[Vulnerability]], [[Social media]], [[Failure]], [[Confidence]], [[Growth mindset]], [[Creativity]], [[Cancel culture]], [[Communication]], [[Hedonic adaptation]], [[Intrinsic motivation]], [[Motivation]]
+[[Resilience]], [[Mental health]], [[Vulnerability]], [[Failure]], [[Personal responsibility]], [[Identity]], [[Social media]], [[Growth mindset]], [[Confidence]], [[Communication]], [[Creativity]], [[Cancel culture]], [[Intrinsic motivation]], [[Hedonic adaptation]], [[Motivation]]

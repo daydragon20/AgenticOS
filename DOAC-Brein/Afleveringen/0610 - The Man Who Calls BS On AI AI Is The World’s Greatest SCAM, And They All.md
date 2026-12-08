@@ -22,7 +22,7 @@ concepten:
   - "[[Circular financing]]"
   - "[[Hallucination]]"
   - "[[Agentic AI]]"
-  - "[[Innovator's Dilemma]]"
+  - "[[Innovator's dilemma]]"
   - "[[Dot-com bubble]]"
   - "[[Venture capital]]"
   - "[[Autonomous vehicle]]"
@@ -53,7 +53,7 @@ Zitron stelt dat generatieve AI (LLM's) in de kern een con is: de bedrijven over
 - Kosten dalen niet zoals de Moore's-law-redenering suggereert: de kosten lijken juist te stijgen en ook inferentieleveranciers en GPU-verhuurders lijken niet winstgevend. `16:37` ⚠️ *betwist* — [[GPU]]
 - Microsoft haalde in boekjaar 2026 volgens Bloomberg ongeveer $34,33 miljard aan AI-omzet, waarvan $24,1 miljard van OpenAI, terwijl het $115 miljard capex uitgaf en $175 miljard plant. `18:11` — [[Capital expenditure]], [[Circular financing]]
 - Mensen geloven dat de rijken niet zomaar miljarden verspillen; Zitron noemt dat een cultachtige verering van de rijken en stelt dat rijken vaak door geluk en kansen daar zijn. `19:13` ⚠️ *betwist* — [[AI bubble]]
-- Het Innovator's Dilemma-argument (nieuwe technologie begint slechter, zoals de auto) wijst hij af: er is nu geen kleine startende markt, maar de geballeerde aandacht en geld van elke overheid en wetenschapper; het is niet te vergelijken met 1900. `22:20` ⚠️ *betwist* — [[Innovator's Dilemma]]
+- Het Innovator's Dilemma-argument (nieuwe technologie begint slechter, zoals de auto) wijst hij af: er is nu geen kleine startende markt, maar de geballeerde aandacht en geld van elke overheid en wetenschapper; het is niet te vergelijken met 1900. `22:20` ⚠️ *betwist* — [[Innovator's dilemma]]
 - De kwaliteit van software bij Google, Microsoft, Amazon en Meta gaat volgens hem omlaag; storingen bij GitHub en AWS worden aan AI-gestuurde code gekoppeld, maar hij erkent dat dit moeilijk te kwantificeren is buiten anekdotes. `23:54` ⚠️ *betwist* — [[Generative AI]], [[Hallucination]]
 - Hallucinaties dalen op simpele samenvattingstaken (volgens Steven van 21,8% naar ca. 0,7% volgens de Vectara-ranglijst), maar Zitron wijst erop dat fouten bij complexe taken schadelijker zijn en dat benchmarks op LLM's zijn afgestemd. `26:58` ⚠️ *betwist* — [[Hallucination]]
 - Een fout in output wordt gevaarlijker naarmate je het niet meer zelf kunt controleren: een verkeerd aandelenkoers-bedrag was onschuldig, maar voor een dokterstranscriptie of beleggingsmodel niet. `25:25` — [[Hallucination]]
@@ -196,4 +196,4 @@ Zitron stelt dat generatieve AI (LLM's) in de kern een con is: de bedrijven over
 - The Innovator's Dilemma - Clayton Christensen
 
 ## Concepten
-[[Generative AI]], [[Large language model]], [[AI bubble]], [[Rot-com bubble]], [[Capital expenditure]], [[GPU]], [[Data center]], [[Token]], [[Subsidized pricing]], [[Annualized run rate]], [[Circular financing]], [[Hallucination]], [[Agentic AI]], [[Innovator's Dilemma]], [[Dot-com bubble]], [[Venture capital]], [[Autonomous vehicle]], [[Job displacement]], [[Critical thinking]], [[Open source]], [[Relationships]]
+[[Generative AI]], [[Large language model]], [[AI bubble]], [[Rot-com bubble]], [[Capital expenditure]], [[GPU]], [[Data center]], [[Token]], [[Subsidized pricing]], [[Annualized run rate]], [[Circular financing]], [[Hallucination]], [[Agentic AI]], [[Innovator's dilemma]], [[Dot-com bubble]], [[Venture capital]], [[Autonomous vehicle]], [[Job displacement]], [[Critical thinking]], [[Open source]], [[Relationships]]

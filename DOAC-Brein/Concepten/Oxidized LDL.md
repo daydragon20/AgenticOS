@@ -13,4 +13,4 @@ afleveringen: 1
 - Kate: als het er van buiten gezond uitziet, lijkt alles goed, maar haar baseline-fitness gaf een leeftijd van rond 60-70 en haar oxidized LDL was hoog op 27-jarige leeftijd. — [[0297 - The Anti-Ageing Expert I Have The Erection Of An 18 Year Old!, This Food]] `1:11:06`
 
 ## Verwant
-[[Discipline]], [[Longevity]], [[People pleasing]], [[Social norms]], [[Polyphenol]], [[Sleep]], [[Measurement]], [[Priming]], [[Nocturnal erection]], [[Psychedelics]], [[VO2 max]], [[Superintelligence]], [[NAD]], [[Self-deception]], [[Gene therapy]]
+[[Air quality]], [[People pleasing]], [[Hair loss]], [[Psychedelics]], [[Biological age]], [[Nocturnal erection]], [[Heart rate variability]], [[Priming]], [[Blueprint]], [[Shockwave therapy]], [[Sleep]], [[VO2 max]], [[Parenting]], [[Measurement]], [[Superintelligence]]

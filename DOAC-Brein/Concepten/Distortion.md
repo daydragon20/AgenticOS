@@ -16,4 +16,4 @@ afleveringen: 1
 - Zijn zoektocht naar kennis (zoals CERN) veroorzaakt wat vervorming; met versterking komt vervorming, maar je moet oppassen niet te hard of snel te versterken. — [[0268 - will.i.am Opens Up “I Would Have Had Children 10 Years Ago!!!” Guilt, Sha]] `1:14:45`
 
 ## Verwant
-[[Competition]], [[Generative AI]], [[Relationship]], [[Data ownership]], [[Shame and guilt]], [[Creativity]], [[Education inequality]], [[Mentorship]], [[Artificial intelligence]], [[Fatherhood]], [[Anxiety]], [[Likeness rights]], [[Entrepreneurship]], [[Humility]], [[Fear of judgment]]
+[[Competition]], [[Data ownership]], [[Artificial intelligence]], [[Future thinking]], [[Parenting]], [[Creativity]], [[Fatherhood]], [[Anxiety]], [[Humility]], [[Mentorship]], [[Mental health stigma]], [[ADHD]], [[Likeness rights]], [[Shame and guilt]], [[Entrepreneurship]]

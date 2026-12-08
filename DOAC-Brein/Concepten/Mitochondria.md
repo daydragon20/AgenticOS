@@ -1,14 +1,16 @@
 ---
 type: concept
-afleveringen: 8
+afleveringen: 13
 ---
 # Mitochondria
 
-*Komt voor in 8 aflevering(en).*
+*Komt voor in 13 aflevering(en).*
 
 ## Hoe gasten het zien
 - Cellulaire energiefabrieken die bij te veel glucose in één keer vastlopen, waardoor stress en ontsteking ontstaan en je moe wordt. — [[0243 - The Scary New Research On Sugar & How They Made You Addicted To It! Jessi]]
 - Organellen in cellen die voedsel en zuurstof omzetten in energie (ATP) of bouwstenen; volgens Palmer de unificerende schakel in psychische en metabole ziekte. — [[0319 - Harvard Psychiatrist THIS Food Is Causing The Mental Health Crisis! - Chr]]
+- De celcentrales die energie (ATP) maken; fructose remt drie belangrijke enzymen daarin, waardoor energieproductie stagneert. — [[0351 - The Glucose Expert The Only Proven Way To Lose Weight Fast! Health Expert]]
+- Mitochondriën maken ATP; Mosconi vond met 31P-MRS een soort ATP-crisis in vrouwenhersenen tijdens de overgang. — [[0359 - The Menopause Doctor This Diet Delays Menopause! They're Lying To You Abo]]
 - Cellulaire energiecentrales (ongeveer 1.000 per cel, ruim 5.000 biljoen in het lichaam) die electronen uit voedsel naar zuurstof laten stromen en ook signalen uitwisselen. — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]]
 - Het organel dat via zuurstof efficient energie (ATP) maakt en volgens de gast ook de groei en het lot van de cel bepaalt; schade eraan ligt aan de basis van chronische ziekten. — [[0598 - Cancer Researcher The Overlooked Research Cancer Patients Should Know]]
 - Trainen levert meer, grotere en gezondere mitochondriën plus meer bloed en rode bloedcellen, wat energie vergroot. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]]
@@ -38,6 +40,12 @@ afleveringen: 8
 - Weinig suiker is prima voor gezonde mensen, maar veel suiker over tijd verstoort glucose en mitochondriale functie (oxidatieve stress), wat een neerwaartse spiraal geeft. Oxidatieve stress is een gemeenschappelijk kenmerk bij alle metabole en psychische stoornissen. — [[0319 - Harvard Psychiatrist THIS Food Is Causing The Mental Health Crisis! - Chr]] `1:23:12`
 - Cafeïne blokkeert de adenosinereceptor en stimuleert hersenmetabolisme, wat bij sloomheid kan helpen; te veel kan oxidatieve stress en mitochondriale disfunctie geven. Palmer vergelijkt het met gas en rem: cafeïne, glucose, alcohol en marihuana zijn gas of rem voor cellen en je kunt overschieten. — [[0319 - Harvard Psychiatrist THIS Food Is Causing The Mental Health Crisis! - Chr]] `1:25:15`
 - De mitochondriale theorie van autisme werd voor het eerst in 1985 voorgesteld; sindsdien is veel onderzoek verschenen. Omdat autisme in de VS in 20 jaar vervierdubbelde, kan het niet puur genetisch zijn en speelt de omgeving een rol. — [[0319 - Harvard Psychiatrist THIS Food Is Causing The Mental Health Crisis! - Chr]] `1:29:28`
+- Vasten verbetert bloedsuikerregeling, bouwt nieuwe mitochondriën, verlaagt ontsteking en activeert celopruiming (autofagie). Dit is evolutionair: onze voorouders kenden periodes van feest en hongersnood. — [[0341 - The Longevity Expert The Truth About Ozempic, The Magic Weight Loss Drug]] `43:20`
+- Rood licht (photobiomodulation) verlaagt ontsteking, verbetert microcirculatie, laat mitochondriën zuurstof opnemen en nitric oxide afgeven; hij zegt dat het collageen, elastine en angiogenese verbetert en dat het speeksel-nitric-oxidestrips verhoogt. Hij noemt Joe Rogan als voorbeeld van betere ogen en huid. ⚠️ — [[0344 - World No. 1 Biohacking Expert I Tested 100,000 People's DNA. This Diet Wi]] `1:05:25`
+- Het UCSF-onderzoek met 43 kinderen toonde dat suiker uit hun dieet halen (bij gelijkblijvend gewicht en calorieen) in 10 dagen bloeddruk, glucose, insuline en lactaat verbeterde, ook al aten ze slecht voedsel. Fructose-toxiciteit staat dus los van calorieen. — [[0351 - The Glucose Expert The Only Proven Way To Lose Weight Fast! Health Expert]] `20:39`
+- Glucose stimuleert twee mitochondriale enzymen; fructose remt er drie (onder meer AMP-kinase en CPT1) en remt zo de ATP-productie. Het levert wel warmte (calorieen) maar geen bruikbare cellulaire energie. — [[0351 - The Glucose Expert The Only Proven Way To Lose Weight Fast! Health Expert]] `37:59`
+- Met 31P-magnetische resonantiespectroscopie vond haar team een ATP-crisis in de hersenen: ATP wordt minder gemaakt of te snel verbruikt, dus de hersenen kunnen de vraag niet bijhouden. — [[0359 - The Menopause Doctor This Diet Delays Menopause! They're Lying To You Abo]] `41:38`
+- Kinderen hebben een mitochondriële basis die deels wordt bepaald door hoe actief ze als kind zijn; kinderen leren van wat ouders voordoen. — [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]] `25:29`
 - Je bent de energie die door je lichaam stroomt: het verschil tussen een lijk en een levend, bewust mens is de stroom van energie, niet het fysieke materiaal. — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]] `10:18`
 - Mitochondria zetten voedsel en zuurstof om: electronen uit voedsel stromen naar zuurstof, wat water, ATP, warmte en signalen oplevert. De warmte van je lichaam komt van mitochondria. — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]] `07:12`
 - Mitochondria maken niet alleen ATP maar fungeren als een gedistribueerd brein in de cel: ze ontvangen en sturen signalen over energie, stress en gevaar. — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]] `15:28`
@@ -69,4 +77,4 @@ afleveringen: 8
 - **Metabole flexibiliteit via ketose**: Vast af en toe een dag, twee dagen of één maaltijd. → Eet in die periode zeer koolhydraatarm (weinig koolhydraten, goede vetten zoals olijfolie, noten en zaden). → Doel: snel in ketose kunnen komen zonder weken aanpassing. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `1:38:53`
 
 ## Verwant
-[[Sleep]], [[Exercise]], [[Insulin resistance]], [[Inflammation]], [[Alzheimer's disease]], [[Cortisol]], [[Caffeine]], [[Ultra-processed food]], [[Ketogenic diet]], [[Omega-3]], [[Protein]], [[Fat loss]], [[Insulin]], [[Fiber]], [[Lang leven & veroudering]]
+[[Sleep]], [[Insulin resistance]], [[Exercise]], [[Inflammation]], [[Cortisol]], [[Ultra-processed food]], [[Omega-3]], [[Alzheimer's disease]], [[Fiber]], [[Protein]], [[Caffeine]], [[Purpose]], [[GLP-1]], [[Insulin]], [[Ketogenic diet]]

@@ -27,4 +27,4 @@ afleveringen: 2
 - **De knoop ontwarren**: Benoem je probleem; bepaal of het een probleem of een situatie is. → Zoek het verborgen 'maar' (twee wensen die niet samen kunnen). → Zeg je doel en voor wie het is. → Vergeef wat je vasthoudt (sunk cost, status, de stemmen). → Kies één kant en maak een nieuwe beslissing. — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]] `17:43`
 
 ## Verwant
-[[Purpose]], [[Self-forgiveness]], [[Cortisol]], [[Fight or flight]], [[Psychological safety]], [[Nervous system]], [[Gratitude]], [[Self-compassion]], [[Self-esteem]], [[Anxiety]], [[Affirmation]], [[Procrastination]], [[Behavioral activation]], [[Trauma]], [[Panic attack]]
+[[Purpose]], [[Cortisol]], [[Emotional regulation]], [[Visualization]], [[Behavioral activation]], [[Procrastination]], [[Reappraisal]], [[Self-compassion]], [[Psychological safety]], [[Habit]], [[5 Second Rule]], [[Anxiety]], [[Trauma]], [[Resilience]], [[Dissociation]]

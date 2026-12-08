@@ -13,4 +13,4 @@ afleveringen: 1
 - Ouderschap heeft een dubbele standaard: vaders krijgen applaus voor 'daddy daycare', moeders worden beoordeeld als ze werken of de nativity missen. — [[0118 - Rochelle Humes Learning To Be At Peace With Uncertainty]] `01:21:13`
 
 ## Verwant
-[[Teamwork]], [[Self-management]], [[Purpose]], [[Passion]], [[Boundaries]], [[Nuance]], [[Forgiveness]], [[Control]], [[Decision making]], [[Branding]], [[Product development]], [[Career]], [[Social media]], [[Authenticity]], [[Entrepreneurship]]
+[[Forgiveness]], [[Resentment]], [[Fame]], [[Purpose]], [[Relationships]], [[Procrastination]], [[Self-acceptance]], [[Maternal mortality]], [[Communication]], [[Acceptance]], [[Celebrity]], [[Boundaries]], [[Authenticity]], [[Parenting]], [[Girl band]]

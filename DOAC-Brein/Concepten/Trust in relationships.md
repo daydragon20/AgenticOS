@@ -16,4 +16,4 @@ afleveringen: 1
 - Vertrouwen is volgens haar de sleutel van haar relatie met Tommy: ze zien elkaar soms weken niet maar ze slaapt rustig omdat ze elkaar volledig vertrouwen; ze zien de relatie niet als werk maar ze zijn elkaars 'manager' en maken ruzie. — [[0110 - Molly Mae How She Became Creative Director Of PLT At 22]] `1:26:20`
 
 ## Verwant
-[[Safety]], [[Creative direction]], [[Gratitude]], [[Generosity]], [[Hedonic adaptation]], [[Mentorship]], [[Investing]], [[Cosmetic filler]], [[Social media]], [[Long-distance relationship]], [[Authenticity]], [[Influencer marketing]], [[Social comparison]], [[Fame]], [[Imposter syndrome]]
+[[Long-distance relationship]], [[Fame]], [[Cosmetic filler]], [[Generosity]], [[Social comparison]], [[Investing]], [[Safety]], [[Hedonic adaptation]], [[Authenticity]], [[Cyberbullying]], [[Friendship]], [[Imposter syndrome]], [[Influencer marketing]], [[Mentorship]], [[Creative direction]]

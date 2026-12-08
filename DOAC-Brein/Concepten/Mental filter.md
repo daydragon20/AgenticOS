@@ -14,4 +14,4 @@ afleveringen: 1
 - Afwijzing voelt als een dreiging om uit de stam gestoten te worden; het gevoel komt eerder dan het rationele denken en blijft altijd, maar je kunt overschrijven wat je daarna doet. 'Zorg niet meer wat anderen denken' is onmogelijk. — [[0122 - World Leading Psychologist How To Detach From Overthinking & Anxiety Dr J]] `15:37`
 
 ## Verwant
-[[Mortality]], [[Emotion]], [[Sleep]], [[Self-compassion]], [[Confidence]], [[Core belief]], [[Affirmations]], [[Intrinsic motivation]], [[Self-esteem]], [[Breathing exercises]], [[Overload]], [[Goals]], [[Anxiety]], [[Intrusive thoughts]], [[Cognitive analytic therapy]]
+[[Acceptance and commitment therapy]], [[Relationships]], [[Intrinsic motivation]], [[Goals]], [[Overload]], [[Cognitive analytic therapy]], [[Sleep]], [[Self-compassion]], [[Breathing exercises]], [[Values]], [[Core belief]], [[Habit]], [[Anxiety]], [[Confidence]], [[Mortality]]

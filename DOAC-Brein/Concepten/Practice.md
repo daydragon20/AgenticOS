@@ -27,4 +27,4 @@ afleveringen: 2
 - **Jongleren: gooien leren**: Gooi en vang één bal tot je verveeld bent. → Ga naar twee ballen (gooi, gooi, vang, vang) 20 minuten. → Voeg daarna de rest toe. — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]] `1:05:46`
 
 ## Verwant
-[[Purpose]], [[Consistency]], [[Mindset]], [[Creativity]], [[Leadership]], [[Circle of influence]], [[Decision making]], [[Innovation]], [[Lifelong learning]], [[Marginal gains]], [[Procrastination]], [[Change management]], [[Responsibility]], [[Strengths]], [[Reframing]]
+[[Purpose]], [[Consistency]], [[Comfort zone]], [[Innovation]], [[Procrastination]], [[Divergent thinking]], [[Creativity]], [[Leadership]], [[Resilience]], [[Lifelong learning]], [[Reframing]], [[Circle of influence]], [[Responsibility]], [[Decision making]], [[Failure]]

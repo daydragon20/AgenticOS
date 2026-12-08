@@ -1,16 +1,17 @@
 ---
 type: concept
-afleveringen: 10
+afleveringen: 14
 ---
 # Nutrition
 
-*Komt voor in 10 aflevering(en).*
+*Komt voor in 14 aflevering(en).*
 
 ## Hoe gasten het zien
 - Voeding beïnvloedt zowel het herstel van mentale problemen als het presteren van de hersenen op het basisniveau. — [[0055 - Overcoming Depression, Burnout, Anxiety and Insomnia with Dan Murray-Sert]]
 - Een dieet met bewerkt voedsel beïnvloedt aandacht via energiecrashes, tekorten en additieven. — [[0114 - How To Fix Your Focus & Stop Procrastinating Johann Hari]]
 - Verwerkt voedsel met chemicaliën veroorzaakt ontsteking; kies biologisch, divers en plantaardig. — [[0241 - Stress Is Hurting You! 5 Proven Steps To Reverse Its Effects Deepak Chopr]]
 - Vermindering van voedingswaarde in voedsel door uitgeputte bodem wordt als oorzaak van mentale achteruitgang genoemd. — [[0291 - Sadhguru (World’s No.1 Guru) PREDICTS There Is A Mental Health Pandemic C]]
+- Een dieet moet zowel op gewicht als op voedingsstoffen kloppen; alleen calorieën tellen (grapefruitdieet) is ongezond. — [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]]
 
 ## Advies
 - **Neem bij slapeloosheid en angst geen slaappillen als eerste stap maar onderzoek de oorzaak, en raadpleeg een diëtist.** — Medicatie die alleen die nacht helpt lost het probleem niet op; Dan lost het op via voeding. — [[0055 - Overcoming Depression, Burnout, Anxiety and Insomnia with Dan Murray-Sert]] `56:22`
@@ -20,6 +21,12 @@ afleveringen: 10
 - **Bij een ontstekingsgerelateerde of immuunziekte: neem de controleerbare leefstijlfactoren serieus.** — Er is volgens haar genoeg bewijs rond leefstijl en minder ontsteking bij zulke ziekten. — [[0169 - VP Of Meta Running A Trillion Dollar Business With An Incurable Illness N]] `55:51`
 - **Eet geen vetarm dieet.** — Vet ondersteunt hormoonproductie; lage-vetdiëten zijn geassocieerd met lager testosteron. — [[0223 - The No.1 Health Expert The One Food (WE ALL EAT) That's Slowly Hurting Us]] `44:19`
 - **Eet biologisch, gevarieerd en plantaardig en vermijd verwerkt voedsel.** — Ontstekingsbevorderend voedsel werkt als vergif in je lichaam. — [[0241 - Stress Is Hurting You! 5 Proven Steps To Reverse Its Effects Deepak Chopr]] `37:00`
+- **Eet gezond met een klein budget: gebruik goedkope hele ingrediënten en koop snijplanken en messen.** — Echt eten hoeft niet duur te zijn en het ontbreekt vaak aan kooktechniek en uitrusting, niet aan geld. — [[0341 - The Longevity Expert The Truth About Ozempic, The Magic Weight Loss Drug]] `21:44`
+- **Eet langzamer en tot ± 80% vol, gebruik kleine hapjes uit verschillende gerechten door elkaar (Japanse methode).** — Het lichaam heeft tijd nodig om volheid te voelen; het vertraagt het eten. — [[0346 - Ozempic Expert Ozempic Increases This Disease By A Factor Of 9! They're L]] `1:01:25`
+- **Kies een dieet dat zowel je gewicht als je voedingsstoffen in balans houdt.** — Alleen het ene of het andere negeren leidt tot een slechte situatie. — [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]] `21:22`
+- **Vertel je arts wat je al hebt geprobeerd.** — De arts kan dan een haalbaarder advies geven. — [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]] `20:20`
+- **Eet vruchtbaarheidsvriendelijk: veel groente, fruit, vis; weinig bewerkt, suiker en rood vlees.** — Antioxidanten, vezels en ontstekingsremming; bewerkt vlees is klasse-1-carcinogeen; rood vlees gaf in een IVF-studie minder embryo's. — [[0356 - The Pregnancy Doctor Pregnancy Halves Every Year After 32! If You Want 2+]] `58:18`
+- **Kies volle zuivel boven magere, en met mate.** — Volle zuivel hangt samen met betere vruchtbaarheid en ovulatie. — [[0356 - The Pregnancy Doctor Pregnancy Halves Every Year After 32! If You Want 2+]] `59:54`
 
 ## Inzichten
 - Dan had van ongeveer 23 tot 27 boulimie (eten en het grotendeels weer uitbraken) zonder fysieke oorzaak; hij had het zo diep begraven dat hij het jarenlang niet als mentale aandoening benoemde en er pas recent publiek over sprak. Het verdween vanzelf. — [[0055 - Overcoming Depression, Burnout, Anxiety and Insomnia with Dan Murray-Sert]] `01:34`
@@ -35,10 +42,23 @@ afleveringen: 10
 - Verwerkt, gefabriceerd voedsel met chemicaliën, antibiotica, hormonen en pesticiden werkt ontstekend; hij vergelijkt het met Agent Orange in je lichaam. Beter: biologisch, farm to table, divers en plantaardig. ⚠️ — [[0241 - Stress Is Hurting You! 5 Proven Steps To Reverse Its Effects Deepak Chopr]] `37:31`
 - Mindfulness hoort niet alleen in 20 minuten stilte; breng het in eten. Het gaat om waarom, waar, wanneer en hoe je eet: wie tijdens het eten werkt of gestrest is over zijn dieet, blijft in vecht-of-vluchtmodus en verliest het voordeel. — [[0259 - The Brain Coach To The World's Top Leaders & Billionaires! 10 Steps To Ne]] `1:22:19`
 - Bij het huidige tempo van verlies van soorten (27.000 soorten per jaar) zal het over 25 tot 40 jaar moeilijk zijn voor mensen om voeding te vinden; als eerste zou volgens hem onze 'software' (psyche) instorten. ⚠️ — [[0291 - Sadhguru (World’s No.1 Guru) PREDICTS There Is A Mental Health Pandemic C]] `1:14:50`
+- Opleiding is volgens een arts in Brooklyn de sterkste voorspeller van gezondheid, sterker dan geld; gezond eten hoeft niet duur te zijn. ⚠️ — [[0341 - The Longevity Expert The Truth About Ozempic, The Magic Weight Loss Drug]] `19:09`
+- Maatregelen met de grootste impact voor een jonger lichaam: echt voedsel, minder suiker en meel, bewegen, nachtvasten, veel eiwit, plantaardige fytochemicaliën, krachttraining, gemeenschap en stressmanagement. — [[0341 - The Longevity Expert The Truth About Ozempic, The Magic Weight Loss Drug]] `01:18:01`
+- Een typisch Japans maal bevat vijf onderdelen; de variatie in ingrediënten is goed voor de darmgezondheid. Kinderen noemen broccoli, zeewier en witte rijst als favoriet omdat ze worden geleerd gezond te leren eten. — [[0346 - Ozempic Expert Ozempic Increases This Disease By A Factor Of 9! They're L]] `1:01:58`
+- Vragen wat een patiënt al geprobeerd heeft laat zien of een eerder restrictief dieet (carnivoor, keto) onhoudbaar was, zodat de arts een haalbaarder advies kan geven. — [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]] `20:20`
+- Een dieet moet twee dingen doen: gewicht (calorieën in/uit) én voedingsstoffen. Een grapefruitdieet geeft gewichtsverlies maar is voedingsarm; genoeg eiwit met te veel calorieën geeft een metabool probleem. — [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]] `21:22`
+- Voedingsbehoeften verschillen per aandoening (bloedarmoede, nierstenen, IBS); algemeen advies is zwak. — [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]] `22:25`
+- Bewerkt vlees is een carcinogeen van klasse 1; bewerkte voeding en geraffineerde suiker hangen samen met slechtere sperma- en eicelkwaliteit. — [[0356 - The Pregnancy Doctor Pregnancy Halves Every Year After 32! If You Want 2+]] `56:45`
+- In een IVF-studie leverden meer porties rood vlees per week minder embryo's op; het gaat om hoeveelheid, niet één portie. ⚠️ — [[0356 - The Pregnancy Doctor Pregnancy Halves Every Year After 32! If You Want 2+]] `57:17`
+- Het vruchtbaarheidsdieet is rijk aan groente en fruit (vezels, antioxidanten, ontstekingsremming); vis is goed (omega-3), maximaal 3 keer per week vanwege kwik. — [[0356 - The Pregnancy Doctor Pregnancy Halves Every Year After 32! If You Want 2+]] `58:18`
+- Volle zuivel hangt samen met betere vruchtbaarheid en ovulatie dan magere zuivel, mogelijk door verwerking; steroïdhormonen hebben vet/cholesterol uit gezonde bronnen (noten, avocado, olie) nodig. ⚠️ — [[0356 - The Pregnancy Doctor Pregnancy Halves Every Year After 32! If You Want 2+]] `59:21`
 
 ## Protocollen
 - **Vier fundamenten van een gezond leven**: Voeding: wat je in je lichaam stopt → Beweging: hoe je je lichaam beweegt → Geest: een praktijk ontwikkelen die bij je past → Slaap: ervoor zorgen dat het klopt — [[0117 - Calm App Founder From $0 To $2 Billion By Making The World Meditate Micha]] `01:14:45`
 - **Zes dagelijkse gezondheidspijlers van Chopra**: Slaap: eerste prioriteit → Stil de geest: meditatie, reflectie, contemplatie, ademhaling observeren → Beweging: reguliere oefening → Mind-body-coördinatie: yoga, tai chi, qigong, vechtsporten, ademwerk → Sociale/emotionele omgeving: vermijd toxische relaties → Voeding: biologisch, divers, plantaardig, geen verwerkt voedsel; en spirituele ervaring als slotstuk — [[0241 - Stress Is Hurting You! 5 Proven Steps To Reverse Its Effects Deepak Chopr]] `35:27`
+- **Kookworkshop in een voedselwoestijn**: Inspecteer samen de keuken en gooi bewerkt voedsel eruit → Gebruik de EWG-gids voor goedkoop eten → Kook samen een eenvoudige maaltijd (kalkoenchili, salade met olijfolie en azijn, geroosterde zoete aardappel, gebakken groenten) → Zorg voor basisgereedschap als snijplank en mes — [[0341 - The Longevity Expert The Truth About Ozempic, The Magic Weight Loss Drug]] `21:44`
+- **Japanse schoollunch-principes**: Gekwalificeerde voedingsdeskundige ontwerpt de maaltijd → Alles verse bereiding op dezelfde dag, geen verwerkt voedsel → Vijf kleine onderdelen per maaltijd → Wissel af tussen onderdelen en eet tot 80% vol → Leer kinderen waarom (bijv. calcium) elke voedingsgroep belangrijk is — [[0346 - Ozempic Expert Ozempic Increases This Disease By A Factor Of 9! They're L]] `1:00:23`
+- **Vruchtbaarheidsvriendelijk weekmenu**: Meatless Monday → Op andere dagen één portie vlees, maximaal één rood vlees per week → Vis tot 3 keer per week → Veel groente en fruit; gezonde vetten (noten, avocado, olie) → Volle in plaats van magere zuivel, met mate → Bewerkt, suiker, geraffineerd en bewerkte vleeswaren hoogstens af en toe — [[0356 - The Pregnancy Doctor Pregnancy Halves Every Year After 32! If You Want 2+]] `58:49`
 
 ## Verwant
-[[Sleep]], [[Exercise]], [[Mindfulness]], [[Creativity]], [[Happiness]], [[Relationships]], [[Depression]], [[Empathy]], [[Communication]], [[Trauma]], [[Parenting]], [[Social media]], [[Meditation]], [[Mental health]], [[Stress]]
+[[Sleep]], [[Exercise]], [[Trauma]], [[Stress]], [[Happiness]], [[Depression]], [[Parenting]], [[Mindfulness]], [[Empathy]], [[Creativity]], [[Ultra-processed food]], [[Social media]], [[Meditation]], [[Insulin resistance]], [[Longevity]]

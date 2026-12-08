@@ -31,4 +31,4 @@ afleveringen: 6
 - Geluk noemt hij timing: door op de bruiloft van een oud-klasgenoot te gaan ontmoette hij Lorenzo Fertitta, met wie hij de UFC kocht. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `1:07:24`
 
 ## Verwant
-[[Product-market fit]], [[Communication]], [[Parenting]], [[Marketing]], [[Focus]], [[Alcohol]], [[Sleep]], [[Creativity]], [[Leadership]], [[Entrepreneurship]], [[Work-life balance]], [[Relationships]], [[Remote work]], [[Competition]], [[Company culture]]
+[[Product-market fit]], [[Communication]], [[Parenting]], [[Focus]], [[Marketing]], [[Alcohol]], [[Relationships]], [[Sleep]], [[Creativity]], [[Leadership]], [[Work-life balance]], [[Remote work]], [[Entrepreneurship]], [[Competition]], [[Company culture]]

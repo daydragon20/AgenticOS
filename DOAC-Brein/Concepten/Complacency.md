@@ -33,4 +33,4 @@ afleveringen: 5
 - **Na een succesvolle exit (Shaquille's advies)**: Doe een jaar niets en haast je niet terug in hetzelfde bedrijf → Raak weer geïnspireerd en hongerig over iets nieuws → Kies een groot, beangstigend doel (moonshot) — [[0296 - The Savings Expert “Do Not Buy A House!”, How To Turn £100 Into £1.5m Wit]] `1:17:46`
 
 ## Verwant
-[[Resilience]], [[Leadership]], [[Humility]], [[Motivation]], [[Team culture]], [[Deliberate practice]], [[Forecasting]], [[Mental health]], [[Hedonic adaptation]], [[Innovation]], [[Perfectionism]], [[Parenting]], [[Communication]], [[Growth mindset]], [[Delegation]]
+[[Resilience]], [[Leadership]], [[Motivation]], [[Humility]], [[Team culture]], [[Mental health]], [[Innovation]], [[Communication]], [[Hedonic adaptation]], [[Parenting]], [[Perfectionism]], [[Growth mindset]], [[Deliberate practice]], [[Forecasting]], [[Delegation]]

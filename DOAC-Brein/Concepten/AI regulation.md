@@ -45,4 +45,4 @@ afleveringen: 2
 - Zitron: de echte regulering nu is compute afknijpen en mensen aansprakelijk stellen voor 'felony hacking'; als de industrie vertraagt is er het probleem van 1,3 biljoen dollar aan compute-verplichtingen, dat in het gesprek niet aan bod kwam. — [[0616 - Are We Racing Toward Human Extinction The AI Scientists Who Say We Must S]] `2:18:52`
 
 ## Verwant
-[[Recursive self-improvement]], [[Technological unemployment]], [[Superintelligence]], [[AI alignment]], [[Rationalization]], [[Forecasting]], [[Intelligence explosion]], [[Race dynamics]], [[Neural network]], [[Pre-training]], [[Lie detection]], [[AI 2027]], [[Interpretability]], [[Existential risk]], [[Loss of control]]
+[[Technological unemployment]], [[Superintelligence]], [[Recursive self-improvement]], [[AI alignment]], [[Pre-training]], [[AI 2040 Plan A]], [[Transparency]], [[AI 2027]], [[Loss of control]], [[Rationalization]], [[Concentration of power]], [[Intelligence explosion]], [[Inference]], [[Safety case]], [[Neural network]]

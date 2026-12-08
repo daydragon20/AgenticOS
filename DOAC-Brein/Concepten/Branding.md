@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 6
+afleveringen: 7
 ---
 # Branding
 
-*Komt voor in 6 aflevering(en).*
+*Komt voor in 7 aflevering(en).*
 
 ## Hoe gasten het zien
 - Het geheel van geloof, missie, visie, waarden en kenmerken dat een merk aan zijn publiek belooft; bij Nike de duidelijke merkbasis. — [[0150 - The Marketing Genius Behind Nike Greg Hoffman]]
@@ -21,6 +21,8 @@ afleveringen: 6
 - **Schrijf een handboek met do's en don'ts voor je merk.** — Zo kan het team de merkwaarden bewaken en beslissingen nemen zonder jou. — [[0199 - Charlie Sloth From Homeless, To Fire In The Booth, To An £800 Million Bus]] `43:43`
 - **Maak een stap-voor-stap vijfjarenplan voor een product.** — Zo bereikte AU Vodka elk doel van het plan. — [[0199 - Charlie Sloth From Homeless, To Fire In The Booth, To An £800 Million Bus]] `1:17:59`
 - **Begrijp je doelgroep voordat je verkoopt.** — Het is volgens hem het belangrijkste aspect van branding. — [[0199 - Charlie Sloth From Homeless, To Fire In The Booth, To An £800 Million Bus]] `1:21:07`
+- **Positioneer je merk als het tegendeel van de gevestigde spelers in een verzadigde markt.** — Klanten moeten kunnen kiezen A of B; je hebt alleen de kleine groep hyperresponders nodig. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `52:06`
+- **Richt je op de kleine groep die veel om je aanbod geeft, niet op iedereen.** — Vanille-merken zonder polarisatie vallen niet op. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `57:23`
 
 ## Inzichten
 - Calm is succesvol omdat het niet het cliché 'Bali, lotushouding' merk heeft: eeuwenoude praktijk modern, simpel en met een beetje Hollywood-sterrenstof. — [[0117 - Calm App Founder From $0 To $2 Billion By Making The World Meditate Micha]] `01:26:10`
@@ -40,6 +42,11 @@ afleveringen: 6
 - Het vijfjarenplan was stap voor stap uitgeschreven; alle doelen werden gehaald. Het oorspronkelijke doel was verkoop voor 100 miljoen in vijf jaar, maar de visie groeide. — [[0199 - Charlie Sloth From Homeless, To Fire In The Booth, To An £800 Million Bus]] `1:19:02`
 - Belangrijkste inzicht voor bedrijven: begrijp je publiek. Wie zelf uit de doelgroep komt (jonge, moeilijk bereikbare zwarte doelgroepen die wereldwijd trends zetten) kan er organisch voor schrijven, en andere subculturen volgen de stedelijke cultuur. — [[0199 - Charlie Sloth From Homeless, To Fire In The Booth, To An £800 Million Bus]] `1:21:07`
 - De fles werd verbonden aan succes door een partnership met GRM: elke artiest die een plaquette kreeg, hield ook een fles AU vast. Kosten: een fles per keer, en het gaf kijkers onbewust het signaal 'succes = deze fles'. — [[0199 - Charlie Sloth From Homeless, To Fire In The Booth, To An £800 Million Bus]] `1:23:44`
+- Apple's iPod-reclame ging over gevoel ('duizend liedjes in je zak'), niet over gigabytes; Apple koos er bewust voor niet over opslag te praten. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `47:56`
+- Emotie kan ver dragen zonder technisch beter product; bij kaarsen zijn verpakking, geur, unboxing en anticipatie vrijwel de hele waarde. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `48:58`
+- Liquid Death bouwde een groot merk op water in een blikje door als eerste in een saaie categorie op stoere verpakking en verhaal te zetten en klanten een groepsidentiteit te geven. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `50:33`
+- Als nieuwe speler in een verzadigde markt win je door duidelijk het tegendeel van de gevestigde partijen te zijn, zodat de klant moet kiezen: A of B, niet beide (Brewdog, Liquid Death, Apple 1984). — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `52:06`
+- Controverse is een goede marketingtactiek mits verantwoord gebruikt; polarisatie betekent dat het onderscheidend genoeg is, en je hebt niet iedereen nodig maar de kleine groep hyperresponders die veel en vaak koopt. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `56:19`
 
 ## Verwant
-[[Entrepreneurship]], [[Work-life balance]], [[Leadership]], [[Social media]], [[Relationships]], [[Parenting]], [[Hiring]], [[Intellectual property]], [[Self-worth]], [[Creativity]], [[Nuance]], [[Mental health]], [[Empathy]], [[Presence]], [[Perspective]]
+[[Entrepreneurship]], [[Work-life balance]], [[Hiring]], [[Relationships]], [[Storytelling]], [[Creativity]], [[Leadership]], [[Social media]], [[Parenting]], [[Mental health]], [[Loneliness]], [[Friction]], [[Communication]], [[Marketing]], [[Intellectual property]]

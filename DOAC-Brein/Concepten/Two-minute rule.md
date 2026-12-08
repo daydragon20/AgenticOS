@@ -19,4 +19,4 @@ afleveringen: 1
 - **Uitstel overwinnen in vier stappen**: Verlaag de externe wrijving: leg wat je wilt doen zichtbaar en makkelijk bereikbaar. → Verlaag de interne wrijving: werk aan perfectionisme, angst en discomfort, en kies een doel dat je zelf kunt beheersen. → Maak de taak concreet tot een duidelijke volgende actie (niet 'icky'). → Gebruik als laatste hulpmiddel de twee-minutenregel: doe het twee minuten en mag je stoppen. — [[0093 - Productivity Expert How To Finally Stay Productive Ali Abdaal]] `22:08`
 
 ## Verwant
-[[Accountability]], [[Virtue signaling]], [[Sleep]], [[Gratitude]], [[Consistency]], [[Hedonic adaptation]], [[Spaced repetition]], [[Intrinsic motivation]], [[Diminishing returns]], [[Daily highlight]], [[Authenticity]], [[Procrastination]], [[Social comparison]], [[Quitting]], [[Time blocking]]
+[[Intrinsic motivation]], [[Procrastination]], [[Insecurity]], [[Social comparison]], [[Friction]], [[Consistency]], [[Hedonic adaptation]], [[Sleep]], [[Authenticity]], [[Values]], [[Extrinsic motivation]], [[Counterfactual impact]], [[Time blocking]], [[Virtue signaling]], [[Compound interest]]

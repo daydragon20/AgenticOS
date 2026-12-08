@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 23
+afleveringen: 26
 ---
 # Accountability
 
-*Komt voor in 23 aflevering(en).*
+*Komt voor in 26 aflevering(en).*
 
 ## Hoe gasten het zien
 - In zijn bedrijf wil hij eigenaarschap zonder paniek of straf, en mensen die problemen oplossen voordat ze ze melden. — [[0080 - Professor Green - How To Overcome Life’s Hardest Challenges & Find A Purp]]
@@ -22,6 +22,7 @@ afleveringen: 23
 - Eigen verantwoordelijkheid nemen in plaats van te beschuldigen of slachtoffer te zijn. — [[0230 - Simon Sinek Opens Up About His Struggle with Loneliness, Love, Dating!]]
 - Hij neemt verantwoordelijkheid voor wat hij deed (gokken op zichzelf om te scoren) en accepteert de straf. — [[0274 - Ivan Toney I’m Finally Ready To Speak! The Truth About His Football Ban A]]
 - Externe verantwoording (vriend, coach, actiebord) voorkomt dat je opgeeft als het moeilijk wordt. — [[0284 - No.1 Neuroscientist Why You Should Always Look Into Someone’s Left Eye! &]]
+- Iemand die je volgt (bijvoorbeeld een trainer die foto's van je maaltijden wil) helpt je gedrag vol te houden. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]]
 - Hij neemt eigen verantwoordelijkheid en weigert hersentrauma, depressie of zijn vader als excuus te gebruiken. — [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]]
 
 ## Advies
@@ -51,6 +52,8 @@ afleveringen: 23
 - **Bouw patroonverandering op in vier stappen: besef, gerichte aandacht, bewuste oefening, verantwoording.** — Zo wordt het nieuwe pad sterker dan het oude; veel mensen geven anders op bij stap drie. — [[0284 - No.1 Neuroscientist Why You Should Always Look Into Someone’s Left Eye! &]] `1:04:54`
 - **Gebruik een actiebord in plaats van alleen een vision board.** — Het maakt verantwoording tastbaar. — [[0284 - No.1 Neuroscientist Why You Should Always Look Into Someone’s Left Eye! &]] `1:10:38`
 - **Geef mensen eigenaarschap met naam.** — Duidelijke eigenaar maakt versnellen en verbeteren mogelijk. — [[0303 - The Man Who Followed Elon Musk Everywhere Elon's Dad Abused Him, His Tran]] `1:22:18`
+- **Combineer verantwoording met empathie als je jezelf of anderen coacht.** — Alleen verantwoording leidt tot een drilsergeant en onwaarheid; alleen empathie leidt tot geen verandering. — [[0333 - The Calories Expert Health Experts Are Wrong About Calories! The Surprisi]] `13:42`
+- **Beweeg regelmatig en zoek iemand die je verantwoordelijk houdt.** — Lichaam en geest zijn verbonden; externe accountability houdt je op koers. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]] `1:04:58`
 - **Neem verantwoordelijkheid zonder je achter excuses te verschuilen.** — Het is zijn eigen keuze geweest. — [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]] `47:54`
 
 ## Inzichten
@@ -107,6 +110,8 @@ afleveringen: 23
 - Hij zegt dat hij niet wist dat hij niet op voetbal mocht wedden: bij clubs kwamen sprekers over hun gokervaring maar niemand legde de regels uit. De FA wees dat af; hij noemt het een grijs gebied. ⚠️ — [[0274 - Ivan Toney I’m Finally Ready To Speak! The Truth About His Football Ban A]] `55:06`
 - Een relatie werkt als vangrail voor jonge mannen; een partner die zegt dat je moet sparen voor een huis houdt je op koers. Pindakaas en chocolade: een risicozoeker en een pragmaticus samen zijn meer dan twee. — [[0286 - The Relationships Professor “This Is An Emergency!” The Number Of Men Hav]] `32:48`
 - Eigenaarschap: mensen schrijven hun naam op raketonderdelen waarvoor ze verantwoordelijk zijn en worden aangesproken op kostenreductie; wie het niet kan, stapt opzij. — [[0303 - The Man Who Followed Elon Musk Everywhere Elon's Dad Abused Him, His Tran]] `1:22:18`
+- Het verschil met een slechte dag: wie niet narcistisch is, neemt verantwoordelijkheid, maakt het goed en verandert gedrag. Bij narcisten zijn veel dagen gekenmerkt door manipulatie en invalidatie, en de partner leeft constant op zijn hoede. — [[0329 - The Narcissism Doctor 1 In 6 People Are Narcissists!, Are Narcissists Bet]] `13:01`
+- Lichaam en geest horen bij elkaar: wie depressief is en niet van de bank komt, heeft lichamelijke hulp nodig. Accountability (iemand die je maaltijden controleert) helpt. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]] `1:04:27`
 - Hij wil de video van het incident niet zien omdat het hem alleen naar beneden haalt; hij weet genoeg uit verhalen. — [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]] `31:19`
 - De agent die hem arresteerde bleef professioneel; hij wil hem bedanken en erkent dat het veel erger had kunnen aflopen. — [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]] `30:18`
 - Het publiek reageerde met begrip, omdat Poirier zijn worstelingen eerder openlijk besprak en bekend staat om zijn karakter; hij beschouwt het toch als zijn eigen schuld. — [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]] `41:08`
@@ -119,4 +124,4 @@ afleveringen: 23
 - **Vier stappen om een patroon te veranderen**: Raak je bewust van het patroon en de overtuiging onder de gedachte (50 procent van de strijd) → Gerichte aandacht: noteer elke keer wat de beslissing was en wat het gevolg → Bewuste oefening: oefen het nieuwe gedrag in echte situaties, ook als het eerst maar half lukt → Verantwoording: vriend, coach, actiebord of professional — [[0284 - No.1 Neuroscientist Why You Should Always Look Into Someone’s Left Eye! &]] `1:04:54`
 
 ## Verwant
-[[Leadership]], [[Resilience]], [[Purpose]], [[Communication]], [[Self-awareness]], [[Parenting]], [[Happiness]], [[Trauma]], [[Vulnerability]], [[Loneliness]], [[Sleep]], [[Entrepreneurship]], [[Relationships]], [[Masculinity]], [[Empathy]]
+[[Leadership]], [[Resilience]], [[Parenting]], [[Trauma]], [[Communication]], [[Self-awareness]], [[Purpose]], [[Happiness]], [[Sleep]], [[Therapy]], [[Motivation]], [[Vulnerability]], [[Loneliness]], [[Relationships]], [[Anxiety]]

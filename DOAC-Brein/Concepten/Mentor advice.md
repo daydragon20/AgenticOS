@@ -17,4 +17,4 @@ afleveringen: 1
 - Voss kwam bij de FBI-onderhandelingsploeg door te vragen wat hij kon doen toen hem toegang werd geweigerd: de leidster zei dat hij zich moest aanmelden als vrijwilliger bij een zelfmoordlijn. Dat deed hij, vijf maanden en uiteindelijk drie jaar; daarmee onderscheidde hij zich van de duizend mensen die dit advies kregen maar nooit opvolgden. — [[0147 - FBI’s Top Hostage Negotiator The Art Of Negotiating To Get Whatever You W]] `06:44`
 
 ## Verwant
-[[Guided discovery]], [[Relationship]], [[Drama triangle]], [[Negotiation]], [[Decision making]], [[Loss aversion]], [[Active listening]], [[Empathy]], [[That's right]], [[Voice tone]], [[Collaboration]], [[Slow thinking]], [[Trauma]], [[Reputation]], [[Post-traumatic growth]]
+[[Oxytocin]], [[Drama triangle]], [[Guided discovery]], [[Emotion regulation]], [[Mirroring]], [[That's right]], [[Reputation]], [[Trauma]], [[Slow thinking]], [[Tactical empathy]], [[Decision making]], [[Collaboration]], [[Voice tone]], [[Post-traumatic growth]], [[Negotiation]]

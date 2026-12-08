@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 9
+afleveringen: 10
 ---
 # Social support
 
-*Komt voor in 9 aflevering(en).*
+*Komt voor in 10 aflevering(en).*
 
 ## Hoe gasten het zien
 - Praten met vrienden en broer maakte dat Jack zich onverklaarbaar beter voelde en zijn klachten als normaal kon zien. — [[0072 - Jack Maynard The Untold Story How Being Thrown Out The Jungle Changed My]]
@@ -28,6 +28,7 @@ afleveringen: 9
 - **Praat erover met mensen die je vertrouwt.** — Zij weten het vaak al en kunnen helpen; het neemt de schaamte weg. — [[0188 - Richard Osman The Untold Story Of A TV Legend's Addiction]] `49:38`
 - **Maak beweging sociaal.** — De sociale kant maakt beweging belonend en houdt je aan je afspraak. — [[0262 - Harvard Professor 10,000 Steps A Day Is A LIE! Revealing The 7 BIG LIES A]] `1:21:31`
 - **Beheer je geld en kies je omgeving zorgvuldig.** — Het advies dat hij zijn jongere zelf zou geven. — [[0274 - Ivan Toney I’m Finally Ready To Speak! The Truth About His Football Ban A]] `1:04:23`
+- **Bouw sociale steun op bij gezonde, empathische en respectvolle mensen.** — Dat is het grootste hulpmiddel om te overleven als je blijft; je hebt ruimtes nodig waar je niet wordt gegaslight. — [[0329 - The Narcissism Doctor 1 In 6 People Are Narcissists!, Are Narcissists Bet]] `1:20:42`
 - **Bouw een sociaal steunnetwerk op voordat de baby er is.** — Sociale steun is een van de beste buffers tegen depressie, en de partner is na de geboorte vaak druk. — [[0609 - Testosterone Expert The Truth About DAD BOD & Why Women Find Fathers More]] `1:09:14`
 - **Bouw sterke relaties op in plaats van alleen te optimaliseren op geld en lichaamsvet.** — Relatiekwaliteit is de beste voorspeller van goed ouder worden. — [[0609 - Testosterone Expert The Truth About DAD BOD & Why Women Find Fathers More]] `18:48`
 
@@ -56,7 +57,8 @@ afleveringen: 9
 - Moeders hebben veel meer organische gemeenschapsstructuren (borstvoedingsgroepen, moedersclubs) dan vaders; vaders moeten zelf bewust netwerk opbouwen, bijvoorbeeld via een stroller-sociale club. — [[0609 - Testosterone Expert The Truth About DAD BOD & Why Women Find Fathers More]] `1:11:17`
 
 ## Protocollen
+- **Blijven in een relatie met een narcist: radicale acceptatie**: Beslis bewust dat je blijft (veiligheid uitgezonderd). → Accepteer dat het gedrag niet wezenlijk verandert; laat 'ooit wordt het beter' los. → Verwerk de rouw om wat je hoopte dat het zou zijn. → Pas verwachtingen aan zodat je niet meer verrast wordt. → Bouw een netwerk van gezonde, empathische mensen (vrienden, therapie, steungroep). → Zoek kleine gedeelde dingen die werken en bouw een eigen rijk leven. — [[0329 - The Narcissism Doctor 1 In 6 People Are Narcissists!, Are Narcissists Bet]] `1:19:10`
 - **Voorbereiding op vaderschap**: Voor de geboorte: bespreek wie welke babytaken doet, en praat over familie, religie en onderwijs → Bouw een steunnetwerk op met vrienden, familie, buren en andere aanstaande ouders; zoek vaderspecifieke groepen → Leg goede slaapgewoonten vast: schermen uit, licht dimmen, kamertemperatuur regelen → Wees gezond en fit voordat de baby komt → Na de geboorte: pak alle bindingsmomenten, ook luiers → Geef jezelf en je partner genade; het is hard maar tijdelijk → Houd de relatie warm: valideer elkaar en ga uit zolang de baby draagbaar is — [[0609 - Testosterone Expert The Truth About DAD BOD & Why Women Find Fathers More]] `1:08:42`
 
 ## Verwant
-[[Authenticity]], [[Work-life balance]], [[Creativity]], [[Therapy]], [[Shame]], [[Social media]], [[Anxiety]], [[Entrepreneurship]], [[Avoidance]], [[Burnout]], [[Exercise]], [[Mental health]], [[Identity]], [[Grief]], [[Leadership]]
+[[Authenticity]], [[Shame]], [[Therapy]], [[Social media]], [[Work-life balance]], [[Grief]], [[Creativity]], [[Leadership]], [[Exercise]], [[Avoidance]], [[Anxiety]], [[Trauma]], [[Entrepreneurship]], [[Burnout]], [[Mental health]]

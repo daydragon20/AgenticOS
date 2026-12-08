@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 12
+afleveringen: 15
 ---
 # Workaholism
 
-*Komt voor in 12 aflevering(en).*
+*Komt voor in 15 aflevering(en).*
 
 ## Hoe gasten het zien
 - Een drang om altijd te werken, overgeërfd van zijn moeders ethos dat een dag zonder werk een verloren dag is. — [[0078 - Jim Chapman Overcoming Failure Anxiety, Finding Love & Life-Changing Ther]]
@@ -19,6 +19,9 @@ afleveringen: 12
 - Werk als bron van alle emoties en identiteit, aangejaagd door angst om terug te moeten naar huis. — [[0251 - Editor Of Vogue (Edward Enninful OBE) How To Become No.1 In Your Industry]]
 - Zijn gevoel van waarde hangt aan werk; stilzitten en vakantie zijn oncomfortabel en tijdens de lockdown werd hij depressief. — [[0281 - Ashley Walters (Top Boy) Me & Kano Didn't Have The Greatest Time!. The Un]]
 - Werken of presteren om validatie en innerlijke rust te krijgen; verslavend omdat het tijdelijk bijna werkt. — [[0289 - Doctor Gabor Mate I Regret My Interview With Prince Harry! The Shocking L]]
+- Drukte als statussymbool en als manier om stille, pijnlijke gedachten te vermijden; Mo noemt het een verslaving. — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]]
+- Een drang om hard te werken en geld te verdienen die voortkomt uit het meisje dat blikjes verzamelde om geld te verdienen. — [[0348 - Rebel Wilson I Experimented With Ozempic! Childhood Trauma Was The Reason]]
+- Werken tot 7 of 8 uur 's ochtends als manier om leegte te vullen; succesvol maar ongelukkig. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]]
 
 ## Advies
 - **Onderbreek overwerken en piekeren.** — Werkdwang kan verlammen; een korte pauze doorbreekt het. — [[0078 - Jim Chapman Overcoming Failure Anxiety, Finding Love & Life-Changing Ther]] `26:54`
@@ -68,10 +71,17 @@ afleveringen: 12
 - Succes is een tweede manier om wakker te worden: de tegenvaller dat bereikte doelen innerlijk niets oplossen. Hoe meer Maté met zijn bestseller bezig was en buiten zichzelf zocht, hoe ellendiger hij zich van binnen voelde. — [[0289 - Doctor Gabor Mate I Regret My Interview With Prince Harry! The Shocking L]] `08:52`
 - Je echte intenties zie je niet in wat je zegt maar in hoe je leeft: Maté zei dat hij het geluk van zijn kinderen wilde, maar als workaholic-arts diende hij vooral zijn eigen belangrijkheid. — [[0289 - Doctor Gabor Mate I Regret My Interview With Prince Harry! The Shocking L]] `01:36:21`
 - Het doel dat de host niet noemde is innerlijke vrede; zonder dat dienen externe doelen je gezondheid. Workaholics denken dat prestaties innerlijke rust brengen, maar het is verslavend omdat het tijdelijk bijna werkt (Vince Felitti: 'het is moeilijk genoeg te krijgen van iets dat bijna werkt'). — [[0289 - Doctor Gabor Mate I Regret My Interview With Prince Harry! The Shocking L]] `01:38:25`
+- Druk-zijn is een statussymbool ('ik ben gewild en nodig') en tegelijk een vluchtmiddel: wie stil zit, krijgt negatieve gedachten over zichzelf te horen, en de snelste manier om dat ongemak te dempen is het brein bezig houden. Daarom noemt Mo stress een verslaving. — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `17:12`
+- Het patroon: je ontwerpt je leven (agenda vol met boektour, podcasts en reizen) en de stress volgt ± 2,5 maand later; je weet dan niet wat het leven er tussendoor nog bij gooit. — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `18:47`
+- De week waarin je niet werkt is de week waarin je het meest productief bent: creativiteit, vernuft en echte verbinding ontstaan alleen in ruimte. Een volle agenda houdt je in reactie op reeds behaald potentieel in plaats van dat je nieuw potentieel realiseert. — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `20:54`
+- 'Ik ben te druk' is een leugen: je zou toch naar Kanye gaan als hij vanavond optrad. Wie echt te druk is, verspilt thuis alsnog drie uur aan binge-kijken; die verspilling kun je overdag anders besteden. — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `1:05:05`
+- We kunnen niet met onze eigen gedachten zitten, dus we houden ons bezig. Steven noemt het onderzoek waarin veel deelnemers zichzelf liever een elektrische schok gaven dan 15 minuten stil te zitten. — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `1:28:39`
+- Haar drive om geld te verdienen komt van het meisje dat bij hondenshows aluminium blikjes verzamelde; elk bereikt doel is niet genoeg en maakt plaats voor een volgend doel. — [[0348 - Rebel Wilson I Experimented With Ozempic! Childhood Trauma Was The Reason]] `1:18:14`
+- Na de dood van zijn moeder zakte hij weg: hij werkte tot 7 of 8 uur 's ochtends, werd verslaafd aan de intensiteit, was succesvol maar ongelukkig en at slecht. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `1:15:23`
 
 ## Protocollen
 - **Stoppen met overwerken (vijf-minuten-regel)**: Herken het signaal dat je te diep zit (paniek, verlamming, partner merkt het). → Stop en stap weg van laptop of camera. → Neem vijf minuten pauze. → Voel je je beter, ga terug aan het werk. → Zo niet, neem de rest van de dag vrij. — [[0078 - Jim Chapman Overcoming Failure Anxiety, Finding Love & Life-Changing Ther]] `26:54`
 - **Doelen versus gedrag uitlijnen**: Definieer je werkelijke doelen (inclusief innerlijke vrede). → Noteer welke activiteiten die doelen steunen en welke ondermijnen. → Verminder of schrap wat ondermijnt en versterk wat steunt. → Bekijk je echte intenties via hoe je leeft, niet wat je zegt, en breng ze in lijn. — [[0289 - Doctor Gabor Mate I Regret My Interview With Prince Harry! The Shocking L]] `01:34:49`
 
 ## Verwant
-[[Imposter syndrome]], [[Authenticity]], [[Creativity]], [[Therapy]], [[Social media]], [[Anxiety]], [[Work-life balance]], [[Resilience]], [[Parenting]], [[People pleasing]], [[Trauma]], [[Mental health]], [[Self-awareness]], [[Self-compassion]], [[Boundaries]]
+[[Authenticity]], [[Parenting]], [[Imposter syndrome]], [[Creativity]], [[Resilience]], [[Anxiety]], [[Work-life balance]], [[Therapy]], [[Social media]], [[Trauma]], [[Mental health]], [[People pleasing]], [[Boundaries]], [[Grief]], [[Self-awareness]]

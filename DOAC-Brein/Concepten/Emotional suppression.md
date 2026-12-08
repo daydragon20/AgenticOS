@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 9
+afleveringen: 10
 ---
 # Emotional suppression
 
-*Komt voor in 9 aflevering(en).*
+*Komt voor in 10 aflevering(en).*
 
 ## Hoe gasten het zien
 - Emoties niet uiten (poker face) hield haar sterk in de sport maar maakte haar ziek en geïsoleerd. — [[0066 - I Won 11 World Titles Because They Said I Couldn't - Anna Hemmings MBE]]
@@ -15,6 +15,7 @@ afleveringen: 9
 - Gevoelens verbergen om anderen niet te belasten; kan later zwaar wegen. — [[0250 - Jack Whitehall's Emotional Confession About His Dad, His Biggest Fear & H]]
 - Hij lacht en zorgt voor anderen om zelf niet te voelen en praat bij niemand over gevoelens, wat hij herkent als typisch mannelijk. — [[0274 - Ivan Toney I’m Finally Ready To Speak! The Truth About His Football Ban A]]
 - Emoties niet tonen omdat dat 'mannelijk' of zwak zou zijn; leidt later tot onverwerkt verdriet. — [[0314 - Thierry Henry (EXCLUSIVE) I Cried Every Single Day, Dealing With Depressi]]
+- Steven: dingen voor jezelf houden betekent niet dat ze binnen blijven; ze komen eruit via woede, gokken of porno. — [[0347 - Russ Cook (Hardest Geezer) I Haven't Told The Whole Truth About Africa!,]]
 
 ## Advies
 - **Luister naar je lichaam als alarmsysteem.** — Genegeerde signalen worden luider tot je niet meer kunt functioneren. — [[0066 - I Won 11 World Titles Because They Said I Couldn't - Anna Hemmings MBE]] `59:11`
@@ -25,6 +26,7 @@ afleveringen: 9
 - **Praat met iemand als je emoties opkropt en lasten draagt.** — Opgekropte emoties komen er op andere manieren uit (snauwen, afwezig zijn). — [[0274 - Ivan Toney I’m Finally Ready To Speak! The Truth About His Football Ban A]] `41:07`
 - **Gun jezelf rust en confronteer je problemen in plaats van ze te ontwijken.** — Wegrennen werkt tot je stopt. — [[0314 - Thierry Henry (EXCLUSIVE) I Cried Every Single Day, Dealing With Depressi]] `1:06:21`
 - **Laat emoties toe zonder ze te worden.** — Emoties onderdrukken werkt niet. — [[0314 - Thierry Henry (EXCLUSIVE) I Cried Every Single Day, Dealing With Depressi]] `1:07:23`
+- **Praat met mensen die erbij horen en verbind je met een of twee dierbaren in plaats van alles voor jezelf te houden.** — Steven: wat je binnenhoudt komt er op andere manieren uit (woede, gokken, porno). — [[0347 - Russ Cook (Hardest Geezer) I Haven't Told The Whole Truth About Africa!,]] `31:03`
 
 ## Inzichten
 - Een belangrijke trigger voor haar was het niet uiten van emoties. Ze huilde alleen en zei tegen iedereen 'het gaat goed'; openen naar de naasten was een keerpunt, want opsluiten isoleerde haar en hield de klachten in stand. — [[0066 - I Won 11 World Titles Because They Said I Couldn't - Anna Hemmings MBE]] `1:00:42`
@@ -51,6 +53,8 @@ afleveringen: 9
 - Henry kon alleen woede en onrust voelen; woede was makkelijk omdat het draaide om wat hij niet had gedaan en gaf brandstof. — [[0314 - Thierry Henry (EXCLUSIVE) I Cried Every Single Day, Dealing With Depressi]] `25:20`
 - Emoties zijn normaal maar je hoeft ze niet te worden: boos zijn is iets anders dan boos worden. — [[0314 - Thierry Henry (EXCLUSIVE) I Cried Every Single Day, Dealing With Depressi]] `1:07:23`
 - Patrice Evra beleefde iets vergelijkbaars: op zijn veertigste huilde hij voor het eerst toen zijn partner vroeg of hij gelukkig was. — [[0314 - Thierry Henry (EXCLUSIVE) I Cried Every Single Day, Dealing With Depressi]] `1:27:22`
+- Zijn bikkelharde 'hardest geezer'-houding was een copingmechanisme voor de pijn van het verbroken contact met zijn ouders; de emoties waren er wel degelijk, zo moest hij huilen bij het zien van zijn vader. — [[0347 - Russ Cook (Hardest Geezer) I Haven't Told The Whole Truth About Africa!,]] `18:03`
+- Steven: dingen voor jezelf houden betekent niet dat ze binnen blijven; het wordt een drukvat dat op andere manieren uitkomt, zoals woede, gokken of pornoverslaving. — [[0347 - Russ Cook (Hardest Geezer) I Haven't Told The Whole Truth About Africa!,]] `31:03`
 
 ## Verwant
-[[Resilience]], [[Therapy]], [[Vulnerability]], [[Leadership]], [[Anxiety]], [[Depression]], [[Parenting]], [[Trauma]], [[Exercise]], [[Authenticity]], [[Motivation]], [[Accountability]], [[Self-awareness]], [[Trust]], [[Growth mindset]]
+[[Resilience]], [[Leadership]], [[Therapy]], [[Vulnerability]], [[Anxiety]], [[Depression]], [[Parenting]], [[Exercise]], [[Trauma]], [[Purpose]], [[Authenticity]], [[Accountability]], [[Motivation]], [[Self-awareness]], [[Growth mindset]]

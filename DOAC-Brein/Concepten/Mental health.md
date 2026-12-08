@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 60
+afleveringen: 67
 ---
 # Mental health
 
-*Komt voor in 60 aflevering(en).*
+*Komt voor in 67 aflevering(en).*
 
 ## Hoe gasten het zien
 - Hij erkent dat depressie echt is en vindt overdenken een grote oorzaak; zijn generatie en vader hebben dat moeten leren. — [[0059 - Eddie Hearn on Selling Matchroom For 5 Billion]]
@@ -44,6 +44,8 @@ afleveringen: 60
 - Hij noemt het voorspelde mentale-gezondheids- en zelfmoordpandemie als gevolg van onbewust functioneren in comfort. — [[0291 - Sadhguru (World’s No.1 Guru) PREDICTS There Is A Mental Health Pandemic C]]
 - Psychologisch niet in staat zonder steunsysteem; het lichaam toont wat de geest verbergt (The Body Keeps the Score). — [[0302 - Busta Rhymes His Death Stopped My Career! Busta Rhymes Finally Opens Up A]]
 - Een gezond brein houdt je 'aan je eigen kant' en kan gedachten ordenen; bij ziekte valt dat weg. — [[0311 - The Love Expert We've Built A Loveless Society & It's Making Us Depressed]]
+- Geestelijke gezondheid is kwetsbaar; wie dat vroeg ziet, begrijpt dat iedereen kan instorten. — [[0339 - Tim Dillon (Comedian) The Boomers Are A Selfish Generation!. Gen Z Has Ex]]
+- Gokken, drinken, isolatie en gebrek aan betekenis leidden tot wanhoop; hij erkent dat zonder inzicht het gevoel van hulpeloosheid zwaar weegt. — [[0347 - Russ Cook (Hardest Geezer) I Haven't Told The Whole Truth About Africa!,]]
 - Rubin kreeg op zijn 33e paniekaanvallen en depressie na zakelijk verlies van zekerheid; therapie, medicatie en jaren herstel. — [[0617 - How Do You Know When Your Art Is Actually Finished]]
 
 ## Advies
@@ -88,6 +90,9 @@ afleveringen: 60
 - **Zorg dat je een steunsysteem hebt voordat je weer werk uitbrengt of groot verandert.** — Hij kon negen jaar niets uitbrengen zonder zijn manager. — [[0302 - Busta Rhymes His Death Stopped My Career! Busta Rhymes Finally Opens Up A]] `1:17:35`
 - **Ga naar een ander brein als je geest in nood is.** — Een brein in nood heeft een ander brein nodig; mensen blijven te lang doorgaan. — [[0311 - The Love Expert We've Built A Loveless Society & It's Making Us Depressed]] `1:18:47`
 - **Wees mild over terugval.** — Intolerantie voor terugval wordt zelf een probleem; terugval hoort bij vooruitgang. — [[0311 - The Love Expert We've Built A Loveless Society & It's Making Us Depressed]] `1:21:20`
+- **Besteed minder tijd online en zoek echte mensen en echte plekken op.** — Online zijn en piekeren over dingen die je niet kunt beheersen is een recept voor ongeluk; echte menselijke interactie verbetert je mentale gezondheid sterk. — [[0339 - Tim Dillon (Comedian) The Boomers Are A Selfish Generation!. Gen Z Has Ex]] `1:05:21`
+- **Gebruik lange wandelingen, gesprekken en mensen helpen als mentale gezondheidsmechanismen.** — Dit zijn de dingen die Tim zelf doet om mentaal gezond te blijven. — [[0339 - Tim Dillon (Comedian) The Boomers Are A Selfish Generation!. Gen Z Has Ex]] `1:05:21`
+- **Overweeg therapie en probeer het minstens een keer.** — Het geeft je andere prioriteiten en lucht opgekropte dingen op; het is geen schande. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `1:37:16`
 - **Zoek een praktijk die je in jezelf grondt en doe daarbij therapie als dat past.** — Je moet eerst weten wat jij voelt voordat je kunt weten wat bij jou past. — [[0617 - How Do You Know When Your Art Is Actually Finished]] `2:13:59`
 
 ## Inzichten
@@ -245,6 +250,19 @@ afleveringen: 60
 - Echte resilience hoeft er niet sterk uit te zien; het is begrip dat waanzin een legitiem aandeel heeft ook in een gezond leven. Het rigide geloof 'ik ben nu beter' kan zelf een probleem worden omdat het terugval niet toestaat; de geest kent seizoenen. — [[0311 - The Love Expert We've Built A Loveless Society & It's Making Us Depressed]] `1:20:49`
 - Schaamte rond psychische klachten ontstaat door een kloof tussen zelfkennis (van binnenuit) en kennis van anderen (alleen wat ze tonen); daardoor denkt iedereen dat hij alleen is. — [[0311 - The Love Expert We've Built A Loveless Society & It's Making Us Depressed]] `1:14:37`
 - Sociale jetlag: per uur verschil tussen doordeweekse en weekendtijden steeg bij studenten suïcidale gedachten (zonder daad) met 17% (transcript noemt eerst '177%'), sterker bij kwetsbare mensen. ⚠️ — [[0313 - The Fitness Scientist Even A Little Alcohol Is Hurting Your Health!, Late]] `1:04:11`
+- Geestelijke gezondheid is het enige medische gebied waar uitkomsten verslechteren (verslaving, depressie, suïcidaliteit) ondanks vooruitgang in de neurowetenschap. — [[0331 - The Male Psychology Doctor “There Is A Crisis Going On With Men!, “We’ve]] `11:22`
+- Mensen met een schizofrene ouder zien de kwetsbaarheid van geestelijke gezondheid scherper: een zenuwinzinking of stressgebeurtenis kan iedereen over een grens duwen. Het kind voelt zich minder veilig en verwacht dat er iets slechts aankomt. — [[0339 - Tim Dillon (Comedian) The Boomers Are A Selfish Generation!. Gen Z Has Ex]] `07:15`
+- Een kind begrijpt lichamelijke ziekte makkelijk, maar psychische ziekte pas veel later. Ook als je als 12-jarige voelt dat het niet klopt, kan niemand in het gezin het benoemen; in zijn Iers-katholieke gezin zei men alleen dat zijn moeder 'excentriek' was. — [[0339 - Tim Dillon (Comedian) The Boomers Are A Selfish Generation!. Gen Z Has Ex]] `10:19`
+- Onverwerkt trauma ben je volgens hem nooit helemaal klaar mee in één leven; hij heeft een flink deel verwerkt en er is altijd meer werk. Je kunt altijd naar een betere mentale plek proberen te komen. — [[0339 - Tim Dillon (Comedian) The Boomers Are A Selfish Generation!. Gen Z Has Ex]] `49:13`
+- Nuchter worden is niet het einde van de reis maar het begin: pas dan kun je leren omgaan met geestelijke en lichamelijke gezondheid en balans. Je faalt daarna nog vaak, maar je begint niet opnieuw met gebruiken, liegen of de oude gedragingen. — [[0339 - Tim Dillon (Comedian) The Boomers Are A Selfish Generation!. Gen Z Has Ex]] `1:04:18`
+- Veel tijd online, in je hoofd zitten en piekeren over dingen die je niet kunt beheersen is een recept voor ongeluk. Een wandeling, het strand of een boek heeft meer waarde dan eindeloos scrollen, en echte menselijke interactie verbetert de mentale gezondheid sterk. — [[0339 - Tim Dillon (Comedian) The Boomers Are A Selfish Generation!. Gen Z Has Ex]] `1:05:21`
+- Carr's motivatie komt uit zijn jeugd: zijn depressieve, grappige moeder aan het lachen maken, wat zijn hele kindertijd richtte op humor. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `19:12`
+- Volgens Carr is verdriet iets anders dan depressie; je kunt als je verdrietig bent (omstandigheden) er iets aan doen, terwijl depressie een ziekte is. Suïcide is een permanente oplossing voor een tijdelijk probleem: je wilt niet niets voelen maar je beter voelen. ⚠️ — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `24:55`
+- Aminozuren (tryptofaan, fenylalanine, tyrosine) worden neurotransmitters (serotonine, dopamine); tekorten kunnen tot stemmingsproblemen leiden die als psychische ziekte worden benoemd. ⚠️ — [[0344 - World No. 1 Biohacking Expert I Tested 100,000 People's DNA. This Diet Wi]] `29:10`
+- Niet weten waarom je je zo voelt versterkt de hulpeloosheid; achteraf is het logisch dat gokken, drinken en een leven zonder betekenis tot ellende leiden, maar toen zag hij dat niet. — [[0347 - Russ Cook (Hardest Geezer) I Haven't Told The Whole Truth About Africa!,]] `26:53`
+- Na een jaar vaste routine (opstaan, rennen, eten) viel alles weg en miste hij beweging en structuur; hij wil weer gaan trainen, al niet 60 à 70 km per dag. Veel onzekerheden (woonplek, loopbaan) geven mentale uitdagingen. — [[0347 - Russ Cook (Hardest Geezer) I Haven't Told The Whole Truth About Africa!,]] `1:53:24`
+- Gevoelens van angst, somberheid en onrust zijn normaal en bijna onvermijdelijk; de gast wil het narratief veranderen en slecht voelen normaliseren in plaats van snel een pil voorschrijven. Ze meet haar leven niet aan geluk maar aan voldoening. ⚠️ — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]] `1:12:45`
+- De meeste mensen kroppen dingen op in hun lichaam; therapie is een uitlaatklep, geen zwakte maar een teken van sterkte. Hij gelooft dat niemand uit een goede therapeut stapt met de gedachte dat hij het niet nodig had. ⚠️ — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `1:39:24`
 - Het gevoel opgesloten te zitten in een keuze (carrière, relatie) is volgens Rubin een gevoel dat iets moet sterven, maar niet je lichaam. Je kunt altijd de tafel verlaten, naar een goedkope mooie plek verhuizen en een ander spel spelen. — [[0617 - How Do You Know When Your Art Is Actually Finished]] `55:28`
 - Bezoek aan een vriend na een zelfmoordpoging: Rubin zei dat hij in de 'sweet spot' zat omdat hij op de resetknop had gedrukt en niets meer hoefde. Dat was het eerste waar de vriend op reageerde. (Dit was zijn verhaal; het is geen klinisch advies.) ⚠️ — [[0617 - How Do You Know When Your Art Is Actually Finished]] `1:01:40`
 - Op zijn 33e kreeg hij paniekaanvallen, slapeloosheid en misselijkheid toen een mentor werd weggestuurd en de opvolger zijn contract in twijfel trok. Hij had nooit instabiliteit gekend en 'miste de spieren' ervoor; het duurde jaren, ook nadat het zakelijke probleem was opgelost. — [[0617 - How Do You Know When Your Art Is Actually Finished]] `1:08:27`
@@ -255,4 +273,4 @@ afleveringen: 60
 - **Vier fundamenten van een gezond leven**: Voeding: wat je in je lichaam stopt → Beweging: hoe je je lichaam beweegt → Geest: een praktijk ontwikkelen die bij je past → Slaap: ervoor zorgen dat het klopt — [[0117 - Calm App Founder From $0 To $2 Billion By Making The World Meditate Micha]] `01:14:45`
 
 ## Verwant
-[[Resilience]], [[Parenting]], [[Leadership]], [[Social media]], [[Work-life balance]], [[Happiness]], [[Authenticity]], [[Relationships]], [[Trauma]], [[Imposter syndrome]], [[Anxiety]], [[Purpose]], [[Burnout]], [[Sleep]], [[Entrepreneurship]]
+[[Resilience]], [[Parenting]], [[Leadership]], [[Social media]], [[Happiness]], [[Work-life balance]], [[Relationships]], [[Trauma]], [[Anxiety]], [[Purpose]], [[Authenticity]], [[Imposter syndrome]], [[Sleep]], [[Grief]], [[Communication]]

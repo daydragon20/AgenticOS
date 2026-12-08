@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 19
+afleveringen: 21
 ---
 # Storytelling
 
-*Komt voor in 19 aflevering(en).*
+*Komt voor in 21 aflevering(en).*
 
 ## Hoe gasten het zien
 - Videos als delen van een universum met doorlopende grappen, zodat kijkers meer willen zien. — [[0095 - How To Build A Following Of 10 Million + Mrwhosetheboss]]
@@ -22,6 +22,7 @@ afleveringen: 19
 - Grote marketeers vertellen verhalen die dicht genoeg bij de waarheid liggen om te geloven. — [[0271 - CMO Of Netflix, Uber & Apple! Work Life Balance Is BAD Advice! I Lost My]]
 - Het beste verhaal wint, niet het juiste antwoord; verhalen worden onthouden en overtuigen. — [[0296 - The Savings Expert “Do Not Buy A House!”, How To Turn £100 Into £1.5m Wit]]
 - Het oudste en meest waardevolle middel om waarden door te geven. — [[0303 - The Man Who Followed Elon Musk Everywhere Elon's Dad Abused Him, His Tran]]
+- Verhaal eerst, uitleg later; mensen onthouden verhalen, niet uitleg of data. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]]
 - Hij ziet elke moeilijke situatie als een scene in een verhaal met een boog, wat wanhoop en slachtofferschap voorkomt. — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]]
 
 ## Advies
@@ -38,6 +39,8 @@ afleveringen: 19
 - **Vertel verhalen in je presentatie en laat het einde tot later.** — Verhalen wekken nieuwsgierigheid en blijven hangen. — [[0180 - The Speaking Expert How To Speak So Everyone Hears You Julian Treasure]] `1:04:39`
 - **Gebruik verhalen, anekdotes en emotie om je boodschap over te brengen, naast data.** — Emotie en nieuwheid trekken aandacht en onthouden; mensen leren van verhalen. — [[0211 - No.1 Neuroscientist Age 30 to 50 Will Be Your Unhappiest, Here's How To F]] `30:31`
 - **Vertel verhalen in plaats van alleen feiten en cijfers.** — Het beste verhaal wint en wordt onthouden. — [[0296 - The Savings Expert “Do Not Buy A House!”, How To Turn £100 Into £1.5m Wit]] `1:41:57`
+- **Vertel eerst een verhaal, geef daarna de uitleg en cijfers.** — Verhalen blijven hangen en wekken emotie. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `1:46:30`
+- **Laat de potentiële klant het product zo snel mogelijk ervaren of zich erin verbeelden, en gebruik verhalen.** — Mensen overtuigen zichzelf via mentale simulatie. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `1:08:51`
 - **Zie je moeilijke situatie als scene in een verhaal.** — Het geeft een boog en voorkomt wanhoop en slachtofferschap. — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]] `1:33:40`
 
 ## Inzichten
@@ -76,12 +79,15 @@ afleveringen: 19
 - Een goed Hinge-profiel vertelt een verhaal: duidelijke headshot zonder filter of zonnebril, een activiteit, vrienden/familie, een full-body foto, en prompts die humor en kwetsbaarheid mengen. Vermijd 'Where's Waldo'-foto's, foto's met een ex of onduidelijk romantisch interesseobject, eenwoordantwoorden, typo's en eenzijdigheid (bijvoorbeeld overal met een drankje). — [[0293 - The Love Expert Why Women Are Addicted To Fk Boys & Why You Should Have A]] `1:38:07`
 - Specificiteit is universeel (comedieregel): 'ik kan niet fietsen' of 'ik wil debatteren over parallel parkeren in Boston' trekt meer reacties dan clichés. Vermijd selfies, sportschoolselfies en rooksfoto's. — [[0293 - The Love Expert Why Women Are Addicted To Fk Boys & Why You Should Have A]] `1:42:44`
 - Het beste verhaal wint, niet het juiste antwoord. Ken Burns en comedians nemen bekende informatie en vertellen die goed. Verhalen worden onthouden en verminderen onzekerheid, dus mensen geloven ze zelfs als ze overduidelijk onwaar zijn (Trump's naaldenverhaal over vaccins; zelfs neurowetenschapper Tali Sharot voelde de aantrekkingskracht). — [[0296 - The Savings Expert “Do Not Buy A House!”, How To Turn £100 Into £1.5m Wit]] `1:41:57`
+- Mensen onthouden verhalen en niet uitleg; begin met het verhaal en geef daarna de feiten. Data meet data, emotie meet emotie. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `1:46:30`
+- Voor een aankoop simuleren mensen mentaal hoe hun leven eruitziet met het product. Verhalen laten dat deel van de hersenen werken; bij autoverkoop is regel nummer één de klant zo snel mogelijk achter het stuur te krijgen. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `1:08:17`
 - Hij las de gebeurtenissen als bewijs van betekenis: als iets zo zwaar was, moest het wel voor iets groots dienen, naar het model van Assepoester waar eerst slechte dingen gebeuren voor het goede komt. — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]] `08:22`
 - Hij hield zijn persoonlijke verhaal bewust achter omdat het verhaal van iemand die 35 keer gearresteerd is pas goed eindigt als je er iets groots mee bereikt; iedereen laat een verhaal na. — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]] `1:33:08`
 - Iemand die een zware situatie ziet als bestemming valt in wanhoop; wie het ziet als deel van een verhaal met een boog kan eruit werken. — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]] `1:35:14`
 
 ## Protocollen
 - **Business storytelling met de klant als held**: Onderzoek eerst het publiek: groepen, helden, schurken, waarden en motivatie. → Begin met een emotioneel, persoonlijk verhaal. → Zet de klant als held met een doel. → Positioneer jezelf als hulpfiguur (light figure) die hem helpt zijn doel te bereiken. → Gebruik feiten alleen om het gevoel te ondersteunen, niet als opening. — [[0167 - The More Successful You Are The Longer You’ll Live Will Storr]] `32:30`
+- **Spreken met verhaal-eerst**: Begin met een verhaal of een vraag die nieuwsgierigheid wekt → Laat mensen emotioneel investeren → Geef daarna de relevante feiten en cijfers → Gebruik we-taal en schilder de randen met oogcontact — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `1:46:30`
 
 ## Verwant
-[[Leadership]], [[Curiosity]], [[Resilience]], [[Parenting]], [[Career]], [[Relationships]], [[Creativity]], [[Mental health]], [[Empathy]], [[Work-life balance]], [[Communication]], [[Gratitude]], [[Hedonic adaptation]], [[Authenticity]], [[Marketing]]
+[[Leadership]], [[Creativity]], [[Curiosity]], [[Parenting]], [[Resilience]], [[Career]], [[Relationships]], [[Mental health]], [[Communication]], [[Work-life balance]], [[Marketing]], [[Empathy]], [[Loneliness]], [[Hedonic adaptation]], [[Authenticity]]

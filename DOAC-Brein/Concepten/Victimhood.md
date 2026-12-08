@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 7
+afleveringen: 9
 ---
 # Victimhood
 
-*Komt voor in 7 aflevering(en).*
+*Komt voor in 9 aflevering(en).*
 
 ## Hoe gasten het zien
 - Slachtofferschap als identiteit levert sympathie op en wordt door sociale media beloond, maar houdt je vast. — [[0111 - The Subtle Art Of Not Giving A Fck Mark Manson]]
@@ -14,12 +14,15 @@ afleveringen: 7
 - Cole weigert zijn wonden als identiteit te dragen en richt zich op de kracht die pijn oplevert in plaats van op de pijn zelf. — [[0229 - Cole Sprouse My Narcissistic Mum Sacrificed My Childhood For Fame!]]
 - Je problemen bij je ouders leggen is volgens Simon onmachtig en niet nuttig; kies introspectie met verantwoordelijkheid. — [[0230 - Simon Sinek Opens Up About His Struggle with Loneliness, Love, Dating!]]
 - Mentale houding van 'ze deden mij dit' die vergiftigt; hij herkadert tegenslag als kans en medicijn. — [[0244 - Macklemore How I Destroyed My Addiction & Overcame My Darkest Times]]
+- Slachtofferschap kan innerlijk worden; dan is er geen dader meer nodig om ons klein te houden. — [[0335 - The Childhood Trauma Doctor Your Childhood Trauma Changes The Shape Of Yo]]
+- Slachtofferschap geeft vrijstelling van verantwoordelijkheid en een gevoel van gelijk, maar houdt je vast. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]]
 
 ## Advies
 - **Laat je verhaal van slachtofferschap los als identiteit.** — Vasthouden maakt veranderen onmogelijk, hoe angstig loslaten ook voelt. — [[0111 - The Subtle Art Of Not Giving A Fck Mark Manson]] `1:06:09`
 - **Neem persoonlijke verantwoordelijkheid en wijs de slachtofferrol af, zonder je pijn te ontkennen.** — Het is waar en optimistisch en geeft je de kracht je leven 100 keer beter te maken. — [[0146 - Tom Bilyeu From Broke & Sleeping On The Floor To A $1 Billion Business]] `36:22`
 - **Beslis dat je jezelf niet als slachtoffer labelt maar focus op wat je kunt controleren.** — Een label beïnvloedt gedrag en zelfvertrouwen. — [[0160 - Victimhood & Self-sabotage Is Destroying The World In 2022 Africa Brooke]] `1:29:46`
 - **Herkader tegenslag als kans en medicijn, niet als slachtofferschap.** — Dit geeft betekenis en vervulling; slachtoffergedachten vergiftigen. — [[0244 - Macklemore How I Destroyed My Addiction & Overcame My Darkest Times]] `1:04:14`
+- **Kies bewust of je mensen die in slachtofferschap zitten in je omgeving wilt.** — Je kunt iemand niet repareren die dat niet wil. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]] `1:33:19`
 
 ## Inzichten
 - Mensen die veel hebben meegemaakt kunnen moeilijk verantwoordelijkheid nemen omdat het betekent dat je iets moet veranderen, en omdat hun verhaal hun identiteit en sympathiebron is geworden. — [[0111 - The Subtle Art Of Not Giving A Fck Mark Manson]] `1:06:09`
@@ -35,6 +38,9 @@ afleveringen: 7
 - Onderscheid introspectie met verantwoordelijkheid van slachtofferschap: je ouders de schuld geven is onmachtig. Je kunt ze zonder wrok vergeven en zelf de vaardigheden leren die ze niet hadden. — [[0230 - Simon Sinek Opens Up About His Struggle with Loneliness, Love, Dating!]] `44:51`
 - Geluk is vluchtig; wat houdbaar is, is betekenis en doel. Beproevingen zoals verdriet of verraad kunnen als medicijn en zegen worden gebruikt. — [[0244 - Macklemore How I Destroyed My Addiction & Overcame My Darkest Times]] `1:03:10`
 - Slachtofferdenken ('ze deden mij dit') is toxisch; zien als kans en met geloof schoon en eerlijk blijven creëert betekenis. — [[0244 - Macklemore How I Destroyed My Addiction & Overcame My Darkest Times]] `1:04:14`
+- Slachtofferschap kan innerlijk worden: dan is er geen dader meer nodig om ons klein te houden. Wie juridisch slachtoffer is, hoeft geen schuld en schaamte naar binnen te nemen. — [[0335 - The Childhood Trauma Doctor Your Childhood Trauma Changes The Shape Of Yo]] `1:05:06`
+- Veel mensen willen niet horen dat ze hun leven kunnen veranderen omdat slachtofferschap hun ongeluk rechtvaardigt; Mo Gawdat zag dat ongeveer 10% afhaakte bij het hoofdstuk over persoonlijke verantwoordelijkheid. ⚠️ — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]] `1:26:37`
+- Wie mensen die in slachtofferschap blijven wil helpen, moet beseffen dat ze dat soms niet willen: laat ze zijn waar ze zijn, en kies zelf of je ze aanneemt, met ze gaat daten of omgaat. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]] `1:33:19`
 
 ## Verwant
-[[Personal responsibility]], [[Trauma]], [[Identity]], [[Vulnerability]], [[Anxiety]], [[Self-awareness]], [[Social media]], [[Communication]], [[Hedonic adaptation]], [[Self-esteem]], [[Boundaries]], [[Honesty]], [[Affirmations]], [[Empathy]], [[Locus of control]]
+[[Trauma]], [[Identity]], [[Anxiety]], [[Personal responsibility]], [[Communication]], [[Boundaries]], [[Vulnerability]], [[Self-awareness]], [[Mental health]], [[Parenting]], [[Resilience]], [[Social media]], [[Emotional regulation]], [[Accountability]], [[Hedonic adaptation]]

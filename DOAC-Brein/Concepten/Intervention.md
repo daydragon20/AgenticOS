@@ -14,4 +14,4 @@ afleveringen: 2
 - De interventie van 9 maart 2008 markeert het begin van zijn herstel; hij noemt 10 maart 2008 zijn nuchtere datum. Hij dacht een Jackass-opname in te plannen maar plande zijn interventie. — [[0261 - JACKASS Star Steve-O A SHOCKING Story Of Unaddressed Childhood Trauma, 3-]] `1:13:21`
 
 ## Verwant
-[[Grief]], [[Fame]], [[Addiction]], [[Relationships]], [[Positive thinking]], [[Purpose]], [[Hypnosis]], [[People pleasing]], [[Proactivity]], [[Boundaries]], [[Estrogen]], [[Health communication]], [[Gratitude]], [[Touch]], [[Hypothyroidism]]
+[[Fame]], [[Relationships]], [[Grief]], [[Addiction]], [[Proactivity]], [[Forgiveness]], [[People pleasing]], [[Cancer]], [[Purpose]], [[Terminal illness]], [[Free speech]], [[Self-care]], [[Communication]], [[Boundaries]], [[Ageing]]

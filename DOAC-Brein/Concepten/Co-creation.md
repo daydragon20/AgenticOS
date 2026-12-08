@@ -26,4 +26,4 @@ afleveringen: 1
 - **Samen afspreken hoe je steun wilt**: Eerst een van jullie deelt een slechte dag en wat hij nodig heeft → Bespreek een veilige ruimte → Beide partners vertellen hun perspectief → Spreek af welke formulering en toon je gebruikt → Pas dit toe op volgende momenten — [[0230 - Simon Sinek Opens Up About His Struggle with Loneliness, Love, Dating!]] `1:08:12`
 
 ## Verwant
-[[Infinite game]], [[Purpose]], [[Accountability]], [[Meditation]], [[Vulnerability]], [[Dating apps]], [[Quarter-life crisis]], [[Context]], [[Relationship compatibility]], [[Victimhood]], [[Trust]], [[Contempt]], [[Oxytocin]], [[Emotional suppression]], [[Mental fitness]]
+[[Oxytocin]], [[Holding space]], [[Purpose]], [[Emotional suppression]], [[Feedback]], [[Loneliness]], [[Communication]], [[Context]], [[Victimhood]], [[Dating apps]], [[ADHD]], [[Accountability]], [[Vulnerability]], [[Trust]], [[Quarter-life crisis]]

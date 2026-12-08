@@ -15,4 +15,4 @@ afleveringen: 1
 - Als hij in de gevangenis een jonge man hoorde die verkracht werd en later moest kiezen tussen aangifte of zwijgen, zag hij hoe iemand onder dwang beslissingen moet nemen waarbij elke keuze schadelijk is. — [[0202 - (EXCLUSIVE) Billy McFarland The Man Behind The Infamous Fyre Festival Dis]] `1:23:54`
 
 ## Verwant
-[[Team building]], [[Solitary confinement]], [[Timeline]], [[Accountability]], [[Management]], [[Apology]], [[Marketing]], [[Reintegration]], [[Need for validation]], [[Community building]], [[Mental health]], [[Remorse]], [[Event planning]], [[Misinformation]], [[Shortcut]]
+[[Restitution]], [[Powerlessness]], [[Mental health]], [[Transparency]], [[Delegation]], [[Relationships]], [[Misinformation]], [[Insecurity]], [[Uncertainty]], [[Cash flow]], [[Sunk cost fallacy]], [[Self-awareness]], [[Defensiveness]], [[PTSD]], [[Need for validation]]

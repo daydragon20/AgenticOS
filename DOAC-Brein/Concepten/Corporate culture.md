@@ -15,4 +15,4 @@ afleveringen: 1
 - Contrast: bedrijven die vroeger een 10 waren door hun cultuur en nu een 6 voelen, zullen harder lijden dan bedrijven die van 8 naar 6 gingen, zegt Steven. ⚠️ — [[0067 - The Secret To Loving Your Work with Bruce Daisley]] `11:18`
 
 ## Verwant
-[[Autonomy]], [[Default mode network]], [[Affect]], [[Team size]], [[Employee engagement]], [[Meaning and purpose]], [[Creativity]], [[Career]], [[Content moderation]], [[Social connection]], [[Childhood trauma]], [[Regulation]], [[Collective effervescence]], [[Happiness]], [[Resilience]]
+[[Content moderation]], [[Loneliness]], [[Ego depletion]], [[Social connection]], [[Creativity]], [[Career]], [[Childhood trauma]], [[Resilience]], [[Autonomy]], [[Collective effervescence]], [[Remote work]], [[Meaning and purpose]], [[Happiness]], [[Decision fatigue]], [[Employee engagement]]

@@ -15,4 +15,4 @@ afleveringen: 1
 - Eenzame opsluiting gaf hem tijd om langer vooruit te denken dan 'twee uur vandaag'; hij noemt dat het enige positieve. In de Fyre-tijd kon hij niet verder dan 14:00 denken. — [[0202 - (EXCLUSIVE) Billy McFarland The Man Behind The Infamous Fyre Festival Dis]] `1:31:09`
 
 ## Verwant
-[[Team building]], [[Timeline]], [[Accountability]], [[Management]], [[Apology]], [[Marketing]], [[Reintegration]], [[Need for validation]], [[Community building]], [[Mental health]], [[Remorse]], [[Event planning]], [[Misinformation]], [[Shortcut]], [[Crisis management]]
+[[Restitution]], [[Powerlessness]], [[Mental health]], [[Transparency]], [[Delegation]], [[Relationships]], [[Misinformation]], [[Insecurity]], [[Uncertainty]], [[Cash flow]], [[Sunk cost fallacy]], [[Self-awareness]], [[Defensiveness]], [[PTSD]], [[Need for validation]]

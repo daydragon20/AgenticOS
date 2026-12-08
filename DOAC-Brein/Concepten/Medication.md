@@ -20,4 +20,4 @@ afleveringen: 3
 - Bij manie is de partner vaak meer in nood dan tijdens depressie; Fry had zelf een manische episode met visioenen waarbij zijn psychiater een kalmerend middel gaf en waarschuwde dat het een gevaarlijke dag was. — [[0201 - Stephen Fry “Lost, alone and I wanted to take my life”]] `1:11:30`
 
 ## Verwant
-[[Purpose]], [[Self-esteem]], [[Depression]], [[Anxiety]], [[Happiness]], [[Resilience]], [[Therapy]], [[Trauma]], [[Friendship]], [[Exercise]], [[Envy]], [[Relationship patterns]], [[Leadership]], [[IBS]], [[Distress tolerance]]
+[[Purpose]], [[Friendship]], [[Depression]], [[Self-esteem]], [[Trauma]], [[Happiness]], [[Anxiety]], [[Therapy]], [[Exercise]], [[Resilience]], [[Resentment]], [[Feedback]], [[Communication]], [[Hedonic adaptation]], [[Sleep]]

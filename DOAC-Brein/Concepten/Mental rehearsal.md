@@ -20,4 +20,4 @@ afleveringen: 1
 - **Mentale repetitie van een gedrag**: Kies het gedrag dat je wilt veranderen → Bedenk hoe je niet gaat denken, doen en voelen → Speel de gewenste handeling in gedachten van begin tot eind door → Herhaal tot het natuurlijk voelt en makkelijker gaat → Kies de emotie die je daarbij wilt voelen — [[0272 - Doctor Joe Dispenza Your Thoughts Are Making You Sick! You MUST Do This B]] `34:01`
 
 ## Verwant
-[[Fight or flight]], [[Meditation]], [[Emotion]], [[Wisdom]], [[Placebo and mind-body]], [[Personality]], [[Brain coherence]], [[Morning routine]], [[Neuroplasticity]], [[Heart coherence]], [[Epigenetics]], [[Subconscious mind]], [[Free will]], [[Pineal gland]], [[Trauma]]
+[[Stress response]], [[Neuroplasticity]], [[Heart coherence]], [[Brain coherence]], [[Memory]], [[Brain waves]], [[Subconscious mind]], [[Belief]], [[Mind-body connection]], [[Morning routine]], [[Habit]], [[Collective consciousness]], [[Trauma]], [[Wisdom]], [[Fight or flight]]

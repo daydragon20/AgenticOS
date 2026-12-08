@@ -1,15 +1,16 @@
 ---
 type: concept
-afleveringen: 5
+afleveringen: 6
 ---
 # Chronotype
 
-*Komt voor in 5 aflevering(en).*
+*Komt voor in 6 aflevering(en).*
 
 ## Hoe gasten het zien
 - Biologische voorkeur voor vroeg of laat wakker zijn: ongeveer 15% leeuweriken, 20% uilen, circa tweederde ertussen. — [[0130 - The Real Trick To Long Term Motivation Daniel Pink]]
 - Genetisch bepaald voorkeurstijdstip van slapen (ochtend-, avond- of tussentype); minstens 22 genen spelen mee en je kiest het niet. — [[0228 - Matthew Walker The World’s No.1 Sleep Expert (The 6 Sleep Hacks You NEED!]]
 - Aangeboren voorkeur voor vroeg of laat slapen; Holmes vindt de variatie klein (hooguit 1-1,5 uur). — [[0313 - The Fitness Scientist Even A Little Alcohol Is Hurting Your Health!, Late]]
+- Aanleg om vroeg of laat te slapen; tot 50% genetisch (tweelingstudies), verschuift met leeftijd (tieners later, ouderen vroeger). — [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]]
 - Ochtend- of avondtype; de gast betwist dat dit vooral genetisch is, want haar patienten keerden terug naar slapen van 22:00 tot 6:00. — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]]
 - Genetisch-biologisch profiel van hormonen en energie over de dag: AM-verschoven, PM-verschoven of bifasisch. — [[0624 - Neuroscientist Dr Sahar Yousef How to Break Phone Addiction and Focus]]
 
@@ -24,10 +25,11 @@ afleveringen: 5
 - Chronotype is genetisch vastgelegd (minstens 22 genen, ongeveer een derde-derde-derde verdeling); de verscheidenheid zorgt dat een stam maar 2-3 uur kwetsbaar is. Een vroeg of laat type is dus geen keuze of luiheid. — [[0228 - Matthew Walker The World’s No.1 Sleep Expert (The 6 Sleep Hacks You NEED!]] `16:30`
 - Ongeveer een derde van de stellen noemt slaapproblemen als reden of bijdragende factor bij een breuk; een verschil in chronotype is er een van. ⚠️ — [[0228 - Matthew Walker The World’s No.1 Sleep Expert (The 6 Sleep Hacks You NEED!]] `19:05`
 - Holmes ziet 'chronotype' grotendeels als smoes: de echte variatie is hooguit een uur tot anderhalf uur, plus leeftijdseffecten, geen verschil van 1 uur 's nachts versus 9 uur 's avonds. 'Nachtmens' is meestal een keuze. — [[0313 - The Fitness Scientist Even A Little Alcohol Is Hurting Your Health!, Late]] `14:35`
+- Tweelingstudies suggereren dat tot 50% van het chronotype genetisch is; tieners worden later en ouderen weer vroeger. — [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]] `46:28`
 - Chronotypes (vroege vogel/nachtuil) zijn volgens haar niet louter genetisch: patienten, ook nachtwerkers, keerden na behandeling terug naar slapen van 22:00 tot 6:00. Mensen zijn dagjagers en kunnen met normale hersenchemie niet goed 's nachts werken. ⚠️ — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]] `21:52`
 - Chronotypes bepalen het beste tijdstip voor focus: AM-verschoven (ongeveer 25% van de bevolking) pieken vroeg en verliezen steam, PM-verschoven (ongeveer 16% volgens haar lab) pieken laat en zijn vaak creatief, en bifasische mensen (de meerderheid) hebben een ochtendpiek, middagdip en tweede wind. De evolutiegedachte: een stam heeft mensen nodig die op wisselende tijden wakker zijn. ⚠️ — [[0624 - Neuroscientist Dr Sahar Yousef How to Break Phone Addiction and Focus]] `1:38:46`
 - Je kunt AM-verschoven zijn herkennen doordat je, ook als je tot 2 uur 's nachts opblijft, toch vroeg wakker wordt zonder wekker of licht. — [[0624 - Neuroscientist Dr Sahar Yousef How to Break Phone Addiction and Focus]] `1:39:49`
 - Cognitieve vermogens (aandachtsspanne) zijn niet constant en verschillen per tijd van de dag; de wereld is gebouwd rond AM-mensen, dus plan belangrijke meetings op je beste tijd waar mogelijk. Yousef en Steven vinden hun prestaties bij een 7-uurs meeting of een ochtendpodcast slecht. — [[0624 - Neuroscientist Dr Sahar Yousef How to Break Phone Addiction and Focus]] `1:44:31`
 
 ## Verwant
-[[Circadian rhythm]], [[Sleep]], [[Creativity]], [[Leadership]], [[Social connection]], [[Melatonin]], [[REM sleep]], [[Caffeine]], [[Longevity]], [[Alcohol]], [[Insulin resistance]], [[Blue light]], [[Sleep debt]], [[Deep sleep]], [[Dopamine]]
+[[Circadian rhythm]], [[Sleep]], [[Alcohol]], [[Melatonin]], [[Insulin resistance]], [[REM sleep]], [[Blue light]], [[Social connection]], [[Creativity]], [[Leadership]], [[Alzheimer's disease]], [[Sleep deprivation]], [[Sleep hygiene]], [[Caffeine]], [[Sleep debt]]

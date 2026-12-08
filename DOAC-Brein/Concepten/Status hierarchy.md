@@ -15,4 +15,4 @@ afleveringen: 1
 - Er is altijd een hiërarchie van welvaart: wie water kan betalen wil cola, dan wodka, dan speciale tequila, en $38 voor een drankje; als iedereen universele zorg krijgt, wil sommigen privézorg. Daarom verdwijnt de rol van geld niet. — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]] `25:27`
 
 ## Verwant
-[[Social environment]], [[Engineering]], [[Free market]], [[Purpose]], [[Bitcoin]], [[Digital transformation]], [[Compound interest]], [[Inflation]], [[Creativity]], [[Credibility]], [[Diminishing returns]], [[Convertible bond]], [[Artificial intelligence]], [[Scarcity]], [[Fiat currency]]
+[[Preferred stock]], [[Purpose]], [[Engineering]], [[Real estate]], [[Exercise]], [[Artificial intelligence]], [[First-mover advantage]], [[Credibility]], [[Social environment]], [[Digital transformation]], [[S-curve]], [[Time horizon]], [[Attitude]], [[Free market]], [[Capital asset]]

@@ -20,4 +20,4 @@ afleveringen: 1
 - Inkomen groeit via discontinue sprongen (nieuwe markt, nieuwe vaardigheid, partnerschap), beleggen groeit via tijd. We denken fout over beide: 20% erbij is niets vergeleken met 5x. — [[0265 - The Money Expert Do Not Buy A House!... The 10 Ways To Make REAL Money! R]] `57:03`
 
 ## Verwant
-[[Compound interest]], [[Conscious spending plan]], [[Cryptocurrency]], [[Scarcity of skills]], [[Trader vs investor]], [[Money psychology]], [[Target date fund]], [[Phantom costs]], [[Impulsiviteit]], [[Buy vs rent]], [[Fees]], [[Emergency fund]], [[Status]], [[Automatisering]], [[Carrière & werk]]
+[[Emergency fund]], [[Impulsiviteit]], [[Conscious spending plan]], [[Fees]], [[Index fund]], [[Compound interest]], [[Target date fund]], [[Carrière & werk]], [[Prenup]], [[Rich life]], [[Opportunity cost]], [[Cryptocurrency]], [[Diversificatie]], [[Trader vs investor]], [[Scarcity of skills]]

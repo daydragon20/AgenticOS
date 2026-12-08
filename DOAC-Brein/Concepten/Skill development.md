@@ -15,4 +15,4 @@ afleveringen: 1
 - Vaardigheden en kennis kan niemand je afnemen, en mensenvaardigheden worden waardevoller als agents je computer bedienen. Daarom investeert Cuban in face-to-face zaken als silent discos; sportwaarderingen stijgen omdat ze AI-proof lijken. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]] `56:31`
 
 ## Verwant
-[[Intellectual property]], [[AI agents]], [[Critical thinking]], [[Autonomy]], [[Mortality]], [[Interest rate]], [[Latency]], [[Preparation]], [[Deliberate practice]], [[Hiring]], [[People skills]], [[Leadership style]], [[Meme stock]], [[Cybersecurity]], [[Wealth]]
+[[Focus]], [[Fame]], [[Innovation]], [[Intelligence]], [[Sales]], [[Artificial intelligence]], [[Meme stock]], [[Insecurity]], [[Preparation]], [[Fundraising]], [[Motivation]], [[Self-awareness]], [[Parenting]], [[Cognitive dissonance]], [[AI agents]]

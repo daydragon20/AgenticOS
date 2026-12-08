@@ -27,4 +27,4 @@ afleveringen: 3
 - Na zijn eigen diagnose (stadium 4 kanker) is Kerr niet langer bang voor het sterfproces: angst werd minder gericht op zichzelf, hij kwam tot stilstand en leerde aanwezig te zijn, wat hem schoonheid liet zien in dingen als wilgenbomen die hij decennia eerder plantte. — [[0625 - What Do 1,500 Dying Patients Reveal About Love, Regret & The Afterlife]] `1:12:52`
 
 ## Verwant
-[[Meditation]], [[Mindfulness]], [[Grief]], [[Gratitude]], [[Spirituality]], [[Social media]], [[Relationships]], [[Loneliness]], [[Acceptance]], [[Regret]], [[Psychedelics]], [[Ego]], [[Purpose]], [[Identity]], [[Fear]]
+[[Mindfulness]], [[Relationships]], [[Grief]], [[Loneliness]], [[Acceptance]], [[Gratitude]], [[Meditation]], [[Spirituality]], [[Regret]], [[Social media]], [[Psychedelics]], [[Emotional regulation]], [[Kindness economy]], [[Mental health]], [[Purpose]]

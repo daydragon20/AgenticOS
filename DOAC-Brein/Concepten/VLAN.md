@@ -19,4 +19,4 @@ afleveringen: 1
 - **Slimme apparaten thuis isoleren**: Behandel elk internetverbonden apparaat (lamp, stekker, camera, deurbel) als onbetrouwbaar → Laat een IT-kennis een apart netwerk (VLAN) maken voor deze apparaten → Houd computers, telefoons en belangrijke apparaten op een ander segment → Koop liever geen allergoedkoopste apparaten — [[0636 - The Hacker Who Hunts Predators Do These 3 Things Before You Get Hacked!]] `44:46`
 
 ## Verwant
-[[Session cookie]], [[Credit freeze]], [[Bluetooth]], [[Mobile advertising ID]], [[Sextortion]], [[Parental monitoring]], [[Mesh network]], [[Internet of things]], [[Deepfake]], [[Remote access trojan]], [[Data breach]], [[Cybersecurity]], [[Rolling code]], [[Spyware]], [[Wi-Fi security]]
+[[Data breach]], [[Session cookie]], [[Parental monitoring]], [[Faraday bag]], [[Artificial intelligence]], [[Two-factor authentication]], [[Mobile advertising ID]], [[Sextortion]], [[Identity theft]], [[Wi-Fi security]], [[Data broker]], [[Remote access trojan]], [[Rolling code]], [[Zero-day exploit]], [[Hardware security key]]

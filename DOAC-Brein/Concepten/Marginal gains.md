@@ -45,4 +45,4 @@ afleveringen: 7
 - **Marginal gains-ritme voor een team**: Zorg eerst dat de basis (fundamentals) consistent goed is → Vraag: wat kunnen we deze week doen dat we vorige week niet deden (voeding, gym, houding/attitude) → Kies kleine, haalbare dingen waar iedereen ja op zegt → Volgende week check je of het gedaan is en vier de voortgang → Vraag opnieuw wat er nog bij kan; laat het team zelf ideeën aandragen → Herkader het als positief zodat het geen corvee wordt — [[0115 - The “Winning Expert” How To Become The Best You Can Be Sir David Brailsfo]] `1:03:16`
 
 ## Verwant
-[[Resilience]], [[Purpose]], [[Decision making]], [[Focus]], [[Comfort zone]], [[Mentorship]], [[Mindset]], [[Creativity]], [[Leadership]], [[Identity]], [[Team culture]], [[Emotional regulation]], [[Work-life balance]], [[Validation]], [[Childhood trauma]]
+[[Resilience]], [[Comfort zone]], [[Purpose]], [[Decision making]], [[Focus]], [[Mentorship]], [[Creativity]], [[Leadership]], [[Mindset]], [[Emotional regulation]], [[Work-life balance]], [[Team culture]], [[Identity]], [[Validation]], [[Childhood trauma]]

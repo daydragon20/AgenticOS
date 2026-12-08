@@ -18,4 +18,4 @@ afleveringen: 3
 - Bumble was vroeg met betaalde meme-accounts, toen niemand die accounts waardeerde; hetzelfde account vroeg een jaar later 100.000 dollar per post. — [[0195 - Bumble Founder World’s Youngest Female Self-Made Billionaire Whitney Wolf]] `31:43`
 
 ## Verwant
-[[Authenticity]], [[Imposter syndrome]], [[Cyberbullying]], [[Happiness]], [[Marketing]], [[Trauma]], [[Product-market fit]], [[Stress]], [[Burnout]], [[Safety]], [[Creative direction]], [[Gratitude]], [[Generosity]], [[Hedonic adaptation]], [[Mentorship]]
+[[Authenticity]], [[Cyberbullying]], [[Imposter syndrome]], [[Happiness]], [[Trauma]], [[Product-market fit]], [[Marketing]], [[Burnout]], [[Stress]], [[Long-distance relationship]], [[Fame]], [[Cosmetic filler]], [[Generosity]], [[Social comparison]], [[Investing]]

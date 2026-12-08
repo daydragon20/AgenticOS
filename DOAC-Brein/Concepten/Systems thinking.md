@@ -15,4 +15,4 @@ afleveringen: 1
 - Het scientistische wereldbeeld heeft ons blind gemaakt voor de belangen en bewustheid van andere wezens, wat bijdraagt aan milieuproblemen; traditionele culturen zien de natuur als familie. ⚠️ — [[0158 - Michael Pollan How To Change Your Mind]] `1:02:32`
 
 ## Verwant
-[[Adenosine]], [[Default mode network]], [[Meditation]], [[Caffeine]], [[Psilocybin]], [[Sleep]], [[Gratitude]], [[Neuroplasticity]], [[Mental health]], [[Spirituality]], [[Placebo effect]], [[Psychedelics]], [[Circadian rhythm]], [[Plants]], [[Anxiety]]
+[[Circadian rhythm]], [[Neuroplasticity]], [[Psychedelics]], [[Mental health]], [[Plants]], [[Social change]], [[Sleep]], [[Adenosine]], [[Caffeine]], [[Habit]], [[Anxiety]], [[Resilience]], [[Awe]], [[Immersive journalism]], [[Psilocybin]]

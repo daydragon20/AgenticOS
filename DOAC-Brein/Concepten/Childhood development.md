@@ -16,4 +16,4 @@ afleveringen: 1
 - Preventie: ondersteun jonge gezinnen economisch en sociaal. Volgens studies hebben kinderen van gestreste ouders afwijkende stresshormoonniveaus, een voorbode van latere ziekte. Onzekerheid, gebrek aan controle en informatie zijn drijvers van fysiologische stress. — [[0289 - Doctor Gabor Mate I Regret My Interview With Prince Harry! The Shocking L]] `01:00:49`
 
 ## Verwant
-[[Attachment]], [[Autoimmune disease]], [[Mindfulness]], [[Vulnerability]], [[Gut feeling]], [[People pleasing]], [[Inner peace]], [[Psychoneuroimmunology]], [[Self-compassion]], [[Emotional repression]], [[Intimacy]], [[Authenticity]], [[Gender dynamics]], [[Workaholism]], [[Trauma]]
+[[Inner peace]], [[Healthy anger]], [[People pleasing]], [[Mindfulness]], [[Trauma response]], [[Relationships]], [[Attachment]], [[Psychoneuroimmunology]], [[Authenticity]], [[Self-compassion]], [[Trauma]], [[Emotional repression]], [[Gut feeling]], [[Vulnerability]], [[Workaholism]]

@@ -28,4 +28,4 @@ afleveringen: 4
 - **Maandelijks drie dagen zonder telefoon**: Rijd elke 30 dagen drie uur van huis → Breng drie dagen samen door zonder telefoons — [[0217 - Jay Shetty 8 Rules For Perfect Love & Amazing Sex!]] `1:15:31`
 
 ## Verwant
-[[Pornography]], [[Compatibility]], [[Marriage]], [[Intimacy]], [[Work-life balance]], [[Self-awareness]], [[Expectations]], [[Communication]], [[Boundaries]], [[Entrepreneurship]], [[Paradox of choice]], [[Resilience]], [[Relationships]], [[Parenting]], [[Networking]]
+[[Pornography]], [[Communication]], [[Self-awareness]], [[Expectations]], [[Work-life balance]], [[Intimacy]], [[Marriage]], [[Compatibility]], [[Paradox of choice]], [[Relationships]], [[Boundaries]], [[Resilience]], [[Networking]], [[Parenting]], [[Entrepreneurship]]

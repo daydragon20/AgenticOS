@@ -14,4 +14,4 @@ afleveringen: 2
 - Er is systematische psychologische variatie wereldwijd: de fundamentele attributiefout (fouten aan karakter toeschrijven) is sterker in het Westen, en ook cognitieve dissonantie en optische illusies verschillen per regio. Dat is relevant voor bedrijven die internationaal werken. — [[0084 - World Leading Mindset Expert How To Reach Your Full Potential - Matthew S]] `59:27`
 
 ## Verwant
-[[Intrinsic motivation]], [[Social media]], [[Entrepreneurship]], [[Self-criticism]], [[Discipline]], [[Immigration]], [[Brand building]], [[Bullying]], [[Romantic relationship]], [[Exercise as therapy]], [[Gambling addiction]], [[Authenticity]], [[Presence]], [[Regret]], [[Work-life balance]]
+[[Intrinsic motivation]], [[Entrepreneurship]], [[Social media]], [[Exercise as therapy]], [[Brand building]], [[Authenticity]], [[Friendship]], [[Self-criticism]], [[Co-founder relationship]], [[Work-life balance]], [[Representation]], [[Habit formation]], [[Romantic relationship]], [[Self-confidence]], [[Depression]]

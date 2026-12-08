@@ -36,4 +36,4 @@ afleveringen: 5
 - Komedie werkte voor hem als medicijn: een film of grap veranderde zijn stemming merkbaar, ook zonder publiek en ook in een gespannen of verdrietige situatie zoals een begrafenis. — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]] `29:10`
 
 ## Verwant
-[[Therapy]], [[Grief]], [[Gratitude]], [[Anxiety]], [[Addiction]], [[Persistence]], [[Creativity]], [[Self-esteem]], [[Parenting]], [[Identity]], [[Forgiveness]], [[Rejection]], [[Passion]], [[Social media]], [[Superstition]]
+[[Grief]], [[Anxiety]], [[Therapy]], [[Gratitude]], [[Addiction]], [[Parenting]], [[Creativity]], [[Self-esteem]], [[Persistence]], [[Identity]], [[Forgiveness]], [[Rejection]], [[Superstition]], [[Audience feedback]], [[Imposter syndrome]]

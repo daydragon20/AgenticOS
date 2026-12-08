@@ -13,4 +13,4 @@ afleveringen: 1
 - Oekraïne werd sneller dan Rusland in de informatieruimte en brak de Russische desinformatiegolf af; partners hielpen toen ze zagen dat Oekraïne niet zou opgeven. — [[0626 - President Zelenskyy Leading Ukraine Through War and the Cost of Peace]] `01:04:23`
 
 ## Verwant
-[[Identity]], [[Grief]], [[Air defense]], [[Deterrence]], [[Forgiveness]], [[Mobilization]], [[Ceasefire]], [[Sanctions]], [[Crisis management]], [[Energy ceasefire]], [[Disinformation]], [[Family]], [[Security guarantees]], [[Nuclear deterrence]], [[Empire]]
+[[Forgiveness]], [[Ceasefire]], [[Grief]], [[Energy ceasefire]], [[Air defense]], [[Leadership under pressure]], [[Nuclear deterrence]], [[Disinformation]], [[Resilience]], [[Crisis management]], [[Family]], [[Security guarantees]], [[Mobilization]], [[Empire]], [[Justice]]

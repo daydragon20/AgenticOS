@@ -29,4 +29,4 @@ afleveringen: 3
 - Zijn vader slaapt in een truck, is 74-75 jaar, heeft alleen alcohol als verslaving; Poirier en zijn zus proberen te helpen maar andere kinderen zijn weg. Hij probeerde een gedwongen opname maar kon hem niet afdwingen omdat hij op dat moment helder was. — [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]] `1:20:54`
 
 ## Verwant
-[[Accountability]], [[Resilience]], [[Representation]], [[Therapy]], [[Sobriety]], [[Critical thinking]], [[Personal branding]], [[Identity]], [[Labeling theory]], [[Sexual shame]], [[Vulnerability]], [[Personal responsibility]], [[Pornography]], [[Nuance]], [[Self-esteem]]
+[[Resilience]], [[Accountability]], [[Representation]], [[Therapy]], [[Sobriety]], [[Emotional regulation]], [[Fear of success]], [[Relationships]], [[Avoidance]], [[Communication]], [[Shadow work]], [[Self-awareness]], [[Polarization]], [[Holding multiple truths]], [[Victimhood]]

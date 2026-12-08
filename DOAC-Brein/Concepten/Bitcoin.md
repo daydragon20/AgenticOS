@@ -33,4 +33,4 @@ afleveringen: 3
 - Kapitaal dat je overal mee naartoe kunt nemen heeft voordeel boven Airbnb/vastgoed (aan een stad gebonden, onderhoud, risico) en afzonderlijke aandelen (angst, veel mislukkingen). — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]] `1:33:12`
 
 ## Verwant
-[[Inflation]], [[Entrepreneurship]], [[Purpose]], [[Artificial intelligence]], [[Diversification]], [[Education]], [[Leverage]], [[Rejuvenation]], [[Scaling]], [[Positive thinking]], [[Intermittent fasting]], [[Longevity]], [[Alcohol]], [[Personal responsibility]], [[Psilocybin]]
+[[Inflation]], [[Entrepreneurship]], [[Purpose]], [[Artificial intelligence]], [[Leverage]], [[Diversification]], [[Education]], [[Alcohol]], [[Psychedelics]], [[Mental health]], [[Visualization]], [[Aging]], [[Technological change]], [[Sleep]], [[Scaling]]

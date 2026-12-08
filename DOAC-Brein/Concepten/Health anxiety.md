@@ -31,4 +31,4 @@ afleveringen: 4
 - Een jonge, fitte vriend met normaal bloedbeeld liet tóch een CT-angiogram doen en had 50% blokkade in de 'widow maker'; beeldvorming redde zijn leven. Leef niet in angst, maar kijk. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `1:09:13`
 
 ## Verwant
-[[Authenticity]], [[Overjustification effect]], [[Purpose]], [[Therapy]], [[Alcohol]], [[Boundaries]], [[Sleep]], [[Career]], [[Social media]], [[Imposter syndrome]], [[Panic attack]], [[OCD]], [[Fatherhood]], [[Arrival fallacy]], [[Comedy]]
+[[Authenticity]], [[Alcohol]], [[Purpose]], [[Boundaries]], [[Sleep]], [[Career]], [[Imposter syndrome]], [[Therapy]], [[Overjustification effect]], [[Panic attack]], [[Social media]], [[Arrival fallacy]], [[Comedy]], [[Parental relationship]], [[Anger]]

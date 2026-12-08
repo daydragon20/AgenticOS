@@ -15,4 +15,4 @@ afleveringen: 1
 - Een breuk is een goede toets: contamination-mensen zeggen dat het hen beschadigde; redemption-mensen zeggen dat het hen sterker maakte en dat ze nu weten wie ze moeten kiezen. — [[0614 - Vanessa Van Edwards The Conversation Habit That Makes Smart People Unlika]] `1:33:23`
 
 ## Verwant
-[[Peak-end effect]], [[Psychological safety]], [[Vulnerability]], [[Boundaries]], [[Active listening]], [[Artificial intelligence]], [[Dream killing]], [[Self-narrative]], [[Introversion]], [[Small talk]], [[Luck]], [[Conversation]], [[Information gap]], [[Contamination narrative]], [[Eye contact]]
+[[Contamination narrative]], [[Loneliness]], [[Artificial intelligence]], [[Dream killing]], [[Boundaries]], [[Behavioral interviewing]], [[Archetype]], [[Psychological safety]], [[Growth mindset]], [[Peak-end effect]], [[Self-narrative]], [[Charisma]], [[Vulnerability]], [[Locus of control]], [[Small talk]]

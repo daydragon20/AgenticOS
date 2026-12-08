@@ -13,4 +13,4 @@ afleveringen: 1
 - Conservatieven scoren gemiddeld hoger op conscientiousness (ordelijk, plichtsgetrouw, uitvoerend) en lager op openness; bij liberalen is het omgekeerd. Daardoor zijn liberalen vaker creatieve ondernemers en conservatieven vaker managers. Een organisatie of samenleving heeft dialoog tussen beide temperamenten nodig. — [[0113 - Jordan Peterson How To Become The Person You’ve Always Wanted To Be]] `45:01`
 
 ## Verwant
-[[Envy]], [[Meaning]], [[Purpose]], [[Negotiation]], [[Active listening]], [[Persona]], [[Conscientiousness]], [[Career]], [[Authenticity]], [[Anxiety]], [[Humility]], [[Suffering]], [[Honesty]], [[Responsibility]], [[Alienation]]
+[[Purpose]], [[Conscientiousness]], [[Alienation]], [[Free speech]], [[Self-awareness]], [[Authenticity]], [[Conflict resolution]], [[Career]], [[Suffering]], [[Habit]], [[Anxiety]], [[Humility]], [[Envy]], [[Persona]], [[Remote work]]

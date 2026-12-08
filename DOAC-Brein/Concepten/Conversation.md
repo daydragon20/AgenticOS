@@ -34,4 +34,4 @@ afleveringen: 1
 - **Yap challenge**: Neem met je telefoon een mening of uitleg op zonder notities → Controleer de duur: 15-30 seconden is goed, 45 seconden max → Meer dan 1-2 minuten betekent waarschijnlijk te veel praten — [[0614 - Vanessa Van Edwards The Conversation Habit That Makes Smart People Unlika]] `1:11:40`
 
 ## Verwant
-[[Peak-end effect]], [[Psychological safety]], [[Vulnerability]], [[Boundaries]], [[Active listening]], [[Artificial intelligence]], [[Dream killing]], [[Redemption narrative]], [[Self-narrative]], [[Introversion]], [[Small talk]], [[Luck]], [[Information gap]], [[Contamination narrative]], [[Eye contact]]
+[[Contamination narrative]], [[Loneliness]], [[Artificial intelligence]], [[Dream killing]], [[Boundaries]], [[Behavioral interviewing]], [[Archetype]], [[Psychological safety]], [[Growth mindset]], [[Peak-end effect]], [[Redemption narrative]], [[Self-narrative]], [[Charisma]], [[Vulnerability]], [[Locus of control]]

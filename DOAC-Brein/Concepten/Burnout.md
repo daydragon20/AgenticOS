@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 40
+afleveringen: 43
 ---
 # Burnout
 
-*Komt voor in 40 aflevering(en).*
+*Komt voor in 43 aflevering(en).*
 
 ## Hoe gasten het zien
 - Treedt vooral op bij extrinsieke motivatie of een bedrijf dat niet bij je doel past; bij Dan een maand niet uit bed komen. — [[0055 - Overcoming Depression, Burnout, Anxiety and Insomnia with Dan Murray-Sert]]
@@ -39,6 +39,9 @@ afleveringen: 40
 - Rich kwam een paar keer dicht bij burn-out door perfectionisme en alles zelf willen doen. — [[0254 - How To TRANSFORM Your Life At Any Moment The Alcoholic Lawyer That Became]]
 - Het dagelijks vloggen met een bedrijf en baby leidde tot uitputting en leegte. — [[0306 - Casey Neistat (The Untold Story) I was a homeless dad at 15 & had $200k d]]
 - Door de WHO in 2019 erkend als beroepsgebonden syndroom; kan zich ook uiten als niet kunnen afschakelen van werk (atypische burnout). — [[0316 - The Mental Health Doctor “Sitting Is Increasing Your Anxiety!”, Your Phon]]
+- Volgens Heaton kom je er door, de rest van de energie komt terug als iets begint te werken. — [[0336 - George Heaton (Represent Founder) From My Garden Shed To $100m Business E]]
+- Na jaren pushen was ze zo uitgeput dat ze een jaar nodig had om te herstellen; ze noemt het depressie. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]]
+- Het gevolg van een grote som kleine stressoren: aantal x intensiteit x duur x frequentie; één kleinigheid is vaak de laatste druppel. — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]]
 - Chronische vermoeidheid en verlies van enthousiasme als teken van energetische uitputting. — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]]
 - Wie alleen buitenwaarts dient raakt uitgeput; innerlijk leven en actie moeten samengaan. — [[0629 - James Talarico America's Corrupt System Is Designed To Keep You Poor!]]
 
@@ -77,6 +80,7 @@ afleveringen: 40
 - **Neem na een gezondheidsschrik echt rust en zorg voor jezelf.** — Hij moest zijn leven omgooien na de oogproblemen. — [[0251 - Editor Of Vogue (Edward Enninful OBE) How To Become No.1 In Your Industry]] `57:47`
 - **Laat taken los en delegeer aan getalenteerde mensen.** — Perfectionisme en alles zelf doen leidt tot burn-out. — [[0254 - How To TRANSFORM Your Life At Any Moment The Alcoholic Lawyer That Became]] `1:30:17`
 - **Ontwerp je systemen en projecten zodat je ze tientallen jaren kunt volhouden.** — Als je aan het eind van de week uitgeput bent, is het niet houdbaar en raak je de liefde voor het proces kwijt. — [[0254 - How To TRANSFORM Your Life At Any Moment The Alcoholic Lawyer That Became]] `1:35:27`
+- **Gun jezelf rust en rouw wanneer je uitgeput bent in plaats van jezelf door te drijven.** — Na jaren op reserve is dit geen vermoeidheid die je met een nacht slaap oplost; herstel kan een jaar duren. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]] `1:02:02`
 - **Maak er een gewoonte van om innerlijk leven en dienstbaarheid in balans te houden.** — Alleen buitenwaarts dienen leidt tot burn-out, alleen naar binnen kijken tot zelfgerichtheid. — [[0629 - James Talarico America's Corrupt System Is Designed To Keep You Poor!]] `1:26:24`
 
 ## Inzichten
@@ -188,6 +192,14 @@ afleveringen: 40
 - Een grote studie vond dat twee derde van de ouders burnout heeft, waarschijnlijk onderschat en onderrapporteerd; algemeen zien we 60-70%. Schaamte en stigma houden mensen stil. — [[0316 - The Mental Health Doctor “Sitting Is Increasing Your Anxiety!”, Your Phon]] `13:04`
 - Je kunt intens leven, maar niet duurzaam: niemand heeft onbeperkte mentale en fysieke bandbreedte. Intens werken zonder rust is niet verenigbaar met een lang, gezond leven; er breekt in tien jaar iets. — [[0316 - The Mental Health Doctor “Sitting Is Increasing Your Anxiety!”, Your Phon]] `14:36`
 - Jongere generaties zijn niet minder veerkrachtig dan oudere; ze leven in een hyperverbonden wereld met collectief trauma en meer angst, depressie en burnout. Valideren en benoemen ('name it to tame it') helpt. — [[0316 - The Mental Health Doctor “Sitting Is Increasing Your Anxiety!”, Your Phon]] `20:20`
+- Burn-out kom je volgens Heaton doorheen: hoe meer je doet, hoe meer je kunt; als iets begint te werken komt je energie terug. Hij vindt de negativiteit rond hard werken onterecht. ⚠️ — [[0336 - George Heaton (Represent Founder) From My Garden Shed To $100m Business E]] `1:23:09`
+- Ze vocht zo vaak (soms drie keer in negen maanden) omdat ze Dana had beloofd altijd beschikbaar te zijn, ook op slechte datums, om het bedrijf te helpen; daardoor ging ze op volle toeren. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]] `48:29`
+- Na haar laatste UFC-gevecht was ze ongeveer een jaar vooral verdrietig, high, en gamend en at ze crêpes; ze was uitgeput op een manier die een jaar herstel vraagt, en noemt dat misschien depressie. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]] `1:00:29`
+- Volgens Mo is stress de grootste pandemie van onze tijd, 'met een heel grote marge'. Stress zelf is niet slecht (bijv. voorbereiden op een belangrijke presentatie) maar slaat om in burn-out, angst en paniekaanvallen. — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `16:10`
+- Het patroon: je ontwerpt je leven (agenda vol met boektour, podcasts en reizen) en de stress volgt ± 2,5 maand later; je weet dan niet wat het leven er tussendoor nog bij gooit. — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `18:47`
+- Stress breekt je op slechts drie manieren: trauma (buiten je macht, maar 93% herstelt binnen 3 maanden en 96% binnen 6 maanden; de meesten groeien zelfs), burn-out en anticipatie van stress. De laatste twee liggen volledig binnen je eigen controle. ⚠️ — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `52:06`
+- De burn-outvergelijking: aantal stressoren x intensiteit x duur x frequentie, bij elkaar opgeteld; als de som je draagkracht overschrijdt, val je om. Meestal door een klein ding (een grap van een vriend) als laatste van honderden opgestapelde stressoren. — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `52:38`
+- Je betaalt de tijd altijd: of je werkt vooraf aan je stress, of je ligt later uitgeput in bed. Mo zelf is na elke boeklancering zo'n anderhalve week niet in staat iets te doen na drie weken hard rennen. — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `1:06:37`
 - Hoge stress met cashflowproblemen kan leiden tot tijdelijk verlies van motivatie; Steven herkent dat als een chronisch energietekort in plaats van falen. — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]] `1:27:22`
 - Mitochondriale inefficiëntie voelt als vermoeidheid, burnout, verlies van enthousiasme en pessimisme; Picard denkt dat veel depressie een verlies van coherentie is. ⚠️ — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]] `1:45:24`
 - Wie zich alleen op de naaste richt brandt op, wie zich alleen op God richt wordt egocentrisch; innerlijk leven en handelen (gebed en actie) moeten samengaan. — [[0629 - James Talarico America's Corrupt System Is Designed To Keep You Poor!]] `1:26:24`
@@ -198,4 +210,4 @@ afleveringen: 40
 - **Terugkomen uit een burn-out in competitie (Hawk)**: Erken dat je in een richting vastloopt die je niet vol kunt houden → Stap uit de competitieve rol, ook als sponsors zeggen dat het einde betekent → Waardeer het proces van leren en creatief zijn weer → Kom op eigen voorwaarden terug en laat het idee van perfectie los → Neem meer risico's en voer uit op een niveau waar je trots op bent — [[0233 - Tony Hawk The Man With The $1.4 Billion Name! Burnout, Obsession & Regret]] `32:16`
 
 ## Verwant
-[[Resilience]], [[Mental health]], [[Authenticity]], [[Entrepreneurship]], [[Relationships]], [[Loneliness]], [[Leadership]], [[Social media]], [[Sleep]], [[Happiness]], [[Creativity]], [[Purpose]], [[Work-life balance]], [[Anxiety]], [[Imposter syndrome]]
+[[Resilience]], [[Relationships]], [[Entrepreneurship]], [[Loneliness]], [[Mental health]], [[Authenticity]], [[Social media]], [[Creativity]], [[Sleep]], [[Happiness]], [[Leadership]], [[Purpose]], [[Anxiety]], [[Work-life balance]], [[Therapy]]

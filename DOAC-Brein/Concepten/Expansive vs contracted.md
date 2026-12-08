@@ -22,4 +22,4 @@ afleveringen: 1
 - **Expansief/contractief-test voor een beslissing**: Bedenk de beslissing (bijvoorbeeld een spreekopdracht aannemen). → Sluit je ogen en voel in je lichaam, vooral buik en zonnevlecht. → Vraag: voelt ja zeggen expansief (licht, naar voren leunen, vreugde) of contractief (zwaar, dreiging, dichtgeknepen)? → Behandel een expansief gevoel als intuïtie die ja zegt; een contractief gevoel als signaal dat je moet stoppen, ook als je ego of de externe stem anders wil. — [[0184 - World Leading Life Coach 3 Steps To Figuring Out ANYTHING You Want Marie]] `18:41`
 
 ## Verwant
-[[Imago therapy]], [[Multi-passionate]], [[Figureoutable mindset]], [[Self-compassion]], [[Creativity]], [[Time management]], [[Core belief]], [[Can't vs won't]], [[Social media]], [[Authenticity]], [[Procrastination]], [[Workaholism]], [[Quitting]], [[Imposter syndrome]], [[Childhood trauma]]
+[[Consumption vs creation]], [[Procrastination]], [[Risk aversion]], [[Figureoutable mindset]], [[Action]], [[Intuition]], [[Communication]], [[Wanting to want]], [[Self-compassion]], [[Perfectionism]], [[Authenticity]], [[Imago therapy]], [[Creativity]], [[Core belief]], [[Childhood trauma]]

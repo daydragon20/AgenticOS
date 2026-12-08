@@ -17,4 +17,4 @@ afleveringen: 1
 - Als containment slaagt: 's werelds meest productieve en meritocratische periode; intelligentie voor honderden miljoenen, energie- en voedselkosten naar nul marginaal, en 'radical abundance' in 30 jaar. Mislukking leidt tot massale proliferatie van macht naar mensen met slechte bedoelingen. ⚠️ — [[0278 - Google DeepMind Co-founder AI Could Release A Deadly Virus - It’s Getting]] `1:37:30`
 
 ## Verwant
-[[Geopolitics]], [[Omni-use technology]], [[Deepfake]], [[Scaling laws]], [[Autonomous weapons]], [[Cybersecurity]], [[Radical abundance]], [[Unemployment]], [[Open source]], [[Artificial intelligence]], [[Transhumanism]], [[Short-termism]], [[Universal basic income]], [[Quantum computing]], [[Mutually assured destruction]]
+[[Transhumanism]], [[Race condition]], [[Mutually assured destruction]], [[Geopolitics]], [[Artificial intelligence]], [[Pessimism aversion trap]], [[Large language model]], [[Nation state]], [[Energy]], [[Short-termism]], [[Unemployment]], [[Scaling laws]], [[Omni-use technology]], [[Cybersecurity]], [[Synthetic pathogens]]

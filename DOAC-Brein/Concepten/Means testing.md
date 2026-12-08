@@ -13,4 +13,4 @@ afleveringen: 1
 - Mogelijke maatregelen bij een reckoning: means testing van Medicare, beperking van pretax 401k-bijdragen voor hoge inkomens, een federale belasting van 5-7% op gemeentelijke obligaties voor hoge inkomens, en een payroll-tax 'donut hole' waarbij de belasting weer ingaat boven $400.000. Eerst de rijken, dan pas de middeninkomens. — [[0638 - AI Bubble JPMorgan's Michael Cembalest on the Risk of a Market Crash]] `42:26`
 
 ## Verwant
-[[Recession]], [[Retirement savings rate]], [[Commodity prices]], [[Kessler effect]], [[AI capex boom]], [[Europe economy]], [[Reserve currency]], [[Labor market AI impact]], [[Credit spread]], [[Token routing]], [[Sports betting]], [[Cost of capital]], [[Cash vs bonds]], [[Circular financing]], [[PEG ratio]]
+[[Healthcare stocks]], [[Free cash flow]], [[Token routing]], [[Circular financing]], [[Neocloud]], [[Total factor productivity]], [[Nvidia]], [[Commodity prices]], [[Reserve currency]], [[Retirement savings rate]], [[Sports betting]], [[Cost of capital]], [[Labor market AI impact]], [[Kessler effect]], [[Credit spread]]

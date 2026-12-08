@@ -44,4 +44,4 @@ afleveringen: 6
 - **Loving-kindness meditatie van twee minuten**: Kalmeer jezelf en adem diep → Zoek een rustige, veilige plek → Richt vriendelijke zinnen tot een ander: moge je vervuld zijn van liefdevolle vriendelijkheid, veilig voor gevaar, gezond en gelukkig → Houd het twee minuten vol — [[0219 - The Happy Life Scientist How To FINALLY Beat Stress, Worry & Uncertainty!]] `1:19:14`
 
 ## Verwant
-[[Gratitude]], [[Creativity]], [[Authenticity]], [[Trauma]], [[Addiction]], [[Meaning]], [[Shame]], [[Happiness]], [[Ego]], [[Identity]], [[Meditation]], [[Grief]], [[Social media]], [[Inequality]], [[Productivity]]
+[[Authenticity]], [[Creativity]], [[Gratitude]], [[Trauma]], [[Addiction]], [[Shame]], [[Happiness]], [[Meaning]], [[Emotional regulation]], [[Relationships]], [[Ego]], [[Grief]], [[Loneliness]], [[Acceptance]], [[Inequality]]

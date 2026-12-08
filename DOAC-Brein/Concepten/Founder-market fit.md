@@ -21,4 +21,4 @@ afleveringen: 2
 - Ze weet wat er aan de andere kant van succes ligt: je zit er vast. Daarom bepaalt ze vooraf hoeveel mensen en welke stakeholders ze wil, en dwingt ze zichzelf zo niet meegesleept te worden door externe verwachtingen. — [[0239 - NastyGal Founder I Was A Stripper! A Shoplifter! Then Built A $400m Busin]] `1:29:38`
 
 ## Verwant
-[[Hiring]], [[Leadership]], [[Imposter syndrome]], [[Product-market fit]], [[Resilience]], [[Failure]], [[Pricing]], [[Rest]], [[Deathbed test]], [[Purpose]], [[Identity]], [[Hard work]], [[Discipline]], [[Management]], [[Mindfulness]]
+[[Leadership]], [[Imposter syndrome]], [[Resilience]], [[Product-market fit]], [[Failure]], [[Hiring]], [[Idea filtering]], [[Deathbed test]], [[Retail]], [[Exit strategy]], [[Mindfulness]], [[Purpose]], [[Relationships]], [[Innovation]], [[Delegation]]

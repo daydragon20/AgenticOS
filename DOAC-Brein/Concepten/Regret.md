@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 25
+afleveringen: 30
 ---
 # Regret
 
-*Komt voor in 25 aflevering(en).*
+*Komt voor in 30 aflevering(en).*
 
 ## Hoe gasten het zien
 - Op het moment dat je wordt gevraagd wat je zou betreuren, antwoordt ze: niet leven en alleen werken. — [[0058 - How She Built Her Confidence, and Then an Empire with Krissy Cela]]
@@ -21,6 +21,8 @@ afleveringen: 25
 - Mensen betreuren meer wat ze niet deden, zoals tijd niet doorbrengen met geliefden, dan wat ze wel deden. — [[0288 - Airbnb CEO “IT WAS SO DARK WE NEARLY DIED!”. I Was Lonely, Deeply Sad & W]]
 - Op het sterfbed mist niemand spullen; hij zegt geen spijt te hebben, behalve dat hij de whisky niet sneller dronk. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]]
 - Henry betreurt niets omdat fouten je vormen, maar zou zijn jongere zelf zeggen te genieten van de rit. — [[0314 - Thierry Henry (EXCLUSIVE) I Cried Every Single Day, Dealing With Depressi]]
+- Op de lange duur spijt ons vooral wat we niet probeerden, niet wat mislukte. — [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]]
+- Spijt ontstaat als je niet wist wat je kon weten; testen en kiezen verkleint spijt. — [[0356 - The Pregnancy Doctor Pregnancy Halves Every Year After 32! If You Want 2+]]
 - Spijt over wat je niet deed is krachtige brandstof om vandaag te handelen. — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]]
 - Beslis zo dat je niet op je sterfbed denkt: had ik maar. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]]
 - Kerr ziet spijt zelden aan het einde ter sprake komen en vindt dat het ten onrechte als hoofdthema wordt gezien. — [[0625 - What Do 1,500 Dying Patients Reveal About Love, Regret & The Afterlife]]
@@ -46,6 +48,12 @@ afleveringen: 25
 - **Maak elke week tijd voor de mensen van wie je houdt.** — Het is het grootste spijtpunt; extra werkuren maken je niet productiever. — [[0288 - Airbnb CEO “IT WAS SO DARK WE NEARLY DIED!”. I Was Lonely, Deeply Sad & W]] `17:20`
 - **Zeg mensen wat ze voor je betekenen terwijl ze nog leven.** — Mensen bereuren wat ze niet deden. — [[0288 - Airbnb CEO “IT WAS SO DARK WE NEARLY DIED!”. I Was Lonely, Deeply Sad & W]] `28:15`
 - **Zeg tegen je jongere zelf: geniet van de rit.** — Henry vergat te genieten. — [[0314 - Thierry Henry (EXCLUSIVE) I Cried Every Single Day, Dealing With Depressi]] `1:45:17`
+- **Beschrijf aan het begin van een sessie of dag je laatste 24 uur om te zien waar je tijd naartoe gaat.** — De meeste mensen weten niet hoe ze hun tijd besteden en kunnen dus niet veranderen. — [[0332 - The Relationship Therapist This Statistically Is The Best Age To Get Marr]] `01:26:19`
+- **Leef nu al het leven dat je zou willen leven als je weinig tijd had.** — Dan hoef je niet te wachten of te veranderen als de tijd opraakt. — [[0332 - The Relationship Therapist This Statistically Is The Best Age To Get Marr]] `01:46:02`
+- **Geniet meer en wees meer aanwezig in je jonge jaren; focus op het proces.** — Carr's spijt over zijn 20-jarige zelf. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `01:51:04`
+- **Verbind opnieuw met je ouders voordat het te laat is.** — In Congo besefte Russ dat hij jaren aan wrok en trots had verspild. — [[0347 - Russ Cook (Hardest Geezer) I Haven't Told The Whole Truth About Africa!,]] `1:27:26`
+- **Laat vroeg je vruchtbaarheid in kaart brengen als je later kinderen wilt, via een vruchtbaarheidsarts.** — Je kunt alleen keuzes maken (invriezen, eerder proberen, gezonder leven) met data; zo verklein je spijt. — [[0356 - The Pregnancy Doctor Pregnancy Halves Every Year After 32! If You Want 2+]] `45:48`
+- **Ga uiterlijk rond 32-33 naar een vruchtbaarheidsarts als je kinderen wilt maar nog niet klaar bent.** — Op die leeftijd is het optimale moment om in te grijpen; bewuste keuze verkleint latere spijt. — [[0356 - The Pregnancy Doctor Pregnancy Halves Every Year After 32! If You Want 2+]] `2:00:53`
 - **Pak het ene ding aan dat je toekomstige zelf zal danken.** — Spijt over niet-doen is sterker dan over mislukken en het gedrag is besmettelijk. — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]] `1:45:36`
 - **Beslis zo dat je later geen spijt hebt.** — Het ergste is op je sterfbed denken 'ik wou dat ik het had geprobeerd'. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `1:11:34`
 
@@ -99,6 +107,13 @@ afleveringen: 25
 - Beste herinneringen zijn gedeelde ervaringen; hij herinnert zich vakanties en mensen, niet dagen op de schoolbus. Hij stond zo gefocust op de berg dat hij vergat met wie hij klom. — [[0288 - Airbnb CEO “IT WAS SO DARK WE NEARLY DIED!”. I Was Lonely, Deeply Sad & W]] `25:09`
 - Zijn grootste spijt zou zijn tijd die hij niet met geliefden doorbracht en niet laten weten wat ze voor hem betekenen; hij miste ook een eigen gezin. — [[0288 - Airbnb CEO “IT WAS SO DARK WE NEARLY DIED!”. I Was Lonely, Deeply Sad & W]] `26:42`
 - Op het sterfbed wenst niemand dat hij meer spullen verzameld had; hij zegt geen spijt te hebben en volledig voldaan te zijn. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]] `1:17:19`
+- Op de lange duur zijn onze grootste spijt niet onze mislukkingen maar het niet proberen: gemiste acties. — [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]] `1:21:24`
+- De meeste mensen weten niet hoe ze hun tijd besteden (3 uur per dag Instagram wordt ontkend); met besef dat we eindig zijn kan spijt een motor voor verandering zijn. — [[0332 - The Relationship Therapist This Statistically Is The Best Age To Get Marr]] `01:26:19`
+- Als je jonger had willen zijn: geniet meer en wees meer aanwezig; hij maakte zich destijds zorgen om resultaten (graad) in plaats van proces. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `01:51:04`
+- In de zeven uur dacht hij dat hij ontvoerd werd en misschien zou sterven; hij probeerde rationeel te blijven en zich over te geven aan wat komt. Zijn spijt ging naar de relatie met zijn ouders en toekomstplannen met zijn vriendin. — [[0347 - Russ Cook (Hardest Geezer) I Haven't Told The Whole Truth About Africa!,]] `1:20:18`
+- Bij de gedachte aan sterven besefte hij dat hij jaren had verspild aan wrok en trots en aan het niet verbinden met mensen die van hem houden; het leven is te kort daarvoor. — [[0347 - Russ Cook (Hardest Geezer) I Haven't Told The Whole Truth About Africa!,]] `1:27:26`
+- Gynaecologen adviseren vaak niet te testen op AMH bij niet-proberenden; Crawford is het daarmee oneens: je kunt geen keuzes maken op data die je niet kent, en weten stimuleert eerder proberen, invriezen of gezonder leven. ⚠️ — [[0356 - The Pregnancy Doctor Pregnancy Halves Every Year After 32! If You Want 2+]] `45:48`
+- De norm om eicellen in te vriezen is om rond 32-33 te beslissen; als je kinderen wilt en nog niet klaar bent, ga dan naar een vruchtbaarheidsarts, zodat je een bewuste keuze maakt. — [[0356 - The Pregnancy Doctor Pregnancy Halves Every Year After 32! If You Want 2+]] `2:00:21`
 - Spijt over wat je niet deed (de persoon die je niet hielp, de les die je niet gaf) is sterker dan spijt over mislukkingen en is brandstof; vraag wat je toekomstige zelf je zal danken. — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]] `1:45:06`
 - Het slechtste scenario is niet proberen: op je 45e dezelfde baan hebben en weten dat je het nooit probeerde. Geld was nooit de drijfveer; anders stond hij nog in de hotellobby. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `1:05:19`
 - Niet bang zijn om risico te nemen: je bereikt niets zonder risico, het is makkelijker als je jong bent, maar doe het ook later. Hij wilde in zijn huis nooit denken 'had ik maar'. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `1:11:01`
@@ -113,4 +128,4 @@ afleveringen: 25
 - **Regret-keuze maken**: Erken dat spijt onvermijdelijk is door opportunity cost → Zet de opties naast elkaar → Vraag: met welke spijt kan ik leven, welke kan ik niet missen? → Kies de optie waarvan je de spijt kunt dragen — [[0237 - Chris Williamson The Shocking New Research On Why Men And Women Are No Lo]] `1:39:32`
 
 ## Verwant
-[[Authenticity]], [[Work-life balance]], [[Communication]], [[Purpose]], [[Leadership]], [[Relationships]], [[Social media]], [[Entrepreneurship]], [[Happiness]], [[Parenting]], [[Resilience]], [[Gratitude]], [[Mental health]], [[Intrinsic motivation]], [[Depression]]
+[[Authenticity]], [[Communication]], [[Purpose]], [[Work-life balance]], [[Relationships]], [[Leadership]], [[Resilience]], [[Entrepreneurship]], [[Social media]], [[Happiness]], [[Parenting]], [[Gratitude]], [[Mental health]], [[Grief]], [[Loneliness]]

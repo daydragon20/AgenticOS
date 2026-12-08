@@ -15,4 +15,4 @@ afleveringen: 1
 - Een film kan levens veranderen zonder dat je het weet: na zijn documentaire over jong, zwart en homo kreeg hij berichten van mensen die uit de kast kwamen. Hij leerde dat het niet om hem ging, en dat hij de impact niet bezit. — [[0090 - Reggie Yates Reveals The Secret To Staying Driven & Reaching Your Potenti]] `56:37`
 
 ## Verwant
-[[Vaderschap]], [[Therapie]], [[Manifesteren]], [[Ego]], [[Klasse]], [[Hechting]], [[Vergeving]], [[Mentale gezondheid]], [[Mentorschap]], [[Zelfliefde]], [[Teambuilding]], [[Intentie versus impact]], [[Geld]], [[Impostersyndroom]], [[Zelfkennis]]
+[[Zelfkennis]], [[Relatie]], [[Geld]], [[Klasse]], [[Ego]], [[Roem]], [[Identiteit]], [[Trigger]], [[Leiderschap]], [[Zelfliefde]], [[Shadow work]], [[Therapie]], [[Familie en cultuur]], [[Carrière]], [[Manifesteren]]

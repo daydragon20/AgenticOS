@@ -13,4 +13,4 @@ afleveringen: 1
 - Mimicry (spiegelen van gebaren en woorden) is geen truc maar een manier om de ander te begrijpen; een bekend artikel van Adam Galinsky (Columbia) toont voordelen voor onderhandelaars die zich kunnen aanpassen. Gebruik de taal van de klant, niet je eigen vakjargon (KPI's). — [[0130 - The Real Trick To Long Term Motivation Daniel Pink]] `34:25`
 
 ## Verwant
-[[Persistence]], [[Autonomy]], [[Purpose]], [[Failure resume]], [[If-then reward]], [[Chronotype]], [[Self-compassion]], [[Counterfactual thinking]], [[Creativity]], [[Leadership]], [[Self-distancing]], [[Intrinsic motivation]], [[Manifestation]], [[Sales]], [[Circadian rhythm]]
+[[Pitching]], [[Circadian rhythm]], [[If-then reward]], [[Purpose]], [[Choice architecture]], [[Intrinsic motivation]], [[Sales]], [[Counterfactual thinking]], [[Social comparison]], [[Communication]], [[Social connection]], [[Perspective taking]], [[Self-compassion]], [[Storytelling]], [[Creativity]]

@@ -21,4 +21,4 @@ afleveringen: 1
 - Angst voor verlating is een drijfveer en heeft geen andere remedie dan niet de hele tijd aan jezelf denken; vraag je bij lijden af aan wie je denkt, en vaak is dat je avatar. — [[0241 - Stress Is Hurting You! 5 Proven Steps To Reverse Its Effects Deepak Chopr]] `01:28:09`
 
 ## Verwant
-[[Meaning]], [[Hustle culture]], [[Meditation]], [[Yoga]], [[Mindfulness]], [[Incubation]], [[Limbic resonance]], [[Parasympathetic nervous system]], [[Sleep]], [[Creativity]], [[Karma]], [[Affirmations]], [[Epigenetics]], [[Empathy]], [[Artificial intelligence]]
+[[Apoptosis]], [[Awareness]], [[Mindfulness]], [[Relationships]], [[Artificial intelligence]], [[Social comparison]], [[Uncertainty]], [[Communication]], [[Acceptance]], [[Drama]], [[Sleep]], [[Mind-body connection]], [[Alzheimer's disease]], [[Parenting]], [[Self-awareness]]

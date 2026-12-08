@@ -14,4 +14,4 @@ afleveringen: 1
 - Ongeveer 18-19% van Oekraïne is bezet (Krim, Azov-kust, Mariupol, Berdiansk, delen van Donetsk en Loehansk), volgens Zelenskyy's grove schatting; Russische kaarten verschillen. ⚠️ — [[0626 - President Zelenskyy Leading Ukraine Through War and the Cost of Peace]] `01:34:31`
 
 ## Verwant
-[[Identity]], [[Grief]], [[Air defense]], [[Information warfare]], [[Deterrence]], [[Forgiveness]], [[Mobilization]], [[Sanctions]], [[Crisis management]], [[Energy ceasefire]], [[Disinformation]], [[Family]], [[Security guarantees]], [[Nuclear deterrence]], [[Empire]]
+[[Forgiveness]], [[Information warfare]], [[Grief]], [[Energy ceasefire]], [[Air defense]], [[Leadership under pressure]], [[Nuclear deterrence]], [[Disinformation]], [[Resilience]], [[Crisis management]], [[Family]], [[Security guarantees]], [[Mobilization]], [[Empire]], [[Justice]]

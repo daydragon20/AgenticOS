@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 8
+afleveringen: 10
 ---
 # Suicide
 
-*Komt voor in 8 aflevering(en).*
+*Komt voor in 10 aflevering(en).*
 
 ## Hoe gasten het zien
 - Volgens hem het verschil: het vermogen om te verdragen hoe je je voelt; steun is cruciaal maar niet altijd genoeg. — [[0080 - Professor Green - How To Overcome Life’s Hardest Challenges & Find A Purp]]
@@ -15,6 +15,8 @@ afleveringen: 8
 - Ze plande een ongeluk-achtige zelfdoding rond haar 39e-40e; ervaringen van verlies door zelfdoding bij vrienden. — [[0290 - Jada Pinkett Smith (EXCLUSIVE) “I just wanted to stay ALIVE until 4pm!”,]]
 - Cijfers over zelfmoord (VK en Japan) dienen als bewijs van het mentale-gezondheidsprobleem. — [[0291 - Sadhguru (World’s No.1 Guru) PREDICTS There Is A Mental Health Pandemic C]]
 - Volgens de gast gaat het niet alleen om slechte omstandigheden maar om het gevoel dat het je eigen schuld is. — [[0311 - The Love Expert We've Built A Loveless Society & It's Making Us Depressed]]
+- Bij mannen vaak niet gekoppeld aan geestesziekte maar aan een leven dat objectief onhoudbaar lijkt en aan thwarted belongingness. — [[0331 - The Male Psychology Doctor “There Is A Crisis Going On With Men!, “We’ve]]
+- De zelfdoding van haar vader (en eerder grootvader) vormde haar jeugd; ze beschrijft hoe suïcide als optie 'altijd in je hoofd zit' als het in de familie voorkomt. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]]
 
 ## Advies
 - **Neem rouw serieus en zoek een rouwtherapeut.** — Vasthouden aan details houdt je vast in één moment. — [[0280 - Trinny Woodall How She Went From Drug Addict To Building A $300m Business]] `30:08`
@@ -37,6 +39,13 @@ afleveringen: 8
 - De WHO voorspelde een mentale-gezondheidspandemie, met als volgende stap een zelfmoordpandemie. Sadhguru stelt dat zodra overleving geregeld is en mensen niet bewust worden in hoe ze zitten, staan, ademen, denken en voelen, ze vanzelf bergafwaarts gaan. ⚠️ — [[0291 - Sadhguru (World’s No.1 Guru) PREDICTS There Is A Mental Health Pandemic C]] `03:08`
 - Durkheim signaleerde in 1900 dat moderne, individualistische, op succes gerichte samenlevingen meer zelfdoding kennen, vaak onder de meest ambitieuze leden, dan agrarische religieuze gemeenschappen; een paradox van lijden temidden van overvloed. — [[0311 - The Love Expert We've Built A Loveless Society & It's Making Us Depressed]] `14:02`
 - Mensen plegen zelfdoding niet alleen als het slecht gaat, maar als ze denken dat het hun eigen schuld is en de ellende niet kunnen loskoppelen van een intens verantwoordelijkheidsgevoel, wat schaamte meebrengt. — [[0311 - The Love Expert We've Built A Loveless Society & It's Making Us Depressed]] `16:06`
+- De mannencrisis is niet nieuw: al zo'n 100 jaar zijn ongeveer 80% van de zelfdodingen man; het valt nu pas op omdat het erger lijkt te worden. — [[0331 - The Male Psychology Doctor “There Is A Crisis Going On With Men!, “We’ve]] `13:57`
+- Volgens één studie die de gast noemt heeft 50% van de mannen die zichzelf doden geen geschiedenis of bewijs van psychische ziekte; zijn eigen klinische ervaring bevestigt dat ongeveer de helft van zijn suïcidale mannelijke patiënten niet mentaal ziek is maar een leven heeft dat objectief onhoudbaar lijkt. ⚠️ — [[0331 - The Male Psychology Doctor “There Is A Crisis Going On With Men!, “We’ve]] `19:06`
+- De sterkste voorspeller van mannelijke suïcide is thwarted belongingness: je probeert bij een groep te horen en wordt afgewezen, en dat correleert veel sterker dan depressie. — [[0331 - The Male Psychology Doctor “There Is A Crisis Going On With Men!, “We’ve]] `20:07`
+- Mannen en vrouwen groeien naar elkaar toe in slechte uitkomsten: suïcidaliteit en verslaving bij vrouwen stijgen, lichaamsdysmorfie bij mannen stijgt; beide groepen kunnen tegelijk lijden en worden beide in de psychiatrie vertekend behandeld. — [[0331 - The Male Psychology Doctor “There Is A Crisis Going On With Men!, “We’ve]] `39:09`
+- Haar vader verborg zijn chronische pijn en diagnoses (rugbreuk door sleeën, bloedziekte die genezing verhinderde) voor het gezin en pleegde zelfmoord toen ze acht was. Haar moeder, psycholoog, vertelde de feiten helder en zei dat hij wilde dat de kinderen kind konden blijven. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]] `05:49`
+- Als kind koos ze het verhaal dat haar vader op zakenreis was om met zijn dood om te gaan; later bleek ook haar grootvader door suïcide te zijn overleden, dus het zat in twee generaties. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]] `09:57`
+- Direct na de nederlaag had ze suïcidale gedachten. Suïcide blijft een optie in je hoofd als het in je familie is voorgekomen, maar ze wilde haar pijn niet aan haar vriend (nu echtgenoot) doorgeven; haar vader stierf toch al door zijn ziekte, zij niet, en ze koos om voor hem en haar familie te leven. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]] `58:57`
 
 ## Verwant
-[[Grief]], [[Resilience]], [[Mental health]], [[Authenticity]], [[Purpose]], [[Success]], [[Therapy]], [[Parenting]], [[Conflict resolution]], [[Addiction]], [[Leadership]], [[Nutrition]], [[Vulnerability]], [[Alcohol]], [[Masculinity]]
+[[Grief]], [[Resilience]], [[Mental health]], [[Authenticity]], [[Therapy]], [[Addiction]], [[Purpose]], [[Hedonic adaptation]], [[Parenting]], [[Depression]], [[Success]], [[Masculinity]], [[Trauma]], [[Motivation]], [[Conflict resolution]]

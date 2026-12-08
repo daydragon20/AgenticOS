@@ -15,4 +15,4 @@ afleveringen: 1
 - Jonge mannen verwachten door porno wurgen, spugen en slaan als normale seks, en jonge vrouwen denken dat ze moeten meedoen om gewild te worden. — [[0247 - The No.1 Sex Expert How To Have Great Sex EVERY Time! (And Fix Bad Sex) -]] `34:39`
 
 ## Verwant
-[[Monogamy]], [[Dating]], [[Body image]], [[Relationship]], [[Otherness]], [[Consent]], [[Sexual confidence]], [[Orgasm gap]], [[Artificial intelligence]], [[Initiation]], [[Childhood experiences]], [[Spontaneous desire]], [[Performance anxiety]], [[Compliment sandwich]], [[Vibrator]]
+[[Sexless relationship]], [[Foreplay]], [[Sensate focus]], [[Artificial intelligence]], [[Otherness]], [[Sexual confidence]], [[Communication]], [[Sex drive]], [[Compliment sandwich]], [[Initiation]], [[Parenting]], [[Infidelity]], [[Spontaneous desire]], [[Honeymoon phase]], [[Technology]]

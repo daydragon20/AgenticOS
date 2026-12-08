@@ -20,4 +20,4 @@ afleveringen: 1
 - Beweging is volgens hem letterlijk medicijn voor de hersenen en voedingsverbetering is een eerste verdedigingslinie als je stemming niet is zoals je wilt en je een junkfooddieet eet. — [[0223 - The No.1 Health Expert The One Food (WE ALL EAT) That's Slowly Hurting Us]] `54:45`
 
 ## Verwant
-[[Cortisol]], [[Protein]], [[Satiety]], [[Melatonin]], [[Choline]], [[Caffeine]], [[Hormesis]], [[Chronic stress]], [[Nutrient density]], [[Sleep]], [[Iron]], [[Neuroplasticity]], [[Mental health]], [[Circadian rhythm]], [[Ultra-processed food]]
+[[Sauna]], [[Cortisol]], [[Circadian rhythm]], [[Neuroplasticity]], [[Mental health]], [[Added sugar]], [[Exercise]], [[Ketogenic diet]], [[Visceral fat]], [[Bliss point]], [[Melatonin]], [[Sleep]], [[Hormesis]], [[Childhood trauma]], [[Caffeine]]

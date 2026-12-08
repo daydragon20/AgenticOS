@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 10
+afleveringen: 11
 ---
 # Psychological safety
 
-*Komt voor in 10 aflevering(en).*
+*Komt voor in 11 aflevering(en).*
 
 ## Hoe gasten het zien
 - Een omgeving waarin iedereen zich vrij voelt om eerlijk te zeggen wat hij denkt, zodat hypotheses getest worden; volgens Google de grootste voorspeller van succes bij softwareteams. — [[0084 - World Leading Mindset Expert How To Reach Your Full Potential - Matthew S]]
@@ -16,6 +16,7 @@ afleveringen: 10
 - Een leider geeft stille of junior teamleden ruimte om te spreken en beschermt mensen en hun geest als een idee mislukt. — [[0271 - CMO Of Netflix, Uber & Apple! Work Life Balance Is BAD Advice! I Lost My]]
 - Door Twitter gekoesterd; Musk noemde het een vijand van urgentie en intensiteit. — [[0303 - The Man Who Followed Elon Musk Everywhere Elon's Dad Abused Him, His Tran]]
 - Mate waarin teamleden zich veilig voelen om zichzelf te zijn; daalt als de leider slaapschuld heeft. — [[0313 - The Fitness Scientist Even A Little Alcohol Is Hurting Your Health!, Late]]
+- Een klimaat waarin mensen durven spreken; leiders creëren dat door eigen zwakten hardop te benoemen. — [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]]
 
 ## Advies
 - **Behandel vergaderingen als gezamenlijke hypothesetests.** — Dit haalt het stigma van tegenspraak weg en brengt de beste strategie boven. — [[0084 - World Leading Mindset Expert How To Reach Your Full Potential - Matthew S]] `24:29`
@@ -26,6 +27,7 @@ afleveringen: 10
 - **Geef juniors en stille teamleden ruimte om te spreken.** — Junioren kijken anders en kunnen de richting van het werk veranderen. — [[0271 - CMO Of Netflix, Uber & Apple! Work Life Balance Is BAD Advice! I Lost My]] `35:13`
 - **Bescherm de mensen en hun geest als een idee mislukt.** — Niet alles slaagt en creativiteit sterft sneller aan angst voor falen dan aan iets anders. — [[0271 - CMO Of Netflix, Uber & Apple! Work Life Balance Is BAD Advice! I Lost My]] `37:47`
 - **Voorkom slaapschuld, zeker als leider.** — Executieve functie en psychologische veiligheid van je team dalen anders, zonder dat je het merkt. — [[0313 - The Fitness Scientist Even A Little Alcohol Is Hurting Your Health!, Late]] `1:10:26`
+- **Bekritiseer jezelf hardop om anderen veilig te laten spreken.** — Je laat zien dat je kritiek kunt hebben; teams durven dan meer te spreken. Iedereen weet toch al wat je slecht kunt. — [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]] `1:06:48`
 - **Begin elke weekvergadering met 'vertel iets goeds'.** — Het creëert veilige niveau-1-verbinding zonder dat mensen klagen. — [[0614 - Vanessa Van Edwards The Conversation Habit That Makes Smart People Unlika]] `21:39`
 
 ## Inzichten
@@ -46,11 +48,13 @@ afleveringen: 10
 - Musk vindt psychologische veiligheid een vijand en maakte van Twitter een all-in hardcore omgeving met een team dat 20% klein maar een orde van grootte intenser is. — [[0303 - The Man Who Followed Elon Musk Everywhere Elon's Dad Abused Him, His Tran]] `41:51`
 - In een zesmaandenstudie met zakelijke leiders daalde de psychologische veiligheid van hun directe medewerkers lineair met elke 45 minuten slaapschuld van de leider; de leider merkte het zelf niet. — [[0313 - The Fitness Scientist Even A Little Alcohol Is Hurting Your Health!, Late]] `1:10:26`
 - Googles Aristotle-onderzoek vond psychologische veiligheid als beste voorspeller van teamprestatie; zulke teams brachten volgens Holmes ongeveer 4,5 miljoen dollar meer op. ⚠️ — [[0313 - The Fitness Scientist Even A Little Alcohol Is Hurting Your Health!, Late]] `1:12:30`
+- Vragen om input is soms niet genoeg: je moet jezelf hardop bekritiseren. In onderzoek met Constantino Sedikides gaven teams die leiders hun zwakten hoorden benoemen, een jaar later vaker constructieve kritiek. — [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]] `1:06:18`
 - Verbonden medewerkers werken beter samen; communicatiefrictie (twijfel, geen psychologische veiligheid, informatiesilo's) kost bedrijven geld. Gemakkelijke niveau-1-gesprekken maken de eerste vijf minuten van een vergadering prettig en productief. — [[0614 - Vanessa Van Edwards The Conversation Habit That Makes Smart People Unlika]] `20:07`
 
 ## Protocollen
 - **Amazon-vergaderformat**: Lees het agendapunt in stilte → Laat iedereen zelfstandig bedenken wat de risico's zijn, hoe het beter kan en wat het kan laten mislukken → Begin de discussie → Laat de meest senior persoon als laatste spreken — [[0084 - World Leading Mindset Expert How To Reach Your Full Potential - Matthew S]] `42:27`
 - **360-feedbacksessie (teamversie van Sinek)**: Kies de groep met wie je regelmatig werkt → Ieder schrijft top 3 specifieke zwaktes of groeigebieden, elk met voorbeeld → Ieder schrijft top 3 specifieke sterktes of gebieden waar je het meest bent gegroeid, met voorbeeld → Verzamel en verdeel de lijsten onder de groep → Houd vooraf een korte toespraak: feedback geven is ongemakkelijk en is een gift → Eerst leest de persoon eigen zwaktes voor; de groep voegt aan; de persoon zegt alleen 'dank je' → Daarna dezelfde ronde met sterktes → Kleinere variant: twee aangewezen collega's plus één of twee gekozen, voor tijdwinst — [[0145 - Simon Sinek The Number One Reason Why You’re Not Succeeding]] `34:01`
+- **Challenge network opbouwen**: Merk wie je al durft te corrigeren. → Vertel hen dat ze deel uitmaken van je challenge network en leg uit wat dat is. → Zeg dat eerlijkheid de hoogste vorm van loyaliteit is en dat je ze nodig hebt. → Bekritiseer jezelf hardop en benoem je tekortkomingen om het veilig te maken. → Vraag om advies voor de toekomst in plaats van feedback. — [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]] `1:05:16`
 
 ## Verwant
-[[Leadership]], [[Mental health]], [[Parenting]], [[Career]], [[Resilience]], [[Trauma]], [[Dopamine]], [[Empathy]], [[Loneliness]], [[Curiosity]], [[Social media]], [[Happiness]], [[Habit]], [[Confidence]], [[Feedback]]
+[[Leadership]], [[Mental health]], [[Parenting]], [[Resilience]], [[Communication]], [[Growth mindset]], [[Career]], [[Trauma]], [[Dopamine]], [[Empathy]], [[Loneliness]], [[Curiosity]], [[Feedback]], [[Habit]], [[Confidence]]

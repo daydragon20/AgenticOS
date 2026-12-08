@@ -38,4 +38,4 @@ afleveringen: 4
 - Expressief schrijven werkt waarschijnlijk via cognitieve herkadering: dag 1 spreekt de amygdala, daarna verschuift het naar de prefrontale cortex, je verwerkt emoties, ontwikkelt zelfeffectiviteit en zelfcompassie. Het verbetert stemming, slaap, angst en prikkelbaarheid, verhoogt het cijfergemiddelde en verlaagt ziekenhuisopnames. — [[0316 - The Mental Health Doctor “Sitting Is Increasing Your Anxiety!”, Your Phon]] `1:37:55`
 
 ## Verwant
-[[Addiction]], [[Exercise]], [[Loneliness]], [[Burnout]], [[All-or-nothing thinking]], [[Imposter syndrome]], [[Self-worth]], [[Self-talk]], [[Habit change]], [[Shame]], [[Dieting]], [[Motivation]], [[Binge eating]], [[Trigger and response]], [[Craving]]
+[[Addiction]], [[Exercise]], [[Loneliness]], [[Burnout]], [[Motivation]], [[Boundaries]], [[Habit change]], [[Self-compassion]], [[Shame]], [[Binge eating]], [[Dieting]], [[Trauma response]], [[Self-talk]], [[All-or-nothing thinking]], [[Anxiety]]

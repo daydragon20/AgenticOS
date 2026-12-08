@@ -23,4 +23,4 @@ afleveringen: 3
 - Meer korte vakanties geven meer 'eerste keren', meer anticipatie en meer nagloed dan een lange vakantie. — [[0299 - No.1 Neuroscientist NEW Research Explains Why Life, Work & Your Sex Life]] `18:12`
 
 ## Verwant
-[[Meaning]], [[Learning]], [[Relationships]], [[Attraction]], [[Gratitude]], [[Leadership]], [[Hedonic adaptation]], [[Entrepreneurship]], [[Attention]], [[Depression]], [[Creativity]], [[Cognitive bias]], [[Risk]], [[Fear]], [[Emotion]]
+[[Relationships]], [[Learning]], [[Meaning]], [[Hedonic adaptation]], [[Leadership]], [[Entrepreneurship]], [[Depression]], [[Gratitude]], [[Attention]], [[Attraction]], [[Creativity]], [[Memory]], [[Optimism bias]], [[Innovation]], [[Misinformation]]

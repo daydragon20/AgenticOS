@@ -16,4 +16,4 @@ afleveringen: 1
 - Onderzoek van Claire Llewellyn: bij armoede komen obesitasgenen veel eerder tot expressie (twin-studies, net als bij intelligentie, volgens Sandra Scarr); zonder armoede zou ongeveer 60% van het voedselgerelateerde ziektebeeld verdwijnen. ⚠️ — [[0292 - The Junk Food Doctor This Food Is Worse Than Smoking! & This Diet Prevent]] `1:01:18`
 
 ## Verwant
-[[Satiety]], [[Food industry]], [[Whole food]], [[Artificial sweetener]], [[Calorie deficit]], [[Nagging]], [[Energy density]], [[Processed food]], [[Ultra-processed food]], [[Food addiction]], [[Constrained energy expenditure]], [[Dietary supplement]], [[Marketing to children]], [[Willpower]], [[Food environment]]
+[[Nagging]], [[Artificial sweetener]], [[Obesity]], [[Exercise]], [[Dietary supplement]], [[Gene-environment interaction]], [[Parenting]], [[Processed food]], [[Satiety]], [[Food industry]], [[Gut microbiome]], [[Willpower]], [[Depression]], [[Food environment]], [[Ultra-processed food]]

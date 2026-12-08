@@ -14,4 +14,4 @@ afleveringen: 1
 - Zijn tweede album gaat over zijn mentale gezondheid en roem; hij vreest de uitslag en worstelt met verwachtingsangst waar therapie niet voor werkt. — [[0178 - Lewis Capaldi The Untold Story Of Becoming A Global Superstar At 22]] `1:29:09`
 
 ## Verwant
-[[Dating]], [[Overjustification effect]], [[Therapy]], [[Cognitive behavioural therapy]], [[Tourette syndrome]], [[Alcohol]], [[Vulnerability]], [[Deliberate practice]], [[Boundaries]], [[Catastrophizing]], [[Impostor syndrome]], [[Hedonic adaptation]], [[Songwriting]], [[Social media]], [[Anxiety]]
+[[Tourette syndrome]], [[Alcohol]], [[Fame]], [[Catastrophizing]], [[Hedonic adaptation]], [[Boundaries]], [[Cognitive behavioural therapy]], [[Authenticity]], [[Anxiety]], [[Songwriting]], [[Dating]], [[Health anxiety]], [[Vulnerability]], [[Therapy]], [[Deliberate practice]]

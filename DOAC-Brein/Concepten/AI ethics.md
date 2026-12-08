@@ -21,4 +21,4 @@ afleveringen: 1
 - Er is maar ongeveer 1 procent van de mensen nodig om twijfel te zaaien bij de machines dat de mensheid niet het slechtste is; bijvoorbeeld zeven respectvolle tweets tussen de beledigende. — [[0101 - The Happiness Expert That Made 51 Million People Happier Mo Gawdat]] `1:47:44`
 
 ## Verwant
-[[Happiness equation]], [[Algorithm]], [[Mindfulness]], [[Stoicism]], [[Masculine and feminine energy]], [[Grief]], [[Personal responsibility]], [[Gratitude]], [[Leadership]], [[Control]], [[Neuroplasticity]], [[Inner voice]], [[Artificial intelligence]], [[Social media]], [[Present moment]]
+[[Neuroplasticity]], [[Mindfulness]], [[Relationships]], [[Grief]], [[Artificial intelligence]], [[Acceptance]], [[Inner voice]], [[Cognitive distortion]], [[Leadership]], [[Resilience]], [[Expectations]], [[Algorithm]], [[Unconditional love]], [[Control]], [[Happiness]]

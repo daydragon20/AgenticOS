@@ -13,4 +13,4 @@ afleveringen: 1
 - Exponentiële groei geeft iedereen op de curve het gevoel in bijzondere tijden te leven; de huidige AI-sprong zegt dus niet dat we aan het begin van simulaties staan. — [[0596 - Neil deGrasse Tyson Aliens, Simulation Theory and Black Holes]] `1:26:04`
 
 ## Verwant
-[[Multiverse]], [[Cognitive bias]], [[Dark matter]], [[Event horizon]], [[Pay it forward]], [[Scaling laws]], [[Simulation hypothesis]], [[Psychedelics]], [[Dark energy]], [[Big Bang]], [[Belief system]], [[Black hole]], [[Time dilation]], [[Exoplanet]], [[Agnosticism]]
+[[Psychedelics]], [[Meaning of life]], [[Tidal force]], [[Space law]], [[Multiverse]], [[Time dilation]], [[Extraterrestrial life]], [[Exoplanet]], [[Event horizon]], [[Escape velocity]], [[Scaling laws]], [[Simulation hypothesis]], [[Surface tension]], [[Photosynthesis]], [[Space debris]]

@@ -19,4 +19,4 @@ afleveringen: 1
 - **Kleine simpele stap**: Vraag: wat is de kleinste actie die ik nu kan doen en waarbij ik niet kan falen? → Doe die ene kleine actie (schoenen aan, boek openen, één regel lezen) → Laat het Zeigarnik-effect je naar afronding trekken — [[0259 - The Brain Coach To The World's Top Leaders & Billionaires! 10 Steps To Ne]] `1:30:07`
 
 ## Verwant
-[[Speed reading]], [[Mindset]], [[Purpose]], [[Reticular activating system]], [[Reading]], [[Mindfulness]], [[Longevity]], [[Air pollution]], [[Deliberate practice]], [[Sleep]], [[Omega-3]], [[Creativity]], [[Dominant question]], [[Flow state]], [[Neuroplasticity]]
+[[Gut-brain axis]], [[Neuroplasticity]], [[Circadian rhythm]], [[Memory]], [[Explanation effect]], [[Mindfulness]], [[Purpose]], [[Reticular activating system]], [[Exercise]], [[Procrastination]], [[Six thinking hats]], [[Motivation]], [[Sleep]], [[Alzheimer's disease]], [[Sugar]]

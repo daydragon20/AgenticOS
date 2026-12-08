@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 23
+afleveringen: 25
 ---
 # Meaning
 
-*Komt voor in 23 aflevering(en).*
+*Komt voor in 25 aflevering(en).*
 
 ## Hoe gasten het zien
 - Uitdaging en zin beschermen tegen verslaving, aldus Steven's voorbeeld van het rattenonderzoek. — [[0075 - Ant Middleton Opens Up About His Personal Demons, Being Cancelled & His S]]
@@ -23,6 +23,7 @@ afleveringen: 23
 - Nummer een voorspeller van geluk in onderzoeken die Sharot noemt; iets dat voorbij jezelf gaat. — [[0299 - No.1 Neuroscientist NEW Research Explains Why Life, Work & Your Sex Life]]
 - Iemand die ongelukkig is in zijn werk mist vaak nabijheid tot de moeilijkste, belangrijkste taken, niet de taken zelf. — [[0301 - Doctor Jordan Peterson The NUMBER ONE Reason For Divorce! & The One Small]]
 - Samenstelling van coherentie, doel en significantie. — [[0317 - No. 1 Happiness Expert If Your Friends Get Divorced So Will You! Single F]]
+- Zinloosheid correleert sterk met pornoverslaving; zingeving is niet hetzelfde als ambitie. — [[0331 - The Male Psychology Doctor “There Is A Crisis Going On With Men!, “We’ve]]
 
 ## Advies
 - **Oefen met uitgestelde beloning bij werk dat ertoe doet en trek je energie weg van scrollen.** — Diepe verbinding en betekenis komen uit werk waar je jaren in steekt; sociale media atrofiëren dat vermogen. — [[0082 - Johann Hari - Everything You Think You Know About Meaning & Happiness Is]] `1:33:41`
@@ -136,6 +137,8 @@ afleveringen: 23
 - De volgorde van doelen telt: als je plezier boven dienen zet, vind je geen betekenis. Brooks' bedrijf heeft een volgorde: eerst anderen verheffen, dan avontuur. Het plezier komt voort uit de dienst. — [[0317 - No. 1 Happiness Expert If Your Friends Get Divorced So Will You! Single F]] `40:51`
 - 'Vind je levensdoel' is als de 'ga een steen halen'-theorie van leiderschap: te vaag, de wereld is vol stenen. Je moet specifiek ontdekken waarvoor je zou sterven om je diepste waarden en missie te vinden. — [[0317 - No. 1 Happiness Expert If Your Friends Get Divorced So Will You! Single F]] `44:29`
 - Carl Jung: de basis van geluk is uitzoeken wat je gelooft en daarnaar leven; de basis van ongeluk is leven tegen je eigen moraal in. Ook de religieuze notie van zonde is volgens Brooks zelfbeschadiging, niet God beledigen. — [[0317 - No. 1 Happiness Expert If Your Friends Get Divorced So Will You! Single F]] `48:35`
+- Ambitie en zingeving zijn niet hetzelfde en staan aan tegenovergestelde kanten. Zinloosheid is volgens de gast een van de twee sterkste correlaten van pornoverslaving. — [[0331 - The Male Psychology Doctor “There Is A Crisis Going On With Men!, “We’ve]] `01:05:57`
+- Religie werkt via de gemeenschap die samenkomt, niet omdat God tevreden is; mensen zoeken nu proxies (voetbal, milieubeweging, politiek). Roem en fortuin hebben de hemel vervangen. Carr gelooft niet in een hiernamaals maar in een 'volgend leven' (ouderschap). — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `31:06`
 - Zijn weg naar het geloof: als jonge man op Yale won hij elke competitie maar was hij niet gelukkig of een goede vriend, en zag hij dat de mensen die hij bewonderde christenen waren wier geloof tot goedheid en karakter leidde. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `1:25:25`
 - Zijn geloof van tiener nam geen wortel omdat hij niet zag waarom het ertoe deed; het was iets op de achtergrond. De terugkeer begon intellectueel en werd emotioneel en gepraktiseerd, tot aan de doop. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `1:27:28`
 - Hij gelooft dat onverklaarbare, mystieke ervaringen bestaan en dat een puur hyper-rationeel wereldbeeld onvolledig is; ook over buitenaards leven zegt hij 'ik weet het niet' en vindt het gelooflijk. ⚠️ — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `1:44:06`
@@ -145,4 +148,4 @@ afleveringen: 23
 - **Twee zingevingsvragen**: Beantwoord: waarom leef je (wie schiep je of wat moet je op aarde doen)? → Beantwoord: waarvoor ben je bereid vandaag te sterven? → Als je geen antwoord hebt: zie het als begin van de zoektocht. — [[0317 - No. 1 Happiness Expert If Your Friends Get Divorced So Will You! Single F]] `39:19`
 
 ## Verwant
-[[Addiction]], [[Relationships]], [[Happiness]], [[Social media]], [[Gratitude]], [[Parenting]], [[Leadership]], [[Ego]], [[Authenticity]], [[Depression]], [[Anxiety]], [[Therapy]], [[Empathy]], [[Trauma]], [[Self-awareness]]
+[[Addiction]], [[Happiness]], [[Relationships]], [[Social media]], [[Gratitude]], [[Parenting]], [[Ego]], [[Authenticity]], [[Trauma]], [[Depression]], [[Leadership]], [[Anxiety]], [[Exercise]], [[Resilience]], [[Creativity]]

@@ -26,4 +26,4 @@ afleveringen: 1
 - **Dinerronde met investeerders na het bestuur**: Na het lange kwartaalbestuur samen diner → Begin met de vraag: wat kan ik beter doen? → Laat investeerders echte feedback geven en noteer die — [[0619 - Adam Neumann The Real Story Behind WeWork and a $4 Billion Cab Ride]] `51:53`
 
 ## Verwant
-[[Self-forgiveness]], [[Ego]], [[Personal growth]], [[Hard work]], [[First principles]], [[Partner choice]], [[Leadership]], [[Spirituality]], [[Mission]], [[Unit economics]], [[Paper wall]], [[Childhood trauma]], [[Venture capital]], [[Founder]], [[Focus]]
+[[Mission]], [[Partner choice]], [[Ego]], [[Belief]], [[Paper wall]], [[Leadership]], [[Childhood trauma]], [[Resilience]], [[Venture capital]], [[Hard work]], [[Success]], [[Digital detox]], [[Unit economics]], [[First principles]], [[Spirituality]]

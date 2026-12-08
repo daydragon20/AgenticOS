@@ -17,4 +17,4 @@ afleveringen: 1
 - Ze gaat na een tijd twee keer per dag naar bijeenkomsten omdat dat de enige plek was waar ze zich normaal voelde; ze ruilde verslaving voor een gezonde verslaving. — [[0210 - Davina McCall “I was doing cocaine with my mum at 15!”]] `29:31`
 
 ## Verwant
-[[Positive thinking]], [[Purpose]], [[Grief]], [[Hypnosis]], [[People pleasing]], [[Proactivity]], [[Boundaries]], [[Estrogen]], [[Health communication]], [[Gratitude]], [[Touch]], [[Hypothyroidism]], [[Forgiveness]], [[Fear of abandonment]], [[Manifestation]]
+[[Proactivity]], [[Forgiveness]], [[People pleasing]], [[Cancer]], [[Fame]], [[Purpose]], [[Relationships]], [[Grief]], [[Terminal illness]], [[Free speech]], [[Self-care]], [[Communication]], [[Boundaries]], [[Ageing]], [[Brain fog]]

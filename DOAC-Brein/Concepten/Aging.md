@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 7
+afleveringen: 10
 ---
 # Aging
 
-*Komt voor in 7 aflevering(en).*
+*Komt voor in 10 aflevering(en).*
 
 ## Hoe gasten het zien
 - Door hem een ziekte genoemd: het DNA blijft gelijk maar de vertaling ervan in het lichaam verandert en maakt fouten. — [[0073 - A Billionaire’s Guide To Healing Your Mind And Extending Your Life - Chri]]
@@ -15,6 +15,7 @@ afleveringen: 7
 ## Advies
 - **Gebruik geen alcohol, sigaretten of andere drugs (psychedelica uitgezonderd, waar legaal).** — Ze zijn giftig en versnellen veroudering. — [[0073 - A Billionaire’s Guide To Healing Your Mind And Extending Your Life - Chri]] `1:34:59`
 - **Blijf actief na je pensioen.** — Beweging wordt belangrijker met leeftijd; de Harvard-studie liet 50% lagere sterfte zien bij actieve zestigers en zeventigers. — [[0262 - Harvard Professor 10,000 Steps A Day Is A LIE! Revealing The 7 BIG LIES A]] `18:18`
+- **Blijf uit de zon.** — Volgens Carr 90% van veroudering. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `01:35:35`
 
 ## Inzichten
 - Hij ziet veroudering als een ziekte: het DNA is hetzelfde als op je twintigste, maar de vertaling ervan in het lichaam verandert en maakt fouten. Als je dat herstelt kun je veroudering niet alleen vertragen en stoppen maar ook omkeren. ⚠️ — [[0073 - A Billionaire’s Guide To Healing Your Mind And Extending Your Life - Chri]] `1:02:13`
@@ -24,6 +25,13 @@ afleveringen: 7
 - Beweging vertraagt senescence; het is niet dat stoppen veroudering versnelt maar dat afwezigheid van beweging veroudering ongeremd laat doorgaan. Er is duurtraining en krachttraining, die verschillende aspecten van veroudering vertragen. — [[0262 - Harvard Professor 10,000 Steps A Day Is A LIE! Revealing The 7 BIG LIES A]] `13:35`
 - De belangrijkste mythe: dat het normaal is minder actief te worden met de leeftijd. Mensen evolueerden als grootouders die tot hun dood werkten (voedsel verzamelen, kinderopvang) en die fysieke inspanning zet reparatie- en onderhoudsprocessen aan voor spieren, DNA, mitochondria en hersencellen (Alzheimer). — [[0262 - Harvard Professor 10,000 Steps A Day Is A LIE! Revealing The 7 BIG LIES A]] `14:37`
 - De Harvard-alumnistudie van Ralph Paffenbarger: actieve alumni in hun 20-40 hadden ongeveer 20% lagere sterfte, in hun 60-70 al 50% lagere sterfte, dus beweging wordt belangrijker naarmate je ouder wordt. — [[0262 - Harvard Professor 10,000 Steps A Day Is A LIE! Revealing The 7 BIG LIES A]] `18:50`
+- VO2 max daalt vanaf ongeveer 40 tot 45 jaar rond 1 procent per jaar. Oude wereldkampioen-langlaufers (80-92 jaar) hadden nog gemiddeld 35 tot 38 ml/kg/min, tegenover gemiddeld 20 bij ongetrainden van dezelfde leeftijd: training dempt de daling sterk maar stopt hem niet. — [[0328 - The Muscle Growth Doctor The Anti-Ageing Cure No One Is Talking About!, E]] `1:42:24`
+- Onder ongeveer 18 ml/kg/min bij mannen (15-16 bij vrouwen) zit de 'line of independence': dagelijkse activiteiten kosten dan bijna al je zuurstofcapaciteit, wat leidt tot sociale isolatie, verlies van doel, spierverlies en een neerwaartse spiraal. — [[0328 - The Muscle Growth Doctor The Anti-Ageing Cure No One Is Talking About!, E]] `1:44:29`
+- Beenzwakte bepaalt hoelang je fysiek actief blijft: zwakke benen zorgen dat je minder beweegt, wat tot meer spierverlies leidt (atrofie leidt tot atrofie). — [[0328 - The Muscle Growth Doctor The Anti-Ageing Cure No One Is Talking About!, E]] `1:46:03`
+- Je kunt niet wachten tot je oud bent: vanaf een VO2 max van 35 op 40 jaar kom je ongeveer rond 60-65 onder de onafhankelijkheidslijn. Hoe hoger je nu bouwt, hoe groter de buffer als er een operatie, drukte of blessure komt. — [[0328 - The Muscle Growth Doctor The Anti-Ageing Cure No One Is Talking About!, E]] `1:47:06`
+- Trainbaarheid blijft op elke leeftijd hoog: ook 80-plussers kunnen spier en kracht opbouwen, bijna net zo goed als twintigers. Het is niet te laat, en de richtlijn is 'VO2 max van 50 op 50 jaar'. — [[0328 - The Muscle Growth Doctor The Anti-Ageing Cure No One Is Talking About!, E]] `1:47:06`
+- Zonschade is volgens Carr 90% van veroudering; blijf uit de zon. ⚠️ — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `01:35:35`
+- Na 35 jaar zou 90 procent nooit meer sprinten; Brecka erkent dat deze claim uit een artikel kwam dat geen studie bleek en dat hij de bron niet kan vinden. Wel stelt hij dat mensen hun hulpademhalingsspieren niet meer gebruiken en CO2 verkeerd reguleren. ⚠️ — [[0344 - World No. 1 Biohacking Expert I Tested 100,000 People's DNA. This Diet Wi]] `1:01:16`
 - Creatinegebruik verbetert ook functionele vaardigheden bij ouderen zoals opstaan uit stoel, bed of auto. — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `18:37`
 - Na je 40e verlies je ongeveer 1 procent spiermassa per jaar zonder training, kracht soms 1-3 procent; krachttraining laat dat afvlakken, en het is nooit te laat om te starten (ook op 80 of 100). — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `51:33`
 - Wat je traint, kun je beter volhouden: schrijven, podcasten of tillen kost minder energie na stress-inoculatie. Vermijden omdat iets moeilijk is, verergert de achteruitgang (atrofie leidt tot atrofie). — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `1:21:06`
@@ -32,4 +40,4 @@ afleveringen: 7
 - Shinya Yamanaka vond in 2006 vier eiwitten die een cel terugzetten naar stamcel. Een microdosis daarvan zet de schakelaars terug naar een jonge versie van hetzelfde celtype (epigenetische herprogrammering); gedaan in muizen (levensduur equivalent honderd+ jaar), apen (rimpels), en David Sinclairs bedrijf doseerde het in het netvlies bij patienten. ⚠️ — [[0611 - David Friedberg US Decline and Why Socialism Is Coming Next]] `1:39:45`
 
 ## Verwant
-[[Sleep]], [[Longevity]], [[Depression]], [[Exercise]], [[Sarcopenia]], [[Inflammation]], [[Purpose]], [[Alcohol]], [[Inflation]], [[Mental health]], [[Grief]], [[Empathy]], [[Motivation]], [[Happiness]], [[Resilience]]
+[[Sleep]], [[Longevity]], [[Inflammation]], [[Mental health]], [[Purpose]], [[Depression]], [[Exercise]], [[Circadian rhythm]], [[Alcohol]], [[Parenting]], [[Happiness]], [[Anxiety]], [[Grief]], [[Resilience]], [[Confidence]]

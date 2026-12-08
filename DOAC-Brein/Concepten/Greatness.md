@@ -17,4 +17,4 @@ afleveringen: 1
 - Snel geld pakken, zoals muziekvideo's voor een paar duizend dollar, kan je merk en richting verwateren; hij koos ervoor niet naar geld te kijken. — [[0618 - Druski They're Lying To You About Overnight Success!]] `1:32:31`
 
 ## Verwant
-[[Purpose]], [[Investing in yourself]], [[Consistency]], [[Forgiveness]], [[Small steps]], [[Healthy lifestyle]], [[Self-belief]], [[Fame]], [[Childhood trauma]], [[Solitude]], [[Resilience]], [[Fulfillment]], [[Avoidant attachment]], [[Relationships]], [[Self-awareness]]
+[[Forgiveness]], [[Healthy lifestyle]], [[Fame]], [[Purpose]], [[Relationships]], [[Comedy]], [[Hypervigilance]], [[Self-belief]], [[Avoidant attachment]], [[Consistency]], [[Self-awareness]], [[Childhood trauma]], [[Resilience]], [[Fulfillment]], [[Small steps]]

@@ -16,4 +16,4 @@ afleveringen: 1
 - Regelingen als EIS, SEIS en R&D-aftrek zijn weinig bekend; een investeerder wist niet dat hij een deel van zijn inleg via belasting kon terugkrijgen. — [[0164 - Krept From Rapper To Building A £17.5 Million Baby Business!]] `51:20`
 
 ## Verwant
-[[Team building]], [[Credit score]], [[Therapy]], [[Grief]], [[Role model]], [[Mental health]], [[Product development]], [[Authenticity]], [[Overdelivery]], [[Product-market fit]], [[Lifestyle inflation]], [[Trust]], [[Independence]], [[Suicide]], [[Financial literacy]]
+[[Comfort zone]], [[Mental health]], [[Overdelivery]], [[Suicide]], [[Grief]], [[Avoidance]], [[Authenticity]], [[Conflict resolution]], [[Independence]], [[Startup valuation]], [[Resilience]], [[Product-market fit]], [[Trust]], [[Team building]], [[Therapy]]

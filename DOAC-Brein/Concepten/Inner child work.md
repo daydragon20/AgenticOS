@@ -16,4 +16,4 @@ afleveringen: 1
 - Ze schrijft een brief aan haar jongere zelf en geeft die het podium: wat deed zo'n pijn dat ze dat moest doen? Ze ziet dat het de beste poging was met de toen beschikbare middelen, en voelt trots en compassie. — [[0224 - Lucy Hale Opens Up For The First Time About Eating Disorders, Relationshi]] `1:14:38`
 
 ## Verwant
-[[Codependency]], [[Identity]], [[People pleasing]], [[Gratitude]], [[Self-compassion]], [[Control]], [[Impostor syndrome]], [[Hedonic adaptation]], [[Manifestation]], [[Social media]], [[Authenticity]], [[Coping mechanism]], [[Childhood trauma]], [[Addiction]], [[Resilience]]
+[[People pleasing]], [[Hedonic adaptation]], [[Authenticity]], [[Self-compassion]], [[Joy]], [[Childhood trauma]], [[Resilience]], [[Attachment style]], [[Control]], [[Coping mechanism]], [[Positive affirmation]], [[Gratitude]], [[Addiction]], [[Self-worth]], [[Codependency]]

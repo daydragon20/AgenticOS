@@ -15,4 +15,4 @@ afleveringen: 1
 - De arm heeft nu zo'n 40% beweging en hij voelt het verschil tussen warm en koud water; in het begin was de hele arm verlamd. — [[0183 - How I Became The Worlds Best DJ With Only One Arm Black Coffee]] `28:42`
 
 ## Verwant
-[[Identity]], [[Therapy]], [[Music]], [[Deliberate practice]], [[Role model]], [[Divorce]], [[Creativity]], [[Intention]], [[Authenticity]], [[Childhood trauma]], [[Happiness]], [[Public speaking]], [[Legacy]], [[Resilience]], [[Quality over popularity]]
+[[Public speaking]], [[Loneliness]], [[Intention]], [[Acceptance]], [[Authenticity]], [[Parenting]], [[Creativity]], [[Childhood trauma]], [[Resilience]], [[Quality over popularity]], [[Divorce]], [[Therapy]], [[Happiness]], [[Deliberate practice]], [[Role model]]

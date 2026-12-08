@@ -19,4 +19,4 @@ afleveringen: 3
 - Moyes werd gevormd door het runnen van de amateurclub door zijn vader, waar planning (telefoonbellen vóór de wedstrijd), stipt zijn en gelijk gekleed in pak en stropdas verschijnen als voorwaarde voor selectie hoorde. Zulke kleine discipline-dingen blijven je bij. — [[0213 - David Moyes Reveals The Truth About Managing The Worlds Greatest Teams]] `09:52`
 
 ## Verwant
-[[Resilience]], [[Leadership]], [[Attention to detail]], [[Expectations]], [[Alcohol]], [[Hiring]], [[Sleep]], [[Communication]], [[Therapy]], [[Boundaries]], [[Friendship]], [[Parenting]], [[Longevity]], [[Relationships]], [[Envy]]
+[[Resilience]], [[Communication]], [[Sleep]], [[Parenting]], [[Friendship]], [[Expectations]], [[Alcohol]], [[Boundaries]], [[Attention to detail]], [[Therapy]], [[Leadership]], [[Hiring]], [[Relationships]], [[Longevity]], [[Resentment]]

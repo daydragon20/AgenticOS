@@ -13,4 +13,4 @@ afleveringen: 1
 - Drie oorlogsniveaus: tactisch (tank), operationeel (campagne) en strategisch (waarom vechten). Op strategisch niveau draait het om nationale veiligheid en welvaart; officieren focussen op operationeel (meer doden dan de tegenstander), maar Vietnam laat zien dat dat niet tot winst leidt. — [[0628 - 90 Million People Why Iran Is The Most Incompetent War In Human History]] `1:14:04`
 
 ## Verwant
-[[Democratic core]], [[Economic growth]], [[Dictatorship]], [[Deterrence]], [[Problem vs situation]], [[Sanctions]], [[Limited vs unlimited objectives]], [[Disinformation]], [[Maritime order]], [[Alliance system]], [[Pivotal error]], [[American hubris]], [[Rules-based order]], [[Death ground]], [[Compounding wealth]]
+[[American hubris]], [[Death ground]], [[Norms]], [[Problem vs situation]], [[Democratic core]], [[Nuclear proliferation]], [[Compounding wealth]], [[Half-court tennis]], [[Monopsony]], [[Institution building]], [[Economic growth]], [[Disinformation]], [[Continentalism]], [[Alliance system]], [[Maritime order]]

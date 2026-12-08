@@ -12,4 +12,4 @@ afleveringen: 1
 - We hebben struggle in ons: onze voorouders trotseerden oceanen, oorlogen en armoede. Holiday ziet een oproep om niet verwend te klagen over de temperatuur van de airco. — [[0275 - The Discipline Expert The 4 Surprising & Easy Habits ALL High Achievers H]] `1:00:56`
 
 ## Verwant
-[[Ego]], [[Meaning]], [[Identity]], [[Keeping promises to yourself]], [[Stoicism]], [[Reading]], [[Mindfulness]], [[Grief]], [[Habits]], [[Sleep]], [[Gratitude]], [[Leadership]], [[Dichotomy of control]], [[Artificial intelligence]], [[Self-discipline]]
+[[Preferred indifferents]], [[Emotional regulation]], [[Obstacle is the way]], [[Mindfulness]], [[Relationships]], [[Ego]], [[Exercise]], [[Procrastination]], [[Writing]], [[Artificial intelligence]], [[Grief]], [[Acceptance]], [[Sleep]], [[Keeping promises to yourself]], [[Self-awareness]]

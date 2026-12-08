@@ -10,4 +10,4 @@ afleveringen: 1
 - Assets, intelligentie en kapitaal worden digitaal; Saylor noemt digitaal kapitaal, digitale intelligentie en een digitale treasury. — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]]
 
 ## Verwant
-[[Social environment]], [[Engineering]], [[Free market]], [[Purpose]], [[Bitcoin]], [[Compound interest]], [[Inflation]], [[Creativity]], [[Credibility]], [[Diminishing returns]], [[Convertible bond]], [[Artificial intelligence]], [[Scarcity]], [[Fiat currency]], [[Abundance]]
+[[Preferred stock]], [[Purpose]], [[Engineering]], [[Real estate]], [[Exercise]], [[Artificial intelligence]], [[First-mover advantage]], [[Credibility]], [[Social environment]], [[S-curve]], [[Time horizon]], [[Attitude]], [[Free market]], [[Capital asset]], [[Fiat currency]]

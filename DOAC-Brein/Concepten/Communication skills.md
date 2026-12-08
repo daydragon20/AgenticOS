@@ -27,4 +27,4 @@ afleveringen: 3
 - Zijn belangrijkste vaardigheid was communicatie, geoefend via een blog (informatie verwerken tot uitleg) en twee jaar elke week 3 uur doceren aan koude, ongeïnteresseerde groepen. — [[0300 - The Coffee Expert The Surprising Link Between Coffee, Mental Health, Depr]] `01:15:48`
 
 ## Verwant
-[[Habit]], [[Self-awareness]], [[Team building]], [[Autonomy]], [[Compound interest]], [[Vulnerability]], [[Consistency]], [[Quality standards]], [[Monetization]], [[Intrinsic motivation]], [[Audience building]], [[Authenticity]], [[Cold outreach]], [[Content marketing]], [[Journaling]]
+[[Habit]], [[Self-awareness]], [[Intrinsic motivation]], [[Sponsorship]], [[Consistency]], [[Authenticity]], [[Podcast growth]], [[Compound interest]], [[Networking]], [[Content marketing]], [[Autonomy]], [[Cold outreach]], [[Vulnerability]], [[Team building]], [[Audience building]]

@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 25
+afleveringen: 27
 ---
 # Perfectionism
 
-*Komt voor in 25 aflevering(en).*
+*Komt voor in 27 aflevering(en).*
 
 ## Hoe gasten het zien
 - Grace is hard voor zichzelf bij fouten en noemt haar innerlijke criticus Miss Trunchbull uit Matilda. — [[0070 - Grace Beverley How To Build A Multi-Million Pound Empire At 24]]
@@ -27,6 +27,8 @@ afleveringen: 25
 - Hollywood waardeert de schijn van perfectie; Jada brak dit bewust af en vond vreugde in imperfectie. — [[0290 - Jada Pinkett Smith (EXCLUSIVE) “I just wanted to stay ALIVE until 4pm!”,]]
 - Streven naar perfectie maakt het dagelijks leven moeilijk; erkende onvolkomenheid maakt verbinding mogelijk. — [[0311 - The Love Expert We've Built A Loveless Society & It's Making Us Depressed]]
 - Aandacht voor wat niet goed ging in plaats van wat wel goed ging; ontstaan door vaders kritiek. — [[0314 - Thierry Henry (EXCLUSIVE) I Cried Every Single Day, Dealing With Depressi]]
+- Geeft betere schoolcijfers maar geen betere werkprestaties en verhoogt het burn-outrisico; Grant pleit voor imperfectionisme: kalibreren wanneer goed genoeg volstaat. — [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]]
+- Streven naar perfect in gezondheid is een toxische illusie; goed is genoeg. — [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]]
 - 98 uit 100 is mooi, maar de ontbrekende 2% laat zien dat er nog iets te verbeteren valt. — [[0583 - Bruno Fernandes Roy Keane Twisted My Words. They Offered Me £200M, I Said]]
 - Heeft niets met kwaliteit te maken (kwaliteit is voldoen aan spec); het is verstoppen omdat je nooit hoeft uit te brengen. — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]]
 - Werk blijven verfijnen uit zorg voor kwaliteit; anders dan uitstel dat uit angst om te publiceren komt. — [[0617 - How Do You Know When Your Art Is Actually Finished]]
@@ -48,6 +50,9 @@ afleveringen: 25
 - **Maak jezelf op een gezonde manier klein.** — Acceptatie van je kleine plek in de kosmos is de toegang tot kalmte en harmonie. — [[0311 - The Love Expert We've Built A Loveless Society & It's Making Us Depressed]] `09:52`
 - **Vraag een date 'hoe ben jij gek?'.** — Iedereen heeft gekte; wie zijn gebreken kent, is veiliger. — [[0311 - The Love Expert We've Built A Loveless Society & It's Making Us Depressed]] `34:13`
 - **Geef complimenten en erkenning aan kinderen, niet alleen kritiek.** — Henry's vader zag alleen fouten en dat bleef een leven lang hangen. — [[0314 - Thierry Henry (EXCLUSIVE) I Cried Every Single Day, Dealing With Depressi]] `22:40`
+- **Stel voor elk project een doelcijfer en stop als je daar bent.** — Zo voorkom je dat je eindeloos aan kleine dingen schaaft en kun je meer doen of moeilijkere dingen proberen. — [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]] `30:38`
+- **Stel realistische doelen per taak in plaats van perfectie na te streven.** — Er bestaat geen perfecte 10 en je groeit door moeilijker te oefenen. — [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]] `29:35`
+- **Streef naar goed in plaats van perfect in je gezondheid.** — Perfectionisme veroorzaakt angst die zelf toxisch is. — [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]] `26:32`
 
 ## Inzichten
 - Grace is hard voor zichzelf en heeft een innerlijke Miss Trunchbull uit Matilda die steeds meer eist. Fouten raken haar daardoor hard. — [[0070 - Grace Beverley How To Build A Multi-Million Pound Empire At 24]] `1:36:08`
@@ -108,12 +113,20 @@ afleveringen: 25
 - Op 15 scoorde hij zes goals in een wedstrijd die 6-0 werd gewonnen; zijn vader reed in stilte naar huis en somde op wat hij had gemist. — [[0314 - Thierry Henry (EXCLUSIVE) I Cried Every Single Day, Dealing With Depressi]] `37:59`
 - Hij sloeg feesten na kampioenschappen over om zich op het volgende toernooi te richten; hij dacht dat titels het enige waren dat telden. — [[0314 - Thierry Henry (EXCLUSIVE) I Cried Every Single Day, Dealing With Depressi]] `50:00`
 - Hij kan complimenten slecht aannemen omdat hij vooral op fouten gefocust was; hij oefent dit nu. — [[0314 - Thierry Henry (EXCLUSIVE) I Cried Every Single Day, Dealing With Depressi]] `1:47:21`
+- Mensen met verborgen potentieel hebben karaktervaardigheden: ze maken zichzelf bewust ongemakkelijk, absorberen veel informatie en filteren die, en zijn imperfectionisten die weten wanneer te streven naar het beste en wanneer goed genoeg volstaat. — [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]] `24:25`
+- Perfectionisme is een risicofactor voor burn-out. Perfectionisten halen betere schoolcijfers maar presteren niet beter in hun baan; waarschijnlijk omdat ze bang zijn voor falen en te weinig risico nemen in een ambigue werkwereld. — [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]] `25:58`
+- Als springplankduiker bleef Grant jarenlang kleine verbeteringen aan zijn simpelste sprong doen en nam hij nooit moeilijkere sprongen: een gevangen perfectionist. Zijn coach zei dat er geen perfecte 10 bestaat en liet hem per sprong een realistisch doel stellen. — [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]] `28:32`
+- Voor creatief werk stelt Grant bij elk project een doelcijfer: een boek een 9, een Instagrampost een 6,5. De investering volgt de impact die het werk kan hebben; duurzaam werk (boek, TED-talk) levert meer op dan een snelle hit. — [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]] `30:05`
+- Hyperoptimalisatie (het immuunsysteem 'boosten') is extreem; het lichaam werkt via homeostase en is gebaat bij balans, niet bij perfect. — [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]] `11:58`
+- Trucs uit zaken en communicatie (shortcuts, hacks) werken niet in de gezondheidszorg; geen salade of probiotica-wondermiddel lost alles op. Juist slimme zakenmensen zijn daardoor vatbaar voor simpele desinformatie. — [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]] `25:31`
+- Streven naar perfect veroorzaakt negatieve gevolgen en angsten die zelf giftig zijn voor het lichaam; perfect is een toxische illusie. — [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]] `26:32`
 - Zijn vader wilde niet dat hij voetballer werd maar een beter mens en student; alles wat hij deed moest hij voor 100% doen. Bij 98 op 100 moet je de ontbrekende 2% zien als iets om te verbeteren. — [[0583 - Bruno Fernandes Roy Keane Twisted My Words. They Offered Me £200M, I Said]] `04:40`
 - Perfectionisme heeft niets met kwaliteit te maken (kwaliteit is voldoen aan spec; een Toyota Celica uit 1998 had hogere kwaliteit dan een Rolls-Royce); perfect is onbereikbaar en dus een manier om nooit uit te brengen. — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]] `1:29:30`
 - Perfectionisten werken door omdat het beter moet worden (Tom Petty werkte 2,5 jaar aan Wildflowers); uitstellers wachten uit angst om te publiceren en hoe langer ze wachten, hoe zwaarder de verwachting. — [[0617 - How Do You Know When Your Art Is Actually Finished]] `2:27:29`
 
 ## Protocollen
 - **Terugkomen uit een burn-out in competitie (Hawk)**: Erken dat je in een richting vastloopt die je niet vol kunt houden → Stap uit de competitieve rol, ook als sponsors zeggen dat het einde betekent → Waardeer het proces van leren en creatief zijn weer → Kom op eigen voorwaarden terug en laat het idee van perfectie los → Neem meer risico's en voer uit op een niveau waar je trots op bent — [[0233 - Tony Hawk The Man With The $1.4 Billion Name! Burnout, Obsession & Regret]] `32:16`
+- **Doelcijfer voor je werk**: Stel voor elk project een doelcijfer (bijvoorbeeld 6,5 voor een korte post, 9 voor een boek). → Werk tot het doel is bereikt. → Ga door naar het volgende of naar een moeilijker taak. — [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]] `30:38`
 
 ## Verwant
-[[Creativity]], [[Therapy]], [[Parenting]], [[Resilience]], [[Leadership]], [[Mental health]], [[Imposter syndrome]], [[Burnout]], [[Addiction]], [[Happiness]], [[Social media]], [[Vulnerability]], [[Relationship]], [[Meditation]], [[Fame]]
+[[Resilience]], [[Parenting]], [[Creativity]], [[Therapy]], [[Mental health]], [[Leadership]], [[Imposter syndrome]], [[Addiction]], [[Burnout]], [[Social media]], [[Happiness]], [[Relationship]], [[Loneliness]], [[Communication]], [[Vulnerability]]

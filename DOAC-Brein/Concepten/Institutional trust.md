@@ -13,4 +13,4 @@ afleveringen: 1
 - Zijn omslag naar Trump ging uit van wat hij van buiten zag: hij had Trump als falende president voorspeld, vond dat instituten (leger, wetenschappers in de pandemie) niet meer deugden en zag dat hij ongelijk had. ⚠️ — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `1:06:58`
 
 ## Verwant
-[[Geopolitics]], [[Meaning]], [[Therapy]], [[Immigration]], [[Grief]], [[Nuclear deal]], [[Iraq War]], [[Patriotism]], [[Gratitude]], [[Leadership]], [[Mystical experience]], [[Empathy]], [[Artificial intelligence]], [[Christianity]], [[Fatherhood]]
+[[Christianity]], [[Surveillance]], [[Geopolitics]], [[Grief]], [[Artificial intelligence]], [[Nuclear deal]], [[Patriotism]], [[Iraq War]], [[Self-awareness]], [[Parenting]], [[Fatherhood]], [[Leadership]], [[Childhood trauma]], [[Automation]], [[Resilience]]

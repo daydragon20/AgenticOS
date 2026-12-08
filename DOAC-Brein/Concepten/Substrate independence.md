@@ -13,4 +13,4 @@ afleveringen: 1
 - AGI is vrijwel onvermijdelijk op twee aannames: intelligentie hangt niet van biologisch weefsel af, en we blijven vooruitgang boeken tenzij een ramp ons stopt. Niet-doorgaan zou zelf betekenen dat er iets verschrikkelijks gebeurd is. — [[0270 - WARNING By Sam Harris ChatGPT Could Be The Start Of The End. AI Could Des]] `04:42`
 
 ## Verwant
-[[Meditation]], [[Deepfake]], [[Trust in institutions]], [[Psychedelics]], [[Misinformation]], [[Echo chamber]], [[Nuclear risk]], [[Social media]], [[Universal basic income]], [[Narrow AI]], [[Attention]], [[Honesty]], [[Provenance]], [[Death]], [[AI alignment]]
+[[Provenance]], [[Psychedelics]], [[Misinformation]], [[Nuclear risk]], [[Humanities]], [[Epistemic crisis]], [[Echo chamber]], [[Death]], [[Artificial general intelligence]], [[Trust in institutions]], [[Attention]], [[Meditation]], [[Deepfake]], [[Narrow AI]], [[Belief change]]

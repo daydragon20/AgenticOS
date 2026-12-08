@@ -16,4 +16,4 @@ afleveringen: 1
 - Het gaat bij beleggen niet om entertainment: traders verliezen geld, beleggers behandelen het als verf zien drogen. Beleggingsapps die tot handelen aanzetten zijn gamificatie die je schaadt. — [[0265 - The Money Expert Do Not Buy A House!... The 10 Ways To Make REAL Money! R]] `29:06`
 
 ## Verwant
-[[Compound interest]], [[Conscious spending plan]], [[Cryptocurrency]], [[Scarcity of skills]], [[Income growth]], [[Money psychology]], [[Target date fund]], [[Phantom costs]], [[Impulsiviteit]], [[Buy vs rent]], [[Fees]], [[Emergency fund]], [[Status]], [[Automatisering]], [[Carrière & werk]]
+[[Emergency fund]], [[Impulsiviteit]], [[Conscious spending plan]], [[Income growth]], [[Fees]], [[Index fund]], [[Compound interest]], [[Target date fund]], [[Carrière & werk]], [[Prenup]], [[Rich life]], [[Opportunity cost]], [[Cryptocurrency]], [[Diversificatie]], [[Scarcity of skills]]

@@ -53,4 +53,4 @@ afleveringen: 8
 - **Eigendomsprogramma voor burgers (Priestley)**: Richt een sovereign wealth fund op voor natuurlijke en strategische bezittingen → Geef elke pasgeborene aandelen die 18 jaar kunnen groeien → Stop de financialization van woningen door grote fondsen → Maak het eenvoudig om een huis, een bedrijf en aandelen te bezitten — [[0587 - Death of the Middle Class Billionaire vs Entrepreneur DEBATE - Daniel Pri]] `36:23`
 
 ## Verwant
-[[Resilience]], [[Leadership]], [[Compound interest]], [[Grief]], [[Trust]], [[Work ethic]], [[Performance]], [[Mindset]], [[Competition]], [[Culture]], [[Consistency]], [[Mental health]], [[Decision making]], [[Intrinsic motivation]], [[Empathy]]
+[[Resilience]], [[Leadership]], [[Compound interest]], [[Grief]], [[Trust]], [[Work ethic]], [[Culture]], [[Competition]], [[Mental health]], [[Intrinsic motivation]], [[Performance]], [[Social comparison]], [[Consistency]], [[Self-awareness]], [[Authenticity]]

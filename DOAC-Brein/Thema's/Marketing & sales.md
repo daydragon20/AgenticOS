@@ -3,15 +3,18 @@ type: thema
 ---
 # Marketing & sales
 
-20 afleveringen.
+23 afleveringen.
 
 ## Kernconcepten
-[[Authenticity]], [[Resilience]], [[Work-life balance]], [[Imposter syndrome]], [[Storytelling]], [[Leadership]], [[Empathy]], [[Marketing]], [[Autonomy]], [[Self-awareness]], [[Sales]], [[Creativity]], [[Loneliness]], [[Focus]], [[Compound interest]], [[Vulnerability]], [[Failure]], [[Gratitude]], [[Product-market fit]], [[Social comparison]], [[Mentorship]], [[Goal setting]], [[Purpose]], [[Self-compassion]], [[Branding]], [[Risk taking]], [[Community]], [[Long-term thinking]], [[Entrepreneurship]], [[Therapy]], [[Brand building]], [[Company culture]], [[Hiring]], [[Depression]], [[Parenting]], [[Delegation]], [[Artificial intelligence]], [[Consistency]], [[Intrinsic motivation]], [[Communication skills]]
+[[Marketing]], [[Authenticity]], [[Sales]], [[Leadership]], [[Resilience]], [[Work-life balance]], [[Imposter syndrome]], [[Storytelling]], [[Empathy]], [[Autonomy]], [[Self-awareness]], [[Creativity]], [[Entrepreneurship]], [[Loneliness]], [[Focus]], [[Compound interest]], [[Vulnerability]], [[Failure]], [[Gratitude]], [[Product-market fit]], [[Social comparison]], [[Mentorship]], [[Goal setting]], [[Purpose]], [[Self-compassion]], [[Branding]], [[Risk taking]], [[Community]], [[Long-term thinking]], [[Therapy]], [[Anxiety]], [[Brand building]], [[Company culture]], [[Competition]], [[Hiring]], [[Depression]], [[Parenting]], [[Delegation]], [[Deliberate practice]], [[Fear]]
 
 ## Afleveringen
 - [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]]
 - [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]]
 - [[0599 - Why Are You Still Letting Fear Control Your Future]]
+- [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]]
+- [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]]
+- [[0330 - CIA Spy Leave The USA Before 2030!, Why You Shouldn't Trust Your Gut!, I]]
 - [[0258 - The Money Expert From $0 to Millions In 2 Years Without Any Hard Work! Co]]
 - [[0235 - The Man That Makes Millionaires How To Turn $1,000 Into $100 Million! Ale]]
 - [[0203 - Richard Branson How A Dyslexic Drop-out Built A Billion Dollar Empire]]

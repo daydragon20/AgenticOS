@@ -25,4 +25,4 @@ afleveringen: 3
 - Steven leest gedrag als incentive-vergelijking: wat geef ik, wat kost het hen. Is dat netto negatief, dan houdt gedrag niet stand. — [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]] `26:57`
 
 ## Verwant
-[[Grief]], [[Artificial intelligence]], [[Pricing]], [[Van Westendorp price sensitivity]], [[Fear]], [[Unscalable work]], [[Relationship]], [[Marketing]], [[Decision-making]], [[Hiring]], [[Subjective well-being]], [[Offer]], [[Operant conditioning]], [[Stakes]], [[Market positioning]]
+[[Grief]], [[Artificial intelligence]], [[Customer retention]], [[Stakes]], [[Delegation]], [[Credibility]], [[Market positioning]], [[Offer]], [[Self-awareness]], [[Pricing]], [[Parenting]], [[Fear]], [[Mental toughness]], [[Decision-making]], [[Product-market fit]]

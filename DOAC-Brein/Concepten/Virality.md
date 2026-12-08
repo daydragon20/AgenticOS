@@ -12,4 +12,4 @@ afleveringen: 1
 - Virale roem betekent een resonantiefrequentie in de samenleving raken (artistiek, politiek of technisch). Ondanks gepersonaliseerde algoritmes zijn er nog steeds mensen met miljoenen volgers en snel gegroeide bedrijven (OpenAI). — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]] `57:18`
 
 ## Verwant
-[[Social environment]], [[Engineering]], [[Free market]], [[Purpose]], [[Bitcoin]], [[Digital transformation]], [[Compound interest]], [[Inflation]], [[Creativity]], [[Credibility]], [[Diminishing returns]], [[Convertible bond]], [[Artificial intelligence]], [[Scarcity]], [[Fiat currency]]
+[[Preferred stock]], [[Purpose]], [[Engineering]], [[Real estate]], [[Exercise]], [[Artificial intelligence]], [[First-mover advantage]], [[Credibility]], [[Social environment]], [[Digital transformation]], [[S-curve]], [[Time horizon]], [[Attitude]], [[Free market]], [[Capital asset]]

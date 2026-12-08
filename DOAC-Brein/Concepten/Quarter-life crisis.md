@@ -13,4 +13,4 @@ afleveringen: 1
 - De kwartlevenscrisis is echt: twintigers vergelijken zich met een denkbeeldige schaal van prestaties. Simon vindt dat jongeren geduld moeten hebben en van een slechte baas ook kunnen leren. — [[0230 - Simon Sinek Opens Up About His Struggle with Loneliness, Love, Dating!]] `31:19`
 
 ## Verwant
-[[Infinite game]], [[Co-creation]], [[Purpose]], [[Accountability]], [[Meditation]], [[Vulnerability]], [[Dating apps]], [[Context]], [[Relationship compatibility]], [[Victimhood]], [[Trust]], [[Contempt]], [[Oxytocin]], [[Emotional suppression]], [[Mental fitness]]
+[[Oxytocin]], [[Holding space]], [[Purpose]], [[Emotional suppression]], [[Feedback]], [[Loneliness]], [[Communication]], [[Context]], [[Victimhood]], [[Co-creation]], [[Dating apps]], [[ADHD]], [[Accountability]], [[Vulnerability]], [[Trust]]

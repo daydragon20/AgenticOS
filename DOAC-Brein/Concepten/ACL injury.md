@@ -23,4 +23,4 @@ afleveringen: 1
 - **X-plank (heuptest)**: Ga in een zijplank, pols onder schouder, voeten gestapeld. → Til het bovenste been omhoog. → Houd 30 seconden vast. → Anders: begin op de knieën en bouw op naar 10, 15, 20 seconden. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `1:08:15`
 
 ## Verwant
-[[Cortisol]], [[Protein]], [[Menstrual cycle]], [[Sprint training]], [[Intermittent fasting]], [[Menopause]], [[Creatine]], [[Caloric deficit]], [[Omega-3]], [[Sleep]], [[Magnesium]], [[PCOS]], [[Carbohydrates]], [[Insulin resistance]], [[Muscle mass]]
+[[Cortisol]], [[Sauna]], [[Tendon and ligament strength]], [[Creatine]], [[Deceleration training]], [[PCOS]], [[Fall prevention]], [[Ketones]], [[Progressive overload]], [[Sprint training]], [[Sleep]], [[VO2 max]], [[Collagen]], [[Electrolytes]], [[Magnesium]]

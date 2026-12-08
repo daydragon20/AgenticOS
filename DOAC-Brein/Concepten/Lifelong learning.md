@@ -25,4 +25,4 @@ afleveringen: 3
 - Leren leren is de lead domino: als je kunt focussen, lezen, begrijpen en onthouden, wordt elke andere vaardigheid makkelijker. — [[0259 - The Brain Coach To The World's Top Leaders & Billionaires! 10 Steps To Ne]] `1:19:15`
 
 ## Verwant
-[[Purpose]], [[Creativity]], [[Mindset]], [[Leadership]], [[Decision making]], [[Innovation]], [[Procrastination]], [[Perspective]], [[Resilience]], [[Community]], [[Failure]], [[Mindfulness]], [[Motivation]], [[Exercise]], [[Practice]]
+[[Purpose]], [[Creativity]], [[Innovation]], [[Procrastination]], [[Leadership]], [[Resilience]], [[Decision making]], [[Failure]], [[Community]], [[Mindset]], [[Perspective]], [[Mindfulness]], [[Exercise]], [[Motivation]], [[Comfort zone]]

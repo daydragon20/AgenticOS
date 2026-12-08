@@ -19,4 +19,4 @@ afleveringen: 1
 - Verdrongen negatieve emoties komen eruit bij de mensen van wie je houdt, op manieren die je niet beoogt; boosheid mag er zijn en kan relaties versterken als je haar uitspreekt. — [[0168 - Building A Business Empire WITHOUT ANY Marketing Five Guys CEO John Eckbe]] `1:23:24`
 
 ## Verwant
-[[Therapy]], [[Vulnerability]], [[Circle of control]], [[Marketing]], [[Delivery]], [[Hiring]], [[Divorce]], [[Habits]], [[Word of mouth]], [[Shadow self]], [[Leadership]], [[Mental health]], [[Freshness]], [[Career]], [[Technology in service]]
+[[Freshness]], [[Mental health]], [[Operational leadership]], [[Relationships]], [[Mystery shopping]], [[Firing]], [[Technology in service]], [[Self-awareness]], [[Incentive compensation]], [[Leadership]], [[Negative selling]], [[Career]], [[Internal promotion]], [[Trauma]], [[Word of mouth]]

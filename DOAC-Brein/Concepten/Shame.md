@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 20
+afleveringen: 23
 ---
 # Shame
 
-*Komt voor in 20 aflevering(en).*
+*Komt voor in 23 aflevering(en).*
 
 ## Hoe gasten het zien
 - Schaamte over zijn tweets en het publieke oordeel, die hij eerst wegstopte. — [[0072 - Jack Maynard The Untold Story How Being Thrown Out The Jungle Changed My]]
@@ -24,6 +24,7 @@ afleveringen: 20
 - Schaamte voedt de cyclus van trigger, gedrag, spijt en opnieuw gedrag; ruimte voor vreugde en schaamte tegelijk bestaat. — [[0257 - Queer Eye Star Opens Up About Hitting Rock Bottom Jonathan Van Ness]]
 - Schaamte niet over zijn gevoelens, maar over het feit dat zijn vrouw hem vond; hij blijft dat dragen. — [[0307 - “Dynamo Is Dead!” - The Heartbreaking True Story Of Why Dynamo The Magici]]
 - Ontstaat doordat we anderen alleen kennen van wat ze vertellen en onszelf van binnenuit; zeker rond psychische problemen. — [[0311 - The Love Expert We've Built A Loveless Society & It's Making Us Depressed]]
+- Een oerreactie die gedrag bijstuurt; bij trauma ontstaat reflexmatige schaamte die doet verbergen en isoleert. — [[0335 - The Childhood Trauma Doctor Your Childhood Trauma Changes The Shape Of Yo]]
 - Schaamte moet je ontvangen om te werken; je kunt besluiten hem niet te accepteren. — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]]
 
 ## Advies
@@ -41,6 +42,8 @@ afleveringen: 20
 - **Bied snel excuses aan en voeg geen schaamte toe.** — Het geeft opluchting en je wordt er niet minder van; je evolueert. — [[0242 - How I Built A $400 Million Company With Joe Rogan! (Incredible Story) Aub]] `01:22:17`
 - **Vertel de waarheid, ook als het niet cool of commercieel is.** — Het ontneemt geheimen hun macht en geeft anderen toestemming dat ook te doen. — [[0244 - Macklemore How I Destroyed My Addiction & Overcame My Darkest Times]] `39:43`
 - **Bouw je ambities vanuit gevoel van genoeg zijn in plaats van schaamte en bewijsdrang.** — Materiële prestaties repareren schaamte niet en leveren een anticlimax op. — [[0255 - Yung Pueblo How To Let Go Of The Past, Connect With The Present, & Expand]] `46:42`
+- **Praat over je trauma met een veilig persoon of therapeut.** — Schaamte laat je verbergen en isoleert; uitspreken doorbreekt dat en de ander deinst meestal niet terug. — [[0335 - The Childhood Trauma Doctor Your Childhood Trauma Changes The Shape Of Yo]] `1:18:05`
+- **Zoek hulp, ook als dat ongemakkelijk of beschamend voelt.** — Zonder begrip en hulp blijven mensen alleen en verslechteren ze. — [[0335 - The Childhood Trauma Doctor Your Childhood Trauma Changes The Shape Of Yo]] `09:26`
 
 ## Inzichten
 - Jack werd uit de show gehaald voor tweets uit zijn tienertijd, hoewel hij ze al een jaar eerder op advies van zijn management had verwijderd. Hij meent dat het verhaal erger werd doordat er niets vooraf was aangepakt. — [[0072 - Jack Maynard The Untold Story How Being Thrown Out The Jungle Changed My]] `22:14`
@@ -93,11 +96,19 @@ afleveringen: 20
 - Mensen plegen zelfdoding niet alleen als het slecht gaat, maar als ze denken dat het hun eigen schuld is en de ellende niet kunnen loskoppelen van een intens verantwoordelijkheidsgevoel, wat schaamte meebrengt. — [[0311 - The Love Expert We've Built A Loveless Society & It's Making Us Depressed]] `16:06`
 - Er blijft altijd een klein kind in volwassenen dat zich druk kan maken over kleine dingen (een verplaatst knoopje); dat durven tonen aan je partner is een eer. Schaamte over zulke 'kinderlijke' ergernis houdt frustratie vast. — [[0311 - The Love Expert We've Built A Loveless Society & It's Making Us Depressed]] `44:33`
 - Schaamte rond psychische klachten ontstaat door een kloof tussen zelfkennis (van binnenuit) en kennis van anderen (alleen wat ze tonen); daardoor denkt iedereen dat hij alleen is. — [[0311 - The Love Expert We've Built A Loveless Society & It's Making Us Depressed]] `1:14:37`
+- Het innerlijk van een narcist is een vulkaan van schaamte en onzekerheid met grandiositeit als putdeksel; kritiek, falen of frustratie lichten het deksel op en dan komen woede en projectie eruit, wat tot wel twintig keer per dag gebeurt. — [[0329 - The Narcissism Doctor 1 In 6 People Are Narcissists!, Are Narcissists Bet]] `1:03:14`
+- Schaamte voedt de pornoverslaving: schaamte is zelf een emotie die porno dan 'oplost', wat een neerwaartse spiraal geeft. Praten over de schaamte is de opwaartse spiraal. — [[0331 - The Male Psychology Doctor “There Is A Crisis Going On With Men!, “We’ve]] `01:09:01`
+- Trauma ligt vaak onder wat we als aparte ziektes zien: depressie, verslaving, paniek, maar ook hartziekte en auto-immuunziekten. Omdat trauma schuld en schaamte oproept, blijft het verborgen en wordt het niet herkend. — [[0335 - The Childhood Trauma Doctor Your Childhood Trauma Changes The Shape Of Yo]] `02:39`
+- Verborgen trauma is als een abces: ingekapseld, maar het blijft symptomen afgeven zoals lage koorts, zweten en slecht slapen. Het gedrag dat daaruit voortkomt (depressieve of drinkende ouder, agressie) geeft trauma als een virus door aan kinderen. — [[0335 - The Childhood Trauma Doctor Your Childhood Trauma Changes The Shape Of Yo]] `41:42`
+- Slachtofferschap kan innerlijk worden: dan is er geen dader meer nodig om ons klein te houden. Wie juridisch slachtoffer is, hoeft geen schuld en schaamte naar binnen te nemen. — [[0335 - The Childhood Trauma Doctor Your Childhood Trauma Changes The Shape Of Yo]] `1:05:06`
+- Schaamte, woede, angst en liefde zijn oerreacties met een overlevingsfunctie. Schaamte wordt in ons opgewekt en wij bouwen daarna een verhaal eromheen; omdat het gevoel eerst komt, kun je een ander verhaal kiezen waarin schaamte op de juiste plek terechtkomt. — [[0335 - The Childhood Trauma Doctor Your Childhood Trauma Changes The Shape Of Yo]] `1:10:49`
+- De reflex op trauma is schaamte en de reflex op schaamte is verbergen, waardoor we ons afsnijden van het menselijk contact dat we nodig hebben om te verwerken. Wie het voor het eerst uitspreekt is vaak verbaasd dat de ander niet terugdeinst. — [[0335 - The Childhood Trauma Doctor Your Childhood Trauma Changes The Shape Of Yo]] `1:18:05`
 - Schaamte moet je ontvangen om hem te voelen; je mag besluiten hem niet te accepteren en zeggen 'dit is niet voor jou'. Neem het serieus, niet persoonlijk. — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]] `32:11`
 
 ## Protocollen
 - **Trauma-erkenning in vijf minuten (Kaiser-experiment)**: Neem de patiënt of persoon die een traumageschiedenis heeft tijdens een normaal consult apart. → Zeg dat je hebt gezien wat er is gebeurd (bijvoorbeeld misbruik) en dat het je spijt. → Zeg dat het nooit had mogen gebeuren en dat de persoon beschermd had moeten worden. → Vraag of de persoon erover wil praten; ongeveer 60 procent wil, gemiddeld vijf minuten. → Bied doorverwijzing naar een therapeut aan; die groep verbeterde nog meer. — [[0082 - Johann Hari - Everything You Think You Know About Meaning & Happiness Is]] `57:03`
 - **Schaamte laten uitbranden (Osmans therapeut Bruce)**: Merk dat je je schaamt, paniekerig of angstig voelt → Laat het zijn wat het is en oordeel niet; het heeft je jaren beschermd → Voer een gesprek met jezelf: herken de schadelijke stem en de stem die je wil redden → Geef de beschermende stem iedere keer wat meer zendtijd en argumenten → Praat met mensen die je vertrouwt en schijn het licht erop — [[0188 - Richard Osman The Untold Story Of A TV Legend's Addiction]] `45:59`
+- **Een verborgen trauma openleggen en verwerken**: Herken dat er symptomen zijn (stemming, slaap, gedrag, verslaving) en vraag waarom. → Bouw het levensnarratief op: vorige generaties, ouders, broers en zussen, vroege ervaringen. → Spreek het trauma uit tegenover een veilig persoon of therapeut en voel schaamte en schuld zonder ze als waarheid te nemen. → Geef de gebeurtenis een nieuwe betekenis zodat schaamte naar de juiste plek gaat. → Herzie oude lessen en spreek negatieve zelfpraat tegen; herhaal tot de gedachte afneemt. → Verwacht triggers en reageer met nieuwsgierigheid, niet met zelfverwijt. — [[0335 - The Childhood Trauma Doctor Your Childhood Trauma Changes The Shape Of Yo]] `1:22:11`
 
 ## Verwant
-[[Trauma]], [[Addiction]], [[Therapy]], [[Anxiety]], [[Authenticity]], [[Resilience]], [[Boundaries]], [[Relationships]], [[Communication]], [[Purpose]], [[Happiness]], [[Social media]], [[Mental health]], [[Self-awareness]], [[Grief]]
+[[Trauma]], [[Addiction]], [[Therapy]], [[Authenticity]], [[Anxiety]], [[Boundaries]], [[Resilience]], [[Social media]], [[Relationships]], [[Mental health]], [[Communication]], [[Self-awareness]], [[Purpose]], [[Grief]], [[Happiness]]

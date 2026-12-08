@@ -22,4 +22,4 @@ afleveringen: 2
 - Priestley: optionality is het belangrijkste voor kwaliteit van leven. Met 10 werkgevers moeten bedrijven bieden op medewerkers; in een stad met één werkgever accepteer je wat je krijgt. Daarom wil hij dat ondernemerschap op school wordt onderwezen. — [[0587 - Death of the Middle Class Billionaire vs Entrepreneur DEBATE - Daniel Pri]] `15:04`
 
 ## Verwant
-[[Compound interest]], [[Home ownership]], [[Complacency]], [[Autonomy]], [[Cash buffer]], [[Long tail]], [[Risk]], [[Savings rate]], [[Forecasting]], [[Hedonic adaptation]], [[Wealth]], [[Humility]], [[Social comparison]], [[Financial independence retire early]], [[Dollar cost averaging]]
+[[Compound interest]], [[Dollar cost averaging]], [[Home ownership]], [[Overconfidence]], [[Risk]], [[Social comparison]], [[Time horizon]], [[Hedonic adaptation]], [[Storytelling]], [[Index fund]], [[Independence]], [[Cash buffer]], [[Humility]], [[Expectations]], [[Resilience]]

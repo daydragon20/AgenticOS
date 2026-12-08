@@ -26,4 +26,4 @@ afleveringen: 4
 - **Creatief denken met loslaten**: Neem inspiratie en prikkels op aan je bureau → Laat het onderwerp los en ga een wandeling maken, fietsen, sporten of douchen → Laat de hersenen in dagdroommodus komen → Noteer de ideeën die opkomen → Herhaal dagelijks, bijvoorbeeld een lunchwandeling — [[0067 - The Secret To Loving Your Work with Bruce Daisley]] `33:08`
 
 ## Verwant
-[[Gratitude]], [[Anxiety]], [[Happiness]], [[Sleep]], [[Psychedelics]], [[Burnout]], [[Relationships]], [[Depression]], [[Resilience]], [[Loneliness]], [[Spirituality]], [[Addiction]], [[Habit]], [[Personal branding]], [[Insomnia]]
+[[Anxiety]], [[Happiness]], [[Gratitude]], [[Psychedelics]], [[Relationships]], [[Sleep]], [[Depression]], [[Burnout]], [[Loneliness]], [[Resilience]], [[Habit]], [[Addiction]], [[Spirituality]], [[Intrinsic motivation]], [[Ikigai]]

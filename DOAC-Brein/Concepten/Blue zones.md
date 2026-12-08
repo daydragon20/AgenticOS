@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 1
+afleveringen: 2
 ---
 # Blue zones
 
-*Komt voor in 1 aflevering(en).*
+*Komt voor in 2 aflevering(en).*
 
 ## Hoe gasten het zien
 
@@ -12,7 +12,8 @@ afleveringen: 1
 - **Focus op goed leven in plaats van op levensverlenging op zich.** — Bewijs voor veel longevity-interventies ontbreekt en genetica bepaalt deels; stervenden willen healthspan. — [[0625 - What Do 1,500 Dying Patients Reveal About Love, Regret & The Afterlife]] `42:54`
 
 ## Inzichten
+- Sterfte versnelt volgens hem na pensioen; blue zones hebben verschillende diëten (Singapore veel vlees, Sardinië brood en pasta, Mediterraan olie en vis) maar delen mobiliteit op hoge leeftijd en doel. ⚠️ — [[0344 - World No. 1 Biohacking Expert I Tested 100,000 People's DNA. This Diet Wi]] `1:27:15`
 - Kerr is sceptisch over de longevity-beweging: 55% van de levensduur is volgens een artikel in Science genetisch bepaald, er is weinig bewijs voor veel interventies. In de blauwe zones leven mensen gewoon goed: bewegen, plantaardig eten, sociaal zijn en tot rust komen via gebed of muziek. ⚠️ — [[0625 - What Do 1,500 Dying Patients Reveal About Love, Regret & The Afterlife]] `42:54`
 
 ## Verwant
-[[Hospice care]], [[Mindfulness]], [[Grief]], [[Longevity]], [[Sleep]], [[Gratitude]], [[Delirium]], [[Forgiveness]], [[Spirituality]], [[Psychedelics]], [[Healthspan]], [[Consciousness]], [[Trauma]], [[Death]], [[Post-traumatic growth]]
+[[Loneliness]], [[Sleep]], [[Longevity]], [[Cortisol]], [[Glycemic profile]], [[Mineral deficiency]], [[Circadian rhythm]], [[Mental health]], [[Hypertension]], [[Water filtration]], [[Vitamin D3]], [[Homocysteine]], [[Purpose]], [[Obesity]], [[Insurance]]

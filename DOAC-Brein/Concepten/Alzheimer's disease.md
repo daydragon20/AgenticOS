@@ -1,16 +1,20 @@
 ---
 type: concept
-afleveringen: 10
+afleveringen: 14
 ---
 # Alzheimer's disease
 
-*Komt voor in 10 aflevering(en).*
+*Komt voor in 14 aflevering(en).*
 
 ## Hoe gasten het zien
 - Ziekte zonder behandeling of genezing, veel ingrijpender dan vergeetachtigheid; hij beschrijft het verloop bij zijn schoonmoeder. — [[0227 - Seth Rogen Opens Up About His Self-Doubt & Struggles That Nobody Sees!]]
 - Slaapgebrek verhoogt amyloïd en tau; een belangrijke beïnvloedbare leefstijlfactor. — [[0228 - Matthew Walker The World’s No.1 Sleep Expert (The 6 Sleep Hacks You NEED!]]
 - Sterk gelinkt aan glucose; sommigen noemen het diabetes type 3. — [[0243 - The Scary New Research On Sugar & How They Made You Addicted To It! Jessi]]
 - Tot ongeveer drie kopjes per dag is gelinkt aan minder alzheimer, als associatie en niet als bewezen oorzaak. — [[0300 - The Coffee Expert The Surprising Link Between Coffee, Mental Health, Depr]]
+- De meest voorkomende vorm van dementie, progressief en voorlopig niet te stoppen; preventie is volgens de gast het belangrijkste wapen. — [[0323 - The Brain Professor Popular Treat Now Considered Deadlier Than Smoking!,]]
+- Vorm van dementie waar Suzuki's vader aan leed; geen goede medicijnen, dus preventie via leefstijl telt. — [[0353 - The Exercise Neuroscientist The Shocking Link Between Exercise And Dement]]
+- Begint volgens de gast al in de middelbare leeftijd; bijna tweederde van de patiënten is vrouw, vooral na de menopauze. — [[0359 - The Menopause Doctor This Diet Delays Menopause! They're Lying To You Abo]]
+- Slaapveranderingen kunnen jaren voor de ziekte beginnen; onduidelijk of slaapproblemen oorzaak of vroeg symptoom zijn. — [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]]
 - Neurodegeneratieve ziekte waarbij hersencreatine verlaagd is; kleine studies zonder placebo zagen met 20 g/dag meer hersencreatine en betere cognitie. — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]]
 - Beschouwd als energiestoornis: eerst hypermetabool, later hypometabool, met moeite om glucose te benutten. — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]]
 - Volgens Perlmutter primair een metabole aandoening van het brein waarbij synapsen worden afgebroken door overactieve microglia; grotendeels voorkombaar. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]]
@@ -33,6 +37,22 @@ afleveringen: 10
 - Slaap consolideert korte- naar langetermijngeheugen en ruimt afval en beta-amyloïd plaque op. Niet de duur maar de kwaliteit van diepe slaap en REM-slaap telt: diepe slaap herstelt het lichaam, REM-slaap de geest. — [[0259 - The Brain Coach To The World's Top Leaders & Billionaires! 10 Steps To Ne]] `1:00:07`
 - De belangrijkste mythe: dat het normaal is minder actief te worden met de leeftijd. Mensen evolueerden als grootouders die tot hun dood werkten (voedsel verzamelen, kinderopvang) en die fysieke inspanning zet reparatie- en onderhoudsprocessen aan voor spieren, DNA, mitochondria en hersencellen (Alzheimer). — [[0262 - Harvard Professor 10,000 Steps A Day Is A LIE! Revealing The 7 BIG LIES A]] `14:37`
 - Tot ongeveer drie kopjes per dag zien studies minder cognitieve achteruitgang en minder alzheimer bij koffiedrinkers, maar dat is een associatie en geen bewezen oorzaak. — [[0300 - The Coffee Expert The Surprising Link Between Coffee, Mental Health, Depr]] `20:55`
+- Ongeveer 6 miljoen mensen in de VS hebben Alzheimer of een verwante dementie; dat groeit naar circa 13 miljoen in de komende 25 jaar. Wereldwijd wordt 150 miljoen diagnoses in 30 jaar verwacht. — [[0323 - The Brain Professor Popular Treat Now Considered Deadlier Than Smoking!,]] `02:31`
+- Normale veroudering geeft wat geheugen- en planningsverlies zonder dat het dagelijks leven vastloopt. Dementie is achteruitgang die dat wel doet. Alzheimer is progressief en niet te stoppen met wat we nu weten, dus preventie is de focus. — [[0323 - The Brain Professor Popular Treat Now Considered Deadlier Than Smoking!,]] `01:09:12`
+- De VS geeft mogelijk een biljoen dollar per jaar uit aan Alzheimer in 2050; preventie door meer bewegen en minder zitten heeft dus ook maatschappelijk effect. Er zijn geen medicijnen met groot effect; nieuwe zijn hooguit veelbelovend. — [[0323 - The Brain Professor Popular Treat Now Considered Deadlier Than Smoking!,]] `01:12:47`
+- Suzuki merkte dat haar schrijven beter werd nadat ze regelmatig ging sporten; de enige verandering was beweging. Dat leidde tot haar omschakeling naar onderzoek over beweging en brein, versterkt doordat haar vader Alzheimer kreeg. — [[0353 - The Exercise Neuroscientist The Shocking Link Between Exercise And Dement]] `09:19`
+- Beweging voorkomt Alzheimer niet, maar een grotere hippocampus vertraagt het moment waarop genoeg schade is om geheugenverlies te merken, omdat Alzheimer de hippocampus als eerste aantast. — [[0353 - The Exercise Neuroscientist The Shocking Link Between Exercise And Dement]] `21:46`
+- De oorzaak van dementie en Alzheimer is nog onbekend, er zijn geen goede medicijnen, maar er zijn duidelijke verbanden met leefstijl. — [[0353 - The Exercise Neuroscientist The Shocking Link Between Exercise And Dement]] `22:18`
+- Alzheimer begint in de middelbare leeftijd, niet pas op hoge leeftijd; vrouwen tonen al in de perimenopauze meer Alzheimer-plaques dan mannen van dezelfde leeftijd, terwijl premenopauzale vrouwen dat niet doen. — [[0359 - The Menopause Doctor This Diet Delays Menopause! They're Lying To You Abo]] `13:33`
+- De klassieke verklaring dat meer vrouwen dementie krijgen omdat ze langer leven klopt volgens Mosconi niet; diabetes, cholesterol, insulineresistentie en leefstijl verklaren het verschil niet. ⚠️ — [[0359 - The Menopause Doctor This Diet Delays Menopause! They're Lying To You Abo]] `09:26`
+- Bijna tweederde van alle Alzheimer-patiënten is vrouw, vooral postmenopauzaal. — [[0359 - The Menopause Doctor This Diet Delays Menopause! They're Lying To You Abo]] `08:56`
+- Na de overgang herstelt de hersenmist bij veel vrouwen in een U-vorm: cognitie daalt tijdens de transitie, komt daarna meestal terug (vaak iets lager dan eerder), maar bij sommige vrouwen blijft ze dalen. — [[0359 - The Menopause Doctor This Diet Delays Menopause! They're Lying To You Abo]] `1:05:38`
+- Vrouwen die in de middelbare leeftijd fit zijn hebben 30 procent minder kans op dementie op oudere leeftijd dan sedentaire vrouwen. — [[0359 - The Menopause Doctor This Diet Delays Menopause! They're Lying To You Abo]] `1:13:26`
+- Het brein ruimt zichzelf alleen op in diepe (slow-wave) slaap via het glymphatische systeem, een soort afwasmachine die afvalstoffen en Alzheimer-fragmenten verwijdert; wie rond 2-3 uur wakker wordt, mist die cyclus. — [[0359 - The Menopause Doctor This Diet Delays Menopause! They're Lying To You Abo]] `1:16:36`
+- Op populatieniveau gaat minder dan 7 uur of meer dan 8,5 uur slaap samen met meer sterfte en hart- en vaatziekten. Het verband bij lange slaap is onduidelijk: door geneesmiddelen, slaapstoornissen of omdat een ziekte (zoals Parkinson of Alzheimer) jaren eerder de slaap verandert. — [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]] `22:28`
+- Parkinson kan decennia vooraf beginnen met dromen uitspelen; slaappatroon, diepte, duur en dutten kunnen een voorbode van Alzheimer zijn. — [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]] `24:05`
+- Het glymfatische systeem verwijdert afvalstoffen zoals amyloide uit de hersenen en zou in diepe slaap ongeveer 60% meer open staan; een recent onderzoek betwist dat, maar de rol van slaap als hersenonderhoud blijft waarschijnlijk. ⚠️ — [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]] `58:21`
+- Chronisch slaaptekort en insomnia zijn gekoppeld aan cognitieve achteruitgang en dementie, maar het kan ook dat slaappillen of de beginnende ziekte zelf de slaap veranderen; de causaliteit is niet vastgesteld. — [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]] `1:02:03`
 - Bij Alzheimer, depressie en hersenschudding is hersencreatine verlaagd; supplementatie kan helpen als veiligheidsnet, maar creatine is geen wondermiddel voor het brein en wordt volgens hem overhyped. — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `37:02`
 - Twee kleine Alzheimer-studies zonder placebo (Matt Taylor, Aaron Smith): 20 g/dag gedurende 8 weken verhoogde hersencreatine en leek geheugen en cognitie te verbeteren; de host noemde 11 procent hogere hersencreatine en 1,9 kg meer handknijpkracht. ⚠️ — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `41:15`
 - De amyloïde-plaquehypothese van Alzheimer klopt niet: mensen kunnen vol plaques zitten met normale cognitie, en mensen zonder plaques kunnen vol Alzheimer hebben. Alzheimer is een energiestoornis: eerst hypermetabool (meer werk), dan hypometabool. ⚠️ — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]] `1:01:30`
@@ -47,4 +67,4 @@ afleveringen: 10
 - Zijn vader doorliep ±5 jaar van gedragsverandering tot overlijden; bewustzijn van het verlies is in het begin heel pijnlijk en verdwijnt later. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `1:41:58`
 
 ## Verwant
-[[Sleep]], [[Insulin resistance]], [[Inflammation]], [[Depression]], [[Exercise]], [[Creativity]], [[Anxiety]], [[Parenting]], [[Alcohol]], [[Circadian rhythm]], [[Nutrition]], [[Mitochondria]], [[Blood sugar]], [[Social media]], [[Communication]]
+[[Sleep]], [[Depression]], [[Alcohol]], [[Insulin resistance]], [[Exercise]], [[Inflammation]], [[Creativity]], [[Anxiety]], [[Circadian rhythm]], [[Glymphatic system]], [[Mitochondria]], [[Parenting]], [[Social media]], [[Sleep deprivation]], [[Caffeine]]

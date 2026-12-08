@@ -25,4 +25,4 @@ afleveringen: 1
 - **Dharma-Artha-Kama voor singles**: Bepaal wat je zelf leuk en niet leuk vindt → Bepaal je waarden → Bepaal je doelen → Werk aan stabiliteit in geld, gezondheid en groei → Ga pas daarna op zoek naar verbinding — [[0217 - Jay Shetty 8 Rules For Perfect Love & Amazing Sex!]] `1:35:05`
 
 ## Verwant
-[[Ego]], [[Vulnerability]], [[Relaties]], [[Boundaries]], [[Pornography]], [[Role model]], [[Empathy]], [[Intimacy]], [[Fixer and project roles]], [[Long-distance relationship]], [[Spiritualiteit]], [[Pyramid of intimacy]], [[Delayed gratification]], [[Paradox of choice]], [[Monk mindset]]
+[[Fixer and project roles]], [[Paradox of choice]], [[Coaching]], [[Long-distance relationship]], [[Ego]], [[Four pursuits of life]], [[Boundaries]], [[Pornography]], [[Quality time]], [[Self-sacrifice]], [[Delayed gratification]], [[Spiritualiteit]], [[Relaties]], [[Self-reflection]], [[Intimacy]]

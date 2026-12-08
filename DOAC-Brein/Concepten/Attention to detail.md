@@ -39,4 +39,4 @@ afleveringen: 6
 - **Detail-feedback geven**: Vraag beleefd naar stoffer en blik. → Veeg het detail zelf op. → Leg uit dat dat het enige was wat je opviel. → Bespreek daarna alles wat goed gaat. — [[0151 - Dermalogica Founder Building A Billion Dollar Business While Looking Afte]] `34:53`
 
 ## Verwant
-[[Leadership]], [[Resilience]], [[Trauma]], [[Parenting]], [[Work-life balance]], [[Empathy]], [[Anxiety]], [[Happiness]], [[Accountability]], [[Therapy]], [[Boundaries]], [[Friendship]], [[Purpose]], [[Relationship patterns]], [[Reframing]]
+[[Leadership]], [[Parenting]], [[Trauma]], [[Resilience]], [[Work-life balance]], [[Friendship]], [[Accountability]], [[Happiness]], [[Boundaries]], [[Anxiety]], [[Therapy]], [[Empathy]], [[Purpose]], [[Feedback]], [[Communication]]

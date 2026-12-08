@@ -22,4 +22,4 @@ afleveringen: 3
 - Zijn schuld nu: zijn zus, die alles goed deed, heeft het financieel zwaar als alleenstaande moeder terwijl het hem, die alles fout deed, voor de wind gaat. — [[0261 - JACKASS Star Steve-O A SHOCKING Story Of Unaddressed Childhood Trauma, 3-]] `40:58`
 
 ## Verwant
-[[Therapy]], [[Anxiety]], [[Self-worth]], [[Mortality]], [[Mindfulness]], [[Identity]], [[Meditation]], [[Alcohol]], [[People pleasing]], [[Gratitude]], [[Creativity]], [[Time management]], [[Impostor syndrome]], [[Self-sabotage]], [[Trauma]]
+[[Anxiety]], [[Therapy]], [[Self-worth]], [[Mindfulness]], [[Mortality]], [[People pleasing]], [[Alcohol]], [[Trigger]], [[Self-awareness]], [[Creativity]], [[Cult]], [[Trauma]], [[Attachment style]], [[Escapism]], [[ADHD]]

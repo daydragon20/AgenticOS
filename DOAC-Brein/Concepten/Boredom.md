@@ -26,4 +26,4 @@ afleveringen: 3
 - Ons brein is gebouwd om opwinding te zoeken in een wereld waarin die afwisselend aan en uit stond; nu zorgen apparaten voor constante prikkels en verleren we te vervelen. Zonder verveling te kunnen verdragen bereik je nooit innerlijke rust, en zonder innerlijke rust bij mensen is er geen vrede in de wereld. — [[0315 - Yuval Noah Harari The Urgent Warning They Hope You Ignore, “More War Is C]] `1:32:32`
 
 ## Verwant
-[[Comfort zone]], [[Infinite game]], [[Monogamy]], [[Dating]], [[Relationship]], [[Alcohol]], [[Hot-cold empathy gap]], [[Inaction]], [[Confidence]], [[Mental health]], [[Placebo effect]], [[Manifestation]], [[Availability bias]], [[Anxiety]], [[Procrastination]]
+[[Comfort zone]], [[Availability bias]], [[Alcohol]], [[Mental health]], [[Utility of deprivation]], [[Procrastination]], [[Pain point]], [[Social comparison]], [[Expectation effect]], [[Sunk cost fallacy]], [[Motivation]], [[Audacity]], [[Hot-cold empathy gap]], [[Growth mindset]], [[Habit]]

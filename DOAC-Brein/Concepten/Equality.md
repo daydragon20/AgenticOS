@@ -23,4 +23,4 @@ afleveringen: 1
 - Brady geeft weinig interviews omdat ze vindt dat het tijd is dat andere vrouwen het woord voeren; ze wil geen valuable posities bezet houden die anderen kunnen krijgen. — [[0133 - Karren Brady How To Win At Entrepreneurship & Love (at the same time)]] `1:15:51`
 
 ## Verwant
-[[Management]], [[Relationship]], [[Hiring]], [[Listening]], [[Leadership]], [[Sales]], [[Difficult decisions]], [[Kindness]], [[Entrepreneurship]], [[Gender pay gap]], [[Feminism]], [[Company culture]], [[Independence]], [[Work-life balance]], [[Resilience]]
+[[Candor]], [[Kindness]], [[Sales]], [[Love language]], [[Intuition]], [[Communication]], [[Leadership]], [[Independence]], [[Resilience]], [[Management]], [[Work-life balance]], [[Core values]], [[Company culture]], [[Rejection]], [[Entrepreneurship]]

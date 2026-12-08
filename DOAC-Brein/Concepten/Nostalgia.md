@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 1
+afleveringen: 2
 ---
 # Nostalgia
 
-*Komt voor in 1 aflevering(en).*
+*Komt voor in 2 aflevering(en).*
 
 ## Hoe gasten het zien
 - Het sterkste achterwaartse gevoel; het gaat vaak over gewone routines, niet over grote gebeurtenissen. — [[0260 - The Psychology Master The Colour That Makes You Attractive, How Your Name]]
@@ -14,6 +14,7 @@ afleveringen: 1
 
 ## Inzichten
 - Nostalgie gaat over gewone dagelijkse routines (zoals een wandeling naar kantoor), niet over mijlpalen als diploma-uitreikingen. Daarom bouwt Alter bewust kleine dagelijkse routines. — [[0260 - The Psychology Master The Colour That Makes You Attractive, How Your Name]] `1:28:54`
+- Na een leven met gevechtsintensiteit blijft niets dat evenaren, maar Jocko wil niet als Uncle Rico (Napoleon Dynamite) in het verleden leven: onthouden, niet blijven hangen. Hij wil de herinnering niet bezoedelen door terug te gaan. — [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]] `1:08:44`
 
 ## Verwant
-[[Weather]], [[Exploration and exploitation]], [[Mindset]], [[Meaning]], [[Attraction]], [[Social facilitation]], [[Brainstorming]], [[Well-being]], [[Recombination]], [[Friction audit]], [[Pivot]], [[Stuckness]], [[Gratitude]], [[Maximizing and satisficing]], [[Creativity]]
+[[Action]], [[Career]], [[Leadership]], [[Habit]], [[Decision making]], [[Gratitude]], [[Grit]], [[Anticipation]], [[Weather]], [[Relationships]], [[Well-being]], [[Artificial intelligence]], [[Loneliness]], [[Symbols]], [[Acceptance]]

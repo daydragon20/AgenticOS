@@ -20,4 +20,4 @@ afleveringen: 2
 - De VS hebben volgens Jiang belang bij oorlog tussen Europa en Rusland, omdat Rusland dan geen energie kan verkopen en Europa afhankelijk wordt van Amerikaanse energie. ⚠️ — [[0615 - Professor Jiang Three Predictions On the Collapse of the World Order]] `1:25:12`
 
 ## Verwant
-[[Customer service]], [[Personal branding]], [[Customer need]], [[Ikea effect]], [[Price elasticity]], [[Data]], [[Brand building]], [[Counter-signaling]], [[Placebo effect]], [[Career]], [[Scarcity]], [[Innovation]], [[Psychological moonshot]], [[Reciprocity]], [[Communication skills]]
+[[Adoption curve]], [[Customer service]], [[Innovation]], [[Perceived value]], [[Brand building]], [[Counter-signaling]], [[Friction]], [[Uncertainty]], [[Communication skills]], [[Serendipity]], [[Self-awareness]], [[Storytelling]], [[Scarcity]], [[Personal branding]], [[Novelty]]

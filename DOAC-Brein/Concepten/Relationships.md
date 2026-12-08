@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 62
+afleveringen: 69
 ---
 # Relationships
 
-*Komt voor in 62 aflevering(en).*
+*Komt voor in 69 aflevering(en).*
 
 ## Hoe gasten het zien
 - Wie alleen gelukkig kan zijn, zoekt geen ander om zich gelukkig te maken en is stabieler in een relatie. — [[0002 - E2 Happiness, Meditation & Weird Wins]]
@@ -108,6 +108,13 @@ afleveringen: 62
 - **Vertel iemand dat je van hem of haar houdt.** — Het verandert op dat moment hoe je je voelt (antwoord op de slotvraag). — [[0299 - No.1 Neuroscientist NEW Research Explains Why Life, Work & Your Sex Life]] `1:29:29`
 - **Zoek een partner die jou aanvult, niet een kloon.** — Verschil is aantrekkelijk en maakt relaties gelukkiger; een partner meer als jezelf willen is egoïsme. — [[0317 - No. 1 Happiness Expert If Your Friends Get Divorced So Will You! Single F]] `1:05:20`
 - **Verbreek het contact met familie niet over politieke meningsverschillen.** — Brooks noemt het gebrekkig dat een op de zes Amerikanen een familielid niet spreekt om politiek. — [[0317 - No. 1 Happiness Expert If Your Friends Get Divorced So Will You! Single F]] `1:17:42`
+- **Kies je partner zorgvuldig.** — Het bepaalt of je kunt slagen; een toxische partner verhindert dat. — [[0338 - The Better-Sex Doctor The Link Between Masturbating & Prostate Cancer! Th]] `01:52:45`
+- **Kijk eerlijk naar de rol van je carrière in je relaties en maak er tijd voor.** — Je kunt 'het werk' als excuus gebruiken; na succes wil je de verwaarloosde delen van je leven vergroten. — [[0339 - Tim Dillon (Comedian) The Boomers Are A Selfish Generation!. Gen Z Has Ex]] `1:03:47`
+- **Kies partners en omgeving die je in je moeilijkste periodes bijstaan.** — Moeilijke tijden laten zien wie echt telt en brachten haar en haar man dichter bij elkaar. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]] `1:03:37`
+- **Werk eerst aan jezelf voordat je een partner zoekt, en begin pas een relatie als je redelijk zeker bent.** — Dating is een intern karwei; werk aan jezelf en de passende persoon verschijnt. — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `2:24:37`
+- **Wees dankbaar voor ex-partners en houd contact over wat blijft.** — Ego en boosheid sloopt waardevolle relaties; je bent mede gevormd door je ex. — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `2:48:05`
+- **Bel dagelijks en praat diep als je een langeafstandsrelatie hebt.** — Zo werkte hun relatie tijdens 14 maanden afstand. — [[0347 - Russ Cook (Hardest Geezer) I Haven't Told The Whole Truth About Africa!,]] `51:17`
+- **Voer grotere gesprekken in plaats van kleine praatjes.** — Maakt relaties en gesprekken vervullender. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `1:30:22`
 - **Zoek en toon waardering voor de mensen om je heen, en vind je mensen, zeker in negatieve of zware tijden.** — Gemeenschap en liefde hielden hem overeind; sociaal contact herinnert je eraan dat je mens bent. — [[0610 - The Man Who Calls BS On AI AI Is The World’s Greatest SCAM, And They All]] `02:25:15`
 - **Bouw relaties en wees dezelfde persoon buiten de camera.** — Merken beslissen op wie je als persoon bent. — [[0618 - Druski They're Lying To You About Overnight Success!]] `1:11:39`
 - **Laat een stervende naaste weten dat ze geen last zijn.** — Niet tot last zijn is hun grootste zorg; zij willen tijd met familie zonder dat hun ziekte jouw leven schaadt. — [[0625 - What Do 1,500 Dying Patients Reveal About Love, Regret & The Afterlife]] `20:29`
@@ -271,6 +278,22 @@ afleveringen: 62
 - Weduwen zijn gemiddeld gelukkiger dan weduwnaars. Brooks schetst als reden asymmetrie: ongeveer 60% van de 60-jarige mannen noemt zijn vrouw zijn beste vriend, tegen 30% van de vrouwen die hun man zo noemen; vrouwen hebben bredere relaties met kinderen en familie. Hij zegt zelf dat de data betwist zijn maar directioneel kloppen. ⚠️ — [[0317 - No. 1 Happiness Expert If Your Friends Get Divorced So Will You! Single F]] `07:46`
 - Zoek in een partner een aanvulling, geen kloon. Gelukkige huwelijken zijn vaak tussen een introvert en een extravert die elkaar waarderen. Dating-apps slagen slecht omdat ze mensen aan elkaar koppelen op gelijkheid: je krijgt je broer of zus, en verschil is aantrekkelijk. — [[0317 - No. 1 Happiness Expert If Your Friends Get Divorced So Will You! Single F]] `1:05:20`
 - Wensen dat je partner meer op jou lijkt is een vorm van egoïsme en een relatiedoder; vrouwen denken dat ze hun man kunnen veranderen en mannen dat hun vrouw nooit verandert. — [[0317 - No. 1 Happiness Expert If Your Friends Get Divorced So Will You! Single F]] `1:06:54`
+- Een seksloze relatie ontstaat geleidelijk (kikker in de pan); terugkomen kost werk en inzet van beide kanten, en vraagt een open vraag aan de partner om oorzaken (pijn, hormonen, schaamte) te achterhalen. — [[0338 - The Better-Sex Doctor The Link Between Masturbating & Prostate Cancer! Th]] `24:23`
+- De belangrijkste beslissing voor een succesvolle vrouw is de partner die je kiest; een toxische partner maakt succes onmogelijk. — [[0338 - The Better-Sex Doctor The Link Between Masturbating & Prostate Cancer! Th]] `01:52:45`
+- Dat hij zijn liefdesleven en carrière in conflict zag was deels een excuus: hij was egoïstisch om zijn doel te halen en had meer tijd kunnen maken. Het eerste model van liefde leer je van je ouders en dat blijft hangen. — [[0339 - Tim Dillon (Comedian) The Boomers Are A Selfish Generation!. Gen Z Has Ex]] `1:00:41`
+- Haar man trok haar uit haar hol, bleef geduldig, hield haar vast en hielp ook zonder de reden te begrijpen; moeilijke periodes laten zien hoeveel een partner betekent. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]] `1:03:37`
+- Haar vader liet zien hoe een liefhebbende echtgenoot en vader is en geloofde dat ze later exceptioneel zou worden, waardoor ze haar zelfbeeld en partnerkeuze kon vormen. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]] `1:31:43`
+- Het Westerse relatiemodel gaat ervan uit dat langer wachten betere informatie geeft, maar dat maakt de ander verantwoordelijk voor je geluk. Mo verschuift de mindset van 'ik kijk of het werkt' naar 'ik begin alleen als ik met redelijke overtuiging weet dat het waarschijnlijk gaat werken' (voor mannen en vrouwen). ⚠️ — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `2:17:18`
+- Je date je potentieel: je denkt dat de ander je beter kan maken, maar dat kan alleen jijzelf; als je klaar bent is liefde makkelijk. Als je weet wat je wilt en je hebt aan jezelf gewerkt, is liefde vinden veel makkelijker dan met een machinegeweer schieten. — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `2:19:24`
+- Relaties kunnen 'junkfood' zijn: ze lijken intimiteit te bieden maar kosten meer dan ze voeden. Dat de kosten van wisselen laag lijken (je hebt snel een ander) is een gevaarlijke mindset, en je gebruikt iemand voor je eigen verwarring. — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `2:21:30`
+- Mo berekende dat de vrouw die hij zocht, bij zijn criteria, 1 op 8.737.000 was en hij trouwde Hannah na 48 dagen (hij vroeg haar op dag 3 ten huwelijk). Hij stelt dat dit geen aanbeveling voor anderen is. ⚠️ — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `2:23:04`
+- Als je steeds hetzelfde gedrag in verschillende relaties ziet, is de enige constante jijzelf. We draaien op scripts uit onze jeugd (bijv. hechtingsvermijding, 'liefde is voorwaardelijk') die we volledig geloven tot iemand ons uitdaagt; veranderen kan alleen van binnenuit. — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `2:27:13`
+- Een romantische relatie bestaat uit meer dan liefde: Mo's lijstje 'PP rfcs': partnership, passion, romance, friendship, companionship, tenderness, support. Als het romantische deel niet werkt hoeven de andere delen niet te eindigen; hij is nog dagelijks dankbaar en in contact met zijn ex-vrouw na 27 jaar samen. — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `2:46:27`
+- Een langeafstandsrelatie van 14 maanden werkte doordat ze bijna dagelijks urenlang belden en zo diepgaande gesprekken voerden die in het dagelijkse leven weggeveegd worden. — [[0347 - Russ Cook (Hardest Geezer) I Haven't Told The Whole Truth About Africa!,]] `51:17`
+- De ontrouw van zijn vader maakte dat hij zich afvroeg of hij een player moest zijn; hij probeerde jarenlang zijn vader te imponeren, terwijl zijn vader later zei dat hij het juist goed had gedaan met een vrouw. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `09:56`
+- Hij had zijn vrouw bijna verloren door ontrouw en vindt dat geen enkel professioneel succes dat waard is. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `58:04`
+- Grote gesprekken in plaats van kleine praatjes en micro-onderwerpen van social media verdiepen relaties; Steven zegt dat zijn relatie zonder dat niet bestaan zou. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `1:30:22`
+- Mannen die onzeker zijn kunnen moeite hebben met sterke vrouwen; een stabiele man steunt je. ⚠️ — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]] `59:53`
 - Het keerpunt was Drake die hem in de video Laugh Now Cry Later zette: daarna namen merken hem serieus en werden deals transactioneel in plaats van gratis kleding. — [[0618 - Druski They're Lying To You About Overnight Success!]] `1:08:31`
 - In de industrie draait het om relaties: merken willen weten hoe je bent als persoon buiten je celebrity-persona voordat ze je hun merk toevertrouwen. — [[0618 - Druski They're Lying To You About Overnight Success!]] `1:11:08`
 - Aan het einde, ook bij neurologisch verval, blijft het kernbesef van verbonden en geliefd zijn over, net als een baby dat al kent voordat taal er is. Begin en einde van het leven vertonen symmetrie. — [[0625 - What Do 1,500 Dying Patients Reveal About Love, Regret & The Afterlife]] `08:24`
@@ -291,4 +314,4 @@ afleveringen: 62
 - **Check-in over sociale behoefte**: Vraag jezelf wat je meer, genoeg of minder van nodig hebt → Bepaal waar je op het introvert-extravert spectrum zit → Pas aan: neem contact op of juist rust — [[0246 - 7 Life-changing Lessons From The Longest Ever Study On Health & Happiness]] `1:21:09`
 
 ## Verwant
-[[Resilience]], [[Leadership]], [[Parenting]], [[Gratitude]], [[Happiness]], [[Social media]], [[Purpose]], [[Authenticity]], [[Entrepreneurship]], [[Grief]], [[Communication]], [[Mental health]], [[Loneliness]], [[Work-life balance]], [[Mindfulness]]
+[[Resilience]], [[Leadership]], [[Parenting]], [[Gratitude]], [[Happiness]], [[Social media]], [[Purpose]], [[Grief]], [[Authenticity]], [[Entrepreneurship]], [[Mental health]], [[Communication]], [[Creativity]], [[Loneliness]], [[Anxiety]]

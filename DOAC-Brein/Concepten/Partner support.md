@@ -17,4 +17,4 @@ afleveringen: 1
 - Een partner die zich niet laat imponeren door je prestaties maar je naar familie en menselijkheid trekt, werkt stabiliserend; ook Fiona is van paniekaanvallen naar rust gegroeid. — [[0127 - Jaackmaate The Untold Story Of My Battle With Health Anxiety & OCD]] `1:23:09`
 
 ## Verwant
-[[Overjustification effect]], [[OCD]], [[Purpose]], [[Therapy]], [[Alcohol]], [[Boundaries]], [[Sleep]], [[Career]], [[Fatherhood]], [[Social media]], [[Authenticity]], [[Arrival fallacy]], [[Comedy]], [[Self-deprecating humor]], [[Imposter syndrome]]
+[[Arrival fallacy]], [[Alcohol]], [[Purpose]], [[Comedy]], [[Parental relationship]], [[Anger]], [[Boundaries]], [[Sleep]], [[Podcasting]], [[Authenticity]], [[Fatherhood]], [[Career]], [[Imposter syndrome]], [[Self-deprecating humor]], [[OCD]]

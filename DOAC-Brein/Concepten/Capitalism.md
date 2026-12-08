@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 3
+afleveringen: 4
 ---
 # Capitalism
 
-*Komt voor in 3 aflevering(en).*
+*Komt voor in 4 aflevering(en).*
 
 ## Hoe gasten het zien
 - Uygur: we hebben cronykapitalisme; echte kapitalisme vraagt geld uit de politiek te halen. — [[0584 - EMERGENCY DEBATE The Economy Is About To Collapse! The 2026 AI Crisis Nob]]
@@ -15,6 +15,7 @@ afleveringen: 3
 - **Haal het geld uit de politiek.** — Uygur: dat is de voorwaarde voor echt kapitalisme en voor regulering die burgers dient. — [[0584 - EMERGENCY DEBATE The Economy Is About To Collapse! The 2026 AI Crisis Nob]] `1:36:40`
 
 ## Inzichten
+- Het economische systeem beloont uitkomst boven proces, waardoor narcistische mensen steeds winnen; narcisme en kapitalisme passen goed bij elkaar. — [[0329 - The Narcissism Doctor 1 In 6 People Are Narcissists!, Are Narcissists Bet]] `38:23`
 - O'Leary: mensen bij hun eerste salaris worden ineens kapitalist als ze belasting zien; hij ziet socialisme als terugkerende golf (elke 17-20 jaar) die uitdooft. — [[0584 - EMERGENCY DEBATE The Economy Is About To Collapse! The 2026 AI Crisis Nob]] `1:31:59`
 - Uygur: oliebedrijven krijgen 35 miljard aan subsidie en de VS kan geen geneesmiddelenprijzen onderhandelen door lobby's; dit noemt hij 'socialisme voor bedrijven' en 'cronykapitalisme'. ⚠️ — [[0584 - EMERGENCY DEBATE The Economy Is About To Collapse! The 2026 AI Crisis Nob]] `52:26`
 - Uygur: het Amerikaanse probleem is geen socialisme maar het ontbreken van vrije markten omdat elke industrie de overheid heeft gekocht. Echt kapitalisme vraagt geld uit de politiek te halen. ⚠️ — [[0584 - EMERGENCY DEBATE The Economy Is About To Collapse! The 2026 AI Crisis Nob]] `1:36:09`
@@ -27,4 +28,4 @@ afleveringen: 3
 - Het volgens hem 'vrijwillige netwerk' van keuzes dat zin en signalen geeft aan ons dagelijks leven is wat we verliezen als AI de markt breekt. — [[0623 - Are We Living In A Managed Reality The Truth About AI, Iran & Human Extin]] `28:31`
 
 ## Verwant
-[[Geopolitics]], [[Artificial intelligence]], [[Unemployment]], [[Strait of Hormuz]], [[Universal basic income]], [[Wealth tax]], [[Robotics]], [[Populism]], [[Socialism]], [[Hiring]], [[Lobbying]], [[Oil price]], [[Trickle-down economics]], [[Mixed economy]], [[Middle-out economics]]
+[[Geopolitics]], [[Artificial intelligence]], [[Parenting]], [[Leadership]], [[Career]], [[Universal basic income]], [[Unemployment]], [[Strait of Hormuz]], [[Wealth tax]], [[Radical acceptance]], [[Grandiose narcissism]], [[Euphoric recall]], [[Feedback]], [[Grief]], [[Workplace narcissism]]

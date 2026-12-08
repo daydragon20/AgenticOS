@@ -13,4 +13,4 @@ afleveringen: 2
 - Een goede relatie is de optelsom van een reeks beslissingen (klaar om te daten, wie, wie aanhouden, wie trouwen, kinderen) en mensen in goede relaties maakten daarin goede keuzes. Wie single is en dat niet wil, moet een stap terug doen en zijn patronen onderzoeken, te beginnen met zijn relatiegeschiedenis vanaf de middelbare school. — [[0293 - The Love Expert Why Women Are Addicted To Fk Boys & Why You Should Have A]] `33:11`
 
 ## Verwant
-[[Vulnerability]], [[Authenticity]], [[Gender equality]], [[Purpose]], [[Women's safety online]], [[Marketing]], [[Sleep]], [[Self-compassion]], [[Leadership]], [[Brand building]], [[Influencer marketing]], [[Guerrilla marketing]], [[First principles thinking]], [[Postpartum depression]], [[Trauma]]
+[[Authenticity]], [[Vulnerability]], [[Naivety]], [[Guerrilla marketing]], [[Purpose]], [[Network effect]], [[Brand building]], [[Loneliness]], [[Postpartum depression]], [[Sleep]], [[Perspective taking]], [[Self-compassion]], [[Cyberbullying]], [[Leadership]], [[Nature vs nurture]]

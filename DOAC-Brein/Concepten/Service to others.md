@@ -21,4 +21,4 @@ afleveringen: 1
 - Sinek laat zichzelf makkelijk teleurstellen maar niet een ander: hij komt wel naar de sportschool als hij met iemand afgesproken heeft. Doelen hoeven niet groots; een kleine, directe verplichting aan een ander werkt. — [[0145 - Simon Sinek The Number One Reason Why You’re Not Succeeding]] `24:10`
 
 ## Verwant
-[[Why]], [[Infinite game]], [[Psychological safety]], [[360 feedback]], [[Purpose]], [[Mindfulness]], [[Relationship]], [[Vulnerability]], [[Leadership]], [[Active listening]], [[Empathy]], [[Career]], [[Social media]], [[Generation Z]], [[Honesty]]
+[[Mindfulness]], [[Purpose]], [[360 feedback]], [[Ethical fading]], [[Feedback]], [[Loneliness]], [[Strengths and weaknesses]], [[Communication]], [[Just cause]], [[Self-awareness]], [[Parenting]], [[Leadership]], [[Psychological safety]], [[Career]], [[Trauma]]

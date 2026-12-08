@@ -1,15 +1,16 @@
 ---
 type: concept
-afleveringen: 3
+afleveringen: 4
 ---
 # Self-image
 
-*Komt voor in 3 aflevering(en).*
+*Komt voor in 4 aflevering(en).*
 
 ## Hoe gasten het zien
 - Twee beelden van jezelf: dat van je rationele 'mens' (wie je echt bent) en dat van de chimp (gevoel), die vaak vervormt. — [[0096 - How To Take Full Control Of Your Mind Prof. Steve Peters, The Chimp Parad]]
 - Elke keer dat je doorzet of opgeeft schrijf je een verhaal over wie je bent dat je blijft meedragen. — [[0159 - Chris Eubank Jr. Opens Up About His Grief, Living In His Father’s Shadow]]
 - Hoe je jezelf ziet (ik ben iemand die opruimt) programmeert de computer en stuurt gedrag. — [[0215 - The Mindset Doctor The Secret Man Behind The World's Top Performers Steve]]
+- Alles wat je doet schrijft je zelfverhaal; kleine beloften nakomen verandert hoe je jezelf ziet. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]]
 
 ## Advies
 - **Schrijf op een blanco blad de perfecte persoon die je wilt zijn.** — Het scheidt je echte zelf (mens) van chimp-interferentie en voorkomt schuld en zelfveroordeling. — [[0096 - How To Take Full Control Of Your Mind Prof. Steve Peters, The Chimp Parad]] `25:20`
@@ -29,6 +30,7 @@ afleveringen: 3
 - Peters werkt niet vanuit sport maar vanuit kennis van de menselijke geest; hij brengt mensen eerst naar zichzelf en pas daarna naar hun sport of leven (Pendleton en O'Sullivan zeiden dat hij hen naar zichzelf bracht). — [[0215 - The Mindset Doctor The Secret Man Behind The World's Top Performers Steve]] `09:26`
 - Veel slechte coping (te veel eten, zelfstraf) komt voort uit laag zelfbeeld; begin met definieren wie je wilt zijn, niet wat er mis is. — [[0215 - The Mindset Doctor The Secret Man Behind The World's Top Performers Steve]] `1:11:35`
 - Zelfbeeld stuurt gewoontes: wie zichzelf ziet als netjes en actief voelt wrijving bij rommel en ruimt op. Peters veranderde zijn uitstelgedrag door zichzelf te herdefinieren. — [[0215 - The Mindset Doctor The Secret Man Behind The World's Top Performers Steve]] `1:40:05`
+- Zorg ook voor wat niemand ziet (Steve Jobs en het circuitbord, de achterkant van het hek); je self-story schrijft zich door wat je doet, ook als niemand kijkt (Chris Eubank Jr. die de laatste 8 km kreupel rent). — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `01:40:15`
 
 ## Protocollen
 - **Perfecte-persoon-oefening**: Pak een blanco blad. → Schrijf op wie je zou willen zijn: karaktertrekken (mededogend, eerlijk, betrouwbaar, respectvol). → Zie dit als wie je werkelijk bent (mens-circuit). → Kijk bij afwijkend gedrag of je chimp het overnam; bied excuses aan en zie jezelf niet als slecht. — [[0096 - How To Take Full Control Of Your Mind Prof. Steve Peters, The Chimp Parad]] `25:20`
@@ -36,4 +38,4 @@ afleveringen: 3
 - **Gewoonte via zelfbeeld**: Zeg wie je bent (bijv. tidy person) → Ervaar afwijking als niet normaal → Laat je chimp je aanzetten → Meet voortgang op papier — [[0215 - The Mindset Doctor The Secret Man Behind The World's Top Performers Steve]] `1:40:05`
 
 ## Verwant
-[[Grief]], [[Gratitude]], [[Chimp model]], [[Social media]], [[Emotional regulation]], [[Resilience]], [[Motivation]], [[Parenting]], [[Cortisol]], [[Mindset]], [[Self-talk]], [[Belonging]], [[Alcohol]], [[Beliefs]], [[Anxiety]]
+[[Grief]], [[Resilience]], [[Gratitude]], [[Parenting]], [[Emotional regulation]], [[Alcohol]], [[Chimp model]], [[Loneliness]], [[Anxiety]], [[Social media]], [[Mental health]], [[Memory]], [[Aging]], [[Motivation]], [[Confidence]]

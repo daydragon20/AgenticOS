@@ -55,4 +55,4 @@ afleveringen: 8
 - **Ritueel 'I can' voor kinderen**: Zeg elke ochtend voor ze naar school gaan: 'I can.' → Laat je kind antwoorden: 'I know I can.' → Herhaal dagelijks, bijvoorbeeld in de lagere school. — [[0100 - Ann Summers CEO The Heartbreaking Story Of One Of Britain’s Richest Women]] `34:51`
 
 ## Verwant
-[[Resilience]], [[Purpose]], [[Passion]], [[Motivation]], [[Growth mindset]], [[Parenting]], [[Grief]], [[Leadership]], [[Imposter syndrome]], [[Team culture]], [[Product-market fit]], [[Delegation]], [[Trust]], [[Relationships]], [[Community]]
+[[Resilience]], [[Purpose]], [[Motivation]], [[Growth mindset]], [[Passion]], [[Parenting]], [[Relationships]], [[Delegation]], [[Grief]], [[Leadership]], [[Imposter syndrome]], [[Team culture]], [[Product-market fit]], [[Trust]], [[Community]]

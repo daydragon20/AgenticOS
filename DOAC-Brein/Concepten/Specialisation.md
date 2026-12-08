@@ -19,4 +19,4 @@ afleveringen: 1
 - School leert ons allrounders te zijn, maar de wereld beloont ze niet. Zoek wat je het beste kunt en versterk dat in plaats van je zwaktes bij te schaven. ⚠️ — [[0106 - Jimmy Carr The Easiest Way To Live A Happier Life]] `1:06:22`
 
 ## Verwant
-[[Envy]], [[Purpose]], [[Identity]], [[Hard work]], [[Gratitude]], [[Mental health]], [[Beliefs]], [[Anxiety]], [[Entrepreneurship]], [[Flow]], [[Cancel culture]], [[Panic attack]], [[Imposter syndrome]], [[Happiness]], [[Neuro-linguistic programming]]
+[[Mental health]], [[Purpose]], [[Comparison]], [[Loneliness]], [[Anxiety]], [[Imposter syndrome]], [[Envy]], [[Failure]], [[Beliefs]], [[Happiness]], [[Entrepreneurship]], [[Depression]], [[Gratitude]], [[Hard work]], [[Cancel culture]]

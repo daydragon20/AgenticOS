@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 32
+afleveringen: 37
 ---
 # Career
 
-*Komt voor in 32 aflevering(en).*
+*Komt voor in 37 aflevering(en).*
 
 ## Hoe gasten het zien
 - Het idee van een carrière als stijgend pad is volgens Bruce een recente constructie. — [[0067 - The Secret To Loving Your Work with Bruce Daisley]]
@@ -46,6 +46,9 @@ afleveringen: 32
 - **Laat je niet leiden door titels bij loopbaankeuzes.** — Een titel geeft geen macht of respect. — [[0271 - CMO Of Netflix, Uber & Apple! Work Life Balance Is BAD Advice! I Lost My]] `10:25`
 - **Leer wat je niet weet als je je onzeker voelt op werk.** — Kennis geeft het gevoel meer bij te dragen en vermindert het gevoel een bedrieger te zijn. — [[0280 - Trinny Woodall How She Went From Drug Addict To Building A $300m Business]] `10:53`
 - **Verlaat een baan die je haat, maar heb een plan.** — We besteden meer tijd aan werk dan aan slaap. — [[0280 - Trinny Woodall How She Went From Drug Addict To Building A $300m Business]] `11:23`
+- **Probeer binnen een groot bedrijf van team te wisselen of zoek ander werk.** — Je kunt een narcistische manager meestal niet uitzitten. — [[0329 - The Narcissism Doctor 1 In 6 People Are Narcissists!, Are Narcissists Bet]] `1:17:07`
+- **Weet dat je niet nu al hoeft te weten wie je bent; probeer dingen uit.** — In de juiste stroom voelt het makkelijk. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `53:11`
+- **Zet het team en de missie boven jezelf als je wilt doorgroeien.** — Wie credit eist verliest het; wie anderen helpt wordt gewaardeerd en gepromoveerd. — [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]] `1:04:34`
 - **Wees je eigen belangrijkste bezit: verkoop jezelf beter.** — De top verdient een veelvoud van het gemiddelde. — [[0602 - Ray Dalio I Predicted The 2008 Crash, I Know What Comes Next]] `24:05`
 - **Neem gewoon een baan en word er echt goed in in plaats van op de perfecte baan te wachten.** — Wie uitblinkt opent deuren, ook vanuit een eenvoudige baan. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]] `18:55`
 
@@ -94,6 +97,11 @@ afleveringen: 32
 - Knelt het op werk omdat anderen meer weten, leer het dan: kennis geeft het gevoel meer bij te dragen. Haat je je baan, ga dan weg maar met een plan; we werken meer dan we slapen dus je moet er van houden. — [[0280 - Trinny Woodall How She Went From Drug Addict To Building A $300m Business]] `10:53`
 - Musk studeerde ook business omdat hij niet voor een bedrijfskundige zonder wetenschapskennis wilde werken; wie de business niet snapt, werkt uiteindelijk voor een ander. — [[0303 - The Man Who Followed Elon Musk Everywhere Elon's Dad Abused Him, His Tran]] `25:36`
 - Op elke leeftijd kun je van richting veranderen; Robbins begon op 54 haar podcastbedrijf. Zie het leven als een roadtrip: stop als je verdwaald bent in plaats van in cirkels te rijden. — [[0304 - Mel Robbins Saying These 2 Words Will Fix Your Anxiety! The New Trick For]] `04:07`
+- In zijn eerste aha-moment bevestigde de training dat hij 'gebroken' was en toch nuttig; het tweede kwam toen hij na CIA 6 maanden werkloos was en door CIA-vaardigheden bij een Fortune 10-bedrijf binnenkwam. — [[0330 - CIA Spy Leave The USA Before 2030!, Why You Shouldn't Trust Your Gut!, I]] `58:04`
+- Je moet het hele werk liefhebben, niet alleen de glamourzijde; mensen zijn jaloers op wat je hebt, niet op hoe je het kreeg (tien uur per dag grappen schrijven). — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `14:31`
+- Het hoeft niet meteen duidelijk te zijn wie je bent; probeer dingen uit, want in de juiste stroom voelt alles makkelijk. Wat je de hele tijd denkt, is waarschijnlijk je roeping; niet elke hobby hoeft een business te worden. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `53:11`
+- Promotie krijg je niet door erom te vragen: concentreer je op team, missie en goed werk; zodra je zelf credit eist, daalt je credit, want iedereen ruikt eigenbelang. — [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]] `1:04:34`
+- Een stage bij de radio in 1998 gaf hem richting; daarvoor had hij geen idee wat hij met zijn leven wilde en dacht hij aan UPS, het leger of rappen. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `35:14`
 - Vaardigheden worden in verschillende industrieen heel verschillend gewaardeerd; dezelfde vaardigheid (rijden) levert als Uber-chauffeur en als chauffeur van Dalio iets anders op (Steven's voorbeeld). — [[0602 - Ray Dalio I Predicted The 2008 Crash, I Know What Comes Next]] `26:10`
 - Neem gewoon een baan en word er echt goed in, niet de perfecte baan; ook in een McDonald's of Dairy Queen is er een pad omhoog en een goede referentie opent deuren. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]] `18:55`
 
@@ -103,4 +111,4 @@ afleveringen: 32
 - **Plaatverzamelaar-hack**: Zoek platen in plaatsen waar ze goedkoop zijn (India, flea markets, Philadelphia, New Jersey). → Herken waardevolle platen via kennis van catalogus (soundtracks met breakbeats). → Verkoop aan verzamelaars of in Londen, bijvoorbeeld Poland Street, of via eBay. — [[0128 - Diplo College Dropout To World's Most Iconic DJ]] `11:21`
 
 ## Verwant
-[[Leadership]], [[Parenting]], [[Happiness]], [[Resilience]], [[Relationships]], [[Work-life balance]], [[Creativity]], [[Communication]], [[Entrepreneurship]], [[Purpose]], [[Loneliness]], [[Grief]], [[Mental health]], [[Social media]], [[Trauma]]
+[[Parenting]], [[Leadership]], [[Resilience]], [[Grief]], [[Work-life balance]], [[Happiness]], [[Relationships]], [[Communication]], [[Entrepreneurship]], [[Purpose]], [[Trauma]], [[Creativity]], [[Social media]], [[Loneliness]], [[Mental health]]

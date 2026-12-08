@@ -13,4 +13,4 @@ afleveringen: 1
 - Grace kon pas leider zijn toen ze haar angst om niet legitiem te lijken losliet en niet meer alles hoefde te weten, zoals details in financiële vergaderingen. Wie micromanaget of een bottleneck is, beperkt het bedrijf tot één persoon, en dat is puur ego. — [[0070 - Grace Beverley How To Build A Multi-Million Pound Empire At 24]] `1:19:58`
 
 ## Verwant
-[[Hustle culture]], [[Announcement culture]], [[Empowerment]], [[Therapy]], [[Relationship]], [[Toxic positivity]], [[Hiring]], [[Self-compassion]], [[Leadership]], [[Mental health]], [[Gender bias]], [[Social media]], [[Coping mechanism]], [[Cancel culture]], [[Imposter syndrome]]
+[[Mental health]], [[Delegation]], [[Toxic positivity]], [[Self-care]], [[Gender bias]], [[Self-compassion]], [[Perfectionism]], [[Cognitive dissonance]], [[Announcement culture]], [[Work culture]], [[Leadership]], [[Friendship]], [[Imposter syndrome]], [[Resilience]], [[Privilege]]

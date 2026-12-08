@@ -24,4 +24,4 @@ afleveringen: 3
 - Wat je zoekt, vind je: wie zoekt naar wat nog steeds hetzelfde is als vroeger, vindt dat (de rommelige kamer lijkt op het chaotische huis), wie zoekt naar wat anders is, vindt dat ook. Praat jezelf eruit in plaats van erin. — [[0282 - The No.1 Celebrity Therapist The WEIRD Trick To Get Your Sex Life Back, F]] `58:05`
 
 ## Verwant
-[[Gratitude]], [[Manifestation]], [[Happiness]], [[Resilience]], [[Relationships]], [[Depression]], [[Self-talk]], [[Purpose]], [[Identity]], [[Therapy]], [[Vulnerability]], [[People pleasing]], [[Boundaries]], [[Mental health]], [[Impostor syndrome]]
+[[Relationships]], [[Resilience]], [[Happiness]], [[Depression]], [[Gratitude]], [[Manifestation]], [[People pleasing]], [[Mental health]], [[Fame]], [[Purpose]], [[Post-achievement crash]], [[Boundaries]], [[Martial arts]], [[Authenticity]], [[Parenting]]

@@ -20,4 +20,4 @@ afleveringen: 1
 - Om de chemie tussen de drie jonge hoofdrolspelers te vormen, nodigde hij hen voor een weekend uit in het huis van Richard Curtis om samen te koken en coming-of-age-films te kijken. Daardoor leek het alsof ze al jaren bevriend waren. — [[0090 - Reggie Yates Reveals The Secret To Staying Driven & Reaching Your Potenti]] `50:25`
 
 ## Verwant
-[[Vaderschap]], [[Therapie]], [[Manifesteren]], [[Ego]], [[Klasse]], [[Hechting]], [[Vergeving]], [[Mentale gezondheid]], [[Mentorschap]], [[Zelfliefde]], [[Teambuilding]], [[Intentie versus impact]], [[Geld]], [[Impostersyndroom]], [[Zelfkennis]]
+[[Zelfkennis]], [[Relatie]], [[Geld]], [[Klasse]], [[Ego]], [[Roem]], [[Identiteit]], [[Trigger]], [[Zelfliefde]], [[Shadow work]], [[Therapie]], [[Familie en cultuur]], [[Carrière]], [[Manifesteren]], [[Ouderlijke invloed]]

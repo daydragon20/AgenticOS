@@ -26,4 +26,4 @@ afleveringen: 1
 - De stervenden vechten niet tegen de dood maar gaan ernaartoe: richting geliefden die zij kwijt zijn. Kerr bedoelt dit als tegenwicht tegen 'rage against the dying of the light'. — [[0625 - What Do 1,500 Dying Patients Reveal About Love, Regret & The Afterlife]] `1:10:13`
 
 ## Verwant
-[[Hospice care]], [[Mindfulness]], [[Grief]], [[Longevity]], [[Sleep]], [[Gratitude]], [[Delirium]], [[Forgiveness]], [[Spirituality]], [[Psychedelics]], [[Blue zones]], [[Healthspan]], [[Consciousness]], [[Trauma]], [[Death]]
+[[Forgiveness]], [[Psychedelics]], [[Mindfulness]], [[Relationships]], [[Grief]], [[Loneliness]], [[Delirium]], [[Palliative care]], [[Acceptance]], [[Sleep]], [[Blue zones]], [[Meaning of life]], [[Hope]], [[Death]], [[Trauma]]

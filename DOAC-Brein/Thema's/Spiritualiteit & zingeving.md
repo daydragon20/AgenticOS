@@ -3,10 +3,10 @@ type: thema
 ---
 # Spiritualiteit & zingeving
 
-52 afleveringen.
+54 afleveringen.
 
 ## Kernconcepten
-[[Purpose]], [[Meditation]], [[Addiction]], [[Ego]], [[Meaning]], [[Happiness]], [[Resilience]], [[Identity]], [[Trauma]], [[Gratitude]], [[Social media]], [[Therapy]], [[Work-life balance]], [[Loneliness]], [[Depression]], [[Psychedelics]], [[Spirituality]], [[Authenticity]], [[Grief]], [[Artificial intelligence]], [[Self-awareness]], [[Sleep]], [[Vulnerability]], [[Creativity]], [[Consciousness]], [[Meaning of life]], [[Entrepreneurship]], [[Anxiety]], [[Goal setting]], [[Relationships]], [[Community]], [[Burnout]], [[Honesty]], [[Perfectionism]], [[Childhood trauma]], [[Mental health]], [[Remote work]], [[Active listening]], [[Conflict resolution]], [[Leadership]]
+[[Purpose]], [[Meditation]], [[Addiction]], [[Ego]], [[Meaning]], [[Happiness]], [[Resilience]], [[Trauma]], [[Identity]], [[Social media]], [[Loneliness]], [[Gratitude]], [[Therapy]], [[Work-life balance]], [[Depression]], [[Self-awareness]], [[Psychedelics]], [[Spirituality]], [[Authenticity]], [[Grief]], [[Artificial intelligence]], [[Sleep]], [[Vulnerability]], [[Creativity]], [[Consciousness]], [[Meaning of life]], [[Goal setting]], [[Entrepreneurship]], [[Anxiety]], [[Relationships]], [[Community]], [[Burnout]], [[Honesty]], [[Perfectionism]], [[Mortality]], [[Emotional regulation]], [[Childhood trauma]], [[Mental health]], [[Remote work]], [[Active listening]]
 
 ## Afleveringen
 - [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]]
@@ -23,6 +23,8 @@ type: thema
 - [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]]
 - [[0588 - Archaeology WARNING They Secretly Found Antarctica 300 Years Before Us -]]
 - [[0586 - Christian Apologist The Truth About Christianity (And Why Atheism Is Fadi]]
+- [[0334 - The Manipulation Expert You're Being Manipulated!, Use Jealousy To Manipu]]
+- [[0331 - The Male Psychology Doctor “There Is A Crisis Going On With Men!, “We’ve]]
 - [[0317 - No. 1 Happiness Expert If Your Friends Get Divorced So Will You! Single F]]
 - [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]]
 - [[0307 - “Dynamo Is Dead!” - The Heartbreaking True Story Of Why Dynamo The Magici]]

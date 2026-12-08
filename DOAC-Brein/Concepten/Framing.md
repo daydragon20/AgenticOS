@@ -33,4 +33,4 @@ afleveringen: 2
 - **Frame voor je brainstormt**: Formuleer de vraag op meerdere manieren → Vraag welk probleem je echt oplost voor de gebruiker → Brainstorm pas daarna antwoorden — [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]] `1:33:36`
 
 ## Verwant
-[[Reciprocity]], [[Customer service]], [[Personal branding]], [[Game theory]], [[Customer need]], [[Ikea effect]], [[Price elasticity]], [[Data]], [[Brand building]], [[Counter-signaling]], [[Placebo effect]], [[Career]], [[Scarcity]], [[Innovation]], [[Psychological moonshot]]
+[[Reciprocity]], [[Adoption curve]], [[Customer service]], [[Innovation]], [[Perceived value]], [[Brand building]], [[Counter-signaling]], [[Friction]], [[Uncertainty]], [[Communication skills]], [[Serendipity]], [[Self-awareness]], [[Storytelling]], [[Scarcity]], [[Personal branding]]

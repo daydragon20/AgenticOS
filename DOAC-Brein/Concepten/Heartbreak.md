@@ -1,21 +1,24 @@
 ---
 type: concept
-afleveringen: 3
+afleveringen: 4
 ---
 # Heartbreak
 
-*Komt voor in 3 aflevering(en).*
+*Komt voor in 4 aflevering(en).*
 
 ## Hoe gasten het zien
 - Een beeindigde relatie is geen mislukking; elke relatie leert iets over jezelf, en je hebt ruimte nodig voor iets nieuws. — [[0077 - Elizabeth Day Opens Up About Heartbreak, Miscarriage & Failure]]
 - Liefdesverdriet is normaal en niet te versnellen; rebound-relaties werken meestal niet. — [[0096 - How To Take Full Control Of Your Mind Prof. Steve Peters, The Chimp Parad]]
 - Zijn eerste liefdesbreuk als kind bepaalde jarenlang hoe hij met relaties omging. — [[0135 - Craig David Opens Up About His Painful Rise, Fall & Redemption]]
+- Je verliest niet alleen de ander maar ook het dagelijkse gekend worden en de toekomst die je had bedacht. — [[0332 - The Relationship Therapist This Statistically Is The Best Age To Get Marr]]
 
 ## Advies
 - **Laat je een breuk volledig voelen en geef jezelf een tijdlijn.** — Het accepteren van de tijdlijn maakt het draaglijker omdat je niet tegen het gevoel vecht. — [[0077 - Elizabeth Day Opens Up About Heartbreak, Miscarriage & Failure]] `1:13:31`
 - **Laat een relatie of baan los om ruimte te maken voor iets nieuws.** — Stoppen is een vaardigheid en niet laten eindigen blokkeert iets nieuws. — [[0077 - Elizabeth Day Opens Up About Heartbreak, Miscarriage & Failure]] `1:11:56`
 - **Geef jezelf ongeveer drie maanden rouwtijd na een breuk en wees mild.** — De emotionele chimp verwerkt verlies in ongeveer 12 weken en je kunt dat niet versnellen. — [[0096 - How To Take Full Control Of Your Mind Prof. Steve Peters, The Chimp Parad]] `36:17`
 - **Vervang valse gedachten door feiten die voor jou resoneren, geen lege geruststelling.** — De chimp is straatwijs; valse complimenten laten hem agiteren, feiten kalmeren hem. — [[0096 - How To Take Full Control Of Your Mind Prof. Steve Peters, The Chimp Parad]] `41:28`
+- **Geef een vriend met liefdesverdriet ruimte voor zijn verdriet in plaats van op te vrolijken.** — Mensen genezen sneller als ze gezien worden; de helper houdt de hoop vast. — [[0332 - The Relationship Therapist This Statistically Is The Best Age To Get Marr]] `01:35:41`
+- **Plan een vast moment van 30 minuten per dag om te rouwen of te piekeren.** — Het bouwt een stopbord tussen gevoel en piekeren en herbedraadt dat pad. — [[0332 - The Relationship Therapist This Statistically Is The Best Age To Get Marr]] `01:36:11`
 
 ## Inzichten
 - Als een relatie eindigt moet je eerlijk kijken naar je eigen aandeel in de dysfunctionele dynamiek om herhaling te voorkomen. — [[0077 - Elizabeth Day Opens Up About Heartbreak, Miscarriage & Failure]] `25:24`
@@ -32,6 +35,10 @@ afleveringen: 3
 - Er is altijd een toekomst, ook voor mensen die suïcidaal zijn: dingen veranderen en gevoelens verschuiven. De meeste mensen vinden uiteindelijk een partner. — [[0096 - How To Take Full Control Of Your Mind Prof. Steve Peters, The Chimp Parad]] `41:58`
 - Na een gebroken hart verlies je vaak vertrouwen in alle levensgebieden; als je meegaat met de stroom zonder je erin te verliezen kom je sterker uit, en mensen herstellen echt van gebroken relaties. De volgende relatie is anders. — [[0096 - How To Take Full Control Of Your Mind Prof. Steve Peters, The Chimp Parad]] `50:12`
 - Een vroege, korte maar intense liefdesbreuk sloot zijn hart voor jaren af; die pijn kwam later terug in songs over liefdesverdriet. — [[0135 - Craig David Opens Up About His Painful Rise, Fall & Redemption]] `17:06`
+- Liefdesverdriet is rouw om het dagelijkse gekend worden, het sociale kringetje en de verbeelde toekomst; mensen minimaliseren het ten onrechte. — [[0332 - The Relationship Therapist This Statistically Is The Best Age To Get Marr]] `01:30:58`
+
+## Protocollen
+- **30 minuten piekertijd**: Kies een vast moment, bijvoorbeeld 18:00 → Geef jezelf 30 minuten om alles te voelen en te missen → Als je daarbuiten gaat piekeren, zeg: ik mag er straks naartoe → Herhaal; het pad herbedraadt — [[0332 - The Relationship Therapist This Statistically Is The Best Age To Get Marr]] `01:36:43`
 
 ## Verwant
-[[Grief]], [[Creativity]], [[Social media]], [[Emotional regulation]], [[Resilience]], [[Loneliness]], [[Oversharing]], [[Identity]], [[Scarcity mindset]], [[Therapy]], [[Personal responsibility]], [[Vulnerability]], [[People pleasing]], [[Passion]], [[Expectation]]
+[[Grief]], [[Loneliness]], [[Social media]], [[Emotional regulation]], [[Creativity]], [[Resilience]], [[Vulnerability]], [[Therapy]], [[Self-worth]], [[Belonging]], [[People pleasing]], [[Fertility]], [[Relationships]], [[Expectation]], [[Comparison]]

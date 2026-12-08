@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 18
+afleveringen: 19
 ---
 # Money
 
-*Komt voor in 18 aflevering(en).*
+*Komt voor in 19 aflevering(en).*
 
 ## Hoe gasten het zien
 - Geld levert vooral plezier op, geen blijvend geluk. — [[0002 - E2 Happiness, Meditation & Weird Wins]]
@@ -99,6 +99,10 @@ afleveringen: 18
 - Voor haar is de rijkdom aan echte relaties en gelukkig zijn belangrijker dan welk bedrag ook. — [[0234 - Alex Cooper The World's No.1 Female Podcaster Finally Opens Up! (Call Her]] `58:01`
 - Geld geeft bij extreme armoede lijden maar verhoogt daarna geluk weinig; rijke mensen verwarren vaak zelfwaarde met vermogen, en na een loterijwinst keert iemand na ongeveer een jaar terug naar zijn set point. — [[0241 - Stress Is Hurting You! 5 Proven Steps To Reverse Its Effects Deepak Chopr]] `56:13`
 - De 'als ik X bereik, dan ben ik gelukkig'-gedachte is volgens Wilson een leugen. Geld haalt wel enorme druk weg als je het nodig hebt, maar vervulling komt daar niet uit; weinig miljonairs zijn diep gelukkig. — [[0276 - Rainn Wilson I was so unhappy during The Office! (Dwight Schrute)]] `54:04`
+- Mo's vroegere beleid was gratis spreken voor elke zaal van 50+ mensen; zijn manager corrigeerde: voor winstgevende organisaties of betaalde evenementen rekenen, anders gratis. Dat kleine ding creëerde inkomsten. De vraag is hoeveel inkomen genoeg is. — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `1:10:18`
+- De economie op basis van schuld vereist groei van het BBP om schulden af te betalen; daarom 'moet' elk bedrijf groeien. Mo betoogt dat een bedrijf ook gewoon producten kan maken, salarissen betalen en redelijke winst kunnen maken zonder jaarlijkse groei van 2-20%. ⚠️ — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `1:47:04`
+- De drijfveer achter technologie is volgens Mo geld, niet het verbeteren van het menselijk leven, en dat geld komt uit onzekerheid of ego. Ook status zoeken is menselijk (de vraag is welke plek in de stam je wilt: rijkste of vriendelijkste). — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `1:57:05`
+- Veel miljardairs die Mo kent zijn ongelukkig en gestrest, en weten niet hoe te stoppen; Steven ontmoette een miljardair wiens familie zei dat hij ongelukkig was, maar die niet van 'het Monopoly-bord' af kon. — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `2:05:25`
 
 ## Verwant
-[[Social media]], [[Happiness]], [[Authenticity]], [[Relationships]], [[Purpose]], [[Anxiety]], [[Gratitude]], [[Hedonic adaptation]], [[Therapy]], [[Parenting]], [[Meditation]], [[Depression]], [[Identity]], [[Mental health]], [[Leadership]]
+[[Relationships]], [[Happiness]], [[Social media]], [[Purpose]], [[Authenticity]], [[Anxiety]], [[Gratitude]], [[Parenting]], [[Hedonic adaptation]], [[Therapy]], [[Entrepreneurship]], [[Depression]], [[Meditation]], [[Mental health]], [[Communication]]

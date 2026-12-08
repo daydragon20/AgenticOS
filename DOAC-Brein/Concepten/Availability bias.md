@@ -13,4 +13,4 @@ afleveringen: 1
 - Availability bias: mensen vrezen vliegen meer dan autorijden en haaien meer dan verdrinken, terwijl autorijden en verdrinken gevaarlijker zijn; James zegt dat verdrinking de grootste doodsoorzaak is op Bondi Beach. Je vriendenkring beïnvloedt ook wat je mogelijk acht in een relatie. ⚠️ — [[0174 - James Smith Become Confident In 100 Minutes]] `59:19`
 
 ## Verwant
-[[Infinite game]], [[Monogamy]], [[Dating]], [[Relationship]], [[Alcohol]], [[Hot-cold empathy gap]], [[Inaction]], [[Confidence]], [[Mental health]], [[Placebo effect]], [[Manifestation]], [[Anxiety]], [[Procrastination]], [[Spotlight effect]], [[Time chunking]]
+[[Comfort zone]], [[Alcohol]], [[Mental health]], [[Utility of deprivation]], [[Procrastination]], [[Pain point]], [[Social comparison]], [[Expectation effect]], [[Sunk cost fallacy]], [[Motivation]], [[Audacity]], [[Hot-cold empathy gap]], [[Growth mindset]], [[Habit]], [[Anxiety]]

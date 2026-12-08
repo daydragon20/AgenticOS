@@ -28,4 +28,4 @@ afleveringen: 3
 - **Mentale taaiheid in vier maten**: Fortitude: hoeveel slechte dingen kun je aan zonder gedragsverandering → Tolerance: hoe diep ga je als je valt → Resilience: hoe snel keer je terug naar je basisniveau → Adaptability: kom je beter, gelijk of slechter terug — [[0599 - Why Are You Still Letting Fear Control Your Future]] `2:03:47`
 
 ## Verwant
-[[Grief]], [[Focus]], [[Resilience]], [[Parenting]], [[Delegation]], [[Performance]], [[Impulse control]], [[Personal branding]], [[Risk]], [[Trolling]], [[Identity]], [[Discipline]], [[Projection]], [[Longevity]], [[Consequences]]
+[[Grief]], [[Parenting]], [[Resilience]], [[Focus]], [[Delegation]], [[Emotional regulation]], [[Mental health]], [[Memory]], [[Consequences]], [[Relationships]], [[Performance]], [[Risk]], [[Aging]], [[Social comparison]], [[Motivation]]

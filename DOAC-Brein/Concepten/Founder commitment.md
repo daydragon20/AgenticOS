@@ -16,4 +16,4 @@ afleveringen: 1
 - De beslissing om te starten werd draaglijk door hem als zes maanden-beslissing te zien: zes maanden alle energie, zelfs ontbijt op kantoor, daarna evalueren. — [[0098 - Klarna Founder From $0 to $46 Billion Sebastian Siemiatkowski]] `35:02`
 
 ## Verwant
-[[Alcoholism]], [[Rules]], [[Competition]], [[Boundaries]], [[Forgiveness]], [[Contracts]], [[Equity]], [[Crisis management]], [[Entrepreneurship]], [[Money and happiness]], [[Inheritance]], [[Agile]], [[Company culture]], [[Advisors]], [[Positive spiral]]
+[[Forgiveness]], [[Competition]], [[CTO]], [[Agile]], [[Rules]], [[Advisors]], [[Challenge]], [[Equity]], [[Immigrant entrepreneurship]], [[Boundaries]], [[Parenting]], [[Alcoholism]], [[Work-life balance]], [[Remote work]], [[Money and happiness]]

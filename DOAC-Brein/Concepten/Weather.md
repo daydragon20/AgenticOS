@@ -12,4 +12,4 @@ afleveringen: 1
 - Op warme nachten is er meer agressie bij baseballwedstrijden en meer criminaliteit. — [[0260 - The Psychology Master The Colour That Makes You Attractive, How Your Name]] `20:36`
 
 ## Verwant
-[[Exploration and exploitation]], [[Mindset]], [[Meaning]], [[Attraction]], [[Social facilitation]], [[Nostalgia]], [[Brainstorming]], [[Well-being]], [[Recombination]], [[Friction audit]], [[Pivot]], [[Stuckness]], [[Gratitude]], [[Maximizing and satisficing]], [[Creativity]]
+[[Anticipation]], [[Relationships]], [[Well-being]], [[Artificial intelligence]], [[Loneliness]], [[Symbols]], [[Action]], [[Acceptance]], [[Hedonic adaptation]], [[Perfectionism]], [[Brainstorming]], [[Creativity]], [[Career]], [[Leadership]], [[Pivot]]

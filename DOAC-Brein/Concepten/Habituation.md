@@ -43,4 +43,4 @@ afleveringen: 3
 - Kunst is een verslag van mensen die de wereld bekijken alsof ze die voor het eerst zien; kijken en waarderen is een vaardigheid die je kunt trainen. Meer prikkels of rijkdom helpt niet als je zintuigen versleten zijn. — [[0311 - The Love Expert We've Built A Loveless Society & It's Making Us Depressed]] `1:08:25`
 
 ## Verwant
-[[Mental health]], [[Childhood trauma]], [[Attachment style]], [[Dopamine]], [[Depression]], [[Cortisol]], [[Protein]], [[Satiety]], [[Melatonin]], [[Choline]], [[Caffeine]], [[Hormesis]], [[Chronic stress]], [[Nutrient density]], [[Sleep]]
+[[Mental health]], [[Childhood trauma]], [[Attachment style]], [[Depression]], [[Dopamine]], [[Sauna]], [[Cortisol]], [[Circadian rhythm]], [[Neuroplasticity]], [[Added sugar]], [[Nutritional psychiatry]], [[Exercise]], [[Ketogenic diet]], [[Visceral fat]], [[Bliss point]]

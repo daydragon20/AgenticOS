@@ -20,4 +20,4 @@ afleveringen: 3
 - Onnit overleefde een cashcrisis (cashpocalypse): alle cash was uitgegeven in afwachting van een investering die niet doorging; de CFO vertrok, maar leveranciers verlengden betaaltermijnen van net-30 naar net-60 tot net-120 vanwege opgebouwd vertrouwen. — [[0242 - How I Built A $400 Million Company With Joe Rogan! (Incredible Story) Aub]] `44:48`
 
 ## Verwant
-[[Product-market fit]], [[Trust]], [[Relationships]], [[Purpose]], [[Leadership]], [[Forgiveness]], [[Trauma]], [[Community]], [[Parenting]], [[Communication]], [[Networking]], [[Accountability]], [[Apology]], [[Crisis management]], [[Anxiety]]
+[[Relationships]], [[Product-market fit]], [[Trust]], [[Forgiveness]], [[Purpose]], [[Communication]], [[Parenting]], [[Leadership]], [[Trauma]], [[Networking]], [[Community]], [[Delegation]], [[Self-awareness]], [[Anxiety]], [[Accountability]]

@@ -16,4 +16,4 @@ afleveringen: 1
 - **Sonic Reset Therapy (geluidstherapie)**: Luister twee keer per dag 20 minuten naar het geluid → Laat tijdens het luisteren negatieve ervaringen, positieve ervaringen, doelen of dingen om voorbij te komen naar de voorgrond komen → Gebruik het ook voor het slapengaan — [[0307 - “Dynamo Is Dead!” - The Heartbreaking True Story Of Why Dynamo The Magici]] `1:06:21`
 
 ## Verwant
-[[Purpose]], [[Identity]], [[Therapy]], [[Grief]], [[Sleep]], [[Suicidality]], [[Shame]], [[Bullying]], [[Crohn's disease]], [[Twelve-step program]], [[Self-harm]], [[Imposter syndrome]], [[Trauma]], [[Asking for help]], [[Gratitude and connection]]
+[[Twelve-step program]], [[Resentment]], [[Purpose]], [[Grief]], [[Sleep]], [[Imposter syndrome]], [[Trauma]], [[Attachment style]], [[Shame]], [[Reactive arthritis]], [[Suicidality]], [[Self-harm]], [[Therapy]], [[Crohn's disease]], [[Identity]]

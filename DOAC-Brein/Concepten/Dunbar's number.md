@@ -13,4 +13,4 @@ afleveringen: 1
 - Boven ± 150 mensen in een groep wordt het complex (namen, relaties, wetten). In dichtbevolkte steden zijn mensen gemiddeld ongelukkiger dan op het platteland, al geldt dat niet voor iedereen. — [[0295 - The Exercise Expert This Popular Lifestyle Is Killing 1 Person Every 33 S]] `10:56`
 
 ## Verwant
-[[Satiety]], [[Self-efficacy]], [[Snacking]], [[Intermittent fasting]], [[Perceived exertion]], [[Noise]], [[Sarcopenia]], [[Gratitude]], [[Hedonic adaptation]], [[Ultra-processed food]], [[Scarcity]], [[Scarcity loop]], [[Status]], [[Prevalence-induced concept change]], [[Rucking]]
+[[Snacking]], [[Comfort zone]], [[Sarcopenia]], [[Perceived exertion]], [[Exercise]], [[Loneliness]], [[Near miss]], [[Self-efficacy]], [[Variable reward]], [[Uncertainty]], [[Hedonic adaptation]], [[Scarcity]], [[Rucking]], [[Satiety]], [[Hero's journey]]

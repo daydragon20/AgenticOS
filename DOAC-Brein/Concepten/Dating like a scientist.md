@@ -17,4 +17,4 @@ afleveringen: 1
 - Wie zegt 'hij is niet mijn type' maakt vaak precies de andere keuze die tot een ander resultaat leidt; die relaties werken vaker. Het gaat erom welke kant van jou iemand naar boven haalt. — [[0293 - The Love Expert Why Women Are Addicted To Fk Boys & Why You Should Have A]] `1:20:36`
 
 ## Verwant
-[[Mindset]], [[Dating environment]], [[Maximizer]], [[Vulnerability]], [[Post-date eight]], [[Alcohol]], [[Dating apps]], [[Gratitude]], [[Secure attachment]], [[Hedonic adaptation]], [[Relationshopping]], [[Psychologie]], [[Ick]], [[Decide, don't slide]], [[Optimal stopping]]
+[[Anxious-avoidant loop]], [[Partial reward schedule]], [[Alcohol]], [[Secure attachment]], [[Ick]], [[Deactivating strategies]], [[Distraction]], [[Communication]], [[Hedonic adaptation]], [[Authenticity]], [[Storytelling]], [[Conflict resolution]], [[Digital body language]], [[Pet peeve vs deal breaker]], [[Attachment style]]

@@ -24,4 +24,4 @@ afleveringen: 3
 - Met alle context vooraf zou hij de baan waarschijnlijk toch hebben aangenomen: hij houdt van uitdaging en neemt de emotie niet weg. Bartlett denkt dat hij het zelf in hindsight niet zou doen maar in foresight wel. — [[0263 - Frank Lampard Finally Speaks Out About What REALLY Happened At Chelsea (E]] `1:13:12`
 
 ## Verwant
-[[Leadership]], [[Authenticity]], [[Empathy]], [[Social media]], [[Relationships]], [[Performance]], [[Mindset]], [[Competition]], [[Ego]], [[Hustle culture]], [[Personal branding]], [[Purpose]], [[Culture]], [[Identity]], [[Mentoring]]
+[[Authenticity]], [[Leadership]], [[Relationships]], [[Empathy]], [[Social media]], [[Emotional regulation]], [[Culture]], [[Competition]], [[Mental health]], [[Mindfulness]], [[Purpose]], [[Journey vs destination]], [[Ego]], [[Intrinsic motivation]], [[Feedback]]

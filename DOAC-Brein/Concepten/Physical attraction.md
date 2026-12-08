@@ -13,4 +13,4 @@ afleveringen: 1
 - Bij nul fysieke aantrekking gaat een relatie nergens heen; bij minimale aantrekking kan die groeien, ook bij iemand die op intellect valt (sapioseksueel). — [[0187 - World’s No.1 Matchmaker How To FIND And KEEP Real Love! Paul Brunson]] `1:13:35`
 
 ## Verwant
-[[Sexual communication]], [[Body language]], [[Dating]], [[Cognitive bias]], [[Customer avatar]], [[Mortality]], [[Therapy]], [[Compatibility]], [[Longevity]], [[Erotic blueprint]], [[Alcohol]], [[Boundaries]], [[Dating apps]], [[Marriage]], [[Pornography]]
+[[Lagging metrics]], [[Self-improvement]], [[Stress response]], [[Paradox of choice]], [[Alcohol]], [[Chemistry]], [[Relationships]], [[Loneliness]], [[Social comparison]], [[Communication]], [[Social connection]], [[Planning]], [[Boundaries]], [[Sleep]], [[Gender differences]]

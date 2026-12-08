@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 6
+afleveringen: 7
 ---
 # Suicidal ideation
 
-*Komt voor in 6 aflevering(en).*
+*Komt voor in 7 aflevering(en).*
 
 ## Hoe gasten het zien
 - Duizenden berichten van mensen in nood; ze luistert en erkent maar is niet gekwalificeerd om te behandelen. — [[0058 - How She Built Her Confidence, and Then an Empire with Krissy Cela]]
@@ -13,6 +13,7 @@ afleveringen: 6
 - Gedachten aan zelfdoding, vaak voorafgegaan door het gevoel dat niets zin heeft. — [[0201 - Stephen Fry “Lost, alone and I wanted to take my life”]]
 - In zijn late tienerjaren en vroege twintiger jaren dacht hij regelmatig aan zelfdoding en fantaseerde hij erover. — [[0220 - Romesh Ranganathan There's A Dark Voice In My Head That I've Learnt To Co]]
 - Lauren dacht maanden dagelijks aan zelfdoding; wat haar tegenhield was een innerlijke stem 'houd vol' en de gedachte aan haar broertje en moeder die haar zouden vinden. — [[0267 - Shocking TRUE Story “I Lost Both Of My Legs Because Of A Tampon” (Health]]
+- Gedachten aan zelfmoord die zomaar opkomen, zonder dat hij ze echt wil uitvoeren, versterkt door verlies van vrienden. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]]
 
 ## Advies
 - **Luister en erken mensen die je persoonlijke berichten sturen, maar probeer geen mentale problemen op te lossen.** — Verkeerd advies kan schade doen; luisteren geeft het gevoel erbij te horen. — [[0058 - How She Built Her Confidence, and Then an Empire with Krissy Cela]] `45:12`
@@ -32,6 +33,8 @@ afleveringen: 6
 - Zijn zwaarste periode was zijn late tienerjaren en vroege twintiger jaren: onredelijke reacties, na tegenvallende A-levels-resultaten dacht hij dat het over was en dacht hij regelmatig aan zelfdoding, inclusief hoe en de gevolgen. Later bleven de problemen maar werd hij beter in omgaan ermee. — [[0220 - Romesh Ranganathan There's A Dark Voice In My Head That I've Learnt To Co]] `34:07`
 - Dagelijkse suïcidale gedachten werden getemperd door twee dingen: een innerlijke stem 'houd vol' en de gedachte dat haar jongere broertje, de eerste thuis, haar zou vinden. — [[0267 - Shocking TRUE Story “I Lost Both Of My Legs Because Of A Tampon” (Health]] `41:10`
 - Het gevaarlijke aan een dieptepunt zonder licht aan het eind van de tunnel is dat je niets ziet om voor te leven; Lauren bleef uit dagelijkse overlevingsmodus en door pure wil. — [[0267 - Shocking TRUE Story “I Lost Both Of My Legs Because Of A Tampon” (Health]] `55:38`
+- Zelfmoordgedachten kunnen zomaar opkomen zonder reden. Hij weet niet of dat komt door verlies van vrienden, overlevingsschuld of eerdere gedachten; een miljoen redenen om te blijven doven ze. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `45:37`
+- Na de zelfmoord van zijn vriendin Jazz ervoer hij een complexe mix van verdriet, boosheid, frustratie en het besef dat hij het geprobeerd heeft. Je kunt jezelf niet de schuld geven: je weet niet wat er achter iemands lagen speelt. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `48:43`
 
 ## Verwant
-[[Depression]], [[Resilience]], [[Purpose]], [[Happiness]], [[Social media]], [[Authenticity]], [[Friendship]], [[Self-worth]], [[Validation]], [[Marginal gains]], [[Childhood trauma]], [[Addiction]], [[Masculinity]], [[Grief]], [[Sleep]]
+[[Depression]], [[Resilience]], [[Authenticity]], [[Social media]], [[Childhood trauma]], [[Purpose]], [[Grief]], [[Parenting]], [[Happiness]], [[Friendship]], [[Self-worth]], [[Validation]], [[Addiction]], [[Role model]], [[Marginal gains]]

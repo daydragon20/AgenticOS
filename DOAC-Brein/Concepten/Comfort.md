@@ -16,4 +16,4 @@ afleveringen: 1
 - Hij zegt dat veroudering de agressieve jacht op comfort is. Als je botten niet belast, spieren niet laat scheuren en het immuunsysteem niet uitdaagt, verzwakt het lichaam; stress (warmte, kou, gewicht, ademwerk) versterkt. — [[0225 - The Man Who Predicts How Long You Have Left To Live (To The Nearest Month]] `1:19:04`
 
 ## Verwant
-[[MTHFR]], [[Cortisol]], [[Grounding]], [[First light]], [[Sleep]], [[Catecholamine]], [[Gut motility]], [[Circadian rhythm]], [[Vitamin D3]], [[Insulin resistance]], [[Homocysteine]], [[Ketogenic diet]], [[Hypoxia]], [[Folic acid]], [[Methylfolate]]
+[[Cortisol]], [[Folic acid]], [[Emotional regulation]], [[Circadian rhythm]], [[Vitamin D3]], [[Homocysteine]], [[Ketogenic diet]], [[Oxygen therapy]], [[Sleep]], [[Catecholamine]], [[COMT]], [[Serotonin]], [[Insulin resistance]], [[Triglycerides]], [[Mortality science]]

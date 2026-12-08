@@ -16,4 +16,4 @@ afleveringen: 1
 - Besteed in de beginfase niet uit aan bureaus: een partner geeft niet om je zaak zoals jij, kent je klant minder, is niet gealigneerd en levert antwoorden die concurrenten ook krijgen. Host: je bent ook dichter bij data en leren, en bij mislukking geeft het bureau het product de schuld. — [[0157 - Brewdog Founder The Untold Story Of One Britain’s Fastest Growing Compani]] `1:44:20`
 
 ## Verwant
-[[Team building]], [[Autism]], [[Accountability]], [[Risk]], [[Therapy]], [[Vulnerability]], [[Marketing]], [[Politics]], [[Negotiation]], [[Leadership]], [[Brand building]], [[Constraint]], [[Empathy]], [[Anxiety]], [[Entrepreneurship]]
+[[Radical transparency]], [[Incentive alignment]], [[Brand building]], [[Loneliness]], [[Risk]], [[Sustainability]], [[Communication]], [[Motivation]], [[Self-awareness]], [[Leadership]], [[Childhood trauma]], [[Anxiety]], [[Imposter syndrome]], [[Politics]], [[Constraint]]

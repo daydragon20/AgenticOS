@@ -19,4 +19,4 @@ afleveringen: 2
 - Na de verkoop was hij een maand later 'peak hubris', 11 maanden later werden hij en zijn partner ontslagen. Hij verwijt het mislukken bij CNN geheel zichzelf: hij herkende niet dat CNN van hem leiding verwachtte, en door ego en naïviteit zag hij de kans niet. — [[0306 - Casey Neistat (The Untold Story) I was a homeless dad at 15 & had $200k d]] `1:19:13`
 
 ## Verwant
-[[Creativity]], [[Entrepreneurship]], [[Competition]], [[Hustle culture]], [[Hypothesis testing]], [[Identity]], [[Risk tolerance]], [[Market research]], [[Business model]], [[Hiring]], [[Leadership]], [[Decision making]], [[Intrinsic motivation]], [[Sales]], [[Career]]
+[[Creativity]], [[Entrepreneurship]], [[Pitching]], [[Customer retention]], [[Competition]], [[Self-delusion]], [[Retail]], [[Public speaking]], [[Product focus]], [[Delegation]], [[Philanthropy]], [[Intrinsic motivation]], [[Sales]], [[Communication]], [[Market research]]

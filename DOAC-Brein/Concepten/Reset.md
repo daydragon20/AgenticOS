@@ -20,4 +20,4 @@ afleveringen: 1
 - Jay-Z stopte met Cristal na een denigrerende opmerking van de baas; kort daarna kwam een uitnodiging om Ace of Spades te doen (verkocht later voor 630 miljoen dollar volgens de host). Rubin ziet daarin dat opgeven wat niet klopt een vacuüm schept waarin iets beters kan komen, en dat je niet moet wachten op een betere optie. ⚠️ — [[0617 - How Do You Know When Your Art Is Actually Finished]] `1:55:17`
 
 ## Verwant
-[[Creative process]], [[Identity]], [[Meditation]], [[Self-trust]], [[Synchronicity]], [[Creativity]], [[Mental health]], [[Deadline]], [[Spirituality]], [[Intrinsic motivation]], [[Artificial intelligence]], [[Procrastination]], [[Indefensibility]], [[Quitting]], [[Perfectionism]]
+[[Mental health]], [[Feedback]], [[Intrinsic motivation]], [[Comparison]], [[Procrastination]], [[Artificial intelligence]], [[Intuition]], [[Time horizon]], [[Perfectionism]], [[Creativity]], [[Point of view]], [[Self-trust]], [[Risk taking]], [[Indefensibility]], [[Meditation]]

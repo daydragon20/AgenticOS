@@ -21,4 +21,4 @@ afleveringen: 2
 - Als beide partners graag alleen zijn en kinderen voorgaan, moet je de standaard omdraaien en bewust kwaliteitstijd plannen rond wat de ander belangrijk vindt (paardrijden), plus dates. — [[0285 - Spotify Founder “Spotify Was A Stupid Idea!” How A 23 Year Old Shy, Under]] `42:44`
 
 ## Verwant
-[[Work-life balance]], [[Depression]], [[Grounding]], [[Grief]], [[Preparation]], [[Creativity]], [[Mental health education]], [[Initiative]], [[Anxiety]], [[Toxic masculinity]], [[Fame]], [[Trauma]], [[Imposter syndrome]], [[Luck]], [[Happiness]]
+[[Work-life balance]], [[Depression]], [[Fame]], [[Mental health education]], [[Grief]], [[Career growth]], [[Preparation]], [[Communication]], [[Creativity]], [[Friendship]], [[Anxiety]], [[Trauma]], [[Imposter syndrome]], [[Mental health language]], [[Male mental health]]

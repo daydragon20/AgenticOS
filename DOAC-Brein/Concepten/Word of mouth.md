@@ -1,16 +1,17 @@
 ---
 type: concept
-afleveringen: 5
+afleveringen: 6
 ---
 # Word of mouth
 
-*Komt voor in 5 aflevering(en).*
+*Komt voor in 6 aflevering(en).*
 
 ## Hoe gasten het zien
 - Een klant laat zich niet misleiden; een slecht restaurant los je niet op met marketing, je moet het goed maken. — [[0163 - Soho House Founder How I Built The World’s Most Exclusive Club Nick Jones]]
 - Five Guys adverteert niet; groei komt van gasten die zo enthousiast zijn dat ze het doorvertellen. — [[0168 - Building A Business Empire WITHOUT ANY Marketing Five Guys CEO John Eckbe]]
 - Na de eerste golf verspreidt een goed product zich via mond-tot-mondreclame. — [[0188 - Richard Osman The Untold Story Of A TV Legend's Addiction]]
 - Mensen die van iets houden worden je marketingafdeling; beter 100 fans dan een miljoen die het wel aardig vinden. — [[0288 - Airbnb CEO “IT WAS SO DARK WE NEARLY DIED!”. I Was Lonely, Deeply Sad & W]]
+- Hinge groeit via mond-tot-mondreclame omdat goede dates mensen laten praten. — [[0325 - Hinge Dating App CEO Everyone Said Hinge Was A TERRIBLE idea! The 7 Love]]
 
 ## Advies
 - **Los een slecht product niet op met marketing maar maak het product goed.** — Klanten voelen direct of iets goed genoeg is. — [[0163 - Soho House Founder How I Built The World’s Most Exclusive Club Nick Jones]] `20:05`
@@ -24,6 +25,8 @@ afleveringen: 5
 - Zonder advertentieknoppen concentreer je je op wat je kunt doen: geweldig eten en gepassioneerde mensen. Een burger die 'goed' is, verplaatst niets; hij moet zo goed zijn dat mensen het doorvertellen. — [[0168 - Building A Business Empire WITHOUT ANY Marketing Five Guys CEO John Eckbe]] `20:45`
 - Locaties op prominente plekken werken als versneller van mond-tot-mondreclame: veel voetgangers, dus veel eerste proevers die het doorvertellen. — [[0168 - Building A Business Empire WITHOUT ANY Marketing Five Guys CEO John Eckbe]] `19:43`
 - Beter 100 mensen die van je houden dan een miljoen die je wel aardig vinden: fans vertellen het door en worden je marketingafdeling. — [[0288 - Airbnb CEO “IT WAS SO DARK WE NEARLY DIED!”. I Was Lonely, Deeply Sad & W]] `37:32`
+- Hinge koos als North Star het aantal goede dates in plaats van engagement en retentie. Daardoor daalden gebruikers en matches aanvankelijk, maar de app werd veel effectiever, en groei kwam via mond-tot-mondreclame. — [[0325 - Hinge Dating App CEO Everyone Said Hinge Was A TERRIBLE idea! The 7 Love]] `36:17`
+- De beste motivatie voor 'designed to be deleted': als alleen de maatstaf is of mensen op goede dates komen, hoeft de app niet bang te zijn dat gebruikers vertrekken; zolang er singles zijn, blijft de vraag naar een app die echt werkt. — [[0325 - Hinge Dating App CEO Everyone Said Hinge Was A TERRIBLE idea! The 7 Love]] `47:39`
 
 ## Verwant
-[[Leadership]], [[Purpose]], [[Creativity]], [[Innovation]], [[Work-life balance]], [[Relationships]], [[Hard work]], [[Grief]], [[Hiring]], [[Sales]], [[Product-market fit]], [[Delegation]], [[Happiness]], [[Community]], [[Failure]]
+[[Leadership]], [[Purpose]], [[Relationships]], [[Innovation]], [[Creativity]], [[Work-life balance]], [[Product-market fit]], [[Failure]], [[Hiring]], [[Company culture]], [[Delegation]], [[Grief]], [[Sales]], [[Mental model]], [[Happiness]]

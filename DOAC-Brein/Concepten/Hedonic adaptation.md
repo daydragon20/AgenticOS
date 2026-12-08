@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 27
+afleveringen: 28
 ---
 # Hedonic adaptation
 
-*Komt voor in 27 aflevering(en).*
+*Komt voor in 28 aflevering(en).*
 
 ## Hoe gasten het zien
 - We bereiken iets, raken eraan gewend, vervelen ons en jagen iets groters na, zonder eindpunt. — [[0002 - E2 Happiness, Meditation & Weird Wins]]
@@ -32,6 +32,7 @@ afleveringen: 27
 - We wennen aan looks, geld en omstandigheden, dus daarop optimaliseren geeft weinig blijvend geluk. — [[0293 - The Love Expert Why Women Are Addicted To Fk Boys & Why You Should Have A]]
 - We wennen aan wat we hebben; het plezier van vandaag is morgen standaard en we zoeken het volgende. — [[0295 - The Exercise Expert This Popular Lifestyle Is Killing 1 Person Every 33 S]]
 - We wennen aan nieuwe welvaart en technologie; die wordt de nieuwe baseline. — [[0296 - The Savings Expert “Do Not Buy A House!”, How To Turn £100 Into £1.5m Wit]]
+- Prestaties geven een tijdelijk geluksgevoel; geluk moet in elke dag zitten, niet in een volgend doel. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]]
 
 ## Advies
 - **Hang geen geluk aan het najagen van bezit zoals een sportwagen of villa.** — Plezier is vluchtig en vraagt steeds meer, waardoor je een plezierverslaafde wordt. — [[0002 - E2 Happiness, Meditation & Weird Wins]] `08:06`
@@ -44,6 +45,7 @@ afleveringen: 27
 - **Stel geen geluk uit tot een toekomstig doel; geniet van nu.** — Geluk als bestemming is een luchtspiegeling die steeds verschuift. — [[0178 - Lewis Capaldi The Untold Story Of Becoming A Global Superstar At 22]] `1:32:17`
 - **Doe de Laurie Santos-oefening om dankbaar te worden.** — De angst die dat oproept vergroot daarna je waardering. — [[0211 - No.1 Neuroscientist Age 30 to 50 Will Be Your Unhappiest, Here's How To F]] `1:31:06`
 - **Leef nu in plaats van je geluk naar later te schuiven achter een doel.** — Geluk dat altijd in de toekomst ligt blijft daar. — [[0276 - Rainn Wilson I was so unhappy during The Office! (Dwight Schrute)]] `56:07`
+- **Zoek je geluk in elke dag, niet in het volgende hoogtepunt.** — Prestaties geven een tijdelijk geluk; je leven gaat verder en geen hoeveelheid trofeeën levert blijvend geluk. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]] `28:46`
 
 ## Inzichten
 - Geld geeft plezier, en plezier werkt als heroïne: voor dezelfde piek heb je morgen een betere steak nodig, tot er niets beters meer te kopen valt. Zo worden mensen plezierverslaafden; Steven denkt dat hij dat zelf was geworden met een Lamborghini. — [[0002 - E2 Happiness, Meditation & Weird Wins]] `06:46`
@@ -112,6 +114,8 @@ afleveringen: 27
 - Het gemiddelde Amerikaanse huishouden verdient gecorrigeerd voor inflatie twee keer zoveel als in de jaren 50, maar is minder gelukkig. Geld koopt wel geluk tot basisbehoeften gedekt zijn, daarna past men zich aan en vergelijkt men met buren en collega's. — [[0296 - The Savings Expert “Do Not Buy A House!”, How To Turn £100 Into £1.5m Wit]] `16:29`
 - Rockefeller had geen penicilline, Advil, zonnebrand of poliovaccin; toch kunnen we niet zeggen dat we beter leven, want we nemen moderne technologie als nieuwe baseline. Zo zouden ook onze kleinkinderen met dubbel inkomen niet gelukkiger zijn. — [[0296 - The Savings Expert “Do Not Buy A House!”, How To Turn £100 Into £1.5m Wit]] `17:00`
 - De armste 10% van de Amerikanen koopt volgens Housel ± 80% van de loten. Hij legt het uit met hoop: een lot kan het enige zijn dat hoop geeft als je vastzit in een laagbetaalde baan; sigaretten en alcohol kunnen het enige plezier zijn. Wie het systeem oneerlijk vindt, denkt eerder 'ik mag ook valsspelen'. ⚠️ — [[0296 - The Savings Expert “Do Not Buy A House!”, How To Turn £100 Into £1.5m Wit]] `28:54`
+- Ze dacht dat het verzamelen van prestaties (eerste Amerikaan met olympisch judogoud) haar voor altijd gelukkig zou maken; dat werkte niet. Bucketlist-ervaringen vergat ze soms zelfs, en trofeeën kunnen geen blijvend geluk opleveren. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]] `28:15`
+- Geluk moet je elke dag opnieuw voor jezelf maken in het huidige leven; het verleden dicteert de toekomst niet. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]] `28:46`
 
 ## Verwant
-[[Authenticity]], [[Gratitude]], [[Social media]], [[Relationships]], [[Resilience]], [[Anxiety]], [[Purpose]], [[Leadership]], [[Entrepreneurship]], [[Happiness]], [[Depression]], [[Addiction]], [[Money]], [[Identity]], [[Social comparison]]
+[[Authenticity]], [[Relationships]], [[Social media]], [[Resilience]], [[Gratitude]], [[Anxiety]], [[Happiness]], [[Depression]], [[Purpose]], [[Leadership]], [[Entrepreneurship]], [[Addiction]], [[Money]], [[Social comparison]], [[Communication]]

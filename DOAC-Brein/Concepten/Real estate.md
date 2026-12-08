@@ -28,4 +28,4 @@ afleveringen: 4
 - Huren is niet 'geld weggooien': kopen is duurder dan huren en je kunt het verschil beleggen; vermogensopbouw via een huis hoort volgens hem tot het verleden. ⚠️ — [[0635 - Financial Crash Expert Biggest Money Mistake You'll Make, Everyone Gets T]] `01:10:08`
 
 ## Verwant
-[[Artificial intelligence]], [[Social media]], [[Product-market fit]], [[Asset bubble]], [[Cryptocurrency]], [[Diversification]], [[Index fund]], [[Social responsibility]], [[Scaling]], [[Personal branding]], [[Fear of loss]], [[Creator economy]], [[Therapy]], [[Role models]], [[Boundaries]]
+[[Artificial intelligence]], [[Product-market fit]], [[Social media]], [[Diversification]], [[Cryptocurrency]], [[Asset bubble]], [[Index fund]], [[Creator economy]], [[Fame]], [[Intrinsic motivation]], [[Social responsibility]], [[Immigrant mindset]], [[Double standard]], [[Consistency]], [[Boundaries]]

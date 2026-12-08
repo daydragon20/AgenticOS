@@ -1,22 +1,26 @@
 ---
 type: concept
-afleveringen: 4
+afleveringen: 6
 ---
 # Commitment
 
-*Komt voor in 4 aflevering(en).*
+*Komt voor in 6 aflevering(en).*
 
 ## Hoe gasten het zien
 - Geef een relatie volledig in plaats van het einde te verwachten; dat maakt liefde sterker. — [[0061 - Joe Wicks on Addiction, Childhood Trauma, Depression And World Domination]]
 - Commitment-angst kwam voort uit gebrek aan affectie thuis en idee dat relaties een gevangenis zijn. — [[0136 - Lilly Singh My Deepest Insecurities Led To My Greatest Achievements]]
 - Een beslissing nemen en er het beste van maken in plaats van besluiten te vermijden uit angst voor de verkeerde keuze. — [[0142 - Matthew Hussey The Secret To Building A Perfect Relationship]]
 - Emotie opzij zetten, plannen wat moet en het gewoon doen; motivatie volgt de actie. — [[0215 - The Mindset Doctor The Secret Man Behind The World's Top Performers Steve]]
+- Je partner laten weten dat de relatie een levensreis is. — [[0337 - The Gottman Doctors Women Tend to Be More Unhappily Married, 96% Of Non-C]]
+- Een publieke belofte om elkaar te steunen en verantwoordelijk te houden; waardevol als symbool, maar niet noodzakelijk als juridisch contract. — [[0352 - The Divorce Expert 86% of People Who Divorce Remarry! Why Sex Is Causing]]
 
 ## Advies
 - **Geef elke relatie je volle inzet.** — Verwacht het einde niet, dat maakt gelukkig zijn moeilijk. — [[0061 - Joe Wicks on Addiction, Childhood Trauma, Depression And World Domination]] `39:50`
 - **Behandel relatieregels als ideeen en ontwerp een relatie die werkt voor jullie.** — Wat we voor feit houden (hoe vriendschap of relatie eruit moet zien) zijn slechts ideeen. — [[0136 - Lilly Singh My Deepest Insecurities Led To My Greatest Achievements]] `1:14:29`
 - **Kies bewust en investeer in je keuze (settle on) in plaats van te blijven overwegen.** — Wie niet kiest haalt het beste niet uit zijn keuze; plezier komt uit investeren waar je bent. — [[0142 - Matthew Hussey The Secret To Building A Perfect Relationship]] `1:25:59`
 - **Vervang motivatie door commitment.** — Motivatie volgt de actie en commitment houdt langer stand; motivatie is steeds weer opkrikken. — [[0215 - The Mindset Doctor The Secret Man Behind The World's Top Performers Steve]] `1:55:00`
+- **Vertel je partner dat je van haar houdt en raak haar aan.** — Anders is je partner na 5 jaar niet zeker meer van je liefde. — [[0337 - The Gottman Doctors Women Tend to Be More Unhappily Married, 96% Of Non-C]] `36:42`
+- **Stel jezelf de vraag waarom je wilt trouwen voordat je het doet.** — De meeste mensen gaan trouwen omdat 'je dat doet' zonder reden. — [[0352 - The Divorce Expert 86% of People Who Divorce Remarry! Why Sex Is Causing]] `2:05:47`
 
 ## Inzichten
 - Als kind geloofde Joe niet in trouw; sinds hij een gezin heeft, gelooft hij dat een oud echtpaar op een bank mogelijk is en wil hij dat zelf. — [[0061 - Joe Wicks on Addiction, Childhood Trauma, Depression And World Domination]] `31:04`
@@ -32,9 +36,14 @@ afleveringen: 4
 - Zodra hij en zijn verloofde besloten in LA te blijven begonnen ze in het huis te investeren (planten, muur); wie vastlegt waar hij is, haalt er meer plezier uit. — [[0142 - Matthew Hussey The Secret To Building A Perfect Relationship]] `1:28:36`
 - Het veranderingsdriehoek-model: een grote beloning of pijn, psychologisch inzicht (psychological mindedness) en commitment. — [[0215 - The Mindset Doctor The Secret Man Behind The World's Top Performers Steve]] `1:43:09`
 - Motivatie komt van de chimp en is moeilijk vol te houden; commitment (emotie opzij, plannen, doen) werkt beter en motivatie volgt de actie. — [[0215 - The Mindset Doctor The Secret Man Behind The World's Top Performers Steve]] `1:54:29`
+- Mogelijke oorzaken van minder langdurige verbintenis: ouders die scheidden, en carrière die voor vrouwen even belangrijk is geworden als voor mannen. — [[0337 - The Gottman Doctors Women Tend to Be More Unhappily Married, 96% Of Non-C]] `01:31:23`
+- Verraad (elke vorm, niet alleen seksueel, bijv. met familie tegen je partner samenspannen) ligt volgens de Love Lab aan de basis van elke mislukte relatie en moet genezen worden. — [[0337 - The Gottman Doctors Women Tend to Be More Unhappily Married, 96% Of Non-C]] `01:44:28`
+- Een prenup is niet bedoeld als uitgang maar als een afspraak waarmee je beiden niet kapot uit de relatie komt. Sexton vergelijkt het met levensverzekering: je hoopt dat je het niet nodig hebt. Hij vindt het romantisch: 'ik wil niet dat je bij me blijft omdat je niet wilt scheiden'. — [[0352 - The Divorce Expert 86% of People Who Divorce Remarry! Why Sex Is Causing]] `21:15`
+- Ongemak nu inwisselen voor echte verbinding is vergelijkbaar met trainen: het eerste gym-bezoek doet pijn maar levert op termijn grote waarde. Een partner die je kunt vasthouden in angst is het waard. — [[0352 - The Divorce Expert 86% of People Who Divorce Remarry! Why Sex Is Causing]] `48:21`
+- Vraag je af voor welk probleem het huwelijk de oplossing is en of je dat probleem hebt. Als de reden 'ik hou van hem' is, is dat geen reden tot een juridische status. Een publieke belofte heeft waarde als sociale verantwoording, maar de rest kun je ook zonder de overheid. ⚠️ — [[0352 - The Divorce Expert 86% of People Who Divorce Remarry! Why Sex Is Causing]] `2:05:47`
 
 ## Protocollen
 - **Commitment in plaats van motivatie**: Zet emotie opzij → Plan wat er moet gebeuren → Zeg tegen je chimp dat hij mee mag, maar je begint nu → Begin; motivatie volgt de actie → Stop als je lichaam het vraagt — [[0215 - The Mindset Doctor The Secret Man Behind The World's Top Performers Steve]] `1:55:00`
 
 ## Verwant
-[[Purpose]], [[Empathy]], [[Authenticity]], [[Trauma]], [[Ego]], [[Forgiveness]], [[Hedonic adaptation]], [[Intrinsic motivation]], [[Self-esteem]], [[Social media]], [[Motivation]], [[Trust]], [[Connection]], [[Burnout]], [[Relationships]]
+[[Communication]], [[Empathy]], [[Purpose]], [[Authenticity]], [[Trauma]], [[Trust]], [[Forgiveness]], [[Mindfulness]], [[Relationships]], [[Ego]], [[Intrinsic motivation]], [[Social comparison]], [[Hedonic adaptation]], [[Motivation]], [[Parenting]]

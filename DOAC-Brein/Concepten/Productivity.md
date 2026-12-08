@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 8
+afleveringen: 9
 ---
 # Productivity
 
-*Komt voor in 8 aflevering(en).*
+*Komt voor in 9 aflevering(en).*
 
 ## Hoe gasten het zien
 - Je tijd goed gebruiken voor betekenisvolle dingen en voor geluk, niet puur economische output. — [[0093 - Productivity Expert How To Finally Stay Productive Ali Abdaal]]
@@ -20,6 +20,7 @@ afleveringen: 8
 - **Bereid de avond ervoor je volgende dag voor.** — Geeft een kader voor de dag en neemt wrijving weg. — [[0189 - Whoop Founder How I Built A $3.6 BILLION Company & BEAT Apple! Will Ahmed]] `40:46`
 - **Als bedrijf: prioriteer slaap van medewerkers.** — Het levert productiviteit en minder ziekteverzuim op. — [[0228 - Matthew Walker The World’s No.1 Sleep Expert (The 6 Sleep Hacks You NEED!]] `35:40`
 - **Spreek bij een nieuw project of partnerschap af wat je levert, en wees duidelijk over verwachtingen.** — Verwachtingen zijn de wortel van onvrede in zaken en relaties. — [[0255 - Yung Pueblo How To Let Go Of The Past, Connect With The Present, & Expand]] `1:24:31`
+- **Stel jezelf een expliciet welzijnsdoel naast je resultaatdoel.** — Zo kun je het langer en effectiever volhouden. — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `30:15`
 - **Wees je eigen belangrijkste bezit: verkoop jezelf beter.** — De top verdient een veelvoud van het gemiddelde. — [[0602 - Ray Dalio I Predicted The 2008 Crash, I Know What Comes Next]] `24:05`
 - **Maak je werk en je passie dezelfde zaak, maar vergeet het geld niet.** — Voorbij het basisniveau is er weinig verband tussen inkomen en geluk. — [[0602 - Ray Dalio I Predicted The 2008 Crash, I Know What Comes Next]] `49:34`
 - **Zet AI-agents in voor saaie taken en nieuwe mogelijkheden.** — Je doet dingen die je anders nooit deed en houdt tijd voor werk op hoger niveau. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]] `41:36`
@@ -37,6 +38,9 @@ afleveringen: 8
 - Onderslapen werknemers nemen gemiddeld 11 extra ziektedagen en gebruiken ongeveer 80% meer zorg; ook obesitas, diabetes, hart- en vaatziekten en psychische klachten nemen toe. ⚠️ — [[0228 - Matthew Walker The World’s No.1 Sleep Expert (The 6 Sleep Hacks You NEED!]] `47:33`
 - In een samenleving gericht op snelheid is langzaam gaan een radicale daad; je moet leven op je eigen tempo, en het kapitalisme jaagt materiële groei aan, geen innerlijke. — [[0255 - Yung Pueblo How To Let Go Of The Past, Connect With The Present, & Expand]] `1:18:48`
 - Bij nieuwe projecten geeft hij geen uren op maar zegt wat hij kan opleveren, en werkt alleen als gelijkwaardige partner, nooit met een baas. — [[0255 - Yung Pueblo How To Let Go Of The Past, Connect With The Present, & Expand]] `1:23:28`
+- Echte productiviteit zit in bijvoorbeeld één rustig uur in de ochtend (het perfecte e-mailtje, de perfecte call, een concept voor je boek, of koffie met je partner) en niet in de uren waarin je gewoon verbruikt wordt. — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `23:28`
+- Mo beweert dat 80% van wat je op werk doet, bedoeld is om te laten zien dat je er bent; slechts 20% haalt echt de cijfers. Je kunt 100-110% van je target halen met minimale inspanning, eerlijk naar je werkgever. ⚠️ — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `29:12`
+- Bij Google stuurde Mo in 12 jaar maar vier e-mails zelf: wie een mail start krijgt er een berg terug. Zaken regelde hij met telefoon, wandelgesprekken, wekelijkse reviews en menselijk contact; bijna niets hoeft de flow in het weekend te onderbreken en kan wachten tot het maandagoverleg. — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `24:31`
 - Als je weinig hebt, is jezelf je enige bezit; inkomen volgt productiviteit en een kleine extra investering in vaardigheid kan grote meerwaarde geven, omdat de top premies krijgt die een veelvoud van het gemiddelde zijn. — [[0602 - Ray Dalio I Predicted The 2008 Crash, I Know What Comes Next]] `23:34`
 - Vaardigheden worden in verschillende industrieen heel verschillend gewaardeerd; dezelfde vaardigheid (rijden) levert als Uber-chauffeur en als chauffeur van Dalio iets anders op (Steven's voorbeeld). — [[0602 - Ray Dalio I Predicted The 2008 Crash, I Know What Comes Next]] `26:10`
 - Geluk heeft weinig verband met geld voorbij het basisniveau; je 'pull' en natuur tellen, maar geld mag je niet vergeten. — [[0602 - Ray Dalio I Predicted The 2008 Crash, I Know What Comes Next]] `49:03`
@@ -44,4 +48,4 @@ afleveringen: 8
 - AI-agents nemen vervelend werk over; Cuban las voor het eerst in 25 jaar weer non-fictie. Agents maken meer mogelijk, wat nieuwe business en nieuwe banen oplevert. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]] `41:04`
 
 ## Verwant
-[[Meditation]], [[Identity]], [[Gratitude]], [[Company culture]], [[Emotional regulation]], [[Parenting]], [[Sleep]], [[Focus]], [[Happiness]], [[Self-awareness]], [[Entrepreneurship]], [[Creativity]], [[Decision making]], [[Innovation]], [[Authenticity]]
+[[Parenting]], [[Gratitude]], [[Meditation]], [[Sleep]], [[Focus]], [[Entrepreneurship]], [[Emotional regulation]], [[Creativity]], [[Resilience]], [[Company culture]], [[Burnout]], [[Stress]], [[Identity]], [[Self-awareness]], [[Happiness]]

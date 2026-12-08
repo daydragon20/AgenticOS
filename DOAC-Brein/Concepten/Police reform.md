@@ -19,4 +19,4 @@ afleveringen: 1
 - **Politiecultuur hervormen na schandalen**: Vervang leiding die het probleem niet ziet door een hervormer → Laat een externe beoordelaar onderzoeken en publiceer de bevindingen → Verander de regels zodat dubieuze agenten makkelijker ontslagen kunnen worden → Stel een meldlijn in voor agenten → Verscherp screening en vetting → Zet een antimisbruik- en corruptie-eenheid op → Controleer alle klachten van de afgelopen tien jaar op gemiste signalen — [[0216 - Sadiq Khan Why Are Police Officers Attacking Women How Safe Are We REALLY]] `36:18`
 
 ## Verwant
-[[Mentoring]], [[Islamophobia]], [[Grief]], [[Role model]], [[Public health approach to crime]], [[Leadership]], [[Authenticity]], [[Collective responsibility]], [[Online abuse]], [[Work-life balance]], [[Public service]], [[Mental fitness]], [[Family support]], [[Emotion vs logic]], [[Work ethic]]
+[[Air quality]], [[Grief]], [[Exercise]], [[Mentoring]], [[Communication]], [[Authenticity]], [[Islamophobia]], [[Leadership]], [[Collective responsibility]], [[Emotion vs logic]], [[Work-life balance]], [[Remote work]], [[Terrorism response]], [[Depression]], [[Online abuse]]

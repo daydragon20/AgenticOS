@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 17
+afleveringen: 18
 ---
 # Self-compassion
 
-*Komt voor in 17 aflevering(en).*
+*Komt voor in 18 aflevering(en).*
 
 ## Hoe gasten het zien
 - Jezelf behandelen zoals je een kind of huisdier zou behandelen; sta aan je eigen kant. — [[0108 - Mel Robbins This One Hack Will Unlock Your Happier Life]]
@@ -21,6 +21,7 @@ afleveringen: 17
 - Je eigen gedrag in het verleden begrijpen als de beste poging met de tools die je toen had. — [[0224 - Lucy Hale Opens Up For The First Time About Eating Disorders, Relationshi]]
 - Zelfcompassie dempt de ontstekingsreactie op stress. — [[0231 - The Food Doctor The 4 Foods You MUST Avoid If You Want To Be Healthy! - D]]
 - Jezelf zien en niet aan eigen oordelen vastzitten; voorkomt dat de mening van anderen je raakt. — [[0289 - Doctor Gabor Mate I Regret My Interview With Prince Harry! The Shocking L]]
+- Zelfmedeleven geeft meer verantwoordelijkheid en verandering dan zelfkastijding. — [[0332 - The Relationship Therapist This Statistically Is The Best Age To Get Marr]]
 - Wees mild voor eigen fouten in een digitaal geheugen dat niets vergeet, en geef die mildheid door aan anderen. — [[0623 - Are We Living In A Managed Reality The Truth About AI, Iran & Human Extin]]
 
 ## Advies
@@ -54,6 +55,7 @@ afleveringen: 17
 - **Vraag om hulp als je er niet uit komt.** — Iedereen wordt geboren met behoefte aan hulp; hulp vragen is moedig (Charlie Mackesy: 'Help'). — [[0289 - Doctor Gabor Mate I Regret My Interview With Prince Harry! The Shocking L]] `12:31`
 - **Leer jezelf zien: merk op waar je jezelf niet ziet.** — Als je jezelf ziet, raakt het gebrek aan zien door anderen je minder. — [[0289 - Doctor Gabor Mate I Regret My Interview With Prince Harry! The Shocking L]] `01:15:49`
 - **Definieer je doelen en vergelijk ze met hoe je je tijd werkelijk besteedt.** — Echte intenties blijken uit gedrag, niet uit wat je zegt. — [[0289 - Doctor Gabor Mate I Regret My Interview With Prince Harry! The Shocking L]] `01:34:49`
+- **Heb zelfmedeleven in plaats van jezelf af te kraken.** — Het geeft meer verantwoordelijkheid dan zelfkastijding. — [[0332 - The Relationship Therapist This Statistically Is The Best Age To Get Marr]] `01:18:03`
 - **Wees mild voor je eigen fouten en geef die mildheid door.** — In een digitaal geheugen dat niets vergeet stapelen fouten zich op. — [[0623 - Are We Living In A Managed Reality The Truth About AI, Iran & Human Extin]] `1:51:20`
 
 ## Inzichten
@@ -99,6 +101,7 @@ afleveringen: 17
 - Je hoeft sociale media niet te verlaten maar wel je gehechtheid eraan: gebruiken zonder dat het jou gebruikt, zoals niet de reacties lezen. — [[0289 - Doctor Gabor Mate I Regret My Interview With Prince Harry! The Shocking L]] `01:17:21`
 - Een goede relatie vraagt dat je alleen kunt zijn zonder eenzaam te zijn; niemand kan je van buitenaf vullen. Als verliefdheid slijt en je afhankelijkheid ontdekt, wordt de ander je vijand. — [[0289 - Doctor Gabor Mate I Regret My Interview With Prince Harry! The Shocking L]] `01:23:33`
 - Je echte intenties zie je niet in wat je zegt maar in hoe je leeft: Maté zei dat hij het geluk van zijn kinderen wilde, maar als workaholic-arts diende hij vooral zijn eigen belangrijkheid. — [[0289 - Doctor Gabor Mate I Regret My Interview With Prince Harry! The Shocking L]] `01:36:21`
+- Zelfkastijding helpt niet; zelfmedeleven geeft meer verantwoordelijkheid, zoals je een kind dat een toets verknalde helpt in plaats van uitschreeuwt. — [[0332 - The Relationship Therapist This Statistically Is The Best Age To Get Marr]] `01:18:03`
 
 ## Protocollen
 - **High Five Habit (ochtend)**: Poets je tanden → Leg de tandenborstel neer en kijk jezelf in de ogen in de spiegel → Steek je hand op en geef jezelf een high five → Ga je dag in met het besef dat je je eigen rug dekt (woorden zijn niet nodig) — [[0108 - Mel Robbins This One Hack Will Unlock Your Happier Life]] `1:03:56`
@@ -109,4 +112,4 @@ afleveringen: 17
 - **Gesprek met je trek (vriendelijk en vastberaden)**: Verwacht dat je lichaam protesteert bij het wegvallen van de beloning → Erken het gevoel met begrip → Blijf bij je besluit → Herhaal dit tot het gemakkelijker wordt — [[0222 - Behaviour Change Scientist How I Lost 120lbs With Kindness Shahroo Izadi]] `33:10`
 
 ## Verwant
-[[Trauma]], [[Authenticity]], [[Leadership]], [[Social media]], [[Resilience]], [[Purpose]], [[Relationships]], [[Stress]], [[Imposter syndrome]], [[Burnout]], [[Gratitude]], [[Self-esteem]], [[Depression]], [[Parenting]], [[Work-life balance]]
+[[Trauma]], [[Social media]], [[Authenticity]], [[Leadership]], [[Resilience]], [[Purpose]], [[Relationships]], [[Stress]], [[Imposter syndrome]], [[Burnout]], [[Gratitude]], [[Self-esteem]], [[Depression]], [[Loneliness]], [[Vulnerability]]

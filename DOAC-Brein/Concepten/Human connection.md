@@ -31,4 +31,4 @@ afleveringen: 5
 - Intelligentie lost niet alles op: Einstein zou in de jungle in drie minuten gegeten worden. De mens floreerde door samenwerking en ruilen, ook van immateriële zaken zoals een knuffel of veiligheid. — [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]] `53:57`
 
 ## Verwant
-[[Social media]], [[Purpose]], [[Confidence]], [[Intrinsic motivation]], [[Authenticity]], [[Identity]], [[Grief]], [[Mental health]], [[Anxiety]], [[Labels]], [[Happiness]], [[Stress]], [[Mindfulness]], [[Regret]], [[Creativity]]
+[[Social media]], [[Mental health]], [[Purpose]], [[Authenticity]], [[Confidence]], [[Stress]], [[Regret]], [[Happiness]], [[Labels]], [[Mindfulness]], [[Anxiety]], [[Intrinsic motivation]], [[Grief]], [[Identity]], [[Relationships]]

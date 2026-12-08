@@ -19,4 +19,4 @@ afleveringen: 2
 - Willpower is volgens de replicatie door Carol Dweck geen beperkte bron; alleen mensen die geloven dat willpower opraakt, ervaren ego-depletie. Zelfbeperkende overtuigingen sturen je gedrag. — [[0249 - No.1 Habit & Procrastination Expert We've Got ADHD Wrong! Break Any Habit]] `36:06`
 
 ## Verwant
-[[Burnout]], [[Loneliness]], [[Autonomy]], [[Default mode network]], [[Affect]], [[Team size]], [[Employee engagement]], [[Meaning and purpose]], [[Creativity]], [[Career]], [[Content moderation]], [[Social connection]], [[Childhood trauma]], [[Regulation]], [[Collective effervescence]]
+[[Loneliness]], [[Burnout]], [[Content moderation]], [[Social connection]], [[Creativity]], [[Career]], [[Childhood trauma]], [[Resilience]], [[Autonomy]], [[Collective effervescence]], [[Remote work]], [[Meaning and purpose]], [[Happiness]], [[Decision fatigue]], [[Employee engagement]]

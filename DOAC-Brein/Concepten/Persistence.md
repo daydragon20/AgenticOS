@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 9
+afleveringen: 10
 ---
 # Persistence
 
-*Komt voor in 9 aflevering(en).*
+*Komt voor in 10 aflevering(en).*
 
 ## Hoe gasten het zien
 - Hard werk, geluk en natuurlijk talent plus kansen grijpen en leren van fouten zijn de ingrediënten voor succes. — [[0109 - Russell Howard How To Laugh Through Fear, Anxiety & Imposter Syndrome]]
@@ -41,6 +41,8 @@ afleveringen: 9
 - Falen is een gave en een onvermijdelijk deel van het leven; de angst ervoor is vooral angst voor wat anderen denken. De band Anvil werd na decennia falen alsnog groot door een documentaire. — [[0306 - Casey Neistat (The Untold Story) I was a homeless dad at 15 & had $200k d]] `25:21`
 - Neistat noemt zijn belangrijkste advies 'geduld' in plaats van 'volharding', omdat inspiratie romantiseert terwijl falen jaar in jaar uit vernederend, pijnlijk en ongeglamoureus is. — [[0306 - Casey Neistat (The Untold Story) I was a homeless dad at 15 & had $200k d]] `28:58`
 - Het belangrijkste dat hij als 19-jarige wilde horen: niemand geeft om je. Wie dat accepteert als creatief, is volledig vrij en doet wat klopt; dan wordt je beter en komt volharding samen met kans. — [[0306 - Casey Neistat (The Untold Story) I was a homeless dad at 15 & had $200k d]] `1:37:50`
+- Hij vroeg zijn baas om 5.000 pond voor een video en promotie van zijn eerste single, ook toen het label werd gesloten, en bleef het weekend aandringen tot hij ja kreeg. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `30:51`
+- Peter Waterman was het belangrijkste moment van zijn carriere; hij kwam bijna elke dag langs in zijn studio, zette thee en keek hoe hij werkte, anderhalf jaar lang. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `46:34`
 - Zijn CIA- en SEAL-ervaring leerde hem dat er altijd een manier is om te winnen: wees creatief, reverse-engineer het doel en blijf volhouden. — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]] `1:37:06`
 - Zijn kernprincipe: wie de concurrentie uitwerkt wint. Hij leerde dat in landschapsverzorging, sneeuwscheppen en verkoop: meer en goedkoper doen dan volwassenen met dezelfde middelen. — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]] `1:00:45`
 - Hij behandelde comedy als een echte baan: acht uur per dag, zeven dagen per week, in de overtuiging dat concurrenten dat niet kunnen bijbenen. — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]] `1:02:54`
@@ -52,4 +54,4 @@ afleveringen: 9
 - **Katt's 100-steden-methode voor een nieuwe uurshow**: Schrijf een uur nieuw materiaal → Toer 100 steden in west, oost, noord en zuid → Schrap wat niet grappig genoeg is en herschrijf wat bijna werkt → Na 100 steden: schaal naar wereldwijd → Schrijf direct daarna het volgende uur en begin opnieuw — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]] `1:07:04`
 
 ## Verwant
-[[Purpose]], [[Creativity]], [[Entrepreneurship]], [[Happiness]], [[Parenting]], [[Therapy]], [[Leadership]], [[Work-life balance]], [[Grief]], [[Imposter syndrome]], [[Social media]], [[Anxiety]], [[Decision making]], [[Resilience]], [[Gratitude]]
+[[Purpose]], [[Creativity]], [[Entrepreneurship]], [[Happiness]], [[Parenting]], [[Work-life balance]], [[Therapy]], [[Grief]], [[Leadership]], [[Social media]], [[Resilience]], [[Authenticity]], [[Imposter syndrome]], [[Patience]], [[Anxiety]]

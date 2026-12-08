@@ -16,4 +16,4 @@ afleveringen: 1
 - Huizen en meergezinswoningen staan er slecht voor en zijn goedkoop geprijsd voor langetermijnbeleggers met een horizon van meerdere jaren; huizenprijzen zijn niet gedaald zoals rentes stegen, dus 'het hangt van de prijs af'. — [[0638 - AI Bubble JPMorgan's Michael Cembalest on the Risk of a Market Crash]] `1:40:07`
 
 ## Verwant
-[[Recession]], [[Retirement savings rate]], [[Means testing]], [[Commodity prices]], [[Kessler effect]], [[AI capex boom]], [[Europe economy]], [[Reserve currency]], [[Labor market AI impact]], [[Credit spread]], [[Token routing]], [[Sports betting]], [[Cost of capital]], [[Cash vs bonds]], [[Circular financing]]
+[[Healthcare stocks]], [[Free cash flow]], [[Token routing]], [[Circular financing]], [[Neocloud]], [[Total factor productivity]], [[Nvidia]], [[Commodity prices]], [[Reserve currency]], [[Retirement savings rate]], [[Sports betting]], [[Cost of capital]], [[Labor market AI impact]], [[Kessler effect]], [[Credit spread]]

@@ -26,4 +26,4 @@ afleveringen: 3
 - Je aard (avontuurlijk, conceptueel, concreet) is deels aangeboren, deels geleerd; zoek de match tussen je aard en je pad. — [[0602 - Ray Dalio I Predicted The 2008 Crash, I Know What Comes Next]] `50:07`
 
 ## Verwant
-[[Career]], [[Trauma]], [[Addiction]], [[Dominance game]], [[Competition]], [[Social genomics]], [[Marketing]], [[Habits]], [[Creativity]], [[Leadership]], [[Virtue dominance game]], [[Mental health]], [[Spirituality]], [[Self-esteem]], [[Rivalry]]
+[[Career]], [[Trauma]], [[Addiction]], [[Competition]], [[Mental health]], [[Individualism]], [[Loneliness]], [[Male suicide]], [[Self-acceptance]], [[Social genomics]], [[Communication]], [[Social connection]], [[Rivalry]], [[Virtue dominance game]], [[Virtue game]]

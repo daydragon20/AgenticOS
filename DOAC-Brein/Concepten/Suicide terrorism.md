@@ -23,4 +23,4 @@ afleveringen: 2
 - Pape schat dat de kans dat de vliegtuigpoging een zelfmoordaanslag was gestegen is van 75% naar 90%, omdat de poging tot overname pas kwam toen het toestel dicht bij Tel Aviv was, buiten bereik van Israelische jagers. ⚠️ — [[0630 - Iran War Expert If This Escalation Continues, 2027 Will Be Devastating!]] `38:02`
 
 ## Verwant
-[[Air power]], [[Escalation trap]], [[Strait of Hormuz]], [[Midterm elections]], [[Domestic political violence]], [[Geopolitics]], [[Oil supply shock]], [[Regional hegemon]], [[Strategic Petroleum Reserve]], [[Balance of power]], [[Refining capacity]], [[Asymmetric warfare]], [[War powers]], [[Military occupation]], [[Insurrection Act]]
+[[Strait of Hormuz]], [[Air power]], [[Escalation trap]], [[Midterm elections]], [[Oil supply shock]], [[Asymmetric warfare]], [[Regional hegemon]], [[War powers]], [[Balance of power]], [[Geopolitics]], [[Refining capacity]], [[Domestic political violence]], [[Strategic Petroleum Reserve]], [[Military occupation]], [[Checks and balances]]

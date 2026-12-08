@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 21
+afleveringen: 22
 ---
 # People pleasing
 
-*Komt voor in 21 aflevering(en).*
+*Komt voor in 22 aflevering(en).*
 
 ## Hoe gasten het zien
 - Je waarde baseren op het gelukkig maken van anderen, wat leidt tot conflictvermijding, uitbuiting en niet weten wie je zelf bent. — [[0077 - Elizabeth Day Opens Up About Heartbreak, Miscarriage & Failure]]
@@ -27,6 +27,7 @@ afleveringen: 21
 - Je eigen authenticiteit opgeven om gewaardeerd te blijven; ontstaat in de kindertijd als overlevingsstrategie en is daarna je tweede natuur. — [[0289 - Doctor Gabor Mate I Regret My Interview With Prince Harry! The Shocking L]]
 - Kates patroon van anderen voorrang geven en zichzelf verwaarlozen; Blueprint maakte dit zichtbaar. — [[0297 - The Anti-Ageing Expert I Have The Erection Of An 18 Year Old!, This Food]]
 - Een patroon waarin iemand zijn waarde ontleent aan goedkeuring van anderen; bij Henry begonnen met het willen plezieren van zijn vader. — [[0314 - Thierry Henry (EXCLUSIVE) I Cried Every Single Day, Dealing With Depressi]]
+- Gedrag voortgekomen uit angst om afgewezen of belachelijk gemaakt te worden; grenzen zetten is het antwoord. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]]
 
 ## Advies
 - **Zeg eerlijk nee en zeg wat je voelt in plaats van te pleasen.** — Een echt 'ja' heeft betekenis en je voorkomt conflictvermijding en ongemerkt opgebouwde onvrede. — [[0077 - Elizabeth Day Opens Up About Heartbreak, Miscarriage & Failure]] `27:57`
@@ -50,6 +51,7 @@ afleveringen: 21
 - **Beantwoord de vier vragen van Maté om nee zeggen te leren.** — Pleasen kost energie, geeft wrok en ziekte; je ontdekt wie je echte vrienden zijn. — [[0289 - Doctor Gabor Mate I Regret My Interview With Prince Harry! The Shocking L]] `53:35`
 - **Stop en kijk naar je data als je lichaam signalen geeft, in plaats van jezelf te forceren om anderen te imponeren.** — Kate's mensen-pleasen liet haar tegen haar lichaam in gaan. — [[0297 - The Anti-Ageing Expert I Have The Erection Of An 18 Year Old!, This Food]] `1:19:26`
 - **Zorg eerst voor jezelf, dan voor anderen.** — Je functioneert beter en kunt dan meer betekenen voor anderen. — [[0297 - The Anti-Ageing Expert I Have The Erection Of An 18 Year Old!, This Food]] `1:13:12`
+- **Zet grenzen als je jezelf ongemakkelijk moet maken om iemand te plezieren.** — People-pleasing voortkomend uit trauma. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `15:13`
 
 ## Inzichten
 - Als vrouw opgegroeid in de jaren 80 en 90 geloofde Elizabeth dat haar waarde afhing van het gelukkig maken van anderen; ze had van 19 tot 36 jaar aaneengesloten relaties met een gat van hooguit een maand, omdat ze zonder ander niet wist wie ze was. — [[0077 - Elizabeth Day Opens Up About Heartbreak, Miscarriage & Failure]] `21:16`
@@ -116,9 +118,10 @@ afleveringen: 21
 - Hij vierde zijn goals nooit maar glimlachte bij elke assist, omdat hij blij was als hij een ander plezierde. — [[0314 - Thierry Henry (EXCLUSIVE) I Cried Every Single Day, Dealing With Depressi]] `47:55`
 - Steven wijst erop dat mensen die ouders willen plezieren vaak empathisch en mensenpleaser worden, vergelijkbaar met komieken die hun depressieve ouder wilden laten lachen. — [[0314 - Thierry Henry (EXCLUSIVE) I Cried Every Single Day, Dealing With Depressi]] `48:58`
 - Hij blijft mensen plezieren; hij ziet het als een goede ruil zolang hij zijn eigen geluk niet vergeet. — [[0314 - Thierry Henry (EXCLUSIVE) I Cried Every Single Day, Dealing With Depressi]] `1:48:26`
+- Het misbruik werkt door als people-pleasing: hij liet het gebeuren om niet uitgemaakt te worden voor lelijk. Grenzen zetten is nodig als jezelf ongemakkelijk maken de enige manier is om iemand te plezieren. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `14:41`
 
 ## Protocollen
 - **Vier vragen om nee te leren zeggen**: Vraag je af: waar in mijn leven zeg ik geen nee terwijl nee gezegd wil worden? → Welk geloof zit achter het niet nee zeggen (bijv. ik wil de ander niet teleurstellen, ik ben afhankelijk van zijn liking)? → Waar heb ik dit geloof geleerd (als kind afhankelijk van ouders)? → Wie zou ik zijn zonder dit geloof? → Herhaal dit regelmatig en oefen. — [[0289 - Doctor Gabor Mate I Regret My Interview With Prince Harry! The Shocking L]] `53:35`
 
 ## Verwant
-[[Therapy]], [[Social media]], [[Relationships]], [[Parenting]], [[Trauma]], [[Authenticity]], [[Boundaries]], [[Vulnerability]], [[Resilience]], [[Self-awareness]], [[Anxiety]], [[Creativity]], [[Loneliness]], [[Communication]], [[Purpose]]
+[[Therapy]], [[Relationships]], [[Social media]], [[Parenting]], [[Authenticity]], [[Trauma]], [[Boundaries]], [[Resilience]], [[Vulnerability]], [[Anxiety]], [[Gratitude]], [[Self-awareness]], [[Grief]], [[Loneliness]], [[Communication]]

@@ -12,4 +12,4 @@ afleveringen: 1
 - Geld was nooit een drijfveer. Hij liet prime-time-tv en veel geld achter om documentaires te maken, en liet ook Radio 1 los toen hij niet meer leerde. — [[0090 - Reggie Yates Reveals The Secret To Staying Driven & Reaching Your Potenti]] `1:00:18`
 
 ## Verwant
-[[Vaderschap]], [[Therapie]], [[Manifesteren]], [[Ego]], [[Klasse]], [[Hechting]], [[Vergeving]], [[Mentale gezondheid]], [[Mentorschap]], [[Zelfliefde]], [[Teambuilding]], [[Intentie versus impact]], [[Impostersyndroom]], [[Zelfkennis]], [[Geluk]]
+[[Zelfkennis]], [[Relatie]], [[Klasse]], [[Ego]], [[Roem]], [[Identiteit]], [[Trigger]], [[Leiderschap]], [[Zelfliefde]], [[Shadow work]], [[Therapie]], [[Familie en cultuur]], [[Carrière]], [[Manifesteren]], [[Ouderlijke invloed]]

@@ -40,4 +40,4 @@ afleveringen: 4
 - **Vier stappen van verandering**: Theoretisch: ik begrijp het. → Betekenisvol: het raakt me. → Praktisch: hoe pas ik het toe in mijn leven. → Toepasbaar: ik doe het. — [[0119 - Jay Shetty The 3 Simple Things A Happy Life Needs]] `1:14:30`
 
 ## Verwant
-[[Sleep]], [[Stress]], [[Meditation]], [[Breathwork]], [[Solitude]], [[Self-awareness]], [[Loneliness]], [[REM sleep]], [[Identity]], [[Caffeine]], [[Circadian rhythm]], [[Vitamin D]], [[Longevity]], [[Exercise]], [[Mindset]]
+[[Sleep]], [[Stress]], [[Loneliness]], [[Self-awareness]], [[Solitude]], [[Meditation]], [[Breathwork]], [[Circadian rhythm]], [[Caffeine]], [[Vitamin D]], [[REM sleep]], [[Identity]], [[Exercise]], [[Longevity]], [[Perspective shift]]

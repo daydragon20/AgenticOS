@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 26
+afleveringen: 28
 ---
 # Fame
 
-*Komt voor in 26 aflevering(en).*
+*Komt voor in 28 aflevering(en).*
 
 ## Hoe gasten het zien
 - Faam vanaf 14 jaar: je krijgt veel externe controle, weinig vrijheid en een prijs die je pas later ziet. — [[0083 - Liam Payne Opens Up About His Darkest Moments, Failed Relationships & Ent]]
@@ -28,6 +28,7 @@ afleveringen: 26
 - Miljoenen mensen die haar adviezen volgen voelt onnatuurlijk en soms eng. — [[0234 - Alex Cooper The World's No.1 Female Podcaster Finally Opens Up! (Call Her]]
 - Roem plus aandacht die zijn gevoel van defect-zijn niet oploste en de val versnelde. — [[0261 - JACKASS Star Steve-O A SHOCKING Story Of Unaddressed Childhood Trauma, 3-]]
 - Faam is vreemd en onbegrijpelijk voor wie het niet heeft; als bijproduct prima, als doel narcistisch en leeg. — [[0306 - Casey Neistat (The Untold Story) I was a homeless dad at 15 & had $200k d]]
+- Plotselinge bekendheid voelt overweldigend; Russ heeft snel een lege sociale batterij en wil afstand. — [[0347 - Russ Cook (Hardest Geezer) I Haven't Told The Whole Truth About Africa!,]]
 - Naarmate succes groeit, groeit twijfel of een partner van de persoon houdt of van het sterrenimago. — [[0618 - Druski They're Lying To You About Overnight Success!]]
 
 ## Advies
@@ -140,6 +141,8 @@ afleveringen: 26
 - Faam is onbegrijpelijk voor wie haar niet kent. Als bijproduct van je werk prima, maar wie faam als doel heeft, wordt een narcistische reality-ster die niets bijdraagt aan de wereld. — [[0306 - Casey Neistat (The Untold Story) I was a homeless dad at 15 & had $200k d]] `53:16`
 - Roem werd zo groot dat ze moesten verhuizen naar een gebouw met beveiliging; hij kon niet naar buiten zonder te worden belaagd. Zijn verhuizing naar LA was een ontsnappingspoging die faalde. — [[0306 - Casey Neistat (The Untold Story) I was a homeless dad at 15 & had $200k d]] `1:23:23`
 - Zijn ideaal is Tarantino: jaren verdwijnen en dan een film uitbrengen; weinig weten over de maker maar alles over het werk. Het verkopen van zijn persoonlijkheid samen met zijn kunst haalt zijn hoofd door elkaar. — [[0306 - Casey Neistat (The Untold Story) I was a homeless dad at 15 & had $200k d]] `1:42:56`
+- Na de finish was hij overweldigd door aandacht; zijn sociale batterij loopt snel leeg en hij wil alleen zijn. Het London Marathon en de menigte gaven te veel prikkels. — [[0347 - Russ Cook (Hardest Geezer) I Haven't Told The Whole Truth About Africa!,]] `1:51:21`
+- Aan One Direction zei hij dat klagen over paparazzi, privacy en lange uren niet kan, want het hoort erbij; het is het waard. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `1:53:29`
 - Naarmate je succesvoller wordt, groeit de twijfel of een partner van de persoon houdt of van het beroemde imago. — [[0618 - Druski They're Lying To You About Overnight Success!]] `21:13`
 - Het keerpunt was Drake die hem in de video Laugh Now Cry Later zette: daarna namen merken hem serieus en werden deals transactioneel in plaats van gratis kleding. — [[0618 - Druski They're Lying To You About Overnight Success!]] `1:08:31`
 - Beroemd zijn was moeilijker dan rijk zijn: rijkdom geeft geen aandacht, roem wel, soms slecht. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]] `01:05:19`
@@ -149,4 +152,4 @@ afleveringen: 26
 - **Briefje dat je niet verstuurt**: Als iemand je boos maakt, open dan je notities-app. → Schrijf je reactie alsof je een brief aan de ander schrijft. → Verstuur niets en laat het los. — [[0083 - Liam Payne Opens Up About His Darkest Moments, Failed Relationships & Ent]] `13:27`
 
 ## Verwant
-[[Authenticity]], [[Social media]], [[Happiness]], [[Resilience]], [[Parenting]], [[Communication]], [[Therapy]], [[Creativity]], [[Burnout]], [[Relationships]], [[Mental health]], [[Anxiety]], [[Imposter syndrome]], [[Entrepreneurship]], [[Boundaries]]
+[[Authenticity]], [[Happiness]], [[Social media]], [[Resilience]], [[Parenting]], [[Mental health]], [[Relationships]], [[Creativity]], [[Therapy]], [[Communication]], [[Burnout]], [[Entrepreneurship]], [[Purpose]], [[Anxiety]], [[Imposter syndrome]]

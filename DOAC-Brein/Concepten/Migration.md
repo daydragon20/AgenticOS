@@ -15,4 +15,4 @@ afleveringen: 1
 - Zijn 'grappige' voorspelling: Lionel Messi wordt president van Argentinië. Zijn redenering is dat Argentinië nauw samenwerkt met de VS en Israël, en dat Messi's populariteit nodig zou zijn om grootschalige Israëlische immigratie te laten accepteren. Dit is speculatief en door hemzelf als speels gebracht. ⚠️ — [[0615 - Professor Jiang Three Predictions On the Collapse of the World Order]] `1:09:33`
 
 ## Verwant
-[[Geopolitics]], [[Game theory]], [[Globalization]], [[Faith]], [[Supply chain]], [[Artificial intelligence]], [[Demographics]], [[Hegemony]], [[Trauma]], [[Power and empathy]], [[Water scarcity]], [[Meritocracy]], [[Semiconductor]], [[Petrodollar]], [[Pax Americana]]
+[[Surveillance]], [[Geopolitics]], [[Artificial intelligence]], [[Insurance]], [[Petrodollar]], [[Water scarcity]], [[Supply chain]], [[Power and empathy]], [[Parenting]], [[Meritocracy]], [[Bronze Age collapse]], [[Trauma]], [[Pax Americana]], [[Hegemony]], [[Specialization]]

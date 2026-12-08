@@ -19,4 +19,4 @@ afleveringen: 2
 - Zijn vrouw zag de manipulatie rond hem (druk om te optreden voor honderdduizend pond terwijl hij moe was), stelde grenzen en werd als kwaadaardige aangemerkt. Zij bracht hem bij een psycholoog en coach en hielp hem eruit. — [[0197 - Labrinth The Musical Genius Behind Euphoria]] `49:59`
 
 ## Verwant
-[[Boundaries]], [[Imposter syndrome]], [[Hustle culture]], [[Bhagavad Gita]], [[Gender gap]], [[Hiring]], [[Paid leave]], [[Sleep]], [[Intensive parenting]], [[Leadership]], [[Mental health]], [[Career]], [[Social entrepreneurship]], [[Systemic change]], [[Risk taking]]
+[[Boundaries]], [[Imposter syndrome]], [[Paid leave]], [[Mental health]], [[Intensive parenting]], [[Social entrepreneurship]], [[Sleep]], [[Storytelling]], [[Leadership]], [[Career]], [[Systemic change]], [[Risk taking]], [[Hustle culture]], [[Representation]], [[Failure]]

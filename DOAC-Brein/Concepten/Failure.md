@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 29
+afleveringen: 32
 ---
 # Failure
 
-*Komt voor in 29 aflevering(en).*
+*Komt voor in 32 aflevering(en).*
 
 ## Hoe gasten het zien
 - Falen softer maken door succes te herdefiniëren als groei en leren, en door het te laten onderzoeken met een bedrijfspsycholoog. — [[0055 - Overcoming Depression, Burnout, Anxiety and Insomnia with Dan Murray-Sert]]
@@ -33,6 +33,8 @@ afleveringen: 29
 - Meerdere mislukte bedrijven (zoals een nagellak voor mannen) gingen vooraf aan Onnit. — [[0242 - How I Built A $400 Million Company With Joe Rogan! (Incredible Story) Aub]]
 - Mislukte ideeën zijn geen straf; evalueer wat goed en fout ging, zonder achteraf-gelijkhebbers, en ga door (fail fast). — [[0271 - CMO Of Netflix, Uber & Apple! Work Life Balance Is BAD Advice! I Lost My]]
 - Falen doet pijn maar is een onvermijdelijk deel van het proces; de angst ervoor is vooral angst voor wat anderen denken. — [[0306 - Casey Neistat (The Untold Story) I was a homeless dad at 15 & had $200k d]]
+- Grote innovatiesprongen vragen veel mislukking; leiders moeten dat zelf voorleven. — [[0325 - Hinge Dating App CEO Everyone Said Hinge Was A TERRIBLE idea! The 7 Love]]
+- Falen is feedback; actie met fouten is beter dan niets doen uit perfectionisme. — [[0333 - The Calories Expert Health Experts Are Wrong About Calories! The Surprisi]]
 - Het merendeel van de experimenten mislukt; sleutel is blijven bijsturen en snel doden wat niet werkt. — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]]
 
 ## Advies
@@ -69,6 +71,11 @@ afleveringen: 29
 - **Bescherm de mensen en hun geest als een idee mislukt.** — Niet alles slaagt en creativiteit sterft sneller aan angst voor falen dan aan iets anders. — [[0271 - CMO Of Netflix, Uber & Apple! Work Life Balance Is BAD Advice! I Lost My]] `37:47`
 - **Evalueer mislukkingen zonder te straffen.** — Soms was alles goed en pakte het gewoon niet; soms zie je dat je verliefd was op je eigen idee. — [[0271 - CMO Of Netflix, Uber & Apple! Work Life Balance Is BAD Advice! I Lost My]] `39:21`
 - **Gebruik falen als motor in plaats van het te vrezen.** — Zonder falen komt succes niet; Anvil had zonder 40 jaar falen geen verhaal. — [[0306 - Casey Neistat (The Untold Story) I was a homeless dad at 15 & had $200k d]] `25:52`
+- **Wees als oprichter kritisch op het negeren van kritiek: kies een idee dat je diep raakt en blijf trouw aan je these ondanks naysayers.** — Alle feedback op Hinge was negatief (prijsvraag, paper, vrienden, VC's) maar de these klopte. — [[0325 - Hinge Dating App CEO Everyone Said Hinge Was A TERRIBLE idea! The 7 Love]] `16:31`
+- **Leid cultuur van bovenaf en laat zien dat fouten maken mag.** — Prikkels laten mensen anders geen risico's nemen die ze er dom mee uit kunnen zien. — [[0325 - Hinge Dating App CEO Everyone Said Hinge Was A TERRIBLE idea! The 7 Love]] `56:25`
+- **Vraag jezelf eerlijk af wat goed en slecht ging en vraag feedback, zodat je niet dezelfde fouten blijft maken.** — Zonder eerlijke zelfbeoordeling word je niet beter, zowel in herstel als in ondernemen. — [[0325 - Hinge Dating App CEO Everyone Said Hinge Was A TERRIBLE idea! The 7 Love]] `58:28`
+- **Beschouw falen als feedback en blijf actie ondernemen.** — Niets doen is erger dan falen; je leert alleen door te proberen. — [[0333 - The Calories Expert Health Experts Are Wrong About Calories! The Surprisi]] `1:48:02`
+- **Probeer te falen en bouw een gezonde relatie met 'nee'.** — Dit bouwt veerkracht en checkt je ego. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `47:30`
 - **Kill wat een matig succes is en ga door.** — Voorkomt verspreiding en afleiding. — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]] `1:10:51`
 - **Houd minstens enkele jaren vol met een onderneming.** — Pas na jaren focus en bijsturen werkt een nieuwe technologie. — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]] `1:03:33`
 
@@ -148,9 +155,15 @@ afleveringen: 29
 - Teams worden verliefd op hun eigen idee in de kamer en missen een rode vlag buiten; vergelijkbaar met een outfit die thuis perfect leek en op foto's niet. — [[0271 - CMO Of Netflix, Uber & Apple! Work Life Balance Is BAD Advice! I Lost My]] `40:21`
 - Falen is een gave en een onvermijdelijk deel van het leven; de angst ervoor is vooral angst voor wat anderen denken. De band Anvil werd na decennia falen alsnog groot door een documentaire. — [[0306 - Casey Neistat (The Untold Story) I was a homeless dad at 15 & had $200k d]] `25:21`
 - Mr Beast begon met slechte video's op een kapotte computer die niemand keek; ook hij hoorde van vrienden dat het slecht was. Falen is jaren horen dat je slecht bent en dat laten kwantificeren door geen views. — [[0306 - Casey Neistat (The Untold Story) I was a homeless dad at 15 & had $200k d]] `30:31`
+- McLeod herstartte Hinge twee keer: in 2012 naar een mobiele app, in 2015/2016 een volledige reboot met halvering van het personeel en een nieuw ontwerp voor mensen die een langetermijnrelatie willen. De tweede reboot kwam voort uit de wens het bedrijf te bouwen dat bij zijn waarden past. — [[0325 - Hinge Dating App CEO Everyone Said Hinge Was A TERRIBLE idea! The 7 Love]] `26:24`
+- Een belangrijke eigen mislukking: bij de nieuwe Hinge daalden de gebruikers van 400-500k naar 100-150k, en na 50-60 VC-meetings kwam er geen enkele ja. Pas een investering van Match Group, dat zag dat het product anders was, redde de zaak. — [[0325 - Hinge Dating App CEO Everyone Said Hinge Was A TERRIBLE idea! The 7 Love]] `37:20`
+- Grote vooruitgang vraagt grote innovatiesprongen en dus veel mislukking; 'test en itereer' van grote techbedrijven is anders dan de overtuiging van een oprichter die door blijft gaan. Later vult hij dit aan: bij een groter bedrijf eerst diep onderzoek naar het probleem en pas dan durven falen. — [[0325 - Hinge Dating App CEO Everyone Said Hinge Was A TERRIBLE idea! The 7 Love]] `54:53`
+- Om faalcultuur te krijgen moet de leider zelf fouten toegeven en zijn eigen ontwikkelpunten delen; cultuur moet van boven worden voorgeleefd, anders zorgen prikkels ervoor dat niemand een risico neemt. — [[0325 - Hinge Dating App CEO Everyone Said Hinge Was A TERRIBLE idea! The 7 Love]] `56:25`
+- Vertraagde beloning is ondergewaardeerd. Hij verplichtte zichzelf tot tien jaar consequent trainen voor hij zou stoppen als zijn benen niet gegroeid waren; actie is beter dan perfectionistische verlamming. — [[0333 - The Calories Expert Health Experts Are Wrong About Calories! The Surprisi]] `1:47:30`
+- Falen is een van de grote geschenken van stand-up: je maakt vrienden met falen, leert gracieus verliezen en test hoeveel je iets wilt. Kinderen die nooit mogen verliezen leren dat niet. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `46:59`
 - Het plan was er niet: ze vonden iets, committeerden zich 'come hell or high water', kregen honderd keer klappen en stelden elke keer bij. Succes ontstaat door dat wat mensen willen (een bankrekening die 10% betaalt) te geven met technologie die drie jaar eerder niet bestond. — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]] `55:10`
 - Wie vooroploopt neemt de pijlen: bij de vertaalexperiment van de host bleek Spaans langer (3u10 versus 3u) en moesten thumbnails en titels in 20 talen; 90% van experimenten mislukt, ~5 van 60 zijn 'meh', 2 zijn gamechangers. — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]] `1:08:15`
 - Wat mislukt (gematigd succes maar niet genoeg): doden en doorgaan. Jonge mensen die na 9 maanden naar het volgende modeding (zoals CBD) swingen 'van tak naar tak' maken geen opwaartse beweging. — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]] `1:10:21`
 
 ## Verwant
-[[Resilience]], [[Leadership]], [[Mental health]], [[Entrepreneurship]], [[Imposter syndrome]], [[Happiness]], [[Anxiety]], [[Purpose]], [[Social media]], [[Work-life balance]], [[Parenting]], [[Communication]], [[Hiring]], [[Risk taking]], [[Relationships]]
+[[Resilience]], [[Mental health]], [[Entrepreneurship]], [[Leadership]], [[Imposter syndrome]], [[Happiness]], [[Anxiety]], [[Purpose]], [[Social media]], [[Parenting]], [[Communication]], [[Work-life balance]], [[Hiring]], [[Risk taking]], [[Depression]]

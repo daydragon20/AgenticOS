@@ -18,4 +18,4 @@ afleveringen: 1
 - Het grootste compliment is vertrouwen dat iemand beter is dan hij zelf denkt; ze benoemde de zichtbare gaven van een mediocre verkoopster en maakte haar advertentiemanager, waarna die uitblonk. — [[0204 - Barbara Corcoran Turning $1,000 to $1 Billion!]] `51:17`
 
 ## Verwant
-[[Team building]], [[Self-talk]], [[Incumbent disruption]], [[Competitive advantage]], [[Servant leadership]], [[Marketing]], [[Hiring]], [[Emotional intelligence]], [[Dyslexia]], [[Publicity]], [[Career]], [[Underdog advantage]], [[Gender bias]], [[Entrepreneurship]], [[Imposter syndrome]]
+[[Competitive advantage]], [[Dyslexia]], [[Firing]], [[Negativity]], [[Publicity]], [[Parental influence]], [[Motivation]], [[Gender bias]], [[Conflict resolution]], [[Career]], [[Self-talk]], [[Underdog advantage]], [[Imposter syndrome]], [[Resilience]], [[Work-life balance]]

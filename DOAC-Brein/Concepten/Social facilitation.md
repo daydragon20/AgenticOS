@@ -14,4 +14,4 @@ afleveringen: 1
 - Een kampioenswielrenner fietst op een hometrainer sneller als anderen erbij zijn: de aanwezigheid van anderen geeft latente energie. — [[0260 - The Psychology Master The Colour That Makes You Attractive, How Your Name]] `14:25`
 
 ## Verwant
-[[Weather]], [[Exploration and exploitation]], [[Mindset]], [[Meaning]], [[Attraction]], [[Nostalgia]], [[Brainstorming]], [[Well-being]], [[Recombination]], [[Friction audit]], [[Pivot]], [[Stuckness]], [[Gratitude]], [[Maximizing and satisficing]], [[Creativity]]
+[[Anticipation]], [[Weather]], [[Relationships]], [[Well-being]], [[Artificial intelligence]], [[Loneliness]], [[Symbols]], [[Action]], [[Acceptance]], [[Hedonic adaptation]], [[Perfectionism]], [[Brainstorming]], [[Creativity]], [[Career]], [[Leadership]]

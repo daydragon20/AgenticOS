@@ -16,4 +16,4 @@ afleveringen: 1
 - **Een seksloze periode doorbreken**: Erken dat het niet vanzelf overgaat. → Spreek je zorg uit en vraag wat er voor de ander aan de seks ontbreekt. → Check of de aangeboden seks echt goed is voor de ander. → Onderzoek oorzaken (jeugd, trauma, gezondheid) en lees samen bij. → Begin met kleine, niet-penetratieve stukjes seks. → Probeer eventueel een jaar zonder penetratie of sensate focus (aanraken zonder seksuele intentie). — [[0247 - The No.1 Sex Expert How To Have Great Sex EVERY Time! (And Fix Bad Sex) -]] `01:05:14`
 
 ## Verwant
-[[Monogamy]], [[Dating]], [[Body image]], [[Relationship]], [[Otherness]], [[Consent]], [[Sexual confidence]], [[Orgasm gap]], [[Artificial intelligence]], [[Initiation]], [[Childhood experiences]], [[Porn]], [[Spontaneous desire]], [[Performance anxiety]], [[Compliment sandwich]]
+[[Sexless relationship]], [[Foreplay]], [[Artificial intelligence]], [[Otherness]], [[Sexual confidence]], [[Communication]], [[Sex drive]], [[Compliment sandwich]], [[Initiation]], [[Porn]], [[Parenting]], [[Infidelity]], [[Spontaneous desire]], [[Honeymoon phase]], [[Technology]]

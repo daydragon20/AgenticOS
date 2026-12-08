@@ -23,4 +23,4 @@ afleveringen: 1
 - **MIT-keuze elke ochtend**: Bepaal hoeveel ongestoorde tijd je vandaag hebt. → Open de 'koelkast, voorraadkast en vriezer' (je takenlijst) en kijk wat urgent is, zoals het kippenvlees dat moet worden gebruikt. → Kies 1 tot 3 MIT's die je dag een succes maken (wat zou je toekomstige zelf bedanken?). → Kies per sprint óf één MIT opgesplitst in stukken, óf een LIT-sprint van een stuk of vijftien kleine taken. — [[0624 - Neuroscientist Dr Sahar Yousef How to Break Phone Addiction and Focus]] `1:01:02`
 
 ## Verwant
-[[Cognitive bias]], [[Parkinson's law]], [[Brain break]], [[Insight]], [[Sleep]], [[Chronotype]], [[Neuroplasticity]], [[Circadian rhythm]], [[Artificial intelligence]], [[Digital hygiene]], [[Switch cost]], [[Signal versus noise]], [[Strategic automaticity]], [[Focus sprint]], [[Flow]]
+[[Short-form content]], [[Circadian rhythm]], [[Neuroplasticity]], [[Progress principle]], [[Artificial intelligence]], [[Parkinson's law]], [[Variable reward]], [[Social connection]], [[Sleep]], [[VIP notifications]], [[Meaning of life]], [[Default settings]], [[Focus sprint]], [[Strategic automaticity]], [[Grayscale]]

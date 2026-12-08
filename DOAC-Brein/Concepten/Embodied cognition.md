@@ -15,4 +15,4 @@ afleveringen: 1
 - Bij mensen met een ernstige depressie verlaagt een paar minuten open houding de score op een depressieschaal; bij PTSS verminderen yoga-houdingen die openen de symptomen. Het bewijs komt uit meerdere vakgebieden, niet alleen de sociale psychologie. — [[0277 - The Body Language Expert 4 Body Language Tricks That Will Make Them Love]] `06:15`
 
 ## Verwant
-[[Body language]], [[Facial feedback]], [[Attraction]], [[Culture]], [[Scarcity mindset]], [[Longevity]], [[Negotiation]], [[Confidence]], [[Leadership]], [[Power pose]], [[Active listening]], [[Bullying]], [[Sense of power]], [[Self-affirmation]], [[Upward spiral]]
+[[Self-story]], [[Self-perception theory]], [[Sense of power]], [[Culture]], [[Workplace]], [[Upward spiral]], [[Power pose]], [[Public speaking]], [[Self-affirmation]], [[Surge capacity]], [[Deception detection]], [[Facial feedback]], [[Body language]], [[Authenticity]], [[Leadership]]

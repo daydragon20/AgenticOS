@@ -18,4 +18,4 @@ afleveringen: 3
 - Bartlett: kennis levert na toepassing een vaardigheid op, en pas daarna volgen resources, netwerk en reputatie. Alleen kennis en vaardigheid kan niemand je afnemen. — [[0259 - The Brain Coach To The World's Top Leaders & Billionaires! 10 Steps To Ne]] `39:49`
 
 ## Verwant
-[[Purpose]], [[Relationship]], [[Grief]], [[Anxiety]], [[Conflict resolution]], [[Stress]], [[Mindfulness]], [[Exercise]], [[Decision making]], [[Education system]], [[Advice]], [[Online anonymity]], [[Confidence]], [[Narrative control]], [[Intrinsic motivation]]
+[[Purpose]], [[Stress]], [[Mindfulness]], [[Conflict resolution]], [[Anxiety]], [[Relationship]], [[Grief]], [[Exercise]], [[Decision making]], [[Mental health]], [[Jealousy]], [[Education system]], [[Communication]], [[Hedonic adaptation]], [[Preventive therapy]]

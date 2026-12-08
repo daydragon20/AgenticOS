@@ -13,4 +13,4 @@ afleveringen: 1
 - Onderzoek van een centrum aan Harvard Medical School (Beth Israel Hospital): wie zijn 21-minutenpraktijk 6 tot 8 weken deed, had endocannabinoïden 70% hoger dan wat normaal geldt voor een gelukkig persoon, naar zijn zeggen zo'n 23% hoger dan bij orgasme of extreme inspanning. ⚠️ — [[0291 - Sadhguru (World’s No.1 Guru) PREDICTS There Is A Mental Health Pandemic C]] `45:18`
 
 ## Verwant
-[[Competition]], [[Purpose]], [[Meditation]], [[Soil health]], [[Compulsion]], [[Intellect]], [[Mental health]], [[Artificial intelligence]], [[Suffering]], [[Consciousness]], [[Trauma]], [[Meaning of life]], [[Suicide]], [[Emotional regulation]], [[Nutrition]]
+[[Emotional regulation]], [[Competition]], [[Mental health]], [[Purpose]], [[Suicide]], [[Artificial intelligence]], [[Inner engineering]], [[Identification]], [[Meaning of life]], [[Suffering]], [[Trauma]], [[Intellect]], [[Nutrition]], [[Soil health]], [[Meditation]]

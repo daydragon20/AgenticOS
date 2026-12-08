@@ -34,4 +34,4 @@ afleveringen: 4
 - **Bakken-eerst voedselkennis**: Weeg en meet alles twee weken (of scan met een app). → Noteer wat verrassend is (vet, koolhydraten, eiwit). → Schakel terug naar schatten met één tot drie regels. → Controleer je gewicht dagelijks of wekelijks. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `1:48:29`
 
 ## Verwant
-[[Circadian rhythm]], [[Exercise]], [[Fiber]], [[Sleep]], [[Artificial sweetener]], [[Plant diversity]], [[Coffee]], [[Ultra-processed food]], [[Glucose spike]], [[Fermented food]], [[Personalized nutrition]], [[Gut microbiome]], [[Protein]], [[Fat loss]], [[Mitochondria]]
+[[Circadian rhythm]], [[Exercise]], [[Sleep]], [[Fiber]], [[Artificial sweetener]], [[Glucose spike]], [[Fermented food]], [[Coffee]], [[Plant diversity]], [[Personalized nutrition]], [[Gut microbiome]], [[Ultra-processed food]], [[Fat loss]], [[Protein]], [[Inflammation]]

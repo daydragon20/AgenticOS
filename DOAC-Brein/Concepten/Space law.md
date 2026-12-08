@@ -19,4 +19,4 @@ afleveringen: 1
 - De maan is in 3 dagen bereikbaar en zou volgens Tyson een toeristenbestemming kunnen worden zodra de prijs daalt; economische waarde komt pas met bases en hotels. — [[0596 - Neil deGrasse Tyson Aliens, Simulation Theory and Black Holes]] `1:05:13`
 
 ## Verwant
-[[Multiverse]], [[Cognitive bias]], [[Dark matter]], [[Event horizon]], [[Pay it forward]], [[Scaling laws]], [[Simulation hypothesis]], [[Psychedelics]], [[Dark energy]], [[Big Bang]], [[Belief system]], [[Black hole]], [[Time dilation]], [[Exoplanet]], [[Agnosticism]]
+[[Psychedelics]], [[Exponential growth]], [[Meaning of life]], [[Tidal force]], [[Multiverse]], [[Time dilation]], [[Extraterrestrial life]], [[Exoplanet]], [[Event horizon]], [[Escape velocity]], [[Scaling laws]], [[Simulation hypothesis]], [[Surface tension]], [[Photosynthesis]], [[Space debris]]

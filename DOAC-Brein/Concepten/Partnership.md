@@ -17,4 +17,4 @@ afleveringen: 2
 - Zijn vrouw Julie bleef geloven in zijn pad toen hij wilde terugkeren naar een advocatenbaan en zei dat spullen komen en gaan. Iemand die jouw potentieel ziet en dat in zijn gedachten voor je vasthoudt, kan doorslaggevend zijn. — [[0254 - How To TRANSFORM Your Life At Any Moment The Alcoholic Lawyer That Became]] `1:18:47`
 
 ## Verwant
-[[Habits]], [[Delegation]], [[Addiction]], [[Self-worth]], [[Competition]], [[Ego]], [[Purpose]], [[Risk]], [[Culture]], [[Accountability]], [[Apology]], [[Role models]], [[Polyamory]], [[Sleep]], [[Gratitude]]
+[[Delegation]], [[Habits]], [[Addiction]], [[Self-worth]], [[Culture]], [[Emotional regulation]], [[Forgiveness]], [[Limerence]], [[Competition]], [[Awareness]], [[Psychedelics]], [[Jealousy]], [[Purpose]], [[Internal Family Systems]], [[Ego]]

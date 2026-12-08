@@ -22,4 +22,4 @@ afleveringen: 2
 - Hoop en een ondersteunende omgeving bepalen bij mensen met mitochondriële ziekte en chronische vermoeidheid hoe ze het doen. — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]] `2:25:42`
 
 ## Verwant
-[[Identity]], [[Extroversion]], [[Vulnerability]], [[Leadership]], [[Limiting belief]], [[Intrinsic motivation]], [[Career change]], [[Healthy conflict]], [[Growth through adversity]], [[Social connection]], [[Strengths]], [[Trust]], [[Mind-body connection]], [[Emotional suppression]], [[Resilience]]
+[[Visualization]], [[Emotional suppression]], [[Intrinsic motivation]], [[Process focus]], [[Limiting belief]], [[Social connection]], [[Mind-body connection]], [[Environment]], [[Growth through adversity]], [[Leadership]], [[Growth mindset]], [[Resilience]], [[Extroversion]], [[Vulnerability]], [[Trust]]

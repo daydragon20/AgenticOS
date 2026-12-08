@@ -15,4 +15,4 @@ afleveringen: 1
 - Zen-gedachte tathagata: dingen zijn zoals ze zijn, goed of slecht is een oordeel van de geest. Greene is niet optimistischer geworden over de wereld (technologie verdraait vaak het goede), maar heeft hoop op de rebellie van jonge mensen tegen virtualiteit. — [[0232 - Robert Greene How To Seduce Anyone, Build Confidence & Become Powerful]] `1:44:12`
 
 ## Verwant
-[[Body language]], [[Dating]], [[Meditation]], [[Vulnerability]], [[Gratitude]], [[Impression management]], [[Confidence]], [[Creativity]], [[Shadow]], [[Neuroplasticity]], [[Seduction]], [[Life's task]], [[Empathy]], [[Outer-directedness]], [[Deep observation]]
+[[Shadow]], [[Neuroplasticity]], [[Outer-directedness]], [[Life's task]], [[Acceptance]], [[Power]], [[Narcissism]], [[Body language]], [[Impression management]], [[Creativity]], [[Self-control]], [[Resilience]], [[Mastery]], [[Attachment style]], [[Confidence]]

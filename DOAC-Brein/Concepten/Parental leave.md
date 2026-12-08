@@ -23,4 +23,4 @@ afleveringen: 2
 - In de VS is er geen federaal betaald ouderschapsverlof; FMLA geeft 12 weken onbetaald verlof. Het onderwerp is bipartijdig populair (ongeveer 80% voor), maar zonder politieke wil. — [[0609 - Testosterone Expert The Truth About DAD BOD & Why Women Find Fathers More]] `1:25:16`
 
 ## Verwant
-[[Intentionality]], [[Psychological safety]], [[Vulnerability]], [[Metaverse]], [[Adaptability]], [[Career development]], [[Preparation]], [[Sleep]], [[Leadership]], [[Catastrophizing]], [[Vision writing]], [[Confidence]], [[Mental health]], [[Decision making]], [[Mentorship]]
+[[Salary negotiation]], [[Cancer]], [[Mental health]], [[Peer support]], [[Relationships]], [[Feedback]], [[Exercise]], [[Communication]], [[Catastrophizing]], [[Chronic illness]], [[Intentionality]], [[Preparation]], [[Sleep]], [[Gender bias]], [[Parenting]]

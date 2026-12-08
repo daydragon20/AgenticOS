@@ -18,4 +18,4 @@ afleveringen: 2
 - Ze verkochten omdat ze het bedrijf zo ver hadden gebracht als zij konden; bedrijfsgroei lijkt op een estafette waarin latere etappes andere lopers vragen. Geen beursgang gewenst; Unilever werd gekozen op gedeelde waarden en de eerste ceo bleef aan. — [[0151 - Dermalogica Founder Building A Billion Dollar Business While Looking Afte]] `1:17:27`
 
 ## Verwant
-[[Purpose]], [[Grief]], [[Leadership]], [[Work-life balance]], [[Resilience]], [[Community]], [[Customer loyalty]], [[Pricing]], [[Rest]], [[Deathbed test]], [[Identity]], [[Hard work]], [[Discipline]], [[Management]], [[Mindfulness]]
+[[Purpose]], [[Grief]], [[Leadership]], [[Resilience]], [[Work-life balance]], [[Community]], [[Customer loyalty]], [[Idea filtering]], [[Deathbed test]], [[Retail]], [[Mindfulness]], [[Relationships]], [[Innovation]], [[Delegation]], [[Exercise]]

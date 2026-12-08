@@ -3,10 +3,10 @@ type: thema
 ---
 # Wetenschap & toekomst
 
-20 afleveringen.
+23 afleveringen.
 
 ## Kernconcepten
-[[Artificial intelligence]], [[Universal basic income]], [[Existential risk]], [[Superintelligence]], [[Recursive self-improvement]], [[AI alignment]], [[Consciousness]], [[Geopolitics]], [[Sleep]], [[Psychedelics]], [[Curiosity]], [[Cybersecurity]], [[Large language model]], [[Autonomous weapons]], [[Strait of Hormuz]], [[Reward hacking]], [[Circadian rhythm]], [[Depression]], [[Meditation]], [[Scientific method]], [[Cognitive bias]], [[Social media]], [[Marriage]], [[Mortality]], [[Ultra-processed food]], [[Exercise]], [[AGI]], [[Prisoner's dilemma]], [[Job displacement]], [[Human connection]], [[Creativity]], [[Regulation]], [[Scaling laws]], [[Transhumanism]], [[Unemployment]], [[Mutually assured destruction]], [[AI safety]], [[AI arms race]], [[Free will]], [[Happiness]]
+[[Artificial intelligence]], [[Universal basic income]], [[Existential risk]], [[Superintelligence]], [[Recursive self-improvement]], [[AI alignment]], [[Sleep]], [[Consciousness]], [[Geopolitics]], [[Circadian rhythm]], [[Psychedelics]], [[Curiosity]], [[Ultra-processed food]], [[Cybersecurity]], [[Large language model]], [[Autonomous weapons]], [[Mutually assured destruction]], [[Free will]], [[Strait of Hormuz]], [[Reward hacking]], [[Depression]], [[Meditation]], [[Addiction]], [[Scientific method]], [[Cognitive bias]], [[Social media]], [[Marriage]], [[Mortality]], [[Exercise]], [[AGI]], [[Prisoner's dilemma]], [[Job displacement]], [[Human connection]], [[Creativity]], [[Regulation]], [[Scaling laws]], [[Transhumanism]], [[Unemployment]], [[AI safety]], [[AI arms race]]
 
 ## Afleveringen
 - [[0637 - He Turned Down $200 Million To Warn You They Hid The 60-Page AI Report!]]
@@ -23,6 +23,9 @@ type: thema
 - [[0596 - Neil deGrasse Tyson Aliens, Simulation Theory and Black Holes]]
 - [[0588 - Archaeology WARNING They Secretly Found Antarctica 300 Years Before Us -]]
 - [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]]
+- [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]]
+- [[0350 - Nuclear War Expert 72 Minutes To Wipe Out 60% Of Humans, In The Hands Of]]
+- [[0346 - Ozempic Expert Ozempic Increases This Disease By A Factor Of 9! They're L]]
 - [[0315 - Yuval Noah Harari The Urgent Warning They Hope You Ignore, “More War Is C]]
 - [[0278 - Google DeepMind Co-founder AI Could Release A Deadly Virus - It’s Getting]]
 - [[0252 - EMERGENCY EPISODE Ex-Google Officer Finally Speaks Out On The Dangers Of]]

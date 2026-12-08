@@ -27,4 +27,4 @@ afleveringen: 2
 - **Meditatie plus gebed**: Zit of loop zonder afleiding → Luister naar de stem van je ego zonder haar te geloven of te volgen → Noteer wat ze zei (bijvoorbeeld 'ik ben waardeloos') → Spreek na afloop een niet-religieus gebed om hulp je eigen waarde te herkennen — [[0116 - Fearne Cotton THIS Is How To Build Confidence & Set Yourself Free]] `59:05`
 
 ## Verwant
-[[Meditation]], [[Gratitude]], [[Ego]], [[Meaning]], [[Self-compassion]], [[Impostor syndrome]], [[Gender bias]], [[Authenticity]], [[Introversion]], [[Workaholism]], [[Social comparison]], [[Panic attack]], [[Mental health stigma]], [[Naivety]], [[Connection]]
+[[Gratitude]], [[Meditation]], [[Naivety]], [[Ego]], [[Social comparison]], [[Gender bias]], [[Authenticity]], [[Self-compassion]], [[Connection]], [[Mental health stigma]], [[Workaholism]], [[Working mother]], [[Depression]], [[Impostor syndrome]], [[Introversion]]

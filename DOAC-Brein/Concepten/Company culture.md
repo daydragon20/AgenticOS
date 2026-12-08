@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 23
+afleveringen: 26
 ---
 # Company culture
 
-*Komt voor in 23 aflevering(en).*
+*Komt voor in 26 aflevering(en).*
 
 ## Hoe gasten het zien
 - Cultuur, waarden en doelen van een bedrijf zijn niet onderhandelbaar; wie er niet bij past vertrekt of moet gaan. — [[0002 - E2 Happiness, Meditation & Weird Wins]]
@@ -21,6 +21,8 @@ afleveringen: 23
 - Cultuur hoort mee te veranderen met elke nieuwe medewerker en rust op een duidelijke missie. — [[0245 - Shopify President How To Become A Millionaire For The Price Of A Starbuck]]
 - Een cultuur van verbondenheid ('belonging') als Noordster, waarin plezier buiten het werk en vriendschappen de motor zijn. — [[0253 - A Billion dollar NIGHTMARE! The Disturbing Drama Behind The Scenes Of A B]]
 - Cultuur is de gedeelde manier van doen, gevormd door voorbeeldgedrag, aannemen, ontslaan en promoveren en door hoe je reageert in crisis. — [[0288 - Airbnb CEO “IT WAS SO DARK WE NEARLY DIED!”. I Was Lonely, Deeply Sad & W]]
+- Wat al leeft in het beste van de organisatie, expliciet maken, bewaken en snoeien; niet uit de lucht bedenken. — [[0325 - Hinge Dating App CEO Everyone Said Hinge Was A TERRIBLE idea! The 7 Love]]
+- Transparantie, mensen boven winst, een gezamenlijke missie en voorzieningen zoals een sportschool op kantoor. — [[0336 - George Heaton (Represent Founder) From My Garden Shed To $100m Business E]]
 - Loyaliteit naar twee kanten: wie loyaal is wordt behandeld als familie en nooit opgeofferd voor cijfers. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]]
 - Cultuur en teamfit zijn belangrijker dan talent; de Mavs veranderden door cultuurkeuzes. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]]
 
@@ -52,6 +54,10 @@ afleveringen: 23
 - **Ontwerp je cultuur door elke dag voorbeeld te geven.** — Cultuur is gedrag dat zonder jou doorgaat. — [[0288 - Airbnb CEO “IT WAS SO DARK WE NEARLY DIED!”. I Was Lonely, Deeply Sad & W]] `55:39`
 - **Bepaal je cultuur door het probleem dat je oplost terug te redeneren naar gedrag en waarden.** — Steven's afleiding; Chesky vindt het essentieel juist en voegt toe dat het hoe het wat creëert. — [[0288 - Airbnb CEO “IT WAS SO DARK WE NEARLY DIED!”. I Was Lonely, Deeply Sad & W]] `58:14`
 - **Houd de organisatie plat en bekijk als leider het werk van teams zelf.** — Houdt cultuur dicht bij de bron en voorkomt kopie van een kopie. — [[0288 - Airbnb CEO “IT WAS SO DARK WE NEARLY DIED!”. I Was Lonely, Deeply Sad & W]] `1:04:26`
+- **Beslis op expliciete principes en leg die uit.** — Dat bouwt vertrouwen, laat anderen zonder jou beslissen en vervangt 'omdat de CEO het zegt'. — [[0325 - Hinge Dating App CEO Everyone Said Hinge Was A TERRIBLE idea! The 7 Love]] `59:29`
+- **Beschrijf je cultuur vroeg, op basis van wat het bedrijf op zijn best doet, en blijf snoeien.** — Anders gaat het als een telefoonspelletje verloren naarmate het bedrijf groeit. — [[0325 - Hinge Dating App CEO Everyone Said Hinge Was A TERRIBLE idea! The 7 Love]] `1:02:03`
+- **Leid cultuur van bovenaf en laat zien dat fouten maken mag.** — Prikkels laten mensen anders geen risico's nemen die ze er dom mee uit kunnen zien. — [[0325 - Hinge Dating App CEO Everyone Said Hinge Was A TERRIBLE idea! The 7 Love]] `56:25`
+- **Herzie je cultuurprincipes als het bedrijf groeit.** — Wat bij 100 mensen werkte, creëert in een bedrijf van 300 silo's. — [[0325 - Hinge Dating App CEO Everyone Said Hinge Was A TERRIBLE idea! The 7 Love]] `1:04:06`
 - **Laat je mensen in crisis niet vallen.** — Loyaliteit bouwt een team dat voor je door het vuur gaat. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `24:15`
 - **Neem langzaam aan en ontsla snel.** — Verkeerde mensen kosten veel; cultuur bepaalt resultaat. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]] `01:16:05`
 
@@ -138,6 +144,16 @@ afleveringen: 23
 - Hij trekt beslissingen naar zich toe in plaats van ze naar beneden te duwen en kijkt samen naar werk van teams; hoe verder van de leider, hoe meer cultuur een kopie van een kopie wordt, dus maak de organisatie plat. ⚠️ — [[0288 - Airbnb CEO “IT WAS SO DARK WE NEARLY DIED!”. I Was Lonely, Deeply Sad & W]] `1:04:26`
 - Cultuur is wat je doet in je donkerste uur, niet de perks als yoga en gratis eten. — [[0288 - Airbnb CEO “IT WAS SO DARK WE NEARLY DIED!”. I Was Lonely, Deeply Sad & W]] `1:06:01`
 - Ontslagen mensen waardig behandelen en publiekelijk zeggen dat ze goed zijn leverde honderden dankbrieven op; de blijvers werkten daarna harder en bouwden het bedrijf opnieuw op. — [[0288 - Airbnb CEO “IT WAS SO DARK WE NEARLY DIED!”. I Was Lonely, Deeply Sad & W]] `1:17:35`
+- Om faalcultuur te krijgen moet de leider zelf fouten toegeven en zijn eigen ontwikkelpunten delen; cultuur moet van boven worden voorgeleefd, anders zorgen prikkels ervoor dat niemand een risico neemt. — [[0325 - Hinge Dating App CEO Everyone Said Hinge Was A TERRIBLE idea! The 7 Love]] `56:25`
+- Beslissen vanuit uitgesproken principes in plaats van 'omdat de CEO het zegt' schept vertrouwen en laat anderen zelfstandig beslissen. De taak van de CEO wordt het bouwen van de cultuur die goede beslissingen maakt, omdat hij niet dicht genoeg bij de informatie kan blijven. — [[0325 - Hinge Dating App CEO Everyone Said Hinge Was A TERRIBLE idea! The 7 Love]] `58:59`
+- Cultuur kun je reverse-engineeren uit het probleem dat je oplost: de gedragingen om de beste app te bouwen vragen waarden, en daaruit volgen systemen en wie je aanneemt. Vroeg beschrijven is makkelijker omdat de cultuur dan al rond de oprichter bestaat. — [[0325 - Hinge Dating App CEO Everyone Said Hinge Was A TERRIBLE idea! The 7 Love]] `1:01:00`
+- Cultuur is geen beschrijving maar een snoeiproces: je legt vast hoe je op je best handelt en snoeit wat niet goed is. Een nieuwe cultuur uit het niets opleggen werkt niet omdat het niet past bij wat er echt gebeurt. Het vraagt constant kleine bijsturing, zoals opvoeden. — [[0325 - Hinge Dating App CEO Everyone Said Hinge Was A TERRIBLE idea! The 7 Love]] `1:02:03`
+- Wat bij 10-50 mensen werkt, werkt niet bij 300: radical trust (beslissingen naar beneden duwen) leidt in een groot bedrijf tot silo's en micro-optimalisaties. In een groot bedrijf moet beslissingsmacht deels worden binnengehaald en continu gesprek worden gevoerd; de oprichter bemoeide zich eerst onzichtbaar met junioren. — [[0325 - Hinge Dating App CEO Everyone Said Hinge Was A TERRIBLE idea! The 7 Love]] `1:04:06`
+- Aanwerven werkt via een cultuurinterview dat is afgeleid van de eigenschappen van wie bij Hinge slaagde en wie niet; dat verlaagde sterk het aantal mensen dat binnen een jaar vertrok en leidde tot zeer lage uitstroom. — [[0325 - Hinge Dating App CEO Everyone Said Hinge Was A TERRIBLE idea! The 7 Love]] `1:17:58`
+- Cultuur: mensen boven winst, constante transparantie ('wat is goed, wat fout'), een sportschool, samen trainen om 6 uur, en een gemeenschappelijke missie. Die cultuur lukt pas na succes omdat je geld moet kunnen herinvesteren. — [[0336 - George Heaton (Represent Founder) From My Garden Shed To $100m Business E]] `40:33`
+- Topmensen aantrekken, zoals een CEO van Puma, gebeurt door een relatie over jaren op te bouwen (James had vijf jaar contact), door de sterke leiding en de gedachte dat het merk geen plafond heeft. — [[0336 - George Heaton (Represent Founder) From My Garden Shed To $100m Business E]] `43:07`
+- Een slechte eigenschap bij medewerkers is vastzitten in oude manieren en niet open staan voor verandering. Sommige mensen brengen je naar 50 miljoen, anderen naar 250 miljoen of een miljard, en dat zijn niet dezelfde mensen; wees dankbaar voor wat ze doen. Originele medewerkers die nieuwe, hogere instroom blokkeren door ego en comfort zijn een probleem. — [[0336 - George Heaton (Represent Founder) From My Garden Shed To $100m Business E]] `1:30:25`
+- Een bedrijf is ook zo'n team: gezamenlijk problemen oplossen, werken onder druk, en beloond worden. Bedrijven die samen een crisis (zoals 2008) doorstonden, blijven hechter samen. — [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]] `1:36:40`
 - Een bedrijf bouwen vanuit huis noemt hij onmogelijk; spontane gesprekken en ideeën ontstaan doordat het team samen op kantoor is. ⚠️ — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `12:21`
 - Tijdens COVID ontsloeg hij niemand; hij stelde dat de taak van de CEO is het bedrijf draaiend te houden en voor mensen te zorgen. Hij boekte wekelijkse FaceTime-calls en bood hulp aan met boodschappen en zorg. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `24:15`
 - Hij verwerpt de slogan 'wij zijn een familie' als transactioneel praatje, maar behandelt wie loyaal is als familie en kiest nooit geld boven mensen. Loyaliteit werkt twee kanten op. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `25:18`
@@ -154,4 +170,4 @@ afleveringen: 23
 - **Cultuur ontwerpen terugredeneren**: Bepaal welk probleem je in de wereld oplost. → Leid daaruit het gedrag af dat je nodig hebt. → Leid daaruit de waarden en filosofie af die dat gedrag creëren. → Implementeer met processen, systemen en de juiste mensen. → Leid zelf door voorbeeld en controleer of het zonder jou ook gebeurt. — [[0288 - Airbnb CEO “IT WAS SO DARK WE NEARLY DIED!”. I Was Lonely, Deeply Sad & W]] `58:14`
 
 ## Verwant
-[[Leadership]], [[Entrepreneurship]], [[Work-life balance]], [[Resilience]], [[Parenting]], [[Remote work]], [[Happiness]], [[Loneliness]], [[Hiring]], [[Relationships]], [[Self-awareness]], [[Innovation]], [[Stress]], [[Communication]], [[Career]]
+[[Work-life balance]], [[Leadership]], [[Entrepreneurship]], [[Resilience]], [[Loneliness]], [[Parenting]], [[Hiring]], [[Remote work]], [[Happiness]], [[Relationships]], [[Self-awareness]], [[Communication]], [[Career]], [[Product-market fit]], [[Authenticity]]

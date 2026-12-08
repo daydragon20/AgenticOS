@@ -16,4 +16,4 @@ afleveringen: 1
 - Anxiety cost: elke minuut dat je een noodzakelijke taak uitstelt, kost je piekertijd. Doe dingen vroeg (ochtendroutine) en je hebt de rest van de dag rust; uitstellen van beslissingen kost net zo goed als kiezen (Peterson: niet kiezen is ook kiezen). — [[0237 - Chris Williamson The Shocking New Research On Why Men And Women Are No Lo]] `1:59:06`
 
 ## Verwant
-[[Trade-offs]], [[Hypergamy]], [[Discipline]], [[Self-trust]], [[Mating market]], [[Dating apps]], [[Tall girl problem]], [[Pornography]], [[Learning by teaching]], [[Morning routine]], [[Embodiment]], [[Shame]], [[Gender differences]], [[Authenticity]], [[Imposter syndrome]]
+[[Relationships]], [[Fertility window]], [[Mating market]], [[Loneliness]], [[Learning by teaching]], [[Communication]], [[Motivation]], [[Hypergamy]], [[Authenticity]], [[Pornography]], [[Gender differences]], [[Self-trust]], [[Morning routine]], [[Imposter syndrome]], [[Embodiment]]

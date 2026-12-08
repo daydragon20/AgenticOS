@@ -27,4 +27,4 @@ afleveringen: 5
 - Steven (host) volgt bewust mensen die hij oneens is om zijn blik te verbreden; Treasure ziet schaamte door online meuten als gevaarlijk. — [[0180 - The Speaking Expert How To Speak So Everyone Hears You Julian Treasure]] `1:33:17`
 
 ## Verwant
-[[Social media]], [[Confidence]], [[Mental health]], [[Failure]], [[Communication]], [[Resilience]], [[Parenting]], [[Intrinsic motivation]], [[Fame]], [[Self-confidence]], [[Authenticity]], [[Conformity]], [[Grief]], [[Hedonic adaptation]], [[Anxiety]]
+[[Social media]], [[Mental health]], [[Communication]], [[Confidence]], [[Failure]], [[Parenting]], [[Resilience]], [[Hedonic adaptation]], [[Authenticity]], [[Social connection]], [[Happiness]], [[Honesty]], [[Anxiety]], [[Fame]], [[Intrinsic motivation]]

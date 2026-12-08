@@ -12,4 +12,4 @@ afleveringen: 1
 - Brainstorm eerst alleen en combineer later; in een groep convergeren mensen en durven ze minder slechte ideeën te delen. — [[0260 - The Psychology Master The Colour That Makes You Attractive, How Your Name]] `1:24:17`
 
 ## Verwant
-[[Weather]], [[Exploration and exploitation]], [[Mindset]], [[Meaning]], [[Attraction]], [[Social facilitation]], [[Nostalgia]], [[Well-being]], [[Recombination]], [[Friction audit]], [[Pivot]], [[Stuckness]], [[Gratitude]], [[Maximizing and satisficing]], [[Creativity]]
+[[Anticipation]], [[Weather]], [[Relationships]], [[Well-being]], [[Artificial intelligence]], [[Loneliness]], [[Symbols]], [[Action]], [[Acceptance]], [[Hedonic adaptation]], [[Perfectionism]], [[Creativity]], [[Career]], [[Leadership]], [[Pivot]]

@@ -22,4 +22,4 @@ afleveringen: 3
 - Zijn moeder maakte huizen schoon, daarom duldt hij niet dat zijn kinderen zijn huishoudelijke hulp commanderen: eerst respect, dan leer je ze het zelf te doen. — [[0583 - Bruno Fernandes Roy Keane Twisted My Words. They Offered Me £200M, I Said]] `24:46`
 
 ## Verwant
-[[Focus]], [[Leadership]], [[Character]], [[Resilience]], [[Criticism]], [[Performance]], [[Mindset]], [[Competition]], [[Ego]], [[Hustle culture]], [[Personal branding]], [[Purpose]], [[Culture]], [[Identity]], [[Mentoring]]
+[[Focus]], [[Character]], [[Criticism]], [[Leadership]], [[Resilience]], [[Emotional regulation]], [[Culture]], [[Competition]], [[Mental health]], [[Hindsight bias]], [[Mindfulness]], [[Purpose]], [[Relationships]], [[Journey vs destination]], [[Ego]]

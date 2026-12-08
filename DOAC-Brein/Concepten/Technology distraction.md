@@ -12,4 +12,4 @@ afleveringen: 1
 - Technologie en meldingen leiden af en maken dat we signalen van onze partner missen, terwijl oogcontact, aanraking en volle aandacht verbinding bevorderen. — [[0074 - World Leading Sex Therapist - How To Avoid Having Bad Sex - Kate Moyle]] `19:00`
 
 ## Verwant
-[[Attachment]], [[Sexual frequency]], [[Sex therapy]], [[Sexual self-confidence]], [[Sex education]], [[Mindfulness]], [[Relationship]], [[Fight-or-flight response]], [[Compatibility]], [[Vaginismus]], [[Marriage]], [[Pornography]], [[Assumption]], [[Compromise]], [[Mental health]]
+[[Adaptation]], [[Vaginismus]], [[Mental health]], [[Compromise]], [[Mindfulness]], [[Asexuality]], [[Feedback]], [[Fight-or-flight response]], [[Sexual self-confidence]], [[Avoidance]], [[Communication]], [[Attachment]], [[Self-awareness]], [[Pornography]], [[Authenticity]]

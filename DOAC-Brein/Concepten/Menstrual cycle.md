@@ -1,19 +1,26 @@
 ---
 type: concept
-afleveringen: 2
+afleveringen: 5
 ---
 # Menstrual cycle
 
-*Komt voor in 2 aflevering(en).*
+*Komt voor in 5 aflevering(en).*
 
 ## Hoe gasten het zien
 - 28-32 dagen, met een eerste helft (estrogeen) en tweede helft (progesteron); afstemmen van werk, eten en relaties op de cyclus. — [[0256 - The Miracle Doctor EVERYONE should start Fasting right now! (NEW SCIENCE)]]
+- Aantal cycli in iemands leven bepaalt blootstelling aan oestrogeen en progesteron en dus borstkankerrisico. — [[0320 - World's No. 1 Exercise Professor Our Comfortable Lives Are Causing Cancer]]
+- Regelmatig en voorspelbaar, meestal 24-35 dagen; de ovulatie volgt ~14 dagen voor de volgende menstruatie. — [[0356 - The Pregnancy Doctor Pregnancy Halves Every Year After 32! If You Want 2+]]
+- Cyclus als ritme waar je leefstijl, vasten en werk op moet afstemmen; menstrueren ziet Pelz als ontgiften. — [[0363 - The Fasting Expert The Truth About Ozempic, These 3 Foods Are Leading To]]
 - Het vrouwelijke lichaam scant voeding als veiligheidssignaal; te weinig eten kan de cyclus stilleggen. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]]
 
 ## Advies
 - **Plan stress rond je cyclus: vermijd vasten, zware training en deadlines de week voor je menstruatie.** — Hoge cortisol verlaagt progesteron. — [[0256 - The Miracle Doctor EVERYONE should start Fasting right now! (NEW SCIENCE)]] `1:05:12`
 - **Cycle je voeding: eerste helft van je cyclus koolhydraatarm (keto), tweede helft meer natuurlijke koolhydraten (fruit, pompoen, aardappel).** — Glucose helpt progesteron aanmaken. — [[0256 - The Miracle Doctor EVERYONE should start Fasting right now! (NEW SCIENCE)]] `1:31:06`
 - **Volg de cyclus van je partner of dochter en pas je gedrag aan.** — Estrogeen maakt vrouwen verbaal en ontvankelijk; progesteron maakt kwetsbaarder. — [[0256 - The Miracle Doctor EVERYONE should start Fasting right now! (NEW SCIENCE)]] `1:10:26`
+- **Bepaal je vruchtbare venster op basis van je eigen cycluslengte.** — Een eicel leeft ~24 uur; standaard app-venster van 28 dagen klopt niet voor iedereen. — [[0356 - The Pregnancy Doctor Pregnancy Halves Every Year After 32! If You Want 2+]] `1:14:59`
+- **Laat je cyclus checken als die onregelmatig is of afwezig.** — Onregelmatige cyclus duidt op hormonale of ovulatieproblemen. — [[0356 - The Pregnancy Doctor Pregnancy Halves Every Year After 32! If You Want 2+]] `1:34:17`
+- **Vrouwen: vast niet de week voor je menstruatie en eet dan meer glucose-vriendelijk.** — Progesteron heeft hogere glucose nodig en cortisol laag; vasten verhoogt cortisol en kan de cyclus laten wegblijven. — [[0363 - The Fasting Expert The Truth About Ozempic, These 3 Foods Are Leading To]] `51:32`
+- **Neem rust in de week voor je menstruatie bij brain fog, krampen of extreme prikkelbaarheid.** — Doorduwen in die week beschadigt het hormonale systeem; werkgevers krijgen er een beter functionerende werknemer voor terug. — [[0363 - The Fasting Expert The Truth About Ozempic, These 3 Foods Are Leading To]] `55:42`
 - **Vast niet lang; sluit de eetdag 2-3 uur voor het slapen en eet 's ochtends.** — Lange vasten kunnen de cyclus uitschakelen en maken genoeg eten moeilijk. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `28:10`
 
 ## Inzichten
@@ -27,11 +34,24 @@ afleveringen: 2
 - Een culturele 'hush' rond menstruatie en overgang houdt vrouwen en mannen onwetend; mannen zeggen na het lezen van haar hoofdstuk dat ze hun vrouw of dochter eindelijk begrijpen. — [[0256 - The Miracle Doctor EVERYONE should start Fasting right now! (NEW SCIENCE)]] `1:26:57`
 - Voor mannen is het klassieke werkweekritme (maandag-vrijdag, weekend vrij) goed; vrouwen zouden hun werk eigenlijk rond hun cyclus moeten plannen met een rustweek van dag 21-28. — [[0256 - The Miracle Doctor EVERYONE should start Fasting right now! (NEW SCIENCE)]] `1:34:46`
 - Voor mannen werkt een dieet met vlees, groente en fruit goed (testosteron en spier); vrouwen hebben minder vlees nodig en meer koolhydraten uit fruit, pompoen en aardappel, afgestemd op de cyclus. ⚠️ — [[0256 - The Miracle Doctor EVERYONE should start Fasting right now! (NEW SCIENCE)]] `1:36:49`
+- Vet werkt als orgaan: het maakt leptine en oestrogeen. Bij zeer laag lichaamsvet of bij dieten (negatieve energiebalans) dalen oestrogeen en progesteron en kan de menstruatie wegblijven; het lichaam signaleert dat het geen tijd is om te investeren in een zwangerschap. — [[0320 - World's No. 1 Exercise Professor Our Comfortable Lives Are Causing Cancer]] `33:58`
+- Sedentaire vrouwen hebben abnormaal hoge oestrogeen- en progesteronspiegels, wat mogelijk een reden is dat beweging het risico op borstkanker sterk verlaagt. — [[0320 - World's No. 1 Exercise Professor Our Comfortable Lives Are Causing Cancer]] `36:02`
+- Een gemiddelde moderne vrouw heeft ± 350-500 menstruatiecycli in haar leven, een jager-verzamelaar rond 50. Elke cyclus is een golf van oestrogeen en progesteron, wat het risico op borstkanker verhoogt. — [[0320 - World's No. 1 Exercise Professor Our Comfortable Lives Are Causing Cancer]] `56:26`
+- Na de eisprong maakt het corpus luteum progesteron, dat het implantatievenster opent en sluit; zonder zwangerschap sterft het na 2 weken en volgt menstruatie; bij zwangerschap houdt HCG het in stand. — [[0356 - The Pregnancy Doctor Pregnancy Halves Every Year After 32! If You Want 2+]] `1:03:29`
+- Een normale cyclus is regelmatig en voorspelbaar, 24-35 dagen; 28 is niet universeel. — [[0356 - The Pregnancy Doctor Pregnancy Halves Every Year After 32! If You Want 2+]] `1:11:20`
+- Zonder menstruatie ben je zwanger of ovuleer je niet; oorzaken zijn geen eicellen, hypothalamische dysfunctie, hypofyse- of schildklierproblemen, prolactine of PCOS. — [[0356 - The Pregnancy Doctor Pregnancy Halves Every Year After 32! If You Want 2+]] `1:13:23`
+- Het vruchtbare venster is de 5 dagen voor de eisprong plus de eisprongdag; ovulatie is ongeveer cycluslengte min 14. Bij een cyclus van 35 dagen is dat dag 21; apps met een standaardcyclus kunnen misleiden. — [[0356 - The Pregnancy Doctor Pregnancy Halves Every Year After 32! If You Want 2+]] `1:14:26`
+- Progesteron wil juist hogere glucose en lage cortisol. Wie de week voor de menstruatie vast, verhoogt cortisol en riskeert dat progesteron niet piekt, waardoor de cyclus wegblijft. — [[0363 - The Fasting Expert The Truth About Ozempic, These 3 Foods Are Leading To]] `51:32`
+- Menstrueren is volgens Pelz ook ontgiften: menstruatiebloed bevat ftalaten, parabenen, forever chemicals en plastics; wie niet bloedt, ontgift dat niet. ⚠️ — [[0363 - The Fasting Expert The Truth About Ozempic, These 3 Foods Are Leading To]] `52:34`
+- Een vrouwenlichaam is ritmisch; doorduwen in de week voor de menstruatie, wanneer energie laag is en je geprikkeld bent, beschadigt het hormonale systeem. Een beleid van drie vrije dagen per maand zonder uitleg ondersteunt dat. — [[0363 - The Fasting Expert The Truth About Ozempic, These 3 Foods Are Leading To]] `55:12`
+- Eén maaltijd per dag is volgens Pelz niet ideaal omdat het alleen een deel van het feast-famine-patroon nabootst; vrouwen die dit 90 dagen deden verloren hun cyclus en haar. Variatie in aantal maaltijden is beter. — [[0363 - The Fasting Expert The Truth About Ozempic, These 3 Foods Are Leading To]] `1:00:54`
 - Een gezond vetpercentage bij vrouwen is volgens de gast ongeveer 18-25%; essentieel vet is 10-13%. Zij stond op 11% bij een figure-wedstrijd, verloor haar menstruatie en kreeg hormonale problemen; ondertussen kreeg ze complimenten terwijl ze ongezond was. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `07:19`
 - Het vrouwelijk lichaam is gevoeliger voor voedselbeschikbaarheid: de eierstokken (ongeveer 100.000 mitochondriën per eicel) scannen of het veilig is zwanger te worden. Te vaak of te lang vasten kan een hongersignaal geven en de eisprong uitschakelen. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `27:40`
 
 ## Protocollen
 - **Cyclus-plan voor partners**: Dag 1-2: geef haar ruimte → Dag 2-12: bespreek conflicten, ga uit, ze is verbaal en open → Dag 10-15: ovulatie, hoogste libido en creativiteit → Na dag 15: hormoondaling, wees vriendelijk → Dag 17-28: progesteron; wees extra zorgzaam, vermijd grote conflicten — [[0256 - The Miracle Doctor EVERYONE should start Fasting right now! (NEW SCIENCE)]] `1:10:26`
+- **Vruchtbaar venster berekenen**: Bepaal je gemiddelde cycluslengte (dag 1 = eerste bloedingsdag) → Trek 14 af voor de verwachte ovulatiedag → Het venster is de 5 dagen ervoor plus de ovulatiedag → Of: elke dag/om de dag seks zonder tracken bij regelmatige cyclus — [[0356 - The Pregnancy Doctor Pregnancy Halves Every Year After 32! If You Want 2+]] `1:16:02`
+- **Cyclussynchroon vasten voor vrouwen**: Eerste cyclushelft (estrogeen): vasten werkt goed en maakt insulinegevoelig. → Tijdens de ovulatie en daarna: eet meer maaltijden en geen langdurig vasten. → Week voor de menstruatie: niet vasten, glucose hoger houden, cortisol laag houden, extra rust. → Eén maaltijd per dag hooguit in de eerste ongeveer 10 dagen van de cyclus. — [[0363 - The Fasting Expert The Truth About Ozempic, These 3 Foods Are Leading To]] `50:29`
 
 ## Verwant
-[[Cortisol]], [[Intermittent fasting]], [[Magnesium]], [[Insulin resistance]], [[Muscle mass]], [[Vitamin D]], [[Hormone replacement therapy]], [[Menopause]], [[Progesterone]], [[Calorie set point]], [[Hormonal hierarchy]], [[Toxins]], [[Estrogen]], [[Lymphatic system]], [[Ketone]]
+[[Insulin resistance]], [[Cortisol]], [[Intermittent fasting]], [[Progesterone]], [[Estrogen]], [[Menopause]], [[Sleep]], [[Continuous glucose monitor]], [[Ketone]], [[Microbiome]], [[Endocrine disruptors]], [[Magnesium]], [[Autophagy]], [[Vitamin D]], [[Feast-famine cycling]]

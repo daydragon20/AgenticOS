@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 11
+afleveringen: 12
 ---
 # Hard work
 
-*Komt voor in 11 aflevering(en).*
+*Komt voor in 12 aflevering(en).*
 
 ## Hoe gasten het zien
 - Hij kent geen enkel voorbeeld van iemand die zeer succesvol werd zonder hard te werken, ook sporters, chefs en pianisten niet. — [[0001 - E1 Sacrifice, WorkLife Balance & Purpose]]
@@ -15,6 +15,7 @@ afleveringen: 11
 - Werkethiek als het enige controleerbare onderdeel in een onvoorspelbare branche. — [[0227 - Seth Rogen Opens Up About His Self-Doubt & Struggles That Nobody Sees!]]
 - Werkethiek verslaat talent dat niet hard werkt; bij Brentford is hard werken de basis. — [[0274 - Ivan Toney I’m Finally Ready To Speak! The Truth About His Football Ban A]]
 - Leerde van Will Smith dat je niet de getalenteerdste hoeft te zijn als je het meeste werkt en doorgaat als anderen gaan slapen. — [[0283 - Nick Cannon How I ACCIDENTALLY Built A $1.3 Billion Business & My Ex-Wife]]
+- Je moet uren maken om goed te worden; later moet je jezelf niet kapotmaken. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]]
 - Hard werken betreft het bedrijf, jezelf, je relatie en je kinderen; je kunt niet maar half erin zitten. — [[0619 - Adam Neumann The Real Story Behind WeWork and a $4 Billion Cab Ride]]
 
 ## Advies
@@ -61,8 +62,13 @@ afleveringen: 11
 - Brentfords kracht is hard werken, niemand vrezen maar iedereen respecteren, en weten wat de manager wil en bereid zijn voor je teamgenoot te lopen. — [[0274 - Ivan Toney I’m Finally Ready To Speak! The Truth About His Football Ban A]] `27:35`
 - Stand-up maakte hem veelzijdig: je schrijft, regisseert, voert op, promoot en verkoopt alles zelf. Die repetities vanaf zijn 11e gaven hem op zijn 17e de vaardigheid om scripts te schrijven. — [[0283 - Nick Cannon How I ACCIDENTALLY Built A $1.3 Billion Business & My Ex-Wife]] `35:31`
 - Meesterschap komt uit plezier: als iets niet meer leuk is, stopt de batterij. Wat je meer dan tien jaar kunt volhouden is wat je leuk vindt, en daar verdien je uiteindelijk het meest mee. — [[0283 - Nick Cannon How I ACCIDENTALLY Built A $1.3 Billion Business & My Ex-Wife]] `40:09`
+- Zijn werkethos komt uit het zien dat zijn vader loyaal voor een groot bedrijf werkte, op zijn 65e werd weggestuurd zonder geld; daardoor wilde hij voor zichzelf werken. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `05:44`
+- Als song plugger voor countrymuziek zat hij zes maanden alleen en luisterde naar duizenden liedjes, maakte een lijst en liep alle platenlabels af, waardoor veel nummers gecoverd werden. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `24:03`
+- Om goed te worden moet je uren maken; mensen die op eigen kracht iets opbouwden hadden talent, instinct en werkten hard. Wie om 17.30 uur vertrekt en niet gebeld wil worden, krijgt zijn vertrouwen niet. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `1:29:30`
+- Als je jong bent en leert, zijn 18-urige dagen prima; later, als je groove er is, moet je jezelf niet kapotmaken. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `1:30:02`
+- Geef anderen niet de schuld als het misgaat, vertrouw je instinct en heb een sterke werkethos. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `1:45:39`
 - Hard werken is het belangrijkste, maar ook aan jezelf, je relatie en je kinderen; je kunt niet 80 of 90 procent erin zitten, het is 100 procent of het werkt niet. — [[0619 - Adam Neumann The Real Story Behind WeWork and a $4 Billion Cab Ride]] `44:36`
 - Wanneer je 100 procent erin zit is er geen tijd voor twijfel en angst; dat kan ook met een open agenda, zoals Buffett, zolang je volledig aanwezig bent. — [[0619 - Adam Neumann The Real Story Behind WeWork and a $4 Billion Cab Ride]] `45:39`
 
 ## Verwant
-[[Resilience]], [[Parenting]], [[Purpose]], [[Work-life balance]], [[Anxiety]], [[Imposter syndrome]], [[Identity]], [[Mental health]], [[Grief]], [[Leadership]], [[Team culture]], [[Therapy]], [[Empathy]], [[Social media]], [[Failure]]
+[[Resilience]], [[Parenting]], [[Work-life balance]], [[Purpose]], [[Anxiety]], [[Mental health]], [[Imposter syndrome]], [[Grief]], [[Identity]], [[Therapy]], [[Social media]], [[Creativity]], [[Leadership]], [[Happiness]], [[Authenticity]]

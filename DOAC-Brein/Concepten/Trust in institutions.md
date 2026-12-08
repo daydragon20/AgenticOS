@@ -13,4 +13,4 @@ afleveringen: 1
 - De coronapandemie was een mislukte generale repetitie: we leerden vooral dat we slecht reageren, verdeeldheid werd versterkt door mis- en desinformatie. Instituten moeten niet alleen vertrouwd worden maar betrouwbaar zijn. — [[0270 - WARNING By Sam Harris ChatGPT Could Be The Start Of The End. AI Could Des]] `53:39`
 
 ## Verwant
-[[Meditation]], [[Deepfake]], [[Psychedelics]], [[Misinformation]], [[Echo chamber]], [[Nuclear risk]], [[Social media]], [[Universal basic income]], [[Narrow AI]], [[Attention]], [[Honesty]], [[Provenance]], [[Death]], [[AI alignment]], [[Humanities]]
+[[Provenance]], [[Substrate independence]], [[Psychedelics]], [[Misinformation]], [[Nuclear risk]], [[Humanities]], [[Epistemic crisis]], [[Echo chamber]], [[Death]], [[Artificial general intelligence]], [[Attention]], [[Meditation]], [[Deepfake]], [[Narrow AI]], [[Belief change]]

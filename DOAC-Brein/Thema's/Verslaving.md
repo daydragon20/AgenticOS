@@ -3,16 +3,21 @@ type: thema
 ---
 # Verslaving
 
-34 afleveringen.
+39 afleveringen.
 
 ## Kernconcepten
-[[Addiction]], [[Resilience]], [[Therapy]], [[Grief]], [[Childhood trauma]], [[Boundaries]], [[Self-worth]], [[Authenticity]], [[Loneliness]], [[Shame]], [[Parenting]], [[Gratitude]], [[Work-life balance]], [[Social media]], [[Sobriety]], [[Meditation]], [[Trauma]], [[Attachment style]], [[Creativity]], [[Hedonic adaptation]], [[Integrity]], [[Emotional regulation]], [[Identity]], [[Depression]], [[Anxiety]], [[Fame]], [[People pleasing]], [[Mental health]], [[Burnout]], [[Happiness]], [[Forgiveness]], [[Twelve-step program]], [[Spirituality]], [[Mentorship]], [[Self-esteem]], [[Imposter syndrome]], [[Fatherhood]], [[Masculinity]], [[Psychedelics]], [[Perfectionism]]
+[[Addiction]], [[Therapy]], [[Resilience]], [[Grief]], [[Loneliness]], [[Childhood trauma]], [[Social media]], [[Shame]], [[Boundaries]], [[Trauma]], [[Self-worth]], [[Authenticity]], [[Sobriety]], [[Parenting]], [[Meditation]], [[Gratitude]], [[Work-life balance]], [[Emotional regulation]], [[Masculinity]], [[Mental health]], [[Spirituality]], [[Attachment style]], [[Creativity]], [[Dopamine]], [[Hedonic adaptation]], [[Integrity]], [[Identity]], [[Depression]], [[Anxiety]], [[Fame]], [[People pleasing]], [[Burnout]], [[Happiness]], [[Self-talk]], [[Forgiveness]], [[Twelve-step program]], [[Mentorship]], [[Self-esteem]], [[Imposter syndrome]], [[Fatherhood]]
 
 ## Afleveringen
 - [[0636 - The Hacker Who Hunts Predators Do These 3 Things Before You Get Hacked!]]
 - [[0624 - Neuroscientist Dr Sahar Yousef How to Break Phone Addiction and Focus]]
 - [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]]
 - [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]]
+- [[0351 - The Glucose Expert The Only Proven Way To Lose Weight Fast! Health Expert]]
+- [[0346 - Ozempic Expert Ozempic Increases This Disease By A Factor Of 9! They're L]]
+- [[0339 - Tim Dillon (Comedian) The Boomers Are A Selfish Generation!. Gen Z Has Ex]]
+- [[0335 - The Childhood Trauma Doctor Your Childhood Trauma Changes The Shape Of Yo]]
+- [[0331 - The Male Psychology Doctor “There Is A Crisis Going On With Men!, “We’ve]]
 - [[0302 - Busta Rhymes His Death Stopped My Career! Busta Rhymes Finally Opens Up A]]
 - [[0295 - The Exercise Expert This Popular Lifestyle Is Killing 1 Person Every 33 S]]
 - [[0292 - The Junk Food Doctor This Food Is Worse Than Smoking! & This Diet Prevent]]

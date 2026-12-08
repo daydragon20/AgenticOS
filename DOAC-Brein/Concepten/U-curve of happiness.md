@@ -17,4 +17,4 @@ afleveringen: 1
 - Op latere leeftijd waardeer je het mondaine (een tuin, een salade) omdat je de eindigheid van het leven ziet. Als je op 35 met kinderen en baan ongelukkig bent: het is normaal, hou vol, geluk wacht op je. — [[0190 - The Number One Reason This Generation Is Struggling Scott Galloway]] `44:09`
 
 ## Verwant
-[[Dating]], [[Advertising]], [[Online dating]], [[Attraction]], [[Mortality]], [[Longevity]], [[Partner choice]], [[Hiring]], [[Misogyny]], [[Politics]], [[Gratitude]], [[Self-compassion]], [[Leadership]], [[Mental health]], [[Branding]]
+[[Physical fitness]], [[Online dating]], [[Kindness]], [[Partner choice]], [[Mental health]], [[Innovation]], [[Relationships]], [[Feedback]], [[Loneliness]], [[Sports]], [[Economic security]], [[Parenting]], [[Self-compassion]], [[Gender gap in education]], [[Leadership]]

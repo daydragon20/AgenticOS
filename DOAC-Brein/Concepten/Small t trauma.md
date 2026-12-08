@@ -13,4 +13,4 @@ afleveringen: 1
 - **Vervul de emotionele basisbehoeften van je kind.** — Onvervulde emotionele behoeften verwonden kinderen, ook in liefdevolle gezinnen. — [[0193 - Gabor Mate The Childhood Lie That’s Ruining All Of Our Lives]] `49:48`
 
 ## Verwant
-[[Attachment]], [[Medicalization]], [[Psychoneuroimmunology]], [[Brain development]], [[Creativity]], [[Limiting belief]], [[Epigenetics]], [[Awareness]], [[Authenticity]], [[Agency]], [[Five Rs]], [[Workaholism]], [[Trauma]], [[Big T trauma]], [[Addiction]]
+[[Healthy anger]], [[Awareness]], [[Big T trauma]], [[Limiting belief]], [[Acceptance]], [[Psychoneuroimmunology]], [[Attachment]], [[Authenticity]], [[Trauma-triggering]], [[Creativity]], [[Compassion]], [[Trauma]], [[ADHD]], [[Workaholism]], [[Epigenetics]]

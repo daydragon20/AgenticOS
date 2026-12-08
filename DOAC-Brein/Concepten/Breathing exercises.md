@@ -20,4 +20,4 @@ afleveringen: 1
 - **Boxademhaling**: Kies een voorwerp met een rechthoekige vorm, zoals een deur of raam → Begin linksonder en volg met je ogen de zijde omhoog terwijl je 4 seconden inademt → Volg de bovenkant en houd 4 seconden vast → Volg de zijde omlaag en adem 4 seconden uit → Volg de onderkant en houd 4 seconden vast; herhaal — [[0122 - World Leading Psychologist How To Detach From Overthinking & Anxiety Dr J]] `1:14:23`
 
 ## Verwant
-[[Mortality]], [[Emotion]], [[Sleep]], [[Self-compassion]], [[Confidence]], [[Core belief]], [[Affirmations]], [[Intrinsic motivation]], [[Self-esteem]], [[Overload]], [[Goals]], [[Anxiety]], [[Intrusive thoughts]], [[Cognitive analytic therapy]], [[Values]]
+[[Acceptance and commitment therapy]], [[Relationships]], [[Intrinsic motivation]], [[Goals]], [[Overload]], [[Cognitive analytic therapy]], [[Sleep]], [[Self-compassion]], [[Values]], [[Core belief]], [[Habit]], [[Anxiety]], [[Mental filter]], [[Confidence]], [[Mortality]]

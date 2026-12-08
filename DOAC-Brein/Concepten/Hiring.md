@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 28
+afleveringen: 31
 ---
 # Hiring
 
-*Komt voor in 28 aflevering(en).*
+*Komt voor in 31 aflevering(en).*
 
 ## Hoe gasten het zien
 - Senior aanwerving duurt 12-18 maanden vanaf het moment dat je een gat ziet, waardoor een snelgroeiend bedrijf achter de feiten aan loopt. — [[0086 - Monzo CEO On Death Threats, Depression & Digital Banking Wars - Tom Blomf]]
@@ -21,6 +21,8 @@ afleveringen: 28
 - Spelers en medewerkers selecteren op inzet, liefde voor het spel en karakter; het blijft deels gokken. — [[0213 - David Moyes Reveals The Truth About Managing The Worlds Greatest Teams]]
 - Alleen onervaren jonge mensen aannemen was een fout; een balans van jong en ervaren geeft begrip van heden en toekomst. — [[0239 - NastyGal Founder I Was A Stripper! A Shoplifter! Then Built A $400m Busin]]
 - Selecteren op houding: vaardigheden zijn te leren, een verkeerde attitude vraagt een hersentransplantatie. — [[0303 - The Man Who Followed Elon Musk Everywhere Elon's Dad Abused Him, His Tran]]
+- Aanwerven via een cultuurinterview op eigenschappen van wie bij Hinge slaagde of mislukte. — [[0325 - Hinge Dating App CEO Everyone Said Hinge Was A TERRIBLE idea! The 7 Love]]
+- Aannemen van mensen die beter zijn dan jijzelf, snel handelen en niet blijven bij vrienden of mensen die in de 'stijl' passen. — [[0336 - George Heaton (Represent Founder) From My Garden Shed To $100m Business E]]
 - Hoge standaard voor talent; de hoogste in de afdeling stelt de maatstaf. — [[0599 - Why Are You Still Letting Fear Control Your Future]]
 - Cuban is slecht in aannemen omdat hij mensen wil redden; aannemen is cruciaal, langzaam aannemen en snel ontslaan. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]]
 
@@ -58,6 +60,9 @@ afleveringen: 28
 - **Schaal niet te snel na een grote investering.** — Het bedrijf kreeg bij integratie van 100 mensen geen gemeenschappelijke taal of cultuur. — [[0239 - NastyGal Founder I Was A Stripper! A Shoplifter! Then Built A $400m Busin]] `56:30`
 - **Groei geleidelijk waar je cultuur wilt behouden.** — Als de meeste mensen minder dan een jaar bij je werken, verandert de cultuur. — [[0285 - Spotify Founder “Spotify Was A Stupid Idea!” How A 23 Year Old Shy, Under]] `01:18:14`
 - **Neem mensen aan op attitude, niet alleen op vaardigheden.** — Een verkeerde attitude is bijna niet te veranderen. — [[0303 - The Man Who Followed Elon Musk Everywhere Elon's Dad Abused Him, His Tran]] `1:03:40`
+- **Werf aan op waarden met een cultuurinterview.** — Dat verlaagde vroeg vertrek en leidde tot zeer lage uitstroom. — [[0325 - Hinge Dating App CEO Everyone Said Hinge Was A TERRIBLE idea! The 7 Love]] `1:17:58`
+- **Neem sneller mensen aan en laat sneller mensen gaan.** — Het kost jaren groei als je wacht, en toptalent kan veel meer dan jij. — [[0336 - George Heaton (Represent Founder) From My Garden Shed To $100m Business E]] `21:23`
+- **Haal exceptionele, ervaren mensen binnen, ook als dat duur voelt.** — Hij laat je zien wat mogelijk is en kan een bedrijf van 20 naar 50 miljoen brengen. — [[0336 - George Heaton (Represent Founder) From My Garden Shed To $100m Business E]] `24:00`
 - **Kijk bij het aannemen van beginners naar AI-vaardigheid.** — Een beginner met AI-proficiency is volgens Steven 5-10x productiever dan één zonder. — [[0584 - EMERGENCY DEBATE The Economy Is About To Collapse! The 2026 AI Crisis Nob]] `35:49`
 - **Stel bij werving de vraag hoe diep iemand in AI zit en zoek mensen met AI-vaardigheden.** — Priestley vindt het steeds moeilijker mensen met de juiste skills te vinden. — [[0587 - Death of the Middle Class Billionaire vs Entrepreneur DEBATE - Daniel Pri]] `1:15:09`
 - **Zoek drie mensen in plaats van een eenhoorn.** — Een kloon van jezelf bestaat niet. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `20:31`
@@ -133,6 +138,16 @@ afleveringen: 28
 - Doudna's collegiale model (het hele team spreekt kandidaten en beslist samen over de fit) is het tegenovergestelde van Musk en werkt voor haar type leiderschap. — [[0303 - The Man Who Followed Elon Musk Everywhere Elon's Dad Abused Him, His Tran]] `51:42`
 - Musk selecteert op attitude: vaardigheden zijn te leren, maar een andere houding vraagt een hersentransplantatie. — [[0303 - The Man Who Followed Elon Musk Everywhere Elon's Dad Abused Him, His Tran]] `1:03:40`
 - Jobs noemde zijn beste product niet de iPhone of Mac maar het team dat producten blijft bouwen; teambouwen is het hoogste werk. — [[0303 - The Man Who Followed Elon Musk Everywhere Elon's Dad Abused Him, His Tran]] `1:04:10`
+- Aanwerven werkt via een cultuurinterview dat is afgeleid van de eigenschappen van wie bij Hinge slaagde en wie niet; dat verlaagde sterk het aantal mensen dat binnen een jaar vertrok en leidde tot zeer lage uitstroom. — [[0325 - Hinge Dating App CEO Everyone Said Hinge Was A TERRIBLE idea! The 7 Love]] `1:17:58`
+- Hij had al zijn vrienden aangenomen, niemand had een titel en iedereen deed vijftig dingen. De helft werkte, de helft niet; hij had mensen binnengehaald die niet in mode thuishoorden en hun carrière liep anders dan zou moeten. — [[0336 - George Heaton (Represent Founder) From My Garden Shed To $100m Business E]] `19:48`
+- Zijn belangrijkste aanwervingsles: hire sneller en vuur sneller. Hij wachtte jaren omdat mensen niet bij het merk leken te passen, terwijl mensen die er niet uitzien als streetwear-fans het beter kunnen. — [[0336 - George Heaton (Represent Founder) From My Garden Shed To $100m Business E]] `21:23`
+- Exceptionele mensen binnenhalen voelt duur maar is nooit slecht, en het is de enige manier om uit de vicieuze cirkel te komen waarbij een klein bedrijf geen toptalent kan betalen en daardoor niet groeit (Bartlett's observatie bij Dragons' Den-investeringen). — [[0336 - George Heaton (Represent Founder) From My Garden Shed To $100m Business E]] `22:55`
+- Een CEO van een bedrijf van 500 miljoen aannemen voor Represent (toen 20 miljoen) liet Heaton nieuwe mogelijkheden zien: geografieën, producten met een lange levensduur en groeikanalen. Zo ging het bedrijf van 20 naar 50 miljoen. Je weet niet wat je niet weet. — [[0336 - George Heaton (Represent Founder) From My Garden Shed To $100m Business E]] `24:00`
+- Heaton ruziede hevig over Portugal met zijn product-chef James en had ongelijk; zichzelf in de weg staan en niet openstaan voor andere manieren is wat veel mensen belemmert. — [[0336 - George Heaton (Represent Founder) From My Garden Shed To $100m Business E]] `36:54`
+- Topmensen aantrekken, zoals een CEO van Puma, gebeurt door een relatie over jaren op te bouwen (James had vijf jaar contact), door de sterke leiding en de gedachte dat het merk geen plafond heeft. — [[0336 - George Heaton (Represent Founder) From My Garden Shed To $100m Business E]] `43:07`
+- Een slechte eigenschap bij medewerkers is vastzitten in oude manieren en niet open staan voor verandering. Sommige mensen brengen je naar 50 miljoen, anderen naar 250 miljoen of een miljard, en dat zijn niet dezelfde mensen; wees dankbaar voor wat ze doen. Originele medewerkers die nieuwe, hogere instroom blokkeren door ego en comfort zijn een probleem. — [[0336 - George Heaton (Represent Founder) From My Garden Shed To $100m Business E]] `1:30:25`
+- Je hoeft niet goed te zijn in zakendoen: begin, ontdek onderweg en zet mensen op de plekken waar je zwak bent die er beter in zijn. Pas toen Represent dat deed ging het groeien. — [[0336 - George Heaton (Represent Founder) From My Garden Shed To $100m Business E]] `1:38:15`
+- Goed management haalt belemmeringen weg voor mensen die vakwerk doen en houdt bureaucratie minimaal; organisatiegrootte en hiring moeten passen bij wat het spel vraagt, niet meer. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `1:11:27`
 - 'Ik kan niemand vertrouwen' is vaak ego: bedrijven bestaan voor klanten, niet voor onze emotionele behoefte om nodig te zijn; je kunt het in een tiende van de tijd leren overdragen. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `19:30`
 - Wie een kloon van zichzelf zoekt (eenhoorn) vindt niemand; zoek drie mensen die samen die rol dekken, zoals een neushoorn voor de hoorn, een paard en vuurvliegjes voor de glans. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `20:31`
 - Zijn eigen fout bij het inhuren: de lat lag niet hoog genoeg; de persoon met de hoogste standaard in een afdeling moet die afdeling leiden. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `22:35`
@@ -151,4 +166,4 @@ afleveringen: 28
 - **Klantenproces voor het werven van personeel**: Applicatie-leadgen (sollicitatietekst) → Nurture (snel plannen, case studies, VSL van 13 minuten) → Interview als verkoop (interviewscript en role play) → Onboarding (30-60-90 plan) → Retentie en groei (loopbaanpad, vraag 'wat zou je hier voor altijd houden') — [[0599 - Why Are You Still Letting Fear Control Your Future]] `1:34:24`
 
 ## Verwant
-[[Leadership]], [[Work-life balance]], [[Resilience]], [[Entrepreneurship]], [[Happiness]], [[Parenting]], [[Imposter syndrome]], [[Focus]], [[Company culture]], [[Delegation]], [[Failure]], [[Relationships]], [[Career]], [[Mental health]], [[Purpose]]
+[[Leadership]], [[Work-life balance]], [[Resilience]], [[Entrepreneurship]], [[Company culture]], [[Parenting]], [[Happiness]], [[Imposter syndrome]], [[Focus]], [[Failure]], [[Delegation]], [[Relationships]], [[Career]], [[Mental health]], [[Purpose]]

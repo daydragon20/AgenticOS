@@ -32,4 +32,4 @@ afleveringen: 2
 - Rijke mensen zijn vaak in meerdere domeinen heel goed: ze zijn op tijd, bereiden zich voor en zijn sociaal vaardig. Het idee dat topmensen thuis een ramp zijn is een geruststellend verhaal. — [[0265 - The Money Expert Do Not Buy A House!... The 10 Ways To Make REAL Money! R]] `1:29:01`
 
 ## Verwant
-[[Social responsibility]], [[Scaling]], [[Personal branding]], [[Fear of loss]], [[Creator economy]], [[Therapy]], [[Role models]], [[Boundaries]], [[Marriage]], [[Immigrant mindset]], [[Consistency]], [[Intrinsic motivation]], [[Gender bias]], [[Social media]], [[Authenticity]]
+[[Creator economy]], [[Fame]], [[Intrinsic motivation]], [[Real estate]], [[Social responsibility]], [[Immigrant mindset]], [[Double standard]], [[Consistency]], [[Boundaries]], [[Gender bias]], [[Authenticity]], [[Scaling]], [[Personal branding]], [[Childhood trauma]], [[Stalking]]

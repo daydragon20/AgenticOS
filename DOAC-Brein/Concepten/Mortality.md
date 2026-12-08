@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 18
+afleveringen: 21
 ---
 # Mortality
 
-*Komt voor in 18 aflevering(en).*
+*Komt voor in 21 aflevering(en).*
 
 ## Hoe gasten het zien
 - Besef dat het leven eindig is, hier gebruikt om keuzes te toetsen (deathbed thinking). — [[0068 - How To Chase Your Dreams Without Fear Holding You Back with Fran Millar]]
@@ -21,6 +21,9 @@ afleveringen: 18
 - Dood als maatschappelijk geaccepteerd gegeven dat zelfdestructief gedrag voedt. — [[0269 - The Man That’s Ageing Backwards “I Use My Son’s Blood To Reverse My Age!]]
 - De dood van zijn vader liet Wilson het lichaam zien als omhulsel en de geest als doorgaand. — [[0276 - Rainn Wilson I was so unhappy during The Office! (Dwight Schrute)]]
 - Het besef van sterfelijkheid maakte hem rustig en gericht op leven in plaats van op angst. — [[0283 - Nick Cannon How I ACCIDENTALLY Built A $1.3 Billion Business & My Ex-Wife]]
+- Besef van sterfelijkheid geeft urgentie, intensiteit en waardering voor het alledaagse. — [[0334 - The Manipulation Expert You're Being Manipulated!, Use Jealousy To Manipu]]
+- Nadenken over de dood scherpt je prioriteiten; leef alsof je zes maanden hebt. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]]
+- Het overlijden van zijn grootmoeder deed hem prioriteiten herzien: minder jagen op groei, meer tijd voor mensen. — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]]
 - Het besef dat het leven kort is en dat je nu moet beginnen aan wat je wilt doen. — [[0588 - Archaeology WARNING They Secretly Found Antarctica 300 Years Before Us -]]
 
 ## Advies
@@ -34,6 +37,9 @@ afleveringen: 18
 - **Vergeef jezelf je fouten en wees minder hard voor jezelf.** — Het grootste spijtgevoel aan het eind van het leven is te hard voor jezelf zijn geweest. — [[0190 - The Number One Reason This Generation Is Struggling Scott Galloway]] `51:58`
 - **Beoefen mindfulness en praat over je sterfelijkheid.** — Het maakt het proces van het ouder worden en de angst voor het einde makkelijker. — [[0221 - Richard Hammond The heartbreaking conversation that I am STILL avoiding!]] `1:14:07`
 - **Zeg hardop 'driving is the most dangerous thing I do' voor je in de auto stapt.** — Autorijden is de grootste dagelijkse sterfterisico, en we vergeten dat steeds. — [[0269 - The Man That’s Ageing Backwards “I Use My Son’s Blood To Reverse My Age!]] `38:16`
+- **Mediteer en besef dat dit je laatste gedachte kan zijn.** — Het geeft perspectief en intensiteit. — [[0334 - The Manipulation Expert You're Being Manipulated!, Use Jealousy To Manipu]] `1:19:00`
+- **Neem je gezondheid, bewegen en dierbaren niet voor lief.** — Het kan plots verdwijnen. — [[0334 - The Manipulation Expert You're Being Manipulated!, Use Jealousy To Manipu]] `1:24:13`
+- **Leef alsof je zes maanden hebt.** — Dit toont je echte prioriteiten. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `36:44`
 - **Begin nu aan wat je wilt doen met je leven.** — Hancock (75) merkt dat het leven 'collapsed' lijkt en je anders de kans mist. — [[0588 - Archaeology WARNING They Secretly Found Antarctica 300 Years Before Us -]] `1:19:17`
 - **Probeer het verleden recht te zetten en leer van fouten in plaats van ze te herhalen.** — Hancock gebruikt dit als levensbalans, zoals het Egyptische hartoordeel. — [[0588 - Archaeology WARNING They Secretly Found Antarctica 300 Years Before Us -]] `1:31:46`
 
@@ -66,8 +72,16 @@ afleveringen: 18
 - Zijn vriend Dave, terminaal ziek met stadium-vier maagkanker, zei dat alles 'statische ruis' is: e-mails, vergaderingen, afspraken. Dave bleef vooral focussen op vechten tegen de ziekte en vond sterfelijkheid te beangstigend. — [[0276 - Rainn Wilson I was so unhappy during The Office! (Dwight Schrute)]] `33:18`
 - Een diagnose maakte de tikkende klok hoorbaar: hij gaf meer waarde aan relaties en tijd en liet relaties los die tijd kostten. — [[0283 - Nick Cannon How I ACCIDENTALLY Built A $1.3 Billion Business & My Ex-Wife]] `1:21:22`
 - Wie niet bang is om dood te gaan, richt zich op leven. In het ziekenhuis was hij rustig en tevreden. — [[0283 - Nick Cannon How I ACCIDENTALLY Built A $1.3 Billion Business & My Ex-Wife]] `1:24:28`
+- Na zijn beroerte is sterfelijkheid een motivator: hij mediteert met de gedachte dat dit zijn laatste gedachte kan zijn, en voelt urgentie bij zijn boek. — [[0334 - The Manipulation Expert You're Being Manipulated!, Use Jealousy To Manipu]] `1:18:28`
+- Besef van sterfelijkheid geeft intensiteit en waardering, waardoor je geen jaloezie voelt. Jongeren nemen gezondheid en bewegen te vanzelfsprekend. — [[0334 - The Manipulation Expert You're Being Manipulated!, Use Jealousy To Manipu]] `1:20:35`
+- Zijn beroerte had voorkomen kunnen worden: stress door het schrijven, hoge bloeddruk, vergeten medicatie, een wespensteek en een steroide die de bloeddruk verhoogde. Hij had trager moeten werken. — [[0334 - The Manipulation Expert You're Being Manipulated!, Use Jealousy To Manipu]] `1:54:33`
+- Na succes verschuif je van meetbare naar onmeetbare maatstaven; we ruilen het meetbare (werk) tegen het onmeetbare (tijd met ouders) en merken het pas als het nul wordt. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `20:13`
+- Sterfelijkheid denken we te weinig na: we leven tussen twee oceanen van duisternis in een korte lichtstraal; dat maakt het leven kostbaar. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `23:52`
+- Rouw is cumulatief; ook verlies van een huisdier raakt, omdat het je eigen sterfelijkheid benadert. De eulogie (wat zeggen mensen op je begrafenis) is de verborgen maatstaf. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `34:11`
+- Wie zes maanden te leven heeft, heeft de laagste tolerantie voor onzin; leef nu zoals je dan zou leven. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `36:44`
+- Na het overlijden van zijn grootmoeder liet Bustamante het idee los om zijn bedrijf elk jaar te verdrievoudigen. Hij besloot dat zijn team kan schalen en dat hij zelf vooral moet enablen en zijn tijd aan zijn naasten moet geven. — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]] `03:38`
 - Het Egyptische oordeel van de dode: het hart wordt gewogen tegen de veer van Ma'at, met 42 vragen (niet stelen, niet doden). Hancocks lezing: je kreeg een mensenlichaam en breed brein; wat deed je ermee? Fouten maken is menselijk, de vraag is of je ervan leert. — [[0588 - Archaeology WARNING They Secretly Found Antarctica 300 Years Before Us -]] `1:30:43`
 - Het overlijden van zijn ouders confronteerde Cuban met zijn sterfelijkheid en bracht de broers dichter bij elkaar; het speelde mee bij het verlaten van Shark Tank en het verkopen van de Mavs. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]] `01:10:26`
 
 ## Verwant
-[[Relationships]], [[Parenting]], [[Resilience]], [[Anxiety]], [[Work-life balance]], [[Sleep]], [[Habit]], [[Therapy]], [[Grief]], [[Longevity]], [[Gratitude]], [[Identity]], [[Authenticity]], [[Self-compassion]], [[Meaning]]
+[[Relationships]], [[Parenting]], [[Resilience]], [[Anxiety]], [[Trauma]], [[Grief]], [[Entrepreneurship]], [[Gratitude]], [[Authenticity]], [[Work-life balance]], [[Identity]], [[Sleep]], [[Habit]], [[Confidence]], [[Meaning]]

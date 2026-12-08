@@ -14,4 +14,4 @@ afleveringen: 1
 - Banenverlies komt pas na de intelligentie-explosie: bedrijven automatiseren eerst zichzelf, dan zoeken ze superintelligentie, en pas daarna breidt AI uit naar de economie. Daardoor merken mensen het pas als regulering te laat is. — [[0597 - Will AI Take Your Job Before 2030 OpenAI Whistleblower's Warning!]] `57:21`
 
 ## Verwant
-[[Recursive self-improvement]], [[Rationalization]], [[Technological unemployment]], [[AI regulation]], [[Forecasting]], [[Race dynamics]], [[Neural network]], [[Pre-training]], [[Lie detection]], [[Superintelligence]], [[AI 2027]], [[AI alignment]], [[Interpretability]], [[Existential risk]], [[Loss of control]]
+[[Pre-training]], [[AI 2040 Plan A]], [[Transparency]], [[Technological unemployment]], [[AI 2027]], [[Loss of control]], [[Rationalization]], [[Concentration of power]], [[Inference]], [[Superintelligence]], [[Recursive self-improvement]], [[Safety case]], [[AI regulation]], [[Neural network]], [[Interpretability]]

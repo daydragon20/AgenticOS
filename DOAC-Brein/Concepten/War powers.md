@@ -15,4 +15,4 @@ afleveringen: 1
 - De enige echte exit is dat Democraten na de midterms het Congres winnen en het geld voor de oorlog stoppen, zoals Congres in 1974 deed voor Vietnam; de president kan dit omzeilen via veto, artikel 2-bevoegdheid en herverdeling van begrotingsgeld, wat een grondwettelijke crisis kan geven. — [[0600 - URGENT UPDATE - Iran War Expert 70% Chance US Sends Troops To Iran THIS W]] `1:18:44`
 
 ## Verwant
-[[Domestic political violence]], [[Air power]], [[Geopolitics]], [[Suicide terrorism]], [[Oil supply shock]], [[Regional hegemon]], [[Strategic Petroleum Reserve]], [[Balance of power]], [[Refining capacity]], [[Asymmetric warfare]], [[Escalation trap]], [[Strait of Hormuz]], [[Midterm elections]], [[Military occupation]]
+[[Oil supply shock]], [[Asymmetric warfare]], [[Regional hegemon]], [[Strait of Hormuz]], [[Balance of power]], [[Air power]], [[Geopolitics]], [[Refining capacity]], [[Suicide terrorism]], [[Domestic political violence]], [[Escalation trap]], [[Midterm elections]], [[Strategic Petroleum Reserve]], [[Military occupation]]

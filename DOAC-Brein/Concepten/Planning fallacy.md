@@ -13,4 +13,4 @@ afleveringen: 2
 - Tegenwerpingen van zijn team ('dit is onmogelijk') werden telkens beantwoord door drie of vier kleine problemen op te lossen; dat gaf de illusie dat het grote probleem ook oplosbaar was. Een vroege obstakel had alles kunnen stoppen. — [[0202 - (EXCLUSIVE) Billy McFarland The Man Behind The Infamous Fyre Festival Dis]] `31:36`
 
 ## Verwant
-[[Anxiety]], [[Relationships]], [[Microaggression]], [[Intentionality]], [[Monogamy]], [[Doubt]], [[Trade-offs]], [[Self-talk]], [[Meaning]], [[Dating]], [[Masking]], [[Purpose]], [[Risk]], [[Hard work]], [[Therapy]]
+[[Relationships]], [[Anxiety]], [[Forgiveness]], [[Doubt]], [[Idea validation]], [[Purpose]], [[Innovation]], [[Grief]], [[Sales]], [[Self-acceptance]], [[Risk]], [[Validation]], [[Service]], [[Acceptance]], [[Intentionality]]

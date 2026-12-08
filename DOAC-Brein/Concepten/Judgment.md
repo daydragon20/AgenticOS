@@ -21,4 +21,4 @@ afleveringen: 2
 - Fouten maken bepaalt niet wie je kunt worden; elk mens kan in de gevangenis belanden en niet iedereen daar is slecht. Daarom: oordeel niet op basis van wat iemand deed. — [[0194 - The Man Wrongfully Convicted Of A Murder He Didn’t Commit Raphael Rowe]] `2:10:01`
 
 ## Verwant
-[[Resilience]], [[Open-plan office]], [[Marketing]], [[Listening]], [[Prosody]], [[Gratitude]], [[Confidence]], [[Breathing practice]], [[Active listening]], [[Empathy]], [[Echo chamber]], [[Validation]], [[Authenticity]], [[Sound design]], [[Need to be right]]
+[[Resilience]], [[Sound design]], [[Public speaking]], [[Validation]], [[Communication]], [[Acceptance]], [[Prosody]], [[Audio branding]], [[Open-plan office]], [[Authenticity]], [[Parenting]], [[Storytelling]], [[Values]], [[Echo chamber]], [[Conflict avoidance]]

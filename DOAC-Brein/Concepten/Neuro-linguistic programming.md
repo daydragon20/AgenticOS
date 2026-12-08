@@ -14,4 +14,4 @@ afleveringen: 1
 - NLP-uitgangspunt: de kaart is niet het gebied. Je beleving van de wereld is niet de wereld; het is moeilijk, maar gemakkelijker om hoe je denkt te veranderen dan de wereld. — [[0106 - Jimmy Carr The Easiest Way To Live A Happier Life]] `1:26:31`
 
 ## Verwant
-[[Envy]], [[Purpose]], [[Identity]], [[Hard work]], [[Gratitude]], [[Mental health]], [[Beliefs]], [[Anxiety]], [[Entrepreneurship]], [[Flow]], [[Cancel culture]], [[Panic attack]], [[Imposter syndrome]], [[Happiness]], [[Money]]
+[[Mental health]], [[Purpose]], [[Comparison]], [[Loneliness]], [[Specialisation]], [[Anxiety]], [[Imposter syndrome]], [[Envy]], [[Failure]], [[Beliefs]], [[Happiness]], [[Entrepreneurship]], [[Depression]], [[Gratitude]], [[Hard work]]

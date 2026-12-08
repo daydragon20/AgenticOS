@@ -44,4 +44,4 @@ afleveringen: 5
 - **Defensief tegen AI-oplichting**: Wees sceptisch bij verzoeken om geld, ook als de stem bekend klinkt → Gebruik tweefactor- of meerfactorauthenticatie → Trianguleer tussen meerdere onafhankelijke bronnen voordat je handelt → Laat AI-systemen fraude en verdachte patronen detecteren — [[0278 - Google DeepMind Co-founder AI Could Release A Deadly Virus - It’s Getting]] `59:08`
 
 ## Verwant
-[[Artificial intelligence]], [[Universal basic income]], [[Regulation]], [[Parenting]], [[Deepfake]], [[Autonomous weapons]], [[Transhumanism]], [[Superintelligence]], [[Existential risk]], [[Control problem]], [[Job displacement]], [[Climate change]], [[Emergent properties]], [[Creativity]], [[Ethics]]
+[[Artificial intelligence]], [[Universal basic income]], [[Parenting]], [[Regulation]], [[Transhumanism]], [[Autonomous weapons]], [[Superintelligence]], [[Deepfake]], [[Existential risk]], [[Loneliness]], [[Alignment]], [[Prisoner's dilemma]], [[Detachment]], [[Hope]], [[Creativity]]

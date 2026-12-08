@@ -34,4 +34,4 @@ afleveringen: 6
 - Egoistisch zijn betekende voor Busta dat hij belangrijke momenten van zijn kinderen miste: afstuderen van zoon en dochter, leren rijden, fietsen; hij erkent eigen verantwoordelijkheid. — [[0302 - Busta Rhymes His Death Stopped My Career! Busta Rhymes Finally Opens Up A]] `1:00:49`
 
 ## Verwant
-[[Work-life balance]], [[Grief]], [[Resilience]], [[Purpose]], [[Mindset]], [[Leadership]], [[Mental health]], [[Decision making]], [[Mentorship]], [[Trauma]], [[Happiness]], [[Attention to detail]], [[Self-love]], [[Meditation]], [[Self-awareness]]
+[[Work-life balance]], [[Grief]], [[Resilience]], [[Purpose]], [[Mental health]], [[Leadership]], [[Trauma]], [[Mentorship]], [[Attention to detail]], [[Decision making]], [[Happiness]], [[Mindset]], [[Self-awareness]], [[Meditation]], [[Self-love]]

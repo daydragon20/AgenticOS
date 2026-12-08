@@ -16,4 +16,4 @@ afleveringen: 1
 - All-or-nothing denken helpt in carriere maar schaadt vriendschappen en vieringen; leer wanneer een gedachtepatroon je dient en wanneer niet, in plaats van het geheel af te wijzen. — [[0136 - Lilly Singh My Deepest Insecurities Led To My Greatest Achievements]] `1:09:20`
 
 ## Verwant
-[[Self-love]], [[Purpose]], [[Identity]], [[Meditation]], [[Relationship]], [[Proving yourself]], [[Nervous system]], [[Compromise]], [[Forgiveness]], [[Chip on the shoulder]], [[Empathy]], [[Anxiety]], [[Authenticity]], [[Energy management]], [[Relevance]]
+[[Forgiveness]], [[Compromise]], [[Purpose]], [[Energy management]], [[Criticism]], [[Intuition]], [[Disruption]], [[Authenticity]], [[Friendship]], [[Proving yourself]], [[Anxiety]], [[Nervous system]], [[Chip on the shoulder]], [[Cancel culture]], [[Enoughness]]

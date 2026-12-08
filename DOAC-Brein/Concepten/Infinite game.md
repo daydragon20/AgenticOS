@@ -23,4 +23,4 @@ afleveringen: 4
 - Simon meet succes aan momentum, niet aan prestatie; zijn carriere is een ijsberg waarvan de top zichtbaar wordt terwijl het meeste nog onder water ligt, en hij wil systemen achterlaten die zijn werk laten doorgaan. — [[0230 - Simon Sinek Opens Up About His Struggle with Loneliness, Love, Dating!]] `1:30:28`
 
 ## Verwant
-[[Vulnerability]], [[Trauma]], [[Feedback]], [[Communication]], [[Why]], [[Purpose]], [[Relationship]], [[Leadership]], [[Career]], [[Honesty]], [[Trust]], [[ADHD]], [[Remote work]], [[Loneliness]], [[Monogamy]]
+[[Feedback]], [[Communication]], [[Trauma]], [[Vulnerability]], [[Purpose]], [[Loneliness]], [[Leadership]], [[Career]], [[Remote work]], [[ADHD]], [[Trust]], [[Relationship]], [[Why]], [[Honesty]], [[Monogamy]]

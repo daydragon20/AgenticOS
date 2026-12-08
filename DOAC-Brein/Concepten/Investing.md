@@ -35,4 +35,4 @@ afleveringen: 6
 - Beleggen geeft ook een mannelijk gevoel van zelfzorg, zoals sporten: je voelt je beter over jezelf. — [[0286 - The Relationships Professor “This Is An Emergency!” The Number Of Men Hav]] `47:22`
 
 ## Verwant
-[[Social media]], [[Fame]], [[Happiness]], [[Relationships]], [[Entrepreneurship]], [[Mentorship]], [[Resilience]], [[Purpose]], [[Alcohol]], [[Creativity]], [[Mental health]], [[Intrinsic motivation]], [[Addiction]], [[Parenting]], [[Loneliness]]
+[[Fame]], [[Relationships]], [[Happiness]], [[Social media]], [[Entrepreneurship]], [[Mentorship]], [[Resilience]], [[Alcohol]], [[Mental health]], [[Purpose]], [[Intrinsic motivation]], [[Loneliness]], [[Parenting]], [[Creativity]], [[Addiction]]

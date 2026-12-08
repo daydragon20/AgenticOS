@@ -25,4 +25,4 @@ afleveringen: 1
 - **Eerste stap uit een verslaving en leegte (Bens route)**: Herinner je wat je als kind wilde worden; ga zitten met de vraag wat je echt wilt. → Vertel het aan iemand die dichtbij staat en zoek steun (bij hem moeder en vriendin). → Gooi de middelen weg en begin direct met kleine gezonde stappen: hardlopen, gezond eten, opruimen. → Begin een concreet traject met een einddoel (sollicitatie, selectie) en werk eraan met fysieke training. → Haal de eerste mijlpaal en erken die voor jezelf. — [[0069 - Suicidal Drug Addict To Elite Military Commando with Ben Williams]] `31:06`
 
 ## Verwant
-[[Trauma & rouw]], [[Identity]], [[Role model]], [[ARA framework]], [[Integrity]], [[Striving]], [[Commando mindset]], [[Startup funding]], [[Validation]], [[Running]], [[Mental health at work]], [[Marginal gains]], [[Entitlement]], [[Cheerfulness]], [[Childhood trauma]]
+[[Emotional regulation]], [[Running]], [[ARA framework]], [[Validation]], [[Decompression]], [[Trauma & rouw]], [[Excellence]], [[Courage]], [[Participation trophy]], [[Startup funding]], [[Integrity]], [[PTSD]], [[Childhood trauma]], [[Mental health at work]], [[Entitlement]]

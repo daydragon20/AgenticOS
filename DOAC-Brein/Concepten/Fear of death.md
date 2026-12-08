@@ -15,4 +15,4 @@ afleveringen: 2
 - Zijn theorie: het menselijk bestaan is een catch-22 van een overlevingsinstinct en de zekerheid van sterven; mensen gaan er mee om via kinderen, religie of het achterlaten van werk. Hij miste die uitwegen en dacht jong te sterven, dus daagde hij de dood uit met stunts. — [[0261 - JACKASS Star Steve-O A SHOCKING Story Of Unaddressed Childhood Trauma, 3-]] `23:05`
 
 ## Verwant
-[[Anxiety]], [[Relationships]], [[Personal branding]], [[Insomnia]], [[Default mode network]], [[OKR]], [[Sleep]], [[Gratitude]], [[Omega-3]], [[Intrinsic motivation]], [[Psychedelics]], [[Ikigai]], [[Company values]], [[Walking]], [[Entrepreneurship]]
+[[Relationships]], [[Anxiety]], [[Psychedelics]], [[Intrinsic motivation]], [[Sleep]], [[Ikigai]], [[Antioxidant]], [[Personal branding]], [[Company values]], [[Imposter syndrome]], [[OKR]], [[Nutrition]], [[Habit formation]], [[Failure]], [[Happiness]]

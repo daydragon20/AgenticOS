@@ -30,4 +30,4 @@ afleveringen: 6
 - Ze bouwde vroeg zelfvertrouwen op door werk waarin lezen niet hoefde en waar ze uitblonk; zonder dyslexie was ze naar eigen zeggen niet zo succesvol geweest. — [[0204 - Barbara Corcoran Turning $1,000 to $1 Billion!]] `17:11`
 
 ## Verwant
-[[Leadership]], [[Entrepreneurship]], [[Hiring]], [[Authenticity]], [[Failure]], [[Imposter syndrome]], [[Work-life balance]], [[Purpose]], [[Risk management]], [[Depression]], [[Identity]], [[Grief]], [[Mental health]], [[Happiness]], [[Conflict resolution]]
+[[Leadership]], [[Entrepreneurship]], [[Authenticity]], [[Imposter syndrome]], [[Failure]], [[Hiring]], [[Work-life balance]], [[Mental health]], [[Purpose]], [[Depression]], [[Stress]], [[Happiness]], [[Risk management]], [[Simplicity]], [[Conflict resolution]]

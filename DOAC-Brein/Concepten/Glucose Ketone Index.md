@@ -25,4 +25,4 @@ afleveringen: 1
 - **GKI berekenen**: Prik je vinger met een meter die glucose en ketonen meet (bijv. KetoMojo). → Lees glucose in mg/dl af, deel door 18 voor mmol/l. → Lees ketonen in mmol/l af. → Deel glucose (mmol/l) door ketonen (mmol/l); dat is je GKI. → Voorbeeld: 90 mg/dl = 5 mmol/l; bij ketonen 0,4 is GKI 12,5. → Lees de zone af op de grafiek (groen/geel is preventie, rood is risico). — [[0598 - Cancer Researcher The Overlooked Research Cancer Patients Should Know]] `51:08`
 
 ## Verwant
-[[Microplastics]], [[Insulin]], [[Press-pulse strategy]], [[Ketone bodies]], [[Chronic stress]], [[Forever chemicals]], [[Sleep]], [[Glucose]], [[Metabolic therapy]], [[Lang leven & veroudering]], [[Ultra-processed food]], [[Fermentation]], [[Warburg effect]], [[Mitochondria]], [[Reactive oxygen species]]
+[[Cachexia]], [[Cancer]], [[Press-pulse strategy]], [[Exercise]], [[Chronic inflammation]], [[Sleep]], [[Ketosis]], [[Glucose]], [[Hyperbaric oxygen therapy]], [[Insulin]], [[Lang leven & veroudering]], [[Forever chemicals]], [[Microplastics]], [[Metabolic therapy]], [[Metastasis]]

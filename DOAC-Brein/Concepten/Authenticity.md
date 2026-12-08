@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 69
+afleveringen: 75
 ---
 # Authenticity
 
-*Komt voor in 69 aflevering(en).*
+*Komt voor in 75 aflevering(en).*
 
 ## Hoe gasten het zien
 - Eerlijk, ongescript en onopgesmukt je verhaal vertellen werkt harder dan een gepolijst product. — [[0002 - E2 Happiness, Meditation & Weird Wins]]
@@ -65,6 +65,10 @@ afleveringen: 69
 - Echtheid en delen van de rommelige 99% van het leven maakt verbinding mogelijk. — [[0293 - The Love Expert Why Women Are Addicted To Fk Boys & Why You Should Have A]]
 - Werk dat waar is voor de maker blijft bestaan en raakt mensen, in tegenstelling tot werk gemaakt voor views. — [[0306 - Casey Neistat (The Untold Story) I was a homeless dad at 15 & had $200k d]]
 - Een intern signaal dat zegt dat iets niet bij je past, ook als er veel geld tegenover staat. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]]
+- Jezelf tonen in profiel en gesprek; ook een van Hinges drie kernwaarden. — [[0325 - Hinge Dating App CEO Everyone Said Hinge Was A TERRIBLE idea! The 7 Love]]
+- Een stevige eigen identiteit werkt averechts op narcisten: ze proberen die te ontmantelen of haken af. — [[0329 - The Narcissism Doctor 1 In 6 People Are Narcissists!, Are Narcissists Bet]]
+- Wie je zegt dat je bent ook echt zijn; geen masker uit onzekerheid of angst, want God kan niet zegenen wie je voorwendt te zijn. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]]
+- Laat artiesten zichzelf zijn; geen stylist, geen gerepeteerde spiel. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]]
 - Godin noemt authenticiteit een valkuil; professionals zijn consistent en houden hun belofte. — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]]
 
 ## Advies
@@ -141,6 +145,14 @@ afleveringen: 69
 - **Verwijder je statistieken en maak wat je geweldig vindt.** — Het houdt je gericht op waar werk om gaat. — [[0306 - Casey Neistat (The Untold Story) I was a homeless dad at 15 & had $200k d]] `1:35:15`
 - **Laat je merk-beslissingen leiden door authenticiteit: wijs aanbiedingen af die niet bij je passen, ook voor veel geld.** — Anders verlaat je jezelf. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]] `51:21`
 - **Huur de beste experts in wanneer je een nieuw bedrijf start waar je niets van weet, maar blijf betrokken en weiger te lanceren wat je niet geweldig vindt.** — Kwaliteit en passie bepalen het product. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]] `1:00:41`
+- **Toon je authentieke zelf op datingapps.** — Authenticiteit wint volgens de data. — [[0321 - Paul Brunson The 7030 Body Shape Is Scientifically The Most Sexy, The ONE]] `1:01:36`
+- **Kies foto's die je persoonlijkheid tonen en geen gefilterde zonnebrilfoto's of foto's met een hele vriendengroep.** — Anders zien mensen niet de echte jij en trek je mensen aan die op het masker vallen. — [[0325 - Hinge Dating App CEO Everyone Said Hinge Was A TERRIBLE idea! The 7 Love]] `43:31`
+- **Wees duidelijk over wie je bent, wat je zoekt en wat niet perfect aan je is.** — Je vindt sneller iemand die bij je past en vermijdt mensen die op je schijnbeeld vielen. — [[0325 - Hinge Dating App CEO Everyone Said Hinge Was A TERRIBLE idea! The 7 Love]] `41:59`
+- **Blijf stevig in je authentieke zelf in de buurt van een narcist.** — Als je geen interessant doelwit meer bent, verliest hij langzaam interesse. — [[0329 - The Narcissism Doctor 1 In 6 People Are Narcissists!, Are Narcissists Bet]] `1:26:25`
+- **Wees eerlijk tegen jezelf en vertel anderen geen ongevraagde leugens.** — Leven met falsehoods geeft depressie, angst en impostor-gevoelens. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `02:34`
+- **Leef zoals je zegt dat je bent.** — Dat is voor hem een goede man zijn. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `27:52`
+- **Doe niet alsof je alles weet.** — Anders word je belachelijk en vertrouw je verkeerde mensen. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `34:29`
+- **Laat talent zichzelf zijn en overdenk de selectie niet.** — Het publiek voelt wat echt is. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `1:58:46`
 - **Kies een belofte die je gelukkig consistent kunt volhouden.** — Professionals zijn consistent, niet authentiek. — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]] `1:33:39`
 
 ## Inzichten
@@ -367,6 +379,17 @@ afleveringen: 69
 - Voor zijn whiskymerk werkte hij drie jaar met een gerenommeerde whiskyexpert en weigerde iets te lanceren dat hij niet geweldig vond. Als je het niet weet, huur de beste mensen in. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]] `1:00:10`
 - Zijn label wilde geen eigen nummers maar standards; hij schreef toch zelf en voelt zich artistiek een buitenstaander, niet pop, klassiek of jazz. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]] `1:11:05`
 - Steven wijst erop dat niet-erbij-horen juist de reden van zijn onderscheidendheid kan zijn; Bublé voelt zich ook nu eenzaam bij award shows. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]] `1:12:38`
+- Mensen van 45+ die na een scheiding (lege-nestsyndroom) weer gaan daten, doen het vaak goed omdat ze zich authentiek en kwetsbaar tonen zonder filters; authenticiteit wint. — [[0321 - Paul Brunson The 7030 Body Shape Is Scientifically The Most Sexy, The ONE]] `1:00:34`
+- Kwetsbaar en eerlijk zijn maakt je succesvoller in daten om twee redenen: de ander ziet sneller wie je echt bent, en onvolkomenheden geven haakjes om verbinding te maken. Wie perfect lijkt, trekt mensen aan die op het masker vallen en heeft weinig om over te praten. — [[0325 - Hinge Dating App CEO Everyone Said Hinge Was A TERRIBLE idea! The 7 Love]] `41:59`
+- Hinges drie kernwaarden zijn authenticiteit, moed en empathie. Authenticiteit zonder empathie wordt botheid; samen bouwen ze het vertrouwen dat het bloed van een organisatie is, en ze zijn ook de twee ingrediënten van een goede relatie. — [[0325 - Hinge Dating App CEO Everyone Said Hinge Was A TERRIBLE idea! The 7 Love]] `1:18:58`
+- Authenticiteit is gevaarlijk voor een narcist: hij bespot en ontmantelt het. Blijf je er stevig in, dan verveelt hij zich en vertrekt vaak. — [[0329 - The Narcissism Doctor 1 In 6 People Are Narcissists!, Are Narcissists Bet]] `1:26:25`
+- Authenticiteit werkt: de kloof tussen publiek en privé discours is nooit groter geweest, dus ongefilterde comedians en podcasts raken mensen. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `01:05:04`
+- Volg je nieuwsgierigheid en wees authentiek (zoals Joe Rogan): je moet de markt niet 'snellere paarden' geven maar doen wat je echt bezighoudt. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `01:21:05`
+- Een goede man is wie hij zegt dat hij is, zodat niemand later ontdekt dat hij een ander leven had. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `27:52`
+- Leven met leugens kost depressie, constante angst, onzekerheid en impostor-gevoelens; hij gelooft dat God niet kan zegenen wie je voorwendt te zijn. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `1:02:12`
+- Doe niet alsof je expert bent: producenten lachen om A&R-mensen die doen alsof (de wacometer-anekdote). — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `33:57`
+- Een artiest herken je aan persoonlijkheid en uitstraling; het is een gevoel, geen data of spreadsheet. Overdenk het niet en laat ze zichzelf zijn. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `1:57:09`
+- Een stylist, repetitie en scriptjes maken artiesten onecht; One Direction mocht zelf kleding en platen kiezen en kreeg het advies geen stylist te nemen. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `1:59:17`
 - Authenticiteit is voor amateurs: vrienden willen het, niemand anders. Professionals zijn consistent: ze beloven iets en leveren het steeds. Kies een belofte die je gelukkig kunt volhouden. — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]] `1:30:32`
 - Je authentieke zelf verandert door de beloftes die je maakt en de mensen om je heen; Godin accepteerde jaren lagere status om te worden wie hij wilde zijn; maak van een hobby geen werk, wel van je werk een hobby. — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]] `1:34:11`
 
@@ -377,4 +400,4 @@ afleveringen: 69
 - **Vier vragen om nee te leren zeggen**: Vraag je af: waar in mijn leven zeg ik geen nee terwijl nee gezegd wil worden? → Welk geloof zit achter het niet nee zeggen (bijv. ik wil de ander niet teleurstellen, ik ben afhankelijk van zijn liking)? → Waar heb ik dit geloof geleerd (als kind afhankelijk van ouders)? → Wie zou ik zijn zonder dit geloof? → Herhaal dit regelmatig en oefen. — [[0289 - Doctor Gabor Mate I Regret My Interview With Prince Harry! The Shocking L]] `53:35`
 
 ## Verwant
-[[Resilience]], [[Social media]], [[Happiness]], [[Work-life balance]], [[Purpose]], [[Relationships]], [[Creativity]], [[Anxiety]], [[Parenting]], [[Leadership]], [[Communication]], [[Therapy]], [[Vulnerability]], [[Grief]], [[Mental health]]
+[[Social media]], [[Resilience]], [[Happiness]], [[Parenting]], [[Work-life balance]], [[Purpose]], [[Creativity]], [[Relationships]], [[Anxiety]], [[Therapy]], [[Grief]], [[Leadership]], [[Communication]], [[Mental health]], [[Vulnerability]]

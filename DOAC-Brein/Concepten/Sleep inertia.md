@@ -16,4 +16,4 @@ afleveringen: 1
 - Boven ongeveer 20 minuten duiken dutjes in diepe slaap; wakker worden daaruit geeft slaapkater die tot bijna een uur kan duren. — [[0228 - Matthew Walker The World’s No.1 Sleep Expert (The 6 Sleep Hacks You NEED!]] `53:17`
 
 ## Verwant
-[[Adenosine]], [[Melatonin]], [[REM sleep]], [[Insomnia]], [[Meditation]], [[Caffeine]], [[Longevity]], [[Alcohol]], [[Sleep]], [[Chronotype]], [[Creativity]], [[Sleep hygiene]], [[Cognitive behavioral therapy for insomnia]], [[Circadian rhythm]], [[Insulin resistance]]
+[[Circadian rhythm]], [[Alcohol]], [[Obesity]], [[Sleep]], [[Melatonin]], [[Sleep divorce]], [[Alzheimer's disease]], [[Parenting]], [[Sleep deprivation]], [[Adenosine]], [[Creativity]], [[Sleep hygiene]], [[Napping]], [[Caffeine]], [[Sleep debt]]

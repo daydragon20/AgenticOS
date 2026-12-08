@@ -1,20 +1,26 @@
 ---
 type: concept
-afleveringen: 5
+afleveringen: 9
 ---
 # Rumination
 
-*Komt voor in 5 aflevering(en).*
+*Komt voor in 9 aflevering(en).*
 
 ## Hoe gasten het zien
 - Emotionele en analytische personen die gevoelens analyseren lopen het meest vast; herhaalde negatieve gedachten bepalen kwaliteit van leven. — [[0146 - Tom Bilyeu From Broke & Sleeping On The Floor To A $1 Billion Business]]
 - Vastzitten in lussen van piekeren; volgens de beste theorie gemeenschappelijk bij depressie, angst, OCD en verslaving. — [[0158 - Michael Pollan How To Change Your Mind]]
 - Een fout of slechte wedstrijd bleef dagen in zijn hoofd draaien en maakte hem afwezig in huis of tijdens sociale afspraken. — [[0206 - Jamie Carragher The Untold Story of Liverpool Legend That Pushed Himself]]
+- Obsessief piekeren over wat je fout deed of hoe je de relatie kunt repareren. — [[0329 - The Narcissism Doctor 1 In 6 People Are Narcissists!, Are Narcissists Bet]]
+- Piekeren onderbreek je met een afgesproken tijdslot, waardoor je een stopbord inbouwt. — [[0332 - The Relationship Therapist This Statistically Is The Best Age To Get Marr]]
+- Zelfdestructieve gedachten komen nog steeds terug, zoals 'denk niet aan een blauwe eend'. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]]
 - Dezelfde gedachte steeds herhalen verdiept het neurale netwerk; de uitweg is aandacht omleiden. — [[0624 - Neuroscientist Dr Sahar Yousef How to Break Phone Addiction and Focus]]
 
 ## Advies
 - **Leer mediteren en onderbreek ruminatie.** — Wat je herhaalt bepaalt je leven; het brengt zijn angst naar bijna niets. — [[0146 - Tom Bilyeu From Broke & Sleeping On The Floor To A $1 Billion Business]] `12:54`
 - **Zoek hulp bij een sportpsycholoog als prestatiedruk je slaap en dagelijks leven gaat beheersen.** — Het veranderde zijn drift niet, maar hij leerde die te begrijpen en te accepteren. — [[0206 - Jamie Carragher The Untold Story of Liverpool Legend That Pushed Himself]] `16:02`
+- **Herken narcisme vroeg om trauma-binding te beperken.** — Hoe eerder je het ziet, hoe minder geïndoctrineerd je raakt en hoe helderder je kunt kiezen. — [[0329 - The Narcissism Doctor 1 In 6 People Are Narcissists!, Are Narcissists Bet]] `55:27`
+- **Plan een vast moment van 30 minuten per dag om te rouwen of te piekeren.** — Het bouwt een stopbord tussen gevoel en piekeren en herbedraadt dat pad. — [[0332 - The Relationship Therapist This Statistically Is The Best Age To Get Marr]] `01:36:11`
+- **Zet destructieve mentale energie om in een creatief project.** — Het geeft flow en betekenis zonder dat je je prestaties hoeft te promoten. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]] `1:25:28`
 - **Onderbreek rumineren door je aandacht om te leiden.** — Praten over dezelfde trauma's op dezelfde manier verdiept het neurale netwerk. — [[0624 - Neuroscientist Dr Sahar Yousef How to Break Phone Addiction and Focus]] `1:34:06`
 
 ## Inzichten
@@ -28,10 +34,16 @@ afleveringen: 5
 - Zijn emotie na een slechte wedstrijd was geen angst maar woede; hij wilde niet slapen, hij wilde meteen trainen om het recht te zetten. — [[0206 - Jamie Carragher The Untold Story of Liverpool Legend That Pushed Himself]] `17:03`
 - Na verlies kon hij zich niet vertonen en veranderde sociale plannen; hij was afwezig als in trance tegen zijn gezin en vrienden en kon het niet loslaten, zelfs bij een restaurantopening die hij zelf had georganiseerd. — [[0206 - Jamie Carragher The Untold Story of Liverpool Legend That Pushed Himself]] `18:06`
 - Een reden dat zijn lijden zo groot was: bij zijn club speelde hij om de drie dagen, dus er was geen tijd om een goede wedstrijd te vieren voor de volgende begon. Hij voelde zich op een rijdende trein. — [[0206 - Jamie Carragher The Untold Story of Liverpool Legend That Pushed Himself]] `22:17`
+- Drie R's van een narcistische relatie: rumination (piekeren), regret (spijt, ook rouw om de ouder of het huwelijk dat je nooit krijgt), en euphoric recall (het muffinverhaal: één goede daad na een maand misbruik wordt gekoesterd). — [[0329 - The Narcissism Doctor 1 In 6 People Are Narcissists!, Are Narcissists Bet]] `55:58`
+- Ze beschrijft 'omgekeerde ADHD': ze fixeert uren op iets (een worp, een tekening) en merkt niet dat ze moe is; dezelfde eigenschap laat haar ook jaren vastzitten op een dom ding dat ze lang geleden deed. Het drijft haar niet zozeer perfectionisme als de wil iets volledig te begrijpen. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]] `18:18`
+- Schrijven gebruikt ze om zelfpijnigende gedachten om te zetten in iets creatiefs; ze werkt aan haar vierde scenario en loopt stage bij een story department om beter te leren schrijven. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]] `1:25:28`
+- Zelfdestructieve gedachten komen nog steeds terug (oude domme dingen die ze zei); proberen er niet aan te denken werkt als 'denk niet aan een blauwe eend' en roept het juist op. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]] `1:30:07`
+- Overdenken en piekeren om zekerheid te krijgen werkt niet: in het leger heb je nooit alle informatie en tegen de tijd dat je alles weet is alles veranderd. Neem de kleinst mogelijke beslissing en de kleinst mogelijke stap. — [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]] `52:07`
 - Rumineren en eindeloos herhalen van trauma in hetzelfde verhaal verdiept het neurale netwerk en kan identiteit worden; de uitweg is erkennen waarom het gebeurt en dan snel de aandacht omleiden. Wat je voedt wordt sterker en luider. ⚠️ — [[0624 - Neuroscientist Dr Sahar Yousef How to Break Phone Addiction and Focus]] `1:33:05`
 
 ## Protocollen
 - **Angst onderbreken (Bilyeu)**: Merk dat angst oploopt en dat je geest falen repeteert → Voeg jezelf bewust in om die repetitie te onderbreken → Dwing jezelf succes te repeteren → Gebruik meditatie als dagelijkse basis → Pas voeding aan als basis voor angstreductie — [[0146 - Tom Bilyeu From Broke & Sleeping On The Floor To A $1 Billion Business]] `12:54`
+- **30 minuten piekertijd**: Kies een vast moment, bijvoorbeeld 18:00 → Geef jezelf 30 minuten om alles te voelen en te missen → Als je daarbuiten gaat piekeren, zeg: ik mag er straks naartoe → Herhaal; het pad herbedraadt — [[0332 - The Relationship Therapist This Statistically Is The Best Age To Get Marr]] `01:36:43`
 
 ## Verwant
-[[Neuroplasticity]], [[Resilience]], [[Cognitive bias]], [[Personal responsibility]], [[Motivation]], [[Comparison]], [[Self-awareness]], [[Growth mindset]], [[Meditation]], [[Mental health]], [[Anxiety]], [[Sleep]], [[Circadian rhythm]], [[Performance]], [[Happiness equation]]
+[[Resilience]], [[Grief]], [[Neuroplasticity]], [[Therapy]], [[Social media]], [[Motivation]], [[Self-awareness]], [[Empathy]], [[Leadership]], [[Radical acceptance]], [[Comparison]], [[Growth mindset]], [[Confidence]], [[Vulnerability]], [[Cognitive bias]]

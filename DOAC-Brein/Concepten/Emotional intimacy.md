@@ -20,4 +20,4 @@ afleveringen: 2
 - Het was Caroline die haar op het eind liet cremen: een daad van intimiteit die pas kwam toen de ziekte al aan het eind was; de laatste dagen waarin ze Davina 'mama' noemde. — [[0210 - Davina McCall “I was doing cocaine with my mum at 15!”]] `1:09:18`
 
 ## Verwant
-[[Boundaries]], [[Gratitude]], [[Values]], [[Resilience]], [[Attachment style]], [[Relationships]], [[Communication]], [[Sexual communication]], [[Body language]], [[Dating]], [[Cognitive bias]], [[Customer avatar]], [[Mortality]], [[Therapy]], [[Compatibility]]
+[[Relationships]], [[Communication]], [[Boundaries]], [[Values]], [[Resilience]], [[Attachment style]], [[Gratitude]], [[Lagging metrics]], [[Self-improvement]], [[Stress response]], [[Paradox of choice]], [[Alcohol]], [[Chemistry]], [[Loneliness]], [[Social comparison]]

@@ -21,4 +21,4 @@ afleveringen: 1
 - De nachten zijn het ergst: hij ziet zonsopgang als een eierwekker en zit vast in een cirkel van angst en tijdsrituelen (de telefoon pas uit op het kwartier). — [[0127 - Jaackmaate The Untold Story Of My Battle With Health Anxiety & OCD]] `1:16:26`
 
 ## Verwant
-[[Overjustification effect]], [[Purpose]], [[Therapy]], [[Alcohol]], [[Boundaries]], [[Sleep]], [[Career]], [[Fatherhood]], [[Social media]], [[Authenticity]], [[Arrival fallacy]], [[Comedy]], [[Self-deprecating humor]], [[Imposter syndrome]], [[Panic attack]]
+[[Arrival fallacy]], [[Alcohol]], [[Purpose]], [[Comedy]], [[Parental relationship]], [[Anger]], [[Boundaries]], [[Sleep]], [[Podcasting]], [[Authenticity]], [[Fatherhood]], [[Career]], [[Imposter syndrome]], [[Self-deprecating humor]], [[Health anxiety]]

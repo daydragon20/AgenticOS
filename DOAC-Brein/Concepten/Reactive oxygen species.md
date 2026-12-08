@@ -19,4 +19,4 @@ afleveringen: 1
 - Slapen herstelt de energie-efficientie van de mitochondrien; wie chronisch te weinig slaapt of apneu heeft (herhaalde zuurstoftekorten) beschadigt ze en loopt meer risico op kanker, diabetes, neuropsychiatrische en spijsverteringsproblemen. — [[0598 - Cancer Researcher The Overlooked Research Cancer Patients Should Know]] `42:22`
 
 ## Verwant
-[[Microplastics]], [[Insulin]], [[Press-pulse strategy]], [[Ketone bodies]], [[Chronic stress]], [[Forever chemicals]], [[Sleep]], [[Glucose]], [[Metabolic therapy]], [[Lang leven & veroudering]], [[Ultra-processed food]], [[Fermentation]], [[Glucose Ketone Index]], [[Warburg effect]], [[Mitochondria]]
+[[Cachexia]], [[Cancer]], [[Press-pulse strategy]], [[Exercise]], [[Chronic inflammation]], [[Sleep]], [[Ketosis]], [[Glucose]], [[Hyperbaric oxygen therapy]], [[Insulin]], [[Lang leven & veroudering]], [[Forever chemicals]], [[Microplastics]], [[Metabolic therapy]], [[Metastasis]]

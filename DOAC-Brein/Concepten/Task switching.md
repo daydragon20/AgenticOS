@@ -20,4 +20,4 @@ afleveringen: 1
 - Na een onderbreking duurt het gemiddeld 23 minuten om terug te komen op hetzelfde focusniveau. — [[0114 - How To Fix Your Focus & Stop Procrastinating Johann Hari]] `40:18`
 
 ## Verwant
-[[Surveillance capitalism]], [[Algorithm]], [[Reading]], [[Mindfulness]], [[Pre-commitment]], [[Business model]], [[Sleep]], [[Creativity]], [[Flow state]], [[Screen inferiority]], [[Four-day work week]], [[Ultra-processed food]], [[Attention economy]], [[Social media]], [[Attention crisis]]
+[[Pre-commitment]], [[Collective action]], [[Mindfulness]], [[Exercise]], [[Anger]], [[Sleep]], [[Creativity]], [[Four-day work week]], [[Reading]], [[Algorithm]], [[Screen inferiority]], [[Local sleep]], [[Nutrition]], [[Attention crisis]], [[Business model]]

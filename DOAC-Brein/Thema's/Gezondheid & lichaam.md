@@ -3,10 +3,10 @@ type: thema
 ---
 # Gezondheid & lichaam
 
-53 afleveringen.
+73 afleveringen.
 
 ## Kernconcepten
-[[Sleep]], [[Circadian rhythm]], [[Intermittent fasting]], [[Cortisol]], [[Insulin resistance]], [[Depression]], [[Resilience]], [[Ultra-processed food]], [[Inflammation]], [[Caffeine]], [[Exercise]], [[Stress]], [[Alcohol]], [[Gut microbiome]], [[Protein]], [[Meditation]], [[Dopamine]], [[Trauma]], [[Neuroplasticity]], [[Heart rate variability]], [[Gratitude]], [[Menopause]], [[Fiber]], [[Muscle mass]], [[Vitamin D]], [[Anxiety]], [[Breathwork]], [[Fasting]], [[Ketogenic diet]], [[Sleep apnea]], [[Mitochondria]], [[Sarcopenia]], [[Sleep hygiene]], [[Mental health]], [[Adenosine]], [[Parenting]], [[Grief]], [[Hormone replacement therapy]], [[Purpose]], [[Fermented food]]
+[[Sleep]], [[Intermittent fasting]], [[Circadian rhythm]], [[Insulin resistance]], [[Cortisol]], [[Alcohol]], [[Ultra-processed food]], [[Stress]], [[Protein]], [[Trauma]], [[Gut microbiome]], [[Caffeine]], [[Depression]], [[Resilience]], [[Exercise]], [[Dopamine]], [[Inflammation]], [[Meditation]], [[Menopause]], [[Muscle mass]], [[Sarcopenia]], [[GLP-1]], [[Breathwork]], [[Heart rate variability]], [[Vitamin D]], [[Anxiety]], [[Purpose]], [[Ketogenic diet]], [[Fiber]], [[Alzheimer's disease]], [[Sleep apnea]], [[Mitochondria]], [[Testosterone]], [[Neuroplasticity]], [[Addiction]], [[Fasting]], [[Loneliness]], [[Grief]], [[Gratitude]], [[Obesity]]
 
 ## Afleveringen
 - [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]]
@@ -19,6 +19,26 @@ type: thema
 - [[0592 - Billionaire's WARNING I'm SELLING. The Crash Is Already Here!]]
 - [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]]
 - [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]]
+- [[0370 - The Doctor That Got Banned For Speaking Out “We've Been Lied To About Med]]
+- [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]]
+- [[0365 - The Ozempic Expert Ozempic Transforms Your Gut Microbiome! People Are Bei]]
+- [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]]
+- [[0363 - The Fasting Expert The Truth About Ozempic, These 3 Foods Are Leading To]]
+- [[0362 - Wim Hof They’re Lying To You About Disease & Inflammation!]]
+- [[0359 - The Menopause Doctor This Diet Delays Menopause! They're Lying To You Abo]]
+- [[0356 - The Pregnancy Doctor Pregnancy Halves Every Year After 32! If You Want 2+]]
+- [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]]
+- [[0351 - The Glucose Expert The Only Proven Way To Lose Weight Fast! Health Expert]]
+- [[0349 - The Fertility Expert Delaying Having Kids Is Impacting Your Future Childr]]
+- [[0348 - Rebel Wilson I Experimented With Ozempic! Childhood Trauma Was The Reason]]
+- [[0346 - Ozempic Expert Ozempic Increases This Disease By A Factor Of 9! They're L]]
+- [[0344 - World No. 1 Biohacking Expert I Tested 100,000 People's DNA. This Diet Wi]]
+- [[0341 - The Longevity Expert The Truth About Ozempic, The Magic Weight Loss Drug]]
+- [[0338 - The Better-Sex Doctor The Link Between Masturbating & Prostate Cancer! Th]]
+- [[0333 - The Calories Expert Health Experts Are Wrong About Calories! The Surprisi]]
+- [[0328 - The Muscle Growth Doctor The Anti-Ageing Cure No One Is Talking About!, E]]
+- [[0323 - The Brain Professor Popular Treat Now Considered Deadlier Than Smoking!,]]
+- [[0320 - World's No. 1 Exercise Professor Our Comfortable Lives Are Causing Cancer]]
 - [[0319 - Harvard Psychiatrist THIS Food Is Causing The Mental Health Crisis! - Chr]]
 - [[0318 - The Fasting Doctor “Fasting Cures Obesity!”, This Controversial New Drug]]
 - [[0316 - The Mental Health Doctor “Sitting Is Increasing Your Anxiety!”, Your Phon]]

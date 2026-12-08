@@ -20,4 +20,4 @@ afleveringen: 1
 - **Basis-versus-bonus budgetgesprek**: Laat managers hun budget voorstellen. → Als het laag is, zeg dat het niet ambitieus genoeg is. → Accepteer het, maar zeg dat daar geen verhoging van het basissalaris bij hoort. → Koppel de basisverhoging aan de ambitie in het plan en de bonus aan de prestatie. — [[0124 - Phones 4u Founder The Pain Of Becoming A Billionaire John Caudwell]] `20:20`
 
 ## Verwant
-[[Generational trauma]], [[Risk diversification]], [[Self-criticism]], [[Ego]], [[Purpose]], [[Supplier dependency]], [[Negotiation]], [[Leadership]], [[Mental health]], [[Empathy]], [[Commercial intellect]], [[Entrepreneurship]], [[Change management]], [[Delegation]], [[Philanthropy]]
+[[Mental health]], [[Delegation]], [[Philanthropy]], [[Purpose]], [[Ego]], [[Relationships]], [[PANSPANDAS]], [[Supplier dependency]], [[Lyme disease]], [[Generational trauma]], [[Leadership]], [[Resilience]], [[Self-criticism]], [[Work-life balance]], [[Employee motivation]]

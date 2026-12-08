@@ -13,4 +13,4 @@ afleveringen: 1
 - Seks hoeft geen bestemming te hebben: orgasme zonder ejaculatie, een volledig-lichaamsorgasme, langzaam gaan, voorspel als hoofdzaak en orgasme zonder penetratie zijn mogelijk (tantra). ⚠️ — [[0175 - 4 Moments On The Diary Of A CEO That Changed My Life]] `23:27`
 
 ## Verwant
-[[Nervous system regulation]], [[Personal growth]], [[Purpose]], [[Meditation]], [[Sexual shame]], [[Pornography]], [[Gratitude]], [[Neuroplasticity]], [[Anxiety]], [[Maslow's hierarchy of needs]], [[Self-narrative]], [[Trauma]], [[Negativity bias]], [[Neurogenesis]], [[Happiness]]
+[[Neuroplasticity]], [[Purpose]], [[Communication]], [[Pornography]], [[Sexual shame]], [[Anxiety]], [[Trauma]], [[Resilience]], [[Love languages]], [[Self-narrative]], [[Happiness]], [[Depression]], [[Gratitude]], [[Neurogenesis]], [[Negativity bias]]

@@ -14,4 +14,4 @@ afleveringen: 1
 - Een internationale crisis die samenvalt met een verkiezing doet denken aan de jaren zestig: massale demonstraties, anti-oorlogsgeweld, moorden en politiek geweld. — [[0600 - URGENT UPDATE - Iran War Expert 70% Chance US Sends Troops To Iran THIS W]] `1:23:57`
 
 ## Verwant
-[[Air power]], [[Geopolitics]], [[Suicide terrorism]], [[Oil supply shock]], [[Regional hegemon]], [[Strategic Petroleum Reserve]], [[Balance of power]], [[Refining capacity]], [[Asymmetric warfare]], [[Escalation trap]], [[Strait of Hormuz]], [[War powers]], [[Midterm elections]], [[Military occupation]]
+[[Oil supply shock]], [[Asymmetric warfare]], [[Regional hegemon]], [[War powers]], [[Strait of Hormuz]], [[Balance of power]], [[Air power]], [[Geopolitics]], [[Refining capacity]], [[Suicide terrorism]], [[Escalation trap]], [[Midterm elections]], [[Strategic Petroleum Reserve]], [[Military occupation]]

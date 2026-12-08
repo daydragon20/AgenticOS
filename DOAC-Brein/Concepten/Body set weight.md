@@ -14,4 +14,4 @@ afleveringen: 1
 - Het lichaam heeft een gewichtsthermostaat (set weight): bij te veel eten of vet activeert het hormonale systemen om terug te gaan; vetcellen maken leptine dat zegt te stoppen. Bij obesitas wordt dat systeem overstemd. — [[0318 - The Fasting Doctor “Fasting Cures Obesity!”, This Controversial New Drug]] `12:24`
 
 ## Verwant
-[[Cortisol]], [[Satiety]], [[Insulin]], [[Intermittent fasting]], [[Leptin resistance]], [[Longevity]], [[Ozempic]], [[Ultra-processed food]], [[Leptin]], [[Insulin resistance]], [[Genetics]], [[Dietary fiber]], [[Calories in calories out]], [[Low-carbohydrate diet]], [[Growth hormone]]
+[[Cortisol]], [[Weight stigma]], [[Obesity]], [[Exercise]], [[Breakfast]], [[Refined carbohydrate]], [[Genetics]], [[Calories in calories out]], [[Satiety]], [[Autophagy]], [[Insulin resistance]], [[Metabolism]], [[Insulin]], [[Intermittent fasting]], [[Type 2 diabetes]]

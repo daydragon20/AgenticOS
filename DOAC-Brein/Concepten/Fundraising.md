@@ -66,4 +66,4 @@ afleveringen: 11
 - **Pitch aan investeerders (volgens Trinny)**: Neem de investeerder mee door het hele verhaal: we beginnen hier, dan hierheen, dan daarheen. → Noem drie korte manieren waarop je het risico (downside) beheerst. → Ga dan naar hoe je de upside maximaliseert. → Vraag wat de investeerder bijdraagt aan andere bedrijven. — [[0280 - Trinny Woodall How She Went From Drug Addict To Building A $300m Business]] `41:30`
 
 ## Verwant
-[[Entrepreneurship]], [[Work-life balance]], [[Hiring]], [[Leadership]], [[Product-market fit]], [[Resilience]], [[Focus]], [[Delegation]], [[Parenting]], [[Purpose]], [[Sleep]], [[Habits]], [[Authenticity]], [[Co-founder]], [[Happiness]]
+[[Entrepreneurship]], [[Work-life balance]], [[Leadership]], [[Hiring]], [[Resilience]], [[Product-market fit]], [[Focus]], [[Delegation]], [[Parenting]], [[Purpose]], [[Relationships]], [[Sleep]], [[Authenticity]], [[Co-founder]], [[Habits]]

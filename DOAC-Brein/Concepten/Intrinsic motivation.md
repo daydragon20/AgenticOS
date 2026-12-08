@@ -112,4 +112,4 @@ afleveringen: 21
 - **Motivatie herankeren na het verlies ervan**: Merk op wanneer je gedrag terugvalt (bijv. je laadt je horloge niet meer op, je mist de sportschool, je eet junkfood). → Benoem de cyclus hardop tegen jezelf. → Vraag waarom het doel oorspronkelijk ontstond en of de reden extrinsiek en tijdgebonden was. → Herdefinieer het doel in intrinsieke, onbegrensde redenen (energie, slaap, zelfdiscipline, welzijn). → Houd een bescheiden consistent ritme in plaats van korte intense perioden. — [[0056 - Why We're Getting More Depressed, Anxious and Lonely]] `03:37`
 
 ## Verwant
-[[Authenticity]], [[Entrepreneurship]], [[Burnout]], [[Communication]], [[Relationships]], [[Purpose]], [[Social media]], [[Identity]], [[Mental health]], [[Resilience]], [[Happiness]], [[Regret]], [[Leadership]], [[Hedonic adaptation]], [[Fame]]
+[[Authenticity]], [[Entrepreneurship]], [[Burnout]], [[Communication]], [[Relationships]], [[Purpose]], [[Social media]], [[Mental health]], [[Resilience]], [[Identity]], [[Happiness]], [[Regret]], [[Hedonic adaptation]], [[Leadership]], [[Fame]]

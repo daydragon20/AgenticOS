@@ -16,4 +16,4 @@ afleveringen: 1
 - Zijn vader zei hem tijdens een gevangenisbezoek dat de gevangenis het huis van de mislukking is: wie daar zit, heeft gefaald. Het gaf hem een blijvende waarschuwing, en een vriend die jaren heeft gezeten bevestigde het. — [[0156 - Tony Bellew Nothing Made Me Happy Until I Found This]] `21:22`
 
 ## Verwant
-[[Purpose]], [[Grief]], [[Role model]], [[Chimp Paradox]], [[Hedonic adaptation]], [[Fatherhood]], [[Social media]], [[Boxing gym]], [[Fame]], [[Happiness]], [[Money]], [[Product of environment]], [[Emotional regulation]], [[Masculinity]], [[Protective shield]]
+[[Emotional regulation]], [[Fame]], [[Purpose]], [[Grief]], [[Chimp Paradox]], [[Hedonic adaptation]], [[Boxing gym]], [[Fatherhood]], [[Product of environment]], [[Happiness]], [[Depression]], [[Role model]], [[Loyalty]], [[Money]], [[Social media]]

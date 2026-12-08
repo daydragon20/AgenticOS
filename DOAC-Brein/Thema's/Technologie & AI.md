@@ -3,10 +3,10 @@ type: thema
 ---
 # Technologie & AI
 
-39 afleveringen.
+41 afleveringen.
 
 ## Kernconcepten
-[[Artificial intelligence]], [[Universal basic income]], [[Superintelligence]], [[AI alignment]], [[Social media]], [[Job displacement]], [[Wealth tax]], [[Geopolitics]], [[Recursive self-improvement]], [[Resilience]], [[Existential risk]], [[Inequality]], [[Grief]], [[Entrepreneurship]], [[Regulation]], [[Parenting]], [[Cybersecurity]], [[Deepfake]], [[Large language model]], [[Consciousness]], [[Meaning of life]], [[Happiness]], [[Attention]], [[Sleep]], [[Creativity]], [[Competition]], [[Artificial general intelligence]], [[Narrow AI]], [[Psychedelics]], [[Meditation]], [[Transhumanism]], [[Autonomous weapons]], [[Unemployment]], [[Data center]], [[Campaign finance]], [[Capitalism]], [[Automation]], [[Diversification]], [[Real estate]], [[Focus]]
+[[Artificial intelligence]], [[Universal basic income]], [[Superintelligence]], [[Social media]], [[AI alignment]], [[Job displacement]], [[Wealth tax]], [[Geopolitics]], [[Recursive self-improvement]], [[Resilience]], [[Existential risk]], [[Inequality]], [[Grief]], [[Empathy]], [[Entrepreneurship]], [[Regulation]], [[Parenting]], [[Cybersecurity]], [[Deepfake]], [[Large language model]], [[Consciousness]], [[Meaning of life]], [[Happiness]], [[Attention]], [[Sleep]], [[Creativity]], [[Loneliness]], [[Competition]], [[Artificial general intelligence]], [[Narrow AI]], [[Psychedelics]], [[Meditation]], [[Transhumanism]], [[Autonomous weapons]], [[Unemployment]], [[Mutually assured destruction]], [[Hiring]], [[Data center]], [[Campaign finance]], [[Capitalism]]
 
 ## Afleveringen
 - [[0638 - AI Bubble JPMorgan's Michael Cembalest on the Risk of a Market Crash]]
@@ -37,6 +37,8 @@ type: thema
 - [[0586 - Christian Apologist The Truth About Christianity (And Why Atheism Is Fadi]]
 - [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]]
 - [[0584 - EMERGENCY DEBATE The Economy Is About To Collapse! The 2026 AI Crisis Nob]]
+- [[0350 - Nuclear War Expert 72 Minutes To Wipe Out 60% Of Humans, In The Hands Of]]
+- [[0325 - Hinge Dating App CEO Everyone Said Hinge Was A TERRIBLE idea! The 7 Love]]
 - [[0316 - The Mental Health Doctor “Sitting Is Increasing Your Anxiety!”, Your Phon]]
 - [[0315 - Yuval Noah Harari The Urgent Warning They Hope You Ignore, “More War Is C]]
 - [[0297 - The Anti-Ageing Expert I Have The Erection Of An 18 Year Old!, This Food]]

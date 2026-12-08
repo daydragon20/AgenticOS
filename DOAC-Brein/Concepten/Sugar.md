@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 8
+afleveringen: 9
 ---
 # Sugar
 
-*Komt voor in 8 aflevering(en).*
+*Komt voor in 9 aflevering(en).*
 
 ## Hoe gasten het zien
 - Suiker en suikerpieken sturen honger en vermoeidheid; zoetstoffen zijn volgens Spector geen oplossing. — [[0209 - Doctor Tim Spector The Shocking New Truth About Weight Loss, Calories & D]]
@@ -13,6 +13,7 @@ afleveringen: 8
 - Geraffineerde suiker heeft volgens hem geen nuttige functie; suikers uit bessen zijn prima. — [[0269 - The Man That’s Ageing Backwards “I Use My Son’s Blood To Reverse My Age!]]
 - Ontstekingsbevorderend, verslavend en leidt tot overgewicht en lagere doorbloeding. — [[0294 - The ADHD Doctor “I’ve Scanned 250,000 Brains” You (Steven Bartlett) Have]]
 - Weinig suiker is prima voor gezonde mensen; veel suiker over tijd verstoort glucose en mitochondriën. — [[0319 - Harvard Psychiatrist THIS Food Is Causing The Mental Health Crisis! - Chr]]
+- Simpele suikers veroorzaken bloedsuikerpieken, glycosylering, ontsteking en insulineresistentie. — [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]]
 
 ## Advies
 - **Drink geen sinaasappelsap.** — Spector noemt het een ongezonde drank voor iedereen, met een suikerpiek. — [[0209 - Doctor Tim Spector The Shocking New Truth About Weight Loss, Calories & D]] `30:57`
@@ -24,6 +25,7 @@ afleveringen: 8
 - **Laat suiker weg.** — Geraffineerde suiker heeft geen nut voor het lichaam. — [[0269 - The Man That’s Ageing Backwards “I Use My Son’s Blood To Reverse My Age!]] `1:23:43`
 - **Drink geen vruchtensap en minder suiker; eet fruit met vezels.** — Fruitsuiker zonder vezels is ontstekingsbevorderend en verlaagt bloedtoevoer. — [[0294 - The ADHD Doctor “I’ve Scanned 250,000 Brains” You (Steven Bartlett) Have]] `22:37`
 - **Beperk suiker als je niet metabool gezond bent.** — Hoge glucose over tijd verstoort mitochondriën via oxidatieve stress. — [[0319 - Harvard Psychiatrist THIS Food Is Causing The Mental Health Crisis! - Chr]] `1:23:12`
+- **Verwijder simpele suikers uit je voeding.** — Voorkomt glucosepieken, ontsteking en insulineresistentie. — [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]] `1:08:36`
 
 ## Inzichten
 - Witte chocolade bestaat volgens Bartletts chocolademaakcursus voor ongeveer 60% uit suiker. ⚠️ — [[0209 - Doctor Tim Spector The Shocking New Truth About Weight Loss, Calories & D]] `51:36`
@@ -42,6 +44,8 @@ afleveringen: 8
 - Restaurants zetten brood en alcohol op tafel omdat beide je frontale kwab dempen en je meer laten bestellen; bloedsuikerpiek geeft serotonine en serotonine dempt frontale functie. SSRI's kunnen daarom impulsiever maken. ⚠️ — [[0294 - The ADHD Doctor “I’ve Scanned 250,000 Brains” You (Steven Bartlett) Have]] `1:26:32`
 - De obesitasepidemie begon volgens Amen in de jaren 80 toen overheden vet demoniseerden (low fat, low cholesterol) en suiker toevoegden; suikerbedrijven betaalden wetenschappers om vet de schuld te geven. ⚠️ — [[0294 - The ADHD Doctor “I’ve Scanned 250,000 Brains” You (Steven Bartlett) Have]] `1:39:02`
 - Weinig suiker is prima voor gezonde mensen, maar veel suiker over tijd verstoort glucose en mitochondriale functie (oxidatieve stress), wat een neerwaartse spiraal geeft. Oxidatieve stress is een gemeenschappelijk kenmerk bij alle metabole en psychische stoornissen. — [[0319 - Harvard Psychiatrist THIS Food Is Causing The Mental Health Crisis! - Chr]] `1:23:12`
+- Suiker is verslavend; simpele suikers geven snelle bloedsuikerpiek, insulinestoot, opslag als vet, glycosylering (gekaramelliseerde eiwitten, ontstekend) en insulineresistentie. Complexe, vezelrijke koolhydraten zijn wel nodig. — [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]] `1:08:36`
+- Wright is zeer gevoelig voor simpele koolhydraten (glucose naar 165) maar merkte dat bijna geen koolhydraten haar energie sloopte; ze voegde zuurdesem toe aan het ontbijt. — [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]] `1:56:44`
 
 ## Verwant
-[[Sleep]], [[Depression]], [[Gut-brain axis]], [[ADHD]], [[Exercise]], [[Alcohol]], [[Insulin resistance]], [[Longevity]], [[Inflammation]], [[Intermittent fasting]], [[Ultra-processed food]], [[Circadian rhythm]], [[Ketogenic diet]], [[Gut microbiome]], [[Breathwork]]
+[[Sleep]], [[Depression]], [[Insulin resistance]], [[Gut-brain axis]], [[Exercise]], [[ADHD]], [[Alcohol]], [[Longevity]], [[Habit]], [[Vitamin D]], [[Inflammation]], [[Circadian rhythm]], [[Ketogenic diet]], [[Intermittent fasting]], [[Gut microbiome]]

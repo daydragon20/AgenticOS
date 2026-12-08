@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 8
+afleveringen: 9
 ---
 # Prefrontal cortex
 
-*Komt voor in 8 aflevering(en).*
+*Komt voor in 9 aflevering(en).*
 
 ## Hoe gasten het zien
 - Bij sterke emotie gaat het deel voor oordeel, besluitvorming en impulsbeheersing offline. — [[0057 - E56 She Cheated On Me and Thats Not All - with Dr. Aria]]
@@ -13,6 +13,7 @@ afleveringen: 8
 - De 'supervisor' van het brein voor focus, impulscontrole en oordeel. — [[0294 - The ADHD Doctor “I’ve Scanned 250,000 Brains” You (Steven Bartlett) Have]]
 - Het deel achter het voorhoofd voor plannen, organiseren en vooruitdenken; wordt onder stress onderdrukt. — [[0316 - The Mental Health Doctor “Sitting Is Increasing Your Anxiety!”, Your Phon]]
 - Deel achter het voorhoofd waar emoties worden geduid en logisch beantwoord. — [[0317 - No. 1 Happiness Expert If Your Friends Get Divorced So Will You! Single F]]
+- Het gebied achter het voorhoofd voor aandacht verschuiven en richten, besluitvorming, persoonlijkheid en werkgeheugen; reageert sterk op beweging en meditatie. — [[0353 - The Exercise Neuroscientist The Shocking Link Between Exercise And Dement]]
 - Gebied voor impulsbeheersing en strategie; wordt onderdrukt door vermoeidheid, stress en eerste seconden van acute stress. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]]
 - De 'volwassene in de kamer' die de impulsieve amygdala remt; wordt verzwakt door ontsteking. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]]
 
@@ -34,6 +35,11 @@ afleveringen: 8
 - Multitasken bestaat niet; het is taakwisselen, dat de prefrontale cortex verzwakt, complex probleemoplossen en concentratie verslechtert en stress verhoogt doordat je minder voltooiing en zelfeffectiviteit ervaart. Volgens haar kan maar 2% van de hersenen dit effectief. ⚠️ — [[0316 - The Mental Health Doctor “Sitting Is Increasing Your Anxiety!”, Your Phon]] `1:26:29`
 - Alle emoties zijn informatie van het limbisch systeem; er zijn geen slechte emoties. Kwaadheid, verdriet, angst en walging (de grote vier negatieve) hielden je duizenden keren in leven. De prefrontale cortex moet ze duiden, maar vaak reageren we te snel. — [[0317 - No. 1 Happiness Expert If Your Friends Get Divorced So Will You! Single F]] `18:32`
 - Metacognitie is de oplossing voor ongerichte angst: angst hoort episodisch en intens te zijn (de amygdala geeft binnen 74 milliseconden een stresshormonen-cascade via hypothalamus en hypofyse naar de bijnier). Moderne vage dreigingen geven een continue druppel cortisol. Door het te benoemen en op te schrijven verplaats je het van de amygdala naar de prefrontale cortex. — [[0317 - No. 1 Happiness Expert If Your Friends Get Divorced So Will You! Single F]] `1:21:19`
+- Een grote, gezonde hippocampus en prefrontale cortex (het grote dikke pluizige brein) verbeteren geheugen, focus, besluitvorming en daarmee je functioneren in werk en relaties; deze twee gebieden reageren het best op meditatie en beweging. — [[0353 - The Exercise Neuroscientist The Shocking Link Between Exercise And Dement]] `04:39`
+- In de prefrontale cortex laat beweging nieuwe synapsen groeien (geen nieuwe neuronen). Vooral het verschuiven en richten van aandacht is gevoelig voor regelmatige beweging. — [[0353 - The Exercise Neuroscientist The Shocking Link Between Exercise And Dement]] `22:18`
+- In Suzuki's lab verbeterden slecht-getrainde mensen die 2-3 keer per week 45 minuten spinden in stemming, geheugen en aandachtsverschuiving. In een tweede studie gold voor mensen die al twee keer per week sportten: hoe meer ze deden (tot zeven keer), hoe meer hersenverandering. — [[0353 - The Exercise Neuroscientist The Shocking Link Between Exercise And Dement]] `38:29`
+- Zelfs een enkele training heeft direct effect op drie dingen: stemming (dopamine, serotonine), focus en aandacht (de prefrontale cortex gebruikt dopamine) en reactietijd. Dat is relevant voor wie moet presenteren of spreken. — [[0353 - The Exercise Neuroscientist The Shocking Link Between Exercise And Dement]] `42:38`
+- Meditatie traint de prefrontale cortex in gerichte aandacht (op adem of liefdevolle vriendelijkheid); langdurige meditators laten gunstige hersenveranderingen zien. — [[0353 - The Exercise Neuroscientist The Shocking Link Between Exercise And Dement]] `51:30`
 - In de eerste 20 tot 30 seconden van acute stress is de prefrontale cortex sterk onderdrukt; je bent als het ware hersenbeschadigd, dus niets zeggen of sturen is vaak het beste, en 's avonds laat is de prefrontale cortex al verzwakt. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `33:06`
 - Mensen die moe, gestrest of dronken zijn hebben een onderdrukte prefrontale cortex en slechtere impulscontrole: niet doen of zeggen als je moe bent. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `35:40`
 - Besluitvorming hangt af van de prefrontale cortex (de volwassene in de kamer) die de impulsieve amygdala remt; ontsteking verzwakt die controle. Het wereldwijde ultrabewerkte dieet verhoogt ontsteking en dus mogelijk impulsief, eigenbelang-gedreven gedrag. ⚠️ — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `38:15`
@@ -42,4 +48,4 @@ afleveringen: 8
 - **One page miracle**: Schrijf wat je wilt in relaties, werk, geld en fysieke, emotionele en spirituele gezondheid → Leer het uit je hoofd → Toets elke beslissing: past dit bij mijn doelen? — [[0236 - Doctor & Therapist To The Worlds Superstars Justin Bieber, Miley Cyrus &]] `01:43:21`
 
 ## Verwant
-[[Sleep]], [[Exercise]], [[Cortisol]], [[Loneliness]], [[Mindfulness]], [[Alcohol]], [[Vitamin D]], [[Dopamine]], [[Omega-3]], [[Gratitude]], [[Glymphatic system]], [[Ego]], [[Forgiveness]], [[Emotional regulation]], [[Resilience]]
+[[Exercise]], [[Sleep]], [[Loneliness]], [[Cortisol]], [[Dopamine]], [[Mindfulness]], [[Alcohol]], [[Amygdala]], [[Meditation]], [[Neuroplasticity]], [[Vitamin D]], [[Gratitude]], [[Glymphatic system]], [[Omega-3]], [[Dementia]]

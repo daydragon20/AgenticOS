@@ -13,4 +13,4 @@ afleveringen: 1
 - De Britse CMA hield de Amazon-investering 14-18 maanden vast (fase 1 zes maanden, fase 2 acht maanden). Amazon had ongeveer 13-14 procent en een bestuurszetel, maar Deliveroo kon het geld niet innemen terwijl het verlies leed en concurreerde met goed gefinancierde spelers. — [[0088 - Deliveroo Founder - From £0 to £5 Billion Will Shu]] `53:42`
 
 ## Verwant
-[[Angst en stress]], [[Eenzaamheid]], [[Rust nemen]], [[Dogfooding]], [[Obsessie]], [[Iteratie]], [[Relaties]], [[Emotieregulatie]], [[Marketing]], [[Marktpenetratie]], [[Gig economy]], [[Emotionele connectie met eten]], [[Doorzettingsvermogen]], [[Hiring]], [[Mentale gezondheid]]
+[[Focus]], [[Verantwoordelijkheid]], [[Identiteit en werk]], [[Emotieregulatie]], [[Network effect]], [[Medeoprichter]], [[Schaamte]], [[Gig economy]], [[Schaal en cultuur]], [[Fundraising]], [[Beperking als voordeel]], [[Rust nemen]], [[Iteratie]], [[Dogfooding]], [[Relaties]]

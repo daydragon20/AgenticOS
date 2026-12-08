@@ -18,4 +18,4 @@ afleveringen: 3
 - Technologen moeten dystopische gevolgen vooraf overwegen om zich te 'inenten' en te mitigeren (voorbeeld: de like-knop); Seelig's cursus 'Inventing the Future' liet teams utopisch en dystopisch debatteren over frontier-technologie. — [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]] `1:39:14`
 
 ## Verwant
-[[Resilience]], [[Entrepreneurship]], [[Parenting]], [[Communication]], [[Minimum viable product]], [[Psychological safety]], [[Meaning]], [[Ego]], [[Complacency]], [[Hypothesis testing]], [[Proactivity]], [[Blind spots]], [[Deliberate practice]], [[Training]], [[Skill acquisition]]
+[[Resilience]], [[Communication]], [[Parenting]], [[Entrepreneurship]], [[Proactivity]], [[Meetings]], [[Hierarchy]], [[Mental health]], [[Fame]], [[Public speaking]], [[Complex problems]], [[Innovation]], [[Six Sigma]], [[Intrinsic motivation]], [[Ego]]

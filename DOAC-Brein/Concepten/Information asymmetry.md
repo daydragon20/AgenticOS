@@ -13,4 +13,4 @@ afleveringen: 1
 - Verkoop is in 10 jaar meer veranderd dan in de 1000 jaar ervoor: van informatie-asymmetrie (buyer beware) naar bijna informatie-pariteit. Klanten kennen de factuurprijs van een auto en LinkedIn en Glassdoor tonen of een baan ellendig is. — [[0130 - The Real Trick To Long Term Motivation Daniel Pink]] `29:45`
 
 ## Verwant
-[[Persistence]], [[Autonomy]], [[Purpose]], [[Failure resume]], [[If-then reward]], [[Chronotype]], [[Mimicry]], [[Self-compassion]], [[Counterfactual thinking]], [[Creativity]], [[Leadership]], [[Self-distancing]], [[Intrinsic motivation]], [[Manifestation]], [[Sales]]
+[[Pitching]], [[Circadian rhythm]], [[If-then reward]], [[Purpose]], [[Choice architecture]], [[Intrinsic motivation]], [[Sales]], [[Counterfactual thinking]], [[Social comparison]], [[Communication]], [[Social connection]], [[Perspective taking]], [[Self-compassion]], [[Storytelling]], [[Creativity]]

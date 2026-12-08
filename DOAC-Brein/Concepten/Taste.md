@@ -13,4 +13,4 @@ afleveringen: 1
 - Agents hebben nu nog weinig smaak, omdat vooruitgang het snelst gaat in domeinen die makkelijk te verifieren zijn (code, wiskunde, robotica). Smaak verbetert wel en slow is nog steeds exponentieel, misschien een jaar of twee achter. — [[0622 - AI Whistleblower We Haven't Trained Them To Be Good Or Ethical!]] `1:07:40`
 
 ## Verwant
-[[AI agent]], [[Recursive self-improvement]], [[Autonomous weapons]], [[Compute]], [[Distillation]], [[Cybersecurity]], [[Transhumanism]], [[Reward hacking]], [[Universal basic income]], [[Mutual assured destruction]], [[Superintelligence]], [[Supply chain attack]], [[Humanoid robot]], [[AI alignment]], [[Interpretability]]
+[[Transhumanism]], [[Power seeking]], [[Humanoid robot]], [[Supply chain attack]], [[Universal basic income]], [[Sandbox]], [[Distillation]], [[Cybersecurity]], [[Autonomous weapons]], [[Mutual assured destruction]], [[Automation of work]], [[Superintelligence]], [[Reward hacking]], [[Recursive self-improvement]], [[Interpretability]]

@@ -1,15 +1,16 @@
 ---
 type: concept
-afleveringen: 7
+afleveringen: 8
 ---
 # Agency
 
-*Komt voor in 7 aflevering(en).*
+*Komt voor in 8 aflevering(en).*
 
 ## Hoe gasten het zien
 - Eigen verantwoordelijkheid nemen, niet voor wat er gebeurd is, maar voor hoe je de wereld vanaf nu interpreteert en welke beslissingen je neemt over je gezondheid. — [[0193 - Gabor Mate The Childhood Lie That’s Ruining All Of Our Lives]]
 - Zelf de regie nemen: niemand anders haalt je uit de situatie, je moet het zelf doen, ook met schaarse middelen. — [[0194 - The Man Wrongfully Convicted Of A Murder He Didn’t Commit Raphael Rowe]]
 - Het geloof dat je invloed hebt op je leven en toekomst; het tegenovergestelde van hulpeloosheid. — [[0317 - No. 1 Happiness Expert If Your Friends Get Divorced So Will You! Single F]]
+- Een gevoel van controle en zelfstandigheid; Carr denkt dat jongeren te weinig agency krijgen. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]]
 - Het gevoel zelf verantwoordelijk te zijn voor je leven, zonder de schuld bij je verleden te leggen; voor hem een reden om af te zien van therapie. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]]
 - Het vermogen en de keuzevrijheid van een individu om zelf waarde te creeren en zijn pad te kiezen; volgens Friedberg is dat de motor van succes en wordt het door overheidsafhankelijkheid ondermijnd. — [[0611 - David Friedberg US Decline and Why Socialism Is Coming Next]]
 - De ruimte tussen gebeurtenis en reactie waarin je zelf kiest. — [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]]
@@ -37,6 +38,7 @@ afleveringen: 7
 - Leren dat je geen controle hebt (Seligmans experimenten met honden die niets meer deden op een bevloer met schokjes) maakt hulpeloos. Wie een slachtofferidentiteit aanneemt, leert hulpeloosheid, wat leven minder succesvol, minder gelukkig en volgens studies korter maakt. — [[0317 - No. 1 Happiness Expert If Your Friends Get Divorced So Will You! Single F]] `11:51`
 - Echte macht begint met jezelf managen (emoties, geluk, commitment), niet met de buitenwereld veranderen; daar zit de hoop. — [[0317 - No. 1 Happiness Expert If Your Friends Get Divorced So Will You! Single F]] `14:56`
 - Onbeheersbare dingen zijn vrijwel allemaal buiten jezelf; richt je aandacht op wat je wel kunt beïnvloeden, wat agency en rust geeft. — [[0317 - No. 1 Happiness Expert If Your Friends Get Divorced So Will You! Single F]] `1:26:36`
+- Jongeren missen agency; serial entrepreneurs slagen vaak pas bij hun tweede of derde bedrijf. Leren om zelfstarter te zijn is te weinig onderwezen. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `38:48`
 - Hij vond therapie niet fijn omdat het te zelfreferentieel aanvoelde en uitnodigde om anderen, het verleden of zijn moeder de schuld te geven, wat hem het gevoel gaf regie op zijn leven weg te geven. Hij zegt zelf dat dit geen kritiek op therapie in het algemeen is. ⚠️ — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `15:24`
 - De beste maatstaf voor het succes van een land is hoeveel mensen per jaar van arbeid naar kapitaal overstappen; dat is volgens hem de echte Amerikaanse droom, vrij zijn van de noodzaak om elke maand loon te verdienen, niet het bezit van een huis. — [[0611 - David Friedberg US Decline and Why Socialism Is Coming Next]] `12:59`
 - De overheid belemmert menselijke agency: vergunningen, licenties, inspecties maken starten moeilijk (denk aan een kapsalon). De internet-economie liet zien dat mensen via eigen initiatief nieuwe wegen vonden (podcasts, influencers, Etsy). — [[0611 - David Friedberg US Decline and Why Socialism Is Coming Next]] `31:03`
@@ -52,4 +54,4 @@ afleveringen: 7
 - **Rowe's route uit een onterechte veroordeling**: Stop met geweld en confrontatie; die werken niet. → Leer het recht kennen en schrijf zelf je aanvragen (200 pagina's voor het Europees Hof, getypt). → Studeer journalistiek om de pers te begrijpen en plaats verhalen over onderliggende kwesties. → Zoek een geloofwaardig platform (BBC Rough Justice) dat de zaak onderzoekt. → Zorg dat bewijs van valse getuigen of nieuw bewijs (geheime opname) bij het Europees Hof of Hof van Beroep terechtkomt. → Houd vol, desnoods met acties zoals hongerstaking, tot de veroordeling vernietigd wordt. — [[0194 - The Man Wrongfully Convicted Of A Murder He Didn’t Commit Raphael Rowe]] `57:38`
 
 ## Verwant
-[[Gratitude]], [[Resilience]], [[Leadership]], [[Addiction]], [[Purpose]], [[Identity]], [[Mindfulness]], [[Grief]], [[Creativity]], [[Trust]], [[Happiness]], [[Relationships]], [[Exercise]], [[Epigenetics]], [[Dopamine]]
+[[Resilience]], [[Gratitude]], [[Mindfulness]], [[Purpose]], [[Grief]], [[Exercise]], [[Creativity]], [[Leadership]], [[Happiness]], [[Identity]], [[Dopamine]], [[Addiction]], [[Parenting]], [[Meaning]], [[Artificial intelligence]]

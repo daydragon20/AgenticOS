@@ -18,4 +18,4 @@ afleveringen: 1
 - **Zijproject naast een baan**: Gebruik nooit de werklaptop of werktijd. → Werk na het avondeten van 20:00 tot middernacht, drie of vier avonden per week. → Werk zondagmiddag zeven à acht uur. → Houd dit een tot anderhalf jaar vol, tot er een prototype en een seedcheque is. — [[0161 - Coinbase Founder The Crazy Journey Of Building A $100 Billion Company Bri]] `44:15`
 
 ## Verwant
-[[Scaling]], [[Disagreeableness]], [[Risk tolerance]], [[Vulnerability]], [[Cryptocurrency]], [[Layoff]], [[Inflation]], [[Hiring]], [[Leadership]], [[Fear-based motivation]], [[Resource allocation]], [[Intrinsic motivation]], [[Failure tolerance]], [[Network]], [[Innovation]]
+[[Fame]], [[Delegation]], [[Relationships]], [[Innovation]], [[Executive coaching]], [[Intrinsic motivation]], [[Founder-led company]], [[Media literacy]], [[Validation]], [[Communication]], [[Motivation]], [[Fundraising]], [[Parenting]], [[Authenticity]], [[Scaling]]

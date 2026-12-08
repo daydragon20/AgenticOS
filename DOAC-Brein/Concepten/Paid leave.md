@@ -13,4 +13,4 @@ afleveringen: 1
 - **Laat bedrijven kinderopvang subsidiëren, betaald verlof voor mannen bieden en flexibel werk toestaan.** — Kinderopvang is een economisch vraagstuk, geen persoonlijk probleem. — [[0149 - How I Taught Millions Of Women The Most Important Skill Girls Who Code Fo]] `1:04:47`
 
 ## Verwant
-[[Hustle culture]], [[Bhagavad Gita]], [[Boundaries]], [[Gender gap]], [[Hiring]], [[Sleep]], [[Intensive parenting]], [[Leadership]], [[Mental health]], [[Career]], [[Imposter syndrome]], [[Social entrepreneurship]], [[Systemic change]], [[Risk taking]], [[Burn-out]]
+[[Mental health]], [[Intensive parenting]], [[Social entrepreneurship]], [[Boundaries]], [[Sleep]], [[Storytelling]], [[Leadership]], [[Career]], [[Imposter syndrome]], [[Systemic change]], [[Risk taking]], [[Hustle culture]], [[Representation]], [[Failure]], [[Gender gap]]

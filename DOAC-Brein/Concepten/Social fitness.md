@@ -16,4 +16,4 @@ afleveringen: 1
 - De belangrijkste en meest verrassende bevinding is dat onze relaties ons gezonder en gelukkiger houden. Waldinger past dit zelf toe: hij belt vrienden, plant wandelingen en etentjes in, ook al is dat voor hem als man minder natuurlijk. — [[0246 - 7 Life-changing Lessons From The Longest Ever Study On Health & Happiness]] `11:27`
 
 ## Verwant
-[[Self-criticism]], [[Autonomy]], [[Early childhood investment]], [[Purpose]], [[Meditation]], [[Discipline]], [[Vulnerability]], [[Marriage]], [[Gratitude]], [[Secure attachment]], [[Career]], [[Social media]], [[Authenticity]], [[Kindness]], [[Conflict]]
+[[Kindness]], [[Harvard Study of Adult Development]], [[Purpose]], [[Relationships]], [[Secure attachment]], [[Status and wealth]], [[Loneliness]], [[Social comparison]], [[Conflict]], [[Authenticity]], [[Weak ties]], [[Career]], [[Workplace friendship]], [[Inflammation]], [[Mind wandering]]

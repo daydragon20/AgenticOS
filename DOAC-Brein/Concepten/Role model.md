@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 9
+afleveringen: 11
 ---
 # Role model
 
-*Komt voor in 9 aflevering(en).*
+*Komt voor in 11 aflevering(en).*
 
 ## Hoe gasten het zien
 - Een relatable rolmodel (een vriend die net voor je de stap zette) is een brug waarmee iemand die zichzelf niet in de topfiguur herkent toch de stap durft. — [[0069 - Suicidal Drug Addict To Elite Military Commando with Ben Williams]]
@@ -14,6 +14,8 @@ afleveringen: 9
 - Hij verzet zich tegen de maatschappelijke verwachting dat goede muziek maken hem tot rolmodel maakt. — [[0183 - How I Became The Worlds Best DJ With Only One Arm Black Coffee]]
 - Zonder zichtbare voorbeelden uit je omgeving kijken kinderen naar wie succesvol lijkt, ook als dat dealers zijn. — [[0199 - Charlie Sloth From Homeless, To Fire In The Booth, To An £800 Million Bus]]
 - Kinderen kopiëren wie ze om zich heen zien; zonder rolmodel thuis kan een jeugdwerker of mentor die rol vervullen. — [[0216 - Sadiq Khan Why Are Police Officers Attacking Women How Safe Are We REALLY]]
+- Zonder voorbeeld om na te streven verandert de energie van een jongen in chaos; Russ miste iemand van wie hij wilde wat die had. — [[0347 - Russ Cook (Hardest Geezer) I Haven't Told The Whole Truth About Africa!,]]
+- Je modelleert alleen wat iemand toont; wie rolmodellen kiest op bezittingen kiest de spullen en niet de man. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]]
 
 ## Advies
 - **Vraag een relatable rolmodel om je te helpen: iemand die kort voor je dezelfde stap zette.** — Het bewijst dat het kan voor iemand zoals jij, minder intimiderend dan een gepolijste topfiguur. — [[0069 - Suicidal Drug Addict To Elite Military Commando with Ben Williams]] `45:39`
@@ -22,6 +24,10 @@ afleveringen: 9
 - **Wil je toch jouw status tonen, doe het gefaseerd en neem een beperkt deel van je geld.** — Het imago in hiphop speelt een rol, maar het mag niet je kapitaal opeten. — [[0164 - Krept From Rapper To Building A £17.5 Million Baby Business!]] `01:00:05`
 - **Neem mensen die je kent en vertrouwt als voorbeeld in plaats van alleen woorden.** — Woorden zijn minder krachtig dan een voorbeeld. — [[0164 - Krept From Rapper To Building A £17.5 Million Baby Business!]] `01:02:40`
 - **Investeer in mentoren en jeugdwerk als je jongeren wilt helpen.** — Wie thuis geen voorbeeld heeft, kan het niet zien en dus moeilijk worden. — [[0216 - Sadiq Khan Why Are Police Officers Attacking Women How Safe Are We REALLY]] `32:08`
+- **Zoek begeleiding via podcasts en online bronnen als je geen voorbeeld in je omgeving hebt.** — Dat gaf Russ guidance toen hij die offline niet kreeg. — [[0347 - Russ Cook (Hardest Geezer) I Haven't Told The Whole Truth About Africa!,]] `29:01`
+- **Gebruik bewondering voor iemand als baken, niet als blauwdruk.** — Je modelleert anders de spullen en niet de persoon. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `27:21`
+- **Leef zoals je zegt dat je bent.** — Dat is voor hem een goede man zijn. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `27:52`
+- **Wees eerlijk tegen je kinderen over je eigen strijd met geestelijke gezondheid.** — Zo kunnen kinderen eerder de juiste hulp zoeken. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `1:13:42`
 
 ## Inzichten
 - Een relatable rolmodel, in dit geval een vriend die vijftien weken voor hem de stap zette en zei 'kom het doen', werkte beter dan een perfecte figuur; het toont dat het kan voor iemand zoals jij. — [[0069 - Suicidal Drug Addict To Elite Military Commando with Ben Williams]] `45:39`
@@ -51,7 +57,14 @@ afleveringen: 9
 - Een jeugdwerker of mentor kan het rolmodel zijn dat een jongere thuis mist, en leert zachte vaardigheden zoals het dragen van een stropdas of een sollicitatiegesprek voeren. — [[0216 - Sadiq Khan Why Are Police Officers Attacking Women How Safe Are We REALLY]] `32:08`
 - Voorbeeld stellen inspireert meer dan woorden: partners veranderen door te zien hoe jij leeft, niet door te worden gecorrigeerd. Zijn vrouw leerde hem sporten en gezonder eten zonder hem aan te vallen. — [[0217 - Jay Shetty 8 Rules For Perfect Love & Amazing Sex!]] `49:37`
 - Zijn vroege ontmoeting met monniken op zijn achttiende, die grenzeloze compassie en nederigheid belichaamden, is de reden waarom hij gelooft in menselijke goedheid. — [[0217 - Jay Shetty 8 Rules For Perfect Love & Amazing Sex!]] `2:00:12`
+- Als een jongere niemand heeft om zich aan te spiegelen, verandert veel energie in chaos. Russ zocht begeleiding van iemand wiens leven hij wilde hebben, maar vond die niet; Steven koppelt dit aan Ashley Walters die hetzelfde zei. — [[0347 - Russ Cook (Hardest Geezer) I Haven't Told The Whole Truth About Africa!,]] `15:58`
+- Hij verwierp wat volwassenen zeiden als ze zelf ongelukkig leken, uit angst om net als hen te worden. Dat dreef hem om eigen antwoorden te zoeken, maar maakte hem ook rebels. — [[0347 - Russ Cook (Hardest Geezer) I Haven't Told The Whole Truth About Africa!,]] `08:12`
+- Podcasts (Joe Rogan, Jordan Peterson) gaven hem de begeleiding die hij in zijn directe omgeving miste; hij is dankbaar dat online bronnen dit mogelijk maken. — [[0347 - Russ Cook (Hardest Geezer) I Haven't Told The Whole Truth About Africa!,]] `29:01`
+- Een kind dat veiligheid mist, zoekt die elders. Zijn vader zei dat hij niet moest dealen terwijl hij zelf dealde, waardoor de boodschap niet geloofwaardig was. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `21:02`
+- Een rolmodel moet voorleven wat hij zegt; acties spreken luider dan woorden. Charlamagne geloofde pas in trouwe mannen toen hij ze in het echt zag. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `23:07`
+- Bij het kiezen van een rolmodel modelleer je vaak de spullen (auto, Rolex) en niet de man. Je kent alleen de gepresenteerde kant; gebruik bewondering als een baken, niet als blauwdruk. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `26:48`
+- Een rolmodel hoeft niet perfect te zijn; als zijn vader eerlijk had verteld over zijn eigen angst en depressie, had Charlamagne geweten wat hij had en veel eerder de juiste weg gekozen. Dit geldt ook voor het herkennen van erfelijke patronen bij je kinderen. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `1:13:10`
 - White zegt dat je bij een zware jeugd wel rolmodellen had: iedereen om je heen is een rolmodel, ook als negatief voorbeeld. Hij zag zijn drinkende familieleden en koos de andere richting. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `03:36`
 
 ## Verwant
-[[Resilience]], [[Work ethic]], [[Grief]], [[Happiness]], [[Team building]], [[Authenticity]], [[Leadership]], [[Ambition]], [[Work-life balance]], [[Identity]], [[Integrity]], [[Entitlement]], [[Childhood trauma]], [[Emotional regulation]], [[Masculinity]]
+[[Resilience]], [[Work ethic]], [[Grief]], [[Authenticity]], [[Leadership]], [[Childhood trauma]], [[Happiness]], [[Depression]], [[Social media]], [[Mental health]], [[Team building]], [[Therapy]], [[Parenting]], [[Ambition]], [[Work-life balance]]

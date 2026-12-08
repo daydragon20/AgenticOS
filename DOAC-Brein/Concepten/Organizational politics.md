@@ -13,4 +13,4 @@ afleveringen: 1
 - Bij ongeveer 2000 medewerkers ontstonden subculturen, eigen verhalen over de reden van bestaan, rijkjes bij senior mensen en rivaliteit, vooral nadat mensen van grote banken met hun cultuur binnenkwamen. — [[0086 - Monzo CEO On Death Threats, Depression & Digital Banking Wars - Tom Blomf]] `45:16`
 
 ## Verwant
-[[Customer service]], [[Brand]], [[Purpose]], [[Angel investing]], [[Press]], [[Safety]], [[Vulnerability]], [[Cryptocurrency]], [[Marketing]], [[Hiring]], [[Sleep]], [[Habits]], [[Leadership]], [[Mental health]], [[Unit economics]]
+[[Compartmentalization]], [[Naivety]], [[Mental health]], [[Purpose]], [[Relationships]], [[Customer service]], [[Feedback]], [[Press]], [[Safety]], [[Sleep]], [[Fundraising]], [[Authenticity]], [[Parenting]], [[Leadership]], [[Co-founder]]

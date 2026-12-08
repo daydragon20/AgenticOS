@@ -17,4 +17,4 @@ afleveringen: 1
 - Gezonde mannelijkheid uiten kan door te trainen en te rollen met teamgenoten; vechten tegen een verstikking activeert iets primairs in je hersenen. — [[0126 - Israel Adesanya Becoming World Champion Was The Lowest Day Of My Life]] `28:31`
 
 ## Verwant
-[[Self-talk]], [[Purpose]], [[Identity]], [[Therapy]], [[Vulnerability]], [[People pleasing]], [[Boundaries]], [[Gratitude]], [[Mental health]], [[Impostor syndrome]], [[Confirmation bias]], [[Manifestation]], [[Social media]], [[Authenticity]], [[Cancel culture]]
+[[People pleasing]], [[Mental health]], [[Fame]], [[Purpose]], [[Relationships]], [[Post-achievement crash]], [[Boundaries]], [[Authenticity]], [[Parenting]], [[Childhood trauma]], [[Self-talk]], [[Resilience]], [[Expectations]], [[Vulnerability]], [[Therapy]]

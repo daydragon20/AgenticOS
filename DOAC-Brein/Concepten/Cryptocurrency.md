@@ -34,4 +34,4 @@ afleveringen: 6
 - Een crypto-hedge-thesis klopt niet: crypto zou stijgen als inflatie hoog is en Nasdaq daalt, maar beweegt gelijk met Nvidia en de Nasdaq; dus het is 'speculeren over speculeren'. Stablecoins kunnen wel nut hebben in betalingen. ⚠️ — [[0635 - Financial Crash Expert Biggest Money Mistake You'll Make, Everyone Gets T]] `01:01:22`
 
 ## Verwant
-[[Happiness]], [[Burnout]], [[Relationships]], [[Parenting]], [[Resilience]], [[Purpose]], [[Mental health]], [[Intrinsic motivation]], [[Social media]], [[Fame]], [[Vulnerability]], [[Hiring]], [[Leadership]], [[Authenticity]], [[Entrepreneurship]]
+[[Relationships]], [[Parenting]], [[Happiness]], [[Burnout]], [[Resilience]], [[Mental health]], [[Fame]], [[Purpose]], [[Intrinsic motivation]], [[Social media]], [[Fundraising]], [[Authenticity]], [[Leadership]], [[Co-founder]], [[Technology]]

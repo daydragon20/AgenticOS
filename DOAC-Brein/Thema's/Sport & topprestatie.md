@@ -3,14 +3,16 @@ type: thema
 ---
 # Sport & topprestatie
 
-28 afleveringen.
+30 afleveringen.
 
 ## Kernconcepten
-[[Resilience]], [[Social media]], [[Leadership]], [[Mental health]], [[Parenting]], [[Vulnerability]], [[Grief]], [[Work-life balance]], [[Happiness]], [[Perfectionism]], [[Therapy]], [[Team culture]], [[Fear of failure]], [[Anxiety]], [[Self-awareness]], [[Failure]], [[Purpose]], [[Identity]], [[Fatherhood]], [[Depression]], [[Accountability]], [[Legacy]], [[Passion]], [[Burnout]], [[Authenticity]], [[Intrinsic motivation]], [[Comfort zone]], [[Decision making]], [[Growth mindset]], [[Emotional suppression]], [[Trauma]], [[People pleasing]], [[Masculinity]], [[Regret]], [[Work ethic]], [[Success]], [[Consistency]], [[Ownership]], [[Childhood trauma]], [[Mindset]]
+[[Resilience]], [[Social media]], [[Leadership]], [[Mental health]], [[Parenting]], [[Grief]], [[Vulnerability]], [[Work-life balance]], [[Happiness]], [[Perfectionism]], [[Therapy]], [[Team culture]], [[Depression]], [[Fear of failure]], [[Anxiety]], [[Self-awareness]], [[Burnout]], [[Failure]], [[Purpose]], [[Identity]], [[Emotional suppression]], [[Fatherhood]], [[Accountability]], [[Legacy]], [[Passion]], [[Authenticity]], [[Childhood trauma]], [[Intrinsic motivation]], [[Comfort zone]], [[Decision making]], [[Creativity]], [[Growth mindset]], [[Trauma]], [[People pleasing]], [[Fame]], [[Masculinity]], [[Gratitude]], [[Regret]], [[Work ethic]], [[Success]]
 
 ## Afleveringen
 - [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]]
 - [[0583 - Bruno Fernandes Roy Keane Twisted My Words. They Offered Me £200M, I Said]]
+- [[0347 - Russ Cook (Hardest Geezer) I Haven't Told The Whole Truth About Africa!,]]
+- [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]]
 - [[0314 - Thierry Henry (EXCLUSIVE) I Cried Every Single Day, Dealing With Depressi]]
 - [[0302 - Busta Rhymes His Death Stopped My Career! Busta Rhymes Finally Opens Up A]]
 - [[0274 - Ivan Toney I’m Finally Ready To Speak! The Truth About His Football Ban A]]

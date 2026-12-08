@@ -24,4 +24,4 @@ afleveringen: 1
 - **Doorlichting van je video's op afhaakmomenten**: Kijk per video het percentage likes en de kijktijd. → Zoek in de retentiegrafiek naar de plek waar mensen afhaken. → Bepaal welke zin of onderdeel daar speelde. → Herhaal die zin of stijl niet; optimaliseer doorklikratio. — [[0095 - How To Build A Following Of 10 Million + Mrwhosetheboss]] `1:15:46`
 
 ## Verwant
-[[Purpose]], [[People pleasing]], [[Sleep]], [[Gratitude]], [[Materialism]], [[Time management]], [[Hedonic adaptation]], [[Bullying]], [[Work smart]], [[Career decisions]], [[Social media]], [[Long-distance relationship]], [[Authenticity]], [[Career exploration]], [[Product-market fit]]
+[[Marathon vs sprint]], [[People pleasing]], [[Long-distance relationship]], [[Purpose]], [[Relationships]], [[Audience feedback]], [[Loneliness]], [[Sponsorship]], [[Hedonic adaptation]], [[Sleep]], [[Authenticity]], [[Career exploration]], [[Storytelling]], [[Data-driven decisions]], [[Friendship]]

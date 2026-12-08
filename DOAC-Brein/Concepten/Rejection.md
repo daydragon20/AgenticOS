@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 8
+afleveringen: 9
 ---
 # Rejection
 
-*Komt voor in 8 aflevering(en).*
+*Komt voor in 9 aflevering(en).*
 
 ## Hoe gasten het zien
 - Brady hoort 'nee' niet als einde maar als aanwijzing om een andere weg te vinden. — [[0133 - Karren Brady How To Win At Entrepreneurship & Love (at the same time)]]
@@ -22,6 +22,7 @@ afleveringen: 8
 - **Zie afwijzing als informatie en niet als eindoordeel.** — Hij kwam na Leicester alsnog door via Northampton. — [[0274 - Ivan Toney I’m Finally Ready To Speak! The Truth About His Football Ban A]] `05:13`
 - **Gebruik afwijzing als brandstof, maar vraag om de kans het te bewijzen.** — Ashley wil niet dat iemand 'nee' zegt zonder dat hij het kon laten zien; hij heeft spijt gehad van accepteren. — [[0281 - Ashley Walters (Top Boy) Me & Kano Didn't Have The Greatest Time!. The Un]] `49:43`
 - **Leer kinderen afwijzing te verdragen en iets te laten mislukken.** — Het ontwikkelt een eelt en de vaardigheid van initiëren. — [[0286 - The Relationships Professor “This Is An Emergency!” The Number Of Men Hav]] `20:19`
+- **Probeer te falen en bouw een gezonde relatie met 'nee'.** — Dit bouwt veerkracht en checkt je ego. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `47:30`
 - **Maak van afwijzingen een tel- en verzamelspel.** — Dan hinderen nee's niet meer en weet je dat het werkt. — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]] `1:01:17`
 
 ## Inzichten
@@ -41,6 +42,7 @@ afleveringen: 8
 - Hem werd gezegd dat hij niet kon regisseren in zijn eigen show; hij maakte een korte film om ervaring te krijgen en ontdekte dat hij het leuk vindt, wat uitgroeide tot meer regiewerk. — [[0281 - Ashley Walters (Top Boy) Me & Kano Didn't Have The Greatest Time!. The Un]] `50:16`
 - Online dating werkt tegen mannen van gemiddeld uiterlijk: veel swipes voor één koffie, ghosting en erkenning dat je waardeloos bent, waardoor hij zich terugtrekt en vaardigheden niet ontwikkelt. ⚠️ — [[0286 - The Relationships Professor “This Is An Emergency!” The Number Of Men Hav]] `14:07`
 - Afwijzing verdragen is de sleutel tot succes in werk en liefde, belangrijker dan talent; wie boven zijn gewichtsklasse wil presteren moet bereid zijn onprettige dingen te verdragen. — [[0286 - The Relationships Professor “This Is An Emergency!” The Number Of Men Hav]] `21:22`
+- Een gezonde relatie met 'nee' (opgebouwd in telesales) maakt dat elke afwijzing je dichter bij een ja brengt volgens de wet van de gemiddelden. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `48:00`
 - Voor zijn ouders en grootouders klonk uitvallen als de weg naar mislukking; de kans om als drop-out te slagen noemt hij kleiner dan 0,1 procent. — [[0618 - Druski They're Lying To You About Overnight Success!]] `40:26`
 - Na jarenlange afwijzing door Netflix, Amazon en FX investeerde hij eigen geld in producties op YouTube; nu kopen dezelfde partijen ze in een biedingsoorlog. — [[0618 - Druski They're Lying To You About Overnight Success!]] `1:24:40`
 - Verkoopregel: als het 300 nee's kost voor 30 ja's, is je doel nee's verzamelen; zo houden afwijzingen op te storen en wordt het een telbaar spel. — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]] `1:01:17`
@@ -50,4 +52,4 @@ afleveringen: 8
 - **Nee-telmethode in verkoop**: Bepaal je ratio, bijvoorbeeld 300 nee's per 30 ja's → Stel een dagdoel van nee's (bijvoorbeeld 900 voor 90 verkopen) → Verzamel nee's zonder je ergens aan te storen → Meet alleen volume, niet het gevoel — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]] `1:01:17`
 
 ## Verwant
-[[Resilience]], [[Forgiveness]], [[Leadership]], [[Fatherhood]], [[Addiction]], [[Purpose]], [[Sales]], [[Independence]], [[Dating]], [[Attachment style]], [[Grief]], [[Humor]], [[Accountability]], [[Mental health]], [[Self-belief]]
+[[Resilience]], [[Forgiveness]], [[Purpose]], [[Leadership]], [[Grief]], [[Fatherhood]], [[Addiction]], [[Mental health]], [[Parenting]], [[Sales]], [[Communication]], [[Independence]], [[Entrepreneurship]], [[Ambition]], [[Regret]]

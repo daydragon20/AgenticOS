@@ -16,4 +16,4 @@ afleveringen: 1
 - Binnen een paar jaar was Ek een van de grootste experts op auteursrecht (DMCA, performance- en mechanische rechten) zonder voorkennis; je moet diep genoeg duiken om het grote plaatje te zien en dan beslissen welk probleem eerst. — [[0285 - Spotify Founder “Spotify Was A Stupid Idea!” How A 23 Year Old Shy, Under]] `49:02`
 
 ## Verwant
-[[Simplicity]], [[Competition]], [[Team building]], [[Belonging]], [[Purpose]], [[Culture]], [[Hiring]], [[Leadership]], [[Hedonic adaptation]], [[Wealth]], [[Mentorship]], [[Careers]], [[Platform strategy]], [[Strengths-based development]], [[Innovation]]
+[[Culture]], [[Platform power]], [[Competition]], [[Ideas]], [[Purpose]], [[Relationships]], [[Innovation]], [[Funding]], [[Delegation]], [[Simplicity]], [[Platform strategy]], [[Equity]], [[Hedonic adaptation]], [[Self-awareness]], [[Parenting]]

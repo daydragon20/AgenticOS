@@ -24,4 +24,4 @@ afleveringen: 2
 - Peace, tevredenheid en plezier in kleine momenten worden onderschat; 'enough' is iets dat veel miljardairs niet hebben (Heller-anekdote uit The Psychology of Money). — [[0273 - How I Manipulated The World's Richest Men “They Lost $100 Million In One]] `1:10:03`
 
 ## Verwant
-[[Ego]], [[Trust]], [[Parenting]], [[Codependency]], [[Generational trauma]], [[Identity]], [[Hard work]], [[Therapy]], [[Domestic abuse]], [[Mental health]], [[Worry]], [[Empathy]], [[Online harassment]], [[Social media]], [[Anxiety]]
+[[Ego]], [[Parenting]], [[Trust]], [[Mental health]], [[Love language]], [[Self-awareness]], [[Online harassment]], [[Generational trauma]], [[Stereotyping]], [[Independence]], [[Anxiety]], [[Imposter syndrome]], [[Resilience]], [[Work-life balance]], [[Relationship breakup]]

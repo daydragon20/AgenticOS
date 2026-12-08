@@ -16,4 +16,4 @@ afleveringen: 1
 - Volgens Marcus is langdurig werkende polyamorie zeldzaam omdat cultuur en bewustzijn er niet klaar voor zijn; hij noemt dit zijn persoonlijke ervaring en geen bewijs dat het onmogelijk is. ⚠️ — [[0242 - How I Built A $400 Million Company With Joe Rogan! (Incredible Story) Aub]] `01:04:05`
 
 ## Verwant
-[[Competition]], [[Ego]], [[Purpose]], [[Risk]], [[Culture]], [[Accountability]], [[Apology]], [[Role models]], [[Sleep]], [[Habits]], [[Gratitude]], [[Politics]], [[Leadership]], [[Forgiveness]], [[Internal Family Systems]]
+[[Culture]], [[Emotional regulation]], [[Forgiveness]], [[Limerence]], [[Competition]], [[Awareness]], [[Psychedelics]], [[Jealousy]], [[Purpose]], [[Internal Family Systems]], [[Delegation]], [[Ego]], [[Radical ownership]], [[Relationships]], [[Customer development]]

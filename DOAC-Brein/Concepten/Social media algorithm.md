@@ -17,4 +17,4 @@ afleveringen: 1
 - Algoritmes tonen je meer van wat je ziet; kijkers zien geen voorbereidend werk, dat levert geen engagement op, dus ze worden misleid. Cuban noemt Section 230 mede-oorzaak. ⚠️ — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]] `28:42`
 
 ## Verwant
-[[Intellectual property]], [[AI agents]], [[Critical thinking]], [[Autonomy]], [[Mortality]], [[Interest rate]], [[Latency]], [[Preparation]], [[Deliberate practice]], [[Hiring]], [[People skills]], [[Leadership style]], [[Meme stock]], [[Cybersecurity]], [[Wealth]]
+[[Focus]], [[Fame]], [[Innovation]], [[Intelligence]], [[Sales]], [[Artificial intelligence]], [[Meme stock]], [[Insecurity]], [[Preparation]], [[Fundraising]], [[Motivation]], [[Self-awareness]], [[Parenting]], [[Cognitive dissonance]], [[AI agents]]

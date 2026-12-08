@@ -16,4 +16,4 @@ afleveringen: 1
 - Leeftijdsdiscriminatie is het laatste vooroordeel dat openlijk is toegestaan; hij loog over zijn leeftijd, werd uitgelachen, en maakte er een show van (Right Man, Wrong Age), waardoor niemand er verder over zeurde. — [[0079 - Russell Kane How To Build Confidence & Stay Young]] `1:18:16`
 
 ## Verwant
-[[Relative age effect]], [[Intermittent fasting]], [[Longevity]], [[Personal responsibility]], [[Deliberate practice]], [[Insight]], [[Mental health]], [[Objectivity]], [[Genetics]], [[Social connection]], [[Performance anxiety]], [[Upward social comparison]], [[Cancel culture]], [[NAD]], [[Luck]]
+[[Objectivity]], [[Comfort zone]], [[Relative age effect]], [[Hair loss]], [[Mental health]], [[Obesity]], [[Social connection]], [[Self-awareness]], [[Genetics]], [[Infidelity]], [[Autophagy]], [[Biohacking]], [[Upward social comparison]], [[Performance anxiety]], [[Intermittent fasting]]

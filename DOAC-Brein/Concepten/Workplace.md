@@ -13,4 +13,4 @@ afleveringen: 2
 - Werkplekpesten: meer dan 90 procent van de doelwitten verdwijnt uit de baan (ontslagen doordat de pester het omdraait, overgeplaatst, vertrokken, overleden aan stressziekte of zelfmoord); zelfmoordcijfers onder doelwitten zijn hoog. ⚠️ — [[0277 - The Body Language Expert 4 Body Language Tricks That Will Make Them Love]] `1:07:55`
 
 ## Verwant
-[[Depression]], [[Steps]], [[Insulin]], [[Sarcopenia]], [[Sleep]], [[Plantar fasciitis]], [[Commitment contract]], [[Aging]], [[Retirement]], [[Muscle mass]], [[Running]], [[Genetics]], [[Diet]], [[Osteoarthritis]], [[Strength training]]
+[[Depression]], [[Senescence]], [[Sarcopenia]], [[Cancer]], [[Running]], [[Steps]], [[Hypertension]], [[Sedentary behavior]], [[Diet]], [[Exercise]], [[Barefoot running]], [[Aging]], [[Sleep]], [[Alzheimer's disease]], [[Sugar]]

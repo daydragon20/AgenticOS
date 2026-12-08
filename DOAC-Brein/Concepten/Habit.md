@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 24
+afleveringen: 28
 ---
 # Habit
 
-*Komt voor in 24 aflevering(en).*
+*Komt voor in 28 aflevering(en).*
 
 ## Hoe gasten het zien
 - Goede gewoonten vormen een cultuur, maar je moet eerst begrijpen wat je doet voordat je er een gewoonte van kunt maken. — [[0076 - Rio Ferdinand Reveals The Training Ground & Dressing Room Secrets That Ma]]
@@ -61,6 +61,9 @@ afleveringen: 24
 - **Reken niet op motivatie; doe het en accepteer dat je geen zin hebt.** — Motivatie is er niet wanneer je het nodig hebt. — [[0304 - Mel Robbins Saying These 2 Words Will Fix Your Anxiety! The New Trick For]] `26:09`
 - **Beweeg elke dag in plaats van zo vaak als het uitkomt.** — Het programmeert gewoonten, verlaagt cortisol en beheerst negatief affect (hij is zelf zeer angstig). — [[0317 - No. 1 Happiness Expert If Your Friends Get Divorced So Will You! Single F]] `35:07`
 - **Maak consistentie je doel in plaats van een uiterlijk resultaat.** — Een resultaatdoel verdwijnt na het bereiken; consistentie wordt onderdeel van je leven. — [[0317 - No. 1 Happiness Expert If Your Friends Get Divorced So Will You! Single F]] `37:13`
+- **Houd kleine beloftes aan jezelf.** — Breken ervan ondermijnt zelfvertrouwen en vertrouwen in jezelf. — [[0344 - World No. 1 Biohacking Expert I Tested 100,000 People's DNA. This Diet Wi]] `1:02:48`
+- **Verwijder wrijving om te oefenen.** — Dan is de kans groter dat je echt gaat zitten en oefenen. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `1:56:55`
+- **Verwijder wrijving en versterk je waarom bij het opbouwen van een gewoonte.** — Gewoonten blijven plakken als de reden sterk is en de drempel laag. — [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]] `2:02:58`
 
 ## Inzichten
 - Als je iets niet snapt dat je coach zegt, vraag het dan; anders word je beoordeeld op onbegrip en voer je het verkeerd uit. Je kunt pas een goede gewoonte vormen als je begrijpt wat het is. — [[0076 - Rio Ferdinand Reveals The Training Ground & Dressing Room Secrets That Ma]] `12:23`
@@ -136,6 +139,11 @@ afleveringen: 24
 - Je hoeft dingen nooit leuk te vinden om ze te doen; Robbins haat opstaan, afwas en sporten en doet het toch, als dagelijkse dans met zichzelf. — [[0304 - Mel Robbins Saying These 2 Words Will Fix Your Anxiety! The New Trick For]] `33:28`
 - Het zwaarste dat ze overwon was haar zenuwstelsel herprogrammeren zodat trauma, angst en hypervigilantie niet meer de standaard zijn; en dagelijks opstaan zonder zin. — [[0304 - Mel Robbins Saying These 2 Words Will Fix Your Anxiety! The New Trick For]] `1:31:00`
 - Consistentie als doel (elke dag naar de gym) werkt beter dan een resultaatdoel zoals een sixpack voor de zomer, want zodra het resultaat er is, verdwijnt de motivatie. — [[0317 - No. 1 Happiness Expert If Your Friends Get Divorced So Will You! Single F]] `37:13`
+- Het vrijmaken van tijd en gezondheid begint klein en nu: wegleggen van junkfood, push-ups, een pull-upbalk, en dat groeit uit tot sterkte, focus en veerkracht in alle levensgebieden. — [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]] `1:14:53`
+- Kleine beloftes aan jezelf breken vreet aan zelfvertrouwen; een vaste ochtendroutine binnen 30 minuten na het opstaan geeft het lichaam een signaal en consistentie. — [[0344 - World No. 1 Biohacking Expert I Tested 100,000 People's DNA. This Diet Wi]] `1:02:48`
+- Verlaag drempels voor oefening: leg de gitaar op een standaard naast je bank, niet in een koffer op zolder. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `1:56:55`
+- Leefstijl dagelijks leven is makkelijker dan op je 50e een grote ommezwaai maken met 50 lb overgewicht en weinig spier. — [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]] `1:15:20`
+- Een eigen langetermijndoel (levend zijn voor haar dochter tot 97) geeft Wright een sterke reden om dagelijks te investeren; discipline = sterkte van het waarom plus plezier minus wrijving. — [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]] `1:57:46`
 
 ## Protocollen
 - **Ideeën omzetten in actie (action cycle, Frese)**: Laat nooit een idee zonder actie → Plan concrete eerste stappen zoals bellen, schrijven of aanbieden → Herhaal tot het routine wordt — [[0084 - World Leading Mindset Expert How To Reach Your Full Potential - Matthew S]] `01:07:47`
@@ -150,4 +158,4 @@ afleveringen: 24
 - **Gedrag-eerst om de keten om te draaien**: Besef dat sensatie, perceptie, emotie en gedachte je actie voorafgaan → Kies het gedrag van iemand die is wie jij wilt zijn → Voer het uit ook al heb je geen zin → Herhaal elke dag en laat je zelfbeeld meeverschuiven — [[0304 - Mel Robbins Saying These 2 Words Will Fix Your Anxiety! The New Trick For]] `30:53`
 
 ## Verwant
-[[Anxiety]], [[Resilience]], [[Leadership]], [[Relationships]], [[Curiosity]], [[Authenticity]], [[Addiction]], [[Sleep]], [[Mental health]], [[Career]], [[Social media]], [[Motivation]], [[Parenting]], [[Intrinsic motivation]], [[Happiness]]
+[[Anxiety]], [[Resilience]], [[Leadership]], [[Relationships]], [[Motivation]], [[Confidence]], [[Sleep]], [[Mental health]], [[Career]], [[Curiosity]], [[Authenticity]], [[Addiction]], [[Purpose]], [[Exercise]], [[Communication]]

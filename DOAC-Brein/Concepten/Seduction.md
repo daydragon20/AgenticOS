@@ -25,4 +25,4 @@ afleveringen: 1
 - Je hoeft niet knap of rijk te zijn om te verleiden; sommige grootste verleiders waren niet knap. Het gaat om psychologie en hoe je je draagt. — [[0232 - Robert Greene How To Seduce Anyone, Build Confidence & Become Powerful]] `1:02:08`
 
 ## Verwant
-[[Body language]], [[Dating]], [[Meditation]], [[Human nature]], [[Vulnerability]], [[Gratitude]], [[Impression management]], [[Confidence]], [[Creativity]], [[Shadow]], [[Neuroplasticity]], [[Life's task]], [[Empathy]], [[Outer-directedness]], [[Deep observation]]
+[[Shadow]], [[Human nature]], [[Neuroplasticity]], [[Outer-directedness]], [[Life's task]], [[Acceptance]], [[Power]], [[Narcissism]], [[Body language]], [[Impression management]], [[Creativity]], [[Self-control]], [[Resilience]], [[Mastery]], [[Attachment style]]

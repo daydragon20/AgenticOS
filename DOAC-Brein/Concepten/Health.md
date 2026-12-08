@@ -25,4 +25,4 @@ afleveringen: 4
 - Musk besteedt weinig aandacht aan gezondheid: hij is overgewicht, deed een intermittent fasting-dieet met afslankmedicatie, maar at als 'enige maaltijd' een dubbele burger, frietjes en milkshake; hij sport en mediteert niet. — [[0303 - The Man Who Followed Elon Musk Everywhere Elon's Dad Abused Him, His Tran]] `57:52`
 
 ## Verwant
-[[Mental health]], [[Relationship]], [[Trauma]], [[Work-life balance]], [[Communication]], [[Culture]], [[Identity]], [[Vulnerability]], [[Creativity]], [[Leadership]], [[Career]], [[Parenting]], [[Exercise]], [[Curiosity]], [[Burnout]]
+[[Mental health]], [[Communication]], [[Trauma]], [[Work-life balance]], [[Relationship]], [[Culture]], [[Exercise]], [[Parenting]], [[Creativity]], [[Leadership]], [[Career]], [[Vulnerability]], [[Curiosity]], [[Identity]], [[Burnout]]

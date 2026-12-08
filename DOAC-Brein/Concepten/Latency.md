@@ -15,4 +15,4 @@ afleveringen: 1
 - Computers begonnen met minimale kracht en vereisten briljante programmeurs; AI is omgekeerd en vraagt enorme kracht. Zolang latency bestaat hebben mensen de voorsprong. AI wordt wel goedkoper. ⚠️ — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]] `50:19`
 
 ## Verwant
-[[Intellectual property]], [[AI agents]], [[Critical thinking]], [[Autonomy]], [[Mortality]], [[Interest rate]], [[Preparation]], [[Deliberate practice]], [[Hiring]], [[People skills]], [[Leadership style]], [[Meme stock]], [[Cybersecurity]], [[Wealth]], [[Sales]]
+[[Focus]], [[Fame]], [[Innovation]], [[Intelligence]], [[Sales]], [[Artificial intelligence]], [[Meme stock]], [[Insecurity]], [[Preparation]], [[Fundraising]], [[Motivation]], [[Self-awareness]], [[Parenting]], [[Cognitive dissonance]], [[AI agents]]

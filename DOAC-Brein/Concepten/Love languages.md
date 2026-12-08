@@ -37,4 +37,4 @@ afleveringen: 5
 - **Relatie levend houden**: Ontdek en spreek de liefdestaal van je partner → Blijf bids plaatsen; verwacht niet direct een terugslag → Plan intentionele tijd, bijvoorbeeld elke avond samen eten en een wekelijkse date — [[0187 - World’s No.1 Matchmaker How To FIND And KEEP Real Love! Paul Brunson]] `33:52`
 
 ## Verwant
-[[Resilience]], [[Relationships]], [[Communication]], [[Therapy]], [[Vulnerability]], [[Pornography]], [[Identity]], [[Grief]], [[Personal responsibility]], [[Creativity]], [[Cancel culture]], [[Emotional regulation]], [[Loneliness]], [[Sexual shame]], [[Intimacy]]
+[[Relationships]], [[Communication]], [[Resilience]], [[Vulnerability]], [[Therapy]], [[Pornography]], [[Emotional regulation]], [[Grief]], [[Loneliness]], [[Creativity]], [[Cancel culture]], [[Personal responsibility]], [[Identity]], [[Sexual shame]], [[Trauma]]

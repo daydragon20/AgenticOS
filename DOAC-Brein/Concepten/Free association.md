@@ -13,4 +13,4 @@ afleveringen: 1
 - Bij vrij associëren komen gelinkte onderwerpen vaak uit bij een vroeg trauma; een trauma is een onopgelost probleem waarbij je blijft hangen op het ontwikkelingsniveau van toen. — [[0301 - Doctor Jordan Peterson The NUMBER ONE Reason For Divorce! & The One Small]] `31:15`
 
 ## Verwant
-[[Meaning]], [[Evil]], [[Identity]], [[Exposure therapy]], [[Marriage]], [[Collaborative empiricism]], [[Small steps]], [[Active listening]], [[Bullying]], [[Religion]], [[Honesty]], [[Trauma]], [[Responsibility]], [[Self-consciousness]], [[Geluk & welzijn]]
+[[Problem definition]], [[Exposure therapy]], [[Conflict resolution]], [[Trauma]], [[Attachment style]], [[Small steps]], [[Collaborative empiricism]], [[Listening in business]], [[Responsibility]], [[Geluk & welzijn]], [[Carrière & werk]], [[Religion]], [[Marriage]], [[Active listening]], [[Neuroticism]]

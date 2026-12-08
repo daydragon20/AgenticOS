@@ -3,10 +3,10 @@ type: thema
 ---
 # Carrière & werk
 
-98 afleveringen.
+104 afleveringen.
 
 ## Kernconcepten
-[[Resilience]], [[Imposter syndrome]], [[Authenticity]], [[Work-life balance]], [[Social media]], [[Entrepreneurship]], [[Burnout]], [[Purpose]], [[Mental health]], [[Parenting]], [[Grief]], [[Anxiety]], [[Creativity]], [[Therapy]], [[Gratitude]], [[Mentorship]], [[Loneliness]], [[Failure]], [[Happiness]], [[Leadership]], [[Self-awareness]], [[Fame]], [[Depression]], [[Risk taking]], [[Luck]], [[Meditation]], [[Artificial intelligence]], [[Delegation]], [[Cancel culture]], [[Perfectionism]], [[Hedonic adaptation]], [[Goal setting]], [[Relationship]], [[Work ethic]], [[Sleep]], [[Storytelling]], [[Empathy]], [[Comfort zone]], [[Addiction]], [[Trauma]]
+[[Resilience]], [[Imposter syndrome]], [[Authenticity]], [[Work-life balance]], [[Social media]], [[Entrepreneurship]], [[Purpose]], [[Parenting]], [[Grief]], [[Burnout]], [[Mental health]], [[Anxiety]], [[Creativity]], [[Therapy]], [[Mentorship]], [[Loneliness]], [[Gratitude]], [[Failure]], [[Self-awareness]], [[Happiness]], [[Leadership]], [[Depression]], [[Fame]], [[Risk taking]], [[Artificial intelligence]], [[Perfectionism]], [[Luck]], [[Meditation]], [[Sleep]], [[Delegation]], [[Cancel culture]], [[Hedonic adaptation]], [[Goal setting]], [[Relationship]], [[Intuition]], [[Work ethic]], [[Storytelling]], [[Empathy]], [[Marriage]], [[Comfort zone]]
 
 ## Afleveringen
 - [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]]
@@ -27,6 +27,12 @@ type: thema
 - [[0597 - Will AI Take Your Job Before 2030 OpenAI Whistleblower's Warning!]]
 - [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]]
 - [[0584 - EMERGENCY DEBATE The Economy Is About To Collapse! The 2026 AI Crisis Nob]]
+- [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]]
+- [[0366 - The Gender Expert Men Are Emotionally Dependent On Women & We're Treating]]
+- [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]]
+- [[0348 - Rebel Wilson I Experimented With Ozempic! Childhood Trauma Was The Reason]]
+- [[0334 - The Manipulation Expert You're Being Manipulated!, Use Jealousy To Manipu]]
+- [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]]
 - [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]]
 - [[0306 - Casey Neistat (The Untold Story) I was a homeless dad at 15 & had $200k d]]
 - [[0303 - The Man Who Followed Elon Musk Everywhere Elon's Dad Abused Him, His Tran]]

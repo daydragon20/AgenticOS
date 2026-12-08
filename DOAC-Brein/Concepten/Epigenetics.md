@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 6
+afleveringen: 9
 ---
 # Epigenetics
 
-*Komt voor in 6 aflevering(en).*
+*Komt voor in 9 aflevering(en).*
 
 ## Hoe gasten het zien
 - De omgeving zet genen aan of uit; getoond in rattenstudies waar moederlijk verzorgingsgedrag het stressapparaat van jongen veranderde. — [[0193 - Gabor Mate The Childhood Lie That’s Ruining All Of Our Lives]]
@@ -12,6 +12,9 @@ afleveringen: 6
 - Omgeving en emotie signaleren genen; je kunt volgens Dispenza genen signaleren vooruitlopend op de omgeving door je emotionele staat te veranderen. — [[0272 - Doctor Joe Dispenza Your Thoughts Are Making You Sick! You MUST Do This B]]
 - Externe gebeurtenissen veranderen welke genen aan of uit staan zonder het DNA zelf te veranderen; effecten zijn over generaties gezien. — [[0284 - No.1 Neuroscientist Why You Should Always Look Into Someone’s Left Eye! &]]
 - Factoren die genen aan of uit zetten en erfelijk kunnen zijn; verklaart waarom ziekte in families voorkomt zonder dat genen alles verklaren. — [[0319 - Harvard Psychiatrist THIS Food Is Causing The Mental Health Crisis! - Chr]]
+- Levenservaringen veranderen welke genen aan of uit staan, en die verandering kan aan nakomelingen worden doorgegeven. — [[0335 - The Childhood Trauma Doctor Your Childhood Trauma Changes The Shape Of Yo]]
+- Regulatie van genexpressie door leefstijl en omgeving; bepaalt biologische leeftijd en kan generaties doorwerken. — [[0341 - The Longevity Expert The Truth About Ozempic, The Magic Weight Loss Drug]]
+- Een kind van een moeder of vader met metabole disfunctie wordt in utero aan insuline blootgesteld en epigenetisch gemarkeerd. — [[0365 - The Ozempic Expert Ozempic Transforms Your Gut Microbiome! People Are Bei]]
 - Moleculaire schakelaars op het DNA die bepalen welke genen aan of uit staan per celtype. — [[0611 - David Friedberg US Decline and Why Socialism Is Coming Next]]
 
 ## Inzichten
@@ -23,7 +26,16 @@ afleveringen: 6
 - Veranderen is groter zijn dan je lichaam, je omgeving en de tijd; een kleine verandering van energie en synchroniciteit bevestigt dat wat je van binnen deed effect heeft buiten. ⚠️ — [[0272 - Doctor Joe Dispenza Your Thoughts Are Making You Sick! You MUST Do This B]] `1:02:58`
 - Epigenetica: je erft de genexpressie van je ouders rond conceptie. Stress van de moeder tijdens de zwangerschap gaat via de placenta naar de foetus en kan genen voor stressgevoeligheid aanzetten; kinderen kunnen later met meditatie en gesprek worden geholpen. ⚠️ — [[0284 - No.1 Neuroscientist Why You Should Always Look Into Someone’s Left Eye! &]] `1:15:16`
 - Psychische ziekte is niet puur genetisch: er zijn geen genen specifiek voor één stoornis; dezelfde risicogenen verhogen het risico op bipolair, schizofrenie, epilepsie, autisme en depressie, en de meeste beïnvloeden metabolisme en mitochondriën. Epigenetische factoren zijn erfelijk. — [[0319 - Harvard Psychiatrist THIS Food Is Causing The Mental Health Crisis! - Chr]] `34:20`
+- Trauma werkt door de hele cascade van genen tot gedrag: genexpressie verandert (gezonde genen vaker uit, ongezonde vaker aan), het immuunsysteem valt zichzelf eerder aan, kankerbeschermende mechanismen werken minder, en neurotransmissie en hormonen veranderen. Daarbovenop nemen depressie, verslaving en risicogedrag toe. — [[0335 - The Childhood Trauma Doctor Your Childhood Trauma Changes The Shape Of Yo]] `17:13`
+- Epigenetica betekent dat levenservaringen genen aan- of uitzetten. Een gen dat bijvoorbeeld stemming ondersteunt kan door trauma uitgezet worden en zo niet meer werken of worden doorgegeven. Genetica is dus niet alleen aard, ook nurture. — [[0335 - The Childhood Trauma Doctor Your Childhood Trauma Changes The Shape Of Yo]] `35:57`
+- De hogere angst van kinderen van Holocaustoverlevenden werd lang aan angstig opvoeden toegeschreven. Conti stelt dat ook veranderde genexpressie door het trauma zelf meespeelt. Steven noemt een Emory-muisstudie waarin muizen de geur van kersenbloesem leerden vrezen en hun jongen dezelfde reactie toonden. ⚠️ — [[0335 - The Childhood Trauma Doctor Your Childhood Trauma Changes The Shape Of Yo]] `37:31`
+- Biologische leeftijd wordt epigenetisch gemeten en is omkeerbaar met leefstijl; Hyman is 65 jaar met een gemeten biologische leeftijd van 43. ⚠️ — [[0341 - The Longevity Expert The Truth About Ozempic, The Magic Weight Loss Drug]] `01:15:25`
+- Het exposoom (alles wat je blootstelt: voeding, beweging, gedachten, microbioom, toxines, relaties) bepaalt volgens Hyman 90% van ziekte, niet het genoom; dat is goed nieuws omdat je het kunt beïnvloeden. ⚠️ — [[0341 - The Longevity Expert The Truth About Ozempic, The Magic Weight Loss Drug]] `01:25:17`
+- Epigenetica werkt als een pianist op 88 toetsen: dezelfde genen kunnen heel verschillende muziek geven, afhankelijk van leven en omgeving. Lichaam kan biologisch jonger worden terwijl je chronologisch ouder wordt. — [[0341 - The Longevity Expert The Truth About Ozempic, The Magic Weight Loss Drug]] `01:25:49`
+- Trauma en toxines kunnen generaties doorwerken: kinderen van Holocaust-overlevenden hebben meer angst en stress, kinderen van vrouwen die zwanger waren tijdens 9/11 hebben veranderde genexpressie, en glyfosaat bij muizen gaf drie generaties later meer kanker en stofwisselingsproblemen. ⚠️ — [[0341 - The Longevity Expert The Truth About Ozempic, The Magic Weight Loss Drug]] `01:27:21`
+- Moore ziet metabole disfunctie als belangrijkste driver van de vruchtbaarheidscrisis (PCOS, zaadkwaliteit, eicellen) en noemt dat kinderen van ouders met metabole disfunctie epigenetisch gemarkeerd worden, wat de cyclus doorgeeft. ⚠️ — [[0365 - The Ozempic Expert Ozempic Transforms Your Gut Microbiome! People Are Bei]] `59:40`
+- Genen laden het geweer, de omgeving haalt de trekker over: wie epigenetisch belast is, is niet gedoemd, maar moet het systeem stil houden; een virale infectie, stress of bevalling kan alsnog ontregelen. — [[0365 - The Ozempic Expert Ozempic Transforms Your Gut Microbiome! People Are Bei]] `1:09:03`
 - Veroudering is de kernziekte: DNA breekt voortdurend (door alcohol, zon, roken, verbrand eten), de cel herstelt het, maar elke keer kunnen epigenetische schakelaars verschuiven; cellen maken dan verkeerde eiwitten en weefsel gaat disfunctioneren. — [[0611 - David Friedberg US Decline and Why Socialism Is Coming Next]] `1:37:10`
 
 ## Verwant
-[[Trauma]], [[Addiction]], [[Stress]], [[Sleep]], [[Creativity]], [[Awareness]], [[Agency]], [[ADHD]], [[Acceptance]], [[Meditation]], [[Artificial intelligence]], [[Insulin resistance]], [[Mind-body connection]], [[Inflammation]], [[Depression]]
+[[Trauma]], [[Addiction]], [[Sleep]], [[Stress]], [[Insulin resistance]], [[Neuroplasticity]], [[Inflammation]], [[Meditation]], [[Awareness]], [[Acceptance]], [[Creativity]], [[ADHD]], [[Dopamine]], [[Agency]], [[Artificial intelligence]]

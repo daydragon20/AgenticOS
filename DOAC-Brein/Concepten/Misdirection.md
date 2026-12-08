@@ -18,4 +18,4 @@ afleveringen: 1
 - Vragen als 'ben je gelukkig' of 'heb je je passie gevonden' bevatten een verborgen aanname (er is één passie die je moet zoeken) die zelden getoetst wordt; het is een vorm van misdirection. Open vragen zoals 'hoe voel je je' laten meer ruimte. — [[0212 - Derren Brown UNLOCK The Secret Power Of Your Mind!]] `1:28:44`
 
 ## Verwant
-[[Narrative]], [[Embarrassment]], [[Meaning]], [[Stoicism]], [[Hypnosis]], [[Craft mastery]], [[Gratitude]], [[Shadow]], [[Placebo effect]], [[Shame]], [[Anxiety]], [[Authenticity]], [[Introversion]], [[Midlife]], [[Trauma]]
+[[Shadow]], [[Embarrassment]], [[Relationships]], [[Law of attraction]], [[Midlife]], [[Communication]], [[Motivation]], [[Authenticity]], [[Compassion]], [[Anxiety]], [[Trauma]], [[Hypnosis]], [[Delayed gratification]], [[Narrative]], [[Shame]]

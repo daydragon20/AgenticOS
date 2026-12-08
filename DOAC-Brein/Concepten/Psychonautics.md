@@ -17,4 +17,4 @@ afleveringen: 1
 - Ook zonder middelen bestaan veel psychonautische technologieën: isolatietanks, sweatlodges, ademwerk en psychologische methoden als Internal Family Systems die met psychedelische therapie worden gecombineerd. — [[0242 - How I Built A $400 Million Company With Joe Rogan! (Incredible Story) Aub]] `20:55`
 
 ## Verwant
-[[Competition]], [[Ego]], [[Purpose]], [[Risk]], [[Culture]], [[Accountability]], [[Apology]], [[Role models]], [[Polyamory]], [[Sleep]], [[Habits]], [[Gratitude]], [[Politics]], [[Leadership]], [[Forgiveness]]
+[[Culture]], [[Emotional regulation]], [[Forgiveness]], [[Limerence]], [[Competition]], [[Awareness]], [[Psychedelics]], [[Jealousy]], [[Purpose]], [[Internal Family Systems]], [[Delegation]], [[Ego]], [[Radical ownership]], [[Relationships]], [[Customer development]]

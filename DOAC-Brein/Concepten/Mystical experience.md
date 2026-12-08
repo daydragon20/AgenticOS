@@ -13,4 +13,4 @@ afleveringen: 1
 - Hij gelooft dat onverklaarbare, mystieke ervaringen bestaan en dat een puur hyper-rationeel wereldbeeld onvolledig is; ook over buitenaards leven zegt hij 'ik weet het niet' en vindt het gelooflijk. ⚠️ — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `1:44:06`
 
 ## Verwant
-[[Geopolitics]], [[Meaning]], [[Therapy]], [[Immigration]], [[Grief]], [[Nuclear deal]], [[Iraq War]], [[Patriotism]], [[Gratitude]], [[Leadership]], [[Empathy]], [[Artificial intelligence]], [[Christianity]], [[Fatherhood]], [[Predistribution]]
+[[Christianity]], [[Surveillance]], [[Geopolitics]], [[Grief]], [[Artificial intelligence]], [[Nuclear deal]], [[Patriotism]], [[Iraq War]], [[Self-awareness]], [[Parenting]], [[Fatherhood]], [[Leadership]], [[Childhood trauma]], [[Automation]], [[Resilience]]

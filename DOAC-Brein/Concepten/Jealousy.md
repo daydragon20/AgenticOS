@@ -27,4 +27,4 @@ afleveringen: 5
 - Verliefd zijn maakt statistisch niet gelukkiger: er zijn jaloezie en controlegedrag. Mannen zijn het meest jaloers op een beeld van seks met een ander, vrouwen op een beeld van hun partner die 'ik hou van je' zegt tegen een ander, vanuit evolutionaire zorgen over vaderschap respectievelijk middelen. ⚠️ — [[0317 - No. 1 Happiness Expert If Your Friends Get Divorced So Will You! Single F]] `1:10:29`
 
 ## Verwant
-[[Anxiety]], [[Purpose]], [[Happiness]], [[Communication]], [[Honesty]], [[Leadership]], [[Addiction]], [[Growth]], [[Control]], [[Altruism]], [[Success]], [[Identity]], [[Conflict resolution]], [[Failure]], [[Mindfulness]]
+[[Anxiety]], [[Purpose]], [[Communication]], [[Happiness]], [[Honesty]], [[Leadership]], [[Addiction]], [[Altruism]], [[Success]], [[Mindfulness]], [[Conflict resolution]], [[Control]], [[Failure]], [[Exercise]], [[Growth]]

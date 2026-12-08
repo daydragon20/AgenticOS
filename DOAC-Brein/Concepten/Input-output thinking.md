@@ -21,4 +21,4 @@ afleveringen: 1
 - **GMAT-voorbereiding als input-output**: Zoek bewijs dat aantal geoefende opgaven bepalend is voor de score → Koop 16 dikke testboeken → Doe elke dag na werk en avondeten 4 uur opgaven met een timer → Houd dit drie maanden vol, ook al ben je er niet goed in → Resultaat: score in 99e percentiel — [[0235 - The Man That Makes Millionaires How To Turn $1,000 Into $100 Million! Ale]] `48:36`
 
 ## Verwant
-[[Impulse control]], [[Autonomy]], [[Expectation]], [[Market selection]], [[Deliberate practice]], [[Offer]], [[Hedonic adaptation]], [[Empathy]], [[Sales]], [[Negative motivation]], [[Flow]], [[Capital]], [[Niche]], [[Resilience]], [[Scarcity and urgency]]
+[[Expectation]], [[Negative motivation]], [[Sales]], [[Hedonic adaptation]], [[Scarcity and urgency]], [[Impulse control]], [[Resilience]], [[Autonomy]], [[Leverage]], [[Skill stacking]], [[Value equation]], [[Deliberate practice]], [[Market selection]], [[Flow]], [[Niche]]

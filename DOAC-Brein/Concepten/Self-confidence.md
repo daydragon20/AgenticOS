@@ -63,4 +63,4 @@ afleveringen: 7
 - **Zelfvertrouwen opbouwen met bouwstenen**: Begin met een haalbare uitdaging die je zelf kunt dragen → Laat het slagen een fundament zijn en leg de volgende uitdaging iets hoger → Houd de sprong tussen opeenvolgende uitdagingen realistisch, niet te groot → Bouw de vaardigheid die bij het doel hoort → Verhoog geleidelijk tot je einddoel (Fogle: eiland, Sahara-marathon, oceaan, Everest) — [[0081 - Ben Fogle - Overcoming My Lifelong Battle With Self-doubt]] `59:01`
 
 ## Verwant
-[[Social media]], [[Authenticity]], [[Intrinsic motivation]], [[Bullying]], [[Regret]], [[Growth mindset]], [[Discipline]], [[Entrepreneurship]], [[Work-life balance]], [[Habit formation]], [[Friendship]], [[Depression]], [[Identity]], [[Social connection]], [[Resilience]]
+[[Authenticity]], [[Social media]], [[Intrinsic motivation]], [[Regret]], [[Bullying]], [[Growth mindset]], [[Friendship]], [[Work-life balance]], [[Habit formation]], [[Entrepreneurship]], [[Depression]], [[Discipline]], [[Social connection]], [[Resilience]], [[Identity]]

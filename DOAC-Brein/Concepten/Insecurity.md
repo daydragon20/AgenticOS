@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 11
+afleveringen: 12
 ---
 # Insecurity
 
-*Komt voor in 11 aflevering(en).*
+*Komt voor in 12 aflevering(en).*
 
 ## Hoe gasten het zien
 - Kindertrauma of gebrek aan eigenwaarde leidt tot zoeken naar externe validatie, bijvoorbeeld via een dure auto of sociale media. — [[0056 - Why We're Getting More Depressed, Anxious and Lonely]]
@@ -15,6 +15,7 @@ afleveringen: 11
 - De vraag of we gedreven worden door onzekerheid of vrijwillig gedreven zijn. — [[0170 - Gary Neville From Football Legend To Building A Business Empire]]
 - Een gevoel dat niets ooit genoeg was; hij erkent dat hij de oorsprong niet kent. — [[0202 - (EXCLUSIVE) Billy McFarland The Man Behind The Infamous Fyre Festival Dis]]
 - Onzekerheid of schaamte kan brandstof zijn; zelfvertrouwen kan dat ook zijn. — [[0207 - Gary Vee’s Emotional Confession About His Success & Family!]]
+- Doelen die uit onzekerheid voortkomen (zes-pack, miljonair) zijn geen purpose; purpose is gericht op wie je kunt dienen. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]]
 - Onzekerheid als drijfveer om anderen ongelijk te geven. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]]
 
 ## Advies
@@ -42,10 +43,11 @@ afleveringen: 11
 - Twee manieren om iets groots te bouwen: diepe onzekerheid als brandstof of diepe zelfverzekerdheid als brandstof. — [[0207 - Gary Vee’s Emotional Confession About His Success & Family!]] `12:28`
 - Mensen willen stoer overkomen om status; vroeger met dure spullen, nu door anderen af te breken (links of rechts). Wie anderen afbreekt, toont vooral eigen onzekerheid en onvrede. — [[0207 - Gary Vee’s Emotional Confession About His Success & Family!]] `43:09`
 - Materialisme is prima als je het leuk vindt, maar als make-up voor onzekerheid werkt het niet; mensen die tot diep in de nacht werken voor een dure auto om bevestiging te krijgen, branden uit. — [[0207 - Gary Vee’s Emotional Confession About His Success & Family!]] `45:47`
+- Doelen die uit onzekerheid komen (zes-pack, rijk voor 25) zijn geen purpose; purpose is wie ik kan dienen. De mensen in je leven zijn belangrijker dan prestaties. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `1:29:48`
 - Cuban werd gedreven door onzekerheid (dikke jongen, stalen tanden) en wilde anderen ongelijk geven; hij droeg opvallende kleren om aandacht te krijgen. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]] `58:36`
 
 ## Protocollen
 - **Eén-zin-regel bij ruzie**: Stop de ruzie zodra iemand waffelt → Laat elkaar in één zin zeggen wat er speelt, zonder komma's, tussenzinnen of aanvullingen → Als je boos bent, benoem welke onzekerheid is getriggerd → Neem eigenaarschap over die onzekerheid → Zoek samen het pad vooruit — [[0146 - Tom Bilyeu From Broke & Sleeping On The Floor To A $1 Billion Business]] `58:22`
 
 ## Verwant
-[[Motivation]], [[Self-awareness]], [[Resilience]], [[Anxiety]], [[Happiness]], [[Accountability]], [[Trauma]], [[Parenting]], [[Mental health]], [[Purpose]], [[Burnout]], [[Leadership]], [[Sleep]], [[Authenticity]], [[Hedonic adaptation]]
+[[Motivation]], [[Self-awareness]], [[Resilience]], [[Anxiety]], [[Parenting]], [[Trauma]], [[Accountability]], [[Happiness]], [[Leadership]], [[Mental health]], [[Trust]], [[Purpose]], [[Burnout]], [[Communication]], [[Hedonic adaptation]]

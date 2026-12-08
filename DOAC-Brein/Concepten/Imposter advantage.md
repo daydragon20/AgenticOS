@@ -13,4 +13,4 @@ afleveringen: 1
 - Imposter-gevoelens zijn volgens haar een motivator en een voordeel: je bent een buitenstaander die oblique verbanden kan leggen tussen waar je vandaan komt en de kamer waar je binnenglipte. — [[0239 - NastyGal Founder I Was A Stripper! A Shoplifter! Then Built A $400m Busin]] `1:00:04`
 
 ## Verwant
-[[Self-criticism]], [[Authority]], [[Brand]], [[Angel investing]], [[Product validation]], [[Marketing]], [[Hiring]], [[Leadership]], [[Pre-existing condition]], [[Bootstrapping]], [[First principles thinking]], [[Imposter syndrome]], [[Product-market fit]], [[Venture capital]], [[Magical thinking]]
+[[Authority]], [[Intuition]], [[Reverse engineering]], [[Valuation]], [[Leadership]], [[Imposter syndrome]], [[Resilience]], [[Hoffman process]], [[Magical thinking]], [[Self-criticism]], [[Venture capital]], [[ADHD]], [[Pre-existing condition]], [[Product-market fit]], [[Rebellion]]

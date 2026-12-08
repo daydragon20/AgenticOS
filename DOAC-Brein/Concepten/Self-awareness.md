@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 48
+afleveringen: 50
 ---
 # Self-awareness
 
-*Komt voor in 48 aflevering(en).*
+*Komt voor in 50 aflevering(en).*
 
 ## Hoe gasten het zien
 - Kritisch en zonder ego doorvragen naar waarom je iets doet. Zonder dat stuurt een onbewuste kracht je gedrag. — [[0056 - Why We're Getting More Depressed, Anxious and Lonely]]
@@ -40,6 +40,7 @@ afleveringen: 48
 - Zelf introspectie in plaats van anderen na te doen is de zekerste route volgens Ek en Steven. — [[0285 - Spotify Founder “Spotify Was A Stupid Idea!” How A 23 Year Old Shy, Under]]
 - Weten waar je onvolmaakt bent en dat tijdig kunnen melden; volgens de gast het beste wat we kunnen bereiken. — [[0311 - The Love Expert We've Built A Loveless Society & It's Making Us Depressed]]
 - Kennis van je patronen; weten is niet hetzelfde als begrijpen en doen. — [[0314 - Thierry Henry (EXCLUSIVE) I Cried Every Single Day, Dealing With Depressi]]
+- Alles begint met kijken naar je eigen narcisme, irrationaliteit en patronen in plaats van die bij anderen te zoeken. — [[0334 - The Manipulation Expert You're Being Manipulated!, Use Jealousy To Manipu]]
 - Een accurater beeld van de werkelijkheid krijg je door handelen en feedback. — [[0599 - Why Are You Still Letting Fear Control Your Future]]
 - Je moet je eigen oordeel scherp houden om te weten wanneer je doorzet en wanneer je stopt. — [[0618 - Druski They're Lying To You About Overnight Success!]]
 - Zijn levensstijl is niet voor iedereen; weet wie je bent en geef daar alles aan. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]]
@@ -105,6 +106,11 @@ afleveringen: 48
 - **Bedank je jongere zelf voor de beschermstrategie en kies een nieuwe.** — Oude verdedigingen verpesten later relaties. — [[0311 - The Love Expert We've Built A Loveless Society & It's Making Us Depressed]] `29:03`
 - **Waarschuw je partner tijdig voor je eigen tekortkomingen en bied snel excuses aan.** — Zelfbewustzijn en prompte excuses zijn het beste wat we kunnen doen. — [[0311 - The Love Expert We've Built A Loveless Society & It's Making Us Depressed]] `34:44`
 - **Balanceer denken en voelen.** — Te veel naar één kant laat je vallen. — [[0314 - Thierry Henry (EXCLUSIVE) I Cried Every Single Day, Dealing With Depressi]] `1:14:47`
+- **Laat je niet door de overtuiging 'ik ben een narcist' beïnvloeden als je vooral door een partner zo wordt genoemd.** — Veel mensen zijn gegaslight tot de overtuiging dat zij het probleem zijn. — [[0329 - The Narcissism Doctor 1 In 6 People Are Narcissists!, Are Narcissists Bet]] `48:45`
+- **Kijk naar de kwaliteit van je eigen gedrag en recalibreer als je narcistische trekken in jezelf herkent.** — We kunnen allemaal af en toe narcistisch gedrag vertonen; hoe beter wij zijn, hoe sterker we staan als zo iemand ons leven binnenkomt. — [[0329 - The Narcissism Doctor 1 In 6 People Are Narcissists!, Are Narcissists Bet]] `1:40:30`
+- **Erken dat je slecht bent in omgaan met mensen en kijk eerst naar jezelf.** — Verandering begint bij zelfkennis; de pijn motiveert. — [[0334 - The Manipulation Expert You're Being Manipulated!, Use Jealousy To Manipu]] `05:13`
+- **Leun in je frustratie en onderzoek de bron.** — Onderdrukte verlangens geven lichamelijke klachten en nieuwe uitdagingen geven energie. — [[0334 - The Manipulation Expert You're Being Manipulated!, Use Jealousy To Manipu]] `20:19`
+- **Help iemand met zelfmoordgedachten een kleine eerste actie te zetten.** — De spiraal kan keren door eigen actie. — [[0334 - The Manipulation Expert You're Being Manipulated!, Use Jealousy To Manipu]] `1:32:33`
 - **Weet wie je bent en pas je levensstijl daarop aan.** — Niet iedereen hoeft ondernemer te worden; alle soorten mensen zijn nodig. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `1:19:20`
 - **Neem gewoon een baan en word er echt goed in in plaats van op de perfecte baan te wachten.** — Wie uitblinkt opent deuren, ook vanuit een eenvoudige baan. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]] `18:55`
 
@@ -222,6 +228,14 @@ afleveringen: 48
 - Henry beeldt de ideale mens als een koorddanser die met zijn innerlijke kind in balans blijft tussen hoofd en hart; hij liet dit tatoeëren. — [[0314 - Thierry Henry (EXCLUSIVE) I Cried Every Single Day, Dealing With Depressi]] `1:14:47`
 - Henry zag het veld met zijn brein (oplossingen) maar het leven met zijn ogen (obstakels); hij moest leren het leven ook met zijn brein te zien. — [[0314 - Thierry Henry (EXCLUSIVE) I Cried Every Single Day, Dealing With Depressi]] `1:28:25`
 - Weten, begrijpen en doen zijn drie verschillende stadia; Henry zit in begrijpen en verwerken ('verteren'). — [[0314 - Thierry Henry (EXCLUSIVE) I Cried Every Single Day, Dealing With Depressi]] `1:35:13`
+- We zijn slecht in omgaan met mensen omdat we denken dat het een natuurlijk talent is. Het eerste is erkennen dat je er slecht in bent en het nodig hebt; de pijn van eerdere fouten motiveert tot leren. — [[0334 - The Manipulation Expert You're Being Manipulated!, Use Jealousy To Manipu]] `05:13`
+- Zelfkennis begint met jezelf bestuderen: Greene herkende tijdens het schrijven van het hoofdstuk over narcisme zelf narcistische trekken. Verandering kan pas beginnen als je weet wie je bent. — [[0334 - The Manipulation Expert You're Being Manipulated!, Use Jealousy To Manipu]] `05:43`
+- Het gaat niet om jezelf veroordelen: we hebben allemaal dezelfde gebreken in onze hersenen. Bewustzijn van je donkere kanten kan zelfs bevrijdend en euforisch zijn, terwijl onderdrukking je ongelukkig maakt. — [[0334 - The Manipulation Expert You're Being Manipulated!, Use Jealousy To Manipu]] `08:18`
+- Je hebt compulsieve patronen uit je karakter in relaties en werk; bewustwording geeft je de macht ze te veranderen. — [[0334 - The Manipulation Expert You're Being Manipulated!, Use Jealousy To Manipu]] `09:20`
+- Luister naar je frustratie en pijn: onderzoek de bron in plaats van anderen te beschuldigen. Lichaam en geest zijn een eenheid; onderdrukte verlangens geven fysieke klachten zoals bloeddruk en rugpijn. — [[0334 - The Manipulation Expert You're Being Manipulated!, Use Jealousy To Manipu]] `19:48`
+- Soms moet de bodem wegvallen voor mensen veranderen; matige ontevredenheid wordt steeds goedgepraat, terwijl echte pijn tot verandering dwingt. — [[0334 - The Manipulation Expert You're Being Manipulated!, Use Jealousy To Manipu]] `23:26`
+- Zijn donkere gedachten gaan over zelftwijfel, hardheid voor zichzelf en wat zijn lichaam niet meer kan; hij praat zichzelf er steeds uit. Focus op wat je hebt gebouwd. — [[0334 - The Manipulation Expert You're Being Manipulated!, Use Jealousy To Manipu]] `1:27:51`
+- Voor iemand die denkt aan zelfmoord helpt praten over het wonder van het leven niet; beter is een kleine eerste actie waarmee ze bewijs voor zichzelf maken. Greene had zelf suicidale periodes in zijn dertigers. ⚠️ — [[0334 - The Manipulation Expert You're Being Manipulated!, Use Jealousy To Manipu]] `1:31:31`
 - Zijn vroege relatie was chaotisch (breken bij ruzie, geen rationele gesprekken); door zelfbewustzijn en haar stabiele, gezonde relatiegewoonten is het sterk verbeterd. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `13:51`
 - Zelfbewustzijn is een accurater beeld van de werkelijkheid; als je doet en niet krijgt wat je wilt klopt je model of je variabelen niet. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `1:13:44`
 - Succesvolle mensen proberen veel meer aanvalshoeken en een veel groter volume (150.000 flyers per maand versus Hormozi's 300), en leren van de pijn van inefficiëntie. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `1:15:47`
@@ -245,6 +259,7 @@ afleveringen: 48
 - **Dagelijkse stilte en zelfonderzoek**: Neem dagelijks ± 15 minuten waarin je niets doet → Vraag: wie ben ik? → Vraag: wat wil ik? → Vraag: wat is mijn doel? → Vraag: waarvoor ben ik dankbaar? → Vraag: wie ben ik zonder deze constructen? — [[0241 - Stress Is Hurting You! 5 Proven Steps To Reverse Its Effects Deepak Chopr]] `33:23`
 - **Avondreflectie op de eigen geest**: Ga 's avonds in een half verduisterde kamer zitten → Vraag: wat komt er in me op, wat is er echt in me gebeurd → Vraag: wie ben ik boos op, waar ben ik door opgewonden → Vraag het lichaam: als mijn rug/schouders/maag konden spreken, wat zouden ze zeggen? — [[0311 - The Love Expert We've Built A Loveless Society & It's Making Us Depressed]] `04:39`
 - **Zin-aanvultest**: Schrijf stukken zinnen op: 'Mannen zijn...', 'Vrouwen zijn...', 'Ik ben...', 'Het leven...' → Maak ze zonder nadenken af → Lees wat er opkomt als signaal van onbewuste overtuigingen — [[0311 - The Love Expert We've Built A Loveless Society & It's Making Us Depressed]] `30:05`
+- **Zelfonderzoek bij frustratie**: Merk de frustratie of lichamelijke klacht op → Zoek de bron in jezelf in plaats van bij anderen → Vraag of je werk of leven je echte vreugde geeft → Leun in de pijn en bepaal een nieuwe uitdaging → Neem de stap, accepteer dat falen kan — [[0334 - The Manipulation Expert You're Being Manipulated!, Use Jealousy To Manipu]] `19:48`
 
 ## Verwant
-[[Parenting]], [[Resilience]], [[Anxiety]], [[Happiness]], [[Empathy]], [[Trauma]], [[Therapy]], [[Work-life balance]], [[Purpose]], [[Motivation]], [[Mental health]], [[Leadership]], [[Entrepreneurship]], [[Relationships]], [[Communication]]
+[[Parenting]], [[Resilience]], [[Anxiety]], [[Happiness]], [[Empathy]], [[Trauma]], [[Therapy]], [[Purpose]], [[Work-life balance]], [[Leadership]], [[Motivation]], [[Mental health]], [[Relationships]], [[Entrepreneurship]], [[Social media]]

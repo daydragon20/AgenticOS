@@ -23,4 +23,4 @@ afleveringen: 1
 - **Kanaal testen met een klein budget**: Stel een doel voor de kosten per klant (bv. 10 pond) → Bepaal met statistiek het minimale budget voor een significant resultaat (bv. 2.500 pond) → Voer de test uit en vergelijk de werkelijke kosten (bv. 20 pond) → Besluit of het kanaal de moeite waard is voor je opschaalt — [[0097 - Moonpig Founder How I Built A $150 Million Business WITHOUT Sacrifice Nic]] `06:48`
 
 ## Verwant
-[[Competition]], [[Hustle culture]], [[Hypothesis testing]], [[Identity]], [[Risk tolerance]], [[Market research]], [[Business model]], [[Hiring]], [[Creativity]], [[Leadership]], [[Decision making]], [[Intrinsic motivation]], [[Sales]], [[Career]], [[Investing]]
+[[Pitching]], [[Customer retention]], [[Competition]], [[Self-delusion]], [[Retail]], [[Public speaking]], [[Product focus]], [[Delegation]], [[Philanthropy]], [[Intrinsic motivation]], [[Sales]], [[Communication]], [[Market research]], [[Investing]], [[Fundraising]]

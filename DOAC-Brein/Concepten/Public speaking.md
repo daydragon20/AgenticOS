@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 11
+afleveringen: 15
 ---
 # Public speaking
 
-*Komt voor in 11 aflevering(en).*
+*Komt voor in 15 aflevering(en).*
 
 ## Hoe gasten het zien
 - Ook in vergaderingen durven spreken telt; wie zwijgt wordt gedevalueerd. — [[0097 - Moonpig Founder How I Built A $150 Million Business WITHOUT Sacrifice Nic]]
@@ -14,6 +14,9 @@ afleveringen: 11
 - Een speech moet een reis zijn waarin het publiek verplaatst wordt; niet openen met een knal, omdat je dan beweging compromitteert. — [[0162 - Malcolm Gladwell Working From Home Is Destroying Us!]]
 - Spreken is een aan te leren vaardigheid; oefening bouwt vertrouwen, zoals autorijden. — [[0180 - The Speaking Expert How To Speak So Everyone Hears You Julian Treasure]]
 - Hij was niet opgeleid om te presenteren en vindt interviews lastig; kinderen van nu krijgen die training op school. — [[0183 - How I Became The Worlds Best DJ With Only One Arm Black Coffee]]
+- Carr stelt dat grote sprekers rond 92 beats per minuut een ritme aanhouden. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]]
+- Debatteren en spreken dwong ze zichzelf te doen om verlegenheid te overwinnen en leidde tot een jeugdambassadeurprogramma. — [[0348 - Rebel Wilson I Experimented With Ozempic! Childhood Trauma Was The Reason]]
+- Spreken als geven, met oogcontact per gedachte, we-taal en vertrouwen op een boodschap. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]]
 
 ## Advies
 - **Oefen publiek spreken in een club zoals Toastmasters.** — Je leert spreken door te doen en feedback te krijgen; een slechte eerste keer is geen bewijs dat je er niet voor geschikt bent. — [[0084 - World Leading Mindset Expert How To Reach Your Full Potential - Matthew S]] `11:01`
@@ -28,6 +31,11 @@ afleveringen: 11
 - **Kies bij elke uitdaging één kleine verandering in plaats van alles tegelijk.** — Kleine nudges bouwen op; grote voornemens falen. — [[0277 - The Body Language Expert 4 Body Language Tricks That Will Make Them Love]] `37:07`
 - **Neem elke spreekkans aan om te oefenen.** — Advies van haar promotor Susan Fiske toen ze bijna stopte met haar studie. — [[0277 - The Body Language Expert 4 Body Language Tricks That Will Make Them Love]] `38:09`
 - **Vermijd 'penguin arms' bij presenteren.** — Het is een teken van angst voor spreken en besmet het publiek. — [[0277 - The Body Language Expert 4 Body Language Tricks That Will Make Them Love]] `46:02`
+- **Speel op het ritme van 92 beats per minuut voor je spreekt.** — Carr denkt dat grote sprekers dat ritme aanhouden. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `42:55`
+- **Ga naar elke meeting, speech of pitch met de intentie om te geven.** — Mensen voelen het verschil en de joy ligt in het geven. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `1:21:58`
+- **Vertel eerst een verhaal, geef daarna de uitleg en cijfers.** — Verhalen blijven hangen en wekken emotie. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `1:46:30`
+- **Kijk één persoon in de ogen voor een volledige zin of gedachte en schilder de randen.** — Ook omstanders voelen de verbinding. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `1:50:12`
+- **Spreek in we-taal in plaats van jij als je anderen aanspoort.** — Je staat naast het publiek in plaats van erboven. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `1:52:15`
 
 ## Inzichten
 - De belangrijkste vaardigheid: in elke vergadering mensen aankijken en overtuigen dat jouw idee goed is. Wie zich niet duidelijk kan uitdrukken wordt niet gehoord. Scholen erkennen dit steeds meer. — [[0097 - Moonpig Founder How I Built A $150 Million Business WITHOUT Sacrifice Nic]] `36:45`
@@ -49,6 +57,12 @@ afleveringen: 11
 - Als je je tekst vergeet, is dat niet erg: het publiek staat aan jouw kant en een eerlijk moment kan een diepere band geven dan perfecte gladheid. Wie op geheugenmethodes vertrouwt, loopt een groot risico. — [[0180 - The Speaking Expert How To Speak So Everyone Hears You Julian Treasure]] `30:10`
 - Haar eerste spreekbeurt (Google, duizenden mensen) ging verschrikkelijk, ze blokkeerde; ze bleef doorgaan omdat het geld en het avontuur aantrekkelijk waren. — [[0273 - How I Manipulated The World's Richest Men “They Lost $100 Million In One]] `1:19:25`
 - Een spreker die zich ongemakkelijk voelt maakt het publiek ongemakkelijk, wat de spreker weer ongemakkelijker maakt: versterkende lus tussen spreker en publiek. — [[0277 - The Body Language Expert 4 Body Language Tricks That Will Make Them Love]] `47:04`
+- Goede sprekers hanteren een ritme van ongeveer 92 beats per minuut, ongeacht snelheid; Carr luistert voor optredens naar een afspeellijst van 92 bpm. ⚠️ — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `42:23`
+- Voor jezelf geldt hetzelfde: train, studeer, werk, oefen, en bouw op. Jocko begon met kleine publieken om beter te leren spreken en groeide zo tot het punt waarop geen publiek hem nog van zijn stuk bracht. — [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]] `22:53`
+- Ze gebruikte motivatiecassettes om bewust uit haar schulp te komen, onder andere met de tip vijf nieuwe mensen per dag aan te spreken; ze ontdekte dat andere mensen ook eenzaam zijn en blij met een gesprek. — [[0348 - Rebel Wilson I Experimented With Ozempic! Childhood Trauma Was The Reason]] `24:39`
+- Wie een presentatie geeft om iets te krijgen (financiering, volgers, boekverkoop) wordt als nemer ervaren; wie komt om te geven wordt vertrouwd. Mensen voelen het verschil, ook bij commissie-winkels versus salaris-winkels. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `1:21:26`
+- Verbind door oogcontact met één persoon per volledige gedachte; in een proef voelden zo'n acht mensen rond één persoon verbinding. ⚠️ — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `1:50:43`
+- Gebruik we in plaats van jij: spreker is geen autoriteit maar medereiziger. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `1:52:15`
 
 ## Protocollen
 - **Toastmasters-oefening**: Zoek de dichtstbijzijnde club → Houd een voorbereide speech en ontvang feedback van een mentor → Doe mee aan table topics: pak een kaart met een onbekend onderwerp → Praat een minuut spontaan → Herhaal over meerdere jaren — [[0084 - World Leading Mindset Expert How To Reach Your Full Potential - Matthew S]] `11:31`
@@ -57,6 +71,8 @@ afleveringen: 11
 - **Spreekangst overwinnen met Toastmasters**: Word lid van een Toastmasters-club en ga een jaar lang elke week → Zoek een mentor in de club → Eerste speech: volledig uitgeschreven voorlezen → Daarna: geschreven met af en toe opkijken, dan kaartjes, bulletpoints, een dia en uiteindelijk niets → Blijf elke week verschijnen en zet jezelf in ongemakkelijke situaties — [[0134 - The Single Biggest Killer Of Relationships Lewis Howes]] `1:12:42`
 - **Een speech opbouwen als reis**: Bepaal welke mentale of emotionele plek het publiek aan het eind moet bereiken. → Plan een verhaal binnen het 45-60 minuten venster en begin niet met een knal of grap. → Laat de beweging geleidelijk toenemen, want het publiek beoordeelt je in de laatste minuten. → Zorg dat het einde de sterkste ervaring geeft. — [[0162 - Malcolm Gladwell Working From Home Is Destroying Us!]] `54:52`
 - **Eén kleine verandering per uitdaging**: Kies een situatie die je met angst tegemoet gaat en met spijt verlaat → Kies één verandering (bijvoorbeeld langzamer en dieper ademen of handen vrij van je lichaam houden) → Voer die uit in de situatie → Herhaal en voeg later iets toe — [[0277 - The Body Language Expert 4 Body Language Tricks That Will Make Them Love]] `37:07`
+- **Uit je schulp komen (verlegenheid)**: Lees of luister naar motivatiemateriaal dat sociale vaardigheden leert. → Spreek elke dag vijf nieuwe mensen aan. → Sluit je aan bij sportteams en clubs. → Oefen debatteren en spreken in het openbaar. — [[0348 - Rebel Wilson I Experimented With Ozempic! Childhood Trauma Was The Reason]] `24:39`
+- **Spreken met verhaal-eerst**: Begin met een verhaal of een vraag die nieuwsgierigheid wekt → Laat mensen emotioneel investeren → Geef daarna de relevante feiten en cijfers → Gebruik we-taal en schilder de randen met oogcontact — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `1:46:30`
 
 ## Verwant
-[[Resilience]], [[Parenting]], [[Communication]], [[Happiness]], [[Leadership]], [[Confidence]], [[Trust]], [[Deliberate practice]], [[Career]], [[Innovation]], [[Entrepreneurship]], [[Humility]], [[Hiring]], [[Creativity]], [[Work-life balance]]
+[[Communication]], [[Parenting]], [[Resilience]], [[Leadership]], [[Confidence]], [[Happiness]], [[Purpose]], [[Career]], [[Trauma]], [[Trust]], [[Innovation]], [[Humility]], [[Entrepreneurship]], [[Self-esteem]], [[Delegation]]

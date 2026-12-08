@@ -21,4 +21,4 @@ afleveringen: 2
 - Door oprichters geleide beursbedrijven presteren beter dan de S&P 500; een verklaring is dat risicotolerantie het schaarste goed is in grote bedrijven. Te veel risico kan een bedrijf ook opblazen, te weinig geeft stagnatie (als voorbeeld noemt hij een professionele CEO zoals Ballmer). ⚠️ — [[0161 - Coinbase Founder The Crazy Journey Of Building A $100 Billion Company Bri]] `40:08`
 
 ## Verwant
-[[Delegation]], [[Company culture]], [[Remote work]], [[Hiring]], [[Resilience]], [[Strengths]], [[360 feedback]], [[Brand]], [[Glass box CEO]], [[Self-awareness]], [[Bootstrapping]], [[Public speaking]], [[Failure]], [[Direct-to-consumer]], [[Work-life balance]]
+[[Remote work]], [[Company culture]], [[Delegation]], [[Resilience]], [[Hiring]], [[Self-awareness]], [[Bootstrapping]], [[Public speaking]], [[360 feedback]], [[Failure]], [[Strengths]], [[Brand]], [[Cancel culture]], [[Glass box CEO]], [[Work-life balance]]

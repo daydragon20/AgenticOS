@@ -18,4 +18,4 @@ afleveringen: 1
 - **Social engineering van een doelwit**: Ontdek de zwakke plek van het doelwit (bijvoorbeeld een verloren grote liefde). → Laat acteurs in zijn omgeving herhaald het ideale beeld spelen, met tijd ertussen. → Introduceer de agent via een undercoverteamlid; benader het doelwit nooit zelf als eerste. → Wees bij de ontmoeting de perfecte vrouw die hij al wilde. — [[0633 - How Did Jensen Huang Fall For A Chinese Spy]] `39:33`
 
 ## Verwant
-[[Honeypot]], [[Manipulation]], [[Body language]], [[Emotional dependency]], [[Pillow talk]], [[Love bombing]], [[Information control]], [[Sleeper agent]], [[Deep cover]], [[Counterintelligence]], [[Gaslighting]], [[Reciprocity]], [[Anchoring]], [[Due diligence]], [[Dissociation]]
+[[Honeypot]], [[Pillow talk]], [[Isolation]], [[Due diligence]], [[Reverse engineering]], [[Mirroring]], [[Communication]], [[Motivation]], [[Body language]], [[Backstopping]], [[Gaslighting]], [[Archetype]], [[Deep cover]], [[Manipulation]], [[Dissociation]]

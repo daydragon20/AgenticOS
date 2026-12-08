@@ -16,4 +16,4 @@ afleveringen: 2
 - Musk-doelen voor Optimus: 1.000 per week eind dit jaar, 1 miljoen per jaar in 2027, 1 miljard robots in 2036, 10 miljard in 2041 en tot 100 miljard in 2046. ⚠️ — [[0622 - AI Whistleblower We Haven't Trained Them To Be Good Or Ethical!]] `1:05:34`
 
 ## Verwant
-[[Universal basic income]], [[Geopolitics]], [[Robotics]], [[Populism]], [[Socialism]], [[Hiring]], [[Unemployment]], [[Lobbying]], [[Artificial intelligence]], [[Oil price]], [[Trickle-down economics]], [[Mixed economy]], [[Middle-out economics]], [[Capitalism]], [[Strait of Hormuz]]
+[[Universal basic income]], [[Campaign finance]], [[Robotics]], [[Mixed economy]], [[Lobbying]], [[Geopolitics]], [[Artificial intelligence]], [[Data center]], [[Socialism]], [[Creative destruction]], [[Oil price]], [[Unemployment]], [[Income inequality]], [[Interregnum]], [[Drone warfare]]

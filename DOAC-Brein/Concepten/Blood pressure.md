@@ -13,4 +13,4 @@ afleveringen: 1
 - Een 38-jarige patiënte stierf aan een aortadissectie door onbehandelde hoge bloeddruk; hij gelooft dat dit volledig te voorkomen was met betere voedingsadviezen en dat ze waarschijnlijk alle vijf metabole markers verstoord had. — [[0240 - No.1 Heart Surgeon Cardio Is A Waste Of Time For Weight Loss! Philip Ovad]] `14:35`
 
 ## Verwant
-[[Fasting glucose]], [[Cardio]], [[Whole food]], [[Longevity]], [[Sleep]], [[HDL cholesterol]], [[Meal frequency]], [[Resistance training]], [[Metabolic health]], [[Atherosclerosis]], [[Processed food]], [[Vegan diet]], [[Insulin resistance]], [[Carnivore diet]], [[Sleep apnea]]
+[[Fasting glucose]], [[Sleep apnea]], [[HDL cholesterol]], [[Supplements]], [[Gary Taubes]], [[Heart disease]], [[Cardio]], [[Visceral fat]], [[Continuous glucose monitor]], [[Vegan diet]], [[Sleep]], [[Sugar]], [[Processed food]], [[Calories in calories out]], [[Insulin resistance]]

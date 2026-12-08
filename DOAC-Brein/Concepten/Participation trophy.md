@@ -16,4 +16,4 @@ afleveringen: 1
 - Een cultuur waarin deelname net zo veel beloond wordt als winnen kweekt een 'gewoon aanwezig zijn'-houding en maakt prestaties minder waard. Ben noemt het tegenovergestelde van een Michael Jordan-mentaliteit. ⚠️ — [[0069 - Suicidal Drug Addict To Elite Military Commando with Ben Williams]] `1:06:17`
 
 ## Verwant
-[[Trauma & rouw]], [[Identity]], [[Role model]], [[ARA framework]], [[Integrity]], [[Striving]], [[Commando mindset]], [[Startup funding]], [[Validation]], [[Running]], [[Mental health at work]], [[Marginal gains]], [[Entitlement]], [[Cheerfulness]], [[Childhood trauma]]
+[[Emotional regulation]], [[Running]], [[Sense of purpose]], [[ARA framework]], [[Validation]], [[Decompression]], [[Trauma & rouw]], [[Excellence]], [[Courage]], [[Startup funding]], [[Integrity]], [[PTSD]], [[Childhood trauma]], [[Mental health at work]], [[Entitlement]]

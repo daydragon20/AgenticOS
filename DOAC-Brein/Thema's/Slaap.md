@@ -3,15 +3,17 @@ type: thema
 ---
 # Slaap
 
-21 afleveringen.
+23 afleveringen.
 
 ## Kernconcepten
-[[Sleep]], [[Circadian rhythm]], [[Heart rate variability]], [[Caffeine]], [[Stress]], [[Cortisol]], [[Omega-3]], [[Gratitude]], [[Dopamine]], [[Melatonin]], [[Alcohol]], [[Anxiety]], [[REM sleep]], [[Prefrontal cortex]], [[Breathwork]], [[Protein]], [[Neuroplasticity]], [[Gut microbiome]], [[Adenosine]], [[Glymphatic system]], [[Vitamin D]], [[Intermittent fasting]], [[Inflammation]], [[Sleep apnea]], [[Depression]], [[Insomnia]], [[Supplement]], [[Psychedelics]], [[Sleep debt]], [[Sleep hygiene]], [[Meditation]], [[Blue light]], [[Cold exposure]], [[Ultra-processed food]], [[ADHD]], [[Chronotype]], [[Longevity]], [[Fiber]], [[Fermented food]], [[Burnout]]
+[[Sleep]], [[Circadian rhythm]], [[Heart rate variability]], [[Caffeine]], [[Stress]], [[Cortisol]], [[Melatonin]], [[Alcohol]], [[Omega-3]], [[Gratitude]], [[REM sleep]], [[Dopamine]], [[Protein]], [[Glymphatic system]], [[Vitamin D]], [[Intermittent fasting]], [[Sleep apnea]], [[Anxiety]], [[Insomnia]], [[Sleep debt]], [[Sleep hygiene]], [[Prefrontal cortex]], [[Breathwork]], [[Blue light]], [[Neuroplasticity]], [[Gut microbiome]], [[Chronotype]], [[Adenosine]], [[Inflammation]], [[Depression]], [[Supplement]], [[Psychedelics]], [[Meditation]], [[Cold exposure]], [[Ultra-processed food]], [[ADHD]], [[Alzheimer's disease]], [[Longevity]], [[Fiber]], [[Fermented food]]
 
 ## Afleveringen
 - [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]]
 - [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]]
 - [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]]
+- [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]]
+- [[0328 - The Muscle Growth Doctor The Anti-Ageing Cure No One Is Talking About!, E]]
 - [[0313 - The Fitness Scientist Even A Little Alcohol Is Hurting Your Health!, Late]]
 - [[0310 - The Top 7 Belly Fat Burning Hacks For 2024 That Are PROVEN To Work!]]
 - [[0300 - The Coffee Expert The Surprising Link Between Coffee, Mental Health, Depr]]

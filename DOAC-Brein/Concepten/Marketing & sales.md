@@ -14,4 +14,4 @@ afleveringen: 2
 - Zijn geloof dat hij het kon kwam van het kleine succes met Mercy Ships: een donatiegalerij en een publiek dat reageerde op foto's van echte mensen. De vaardigheden waarmee hij eerder mensen naar clubs lokte, werkten ook voor een zinvol doel. — [[0153 - How I Raised $700 Million Charity Water Founder]] `48:11`
 
 ## Verwant
-[[Love at work]], [[Theory X and Y]], [[Meditation]], [[Check-in]], [[Relationship]], [[Peter principle]], [[Red threads]], [[Employee engagement]], [[Active listening]], [[Person-job fit]], [[Ouderschap & opvoeding]], [[Stammering]], [[Manager]], [[Flow]], [[Open-ended questions]]
+[[Manager]], [[Red threads]], [[Check-in]], [[Communicatie & invloed]], [[Love at work]], [[Ouderschap & opvoeding]], [[Feedback]], [[Peter principle]], [[Growth mindset]], [[Carrière & werk]], [[Employee engagement]], [[Meditation]], [[Open-ended questions]], [[Relationship]], [[Person-job fit]]

@@ -23,4 +23,4 @@ afleveringen: 1
 - **Leessnelheid test met visuele wijzer**: Markeer waar je begint en lees 60 seconden normaal → Lees nog 60 seconden vanaf het stoppunt terwijl je met een vinger of pen onder de regel meegaat zonder aan te raken → Tel de regels en vergelijk; verwacht 25 tot 50 procent meer → Oefen enkele dagen — [[0259 - The Brain Coach To The World's Top Leaders & Billionaires! 10 Steps To Ne]] `1:09:27`
 
 ## Verwant
-[[Mindset]], [[Purpose]], [[Reticular activating system]], [[Reading]], [[Mindfulness]], [[Longevity]], [[Air pollution]], [[Deliberate practice]], [[Sleep]], [[Omega-3]], [[Creativity]], [[Zeigarnik effect]], [[Dominant question]], [[Flow state]], [[Neuroplasticity]]
+[[Gut-brain axis]], [[Neuroplasticity]], [[Circadian rhythm]], [[Memory]], [[Explanation effect]], [[Mindfulness]], [[Purpose]], [[Reticular activating system]], [[Exercise]], [[Procrastination]], [[Six thinking hats]], [[Motivation]], [[Sleep]], [[Alzheimer's disease]], [[Sugar]]

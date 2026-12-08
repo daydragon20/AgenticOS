@@ -20,4 +20,4 @@ afleveringen: 2
 - Perifere relaties zijn waardevol: je zwakste banden leiden eerder tot een nieuwe baan dan je naaste vrienden omdat ze toegang geven tot netwerken die je niet kent. — [[0246 - 7 Life-changing Lessons From The Longest Ever Study On Health & Happiness]] `1:19:37`
 
 ## Verwant
-[[Marriage]], [[Gratitude]], [[Social comparison]], [[Relationships]], [[Loneliness]], [[Sexual communication]], [[Body language]], [[Dating]], [[Cognitive bias]], [[Customer avatar]], [[Mortality]], [[Therapy]], [[Compatibility]], [[Longevity]], [[Erotic blueprint]]
+[[Relationships]], [[Loneliness]], [[Social comparison]], [[Gratitude]], [[Marriage]], [[Lagging metrics]], [[Self-improvement]], [[Stress response]], [[Paradox of choice]], [[Alcohol]], [[Chemistry]], [[Communication]], [[Social connection]], [[Planning]], [[Boundaries]]

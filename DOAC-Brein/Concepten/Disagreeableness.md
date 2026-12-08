@@ -17,4 +17,4 @@ afleveringen: 1
 - Wie aangetrokken wordt door bijval en volgers heeft iets te verliezen bij kritiek. Armstrong groeit nog; hij wil niet geïsoleerd raken en heeft mensen nodig die zeggen als hij fout zit, maar mag mensen negeren die alleen aanvallen om zichzelf te bouwen. — [[0161 - Coinbase Founder The Crazy Journey Of Building A $100 Billion Company Bri]] `1:20:30`
 
 ## Verwant
-[[Scaling]], [[Risk tolerance]], [[Vulnerability]], [[Cryptocurrency]], [[Layoff]], [[Inflation]], [[Hiring]], [[Leadership]], [[Fear-based motivation]], [[Resource allocation]], [[Intrinsic motivation]], [[Failure tolerance]], [[Network]], [[Innovation]], [[Validation]]
+[[Fame]], [[Delegation]], [[Relationships]], [[Innovation]], [[Executive coaching]], [[Intrinsic motivation]], [[Founder-led company]], [[Media literacy]], [[Validation]], [[Communication]], [[Motivation]], [[Fundraising]], [[Parenting]], [[Authenticity]], [[Scaling]]

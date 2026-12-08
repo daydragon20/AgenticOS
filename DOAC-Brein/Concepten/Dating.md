@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 12
+afleveringen: 13
 ---
 # Dating
 
-*Komt voor in 12 aflevering(en).*
+*Komt voor in 13 aflevering(en).*
 
 ## Hoe gasten het zien
 - Een groot pijnpunt (geen zelfvertrouwen om iemand te ontmoeten of om weg te gaan); James vergelijkt het met marketing en prospecting. — [[0174 - James Smith Become Confident In 100 Minutes]]
@@ -12,6 +12,7 @@ afleveringen: 12
 - Moeite doen en creativiteit tonen signaleert aandacht en respect. — [[0232 - Robert Greene How To Seduce Anyone, Build Confidence & Become Powerful]]
 - Voor hoogopgeleide vrouwen wordt de pool kleiner; ruimer kiezen en meer daten helpt. — [[0247 - The No.1 Sex Expert How To Have Great Sex EVERY Time! (And Fix Bad Sex) -]]
 - Perfectionisme en craving naar iets beters zijn de hoofdproblemen; breek patronen en wees kwetsbaar. — [[0255 - Yung Pueblo How To Let Go Of The Past, Connect With The Present, & Expand]]
+- In 2019 hield ze een jaar-van-de-liefde-experiment met ongeveer 50 dates omdat ze achterliep in dating. — [[0348 - Rebel Wilson I Experimented With Ozempic! Childhood Trauma Was The Reason]]
 
 ## Advies
 - **Wees kwetsbaar op een eerste date op kleine, echte manieren.** — Zo bouw je echte verbinding zonder je wonden direct te dumpen. — [[0142 - Matthew Hussey The Secret To Building A Perfect Relationship]] `1:03:00`
@@ -33,6 +34,7 @@ afleveringen: 12
 - **Vorm een leven in persoon in plaats van online.** — Voor de onderste 90% komt aantrekkingskracht (humor, geur, passie) alleen in persoon naar voren. — [[0286 - The Relationships Professor “This Is An Emergency!” The Number Of Men Hav]] `01:27:18`
 - **Neem het initiatief en leer het verschil tussen nastreven en predatie.** — Het vermogen contact te initiëren is fundamenteel voor succes. — [[0286 - The Relationships Professor “This Is An Emergency!” The Number Of Men Hav]] `01:22:07`
 - **Zoek een partner die jou aanvult, niet een kloon.** — Verschil is aantrekkelijk en maakt relaties gelukkiger; een partner meer als jezelf willen is egoïsme. — [[0317 - No. 1 Happiness Expert If Your Friends Get Divorced So Will You! Single F]] `1:05:20`
+- **Neem de tijd om te daten en probeer er een experiment van te maken als je achterloopt.** — Ze liep achter op dating en relaties. — [[0348 - Rebel Wilson I Experimented With Ozempic! Childhood Trauma Was The Reason]] `1:09:56`
 
 ## Inzichten
 - Kwetsbaar zijn bij daten betekent niet alle wonden meteen delen: een compliment, lachen om iemands grap, passie voor iets nerdy tonen of iets benoemen waar je aan werkt zijn kleine kwetsbare daden; naarmate iemand je beter kent kun je meer delen. — [[0142 - Matthew Hussey The Secret To Building A Perfect Relationship]] `1:01:25`
@@ -62,6 +64,7 @@ afleveringen: 12
 - Omdat vrouwen hoger opgeleid worden en meer verdienen, krimpt de pool van mannen die zij als partner zien; de 'high heels'-vergelijking (van Chris Williamson) werkt als metafoor. ⚠️ — [[0286 - The Relationships Professor “This Is An Emergency!” The Number Of Men Hav]] `28:10`
 - Het onderscheid tussen nastreven en predatie is belangrijk; een man als initiatiefnemer in romantiek is volgens Galloway onderdeel van succes. ⚠️ — [[0286 - The Relationships Professor “This Is An Emergency!” The Number Of Men Hav]] `01:21:34`
 - Zoek in een partner een aanvulling, geen kloon. Gelukkige huwelijken zijn vaak tussen een introvert en een extravert die elkaar waarderen. Dating-apps slagen slecht omdat ze mensen aan elkaar koppelen op gelijkheid: je krijgt je broer of zus, en verschil is aantrekkelijk. — [[0317 - No. 1 Happiness Expert If Your Friends Get Divorced So Will You! Single F]] `1:05:20`
+- Het gedrag van haar ouders gaf haar het idee dat een relatie pijn en afhankelijkheid betekent; daardoor ging ze jarenlang niet daten om niet als haar moeder te eindigen. — [[0348 - Rebel Wilson I Experimented With Ozempic! Childhood Trauma Was The Reason]] `12:05`
 
 ## Protocollen
 - **Kwetsbaar zijn bij daten**: Begin met kleine echte daden: een compliment, lachen om een grap, een passie of nerdy hobby delen, iets benoemen waar je aan werkt. → Vermijd de PR-versie en zelfkritiek om de ander voor te zijn. → Deel diepere onzekerheden naarmate de ander je beter kent. → Onthul niet al je wonden meteen. — [[0142 - Matthew Hussey The Secret To Building A Perfect Relationship]] `1:03:00`
@@ -70,4 +73,4 @@ afleveringen: 12
 - **Zoveel mogelijk toevallige contacten voor een partner**: Accepteer altijd uitnodigingen voor etentjes → Praat met mensen in de koffierij en spreek interesse uit → Vraag iemand die je leuk vindt voor een koffie → Geef geen balans meer op voor die periode en investeer je overige energie in veel willekeurige contacten — [[0190 - The Number One Reason This Generation Is Struggling Scott Galloway]] `26:33`
 
 ## Verwant
-[[Parenting]], [[Relationships]], [[Purpose]], [[Resilience]], [[Alcohol]], [[Vulnerability]], [[Empathy]], [[Trauma]], [[Communication]], [[Mental health]], [[Anxiety]], [[Therapy]], [[Social media]], [[Gratitude]], [[Loneliness]]
+[[Parenting]], [[Purpose]], [[Relationships]], [[Resilience]], [[Alcohol]], [[Communication]], [[Trauma]], [[Vulnerability]], [[Empathy]], [[Mental health]], [[Anxiety]], [[Therapy]], [[Social media]], [[Loneliness]], [[Gratitude]]

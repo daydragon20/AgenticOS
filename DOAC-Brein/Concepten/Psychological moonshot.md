@@ -17,4 +17,4 @@ afleveringen: 1
 - De Uber-kaart werkt omdat wachten op een taxi stress geeft door onzekerheid (is hij er al, vond hij het huis), niet door de duur. Met een kaart blijft de wachttijd gelijk maar de kwaliteit van het wachten verandert; het systeem wordt trustless. — [[0165 - The Marketing Secrets Apple & Tesla Always Use Rory Sutherland]] `05:12`
 
 ## Verwant
-[[Customer service]], [[Personal branding]], [[Game theory]], [[Customer need]], [[Ikea effect]], [[Price elasticity]], [[Data]], [[Brand building]], [[Counter-signaling]], [[Placebo effect]], [[Career]], [[Scarcity]], [[Innovation]], [[Reciprocity]], [[Communication skills]]
+[[Adoption curve]], [[Customer service]], [[Innovation]], [[Perceived value]], [[Brand building]], [[Counter-signaling]], [[Friction]], [[Uncertainty]], [[Communication skills]], [[Serendipity]], [[Self-awareness]], [[Storytelling]], [[Scarcity]], [[Personal branding]], [[Novelty]]

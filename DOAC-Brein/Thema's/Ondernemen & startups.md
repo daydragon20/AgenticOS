@@ -3,10 +3,10 @@ type: thema
 ---
 # Ondernemen & startups
 
-74 afleveringen.
+80 afleveringen.
 
 ## Kernconcepten
-[[Work-life balance]], [[Resilience]], [[Entrepreneurship]], [[Leadership]], [[Imposter syndrome]], [[Authenticity]], [[Delegation]], [[Purpose]], [[Company culture]], [[Hiring]], [[Failure]], [[Self-awareness]], [[Product-market fit]], [[Social media]], [[Burnout]], [[Focus]], [[Anxiety]], [[Grief]], [[Gratitude]], [[Parenting]], [[Therapy]], [[Mentorship]], [[Sleep]], [[Community]], [[Innovation]], [[Risk taking]], [[Loneliness]], [[Happiness]], [[Hedonic adaptation]], [[Relationships]], [[Mental health]], [[Competition]], [[Depression]], [[Intrinsic motivation]], [[Vulnerability]], [[Fundraising]], [[Goal setting]], [[Storytelling]], [[Sales]], [[Trust]]
+[[Work-life balance]], [[Resilience]], [[Entrepreneurship]], [[Leadership]], [[Authenticity]], [[Company culture]], [[Imposter syndrome]], [[Hiring]], [[Delegation]], [[Purpose]], [[Failure]], [[Product-market fit]], [[Anxiety]], [[Social media]], [[Burnout]], [[Self-awareness]], [[Focus]], [[Grief]], [[Therapy]], [[Mentorship]], [[Loneliness]], [[Gratitude]], [[Sleep]], [[Community]], [[Parenting]], [[Innovation]], [[Risk taking]], [[Competition]], [[Sales]], [[Happiness]], [[Hedonic adaptation]], [[Depression]], [[Relationships]], [[Mental health]], [[Vulnerability]], [[Intrinsic motivation]], [[First principles thinking]], [[Fundraising]], [[Goal setting]], [[Storytelling]]
 
 ## Afleveringen
 - [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]]
@@ -19,6 +19,12 @@ type: thema
 - [[0599 - Why Are You Still Letting Fear Control Your Future]]
 - [[0587 - Death of the Middle Class Billionaire vs Entrepreneur DEBATE - Daniel Pri]]
 - [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]]
+- [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]]
+- [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]]
+- [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]]
+- [[0336 - George Heaton (Represent Founder) From My Garden Shed To $100m Business E]]
+- [[0330 - CIA Spy Leave The USA Before 2030!, Why You Shouldn't Trust Your Gut!, I]]
+- [[0325 - Hinge Dating App CEO Everyone Said Hinge Was A TERRIBLE idea! The 7 Love]]
 - [[0306 - Casey Neistat (The Untold Story) I was a homeless dad at 15 & had $200k d]]
 - [[0303 - The Man Who Followed Elon Musk Everywhere Elon's Dad Abused Him, His Tran]]
 - [[0288 - Airbnb CEO “IT WAS SO DARK WE NEARLY DIED!”. I Was Lonely, Deeply Sad & W]]

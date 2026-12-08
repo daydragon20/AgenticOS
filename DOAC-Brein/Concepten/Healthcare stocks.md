@@ -16,4 +16,4 @@ afleveringen: 1
 - Een Stanford-team gebruikte een AI-methode om miljoenen moleculen te scannen op MRSA (antibioticaresistente bacterie die ongeveer 10.000 Amerikanen per jaar doodt) en kwam met drie of vier kandidaat-combinaties die nu in muizen worden getest. — [[0638 - AI Bubble JPMorgan's Michael Cembalest on the Risk of a Market Crash]] `1:21:55`
 
 ## Verwant
-[[Recession]], [[Retirement savings rate]], [[Means testing]], [[Commodity prices]], [[Kessler effect]], [[AI capex boom]], [[Europe economy]], [[Reserve currency]], [[Labor market AI impact]], [[Credit spread]], [[Token routing]], [[Sports betting]], [[Cost of capital]], [[Cash vs bonds]], [[Circular financing]]
+[[Free cash flow]], [[Token routing]], [[Circular financing]], [[Neocloud]], [[Total factor productivity]], [[Nvidia]], [[Commodity prices]], [[Reserve currency]], [[Retirement savings rate]], [[Sports betting]], [[Cost of capital]], [[Labor market AI impact]], [[Kessler effect]], [[Credit spread]], [[Housing market]]

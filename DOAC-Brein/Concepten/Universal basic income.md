@@ -37,4 +37,4 @@ afleveringen: 10
 - UBI is volgens hem het verkeerde antwoord. Mensen zijn onderdeel van de AI geworden (hun data en werk), en moeten daarvoor worden betaald via een verhandelbaar eigendomsrecht op hun arbeid, niet via een uitkering. ⚠️ — [[0623 - Are We Living In A Managed Reality The Truth About AI, Iran & Human Extin]] `20:11`
 
 ## Verwant
-[[Artificial intelligence]], [[Regulation]], [[Geopolitics]], [[Cybersecurity]], [[Social media]], [[Parenting]], [[Misinformation]], [[AI alignment]], [[Autonomous weapons]], [[Transhumanism]], [[Superintelligence]], [[Existential risk]], [[Job displacement]], [[Prisoner's dilemma]], [[Human connection]]
+[[Artificial intelligence]], [[Regulation]], [[Geopolitics]], [[Parenting]], [[Cybersecurity]], [[Social media]], [[Misinformation]], [[AI alignment]], [[Transhumanism]], [[Autonomous weapons]], [[Superintelligence]], [[Existential risk]], [[Loneliness]], [[Prisoner's dilemma]], [[Human connection]]

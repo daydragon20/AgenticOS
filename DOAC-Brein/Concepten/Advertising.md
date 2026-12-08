@@ -17,4 +17,4 @@ afleveringen: 2
 - Reclame is een belasting op de armen en technologisch ongeletterden, omdat welgestelden 80-90% ervan kunnen vermijden (Netflix, Spotify). Studeer liever supply chain, analytics en industrieel ontwerp dan advertising. — [[0190 - The Number One Reason This Generation Is Struggling Scott Galloway]] `1:14:45`
 
 ## Verwant
-[[Social media]], [[Depression]], [[Loneliness]], [[Meaning]], [[Algorithm]], [[Autonomy]], [[Therapy]], [[Relationship]], [[Intrinsic values]], [[Outrage]], [[Materialism]], [[Psychedelics]], [[Shame]], [[Empathy]], [[Anxiety]]
+[[Loneliness]], [[Depression]], [[Social media]], [[Collective action]], [[Psychedelics]], [[Outrage]], [[Extrinsic values]], [[Cannabis legalization]], [[Deferred gratification]], [[Childhood trauma]], [[Anxiety]], [[Connection]], [[Materialism]], [[Algorithm]], [[Autonomy]]

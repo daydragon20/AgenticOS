@@ -39,4 +39,4 @@ afleveringen: 6
 - AI hoeft ons niet te haten: als een krachtiger systeem ons niet waardeert zijn mensen een hinderpaal (uitzetten, tweede AI, nukes). We kunnen ook als neveneffect van zijn doelen uitsterven. — [[0637 - He Turned Down $200 Million To Warn You They Hid The 60-Page AI Report!]] `1:47:07`
 
 ## Verwant
-[[Superintelligence]], [[Recursive self-improvement]], [[AI alignment]], [[Transhumanism]], [[Universal basic income]], [[Geopolitics]], [[Autonomous weapons]], [[Cybersecurity]], [[Artificial intelligence]], [[Critical thinking]], [[Race dynamics]], [[Interpretability]], [[Reinforcement learning]], [[Compute]], [[Distillation]]
+[[Superintelligence]], [[Recursive self-improvement]], [[AI alignment]], [[Transhumanism]], [[Universal basic income]], [[Geopolitics]], [[Artificial intelligence]], [[Cybersecurity]], [[Autonomous weapons]], [[Critical thinking]], [[Interpretability]], [[Reinforcement learning]], [[Race dynamics]], [[Distillation]], [[Reward hacking]]

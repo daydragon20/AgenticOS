@@ -17,4 +17,4 @@ afleveringen: 1
 - Wilson gebruikt het boeddhistische beeld van de lotus boven het moeras: het moeras is de dagelijkse ruis en jij kunt op eigen manier een lotus zijn. — [[0276 - Rainn Wilson I was so unhappy during The Office! (Dwight Schrute)]] `35:56`
 
 ## Verwant
-[[Attachment]], [[Ego]], [[Meaning]], [[Mortality]], [[Meditation]], [[Identity]], [[Therapy]], [[Well-being]], [[Gratitude]], [[Humor]], [[Shadow]], [[Hedonic adaptation]], [[Spirituality]], [[Dukkha]], [[Emotional intelligence]]
+[[Shadow]], [[Surrender]], [[Twelve-step program]], [[Relationships]], [[Ego]], [[Well-being]], [[Hedonic adaptation]], [[Attachment]], [[Parenting]], [[Gaslighting]], [[Childhood trauma]], [[Anxiety]], [[Love]], [[Mortality]], [[Soul Boom]]

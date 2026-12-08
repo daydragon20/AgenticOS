@@ -14,4 +14,4 @@ afleveringen: 1
 - De Orontius Finaeus-kaart uit 1531 toont Antarctica terwijl dat pas in 1820 werd ontdekt; de kaartmaker zegt oud materiaal te hebben herontdekt. Relatieve lengtegraden werden pas in de 18e eeuw (Harrison's chronometer) opgelost, dus accurate lengtegraden op oude kaarten raadsel. De gangbare uitleg is dat de kaartmaker Antarctica verzon om de wereld in evenwicht te brengen. ⚠️ — [[0588 - Archaeology WARNING They Secretly Found Antarctica 300 Years Before Us -]] `17:34`
 
 ## Verwant
-[[Critical thinking]], [[Mortality]], [[Terra preta]], [[Younger Dryas]], [[Grief]], [[Göbekli Tepe]], [[Marriage]], [[Great Pyramid of Giza]], [[Ayahuasca]], [[Amazon geoglyphs]], [[Psychedelics]], [[Hunter-gatherer]], [[Shamanism]], [[Consciousness]], [[Hubris]]
+[[Hubris]], [[Flood myth]], [[Psychedelics]], [[Grief]], [[Great Pyramid of Giza]], [[Shamanism]], [[Ayahuasca]], [[Nationalism]], [[DMT]], [[Precession of the equinoxes]], [[Lost civilization]], [[Younger Dryas impact hypothesis]], [[Mortality]], [[Terra preta]], [[Outsider]]

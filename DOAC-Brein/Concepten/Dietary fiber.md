@@ -29,4 +29,4 @@ afleveringen: 3
 - **Verzadigingschecklist**: Eiwit prioriteren → Vezels toevoegen → Voedsel met veel water kiezen en op dorst letten — [[0223 - The No.1 Health Expert The One Food (WE ALL EAT) That's Slowly Hurting Us]] `43:15`
 
 ## Verwant
-[[Cortisol]], [[Satiety]], [[Caffeine]], [[Sleep]], [[Ultra-processed food]], [[Insulin resistance]], [[Gut microbiome]], [[Dopamine]], [[Depression]], [[Exercise]], [[Protein]], [[Melatonin]], [[Choline]], [[Hormesis]], [[Chronic stress]]
+[[Cortisol]], [[Exercise]], [[Sleep]], [[Caffeine]], [[Satiety]], [[Insulin resistance]], [[Gut microbiome]], [[Depression]], [[Dopamine]], [[Ultra-processed food]], [[Sauna]], [[Circadian rhythm]], [[Neuroplasticity]], [[Mental health]], [[Added sugar]]

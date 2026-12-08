@@ -14,4 +14,4 @@ afleveringen: 1
 - Trinny London groeide volgens haar meer dan 100 procent per jaar over vijf jaar, verkoopt in 180 landen; skincare begon anderhalf jaar eerder en is 38 procent van de omzet met de hoogste retentie; verdeling ongeveer 50 procent VK, 23 procent Australië en 10 procent VS. — [[0280 - Trinny Woodall How She Went From Drug Addict To Building A $300m Business]] `45:40`
 
 ## Verwant
-[[Lymphatic drainage]], [[Brand mission]], [[Meditation]], [[Relapse]], [[Grief]], [[Creativity]], [[Hedonic adaptation]], [[Single parenting]], [[Career]], [[Sunscreen]], [[Authenticity]], [[Entrepreneurship]], [[Ageism]], [[Imposter syndrome]], [[Delegation]]
+[[Customer retention]], [[Suicide]], [[Delegation]], [[Grief]], [[Lymphatic drainage]], [[Fundraising]], [[Hedonic adaptation]], [[Sunscreen]], [[Authenticity]], [[Single parenting]], [[Creativity]], [[Career]], [[Imposter syndrome]], [[Work-life balance]], [[Skincare]]

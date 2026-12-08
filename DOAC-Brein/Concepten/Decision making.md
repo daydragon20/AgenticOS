@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 20
+afleveringen: 22
 ---
 # Decision making
 
-*Komt voor in 20 aflevering(en).*
+*Komt voor in 22 aflevering(en).*
 
 ## Hoe gasten het zien
 - Beoordeel beslissingen op de kwaliteit van het proces, niet op de uitkomst, want uitkomsten zijn mede geluk of pech. — [[0062 - World Leading Psychologist How to Succeed in Life & Work - Jamil Qureshi]]
@@ -41,6 +41,8 @@ afleveringen: 20
 - **Gebruik zes denkhoeden bij een lastige beslissing.** — Je kunt alleen kiezen op basis van wat je bewust ziet; veel mensen dragen altijd dezelfde hoed. — [[0259 - The Brain Coach To The World's Top Leaders & Billionaires! 10 Steps To Ne]] `22:15`
 - **Neem je promotie of verhuizing niet mindless aan: stel eerst vragen.** — Je kunt vastzitten door succes: managen in plaats van doen. — [[0260 - The Psychology Master The Colour That Makes You Attractive, How Your Name]] `08:10`
 - **Controleer een beslissing op uitbreiding versus krimp.** — Een juiste keuze voelt expansief, ook als je nerveus bent. — [[0304 - Mel Robbins Saying These 2 Words Will Fix Your Anxiety! The New Trick For]] `10:52`
+- **Als je vastzit of de weg kwijt bent, begin gewoon te lopen.** — Perspectief verandert alleen door beweging; stilstaan is wachten op de ondergang. — [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]] `50:34`
+- **Neem beslissingen met scenarioplanning.** — Dit is zijn basismethode. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `2:04:47`
 - **Wees deliberaat én besluitvaardig.** — Dat zijn de twee eigenschappen die leiders in complexe tijden nodig hebben. — [[0603 - Pete Buttigieg Saving the American Dream Before Time Runs Out]] `17:28`
 - **Neem je besluit om een openbaar ambt te zoeken serieus, ook voor je gezin.** — Het gewicht is groot, vooral met kinderen. — [[0603 - Pete Buttigieg Saving the American Dream Before Time Runs Out]] `09:15`
 - **Bepaal bij elke beslissing het beste en slechtste scenario.** — Als je beide kent, voel je je beter bij elke onderneming. — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]] `1:36:16`
@@ -76,6 +78,10 @@ afleveringen: 20
 - Moyes brak met een goed team dat veroudering liet zien (Mark Noble en anderen) en haalde nieuwe spelers omdat zijn ervaring zei dat je anders achter de feiten aanloopt; hij zegt nu minder te geven om kritiek omdat hij niet veel kansen meer krijgt. — [[0213 - David Moyes Reveals The Truth About Managing The Worlds Greatest Teams]] `37:45`
 - Zes denkhoeden helpt vastzittende beslissingen: elke kleur dwingt je één invalshoek volledig in te nemen, zodat je besluit op alle informatie en niet vanuit één vaste bril. — [[0259 - The Brain Coach To The World's Top Leaders & Billionaires! 10 Steps To Ne]] `22:15`
 - Het gevoel bij een beslissing helpt: een juiste, bij je passende keuze geeft ook als ze eng is een gevoel van uitbreiding; een verkeerde geeft een gevoel van krimpen en leegloop. — [[0304 - Mel Robbins Saying These 2 Words Will Fix Your Anxiety! The New Trick For]] `10:21`
+- Emoties onderdrukken werkt niet, maar je laten leiden door emoties ook niet. Je gebruikt een rekensom waar emoties een component van zijn naast logica, toekomst, doelen, gezin, werk en financiën. 'Embrace your emotions, but don't let them embrace you.' — [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]] `47:28`
+- Als je geen richting weet, loop dan gewoon: je perspectief verandert pas als je beweegt, en de ergste uitkomst is dat je de andere kant op moet. Stilstaan is wachten tot je verhongert. — [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]] `50:34`
+- Overdenken en piekeren om zekerheid te krijgen werkt niet: in het leger heb je nooit alle informatie en tegen de tijd dat je alles weet is alles veranderd. Neem de kleinst mogelijke beslissing en de kleinst mogelijke stap. — [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]] `52:07`
+- Zijn aanpak voor beslissingen is scenarioplanning: opties uitwerken, afwegingen en harde randvoorwaarden benoemen, uitspelen wat waarschijnlijk gebeurt per pad, en de beste kiezen. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `2:04:47`
 - Hij zou alleen kandideren als hij ziet wat het ambt op dat moment nodig heeft en wat hij daaraan toevoegt; een besluit om te kandideren weegt voor je gezin zwaarder sinds hij kinderen heeft. Op de vraag naar zijn inclinatie voor 2028 zei hij 'meer geneigd dan niet'. — [[0603 - Pete Buttigieg Saving the American Dream Before Time Runs Out]] `10:46`
 - Met psilocybine kreeg hij helderheid over zakelijke, familie- en relatieproblemen, inclusief de motieven van zakenpartners; hij geloofde dat het echt was. ⚠️ — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]] `55:17`
 - Tot het definitieve startsein is gegeven kan een president de koers nog omkeren, zegt Pape op basis van zijn adviezen aan het Witte Huis. — [[0630 - Iran War Expert If This Escalation Continues, 2027 Will Be Devastating!]] `26:37`
@@ -94,4 +100,4 @@ afleveringen: 20
 - **Beslissen met beste en slechtste scenario**: Bepaal het beste denkbare resultaat → Bepaal het slechtst denkbare resultaat → Weet je dan nog niet wat te doen: vraag wat de held in jouw verhaal zou doen → Doe dat met opgeheven hoofd, alsof het goed afloopt — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]] `1:36:16`
 
 ## Verwant
-[[Leadership]], [[Resilience]], [[Work-life balance]], [[Purpose]], [[Entrepreneurship]], [[Relationships]], [[Career]], [[Happiness]], [[Focus]], [[Creativity]], [[Parenting]], [[Mindset]], [[Identity]], [[Empathy]], [[Communication]]
+[[Leadership]], [[Resilience]], [[Work-life balance]], [[Purpose]], [[Entrepreneurship]], [[Career]], [[Relationships]], [[Creativity]], [[Communication]], [[Happiness]], [[Empathy]], [[Focus]], [[Parenting]], [[Habit]], [[Competition]]

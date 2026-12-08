@@ -29,4 +29,4 @@ afleveringen: 4
 - **Ahmeds dagroutine voor slaap, herstel en energie**: Avond tevoren: sportkleding en werkkleding klaarleggen, twee of drie focuspunten opschrijven → Slapen in koude, donkere kamer; naar bed tussen 23:30 en 00:00, opstaan rond 6:30 → 's Ochtends snel uit de deur; een paar dagen per week een uur trainen met een trainer → Na training stoombad/sauna → Afsluiten met zo koud mogelijke douche → Ontbijt vooral eiwitten (eiwitwit, avocado, bacon) → Elke ochtend 22 minuten mantra-meditatie (in zijn verhaal sinds 2014) → 's Avonds bij schermgebruik een rode blauwlichtbril — [[0189 - Whoop Founder How I Built A $3.6 BILLION Company & BEAT Apple! Will Ahmed]] `40:46`
 
 ## Verwant
-[[Sleep]], [[Dopamine]], [[Cortisol]], [[Alcohol]], [[Gratitude]], [[Recovery]], [[Exercise]], [[Heart rate variability]], [[Protein]], [[Caffeine]], [[Insulin resistance]], [[Depression]], [[Omega-3]], [[Vitamin D]], [[Slow wave sleep]]
+[[Sleep]], [[Dopamine]], [[Cortisol]], [[Alcohol]], [[Heart rate variability]], [[Exercise]], [[Gratitude]], [[Recovery]], [[Caffeine]], [[Protein]], [[Insulin resistance]], [[Depression]], [[Vitamin D]], [[Omega-3]], [[Emotional regulation]]

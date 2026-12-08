@@ -10,4 +10,4 @@ afleveringen: 1
 - Het zittende Congres tussen verkiezingen en installatie van het nieuwe Congres. — [[0630 - Iran War Expert If This Escalation Continues, 2027 Will Be Devastating!]]
 
 ## Verwant
-[[Insurrection Act]], [[Political violence]], [[Media and government]], [[Cyber warfare]], [[Ukraine war]], [[Decision making]], [[Emergency preparedness]], [[Escalation trap]], [[Checks and balances]], [[Strait of Hormuz]], [[Air power]], [[Suicide terrorism]], [[World War III]], [[Violent populism]], [[Proxy war]]
+[[Checks and balances]], [[Insurrection Act]], [[Suicide terrorism]], [[Inspired terrorism]], [[Sunk cost fallacy]], [[Violent populism]], [[Emergency preparedness]], [[Ukraine war]], [[Media and government]], [[Proxy war]], [[Decision making]], [[Strait of Hormuz]], [[Political violence]], [[Escalation trap]], [[Firebreak]]

@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 13
+afleveringen: 18
 ---
 # Discipline
 
-*Komt voor in 13 aflevering(en).*
+*Komt voor in 18 aflevering(en).*
 
 ## Hoe gasten het zien
 - Discipline uit training sijpelt door naar studie en werk als domino-effect; ze hoefde geen energiedrank meer om scherp te blijven. — [[0058 - How She Built Her Confidence, and Then an Empire with Krissy Cela]]
@@ -14,6 +14,9 @@ afleveringen: 13
 - Doen ondanks dat je niet wilt; vergelijkbaar met moed. Discipline gaat voor motivatie. — [[0237 - Chris Williamson The Shocking New Research On Why Men And Women Are No Lo]]
 - Discipline is een uitkomst van hoe sterk je het doel wilt, hoe veel plezier de weg geeft en hoeveel het kost, maar emotionele wonden kunnen het blokkeren. — [[0254 - How To TRANSFORM Your Life At Any Moment The Alcoholic Lawyer That Became]]
 - Vol overgave aan een algoritme: geen onderhandelen met jezelf, eliminatie van verleidingen in huis. — [[0297 - The Anti-Ageing Expert I Have The Erection Of An 18 Year Old!, This Food]]
+- Motivatie is een boost, discipline is de brandstoftank; scheid je gevoel van het proces. — [[0333 - The Calories Expert Health Experts Are Wrong About Calories! The Surprisi]]
+- Een instructieboek van dingen die je voor jezelf moet doen om te worden wie je wilt zijn; werkt elke dag, ongeacht motivatie. — [[0336 - George Heaton (Represent Founder) From My Garden Shed To $100m Business E]]
+- Volgens Jocko leidt meer discipline tot meer vrijheid (gezondheid, geld, tijd); gebrek eraan maakt je slaaf van ziekte, schulden en een baan die je haat. — [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]]
 
 ## Advies
 - **Kom tien minuten te vroeg (Lombardi time).** — Het is de belangrijkste discipline van winnende teams volgens Clive Woodward. — [[0060 - Lessons From 50 Of The Worlds Greatest Minds with Jake Humphrey]] `05:10`
@@ -27,6 +30,14 @@ afleveringen: 13
 - **Verwijder verleidingen uit je omgeving omdat je jezelf niet vertrouwt.** — We zijn zelfbedrog-machines; omgeving wint van wilskracht. — [[0297 - The Anti-Ageing Expert I Have The Erection Of An 18 Year Old!, This Food]] `17:19`
 - **Begin met een 30-dagen proef voordat je je volledig verbindt aan een protocol.** — Het is een groot levensbesluit; testen voorkomt verkeerde belofte. — [[0297 - The Anti-Ageing Expert I Have The Erection Of An 18 Year Old!, This Food]] `1:08:59`
 - **Stel een hoger doel dan 'hoe voel ik me nu' en vraag: wie zorgt beter voor mij, huidige of vroegere ik?** — Zelfs marginale verbetering is de moeite waard. — [[0297 - The Anti-Ageing Expert I Have The Erection Of An 18 Year Old!, This Food]] `1:25:44`
+- **Begin met je grootste gewoontes en laat details voor later.** — Paralysis by analysis voorkomt dat mensen beginnen; de grote stenen eerst, de kiezels later. — [[0333 - The Calories Expert Health Experts Are Wrong About Calories! The Surprisi]] `18:51`
+- **Begin met een doel dat je zeker haalt en bouw vertrouwen op.** — Beloftes aan jezelf nakomen bouwt vertrouwen; te groot starten leidt tot falen en schaamte. — [[0333 - The Calories Expert Health Experts Are Wrong About Calories! The Surprisi]] `23:30`
+- **Scheid je gevoel van het proces.** — Motivatie is de nitro, discipline de brandstoftank; resultaten brengen de motivatie later terug. — [[0333 - The Calories Expert Health Experts Are Wrong About Calories! The Surprisi]] `21:58`
+- **Herstel jezelf na een dieptepunt met een uitdaging met een vast ritme, zoals 75 Hard.** — Zichtbare veranderingen in energie en uiterlijk versterken zichzelf en maken je gedisciplineerd. — [[0336 - George Heaton (Represent Founder) From My Garden Shed To $100m Business E]] `32:49`
+- **Teken of schrijf op wie je wilt zijn en zet principes als dagelijkse herinnering op je telefoon.** — Principes sturen je gedrag in plaats van je gevoel van die dag. — [[0336 - George Heaton (Represent Founder) From My Garden Shed To $100m Business E]] `32:19`
+- **Begin klein: 10.000 stappen of een training van 20 minuten, en bouw dat langzaam op.** — Resultaat komt van kleine winst die bij elkaar optelt, ook al duurt het lang. — [[0336 - George Heaton (Represent Founder) From My Garden Shed To $100m Business E]] `35:21`
+- **Kies discipline boven motivatie.** — Motivatie duurt 2 minuten of een uur; discipline werkt over jaren. — [[0336 - George Heaton (Represent Founder) From My Garden Shed To $100m Business E]] `1:24:12`
+- **Begin vandaag aan fysieke discipline.** — Het leidt tot kracht, gezondheid, focus en vrijheid. — [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]] `1:14:53`
 
 ## Inzichten
 - Discipline uit de sportschool werkt door als domino-effect: ze studeerde gerichter, zonder energiedrank, en bleef hyperfocused. — [[0058 - How She Built Her Confidence, and Then an Empire with Krissy Cela]] `20:11`
@@ -54,9 +65,22 @@ afleveringen: 13
 - Brian: de overgang van grind-cultuur naar gezondheid heeft veel lagen; Kate onthulde transparant alles wat haar tegenhield, wat anderen inspireerde. — [[0297 - The Anti-Ageing Expert I Have The Erection Of An 18 Year Old!, This Food]] `1:20:27`
 - Brian zegt dat hij al het gemene commentaar op zich mag lezen omdat hij zichzelf vroeger veel harder bekritiseerde en dat die zelfkritiek is verdwenen sinds Blueprint. — [[0297 - The Anti-Ageing Expert I Have The Erection Of An 18 Year Old!, This Food]] `1:35:10`
 - Je hoeft dingen nooit leuk te vinden om ze te doen; Robbins haat opstaan, afwas en sporten en doet het toch, als dagelijkse dans met zichzelf. — [[0304 - Mel Robbins Saying These 2 Words Will Fix Your Anxiety! The New Trick For]] `33:28`
+- Vertraagde beloning is ondergewaardeerd. Hij verplichtte zichzelf tot tien jaar consequent trainen voor hij zou stoppen als zijn benen niet gegroeid waren; actie is beter dan perfectionistische verlamming. — [[0333 - The Calories Expert Health Experts Are Wrong About Calories! The Surprisi]] `1:47:30`
+- Zijn vader was een stoïcijnse rolmodel die hard werkte en altijd aanwezig was, zonder emoties te tonen; zijn moeder bevestigde hem dagelijks dat hij de familie moest dragen. Beide gaven hem discipline en zelfvertrouwen. — [[0336 - George Heaton (Represent Founder) From My Garden Shed To $100m Business E]] `02:39`
+- De 75 Hard-uitdaging (Andy Frisella) gaf structuur: twee workouts, één buiten, dagplanning en dagelijks tien pagina's lezen. Zichtbare resultaten maakten hem 'verslaafd' aan het ritme; zijn conditie, kracht en energie schoten omhoog. — [[0336 - George Heaton (Represent Founder) From My Garden Shed To $100m Business E]] `32:19`
+- Mensen denken dat gemotiveerde mensen genetica of steroïden hebben; Heaton dacht dat zelf ook toen hij ongezond was. Beginnen met één stap, zoals 10.000 stappen of 20 minuten training, en elke dag iets opbouwen levert resultaat, maar het kost lang. — [[0336 - George Heaton (Represent Founder) From My Garden Shed To $100m Business E]] `34:50`
+- Niet te hard van stapel lopen (een marathon in een week) maar het ritme vinden dat je leuk vindt en niet meer van het gas gaan. — [[0336 - George Heaton (Represent Founder) From My Garden Shed To $100m Business E]] `35:53`
+- Vergeet motivatie: discipline is een instructieboek dat je vooraf bepaalt. Motivatie duurt minuten tot een uur; gewoonten worden principes die je persoon worden. — [[0336 - George Heaton (Represent Founder) From My Garden Shed To $100m Business E]] `1:24:12`
+- Zorg ook voor wat niemand ziet (Steve Jobs en het circuitbord, de achterkant van het hek); je self-story schrijft zich door wat je doet, ook als niemand kijkt (Chris Eubank Jr. die de laatste 8 km kreupel rent). — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `01:40:15`
+- Zelfvertrouwen is de optelsom van de beloften die je aan jezelf nakwam; als je kleine beloften nakomt, kun je jezelf vertrouwen. Maak geen grote nieuwjaarsbeloften omdat falen meer schade doet. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `01:42:17`
+- Carr raadt aan te kiezen waar je lijdt: je kunt jezelf niet over alles straffen, kies wat voor jou belangrijk is en laat jezelf daar niet vallen. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `01:42:17`
+- Discipline betekent vrijheid: gebrek aan discipline in sport en eten maakt je slaaf van ziekte, in sparen en werk slaaf van geldzorgen, in tijdsbeheer van tijdgebrek; wie discipline heeft, krijgt vrijheid. — [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]] `1:13:21`
+- Het vrijmaken van tijd en gezondheid begint klein en nu: wegleggen van junkfood, push-ups, een pull-upbalk, en dat groeit uit tot sterkte, focus en veerkracht in alle levensgebieden. — [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]] `1:14:53`
+- In de training bleken er andere prestatienormen voor vrouwen te bestaan; de gast haalde de mannelijke norm en trainde daarvoor extra hard. Ze oordeelt niet over wie de vrouwelijke norm koos. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]] `1:53:58`
 
 ## Protocollen
 - **Vertrouwen opbouwen met beloftes aan jezelf**: Kies een belofte die zo klein is dat je niet nee kunt zeggen (bijvoorbeeld niet op snooze drukken) → Houd deze een maand vol → Mis je een dag, doe de volgende dag perfect en mis nooit twee dagen op rij → Bouw geleidelijk uit naar een volgende belofte — [[0237 - Chris Williamson The Shocking New Research On Why Men And Women Are No Lo]] `29:23`
+- **75 Hard (zoals Heaton het deed)**: 75 dagen lang elke dag, geen dag overslaan. → Twee workouts per dag, een ervan buiten. → Geen alcohol. → Drink de voorgeschreven hoeveelheid water. → Lees elke avond tien pagina's van een boek. → Schrijf elke dag vijf dingen op die je gaat doen. → Plan de rest van de dag rond de trainingen. — [[0336 - George Heaton (Represent Founder) From My Garden Shed To $100m Business E]] `32:49`
 
 ## Verwant
-[[Resilience]], [[Relationships]], [[Motivation]], [[Work-life balance]], [[Identity]], [[Gratitude]], [[Social media]], [[Authenticity]], [[Regret]], [[Leadership]], [[Mental health]], [[Social comparison]], [[Reputation]], [[Happiness]], [[Imposter syndrome]]
+[[Motivation]], [[Resilience]], [[Relationships]], [[Work-life balance]], [[Identity]], [[Imposter syndrome]], [[Gratitude]], [[Mental health]], [[Leadership]], [[Exercise]], [[Career]], [[Authenticity]], [[Regret]], [[Purpose]], [[Communication]]

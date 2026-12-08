@@ -19,4 +19,4 @@ afleveringen: 1
 - Als je een relatie ingaat met de verwachting dat je vreemdgaat of uit elkaar gaat, leg je een slecht fundament; ga ervoor met geloof, accepteer dat je ongelijk kunt hebben en ga minzaam uit elkaar als het niet werkt. — [[0174 - James Smith Become Confident In 100 Minutes]] `36:40`
 
 ## Verwant
-[[Infinite game]], [[Monogamy]], [[Dating]], [[Relationship]], [[Alcohol]], [[Hot-cold empathy gap]], [[Inaction]], [[Confidence]], [[Mental health]], [[Placebo effect]], [[Manifestation]], [[Availability bias]], [[Anxiety]], [[Procrastination]], [[Spotlight effect]]
+[[Comfort zone]], [[Availability bias]], [[Alcohol]], [[Mental health]], [[Utility of deprivation]], [[Procrastination]], [[Pain point]], [[Social comparison]], [[Sunk cost fallacy]], [[Motivation]], [[Audacity]], [[Hot-cold empathy gap]], [[Growth mindset]], [[Habit]], [[Anxiety]]

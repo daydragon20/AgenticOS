@@ -19,4 +19,4 @@ afleveringen: 1
 - Veel mensen gebruiken motivatie alleen alleen (journaling, mantra's) en schamen zich om doelen in gesprek te delen; als je hun private motivatie het gesprek in haalt, ben je een bondgenoot. — [[0614 - Vanessa Van Edwards The Conversation Habit That Makes Smart People Unlika]] `32:05`
 
 ## Verwant
-[[Peak-end effect]], [[Psychological safety]], [[Vulnerability]], [[Boundaries]], [[Active listening]], [[Artificial intelligence]], [[Dream killing]], [[Redemption narrative]], [[Self-narrative]], [[Introversion]], [[Small talk]], [[Luck]], [[Conversation]], [[Information gap]], [[Contamination narrative]]
+[[Contamination narrative]], [[Loneliness]], [[Artificial intelligence]], [[Dream killing]], [[Boundaries]], [[Behavioral interviewing]], [[Archetype]], [[Psychological safety]], [[Growth mindset]], [[Peak-end effect]], [[Redemption narrative]], [[Self-narrative]], [[Charisma]], [[Vulnerability]], [[Locus of control]]

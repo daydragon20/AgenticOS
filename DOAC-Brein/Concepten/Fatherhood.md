@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 19
+afleveringen: 21
 ---
 # Fatherhood
 
-*Komt voor in 19 aflevering(en).*
+*Komt voor in 21 aflevering(en).*
 
 ## Hoe gasten het zien
 - Hij herhaalde met zijn eerste zoon de fout van zijn vader (niet huilen) en doet het nu zachter met zijn tweede kind. — [[0105 - Patrice Evra Learning How To Cry Saved My Life]]
@@ -23,6 +23,8 @@ afleveringen: 19
 - Een vader moet zijn kinderen laten weten waar ze vandaan komen en wat zijn waarden zijn, zodat ze een referentiepunt hebben. — [[0281 - Ashley Walters (Top Boy) Me & Kano Didn't Have The Greatest Time!. The Un]]
 - Zes kinderen, gemiste mijlpalen, schuldgevoel, alimentatie en verantwoordelijkheid voor kinderen van vier moeders. — [[0302 - Busta Rhymes His Death Stopped My Career! Busta Rhymes Finally Opens Up A]]
 - Zijn eigen vader was als visser weken weg; hij herhaalt dat patroon als tourende artiest maar wil het compenseren met actie. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]]
+- Een vader die uit angst opvoedde, discipline zonder uitleg gaf en zijn eigen strijd verzweeg. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]]
+- Vaderschap als evolutionair ontstaan (grote hersenen, vroege geboorte) en als blijvende morele verantwoordelijkheid los van huwelijk. — [[0366 - The Gender Expert Men Are Emotionally Dependent On Women & We're Treating]]
 - Zijn gevoel dat hij zijn oudste zoon zonder toestemming in een publiek leven duwde, en hoe hij dat verwerkt. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]]
 - Vaderschap is volgens de gast flexibel en situatieafhankelijk; mannen stemmen hun investering af op cultuur en context en leren het door te doen. — [[0609 - Testosterone Expert The Truth About DAD BOD & Why Women Find Fathers More]]
 - Shawn voelt schuld dat hij zijn kinderen niet nog meer ziet en wil dichter bij ze staan. — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]]
@@ -45,6 +47,7 @@ afleveringen: 19
 - **Geef je kind de keuze om contact te hebben en praat niet slecht over de afwezige ouder.** — Ashley's moeder deed dat en hij waardeert dat hij zelf zijn vader mocht ontmoeten. — [[0281 - Ashley Walters (Top Boy) Me & Kano Didn't Have The Greatest Time!. The Un]] `05:45`
 - **Neem verantwoordelijkheid voor je keuzes en zoek een oplossing voor je kinderen, geen excuus.** — Je kind heeft er niet om gevraagd; hun behoeften zijn jouw verantwoordelijkheid. — [[0302 - Busta Rhymes His Death Stopped My Career! Busta Rhymes Finally Opens Up A]] `1:06:33`
 - **Pas je werkritme aan op je gezin: plan afwezigheid samen met je partner vooraf.** — Zo laat hij met daden zien dat gezin voorgaat, ook al kost het geld. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]] `05:44`
+- **Als vader: blijf betrokken bij je kinderen ook als de relatie met de moeder eindigt.** — Vaders doen ertoe voor hun kinderen op specifieke manieren, ook buiten het huwelijk. — [[0366 - The Gender Expert Men Are Emotionally Dependent On Women & We're Treating]] `1:12:08`
 - **Leg een kind dat lijdt onder jouw keuzes niet uit dat het onzin is, maar erken het offer én benoem de voordelen.** — Zo adopteerde zijn zoon uiteindelijk de situatie; in een jaar tijd ging hij van 'absoluut ongelukkig' naar 'het is eigenlijk wel goed'. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `1:17:11`
 - **Pak zoveel mogelijk babyzorgmomenten, ook luiers verschonen.** — Meer bindingsmomenten leiden tot meer vertrouwen en kennis van je baby. — [[0609 - Testosterone Expert The Truth About DAD BOD & Why Women Find Fathers More]] `1:13:18`
 - **Wacht niet op het perfecte moment om kinderen te krijgen.** — Biologie wacht niet en ouderschap geeft een impuls om zaken op orde te krijgen; wel is een basis van veiligheid nodig. — [[0609 - Testosterone Expert The Truth About DAD BOD & Why Women Find Fathers More]] `28:33`
@@ -93,6 +96,14 @@ afleveringen: 19
 - Zijn zoon zei dat hij bang was dat zijn vader zou sterven en vroeg hem te stoppen met drinken en roken; dat besliste hem het te veranderen. — [[0302 - Busta Rhymes His Death Stopped My Career! Busta Rhymes Finally Opens Up A]] `1:23:22`
 - Zijn vader was als visser weken weg en liet briefjes achter; Bublé herhaalt als artiest hetzelfde patroon maar kan de reden niet meer 'brood op tafel' noemen, dus antwoordt hij met actie in plaats van woorden. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]] `05:12`
 - Techniek maakt afwezigheid draaglijker: hij bekijkt per Zoom met zijn kinderen kerstfilms en laat op tournee hun slaapverhaal horen. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]] `06:46`
+- Zijn vader voedde hem op uit angst, niet uit liefde, om te voorkomen dat hij dezelfde fouten maakte; het gevolg was een gebrek aan echte band, ook omdat de vader met verslaving en eigen problemen worstelde. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `05:10`
+- Zijn vader bleek ook psychisch ziek: hij ging 2-3 keer per week naar therapie, nam 10-12 medicijnen en probeerde zich dertig jaar eerder van het leven te beroven. Charlamagne hoorde dit pas in 2018. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `07:18`
+- Zijn vader liet hem 45 dagen in de gevangenis zitten om een les te leren; het was een wake-upcall waarop hij nog even op snooze drukte. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `19:29`
+- Een kind dat veiligheid mist, zoekt die elders. Zijn vader zei dat hij niet moest dealen terwijl hij zelf dealde, waardoor de boodschap niet geloofwaardig was. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `21:02`
+- Zijn kantelpunt in 2015: hij vroeg zich af of hij zijn vader zou worden, met vrouwen, drugs en alcohol als radiostar, en koos het rechte pad om zijn gezin niet te verliezen. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `53:22`
+- Het gesprek met zijn vader heeft zijn relatie herstelt omdat hij zag dat zijn vader slechts zijn best deed zonder de middelen die Charlamagne nu heeft. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `1:12:06`
+- Nodig zijn is volgens Reeves evolutionair verankerd: in tribes was je nodig voor overleving, en vaderschap ontstond omdat grote hersenen en tweebenigheid baby's te vroeg doen geboren worden, waardoor vaders voedsel moesten leveren (antropologe Anna Machin). ⚠️ — [[0366 - The Gender Expert Men Are Emotionally Dependent On Women & We're Treating]] `43:34`
+- Reeves is agnostisch over huwelijk, maar niet over vaderschap: een vader heeft altijd een onuitwisbare morele verantwoordelijkheid, gehuwd of niet; ongeveer 40% van de geboortes in de VS is buiten het huwelijk (was ongeveer 10%), met grote verschillen naar klasse en ras. — [[0366 - The Gender Expert Men Are Emotionally Dependent On Women & We're Treating]] `1:11:37`
 - Het was zwaar voor zijn oudste zoon: hij haatte de aandacht en wilde een normale jongen zijn, en Vance voelde zich schuldig dat hij hem zonder toestemming in dit leven duwde. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `1:14:38`
 - Aanpak voor zijn zoon: het offer niet ontkennen, maar contextualiseren en de voordelen benoemen; na ongeveer een jaar zei zijn zoon dat het eigenlijk wel goed is. Het schuldgevoel zette Vance aan tot bewuste keuzes (school, afgeschermde gemeenschap). — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `1:17:11`
 - Bij nieuwe vaders verliest de hersenschors grijze stof (ongeveer 1%), vooral in het mentalizing-netwerk en in visuele gebieden; dit past bij efficiëntere verwerking van sociale informatie en het lezen van gezichten van baby's. — [[0609 - Testosterone Expert The Truth About DAD BOD & Why Women Find Fathers More]] `02:36`
@@ -115,4 +126,4 @@ afleveringen: 19
 - **Voorbereiding op vaderschap**: Voor de geboorte: bespreek wie welke babytaken doet, en praat over familie, religie en onderwijs → Bouw een steunnetwerk op met vrienden, familie, buren en andere aanstaande ouders; zoek vaderspecifieke groepen → Leg goede slaapgewoonten vast: schermen uit, licht dimmen, kamertemperatuur regelen → Wees gezond en fit voordat de baby komt → Na de geboorte: pak alle bindingsmomenten, ook luiers → Geef jezelf en je partner genade; het is hard maar tijdelijk → Houd de relatie warm: valideer elkaar en ga uit zolang de baby draagbaar is — [[0609 - Testosterone Expert The Truth About DAD BOD & Why Women Find Fathers More]] `1:08:42`
 
 ## Verwant
-[[Resilience]], [[Imposter syndrome]], [[Therapy]], [[Grief]], [[Leadership]], [[Mental health]], [[Social media]], [[Mentorship]], [[Work-life balance]], [[Entrepreneurship]], [[Parenting]], [[Racism]], [[Forgiveness]], [[Addiction]], [[Creativity]]
+[[Resilience]], [[Therapy]], [[Grief]], [[Imposter syndrome]], [[Social media]], [[Parenting]], [[Mental health]], [[Leadership]], [[Mentorship]], [[Work-life balance]], [[Entrepreneurship]], [[Forgiveness]], [[Racism]], [[Addiction]], [[Anxiety]]

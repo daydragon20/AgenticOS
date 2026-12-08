@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 3
+afleveringen: 4
 ---
 # Nervous system
 
-*Komt voor in 3 aflevering(en).*
+*Komt voor in 4 aflevering(en).*
 
 ## Hoe gasten het zien
 - Het sympathische systeem (vecht of vlucht) kan blijven staan; wie niet leert het parasympathische (rust) systeem aan te zetten heeft moeite met focus en besluitvorming. — [[0108 - Mel Robbins This One Hack Will Unlock Your Happier Life]]
@@ -24,9 +24,10 @@ afleveringen: 3
 - De biologische keten is sensatie, perceptie, emotie, gedachte, actie; omdat sensatie en emotie voor de gedachte komen, beslist je lichaam over je gedrag. Wie traumagevoelig is, schakelt sneller in vermijden of bevriezen. ⚠️ — [[0304 - Mel Robbins Saying These 2 Words Will Fix Your Anxiety! The New Trick For]] `27:45`
 - Veel beslissingen komen voort uit onbewuste conditionering: bezig zijn, drinken of najagen uit zelfhaat; wie het zenuwstelsel kalmeert krijgt meer controle. — [[0304 - Mel Robbins Saying These 2 Words Will Fix Your Anxiety! The New Trick For]] `38:15`
 - Het zwaarste dat ze overwon was haar zenuwstelsel herprogrammeren zodat trauma, angst en hypervigilantie niet meer de standaard zijn; en dagelijks opstaan zonder zin. — [[0304 - Mel Robbins Saying These 2 Words Will Fix Your Anxiety! The New Trick For]] `1:31:00`
+- Een groot verschil tussen rechter- en linkergrijpkracht (meer dan 10 procent) kan een vroege aanwijzing zijn van neurologische achteruitgang, omdat het zenuwstelsel de spiersignalen aanstuurt. Galpin benadrukt dat dit maar één studie is en dat eenzijdig trainen of werk het ook kan verklaren. ⚠️ — [[0328 - The Muscle Growth Doctor The Anti-Ageing Cure No One Is Talking About!, E]] `18:58`
 
 ## Protocollen
 - **Patronen doorbreken en vervangen**: Zie de gedachte en onderbreek hem → Vervang hem door een betere (bijvoorbeeld 'wat als het goed komt') → Begrijp het onderliggende mechanisme (bij angst) → Werk aan het zenuwstelsel zelf — [[0108 - Mel Robbins This One Hack Will Unlock Your Happier Life]] `37:28`
 
 ## Verwant
-[[Anxiety]], [[Purpose]], [[Trauma]], [[Panic attack]], [[Habit]], [[Identity]], [[Self-forgiveness]], [[Cortisol]], [[Fight or flight]], [[Psychological safety]], [[Gratitude]], [[Self-compassion]], [[Self-esteem]], [[Affirmation]], [[Procrastination]]
+[[Anxiety]], [[Purpose]], [[Habit]], [[Trauma]], [[Panic attack]], [[Identity]], [[Longevity]], [[Cortisol]], [[Emotional regulation]], [[Visualization]], [[Stuck]], [[Behavioral activation]], [[Procrastination]], [[Reappraisal]], [[Self-compassion]]

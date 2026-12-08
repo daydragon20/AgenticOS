@@ -17,4 +17,4 @@ afleveringen: 1
 - Bezuinigen op federale uitgaven blijkt politiek bijna onmogelijk: zelfs Elon Musks poging stuitte op een Congres dat niet wil bezuinigen, in beide partijen. — [[0611 - David Friedberg US Decline and Why Socialism Is Coming Next]] `1:34:32`
 
 ## Verwant
-[[Job displacement]], [[Free market]], [[Socialism]], [[Yamanaka factors]], [[Term limits]], [[Inflation]], [[Epigenetics]], [[Aging]], [[Housing]], [[Artificial intelligence]], [[Retirement planning]], [[Agency]], [[Automation]], [[Capital gains tax]], [[Inequality]]
+[[Retirement planning]], [[National debt]], [[Open source AI]], [[Cancer]], [[Artificial intelligence]], [[Term limits]], [[Labor to capital transition]], [[Aging]], [[Free market]], [[Socialism]], [[UBI]], [[Yamanaka factors]], [[Automation]], [[Student loan]], [[Compound interest]]

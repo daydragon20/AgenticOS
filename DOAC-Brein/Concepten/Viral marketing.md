@@ -18,4 +18,4 @@ afleveringen: 1
 - Een jaar lang gaf Moonpig niets uit aan marketing en klantwerving en groeide toch 30%. De echte kwaliteit van een bedrijf is dat het blijft groeien als je de marketingkraan dichtdraait; bij veel bedrijven valt dan alles naar nul. — [[0097 - Moonpig Founder How I Built A $150 Million Business WITHOUT Sacrifice Nic]] `19:43`
 
 ## Verwant
-[[Competition]], [[Hustle culture]], [[Hypothesis testing]], [[Identity]], [[Risk tolerance]], [[Market research]], [[Business model]], [[Hiring]], [[Creativity]], [[Leadership]], [[Decision making]], [[Intrinsic motivation]], [[Sales]], [[Career]], [[Investing]]
+[[Pitching]], [[Customer retention]], [[Competition]], [[Self-delusion]], [[Retail]], [[Public speaking]], [[Product focus]], [[Delegation]], [[Philanthropy]], [[Intrinsic motivation]], [[Sales]], [[Communication]], [[Market research]], [[Investing]], [[Fundraising]]

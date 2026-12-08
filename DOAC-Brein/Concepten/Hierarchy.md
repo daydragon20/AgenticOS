@@ -14,4 +14,4 @@ afleveringen: 1
 - Leiderschap blijft nodig, ook in een psychologisch veilig team: sociale hiërarchieën zijn nodig voor succesvolle organisaties, maar ze moeten werken. Een volledig democratische organisatie leidt tot verwarring over wie beslist. — [[0084 - World Leading Mindset Expert How To Reach Your Full Potential - Matthew S]] `01:31:37`
 
 ## Verwant
-[[Minimum viable product]], [[Psychological safety]], [[Meaning]], [[Ego]], [[Complacency]], [[Hypothesis testing]], [[Proactivity]], [[Blind spots]], [[Deliberate practice]], [[Training]], [[Skill acquisition]], [[Wisdom of the crowd]], [[Open-mindedness]], [[Leadership]], [[Forecasting]]
+[[Proactivity]], [[Meetings]], [[Mental health]], [[Fame]], [[Public speaking]], [[Complex problems]], [[Innovation]], [[Six Sigma]], [[Intrinsic motivation]], [[Ego]], [[Feedback]], [[Due process]], [[Comparison]], [[Conformity]], [[Fixed mindset]]

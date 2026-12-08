@@ -17,4 +17,4 @@ afleveringen: 1
 - Roem en rijkdom zijn de seculiere hemel; wie het bereikt moet een ritueel houden om te vieren dat hij genoeg heeft en daarna naar iets toe werken in plaats van van pijn weg. — [[0106 - Jimmy Carr The Easiest Way To Live A Happier Life]] `49:17`
 
 ## Verwant
-[[Envy]], [[Purpose]], [[Identity]], [[Hard work]], [[Gratitude]], [[Mental health]], [[Beliefs]], [[Anxiety]], [[Entrepreneurship]], [[Flow]], [[Cancel culture]], [[Panic attack]], [[Imposter syndrome]], [[Happiness]], [[Neuro-linguistic programming]]
+[[Mental health]], [[Purpose]], [[Comparison]], [[Loneliness]], [[Specialisation]], [[Anxiety]], [[Imposter syndrome]], [[Envy]], [[Failure]], [[Beliefs]], [[Happiness]], [[Entrepreneurship]], [[Depression]], [[Gratitude]], [[Hard work]]

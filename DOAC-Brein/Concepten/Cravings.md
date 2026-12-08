@@ -19,4 +19,4 @@ afleveringen: 1
 - Klachten als cravings, acne, wisselende energie en hormonale problemen zijn volgens de gast signalen van het lichaam dat een glucose-achtbaan aan de gang is, geen sabotage. — [[0243 - The Scary New Research On Sugar & How They Made You Addicted To It! Jessi]] `23:46`
 
 ## Verwant
-[[Protein]], [[Fat loss]], [[Insulin]], [[Soleus muscle]], [[Fiber]], [[Sleep]], [[Carbohydrate]], [[Mental health]], [[Lang leven & veroudering]], [[PCOS]], [[Insulin resistance]], [[Glucose spike]], [[Glycation]], [[Depersonalization]], [[Fertility]]
+[[Mental health]], [[Fertility]], [[Carbohydrate]], [[Fat loss]], [[PCOS]], [[Exercise]], [[Breakfast]], [[Glucose spike]], [[Acetic acid]], [[Sleep]], [[Alzheimer's disease]], [[Fiber]], [[Protein]], [[Insulin resistance]], [[Inflammation]]

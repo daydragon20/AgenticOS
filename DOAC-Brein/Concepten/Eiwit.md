@@ -17,4 +17,4 @@ afleveringen: 1
 - Tijdsbeperkt eten is conceptueel het makkelijkst, maar vergt aandacht voor eiwit: het is lastig voldoende eiwit in te nemen in een klein venster, wat spiermassa bedreigt. — [[0266 - The LIFE-EXTENSION Doctor The ONE thing that's increasing your chance of]] `1:43:47`
 
 ## Verwant
-[[ApoB]], [[Intermittent fasting]], [[Alcohol]], [[Sarcopenia]], [[Calorierestrictie]], [[Stability]], [[Atherosclerosis]], [[Insulin resistance]], [[Muscle mass]], [[Hazard ratio]], [[Cardiorespiratory fitness]], [[Beweging & sport]], [[Medicine 3.0]], [[Healthspan]], [[VO2 max]]
+[[Sarcopenia]], [[Alcohol]], [[Eulogy virtues]], [[Lipoprotein(a)]], [[Slaap]], [[Stability]], [[Lifespan]], [[Fast death vs slow death]], [[VO2 max]], [[Rucking]], [[ApoB]], [[Hazard ratio]], [[Trauma]], [[Compound interest]], [[Insulin resistance]]

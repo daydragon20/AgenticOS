@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 26
+afleveringen: 32
 ---
 # Mindfulness
 
-*Komt voor in 26 aflevering(en).*
+*Komt voor in 32 aflevering(en).*
 
 ## Hoe gasten het zien
 - Aanwezig zijn in het nu: depressie hoort bij het verleden, angst bij de toekomst, rust bij het heden. — [[0002 - E2 Happiness, Meditation & Weird Wins]]
@@ -21,6 +21,10 @@ afleveringen: 26
 - Zelfbewustzijn en reflectief onderzoek dat het happiness set point kan verschuiven. — [[0241 - Stress Is Hurting You! 5 Proven Steps To Reverse Its Effects Deepak Chopr]]
 - Zonder oordeel waarnemen wat er binnenin gebeurt; herstelt het inzicht en de executieve functies. — [[0289 - Doctor Gabor Mate I Regret My Interview With Prince Harry! The Shocking L]]
 - Stilzitten zonder telefoon en je focussen op het leven; informele vormen zijn ook mogelijk. — [[0317 - No. 1 Happiness Expert If Your Friends Get Divorced So Will You! Single F]]
+- Aandacht richten op het nu; helpt seksuele respons, en vrouwen die makkelijker een orgasme krijgen zijn gemiddeld mindfuller. — [[0326 - The Orgasm Expert Women Don’t Like Penetrative Sex As Much As Men! This I]]
+- Aandacht op sensaties tijdens seks verbetert verlangen, opwinding, smering en orgasme (vooral verlangen) bij vrouwen. — [[0338 - The Better-Sex Doctor The Link Between Masturbating & Prostate Cancer! Th]]
+- De oefening van Thich Nhat Hanh om een knuffel bewust te ervaren door je de dood van de ander voor te stellen. — [[0352 - The Divorce Expert 86% of People Who Divorce Remarry! Why Sex Is Causing]]
+- Aandachtstraining; volgens Hof werkt zijn methode in één studie beter dan mindfulness en meditatie. — [[0362 - Wim Hof They’re Lying To You About Disease & Inflammation!]]
 
 ## Advies
 - **Probeer meditatie, ook als je hoofd nooit stilstaat.** — Het helpt in het heden te zijn, wat angst over de toekomst en piekeren over het verleden vermindert. — [[0002 - E2 Happiness, Meditation & Weird Wins]] `37:15`
@@ -47,6 +51,11 @@ afleveringen: 26
 - **Verminder je gehechtheid aan sociale media.** — De afhankelijkheid van externe bevestiging versterkt trauma-reacties. — [[0289 - Doctor Gabor Mate I Regret My Interview With Prince Harry! The Shocking L]] `01:17:21`
 - **Neem meerdere keren per dag een paar bewuste ademhalingen.** — Het brengt je terug naar het moment en tegen achtergrondstress. — [[0289 - Doctor Gabor Mate I Regret My Interview With Prince Harry! The Shocking L]] `01:20:26`
 - **Volg het driedelige protocol voor zingeving: moraal, contemplatie, wijsheid.** — Leven naar je eigen waarden is volgens Jung de basis van geluk; contemplatie laat je default mode network denken; lezen vervangt scrollen. — [[0317 - No. 1 Happiness Expert If Your Friends Get Divorced So Will You! Single F]] `47:33`
+- **Voeg frictie toe tussen jou en impulsief eten.** — Dit haalt je uit de automatische piloot; benoemen van het gedrag kan het stoppen. — [[0333 - The Calories Expert Health Experts Are Wrong About Calories! The Surprisi]] `15:16`
+- **Plan intimiteit (geen seks) in de agenda.** — Verlaagt prestatiedruk en bouwt responsief verlangen en verbinding op. — [[0338 - The Better-Sex Doctor The Link Between Masturbating & Prostate Cancer! Th]] `28:02`
+- **Oefen mindfulness tijdens seks.** — Verbetert verlangen, opwinding en orgasme. — [[0338 - The Better-Sex Doctor The Link Between Masturbating & Prostate Cancer! Th]] `01:23:49`
+- **Geniet meer en wees meer aanwezig in je jonge jaren; focus op het proces.** — Carr's spijt over zijn 20-jarige zelf. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `01:51:04`
+- **Waardeer wie je liefhebt nu, bewust van de vergankelijkheid.** — Wie vergankelijkheid onthoudt, geniet meer en vertraagt het wegglijden. — [[0352 - The Divorce Expert 86% of People Who Divorce Remarry! Why Sex Is Causing]] `1:27:58`
 - **Neem de tijd om in het moment aanwezig te zijn en schoonheid te zien.** — Kerr leerde dit door zijn kanker; betekenis zit in beleving, niet in presteren. — [[0625 - What Do 1,500 Dying Patients Reveal About Love, Regret & The Afterlife]] `1:14:26`
 
 ## Inzichten
@@ -80,6 +89,10 @@ afleveringen: 26
 - Meditatie is leren zonder oordeel waarnemen wat er in je gebeurt; het herstelt de executieve functie die uitvalt bij emotionele overname, zeker bij mensen met veel jeugdtrauma. — [[0289 - Doctor Gabor Mate I Regret My Interview With Prince Harry! The Shocking L]] `01:16:20`
 - Je hoeft sociale media niet te verlaten maar wel je gehechtheid eraan: gebruiken zonder dat het jou gebruikt, zoals niet de reacties lezen. — [[0289 - Doctor Gabor Mate I Regret My Interview With Prince Harry! The Shocking L]] `01:17:21`
 - Contemplatie (mindfulness, gebed, stilzitten zonder telefoon) laat je default mode network werken aan wat telt. Ellen Langer, die mindfulness naar het Westen bracht, zegt dat het best werkt door op de trein je telefoon weg te leggen en uit het raam te kijken. — [[0317 - No. 1 Happiness Expert If Your Friends Get Divorced So Will You! Single F]] `52:13`
+- Afleiding tijdens seks zet opwinding en plezier omlaag als het volume van een tv. Zijn het zorgwekkende afleidingen, dan wordt het moeilijker om te reageren, te voelen en klaar te komen, en op termijn gaat het ten koste van verlangen. — [[0326 - The Orgasm Expert Women Don’t Like Penetrative Sex As Much As Men! This I]] `07:09`
+- Mindfulness verbetert seksuele functie, vooral verlangen; focus op sensaties in plaats van prestatiezorgen leidt tot meer plezier en verlangen. — [[0338 - The Better-Sex Doctor The Link Between Masturbating & Prostate Cancer! Th]] `01:23:49`
+- Als je jonger had willen zijn: geniet meer en wees meer aanwezig; hij maakte zich destijds zorgen om resultaten (graad) in plaats van proces. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `01:51:04`
+- In een studie met 540 mensen in Australië zou de Wim Hof-methode beter werken dan meditatie en mindfulness: stressresilientie en cognitief bewustzijn omhoog, ervaren stress omlaag, met maar één ronde. ⚠️ — [[0362 - Wim Hof They’re Lying To You About Disease & Inflammation!]] `1:10:16`
 - Hij ging naar ibogaine om aanwezig te zijn bij zijn zoon en vrouw omdat zijn gedachten altijd bij zijn zaken waren. — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]] `51:41`
 - Na zijn eigen diagnose (stadium 4 kanker) is Kerr niet langer bang voor het sterfproces: angst werd minder gericht op zichzelf, hij kwam tot stilstand en leerde aanwezig te zijn, wat hem schoonheid liet zien in dingen als wilgenbomen die hij decennia eerder plantte. — [[0625 - What Do 1,500 Dying Patients Reveal About Love, Regret & The Afterlife]] `1:12:52`
 - Betekenis zit in de beleving, niet in doen of presteren, zoals Frankl beschrijft: gevangenen die samen naar een zonsondergang kijken. — [[0625 - What Do 1,500 Dying Patients Reveal About Love, Regret & The Afterlife]] `1:15:27`
@@ -93,6 +106,9 @@ afleveringen: 26
 - **Vijf-zintuigen grounding**: Merk op dat sociale angst opkomt → Vraag: wat zie ik? → Vraag: wat ruik ik en wat hoor ik? → Vraag: kan ik iets proeven? → Vraag: wat voel ik op mijn huid? → Je bent weer in het heden — [[0229 - Cole Sprouse My Narcissistic Mum Sacrificed My Childhood For Fame!]] `41:33`
 - **Twee weken digitale sabbatical**: Zet de telefoon op vliegtuigmodus en laat e-mail en internet weg. → Noteer de dwang om te checken zonder eraan toe te geven. → Houd het twee weken vol; de dwang neemt af. — [[0289 - Doctor Gabor Mate I Regret My Interview With Prince Harry! The Shocking L]] `04:11`
 - **Driedelig protocol voor het vinden van zingeving**: Schrijf op wat je moreel goed en fout vindt en wat je morele onderhandelbaren zijn; maak een plan om ernaar te leven. → Contemplatie: begin met 5 minuten per dag stilzitten zonder telefoon (mindfulness, gebed, uit het raam kijken). → Wijsheid: lees 15 minuten per dag uit wijsheidsliteratuur (Stoïcijnen, Aristoteles, Bhagavad Gita, Koran, Bijbel). — [[0317 - No. 1 Happiness Expert If Your Friends Get Divorced So Will You! Single F]] `47:33`
+- **Impulsief of emotioneel eten onderbreken**: Benoem het patroon hardop bij de aanleiding, bijvoorbeeld na een zware werkdag → Plak een briefje bij de snoepkast: heb ik honger of ben ik overstuur? → Plaats een kleine barriere, zoals een slot dat je moet openen → Kijk achteraf wat de aanleiding was en bedenk een extra barriere — [[0333 - The Calories Expert Health Experts Are Wrong About Calories! The Surprisi]] `15:16`
+- **Intimiteit inplannen**: Zet intimiteit (geen seks) in de agenda. → Laat telefoons weg. → Wees samen, raak aan of kleed uit, zonder verwachting van seks. → Bouw langzaam op en herhaal om verbinding terug te krijgen. — [[0338 - The Better-Sex Doctor The Link Between Masturbating & Prostate Cancer! Th]] `28:02`
+- **Mindfulness-knuffel (Thich Nhat Hanh)**: Omhels iemand en voel dat hij of zij er is → Sluit je ogen en stel je voor dat dit de laatste keer is voor hij of zij sterft → Open je ogen en besef dat de ander nog leeft — [[0352 - The Divorce Expert 86% of People Who Divorce Remarry! Why Sex Is Causing]] `1:27:58`
 
 ## Verwant
-[[Relationships]], [[Authenticity]], [[Social media]], [[Purpose]], [[Happiness]], [[Grief]], [[Parenting]], [[Leadership]], [[Resilience]], [[Communication]], [[Trauma]], [[Exercise]], [[Creativity]], [[Mental health]], [[Self-awareness]]
+[[Relationships]], [[Authenticity]], [[Grief]], [[Purpose]], [[Trauma]], [[Happiness]], [[Social media]], [[Communication]], [[Parenting]], [[Resilience]], [[Exercise]], [[Sleep]], [[Leadership]], [[Stress]], [[Creativity]]

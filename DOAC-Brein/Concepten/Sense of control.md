@@ -17,4 +17,4 @@ afleveringen: 1
 - Agency verhoogt welzijn en beperking verhoogt angst; daarom zijn mensen bang in vliegtuigen. Planten verzorgen in verzorgingshuizen en kinderen eigen salade laten maken laat zien dat controle werkt. — [[0211 - No.1 Neuroscientist Age 30 to 50 Will Be Your Unhappiest, Here's How To F]] `16:33`
 
 ## Verwant
-[[Meaning]], [[Cognitive bias]], [[Attraction]], [[Risk]], [[Fear]], [[Emotion]], [[Common ground]], [[Choice rationalization]], [[Marketing]], [[Go and no-go response]], [[Divorce]], [[Psychologically rich life]], [[Gratitude]], [[Leadership]], [[Confidence]]
+[[Anticipation]], [[Memory]], [[Optimism bias]], [[Relationships]], [[Innovation]], [[Misinformation]], [[Exercise]], [[Optimism]], [[Risk]], [[Uncertainty]], [[Explanatory style]], [[Investing]], [[Hedonic adaptation]], [[Motivation]], [[Ageing]]

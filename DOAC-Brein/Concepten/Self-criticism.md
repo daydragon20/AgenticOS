@@ -38,4 +38,4 @@ afleveringen: 5
 - Zelfverheerlijking en een star verdedigingsmechanisme komen vaak voort uit kwetsbaarheid; toegeven dat je fouten maakt voelt als een totale instorting van het zelf. — [[0246 - 7 Life-changing Lessons From The Longest Ever Study On Health & Happiness]] `1:11:17`
 
 ## Verwant
-[[Depression]], [[Entrepreneurship]], [[Work-life balance]], [[Resilience]], [[Discipline]], [[Social media]], [[Authenticity]], [[Imposter syndrome]], [[Failure]], [[Purpose]], [[Leadership]], [[Relationships]], [[Immigration]], [[Brand building]], [[Intrinsic motivation]]
+[[Depression]], [[Work-life balance]], [[Entrepreneurship]], [[Resilience]], [[Authenticity]], [[Discipline]], [[Social media]], [[Imposter syndrome]], [[Failure]], [[Purpose]], [[Relationships]], [[Leadership]], [[Intrinsic motivation]], [[Exercise as therapy]], [[Brand building]]

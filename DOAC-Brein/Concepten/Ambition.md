@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 18
+afleveringen: 19
 ---
 # Ambition
 
-*Komt voor in 18 aflevering(en).*
+*Komt voor in 19 aflevering(en).*
 
 ## Hoe gasten het zien
 - Zeer ambitieuze mensen kunnen een soort vloek ervaren: ze zijn niet tevreden zonder de volgende berg. — [[0071 - Extremely Honest Q&A]]
@@ -68,9 +68,11 @@ afleveringen: 18
 - Als je gegrepen wordt door ambitie, blijf je steeds het volgende nastreven; je moet bewust genieten van de ervaring en die delen met vrienden en familie. — [[0216 - Sadiq Khan Why Are Police Officers Attacking Women How Safe Are We REALLY]] `1:24:07`
 - Ontevredenheid voedde zowel zijn spirituele als zijn carrièredrift; er is een gezonde en een ongezonde drijfveer. Hij wil nu ambitie richten op dienstbaarheid en zijn talenten maximaliseren. — [[0276 - Rainn Wilson I was so unhappy during The Office! (Dwight Schrute)]] `57:39`
 - Hoger mikken kost ongeveer evenveel inspanning als net iets hoger mikken dan nu, dus je kunt net zo goed groter proberen. Veel mensen houden zich in uit angst voor falen, niet uit angst voor succes. — [[0285 - Spotify Founder “Spotify Was A Stupid Idea!” How A 23 Year Old Shy, Under]] `10:29`
+- Het tegenovergestelde van dankbaarheid is wrok; Nietzsche: als je denkt dat iemand je leven heeft verpest, heb je gelijk, het ben jij. Ambitie is zelf actie ondernemen om de kloof te dichten; recht (entitlement) is denken dat het andermans probleem is. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `50:05`
+- Marihuana is volgens Carr een 'performance-inhiberend' middel dat ambitie en agency afneemt; ongeschikt voor tieners en twintigers, die juist hun energie en ambitie nodig hebben. ⚠️ — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `01:33:00`
 - Zijn nieuw-atheïsme paste bij zijn ambitie: het was volgens hem de ideale filosofie voor iemand die alleen wilde winnen en slim gevonden worden, met te veel nadruk op diploma's en inkomen. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `1:24:55`
 - Zijn drive heeft een prijs (4 dagen thuis in twee maanden) maar hij zou niets veranderen; hij heeft geen eindbestemming: 'bigger' en dan sterft hij. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `1:16:14`
 - Zijn doel voor de komende zeven jaar (Paramount-deal) is het grootste vechtsportmerk te bouwen op een niveau dat niet te kopiëren is; wie zegt dat iets niet kan, geeft hem brandstof. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `1:21:58`
 
 ## Verwant
-[[Resilience]], [[Leadership]], [[Parenting]], [[Happiness]], [[Relationships]], [[Communication]], [[Work-life balance]], [[Grief]], [[Social media]], [[Authenticity]], [[Identity]], [[Gratitude]], [[Self-awareness]], [[Creativity]], [[Entrepreneurship]]
+[[Resilience]], [[Parenting]], [[Leadership]], [[Happiness]], [[Communication]], [[Relationships]], [[Grief]], [[Authenticity]], [[Work-life balance]], [[Gratitude]], [[Identity]], [[Creativity]], [[Social media]], [[Entrepreneurship]], [[Self-awareness]]

@@ -17,4 +17,4 @@ afleveringen: 1
 - Merken en communicatie creëren verandering: niet boeddhistische monniken maar Calm en Headspace brachten meditatie bij de massa, niet de Olympische Spelen maar Nike het hardlopen, niet ashrams maar Lululemon yoga. — [[0055 - Overcoming Depression, Burnout, Anxiety and Insomnia with Dan Murray-Sert]] `01:02:00`
 
 ## Verwant
-[[Personal branding]], [[Insomnia]], [[Default mode network]], [[OKR]], [[Sleep]], [[Gratitude]], [[Omega-3]], [[Intrinsic motivation]], [[Psychedelics]], [[Ikigai]], [[Anxiety]], [[Company values]], [[Walking]], [[Entrepreneurship]], [[Imposter syndrome]]
+[[Psychedelics]], [[Relationships]], [[Intrinsic motivation]], [[Sleep]], [[Ikigai]], [[Antioxidant]], [[Personal branding]], [[Company values]], [[Anxiety]], [[Imposter syndrome]], [[OKR]], [[Nutrition]], [[Habit formation]], [[Fear of death]], [[Failure]]

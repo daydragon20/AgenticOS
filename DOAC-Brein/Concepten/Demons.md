@@ -21,4 +21,4 @@ afleveringen: 1
 - **Demonen oefenen**: Zoek gelijkgestemden in een veilige, privekamer → Praat open over wat je hebt meegemaakt en wie je bent → Of daag jezelf fysiek of psychologisch uit tot een grens → Zie het als regelmatige ontlading — [[0075 - Ant Middleton Opens Up About His Personal Demons, Being Cancelled & His S]] `09:51`
 
 ## Verwant
-[[Self-honesty]], [[Ego]], [[Meaning]], [[Purpose]], [[Longevity]], [[Personal responsibility]], [[Adrenaline and peace]], [[Leadership]], [[Mental health]], [[Spirituality]], [[Authenticity]], [[Cancel culture]], [[Trauma]], [[Victim mentality]], [[PTSD]]
+[[Comfort zone]], [[Mental health]], [[Purpose]], [[Ego]], [[Negativity]], [[Communication]], [[Courage]], [[Adrenaline and peace]], [[Authenticity]], [[PTSD]], [[Leadership]], [[Trauma]], [[Resilience]], [[Change]], [[Work-life balance]]

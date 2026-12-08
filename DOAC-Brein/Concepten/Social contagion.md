@@ -17,4 +17,4 @@ afleveringen: 1
 - Sociale besmetting: in je kring vergroot een scheiding of obesitas jouw kans daarop. Haar punt is vooral dat je mensen ontmoet op hetzelfde psychologische niveau als jij, dus kies een kring die groeit en je durft te corrigeren. ⚠️ — [[0284 - No.1 Neuroscientist Why You Should Always Look Into Someone’s Left Eye! &]] `58:11`
 
 ## Verwant
-[[Cortisol]], [[Generational trauma]], [[Purpose]], [[Accountability]], [[Intermittent fasting]], [[Sleep]], [[Neuroplasticity]], [[Epigenetics]], [[Manifestation]], [[Gut-brain axis]], [[Metacognition]], [[Neurogenesis]], [[Neuroaesthetics]], [[Myelination]], [[Intuition]]
+[[Cortisol]], [[Gut-brain axis]], [[Oxytocin]], [[Psychological priming]], [[Neuroplasticity]], [[Purpose]], [[Heart rate variability]], [[Intuition]], [[Sleep]], [[Generational trauma]], [[Myelination]], [[Accountability]], [[Epigenetics]], [[Intermittent fasting]], [[Neuroaesthetics]]

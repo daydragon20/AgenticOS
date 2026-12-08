@@ -13,4 +13,4 @@ afleveringen: 1
 - **Beperk belastingdruk bij een groot winstgevend aandeel door tijdelijk te shorten tegen de positie.** — Verlaagt risico zonder 30-35% belasting op de winst te betalen. — [[0635 - Financial Crash Expert Biggest Money Mistake You'll Make, Everyone Gets T]] `57:46`
 
 ## Verwant
-[[Token maxing]], [[Dollar-cost averaging]], [[Concentration risk]], [[Economic moat]], [[Aptitude]], [[Asset bubble]], [[Cryptocurrency]], [[Grief]], [[Credit default swap]], [[US Treasury]], [[Securitization]], [[Artificial intelligence]], [[Incentives]], [[Subprime mortgage]], [[Duopoly]]
+[[Management integrity]], [[Real estate]], [[Grief]], [[Artificial intelligence]], [[Data center]], [[Token maxing]], [[Index fund]], [[Dollar-cost averaging]], [[Aptitude]], [[US Treasury]], [[Incentives]], [[Gold]], [[Credit default swap]], [[Economic moat]], [[Concentration risk]]

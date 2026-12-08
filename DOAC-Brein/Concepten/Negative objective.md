@@ -14,4 +14,4 @@ afleveringen: 1
 - Overheden doen primair twee dingen: nationale veiligheid beschermen en welvaart vergroten. — [[0628 - 90 Million People Why Iran Is The Most Incompetent War In Human History]] `44:33`
 
 ## Verwant
-[[Democratic core]], [[Economic growth]], [[Dictatorship]], [[Deterrence]], [[Problem vs situation]], [[Levels of war]], [[Sanctions]], [[Limited vs unlimited objectives]], [[Disinformation]], [[Maritime order]], [[Alliance system]], [[Pivotal error]], [[American hubris]], [[Rules-based order]], [[Death ground]]
+[[American hubris]], [[Death ground]], [[Norms]], [[Problem vs situation]], [[Democratic core]], [[Nuclear proliferation]], [[Compounding wealth]], [[Half-court tennis]], [[Monopsony]], [[Institution building]], [[Economic growth]], [[Levels of war]], [[Disinformation]], [[Continentalism]], [[Alliance system]]

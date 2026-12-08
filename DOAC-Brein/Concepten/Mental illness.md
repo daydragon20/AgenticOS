@@ -20,4 +20,4 @@ afleveringen: 1
 - Long COVID: ruim zes à zeven maanden zonder energie en geur/smaak met hersenmist; de energieloosheid vond hij het ergst en leerde hem dat gezondheid de grootste rijkdom is. Het gaf hem ook een idee van wat klinische depressie moet zijn, al is dat niet hetzelfde als alledaagse angst. — [[0137 - Piers Morgan Dealing With Repeat Failure, Death Threats & Regrets]] `1:05:19`
 
 ## Verwant
-[[Grief]], [[Mental health]], [[Bullying]], [[Echo chamber]], [[Social media]], [[Anxiety]], [[Cancel culture]], [[Self-pity]], [[Resetting]], [[Perspective]], [[Free speech]], [[Long COVID]], [[Resilience]], [[Risk taking]], [[Personal brand]]
+[[Mental health]], [[Grief]], [[Free speech]], [[Self-awareness]], [[Parenting]], [[Echo chamber]], [[Resetting]], [[Self-pity]], [[Anxiety]], [[Resilience]], [[Risk taking]], [[Failure]], [[Self-confidence]], [[Cancel culture]], [[Perspective]]

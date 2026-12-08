@@ -26,4 +26,4 @@ afleveringen: 1
 - **Voorbereiding op een belangrijk gesprek met effective presence**: Neem een paar ademhalingen voor de kamer → Stel de intentie: menselijk verbinden en van dienst zijn → Maak je los van uitkomst en transactie → Wees nieuwsgierig naar wat uniek is aan de ander → Zeg oprecht wat je fascineert en luister actief — [[0273 - How I Manipulated The World's Richest Men “They Lost $100 Million In One]] `19:14`
 
 ## Verwant
-[[Manipulation]], [[Persistence]], [[Ego]], [[Autonomy]], [[Self-management]], [[Purpose]], [[Asset forfeiture]], [[Accountability]], [[Competitive advantage]], [[Business model]], [[Negotiation]], [[Confidence]], [[Self-compassion]], [[Wealth]], [[Emotional intelligence]]
+[[Emotional regulation]], [[Competitive advantage]], [[Public speaking]], [[Purpose]], [[Fertility]], [[Relationships]], [[Ego]], [[Credit]], [[Isolation]], [[Intuition]], [[Shadow work]], [[Asset forfeiture]], [[Parenting]], [[Self-compassion]], [[Integrity]]

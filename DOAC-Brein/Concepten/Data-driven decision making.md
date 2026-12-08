@@ -24,4 +24,4 @@ afleveringen: 2
 - Financiën zijn een input, niet de enige basis voor beslissingen; hij waardeert zijn CFO nu als beperking in plaats van als tegenstander. — [[0288 - Airbnb CEO “IT WAS SO DARK WE NEARLY DIED!”. I Was Lonely, Deeply Sad & W]] `1:13:50`
 
 ## Verwant
-[[Leadership]], [[Mentorship]], [[Intentionality]], [[Psychological safety]], [[Vulnerability]], [[Metaverse]], [[Adaptability]], [[Career development]], [[Preparation]], [[Sleep]], [[Catastrophizing]], [[Vision writing]], [[Confidence]], [[Mental health]], [[Decision making]]
+[[Leadership]], [[Mentorship]], [[Salary negotiation]], [[Cancer]], [[Mental health]], [[Peer support]], [[Relationships]], [[Feedback]], [[Exercise]], [[Communication]], [[Catastrophizing]], [[Chronic illness]], [[Intentionality]], [[Preparation]], [[Sleep]]

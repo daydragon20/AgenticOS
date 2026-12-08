@@ -17,4 +17,4 @@ afleveringen: 1
 - Bar raisers verhogen langzaam het niveau, bar lowerers verlagen het snel; negativiteit is besmettelijk, vooral bij een club waar je maar 35 tot 40% van de wedstrijden wint. — [[0263 - Frank Lampard Finally Speaks Out About What REALLY Happened At Chelsea (E]] `42:44`
 
 ## Verwant
-[[Overthinking]], [[Grief]], [[Boundaries]], [[Mental resilience]], [[Leadership]], [[Impostor syndrome]], [[Man-management]], [[Squad size]], [[Social media]], [[Authenticity]], [[Hindsight bias]], [[Recruitment]], [[Coping mechanism]], [[Team culture]], [[Fear of failure]]
+[[Comfort zone]], [[Hindsight bias]], [[Delegation]], [[Relationships]], [[Man-management]], [[Grief]], [[Boundaries]], [[Mental resilience]], [[Authenticity]], [[Parenting]], [[Squad size]], [[Leadership]], [[Team culture]], [[Recruitment]], [[Fear of failure]]

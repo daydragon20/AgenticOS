@@ -17,4 +17,4 @@ afleveringen: 1
 - De wetenschappelijke methode is: doe wat nodig is om jezelf niet voor de gek te houden. Gevoelens zijn waardevol (bron van kunst) maar wetgeving moet op objectieve data rusten. — [[0205 - Neil deGrasse Tyson DO THIS Every Morning To Find Happiness & Meaning In]] `38:58`
 
 ## Verwant
-[[Meaning]], [[Cognitive bias]], [[Science communication]], [[Progress]], [[Pop culture scaffold]], [[Cosmic perspective]], [[Racism]], [[Mortality]], [[Wisdom]], [[Passion]], [[Marriage]], [[Life extension]], [[Art]], [[Emotional intelligence]], [[Active listening]]
+[[Progress]], [[Emotion regulation]], [[Racism]], [[Polarization]], [[Wisdom]], [[Resilience]], [[Art]], [[Altruism]], [[Soundbite]], [[Stardust]], [[Mortality]], [[Science communication]], [[Effective communication]], [[Pop culture scaffold]], [[Cognitive bias]]

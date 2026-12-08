@@ -53,4 +53,4 @@ afleveringen: 12
 - Niet iedereen is gemaakt voor ondernemerschap. Wie zich afvraagt of hij ondernemer kan zijn, is het waarschijnlijk niet. Ondernemers hebben juist minder controle over hun leven door klanten en medewerkers. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]] `01:11:57`
 
 ## Verwant
-[[Purpose]], [[Social media]], [[Social comparison]], [[Relationships]], [[Depression]], [[Parenting]], [[Resilience]], [[Meaning]], [[Hedonic adaptation]], [[Intrinsic motivation]], [[Empathy]], [[Authenticity]], [[Entrepreneurship]], [[Childhood trauma]], [[Self-awareness]]
+[[Purpose]], [[Relationships]], [[Social comparison]], [[Parenting]], [[Depression]], [[Social media]], [[Resilience]], [[Intrinsic motivation]], [[Hedonic adaptation]], [[Self-awareness]], [[Authenticity]], [[Childhood trauma]], [[Entrepreneurship]], [[Empathy]], [[Meaning]]

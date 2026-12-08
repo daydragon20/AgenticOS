@@ -19,4 +19,4 @@ afleveringen: 1
 - Het belangrijkste kenmerk voor geluk en succes is kennen van je missie en jezelf; de passie moet aan iets hogers worden gekoppeld, niet aan 'je stomme kleine passie'. — [[0303 - The Man Who Followed Elon Musk Everywhere Elon's Dad Abused Him, His Tran]] `1:26:31`
 
 ## Verwant
-[[Psychological safety]], [[Culture]], [[Accountability]], [[Relationship patterns]], [[Intermittent fasting]], [[Hiring]], [[Leadership]], [[Mental health]], [[Deadline]], [[Forcing function]], [[Leadership team]], [[Bipolar disorder]], [[Empathy]], [[Mission]], [[Career]]
+[[Mission]], [[Culture]], [[Mental health]], [[Delegation]], [[Loneliness]], [[Surge]], [[Cannibalization]], [[Iteration]], [[Disruption]], [[Parenting]], [[Storytelling]], [[Bipolar disorder]], [[Cost reduction]], [[Career]], [[Psychological safety]]

@@ -1,22 +1,26 @@
 ---
 type: concept
-afleveringen: 4
+afleveringen: 6
 ---
 # Mastery
 
-*Komt voor in 4 aflevering(en).*
+*Komt voor in 6 aflevering(en).*
 
 ## Hoe gasten het zien
 - De aangeboren drang om beter te worden in iets dat ertoe doet, zoals hobbymuzikanten en amateurvoetballers laten zien. — [[0130 - The Real Trick To Long Term Motivation Daniel Pink]]
 - Diepe vaardigheid door tienduizenden uren herhaling die neurale paden bouwt. — [[0232 - Robert Greene How To Seduce Anyone, Build Confidence & Become Powerful]]
 - Een vak tot in detail beheersen zodat niemand je liefde ervoor in twijfel trekt. — [[0302 - Busta Rhymes His Death Stopped My Career! Busta Rhymes Finally Opens Up A]]
 - Je kunt decennia goed zijn in iets en wakker worden met de vraag of het je gelukkig maakt. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]]
+- Bereikbaar voor iedereen op eigen niveau, bijvoorbeeld een vakman of ouder; het draait om verbinding met je roeping, niet om roem. — [[0334 - The Manipulation Expert You're Being Manipulated!, Use Jealousy To Manipu]]
+- Haar drijfveer is niet perfectionisme maar iets volledig willen begrijpen en beheersen. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]]
 
 ## Advies
 - **Betaal mensen eerlijk en goed en bied daarbovenop autonomie, mastery en purpose in plaats van if-then beloningen voor complex werk.** — If-then beloningen vernauwen de focus; complex werk heeft een brede focus nodig. — [[0130 - The Real Trick To Long Term Motivation Daniel Pink]] `13:17`
 - **Bouw zelfvertrouwen op via echte vaardigheden en prestaties.** — Fake confidence wordt doorzien; echte komt uit wat je kunt. — [[0232 - Robert Greene How To Seduce Anyone, Build Confidence & Become Powerful]] `1:01:05`
 - **Ontdek je levenstaak en investeer je twintiger jaren in diepe vaardigheid daarin.** — Een diepe verbinding draagt je door tedium; rond je dertigste ken je je taak. — [[0232 - Robert Greene How To Seduce Anyone, Build Confidence & Become Powerful]] `1:17:46`
 - **Identificeer waar je van houdt en blijf erin tot je het beheerst.** — Dit is de basis van elk succes, ongeacht het vak, en het gaat niet om geld maar om een gevoel in je ziel. — [[0302 - Busta Rhymes His Death Stopped My Career! Busta Rhymes Finally Opens Up A]] `48:46`
+- **Probeer in je twintiger jaren avontuurlijke dingen maar met enige richting.** — Zonder samenhang levert alleen novelty niets op. — [[0334 - The Manipulation Expert You're Being Manipulated!, Use Jealousy To Manipu]] `37:08`
+- **Vind iets waarin je volledig opgaat en leer vakmanschap.** — Flow en meesterschap geven blijvend plezier, onafhankelijk van publiek of roem. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]] `1:29:06`
 
 ## Inzichten
 - Uit ongeveer 50 tot 60 jaar onderzoek: if-then beloningen werken voor simpele taken met korte horizon, maar vernauwen de focus bij complex werk dat oordeel, creativiteit en conceptueel denken vraagt. Betaal eerlijk en goed, en geef daarbovenop autonomie, mastery en purpose. — [[0130 - The Real Trick To Long Term Motivation Daniel Pink]] `12:46`
@@ -28,6 +32,17 @@ afleveringen: 4
 - Wie iets echt liefheeft en het zo beheerst dat zijn daden spreken, legt de basis voor succes; het gaat niet om geld maar om een gevoel in je ziel. — [[0302 - Busta Rhymes His Death Stopped My Career! Busta Rhymes Finally Opens Up A]] `48:46`
 - Bodybuilder Dexter Jackson verlangde dat Busta 30 dagen in Jacksonville bleef zonder partner of kinderen; hij verloor in 30 dagen ongeveer 27 pond met een eigen kok, masseur, studio en cameraman. — [[0302 - Busta Rhymes His Death Stopped My Career! Busta Rhymes Finally Opens Up A]] `1:25:03`
 - Twintig jaar lang dezelfde cyclus (schrijven, promoten in 40 landen, een jaar touren) maakt dat hij uitdaging zoekt: acteren, televisie, 'Mike zijn' in plaats van de pakman. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]] `53:25`
+- In je twintiger jaren moet je avontuur hebben maar met enige richting; probeer geen tientallen losse dingen maar enkele vaardigheden. Op dertig combineer je wat je leerde, zoals Paul Graham die van computers naar schilderen ging en daarna beide combineerde en Y Combinator oprichtte. — [[0334 - The Manipulation Expert You're Being Manipulated!, Use Jealousy To Manipu]] `37:08`
+- Greene gelooft in een vorm van gelijkheid: iedereen wordt geboren met uniek potentieel om zijn pad te volgen, maar uitkomsten zijn niet gelijk. Temple Grandin ging van bijna opgenomen worden naar dierwetenschapper. — [[0334 - The Manipulation Expert You're Being Manipulated!, Use Jealousy To Manipu]] `1:10:39`
+- Meesterschap hoeft geen roem te zijn: een tegelzetter, een zorgzame ouder kan een meester zijn als hij zijn roeping volgt en voldoening voelt. — [[0334 - The Manipulation Expert You're Being Manipulated!, Use Jealousy To Manipu]] `1:13:17`
+- Of je tevreden of ambitieus bent maakt niet uit; wat telt is liefde voor het werk, uitdaging en betekenis. Je wilt op je sterfbed niet beseffen dat je je kinderdromen nooit nastreefde. — [[0334 - The Manipulation Expert You're Being Manipulated!, Use Jealousy To Manipu]] `1:15:53`
+- De rode draad: de wereld zien zoals hij is, zonder illusies of wensen. Ook geen quick fixes voor meesterschap. — [[0334 - The Manipulation Expert You're Being Manipulated!, Use Jealousy To Manipu]] `1:38:50`
+- Judo werd haar kanaal voor sociale verbinding: omdat je fysiek communiceert, kon ze via sport contact leggen terwijl praten moeilijk was. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]] `04:47`
+- Judo trok haar omdat er geen enkele juiste manier is en je als in een puzzel of gesprek iets moet uitzoeken; mentale uitdaging hield haar vast, en de eerste overwinning gaf een verslavend gevoel dat zwemmen niet gaf. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]] `14:06`
+- Ze was bereid haar hart te laten breken door iets heel graag te willen; verlies deed echt pijn. Succes kwam uit zowel talent als de wil te winnen en het genieten van het meesteren zelf. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]] `16:12`
+- Op haar zestiende zag ze dat het einde van de ene grondtechniek het begin van een andere is, en ging ze van losse technieken uit het hoofd leren naar het combineren in een web. Zo bouwde ze haar eigen vechtstijl en filosofie. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]] `17:15`
+- Ze beschrijft 'omgekeerde ADHD': ze fixeert uren op iets (een worp, een tekening) en merkt niet dat ze moe is; dezelfde eigenschap laat haar ook jaren vastzitten op een dom ding dat ze lang geleden deed. Het drijft haar niet zozeer perfectionisme als de wil iets volledig te begrijpen. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]] `18:18`
+- Wat haar dreef was niet roem of publiek maar het proces om van niets weten tot meesterschap te komen; ze zou in een kast of arena vechten. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]] `1:28:02`
 
 ## Verwant
-[[Creativity]], [[Regret]], [[Resilience]], [[Mentorship]], [[Fatherhood]], [[Persistence]], [[Autonomy]], [[Purpose]], [[Failure resume]], [[If-then reward]], [[Chronotype]], [[Mimicry]], [[Self-compassion]], [[Counterfactual thinking]], [[Leadership]]
+[[Creativity]], [[Resilience]], [[Purpose]], [[Regret]], [[Narcissism]], [[Body language]], [[Confidence]], [[Depression]], [[Grief]], [[Fatherhood]], [[Mentorship]], [[Therapy]], [[Social media]], [[Pitching]], [[Circadian rhythm]]

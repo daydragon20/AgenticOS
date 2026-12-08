@@ -15,4 +15,4 @@ afleveringen: 2
 - AI kan volgens Jiang niet doorgroeien naar AGI als ketens breken en wordt dan een controleraster in plaats van een middel tegen schaarste, ziekte of klimaat. Steven merkt op dat toenemende surveillance sowieso al gaande is. ⚠️ — [[0615 - Professor Jiang Three Predictions On the Collapse of the World Order]] `1:40:53`
 
 ## Verwant
-[[Geopolitics]], [[Artificial intelligence]], [[Parenting]], [[Meaning]], [[Therapy]], [[Immigration]], [[Grief]], [[Nuclear deal]], [[Iraq War]], [[Patriotism]], [[Gratitude]], [[Leadership]], [[Mystical experience]], [[Empathy]], [[Christianity]]
+[[Geopolitics]], [[Artificial intelligence]], [[Parenting]], [[Christianity]], [[Grief]], [[Nuclear deal]], [[Patriotism]], [[Iraq War]], [[Self-awareness]], [[Fatherhood]], [[Leadership]], [[Childhood trauma]], [[Automation]], [[Resilience]], [[Humility]]

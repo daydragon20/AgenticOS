@@ -56,4 +56,4 @@ afleveringen: 8
 - **Visualisatie van het proces**: Ga zitten en sluit je ogen. → Zie jezelf het proces uitvoeren (bewegen, spreken, energie). → Zie geen applaus of uitslag. — [[0119 - Jay Shetty The 3 Simple Things A Happy Life Needs]] `47:35`
 
 ## Verwant
-[[Resilience]], [[Leadership]], [[Purpose]], [[Self-esteem]], [[Identity]], [[Vulnerability]], [[Limiting belief]], [[Strengths]], [[Trust]], [[Growth mindset]], [[Personal responsibility]], [[Sleep]], [[Entrepreneurship]], [[Addiction]], [[Work-life balance]]
+[[Resilience]], [[Leadership]], [[Purpose]], [[Self-esteem]], [[Limiting belief]], [[Growth mindset]], [[Vulnerability]], [[Trust]], [[Identity]], [[Strengths]], [[Sleep]], [[Work-life balance]], [[Entrepreneurship]], [[Personal responsibility]], [[Addiction]]

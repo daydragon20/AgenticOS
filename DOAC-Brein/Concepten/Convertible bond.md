@@ -14,4 +14,4 @@ afleveringen: 1
 - Zijn schuldpositie: ~$6,5 mrd converteerbare schuld en ~$15 mrd preferred stock, tegenover ~$58 mrd aan activa; Bitcoin kan volgens hem tot $5.000 zakken en het bedrijf blijft overgecollateraliseerd. ⚠️ — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]] `1:23:48`
 
 ## Verwant
-[[Social environment]], [[Engineering]], [[Free market]], [[Purpose]], [[Bitcoin]], [[Digital transformation]], [[Compound interest]], [[Inflation]], [[Creativity]], [[Credibility]], [[Diminishing returns]], [[Artificial intelligence]], [[Scarcity]], [[Fiat currency]], [[Abundance]]
+[[Preferred stock]], [[Purpose]], [[Engineering]], [[Real estate]], [[Exercise]], [[Artificial intelligence]], [[First-mover advantage]], [[Credibility]], [[Social environment]], [[Digital transformation]], [[S-curve]], [[Time horizon]], [[Attitude]], [[Free market]], [[Capital asset]]

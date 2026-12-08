@@ -38,4 +38,4 @@ afleveringen: 3
 - **Arm-oefening (geloof maakt flexibeler)**: Strek je rechterarm en draai hem achter je zo ver als kan; let op waar hij komt. → Sluit je ogen en zeg tegen je geest dat de arm een derde verder gaat; stel je spieren soepel voor, als gekookte pasta. → Open je ogen en draai opnieuw; merk dat je verder komt. — [[0282 - The No.1 Celebrity Therapist The WEIRD Trick To Get Your Sex Life Back, F]] `12:27`
 
 ## Verwant
-[[Self-esteem]], [[Addiction]], [[Habit]], [[Belief]], [[Self-talk]], [[Identity]], [[Emotional eating]], [[Limiting belief]], [[Active listening]], [[Cognitive reframing]], [[Responsibility]], [[Hardwired behavior]], [[Emotional regulation]], [[Perfectionism]], [[Attachment style]]
+[[Habit]], [[Addiction]], [[Self-esteem]], [[Belief]], [[Emotional regulation]], [[Visualization]], [[Limiting belief]], [[Parenting]], [[Perfectionism]], [[Self-talk]], [[Cognitive reframing]], [[Connection]], [[Attachment style]], [[Responsibility]], [[Depression]]

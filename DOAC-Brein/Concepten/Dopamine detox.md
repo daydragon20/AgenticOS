@@ -19,4 +19,4 @@ afleveringen: 1
 - **Dopamine detox**: Kies een moment na een zware werkperiode. → Geen muziek, telefoon, internet of andere stimulatie. → Doe alleen eenvoudige dingen (praten, koffie drinken). → Weersta de drang om notificaties te checken. → Duur: een paar uur tot anderhalve dag. — [[0095 - How To Build A Following Of 10 Million + Mrwhosetheboss]] `1:06:58`
 
 ## Verwant
-[[Purpose]], [[People pleasing]], [[Retention]], [[Sleep]], [[Gratitude]], [[Materialism]], [[Time management]], [[Hedonic adaptation]], [[Bullying]], [[Work smart]], [[Career decisions]], [[Social media]], [[Long-distance relationship]], [[Authenticity]], [[Career exploration]]
+[[Marathon vs sprint]], [[People pleasing]], [[Long-distance relationship]], [[Purpose]], [[Relationships]], [[Audience feedback]], [[Loneliness]], [[Sponsorship]], [[Hedonic adaptation]], [[Sleep]], [[Authenticity]], [[Career exploration]], [[Storytelling]], [[Data-driven decisions]], [[Friendship]]

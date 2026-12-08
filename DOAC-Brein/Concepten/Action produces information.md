@@ -17,4 +17,4 @@ afleveringen: 1
 - Het eerste prototype van zijn bitcoin-app bleek meteen verkeerd gebouwd; juist door te bouwen wist hij wat het volgende moest zijn. — [[0161 - Coinbase Founder The Crazy Journey Of Building A $100 Billion Company Bri]] `46:50`
 
 ## Verwant
-[[Scaling]], [[Disagreeableness]], [[Risk tolerance]], [[Vulnerability]], [[Cryptocurrency]], [[Layoff]], [[Inflation]], [[Hiring]], [[Leadership]], [[Fear-based motivation]], [[Resource allocation]], [[Intrinsic motivation]], [[Failure tolerance]], [[Network]], [[Innovation]]
+[[Fame]], [[Delegation]], [[Relationships]], [[Innovation]], [[Executive coaching]], [[Intrinsic motivation]], [[Founder-led company]], [[Media literacy]], [[Validation]], [[Communication]], [[Motivation]], [[Fundraising]], [[Parenting]], [[Authenticity]], [[Scaling]]

@@ -14,4 +14,4 @@ afleveringen: 1
 - Arbeiders hebben vrijwel nooit meer macht dan eigenaren; als op een vacature 400 mensen reageren, hoeft de werkgever het loon niet te verhogen. Wie gelooft dat zijn loon gelijk staat aan zijn waarde, helpt rijken rijker te worden. — [[0587 - Death of the Middle Class Billionaire vs Entrepreneur DEBATE - Daniel Pri]] `19:16`
 
 ## Verwant
-[[Baby bond]], [[Competition]], [[Regulation trade-offs]], [[K-shaped economy]], [[Hiring]], [[Marginal productivity theory]], [[Middle class]], [[Sovereign wealth fund]], [[Artificial intelligence]], [[Innovation]], [[Monopoly]], [[Personal agency]], [[Ergodicity]], [[Human flourishing]], [[Universal basic income]]
+[[Competition]], [[Optionality]], [[Innovation]], [[Artificial intelligence]], [[Baby bond]], [[K-shaped economy]], [[Sovereign wealth fund]], [[Minimum wage]], [[Ownership]], [[Automation]], [[Regulation trade-offs]], [[Marginal productivity theory]], [[Compound interest]], [[Privilege]], [[Neoliberalism]]

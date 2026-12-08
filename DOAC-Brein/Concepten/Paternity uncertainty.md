@@ -13,4 +13,4 @@ afleveringen: 1
 - Mensen verbergen ovulatie; dat stimuleert paarbinding, vermindert rivaliteit tussen vrouwen en maakt iedereen een beetje belanghebbend bij kinderen omdat vaderschap onzeker is. — [[0609 - Testosterone Expert The Truth About DAD BOD & Why Women Find Fathers More]] `1:01:25`
 
 ## Verwant
-[[Cortisol]], [[Monogamy]], [[Facultative adaptation]], [[Relationship satisfaction]], [[Mentalizing network]], [[Neuroplasticity]], [[Sleep hygiene]], [[Testosterone]], [[Fatherhood]], [[Alloparenting]], [[Brain age]], [[Validation]], [[Fertility rate]], [[Matrescence]], [[Postpartum depression]]
+[[Cortisol]], [[Oxytocin]], [[Neuroplasticity]], [[Validation]], [[Postpartum depression]], [[Mentalizing network]], [[Gray matter]], [[Fatherhood]], [[Conflict resolution]], [[Sleep hygiene]], [[Testosterone]], [[Facultative adaptation]], [[Alloparenting]], [[Dad bod]], [[Parental leave]]

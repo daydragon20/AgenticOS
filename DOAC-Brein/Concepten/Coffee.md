@@ -39,4 +39,4 @@ afleveringen: 3
 - Koffiehuizen in Londen vanaf 1652 vervingen de dagelijkse zwakke bier (veel mensen waren bijna altijd een beetje dronken) door een stimulerende drank, wat een grote productiviteits- en cultuurverschuiving gaf. Lloyd's of London begon als koffiehuis. De gast stelt dat zelf als verhaal, niet als bewezen causaal verband. ⚠️ — [[0300 - The Coffee Expert The Surprising Link Between Coffee, Mental Health, Depr]] `55:35`
 
 ## Verwant
-[[Gut microbiome]], [[Artificial sweetener]], [[Plant diversity]], [[Ultra-processed food]], [[Circadian rhythm]], [[Fermented food]], [[Epidemiology]], [[Personalized nutrition]], [[Calorie counting]], [[Depression]], [[Sleep]], [[Intermittent fasting]], [[Vitamin supplement]], [[Probiotics]], [[Gut-brain axis]]
+[[Gut microbiome]], [[Circadian rhythm]], [[Artificial sweetener]], [[Epidemiology]], [[Fermented food]], [[Plant diversity]], [[Personalized nutrition]], [[Calorie counting]], [[Depression]], [[Ultra-processed food]], [[Sleep]], [[Gut-brain axis]], [[Exercise]], [[Glucose spike]], [[Ketogenic diet]]

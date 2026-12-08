@@ -16,4 +16,4 @@ afleveringen: 1
 - Zijn eerste contract bleek eigendom van een maffiaman. Zijn moeder zag hem in Sicilie honger lijden terwijl hij zei dat hij gewoon van voetbal hield; daar was voetbal een droom om aan de werkelijkheid te ontsnappen. — [[0105 - Patrice Evra Learning How To Cry Saved My Life]] `45:53`
 
 ## Verwant
-[[Authority]], [[Pressure]], [[Child sexual abuse]], [[Racism]], [[Identity]], [[Vulnerability]], [[Relaties & liefde]], [[Leadership]], [[Forgiveness]], [[Mental health]], [[Emotional intelligence]], [[Active listening]], [[Shame]], [[Fatherhood]], [[Toxic masculinity]]
+[[Forgiveness]], [[Authority]], [[Child sexual abuse]], [[Mental health]], [[Technologie & AI]], [[Communicatie & invloed]], [[Racism]], [[Self-care]], [[Psychologie & gedrag]], [[Relaties & liefde]], [[Fatherhood]], [[Conflict resolution]], [[Safe space]], [[Leadership]], [[Trauma]]

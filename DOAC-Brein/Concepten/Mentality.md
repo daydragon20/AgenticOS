@@ -16,4 +16,4 @@ afleveringen: 1
 - Bij Liverpool zocht hij goedkeuring van Gerrard en Carragher (lokale legendes met strenge normen) meer dan van de manager; één slechte aanname volstond voor een afkeurende blik en spelers werden in één training afgeschreven. — [[0196 - Peter Crouch Opens Up About His Dark Times & Crying Himself To Sleep]] `46:41`
 
 ## Verwant
-[[Purpose]], [[Accountability]], [[Pressure]], [[Management style]], [[Sleep]], [[Leadership]], [[Confidence]], [[Locker room culture]], [[Retirement]], [[Bullying]], [[Social media]], [[Authenticity]], [[Anxiety]], [[Self-deprecating humor]], [[Support network]]
+[[Men's mental health]], [[Purpose]], [[Belief]], [[Defense mechanism]], [[Sleep]], [[Authenticity]], [[Leadership]], [[Retirement]], [[Anxiety]], [[Resilience]], [[Self-deprecating humor]], [[Support network]], [[Work-life balance]], [[Confidence]], [[Structure]]

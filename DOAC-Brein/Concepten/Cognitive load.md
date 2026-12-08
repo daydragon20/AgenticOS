@@ -18,4 +18,4 @@ afleveringen: 1
 - **Drie signalen van liegen**: Weinig of dubbelzinnige informatie → Weinig verifieerbare details → Zichtbare cognitieve inspanning (langzaam praten, 'eh', frons) — [[0613 - Can You Spot A Psychopath In 5 Seconds The Science Of Dark Personalities]] `10:20`
 
 ## Verwant
-[[Callous-unemotional traits]], [[Duchenne smile]], [[Confidence versus competence]], [[Boundaries]], [[Open-ended question]], [[Psychopathy]], [[Negotiation]], [[Leadership]], [[Fundamental attribution error]], [[Gaslighting]], [[Reward sensitivity]], [[Deception detection]], [[Social connection]], [[Grandiose narcissism]], [[Agreeableness]]
+[[Confidence versus competence]], [[Grandiose narcissism]], [[Sadism]], [[Machiavellianism]], [[Duchenne smile]], [[Fundamental attribution error]], [[Communication]], [[Social connection]], [[Deception detection]], [[Boundaries]], [[Narcissism]], [[Callous-unemotional traits]], [[Parenting]], [[Gaslighting]], [[Leadership]]

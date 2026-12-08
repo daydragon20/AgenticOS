@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 16
+afleveringen: 18
 ---
 # ADHD
 
-*Komt voor in 16 aflevering(en).*
+*Komt voor in 18 aflevering(en).*
 
 ## Hoe gasten het zien
 - Vroege diagnose Asperger; hij is blij dat hij niet medicatie of speciale programma's kreeg. — [[0152 - Example The Dark Side Of Money & Fame]]
@@ -22,6 +22,7 @@ afleveringen: 16
 - Amen noemt ADD/ADHD hetzelfde, deels genetisch, met onderactieve prefrontale cortex; hij onderscheidt subtypes zoals overfocused add. — [[0294 - The ADHD Doctor “I’ve Scanned 250,000 Brains” You (Steven Bartlett) Have]]
 - Aandachtsregulatiestoornis waarin de prefrontale 'dirigent' ruis niet dempt en focus niet versterkt; bij vrouwen vaak laat herkend. — [[0304 - Mel Robbins Saying These 2 Words Will Fix Your Anxiety! The New Trick For]]
 - Neemt toe; mensen met ADHD ontwikkelen vaker obesitas. — [[0319 - Harvard Psychiatrist THIS Food Is Causing The Mental Health Crisis! - Chr]]
+- Door Brecka omschreven als attention overload (een overactieve geest) in plaats van tekort aan aandacht. — [[0344 - World No. 1 Biohacking Expert I Tested 100,000 People's DNA. This Diet Wi]]
 
 ## Advies
 - **Als je iets vergeet of verprutst, maak het niet erger door jezelf te straffen.** — Zelfkastijding bovenop een slecht moment maakt het alleen zwaarder (zij vergat haar ADHD-medicatie in Frankrijk mee te nemen). — [[0181 - Maisie Williams The Painful Past Of A Game Of Thrones Star]] `1:44:25`
@@ -34,6 +35,7 @@ afleveringen: 16
 - **Controleer 's nachts en overdag of je kind door de mond of hoorbaar ademt, en pak het aan.** — Hoorbaar ademen en mondademen gaan samen met slechte slaap, ADHD-achtige klachten en astma. — [[0279 - The Breathing Expert Breathing Through Your Mouth Can Cause ADHD, Diabete]] `45:58`
 - **Laat je testen op ADHD als je levenslang zoiets herkent.** — Verklaart jarenlang gevoel van defect en voorkomt behandeling van alleen angst. — [[0304 - Mel Robbins Saying These 2 Words Will Fix Your Anxiety! The New Trick For]] `1:07:26`
 - **Gebruik systemen en gewoonten om ADHD te ondersteunen.** — Aangepakt ADHD voorkomt angst. — [[0304 - Mel Robbins Saying These 2 Words Will Fix Your Anxiety! The New Trick For]] `1:13:10`
+- **Als je ADHD hebt of niet kunt stilzitten, mediteer door je aandacht zo snel mogelijk te laten rennen.** — Een kind rent tot het wil zitten; dit gebruikt dat principe. — [[0331 - The Male Psychology Doctor “There Is A Crisis Going On With Men!, “We’ve]] `58:17`
 
 ## Inzichten
 - Sinek heeft ADHD, leest nauwelijks boeken en leert door te luisteren en vragen te stellen; zo vereenvoudigt hij complexe ideeën voor anderen, wat hij als kracht van zijn boeken ziet. Hij hoopt dat zijn eerlijkheid hierover lezers die moeite met lezen hebben minder schuldig laat voelen. — [[0145 - Simon Sinek The Number One Reason Why You’re Not Succeeding]] `1:23:03`
@@ -78,6 +80,11 @@ afleveringen: 16
 - Meisjes met ADHD vertonen symptomen rond 12 jaar, in dromerige, onoplettende en rommelige vorm; vroeger werden alleen jongens bestudeerd, dus een 'verloren generatie' vrouwen werd niet gediagnosticeerd en kreeg angst. ⚠️ — [[0304 - Mel Robbins Saying These 2 Words Will Fix Your Anxiety! The New Trick For]] `1:11:37`
 - Niet-gediagnosticeerde ADHD leidt vaak tot angst; Robbins werd jarenlang voor angst behandeld zonder de oorzaak aan te pakken. — [[0304 - Mel Robbins Saying These 2 Words Will Fix Your Anxiety! The New Trick For]] `1:13:10`
 - Volgens Gabor Maté kan ADHD samenhangen met chaotische jeugd: je leert uitschakelen als bescherming en tegelijk hypervigilant blijven. ⚠️ — [[0304 - Mel Robbins Saying These 2 Words Will Fix Your Anxiety! The New Trick For]] `1:17:53`
+- Voor ADHD werkt omgekeerd: laat de geest zo snel mogelijk werken tot hij moe wordt en vanzelf gaat zitten, in plaats van hem te laten vertragen. — [[0331 - The Male Psychology Doctor “There Is A Crisis Going On With Men!, “We’ve]] `57:46`
+- ADD en ADHD zijn volgens Brecka geen aandachtstekort maar attention overload, een overactieve geest; stimulerende middelen zoals Adderall stimuleren het zenuwstelsel in plaats van de geest te kalmeren. ⚠️ — [[0344 - World No. 1 Biohacking Expert I Tested 100,000 People's DNA. This Diet Wi]] `06:42`
+
+## Protocollen
+- **Meditatie voor ADHD (geluiden snel horen)**: Ga in een drukke kantine zitten → Luister naar zoveel mogelijk geluiden, zo snel mogelijk, zonder inhoud van gesprekken → Versnel (10 geluiden in 3 seconden) → Wacht tot de geest moe wordt en vanzelf rust — [[0331 - The Male Psychology Doctor “There Is A Crisis Going On With Men!, “We’ve]] `58:17`
 
 ## Verwant
-[[Trauma]], [[Depression]], [[Sleep]], [[Addiction]], [[Loneliness]], [[Creativity]], [[Anxiety]], [[Happiness]], [[Relationship]], [[Stress]], [[Self-awareness]], [[Parenting]], [[Authenticity]], [[Communication]], [[Meditation]]
+[[Trauma]], [[Loneliness]], [[Sleep]], [[Addiction]], [[Depression]], [[Anxiety]], [[Creativity]], [[Happiness]], [[Self-awareness]], [[Parenting]], [[Relationship]], [[Stress]], [[Authenticity]], [[Meditation]], [[Breathwork]]

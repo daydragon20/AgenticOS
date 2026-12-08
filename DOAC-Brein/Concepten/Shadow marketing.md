@@ -17,4 +17,4 @@ afleveringen: 1
 - De meest impactvolle marketing was onzichtbaar en vroeg in het leven van het merk: zaadjes planten die het publiek niet bewust opmerkt, in plaats van opdringerige reclame later. — [[0199 - Charlie Sloth From Homeless, To Fire In The Booth, To An £800 Million Bus]] `1:25:20`
 
 ## Verwant
-[[Intellectual property]], [[Team building]], [[Role model]], [[Branding]], [[Integrity]], [[Visualisation]], [[Self-belief]], [[Growth mindset]], [[Workaholism]], [[Imposter syndrome]], [[Class]], [[Delegation]], [[Creativiteit]], [[Reputation]], [[Work-life balance]]
+[[Audience understanding]], [[Delegation]], [[Self-belief]], [[Class]], [[Integrity]], [[Ownership]], [[Growth mindset]], [[Imposter syndrome]], [[Reputation]], [[Resilience]], [[Work-life balance]], [[Workaholism]], [[Team building]], [[Intellectual property]], [[Role model]]

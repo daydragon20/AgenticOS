@@ -28,4 +28,4 @@ afleveringen: 8
 - AI-tools kunnen een bruikbaar startprogramma geven, maar persoonlijke begeleiding is juist weer populair omdat informatie nooit het probleem was; mensen betalen voor verbinding, verantwoording, echte verhalen en bewezen ervaring. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `1:56:40`
 
 ## Verwant
-[[Parenting]], [[Leadership]], [[Relationships]], [[Communication]], [[Vulnerability]], [[Sleep]], [[Entrepreneurship]], [[Happiness]], [[Feedback]], [[Social media]], [[Stress]], [[Hiring]], [[Mental health]], [[Authenticity]], [[Work-life balance]]
+[[Parenting]], [[Relationships]], [[Leadership]], [[Communication]], [[Feedback]], [[Sleep]], [[Vulnerability]], [[Happiness]], [[Entrepreneurship]], [[Stress]], [[Social media]], [[Mental health]], [[Authenticity]], [[Resilience]], [[Work-life balance]]

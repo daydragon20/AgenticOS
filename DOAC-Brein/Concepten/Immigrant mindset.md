@@ -18,4 +18,4 @@ afleveringen: 2
 - Het hustle-verhaal (stage, sneakerwinkel, vergaderruimtes binnendringen) komt voort uit haar vluchtelingenachtergrond en is de echte reden dat ze nu waar is. — [[0264 - Rita Ora “I Lived With Constant Anxiety”…After Being Signed By Jay-Z At 1]] `1:16:41`
 
 ## Verwant
-[[Fear of loss]], [[Therapy]], [[Consistency]], [[Authenticity]], [[Attachment style]], [[Work ethic]], [[Social responsibility]], [[Scaling]], [[Personal branding]], [[Creator economy]], [[Role models]], [[Boundaries]], [[Marriage]], [[Intrinsic motivation]], [[Money psychology]]
+[[Consistency]], [[Authenticity]], [[Attachment style]], [[Fear of loss]], [[Therapy]], [[Work ethic]], [[Creator economy]], [[Fame]], [[Intrinsic motivation]], [[Real estate]], [[Social responsibility]], [[Double standard]], [[Boundaries]], [[Gender bias]], [[Scaling]]

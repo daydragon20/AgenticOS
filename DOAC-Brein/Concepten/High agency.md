@@ -19,4 +19,4 @@ afleveringen: 1
 - 'Hoe moeilijk kan het zijn' is een levensmantra met naïviteit; hij zou nooit meer een softwarebedrijf beginnen als hij had geweten hoe moeilijk het is. — [[0306 - Casey Neistat (The Untold Story) I was a homeless dad at 15 & had $200k d]] `1:15:06`
 
 ## Verwant
-[[Persistence]], [[Self-efficacy]], [[Daily vlog]], [[Management]], [[Compounding]], [[Creativity]], [[Social media]], [[Authenticity]], [[Hustle]], [[Entrepreneurship]], [[Fame]], [[Validation seeking]], [[Patience]], [[Plan B]], [[Luck]]
+[[Fame]], [[Self-efficacy]], [[Plan B]], [[Authenticity]], [[Parenting]], [[Creativity]], [[Originality]], [[Hustle]], [[Privilege]], [[Management]], [[Failure]], [[Compounding]], [[Happiness]], [[Entrepreneurship]], [[Validation seeking]]

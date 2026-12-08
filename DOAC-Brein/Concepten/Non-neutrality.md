@@ -14,4 +14,4 @@ afleveringen: 1
 - Elk gedrag steunt of ondermijnt je waarden (principe van niet-neutraliteit); Holmes beoordeelt alcohol vanuit dat perspectief. — [[0313 - The Fitness Scientist Even A Little Alcohol Is Hurting Your Health!, Late]] `53:18`
 
 ## Verwant
-[[Social jet lag]], [[Cortisol]], [[Protein]], [[Melatonin]], [[Psychological safety]], [[Sleep regularity]], [[Caffeine]], [[Intermittent fasting]], [[Longevity]], [[Alcohol]], [[Parasympathetic nervous system]], [[Time-restricted eating]], [[Gratitude]], [[Chronotype]], [[Sleep]]
+[[Cortisol]], [[Oxytocin]], [[Circadian rhythm]], [[Alcohol]], [[Mental health]], [[Shift work]], [[Sedentary behavior]], [[Heart rate variability]], [[Polarized training]], [[Melatonin]], [[Motivation]], [[Sleep]], [[Discipline equation]], [[Leadership]], [[Psychological safety]]

@@ -1,19 +1,21 @@
 ---
 type: concept
-afleveringen: 4
+afleveringen: 5
 ---
 # Polarization
 
-*Komt voor in 4 aflevering(en).*
+*Komt voor in 5 aflevering(en).*
 
 ## Hoe gasten het zien
 - Bewust een mening hebben waardoor een deel je haat en een deel je trouw volgt; je hebt maar tien mensen nodig. — [[0120 - James Smith How To Create The Life You’ve Always Wanted]]
 - Mensen racen naar de extremen; Bilyeu pleit voor ontmoeting in het midden met respect en waardering van verschillen. — [[0146 - Tom Bilyeu From Broke & Sleeping On The Floor To A $1 Billion Business]]
 - Links-rechts-binair denken en cancel culture, door Brooke 'collectieve sabotage' genoemd, belemmert nuance. — [[0160 - Victimhood & Self-sabotage Is Destroying The World In 2022 Africa Brooke]]
 - Binair denken (voor of tegen) is lui; bijna alles ligt op een spectrum. — [[0205 - Neil deGrasse Tyson DO THIS Every Morning To Find Happiness & Meaning In]]
+- Door duidelijk ergens voor te staan creëer je vrienden en vijanden die je verdedigen en dus investeren in je; je krijgt invloed. — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]]
 
 ## Advies
 - **Zoek het midden in conflicten en waardeer het verschil.** — De wrijving tussen verantwoordelijkheids- en empathietypes is waardevol en nodig. — [[0146 - Tom Bilyeu From Broke & Sleeping On The Floor To A $1 Billion Business]] `49:28`
+- **Neem een duidelijk standpunt in en blijf consistent.** — Voorstanders verdedigen je en investeren in je; inconsistentie kost invloed. — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]] `1:47:56`
 
 ## Inzichten
 - Op sociale media heb je tien seconden aandacht; polariseren zorgt dat mensen je onthouden. Hij hoeft maar tien mensen die zaken met hem doen. — [[0120 - James Smith How To Create The Life You’ve Always Wanted]] `20:03`
@@ -30,6 +32,8 @@ afleveringen: 4
 - Als je dezelfde dingen gelooft als iedereen om je heen zijn het misschien niet jouw overtuigingen; ze komen uit je samenleving. Vragen stellen helpt een script of 'trance' te doorbreken. — [[0160 - Victimhood & Self-sabotage Is Destroying The World In 2022 Africa Brooke]] `1:36:33`
 - Een wetenschapper kijkt naar alle kanten van een kwestie, niet naar twee. Binair denken is intellectueel lui omdat bijna alles op een spectrum ligt. — [[0205 - Neil deGrasse Tyson DO THIS Every Morning To Find Happiness & Meaning In]] `27:00`
 - Meningen op sociale media worden aangevallen; ruimte voor een gesprek met verschillende meningen is nodig. Een land met E pluribus unum is een land waar verschil gevierd wordt; allemaal hetzelfde heet dictatuur. — [[0205 - Neil deGrasse Tyson DO THIS Every Morning To Find Happiness & Meaning In]] `28:05`
+- Power of polarity: wie voor iets staat creëert vijanden én vrienden; vrienden verdedigen je en vallen daardoor dieper in vertrouwen. Inconsistentie (zoals een vriend met wisselende LinkedIn-standpunten over alcohol) kost invloed. — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]] `1:47:56`
+- Op YouTube trekken polariserende reacties meer engagement, en platforms belonen dat. Jane (oprichter van het merk 'Dermal', spelling uit transcript) zei: je moet 80% tegen je in het harnas jagen om je 20% te krijgen; liefde of haat betekent dat mensen in de vertrouwensfase zitten. — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]] `1:52:06`
 
 ## Verwant
-[[Personal responsibility]], [[Resilience]], [[Personal branding]], [[Anxiety]], [[Cancel culture]], [[Happiness]], [[Attachment style]], [[Passion]], [[Social media]], [[Victimhood]], [[Self-awareness]], [[Expectation]], [[Calorie deficit]], [[Income satiety]], [[Consistency]]
+[[Personal responsibility]], [[Resilience]], [[Personal branding]], [[Anxiety]], [[Attachment style]], [[Happiness]], [[Cancel culture]], [[Self-awareness]], [[Victimhood]], [[Social media]], [[Passion]], [[Trauma]], [[Labeling theory]], [[Mortality]], [[Brazilian jiu-jitsu]]

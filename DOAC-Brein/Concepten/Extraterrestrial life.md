@@ -26,4 +26,4 @@ afleveringen: 2
 - Als aliens lichtjaren kunnen reizen, zijn ze zo ver voor op ons dat ontvoering of een toevallige foto belachelijk is: ze zouden niet in ons geïnteresseerd zijn, zoals wij geen mier ontvoeren. — [[0607 - Are We Living In A Simulation The Physics That Proves We Might Be]] `1:14:25`
 
 ## Verwant
-[[Multiverse]], [[Simulation hypothesis]], [[Big Bang]], [[Meaning of life]], [[Cognitive bias]], [[Dark matter]], [[Event horizon]], [[Pay it forward]], [[Scaling laws]], [[Psychedelics]], [[Dark energy]], [[Belief system]], [[Black hole]], [[Time dilation]], [[Exoplanet]]
+[[Meaning of life]], [[Multiverse]], [[Simulation hypothesis]], [[Big Bang]], [[Psychedelics]], [[Exponential growth]], [[Tidal force]], [[Space law]], [[Time dilation]], [[Exoplanet]], [[Event horizon]], [[Escape velocity]], [[Scaling laws]], [[Surface tension]], [[Photosynthesis]]

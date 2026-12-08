@@ -3,10 +3,10 @@ type: thema
 ---
 # Leiderschap & management
 
-76 afleveringen.
+85 afleveringen.
 
 ## Kernconcepten
-[[Resilience]], [[Leadership]], [[Work-life balance]], [[Company culture]], [[Entrepreneurship]], [[Grief]], [[Hiring]], [[Delegation]], [[Purpose]], [[Authenticity]], [[Failure]], [[Imposter syndrome]], [[Focus]], [[Parenting]], [[Loneliness]], [[Remote work]], [[Burnout]], [[Self-awareness]], [[Social media]], [[Creativity]], [[Identity]], [[Vulnerability]], [[Innovation]], [[Mentorship]], [[Storytelling]], [[Anxiety]], [[Team culture]], [[Mental health]], [[Risk taking]], [[Empathy]], [[Happiness]], [[Depression]], [[Decision making]], [[Trust]], [[Perfectionism]], [[Fear of failure]], [[Competition]], [[Comfort zone]], [[Social connection]], [[Addiction]]
+[[Resilience]], [[Leadership]], [[Work-life balance]], [[Company culture]], [[Entrepreneurship]], [[Hiring]], [[Grief]], [[Loneliness]], [[Authenticity]], [[Purpose]], [[Delegation]], [[Imposter syndrome]], [[Failure]], [[Parenting]], [[Remote work]], [[Focus]], [[Social media]], [[Burnout]], [[Empathy]], [[Identity]], [[Vulnerability]], [[Self-awareness]], [[Storytelling]], [[Anxiety]], [[Creativity]], [[Team culture]], [[Innovation]], [[Risk taking]], [[Mentorship]], [[Trust]], [[Mental health]], [[Perfectionism]], [[Artificial intelligence]], [[Happiness]], [[Depression]], [[Decision making]], [[Community]], [[Addiction]], [[Trauma]], [[Fear of failure]]
 
 ## Afleveringen
 - [[0628 - 90 Million People Why Iran Is The Most Incompetent War In Human History]]
@@ -20,6 +20,15 @@ type: thema
 - [[0599 - Why Are You Still Letting Fear Control Your Future]]
 - [[0597 - Will AI Take Your Job Before 2030 OpenAI Whistleblower's Warning!]]
 - [[0583 - Bruno Fernandes Roy Keane Twisted My Words. They Offered Me £200M, I Said]]
+- [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]]
+- [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]]
+- [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]]
+- [[0350 - Nuclear War Expert 72 Minutes To Wipe Out 60% Of Humans, In The Hands Of]]
+- [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]]
+- [[0336 - George Heaton (Represent Founder) From My Garden Shed To $100m Business E]]
+- [[0329 - The Narcissism Doctor 1 In 6 People Are Narcissists!, Are Narcissists Bet]]
+- [[0325 - Hinge Dating App CEO Everyone Said Hinge Was A TERRIBLE idea! The 7 Love]]
+- [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]]
 - [[0303 - The Man Who Followed Elon Musk Everywhere Elon's Dad Abused Him, His Tran]]
 - [[0288 - Airbnb CEO “IT WAS SO DARK WE NEARLY DIED!”. I Was Lonely, Deeply Sad & W]]
 - [[0285 - Spotify Founder “Spotify Was A Stupid Idea!” How A 23 Year Old Shy, Under]]

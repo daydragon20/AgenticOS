@@ -24,4 +24,4 @@ afleveringen: 2
 - Een houding die helpt te overleven in één context kan elders in de weg zitten; je moet leren die af te zetten als je niet meer in overleven bent. — [[0290 - Jada Pinkett Smith (EXCLUSIVE) “I just wanted to stay ALIVE until 4pm!”,]] `26:04`
 
 ## Verwant
-[[Vulnerability]], [[Creativity]], [[Perfectionism]], [[Fear]], [[Identity]], [[Meditation]], [[Relationship]], [[Passion]], [[Gratitude]], [[Fitness]], [[Flow state]], [[Present moment]], [[Humiliation]], [[Health]], [[Challenge]]
+[[Perfectionism]], [[Creativity]], [[Vulnerability]], [[Fitness]], [[Exercise]], [[Challenge]], [[Acceptance]], [[Fear]], [[Health]], [[Gut microbiome]], [[Gratitude]], [[Humiliation]], [[Self-worth]], [[Meditation]], [[Relationship]]

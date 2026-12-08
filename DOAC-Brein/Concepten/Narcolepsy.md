@@ -1,12 +1,13 @@
 ---
 type: concept
-afleveringen: 1
+afleveringen: 2
 ---
 # Narcolepsy
 
-*Komt voor in 1 aflevering(en).*
+*Komt voor in 2 aflevering(en).*
 
 ## Hoe gasten het zien
+- Door het immuunsysteem uitgelokte hersenziekte met overmatige slaperigheid, levendige dromen, slaapverlamming en cataplexie; goed te behandelen maar niet te genezen. — [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]]
 - Slaapaanvallen; volgens de gast behandelbaar met dezelfde chemie, een cliente gebruikte nicotinepleisters. — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]]
 
 ## Advies
@@ -16,4 +17,4 @@ afleveringen: 1
 - Narcolepsie en slaapapneu zijn volgens haar eindstadia van dezelfde chemische stoornis; narcolepsie is eigenlijk een slaapaanval door slaaptekort en een cliente genas met continue nicotinepleisters. ⚠️ — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]] `1:49:25`
 
 ## Verwant
-[[REM sleep]], [[Infrared light]], [[Nicotine]], [[Probiotic]], [[Sleep]], [[Chronotype]], [[Circadian rhythm]], [[Acetylcholine]], [[Sleep apnea]], [[Vitamin D]], [[Sunlight exposure]], [[Fermented food]], [[Vitamin B12]], [[Gestational diabetes]], [[Autonomic nervous system]]
+[[Sleep apnea]], [[Circadian rhythm]], [[Sleep]], [[Chronotype]], [[REM sleep]], [[Sleep restriction]], [[Alcohol]], [[Sleep tracker]], [[Restless legs syndrome]], [[Predictive brain]], [[Melatonin]], [[Alzheimer's disease]], [[Sleep deprivation]], [[Cognitive decline]], [[Genetics]]

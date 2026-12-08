@@ -15,4 +15,4 @@ afleveringen: 1
 - Tweede inevitable: AI wordt veel slimmer dan wij, volgens hem tegen 2045 een miljard keer. Tienvoudige groei per generatie zou een IQ van 1600 betekenen waar we niets meer van snappen. ⚠️ — [[0252 - EMERGENCY EPISODE Ex-Google Officer Finally Speaks Out On The Dangers Of]] `21:26`
 
 ## Verwant
-[[Control problem]], [[Job displacement]], [[Climate change]], [[Emergent properties]], [[Creativity]], [[Cybersecurity]], [[Ethics]], [[Artificial intelligence]], [[Abundance mindset]], [[Social media]], [[Universal basic income]], [[Prisoner's dilemma]], [[Regulation]], [[Hope]], [[Sentience]]
+[[Artificial intelligence]], [[Loneliness]], [[Alignment]], [[Prisoner's dilemma]], [[Detachment]], [[Parenting]], [[Hope]], [[Creativity]], [[Abundance mindset]], [[Emergent properties]], [[Emergency]], [[Cybersecurity]], [[Control problem]], [[Ethics]], [[Human connection]]

@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 12
+afleveringen: 14
 ---
 # Attention
 
-*Komt voor in 12 aflevering(en).*
+*Komt voor in 14 aflevering(en).*
 
 ## Hoe gasten het zien
 - Het vermogen om je te richten op wat ertoe doet; Hari ziet het als voorwaarde voor elk doel, relatie en het oplossen van gezamenlijke problemen. — [[0114 - How To Fix Your Focus & Stop Procrastinating Johann Hari]]
@@ -13,6 +13,7 @@ afleveringen: 12
 - Aanwezig zijn bij je kind boven werkberichten; check of urgentie echt is of een ego-kick. — [[0151 - Dermalogica Founder Building A Billion Dollar Business While Looking Afte]]
 - In rumoerige pubs leerde hij dat aandacht van het publiek verdiend moet worden en wat niet vasthoudt, moet veranderen. — [[0166 - James Bay Imposter Syndrome, Trauma & Controlling The Voice In Your Head]]
 - Smartphones versnipperen aandacht; een audio-app kan juist gerichte aandacht trainen. — [[0270 - WARNING By Sam Harris ChatGPT Could Be The Start Of The End. AI Could Des]]
+- Aandacht voor lichaam en prikkels is cruciaal voor opwinding; afleiding zet opwinding zachter, als het volume van een tv. — [[0326 - The Orgasm Expert Women Don’t Like Penetrative Sex As Much As Men! This I]]
 - Aandacht is de basis van geheugen en leren: je onthoudt niets waaraan je geen aandacht geeft; de aandachtsspanne zou lineair zijn gedaald sinds smartphones. — [[0624 - Neuroscientist Dr Sahar Yousef How to Break Phone Addiction and Focus]]
 
 ## Advies
@@ -25,6 +26,8 @@ afleveringen: 12
 - **Oefen publiekelijk en vaak, ook in kleine of ongeinteresseerde zalen, en pas aan wat niet werkt.** — Echte feedback van een publiek dat je niet kent toont wat werkt; aanpassen voorkomt stagnatie. — [[0166 - James Bay Imposter Syndrome, Trauma & Controlling The Voice In Your Head]] `26:25`
 - **Bouw vertraging in tussen een prikkel en je reactie.** — Bijna niets overleeft die test; het voorkomt dat je in een 'alarm'-modus reageert. — [[0270 - WARNING By Sam Harris ChatGPT Could Be The Start Of The End. AI Could Des]] `41:36`
 - **Houd sociale media uit je telefoon en schep afstand.** — Je voelt je na gebruik zelden goed over de tijd en de feed serveert woede; stilte en ruimte is volgens hem het belangrijkste dat je hebt. — [[0275 - The Discipline Expert The 4 Surprising & Easy Habits ALL High Achievers H]] `52:41`
+- **Houd huisdieren buiten de slaapkamer tijdens seks.** — Ze verstoren de aandacht. — [[0326 - The Orgasm Expert Women Don’t Like Penetrative Sex As Much As Men! This I]] `1:22:58`
+- **Maak het belangrijkste, interessantste voordeel meteen duidelijk om aandacht te vangen.** — Mensen zijn overbelast en hebben weinig tijd en aandacht. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `59:26`
 - **Kies lange content boven korte content.** — Te veel kortvormige content verlaagt aandachtsspanne en stemming. — [[0624 - Neuroscientist Dr Sahar Yousef How to Break Phone Addiction and Focus]] `46:07`
 - **Gebruik muziek strategisch voor focus.** — Het brein associeert een playlist na verloop van tijd met een staat. — [[0624 - Neuroscientist Dr Sahar Yousef How to Break Phone Addiction and Focus]] `1:19:07`
 - **Beperk noise cancelling tot focus sprints.** — Het verschuift je baseline en kan overgevoeligheid veroorzaken. — [[0624 - Neuroscientist Dr Sahar Yousef How to Break Phone Addiction and Focus]] `1:18:06`
@@ -48,6 +51,12 @@ afleveringen: 12
 - Een smartphone fragmenteert aandacht; een audio-app met gerichte begeleiding keert dat om. — [[0270 - WARNING By Sam Harris ChatGPT Could Be The Start Of The End. AI Could Des]] `1:48:11`
 - Sociale media serveren je de dingen die je woedend maken, tot je moet laten weten dat iemand fout zit; dat is het tegenovergestelde van een goed leven. Wie je tijd vergelijkt met hoe je je na afloop voelt merkt zelden dat het goed besteed was. — [[0275 - The Discipline Expert The 4 Surprising & Easy Habits ALL High Achievers H]] `51:09`
 - Studie: wanneer mensen van hun partner gescheiden zijn, neemt hun seksuele verlangen naar de partner toe. Verklaring: habituatie en aandacht; iets dat altijd aanwezig is krijgt geen aandacht. — [[0299 - No.1 Neuroscientist NEW Research Explains Why Life, Work & Your Sex Life]] `20:13`
+- Mensen hebben minder seks dan in eerdere decennia; Gurney koppelt dat aan werkdruk, afleiding en apparaten. Aandacht is een kernonderdeel van seks en we worden slechter in aandacht richten. — [[0326 - The Orgasm Expert Women Don’t Like Penetrative Sex As Much As Men! This I]] `05:06`
+- Afleiding tijdens seks zet opwinding en plezier omlaag als het volume van een tv. Zijn het zorgwekkende afleidingen, dan wordt het moeilijker om te reageren, te voelen en klaar te komen, en op termijn gaat het ten koste van verlangen. — [[0326 - The Orgasm Expert Women Don’t Like Penetrative Sex As Much As Men! This I]] `07:09`
+- Zorgen activeren het sympathische zenuwstelsel: het lichaam onderscheidt een mailtje niet van een sabeltandtijger en schakelt seksuele respons uit. Het wordt een vicieuze cirkel, want de volgende keer denk je 'wat als het weer niet werkt'. — [[0326 - The Orgasm Expert Women Don’t Like Penetrative Sex As Much As Men! This I]] `11:15`
+- Opwinding vernauwt de aandacht; is je aandacht door een zorg gekaapt, dan vernauwt die zich op de zorg. Het is dus een mythe dat vooral mannen altijd klaar zijn: iedereen heeft zijn voorwaarden voor goede seks nodig. — [[0326 - The Orgasm Expert Women Don’t Like Penetrative Sex As Much As Men! This I]] `10:44`
+- Huisdieren verstoren de seks van veel mensen: ze kijken, springen mee of krabben aan de deur. Gurney vond dit na 20 jaar praktijk een onverwacht groot probleem, mogelijk door lockdown-huisdieren; onderzoek hierover kent ze niet. ⚠️ — [[0326 - The Orgasm Expert Women Don’t Like Penetrative Sex As Much As Men! This I]] `1:21:26`
+- De kernvaardigheid van marketing is begrijpen dat mensen overbelast zijn met informatie en dus het belangrijkste, meest interessante en waardevolle snel naar voren brengen om aandacht te grijpen en vast te houden. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `58:56`
 - Standaardinstellingen van telefoons, e-mail en messagingsoftware zijn ontworpen door (neuro)wetenschappers om engagement te maximaliseren; engagement is de valuta en staat los van jouw productiviteit. Zelfs geluiden en trillingen zijn getest om je te laten terugkomen. — [[0624 - Neuroscientist Dr Sahar Yousef How to Break Phone Addiction and Focus]] `17:41`
 - Aandacht en geheugen zijn onlosmakelijk: je kunt niets onthouden of leren waaraan je geen aandacht geeft. Wie de inbox de hele dag in de gaten houdt, heeft geen plan voor diepe gedachten. — [[0624 - Neuroscientist Dr Sahar Yousef How to Break Phone Addiction and Focus]] `15:03`
 - Een kenniswerker blijft gemiddeld 47 seconden gefocust op één scherm voor een volgende afleiding komt (studie genoemd). ⚠️ — [[0624 - Neuroscientist Dr Sahar Yousef How to Break Phone Addiction and Focus]] `10:20`
@@ -67,4 +76,4 @@ afleveringen: 12
 - **Urgentiecheck voor berichten**: Vraag: is dit een echt noodgeval of een adrenalinekick die mij belangrijk laat voelen? → Vraag: kan het vier minuten, een uur, tot vanavond of volgende week wachten? → Als het kan wachten: leg het weg en richt je op de persoon bij je, of op jezelf. — [[0151 - Dermalogica Founder Building A Billion Dollar Business While Looking Afte]] `1:13:21`
 
 ## Verwant
-[[Social media]], [[Relationships]], [[Resilience]], [[Sleep]], [[Exercise]], [[Leadership]], [[Meaning]], [[Gratitude]], [[Mindfulness]], [[Creativity]], [[Identity]], [[Marketing]], [[Mental health]], [[Empathy]], [[Entrepreneurship]]
+[[Sleep]], [[Social media]], [[Relationships]], [[Resilience]], [[Mindfulness]], [[Exercise]], [[Creativity]], [[Leadership]], [[Marketing]], [[Entrepreneurship]], [[Meaning]], [[Gratitude]], [[Emotional regulation]], [[Mental health]], [[Storytelling]]

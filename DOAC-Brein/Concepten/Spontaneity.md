@@ -16,4 +16,4 @@ afleveringen: 1
 - Relatietijd hoeft niet strak ingepland: dagelijks ontbijten, bewust iets leuks in het vooruitzicht hebben, spontaan een half uur samen doorbrengen en meedoen aan iets wat de ander dierbaar is houdt de band sterk. — [[0191 - Gabby Logan Opens Up About Her Heartbreaking Past]] `1:14:50`
 
 ## Verwant
-[[Dating]], [[Purpose]], [[Hard work]], [[Therapy]], [[Grief]], [[Alcohol]], [[Cardiac arrest]], [[Hobby]], [[Marriage]], [[Leadership]], [[Mental health]], [[Prostate cancer]], [[Self-esteem]], [[Empathy]], [[Diversity]]
+[[Alcohol]], [[Mental health]], [[Prostate cancer]], [[Purpose]], [[Grief]], [[Avoidance]], [[Hobby]], [[Communication]], [[Parenting]], [[Leadership]], [[Trauma]], [[Resilience]], [[Imposter syndrome]], [[Networking]], [[Dating]]

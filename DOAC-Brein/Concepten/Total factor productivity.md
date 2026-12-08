@@ -13,4 +13,4 @@ afleveringen: 1
 - AI kan een productiviteitsboom zijn, maar het kan ook dezelfde output met minder mensen betekenen; in dat geval gaan de winsten naar kapitaaleigenaren en groeit de ongelijkheid. Total factor productivity (zoals de brug in Zuid-Afrika/Zambia) is de gunstige variant. — [[0638 - AI Bubble JPMorgan's Michael Cembalest on the Risk of a Market Crash]] `39:50`
 
 ## Verwant
-[[Recession]], [[Retirement savings rate]], [[Means testing]], [[Commodity prices]], [[Kessler effect]], [[AI capex boom]], [[Europe economy]], [[Reserve currency]], [[Labor market AI impact]], [[Credit spread]], [[Token routing]], [[Sports betting]], [[Cost of capital]], [[Cash vs bonds]], [[Circular financing]]
+[[Healthcare stocks]], [[Free cash flow]], [[Token routing]], [[Circular financing]], [[Neocloud]], [[Nvidia]], [[Commodity prices]], [[Reserve currency]], [[Retirement savings rate]], [[Sports betting]], [[Cost of capital]], [[Labor market AI impact]], [[Kessler effect]], [[Credit spread]], [[Housing market]]

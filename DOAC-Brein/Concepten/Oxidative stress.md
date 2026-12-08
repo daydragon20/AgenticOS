@@ -16,4 +16,4 @@ afleveringen: 1
 - Weinig suiker is prima voor gezonde mensen, maar veel suiker over tijd verstoort glucose en mitochondriale functie (oxidatieve stress), wat een neerwaartse spiraal geeft. Oxidatieve stress is een gemeenschappelijk kenmerk bij alle metabole en psychische stoornissen. — [[0319 - Harvard Psychiatrist THIS Food Is Causing The Mental Health Crisis! - Chr]] `1:23:12`
 
 ## Verwant
-[[Cortisol]], [[Fight or flight]], [[Autism]], [[Ketone bodies]], [[Caffeine]], [[Sleep]], [[Metabolic health]], [[Epigenetics]], [[Bipolar disorder]], [[Ultra-processed food]], [[Insulin resistance]], [[Anxiety]], [[Epilepsy]], [[Ketogenic diet]], [[Trauma]]
+[[Cortisol]], [[Obesity]], [[Ketogenic diet]], [[Epilepsy]], [[Sleep]], [[Sugar]], [[Bipolar disorder]], [[Caffeine]], [[Anxiety]], [[Trauma]], [[Insulin resistance]], [[Inflammation]], [[Metabolic health]], [[Fight or flight]], [[ADHD]]

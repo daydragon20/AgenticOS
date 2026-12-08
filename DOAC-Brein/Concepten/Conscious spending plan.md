@@ -18,4 +18,4 @@ afleveringen: 1
 - Geld op mensen en gezondheid uitgeven is wat je zegt dat je belangrijk vindt: als relaties en gezondheid belangrijk zijn, moeten ze in je uitgaven terug te vinden zijn. Ramits regel: geen limiet op gezondheid en onderwijs. — [[0265 - The Money Expert Do Not Buy A House!... The 10 Ways To Make REAL Money! R]] `1:09:59`
 
 ## Verwant
-[[Compound interest]], [[Cryptocurrency]], [[Scarcity of skills]], [[Income growth]], [[Trader vs investor]], [[Money psychology]], [[Target date fund]], [[Phantom costs]], [[Impulsiviteit]], [[Buy vs rent]], [[Fees]], [[Emergency fund]], [[Status]], [[Automatisering]], [[Carrière & werk]]
+[[Emergency fund]], [[Impulsiviteit]], [[Income growth]], [[Fees]], [[Index fund]], [[Compound interest]], [[Target date fund]], [[Carrière & werk]], [[Prenup]], [[Rich life]], [[Opportunity cost]], [[Cryptocurrency]], [[Diversificatie]], [[Trader vs investor]], [[Scarcity of skills]]

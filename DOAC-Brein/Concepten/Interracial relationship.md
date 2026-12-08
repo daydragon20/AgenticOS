@@ -10,4 +10,4 @@ afleveringen: 1
 - Haar huwelijk met Peter kende uitdagingen door verschil in ervaring en tegenstand van haar vader. — [[0271 - CMO Of Netflix, Uber & Apple! Work Life Balance Is BAD Advice! I Lost My]]
 
 ## Verwant
-[[Psychological safety]], [[Grief]], [[Marketing]], [[Marriage]], [[Leadership]], [[Forgiveness]], [[Mental health]], [[Titles]], [[Career]], [[Selfishness]], [[Reputation]], [[Trust]], [[Suicide]], [[Success]], [[Survivor's guilt]]
+[[Forgiveness]], [[Mental health]], [[Suicide]], [[Grief]], [[Selfishness]], [[Intuition]], [[Parenting]], [[Storytelling]], [[Survivor's guilt]], [[Leadership]], [[Psychological safety]], [[Career]], [[Reputation]], [[Resilience]], [[Trust]]

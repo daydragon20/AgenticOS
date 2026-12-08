@@ -13,4 +13,4 @@ afleveringen: 1
 - Zijn zoon Rufus stortte in en bleef ziek zonder aanwijsbare traumaoorzaak; pas na negen jaar werd Lyme gevonden en daarna PANS/PANDAS. Rufus werd suïcidaal en gaf later aan dat de liefde en de 24-uurs bewaking hem in leven hielden. — [[0124 - Phones 4u Founder The Pain Of Becoming A Billionaire John Caudwell]] `1:05:32`
 
 ## Verwant
-[[Generational trauma]], [[Risk diversification]], [[Self-criticism]], [[Ego]], [[Purpose]], [[Supplier dependency]], [[Negotiation]], [[Leadership]], [[Mental health]], [[Empathy]], [[Commercial intellect]], [[Entrepreneurship]], [[Change management]], [[Delegation]], [[Incentive design]]
+[[Mental health]], [[Delegation]], [[Philanthropy]], [[Purpose]], [[Ego]], [[Relationships]], [[PANSPANDAS]], [[Supplier dependency]], [[Generational trauma]], [[Leadership]], [[Resilience]], [[Self-criticism]], [[Work-life balance]], [[Employee motivation]], [[Risk diversification]]

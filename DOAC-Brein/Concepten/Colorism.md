@@ -15,4 +15,4 @@ afleveringen: 2
 - Pesten na 9/11 en kleurisme in Libanon dreven haar naar assimilatie en internalized racism. — [[0248 - Mia Khalifa's Heart Breaking Reality Of Being Controlled By The Adult Ind]] `08:23`
 
 ## Verwant
-[[Boundaries]], [[Social media]], [[Entrepreneurship]], [[Relationships]], [[Teamwork]], [[Self-management]], [[Purpose]], [[Passion]], [[Nuance]], [[Forgiveness]], [[Control]], [[Decision making]], [[Branding]], [[Product development]], [[Career]]
+[[Relationships]], [[Boundaries]], [[Entrepreneurship]], [[Social media]], [[Forgiveness]], [[Resentment]], [[Fame]], [[Purpose]], [[Procrastination]], [[Self-acceptance]], [[Maternal mortality]], [[Communication]], [[Acceptance]], [[Celebrity]], [[Authenticity]]

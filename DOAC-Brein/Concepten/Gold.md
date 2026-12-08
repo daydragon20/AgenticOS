@@ -19,4 +19,4 @@ afleveringen: 2
 - Het voorbeeld van Rusland toont dat andere vormen van reserves bevroren konden worden, goud niet. — [[0602 - Ray Dalio I Predicted The 2008 Crash, I Know What Comes Next]] `29:45`
 
 ## Verwant
-[[Artificial intelligence]], [[Geopolitics]], [[Bitcoin]], [[Interest rate]], [[Adaptability]], [[Inflation]], [[Personality]], [[Unemployment]], [[Collateral]], [[Wealth gap]], [[Career]], [[Entrepreneurship]], [[Capitalism]], [[Strait of Hormuz]], [[Changing world order]]
+[[Artificial intelligence]], [[Geopolitics]], [[Capital controls]], [[Wealth gap]], [[Career]], [[Debt cycle]], [[Big cycle]], [[Bubble]], [[Unemployment]], [[Adaptability]], [[Collateral]], [[Leverage]], [[Inflation]], [[Diversification]], [[Strait of Hormuz]]

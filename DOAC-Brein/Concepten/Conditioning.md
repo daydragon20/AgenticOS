@@ -1,16 +1,17 @@
 ---
 type: concept
-afleveringen: 1
+afleveringen: 2
 ---
 # Conditioning
 
-*Komt voor in 1 aflevering(en).*
+*Komt voor in 2 aflevering(en).*
 
 ## Hoe gasten het zien
 - Aangeleerde overtuigingen en ervaringen uit het verleden die nieuwe gebeurtenissen kleuren en gedachten creëren die niet de realiteit zijn. — [[0144 - Happiness Expert Returns Retrain Your Brain For Maximum Happiness Mo Gawd]]
 
 ## Advies
 - **Beperk media en negatieve input en herken conditionering.** — Verkeerde input leidt tot een verkeerde actie. — [[0144 - Happiness Expert Returns Retrain Your Brain For Maximum Happiness Mo Gawd]] `1:22:25`
+- **Begin je ochtend zonder tv of sociale media.** — Het lichaam anticipeert de prikkel en laat je steeds eerder wakker worden. — [[0328 - The Muscle Growth Doctor The Anti-Ageing Cure No One Is Talking About!, E]] `42:18`
 
 ## Inzichten
 - Alles waar je niet zelf over hebt nagedacht en een eigen overtuiging over hebt, is waarschijnlijk een illusie (merktassen, wat de tv zegt, wat de overheid moet doen). — [[0144 - Happiness Expert Returns Retrain Your Brain For Maximum Happiness Mo Gawd]] `33:14`
@@ -20,6 +21,8 @@ afleveringen: 1
 - Media en influencers geven een vertekend deel van het leven (negativity bias), waardoor het negatieve gevoel niet de werkelijkheid weerspiegelt maar een subset ervan. Foute input geeft de verkeerde actie, net als een juiste app met het verkeerde nummer. — [[0144 - Happiness Expert Returns Retrain Your Brain For Maximum Happiness Mo Gawd]] `1:22:25`
 - Overtuigingen hangen af van context: een Egyptisch spreekwoord over leven binnen je middelen werd uit zijn context gerukt tot een excuus voor zelfgenoegzaamheid. — [[0144 - Happiness Expert Returns Retrain Your Brain For Maximum Happiness Mo Gawd]] `1:27:35`
 - Zelfbewustzijn is het stuk voor stuk doorknippen van de touwtjes van conditionering (Steven's beeld van een marionet) of het aandoen van lichten in een kamer; journaling en content maken helpen daarbij. — [[0144 - Happiness Expert Returns Retrain Your Brain For Maximum Happiness Mo Gawd]] `1:29:40`
+- Veel slaapproblemen zijn aangeleerde patronen: wie weken lang wakker ligt of rond dezelfde uren wakker wordt, leert dat patroon aan, en het lichaam herhaalt het. Daarom moet je het patroon doorbreken, en ook de angst voor slapen kan zelf het probleem zijn. — [[0328 - The Muscle Growth Doctor The Anti-Ageing Cure No One Is Talking About!, E]] `36:37`
+- Wat je direct na het wakker worden doet (tv, sociale media) kan het lichaam aanleren dat prikkel te anticiperen, waardoor je steeds eerder wakker wordt. Zorg dus dat je ochtend niet direct wordt opgestart met stimulatie. — [[0328 - The Muscle Growth Doctor The Anti-Ageing Cure No One Is Talking About!, E]] `41:46`
 
 ## Verwant
-[[Attachment]], [[Seasons of life]], [[Mindset]], [[Ego]], [[Self-love]], [[Safety]], [[Meditation]], [[Sacrifice]], [[Grief]], [[Gratitude]], [[Neuroplasticity]], [[Observation]], [[Paradoxical thinking]], [[Awareness]], [[Flow]]
+[[Neuroplasticity]], [[Awareness]], [[Relationships]], [[Ego]], [[Grief]], [[Intelligence]], [[Compartment model]], [[Seasons of life]], [[Safety]], [[Attachment]], [[Time]], [[Self-awareness]], [[Equilibrium]], [[Paradoxical thinking]], [[Work-life balance]]

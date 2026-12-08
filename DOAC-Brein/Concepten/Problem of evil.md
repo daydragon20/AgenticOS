@@ -18,4 +18,4 @@ afleveringen: 1
 - God oordeelt niemand voor wat die niet kon weten. Lennox verwacht Abraham en Mozes te ontmoeten, ook al kenden zij Jezus niet. ⚠️ — [[0586 - Christian Apologist The Truth About Christianity (And Why Atheism Is Fadi]] `49:07`
 
 ## Verwant
-[[Job displacement]], [[Trauma & rouw]], [[Hell]], [[Brain hemispheres]], [[Resurrection]], [[Deepfake]], [[Creativity]], [[Forgiveness]], [[Totalitarianism]], [[Evidence-based trust]], [[Transhumanism]], [[Religion]], [[Moral law]], [[Narrow AI]], [[Consciousness]]
+[[Transhumanism]], [[Forgiveness]], [[Technologie & AI]], [[Grace]], [[Moral law]], [[Trauma & rouw]], [[Meaning of life]], [[Creativity]], [[Totalitarianism]], [[Brain hemispheres]], [[Artificial general intelligence]], [[Resurrection]], [[Hell]], [[Mathematics]], [[Job displacement]]

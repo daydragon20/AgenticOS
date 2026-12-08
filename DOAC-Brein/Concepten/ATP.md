@@ -13,4 +13,4 @@ afleveringen: 1
 - Het lichaam maakt zelf 1-3 g creatine per dag, alleen in lever en brein; 95 procent staat in de spier en komt daar via het bloed. Voeding of supplement vult aan als je meer nodig hebt. — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `05:39`
 
 ## Verwant
-[[Protein]], [[Third-party testing]], [[Creatine]], [[Kidney function]], [[Rehabilitation]], [[Sarcopenia]], [[Cardiovascular exercise]], [[Resistance training]], [[Aging]], [[Circadian rhythm]], [[Sleep deprivation]], [[Creatinine]], [[Cognition]], [[Bone density]], [[Lean mass]]
+[[Sarcopenia]], [[Vegetarian diet]], [[Circadian rhythm]], [[Rehabilitation]], [[Creatine]], [[Aging]], [[Concussion]], [[Alzheimer's disease]], [[Sleep deprivation]], [[Lean mass]], [[Bone density]], [[Protein]], [[Cardiovascular exercise]], [[Kidney function]], [[Inflammation]]

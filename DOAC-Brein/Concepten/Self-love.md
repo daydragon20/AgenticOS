@@ -27,4 +27,4 @@ afleveringen: 4
 - De samenleving komt voort uit individuen en hun relaties; als mensen echte zelfliefde ontwikkelen, willen ze elkaar minder schaden. Collectief beheersen we de basisregels uit onze jeugd (delen, eerlijk zijn, niet slaan) nog niet. — [[0255 - Yung Pueblo How To Let Go Of The Past, Connect With The Present, & Expand]] `1:20:52`
 
 ## Verwant
-[[Meditation]], [[Relationship]], [[Self-awareness]], [[Purpose]], [[Identity]], [[Empathy]], [[Anxiety]], [[Disruption]], [[Friendship]], [[Sacrifice]], [[Grief]], [[Happiness]], [[Work-life balance]], [[Trauma]], [[Obsessive personality]]
+[[Meditation]], [[Relationship]], [[Self-awareness]], [[Purpose]], [[Disruption]], [[Friendship]], [[Anxiety]], [[Empathy]], [[Identity]], [[Grief]], [[Work-life balance]], [[Happiness]], [[Sacrifice]], [[Trauma]], [[Forgiveness]]

@@ -29,4 +29,4 @@ afleveringen: 1
 - **Zorgtijd**: Schrijf de zorg of sensatie op een briefje → Ga direct terug naar de taak → Plan zorgtijd in je agenda → Bekijk de briefjes en besluit wat echt aandacht nodig heeft — [[0249 - No.1 Habit & Procrastination Expert We've Got ADHD Wrong! Break Any Habit]] `20:37`
 
 ## Verwant
-[[Schedule syncing]], [[Psychological safety]], [[Exposure therapy]], [[Pre-commitment]], [[Sleep]], [[Confidence]], [[Prioritization]], [[Procrastination]], [[Distraction]], [[Reframing the trigger]], [[Traction]], [[Trauma]], [[Ten-minute rule]], [[Locus of control]], [[Values]]
+[[Pre-commitment]], [[Procrastination]], [[Loneliness]], [[Ego depletion]], [[Learned helplessness]], [[Emotion regulation]], [[Distraction]], [[Sunk cost fallacy]], [[Sleep]], [[Exposure therapy]], [[Values]], [[Psychological safety]], [[External triggers]], [[Prioritization]], [[Traction]]

@@ -85,4 +85,4 @@ afleveringen: 16
 - **Check-in gesprek over de relatie**: Vraag: gaat deze relatie de richting op die jij wilde? → Zo ja: wat gaat goed? Zo nee: wat heb je nodig en wat ben je bereid te doen? → Vraag toestemming om je eigen kant te delen → Deel hoe je je voelt zonder te beschuldigen en check of je emotionele instinct klopt → Spreek over waarden en keuzes, niet over uiterlijk — [[0217 - Jay Shetty 8 Rules For Perfect Love & Amazing Sex!]] `57:06`
 
 ## Verwant
-[[Authenticity]], [[Self-awareness]], [[Vulnerability]], [[Mental health]], [[Trauma]], [[Relationships]], [[Communication]], [[Ego]], [[Mindfulness]], [[Emotional regulation]], [[Resilience]], [[Therapy]], [[Psychedelics]], [[Entrepreneurship]], [[Addiction]]
+[[Authenticity]], [[Self-awareness]], [[Vulnerability]], [[Mental health]], [[Relationships]], [[Communication]], [[Trauma]], [[Emotional regulation]], [[Mindfulness]], [[Ego]], [[Resilience]], [[Psychedelics]], [[Therapy]], [[Entrepreneurship]], [[Addiction]]

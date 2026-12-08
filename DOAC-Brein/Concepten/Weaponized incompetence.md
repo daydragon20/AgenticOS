@@ -13,4 +13,4 @@ afleveringen: 1
 - Maternal gatekeeping en weaponized incompetence zijn twee kanten van dezelfde dynamiek: moeder controleert alles, vader doet alsof hij het niet kan. Beide partners voelen zich gefrustreerd; bespreek vooraf wie wat doet. — [[0609 - Testosterone Expert The Truth About DAD BOD & Why Women Find Fathers More]] `49:24`
 
 ## Verwant
-[[Cortisol]], [[Monogamy]], [[Facultative adaptation]], [[Relationship satisfaction]], [[Mentalizing network]], [[Neuroplasticity]], [[Sleep hygiene]], [[Paternity uncertainty]], [[Testosterone]], [[Fatherhood]], [[Alloparenting]], [[Brain age]], [[Validation]], [[Fertility rate]], [[Matrescence]]
+[[Cortisol]], [[Oxytocin]], [[Neuroplasticity]], [[Validation]], [[Postpartum depression]], [[Mentalizing network]], [[Gray matter]], [[Fatherhood]], [[Conflict resolution]], [[Sleep hygiene]], [[Testosterone]], [[Facultative adaptation]], [[Alloparenting]], [[Dad bod]], [[Parental leave]]

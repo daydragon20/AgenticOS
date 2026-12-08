@@ -39,4 +39,4 @@ afleveringen: 5
 - Een eigenzinnige merknaam (Nasty Gal) sneed door de ruis; vanuit overleven leer je van wat anderen goed deden en maak je dat eigen. Volledig anders doen dan iedereen was waarschijnlijk dood geweest. — [[0239 - NastyGal Founder I Was A Stripper! A Shoplifter! Then Built A $400m Busin]] `46:10`
 
 ## Verwant
-[[Resilience]], [[Marketing]], [[Leadership]], [[Hiring]], [[Entrepreneurship]], [[Work-life balance]], [[Parenting]], [[Failure]], [[Purpose]], [[Angel investing]], [[Mental health]], [[Anxiety]], [[First principles thinking]], [[Product-market fit]], [[Risk taking]]
+[[Resilience]], [[Leadership]], [[Marketing]], [[Parenting]], [[Work-life balance]], [[Entrepreneurship]], [[Hiring]], [[Failure]], [[Mental health]], [[Purpose]], [[Feedback]], [[Anxiety]], [[Risk taking]], [[Product-market fit]], [[Angel investing]]

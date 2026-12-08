@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 8
+afleveringen: 10
 ---
 # Emotional intelligence
 
-*Komt voor in 8 aflevering(en).*
+*Komt voor in 10 aflevering(en).*
 
 ## Hoe gasten het zien
 - Mensen individueel kennen en per persoon kiezen tussen schreeuwen of een arm om de schouder; Ferguson kende details over ieders familie. — [[0076 - Rio Ferdinand Reveals The Training Ground & Dressing Room Secrets That Ma]]
@@ -12,6 +12,8 @@ afleveringen: 8
 - Mensen snel kunnen lezen en inschatten is haar kerntalent en bron van succes. — [[0204 - Barbara Corcoran Turning $1,000 to $1 Billion!]]
 - Je kunt gezichtsuitdrukkingen leren lezen, bijvoorbeeld door een romcom zonder geluid te kijken. — [[0205 - Neil deGrasse Tyson DO THIS Every Morning To Find Happiness & Meaning In]]
 - Gangbare emotionele vaardigheid met vaak een focus op uitkomst; Molly contrasteert het met effective presence dat om verbinding zelf draait. — [[0273 - How I Manipulated The World's Richest Men “They Lost $100 Million In One]]
+- Emotionele fitheid met lage neuroticisme: je blijft dezelfde persoon bij ups en downs. — [[0321 - Paul Brunson The 7030 Body Shape Is Scientifically The Most Sexy, The ONE]]
+- Wie zijn gedachten laat dicteren door sociale media heeft een lage emotionele IQ, ook als hij hoogopgeleid is. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]]
 
 ## Advies
 - **Ken je mensen individueel en pas je aanpak aan.** — Iedereen neemt kritiek anders op; kleine gebaren tonen oprechte zorg en maken stevige druk mogelijk. — [[0076 - Rio Ferdinand Reveals The Training Ground & Dressing Room Secrets That Ma]] `33:55`
@@ -19,6 +21,7 @@ afleveringen: 8
 - **Knuffel je kinderen elke avond en zeg dat je van ze houdt.** — Voorbeeld is sterker dan woorden en leert jongens liefde uiten. — [[0171 - Making $100 Million A Year Eating Raw Liver Liver King]] `1:26:11`
 - **Oefen het lezen van emoties met kinderen door een goedgespeelde romcom zonder geluid te kijken.** — Het traint het lezen van gezichten en emoties. — [[0205 - Neil deGrasse Tyson DO THIS Every Morning To Find Happiness & Meaning In]] `1:08:04`
 - **Leer warmte en liefde van mensen die het natuurlijk doen, ook als je het thuis niet leerde.** — Wilson moest zijn volwassen zelf 'heropvoeden'. — [[0276 - Rainn Wilson I was so unhappy during The Office! (Dwight Schrute)]] `1:14:53`
+- **Selecteer partners op de vijf kernkwaliteiten.** — Deze kwaliteiten voorspellen een sterke relatie meer dan inkomen of lengte. — [[0321 - Paul Brunson The 7030 Body Shape Is Scientifically The Most Sexy, The ONE]] `1:42:13`
 
 ## Inzichten
 - Achteraf onthouden we vooral het goede van mensen; maar Ferguson maakte fouten en herstelde ze steeds. Toen Rio weigerde een antiracisme-shirt te dragen werd Ferguson woedend, maar de volgende dag zei hij dat hij het begreep en dat hij spijt had van zijn reactie. — [[0076 - Rio Ferdinand Reveals The Training Ground & Dressing Room Secrets That Ma]] `28:47`
@@ -36,9 +39,12 @@ afleveringen: 8
 - Waar emotionele intelligentie vaak op de uitkomst is gericht (vrienden maken en beïnvloeden), draait effective presence om aanwezig zijn in het moment en verbinding zelf, niet het resultaat. — [[0273 - How I Manipulated The World's Richest Men “They Lost $100 Million In One]] `15:02`
 - Op zijn 15e had Wilson geen emotionele tools; het enige wat hij thuis zag was woede. Pas toen zijn moeder hem in een Denny's vroeg hoe zijn hart was, huilde hij en begon hij met gesprekken over emoties, wat hem enorm hielp. — [[0276 - Rainn Wilson I was so unhappy during The Office! (Dwight Schrute)]] `11:26`
 - Wilson kopieerde als kind het gedrag van 'normale' mensen in de lunchroom omdat hij niet wist hoe warmte en connectie werkten, en leert nog steeds van zijn vrouw Holiday, die liefde natuurlijk uitstraalt. Steven herkent dat in zijn eigen partner. — [[0276 - Rainn Wilson I was so unhappy during The Office! (Dwight Schrute)]] `1:14:53`
+- Vijf kernkwaliteiten van een goede partner: emotioneel fit (stabiel, lage neuroticisme, emotioneel intelligent), moedige visie, veerkrachtig vindingrijk, open-minded en nieuwsgierig, en meelevend ondersteunend. Ze hoeven niet alles te hebben maar moeten op weg zijn. — [[0321 - Paul Brunson The 7030 Body Shape Is Scientifically The Most Sexy, The ONE]] `1:42:13`
+- Slimme, hoogopgeleide mensen verliezen zichzelf aan social media; hun denken wordt door het platform gestuurd en ze zijn meer met online relaties bezig dan met echte. Wie zich zo laat sturen heeft een lage emotionele intelligentie. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `1:02:44`
 
 ## Protocollen
 - **Emoties lezen leren met kinderen**: Kies een goed geacteerde romcom → Zet het geluid uit → Vraag wat de personages denken, voelen en gaan doen → Zet het geluid aan en controleer samen — [[0205 - Neil deGrasse Tyson DO THIS Every Morning To Find Happiness & Meaning In]] `1:08:04`
+- **Vijf kernkwaliteiten van een partner**: Beoordeel of de ander emotioneel fit is (stabiel, lage neuroticisme, emotioneel intelligent) → Zoek een moedige visie: iemand die ergens naartoe werkt → Zoek veerkrachtige vindingrijkheid: terugveren na tegenslag → Zoek open-mindedness en nieuwsgierigheid: echte interesse in jou → Zoek meelevende ondersteuning: iemand die er is als jij valt → Controleer ook fysieke aantrekking, gedeelde relatiedoelen en conflictoplossing — [[0321 - Paul Brunson The 7030 Body Shape Is Scientifically The Most Sexy, The ONE]] `1:42:13`
 
 ## Verwant
-[[Relationships]], [[Resilience]], [[Identity]], [[Leadership]], [[Parenting]], [[Active listening]], [[Ego]], [[Trust]], [[Motivation]], [[Ambition]], [[Curiosity]], [[Addiction]], [[Entrepreneurship]], [[Self-talk]], [[Pressure]]
+[[Relationships]], [[Resilience]], [[Parenting]], [[Active listening]], [[Leadership]], [[Identity]], [[Ego]], [[Grief]], [[Motivation]], [[Career]], [[Trust]], [[Curiosity]], [[Ambition]], [[Social media]], [[Gratitude]]

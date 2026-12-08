@@ -40,4 +40,4 @@ afleveringen: 2
 - **Gewoonte aanpassen**: Bepaal of de gewoonte bewust of onbewust is. → Check of ze aan een drijfveer of een slechte ervaring gekoppeld is. → Vraag: is dit hoe ik wil zijn? → Zet een nieuwe overtuiging in je computer. → Plan hoe je een drijfveer (bv. eten) vervult zonder de gewoonte. — [[0096 - How To Take Full Control Of Your Mind Prof. Steve Peters, The Chimp Parad]] `1:04:36`
 
 ## Verwant
-[[Gratitude]], [[Anxiety]], [[Loneliness]], [[Cortisol]], [[Mindset]], [[Self-talk]], [[Belonging]], [[Grief]], [[Alcohol]], [[Chimp model]], [[Social media]], [[Self-image]], [[Drives]], [[Fear of failure]], [[Trust]]
+[[Loneliness]], [[Anxiety]], [[Gratitude]], [[Cortisol]], [[Emotional regulation]], [[Alcohol]], [[Chimp model]], [[Grief]], [[Uncertainty]], [[Sport psychology]], [[Self-talk]], [[Habit]], [[Resilience]], [[Drives]], [[Trust]]

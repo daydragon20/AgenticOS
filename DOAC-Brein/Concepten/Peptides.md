@@ -14,4 +14,4 @@ afleveringen: 1
 - Peptiden zijn een bovenbouw boven gedragsmatige fundamenten (slaap, licht, voeding, beweging); BPC-157 versnelt volgens dierdata en ervaringen herstel maar kan theoretisch tumoren vasculariseren; groeihormoon-secretagogen kunnen diepe slaap geven maar de gast vond dat zijn REM-slaap weg nam. ⚠️ — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `1:08:14`
 
 ## Verwant
-[[Cortisol]], [[Protein]], [[Adenosine]], [[Melatonin]], [[Purpose]], [[Meditation]], [[Caffeine]], [[Starch]], [[Creatine]], [[Sleep]], [[Omega-3]], [[Gratitude]], [[Neuroplasticity]], [[Anterior midcingulate cortex]], [[Spirituality]]
+[[Cortisol]], [[Top-down inhibition]], [[Cortisol awakening response]], [[Vagus nerve]], [[Self-testing]], [[Circadian rhythm]], [[Neuroplasticity]], [[Cerebellum]], [[Stress tolerance]], [[Purpose]], [[Creatine]], [[Long-wavelength light]], [[Heart rate variability]], [[Exercise]], [[Morning sunlight]]

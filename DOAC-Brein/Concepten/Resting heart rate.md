@@ -16,4 +16,4 @@ afleveringen: 1
 - In 1.200 dagen Oura-data van één cliënt hing elke daling van de rustpols met één slag samen met ongeveer zes minuten extra slaap; fitter worden en vóór bed zakken in hartslag leverde dus meer slaap op. ⚠️ — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `20:12`
 
 ## Verwant
-[[Fat loss]], [[Melatonin]], [[Sleep resilience]], [[Caffeine]], [[Creatine]], [[Noise]], [[Longevity]], [[Fiber]], [[Sarcopenia]], [[Sleep]], [[Omega-3]], [[Grip strength]], [[Saturated fat]], [[Adaptive thermogenesis]], [[Aging]]
+[[Sleep apnea]], [[Adaptive thermogenesis]], [[Circadian rhythm]], [[Light exposure]], [[Sarcopenia]], [[Behavior change]], [[Goal setting]], [[Creatine]], [[Fat loss]], [[Energy management]], [[Exercise]], [[Sleep resilience]], [[Aging]], [[Progressive overload]], [[Sleep]]

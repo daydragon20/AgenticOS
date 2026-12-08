@@ -17,4 +17,4 @@ afleveringen: 1
 - Mensen met een slechte uitgangspositie hebben tegenwind en moeten harder werken, maar hebben nog steeds hefbomen; je verhoogt de kans op een betere uitkomst, niet gegarandeerd dezelfde plek. — [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]] `06:43`
 
 ## Verwant
-[[Mindset]], [[Five-minute favor]], [[Constraints]], [[Flaring and focusing]], [[Failure resume]], [[Gratitude]], [[Experience design]], [[AI]], [[Manifestation]], [[Incentives]], [[Reciprocity]], [[Agency]], [[Positive labeling]], [[Attention]], [[Luck]]
+[[Flaring and focusing]], [[Experience design]], [[Values]], [[Positive labeling]], [[Conflict resolution]], [[Reputation]], [[Resilience]], [[Framing]], [[Networking]], [[AI]], [[Incentives]], [[Constraints]], [[Narrative identity]], [[Failure resume]], [[Gratitude]]

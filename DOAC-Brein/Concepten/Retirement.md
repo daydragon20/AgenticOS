@@ -19,4 +19,4 @@ afleveringen: 2
 - Pensioen en verlies van een partner gaan samen met snellere achteruitgang door depressie, stress (cortisol hoger, immuunsysteem lager) en minder beweging; pensioen is een modern westers verschijnsel, de oplossing is uitdagende en leuke bezigheden. — [[0262 - Harvard Professor 10,000 Steps A Day Is A LIE! Revealing The 7 BIG LIES A]] `16:43`
 
 ## Verwant
-[[Sleep]], [[Purpose]], [[Accountability]], [[Pressure]], [[Management style]], [[Leadership]], [[Confidence]], [[Locker room culture]], [[Bullying]], [[Social media]], [[Authenticity]], [[Anxiety]], [[Self-deprecating humor]], [[Support network]], [[Family]]
+[[Sleep]], [[Men's mental health]], [[Purpose]], [[Belief]], [[Defense mechanism]], [[Authenticity]], [[Mentality]], [[Leadership]], [[Anxiety]], [[Resilience]], [[Self-deprecating humor]], [[Support network]], [[Work-life balance]], [[Confidence]], [[Structure]]

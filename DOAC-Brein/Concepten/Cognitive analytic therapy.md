@@ -21,4 +21,4 @@ afleveringen: 1
 - **Cyclus in kaart brengen**: Schrijf op wat er gebeurde, wat daarna, hoe je je voelde en hoe de ander zich voelde → Herhaal over meerdere keren om thema's te zien → Herken de cyclus eerst achteraf en dan terwijl het gebeurt → Kies een andere stap om de cyclus te doorbreken — [[0122 - World Leading Psychologist How To Detach From Overthinking & Anxiety Dr J]] `22:20`
 
 ## Verwant
-[[Mortality]], [[Emotion]], [[Sleep]], [[Self-compassion]], [[Confidence]], [[Core belief]], [[Affirmations]], [[Intrinsic motivation]], [[Self-esteem]], [[Breathing exercises]], [[Overload]], [[Goals]], [[Anxiety]], [[Intrusive thoughts]], [[Values]]
+[[Acceptance and commitment therapy]], [[Relationships]], [[Intrinsic motivation]], [[Goals]], [[Overload]], [[Sleep]], [[Self-compassion]], [[Breathing exercises]], [[Values]], [[Core belief]], [[Habit]], [[Anxiety]], [[Mental filter]], [[Confidence]], [[Mortality]]

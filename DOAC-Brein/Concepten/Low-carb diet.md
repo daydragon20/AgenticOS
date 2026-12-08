@@ -22,4 +22,4 @@ afleveringen: 2
 - **Basis voor wie niet veel geld heeft**: Sla het ontbijt over en vast 16 uur of langer. → Eet meer bladgroenten. → Houd koolhydraten onder ± 120 g netto per dag. → Kies volkorenbrood in plaats van wit brood. — [[0079 - Russell Kane How To Build Confidence & Stay Young]] `1:21:55`
 
 ## Verwant
-[[Intermittent fasting]], [[Relative age effect]], [[Longevity]], [[Personal responsibility]], [[Deliberate practice]], [[Insight]], [[Mental health]], [[Objectivity]], [[Age discrimination]], [[Genetics]], [[Social connection]], [[Performance anxiety]], [[Upward social comparison]], [[Cancel culture]], [[NAD]]
+[[Intermittent fasting]], [[Objectivity]], [[Comfort zone]], [[Relative age effect]], [[Hair loss]], [[Mental health]], [[Obesity]], [[Social connection]], [[Self-awareness]], [[Genetics]], [[Infidelity]], [[Autophagy]], [[Biohacking]], [[Upward social comparison]], [[Performance anxiety]]

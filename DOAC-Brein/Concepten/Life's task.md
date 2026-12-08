@@ -17,4 +17,4 @@ afleveringen: 1
 - De levenstaak voel je als kind of tiener als natuurlijke aansluiting (sport, muziek, woorden, beelden, handen); je twintiger jaren zijn cruciaal om diepe vaardigheid in dat veld te leren zodat je op je dertigste je taak hebt gevonden (Greene raadt Frames of Mind van Howard Gardner aan). — [[0232 - Robert Greene How To Seduce Anyone, Build Confidence & Become Powerful]] `1:17:46`
 
 ## Verwant
-[[Body language]], [[Dating]], [[Meditation]], [[Human nature]], [[Vulnerability]], [[Gratitude]], [[Impression management]], [[Confidence]], [[Creativity]], [[Shadow]], [[Neuroplasticity]], [[Seduction]], [[Empathy]], [[Outer-directedness]], [[Deep observation]]
+[[Shadow]], [[Human nature]], [[Neuroplasticity]], [[Outer-directedness]], [[Acceptance]], [[Power]], [[Narcissism]], [[Body language]], [[Impression management]], [[Creativity]], [[Self-control]], [[Resilience]], [[Mastery]], [[Attachment style]], [[Confidence]]

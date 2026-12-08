@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 16
+afleveringen: 17
 ---
 # Perspective
 
-*Komt voor in 16 aflevering(en).*
+*Komt voor in 17 aflevering(en).*
 
 ## Hoe gasten het zien
 - Een lange termijn en realistisch beeld voorkomt dat winst of verlies je te veel meeslepen. — [[0062 - World Leading Psychologist How to Succeed in Life & Work - Jamil Qureshi]]
@@ -19,6 +19,7 @@ afleveringen: 16
 - Goede vragen ('doet dit ertoe?') nemen je uit je impuls en geven afstand. — [[0275 - The Discipline Expert The 4 Surprising & Easy Habits ALL High Achievers H]]
 - Maandelijks kinderen in het ziekenhuis bezoeken werkte als reset-knop om eigen zorgen te relativeren. — [[0283 - Nick Cannon How I ACCIDENTALLY Built A $1.3 Billion Business & My Ex-Wife]]
 - Een crisis (kankerdiagnose) haalde het filter van carrière en ambitie in één moment weg. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]]
+- Objectieve gegevens en meerdere datapunten, inclusief hoe anderen je zien; helpt emoties te corrigeren. — [[0330 - CIA Spy Leave The USA Before 2030!, Why You Shouldn't Trust Your Gut!, I]]
 
 ## Advies
 - **Vergelijk je niet met mensen op hun huidige punt in de grafiek.** — Waar anderen nu zijn, kun je over vijf jaar naast staan. — [[0060 - Lessons From 50 Of The Worlds Greatest Minds with Jake Humphrey]] `50:09`
@@ -36,6 +37,8 @@ afleveringen: 16
 - **Stel jezelf de vraag 'doet dit ertoe?' om perspectief te krijgen.** — Goede vragen halen je uit je impuls of onzekerheid en geven een andere kijk waarop je kunt handelen. — [[0275 - The Discipline Expert The 4 Surprising & Easy Habits ALL High Achievers H]] `48:00`
 - **Gebruik perspectief als reset: ga in contact met mensen die het zwaar hebben.** — Het relativeert eigen klachten en bouwt empathie op. — [[0283 - Nick Cannon How I ACCIDENTALLY Built A $1.3 Billion Business & My Ex-Wife]] `1:28:40`
 - **Beloof jezelf in een crisis welk leven je wilt en houd je eraan.** — Dat gaf hem richting na de diagnose van zijn zoon. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]] `46:40`
+- **Wantrouw je emoties zodra je ze voelt en neem eerst een pauze.** — Emoties zijn meestal fout, perceptie is subjectief. — [[0330 - CIA Spy Leave The USA Before 2030!, Why You Shouldn't Trust Your Gut!, I]] `1:03:15`
+- **Oefen perspectief bewust in kleine stappen.** — Het is een aangeleerde vaardigheid; momentum maakt het makkelijker. — [[0330 - CIA Spy Leave The USA Before 2030!, Why You Shouldn't Trust Your Gut!, I]] `1:04:48`
 
 ## Inzichten
 - Jaloezie komt door vergelijking en is volgens Jake aangeboren. Hij ziet het leven als grafiek: ooit verdiende hij £6.000 per jaar, nu zit hij naast Gerrard en Ferdinand in de studio. Je weet niet waar de lijn naartoe gaat, dus maak je niet druk om waar anderen nu staan. — [[0060 - Lessons From 50 Of The Worlds Greatest Minds with Jake Humphrey]] `49:38`
@@ -75,9 +78,14 @@ afleveringen: 16
 - In een toilet van het kinderziekenhuis beloofde hij: komen we hier doorheen, dan leef ik anders, vriendelijker en empathischer, en laat ik ego niet winnen. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]] `46:40`
 - Loss en pijn horen bij het leven; ziek kind of verlies van grootouders neemt een stuk van je maar is geen aparte rouwcategorie. Geloof geeft hoop op meer. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]] `49:49`
 - Bekend zijn van één kerstalbum voelde eerst als een vloek, maar in het ziekenhuis ervoer hij het als geschenk: hij is verbonden met een tijd van vriendelijkheid en mensen halen hem in huis. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]] `1:07:27`
+- Perceptie (wat je denkt te zien) is subjectief en emotioneel; perspectief is objectief met meerdere datapunten. Het pak sokken dat je voor een rat aanziet is perceptie die liegt. — [[0330 - CIA Spy Leave The USA Before 2030!, Why You Shouldn't Trust Your Gut!, I]] `1:01:43`
+- Vertrouw je onderbuik niet: die is gebaseerd op emotie en liegt meestal. Je vriend(in) gaat je niet dumpen, niemand let op de puist op je neus; kies de grotere kans, die je alleen via perspectief kent. ⚠️ — [[0330 - CIA Spy Leave The USA Before 2030!, Why You Shouldn't Trust Your Gut!, I]] `1:03:15`
+- Perspectief trainen werkt als een momentum: oefen bewust, merk dat je zorgen niet uitkomen, en elke keer wordt het makkelijker. Weten dat het verschil bestaat geeft al voorsprong; 90% van de mensen zit gevangen in perceptie. ⚠️ — [[0330 - CIA Spy Leave The USA Before 2030!, Why You Shouldn't Trust Your Gut!, I]] `1:04:48`
+- Je bent de slechtste rechter van wie je bent: je ziet je eigen identiteit door een vergrootglas, anderen zien je van 3 meter afstand en anders dan jij denkt. — [[0330 - CIA Spy Leave The USA Before 2030!, Why You Shouldn't Trust Your Gut!, I]] `1:58:20`
 
 ## Protocollen
 - **Perspectiefoefening bij kritiek**: Merk dat een negatief verhaal of kritiek in je hoofd blijft hangen. → Stel je voor dat alle acht miljard mensen publiek zeggen dat je waardeloos bent. → Vergelijk dat met je ouders verliezen bij een ongeluk. → Concludeer dat het kleiner is en laat het los; doe dit voor het slapengaan en direct na het wakker worden. — [[0207 - Gary Vee’s Emotional Confession About His Success & Family!]] `26:22`
+- **Gedaan met gut: perspectief oefenen**: Merk de emotie op (nerveus, angstig, twijfelend). → Laat haar even gebeuren zonder te handelen. → Vraag je af wat de meest waarschijnlijke werkelijkheid is met meerdere datapunten. → Kies de grootste kans. → Zie dat je zorg niet uitkomt en herhaal. — [[0330 - CIA Spy Leave The USA Before 2030!, Why You Shouldn't Trust Your Gut!, I]] `1:03:15`
 
 ## Verwant
-[[Resilience]], [[Social media]], [[Leadership]], [[Grief]], [[Entrepreneurship]], [[Gratitude]], [[Purpose]], [[Identity]], [[Mental health]], [[Relationships]], [[Self-awareness]], [[Failure]], [[Creativity]], [[Work-life balance]], [[Parenting]]
+[[Resilience]], [[Social media]], [[Leadership]], [[Entrepreneurship]], [[Grief]], [[Identity]], [[Work-life balance]], [[Gratitude]], [[Parenting]], [[Mental health]], [[Purpose]], [[Relationships]], [[Ego]], [[Motivation]], [[Self-awareness]]

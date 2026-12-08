@@ -14,4 +14,4 @@ afleveringen: 1
 - Schuldencrises lossen op met geld printen (inflatie), herstructurering (looptijden verlengen), kapitaalcontroles en exitbelasting. — [[0602 - Ray Dalio I Predicted The 2008 Crash, I Know What Comes Next]] `1:06:07`
 
 ## Verwant
-[[Geopolitics]], [[Bitcoin]], [[Interest rate]], [[Adaptability]], [[Inflation]], [[Personality]], [[Unemployment]], [[Collateral]], [[Wealth gap]], [[Career]], [[Artificial intelligence]], [[Entrepreneurship]], [[Capitalism]], [[Strait of Hormuz]], [[Changing world order]]
+[[Geopolitics]], [[Artificial intelligence]], [[Wealth gap]], [[Career]], [[Debt cycle]], [[Big cycle]], [[Bubble]], [[Unemployment]], [[Adaptability]], [[Collateral]], [[Leverage]], [[Inflation]], [[Diversification]], [[Gold]], [[Strait of Hormuz]]

@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 23
+afleveringen: 26
 ---
 # Emotional regulation
 
-*Komt voor in 23 aflevering(en).*
+*Komt voor in 26 aflevering(en).*
 
 ## Hoe gasten het zien
 - Door emoties niet te onderdrukken en bewust te handelen voorkom je overhaaste reacties. — [[0057 - E56 She Cheated On Me and Thats Not All - with Dr. Aria]]
@@ -23,6 +23,9 @@ afleveringen: 23
 - Kalm blijven bij chaos binnen en buiten en bewust wisselen tussen emotioneel en rationeel beslissen. — [[0273 - How I Manipulated The World's Richest Men “They Lost $100 Million In One]]
 - Emoties niet onderdrukken maar herkennen, begrijpen waar ze vandaan komen en dan niet hun slaaf zijn. — [[0275 - The Discipline Expert The 4 Surprising & Easy Habits ALL High Achievers H]]
 - Je kunt kiezen welke gedachte en emotie je creëert; de innerlijke ervaring hoort op zelfstart te staan, niet op duwstart. — [[0291 - Sadhguru (World’s No.1 Guru) PREDICTS There Is A Mental Health Pandemic C]]
+- Alternatieve manieren om negatieve emoties te beheren zodat porn of drugs niet nodig zijn. — [[0331 - The Male Psychology Doctor “There Is A Crisis Going On With Men!, “We’ve]]
+- Niet reageren op provocaties; schrijf de boze mail maar verstuur hem niet en vertraag je reactie. — [[0334 - The Manipulation Expert You're Being Manipulated!, Use Jealousy To Manipu]]
+- Beslissingen op feiten en rationaliteit, met emoties erbuiten; een presidentiele werkwijze volgens de gast. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]]
 
 ## Advies
 - **Herinner jezelf aan de realiteit en schrijf het op.** — Op een kalm moment geschreven wijsheid herstelt je perspectief als je emotioneel bent. — [[0057 - E56 She Cheated On Me and Thats Not All - with Dr. Aria]] `16:38`
@@ -60,6 +63,11 @@ afleveringen: 23
 - **Voel je emotie, onderzoek de oorzaak en wat je lichaam voelt, en vraag dan of je impuls een goed idee is.** — Onderdrukken stelt het alleen uit met rente; boos worden of kinderen dwingen leidt altijd tot spijt. — [[0275 - The Discipline Expert The 4 Surprising & Easy Habits ALL High Achievers H]] `1:05:40`
 - **Zet je emotionele ervaring op 'zelfstart' en maak je geluk niet afhankelijk van anderen of van de buitenwereld.** — De buitenwereld zal nooit 100% jouw kant op gaan. — [[0291 - Sadhguru (World’s No.1 Guru) PREDICTS There Is A Mental Health Pandemic C]] `32:47`
 - **Blijf helder en kalm bij een crisis (zoals een ziek kind of ontslag) zodat je het beste kunt doen.** — Je kunt de uitkomst niet bepalen, wel je ervaring en je handelen. — [[0291 - Sadhguru (World’s No.1 Guru) PREDICTS There Is A Mental Health Pandemic C]] `26:34`
+- **Behandel pornoverslaving via de onderliggende pijn.** — Porno dient om negatieve emoties uit te schakelen; zonder die pijn verdwijnt de drive. — [[0331 - The Male Psychology Doctor “There Is A Crisis Going On With Men!, “We’ve]] `01:07:59`
+- **Verwerk emoties in plaats van te vluchten: huil of praat het uit.** — Emotie uiten verzwakt de emotie. — [[0331 - The Male Psychology Doctor “There Is A Crisis Going On With Men!, “We’ve]] `01:09:32`
+- **Speel situaties vooraf door en reageer niet emotioneel.** — Emotie leidt tot slechte strategie. — [[0334 - The Manipulation Expert You're Being Manipulated!, Use Jealousy To Manipu]] `1:42:27`
+- **Pauzeer voordat je reageert op kritiek of disrespect.** — Voorkomt een ego-reactie of ten onrechte tolereren. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]] `23:17`
+- **Neem beslissingen op feiten en breng pro's en con's in kaart, zonder emotie.** — Emotionele beslissingen leiden tot dingen waar je spijt van krijgt. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]] `37:44`
 
 ## Inzichten
 - Als de emotie sterk is en je helder denkt, kan een eerder geschreven herinnering je mentale paradigma herstellen op het moment dat je met een vertroebelde bril kijkt. — [[0057 - E56 She Cheated On Me and Thats Not All - with Dr. Aria]] `19:47`
@@ -132,6 +140,15 @@ afleveringen: 23
 - Op je 5e was je van nature blij en moest iemand moeite doen om je ongelukkig te maken; nu moet iemand moeite doen om je gelukkig te maken. Hij ziet dat als opgebouwde bagage, niet als noodzakelijk gevolg van ouder worden. — [[0291 - Sadhguru (World’s No.1 Guru) PREDICTS There Is A Mental Health Pandemic C]] `46:21`
 - Een ongelukkig, gefrustreerd mens kan zelfs zonder bevel een knop indrukken; wie vreugdevol is, kijkt van nature liefdevol naar alles. Liefde brengt geen geluk, vreugde brengt liefde. — [[0291 - Sadhguru (World’s No.1 Guru) PREDICTS There Is A Mental Health Pandemic C]] `1:02:52`
 - Een prettig lichaam heet gezondheid, een zeer prettig lichaam genot, een prettige geest vrede; prettigheid in lichaam, geest, emotie en energie creëren is 100% je eigen zaak, anders dan het prettig maken van je omgeving, dat anderen vereist. — [[0291 - Sadhguru (World’s No.1 Guru) PREDICTS There Is A Mental Health Pandemic C]] `1:03:23`
+- Hoe meer negatieve emotie (amygdala en limbisch systeem actief), hoe meer pornogebruik: porno wordt vooral gebruikt om negatieve gevoelens uit te schakelen, niet voor het genot. Op stressvolle dagen staat porn soms open op het tweede scherm. — [[0331 - The Male Psychology Doctor “There Is A Crisis Going On With Men!, “We’ve]] `01:06:58`
+- Emotie uiten, ook als het niet bij een echte gebeurtenis hoort, verzwakt de emotie (Freud): iemand die in therapie huilt voelt zich lichter. — [[0331 - The Male Psychology Doctor “There Is A Crisis Going On With Men!, “We’ve]] `01:09:32`
+- Strategisch zijn betekent emoties beheersen, afstand nemen, doorspelen hoe de ander reageert en de situatie sturen; het tegendeel is domheid, die volgens hem de meeste schade aanricht. — [[0334 - The Manipulation Expert You're Being Manipulated!, Use Jealousy To Manipu]] `1:42:27`
+- Reageer niet op prikkels: schrijf de boze mail en bewaar hem als concept, bekijk hem een week later, en reageer niet op irritante opmerkingen. Meditatie helpt. — [[0334 - The Manipulation Expert You're Being Manipulated!, Use Jealousy To Manipu]] `1:44:32`
+- Controleer of het echt om disrespect gaat of om je eigen ego dat zich gekwetst voelt; vaak zeggen mensen niets uit angst iemand te kwetsen, en dat is erger. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]] `22:15`
+- Bij een mistrap: pauzeer (ook al is je eerste reactie aanvallend), houd een poker face, en vraag de ander te vertellen wat er gebeurde. Mensen ontdekken tijdens het vertellen vaak zelf wat ze fout deden. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]] `23:47`
+- Beslissers op het hoogste niveau werken rationeel: voordelen en nadelen en feiten wegen, debatteren zonder te schreeuwen. De gast heeft nooit een president horen schreeuwen. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]] `35:38`
+- Beslissen op feiten haalt de emotie eruit; een emotionele beslisser zegt dingen waar hij later spijt van krijgt, en de schuld ligt altijd bij jezelf omdat je de governor van jezelf bent. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]] `37:44`
+- Een mentale bubbel als bescherming (geen escalatie bij een grenscontrole) werkt in de ogen van de gast beter dan weerstand: wie escaleert, wordt anders gezien. De vraag is of de energie het resultaat waard is. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]] `1:58:05`
 
 ## Protocollen
 - **Verwerking van verraad en verlies (Aria)**: Bewustwording en acceptatie: voel en verwelkom elke emotie, zie dat ze komen en gaan. → Herinner jezelf aan de realiteit: ontmantel je interne model van de toekomst en accepteer dat het voorbij is. → Schrijf herinneringen, inzichten en hoe je het proces wilt doorlopen op je telefoon en lees ze terug als emoties je blik vertroebelen. → Houd je aan de hoogste standaard en kies handelingen waar je trots op kunt zijn; het hoe is belangrijker dan het tempo. → Laat je niet in schuldgevoel of schaamte trekken als de geest daar redenen voor verzint. → Na verwerking (bij Aria na een jaar) vergeving oefenen. — [[0057 - E56 She Cheated On Me and Thats Not All - with Dr. Aria]] `15:06`
@@ -145,6 +162,8 @@ afleveringen: 23
 - **Pauze bij emotionele hitte**: Merk dat je emotioneel opgefokt raakt → Zeg hardop dat je een pauze nodig hebt → Loop letterlijk weg van de situatie → Neem ongeveer twintig minuten → Pak het gesprek daarna met meer helderheid op — [[0229 - Cole Sprouse My Narcissistic Mum Sacrificed My Childhood For Fame!]] `43:38`
 - **Radicale eerlijkheid en zitten met gevoelens**: Stop met wegvluchten voor een emotie (drank, blowen, schermen) → Zit stil en laat angst, stress of waardeloosheid opkomen → Blijf er eerst enkele minuten, daarna 10 en 15 minuten bij → Merk op dat het tijdelijk is en je niet overneemt — [[0255 - Yung Pueblo How To Let Go Of The Past, Connect With The Present, & Expand]] `11:22`
 - **Emoties verwerken zonder erdoor beheerst te worden**: Benoem wat je voelt → Vraag waar het gevoel vandaan komt en wat je lichaam voelt → Benoem de neiging tot handelen die eruit voortkomt → Vraag of die handeling een goed idee is → Kies bewust je reactie — [[0275 - The Discipline Expert The 4 Surprising & Easy Habits ALL High Achievers H]] `1:05:40`
+- **Pornoverslaving afbouwen**: Begrijp welke pijn eronder zit → Leer alternatieve emotieregulatie → Verwerk het onderliggende trauma → Praat over schaamte in plaats van porn te gebruiken → Bouw een leven dat de moeite waard is — [[0331 - The Male Psychology Doctor “There Is A Crisis Going On With Men!, “We’ve]] `01:07:59`
+- **Strategisch reageren op provocatie**: Beslis niet te reageren en neem afstand → Vraag wat de ander wil en wat de situatie oplost → Speel door hoe ze reageren op jouw zet → Kies de zet die jou controle geeft → Schrijf een emotionele reactie, bewaar die als concept en lees na een week — [[0334 - The Manipulation Expert You're Being Manipulated!, Use Jealousy To Manipu]] `1:42:27`
 
 ## Verwant
-[[Identity]], [[Resilience]], [[Relationships]], [[Social media]], [[Ego]], [[Purpose]], [[Communication]], [[Trauma]], [[Parenting]], [[Mindfulness]], [[Grief]], [[Mental health]], [[Gratitude]], [[Authenticity]], [[Leadership]]
+[[Identity]], [[Resilience]], [[Relationships]], [[Social media]], [[Trauma]], [[Ego]], [[Mental health]], [[Purpose]], [[Communication]], [[Parenting]], [[Mindfulness]], [[Grief]], [[Self-awareness]], [[Leadership]], [[Anxiety]]

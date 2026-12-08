@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 13
+afleveringen: 17
 ---
 # Inflammation
 
-*Komt voor in 13 aflevering(en).*
+*Komt voor in 17 aflevering(en).*
 
 ## Hoe gasten het zien
 - Cytokinen-activiteit van het immuunsysteem die awe en prosociale emoties dempen. — [[0219 - The Happy Life Scientist How To FINALLY Beat Stress, Worry & Uncertainty!]]
@@ -16,6 +16,8 @@ afleveringen: 13
 - Chronische laaggradige ontsteking neemt toe door lage estrogeen en testosteron. — [[0308 - The No.1 Menopause Doctor They’re Lying To You About Menopause! Brand New]]
 - Ontsteking door suiker, laag omega-3 en tandvleesziekte raakt hersenen en stemming. — [[0310 - The Top 7 Belly Fat Burning Hacks For 2024 That Are PROVEN To Work!]]
 - Hogere ontsteking in brein en lichaam van mensen met metabole en mentale stoornissen. — [[0319 - Harvard Psychiatrist THIS Food Is Causing The Mental Health Crisis! - Chr]]
+- Trauma verhoogt ontstekingsmarkers, met gevolgen voor bloedvaten, immuunsysteem en gewicht. — [[0335 - The Childhood Trauma Doctor Your Childhood Trauma Changes The Shape Of Yo]]
+- Chronische ontsteking is giftig voor eicel- en spermakwaliteit. — [[0356 - The Pregnancy Doctor Pregnancy Halves Every Year After 32! If You Want 2+]]
 - Creatine verlaagt ontstekingsmarkers vooral bij lang duursport (Ironman) en spierschade-markers bij krachttraining, geen vervanging voor ibuprofen. — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]]
 - Chronische of stressgedreven ontsteking (CRP) beïnvloedt bloedmarkers; verlaging kan cholesterol normaliseren. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]]
 - Chronische lage ontsteking verschuift microglia naar destructief en verbreekt de controle van de prefrontale cortex over de amygdala. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]]
@@ -53,6 +55,16 @@ afleveringen: 13
 - Eenzaamheid versnelt dementie en hersenproblemen; verbinding met anderen beschermt. — [[0310 - The Top 7 Belly Fat Burning Hacks For 2024 That Are PROVEN To Work!]] `36:34`
 - Tandvleesontsteking verhoogt de kans op depressie en dementie door ontsteking. — [[0310 - The Top 7 Belly Fat Burning Hacks For 2024 That Are PROVEN To Work!]] `37:06`
 - Mitochondriën verbinden volgens Palmer alle puzzelstukken: neurotransmitterdisbalans, hormonen, ontsteking, darmmicrobioom, stress en trauma. Ze zijn meer dan de krachtcentrale van de cel: ze delen, fuseren, bewegen en sturen genexpressie rond de celkern. — [[0319 - Harvard Psychiatrist THIS Food Is Causing The Mental Health Crisis! - Chr]] `29:30`
+- Albumine stijgt bij uitdroging en daalt bij ontsteking; bij een beetje van allebei lijkt de waarde normaal. Zo kan je bloeduitslag 'goed' ogen terwijl je je slecht voelt, en is ingrijpen op albumine zelf zinloos: je moet drinken en ontsteking verlagen. — [[0328 - The Muscle Growth Doctor The Anti-Ageing Cure No One Is Talking About!, E]] `29:57`
+- Trauma maakt biologisch ouder dan de kalenderleeftijd. Het mechanisme is een minder gezonde interne omgeving met ontstekingssignalen en spanning, waardoor cellen eerder sterven. Hij vergelijkt het met een auto in sneeuw en hitte versus een auto in een droge, warme garage. — [[0335 - The Childhood Trauma Doctor Your Childhood Trauma Changes The Shape Of Yo]] `06:17`
+- Trauma werkt door de hele cascade van genen tot gedrag: genexpressie verandert (gezonde genen vaker uit, ongezonde vaker aan), het immuunsysteem valt zichzelf eerder aan, kankerbeschermende mechanismen werken minder, en neurotransmissie en hormonen veranderen. Daarbovenop nemen depressie, verslaving en risicogedrag toe. — [[0335 - The Childhood Trauma Doctor Your Childhood Trauma Changes The Shape Of Yo]] `17:13`
+- Trauma en gewicht: trauma bemoeilijkt zelfzorg (eten, bewegen) en verhoogt ontstekingsmarkers, waardoor het lichaam calorieën vasthoudt en bloedvaten ongezonder worden. — [[0335 - The Childhood Trauma Doctor Your Childhood Trauma Changes The Shape Of Yo]] `1:30:31`
+- Waterstofwater zou ontsteking verlagen en sportprestaties en herstel verbeteren; hij verwijst naar een website met circa 1350 studies; waterstof blijft ongeveer 5 uur in koud water. ⚠️ — [[0344 - World No. 1 Biohacking Expert I Tested 100,000 People's DNA. This Diet Wi]] `1:12:08`
+- Roken, cannabis, endometriose, chemotherapie, toxines, chronische ontsteking en bewerkt voedsel kunnen eicellen sneller opmaken of schaden. — [[0356 - The Pregnancy Doctor Pregnancy Halves Every Year After 32! If You Want 2+]] `37:22`
+- Chronische ontsteking is giftig voor kwaliteit van eicel en sperma; acute ontsteking is normaal. — [[0356 - The Pregnancy Doctor Pregnancy Halves Every Year After 32! If You Want 2+]] `53:03`
+- Slaap is de simpelste hefboom: 7,5-8 uur laat het lichaam herstellen van normale ontsteking en ondersteunt hormoonproductie en -interpretatie. — [[0356 - The Pregnancy Doctor Pregnancy Halves Every Year After 32! If You Want 2+]] `54:08`
+- Bewerkt vlees is een carcinogeen van klasse 1; bewerkte voeding en geraffineerde suiker hangen samen met slechtere sperma- en eicelkwaliteit. — [[0356 - The Pregnancy Doctor Pregnancy Halves Every Year After 32! If You Want 2+]] `56:45`
+- Endometriose is een inflammatoire, auto-immuunachtige aandoening waarbij het lichaam normale uitgezaaide menstruatiecellen aanvalt; ze groeien mee met oestrogeen en geven pijn en littekenweefsel en verstopte eileiders. — [[0356 - The Pregnancy Doctor Pregnancy Halves Every Year After 32! If You Want 2+]] `1:37:23`
 - Creatine verlaagt ontstekingsmarkers vooral bij langdurig duursport (Ironman: 20 g/dag, 5 dagen vooraf) en spierschade-markers bij krachttraining; het is geen ontstekingsremmer zoals ibuprofen. — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `40:43`
 - Een cliënt met totaal cholesterol 347 ging naar 223 met meer vezels en forse stressreductie, en CRP van 2 naar 0,2; van 223 naar 163 kwam er een statine van zijn medisch team bij. Leefstijl én geneeskunde samen werkten beter dan één van beide. ⚠️ — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `1:10:46`
 - Bloedwaarden zijn niet statisch maar reageren op het hele systeem: sommige (CRP, glucose, deels cholesterol) gaan omhoog bij stress en ontsteking, andere (vitamine D) omlaag; dit heet acute-fase-reactanten. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `1:11:17`
@@ -64,4 +76,4 @@ afleveringen: 13
 - Maagzuurremmers (PPI's) veranderen de pH van de darm en de bacteriën, kunnen de darmwand lekkend maken, waardoor ontstekingsstoffen de hersenen bereiken en microglia verschuiven. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `1:18:49`
 
 ## Verwant
-[[Sleep]], [[Depression]], [[Exercise]], [[Insulin resistance]], [[Alzheimer's disease]], [[Stress]], [[Protein]], [[Fiber]], [[Mitochondria]], [[Dopamine]], [[Sarcopenia]], [[Omega-3]], [[Empathy]], [[Social media]], [[Happiness]]
+[[Sleep]], [[Insulin resistance]], [[Exercise]], [[Depression]], [[Loneliness]], [[Alzheimer's disease]], [[Stress]], [[Protein]], [[Mitochondria]], [[Aging]], [[Omega-3]], [[Circadian rhythm]], [[Trauma]], [[Fiber]], [[Dopamine]]

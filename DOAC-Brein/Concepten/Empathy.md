@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 35
+afleveringen: 41
 ---
 # Empathy
 
-*Komt voor in 35 aflevering(en).*
+*Komt voor in 41 aflevering(en).*
 
 ## Hoe gasten het zien
 - Joe's empathie groeide met zijn kinderen en het besef dat we allemaal verbonden zijn. — [[0061 - Joe Wicks on Addiction, Childhood Trauma, Depression And World Domination]]
@@ -32,6 +32,10 @@ afleveringen: 35
 - Werken in horeca traint het lezen van mensen, een overdraagbare vaardigheid. — [[0300 - The Coffee Expert The Surprising Link Between Coffee, Mental Health, Depr]]
 - Volgens Musk en Jobs kan te veel zoeken naar sympathie een zwakte zijn voor een disruptieve organisatie. — [[0303 - The Man Who Followed Elon Musk Everywhere Elon's Dad Abused Him, His Tran]]
 - Aanvoelen van anderen; samen met kwetsbaarheid de twee kenmerken van de grootste leiders volgens Henry. — [[0314 - Thierry Henry (EXCLUSIVE) I Cried Every Single Day, Dealing With Depressi]]
+- Kernwaarde van Hinge; samen met authenticiteit de basis van vertrouwen. — [[0325 - Hinge Dating App CEO Everyone Said Hinge Was A TERRIBLE idea! The 7 Love]]
+- Het vermogen om de ervaring van een ander echt te voelen; laag bij narcisten, ook al lijken ze sociaal slim. — [[0329 - The Narcissism Doctor 1 In 6 People Are Narcissists!, Are Narcissists Bet]]
+- Het krachtigste instrument voor verbinding: doorvragen en de gevoelens van de partner erkennen. — [[0337 - The Gottman Doctors Women Tend to Be More Unhappily Married, 96% Of Non-C]]
+- Het zien van een 'vijand' als mens met dezelfde zorgen kan conflict ontmijnen. — [[0350 - Nuclear War Expert 72 Minutes To Wipe Out 60% Of Humans, In The Hands Of]]
 - Vance zegt vooral de mens achter de politieke tegenstander te willen begrijpen en liever te mild dan te cynisch te zijn. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]]
 
 ## Advies
@@ -63,6 +67,12 @@ afleveringen: 35
 - **Kies bewust voor vervulling in plaats van alleen plezier.** — Plezier is tijdelijk en verslavend; vervulling duurt. — [[0241 - Stress Is Hurting You! 5 Proven Steps To Reverse Its Effects Deepak Chopr]] `57:48`
 - **Luister zonder advies te geven wanneer iemand lijdt.** — Het laat de amygdala afkoelen; limbische resonantie, regulatie en revisie. — [[0241 - Stress Is Hurting You! 5 Proven Steps To Reverse Its Effects Deepak Chopr]] `59:52`
 - **Zet jezelf in horeca of publiek spreken om communicatie en empathie te trainen.** — Het traint het lezen van mensen en dat neem je overal mee. — [[0300 - The Coffee Expert The Surprising Link Between Coffee, Mental Health, Depr]] `01:17:34`
+- **Stop met wat je doet en luister als je partner zegt dat ze moet praten.** — Het kalmeert jou, laat je partner zich belangrijk voelen en zet je in een luisterstand. — [[0337 - The Gottman Doctors Women Tend to Be More Unhappily Married, 96% Of Non-C]] `20:54`
+- **Stel bij gridlock zes vragen aan elkaar en luister echt.** — Het levert begrip en compassie op en haalt 87% van de paren uit gridlock. — [[0337 - The Gottman Doctors Women Tend to Be More Unhappily Married, 96% Of Non-C]] `46:47`
+- **Neem een regrettable incident achteraf door met de vijfstappenmethode.** — Je verontschuldigt je pas als je de impact kent; zo herstelt vertrouwen. — [[0337 - The Gottman Doctors Women Tend to Be More Unhappily Married, 96% Of Non-C]] `01:14:39`
+- **Zie een tegenstander als mogelijke teamgenoot, niet als vijand.** — Als je iemand als vijand ziet, behandel je hem zo; vaak delen we dezelfde zorgen. — [[0350 - Nuclear War Expert 72 Minutes To Wipe Out 60% Of Humans, In The Hands Of]] `1:45:48`
+- **Interview of benader ook mensen die je als de 'slechterik' ziet en blijf open voor hun verhaal.** — Ze ontdekte dat een generaal die haar negeerde zorgen had over zijn zieke vrouw. — [[0350 - Nuclear War Expert 72 Minutes To Wipe Out 60% Of Humans, In The Hands Of]] `2:07:14`
+- **Gebruik een klankbord om je emoties te verwerken bij zwaar werk.** — Zo kun je hart en hoofd allebei in je werk brengen. — [[0350 - Nuclear War Expert 72 Minutes To Wipe Out 60% Of Humans, In The Hands Of]] `2:04:39`
 - **Bekritiseer de politiek of het systeem, niet de mensen die erin zitten, en ga uit van het beste in individuen.** — Cynisme over andermans motieven is een slechte basis voor zowel politiek als gesprekken. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `16:55`
 
 ## Inzichten
@@ -122,6 +132,21 @@ afleveringen: 35
 - Zowel Jobs als Musk zeggen dat graag gemogen willen worden een zwakte is: te veel empathie uit ijdelheid maakt je niet disruptief genoeg. — [[0303 - The Man Who Followed Elon Musk Everywhere Elon's Dad Abused Him, His Tran]] `50:09`
 - Vulnerability en empathie ontbraken bij hem lang, en dat zijn volgens hem de twee grootste punten van een leider; wie zijn groep laat zien dat hij menselijk is, kan ver gaan. — [[0314 - Thierry Henry (EXCLUSIVE) I Cried Every Single Day, Dealing With Depressi]] `45:16`
 - Steven wijst erop dat mensen die ouders willen plezieren vaak empathisch en mensenpleaser worden, vergelijkbaar met komieken die hun depressieve ouder wilden laten lachen. — [[0314 - Thierry Henry (EXCLUSIVE) I Cried Every Single Day, Dealing With Depressi]] `48:58`
+- Hinges drie kernwaarden zijn authenticiteit, moed en empathie. Authenticiteit zonder empathie wordt botheid; samen bouwen ze het vertrouwen dat het bloed van een organisatie is, en ze zijn ook de twee ingrediënten van een goede relatie. — [[0325 - Hinge Dating App CEO Everyone Said Hinge Was A TERRIBLE idea! The 7 Love]] `1:18:58`
+- Kern van narcisme: weinig empathie, aanspraakdenken, excessieve behoefte aan bewondering, oppervlakkigheid, externe doelen in plaats van een innerlijk kompas, en emotionele ondiepte. — [[0329 - The Narcissism Doctor 1 In 6 People Are Narcissists!, Are Narcissists Bet]] `10:26`
+- Narcisten zijn gebouwd voor innovatie, grote dromen en concurrentie; een empathische CEO is een 'eenhoorn' en brandt sneller op omdat hij om iedereen geeft. Niet-geven-om kan beschermen in die rol. ⚠️ — [[0329 - The Narcissism Doctor 1 In 6 People Are Narcissists!, Are Narcissists Bet]] `40:28`
+- Narcistische relaties beginnen razendsnel en sprookjesachtig (love bombing in de zin van veel aandacht); na zes weken tot zes maanden begint de devaluatie, en empathische, vergevingsgezinde, optimistische mensen blijven het langst hangen door excuses te maken. — [[0329 - The Narcissism Doctor 1 In 6 People Are Narcissists!, Are Narcissists Bet]] `52:21`
+- Sociale perceptiviteit is niet empathie: narcisten lezen de kamer scherp en gebruiken dat om mensen vast te houden, zonder iets te voelen. — [[0329 - The Narcissism Doctor 1 In 6 People Are Narcissists!, Are Narcissists Bet]] `59:36`
+- Klassieke relatietherapie faalt (35-50% succes volgens Steven) omdat therapeuten vaak niet beoordelen wat goed gaat, en luisteren eisen zonder het verwijtende taalgebruik te begrenzen. ⚠️ — [[0337 - The Gottman Doctors Women Tend to Be More Unhappily Married, 96% Of Non-C]] `33:01`
+- Niemand kan empathie opbrengen voor beledigingen; je moet de spreker leren zijn gevoel en behoefte te beschrijven in plaats van de ander. — [[0337 - The Gottman Doctors Women Tend to Be More Unhappily Married, 96% Of Non-C]] `34:36`
+- Gridlock ontstaat als beide partners winnen willen en niet luisteren naar de diepere betekenis van de standpunten; begrip leidt tot compassie en maakt compromis mogelijk. — [[0337 - The Gottman Doctors Women Tend to Be More Unhappily Married, 96% Of Non-C]] `46:15`
+- Aantekeningen maken tijdens het luisteren kalmeert (verplaatst het van emotie naar intellect) en laat je partner zich waardevol voelen. — [[0337 - The Gottman Doctors Women Tend to Be More Unhappily Married, 96% Of Non-C]] `01:08:51`
+- Vrouwen zoeken in een partner vooral 'sensitief' en emotioneel bewust; sterk zijn betekent niet onemotioneel zijn, het kost meer kracht om emoties te uiten. — [[0337 - The Gottman Doctors Women Tend to Be More Unhappily Married, 96% Of Non-C]] `01:37:13`
+- Je weet nooit wat iemand anders heeft meegemaakt; wat voor de ene persoon een trauma is (een gebroken been waardoor je sport stopt) kan voor de ander klein lijken. Jocko neemt daarom aan dat mensen veel hebben doorgemaakt en volhielden. — [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]] `34:56`
+- Anthropologen weten niet waarom sommigen een vreemdeling als bedreiging zien en anderen als teamgenoot, maar mensen kunnen leren anders te denken; ze traint zichzelf om iemand als tegenstander maar niet als vijand te zien. — [[0350 - Nuclear War Expert 72 Minutes To Wipe Out 60% Of Humans, In The Hands Of]] `1:44:15`
+- Een generaal die haar negeerde bleek geen slechterik maar zijn vrouw had kanker; ze herschreef haar hoofdstuk. Als je mensen als vijand ziet, behandel je ze zo; een brug bouwen toont vaak dat we dezelfde zorgen delen. — [[0350 - Nuclear War Expert 72 Minutes To Wipe Out 60% Of Humans, In The Hands Of]] `2:07:14`
+- Een journalist moet hart en hoofd allebei meenemen; de gast bespreekt emoties met haar man als klankbord, en zegt dat militairen en CIA-operators hun hart niet mogen meebrengen. — [[0350 - Nuclear War Expert 72 Minutes To Wipe Out 60% Of Humans, In The Hands Of]] `2:04:08`
+- Medisch personeel dat lacht na een overlijden maakte hem kwaad, maar hij herinnerde zich dat zij dagelijks verlies zien en het anders niet volhouden; hij corrigeert collega's niet maar deelt zijn verhaal. — [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]] `1:42:32`
 - Zijn donkere kant volgens zijn vrouw: groot wantrouwen en het gevoel dat alles uit elkaar kan vallen, ook in een goed huwelijk. Zijn lichte kant: een zeer hoog empathisch vermogen en de neiging het beste in mensen te zien. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `12:18`
 - Hij probeert politieke tegenstanders niet te haten en neemt aan dat de meeste mensen goed zijn; liever te mild dan te cynisch, want cynisme over andermans motieven is een slechte uitgangspositie. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `16:55`
 - Van binnen ziet hij Trump als warm, genereus en gastvrij, en als intelligent; de media zouden een eendimensionaal beeld geven van een persoon die hij alleen kende uit ruzies met journalisten. ⚠️ — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `1:07:58`
@@ -133,6 +158,8 @@ afleveringen: 35
 - **Check-in gesprek over de relatie**: Vraag: gaat deze relatie de richting op die jij wilde? → Zo ja: wat gaat goed? Zo nee: wat heb je nodig en wat ben je bereid te doen? → Vraag toestemming om je eigen kant te delen → Deel hoe je je voelt zonder te beschuldigen en check of je emotionele instinct klopt → Spreek over waarden en keuzes, niet over uiterlijk — [[0217 - Jay Shetty 8 Rules For Perfect Love & Amazing Sex!]] `57:06`
 - **Van onverdraagzaam naar acceptatie**: Merk op wat je onverdraagzaam vindt bij je partner → Begrijp waarom ze er zijn en hoe ze er gekomen zijn → Geef het tijd (bijvoorbeeld de dag-73-regel: antwoorden komen niet op dag één) → Ga naar acceptatie en eventueel bewondering → Als waarden niet kloppen kun je beslissen te vertrekken — [[0217 - Jay Shetty 8 Rules For Perfect Love & Amazing Sex!]] `56:33`
 - **Luisteren dat iemand helpt (4 A's)**: Aandacht: luister diep met empathie → Acceptatie: probeer de ander niet te veranderen → Appreciatie: zie de uniekheid van de ander → Affectie: laat merken dat je om hem geeft → Geef geen advies — [[0241 - Stress Is Hurting You! 5 Proven Steps To Reverse Its Effects Deepak Chopr]] `01:00:24`
+- **Zes vragen voor gridlock**: Wat zijn je overtuigingen, waarden en ethiek bij dit standpunt? → Heb je achtergrond of kindertijd die hierbij past? → Waarom is dit zo belangrijk voor je? → Wat voel je bij je standpunt? → Wat is je ideale droom hierover? → Welk levensdoel of doel zit hierin? → Wissel om en vraag dezelfde dingen aan de ander, daarna compromis. — [[0337 - The Gottman Doctors Women Tend to Be More Unhappily Married, 96% Of Non-C]] `49:26`
+- **Vijfstappen herstel na een ruzie**: Noem elk de gevoelens die je had. → Vertel je kant vanuit 'ik', terwijl de ander meeschrijft, samenvat en valideert. → Deel triggers uit je verleden ('enduring vulnerabilities'). → Neem verantwoordelijkheid voor je aandeel en verontschuldig je. → Noem één ding dat jij en één ding dat je partner kan doen om herhaling te voorkomen. — [[0337 - The Gottman Doctors Women Tend to Be More Unhappily Married, 96% Of Non-C]] `01:14:39`
 
 ## Verwant
-[[Resilience]], [[Parenting]], [[Self-awareness]], [[Leadership]], [[Communication]], [[Purpose]], [[Mental health]], [[Anxiety]], [[Authenticity]], [[Therapy]], [[Trauma]], [[Social media]], [[Happiness]], [[Relationships]], [[Work-life balance]]
+[[Resilience]], [[Parenting]], [[Self-awareness]], [[Leadership]], [[Communication]], [[Trauma]], [[Purpose]], [[Authenticity]], [[Social media]], [[Anxiety]], [[Therapy]], [[Mental health]], [[Grief]], [[Loneliness]], [[Happiness]]

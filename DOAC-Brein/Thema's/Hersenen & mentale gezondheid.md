@@ -3,10 +3,10 @@ type: thema
 ---
 # Hersenen & mentale gezondheid
 
-136 afleveringen.
+158 afleveringen.
 
 ## Kernconcepten
-[[Resilience]], [[Anxiety]], [[Therapy]], [[Depression]], [[Sleep]], [[Authenticity]], [[Trauma]], [[Social media]], [[Grief]], [[Mental health]], [[Gratitude]], [[Work-life balance]], [[Addiction]], [[Meditation]], [[Imposter syndrome]], [[Purpose]], [[Vulnerability]], [[Parenting]], [[Burnout]], [[Happiness]], [[Alcohol]], [[Loneliness]], [[Identity]], [[Shame]], [[Boundaries]], [[Stress]], [[Self-awareness]], [[Childhood trauma]], [[Circadian rhythm]], [[Exercise]], [[People pleasing]], [[Entrepreneurship]], [[Perfectionism]], [[Neuroplasticity]], [[Creativity]], [[ADHD]], [[Empathy]], [[Cortisol]], [[Self-compassion]], [[Trust]]
+[[Anxiety]], [[Resilience]], [[Sleep]], [[Therapy]], [[Depression]], [[Trauma]], [[Social media]], [[Grief]], [[Authenticity]], [[Addiction]], [[Mental health]], [[Meditation]], [[Gratitude]], [[Work-life balance]], [[Purpose]], [[Vulnerability]], [[Imposter syndrome]], [[Parenting]], [[Alcohol]], [[Loneliness]], [[Burnout]], [[Happiness]], [[Stress]], [[Circadian rhythm]], [[Boundaries]], [[Childhood trauma]], [[Identity]], [[Exercise]], [[Shame]], [[People pleasing]], [[Cortisol]], [[Neuroplasticity]], [[Dopamine]], [[Entrepreneurship]], [[Self-awareness]], [[Perfectionism]], [[Creativity]], [[ADHD]], [[Gut microbiome]], [[Self-compassion]]
 
 ## Afleveringen
 - [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]]
@@ -18,6 +18,28 @@ type: thema
 - [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]]
 - [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]]
 - [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]]
+- [[0366 - The Gender Expert Men Are Emotionally Dependent On Women & We're Treating]]
+- [[0365 - The Ozempic Expert Ozempic Transforms Your Gut Microbiome! People Are Bei]]
+- [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]]
+- [[0363 - The Fasting Expert The Truth About Ozempic, These 3 Foods Are Leading To]]
+- [[0362 - Wim Hof They’re Lying To You About Disease & Inflammation!]]
+- [[0359 - The Menopause Doctor This Diet Delays Menopause! They're Lying To You Abo]]
+- [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]]
+- [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]]
+- [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]]
+- [[0353 - The Exercise Neuroscientist The Shocking Link Between Exercise And Dement]]
+- [[0351 - The Glucose Expert The Only Proven Way To Lose Weight Fast! Health Expert]]
+- [[0347 - Russ Cook (Hardest Geezer) I Haven't Told The Whole Truth About Africa!,]]
+- [[0346 - Ozempic Expert Ozempic Increases This Disease By A Factor Of 9! They're L]]
+- [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]]
+- [[0344 - World No. 1 Biohacking Expert I Tested 100,000 People's DNA. This Diet Wi]]
+- [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]]
+- [[0338 - The Better-Sex Doctor The Link Between Masturbating & Prostate Cancer! Th]]
+- [[0335 - The Childhood Trauma Doctor Your Childhood Trauma Changes The Shape Of Yo]]
+- [[0332 - The Relationship Therapist This Statistically Is The Best Age To Get Marr]]
+- [[0331 - The Male Psychology Doctor “There Is A Crisis Going On With Men!, “We’ve]]
+- [[0326 - The Orgasm Expert Women Don’t Like Penetrative Sex As Much As Men! This I]]
+- [[0323 - The Brain Professor Popular Treat Now Considered Deadlier Than Smoking!,]]
 - [[0319 - Harvard Psychiatrist THIS Food Is Causing The Mental Health Crisis! - Chr]]
 - [[0316 - The Mental Health Doctor “Sitting Is Increasing Your Anxiety!”, Your Phon]]
 - [[0315 - Yuval Noah Harari The Urgent Warning They Hope You Ignore, “More War Is C]]

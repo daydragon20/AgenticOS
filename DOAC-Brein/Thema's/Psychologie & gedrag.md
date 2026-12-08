@@ -3,10 +3,10 @@ type: thema
 ---
 # Psychologie & gedrag
 
-168 afleveringen.
+188 afleveringen.
 
 ## Kernconcepten
-[[Resilience]], [[Authenticity]], [[Anxiety]], [[Social media]], [[Imposter syndrome]], [[Gratitude]], [[Self-awareness]], [[Loneliness]], [[Trauma]], [[Grief]], [[Parenting]], [[Therapy]], [[Purpose]], [[Identity]], [[Vulnerability]], [[Happiness]], [[Mental health]], [[Depression]], [[Addiction]], [[Hedonic adaptation]], [[Entrepreneurship]], [[Self-worth]], [[Work-life balance]], [[Failure]], [[Leadership]], [[Perfectionism]], [[Meditation]], [[Boundaries]], [[Comfort zone]], [[People pleasing]], [[Attachment style]], [[Intrinsic motivation]], [[Burnout]], [[Childhood trauma]], [[Creativity]], [[Fame]], [[Forgiveness]], [[Relationships]], [[Trust]], [[Cancel culture]]
+[[Resilience]], [[Authenticity]], [[Anxiety]], [[Social media]], [[Imposter syndrome]], [[Loneliness]], [[Gratitude]], [[Trauma]], [[Self-awareness]], [[Grief]], [[Parenting]], [[Therapy]], [[Purpose]], [[Identity]], [[Addiction]], [[Mental health]], [[Vulnerability]], [[Happiness]], [[Depression]], [[Leadership]], [[Entrepreneurship]], [[Self-worth]], [[Failure]], [[Hedonic adaptation]], [[Work-life balance]], [[Perfectionism]], [[Meditation]], [[Boundaries]], [[Attachment style]], [[Childhood trauma]], [[Active listening]], [[Comfort zone]], [[Trust]], [[Cancel culture]], [[People pleasing]], [[Self-esteem]], [[Fame]], [[Intrinsic motivation]], [[Motivation]], [[Burnout]]
 
 ## Afleveringen
 - [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]]
@@ -23,6 +23,26 @@ type: thema
 - [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]]
 - [[0599 - Why Are You Still Letting Fear Control Your Future]]
 - [[0583 - Bruno Fernandes Roy Keane Twisted My Words. They Offered Me £200M, I Said]]
+- [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]]
+- [[0366 - The Gender Expert Men Are Emotionally Dependent On Women & We're Treating]]
+- [[0361 - Casual Sex Is Almost Always Dangerous For Women! This Is What Casual Sex]]
+- [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]]
+- [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]]
+- [[0348 - Rebel Wilson I Experimented With Ozempic! Childhood Trauma Was The Reason]]
+- [[0347 - Russ Cook (Hardest Geezer) I Haven't Told The Whole Truth About Africa!,]]
+- [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]]
+- [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]]
+- [[0339 - Tim Dillon (Comedian) The Boomers Are A Selfish Generation!. Gen Z Has Ex]]
+- [[0337 - The Gottman Doctors Women Tend to Be More Unhappily Married, 96% Of Non-C]]
+- [[0335 - The Childhood Trauma Doctor Your Childhood Trauma Changes The Shape Of Yo]]
+- [[0334 - The Manipulation Expert You're Being Manipulated!, Use Jealousy To Manipu]]
+- [[0333 - The Calories Expert Health Experts Are Wrong About Calories! The Surprisi]]
+- [[0332 - The Relationship Therapist This Statistically Is The Best Age To Get Marr]]
+- [[0331 - The Male Psychology Doctor “There Is A Crisis Going On With Men!, “We’ve]]
+- [[0330 - CIA Spy Leave The USA Before 2030!, Why You Shouldn't Trust Your Gut!, I]]
+- [[0329 - The Narcissism Doctor 1 In 6 People Are Narcissists!, Are Narcissists Bet]]
+- [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]]
+- [[0321 - Paul Brunson The 7030 Body Shape Is Scientifically The Most Sexy, The ONE]]
 - [[0318 - The Fasting Doctor “Fasting Cures Obesity!”, This Controversial New Drug]]
 - [[0317 - No. 1 Happiness Expert If Your Friends Get Divorced So Will You! Single F]]
 - [[0314 - Thierry Henry (EXCLUSIVE) I Cried Every Single Day, Dealing With Depressi]]

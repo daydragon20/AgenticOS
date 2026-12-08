@@ -19,4 +19,4 @@ afleveringen: 1
 - **Time-compressed feeding zoals Cole en zijn zoon**: Eet niet in de ochtend en breek je vasten rond lunchtijd, of beëindig je eetvenster in de middag → Eerste maaltijd: veel groenten, schoon eiwit, gezonde vetten (avocado, extra vergine olijfolie) of smoothie met fruit, groen, eiwitpoeder → Houd het redelijk en matig → Niet doen bij een eetstoornis — [[0231 - The Food Doctor The 4 Foods You MUST Avoid If You Want To Be Healthy! - D]] `1:09:30`
 
 ## Verwant
-[[MTHFR]], [[Seed oil]], [[Meditation]], [[Veganism]], [[Intermittent fasting]], [[Chronic stress]], [[Hormesis]], [[Gluten]], [[Dairy]], [[Alcohol]], [[Boundaries]], [[Self-compassion]], [[Intergenerational trauma]], [[Gut-brain axis]], [[Insulin resistance]]
+[[Gut-brain axis]], [[Vagus nerve]], [[Alcohol]], [[Homocysteine]], [[Chronic inflammation]], [[Boundaries]], [[Gluten]], [[Hormesis]], [[Sugar]], [[Seed oil]], [[Self-compassion]], [[Microbiome]], [[Functional medicine]], [[Forest bathing]], [[Veganism]]

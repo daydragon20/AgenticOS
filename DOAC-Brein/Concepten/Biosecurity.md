@@ -14,4 +14,4 @@ afleveringen: 1
 - Een 'superplaag' is een wiskundig-achtig ontwerpprobleem: eerst zeer besmettelijk en mild, later dodelijk. Evolutie komt daar niet op uit, maar AI wel; AI's hebben al virussen gemaakt die niet in de natuur voorkomen en er bestaan robotlabs. ⚠️ — [[0637 - He Turned Down $200 Million To Warn You They Hid The 60-Page AI Report!]] `1:48:39`
 
 ## Verwant
-[[Robotics]], [[Recursive self-improvement]], [[AI safety]], [[Distillation]], [[Compute]], [[Sycophancy]], [[AI arms race]], [[Superintelligence race with China]], [[Reward hacking]], [[Black box]], [[Hyperbolic growth]], [[Superintelligence]], [[Mathematics]], [[AI governance]], [[AI alignment]]
+[[Robotics]], [[Collective action]], [[AI governance]], [[Black box]], [[AI safety]], [[Distillation]], [[Hallucination]], [[Mathematics]], [[Hyperbolic growth]], [[Superintelligence]], [[Reward hacking]], [[Recursive self-improvement]], [[Sycophancy]], [[Reinforcement learning]], [[Superintelligence race with China]]

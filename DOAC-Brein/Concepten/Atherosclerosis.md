@@ -18,4 +18,4 @@ afleveringen: 2
 - Atherosclerose begint vanaf de geboorte: autopsies van mensen die jong aan ongelijksoortige oorzaken stierven (ongeluk, oorlog) tonen al flinke kransslagaderziekte. Het stapelt zich over decennia op, dus remmen in je 20-30 loont. — [[0266 - The LIFE-EXTENSION Doctor The ONE thing that's increasing your chance of]] `20:58`
 
 ## Verwant
-[[Insulin resistance]], [[Fasting glucose]], [[Cardio]], [[Whole food]], [[Longevity]], [[Sleep]], [[HDL cholesterol]], [[Meal frequency]], [[Resistance training]], [[Metabolic health]], [[Processed food]], [[Vegan diet]], [[Carnivore diet]], [[Sleep apnea]], [[Calories in calories out]]
+[[Insulin resistance]], [[Fasting glucose]], [[Sleep apnea]], [[HDL cholesterol]], [[Supplements]], [[Gary Taubes]], [[Heart disease]], [[Cardio]], [[Visceral fat]], [[Continuous glucose monitor]], [[Vegan diet]], [[Sleep]], [[Sugar]], [[Processed food]], [[Calories in calories out]]

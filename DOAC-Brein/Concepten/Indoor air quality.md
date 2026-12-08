@@ -21,4 +21,4 @@ afleveringen: 1
 - Een raam een beetje openzetten maakt een groot verschil voor CO2 in kantoor of hotelkamer; de officiële grens van 5000 ppm vindt Nestor onjuist. — [[0279 - The Breathing Expert Breathing Through Your Mouth Can Cause ADHD, Diabete]] `1:24:02`
 
 ## Verwant
-[[Carbon dioxide]], [[Autoimmune disease]], [[Asthma]], [[Posture]], [[Longevity]], [[Lung capacity]], [[Parasympathetic nervous system]], [[Sleep]], [[Facial development]], [[Diaphragm]], [[Sleep apnea]], [[Industrial food]], [[Sympathetic nervous system]], [[Diabetes]], [[Nitric oxide]]
+[[Sleep apnea]], [[Vagus nerve]], [[Heart rate variability]], [[Email apnea]], [[Diabetes]], [[Nasal breathing]], [[Industrial food]], [[BOLT score]], [[Hyperventilation]], [[Facial development]], [[Sleep]], [[Posture]], [[Asthma]], [[Lung capacity]], [[Sympathetic nervous system]]

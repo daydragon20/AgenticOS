@@ -18,4 +18,4 @@ afleveringen: 1
 - De beste oplossing voor jongens is meer mannen die zich met hen bemoeien; mannen aarzelen uit angst voor verdachtmaking, terwijl 99,999% van die betrokkenheid positief is. — [[0286 - The Relationships Professor “This Is An Emergency!” The Number Of Men Hav]] `49:56`
 
 ## Verwant
-[[Education system]], [[Dating]], [[Online dating]], [[Hypergamy]], [[Accountability]], [[Compound interest]], [[Attraction]], [[Purpose]], [[Culture]], [[Alcohol]], [[Pornography]], [[Deaths of despair]], [[Workplace relationships]], [[Time management]], [[Mental health]]
+[[Self-improvement]], [[Culture]], [[Alcohol]], [[Mental health]], [[Online dating]], [[Suicide]], [[Vocational training]], [[Relationships]], [[Purpose]], [[Misinformation]], [[Exercise]], [[Loneliness]], [[Artificial intelligence]], [[Frugality]], [[Gender]]

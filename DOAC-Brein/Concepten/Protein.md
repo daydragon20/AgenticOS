@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 10
+afleveringen: 15
 ---
 # Protein
 
-*Komt voor in 10 aflevering(en).*
+*Komt voor in 15 aflevering(en).*
 
 ## Hoe gasten het zien
 - Het meest verzadigende macronutrient; kost veel energie om te verteren, waardoor ongeveer 30 procent van de eiwitcalorieen verloren gaat. — [[0218 - The Weight Loss Scientist You've Been LIED To About Calories, Dieting & L]]
@@ -13,6 +13,10 @@ afleveringen: 10
 - Eiwit is volgens hem overhyped: de meeste mensen krijgen er ongeveer twee keer te veel van, en het teveel wordt omgezet in suikers en vet. — [[0287 - The Food Doctor Extra Protein Is Making You Fatter! The 6 Food Lies Every]]
 - Haver adviseert nu veel meer eiwit dan in haar eerste boek om spiermassa te behouden. — [[0308 - The No.1 Menopause Doctor They’re Lying To You About Menopause! Brand New]]
 - Richtwaarde 16% van de dagenergie uit eiwit; bonen, tofu en andere bronnen tellen mee. — [[0310 - The Top 7 Belly Fat Burning Hacks For 2024 That Are PROVEN To Work!]]
+- Eiwitinname van minimaal ongeveer 2 gram per kilo lichaamsgewicht voor spieropbouw of behoud tijdens vetverlies. — [[0328 - The Muscle Growth Doctor The Anti-Ageing Cure No One Is Talking About!, E]]
+- Hyman adviseert veel meer eiwit dan de officiële norm, met 30-40 g bij het ontbijt. — [[0341 - The Longevity Expert The Truth About Ozempic, The Magic Weight Loss Drug]]
+- Pelz adviseert minstens 30 gram bij de eerste maaltijd en gespreide doses; te veel in een keer kan bij insulineresistentie tot vet leiden. — [[0363 - The Fasting Expert The Truth About Ozempic, These 3 Foods Are Leading To]]
+- Eiwit als prioriteit voor spierbehoud, ook of juist tijdens GLP-1-gebruik. — [[0365 - The Ozempic Expert Ozempic Transforms Your Gut Microbiome! People Are Bei]]
 - Eiwit combineren met creatine geeft iets meer spiermassa en prestatie; de meeste mensen halen genoeg eiwit, wel op kwaliteit letten. — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]]
 - Totale eiwitinname over de dag telt; het 'anabole venster' van 15 minuten na de training is grotendeels onwaar. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]]
 - Hoge complete-eiwit-per-calorie-voeding, zoals eieren, mager vlees en vis. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]]
@@ -30,6 +34,16 @@ afleveringen: 10
 - **Plan voeding vooraf met eiwit, groente, fruit, noten en zaden.** — Haver doet dit zelf voor eiwit, vezels en ontstekingsremming. — [[0308 - The No.1 Menopause Doctor They’re Lying To You About Menopause! Brand New]] `1:10:14`
 - **Houd je eten aan drie getallen: 16% eiwit, 30 gram vezels, maximaal 5% toegevoegde suikers.** — Werkt volgens Yeo bij elk dieet, ook keto, en is duurzaam. — [[0310 - The Top 7 Belly Fat Burning Hacks For 2024 That Are PROVEN To Work!]] `06:15`
 - **Eet het grootste deel van je calorieën en veel eiwit vroeg op de dag.** — Lichaam metaboliseert voedsel beter na het opstaan. — [[0313 - The Fitness Scientist Even A Little Alcohol Is Hurting Your Health!, Late]] `1:26:34`
+- **Als je spier wilt opbouwen en mager blijven, eet 10 tot 15 procent boven onderhoud.** — Zo bouw je spier met minimaal vet. — [[0328 - The Muscle Growth Doctor The Anti-Ageing Cure No One Is Talking About!, E]] `1:33:35`
+- **Bouw je plan voor vetverlies rond volhouden en je eigen pijnpunten.** — Adherence is de belangrijkste voorspeller. — [[0328 - The Muscle Growth Doctor The Anti-Ageing Cure No One Is Talking About!, E]] `2:10:38`
+- **Gebruik Ozempic alleen bij echte noodzaak en combineer het met veel eiwit, krachttraining en meting van lichaamssamenstelling.** — Ongeveer de helft van het gewichtsverlies is spier; zonder behoud wordt je metabolisme slechter. — [[0341 - The Longevity Expert The Truth About Ozempic, The Magic Weight Loss Drug]] `33:32`
+- **Ontbijt met eiwit en vet, niet met suiker.** — Activeert metabolisme en eiwitsynthese en voorkomt bloedsuikerpiek en trek. — [[0341 - The Longevity Expert The Truth About Ozempic, The Magic Weight Loss Drug]] `40:16`
+- **Eet ten minste 30 gram eiwit per maaltijd en neem bij actieve leefstijl een half tot een gram eiwit per pond lichaamsgewicht per dag.** — Met leeftijd krijg je anabole resistentie; spier is de valuta van lang leven. — [[0341 - The Longevity Expert The Truth About Ozempic, The Magic Weight Loss Drug]] `01:21:09`
+- **Dien je eiwit gespreid toe: minstens 30 g bij de eerste maaltijd en tot 1-1,5 g per kg (ideaal) lichaamsgewicht per dag.** — Eerste maaltijd opent aminozuursensor; te veel in een keer kan bij insulineresistentie tot glucose en vet leiden. — [[0363 - The Fasting Expert The Truth About Ozempic, These 3 Foods Are Leading To]] `1:21:15`
+- **Bescherm spier met krachttraining en eiwit zolang je GLP-1 gebruikt of afvalt.** — Spier is de basis van insulinegevoeligheid en zonder deze twee niet-onderhandelbaren eet je gewoon 'minder slecht voedsel'. — [[0365 - The Ozempic Expert Ozempic Transforms Your Gut Microbiome! People Are Bei]] `50:24`
+- **Neem bij PCOS eerst eiwit, minder chemicaliën, wandelen, licht, slaap en krachttraining.** — PCOS is volgens Moore metabole disfunctie met hoge androgenen en laag progesteron; ze zegt zo veel PCOS omgedraaid te hebben. — [[0365 - The Ozempic Expert Ozempic Transforms Your Gut Microbiome! People Are Bei]] `1:07:00`
+- **Eet gekleurd, volwaardig en eiwitrijk eten, maar haal niet alles tegelijk weg.** — Moore wil mensen niet dingen afnemen; als je eiwit en voedingsdichtheid prioriteit geeft, volgen betere keuzes. — [[0365 - The Ozempic Expert Ozempic Transforms Your Gut Microbiome! People Are Bei]] `1:41:39`
+- **Eet circa 1 gram eiwit per pond ideaal lichaamsgewicht, van hoge kwaliteit.** — Spieropbouw en botondersteuning. — [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]] `1:17:54`
 - **Eet ongeveer 1,2-1,6 g eiwit per kg lichaamsgewicht per dag en let op de kwaliteit.** — Meer eiwit gaat niet automatisch naar spier; de meeste mensen halen genoeg. — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `53:04`
 - **Eet voor je traint indien mogelijk.** — Bloedsuiker en beschikbare brandstof voor de training; prestatie is altijd beter. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `31:18`
 - **Eet eiwitten met een hoge complete-eiwit-per-calorie-ratio.** — Efficiënter dan alternatieven. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `38:47`
@@ -47,6 +61,13 @@ afleveringen: 10
 - Wie echt extra eiwit nodig kan hebben: ouderen die weinig eten, zieken, mensen op medicatie, strikte vegetariers of veganisten die weinig eten, en bodybuilders die tegelijk willen afvallen. — [[0287 - The Food Doctor Extra Protein Is Making You Fatter! The 6 Food Lies Every]] `07:22`
 - Noten en zaden tellen als planten, zijn rijk aan vezel en eiwit en voeden honderden tot duizenden soorten microben; een pot met 10 soorten is een snelle manier om 10 planten per week binnen te krijgen. — [[0287 - The Food Doctor Extra Protein Is Making You Fatter! The 6 Food Lies Every]] `16:49`
 - Te veel eiwit zonder te trainen belast de nieren, die stikstof moeten afvoeren; 16% van de energie is de sweet spot. — [[0310 - The Top 7 Belly Fat Burning Hacks For 2024 That Are PROVEN To Work!]] `06:15`
+- Eiwittiming is voor spiergroei irrelevant; koolhydraattiming doet vooral ertoe voor herstel bij atleten die meerdere keren per dag trainen. 16:8 vasten is niet effectiever voor vetverlies dan niet vasten zodra calorieën en eiwit gelijk zijn. — [[0328 - The Muscle Growth Doctor The Anti-Ageing Cure No One Is Talking About!, E]] `1:35:11`
+- Suiker en bewerkte koolhydraten 's ochtends (ontbijtgranen, pannenkoeken, bagels, gezoete yoghurt) zijn het slechtste voor je biologie omdat ze bloedsuiker en insuline opjagen en tot honger en gewichtstoename leiden; eiwit en vet 's ochtends activeren het metabolisme en de eiwitsynthese. — [[0341 - The Longevity Expert The Truth About Ozempic, The Magic Weight Loss Drug]] `40:16`
+- De officiële eiwitnorm (0,8 g per kilo) is bedoeld om een tekortziekte te voorkomen, niet voor optimale gezondheid; Hyman adviseert ongeveer het dubbele. ⚠️ — [[0341 - The Longevity Expert The Truth About Ozempic, The Magic Weight Loss Drug]] `01:21:09`
+- Bij de eerste maaltijd minstens 30 gram eiwit opent een aminozuurssensor die spieren de rest van de dag ontvankelijk maakt voor eiwit. Bij sommigen, vooral perimenopauzale vrouwen die nog niet insulinegevoelig zijn, wordt teveel eiwit in een keer glucose en vet. — [[0363 - The Fasting Expert The Truth About Ozempic, These 3 Foods Are Leading To]] `1:21:15`
+- GLP-1 zou angiogenese in de spier bevorderen en spiereiwitsynthese induceren; het is de caloriebeperking die spier afbreekt, niet het GLP-1 zelf. ⚠️ — [[0365 - The Ozempic Expert Ozempic Transforms Your Gut Microbiome! People Are Bei]] `48:52`
+- Veel patiënten op hoge doses eten dezelfde slechte voeding, maar minder volume; Moore noemt krachttraining en eiwit de twee niet-onderhandelbare voorwaarden die artsen en patiënten vaak overslaan. — [[0365 - The Ozempic Expert Ozempic Transforms Your Gut Microbiome! People Are Bei]] `50:24`
+- Leucine activeert de mTOR-spieropbouwroute het sterkst; whey bevat ongeveer 10%, dierlijk eiwit ongeveer 8%, plantaardig ongeveer 6,5%. Plantaardig kan, maar je moet meer eten. — [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]] `1:54:09`
 - Creatine plus kwalitatief eiwit geeft iets meer spiermassa en prestatie dan elk afzonderlijk; de meeste mensen halen tegenwoordig genoeg eiwit, vooral vegetariërs moeten iets meer eten voor alle essentiële aminozuren. — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `52:33`
 - Vasten leert je niet hoe je eet als je niet vast; in een beperkt eetvenster wordt het moeilijker genoeg eiwit, koolhydraten en vet binnen te krijgen. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `28:40`
 - Het 15-minutenvenster na training voor eiwit is grotendeels onwaar: spieren bouwen 10-72 uur eiwitfabrieken. Totale eiwitten en calorieën over 24 uur tellen. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `30:46`
@@ -60,6 +81,8 @@ afleveringen: 10
 - **Koolhydraten aankleden**: Combineer zetmeel of suiker met eiwit, vet of vezels → Eet liever niet op een lege maag — [[0243 - The Scary New Research On Sugar & How They Made You Addicted To It! Jessi]] `1:16:42`
 - **Haver's dagelijkse eetschema**: Pak de avond ervoor maaltijden en snacks in → Breek het vasten rond 12:00 → Eet veel eiwit, groene groente, fruit, noten en zaden → Snack tussen patiënten door; eiwitreep of shake → Avond: zalm, burger of dergelijk met salade van avocado en kikkererwten → Klaar met eten voor 20:00 — [[0308 - The No.1 Menopause Doctor They’re Lying To You About Menopause! Brand New]] `1:10:14`
 - **Drie voedingsgetallen (Yeo)**: 16% van de energie uit eiwit → 30 gram vezels per dag → Toegevoegde suikers maximaal 5% van de energie → Toepasbaar op elk dieet — [[0310 - The Top 7 Belly Fat Burning Hacks For 2024 That Are PROVEN To Work!]] `06:15`
+- **Moore's PCOS-aanpak**: 30 g eiwit per maaltijd, drie maaltijden per dag, bij voorkeur dierlijk → Chemicaliën uit beauty-routines schrappen (haar, nagels, botox, huidverzorging) → Drie keer per dag 10 minuten buiten wandelen, met ochtend- en late-middagzon → Blauw licht blokkeren, schermen stoppen rond 22:00 → Krachttraining opbouwen → Progesteron toevoegen onder begeleiding → Zo volwaardig mogelijk eten — [[0365 - The Ozempic Expert Ozempic Transforms Your Gut Microbiome! People Are Bei]] `1:07:00`
+- **Metabole basis voor wie wil afvallen met GLP-1**: Krachttraining een paar keer per week (water jugs, squats, push-ups) → Eiwit prioriteit geven → Voedingsdicht, kleurrijk, onbewerkt eten → Drie wandelingen per dag → Slaap beschermen → Stress verminderen en meditatie — [[0365 - The Ozempic Expert Ozempic Transforms Your Gut Microbiome! People Are Bei]] `1:40:05`
 
 ## Verwant
-[[Sleep]], [[Circadian rhythm]], [[Intermittent fasting]], [[Fiber]], [[Cortisol]], [[Insulin resistance]], [[Muscle mass]], [[Dopamine]], [[Inflammation]], [[Creatine]], [[Resistance training]], [[Added sugar]], [[Melatonin]], [[Caffeine]], [[Mental health]]
+[[Sleep]], [[Insulin resistance]], [[Intermittent fasting]], [[Circadian rhythm]], [[Fiber]], [[Muscle mass]], [[Cortisol]], [[Dopamine]], [[Gut microbiome]], [[Inflammation]], [[Sarcopenia]], [[Creatine]], [[Vitamin D]], [[Strength training]], [[Ketogenic diet]]

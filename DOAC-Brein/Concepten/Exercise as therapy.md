@@ -18,4 +18,4 @@ afleveringen: 1
 - Touwtjespringen en trainen dwingen aanwezigheid af: als je niet aanwezig bent, word je geraakt. Meditatie lukt haar niet, want dan denkt ze aan haar to-dolijst. — [[0058 - How She Built Her Confidence, and Then an Empire with Krissy Cela]] `01:25:54`
 
 ## Verwant
-[[Self-criticism]], [[Discipline]], [[Immigration]], [[Brand building]], [[Intrinsic motivation]], [[Cultural differences]], [[Bullying]], [[Romantic relationship]], [[Gambling addiction]], [[Social media]], [[Authenticity]], [[Entrepreneurship]], [[Presence]], [[Regret]], [[Work-life balance]]
+[[Intrinsic motivation]], [[Brand building]], [[Cultural differences]], [[Authenticity]], [[Friendship]], [[Self-criticism]], [[Co-founder relationship]], [[Work-life balance]], [[Representation]], [[Habit formation]], [[Romantic relationship]], [[Entrepreneurship]], [[Self-confidence]], [[Depression]], [[Presence]]

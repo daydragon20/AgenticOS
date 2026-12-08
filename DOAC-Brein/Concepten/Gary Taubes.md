@@ -13,4 +13,4 @@ afleveringen: 1
 - Zijn omslagpunt was de gedachte dat het soort voedsel belangrijker is dan de hoeveelheid; na het schrappen van suiker hield hij het gewicht jarenlang vol, anders dan met calorieën tellen. — [[0240 - No.1 Heart Surgeon Cardio Is A Waste Of Time For Weight Loss! Philip Ovad]] `07:14`
 
 ## Verwant
-[[Fasting glucose]], [[Cardio]], [[Whole food]], [[Longevity]], [[Sleep]], [[HDL cholesterol]], [[Meal frequency]], [[Resistance training]], [[Metabolic health]], [[Atherosclerosis]], [[Processed food]], [[Vegan diet]], [[Insulin resistance]], [[Carnivore diet]], [[Sleep apnea]]
+[[Fasting glucose]], [[Sleep apnea]], [[HDL cholesterol]], [[Supplements]], [[Heart disease]], [[Cardio]], [[Visceral fat]], [[Continuous glucose monitor]], [[Vegan diet]], [[Sleep]], [[Sugar]], [[Processed food]], [[Calories in calories out]], [[Insulin resistance]], [[Waist circumference]]

@@ -14,4 +14,4 @@ afleveringen: 1
 - Mensen verliezen gewicht op het alkalische dieet omdat het in feite een restrictief plantaardig dieet is zonder vlees en zuivel. De bedenker, Robert Young, kwam in de gevangenis. — [[0218 - The Weight Loss Scientist You've Been LIED To About Calories, Dieting & L]] `1:22:08`
 
 ## Verwant
-[[Protein]], [[Satiety]], [[Orthorexia]], [[Body positivity]], [[Veganism]], [[Intermittent fasting]], [[Calorie]], [[Fiber]], [[Lactose intolerance]], [[Resistance training]], [[BMI]], [[Leptin]], [[Muscle mass]], [[Set point]], [[Genetics]]
+[[Weight stigma]], [[Obesity]], [[Added sugar]], [[Ketogenic diet]], [[Body positivity]], [[Orthorexia]], [[BMI]], [[Gluten intolerance]], [[MC4R]], [[Fiber]], [[Genetics]], [[Veganism]], [[Lactose intolerance]], [[Set point]], [[Protein]]

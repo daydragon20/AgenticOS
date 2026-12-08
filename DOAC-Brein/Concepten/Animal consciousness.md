@@ -16,4 +16,4 @@ afleveringen: 1
 - Honden en katten hebben een eigen niveau van bewustzijn; bij insecten, virussen en bacteriën is hij sceptisch omdat de informatieverwerking te beperkt lijkt. ⚠️ — [[0607 - Are We Living In A Simulation The Physics That Proves We Might Be]] `1:10:14`
 
 ## Verwant
-[[Multiverse]], [[Recursive self-improvement]], [[Veganism]], [[Longevity]], [[String theory]], [[World model]], [[Cosmic microwave background]], [[Creativity]], [[Simulation hypothesis]], [[Artificial intelligence]], [[Big Bang]], [[Free will]], [[Religion]], [[Entropy]], [[Consciousness]]
+[[Entropy]], [[Wormhole]], [[Artificial intelligence]], [[Time travel]], [[Large language model]], [[Denial of death]], [[Meaning of life]], [[Creativity]], [[World model]], [[Veganism]], [[Multiverse]], [[String theory]], [[Extraterrestrial life]], [[Time perspective]], [[Simulation hypothesis]]

@@ -32,4 +32,4 @@ afleveringen: 4
 - Wie geen tijd inplant voor zijn partner maakt haar de residual beneficiary die alleen restjes tijd krijgt. Niet spontaan tijd maken betekent niet dat je minder liefhebt, maar dat je prioriteiten niet kloppen. — [[0249 - No.1 Habit & Procrastination Expert We've Got ADHD Wrong! Break Any Habit]] `49:33`
 
 ## Verwant
-[[Resilience]], [[Self-awareness]], [[Competition]], [[Identity]], [[Discipline]], [[Hedonic adaptation]], [[Empathy]], [[Procrastination]], [[Entrepreneurship]], [[Social comparison]], [[Burnout]], [[Relationships]], [[Communication]], [[Imposter syndrome]], [[Addiction]]
+[[Self-awareness]], [[Resilience]], [[Competition]], [[Relationships]], [[Procrastination]], [[Social comparison]], [[Communication]], [[Hedonic adaptation]], [[Entrepreneurship]], [[Burnout]], [[Empathy]], [[Discipline]], [[Identity]], [[Carrière]], [[Imposter syndrome]]

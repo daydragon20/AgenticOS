@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 16
+afleveringen: 19
 ---
 # Risk taking
 
-*Komt voor in 16 aflevering(en).*
+*Komt voor in 19 aflevering(en).*
 
 ## Hoe gasten het zien
 - Mensen met een vangnet nemen volgens Tom te weinig risico en kiezen te veilige carrières. — [[0086 - Monzo CEO On Death Threats, Depression & Digital Banking Wars - Tom Blomf]]
@@ -20,6 +20,9 @@ afleveringen: 16
 - Berekende risico's over tijd winnen, impulsieve niet; wie na verlies geen risico meer durft te nemen verliest uiteindelijk. — [[0273 - How I Manipulated The World's Richest Men “They Lost $100 Million In One]]
 - Een cultuur moet falen verdragen om mensen risico te laten nemen, ook bij een bedrijf dat verantwoordelijkheid draagt. — [[0285 - Spotify Founder “Spotify Was A Stupid Idea!” How A 23 Year Old Shy, Under]]
 - Experimenteren met het risico op falen; Musk stelt dat je minder dan 20% faalkans neemt als je niet genoeg riskeert. — [[0303 - The Man Who Followed Elon Musk Everywhere Elon's Dad Abused Him, His Tran]]
+- Succesvolle ondernemers nemen gecalculeerde risico's en verkleinen het nadeel; ze houden niet van risico als zodanig. — [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]]
+- Jonge mensen krijgen in het echte leven te weinig risico en vrijheid, en zoeken die online. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]]
+- Beginnen met te weinig geld en zonder visum, in de overtuiging dat het onderweg wel oplost; hij had geen luxe om te wachten. — [[0347 - Russ Cook (Hardest Geezer) I Haven't Told The Whole Truth About Africa!,]]
 - Alle beste dingen vragen risico; grootsheid en risico gaan hand in hand, zoals een koorddanser die slaagt of valt. — [[0617 - How Do You Know When Your Art Is Actually Finished]]
 - Het slechtste scenario is dat je terug moet naar een baan; niet proberen is erger. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]]
 
@@ -45,6 +48,10 @@ afleveringen: 16
 - **Beloon gewenste gedragingen bewust om cultuur te bouwen.** — Cultuur is het schaalbaarste en wordt door elk gedrag gevormd. — [[0285 - Spotify Founder “Spotify Was A Stupid Idea!” How A 23 Year Old Shy, Under]] `01:14:32`
 - **Laat kinderen meer risico lopen en bescherm ze minder.** — Een generatie risiconemers kweekt de volgende. — [[0303 - The Man Who Followed Elon Musk Everywhere Elon's Dad Abused Him, His Tran]] `16:45`
 - **Voer zoveel mogelijk experimenten uit en zie mislukkingen als data.** — Wie nooit faalt neemt te weinig risico. — [[0303 - The Man Who Followed Elon Musk Everywhere Elon's Dad Abused Him, His Tran]] `1:08:15`
+- **Neem gecalculeerde risico's en verklein het nadeel.** — De succesvolste ondernemers nemen voorzichtige risico's; nooit risico nemen is ook riskant. — [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]] `46:39`
+- **Laat jongeren in het echte leven risico's nemen en geef ze zoveel vrijheid als ze aankunnen.** — Anders zoeken ze vrijheid online. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `29:01`
+- **Stel jezelf de vraag wat het ergste is dat kan gebeuren en probeer het gewoon.** — Zo begon de Azië-Londen-run en later de Afrika-run. — [[0347 - Russ Cook (Hardest Geezer) I Haven't Told The Whole Truth About Africa!,]] `39:54`
+- **Als iets onmogelijks vastzit, ga voor het gedurfde plan en zoek de beslisser bovenaan.** — Dat leverde het Algerijnse visum op. — [[0347 - Russ Cook (Hardest Geezer) I Haven't Told The Whole Truth About Africa!,]] `1:40:57`
 - **Leg de druk van geldverdienen niet op je kunst.** — Anders neem je kortetermijnbeslissingen die het eigenlijke werk beschadigen. — [[0617 - How Do You Know When Your Art Is Actually Finished]] `43:32`
 - **Neem een risico als je iets echt wilt.** — Niet proberen is erger dan falen. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `1:05:19`
 
@@ -91,6 +98,17 @@ afleveringen: 16
 - Musk wil via first principles regels en risicomijdende cultuur omzeilen: de VS zijn volgens hem veranderd van een natie van risiconemers in een land met meer regelgevers dan risiconemers. — [[0303 - The Man Who Followed Elon Musk Everywhere Elon's Dad Abused Him, His Tran]] `27:43`
 - Starship-lanceringen die ontploften gelden voor Musk als succes omdat ze leren opleveren; cultuur van NASA en Boeing experimenteert te weinig. — [[0303 - The Man Who Followed Elon Musk Everywhere Elon's Dad Abused Him, His Tran]] `1:08:15`
 - Musk drukt radicale ideeën door (Cybertruck van rvs-exoskelet, Starship) tegen weerstand in; ca. 80% lukt, maar het levert ook puin op, zoals het afschaffen van moderatieteams bij Twitter. — [[0303 - The Man Who Followed Elon Musk Everywhere Elon's Dad Abused Him, His Tran]] `1:09:17`
+- Ondernemers die meer experimenteren zijn succesvoller, omdat ze sneller pivoteren en meer marktfeedback krijgen (Lean Startup, Eric Ries). — [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]] `28:02`
+- Geboortevolgorde: de wetenschap is rommelig, maar twee kleine effecten zijn consistent. Eerstgeborenen scoren iets hoger op IQ-tests (tutoreffect: uitleggen aan jongere broers en zussen) en latergeborenen nemen meer risico's. ⚠️ — [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]] `41:30`
+- In een studie van Frank Sulloway naar broers in de Major League Baseball probeerden latergeborenen vaker een honk te stelen en slaagden daar ook vaker in. — [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]] `43:03`
+- De meest succesvolle ondernemers houden niet van risico; ze nemen gecalculeerde risico's, verkleinen het nadeel en vergroten het voordeel. Nooit risico nemen is zelf riskant, zoals een portefeuille met alleen veilige fondsen. — [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]] `46:39`
+- Elon Musk gaf Grant eerlijk een kans van rond 7-8% (later 11%) om Mars te halen; SpaceX begon met het haalbaardere doel van herbruikbare raketten. Een wild idee heeft een zijpad nodig dat een levensvatbaar bedrijf bouwt. — [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]] `48:12`
+- Zelfvertrouwen bouw je door de sprong te nemen, niet door erop te wachten: je wordt klaar door situaties aan te gaan waarin je nog niet uitblinkt. — [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]] `1:17:14`
+- Door helikopterouderschap krijgen jongeren geen risico of vrijheid in het echte leven, dus zoeken ze die online; 14-jarigen waren vroeger babysitters, nu hebben ze er zelf een nodig. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `29:01`
+- Zijn eerste grote loop (Azië naar Londen, 71 marathons in 66 dagen, 11 landen) deed hij alleen met hangmat, zonder team en nauwelijks publiek; de houding was gewoon proberen: wat is het ergste dat kan gebeuren? — [[0347 - Russ Cook (Hardest Geezer) I Haven't Told The Whole Truth About Africa!,]] `38:20`
+- Na de Azië-Londen-run bedacht hij dat content maken merken kan aantrekken die avonturen betalen; het duurde drie tot vier jaar om die puzzel te leggen. — [[0347 - Russ Cook (Hardest Geezer) I Haven't Told The Whole Truth About Africa!,]] `46:08`
+- Hij begon met 10.000 pond, ongeveer 4% van wat nodig was, omdat eerdere maanden en verkeerde mensen het budget van 50.000 hadden opgegeten; het was nu of nooit en hij vertrouwde erop dat het zou lukken. — [[0347 - Russ Cook (Hardest Geezer) I Haven't Told The Whole Truth About Africa!,]] `57:30`
+- Voor het visum in Algerije koos hij een gedurfde online campagne op Twitter ('Hail Mary') omdat alleen iemand bovenaan kon beslissen; die werd viraal, Elon Musk reageerde en Algerije bood een visum aan. — [[0347 - Russ Cook (Hardest Geezer) I Haven't Told The Whole Truth About Africa!,]] `1:40:57`
 - Het beste werk daagt uit: de maker en de kijker. Echt revolutionair werk ontbreekt het eerst aan context, dus je vindt het bij eerste keer horen vaak niet leuk (voorbeeld: Kanye's Yeezus, Radiohead's Kid A). — [[0617 - How Do You Know When Your Art Is Actually Finished]] `09:44`
 - Bij Linkin Park koos hij met de band voor een nieuwe stijl in plaats van nog een rap-rockalbum. De helft van het publiek vond het niets, de helft hield ervan, maar de band kreeg een veel langere carrière omdat het genre aan het einde van zijn tijd was. — [[0617 - How Do You Know When Your Art Is Actually Finished]] `13:23`
 - 99 Problems werd door de president van Def Jam als 'nooit een single' bestempeld omdat het niet klonk als de radio; juist daarom had het impact. System of a Down werd door een toonaangevende radio-programmeur geweigerd en werd een jaar later de meest gevraagde song; recent verkocht de band twee avonden een stadion van 80.000 plaatsen in Parijs uit. — [[0617 - How Do You Know When Your Art Is Actually Finished]] `18:04`
@@ -109,4 +127,4 @@ afleveringen: 16
 - **De 900 leren: voortgang in kleine, geïsoleerde stappen**: Ontdek eerst waar je in de lucht bent (jaren van pogingen) → Controleer snelheid en afzet (snap) en je zicht op de landingszone → Test aanpassingen aan je gewicht: eerst te ver naar voren, dan te ver naar achteren, dan het verschil splitsen → Herhaal tot het regelmatig lukt — [[0233 - Tony Hawk The Man With The $1.4 Billion Name! Burnout, Obsession & Regret]] `51:41`
 
 ## Verwant
-[[Resilience]], [[Leadership]], [[Mental health]], [[Parenting]], [[Failure]], [[Purpose]], [[Entrepreneurship]], [[Happiness]], [[Work-life balance]], [[Hiring]], [[Sleep]], [[Product-market fit]], [[Relationships]], [[Creativity]], [[Imposter syndrome]]
+[[Resilience]], [[Mental health]], [[Purpose]], [[Parenting]], [[Leadership]], [[Failure]], [[Happiness]], [[Entrepreneurship]], [[Work-life balance]], [[Relationships]], [[Hiring]], [[Delegation]], [[Creativity]], [[Imposter syndrome]], [[Sleep]]

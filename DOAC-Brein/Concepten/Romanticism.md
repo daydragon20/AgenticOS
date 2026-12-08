@@ -19,4 +19,4 @@ afleveringen: 1
 - Geloof in 'de juiste persoon' veroorzaakt meer woede en teleurstelling dan welk ander geloof; juistheid bevat een hoop foutheid. Winnicotts 'good enough' geldt ook voor geliefden: niemand heeft een perfecte nodig. — [[0311 - The Love Expert We've Built A Loveless Society & It's Making Us Depressed]] `1:05:49`
 
 ## Verwant
-[[Insomnia]], [[Projection]], [[Mental health]], [[Active listening]], [[Shame]], [[Intimacy]], [[Psychotherapy]], [[Good enough parent]], [[Religion]], [[Childhood trauma]], [[Meritocracy]], [[Suicide]], [[Psychosomatic symptoms]], [[Perfectionism]], [[Unprocessed emotion]]
+[[Sexless relationship]], [[Mental health]], [[Psychotherapy]], [[Suicide]], [[Individualism]], [[Self-awareness]], [[Meritocracy]], [[Perfectionism]], [[Conflict resolution]], [[Projection]], [[Childhood trauma]], [[Psychosomatic symptoms]], [[Habituation]], [[Resilience]], [[Attachment style]]

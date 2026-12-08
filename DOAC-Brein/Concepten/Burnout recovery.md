@@ -14,4 +14,4 @@ afleveringen: 1
 - Toen Joe zijn manager vertelde dat hij overwoog te stoppen, stuurde zij hem een zorgpakket dat precies was wat hij nodig had; het gevoel dat hij zijn werk haatte was daardoor kortdurend. — [[0172 - Growing A 10+ Million Youtube Following At The Age of 22 Joe Sugg]] `56:11`
 
 ## Verwant
-[[Mentoring]], [[Therapy]], [[Relationship]], [[People pleasing]], [[Creativity]], [[Catastrophizing]], [[Safety net]], [[Social media]], [[Anxiety]], [[Procrastination]], [[Time chunking]], [[Routine]], [[Fame]], [[Imposter syndrome]], [[Perfectionism]]
+[[People pleasing]], [[Fame]], [[Procrastination]], [[Mentoring]], [[Catastrophizing]], [[Perfectionism]], [[Creativity]], [[Safety net]], [[Anxiety]], [[Imposter syndrome]], [[Therapy]], [[Time chunking]], [[Relationship]], [[Burnout]], [[Routine]]

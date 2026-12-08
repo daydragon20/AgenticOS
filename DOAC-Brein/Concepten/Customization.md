@@ -15,4 +15,4 @@ afleveringen: 1
 - Klantenservice verschilt per cultuur: wanneer een gast hulp wil is landafhankelijk; personeel moet leren een 'head on a swivel' te hebben en gasten die hulp zoeken te herkennen. — [[0168 - Building A Business Empire WITHOUT ANY Marketing Five Guys CEO John Eckbe]] `1:11:36`
 
 ## Verwant
-[[Therapy]], [[Vulnerability]], [[Circle of control]], [[Marketing]], [[Delivery]], [[Hiring]], [[Divorce]], [[Habits]], [[Word of mouth]], [[Shadow self]], [[Leadership]], [[Mental health]], [[Freshness]], [[Career]], [[Technology in service]]
+[[Freshness]], [[Mental health]], [[Operational leadership]], [[Relationships]], [[Mystery shopping]], [[Firing]], [[Technology in service]], [[Emotional connection]], [[Self-awareness]], [[Incentive compensation]], [[Leadership]], [[Negative selling]], [[Career]], [[Internal promotion]], [[Trauma]]

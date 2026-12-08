@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 17
+afleveringen: 18
 ---
 # Competition
 
-*Komt voor in 17 aflevering(en).*
+*Komt voor in 18 aflevering(en).*
 
 ## Hoe gasten het zien
 - Bestaande concurrenten bewijzen dat de markt bestaat; je hoeft niet uniek te zijn maar op een paar punten beter. — [[0097 - Moonpig Founder How I Built A $150 Million Business WITHOUT Sacrifice Nic]]
@@ -17,6 +17,7 @@ afleveringen: 17
 - Je spiegelt je aan de besten (Prince keek naar Stevie Wonder) en analyseert jezelf en je concurrenten. — [[0268 - will.i.am Opens Up “I Would Have Had Children 10 Years Ago!!!” Guilt, Sha]]
 - Spotify bereidde zich jaren op Apple Music voor door scenario's door te spelen en een strategische pijler (ubiquity) te kiezen. — [[0285 - Spotify Founder “Spotify Was A Stupid Idea!” How A 23 Year Old Shy, Under]]
 - Beter willen zijn dan een ander betekent genieten van andermans falen; hij noemt dat een ziekte die al op school wordt aangeleerd. — [[0291 - Sadhguru (World’s No.1 Guru) PREDICTS There Is A Mental Health Pandemic C]]
+- Bestaande concurrenten tonen dat er vraag is; leer van hen door hun producten te kopen en te ontleden. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]]
 - Kapitalisme werkt alleen met echte concurrentie; consolidatie verhoogt prijzen, verlaagt lonen en innovatie. — [[0587 - Death of the Middle Class Billionaire vs Entrepreneur DEBATE - Daniel Pri]]
 - Wie aan de top staat wordt bestudeerd en bevochten; het is makkelijker om de top te bereiken dan om daar te blijven. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]]
 
@@ -31,6 +32,7 @@ afleveringen: 17
 - **Vergelijk jezelf met de besten in jouw vak en analyseer jezelf scherp om creatiever te worden.** — Creativiteit groeit door inspiratie en competitie, en arrogantie sluit leerkanalen. — [[0268 - will.i.am Opens Up “I Would Have Had Children 10 Years Ago!!!” Guilt, Sha]] `15:03`
 - **Speel scenario's van een concurrent door voor je ze tegenkomt.** — Als de dag komt ben je voorbereid en reageer je rustig. — [[0285 - Spotify Founder “Spotify Was A Stupid Idea!” How A 23 Year Old Shy, Under]] `01:04:02`
 - **Kies bij vergelijken liever innerlijke rust en vreugde dan beter zijn dan een ander.** — Concurreren is genieten van andermans falen, en dat noemt hij een ziekte. — [[0291 - Sadhguru (World’s No.1 Guru) PREDICTS There Is A Mental Health Pandemic C]] `42:08`
+- **Koop en ontleed alle producten van je concurrenten.** — Gratis marktonderzoek; combineer met eigen klantgesprekken voor je eigen twist. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `1:17:49`
 - **Laat een medewerker met AI-tools meer doen in plaats van hem te ontslaan.** — Hanauer: je kunt concurreren op beter in plaats van op goedkoper. — [[0587 - Death of the Middle Class Billionaire vs Entrepreneur DEBATE - Daniel Pri]] `1:04:46`
 
 ## Inzichten
@@ -62,6 +64,8 @@ afleveringen: 17
 - Spotify koos 'ubiquity' (op elk apparaat, in auto's en koelkasten) als pijler, omdat concurrenten als Apple vooral hun eigen ecosysteem versterken en niet de beste muziekdienst willen zijn. — [[0285 - Spotify Founder “Spotify Was A Stupid Idea!” How A 23 Year Old Shy, Under]] `01:04:32`
 - Ek vindt Apple een fantastisch bedrijf met geweldige producten dat zich nog als underdog ziet maar Goliath is geworden; 30% commissie en geen directe communicatie met eigen klanten remmen innovatie en schaden consumenten. — [[0285 - Spotify Founder “Spotify Was A Stupid Idea!” How A 23 Year Old Shy, Under]] `01:09:13`
 - Beter willen zijn dan anderen begint al op school met rangorde; dat betekent in feite genieten van andermans mislukking, en volgens hem is het een ziekte. — [[0291 - Sadhguru (World’s No.1 Guru) PREDICTS There Is A Mental Health Pandemic C]] `42:39`
+- Concurrentie is een goed teken: het valideert dat er een markt is. Gevaarlijk zijn volledig nieuwe categorieën waarvoor je klanten moet opvoeden en niet weet of ze willen kopen (Segway). — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `1:15:43`
+- Leer van concurrenten door hun producten te kopen en te ontleden: labels, verpakking, prijzen, kanalen, reclame. Dat onderzoek is vrijwel gratis; combineer het met eigen klantgesprekken voor je eigen twist. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `1:17:49`
 - Singapore is het voorbeeld van competent bestuur: ambtenaren worden bevorderd en ontslagen op basis van resultaat. In het VK is volgens Priestley de kans groter om te sterven dan ontslagen te worden bij de overheid wegens slecht functioneren; de overheid ontslaat op 1/600 van het tempo van het bedrijfsleven. ⚠️ — [[0587 - Death of the Middle Class Billionaire vs Entrepreneur DEBATE - Daniel Pri]] `1:13:32`
 - Consolidatie van bedrijven verhoogt prijzen, verlaagt lonen, vermindert keuze en vertraagt innovatie. Bedrijven opbreken (Amazon Retail, Prime en AWS) is daarom volgens beide gasten effectief, omdat monopolies kruissubsidiëring gebruiken om concurrenten te weren. — [[0587 - Death of the Middle Class Billionaire vs Entrepreneur DEBATE - Daniel Pri]] `2:10:11`
 - Amazon's geheim was een negatieve cash conversion cycle: klanten betaalden direct, leveranciers pas na 90 dagen, waardoor groei geld opleverde in plaats van kostte en winst niet nodig was. — [[0587 - Death of the Middle Class Billionaire vs Entrepreneur DEBATE - Daniel Pri]] `2:11:12`
@@ -73,4 +77,4 @@ afleveringen: 17
 - White denkt dat hij in boxing wint omdat de sport kapot is, hij weet hoe hij het moet repareren, en de huidige promoters het slecht doen; hij ziet zichzelf twee jaar voor op schema. ⚠️ — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `1:24:36`
 
 ## Verwant
-[[Entrepreneurship]], [[Parenting]], [[Leadership]], [[Resilience]], [[Self-awareness]], [[Communication]], [[Company culture]], [[Mental health]], [[Focus]], [[Networking]], [[Work-life balance]], [[Product-market fit]], [[Purpose]], [[Identity]], [[Habits]]
+[[Entrepreneurship]], [[Parenting]], [[Leadership]], [[Resilience]], [[Communication]], [[Self-awareness]], [[Company culture]], [[Mental health]], [[Networking]], [[Decision making]], [[Focus]], [[Creativity]], [[Work-life balance]], [[Product-market fit]], [[Emotional regulation]]

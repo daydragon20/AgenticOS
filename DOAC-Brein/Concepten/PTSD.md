@@ -26,4 +26,4 @@ afleveringen: 5
 - De angst blind te worden werd een constante gedachte en een therapeut diagnosticeerde PTSD; cognitieve therapie hielp de loop in zijn hoofd te doorbreken. — [[0251 - Editor Of Vogue (Edward Enninful OBE) How To Become No.1 In Your Industry]] `58:53`
 
 ## Verwant
-[[Addiction]], [[Resilience]], [[Trauma]], [[Burnout]], [[Masculinity]], [[Courage]], [[Therapy]], [[Anxiety]], [[Cancel culture]], [[Comfort zone]], [[Leadership]], [[Mental health]], [[Spirituality]], [[Imposter syndrome]], [[Trauma & rouw]]
+[[Resilience]], [[Addiction]], [[Trauma]], [[Burnout]], [[Courage]], [[Masculinity]], [[Comfort zone]], [[Anxiety]], [[Therapy]], [[Cancel culture]], [[Mental health]], [[Leadership]], [[Spirituality]], [[Imposter syndrome]], [[Emotional regulation]]

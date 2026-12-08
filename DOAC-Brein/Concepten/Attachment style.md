@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 26
+afleveringen: 32
 ---
 # Attachment style
 
-*Komt voor in 26 aflevering(en).*
+*Komt voor in 32 aflevering(en).*
 
 ## Hoe gasten het zien
 - James herkende zichzelf in een avoidant relatiestijl na het lezen van Attached. — [[0120 - James Smith How To Create The Life You’ve Always Wanted]]
@@ -27,6 +27,11 @@ afleveringen: 26
 - Vermijdende en angstige hechting in een koppel: de een wil vluchten, de ander klampt; samen afspraken maken helpt. — [[0301 - Doctor Jordan Peterson The NUMBER ONE Reason For Divorce! & The One Small]]
 - Steven noemt dat mensen vaak de vorm van liefde opzoeken waarmee ze opgroeiden, ook als die toxisch was. — [[0307 - “Dynamo Is Dead!” - The Heartbreaking True Story Of Why Dynamo The Magici]]
 - Je hechtingsstijl wordt bepaald door je eerste band met een verzorger en wordt later op partners geprojecteerd, ook als zij dat niet verdienen. — [[0311 - The Love Expert We've Built A Loveless Society & It's Making Us Depressed]]
+- Veilig, angstig of vermijdend; gebaseerd op Ainsworths test, cultureel gebonden. — [[0321 - Paul Brunson The 7030 Body Shape Is Scientifically The Most Sexy, The ONE]]
+- Steven legt secure, anxious en avoidant uit en suggereert dat Heaton avoidant is; Heaton weet het niet. — [[0336 - George Heaton (Represent Founder) From My Garden Shed To $100m Business E]]
+- Steven noemt zichzelf vermijdend en zijn partner angstig; bids nemen toe bij afwijzing. — [[0337 - The Gottman Doctors Women Tend to Be More Unhappily Married, 96% Of Non-C]]
+- Hyman had een angstige hechtingsstijl door zijn jeugd; zijn partner een vermijdende. — [[0341 - The Longevity Expert The Truth About Ozempic, The Magic Weight Loss Drug]]
+- Vermijdende hechting uit het gezin (bijv. relatie als gevangenis) stuurt gedrag in latere relaties. — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]]
 - Vance herkent in zijn gedrag als jonge man een vermijdende hechtingsstijl: hij dreigde met breuken, verdween dagenlang en verwachtte dat mensen weer zouden verdwijnen. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]]
 
 ## Advies
@@ -43,6 +48,7 @@ afleveringen: 26
 - **Als vermijdend gehechte: vraag duidelijk om wat je nodig hebt.** — Voorkomt dat de ander je terugtrekgedrag moet raden. — [[0293 - The Love Expert Why Women Are Addicted To Fk Boys & Why You Should Have A]] `13:00`
 - **Vervang het zwijgen of de sulk door een snelle verbale mededeling.** — Sulken zijn een non-verbale dreigingsreactie; met oefening worden de boze periodes korter. — [[0301 - Doctor Jordan Peterson The NUMBER ONE Reason For Divorce! & The One Small]] `36:24`
 - **Voer de moeilijke gesprekken met je ouders die je tot nu uit angst vermeed.** — Het gaf hem inzicht in zijn moeders mishandelingsverhaal en verminderde zijn wrok. — [[0307 - “Dynamo Is Dead!” - The Heartbreaking True Story Of Why Dynamo The Magici]] `1:13:06`
+- **Werk vooraf aan je triggers (bijvoorbeeld angstige gehechtheid) voor je een relatie aangaat.** — Wie actief werkt aan trauma is een goede partner; wie niets doet niet. — [[0321 - Paul Brunson The 7030 Body Shape Is Scientifically The Most Sexy, The ONE]] `1:05:15`
 
 ## Inzichten
 - Zij en haar man zijn tegenpolen: zij emotioneel en impulsief, hij logisch, stabiel en rustig; dat evenwicht is wat zij nodig heeft, en ze denkt dat ze zonder hem eenzaam zou zijn. — [[0091 - Patricia Bright How She Made Her Millions]] `56:54`
@@ -102,6 +108,15 @@ afleveringen: 26
 - We herhalen wat we niet begrijpen, maar we willen ook de verhalen van onze kindertijd een beter einde geven; de wens is dus herhaling met een betere afloop. — [[0311 - The Love Expert We've Built A Loveless Society & It's Making Us Depressed]] `26:27`
 - Duurzame relaties hebben twee mensen nodig die erkennen dat ze fragiel en een beetje gek zijn, en toch therapeutisch hun best doen; en dat veel van wat in de relatie gebeurt niets met de partner te maken heeft maar met verleden en verzorgers. — [[0311 - The Love Expert We've Built A Loveless Society & It's Making Us Depressed]] `56:28`
 - Je emotionele taal (over vertrouwen, zelfwaarde, veiligheid) leerde je als kind zoals je moedertaal, zonder het te merken. Die als volwassene bijleren kost lang, zoals het leren van Fins; drie podcasts genezen niet. — [[0311 - The Love Expert We've Built A Loveless Society & It's Making Us Depressed]] `59:04`
+- De attachment-test van Ainsworth (kind en verzorger) is cultureel gebonden: in Japan en Oeganda wordt hetzelfde gedrag anders geïnterpreteerd, dus attachmentstijl en love languages zijn niet universeel toepasbaar. — [[0321 - Paul Brunson The 7030 Body Shape Is Scientifically The Most Sexy, The ONE]] `1:28:04`
+- Onderzoek naar hechtingsstijl en seks: vermijders hebben veel vaker orgasme bij one-night stands en casual seks, terwijl veilig en angstig gehechten dat veel minder hebben; bij friends-with-benefits hebben vermijders juist minder omdat daar emotionele intimiteit bij hoort. ⚠️ — [[0321 - Paul Brunson The 7030 Body Shape Is Scientifically The Most Sexy, The ONE]] `1:31:18`
+- De gast speculeert dat vermijders andere seksuele grenzen en voorkeuren hebben (minder praten of kussen), angstig gehechten veel voorspel nodig hebben; hij wil dit zelf onderzoeken. ⚠️ — [[0321 - Paul Brunson The 7030 Body Shape Is Scientifically The Most Sexy, The ONE]] `1:33:57`
+- Dating gaf Heaton schuldgevoel en iets dat op angst leek, omdat vier uur met iemand 'verloren' werktijd voelt. Hij noemt het een zelfopgelegde gevangenis die hij leert los te laten; Steven legt attachment styles uit. — [[0336 - George Heaton (Represent Founder) From My Garden Shed To $100m Business E]] `1:11:43`
+- Een partner die steeds meer bids doet nadat je haar afwijst, test vaak of de verbinding er nog is: het gaat om pure behoefte aan contact, niet om inhoud. — [[0337 - The Gottman Doctors Women Tend to Be More Unhappily Married, 96% Of Non-C]] `26:14`
+- Dat hij zijn liefdesleven en carrière in conflict zag was deels een excuus: hij was egoïstisch om zijn doel te halen en had meer tijd kunnen maken. Het eerste model van liefde leer je van je ouders en dat blijft hangen. — [[0339 - Tim Dillon (Comedian) The Boomers Are A Selfish Generation!. Gen Z Has Ex]] `1:00:41`
+- Hyman kreeg door zijn eigen trauma (incest, een geparentificeerde moeder die hem als therapeut gebruikte) een angstige hechtingsstijl en leeg gevoel; na uitgebreid werk met medicijnreizen en therapie veranderde de innerlijke stem en het gedrag in relaties ook fysiologisch. — [[0341 - The Longevity Expert The Truth About Ozempic, The Magic Weight Loss Drug]] `01:09:42`
+- Als je steeds hetzelfde gedrag in verschillende relaties ziet, is de enige constante jijzelf. We draaien op scripts uit onze jeugd (bijv. hechtingsvermijding, 'liefde is voorwaardelijk') die we volledig geloven tot iemand ons uitdaagt; veranderen kan alleen van binnenuit. — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `2:27:13`
+- Mo's eigen script was dat relaties een gevangenis zijn, afgeleid van zijn ouders; Hannah 'klom over de muur' en liet hem zien dat een goede relatie het tegenovergestelde is. Een script veranderen is pijnlijker dan de bekende pijn behouden, daarom vermijden we het. — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `2:29:16`
 - Vance groeide op met meerdere vaderfiguren in korte tijd en met een moeder in verslaving, waardoor relatiechaos normaal voelde en hechten moeilijk was omdat hij verwachtte dat mensen zouden verdwijnen. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `06:08`
 - Zijn vroege relatie was chaotisch (breken bij ruzie, geen rationele gesprekken); door zelfbewustzijn en haar stabiele, gezonde relatiegewoonten is het sterk verbeterd. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `13:51`
 - Vroege traumata maken mensen vaak vermijdend voor liefde; liefdesmodellen uit de jeugd bepalen later gedrag. Bij het sterven helen die wonden soms: iemand met één arm hoort in een visioen dat hij de beste collega was, een moeder van een gevangen zoon hoort van haar ouders dat ze een goede ouder was. — [[0625 - What Do 1,500 Dying Patients Reveal About Love, Regret & The Afterlife]] `46:30`
@@ -111,4 +126,4 @@ afleveringen: 26
 - **Vermijdend-gehecht protocol**: Merk de trigger (de ander blijft slapen). → Herken deactiverende gedachten over gebreken. → Vraag duidelijk om wat je nodig hebt. → Noem vijf positieve dingen over de ander. → Oefen op iemand vertrouwen en zelfregulatie. — [[0293 - The Love Expert Why Women Are Addicted To Fk Boys & Why You Should Have A]] `13:00`
 
 ## Verwant
-[[Resilience]], [[Trauma]], [[Therapy]], [[Happiness]], [[Gratitude]], [[Communication]], [[Self-awareness]], [[Authenticity]], [[Identity]], [[Relationships]], [[Grief]], [[Conflict resolution]], [[Parenting]], [[Addiction]], [[Childhood trauma]]
+[[Resilience]], [[Trauma]], [[Therapy]], [[Happiness]], [[Communication]], [[Grief]], [[Gratitude]], [[Relationships]], [[Authenticity]], [[Anxiety]], [[Creativity]], [[Self-awareness]], [[Parenting]], [[Conflict resolution]], [[Addiction]]

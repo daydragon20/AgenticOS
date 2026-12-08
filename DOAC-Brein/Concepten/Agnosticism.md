@@ -22,4 +22,4 @@ afleveringen: 2
 - Tyson weigert het label atheïst: een label geeft anderen vrijheid om niet meer na te denken over wie je bent, en leidt in zijn ogen tot oorlog en bloedvergieten. — [[0596 - Neil deGrasse Tyson Aliens, Simulation Theory and Black Holes]] `19:21`
 
 ## Verwant
-[[Meaning of life]], [[Job displacement]], [[Trauma & rouw]], [[Hell]], [[Brain hemispheres]], [[Problem of evil]], [[Resurrection]], [[Deepfake]], [[Creativity]], [[Forgiveness]], [[Totalitarianism]], [[Evidence-based trust]], [[Transhumanism]], [[Religion]], [[Moral law]]
+[[Meaning of life]], [[Transhumanism]], [[Forgiveness]], [[Technologie & AI]], [[Grace]], [[Moral law]], [[Trauma & rouw]], [[Creativity]], [[Totalitarianism]], [[Brain hemispheres]], [[Artificial general intelligence]], [[Resurrection]], [[Hell]], [[Mathematics]], [[Job displacement]]

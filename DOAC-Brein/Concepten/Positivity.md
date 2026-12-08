@@ -23,4 +23,4 @@ afleveringen: 2
 - **Audit van je leven**: Stap na het gesprek terug en loop de mensen langs met wie je tijd doorbrengt. → Kijk naar familie, vrienden en iedereen die je volgt. → Vraag per persoon of die je onzekerheid triggert voor eigenbelang. → Snijd een uur negativiteit weg en voeg een uur positiviteit toe. — [[0207 - Gary Vee’s Emotional Confession About His Success & Family!]] `37:58`
 
 ## Verwant
-[[Social media]], [[Entrepreneurship]], [[Perspective]], [[Regret]], [[Motivation]], [[Happiness]], [[Resilience]], [[Self-awareness]], [[Criticism]], [[Communication]], [[Performance]], [[Mindset]], [[Competition]], [[Ego]], [[Hustle culture]]
+[[Criticism]], [[Communication]], [[Motivation]], [[Self-awareness]], [[Resilience]], [[Happiness]], [[Entrepreneurship]], [[Perspective]], [[Regret]], [[Social media]], [[Emotional regulation]], [[Culture]], [[Competition]], [[Mental health]], [[Hindsight bias]]

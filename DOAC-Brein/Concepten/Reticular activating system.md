@@ -18,4 +18,4 @@ afleveringen: 1
 - Stel bij elk podcast of boek drie vragen: hoe kan ik dit gebruiken, waarom moet ik dit gebruiken, wanneer ga ik dit gebruiken. Zonder vragen bij het lezen vergeet je de inhoud, en wat je niet inplant in je agenda gebeurt niet. — [[0259 - The Brain Coach To The World's Top Leaders & Billionaires! 10 Steps To Ne]] `36:44`
 
 ## Verwant
-[[Speed reading]], [[Mindset]], [[Purpose]], [[Reading]], [[Mindfulness]], [[Longevity]], [[Air pollution]], [[Deliberate practice]], [[Sleep]], [[Omega-3]], [[Creativity]], [[Zeigarnik effect]], [[Dominant question]], [[Flow state]], [[Neuroplasticity]]
+[[Gut-brain axis]], [[Neuroplasticity]], [[Circadian rhythm]], [[Memory]], [[Explanation effect]], [[Mindfulness]], [[Purpose]], [[Exercise]], [[Procrastination]], [[Six thinking hats]], [[Motivation]], [[Sleep]], [[Alzheimer's disease]], [[Sugar]], [[Cognitive types]]

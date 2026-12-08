@@ -23,4 +23,4 @@ afleveringen: 1
 - Cembalest verwacht dat AI in 2028 een kernthema wordt bij verkiezingen; datacenters in aanbouw zijn bijna 80% gasgestookt en de meeste voor 2027 al in aanbouw, dus het debat gaat over 2028 en daarna. — [[0638 - AI Bubble JPMorgan's Michael Cembalest on the Risk of a Market Crash]] `1:12:06`
 
 ## Verwant
-[[Recession]], [[Retirement savings rate]], [[Means testing]], [[Commodity prices]], [[Kessler effect]], [[Europe economy]], [[Reserve currency]], [[Labor market AI impact]], [[Credit spread]], [[Token routing]], [[Sports betting]], [[Cost of capital]], [[Cash vs bonds]], [[Circular financing]], [[PEG ratio]]
+[[Healthcare stocks]], [[Free cash flow]], [[Token routing]], [[Circular financing]], [[Neocloud]], [[Total factor productivity]], [[Nvidia]], [[Commodity prices]], [[Reserve currency]], [[Retirement savings rate]], [[Sports betting]], [[Cost of capital]], [[Labor market AI impact]], [[Kessler effect]], [[Credit spread]]

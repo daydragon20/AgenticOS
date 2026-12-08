@@ -21,4 +21,4 @@ afleveringen: 1
 - Slecht slapen geeft een grotere suikerpiek van hetzelfde eten, meer suikerdip, meer honger en trek in koolhydraten; slechte slapers hebben ook minder gezonde darmmicroben, richting van oorzaak onbekend. — [[0287 - The Food Doctor Extra Protein Is Making You Fatter! The 6 Food Lies Every]] `1:32:29`
 
 ## Verwant
-[[Protein]], [[Mouthwash]], [[Snacking]], [[Alcohol]], [[Probiotic]], [[Fiber]], [[Artificial sweetener]], [[Sleep]], [[Plant diversity]], [[Coffee]], [[Circadian rhythm]], [[Ultra-processed food]], [[Hydration]], [[GLP-1 agonist]], [[Fermented food]]
+[[Snacking]], [[Lang leven]], [[Circadian rhythm]], [[Alcohol]], [[Artificial sweetener]], [[Mouthwash]], [[Sleep]], [[Fermented food]], [[Fiber]], [[Coffee]], [[Health halo]], [[Protein]], [[8020 rule]], [[Weight loss]], [[Plant diversity]]

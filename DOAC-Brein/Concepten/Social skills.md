@@ -21,4 +21,4 @@ afleveringen: 2
 - Williamson stelt dat het merendeel van seksueel gedrag dat vrouwen overlast bezorgt, van een kleine groep herhaaldaders komt (Buss: 'één man doet duizend slechte dingen, geen duizend mannen één'), maar dat de 999 anderen toch worden meegeverfd. ⚠️ — [[0237 - Chris Williamson The Shocking New Research On Why Men And Women Are No Lo]] `1:17:10`
 
 ## Verwant
-[[Imposter syndrome]], [[Relationships]], [[Loneliness]], [[Regret]], [[Dating]], [[Advertising]], [[Online dating]], [[Attraction]], [[Mortality]], [[Longevity]], [[Partner choice]], [[Hiring]], [[Misogyny]], [[Politics]], [[Gratitude]]
+[[Relationships]], [[Loneliness]], [[Imposter syndrome]], [[Regret]], [[Physical fitness]], [[Online dating]], [[Kindness]], [[Partner choice]], [[Mental health]], [[Innovation]], [[Feedback]], [[Sports]], [[Economic security]], [[Parenting]], [[Self-compassion]]

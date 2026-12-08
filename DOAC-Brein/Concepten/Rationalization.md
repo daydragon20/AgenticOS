@@ -18,4 +18,4 @@ afleveringen: 1
 - CEO's denken dat uitsterven mogelijk is, maar overtuigen zichzelf dat het waarschijnlijk goed komt en dat het erger is als zij niet bouwen. — [[0597 - Will AI Take Your Job Before 2030 OpenAI Whistleblower's Warning!]] `42:48`
 
 ## Verwant
-[[Recursive self-improvement]], [[Technological unemployment]], [[AI regulation]], [[Forecasting]], [[Intelligence explosion]], [[Race dynamics]], [[Neural network]], [[Pre-training]], [[Lie detection]], [[Superintelligence]], [[AI 2027]], [[AI alignment]], [[Interpretability]], [[Existential risk]], [[Loss of control]]
+[[Pre-training]], [[AI 2040 Plan A]], [[Transparency]], [[Technological unemployment]], [[AI 2027]], [[Loss of control]], [[Concentration of power]], [[Intelligence explosion]], [[Inference]], [[Superintelligence]], [[Recursive self-improvement]], [[Safety case]], [[AI regulation]], [[Neural network]], [[Interpretability]]

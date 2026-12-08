@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 11
+afleveringen: 12
 ---
 # Locus of control
 
-*Komt voor in 11 aflevering(en).*
+*Komt voor in 12 aflevering(en).*
 
 ## Hoe gasten het zien
 - Het gevoel dat je grip hebt op je leven; hogere controle hangt samen met betere en langere relaties, minder stress en langer leven. — [[0129 - Dr Rangan Chatterjee 3 Steps To Core Happiness]]
@@ -15,6 +15,7 @@ afleveringen: 11
 - Richt je aandacht en inspanning alleen op je eigen gedachten en handelingen, niet op uitkomsten of wat anderen doen. — [[0212 - Derren Brown UNLOCK The Secret Power Of Your Mind!]]
 - Focus op wat je zelf kunt beinvloeden (jouw optreden) en niet op uitkomsten daarbuiten (prijzen, carriereverloop). — [[0220 - Romesh Ranganathan There's A Dark Voice In My Head That I've Learnt To Co]]
 - Interne locus (je beinvloedt je lot) gaat samen met betere uitkomsten op alle welzijnsmaten dan externe locus. — [[0249 - No.1 Habit & Procrastination Expert We've Got ADHD Wrong! Break Any Habit]]
+- Zoek de oorzaak en oplossing bij jezelf; je zelfbeeld moet vooral op karakter rusten en weinig op reputatie. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]]
 - Het gevoel van controle verhoogt tevredenheid en gezondheid, ook als de situatie niet verandert. — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]]
 - Interne versus externe controle: voel je dat je zelf invloed hebt of hangt je waarde van anderen af. — [[0614 - Vanessa Van Edwards The Conversation Habit That Makes Smart People Unlika]]
 
@@ -53,6 +54,8 @@ afleveringen: 11
 - Een BAFTA of vergelijkbaar doel stellen is onnodige kwelling omdat een jury, tegenstanders of toeval buiten je macht liggen; wel kun je werken aan iets dat je trots maakt en je laat lachen. — [[0220 - Romesh Ranganathan There's A Dark Voice In My Head That I've Learnt To Co]] `1:18:36`
 - Mensen met een interne locus of control doen het beter op alle welzijnsmaten: ze zijn welvarender, gezonder en hebben betere relaties; geloven in eigen invloed helpt zelfs als de omstandigheden slecht zijn. — [[0249 - No.1 Habit & Procrastination Expert We've Got ADHD Wrong! Break Any Habit]] `58:56`
 - Eyal ziet de morele paniek rond social media als overdreven (nu schuift het naar AI); bedrijven maken producten bewust boeiend, en wachten op regulering of Zuckerberg de schuld geven maakt je machteloos. ⚠️ — [[0249 - No.1 Habit & Procrastination Expert We've Got ADHD Wrong! Break Any Habit]] `1:05:40`
+- Je zelfwaardering moet vooral op karakter (wat je zelf van jezelf weet) rusten en weinig op reputatie (wat de wereld denkt). — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `01:01:27`
+- Niemand anders' geluk kan jouw verantwoordelijkheid zijn: maak jezelf gelukkig en dat is goed voor mensen om je heen; hou de locus of control bij jezelf. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `01:36:36`
 - Wie vastzit in een baan om de auto, het huis en de status kan het 'maar' benoemen: dan is blijven een keuze en wordt de baan beter; je kunt ook kiezen minder te verdienen en het anders te doen. — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]] `1:18:06`
 - Gevoel van controle is sterk gekoppeld aan welzijn: tevredenheid 7,4 versus 5,6, en een bekende studie uit 1976 in verzorgingstehuizen liet zien dat bewoners met plantenzorg en kleine keuzes 50% minder vaak overleden; in ziekenhuizen verlaagt een zelfbediende pijnknop de pijn zonder meer medicatie. ⚠️ — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]] `1:21:11`
 - Hulpeloosheid is deels een verhaal; wat je kunt veranderen is je narratief en wat je werkelijk kunt controleren; dat geeft agency, verantwoordelijkheid en keuze. — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]] `1:23:47`
@@ -64,4 +67,4 @@ afleveringen: 11
 - **Doe elke stap zo goed mogelijk zonder naar het eindpunt te kijken**: Kies iets waar je echt van houdt. → Denk niet aan de beloning of het carrierepad erna. → Doe deze taak of dit optreden zo goed als je kunt. → Laat de rest over aan wat je niet kunt beinvloeden. — [[0220 - Romesh Ranganathan There's A Dark Voice In My Head That I've Learnt To Co]] `1:15:28`
 
 ## Verwant
-[[Trauma]], [[Resilience]], [[Vulnerability]], [[Authenticity]], [[Relationships]], [[Identity]], [[Sleep]], [[Stress]], [[Communication]], [[Happiness]], [[Empathy]], [[Loneliness]], [[Purpose]], [[Confidence]], [[Curiosity]]
+[[Trauma]], [[Resilience]], [[Authenticity]], [[Identity]], [[Relationships]], [[Communication]], [[Vulnerability]], [[Happiness]], [[Loneliness]], [[Sleep]], [[Stress]], [[Purpose]], [[Confidence]], [[Imposter syndrome]], [[Dopamine]]

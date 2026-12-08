@@ -15,4 +15,4 @@ afleveringen: 1
 - Japan heeft volgens Jiang Zuidoost-Azië nodig als grondstoffenkolonie; Taiwan ligt daar tussenin en China zou Japan kunnen blokkeren. Japan bouwt allianties met de Filipijnen, Australië en India, en China kan Noord-Korea als drukmiddel inzetten. Hij zegt expliciet niet dat China zal aanvallen, maar dat er een structureel conflict is. ⚠️ — [[0615 - Professor Jiang Three Predictions On the Collapse of the World Order]] `1:15:14`
 
 ## Verwant
-[[Geopolitics]], [[Game theory]], [[Globalization]], [[Faith]], [[Supply chain]], [[Artificial intelligence]], [[Demographics]], [[Hegemony]], [[Trauma]], [[Power and empathy]], [[Water scarcity]], [[Meritocracy]], [[Semiconductor]], [[Petrodollar]], [[Pax Americana]]
+[[Surveillance]], [[Geopolitics]], [[Artificial intelligence]], [[Insurance]], [[Petrodollar]], [[Water scarcity]], [[Supply chain]], [[Power and empathy]], [[Parenting]], [[Meritocracy]], [[Bronze Age collapse]], [[Trauma]], [[Pax Americana]], [[Hegemony]], [[Specialization]]

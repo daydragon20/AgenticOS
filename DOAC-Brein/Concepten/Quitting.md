@@ -40,4 +40,4 @@ afleveringen: 6
 - **Quit-or-stay vragen**: Is het moeilijk maar de moeite waard? Blijf → Is het onaangenaam en niet de moeite waard? Stop → Kun je het minder vervelend maken? Probeer dat eerst → Controleer of het gat tot je doel krimpt → Vraag naar de opportuniteitskosten — [[0260 - The Psychology Master The Colour That Makes You Attractive, How Your Name]] `26:15`
 
 ## Verwant
-[[Creativity]], [[Identity]], [[Authenticity]], [[Procrastination]], [[Perfectionism]], [[Self-trust]], [[Emotional regulation]], [[Leadership]], [[Career]], [[Social media]], [[Comparison]], [[Relationships]], [[Ambition]], [[Loneliness]], [[Communication]]
+[[Creativity]], [[Authenticity]], [[Identity]], [[Procrastination]], [[Perfectionism]], [[Emotional regulation]], [[Self-trust]], [[Relationships]], [[Comparison]], [[Loneliness]], [[Communication]], [[Career]], [[Leadership]], [[Ambition]], [[Social media]]

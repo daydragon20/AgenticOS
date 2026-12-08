@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 54
+afleveringen: 61
 ---
 # Depression
 
-*Komt voor in 54 aflevering(en).*
+*Komt voor in 61 aflevering(en).*
 
 ## Hoe gasten het zien
 - Volgens hetzelfde gezegde leven in het verleden. — [[0002 - E2 Happiness, Meditation & Weird Wins]]
@@ -50,6 +50,10 @@ afleveringen: 54
 - Studies zijn gemengd; niet blind cafeine nemen in de veronderstelling dat het helpt, maar een maand weglaten is een goede test. — [[0300 - The Coffee Expert The Surprising Link Between Coffee, Mental Health, Depr]]
 - Henry denkt achteraf dat hij lang depressief was zonder het te herkennen; hij kende de signalen niet. — [[0314 - Thierry Henry (EXCLUSIVE) I Cried Every Single Day, Dealing With Depressi]]
 - Standaard behandelingen brengen een beperkt deel in remissie; Palmer ziet het als metabole hersenstoornis. — [[0319 - Harvard Psychiatrist THIS Food Is Causing The Mental Health Crisis! - Chr]]
+- Onbehandelde depressie is een risicofactor voor dementie en kan er zelfs op lijken door aandachtsproblemen. — [[0323 - The Brain Professor Popular Treat Now Considered Deadlier Than Smoking!,]]
+- Een jaar lang verdrietig, high en gamend thuis na haar laatste UFC-gevecht. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]]
+- Terugkerende periodes van somberheid die door succes en geld niet verdwenen. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]]
+- Cowell beschrijft een periode van depressie na zijn moeders dood en zegt dat hij er nog soms last van heeft. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]]
 - Creatine toegevoegd aan antidepressiva (niet als losse behandeling) kan remissie verhogen; bij depressie zijn hersencreatine-niveaus lager. — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]]
 - Volgens Picard deels een verlies van coherentie en een energetische stoornis; metabolische psychiatrie. — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]]
 - Poirier beschrijft het als een wolk in het hoofd waar je niet onderuit komt en waarin alles naar het negatieve trekt. — [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]]
@@ -76,6 +80,9 @@ afleveringen: 54
 - **Wees voorzichtig met je gedachten bij zelfhaat of doodswens; ze zijn niet altijd betrouwbaar.** — De geest bedriegt ons; wat wil sterven is vaak een deel van jezelf, niet jij. — [[0290 - Jada Pinkett Smith (EXCLUSIVE) “I just wanted to stay ALIVE until 4pm!”,]] `01:29:53`
 - **Kijk naar je brein en onderzoek de oorzaak van psychische klachten voor je medicatie start.** — Depressie is wat het is, niet waarom het is. — [[0294 - The ADHD Doctor “I’ve Scanned 250,000 Brains” You (Steven Bartlett) Have]] `1:10:53`
 - **Test cafeine weglaten als je angst of depressie hebt.** — De studies zijn gemengd; je ziet snel of je er baat bij hebt. — [[0300 - The Coffee Expert The Surprising Link Between Coffee, Mental Health, Depr]] `17:18`
+- **Laat depressie bij ouderen behandelen en beweeg erbij.** — Depressie kan op dementie lijken en is een risicofactor; behandelen is de eerste stap. — [[0323 - The Brain Professor Popular Treat Now Considered Deadlier Than Smoking!,]] `01:11:17`
+- **Gun jezelf rust en rouw wanneer je uitgeput bent in plaats van jezelf door te drijven.** — Na jaren op reserve is dit geen vermoeidheid die je met een nacht slaap oplost; herstel kan een jaar duren. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]] `1:02:02`
+- **Kies partners en omgeving die je in je moeilijkste periodes bijstaan.** — Moeilijke tijden laten zien wie echt telt en brachten haar en haar man dichter bij elkaar. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]] `1:03:37`
 - **Neem 5 g creatine met je dagelijkse antidepressiva alleen na overleg met je arts.** — De toevoeging verdubbelde de remissie in een studie; als losse behandeling nog niet bewezen. — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `43:19`
 - **Stop niet met therapie en mentale routines zodra je je beter voelt.** — Mentale gezondheid is dagelijks werk, geen eenmalige genezing. — [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]] `18:16`
 
@@ -220,6 +227,21 @@ afleveringen: 54
 - In de grootste depressiestudie (STAR*D, ruim 4000 patiënten) krijgt bij de eerste antidepressieve behandeling ongeveer 30% remissie; na vier behandelstappen meldde het oorspronkelijke rapport 67% remissie, maar anderen wijzen erop dat de helft uitviel en de remissiecriteria werden veranderd, waardoor het mogelijk slechts 35% was. ⚠️ — [[0319 - Harvard Psychiatrist THIS Food Is Causing The Mental Health Crisis! - Chr]] `15:31`
 - Cijfers uit Palmers boek: obesitas geeft 50% hogere kans op bipolair en 25% op angst of depressie; gewichtstoename rond de puberteit geeft 400% hogere kans op depressie op 24-jarige leeftijd; insulineresistentie op 9-jarige leeftijd verhoogt de kans op een psychotisch risico-stadium met 500%; alle psychische stoornissen verhogen het risico op Alzheimer met 50% tot 2000%. — [[0319 - Harvard Psychiatrist THIS Food Is Causing The Mental Health Crisis! - Chr]] `1:07:03`
 - Samenwonen met zijn ernstig depressieve, suïcidale en psychotische moeder was voor Palmer overweldigend: ze werden dakloos, hij huilde maanden en kon daarna ongeveer 20 jaar niet meer huilen; hij werd zelf suïcidaal en dacht dat hij niet ouder dan 20 zou worden. — [[0319 - Harvard Psychiatrist THIS Food Is Causing The Mental Health Crisis! - Chr]] `1:38:18`
+- Te veel slapen kan een marker zijn voor depressie of inactiviteit in plaats van een oorzaak; elk uur extra van iets komt ten koste van iets anders (verdringing). — [[0323 - The Brain Professor Popular Treat Now Considered Deadlier Than Smoking!,]] `47:30`
+- Rouw gaat samen met cognitieve en structurele hersenveranderingen; depressie, verlies van sociaal contact en eenzaamheid dragen bij. Onbehandelde depressie kan op dementie lijken doordat je minder oplet; behandeling (beweging, medicatie of therapie) is dus eerste stap. — [[0323 - The Brain Professor Popular Treat Now Considered Deadlier Than Smoking!,]] `01:10:45`
+- Na haar laatste UFC-gevecht was ze ongeveer een jaar vooral verdrietig, high, en gamend en at ze crêpes; ze was uitgeput op een manier die een jaar herstel vraagt, en noemt dat misschien depressie. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]] `1:00:29`
+- Haar man trok haar uit haar hol, bleef geduldig, hield haar vast en hielp ook zonder de reden te begrijpen; moeilijke periodes laten zien hoeveel een partner betekent. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]] `1:03:37`
+- Volgens Carr is verdriet iets anders dan depressie; je kunt als je verdrietig bent (omstandigheden) er iets aan doen, terwijl depressie een ziekte is. Suïcide is een permanente oplossing voor een tijdelijk probleem: je wilt niet niets voelen maar je beter voelen. ⚠️ — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `24:55`
+- Zijn vader bleek ook psychisch ziek: hij ging 2-3 keer per week naar therapie, nam 10-12 medicijnen en probeerde zich dertig jaar eerder van het leven te beroven. Charlamagne hoorde dit pas in 2018. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `07:18`
+- Hij dacht dat een nieuwe baan zijn stress zou oplossen. Drie of vier jaar later had hij meer succes en geld dan ooit, maar de paniekaanvallen en depressie waren onveranderd of erger, en dat bracht hem naar therapie rond 2015. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `44:32`
+- Succes veranderde niets van binnen. Hij werkte vanuit angst om terug te vallen naar de werkloosheid, wat zich uitte als meedogenloosheid en het projecteren van pijn op anderen; beloning daarvoor versterkte het gedrag. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `51:19`
+- Een rolmodel hoeft niet perfect te zijn; als zijn vader eerlijk had verteld over zijn eigen angst en depressie, had Charlamagne geweten wat hij had en veel eerder de juiste weg gekozen. Dit geldt ook voor het herkennen van erfelijke patronen bij je kinderen. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `1:13:10`
+- Bij zware depressie zijn douchen en verzorging al moeilijk, dus 'maak online vrienden' is te veel gevraagd; één kleine stap (schoenen aan) vraagt geen anderen en geen vervolg. — [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]] `48:25`
+- Na de dood van zijn moeder zakte hij weg: hij werkte tot 7 of 8 uur 's ochtends, werd verslaafd aan de intensiteit, was succesvol maar ongelukkig en at slecht. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `1:15:23`
+- De geboorte van zijn zoon Eric maakte hem weer blij en veranderde alles; hij zag de wereld door zijn kinderlijke vreugde. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `1:16:57`
+- In zijn diepste periode dacht hij niet aan zelfdoding maar dat het hem niets zou uitmaken als iets ergs gebeurde; hij voelde zich een clown op tv terwijl hij van binnen doodging. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `1:18:31`
+- Hij zegt nog steeds soms depressief te zijn en dunhuidig; hij praat openlijk over mannelijke mentale gezondheid. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `1:19:34`
+- Geur is nauw verbonden met geheugen en stemming; verlies van reuk (ook na covid) hangt samen met depressie. — [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]] `1:52:28`
 - Bij Alzheimer, depressie en hersenschudding is hersencreatine verlaagd; supplementatie kan helpen als veiligheidsnet, maar creatine is geen wondermiddel voor het brein en wordt volgens hem overhyped. — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `37:02`
 - Bij depressie en angst is creatine alleen als aanvulling op SSRI's of CGT onderzocht, niet als losse behandeling; de groep in Utah (Perry Renshaw) zag in een studie met vrouwen dat 5 g/dag de remissie verdubbelde na 8 weken. ⚠️ — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `42:48`
 - Mitochondriale inefficiëntie voelt als vermoeidheid, burnout, verlies van enthousiasme en pessimisme; Picard denkt dat veel depressie een verlies van coherentie is. ⚠️ — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]] `1:45:24`
@@ -240,4 +262,4 @@ afleveringen: 54
 - **Ochtendroutine voor mentaal herstel**: Sta vroeg op → Lees iets → Schrijf in je dagboek → Drink koffie en zit rustig → Doe iets moeilijks in de ochtend — [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]] `18:16`
 
 ## Verwant
-[[Resilience]], [[Anxiety]], [[Social media]], [[Happiness]], [[Purpose]], [[Parenting]], [[Authenticity]], [[Entrepreneurship]], [[Leadership]], [[Relationships]], [[Exercise]], [[Gratitude]], [[Sleep]], [[Trauma]], [[Therapy]]
+[[Resilience]], [[Anxiety]], [[Social media]], [[Parenting]], [[Happiness]], [[Authenticity]], [[Entrepreneurship]], [[Sleep]], [[Purpose]], [[Exercise]], [[Relationships]], [[Gratitude]], [[Trauma]], [[Leadership]], [[Therapy]]

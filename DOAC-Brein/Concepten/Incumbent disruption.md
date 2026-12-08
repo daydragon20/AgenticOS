@@ -14,4 +14,4 @@ afleveringen: 1
 - Tegen een grote, zelfgenoegzame gevestigde partij is het winnende recept het tegenovergestelde zijn: snel, zonder bureaucratie, met nieuwe ideeën. — [[0204 - Barbara Corcoran Turning $1,000 to $1 Billion!]] `34:12`
 
 ## Verwant
-[[Team building]], [[Self-talk]], [[Competitive advantage]], [[Servant leadership]], [[Marketing]], [[Hiring]], [[Emotional intelligence]], [[Dyslexia]], [[Publicity]], [[Career]], [[Underdog advantage]], [[Gender bias]], [[Entrepreneurship]], [[Individualized management]], [[Imposter syndrome]]
+[[Competitive advantage]], [[Dyslexia]], [[Firing]], [[Negativity]], [[Publicity]], [[Parental influence]], [[Motivation]], [[Gender bias]], [[Conflict resolution]], [[Career]], [[Self-talk]], [[Underdog advantage]], [[Imposter syndrome]], [[Resilience]], [[Work-life balance]]

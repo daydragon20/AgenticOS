@@ -1,12 +1,13 @@
 ---
 type: concept
-afleveringen: 5
+afleveringen: 6
 ---
 # Critical thinking
 
-*Komt voor in 5 aflevering(en).*
+*Komt voor in 6 aflevering(en).*
 
 ## Hoe gasten het zien
+- Stop met naar maskers kijken en kijk naar realiteit zonder illusies of moralistische wensen. — [[0334 - The Manipulation Expert You're Being Manipulated!, Use Jealousy To Manipu]]
 - Zelf nadenken, onderzoeken en vragen stellen in plaats van autoriteit te volgen. — [[0588 - Archaeology WARNING They Secretly Found Antarctica 300 Years Before Us -]]
 - Zitron en Steven: verzamel meerdere perspectieven en twijfel aan beloftes van wie er belang bij heeft. — [[0610 - The Man Who Calls BS On AI AI Is The World’s Greatest SCAM, And They All]]
 
@@ -23,6 +24,9 @@ afleveringen: 5
 
 ## Inzichten
 - Als je dezelfde dingen gelooft als iedereen om je heen zijn het misschien niet jouw overtuigingen; ze komen uit je samenleving. Vragen stellen helpt een script of 'trance' te doorbreken. — [[0160 - Victimhood & Self-sabotage Is Destroying The World In 2022 Africa Brooke]] `1:36:33`
+- We nemen maskers voor werkelijkheid. Mensen willen geloven dat ze goed zijn, intelligent zijn en controle hebben; wie die aannames aantast wordt gehaat. Dat inzicht geeft invloed. — [[0334 - The Manipulation Expert You're Being Manipulated!, Use Jealousy To Manipu]] `41:19`
+- De 48 Laws of Power werkt als schild: wie het kent wordt niet gemanipuleerd. Mensen die het lelijk vinden hebben vaak met manipulatoren te maken gehad. — [[0334 - The Manipulation Expert You're Being Manipulated!, Use Jealousy To Manipu]] `1:07:33`
+- De rode draad: de wereld zien zoals hij is, zonder illusies of wensen. Ook geen quick fixes voor meesterschap. — [[0334 - The Manipulation Expert You're Being Manipulated!, Use Jealousy To Manipu]] `1:38:50`
 - Wetenschap is een groot en nuttig gereedschap maar mag niet worden aanbeden: 'trust the science' is verraad aan de wetenschap, die juist draait om ondervragen. We zijn volgens hem al een 'machinegod' aan het aanbidden. — [[0588 - Archaeology WARNING They Secretly Found Antarctica 300 Years Before Us -]] `1:50:14`
 - Specialisten in elk vakgebied raken vastgelokt in een referentiekader en verdedigen dat territoriaal; elke schep in een opgraving kan het hele verhaal veranderen. Wie een groot publiek bereikt, wordt gesmeerd, aldus Hancock (hij verwijst naar een journalist en kritische archeologen die hem als fraude neerzetten en van racisme beschuldigen). ⚠️ — [[0588 - Archaeology WARNING They Secretly Found Antarctica 300 Years Before Us -]] `1:39:28`
 - Mensen en LLM's leren niet hetzelfde: een intern leert, krijgt context en groeit, terwijl een LLM bestanden raadpleegt; een redacteur levert vertrouwen, begrip en gedeeld leren die geen model biedt. ⚠️ — [[0610 - The Man Who Calls BS On AI AI Is The World’s Greatest SCAM, And They All]] `29:03`
@@ -34,4 +38,4 @@ afleveringen: 5
 - De edge bij gelijke informatie is integreren en toepassen: jij beslist wat klopt en verkoopt. AI is niet slim, het grindt. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]] `44:39`
 
 ## Verwant
-[[Happiness]], [[Relationships]], [[Self-awareness]], [[Mortality]], [[Existential risk]], [[Agentic AI]], [[Artificial intelligence]], [[Parenting]], [[Personal branding]], [[Accountability]], [[Identity]], [[Labeling theory]], [[Sexual shame]], [[Vulnerability]], [[Personal responsibility]]
+[[Self-awareness]], [[Mortality]], [[Emotional regulation]], [[Relationships]], [[Happiness]], [[Existential risk]], [[Agentic AI]], [[Artificial intelligence]], [[Parenting]], [[Fear of success]], [[Avoidance]], [[Communication]], [[Shadow work]], [[Polarization]], [[Holding multiple truths]]

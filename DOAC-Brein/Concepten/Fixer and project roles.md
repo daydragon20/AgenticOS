@@ -17,4 +17,4 @@ afleveringen: 1
 - Mensen spelen drie rollen: fixer, project of de gezonde supporter/gelijke partner. Het diepste wat je partner kan vragen is: waar wil je naartoe en wil je mijn hulp? — [[0217 - Jay Shetty 8 Rules For Perfect Love & Amazing Sex!]] `1:05:14`
 
 ## Verwant
-[[Ego]], [[Vulnerability]], [[Relaties]], [[Boundaries]], [[Pornography]], [[Role model]], [[Empathy]], [[Dharma]], [[Intimacy]], [[Long-distance relationship]], [[Spiritualiteit]], [[Pyramid of intimacy]], [[Delayed gratification]], [[Paradox of choice]], [[Monk mindset]]
+[[Paradox of choice]], [[Coaching]], [[Long-distance relationship]], [[Ego]], [[Four pursuits of life]], [[Boundaries]], [[Pornography]], [[Quality time]], [[Self-sacrifice]], [[Delayed gratification]], [[Spiritualiteit]], [[Relaties]], [[Self-reflection]], [[Intimacy]], [[Vulnerability]]

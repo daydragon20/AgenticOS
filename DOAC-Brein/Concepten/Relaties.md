@@ -21,4 +21,4 @@ afleveringen: 2
 - **Drie vragen over liefde**: Vind je de persoonlijkheid leuk (wil je 200 uur met hem?) → Respecteer je zijn waarden (hoe besteedt hij tijd en geld) → Wil je hem helpen zijn doelen te halen? — [[0217 - Jay Shetty 8 Rules For Perfect Love & Amazing Sex!]] `1:08:25`
 
 ## Verwant
-[[Angst en stress]], [[Eenzaamheid]], [[Rust nemen]], [[Dogfooding]], [[Obsessie]], [[Iteratie]], [[Emotieregulatie]], [[Marketing]], [[Marktpenetratie]], [[Gig economy]], [[Emotionele connectie met eten]], [[Doorzettingsvermogen]], [[Hiring]], [[Mentale gezondheid]], [[Identiteit en werk]]
+[[Focus]], [[Verantwoordelijkheid]], [[Identiteit en werk]], [[Emotieregulatie]], [[Network effect]], [[Medeoprichter]], [[Schaamte]], [[Gig economy]], [[Schaal en cultuur]], [[Fundraising]], [[Beperking als voordeel]], [[Rust nemen]], [[Iteratie]], [[Dogfooding]], [[Emotionele connectie met eten]]

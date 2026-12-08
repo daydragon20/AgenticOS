@@ -31,4 +31,4 @@ afleveringen: 3
 - **Loopstijl verbeteren**: Streef naar 170-180 stappen per minuut → Neem korte passen en gooi je been niet voor je uit → Land met het scheenbeen verticaal, enkel onder de knie → Ga geleidelijk over op voor- of midvoetlanding — [[0262 - Harvard Professor 10,000 Steps A Day Is A LIE! Revealing The 7 BIG LIES A]] `1:05:26`
 
 ## Verwant
-[[Validation]], [[Addiction]], [[Resilience]], [[Sleep]], [[Trauma & rouw]], [[Identity]], [[Role model]], [[ARA framework]], [[Integrity]], [[Striving]], [[Commando mindset]], [[Startup funding]], [[Mental health at work]], [[Marginal gains]], [[Entitlement]]
+[[Validation]], [[Resilience]], [[Addiction]], [[Sleep]], [[Emotional regulation]], [[Sense of purpose]], [[ARA framework]], [[Decompression]], [[Trauma & rouw]], [[Excellence]], [[Courage]], [[Participation trophy]], [[Startup funding]], [[Integrity]], [[PTSD]]

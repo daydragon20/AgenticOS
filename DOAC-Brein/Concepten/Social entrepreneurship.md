@@ -17,4 +17,4 @@ afleveringen: 1
 - Er werd een beweging gebouwd met een 'challenge': elke afgestudeerde moest thuis een club starten en één meisje vinden. Zo groeide het naar 10.000 clubs in de VS plus India en het VK. — [[0149 - How I Taught Millions Of Women The Most Important Skill Girls Who Code Fo]] `34:20`
 
 ## Verwant
-[[Hustle culture]], [[Bhagavad Gita]], [[Boundaries]], [[Gender gap]], [[Hiring]], [[Paid leave]], [[Sleep]], [[Intensive parenting]], [[Leadership]], [[Mental health]], [[Career]], [[Imposter syndrome]], [[Systemic change]], [[Risk taking]], [[Burn-out]]
+[[Paid leave]], [[Mental health]], [[Intensive parenting]], [[Boundaries]], [[Sleep]], [[Storytelling]], [[Leadership]], [[Career]], [[Imposter syndrome]], [[Systemic change]], [[Risk taking]], [[Hustle culture]], [[Representation]], [[Failure]], [[Gender gap]]

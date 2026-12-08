@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 14
+afleveringen: 15
 ---
 # Validation
 
-*Komt voor in 14 aflevering(en).*
+*Komt voor in 15 aflevering(en).*
 
 ## Hoe gasten het zien
 - Erkenning zoeken via geweld en uiterlijk (portier, steroïden) in plaats van innerlijke waarde. — [[0069 - Suicidal Drug Addict To Elite Military Commando with Ben Williams]]
@@ -17,6 +17,7 @@ afleveringen: 14
 - Laten merken dat je begrijpt waarom iemand zo denkt, ook als je het oneens bent. — [[0180 - The Speaking Expert How To Speak So Everyone Hears You Julian Treasure]]
 - Bewondering lijkt op liefde maar is een beker met een gat: je moet steeds meer doen om dezelfde vulling te voelen. — [[0288 - Airbnb CEO “IT WAS SO DARK WE NEARLY DIED!”. I Was Lonely, Deeply Sad & W]]
 - Zoeken naar bevestiging buiten zichzelf (partner, huwelijk, carrière); Jada 'detoxte' hiervan. — [[0290 - Jada Pinkett Smith (EXCLUSIVE) “I just wanted to stay ALIVE until 4pm!”,]]
+- Zoeken naar bevestiging verklaart extreme online invloeders; valideer liever anderen. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]]
 - Je partner laten merken dat je begrijpt waar hij of zij vandaan komt neemt spanning uit een conflict. — [[0609 - Testosterone Expert The Truth About DAD BOD & Why Women Find Fathers More]]
 
 ## Advies
@@ -30,6 +31,7 @@ afleveringen: 14
 - **Schrijf of maak iets compleet voordat je het laat zien.** — Zo weet je dat het op eigen benen staat. — [[0188 - Richard Osman The Untold Story Of A TV Legend's Addiction]] `1:09:17`
 - **Verwacht niet dat je partner je gelukkig maakt; werk aan je eigen relatie met jezelf.** — Het is onmogelijk voor een ander om je geluk te maken en wrok is het gevolg. — [[0290 - Jada Pinkett Smith (EXCLUSIVE) “I just wanted to stay ALIVE until 4pm!”,]] `01:21:03`
 - **Detox van externe validatie en perfectionisme.** — Niemand kan aan perfectie voldoen; het is niet waar. — [[0290 - Jada Pinkett Smith (EXCLUSIVE) “I just wanted to stay ALIVE until 4pm!”,]] `01:23:07`
+- **Valideer andere mensen in plaats van bevestiging te zoeken.** — Niemand denkt aan jou; valideren maakt je rijker. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `1:30:51`
 - **Gebruik validatie bij conflicten met je partner.** — Als je je gehoord voelt, neemt de spanning af; negatieve spiralen werden gelinkt aan moeilijkere geboortes. — [[0609 - Testosterone Expert The Truth About DAD BOD & Why Women Find Fathers More]] `26:29`
 
 ## Inzichten
@@ -62,6 +64,8 @@ afleveringen: 14
 - Bewondering is een beker met een gat: je moet steeds meer en groter doen om hetzelfde gevoel te houden. — [[0288 - Airbnb CEO “IT WAS SO DARK WE NEARLY DIED!”. I Was Lonely, Deeply Sad & W]] `09:58`
 - Er zijn geen goede en slechte kerels; iedereen is gewond. Het is niet de verantwoordelijkheid van je partner om je gelukkig te maken; dat moet je zelf doen. — [[0290 - Jada Pinkett Smith (EXCLUSIVE) “I just wanted to stay ALIVE until 4pm!”,]] `01:21:34`
 - Ze 'detoxte' van behoefte aan voldoening en validatie van buiten (Will, huwelijk, familie, carrière) en liep door 'exiled lands': valse ideeën over wat een huwelijk en een vrouw hoort te zijn. — [[0290 - Jada Pinkett Smith (EXCLUSIVE) “I just wanted to stay ALIVE until 4pm!”,]] `01:23:07`
+- Zonder sociale vaardigheden of vrienden raken jonge mannen gefrustreerd en vatbaar voor extremisme, verslaving en vijandig gedrag; shamebased samenlevingen versterken dat. ⚠️ — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `50:39`
+- Andrew Tate werkt omdat hij gevoelens van slachtofferschap valideert en daarna een uitweg biedt; het contrast tussen verlagen en verheffen maakt hem tot redder. ⚠️ — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `52:12`
 - De schadelijke gedragingen zijn kritiek, minachting en stonewalling; een 'magisch ingrediënt' dat negatief naar positief omzet is validatie. Voel je je gehoord, dan verdwijnt de wind uit je zeilen. — [[0609 - Testosterone Expert The Truth About DAD BOD & Why Women Find Fathers More]] `26:29`
 
 ## Protocollen
@@ -70,4 +74,4 @@ afleveringen: 14
 - **Actief luisteren in drie stappen**: Reflecteren: herhaal wat je hoorde zonder kleuring → Valideren: laat merken dat je begrijpt waarom de ander dat denkt → Bijdragen: pas dan je eigen standpunt of vraag — [[0180 - The Speaking Expert How To Speak So Everyone Hears You Julian Treasure]] `45:47`
 
 ## Verwant
-[[Resilience]], [[Happiness]], [[Purpose]], [[Authenticity]], [[Parenting]], [[Creativity]], [[Empathy]], [[Anxiety]], [[Company culture]], [[Childhood trauma]], [[Addiction]], [[Grief]], [[Marketing]], [[Boundaries]], [[Leadership]]
+[[Resilience]], [[Happiness]], [[Purpose]], [[Parenting]], [[Authenticity]], [[Addiction]], [[Creativity]], [[Leadership]], [[Anxiety]], [[Empathy]], [[Friendship]], [[Company culture]], [[Childhood trauma]], [[Grief]], [[Communication]]

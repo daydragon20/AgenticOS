@@ -22,4 +22,4 @@ afleveringen: 2
 - **Omgaan met een pijndag**: Erken hoe slecht het is zonder jezelf te beoordelen. → Laat verwachtingen en to-dos van die dag los. → Zeg 'laten we vandaag gewoon pijn hebben'. → Vermijd zelfveroordeling en stress om de emotionele laag te verlagen. → Vertraag zonder jezelf te straffen. — [[0142 - Matthew Hussey The Secret To Building A Perfect Relationship]] `48:57`
 
 ## Verwant
-[[Confidence]], [[Trauma]], [[Locus of control]], [[Burnout]], [[Dating]], [[Ego]], [[Purpose]], [[Attraction]], [[Identity]], [[Mortality]], [[Vulnerability]], [[Personal responsibility]], [[Self-compassion]], [[Hedonic adaptation]], [[Intrinsic motivation]]
+[[Trauma]], [[Confidence]], [[Locus of control]], [[Burnout]], [[Purpose]], [[Relationships]], [[Ego]], [[Intrinsic motivation]], [[Comparison]], [[Insecurity]], [[Communication]], [[Acceptance]], [[Hedonic adaptation]], [[Authenticity]], [[Self-compassion]]

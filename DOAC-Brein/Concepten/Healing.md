@@ -1,14 +1,15 @@
 ---
 type: concept
-afleveringen: 4
+afleveringen: 6
 ---
 # Healing
 
-*Komt voor in 4 aflevering(en).*
+*Komt voor in 6 aflevering(en).*
 
 ## Hoe gasten het zien
 - Genezen van opgehoopte emotionele patronen is mogelijk en gebeurt in het huidige moment door ruimte te maken voor opkomende gevoelens. — [[0255 - Yung Pueblo How To Let Go Of The Past, Connect With The Present, & Expand]]
 - Herstellen is terugvinden van je ware zelf, dat nooit weg was; niemand is kapot. — [[0289 - Doctor Gabor Mate I Regret My Interview With Prince Harry! The Shocking L]]
+- Een brede toolkit: therapie, meditatie, ademwerk, reiki, kristallen, plantaardige geneeskunde en een ayahuasca-reis. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]]
 
 ## Advies
 - **Probeer een heling niet te forceren via analyse van elk verhaal in je verleden; houd ruimte voor het gevoel nu.** — Gevoelens van nu zijn vaak echo's van het verleden; ruimte houden ontknopt ze. — [[0255 - Yung Pueblo How To Let Go Of The Past, Connect With The Present, & Expand]] `27:32`
@@ -16,6 +17,8 @@ afleveringen: 4
 - **Gebruik het trauma-inzicht om te veranderen, niet als excuus.** — Je bent geen hulpeloze baby meer. — [[0289 - Doctor Gabor Mate I Regret My Interview With Prince Harry! The Shocking L]] `01:06:30`
 - **Leer van lijden in plaats van het te verdoven.** — Pijn kan een leraar zijn. — [[0289 - Doctor Gabor Mate I Regret My Interview With Prince Harry! The Shocking L]] `01:41:31`
 - **Gebruik pijn als zaadje: kies voor het licht in plaats van de duisternis.** — Pijn breekt je open en kan verbinding scheppen. — [[0290 - Jada Pinkett Smith (EXCLUSIVE) “I just wanted to stay ALIVE until 4pm!”,]] `01:12:15`
+- **Leer ouders en kinderen de simpele basis: educatie, validatie, zelfbeschuldiging doorbreken, jezelf leren vertrouwen.** — Volgens de gast zijn deze eenvoudige stappen zeer effectief. — [[0329 - The Narcissism Doctor 1 In 6 People Are Narcissists!, Are Narcissists Bet]] `07:19`
+- **Zoek therapie en gebruik meerdere genezingsmiddelen.** — Succes alleen loste zijn angst en depressie niet op. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `1:00:39`
 
 ## Inzichten
 - De zelfhulpindustrie (door Brooke zelf, ook coach, verguisd) maakt genezing tot bestemming terwijl menselijk ongemak blijft. Mensen die genezen of gebrokenheid tot persoonlijk merk maken versterken het idee dat je constant gerepareerd moet worden. — [[0160 - Victimhood & Self-sabotage Is Destroying The World In 2022 Africa Brooke]] `33:44`
@@ -36,6 +39,13 @@ afleveringen: 4
 - Het woord 'health' komt van 'wholeness': mensen zijn niet kapot maar fundamenteel heel met dingen om door te werken. — [[0289 - Doctor Gabor Mate I Regret My Interview With Prince Harry! The Shocking L]] `01:48:50`
 - Trauma verdwijnt niet: je leert ermee omgaan en je heelt, maar het laat een afdruk achter. Inzicht in het verhaal van haar moeder hielp haar zichzelf te begrijpen. — [[0290 - Jada Pinkett Smith (EXCLUSIVE) “I just wanted to stay ALIVE until 4pm!”,]] `10:26`
 - Heartbreak breekt je open en geeft twee keuzes: de diepe duisternis of het diepe licht; Jada gebruikt pijn om naar licht te zoeken. — [[0290 - Jada Pinkett Smith (EXCLUSIVE) “I just wanted to stay ALIVE until 4pm!”,]] `01:12:15`
+- Herstel is mogelijk en gebeurt voortdurend: wie het patroon leert kennen en misbruik mag noemen wat het is, komt langzaam bij zichzelf terug, maar het is hard werk. — [[0329 - The Narcissism Doctor 1 In 6 People Are Narcissists!, Are Narcissists Bet]] `1:32:43`
+- Zijn generatie is de eerste die zich de luxe van genezing kan veroorloven, omdat hun ouders vooral aan het overleven waren. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `24:08`
+- Een ayahuasca-reis eerder dit jaar was levensveranderend: de openbaring was dat hij moest stoppen met liegen tegen zichzelf en tegen anderen, en het maakte falsheid kapot. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `1:01:10`
+- Het gesprek met zijn vader heeft zijn relatie herstelt omdat hij zag dat zijn vader slechts zijn best deed zonder de middelen die Charlamagne nu heeft. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `1:12:06`
+
+## Protocollen
+- **Charlamagnes genezingstoolkit**: Wekelijkse therapie → Meditatie en ademhalingsoefeningen → Reiki en kristallen → Plantaardige geneeskunde en een ayahuasca-reis → Gebed en dagelijkse affirmaties — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `1:00:39`
 
 ## Verwant
-[[Vulnerability]], [[Intimacy]], [[Trauma]], [[Relationships]], [[Identity]], [[Happiness]], [[Emotional regulation]], [[Self-awareness]], [[Love languages]], [[Addiction]], [[Perfectionism]], [[Authenticity]], [[Critical thinking]], [[Personal branding]], [[Accountability]]
+[[Relationships]], [[Trauma]], [[Vulnerability]], [[Authenticity]], [[Self-awareness]], [[Intimacy]], [[Grief]], [[Therapy]], [[Emotional regulation]], [[Resilience]], [[Accountability]], [[Happiness]], [[Identity]], [[Honesty]], [[Nuance]]

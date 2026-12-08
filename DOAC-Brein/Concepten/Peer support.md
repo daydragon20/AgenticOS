@@ -19,4 +19,4 @@ afleveringen: 2
 - Het gesprek met veteranen bij haar prothesemaker liet haar zien dat zij allemaal op een moment wilden opgeven en toch kozen te leven; dat gaf haar het gevoel erbij te horen. — [[0267 - Shocking TRUE Story “I Lost Both Of My Legs Because Of A Tampon” (Health]] `1:01:51`
 
 ## Verwant
-[[Vulnerability]], [[Resilience]], [[Intentionality]], [[Psychological safety]], [[Metaverse]], [[Adaptability]], [[Career development]], [[Preparation]], [[Sleep]], [[Leadership]], [[Catastrophizing]], [[Vision writing]], [[Confidence]], [[Mental health]], [[Decision making]]
+[[Resilience]], [[Vulnerability]], [[Salary negotiation]], [[Cancer]], [[Mental health]], [[Relationships]], [[Feedback]], [[Exercise]], [[Communication]], [[Catastrophizing]], [[Chronic illness]], [[Intentionality]], [[Preparation]], [[Sleep]], [[Gender bias]]

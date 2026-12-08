@@ -17,4 +17,4 @@ afleveringen: 1
 - Seneca: we bewaken ons geld nauwlettend maar laten onze tijd, die we niet kunnen bijkrijgen, verspillen. — [[0603 - Pete Buttigieg Saving the American Dream Before Time Runs Out]] `45:58`
 
 ## Verwant
-[[Electoral College]], [[Competition]], [[Civic engagement]], [[Populism]], [[Israel-Palestine]], [[Stein's law]], [[Political violence]], [[Gerrymandering]], [[American dream]], [[Policy entrepreneur]], [[Leadership]], [[Dialogue across divides]], [[Decision making]], [[Identity and work]], [[Constitution]]
+[[Campaign finance]], [[Checks and balances]], [[Dialogue across divides]], [[Identity and work]], [[Founder mindset]], [[National debt]], [[Public dividend]], [[Competition]], [[Billionaire power]], [[Alliances]], [[Artificial intelligence]], [[Credibility]], [[Foreign policy]], [[Conflict of interest]], [[American dream]]

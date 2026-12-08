@@ -14,4 +14,4 @@ afleveringen: 1
 - Een amateurboksclub is volgens hem de veiligste plek in de wijk en politiet zichzelf door respect voor de coach; zulke clubs redden levens omdat ze geen geld verdienen maar kinderen van de straat houden. — [[0156 - Tony Bellew Nothing Made Me Happy Until I Found This]] `38:59`
 
 ## Verwant
-[[Purpose]], [[Grief]], [[Role model]], [[Chimp Paradox]], [[Hedonic adaptation]], [[Fatherhood]], [[Imprisonment]], [[Social media]], [[Fame]], [[Happiness]], [[Money]], [[Product of environment]], [[Emotional regulation]], [[Masculinity]], [[Protective shield]]
+[[Emotional regulation]], [[Fame]], [[Purpose]], [[Grief]], [[Chimp Paradox]], [[Hedonic adaptation]], [[Fatherhood]], [[Product of environment]], [[Imprisonment]], [[Happiness]], [[Depression]], [[Role model]], [[Loyalty]], [[Money]], [[Social media]]

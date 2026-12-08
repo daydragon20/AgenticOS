@@ -22,4 +22,4 @@ afleveringen: 1
 - Het injecteren van lactaat kan paniekaanvallen uitlokken en bij PTSD traumatische herinneringen oproepen; metabolische psychiatrie ziet geestelijke ziekte als energiestoornis van de hersenen. ⚠️ — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]] `2:14:53`
 
 ## Verwant
-[[Cortisol]], [[Energy budget]], [[Gray hair]], [[Amyloid hypothesis]], [[Nature exposure]], [[Purpose]], [[Intermittent fasting]], [[Red light therapy]], [[Alcohol]], [[Coherence]], [[Cancer metabolism]], [[Chronic fatigue syndrome]], [[Insulin resistance]], [[GDF15]], [[Ketones]]
+[[Cortisol]], [[Gray hair]], [[Stress response]], [[Alcohol]], [[Purpose]], [[GDF15]], [[Exercise]], [[Ketogenic diet]], [[Diabetes]], [[Ketones]], [[Visceral fat]], [[NAD+]], [[Sickness behavior]], [[Alzheimer's disease]], [[Cancer metabolism]]

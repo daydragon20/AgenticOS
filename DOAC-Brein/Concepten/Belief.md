@@ -42,4 +42,4 @@ afleveringen: 5
 - **Arm-oefening (geloof maakt flexibeler)**: Strek je rechterarm en draai hem achter je zo ver als kan; let op waar hij komt. → Sluit je ogen en zeg tegen je geest dat de arm een derde verder gaat; stel je spieren soepel voor, als gekookte pasta. → Open je ogen en draai opnieuw; merk dat je verder komt. — [[0282 - The No.1 Celebrity Therapist The WEIRD Trick To Get Your Sex Life Back, F]] `12:27`
 
 ## Verwant
-[[Purpose]], [[Hard work]], [[Work-life balance]], [[Leadership]], [[Resilience]], [[Subconscious mind]], [[Fear of commitment]], [[Calm within the chaos]], [[Quality of relationships]], [[Sacrifice]], [[Responsibility for employees]], [[Loneliness]], [[Materialism]], [[Accountability]], [[Pressure]]
+[[Purpose]], [[Hard work]], [[Work-life balance]], [[Leadership]], [[Resilience]], [[Subconscious mind]], [[Calm within the chaos]], [[Responsibility for employees]], [[Fear of commitment]], [[Sacrifice]], [[Loneliness]], [[Quality of relationships]], [[Materialism]], [[Men's mental health]], [[Defense mechanism]]

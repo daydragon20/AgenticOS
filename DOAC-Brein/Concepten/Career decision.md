@@ -16,4 +16,4 @@ afleveringen: 1
 - Hij koos Brentford omdat de manager hem als vaste spits beloofde; bij Rangers en Celtic zou hij een van meerdere spitsen zijn geweest. Spelen is cruciaal. — [[0274 - Ivan Toney I’m Finally Ready To Speak! The Truth About His Football Ban A]] `26:01`
 
 ## Verwant
-[[Mindset]], [[Complacency]], [[Accountability]], [[Pressure]], [[Hard work]], [[Racism]], [[Discipline]], [[Fear]], [[Sanctions and deterrence]], [[Leadership]], [[Mental health]], [[Visualisation]], [[Fatherhood]], [[Gambling addiction]], [[Humility]]
+[[Mental health]], [[Emotional suppression]], [[Self-belief]], [[Defense mechanism]], [[Racism]], [[Motivation]], [[Parenting]], [[Fatherhood]], [[Leadership]], [[Growth mindset]], [[Fear]], [[Reputation]], [[Resilience]], [[Humility]], [[Team culture]]

@@ -13,4 +13,4 @@ afleveringen: 1
 - Als hij een samenleving mocht ontwerpen, investeerde hij massaal in jonge kinderen en hun verzorgers. Volgens econoom James Heckman levert elke dollar in 0-4-jarigen het meest op: minder armoede en verslaving decennia later. — [[0246 - 7 Life-changing Lessons From The Longest Ever Study On Health & Happiness]] `1:17:35`
 
 ## Verwant
-[[Self-criticism]], [[Autonomy]], [[Purpose]], [[Meditation]], [[Discipline]], [[Vulnerability]], [[Marriage]], [[Gratitude]], [[Secure attachment]], [[Career]], [[Social media]], [[Authenticity]], [[Kindness]], [[Conflict]], [[Flow]]
+[[Kindness]], [[Harvard Study of Adult Development]], [[Purpose]], [[Relationships]], [[Secure attachment]], [[Status and wealth]], [[Loneliness]], [[Social comparison]], [[Conflict]], [[Authenticity]], [[Weak ties]], [[Career]], [[Workplace friendship]], [[Inflammation]], [[Mind wandering]]

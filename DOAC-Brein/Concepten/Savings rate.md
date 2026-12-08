@@ -20,4 +20,4 @@ afleveringen: 1
 - Housel zou op zijn sterfbed niet betreuren veel gespaard te hebben, wel als zijn gezin het niet zou redden. Een auto, groot huis of kleren zou hij niet missen. — [[0296 - The Savings Expert “Do Not Buy A House!”, How To Turn £100 Into £1.5m Wit]] `58:42`
 
 ## Verwant
-[[Home ownership]], [[Complacency]], [[Autonomy]], [[Cash buffer]], [[Long tail]], [[Risk]], [[Compound interest]], [[Forecasting]], [[Hedonic adaptation]], [[Wealth]], [[Humility]], [[Optionality]], [[Social comparison]], [[Financial independence retire early]], [[Dollar cost averaging]]
+[[Dollar cost averaging]], [[Optionality]], [[Home ownership]], [[Overconfidence]], [[Risk]], [[Social comparison]], [[Time horizon]], [[Hedonic adaptation]], [[Storytelling]], [[Index fund]], [[Independence]], [[Compound interest]], [[Cash buffer]], [[Humility]], [[Expectations]]

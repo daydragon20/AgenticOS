@@ -1,16 +1,17 @@
 ---
 type: concept
-afleveringen: 4
+afleveringen: 5
 ---
 # Algorithm
 
-*Komt voor in 4 aflevering(en).*
+*Komt voor in 5 aflevering(en).*
 
 ## Hoe gasten het zien
 - De wisselende voorkeuren van YouTube bepalen of een maker het goed doet, buiten zijn eigen schuld om. — [[0072 - Jack Maynard The Untold Story How Being Thrown Out The Jungle Changed My]]
 - Aanbevelingssystemen die inhoud kiezen die je langer laat scrollen, in de praktijk vooral woedend makende en onware inhoud. — [[0082 - Johann Hari - Everything You Think You Know About Meaning & Happiness Is]]
 - Aanbevelingsmachines zoals die van Instagram bepalen het wereldbeeld van gebruikers zonder menselijke tussenkomst. — [[0101 - The Happiness Expert That Made 51 Million People Happier Mo Gawdat]]
 - Aanbevelingssystemen die alles optimaliseren voor scrolltijd en daardoor verontwaardiging belonen. — [[0114 - How To Fix Your Focus & Stop Procrastinating Johann Hari]]
+- Algoritmes belonen extreme posities en vertroebelen de genuanceerde middenpositie. — [[0366 - The Gender Expert Men Are Emotionally Dependent On Women & We're Treating]]
 
 ## Advies
 - **Ga met het woede-algoritme om door niet mee te doen aan verontwaardiging en cruelty online.** — De algoritmes belonen woede en je wordt er zelf wreder van. — [[0082 - Johann Hari - Everything You Think You Know About Meaning & Happiness Is]] `1:40:26`
@@ -29,6 +30,7 @@ afleveringen: 4
 - Algoritmes kunnen ook op hoop, liefde en empathie gebouwd worden; progressieve doelen vragen om een hoopvolle visie, waardoor woedeboost rechts meer oplevert dan links. ⚠️ — [[0114 - How To Fix Your Focus & Stop Procrastinating Johann Hari]] `1:05:45`
 - Het probleem is niet alleen dat boze mensen in de machine zitten; apps kunnen anders worden ingericht: YouTube-aanbevelingen uitschakelen of Twitter weer chronologisch maken. Veranderen van de prikkels (wie de klant is) verandert het gedrag van bedrijven. — [[0114 - How To Fix Your Focus & Stop Procrastinating Johann Hari]] `1:08:52`
 - 62% van de Facebook-gebruikers in een studie van Motahhare Eslami wist niet wat een algoritme was; uitleg verbaasde hen enorm. Het probleem is dus vooral onbekendheid en dat is oplosbaar met educatie. — [[0114 - How To Fix Your Focus & Stop Procrastinating Johann Hari]] `1:20:44`
+- Algoritmen belonen extreme standpunten ('mannen moeten vrouwelijker' of 'extreem mannelijk'), waardoor genuanceerde posities weinig aandacht krijgen; toch tonen de reacties op Reeves' video dat jonge mannen juist behoefte hebben aan nuance (zonder reactionaire misogynie). — [[0366 - The Gender Expert Men Are Emotionally Dependent On Women & We're Treating]] `17:13`
 
 ## Verwant
-[[Social media]], [[Therapy]], [[Relationship]], [[Shame]], [[Anxiety]], [[Addiction]], [[Resilience]], [[Depression]], [[Exercise]], [[Collective action]], [[Mindfulness]], [[Negativity bias]], [[Fight or flight]], [[Chunking]], [[Entrepreneurship]]
+[[Social media]], [[Exercise]], [[Anxiety]], [[Resilience]], [[Shame]], [[Therapy]], [[Depression]], [[Addiction]], [[Relationship]], [[Collective action]], [[Loneliness]], [[Mindfulness]], [[Negativity bias]], [[Comfort zone]], [[Emotional suppression]]

@@ -75,4 +75,4 @@ afleveringen: 13
 - Verwachtingen over anderen veroorzaken onnodig lijden; 'let them' snijdt dat koord door. — [[0304 - Mel Robbins Saying These 2 Words Will Fix Your Anxiety! The New Trick For]] `46:03`
 
 ## Verwant
-[[Therapy]], [[Resilience]], [[Hedonic adaptation]], [[Authenticity]], [[Relationships]], [[Self-awareness]], [[Communication]], [[Boundaries]], [[Purpose]], [[Mindfulness]], [[Mental health]], [[Self-esteem]], [[Entrepreneurship]], [[Trauma]], [[Motivation]]
+[[Therapy]], [[Resilience]], [[Relationships]], [[Communication]], [[Hedonic adaptation]], [[Self-awareness]], [[Authenticity]], [[Boundaries]], [[Mental health]], [[Mindfulness]], [[Purpose]], [[Motivation]], [[Parenting]], [[Trauma]], [[Entrepreneurship]]

@@ -24,4 +24,4 @@ afleveringen: 2
 - Het maakt volgens Greene niets uit of we in een simulatie leven: je leeft het leven volledig en het ontdekken van wetten is dan nog steeds een goede tijdsbesteding. — [[0607 - Are We Living In A Simulation The Physics That Proves We Might Be]] `20:45`
 
 ## Verwant
-[[Multiverse]], [[Big Bang]], [[Meaning of life]], [[Extraterrestrial life]], [[Cognitive bias]], [[Dark matter]], [[Event horizon]], [[Pay it forward]], [[Scaling laws]], [[Psychedelics]], [[Dark energy]], [[Belief system]], [[Black hole]], [[Time dilation]], [[Exoplanet]]
+[[Meaning of life]], [[Multiverse]], [[Extraterrestrial life]], [[Big Bang]], [[Psychedelics]], [[Exponential growth]], [[Tidal force]], [[Space law]], [[Time dilation]], [[Exoplanet]], [[Event horizon]], [[Escape velocity]], [[Scaling laws]], [[Surface tension]], [[Photosynthesis]]

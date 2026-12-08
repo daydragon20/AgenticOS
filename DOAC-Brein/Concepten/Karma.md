@@ -22,4 +22,4 @@ afleveringen: 3
 - White gelooft niet in religie of bovennatuurlijke zaken maar wel in karma omdat hij het heeft zien uitspelen. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `1:09:29`
 
 ## Verwant
-[[Happiness]], [[Parenting]], [[Empathy]], [[Social comparison]], [[Family]], [[Focus]], [[Resilience]], [[Relationships]], [[Regret]], [[Persuasion]], [[Self-awareness]], [[Performance]], [[Impulse control]], [[Personal branding]], [[Risk]]
+[[Parenting]], [[Happiness]], [[Relationships]], [[Social comparison]], [[Resilience]], [[Family]], [[Empathy]], [[Regret]], [[Focus]], [[Self-awareness]], [[Persuasion]], [[Emotional regulation]], [[Mental health]], [[Memory]], [[Consequences]]

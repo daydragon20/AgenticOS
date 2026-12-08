@@ -16,4 +16,4 @@ afleveringen: 1
 - Slecht nieuws moet met klasse en respect gebracht worden; zijn ontslag hoorde hij via de media voordat de club hem sprak, en spelers zoals Rio Ferdinand zeiden dat ze ruw te horen kregen dat ze weg moesten. — [[0213 - David Moyes Reveals The Truth About Managing The Worlds Greatest Teams]] `59:02`
 
 ## Verwant
-[[Discipline]], [[Public criticism]], [[Longevity]], [[Gut feeling]], [[Organizational culture]], [[Hiring]], [[Leadership]], [[Decision making]], [[Career]], [[Due diligence]], [[Team culture]], [[Reputation]], [[Owner interference]], [[Work-life balance]], [[Resilience]]
+[[Public criticism]], [[Owner interference]], [[Succession]], [[Relationships]], [[Due diligence]], [[Planning]], [[Winning habit]], [[Leadership]], [[Career]], [[Reputation]], [[Resilience]], [[Team culture]], [[Work-life balance]], [[Team vs individual]], [[Gut feeling]]

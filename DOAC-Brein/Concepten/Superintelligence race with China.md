@@ -10,4 +10,4 @@ afleveringen: 1
 - Het argument 'we moeten wel vanwege China', dat hij weerlegt met chips en distillatie. — [[0637 - He Turned Down $200 Million To Warn You They Hid The 60-Page AI Report!]]
 
 ## Verwant
-[[Robotics]], [[Recursive self-improvement]], [[AI safety]], [[Distillation]], [[Compute]], [[Sycophancy]], [[AI arms race]], [[Reward hacking]], [[Black box]], [[Hyperbolic growth]], [[Superintelligence]], [[Mathematics]], [[AI governance]], [[AI alignment]], [[Self-sufficiency]]
+[[Robotics]], [[Collective action]], [[AI governance]], [[Black box]], [[AI safety]], [[Distillation]], [[Hallucination]], [[Mathematics]], [[Hyperbolic growth]], [[Superintelligence]], [[Reward hacking]], [[Recursive self-improvement]], [[Sycophancy]], [[Reinforcement learning]], [[Self-sufficiency]]

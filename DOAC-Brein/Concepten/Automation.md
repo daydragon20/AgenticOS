@@ -29,4 +29,4 @@ afleveringen: 4
 - Innovatie is niet automatisch goed: werk en menselijke relaties zijn van waarde en een wereld waarin niemand meer hoeft te werken is geen wereld die de meeste mensen willen. — [[0634 - Senator Bernie Sanders Iran Wasn't Trump's Idea. Someone Else Pushed Him]] `1:10:17`
 
 ## Verwant
-[[Artificial intelligence]], [[Inequality]], [[Minimum wage]], [[Compound interest]], [[Leadership]], [[Agency]], [[Wealth tax]], [[Baby bond]], [[Competition]], [[Regulation trade-offs]], [[Bargaining power]], [[K-shaped economy]], [[Hiring]], [[Marginal productivity theory]], [[Middle class]]
+[[Artificial intelligence]], [[Inequality]], [[Minimum wage]], [[Compound interest]], [[Leadership]], [[Agency]], [[Wealth tax]], [[Competition]], [[Optionality]], [[Innovation]], [[Baby bond]], [[K-shaped economy]], [[Sovereign wealth fund]], [[Bargaining power]], [[Ownership]]

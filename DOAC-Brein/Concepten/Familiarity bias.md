@@ -21,4 +21,4 @@ afleveringen: 2
 - We hebben de neiging het bekende te herhalen, ook als het ongezond is; therapeuten zeggen dat mensen partners zoeken die lijken op hun vroege ervaring. — [[0314 - Thierry Henry (EXCLUSIVE) I Cried Every Single Day, Dealing With Depressi]] `1:41:09`
 
 ## Verwant
-[[Eroticism]], [[Fantasy]], [[Self-labeling]], [[Parent-child dynamic in relationships]], [[Hypnosis]], [[Pornography]], [[Repetition]], [[Confirmation bias]], [[Self-esteem]], [[Erectile dysfunction]], [[Subconscious mind]], [[Intimacy]], [[Affirmation]], [[Self-sabotage]], [[Emotion versus logic]]
+[[Subconscious mind]], [[Belief]], [[Childhood conditioning]], [[Learned helplessness]], [[Self-labeling]], [[Pornography]], [[Repetition]], [[Infidelity]], [[Hypnosis]], [[Emotion versus logic]], [[Parent-child dynamic in relationships]], [[Intimacy]], [[Eroticism]], [[Affirmation]], [[Self-sabotage]]

@@ -12,4 +12,4 @@ afleveringen: 1
 - Zijn vrouw deed goedgekeurde zwangerschapstraining en las onderzoek dat training en eten tijdens de zwangerschap het kind helpen (minder kans op noten-allergie, asthma, hartaandoeningen). Hij kan de bronnen niet noemen. ⚠️ — [[0152 - Example The Dark Side Of Money & Fame]] `41:17`
 
 ## Verwant
-[[Competition]], [[Immune system]], [[Meditation]], [[Pregnancy exercise]], [[Yoga]], [[Self-medication]], [[Relationship]], [[Marketing]], [[Boundaries]], [[Breastfeeding]], [[Miscarriage]], [[Sleep]], [[Creativity]], [[Fitness]], [[Mental health]]
+[[Men's mental health]], [[Sauna and ice bath]], [[Breastfeeding]], [[Running]], [[Competition]], [[Fitness]], [[Mental health]], [[Fame]], [[Audience research]], [[Loneliness]], [[Validation]], [[Communication]], [[Sleep]], [[Boundaries]], [[Childbirth]]

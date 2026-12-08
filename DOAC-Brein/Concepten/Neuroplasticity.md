@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 15
+afleveringen: 18
 ---
 # Neuroplasticity
 
-*Komt voor in 15 aflevering(en).*
+*Komt voor in 18 aflevering(en).*
 
 ## Hoe gasten het zien
 - Het brein wordt beter in wat je dagelijks herhaalt; zowel negativiteit als geluksoefeningen versterken zich zo. — [[0101 - The Happiness Expert That Made 51 Million People Happier Mo Gawdat]]
@@ -19,6 +19,8 @@ afleveringen: 15
 - Het brein verandert door nieuwigheid en herhaling; ook herstel na hersenletsel en leren steunen erop. — [[0259 - The Brain Coach To The World's Top Leaders & Billionaires! 10 Steps To Ne]]
 - Zenuwcellen die samen vuren raken verbonden (fire together, wire together); leren is nieuwe synaptische verbindingen maken. — [[0272 - Doctor Joe Dispenza Your Thoughts Are Making You Sick! You MUST Do This B]]
 - Het vermogen van het brein om zich te hervormen, tot ver na je 25e, mits de uitdaging intens genoeg is. — [[0284 - No.1 Neuroscientist Why You Should Always Look Into Someone’s Left Eye! &]]
+- We zijn wezens van neuronale gewoonte: sterke patronen verdwijnen alleen door verval over tijd. — [[0335 - The Childhood Trauma Doctor Your Childhood Trauma Changes The Shape Of Yo]]
+- Het volwassen brein verandert van vorm en functie door wat je doet, leert en consumeert; Marian Diamond toonde dit aan met ratten in verrijkte kooien. — [[0353 - The Exercise Neuroscientist The Shocking Link Between Exercise And Dement]]
 - Het brein herstructureert zich bij de overgang naar ouderschap, vergelijkbaar met leren en consolideren. — [[0609 - Testosterone Expert The Truth About DAD BOD & Why Women Find Fathers More]]
 - Hersenen veranderen niet door elke ervaring maar door alertheid, focus en fouten bij echte pogingen. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]]
 - Het brein verandert continu; wat je voedt met aandacht wordt sterker en luider. — [[0624 - Neuroscientist Dr Sahar Yousef How to Break Phone Addiction and Focus]]
@@ -50,6 +52,8 @@ afleveringen: 15
 - **Draai een negatieve gedachte om met een tegen-affirmatie.** — Herhaling versterkt het pad dat je brein gelooft. — [[0284 - No.1 Neuroscientist Why You Should Always Look Into Someone’s Left Eye! &]] `1:33:50`
 - **Hum of zing om je zenuwstelsel te kalmeren.** — Waarschijnlijk regulering van het parasympathische zenuwstelsel; ze weet het antwoord niet precies en verwijst naar James Nestor. — [[0284 - No.1 Neuroscientist Why You Should Always Look Into Someone’s Left Eye! &]] `1:47:16`
 - **Visualiseer vijf minuten je doel als waar en geef er dankbaarheid voor.** — Het brengt je brein van angst naar vertrouwen. — [[0284 - No.1 Neuroscientist Why You Should Always Look Into Someone’s Left Eye! &]] `1:58:10`
+- **Herken negatieve zelfpraat en spreek haar tegen.** — Elke herhaling versterkt de gedachte alsof ze waar is; tegenspraak laat haar verzwakken. — [[0335 - The Childhood Trauma Doctor Your Childhood Trauma Changes The Shape Of Yo]] `1:36:13`
+- **Leer nieuwe dingen en zoek nieuwigheid.** — Leren verandert structuur en functie van de hippocampus. — [[0353 - The Exercise Neuroscientist The Shocking Link Between Exercise And Dement]] `16:33`
 - **Doe een blok van 90 minuten tot 2 uur diepe, moeilijke taak elke dag.** — Telefoon in de kamer verlaagt de cognitieve flexibiliteit, wrijving is de adrenaline die plasticiteit mogelijk maakt. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `1:39:53`
 - **Leer met fouten en herhaal na een dag of twee.** — Foutsignalen bij het cerebellum triggeren plasticiteit. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `1:42:30`
 - **Onderbreek rumineren door je aandacht om te leiden.** — Praten over dezelfde trauma's op dezelfde manier verdiept het neurale netwerk. — [[0624 - Neuroscientist Dr Sahar Yousef How to Break Phone Addiction and Focus]] `1:34:06`
@@ -104,6 +108,14 @@ afleveringen: 15
 - Taal vormt het brein: wat je vaker herhaalt gelooft het brein. Affirmaties moeten geen sociale of oppervlakkige wensen zijn zoals ik word rijk, maar wat je werkelijk nodig hebt om te horen, zoals ik ben veilig. — [[0284 - No.1 Neuroscientist Why You Should Always Look Into Someone’s Left Eye! &]] `1:35:24`
 - Neurodiversiteit is een afwijking van het typische brein (dyslexie, ADHD, autisme). Ze denkt dat het deels beter wordt gediagnosticeerd en deels een aanpassing aan een snel veranderende wereld is. Dit is haar mening. ⚠️ — [[0284 - No.1 Neuroscientist Why You Should Always Look Into Someone’s Left Eye! &]] `1:44:10`
 - Het eerste stapje voor verandering: verlaat een angstmodus en ga naar vertrouwen door 5 minuten te visualiseren dat je doel waar is en dankbaarheid te voelen. — [[0284 - No.1 Neuroscientist Why You Should Always Look Into Someone’s Left Eye! &]] `1:58:10`
+- Gevoeligheid verschilt: iemand kan drie zware gebeurtenissen doorstaan zonder hersenveranderingen, een ander krijgt ze na een ogenschijnlijk mildere. Genetica, vroege levenservaring en eerdere klappen spelen mee. — [[0335 - The Childhood Trauma Doctor Your Childhood Trauma Changes The Shape Of Yo]] `23:30`
+- Hersenscans zijn nog niet precies, maar tonen na trauma ontstoken gebieden en een verschuiving in connectiviteit: circuits rond de amygdala worden prominenter, circuits voor vertrouwen en veiligheid minder, en stemmingsregulatie functioneert slechter. — [[0335 - The Childhood Trauma Doctor Your Childhood Trauma Changes The Shape Of Yo]] `57:13`
+- We zijn wezens van neuronale gewoonte: gedachten die vaak herhaald worden worden sterker en verdwijnen alleen door verval in de tijd. Als we een negatieve leugen steeds herhalen, behandelt het brein haar als waar. — [[0335 - The Childhood Trauma Doctor Your Childhood Trauma Changes The Shape Of Yo]] `1:35:11`
+- Je biologische software én je psycho-emotionele software kunnen op elke leeftijd worden geüpgraded; je zit niet vast aan wie je nu bent. — [[0341 - The Longevity Expert The Truth About Ozempic, The Magic Weight Loss Drug]] `01:15:25`
+- Een grote, gezonde hippocampus en prefrontale cortex (het grote dikke pluizige brein) verbeteren geheugen, focus, besluitvorming en daarmee je functioneren in werk en relaties; deze twee gebieden reageren het best op meditatie en beweging. — [[0353 - The Exercise Neuroscientist The Shocking Link Between Exercise And Dement]] `04:39`
+- Het volwassen brein kan veranderen: ratten in een verrijkte kooi kregen een dikkere cortex met meer synapsen dan ratten in een kale kooi. Latere studies lieten zien dat een loopwiel bijna hetzelfde effect geeft, dus beweging doet veel van het werk. — [[0353 - The Exercise Neuroscientist The Shocking Link Between Exercise And Dement]] `13:26`
+- Bij Londense taxichauffeurs die vier jaar de Knowledge leerden, groeide het achterste deel van de hippocampus en verbeterde hun geheugen, vergeleken met kandidaten die zakten; intensief leren verandert dus structuur en functie. — [[0353 - The Exercise Neuroscientist The Shocking Link Between Exercise And Dement]] `16:33`
+- Een gevouwen cortex geeft meer oppervlak en rekenkracht; mensen, olifanten en dolfijnen hebben veel plooien, ratten niet. — [[0353 - The Exercise Neuroscientist The Shocking Link Between Exercise And Dement]] `33:45`
 - Volumeverlies is geen achteruitgang: het brein snoeit en bouwt betere verbindingen, vergelijkbaar met een bondige bioscoopversie van een film. Empathie verbetert dus eerder dan dat die afneemt. — [[0609 - Testosterone Expert The Truth About DAD BOD & Why Women Find Fathers More]] `06:46`
 - Ouderschap lijkt neuroprotectief: in UK Biobank-scans van mensen in de 50 en 60 hebben mannen en vrouwen met meer kinderen een jonger ogend brein; het voordeel stabiliseert rond twee of drie kinderen. — [[0609 - Testosterone Expert The Truth About DAD BOD & Why Women Find Fathers More]] `38:00`
 - De anterior mid-cingulate cortex is het tenacity-gebied; hij wordt groter en actiever bij succesvol diëten of nieuwe, vervelende gewoonten, en maakt je beter in latere uitdagingen. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `29:26`
@@ -125,4 +137,4 @@ afleveringen: 15
 - **Leerprotocol**: Wees alert (licht, beweging, eventueel cafeïne) → Telefoon de kamer uit → Doe effortful pogingen met ongeveer 15 procent fout → Stop en herhaal na een of twee dagen → Toets jezelf (zelftoetsing) — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `1:41:27`
 
 ## Verwant
-[[Meditation]], [[Gratitude]], [[Resilience]], [[Sleep]], [[Circadian rhythm]], [[Cortisol]], [[Negativity bias]], [[Rumination]], [[Depression]], [[Purpose]], [[Grief]], [[Personal responsibility]], [[Happiness]], [[Motivation]], [[Self-awareness]]
+[[Meditation]], [[Sleep]], [[Resilience]], [[Gratitude]], [[Grief]], [[Circadian rhythm]], [[Purpose]], [[Cortisol]], [[Happiness]], [[Negativity bias]], [[Rumination]], [[Anxiety]], [[Depression]], [[Trauma]], [[Exercise]]

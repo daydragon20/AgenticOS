@@ -17,4 +17,4 @@ afleveringen: 1
 - Experimenteerders maximaliseren alleen op iets dat echt telt, zoals Olympisch worden; ze experimenteren niet met chocolade in de supermarkt. — [[0260 - The Psychology Master The Colour That Makes You Attractive, How Your Name]] `50:05`
 
 ## Verwant
-[[Weather]], [[Exploration and exploitation]], [[Mindset]], [[Meaning]], [[Attraction]], [[Social facilitation]], [[Nostalgia]], [[Brainstorming]], [[Well-being]], [[Recombination]], [[Friction audit]], [[Pivot]], [[Stuckness]], [[Gratitude]], [[Creativity]]
+[[Anticipation]], [[Weather]], [[Relationships]], [[Well-being]], [[Artificial intelligence]], [[Loneliness]], [[Symbols]], [[Action]], [[Acceptance]], [[Hedonic adaptation]], [[Perfectionism]], [[Brainstorming]], [[Creativity]], [[Career]], [[Leadership]]

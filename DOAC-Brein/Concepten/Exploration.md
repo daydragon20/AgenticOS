@@ -1,0 +1,18 @@
+---
+type: concept
+afleveringen: 1
+---
+# Exploration
+
+*Komt voor in 1 aflevering(en).*
+
+## Hoe gasten het zien
+
+## Advies
+- **Maak een lijst van alles wat je ooit wilt leren of ervaren, zonder jezelf te editen.** — Verkenning levert onverwachte verbanden op. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `2:01:06`
+
+## Inzichten
+- Een verkenningsbudget voor gekke dingen levert onverwachte verbanden op; Steve Jobs volgde een calligrafieles die later Apple's typografie beïnvloedde. Maak een lijst van alles wat je wilt leren zonder jezelf te editen. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `1:59:31`
+
+## Verwant
+[[Competition]], [[Runway]], [[Gall's law]], [[Procrastination]], [[Sales]], [[Counter-signaling]], [[Friction]], [[Pre-order validation]], [[Market research]], [[Features vs benefits]], [[Customer lifetime value]], [[Idea generation]], [[Storytelling]], [[Human drives]], [[Creativity]]

@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 31
+afleveringen: 38
 ---
 # Alcohol
 
-*Komt voor in 31 aflevering(en).*
+*Komt voor in 38 aflevering(en).*
 
 ## Hoe gasten het zien
 - Volgens de bekende schadeschaal van David Nutt de schadelijkste drug voor jou en anderen; Angermayer heeft nooit gedronken. — [[0073 - A Billionaire’s Guide To Healing Your Mind And Extending Your Life - Chri]]
@@ -29,6 +29,13 @@ afleveringen: 31
 - Zelfs een beetje alcohol verlaagt hersenactiviteit en verstoort witte stof. — [[0294 - The ADHD Doctor “I’ve Scanned 250,000 Brains” You (Steven Bartlett) Have]]
 - Beschadigt darmmicroben en darmbarrière, met stijging van lipopolysaccharide in het bloed. — [[0312 - The Poo Scientist If Your Poo Looks Like This Go To A Doctor!, Your Gut H]]
 - Verstoort slaap, melatonine, hartslagvariabiliteit en herstel; Holmes ziet geen gezonde dosis. — [[0313 - The Fitness Scientist Even A Little Alcohol Is Hurting Your Health!, Late]]
+- Consumptie boven ongeveer 1 glas per dag gaat samen met negatieve gezondheidsuitkomsten en dementierisico. — [[0323 - The Brain Professor Popular Treat Now Considered Deadlier Than Smoking!,]]
+- Carr dronk twaalf jaar niet om scherp te blijven; hij noemt dat straight edge. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]]
+- Matig gebruik (1-2 per dag) hangt zwak samen met zaadkwaliteit; vanaf ongeveer drie per dag daalt die. — [[0349 - The Fertility Expert Delaying Having Kids Is Impacting Your Future Childr]]
+- Matig tot hoog gebruik (vanaf ~4 drankjes per week) hangt samen met verminderde eicelkwaliteit. — [[0356 - The Pregnancy Doctor Pregnancy Halves Every Year After 32! If You Want 2+]]
+- Droogt uit en kan menopauzale klachten verergeren; het brein is zeer gevoelig voor uitdroging. — [[0359 - The Menopause Doctor This Diet Delays Menopause! They're Lying To You Abo]]
+- Nooit een gezondheidsvoedsel; remt vetverbranding en ontgifting van de lever, maar een kleine hoeveelheid schone alcohol kan ontspannen en verbinden. — [[0363 - The Fasting Expert The Truth About Ozempic, These 3 Foods Are Leading To]]
+- Werkt kortdurend sederend maar verslechtert de slaapkwaliteit onder meer door chemisch effect, volle blaas en meer snurken. — [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]]
 - Ethanol is een toxine dat energie kost om af te breken en geeft dus geen energie. — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]]
 - Neurotoxisch; elke consumptie is waarschijnlijk niet goed voor de hersenen. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]]
 
@@ -58,6 +65,12 @@ afleveringen: 31
 - **Stop met alcohol of drink veel minder.** — Zelfs weinig alcohol verlaagt hersenactiviteit en HRV. — [[0294 - The ADHD Doctor “I’ve Scanned 250,000 Brains” You (Steven Bartlett) Have]] `1:21:53`
 - **Overweeg wat je met alcohol doet.** — Alcohol beschadigt microben en darmbarrière; ook kleine hoeveelheden verhogen LPS. — [[0312 - The Poo Scientist If Your Poo Looks Like This Go To A Doctor!, Your Gut H]] `1:33:13`
 - **Drink geen alcohol als je je herstel en slaap wilt optimaliseren.** — Verstoort slaap, melatonine en herstel. — [[0313 - The Fitness Scientist Even A Little Alcohol Is Hurting Your Health!, Late]] `55:22`
+- **Houd je alcohol laag.** — Consumptie daarboven verhoogt het risico op dementie en Alzheimer. — [[0323 - The Brain Professor Popular Treat Now Considered Deadlier Than Smoking!,]] `45:56`
+- **Houd alcohol matig als je vruchtbaar wilt blijven.** — Zwakke correlatie bij matig gebruik, sterker bij meer. — [[0349 - The Fertility Expert Delaying Having Kids Is Impacting Your Future Childr]] `34:46`
+- **Vermijd alcohol als je schrikt of flusht bij drinken (met name Oost-Aziatische afkomst).** — Een mutatie in het alcohol-afbrekende enzym laat acetaldehyde ophopen; bij deze mannen daalt zaadbeweeglijkheid bij drinken. — [[0349 - The Fertility Expert Delaying Having Kids Is Impacting Your Future Childr]] `35:49`
+- **Stop met roken, cannabis en drugs en beperk alcohol.** — Verlaagt eicel- en zaadkwaliteit, verhoogt miskraam, versnelt menopauze. — [[0356 - The Pregnancy Doctor Pregnancy Halves Every Year After 32! If You Want 2+]] `50:28`
+- **Beperk alcohol tijdens de overgang.** — Het is een trigger en droogt het brein uit. — [[0359 - The Menopause Doctor This Diet Delays Menopause! They're Lying To You Abo]] `1:18:09`
+- **Drink geen alcohol of veel koffie laat op de avond en vermijd een zware koolhydraatmaaltijd vlak voor bed.** — Betere slaapkwaliteit. — [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]] `40:46`
 - **Vermijd of beperk alcohol en andere toxines als je energie wilt.** — Het kost energie om af te breken; je voelt je er de volgende dag minder energiek door. — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]] `55:50`
 - **Laat alcohol weg of beperk het sterk.** — Alcohol is een neurotoxine en polariseert microglia naar destructief. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `1:05:41`
 
@@ -116,6 +129,15 @@ afleveringen: 31
 - Holmes ziet geen hoeveelheid alcohol als gezond; resveratrol in wijn zou je in hoeveelheden van ongeveer 10 flessen nodig hebben, dus dat is geen argument. Volgens de literatuur kan al 1-2 drankjes per week negatief zijn. ⚠️ — [[0313 - The Fitness Scientist Even A Little Alcohol Is Hurting Your Health!, Late]] `55:22`
 - Alcohol verstoort vooral in- en uitslaaptijd en melatonine, en komt samen met later licht en later eten. — [[0313 - The Fitness Scientist Even A Little Alcohol Is Hurting Your Health!, Late]] `56:24`
 - In Whoop-data daalt HRV en rusthartslag lineair per drankje; zelfs één drankje geeft een klinisch significante verlaging. Gemiddeld 6% lager herstel de volgende dag (op basis van zelfrapportage). ⚠️ — [[0313 - The Fitness Scientist Even A Little Alcohol Is Hurting Your Health!, Late]] `57:57`
+- Reserve bouw je op met beweging, cognitieve betrokkenheid en door roken en overmatig alcoholgebruik te vermijden. — [[0323 - The Brain Professor Popular Treat Now Considered Deadlier Than Smoking!,]] `45:25`
+- Alcohol boven ongeveer 1 glas per dag (2 voor mannen is de bovengrens die hij noemt) gaat samen met meer risico op dementie en Alzheimer. — [[0323 - The Brain Professor Popular Treat Now Considered Deadlier Than Smoking!,]] `45:56`
+- Marihuana is volgens Carr een 'performance-inhiberend' middel dat ambitie en agency afneemt; ongeschikt voor tieners en twintigers, die juist hun energie en ambitie nodig hebben. ⚠️ — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `01:33:00`
+- Carr dronk twaalf jaar niet vanwege focus en lifestyle (rijden naar optredens, geen kater); hij noemt het straight edge. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `01:33:32`
+- Matig tot hoog alcoholgebruik (~4 drankjes per week) hangt samen met verminderde eicelkwaliteit; een enkel drankje is minder goed onderzocht. ⚠️ — [[0356 - The Pregnancy Doctor Pregnancy Halves Every Year After 32! If You Want 2+]] `50:28`
+- Alcohol kan menopauzale klachten verergeren en droogt het brein uit; het brein bestaat voor 80 procent uit water en 2-4 procent verlies kan al hoofdpijn, duizeligheid en hersenmist geven. — [[0359 - The Menopause Doctor This Diet Delays Menopause! They're Lying To You Abo]] `1:18:09`
+- Alcohol legt de leverfunctie vetverbranding en ontgifting lam en is niet goed voor brein of hormonen; warmteopvliegers nemen toe na een glas wijn. Pelz benadrukt dat het nooit een gezondheidsvoedsel is. — [[0363 - The Fasting Expert The Truth About Ozempic, These 3 Foods Are Leading To]] `1:38:08`
+- Af en toe een glas schone wijn kan tijdelijk cortisol verlagen en ontspanning plus verbinding (oxytocine) mogelijk maken, maar niet als dagelijkse gewoonte, omdat dat tot verslaving leidt. ⚠️ — [[0363 - The Fasting Expert The Truth About Ozempic, These 3 Foods Are Leading To]] `1:39:11`
+- Alcohol sedeert kort maar verslechtert slaapkwaliteit door chemisch effect, volle blaas en meer snurken; een zware koolhydraatmaaltijd voor bed geeft bloedsuikerschommelingen en reflux. — [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]] `40:46`
 - Alcohol geeft geen energie maar kost energie, want de lever moet het afbreken; in een stofwisselingskamer stijgt het energieverbruik na drinken. Ook pesticiden, parasieten en infecties kosten energie. — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]] `55:50`
 - Hij stopte met drinken op zijn 21e omdat hij vond dat hij zijn ambities niet kon halen met alcohol en zag hoe drank familieleden beperkte. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `04:07`
 - Het idee van een gezonde U-curve voor alcohol (één tot twee glazen) is achterhaald: elke alcohol is waarschijnlijk niet goed voor de hersenen; het is direct toxisch voor neuronen en polariseert microglia naar destructief. Polyfenolen kun je beter uit koffie en olijfolie halen. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `1:05:11`
@@ -126,4 +148,4 @@ afleveringen: 31
 - **Eerste date zonder drank**: Stel voor om iets te doen met beweging of kort: zwemmen, wandelen, ijs of koffie. → Houd het op 20 tot 30 minuten. → Zie meerdere mensen per week in plaats van één avond zwaar drinken. → Gebruik de activiteit om gesprekken minder op een interview te laten lijken (lopen of in de auto). — [[0174 - James Smith Become Confident In 100 Minutes]] `47:27`
 
 ## Verwant
-[[Sleep]], [[Parenting]], [[Resilience]], [[Trauma]], [[Mental health]], [[Social media]], [[Creativity]], [[Happiness]], [[Therapy]], [[Purpose]], [[Leadership]], [[Motivation]], [[Exercise]], [[Communication]], [[Anxiety]]
+[[Sleep]], [[Parenting]], [[Trauma]], [[Exercise]], [[Resilience]], [[Mental health]], [[Creativity]], [[Happiness]], [[Loneliness]], [[Purpose]], [[Social media]], [[Communication]], [[Depression]], [[Anxiety]], [[Therapy]]

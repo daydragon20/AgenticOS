@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 14
+afleveringen: 18
 ---
 # Fear
 
-*Komt voor in 14 aflevering(en).*
+*Komt voor in 18 aflevering(en).*
 
 ## Hoe gasten het zien
 - Angst gebruiken als signaal waar je nieuwsgierig naar kijkt, in plaats van erdoor geleid of geblokkeerd te worden. — [[0119 - Jay Shetty The 3 Simple Things A Happy Life Needs]]
@@ -16,6 +16,9 @@ afleveringen: 14
 - Angst voor zijn vader als drijfveer die nooit verdween en een gevoel van nooit goed genoeg zijn gaf. — [[0251 - Editor Of Vogue (Edward Enninful OBE) How To Become No.1 In Your Industry]]
 - Niet elke angst hoef je in; kies je berg zorgvuldig. — [[0258 - The Money Expert From $0 to Millions In 2 Years Without Any Hard Work! Co]]
 - Zenuwen en angst om succes te verliezen zijn normaal; hij kalmeert door aan zijn kinderen te denken en niet bang te willen lijken. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]]
+- Emotionele brein reageert in een fractie, het logische brein heeft minuten tot weken nodig; training verkort dat verschil. — [[0330 - CIA Spy Leave The USA Before 2030!, Why You Shouldn't Trust Your Gut!, I]]
+- Bij gebrek aan taal, cultuurkennis en met horrorverhalen in het hoofd interpreteerde Russ alles in Congo als het ergste. — [[0347 - Russ Cook (Hardest Geezer) I Haven't Told The Whole Truth About Africa!,]]
+- Angst klein houden door er meteen tegenin te gaan, zoals vliegen drie weken na 9/11. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]]
 - Angst bestaat in het vage, nooit in het specifieke; maak 'falen' concreet. — [[0599 - Why Are You Still Letting Fear Control Your Future]]
 
 ## Advies
@@ -30,6 +33,9 @@ afleveringen: 14
 - **Zeg wat je voelt en let niet op het oordeel van anderen.** — Angst voor oordeel is volgens hem de reden dat mensen zwijgen en depressief raken. — [[0192 - Dame Dash The Man That DISCOVERED & Built Jay-z & Kanye West!]] `03:37`
 - **Kies je berg zorgvuldig.** — Niet elke angst is de moeite waard. — [[0258 - The Money Expert From $0 to Millions In 2 Years Without Any Hard Work! Co]] `1:34:43`
 - **Bij een dal: blijf trouw aan je merk en raak niet in paniek.** — Alles gaat in pieken en dalen. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]] `39:30`
+- **Stel jezelf bloot aan kleine, gecontroleerde angsten (stress-inoculatie).** — Traint je emotionele brein trager en je rationele brein sneller te worden. — [[0330 - CIA Spy Leave The USA Before 2030!, Why You Shouldn't Trust Your Gut!, I]] `1:43:46`
+- **Laat een trauma niet je identiteit worden.** — Wie erin blijft hangen, laat zijn leven erdoor bepalen. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]] `1:29:45`
+- **Onderdruk angst door er meteen tegenin te gaan.** — Houd angst klein voordat hij een monster wordt. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]] `1:32:18`
 - **Begin met de vier eerste stappen om ondernemer te worden.** — Daarna ben je geen 'wantrepreneur' meer en pak je het vormeloze eenvoudig aan. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `24:36`
 - **Maak je angst en falen specifiek.** — Angst bestaat in het vage, niet in het specifieke. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `28:41`
 - **Geef de stem die je vreest een naam.** — Dan zie je dat je hun oordeel laat bepalen en kun je een beslissing nemen. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `32:45`
@@ -79,6 +85,13 @@ afleveringen: 14
 - Voor een zenuwslopend optreden (tribute aan Barry Gibb bij de Kennedy Center Honors) bracht het idee dat zijn kinderen hem niet bang mogen zien een rustige kalmte. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]] `10:21`
 - Na jaren vechten is er angst om het te verliezen, maar alles gaat in pieken en dalen. In dalen moet je trouw blijven aan jezelf en niet in paniek raken (advies van Paul Anka). — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]] `39:00`
 - Het brein is gebouwd om te zoeken wat er mis is en overdrijft gebeurtenissen om je tot actie aan te zetten; dan vergelijk je de verkeerde gebeurtenis met de verkeerde verwachting. — [[0310 - The Top 7 Belly Fat Burning Hacks For 2024 That Are PROVEN To Work!]] `1:14:01`
+- Het emotionele brein reageert direct, het logische brein is veel trager (minuten tot weken). Door stress-inoculatie leer je het emotionele signaal afwijzen en het rationele brein de tijd geven bij te komen. ⚠️ — [[0330 - CIA Spy Leave The USA Before 2030!, Why You Shouldn't Trust Your Gut!, I]] `1:41:11`
+- Mensen die te bang zijn om risico te nemen houden de economie draaiende als consumenten; wie wel de eerste stap zet en op die angsten inspeelt, levert hun de diensten. — [[0330 - CIA Spy Leave The USA Before 2030!, Why You Shouldn't Trust Your Gut!, I]] `1:46:52`
+- Door taal, cultuur en slechte voorbereiding op Congo vulde zijn angst alles in met het ergste; met meer kennis zou hij veel kunnen herkaderen. De horrorverhalen en de eerste dagen lieten hem het ergste aannemen. — [[0347 - Russ Cook (Hardest Geezer) I Haven't Told The Whole Truth About Africa!,]] `1:17:11`
+- Op dag 102 in Congo sprak een dorpshoofd hem aan, twee mannen met machetes namen hem mee de bosjes in, hij gaf koekjes en rende weg; later reed hij zeven uur op een motor met onbekenden tot een dorp waar het team hem tegen betaling kwam halen. Het kostte het team 36 tot 48 uur. — [[0347 - Russ Cook (Hardest Geezer) I Haven't Told The Whole Truth About Africa!,]] `1:14:34`
+- In de zeven uur dacht hij dat hij ontvoerd werd en misschien zou sterven; hij probeerde rationeel te blijven en zich over te geven aan wat komt. Zijn spijt ging naar de relatie met zijn ouders en toekomstplannen met zijn vriendin. — [[0347 - Russ Cook (Hardest Geezer) I Haven't Told The Whole Truth About Africa!,]] `1:20:18`
+- Succes veranderde niets van binnen. Hij werkte vanuit angst om terug te vallen naar de werkloosheid, wat zich uitte als meedogenloosheid en het projecteren van pijn op anderen; beloning daarvoor versterkte het gedrag. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `51:19`
+- Een gebeurtenis (zoals 9/11) is iets wat je overkwam en niet wie je bent; wie het als identiteit draagt, wordt er bang door. Zij stapte drie weken later in een vliegtuig om angst klein te houden. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]] `1:32:18`
 - Beginnen voelt vormeloos; breek het op: een LLC, een bankrekening, het kunnen ontvangen van geld en een vreemde om geld vragen. Daarmee ben je al ondernemer en voorbij 95% die alleen erover praten. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `24:36`
 - De eerste ondernemersadvies: beslis of je meer geeft om jouw toekomst dan wat anderen daarvan vinden; er moet een versie van jou 'sterven'. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `26:07`
 - Je hoeft niet de hele weg naar boven te kennen; zoals bij mist op een berg zie je steeds de eerstvolgende stappen, en wie zekerheid wil van een wereld die die niet geeft, past niet bij ondernemen. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `27:08`
@@ -89,7 +102,8 @@ afleveringen: 14
 ## Protocollen
 - **Angst als signaal onderzoeken**: Erken dat de angst echt is. → Vraag wat precies eng is en of het alles of een deel is. → Vraag hoe je je in vijf tot tien jaar voelt als je niets verandert. — [[0119 - Jay Shetty The 3 Simple Things A Happy Life Needs]] `55:21`
 - **Spreekangst overwinnen met Toastmasters**: Word lid van een Toastmasters-club en ga een jaar lang elke week → Zoek een mentor in de club → Eerste speech: volledig uitgeschreven voorlezen → Daarna: geschreven met af en toe opkijken, dan kaartjes, bulletpoints, een dia en uiteindelijk niets → Blijf elke week verschijnen en zet jezelf in ongemakkelijke situaties — [[0134 - The Single Biggest Killer Of Relationships Lewis Howes]] `1:12:42`
+- **Stress-inoculatie in het dagelijks leven**: Kies een kleine angst die je irrationeel vindt. → Voorspel de emotionele reactie. → Doe het toch en neem de lichamelijke reactie voor lief. → Herhaal met anderen zodat het lichaam minder reageert. → Ga door naar de volgende, grotere angst. — [[0330 - CIA Spy Leave The USA Before 2030!, Why You Shouldn't Trust Your Gut!, I]] `1:43:46`
 - **Eerste stappen om ondernemer te worden**: Richt een LLC of entiteit op → Open een bankrekening → Zorg voor een betaalverwerker (kaartbetalingen) → Vraag een vreemde of die iets voor je kan doen in ruil voor geld — [[0599 - Why Are You Still Letting Fear Control Your Future]] `24:36`
 
 ## Verwant
-[[Leadership]], [[Parenting]], [[Resilience]], [[Meditation]], [[Grief]], [[Boundaries]], [[Creativity]], [[Stress]], [[Relationship]], [[Therapy]], [[Divorce]], [[Gratitude]], [[Authenticity]], [[Patience]], [[Work-life balance]]
+[[Parenting]], [[Leadership]], [[Resilience]], [[Therapy]], [[Relationships]], [[Grief]], [[Boundaries]], [[Gratitude]], [[Meditation]], [[Stress]], [[Mental health]], [[Authenticity]], [[Creativity]], [[Work-life balance]], [[Identity]]

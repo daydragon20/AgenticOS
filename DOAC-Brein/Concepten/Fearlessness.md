@@ -17,4 +17,4 @@ afleveringen: 2
 - Als kind speelde hij op 5 jaar tegen 7-jarigen en zag zijn oudere broer als maatstaf. Zonder angst voor grootte of snelheid (hij was nooit de beste, snelste of sterkste) werd hij beter doordat hij overal tegenin ging. — [[0583 - Bruno Fernandes Roy Keane Twisted My Words. They Offered Me £200M, I Said]] `06:43`
 
 ## Verwant
-[[Parenting]], [[Persistence]], [[Self-efficacy]], [[Daily vlog]], [[Management]], [[Compounding]], [[Creativity]], [[Social media]], [[Authenticity]], [[Hustle]], [[Entrepreneurship]], [[Fame]], [[Validation seeking]], [[Patience]], [[Plan B]]
+[[Parenting]], [[Fame]], [[Self-efficacy]], [[Plan B]], [[Authenticity]], [[Creativity]], [[Originality]], [[Hustle]], [[Privilege]], [[Management]], [[Failure]], [[Compounding]], [[Happiness]], [[Entrepreneurship]], [[Validation seeking]]

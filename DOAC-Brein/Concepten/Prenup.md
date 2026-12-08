@@ -21,4 +21,4 @@ afleveringen: 1
 - **Prenup-gesprek**: Wees eerlijk over de reden (bv. een opgebouwd bedrijf), geen 'mijn advocaat wil het'. → Nodig de partner uit het te onderzoeken en vraag naar zijn of haar perspectief. → Neem allebei een eigen advocaat. → Ga bij vastlopen naar een therapeut en vraag 'wat betekent geld voor jou?' — [[0265 - The Money Expert Do Not Buy A House!... The 10 Ways To Make REAL Money! R]] `1:19:14`
 
 ## Verwant
-[[Compound interest]], [[Conscious spending plan]], [[Cryptocurrency]], [[Scarcity of skills]], [[Income growth]], [[Trader vs investor]], [[Money psychology]], [[Target date fund]], [[Phantom costs]], [[Impulsiviteit]], [[Buy vs rent]], [[Fees]], [[Emergency fund]], [[Status]], [[Automatisering]]
+[[Emergency fund]], [[Impulsiviteit]], [[Conscious spending plan]], [[Income growth]], [[Fees]], [[Index fund]], [[Compound interest]], [[Target date fund]], [[Carrière & werk]], [[Rich life]], [[Opportunity cost]], [[Cryptocurrency]], [[Diversificatie]], [[Trader vs investor]], [[Scarcity of skills]]

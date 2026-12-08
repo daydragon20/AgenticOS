@@ -25,4 +25,4 @@ afleveringen: 2
 - Ze is nu zeer gelukkig, maar haar hoofd stopt nooit; ze schrijft om 2 uur 's nachts nog notities; Steven noemt dat de prijs van haar brille obsessie. — [[0234 - Alex Cooper The World's No.1 Female Podcaster Finally Opens Up! (Call Her]] `1:30:38`
 
 ## Verwant
-[[Therapy]], [[Boundaries]], [[Authenticity]], [[Money]], [[Burnout]], [[Overjustification effect]], [[OCD]], [[Purpose]], [[Alcohol]], [[Sleep]], [[Career]], [[Fatherhood]], [[Social media]], [[Arrival fallacy]], [[Comedy]]
+[[Boundaries]], [[Authenticity]], [[Therapy]], [[Burnout]], [[Money]], [[Arrival fallacy]], [[Alcohol]], [[Purpose]], [[Comedy]], [[Parental relationship]], [[Anger]], [[Sleep]], [[Podcasting]], [[Fatherhood]], [[Career]]

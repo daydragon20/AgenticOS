@@ -16,4 +16,4 @@ afleveringen: 1
 - Blue tick responsibility: een geverifieerd account hoeft geen nieuwsanker of politicus te zijn; ze praat alleen over wat ze zeker weet (zichzelf, haar merk), om geen verkeerde info te verspreiden. — [[0118 - Rochelle Humes Learning To Be At Peace With Uncertainty]] `49:59`
 
 ## Verwant
-[[Teamwork]], [[Self-management]], [[Purpose]], [[Passion]], [[Boundaries]], [[Nuance]], [[Forgiveness]], [[Control]], [[Decision making]], [[Branding]], [[Product development]], [[Career]], [[Social media]], [[Gender double standard]], [[Authenticity]]
+[[Forgiveness]], [[Resentment]], [[Fame]], [[Purpose]], [[Relationships]], [[Procrastination]], [[Self-acceptance]], [[Maternal mortality]], [[Communication]], [[Acceptance]], [[Celebrity]], [[Boundaries]], [[Authenticity]], [[Parenting]], [[Girl band]]

@@ -18,4 +18,4 @@ afleveringen: 1
 - Het vermogen om te remmen en van richting te veranderen voorspelt volgens de gast beter of iemand prof wordt dan verticale sprong of versnelling; voor ouderen voorkomt het vallen. ⚠️ — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `1:07:13`
 
 ## Verwant
-[[Cortisol]], [[Protein]], [[Menstrual cycle]], [[Sprint training]], [[Intermittent fasting]], [[Menopause]], [[Creatine]], [[ACL injury]], [[Caloric deficit]], [[Omega-3]], [[Sleep]], [[Magnesium]], [[PCOS]], [[Carbohydrates]], [[Insulin resistance]]
+[[Cortisol]], [[Sauna]], [[Tendon and ligament strength]], [[Creatine]], [[PCOS]], [[Fall prevention]], [[Ketones]], [[Progressive overload]], [[Sprint training]], [[Sleep]], [[VO2 max]], [[Collagen]], [[Electrolytes]], [[Magnesium]], [[Pelvic floor]]

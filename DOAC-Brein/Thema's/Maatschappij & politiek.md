@@ -3,10 +3,10 @@ type: thema
 ---
 # Maatschappij & politiek
 
-51 afleveringen.
+58 afleveringen.
 
 ## Kernconcepten
-[[Artificial intelligence]], [[Resilience]], [[Universal basic income]], [[Social media]], [[Geopolitics]], [[AI alignment]], [[Superintelligence]], [[Loneliness]], [[Grief]], [[Job displacement]], [[Existential risk]], [[Wealth tax]], [[Remote work]], [[Regulation]], [[Addiction]], [[Depression]], [[Psychedelics]], [[Therapy]], [[Authenticity]], [[Vulnerability]], [[Trauma]], [[Inequality]], [[Recursive self-improvement]], [[Childhood trauma]], [[Happiness]], [[Leadership]], [[Misinformation]], [[Parenting]], [[Identity]], [[Entrepreneurship]], [[Forgiveness]], [[Cybersecurity]], [[Deepfake]], [[Diversification]], [[Strait of Hormuz]], [[Shame]], [[Collective action]], [[Empathy]], [[Sleep]], [[Mental health]]
+[[Artificial intelligence]], [[Resilience]], [[Loneliness]], [[Social media]], [[Universal basic income]], [[Addiction]], [[Geopolitics]], [[Grief]], [[AI alignment]], [[Superintelligence]], [[Remote work]], [[Therapy]], [[Job displacement]], [[Existential risk]], [[Wealth tax]], [[Childhood trauma]], [[Regulation]], [[Depression]], [[Psychedelics]], [[Authenticity]], [[Parenting]], [[Identity]], [[Vulnerability]], [[Trauma]], [[Masculinity]], [[Inequality]], [[Recursive self-improvement]], [[Happiness]], [[Empathy]], [[Sleep]], [[Ultra-processed food]], [[Leadership]], [[Misinformation]], [[Mental health]], [[Honesty]], [[Pornography]], [[Entrepreneurship]], [[Forgiveness]], [[Fatherhood]], [[Marriage]]
 
 ## Afleveringen
 - [[0638 - AI Bubble JPMorgan's Michael Cembalest on the Risk of a Market Crash]]
@@ -37,6 +37,13 @@ type: thema
 - [[0586 - Christian Apologist The Truth About Christianity (And Why Atheism Is Fadi]]
 - [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]]
 - [[0584 - EMERGENCY DEBATE The Economy Is About To Collapse! The 2026 AI Crisis Nob]]
+- [[0370 - The Doctor That Got Banned For Speaking Out “We've Been Lied To About Med]]
+- [[0366 - The Gender Expert Men Are Emotionally Dependent On Women & We're Treating]]
+- [[0361 - Casual Sex Is Almost Always Dangerous For Women! This Is What Casual Sex]]
+- [[0350 - Nuclear War Expert 72 Minutes To Wipe Out 60% Of Humans, In The Hands Of]]
+- [[0346 - Ozempic Expert Ozempic Increases This Disease By A Factor Of 9! They're L]]
+- [[0339 - Tim Dillon (Comedian) The Boomers Are A Selfish Generation!. Gen Z Has Ex]]
+- [[0330 - CIA Spy Leave The USA Before 2030!, Why You Shouldn't Trust Your Gut!, I]]
 - [[0315 - Yuval Noah Harari The Urgent Warning They Hope You Ignore, “More War Is C]]
 - [[0292 - The Junk Food Doctor This Food Is Worse Than Smoking! & This Diet Prevent]]
 - [[0286 - The Relationships Professor “This Is An Emergency!” The Number Of Men Hav]]

@@ -20,4 +20,4 @@ afleveringen: 1
 - Bij haar eigen verraad door een corrupte commandant overleefde Alya door alle psychologische overtuigingstechnieken te gebruiken en zich als slachtoffer te presenteren dat uiteindelijk verliefd werd; de leider geloofde haar en liet haar gaan. ⚠️ — [[0633 - How Did Jensen Huang Fall For A Chinese Spy]] `1:55:14`
 
 ## Verwant
-[[Manipulation]], [[Body language]], [[Emotional dependency]], [[Pillow talk]], [[Love bombing]], [[Information control]], [[Sleeper agent]], [[Deep cover]], [[Counterintelligence]], [[Gaslighting]], [[Reciprocity]], [[Anchoring]], [[Due diligence]], [[Dissociation]], [[Social engineering]]
+[[Social engineering]], [[Pillow talk]], [[Isolation]], [[Due diligence]], [[Reverse engineering]], [[Mirroring]], [[Communication]], [[Motivation]], [[Body language]], [[Backstopping]], [[Gaslighting]], [[Archetype]], [[Deep cover]], [[Manipulation]], [[Dissociation]]

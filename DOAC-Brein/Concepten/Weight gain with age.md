@@ -18,4 +18,4 @@ afleveringen: 1
 - Sporten helpt nauwelijks bij afvallen: lichaam compenseert met honger en lagere stofwisseling. Wel helpt het gewichtsverlies te behouden na een dieetwijziging. ⚠️ — [[0310 - The Top 7 Belly Fat Burning Hacks For 2024 That Are PROVEN To Work!]] `48:06`
 
 ## Verwant
-[[Cortisol]], [[Protein]], [[Grounding]], [[Happiness equation]], [[Fear]], [[Intermittent fasting]], [[Expectation]], [[Fiber]], [[Stem cells]], [[Omega-3]], [[Sleep]], [[Resistance training]], [[Sleep hygiene]], [[Circadian rhythm]], [[Ultra-processed food]]
+[[Cortisol]], [[Circadian rhythm]], [[Added sugar]], [[Expectation]], [[Ketones]], [[Leptin and ghrelin]], [[Sleep]], [[Fiber]], [[Blood flow to the brain]], [[Sleep hygiene]], [[Fear]], [[Protein]], [[Autophagy]], [[Inflammation]], [[Stem cells]]

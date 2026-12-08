@@ -22,4 +22,4 @@ afleveringen: 1
 - **Ademhoud-oefening**: Sluit je ogen en voel zwaartekracht. → Adem in en weer helemaal uit. → Houd de adem in met lege longen zo lang als je kunt. → Voel sensaties in buik, borst, nek, hoofd. → Adem diep in. — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]] `2:10:44`
 
 ## Verwant
-[[Cortisol]], [[Energy budget]], [[Gray hair]], [[Amyloid hypothesis]], [[Nature exposure]], [[Purpose]], [[Intermittent fasting]], [[Red light therapy]], [[Alcohol]], [[Coherence]], [[Cancer metabolism]], [[Chronic fatigue syndrome]], [[Insulin resistance]], [[GDF15]], [[Ketones]]
+[[Cortisol]], [[Gray hair]], [[Stress response]], [[Alcohol]], [[Purpose]], [[GDF15]], [[Exercise]], [[Ketogenic diet]], [[Diabetes]], [[Ketones]], [[Visceral fat]], [[NAD+]], [[Sickness behavior]], [[Alzheimer's disease]], [[Cancer metabolism]]

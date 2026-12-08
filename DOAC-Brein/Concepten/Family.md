@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 16
+afleveringen: 17
 ---
 # Family
 
-*Komt voor in 16 aflevering(en).*
+*Komt voor in 17 aflevering(en).*
 
 ## Hoe gasten het zien
 - Een familie hoeft er niet perfect uit te zien; ook een gebroken of ongewone familie kan je veel leren. — [[0118 - Rochelle Humes Learning To Be At Peace With Uncertainty]]
@@ -59,6 +59,7 @@ afleveringen: 16
 - Musks politieke verschuiving naar rechts hangt samen met zijn pijn over zijn transgender kind dat hem afwees, en met zijn afkeer van 'woke mind virus' en lockdowns, in lijn met het complotdenken van zijn vader. — [[0303 - The Man Who Followed Elon Musk Everywhere Elon's Dad Abused Him, His Tran]] `35:02`
 - Robbins' doel is het leven zoveel mogelijk te genieten en een goede relatie met haar kinderen en man te houden; tijd met ouders neemt na verloop van tijd af. — [[0304 - Mel Robbins Saying These 2 Words Will Fix Your Anxiety! The New Trick For]] `1:28:54`
 - Zijn eerste publiek in clubs bestond uit familie, die iedereen belde om te komen. Zonder connecties droeg alleen liefde en inzet van zijn familie hem naar de eerste volle zalen. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]] `03:37`
+- Hij en zijn vrouw (ook CIA) stapten in 2014 op, vooral voor het gezin: 12 tot 16-urige werkdagen in een afgeschermde ruimte lieten geen plek voor hun kind van 1. — [[0330 - CIA Spy Leave The USA Before 2030!, Why You Shouldn't Trust Your Gut!, I]] `1:48:59`
 - Zijn ouders reageerden met liefde en acceptatie; zijn vader maakte zich zorgen over zijn toekomst en zijn moeder vroeg of hij iemand datete; hij vertelde het tijdens zondagdiner terwijl hij met zijn ijsje speelde. — [[0603 - Pete Buttigieg Saving the American Dream Before Time Runs Out]] `1:49:43`
 - Zijn gezin heeft het zwaar; zijn vrouw staat naast hem, en hij vraagt zich af of dit voor altijd blijft. — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]] `1:12:01`
 - Liefde is volgens hem datgene waarvoor je bereid bent te sterven; voor hem is dat zijn gezin. — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]] `1:37:37`
@@ -72,4 +73,4 @@ afleveringen: 16
 - Het overlijden van zijn ouders confronteerde Cuban met zijn sterfelijkheid en bracht de broers dichter bij elkaar; het speelde mee bij het verlaten van Shark Tank en het verkopen van de Mavs. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]] `01:10:26`
 
 ## Verwant
-[[Parenting]], [[Resilience]], [[Work-life balance]], [[Entrepreneurship]], [[Happiness]], [[Leadership]], [[Mental health]], [[Regret]], [[Identity]], [[Decision making]], [[Social media]], [[Authenticity]], [[Purpose]], [[Boundaries]], [[Creativity]]
+[[Parenting]], [[Resilience]], [[Work-life balance]], [[Entrepreneurship]], [[Happiness]], [[Mental health]], [[Leadership]], [[Identity]], [[Regret]], [[Authenticity]], [[Decision making]], [[Social media]], [[Career]], [[Motivation]], [[Purpose]]

@@ -14,4 +14,4 @@ afleveringen: 1
 - Narcisme en machiavellisme kunnen helpen om hoger op te klimmen of meer te verdienen, maar niet voor teamprestaties. — [[0613 - Can You Spot A Psychopath In 5 Seconds The Science Of Dark Personalities]] `1:02:45`
 
 ## Verwant
-[[Callous-unemotional traits]], [[Cognitive load]], [[Duchenne smile]], [[Confidence versus competence]], [[Boundaries]], [[Open-ended question]], [[Psychopathy]], [[Negotiation]], [[Leadership]], [[Fundamental attribution error]], [[Gaslighting]], [[Reward sensitivity]], [[Deception detection]], [[Social connection]], [[Grandiose narcissism]]
+[[Confidence versus competence]], [[Grandiose narcissism]], [[Sadism]], [[Cognitive load]], [[Duchenne smile]], [[Fundamental attribution error]], [[Communication]], [[Social connection]], [[Deception detection]], [[Boundaries]], [[Narcissism]], [[Callous-unemotional traits]], [[Parenting]], [[Gaslighting]], [[Leadership]]

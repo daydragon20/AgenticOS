@@ -1,20 +1,22 @@
 ---
 type: concept
-afleveringen: 4
+afleveringen: 5
 ---
 # Stoicism
 
-*Komt voor in 4 aflevering(en).*
+*Komt voor in 5 aflevering(en).*
 
 ## Hoe gasten het zien
 - De houding dat het leven gevechten bevat en dat je elk gevecht met vrede benadert als nog een draai aan de controller. — [[0101 - The Happiness Expert That Made 51 Million People Happier Mo Gawdat]]
 - Het verschil maken tussen wat binnen en buiten je controle ligt; het is een toolkit, geen manier om angst of tegenslag uit te sluiten. — [[0212 - Derren Brown UNLOCK The Secret Power Of Your Mind!]]
 - Praktische filosofie uit het oude Griekenland en Rome over hoe een mens moet leven; geen abstracte theorie maar een gids voor het dagelijks leven, al 22-23 eeuwen in gesprek. — [[0275 - The Discipline Expert The 4 Surprising & Easy Habits ALL High Achievers H]]
+- Je kunt de omstandigheden niet veranderen, maar wel hoe je ze mentaal ervaart en erop reageert. — [[0334 - The Manipulation Expert You're Being Manipulated!, Use Jealousy To Manipu]]
 - Uitgangspunt van berusting in de realiteit, met actie daarna; bron van Gawdats kalmte. — [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]]
 
 ## Advies
 - **Vraag jezelf bij tegenslag af hoe dit ding in orde kan zijn en laat die gedachte echt doordringen.** — Het helpt Brown om met tegenslag om te gaan, al geldt het niet voor iedere persoonlijkheid. — [[0212 - Derren Brown UNLOCK The Secret Power Of Your Mind!]] `1:14:28`
 - **Gebruik stoïcisme als toolkit, niet als levensfilosofie waarin je nooit angst mag voelen.** — Anders ga je jezelf de schuld geven dat je niet stoïcijns genoeg bent. — [[0212 - Derren Brown UNLOCK The Secret Power Of Your Mind!]] `32:34`
+- **Pas stoicisme toe op toeval: verander je reactie, niet de omstandigheden.** — Onvoorspelbare gebeurtenissen sturen levens. — [[0334 - The Manipulation Expert You're Being Manipulated!, Use Jealousy To Manipu]] `1:58:15`
 - **Accepteer de wereld zoals die is en ga dan aan het werk.** — Vanuit kalmte heb je meer impact en blijf je gelukkig in chaos. — [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]] `01:58:05`
 
 ## Inzichten
@@ -31,6 +33,7 @@ afleveringen: 4
 - Marcus Aurelius schreef zeer specifieke notities voor zichzelf (niet voor publicatie) en toch is het tijdloos en universeel, omdat een leven hoe vreemd ook fundamenteel niet veel anders is dan het jouwe. — [[0275 - The Discipline Expert The 4 Surprising & Easy Habits ALL High Achievers H]] `40:13`
 - Lezen is de enige manier om meerdere levens te leven: de wijsheid van miljoenen mensen staat in boeken die tien dollar of minder kosten. Oost en west komen samen als een hoefijzer, en de thema's herhalen zich. — [[0275 - The Discipline Expert The 4 Surprising & Easy Habits ALL High Achievers H]] `53:42`
 - Stoïcisme is niet emoties onderdrukken: onderdrukte emoties komen later terug met rente. Het is de emotie herkennen, vragen waar ze vandaan komt en wat je lichaam voelt, en dan niet haar slaaf zijn. De stoïcijnen zelf worstelden met irritatie in hun privé-aantekeningen. — [[0275 - The Discipline Expert The 4 Surprising & Easy Habits ALL High Achievers H]] `1:05:09`
+- Toeval en kleine gebeurtenissen kunnen levens sturen; de stoische reactie is je denken en reageren te veranderen omdat je de omstandigheden niet kunt veranderen. — [[0334 - The Manipulation Expert You're Being Manipulated!, Use Jealousy To Manipu]] `1:58:15`
 - Gawdats definitie van geluk is serotoninegedreven: de wereld accepteren zoals die is en tegelijk meewerken om hem beter te maken; hij begint stoïcijns met accepteren en gaat dan aan het werk. — [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]] `01:58:05`
 - Gawdat voelde zich persoonlijk verantwoordelijk voor wat er mis ging in technologie. Zijn ex-partner zei dat hij niet echt verantwoordelijk is, en eind 2024 accepteerde hij dat de wereld is wat ze is; vanuit die kalmte heeft hij meer impact. — [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]] `01:59:06`
 
@@ -38,4 +41,4 @@ afleveringen: 4
 - **Stoïsche vraag bij tegenslag**: Bepaal of wat er gebeurde binnen je controle ligt (eigen gedachten en daden) of daarbuiten → Is het daarbuiten, vraag dan hoe dit ding toch oké kan zijn → Laat die gedachte echt doordringen en zeg het niet alleen — [[0212 - Derren Brown UNLOCK The Secret Power Of Your Mind!]] `1:14:28`
 
 ## Verwant
-[[Gratitude]], [[Happiness]], [[Relationships]], [[Mindfulness]], [[Grief]], [[Leadership]], [[Artificial intelligence]], [[Social media]], [[Unconditional love]], [[Resilience]], [[Acceptance]], [[Meaning]], [[Goal setting]], [[Happiness equation]], [[Algorithm]]
+[[Relationships]], [[Happiness]], [[Gratitude]], [[Mindfulness]], [[Grief]], [[Artificial intelligence]], [[Acceptance]], [[Leadership]], [[Resilience]], [[Unconditional love]], [[Social media]], [[Goal setting]], [[Meaning]], [[Emotional regulation]], [[Self-awareness]]

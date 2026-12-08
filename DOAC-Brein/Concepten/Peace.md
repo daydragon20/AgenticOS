@@ -18,4 +18,4 @@ afleveringen: 1
 - Steven waarschuwt dat vrede niet zit in rijkdom: je kunt overal wonen en alles rijden, maar als de mensen om je heen en jijzelf niet tevreden zijn doet het er niet toe. Brian wil beide: vrede en geld. — [[0087 - The Rise, The Fall & The Rebuild Of True Geordie]] `1:25:39`
 
 ## Verwant
-[[Intellectual property]], [[Overjustification effect]], [[Personal branding]], [[Creator economy]], [[Purpose]], [[Grief]], [[Alcohol]], [[Marketing]], [[Boundaries]], [[Sleep]], [[Negotiation]], [[Leadership]], [[Creativity]], [[Forgiveness]], [[Mental health]]
+[[Creator economy]], [[Forgiveness]], [[Boxing]], [[Alcohol]], [[Mental health]], [[Purpose]], [[Grief]], [[Exercise]], [[Insecurity]], [[Anger]], [[Validation]], [[Communication]], [[Sleep]], [[Motivation]], [[Valuation]]

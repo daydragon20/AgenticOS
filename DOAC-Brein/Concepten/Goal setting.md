@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 20
+afleveringen: 22
 ---
 # Goal setting
 
-*Komt voor in 20 aflevering(en).*
+*Komt voor in 22 aflevering(en).*
 
 ## Hoe gasten het zien
 - Maandelijkse doelen en tests als motor naast het grote droomdoel. — [[0066 - I Won 11 World Titles Because They Said I Couldn't - Anna Hemmings MBE]]
@@ -22,6 +22,7 @@ afleveringen: 20
 - Hij gelooft niet in vijfjarenplannen of prijzen als doel, omdat te veel variabelen buiten je controle liggen. — [[0220 - Romesh Ranganathan There's A Dark Voice In My Head That I've Learnt To Co]]
 - Zet een datum in je agenda, werk achteruit en geloof vooral in korte termijn doelen. — [[0258 - The Money Expert From $0 to Millions In 2 Years Without Any Hard Work! Co]]
 - Begin met een audit van waar je nu staat, daarna kleine stappen om je score te verhogen. — [[0304 - Mel Robbins Saying These 2 Words Will Fix Your Anxiety! The New Trick For]]
+- Grote doelen tanken motivatie; focus op de taak van vandaag. — [[0331 - The Male Psychology Doctor “There Is A Crisis Going On With Men!, “We’ve]]
 - Goede doelen vragen eerst waarom je nu niet bent waar je wilt zijn; succes breder definiëren dan één getal. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]]
 - Weten waar je heen wilt richt je gedrag en je ontmoetingen. — [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]]
 
@@ -50,6 +51,8 @@ afleveringen: 20
 - **Zet doelen met een datum in je agenda.** — Een datum zit in je psyche en maakt terugrekenen makkelijk. — [[0258 - The Money Expert From $0 to Millions In 2 Years Without Any Hard Work! Co]] `1:20:09`
 - **Verankeer je doelen en je oordeel over succes in wat jij controleert.** — Anders bepaalt iemand anders of je goed bent en loop je teleurstelling op; je energie gaat dan ook naar waar het impact heeft. — [[0275 - The Discipline Expert The 4 Surprising & Easy Habits ALL High Achievers H]] `23:23`
 - **Doe een levensaudit voordat je doelen stelt.** — Je kunt geen route geven zonder startpunt. — [[0304 - Mel Robbins Saying These 2 Words Will Fix Your Anxiety! The New Trick For]] `58:34`
+- **Pas de 25%-regel toe op elk doel.** — Grote doelen tanken motivatie omdat je brein de afstand ziet. — [[0331 - The Male Psychology Doctor “There Is A Crisis Going On With Men!, “We’ve]] `01:19:19`
+- **Kies voor een nieuwe vaardigheid een klein, concreet doel.** — Een vaag, groot doel geeft niets om mee te werken. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `1:44:30`
 - **Definieer succes breder dan één getal en vraag je af waarom je nu niet bent waar je wilt zijn.** — Een te smal doel (elke dag naar de sportschool) maakt één gemiste dag catastrofaal. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `2:08:03`
 - **Stel een duidelijk doel en intentie voor wat je wilt bereiken, en handel erop.** — Intentie richt aandacht en gedrag. — [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]] `10:51`
 - **Maak je eigen 'professional happiness design' of Everest-vragenlijst.** — Weten waar je heen wilt richt je acties. — [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]] `1:00:29`
@@ -104,6 +107,11 @@ afleveringen: 20
 - Een existentiële crisis na het behalen van doelen (geld, sixpack, auto) wijst erop dat je gesleept werd; dat besef laat je intrinsieke drijfveren zien. — [[0304 - Mel Robbins Saying These 2 Words Will Fix Your Anxiety! The New Trick For]] `37:45`
 - 1 januari is een temporal landmark: voor en na; mensen veranderen eerder rond zulke momenten. — [[0304 - Mel Robbins Saying These 2 Words Will Fix Your Anxiety! The New Trick For]] `57:32`
 - Voor doelen moet je eerst weten waar je nu staat; je kunt geen route geven zonder startpunt. — [[0304 - Mel Robbins Saying These 2 Words Will Fix Your Anxiety! The New Trick For]] `58:34`
+- Mensen denken dat externe dingen (promotie, partner, geld) innerlijke problemen oplossen; maar het brein verplaatst de doelpalen steeds en blijvend geluk komt daar niet van. — [[0331 - The Male Psychology Doctor “There Is A Crisis Going On With Men!, “We’ve]] `03:06`
+- Als je loslaat dat je iets groots moet bereiken en je op kleine doelen en je praktijk richt, ga je paradoxaal succesvoller worden; de gast is zo van een mislukte student een Harvard-psychiater geworden. — [[0331 - The Male Psychology Doctor “There Is A Crisis Going On With Men!, “We’ve]] `06:43`
+- Een groot doel tankt de motivatie: als je een miljoenendoel hebt en vandaag 10 dollar verdient, interpreteert je brein dat als ver van het doel. Zelfs 50% voelt als falen als je het grote doel niet haalt. — [[0331 - The Male Psychology Doctor “There Is A Crisis Going On With Men!, “We’ve]] `01:18:48`
+- Een tienjarenplan geeft ruimte om vandaag te verspillen; focus op wat je vandaag doet en doe elke dag je best. — [[0331 - The Male Psychology Doctor “There Is A Crisis Going On With Men!, “We’ve]] `01:21:22`
+- Een goed doel voor het leren is klein en concreet, niet 'een hele set draaien op een festival' maar 'één nummer in een ander mixen'. De meeste mensen kiezen een te groot, vaag doel. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `1:44:30`
 - Een slecht doel is afvallen om gezond te worden; eerst gezonder worden maakt afvallen makkelijker. Definieer succes breder: 12 pond kwijt, schouderpijn weg, normale stoelgang en meer energie is ook succes. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `2:08:34`
 - Weten waar je heen wilt richt je gedrag; Seelig laat studenten een 'professional happiness design' maken: waar ben je, waar wil je heen, hoe kom je er, wie heb je nodig. — [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]] `1:00:29`
 - Elk decennium kan een thema hebben (bijvoorbeeld 20: kennis, 30: vaardigheden, 40: platform, 50: financiële zekerheid, 60: teruggeven), maar dat verschilt per persoon, dus herhaal je doelstelling regelmatig. — [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]] `1:01:30`
@@ -116,4 +124,4 @@ afleveringen: 20
 - **Het zeilboot-model: bouw schip, werf bemanning, hijs zeil**: Bouw je schip: ken je kernwaarden (ballast), het verhaal over wie je bent, je risicoprofiel, je vaardigheden/kennis en je doel → Werf je bemanning: vraag om wat je wilt, help anderen, toon waardering, bouw vertrouwen, los conflicten op → Hijs het zeil: probeer nieuwe dingen en experimenteer, ontmoet nieuwe mensen, wees nieuwsgierig, leer terugveren van falen, prioriteer, ga om met impostor syndrome en angst om te falen — [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]] `17:39`
 
 ## Verwant
-[[Happiness]], [[Resilience]], [[Imposter syndrome]], [[Sleep]], [[Leadership]], [[Gratitude]], [[Relationships]], [[Self-awareness]], [[Social media]], [[Authenticity]], [[Anxiety]], [[Purpose]], [[Communication]], [[Identity]], [[Vulnerability]]
+[[Happiness]], [[Resilience]], [[Imposter syndrome]], [[Social media]], [[Sleep]], [[Leadership]], [[Relationships]], [[Self-awareness]], [[Gratitude]], [[Authenticity]], [[Anxiety]], [[Habit]], [[Purpose]], [[Loneliness]], [[Communication]]

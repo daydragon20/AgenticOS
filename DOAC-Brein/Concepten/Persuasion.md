@@ -1,15 +1,17 @@
 ---
 type: concept
-afleveringen: 7
+afleveringen: 10
 ---
 # Persuasion
 
-*Komt voor in 7 aflevering(en).*
+*Komt voor in 10 aflevering(en).*
 
 ## Hoe gasten het zien
 - Mensen overtuigen met woorden, schrijven en cijfers is volgens Nick en Steven de kernvaardigheid in werk en leven. — [[0097 - Moonpig Founder How I Built A $150 Million Business WITHOUT Sacrifice Nic]]
 - De kunst om iemand te overtuigen door te laten zien wat het voor hem oplevert, met feiten en cijfers op orde. — [[0133 - Karren Brady How To Win At Entrepreneurship & Love (at the same time)]]
 - Van Oprah leerde ze een boodschap drie keer en op drie manieren te herhalen zodat die blijft hangen. — [[0280 - Trinny Woodall How She Went From Drug Addict To Building A $300m Business]]
+- Overtuigen begint bij het begrijpen van de ander en het geven van autonomie, niet bij zelf veel zeggen. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]]
+- Actief energie steken in het veranderen van iemands gedrag, via een emotionele boodschap waaromheen de ander zelf een rationele redenering bouwt. — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]]
 - Plus-plus, plus-min, min-plus, min-min: meer goeds en minder slechts als je het doet, minder goeds en meer slechts als je het niet doet. — [[0599 - Why Are You Still Letting Fear Control Your Future]]
 
 ## Advies
@@ -22,6 +24,10 @@ afleveringen: 7
 - **Wees zelf de verandering die je in anderen wilt zien in plaats van te debatteren.** — Niemand verandert van mening door debat; mensen reageren op je aanwezigheid. — [[0241 - Stress Is Hurting You! 5 Proven Steps To Reverse Its Effects Deepak Chopr]] `01:08:43`
 - **Wees bij pitches bereid op de risicovraag en neem investeerders mee door je hele verhaal.** — Investeerders hebben vooroordelen; vrouwelijke oprichters krijgen vaker downside-vragen. — [[0280 - Trinny Woodall How She Went From Drug Addict To Building A $300m Business]] `41:30`
 - **Herhaal je boodschap drie keer in drie vormen.** — Herhaling zorgt dat mensen het onthouden (geleerd van Oprah). — [[0280 - Trinny Woodall How She Went From Drug Addict To Building A $300m Business]] `47:13`
+- **Praat minder en stel vragen om de motivatie van de ander te achterhalen.** — Wie praat, geeft macht weg; met die kennis spreek je hem later gericht aan. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]] `11:27`
+- **Geef bij een regel autonomie en leg de reden uit.** — Autonomie vergroot acceptatie; de gast had hiermee geen problemen in haar college. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]] `25:19`
+- **Overtuig met een emotionele boodschap gericht op een specifieke doelgroep, niet met productkenmerken.** — Rationele voordelen zijn niet overtuigend; emotie triggert de beslissing. — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]] `1:57:16`
+- **Systematiseer en meet je boodschappen voordat je je advertentiebudget opschaalt.** — Veel bureaus gooien 'spaghetti tegen de muur' zonder systeem. — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]] `2:00:22`
 - **Gebruik plus-plus, plus-min, min-plus, min-min bij het schrijven van overtuigende tekst.** — Meer goeds en minder slechts maakt actie aantrekkelijker. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `1:19:25`
 
 ## Inzichten
@@ -40,6 +46,15 @@ afleveringen: 7
 - Debatteren verandert niemands mening; debaters en publiek versterken hun eigen standpunt. Hij stopte met debatteren na een debat met Richard Dawkins en gelooft in zelf zijn wat je in anderen wilt zien. — [[0241 - Stress Is Hurting You! 5 Proven Steps To Reverse Its Effects Deepak Chopr]] `01:08:12`
 - Trinny noemt het een vrouwelijke eigenschap om het hele plaatje te schetsen; tegenover vooral mannelijke investeerders bouwde ze de pitch stap voor stap op (hiermee beginnen we, hieruit volgt dit, dan dat) zodat ze één punt hadden om de puntjes te verbinden. Mensen hebben informatie op verschillende manieren nodig. ⚠️ — [[0280 - Trinny Woodall How She Went From Drug Addict To Building A $300m Business]] `40:58`
 - Haar sterkste punt is begrijpen hoe vrouwen reageren en hoe je iets zo zegt dat het aankomt; van Oprah leerde ze een boodschap drie keer in verschillende vormen te herhalen zodat ze blijft hangen. — [[0280 - Trinny Woodall How She Went From Drug Addict To Building A $300m Business]] `47:13`
+- Wie veel praat geeft informatie weg en verliest controle; de luisteraar leert de waarden en overtuigingen van de ander kennen. Het idee dat de prater de macht heeft noemt de gast een mythe. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]] `11:27`
+- Het motivatieprofiel van iemand (waarden, overtuigingen) is de sleutel om hem te overtuigen. Dit blijkt uit zijn acties en wat hij vertelt als je ruimte geeft; de Russische fraudeur werd door geld gedreven. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]] `11:58`
+- Zorgen dat mensen je aardig vinden is een recept voor een ramp, omdat je focus verschuift van je doel naar hun mening. Richt je op het doel (bijvoorbeeld de deal) en toon competentie en respect. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]] `13:00`
+- Wil je een band opbouwen, laat de ander vertellen wat hij denkt en ga uit van zijn kijk op de wereld in plaats van die van jou; je meningen doen er niet toe. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]] `14:34`
+- Een grens zonder dreiging werkt beter met autonomie en reden: de gast verbiedt telefoons in de klas omdat ze haar studenten een opleiding verschuldigd is, geeft de keuze om te vertrekken en handhaaft dat consequent. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]] `25:19`
+- Hij bood de twee acteurs 50.000 pond elk om in de studio te zingen en dat te houden als ze nee zouden zeggen; ze maakten de plaat die weken op nummer 1 stond. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `54:54`
+- Invloed en overtuigen zijn niet hetzelfde: persuasion kost actieve energie; influence is wat je hebt wanneer je niet praat en mensen aan jou denken. Frameworks passen in elkaar als Russische poppen. — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]] `1:38:34`
+- Persuasion is een emotionele boodschap activeren en rond die emotie rationele gedachten laten ontstaan. Het geldt voor reclame en voor kinderen die moeten tandenpoetsen. Het 'deep state'-verhaal ontstond ook uit herhaalde emotionele boodschappen. — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]] `1:54:41`
+- Voorbeeld Whoop: niet op features verkopen (hartslag, slaap) maar via emotionele boodschappen voor een doelgroep, zoals mannen in een relatie die hun partner willen begrijpen en bedtijdruzie willen voorkomen. Resultaten kun je meten via klikken en kijktijd. — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]] `1:57:16`
 - Overtuiging: laat zien dat doen meer goeds en minder slechts oplevert, en dat niet doen minder goeds en meer slechts betekent ('playing the don't'). — [[0599 - Why Are You Still Letting Fear Control Your Future]] `1:19:25`
 - We willen alleen wat we niet hebben: straf vervaagt, beloning blijft (kater, ex-vriendin, zwangerschap). — [[0599 - Why Are You Still Letting Fear Control Your Future]] `1:49:54`
 - Ronda Rousey overtuigde hem in 15 minuten om vrouwen toe te laten in de UFC terwijl hij dat eerst niet wilde omdat hij mannen aan netwerken en sponsors probeerde te verkopen. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `47:10`
@@ -47,6 +62,7 @@ afleveringen: 7
 ## Protocollen
 - **Sceptische klant overtuigen (Sullivan-deal)**: Ga persoonlijk langs en wacht tot de klant je ontvangt → Presenteer met feiten en cijfers wat het voor hem oplevert → Prijs het pakket als impulsaankoop: niet te veel, niet te weinig → Bied een risicovrije garantie (alleen betalen als de verkoop stijgt) → Bouw de relatie jarenlang uit — [[0133 - Karren Brady How To Win At Entrepreneurship & Love (at the same time)]] `15:04`
 - **Gedeelde grond voor overtuiging**: Zoek waar je het mee eens bent of een gemeenschappelijk doel. → Benoem dat eerst. → Vertel daarna pas je standpunt vanuit hun perspectief. — [[0211 - No.1 Neuroscientist Age 30 to 50 Will Be Your Unhappiest, Here's How To F]] `24:19`
+- **Persuasion in vier stappen**: Kies een doelgroep → Schrijf drie tot vijf emotionele boodschappen die bij hen passen → Laat hen daaromheen zelf een rationele conclusie trekken → Meet de respons (klikken, open rates, kijktijd) en systematiseer → Schaal pas daarna je budget op — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]] `1:57:16`
 
 ## Verwant
-[[Entrepreneurship]], [[Leadership]], [[Work-life balance]], [[Hiring]], [[Creativity]], [[Delegation]], [[Focus]], [[Success]], [[Communication]], [[Customer retention]], [[Resilience]], [[Happiness]], [[Self-awareness]], [[Parenting]], [[Competition]]
+[[Entrepreneurship]], [[Leadership]], [[Work-life balance]], [[Resilience]], [[Parenting]], [[Communication]], [[Creativity]], [[Happiness]], [[Marketing]], [[Customer retention]], [[Delegation]], [[Sales]], [[Success]], [[Learning]], [[Hiring]]

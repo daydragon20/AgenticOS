@@ -17,4 +17,4 @@ afleveringen: 1
 - **Beweeg na het eten**: Gebruik de spieren ongeveer 10 minuten na het eten → Wandel, ruim op, speel met de hond of ga sporten → Zittend: kuitheffingen op de tenen — [[0243 - The Scary New Research On Sugar & How They Made You Addicted To It! Jessi]] `1:12:36`
 
 ## Verwant
-[[Protein]], [[Fat loss]], [[Insulin]], [[Fiber]], [[Sleep]], [[Carbohydrate]], [[Mental health]], [[Lang leven & veroudering]], [[PCOS]], [[Cravings]], [[Insulin resistance]], [[Glucose spike]], [[Glycation]], [[Depersonalization]], [[Fertility]]
+[[Mental health]], [[Fertility]], [[Carbohydrate]], [[Fat loss]], [[PCOS]], [[Exercise]], [[Breakfast]], [[Glucose spike]], [[Acetic acid]], [[Sleep]], [[Alzheimer's disease]], [[Fiber]], [[Protein]], [[Insulin resistance]], [[Inflammation]]

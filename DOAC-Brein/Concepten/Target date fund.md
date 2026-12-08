@@ -16,4 +16,4 @@ afleveringen: 1
 - **Beginnen met beleggen (Ramits eenvoudigste route)**: Kies een goedkope broker (Vanguard, Fidelity, Schwab; in het VK bv. Hargreaves Lansdown). → Kies één target date fund die past bij je pensioenjaar. → Stort een startbedrag (bv. 100 of 1.000). → Zet een automatische maandelijkse overboeking op (5-10% van je nettoloon, of meer). → Kijk hooguit elke 3-6 maanden op desktop en pas niets aan. — [[0265 - The Money Expert Do Not Buy A House!... The 10 Ways To Make REAL Money! R]] `27:01`
 
 ## Verwant
-[[Compound interest]], [[Conscious spending plan]], [[Cryptocurrency]], [[Scarcity of skills]], [[Income growth]], [[Trader vs investor]], [[Money psychology]], [[Phantom costs]], [[Impulsiviteit]], [[Buy vs rent]], [[Fees]], [[Emergency fund]], [[Status]], [[Automatisering]], [[Carrière & werk]]
+[[Emergency fund]], [[Impulsiviteit]], [[Conscious spending plan]], [[Income growth]], [[Fees]], [[Index fund]], [[Compound interest]], [[Carrière & werk]], [[Prenup]], [[Rich life]], [[Opportunity cost]], [[Cryptocurrency]], [[Diversificatie]], [[Trader vs investor]], [[Scarcity of skills]]

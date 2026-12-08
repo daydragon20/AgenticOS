@@ -19,4 +19,4 @@ afleveringen: 1
 - Ayahuasca-wereld is niet alleen rozengeur: drugsdealers bieden het onverantwoord aan in groepen van 100+, terwijl het een intieme ervaring is die in kleine groepen hoort. Psychedelica zijn zeer serieus en vragen onderzoek vooraf. — [[0588 - Archaeology WARNING They Secretly Found Antarctica 300 Years Before Us -]] `1:28:09`
 
 ## Verwant
-[[Critical thinking]], [[Mortality]], [[Ancient maps]], [[Terra preta]], [[Younger Dryas]], [[Grief]], [[Göbekli Tepe]], [[Marriage]], [[Great Pyramid of Giza]], [[Amazon geoglyphs]], [[Psychedelics]], [[Hunter-gatherer]], [[Shamanism]], [[Consciousness]], [[Hubris]]
+[[Hubris]], [[Flood myth]], [[Psychedelics]], [[Grief]], [[Great Pyramid of Giza]], [[Shamanism]], [[Nationalism]], [[DMT]], [[Precession of the equinoxes]], [[Ancient maps]], [[Lost civilization]], [[Younger Dryas impact hypothesis]], [[Mortality]], [[Terra preta]], [[Outsider]]

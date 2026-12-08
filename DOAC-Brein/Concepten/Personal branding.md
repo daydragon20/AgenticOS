@@ -63,4 +63,4 @@ afleveringen: 11
 - De merknaam komt uit eerbetoon aan zijn grootvader (Fraser en Thompson, rivieren in British Columbia), omdat alle muzikale namen al bezet waren; een authentiek verhaal geeft merkkracht. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]] `1:02:16`
 
 ## Verwant
-[[Entrepreneurship]], [[Happiness]], [[Resilience]], [[Anxiety]], [[Relationships]], [[Depression]], [[Failure]], [[Mental health]], [[Authenticity]], [[Regret]], [[Focus]], [[Privacy]], [[Sleep]], [[Intrinsic motivation]], [[Imposter syndrome]]
+[[Happiness]], [[Entrepreneurship]], [[Resilience]], [[Anxiety]], [[Relationships]], [[Failure]], [[Depression]], [[Mental health]], [[Authenticity]], [[Regret]], [[Focus]], [[Privacy]], [[Intrinsic motivation]], [[Sleep]], [[Imposter syndrome]]

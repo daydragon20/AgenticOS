@@ -1,15 +1,16 @@
 ---
 type: concept
-afleveringen: 4
+afleveringen: 7
 ---
 # Insulin
 
-*Komt voor in 4 aflevering(en).*
+*Komt voor in 7 aflevering(en).*
 
 ## Hoe gasten het zien
 - Hormoon van de alvleesklier dat extra glucose opbergt in spieren, lever en vetcellen; veel insuline maakt vetcellen een 'eenrichtingsstraat' naar binnen. — [[0243 - The Scary New Research On Sugar & How They Made You Addicted To It! Jessi]]
 - Anabool hormoon dat energie opslaat; hoge insuline houdt verband met kanker, beweging verlaagt het. — [[0262 - Harvard Professor 10,000 Steps A Day Is A LIE! Revealing The 7 BIG LIES A]]
 - Hormoon dat stijgt als je eet en het lichaam opdraagt energie op te slaan; bij lage insuline kan lichaamsvet worden verbrand. — [[0318 - The Fasting Doctor “Fasting Cures Obesity!”, This Controversial New Drug]]
+- Opslaghormoon en groeifactor; volgens Lustig de kern van obesitas, diabetes, hartziekte en kanker, en het blokkeert leptine. — [[0351 - The Glucose Expert The Only Proven Way To Lose Weight Fast! Health Expert]]
 - Hoog insuline drukt ketonen omlaag; samen met hoge glucose zit je in de rode zone. — [[0598 - Cancer Researcher The Overlooked Research Cancer Patients Should Know]]
 
 ## Advies
@@ -18,6 +19,8 @@ afleveringen: 4
 - **Verleng de periode waarin je niet eet en schrap snacks.** — Bij lage insuline kan het lichaam lichaamsvet aanspreken. — [[0318 - The Fasting Doctor “Fasting Cures Obesity!”, This Controversial New Drug]] `45:56`
 - **Beperk geraffineerde koolhydraten.** — Ze geven piek in glucose en insuline, geven geen verzadiging en laten je meer eten. — [[0318 - The Fasting Doctor “Fasting Cures Obesity!”, This Controversial New Drug]] `07:44`
 - **Ga na bij overgewicht niet voor calorieen tellen maar voor het beheersen van honger en hormonen.** — Zo blijft insuline laag en heb je minder honger zonder wilskracht. — [[0318 - The Fasting Doctor “Fasting Cures Obesity!”, This Controversial New Drug]] `07:12`
+- **Drink geen gesuikerde of dieetfrisdrank.** — Een gesuikerde drank per dag verhoogt het diabetesrisico met 29%, twee met 58%; dieetdrank is half zo schadelijk door insulinerespons en microbioomschade. — [[0351 - The Glucose Expert The Only Proven Way To Lose Weight Fast! Health Expert]] `27:28`
+- **Verlaag je insuline door geraffineerde koolhydraten en suiker te schrappen.** — Insuline is de energieopslaghormoon; zonder insuline geen gewichtstoename en minder honger. — [[0351 - The Glucose Expert The Only Proven Way To Lose Weight Fast! Health Expert]] `41:42`
 - **Vermijd sterk bewerkte koolhydraten, maisstroop met hoge fructose en snacken de hele dag.** — Ze jagen bloedsuiker en insuline omhoog en beschadigen chronisch de mitochondrien. — [[0598 - Cancer Researcher The Overlooked Research Cancer Patients Should Know]] `1:16:41`
 
 ## Inzichten
@@ -37,6 +40,13 @@ afleveringen: 4
 - Wil je lichaamsvet verliezen, dan moet je de periode zonder eten verlengen en snacks schrappen zodat insuline lang genoeg laag is; eten slaat op, niet eten verbrandt. — [[0318 - The Fasting Doctor “Fasting Cures Obesity!”, This Controversial New Drug]] `38:11`
 - Voedsel is niet alleen energie maar ook instructie: het bepaalt via hormonen wat het lichaam doet. — [[0318 - The Fasting Doctor “Fasting Cures Obesity!”, This Controversial New Drug]] `52:10`
 - Eiwit is niet slecht, maar het belangrijkste is minder koolhydraten en minder bewerking. Zuiver eiwit komt zelden in de natuur voor, eiwit verhoogt insuline wel wat, maar het lichaam slaat eiwit niet goed op als energie, dus het is een inefficiënte macronutriënt. — [[0318 - The Fasting Doctor “Fasting Cures Obesity!”, This Controversial New Drug]] `55:18`
+- Een patroon van lage testosteron, hoge SHBG en lage insuline kan wijzen op te weinig koolhydraten. Aanvulling van koolhydraten (bijvoorbeeld 50 gram extra 's avonds) verhoogt insuline en testosteron en verbetert slaap, zonder vet aan te komen als je elders calorieën terugtrekt. — [[0328 - The Muscle Growth Doctor The Anti-Ageing Cure No One Is Talking About!, E]] `1:14:26`
+- Zoetstoffen verhogen insuline volgens meerdere trials en een meta-analyse niet. De enige studie die dat leek te laten zien (sucralose plus koolhydraat) gebruikte maltodextrine als koolhydraat in de sucralosegroep en sucrose in de controlegroep; maltodextrine geeft zelf al een hogere insulinerespons, dus de controle was ongeschikt. — [[0333 - The Calories Expert Health Experts Are Wrong About Calories! The Surprisi]] `1:03:00`
+- Een lagere nuchtere glucose bij intermittent fasting is deels een artefact van langer vasten voor de test; langetermijnmarkers zoals HbA1c verschillen niet bij gelijke calorieen. — [[0333 - The Calories Expert Health Experts Are Wrong About Calories! The Surprisi]] `1:25:56`
+- Dieetfrisdrank is half zo schadelijk als gesuikerde frisdrank, wat niet betekent dat het goed is: de zoetsmaak veroorzaakt toch een insulinerespons (onderzoek van Yanina Pepino, 2013). ⚠️ — [[0351 - The Glucose Expert The Only Proven Way To Lose Weight Fast! Health Expert]] `30:05`
+- Glucose beschadigt kleine bloedvaten (oog, nier, zenuwen) terwijl insuline celgroei stimuleert en daardoor hartziekte en kanker bevordert. Een diabeet met goede A1c kan toch sterven door insuline-gedreven grote-vatziekte of kanker. — [[0351 - The Glucose Expert The Only Proven Way To Lose Weight Fast! Health Expert]] `31:41`
+- Het jojo-effect ontstaat niet door calorierestrictie zelf maar door insulineresistentie: hoge insuline blokkeert leptine, waardoor de hersenen het gewichtsset-point hoger zetten. Gewicht komt terug door brood, rijst, pasta, aardappel en suiker, niet door vis en groente. ⚠️ — [[0351 - The Glucose Expert The Only Proven Way To Lose Weight Fast! Health Expert]] `40:38`
+- Er is geen gewichtstoename zonder insuline: kinderen met hypothalamustumoren die veel insuline afgaven, vielen af en gingen spontaan sporten toen een medicijn de insulineafgifte remde. Gedrag zoals gulzigheid en luiheid is dus secundair aan de biochemie. ⚠️ — [[0351 - The Glucose Expert The Only Proven Way To Lose Weight Fast! Health Expert]] `41:42`
 - Een lage GKI betekent dat je in de zones leeft waar de paleolithische mens leefde; daar is het erg moeilijk chronische ziekten of kanker te krijgen. Hoge glucose met lage ketonen (insuline drijft glucose op) is de risicozone. ⚠️ — [[0598 - Cancer Researcher The Overlooked Research Cancer Patients Should Know]] `52:11`
 - Voedingsadvies in ziekenhuizen is vaak 'eet wat je binnenkrijgt', met suikerrijke shakes en ijs; dat voedt volgens de gast en de presentator de tumor juist, omdat het glucose en insuline opjaagt. ⚠️ — [[0598 - Cancer Researcher The Overlooked Research Cancer Patients Should Know]] `1:10:58`
 
@@ -44,4 +54,4 @@ afleveringen: 4
 - **Insuline-voorbeeld: dezelfde 1500 calorieen, andere uitkomst**: Eet 1500 calorieen verspreid over de hele dag met veel koolhydraten: insuline blijft hoog en je verbruik zakt mee → Eet dezelfde 1500 calorieen met intermittent fasting: insuline daalt → Het lichaam verbrandt 2000 en haalt 500 uit lichaamsvet → Terug naar 2000 geeft geen gewichtstoename — [[0318 - The Fasting Doctor “Fasting Cures Obesity!”, This Controversial New Drug]] `29:24`
 
 ## Verwant
-[[Exercise]], [[Sleep]], [[Dopamine]], [[Lang leven & veroudering]], [[Insulin resistance]], [[Mitochondria]], [[Breakfast]], [[Inflammation]], [[Type 2 diabetes]], [[Alzheimer's disease]], [[Blood sugar]], [[Genetics]], [[Cancer]], [[Ultra-processed food]], [[GLP-1]]
+[[Exercise]], [[Sleep]], [[Dopamine]], [[Insulin resistance]], [[Inflammation]], [[Mitochondria]], [[Intermittent fasting]], [[Ultra-processed food]], [[Carbohydrate]], [[Breakfast]], [[Alzheimer's disease]], [[Fiber]], [[Protein]], [[Blood sugar]], [[Lang leven & veroudering]]

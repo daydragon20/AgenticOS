@@ -16,4 +16,4 @@ afleveringen: 1
 - Hoge ACE-scores (mishandeling, misbruik, alcoholisme thuis in de jeugd) gaan samen met meer kans op autoimmuunziekte, mentale problemen en diabetes type 2 later; Cole laat elke telehealth-patiënt een ACE-score invullen. — [[0231 - The Food Doctor The 4 Foods You MUST Avoid If You Want To Be Healthy! - D]] `24:55`
 
 ## Verwant
-[[MTHFR]], [[Seed oil]], [[Meditation]], [[Veganism]], [[Intermittent fasting]], [[Chronic stress]], [[Hormesis]], [[Gluten]], [[Dairy]], [[Alcohol]], [[Boundaries]], [[Self-compassion]], [[Intergenerational trauma]], [[Gut-brain axis]], [[Insulin resistance]]
+[[Gut-brain axis]], [[Vagus nerve]], [[Alcohol]], [[Homocysteine]], [[Metabolic flexibility]], [[Chronic inflammation]], [[Boundaries]], [[Gluten]], [[Hormesis]], [[Sugar]], [[Seed oil]], [[Self-compassion]], [[Microbiome]], [[Functional medicine]], [[Forest bathing]]

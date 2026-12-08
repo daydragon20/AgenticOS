@@ -25,4 +25,4 @@ afleveringen: 5
 - Een president laat zijn partij en nalatenschap niet los; Lyndon Johnson ging in Vietnam ook door met escaleren terwijl steun wegviel, om uit een 'doom loop' te komen. — [[0630 - Iran War Expert If This Escalation Continues, 2027 Will Be Devastating!]] `22:28`
 
 ## Verwant
-[[Confidence]], [[Anxiety]], [[Imposter syndrome]], [[Trauma]], [[Dopamine]], [[Mental health]], [[Procrastination]], [[Burnout]], [[Personal branding]], [[Expectation]], [[Personal responsibility]], [[Calorie deficit]], [[Income satiety]], [[Consistency]], [[Pleasure]]
+[[Anxiety]], [[Imposter syndrome]], [[Confidence]], [[Trauma]], [[Dopamine]], [[Mental health]], [[Procrastination]], [[Burnout]], [[Brazilian jiu-jitsu]], [[Expectation]], [[Personal training]], [[Validation]], [[Income satiety]], [[Consistency]], [[Polarization]]

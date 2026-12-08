@@ -13,4 +13,4 @@ afleveringen: 1
 - Ek's belangrijkste les: modelleer je niet naar anderen (zoals Zuckerberg die elke productmeeting leidt) maar optimaliseer voor je sterke kanten. Zijn superkracht is een allrounder te zijn die graag leert. — [[0285 - Spotify Founder “Spotify Was A Stupid Idea!” How A 23 Year Old Shy, Under]] `01:19:51`
 
 ## Verwant
-[[Simplicity]], [[Competition]], [[Team building]], [[Belonging]], [[Purpose]], [[Culture]], [[Hiring]], [[Leadership]], [[Hedonic adaptation]], [[Wealth]], [[Mentorship]], [[Careers]], [[Platform strategy]], [[Strengths-based development]], [[Innovation]]
+[[Culture]], [[Platform power]], [[Competition]], [[Ideas]], [[Purpose]], [[Relationships]], [[Innovation]], [[Funding]], [[Delegation]], [[Simplicity]], [[Platform strategy]], [[Equity]], [[Hedonic adaptation]], [[Self-awareness]], [[Parenting]]

@@ -19,4 +19,4 @@ afleveringen: 1
 - Voor de training eten (een beetje eiwit en koolhydraten) is ideaal en verbetert altijd de prestatie volgens de eigen ervaring van de gast; als dat niet kan, gebruikt zij ketonen. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `31:18`
 
 ## Verwant
-[[Cortisol]], [[Protein]], [[Menstrual cycle]], [[Sprint training]], [[Intermittent fasting]], [[Menopause]], [[Creatine]], [[ACL injury]], [[Caloric deficit]], [[Omega-3]], [[Sleep]], [[Magnesium]], [[PCOS]], [[Insulin resistance]], [[Muscle mass]]
+[[Cortisol]], [[Sauna]], [[Tendon and ligament strength]], [[Creatine]], [[Deceleration training]], [[PCOS]], [[Fall prevention]], [[Ketones]], [[Progressive overload]], [[Sprint training]], [[Sleep]], [[VO2 max]], [[Collagen]], [[Electrolytes]], [[Magnesium]]

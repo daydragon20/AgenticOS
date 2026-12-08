@@ -16,4 +16,4 @@ afleveringen: 1
 - Eubank merkt dat zijn recall slechter is dan in zijn twintiger jaren (een naam kostte een week). Hij dwingt zichzelf te onthouden in plaats van te googelen, zoals een spier trainen. — [[0159 - Chris Eubank Jr. Opens Up About His Grief, Living In His Father’s Shadow]] `57:09`
 
 ## Verwant
-[[Performance]], [[Impulse control]], [[Personal branding]], [[Risk]], [[Trolling]], [[Identity]], [[Discipline]], [[Projection]], [[Grief]], [[Longevity]], [[Consequences]], [[Gratitude]], [[Confidence]], [[Karma]], [[Mental health]]
+[[Emotional regulation]], [[Mental health]], [[Memory]], [[Consequences]], [[Relationships]], [[Grief]], [[Performance]], [[Risk]], [[Aging]], [[Social comparison]], [[Motivation]], [[Parenting]], [[Personal branding]], [[Projection]], [[Impulse control]]

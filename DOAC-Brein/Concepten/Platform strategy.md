@@ -12,4 +12,4 @@ afleveringen: 1
 - Spotify koos 'ubiquity' (op elk apparaat, in auto's en koelkasten) als pijler, omdat concurrenten als Apple vooral hun eigen ecosysteem versterken en niet de beste muziekdienst willen zijn. — [[0285 - Spotify Founder “Spotify Was A Stupid Idea!” How A 23 Year Old Shy, Under]] `01:04:32`
 
 ## Verwant
-[[Simplicity]], [[Competition]], [[Team building]], [[Belonging]], [[Purpose]], [[Culture]], [[Hiring]], [[Leadership]], [[Hedonic adaptation]], [[Wealth]], [[Mentorship]], [[Careers]], [[Strengths-based development]], [[Innovation]], [[Problem solving]]
+[[Culture]], [[Platform power]], [[Competition]], [[Ideas]], [[Purpose]], [[Relationships]], [[Innovation]], [[Funding]], [[Delegation]], [[Simplicity]], [[Equity]], [[Hedonic adaptation]], [[Self-awareness]], [[Parenting]], [[Asymmetric bet]]

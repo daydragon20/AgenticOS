@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 11
+afleveringen: 12
 ---
 # Status
 
-*Komt voor in 11 aflevering(en).*
+*Komt voor in 12 aflevering(en).*
 
 ## Hoe gasten het zien
 - Handelingen voor prestige of signalering geven kortdurende externe goedkeuring, geen blijvende vreugde. — [[0093 - Productivity Expert How To Finally Stay Productive Ali Abdaal]]
@@ -68,10 +68,11 @@ afleveringen: 11
 - Status werd pas vanaf de jaren 90 onderzocht, omdat onderzoekers niet wilden toegeven dat het ertoe doet. Mensen die zeggen dat ze status niet belangrijk vinden, spelen vaak gewoon een ander statusspel. — [[0295 - The Exercise Expert This Popular Lifestyle Is Killing 1 Person Every 33 S]] `38:25`
 - Mensen met lagere status hebben slechtere gezondheid, ook in landen met universele zorg; hogere status leeft langer. — [[0295 - The Exercise Expert This Popular Lifestyle Is Killing 1 Person Every 33 S]] `39:29`
 - Vluchten met een eersteklascabine hebben vier keer meer 'air rage', en negen keer meer als economypassagiers door de eerste klas moeten lopen. Statussignalen veroorzaken agressie. — [[0295 - The Exercise Expert This Popular Lifestyle Is Killing 1 Person Every 33 S]] `40:31`
+- De drijfveer achter technologie is volgens Mo geld, niet het verbeteren van het menselijk leven, en dat geld komt uit onzekerheid of ego. Ook status zoeken is menselijk (de vraag is welke plek in de stam je wilt: rijkste of vriendelijkste). — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `1:57:05`
 - Een groter bedrijf (250 in plaats van 75 mensen) levert vooral een andere status op; je moet beslissen of die de prijs waard is. — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]] `22:21`
 - Shake Shack stapte over van frisse kriebelfrietjes naar vers gesneden frietjes om critici te behagen; resultaat was slecht en ze keerden terug. Les: luister naar het publiek waarvoor je het doet, niet de critici die je status geven. — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]] `34:45`
 - Drie krachten sturen ons: angst (vrijheid van angst), affiliatie en status. Wie ze benoemt, kan het stille 'maar' ontcijferen, bijvoorbeeld een auto kopen om niet meer die jongen aan de schooltafel te zijn. — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]] `39:54`
 - Je authentieke zelf verandert door de beloftes die je maakt en de mensen om je heen; Godin accepteerde jaren lagere status om te worden wie hij wilde zijn; maak van een hobby geen werk, wel van je werk een hobby. — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]] `1:34:11`
 
 ## Verwant
-[[Hedonic adaptation]], [[Authenticity]], [[Regret]], [[Imposter syndrome]], [[Accountability]], [[Gratitude]], [[Insecurity]], [[Self-esteem]], [[Anxiety]], [[Marketing]], [[Leadership]], [[Parenting]], [[Loneliness]], [[Communication]], [[Relationships]]
+[[Hedonic adaptation]], [[Authenticity]], [[Gratitude]], [[Regret]], [[Anxiety]], [[Communication]], [[Parenting]], [[Relationships]], [[Imposter syndrome]], [[Resilience]], [[Insecurity]], [[Accountability]], [[Self-esteem]], [[Loneliness]], [[Leadership]]

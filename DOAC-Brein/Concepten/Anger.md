@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 8
+afleveringen: 9
 ---
 # Anger
 
-*Komt voor in 8 aflevering(en).*
+*Komt voor in 9 aflevering(en).*
 
 ## Hoe gasten het zien
 - Woede verlaagt aandacht en wordt door algoritmes beloond omdat het scrollen aanjaagt. — [[0114 - How To Fix Your Focus & Stop Procrastinating Johann Hari]]
@@ -12,6 +12,7 @@ afleveringen: 8
 - Hij komt uit een familie zonder boosheid; het levert niets op en maakt iedereen slechter af. — [[0162 - Malcolm Gladwell Working From Home Is Destroying Us!]]
 - Een uitbarsting naar een medewerker was zijn keerpunt om het patroon van zijn vader te doorbreken. — [[0242 - How I Built A $400 Million Company With Joe Rogan! (Incredible Story) Aub]]
 - Ashley gebruikte woede en agressie als manier om zich als man te gedragen en wilde anderen kwetsen zoals hij gekwetst was. — [[0281 - Ashley Walters (Top Boy) Me & Kano Didn't Have The Greatest Time!. The Un]]
+- Beschermende emotie en paraplu-emotie bij mannen: verdriet, schaamte en angst worden omgezet in woede. — [[0331 - The Male Psychology Doctor “There Is A Crisis Going On With Men!, “We’ve]]
 
 ## Advies
 - **Neem een herstelmoment na een woede-uitbarsting en erken je schuld.** — Hij zag de pijn bij de baliemedewerker en stopte de lijn. — [[0242 - How I Built A $400 Million Company With Joe Rogan! (Incredible Story) Aub]] `12:02`
@@ -32,6 +33,8 @@ afleveringen: 8
 - Ashley dacht dat mannelijkheid betekende: agressief zijn, nooit nee accepteren, niet huilen. Daardoor miste hij het emotionele deel dat volgens hem een man werkelijk vormt. — [[0281 - Ashley Walters (Top Boy) Me & Kano Didn't Have The Greatest Time!. The Un]] `08:21`
 - In die periode kwam zijn ego voorop, werd hij ontrouw en kreeg hij twee kinderen in die relatie; hij betaalt nog steeds de prijs voor die jaren. — [[0281 - Ashley Walters (Top Boy) Me & Kano Didn't Have The Greatest Time!. The Un]] `27:11`
 - Beslissingen op basis van boosheid, angst of jaloezie moet je niet alleen nemen; laat altijd iemand meedenken. — [[0281 - Ashley Walters (Top Boy) Me & Kano Didn't Have The Greatest Time!. The Un]] `1:01:53`
+- Mannen mogen huilen maar niet boos zijn, terwijl ze opgroeien met woede als enige toegestane emotie. Woede wordt een paraplu-emotie: verdriet, schaamte en angst worden allemaal omgezet in woede, en dat wordt later gedemoniseerd. — [[0331 - The Male Psychology Doctor “There Is A Crisis Going On With Men!, “We’ve]] `23:15`
+- Woede is een beschermende evolutionaire reactie op territorium- of aanvalsbedreiging: gedachten versnellen, het gezichtsveld vernauwt tot ongeveer 30 graden en nociceptoren worden onderdrukt. Het is dus niet altijd onzekerheid. — [[0331 - The Male Psychology Doctor “There Is A Crisis Going On With Men!, “We’ve]] `25:54`
 
 ## Verwant
-[[Purpose]], [[Sleep]], [[Grief]], [[Parenting]], [[Leadership]], [[Alcohol]], [[Authenticity]], [[Resilience]], [[Communication]], [[Boundaries]], [[Forgiveness]], [[Creativity]], [[Anxiety]], [[Happiness]], [[Mindfulness]]
+[[Purpose]], [[Sleep]], [[Parenting]], [[Grief]], [[Communication]], [[Authenticity]], [[Alcohol]], [[Boundaries]], [[Forgiveness]], [[Leadership]], [[Resilience]], [[Creativity]], [[Social media]], [[Masculinity]], [[Trauma]]

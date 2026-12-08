@@ -27,4 +27,4 @@ afleveringen: 3
 - **Besluit verankeren**: Schrijf je waarden op → Vraag hoe die op deze situatie van toepassing zijn → Leg je gedachtegang uit aan mensen die je vertrouwt tot je zeker weet wat je voelt → Neem dan onmiddellijk de beslissing — [[0115 - The “Winning Expert” How To Become The Best You Can Be Sir David Brailsfo]] `54:32`
 
 ## Verwant
-[[Resilience]], [[Marginal gains]], [[Trauma & rouw]], [[Identity]], [[Role model]], [[ARA framework]], [[Integrity]], [[Striving]], [[Commando mindset]], [[Startup funding]], [[Validation]], [[Running]], [[Mental health at work]], [[Entitlement]], [[Cheerfulness]]
+[[Resilience]], [[Marginal gains]], [[Emotional regulation]], [[Running]], [[Sense of purpose]], [[ARA framework]], [[Validation]], [[Decompression]], [[Trauma & rouw]], [[Excellence]], [[Courage]], [[Participation trophy]], [[Startup funding]], [[Integrity]], [[PTSD]]

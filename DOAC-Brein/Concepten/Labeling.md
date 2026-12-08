@@ -20,4 +20,4 @@ afleveringen: 1
 - **Basis van zacht onderhandelen (labelen en spiegelen)**: Luister volledig en laat de ander zijn verhaal doen. → Spiegel: herhaal de laatste een tot drie woorden of het kernwoord. → Label de emotie: 'het klinkt alsof...'. → Gebruik een kalme, glimlachende stem. → Streef naar 'dat klopt' van de ander. → Laat de ander zelf de oplossing ontdekken en eigen maken. — [[0147 - FBI’s Top Hostage Negotiator The Art Of Negotiating To Get Whatever You W]] `40:20`
 
 ## Verwant
-[[Guided discovery]], [[Relationship]], [[Drama triangle]], [[Negotiation]], [[Decision making]], [[Loss aversion]], [[Active listening]], [[Empathy]], [[That's right]], [[Voice tone]], [[Collaboration]], [[Slow thinking]], [[Trauma]], [[Reputation]], [[Post-traumatic growth]]
+[[Oxytocin]], [[Drama triangle]], [[Guided discovery]], [[Emotion regulation]], [[Mirroring]], [[That's right]], [[Reputation]], [[Trauma]], [[Mentor advice]], [[Slow thinking]], [[Tactical empathy]], [[Decision making]], [[Collaboration]], [[Voice tone]], [[Post-traumatic growth]]

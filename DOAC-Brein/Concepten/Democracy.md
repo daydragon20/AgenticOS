@@ -25,4 +25,4 @@ afleveringen: 2
 - Over de oorlog in Iran claimt hij dat Netanyahu decennia geprobeerd heeft Amerikaanse presidenten tot oorlog tegen Iran te bewegen en dat Israël de oorlog bij Trump heeft aangedrongen; de claim dat Iran de VS zou aanvallen noemt hij een leugen. ⚠️ — [[0634 - Senator Bernie Sanders Iran Wasn't Trump's Idea. Someone Else Pushed Him]] `1:23:05`
 
 ## Verwant
-[[Populism]], [[Leadership]], [[Artificial intelligence]], [[Campaign finance]], [[Healthcare]], [[Wealth tax]], [[Electoral College]], [[Time stewardship]], [[Competition]], [[Civic engagement]], [[Israel-Palestine]], [[Stein's law]], [[Political violence]], [[Gerrymandering]], [[American dream]]
+[[Campaign finance]], [[Artificial intelligence]], [[Healthcare]], [[Leadership]], [[Wealth tax]], [[Populism]], [[Checks and balances]], [[Dialogue across divides]], [[Identity and work]], [[Founder mindset]], [[National debt]], [[Public dividend]], [[Competition]], [[Billionaire power]], [[Alliances]]

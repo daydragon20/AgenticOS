@@ -26,4 +26,4 @@ afleveringen: 2
 - Amen deed een grote NFL-studie naar hersenletsel; 80% van de spelers verbeterde met behandeling. ⚠️ — [[0294 - The ADHD Doctor “I’ve Scanned 250,000 Brains” You (Steven Bartlett) Have]] `28:52`
 
 ## Verwant
-[[Loneliness]], [[Post-traumatic amnesia]], [[Masking]], [[Purpose]], [[Mortality]], [[Work addiction]], [[Mindfulness]], [[Career]], [[Technology and brain]], [[Authenticity]], [[Procrastination]], [[Validation seeking]], [[Imposter syndrome]], [[Luck]], [[Survivor guilt]]
+[[Loneliness]], [[Compensation]], [[Mindfulness]], [[Purpose]], [[Procrastination]], [[Avoidance]], [[Mind-body connection]], [[Authenticity]], [[Parenting]], [[Career]], [[Technology and brain]], [[Imposter syndrome]], [[Survivor guilt]], [[Driven versus dragged]], [[Mortality]]

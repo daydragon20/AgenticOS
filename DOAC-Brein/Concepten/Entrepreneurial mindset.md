@@ -16,4 +16,4 @@ afleveringen: 2
 - Bij haar pitch aan het bestuur (allemaal mannen in grijze pakken) zei iemand dat vrouwen niet in seks geïnteresseerd waren; zij zag dat als zijn probleem, niet het hare. Het bestuur gaf toch een advertentiebudget. — [[0100 - Ann Summers CEO The Heartbreaking Story Of One Of Britain’s Richest Women]] `43:14`
 
 ## Verwant
-[[Purpose]], [[Grief]], [[Passion]], [[Leadership]], [[Innovation]], [[Self-belief]], [[Team culture]], [[Product-market fit]], [[Trust]], [[Resilience]], [[Relationships]], [[Community]], [[Pricing]], [[Rest]], [[Deathbed test]]
+[[Purpose]], [[Relationships]], [[Innovation]], [[Grief]], [[Self-belief]], [[Leadership]], [[Resilience]], [[Team culture]], [[Product-market fit]], [[Trust]], [[Community]], [[Passion]], [[Idea filtering]], [[Deathbed test]], [[Retail]]

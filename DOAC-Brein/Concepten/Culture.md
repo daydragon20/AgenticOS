@@ -52,4 +52,4 @@ afleveringen: 8
 - Doudna's collegiale model (het hele team spreekt kandidaten en beslist samen over de fit) is het tegenovergestelde van Musk en werkt voor haar type leiderschap. — [[0303 - The Man Who Followed Elon Musk Everywhere Elon's Dad Abused Him, His Tran]] `51:42`
 
 ## Verwant
-[[Leadership]], [[Mental health]], [[Resilience]], [[Relationships]], [[Parenting]], [[Purpose]], [[Social media]], [[Networking]], [[Trust]], [[Competition]], [[Ego]], [[Anxiety]], [[Entrepreneurship]], [[Motivation]], [[Burnout]]
+[[Leadership]], [[Mental health]], [[Relationships]], [[Resilience]], [[Parenting]], [[Purpose]], [[Networking]], [[Social media]], [[Trust]], [[Competition]], [[Ego]], [[Communication]], [[Motivation]], [[Self-awareness]], [[Anxiety]]

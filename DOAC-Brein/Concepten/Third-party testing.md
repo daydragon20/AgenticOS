@@ -17,4 +17,4 @@ afleveringen: 1
 - Een controle door James Smith vond dat veel commerciële creatineproducten geen of weinig creatine bevatten; daarom is derde-partijtesten essentieel. ⚠️ — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `59:15`
 
 ## Verwant
-[[Protein]], [[Creatine]], [[Kidney function]], [[Rehabilitation]], [[Sarcopenia]], [[Cardiovascular exercise]], [[Resistance training]], [[Aging]], [[Circadian rhythm]], [[Sleep deprivation]], [[ATP]], [[Creatinine]], [[Cognition]], [[Bone density]], [[Lean mass]]
+[[Sarcopenia]], [[Vegetarian diet]], [[Circadian rhythm]], [[Rehabilitation]], [[Creatine]], [[Aging]], [[Concussion]], [[Alzheimer's disease]], [[Sleep deprivation]], [[Lean mass]], [[Bone density]], [[Protein]], [[Cardiovascular exercise]], [[Kidney function]], [[Inflammation]]

@@ -15,4 +15,4 @@ afleveringen: 2
 - Hij voelt zich geen slachtoffer omdat hij constant wint; slachtofferschap en winnen gaan niet samen. — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]] `1:22:14`
 
 ## Verwant
-[[Purpose]], [[Resilience]], [[Dating]], [[Ego]], [[Attraction]], [[Identity]], [[Mortality]], [[Vulnerability]], [[Personal responsibility]], [[Self-compassion]], [[Confidence]], [[Hedonic adaptation]], [[Intrinsic motivation]], [[Empathy]], [[Daily criteria]]
+[[Purpose]], [[Resilience]], [[Relationships]], [[Ego]], [[Intrinsic motivation]], [[Comparison]], [[Insecurity]], [[Communication]], [[Acceptance]], [[Hedonic adaptation]], [[Authenticity]], [[Self-compassion]], [[Hope]], [[Growth mindset]], [[Habit]]

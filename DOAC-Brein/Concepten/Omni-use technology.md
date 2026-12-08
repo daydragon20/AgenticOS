@@ -13,4 +13,4 @@ afleveringen: 1
 - AI is omni-use: dezelfde technologie die tumoren op röntgenfoto's vindt, vindt doelen voor luchtaanvallen. Dat drijft proliferatie door commerciële prikkels en echte voordelen. — [[0278 - Google DeepMind Co-founder AI Could Release A Deadly Virus - It’s Getting]] `17:41`
 
 ## Verwant
-[[Geopolitics]], [[Deepfake]], [[Scaling laws]], [[Autonomous weapons]], [[Cybersecurity]], [[Radical abundance]], [[Unemployment]], [[Open source]], [[Artificial intelligence]], [[Transhumanism]], [[Short-termism]], [[Universal basic income]], [[Quantum computing]], [[Mutually assured destruction]], [[Superintelligence]]
+[[Transhumanism]], [[Race condition]], [[Mutually assured destruction]], [[Geopolitics]], [[Artificial intelligence]], [[Pessimism aversion trap]], [[Large language model]], [[Nation state]], [[Energy]], [[Short-termism]], [[Unemployment]], [[Scaling laws]], [[Cybersecurity]], [[Synthetic pathogens]], [[Autonomous weapons]]

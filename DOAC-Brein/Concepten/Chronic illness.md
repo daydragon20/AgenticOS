@@ -31,4 +31,4 @@ afleveringen: 3
 - **Storm in je hoofd**: Erken dat het echt is: het regent echt in je hoofd, het is niet verbeelding. → Onthoud dat het niet jouw schuld is: je hebt het niet laten regenen. → Onthoud dat het zal overgaan, ook al weet je niet wanneer en kun je het niet versnellen. → Vertel het aan vrienden en familie en neem contact op met hulp. — [[0201 - Stephen Fry “Lost, alone and I wanted to take my life”]] `1:07:54`
 
 ## Verwant
-[[Vulnerability]], [[Authenticity]], [[Privacy]], [[Social media]], [[Happiness]], [[Exercise]], [[Team building]], [[Identity]], [[Grief]], [[Boundaries]], [[Miscarriage]], [[Humor]], [[Gratitude]], [[Creativity]], [[Pandemic]]
+[[Authenticity]], [[Vulnerability]], [[Privacy]], [[Exercise]], [[Happiness]], [[Social media]], [[Men's mental health]], [[Fame]], [[Grief]], [[Loneliness]], [[Intuition]], [[Endometriosis]], [[Boundaries]], [[Miscarriage]], [[Creativity]]

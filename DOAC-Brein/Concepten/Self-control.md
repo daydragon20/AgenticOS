@@ -16,4 +16,4 @@ afleveringen: 1
 - Zelfbeheersing is de basis van macht: wie zegt wat in hem opkomt, offendeert mensen en maakt zichzelf belachelijk. Ook je egovoeligheid en die van je baas begrijpen voorkomt dat je hen onbewust onzeker maakt. — [[0232 - Robert Greene How To Seduce Anyone, Build Confidence & Become Powerful]] `15:36`
 
 ## Verwant
-[[Body language]], [[Dating]], [[Meditation]], [[Human nature]], [[Vulnerability]], [[Gratitude]], [[Impression management]], [[Confidence]], [[Creativity]], [[Shadow]], [[Neuroplasticity]], [[Seduction]], [[Life's task]], [[Empathy]], [[Outer-directedness]]
+[[Shadow]], [[Human nature]], [[Neuroplasticity]], [[Outer-directedness]], [[Life's task]], [[Acceptance]], [[Power]], [[Narcissism]], [[Body language]], [[Impression management]], [[Creativity]], [[Resilience]], [[Mastery]], [[Attachment style]], [[Confidence]]

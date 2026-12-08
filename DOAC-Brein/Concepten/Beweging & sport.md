@@ -17,4 +17,4 @@ afleveringen: 1
 - Beweging verhoogt insuline- en verzadigingshormoongevoeligheid in de hersenen; niet-bewegers hebben een afgestompte respons en eten vaker onnodig. — [[0266 - The LIFE-EXTENSION Doctor The ONE thing that's increasing your chance of]] `1:37:29`
 
 ## Verwant
-[[ApoB]], [[Intermittent fasting]], [[Alcohol]], [[Sarcopenia]], [[Calorierestrictie]], [[Stability]], [[Atherosclerosis]], [[Insulin resistance]], [[Muscle mass]], [[Hazard ratio]], [[Cardiorespiratory fitness]], [[Medicine 3.0]], [[Healthspan]], [[VO2 max]], [[Fast death vs slow death]]
+[[Sarcopenia]], [[Alcohol]], [[Eulogy virtues]], [[Lipoprotein(a)]], [[Slaap]], [[Stability]], [[Lifespan]], [[Fast death vs slow death]], [[VO2 max]], [[Rucking]], [[ApoB]], [[Eiwit]], [[Hazard ratio]], [[Trauma]], [[Compound interest]]

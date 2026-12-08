@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 32
+afleveringen: 39
 ---
 # Motivation
 
-*Komt voor in 32 aflevering(en).*
+*Komt voor in 39 aflevering(en).*
 
 ## Hoe gasten het zien
 - Volgens Steven valt motivatie weg als de reden extern en tijdgebonden is. Hij herdefinieert zijn eigen verlies van motivatie als een doel- en zingevingsprobleem. — [[0056 - Why We're Getting More Depressed, Anxious and Lonely]]
@@ -22,6 +22,9 @@ afleveringen: 32
 - Kwik: motivatie is structureel en bestaat uit Purpose x Energy x Small simple steps. — [[0259 - The Brain Coach To The World's Top Leaders & Billionaires! 10 Steps To Ne]]
 - Volgens Robbins onbetrouwbaar en afwezig wanneer je het nodig hebt; je moet handelen zonder erop te rekenen. — [[0304 - Mel Robbins Saying These 2 Words Will Fix Your Anxiety! The New Trick For]]
 - Energieproductie waarvan het plafond door appraisal en perceptie wordt bepaald. — [[0313 - The Fitness Scientist Even A Little Alcohol Is Hurting Your Health!, Late]]
+- Mensen laten doen wat ze zelf willen; even waardevol als manipulatie. — [[0330 - CIA Spy Leave The USA Before 2030!, Why You Shouldn't Trust Your Gut!, I]]
+- Een kort gevoel van enkele minuten tot een uur; volgens Heaton onbetrouwbaar vergeleken met discipline. — [[0336 - George Heaton (Represent Founder) From My Garden Shed To $100m Business E]]
+- Iedereen wordt door iets anders gedreven (geld, missie, status); als je dat motivatieprofiel kent, kun je gericht overtuigen, zoals bij de Russische fraudeur die op geld reageerde. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]]
 - Waarom mensen verraden: geld (±90% volgens John), ideologie, spanning, wraak, legacy. — [[0633 - How Did Jensen Huang Fall For A Chinese Spy]]
 
 ## Advies
@@ -47,6 +50,10 @@ afleveringen: 32
 - **Moderer je pornogebruik.** — Verminderde motivatie om partners te ontmoeten. — [[0286 - The Relationships Professor “This Is An Emergency!” The Number Of Men Hav]] `24:28`
 - **Reken niet op motivatie; doe het en accepteer dat je geen zin hebt.** — Motivatie is er niet wanneer je het nodig hebt. — [[0304 - Mel Robbins Saying These 2 Words Will Fix Your Anxiety! The New Trick For]] `26:09`
 - **Pas de motivatieformule toe: koppel taken aan je persoonlijke waarom.** — Appraisal en perceptie bepalen het motivatieplafond. — [[0313 - The Fitness Scientist Even A Little Alcohol Is Hurting Your Health!, Late]] `1:36:25`
+- **Kies een sterk waarom dat je kunt oproepen op slechte dagen.** — Een sterk waarom maakt het makkelijker om door te zetten als motivatie wegvalt. — [[0333 - The Calories Expert Health Experts Are Wrong About Calories! The Surprisi]] `31:52`
+- **Kies discipline boven motivatie.** — Motivatie duurt 2 minuten of een uur; discipline werkt over jaren. — [[0336 - George Heaton (Represent Founder) From My Garden Shed To $100m Business E]] `1:24:12`
+- **Koppel zelfzorg aan directe beloning en zelfwaarde.** — We weten wat te doen maar niet de motivatie. — [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]] `1:13:15`
+- **Verwijder wrijving en versterk je waarom bij het opbouwen van een gewoonte.** — Gewoonten blijven plakken als de reden sterk is en de drempel laag. — [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]] `2:02:58`
 
 ## Inzichten
 - Steven verloor elk jaar na de zomer zijn motivatie om te sporten omdat zijn doel was 'er goed uitzien voor de zomer': extrinsiek (oordeel van anderen) en gebonden aan een tijdsframe. Zodra de zomer en de complimenten voorbij waren, was het doel bereikt en verdween de motivatie. — [[0056 - Why We're Getting More Depressed, Anxious and Lonely]] `06:14`
@@ -111,6 +118,17 @@ afleveringen: 32
 - Rock bottom of pijn (een partner die dreigt te vertrekken) verandert de prikkels; stoppen met drinken gaf Bush en Cheney een nieuwe start. ⚠️ — [[0286 - The Relationships Professor “This Is An Emergency!” The Number Of Men Hav]] `01:02:25`
 - Motivatie is waardeloos omdat die er niet is als je haar nodig hebt; Robbins verwacht nooit zin te hebben en doet het toch, zonder dat dat wilskracht of discipline betekent. — [[0304 - Mel Robbins Saying These 2 Words Will Fix Your Anxiety! The New Trick For]] `26:09`
 - Motivatie is energieproductie; haar plafond wordt bepaald door appraisal (hoe relevant is de taak voor mij) en perceptie (hoe moeilijk of uitdagend voelt hij). — [[0313 - The Fitness Scientist Even A Little Alcohol Is Hurting Your Health!, Late]] `1:35:54`
+- Manipulatie en motivatie zijn twee kanten van dezelfde munt. Motiveren is mensen laten doen wat ze willen, manipuleren is ze laten doen wat jij wilt; beide hebben waarde, en anderen manipuleren jou altijd al, ook al zie je het niet. — [[0330 - CIA Spy Leave The USA Before 2030!, Why You Shouldn't Trust Your Gut!, I]] `08:48`
+- Wie betaalt, komt opdagen: in de praktijk van de gast kwamen gratis patiënten het minst naar afspraken; skin in the game verhoogt het commitment. — [[0331 - The Male Psychology Doctor “There Is A Crisis Going On With Men!, “We’ve]] `01:16:13`
+- Heaton kreeg zijn drijfveer uit de wens zijn vader te evenaren (een Range Rover) en uit het bewijzen dat zijn familie en omgeving ongelijk had dat zijn kunst geld kon opleveren. Hij noemt de chip op zijn schouder grotendeels zelf aangebracht, en hij accepteert de prijs daarvan. — [[0336 - George Heaton (Represent Founder) From My Garden Shed To $100m Business E]] `08:51`
+- Hij stopte niet omdat de enige andere optie werken voor zijn vader was, wat hij haatte. Dat maakte het 'alles of niets' en zijn twijfels gingen nooit over het mislukken zelf. — [[0336 - George Heaton (Represent Founder) From My Garden Shed To $100m Business E]] `16:10`
+- Vergeet motivatie: discipline is een instructieboek dat je vooraf bepaalt. Motivatie duurt minuten tot een uur; gewoonten worden principes die je persoon worden. — [[0336 - George Heaton (Represent Founder) From My Garden Shed To $100m Business E]] `1:24:12`
+- Het centrale criterium bij volhouden is simpel: wil je het echt of niet? Als je het echt wilt, stopt niets je; zo niet, dan wordt elk obstakel een excuus. — [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]] `14:01`
+- Het motivatieprofiel van iemand (waarden, overtuigingen) is de sleutel om hem te overtuigen. Dit blijkt uit zijn acties en wat hij vertelt als je ruimte geeft; de Russische fraudeur werd door geld gedreven. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]] `11:58`
+- Temporal disconnect: je kent je 70-jarige zelf niet en zorgt daarom niet voor hem; gebruik daarom directe beloning, zoals hoe goed je je vandaag voelt en de kick na een zware training. — [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]] `1:11:42`
+- Het gevecht zit tussen de oren, niet bij de halter; zelfwaarde speelt mee: je moet geloven dat je de dagelijkse investering waard bent. — [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]] `1:13:47`
+- Zie zelfzorg niet als comfort maar als tijdelijk ongemak met beloning achteraf; let op hoe goed je je na training voelt. — [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]] `1:34:25`
+- Een eigen langetermijndoel (levend zijn voor haar dochter tot 97) geeft Wright een sterke reden om dagelijks te investeren; discipline = sterkte van het waarom plus plezier minus wrijving. — [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]] `1:57:46`
 - De poster 'Poverty sucks' hing in elk huis van Cuban; de drijfveer was armoede ontlopen. Hij schreef soms 25-26 uur achter elkaar software en leerde alles zelf. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]] `01:13:30`
 - Motieven om te verraden: in ±90% van de gevallen geld; verder ideologie, spanning, wraak (gepasseerd voor promotie) en de wens een legacy na te laten. — [[0633 - How Did Jensen Huang Fall For A Chinese Spy]] `1:02:54`
 - Een Russische diplomaat verdiende volgens het gesprek ±100 dollar per maand; Alya kreeg zelf ongeveer 100 dollar per maand en werd gemotiveerd door patriottisme en het idee dat sterven op missie een eer is. ⚠️ — [[0633 - How Did Jensen Huang Fall For A Chinese Spy]] `33:48`
@@ -122,4 +140,4 @@ afleveringen: 32
 - **Limitless-model**: Kies een gebied waar je vastzit en noteer het doel → Mindset: wat geloof je mogelijk, wat kun jij, wat verdien je → Motivatie: purpose x energy x small simple steps → Methoden: kies of upgrade de aanpak die nu werkt — [[0259 - The Brain Coach To The World's Top Leaders & Billionaires! 10 Steps To Ne]] `1:24:22`
 
 ## Verwant
-[[Resilience]], [[Happiness]], [[Anxiety]], [[Parenting]], [[Self-awareness]], [[Leadership]], [[Communication]], [[Mental health]], [[Entrepreneurship]], [[Relationships]], [[Purpose]], [[Focus]], [[Exercise]], [[Empathy]], [[Social media]]
+[[Resilience]], [[Anxiety]], [[Parenting]], [[Communication]], [[Leadership]], [[Happiness]], [[Mental health]], [[Self-awareness]], [[Exercise]], [[Trauma]], [[Relationships]], [[Entrepreneurship]], [[Purpose]], [[Discipline]], [[Imposter syndrome]]

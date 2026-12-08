@@ -16,4 +16,4 @@ afleveringen: 1
 - Een constraint is geen beperking maar een katalysator: vraag hoe je het op een nieuwe manier doet. Equity for Punks, de recepten weggeven en veel intern doen kwamen uit constraints. — [[0157 - Brewdog Founder The Untold Story Of One Britain’s Fastest Growing Compani]] `1:43:20`
 
 ## Verwant
-[[Team building]], [[Autism]], [[Accountability]], [[Risk]], [[Therapy]], [[Vulnerability]], [[Marketing]], [[Politics]], [[Negotiation]], [[Leadership]], [[Brand building]], [[Empathy]], [[Anxiety]], [[Entrepreneurship]], [[Bootstrapping]]
+[[Radical transparency]], [[Incentive alignment]], [[Brand building]], [[Loneliness]], [[Risk]], [[Sustainability]], [[Communication]], [[Motivation]], [[Self-awareness]], [[Leadership]], [[Childhood trauma]], [[Anxiety]], [[Imposter syndrome]], [[Politics]], [[Diversity]]

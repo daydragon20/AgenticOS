@@ -29,4 +29,4 @@ afleveringen: 2
 - **Dagelijkse stoïsche routine volgens Holiday**: Wakker worden vroeg → Naar buiten en met de kinderen lopen, telefoon thuis → Naar school brengen → Schrijven wat je interesseert, uitdaagt en beter maakt → Iets fysiek moeilijks doen → Tijd met gezin, handwerk of manueel werk → Vroeg naar bed — [[0275 - The Discipline Expert The 4 Surprising & Easy Habits ALL High Achievers H]] `1:19:47`
 
 ## Verwant
-[[Grief]], [[Gratitude]], [[Relationships]], [[Parenting]], [[Insecurity as motivation]], [[Neglect]], [[Belonging]], [[Steve Jobs]], [[Management]], [[Emotion]], [[Alcohol]], [[Role models]], [[Hiring]], [[Creativity]], [[Decision making]]
+[[Relationships]], [[Grief]], [[Parenting]], [[Gratitude]], [[Neglect]], [[Alcohol]], [[Public speaking]], [[Contribution]], [[Innovation]], [[Benign neglect]], [[Anger]], [[Cannabis]], [[Communication]], [[Serendipity]], [[Podcasting]]

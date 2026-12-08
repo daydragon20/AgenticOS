@@ -16,4 +16,4 @@ afleveringen: 1
 - Het gevoel van vlinders bij een optreden is bij iedereen hetzelfde; wat verschilt is de interpretatie. Steven duidt het als 'ik ben klaar, dit hoort erbij', terwijl anderen het als angst of onvoldoende voorbereiding duiden, en die verhalen komen voort uit eerdere ervaringen. — [[0103 - 6 BEST Pieces Of Business Advice That Made Me Millions]] `13:21`
 
 ## Verwant
-[[Sprints]], [[Ego]], [[Purpose]], [[Pivot]], [[Someday shelf]], [[Mentorship]], [[Empathy]], [[Sales]], [[Validation]], [[Marginal gains]], [[Humility]], [[Self-belief]], [[Imposter syndrome]], [[Delegation]], [[Product-market fit]]
+[[Comfort zone]], [[Sprints]], [[Purpose]], [[Delegation]], [[Ego]], [[Self-belief]], [[Sales]], [[Validation]], [[Motivation]], [[Self-awareness]], [[Pivot]], [[Imposter syndrome]], [[Resilience]], [[Humility]], [[Mentorship]]

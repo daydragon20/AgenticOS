@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 12
+afleveringen: 17
 ---
 # Ultra-processed food
 
-*Komt voor in 12 aflevering(en).*
+*Komt voor in 17 aflevering(en).*
 
 ## Hoe gasten het zien
 - Sterk bewerkt eten dat volgens Hari de aandacht schaadt door pieken en dalen in glucose en additieven. — [[0114 - How To Fix Your Focus & Stop Procrastinating Johann Hari]]
@@ -17,6 +17,10 @@ afleveringen: 12
 - Maakt hongerig en activeert verzadigingssignalen niet, wat tot overeten leidt. — [[0312 - The Poo Scientist If Your Poo Looks Like This Go To A Doctor!, Your Gut H]]
 - Door vezels en structuur te verwijderen wordt koolhydraat extreem snel opgenomen, wat het natuurlijke verzadigingssysteem omzeilt. — [[0318 - The Fasting Doctor “Fasting Cures Obesity!”, This Controversial New Drug]]
 - Hoge consumptie hangt samen met meer depressie, angst en andere stoornissen. — [[0319 - Harvard Psychiatrist THIS Food Is Causing The Mental Health Crisis! - Chr]]
+- Verpakt, sterk bewerkt voedsel dat volgens Hyman de hoofdoorzaak is van metabole dysfunctie en dat hij zelf helemaal niet eet. — [[0341 - The Longevity Expert The Truth About Ozempic, The Magic Weight Loss Drug]]
+- Industrieel voedsel dat verzadigingssignalen ondermijnt; volgens Hari op zeven manieren, en mensen eten er gemiddeld 500 calorieën per dag meer door. — [[0346 - Ozempic Expert Ozempic Increases This Disease By A Factor Of 9! They're L]]
+- Volgens Lustig geen voedsel omdat het noch groei noch verbranding stimuleert; vaak met toegevoegde suiker. — [[0351 - The Glucose Expert The Only Proven Way To Lose Weight Fast! Health Expert]]
+- Industrieel voedsel uit een pakje met meer dan vijf ingrediënten, additieven en conserveermiddelen; volgens hem 'het nieuwe tobacco'. — [[0370 - The Doctor That Got Banned For Speaking Out “We've Been Lied To About Med]]
 - Sterk bewerkte koolhydraten en suikers die de glucose omhoog jagen en de GKI in de risicozone brengen. — [[0598 - Cancer Researcher The Overlooked Research Cancer Patients Should Know]]
 - Bewerkt voedsel zonder polyfenolen maar met toegevoegde suikers; levert in de VS 60% van de calorieën van volwassenen. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]]
 
@@ -38,6 +42,12 @@ afleveringen: 12
 - **Eet verzadigend en ongerestricteerd via een prebiotisch dieet.** — Activeert GLP-1 en PYY van nature; geen jojo. — [[0312 - The Poo Scientist If Your Poo Looks Like This Go To A Doctor!, Your Gut H]] `57:34`
 - **Beperk geraffineerde koolhydraten.** — Ze geven piek in glucose en insuline, geven geen verzadiging en laten je meer eten. — [[0318 - The Fasting Doctor “Fasting Cures Obesity!”, This Controversial New Drug]] `07:44`
 - **Verlaag het gebruik van ultrabewerkt voedsel.** — Epidemiologisch en bij dieren gekoppeld aan depressie, angst en metabole ontregeling; ook mitochondriale effecten. — [[0319 - Harvard Psychiatrist THIS Food Is Causing The Mental Health Crisis! - Chr]] `1:05:27`
+- **Eet geen verpakt of ultrabewerkt voedsel.** — Ultrabewerkt voedsel veroorzaakt metabole dysfunctie, mentale klachten en 11 miljoen doden per jaar volgens Hyman. — [[0341 - The Longevity Expert The Truth About Ozempic, The Magic Weight Loss Drug]] `14:28`
+- **Eet niets met een gezondheidsclaim op het etiket.** — Claims verhullen hoge fructosestroop, transvetten en geraffineerde oliën. — [[0341 - The Longevity Expert The Truth About Ozempic, The Magic Weight Loss Drug]] `21:13`
+- **Kies gevarieerd, vers bereid voedsel en vermijd ultrabewerkte producten.** — Verwerkt voedsel ondermijnt verzadiging en geeft ± 500 extra calorieën per dag. — [[0346 - Ozempic Expert Ozempic Increases This Disease By A Factor Of 9! They're L]] `1:01:58`
+- **Eet echt voedsel: dat wat uit de grond komt of van dieren die dat aten.** — De supermarkt is een mijnenveld; toegevoegde suiker maakt voedsel metabool schadelijk, ook al is het verrijkt met vitamines. — [[0351 - The Glucose Expert The Only Proven Way To Lose Weight Fast! Health Expert]] `46:25`
+- **Probeer de app 'Perfect' om voedsel te filteren op jouw metabole gezondheid.** — Je hoeft niet meer door het mijnenveld van de supermarkt. — [[0351 - The Glucose Expert The Only Proven Way To Lose Weight Fast! Health Expert]] `1:20:03`
+- **Vermijd ultrabewerkt voedsel.** — Het levert meer dan de helft van de calorieën in het VK/VS en hangt met veel aandoeningen samen. — [[0370 - The Doctor That Got Banned For Speaking Out “We've Been Lied To About Med]] `1:38:05`
 - **Streef naar de preventie- of groene zone van de GKI en bezoek de rode zone alleen af en toe.** — In de zone met lage glucose en hogere ketonen blijven de mitochondrien gezond en is het volgens de gast moeilijk om chronische ziekte of kanker te krijgen. — [[0598 - Cancer Researcher The Overlooked Research Cancer Patients Should Know]] `52:42`
 - **Vermijd sterk bewerkte koolhydraten, maisstroop met hoge fructose en snacken de hele dag.** — Ze jagen bloedsuiker en insuline omhoog en beschadigen chronisch de mitochondrien. — [[0598 - Cancer Researcher The Overlooked Research Cancer Patients Should Know]] `1:16:41`
 - **Drink geen sap en wees alert op suiker.** — Hoge bloedsuiker verschuift microglia naar destructief. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `41:50`
@@ -98,6 +108,20 @@ afleveringen: 12
 - Het calorieen-denken geeft het individu de schuld; mensen hebben de voedselomgeving niet gekozen die hen ultra-bewerkt voedsel voorschotelt en als gezond verkoopt. — [[0318 - The Fasting Doctor “Fasting Cures Obesity!”, This Controversial New Drug]] `17:29`
 - 95% van de psychische hulpverleners vindt het belachelijk dat voeding een rol speelt bij psychische ziekte; volgens Palmer is het onweerlegbaar dat voeding een grote rol speelt in metabolisme, dus mogelijk ook in de epidemie en in herstel. Hij gebruikt 'zou kunnen' bewust. ⚠️ — [[0319 - Harvard Psychiatrist THIS Food Is Causing The Mental Health Crisis! - Chr]] `56:37`
 - Veel factoren kunnen mitochondriën ontregelen, waaronder ultrabewerkt voedsel; epidemiologische studies tonen een hoger risico op depressie en angst bij veel ultrabewerkt eten, en dieren die een obesogeen of cafetaria-dieet krijgen, ontwikkelen meer obesitas, diabetes, depressie en angst. Een gerandomiseerde trial bij mensen is onethisch. — [[0319 - Harvard Psychiatrist THIS Food Is Causing The Mental Health Crisis! - Chr]] `1:05:27`
+- Chronische ziekten zoals hartziekte, diabetes, dementie en autoimmuunziekten zijn de laatste 100 jaar geëxplodeerd en zijn dus niet onvermijdelijk; de oorzaak ligt bij voeding, toxines, microbioom en tekorten door ultrabewerkt voedsel. — [[0341 - The Longevity Expert The Truth About Ozempic, The Magic Weight Loss Drug]] `11:22`
+- Een gezin in een voedselwoestijn dat echt voedsel ging koken verloor samen enorm veel gewicht; de vader kreeg een nieuwe nier, de zoon ging geneeskunde studeren. — [[0341 - The Longevity Expert The Truth About Ozempic, The Magic Weight Loss Drug]] `22:46`
+- Obesitas is geen Ozempic-tekort maar het gevolg van een toxische omgeving; echte oplossing vraagt beleidswijzigingen, ander landbouw- en voedselsysteem en onderwijs. De voedselindustrie is een industrie van 16-17 biljoen dollar per jaar. — [[0341 - The Longevity Expert The Truth About Ozempic, The Magic Weight Loss Drug]] `35:39`
+- Paul Kenny's 'Cheesecake Park'-experiment: ratten met natuurlijk rattenvoer eten precies genoeg; krijgen ze Amerikaans eten (cheesecake, spek, Snickers) dan raken ze binnen weken obees, verliezen verzadiging en blijven eten ondanks elektrische schokken. Als het natuurlijke voer terugkomt weigeren ze het en verhongeren bijna. — [[0346 - Ozempic Expert Ozempic Increases This Disease By A Factor Of 9! They're L]] `23:40`
+- Verwerkte voeding zorgt gemiddeld voor 500 extra calorieën per dag (volgens Steven uit Hari's boek); Hari beschrijft zeven manieren waarop het het stoppen met eten ondermijnt. — [[0346 - Ozempic Expert Ozempic Increases This Disease By A Factor Of 9! They're L]] `52:35`
+- Voedingsindustrie-labels zijn onbetrouwbaar: 70% van de producten in Amerikaanse supermarkten is volgens hem verkeerd benoemd en er zijn 262 namen voor suiker. Zegt een verpakking dat iets gezond is, dan is het meestal het tegenovergestelde. ⚠️ — [[0351 - The Glucose Expert The Only Proven Way To Lose Weight Fast! Health Expert]] `47:59`
+- Voedsel is volgens Lustig een substraat dat groei of verbranding bevordert; ultrabewerkt voedsel remt groei (lagere lengte in populaties met veel UPF) en door fructose ook verbranding, dus is het geen voedsel maar een toxine. ⚠️ — [[0351 - The Glucose Expert The Only Proven Way To Lose Weight Fast! Health Expert]] `1:17:56`
+- De industrie perst en vriest fruit tot sap omdat de vezels kapotgaan bij bevriezen; zo wordt een bederfelijk voedingsmiddel een opslagbare handelswaar. — [[0351 - The Glucose Expert The Only Proven Way To Lose Weight Fast! Health Expert]] `1:26:27`
+- Voedsel is gezond als het de lever beschermt, de darm voedt en de hersenen ondersteunt (Metabolic Matrix), ook als het bewerkt is; voedsel dat geen van de drie doet is gif. Deze drie organen zijn primair omdat herstel ervan de rest herstelt. — [[0351 - The Glucose Expert The Only Proven Way To Lose Weight Fast! Health Expert]] `1:38:02`
+- Twee grote problemen: verlies van vertrouwen in zorg en instanties, en een filosofisch probleem: we maken ultraverwerkt voedsel en aandachtvretende apps en lossen de gevolgen op met medicatie (obesitasmiddelen, ADHD-medicatie, vroeg testosteron). Hoe gemedicaliseerd worden we? — [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]] `31:40`
+- Ongeveer 70% van de producten in Amerikaanse supermarkten heeft toegevoegde suiker, ook in schijnbaar gezonde producten zoals magere yoghurt, omdat suiker smaak en consumptie verhoogt. — [[0370 - The Doctor That Got Banned For Speaking Out “We've Been Lied To About Med]] `1:35:29`
+- Belastingen op sigaretten verlaagden het rokersaandeel in het VK van 50% (1970) naar ongeveer 17%; hij ziet daarin een model voor suiker- en ultrabewerkt-voedselbeleid. — [[0370 - The Doctor That Got Banned For Speaking Out “We've Been Lied To About Med]] `1:37:02`
+- Ultrabewerkt voedsel levert meer dan 50% van de calorieën in het VK en meer dan 60% in de VS; hij noemt minstens 32 aandoeningen die ermee samenhangen. — [[0370 - The Doctor That Got Banned For Speaking Out “We've Been Lied To About Med]] `1:38:05`
+- Hij schat dat het wegnemen van ultrabewerkt voedsel en meer noten, zaden, vette vis, fruit en groenten de jaarlijkse hartziektesterfte wereldwijd binnen een jaar zou kunnen halveren (20 naar 10 miljoen). De cijfers zijn een schatting zonder bron. ⚠️ — [[0370 - The Doctor That Got Banned For Speaking Out “We've Been Lied To About Med]] `1:40:39`
 - Moderne leefomgeving (veel bewerkte koolhydraten, inactiviteit, stress, slechte slaap, blootstelling aan carcinogenen) beschadigt chronisch de mitochondrien bij mensen die genetisch nog paleolithisch zijn; dat verklaart hogere kankerpercentages in rijke landen. — [[0598 - Cancer Researcher The Overlooked Research Cancer Patients Should Know]] `30:27`
 - Besluitvorming hangt af van de prefrontale cortex (de volwassene in de kamer) die de impulsieve amygdala remt; ontsteking verzwakt die controle. Het wereldwijde ultrabewerkte dieet verhoogt ontsteking en dus mogelijk impulsief, eigenbelang-gedreven gedrag. ⚠️ — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `38:15`
 - Verborgen suiker: barbecuesaus en balsamicoglazuur 40 tot 50% suiker, een vetvrije Franse dressing 35%; 'vetvrij' of 'glutenvrij' op het etiket zegt niets over gezondheid. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `47:31`
@@ -109,4 +133,4 @@ afleveringen: 12
 - **Driestappenplan voor de lezer**: Weet wat UPF is. → Doe een audit van wat je regelmatig eet. → Maak bewuste keuzes en breng meer onbewerkt voedsel in. → Draag bij aan systeemverandering. — [[0292 - The Junk Food Doctor This Food Is Worse Than Smoking! & This Diet Prevent]] `1:13:41`
 
 ## Verwant
-[[Exercise]], [[Sleep]], [[Gut microbiome]], [[Intermittent fasting]], [[Circadian rhythm]], [[Ketogenic diet]], [[Depression]], [[Cortisol]], [[Satiety]], [[Insulin resistance]], [[Artificial sweetener]], [[Plant diversity]], [[Fermented food]], [[Protein]], [[Dopamine]]
+[[Exercise]], [[Sleep]], [[Gut microbiome]], [[Insulin resistance]], [[Nutrition]], [[Intermittent fasting]], [[Depression]], [[Cortisol]], [[Satiety]], [[Fiber]], [[Addiction]], [[GLP-1]], [[Mitochondria]], [[Circadian rhythm]], [[Ketogenic diet]]

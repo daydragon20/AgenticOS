@@ -17,4 +17,4 @@ afleveringen: 1
 - De belangrijkste reden dat mensen te weinig slapen is niet dat ze geen blackout-gordijnen of nootropics hebben, maar dat ze niet op tijd naar bed gaan; volwassenen hebben net als kinderen een bedtijd nodig. — [[0249 - No.1 Habit & Procrastination Expert We've Got ADHD Wrong! Break Any Habit]] `32:27`
 
 ## Verwant
-[[Schedule syncing]], [[Psychological safety]], [[Timeboxing]], [[Exposure therapy]], [[Pre-commitment]], [[Sleep]], [[Confidence]], [[Prioritization]], [[Procrastination]], [[Distraction]], [[Reframing the trigger]], [[Traction]], [[Trauma]], [[Ten-minute rule]], [[Locus of control]]
+[[Pre-commitment]], [[Procrastination]], [[Loneliness]], [[Ego depletion]], [[Learned helplessness]], [[Emotion regulation]], [[Distraction]], [[Sunk cost fallacy]], [[Sleep]], [[Exposure therapy]], [[Values]], [[Psychological safety]], [[External triggers]], [[Prioritization]], [[Traction]]

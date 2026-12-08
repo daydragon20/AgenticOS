@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 7
+afleveringen: 10
 ---
 # Muscle mass
 
-*Komt voor in 7 aflevering(en).*
+*Komt voor in 10 aflevering(en).*
 
 ## Hoe gasten het zien
 - Spiermassa bepaalt hoe gezond je oud wordt, los van je gewicht. — [[0218 - The Weight Loss Scientist You've Been LIED To About Calories, Dieting & L]]
@@ -13,6 +13,9 @@ afleveringen: 7
 - Spiermassa als glucoseopslag en buffer tegen kwetsbaarheid op latere leeftijd. — [[0266 - The LIFE-EXTENSION Doctor The ONE thing that's increasing your chance of]]
 - Tot 10-15% verlies in de eerste 10 jaar van de menopauze. — [[0308 - The No.1 Menopause Doctor They’re Lying To You About Menopause! Brand New]]
 - Spiermassa, onafhankelijk van vet, bepaalt hoe gezond je bent op 60-70+. — [[0310 - The Top 7 Belly Fat Burning Hacks For 2024 That Are PROVEN To Work!]]
+- Spier is de 'metabole motor' en de valuta van lang leven; verlies ervan (sarcopenie) leidt tot metabole problemen. — [[0341 - The Longevity Expert The Truth About Ozempic, The Magic Weight Loss Drug]]
+- Elke vorm van snel afvallen kost spiermassa; bij Ozempic kan dit tot 20-30% van de spiermassa zijn bij sommigen. — [[0346 - Ozempic Expert Ozempic Increases This Disease By A Factor Of 9! They're L]]
+- Skeletspier is metabolisch actief, scheidt hormonen af en neemt glucose op via mitochondriën. — [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]]
 - Spier opbouwen (in plaats van gewicht verliezen) is het hoofddoel; ze noemt het 'winnen in plaats van verliezen'. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]]
 
 ## Advies
@@ -20,6 +23,13 @@ afleveringen: 7
 - **Bouw kracht en spiermassa op, met zware weerstandstraining.** — Spieren slaan glucose op, beschermen tegen vallen en kwetsbaarheid. — [[0266 - The LIFE-EXTENSION Doctor The ONE thing that's increasing your chance of]] `1:07:59`
 - **Focus op krachttraining in plaats van afslanken.** — Spiermassa bepaalt longevity, insulinegevoeligheid en botdichtheid; 'strong, not small'. — [[0308 - The No.1 Menopause Doctor They’re Lying To You About Menopause! Brand New]] `28:13`
 - **Blijf weerstandstraining doen, voor spiermassa op latere leeftijd.** — Spiermassa is de beste voorspeller van gezondheid bij ouder worden. — [[0310 - The Top 7 Belly Fat Burning Hacks For 2024 That Are PROVEN To Work!]] `04:43`
+- **Gebruik Ozempic alleen bij echte noodzaak en combineer het met veel eiwit, krachttraining en meting van lichaamssamenstelling.** — Ongeveer de helft van het gewichtsverlies is spier; zonder behoud wordt je metabolisme slechter. — [[0341 - The Longevity Expert The Truth About Ozempic, The Magic Weight Loss Drug]] `33:32`
+- **Eet ten minste 30 gram eiwit per maaltijd en neem bij actieve leefstijl een half tot een gram eiwit per pond lichaamsgewicht per dag.** — Met leeftijd krijg je anabole resistentie; spier is de valuta van lang leven. — [[0341 - The Longevity Expert The Truth About Ozempic, The Magic Weight Loss Drug]] `01:21:09`
+- **Neem de middelen niet bij schildklierkanker in de familie of als je al zorgen hebt over spiermassa.** — Schildklierkanker is een bekend dierrisico en spierverlies is een reëel gevaar. — [[0346 - Ozempic Expert Ozempic Increases This Disease By A Factor Of 9! They're L]] `1:31:17`
+- **Blijf bewegen en sporten, ook al verlies je gewicht met het middel.** — Het geeft 3 jaar levensverlenging en voordelen voor veroudering en mentale gezondheid en beschermt tegen spierverlies. — [[0346 - Ozempic Expert Ozempic Increases This Disease By A Factor Of 9! They're L]] `2:16:16`
+- **Train de benen en billen minstens even hard als de bovenbouw.** — Zelfstandigheid op hoge leeftijd hangt af van beenkracht. — [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]] `38:31`
+- **Til zwaar voor kracht en vermogen.** — Voor longevity en kracht. — [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]] `39:02`
+- **Til zwaar met samengestelde oefeningen.** — Voorkomt dat vrouwen niet voldoende zwaar tillen; je wordt niet opeens enorm gespierd. — [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]] `1:51:02`
 - **Ga niet voor een kleiner getal maar voor meer spier, bot en pees/band-capaciteit.** — Skinny fat (TOFI) vrouwen verliezen bot en spier door angst voor gewichten en lage calorieën. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `13:00`
 - **Til zwaar of dicht bij falen; wees niet bang om bulky te worden.** — 97-98% van de vrouwen kan niet bulken. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `25:04`
 - **Doe ongeveer 10 sets per spiergroep per week, 1-3 herhalingen van falen.** — Dat is voldoende prikkel om te groeien en niet veel. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `35:57`
@@ -43,6 +53,19 @@ afleveringen: 7
 - Spieren en botten functioneren als één eenheid: weinig spiermassa verhoogt het risico op osteoporose sterk; botdichtheid piekt rond 35 jaar en daalt dan, met een grote daling na de menopauze. — [[0308 - The No.1 Menopause Doctor They’re Lying To You About Menopause! Brand New]] `43:51`
 - Voor gezond ouder worden is niet het totale gewicht maar de spiermassa bepalend, los van vet. Daarom moet je weerstandstraining blijven doen op 60-70+. — [[0310 - The Top 7 Belly Fat Burning Hacks For 2024 That Are PROVEN To Work!]] `04:12`
 - Wie diet maar te weinig slaapt verliest 60% van het gewicht als spiermassa en houdt vet vast. — [[0310 - The Top 7 Belly Fat Burning Hacks For 2024 That Are PROVEN To Work!]] `26:09`
+- Bij Ozempic bestaat ongeveer 50% van het verloren gewicht uit spier; spier is je metabole motor, dus je metabolisme is na afvallen trager dan ervoor. ⚠️ — [[0341 - The Longevity Expert The Truth About Ozempic, The Magic Weight Loss Drug]] `33:32`
+- Je hebt balans nodig tussen mTOR-activering (spieropbouw via eiwit) en -remming (vasten); wie te extreem remt, bijvoorbeeld door veganistisch te gaan en weinig te eten, verliest spier. Het werkt als inademen en uitademen. — [[0341 - The Longevity Expert The Truth About Ozempic, The Magic Weight Loss Drug]] `46:58`
+- Spiermassaverlies is een van de 12 risico's: elke vorm van afvallen kost spiermassa; vanaf je 30e verlies je al jaarlijks spiermassa, en te weinig leidt op latere leeftijd tot sarcopenie (vallen, sterfte). Vooral al magere gebruikers lopen risico; mogelijk een 'tijdbom' van fragiele ouderen. Voor sommigen is verlies 20-30% van de spiermassa. — [[0346 - Ozempic Expert Ozempic Increases This Disease By A Factor Of 9! They're L]] `1:18:27`
+- Rond 30 jaar bereiken botten en volgens sommigen spiermassa hun piek; zonder investering gaat het daarna bergaf. Mid-30 tot mid-40 is het kritieke decennium voor baselinelabs, eerste check-ups en beginnen met training. ⚠️ — [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]] `26:31`
+- Zonder dagelijkse investering in mobiliteit daalt spiermassa en VO2 max ongeveer 10% per decennium; het lichaam is als een machine die je onderhoudt. — [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]] `30:12`
+- Skeletspier doet meer dan bewegen: het is metabolisch actief, scheidt hormonen af en is waar mitochondriën glucose uit het bloed omzetten in energie. — [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]] `31:13`
+- Wrights MRI-studie bij masters-atleten (40-85) toonde dat een 70-jarige triatleet bijna dezelfde spierstructuur had als een 40-jarige, terwijl een zittende 74-jarige zwaar vervette spieren en een dikke vetrand (sarcobesity) had. — [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]] `32:16`
+- Er is geen leeftijd waarop het lichaam niet reageert op positieve belasting, maar het vraagt dagelijkse investering; je kunt het niet opsparen. — [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]] `37:28`
+- Consequent gewichtheffen geeft een voorsprong van ongeveer 20 jaar: een 80-jarige die tilt is functioneel net zo sterk als een zittende 60-jarige (gebaseerd op andermans studies). ⚠️ — [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]] `35:23`
+- Voor zelfstandigheid op hoge leeftijd heb je beenkracht nodig: de grootste spieren zitten onder de navel. Train naast kracht ook vermogen (zwaar, weinig herhalingen) in plaats van alleen hypertrofie. — [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]] `38:00`
+- Bouw belasting geleidelijk op: gewrichten dragen 5-10 keer lichaamsgewicht; spier werkt als schokdemper en beschermt de gewrichten. — [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]] `55:03`
+- Richt je niet op gewicht maar op samenstelling (recompositie): calorierestrictie alleen kost 25-50% van het verlies aan spier, en bij terugkeer is de gewichtstoename 80% vet; spier is een glucose-opslag. ⚠️ — [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]] `1:00:45`
+- Klotho (longevity-eiwit) was het hoogst bij 35-50-jarige masters-atleten en bij atleten boven 75, het laagst bij zittende 30-jarigen; spiercontractie stimuleert aanmaak (collega Ambrosio). — [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]] `1:29:17`
 - Het getal op de weegschaal is slechts je verhouding met de zwaartekracht. Waarde van vrouwen zit niet in kleiner worden; de gast wil de focus verleggen van verliezen naar winnen (spier, botdichtheid, pezen/banden). — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `03:36`
 - 97-98% van de vrouwen heeft de hormonale omgeving niet om te 'bulken'; mannen hebben 10-20 keer meer testosteron. Het gevoel van 'dikker' worden aan het begin is zwelling van de spier en een vetlaag erboven. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `25:34`
 - Spier opbouwen kan op meerdere manieren, niet alleen zwaar: meer volume, kortere rust (dichtheid) of dichter bij falen werken ook als progressieve overbelasting. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `30:15`
@@ -50,5 +73,8 @@ afleveringen: 7
 - In een studie met vrouwen (gemiddeld 58 jaar, veel postmenopauzaal) steeg de VO2max in 8 weken sprinttraining met 10%, met mitochondriale verbetering van 69% tegen 49% bij 18-30-jarigen; dus nooit te laat om te beginnen. ⚠️ — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `1:03:02`
 - Pilates bouwt spieruithoudingsvermogen en is goed voor bekkenbodem en houding, maar is niet genoeg voor spiermassa en botbelasting; alleen Pilates kan leiden tot botziekte en verlies van belastbaarheid. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `1:26:13`
 
+## Protocollen
+- **Zwaar tillen voor vrouwen in de overgang**: Samengestelde oefeningen: bench press, pull-down, squats, deadlifts → 4 sets van 4 herhalingen, progressief opbouwen → Accessoire oefeningen: biceps, triceps, lats, delts, 4 sets van 8 — [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]] `1:51:02`
+
 ## Verwant
-[[Intermittent fasting]], [[Protein]], [[Insulin resistance]], [[Sleep]], [[Fiber]], [[Resistance training]], [[Cortisol]], [[Vitamin D]], [[Hormone replacement therapy]], [[Dopamine]], [[Menopause]], [[Sarcopenia]], [[Strength training]], [[Inflammation]], [[Genetics]]
+[[Intermittent fasting]], [[Protein]], [[Insulin resistance]], [[Sarcopenia]], [[Sleep]], [[Fiber]], [[Vitamin D]], [[Menopause]], [[Strength training]], [[Resistance training]], [[Cortisol]], [[Estrogen]], [[Magnesium]], [[Autophagy]], [[Dopamine]]

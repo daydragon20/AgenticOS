@@ -16,4 +16,4 @@ afleveringen: 1
 - We hebben het 'maar' verstopt: ik wil dit maar ook dat. Voorbeeld Jackson Pollock die frontier-kunstenaar én celebrity wilde zijn; toen zijn tweede stijl niet verkocht werd 'maar' luid en eindigde hij tragisch. — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]] `15:35`
 
 ## Verwant
-[[Practice]], [[Cul-de-sac]], [[Purpose]], [[Marketing]], [[Consistency]], [[Loss aversion]], [[Shame]], [[Artificial intelligence]], [[Authenticity]], [[Tension]], [[Sunk cost]], [[Resistance]], [[Imposter syndrome]], [[Traction]], [[The Dip]]
+[[Cul-de-sac]], [[Sunk cost]], [[Purpose]], [[Stuck]], [[Artificial intelligence]], [[Consistency]], [[Smallest viable audience]], [[Authenticity]], [[Perfectionism]], [[Tension]], [[Entanglement]], [[Pick yourself]], [[Traction]], [[Imposter syndrome]], [[Problem versus situation]]

@@ -13,4 +13,4 @@ afleveringen: 1
 - Grote mensen voelen zich nooit tevreden na een prestatie; Frank Lampard voelde bij de Champions League-trofee niets bijzonders. Hij is zelf na grote shows 's nachts laag en leeg. — [[0059 - Eddie Hearn on Selling Matchroom For 5 Billion]] `13:28`
 
 ## Verwant
-[[Passion]], [[Repetition]], [[Mental health]], [[Chaos as stability]], [[Social media]], [[Anxiety]], [[Self-acceptance]], [[Competitiveness]], [[Fear of failure]], [[Short-term focus]], [[Relentlessness]], [[Family business]], [[Deathbed regret]], [[Work-life balance]], [[Success]]
+[[Mental health]], [[Boxing business]], [[Short-term focus]], [[Self-acceptance]], [[Celebrity]], [[Relentlessness]], [[Self-awareness]], [[Parenting]], [[Repetition]], [[Anxiety]], [[Competitiveness]], [[Work-life balance]], [[Fear of failure]], [[Chaos as stability]], [[Family business]]

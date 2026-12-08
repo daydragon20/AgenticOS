@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 15
+afleveringen: 18
 ---
 # Conflict resolution
 
-*Komt voor in 15 aflevering(en).*
+*Komt voor in 18 aflevering(en).*
 
 ## Hoe gasten het zien
 - Samen leren hoe je tegen elkaar zegt dat iemand prikkelbaar is zonder dat de ander in de verdediging schiet. — [[0081 - Ben Fogle - Overcoming My Lifelong Battle With Self-doubt]]
@@ -19,6 +19,9 @@ afleveringen: 15
 - Het vermogen om goed te vechten (pauze, respect, teamgevoel) telt zwaarder dan niet vechten; veel conflicten zijn perpetueel (Gottman). — [[0293 - The Love Expert Why Women Are Addicted To Fk Boys & Why You Should Have A]]
 - Uitgesteld conflict wordt vermenigvuldigd conflict; leg het op tafel en werk het uit tot de bodem. — [[0301 - Doctor Jordan Peterson The NUMBER ONE Reason For Divorce! & The One Small]]
 - Vaardigheid om ergernis uit te spreken; wordeloos begrip verwachten leidt tot sulking. — [[0311 - The Love Expert We've Built A Loveless Society & It's Making Us Depressed]]
+- Vermogen conflicten op te lossen; echte reden achter breuken over geld of ontrouw. — [[0321 - Paul Brunson The 7030 Body Shape Is Scientifically The Most Sexy, The ONE]]
+- Pak gedrag meteen aan, rustig, met vragen in plaats van beschuldigingen, en kijk eerst naar je eigen aandeel. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]]
+- Vrede is niet afwezigheid van conflict maar het vermogen om het vreedzaam op te lossen. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]]
 - Negatieve conflictgedragingen (kritiek, minachting, stonewalling) voorspellen moeilijkere geboortes; validatie keert het gesprek positief. — [[0609 - Testosterone Expert The Truth About DAD BOD & Why Women Find Fathers More]]
 - Conflicten oplossen maakt je lichter en bouwt een steunende gemeenschap. — [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]]
 
@@ -49,6 +52,12 @@ afleveringen: 15
 - **Vraag jezelf eerst: 'heb ik dit al gezegd?'.** — Partners kunnen je gedachten niet lezen; zwijgen leidt tot sulken. — [[0311 - The Love Expert We've Built A Loveless Society & It's Making Us Depressed]] `39:54`
 - **Vraag elkaar tijdens een etentje hoe je elkaar geërgerd hebt.** — Opgeslagen frustratie blokkeert de slaapkamer; kaarsjes en mooi linnengoed lossen dat niet op. — [[0311 - The Love Expert We've Built A Loveless Society & It's Making Us Depressed]] `44:03`
 - **Waarschuw je partner tijdig voor je eigen tekortkomingen en bied snel excuses aan.** — Zelfbewustzijn en prompte excuses zijn het beste wat we kunnen doen. — [[0311 - The Love Expert We've Built A Loveless Society & It's Making Us Depressed]] `34:44`
+- **Bouw conflictoplossing op als fundament voor eerlijkheid.** — Onopgeloste conflicten leren je partner niet eerlijk te zijn. — [[0321 - Paul Brunson The 7030 Body Shape Is Scientifically The Most Sexy, The ONE]] `1:58:26`
+- **Bij gedrag dat je grens overschrijdt, vraag eerst wat jij hebt toegelaten.** — De leider zet de toon; uitstel brengt wrok. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]] `18:39`
+- **Bespreek een fout met een teamlid via open vragen.** — Mensen ontdekken zo vaak zelf wat ze verkeerd deden, en je hoort of je zelf iets bijdraagt. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]] `21:14`
+- **Pauzeer voordat je reageert op kritiek of disrespect.** — Voorkomt een ego-reactie of ten onrechte tolereren. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]] `23:17`
+- **Wissel in een vastgelopen ruzie van rol: noem wat jij fout deed en wat de ander goed deed.** — Doorbreekt wederzijdse aanvallen; binnen vier minuten lachte het stel. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `1:44:23`
+- **Corrigeer in een emotionele discussie niet de feiten van je partner.** — Data hoort bij data, emotie bij emotie. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `1:43:20`
 - **Gebruik de periode vóór de geboorte om met je partner de zorgverdeling uit te werken.** — Anders voelen moeders zich overbelast en vaders buitengesloten; vooraf bespreken voorkomt later conflict. — [[0609 - Testosterone Expert The Truth About DAD BOD & Why Women Find Fathers More]] `1:08:42`
 - **Gebruik validatie bij conflicten met je partner.** — Als je je gehoord voelt, neemt de spanning af; negatieve spiralen werden gelinkt aan moeilijkere geboortes. — [[0609 - Testosterone Expert The Truth About DAD BOD & Why Women Find Fathers More]] `26:29`
 - **Los conflicten op.** — Je voelt je lichter en kunt focussen. — [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]] `1:10:21`
@@ -82,6 +91,18 @@ afleveringen: 15
 - Een gezin is een kleine onderneming en moet zo bestuurd worden: afgesproken tijd en agenda voor problemen. Zonder die zakelijke tijd kom je niet aan spelen toe en komen de problemen op verkeerde momenten boven. — [[0301 - Doctor Jordan Peterson The NUMBER ONE Reason For Divorce! & The One Small]] `52:31`
 - Wordeloos begrip verwachten (romantiek) leidt tot sulken: boos zijn dat de ander je niet begrijpt terwijl je niets zei. Mensen zijn geen gedachtenlezers; de eerste vraag moet zijn 'heb ik het ze verteld?'. — [[0311 - The Love Expert We've Built A Loveless Society & It's Making Us Depressed]] `38:20`
 - Er blijft altijd een klein kind in volwassenen dat zich druk kan maken over kleine dingen (een verplaatst knoopje); dat durven tonen aan je partner is een eer. Schaamte over zulke 'kinderlijke' ergernis houdt frustratie vast. — [[0311 - The Love Expert We've Built A Loveless Society & It's Making Us Depressed]] `44:33`
+- Een relatie is niet het eindpunt maar het begin van het werk; media en Disney-verhalen doen alsof het werk stopt zodra je iemand vindt. Zie het werk als het opdoen van overdraagbare vaardigheden. — [[0321 - Paul Brunson The 7030 Body Shape Is Scientifically The Most Sexy, The ONE]] `24:27`
+- De belangrijkste reden voor breuken is niet geld of ontrouw, maar dat we slechte partners kiezen of de keuze niet zelf maken (vooral heteroseksuele vrouwen die zich laten kiezen). ⚠️ — [[0321 - Paul Brunson The 7030 Body Shape Is Scientifically The Most Sexy, The ONE]] `25:00`
+- Volgens Brunson zijn alleen de dark tetrad en 'geen inspanning' rode vlaggen (weigeren therapie, active listening of vertrouwensoefeningen); eerder vreemdgaan of een strafblad is dat niet per se. ⚠️ — [[0321 - Paul Brunson The 7030 Body Shape Is Scientifically The Most Sexy, The ONE]] `1:55:17`
+- Eerlijkheid in een relatie hangt af van je geschiedenis van conflictoplossing: als conflicten onopgelost blijven, leert je partner niet eerlijk te zijn. Elke goede interactie voegt een laag toe aan het fundament waardoor je later brutaal eerlijk kunt zijn. — [[0321 - Paul Brunson The 7030 Body Shape Is Scientifically The Most Sexy, The ONE]] `1:57:23`
+- Relaties eindigen zelden door één incident maar door honderden kleine haarscheurtjes; contempt begint vaak met de keuze van een partner met wie je weinig gedeelde doelen of waarden hebt. — [[0321 - Paul Brunson The 7030 Body Shape Is Scientifically The Most Sexy, The ONE]] `2:03:42`
+- Bij disrespect of slecht gedrag van een medewerker begin je met de vraag welke standaard jij zelf hebt gezet waardoor dit mogelijk lijkt. De leider bepaalt de toon. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]] `18:39`
+- Grensoverschrijdend gedrag moet direct worden aangepakt. Wie het laat gaan, voelt wrok groeien en de ander corrigeert zichzelf niet; het blijkt dan jouw eigen uitstel. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]] `20:11`
+- Conflict kan zonder stemverheffing: zie het als competitie of debat zoals in de Cabinet Room van het Witte Huis, waar bewindslieden elkaars ideeen betwistten. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]] `20:43`
+- Controleer of het echt om disrespect gaat of om je eigen ego dat zich gekwetst voelt; vaak zeggen mensen niets uit angst iemand te kwetsen, en dat is erger. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]] `22:15`
+- Bij een mistrap: pauzeer (ook al is je eerste reactie aanvallend), houd een poker face, en vraag de ander te vertellen wat er gebeurde. Mensen ontdekken tijdens het vertellen vaak zelf wat ze fout deden. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]] `23:47`
+- Om met iemand te kunnen debatteren moet je een kring hebben van mensen met een stevig ego, die tegenspraak kunnen verdragen zonder gekwetst te raken. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]] `36:41`
+- Vaardigheden die je op het werk leert werken door in relaties en gemeenschappen; wereldvrede is het vermogen conflicten vreedzaam op te lossen. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `1:37:04`
 - In een studie van eerste-keer-koppels die tijdens de zwangerschap negatiever ruzieden, kregen de moeders later medisch complexere bevallingen en beoordeelden ze de geboorte als stressvoller. — [[0609 - Testosterone Expert The Truth About DAD BOD & Why Women Find Fathers More]] `23:25`
 - De schadelijke gedragingen zijn kritiek, minachting en stonewalling; een 'magisch ingrediënt' dat negatief naar positief omzet is validatie. Voel je je gehoord, dan verdwijnt de wind uit je zeilen. — [[0609 - Testosterone Expert The Truth About DAD BOD & Why Women Find Fathers More]] `26:29`
 - Conflicten oplossen maakt je lichter en bouwt een gemeenschap die elkaar steunt in plaats van ondermijnt. — [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]] `1:10:21`
@@ -98,6 +119,9 @@ afleveringen: 15
 - **Sterfbed-test voor ruzies**: Merk op dat je in een ruzie of beef zit. → Vraag je af of deze beef er op je sterfbed toe doet. → Bel de ander direct op en maak het goed. — [[0290 - Jada Pinkett Smith (EXCLUSIVE) “I just wanted to stay ALIVE until 4pm!”,]] `01:02:07`
 - **Gesprek bij relatieconflict**: Spreek vooraf een moment af, niet bij honger of vermoeidheid → Laat de ander alle zorgen uitspreken zonder te onderbreken → Stel vragen tot het probleem gespecificeerd is → Vraag wat de ander wil dat je zegt en probeer het → Onderhandel een nieuwe aanpak en straf eerste pogingen niet — [[0301 - Doctor Jordan Peterson The NUMBER ONE Reason For Divorce! & The One Small]] `49:24`
 - **Ergernis-diner**: Plan een diner met je partner → Spreek af dat jullie elkaar vragen hoe je elkaar geërgerd hebt → Laat ook kleine, 'belachelijke' ergernissen toe → Reageer zacht, niet met 'ben je gek?' — [[0311 - The Love Expert We've Built A Loveless Society & It's Making Us Depressed]] `44:03`
+- **Vijf kernkwaliteiten van een partner**: Beoordeel of de ander emotioneel fit is (stabiel, lage neuroticisme, emotioneel intelligent) → Zoek een moedige visie: iemand die ergens naartoe werkt → Zoek veerkrachtige vindingrijkheid: terugveren na tegenslag → Zoek open-mindedness en nieuwsgierigheid: echte interesse in jou → Zoek meelevende ondersteuning: iemand die er is als jij valt → Controleer ook fysieke aantrekking, gedeelde relatiedoelen en conflictoplossing — [[0321 - Paul Brunson The 7030 Body Shape Is Scientifically The Most Sexy, The ONE]] `1:42:13`
+- **Gesprek met een teamlid dat een fout maakte**: Vraag jezelf eerst welke standaard jij hebt gezet. → Pauzeer en houd een poker face, ook als je boos bent. → Zeg wat er gebeurde en vraag: vertel me hoe het ging, wat dacht je? → Laat de ander uitpraten zonder te oordelen. → Vraag of er iets is wat jij kunt doen om zijn werk beter te laten gaan. → Geef zelf het voorbeeld door eigen fouten toe te geven. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]] `23:47`
+- **Reverse argument reset**: Merk op dat de ruzie een lose-lose is (ik had gelijk, jij ongelijk) → Onderbreek en zeg dat je nieuwe regels maakt → Ga eerst: vertel wat jij fout deed en wat de ander goed deed → Vraag de ander hetzelfde te doen → Hou het kort; binnen enkele minuten verandert de toon — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `1:44:23`
 
 ## Verwant
-[[Resilience]], [[Attachment style]], [[Authenticity]], [[Anxiety]], [[Self-awareness]], [[Therapy]], [[Purpose]], [[Grief]], [[Mental health]], [[Communication]], [[Honesty]], [[Active listening]], [[Trauma]], [[Addiction]], [[Entrepreneurship]]
+[[Resilience]], [[Attachment style]], [[Active listening]], [[Therapy]], [[Authenticity]], [[Anxiety]], [[Mental health]], [[Communication]], [[Leadership]], [[Trauma]], [[Addiction]], [[Self-awareness]], [[Friendship]], [[Purpose]], [[Honesty]]

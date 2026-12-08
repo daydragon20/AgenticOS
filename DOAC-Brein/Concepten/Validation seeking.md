@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 9
+afleveringen: 10
 ---
 # Validation seeking
 
-*Komt voor in 9 aflevering(en).*
+*Komt voor in 10 aflevering(en).*
 
 ## Hoe gasten het zien
 - Wat je als kind invalideerde, zoek je als volwassene bij anderen; volgens Steven drijft dit extrinsieke doelen. — [[0056 - Why We're Getting More Depressed, Anxious and Lonely]]
@@ -15,6 +15,7 @@ afleveringen: 9
 - De behoefte aan erkenning van buiten dreef hem; mensen met die drang bereiken succes maar kunnen er het slechtst mee omgaan. — [[0221 - Richard Hammond The heartbreaking conversation that I am STILL avoiding!]]
 - De behoefte om door anderen bevestigd te worden, die bij Cole zowel narcistische pieken als zelfhaat veroorzaakt; hij zet zijn beste werk neer ertussenin. — [[0229 - Cole Sprouse My Narcissistic Mum Sacrificed My Childhood For Fame!]]
 - Likes en views als doel vervangen intrinsieke motivatie; bescherm kinderen ertegen. — [[0306 - Casey Neistat (The Untold Story) I was a homeless dad at 15 & had $200k d]]
+- Behoefte aan bevestiging van anderen dreef haar maar hield haar ook terug en maakte haar niet gelukkig. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]]
 
 ## Advies
 - **Lees geen reviews en reacties en zoek geen validatie op social media.** — Het brein concentreert zich op de ene vijandige reactie en bevestigt die; het maakt je niet functioneler. — [[0109 - Russell Howard How To Laugh Through Fear, Anxiety & Imposter Syndrome]] `35:47`
@@ -22,6 +23,7 @@ afleveringen: 9
 - **Probeer niet beroemd te willen worden.** — Roem betekent vooral aandacht in de trein; wie ernaar hunkert, kan er het slechtst mee omgaan. — [[0221 - Richard Hammond The heartbreaking conversation that I am STILL avoiding!]] `15:01`
 - **Probeer de behoefte weg te nemen in plaats van die te voeden.** — Zo kun je succes beter aan als je het krijgt. — [[0221 - Richard Hammond The heartbreaking conversation that I am STILL avoiding!]] `13:58`
 - **Bescherm je kinderen tegen views en likes.** — Anders leren ze valideren op likes in plaats van maken uit intrinsieke motivatie; sociale media beschadigen mentale gezondheid. — [[0306 - Casey Neistat (The Untold Story) I was a homeless dad at 15 & had $200k d]] `52:15`
+- **Stop met dagelijks reacties en tags op sociale media controleren als je er emotioneel afhankelijk van bent.** — Ze gaf er te veel waarde aan voor haar emotionele toestand; het hielp haar los te komen van externe bevestiging. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]] `1:11:18`
 
 ## Inzichten
 - Wat je als kind invalideerde (laag zelfwaardegevoel, gebrek aan genegenheid of erbij horen), zoek je als volwassene via externe validatie. Zijn faalbeeld als kind (niet waardig zijn) werd zijn succesbeeld (extern waardig lijken), dus kocht hij auto's, champagne en pronkte hij op sociale media. — [[0056 - Why We're Getting More Depressed, Anxious and Lonely]] `30:54`
@@ -48,6 +50,11 @@ afleveringen: 9
 - Cole voelde zich als kind vooral gewaardeerd via werk, waardoor hij een workaholic werd die zich slecht voelt als hij niet werkt. Die werkethiek blijft hem tot nu toe vormen. — [[0229 - Cole Sprouse My Narcissistic Mum Sacrificed My Childhood For Fame!]] `04:11`
 - Cole beweegt tussen narcisme en zelfhaat en doet zijn beste werk daar tussenin; zijn spiraal bij kritiek komt neer op de neiging weg te lopen en zijn verlangens niet hardop te zeggen. — [[0229 - Cole Sprouse My Narcissistic Mum Sacrificed My Childhood For Fame!]] `21:15`
 - Zijn dochter van acht mag video's maken maar niet delen en heeft een account zonder volgers; ouders volgen het niet, zodat ze niet leert dat likes de reden zijn. Hij maakt zich zorgen over sociale media voor kinderen: mentale gezondheid en eetstoornissen. — [[0306 - Casey Neistat (The Untold Story) I was a homeless dad at 15 & had $200k d]] `52:15`
+- Haar drijfveer van validatie en 'chip op de schouder' hielp haar maar was niet vol te houden voor geluk. Tim Grover zei dat de donkere en lichte kant verbonden zijn: trauma schept de grootheid die we zien. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]] `26:40`
+- Na de dood van haar vader verzamelde ze coaches als vaderfiguren, op zoek naar validatie; die zijn nooit zo goed als het origineel. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]] `44:52`
+- Na de nederlaag tegen Holm voelde ze zich 'zielverpletterend' vernederd: veel mensen die ze vrienden noemde keerden zich tegen haar. Het liet haar zien wie echte vrienden zijn en dat uiterlijke bevestiging niet echt geluk is; ze beschouwt het later als bevrijding. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]] `52:39`
+- Haar moeder zei dat het alleen belangrijk is dat je zelf weet dat je de beste bent; Ronda raakte dat kwijt toen de mening van anderen belangrijker werd en vindt het terugkeren naar die houding het beste wat haar kon overkomen. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]] `57:23`
+- Na haar eerste verlies stopte ze cold turkey met het dagelijks lezen van reacties en tags, omdat ze te veel emotionele waarde aan de internetreacties hechtte. Een publiek bij wrestling is als een live commentaarsectie, en ze was gelukkigst als heel (de slechterik) die het publiek niet probeerde te behagen. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]] `1:11:18`
 
 ## Verwant
-[[Parenting]], [[Authenticity]], [[Anxiety]], [[Self-awareness]], [[Happiness]], [[Mindfulness]], [[Social media]], [[Imposter syndrome]], [[Purpose]], [[Motivation]], [[Insecurity]], [[Self-esteem]], [[Privilege]], [[Communication]], [[Therapy]]
+[[Parenting]], [[Authenticity]], [[Self-awareness]], [[Anxiety]], [[Happiness]], [[Social media]], [[Mindfulness]], [[Boundaries]], [[Therapy]], [[Creativity]], [[Imposter syndrome]], [[Purpose]], [[Insecurity]], [[Motivation]], [[Depression]]

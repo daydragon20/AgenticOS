@@ -17,4 +17,4 @@ afleveringen: 1
 - Studies tonen volgens Shetty dat we geen goede beslissingen nemen na seks en dat seks gevoelens voor een partner herprogrammeert; daarom kan het helpen in nieuwe relaties de seks uit te stellen. ⚠️ — [[0217 - Jay Shetty 8 Rules For Perfect Love & Amazing Sex!]] `1:57:25`
 
 ## Verwant
-[[Ego]], [[Vulnerability]], [[Relaties]], [[Boundaries]], [[Pornography]], [[Role model]], [[Empathy]], [[Dharma]], [[Intimacy]], [[Fixer and project roles]], [[Long-distance relationship]], [[Spiritualiteit]], [[Pyramid of intimacy]], [[Delayed gratification]], [[Paradox of choice]]
+[[Fixer and project roles]], [[Paradox of choice]], [[Coaching]], [[Long-distance relationship]], [[Ego]], [[Four pursuits of life]], [[Boundaries]], [[Pornography]], [[Quality time]], [[Self-sacrifice]], [[Delayed gratification]], [[Spiritualiteit]], [[Relaties]], [[Self-reflection]], [[Intimacy]]

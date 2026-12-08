@@ -17,4 +17,4 @@ afleveringen: 1
 - Betty Crocker-cakemix verkocht pas goed toen er 'voeg een ei toe' bij kwam: wat meer moeite liet het voelen als echt koken. Rory merkt zelf op dat dit niet academisch robuust is getest; de les is dat het contra-intuïtieve soms beter is. ⚠️ — [[0165 - The Marketing Secrets Apple & Tesla Always Use Rory Sutherland]] `11:26`
 
 ## Verwant
-[[Customer service]], [[Personal branding]], [[Game theory]], [[Customer need]], [[Price elasticity]], [[Data]], [[Brand building]], [[Counter-signaling]], [[Placebo effect]], [[Career]], [[Scarcity]], [[Innovation]], [[Psychological moonshot]], [[Reciprocity]], [[Communication skills]]
+[[Adoption curve]], [[Customer service]], [[Innovation]], [[Perceived value]], [[Brand building]], [[Counter-signaling]], [[Friction]], [[Uncertainty]], [[Communication skills]], [[Serendipity]], [[Self-awareness]], [[Storytelling]], [[Scarcity]], [[Personal branding]], [[Novelty]]

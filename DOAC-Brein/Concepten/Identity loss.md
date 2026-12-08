@@ -14,4 +14,4 @@ afleveringen: 1
 - Niets, ook vaderschap niet, vult de leegte die vechten achterliet; het analistenwerk komt volgens hem op ± 20% van dat gevoel. — [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]] `55:05`
 
 ## Verwant
-[[Codependency]], [[Purpose]], [[Accountability]], [[Athlete retirement]], [[Therapy]], [[Financial planning]], [[Gambling]], [[Honesty in relationships]], [[Public shame]], [[Humility]], [[Alcohol addiction]], [[Childhood trauma]], [[CTE]], [[Philanthropy]], [[Legacy]]
+[[Purpose]], [[Philanthropy]], [[CTE]], [[Relationship support]], [[Athlete retirement]], [[Absent father]], [[Childhood trauma]], [[Resilience]], [[Humility]], [[Impulsivity]], [[Gambling]], [[Accountability]], [[Alcohol addiction]], [[Therapy]], [[Public shame]]

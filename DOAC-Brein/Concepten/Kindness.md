@@ -31,4 +31,4 @@ afleveringen: 4
 - Na een dip door covid besefte ze dat een bedrijf geld moet verdienen en dat je anders mensen moet laten gaan. Om vriendelijk te kunnen zijn voor iedereen moet je dus een presterend team zijn. — [[0253 - A Billion dollar NIGHTMARE! The Disturbing Drama Behind The Scenes Of A B]] `29:39`
 
 ## Verwant
-[[Company culture]], [[Leadership]], [[Work-life balance]], [[Hiring]], [[Entrepreneurship]], [[Resilience]], [[Regret]], [[Gratitude]], [[Mental health]], [[Innovation]], [[Social media]], [[Imposter syndrome]], [[Stress]], [[Relationships]], [[Depression]]
+[[Company culture]], [[Leadership]], [[Work-life balance]], [[Resilience]], [[Entrepreneurship]], [[Regret]], [[Hiring]], [[Mental health]], [[Innovation]], [[Relationships]], [[Loneliness]], [[Imposter syndrome]], [[Depression]], [[Gratitude]], [[Stress]]

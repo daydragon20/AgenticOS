@@ -19,4 +19,4 @@ afleveringen: 3
 - Fooien in fiches in plaats van contant geld maakt mensen royaal; een token is geen 'echt geld' en verlaagt de pijn van uitgeven. — [[0273 - How I Manipulated The World's Richest Men “They Lost $100 Million In One]] `10:49`
 
 ## Verwant
-[[Purpose]], [[Trust]], [[Relationships]], [[Rest]], [[Ego]], [[Autonomy]], [[Mindfulness]], [[Self-esteem]], [[Entrepreneurship]], [[Trauma]], [[Delegation]], [[Motivation]], [[Emotional regulation]], [[Work-life balance]], [[Parenting]]
+[[Purpose]], [[Relationships]], [[Trust]], [[Emotional regulation]], [[Mindfulness]], [[Delegation]], [[Ego]], [[Exercise]], [[Motivation]], [[Parenting]], [[Trauma]], [[Autonomy]], [[Work-life balance]], [[Entrepreneurship]], [[Self-esteem]]

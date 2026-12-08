@@ -24,4 +24,4 @@ afleveringen: 2
 - Ze gelooft in de 10.000-uurstheorie voor meesterschap. ⚠️ — [[0264 - Rita Ora “I Lived With Constant Anxiety”…After Being Signed By Jay-Z At 1]] `38:06`
 
 ## Verwant
-[[Therapy]], [[Exercise]], [[Meaning]], [[Art]], [[Flow state]], [[Bipolar disorder]], [[Free will]], [[Social media]], [[Self-identity]], [[Prosopagnosia]], [[Acting]], [[Creativiteit]], [[Chronic illness]], [[Free speech]], [[Mania]]
+[[Exercise]], [[Therapy]], [[Gold medal depression]], [[Free speech]], [[Chronic illness]], [[Bipolar disorder]], [[Friendship]], [[Self-identity]], [[Art]], [[Medication]], [[Free will]], [[Happiness]], [[Depression]], [[Mania]], [[Addiction]]

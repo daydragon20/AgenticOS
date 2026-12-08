@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 13
+afleveringen: 17
 ---
 # Intuition
 
-*Komt voor in 13 aflevering(en).*
+*Komt voor in 17 aflevering(en).*
 
 ## Hoe gasten het zien
 - Het diepe gevoel dat iets klopt of niet; Portas' grootste fouten kwamen door intuïtie negeren ten gunste van logica en data. — [[0085 - Mary Portas - How To Stop Living A Life That Isn't True To You]]
@@ -18,6 +18,9 @@ afleveringen: 13
 - Luisteren naar het innerlijk kompas (de vraag 'hoe voel ik me echt?') in plaats van naar de verwachtingen van anderen. — [[0254 - How To TRANSFORM Your Life At Any Moment The Alcoholic Lawyer That Became]]
 - Een innerlijke stem die je als een spier moet trainen; wie hem blijft negeren, hoort hem steeds zachter. Saint John vertrouwt hem honderd procent. — [[0271 - CMO Of Netflix, Uber & Apple! Work Life Balance Is BAD Advice! I Lost My]]
 - Onbewust opgeslagen levenservaring in het zenuwstelsel en de darmneuronen, gevormd via Hebbiaans leren. — [[0284 - No.1 Neuroscientist Why You Should Always Look Into Someone’s Left Eye! &]]
+- Volgens de gast 'je gut' is gebaseerd op emotie en meestal onjuist; wantrouw het. — [[0330 - CIA Spy Leave The USA Before 2030!, Why You Shouldn't Trust Your Gut!, I]]
+- Zijn carriere steunde op vertrouwen in zijn gevoel voor wat het publiek wil, ook als anderen dat gek vonden. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]]
+- Het onderbuikgevoel (bijvoorbeeld de ick) als evolutionair afgestemd waarschuwingssysteem. — [[0361 - Casual Sex Is Almost Always Dangerous For Women! This Is What Casual Sex]]
 - De innerlijke 'knowingness' of antenne die zegt wat goed voor jou is; hij stelt dat die roest als je jezelf niet vertrouwt en groeit als je hem gebruikt. — [[0617 - How Do You Know When Your Art Is Actually Finished]]
 
 ## Advies
@@ -38,6 +41,10 @@ afleveringen: 13
 - **Sluit vrede met wie je bent en onderzoek wat je liefhebt (advies aan zijn 18-jarige zelf).** — Je hoeft liefde niet te verdienen; je innerlijke drijfveer is de beste gids. — [[0254 - How To TRANSFORM Your Life At Any Moment The Alcoholic Lawyer That Became]] `1:38:37`
 - **Train je intuïtie als een spier en volg hem, ook tegen advies in.** — Wie hem blijft dissen, hoort hem steeds minder; haar eigen carrièrestappen kwamen elke keer uit intuïtie, niet uit logica. — [[0271 - CMO Of Netflix, Uber & Apple! Work Life Balance Is BAD Advice! I Lost My]] `22:18`
 - **Vraag niet iedereen om raad bij een keuze, ga naar binnen.** — Anderen leven jouw leven niet en hebben je context niet. — [[0271 - CMO Of Netflix, Uber & Apple! Work Life Balance Is BAD Advice! I Lost My]] `21:14`
+- **Wantrouw je emoties zodra je ze voelt en neem eerst een pauze.** — Emoties zijn meestal fout, perceptie is subjectief. — [[0330 - CIA Spy Leave The USA Before 2030!, Why You Shouldn't Trust Your Gut!, I]] `1:03:15`
+- **Neem je intuïtie en lichaamssignalen serieus.** — Als je de taal kent kun je stress er snel mee aanpakken. — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `59:52`
+- **Neem geen belangrijke beslissing op ego.** — Het is vaak je ego dat zegt: het is mijn idee, dus het moet werken. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `1:26:54`
+- **Luister naar je onderbuikgevoel en negeer slechte vibes op een date of bij onbekenden.** — Intuïtie is evolutionair afgestemd; je onbewuste ziet signalen die je bewuste brein mist (verhaal uit The Gift of Fear). — [[0361 - Casual Sex Is Almost Always Dangerous For Women! This Is What Casual Sex]] `34:22`
 - **Gebruik de smaaktest: welke van twee dingen vind ik zelf beter?** — Zelfvertrouwen in eigen smaak is de basis van oorspronkelijk werk. — [[0617 - How Do You Know When Your Art Is Actually Finished]] `47:10`
 - **Gebruik je intuïtie zo vaak mogelijk, ook bij kleine keuzes.** — Zelfvertrouwen groeit door gebruik en roest als je niet luistert. — [[0617 - How Do You Know When Your Art Is Actually Finished]] `1:24:06`
 
@@ -83,6 +90,13 @@ afleveringen: 13
 - Er is geen vast pad naar een carrière als de hare; luister naar je intuïtie, doe waar je goed in bent, en wees niet iemand anders, want de grootste versie is de beste versie van jezelf. — [[0271 - CMO Of Netflix, Uber & Apple! Work Life Balance Is BAD Advice! I Lost My]] `1:31:30`
 - Ze zag ondanks uitgebreide screening (vetting, bankmedewerkers op de loonlijst) bij Russisch-Amerikaanse zakenmannen al dat er iets niet klopte; ze bleken verwikkeld in de grootste verzekeringsfraude van New York. — [[0273 - How I Manipulated The World's Richest Men “They Lost $100 Million In One]] `48:17`
 - Intuitie is onbewust opgeslagen levenservaring: wijsheid verschuift via herhaling van de cortex naar het limbisch systeem, de hersenstam, het ruggenmerg en de darmzenuwen, vandaar gut instinct. ⚠️ — [[0284 - No.1 Neuroscientist Why You Should Always Look Into Someone’s Left Eye! &]] `37:29`
+- Vertrouw je onderbuik niet: die is gebaseerd op emotie en liegt meestal. Je vriend(in) gaat je niet dumpen, niemand let op de puist op je neus; kies de grotere kans, die je alleen via perspectief kent. ⚠️ — [[0330 - CIA Spy Leave The USA Before 2030!, Why You Shouldn't Trust Your Gut!, I]] `1:03:15`
+- Je kunt stress vier kanten op voelen, elk met een eigen taal: je hoofd praat voortdurend maar vertelt zelden de waarheid; emoties zeggen altijd de waarheid maar zijn subtiele mengsels die we leren negeren; het lichaam spreekt in pijntjes en kwalen; de geest/spirit via intuïtie. — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `59:20`
+- Hij begon te vroeg een eigen bedrijf tegen zijn gevoel in en dat mislukte (kantoor in een parkeergarage); zijn buikgevoel had hem gewaarschuwd. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `25:36`
+- Wat voor jou logisch is, lijkt anderen gek; zijn baas smeekte hem op haar knieen het wrestlingalbum niet te maken, maar het stond in 28 landen op nummer 1. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `52:17`
+- Vertrouw op je gevoel en doe onconventionele dingen; tv bleek een krachtig middel om vraag te creeren. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `56:59`
+- Het is een valkuil als ego (maar het is mijn idee) wint van je gevoel dat iets niet werkt; soms moet je eerder stoppen. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `1:26:54`
+- Het onderbuikgevoel (de ick, vibes) is volgens Perry vaak een evolutionair afgestemd waarschuwingssysteem; vrouwen wijzen gevaarlijke straten aan die overeenkomen met echte misdaadcijfers zonder die statistieken te kennen. Het negeren van slechte vibes is gevaarlijk (verhaal uit The Gift of Fear). — [[0361 - Casual Sex Is Almost Always Dangerous For Women! This Is What Casual Sex]] `34:22`
 - 'Onverdedigbaar' werk is goed: je moet iets maken dat je niet met redenen kunt verklaren. Redenering is een klein deel van hoe beslissingen ontstaan; intuïtie en openheid voor leiding spelen een grotere rol. — [[0617 - How Do You Know When Your Art Is Actually Finished]] `04:07`
 - Rubin wees The Strokes twee keer af omdat hij geen weg erin zag; de derde keer hoorde hij in een demo van 20 seconden op een spraakbericht wat het kon worden. Hij herkent dat aan 'knowingness': vooroverleunen, opnieuw willen luisteren en nieuwsgierig worden. — [[0617 - How Do You Know When Your Art Is Actually Finished]] `49:13`
 - Rubin stelt geen doelen en maakt geen plannen; zijn huis in Malibu brandde af en dat bewees hem dat onbestendigheid echt is. Hij rijdt als het ware zonder routeplanner en gelooft dat het onmogelijke regelmatig mogelijk wordt. — [[0617 - How Do You Know When Your Art Is Actually Finished]] `51:18`
@@ -95,4 +109,4 @@ afleveringen: 13
 - **Een sessie waarin je voelt of iets kan werken (Rubins tegen-scherm test)**: Luister of lees het werk en let op het gevoel: leun je naar voren of leun je terug → Wil je het opnieuw horen en word je nieuwsgierig? → Speel het aan een vriend en kijk of het hem raakt → Als een eerste schets of demo het goed doet, bewaar die voor je het groot gaat uitwerken — [[0617 - How Do You Know When Your Art Is Actually Finished]] `50:47`
 
 ## Verwant
-[[Authenticity]], [[Creativity]], [[Resilience]], [[Burnout]], [[Purpose]], [[Identity]], [[Leadership]], [[Mental health]], [[Parenting]], [[Self-worth]], [[Meditation]], [[Grief]], [[Boundaries]], [[Work-life balance]], [[Relationship]]
+[[Parenting]], [[Authenticity]], [[Creativity]], [[Resilience]], [[Burnout]], [[Entrepreneurship]], [[Mental health]], [[Purpose]], [[Grief]], [[Work-life balance]], [[Identity]], [[Boundaries]], [[Leadership]], [[Fame]], [[Depression]]

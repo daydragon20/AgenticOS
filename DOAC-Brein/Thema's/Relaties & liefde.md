@@ -3,10 +3,10 @@ type: thema
 ---
 # Relaties & liefde
 
-98 afleveringen.
+115 afleveringen.
 
 ## Kernconcepten
-[[Resilience]], [[Authenticity]], [[Loneliness]], [[Vulnerability]], [[Trauma]], [[Anxiety]], [[Imposter syndrome]], [[Grief]], [[Social media]], [[Therapy]], [[Self-awareness]], [[Work-life balance]], [[Gratitude]], [[Addiction]], [[Parenting]], [[Purpose]], [[Depression]], [[Active listening]], [[Attachment style]], [[People pleasing]], [[Mental health]], [[Conflict resolution]], [[Leadership]], [[Intimacy]], [[Boundaries]], [[Happiness]], [[Meditation]], [[Relationship]], [[Burnout]], [[Forgiveness]], [[Empathy]], [[Identity]], [[Ego]], [[Marriage]], [[Hedonic adaptation]], [[Perfectionism]], [[Sleep]], [[Relationships]], [[Mindfulness]], [[Self-worth]]
+[[Loneliness]], [[Authenticity]], [[Resilience]], [[Vulnerability]], [[Trauma]], [[Social media]], [[Grief]], [[Anxiety]], [[Therapy]], [[Self-awareness]], [[Imposter syndrome]], [[Addiction]], [[Parenting]], [[Active listening]], [[Attachment style]], [[Gratitude]], [[Work-life balance]], [[Purpose]], [[Depression]], [[Conflict resolution]], [[Leadership]], [[Empathy]], [[People pleasing]], [[Mental health]], [[Marriage]], [[Boundaries]], [[Stress]], [[Meditation]], [[Burnout]], [[Sleep]], [[Intimacy]], [[Mindfulness]], [[Happiness]], [[Relationship]], [[Forgiveness]], [[Ego]], [[Pornography]], [[Identity]], [[Dopamine]], [[Emotional regulation]]
 
 ## Afleveringen
 - [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]]
@@ -20,6 +20,23 @@ type: thema
 - [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]]
 - [[0588 - Archaeology WARNING They Secretly Found Antarctica 300 Years Before Us -]]
 - [[0583 - Bruno Fernandes Roy Keane Twisted My Words. They Offered Me £200M, I Said]]
+- [[0366 - The Gender Expert Men Are Emotionally Dependent On Women & We're Treating]]
+- [[0361 - Casual Sex Is Almost Always Dangerous For Women! This Is What Casual Sex]]
+- [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]]
+- [[0356 - The Pregnancy Doctor Pregnancy Halves Every Year After 32! If You Want 2+]]
+- [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]]
+- [[0352 - The Divorce Expert 86% of People Who Divorce Remarry! Why Sex Is Causing]]
+- [[0347 - Russ Cook (Hardest Geezer) I Haven't Told The Whole Truth About Africa!,]]
+- [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]]
+- [[0338 - The Better-Sex Doctor The Link Between Masturbating & Prostate Cancer! Th]]
+- [[0337 - The Gottman Doctors Women Tend to Be More Unhappily Married, 96% Of Non-C]]
+- [[0334 - The Manipulation Expert You're Being Manipulated!, Use Jealousy To Manipu]]
+- [[0332 - The Relationship Therapist This Statistically Is The Best Age To Get Marr]]
+- [[0331 - The Male Psychology Doctor “There Is A Crisis Going On With Men!, “We’ve]]
+- [[0329 - The Narcissism Doctor 1 In 6 People Are Narcissists!, Are Narcissists Bet]]
+- [[0326 - The Orgasm Expert Women Don’t Like Penetrative Sex As Much As Men! This I]]
+- [[0325 - Hinge Dating App CEO Everyone Said Hinge Was A TERRIBLE idea! The 7 Love]]
+- [[0321 - Paul Brunson The 7030 Body Shape Is Scientifically The Most Sexy, The ONE]]
 - [[0317 - No. 1 Happiness Expert If Your Friends Get Divorced So Will You! Single F]]
 - [[0311 - The Love Expert We've Built A Loveless Society & It's Making Us Depressed]]
 - [[0305 - Esther Perel (Love & Sex Expert) Why Men Love Porn More Than Their Partne]]

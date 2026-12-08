@@ -13,4 +13,4 @@ afleveringen: 1
 - Hanauer: de marginal productivity theory (je loon weerspiegelt je waarde) is bedacht door John Bates Clark in opdracht van J.P. Morgan om arbeiders ervan te overtuigen dat hun loon eerlijk is, zodat ze niet in opstand zouden komen. In werkelijkheid hangt je loon af van je onderhandelingsmacht. ⚠️ — [[0587 - Death of the Middle Class Billionaire vs Entrepreneur DEBATE - Daniel Pri]] `17:11`
 
 ## Verwant
-[[Baby bond]], [[Competition]], [[Regulation trade-offs]], [[Bargaining power]], [[K-shaped economy]], [[Hiring]], [[Middle class]], [[Sovereign wealth fund]], [[Artificial intelligence]], [[Innovation]], [[Monopoly]], [[Personal agency]], [[Ergodicity]], [[Human flourishing]], [[Universal basic income]]
+[[Competition]], [[Optionality]], [[Innovation]], [[Artificial intelligence]], [[Baby bond]], [[K-shaped economy]], [[Sovereign wealth fund]], [[Minimum wage]], [[Bargaining power]], [[Ownership]], [[Automation]], [[Regulation trade-offs]], [[Compound interest]], [[Privilege]], [[Neoliberalism]]

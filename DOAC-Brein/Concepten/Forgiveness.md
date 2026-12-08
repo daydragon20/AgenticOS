@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 26
+afleveringen: 27
 ---
 # Forgiveness
 
-*Komt voor in 26 aflevering(en).*
+*Komt voor in 27 aflevering(en).*
 
 ## Hoe gasten het zien
 - Vergeven is de gevangene laten gaan en beseffen dat jij die gevangene was; wrok weegt vooral jezelf. — [[0002 - E2 Happiness, Meditation & Weird Wins]]
@@ -41,6 +41,7 @@ afleveringen: 26
 - **Vergeef iemand met de vier stappen van Worthington: herinner, empathiseer, geef vergeving als geschenk, committeer.** — Wrok is als gif drinken; je krijgt meer controle over je geluk. — [[0236 - Doctor & Therapist To The Worlds Superstars Justin Bieber, Miley Cyrus &]] `38:40`
 - **Kies bewust om te vergeven en gesprekken te voeren als het einde nadert.** — Vergeving gebeurt niet automatisch bij finaliteit. — [[0271 - CMO Of Netflix, Uber & Apple! Work Life Balance Is BAD Advice! I Lost My]] `1:16:17`
 - **Vergeef mensen die je gekwetst hebben, vooral voor je eigen bestwil.** — Wrok schaadt vooral jezelf; de ander is je vaak vergeten. — [[0281 - Ashley Walters (Top Boy) Me & Kano Didn't Have The Greatest Time!. The Un]] `1:03:59`
+- **Maak een lijst van mensen die je hebt benadeeld en bied je excuses aan.** — Het is moeilijk maar nodig om over de drempel van herstel heen te komen; Tim bedoelt ook jezelf en anderen vergeven. — [[0339 - Tim Dillon (Comedian) The Boomers Are A Selfish Generation!. Gen Z Has Ex]] `27:28`
 - **Vergeef wie je pijn deed, ook in je hoofd en indien mogelijk face to face.** — Een wrok is een last op jezelf en houdt je tegen om grote dingen te bereiken. — [[0618 - Druski They're Lying To You About Overnight Success!]] `17:05`
 - **Vergeef mensen die je pijn deden, voor jezelf.** — Het maakt het leven makkelijker voor jou. — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]] `1:43:00`
 
@@ -102,4 +103,4 @@ afleveringen: 26
 - **REACH-vergeving (Worthington)**: Recall: herinner de pijn gedetailleerd → Empathize: probeer te begrijpen wat de ander voelt of vreest → Altruistic gift: geef vergeving als geschenk → Commit: leg je hardop vast → Hold: houd vast aan de vergeving — [[0236 - Doctor & Therapist To The Worlds Superstars Justin Bieber, Miley Cyrus &]] `38:40`
 
 ## Verwant
-[[Resilience]], [[Purpose]], [[Grief]], [[Parenting]], [[Leadership]], [[Relationships]], [[Authenticity]], [[Anxiety]], [[Happiness]], [[Trauma]], [[Addiction]], [[Communication]], [[Entrepreneurship]], [[Mental health]], [[Empathy]]
+[[Resilience]], [[Grief]], [[Purpose]], [[Parenting]], [[Relationships]], [[Leadership]], [[Authenticity]], [[Happiness]], [[Addiction]], [[Anxiety]], [[Mental health]], [[Communication]], [[Trauma]], [[Entrepreneurship]], [[Social media]]

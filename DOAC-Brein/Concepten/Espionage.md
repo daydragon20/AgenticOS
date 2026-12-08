@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 1
+afleveringen: 2
 ---
 # Espionage
 
-*Komt voor in 1 aflevering(en).*
+*Komt voor in 2 aflevering(en).*
 
 ## Hoe gasten het zien
 - Het werven en gebruiken van mensen met toegang tot actionable informatie; het kan een taxichauffeur of de kamerdienaar van de president zijn. — [[0633 - How Did Jensen Huang Fall For A Chinese Spy]]
@@ -13,6 +13,8 @@ afleveringen: 1
 - **Raadpleeg ervaren veteranen voor ideeën bij een moeilijke benadering.** — Ervaring van anderen levert creatieve opties op. — [[0633 - How Did Jensen Huang Fall For A Chinese Spy]] `1:02:24`
 
 ## Inzichten
+- Seksuele spionage wordt in de VS en VK niet gedwongen toegepast, maar waar het gebeurt is het een operationeel risico: oxytocine en norepinefrine creëren binding en de handler verliest de controle. ⚠️ — [[0330 - CIA Spy Leave The USA Before 2030!, Why You Shouldn't Trust Your Gut!, I]] `1:33:27`
+- Vermommingen zijn eenvoudiger en minder realistisch dan films laten zien; er zijn drie niveaus: licht (pruik, zonnebril), langetermijn (haar, gewicht, tatoeage) en prothese (het meest riskant, plakt niet bij kou of hitte). — [[0330 - CIA Spy Leave The USA Before 2030!, Why You Shouldn't Trust Your Gut!, I]] `1:37:02`
 - Volgens John probeerde China de meest geavanceerde Nvidia-chips te krijgen, die de VS niet wil verkopen, via een honeypot-operatie tegen CEO Jensen Huang; het resultaat zou een bestelling van 5 miljard dollar zijn, met Amerikaanse goedkeuring. ⚠️ — [[0633 - How Did Jensen Huang Fall For A Chinese Spy]] `02:37`
 - De CIA zou in een memo van maart 2026 (begin april aan de president) hebben gewaarschuwd dat de CEO gecompromitteerd was, mogelijk dankzij een mol in de Chinese dienst MSS. Over-vertrouwen van mollen werd historisch hun einde: Ames en Hanssen werden gepakt door anderen die de tegenpartij hadden doordrongen. ⚠️ — [[0633 - How Did Jensen Huang Fall For A Chinese Spy]] `11:28`
 - Een operatie als deze zou nooit via telefoon, WhatsApp of Signal mogen lopen, want overal zitten backdoors; je gebruikt eigen gespecialiseerde communicatiemiddelen. — [[0633 - How Did Jensen Huang Fall For A Chinese Spy]] `12:30`
@@ -24,4 +26,4 @@ afleveringen: 1
 - John noemt de 'deep state' in feite de federale bureaucratie: ambtenaren blijven 25 tot 35 jaar terwijl presidenten komen en gaan, en ze wachten op orders die ze niet willen uitvoeren tot de president weg is. ⚠️ — [[0633 - How Did Jensen Huang Fall For A Chinese Spy]] `1:41:13`
 
 ## Verwant
-[[Honeypot]], [[Manipulation]], [[Body language]], [[Emotional dependency]], [[Pillow talk]], [[Love bombing]], [[Information control]], [[Sleeper agent]], [[Deep cover]], [[Counterintelligence]], [[Gaslighting]], [[Reciprocity]], [[Anchoring]], [[Due diligence]], [[Dissociation]]
+[[Mirroring]], [[Motivation]], [[Manipulation]], [[Perception]], [[Coercion]], [[Ego]], [[Geopolitics]], [[Sales]], [[Action]], [[Public, private and secret life]], [[Intuition]], [[Training]], [[Customer lifetime value]], [[Time]], [[Parenting]]

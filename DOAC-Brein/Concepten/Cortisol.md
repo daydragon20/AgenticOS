@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 18
+afleveringen: 25
 ---
 # Cortisol
 
-*Komt voor in 18 aflevering(en).*
+*Komt voor in 25 aflevering(en).*
 
 ## Hoe gasten het zien
 - Samen met noradrenaline schadelijk bij langdurig hoge niveaus. — [[0096 - How To Take Full Control Of Your Mind Prof. Steve Peters, The Chimp Parad]]
@@ -18,6 +18,11 @@ afleveringen: 18
 - Stresshormoon dat bij chronisch hoge niveaus 'allerlei ellende' veroorzaakt; heeft ook een natuurlijke piek rond 6 uur 's ochtends. — [[0316 - The Mental Health Doctor “Sitting Is Increasing Your Anxiety!”, Your Phon]]
 - Stijgt tijdens vasten als onderdeel van activatie, speelt ook mee bij stress; gemeenschap verlaagt het. — [[0318 - The Fasting Doctor “Fasting Cures Obesity!”, This Controversial New Drug]]
 - Stresshormoon dat bij chronische activatie hypermetabolisme en celverval veroorzaakt. — [[0319 - Harvard Psychiatrist THIS Food Is Causing The Mental Health Crisis! - Chr]]
+- Stresshormoon dat op korte termijn energie vrijmaakt maar bij langdurige verhoging honger, visceraal vet en immuunonderdrukking geeft. — [[0320 - World's No. 1 Exercise Professor Our Comfortable Lives Are Causing Cancer]]
+- Stresshormoon dat samen met adrenaline vrijkomt bij een gevoel van aanval of onveiligheid. — [[0337 - The Gottman Doctors Women Tend to Be More Unhappily Married, 96% Of Non-C]]
+- Stresshormoon dat testosteronproductie onderdrukt; hoge cortisol door chronische stress of extreme duurinspanning verlaagt libido. — [[0338 - The Better-Sex Doctor The Link Between Masturbating & Prostate Cancer! Th]]
+- Stresshormoon dat buikvet aanlegt en suikertrek geeft; te verlagen met slaap, mindfulness en beweging. — [[0351 - The Glucose Expert The Only Proven Way To Lose Weight Fast! Health Expert]]
+- Stresshormoon dat honger en eetlust opjaagt en ketose bemoeilijkt; vasten en intensief sporten verhogen het ook. — [[0363 - The Fasting Expert The Truth About Ozempic, These 3 Foods Are Leading To]]
 - Een cortisolpiek bij training is normaal en nodig; wees niet bang voor normale pieken. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]]
 - Stresshormoon dat cellen als signaal van gevaar zien en dat energieverbruik verhoogt (in celexperiment +60%). — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]]
 - Bij koppels buiten de geboortecontext hing sterk gekoppelde cortisol samen met lagere huwelijkstevredenheid; stress is besmettelijk. — [[0609 - Testosterone Expert The Truth About DAD BOD & Why Women Find Fathers More]]
@@ -35,6 +40,14 @@ afleveringen: 18
 - **Beheer als leider je eigen stress.** — Stress is besmettelijk naar lager in de hiërarchie. — [[0310 - The Top 7 Belly Fat Burning Hacks For 2024 That Are PROVEN To Work!]] `1:04:38`
 - **Beweeg elke dag in plaats van zo vaak als het uitkomt.** — Het programmeert gewoonten, verlaagt cortisol en beheerst negatief affect (hij is zelf zeer angstig). — [[0317 - No. 1 Happiness Expert If Your Friends Get Divorced So Will You! Single F]] `35:07`
 - **Zoek gemeenschap en verlaag stress.** — Het verlaagt cortisol en ondersteunt gezondheid. — [[0318 - The Fasting Doctor “Fasting Cures Obesity!”, This Controversial New Drug]] `01:16:39`
+- **Pak chronische stress waar mogelijk aan.** — Langdurig cortisol geeft buikvet, ontsteking en onderdrukt het immuunsysteem. — [[0320 - World's No. 1 Exercise Professor Our Comfortable Lives Are Causing Cancer]] `1:21:21`
+- **Neem een time-out als je overspoeld raakt, met een afgesproken terugkomtijd.** — Stresshormonen moeten dalen om te kunnen luisteren; je partner voelt zich niet verlaten. — [[0337 - The Gottman Doctors Women Tend to Be More Unhappily Married, 96% Of Non-C]] `01:00:59`
+- **Pak chronische stress aan.** — Cortisol onderdrukt testosteron en libido; hormoon geven lost de oorzaak niet op. — [[0338 - The Better-Sex Doctor The Link Between Masturbating & Prostate Cancer! Th]] `31:07`
+- **Doe krachttraining voor de grote spiergroepen (benen) en beperk extreme duurtraining.** — Verhoogt testosteron; extreme duur verhoogt cortisol. — [[0338 - The Better-Sex Doctor The Link Between Masturbating & Prostate Cancer! Th]] `33:10`
+- **Pas de vier C's toe: connect, contribute, cope, cook.** — Verlaagt dopamine en cortisol en verhoogt serotonine, en is gratis. — [[0351 - The Glucose Expert The Only Proven Way To Lose Weight Fast! Health Expert]] `1:42:43`
+- **Vrouwen: vast niet de week voor je menstruatie en eet dan meer glucose-vriendelijk.** — Progesteron heeft hogere glucose nodig en cortisol laag; vasten verhoogt cortisol en kan de cyclus laten wegblijven. — [[0363 - The Fasting Expert The Truth About Ozempic, These 3 Foods Are Leading To]] `51:32`
+- **Neem rust in de week voor je menstruatie bij brain fog, krampen of extreme prikkelbaarheid.** — Doorduwen in die week beschadigt het hormonale systeem; werkgevers krijgen er een beter functionerende werknemer voor terug. — [[0363 - The Fasting Expert The Truth About Ozempic, These 3 Foods Are Leading To]] `55:42`
+- **Gebruik oxytocine om 's avonds tot rust te komen: aai je hond, knuffel iemand of wrijf over je armen (havening).** — Oxytocine verlaagt cortisol, wat slaap en eetkeuzes helpt. — [[0363 - The Fasting Expert The Truth About Ozempic, These 3 Foods Are Leading To]] `1:44:25`
 - **Drink direct na het opstaan water.** — Scherpt de geest en verhoogt ochtendcortisol; vroege dagrituelen zorgen voor meer energie overdag en minder 's avonds. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `07:11`
 - **Beweeg in de eerste drie tot vier uur van je dag.** — Geeft een cortisolinflectie, energie en leert je klok anticiperen op training. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `24:46`
 - **Dim de lichten 's avonds en houd je slaapkamer donker.** — Fel licht verhoogt cortisol en onderdrukt melatonine; je wilt avondcortisol laag. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `1:38:52`
@@ -75,6 +88,21 @@ afleveringen: 18
 - Stress, eenzaamheid en cortisol spelen mee; gemeenschap en samen eten of vasten verlaagt cortisol. — [[0318 - The Fasting Doctor “Fasting Cures Obesity!”, This Controversial New Drug]] `01:16:39`
 - Trauma verandert direct het metabolisme: de sympathische zenuwstelsel-reactie (vechten, vluchten, bevriezen) verhoogt hartslag, glucose, cortisol, adrenaline, ontsteking en epigenetische veranderingen, en de hersenen prenten de gebeurtenis diep in. Ook geldelijke ramp of reputatieschade kan zo werken. — [[0319 - Harvard Psychiatrist THIS Food Is Causing The Mental Health Crisis! - Chr]] `39:28`
 - Aanhoudende stress veroorzaakt hypermetabolisme: mitochondriën draaien overuren, energie gaat naar defensie en niet naar onderhoud. Reparatieberichten (mRNA) worden vastgezet in stresskorrels, zodat cellen in verval raken en hersencellen gaan malfunctioneren. — [[0319 - Harvard Psychiatrist THIS Food Is Causing The Mental Health Crisis! - Chr]] `49:49`
+- Diëten is moeilijk omdat een negatieve energiebalans een starvation response uitlokt: cortisol stijgt, honger en suikertrek nemen toe en het lichaam verdedigt zijn gewicht. — [[0320 - World's No. 1 Exercise Professor Our Comfortable Lives Are Causing Cancer]] `30:19`
+- Cortisol maakt energie vrij, maakt je hongerig en stuurt vetopslag naar de buik. Visceraal vet is ontstekingsbevorderend als de cellen te groot worden. — [[0320 - World's No. 1 Exercise Professor Our Comfortable Lives Are Causing Cancer]] `31:20`
+- Langdurig hoog cortisol dempt ook het immuunsysteem en onderdrukt voortplanting; dat past bij 'dit is geen goed moment om te investeren'. — [[0320 - World's No. 1 Exercise Professor Our Comfortable Lives Are Causing Cancer]] `37:35`
+- Als je overspoeld bent kun je geen nieuwe informatie opnemen, val je terug op aangeleerde reacties, is je gehoor en perifeer zicht verminderd en ben je geen creatieve probleemoplosser. — [[0337 - The Gottman Doctors Women Tend to Be More Unhappily Married, 96% Of Non-C]] `58:20`
+- Chronische stress verhoogt cortisol en verlaagt testosteron; los de stress op, niet alleen de hormonen. — [[0338 - The Better-Sex Doctor The Link Between Masturbating & Prostate Cancer! Th]] `31:07`
+- Krachttraining van grote spiergroepen (benen) verhoogt testosteron het meest; extreme duurinspanning (Ironman, marathons) verhoogt cortisol en kan testosteron verlagen. Matig cardio is wel goed. — [[0338 - The Better-Sex Doctor The Link Between Masturbating & Prostate Cancer! Th]] `33:10`
+- Ochtendlicht in het eerste uur (geen UVA/UVB, veel blauw licht) reset het circadiaanse ritme, verhoogt cortisol op het juiste moment en helpt melatoninereceptoren, en kan slaap die nacht verbeteren. — [[0344 - World No. 1 Biohacking Expert I Tested 100,000 People's DNA. This Diet Wi]] `1:10:06`
+- Suikerhunker bij stress of vermoeidheid komt doordat de amygdala (en hippocampus) extra energie nodig heeft; je grijpt naar fructose ook al remt dat de ATP-aanmaak. ⚠️ — [[0351 - The Glucose Expert The Only Proven Way To Lose Weight Fast! Health Expert]] `44:21`
+- Er zijn drie vetdepots: onderhuids vet is beschermend (schadelijk pas na ongeveer 10 kilo extra), buikvet is cortisolgedreven (schadelijk bij ongeveer 2 kilo) en leververvetting is schadelijk bij ongeveer een kwart kilo. Je kunt dus dun zijn en metabool ziek (TOFI, thin outside fat inside, term van Jimmy Bell). — [[0351 - The Glucose Expert The Only Proven Way To Lose Weight Fast! Health Expert]] `1:03:44`
+- Een dysfunctionele amygdala, aangetast door stress, slaaptekort, ultrabewerkt voedsel en luchtvervuiling, is volgens Lustig de wortel van chronische ziekte, de mentale gezondheidscrisis en zelfs planetaire problemen. ⚠️ — [[0351 - The Glucose Expert The Only Proven Way To Lose Weight Fast! Health Expert]] `1:47:25`
+- Een identiteitsgerichte taal (veel ik, ik, ik; klagen; drama) wijst volgens de gast op depressie, angst en emotionele focus; sommige mensen raken verslaafd aan cortisol- en adrenalinepieken van drama of het herbeleven van trauma. ⚠️ — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]] `1:35:22`
+- Progesteron wil juist hogere glucose en lage cortisol. Wie de week voor de menstruatie vast, verhoogt cortisol en riskeert dat progesteron niet piekt, waardoor de cyclus wegblijft. — [[0363 - The Fasting Expert The Truth About Ozempic, These 3 Foods Are Leading To]] `51:32`
+- Een vrouwenlichaam is ritmisch; doorduwen in de week voor de menstruatie, wanneer energie laag is en je geprikkeld bent, beschadigt het hormonale systeem. Een beleid van drie vrije dagen per maand zonder uitleg ondersteunt dat. — [[0363 - The Fasting Expert The Truth About Ozempic, These 3 Foods Are Leading To]] `55:12`
+- Af en toe een glas schone wijn kan tijdelijk cortisol verlagen en ontspanning plus verbinding (oxytocine) mogelijk maken, maar niet als dagelijkse gewoonte, omdat dat tot verslaving leidt. ⚠️ — [[0363 - The Fasting Expert The Truth About Ozempic, These 3 Foods Are Leading To]] `1:39:11`
+- Oxytocine verlaagt cortisol, dus verbinding, dieren aaien of jezelf knuffelen helpt. Cortisol verhoogt eetlust, waardoor eenzame of gestreste mensen slechter eten. — [[0363 - The Fasting Expert The Truth About Ozempic, These 3 Foods Are Leading To]] `1:43:53`
 - Een cortisolpiek bij training is normaal en nodig (sympathische drive); zonder cortisol sta je 's ochtends niet op. Vrees voor normale glucose- en cortisolpieken is onterecht. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `57:46`
 - In celexperimenten verhoogde een stresshormoon (cortisol-equivalent) het energieverbruik met 60%; in een lichaam wordt dat gebufferd maar de kost is er toch. ⚠️ — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]] `37:14`
 - Niet de stress maar je reactie erop kost energie. Een slechte e-mail wordt een verhaal in je hoofd, dan een cortisolreactie, dan meer verbruik in mitochondria. De sleutel om dat te onderbreken is bewustzijn (interoceptie). — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]] `42:59`
@@ -94,5 +122,9 @@ afleveringen: 18
 - Ochtendmails met stress geven ook een cortisolpiek, maar de rumineerfactor is het probleem; fysieke stressors zoals training of koude hebben een duidelijk begin en einde. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `43:52`
 - Huberman verwacht dat 2027 het jaar wordt waarin het idee 'cortisol is slecht' wordt begraven. ⚠️ — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `44:23`
 
+## Protocollen
+- **Time-out bij flooding**: Zeg 'ik moet een pauze nemen' (niet 'jij moet'). → Spreek af wanneer je terugkomt (30 min tot uur, maximaal 24 uur). → Doe iets kalmerends (lezen, hardlopen, e-mail); denk niet aan de ruzie. → Kom op de afgesproken tijd terug en ga door met het gesprek. — [[0337 - The Gottman Doctors Women Tend to Be More Unhappily Married, 96% Of Non-C]] `01:00:59`
+- **Vier C's voor contentment**: Connect: face-to-face sociaal contact → Contribute: geef aan anderen met een doel → Cope: slaap, mindfulness, beweging → Cook: tryptofaanrijk, weinig fructose, omega-3 — [[0351 - The Glucose Expert The Only Proven Way To Lose Weight Fast! Health Expert]] `1:42:43`
+
 ## Verwant
-[[Sleep]], [[Dopamine]], [[Insulin resistance]], [[Intermittent fasting]], [[Gratitude]], [[Circadian rhythm]], [[Exercise]], [[Purpose]], [[Protein]], [[Caffeine]], [[Neuroplasticity]], [[Prefrontal cortex]], [[Vitamin D]], [[Alcohol]], [[Anxiety]]
+[[Sleep]], [[Dopamine]], [[Insulin resistance]], [[Intermittent fasting]], [[Loneliness]], [[Circadian rhythm]], [[Exercise]], [[Anxiety]], [[Gratitude]], [[Stress]], [[Purpose]], [[Ketogenic diet]], [[Protein]], [[Oxytocin]], [[Omega-3]]

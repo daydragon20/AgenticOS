@@ -18,4 +18,4 @@ afleveringen: 2
 - Hij beschrijft dat excuses niet gelijk zijn aan schaamte: erkennen dat je fout zat maakt je meer, en je moet niet extra schaamte stapelen; een evolutieproces betekent dat je later op je oude zelf terugkijkt. — [[0242 - How I Built A $400 Million Company With Joe Rogan! (Incredible Story) Aub]] `01:22:17`
 
 ## Verwant
-[[Accountability]], [[Crisis management]], [[Anxiety]], [[Honesty]], [[Cash flow]], [[Delegation]], [[Product-market fit]], [[Trust]], [[Relationships]], [[Self-awareness]], [[Team building]], [[Solitary confinement]], [[Timeline]], [[Management]], [[Marketing]]
+[[Delegation]], [[Relationships]], [[Cash flow]], [[Self-awareness]], [[Anxiety]], [[Product-market fit]], [[Accountability]], [[Trust]], [[Crisis management]], [[Honesty]], [[Restitution]], [[Powerlessness]], [[Mental health]], [[Transparency]], [[Misinformation]]

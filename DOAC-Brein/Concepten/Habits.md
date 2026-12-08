@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 8
+afleveringen: 12
 ---
 # Habits
 
-*Komt voor in 8 aflevering(en).*
+*Komt voor in 12 aflevering(en).*
 
 ## Hoe gasten het zien
 - Kleine veranderingen in micro-doses, tien jaar volgehouden, veranderen een leven. — [[0254 - How To TRANSFORM Your Life At Any Moment The Alcoholic Lawyer That Became]]
@@ -21,6 +21,11 @@ afleveringen: 8
 - **Begin met beweging die vreugde geeft, zoals hardlopen of zwemmen, zonder prestatiedoel.** — Het geeft mentale ruimte en resultaten komen vanzelf. — [[0254 - How To TRANSFORM Your Life At Any Moment The Alcoholic Lawyer That Became]] `1:05:20`
 - **Doe het werkwoord in plaats van het zelfstandig naamwoord te willen zijn.** — Identiteit en gedrag voeden elkaar; kleine, haalbare dagelijkse bijdragen houden je in beweging. — [[0275 - The Discipline Expert The 4 Surprising & Easy Habits ALL High Achievers H]] `20:18`
 - **Houd één fysieke dagelijkse activiteit als vaste belofte aan jezelf.** — Je hebt een winst per dag die niet afhangt van je werk, relatie of de beurs. — [[0275 - The Discipline Expert The 4 Surprising & Easy Habits ALL High Achievers H]] `29:46`
+- **Begin klein: 10.000 stappen of een training van 20 minuten, en bouw dat langzaam op.** — Resultaat komt van kleine winst die bij elkaar optelt, ook al duurt het lang. — [[0336 - George Heaton (Represent Founder) From My Garden Shed To $100m Business E]] `35:21`
+- **Vraag jezelf vandaag af wat je morgen blij maakt dat je gedaan hebt.** — Je valt terug op systemen, niet op doelen. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `07:45`
+- **Maak elke dag nieuw materiaal of werk 'weinig en vaak'.** — Kleine, regelmatige stappen stapelen op. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `01:38:40`
+- **Kom kleine beloften aan jezelf na en maak geen nieuwjaarsvoornemens die je niet haalt.** — Zelfvertrouwen is het bewijs van gehouden commitments; falen schaadt meer. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `01:42:17`
+- **Werk geduldig aan jezelf met kleine stappen in plaats van trucs.** — Echt zelfvertrouwen en soevereiniteit komen uit opgebouwde lagen; trucs werken niet. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]] `56:20`
 
 ## Inzichten
 - Gezonde gewoonten (bewegen, geen alcohol, vroeg naar bed, telefoon uit de slaapkamer, computer uit in het weekend) werken als een versterkende cyclus omhoog of omlaag: als er één wegvalt wordt de volgende moeilijker. — [[0086 - Monzo CEO On Death Threats, Depression & Digital Banking Wars - Tom Blomf]] `1:01:15`
@@ -35,11 +40,18 @@ afleveringen: 8
 - Hij begon met hardlopen en zwemmen om zich goed te voelen en af te vallen, en na een half jaar liep hij spontaan bijna een marathon (24 mijl). Dat opende de vraag wat zijn potentieel was. — [[0254 - How To TRANSFORM Your Life At Any Moment The Alcoholic Lawyer That Became]] `1:05:50`
 - De stoïcijnen zeggen dat wie mooie keuzes maakt mooi is: identiteit volgt uit je keuzes. Holiday verkleint zijn dagelijkse maatstaf tot 'lever ik vandaag een positieve bijdrage?', ook als dat maar een titelwijziging is. — [[0275 - The Discipline Expert The 4 Surprising & Easy Habits ALL High Achievers H]] `21:19`
 - Routine kan een fragiliteit worden als ze bijna religie wordt ('ik heb mijn speciale sokken nodig'). Het stoïsche antwoord is 'preferred indifferents': het is beter om rijk dan arm te zijn en goed weer dan slecht, maar je kunt overal functioneren; kies wat je voorkeur is als het kan, maar eis het niet. — [[0275 - The Discipline Expert The 4 Surprising & Easy Habits ALL High Achievers H]] `1:09:50`
+- Mensen denken dat gemotiveerde mensen genetica of steroïden hebben; Heaton dacht dat zelf ook toen hij ongezond was. Beginnen met één stap, zoals 10.000 stappen of 20 minuten training, en elke dag iets opbouwen levert resultaat, maar het kost lang. — [[0336 - George Heaton (Represent Founder) From My Garden Shed To $100m Business E]] `34:50`
+- Wat doe je vandaag dat je morgen blij maakt? Je stijgt niet naar je doelen maar valt terug op je systemen; kleine gaven aan jezelf in de toekomst (gezondheid, rijkdom, relaties) vragen moeite in het nu. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `07:45`
+- Dagelijks nieuw materiaal uitproberen op elk optreden gaf Carr een jaar later een nieuwe show; 'weinig en vaak' werkt. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `01:38:40`
+- Zelfvertrouwen is de optelsom van de beloften die je aan jezelf nakwam; als je kleine beloften nakomt, kun je jezelf vertrouwen. Maak geen grote nieuwjaarsbeloften omdat falen meer schade doet. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `01:42:17`
+- Zijn omslagpunt kwam uit herkenning: wat zijn vader zei klopte, en hij zag leeftijdsgenoten in gevangenis, dood of nietsdoend onder de boom. Hij besloot dat wat je over vijf jaar wilt doen, je nu moet beginnen. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `34:12`
+- Er is geen magische oplossing: verandering is het resultaat van veel kleine dingen, zoals samengestelde rente of vellen papier die samen gewicht krijgen. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]] `56:20`
 
 ## Protocollen
 - **Slaaphygiene voor een gestresste ondernemer**: Laad je telefoon op buiten de slaapkamer en gebruik hem niet als eerste en laatste handeling van de dag. → Ga vroeg naar bed en beweeg overdag. → Vermijd alcohol. → Zet je computer uit in het weekend. → Schrijf nachtelijke zorgen op en bekijk ze de volgende dag. — [[0086 - Monzo CEO On Death Threats, Depression & Digital Banking Wars - Tom Blomf]] `1:01:15`
 - **Ahmeds dagroutine voor slaap, herstel en energie**: Avond tevoren: sportkleding en werkkleding klaarleggen, twee of drie focuspunten opschrijven → Slapen in koude, donkere kamer; naar bed tussen 23:30 en 00:00, opstaan rond 6:30 → 's Ochtends snel uit de deur; een paar dagen per week een uur trainen met een trainer → Na training stoombad/sauna → Afsluiten met zo koud mogelijke douche → Ontbijt vooral eiwitten (eiwitwit, avocado, bacon) → Elke ochtend 22 minuten mantra-meditatie (in zijn verhaal sinds 2014) → 's Avonds bij schermgebruik een rode blauwlichtbril — [[0189 - Whoop Founder How I Built A $3.6 BILLION Company & BEAT Apple! Will Ahmed]] `40:46`
 - **Dagelijkse stoïsche routine volgens Holiday**: Wakker worden vroeg → Naar buiten en met de kinderen lopen, telefoon thuis → Naar school brengen → Schrijven wat je interesseert, uitdaagt en beter maakt → Iets fysiek moeilijks doen → Tijd met gezin, handwerk of manueel werk → Vroeg naar bed — [[0275 - The Discipline Expert The 4 Surprising & Easy Habits ALL High Achievers H]] `1:19:47`
+- **Dagelijkse test van grappen**: Schrijf overdag nieuwe grappen → Test ze 's avonds op het podium → Laat het publiek de feedback geven (A/B-testen) → Herhaal elke avond — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `01:38:40`
 
 ## Verwant
-[[Leadership]], [[Relationships]], [[Competition]], [[Mental health]], [[Entrepreneurship]], [[Emotional regulation]], [[Resilience]], [[Burnout]], [[Self-awareness]], [[Sleep]], [[Parenting]], [[Ego]], [[Purpose]], [[Identity]], [[Anxiety]]
+[[Relationships]], [[Leadership]], [[Anxiety]], [[Resilience]], [[Parenting]], [[Mental health]], [[Emotional regulation]], [[Communication]], [[Entrepreneurship]], [[Burnout]], [[Discipline]], [[Identity]], [[Gratitude]], [[Competition]], [[Purpose]]

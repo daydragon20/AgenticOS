@@ -30,4 +30,4 @@ afleveringen: 2
 - Erotische stellen hebben veel onderhoudsseks en af en toe iets bijzonder hots. Ze zien elkaar als mensen met eigen erotische binnenwereld en voelen zich daardoor niet bedreigd. — [[0305 - Esther Perel (Love & Sex Expert) Why Men Love Porn More Than Their Partne]] `1:50:49`
 
 ## Verwant
-[[Pornography]], [[Infidelity]], [[Fantasy]], [[Self-labeling]], [[Parent-child dynamic in relationships]], [[Hypnosis]], [[Repetition]], [[Confirmation bias]], [[Self-esteem]], [[Erectile dysfunction]], [[Subconscious mind]], [[Intimacy]], [[Affirmation]], [[Self-sabotage]], [[Emotion versus logic]]
+[[Pornography]], [[Infidelity]], [[Subconscious mind]], [[Belief]], [[Childhood conditioning]], [[Learned helplessness]], [[Self-labeling]], [[Repetition]], [[Hypnosis]], [[Emotion versus logic]], [[Parent-child dynamic in relationships]], [[Intimacy]], [[Affirmation]], [[Self-sabotage]], [[Familiarity bias]]

@@ -17,4 +17,4 @@ afleveringen: 1
 - Ferguson verwijderde mensen die de cultuur bedreigden, ook toppers: Roy Keane, David Beckham, Jaap Stam en Ruud van Nistelrooy gingen. Hij had het vertrouwen en de visie dat de cultuur boven alles ging en dat niemand groter is dan de club. — [[0076 - Rio Ferdinand Reveals The Training Ground & Dressing Room Secrets That Ma]] `24:10`
 
 ## Verwant
-[[Ego]], [[Teamwork]], [[Self-talk]], [[Culture]], [[Mentoring]], [[Identity]], [[Pressure]], [[Vulnerability]], [[Grief]], [[Alcohol]], [[Consistency]], [[Creativity]], [[Leadership]], [[Time management]], [[Mental health]]
+[[Compartmentalization]], [[Culture]], [[Alcohol]], [[Mental health]], [[Relationships]], [[Ego]], [[Grief]], [[Exercise]], [[Mentoring]], [[Communication]], [[Consistency]], [[Motivation]], [[Parenting]], [[Creativity]], [[Leadership]]

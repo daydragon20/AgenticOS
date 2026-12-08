@@ -18,4 +18,4 @@ afleveringen: 1
 - Rijkdom speelde mee in Rufus' herstel: een expert in Stanford, een psychiatrisch team in LA, een camper van 200.000 pond voor transport en een huis in de Hollywood Hills; Caudwell wijst erop dat arme gezinnen dat niet kunnen. — [[0124 - Phones 4u Founder The Pain Of Becoming A Billionaire John Caudwell]] `1:12:16`
 
 ## Verwant
-[[Generational trauma]], [[Risk diversification]], [[Self-criticism]], [[Ego]], [[Purpose]], [[Supplier dependency]], [[Negotiation]], [[Leadership]], [[Mental health]], [[Empathy]], [[Commercial intellect]], [[Entrepreneurship]], [[Change management]], [[Delegation]], [[Incentive design]]
+[[Mental health]], [[Delegation]], [[Philanthropy]], [[Purpose]], [[Ego]], [[Relationships]], [[Supplier dependency]], [[Lyme disease]], [[Generational trauma]], [[Leadership]], [[Resilience]], [[Self-criticism]], [[Work-life balance]], [[Employee motivation]], [[Risk diversification]]

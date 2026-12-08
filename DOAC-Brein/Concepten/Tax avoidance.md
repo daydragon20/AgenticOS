@@ -20,4 +20,4 @@ afleveringen: 1
 - **Broadcast-licentie voor platforms (Priestley)**: Kies een vaste jaarlijkse vergoeding (bijv. 500 miljoen) voor toegang tot de markt → Baseer die op het aantal views en de hoeveelheid aandacht die het platform onttrekt → Maak de vergoeding moeilijk te omzeilen en verplicht dat prijzen gelijk blijven aan andere markten — [[0587 - Death of the Middle Class Billionaire vs Entrepreneur DEBATE - Daniel Pri]] `1:59:50`
 
 ## Verwant
-[[Baby bond]], [[Competition]], [[Regulation trade-offs]], [[Bargaining power]], [[K-shaped economy]], [[Hiring]], [[Marginal productivity theory]], [[Middle class]], [[Sovereign wealth fund]], [[Artificial intelligence]], [[Innovation]], [[Monopoly]], [[Personal agency]], [[Ergodicity]], [[Human flourishing]]
+[[Competition]], [[Optionality]], [[Innovation]], [[Artificial intelligence]], [[Baby bond]], [[K-shaped economy]], [[Sovereign wealth fund]], [[Minimum wage]], [[Bargaining power]], [[Ownership]], [[Automation]], [[Regulation trade-offs]], [[Marginal productivity theory]], [[Compound interest]], [[Privilege]]

@@ -13,4 +13,4 @@ afleveringen: 1
 - Ervaring maakt je beter in patroonherkenning bij mensen; je weet hoe iets zal aflopen en raakt minder in paniek, bijvoorbeeld als een medewerker vertrekt. — [[0099 - How I Built 5 Multi-Million Dollar Companies Marcia Kilgore]] `31:41`
 
 ## Verwant
-[[Pricing]], [[Rest]], [[Deathbed test]], [[Purpose]], [[Identity]], [[Hard work]], [[Discipline]], [[Management]], [[Mindfulness]], [[Grief]], [[Passion]], [[Hiring]], [[Gratitude]], [[Word of mouth]], [[Creativity]]
+[[Idea filtering]], [[Deathbed test]], [[Retail]], [[Exit strategy]], [[Mindfulness]], [[Purpose]], [[Relationships]], [[Innovation]], [[Delegation]], [[Grief]], [[Exercise]], [[Sales]], [[Self-belief]], [[Employee retention]], [[Entrepreneurial mindset]]

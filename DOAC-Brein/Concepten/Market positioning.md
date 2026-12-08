@@ -20,4 +20,4 @@ afleveringen: 1
 - Bij dienstverlening correleert je prijs bijna één op één met hoe geavanceerd je bedrijf is; een hogere prijs geeft betere klanten, marges, minder gedoe en is een signaal. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `1:29:11`
 
 ## Verwant
-[[Pricing]], [[Van Westendorp price sensitivity]], [[Fear]], [[Unscalable work]], [[Relationship]], [[Grief]], [[Marketing]], [[Decision-making]], [[Hiring]], [[Subjective well-being]], [[Offer]], [[Operant conditioning]], [[Artificial intelligence]], [[Incentives]], [[Stakes]]
+[[Customer retention]], [[Stakes]], [[Delegation]], [[Grief]], [[Artificial intelligence]], [[Credibility]], [[Offer]], [[Self-awareness]], [[Pricing]], [[Parenting]], [[Fear]], [[Mental toughness]], [[Decision-making]], [[Incentives]], [[Product-market fit]]

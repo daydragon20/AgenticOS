@@ -15,4 +15,4 @@ afleveringen: 1
 - Closure is in feite onzekerheid over wat er gebeurd is, vaak na een romantische breuk waarbij iemand je zelfbeeld heeft meegenomen. Wie wacht op uitleg van de ander geeft macht aan iemand die niets meer van je wil; closure is een keuze. — [[0080 - Professor Green - How To Overcome Life’s Hardest Challenges & Find A Purp]] `51:22`
 
 ## Verwant
-[[Envy]], [[Purpose]], [[Relationship patterns]], [[Leadership]], [[IBS]], [[Distress tolerance]], [[Gut-brain axis]], [[Reframing]], [[Defensiveness]], [[Preventive health]], [[Nutrition]], [[Midlife crisis]], [[Challenge]], [[Attention to detail]], [[Moving goalposts]]
+[[Resentment]], [[Purpose]], [[Feedback]], [[Communication]], [[Hedonic adaptation]], [[Sleep]], [[Preventive health]], [[Parenting]], [[Authenticity]], [[Defensiveness]], [[Friendship]], [[Medication]], [[Depression]], [[Self-esteem]], [[Success]]

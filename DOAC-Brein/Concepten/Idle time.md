@@ -23,4 +23,4 @@ afleveringen: 1
 - Op tournee verdwijnt de vrije tijd (36 uur Sydney, 30 uur in vliegtuigen) en schrijven in hotelkamers voelde als een cliche waar hij slecht in was. — [[0166 - James Bay Imposter Syndrome, Trauma & Controlling The Voice In Your Head]] `39:51`
 
 ## Verwant
-[[Stiff upper lip]], [[Therapie]], [[Risk]], [[Mortality]], [[Relationship]], [[Expectation]], [[Vulnerability]], [[Deliberate practice]], [[10,000 hours]], [[Mental health]], [[Attention]], [[Imposter syndrome]], [[Trauma]], [[Creativiteit]], [[Perspective]]
+[[Mental health]], [[Expectation]], [[Comparison]], [[Risk]], [[Therapie]], [[Stiff upper lip]], [[Perfectionism]], [[Imposter syndrome]], [[Trauma]], [[10,000 hours]], [[Mortality]], [[Vulnerability]], [[Deliberate practice]], [[Attention]], [[Relationship]]

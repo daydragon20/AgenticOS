@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 8
+afleveringen: 10
 ---
 # Heart rate variability
 
-*Komt voor in 8 aflevering(en).*
+*Komt voor in 10 aflevering(en).*
 
 ## Hoe gasten het zien
 - De wisselende tijd tussen opeenvolgende hartslagen; een teken dat het lichaam zich goed kan reguleren en een venster op het autonome zenuwstelsel. Whoop gebruikt het voor herstel (Recovery) en slaap. — [[0189 - Whoop Founder How I Built A $3.6 BILLION Company & BEAT Apple! Will Ahmed]]
@@ -14,6 +14,8 @@ afleveringen: 8
 - Variatie tussen hartslagen; hoger is gezonder, lager hangt samen met angst, depressie en hartziekte. — [[0294 - The ADHD Doctor “I’ve Scanned 250,000 Brains” You (Steven Bartlett) Have]]
 - Kate negeerde dalende HRV en herstel omdat ze iets wilde bewijzen; de data toonde dat haar lichaam rust vroeg. — [[0297 - The Anti-Ageing Expert I Have The Erection Of An 18 Year Old!, This Food]]
 - Variatie in tijd tussen hartslagen, gestuurd door het autonome zenuwstelsel; hogere variatie betekent betere aanpassing aan stress en herstel. — [[0313 - The Fitness Scientist Even A Little Alcohol Is Hurting Your Health!, Late]]
+- HRV meet de balans van het autonome zenuwstelsel en is gelinkt aan hart- en vaatrisico en mentale gezondheid. — [[0328 - The Muscle Growth Doctor The Anti-Ageing Cure No One Is Talking About!, E]]
+- Maat voor stressrespons; steeg sterk bij tijd in de natuur. — [[0341 - The Longevity Expert The Truth About Ozempic, The Magic Weight Loss Drug]]
 - Variatie in hartslag door vertraging bij uitademing; deliberate uitademingen kunnen HRV verhogen. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]]
 
 ## Advies
@@ -26,6 +28,8 @@ afleveringen: 8
 - **Drink geen alcohol als je je herstel en slaap wilt optimaliseren.** — Verstoort slaap, melatonine en herstel. — [[0313 - The Fitness Scientist Even A Little Alcohol Is Hurting Your Health!, Late]] `55:22`
 - **Train gepolariseerd.** — Maximaliseert samenspel hart-vaatstelsel en zenuwstelsel en verbetert HRV; 150 min/week is volgens Holmes niet genoeg. — [[0313 - The Fitness Scientist Even A Little Alcohol Is Hurting Your Health!, Late]] `1:27:05`
 - **Verhoog je HRV met dit pakket.** — Alles verlaagt ontsteking en cortisol en verbetert aanpassing aan stress. — [[0313 - The Fitness Scientist Even A Little Alcohol Is Hurting Your Health!, Late]] `1:25:34`
+- **Bouw drie momenten per dag in zonder prikkels.** — Verlaagt stress en verbetert HRV; je lichaam heeft een fysiologisch 'klaar'-signaal nodig. — [[0328 - The Muscle Growth Doctor The Anti-Ageing Cure No One Is Talking About!, E]] `1:22:08`
+- **Beheer stress met meditatie, binaurale beats en vooral ontspanning in de natuur.** — Natuur herstelt hartslagvariabiliteit en zenuwstelsel ('nature deficit disorder'). — [[0341 - The Longevity Expert The Truth About Ozempic, The Magic Weight Loss Drug]] `01:24:15`
 - **Rust na late training af met lange uitademing en een warme douche.** — Cortisol daalt en je kerntemperatuur zakt, wat helpt slapen. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `27:22`
 - **Gebruik de fysiologische zucht om snel stress te verlagen.** — Direct lagere hartslag en stress; was het meest effectief in de studie. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `49:01`
 
@@ -51,6 +55,11 @@ afleveringen: 8
 - Basis-HRV hangt sterk af van genetica, leeftijd, geslacht en hartgrootte, dus vergelijk jezelf niet met anderen; HRV daalt ieder jaar met ongeveer 3-4%. Gemiddelden bij Whoop: circa 65-70 voor 20-30-jarigen, lager bij 30-40, rond de 50 bij 40-50 (bij benadering). ⚠️ — [[0313 - The Fitness Scientist Even A Little Alcohol Is Hurting Your Health!, Late]] `1:23:27`
 - Mannen hebben gemiddeld een hogere HRV dan vrouwen door hartgrootte. — [[0313 - The Fitness Scientist Even A Little Alcohol Is Hurting Your Health!, Late]] `1:25:02`
 - Dankbaarheid ontvangen (bijvoorbeeld een dankbrief) heeft het grootste effect op welzijn; dankbaarheid geven helpt ook en kan HRV verbeteren. — [[0313 - The Fitness Scientist Even A Little Alcohol Is Hurting Your Health!, Late]] `1:30:11`
+- HRV is een zeer sterke, al 50 jaar bestudeerde maat van de balans van het zenuwstelsel, gelinkt aan hart- en vaatrisico, hoge bloeddruk, glucose, angst en depressie. Beter door beweging, stressregulatie, ademwerk en meditatie; slechter door inactiviteit, slechte voeding en alcohol. — [[0328 - The Muscle Growth Doctor The Anti-Ageing Cure No One Is Talking About!, E]] `1:12:23`
+- Voor HRV-verbetering begint Galpin bij first principles: eerst totale niet-specifieke stress verlagen (verborgen stressoren), dan stressresilience vergroten door stressmanagement. — [[0328 - The Muscle Growth Doctor The Anti-Ageing Cure No One Is Talking About!, E]] `1:19:03`
+- Ademfrequentie, HRV en slaapkwaliteit hangen samen maar zijn onafhankelijke variabelen. Een studie bij eerstejaarsstudenten vond dat elke extra ademhaling per minuut gepaard ging met 25 procent meer kans op matige tot hoge stress, terwijl dat niet in HRV of slaap-maten zichtbaar was. — [[0328 - The Muscle Growth Doctor The Anti-Ageing Cure No One Is Talking About!, E]] `1:25:14`
+- Training met hoge intensiteit bovenop een veeleisende baan houdt mensen in sympathische drive; rustiger, langer duurwerk verhoogt HRV vaak op termijn. — [[0328 - The Muscle Growth Doctor The Anti-Ageing Cure No One Is Talking About!, E]] `1:30:26`
+- Hyman ervoer zijn 'ADD' als nature deficit disorder: na dagen in Patagonië zonder bereik veranderde zijn zenuwstelsel, en zijn hartslagvariabiliteit steeg. Een vriend zag zijn HRV in de natuur stijgen van circa 20-30 naar 140. ⚠️ — [[0341 - The Longevity Expert The Truth About Ozempic, The Magic Weight Loss Drug]] `01:32:01`
 - In een eigen Stanford-studie (Spiegel, Balaban, Cell Reports) met ongeveer 100 mensen verbeterde 5 minuten per dag de stemming en verlaagde de fysiologische sigh het meest van meditatie, box breathing en cyclische hyperventilatie; één sigh vertraagt direct de hartslag. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `49:01`
 - HRV omhoog door deliberate uitademingen overdag; cyclische hyperventilatie geeft veel adrenaline maar weinig cortisol. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `53:44`
 
@@ -60,4 +69,4 @@ afleveringen: 8
 - **Gepolariseerd trainingsprotocol voor HRV**: 2-3 keer per week zone 5 (maximale inspanning). → 200-300 minuten per week zone 2 (~60% max. hartslag). → Krachttraining enkele keren per week. → Breek zittijd elk half uur tot uur met 5 minuten bewegen. — [[0313 - The Fitness Scientist Even A Little Alcohol Is Hurting Your Health!, Late]] `1:27:05`
 
 ## Verwant
-[[Sleep]], [[Longevity]], [[Alcohol]], [[Gratitude]], [[Cortisol]], [[Stress]], [[Dopamine]], [[Glymphatic system]], [[Caffeine]], [[Meditation]], [[Blue light]], [[Breathwork]], [[Growth hormone]], [[Motivation]], [[Focus]]
+[[Sleep]], [[Longevity]], [[Alcohol]], [[Gratitude]], [[Stress]], [[Cortisol]], [[Intermittent fasting]], [[Caffeine]], [[Protein]], [[Dopamine]], [[Meditation]], [[Biological age]], [[Neuroplasticity]], [[Purpose]], [[Glymphatic system]]

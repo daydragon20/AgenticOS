@@ -16,4 +16,4 @@ afleveringen: 1
 - Wie anders is wordt er elke dag aan herinnerd, ook door goedbedoelde opmerkingen (microaggressies); Osman hoort de 'blij dat ik niet achter je zit'-grap eindeloos. Iemand die anders is, hoeft niet te horen dat hij anders is; praat gewoon normaal. — [[0188 - Richard Osman The Untold Story Of A TV Legend's Addiction]] `26:51`
 
 ## Verwant
-[[Intentionality]], [[Monogamy]], [[Doubt]], [[Trade-offs]], [[Self-talk]], [[Meaning]], [[Dating]], [[Masking]], [[Purpose]], [[Risk]], [[Hard work]], [[Therapy]], [[Grief]], [[Boundaries]], [[Listening]]
+[[Forgiveness]], [[Doubt]], [[Idea validation]], [[Purpose]], [[Relationships]], [[Innovation]], [[Grief]], [[Sales]], [[Self-acceptance]], [[Risk]], [[Validation]], [[Service]], [[Acceptance]], [[Intentionality]], [[Self-respect]]

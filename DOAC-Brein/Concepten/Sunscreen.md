@@ -16,4 +16,4 @@ afleveringen: 1
 - **Minimale huidroutine (drie producten)**: Reinig onder de douche met een milde reiniger met AHA en PHA. → Gebruik een vloeibare exfoliant (voor niet-gevoelige huid). → Gebruik daarna een niacinamide-moisturizer met succinic acid. → Voeg SPF elke dag toe en drink water en slaap genoeg. — [[0280 - Trinny Woodall How She Went From Drug Addict To Building A $300m Business]] `1:10:30`
 
 ## Verwant
-[[Lymphatic drainage]], [[Brand mission]], [[Meditation]], [[Relapse]], [[Grief]], [[Creativity]], [[Personalisation]], [[Hedonic adaptation]], [[Single parenting]], [[Career]], [[Authenticity]], [[Entrepreneurship]], [[Ageism]], [[Imposter syndrome]], [[Delegation]]
+[[Customer retention]], [[Suicide]], [[Delegation]], [[Grief]], [[Lymphatic drainage]], [[Fundraising]], [[Hedonic adaptation]], [[Authenticity]], [[Single parenting]], [[Creativity]], [[Career]], [[Imposter syndrome]], [[Work-life balance]], [[Skincare]], [[Ageism]]

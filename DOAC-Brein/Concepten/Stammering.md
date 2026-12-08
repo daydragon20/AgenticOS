@@ -14,4 +14,4 @@ afleveringen: 1
 - Een stotter erger maken door ervoor te trainen: hoe meer je probeert te fixen, hoe slechter het wordt. Logopedie met spiertraining maakte het bij hem erger. — [[0140 - How To Find Ultimate Fulfilment At Work Marcus Buckingham]] `03:07`
 
 ## Verwant
-[[Love at work]], [[Theory X and Y]], [[Meditation]], [[Check-in]], [[Relationship]], [[Peter principle]], [[Red threads]], [[Employee engagement]], [[Active listening]], [[Person-job fit]], [[Ouderschap & opvoeding]], [[Manager]], [[Marketing & sales]], [[Flow]], [[Open-ended questions]]
+[[Manager]], [[Red threads]], [[Check-in]], [[Communicatie & invloed]], [[Love at work]], [[Ouderschap & opvoeding]], [[Feedback]], [[Peter principle]], [[Growth mindset]], [[Marketing & sales]], [[Carrière & werk]], [[Employee engagement]], [[Meditation]], [[Open-ended questions]], [[Relationship]]

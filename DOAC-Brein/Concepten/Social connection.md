@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 16
+afleveringen: 20
 ---
 # Social connection
 
-*Komt voor in 16 aflevering(en).*
+*Komt voor in 20 aflevering(en).*
 
 ## Hoe gasten het zien
 - Mensen hebben elkaar nodig; wie geen betekenisvolle relaties heeft, leeft volgens studies korter, wordt eerder ziek en heeft een slechtere levenskwaliteit. — [[0056 - Why We're Getting More Depressed, Anxious and Lonely]]
@@ -18,6 +18,10 @@ afleveringen: 16
 - Platonische banden voorspellen gezondheid, levensduur en inkomen; bouw die vaardigheden vroeg op. — [[0187 - World’s No.1 Matchmaker How To FIND And KEEP Real Love! Paul Brunson]]
 - Sterke sociale banden zijn een van de vijf veiligste dingen voor geluk en verlengen volgens Keltner het leven met circa 10 jaar. — [[0219 - The Happy Life Scientist How To FINALLY Beat Stress, Worry & Uncertainty!]]
 - Mensen die samenleven delen meer microben en hebben gezondere microbiomen; sterkere relaties betekenen meer gedeelde microben. — [[0312 - The Poo Scientist If Your Poo Looks Like This Go To A Doctor!, Your Gut H]]
+- Kwalitatief goede sociale banden horen bij betere hersenuitkomsten op latere leeftijd. — [[0323 - The Brain Professor Popular Treat Now Considered Deadlier Than Smoking!,]]
+- Verbondenheid met anderen activeert het parasympathische zenuwstelsel en verlaagt stress. — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]]
+- Het aantal mensen waarmee je regelmatig omgaat, ook losse groetjes, hangt samen met langer leven en hersengezondheid. — [[0353 - The Exercise Neuroscientist The Shocking Link Between Exercise And Dement]]
+- Kwaliteit van relaties, knuffelen en gemeenschap als beschermer van hart en immuunsysteem. — [[0370 - The Doctor That Got Banned For Speaking Out “We've Been Lied To About Med]]
 - Liegen, ook welmenend, vermindert gevoelde nabijheid en gaat samen met eenzaamheid. — [[0613 - Can You Spot A Psychopath In 5 Seconds The Science Of Dark Personalities]]
 - Basisbehoefte aan verbondenheid; sociale media bieden een illusie ervan en laten mensen eenzamer achter. — [[0624 - Neuroscientist Dr Sahar Yousef How to Break Phone Addiction and Focus]]
 - Relaties en gemeenschap, gezien in de blue zones, beschermen het brein via oxytocine en lagere ontsteking. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]]
@@ -42,6 +46,13 @@ afleveringen: 16
 - **Oefen dankbaarheid en zeg vaak bedankt.** — Verbetert hart, sociale positie en relaties. — [[0219 - The Happy Life Scientist How To FINALLY Beat Stress, Worry & Uncertainty!]] `34:39`
 - **Onderhoud sociale verbondenheid en een lichaamsgerichte kalmeringspraktijk (yoga, sport, ademhaling).** — Ondersteuning bij stress en depressie, naast therapie en eventueel medicatie. — [[0219 - The Happy Life Scientist How To FINALLY Beat Stress, Worry & Uncertainty!]] `34:08`
 - **Prioriteer de basis: variatie, fermentatie, buitenbeweging, slaap en menselijke verbinding.** — Veel hiervan is gratis en effectief. — [[0312 - The Poo Scientist If Your Poo Looks Like This Go To A Doctor!, Your Gut H]] `1:58:40`
+- **Investeer in sociale verbindingen van goede kwaliteit.** — Betere hersenuitkomsten bij sterkere sociale banden; eenzaamheid is een groeiend probleem. — [[0323 - The Brain Professor Popular Treat Now Considered Deadlier Than Smoking!,]] `49:03`
+- **Probeer tennis of andere racketsport.** — Aerobe inspanning, strategisch denken, snelle reacties en sociaal contact in één. — [[0323 - The Brain Professor Popular Treat Now Considered Deadlier Than Smoking!,]] `54:15`
+- **Zoek verbinding met anderen en help anderen.** — Menselijke verbinding is de ultieme manier om stress te verlagen. — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `2:35:28`
+- **Onderhoud sociale contacten en groet mensen.** — Hangt samen met langer leven en een gezonder brein; eenzaamheid beschadigt het brein. — [[0353 - The Exercise Neuroscientist The Shocking Link Between Exercise And Dement]] `47:50`
+- **Bouw gemeenschap op.** — Het werkt als balsem voor studenten en iedereen. — [[0353 - The Exercise Neuroscientist The Shocking Link Between Exercise And Dement]] `1:26:35`
+- **Onderhoud kwalitatieve sociale relaties en knuffel.** — Vermindert cortisol, versterkt het immuunsysteem en beschermt tegen eenzaamheid. — [[0370 - The Doctor That Got Banned For Speaking Out “We've Been Lied To About Med]] `1:54:08`
+- **Voer gesprekken met mensen die het oneens zijn vanuit mededogen en nieuwsgierigheid.** — Waarheid ontstaat in dialoog; polarisatie en zwijgen doen schade. — [[0370 - The Doctor That Got Banned For Speaking Out “We've Been Lied To About Med]] `1:58:20`
 - **Vul je behoefte aan verbondenheid en leren in het echt aan.** — Zo word je 'verzadigd' en heb je minder trek in scrollen tot 2 uur 's nachts. — [[0624 - Neuroscientist Dr Sahar Yousef How to Break Phone Addiction and Focus]] `48:44`
 - **Onderhoud sociale verbinding en gemeenschap.** — Oxytocine houdt microglia ondersteunend. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `22:16`
 
@@ -85,6 +96,14 @@ afleveringen: 16
 - Dankbaarheid helpt het hart-en-vaatstelsel en hartpatienten, versterkt sociale positie en romantische banden. — [[0219 - The Happy Life Scientist How To FINALLY Beat Stress, Worry & Uncertainty!]] `34:39`
 - Vriendschap geeft volgens data meer geluk dan elke andere relatievorm; het ideaal van alles-omvattende romantische liefde met één persoon heeft ons misleid. ⚠️ — [[0219 - The Happy Life Scientist How To FINALLY Beat Stress, Worry & Uncertainty!]] `41:54`
 - Microben delen we met mensen met wie we samenleven: een studie vond dat mensen die samenleven een gezonder microbioom hebben dan alleenwonenden en meer microben delen, vooral bij sterke relaties, ook na correctie voor voeding. — [[0312 - The Poo Scientist If Your Poo Looks Like This Go To A Doctor!, Your Gut H]] `1:27:03`
+- Gezond ouder worden rust op drie gedragingen: voeding, beweging en sociale verbindingen. Het bewijs komt uit observationeel onderzoek; vooral kwaliteit van contacten (iemand om op te vertrouwen) telt, niet het aantal. — [[0323 - The Brain Professor Popular Treat Now Considered Deadlier Than Smoking!,]] `49:03`
+- Tennis (en racketsporten) combineert aerobe inspanning, strategisch denken, snelle reacties en sociaal contact, en kan tot op hoge leeftijd gespeeld worden, vaak als dubbelspel. — [[0323 - The Brain Professor Popular Treat Now Considered Deadlier Than Smoking!,]] `54:15`
+- Rouw gaat samen met cognitieve en structurele hersenveranderingen; depressie, verlies van sociaal contact en eenzaamheid dragen bij. Onbehandelde depressie kan op dementie lijken doordat je minder oplet; behandeling (beweging, medicatie of therapie) is dus eerste stap. — [[0323 - The Brain Professor Popular Treat Now Considered Deadlier Than Smoking!,]] `01:10:45`
+- Studie onder 850 mensen uit Detroit (volgens Steven): wie grote stressvolle gebeurtenissen meemaakte had 30% hogere sterfterisico, maar dat risico verdween bij mensen die vaak anderen hielpen. Mo koppelt dit aan verbinding als ultiem middel om het parasympathische zenuwstelsel te activeren; we overleefden als stam, niet door intelligentie. ⚠️ — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `2:34:58`
+- Het aantal sociale contacten, ook een groet aan de barista, hangt samen met langer leven. Eenzaamheid veroorzaakt langdurige stress die het brein kan beschadigen en verkleinen; het Harvard-onderzoek naar geluk (sinds de jaren 20) zegt dat de kracht van sociale banden gelukkig maakt. — [[0353 - The Exercise Neuroscientist The Shocking Link Between Exercise And Dement]] `47:50`
+- Gemeenschap en echte ontmoetingen werken als balsem en hebben direct effect, ook bij studenten. — [[0353 - The Exercise Neuroscientist The Shocking Link Between Exercise And Dement]] `1:26:35`
+- Sociale kwaliteit beschermt: in koude-virusstudies kreeg slechts 1 op 3 mensen met de hoogste sociale scores een verkoudheid na inoculatie, tegen 2 op 3 bij de meest eenzamen. Knuffelen verlaagt volgens hem cortisol en activeert kalmerende hersenmechanismen. — [[0370 - The Doctor That Got Banned For Speaking Out “We've Been Lied To About Med]] `1:55:12`
+- Hij noemt de achteruitgang van vertrouwen en angst om de waarheid te spreken een stressfactor voor de maatschappij; deugdzaam handelen, eerlijkheid en niet manipuleren voor geld zijn volgens hem onderdeel van de oplossing. — [[0370 - The Doctor That Got Banned For Speaking Out “We've Been Lied To About Med]] `1:56:15`
 - Als je niet verwacht te worden betrapt, voelen mensen zich toch minder verbonden met iemand die tegen hen liegt: dyades met een liegende partner voelden zich minder dichtbij, en meer liegen gaat samen met meer eenzaamheid. — [[0613 - Can You Spot A Psychopath In 5 Seconds The Science Of Dark Personalities]] `52:25`
 - Zelfs 'sociale' leugens om gevoelens te sparen creëren afstand in plaats van nabijheid; liegers worden als minder warm, competent en moreel gezien, en geven minder over zichzelf bloot waardoor wederkerigheid in gesprekken wegvalt. — [[0613 - Can You Spot A Psychopath In 5 Seconds The Science Of Dark Personalities]] `53:28`
 - Mensen geven meer geld en sympathie aan echte dan aan valse smeekbeden bij vermissingen, hoewel ze niet weten wie liegt; we zijn niet totaal kansloos in het voelen van echtheid. — [[0613 - Can You Spot A Psychopath In 5 Seconds The Science Of Dark Personalities]] `55:31`
@@ -96,7 +115,8 @@ afleveringen: 16
 - Reconnect is zijn slotboodschap: verbinding met anderen is goed voor oxytocine, hersengezondheid en maatschappij; hij noemt 'disconnection syndrome' in zijn boek Brain Wash. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `1:52:21`
 
 ## Protocollen
+- **Malhotra's dagelijkse hartgezonde routine**: Slaap minstens 7 uur → Begin de dag met 20-40 minuten ademwerk of meditatie → Eet twee tot drie maaltijden van echt voedsel tot je vol zit; geen ultrabewerkt voedsel → Bouw maaltijden rond extra vierge olijfolie, noten en zaden, vette vis (minstens 2 keer per week), 5-7 porties fruit en groente, weinig zetmeel en suiker → Beweeg ± 150 minuten per week matig (bijvoorbeeld 30 minuten fietsen met hartslag ± 115, vijf keer per week) → Onderhoud sociale contacten en knuffel — [[0370 - The Doctor That Got Banned For Speaking Out “We've Been Lied To About Med]] `1:48:28`
 - **Tanzi/Ornish-leefstijlprogramma bij Alzheimer of MCI**: Meer bewegen. → Plantaardiger Mediterraan eten, rijk aan polyfenolen en goede vetten. → Stress verminderen. → Een uur per dag mediteren. → Sociale interactie stimuleren. → Duur van het onderzoek: 20 weken, 51 deelnemers. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `1:34:16`
 
 ## Verwant
-[[Loneliness]], [[Communication]], [[Intrinsic motivation]], [[Leadership]], [[Identity]], [[Resilience]], [[Creativity]], [[Career]], [[Happiness]], [[Mental health]], [[Parenting]], [[Sleep]], [[Purpose]], [[Anxiety]], [[Conformity]]
+[[Loneliness]], [[Sleep]], [[Communication]], [[Intrinsic motivation]], [[Anxiety]], [[Leadership]], [[Resilience]], [[Creativity]], [[Parenting]], [[Purpose]], [[Identity]], [[Career]], [[Happiness]], [[Comfort zone]], [[Mental health]]

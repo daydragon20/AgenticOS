@@ -17,4 +17,4 @@ afleveringen: 1
 - Een trojan op je computer geeft de aanvaller webcam, microfoon, toetsaanslagen en het hele bestandssysteem. Het afplakken van een laptopcamera is daarom verstandig. — [[0636 - The Hacker Who Hunts Predators Do These 3 Things Before You Get Hacked!]] `42:12`
 
 ## Verwant
-[[Session cookie]], [[Credit freeze]], [[Bluetooth]], [[Mobile advertising ID]], [[Sextortion]], [[Parental monitoring]], [[Mesh network]], [[Internet of things]], [[Deepfake]], [[Data breach]], [[Cybersecurity]], [[Rolling code]], [[Spyware]], [[Wi-Fi security]], [[Artificial intelligence]]
+[[Data breach]], [[Session cookie]], [[Parental monitoring]], [[Faraday bag]], [[Artificial intelligence]], [[Two-factor authentication]], [[VLAN]], [[Mobile advertising ID]], [[Sextortion]], [[Identity theft]], [[Wi-Fi security]], [[Data broker]], [[Rolling code]], [[Zero-day exploit]], [[Hardware security key]]

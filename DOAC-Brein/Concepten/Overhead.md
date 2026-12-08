@@ -21,4 +21,4 @@ afleveringen: 1
 - **Het charity: water-model voor transparante giften**: Open twee bankrekeningen en laat ze apart auditen: een voor publieke giften, een voor overhead. → Beloof het publiek dat 100% van elke gift naar projecten gaat. → Zoek een kleine groep ondernemers en leiders die de overhead (salarissen, huur, vluchten, insurance, kantoorbenodigdheden) betalen. → Stuur elke gever foto, video en satellietbeeld van het project als bewijs. → Deel verhalen van impact en laat gevers zien wat hun gift deed. — [[0153 - How I Raised $700 Million Charity Water Founder]] `52:20`
 
 ## Verwant
-[[Identity]], [[Nonprofit business model]], [[Brand building]], [[Generosity]], [[Integrity]], [[Mentorship]], [[Fundraising ask]], [[Environment design]], [[Marketing & sales]], [[Dark side]], [[Fear of failure]], [[Addiction]], [[Clean water]], [[Work-life balance]], [[Early adopters]]
+[[Fundraising ask]], [[Radical transparency]], [[Early adopters]], [[Clean water]], [[Brand building]], [[Generosity]], [[Service]], [[Nonprofit business model]], [[Fundraising]], [[Environment design]], [[Storytelling]], [[Integrity]], [[Marketing & sales]], [[Resilience]], [[Mentorship]]

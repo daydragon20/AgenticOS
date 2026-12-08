@@ -21,4 +21,4 @@ afleveringen: 3
 - Doelen als huis, auto en status brengen geen duurzaam geluk ('that's not it at all'); behoefte aan verbinding, liefde en waarheid wordt verkeerd gelabeld als geld of status. — [[0201 - Stephen Fry “Lost, alone and I wanted to take my life”]] `23:58`
 
 ## Verwant
-[[Sleep]], [[Imposter syndrome]], [[Work-life balance]], [[Resilience]], [[Depression]], [[Social media]], [[Creativiteit]], [[Exercise]], [[Self-criticism]], [[Personal branding]], [[Anxiety]], [[Entrepreneurship]], [[Introversion]], [[Luck]], [[Men's mental health]]
+[[Sleep]], [[Imposter syndrome]], [[Resilience]], [[Work-life balance]], [[Depression]], [[Exercise]], [[Creativiteit]], [[Social media]], [[Men's mental health]], [[Sustainability]], [[Personal branding]], [[Cyberbullying]], [[Fear of missing out]], [[Anxiety]], [[Self-criticism]]

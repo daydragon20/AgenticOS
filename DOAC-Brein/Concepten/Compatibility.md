@@ -22,4 +22,4 @@ afleveringen: 2
 - Context speelt een grote rol bij aantrekking: politiek is volgens hem de afgelopen 20 jaar een topfilter geworden bij daten; een grote meerderheid van vrouwen en een aanzienlijk deel van mannen zou geen seks hebben met iemand met tegengestelde politieke overtuigingen. ⚠️ — [[0187 - World’s No.1 Matchmaker How To FIND And KEEP Real Love! Paul Brunson]] `1:26:32`
 
 ## Verwant
-[[Marriage]], [[Pornography]], [[Quality time]], [[Expectations]], [[Communication]], [[Attachment]], [[Sexual frequency]], [[Sex therapy]], [[Sexual self-confidence]], [[Sex education]], [[Mindfulness]], [[Relationship]], [[Fight-or-flight response]], [[Vaginismus]], [[Assumption]]
+[[Communication]], [[Pornography]], [[Quality time]], [[Expectations]], [[Marriage]], [[Adaptation]], [[Vaginismus]], [[Mental health]], [[Compromise]], [[Mindfulness]], [[Asexuality]], [[Feedback]], [[Fight-or-flight response]], [[Technology distraction]], [[Sexual self-confidence]]

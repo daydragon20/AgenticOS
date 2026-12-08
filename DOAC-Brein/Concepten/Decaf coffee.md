@@ -13,4 +13,4 @@ afleveringen: 1
 - **Kies cafeinevrije koffie als je cafeine wilt beperken.** — Decaf kan lekker zijn en heeft minder nadeel voor wie zich zorgen maakt over cafeine. — [[0300 - The Coffee Expert The Surprising Link Between Coffee, Mental Health, Depr]] `12:09`
 
 ## Verwant
-[[Adenosine]], [[Caffeine tolerance]], [[Cognitive decline]], [[Climate change]], [[Caffeine]], [[Passion]], [[Polyphenol]], [[Sleep]], [[Coffee]], [[Coffee grinder]], [[Freshness]], [[Empathy]], [[Specialty coffee]], [[Anxiety]], [[Communication skills]]
+[[Freshness]], [[Cancer]], [[Specialty coffee]], [[Epidemiology]], [[Coffee grinder]], [[Communication skills]], [[Sleep]], [[Alzheimer's disease]], [[Adenosine]], [[Cognitive decline]], [[Coffee]], [[Caffeine]], [[Habit]], [[Anxiety]], [[Gut microbiome]]

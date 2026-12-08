@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 10
+afleveringen: 11
 ---
 # Panic attack
 
-*Komt voor in 10 aflevering(en).*
+*Komt voor in 11 aflevering(en).*
 
 ## Hoe gasten het zien
 - Je kunt niet zitten, staan, eten of drinken; het is angstaanjagend omdat je denkt dat het blijvend is. — [[0106 - Jimmy Carr The Easiest Way To Live A Happier Life]]
@@ -16,6 +16,7 @@ afleveringen: 10
 - Paniekaanvallen die begonnen na zijn roem en tijdens optredens opkwamen, met tics en niet kunnen praten. — [[0178 - Lewis Capaldi The Untold Story Of Becoming A Global Superstar At 22]]
 - Zijn paniekaanval op de snelweg (vernauwd zicht, gevoelloze vingers, vreemde smaak) bracht hem in het ziekenhuis en was de aanleiding voor meditatie. — [[0189 - Whoop Founder How I Built A $3.6 BILLION Company & BEAT Apple! Will Ahmed]]
 - Eerste aanval op 25 voor ontmoeting met de prins; ze leerde dat je bang wordt van het gevoel zelf en dat dit paniek voedt. — [[0264 - Rita Ora “I Lived With Constant Anxiety”…After Being Signed By Jay-Z At 1]]
+- Plotselinge lichamelijke aanval die op een hartaanval kan lijken; hij ging daarvoor vaak naar de spoedeisende hulp. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]]
 
 ## Advies
 - **Zeg nee tegen uitnodigingen of banen die niet bij je passen of triggerend zijn.** — Het beschermt haar mentale gezondheid; ze bouwt liever nieuwe wegen. — [[0116 - Fearne Cotton THIS Is How To Build Confidence & Set Yourself Free]] `35:10`
@@ -25,6 +26,7 @@ afleveringen: 10
 - **Herken angstsymptomen als angst en laat de gedachte 'wat als het niet zo is' niet de overhand krijgen.** — De symptomen voeden de angst in een lus. — [[0178 - Lewis Capaldi The Untold Story Of Becoming A Global Superstar At 22]] `19:43`
 - **Vertel mensen eerlijk dat je een paniekaanval hebt.** — Openheid haalt de schaamte weg; hij doet het ook op het podium. — [[0178 - Lewis Capaldi The Untold Story Of Becoming A Global Superstar At 22]] `21:17`
 - **Laat iemand die je vertrouwt je kalmeren tijdens een aanval.** — Een angstige helper (zijn vader) maakt het erger. — [[0178 - Lewis Capaldi The Untold Story Of Becoming A Global Superstar At 22]] `18:41`
+- **Zoek hulp bij paniekaanvallen en gebruik ademhalingsoefeningen.** — Het bleek angst en niet zijn hart. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `44:01`
 
 ## Inzichten
 - Hij kreeg ongeveer een jaar lang angst en paniekaanvallen, wat hij toeschrijft aan controleverlies; hij probeerde de controle terug te krijgen door zijn omgeving te beperken. — [[0081 - Ben Fogle - Overcoming My Lifelong Battle With Self-doubt]] `1:17:01`
@@ -46,6 +48,7 @@ afleveringen: 10
 - Op de Grammys had hij de hele avond een paniekaanval en was blij dat hij niet won; hij denkt dat zijn lichaam hem iets vertelde over teveel aandacht. — [[0178 - Lewis Capaldi The Untold Story Of Becoming A Global Superstar At 22]] `1:35:22`
 - Een paniekaanval op de snelweg (vernauwd zicht, doffe vingers, vreemde smaak; hij reed zelf naar het ziekenhuis) was zijn wake-upcall. Twee dagen later schreef hij zich in voor een Transcendentale Meditatie-cursus en doet dat sindsdien dagelijks. — [[0189 - Whoop Founder How I Built A $3.6 BILLION Company & BEAT Apple! Will Ahmed]] `18:23`
 - Haar eerste paniekaanval kreeg ze op 25 vlak voor ze Prins Charles ontmoette; ze zong daarna met een foute tekst. Ze leerde in therapie dat paniek ontstaat uit angst voor paniek. — [[0264 - Rita Ora “I Lived With Constant Anxiety”…After Being Signed By Jay-Z At 1]] `44:52`
+- Zijn eerste paniekaanval had hij al in de eerste klas. Een latere grote tijdens een rit naar Orangeburg na zijn vierde ontslag: snelle hartslag, droge mond, zweet, duizeligheid. Hij ging naar de spoedeisende hulp omdat hij dacht een hartaanval te hebben. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `43:00`
 
 ## Verwant
-[[Authenticity]], [[Anxiety]], [[Purpose]], [[Meditation]], [[Identity]], [[Gratitude]], [[Social media]], [[Depression]], [[Relationship]], [[Money]], [[Imposter syndrome]], [[Exercise]], [[Resilience]], [[Impostor syndrome]], [[Therapy]]
+[[Authenticity]], [[Anxiety]], [[Meditation]], [[Purpose]], [[Gratitude]], [[Depression]], [[Social media]], [[Identity]], [[Resilience]], [[Impostor syndrome]], [[Therapy]], [[Imposter syndrome]], [[Relationship]], [[Grief]], [[Exercise]]

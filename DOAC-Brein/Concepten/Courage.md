@@ -1,20 +1,24 @@
 ---
 type: concept
-afleveringen: 7
+afleveringen: 9
 ---
 # Courage
 
-*Komt voor in 7 aflevering(en).*
+*Komt voor in 9 aflevering(en).*
 
 ## Hoe gasten het zien
 - Volgens Ben is moed niet gevechtsbereidheid maar de eerste stap zetten, zoals je moeder vertellen dat je toch het leger in wilt. — [[0069 - Suicidal Drug Addict To Elite Military Commando with Ben Williams]]
 - Moed komt eerst en vertrouwen volgt; door stappen buiten je comfortzone te zetten bouw je bewijs op. — [[0100 - Ann Summers CEO The Heartbreaking Story Of One Of Britain’s Richest Women]]
+- Definitie: doen wat je vreest; verschil tussen ondernemers en aspirant-ondernemers. — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]]
 - Moed is besmettelijk; vragen stellen en standpunt innemen valt vaak mee. — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]]
 
 ## Advies
 - **Zoek het doel dat je als kind had en zet één kleine stap ernaartoe.** — De afstand tot je droom voelt groter naarmate je langer wacht; kleine stappen sluiten die kloof. — [[0069 - Suicidal Drug Addict To Elite Military Commando with Ben Williams]] `43:34`
 - **Kies moed boven wachten op zelfvertrouwen.** — Moed creëert bewijs, daarna volgt vertrouwen en wordt je comfortzone groter. — [[0100 - Ann Summers CEO The Heartbreaking Story Of One Of Britain’s Richest Women]] `20:51`
 - **Laat anderen hun reactie hebben en spreek zelf je waarheid uit.** — Het gaat om jouw moed en jouw beslissing, niet om hun reactie. — [[0304 - Mel Robbins Saying These 2 Words Will Fix Your Anxiety! The New Trick For]] `1:03:49`
+- **Begin gesprekken met een brede, open vraag en laat de ander leiden.** — Het levert de meest eerlijke en diepe gesprekken op. — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]] `44:03`
+- **Doe wat je vreest en wed op jezelf.** — Ondernemers verschillen van aspirant-ondernemers doordat ze durven proberen. — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]] `45:36`
+- **Wees bereid eenzaam te zijn als je wilt leiden en leid met eerlijkheid, objectiviteit en moed.** — Leiderschap betekent actie die anderen laat volgen ook als ze je niet mogen. — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]] `2:34:35`
 - **Gebruik geschreven beloftes of brieven om je leven te evalueren bij grote risico's.** — Het dwong hem na te denken over wat hij zijn dierbaren wilde zeggen en wat hij wilde veranderen. — [[0603 - Pete Buttigieg Saving the American Dream Before Time Runs Out]] `1:48:06`
 
 ## Inzichten
@@ -32,6 +36,11 @@ afleveringen: 7
 - Ondernemerschap is niet voor iedereen; moed is functioneren met angst, besluiten op 70% en met eigen geld spelen. Een intrapreneur speelt in Vegas met andermans fiches. Er zijn serial entrepreneurs (bouwen en flippen) en langespelers die één bedrijf laten groeien tot overname. — [[0151 - Dermalogica Founder Building A Billion Dollar Business While Looking Afte]] `1:14:52`
 - Mensen hebben geen signaalprobleem maar een probleem met handelen op het signaal; hun instinct klopte meestal al jaren eerder (denk terug aan relaties die faalden). — [[0304 - Mel Robbins Saying These 2 Words Will Fix Your Anxiety! The New Trick For]] `07:15`
 - Als je bang bent voor de reactie van een ander (bijvoorbeeld ouders), laat hen hun reactie hebben; het gaat om jouw moed om de waarheid te zeggen. — [[0304 - Mel Robbins Saying These 2 Words Will Fix Your Anxiety! The New Trick For]] `1:03:49`
+- Hij wil liever worden bespot omdat hij anders is dan veilig zijn; de definitie van cool is aan jou. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `1:00:41`
+- Steven opent gesprekken met een brede vraag als 'wat staat er nu vooraan in je hoofd' en laat het gesprek gaan waar de gast heen gaat; dat leverde de beste gesprekken (onder andere met Simon Sinek die eenzaamheid noemde). — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]] `44:03`
+- Courage is doen wat je vreest. Ondernemers hebben moed om te proberen; aspirant-ondernemers praten over de dag dat ze die moed hebben. — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]] `45:36`
+- Bustamante noemt 'vertrouwen in jezelf' eigenlijk gokken op kansen die je geleerd hebt; zoals Schwarzenegger weet dat niemand zijn mislukte films onthoudt, onthoudt men alleen successen. — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]] `47:12`
+- Een goede leider heeft eerlijkheid, objectiviteit en moed, en moet bereid zijn eenzaam te zijn: 'lonely at the top' is het onvermijdelijke prijskaartje. — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]] `2:34:35`
 - Coming out: hij erkende het pas ver in zijn twintigers omdat hij wilde dat het niet waar was; het proces eindigde met het vertellen aan een vriend toen hij burgemeester werd. Het keerpunt was de brief die hij schreef voor het geval hij niet terug zou komen uit Afghanistan: 'ik weet niet wat het is om verliefd te zijn'. Hij beloofde zichzelf het aan te pakken bij veilige terugkeer. — [[0603 - Pete Buttigieg Saving the American Dream Before Time Runs Out]] `1:46:04`
 - Zijn show draait om geen angst voor vragen en niet te tribaal zijn; hij kan zeggen dat hij fouten maakt en verbetert publiekelijk. — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]] `1:24:31`
 - Moed is besmettelijk: je kunt over controversiële zaken praten en het valt meestal mee met de reacties. — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]] `1:26:03`
@@ -40,4 +49,4 @@ afleveringen: 7
 - **Eerste stap uit een verslaving en leegte (Bens route)**: Herinner je wat je als kind wilde worden; ga zitten met de vraag wat je echt wilt. → Vertel het aan iemand die dichtbij staat en zoek steun (bij hem moeder en vriendin). → Gooi de middelen weg en begin direct met kleine gezonde stappen: hardlopen, gezond eten, opruimen. → Begin een concreet traject met een einddoel (sollicitatie, selectie) en werk eraan met fysieke training. → Haal de eerste mijlpaal en erken die voor jezelf. — [[0069 - Suicidal Drug Addict To Elite Military Commando with Ben Williams]] `31:06`
 
 ## Verwant
-[[Addiction]], [[Resilience]], [[Purpose]], [[Leadership]], [[Trauma]], [[Decision making]], [[Happiness]], [[Work-life balance]], [[Parenting]], [[Therapy]], [[Family]], [[Identity]], [[Integrity]], [[Validation]], [[Childhood trauma]]
+[[Resilience]], [[Leadership]], [[Trauma]], [[Addiction]], [[Purpose]], [[Work-life balance]], [[Happiness]], [[Parenting]], [[Decision making]], [[Therapy]], [[Entrepreneurship]], [[Grief]], [[Marketing]], [[Persistence]], [[Responsibility]]

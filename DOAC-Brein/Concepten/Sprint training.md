@@ -20,4 +20,4 @@ afleveringen: 1
 - **Noorse 4x4**: Kies fiets, loopband of andere cardiomachine. → Ga 4 minuten op 85-95% van je maximale hartslag. → Rust 3 minuten. → Herhaal in totaal 4 keer. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `1:02:29`
 
 ## Verwant
-[[Cortisol]], [[Protein]], [[Menstrual cycle]], [[Intermittent fasting]], [[Menopause]], [[Creatine]], [[ACL injury]], [[Caloric deficit]], [[Omega-3]], [[Sleep]], [[Magnesium]], [[PCOS]], [[Carbohydrates]], [[Insulin resistance]], [[Muscle mass]]
+[[Cortisol]], [[Sauna]], [[Tendon and ligament strength]], [[Creatine]], [[Deceleration training]], [[PCOS]], [[Fall prevention]], [[Ketones]], [[Progressive overload]], [[Sleep]], [[VO2 max]], [[Collagen]], [[Electrolytes]], [[Magnesium]], [[Pelvic floor]]

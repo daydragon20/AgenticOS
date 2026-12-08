@@ -14,4 +14,4 @@ afleveringen: 1
 - Bravoure als verdediging leidt tot zelfschade: je gaat van verdedigen naar proactief aanvallen, en gebrek aan duidelijkheid (niemand zegt 'ik heb niets tegen jou') laat spanning escaleren. — [[0132 - Wretch 32 How To Build Unstoppable Self-Belief]] `12:57`
 
 ## Verwant
-[[Mindset]], [[Consistency]], [[Mentorship]], [[Investing]], [[Fatherhood]], [[Entrepreneurship]], [[Property]], [[Fame]], [[Imposter syndrome]], [[Presence]], [[Work-life balance]], [[Quality]], [[Legacy]], [[Resilience]], [[Obsession]]
+[[Quality]], [[Fame]], [[Communication]], [[Investing]], [[Consistency]], [[Fatherhood]], [[Calling]], [[Imposter syndrome]], [[Resilience]], [[Networking]], [[Mentorship]], [[Work-life balance]], [[Entrepreneurship]], [[Presence]], [[Mindset]]

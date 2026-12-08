@@ -13,4 +13,4 @@ afleveringen: 1
 - We kiezen geen tegenpolen, we besteden onze eigen verdrongen behoeften (verbinding of onafhankelijkheid) uit aan de partner. Het wordt anders zodra je het deel dat de ander speelt zelf integreert. — [[0305 - Esther Perel (Love & Sex Expert) Why Men Love Porn More Than Their Partne]] `17:19`
 
 ## Verwant
-[[Attachment]], [[Sexual communication]], [[Eroticism]], [[Interdependence]], [[Relationship]], [[Ambiguous loss]], [[Pornography]], [[Desire]], [[Gender socialization]], [[Free play]], [[Uncertainty tolerance]], [[Conflict]], [[Security vs freedom]], [[Play]], [[Trauma]]
+[[Sexual desire gender bias]], [[Negative sentiment override]], [[Pursuer-distancer dynamic]], [[Interdependence]], [[Loneliness]], [[Uncertainty tolerance]], [[Ambiguous loss]], [[Gender socialization]], [[Conflict]], [[Bids for connection]], [[Attachment]], [[Pornography]], [[Figure-eight loop]], [[Relational pattern]], [[Novelty]]

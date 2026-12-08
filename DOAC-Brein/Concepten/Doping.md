@@ -17,4 +17,4 @@ afleveringen: 1
 - Ze draaide zelf jarenlang een blinde vlek op: ze zag de erosie en de zware drinkgewoonten van haar broer maar greep niet in, omdat succes en uiterlijk geluk het wegmoffelden. Familie kan zo samen wegkijken. — [[0068 - How To Chase Your Dreams Without Fear Holding You Back with Fran Millar]] `11:22`
 
 ## Verwant
-[[Identity]], [[Hard work]], [[Mortality]], [[Self-trust]], [[Foreboding joy]], [[Chimp model]], [[Career change]], [[Gender bias]], [[Authenticity]], [[Anxiety]], [[Societal pressure]], [[Marginal gains]], [[Milgram experiment]], [[Compassionate ruthlessness]], [[Social connection]]
+[[Emotional regulation]], [[Comfort zone]], [[Retail]], [[Compassionate ruthlessness]], [[Chimp model]], [[Social connection]], [[Societal pressure]], [[Gender bias]], [[Authenticity]], [[Radical candor]], [[Self-trust]], [[Onboarding]], [[Anxiety]], [[Work-life balance]], [[Team culture]]

@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 7
+afleveringen: 10
 ---
 # Recovery
 
-*Komt voor in 7 aflevering(en).*
+*Komt voor in 10 aflevering(en).*
 
 ## Hoe gasten het zien
 - Whoop-score voor hoe hersteld het lichaam is, bepaald door onder meer HRV; stuurt de keuze hoeveel je die dag aankunt. — [[0189 - Whoop Founder How I Built A $3.6 BILLION Company & BEAT Apple! Will Ahmed]]
@@ -20,6 +20,7 @@ afleveringen: 7
 - **Wees eerlijk over je problemen, in plaats van ze te verbergen.** — Eerlijkheid redde zijn leven. — [[0261 - JACKASS Star Steve-O A SHOCKING Story Of Unaddressed Childhood Trauma, 3-]] `01:03`
 - **Bij het herstellen van verslaving: maak nieuwe vrienden voor je oude loslaat.** — Eenzaamheid trekt je terug naar oude gewoonten. — [[0280 - Trinny Woodall How She Went From Drug Addict To Building A $300m Business]] `05:11`
 - **Als je een venster van motivatie hebt om hulp te zoeken, gebruik het meteen.** — Het moment is klein. — [[0280 - Trinny Woodall How She Went From Drug Addict To Building A $300m Business]] `06:14`
+- **Luister naar je lichaam en geef het rust als het herstellen moet.** — Het lichaam geeft aan wat het nodig heeft. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]] `2:00:36`
 - **Eet genoeg om je training te dragen als je veel traint.** — Onder-eten bij hard trainen is een mismatch en schaadt herstel. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `16:37`
 - **Prioriteer slaap voor herstel; gebruik sauna als aanvulling.** — Groeihormoon en IGF-1 pieken tijdens slaap. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `1:23:09`
 - **Beweeg zodat je harder moet ademen en herstel daarna goed.** — Training met herstel maakt meer mitochondria en een efficiënter lichaam. — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]] `2:27:15`
@@ -39,6 +40,8 @@ afleveringen: 7
 - Verslaving is volgens hem de enige ziekte waarbij je na behandeling een betere versie van jezelf wordt dan voor je ziek werd. — [[0261 - JACKASS Star Steve-O A SHOCKING Story Of Unaddressed Childhood Trauma, 3-]] `1:16:00`
 - Wie begint te herstellen moet oude gebruikende vrienden loslaten; zonder nieuwe vrienden leidt eenzaamheid naar terugval. Wie herstel kent en toch gebruikt, voelt bij elke keer schuld. — [[0280 - Trinny Woodall How She Went From Drug Addict To Building A $300m Business]] `05:11`
 - Een pact met vrienden om samen naar rehab te gaan werkte maar één keer: ze belde direct de ochtend erna een therapeut om binnen twee uur te vertrekken, omdat het venster klein was. Alle drie die vrienden zijn later overleden. — [[0280 - Trinny Woodall How She Went From Drug Addict To Building A $300m Business]] `06:14`
+- Slaap en herstel zijn niet hetzelfde: je kunt prima slapen maar fysiologisch niet voldoende herstellen. Ze overlappen als een venndiagram. — [[0328 - The Muscle Growth Doctor The Anti-Ageing Cure No One Is Talking About!, E]] `1:26:47`
+- Topatleten blijven fit door slimmer te werken: efficiënte training, strak gemonitorde voeding, herstel en slaap worden gevolgd (bijvoorbeeld met Whoop). — [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]] `1:05:59`
 - Wie train hard maar te weinig eet (exorcist Emily) mist de energie voor herstel; het onderscheid tussen inspanning en voeding is vaak de fout. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `16:37`
 - ACL-blessures bij topsporters ontstaan vaak bij vermoeidheid of overtraining: een verkeerde stap en de schuifkracht komt voor de band kan stabiliseren. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `44:19`
 - Slaap is herstel nummer één: groeihormoon en IGF-1 pieken, spieren groeien en de hersenen ruimen op. Sauna noemt ze 'lazy cardio' en verlies van oestrogeen maakt zoutregulatie slechter. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `1:23:09`
@@ -49,4 +52,4 @@ afleveringen: 7
 - **Strain afstemmen op Recovery**: Kijk 's ochtends naar je recovery-score → Bij laag herstel (rond 50%): doe rust, wandel of een strain rond 10 → Bij hoog herstel (rond 75% of meer): ga hard, strain 16-18 → Vermijd dagelijks hoge strain tenzij je professioneel en extreem goed hersteld bent → Varieer de strain over de week — [[0189 - Whoop Founder How I Built A $3.6 BILLION Company & BEAT Apple! Will Ahmed]] `58:57`
 
 ## Verwant
-[[Addiction]], [[Burnout]], [[Meditation]], [[Sleep]], [[Competition]], [[Boundaries]], [[Creativity]], [[Spirituality]], [[Anxiety]], [[Authenticity]], [[Honesty]], [[Fame]], [[Breathwork]], [[Company culture]], [[Resilience]]
+[[Sleep]], [[Addiction]], [[Burnout]], [[Boundaries]], [[Anxiety]], [[Resilience]], [[Meditation]], [[Stress]], [[Exercise]], [[Motivation]], [[Habits]], [[Longevity]], [[Progressive overload]], [[VO2 max]], [[Protein]]

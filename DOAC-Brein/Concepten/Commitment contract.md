@@ -13,4 +13,4 @@ afleveringen: 1
 - **Maak jezelf verantwoordelijk met een commitment contract of een trainer.** — Een steek in plaats van een wortel houdt vol; hij vindt de NRA-variant te extreem voor iedereen. — [[0262 - Harvard Professor 10,000 Steps A Day Is A LIE! Revealing The 7 BIG LIES A]] `1:22:35`
 
 ## Verwant
-[[Steps]], [[Insulin]], [[Sarcopenia]], [[Sleep]], [[Plantar fasciitis]], [[Aging]], [[Retirement]], [[Muscle mass]], [[Running]], [[Genetics]], [[Diet]], [[Osteoarthritis]], [[Strength training]], [[Play]], [[Weight loss]]
+[[Workplace]], [[Senescence]], [[Sarcopenia]], [[Cancer]], [[Running]], [[Steps]], [[Hypertension]], [[Sedentary behavior]], [[Diet]], [[Exercise]], [[Barefoot running]], [[Aging]], [[Sleep]], [[Alzheimer's disease]], [[Sugar]]

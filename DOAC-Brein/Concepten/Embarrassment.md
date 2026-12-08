@@ -10,4 +10,4 @@ afleveringen: 1
 - Gevoel dat je jezelf tekortdeed tegenover anderen, anders dan schaamte die zich naar binnen richt. — [[0212 - Derren Brown UNLOCK The Secret Power Of Your Mind!]]
 
 ## Verwant
-[[Narrative]], [[Meaning]], [[Stoicism]], [[Hypnosis]], [[Craft mastery]], [[Gratitude]], [[Shadow]], [[Placebo effect]], [[Shame]], [[Anxiety]], [[Authenticity]], [[Introversion]], [[Midlife]], [[Trauma]], [[Skepticism]]
+[[Shadow]], [[Relationships]], [[Law of attraction]], [[Midlife]], [[Misdirection]], [[Communication]], [[Motivation]], [[Authenticity]], [[Compassion]], [[Anxiety]], [[Trauma]], [[Hypnosis]], [[Delayed gratification]], [[Narrative]], [[Shame]]

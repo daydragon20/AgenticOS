@@ -22,4 +22,4 @@ afleveringen: 1
 - **Time restricted eating**: Kies een eetvenster van ongeveer 10 uur (bijv. 11:00-21:00 of 08:00-18:00) → Verander niet wat je eet, alleen wanneer → Drink buiten het venster alleen zwarte koffie of thee → Eet niet vlak voor het slapen → Pas aan op je ritme en volgens je eigen reactie — [[0209 - Doctor Tim Spector The Shocking New Truth About Weight Loss, Calories & D]] `35:04`
 
 ## Verwant
-[[Intermittent fasting]], [[Artificial sweetener]], [[Plant diversity]], [[Coffee]], [[Vitamin supplement]], [[Probiotics]], [[Gut-brain axis]], [[Ultra-processed food]], [[Circadian rhythm]], [[Glucose spike]], [[Food industry lobbying]], [[Ketogenic diet]], [[Fermented food]], [[Blastocystis]], [[Epidemiology]]
+[[Gut-brain axis]], [[Circadian rhythm]], [[Artificial sweetener]], [[Exercise]], [[Glucose spike]], [[Ketogenic diet]], [[Epidemiology]], [[Gluten intolerance]], [[Sugar]], [[Fermented food]], [[Vitamin supplement]], [[Coffee]], [[Food industry lobbying]], [[ADHD]], [[Olive oil]]

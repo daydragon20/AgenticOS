@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 13
+afleveringen: 14
 ---
 # Legacy
 
-*Komt voor in 13 aflevering(en).*
+*Komt voor in 14 aflevering(en).*
 
 ## Hoe gasten het zien
 - Hij hecht waarde aan wat vader en zoon samen hebben opgebouwd, als verhaal. — [[0059 - Eddie Hearn on Selling Matchroom For 5 Billion]]
@@ -17,6 +17,7 @@ afleveringen: 13
 - Zijn kinderen zijn niet zijn nalatenschap; wat hij samen met hen bouwt en de glimlach die hij achterlaat wel. — [[0283 - Nick Cannon How I ACCIDENTALLY Built A $1.3 Billion Business & My Ex-Wife]]
 - Hij wil dat zijn Kerstmuziek mensen nog generaties verbindt; 'rijk' zijn is geloof, familie en vrienden. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]]
 - Wat je doorgeeft aan mensen telt voor Henry zwaarder dan trofeeën. — [[0314 - Thierry Henry (EXCLUSIVE) I Cried Every Single Day, Dealing With Depressi]]
+- Hij wil dat zijn zoon zich herinnert dat hij mensen goed behandelde en zonder voorsprong succes had. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]]
 - De wereld beter achterlaten dan je hem aantrof. — [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]]
 
 ## Advies
@@ -45,7 +46,8 @@ afleveringen: 13
 - Zijn antwoord aan zijn kinderen over een goed leven: rijk is geloof, familie, vriendschap; wie de meeste spullen heeft is vaak het ongelukkigst. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]] `1:16:16`
 - Later zag hij dat telt hoe je inspireert en wat je overdraagt, niet alleen titels. — [[0314 - Thierry Henry (EXCLUSIVE) I Cried Every Single Day, Dealing With Depressi]] `52:05`
 - Een fan vertelde hem dat hij zijn leven veranderde; dat toonde hem dat overdragen en inspireren zwaarder weegt dan titels, en dat zijn vaders missie zo toch zin kreeg. — [[0314 - Thierry Henry (EXCLUSIVE) I Cried Every Single Day, Dealing With Depressi]] `1:50:01`
+- Hij zegt nooit nee tegen een foto of handtekening omdat hij het als compliment ziet en weet hoe het voelt afgewezen te worden. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `1:49:18`
 - Poirier wil de wereld beter achterlaten; zijn stichting begon spontaan toen hij vechtspullen verkocht voor het gezin van een gedode agent en groeide uit tot de Good Fight Foundation. — [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]] `1:29:09`
 
 ## Verwant
-[[Parenting]], [[Therapy]], [[Resilience]], [[Work-life balance]], [[Purpose]], [[Childhood trauma]], [[Depression]], [[Communication]], [[People pleasing]], [[Social media]], [[Authenticity]], [[Entrepreneurship]], [[Trauma]], [[Relationships]], [[Regret]]
+[[Parenting]], [[Therapy]], [[Resilience]], [[Work-life balance]], [[Depression]], [[Social media]], [[Purpose]], [[Communication]], [[Authenticity]], [[Childhood trauma]], [[Entrepreneurship]], [[People pleasing]], [[Mentorship]], [[Mental health]], [[Relationships]]

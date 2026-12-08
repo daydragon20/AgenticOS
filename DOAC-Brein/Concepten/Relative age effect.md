@@ -14,4 +14,4 @@ afleveringen: 1
 - Kinderen geboren in juli of augustus zijn kleiner en moeten vroeg hun persoonlijkheid ontwikkelen; ze worden minder vaak voetballer of topsporter omdat ze vroeg achter lopen, en zijn vaker verkopers of ondernemers. Hij verwijst naar data zonder bron. ⚠️ — [[0079 - Russell Kane How To Build Confidence & Stay Young]] `49:19`
 
 ## Verwant
-[[Intermittent fasting]], [[Longevity]], [[Personal responsibility]], [[Deliberate practice]], [[Insight]], [[Mental health]], [[Objectivity]], [[Age discrimination]], [[Genetics]], [[Social connection]], [[Performance anxiety]], [[Upward social comparison]], [[Cancel culture]], [[NAD]], [[Luck]]
+[[Objectivity]], [[Comfort zone]], [[Hair loss]], [[Mental health]], [[Obesity]], [[Social connection]], [[Self-awareness]], [[Genetics]], [[Infidelity]], [[Autophagy]], [[Biohacking]], [[Upward social comparison]], [[Performance anxiety]], [[Intermittent fasting]], [[Black box thinking]]

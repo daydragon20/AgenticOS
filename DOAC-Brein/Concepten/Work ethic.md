@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 16
+afleveringen: 17
 ---
 # Work ethic
 
-*Komt voor in 16 aflevering(en).*
+*Komt voor in 17 aflevering(en).*
 
 ## Hoe gasten het zien
 - Hard werken moet een dagelijkse levensstijl zijn, geen aan/uit-knop; dan is wedstrijddag geen grote verschuiving. — [[0076 - Rio Ferdinand Reveals The Training Ground & Dressing Room Secrets That Ma]]
@@ -87,6 +87,8 @@ afleveringen: 16
 - Haar doorbraak kwam doordat ze er altijd was: stage in een studio waar ze thee zette en gratis backing vocals zong, werken in een sneakerwinkel en zingen in de pub van haar vader. Zo kwam een demo bij Jay Brown van Roc Nation. — [[0264 - Rita Ora “I Lived With Constant Anxiety”…After Being Signed By Jay-Z At 1]] `26:39`
 - Ze had geen plan B; ze citeerde (naar eigen zeggen) Steve Jobs dat je met een plan B nooit alles in plan A steekt. Ze vroeg haar vader een jaar om het te proberen. ⚠️ — [[0264 - Rita Ora “I Lived With Constant Anxiety”…After Being Signed By Jay-Z At 1]] `28:13`
 - Het hustle-verhaal (stage, sneakerwinkel, vergaderruimtes binnendringen) komt voort uit haar vluchtelingenachtergrond en is de echte reden dat ze nu waar is. — [[0264 - Rita Ora “I Lived With Constant Anxiety”…After Being Signed By Jay-Z At 1]] `1:16:41`
+- Je moet het hele werk liefhebben, niet alleen de glamourzijde; mensen zijn jaloers op wat je hebt, niet op hoe je het kreeg (tien uur per dag grappen schrijven). — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `14:31`
+- Geluk wordt te star bekeken: Margot Robbie's 'geluk' wordt gezien als schoonheid maar niet haar acteerwerk; Oppenheimer's IQ en erfelijke werkethiek heet geen geluk. Werkethiek is deels erfelijk, dus wees milder voor jezelf en anderen. ⚠️ — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `58:52`
 - Wat niet onderhandelbaar is, is commitment: rennen, vechten en teamgeest, ongeacht de positie die hij speelt. — [[0583 - Bruno Fernandes Roy Keane Twisted My Words. They Offered Me £200M, I Said]] `58:18`
 - Hij traint altijd op 100% en doet extra als de training niet genoeg was. Hij oefent afwerken en passes in de laatste derde juist als hij moe is, zodat zijn lichaam en brein in de laatste 20 minuten blijven werken. — [[0583 - Bruno Fernandes Roy Keane Twisted My Words. They Offered Me £200M, I Said]] `59:19`
 - Hij wil de club laten winnen, geen individuele prijzen; hij zei nooit dat hij het assistrecord of speler van het seizoen wilde worden. — [[0583 - Bruno Fernandes Roy Keane Twisted My Words. They Offered Me £200M, I Said]] `1:09:43`
@@ -96,4 +98,4 @@ afleveringen: 16
 - Als kind wist hij dat hij nooit meer klusjes zou doen zodra hij een dollar verdiende; zijn moeder zorgde dat hij en zijn zus klusjes deden terwijl zij werkte. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `08:44`
 
 ## Verwant
-[[Resilience]], [[Grief]], [[Parenting]], [[Leadership]], [[Mental health]], [[Social media]], [[Authenticity]], [[Role model]], [[Creativity]], [[Exercise]], [[Work-life balance]], [[Ambition]], [[Relationship]], [[Happiness]], [[Identity]]
+[[Resilience]], [[Grief]], [[Parenting]], [[Mental health]], [[Authenticity]], [[Exercise]], [[Creativity]], [[Leadership]], [[Social media]], [[Role model]], [[Ambition]], [[Work-life balance]], [[Happiness]], [[Communication]], [[Identity]]

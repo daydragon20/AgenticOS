@@ -19,4 +19,4 @@ afleveringen: 2
 - Industriële zaadoliën zijn niet inherent slecht, maar worden overgeconsumeerd in verpakte voeding terwijl mensen te weinig omega-3 uit vis eten; het gaat om de verhouding omega-3, -6 en -9. ⚠️ — [[0231 - The Food Doctor The 4 Foods You MUST Avoid If You Want To Be Healthy! - D]] `50:21`
 
 ## Verwant
-[[Beweging]], [[Grounding]], [[Monogamy]], [[Attraction]], [[Accountability]], [[EMF]], [[Mobility]], [[Leadership]], [[Sleep hygiene]], [[Wealth]], [[Emotional intelligence]], [[Circadian rhythm]], [[Carnivore diet]], [[Entrepreneurship]], [[Organ meat]]
+[[Circadian rhythm]], [[Relationships]], [[Public speaking anxiety]], [[Loneliness]], [[Parenting]], [[Sleep hygiene]], [[Leadership]], [[Resilience]], [[Screen time]], [[Ancestral health]], [[Accountability]], [[Wealth]], [[Fear of rejection]], [[Organ meat]], [[Entrepreneurship]]

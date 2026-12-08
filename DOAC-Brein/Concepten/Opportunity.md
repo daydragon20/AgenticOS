@@ -26,4 +26,4 @@ afleveringen: 4
 - Er zijn lean-in en lean-out mensen; wie inleunt bij nieuwe ontwikkelingen creëert kansen die achteraf op geluk lijken. — [[0195 - Bumble Founder World’s Youngest Female Self-Made Billionaire Whitney Wolf]] `21:23`
 
 ## Verwant
-[[Resilience]], [[Purpose]], [[Leadership]], [[Authenticity]], [[Grief]], [[Trauma]], [[Product-market fit]], [[Vulnerability]], [[Sleep]], [[Suicide]], [[Depression]], [[Happiness]], [[Communication]], [[Therapy]], [[Forgiveness]]
+[[Resilience]], [[Purpose]], [[Authenticity]], [[Trauma]], [[Grief]], [[Leadership]], [[Product-market fit]], [[Communication]], [[Sleep]], [[Parenting]], [[Depression]], [[Suicide]], [[Happiness]], [[Therapy]], [[Forgiveness]]

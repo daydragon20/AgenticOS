@@ -26,4 +26,4 @@ afleveringen: 1
 - **Diagnosetraject bij aanhoudende spraakklacht**: Huisarts: schildklier testen en behandelen met thyroxine tot het niveau stabiel is (bij hem uiteindelijk 175) → MRI-hersenscan om hersenprobleem uit te sluiten → Specialist laten kijken (zag direct apraxia of speech) → DAT-scan om Parkinson en beroerte uit te sluiten — [[0177 - Chris Kamara The Untold Heartbreaking Story Of A Football Legend]] `31:25`
 
 ## Verwant
-[[Impostor syndrome]], [[Work ethic]], [[Luck]], [[Racism]], [[Domestic violence]], [[Gambling]], [[Career change]], [[Parenting]], [[Vulnerability]], [[Anxiety]], [[Grief]], [[Rehabilitation]], [[Marriage]], [[Resilience]], [[Hypothyroidism]]
+[[Impostor syndrome]], [[Gambling]], [[Marriage]], [[Parenting]], [[Vulnerability]], [[Rehabilitation]], [[Grief]], [[Domestic violence]], [[Anxiety]], [[Career change]], [[Resilience]], [[Luck]], [[Hypothyroidism]], [[Work ethic]], [[Racism]]

@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 5
+afleveringen: 6
 ---
 # Friction
 
-*Komt voor in 5 aflevering(en).*
+*Komt voor in 6 aflevering(en).*
 
 ## Hoe gasten het zien
 - Externe wrijving (omgeving, bv. gitaar in de kast) en interne wrijving (angst, perfectionisme, ongemak) maken beginnen moeilijker; haal beide weg. — [[0093 - Productivity Expert How To Finally Stay Productive Ali Abdaal]]
@@ -21,6 +21,7 @@ afleveringen: 5
 - **Voeg een klein ritueel of beetje moeite toe waar compliance of waardering telt.** — Moeite maakt het herinnerbaar en verhoogt de waardering en placebo-effect. — [[0165 - The Marketing Secrets Apple & Tesla Always Use Rory Sutherland]] `45:28`
 - **Bouw frictie in voor gedrag dat je wilt laten en verlaag frictie voor gedrag dat je wilt doen.** — Het onderbreekt de automatische piloot en geeft je een moment om te bedenken waarom je het niet wilde. — [[0222 - Behaviour Change Scientist How I Lost 120lbs With Kindness Shahroo Izadi]] `35:42`
 - **Zorg dat je niet hongerig bent op de momenten dat je normaal laat snackt.** — Voor late-nachtsnacks is de eenvoudigste frictie gewoon niet hongerig zijn. — [[0222 - Behaviour Change Scientist How I Lost 120lbs With Kindness Shahroo Izadi]] `36:43`
+- **Verwijder wrijving om te oefenen.** — Dan is de kans groter dat je echt gaat zitten en oefenen. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `1:56:55`
 
 ## Inzichten
 - Procrastinatie is een startprobleem, vergelijkbaar met de eerste wet van Newton: een rustend object blijft rusten zonder externe duw. Overwin het door externe wrijving te verlagen (gitaar naast de bank), interne wrijving te verminderen (perfectionisme, angst) en gebruik daarna zo nodig trucs als hulp. — [[0093 - Productivity Expert How To Finally Stay Productive Ali Abdaal]] `22:08`
@@ -34,9 +35,10 @@ afleveringen: 5
 - Farmaceutische bedrijven maken pillen zo klein en eenvoudig mogelijk, maar dat maakt ze vergeetbaar. Een beetje moeite, bijvoorbeeld fijnmalen en mengen, kan een ritueel creëren dat therapietrouw en placebo-effect verhoogt; het grootste probleem is vaak patient compliance, niet de medicatie. ⚠️ — [[0165 - The Marketing Secrets Apple & Tesla Always Use Rory Sutherland]] `44:56`
 - Sommige reiswebsites vertragen het zoeken kunstmatig en tonen dat ze vliegmaatschappijen doorzoeken; mensen hechten dan meer waarde aan het resultaat en boeken vaker. Of dit oplichterij is, is een filosofische vraag: als het waarde laat voelen, is het dan een con? ⚠️ — [[0165 - The Marketing Secrets Apple & Tesla Always Use Rory Sutherland]] `46:00`
 - Nassim Taleb stelt dat mompelen of snel praten mensen aandachtiger maakt omdat ze moeite moeten doen om te begrijpen. ⚠️ — [[0165 - The Marketing Secrets Apple & Tesla Always Use Rory Sutherland]] `01:21:21`
+- Verlaag drempels voor oefening: leg de gitaar op een standaard naast je bank, niet in een koffer op zolder. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `1:56:55`
 
 ## Protocollen
 - **Uitstel overwinnen in vier stappen**: Verlaag de externe wrijving: leg wat je wilt doen zichtbaar en makkelijk bereikbaar. → Verlaag de interne wrijving: werk aan perfectionisme, angst en discomfort, en kies een doel dat je zelf kunt beheersen. → Maak de taak concreet tot een duidelijke volgende actie (niet 'icky'). → Gebruik als laatste hulpmiddel de twee-minutenregel: doe het twee minuten en mag je stoppen. — [[0093 - Productivity Expert How To Finally Stay Productive Ali Abdaal]] `22:08`
 
 ## Verwant
-[[Entrepreneurship]], [[Storytelling]], [[Remote work]], [[Sleep]], [[Consistency]], [[Self-worth]], [[Identity]], [[Leadership]], [[Product-market fit]], [[Work-life balance]], [[Burnout]], [[Relationships]], [[Curiosity]], [[Accountability]], [[Virtue signaling]]
+[[Storytelling]], [[Entrepreneurship]], [[Remote work]], [[Procrastination]], [[Consistency]], [[Sleep]], [[Relationships]], [[Creativity]], [[Leadership]], [[Work-life balance]], [[Product-market fit]], [[Marketing]], [[Attention]], [[Self-worth]], [[Branding]]

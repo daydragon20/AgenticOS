@@ -13,4 +13,4 @@ afleveringen: 1
 - **Vraag bij een ruzie waarvoor je vecht in plaats van waarover.** — Onder ruzies over geld, tijd of seks liggen onvervulde behoeften. — [[0305 - Esther Perel (Love & Sex Expert) Why Men Love Porn More Than Their Partne]] `42:21`
 
 ## Verwant
-[[Attachment]], [[Sexual communication]], [[Eroticism]], [[Interdependence]], [[Relationship]], [[Ambiguous loss]], [[Pornography]], [[Desire]], [[Gender socialization]], [[Free play]], [[Uncertainty tolerance]], [[Conflict]], [[Security vs freedom]], [[Play]], [[Trauma]]
+[[Sexual desire gender bias]], [[Pursuer-distancer dynamic]], [[Interdependence]], [[Loneliness]], [[Uncertainty tolerance]], [[Ambiguous loss]], [[Gender socialization]], [[Conflict]], [[Bids for connection]], [[Attachment]], [[Pornography]], [[Figure-eight loop]], [[Relational pattern]], [[Novelty]], [[Infidelity]]

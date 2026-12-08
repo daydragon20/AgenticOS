@@ -17,4 +17,4 @@ afleveringen: 1
 - Perel past 'ambiguous loss' (Pauline Boss) toe op koppels: je partner is er fysiek maar psychisch niet, bijvoorbeeld als beiden tv en telefoon tegelijk gebruiken. Gesprek, plezier en seks verdunnen geleidelijk. — [[0305 - Esther Perel (Love & Sex Expert) Why Men Love Porn More Than Their Partne]] `28:13`
 
 ## Verwant
-[[Attachment]], [[Sexual communication]], [[Eroticism]], [[Interdependence]], [[Relationship]], [[Pornography]], [[Desire]], [[Gender socialization]], [[Free play]], [[Uncertainty tolerance]], [[Conflict]], [[Security vs freedom]], [[Play]], [[Trauma]], [[Pursuer-distancer dynamic]]
+[[Sexual desire gender bias]], [[Negative sentiment override]], [[Pursuer-distancer dynamic]], [[Interdependence]], [[Loneliness]], [[Uncertainty tolerance]], [[Gender socialization]], [[Conflict]], [[Bids for connection]], [[Attachment]], [[Pornography]], [[Figure-eight loop]], [[Relational pattern]], [[Novelty]], [[Infidelity]]

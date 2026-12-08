@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 62
+afleveringen: 71
 ---
 # Anxiety
 
-*Komt voor in 62 aflevering(en).*
+*Komt voor in 71 aflevering(en).*
 
 ## Hoe gasten het zien
 - Volgens het aangehaalde gezegde leven in de toekomst. — [[0002 - E2 Happiness, Meditation & Weird Wins]]
@@ -61,6 +61,13 @@ afleveringen: 62
 - Bij ongediagnosticeerde ADHD vaak het eerste symptoom, vooral bij meisjes. — [[0304 - Mel Robbins Saying These 2 Words Will Fix Your Anxiety! The New Trick For]]
 - Ongerichte angst door vage dreigingen die de amygdala een continu druppeltje cortisol laten geven. — [[0317 - No. 1 Happiness Expert If Your Friends Get Divorced So Will You! Single F]]
 - Normale angst kan nuttig zijn; paniek zonder reden wijst op ontregeld brein. — [[0319 - Harvard Psychiatrist THIS Food Is Causing The Mental Health Crisis! - Chr]]
+- Bij de CIA gezien als een superkracht: verhoogde observatie, paraatheid, alertheid. — [[0330 - CIA Spy Leave The USA Before 2030!, Why You Shouldn't Trust Your Gut!, I]]
+- Angst voor een lastig gesprek is vooral inbeelding; voorbereiding en ervaring verkleinen het. — [[0336 - George Heaton (Represent Founder) From My Garden Shed To $100m Business E]]
+- Volgens Carr de keerzijde van creativiteit: een draaiende geest die problemen in de toekomst probeert op te lossen. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]]
+- Volgens Brecka vaak een stijging van catecholamines door een B-vitaminetekort of genvariant, niet altijd een externe trigger. — [[0344 - World No. 1 Biohacking Expert I Tested 100,000 People's DNA. This Diet Wi]]
+- Volledig lichamelijke stressreactie die ook een waarschuwingssysteem is en iets zegt over wat je belangrijk vindt. — [[0353 - The Exercise Neuroscientist The Shocking Link Between Exercise And Dement]]
+- Paniekaanvallen met hartkloppingen, droge mond, zweterige handen en duizeligheid die hij al zijn hele leven had. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]]
+- Constant controleren en piekeren houdt je in fight-or-flight en schaadt slaap en herstel. — [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]]
 
 ## Advies
 - **Maak een lijstje van de taken van vandaag, ook kleine, en vink ze af als je uit evenwicht bent.** — Het herstelt momentum en geeft voldoening; je richt je op wat je kunt beheersen. — [[0059 - Eddie Hearn on Selling Matchroom For 5 Billion]] `40:00`
@@ -120,6 +127,15 @@ afleveringen: 62
 - **Test cafeine weglaten als je angst of depressie hebt.** — De studies zijn gemengd; je ziet snel of je er baat bij hebt. — [[0300 - The Coffee Expert The Surprising Link Between Coffee, Mental Health, Depr]] `17:18`
 - **Laat je testen op ADHD als je levenslang zoiets herkent.** — Verklaart jarenlang gevoel van defect en voorkomt behandeling van alleen angst. — [[0304 - Mel Robbins Saying These 2 Words Will Fix Your Anxiety! The New Trick For]] `1:07:26`
 - **Pas metacognitie toe: schrijf je angsten op en focus ze elke dag tien minuten.** — Verplaatst ongerichte angst van de amygdala naar de prefrontale cortex en verkleint die tot een logische angst. — [[0317 - No. 1 Happiness Expert If Your Friends Get Divorced So Will You! Single F]] `1:23:26`
+- **Bereid je voor op lastige gesprekken zoals een ontslag.** — Dan kan er weinig misgaan in het gesprek en verdwijnt veel angst; elke keer wordt het minder. — [[0336 - George Heaton (Represent Founder) From My Garden Shed To $100m Business E]] `55:00`
+- **Geef jezelf iets te doen als je angstig bent.** — Angst is het oplossen van een toekomstprobleem dat nu niet bestaat. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `01:08:41`
+- **Schrijf de gedachte op die je 's nachts wakker houdt.** — Als de gedachte op papier staat, blijft ze meestal niet in je hoofd rondspoken. — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `58:18`
+- **Behandel angst (anxiety) als een vaardigheidsprobleem en vraag hulp.** — Angst gaat over je eigen vermogen; vermogen vergroten werkt beter dan vermijden. — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `2:11:39`
+- **Loop minstens tien minuten om angst of somberheid te verlagen.** — Beweging verlaagt direct angst en depressie. — [[0353 - The Exercise Neuroscientist The Shocking Link Between Exercise And Dement]] `1:06:35`
+- **Gebruik angst als wegwijzer: vraag wat het zegt over wat je waardeert.** — Angst is een waarschuwingssysteem en een signaal van je waarden. — [[0353 - The Exercise Neuroscientist The Shocking Link Between Exercise And Dement]] `1:08:39`
+- **Zoek hulp bij paniekaanvallen en gebruik ademhalingsoefeningen.** — Het bleek angst en niet zijn hart. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `44:01`
+- **Zet je telefoon op bepaalde tijden uit en kijk niet naar social media vlak voor het slapen.** — Voortdurend reacties checken veroorzaakt angst en verstoort herstel en slaap. — [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]] `54:42`
+- **Daag gedachtevervormingen uit met cognitieve gedragstherapie.** — Voorkomt ruminatie en angst. — [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]] `1:27:03`
 
 ## Inzichten
 - Het aangehaalde gezegde: depressie is leven in het verleden, angst is leven in de toekomst, rust is leven in het heden. Steven ervoer dit zelf tijdens de meditatie. — [[0002 - E2 Happiness, Meditation & Weird Wins]] `35:08`
@@ -302,6 +318,31 @@ afleveringen: 62
 - Metacognitie is de oplossing voor ongerichte angst: angst hoort episodisch en intens te zijn (de amygdala geeft binnen 74 milliseconden een stresshormonen-cascade via hypothalamus en hypofyse naar de bijnier). Moderne vage dreigingen geven een continue druppel cortisol. Door het te benoemen en op te schrijven verplaats je het van de amygdala naar de prefrontale cortex. — [[0317 - No. 1 Happiness Expert If Your Friends Get Divorced So Will You! Single F]] `1:21:19`
 - Faalangst is vaak een ongericht schrikbeeld voor strivers: als je het opschrijft en bekijkt, blijkt het een muis in plaats van een leeuw. Wie succesverslaafd is (ventraal striatum geprikkeld door metrics) voelt zich snel mislukt als de cijfers dalen. — [[0317 - No. 1 Happiness Expert If Your Friends Get Divorced So Will You! Single F]] `1:24:30`
 - Een angst- of paniekreactie direct na een trauma is geen stoornis maar normaal. Pas als paniek ontstaat zonder reden, geheugen en aandacht verslechteren of angstpaden hyperexciteerbaar zijn, is de grens naar een stoornis overschreden. — [[0319 - Harvard Psychiatrist THIS Food Is Causing The Mental Health Crisis! - Chr]] `53:29`
+- CIA wil mensen met angst: die zijn van nature paranoïde en dus beter in observatie, alert en leergierig. Angst is een superkracht. ⚠️ — [[0330 - CIA Spy Leave The USA Before 2030!, Why You Shouldn't Trust Your Gut!, I]] `1:40:41`
+- Het dreigende verlies maakte van Heaton een winner: elke dag rennen en alles winnen omdat stoppen als 'hij komt voor ons' voelde. De zaak verpestte wel zowel zijn eigen als Mikes werk. — [[0336 - George Heaton (Represent Founder) From My Garden Shed To $100m Business E]] `50:23`
+- Angst voor een gesprek is grotendeels verbeelding. Bartlett: de verbeelding is 95% van de angst. Heaton: voorbereiding helpt (weten waarom, waar de ander heen kan) en na het eerste moeilijke gesprek valt veel angst weg. — [[0336 - George Heaton (Represent Founder) From My Garden Shed To $100m Business E]] `53:28`
+- Zijn identiteit en werk zijn één; dat kost: een slechte productlancering raakt zijn zelfvertrouwen een paar dagen, hij praat erover met CEO Spenny en laat het gaan door naar de lange termijn (10 jaar) te kijken. — [[0336 - George Heaton (Represent Founder) From My Garden Shed To $100m Business E]] `1:05:28`
+- Dating gaf Heaton schuldgevoel en iets dat op angst leek, omdat vier uur met iemand 'verloren' werktijd voelt. Hij noemt het een zelfopgelegde gevangenis die hij leert los te laten; Steven legt attachment styles uit. — [[0336 - George Heaton (Represent Founder) From My Garden Shed To $100m Business E]] `1:11:43`
+- Angst is de keerzijde van creativiteit: een geest die niet uit kan, maakt grappen maar ook rampscenario's. Angst probeert nu een toekomstprobleem op te lossen terwijl er in het nu geen probleem is; geef jezelf iets te doen. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `01:07:38`
+- Angst hecht zich aan wat je op dat moment bezighoudt; het is niet over die ene zaak maar een algemeen niveau van angst. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `01:09:12`
+- Het brein onderscheidt perceptie en realiteit niet: een echte dreiging en een ingebeelde angst (zoals haaien in bed) activeren dezelfde stijging van catecholamines. — [[0344 - World No. 1 Biohacking Expert I Tested 100,000 People's DNA. This Diet Wi]] `16:06`
+- Angst is volgens Brecka fysiologisch vaak een stijging van catecholamines door tekort aan B-vitaminen (methylcobalamin, methylfolaat) die deze stoffen dempen; daarom hebben veel mensen geen duidelijke trigger. ⚠️ — [[0344 - World No. 1 Biohacking Expert I Tested 100,000 People's DNA. This Diet Wi]] `16:37`
+- Echte angststoornissen hebben meestal een duidelijke trigger (hoogtevrees, vliegangst), terwijl angst zonder trigger, levenslang aanwezig, past bij de COMT-variant. ⚠️ — [[0344 - World No. 1 Biohacking Expert I Tested 100,000 People's DNA. This Diet Wi]] `17:38`
+- Een langzame COMT-variant ('worrier') geeft: 's nachts lichaam moe maar geest wakker, neiging tot worst-case denken, baseline-stressniveau 6 in plaats van 2, overreactie op kleine prikkels. ⚠️ — [[0344 - World No. 1 Biohacking Expert I Tested 100,000 People's DNA. This Diet Wi]] `18:10`
+- Anti-angstmedicatie werkt bij deze groep vaak niet en maakt zombie-achtig; Brecka stelt dat men eerst moet zien of het lichaam de grondstoffen (B-vitaminen) heeft. ⚠️ — [[0344 - World No. 1 Biohacking Expert I Tested 100,000 People's DNA. This Diet Wi]] `21:19`
+- Onderscheid binnen anticipatiestress: vrees is een uitdaging in de toekomst (je kunt niets doen tot die er is); zorgen zijn onzekerheid; angst (anxiety) is een kwestie van je eigen vermogen; paniek is een kwestie van tijd (heb ik genoeg tijd?). — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `2:11:08`
+- Social media is niet gelijk aan face-to-face contact. Grote stijging van gebruik correleert met veel meer depressie en angst, vooral bij jonge meisjes sinds smartphones. Psychologische stress laat stresshormoon vrij, dat bij te hoge en constante niveaus eerst verbindingen beschadigt en later cellen doodt. — [[0353 - The Exercise Neuroscientist The Shocking Link Between Exercise And Dement]] `52:33`
+- Alledaagse angst nam toe voor de pandemie; in de pandemie steeg angst wereldwijd met ongeveer 20 procent. Bij jonge meisjes via social media nog sterker; vergelijking, zoals studenten die hun rang direct zien, speelt mee. ⚠️ — [[0353 - The Exercise Neuroscientist The Shocking Link Between Exercise And Dement]] `1:02:27`
+- Angst is een lichamelijke stressreactie: hartslag en ademhaling omhoog, pupillen groter, bloed naar spieren. Het stresssysteem maakt geen onderscheid tussen een leeuw en een gemene DM en reageert op beide gelijk. — [[0353 - The Exercise Neuroscientist The Shocking Link Between Exercise And Dement]] `1:04:32`
+- Angst en verdriet zijn waardevolle waarschuwingssystemen: wat je zorgen baart wijst naar wat je het meest waardeert. Een people pleaser maakt zich bijvoorbeeld zorgen omdat menselijk contact ertoe doet. — [[0353 - The Exercise Neuroscientist The Shocking Link Between Exercise And Dement]] `1:08:39`
+- Moeilijke emoties als angst, verdriet en woede maken de hoogtepunten waardevoller; zonder lows zouden alle dagen even saai zijn. Suzuki zou de rouwpil niet nemen. — [[0353 - The Exercise Neuroscientist The Shocking Link Between Exercise And Dement]] `1:20:13`
+- Suzuki stelt dat de wetenschappelijke methode niet het einde van alles is; religie en spiritualiteit kunnen waar zijn zonder bewijsbaar te zijn. Kerkgang verlaagt haar angst. — [[0353 - The Exercise Neuroscientist The Shocking Link Between Exercise And Dement]] `1:22:19`
+- Zijn vader strafte hem voor dingen die hij nooit had geleerd, zoals een stopbord negeren terwijl hij zijn vader volgde, en sloeg hem zonder uitleg. Hij verklaart zijn onzekerheid, angst en impostor-gevoel hieruit; de depressie noemt hij mogelijk een chemische onbalans. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `31:03`
+- Zijn eerste paniekaanval had hij al in de eerste klas. Een latere grote tijdens een rit naar Orangeburg na zijn vierde ontslag: snelle hartslag, droge mond, zweet, duizeligheid. Hij ging naar de spoedeisende hulp omdat hij dacht een hartaanval te hebben. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `43:00`
+- Streven naar perfect veroorzaakt negatieve gevolgen en angsten die zelf giftig zijn voor het lichaam; perfect is een toxische illusie. — [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]] `26:32`
+- Elke negatieve reactie lezen gaf hem angst en dwangmatig controleren: constant fight-or-flight, geen rust, herstel of goede slaap. — [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]] `51:34`
+- Terugspelen en piekeren veroorzaakt angst; cognitieve gedragstherapie daagt vervormingen (catastroferen, zwart-wit denken) uit door terug te praten: hoe waar is dit? Ook artsen zijn niet immuun. — [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]] `1:27:03`
+- Gevoelens van angst, somberheid en onrust zijn normaal en bijna onvermijdelijk; de gast wil het narratief veranderen en slecht voelen normaliseren in plaats van snel een pil voorschrijven. Ze meet haar leven niet aan geluk maar aan voldoening. ⚠️ — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]] `1:12:45`
 
 ## Protocollen
 - **Dagelijkse takenlijst als momentum-reset**: Schrijf op wat je vandaag gaat doen, ook menselijk kleine taken (hond uitlaten, eten halen) → Neem ook een werktaak en sport op (bv. contract afronden, naar de sportschool) → Vink elk item af tijdens de dag → Kijk aan het einde terug en zeg 'klaar' → Herhaal morgen hetzelfde — [[0059 - Eddie Hearn on Selling Matchroom For 5 Billion]] `40:00`
@@ -322,6 +363,8 @@ afleveringen: 62
 - **Vijf-zintuigen grounding**: Merk op dat sociale angst opkomt → Vraag: wat zie ik? → Vraag: wat ruik ik en wat hoor ik? → Vraag: kan ik iets proeven? → Vraag: wat voel ik op mijn huid? → Je bent weer in het heden — [[0229 - Cole Sprouse My Narcissistic Mum Sacrificed My Childhood For Fame!]] `41:33`
 - **Cafeinetest bij mentale klachten**: Laat cafeine volledig weg gedurende een maand → Verwacht enkele zware dagen met hoofdpijn → Kijk of je klachten verbeteren → Besluit op basis van wat je merkt — [[0300 - The Coffee Expert The Surprising Link Between Coffee, Mental Health, Depr]] `17:48`
 - **Metacognitief schrijven tegen angst**: Pak papier en schrijf op wat je op dit moment het meest vreest. → Schrijf waarom het gebeurt. → Schrijf wat het ergste is dat kan gebeuren. → Schrijf wat je dan zou doen. → Herhaal dagelijks 10 minuten; houd een lopende lijst van angsten en een faallijst. — [[0317 - No. 1 Happiness Expert If Your Friends Get Divorced So Will You! Single F]] `1:23:26`
+- **Mentale stress: de nachtelijke gedachte parkeren**: Schrijf de gedachte die je wakker houdt op papier → Beloof je brein dat je er 's ochtends over nadenkt → Houd die belofte: denk de volgende ochtend echt na over de gedachte — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `58:18`
+- **Acuut angst verlagen**: Neem drie diepe, langzame ademhalingen → Loop 10 minuten → Vraag wat de angst zegt over wat je belangrijk vindt — [[0353 - The Exercise Neuroscientist The Shocking Link Between Exercise And Dement]] `1:06:35`
 
 ## Verwant
-[[Resilience]], [[Happiness]], [[Authenticity]], [[Parenting]], [[Social media]], [[Depression]], [[Imposter syndrome]], [[Therapy]], [[Purpose]], [[Self-awareness]], [[Mental health]], [[Trauma]], [[Gratitude]], [[Entrepreneurship]], [[Relationships]]
+[[Resilience]], [[Parenting]], [[Happiness]], [[Authenticity]], [[Depression]], [[Social media]], [[Imposter syndrome]], [[Trauma]], [[Therapy]], [[Purpose]], [[Mental health]], [[Gratitude]], [[Sleep]], [[Grief]], [[Relationships]]

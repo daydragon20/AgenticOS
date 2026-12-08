@@ -33,4 +33,4 @@ afleveringen: 4
 - Zijn moeders plotselinge dood op zijn 29e voelde als een zombie-jaar: hij ging op de automatische piloot door, en werk gaf houvast, maar de rouw kwam later in vlagen terug. — [[0263 - Frank Lampard Finally Speaks Out About What REALLY Happened At Chelsea (E]] `1:22:29`
 
 ## Verwant
-[[Social media]], [[Leadership]], [[Resilience]], [[Relationship]], [[Self-compassion]], [[Mental health]], [[Delegation]], [[Burnout]], [[Grief]], [[Work ethic]], [[Impostor syndrome]], [[Authenticity]], [[Hustle culture]], [[Announcement culture]], [[Empowerment]]
+[[Social media]], [[Leadership]], [[Resilience]], [[Mental health]], [[Delegation]], [[Self-compassion]], [[Relationship]], [[Burnout]], [[Grief]], [[Work ethic]], [[Authenticity]], [[Impostor syndrome]], [[Toxic positivity]], [[Self-care]], [[Gender bias]]

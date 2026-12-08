@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 20
+afleveringen: 21
 ---
 # Acceptance
 
-*Komt voor in 20 aflevering(en).*
+*Komt voor in 21 aflevering(en).*
 
 ## Hoe gasten het zien
 - Elke opkomende emotie toelaten en verwelkomen in plaats van die weg te duwen of te ontkennen. — [[0057 - E56 She Cheated On Me and Thats Not All - with Dr. Aria]]
@@ -97,6 +97,7 @@ afleveringen: 20
 - Lauren koos na 7 jaar voor amputatie van het tweede been omdat ze haar vrijheid wilde terug: bewegen, rennen, moeder worden. Ze had het eerder moeten doen; het eerste redde haar leven, het tweede gaf haar vrijheid. — [[0267 - Shocking TRUE Story “I Lost Both Of My Legs Because Of A Tampon” (Health]] `1:10:07`
 - Aanvankelijk verstopte ze zich in wijde kleren uit schaamte; later werden de gouden benen haar sieraad. Eigen maken en omarmen trekt nieuwsgierigheid aan in plaats van afstand. — [[0267 - Shocking TRUE Story “I Lost Both Of My Legs Because Of A Tampon” (Health]] `1:11:41`
 - Hoge verwachtingen en 'het moet zus of zo' zijn de wortel van veel spanning. Epictetus: wens niet dat dingen op een bepaalde manier gaan maar dat ze zijn zoals ze zijn; dat is het pad naar vrede. Vraag je af waarom je het nodig hebt en hoe fragiel je dan bent. — [[0275 - The Discipline Expert The 4 Surprising & Easy Habits ALL High Achievers H]] `1:07:46`
+- Liefde openstellen betekent het risico op pijn: wie van zijn kinderen houdt, kan ze verliezen; wie een boek schrijft, kan falen. De pijn vermijden betekent het leven vermijden. — [[0331 - The Male Psychology Doctor “There Is A Crisis Going On With Men!, “We’ve]] `01:02:53`
 - Ontkenning van de naderende dood is een van de ergste uitkomsten: een derde van de hospicepatiënten overlijdt binnen 7 dagen na opname. Kerr noemt dit medische schade omdat het hen agency, tijd en gesprekken ontneemt en de rouw van nabestaanden verergert. — [[0625 - What Do 1,500 Dying Patients Reveal About Love, Regret & The Afterlife]] `56:45`
 - Aanwezigheid bij het sterven en gedeelde rouw in de gemeenschap helpen; gesteriliseerde dood in een ic-afdeling of alles dat dehumaniseert, schaadt. Onderdrukken of ontkennen van gevoelens is schadelijk. — [[0625 - What Do 1,500 Dying Patients Reveal About Love, Regret & The Afterlife]] `57:47`
 - Na zijn eigen diagnose (stadium 4 kanker) is Kerr niet langer bang voor het sterfproces: angst werd minder gericht op zichzelf, hij kwam tot stilstand en leerde aanwezig te zijn, wat hem schoonheid liet zien in dingen als wilgenbomen die hij decennia eerder plantte. — [[0625 - What Do 1,500 Dying Patients Reveal About Love, Regret & The Afterlife]] `1:12:52`
@@ -109,4 +110,4 @@ afleveringen: 20
 - **De vier A's van genezing (zoals in het boek)**: Authenticity: word wie je werkelijk bent en laat het masker zakken. → Agency: neem verantwoordelijkheid voor hoe je nu de wereld interpreteert. → Anger: laat gezonde boosheid toe in plaats van onderdrukken. → Acceptance: aanvaard wat is, inclusief je verleden en beperkingen. — [[0193 - Gabor Mate The Childhood Lie That’s Ruining All Of Our Lives]] `1:02:07`
 
 ## Verwant
-[[Resilience]], [[Authenticity]], [[Relationships]], [[Gratitude]], [[Creativity]], [[Parenting]], [[Mindfulness]], [[Grief]], [[Identity]], [[Social media]], [[Trauma]], [[Forgiveness]], [[Addiction]], [[Depression]], [[Purpose]]
+[[Resilience]], [[Authenticity]], [[Relationships]], [[Gratitude]], [[Parenting]], [[Creativity]], [[Social media]], [[Mindfulness]], [[Grief]], [[Identity]], [[Trauma]], [[Addiction]], [[Forgiveness]], [[Ego]], [[Depression]]

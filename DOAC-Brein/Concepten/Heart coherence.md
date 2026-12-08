@@ -18,4 +18,4 @@ afleveringen: 1
 - Boosheid, frustratie en wrok laten het hart ongeordend kloppen; dankbaarheid, vriendelijkheid en liefde geordend; dat laat zich trainen en hangt volgens hem samen met hoe snel of langzaam je veroudert. ⚠️ — [[0272 - Doctor Joe Dispenza Your Thoughts Are Making You Sick! You MUST Do This B]] `40:17`
 
 ## Verwant
-[[Fight or flight]], [[Meditation]], [[Emotion]], [[Wisdom]], [[Placebo and mind-body]], [[Personality]], [[Brain coherence]], [[Morning routine]], [[Neuroplasticity]], [[Epigenetics]], [[Subconscious mind]], [[Free will]], [[Pineal gland]], [[Trauma]], [[Collective consciousness]]
+[[Stress response]], [[Neuroplasticity]], [[Brain coherence]], [[Memory]], [[Brain waves]], [[Subconscious mind]], [[Belief]], [[Mind-body connection]], [[Morning routine]], [[Habit]], [[Collective consciousness]], [[Trauma]], [[Wisdom]], [[Mental rehearsal]], [[Fight or flight]]

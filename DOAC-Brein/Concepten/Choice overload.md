@@ -13,4 +13,4 @@ afleveringen: 1
 - Keuze is belangrijk voor controle en genot; geen keuze veroorzaakt angst en te veel opties overweldigen (experiment met 60 soorten jam). Zoek het midden, bijvoorbeeld 'Chef's Choice' als eigen keuze. — [[0299 - No.1 Neuroscientist NEW Research Explains Why Life, Work & Your Sex Life]] `22:19`
 
 ## Verwant
-[[Processing fluency]], [[Commitment device]], [[Meaning]], [[Autonomy]], [[Progress]], [[Expectation]], [[Risk habituation]], [[Creativity]], [[Hedonic treadmill]], [[Dishabituation]], [[Social media]], [[Attention]], [[Present bias]], [[Illusory truth effect]], [[Anticipation]]
+[[Progress]], [[Comfort zone]], [[Commitment device]], [[Anticipation]], [[Explore-exploit]], [[Relationships]], [[Expectation]], [[Hedonic treadmill]], [[Novelty]], [[Creativity]], [[Processing fluency]], [[Autonomy]], [[Present bias]], [[Dopamine]], [[Depression]]

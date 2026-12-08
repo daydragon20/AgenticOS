@@ -13,4 +13,4 @@ afleveringen: 1
 - Uygur: middle-out economics (Nick Hanauer) zegt dat geld naar de middenklasse direct wordt uitgegeven, terwijl geld naar de rijken er nauwelijks in omloop komt. ⚠️ — [[0584 - EMERGENCY DEBATE The Economy Is About To Collapse! The 2026 AI Crisis Nob]] `21:19`
 
 ## Verwant
-[[Geopolitics]], [[Robotics]], [[Populism]], [[Socialism]], [[Hiring]], [[Unemployment]], [[Lobbying]], [[Artificial intelligence]], [[Oil price]], [[Trickle-down economics]], [[Mixed economy]], [[Capitalism]], [[Strait of Hormuz]], [[Universal basic income]], [[Energy grid]]
+[[Campaign finance]], [[Robotics]], [[Mixed economy]], [[Lobbying]], [[Geopolitics]], [[Artificial intelligence]], [[Humanoid robot]], [[Universal basic income]], [[Data center]], [[Socialism]], [[Creative destruction]], [[Oil price]], [[Unemployment]], [[Income inequality]], [[Interregnum]]

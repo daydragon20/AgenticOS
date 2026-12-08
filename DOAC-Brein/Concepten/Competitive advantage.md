@@ -19,4 +19,4 @@ afleveringen: 2
 - Als mannen haar onzichtbaar vonden of onderschatten, zag ze dat als kans: het maakte concurreren makkelijker. Ze erkent dat ze met ontwikkelaars speelde door te flirten en complimenten te geven. ⚠️ — [[0204 - Barbara Corcoran Turning $1,000 to $1 Billion!]] `40:54`
 
 ## Verwant
-[[Emotional intelligence]], [[Entrepreneurship]], [[Team building]], [[Self-talk]], [[Incumbent disruption]], [[Servant leadership]], [[Marketing]], [[Hiring]], [[Dyslexia]], [[Publicity]], [[Career]], [[Underdog advantage]], [[Gender bias]], [[Individualized management]], [[Imposter syndrome]]
+[[Entrepreneurship]], [[Emotional intelligence]], [[Dyslexia]], [[Firing]], [[Negativity]], [[Publicity]], [[Parental influence]], [[Motivation]], [[Gender bias]], [[Conflict resolution]], [[Career]], [[Self-talk]], [[Underdog advantage]], [[Imposter syndrome]], [[Resilience]]

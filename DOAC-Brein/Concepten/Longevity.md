@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 24
+afleveringen: 31
 ---
 # Longevity
 
-*Komt voor in 24 aflevering(en).*
+*Komt voor in 31 aflevering(en).*
 
 ## Hoe gasten het zien
 - Het verlengen en verbeteren van de gezonde levensduur; geen onsterfelijkheid maar vertraging, stopzetting en omkering van veroudering. — [[0073 - A Billionaire’s Guide To Healing Your Mind And Extending Your Life - Chri]]
@@ -14,6 +14,7 @@ afleveringen: 24
 - Bryan wil de snelheid van veroudering naar nul brengen; 'don't die' is volgens hem het enige doel van de 21e eeuw. — [[0269 - The Man That’s Ageing Backwards “I Use My Son’s Blood To Reverse My Age!]]
 - Lange levensduur; Nestor stelt dat longen daarin onderbelicht zijn naast voeding en beweging. — [[0279 - The Breathing Expert Breathing Through Your Mouth Can Cause ADHD, Diabete]]
 - Doorbreken van het plafond van ~120 jaar via gentherapie en andere krachtigere interventies. — [[0297 - The Anti-Ageing Expert I Have The Erection Of An 18 Year Old!, This Food]]
+- Naast hart en longen noemt Sinek de dijspieren (mobiliteit, sociaal contact) als belangrijke orgaan voor lang leven. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]]
 - Honderden jaren leven acht Greene mogelijk, eeuwig leven niet. — [[0607 - Are We Living In A Simulation The Physics That Proves We Might Be]]
 - Kerr waarschuwt voor illusie en gebrek aan bewijs in de longevity-beweging en pleit voor goed leven en healthspan. — [[0625 - What Do 1,500 Dying Patients Reveal About Love, Regret & The Afterlife]]
 
@@ -28,6 +29,7 @@ afleveringen: 24
 - **Ga een paar dagen per week in een stoombad of sauna.** — Volgens hem waarschijnlijk langer leven (bron niet genoemd). — [[0189 - Whoop Founder How I Built A $3.6 BILLION Company & BEAT Apple! Will Ahmed]] `44:24`
 - **Geloof niet alle beloftes die mensen je doen; bouw een vak waarmee je zelfstandig kunt staan.** — Een snelle hit verdwijnt; je eigen DNA duurt. — [[0264 - Rita Ora “I Lived With Constant Anxiety”…After Being Signed By Jay-Z At 1]] `30:17`
 - **Houd je longcapaciteit op peil met cardio, yoga en ademoefeningen.** — Longfunctie daalt na je dertigste en is volgens hem dé indicator van levensduur. — [[0279 - The Breathing Expert Breathing Through Your Mouth Can Cause ADHD, Diabete]] `55:57`
+- **Eet een fytochemisch rijk dieet met ongeveer driekwart van het bord groente en vooral kleurrijke groenten, goede vetten en goede eiwitten.** — Fytochemicaliën activeren longevity-schakelaars. — [[0341 - The Longevity Expert The Truth About Ozempic, The Magic Weight Loss Drug]] `01:19:04`
 - **Focus op goed leven in plaats van op levensverlenging op zich.** — Bewijs voor veel longevity-interventies ontbreekt en genetica bepaalt deels; stervenden willen healthspan. — [[0625 - What Do 1,500 Dying Patients Reveal About Love, Regret & The Afterlife]] `42:54`
 
 ## Inzichten
@@ -65,6 +67,15 @@ afleveringen: 24
 - De levensverwachting is veel langer dan de vruchtbare periode, dus vrouwen leven 30-40 jaar met dalend estrogeen; er loopt onderzoek of menopauze uitgesteld kan worden. ⚠️ — [[0304 - Mel Robbins Saying These 2 Words Will Fix Your Anxiety! The New Trick For]] `1:23:11`
 - Slaapregelmaat voorspelt sterfte over alle oorzaken, los van slaapduur (UK Biobank, 60.000 mensen, 10 miljoen nachten). Slaapduur alleen is dus onvolledig advies. — [[0313 - The Fitness Scientist Even A Little Alcohol Is Hurting Your Health!, Late]] `15:06`
 - Autophagy, waarvoor in 2016 een Nobelprijs werd gegeven, breekt oud, kapot eiwit in cellen af tijdens vasten. Groeihormoon stijgt (na 2-3 dagen vasten ongeveer vijfvoudig) en bouwt daarna nieuw eiwit op: vernieuwing. Het lijkt gelinkt aan alzheimer, kanker en veroudering, maar dat is volgens Fung nog data in ontwikkeling. ⚠️ — [[0318 - The Fasting Doctor “Fasting Cures Obesity!”, This Controversial New Drug]] `58:24`
+- Fysieke kracht, met name beenkracht, en VO2 max zijn de sterkste voorspellers van levensduur, sterker dan traditionele risicofactoren als bloeddruk, hart- en vaatmarkers, roken en diabetes. — [[0328 - The Muscle Growth Doctor The Anti-Ageing Cure No One Is Talking About!, E]] `1:40:19`
+- Statines verlagen LDL maar verstoren de aanmaak van hormonen en celmembranen; hij zag in honderden overlijdensdossiers geen centenarian zonder klinisch verhoogd LDL, wat volgens hem LDL als longevity-marker kan zijn. ⚠️ — [[0344 - World No. 1 Biohacking Expert I Tested 100,000 People's DNA. This Diet Wi]] `48:55`
+- Sterfte versnelt volgens hem na pensioen; blue zones hebben verschillende diëten (Singapore veel vlees, Sardinië brood en pasta, Mediterraan olie en vis) maar delen mobiliteit op hoge leeftijd en doel. ⚠️ — [[0344 - World No. 1 Biohacking Expert I Tested 100,000 People's DNA. This Diet Wi]] `1:27:15`
+- Studie onder 850 mensen uit Detroit (volgens Steven): wie grote stressvolle gebeurtenissen meemaakte had 30% hogere sterfterisico, maar dat risico verdween bij mensen die vaak anderen hielpen. Mo koppelt dit aan verbinding als ultiem middel om het parasympathische zenuwstelsel te activeren; we overleefden als stam, niet door intelligentie. ⚠️ — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `2:34:58`
+- Japans Metabo-wet (2008): bedrijven moeten jaarlijks werknemers wegen en kunnen worden beboet als het gewicht stijgt; Hari vindt dit cultureel niet overdraagbaar. Japan heeft wel de langste levensverwachting; in Ogimi (Okinawa) heeft 190 van 215 huishoudens iemand boven de 90. — [[0346 - Ozempic Expert Ozempic Increases This Disease By A Factor Of 9! They're L]] `1:46:14`
+- De anti-aging- en levensverlengingsmarkt is gecorrumpeerd door commercie; zorg is geen gewone handelswaar die je op eigen wens kunt bestellen (antibiotica bij een virus, een pil voor langer leven). — [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]] `12:28`
+- Vriendschap is het sterkste 'biohack': mensen met hechte vriendschappen zijn gezonder, leven langer, gaan beter met stress om en raken minder snel verslaafd. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `06:43`
+- Blue Zones: mensen eten samen; sommige longevity-biohackers zijn eenzaam en ongelukkig en leven vermoedelijk niet lang. ⚠️ — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `15:35`
+- Naar Sinek is na hart en longen het derde belangrijkste orgaan voor lang leven de dijspier, omdat mobiliteit sociale contacten onderhoudt. ⚠️ — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `16:07`
 - Veroudering is geen universele excuus: slaap neemt iets af, maar je kunt veel weerstand bieden; Galpin vindt longevity als 'niet verouderen' saai en wil dat je kunt doen wat je wilt (bijv. nog dunken op je 70e), dus prestatie en niet alleen gezondheidsduur. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `1:25:13`
 - Dood is toename van entropie; verouderingsprocessen kunnen mogelijk worden vertraagd, maar niet op kosmische tijdschaal. Honderden jaren zijn mogelijk, eeuwig leven niet. — [[0607 - Are We Living In A Simulation The Physics That Proves We Might Be]] `25:29`
 - Ook als we 500 jaar leefden zouden we op 450 hetzelfde denken als nu op 70 of 80: de ontkenning van de dood en het ritme van het leven blijven. — [[0607 - Are We Living In A Simulation The Physics That Proves We Might Be]] `27:35`
@@ -76,6 +87,7 @@ afleveringen: 24
 ## Protocollen
 - **80/20-basis voor gezond ouder worden**: Slaap genoeg en liefst zonder wekker wakker worden. → Eet gezond en vermijd suiker en junk. → Beweeg elke dag 20 tot 30 minuten mild tot gemiddeld. → Gebruik geen alcohol, sigaretten of andere drugs. → Pas intermittent fasting toe: 16 tot 18 uur per dag niet eten. — [[0073 - A Billionaire’s Guide To Healing Your Mind And Extending Your Life - Chri]] `1:35:31`
 - **Dagelijkse stack van Russell**: Ochtend: PQQ. → Ochtend: 750 mg NMN. → Ochtend: 1 g trans-resveratrol. → Ochtend: een sirtuin-activator ('phytation' in de ondertitels). → Eén keer per week: een tweede activator ('chloroquine' in de ondertitels). → Eet laat of sla ontbijt over; gebruik alleen koffie en water in de ochtend. — [[0079 - Russell Kane How To Build Confidence & Stay Young]] `1:22:56`
+- **Longevity-basis volgens Young Forever**: Eet echt voedsel; elimineer ultrabewerkt voedsel → Beperk suiker en bloemproducten drastisch → Houd 12-14 uur nachtvasten aan en eet 3 uur voor bedtijd niets → Begin de dag met 30-40 g eiwit → Bouw je bord op met circa 75% kleurrijke groenten en circa 25% eiwit, plus goede vetten → Doe krachttraining minstens 3 keer per week 20 minuten → Beheer stress (meditatie, natuur) → Investeer in gemeenschap en relaties → Heb plezier — [[0341 - The Longevity Expert The Truth About Ozempic, The Magic Weight Loss Drug]] `01:18:01`
 
 ## Verwant
-[[Sleep]], [[Mental health]], [[Resilience]], [[Relationships]], [[Anxiety]], [[Alcohol]], [[Gratitude]], [[Stress]], [[Circadian rhythm]], [[Addiction]], [[Leadership]], [[Motivation]], [[Parenting]], [[Exercise]], [[Heart rate variability]]
+[[Sleep]], [[Anxiety]], [[Resilience]], [[Mental health]], [[Addiction]], [[Trauma]], [[Relationships]], [[Stress]], [[Circadian rhythm]], [[Grief]], [[Parenting]], [[Gratitude]], [[Loneliness]], [[Heart rate variability]], [[Exercise]]

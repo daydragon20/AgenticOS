@@ -20,4 +20,4 @@ afleveringen: 1
 - **Grijze-haren-stresskaart**: Zet op een vel tijd (afgelopen jaar) horizontaal en stress (0-10) verticaal. → Plaats een stip voor de meest stressvolle periode (10) en de minst stressvolle (0). → Voeg andere uitdagende gebeurtenissen toe. → Verbind de punten en vergelijk met je haarpigmentatiepatroon. — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]] `39:48`
 
 ## Verwant
-[[Cortisol]], [[Energy budget]], [[Amyloid hypothesis]], [[Nature exposure]], [[Purpose]], [[Intermittent fasting]], [[Red light therapy]], [[Alcohol]], [[Coherence]], [[Cancer metabolism]], [[Chronic fatigue syndrome]], [[Insulin resistance]], [[GDF15]], [[Ketones]], [[Ketogenic diet]]
+[[Cortisol]], [[Stress response]], [[Alcohol]], [[Purpose]], [[GDF15]], [[Exercise]], [[Ketogenic diet]], [[Diabetes]], [[Ketones]], [[Visceral fat]], [[NAD+]], [[Sickness behavior]], [[Alzheimer's disease]], [[Cancer metabolism]], [[Urolithin A]]

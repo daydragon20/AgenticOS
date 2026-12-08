@@ -51,4 +51,4 @@ afleveringen: 6
 - **Extreem luisteren**: Laat de ander zijn emmer leegmaken → Gebruik alleen: 'ga door', 'vertel me meer', 'wat nog meer' → Repareer niets en corrigeer niets → Zoek de blokkade onder het probleem — [[0176 - Simon Sinek The Advice Young People NEED To Hear]] `19:11`
 
 ## Verwant
-[[Resilience]], [[Communication]], [[Parenting]], [[Leadership]], [[Entrepreneurship]], [[Sales]], [[Work-life balance]], [[Monogamy]], [[Career]], [[Service]], [[Marketing]], [[Gratitude]], [[Empathy]], [[Validation]], [[Authenticity]]
+[[Resilience]], [[Communication]], [[Parenting]], [[Leadership]], [[Entrepreneurship]], [[Sales]], [[Work-life balance]], [[Service]], [[Career]], [[Monogamy]], [[Validation]], [[Acceptance]], [[Authenticity]], [[Storytelling]], [[Values]]

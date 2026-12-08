@@ -25,4 +25,4 @@ afleveringen: 3
 - Ze verhoogde de ervaring (luxe locatie, personeel dat voorkeuren van spelers kende, geur, temperatuur, vochtigheid, eten) zodat spelers zich als in Monaco of als James Bond voelden. — [[0273 - How I Manipulated The World's Richest Men “They Lost $100 Million In One]] `22:49`
 
 ## Verwant
-[[Risk taking]], [[Purpose]], [[Leadership]], [[Confidence]], [[Emotional intelligence]], [[Active listening]], [[Innovation]], [[Behavioral economics]], [[Delegation]], [[Trust]], [[Happiness]], [[Resilience]], [[Relationships]], [[Failure]], [[Growth mindset]]
+[[Risk taking]], [[Purpose]], [[Relationships]], [[Innovation]], [[Delegation]], [[Leadership]], [[Behavioral economics]], [[Growth mindset]], [[Resilience]], [[Confidence]], [[Trust]], [[Failure]], [[Happiness]], [[Emotional intelligence]], [[Active listening]]

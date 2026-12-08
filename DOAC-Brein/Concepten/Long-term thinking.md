@@ -45,4 +45,4 @@ afleveringen: 7
 - Je probeert morgen's problemen op te lossen met de middelen van vandaag; de toekomstige jij heeft meer vaardigheid en middelen, maar is een vreemde. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `1:10:41`
 
 ## Verwant
-[[Product-market fit]], [[Work-life balance]], [[Company culture]], [[Marketing]], [[Self-awareness]], [[Therapy]], [[Community]], [[Grief]], [[Leadership]], [[Relationships]], [[Trauma]], [[Hiring]], [[Focus]], [[Boundaries]], [[Consistency]]
+[[Work-life balance]], [[Product-market fit]], [[Company culture]], [[Self-awareness]], [[Marketing]], [[Therapy]], [[Community]], [[Relationships]], [[Grief]], [[Leadership]], [[Trauma]], [[Hiring]], [[Focus]], [[Consistency]], [[Boundaries]]

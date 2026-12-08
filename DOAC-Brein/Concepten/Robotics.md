@@ -15,4 +15,4 @@ afleveringen: 2
 - Het hoofdprobleem voor AI is niet ons doden maar zelfvoorzienend worden: robots die erts delven, metaal raffineren, fabrieken, datacenters en energiecentrales bouwen. Tot dat punt kan het zich vriendelijk gedragen en mensen helpen betere robots te bouwen. — [[0637 - He Turned Down $200 Million To Warn You They Hid The 60-Page AI Report!]] `1:36:46`
 
 ## Verwant
-[[Geopolitics]], [[Populism]], [[Socialism]], [[Hiring]], [[Unemployment]], [[Lobbying]], [[Artificial intelligence]], [[Oil price]], [[Trickle-down economics]], [[Mixed economy]], [[Middle-out economics]], [[Capitalism]], [[Strait of Hormuz]], [[Universal basic income]], [[Energy grid]]
+[[Campaign finance]], [[Mixed economy]], [[Lobbying]], [[Geopolitics]], [[Artificial intelligence]], [[Humanoid robot]], [[Universal basic income]], [[Data center]], [[Socialism]], [[Creative destruction]], [[Oil price]], [[Unemployment]], [[Income inequality]], [[Interregnum]], [[Drone warfare]]

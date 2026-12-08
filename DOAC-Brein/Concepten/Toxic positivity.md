@@ -14,4 +14,4 @@ afleveringen: 1
 - Ze heeft weinig spijt omdat ze elke tegenslag omzet in iets nuttigs, zoals de eerste afwijzing door Oxford die leidde tot een goede baan bij IBM. Ze vraagt zich af of dit ook een vorm van toxische positiviteit is die verdriet wegdrukt. — [[0070 - Grace Beverley How To Build A Multi-Million Pound Empire At 24]] `1:40:20`
 
 ## Verwant
-[[Hustle culture]], [[Announcement culture]], [[Empowerment]], [[Therapy]], [[Relationship]], [[Hiring]], [[Self-compassion]], [[Leadership]], [[Mental health]], [[Gender bias]], [[Social media]], [[Coping mechanism]], [[Cancel culture]], [[Imposter syndrome]], [[Trauma]]
+[[Mental health]], [[Delegation]], [[Self-care]], [[Gender bias]], [[Self-compassion]], [[Perfectionism]], [[Micromanagement]], [[Cognitive dissonance]], [[Announcement culture]], [[Work culture]], [[Leadership]], [[Friendship]], [[Imposter syndrome]], [[Resilience]], [[Privilege]]

@@ -13,4 +13,4 @@ afleveringen: 1
 - Beoordelingen weerspiegelen de beoordelaar meer dan de beoordeelde (idiosyncratic rater effect), terwijl bedrijven op basis daarvan betalen, ontslaan en bevorderen. — [[0140 - How To Find Ultimate Fulfilment At Work Marcus Buckingham]] `47:56`
 
 ## Verwant
-[[Love at work]], [[Theory X and Y]], [[Meditation]], [[Check-in]], [[Relationship]], [[Peter principle]], [[Red threads]], [[Employee engagement]], [[Active listening]], [[Person-job fit]], [[Ouderschap & opvoeding]], [[Stammering]], [[Manager]], [[Marketing & sales]], [[Flow]]
+[[Manager]], [[Red threads]], [[Check-in]], [[Communicatie & invloed]], [[Love at work]], [[Ouderschap & opvoeding]], [[Feedback]], [[Peter principle]], [[Growth mindset]], [[Marketing & sales]], [[Carrière & werk]], [[Employee engagement]], [[Meditation]], [[Open-ended questions]], [[Relationship]]

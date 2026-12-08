@@ -19,4 +19,4 @@ afleveringen: 2
 - Zolang we zelf-wil en ego-bevrediging willen promoten worden we nooit gelukkig; dat is de oudste spirituele strijd. Wilson gebruikt liever 'welzijn' dan 'geluk': deels tevredenheid en deels betekenis, doel en visie. — [[0276 - Rainn Wilson I was so unhappy during The Office! (Dwight Schrute)]] `59:10`
 
 ## Verwant
-[[Meaning]], [[Gratitude]], [[Hedonic adaptation]], [[Addiction]], [[Relationships]], [[Weather]], [[Exploration and exploitation]], [[Mindset]], [[Attraction]], [[Social facilitation]], [[Nostalgia]], [[Brainstorming]], [[Recombination]], [[Friction audit]], [[Pivot]]
+[[Relationships]], [[Hedonic adaptation]], [[Gratitude]], [[Addiction]], [[Meaning]], [[Anticipation]], [[Weather]], [[Artificial intelligence]], [[Loneliness]], [[Symbols]], [[Action]], [[Acceptance]], [[Perfectionism]], [[Brainstorming]], [[Creativity]]

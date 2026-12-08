@@ -23,4 +23,4 @@ afleveringen: 2
 - Kernwapens bieden volgens haar geen veiligheid meer als leiders de afschrikking omkeren; dronevluchten boven NAVO-landen leiden naar Artikel 5-territoir en de generatie die WO II kende was voorzichtig, de huidige niet. ⚠️ — [[0628 - 90 Million People Why Iran Is The Most Incompetent War In Human History]] `1:01:37`
 
 ## Verwant
-[[Sanctions]], [[Disinformation]], [[Identity]], [[Grief]], [[Air defense]], [[Information warfare]], [[Forgiveness]], [[Mobilization]], [[Ceasefire]], [[Crisis management]], [[Energy ceasefire]], [[Family]], [[Security guarantees]], [[Nuclear deterrence]], [[Empire]]
+[[Disinformation]], [[Sanctions]], [[Forgiveness]], [[Information warfare]], [[Ceasefire]], [[Grief]], [[Energy ceasefire]], [[Air defense]], [[Leadership under pressure]], [[Nuclear deterrence]], [[Resilience]], [[Crisis management]], [[Family]], [[Security guarantees]], [[Mobilization]]

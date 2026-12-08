@@ -41,4 +41,4 @@ afleveringen: 3
 - **Raadplegen voor een beslissing zonder je eigen stem kwijt te raken**: Duik diep in het medium of onderwerp → Verzamel zoveel mogelijk (liefst tegenstrijdige) informatie van anderen → Neem de tijd om naar binnen te luisteren → Kies pas als je weet wat voor jou het juiste antwoord is; weet je het niet, dan is er nog meer onderzoek nodig — [[0617 - How Do You Know When Your Art Is Actually Finished]] `2:10:54`
 
 ## Verwant
-[[Identity]], [[Authenticity]], [[Quitting]], [[Hard work]], [[Mortality]], [[Foreboding joy]], [[Doping]], [[Chimp model]], [[Career change]], [[Gender bias]], [[Anxiety]], [[Societal pressure]], [[Marginal gains]], [[Milgram experiment]], [[Compassionate ruthlessness]]
+[[Authenticity]], [[Identity]], [[Quitting]], [[Emotional regulation]], [[Comfort zone]], [[Retail]], [[Compassionate ruthlessness]], [[Chimp model]], [[Social connection]], [[Societal pressure]], [[Gender bias]], [[Radical candor]], [[Onboarding]], [[Anxiety]], [[Work-life balance]]

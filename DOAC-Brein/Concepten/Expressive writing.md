@@ -19,4 +19,4 @@ afleveringen: 1
 - **Expressief schrijven (Pennebaker)**: Zet een timer op 20-25 minuten → Schrijf met pen en papier over een traumatische of stressvolle gebeurtenis → Stop als de timer afgaat → Herhaal dit vier opeenvolgende dagen → Verwacht een toename van spanning op dag twee of drie en daarna afname — [[0316 - The Mental Health Doctor “Sitting Is Increasing Your Anxiety!”, Your Phon]] `1:36:22`
 
 ## Verwant
-[[Cortisol]], [[Fight or flight]], [[Hustle culture]], [[Resilience rule of two]], [[Self-efficacy]], [[Brain drain]], [[Emotional eating]], [[Therapeutic presence]], [[Delayed stress reaction]], [[Parasympathetic nervous system]], [[Sleep]], [[Toxic resilience]], [[HPA axis]], [[Gut-brain axis]], [[Prefrontal cortex]]
+[[HPA axis]], [[Cortisol]], [[Gut-brain axis]], [[Yerkes-Dodson (Goldilocks principle)]], [[MOST goal]], [[Doomscrolling]], [[Resilience rule of two]], [[Exercise]], [[Toxic resilience]], [[Popcorn brain]], [[Loneliness]], [[Self-efficacy]], [[Sleep]], [[Microbiome]], [[Amygdala]]

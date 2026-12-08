@@ -14,4 +14,4 @@ afleveringen: 1
 - Zijn beste marketingidee was hotel-do-not-disturb-hangers aan deuren met Deliveroo en lokale restaurants erop, zonder korting. Mensen wisten niet dat die restaurants konden leveren. Het kostte ongeveer 20 pence per stuk; de politie vroeg of het een inbrekersring was. — [[0088 - Deliveroo Founder - From £0 to £5 Billion Will Shu]] `24:30`
 
 ## Verwant
-[[Angst en stress]], [[Eenzaamheid]], [[Rust nemen]], [[Dogfooding]], [[Obsessie]], [[Iteratie]], [[Relaties]], [[Emotieregulatie]], [[Marketing]], [[Marktpenetratie]], [[Gig economy]], [[Emotionele connectie met eten]], [[Doorzettingsvermogen]], [[Hiring]], [[Mentale gezondheid]]
+[[Focus]], [[Verantwoordelijkheid]], [[Identiteit en werk]], [[Emotieregulatie]], [[Network effect]], [[Medeoprichter]], [[Schaamte]], [[Gig economy]], [[Schaal en cultuur]], [[Fundraising]], [[Rust nemen]], [[Iteratie]], [[Dogfooding]], [[Relaties]], [[Emotionele connectie met eten]]

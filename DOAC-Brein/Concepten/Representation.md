@@ -28,4 +28,4 @@ afleveringen: 6
 - Hij bewees dat diversiteit verkoopt: het nummer met Oprah Winfrey op de cover was uitverkocht, terwijl men hem had gezegd dat diversiteit 'down market' was. — [[0251 - Editor Of Vogue (Edward Enninful OBE) How To Become No.1 In Your Industry]] `54:36`
 
 ## Verwant
-[[Regret]], [[Leadership]], [[Happiness]], [[Self-awareness]], [[Imposter syndrome]], [[Discipline]], [[Intrinsic motivation]], [[Social media]], [[Authenticity]], [[Entrepreneurship]], [[Hustle culture]], [[Personal branding]], [[Identity]], [[Mental health]], [[Anxiety]]
+[[Regret]], [[Self-awareness]], [[Leadership]], [[Happiness]], [[Imposter syndrome]], [[Intrinsic motivation]], [[Authenticity]], [[Entrepreneurship]], [[Discipline]], [[Social media]], [[Emotional regulation]], [[Mental health]], [[Relationships]], [[Communication]], [[Motivation]]

@@ -15,4 +15,4 @@ afleveringen: 1
 - De Apollo-astronauten ontdekten bij de maan de aarde; Edgar Mitchell beschreef een globale bewustwording en een drang om iets te doen aan de staat van de wereld. — [[0205 - Neil deGrasse Tyson DO THIS Every Morning To Find Happiness & Meaning In]] `1:46:28`
 
 ## Verwant
-[[Meaning]], [[Cognitive bias]], [[Science communication]], [[Progress]], [[Pop culture scaffold]], [[Racism]], [[Mortality]], [[Wisdom]], [[Passion]], [[Marriage]], [[Life extension]], [[Art]], [[Emotional intelligence]], [[Active listening]], [[Polarization]]
+[[Progress]], [[Emotion regulation]], [[Racism]], [[Polarization]], [[Wisdom]], [[Resilience]], [[Art]], [[Altruism]], [[Soundbite]], [[Stardust]], [[Mortality]], [[Science communication]], [[Effective communication]], [[Pop culture scaffold]], [[Cognitive bias]]

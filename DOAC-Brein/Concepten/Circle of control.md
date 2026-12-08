@@ -16,4 +16,4 @@ afleveringen: 1
 - Verdeel de wereld in wat je niet kunt controleren en wat wel; mentale energie op het eerste leidt tot waanzin, op het tweede tot rust. — [[0168 - Building A Business Empire WITHOUT ANY Marketing Five Guys CEO John Eckbe]] `1:01:14`
 
 ## Verwant
-[[Therapy]], [[Vulnerability]], [[Marketing]], [[Delivery]], [[Hiring]], [[Divorce]], [[Habits]], [[Word of mouth]], [[Shadow self]], [[Leadership]], [[Mental health]], [[Freshness]], [[Career]], [[Technology in service]], [[Operational leadership]]
+[[Freshness]], [[Mental health]], [[Operational leadership]], [[Relationships]], [[Mystery shopping]], [[Firing]], [[Technology in service]], [[Emotional connection]], [[Self-awareness]], [[Incentive compensation]], [[Leadership]], [[Negative selling]], [[Career]], [[Internal promotion]], [[Trauma]]

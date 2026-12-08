@@ -13,4 +13,4 @@ afleveringen: 1
 - Bij leeftijden eindigend op 9 controleren mensen hun leven: meer eerste marathons en snellere marathontijden, maar ook meer overspel en zelfmoord. Het is een golf met een piek bij 9 en een dal rond het midden van het decennium. ⚠️ — [[0260 - The Psychology Master The Colour That Makes You Attractive, How Your Name]] `51:37`
 
 ## Verwant
-[[Weather]], [[Exploration and exploitation]], [[Mindset]], [[Meaning]], [[Attraction]], [[Social facilitation]], [[Nostalgia]], [[Brainstorming]], [[Well-being]], [[Recombination]], [[Friction audit]], [[Pivot]], [[Stuckness]], [[Gratitude]], [[Maximizing and satisficing]]
+[[Anticipation]], [[Weather]], [[Relationships]], [[Well-being]], [[Artificial intelligence]], [[Loneliness]], [[Symbols]], [[Action]], [[Acceptance]], [[Hedonic adaptation]], [[Perfectionism]], [[Brainstorming]], [[Creativity]], [[Career]], [[Leadership]]

@@ -14,4 +14,4 @@ afleveringen: 1
 - Als je ziek bent verbrandt je meer energie (rusthartslag 110 in plaats van 60) maar voel je je volledig leeg: het immuunsysteem onttrekt energie aan de geest en je interesse en doel verdwijnen. Maslows piramide klapt in elkaar. — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]] `1:23:15`
 
 ## Verwant
-[[Cortisol]], [[Energy budget]], [[Gray hair]], [[Amyloid hypothesis]], [[Nature exposure]], [[Purpose]], [[Intermittent fasting]], [[Red light therapy]], [[Alcohol]], [[Coherence]], [[Cancer metabolism]], [[Chronic fatigue syndrome]], [[Insulin resistance]], [[GDF15]], [[Ketones]]
+[[Cortisol]], [[Gray hair]], [[Stress response]], [[Alcohol]], [[Purpose]], [[GDF15]], [[Exercise]], [[Ketogenic diet]], [[Diabetes]], [[Ketones]], [[Visceral fat]], [[NAD+]], [[Alzheimer's disease]], [[Cancer metabolism]], [[Urolithin A]]

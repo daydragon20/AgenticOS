@@ -16,4 +16,4 @@ afleveringen: 1
 - Trust je gut boven focusgroepen; het slechtste scenario is dat je terug moet naar je baan en iets hebt geleerd. Nieuwe dingen worden altijd aangevallen, zoals de UFC en Power Slap. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `1:04:15`
 
 ## Verwant
-[[Team building]], [[Competition]], [[Alcohol]], [[Killer instinct]], [[Role model]], [[Negotiation]], [[Leadership]], [[Past]], [[Karma]], [[Signal vs noise]], [[Brand trust]], [[Forgiveness]], [[Manifestation]], [[Timing]], [[Innovation]]
+[[Sleep apnea]], [[Forgiveness]], [[Competition]], [[Alcohol]], [[Innovation]], [[Feedback]], [[Criticism]], [[Sponsorship]], [[Brand trust]], [[Self-awareness]], [[Parenting]], [[Leadership]], [[Entitlement]], [[Health optimization]], [[Resilience]]

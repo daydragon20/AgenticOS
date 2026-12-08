@@ -14,4 +14,4 @@ afleveringen: 1
 - Anders dan bij de dotcomzeepbel zijn Google, Microsoft, Amazon en Meta uiterst winstgevend. Maar lenen van pensioenfondsen, verzekeraars en gestructureerd krediet buiten de balans kweekt slecht gedrag; schuldmarkten brengen het slechtste in mensen boven, zoals 2008. — [[0638 - AI Bubble JPMorgan's Michael Cembalest on the Risk of a Market Crash]] `05:44`
 
 ## Verwant
-[[Recession]], [[Retirement savings rate]], [[Means testing]], [[Commodity prices]], [[Kessler effect]], [[AI capex boom]], [[Europe economy]], [[Reserve currency]], [[Labor market AI impact]], [[Credit spread]], [[Token routing]], [[Sports betting]], [[Cost of capital]], [[Cash vs bonds]], [[Circular financing]]
+[[Healthcare stocks]], [[Free cash flow]], [[Token routing]], [[Circular financing]], [[Neocloud]], [[Total factor productivity]], [[Nvidia]], [[Commodity prices]], [[Reserve currency]], [[Retirement savings rate]], [[Sports betting]], [[Cost of capital]], [[Labor market AI impact]], [[Kessler effect]], [[Credit spread]]

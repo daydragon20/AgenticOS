@@ -19,4 +19,4 @@ afleveringen: 1
 - **Radicaal eigenaarschap**: Erken je aandeel, ook als het 10/90 is → Onderzoek je aannames en projecties → Praat door tot er geen restwrok is → Vraag om excuses voor alles wat nodig is → Neem verantwoordelijkheid om te leren — [[0242 - How I Built A $400 Million Company With Joe Rogan! (Incredible Story) Aub]] `01:17:37`
 
 ## Verwant
-[[Competition]], [[Ego]], [[Purpose]], [[Risk]], [[Culture]], [[Accountability]], [[Apology]], [[Role models]], [[Polyamory]], [[Sleep]], [[Habits]], [[Gratitude]], [[Politics]], [[Leadership]], [[Forgiveness]]
+[[Culture]], [[Emotional regulation]], [[Forgiveness]], [[Limerence]], [[Competition]], [[Awareness]], [[Psychedelics]], [[Jealousy]], [[Purpose]], [[Internal Family Systems]], [[Delegation]], [[Ego]], [[Relationships]], [[Customer development]], [[Polyamory]]

@@ -1,21 +1,28 @@
 ---
 type: concept
-afleveringen: 4
+afleveringen: 8
 ---
 # Dating apps
 
-*Komt voor in 4 aflevering(en).*
+*Komt voor in 8 aflevering(en).*
 
 ## Hoe gasten het zien
 - Leveren oneindig veel opties maar weinig duurzame relaties; vrouwen krijgen er meer keuzecontrole. — [[0187 - World’s No.1 Matchmaker How To FIND And KEEP Real Love! Paul Brunson]]
 - Maken liefde tot winkelen, met het gras-is-altijd-groener-effect en alle aantrekking en flirt tegelijk op de eerste date. — [[0230 - Simon Sinek Opens Up About His Struggle with Loneliness, Love, Dating!]]
 - Handig maar volgens Williamson een voorbeeld van 'prettig en gemakkelijk maar niet goed voor je': ze werken oppervlakkige objectieve criteria in de hand. — [[0237 - Chris Williamson The Shocking New Research On Why Men And Women Are No Lo]]
+- Apps selecteren op uiterlijk en snelle beslissingen en tonen emotionele fitheid niet. — [[0321 - Paul Brunson The 7030 Body Shape Is Scientifically The Most Sexy, The ONE]]
+- Geven de illusie van onbeperkte keuze en leiden tot oppervlakkige afwijzing. — [[0332 - The Relationship Therapist This Statistically Is The Best Age To Get Marr]]
+- Platforms waar een kleine groep aantrekkelijke mannen veel aandacht krijgt en veel mannen niets, zonder pheromonen of vibe. — [[0361 - Casual Sex Is Almost Always Dangerous For Women! This Is What Casual Sex]]
+- Platformen waarop vooral de top van aantrekkelijke, welvarende mannen succes heeft, wat de gevoelens van onbehagen versterkt. — [[0366 - The Gender Expert Men Are Emotionally Dependent On Women & We're Treating]]
 
 ## Advies
 - **Beperk je keuzes bij het daten en geef de gekozen persoon waarde.** — Te veel opties verminderen tevredenheid. — [[0187 - World’s No.1 Matchmaker How To FIND And KEEP Real Love! Paul Brunson]] `1:29:41`
 - **Combineer online daten met ontmoetingen in het echte leven.** — Echte ontmoetingen geven vooraf aantrekking en flirt, waardoor de eerste date minder druk heeft. — [[0230 - Simon Sinek Opens Up About His Struggle with Loneliness, Love, Dating!]] `56:15`
 - **Bouw een Hinge-profiel met variatie en specificiteit.** — Je hebt beperkte ruimte om je verhaal te vertellen. — [[0293 - The Love Expert Why Women Are Addicted To Fk Boys & Why You Should Have A]] `1:38:07`
 - **Combineer apps met ontmoeten in het echt.** — De telefoon is maar een van de matchmakers. — [[0293 - The Love Expert Why Women Are Addicted To Fk Boys & Why You Should Have A]] `1:37:05`
+- **Toon je authentieke zelf op datingapps.** — Authenticiteit wint volgens de data. — [[0321 - Paul Brunson The 7030 Body Shape Is Scientifically The Most Sexy, The ONE]] `1:01:36`
+- **Ga op een tweede date als je het goed had op de eerste.** — Gelukkige stellen voelden vaak niet meteen vonken; chemie kan groeien. — [[0332 - The Relationship Therapist This Statistically Is The Best Age To Get Marr]] `24:50`
+- **Wees niet overdreven kieskeurig op apps; stel geen harde filters zoals minimale lengte.** — Aantrekking draait om pheromonen en vibe die op een foto ontbreken; zo'n filter sluit veel potentiële partners uit. — [[0361 - Casual Sex Is Almost Always Dangerous For Women! This Is What Casual Sex]] `49:41`
 
 ## Inzichten
 - Datingapps investeren enorm in matchingalgoritmen, maar minder dan 2 procent van de gebruikers eindigt in een relatie of huwelijk die 10 jaar standhoudt; dat bewijst dat algoritmen compatibiliteit niet kraken. ⚠️ — [[0187 - World’s No.1 Matchmaker How To FIND And KEEP Real Love! Paul Brunson]] `1:12:01`
@@ -29,6 +36,21 @@ afleveringen: 4
 - Dating-apps zijn volgens Logan een netto-positief voor de maatschappij, vooral voor dunne datingmarkten (50+, LGBTQ+); sinds 2017 is online de grootste manier waarop koppels elkaar vinden (Michael Rosenfeld, Stanford). Mannen onderaan voelen zich buitengesloten, maar de technologie is niet het enige probleem. — [[0293 - The Love Expert Why Women Are Addicted To Fk Boys & Why You Should Have A]] `1:36:01`
 - Een goed Hinge-profiel vertelt een verhaal: duidelijke headshot zonder filter of zonnebril, een activiteit, vrienden/familie, een full-body foto, en prompts die humor en kwetsbaarheid mengen. Vermijd 'Where's Waldo'-foto's, foto's met een ex of onduidelijk romantisch interesseobject, eenwoordantwoorden, typo's en eenzijdigheid (bijvoorbeeld overal met een drankje). — [[0293 - The Love Expert Why Women Are Addicted To Fk Boys & Why You Should Have A]] `1:38:07`
 - Specificiteit is universeel (comedieregel): 'ik kan niet fietsen' of 'ik wil debatteren over parallel parkeren in Boston' trekt meer reacties dan clichés. Vermijd selfies, sportschoolselfies en rooksfoto's. — [[0293 - The Love Expert Why Women Are Addicted To Fk Boys & Why You Should Have A]] `1:42:44`
+- Mannen worstelen: eenzaamheid, werkloosheid, lage opleiding en 'sedatie' (drugs, porno). Uit Tinder-onderzoek: het grootste obstakel voor mannen om een partner te vinden is angst voor afwijzing, wat wijst op zelfwaardering. — [[0321 - Paul Brunson The 7030 Body Shape Is Scientifically The Most Sexy, The ONE]] `31:48`
+- Premium effect: wie schaars of anders is in een omgeving krijgt extra waarde. Zwarte vrouwen met weinig matches op reguliere apps kregen veel respons op J-Date; dat laat zien dat lage respons vaak van kleine pools komt, niet van lage aantrekkelijkheid. ⚠️ — [[0321 - Paul Brunson The 7030 Body Shape Is Scientifically The Most Sexy, The ONE]] `46:27`
+- Gen Z is de eerste generatie met brede interesse in iedereen: op Tinder heeft 80% van de Gen Z-gebruikers gedateerd buiten de eigen etniciteit. Millennials en ouder kozen etniciteit als eerste filter. ⚠️ — [[0321 - Paul Brunson The 7030 Body Shape Is Scientifically The Most Sexy, The ONE]] `47:29`
+- Mensen van 45+ die na een scheiding (lege-nestsyndroom) weer gaan daten, doen het vaak goed omdat ze zich authentiek en kwetsbaar tonen zonder filters; authenticiteit wint. — [[0321 - Paul Brunson The 7030 Body Shape Is Scientifically The Most Sexy, The ONE]] `1:00:34`
+- Een lijstje met oppervlakkige criteria (lengte, ras, inkomen, leeftijd, niet getrouwd) geeft een kans van 0,046% om iemand te vinden (voorbeeld op basis van Amerikaanse census-data). ⚠️ — [[0321 - Paul Brunson The 7030 Body Shape Is Scientifically The Most Sexy, The ONE]] `1:40:09`
+- Datingapps tonen emotionele fitheid, visie of veerkracht niet; ze beslissen binnen een fractie van een seconde op uiterlijk. Gen Z vraagt meer zelfonthulling en de technologie zal volgen. — [[0321 - Paul Brunson The 7030 Body Shape Is Scientifically The Most Sexy, The ONE]] `1:46:21`
+- Op apps swipen mannen op aantrekking en beoordelen vrouwen alsof ze iemand gaan trouwen; beide werkt niet. De vraag zou moeten zijn: wil ik 45 minuten koffie met deze persoon? — [[0332 - The Relationship Therapist This Statistically Is The Best Age To Get Marr]] `21:14`
+- Een longitudinale studie (uit Marry Him, elke 5 jaar gedurende ongeveer 20 jaar) vond dat gelukkige stellen achteraf zeggen dat ze direct chemie voelden, terwijl ze destijds 'aardig, niet zeker' rapporteerden; wie later scheidde zegt achteraf dat er nooit aantrekking was terwijl ze destijds enthousiast waren. — [[0332 - The Relationship Therapist This Statistically Is The Best Age To Get Marr]] `22:15`
+- Mensen die samen jongleren met meerdere dates leren niemand echt kennen; de illusie van oneindige keuze maakt dat je weggaat voor je iemand leert kennen. — [[0332 - The Relationship Therapist This Statistically Is The Best Age To Get Marr]] `24:19`
+- Kleine afkeuringen (kraanwater, een Austin Powers-imitatie, schoenen) zijn vaak vermijding van intimiteit of nervositeit; een tweede date levert meer informatie. — [[0332 - The Relationship Therapist This Statistically Is The Best Age To Get Marr]] `30:32`
+- Wie op de eerste date niet betaalt ('ick') wordt volgens de gast door veel vrouwen als onveilig of niet-genereus gezien; ze noemt het een signaal van interesse en een primaire behoefte aan veiligheid. ⚠️ — [[0332 - The Relationship Therapist This Statistically Is The Best Age To Get Marr]] `52:53`
+- Daar tegenover staat een sociale, mimetische versie van de ick (bijvoorbeeld 'alleen mannen boven 1,83 m') die mensen onnodig kieskeurig maakt; je sluit zo een groot deel van de mannen uit die je in het echt niet eens opvalt als kleiner. Aantrekking draait ook om pheromonen en vibe, wat apps niet vangen. — [[0361 - Casual Sex Is Almost Always Dangerous For Women! This Is What Casual Sex]] `49:41`
+- Zonder verwachting dat mensen wachten en zonder monogamie kunnen aantrekkelijke high-status mannen met meerdere vrouwen tegelijk zijn zonder te committeren; vrouwen hopen op commitment dat niet komt en minder aantrekkelijke mannen houden niets over. Dating-appdata laat dit patroon zien. — [[0361 - Casual Sex Is Almost Always Dangerous For Women! This Is What Casual Sex]] `56:28`
+- Mannen daten later en zijn vaker single; ze kunnen tot hun late twintiger jaren zonder iemand zitten die hen nodig heeft (ouders, partner, werk), wat het gevoel van overbodigheid vergroot. — [[0366 - The Gender Expert Men Are Emotionally Dependent On Women & We're Treating]] `59:39`
+- Op dating-apps krijgt de onderste ~50% van de mannen nauwelijks aandacht en de top ~10% bijna alles; een evolutiepsycholoog vond dat dit lijkt op de menselijke geschiedenis, waarin 95% van bekende samenlevingen polygaam was. ⚠️ — [[0366 - The Gender Expert Men Are Emotionally Dependent On Women & We're Treating]] `1:00:43`
 
 ## Verwant
-[[Communication]], [[Loneliness]], [[Alcohol]], [[Pornography]], [[Gratitude]], [[Gender differences]], [[Conflict resolution]], [[Attachment style]], [[Relationships]], [[Vulnerability]], [[Authenticity]], [[Sexual communication]], [[Body language]], [[Dating]], [[Cognitive bias]]
+[[Loneliness]], [[Communication]], [[Marriage]], [[Pornography]], [[Conflict resolution]], [[Attachment style]], [[Therapy]], [[Vulnerability]], [[Hypergamy]], [[Authenticity]], [[Paradox of choice]], [[Alcohol]], [[Relationships]], [[Gender differences]], [[Values]]

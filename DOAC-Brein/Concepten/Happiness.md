@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 66
+afleveringen: 71
 ---
 # Happiness
 
-*Komt voor in 66 aflevering(en).*
+*Komt voor in 71 aflevering(en).*
 
 ## Hoe gasten het zien
 - Een constante staat van tevredenheid en vervulling, voortkomend uit het perspectief op wie je al bent en wat je al hebt, niet uit het bereiken van iets in de toekomst. — [[0002 - E2 Happiness, Meditation & Weird Wins]]
@@ -99,6 +99,9 @@ afleveringen: 66
 - **Leer verveling te verdragen in plaats van meteen je telefoon te pakken.** — Wie verveling ontvlucht, bereikt nooit innerlijke rust. — [[0315 - Yuval Noah Harari The Urgent Warning They Hope You Ignore, “More War Is C]] `1:33:03`
 - **Vraag bij elk doel eerst wat je ermee wilt doen, en doe dat nu al.** — Mensen jagen op middelen zonder te weten waarvoor. — [[0315 - Yuval Noah Harari The Urgent Warning They Hope You Ignore, “More War Is C]] `58:26`
 - **Zet jezelf in als geluksleraar: deel wat je leert met anderen.** — Je onthoudt en blijft verantwoordelijk als je het onderwijst. — [[0317 - No. 1 Happiness Expert If Your Friends Get Divorced So Will You! Single F]] `10:19`
+- **Verschuif je focus van eigen prestaties naar anderen helpen en deel uitmaken van iets.** — De vreugde van eigen prestaties dooft naarmate je ouder wordt; helpen, gemeenschap en betrokkenheid maken gelukkig. — [[0339 - Tim Dillon (Comedian) The Boomers Are A Selfish Generation!. Gen Z Has Ex]] `54:30`
+- **Zoek je geluk in elke dag, niet in het volgende hoogtepunt.** — Prestaties geven een tijdelijk geluk; je leven gaat verder en geen hoeveelheid trofeeën levert blijvend geluk. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]] `28:46`
+- **Maak tijd voor plezier, rust en diepe gesprekken.** — Plezier hoort bij lang leven; gezien en gehoord worden werkt als medicijn. — [[0341 - The Longevity Expert The Truth About Ozempic, The Magic Weight Loss Drug]] `01:30:29`
 - **Accepteer de wereld zoals die is en ga dan aan het werk.** — Vanuit kalmte heb je meer impact en blijf je gelukkig in chaos. — [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]] `01:58:05`
 - **Investeer je tijd in relaties in plaats van prestatie en bezit.** — In de laatste uren telt alleen verbondenheid; verwachte geluksbronnen zoals promoties zijn niet duurzaam. — [[0625 - What Do 1,500 Dying Patients Reveal About Love, Regret & The Afterlife]] `24:40`
 
@@ -261,6 +264,18 @@ afleveringen: 66
 - De grootste belemmering om gelukkiger te worden is geloven dat geluk een gevoel is. Gevoelens zijn bewijs van geluk, zoals de geur van het eten bewijs is van het eten. — [[0317 - No. 1 Happiness Expert If Your Friends Get Divorced So Will You! Single F]] `16:31`
 - Geluk bestaat uit drie macronutriënten: enjoyment, satisfaction en meaning. Net zoals mensen te veel koolhydraten en te weinig eiwit eten, krijgen mensen het geluksprofiel verkeerd en hebben ze meer van alle drie nodig, in balans. — [[0317 - No. 1 Happiness Expert If Your Friends Get Divorced So Will You! Single F]] `17:32`
 - Experiment van Adam Waytz (Northwestern) met studenten: morele daden maken gelukkiger dan morele gedachten, en die maken gelukkiger dan zelfzorg. Anderen helpen verbetert je stemming dagenlang, bijvoorbeeld zesdeklassers met wiskunde helpen versus bordspellen spelen. — [[0317 - No. 1 Happiness Expert If Your Friends Get Divorced So Will You! Single F]] `1:12:03`
+- Rond je late dertiger jaren daalt de vreugde die je uit eigen prestaties haalt; je gaat meer genieten van het succes van anderen, gemeenschap, betrokkenheid en anderen helpen. De verschuiving van 'ik, ik, ik' naar 'kan ik iemand helpen' hoort bij een gezond pad. — [[0339 - Tim Dillon (Comedian) The Boomers Are A Selfish Generation!. Gen Z Has Ex]] `54:30`
+- De enige route naar geluk is niet opwaartse mobiliteit, baas worden en een imperium bouwen. Dat wordt gepromoot omdat het systeem mensen wil laten werken. ⚠️ — [[0339 - Tim Dillon (Comedian) The Boomers Are A Selfish Generation!. Gen Z Has Ex]] `1:19:53`
+- Ze dacht dat het verzamelen van prestaties (eerste Amerikaan met olympisch judogoud) haar voor altijd gelukkig zou maken; dat werkte niet. Bucketlist-ervaringen vergat ze soms zelfs, en trofeeën kunnen geen blijvend geluk opleveren. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]] `28:15`
+- Geluk moet je elke dag opnieuw voor jezelf maken in het huidige leven; het verleden dicteert de toekomst niet. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]] `28:46`
+- Na de nederlaag tegen Holm voelde ze zich 'zielverpletterend' vernederd: veel mensen die ze vrienden noemde keerden zich tegen haar. Het liet haar zien wie echte vrienden zijn en dat uiterlijke bevestiging niet echt geluk is; ze beschouwt het later als bevrijding. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]] `52:39`
+- Haar geluk zit nu in elke dag met haar gezin; ze doet nog werk, maar niet om rekeningen te betalen of mensen te imponeren, wat het leven lichter maakt. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]] `1:24:25`
+- Het herstellen van aangetaste grond op haar ranch met regeneratieve methoden geeft haar meer voldoening dan een ochtend vol positieve reacties. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]] `1:27:01`
+- We zijn te veel 'human doings' en te weinig 'human beings'; vertragen en diepe gesprekken zijn volgens Hyman wat blue zone-bewoners onderscheidt en een vorm van medicijn: gezien en gehoord worden. — [[0341 - The Longevity Expert The Truth About Ozempic, The Magic Weight Loss Drug]] `01:29:56`
+- Geluk is levenskwaliteit min afgunst; verlangens zijn mimetisch, dus we vergelijken ons met anderen in plaats van te genieten van wat we hebben. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `04:08`
+- Niemand anders' geluk kan jouw verantwoordelijkheid zijn: maak jezelf gelukkig en dat is goed voor mensen om je heen; hou de locus of control bij jezelf. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `01:36:36`
+- Het gaat erom dat je zondagavond uitkijkt naar maandag; geluk komt van iets bereiken, ergens in geloven en houden van wat je doet, niet van meer hebben dan anderen. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `1:44:03`
+- Hij ziet pesten toenemen door social media en mensen die denken dat bezit hen gelukkig maakt; hij heeft zowel rijk als arm gekend en geld is niet alles. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `1:50:51`
 - Gawdats definitie van geluk is serotoninegedreven: de wereld accepteren zoals die is en tegelijk meewerken om hem beter te maken; hij begint stoïcijns met accepteren en gaat dan aan het werk. — [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]] `01:58:05`
 - Gawdat voelde zich persoonlijk verantwoordelijk voor wat er mis ging in technologie. Zijn ex-partner zei dat hij niet echt verantwoordelijk is, en eind 2024 accepteerde hij dat de wereld is wat ze is; vanuit die kalmte heeft hij meer impact. — [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]] `01:59:06`
 - Geld koopt geen vrede of geluk; je moet het zelf creëren door te doen wat je liefhebt en herinneringen te maken met geliefden. Rijkdom neemt financieel stress weg maar brengt andere. — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]] `1:26:34`
@@ -276,4 +291,4 @@ afleveringen: 66
 - **Leren-lanceren-liefhebben jaarplan**: Kies iets om te leren. → Kies iets om te lanceren op basis van die vaardigheid. → Kies iets om lief te hebben. — [[0119 - Jay Shetty The 3 Simple Things A Happy Life Needs]] `1:21:44`
 
 ## Verwant
-[[Resilience]], [[Parenting]], [[Relationships]], [[Leadership]], [[Purpose]], [[Gratitude]], [[Anxiety]], [[Authenticity]], [[Trauma]], [[Entrepreneurship]], [[Communication]], [[Social media]], [[Work-life balance]], [[Mental health]], [[Creativity]]
+[[Resilience]], [[Parenting]], [[Relationships]], [[Purpose]], [[Authenticity]], [[Leadership]], [[Anxiety]], [[Gratitude]], [[Trauma]], [[Entrepreneurship]], [[Social media]], [[Creativity]], [[Grief]], [[Mental health]], [[Communication]]

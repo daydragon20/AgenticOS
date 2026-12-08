@@ -1,15 +1,17 @@
 ---
 type: concept
-afleveringen: 1
+afleveringen: 2
 ---
 # Ouderschap & opvoeding
 
-*Komt voor in 1 aflevering(en).*
+*Komt voor in 2 aflevering(en).*
 
 ## Hoe gasten het zien
 
 ## Advies
 - **Leer kinderen jong hun eigen emoties en wat hen energie geeft benoemen.** — Kinderen hebben meer taal voor meetkunde dan voor wat hen energie geeft. — [[0140 - How To Find Ultimate Fulfilment At Work Marcus Buckingham]] `1:12:08`
+- **Praat met je kinderen over porno en blokkeer het niet alleen.** — Kinderen zien het toch via vrienden; hun hersenen zijn nog niet klaar om het te begrijpen. — [[0338 - The Better-Sex Doctor The Link Between Masturbating & Prostate Cancer! Th]] `01:03:14`
+- **Verspreid kritische informatie en leer kinderen over seks, trauma en digitale gezondheid.** — Anders leren ze van porno en apparaten. — [[0338 - The Better-Sex Doctor The Link Between Masturbating & Prostate Cancer! Th]] `01:09:24`
 
 ## Verwant
-[[Love at work]], [[Theory X and Y]], [[Meditation]], [[Check-in]], [[Relationship]], [[Peter principle]], [[Red threads]], [[Employee engagement]], [[Active listening]], [[Person-job fit]], [[Stammering]], [[Manager]], [[Marketing & sales]], [[Flow]], [[Open-ended questions]]
+[[Manager]], [[Red threads]], [[Check-in]], [[Communicatie & invloed]], [[Love at work]], [[Feedback]], [[Peter principle]], [[Growth mindset]], [[Marketing & sales]], [[Carrière & werk]], [[Employee engagement]], [[Meditation]], [[Open-ended questions]], [[Relationship]], [[Person-job fit]]

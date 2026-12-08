@@ -16,4 +16,4 @@ afleveringen: 1
 - Pro-business betekent in de praktijk pro-big-business: belastingvoordelen gaan naar multinationals, en Walmart wordt volgens hem via Medicaid gesubsidieerd omdat het werknemers geen goede zorg biedt. Investeer liever in de ondernemer in zijn garage dan de CEO op zijn jacht. ⚠️ — [[0629 - James Talarico America's Corrupt System Is Designed To Keep You Poor!]] `30:25`
 
 ## Verwant
-[[Job displacement]], [[Loving your neighbor]], [[Term limits]], [[Gerrymandering]], [[Health care monopoly]], [[Systemic reform]], [[Faith]], [[Artificial intelligence regulation]], [[Tax policy]], [[Trickle-down economics]], [[Labor union]], [[Checks and balances]], [[Wealth inequality]], [[Wealth tax]], [[Burnout]]
+[[Checks and balances]], [[Campaign finance reform]], [[Term limits]], [[Wealth inequality]], [[Systemic reform]], [[Gerrymandering]], [[AI dividend]], [[Labor union]], [[Artificial intelligence regulation]], [[Child tax credit]], [[Carried interest loophole]], [[Powell Memo]], [[Wealth tax]], [[Job displacement]], [[Trickle-down economics]]

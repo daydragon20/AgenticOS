@@ -16,4 +16,4 @@ afleveringen: 1
 - Alcohol beschadigt de darm: een kater is volgens de gast geen uitdroging maar significante schade aan het microbioom. In een studie liepen bloedalcohol en lipopolysaccharide (endotoxine door lekkende darmbarrière) parallel; ook kleine hoeveelheden alcohol kunnen dus microben schaden. ⚠️ — [[0312 - The Poo Scientist If Your Poo Looks Like This Go To A Doctor!, Your Gut H]] `1:33:13`
 
 ## Verwant
-[[Fecal microbiota transplant]], [[Estrobolome]], [[Gut transit time]], [[Alcohol]], [[Fiber]], [[Plant diversity]], [[Calorie balance]], [[Probiotics]], [[Gut-brain axis]], [[Ultra-processed food]], [[Prebiotics]], [[Colorectal cancer]], [[Social connection]], [[Fermented food]], [[Childhood trauma]]
+[[Gut-brain axis]], [[Alcohol]], [[Postbiotics]], [[Prebiotics]], [[Chronic inflammation]], [[Semaglutide]], [[Social connection]], [[Fermented food]], [[Serotonin]], [[Fiber]], [[Colorectal cancer]], [[Childhood trauma]], [[Gut transit time]], [[Short-chain fatty acids]], [[Legumes]]

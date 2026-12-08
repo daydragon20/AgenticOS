@@ -22,4 +22,4 @@ afleveringen: 1
 - Ontkenning van de naderende dood is een van de ergste uitkomsten: een derde van de hospicepatiënten overlijdt binnen 7 dagen na opname. Kerr noemt dit medische schade omdat het hen agency, tijd en gesprekken ontneemt en de rouw van nabestaanden verergert. — [[0625 - What Do 1,500 Dying Patients Reveal About Love, Regret & The Afterlife]] `56:45`
 
 ## Verwant
-[[Mindfulness]], [[Grief]], [[Longevity]], [[Sleep]], [[Gratitude]], [[Delirium]], [[Forgiveness]], [[Spirituality]], [[Psychedelics]], [[Blue zones]], [[Healthspan]], [[Consciousness]], [[Trauma]], [[Death]], [[Post-traumatic growth]]
+[[Forgiveness]], [[Psychedelics]], [[Mindfulness]], [[Relationships]], [[Grief]], [[Loneliness]], [[Delirium]], [[Palliative care]], [[Acceptance]], [[Sleep]], [[Blue zones]], [[Meaning of life]], [[Hope]], [[Death]], [[Trauma]]

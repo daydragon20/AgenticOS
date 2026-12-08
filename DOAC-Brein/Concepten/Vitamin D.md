@@ -1,16 +1,18 @@
 ---
 type: concept
-afleveringen: 10
+afleveringen: 12
 ---
 # Vitamin D
 
-*Komt voor in 10 aflevering(en).*
+*Komt voor in 12 aflevering(en).*
 
 ## Hoe gasten het zien
 - Tekort kan bij een baby tot lage calcium en een convulsie leiden; centraal in het levensverhaal van de gast. — [[0129 - Dr Rangan Chatterjee 3 Steps To Core Happiness]]
 - Lage niveaus gaan met veel slechte uitkomsten, inclusief een kleiner brein. — [[0236 - Doctor & Therapist To The Worlds Superstars Justin Bieber, Miley Cyrus &]]
 - Onder 30 is het immuunsysteem verzwakt; voor hormoongezondheid streeft Pelz naar ongeveer 60-70. — [[0256 - The Miracle Doctor EVERYONE should start Fasting right now! (NEW SCIENCE)]]
 - Vitamine én hormoon; ongeveer 85% van haar patiënten in de menopauze is deficiënt. — [[0308 - The No.1 Menopause Doctor They’re Lying To You About Menopause! Brand New]]
+- Veelvoorkomend tekort met veilig profiel; Galpin vindt supplementeren hiervan acceptabel. — [[0328 - The Muscle Growth Doctor The Anti-Ageing Cure No One Is Talking About!, E]]
+- Hormoon dat bot, immuunsysteem en brein beïnvloedt; vrijwel iedereen heeft een tekort. — [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]]
 - Een prohormoon voor sekshormonen, ontsteking en cognitie; ook mensen in zonnige streken zijn vaak tekort. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]]
 - Volgens Gominak een hormoon (geen vitamine) dat de huid maakt onder UVB-licht; binnen een smalle bandbreedte houden, want te veel en te weinig zijn allebei slecht. — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]]
 - Betrokken bij hersenen, darm, hormonen, immuunsysteem, bot en spiergroei; vaak (sub)klinisch laag; eerst zonlicht en voeding, anders supplement. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]]
@@ -22,6 +24,8 @@ afleveringen: 10
 - **Laat een nutriëntenprofiel maken en haal vitamine D en omega-3 liefst uit zonlicht en voeding.** — Een tekort laat het brein niet optimaal presteren. — [[0259 - The Brain Coach To The World's Top Leaders & Billionaires! 10 Steps To Ne]] `55:59`
 - **Laat je vitamine D controleren en neem het.** — Tekort verhoogt psychische problemen. — [[0294 - The ADHD Doctor “I’ve Scanned 250,000 Brains” You (Steven Bartlett) Have]] `1:07:16`
 - **Laat je vitamine D controleren en vul zo nodig aan.** — Ongeveer 85% van haar patiënten is deficiënt (niet alleen laag); lage waarden hangen samen met hypertensie, diabetes en beroerte. — [[0308 - The No.1 Menopause Doctor They’re Lying To You About Menopause! Brand New]] `34:28`
+- **Supplementeer vitamine D als je niet kunt testen en weinig zon krijgt.** — Vaak laag en veilig; zon is nog beter. — [[0328 - The Muscle Growth Doctor The Anti-Ageing Cure No One Is Talking About!, E]] `22:08`
+- **Laat je vitamine D meten en suppleer indien laag; neem het met kalium en magnesium.** — Belangrijk voor bot, immuunsysteem en brein. — [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]] `1:17:23`
 - **Neem vitamine D3 met K2, minimaal 4.000 IE per dag.** — Prohormoon voor sekshormonen, ontsteking en cognitie. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `51:03`
 - **Neem geen supplementen, zeker geen vitamine D, als er niets mis met je is.** — Supplementen zijn volgens de gast net zo riskant als medicijnen. — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]] `1:29:48`
 - **Meet je vitamine D-bloedwaarde en pas je dosis aan op je bloedspiegel.** — Hormonen horen in een smalle band; iedereen heeft een eigen dosis nodig. — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]] `1:13:43`
@@ -38,6 +42,9 @@ afleveringen: 10
 - Vitamine D onder 30 betekent een kritisch verzwakt immuunsysteem; voor hormonen streeft Pelz naar 60-70 en zegt ze dat HRT beter werkt bij 55-60 dan bij 20. Zon rond 12-13 uur met blote huid is de bron, luchtvervuiling verlaagt de aanmaak. ⚠️ — [[0256 - The Miracle Doctor EVERYONE should start Fasting right now! (NEW SCIENCE)]] `1:39:57`
 - Een tekort aan vitamine D, omega-3 (DHA), vitamine C of B-vitamines laat je brein niet optimaal presteren. Een nutriëntenprofiel laat zien wat je mist. — [[0259 - The Brain Coach To The World's Top Leaders & Billionaires! 10 Steps To Ne]] `55:59`
 - Vitamine D-tekort verhoogt psychische problemen; mensen met een donkere huid die naar zonarme gebieden verhuizen lopen extra risico. ⚠️ — [[0294 - The ADHD Doctor “I’ve Scanned 250,000 Brains” You (Steven Bartlett) Have]] `1:07:16`
+- Vitamine D is een van de meest voorkomende tekorten; een laag niveau hangt samen met lage botdichtheid, spiermassa en -kracht, cognitie, immuunfunctie en stemming. Het heeft een zeer veilig profiel, dus is hoog doseren relatief laag-risico. — [[0328 - The Muscle Growth Doctor The Anti-Ageing Cure No One Is Talking About!, E]] `21:36`
+- Bloedmarkers beïnvloeden elkaar. Een afwijkende waarde 'omhoog duwen' kan een andere waarde omlaag trekken, dus behandel de oorzaak en niet het getal. Vitamine D mag je wel direct aanvullen; bij mineralen en medicatie moet een arts meekijken. — [[0328 - The Muscle Growth Doctor The Anti-Ageing Cure No One Is Talking About!, E]] `27:52`
+- Vitamine D werkt als hormoon voor bot, immuunsysteem en brein; Wright zegt dat bijna iedereen laag zit, laat het meten en suppleer. — [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]] `1:17:23`
 - Vitamine D werkt als prohormoon voor sekshormonen, ontsteking en cognitie; ook patiënten in zonnige streken zoals Florida blijken tekort. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `51:03`
 - Veel moderne aandoeningen (ADHD, depressie, vette lever, diabetes, slaapproblemen) verschijnen vanaf het midden van de jaren '80, toen zonnebrandcreme, computers en airco de mens naar binnen brachten. ⚠️ — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]] `17:16`
 - In haar groep van ± 500 patienten (sept-dec 2009) waren alle vitamine D-spiegels laag; twee CPAP-gebruikers met aanhoudende hoofdpijn knapten pas op na vitamine D. ⚠️ — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]] `34:17`
@@ -69,4 +76,4 @@ afleveringen: 10
 - **Huberman's supplementenkeuze**: Magnesium threonaat of bisglycinaat voor slaap (niet nodig bij goede slaap) → Minstens 1 g EPA omega-3 per dag → 5.000 tot 10.000 IU vitamine D → Alpha-GPC 600 tot 900 mg met 600 mg knoflook → Creatine 5 tot 10 g — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `1:59:35`
 
 ## Verwant
-[[Sleep]], [[Circadian rhythm]], [[Cortisol]], [[Omega-3]], [[Caffeine]], [[Intermittent fasting]], [[Creatine]], [[Stress]], [[Habit stacking]], [[Neuroplasticity]], [[Prefrontal cortex]], [[Dopamine]], [[Magnesium]], [[Insulin resistance]], [[Muscle mass]]
+[[Sleep]], [[Circadian rhythm]], [[Caffeine]], [[Cortisol]], [[Intermittent fasting]], [[Omega-3]], [[Creatine]], [[Protein]], [[Insulin resistance]], [[Menopause]], [[Muscle mass]], [[Inflammation]], [[Progressive overload]], [[Habit stacking]], [[Stress]]

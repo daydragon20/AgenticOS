@@ -18,4 +18,4 @@ afleveringen: 1
 - Bij Manchester United zorgden dagelijkse gewoonten (stiptheid, werkethos, aandacht voor detail, intensiteit, respect) voor een winnende cultuur, terwijl West Ham en Leeds wel goede clubs waren maar die cultuur misten. — [[0076 - Rio Ferdinand Reveals The Training Ground & Dressing Room Secrets That Ma]] `18:32`
 
 ## Verwant
-[[Ego]], [[Teamwork]], [[Self-talk]], [[Culture]], [[Mentoring]], [[Identity]], [[Pressure]], [[Vulnerability]], [[Grief]], [[Alcohol]], [[Consistency]], [[Creativity]], [[Leadership]], [[Time management]], [[Mental health]]
+[[Compartmentalization]], [[Culture]], [[Alcohol]], [[Mental health]], [[Relationships]], [[Ego]], [[Grief]], [[Exercise]], [[Non-negotiables]], [[Mentoring]], [[Communication]], [[Consistency]], [[Motivation]], [[Parenting]], [[Creativity]]

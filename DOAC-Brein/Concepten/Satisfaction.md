@@ -20,4 +20,4 @@ afleveringen: 1
 - De Dalai Lama zei tegen Brooks: wil je blijvende voldoening, wil dan wat je hebt in plaats van te hebben wat je wilt. — [[0317 - No. 1 Happiness Expert If Your Friends Get Divorced So Will You! Single F]] `29:56`
 
 ## Verwant
-[[Beweging]], [[Cortisol]], [[Dating]], [[Meaning]], [[Default mode network]], [[Purpose]], [[Mindfulness]], [[Wisdom]], [[Gratitude]], [[Politics]], [[Leadership]], [[Hedonic treadmill]], [[Spirituality]], [[Integrity]], [[Falling in love]]
+[[Cortisol]], [[Enjoyment]], [[Oxytocin]], [[Arrival fallacy]], [[Jealousy]], [[Mindfulness]], [[Purpose]], [[Relationships]], [[Exercise]], [[Empathy versus compassion]], [[Loneliness]], [[Learned helplessness]], [[Hedonic treadmill]], [[Parenting]], [[Serotonin]]

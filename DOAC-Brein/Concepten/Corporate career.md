@@ -17,4 +17,4 @@ afleveringen: 1
 - Als buying manager bij Boots leerde ze samenwerken met supply chain, finance en juridisch en begreep ze hoe je vraag creëert. De motto's waren 'launch and love': een listing is pas het begin, je moet consumenten ook echt naar het product krijgen. — [[0253 - A Billion dollar NIGHTMARE! The Disturbing Drama Behind The Scenes Of A B]] `07:19`
 
 ## Verwant
-[[Belonging]], [[Product quality]], [[Grief]], [[Marketing]], [[Leadership]], [[Mental health]], [[Psychedelics]], [[Innovation]], [[Authenticity]], [[Kindness]], [[Agility]], [[Diversity]], [[Imposter syndrome]], [[Delegation]], [[Company culture]]
+[[Kindness]], [[Transparency]], [[Mental health]], [[Delegation]], [[Psychedelics]], [[Innovation]], [[Grief]], [[Agility]], [[Product quality]], [[Authenticity]], [[Leadership]], [[Imposter syndrome]], [[Resilience]], [[Work-life balance]], [[Diversity]]

@@ -1,14 +1,18 @@
 ---
 type: concept
-afleveringen: 5
+afleveringen: 9
 ---
 # Amygdala
 
-*Komt voor in 5 aflevering(en).*
+*Komt voor in 9 aflevering(en).*
 
 ## Hoe gasten het zien
 - Het oudste deel van het brein waar de meeste mensen vanuit handelen; meditatie verschuift de nadruk naar de prefrontale cortex. — [[0117 - Calm App Founder From $0 To $2 Billion By Making The World Meditate Micha]]
 - Emotioneel centrum dat bij stress het overneemt van de prefrontale cortex en de vecht-of-vluchtrespons stuurt. — [[0316 - The Mental Health Doctor “Sitting Is Increasing Your Anxiety!”, Your Phon]]
+- Hersendeel dat 'Grand Central Station' voor negatieve emotie heet; circuits eromheen worden prominenter na trauma. — [[0335 - The Childhood Trauma Doctor Your Childhood Trauma Changes The Shape Of Yo]]
+- Angst- en emotiecentrum van de hersenen; volgens Lustig ontregeld door stress, slaaptekort en ultrabewerkt voedsel. — [[0351 - The Glucose Expert The Only Proven Way To Lose Weight Fast! Health Expert]]
+- Amandelvormige structuur voor de hippocampus die emotioneel beladen herinneringen extra vastlegt. — [[0353 - The Exercise Neuroscientist The Shocking Link Between Exercise And Dement]]
+- Emotiecentrum dat na de menopauze negatieve prikkels minder sterk verwerkt maar positieve even sterk, wat past bij meer tevredenheid. — [[0359 - The Menopause Doctor This Diet Delays Menopause! They're Lying To You Abo]]
 
 ## Advies
 - **Stuur geen berichten of e-mails als je gestrest bent; wacht tot de volgende dag.** — De amygdala schrijft dan de e-mail. — [[0316 - The Mental Health Doctor “Sitting Is Increasing Your Anxiety!”, Your Phon]] `1:39:27`
@@ -24,7 +28,13 @@ afleveringen: 5
 - Onder stress verlangt de amygdala naar vet en suiker omdat calorieen overleven betekenen; zelfverwijt (de innerlijke criticus) helpt niet. — [[0316 - The Mental Health Doctor “Sitting Is Increasing Your Anxiety!”, Your Phon]] `1:04:06`
 - Gestrest berichten of e-mails sturen is slecht: de amygdala schrijft ze. Wacht tot de volgende dag (sleep on it). — [[0316 - The Mental Health Doctor “Sitting Is Increasing Your Anxiety!”, Your Phon]] `1:39:27`
 - Het consumeren van gewelddadige beelden van gebeurtenissen ver weg verhoogt je eigen risico op PTSD en latere psychische problemen (Roxane Cohen Silver, psycholoog). Het is een cyclus: beelden activeren de amygdala, de drang tot scrollen groeit, je scrolt meer. Doomscrolling en clickbait gebruiken dezelfde biologie als vecht-of-vlucht. — [[0316 - The Mental Health Doctor “Sitting Is Increasing Your Anxiety!”, Your Phon]] `1:46:09`
+- Hersenscans zijn nog niet precies, maar tonen na trauma ontstoken gebieden en een verschuiving in connectiviteit: circuits rond de amygdala worden prominenter, circuits voor vertrouwen en veiligheid minder, en stemmingsregulatie functioneert slechter. — [[0335 - The Childhood Trauma Doctor Your Childhood Trauma Changes The Shape Of Yo]] `57:13`
+- Suikerhunker bij stress of vermoeidheid komt doordat de amygdala (en hippocampus) extra energie nodig heeft; je grijpt naar fructose ook al remt dat de ATP-aanmaak. ⚠️ — [[0351 - The Glucose Expert The Only Proven Way To Lose Weight Fast! Health Expert]] `44:21`
+- Een dysfunctionele amygdala, aangetast door stress, slaaptekort, ultrabewerkt voedsel en luchtvervuiling, is volgens Lustig de wortel van chronische ziekte, de mentale gezondheidscrisis en zelfs planetaire problemen. ⚠️ — [[0351 - The Glucose Expert The Only Proven Way To Lose Weight Fast! Health Expert]] `1:47:25`
+- Vier dingen laten herinneringen blijven hangen: herhaling, associatie (de hippocampus koppelt dingen aan elkaar), nieuwigheid en emotionele lading. — [[0353 - The Exercise Neuroscientist The Shocking Link Between Exercise And Dement]] `28:01`
+- Emotionele lading maakt herinneringen sterker doordat de amygdala de hippocampus een extra impuls geeft, bij zowel zeer blije als zeer droevige gebeurtenissen. — [[0353 - The Exercise Neuroscientist The Shocking Link Between Exercise And Dement]] `30:38`
+- Na de menopauze reageert de amygdala minder sterk op negatieve prikkels maar even sterk op positieve, wat emotionele controle en tevredenheid kan verklaren (werk van anderen). ⚠️ — [[0359 - The Menopause Doctor This Diet Delays Menopause! They're Lying To You Abo]] `1:37:59`
 - Bij hoge psychopathie is de prefrontale cortex minder actief en minder verbonden (impulscontrole, moreel redeneren) en is de amygdala kleiner en minder actief (weinig angst, slecht aversief leren). — [[0613 - Can You Spot A Psychopath In 5 Seconds The Science Of Dark Personalities]] `45:06`
 
 ## Verwant
-[[Sleep]], [[Stress]], [[Meditation]], [[Burnout]], [[Exercise]], [[Communication]], [[Identity]], [[Mindfulness]], [[Alcohol]], [[Creativity]], [[Leadership]], [[Empathy]], [[Social media]], [[Prefrontal cortex]], [[Entrepreneurship]]
+[[Sleep]], [[Exercise]], [[Meditation]], [[Stress]], [[Alcohol]], [[Loneliness]], [[Communication]], [[Burnout]], [[Social media]], [[Prefrontal cortex]], [[Dopamine]], [[Alzheimer's disease]], [[Parasympathetic nervous system]], [[Addiction]], [[Emotional regulation]]

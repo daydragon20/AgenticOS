@@ -18,4 +18,4 @@ afleveringen: 2
 - Ongeveer acht jaar kostte het om van nul naar enkele honderdduizenden abonnees te komen; de dagelijkse vlog bracht hem daarna in ongeveer 18 maanden van een paar honderdduizend naar 10 miljoen. Een dagelijkse vlog sneeuwbalt algoritmisch, financieel en in merkdeals, omdat je deel van iemands leven wordt. — [[0306 - Casey Neistat (The Untold Story) I was a homeless dad at 15 & had $200k d]] `59:00`
 
 ## Verwant
-[[Envy]], [[Identity]], [[Discipline]], [[Gratitude]], [[Hedonic adaptation]], [[Sales]], [[Prioritization]], [[Earning potential]], [[Geluk]], [[Impatience]], [[Social comparison]], [[Imposter syndrome]], [[Hobbies]], [[Meaning of life]], [[Addiction]]
+[[Hobbies]], [[Comfort zone]], [[Earning potential]], [[Relationships]], [[Sales]], [[Optimism]], [[Social comparison]], [[Acceptance]], [[Hedonic adaptation]], [[Carrière]], [[Self-awareness]], [[Meaning of life]], [[Impatience]], [[Prioritization]], [[Imposter syndrome]]

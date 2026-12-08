@@ -13,4 +13,4 @@ afleveringen: 1
 - Perfectionisme koppelt je eigenwaarde aan wat anderen van je denken; hoe bekender je wordt, hoe groter de kans op vernedering, wat de grootste angst werd en veel van zijn trainingsobsessie dreef. — [[0131 - Jonny Wilkinson Winning The World Cup Led To My Darkest Days]] `22:12`
 
 ## Verwant
-[[Survival mode]], [[Fear]], [[Identity]], [[Meditation]], [[Relationship]], [[Vulnerability]], [[Passion]], [[Gratitude]], [[Fitness]], [[Creativity]], [[Flow state]], [[Present moment]], [[Health]], [[Perfectionism]], [[Challenge]]
+[[Fitness]], [[Exercise]], [[Challenge]], [[Acceptance]], [[Perfectionism]], [[Creativity]], [[Fear]], [[Vulnerability]], [[Health]], [[Gut microbiome]], [[Gratitude]], [[Self-worth]], [[Meditation]], [[Relationship]], [[Burnout]]

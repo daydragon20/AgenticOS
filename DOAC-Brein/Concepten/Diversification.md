@@ -48,4 +48,4 @@ afleveringen: 7
 - **De vijf voorspellingen voor 2027**: AI-aandelen herstellen deels en leveren bescheiden rendement → Security and resilience investing (defensie, luchtvaart, scheepsbouw, landbouw, farma-grondstoffen, stroomnet) → Zorgaandelen aanhouden → AI-apparatuurbedrijven (net, stroom) zijn het interessantst binnen AI → Online sportweddenschappen en prediction markets lopen tegen een regelgevende terugslag aan — [[0638 - AI Bubble JPMorgan's Michael Cembalest on the Risk of a Market Crash]] `54:24`
 
 ## Verwant
-[[Artificial intelligence]], [[Entrepreneurship]], [[Focus]], [[Resilience]], [[Parenting]], [[Compound interest]], [[Mental health]], [[Innovation]], [[Family]], [[Failure]], [[Purpose]], [[Wealth]], [[Social media]], [[Motivation]], [[Exercise]]
+[[Artificial intelligence]], [[Entrepreneurship]], [[Parenting]], [[Resilience]], [[Focus]], [[Compound interest]], [[Mental health]], [[Innovation]], [[Failure]], [[Family]], [[Purpose]], [[Exercise]], [[Motivation]], [[Index fund]], [[Wealth]]

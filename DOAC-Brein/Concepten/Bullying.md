@@ -55,4 +55,4 @@ afleveringen: 12
 - **Pesten in drie stappen**: Spreek de pester aan (niet vechten) → Zorg voor het gepeste slachtoffer → Meld het bij een autoriteit — [[0276 - Rainn Wilson I was so unhappy during The Office! (Dwight Schrute)]] `1:18:30`
 
 ## Verwant
-[[Authenticity]], [[Resilience]], [[Anxiety]], [[Social media]], [[Purpose]], [[Sleep]], [[Burnout]], [[Relationships]], [[Leadership]], [[Parenting]], [[Depression]], [[Self-confidence]], [[People pleasing]], [[Money]], [[Grief]]
+[[Authenticity]], [[Resilience]], [[Anxiety]], [[Social media]], [[Purpose]], [[Relationships]], [[Sleep]], [[Burnout]], [[Parenting]], [[Leadership]], [[Self-confidence]], [[Depression]], [[People pleasing]], [[Money]], [[Grief]]

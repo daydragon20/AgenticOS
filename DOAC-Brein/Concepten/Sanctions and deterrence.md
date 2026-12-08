@@ -14,4 +14,4 @@ afleveringen: 1
 - Het vonnis: de FA vroeg 12 maanden; de commissie legde normaal 15 maanden op, verlaagd door schuldbekentenis en de verslavingsdiagnose tot acht maanden en een boete van 50.000 pond. — [[0274 - Ivan Toney I’m Finally Ready To Speak! The Truth About His Football Ban A]] `1:06:26`
 
 ## Verwant
-[[Mindset]], [[Complacency]], [[Accountability]], [[Pressure]], [[Hard work]], [[Racism]], [[Discipline]], [[Fear]], [[Leadership]], [[Mental health]], [[Visualisation]], [[Fatherhood]], [[Gambling addiction]], [[Humility]], [[Self-belief]]
+[[Career decision]], [[Mental health]], [[Emotional suppression]], [[Self-belief]], [[Defense mechanism]], [[Racism]], [[Motivation]], [[Parenting]], [[Fatherhood]], [[Leadership]], [[Growth mindset]], [[Fear]], [[Reputation]], [[Resilience]], [[Humility]]

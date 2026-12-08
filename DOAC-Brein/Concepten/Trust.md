@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 26
+afleveringen: 29
 ---
 # Trust
 
-*Komt voor in 26 aflevering(en).*
+*Komt voor in 29 aflevering(en).*
 
 ## Hoe gasten het zien
 - Basis van elk team: zonder vertrouwen geen eerlijk debat en geen echte commitment aan een besluit. — [[0066 - I Won 11 World Titles Because They Said I Couldn't - Anna Hemmings MBE]]
@@ -26,6 +26,8 @@ afleveringen: 26
 - Vertrouwen bouw je door eerlijk, consistent en betrouwbaar te zijn en door als bank het risico voor spelers te dragen. — [[0273 - How I Manipulated The World's Richest Men “They Lost $100 Million In One]]
 - Het kanaal waarlangs invloed loopt; zonder vertrouwen komen ideeën niet aan. — [[0277 - The Body Language Expert 4 Body Language Tricks That Will Make Them Love]]
 - Geld en financiele instrumenten zijn middelen om vertrouwen tussen vreemden te scheppen; gevaarlijk als vertrouwen verschuift naar niet-menselijke intelligentie. — [[0315 - Yuval Noah Harari The Urgent Warning They Hope You Ignore, “More War Is C]]
+- Het antwoord op 'ben je er voor me in allerlei situaties?'; samen met commitment een draagmuur van de relatie. — [[0337 - The Gottman Doctors Women Tend to Be More Unhappily Married, 96% Of Non-C]]
+- Vertrouwen in mensen is belangrijker dan het contract; vertrouw je gevoel over mensen. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]]
 - De band tussen een natie en haar jonge mensen is een contract gebouwd op vertrouwen; als leiders liegen, wordt het uitgehold. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]]
 
 ## Advies
@@ -50,6 +52,9 @@ afleveringen: 26
 - **Behandel leveranciers en partners met eerlijkheid zodat ze je in een crisis steunen.** — Vertrouwen opgebouwd met goede trouw redde Onnit. — [[0242 - How I Built A $400 Million Company With Joe Rogan! (Incredible Story) Aub]] `45:19`
 - **Onderzoek de huidige problemen in een markt en maak vertrouwen en consistentie je onderscheidende factor.** — Vertrouwen wegnemen van angst was haar belangrijkste voordeel in een markt vol oneerlijke spelers. — [[0273 - How I Manipulated The World's Richest Men “They Lost $100 Million In One]] `35:17`
 - **Stel eerst vragen en luister voordat je zelf het woord neemt bij onderhandelen of kennismaken.** — Je bouwt vertrouwen en verzamelt informatie zonder macht in te leveren. — [[0277 - The Body Language Expert 4 Body Language Tricks That Will Make Them Love]] `1:24:41`
+- **Neem een regrettable incident achteraf door met de vijfstappenmethode.** — Je verontschuldigt je pas als je de impact kent; zo herstelt vertrouwen. — [[0337 - The Gottman Doctors Women Tend to Be More Unhappily Married, 96% Of Non-C]] `01:14:39`
+- **Neem een vakantie zonder werk en zonder te checken.** — Controleren ondermijnt vertrouwen; ontwenningsverschijnselen verdwijnen na 2-3 dagen en je gaat beter bonden. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `1:09:26`
+- **Vertrouw je gevoel over mensen, ook als het advies inhoudelijk klopt.** — Elke keer dat Sinek zo iemand volgde werd hij uitgebuit; met slechte mensen sluit je geen goede deals. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `1:56:26`
 - **Wees als leider eerlijk over wat je van jonge mensen vraagt en schilder geen tegenstander als Hitler als dat niet klopt.** — Liegen, ook onbedoeld, put het vertrouwen en het patriottisme van jongeren uit. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `38:36`
 
 ## Inzichten
@@ -104,6 +109,15 @@ afleveringen: 26
 - AI zou nieuwe vormen van geld kunnen scheppen en financiele instrumenten die geen mens begrijpt. Dan weet geen premier of minister meer wat er gebeurt en is de vraag of het nog een democratie is. — [[0315 - Yuval Noah Harari The Urgent Warning They Hope You Ignore, “More War Is C]] `25:01`
 - Vergelijking met de crisis van 2007-2008, veroorzaakt door voor buitenstaanders ondoorzichtige instrumenten als CDO's: AI kan instrumenten bouwen die jarenlang werken en dan plotseling instorten zonder dat iemand weet waarom. — [[0315 - Yuval Noah Harari The Urgent Warning They Hope You Ignore, “More War Is C]] `27:35`
 - Geld en financiele instrumenten zijn in wezen apparaten om vertrouwen tussen vreemden te scheppen. De grote vraag is wat er gebeurt als dat vertrouwen verschuift van mensen naar een niet-menselijke intelligentie die we niet begrijpen. — [[0315 - Yuval Noah Harari The Urgent Warning They Hope You Ignore, “More War Is C]] `31:16`
+- Iedereen leeft drie levens: publiek, privé en geheim. Spionage verplaatst iemand van publiek naar privé naar geheim; in het geheime leven wil iedereen eigenlijk iemand die ze kunnen vertrouwen, dus wie daar komt wordt nooit meer losgelaten, zelfs na verraad. — [[0330 - CIA Spy Leave The USA Before 2030!, Why You Shouldn't Trust Your Gut!, I]] `1:15:45`
+- Verraad (elke vorm, niet alleen seksueel, bijv. met familie tegen je partner samenspannen) ligt volgens de Love Lab aan de basis van elke mislukte relatie en moet genezen worden. — [[0337 - The Gottman Doctors Women Tend to Be More Unhappily Married, 96% Of Non-C]] `01:44:28`
+- Minachting is het ergste: wie zich minderwaardig bekeken voelt trekt zich terug, wil geen seks en vertrouwt niet meer. — [[0337 - The Gottman Doctors Women Tend to Be More Unhappily Married, 96% Of Non-C]] `01:47:36`
+- Navy SEALs presteren niet door ruwe moed maar door liefde: ze vrezen hun kameraden teleur te stellen meer dan de dood. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `24:27`
+- Vertrouwen bij een team wordt ondermijnd als je op vakantie elke dag meldt; zeg dat je weg bent en bij nood iemand anders het oplost. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `1:09:26`
+- Wie een presentatie geeft om iets te krijgen (financiering, volgers, boekverkoop) wordt als nemer ervaren; wie komt om te geven wordt vertrouwd. Mensen voelen het verschil, ook bij commissie-winkels versus salaris-winkels. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `1:21:26`
+- We herkennen nemers en gevers omdat onze oerhersenen op vertrouwen zijn afgestemd: slapen op wacht vraagt vertrouwen. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `1:27:11`
+- Succes correleert met toegeven wat je niet weet; vertrouw je lichaam als iemand die expertise heeft toch niet goed voelt. Sinek werd herhaaldelijk uitgebuit door adviseurs die verkeerd voelden. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `1:55:56`
+- Beste zakelijke relaties laten het contract in de la; je verbreekt het continu omdat er vertrouwen is. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `1:58:29`
 - Zijn donkere kant volgens zijn vrouw: groot wantrouwen en het gevoel dat alles uit elkaar kan vallen, ook in een goed huwelijk. Zijn lichte kant: een zeer hoog empathisch vermogen en de neiging het beste in mensen te zien. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `12:18`
 - Leiders mogen patriottisme alleen aanspreken als het echt nodig is. De Irak-oorlog was volgens hem misbruik: Saddam als 'Hitler' afschilderen putte het reservoir van vertrouwen tussen natie en jongeren uit. ⚠️ — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `36:03`
 - Een oorlog tegen terrorisme was volgens Vance niet existentieel zoals WO II voor Groot-Brittannië; leiders moeten eerlijk zijn over wat ze van jongeren vragen, anders is het vertrouwen weg. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `38:36`
@@ -112,6 +126,7 @@ afleveringen: 26
 ## Protocollen
 - **Teamstem bij aanname**: Stuur de kandidaat naar een winkel voor een volledige betaalde dag → Laat zoveel mogelijk teamleden ongeveer 25 minuten met de kandidaat spreken → Om 16:00 stemt het hele team anoniem op een servet ja of nee → Bel de kandidaat op en meld de uitslag — [[0173 - Pret & Itsu Founder How I Built TWO Billion Dollar Brands At The Same Tim]] `39:51`
 - **Bank worden voor een vertrouwensmarkt**: Interview de spelers en vind wat er mis is met bestaande aanbieders → Wees eerlijk, consistent en betrouwbaar → Garandeer betalingen en neem het stiff-risico zelf → Check kredietwaardigheid van spelers voordat je krediet geeft — [[0273 - How I Manipulated The World's Richest Men “They Lost $100 Million In One]] `35:48`
+- **Vijfstappen herstel na een ruzie**: Noem elk de gevoelens die je had. → Vertel je kant vanuit 'ik', terwijl de ander meeschrijft, samenvat en valideert. → Deel triggers uit je verleden ('enduring vulnerabilities'). → Neem verantwoordelijkheid voor je aandeel en verontschuldig je. → Noem één ding dat jij en één ding dat je partner kan doen om herhaling te voorkomen. — [[0337 - The Gottman Doctors Women Tend to Be More Unhappily Married, 96% Of Non-C]] `01:14:39`
 
 ## Verwant
-[[Resilience]], [[Parenting]], [[Leadership]], [[Grief]], [[Purpose]], [[Social media]], [[Relationships]], [[Communication]], [[Mental health]], [[Trauma]], [[Therapy]], [[Self-awareness]], [[Anxiety]], [[Ego]], [[Forgiveness]]
+[[Resilience]], [[Parenting]], [[Leadership]], [[Communication]], [[Grief]], [[Purpose]], [[Relationships]], [[Social media]], [[Mental health]], [[Trauma]], [[Anxiety]], [[Ego]], [[Self-awareness]], [[Therapy]], [[Entrepreneurship]]

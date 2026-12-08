@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 27
+afleveringen: 31
 ---
 # Childhood trauma
 
-*Komt voor in 27 aflevering(en).*
+*Komt voor in 31 aflevering(en).*
 
 ## Hoe gasten het zien
 - Bij veel hoogpresteerders ligt een jeugdervaring of onzekerheid onder hun obsessie. — [[0060 - Lessons From 50 Of The Worlds Greatest Minds with Jake Humphrey]]
@@ -28,6 +28,10 @@ afleveringen: 27
 - Jada ziet haar gemis aan prioriteit bij haar verslaafde ouders als de bron van haar onzekerheid over eigenwaarde en wantrouwen. — [[0290 - Jada Pinkett Smith (EXCLUSIVE) “I just wanted to stay ALIVE until 4pm!”,]]
 - Gebeurtenissen uit de vroege jeugd die een kind niet kan begrijpen, blijven onverwerkt geregistreerd en sturen later gedrag. — [[0311 - The Love Expert We've Built A Loveless Society & It's Making Us Depressed]]
 - Vroeg trauma beïnvloedt darmmicrobioom, stressreactie en hersenwerking; helen van trauma kan darmklachten verhelpen. — [[0312 - The Poo Scientist If Your Poo Looks Like This Go To A Doctor!, Your Gut H]]
+- Gekoppeld aan hoge prestaties; CIA rekruteert er gericht op. — [[0330 - CIA Spy Leave The USA Before 2030!, Why You Shouldn't Trust Your Gut!, I]]
+- Vroeg verlies, spraakstoornis en pesten vormden haar en dreven haar naar sport. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]]
+- Een boze vader met uitbarstingen en fysiek geweld en emotioneel/financieel misbruik van haar moeder. — [[0348 - Rebel Wilson I Experimented With Ozempic! Childhood Trauma Was The Reason]]
+- Vroege ervaringen als misbruik en pesten vormen volwassen gedrag zoals pleasen en onzekerheid. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]]
 - Een jeugd vol relatiechaos, huiselijke ruzies en een verslaafde moeder, waarin 'gekte normaal' leek totdat hij het in andermans wereld naast de zijne zag. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]]
 - Geweld thuis, een alcoholistische vader en gescheiden ouders kunnen onbewust doorwerken bij volwassenen. — [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]]
 - Geweld thuis maakte hem hypervigilant en vormde zijn humor als coping; zijn broer ontwikkelde schizofrenie en bipolaire stoornis. — [[0618 - Druski They're Lying To You About Overnight Success!]]
@@ -139,6 +143,22 @@ afleveringen: 27
 - We willen niet meer alleen overleven maar floreren; psychisch werk is te vergelijken met schoon drinkwater eind 19e eeuw: onzichtbare 'micro-organismen' uit onze kindertijd belemmeren ons potentieel. — [[0311 - The Love Expert We've Built A Loveless Society & It's Making Us Depressed]] `1:03:13`
 - Emoties zitten in de darm: acute stress geeft misselijkheid of krampen; vroeg trauma verhoogt de kans op darmproblemen. Bij geadopteerde tweejarigen beïnvloedde de vroege achtergrond microbioom, stressreactie en hersenactivatie (fMRI). — [[0312 - The Poo Scientist If Your Poo Looks Like This Go To A Doctor!, Your Gut H]] `1:30:07`
 - Patiënten die alles goed deden (eten, slapen, sporten, yoga, meditatie) maar niet verbeterden, knapten volgens de gast als een raket op nadat het trauma geheeld werd. ⚠️ — [[0312 - The Poo Scientist If Your Poo Looks Like This Go To A Doctor!, Your Gut H]] `1:31:41`
+- Zijn jeugd (zonder liefde, geheimen normaal, alleen prestaties belangrijk) leerde hem liegen, geheimen houden en wantrouwen; CIA selecteert bewust zulke mensen. Wie als kind vertrouwt, is kwetsbaarder dan wie leerde niet te vertrouwen, want wantrouwen kun je later nog afleren, vertrouwen moeilijk afleren. — [[0330 - CIA Spy Leave The USA Before 2030!, Why You Shouldn't Trust Your Gut!, I]] `15:02`
+- Er is een gedocumenteerd verband tussen kindertrauma en hoge prestaties; CIA, MI6 en Mossad werven mensen met precies genoeg trauma die later loyale, productieve veldofficieren worden voor 30+ jaar. ⚠️ — [[0330 - CIA Spy Leave The USA Before 2030!, Why You Shouldn't Trust Your Gut!, I]] `20:14`
+- Het verlies gaf haar het blijvende gevoel dat alles elk moment kan instorten, ook als het goed gaat; die onveiligheid heeft ze lang meegedragen en deels overwonnen. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]] `08:25`
+- Ze noemt de (Gladwell-)claim dat kinderen die voor hun tiende een ouder verliezen statistisch later succesvoller zijn, en vindt dat herkenbaar voor zichzelf: afasie, vroeg verlies en het jongste zusje zijn maakten haar sterker en dwongen haar zich te bewijzen. ⚠️ — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]] `12:02`
+- Op haar zestiende woonde ze bij een coach, geïsoleerd en alleen onder ouderen; sportprodigies hebben geen leeftijdgenoten op hun niveau. Het voelde als de montage vóór een grote prestatie. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]] `21:28`
+- Ze huilde jarenlang elke training van frustratie en werd daarvoor uitgescholden; ze bleef toch winnen terwijl ze huilde. De ijskoude robot-uitstraling was dus geen werkelijkheid. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]] `45:55`
+- Haar vader liet zien hoe een liefhebbende echtgenoot en vader is en geloofde dat ze later exceptioneel zou worden, waardoor ze haar zelfbeeld en partnerkeuze kon vormen. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]] `1:31:43`
+- Haar vader had emotionele problemen na het plotselinge overlijden van zijn eigen vader toen hij 18 was; omdat hij niets verwerkte kwamen woede-uitbarstingen en geweld, en besteedde hij geld aan gokken. Ze denkt dat het onverwerkte trauma op die manier een uitweg zocht. — [[0348 - Rebel Wilson I Experimented With Ozempic! Childhood Trauma Was The Reason]] `07:18`
+- Ze vond een tas met motivatiecassettes in de auto van haar vader (onder andere over vrienden maken en zakendoen); ze zag dat hij zichzelf wilde verbeteren maar de emotionele vaardigheden miste. — [[0348 - Rebel Wilson I Experimented With Ozempic! Childhood Trauma Was The Reason]] `06:15`
+- Het gedrag van haar ouders gaf haar het idee dat een relatie pijn en afhankelijkheid betekent; daardoor ging ze jarenlang niet daten om niet als haar moeder te eindigen. — [[0348 - Rebel Wilson I Experimented With Ozempic! Childhood Trauma Was The Reason]] `12:05`
+- Gewicht fungeerde als een barrière tegen intimiteit en seksuele aandacht; Steven noemt Johann Hari die een studie noemt waarbij gewichtsherwinning volgde nadat vrouwen werden lastiggevallen. Rebel herkent dat ze in de rol van de grappige dikke vriendin wilde blijven. ⚠️ — [[0348 - Rebel Wilson I Experimented With Ozempic! Childhood Trauma Was The Reason]] `1:05:43`
+- Zijn vader voedde hem op uit angst, niet uit liefde, om te voorkomen dat hij dezelfde fouten maakte; het gevolg was een gebrek aan echte band, ook omdat de vader met verslaving en eigen problemen worstelde. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `05:10`
+- Als kind van 8 werd hij misbruikt door de ex-vrouw van een neef; hij herkende het niet als misbruik omdat jongens het als vroege actie zagen, tot hij Tyler Perry erover zag huilen en later in therapie de gevolgen zag. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `12:34`
+- Het misbruik werkt door als people-pleasing: hij liet het gebeuren om niet uitgemaakt te worden voor lelijk. Grenzen zetten is nodig als jezelf ongemakkelijk maken de enige manier is om iemand te plezieren. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `14:41`
+- Pesten door neven omdat hij met witte kinderen omging en een bril droeg leidde ertoe dat hij zich aansloot bij de plegers; om erbij te horen moest hij erger zijn dan zij. Dit was een zoektocht naar veiligheid en overleving. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `17:21`
+- Zijn vader strafte hem voor dingen die hij nooit had geleerd, zoals een stopbord negeren terwijl hij zijn vader volgde, en sloeg hem zonder uitleg. Hij verklaart zijn onzekerheid, angst en impostor-gevoel hieruit; de depressie noemt hij mogelijk een chemische onbalans. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `31:03`
 - Vance groeide op met meerdere vaderfiguren in korte tijd en met een moeder in verslaving, waardoor relatiechaos normaal voelde en hechten moeilijk was omdat hij verwachtte dat mensen zouden verdwijnen. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `06:08`
 - Kinderen uit chaotische of traumatische omgevingen die het toch goed doen hebben volgens een kinderpsycholoog bijna altijd één anker: een leraar, maatschappelijk werker, grootouder of oom/tante. Voor Vance was dat zijn grootmoeder. ⚠️ — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `08:43`
 - Zijn vader is zijn hele leven alcoholist en heeft huwelijken, vriendschappen en gezinsrelaties verwoest; hij is nu dakloos. Poirier kon niet stoppen met aan hem te denken, wat de uitbarsting voedde. — [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]] `10:25`
@@ -152,4 +172,4 @@ afleveringen: 27
 - **Trauma-erkenning in vijf minuten (Kaiser-experiment)**: Neem de patiënt of persoon die een traumageschiedenis heeft tijdens een normaal consult apart. → Zeg dat je hebt gezien wat er is gebeurd (bijvoorbeeld misbruik) en dat het je spijt. → Zeg dat het nooit had mogen gebeuren en dat de persoon beschermd had moeten worden. → Vraag of de persoon erover wil praten; ongeveer 60 procent wil, gemiddeld vijf minuten. → Bied doorverwijzing naar een therapeut aan; die groep verbeterde nog meer. — [[0082 - Johann Hari - Everything You Think You Know About Meaning & Happiness Is]] `57:03`
 
 ## Verwant
-[[Resilience]], [[Therapy]], [[Authenticity]], [[Relationships]], [[Happiness]], [[Addiction]], [[Parenting]], [[Purpose]], [[Social media]], [[Identity]], [[Mental health]], [[Depression]], [[Empathy]], [[Anxiety]], [[Self-awareness]]
+[[Resilience]], [[Therapy]], [[Relationships]], [[Parenting]], [[Authenticity]], [[Happiness]], [[Social media]], [[Purpose]], [[Depression]], [[Addiction]], [[Anxiety]], [[Identity]], [[Grief]], [[Mental health]], [[Creativity]]

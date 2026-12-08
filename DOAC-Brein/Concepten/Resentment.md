@@ -34,4 +34,4 @@ afleveringen: 7
 - Wrok naar zijn moeder (die door haar toenemende partners hem afwees) verzachtte nadat hij gesprekken met haar durfde te voeren en haar verhaal van mishandeling leerde kennen; vergeving was niet nodig omdat ze niets bewust fout deed. — [[0307 - “Dynamo Is Dead!” - The Heartbreaking True Story Of Why Dynamo The Magici]] `1:13:06`
 
 ## Verwant
-[[Therapy]], [[Authenticity]], [[Grief]], [[Trauma]], [[Purpose]], [[Vulnerability]], [[Alcohol]], [[Anxiety]], [[Relationships]], [[Attachment]], [[Sleep]], [[Control]], [[Suicide]], [[Success]], [[Masculinity]]
+[[Therapy]], [[Authenticity]], [[Trauma]], [[Grief]], [[Purpose]], [[Alcohol]], [[Anxiety]], [[Vulnerability]], [[Relationships]], [[Communication]], [[Hedonic adaptation]], [[Sleep]], [[Parenting]], [[Friendship]], [[Depression]]

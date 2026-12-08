@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 14
+afleveringen: 15
 ---
 # Consistency
 
-*Komt voor in 14 aflevering(en).*
+*Komt voor in 15 aflevering(en).*
 
 ## Hoe gasten het zien
 - Regelmatig een bescheiden inspanning (bijv. twee of drie keer per week sporten) maakt intensiteit overbodig; intensiteit wijst vaak op eerdere inconsistentie. — [[0056 - Why We're Getting More Depressed, Anxious and Lonely]]
@@ -18,6 +18,7 @@ afleveringen: 14
 - Elke dag in de studio zijn, ook na een nacht uit, in plaats van afgeleid worden door het succes. — [[0132 - Wretch 32 How To Build Unstoppable Self-Belief]]
 - Regelmatig actief zijn is belangrijker dan sneller worden; verbondenheid met mensen die je schelen maakt je consistenter. — [[0148 - Strava Founder How I Motivated 100 Million People To Stay Active Michael]]
 - Zelfde team sinds ze 16 was; consistentie en bekendheid werken voor haar. — [[0264 - Rita Ora “I Lived With Constant Anxiety”…After Being Signed By Jay-Z At 1]]
+- Kleine dagelijkse acties (tanden poetsen, sporten, relatie) tellen meer dan incidentele intensiteit. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]]
 - Een belofte maken en die steeds houden is het wat professionals doen. — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]]
 - De meeste mensen verschijnen niet dag na dag voor het werk; wie dat wel doet, zit in een eigen baan. — [[0618 - Druski They're Lying To You About Overnight Success!]]
 
@@ -40,6 +41,7 @@ afleveringen: 14
 - **Zoek verbondenheid met mensen die je echt iets kunnen schelen om consistent actief te blijven.** — Verbondenheid maakt je consistenter, niet per se sneller. — [[0148 - Strava Founder How I Motivated 100 Million People To Stay Active Michael]] `28:36`
 - **Richt je op consistentie en het gevoel erbij in plaats van op prestaties alleen.** — Je moet je er beter door voelen om het vol te houden. — [[0148 - Strava Founder How I Motivated 100 Million People To Stay Active Michael]] `30:08`
 - **Bouw een vast team en houd mensen om je heen die je kent.** — Consistentie en vertrouwdheid geven stabiliteit. — [[0264 - Rita Ora “I Lived With Constant Anxiety”…After Being Signed By Jay-Z At 1]] `36:32`
+- **Zet je partner of relatie in de agenda en behandel haar als een afspraak.** — Anders is de relatie residual beneficiary en merk je jaren later dat de relatie verdwenen is. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `1:03:44`
 - **Kies een belofte die je gelukkig consistent kunt volhouden.** — Professionals zijn consistent, niet authentiek. — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]] `1:33:39`
 - **Kom dagelijks opdagen en blijf maken, zonder haast een team te zoeken.** — Weinig mensen verschijnen continu voor het werk; dat onderscheidt je. — [[0618 - Druski They're Lying To You About Overnight Success!]] `1:00:12`
 - **Weiger snel geld dat niet bij je richting past.** — Het kan je van je koers halen als je op weg naar iets groters bent. — [[0618 - Druski They're Lying To You About Overnight Success!]] `1:32:31`
@@ -77,6 +79,8 @@ afleveringen: 14
 - Activiteit is besmettelijk: jouw activiteiten motiveren anderen, die weer anderen motiveren; zo groeit motivatie exponentieel. — [[0148 - Strava Founder How I Motivated 100 Million People To Stay Active Michael]] `28:36`
 - Strava begon met het uitgangspunt prestaties (sneller worden), maar leerde dat consistentie en de ervaring belangrijker zijn. Je komt voor de competitie en blijft voor de gemeenschap. — [[0148 - Strava Founder How I Motivated 100 Million People To Stay Active Michael]] `29:08`
 - Duurzaam succes komt uit het juiste team (dezelfde sinds haar 16e), consistentie, offers en het doen van het huiswerk, zoals een genre echt leren voordat je het maakt. — [[0264 - Rita Ora “I Lived With Constant Anxiety”…After Being Signed By Jay-Z At 1]] `36:32`
+- Relaties worden de 'residual beneficiary': zij krijgen wat overblijft omdat ze niet in de agenda staan en verwaarlozing pas jaren later pijn doet. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `1:03:44`
+- We ruilen consistentie voor intensiteit: tandenpoetsen elke dag versus de tandarts; dagelijkse kleine acties bouwen vertrouwen op, maar zijn moeilijk te meten, vooral voor ondernemers. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `1:04:46`
 - Authenticiteit is voor amateurs: vrienden willen het, niemand anders. Professionals zijn consistent: ze beloven iets en leveren het steeds. Kies een belofte die je gelukkig kunt volhouden. — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]] `1:30:32`
 - Toen hij zijn doelen opschreef verdween alles uit zijn leven (auto in beslag genomen); de meeste mensen stoppen op dat breekpunt, hij ging door. — [[0618 - Druski They're Lying To You About Overnight Success!]] `45:08`
 - Met niets meer te verliezen maakte hij video's in het huis van zijn moeder als filmset en rapporteerde voortgang in volgers, nog zonder inkomsten. — [[0618 - Druski They're Lying To You About Overnight Success!]] `46:39`
@@ -91,4 +95,4 @@ afleveringen: 14
 - **Een podcast laten groeien**: Kies een vaste dag en tijd en publiceer elke week zonder uitzondering. → Haal gasten binnen die hun eigen publiek meebrengen. → Zorg voor zichtbaarheid buiten de podcast-apps, zoals YouTube, sociale netwerken en clips. → Bewaak de kwaliteit; publiceer niets dat onder je standaard zit. — [[0094 - How I Make $1.2 Million A Year From This Podcast]] `05:10`
 
 ## Verwant
-[[Authenticity]], [[Resilience]], [[Purpose]], [[Intrinsic motivation]], [[Self-awareness]], [[Anxiety]], [[Motivation]], [[Leadership]], [[Relationships]], [[Grief]], [[Burnout]], [[Mindset]], [[Personal branding]], [[Identity]], [[Social media]]
+[[Authenticity]], [[Resilience]], [[Purpose]], [[Intrinsic motivation]], [[Self-awareness]], [[Leadership]], [[Motivation]], [[Anxiety]], [[Relationships]], [[Community]], [[Grief]], [[Insecurity]], [[Burnout]], [[Procrastination]], [[Communication]]

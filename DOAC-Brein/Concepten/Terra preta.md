@@ -13,4 +13,4 @@ afleveringen: 1
 - De Amazone was geen ongerepte wildernis: lidar en ontbossing legden duizenden geometrische geoglyfen (rechthoeken, cirkels, driehoeken) en wegen van 100+ km bloot, plus door mensen gemaakte terra preta-bodem. De Amazone herbergde een bevolking van miljoenen in stedelijke gemeenschappen. — [[0588 - Archaeology WARNING They Secretly Found Antarctica 300 Years Before Us -]] `1:05:51`
 
 ## Verwant
-[[Critical thinking]], [[Mortality]], [[Ancient maps]], [[Younger Dryas]], [[Grief]], [[Göbekli Tepe]], [[Marriage]], [[Great Pyramid of Giza]], [[Ayahuasca]], [[Amazon geoglyphs]], [[Psychedelics]], [[Hunter-gatherer]], [[Shamanism]], [[Consciousness]], [[Hubris]]
+[[Hubris]], [[Flood myth]], [[Psychedelics]], [[Grief]], [[Great Pyramid of Giza]], [[Shamanism]], [[Ayahuasca]], [[Nationalism]], [[DMT]], [[Precession of the equinoxes]], [[Ancient maps]], [[Lost civilization]], [[Younger Dryas impact hypothesis]], [[Mortality]], [[Outsider]]

@@ -39,4 +39,4 @@ afleveringen: 3
 - Omega-3 en kwik lopen vaak samen op: veel omega-3-bronnen bevatten kwik. Wie een laag omega-3-getal en bijna te hoog kwik heeft, moet de bron veranderen in plaats van meer van hetzelfde slikken. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `1:16:57`
 
 ## Verwant
-[[Sleep]], [[Omega-3]], [[Fiber]], [[Circadian rhythm]], [[Calorie counting]], [[Personal branding]], [[Insomnia]], [[Default mode network]], [[OKR]], [[Gratitude]], [[Intrinsic motivation]], [[Psychedelics]], [[Ikigai]], [[Anxiety]], [[Company values]]
+[[Sleep]], [[Omega-3]], [[Circadian rhythm]], [[Fiber]], [[Calorie counting]], [[Psychedelics]], [[Relationships]], [[Intrinsic motivation]], [[Ikigai]], [[Antioxidant]], [[Personal branding]], [[Company values]], [[Anxiety]], [[Imposter syndrome]], [[OKR]]

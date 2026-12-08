@@ -30,4 +30,4 @@ afleveringen: 3
 - **Zenuwen trainen door risicoloze oefening**: Boek na je tournee of project de kleinste, moeilijkste, onaangekondigde gelegenheden. → Loop zonder aankondiging op. → Richt je op de sceptische middengroep, niet op de fans. → Herhaal om de spier om te overtuigen scherp te houden. — [[0079 - Russell Kane How To Build Confidence & Stay Young]] `1:00:10`
 
 ## Verwant
-[[Relationship]], [[Mental health]], [[Self-awareness]], [[Communication]], [[Infidelity]], [[Attachment]], [[Sexual frequency]], [[Sex therapy]], [[Sexual self-confidence]], [[Sex education]], [[Mindfulness]], [[Fight-or-flight response]], [[Compatibility]], [[Vaginismus]], [[Marriage]]
+[[Mental health]], [[Communication]], [[Self-awareness]], [[Relationship]], [[Infidelity]], [[Adaptation]], [[Vaginismus]], [[Compromise]], [[Mindfulness]], [[Asexuality]], [[Feedback]], [[Fight-or-flight response]], [[Technology distraction]], [[Sexual self-confidence]], [[Avoidance]]

@@ -29,4 +29,4 @@ afleveringen: 5
 - Dezelfde gebeurtenis kan resilient of ontregelend uitpakken afhankelijk van hoe je ermee omgaat: iemand die een overvaller uitschakelt wordt sterker; wie ernstig mishandeld wordt en bang blijft, houdt de vecht-of-vluchtreactie aan. — [[0319 - Harvard Psychiatrist THIS Food Is Causing The Mental Health Crisis! - Chr]] `47:18`
 
 ## Verwant
-[[Trauma]], [[Anxiety]], [[Addiction]], [[Resilience]], [[Cortisol]], [[Burnout]], [[Depression]], [[Exercise]], [[Habit]], [[Epigenetics]], [[Sleep]], [[Algorithm]], [[Therapy]], [[Relationship]], [[Shame]]
+[[Trauma]], [[Anxiety]], [[Resilience]], [[Addiction]], [[Cortisol]], [[Exercise]], [[Depression]], [[Burnout]], [[Habit]], [[Epigenetics]], [[Sleep]], [[Comfort zone]], [[Emotional suppression]], [[Avoidance]], [[Distraction]]

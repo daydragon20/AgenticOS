@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 7
+afleveringen: 9
 ---
 # Priorities
 
-*Komt voor in 7 aflevering(en).*
+*Komt voor in 9 aflevering(en).*
 
 ## Hoe gasten het zien
 - Howes zet gezondheid eerst, missie tweede en relatie derde, omdat gezondheid en missie de fundering voor een goede relatie zijn. — [[0134 - The Single Biggest Killer Of Relationships Lewis Howes]]
@@ -23,6 +23,11 @@ afleveringen: 7
 - **Houd één primair project tegelijk en laat de rest secundair.** — Als alles belangrijk is, is niets belangrijk; één project geeft ruimte en focus. — [[0184 - World Leading Life Coach 3 Steps To Figuring Out ANYTHING You Want Marie]] `01:02:53`
 - **Kies bij een keuze tussen plezier en een kans bewust voor de kans.** — Een kleine offer leidde tot zijn partnerschap. — [[0242 - How I Built A $400 Million Company With Joe Rogan! (Incredible Story) Aub]] `29:47`
 - **Bij een groot besluit: eerst je partner, dan je vertrouwelingen, en weeg alles.** — Zo maakte hij zijn grote keuzes. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]] `1:28:43`
+- **Verschuif van meetbare naar onmeetbare maatstaven en maak tijd voor ouders, kinderen en partner.** — Je merkt de waarde pas als het nul wordt. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `20:45`
+- **Leef alsof je zes maanden hebt.** — Dit toont je echte prioriteiten. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `36:44`
+- **Weet wat belangrijk is en zweet alleen daarover.** — Focus op het cruciale. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `01:39:44`
+- **Kies je prioriteiten: rangschik wat in je leven echt telt en laat de rest los.** — Je houdt veel vast terwijl wat telt er maar vier of vijf zijn; loslaten maakt ruimte. — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `46:52`
+- **Neem tijd voor wie je liefhebt nu, in plaats van uit te stellen tot je 'klaar' bent.** — Kinderfases komen nooit terug; plannen zonder te leven is een illusie. — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `1:23:55`
 
 ## Inzichten
 - De groep ging nooit officieel uit elkaar; prioriteiten verschoven (baby's, eigen dagen vrij) en 'iedereen ging zijn eigen weg'. Een reünie ziet ze niet gebeuren omdat haar leven anders is. — [[0118 - Rochelle Humes Learning To Be At Peace With Uncertainty]] `27:06`
@@ -44,6 +49,15 @@ afleveringen: 7
 - Voor de diagnose van zijn zoon leefde hij met een gordijn voor zijn ogen: ambitie, ego, meer macht en geld. In één moment verdween dat filter en zag hij wat belangrijk is. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]] `44:36`
 - Zijn antwoord aan zijn kinderen over een goed leven: rijk is geloof, familie, vriendschap; wie de meeste spullen heeft is vaak het ongelukkigst. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]] `1:16:16`
 - Voor zijn volgende grote keuze (binnen weken) praat hij eerst met zijn vrouw, dan met mensen die hij vertrouwt, en weegt hun input; muziek stopt hij nooit. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]] `1:28:43`
+- Na succes verschuif je van meetbare naar onmeetbare maatstaven; we ruilen het meetbare (werk) tegen het onmeetbare (tijd met ouders) en merken het pas als het nul wordt. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `20:13`
+- Een succesvolle man gaf vijf jaar werk op om thuis bij zijn zoon te zijn (John Lennon, via Warren Farrell); dat uitstellen niet doen maakt zijn tijd met zijn kind onvergetelijk. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `21:15`
+- Wie zes maanden te leven heeft, heeft de laagste tolerantie voor onzin; leef nu zoals je dan zou leven. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `36:44`
+- Zweet niet over kleine dingen maar over de belangrijke dingen: voor Carr is dat grappen schrijven en optreden; weten wat belangrijk is, is de eerste stap. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `01:39:13`
+- Carr raadt aan te kiezen waar je lijdt: je kunt jezelf niet over alles straffen, kies wat voor jou belangrijk is en laat jezelf daar niet vallen. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `01:42:17`
+- 'Ik ben te druk' is een leugen: je zou toch naar Kanye gaan als hij vanavond optrad. Wie echt te druk is, verspilt thuis alsnog drie uur aan binge-kijken; die verspilling kun je overdag anders besteden. — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `1:05:05`
+- Je hartslagen zijn je enige bezit. Van iemand in de twintig zijn de energierijke jaren al op; hoeveel er resteren met dezelfde scherpte is beperkt. Mo's besef van tijdelijkheid komt van het verlies van zijn zoon Ali, wiens ontwikkelfasen (baby, kind, tiener) elk onherroepelijk verdwijnen. — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `1:21:19`
+- We besteden het grootste deel van ons leven aan plannen om te leven: Mo spaarde, investeerde en startte bedrijven voor zijn zoon Ali, maar geen enkele verzekering gaf hem tijd met Ali. De angst dat je morgen geen vis vangt drijft je van twee naar drie naar vier, zonder plafond. — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `1:26:34`
+- Het leven geeft hardheid om je te laten veranderen van richting of te helen; als je zelf eerder reageert hoeft het leven niet hard te zijn. De verliezen van zijn schoonzus en broer maakten hem scherp bewust dat hij vaker naar Egypte had moeten gaan in plaats van vijf extra lezingen. — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `2:42:47`
 
 ## Protocollen
 - **Urgentiecheck voor berichten**: Vraag: is dit een echt noodgeval of een adrenalinekick die mij belangrijk laat voelen? → Vraag: kan het vier minuten, een uur, tot vanavond of volgende week wachten? → Als het kan wachten: leg het weg en richt je op de persoon bij je, of op jezelf. — [[0151 - Dermalogica Founder Building A Billion Dollar Business While Looking Afte]] `1:13:21`
@@ -52,4 +66,4 @@ afleveringen: 7
 - **Grote beslissing nemen**: Praat eerst met je partner → Praat met alle mensen die je vertrouwt → Weeg wat iedereen zegt → Besluit zelf — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]] `1:28:43`
 
 ## Verwant
-[[Communication]], [[Boundaries]], [[Authenticity]], [[Entrepreneurship]], [[Parenting]], [[Purpose]], [[Social media]], [[Family]], [[Honesty]], [[Trust]], [[Work-life balance]], [[Therapy]], [[Anxiety]], [[Attachment style]], [[Creativity]]
+[[Communication]], [[Parenting]], [[Entrepreneurship]], [[Purpose]], [[Boundaries]], [[Authenticity]], [[Anxiety]], [[Creativity]], [[Trauma]], [[Friendship]], [[Resilience]], [[Attachment style]], [[Relationships]], [[Career]], [[Work-life balance]]

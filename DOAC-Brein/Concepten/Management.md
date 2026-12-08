@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 5
+afleveringen: 6
 ---
 # Management
 
-*Komt voor in 5 aflevering(en).*
+*Komt voor in 6 aflevering(en).*
 
 ## Hoe gasten het zien
 - Doelen stellen en mensen aansturen om ze te halen; belangrijk maar niet hetzelfde als leiderschap. — [[0133 - Karren Brady How To Win At Entrepreneurship & Love (at the same time)]]
@@ -22,6 +22,7 @@ afleveringen: 5
 - Zijn bedrijf werd voor 36 miljoen dollar verkocht aan CNN, maar medewerkers waren niet blij met een uitbetaling want ze wilden bouwen; hij voelde zich alsof hij ze teleurstelde. — [[0306 - Casey Neistat (The Untold Story) I was a homeless dad at 15 & had $200k d]] `1:16:09`
 - Na de verkoop was hij een maand later 'peak hubris', 11 maanden later werden hij en zijn partner ontslagen. Hij verwijt het mislukken bij CNN geheel zichzelf: hij herkende niet dat CNN van hem leiding verwachtte, en door ego en naïviteit zag hij de kans niet. — [[0306 - Casey Neistat (The Untold Story) I was a homeless dad at 15 & had $200k d]] `1:19:13`
 - Nu heeft hij geen werknemers of assistent meer, uit een soort posttraumatische stress van het ervaren falen als manager; hij dweilt zijn eigen vloeren. — [[0306 - Casey Neistat (The Untold Story) I was a homeless dad at 15 & had $200k d]] `1:17:41`
+- Goed management haalt belemmeringen weg voor mensen die vakwerk doen en houdt bureaucratie minimaal; organisatiegrootte en hiring moeten passen bij wat het spel vraagt, niet meer. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `1:11:27`
 
 ## Verwant
-[[Hiring]], [[Creativity]], [[Happiness]], [[Work-life balance]], [[Relationships]], [[Grief]], [[Gratitude]], [[Leadership]], [[Sales]], [[Innovation]], [[Honesty]], [[Imposter syndrome]], [[Product-market fit]], [[Delegation]], [[Trust]]
+[[Creativity]], [[Hiring]], [[Relationships]], [[Sales]], [[Work-life balance]], [[Happiness]], [[Entrepreneurship]], [[Innovation]], [[Delegation]], [[Grief]], [[Leadership]], [[Imposter syndrome]], [[Resilience]], [[Product-market fit]], [[Trust]]

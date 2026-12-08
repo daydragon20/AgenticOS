@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 5
+afleveringen: 6
 ---
 # Insomnia
 
-*Komt voor in 5 aflevering(en).*
+*Komt voor in 6 aflevering(en).*
 
 ## Hoe gasten het zien
 - Zes maanden om 2 uur 's nachts wakker worden zonder terug te kunnen slapen, versterkt door angst om niet te slapen. — [[0055 - Overcoming Depression, Burnout, Anxiety and Insomnia with Dan Murray-Sert]]
@@ -12,6 +12,7 @@ afleveringen: 5
 - Haar slapeloosheid bleek geen slaapprobleem maar een angstprobleem. — [[0151 - Dermalogica Founder Building A Billion Dollar Business While Looking Afte]]
 - Slapeloosheid, gedreven door angst en overactief zenuwstelsel; eerste behandeling is CBT-I. — [[0228 - Matthew Walker The World’s No.1 Sleep Expert (The 6 Sleep Hacks You NEED!]]
 - Wakker liggen als 'wraak' van gedachten die overdag vermeden zijn; ook een mogelijke bron van inzicht. — [[0311 - The Love Expert We've Built A Loveless Society & It's Making Us Depressed]]
+- Willen slapen maar niet kunnen; 30% heeft per jaar een periode, 10% chronisch (langer dan drie maanden). Verschilt van slaaptekort uit slecht plannen. — [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]]
 
 ## Advies
 - **Neem bij slapeloosheid en angst geen slaappillen als eerste stap maar onderzoek de oorzaak, en raadpleeg een diëtist.** — Medicatie die alleen die nacht helpt lost het probleem niet op; Dan lost het op via voeding. — [[0055 - Overcoming Depression, Burnout, Anxiety and Insomnia with Dan Murray-Sert]] `56:22`
@@ -26,6 +27,10 @@ afleveringen: 5
 - **Begin bij slapeloosheid met CBT-I en niet met pillen of supplementen.** — Dit is de eerstelijns behandeling en pillen leveren weinig klinische winst. — [[0228 - Matthew Walker The World’s No.1 Sleep Expert (The 6 Sleep Hacks You NEED!]] `1:12:09`
 - **Neem 's avonds tijd om te onderzoeken wat er in je omgaat.** — Onverwerkte ervaringen steken anders later; het kalmeert en helpt bij slaap. — [[0311 - The Love Expert We've Built A Loveless Society & It's Making Us Depressed]] `04:39`
 - **Voer voor het slapengaan een diepere conversatie met jezelf.** — Dan hoef je die gedachten niet om 3 uur 's nachts te horen; het geeft diepere rust. — [[0311 - The Love Expert We've Built A Loveless Society & It's Making Us Depressed]] `06:12`
+- **Gebruik bij insomnie bij voorkeur CBT-I in plaats van slaappillen.** — Helpt tot ongeveer 80% van de mensen, zonder de risico's van medicatie. — [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]] `1:06:12`
+- **Leg je slaaptracker weg als je al last hebt van insomnie.** — Trackers verhogen angst bij mensen met insomnie en zijn onnauwkeurig voor ontwakingen en slaapfasen. — [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]] `53:12`
+- **Gebruik je bed alleen om te slapen en niet om te werken of spannende dingen te kijken.** — Voorkomt dat je bed associeert met wakker en actief zijn en dus insomnie krijgt. — [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]] `38:41`
+- **Overweeg slaapmiddelen alleen na afweging door een arts als alle niet-medicamenteuze opties falen.** — Voor sommigen is het verschil tussen functioneren en instorten. — [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]] `1:03:38`
 
 ## Inzichten
 - Angst en slapeloosheid versterken elkaar: je wordt bang om te gaan slapen, wat angst opbouwt, wat slapen onmogelijk maakt, een zichzelf bevestigende cirkel. — [[0055 - Overcoming Depression, Burnout, Anxiety and Insomnia with Dan Murray-Sert]] `53:47`
@@ -49,6 +54,17 @@ afleveringen: 5
 - Op de klok kijken 's nachts helpt niet en verergert de stress; verwijder klokken uit de slaapkamer. — [[0228 - Matthew Walker The World’s No.1 Sleep Expert (The 6 Sleep Hacks You NEED!]] `1:24:04`
 - Wakker worden om 3 uur 's nachts ziet de gast als 'wraak' van gedachten die je overdag zorgvuldig ontweek; wie ze niet om 15.00 hoort, hoort ze om 03.00. — [[0311 - The Love Expert We've Built A Loveless Society & It's Making Us Depressed]] `06:12`
 - Nachtelijke gedachten zijn soms belangrijk: ze gaan over zaken waar je je overdag niet bewust van bent. De gast ziet wakker liggen als 'school van de nacht' in plaats van een ergernis. — [[0311 - The Love Expert We've Built A Loveless Society & It's Making Us Depressed]] `1:26:00`
+- De algemene bevolking onderschat het belang van slaap nog, maar een deel overschat het en raakt er obsessief mee bezig; dat kan insomnie verergeren. — [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]] `12:01`
+- Ongeveer 20% van de volwassenen is chronisch slaapgedeprimeerd, 30% krijgt per jaar insomnie en 10% heeft chronische insomnie van meer dan drie maanden. — [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]] `13:04`
+- Bij pre-industriele volken is insomnie zeldzaam en sommige hebben er geen woord voor; onderzoek van Jerry Siegel laat zien dat ze niet noodzakelijk de hele nacht doorslapen en dat 'slapen bij donker en wakker worden bij zonsopgang' niet klopt. — [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]] `18:19`
+- Activiteiten in bed (werken, tv, spannend kijken) verzwakken de associatie tussen bed en slaap en kunnen bij aanleg insomnie veroorzaken. — [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]] `38:41`
+- We zijn slechte getuigen van onze eigen slaap: mensen die zeggen helemaal niet te hebben geslapen blijken in het lab vaak 7 tot 8 uur te hebben geslapen, soms wel verstoord door beenschoppen of apneu. — [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]] `48:04`
+- Stress voor een examen of sollicitatie die je slaap verknalt (sleep reactivity) is een sterke voorspeller voor latere insomnie. — [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]] `50:06`
+- Slaaptrackers zijn goed voor onderzoek, maar bij mensen met insomnie verhogen ze de angst; de nauwkeurigheid daalt bij nachtelijke ontwakingen en slaapstadia. — [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]] `51:39`
+- Berichten dat slaaptekort je doodt kunnen bij angstige slapers een spiraal van insomnie, depressie en angst veroorzaken; slaapvoorlichting is een dubbelzijdig zwaard. — [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]] `54:14`
+- CBT-I pakt bewuste zorgen aan en herstelt de onbewuste Pavlov-koppeling van bed met slaap; het is de gouden standaard en helpt tot ongeveer 80% van de mensen. — [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]] `1:06:12`
+- Slaaptekort en stemming zijn nauw verbonden: angst of depressie behandelen is veel moeilijker zonder de insomnie aan te pakken, en andersom. — [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]] `1:20:08`
+- Bij de meeste mensen met insomnie slapen ze objectief niet veel minder dan normaal; bij een kleine groep met echt 2-3 uur slaap blijven bewustzijnsgebieden van het brein wakker. — [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]] `1:35:18`
 
 ## Protocollen
 - **Supplement-set tegen slapeloosheid en angst (Dans geval)**: Raadpleeg een diëtist en bespreek eten en gewoontes. → Neem omega-3 (DHA) in hoge, medische dosis. → Neem B-vitamines met langzame afgifte. → Neem bosbessenextract als antioxidant. → Resultaat bij Dan: binnen twee weken weer slapen en geen angst. — [[0055 - Overcoming Depression, Burnout, Anxiety and Insomnia with Dan Murray-Sert]] `57:53`
@@ -56,6 +72,7 @@ afleveringen: 5
 - **Wakker in de nacht: stappenplan**: Verwijder klokken uit de kamer → Na ongeveer 30 minuten opstaan en iets rustigs doen in een andere kamer (lezen, podcast, rekken, mediteren), niet eten en niet werken → Of mediteer in bed of doe een gedetailleerde mentale wandeling → Of luister naar een verhaal met veel detail → Of accepteer het en rust gewoon zonder te proberen te slapen — [[0228 - Matthew Walker The World’s No.1 Sleep Expert (The 6 Sleep Hacks You NEED!]] `1:16:48`
 - **Gedetailleerde mentale wandeling (Allison Harvey)**: Sluit je ogen → Kies een bekende wandeling, bijvoorbeeld met de hond → Loop haar in zeer gedetailleerde stappen door (deur uit, links, trap, eerste links bij de den) — [[0228 - Matthew Walker The World’s No.1 Sleep Expert (The 6 Sleep Hacks You NEED!]] `1:22:30`
 - **Avondreflectie op de eigen geest**: Ga 's avonds in een half verduisterde kamer zitten → Vraag: wat komt er in me op, wat is er echt in me gebeurd → Vraag: wie ben ik boos op, waar ben ik door opgewonden → Vraag het lichaam: als mijn rug/schouders/maag konden spreken, wat zouden ze zeggen? — [[0311 - The Love Expert We've Built A Loveless Society & It's Making Us Depressed]] `04:39`
+- **Intensive sleep retraining (Australisch)**: Kom na een nacht wakker blijven (circa 36 uur wakker) naar het slaaplab. → Elke 30 minuten mag je proberen te slapen met EEG-registratie. → Na 3 minuten slaap word je gewekt. → Herhaal over 25 uur, ongeveer 50 pogingen; inslapen gaat steeds sneller. — [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]] `1:10:51`
 
 ## Verwant
-[[Anxiety]], [[Sleep]], [[Entrepreneurship]], [[Nutrition]], [[REM sleep]], [[Caffeine]], [[Longevity]], [[Sleep hygiene]], [[Mental health]], [[Circadian rhythm]], [[Sleep debt]], [[Trauma]], [[Conflict resolution]], [[Resilience]], [[Attachment style]]
+[[Sleep]], [[Anxiety]], [[Circadian rhythm]], [[Sleep hygiene]], [[REM sleep]], [[Trauma]], [[Nutrition]], [[Entrepreneurship]], [[Depression]], [[Mental health]], [[Caffeine]], [[Sleep debt]], [[Longevity]], [[Self-awareness]], [[Parenting]]

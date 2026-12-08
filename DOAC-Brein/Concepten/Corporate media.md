@@ -18,4 +18,4 @@ afleveringen: 1
 - Mediaorganisaties zijn in handen van rijken die geld verdienen aan advertenties van farma en verzekeraars; verslaggevers liegen niet, maar de eigenaars bepalen welke onderwerpen worden besproken, waardoor zorghervorming zelden aan bod komt. Podcasts en internet openen dit debat. — [[0634 - Senator Bernie Sanders Iran Wasn't Trump's Idea. Someone Else Pushed Him]] `50:08`
 
 ## Verwant
-[[Populism]], [[Billionaire]], [[Leadership]], [[Lobbying]], [[Artificial intelligence]], [[Scandinavian model]], [[Oligarchy]], [[Superintelligence]], [[Automation]], [[Campaign finance]], [[Presidential veto]], [[Privacy]], [[Minimum wage]], [[Healthcare]], [[Democracy]]
+[[Campaign finance]], [[Scandinavian model]], [[Lobbying]], [[Artificial intelligence]], [[Billionaire]], [[Minimum wage]], [[Healthcare]], [[Leadership]], [[Automation]], [[Income inequality]], [[Oligarchy]], [[Medicare for All]], [[Presidential veto]], [[Superintelligence]], [[Democracy]]

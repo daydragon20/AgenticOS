@@ -12,4 +12,4 @@ afleveringen: 1
 - De gevangenis zorgt voor 'forced distance' van geliefden, en het gevoel nutteloos en machteloos te zijn. Het systeem breekt ambitie en creativiteit en maakt mensen 'geïnstitutionaliseerd'. — [[0202 - (EXCLUSIVE) Billy McFarland The Man Behind The Infamous Fyre Festival Dis]] `1:15:38`
 
 ## Verwant
-[[Team building]], [[Solitary confinement]], [[Timeline]], [[Accountability]], [[Management]], [[Apology]], [[Marketing]], [[Reintegration]], [[Need for validation]], [[Community building]], [[Mental health]], [[Remorse]], [[Event planning]], [[Misinformation]], [[Shortcut]]
+[[Restitution]], [[Mental health]], [[Transparency]], [[Delegation]], [[Relationships]], [[Misinformation]], [[Insecurity]], [[Uncertainty]], [[Cash flow]], [[Sunk cost fallacy]], [[Self-awareness]], [[Defensiveness]], [[PTSD]], [[Need for validation]], [[Impatience]]

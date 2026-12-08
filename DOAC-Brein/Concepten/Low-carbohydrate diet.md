@@ -22,4 +22,4 @@ afleveringen: 1
 - **Type 2 diabetes in twee stappen**: Stap 1: minder suiker erin (koolhydraatarm eten) → Stap 2: suiker eruit verbranden (vasten) — [[0318 - The Fasting Doctor “Fasting Cures Obesity!”, This Controversial New Drug]] `01:10:22`
 
 ## Verwant
-[[Cortisol]], [[Satiety]], [[Insulin]], [[Intermittent fasting]], [[Leptin resistance]], [[Longevity]], [[Ozempic]], [[Ultra-processed food]], [[Leptin]], [[Insulin resistance]], [[Genetics]], [[Dietary fiber]], [[Body set weight]], [[Calories in calories out]], [[Growth hormone]]
+[[Cortisol]], [[Weight stigma]], [[Obesity]], [[Exercise]], [[Breakfast]], [[Refined carbohydrate]], [[Genetics]], [[Calories in calories out]], [[Satiety]], [[Autophagy]], [[Insulin resistance]], [[Metabolism]], [[Insulin]], [[Intermittent fasting]], [[Type 2 diabetes]]

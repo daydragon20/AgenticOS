@@ -16,4 +16,4 @@ afleveringen: 1
 - Volgens het raamwerk van Radical Candor is oneerlijke empathie schadelijker dan eerlijke arrogantie, omdat feedback het is wat mensen laat groeien. Wie alleen aardig is zonder de waarheid te zeggen, laat iemand nooit beter worden. — [[0068 - How To Chase Your Dreams Without Fear Holding You Back with Fran Millar]] `23:09`
 
 ## Verwant
-[[Identity]], [[Hard work]], [[Mortality]], [[Self-trust]], [[Foreboding joy]], [[Doping]], [[Chimp model]], [[Career change]], [[Gender bias]], [[Authenticity]], [[Anxiety]], [[Societal pressure]], [[Marginal gains]], [[Milgram experiment]], [[Compassionate ruthlessness]]
+[[Emotional regulation]], [[Comfort zone]], [[Retail]], [[Compassionate ruthlessness]], [[Chimp model]], [[Social connection]], [[Societal pressure]], [[Gender bias]], [[Authenticity]], [[Self-trust]], [[Onboarding]], [[Anxiety]], [[Work-life balance]], [[Team culture]], [[Mortality]]

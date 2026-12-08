@@ -20,4 +20,4 @@ afleveringen: 3
 - Het delen van zijn verhaal in een documentaire start volgens Bartlett een gesprek over spelersgezondheid en empathie; praten als man is sterk, ondanks het stigma. — [[0214 - Jesse Lingard Reveals The Dark Reality Of Being A World Class Football Pl]] `1:13:10`
 
 ## Verwant
-[[Leadership]], [[Resilience]], [[Alcohol]], [[Depression]], [[Happiness]], [[Communication]], [[Accountability]], [[Parenting]], [[Envy]], [[Purpose]], [[Relationship patterns]], [[IBS]], [[Distress tolerance]], [[Gut-brain axis]], [[Reframing]]
+[[Leadership]], [[Resilience]], [[Communication]], [[Parenting]], [[Depression]], [[Accountability]], [[Happiness]], [[Alcohol]], [[Resentment]], [[Purpose]], [[Feedback]], [[Hedonic adaptation]], [[Sleep]], [[Preventive health]], [[Authenticity]]

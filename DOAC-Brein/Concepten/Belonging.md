@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 8
+afleveringen: 11
 ---
 # Belonging
 
-*Komt voor in 8 aflevering(en).*
+*Komt voor in 11 aflevering(en).*
 
 ## Hoe gasten het zien
 - De chimp wil bij een troep horen en goedkeuring krijgen; wij verruimen dat onterecht naar de hele wereld. — [[0096 - How To Take Full Control Of Your Mind Prof. Steve Peters, The Chimp Parad]]
@@ -15,6 +15,8 @@ afleveringen: 8
 - Zijn komst bij So Solid Crew ging voor hem eerder over erbij horen en door oudere mannen verzorgd worden dan over muziek. — [[0281 - Ashley Walters (Top Boy) Me & Kano Didn't Have The Greatest Time!. The Un]]
 - Zijn leven lang het gevoel nergens helemaal bij te horen; echte verbinding kwam pas via mensen die hem om zichzelf waardeerden. — [[0285 - Spotify Founder “Spotify Was A Stupid Idea!” How A 23 Year Old Shy, Under]]
 - Airbnb's kern is het gevoel dat je erbij hoort, met liefde in het centrum. — [[0288 - Airbnb CEO “IT WAS SO DARK WE NEARLY DIED!”. I Was Lonely, Deeply Sad & W]]
+- Erbij horen en liefde zijn overlevingsbehoeften; baby's zonder aanraking kunnen overlijden. — [[0332 - The Relationship Therapist This Statistically Is The Best Age To Get Marr]]
+- Behoefte om bij iets te horen: religie, kerkdiensten, populistische bewegingen en bedrijfsculturen vullen dat gat. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]]
 
 ## Advies
 - **Zoek goedkeuring bij je eigen 'troep' en niet bij de hele wereld.** — De chimp kent alleen een kleine troep; wij verbreden dat tot de wereld en raken uit balans. — [[0096 - How To Take Full Control Of Your Mind Prof. Steve Peters, The Chimp Parad]] `20:42`
@@ -48,6 +50,15 @@ afleveringen: 8
 - Volgens een therapeut waar de host naar verwijst komen cliënten met twee dingen: ze geloven niet dat ze genoeg zijn of ze voelen dat ze anders zijn; Chesky herkent beide. — [[0288 - Airbnb CEO “IT WAS SO DARK WE NEARLY DIED!”. I Was Lonely, Deeply Sad & W]] `08:26`
 - Airbnb wil verschuiven van ruimtes naar mensen: een wereldwijde reisgemeenschap met rijke profielen, vertrouwen en een gastheer die mensen met elkaar verbindt, om eenzaamheid tegen te gaan. — [[0288 - Airbnb CEO “IT WAS SO DARK WE NEARLY DIED!”. I Was Lonely, Deeply Sad & W]] `1:28:26`
 - Mensen zijn genetisch voor 99,9 procent gelijk; wie dat beseft kan moeilijk haten. ⚠️ — [[0288 - Airbnb CEO “IT WAS SO DARK WE NEARLY DIED!”. I Was Lonely, Deeply Sad & W]] `1:32:04`
+- Mensen willen vooral begrepen worden; dat maakt minder eenzaam. Verhuizen maakt dat we mensen kwijtraken die ons kennen door de tijd heen. — [[0332 - The Relationship Therapist This Statistically Is The Best Age To Get Marr]] `07:43`
+- Baby's in weeshuizen die gevoed maar niet vastgehouden werden bleven achter of stierven (failure to thrive); mensen hebben liefde nodig om te leven. — [[0332 - The Relationship Therapist This Statistically Is The Best Age To Get Marr]] `01:39:17`
+- Een trauma geeft gemeenschap, doel en erkenning; dat maakt het kleverig. Tegenwoordig is trauma bijna een statussymbool of wedstrijd geworden. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]] `1:37:28`
+- Mensen sluiten zich aan bij groepen (ook bandes of terreurorganisaties) om erbij te horen en relevant te zijn; blijf toch een soeverein persoon en laat een verhaal niet je identiteit worden. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]] `1:38:31`
+- Nationale dienst (niet per se militair: leraar, hospice, ziekenhuis) leert hard werken en deel zijn van iets groters; suïcides onder veteranen komen na terugkeer, niet in de strijd. ⚠️ — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `22:23`
+- Religie bood een code en morele plicht; Victoriaanse weldoeners gaven zonder belastingvoordeel uit morele verplichting. Nu religie afneemt zoeken mensen elders naar gemeenschap en betekenis. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `31:50`
+- Kerken verliezen leden door irrelevantie; moderniseren (muziek, kleding, taal) zonder het geloof te veranderen trekt jongeren aan, zoals Hillsong en de Sunday Service van Kanye. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `33:23`
+- Een groot zakelijk gat: gemeenschap, geloof en waarden bieden waar mensen naar zoeken en nu bij het eerste het beste aanhaken. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `36:33`
+- In de Tweede Wereldoorlog stuurden ouders kinderen weg en bleven achter om te dienen; in de VS pleegden meer mensen zelfmoord omdat ze niet opgeroepen werden dan door de oproep zelf (volgens Sinek). ⚠️ — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `48:35`
 
 ## Verwant
-[[Grief]], [[Leadership]], [[Resilience]], [[Company culture]], [[Work-life balance]], [[Loneliness]], [[Relationships]], [[Creativity]], [[Innovation]], [[Parenting]], [[Mentorship]], [[Imposter syndrome]], [[Alcohol]], [[Gratitude]], [[Fear of failure]]
+[[Grief]], [[Leadership]], [[Loneliness]], [[Resilience]], [[Relationships]], [[Work-life balance]], [[Company culture]], [[Parenting]], [[Imposter syndrome]], [[Addiction]], [[Storytelling]], [[Remote work]], [[Innovation]], [[Creativity]], [[Mentorship]]

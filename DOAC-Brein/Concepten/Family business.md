@@ -18,4 +18,4 @@ afleveringen: 2
 - 'Family' in bedrijfscultuur betekent voor haar belonging en veiligheid, niet het ontbreken van prestatieverwachtingen. Vriendelijk zijn is niet hetzelfde als aardig zijn: een eerlijk gesprek over slecht presteren of een andere rol is de vriendelijke keuze. — [[0253 - A Billion dollar NIGHTMARE! The Disturbing Drama Behind The Scenes Of A B]] `28:06`
 
 ## Verwant
-[[Mental health]], [[Work-life balance]], [[Passion]], [[Repetition]], [[Chaos as stability]], [[Social media]], [[Anxiety]], [[Self-acceptance]], [[Competitiveness]], [[Fear of failure]], [[Short-term focus]], [[Relentlessness]], [[Deathbed regret]], [[Success]], [[Legacy]]
+[[Mental health]], [[Work-life balance]], [[Boxing business]], [[Short-term focus]], [[Self-acceptance]], [[Celebrity]], [[Relentlessness]], [[Self-awareness]], [[Parenting]], [[Repetition]], [[Anxiety]], [[Competitiveness]], [[Fear of failure]], [[Chaos as stability]], [[Success]]

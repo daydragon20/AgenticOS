@@ -15,4 +15,4 @@ afleveringen: 1
 - Toen zijn partner huilde, huilde hij mee in plaats van het probleem op te lossen. Haar verdriet stopte meteen; wat nodig is, is een knuffel en geen oplossing. — [[0105 - Patrice Evra Learning How To Cry Saved My Life]] `31:16`
 
 ## Verwant
-[[Authority]], [[Pressure]], [[Child sexual abuse]], [[Racism]], [[Identity]], [[Vulnerability]], [[Leadership]], [[Forgiveness]], [[Mental health]], [[Emotional intelligence]], [[Active listening]], [[Shame]], [[Fatherhood]], [[Toxic masculinity]], [[Trauma]]
+[[Forgiveness]], [[Authority]], [[Child sexual abuse]], [[Mental health]], [[Technologie & AI]], [[Communicatie & invloed]], [[Racism]], [[Self-care]], [[Psychologie & gedrag]], [[Fatherhood]], [[Conflict resolution]], [[Safe space]], [[Leadership]], [[Trauma]], [[Resilience]]

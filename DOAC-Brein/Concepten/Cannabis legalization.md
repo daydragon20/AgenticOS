@@ -10,4 +10,4 @@ afleveringen: 1
 - Voorbeeld van hoe snel een gedemoniseerde stof maatschappelijk accepteerbaar werd na ervaring in de praktijk. — [[0082 - Johann Hari - Everything You Think You Know About Meaning & Happiness Is]]
 
 ## Verwant
-[[Advertising]], [[Meaning]], [[Algorithm]], [[Autonomy]], [[Therapy]], [[Relationship]], [[Intrinsic values]], [[Outrage]], [[Materialism]], [[Psychedelics]], [[Shame]], [[Empathy]], [[Social media]], [[Anxiety]], [[Extrinsic values]]
+[[Collective action]], [[Psychedelics]], [[Outrage]], [[Extrinsic values]], [[Loneliness]], [[Deferred gratification]], [[Childhood trauma]], [[Anxiety]], [[Connection]], [[Materialism]], [[Algorithm]], [[Autonomy]], [[Shame]], [[Remote work]], [[Stigma]]

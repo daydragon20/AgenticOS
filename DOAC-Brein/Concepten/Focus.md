@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 27
+afleveringen: 29
 ---
 # Focus
 
-*Komt voor in 27 aflevering(en).*
+*Komt voor in 29 aflevering(en).*
 
 ## Hoe gasten het zien
 - Minder projecten goed uitvoeren in plaats van steeds nieuwe starten: meer is niet altijd meer. — [[0070 - Grace Beverley How To Build A Multi-Million Pound Empire At 24]]
@@ -50,6 +50,10 @@ afleveringen: 27
 - **Controleer jezelf op focus als succes nieuwe ideeen oplevert.** — Succes laat je denken dat je alles kunt; focus is wat je aanvankelijk succesvol maakte. — [[0189 - Whoop Founder How I Built A $3.6 BILLION Company & BEAT Apple! Will Ahmed]] `1:12:58`
 - **Sluit je af van creatieve prikkels als je te veel ideeën hebt en bewezen moet uitvoeren.** — Hij moest bewijzen dat hij met zijn kunst ook geld kon verdienen. — [[0192 - Dame Dash The Man That DISCOVERED & Built Jay-z & Kanye West!]] `43:32`
 - **Delegeer en leer anderen, zodat je meer kunt doen dan zelf.** — Je tijd is eindig. — [[0192 - Dame Dash The Man That DISCOVERED & Built Jay-z & Kanye West!]] `48:43`
+- **Weet wat belangrijk is en zweet alleen daarover.** — Focus op het cruciale. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `01:39:44`
+- **Stel grenzen aan wat je doet: een vast maximum.** — Je waarde stijgt en je levert beter werk; de wereld stelt de grens nooit voor je. — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `1:11:52`
+- **Beperk je meetings en overlegvormen.** — Een CEO die Mo ontmoette bij Google X was daardoor rustig; focus levert 110% target. — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `1:30:42`
+- **Zet iets beters in plaats van continu meer: kies kwaliteit boven aantal.** — Op lange termijn kom je op dezelfde plek, zonder je gezondheid te verkopen. — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `1:36:29`
 - **Wees uitzonderlijk in één gebied en blijf in je baan.** — Iedereen heeft de beste ter wereld direct beschikbaar; middelmatig verliest. — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]] `1:07:11`
 - **Concentreer je energie en bewaak je tijd.** — Verspreiding is de hoofdoorzaak van het mislukken van succesvolle bedrijven; onderhoud wordt altijd onderschat. — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]] `1:09:17`
 - **Kill wat een matig succes is en ga door.** — Voorkomt verspreiding en afleiding. — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]] `1:10:51`
@@ -108,6 +112,10 @@ afleveringen: 27
 - Hij herkent een patroon van dingen niet afmaken: Spling bleef op een laag pitje terwijl hij Magnises startte, en Magnises liet hij los voor Fyre. Een ondernemer kan niet twee dingen goed doen. — [[0202 - (EXCLUSIVE) Billy McFarland The Man Behind The Infamous Fyre Festival Dis]] `20:45`
 - Door te diversifiëren overleefde Virgin: toen de iPod de muziekwinkels vernietigde, stapte hij op advies van twee ondernemers in mobiele telefonie. Alleen focussen op platenwinkels had het bedrijf doen verdwijnen. — [[0203 - Richard Branson How A Dyslexic Drop-out Built A Billion Dollar Empire]] `24:41`
 - Interesse van clubs betekent niets tot er een bod ligt; hij focuste op trainen tot er iets concreets was. — [[0274 - Ivan Toney I’m Finally Ready To Speak! The Truth About His Football Ban A]] `24:26`
+- Focus op wat je hoort te doen: David Tell's advies aan klagende comedians was simpelweg 'wees grappiger'. Portfolio-werk halveert je kansen; je bereikt de top niet in deeltijd. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `51:38`
+- Een interessant leven vraagt trade-offs: je kunt niet alle andere levens ook leven. 'Er zijn geen oplossingen, alleen afwegingen' (Thomas Sowell). Wie zich laat afleiden door vijf zijprojecten verliest tempo. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `56:17`
+- Zweet niet over kleine dingen maar over de belangrijke dingen: voor Carr is dat grappen schrijven en optreden; weten wat belangrijk is, is de eerste stap. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `01:39:13`
+- Beperken maakt je beter: zijn salesteam presenteerde 12 kansen per week; Mo liet ze zich op twee richten en dan haal je 110% van je target; wie op alle twaalf blijft, verliest er tien. Wie zich beperkt tot 20 reizen, twee deals of vijf vrienden doet het beter: de klant wordt beter bediend en vrienden worden echte vrienden. — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `1:31:45`
 - Hij laat zijn agent pas contact opnemen wanneer een club 95% zeker wil tekenen, om zijn focus niet te verliezen aan iets dat hij niet kan beheersen. — [[0583 - Bruno Fernandes Roy Keane Twisted My Words. They Offered Me £200M, I Said]] `15:00`
 - Focus en geduld zijn blijvende concurrentievoordelen precies omdat ze anti-menselijk en anti-Instagram zijn. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `12:51`
 - Consistentie en geduld zijn onzichtbaar voor anderen: je moet ze zelf meemaken; mensen zien alleen de gemaakte keuzes, niet de opties die je had. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `1:01:26`
@@ -130,4 +138,4 @@ afleveringen: 27
 - **Beslissen met beperkte focus**: Lijst wat je afweegt. → Bepaal hoeveel belangrijker elk criterium is en weeg ze niet gelijk. → Kies weinig prioriteiten (twee lijnen, geen vijf). → Verwijder overbodige informatie en trivialiteiten. — [[0162 - Malcolm Gladwell Working From Home Is Destroying Us!]] `1:27:32`
 
 ## Verwant
-[[Leadership]], [[Resilience]], [[Parenting]], [[Mental health]], [[Entrepreneurship]], [[Self-awareness]], [[Motivation]], [[Hiring]], [[Happiness]], [[Product-market fit]], [[Relationships]], [[Innovation]], [[Delegation]], [[Decision making]], [[Work-life balance]]
+[[Resilience]], [[Leadership]], [[Parenting]], [[Entrepreneurship]], [[Mental health]], [[Self-awareness]], [[Motivation]], [[Happiness]], [[Hiring]], [[Relationships]], [[Innovation]], [[Delegation]], [[Product-market fit]], [[Purpose]], [[Communication]]

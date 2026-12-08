@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 13
+afleveringen: 14
 ---
 # Learning
 
-*Komt voor in 13 aflevering(en).*
+*Komt voor in 14 aflevering(en).*
 
 ## Hoe gasten het zien
 - Leren is een van de grootste bronnen van plezier en geld kan er niets aan versnellen. — [[0097 - Moonpig Founder How I Built A $150 Million Business WITHOUT Sacrifice Nic]]
@@ -42,7 +42,8 @@ afleveringen: 13
 - Ek ontdekte dat hij werk wilde waar hij van leert, aan iets waar hij om geeft, met plezier; zijn eerdere aanname dat werk hard en vervelend hoort te zijn bleek verkeerd. — [[0285 - Spotify Founder “Spotify Was A Stupid Idea!” How A 23 Year Old Shy, Under]] `25:31`
 - Lezen is meer activerend dan video kijken doordat je visualiseert, in je eigen tempo gaat en associaties maakt met je eigen leven. — [[0299 - No.1 Neuroscientist NEW Research Explains Why Life, Work & Your Sex Life]] `30:06`
 - Verveling is zo aversief dat mensen zich liever een schok toedienen dan niets doen (studie in Science). ⚠️ — [[0299 - No.1 Neuroscientist NEW Research Explains Why Life, Work & Your Sex Life]] `44:16`
+- Als je de dommerik van de kamer bent, wees er dan blij mee: je kunt luisteren en leren, en je hoeft niet te doen alsof je alles weet. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]] `1:24:04`
 - Jongeren moeten agents leren; wie het doet is veel productiever. Met een smartphone of bibliotheek-pc is geen vraag onbeantwoord, maar je moet tijd nemen om te lezen en betere vragen te stellen. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]] `43:08`
 
 ## Verwant
-[[Leadership]], [[Relationships]], [[Parenting]], [[Entrepreneurship]], [[Vulnerability]], [[Creativity]], [[Career]], [[Motivation]], [[Exercise]], [[Communication]], [[Purpose]], [[Hiring]], [[Depression]], [[Happiness]], [[Resilience]]
+[[Leadership]], [[Relationships]], [[Parenting]], [[Entrepreneurship]], [[Exercise]], [[Communication]], [[Motivation]], [[Resilience]], [[Creativity]], [[Career]], [[Vulnerability]], [[Purpose]], [[Depression]], [[Happiness]], [[Hiring]]

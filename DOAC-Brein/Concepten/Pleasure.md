@@ -22,4 +22,4 @@ afleveringen: 2
 - Iedereen heeft toegang tot geluk, niet tot plezier; je kunt geluk zonder plezier hebben, niet andersom. Plezier gebruiken om geluk te vullen leidt naar drugs, alcohol en seks. — [[0120 - James Smith How To Create The Life You’ve Always Wanted]] `1:20:23`
 
 ## Verwant
-[[Anxiety]], [[Happiness]], [[Meditation]], [[Mindfulness]], [[Nonconformity]], [[Gratitude]], [[Leadership]], [[Forgiveness]], [[Control]], [[Hedonic adaptation]], [[Social media]], [[Authenticity]], [[Entrepreneurship]], [[Philanthropy]], [[Company culture]]
+[[Anxiety]], [[Happiness]], [[Forgiveness]], [[Mindfulness]], [[Philanthropy]], [[Relationships]], [[Firing]], [[Loneliness]], [[Hedonic adaptation]], [[Authenticity]], [[Leadership]], [[Company culture]], [[Control]], [[Entrepreneurship]], [[Depression]]

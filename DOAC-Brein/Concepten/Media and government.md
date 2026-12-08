@@ -15,4 +15,4 @@ afleveringen: 1
 - Pape denkt dat de aandacht na zijn eerdere verschijning in de podcast het plan voor aanvallen op Irans drone-netwerk heeft doen kantelen; sociale media maken inhoudelijke gesprekken over echte risico's mogelijk. ⚠️ — [[0630 - Iran War Expert If This Escalation Continues, 2027 Will Be Devastating!]] `1:23:26`
 
 ## Verwant
-[[Insurrection Act]], [[Political violence]], [[Cyber warfare]], [[Lame duck Congress]], [[Ukraine war]], [[Decision making]], [[Emergency preparedness]], [[Escalation trap]], [[Checks and balances]], [[Strait of Hormuz]], [[Air power]], [[Suicide terrorism]], [[World War III]], [[Violent populism]], [[Proxy war]]
+[[Checks and balances]], [[Insurrection Act]], [[Suicide terrorism]], [[Inspired terrorism]], [[Sunk cost fallacy]], [[Lame duck Congress]], [[Violent populism]], [[Emergency preparedness]], [[Ukraine war]], [[Proxy war]], [[Decision making]], [[Strait of Hormuz]], [[Political violence]], [[Escalation trap]], [[Firebreak]]

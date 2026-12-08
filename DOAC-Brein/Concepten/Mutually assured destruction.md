@@ -1,13 +1,14 @@
 ---
 type: concept
-afleveringen: 2
+afleveringen: 3
 ---
 # Mutually assured destruction
 
-*Komt voor in 2 aflevering(en).*
+*Komt voor in 3 aflevering(en).*
 
 ## Hoe gasten het zien
 - Een van de twee scenario's waarin extreme samenwerking ontstond, naast catastrofe. — [[0278 - Google DeepMind Co-founder AI Could Release A Deadly Virus - It’s Getting]]
+- Afschrikkingslogica uit de jaren 50 waarin iedereen vernietigd wordt als er gebruikt wordt; ze noemt het 'madness'. — [[0350 - Nuclear War Expert 72 Minutes To Wipe Out 60% Of Humans, In The Hands Of]]
 - Afschrikking zoals bij kernwapens; Gawdat bespreekt een MAD-spectrum tegenover 'mutually assured prosperity'. — [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]]
 
 ## Inzichten
@@ -16,4 +17,4 @@ afleveringen: 2
 - Gawdat schetst een MAD-spectrum: mutually assured destruction versus mutually assured prosperity. Een overeenkomst komt waarschijnlijk pas na een ramp, zoals een grote hack, en een doelwit-technologie die ook de gebruiker treft. ⚠️ — [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]] `01:02:11`
 
 ## Verwant
-[[Geopolitics]], [[Autonomous weapons]], [[Universal basic income]], [[Omni-use technology]], [[Deepfake]], [[Scaling laws]], [[Cybersecurity]], [[Radical abundance]], [[Unemployment]], [[Open source]], [[Artificial intelligence]], [[Transhumanism]], [[Short-termism]], [[Quantum computing]], [[Superintelligence]]
+[[Geopolitics]], [[Artificial intelligence]], [[Autonomous weapons]], [[Universal basic income]], [[Transhumanism]], [[Race condition]], [[Pessimism aversion trap]], [[Large language model]], [[Nation state]], [[Energy]], [[Short-termism]], [[Unemployment]], [[Scaling laws]], [[Omni-use technology]], [[Cybersecurity]]

@@ -34,4 +34,4 @@ afleveringen: 7
 - Er zijn entertainers (praten meer, willen bewondering voor hun verhalen en advies) en appreciators (praten minder, genieten van andermans verhalen). Aan een entertainer stel je vragen, aan een appreciator vertel je verhalen. — [[0614 - Vanessa Van Edwards The Conversation Habit That Makes Smart People Unlika]] `50:32`
 
 ## Verwant
-[[Authenticity]], [[Relationships]], [[Anxiety]], [[Entrepreneurship]], [[Luck]], [[Work-life balance]], [[Resilience]], [[Depression]], [[Meaning]], [[Innovation]], [[Happiness]], [[Parenting]], [[Risk taking]], [[Strategy]], [[Goal setting]]
+[[Authenticity]], [[Relationships]], [[Anxiety]], [[Resilience]], [[Work-life balance]], [[Entrepreneurship]], [[Depression]], [[Luck]], [[Meaning]], [[Innovation]], [[Parenting]], [[Happiness]], [[Risk taking]], [[Strategy]], [[Goal setting]]

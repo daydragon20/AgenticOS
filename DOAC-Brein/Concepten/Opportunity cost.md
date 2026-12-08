@@ -1,16 +1,17 @@
 ---
 type: concept
-afleveringen: 5
+afleveringen: 6
 ---
 # Opportunity cost
 
-*Komt voor in 5 aflevering(en).*
+*Komt voor in 6 aflevering(en).*
 
 ## Hoe gasten het zien
 - Elke kans die je aanneemt kost tijd die je niet aan iets anders besteedt; vandaar de noodzaak om goede kansen te weigeren. — [[0056 - Why We're Getting More Depressed, Anxious and Lonely]]
 - Elk uur dat je aan iets besteedt, is een uur dat je niet aan iets anders besteedt; verlies is ingebouwd in een menselijk leven. — [[0125 - How To Finally Stop Procrastinating Oliver Burkeman]]
 - Elke keuze sluit een andere af, waardoor er altijd een 'open loop' blijft. — [[0237 - Chris Williamson The Shocking New Research On Why Men And Women Are No Lo]]
 - Wat je mist door geld ergens anders in te zetten, bv. een aanbetaling die in de S&P 500 had kunnen staan. — [[0265 - The Money Expert Do Not Buy A House!... The 10 Ways To Make REAL Money! R]]
+- Mensen meten de winst van extra werk wel maar niet de kosten voor gezondheid, vreugde en relaties. — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]]
 - Wat je niet doet als je geld aan oorlog besteedt, zoals spoorlijnen in Rusland voor WO I. — [[0628 - 90 Million People Why Iran Is The Most Incompetent War In Human History]]
 
 ## Advies
@@ -28,6 +29,7 @@ afleveringen: 5
 - Anxiety cost: elke minuut dat je een noodzakelijke taak uitstelt, kost je piekertijd. Doe dingen vroeg (ochtendroutine) en je hebt de rest van de dag rust; uitstellen van beslissingen kost net zo goed als kiezen (Peterson: niet kiezen is ook kiezen). — [[0237 - Chris Williamson The Shocking New Research On Why Men And Women Are No Lo]] `1:59:06`
 - Het geloof dat een huis de beste belegging is komt uit decennia van maatschappelijke boodschap. Het 'oma kocht voor 100k en verkocht voor 1 miljoen'-verhaal vergeet onderhoud, inflatie, opportunity cost van de aanbetaling en rente. — [[0265 - The Money Expert Do Not Buy A House!... The 10 Ways To Make REAL Money! R]] `16:08`
 - In Ramits eigen voorbeeld zou kopen van dezelfde woning in New York zo'n 2,2 keer zo duur zijn als huren (bv. 6.400 per maand tegenover 3.000 huur). Hij belegde het verschil van ongeveer 3.400 en verdiende daarmee meer dan met kopen. — [[0265 - The Money Expert Do Not Buy A House!... The 10 Ways To Make REAL Money! R]] `17:09`
+- Mensen blijven werken zonder plafond omdat ze de opbrengst van extra werk goed kunnen meten (spreekbeurt = X euro) maar de werkelijke kosten (gezondheid, vreugde, relaties) niet; daarom 'verkoop' je je gezondheid, tijd en relaties voor geld. — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `1:12:53`
 - Tsaar Nicolaas II verloor de Russisch-Japanse oorlog van 1904-05 en miste daardoor geld voor spoorwegen; in WO I kon hij niet goed mobiliseren en leverden de havens niet, wat uitliep op voedselrellen in Sint-Petersburg; een illustratie van opportunity cost. — [[0628 - 90 Million People Why Iran Is The Most Incompetent War In Human History]] `39:22`
 
 ## Protocollen
@@ -35,4 +37,4 @@ afleveringen: 5
 - **Regret-keuze maken**: Erken dat spijt onvermijdelijk is door opportunity cost → Zet de opties naast elkaar → Vraag: met welke spijt kan ik leven, welke kan ik niet missen? → Kies de optie waarvan je de spijt kunt dragen — [[0237 - Chris Williamson The Shocking New Research On Why Men And Women Are No Lo]] `1:39:32`
 
 ## Verwant
-[[Motivation]], [[Self-awareness]], [[Loneliness]], [[Status]], [[Monogamy]], [[Simplicity]], [[Purpose]], [[Freelancing]], [[Marriage]], [[Consistency]], [[Intrinsic motivation]], [[Anxiety]], [[Sedentary lifestyle]], [[Social connection]], [[Validation seeking]]
+[[Status]], [[Purpose]], [[Loneliness]], [[Social connection]], [[Motivation]], [[Self-awareness]], [[Anxiety]], [[Burnout]], [[Productivity]], [[Journaling]], [[Focus]], [[Relationships]], [[Communication]], [[Economic growth]], [[Value of time]]

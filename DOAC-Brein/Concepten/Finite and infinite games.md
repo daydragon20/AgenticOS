@@ -13,4 +13,4 @@ afleveringen: 1
 - Bedrijf, gezondheid en huwelijk zijn oneindige spellen: je wint ze niet maar speelt ze door. Het is een fout er een eindige doelstelling op te plakken en steeds de doelpaal te verzetten. — [[0235 - The Man That Makes Millionaires How To Turn $1,000 Into $100 Million! Ale]] `01:01:09`
 
 ## Verwant
-[[Impulse control]], [[Autonomy]], [[Expectation]], [[Market selection]], [[Deliberate practice]], [[Offer]], [[Hedonic adaptation]], [[Empathy]], [[Sales]], [[Negative motivation]], [[Flow]], [[Capital]], [[Niche]], [[Resilience]], [[Input-output thinking]]
+[[Expectation]], [[Negative motivation]], [[Sales]], [[Hedonic adaptation]], [[Scarcity and urgency]], [[Impulse control]], [[Resilience]], [[Autonomy]], [[Leverage]], [[Skill stacking]], [[Value equation]], [[Deliberate practice]], [[Market selection]], [[Flow]], [[Niche]]

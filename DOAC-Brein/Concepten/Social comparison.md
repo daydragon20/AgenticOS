@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 16
+afleveringen: 17
 ---
 # Social comparison
 
-*Komt voor in 16 aflevering(en).*
+*Komt voor in 17 aflevering(en).*
 
 ## Hoe gasten het zien
 - Jaloezie ontstaat via vergelijking, wat aangeboren is; Instagram is een vergelijkingsmachine. — [[0060 - Lessons From 50 Of The Worlds Greatest Minds with Jake Humphrey]]
@@ -21,6 +21,7 @@ afleveringen: 16
 - Vergelijken met anderen maakt minder gelukkig, ook als je er goed uit komt. — [[0246 - 7 Life-changing Lessons From The Longest Ever Study On Health & Happiness]]
 - Zie andermans succes als bewijs dat het kan, in plaats van als reden voor haat. — [[0258 - The Money Expert From $0 to Millions In 2 Years Without Any Hard Work! Co]]
 - We vergelijken ons met anderen en passen ons aan nieuwe normen aan; een eigen baseline zonder indruk te willen maken is een groot voordeel. — [[0296 - The Savings Expert “Do Not Buy A House!”, How To Turn £100 Into £1.5m Wit]]
+- Mensen vergelijken hun relatie met geromantiseerde of op sociale media geshowde relaties, wat tot onrealistische verwachtingen leidt. — [[0352 - The Divorce Expert 86% of People Who Divorce Remarry! Why Sex Is Causing]]
 
 ## Advies
 - **Vergelijk je niet met mensen op hun huidige punt in de grafiek.** — Waar anderen nu zijn, kun je over vijf jaar naast staan. — [[0060 - Lessons From 50 Of The Worlds Greatest Minds with Jake Humphrey]] `50:09`
@@ -36,6 +37,7 @@ afleveringen: 16
 - **Stop met jezelf vergelijken met anderen.** — Vergelijking kost je vreugde en klopt niet met de werkelijkheid. — [[0179 - Mel C The Harsh Reality Of Being In The World’s Biggest Girl Band]] `1:11:48`
 - **Laat vergelijkingen met anderen los.** — Vergelijken maakt minder gelukkig, ook als het positief lijkt. — [[0246 - 7 Life-changing Lessons From The Longest Ever Study On Health & Happiness]] `21:53`
 - **Stop met proberen anderen te imponeren zodra je gesetteld bent.** — Niet hoeven imponeren is een bezit; pronken is puur verlies na het zoeken van een partner. — [[0296 - The Savings Expert “Do Not Buy A House!”, How To Turn £100 Into £1.5m Wit]] `23:12`
+- **Vergelijk je relatie met echte relaties en niet met een ideaalbeeld of sociale media.** — Een denkbeeldig ideaal wint altijd en maakt ontevreden. — [[0352 - The Divorce Expert 86% of People Who Divorce Remarry! Why Sex Is Causing]] `1:41:20`
 
 ## Inzichten
 - Jaloezie komt door vergelijking en is volgens Jake aangeboren. Hij ziet het leven als grafiek: ooit verdiende hij £6.000 per jaar, nu zit hij naast Gerrard en Ferdinand in de studio. Je weet niet waar de lijn naartoe gaat, dus maak je niet druk om waar anderen nu staan. — [[0060 - Lessons From 50 Of The Worlds Greatest Minds with Jake Humphrey]] `49:38`
@@ -75,6 +77,9 @@ afleveringen: 16
 - De waardevolste financiële vaardigheid is niet nodig hebben om anderen te imponeren; dat is een bezit van miljarden waard. Pronken is nuttig bij het zoeken van een partner, maar als je gesetteld bent is het puur verlies. — [[0296 - The Savings Expert “Do Not Buy A House!”, How To Turn £100 Into £1.5m Wit]] `23:43`
 - Buffett: succes is wanneer de mensen van wie je wilt dat ze van je houden ook echt van je houden. Voor Housel zijn dat vijf mensen (ouders, vrouw, kinderen); als zij van hem houden heeft hij 90% van zijn mogelijke geluk. — [[0296 - The Savings Expert “Do Not Buy A House!”, How To Turn £100 Into £1.5m Wit]] `24:45`
 - Mensen worden minder roekeloos en materialistisch naarmate ze meer geld hebben: je zoekt respect via wijsheid, liefde en succes in plaats van via spullen. — [[0296 - The Savings Expert “Do Not Buy A House!”, How To Turn £100 Into £1.5m Wit]] `28:23`
+- Mensen die hun relatie opvallend publiek als perfect tonen, zijn vaak minder gelukkig ('lege vaten maken het meeste lawaai'). Vergelijken met zulke gepolijste beelden maakt je eigen goede relatie onterecht ontevreden. Hetzelfde geldt voor rijkdom: wie veel toont heeft vaak schulden. — [[0352 - The Divorce Expert 86% of People Who Divorce Remarry! Why Sex Is Causing]] `39:29`
+- Cultuur is vijandig: partners afkraken ('de ouwe', 'happy wife happy life') leidt tot minachting. Sexton vergelijkt het met zijn oude hond: je gaat niet op zoek naar een puppy omdat hij ouder wordt; partners zouden zo ook behandeld moeten worden. — [[0352 - The Divorce Expert 86% of People Who Divorce Remarry! Why Sex Is Causing]] `53:02`
+- Vergelijk je partner niet met een denkbeeldige ideale partner: die wint altijd. Zelfs de romantische film Titanic is perfect omdat het eindigde voordat het kon mislukken. Laat een ongelukkig stel vertellen hoe ze elkaar ontmoetten: dan worden ze zachter. — [[0352 - The Divorce Expert 86% of People Who Divorce Remarry! Why Sex Is Causing]] `1:41:20`
 
 ## Verwant
-[[Authenticity]], [[Hedonic adaptation]], [[Relationships]], [[Depression]], [[Gratitude]], [[Social media]], [[Regret]], [[Resilience]], [[Communication]], [[Purpose]], [[Mental health]], [[Intrinsic motivation]], [[Happiness]], [[Parenting]], [[Identity]]
+[[Authenticity]], [[Relationships]], [[Communication]], [[Hedonic adaptation]], [[Depression]], [[Gratitude]], [[Resilience]], [[Regret]], [[Social media]], [[Mental health]], [[Mindfulness]], [[Purpose]], [[Intrinsic motivation]], [[Happiness]], [[Parenting]]

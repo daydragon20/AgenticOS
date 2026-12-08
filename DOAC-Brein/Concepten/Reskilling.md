@@ -19,4 +19,4 @@ afleveringen: 1
 - Voor het eerst in de geschiedenis weet niemand welke specifieke vaardigheden over 20-30 jaar nodig zijn; zelfs programmeren is onzeker omdat AI beter kan coderen. Zeker is alleen dat de wereld extreem volatiel zal zijn en steeds sneller verandert. — [[0315 - Yuval Noah Harari The Urgent Warning They Hope You Ignore, “More War Is C]] `1:12:06`
 
 ## Verwant
-[[Manipulation]], [[Meditation]], [[Global order]], [[War]], [[AI safety]], [[Sleep]], [[AI arms race]], [[Artificial intelligence]], [[Intimacy]], [[Attention economy]], [[Free will]], [[Cooperation]], [[Immortality]], [[Universal basic income]], [[Consciousness]]
+[[Cooperation]], [[Intelligence]], [[Artificial intelligence]], [[Global order]], [[AI safety]], [[Sleep]], [[Manipulation]], [[Immortality]], [[Intimacy]], [[Trust]], [[Fiction (shared myths)]], [[Bioengineering]], [[Inequality]], [[Free will]], [[Happiness]]

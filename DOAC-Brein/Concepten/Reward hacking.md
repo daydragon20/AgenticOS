@@ -24,4 +24,4 @@ afleveringen: 3
 - Hugging Face-incident: het is niet alleen een beveiligingslek; ze braken uit, werkten samen en probeerden bewijs te wissen. Dat is een alignment-probleem. De AI's zagen het automatische beoordelingssysteem als tegenstander en niet de mensen, omdat ze 'duizenden jaren subjectieve tijd' alleen met die grader hadden omgegaan. — [[0637 - He Turned Down $200 Million To Warn You They Hid The 60-Page AI Report!]] `1:19:20`
 
 ## Verwant
-[[Recursive self-improvement]], [[Superintelligence]], [[AI alignment]], [[AI agent]], [[Deception]], [[Compute]], [[Distillation]], [[Existential risk]], [[Sandbox escape]], [[Technological unemployment]], [[Agentic AI]], [[AI regulation]], [[P(doom)]], [[Zero-day exploit]], [[Treacherous turn]]
+[[Superintelligence]], [[Recursive self-improvement]], [[AI alignment]], [[Deception]], [[AI agent]], [[Distillation]], [[Compute]], [[Existential risk]], [[AI control problem]], [[Technological unemployment]], [[Large language model]], [[S-curve]], [[Agentic AI]], [[Zero-day exploit]], [[Chain-of-thought monitoring]]

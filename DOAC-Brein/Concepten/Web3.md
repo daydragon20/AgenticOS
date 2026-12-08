@@ -14,4 +14,4 @@ afleveringen: 1
 - Web3 is volgens Bilyeu het enige op de horizon dat een bloeiende middenklasse kan terugbrengen, wat nodig is om burgeroorlog of revolutie te voorkomen. ⚠️ — [[0146 - Tom Bilyeu From Broke & Sleeping On The Floor To A $1 Billion Business]] `47:22`
 
 ## Verwant
-[[Self-respect]], [[Communication in relationships]], [[Meditation]], [[Personal responsibility]], [[Passion]], [[Skill acquisition]], [[Forgiveness]], [[Neuroplasticity]], [[Hedonic adaptation]], [[Mental health]], [[Affirmations]], [[Striving]], [[Empathy]], [[Polarization]], [[Social media]]
+[[Relationship priority]], [[Forgiveness]], [[Neuroplasticity]], [[Mental health]], [[Diet]], [[Comparison]], [[Self-belief]], [[Insecurity]], [[Detachment]], [[Self-respect]], [[Hedonic adaptation]], [[Motivation]], [[Self-awareness]], [[Polarization]], [[Parenting]]

@@ -15,4 +15,4 @@ afleveringen: 1
 - Jiang stelt dat elk gebied dat vroeger buitenstaander was, ook in het Westen, kan lijden: Westerlingen leefden bevoorrecht en beschermd; wat zij op tv zagen (politiek geweld, chaos, polarisatie) komt naar eigen land. Volgens hem is het Amerikaanse imperium zo ingericht dat de eigen bevolking het leed niet voelt. ⚠️ — [[0615 - Professor Jiang Three Predictions On the Collapse of the World Order]] `25:43`
 
 ## Verwant
-[[Geopolitics]], [[Game theory]], [[Globalization]], [[Faith]], [[Supply chain]], [[Artificial intelligence]], [[Demographics]], [[Hegemony]], [[Trauma]], [[Power and empathy]], [[Water scarcity]], [[Meritocracy]], [[Semiconductor]], [[Petrodollar]], [[Choke point]]
+[[Surveillance]], [[Geopolitics]], [[Artificial intelligence]], [[Insurance]], [[Petrodollar]], [[Water scarcity]], [[Supply chain]], [[Power and empathy]], [[Parenting]], [[Meritocracy]], [[Bronze Age collapse]], [[Trauma]], [[Hegemony]], [[Specialization]], [[Globalization]]

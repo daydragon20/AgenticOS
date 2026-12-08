@@ -33,4 +33,4 @@ afleveringen: 4
 - Yampolskiy: een neuraal netwerk is een kunstmatig brein; net zoals we menselijk gedrag en hersenaandoeningen niet volledig begrijpen, begrijpen we dit niet. Alle menselijke veiligheidsproblemen (misdaad, motivatie) bestaan er ook, plus een vreemder systeem zonder lichaam of biologische grenzen. — [[0616 - Are We Racing Toward Human Extinction The AI Scientists Who Say We Must S]] `1:13:00`
 
 ## Verwant
-[[Open source]], [[Artificial intelligence]], [[Superintelligence]], [[Recursive self-improvement]], [[Agentic AI]], [[Geopolitics]], [[Omni-use technology]], [[Deepfake]], [[Scaling laws]], [[Autonomous weapons]], [[Cybersecurity]], [[Radical abundance]], [[Unemployment]], [[Transhumanism]], [[Short-termism]]
+[[Artificial intelligence]], [[Superintelligence]], [[Open source]], [[Recursive self-improvement]], [[Agentic AI]], [[Transhumanism]], [[Race condition]], [[Mutually assured destruction]], [[Geopolitics]], [[Pessimism aversion trap]], [[Nation state]], [[Energy]], [[Short-termism]], [[Unemployment]], [[Scaling laws]]

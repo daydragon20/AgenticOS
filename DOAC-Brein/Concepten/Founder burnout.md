@@ -14,4 +14,4 @@ afleveringen: 1
 - Ze droeg verantwoordelijkheid voor haar zoon, haar huis (zij was de hoofdverdiener), duizenden kleine bedrijven (voor de helft hun enige inkomen) en haar personeel; dat gaf een zwaarte waardoor ze 'grijs' werd. — [[0092 - NotOnTheHighStreet.com Founder Rapid Success Lead To My Darkest Days Holl]] `54:17`
 
 ## Verwant
-[[Persistence]], [[Purpose]], [[Identity]], [[Good life business]], [[Curation]], [[Therapy]], [[Grief]], [[Female founders]], [[Hiring]], [[Gratitude]], [[Creativity]], [[Leadership]], [[Dyslexia]], [[Startup funding]], [[Authenticity]]
+[[Good life business]], [[Dyslexia]], [[Naivety]], [[Purpose]], [[Grief]], [[Optimism]], [[Service]], [[Authenticity]], [[Startup funding]], [[Creativity]], [[Leadership]], [[Business plan]], [[Imposter syndrome]], [[Work-life balance]], [[Venture capital]]

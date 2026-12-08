@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 15
+afleveringen: 20
 ---
 # Active listening
 
-*Komt voor in 15 aflevering(en).*
+*Komt voor in 20 aflevering(en).*
 
 ## Hoe gasten het zien
 - Echt begrijpen is meer dan luisteren: je zegt letterlijk dat je de ander gehoord hebt in plaats van je tegenargument voor te bereiden. — [[0105 - Patrice Evra Learning How To Cry Saved My Life]]
@@ -20,6 +20,11 @@ afleveringen: 15
 - Eerst vragen stellen en luisteren bouwt vertrouwen en levert informatie in plaats van macht af te staan. — [[0277 - The Body Language Expert 4 Body Language Tricks That Will Make Them Love]]
 - Luisteren zonder te willen oplossen, onduidelijkheden benoemen zonder te beschuldigen, tot het echte probleem gespecificeerd is. — [[0301 - Doctor Jordan Peterson The NUMBER ONE Reason For Divorce! & The One Small]]
 - Reflexief luisteren: de kern van wat iemand zegt in andere woorden terugzeggen, zonder advies of eigen anekdotes. — [[0311 - The Love Expert We've Built A Loveless Society & It's Making Us Depressed]]
+- Reageren in plaats van reactief zijn; een vaardigheid met grote relatie- en levensrendement. — [[0321 - Paul Brunson The 7030 Body Shape Is Scientifically The Most Sexy, The ONE]]
+- Vragen stellen, luisteren en bevestigen zodat de ander zich gehoord voelt en meer deelt. — [[0330 - CIA Spy Leave The USA Before 2030!, Why You Shouldn't Trust Your Gut!, I]]
+- Luisteren zonder te onderbreken, samenvatten en valideren; werkt niet als de ander in verwijten spreekt. — [[0337 - The Gottman Doctors Women Tend to Be More Unhappily Married, 96% Of Non-C]]
+- Wie minder praat en meer luistert, leert de waarden en motieven van de ander kennen en heeft daardoor de controle; de gast noemt het een mythe dat de prater de macht heeft. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]]
+- Luisteren is een leerbare vaardigheid; Sinek bleek een slechte luisteraar bij vrienden en collega's. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]]
 - Luistercues zoals knikken, hoofdkanteling, voorover leunen en de lower lid flex. — [[0614 - Vanessa Van Edwards The Conversation Habit That Makes Smart People Unlika]]
 
 ## Advies
@@ -50,6 +55,13 @@ afleveringen: 15
 - **Laat je partner haar volledige lijst zorgen uitspreken zonder in te grijpen.** — De meeste zorgen blijken niet echt zodra ze op tafel liggen en je krijgt de echte signalen. — [[0301 - Doctor Jordan Peterson The NUMBER ONE Reason For Divorce! & The One Small]] `20:47`
 - **Plan minimaal 90 minuten per week om naar je partner te luisteren en het huishouden te besturen.** — Anders stapelt het zich op, komt het op verkeerde momenten boven en luister je uiteindelijk in de scheidingsrechtbank. — [[0301 - Doctor Jordan Peterson The NUMBER ONE Reason For Divorce! & The One Small]] `40:35`
 - **Beoefen reflexief luisteren.** — De ander voelt zich gehoord en begrijpt zichzelf beter; verveling in relaties komt van niet-luisteren. — [[0311 - The Love Expert We've Built A Loveless Society & It's Making Us Depressed]] `53:22`
+- **Zie relatiewerk als vaardigheden opbouwen.** — Het voelt dan niet als last en levert gezondheid, geluk en inkomen. — [[0321 - Paul Brunson The 7030 Body Shape Is Scientifically The Most Sexy, The ONE]] `28:36`
+- **Oefen actief luisteren en reageren in plaats van reageren op impuls.** — Kleine aanpassingen geven rendement in geluk, stress, levensduur en inkomen. — [[0321 - Paul Brunson The 7030 Body Shape Is Scientifically The Most Sexy, The ONE]] `1:07:49`
+- **Stel vragen en bevestig in plaats van zelf het meeste te praten.** — Wie vraagt bepaalt de richting; de ander voelt zich gehoord en deelt meer. — [[0330 - CIA Spy Leave The USA Before 2030!, Why You Shouldn't Trust Your Gut!, I]] `1:22:30`
+- **Stop met wat je doet en luister als je partner zegt dat ze moet praten.** — Het kalmeert jou, laat je partner zich belangrijk voelen en zet je in een luisterstand. — [[0337 - The Gottman Doctors Women Tend to Be More Unhappily Married, 96% Of Non-C]] `20:54`
+- **Praat minder en stel vragen om de motivatie van de ander te achterhalen.** — Wie praat, geeft macht weg; met die kennis spreek je hem later gericht aan. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]] `11:27`
+- **Leer menselijke vaardigheden in je organisatie en vraag niet naar ROI.** — Verbetert productiviteit, betrokkenheid, innovatie en welzijn. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `1:34:30`
+- **Corrigeer in een emotionele discussie niet de feiten van je partner.** — Data hoort bij data, emotie bij emotie. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `1:43:20`
 - **Let op non-verbale cues dat de ander een beurt wil.** — Het zijn subtiele signalen dat je te veel praat. — [[0614 - Vanessa Van Edwards The Conversation Habit That Makes Smart People Unlika]] `45:55`
 - **Toon luistercues.** — Het signaleert warmte en competentie en maakt je dynamischer in het gesprek. — [[0614 - Vanessa Van Edwards The Conversation Habit That Makes Smart People Unlika]] `2:16:59`
 
@@ -93,6 +105,23 @@ afleveringen: 15
 - Je moet ongeveer 90 minuten per week naar je vrouw luisteren; niet luisteren stapelt zich op en je luistert uiteindelijk in de scheidingsrechtbank. Door te luisteren kom je tot vrede en tot spel. — [[0301 - Doctor Jordan Peterson The NUMBER ONE Reason For Divorce! & The One Small]] `40:35`
 - Verveling in relaties ontstaat als mensen ophouden te luisteren. De meeste mensen zijn nooit echt beluisterd; er zijn cursussen voor spreken maar weinig voor luisteren. — [[0311 - The Love Expert We've Built A Loveless Society & It's Making Us Depressed]] `52:50`
 - Een volwassene reageerde op een huilend kind dat zei dat de vakantieplek stonk en dat het naar huis wilde met 'doe niet zo gek, vakantie is leuk'. Het kind zei eigenlijk: ik heb een slechte dag, help me. We willen niet horen dat het goed is maar dat de ander begrijpt dat het slecht gaat. — [[0311 - The Love Expert We've Built A Loveless Society & It's Making Us Depressed]] `54:55`
+- Een relatie is niet het eindpunt maar het begin van het werk; media en Disney-verhalen doen alsof het werk stopt zodra je iemand vindt. Zie het werk als het opdoen van overdraagbare vaardigheden. — [[0321 - Paul Brunson The 7030 Body Shape Is Scientifically The Most Sexy, The ONE]] `24:27`
+- Liegen leren begint met mensen werven die al goede leugenaars zijn. Slechte leugenaars praten veel en doen veel beweringen; goede leugenaars praten weinig en stellen vragen, waardoor ze weinig prijsgeven en interessant lijken. — [[0330 - CIA Spy Leave The USA Before 2030!, Why You Shouldn't Trust Your Gut!, I]] `39:25`
+- Emotioneel spiegelen werkt alleen als de ander het niet merkt: spiegel net genoeg tot de ander jou gaat spiegelen, dan heb jij de controle. Open daarna 'ramen' (echte, vage kwetsbaarheid) in plaats van 'deuren' (nieuw onderwerp) zodat de ander er zelf doorheen kan. — [[0330 - CIA Spy Leave The USA Before 2030!, Why You Shouldn't Trust Your Gut!, I]] `1:19:55`
+- Wie vragen stelt bepaalt de richting en heeft de controle in een gesprek; wie het meeste praat voelt zich in controle maar is het niet. De ander voelt zich gehoord en gevalideerd, en verkoopt zichzelf. — [[0330 - CIA Spy Leave The USA Before 2030!, Why You Shouldn't Trust Your Gut!, I]] `1:25:07`
+- Zijn bedrijf groeide 300% per jaar de laatste 3 jaar doordat mensen willen worden gehoord, bevestigd en gevalideerd, en dat proces is te automatiseren in marketing. ⚠️ — [[0330 - CIA Spy Leave The USA Before 2030!, Why You Shouldn't Trust Your Gut!, I]] `1:26:08`
+- Verkopers praten te veel over productvoordelen; wat klanten willen is een oplossing en iemand die helpt, en dat is de persoon die vragen stelt. — [[0330 - CIA Spy Leave The USA Before 2030!, Why You Shouldn't Trust Your Gut!, I]] `1:26:40`
+- Een goede relatie vraagt geen enorme inspanning of technieken als actief luisteren; het zit in kleine bids voor verbinding die gehoord worden. — [[0337 - The Gottman Doctors Women Tend to Be More Unhappily Married, 96% Of Non-C]] `15:38`
+- Klassieke relatietherapie faalt (35-50% succes volgens Steven) omdat therapeuten vaak niet beoordelen wat goed gaat, en luisteren eisen zonder het verwijtende taalgebruik te begrenzen. ⚠️ — [[0337 - The Gottman Doctors Women Tend to Be More Unhappily Married, 96% Of Non-C]] `33:01`
+- Niemand kan empathie opbrengen voor beledigingen; je moet de spreker leren zijn gevoel en behoefte te beschrijven in plaats van de ander. — [[0337 - The Gottman Doctors Women Tend to Be More Unhappily Married, 96% Of Non-C]] `34:36`
+- Aantekeningen maken tijdens het luisteren kalmeert (verplaatst het van emotie naar intellect) en laat je partner zich waardevol voelen. — [[0337 - The Gottman Doctors Women Tend to Be More Unhappily Married, 96% Of Non-C]] `01:08:51`
+- Wie veel praat geeft informatie weg en verliest controle; de luisteraar leert de waarden en overtuigingen van de ander kennen. Het idee dat de prater de macht heeft noemt de gast een mythe. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]] `11:27`
+- Als je mensen genoeg ruimte geeft, onthullen ze zichzelf; het is dus beter stil te blijven en vragen te stellen dan zelf te vertellen. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]] `12:30`
+- Wil je een band opbouwen, laat de ander vertellen wat hij denkt en ga uit van zijn kijk op de wereld in plaats van die van jou; je meningen doen er niet toe. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]] `14:34`
+- Oordelen jaagt informatie weg: mensen filteren, sluiten zich af of houden zich in. Daarom bleef de gast in verhoorkamers non-judgmental, ook bij zware misdrijven, omdat haar doel informatie was. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]] `16:06`
+- Als je de dommerik van de kamer bent, wees er dan blij mee: je kunt luisteren en leren, en je hoeft niet te doen alsof je alles weet. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]] `1:24:04`
+- Menselijke vaardigheden (luisteren, ruimte houden, moeilijke gesprekken, feedback, confrontatie) zijn leerbaar door iedereen, net als fietsen; bedrijven moeten ze leren en niet naar ROI vragen. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `1:34:30`
+- Sinek bleek een uitstekende luisteraar voor vreemden maar slecht met vrienden en collega's; een luisterklas leerde hem dat. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `1:41:47`
 - Mensen zonder zelf in de gaten te hebben tonen non-verbale cues voor een beurt: een open mond ('open fish'); het ontbreken van wow of opgetrokken wenkbrauwen en wegkijken betekent dat de ander afhaakt. — [[0614 - Vanessa Van Edwards The Conversation Habit That Makes Smart People Unlika]] `45:55`
 - Luistercues zijn warmte-signalen: knikken (let op cultuur, India, Bulgarije en Pakistan verschillen), hoofd kantelen (universeel warm), leunen (warm en competent) en de lower lid flex (intense focus, geen goed of slecht). — [[0614 - Vanessa Van Edwards The Conversation Habit That Makes Smart People Unlika]] `2:16:28`
 
@@ -105,6 +134,8 @@ afleveringen: 15
 - **Voorbereiding op een belangrijk gesprek met effective presence**: Neem een paar ademhalingen voor de kamer → Stel de intentie: menselijk verbinden en van dienst zijn → Maak je los van uitkomst en transactie → Wees nieuwsgierig naar wat uniek is aan de ander → Zeg oprecht wat je fascineert en luister actief — [[0273 - How I Manipulated The World's Richest Men “They Lost $100 Million In One]] `19:14`
 - **Gesprek bij relatieconflict**: Spreek vooraf een moment af, niet bij honger of vermoeidheid → Laat de ander alle zorgen uitspreken zonder te onderbreken → Stel vragen tot het probleem gespecificeerd is → Vraag wat de ander wil dat je zegt en probeer het → Onderhandel een nieuwe aanpak en straf eerste pogingen niet — [[0301 - Doctor Jordan Peterson The NUMBER ONE Reason For Divorce! & The One Small]] `49:24`
 - **Reflexief luisteren**: Laat de ander uitpraten zonder te onderbreken → Geef geen advies en vertel geen eigen verhaal → Herhaal de kern in andere woorden ('ik hoor dat...') → Haast de ander niet en laat ruimte — [[0311 - The Love Expert We've Built A Loveless Society & It's Making Us Depressed]] `53:22`
+- **Two-in-one gesprekstechniek**: Laat de ander een onderwerp aandragen. → Stel een vervolgvraag. → Stel een tweede vervolgvraag. → Geef een bevestigende uitspraak (liefst met een eigen korte herkenbare ervaring) en stop daar. → Herhaal de cyclus: vraag, vraag, bevestig. — [[0330 - CIA Spy Leave The USA Before 2030!, Why You Shouldn't Trust Your Gut!, I]] `1:23:01`
+- **Leer menselijke vaardigheden op het werk**: Erken dat je vaardigheid ontbreekt → Zoek boeken, TED-talks en klassen → Zeg tegen je team dat je oefent → Vraag feedback en oefen — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `1:39:42`
 
 ## Verwant
-[[Resilience]], [[Identity]], [[Leadership]], [[Curiosity]], [[Trauma]], [[Purpose]], [[Confidence]], [[Emotional intelligence]], [[Honesty]], [[Trust]], [[Growth mindset]], [[Conflict resolution]], [[Negotiation]], [[Empathy]], [[Parenting]]
+[[Leadership]], [[Resilience]], [[Trust]], [[Identity]], [[Conflict resolution]], [[Trauma]], [[Parenting]], [[Growth mindset]], [[Confidence]], [[Emotional intelligence]], [[Curiosity]], [[Loneliness]], [[Communication]], [[Empathy]], [[Attachment style]]

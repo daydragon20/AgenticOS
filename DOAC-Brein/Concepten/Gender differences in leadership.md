@@ -15,4 +15,4 @@ afleveringen: 1
 - Een vriendin heeft de theorie dat mannen betere ondernemers zijn doordat jongens jong leren risico te nemen en afgewezen te worden (de prom vragen); swipen online haalt dat oefenen voor iedereen weg. ⚠️ — [[0176 - Simon Sinek The Advice Young People NEED To Hear]] `1:25:44`
 
 ## Verwant
-[[Why]], [[Infinite game]], [[Monogamy]], [[Accountability]], [[Fear]], [[Vulnerability]], [[Quiet quitting]], [[Listening]], [[Leadership]], [[Career]], [[Maslow's hierarchy of needs]], [[Expectation management]], [[Honesty]], [[Trauma]], [[Work culture]]
+[[Salary negotiation]], [[Jealousy]], [[Holding space]], [[Quiet quitting]], [[Feedback]], [[Individualism]], [[Service]], [[Communication]], [[Human skills]], [[Work culture]], [[Leadership]], [[Career]], [[Fear]], [[Trauma]], [[Resilience]]

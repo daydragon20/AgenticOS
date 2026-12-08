@@ -19,4 +19,4 @@ afleveringen: 1
 - **Basisalgoritme voor financiële zekerheid**: Focus: kies iets waar je goed in bent met >90% werkgelegenheid en waarvoor mensen betalen → Investeer ongeveer 10.000 uur en zet door → Leef onder je stand zoals een stoïcijn → Beleg minstens twee derde in goedkope indexfondsen en diversifieer → Handel niet en laat tijd werken — [[0286 - The Relationships Professor “This Is An Emergency!” The Number Of Men Hav]] `36:30`
 
 ## Verwant
-[[Education system]], [[Dating]], [[Online dating]], [[Hypergamy]], [[Accountability]], [[Compound interest]], [[Attraction]], [[Purpose]], [[Culture]], [[Alcohol]], [[Pornography]], [[Deaths of despair]], [[Workplace relationships]], [[Time management]], [[Mental health]]
+[[Self-improvement]], [[Culture]], [[Alcohol]], [[Mental health]], [[Online dating]], [[Suicide]], [[Vocational training]], [[Relationships]], [[Purpose]], [[Misinformation]], [[Exercise]], [[Loneliness]], [[Artificial intelligence]], [[Gender]], [[Status signaling]]

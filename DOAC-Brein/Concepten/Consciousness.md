@@ -65,4 +65,4 @@ afleveringen: 9
 - Kerr gelooft niet dat we fysiek doorgaan, maar ziet aanwijzingen voor een soort collectief bewustzijn: wie ons onvoorwaardelijk liefhad, wordt aanwezig als we ons lichaam verlaten. ⚠️ — [[0625 - What Do 1,500 Dying Patients Reveal About Love, Regret & The Afterlife]] `48:03`
 
 ## Verwant
-[[Meditation]], [[Sleep]], [[Artificial intelligence]], [[Trauma]], [[Happiness]], [[Meaning of life]], [[Mental health]], [[Psychedelics]], [[Creativity]], [[Gratitude]], [[Spirituality]], [[Addiction]], [[Awe]], [[Depression]], [[Curiosity]]
+[[Sleep]], [[Meditation]], [[Artificial intelligence]], [[Trauma]], [[Happiness]], [[Meaning of life]], [[Psychedelics]], [[Mental health]], [[Creativity]], [[Awe]], [[Depression]], [[Gratitude]], [[Addiction]], [[Curiosity]], [[Spirituality]]

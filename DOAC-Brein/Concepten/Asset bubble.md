@@ -30,4 +30,4 @@ afleveringen: 2
 - Een recessie door een AI-bubbelpop is niet hetzelfde als een financiële crisis: banken zijn beter gereguleerd en minder gehefboomd, dus de pijn is recessie en baanverlies, niet het verlies van spaargeld. — [[0635 - Financial Crash Expert Biggest Money Mistake You'll Make, Everyone Gets T]] `29:25`
 
 ## Verwant
-[[Cryptocurrency]], [[Artificial intelligence]], [[Real estate]], [[Microplastics]], [[Bond]], [[Pesticide]], [[Momentum]], [[Social media]], [[Fertility]], [[Birth rate]], [[Diversification]], [[AI alignment]], [[Endocrine disruptor]], [[Resilience]], [[Extrapolation]]
+[[Real estate]], [[Artificial intelligence]], [[Cryptocurrency]], [[Market efficiency]], [[Fertility]], [[Tragedy of the commons]], [[Endocrine disruptor]], [[Bond]], [[Emerging markets]], [[Pesticide]], [[Resilience]], [[Extrapolation]], [[Diversification]], [[Microplastics]], [[Value investing]]

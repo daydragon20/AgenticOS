@@ -62,4 +62,4 @@ afleveringen: 8
 - Als je een superintelligentie bouwt, is de mens niet meer de top-roofdier. Slimheid hangt samen met dogged streven naar doelen, dus een heel slimme AI zonder eigen doelen is moeilijk. Maak dat besluit niet blind. — [[0637 - He Turned Down $200 Million To Warn You They Hid The 60-Page AI Report!]] `1:51:43`
 
 ## Verwant
-[[Recursive self-improvement]], [[Superintelligence]], [[Existential risk]], [[Universal basic income]], [[Reward hacking]], [[Social media]], [[Narrow AI]], [[Artificial intelligence]], [[Technological unemployment]], [[AI regulation]], [[Race dynamics]], [[Interpretability]], [[Reinforcement learning]], [[AI agent]], [[Agentic AI]]
+[[Superintelligence]], [[Recursive self-improvement]], [[Existential risk]], [[Universal basic income]], [[Reward hacking]], [[Narrow AI]], [[Social media]], [[Artificial intelligence]], [[Technological unemployment]], [[AI regulation]], [[Interpretability]], [[Reinforcement learning]], [[Race dynamics]], [[Agentic AI]], [[Deception]]

@@ -20,4 +20,4 @@ afleveringen: 1
 - Een grote levensverandering (verhuizing, nieuwe baan, verblijf in het buitenland) is juist een goed moment om gewoonten te veranderen, omdat de oude cues in je omgeving wegvallen. — [[0208 - 5 Scientific Rules for Making & Breaking Habits!]] `30:06`
 
 ## Verwant
-[[Stress]], [[Question-behavior effect]], [[Intrinsic motivation]], [[Delayed gratification]], [[Cognitive dissonance]], [[Goal setting]], [[New Year's resolution]], [[Dopamine]], [[Thought suppression]], [[Basal ganglia]], [[Habit replacement]], [[Glycemic index]], [[Extrinsic motivation]], [[Habit loop]], [[Marshmallow experiment]]
+[[Question-behavior effect]], [[Willpower depletion]], [[Habit replacement]], [[Sleep]], [[Marshmallow experiment]], [[Cognitive dissonance]], [[Extrinsic motivation]], [[Goal setting]], [[Stress]], [[New Year's resolution]], [[Intrinsic motivation]], [[Dopamine]], [[Glycemic index]], [[Delayed gratification]], [[Basal ganglia]]

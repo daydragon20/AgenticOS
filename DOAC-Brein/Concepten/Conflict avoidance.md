@@ -14,4 +14,4 @@ afleveringen: 1
 - 'Fixing' (niet willen dat iemand verdrietig is) ondermijnt communicatie: een kind dat niet hoorde dat het baby'tje doodgeboren was, leerde dat mensen niet eerlijk zijn. — [[0180 - The Speaking Expert How To Speak So Everyone Hears You Julian Treasure]] `1:01:29`
 
 ## Verwant
-[[Open-plan office]], [[Marketing]], [[Listening]], [[Prosody]], [[Gratitude]], [[Confidence]], [[Judgment]], [[Breathing practice]], [[Active listening]], [[Empathy]], [[Echo chamber]], [[Validation]], [[Authenticity]], [[Sound design]], [[Need to be right]]
+[[Sound design]], [[Public speaking]], [[Validation]], [[Communication]], [[Acceptance]], [[Prosody]], [[Audio branding]], [[Open-plan office]], [[Authenticity]], [[Parenting]], [[Storytelling]], [[Values]], [[Echo chamber]], [[Resilience]], [[Confidence]]

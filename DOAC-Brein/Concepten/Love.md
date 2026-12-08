@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 7
+afleveringen: 9
 ---
 # Love
 
-*Komt voor in 7 aflevering(en).*
+*Komt voor in 9 aflevering(en).*
 
 ## Hoe gasten het zien
 - Aria definieert liefde als het bevorderen van de emotionele en spirituele groei van een ander. — [[0057 - E56 She Cheated On Me and Thats Not All - with Dr. Aria]]
@@ -12,11 +12,15 @@ afleveringen: 7
 - Rowe's eerste liefde, Nancy, bleef trouw en werd later zijn vrouw. — [[0194 - The Man Wrongfully Convicted Of A Murder He Didn’t Commit Raphael Rowe]]
 - Wie liefde vergroot vergroot spiritualiteit; het is een ervaring die iedereen kent. — [[0276 - Rainn Wilson I was so unhappy during The Office! (Dwight Schrute)]]
 - Liefde is een vaardigheid die geleerd moet worden, geen emotie die je alleen voelt. — [[0311 - The Love Expert We've Built A Loveless Society & It's Making Us Depressed]]
+- Partnerkeuze als binnenwerk: eerst jezelf kennen en ontwikkelen, dan herken je een gezonde partner. — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]]
+- Liefde is een emotie, een werkwoord en een economie; voor Sexton is liefde essentieel ondanks de vergankelijkheid. — [[0352 - The Divorce Expert 86% of People Who Divorce Remarry! Why Sex Is Causing]]
 
 ## Advies
 - **Toets elke dag of je gelukkig bent met deze persoon vandaag, in plaats van een levenslange belofte.** — Verandering is constant; een eeuwige garantie is niet te geven. — [[0057 - E56 She Cheated On Me and Thats Not All - with Dr. Aria]] `01:13:26`
 - **Richt je op liefde als je met spiritualiteit worstelt.** — Iedereen wil meer liefde; meer liefde is hetzelfde als meer spiritualiteit. — [[0276 - Rainn Wilson I was so unhappy during The Office! (Dwight Schrute)]] `42:38`
 - **Leer te plagen met genegenheid.** — Het zet ergernis om in begripvolle tederheid. — [[0311 - The Love Expert We've Built A Loveless Society & It's Making Us Depressed]] `50:45`
+- **Werk eerst aan jezelf voordat je een partner zoekt, en begin pas een relatie als je redelijk zeker bent.** — Dating is een intern karwei; werk aan jezelf en de passende persoon verschijnt. — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `2:24:37`
+- **Beschouw relaties als hoofdstukken en vraag wat je ervan leerde.** — Een einde betekent niet dat het mislukt was. — [[0352 - The Divorce Expert 86% of People Who Divorce Remarry! Why Sex Is Causing]] `1:39:15`
 
 ## Inzichten
 - Zijn eerste zorg was het welzijn van zijn vrouw. Hij was gewend haar geluk gelijk te stellen aan het zijne. Dat loslaten bleef het moeilijkste. — [[0057 - E56 She Cheated On Me and Thats Not All - with Dr. Aria]] `10:57`
@@ -37,7 +41,17 @@ afleveringen: 7
 - Volledige eerlijkheid over alles is mooi maar utopisch; liefde vraagt niet je partner steeds te confronteren met je twijfels en ontrouwe gedachten. De gast pleit niet voor leugens maar voor editen uit liefde, zoals een ouder ook niet alles deelt met een kind. ⚠️ — [[0311 - The Love Expert We've Built A Loveless Society & It's Making Us Depressed]] `40:54`
 - Humor en liefdevol plagen zetten ergernis om in tedere acceptatie ('je bent een lief idioot'); de seksuele uitdaging verschuiven van tragedie naar komedie is een grote prestatie. — [[0311 - The Love Expert We've Built A Loveless Society & It's Making Us Depressed]] `50:45`
 - Een brein in nood heeft een ander brein nodig, als kalibratie. Volgens de gast heeft alle psychische ziekte ergens een tekort aan liefde of ervaring van wreedheid als oorzaak, en genezing komt altijd via een ervaring van liefde (vriend, therapeut, professional). ⚠️ — [[0311 - The Love Expert We've Built A Loveless Society & It's Making Us Depressed]] `1:18:47`
+- Zorgen verander je in zekerheid: toen zijn moeder viel, vloog Mo naar Caïro en zei dat hij van haar hield, in plaats van zijn hersencycli aan zorgen te besteden. Bij een zieke naaste: ga ervan uit dat ze sterven en leef je liefde nu; de enige zekerheid is dat ze nu nog hier zijn. — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `2:13:43`
+- Het Westerse relatiemodel gaat ervan uit dat langer wachten betere informatie geeft, maar dat maakt de ander verantwoordelijk voor je geluk. Mo verschuift de mindset van 'ik kijk of het werkt' naar 'ik begin alleen als ik met redelijke overtuiging weet dat het waarschijnlijk gaat werken' (voor mannen en vrouwen). ⚠️ — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `2:17:18`
+- Je date je potentieel: je denkt dat de ander je beter kan maken, maar dat kan alleen jijzelf; als je klaar bent is liefde makkelijk. Als je weet wat je wilt en je hebt aan jezelf gewerkt, is liefde vinden veel makkelijker dan met een machinegeweer schieten. — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `2:19:24`
+- Mo berekende dat de vrouw die hij zocht, bij zijn criteria, 1 op 8.737.000 was en hij trouwde Hannah na 48 dagen (hij vroeg haar op dag 3 ten huwelijk). Hij stelt dat dit geen aanbeveling voor anderen is. ⚠️ — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `2:23:04`
+- Een romantische relatie bestaat uit meer dan liefde: Mo's lijstje 'PP rfcs': partnership, passion, romance, friendship, companionship, tenderness, support. Als het romantische deel niet werkt hoeven de andere delen niet te eindigen; hij is nog dagelijks dankbaar en in contact met zijn ex-vrouw na 27 jaar samen. — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `2:46:27`
+- Liefde is geleend en niet permanent gegeven: je verliest steeds wat je liefhebt. Bewustzijn van die vergankelijkheid versterkt de waardering, zoals je gezondheid het meest voelt in aanwezigheid van ziekte. — [[0352 - The Divorce Expert 86% of People Who Divorce Remarry! Why Sex Is Causing]] `1:25:19`
+- Dapper liefhebben betekent toegeven dat het pijn doet; Sextons nieuwe hond na het verlies van zijn vorige leerde hem dat hij oneindig veel liefde heeft, ongeacht verlies. — [[0352 - The Divorce Expert 86% of People Who Divorce Remarry! Why Sex Is Causing]] `1:33:35`
+- Het soulmate-idee is slecht voor mensen: het suggereert dat een ontevreden gevoel betekent dat je de verkeerde koos, terwijl je vermoedelijk met veel mensen gelukkig had kunnen zijn. Kijk naar relaties als hoofdstukken: werd je er een beter mens van? ⚠️ — [[0352 - The Divorce Expert 86% of People Who Divorce Remarry! Why Sex Is Causing]] `1:37:43`
+- Je kunt vreemdgaan en toch van je partner houden: Sexton ziet mensen die uitwendig toegewijd lijken en toch affaires hebben. Hij vergelijkt het met een cheat meal. ⚠️ — [[0352 - The Divorce Expert 86% of People Who Divorce Remarry! Why Sex Is Causing]] `2:02:38`
+- Sexton definieert ware liefde via een pizza-herinnering van zijn vader: het gaat niet om opoffering maar om de vreugde van de ander die jou meer vervult dan zelf het stuk eten. — [[0352 - The Divorce Expert 86% of People Who Divorce Remarry! Why Sex Is Causing]] `2:15:08`
 - Liefde is volgens hem datgene waarvoor je bereid bent te sterven; voor hem is dat zijn gezin. — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]] `1:37:37`
 
 ## Verwant
-[[Mental health]], [[Childhood trauma]], [[Addiction]], [[Ego]], [[Mindfulness]], [[Forgiveness]], [[Intimacy]], [[Resilience]], [[Purpose]], [[Therapy]], [[Psychedelics]], [[Entrepreneurship]], [[Work-life balance]], [[Marriage]], [[Authenticity]]
+[[Mindfulness]], [[Resilience]], [[Mental health]], [[Purpose]], [[Childhood trauma]], [[Entrepreneurship]], [[Addiction]], [[Forgiveness]], [[Ego]], [[Grief]], [[Intimacy]], [[Marriage]], [[Psychedelics]], [[Relationships]], [[Communication]]

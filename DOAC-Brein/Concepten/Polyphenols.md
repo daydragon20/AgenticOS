@@ -26,4 +26,4 @@ afleveringen: 2
 - **Tanzi/Ornish-leefstijlprogramma bij Alzheimer of MCI**: Meer bewegen. → Plantaardiger Mediterraan eten, rijk aan polyfenolen en goede vetten. → Stress verminderen. → Een uur per dag mediteren. → Sociale interactie stimuleren. → Duur van het onderzoek: 20 weken, 51 deelnemers. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `1:34:16`
 
 ## Verwant
-[[Ultra-processed food]], [[Ketogenic diet]], [[Gut microbiome]], [[Exercise]], [[Intermittent fasting]], [[Artificial sweetener]], [[Plant diversity]], [[Coffee]], [[Vitamin supplement]], [[Probiotics]], [[Gut-brain axis]], [[Circadian rhythm]], [[Glucose spike]], [[Food industry lobbying]], [[Fermented food]]
+[[Exercise]], [[Ketogenic diet]], [[Gut microbiome]], [[Ultra-processed food]], [[Gut-brain axis]], [[Circadian rhythm]], [[Artificial sweetener]], [[Glucose spike]], [[Epidemiology]], [[Gluten intolerance]], [[Sugar]], [[Fermented food]], [[Vitamin supplement]], [[Coffee]], [[Food industry lobbying]]

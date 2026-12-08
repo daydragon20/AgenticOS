@@ -1,14 +1,15 @@
 ---
 type: concept
-afleveringen: 2
+afleveringen: 4
 ---
 # Autoimmune disease
 
-*Komt voor in 2 aflevering(en).*
+*Komt voor in 4 aflevering(en).*
 
 ## Hoe gasten het zien
 - Chronische sympathische stand en ontsteking door slechte ademhaling kan autoimmuunproblemen uitlokken. — [[0279 - The Breathing Expert Breathing Through Your Mouth Can Cause ADHD, Diabete]]
 - Ziekten waarbij het immuunsysteem het eigen lichaam aanvalt; 80% komt voor bij vrouwen en volgens Maté verband houdt met onderdrukking van boosheid en overmatig zorgen. — [[0289 - Doctor Gabor Mate I Regret My Interview With Prince Harry! The Shocking L]]
+- Aandoeningen waarbij het immuunsysteem zichzelf aanvalt; Hof ziet potentieel van de methode, onbewezen in grote studies. — [[0362 - Wim Hof They’re Lying To You About Disease & Inflammation!]]
 
 ## Inzichten
 - Chronisch gebogen en oppervlakkig ademen geeft ontsteking en ontregeling van het zenuwstelsel in de sympathische stand, wat autoimmuunproblemen kan uitlokken. — [[0279 - The Breathing Expert Breathing Through Your Mouth Can Cause ADHD, Diabete]] `14:07`
@@ -16,6 +17,7 @@ afleveringen: 2
 - Als een vrouw zich niet kan laten gelden, wordt ze volgens Maté ziek (auto-immuunziekten, kanker) of antidepressiva-gebruiker, terwijl de man op zoek gaat naar een jongere 'moeder'. Het lichaam zegt nee voor haar. ⚠️ — [[0289 - Doctor Gabor Mate I Regret My Interview With Prince Harry! The Shocking L]] `32:46`
 - Sheryl Crow zei na haar borstkanker dat ze altijd had geprobeerd anderen te pleasen en nu niet meer luisterde naar de stemmen die zeiden dat ze fout was; Maté ziet people pleasers als mensen die authenticiteit opgaven als overlevingsstrategie. — [[0289 - Doctor Gabor Mate I Regret My Interview With Prince Harry! The Shocking L]] `43:41`
 - Maté zag bij een groep van ca. 25 MS-patiënten in Vancouver dat ze zich herkenden als nee-onkundige people pleasers; één vrouw kon niet eens nee zeggen op het verzoek om $100 te geven. Jean-Martin Charcot beschreef MS in 1870 al als stress-gedreven. ⚠️ — [[0289 - Doctor Gabor Mate I Regret My Interview With Prince Harry! The Shocking L]] `45:14`
+- Je immuunsysteem is nog even oud als dat van je voorouders. In een steriele omgeving heeft het niets te doen en valt het sneller het eigen lichaam aan, waardoor allergieën (pinda, melk) en auto-immuunziekten toenemen. — [[0320 - World's No. 1 Exercise Professor Our Comfortable Lives Are Causing Cancer]] `1:26:32`
 
 ## Verwant
-[[Stress]], [[Carbon dioxide]], [[Asthma]], [[Posture]], [[Longevity]], [[Lung capacity]], [[Parasympathetic nervous system]], [[Sleep]], [[Facial development]], [[Diaphragm]], [[Sleep apnea]], [[Industrial food]], [[Sympathetic nervous system]], [[Diabetes]], [[Nitric oxide]]
+[[Stress]], [[Sleep apnea]], [[Nasal breathing]], [[Carbon dioxide]], [[Breathwork]], [[Mindfulness]], [[Trauma]], [[Intermittent fasting]], [[Vagus nerve]], [[Heart rate variability]], [[Email apnea]], [[Diabetes]], [[Industrial food]], [[BOLT score]], [[Hyperventilation]]

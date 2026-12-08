@@ -13,4 +13,4 @@ afleveringen: 1
 - BMI is op populatieniveau een bruikbare, gratis maat: meer BMI betekent gemiddeld meer vet en meer ziekte. Op individueel niveau zegt het weinig, omdat iedereen anders vet veilig kan dragen. — [[0218 - The Weight Loss Scientist You've Been LIED To About Calories, Dieting & L]] `33:07`
 
 ## Verwant
-[[Protein]], [[Satiety]], [[Orthorexia]], [[Body positivity]], [[Veganism]], [[Intermittent fasting]], [[Calorie]], [[Fiber]], [[Lactose intolerance]], [[Resistance training]], [[Leptin]], [[Muscle mass]], [[Set point]], [[Genetics]], [[Ketogenic diet]]
+[[Weight stigma]], [[Obesity]], [[Added sugar]], [[Ketogenic diet]], [[Body positivity]], [[Orthorexia]], [[Gluten intolerance]], [[MC4R]], [[Fiber]], [[Genetics]], [[Veganism]], [[Alkaline diet]], [[Lactose intolerance]], [[Set point]], [[Protein]]

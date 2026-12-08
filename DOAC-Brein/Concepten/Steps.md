@@ -12,4 +12,4 @@ afleveringen: 1
 - De 10.000 stappen kwamen uit een Japans stappenteller-marketingnummer (jaren 60, rond de Olympische Spelen in Tokio) zonder wetenschap erachter; toch blijkt het redelijk, want het gezondheidseffect vlakt af rond 7-8000 stappen. — [[0262 - Harvard Professor 10,000 Steps A Day Is A LIE! Revealing The 7 BIG LIES A]] `10:30`
 
 ## Verwant
-[[Insulin]], [[Sarcopenia]], [[Sleep]], [[Plantar fasciitis]], [[Commitment contract]], [[Aging]], [[Retirement]], [[Muscle mass]], [[Running]], [[Genetics]], [[Diet]], [[Osteoarthritis]], [[Strength training]], [[Play]], [[Weight loss]]
+[[Workplace]], [[Senescence]], [[Sarcopenia]], [[Cancer]], [[Running]], [[Hypertension]], [[Sedentary behavior]], [[Diet]], [[Exercise]], [[Barefoot running]], [[Aging]], [[Sleep]], [[Alzheimer's disease]], [[Sugar]], [[Genetics]]

@@ -20,4 +20,4 @@ afleveringen: 2
 - Nvidia gaf de afgelopen drie kwartalen 60% van zijn bedrijfswinst uit aan circulaire financiering (lenen aan en investeren in klanten); meer concurrentie betekent doorgaans lagere marges voor iedereen. ⚠️ — [[0638 - AI Bubble JPMorgan's Michael Cembalest on the Risk of a Market Crash]] `1:30:14`
 
 ## Verwant
-[[Job displacement]], [[Critical thinking]], [[Generative AI]], [[Capital expenditure]], [[Autonomous vehicle]], [[Dot-com bubble]], [[Rot-com bubble]], [[Agentic AI]], [[GPU]], [[Open source]], [[AI bubble]], [[Venture capital]], [[Large language model]], [[Annualized run rate]], [[Data center]]
+[[Autonomous vehicle]], [[Relationships]], [[Large language model]], [[Dot-com bubble]], [[Token]], [[Data center]], [[Agentic AI]], [[GPU]], [[Annualized run rate]], [[Subsidized pricing]], [[Venture capital]], [[Hallucination]], [[Rot-com bubble]], [[Capital expenditure]], [[AI bubble]]

@@ -13,4 +13,4 @@ afleveringen: 1
 - **Neem een huisdier als je steun en betekenis zoekt.** — Dieren gaven hem zin, vreugde en houvast. — [[0257 - Queer Eye Star Opens Up About Hitting Rock Bottom Jonathan Van Ness]] `21:09`
 
 ## Verwant
-[[Sex addiction]], [[Intersex]], [[Mindfulness]], [[Therapy]], [[PACT therapy]], [[Grief]], [[Vulnerability]], [[Boundaries]], [[Sexual abuse]], [[Politics]], [[Secure attachment]], [[Rock bottom]], [[Creativity]], [[Internal Family Systems]], [[Shame]]
+[[12-step program]], [[Mindfulness]], [[Internal Family Systems]], [[Secure attachment]], [[Relationships]], [[Grief]], [[Boundaries]], [[Rock bottom]], [[Authenticity]], [[Sexual abuse]], [[Creativity]], [[Sex addiction]], [[Trauma]], [[PACT therapy]], [[Resilience]]

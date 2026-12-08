@@ -12,4 +12,4 @@ afleveringen: 1
 - Boxing werd een uitverkoop doordat promoters zoveel mogelijk geld pakten en wegliepen; ze joegen tv-netwerken en sponsors weg. De UFC bouwde 25 jaar aan een merk dat consument, sponsor en netwerk vertrouwen. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `18:01`
 
 ## Verwant
-[[Team building]], [[Competition]], [[Alcohol]], [[Killer instinct]], [[Role model]], [[Negotiation]], [[Leadership]], [[Past]], [[Karma]], [[Signal vs noise]], [[Forgiveness]], [[Manifestation]], [[Timing]], [[Innovation]], [[Entrepreneurship]]
+[[Sleep apnea]], [[Forgiveness]], [[Competition]], [[Alcohol]], [[Innovation]], [[Feedback]], [[Criticism]], [[Sponsorship]], [[Self-awareness]], [[Parenting]], [[Leadership]], [[Entitlement]], [[Health optimization]], [[Resilience]], [[Past]]

@@ -18,4 +18,4 @@ afleveringen: 1
 - Moderne matrassen geven stoffen af (off-gassing) en veren zouden EMF geleiden. Slapen op een stevig, dicht-bij-de-grond oppervlak zou de slaap verbeteren. Op een harde plank kreeg hij na een jaar botkneuzingen en voegde alsnog een dun kussen toe. ⚠️ — [[0171 - Making $100 Million A Year Eating Raw Liver Liver King]] `32:30`
 
 ## Verwant
-[[Beweging]], [[Grounding]], [[Monogamy]], [[Attraction]], [[Accountability]], [[Seed oil]], [[Mobility]], [[Leadership]], [[Sleep hygiene]], [[Wealth]], [[Emotional intelligence]], [[Circadian rhythm]], [[Carnivore diet]], [[Entrepreneurship]], [[Organ meat]]
+[[Circadian rhythm]], [[Relationships]], [[Public speaking anxiety]], [[Loneliness]], [[Parenting]], [[Seed oil]], [[Sleep hygiene]], [[Leadership]], [[Resilience]], [[Screen time]], [[Ancestral health]], [[Accountability]], [[Wealth]], [[Fear of rejection]], [[Organ meat]]

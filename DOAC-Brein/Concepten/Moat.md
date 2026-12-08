@@ -26,4 +26,4 @@ afleveringen: 1
 - **Eerste stappen om met AI je bestaande product te verbeteren**: Besteed intensief tijd met de AI om alle manieren te vinden waarop je product beter kan. → Vraag: kan ik het beter marketen of distribueren? → Vraag: maak ik iets dat over een decennium of eeuw waardevol is? → Meet engagement en monetisatie en bijsturen binnen 6 tot 12 maanden. — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]] `1:01:29`
 
 ## Verwant
-[[Social environment]], [[Engineering]], [[Free market]], [[Purpose]], [[Bitcoin]], [[Digital transformation]], [[Compound interest]], [[Inflation]], [[Creativity]], [[Credibility]], [[Diminishing returns]], [[Convertible bond]], [[Artificial intelligence]], [[Scarcity]], [[Fiat currency]]
+[[Preferred stock]], [[Purpose]], [[Engineering]], [[Real estate]], [[Exercise]], [[Artificial intelligence]], [[First-mover advantage]], [[Credibility]], [[Social environment]], [[Digital transformation]], [[S-curve]], [[Time horizon]], [[Attitude]], [[Free market]], [[Capital asset]]

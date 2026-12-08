@@ -19,4 +19,4 @@ afleveringen: 2
 - Nvidia deed waarschijnlijk geen due diligence omdat de bestelling van de CEO kwam; bij een bevel van boven wordt controle als overbodig gezien. ⚠️ — [[0633 - How Did Jensen Huang Fall For A Chinese Spy]] `07:47`
 
 ## Verwant
-[[Discipline]], [[Public criticism]], [[Longevity]], [[Gut feeling]], [[Organizational culture]], [[Hiring]], [[Leadership]], [[Decision making]], [[Career]], [[Team culture]], [[Reputation]], [[Owner interference]], [[Work-life balance]], [[Delivering bad news]], [[Resilience]]
+[[Public criticism]], [[Owner interference]], [[Succession]], [[Relationships]], [[Planning]], [[Winning habit]], [[Leadership]], [[Career]], [[Reputation]], [[Resilience]], [[Team culture]], [[Work-life balance]], [[Delivering bad news]], [[Team vs individual]], [[Gut feeling]]

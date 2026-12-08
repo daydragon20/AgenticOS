@@ -17,4 +17,4 @@ afleveringen: 1
 - In sommige studies meldt tot 27% van de pilgebruiksters minder libido (door de host aangehaald); alles heeft risico's, dus het gaat om weten wat voor jou niet onderhandelbaar is. ⚠️ — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]] `16:31`
 
 ## Verwant
-[[Progesterone]], [[Sex therapy]], [[Vaginal microbiome]], [[Estrogen]], [[Pornography]], [[Orgasm gap]], [[Testosterone]], [[Sex recession]], [[Libido]], [[Urinary tract infection]], [[Perimenopause]], [[Sexual pain]], [[Pelvic floor]], [[Vaginal estrogen]], [[Women's Health Initiative]]
+[[Progesterone]], [[Informed consent]], [[Communication]], [[Sex recession]], [[Pornography]], [[Vaginal estrogen]], [[Libido]], [[Pelvic floor]], [[Estrogen]], [[Shared decision-making]], [[Testosterone]], [[Hormone therapy]], [[Genitourinary syndrome of menopause]], [[Sex therapy]], [[Menopause]]

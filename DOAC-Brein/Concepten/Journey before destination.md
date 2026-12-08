@@ -20,4 +20,4 @@ afleveringen: 1
 - Steven weet dat meer succes zijn gelukkig-zijn niet verandert en hij doet verdere uitbreidingen alleen voor de uitdaging of om een probleem in de wereld op te lossen, niet om imposter-gevoel of 'genoeg zijn' op te lossen. — [[0093 - Productivity Expert How To Finally Stay Productive Ali Abdaal]] `1:09:14`
 
 ## Verwant
-[[Accountability]], [[Virtue signaling]], [[Sleep]], [[Gratitude]], [[Consistency]], [[Hedonic adaptation]], [[Spaced repetition]], [[Intrinsic motivation]], [[Diminishing returns]], [[Daily highlight]], [[Authenticity]], [[Procrastination]], [[Social comparison]], [[Quitting]], [[Time blocking]]
+[[Intrinsic motivation]], [[Procrastination]], [[Insecurity]], [[Social comparison]], [[Friction]], [[Consistency]], [[Hedonic adaptation]], [[Sleep]], [[Authenticity]], [[Values]], [[Extrinsic motivation]], [[Counterfactual impact]], [[Time blocking]], [[Virtue signaling]], [[Compound interest]]

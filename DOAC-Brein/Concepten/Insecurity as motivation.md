@@ -14,4 +14,4 @@ afleveringen: 1
 - De Bomber Mafia ontstond uit frustratie, afwijzing en isolatie: ze voelden zich genegeerd in het leger, dat nog paarden gebruikte, en trokken zich terug in afgelegen Alabama. — [[0162 - Malcolm Gladwell Working From Home Is Destroying Us!]] `31:19`
 
 ## Verwant
-[[Neglect]], [[Belonging]], [[Steve Jobs]], [[Management]], [[Emotion]], [[Grief]], [[Alcohol]], [[Role models]], [[Hiring]], [[Gratitude]], [[Creativity]], [[Decision making]], [[Cannabis]], [[Career]], [[Innovation]]
+[[Neglect]], [[Alcohol]], [[Public speaking]], [[Contribution]], [[Relationships]], [[Innovation]], [[Grief]], [[Writing]], [[Benign neglect]], [[Anger]], [[Cannabis]], [[Communication]], [[Serendipity]], [[Podcasting]], [[Parenting]]

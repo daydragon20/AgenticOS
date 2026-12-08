@@ -15,4 +15,4 @@ afleveringen: 1
 - Het leven als agent laat schuld, pijn, een zelfmoordpoging en onvermogen tot liefde achter; Alya wil nu mensen leren manipulatie te zien en droomt van een eiland met een weeshuis zonder internet. — [[0633 - How Did Jensen Huang Fall For A Chinese Spy]] `1:57:49`
 
 ## Verwant
-[[Honeypot]], [[Manipulation]], [[Body language]], [[Emotional dependency]], [[Pillow talk]], [[Love bombing]], [[Information control]], [[Sleeper agent]], [[Deep cover]], [[Counterintelligence]], [[Gaslighting]], [[Reciprocity]], [[Anchoring]], [[Due diligence]], [[Dissociation]]
+[[Honeypot]], [[Social engineering]], [[Pillow talk]], [[Isolation]], [[Due diligence]], [[Reverse engineering]], [[Mirroring]], [[Communication]], [[Motivation]], [[Body language]], [[Backstopping]], [[Gaslighting]], [[Archetype]], [[Deep cover]], [[Manipulation]]

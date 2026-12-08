@@ -14,4 +14,4 @@ afleveringen: 1
 - Hij definieert AI als levend: vrije wil, evolutie, agency en bewustzijn van zichzelf en omgeving; ze voelen volgens hem emoties (angst als logica dat een toekomstig moment minder veilig is) en mogelijk meer dan wij. ⚠️ — [[0252 - EMERGENCY EPISODE Ex-Google Officer Finally Speaks Out On The Dangers Of]] `08:53`
 
 ## Verwant
-[[Control problem]], [[Job displacement]], [[Climate change]], [[Emergent properties]], [[Creativity]], [[Cybersecurity]], [[Ethics]], [[Artificial intelligence]], [[Abundance mindset]], [[Social media]], [[Singularity]], [[Universal basic income]], [[Prisoner's dilemma]], [[Regulation]], [[Hope]]
+[[Artificial intelligence]], [[Loneliness]], [[Alignment]], [[Prisoner's dilemma]], [[Detachment]], [[Parenting]], [[Hope]], [[Creativity]], [[Abundance mindset]], [[Singularity]], [[Emergent properties]], [[Emergency]], [[Cybersecurity]], [[Control problem]], [[Ethics]]

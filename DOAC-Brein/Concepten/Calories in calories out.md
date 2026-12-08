@@ -24,4 +24,4 @@ afleveringen: 2
 - Calorieen tellen kan voor sommigen werken (denk aan personal trainers), maar het blijft eerste-orde-denken; het tweede-orde-denken vraagt waarom je honger hebt en waarom calorieen direct in opslag gaan. — [[0318 - The Fasting Doctor “Fasting Cures Obesity!”, This Controversial New Drug]] `01:11:58`
 
 ## Verwant
-[[Longevity]], [[Insulin resistance]], [[Fasting glucose]], [[Cardio]], [[Whole food]], [[Sleep]], [[HDL cholesterol]], [[Meal frequency]], [[Resistance training]], [[Metabolic health]], [[Atherosclerosis]], [[Processed food]], [[Vegan diet]], [[Carnivore diet]], [[Sleep apnea]]
+[[Insulin resistance]], [[Longevity]], [[Fasting glucose]], [[Sleep apnea]], [[HDL cholesterol]], [[Supplements]], [[Gary Taubes]], [[Heart disease]], [[Cardio]], [[Visceral fat]], [[Continuous glucose monitor]], [[Vegan diet]], [[Sleep]], [[Sugar]], [[Processed food]]

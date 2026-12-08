@@ -13,4 +13,4 @@ afleveringen: 1
 - Het onbekende exacte aantal is niet hetzelfde als geen idee: de melkweg heeft honderden miljarden sterren en er zijn minstens 100 miljard sterrenstelsels; een schatting binnen een factor 2 is bij zulke schalen goed. — [[0596 - Neil deGrasse Tyson Aliens, Simulation Theory and Black Holes]] `33:30`
 
 ## Verwant
-[[Multiverse]], [[Cognitive bias]], [[Dark matter]], [[Event horizon]], [[Pay it forward]], [[Scaling laws]], [[Simulation hypothesis]], [[Psychedelics]], [[Dark energy]], [[Big Bang]], [[Belief system]], [[Black hole]], [[Time dilation]], [[Agnosticism]], [[Meaning of life]]
+[[Psychedelics]], [[Exponential growth]], [[Meaning of life]], [[Tidal force]], [[Space law]], [[Multiverse]], [[Time dilation]], [[Extraterrestrial life]], [[Event horizon]], [[Escape velocity]], [[Scaling laws]], [[Simulation hypothesis]], [[Surface tension]], [[Photosynthesis]], [[Space debris]]

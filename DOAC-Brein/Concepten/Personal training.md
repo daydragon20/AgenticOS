@@ -13,4 +13,4 @@ afleveringen: 1
 - De PT-sector is gebrekkig als clients jarenlang bij je blijven; een goede trainer leert je het zelf doen, zoals een rij-instructeur. — [[0120 - James Smith How To Create The Life You’ve Always Wanted]] `32:25`
 
 ## Verwant
-[[Personal branding]], [[Expectation]], [[Personal responsibility]], [[Calorie deficit]], [[Income satiety]], [[Consistency]], [[Confidence]], [[Pleasure]], [[Polarization]], [[Fatherhood]], [[Validation]], [[Compound growth]], [[Anxiety]], [[Mental prison]], [[Cancel culture]]
+[[Brazilian jiu-jitsu]], [[Expectation]], [[Validation]], [[Income satiety]], [[Sunk cost fallacy]], [[Consistency]], [[Polarization]], [[Personal branding]], [[Fatherhood]], [[Anxiety]], [[Imposter syndrome]], [[Attachment style]], [[Adoption]], [[Weight loss]], [[Confidence]]

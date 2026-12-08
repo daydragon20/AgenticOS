@@ -16,4 +16,4 @@ afleveringen: 3
 - Slim is informatie aggregeren, weten waar je moet zoeken en het probleem identificeren; AI is boekenslim maar mist zintuigen. Een dokter moet kijken, ervaring gebruiken en de juiste vraag stellen. ⚠️ — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]] `46:42`
 
 ## Verwant
-[[Happiness]], [[Meditation]], [[Work-life balance]], [[Self-awareness]], [[Artificial intelligence]], [[Attachment]], [[Seasons of life]], [[Mindset]], [[Ego]], [[Self-love]], [[Safety]], [[Sacrifice]], [[Grief]], [[Gratitude]], [[Neuroplasticity]]
+[[Happiness]], [[Self-awareness]], [[Work-life balance]], [[Meditation]], [[Artificial intelligence]], [[Conditioning]], [[Neuroplasticity]], [[Awareness]], [[Relationships]], [[Ego]], [[Grief]], [[Compartment model]], [[Seasons of life]], [[Safety]], [[Attachment]]

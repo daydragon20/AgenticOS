@@ -32,4 +32,4 @@ afleveringen: 4
 - Totale onderzoekstransparantie (publiceren van recepten en architectuur) is beter dan een toezichthouder-auditsysteem, dat bedrijven prikkelt om te misleiden. Het commoditiseert AI, wat slecht is voor de waardering van de koplopers maar goed voor achterblijvers en voor humanity. — [[0597 - Will AI Take Your Job Before 2030 OpenAI Whistleblower's Warning!]] `1:20:16`
 
 ## Verwant
-[[Company culture]], [[Trust]], [[Happiness]], [[Work-life balance]], [[Private equity]], [[Long-term thinking]], [[Marketing]], [[Mental health]], [[Imposter syndrome]], [[Delegation]], [[Customer service]], [[Authority]], [[Hiring]], [[Generosity]], [[Founder-led business]]
+[[Work-life balance]], [[Company culture]], [[Trust]], [[Happiness]], [[Long-term thinking]], [[Private equity]], [[Mental health]], [[Delegation]], [[Imposter syndrome]], [[Marketing]], [[Authority]], [[Naivety]], [[Customer service]], [[Fear of commitment]], [[Generosity]]

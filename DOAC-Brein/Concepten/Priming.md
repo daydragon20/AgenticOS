@@ -10,4 +10,4 @@ afleveringen: 1
 - Woorden over ouderdom laten mensen trager lopen; voorbeeld van onbewuste invloeden. — [[0297 - The Anti-Ageing Expert I Have The Erection Of An 18 Year Old!, This Food]]
 
 ## Verwant
-[[Discipline]], [[Longevity]], [[People pleasing]], [[Social norms]], [[Polyphenol]], [[Sleep]], [[Measurement]], [[Nocturnal erection]], [[Psychedelics]], [[VO2 max]], [[Superintelligence]], [[NAD]], [[Oxidized LDL]], [[Self-deception]], [[Gene therapy]]
+[[Air quality]], [[People pleasing]], [[Hair loss]], [[Psychedelics]], [[Biological age]], [[Nocturnal erection]], [[Heart rate variability]], [[Blueprint]], [[Shockwave therapy]], [[Oxidized LDL]], [[Sleep]], [[VO2 max]], [[Parenting]], [[Measurement]], [[Superintelligence]]

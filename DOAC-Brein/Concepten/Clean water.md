@@ -14,4 +14,4 @@ afleveringen: 1
 - Mentor dokter Gary Parker gaf hem de uitdaging: zorg dat iedereen op de wereld schoon water heeft voor je sterft. Zo'n opdracht kan een leven richting geven. — [[0153 - How I Raised $700 Million Charity Water Founder]] `47:10`
 
 ## Verwant
-[[Identity]], [[Overhead]], [[Nonprofit business model]], [[Brand building]], [[Generosity]], [[Integrity]], [[Mentorship]], [[Fundraising ask]], [[Environment design]], [[Marketing & sales]], [[Dark side]], [[Fear of failure]], [[Addiction]], [[Work-life balance]], [[Early adopters]]
+[[Fundraising ask]], [[Radical transparency]], [[Early adopters]], [[Brand building]], [[Generosity]], [[Service]], [[Nonprofit business model]], [[Fundraising]], [[Environment design]], [[Storytelling]], [[Integrity]], [[Marketing & sales]], [[Resilience]], [[Mentorship]], [[Work-life balance]]

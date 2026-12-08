@@ -17,4 +17,4 @@ afleveringen: 1
 - De Iran-oorlog was volgens Dalio een grote fout en toont de kwetsbaarheid van de VS bij het afdwingen van de Straat van Hormuz, net zoals Suez dat voor Groot-Brittannie deed. ⚠️ — [[0602 - Ray Dalio I Predicted The 2008 Crash, I Know What Comes Next]] `1:26:29`
 
 ## Verwant
-[[Geopolitics]], [[Bitcoin]], [[Interest rate]], [[Adaptability]], [[Inflation]], [[Personality]], [[Unemployment]], [[Collateral]], [[Wealth gap]], [[Career]], [[Artificial intelligence]], [[Entrepreneurship]], [[Capitalism]], [[Strait of Hormuz]], [[Debt cycle]]
+[[Geopolitics]], [[Artificial intelligence]], [[Capital controls]], [[Wealth gap]], [[Career]], [[Debt cycle]], [[Big cycle]], [[Bubble]], [[Unemployment]], [[Adaptability]], [[Collateral]], [[Leverage]], [[Inflation]], [[Diversification]], [[Gold]]

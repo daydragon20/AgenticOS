@@ -19,4 +19,4 @@ afleveringen: 1
 - Wie een overtuiging bevraagt, gaat eraan twijfelen; daarom vraagt een goede therapeut: ben je echt altijd een mislukkeling? Dat opent een kier dat het niet waar hoeft te zijn. — [[0154 - World Leading Therapist 3 Simple Steps To Remove Your Negative Thoughts M]] `36:11`
 
 ## Verwant
-[[Self-talk]], [[Identity]], [[Emotional eating]], [[Limiting belief]], [[Self-esteem]], [[Active listening]], [[Subconscious mind]], [[Responsibility]], [[Hardwired behavior]], [[Addiction]], [[Emotional regulation]], [[Perfectionism]], [[Attachment style]], [[Rapid Transformational Therapy]], [[Connection]]
+[[Emotional regulation]], [[Visualization]], [[Subconscious mind]], [[Limiting belief]], [[Parenting]], [[Perfectionism]], [[Self-talk]], [[Habit]], [[Connection]], [[Attachment style]], [[Responsibility]], [[Depression]], [[Hardwired behavior]], [[Addiction]], [[Rapid Transformational Therapy]]

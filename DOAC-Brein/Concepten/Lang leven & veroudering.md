@@ -13,4 +13,4 @@ afleveringen: 2
 - Mitochondrien komen bij conceptie volledig van de moeder, zitten buiten de celkern in het cytoplasma en bepalen hoe lang je leeft; slijtage ervan leidt tot veroudering en dood. — [[0598 - Cancer Researcher The Overlooked Research Cancer Patients Should Know]] `04:08`
 
 ## Verwant
-[[Insulin]], [[Sleep]], [[Mitochondria]], [[Exercise]], [[Protein]], [[Fat loss]], [[Soleus muscle]], [[Fiber]], [[Carbohydrate]], [[Mental health]], [[PCOS]], [[Cravings]], [[Insulin resistance]], [[Glucose spike]], [[Glycation]]
+[[Exercise]], [[Sleep]], [[Insulin]], [[Mitochondria]], [[Mental health]], [[Fertility]], [[Carbohydrate]], [[Fat loss]], [[PCOS]], [[Breakfast]], [[Glucose spike]], [[Acetic acid]], [[Alzheimer's disease]], [[Fiber]], [[Protein]]

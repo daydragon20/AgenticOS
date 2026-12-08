@@ -34,4 +34,4 @@ afleveringen: 4
 - **Neurieprotocol**: Neurie met gesloten mond een lied dat je leuk vindt. → Voel de trilling in de neus. → Doe dit ongeveer 10 minuten, vier keer per dag (zoals in één genoemde studie). — [[0279 - The Breathing Expert Breathing Through Your Mouth Can Cause ADHD, Diabete]] `33:53`
 
 ## Verwant
-[[Gratitude]], [[Meditation]], [[Breathwork]], [[Sleep]], [[Heart rate variability]], [[Monogamy]], [[Meaning]], [[Grief]], [[Touch]], [[Creativity]], [[Empathy]], [[Altruism]], [[Gossip]], [[Allo-parenting]], [[Social connection]]
+[[Gratitude]], [[Meditation]], [[Breathwork]], [[Heart rate variability]], [[Sleep]], [[Oxytocin]], [[Gossip]], [[Evolution]], [[Grief]], [[Loneliness]], [[Social class]], [[Social connection]], [[Power]], [[Creativity]], [[Compassion]]

@@ -12,4 +12,4 @@ afleveringen: 1
 - Rouw moet door het lichaam gaan; onverwerkte emoties blijven in het lichaam zitten en Portas had daardoor rugproblemen. — [[0085 - Mary Portas - How To Stop Living A Life That Isn't True To You]] `18:53`
 
 ## Verwant
-[[Ego]], [[Purpose]], [[Identity]], [[Meditation]], [[Fear]], [[Mindfulness]], [[Grief]], [[Boundaries]], [[Divorce]], [[Gratitude]], [[Creativity]], [[Leadership]], [[Mental health]], [[Decision making]], [[Social infrastructure]]
+[[Emotional regulation]], [[Kindness economy]], [[Mental health]], [[Mindfulness]], [[Purpose]], [[Business]], [[Relationships]], [[Ego]], [[Innovation]], [[Grief]], [[Loneliness]], [[Anger]], [[Intuition]], [[High street]], [[Sustainability]]

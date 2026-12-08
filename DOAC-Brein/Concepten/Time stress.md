@@ -13,4 +13,4 @@ afleveringen: 1
 - Marie's pijn ontstond eind 2020 uit burn-out en het ochtend-opstaan vrezen; ze ontwikkelde 'Time Genius' om tijdstress te genezen: wakker worden zonder te weten waar te beginnen en schuldig voelen bij rust. — [[0184 - World Leading Life Coach 3 Steps To Figuring Out ANYTHING You Want Marie]] `01:01:19`
 
 ## Verwant
-[[Imago therapy]], [[Multi-passionate]], [[Figureoutable mindset]], [[Self-compassion]], [[Creativity]], [[Time management]], [[Core belief]], [[Can't vs won't]], [[Expansive vs contracted]], [[Social media]], [[Authenticity]], [[Procrastination]], [[Workaholism]], [[Quitting]], [[Imposter syndrome]]
+[[Consumption vs creation]], [[Procrastination]], [[Risk aversion]], [[Figureoutable mindset]], [[Action]], [[Intuition]], [[Communication]], [[Wanting to want]], [[Self-compassion]], [[Perfectionism]], [[Authenticity]], [[Imago therapy]], [[Creativity]], [[Core belief]], [[Childhood trauma]]

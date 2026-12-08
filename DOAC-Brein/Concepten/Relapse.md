@@ -20,4 +20,4 @@ afleveringen: 2
 - Wie begint te herstellen moet oude gebruikende vrienden loslaten; zonder nieuwe vrienden leidt eenzaamheid naar terugval. Wie herstel kent en toch gebruikt, voelt bij elke keer schuld. — [[0280 - Trinny Woodall How She Went From Drug Addict To Building A $300m Business]] `05:11`
 
 ## Verwant
-[[Creativity]], [[Authenticity]], [[Addiction]], [[Al-Anon]], [[Ego]], [[Meaning]], [[Gratitude]], [[Rock bottom]], [[Rehab]], [[Shame]], [[Gaslighting]], [[Surrender]], [[Enabling]], [[Social media]], [[Twelve-step program]]
+[[Authenticity]], [[Creativity]], [[Addiction]], [[Surrender]], [[Twelve-step program]], [[Ego]], [[Fentanyl]], [[Exercise]], [[Service]], [[Rock bottom]], [[Al-Anon]], [[Victimhood]], [[Rehab]], [[Gaslighting]], [[Compassion]]

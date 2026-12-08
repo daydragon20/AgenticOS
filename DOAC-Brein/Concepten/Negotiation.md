@@ -1,16 +1,17 @@
 ---
 type: concept
-afleveringen: 9
+afleveringen: 11
 ---
 # Negotiation
 
-*Komt voor in 9 aflevering(en).*
+*Komt voor in 11 aflevering(en).*
 
 ## Hoe gasten het zien
 - Zet jezelf in de sterkst mogelijke onderhandelingspositie met een bijgewerkt cv, alternatieven en een concreet voorstel. — [[0113 - Jordan Peterson How To Become The Person You’ve Always Wanted To Be]]
 - Vervangende leveranciers vinden, partijen tegen elkaar uitspelen en een alternatieve merkpartner (Nokia) zoeken. — [[0124 - Phones 4u Founder The Pain Of Becoming A Billionaire John Caudwell]]
 - Onderhandelen is volgens Voss samenwerking waarbij je de ander helpt zijn eigen beste uitkomst te ontdekken, geen krachtmeting. — [[0147 - FBI’s Top Hostage Negotiator The Art Of Negotiating To Get Whatever You W]]
 - Onderzoek doen naar wat gangbaar is en weigeren een deal met alleen back-end te accepteren leverde 15 keer het gebruikelijke. — [[0273 - How I Manipulated The World's Richest Men “They Lost $100 Million In One]]
+- Collaboratie in plaats van compromis: samen een derde, betere uitkomst creëren. — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]]
 - Onderhandelen met donkere persoonlijkheden: win-wins, andere motivatie dan de jouwe, bij voorkeur via tekst. — [[0613 - Can You Spot A Psychopath In 5 Seconds The Science Of Dark Personalities]]
 
 ## Advies
@@ -22,6 +23,8 @@ afleveringen: 9
 - **Neem de tijd om te leren vóór je het podium betreedt: meld je als vrijwilliger bij een crisislijn of vergelijkbare basis.** — Je leert een vaardigheid en dient tegelijk de gemeenschap; leren als doel voorkomt burn-out. — [[0147 - FBI’s Top Hostage Negotiator The Art Of Negotiating To Get Whatever You W]] `07:14`
 - **Doe grondig onderzoek en onderhandel vooraf voordat je een creatieve rechtendeal sluit; accepteer niet alleen back-end beloftes.** — Back-end in Hollywood wordt volgens haar notoir niet uitbetaald. — [[0273 - How I Manipulated The World's Richest Men “They Lost $100 Million In One]] `1:16:50`
 - **Stel eerst vragen en luister voordat je zelf het woord neemt bij onderhandelen of kennismaken.** — Je bouwt vertrouwen en verzamelt informatie zonder macht in te leveren. — [[0277 - The Body Language Expert 4 Body Language Tricks That Will Make Them Love]] `1:24:41`
+- **Noem altijd dat je andere opties hebt (ook als dat niet zo is) en vraag niet om geld maar om advies of een mentor.** — Het verlaagt de druk en verhoogt je waarde. — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]] `2:19:33`
+- **Kies collaboratie in plaats van compromis.** — Compromis betekent dat niemand krijgt wat hij wil. — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]] `2:28:56`
 - **Zoek een win-win en koppel gewenst gedrag aan wat hen motiveert.** — Ze zijn harteloos, dus empathie motiveert niet; andere beloningen wel. — [[0613 - Can You Spot A Psychopath In 5 Seconds The Science Of Dark Personalities]] `1:26:11`
 - **Onderhandel schriftelijk met mensen met donkere trekken.** — Face-to-face wist hun charisma je oordeel en leverde hen betere uitkomsten; schrift geeft bedenktijd, bewijs en afstand bij geweldsrisico. — [[0613 - Can You Spot A Psychopath In 5 Seconds The Science Of Dark Personalities]] `1:35:32`
 
@@ -47,6 +50,8 @@ afleveringen: 9
 - Het aanbod van een filmster om haar inkomen te cappen en door hem te laten goedkeuren zou geen autonomie, vrijheid of waardigheid betekenen; ze koos er bewust voor dit af te wijzen, ook al wist ze dat ze het spel waarschijnlijk zou verliezen. — [[0273 - How I Manipulated The World's Richest Men “They Lost $100 Million In One]] `28:28`
 - Ze onderzocht Hollywoodpraktijk en weigerde een deal met alleen back-end (die volgens haar nooit uitbetaald wordt); ze kreeg naar eigen zeggen 15 keer wat gebruikelijk was voor iemand in haar positie (levensrechtendeal met een boek dat nauwelijks verkocht). ⚠️ — [[0273 - How I Manipulated The World's Richest Men “They Lost $100 Million In One]] `1:16:50`
 - Vertrouwen is het kanaal van invloed; wie als slimste in de kamer wil overkomen ten koste van betrouwbaarheid heeft geen medium voor zijn ideeën. Eerst vragen stellen en luisteren levert informatie en vertrouwen op, zonder macht prijs te geven. — [[0277 - The Body Language Expert 4 Body Language Tricks That Will Make Them Love]] `1:23:40`
+- Een klant kreeg door een Everyday Spy-framework een loonsverhoging van circa 31.000-32.000 dollar en een promotie na jaren vruchteloos vragen; een ander (Emanuel) won een baan met het mirroring-framework na ontslag. ⚠️ — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]] `1:33:56`
+- Analyse van Stevens eerste e-mails: ego (kennis over de ontvanger), ideologie (brave 18-jarige), reward (gratis ontwerpen, sponsoring), en competitie (andere aanbiedingen). Om een mentor te vragen in plaats van een investeerder verlaagt de druk. Typefouten kunnen reciprociteit of compassie oproepen. — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]] `2:16:54`
 - Mensen met hoge trekken zijn gemotiveerd door geld, macht en status, niet door empathie; gedrag verbetert als je het daaraan koppelt. — [[0613 - Can You Spot A Psychopath In 5 Seconds The Science Of Dark Personalities]] `1:26:11`
 - Onderhandelen met iemand met hoge trekken in persoon leverde die persoon een veel beter deal op voor concertkaartjes, maar niet over tekst; tekst verwijdert charisma, geeft bedenktijd, een schriftelijk bewijs tegen gaslighting en fysieke afstand bij gevaar. — [[0613 - Can You Spot A Psychopath In 5 Seconds The Science Of Dark Personalities]] `1:35:32`
 - Een groot contract (7,7 miljard dollar met Paramount) betekent niet dat je het gemaakt hebt: het vereist dat je waarde toevoegt aan de partner, zodat je daarna nog meer kunt krijgen. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `32:08`
@@ -55,7 +60,8 @@ afleveringen: 9
 - **Uit een doodlopende baan stappen**: Formuleer het probleem en splits het uit (werk, baas, collega's, waarde versus beloning) → Bepaal wat je te zeggen hebt → Werk je cv bij en onderzoek je gaten en tekortkomingen eerlijk → Werk aan de gaten, bijvoorbeeld met online cursussen, en bedenk een geloofwaardig antwoord → Solliciteer bij ongeveer tien banen en ga naar enkele gesprekken → Ga naar je baas met je analyse, wat je kunt bieden (bijvoorbeeld 40% opslag en groeimogelijkheid) en dat je alternatieven hebt → Reageert je baas met minachting, kies dan een nieuwe baan — [[0113 - Jordan Peterson How To Become The Person You’ve Always Wanted To Be]] `09:17`
 - **Overleven na wegvallen hoofdleverancier (Motorola-aanpak)**: Beschouw het als een uitdaging met een oplossing en zet je intellect erop. → Verken de markt naar alternatieve leveranciers. → Voer vertrouwelijke gesprekken met bestaande partijen en bied je volume aan om hun korting te verhogen; houd het geheim voor de oude leverancier. → Zoek een tweede merk dat marktaandeel wil en sluit een groot, voordelig contract (3000 stuks overstock). → Duw het nieuwe merk massaal via alle eigen kanalen. → Zoek meerdere oplossingen tot je geïsoleerd bent van een herhaling. — [[0124 - Phones 4u Founder The Pain Of Becoming A Billionaire John Caudwell]] `43:45`
 - **Hostage-onderhandeling tegen een eis die je niet kunt inwilligen**: Zeg eerlijk dat je het niet kunt, met begrip ('zelfs als ik wilde...'). → Stel vragen die de ander laten nadenken. → Wees zijn advocaat in plaats van tegenstander. → Help hem een toekomst zien waarin hij leeft. → Beloof alleen wat je kunt waarmaken en doe dat. — [[0147 - FBI’s Top Hostage Negotiator The Art Of Negotiating To Get Whatever You W]] `26:59`
+- **Schuld onderhandelen**: Bereken de rente over de periode en de hoofdsom. → Vraag de bank de schuld te halveren en leg uit dat je terugbetaalt. → Zoek een andere bank die in je gelooft en de eerste schuld aflost. → Laat eerdere successen zien om vertrouwen te winnen. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `39:46`
 - **Zeven regels voor omgang met donkere persoonlijkheden**: Leg duidelijke grenzen vast en maak regels expliciet → Geef hen geen macht over anderen → Zoek win-wins en gebruik wat hen motiveert (geld, status) → Gebruik de wortel (beloning), niet de stok (straf) → Benadruk jullie gemeenschappelijke identiteit voor feedback → Word detective: zoek ontbrekende verifieerbare details, vooral denkinspanning → Vermijd face-to-face onderhandelen, kies tekst — [[0613 - Can You Spot A Psychopath In 5 Seconds The Science Of Dark Personalities]] `1:16:17`
 
 ## Verwant
-[[Leadership]], [[Happiness]], [[Purpose]], [[Empathy]], [[Anxiety]], [[Resilience]], [[Parenting]], [[Active listening]], [[Entrepreneurship]], [[Authenticity]], [[Trauma]], [[Communication]], [[Self-awareness]], [[Strategy]], [[Alcohol]]
+[[Leadership]], [[Happiness]], [[Entrepreneurship]], [[Parenting]], [[Resilience]], [[Purpose]], [[Authenticity]], [[Anxiety]], [[Trauma]], [[Marketing]], [[Empathy]], [[Active listening]], [[Mental health]], [[Communication]], [[Depression]]

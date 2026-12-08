@@ -18,4 +18,4 @@ afleveringen: 1
 - Onrecht tegen één groep (racisme, transfobie, homofobie, misogynie, ableisme) houdt volgens hem macht en geld bij de machtigsten; het is rookgordijn terwijl bedrijfsebzucht het echte probleem is. ⚠️ — [[0257 - Queer Eye Star Opens Up About Hitting Rock Bottom Jonathan Van Ness]] `1:08:36`
 
 ## Verwant
-[[Sex addiction]], [[Intersex]], [[Mindfulness]], [[Therapy]], [[PACT therapy]], [[Grief]], [[Vulnerability]], [[Boundaries]], [[Sexual abuse]], [[Politics]], [[Secure attachment]], [[Rock bottom]], [[Creativity]], [[Internal Family Systems]], [[Shame]]
+[[12-step program]], [[Mindfulness]], [[Internal Family Systems]], [[Secure attachment]], [[Relationships]], [[Grief]], [[Boundaries]], [[Rock bottom]], [[Pets]], [[Authenticity]], [[Sexual abuse]], [[Creativity]], [[Sex addiction]], [[Trauma]], [[PACT therapy]]

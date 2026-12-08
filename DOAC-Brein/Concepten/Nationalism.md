@@ -16,4 +16,4 @@ afleveringen: 1
 - Het verhaal van de oudheid zegt volgens Hancock dat verdelende verschillen ons zullen doden: een moeder in Afrika en een moeder in New York houden op dezelfde manier van hun kinderen. We moeten ons als één mensheid zien, divers maar niet verdeeld. — [[0588 - Archaeology WARNING They Secretly Found Antarctica 300 Years Before Us -]] `1:42:02`
 
 ## Verwant
-[[Critical thinking]], [[Mortality]], [[Ancient maps]], [[Terra preta]], [[Younger Dryas]], [[Grief]], [[Göbekli Tepe]], [[Marriage]], [[Great Pyramid of Giza]], [[Ayahuasca]], [[Amazon geoglyphs]], [[Psychedelics]], [[Hunter-gatherer]], [[Shamanism]], [[Consciousness]]
+[[Hubris]], [[Flood myth]], [[Psychedelics]], [[Grief]], [[Great Pyramid of Giza]], [[Shamanism]], [[Ayahuasca]], [[DMT]], [[Precession of the equinoxes]], [[Ancient maps]], [[Lost civilization]], [[Younger Dryas impact hypothesis]], [[Mortality]], [[Terra preta]], [[Outsider]]

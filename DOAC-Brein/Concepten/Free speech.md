@@ -1,18 +1,20 @@
 ---
 type: concept
-afleveringen: 4
+afleveringen: 5
 ---
 # Free speech
 
-*Komt voor in 4 aflevering(en).*
+*Komt voor in 5 aflevering(en).*
 
 ## Hoe gasten het zien
 - Het fundamentele recht, omdat niemand weet wat er gaande is en we voortdurend moeten overleggen over koers. — [[0113 - Jordan Peterson How To Become The Person You’ve Always Wanted To Be]]
 - Het recht op een eigen mening en het recht om naar meningen te luisteren waar je het niet mee eens bent; volgens hem de kern van democratie. — [[0137 - Piers Morgan Dealing With Repeat Failure, Death Threats & Regrets]]
 - Vrije meningsuiting is een middel naar een vreedzame samenleving, niet het einddoel. — [[0201 - Stephen Fry “Lost, alone and I wanted to take my life”]]
+- Vrijheid van meningsuiting voorkomt dat ideeën ondergronds gaan; censuur heeft zelden de 'goeden' gediend. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]]
 
 ## Advies
 - **Zoek bewust tegenspraak en vind jezelf niet alleen bevestiging.** — Anders volgens beide heren gaat het debat verloren en blijf je in een tribale bubbel. — [[0137 - Piers Morgan Dealing With Repeat Failure, Death Threats & Regrets]] `1:11:34`
+- **Praat met mensen met wie je het oneens bent.** — Voorkomt echokamers en kampvorming. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `01:29:21`
 
 ## Inzichten
 - Peterson meent dat de coronareactie voortkwam uit angst en naïviteit, en dat beleid meer door opiniepeilingen dan door wetenschap werd gestuurd. Hij verwacht dat de respons uiteindelijk meer dood en ellende heeft veroorzaakt dan het virus zelf. ⚠️ — [[0113 - Jordan Peterson How To Become The Person You’ve Always Wanted To Be]] `38:17`
@@ -26,6 +28,9 @@ afleveringen: 4
 - Meghan Markle: Morgan is van mening dat haar beweringen (o.a. racisme, suïcidale gedachten niet geholpen) bewijs nodig hebben, en dat 'mentale gezondheid wapenen' om slachtoffer te lijken schadelijk is. Hij zegt dat ten minste 17 uitspraken uit haar interview onwaar waren. ⚠️ — [[0137 - Piers Morgan Dealing With Repeat Failure, Death Threats & Regrets]] `55:02`
 - Vrije meningsuiting is een middel om vreedzaam samen te leven, niet het doel zelf; sommigen maken er een eindpunt van terwijl armoede en ongelijkheid blijven. — [[0201 - Stephen Fry “Lost, alone and I wanted to take my life”]] `1:01:10`
 - Cancel culture neemt mensen de kans om te leren; ze durft in het openbaar dingen niet meer te zeggen uit angst, en stille mensen liken wel maar durven niets te zeggen. — [[0210 - Davina McCall “I was doing cocaine with my mum at 15!”]] `1:50:19`
+- Respectabiliteit is een gevangenis met open poorten waar mensen binnen willen; grappen zijn magneten die aantrekken en afstoten, en je bent niet voor iedereen. Cancel culture is het nieuwe boekverbranden: bekritiseer ideeën, cancel geen mensen. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `01:02:28`
+- Zelfcensuur is wijdverbreid: mensen zeggen niet wat ze denken, waardoor opiniepeilingen minder accuraat zijn; comedy is cathartisch en kan het Overton-window verruimen. ⚠️ — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `01:25:14`
+- Censuur is nooit door de 'goeden' gedaan; ideeën gaan niet weg maar worden onderdrukt. Praat met iedereen, ook met wie je afkeurt, anders raken we vastgelopen in kampen (het 'deplorables'-voorbeeld van Hillary Clinton). ⚠️ — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `01:26:17`
 
 ## Verwant
-[[Happiness]], [[Meaning]], [[Purpose]], [[Career]], [[Anxiety]], [[Self-awareness]], [[Grief]], [[Social media]], [[Cancel culture]], [[Resilience]], [[Addiction]], [[Envy]], [[Negotiation]], [[Active listening]], [[Persona]]
+[[Happiness]], [[Purpose]], [[Career]], [[Anxiety]], [[Meaning]], [[Grief]], [[Resilience]], [[Cancel culture]], [[Self-awareness]], [[Authenticity]], [[Envy]], [[Mental health]], [[Parenting]], [[Risk taking]], [[Failure]]

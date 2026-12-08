@@ -13,4 +13,4 @@ afleveringen: 1
 - Ze kreeg mentale klachten (depersonalisatie) na een zware operatie en trauma; met een glucosemonitor zag ze een piek een aanval uitlokken, wat haar op het spoor van glucose zette. ⚠️ — [[0243 - The Scary New Research On Sugar & How They Made You Addicted To It! Jessi]] `17:03`
 
 ## Verwant
-[[Protein]], [[Fat loss]], [[Insulin]], [[Soleus muscle]], [[Fiber]], [[Sleep]], [[Carbohydrate]], [[Mental health]], [[Lang leven & veroudering]], [[PCOS]], [[Cravings]], [[Insulin resistance]], [[Glucose spike]], [[Glycation]], [[Fertility]]
+[[Mental health]], [[Fertility]], [[Carbohydrate]], [[Fat loss]], [[PCOS]], [[Exercise]], [[Breakfast]], [[Glucose spike]], [[Acetic acid]], [[Sleep]], [[Alzheimer's disease]], [[Fiber]], [[Protein]], [[Insulin resistance]], [[Inflammation]]

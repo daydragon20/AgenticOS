@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 2
+afleveringen: 3
 ---
 # Entitlement
 
-*Komt voor in 2 aflevering(en).*
+*Komt voor in 3 aflevering(en).*
 
 ## Hoe gasten het zien
 - Verwachten dat je beloond wordt zonder inspanning; hij verwijst naar Simon Sinek. — [[0069 - Suicidal Drug Addict To Elite Military Commando with Ben Williams]]
@@ -15,7 +15,8 @@ afleveringen: 2
 
 ## Inzichten
 - Een cultuur waarin deelname net zo veel beloond wordt als winnen kweekt een 'gewoon aanwezig zijn'-houding en maakt prestaties minder waard. Ben noemt het tegenovergestelde van een Michael Jordan-mentaliteit. ⚠️ — [[0069 - Suicidal Drug Addict To Elite Military Commando with Ben Williams]] `1:06:17`
+- Het tegenovergestelde van dankbaarheid is wrok; Nietzsche: als je denkt dat iemand je leven heeft verpest, heb je gelijk, het ben jij. Ambitie is zelf actie ondernemen om de kloof te dichten; recht (entitlement) is denken dat het andermans probleem is. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `50:05`
 - Het verhaal van een jeugdvriend wiens vader een miljoen voor hem opzij had gezet illustreert volgens White de verkeerde mentaliteit: dat geld was nooit van jou omdat je het niet verdiende, en niemand is je iets verschuldigd. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `14:56`
 
 ## Verwant
-[[Role model]], [[Resilience]], [[Trauma & rouw]], [[Identity]], [[ARA framework]], [[Integrity]], [[Striving]], [[Commando mindset]], [[Startup funding]], [[Validation]], [[Running]], [[Mental health at work]], [[Marginal gains]], [[Cheerfulness]], [[Childhood trauma]]
+[[Resilience]], [[Integrity]], [[Role model]], [[Identity]], [[Masculinity]], [[Innovation]], [[Parenting]], [[Entrepreneurship]], [[Regret]], [[Focus]], [[Happiness]], [[Alcohol]], [[Ambition]], [[Risk taking]], [[Luck]]

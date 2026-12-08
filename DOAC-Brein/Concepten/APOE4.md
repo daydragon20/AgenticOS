@@ -17,4 +17,4 @@ afleveringen: 1
 - Een studie in JAMA (nov. 2025, auteur Moreno, Framingham Heart Study, ±4.000 mensen) vond bij de meest actieve middelbare mensen ±45% minder risico op Alzheimer; bij de meest actieve ouderen met APOE4 ±67% minder risico. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `16:35`
 
 ## Verwant
-[[Microglia]], [[Gluten]], [[Alcohol]], [[Sleep]], [[Omega-3]], [[Myokines]], [[Ultra-processed food]], [[Synaptic pruning]], [[Insulin resistance]], [[Metformin]], [[Prefrontal cortex]], [[Homocysteine]], [[Dementia]], [[Ketogenic diet]], [[Social connection]]
+[[Metformin]], [[Oxytocin]], [[Myokines]], [[Alcohol]], [[Homocysteine]], [[Exercise]], [[Ketogenic diet]], [[Visceral fat]], [[Continuous glucose monitor]], [[Gamma oscillation]], [[Social connection]], [[Sleep]], [[Microglia]], [[Gluten]], [[Alzheimer's disease]]

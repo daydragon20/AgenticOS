@@ -13,4 +13,4 @@ afleveringen: 1
 - In een door Steven aangehaalde schoolstudie over zwerfvuil werkte positief labelen ('jullie zijn netjes') beter dan preken: de gelabelde klas bleef weken schoner. Seelig noemt het blue-eyed/brown-eyed-experiment waarin labels testscores veranderden. Beide zijn vaag en uit het hoofd weergegeven. ⚠️ — [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]] `51:14`
 
 ## Verwant
-[[Mindset]], [[Five-minute favor]], [[Constraints]], [[Fortune]], [[Flaring and focusing]], [[Failure resume]], [[Gratitude]], [[Experience design]], [[AI]], [[Manifestation]], [[Incentives]], [[Reciprocity]], [[Agency]], [[Attention]], [[Luck]]
+[[Fortune]], [[Flaring and focusing]], [[Experience design]], [[Values]], [[Conflict resolution]], [[Reputation]], [[Resilience]], [[Framing]], [[Networking]], [[AI]], [[Incentives]], [[Constraints]], [[Narrative identity]], [[Failure resume]], [[Gratitude]]

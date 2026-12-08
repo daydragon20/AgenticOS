@@ -26,4 +26,4 @@ afleveringen: 2
 - Je kunt niet sparen naar rijkdom, alleen ernaartoe verdienen. Ze vindt 'geen koffie kopen' slecht advies. ⚠️ — [[0258 - The Money Expert From $0 to Millions In 2 Years Without Any Hard Work! Co]] `1:23:48`
 
 ## Verwant
-[[Critical thinking]], [[Personal branding]], [[Accountability]], [[Identity]], [[Labeling theory]], [[Sexual shame]], [[Vulnerability]], [[Personal responsibility]], [[Pornography]], [[Nuance]], [[Self-esteem]], [[Polarization]], [[Intimacy]], [[Self-sabotage]], [[Alcohol addiction]]
+[[Emotional regulation]], [[Fear of success]], [[Relationships]], [[Avoidance]], [[Communication]], [[Shadow work]], [[Self-awareness]], [[Polarization]], [[Holding multiple truths]], [[Victimhood]], [[Pornography]], [[Personal branding]], [[Tantric sex]], [[Sexual shame]], [[Trauma]]

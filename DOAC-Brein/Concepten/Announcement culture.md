@@ -13,4 +13,4 @@ afleveringen: 1
 - Announcement culture: succes wordt hoger gewaardeerd als het aankondigbaar is. Ook in het klein: mensen willen liever tien afgevinkte to-do's dan echt denkwerk, omdat je je dan productiever voelt. — [[0070 - Grace Beverley How To Build A Multi-Million Pound Empire At 24]] `1:18:57`
 
 ## Verwant
-[[Hustle culture]], [[Empowerment]], [[Therapy]], [[Relationship]], [[Toxic positivity]], [[Hiring]], [[Self-compassion]], [[Leadership]], [[Mental health]], [[Gender bias]], [[Social media]], [[Coping mechanism]], [[Cancel culture]], [[Imposter syndrome]], [[Trauma]]
+[[Mental health]], [[Delegation]], [[Toxic positivity]], [[Self-care]], [[Gender bias]], [[Self-compassion]], [[Perfectionism]], [[Micromanagement]], [[Cognitive dissonance]], [[Work culture]], [[Leadership]], [[Friendship]], [[Imposter syndrome]], [[Resilience]], [[Privilege]]

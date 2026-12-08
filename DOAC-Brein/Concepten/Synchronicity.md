@@ -14,4 +14,4 @@ afleveringen: 1
 - Rubin gelooft dat synchroniciteit en innerlijk weten meer van het leven bepalen dan data; wie zichzelf niet vertrouwt heeft een roestige antenne. Gebruik je intuïtie zo vaak mogelijk, zoals bij het kiezen van een partner (daar waren geen metrics voor). ⚠️ — [[0617 - How Do You Know When Your Art Is Actually Finished]] `1:23:05`
 
 ## Verwant
-[[Creative process]], [[Identity]], [[Meditation]], [[Self-trust]], [[Reset]], [[Creativity]], [[Mental health]], [[Deadline]], [[Spirituality]], [[Intrinsic motivation]], [[Artificial intelligence]], [[Procrastination]], [[Indefensibility]], [[Quitting]], [[Perfectionism]]
+[[Mental health]], [[Feedback]], [[Intrinsic motivation]], [[Comparison]], [[Procrastination]], [[Artificial intelligence]], [[Intuition]], [[Time horizon]], [[Perfectionism]], [[Creativity]], [[Point of view]], [[Self-trust]], [[Risk taking]], [[Indefensibility]], [[Meditation]]

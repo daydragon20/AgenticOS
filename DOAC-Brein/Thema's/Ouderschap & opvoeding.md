@@ -3,10 +3,10 @@ type: thema
 ---
 # Ouderschap & opvoeding
 
-22 afleveringen.
+26 afleveringen.
 
 ## Kernconcepten
-[[Parenting]], [[Entrepreneurship]], [[Resilience]], [[Work-life balance]], [[Fatherhood]], [[Social media]], [[Authenticity]], [[Depression]], [[Perfectionism]], [[Grief]], [[Therapy]], [[Creativity]], [[Criticism]], [[Forgiveness]], [[Imposter syndrome]], [[Leadership]], [[Addiction]], [[Fear]], [[Focus]], [[Hiring]], [[Workaholism]], [[Self-awareness]], [[Regret]], [[Happiness]], [[Artificial intelligence]], [[Cancel culture]], [[Ego]], [[Company culture]], [[Stress]], [[Boundaries]], [[Acceptance]], [[Family]], [[Mental health]], [[Limiting belief]], [[Self-esteem]], [[Visualization]], [[Accountability]], [[Sleep hygiene]], [[Masculinity]], [[Monogamy]]
+[[Parenting]], [[Fatherhood]], [[Entrepreneurship]], [[Resilience]], [[Work-life balance]], [[Social media]], [[Authenticity]], [[Depression]], [[Grief]], [[Therapy]], [[Perfectionism]], [[Creativity]], [[Criticism]], [[Stress]], [[Forgiveness]], [[Imposter syndrome]], [[Leadership]], [[Sleep]], [[Addiction]], [[Masculinity]], [[Monogamy]], [[Fear]], [[Focus]], [[Hiring]], [[Workaholism]], [[Self-awareness]], [[Regret]], [[Happiness]], [[Artificial intelligence]], [[Cancel culture]], [[Ego]], [[Company culture]], [[Boundaries]], [[Acceptance]], [[Family]], [[Gender gap]], [[Mental health]], [[Limiting belief]], [[Self-esteem]], [[Visualization]]
 
 ## Afleveringen
 - [[0636 - The Hacker Who Hunts Predators Do These 3 Things Before You Get Hacked!]]
@@ -15,6 +15,10 @@ type: thema
 - [[0609 - Testosterone Expert The Truth About DAD BOD & Why Women Find Fathers More]]
 - [[0599 - Why Are You Still Letting Fear Control Your Future]]
 - [[0583 - Bruno Fernandes Roy Keane Twisted My Words. They Offered Me £200M, I Said]]
+- [[0366 - The Gender Expert Men Are Emotionally Dependent On Women & We're Treating]]
+- [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]]
+- [[0349 - The Fertility Expert Delaying Having Kids Is Impacting Your Future Childr]]
+- [[0326 - The Orgasm Expert Women Don’t Like Penetrative Sex As Much As Men! This I]]
 - [[0314 - Thierry Henry (EXCLUSIVE) I Cried Every Single Day, Dealing With Depressi]]
 - [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]]
 - [[0302 - Busta Rhymes His Death Stopped My Career! Busta Rhymes Finally Opens Up A]]

@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 15
+afleveringen: 17
 ---
 # Honesty
 
-*Komt voor in 15 aflevering(en).*
+*Komt voor in 17 aflevering(en).*
 
 ## Hoe gasten het zien
 - Eerlijkheid naar jezelf en anderen als kernwaarde; een mentale gewoonte die je blijft trainen. — [[0111 - The Subtle Art Of Not Giving A Fck Mark Manson]]
@@ -16,6 +16,8 @@ afleveringen: 15
 - Eerlijkheid als wat zijn leven redde. — [[0261 - JACKASS Star Steve-O A SHOCKING Story Of Unaddressed Childhood Trauma, 3-]]
 - Niet liegen, ook geen witte leugens, als sterkste hefboom voor relaties en reputatie. — [[0270 - WARNING By Sam Harris ChatGPT Could Be The Start Of The End. AI Could Des]]
 - Niet liegen, ook niet wit; een ware uitspraak werkt op alle niveaus en tijdstippen tegelijk. — [[0301 - Doctor Jordan Peterson The NUMBER ONE Reason For Divorce! & The One Small]]
+- Volgens de AA-lijn val je terug in gebruik als je een compulsieve leugenaar blijft; eerlijkheid was voor Tim het moeilijkste onderdeel. — [[0339 - Tim Dillon (Comedian) The Boomers Are A Selfish Generation!. Gen Z Has Ex]]
+- Stoppen met liegen tegen jezelf en die leugens ongevraagd aan anderen te vertellen; anders sterf je als leugenaar. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]]
 
 ## Advies
 - **Wees eerlijk tegen je partner, ook over lastige zaken.** — De beste relaties zijn die waarin je alles kunt zeggen zonder vrees voor aanstoot. — [[0081 - Ben Fogle - Overcoming My Lifelong Battle With Self-doubt]] `1:10:51`
@@ -37,6 +39,8 @@ afleveringen: 15
 - **Pas de Gulden Regel toe bij het geven van feedback.** — Mensen die slecht werk doen worden geholpen door eerlijkheid; een leugen stuurt hen de wereld in om daar alsnog te falen. — [[0270 - WARNING By Sam Harris ChatGPT Could Be The Start Of The End. AI Could Des]] `1:31:58`
 - **Spreek met je partner af dat jullie elkaar altijd de waarheid vertellen, ook als die onaangenaam is.** — Zonder dit kom je nergens en kun je de ander niet vertrouwen. — [[0301 - Doctor Jordan Peterson The NUMBER ONE Reason For Divorce! & The One Small]] `43:43`
 - **Stop met liegen en stop met dingen doen waarvan je weet dat ze verkeerd zijn.** — Je komt dichter bij de waarheid en hebt de werkelijkheid aan je kant; leugens leiden tot ellende. — [[0301 - Doctor Jordan Peterson The NUMBER ONE Reason For Divorce! & The One Small]] `1:25:31`
+- **Wees eerlijk, ook in herstel.** — Als je een compulsieve leugenaar blijft, val je volgens het AA-principe terug in gebruik. — [[0339 - Tim Dillon (Comedian) The Boomers Are A Selfish Generation!. Gen Z Has Ex]] `26:26`
+- **Wees eerlijk tegen jezelf en vertel anderen geen ongevraagde leugens.** — Leven met falsehoods geeft depressie, angst en impostor-gevoelens. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `02:34`
 
 ## Inzichten
 - Holly Tucker: liever een gat dan een eikel naast je; McConaughey: geef mij de eikel, want dan weet je tenminste waar je staat. Jake en Steven willen vooral duidelijkheid over waar ze staan. — [[0060 - Lessons From 50 Of The Worlds Greatest Minds with Jake Humphrey]] `41:21`
@@ -84,6 +88,14 @@ afleveringen: 15
 - Moet je een wit leugentje vertellen, dan zijn er stroomopwaarts slangen die je niet hebt behandeld: je zat al in een slechte positie. Het antwoord is eerlijkheid eerder in het proces. — [[0301 - Doctor Jordan Peterson The NUMBER ONE Reason For Divorce! & The One Small]] `1:03:51`
 - Een trauma herstel je door de misstap terug te vinden: wat was de verkeerde afslag, wat was de juiste, en leg die nieuwe weg vast. Dan brengt je brein het verleden niet meer terug, omdat je een weg vooruit hebt (ook de manier om met je partner een oplossing te onderhandelen). ⚠️ — [[0301 - Doctor Jordan Peterson The NUMBER ONE Reason For Divorce! & The One Small]] `1:04:21`
 - Het leven wordt spannender als je niet liegt: je hebt de realiteit aan je kant, en wie liegt, werkt de werkelijkheid tegen. — [[0301 - Doctor Jordan Peterson The NUMBER ONE Reason For Divorce! & The One Small]] `1:25:31`
+- Tim wist dat zijn beter leven nuchterheid en eerlijkheid inhield, zonder verder stappenplan. Dat was voldoende om te beginnen. — [[0339 - Tim Dillon (Comedian) The Boomers Are A Selfish Generation!. Gen Z Has Ex]] `23:16`
+- AA is moeilijk voor een comedian omdat je je niet achter grappen kunt verstoppen. Eerlijkheid is het zwaarst: volgens het programma ga je weer drinken of gebruiken als je een compulsieve leugenaar blijft. — [[0339 - Tim Dillon (Comedian) The Boomers Are A Selfish Generation!. Gen Z Has Ex]] `26:26`
+- Onderdeel van herstel is jezelf en anderen vergeven en een lijst maken van mensen die je hebt benadeeld, zodat je bij hen je excuses kunt aanbieden voor bijvoorbeeld stelen en liegen. Het is moeilijk maar nodig om over de drempel te komen. — [[0339 - Tim Dillon (Comedian) The Boomers Are A Selfish Generation!. Gen Z Has Ex]] `27:28`
+- Eigen grootste spijt: hij had zijn grootmoeder moeten verontschuldigen voor de zorgen die zijn druggebruik haar bezorgde. Mensen onderschatten hoeveel angst hun gedrag veroorzaakt bij anderen. — [[0339 - Tim Dillon (Comedian) The Boomers Are A Selfish Generation!. Gen Z Has Ex]] `1:40:10`
+- Als je niet eerlijk wordt tegen jezelf, sterf je als leugenaar. Veel mensen liegen tegen zichzelf en brengen die leugens ongevraagd naar anderen, uit onzekerheid of angst, en social media versterkt dat. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `02:34`
+- Ouder zijn betekent niet dat iemand gelijk heeft; mensen mogen en moeten hun fouten erkennen en herstellen, op elke leeftijd. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `11:30`
+- Mensen liegen tegen zichzelf dat zij het levensstijl-lot kunnen ontlopen; iedereen die op dezelfde manier leeft, eindigt hetzelfde. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `54:55`
+- Een ayahuasca-reis eerder dit jaar was levensveranderend: de openbaring was dat hij moest stoppen met liegen tegen zichzelf en tegen anderen, en het maakte falsheid kapot. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `1:01:10`
 
 ## Protocollen
 - **Eerlijk jezelf bevragen**: Stel de vraag: waarom wil ik dit (baan, spreekbeurt, nieuwsbrief, volgers)? → Probeer meerdere antwoorden, ook het antwoord dat je niet wilt horen. → Merk hoe elk antwoord voelt en of het waar lijkt. → Bespreek het met een eerlijke klankbord zoals een partner. — [[0111 - The Subtle Art Of Not Giving A Fck Mark Manson]] `58:29`
@@ -91,4 +103,4 @@ afleveringen: 15
 - **Eerlijke feedback bij emotionele ander**: Zeg in het moment iets waars en steunends → Wacht tot de adrenaline weg is → Bel de volgende dag en geef rationele feedback — [[0176 - Simon Sinek The Advice Young People NEED To Hear]] `1:39:12`
 
 ## Verwant
-[[Anxiety]], [[Communication]], [[Purpose]], [[Relationships]], [[Identity]], [[Happiness]], [[Self-awareness]], [[Mindfulness]], [[Leadership]], [[Social media]], [[Authenticity]], [[Resilience]], [[Trust]], [[Trauma]], [[Mental health]]
+[[Relationships]], [[Anxiety]], [[Communication]], [[Purpose]], [[Resilience]], [[Happiness]], [[Social media]], [[Self-awareness]], [[Authenticity]], [[Identity]], [[Mental health]], [[Mindfulness]], [[Leadership]], [[Grief]], [[Trust]]

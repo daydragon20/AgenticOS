@@ -25,4 +25,4 @@ afleveringen: 6
 - Steven plaatst een kanttekening: ondernemerschap is een bias van mensen met bepaalde achtergrond; hij ziet zijn eigen privilege (twee ouders, genen) en vraagt of advies ook toepasbaar is voor wie dat mist. Hanauer schat dat minder dan 5% van de mensen ondernemend is en wil een paradigma voor iedereen; Priestley wijst op 6 miljoen zelfstandigen op 30 miljoen werkenden in het VK. — [[0587 - Death of the Middle Class Billionaire vs Entrepreneur DEBATE - Daniel Pri]] `2:23:07`
 
 ## Verwant
-[[Social media]], [[Therapy]], [[Hiring]], [[Resilience]], [[Authenticity]], [[Happiness]], [[Validation seeking]], [[Parenting]], [[Leadership]], [[Gender bias]], [[Trauma]], [[Work-life balance]], [[Friendship]], [[Burnout]], [[Self-care]]
+[[Social media]], [[Resilience]], [[Therapy]], [[Hiring]], [[Parenting]], [[Authenticity]], [[Happiness]], [[Validation seeking]], [[Self-care]], [[Gender bias]], [[Leadership]], [[Friendship]], [[Trauma]], [[Work-life balance]], [[Burnout]]

@@ -13,4 +13,4 @@ afleveringen: 1
 - Waarden en doelen verschillen: een doel eindigt zodra je het haalt, een waarde is een pad dat je hele leven doorloopt en waar je steeds naar terugkeert als het leven je er weg trekt. — [[0122 - World Leading Psychologist How To Detach From Overthinking & Anxiety Dr J]] `33:08`
 
 ## Verwant
-[[Mortality]], [[Emotion]], [[Sleep]], [[Self-compassion]], [[Confidence]], [[Core belief]], [[Affirmations]], [[Intrinsic motivation]], [[Self-esteem]], [[Breathing exercises]], [[Overload]], [[Anxiety]], [[Intrusive thoughts]], [[Cognitive analytic therapy]], [[Values]]
+[[Acceptance and commitment therapy]], [[Relationships]], [[Intrinsic motivation]], [[Overload]], [[Cognitive analytic therapy]], [[Sleep]], [[Self-compassion]], [[Breathing exercises]], [[Values]], [[Core belief]], [[Habit]], [[Anxiety]], [[Mental filter]], [[Confidence]], [[Mortality]]

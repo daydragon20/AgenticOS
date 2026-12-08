@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 52
+afleveringen: 60
 ---
 # Therapy
 
-*Komt voor in 52 aflevering(en).*
+*Komt voor in 60 aflevering(en).*
 
 ## Hoe gasten het zien
 - Een neutrale buitenstaander kan helderheid geven; Joe noemt sport zijn therapie en deed een sessie. — [[0061 - Joe Wicks on Addiction, Childhood Trauma, Depression And World Domination]]
@@ -53,6 +53,10 @@ afleveringen: 52
 - Gratis therapie van zijn therapeut hielp hem herstellen; therapie wordt voor mannen uit zijn milieu zelden gezien als normaal. — [[0307 - “Dynamo Is Dead!” - The Heartbreaking True Story Of Why Dynamo The Magici]]
 - Hij probeerde het, voelde na vier sessies dat hij de uren vulde en dat het niet werkte voor hem. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]]
 - Hulp zoeken bij een professional; Henry zegt dat hij 'iemand ziet' en dat het helpt. — [[0314 - Thierry Henry (EXCLUSIVE) I Cried Every Single Day, Dealing With Depressi]]
+- Helpt je het verhaal over jezelf te herschrijven en patronen te zien. — [[0332 - The Relationship Therapist This Statistically Is The Best Age To Get Marr]]
+- Therapie kan goed zijn maar ook niet; Tim heeft het gebruikt, nu even niet. — [[0339 - Tim Dillon (Comedian) The Boomers Are A Selfish Generation!. Gen Z Has Ex]]
+- Hij begon eind 2015 of begin 2016, eerst eenmaal per week, en noemt het onmisbaar voor genezing. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]]
+- Therapie helpt hem prioriteiten te herordenen, minder te piekeren en opgekropte zaken kwijt te raken; geen zwakte maar kracht. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]]
 - Hij vond therapie te zelfreferentieel en vreesde dat het stimuleert om anderen of het verleden de schuld te geven, waardoor je regie over je eigen leven opgeeft. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]]
 - Therapie is geen eenmalige oplossing maar werk dat je altijd moet blijven doen. — [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]]
 - Een neutrale luisteraar die met een paar vragen helpt je eigen problemen op te lossen en je verantwoordelijk houdt. — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]]
@@ -121,6 +125,12 @@ afleveringen: 52
 - **Combineer therapie met gedrag-eerst.** — Therapie verandert denken, gedrag verandert zelfbeeld. — [[0304 - Mel Robbins Saying These 2 Words Will Fix Your Anxiety! The New Trick For]] `30:21`
 - **Zoek therapie, ook als je uit een milieu komt waar dat 'zwak' lijkt.** — Hulp vragen bleek de sleutel tot herstel en het doorbreken van het cyclisch zelfhaat. — [[0307 - “Dynamo Is Dead!” - The Heartbreaking True Story Of Why Dynamo The Magici]] `1:05:15`
 - **Praat met een professional of vertrouwde persoon als je merkt dat het niet goed gaat.** — Wie zijn problemen wegduwt, krijgt ze later allemaal tegelijk. — [[0314 - Thierry Henry (EXCLUSIVE) I Cried Every Single Day, Dealing With Depressi]] `1:30:31`
+- **Werk vooraf aan je triggers (bijvoorbeeld angstige gehechtheid) voor je een relatie aangaat.** — Wie actief werkt aan trauma is een goede partner; wie niets doet niet. — [[0321 - Paul Brunson The 7030 Body Shape Is Scientifically The Most Sexy, The ONE]] `1:05:15`
+- **Leer ouders en kinderen de simpele basis: educatie, validatie, zelfbeschuldiging doorbreken, jezelf leren vertrouwen.** — Volgens de gast zijn deze eenvoudige stappen zeer effectief. — [[0329 - The Narcissism Doctor 1 In 6 People Are Narcissists!, Are Narcissists Bet]] `07:19`
+- **Probeer eerst eigen aandeel in een conflict te zien voordat je de ander verandert.** — Je kunt alleen jezelf veranderen. — [[0332 - The Relationship Therapist This Statistically Is The Best Age To Get Marr]] `04:07`
+- **Probeer therapie, maar behandel het niet als gegarandeerd.** — Het kan helpen bij het verwerken van trauma, maar werkt niet voor iedereen. — [[0339 - Tim Dillon (Comedian) The Boomers Are A Selfish Generation!. Gen Z Has Ex]] `53:26`
+- **Zoek therapie en gebruik meerdere genezingsmiddelen.** — Succes alleen loste zijn angst en depressie niet op. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `1:00:39`
+- **Overweeg therapie en probeer het minstens een keer.** — Het geeft je andere prioriteiten en lucht opgekropte dingen op; het is geen schande. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `1:37:16`
 - **Stop niet met therapie en mentale routines zodra je je beter voelt.** — Mentale gezondheid is dagelijks werk, geen eenmalige genezing. — [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]] `18:16`
 - **Zoek hulp en praat erover, ook als het zwak voelt.** — Wat eerst zwak voelde bleek achteraf kracht. — [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]] `20:18`
 - **Zoek hulp via therapie als je vastzit, zeker als je een ander wilt helpen.** — Mensen lossen veel problemen zelf op door ze uit te spreken. — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]] `50:08`
@@ -234,6 +244,19 @@ afleveringen: 52
 - Therapie was financieel een extra stressor, totdat zijn therapeut Edward Sim aanbood het gratis te doen; die vriendelijkheid hielp hem ook zin terug te vinden in andere mensen. — [[0307 - “Dynamo Is Dead!” - The Heartbreaking True Story Of Why Dynamo The Magici]] `1:05:15`
 - In arbeidersmilieus leer je 'keep calm and carry on' en dat praten over problemen zwak is; Dynamo wil tonen dat om hulp vragen en gebroken zijn mag. — [[0307 - “Dynamo Is Dead!” - The Heartbreaking True Story Of Why Dynamo The Magici]] `1:20:51`
 - Therapie werkte niet voor hem: na een paar sessies voelde hij dat hij het uur vulde. Hij vindt meer in geloof en in zijn vrouw, die hem eerlijk terechtwijst. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]] `58:36`
+- Therapie is waardevol maar vaak ontoegankelijk en de tevredenheid is wisselend; veel werk kun je zelf doen met boeken, podcasts, journalen en meditatie. Lees het boek van de gast en doe de oefeningen. ⚠️ — [[0321 - Paul Brunson The 7030 Body Shape Is Scientifically The Most Sexy, The ONE]] `1:05:46`
+- Veel mensen komen in therapie met de wens dat iemand anders verandert; de vraag is waar je eigen keuzes en bijdrage aan het patroon liggen. — [[0332 - The Relationship Therapist This Statistically Is The Best Age To Get Marr]] `03:34`
+- We zoeken onbewust het vertrouwde: partners die lijken op wie ons in onze jeugd pijn deden, omdat dat onze enige ervaring van liefde is. Therapie verandert op wie je valt. — [[0332 - The Relationship Therapist This Statistically Is The Best Age To Get Marr]] `32:08`
+- Therapie is deels 'unknowen': oude verhalen als 'ik ben niet slim' of 'ik ben onbemind' herzien, zoals een schrijver een personage herziet. — [[0332 - The Relationship Therapist This Statistically Is The Best Age To Get Marr]] `01:04:14`
+- Mensen zijn bang voor therapie omdat je moet veranderen en een masker afzet; mensen om je heen saboteren je verandering omdat jouw verandering hen een spiegel voorhoudt. — [[0332 - The Relationship Therapist This Statistically Is The Best Age To Get Marr]] `01:12:25`
+- Therapie werkte voor haar niet: haar moeder is psycholoog en niemand klikte; ze denkt dat het niet voor iedereen is. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]] `1:30:38`
+- Hij dacht dat een nieuwe baan zijn stress zou oplossen. Drie of vier jaar later had hij meer succes en geld dan ooit, maar de paniekaanvallen en depressie waren onveranderd of erger, en dat bracht hem naar therapie rond 2015. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `44:32`
+- Zijn kantelpunt in 2015: hij vroeg zich af of hij zijn vader zou worden, met vrouwen, drugs en alcohol als radiostar, en koos het rechte pad om zijn gezin niet te verliezen. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `53:22`
+- Het verschil in therapiegebruik is groot: er is bijna 100 procent verschil tussen witte en zwarte Amerikanen in het zoeken van geestelijke zorg. Gesprekken met Neil Brennan, Pete Davidson en Debbie Brown, en tv-serie Girlfriends, normaliseerden therapie voor hem. ⚠️ — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `58:34`
+- Naar de mening van de gast kan voortdurend therapie over een trauma (bij een collega-medic na 9/11) hem in dat trauma vasthouden; therapie hoort vooruit te helpen. Dit is een persoonlijke opvatting die tegen gangbare zorg ingaat. ⚠️ — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]] `1:29:45`
+- Therapie was voor hem als de sportschool: eerst ongemakkelijk, daarna een opluchting; je weet het antwoord vaak al maar een expert bevestigt het. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `1:37:16`
+- De meeste mensen kroppen dingen op in hun lichaam; therapie is een uitlaatklep, geen zwakte maar een teken van sterkte. Hij gelooft dat niemand uit een goede therapeut stapt met de gedachte dat hij het niet nodig had. ⚠️ — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `1:39:24`
+- Zijn therapeut Justin heeft zijn lijst met prioriteiten herschud en zijn denken vereenvoudigd; hij overdenkt veel dingen. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `1:41:57`
 - Hij vond therapie niet fijn omdat het te zelfreferentieel aanvoelde en uitnodigde om anderen, het verleden of zijn moeder de schuld te geven, wat hem het gevoel gaf regie op zijn leven weg te geven. Hij zegt zelf dat dit geen kritiek op therapie in het algemeen is. ⚠️ — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `15:24`
 - Toen hij zich beter ging voelen stopte hij met de dingen die hij in therapie leerde, waarna het gevoel terugkwam; hij beseft nu dat therapie geen oplossing is maar continu werk. — [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]] `12:00`
 - De eerste duidelijke klachten (emotioneel, wisselende dagen) begonnen drie à vier jaar geleden na een verloren titelgevecht; dat bracht hem naar therapie. — [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]] `17:15`
@@ -249,7 +272,9 @@ afleveringen: 52
 - **Omgaan met racistische vijandigheid zoals Harewoods moeder het leerde**: Houd je hoofd hoog en laat het je niet raken → Merk op dat dit niet altijd werkt en geef toe wat het met je doet → Praat er later over in plaats van het weg te stoppen → Zoek therapie als het zich ophoopt — [[0185 - David Harewood The Chilling Story Of How A Hollywood Star Lost His Mind]] `19:18`
 - **Eenzaamheid doorbreken**: Begin met therapie om vaardigheden en lichaamstaal te trainen (Brunson: 3 tot 6 maanden) → Zoek één persoon om rapport mee op te bouwen, heel langzaam → Bouw van daaruit een community — [[0187 - World’s No.1 Matchmaker How To FIND And KEEP Real Love! Paul Brunson]] `1:05:41`
 - **Herstel uit een depressie volgens Khalifa**: Blijf in therapie (twee sessies per week in 2019-2020). → Laat je therapeut je doorverwijzen naar een psychiater. → Gebruik medicatie onder begeleiding (zij gebruikte Lexapro en propranolol). → Houd een steunsysteem van vrienden en collega's. → Houd werk en doelen die je aanmoedigen. → Bouw langzaam nieuwe successen op waar je trots op bent. — [[0248 - Mia Khalifa's Heart Breaking Reality Of Being Controlled By The Adult Ind]] `53:37`
+- **Charlamagnes genezingstoolkit**: Wekelijkse therapie → Meditatie en ademhalingsoefeningen → Reiki en kristallen → Plantaardige geneeskunde en een ayahuasca-reis → Gebed en dagelijkse affirmaties — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `1:00:39`
+- **Terugkomen na een zwaar ongeluk (Cowell)**: Na de operatie: eerst de pijn doorstaan en afbouwen van pijnstillers zodra het kan. → Begin met 20 stappen in de tuin. → Bouw steeds verder op, tot 20.000-30.000 stappen per dag. → Let op de voeten; ze moeten eraan wennen. → Gebruik de tijd om na te denken en eventueel therapie te starten. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `1:33:09`
 - **Ochtendroutine voor mentaal herstel**: Sta vroeg op → Lees iets → Schrijf in je dagboek → Drink koffie en zit rustig → Doe iets moeilijks in de ochtend — [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]] `18:16`
 
 ## Verwant
-[[Resilience]], [[Parenting]], [[Social media]], [[Authenticity]], [[Anxiety]], [[Grief]], [[Trauma]], [[Vulnerability]], [[Creativity]], [[Boundaries]], [[Addiction]], [[Self-awareness]], [[Purpose]], [[Entrepreneurship]], [[Childhood trauma]]
+[[Resilience]], [[Social media]], [[Grief]], [[Parenting]], [[Authenticity]], [[Anxiety]], [[Trauma]], [[Creativity]], [[Boundaries]], [[Relationships]], [[Vulnerability]], [[Addiction]], [[Happiness]], [[Self-awareness]], [[Childhood trauma]]

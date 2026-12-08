@@ -16,4 +16,4 @@ afleveringen: 1
 - **Ochtendroutine van Brecka**: Raak met blote voeten de aarde aan (bodem, gras, zand). → Doe 8 minuten Wim Hof-achtige ademhaling: 3 rondes van 30 diepe ademhalingen, na de laatste uitademing vasthouden, diep inademen, vasthouden, langzaam uitademen. → Begin als beginner met 3 rondes van 5 ademhalingen en bouw op naar 10, 15, 20, 25, 30. → Ga in de eerste 45 minuten na het opstaan in natuurlijk ochtendlicht. — [[0225 - The Man Who Predicts How Long You Have Left To Live (To The Nearest Month]] `1:12:21`
 
 ## Verwant
-[[MTHFR]], [[Cortisol]], [[Grounding]], [[Sleep]], [[Catecholamine]], [[Gut motility]], [[Circadian rhythm]], [[Vitamin D3]], [[Insulin resistance]], [[Homocysteine]], [[Ketogenic diet]], [[Hypoxia]], [[Folic acid]], [[Methylfolate]], [[Oxygen therapy]]
+[[Cortisol]], [[Folic acid]], [[Emotional regulation]], [[Circadian rhythm]], [[Comfort]], [[Vitamin D3]], [[Homocysteine]], [[Ketogenic diet]], [[Oxygen therapy]], [[Sleep]], [[Catecholamine]], [[COMT]], [[Serotonin]], [[Insulin resistance]], [[Triglycerides]]

@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 10
+afleveringen: 12
 ---
 # Pornography
 
-*Komt voor in 10 aflevering(en).*
+*Komt voor in 12 aflevering(en).*
 
 ## Hoe gasten het zien
 - Porno is niet ontworpen als educatie; wie het zo gebruikt krijgt een vertekend beeld, al biedt het ook herkenning voor wie buiten de norm valt. — [[0074 - World Leading Sex Therapist - How To Avoid Having Bad Sex - Kate Moyle]]
@@ -15,6 +15,8 @@ afleveringen: 10
 - Porno schept volgens Peer een onmogelijke verwachting aan uiterlijk en seks, wat veel mensen beschadigt. — [[0282 - The No.1 Celebrity Therapist The WEIRD Trick To Get Your Sex Life Back, F]]
 - Het grootste ongecontroleerde experiment op jonge mannen; modereren houdt de drive om uit huis te gaan overeind. — [[0286 - The Relationships Professor “This Is An Emergency!” The Number Of Men Hav]]
 - Porno lost drie emotionele kwetsbaarheden van veel mannen op: afwijzing, prestatieangst en onzekerheid over het plezier van de ander. — [[0305 - Esther Perel (Love & Sex Expert) Why Men Love Porn More Than Their Partne]]
+- Entertainment, geen realistisch script; risico's: kinderen zien het jong (gemiddeld 13 jaar), dopaminecycli, gewenning. — [[0338 - The Better-Sex Doctor The Link Between Masturbating & Prostate Cancer! Th]]
+- Volgens Perry netto-negatief: verslavend, schadelijk voor performers, normaliseert geweld, schaadt relaties. — [[0361 - Casual Sex Is Almost Always Dangerous For Women! This Is What Casual Sex]]
 - Niet per se slecht, maar kan verwachtingen vervormen en bij veel gebruik desensitiseren of vertrouwen schaden als het verborgen wordt. — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]]
 
 ## Advies
@@ -23,6 +25,9 @@ afleveringen: 10
 - **Neem een belofte aan om samen te zijn in plaats van alleen.** — Volgens Williamson verhoogt dit het verlangen in de relatie. — [[0237 - Chris Williamson The Shocking New Research On Why Men And Women Are No Lo]] `1:35:51`
 - **Wees open naar je partner over porngebruik.** — Verbergen is volgens Williamson een groot rood vlag en voedt schaamte en zelfhaat. — [[0237 - Chris Williamson The Shocking New Research On Why Men And Women Are No Lo]] `1:35:20`
 - **Moderer je pornogebruik.** — Verminderde motivatie om partners te ontmoeten. — [[0286 - The Relationships Professor “This Is An Emergency!” The Number Of Men Hav]] `24:28`
+- **Praat met je kinderen over porno en blokkeer het niet alleen.** — Kinderen zien het toch via vrienden; hun hersenen zijn nog niet klaar om het te begrijpen. — [[0338 - The Better-Sex Doctor The Link Between Masturbating & Prostate Cancer! Th]] `01:03:14`
+- **Stop met porn.** — Porn is verslavend, ondermijnt de drive voor echte relaties en vormt je smaak. — [[0361 - Casual Sex Is Almost Always Dangerous For Women! This Is What Casual Sex]] `1:28:18`
+- **Ga niet in op risicovolle handelingen zoals wurgen met iemand die je nauwelijks kent.** — Wurgen is riskant en wordt door porn genormaliseerd; vrouwen die het onverwacht krijgen vinden het angstaanjagend. — [[0361 - Casual Sex Is Almost Always Dangerous For Women! This Is What Casual Sex]] `1:33:28`
 
 ## Inzichten
 - Leren over seks uit porno is als leren autorijden door The Fast and the Furious te kijken: porno is niet als educatie gemaakt. — [[0074 - World Leading Sex Therapist - How To Avoid Having Bad Sex - Kate Moyle]] `21:38`
@@ -42,8 +47,18 @@ afleveringen: 10
 - Porno is het grootste ongecontroleerde experiment op jonge mannen en nauwelijks onderzocht omdat academici er niet mee geassocieerd willen worden; porno modereren behoudt de drive om het huis uit te gaan en risico te nemen. ⚠️ — [[0286 - The Relationships Professor “This Is An Emergency!” The Number Of Men Hav]] `22:24`
 - Angst voor afwijzing is een van de belangrijkste emotionele kwetsbaarheden van veel mannen en maakt porno aantrekkelijk: je wordt nooit afgewezen. Porno lost ook de angst voor incompetentie en onzekerheid of de ander geniet op. — [[0305 - Esther Perel (Love & Sex Expert) Why Men Love Porn More Than Their Partne]] `1:16:22`
 - Als porno die kwetsbaarheden wegneemt, zullen AI en virtual reality dat nog beter doen; Perel noemt het fantastisch maar eng, zeker voor eenzame mensen die het als betere vervanging zien. — [[0305 - Esther Perel (Love & Sex Expert) Why Men Love Porn More Than Their Partne]] `1:17:24`
+- Seksuele voorlichting is slecht: in 13 Amerikaanse staten hoeft het niet accuraat te zijn; minstens een op vier adolescenten leert seks van porno, dat gemonteerd en niet realistisch is. — [[0338 - The Better-Sex Doctor The Link Between Masturbating & Prostate Cancer! Th]] `18:13`
+- Porno is entertainment, niet per se slecht, maar blootstelling van kinderen (gemiddelde leeftijd 13 jaar) is zorgelijk: hersenen niet volgroeid, dopamine, verkeerd beeld van seks. Problematisch gebruik zou 4% zijn, waarschijnlijk meer; het kan een copingmechanisme worden met schaamte-cirkel. ⚠️ — [[0338 - The Better-Sex Doctor The Link Between Masturbating & Prostate Cancer! Th]] `01:02:12`
+- Mannen denken dat een penis ongeveer 6 inch zou moeten zijn terwijl het gemiddelde 5,1-5,3 inch is; vrouwen kiezen gemiddeld ongeveer gemiddelde lengte en omtrek (studie via dildoverkoop); grootte is vaak irrelevant of zelfs pijnlijk, omdat clitorale stimulatie geen penetratie vraagt. ⚠️ — [[0338 - The Better-Sex Doctor The Link Between Masturbating & Prostate Cancer! Th]] `01:38:44`
+- Porn is netto-negatief: de industrie is uitbuitend, heeft hoge zelfmoord- en drugsratio's onder performers en is 'prostitutie met de camera in de kamer'. — [[0361 - Casual Sex Is Almost Always Dangerous For Women! This Is What Casual Sex]] `1:26:44`
+- Overmatige porn kan de gevoeligheid verlagen en seks met een echte partner moeilijker maken ('death grip syndrome', vooral anekdotisch via Reddit); stoppen lijkt erectieproblemen te verbeteren. Perry bedenkt 'cultural death grip syndrome': constante seksuele prikkels verminderen de drive om relaties te vormen. ⚠️ — [[0361 - Casual Sex Is Almost Always Dangerous For Women! This Is What Casual Sex]] `1:27:45`
+- In samenlevingen waar seks alleen na het huwelijk kan, motiveert dat mannen enorm om te werken, geen misdaad te plegen en een huis te regelen. Premaritale seks, porn en later seksrobots halen die natuurlijke drijfveer weg. ⚠️ — [[0361 - Casual Sex Is Almost Always Dangerous For Women! This Is What Casual Sex]] `1:29:20`
+- Wurgen tijdens seks is bij jongeren veel gewoner geworden, vermoedelijk door porn; een ngo schat dat 2 miljoen Britse vrouwen ongewenst gewurgd zijn en dat ruwe seks tussen 2006 en 2016 tienvoudig toenam. Sommige vrouwen willen het ook (mimetisch, en vrouwen houden gemiddeld meer van gedomineerd worden), maar het is riskant met iemand die je nauwelijks kent. ⚠️ — [[0361 - Casual Sex Is Almost Always Dangerous For Women! This Is What Casual Sex]] `1:31:23`
+- Mannen die vrouwen doden verdedigen zich soms met 'ruwe consensuele seks'; de Britse wet is aangepast zodat dit minder werkt. — [[0361 - Casual Sex Is Almost Always Dangerous For Women! This Is What Casual Sex]] `1:32:25`
+- Sekswerkers die zeggen empowered te zijn zijn vaak niet representatief; mensen er middenin gebruiken een beschermend verhaal. Perry onderschrijft het Zweedse/Ierse/Franse model: kopen strafbaar, verkopen niet. ⚠️ — [[0361 - Casual Sex Is Almost Always Dangerous For Women! This Is What Casual Sex]] `1:36:05`
+- Porn is verslavend, schaadt je echte relaties, beïnvloedt je seksuele smaak (je traint je brein via orgasme) en vormt verwachtingen van lichamen en seks; smartphones maken dit de eerste generatie met porn vanaf jonge leeftijd. — [[0361 - Casual Sex Is Almost Always Dangerous For Women! This Is What Casual Sex]] `1:39:45`
 - Porno is gemaakt voor mannelijke vraag en vervormt verwachtingen; vrouwen denken dat ze kapot zijn omdat ze niet door penetratie klaarkomen, terwijl een vibrator of hand prima werkt. — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]] `1:05:41`
 - Of porno schadelijk is hangt van het stel en het gebruik af; als je alleen met porno kunt opgewonden raken of als gebruik verborgen wordt, kan dat schaden. Meta-analyses (door de host aangehaald) koppelen solo-porno aan lagere relatie- en seksuele tevredenheid. ⚠️ — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]] `1:08:15`
 
 ## Verwant
-[[Communication]], [[Intimacy]], [[Trauma]], [[Resilience]], [[Relationships]], [[Loneliness]], [[Quality time]], [[Love languages]], [[Attachment]], [[Sex therapy]], [[Relationship]], [[Compatibility]], [[Marriage]], [[Mental health]], [[Shame]]
+[[Communication]], [[Trauma]], [[Relationships]], [[Intimacy]], [[Resilience]], [[Loneliness]], [[Quality time]], [[Sex therapy]], [[Marriage]], [[Love languages]], [[Dating apps]], [[Sexual communication]], [[Parenting]], [[Hypergamy]], [[Testosterone]]

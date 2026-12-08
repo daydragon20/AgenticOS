@@ -18,4 +18,4 @@ afleveringen: 1
 - Sap, puree, mixen en drogen halen de beschermende vezels weg; hele vrucht blijft de beste zoete keuze. — [[0243 - The Scary New Research On Sugar & How They Made You Addicted To It! Jessi]] `1:05:21`
 
 ## Verwant
-[[Protein]], [[Fat loss]], [[Insulin]], [[Soleus muscle]], [[Fiber]], [[Sleep]], [[Carbohydrate]], [[Mental health]], [[Lang leven & veroudering]], [[PCOS]], [[Cravings]], [[Insulin resistance]], [[Glucose spike]], [[Glycation]], [[Depersonalization]]
+[[Mental health]], [[Fertility]], [[Carbohydrate]], [[Fat loss]], [[PCOS]], [[Exercise]], [[Breakfast]], [[Glucose spike]], [[Acetic acid]], [[Sleep]], [[Alzheimer's disease]], [[Fiber]], [[Protein]], [[Insulin resistance]], [[Inflammation]]

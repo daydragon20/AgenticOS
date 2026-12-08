@@ -42,4 +42,4 @@ afleveringen: 6
 - Zijn drijfveer na succes is plezier en afwisseling: nieuwe projecten zoals een dinosaurusprogramma of een Apple TV-serie, en wisselen tussen documentaire, boek en film. — [[0201 - Stephen Fry “Lost, alone and I wanted to take my life”]] `1:31:46`
 
 ## Verwant
-[[Imposter syndrome]], [[Relationship]], [[Work-life balance]], [[Mental health]], [[Work ethic]], [[Mentorship]], [[Social media]], [[Resilience]], [[Gold medal depression]], [[Exercise]], [[Fulfilment]], [[People pleasing]], [[Authenticity]], [[Validation seeking]], [[Self-awareness]]
+[[Imposter syndrome]], [[Work-life balance]], [[Relationship]], [[Mental health]], [[Work ethic]], [[Exercise]], [[Gold medal depression]], [[Resilience]], [[Mentorship]], [[Social media]], [[People pleasing]], [[Self-awareness]], [[Authenticity]], [[Parenting]], [[Fulfilment]]

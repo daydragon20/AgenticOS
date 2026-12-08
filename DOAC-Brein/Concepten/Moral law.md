@@ -17,4 +17,4 @@ afleveringen: 1
 - C.S. Lewis vond in ongeveer veertig religies en filosofieën de gouden regel terug. Dat wijst volgens Lennox op een ingebouwd moreel besef. — [[0586 - Christian Apologist The Truth About Christianity (And Why Atheism Is Fadi]] `01:00:31`
 
 ## Verwant
-[[Job displacement]], [[Trauma & rouw]], [[Hell]], [[Brain hemispheres]], [[Problem of evil]], [[Resurrection]], [[Deepfake]], [[Creativity]], [[Forgiveness]], [[Totalitarianism]], [[Evidence-based trust]], [[Transhumanism]], [[Religion]], [[Narrow AI]], [[Consciousness]]
+[[Transhumanism]], [[Forgiveness]], [[Technologie & AI]], [[Grace]], [[Trauma & rouw]], [[Meaning of life]], [[Creativity]], [[Totalitarianism]], [[Brain hemispheres]], [[Artificial general intelligence]], [[Resurrection]], [[Hell]], [[Mathematics]], [[Job displacement]], [[Deepfake]]

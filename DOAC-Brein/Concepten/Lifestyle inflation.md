@@ -19,4 +19,4 @@ afleveringen: 1
 - Bartlett: gokwinkels zitten in arme wijken omdat een uitbetaling daar levensveranderend lijkt; geldonzekerheid uit de jeugd dwingt mensen later te signaleren dat ze het hebben. ⚠️ — [[0164 - Krept From Rapper To Building A £17.5 Million Baby Business!]] `55:57`
 
 ## Verwant
-[[Team building]], [[Credit score]], [[Therapy]], [[Grief]], [[Role model]], [[Mental health]], [[Product development]], [[Authenticity]], [[Overdelivery]], [[Product-market fit]], [[Trust]], [[Independence]], [[Suicide]], [[Financial literacy]], [[Startup valuation]]
+[[Comfort zone]], [[Mental health]], [[Overdelivery]], [[Suicide]], [[Grief]], [[Avoidance]], [[EISSEIS]], [[Authenticity]], [[Conflict resolution]], [[Independence]], [[Startup valuation]], [[Resilience]], [[Product-market fit]], [[Trust]], [[Team building]]

@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 7
+afleveringen: 9
 ---
 # First principles thinking
 
-*Komt voor in 7 aflevering(en).*
+*Komt voor in 9 aflevering(en).*
 
 ## Hoe gasten het zien
 - Terug naar de onderliggende behoefte en vragen of je die anders kunt vervullen dan het standaardmodel. — [[0057 - E56 She Cheated On Me and Thats Not All - with Dr. Aria]]
@@ -14,6 +14,8 @@ afleveringen: 7
 - Beginnen bij wat waar is en een oplossing bouwen, niet kopiëren hoe het eerder gedaan werd. — [[0195 - Bumble Founder World’s Youngest Female Self-Made Billionaire Whitney Wolf]]
 - Conventies in twijfel trekken en terug naar wat waar is; Bartlett koppelt haar succes bij eBay hieraan. — [[0239 - NastyGal Founder I Was A Stripper! A Shoplifter! Then Built A $400m Busin]]
 - Een probleem terugbrengen tot de natuurkundige basis en alle regels, protocollen en metaforen als aanbeveling zien; Musk berekende de materiaalkosten van een raket om zelf te kunnen bouwen. — [[0303 - The Man Who Followed Elon Musk Everywhere Elon's Dad Abused Him, His Tran]]
+- Opnieuw vanaf de grond bedenken hoe iets zou moeten werken in plaats van concurrenten te kopiëren. — [[0325 - Hinge Dating App CEO Everyone Said Hinge Was A TERRIBLE idea! The 7 Love]]
+- Een fanbase die al vol zit (zoals worstelaars) vertalen naar muziekverkoop in plaats van de gebruikelijke route. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]]
 
 ## Advies
 - **Breek een verwachting van geluk op in de onderliggende behoefte.** — Het conventionele model is niet de enige weg naar die behoefte. — [[0057 - E56 She Cheated On Me and Thats Not All - with Dr. Aria]] `01:25:55`
@@ -35,6 +37,10 @@ afleveringen: 7
 - First principles: raketten kopen in Rusland mislukte, dus rekende Musk de materiaalkosten (Inconel, koolstofvezel, brandstof) uit en zag dat 10x lagere productiekosten een eigen raket mogelijk maakten. — [[0303 - The Man Who Followed Elon Musk Everywhere Elon's Dad Abused Him, His Tran]] `26:40`
 - Musk wil via first principles regels en risicomijdende cultuur omzeilen: de VS zijn volgens hem veranderd van een natie van risiconemers in een land met meer regelgevers dan risiconemers. — [[0303 - The Man Who Followed Elon Musk Everywhere Elon's Dad Abused Him, His Tran]] `27:43`
 - Wie 'het kan niet' zegt moet vaak worden uitgedaagd: Musk eiste dat een serverfarm van 6 maanden terug naar 6 weken en uiteindelijk 6 dagen, en haalde het op een extreme manier zelf voor elkaar. — [[0303 - The Man Who Followed Elon Musk Everywhere Elon's Dad Abused Him, His Tran]] `29:51`
+- McLeod herstartte Hinge twee keer: in 2012 naar een mobiele app, in 2015/2016 een volledige reboot met halvering van het personeel en een nieuw ontwerp voor mensen die een langetermijnrelatie willen. De tweede reboot kwam voort uit de wens het bedrijf te bouwen dat bij zijn waarden past. — [[0325 - Hinge Dating App CEO Everyone Said Hinge Was A TERRIBLE idea! The 7 Love]] `26:24`
+- Concurrenten negeren: McLeod verbood zijn team naar de concurrentie te kijken en wilde hun apps niet op zijn telefoon, om zich op innovatie voor de eigen klant te richten. — [[0325 - Hinge Dating App CEO Everyone Said Hinge Was A TERRIBLE idea! The 7 Love]] `53:52`
+- Grote vooruitgang vraagt grote innovatiesprongen en dus veel mislukking; 'test en itereer' van grote techbedrijven is anders dan de overtuiging van een oprichter die door blijft gaan. Later vult hij dit aan: bij een groter bedrijf eerst diep onderzoek naar het probleem en pas dan durven falen. — [[0325 - Hinge Dating App CEO Everyone Said Hinge Was A TERRIBLE idea! The 7 Love]] `54:53`
+- Cowell redeneerde vanuit de fanbase: worstelaars verkochten Wembley uit, dus fans kopen ook een album; dat bleek te kloppen en leverde miljoenen verkopen op. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `50:43`
 
 ## Protocollen
 - **Terug naar de onderliggende behoefte**: Benoem wat je denkt nodig te hebben om gelukkig te zijn (bijv. huwelijk, kinderen, omzet). → Vraag wat dat je zou geven (genegenheid, intimiteit, verbondenheid, stabiliteit, status). → Vraag of je die behoefte op een andere manier kunt vervullen dan het conventionele model. — [[0057 - E56 She Cheated On Me and Thats Not All - with Dr. Aria]] `01:25:55`
@@ -42,4 +48,4 @@ afleveringen: 7
 - **First principles-kostenanalyse**: Bepaal de grondstofkosten van elk onderdeel (bijv. Inconel, koolstofvezel, brandstof) → Vergelijk de totale kosten van het product met de som der materialen → Zoek de factor waarmee je de productiekost kunt verlagen (bijv. 10x) → Bouw zelf als de berekening klopt — [[0303 - The Man Who Followed Elon Musk Everywhere Elon's Dad Abused Him, His Tran]] `26:40`
 
 ## Verwant
-[[Resilience]], [[Leadership]], [[Product-market fit]], [[Burnout]], [[Authenticity]], [[Marketing]], [[Hiring]], [[Sleep]], [[Happiness]], [[Work-life balance]], [[Risk taking]], [[Emotional regulation]], [[Brand]], [[Purpose]], [[Angel investing]]
+[[Resilience]], [[Authenticity]], [[Product-market fit]], [[Sleep]], [[Leadership]], [[Work-life balance]], [[Happiness]], [[Marketing]], [[Burnout]], [[Hiring]], [[Mental health]], [[Parenting]], [[Risk taking]], [[Vulnerability]], [[Entrepreneurship]]

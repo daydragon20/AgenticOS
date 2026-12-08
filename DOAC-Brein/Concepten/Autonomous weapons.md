@@ -23,4 +23,4 @@ afleveringen: 3
 - Wie de digitale wereld controleert hoeft alleen te wachten tot mensen fabrieken, chips en leger automatiseren; het leger volgt het civiele gezag alleen zolang mensen het doen. Auto warcom is een voorbeeld van snelle automatisering. — [[0622 - AI Whistleblower We Haven't Trained Them To Be Good Or Ethical!]] `1:02:27`
 
 ## Verwant
-[[Universal basic income]], [[Geopolitics]], [[Cybersecurity]], [[Transhumanism]], [[Mutually assured destruction]], [[Superintelligence]], [[Existential risk]], [[Omni-use technology]], [[Deepfake]], [[Scaling laws]], [[Radical abundance]], [[Unemployment]], [[Open source]], [[Artificial intelligence]], [[Short-termism]]
+[[Universal basic income]], [[Transhumanism]], [[Mutually assured destruction]], [[Geopolitics]], [[Cybersecurity]], [[Superintelligence]], [[Existential risk]], [[Race condition]], [[Artificial intelligence]], [[Pessimism aversion trap]], [[Large language model]], [[Nation state]], [[Energy]], [[Short-termism]], [[Unemployment]]

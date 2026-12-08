@@ -42,4 +42,4 @@ afleveringen: 4
 - **Feminien en masculien leren herkennen**: Nodig een paar vrienden uit die vooral feminien handelen en een paar die vooral masculien handelen. → Geef elke groep een probleem om op te lossen en observeer het verschil. → Doe de waarderingsoefening: vraag iemand hoe zij het zou oplossen en probeer haar manier. → Oefen dagelijks (Mo doet dit vijf jaar) en kies een thema zoals flow. — [[0144 - Happiness Expert Returns Retrain Your Brain For Maximum Happiness Mo Gawd]] `1:53:55`
 
 ## Verwant
-[[Relationships]], [[Self-awareness]], [[Addiction]], [[Attachment]], [[Ego]], [[Meditation]], [[Gratitude]], [[Happiness]], [[Money]], [[Creativity]], [[Epigenetics]], [[Trauma]], [[Stress]], [[Self-worth]], [[Acceptance]]
+[[Relationships]], [[Self-awareness]], [[Addiction]], [[Ego]], [[Attachment]], [[Happiness]], [[Gratitude]], [[Meditation]], [[Money]], [[Acceptance]], [[Creativity]], [[Trauma]], [[Epigenetics]], [[Self-worth]], [[Stress]]

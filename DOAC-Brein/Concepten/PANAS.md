@@ -14,4 +14,4 @@ afleveringen: 1
 - Cheerleaders maken geen goede CEO's: ze negeren bedreigingen, willen geen slecht nieuws en kunnen geen slechte beoordelingen geven. — [[0317 - No. 1 Happiness Expert If Your Friends Get Divorced So Will You! Single F]] `1:01:39`
 
 ## Verwant
-[[Beweging]], [[Cortisol]], [[Dating]], [[Meaning]], [[Default mode network]], [[Purpose]], [[Mindfulness]], [[Wisdom]], [[Satisfaction]], [[Gratitude]], [[Politics]], [[Leadership]], [[Hedonic treadmill]], [[Spirituality]], [[Integrity]]
+[[Cortisol]], [[Enjoyment]], [[Oxytocin]], [[Arrival fallacy]], [[Jealousy]], [[Mindfulness]], [[Purpose]], [[Relationships]], [[Exercise]], [[Empathy versus compassion]], [[Loneliness]], [[Learned helplessness]], [[Satisfaction]], [[Hedonic treadmill]], [[Parenting]]

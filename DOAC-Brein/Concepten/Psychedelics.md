@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 16
+afleveringen: 17
 ---
 # Psychedelics
 
-*Komt voor in 16 aflevering(en).*
+*Komt voor in 17 aflevering(en).*
 
 ## Hoe gasten het zien
 - Ayahuasca als begeleide, pijnlijke ervaring die Dan veel zelfinzicht gaf; alleen onder begeleiding. — [[0055 - Overcoming Depression, Burnout, Anxiety and Insomnia with Dan Murray-Sert]]
@@ -19,6 +19,7 @@ afleveringen: 16
 - Mogelijk onderdeel van een bewust vormgegeven rite of passage en van sterfbegeleiding. — [[0270 - WARNING By Sam Harris ChatGPT Could Be The Start Of The End. AI Could Des]]
 - Een meerdaagse ayahuasca-ceremonie liet haar de cyclus van zelfhaat zien en hielp haar eruit. — [[0290 - Jada Pinkett Smith (EXCLUSIVE) “I just wanted to stay ALIVE until 4pm!”,]]
 - Ketamine herordende Brians hersenpatronen; een korte periode van openheid voor nieuwe patronen. — [[0297 - The Anti-Ageing Expert I Have The Erection Of An 18 Year Old!, This Food]]
+- Middelen als psilocybine, MDMA en ibogaine die hersenfunctie veranderen en trauma, depressie en verslaving kunnen behandelen. — [[0341 - The Longevity Expert The Truth About Ozempic, The Magic Weight Loss Drug]]
 - Therapeutisch effectief (depressie, PTSS) maar volgens Hancock ook een instrument om bewustzijn en de aard van de werkelijkheid te onderzoeken. — [[0588 - Archaeology WARNING They Secretly Found Antarctica 300 Years Before Us -]]
 - Tyson gebruikt ze niet omdat zijn brein al slecht werkt; hij zou ze enkel nemen als ze dichter bij objectieve realiteit brengen. — [[0596 - Neil deGrasse Tyson Aliens, Simulation Theory and Black Holes]]
 - Shawn gebruikte psilocybine, 5-MeO-DMT en ibogaine; hij ziet voordelen maar waarschuwt dat het een geestelijke wereld opent die misschien niet bedoeld is voor mensen. — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]]
@@ -31,6 +32,7 @@ afleveringen: 16
 - **Gebruik psychedelica of een andere praktijk om een meditatie-gewoonte op te bouwen.** — Het legt paden aan die je later kunt herhalen zonder middel. — [[0158 - Michael Pollan How To Change Your Mind]] `40:44`
 - **Gebruik meditatie en zo mogelijk begeleide psychedelica als hulpmiddel voor inzicht.** — Voor de meeste mensen is er weinig ander weg naar dit soort inzicht. — [[0270 - WARNING By Sam Harris ChatGPT Could Be The Start Of The End. AI Could Des]] `1:42:24`
 - **Wees voorzichtig met je gedachten bij zelfhaat of doodswens; ze zijn niet altijd betrouwbaar.** — De geest bedriegt ons; wat wil sterven is vaak een deel van jezelf, niet jij. — [[0290 - Jada Pinkett Smith (EXCLUSIVE) “I just wanted to stay ALIVE until 4pm!”,]] `01:29:53`
+- **Pre-treat met magnesium en laat je monitoren bij gebruik van ibogaine.** — Ibogaine kan het QT-interval verlengen en een fatale hartritmestoornis geven. — [[0341 - The Longevity Expert The Truth About Ozempic, The Magic Weight Loss Drug]] `01:08:41`
 - **Gebruik ayahuasca of andere grote psychedelica alleen serieus, voorbereid en in een kleine groep.** — Het werk begint na de ceremonie; grote groepen van 100+ en onverantwoorde aanbieders zijn gevaarlijk. — [[0588 - Archaeology WARNING They Secretly Found Antarctica 300 Years Before Us -]] `1:28:09`
 - **Bereid je goed voor op psychedelische sessies met respect en bid indien gelovig.** — Ryan zag een ernstige negatieve ervaring en waarschuwt voor de risico's. — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]] `55:17`
 
@@ -75,6 +77,8 @@ afleveringen: 16
 - Na ketamine veranderden Brians hersenpatronen sterk (stabiel in de vijf dagen ervoor, gehusseld na de dosis, na drie tot vier dagen weer vormend); hij ziet een therapeutisch venster van een tot drie dagen waarin hij open staat voor nieuwe patronen. ⚠️ — [[0297 - The Anti-Ageing Expert I Have The Erection Of An 18 Year Old!, This Food]] `28:47`
 - Subjectieve ervaringen zijn onbetrouwbaar; meting met hersendata zou psychedelica-onderzoek sneller en breder toepasbaar kunnen maken. — [[0297 - The Anti-Ageing Expert I Have The Erection Of An 18 Year Old!, This Food]] `30:52`
 - Brians paddenstoelervaring toonde hem hoe fragiel zijn waarneming van de werkelijkheid is: een kleine capsule kan alles verschuiven, dus hij zegt weinig te kunnen vertrouwen. — [[0297 - The Anti-Ageing Expert I Have The Erection Of An 18 Year Old!, This Food]] `32:59`
+- Psychedelica veranderen de structuur en functie van de hersenen (o.a. via BDNF dat nieuwe verbindingen laat groeien), en hoeven anders dan gewone medicijnen maar één of twee keer te worden gebruikt voor langdurig effect. — [[0341 - The Longevity Expert The Truth About Ozempic, The Magic Weight Loss Drug]] `01:04:34`
+- Ibogaine zet onthoudingsverschijnselen bij verslaving in één dosis uit; Hyman speculeert dat noribogaine ook voedselverslaving zou kunnen aanpakken. Het grootste risico is verlenging van het QT-interval (hartritmestoornis), te mitigeren met magnesium en monitoring. ⚠️ — [[0341 - The Longevity Expert The Truth About Ozempic, The Magic Weight Loss Drug]] `01:07:07`
 - Ayahuasca werkt omdat de liaan een stof bevat die het darmenzym blokkeert dat DMT afbreekt, zodat DMT oraal actief wordt en uren werkt. Gerookt werkt DMT 10 minuten. Aan Imperial College wordt DMT per infuus gegeven om de piek vast te houden; er is geen tolerantie bij DMT. — [[0588 - Archaeology WARNING They Secretly Found Antarctica 300 Years Before Us -]] `1:09:59`
 - Ervaren ayahuasca-gebruikers melden vaak een morele dimensie: je voelt de pijn die je aan anderen hebt gedaan vanuit hun standpunt. Je kunt het verleden niet veranderen maar wel herhaling voorkomen. De echte werk komt na de ceremonie in de integratie. — [[0588 - Archaeology WARNING They Secretly Found Antarctica 300 Years Before Us -]] `1:11:33`
 - Psychedelica zijn volgens Hancock een technologie om uit je eigen weg te gaan en andere lagen van de werkelijkheid te ervaren, zoals de microscoop bacteriën zichtbaar maakte. Mensen melden onafhankelijk dezelfde DMT-wezens, wat vragen oproept over de aard van de werkelijkheid en het bewustzijn. ⚠️ — [[0588 - Archaeology WARNING They Secretly Found Antarctica 300 Years Before Us -]] `1:21:22`
@@ -91,4 +95,4 @@ afleveringen: 16
 - **Psychedelisch kompas met integratie**: Gebruik psilocybine alleen in een medisch begeleide of goed voorbereide context (in het onderzoek ongeveer drie doses). → Laat de ervaring van verbondenheid je richting aanwijzen. → Bouw na afloop gewoontes en relaties die die verbondenheid in je dagelijks leven brengen (diepe meditatie, openstellen, wegnemen van muren). — [[0082 - Johann Hari - Everything You Think You Know About Meaning & Happiness Is]] `1:12:28`
 
 ## Verwant
-[[Addiction]], [[Sleep]], [[Entrepreneurship]], [[Relationships]], [[Mental health]], [[Work-life balance]], [[Anxiety]], [[Depression]], [[Social media]], [[Gratitude]], [[Happiness]], [[Purpose]], [[Mindfulness]], [[Therapy]], [[Intimacy]]
+[[Sleep]], [[Addiction]], [[Entrepreneurship]], [[Relationships]], [[Mental health]], [[Work-life balance]], [[Anxiety]], [[Happiness]], [[Depression]], [[Purpose]], [[Social media]], [[Grief]], [[Gratitude]], [[Mindfulness]], [[Parenting]]

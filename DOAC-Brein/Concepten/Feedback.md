@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 15
+afleveringen: 17
 ---
 # Feedback
 
-*Komt voor in 15 aflevering(en).*
+*Komt voor in 17 aflevering(en).*
 
 ## Hoe gasten het zien
 - Zeggen hoe iemand het moet doen leidt tot 'word meer zoals ik'; geef liever je reactie en aandacht. — [[0140 - How To Find Ultimate Fulfilment At Work Marcus Buckingham]]
@@ -12,6 +12,7 @@ afleveringen: 15
 - 360-graden feedback gebruikt om te leren hoe anderen je zien, want dat verschilt van je zelfbeeld. — [[0169 - VP Of Meta Running A Trillion Dollar Business With An Incurable Illness N]]
 - Slecht nieuws zonder emotie, goed nieuws met veel emotie; de complimentensandwich werkt niet. — [[0176 - Simon Sinek The Advice Young People NEED To Hear]]
 - Alleen luisteren en bedanken; een emotionele reactie wijst erop dat het mogelijk waar is. — [[0230 - Simon Sinek Opens Up About His Struggle with Loneliness, Love, Dating!]]
+- Te veel feedback verwerken kan je creatieve werk verpesten; je weegt liever of het goed voelt en of mensen die je vertrouwt het goed vinden. — [[0339 - Tim Dillon (Comedian) The Boomers Are A Selfish Generation!. Gen Z Has Ex]]
 - Een goede producer luistert, vraagt door en zegt eerlijk wat hij ervan vindt, maar geeft geen oordeel over of iemand het mag maken. — [[0617 - How Do You Know When Your Art Is Actually Finished]]
 
 ## Advies
@@ -32,6 +33,7 @@ afleveringen: 15
 - **Corrigeer mensen onder vier ogen, niet publiek.** — Publiek kleineren verhoogt jouw status ten koste van de ander en is zelfzuchtig. — [[0190 - The Number One Reason This Generation Is Struggling Scott Galloway]] `59:15`
 - **Bel een oude ex en vraag naar zijn of haar perspectief op hoe jij was in de relatie.** — Je leert hoe je overkwam en wat je zelf niet ziet; je kunt niets meer verknoeien. — [[0230 - Simon Sinek Opens Up About His Struggle with Loneliness, Love, Dating!]] `48:57`
 - **Reageer op feedback alleen met 'dank je' en let op je emotionele reactie.** — Je kunt het negeren als je het oneens bent, maar de nerf die geraakt wordt is informatie. — [[0230 - Simon Sinek Opens Up About His Struggle with Loneliness, Love, Dating!]] `50:02`
+- **Beperk de feedback die je op je creatieve werk binnenlaat.** — Feedback kan je laten maken wat anderen willen en de schoonheid van je werk vernietigen. — [[0339 - Tim Dillon (Comedian) The Boomers Are A Selfish Generation!. Gen Z Has Ex]] `1:08:59`
 - **Leer het onderscheid tussen wat jij echt vindt en wat je van anderen hebt overgenomen.** — Advies is gebaseerd op het verhaal van de adviseur, niet op dat van jou. — [[0617 - How Do You Know When Your Art Is Actually Finished]] `2:10:22`
 - **Vraag bij een creatieve samenwerking eerst wat iemand wil bereiken en luister echt.** — Mensen worden zelden echt gehoord en vertellen zelf wat ze willen als iemand luistert. — [[0617 - How Do You Know When Your Art Is Actually Finished]] `44:34`
 - **Geef feedback direct en eerlijk zonder het persoonlijk te maken.** — Dan zijn er geen gekrenkte gevoelens en blijft de kwaliteit hoog. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `22:12`
@@ -60,6 +62,8 @@ afleveringen: 15
 - Simon dissecteerde samen met een ex haar relatie met verantwoordelijkheid in plaats van beschuldiging, en ze omhelsden elkaar dankbaar; je hoort zelden hoe je werkelijk overkwam. — [[0230 - Simon Sinek Opens Up About His Struggle with Loneliness, Love, Dating!]] `46:55`
 - De enige gemene deler in al je mislukte relaties ben jij; bel na verloop van tijd een oude ex en vraag hoe je overkwam, want je verliest er niets mee. — [[0230 - Simon Sinek Opens Up About His Struggle with Loneliness, Love, Dating!]] `48:57`
 - Bij feedback zeg je alleen dankjewel; een emotionele reactie zoals woede wijst erop dat het mogelijk waar is. — [[0230 - Simon Sinek Opens Up About His Struggle with Loneliness, Love, Dating!]] `50:02`
+- Narcisten kunnen geen feedback verwerken; alleen van iemand met veel meer macht luisteren ze, en dan als compliance. Daarna verhalen ze die frustratie op een kwetsbaarder doelwit thuis. — [[0329 - The Narcissism Doctor 1 In 6 People Are Narcissists!, Are Narcissists Bet]] `1:04:48`
+- Het hele feedbackprobleem: wie constant luistert naar wat het publiek wil, gaat dingen maken om te behagen en vernietigt wat zijn werk goed maakt. Reacties zijn geldig voor degene die ze heeft, maar je hoeft ze niet te gebruiken om je werk te programmeren; kijk of het goed voelt, of het grappig is en of mensen die je vertrouwt het goed vinden. — [[0339 - Tim Dillon (Comedian) The Boomers Are A Selfish Generation!. Gen Z Has Ex]] `1:08:27`
 - Een goede coach luistert werkelijk: mensen hebben zelden iemand die écht luistert, en door gehoord te worden vertellen ze zelf wat ze willen. Zijn werk is de blokkades weghalen die ze zichzelf in de weg leggen. — [[0617 - How Do You Know When Your Art Is Actually Finished]] `45:04`
 - Rubin heeft geen vertrouwen in recepten: iedereen geeft advies op basis van eigen verhaal. Luister naar veel, liefst tegenstrijdige bronnen, en neem de tijd tot je weet wat voor jou het juiste antwoord is. — [[0617 - How Do You Know When Your Art Is Actually Finished]] `2:09:51`
 - White is zelf hardcore fan en daarom de klant: hij duwt productie, matchmaking en sponsoring dagelijks tot het is zoals hij het wil. Zijn producer krijgt vrijheid om te experimenteren en krijgt direct eerlijke feedback zonder gekrenkte gevoelens. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `21:40`
@@ -73,4 +77,4 @@ afleveringen: 15
 - **Gesprek met een ex over de relatie**: Wacht tot de breuk wat is gezakt → Bel en bied eerst excuses aan → Vraag hoe zij jou in de relatie zagen → Luister en zeg alleen dankjewel → Bekijk wat bij je raakt en neem verantwoordelijkheid zonder beschuldiging — [[0230 - Simon Sinek Opens Up About His Struggle with Loneliness, Love, Dating!]] `48:57`
 
 ## Verwant
-[[Leadership]], [[Resilience]], [[Entrepreneurship]], [[Communication]], [[Parenting]], [[Mental health]], [[Purpose]], [[Happiness]], [[Self-awareness]], [[Work-life balance]], [[Vulnerability]], [[Empathy]], [[Social media]], [[Authenticity]], [[Trauma]]
+[[Leadership]], [[Resilience]], [[Parenting]], [[Mental health]], [[Communication]], [[Entrepreneurship]], [[Self-awareness]], [[Happiness]], [[Social media]], [[Purpose]], [[Authenticity]], [[Empathy]], [[Trauma]], [[Work-life balance]], [[Vulnerability]]

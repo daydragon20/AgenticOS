@@ -19,4 +19,4 @@ afleveringen: 1
 - **Een falend team ombuigen (Horners aanpak bij Red Bull)**: Luister enkele maanden en loop rond om je eigen beeld te vormen → Identificeer waar talent zit en waar een blamecultuur samenwerking blokkeert → Haal een leidinggevende technische topfiguur binnen die richting geeft → Bouw collectieve verantwoordelijkheid en duidelijke doelen op → Trek verder talent aan, ruim een paar zwakke plekken op en zorg voor een eigenaar die stabiliteit geeft → Weiger tevreden te zijn met de 'verwachte' positie — [[0186 - Christian Horner The Truth Behind Red Bull Racing's Success!]] `24:06`
 
 ## Verwant
-[[Youth in leadership]], [[Complacency]], [[Adaptability]], [[Continuous improvement]], [[Leadership]], [[Innovation]], [[Anxiety]], [[Recruitment]], [[Team culture]], [[Delegation]], [[Philanthropy]], [[Locus of control]], [[Motivation]], [[Work-life balance]], [[Comfort zone]]
+[[Comfort zone]], [[Visualization]], [[Delegation]], [[Philanthropy]], [[Innovation]], [[Youth in leadership]], [[Motivation]], [[Leadership]], [[Anxiety]], [[Pressure management]], [[Resilience]], [[Adaptability]], [[Attention to detail]], [[Work-life balance]], [[Team culture]]

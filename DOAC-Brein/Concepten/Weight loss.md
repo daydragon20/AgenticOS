@@ -1,15 +1,16 @@
 ---
 type: concept
-afleveringen: 3
+afleveringen: 5
 ---
 # Weight loss
 
-*Komt voor in 3 aflevering(en).*
+*Komt voor in 5 aflevering(en).*
 
 ## Hoe gasten het zien
 - Afvallen komt volgens James neer op energiebalans, niet op toxines of een wondermethode. — [[0120 - James Smith How To Create The Life You’ve Always Wanted]]
 - Beweging helpt vooral gewichtstoename en terugval voorkomen, minder het snel afvallen. — [[0262 - Harvard Professor 10,000 Steps A Day Is A LIE! Revealing The 7 BIG LIES A]]
 - Duurzaam, klein en geleidelijk afvallen zonder meer honger te krijgen; crashdiëten leiden tot jojo-effect. — [[0287 - The Food Doctor Extra Protein Is Making You Fatter! The 6 Food Lies Every]]
+- Zij verloor ongeveer 35 kilo in 2020 door werk te laten vallen, 2 tot 2,5 uur per dag te trainen, hoog eiwit zelf te koken en emotioneel werk. — [[0348 - Rebel Wilson I Experimented With Ozempic! Childhood Trauma Was The Reason]]
 
 ## Advies
 - **Begin met het principe, niet met een methode: eet iets minder dan je verbrandt.** — Alle diëten zijn verpakkingen van het calorietekort; het principe leren maakt je onafhankelijk. — [[0120 - James Smith How To Create The Life You’ve Always Wanted]] `31:54`
@@ -18,6 +19,10 @@ afleveringen: 3
 - **Blijf bewegen na een dieet.** — Voorkomt terugval in gewicht, zoals de politie- en Biggest Loser-voorbeelden laten zien. — [[0262 - Harvard Professor 10,000 Steps A Day Is A LIE! Revealing The 7 BIG LIES A]] `1:12:10`
 - **Breng je ultrabewerkt voedsel terug van ongeveer 60 procent naar minder dan 20 procent van je eten.** — Verandert hongersignalen en verbetert gewicht zonder jojo. — [[0287 - The Food Doctor Extra Protein Is Making You Fatter! The 6 Food Lies Every]] `1:16:54`
 - **Scheid sport van afvallen en pak het via voeding aan.** — Honger en compensatiegedrag nemen toe. — [[0287 - The Food Doctor Extra Protein Is Making You Fatter! The 6 Food Lies Every]] `1:22:00`
+- **Bouw je plan voor vetverlies rond volhouden en je eigen pijnpunten.** — Adherence is de belangrijkste voorspeller. — [[0328 - The Muscle Growth Doctor The Anti-Ageing Cure No One Is Talking About!, E]] `2:10:38`
+- **Maak een jaar van gezondheid met een publiek doel zodat je verantwoordelijk bent.** — Zo bleef ze verantwoordelijk, en zonder werkstress lukte volhouden. — [[0348 - Rebel Wilson I Experimented With Ozempic! Childhood Trauma Was The Reason]] `1:02:06`
+- **Zoek een motivatie groter dan jezelf als gewichtsverlies telkens mislukt.** — Na 20 mislukte pogingen werkte het pas met die motivatie. — [[0348 - Rebel Wilson I Experimented With Ozempic! Childhood Trauma Was The Reason]] `58:31`
+- **Luister naar je innerlijke gevoel ook als je team het afraadt.** — Haar team adviseerde zijn miljoenenniche te behouden, maar ze wist dat ze ongezond at. — [[0348 - Rebel Wilson I Experimented With Ozempic! Childhood Trauma Was The Reason]] `1:00:02`
 
 ## Inzichten
 - Eenheidsplannen laten mensen falen en zichzelf de schuld geven, terwijl het plan niet bij hen paste; veel mensen gaven hun ambities op door verkeerd advies. — [[0120 - James Smith How To Create The Life You’ve Always Wanted]] `29:21`
@@ -33,9 +38,22 @@ afleveringen: 3
 - Calorie-tellen is volgens obesitasexperts achterhaald: voedselkwaliteit, structuur van voedsel en individuele verschillen maken het onbruikbaar; 80 procent van de mensen die calorieen beperkt komt snel weer aan. ⚠️ — [[0287 - The Food Doctor Extra Protein Is Making You Fatter! The 6 Food Lies Every]] `1:17:54`
 - Calorierestrictie en extra sporten laten het hongersignaal stijgen; alleen middelen die het hongersignaal in de hersenen uitschakelen werken, wat de jojo verklaart. — [[0287 - The Food Doctor Extra Protein Is Making You Fatter! The 6 Food Lies Every]] `1:19:57`
 - Sporten alleen is een slechte manier om overtollig vet kwijt te raken: studies tonen dat evenveel mensen aankomen als afvallen; het metabolisme vertraagt, honger stijgt en mensen compenseren onbewust met eten. Sport blijft goed voor hersenen, hart en ziekten. ⚠️ — [[0287 - The Food Doctor Extra Protein Is Making You Fatter! The 6 Food Lies Every]] `1:21:30`
+- Voor vetverlies is de nummer één voorspeller van succes op lange termijn adherence aan je trainings- en voedingsplan, niet de methode. Je wilt vet verliezen, spier behouden en het eraf houden. — [[0328 - The Muscle Growth Doctor The Anti-Ageing Cure No One Is Talking About!, E]] `2:05:23`
+- Personaliseer je aanpak op basis van jouw pijnpunt (cravings, honger, haat aan sporten) in plaats van het 'perfecte' dieet. Mensen die zichzelf in een toestand van schaarste brengen, haken af. — [[0328 - The Muscle Growth Doctor The Anti-Ageing Cure No One Is Talking About!, E]] `2:09:04`
+- Door PCOS kwam ze rond 21-22 jaar snel zo'n 30 kilo aan; ze zag dat een groot meisje meer lachers kreeg en kwam via een universiteitscursus Comedy en Macht tot het inzicht dat mensen lachen om iemand met een fysiek opvallend kenmerk en die vooral als vriend, niet als geliefde zien. Ze besloot dit als troef in comedy te gebruiken. — [[0348 - Rebel Wilson I Experimented With Ozempic! Childhood Trauma Was The Reason]] `40:21`
+- Een vruchtbaarheidsarts zei haar zonder omwegen dat ze niet gezond was en dat gezondheid haar kansen op een baby verhoogde; dat doorbrak haar onderdrukking van het onderwerp en werd een motivatie die verder ging dan zichzelf. — [[0348 - Rebel Wilson I Experimented With Ozempic! Childhood Trauma Was The Reason]] `54:49`
+- Vroegere diëten (ongeveer 20 pogingen, gezondheidsboerderij) hielden maar kort, omdat het gewicht terugkwam en ze dacht dat haar lichaam rond 102 kilo zijn homeostase had. De motivatie van een kind maakte het ditmaal anders. — [[0348 - Rebel Wilson I Experimented With Ozempic! Childhood Trauma Was The Reason]] `57:26`
+- Haar team raadde af af te vallen omdat ze dan haar miljoenenniche zou verliezen; ze koos toch voor gezondheid en een mogelijk kind boven carrière. — [[0348 - Rebel Wilson I Experimented With Ozempic! Childhood Trauma Was The Reason]] `59:31`
+- Het gewichtsverlies lukte pas door het jaar 2020 te wijden aan gezondheid, openbaar op Instagram om verantwoordelijk te zijn, en door emoties te leren verwerken met een arts die door Anne Hathaway was aanbevolen. De sleutel was emotioneel werk, niet alleen minder eten en meer sporten. — [[0348 - Rebel Wilson I Experimented With Ozempic! Childhood Trauma Was The Reason]] `1:02:06`
+- Naast het emotionele werk trainde ze 2 tot 2,5 uur per dag, kookte ze zelf en at ze hoog in eiwitten, mogelijk gemaakt doordat de pandemie haar werk stillegde. — [[0348 - Rebel Wilson I Experimented With Ozempic! Childhood Trauma Was The Reason]] `1:04:11`
+- Ze verloor ongeveer 35 kilo en was bang het terug te krijgen; later kwam er ongeveer 10 kilo bij door het krijgen van een kind, minder sporten en de stress van regisseren. — [[0348 - Rebel Wilson I Experimented With Ozempic! Childhood Trauma Was The Reason]] `1:12:31`
+- Na haar gewichtsverlies vreesde men dat ze minder grappig zou zijn, maar Senior Year werd in 10 dagen op ongeveer 89 miljoen Netflix-accounts bekeken; haar comedy hangt van meer af dan lichaamsbouw. Sommige mensen reageren negatief op verandering omdat het hen confronteert met hun eigen keuzes. ⚠️ — [[0348 - Rebel Wilson I Experimented With Ozempic! Childhood Trauma Was The Reason]] `1:13:33`
+- Haar vader overleed aan een hartaanval met diabetescomplicaties, kort na Pitch Perfect 1; ze zag dat ze dezelfde route opging. — [[0348 - Rebel Wilson I Experimented With Ozempic! Childhood Trauma Was The Reason]] `1:14:34`
+- Na het afvallen kreeg ze veel positieve aandacht (deuren die opengehouden werden, boodschappen gedragen) wat ze zag als 'positief vooroordeel' voor aantrekkelijke mensen; ze vond het moeilijk om niet van die validatie te gaan houden. — [[0348 - Rebel Wilson I Experimented With Ozempic! Childhood Trauma Was The Reason]] `1:16:09`
 
 ## Protocollen
 - **Afvallen met het principe**: Schat je dagelijkse energieverbruik. → Eet ongeveer 15 procent minder. → Stel een eiwitdoel. → Werkt het niet, dan zit je nog te hoog; word je zwaarder, dan heb je het gemist. → Leer begrijpen hoe het werkt zodat je coach overbodig wordt. — [[0120 - James Smith How To Create The Life You’ve Always Wanted]] `31:54`
+- **Rebels gezondheidsjaar 2020**: Kies 2020 als het jaar van gezondheid en neem geen werk aan. → Maak het publiek op Instagram voor verantwoording. → Bel elke twee weken een arts die emoties en lichaam koppelt en verwerk emoties. → Train 2 tot 2,5 uur per dag. → Kook zelf en eet hoog-eiwit. — [[0348 - Rebel Wilson I Experimented With Ozempic! Childhood Trauma Was The Reason]] `1:02:06`
 
 ## Verwant
-[[Dopamine]], [[Sleep]], [[Personal branding]], [[Expectation]], [[Personal responsibility]], [[Calorie deficit]], [[Income satiety]], [[Consistency]], [[Confidence]], [[Pleasure]], [[Polarization]], [[Fatherhood]], [[Validation]], [[Compound growth]], [[Anxiety]]
+[[Sleep]], [[Dopamine]], [[Aging]], [[Inflammation]], [[Insulin]], [[Strength training]], [[Circadian rhythm]], [[Protein]], [[Brazilian jiu-jitsu]], [[Expectation]], [[Personal training]], [[Validation]], [[Income satiety]], [[Sunk cost fallacy]], [[Consistency]]

@@ -13,4 +13,4 @@ afleveringen: 1
 - Stemming (affect) beïnvloedt beslissingen, creativiteit en samenwerking. De lockdown geeft veel mensen een negatieve stemming: eenzaam, losgekoppeld en uitgeput. — [[0067 - The Secret To Loving Your Work with Bruce Daisley]] `09:45`
 
 ## Verwant
-[[Autonomy]], [[Default mode network]], [[Team size]], [[Employee engagement]], [[Meaning and purpose]], [[Creativity]], [[Career]], [[Content moderation]], [[Social connection]], [[Childhood trauma]], [[Regulation]], [[Collective effervescence]], [[Happiness]], [[Resilience]], [[Ego depletion]]
+[[Content moderation]], [[Loneliness]], [[Ego depletion]], [[Social connection]], [[Creativity]], [[Career]], [[Childhood trauma]], [[Resilience]], [[Autonomy]], [[Collective effervescence]], [[Remote work]], [[Meaning and purpose]], [[Happiness]], [[Decision fatigue]], [[Employee engagement]]

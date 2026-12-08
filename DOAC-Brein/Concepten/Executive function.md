@@ -15,4 +15,4 @@ afleveringen: 2
 - Per 45 minuten opgebouwde slaapschuld daalt executieve functie de volgende dag met 5-10% (Whoop-meting met mentale-controletests en Stroop). — [[0313 - The Fitness Scientist Even A Little Alcohol Is Hurting Your Health!, Late]] `1:08:21`
 
 ## Verwant
-[[Longevity]], [[Motivation]], [[Women's health]], [[Self-talk]], [[Inner compass]], [[Identity]], [[Discipline]], [[Relationship patterns]], [[Emotion]], [[Therapy]], [[Boundaries]], [[Estrogen]], [[Nervous system]], [[Drive]], [[Rock bottom]]
+[[Motivation]], [[Longevity]], [[Inner compass]], [[Jealousy]], [[Rock bottom]], [[Boundaries]], [[Courage]], [[Narcissism]], [[Self-awareness]], [[Gender differences]], [[Hope]], [[Women's health]], [[Estrogen]], [[Career]], [[Behavior first approach]]

@@ -31,4 +31,4 @@ afleveringen: 3
 - **Helpen om vooruit te komen zonder alles zelf te weten**: Bepaal wat je wilt of denkt te willen en zet één doel op de kaart → Neem dit mee als kompas naar gesprekken → Vraag mensen om een koffie of een gesprek om hun kijk → Neem de vragen en perspectieven mee, ook als ze je een andere richting op sturen → Houd onbeschermd IP voor jezelf — [[0234 - Alex Cooper The World's No.1 Female Podcaster Finally Opens Up! (Call Her]] `1:13:05`
 
 ## Verwant
-[[Purpose]], [[Vulnerability]], [[Leadership]], [[Trauma]], [[Therapy]], [[Bullying]], [[Why]], [[Infinite game]], [[Psychological safety]], [[360 feedback]], [[Mindfulness]], [[Relationship]], [[Active listening]], [[Empathy]], [[Career]]
+[[Purpose]], [[Leadership]], [[Trauma]], [[Vulnerability]], [[Therapy]], [[Bullying]], [[Service to others]], [[Mindfulness]], [[360 feedback]], [[Ethical fading]], [[Feedback]], [[Loneliness]], [[Strengths and weaknesses]], [[Communication]], [[Just cause]]

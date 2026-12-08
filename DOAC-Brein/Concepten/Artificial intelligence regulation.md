@@ -19,4 +19,4 @@ afleveringen: 1
 - Social media werd pas achteraf gereguleerd en schaadde kinderen; dat moet een negatief voorbeeld zijn voor AI. Principe: de economie is er voor mensen, niet andersom. — [[0629 - James Talarico America's Corrupt System Is Designed To Keep You Poor!]] `54:18`
 
 ## Verwant
-[[Job displacement]], [[Loving your neighbor]], [[Term limits]], [[Gerrymandering]], [[Health care monopoly]], [[Systemic reform]], [[Faith]], [[Tax policy]], [[Trickle-down economics]], [[Labor union]], [[Checks and balances]], [[Wealth inequality]], [[Crony capitalism]], [[Wealth tax]], [[Burnout]]
+[[Checks and balances]], [[Campaign finance reform]], [[Term limits]], [[Wealth inequality]], [[Systemic reform]], [[Gerrymandering]], [[AI dividend]], [[Labor union]], [[Child tax credit]], [[Carried interest loophole]], [[Crony capitalism]], [[Powell Memo]], [[Wealth tax]], [[Job displacement]], [[Trickle-down economics]]

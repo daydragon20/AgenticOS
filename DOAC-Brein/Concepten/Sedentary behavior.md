@@ -1,23 +1,35 @@
 ---
 type: concept
-afleveringen: 2
+afleveringen: 3
 ---
 # Sedentary behavior
 
-*Komt voor in 2 aflevering(en).*
+*Komt voor in 3 aflevering(en).*
 
 ## Hoe gasten het zien
 - Alle dieren zitten; het probleem is langdurig ononderbroken zitten en niets doen daarnaast. — [[0262 - Harvard Professor 10,000 Steps A Day Is A LIE! Revealing The 7 BIG LIES A]]
 - Langdurig zitten; aaneengesloten blokken van 4 uur hangen samen met hogere sterfte. — [[0313 - The Fitness Scientist Even A Little Alcohol Is Hurting Your Health!, Late]]
+- Lang stilzitten, gemiddeld 9-10 uur per dag, gekoppeld aan hart- en vaatziekte en dementie. — [[0323 - The Brain Professor Popular Treat Now Considered Deadlier Than Smoking!,]]
 
 ## Advies
 - **Sta regelmatig op uit je stoel.** — Onderbroken zitten activeert cellulaire mechanismen en verlaagt bloedsuiker. — [[0262 - Harvard Professor 10,000 Steps A Day Is A LIE! Revealing The 7 BIG LIES A]] `07:50`
 - **Breek zittijd op.** — Aaneengesloten zitblokken van 4 uur hangen samen met hogere sterfte. — [[0313 - The Fitness Scientist Even A Little Alcohol Is Hurting Your Health!, Late]] `1:29:39`
+- **Onderbreek lang zitten regelmatig.** — Zitten stapelt triglyceriden op, en korte onderbrekingen verbeteren insuline, triglyceriden en andere markers. — [[0323 - The Brain Professor Popular Treat Now Considered Deadlier Than Smoking!,]] `39:17`
+- **Volg je zittijd een paar weken.** — Besef van hoeveel je zit motiveert tot verandering. — [[0323 - The Brain Professor Popular Treat Now Considered Deadlier Than Smoking!,]] `01:01:29`
 
 ## Inzichten
 - Het gangbare idee dat zitten het nieuwe roken is klopt niet: alle dieren en ook jagers-verzamelaars zitten evenveel als westerlingen. Het verschil is dat wij ononderbroken zitten en bij niet-zitten ook niets doen. ⚠️ — [[0262 - Harvard Professor 10,000 Steps A Day Is A LIE! Revealing The 7 BIG LIES A]] `06:47`
 - Onderbroken zitten is gezonder dan ononderbroken zitten bij evenveel zittijd: wie elke 10-15 minuten opstaat zet cellulaire mechanismen en genen aan en verlaagt de bloedsuiker. Westerlingen zitten gemiddeld ongeveer 40 minuten aan een stuk. — [[0262 - Harvard Professor 10,000 Steps A Day Is A LIE! Revealing The 7 BIG LIES A]] `07:50`
 - Langdurige onafgebroken zitblokken van 4 uur hangen samen met meer sterfte; één uur sporten geeft geen vrijbrief om de rest van de dag te zitten. — [[0313 - The Fitness Scientist Even A Little Alcohol Is Hurting Your Health!, Late]] `1:29:07`
+- Sinds zo'n 2 miljoen jaar geleden zijn mensen jager-verzamelaars met afstanden van 20 km per dag; onze fysiologie is daarop afgestemd. De daling van beweging in de laatste paar honderd jaar (industriële revolutie, kantoorbanen, auto, schermen) is te kort om aanpassing te laten ontstaan. — [[0323 - The Brain Professor Popular Treat Now Considered Deadlier Than Smoking!,]] `08:14`
+- Hadza rusten en zitten even lang als wij (gemeten met versnellingsmeters), maar op de grond, gehurkt of geknield, waarbij je voortdurend wat spieractiviteit hebt. Stoelen halen die lage spieractiviteit weg; de oudste bekende stoelen zijn ongeveer 5000 jaar oud. — [[0323 - The Brain Professor Popular Treat Now Considered Deadlier Than Smoking!,]] `36:13`
+- Bij zitten gebruiken de spieren geen vetzuren uit bloedtriglyceriden, waardoor die opbouwen in de bloedvaten, wat samenhangt met hart- en vaatziekte. — [[0323 - The Brain Professor Popular Treat Now Considered Deadlier Than Smoking!,]] `35:43`
+- In gerandomiseerde labstudies leverde het onderbreken van 8 uur zitten met korte loopbandblokken (bijv. 2 minuten per 20 minuten) betere insuline-, triglyceriden- en andere cardiometabole markers op. — [[0323 - The Brain Professor Popular Treat Now Considered Deadlier Than Smoking!,]] `41:18`
+- Het dementierisico stijgt niet-lineair met zitten: 10 uur zitten per dag ten opzichte van 9 uur geeft ongeveer 10% meer risico, 12 uur ongeveer 60% meer risico (vergeleken met 9-9,5 uur). Boven ongeveer 9,5 uur gaat het exponentieel omhoog. — [[0323 - The Brain Professor Popular Treat Now Considered Deadlier Than Smoking!,]] `59:57`
+- Maar 25% van de volwassenen in de VS haalt de richtlijn van 150 minuten per week, en dat is in zo'n 20 jaar niet veranderd, ondanks alle boodschappen. Mensen zitten gemiddeld 9-10 uur per dag. — [[0323 - The Brain Professor Popular Treat Now Considered Deadlier Than Smoking!,]] `12:57`
+
+## Protocollen
+- **Zitten onderbreken met exercise snacks**: Stel een herinnering in om elk 30 tot 45 minuten op te staan. → Loop een trap op, doe push-ups of squats, of loop 1-2 minuten stevig door (zodanig dat je niet kunt praten of zingen). → Drink meer water zodat je automatisch vaker opstaat. → Meet een paar weken je zittijd om te zien hoeveel je zit. — [[0323 - The Brain Professor Popular Treat Now Considered Deadlier Than Smoking!,]] `39:47`
 
 ## Verwant
-[[Sleep]], [[Habit formation]], [[Dopamine]], [[Steps]], [[Insulin]], [[Sarcopenia]], [[Plantar fasciitis]], [[Commitment contract]], [[Aging]], [[Retirement]], [[Muscle mass]], [[Running]], [[Genetics]], [[Diet]], [[Osteoarthritis]]
+[[Sleep]], [[Habit formation]], [[Alzheimer's disease]], [[Physical activity]], [[Dopamine]], [[Depression]], [[Alcohol]], [[Workplace]], [[Senescence]], [[Sarcopenia]], [[Cancer]], [[Running]], [[Steps]], [[Hypertension]], [[Diet]]

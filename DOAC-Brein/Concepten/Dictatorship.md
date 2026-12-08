@@ -19,4 +19,4 @@ afleveringen: 1
 - Xi Jinping liet na de val van de Sovjet-Unie onderzoeken wat er misging; zijn experts zeiden dat de Sovjet-Unie op etniciteit was opgebouwd; Paine denkt dat dat zijn behandeling van de Oeigoeren verklaart (kampen, scholen voor kinderen). ⚠️ — [[0628 - 90 Million People Why Iran Is The Most Incompetent War In Human History]] `1:36:49`
 
 ## Verwant
-[[Democratic core]], [[Economic growth]], [[Deterrence]], [[Problem vs situation]], [[Levels of war]], [[Sanctions]], [[Limited vs unlimited objectives]], [[Disinformation]], [[Maritime order]], [[Alliance system]], [[Pivotal error]], [[American hubris]], [[Rules-based order]], [[Death ground]], [[Compounding wealth]]
+[[American hubris]], [[Death ground]], [[Norms]], [[Problem vs situation]], [[Democratic core]], [[Nuclear proliferation]], [[Compounding wealth]], [[Half-court tennis]], [[Monopsony]], [[Institution building]], [[Economic growth]], [[Levels of war]], [[Disinformation]], [[Continentalism]], [[Alliance system]]

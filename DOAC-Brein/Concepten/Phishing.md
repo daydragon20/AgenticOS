@@ -19,4 +19,4 @@ afleveringen: 1
 - **Verdacht bericht controleren**: Controleer de domeinnaam (dubbele letters) → Controleer naam, spelling en telefoonnummer → Maak een screenshot en laat een AI beoordelen of het echt is → Klik niets aan als je twijfelt — [[0636 - The Hacker Who Hunts Predators Do These 3 Things Before You Get Hacked!]] `1:43:15`
 
 ## Verwant
-[[Session cookie]], [[Credit freeze]], [[Bluetooth]], [[Mobile advertising ID]], [[Sextortion]], [[Parental monitoring]], [[Mesh network]], [[Internet of things]], [[Deepfake]], [[Remote access trojan]], [[Data breach]], [[Cybersecurity]], [[Rolling code]], [[Spyware]], [[Wi-Fi security]]
+[[Data breach]], [[Session cookie]], [[Parental monitoring]], [[Faraday bag]], [[Artificial intelligence]], [[Two-factor authentication]], [[VLAN]], [[Mobile advertising ID]], [[Sextortion]], [[Identity theft]], [[Wi-Fi security]], [[Data broker]], [[Remote access trojan]], [[Rolling code]], [[Zero-day exploit]]

@@ -15,4 +15,4 @@ afleveringen: 1
 - Het brein monitort constant status; bij statusverlies gaat ontsteking omhoog en de antivirale respons omlaag. Hetzelfde geldt voor eenzaamheid. — [[0167 - The More Successful You Are The Longer You’ll Live Will Storr]] `1:03:33`
 
 ## Verwant
-[[Dominance game]], [[Competition]], [[Marketing]], [[Habits]], [[Personality]], [[Creativity]], [[Leadership]], [[Virtue dominance game]], [[Mental health]], [[Spirituality]], [[Self-esteem]], [[Career]], [[Rivalry]], [[Environment design]], [[Genetics]]
+[[Competition]], [[Mental health]], [[Individualism]], [[Loneliness]], [[Male suicide]], [[Self-acceptance]], [[Communication]], [[Social connection]], [[Rivalry]], [[Virtue dominance game]], [[Virtue game]], [[Environment design]], [[Perfectionism]], [[Storytelling]], [[Parenting]]

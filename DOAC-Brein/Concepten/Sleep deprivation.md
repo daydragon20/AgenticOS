@@ -1,18 +1,20 @@
 ---
 type: concept
-afleveringen: 4
+afleveringen: 5
 ---
 # Sleep deprivation
 
-*Komt voor in 4 aflevering(en).*
+*Komt voor in 5 aflevering(en).*
 
 ## Hoe gasten het zien
 - Weinig slapen als versneller van de afglijding naar psychose. — [[0185 - David Harewood The Chilling Story Of How A Hollywood Star Lost His Mind]]
 - Te weinig slaap verstoort bloedsuiker, hormonen, immuniteit, stemming en geheugen en geeft meer ziekte- en ongelukkenrisico. — [[0228 - Matthew Walker The World’s No.1 Sleep Expert (The 6 Sleep Hacks You NEED!]]
+- Chronisch te weinig slapen; volgens schatting 20% van de volwassenen, gevolgen voor eetlust, glucose, stemming en cognitie. — [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]]
 - Slaaptekort verstoort cognitie en maakt een gezond brein tijdelijk metabolisch gestrest; hoge creatinedoses lijken effecten te verminderen. — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]]
 
 ## Advies
 - **Behandel slaaptekort, overdenken en drinken als alarmsignalen.** — Dit combineerde bij hem tot een spiraal naar psychose. — [[0185 - David Harewood The Chilling Story Of How A Hollywood Star Lost His Mind]] `57:07`
+- **Bespreek weinig slaap en gelijktijdige moeheid met een arts, omdat het ook aan slaapstoornissen kan liggen.** — We zijn slechte getuigen van onze eigen slaap. — [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]] `48:04`
 - **Verhoog je creatinedosis tijdelijk (ongeveer 20 g) tijdens periodes van zware metabolische stress, zoals slaaptekort of lange reizen.** — Een gestrest brein heeft een hogere behoefte dan een uitgerust brein; studies tonen betere cognitie bij slaaptekort. — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `29:24`
 - **Beperk cafeïne na de middag als je slecht slaapt.** — Slaap is zijn eigen zwakke punt en een basis voor herstel. — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `1:07:01`
 
@@ -33,6 +35,14 @@ afleveringen: 4
 - Korter slapen hangt samen met een korter leven: sterfterisico stijgt onder 7-9 uur, en haakt boven 9-10 uur weer omhoog (Walker zegt dat dit complexer is dan 'te veel slaap is slecht'). — [[0228 - Matthew Walker The World’s No.1 Sleep Expert (The 6 Sleep Hacks You NEED!]] `1:32:23`
 - Behalve blauw licht is de aandachtsprikkel van apparaten (attention economy) het probleem: het veroorzaakt 'slaapprocrastinatie' waarbij je een uur kwijt bent (onderzoek van Michael Gradisar). — [[0228 - Matthew Walker The World’s No.1 Sleep Expert (The 6 Sleep Hacks You NEED!]] `1:44:54`
 - Bij dieten met slaapgebrek komt 60% van het verloren gewicht uit spiermassa in plaats van vet. ⚠️ — [[0228 - Matthew Walker The World’s No.1 Sleep Expert (The 6 Sleep Hacks You NEED!]] `1:54:18`
+- Ongeveer 20% van de volwassenen is chronisch slaapgedeprimeerd, 30% krijgt per jaar insomnie en 10% heeft chronische insomnie van meer dan drie maanden. — [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]] `13:04`
+- Bij slaaptekort geeft het brein voorrang aan diepe slaap (slow wave) boven andere fasen, wat in het slaaplab goed te zien is. — [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]] `25:37`
+- Een enkele nacht te weinig slaap verhoogt calorie-inname sterk door veranderde eetlust- en verzadigingshormonen; in een studie van verpleegkundigen over 18 jaar kwamen zij die minder dan 6 uur sliepen veel meer aan. — [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]] `28:45`
+- Slaaptekort verslechtert ook de glucosetolerantie en insulineresistentie, niet alleen de eetlust. — [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]] `30:19`
+- Het licht van schermen is waarschijnlijk te zwak om direct insomnie te geven; het probleem is dat regelmatig laat schermgebruik je klok later zet, waardoor je met een vaste wektijd slaaptekort opbouwt, en dat de inhoud je opwindt. — [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]] `36:35`
+- Chronisch slaaptekort en insomnia zijn gekoppeld aan cognitieve achteruitgang en dementie, maar het kan ook dat slaappillen of de beginnende ziekte zelf de slaap veranderen; de causaliteit is niet vastgesteld. — [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]] `1:02:03`
+- Bij slaaptekort vallen er steeds meer en langer kleine plekken van de hersenschors stil ('local sleep'), wat cognitieve achteruitgang verklaart. — [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]] `1:18:34`
+- Slaaptekort en stemming zijn nauw verbonden: angst of depressie behandelen is veel moeilijker zonder de insomnie aan te pakken, en andersom. — [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]] `1:20:08`
 - Het brein maakt zelf creatine en gebruikt ongeveer 20 procent van de rustenergie; een gezond, uitgeruste brein heeft waarschijnlijk geen supplement nodig, een gestrest brein (slaaptekort, nachtdienst, tentamenweek) wel. — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `28:21`
 - Studies met slaaptekort: 20 g gaf acuut effect op MRI-metingen; één studie met 30 g (21 uur slaaploos) verhoogde hersencreatine en verminderde negatieve effecten, een lagere dosis (~14 g) deed dat niet. ⚠️ — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `30:24`
 - Je merkt hogere doses niet direct als slaperigheid wegnemen; het effect zit in taken de volgende dag zoals geheugen, puzzels en de Stroop-test. Hij benadrukt dat creatine het brein niet boost maar terugbrengt naar normaal. — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `34:28`
@@ -43,4 +53,4 @@ afleveringen: 4
 - **Creatineprotocol voor spier, bot en hersenen (Candow zelf)**: Neem dagelijks ongeveer 10 g creatine verspreid over de dag, bijvoorbeeld 5 g in je bidon tijdens het trainen en wat in de ochtend → Doe krachttraining drie tot vier dagen per week en gematigde cardio voor het bot-effect → Verhoog tijdelijk naar 20-25 g bij zware stress of tijdzone-reizen → Ga daarna terug naar de normale dosis — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `24:14`
 
 ## Verwant
-[[Creativity]], [[Meditation]], [[Self-medication]], [[Sleep]], [[Anxiety]], [[Authenticity]], [[Resilience]], [[Stress]], [[Parenting]], [[Alcohol]], [[Trauma]], [[Circadian rhythm]], [[Alzheimer's disease]], [[Child health]], [[Competition]]
+[[Sleep]], [[Creativity]], [[Alcohol]], [[Trauma]], [[Circadian rhythm]], [[Alzheimer's disease]], [[Parenting]], [[Authenticity]], [[Anxiety]], [[Resilience]], [[Self-medication]], [[Meditation]], [[Stress]], [[Melatonin]], [[Sleep hygiene]]

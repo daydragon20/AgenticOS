@@ -27,4 +27,4 @@ afleveringen: 1
 - **Huberman's dagelijkse volgorde**: 10 ademhalingen meditatie bij het wakker worden → Plassen en water drinken (16 tot 32 oz) → Zonlicht of daglicht binnen het eerste uur → Beweging/wandeling en cafeïne → Training in de eerste 3 tot 4 uur → Daglicht in de late middag → Dim lichten 's avonds, laatste 30 minuten geen schermen → Donkere, koele slaapkamer — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `1:58:33`
 
 ## Verwant
-[[Cortisol]], [[Protein]], [[Adenosine]], [[Melatonin]], [[Purpose]], [[Meditation]], [[Caffeine]], [[Starch]], [[Creatine]], [[Sleep]], [[Omega-3]], [[Gratitude]], [[Neuroplasticity]], [[Anterior midcingulate cortex]], [[Spirituality]]
+[[Cortisol]], [[Top-down inhibition]], [[Cortisol awakening response]], [[Vagus nerve]], [[Self-testing]], [[Circadian rhythm]], [[Neuroplasticity]], [[Cerebellum]], [[Stress tolerance]], [[Purpose]], [[Creatine]], [[Long-wavelength light]], [[Heart rate variability]], [[Exercise]], [[Melatonin]]

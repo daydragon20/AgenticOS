@@ -25,4 +25,4 @@ afleveringen: 3
 - De timelines van de gast schoven heen en weer: bij publicatie van AI 2027 lag zijn 50 procent-punt op 2028, later 2030, en nu zeggen mensen bij Anthropic en OpenAI dat hij ze weer naar 2027-2028 moet terugbrengen. — [[0597 - Will AI Take Your Job Before 2030 OpenAI Whistleblower's Warning!]] `23:13`
 
 ## Verwant
-[[Complacency]], [[Hedonic adaptation]], [[Humility]], [[Resilience]], [[Minimum viable product]], [[Psychological safety]], [[Meaning]], [[Ego]], [[Hypothesis testing]], [[Proactivity]], [[Blind spots]], [[Deliberate practice]], [[Training]], [[Skill acquisition]], [[Wisdom of the crowd]]
+[[Hedonic adaptation]], [[Resilience]], [[Humility]], [[Complacency]], [[Proactivity]], [[Meetings]], [[Hierarchy]], [[Mental health]], [[Fame]], [[Public speaking]], [[Complex problems]], [[Innovation]], [[Six Sigma]], [[Intrinsic motivation]], [[Ego]]

@@ -14,4 +14,4 @@ afleveringen: 1
 - Een gewoonte wordt opgeslagen in het gewoontecentrum (basale ganglia). In het rattenexperiment verdween de hersenactiviteit zodra de route automatisch werd: de rat liep op de automatische piloot. — [[0208 - 5 Scientific Rules for Making & Breaking Habits!]] `07:14`
 
 ## Verwant
-[[Stress]], [[Question-behavior effect]], [[Intrinsic motivation]], [[Delayed gratification]], [[Cognitive dissonance]], [[Goal setting]], [[New Year's resolution]], [[Dopamine]], [[Thought suppression]], [[Habit replacement]], [[Glycemic index]], [[Extrinsic motivation]], [[Habit loop]], [[Cue]], [[Marshmallow experiment]]
+[[Question-behavior effect]], [[Willpower depletion]], [[Habit replacement]], [[Sleep]], [[Marshmallow experiment]], [[Cognitive dissonance]], [[Extrinsic motivation]], [[Goal setting]], [[Stress]], [[New Year's resolution]], [[Intrinsic motivation]], [[Cue]], [[Dopamine]], [[Glycemic index]], [[Delayed gratification]]

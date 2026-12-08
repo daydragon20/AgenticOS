@@ -13,4 +13,4 @@ afleveringen: 1
 - Diagnose stelt hij niet op de scan alleen maar op alle informatie: een 15 minuten durende Conners continue performance-test (letters, drukken behalve bij X, meet impulscontrole en reactietijd), vragenlijsten en een scan. — [[0294 - The ADHD Doctor “I’ve Scanned 250,000 Brains” You (Steven Bartlett) Have]] `04:45`
 
 ## Verwant
-[[Beweging]], [[EMDR]], [[Cortisol]], [[Cold plunge]], [[Caffeine]], [[Toxins]], [[Automatic negative thoughts]], [[Gewoonten]], [[Alcohol]], [[Sleep]], [[Omega-3]], [[Gratitude]], [[Media]], [[Seks]], [[Brain reserve]]
+[[Sleep apnea]], [[Cortisol]], [[Sauna]], [[Gewoonten]], [[Cerebral blood flow]], [[Brain reserve]], [[Alcohol]], [[Obesity]], [[Heart rate variability]], [[Brain health]], [[Loneliness]], [[Traumatic brain injury]], [[Gender]], [[Toxins]], [[Seks]]

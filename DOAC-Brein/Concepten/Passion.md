@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 14
+afleveringen: 15
 ---
 # Passion
 
-*Komt voor in 14 aflevering(en).*
+*Komt voor in 15 aflevering(en).*
 
 ## Hoe gasten het zien
 - Je kunt alleen extreem hard werken als je van wat je doet houdt. — [[0059 - Eddie Hearn on Selling Matchroom For 5 Billion]]
@@ -17,6 +17,7 @@ afleveringen: 14
 - Kies werk waar je echt van houdt; daardoor kan een luie persoon toch veel doen en beter worden. — [[0220 - Romesh Ranganathan There's A Dark Voice In My Head That I've Learnt To Co]]
 - Raad aan zijn kinderen: volg wat je echt interesseert, daar zit overal kansen. — [[0300 - The Coffee Expert The Surprising Link Between Coffee, Mental Health, Depr]]
 - Zoek wat je liefhebt en ga er zo ver in dat je daden meer zeggen dan woorden; dat is de basis van elk succes. — [[0302 - Busta Rhymes His Death Stopped My Career! Busta Rhymes Finally Opens Up A]]
+- Zoek werk waar je blij van wordt; zondagavond zin hebben in maandag is het kompas. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]]
 
 ## Advies
 - **Creeer een werkomgeving waarin mensen van hun werk houden.** — Zonder passie haal je niet het beste uit mensen, zeker niet als het niet hun eigen bedrijf is. — [[0059 - Eddie Hearn on Selling Matchroom For 5 Billion]] `47:41`
@@ -37,6 +38,7 @@ afleveringen: 14
 - **Identificeer waar je van houdt en blijf erin tot je het beheerst.** — Dit is de basis van elk succes, ongeacht het vak, en het gaat niet om geld maar om een gevoel in je ziel. — [[0302 - Busta Rhymes His Death Stopped My Career! Busta Rhymes Finally Opens Up A]] `48:46`
 - **Luister naar je innerlijke stem en volg je gave.** — Het kan de hele richting van je leven veranderen. — [[0302 - Busta Rhymes His Death Stopped My Career! Busta Rhymes Finally Opens Up A]] `54:02`
 - **Creëer een plek om te herstellen en te scheppen waar je alle afleiding buiten sluit.** — Het geeft vrede om beter met conflicten om te gaan. — [[0302 - Busta Rhymes His Death Stopped My Career! Busta Rhymes Finally Opens Up A]] `1:02:25`
+- **Kies werk waar je van houdt en wees er geduldig goed in.** — Passie en geduld maken uiteindelijk meer verschil dan snel geld. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `1:44:03`
 
 ## Inzichten
 - Passie is voorwaarde voor een extreme werkethiek: je kunt jezelf voor de gek houden maar niet even goed worden. — [[0059 - Eddie Hearn on Selling Matchroom For 5 Billion]] `25:56`
@@ -69,6 +71,9 @@ afleveringen: 14
 - Een liedje kan iemands leven veranderen; Busta stelt zich voor dat een kind van tien dat liedje nu als CEO van Google noemt. — [[0302 - Busta Rhymes His Death Stopped My Career! Busta Rhymes Finally Opens Up A]] `52:25`
 - Iedereen heeft een gave en een innerlijke stem (instinct, vibe); luister ernaar, sluit je aan en loop in je doel. — [[0302 - Busta Rhymes His Death Stopped My Career! Busta Rhymes Finally Opens Up A]] `54:02`
 - De studio is voor hem een plek zonder ruzies en afleiding waar hij zijn vrede vindt, creëert en daarna met meer rust terugkomt bij de mensen met wie hij conflict heeft. — [[0302 - Busta Rhymes His Death Stopped My Career! Busta Rhymes Finally Opens Up A]] `1:02:25`
+- Een baan voor meer geld nemen (makelaar) maakte hem ongelukkiger dan de postkamer; plezier in werk en mensen weegt zwaarder. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `20:49`
+- Zijn advies aan zijn zoon: wees goed in wat je doet, wees geduldig en leer; de weg is net zo leuk als de bestemming. Hij was het gelukkigst toen hij blut was en soms het ongelukkigst als rijk. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `1:43:31`
+- Het gaat erom dat je zondagavond uitkijkt naar maandag; geluk komt van iets bereiken, ergens in geloven en houden van wat je doet, niet van meer hebben dan anderen. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `1:44:03`
 
 ## Protocollen
 - **Passie vinden door eliminatie**: Noteer mensen, dagen, reizen en gesprekken die je leegzuigen → Schrap wat niet goed voor je is → Kijk na verloop van tijd wat overblijft → Vraag je dan af wie je bent en waar je voor staat — [[0060 - Lessons From 50 Of The Worlds Greatest Minds with Jake Humphrey]] `38:46`
@@ -76,4 +81,4 @@ afleveringen: 14
 - **Doe elke stap zo goed mogelijk zonder naar het eindpunt te kijken**: Kies iets waar je echt van houdt. → Denk niet aan de beloning of het carrierepad erna. → Doe deze taak of dit optreden zo goed als je kunt. → Laat de rest over aan wat je niet kunt beinvloeden. — [[0220 - Romesh Ranganathan There's A Dark Voice In My Head That I've Learnt To Co]] `1:15:28`
 
 ## Verwant
-[[Resilience]], [[Social media]], [[Parenting]], [[Relationships]], [[Grief]], [[Creativity]], [[Mental health]], [[Anxiety]], [[Purpose]], [[Happiness]], [[Work-life balance]], [[Self-awareness]], [[Identity]], [[Leadership]], [[Communication]]
+[[Resilience]], [[Parenting]], [[Social media]], [[Grief]], [[Creativity]], [[Mental health]], [[Relationships]], [[Happiness]], [[Anxiety]], [[Work-life balance]], [[Purpose]], [[Self-awareness]], [[Communication]], [[Leadership]], [[Identity]]

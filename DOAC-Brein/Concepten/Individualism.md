@@ -1,15 +1,16 @@
 ---
 type: concept
-afleveringen: 3
+afleveringen: 4
 ---
 # Individualism
 
-*Komt voor in 3 aflevering(en).*
+*Komt voor in 4 aflevering(en).*
 
 ## Hoe gasten het zien
 - Het idee dat ieder individueel verantwoordelijk is voor succes en falen; versterkt sinds de jaren 80. — [[0167 - The More Successful You Are The Longer You’ll Live Will Storr]]
 - Dertig tot veertig jaar nadruk op eigen carrière en geluk heeft ons kwetsbaar gemaakt in een complexe wereld. — [[0176 - Simon Sinek The Advice Young People NEED To Hear]]
 - Moderne samenlevingen leggen de verantwoordelijkheid voor uitkomsten volledig bij het individu, met schaamte en wanhoop als schaduwkant. — [[0311 - The Love Expert We've Built A Loveless Society & It's Making Us Depressed]]
+- Overaccentuering van de eenzame held; achter ieder succes zitten teams, introducties en risiconemers. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]]
 
 ## Inzichten
 - Sinds de jaren 80 zijn de westerse samenlevingen individualistischer en competitiever geworden onder Thatcher en Reagan; perfectionisme steeg sterk in het VK, de VS en Canada. ⚠️ — [[0167 - The More Successful You Are The Longer You’ll Live Will Storr]] `14:26`
@@ -20,6 +21,7 @@ afleveringen: 3
 - Durkheim signaleerde in 1900 dat moderne, individualistische, op succes gerichte samenlevingen meer zelfdoding kennen, vaak onder de meest ambitieuze leden, dan agrarische religieuze gemeenschappen; een paradox van lijden temidden van overvloed. — [[0311 - The Love Expert We've Built A Loveless Society & It's Making Us Depressed]] `14:02`
 - Mensen plegen zelfdoding niet alleen als het slecht gaat, maar als ze denken dat het hun eigen schuld is en de ellende niet kunnen loskoppelen van een intens verantwoordelijkheidsgevoel, wat schaamte meebrengt. — [[0311 - The Love Expert We've Built A Loveless Society & It's Making Us Depressed]] `16:06`
 - Taal laat de verschuiving in verantwoordelijkheid zien: een arme was vroeger 'unfortunate' (naar Fortuna, godin van geluk), nu 'loser'. We gunnen mensen geen geluk of pech meer; elke uitkomst schrijven we aan het individu toe. — [[0311 - The Love Expert We've Built A Loveless Society & It's Making Us Depressed]] `16:37`
+- Individualisme vergroot eenzaamheid: we zijn sociale dieren die we hebben overgeïndexeerd op de heldhaftige CEO; ieder succes heeft teams, introducties en risiconemers. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `46:30`
 
 ## Verwant
-[[Leadership]], [[Mental health]], [[Career]], [[Trauma]], [[Perfectionism]], [[Communication]], [[Resilience]], [[Dominance game]], [[Competition]], [[Social genomics]], [[Marketing]], [[Habits]], [[Personality]], [[Creativity]], [[Virtue dominance game]]
+[[Leadership]], [[Mental health]], [[Loneliness]], [[Communication]], [[Perfectionism]], [[Storytelling]], [[Career]], [[Trauma]], [[Addiction]], [[Service]], [[Resilience]], [[Remote work]], [[Conflict resolution]], [[Active listening]], [[Competition]]

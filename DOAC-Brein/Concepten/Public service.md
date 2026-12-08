@@ -15,4 +15,4 @@ afleveringen: 1
 - Concrete prestaties: de giftige lucht in het centrum van Londen is in twee jaar gehalveerd (luchtvervuiling veroorzaakt volgens hem minstens 4000 vroegtijdige sterfgevallen per jaar), meer gemeentewoningen dan in jaren, en prijsbevriezing van tarieven. — [[0216 - Sadiq Khan Why Are Police Officers Attacking Women How Safe Are We REALLY]] `1:16:14`
 
 ## Verwant
-[[Mentoring]], [[Islamophobia]], [[Grief]], [[Role model]], [[Public health approach to crime]], [[Leadership]], [[Authenticity]], [[Collective responsibility]], [[Online abuse]], [[Work-life balance]], [[Mental fitness]], [[Family support]], [[Emotion vs logic]], [[Work ethic]], [[Ambition]]
+[[Air quality]], [[Grief]], [[Exercise]], [[Mentoring]], [[Communication]], [[Authenticity]], [[Islamophobia]], [[Leadership]], [[Collective responsibility]], [[Emotion vs logic]], [[Work-life balance]], [[Police reform]], [[Remote work]], [[Terrorism response]], [[Depression]]

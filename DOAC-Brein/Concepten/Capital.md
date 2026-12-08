@@ -17,4 +17,4 @@ afleveringen: 1
 - Kapitaal heeft graden: vrienden en familie, institutionele geldschieters, publieke markten. Mensen die sneller vooruitkomen zetten niet meer stappen maar krijgen meer per stap. — [[0235 - The Man That Makes Millionaires How To Turn $1,000 Into $100 Million! Ale]] `01:45:58`
 
 ## Verwant
-[[Impulse control]], [[Autonomy]], [[Expectation]], [[Market selection]], [[Deliberate practice]], [[Offer]], [[Hedonic adaptation]], [[Empathy]], [[Sales]], [[Negative motivation]], [[Flow]], [[Niche]], [[Resilience]], [[Input-output thinking]], [[Scarcity and urgency]]
+[[Expectation]], [[Negative motivation]], [[Sales]], [[Hedonic adaptation]], [[Scarcity and urgency]], [[Impulse control]], [[Resilience]], [[Autonomy]], [[Leverage]], [[Skill stacking]], [[Value equation]], [[Deliberate practice]], [[Market selection]], [[Flow]], [[Niche]]

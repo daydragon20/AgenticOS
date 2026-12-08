@@ -18,4 +18,4 @@ afleveringen: 1
 - Design draait om intentie: niets arbitraire. Maar perfectionisme kan ziel en persoonlijkheid uit iets halen; een creatieve spanning tussen kunst en wetenschap in een team voorkomt dat één kant overheerst. — [[0150 - The Marketing Genius Behind Nike Greg Hoffman]] `51:47`
 
 ## Verwant
-[[Constraints]], [[Social impact]], [[Racism]], [[Brand identity]], [[Emotion]], [[Hiring]], [[Creativity]], [[Branding]], [[Empathy]], [[Prototyping]], [[Authenticity]], [[Team culture]], [[Design]], [[Adoption]], [[Risk taking]]
+[[Social impact]], [[Racism]], [[Authenticity]], [[Brand identity]], [[Storytelling]], [[Design]], [[Creativity]], [[Risk taking]], [[Adoption]], [[Team culture]], [[Constraints]], [[Failure]], [[Branding]], [[Emotion]], [[Curiosity]]

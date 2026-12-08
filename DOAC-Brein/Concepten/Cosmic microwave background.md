@@ -14,4 +14,4 @@ afleveringen: 1
 - De kosmische achtergrondstraling is een momentopname van het heelal 300.000 jaar na het begin; het waarneembare heelal reikt tot ongeveer 45 miljard lichtjaar. — [[0607 - Are We Living In A Simulation The Physics That Proves We Might Be]] `47:23`
 
 ## Verwant
-[[Multiverse]], [[Recursive self-improvement]], [[Veganism]], [[Longevity]], [[String theory]], [[Animal consciousness]], [[World model]], [[Creativity]], [[Simulation hypothesis]], [[Artificial intelligence]], [[Big Bang]], [[Free will]], [[Religion]], [[Entropy]], [[Consciousness]]
+[[Entropy]], [[Wormhole]], [[Artificial intelligence]], [[Time travel]], [[Large language model]], [[Denial of death]], [[Animal consciousness]], [[Meaning of life]], [[Creativity]], [[World model]], [[Veganism]], [[Multiverse]], [[String theory]], [[Extraterrestrial life]], [[Time perspective]]

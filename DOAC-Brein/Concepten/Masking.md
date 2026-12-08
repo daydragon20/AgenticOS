@@ -14,4 +14,4 @@ afleveringen: 2
 - Paarden maskeren pijn omdat uit de kudde vallen dood betekent; mensen en leiders doen dat ook. Richard maskeert onzekerheid en vermoeidheid door als eerste op te staan en te gaan hardlopen om te signaleren dat hij het onder controle heeft. — [[0221 - Richard Hammond The heartbreaking conversation that I am STILL avoiding!]] `1:15:09`
 
 ## Verwant
-[[Purpose]], [[Career]], [[Authenticity]], [[Luck]], [[Parenting]], [[Microaggression]], [[Intentionality]], [[Monogamy]], [[Doubt]], [[Trade-offs]], [[Self-talk]], [[Meaning]], [[Dating]], [[Risk]], [[Hard work]]
+[[Purpose]], [[Authenticity]], [[Parenting]], [[Career]], [[Luck]], [[Forgiveness]], [[Doubt]], [[Idea validation]], [[Relationships]], [[Innovation]], [[Grief]], [[Sales]], [[Self-acceptance]], [[Risk]], [[Validation]]

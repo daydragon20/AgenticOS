@@ -31,4 +31,4 @@ afleveringen: 3
 - **Lichaamsonzekerheid in bed verminderen**: Sluit je ogen en voel in plaats van kijken. → Of word actiever: oogcontact, dirty talk, leiding nemen. → Initieer zelf seks. → Oefen en leer technieken om je zelfvertrouwen als minnaar te vergroten. — [[0247 - The No.1 Sex Expert How To Have Great Sex EVERY Time! (And Fix Bad Sex) -]] `52:46`
 
 ## Verwant
-[[Relationship]], [[Authenticity]], [[Fame]], [[Depression]], [[Intuition]], [[Parenting]], [[Rest]], [[Creativity]], [[Mental health]], [[Bullying]], [[Childhood imprint]], [[Entrepreneurship]], [[Music industry]], [[Patriarchy]], [[Dark night of the soul]]
+[[Fame]], [[Intuition]], [[Authenticity]], [[Depression]], [[Relationship]], [[Parenting]], [[Mental health]], [[Creativity]], [[Dark night of the soul]], [[Expectations]], [[Attachment style]], [[Patriarchy]], [[Childhood imprint]], [[Entrepreneurship]], [[Self-abandonment]]

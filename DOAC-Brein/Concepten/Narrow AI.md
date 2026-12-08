@@ -25,4 +25,4 @@ afleveringen: 3
 - McAfee wil geen groep technocraten laten beslissen welke AI ons doodt en welke Alzheimer geneest; stoppen betekent leven met de huidige ziekte, armoede en footprint. Hij zou bij 1000 knoppen, waarvan één uitsterven en de rest genezing, 'ja' zeggen; Soares zegt ook ja bij 1000 maar nee bij twee knoppen waarvan één zeker doodt. — [[0616 - Are We Racing Toward Human Extinction The AI Scientists Who Say We Must S]] `1:38:53`
 
 ## Verwant
-[[Deepfake]], [[AI alignment]], [[Artificial general intelligence]], [[Meditation]], [[Trust in institutions]], [[Psychedelics]], [[Misinformation]], [[Echo chamber]], [[Nuclear risk]], [[Social media]], [[Universal basic income]], [[Attention]], [[Honesty]], [[Provenance]], [[Death]]
+[[Artificial general intelligence]], [[Deepfake]], [[AI alignment]], [[Provenance]], [[Substrate independence]], [[Psychedelics]], [[Misinformation]], [[Nuclear risk]], [[Humanities]], [[Epistemic crisis]], [[Echo chamber]], [[Death]], [[Trust in institutions]], [[Attention]], [[Meditation]]

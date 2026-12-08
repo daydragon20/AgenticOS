@@ -18,4 +18,4 @@ afleveringen: 1
 - Zelfontwikkeling en rijkdom zijn niet egoïstisch: een monnik zei tegen Steven dat je niet kunt uitgieten wat je zelf niet hebt, je moet eerst je eigen fles vullen. Naval Ravikant en Chamath zeggen dat rijkdom en bekendheid invloed geven om je wereldbeeld toe te passen. — [[0093 - Productivity Expert How To Finally Stay Productive Ali Abdaal]] `1:29:17`
 
 ## Verwant
-[[Accountability]], [[Virtue signaling]], [[Sleep]], [[Gratitude]], [[Consistency]], [[Hedonic adaptation]], [[Spaced repetition]], [[Intrinsic motivation]], [[Diminishing returns]], [[Daily highlight]], [[Authenticity]], [[Procrastination]], [[Social comparison]], [[Quitting]], [[Time blocking]]
+[[Intrinsic motivation]], [[Procrastination]], [[Insecurity]], [[Social comparison]], [[Friction]], [[Consistency]], [[Hedonic adaptation]], [[Sleep]], [[Authenticity]], [[Values]], [[Extrinsic motivation]], [[Time blocking]], [[Virtue signaling]], [[Compound interest]], [[Content marketing]]

@@ -18,4 +18,4 @@ afleveringen: 2
 - Zijn nieuw-atheïsme paste bij zijn ambitie: het was volgens hem de ideale filosofie voor iemand die alleen wilde winnen en slim gevonden worden, met te veel nadruk op diploma's en inkomen. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `1:24:55`
 
 ## Verwant
-[[Job displacement]], [[Trauma & rouw]], [[Hell]], [[Brain hemispheres]], [[Problem of evil]], [[Resurrection]], [[Deepfake]], [[Creativity]], [[Forgiveness]], [[Totalitarianism]], [[Evidence-based trust]], [[Transhumanism]], [[Religion]], [[Moral law]], [[Narrow AI]]
+[[Transhumanism]], [[Forgiveness]], [[Technologie & AI]], [[Grace]], [[Moral law]], [[Trauma & rouw]], [[Meaning of life]], [[Creativity]], [[Totalitarianism]], [[Brain hemispheres]], [[Artificial general intelligence]], [[Resurrection]], [[Hell]], [[Mathematics]], [[Job displacement]]

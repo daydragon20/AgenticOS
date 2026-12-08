@@ -22,4 +22,4 @@ afleveringen: 3
 - Doordat de deal wegviel zat WeWork vast aan leaseverplichtingen en moest het naar de beurs voordat het klaar was; systemen konden niet laten zien welk gebouw winstgevend was, en SOX-compliance was niet op orde. — [[0619 - Adam Neumann The Real Story Behind WeWork and a $4 Billion Cab Ride]] `1:46:15`
 
 ## Verwant
-[[Leadership]], [[Marketing]], [[Sleep]], [[Mental health]], [[Entrepreneurship]], [[Product-market fit]], [[Work-life balance]], [[Resilience]], [[Burnout]], [[Relationships]], [[Ego]], [[Customer service]], [[Organizational politics]], [[Brand]], [[Purpose]]
+[[Leadership]], [[Mental health]], [[Relationships]], [[Sleep]], [[Resilience]], [[Work-life balance]], [[Product-market fit]], [[Marketing]], [[Entrepreneurship]], [[Burnout]], [[Ego]], [[Compartmentalization]], [[Naivety]], [[Purpose]], [[Customer service]]

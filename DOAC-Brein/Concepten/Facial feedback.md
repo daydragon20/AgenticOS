@@ -13,4 +13,4 @@ afleveringen: 1
 - Gezichtsuitdrukkingen zijn grotendeels universeel en dus aangeboren bedraad, wat verklaart waarom de richting omkeerbaar is: een geforceerde glimlach (potlood tussen de tanden) activeert de spieren rond de ogen en verbetert stemming en waardering van wat je ziet. — [[0277 - The Body Language Expert 4 Body Language Tricks That Will Make Them Love]] `03:39`
 
 ## Verwant
-[[Body language]], [[Attraction]], [[Culture]], [[Scarcity mindset]], [[Longevity]], [[Negotiation]], [[Confidence]], [[Leadership]], [[Power pose]], [[Active listening]], [[Bullying]], [[Sense of power]], [[Self-affirmation]], [[Upward spiral]], [[Bystander intervention]]
+[[Self-story]], [[Self-perception theory]], [[Sense of power]], [[Culture]], [[Workplace]], [[Upward spiral]], [[Power pose]], [[Public speaking]], [[Self-affirmation]], [[Surge capacity]], [[Deception detection]], [[Body language]], [[Authenticity]], [[Leadership]], [[Complementarity]]

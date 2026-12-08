@@ -53,4 +53,4 @@ afleveringen: 12
 - **De sprong naar een eigen bedrijf voorbereiden**: Verdien je strepen en bouw reputatie in je huidige baan → Bouw een spaarbuffer (zij: drie jaar eigen cash) en bepaal precies hoeveel runway je hebt → Doe marktonderzoek en haal indien mogelijk geld of een incubator binnen → Zeg dan pas op en mail je netwerk over wat je bouwt → Focus daarna alleen op het kernprobleem, niet op randzaken als rekeningen — [[0141 - Classpass Founder Quitting My 9-5 Led To A $1 Billion Business Payal Kada]] `32:09`
 
 ## Verwant
-[[Resilience]], [[Leadership]], [[Mental health]], [[Parenting]], [[Discipline]], [[Empathy]], [[Happiness]], [[Relationships]], [[Mindset]], [[Purpose]], [[Decision making]], [[Motivation]], [[Focus]], [[Emotional regulation]], [[Success]]
+[[Resilience]], [[Mental health]], [[Leadership]], [[Parenting]], [[Relationships]], [[Happiness]], [[Empathy]], [[Discipline]], [[Emotional regulation]], [[Purpose]], [[Motivation]], [[Decision making]], [[Failure]], [[Mindset]], [[Success]]

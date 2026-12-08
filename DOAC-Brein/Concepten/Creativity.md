@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 58
+afleveringen: 64
 ---
 # Creativity
 
-*Komt voor in 58 aflevering(en).*
+*Komt voor in 64 aflevering(en).*
 
 ## Hoe gasten het zien
 - Ideeen komen in ontspannen, natuurlijke omgevingen (wandelen, douche), niet in de vergaderzaal. — [[0062 - World Leading Psychologist How to Succeed in Life & Work - Jamil Qureshi]]
@@ -36,6 +36,7 @@ afleveringen: 58
 - Inspiratie halen uit veel bronnen (dancehall, kungfufilms) en daar iets nieuws van maken. — [[0302 - Busta Rhymes His Death Stopped My Career! Busta Rhymes Finally Opens Up A]]
 - Maken om iets goeds te maken, ook zonder publiek, geeft hem voldoening. — [[0306 - Casey Neistat (The Untold Story) I was a homeless dad at 15 & had $200k d]]
 - Creativiteit is voor hem imiteren en stelen van veel voorbeelden tot er een eigen stijl ontstaat; stelen van één persoon is diefstal, van iedereen onderzoek. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]]
+- Schrijven (scenario's) gebruikt ze om destructieve mentale energie in iets constructiefs om te zetten. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]]
 - Greene onderscheidt drie niveaus; AI wint zeker de eerste twee en er is geen barrière voor het derde. — [[0607 - Are We Living In A Simulation The Physics That Proves We Might Be]]
 - Rubin ziet creativiteit als een natuurlijke menselijke eigenschap die door school, regels en kritiek wordt weggedrukt, en als een manier van in de wereld staan, niet als beroep. — [[0617 - How Do You Know When Your Art Is Actually Finished]]
 
@@ -88,6 +89,10 @@ afleveringen: 58
 - **Behoud tijd voor je kinderen en werk toch aan wat voldoening geeft.** — Alleen rust zonder creatief werk geeft hem geen voldoening. — [[0306 - Casey Neistat (The Untold Story) I was a homeless dad at 15 & had $200k d]] `1:31:39`
 - **Luister breed naar alle genres en imiteer je helden tot je eigen stijl ontstaat.** — Creativiteit is stelen van iedereen; zo vond hij zijn stem. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]] `12:26`
 - **Fantaseer vaak en levendig over het resultaat dat je wilt.** — Het houdt de droom concreet en motiverend. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]] `12:56`
+- **Beperk de feedback die je op je creatieve werk binnenlaat.** — Feedback kan je laten maken wat anderen willen en de schoonheid van je werk vernietigen. — [[0339 - Tim Dillon (Comedian) The Boomers Are A Selfish Generation!. Gen Z Has Ex]] `1:08:59`
+- **Zet destructieve mentale energie om in een creatief project.** — Het geeft flow en betekenis zonder dat je je prestaties hoeft te promoten. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]] `1:25:28`
+- **Maak elke dag nieuw materiaal of werk 'weinig en vaak'.** — Kleine, regelmatige stappen stapelen op. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `01:38:40`
+- **Sla voldoende slaap niet over; zorg dat je uitgerust bent voor creatief werk.** — Slaap is volgens hem de beste medicijn en creativiteit komt niet als je moe bent. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `1:31:04`
 - **Leer AI vragen te stellen die nog niet beantwoord zijn in plaats van dingen te doen die AI al kan.** — Waarde ontstaat door iets nieuws in de wereld te brengen. — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]] `45:44`
 - **Vergroot je perspectief door buiten je vakgebied te kijken.** — Iedereen die dezelfde boeken leest krijgt hetzelfde perspectief; goede ideeën komen vaak uit een ander gebied. — [[0617 - How Do You Know When Your Art Is Actually Finished]] `1:17:22`
 - **Gebruik AI als hulpmiddel om te schetsen en te experimenteren en leer prompten.** — De drempel is laag en meer mensen kunnen creatief zijn; de kern blijft jouw standpunt. — [[0617 - How Do You Know When Your Art Is Actually Finished]] `1:33:56`
@@ -241,6 +246,16 @@ afleveringen: 58
 - Tony Bennett zei hem dat stelen van één persoon diefstal is, maar stelen van iedereen onderzoek. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]] `19:11`
 - Hij schreef Home in twee minuten onder de douche na een tip van een vriend om je geest voor het universum te openen, en dacht eerst dat hij het ergens gestolen had. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]] `1:10:02`
 - Zijn label wilde geen eigen nummers maar standards; hij schreef toch zelf en voelt zich artistiek een buitenstaander, niet pop, klassiek of jazz. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]] `1:11:05`
+- Het hele feedbackprobleem: wie constant luistert naar wat het publiek wil, gaat dingen maken om te behagen en vernietigt wat zijn werk goed maakt. Reacties zijn geldig voor degene die ze heeft, maar je hoeft ze niet te gebruiken om je werk te programmeren; kijk of het goed voelt, of het grappig is en of mensen die je vertrouwt het goed vinden. — [[0339 - Tim Dillon (Comedian) The Boomers Are A Selfish Generation!. Gen Z Has Ex]] `1:08:27`
+- Schrijven gebruikt ze om zelfpijnigende gedachten om te zetten in iets creatiefs; ze werkt aan haar vierde scenario en loopt stage bij een story department om beter te leren schrijven. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]] `1:25:28`
+- Komedie is een nieuw ambacht zonder gesystematiseerde taal; Carr werkt aan een boek om het te onderwijzen, omdat het je helpt je stem te vinden en ideeën te ordenen. De grote tragedie is dat de meeste mensen sterven zonder hun eigen stem te horen. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `40:20`
+- Angst is de keerzijde van creativiteit: een geest die niet uit kan, maakt grappen maar ook rampscenario's. Angst probeert nu een toekomstprobleem op te lossen terwijl er in het nu geen probleem is; geef jezelf iets te doen. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `01:07:38`
+- AI is een covers band: het herschikt wat bestaat maar levert geen echte originaliteit (hij onderscheidt echte genialiteit en 'hyper-versnelde rationaliteit'). Technologie creëert nieuwe banen, zoals podcaster vroeger niet bestond. ⚠️ — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `01:15:26`
+- Comedians denken als detectives achterwaarts: hoe is deze situatie ontstaan, in plaats van wat is het volgende. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `01:19:01`
+- Dagelijks nieuw materiaal uitproberen op elk optreden gaf Carr een jaar later een nieuwe show; 'weinig en vaak' werkt. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `01:38:40`
+- De week waarin je niet werkt is de week waarin je het meest productief bent: creativiteit, vernuft en echte verbinding ontstaan alleen in ruimte. Een volle agenda houdt je in reactie op reeds behaald potentieel in plaats van dat je nieuw potentieel realiseert. — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `20:54`
+- Je kunt alleen creatief zijn als je niet moe bent; hij is op zijn best als hij goed geslapen heeft, fit is en zich gelukkig voelt. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `1:27:24`
+- Een verkenningsbudget voor gekke dingen levert onverwachte verbanden op; Steve Jobs volgde een calligrafieles die later Apple's typografie beïnvloedde. Maak een lijst van alles wat je wilt leren zonder jezelf te editen. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `1:59:31`
 - AI kan dingen combineren die nog niet bestonden, maar weet niet wat het maakt (dat het kinderen zijn). Of dat 'creatief' is, hangt af van de definitie. — [[0586 - Christian Apologist The Truth About Christianity (And Why Atheism Is Fadi]] `01:18:09`
 - Over AI: leer niet te doen wat AI al kan; leer AI vragen te laten doen wat nog nooit gedaan is. Waarde ontstaat door iets de wereld in te brengen dat er nog niet was; 95% van wat hij ooit leerde zou hij nu niet meer studeren. — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]] `45:44`
 - Tegen de 'slop-tsunami' van AI-content (vast aanbod van aandacht, 5 agents met 100 video's): wees zelf de beste, gebruik AI om content te verbeteren, te marketen en te verspreiden, en maak iets dat een mens niet kan laten kijken (voorbeeld: een uur durende 3D-animatie over de bouw van een 16e-eeuws oorlogsschip). — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]] `49:24`
@@ -265,6 +280,7 @@ afleveringen: 58
 - **Slechtste idee eerst**: Verlaag je verwachtingen tot de grond → Schrijf drie slechtste regels, ideeën of zetten → Ga in beweging en laat de goede ideeën volgen — [[0260 - The Psychology Master The Colour That Makes You Attractive, How Your Name]] `1:03:33`
 - **Teddy Ruxpin-loop (Will's eerste creatieve hack)**: Stop een koptelefoon in de microfoonaansluiting van de stereo. → Plak tape over de linkerkant van een cassette en neem een loop op uit een plaat van zijn moeder: speel, pauzeer na het favoriete stuk, speel opnieuw en herhaal. → Rap over de loop van ongeveer drie minuten op een tweede cassette. → Plaats die cassette in een Teddy Ruxpin zodat de beer de rap speelt. — [[0268 - will.i.am Opens Up “I Would Have Had Children 10 Years Ago!!!” Guilt, Sha]] `09:20`
 - **Leren door imiteren (Bublé-methode)**: Luister uren naar je helden, over alle genres heen → Leer nummers uit je hoofd en doe ze na, een held per dag → Laat een naaste (zoals een grootvader) raden wie je nadoet → Neem de beste elementen van allemaal over → Merk wanneer je het op je eigen manier doet — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]] `17:05`
+- **Dagelijkse test van grappen**: Schrijf overdag nieuwe grappen → Test ze 's avonds op het podium → Laat het publiek de feedback geven (A/B-testen) → Herhaal elke avond — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `01:38:40`
 
 ## Verwant
-[[Authenticity]], [[Parenting]], [[Grief]], [[Social media]], [[Happiness]], [[Resilience]], [[Therapy]], [[Relationships]], [[Leadership]], [[Loneliness]], [[Identity]], [[Communication]], [[Anxiety]], [[Burnout]], [[Mental health]]
+[[Grief]], [[Parenting]], [[Authenticity]], [[Resilience]], [[Happiness]], [[Social media]], [[Therapy]], [[Relationships]], [[Loneliness]], [[Mental health]], [[Communication]], [[Anxiety]], [[Entrepreneurship]], [[Burnout]], [[Identity]]

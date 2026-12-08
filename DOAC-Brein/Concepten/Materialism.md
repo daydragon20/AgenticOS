@@ -1,16 +1,17 @@
 ---
 type: concept
-afleveringen: 4
+afleveringen: 5
 ---
 # Materialism
 
-*Komt voor in 4 aflevering(en).*
+*Komt voor in 5 aflevering(en).*
 
 ## Hoe gasten het zien
 - Spullen zoals een Lamborghini maken je niet gelukkiger; hij vindt dat ze je eerder armer maken. — [[0001 - E1 Sacrifice, WorkLife Balance & Purpose]]
 - Het geloof dat een goed leven uit bezit en status bestaat; de maatschappij is hier de afgelopen decennia steeds meer door gedreven. — [[0082 - Johann Hari - Everything You Think You Know About Meaning & Happiness Is]]
 - Advertenties en social media duwen ons naar materialisme ten koste van wat er echt toe doet. — [[0095 - How To Build A Following Of 10 Million + Mrwhosetheboss]]
 - Materiele dingen zijn prima uit plezier, maar niet als make-up voor onzekerheid. — [[0207 - Gary Vee’s Emotional Confession About His Success & Family!]]
+- Dure auto's en luxe geven niets als je echt weet dat je ze niet wilt wanneer je ze kunt betalen. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]]
 
 ## Advies
 - **Onderzoek of je motivatie echt door geld en spullen wordt gedreven en zoek een doel dat over impact op mensen gaat.** — Geld en materiele zaken maken niet gelukkiger zodra je basisbehoeften gedekt zijn. — [[0001 - E1 Sacrifice, WorkLife Balance & Purpose]] `25:34`
@@ -29,9 +30,11 @@ afleveringen: 4
 - Advertenties en social media sturen ons naar materialisme ten koste van wat telt; de apps zijn gemaakt om aandacht en controle van je te onttrekken, bijvoorbeeld door notificaties. — [[0095 - How To Build A Following Of 10 Million + Mrwhosetheboss]] `1:02:21`
 - Materialisme is prima als je het leuk vindt, maar als make-up voor onzekerheid werkt het niet; mensen die tot diep in de nacht werken voor een dure auto om bevestiging te krijgen, branden uit. — [[0207 - Gary Vee’s Emotional Confession About His Success & Family!]] `45:47`
 - Een groot aantal mensen met onbeperkte middelen is eenzaam, onzeker en soms depressief of suïcidaal; Gary vindt dat hij daarom niets anders kan zeggen dan dat geld niet gelukkig maakt. ⚠️ — [[0207 - Gary Vee’s Emotional Confession About His Success & Family!]] `46:18`
+- Bij het kiezen van een rolmodel modelleer je vaak de spullen (auto, Rolex) en niet de man. Je kent alleen de gepresenteerde kant; gebruik bewondering als een baken, niet als blauwdruk. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `26:48`
+- Je weet pas of je materiele dingen echt niet wilt wanneer je ze kunt betalen en ze nog steeds niet wilt; een Lamborghini doet hem niets, een weekend rijden in een geleende wagen volstaat. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `1:22:30`
 
 ## Protocollen
 - **Vriendengesprek tegen junkwaarden**: Spreek met een kleine groep vrienden af om elke paar weken te praten. → Deel elk de momenten waarop je verleid werd door status, kopen of bevestiging. → Vraag hoe lang de kick duurde en wat het je kostte (bijvoorbeeld: je schreef niet). → Benoem wat je echt betekenis geeft, zoals flow in je werk. — [[0082 - Johann Hari - Everything You Think You Know About Meaning & Happiness Is]] `32:06`
 
 ## Verwant
-[[Loneliness]], [[Social media]], [[Purpose]], [[Gratitude]], [[Belief]], [[Fear of commitment]], [[Calm within the chaos]], [[Quality of relationships]], [[Hard work]], [[Sacrifice]], [[Responsibility for employees]], [[Work-life balance]], [[Advertising]], [[Meaning]], [[Algorithm]]
+[[Social media]], [[Loneliness]], [[Gratitude]], [[Purpose]], [[Childhood trauma]], [[Anxiety]], [[Therapy]], [[Depression]], [[People pleasing]], [[Relationships]], [[Authenticity]], [[Parenting]], [[Resilience]], [[Calm within the chaos]], [[Responsibility for employees]]

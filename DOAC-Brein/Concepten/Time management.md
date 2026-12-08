@@ -47,4 +47,4 @@ afleveringen: 6
 - **Tijd herverdelen voor jonge mannen**: Kijk naar schermtijd en ontdek 10-50 uur per week → Verdeel die over geld verdienen → 4-6 uur per week fitness → Tijd op plekken met vreemden → Minder porno en online — [[0286 - The Relationships Professor “This Is An Emergency!” The Number Of Men Hav]] `22:56`
 
 ## Verwant
-[[Social media]], [[Alcohol]], [[Creativity]], [[Relationships]], [[Ambition]], [[Happiness]], [[Culture]], [[Identity]], [[Mental health]], [[Motivation]], [[Focus]], [[Parenting]], [[Exercise]], [[Communication]], [[Purpose]]
+[[Social media]], [[Alcohol]], [[Relationships]], [[Creativity]], [[Ambition]], [[Happiness]], [[Culture]], [[Mental health]], [[Exercise]], [[Communication]], [[Motivation]], [[Parenting]], [[Identity]], [[Focus]], [[People pleasing]]

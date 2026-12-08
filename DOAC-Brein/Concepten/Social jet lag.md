@@ -13,4 +13,4 @@ afleveringen: 1
 - Sociale jetlag: per uur verschil tussen doordeweekse en weekendtijden steeg bij studenten suïcidale gedachten (zonder daad) met 17% (transcript noemt eerst '177%'), sterker bij kwetsbare mensen. ⚠️ — [[0313 - The Fitness Scientist Even A Little Alcohol Is Hurting Your Health!, Late]] `1:04:11`
 
 ## Verwant
-[[Cortisol]], [[Protein]], [[Melatonin]], [[Psychological safety]], [[Sleep regularity]], [[Caffeine]], [[Intermittent fasting]], [[Longevity]], [[Alcohol]], [[Parasympathetic nervous system]], [[Time-restricted eating]], [[Gratitude]], [[Chronotype]], [[Sleep]], [[Leadership]]
+[[Cortisol]], [[Oxytocin]], [[Circadian rhythm]], [[Alcohol]], [[Mental health]], [[Shift work]], [[Sedentary behavior]], [[Heart rate variability]], [[Polarized training]], [[Melatonin]], [[Motivation]], [[Sleep]], [[Non-neutrality]], [[Discipline equation]], [[Leadership]]

@@ -13,4 +13,4 @@ afleveringen: 1
 - Na de zelfmoord van haar ex Ben blijft ze schuldgevoel dragen; ze beseft nu dat het zijn keuze was, los van haar liefde of het opnemen van de telefoon, en dat nabestaanden eigen steun nodig hebben. — [[0271 - CMO Of Netflix, Uber & Apple! Work Life Balance Is BAD Advice! I Lost My]] `51:16`
 
 ## Verwant
-[[Psychological safety]], [[Grief]], [[Marketing]], [[Marriage]], [[Interracial relationship]], [[Leadership]], [[Forgiveness]], [[Mental health]], [[Titles]], [[Career]], [[Selfishness]], [[Reputation]], [[Trust]], [[Suicide]], [[Success]]
+[[Forgiveness]], [[Interracial relationship]], [[Mental health]], [[Suicide]], [[Grief]], [[Selfishness]], [[Intuition]], [[Parenting]], [[Storytelling]], [[Leadership]], [[Psychological safety]], [[Career]], [[Reputation]], [[Resilience]], [[Trust]]

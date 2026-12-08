@@ -21,4 +21,4 @@ afleveringen: 1
 - Medicine 2.0 is een aannemer met één gereedschap: emotie (alleen psychiatrie), oefening, voeding, slaap en moleculen (medicijnen, hormonen, supplementen) worden nauwelijks onderwezen, behalve farmacologie. — [[0266 - The LIFE-EXTENSION Doctor The ONE thing that's increasing your chance of]] `47:37`
 
 ## Verwant
-[[ApoB]], [[Intermittent fasting]], [[Alcohol]], [[Sarcopenia]], [[Calorierestrictie]], [[Stability]], [[Atherosclerosis]], [[Insulin resistance]], [[Muscle mass]], [[Hazard ratio]], [[Cardiorespiratory fitness]], [[Beweging & sport]], [[Healthspan]], [[VO2 max]], [[Fast death vs slow death]]
+[[Sarcopenia]], [[Alcohol]], [[Eulogy virtues]], [[Lipoprotein(a)]], [[Slaap]], [[Stability]], [[Lifespan]], [[Fast death vs slow death]], [[VO2 max]], [[Rucking]], [[ApoB]], [[Eiwit]], [[Hazard ratio]], [[Trauma]], [[Compound interest]]

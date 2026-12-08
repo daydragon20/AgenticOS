@@ -17,4 +17,4 @@ afleveringen: 1
 - Rijke mensen leven langer en hebben minder angst en depressie, maar de relatie tussen rijkdom en geluk is veel zwakker dan mensen denken, omdat hogere inkomens minder dankbaarheid en awe voelen. — [[0219 - The Happy Life Scientist How To FINALLY Beat Stress, Worry & Uncertainty!]] `59:03`
 
 ## Verwant
-[[Monogamy]], [[Meaning]], [[Grief]], [[Touch]], [[Gratitude]], [[Creativity]], [[Empathy]], [[Altruism]], [[Gossip]], [[Allo-parenting]], [[Social connection]], [[Inequality]], [[Loving-kindness meditation]], [[Power]], [[Gender stereotypes]]
+[[Vagus nerve]], [[Oxytocin]], [[Gossip]], [[Evolution]], [[Grief]], [[Loneliness]], [[Social connection]], [[Power]], [[Creativity]], [[Compassion]], [[Allo-parenting]], [[Gender stereotypes]], [[Awe]], [[Touch]], [[Inflammation]]

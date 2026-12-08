@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 7
+afleveringen: 10
 ---
 # Obesity
 
-*Komt voor in 7 aflevering(en).*
+*Komt voor in 10 aflevering(en).*
 
 ## Hoe gasten het zien
 - Volgens Russell veroorzaakt obesitas overeten, niet andersom; schaamte helpt dus niet. — [[0079 - Russell Kane How To Build Confidence & Stay Young]]
@@ -13,9 +13,15 @@ afleveringen: 7
 - Hij spreekt van 'mensen die met obesitas leven' en ziet het voedselmilieu als oorzaak, met stigma als groot extra probleem. — [[0292 - The Junk Food Doctor This Food Is Worse Than Smoking! & This Diet Prevent]]
 - Naarmate het gewicht stijgt, daalt de grootte en functie van het brein. — [[0294 - The ADHD Doctor “I’ve Scanned 250,000 Brains” You (Steven Bartlett) Have]]
 - Volgens Fung een hormonale en omgevingsstoornis, niet het gevolg van gebrek aan wilskracht. — [[0318 - The Fasting Doctor “Fasting Cures Obesity!”, This Controversial New Drug]]
+- Geassocieerd met meer dan 200 aandoeningen, waaronder diabetes, kanker en dementie. — [[0346 - Ozempic Expert Ozempic Increases This Disease By A Factor Of 9! They're L]]
+- Hoger BMI geeft lagere zaadkwaliteit en lager effectief testosteron, deels via omzetting van testosteron naar oestrogeen in vetweefsel. — [[0349 - The Fertility Expert Delaying Having Kids Is Impacting Your Future Childr]]
 
 ## Advies
 - **Tel je calorieën en eet niet meer dan nodig.** — Overgewicht krimpt en veroudert het brein. — [[0294 - The ADHD Doctor “I’ve Scanned 250,000 Brains” You (Steven Bartlett) Have]] `1:38:30`
+- **Neem de middelen niet als je geen overgewicht of obesitas hebt.** — Je loopt alle risico's zonder voordelen. — [[0346 - Ozempic Expert Ozempic Increases This Disease By A Factor Of 9! They're L]] `2:16:47`
+- **Als je afvalt, verwacht niet dat je leven daardoor vanzelf beter wordt.** — Teleurstelling na afvallen kan psychische crisis veroorzaken. — [[0346 - Ozempic Expert Ozempic Increases This Disease By A Factor Of 9! They're L]] `1:21:01`
+- **Eet gezond en vermijd bewerkt voedsel en fastfood.** — Westers dieet is de slechte controlegroep in studies; wat goed is voor het hart is goed voor vruchtbaarheid. — [[0349 - The Fertility Expert Delaying Having Kids Is Impacting Your Future Childr]] `1:16:14`
+- **Val af en houd het gewicht eraf als je overgewicht hebt.** — Zaadkwaliteit verbeterde alleen bij mannen die het gewicht eraf hielden. — [[0349 - The Fertility Expert Delaying Having Kids Is Impacting Your Future Childr]] `1:21:27`
 
 ## Inzichten
 - Niet overeten maakt je zwaarlijvig: zodra je het metabolisch toestand van obesitas hebt, drijft je lichaam je om meer te eten. Schaamte voor te veel eten is dus zinloos, mensen met drukke levens en weinig geld, slaap of aandacht zitten er vaak in vast. ⚠️ — [[0079 - Russell Kane How To Build Confidence & Stay Young]] `29:35`
@@ -49,6 +55,20 @@ afleveringen: 7
 - Ontbijters aten volgens de gevonden studie (Obesity Code, p. 132) gemiddeld 539 calorieen per dag meer dan ontbijtskippers; hoe vaker je eet, hoe meer je binnenkrijgt, want één grote maaltijd is moeilijker op te eten dan drie. — [[0318 - The Fasting Doctor “Fasting Cures Obesity!”, This Controversial New Drug]] `45:25`
 - Cijfers uit Palmers boek: obesitas geeft 50% hogere kans op bipolair en 25% op angst of depressie; gewichtstoename rond de puberteit geeft 400% hogere kans op depressie op 24-jarige leeftijd; insulineresistentie op 9-jarige leeftijd verhoogt de kans op een psychotisch risico-stadium met 500%; alle psychische stoornissen verhogen het risico op Alzheimer met 50% tot 2000%. — [[0319 - Harvard Psychiatrist THIS Food Is Causing The Mental Health Crisis! - Chr]] `1:07:03`
 - Een zwangere vrouw met obesitas heeft dubbel risico op een autistisch kind, met diabetes ook dubbel, met beide viervoudig; ook een obese man heeft dubbel risico. Palmer benadrukt dat het niet om beschuldiging gaat: obesitas wijst op een metabool of mitochondriaal probleem dat doorgegeven wordt, mogelijk door voeding, chemicaliën, pesticiden, microplastics of forever chemicals. Een infectie tijdens de zwangerschap verhoogt het risico verder. ⚠️ — [[0319 - Harvard Psychiatrist THIS Food Is Causing The Mental Health Crisis! - Chr]] `1:30:30`
+- Ozempic en Wegovy (semaglutide) en tirzepatide (Mounjaro) zijn volgens Brecka geschikt voor ernstige obesitas en type 2 diabetes, maar worden gebruikt uit ijdelheid; risico's zijn vertraagde maaglediging, 'paralytic gut', en spierverlies van een derde tot de helft van het gewichtsverlies. ⚠️ — [[0344 - World No. 1 Biohacking Expert I Tested 100,000 People's DNA. This Diet Wi]] `1:15:16`
+- Het gemiddelde gewichtsverlies met Wegovy is 15% van het lichaamsgewicht in een jaar; Mounjaro 21%; het volgende middel (triple G) 24,2%. Dat zit net onder dat van bariatrische chirurgie. — [[0346 - Ozempic Expert Ozempic Increases This Disease By A Factor Of 9! They're L]] `04:36`
+- In 1979 was 6% van de Britten obees, nu 26%; wereldwijd verdrievoudigde obesitas tijdens Hari's leven. 47% van de Amerikanen wil een middel dat hen laat stoppen met eten. — [[0346 - Ozempic Expert Ozempic Increases This Disease By A Factor Of 9! They're L]] `22:38`
+- Het brandhaard-argument: je kunt tegelijk de omgeving aanpakken en de brand blussen; een vriendin met borstkanker zei dat je ook niet weigert met chemo omdat de omgeving schuldig is. Jeff Parker (66) verloor veel gewicht met Mounjaro en al zijn gezondheidsproblemen verdwenen. — [[0346 - Ozempic Expert Ozempic Increases This Disease By A Factor Of 9! They're L]] `29:22`
+- Bariatrische chirurgie als model: na de operatie heb je over 7 jaar 56% minder kans op een hartaanval, 60% minder op kanker, 92% minder op diabetessterfte en 40% minder op overlijden uit welke oorzaak dan ook. Maar 1 op 1.000 sterft tijdens de ingreep, 17% heeft nadien psychiatrische opname nodig en de kans op zelfmoord verviervoudigt bijna. ⚠️ — [[0346 - Ozempic Expert Ozempic Increases This Disease By A Factor Of 9! They're L]] `42:50`
+- Vincent Felitti's onderzoek bij Kaiser Permanente: 60% van zijn zwaar obese cliënten kwam extreem aan na seksueel misbruik of geweld; overgewicht werd bescherming ('overweight is overlooked'). Dat verklaart waarom sommigen schrikken van afvallen met de middelen. — [[0346 - Ozempic Expert Ozempic Increases This Disease By A Factor Of 9! They're L]] `50:32`
+- Japan werd rijk zonder dik te worden: 4,5% obesitas versus 26% in Groot-Brittannië en 42,5% in de VS (70% obees of overgewicht). Het is niet genetisch: Japanse nakomelingen in Hawaï hebben vijf keer meer kans op obesitas dan Japanners in Japan. — [[0346 - Ozempic Expert Ozempic Increases This Disease By A Factor Of 9! They're L]] `58:17`
+- Wie begint met BMI boven 27 en 5 jaar de middelen gebruikt, heeft 20% minder kans op hartaanval of beroerte. — [[0346 - Ozempic Expert Ozempic Increases This Disease By A Factor Of 9! They're L]] `1:09:43`
+- De risico's van obesitas zijn goed gedocumenteerd: bij obesiteit als tiener 70% kans op diabetes; diabetes kost gemiddeld 15 jaar leven en is grootste vermijdbare oorzaak van blindheid in Groot-Brittannië en een belangrijke oorzaak van amputatie; Max Pemberton zou liever HIV hebben dan diabetes. ⚠️ — [[0346 - Ozempic Expert Ozempic Increases This Disease By A Factor Of 9! They're L]] `1:29:44`
+- Hari's afweging: voor hem (familiegeschiedenis van hartaanvallen) zijn de risico's van obesitas groter dan die van de middelen, maar anderen zullen het tegenovergestelde besluiten en kunnen gelijk hebben; een fen-phen-achtig scenario is niet uit te sluiten. — [[0346 - Ozempic Expert Ozempic Increases This Disease By A Factor Of 9! They're L]] `1:31:47`
+- Obesitas verlaagt zaadkwaliteit via isolatie en hitte én via het hormonale as (hypofyse-testis). Ook wordt testosteron in vetweefsel omgezet in oestrogeen, dus effectief testosteron daalt. — [[0349 - The Fertility Expert Delaying Having Kids Is Impacting Your Future Childr]] `33:44`
+- Voor prostaatkanker zijn er bijna geen aanpasbare risicofactoren behalve gewicht en algehele gezondheid. Genoemd als uitzondering: Agent Orange. Familiegeschiedenis is een sterke voorspeller. — [[0349 - The Fertility Expert Delaying Having Kids Is Impacting Your Future Childr]] `1:12:35`
+- Afvallen via een zeer laagcalorisch programma (800 kcal/dag, enkele weken) verbeterde zaadkwaliteit, maar alleen bij mannen die het gewicht eraf hielden. Een arm met GLP-1 hield het gewicht en daarmee de zaadkwaliteit vast; dat is nog maar één studie. ⚠️ — [[0349 - The Fertility Expert Delaying Having Kids Is Impacting Your Future Childr]] `1:21:27`
+- Maagomleidingsoperaties (bariatrisch) verlagen paradoxaal soms de zaadtelling, zelfs tot nul, mogelijk door trauma en vitamine- en mineraaltekorten. GLP-1 middelen lijken dit niet te doen. ⚠️ — [[0349 - The Fertility Expert Delaying Having Kids Is Impacting Your Future Childr]] `1:22:31`
 
 ## Verwant
-[[Intermittent fasting]], [[Longevity]], [[Genetics]], [[Satiety]], [[Caffeine]], [[Sleep]], [[Insulin resistance]], [[Trauma]], [[Ultra-processed food]], [[Depression]], [[Cortisol]], [[Addiction]], [[Autophagy]], [[Leptin]], [[Ketogenic diet]]
+[[Longevity]], [[Sleep]], [[Satiety]], [[Trauma]], [[Insulin resistance]], [[Exercise]], [[Ultra-processed food]], [[Cortisol]], [[GLP-1]], [[Genetics]], [[Intermittent fasting]], [[Addiction]], [[Alcohol]], [[Caffeine]], [[Anxiety]]

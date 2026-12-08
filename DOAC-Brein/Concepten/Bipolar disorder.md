@@ -25,4 +25,4 @@ afleveringen: 4
 - Psychische ziekte is niet puur genetisch: er zijn geen genen specifiek voor één stoornis; dezelfde risicogenen verhogen het risico op bipolair, schizofrenie, epilepsie, autisme en depressie, en de meeste beïnvloeden metabolisme en mitochondriën. Epigenetische factoren zijn erfelijk. — [[0319 - Harvard Psychiatrist THIS Food Is Causing The Mental Health Crisis! - Chr]] `34:20`
 
 ## Verwant
-[[Trauma]], [[Happiness]], [[Depression]], [[Sleep]], [[Leadership]], [[Mental health]], [[Empathy]], [[Anxiety]], [[Antidepressants]], [[Suicidal ideation]], [[Parenting]], [[Exercise]], [[Addiction]], [[Intellectual property]], [[Overjustification effect]]
+[[Trauma]], [[Happiness]], [[Depression]], [[Mental health]], [[Exercise]], [[Sleep]], [[Parenting]], [[Leadership]], [[Anxiety]], [[Suicidal ideation]], [[Empathy]], [[Antidepressants]], [[Addiction]], [[Creator economy]], [[Forgiveness]]

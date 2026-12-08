@@ -13,4 +13,4 @@ afleveringen: 1
 - Goedaardige verwaarlozing is geen gebrek aan ouderlijke betrokkenheid: ouders zijn gestopt met boven je hangen maar de veilige structuur blijft. Jongsten beschrijven hun ouders vaak als afwezig terwijl ze juist wijzer zijn. — [[0162 - Malcolm Gladwell Working From Home Is Destroying Us!]] `06:47`
 
 ## Verwant
-[[Insecurity as motivation]], [[Neglect]], [[Belonging]], [[Steve Jobs]], [[Management]], [[Emotion]], [[Grief]], [[Alcohol]], [[Role models]], [[Hiring]], [[Gratitude]], [[Creativity]], [[Decision making]], [[Cannabis]], [[Career]]
+[[Neglect]], [[Alcohol]], [[Public speaking]], [[Contribution]], [[Relationships]], [[Innovation]], [[Grief]], [[Writing]], [[Anger]], [[Cannabis]], [[Communication]], [[Serendipity]], [[Podcasting]], [[Parenting]], [[Storytelling]]

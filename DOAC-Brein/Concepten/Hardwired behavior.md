@@ -13,4 +13,4 @@ afleveringen: 1
 - Suiker, vet en calorierijk eten zijn evolutionair goed: onze hersenen zijn gebouwd om te eten wat er is. Het dieetbedrijf is gebouwd op schaamte en zelfhaat, en woorden als zonde en stout maken mensen faalgevoelig. ⚠️ — [[0154 - World Leading Therapist 3 Simple Steps To Remove Your Negative Thoughts M]] `1:01:03`
 
 ## Verwant
-[[Self-talk]], [[Identity]], [[Emotional eating]], [[Limiting belief]], [[Self-esteem]], [[Active listening]], [[Subconscious mind]], [[Cognitive reframing]], [[Responsibility]], [[Addiction]], [[Emotional regulation]], [[Perfectionism]], [[Attachment style]], [[Rapid Transformational Therapy]], [[Connection]]
+[[Emotional regulation]], [[Visualization]], [[Subconscious mind]], [[Limiting belief]], [[Parenting]], [[Perfectionism]], [[Self-talk]], [[Cognitive reframing]], [[Habit]], [[Connection]], [[Attachment style]], [[Responsibility]], [[Depression]], [[Addiction]], [[Rapid Transformational Therapy]]

@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 7
+afleveringen: 11
 ---
 # Ketogenic diet
 
-*Komt voor in 7 aflevering(en).*
+*Komt voor in 11 aflevering(en).*
 
 ## Hoe gasten het zien
 - Dieet met circa 70% vet; Spector vindt het onhoudbaar en beperkend voor het microbioom. — [[0209 - Doctor Tim Spector The Shocking New Truth About Weight Loss, Calories & D]]
@@ -12,6 +12,8 @@ afleveringen: 7
 - Dieet dat de hersenen een alternatieve brandstof geeft; al een eeuw gebruikt bij epilepsie en onderzocht bij Alzheimer. — [[0223 - The No.1 Health Expert The One Food (WE ALL EAT) That's Slowly Hurting Us]]
 - Een strikt keto-programma (keto reset diet) dat bij Dana White werd gebruikt, met boodschappenlijst. — [[0225 - The Man Who Predicts How Long You Have Left To Live (To The Nearest Month]]
 - Dieet met zeer weinig koolhydraten dat de lever ketonlichamen laat maken; ontwikkeld om epilepsie te behandelen en imiteert vasten. — [[0319 - Harvard Psychiatrist THIS Food Is Causing The Mental Health Crisis! - Chr]]
+- Effectief voor epilepsie; voor vetverlies bij gelijke calorieen en eiwit niet beter dan andere diëten. — [[0333 - The Calories Expert Health Experts Are Wrong About Calories! The Surprisi]]
+- Pelz pleit voor ketonen pulseren via vasten, en niet voor permanent keto; bij keto houdt ze koolhydraten uit groenten en fruit erin ('ketobiotic'). — [[0363 - The Fasting Expert The Truth About Ozempic, These 3 Foods Are Leading To]]
 - Geeft veel mensen meer energie en lijkt in sommige therapieresistente psychiatrische gevallen te helpen, maar niet voor iedereen. — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]]
 - Zeer koolhydraatarm dieet dat ketonen levert als alternatieve brandstof en mitochondria aanspreekt. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]]
 
@@ -35,6 +37,12 @@ afleveringen: 7
 - Het ketogeen dieet is meer dan 100 jaar geleden ontwikkeld om epilepsie te stoppen en is daarvoor evidence-based. Bij ongeveer een derde van de patiënten met behandelresistente aanvallen verdwijnen ze, bij nog een derde dalen ze sterk; het dieet duurt meestal 2 tot 5 jaar en daarna keren aanvallen meestal niet terug, wat op genezing van het brein wijst. — [[0319 - Harvard Psychiatrist THIS Food Is Causing The Mental Health Crisis! - Chr]] `1:14:21`
 - Het ketogeen dieet beïnvloedt neurotransmitters, vermindert hersenontsteking, verandert het microbioom en de genexpressie en verbetert vooral mitochondriale functie; Palmer denkt dat de metabole overgang naar ketonen het belangrijkste is, niet het verwijderen van suiker of gluten of het toevoegen van vitamines. Wat precies werkt is niet volledig begrepen. — [[0319 - Harvard Psychiatrist THIS Food Is Causing The Mental Health Crisis! - Chr]] `1:15:23`
 - Vasten imiteert het ketogeen dieet en verbetert mitochondriale functie, neurotransmitters, microbioom en insulinegevoeligheid; vasten kan aanvallen stoppen. Het ketogeen dieet werd ontwikkeld om dit effect zonder verhongering te krijgen. — [[0319 - Harvard Psychiatrist THIS Food Is Causing The Mental Health Crisis! - Chr]] `1:20:03`
+- Keto geeft snel gewichtsverlies (veel is water), maar de data tonen geen effectieve langetermijnstrategie; het is geen negatieve energiebalans en zet waarschijnlijk niet dezelfde herstelmechanismen aan. ⚠️ — [[0320 - World's No. 1 Exercise Professor Our Comfortable Lives Are Causing Cancer]] `1:08:21`
+- Koolhydraatinname hangt samen met serotonine, en meta-analyses laten een correlatie zien tussen koolhydraten en inslaaptijd en slaapkwaliteit. Keto werkt voor sommige mensen prima, maar bij Steven kan het geholpen hebben HRV en slaap omlaag te halen. — [[0328 - The Muscle Growth Doctor The Anti-Ageing Cure No One Is Talking About!, E]] `1:16:30`
+- Keto werkt bij epilepsie omdat ketonen een bruikbare brandstof voor de hersenen zijn; het is ook onderzocht bij diepzeeduikers die aanvallen kregen. Voor andere hersenproblemen is het bewijs veel zwakker. — [[0333 - The Calories Expert Health Experts Are Wrong About Calories! The Surprisi]] `1:39:02`
+- Bij gelijke calorieen en eiwit geven trials en meta-analyses geen verschil in vetverlies tussen low-carb en low-fat; de meta-analyse liet zelfs een klein, niet klinisch relevant voordeel zien voor low-fat. — [[0333 - The Calories Expert Health Experts Are Wrong About Calories! The Surprisi]] `1:40:06`
+- Keto verbrandt meer vet omdat insuline laag blijft en er meer vet beschikbaar is, maar vetverbranding is niet gelijk aan vetverlies. Je slaat ook meer vet op; een isotooptracerstudie liet zien dat minder dan 2 procent van het opgeslagen vet uit koolhydraten kwam en meer dan 98 procent uit voedingsvet. Wat telt is de energiebalans. — [[0333 - The Calories Expert Health Experts Are Wrong About Calories! The Surprisi]] `1:40:36`
+- Pelz pleit voor ketonen pulseren via vasten, niet voor langdurig keto. Bij keto worden fruit en groente vaak weggelaten, maar vrouwen hebben die vezels nodig om oestrogeen in de darm af te breken. — [[0363 - The Fasting Expert The Truth About Ozempic, These 3 Foods Are Leading To]] `33:20`
 - Ketonen worden door levermitochondria gemaakt uit vet en zijn voor hersenmitochondria via een veel korter pad bruikbaar dan glucose; mensen voelen zich op keto vaak energieker, niet door meer calorieën maar door soepelere stroom. — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]] `1:09:47`
 - Ketogeen dieet lijkt het leven van sommige therapieresistente patiënten met bipolaire, schizoaffectieve of depressieve stoornis te veranderen, maar werkt niet voor iedereen. ⚠️ — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]] `2:16:25`
 - Wetenschap werkt met gemiddelden (RCT's) die responders en non-responders verbergen; vrouwen en verschillende mensen worden zo gemist. — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]] `2:17:27`
@@ -46,4 +54,4 @@ afleveringen: 7
 - **Metabole flexibiliteit via ketose**: Vast af en toe een dag, twee dagen of één maaltijd. → Eet in die periode zeer koolhydraatarm (weinig koolhydraten, goede vetten zoals olijfolie, noten en zaden). → Doel: snel in ketose kunnen komen zonder weken aanpassing. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `1:38:53`
 
 ## Verwant
-[[Insulin resistance]], [[Ultra-processed food]], [[Gut microbiome]], [[Depression]], [[Exercise]], [[Cortisol]], [[Sleep]], [[Intermittent fasting]], [[Circadian rhythm]], [[ADHD]], [[Visceral fat]], [[Mitochondria]], [[Sugar]], [[Gluten intolerance]], [[Polyphenols]]
+[[Intermittent fasting]], [[Sleep]], [[Insulin resistance]], [[Gut microbiome]], [[Cortisol]], [[Exercise]], [[Visceral fat]], [[Circadian rhythm]], [[Depression]], [[Ultra-processed food]], [[Protein]], [[Caffeine]], [[ADHD]], [[Dementia]], [[Inflammation]]

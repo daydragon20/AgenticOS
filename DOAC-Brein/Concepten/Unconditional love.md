@@ -19,4 +19,4 @@ afleveringen: 2
 - Aan zijn kinderen wil Holiday vooral zeggen: ik hou van je, ik ben trots op je, je bent goed. Waarde en liefde van een ouder zijn intrinsiek bij geboorte en niet voorwaardelijk, ook al moet je andere dingen in het leven verdienen. — [[0275 - The Discipline Expert The 4 Surprising & Easy Habits ALL High Achievers H]] `1:14:00`
 
 ## Verwant
-[[Mindfulness]], [[Stoicism]], [[Grief]], [[Gratitude]], [[Leadership]], [[Artificial intelligence]], [[Social media]], [[Resilience]], [[Relationships]], [[Acceptance]], [[Happiness equation]], [[Algorithm]], [[Masculine and feminine energy]], [[Personal responsibility]], [[Control]]
+[[Mindfulness]], [[Relationships]], [[Grief]], [[Artificial intelligence]], [[Acceptance]], [[Leadership]], [[Resilience]], [[Gratitude]], [[Stoicism]], [[Social media]], [[Neuroplasticity]], [[Inner voice]], [[Cognitive distortion]], [[Expectations]], [[Algorithm]]

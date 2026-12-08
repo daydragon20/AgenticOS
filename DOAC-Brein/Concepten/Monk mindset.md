@@ -15,4 +15,4 @@ afleveringen: 1
 - Het monnikenverhaal van honderd pond aan één persoon of een pond aan honderd mensen laat zien dat geld niet slecht is; het kan voor het hogere of voor het lagere gebruikt worden. — [[0217 - Jay Shetty 8 Rules For Perfect Love & Amazing Sex!]] `35:20`
 
 ## Verwant
-[[Ego]], [[Vulnerability]], [[Relaties]], [[Boundaries]], [[Pornography]], [[Role model]], [[Empathy]], [[Dharma]], [[Intimacy]], [[Fixer and project roles]], [[Long-distance relationship]], [[Spiritualiteit]], [[Pyramid of intimacy]], [[Delayed gratification]], [[Paradox of choice]]
+[[Fixer and project roles]], [[Paradox of choice]], [[Coaching]], [[Long-distance relationship]], [[Ego]], [[Four pursuits of life]], [[Boundaries]], [[Pornography]], [[Quality time]], [[Self-sacrifice]], [[Delayed gratification]], [[Spiritualiteit]], [[Relaties]], [[Self-reflection]], [[Intimacy]]
