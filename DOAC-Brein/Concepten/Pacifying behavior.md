@@ -22,4 +22,4 @@ afleveringen: 1
 - Leiders vertonen geen pacifying behavior zoals nek bedekken, gezicht kneden of ogen knipperen; die gedragingen worden geassocieerd met gebrek aan vertrouwen. — [[0463 - Former FBI Agent If They Do This Please RUN! Narcissists Favourite Trick]] `1:48:18`
 
 ## Verwant
-[[Psychopathy]], [[Still face experiment]], [[Negotiation]], [[Eye contact]], [[Observation]], [[Mirroring]], [[Thin-slice judgment]], [[Handshake]], [[Communication]], [[Nonverbal communication]], [[Beauty dividend]], [[Control of time]], [[Psychological comfort]], [[Suprasternal notch]], [[Confidence]]
+[[Synchrony]], [[Observation]], [[Psychological comfort]], [[Thin-slice judgment]], [[Still face experiment]], [[Psychopathy]], [[Negotiation]], [[Leadership]], [[Nonverbal communication]], [[Handshake]], [[Comfort and discomfort]], [[Self-mastery]], [[Body language]], [[Narcissism]], [[Beauty dividend]]

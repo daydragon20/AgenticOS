@@ -26,4 +26,4 @@ afleveringen: 1
 - **Thoracale mobiliteit (muur en dowel)**: Muurtest: hoofd, bovenrug en billen tegen de muur, onderarmen plat, arm omhoog langs de muur → Dowel-rotatie: op je buik met dowel over de rug, benen gespreid, roteer omhoog en terug → Bridge-and-reach-over: bilbrug, reik bovenaan over je lichaam naar de andere schouder — [[0470 - The Truth About Creatine, Belly Fat, and Getting Shredded! Jeff Cavaliere]] `1:11:37`
 
 ## Verwant
-[[Sugar]], [[Training frequency]], [[Habit formation]], [[Mobility]], [[Calorie deficit]], [[Hypertrophy]], [[Back pain]], [[Training to failure]], [[Hip abduction]], [[Brain health]], [[Food dye]], [[Intrinsic motivation]], [[Flexibility]], [[Training volume]], [[Sedentary behavior]]
+[[Calorie deficit]], [[Sarcopenia]], [[Training frequency]], [[Food dye]], [[Sugar]], [[Body fat]], [[Mobility]], [[Joint stability]], [[Protein]], [[Grip strength]], [[Brain health]], [[Training volume]], [[Hypertrophy]], [[Progressive overload]], [[Flexibility]]

@@ -10,4 +10,4 @@ afleveringen: 1
 - Drie lanceerlagen: silo's op land (ICBM's), onderzeeërs en bommenwerpers. — [[0350 - Nuclear War Expert 72 Minutes To Wipe Out 60% Of Humans, In The Hands Of]]
 
 ## Verwant
-[[Nuclear deterrence]], [[Investigative journalism]], [[Artificial intelligence]], [[Missile defense]], [[Continuity of government]], [[Sole presidential authority]], [[Military-industrial complex]], [[Conspiracy theory]], [[Nuclear war]], [[Trust vs suspicion]], [[Mad king logic]], [[Empathy]], [[Nuclear winter]], [[Disarmament]], [[Electromagnetic pulse]]
+[[Disarmament]], [[Sole presidential authority]], [[Artificial intelligence]], [[Missile defense]], [[Investigative journalism]], [[Conspiracy theory]], [[Nuclear war]], [[Military-industrial complex]], [[Trust vs suspicion]], [[Mutually assured destruction]], [[Electromagnetic pulse]], [[Nuclear deterrence]], [[Strategic deception]], [[Continuity of government]], [[Mad king logic]]

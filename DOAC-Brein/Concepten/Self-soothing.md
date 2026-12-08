@@ -14,4 +14,4 @@ afleveringen: 1
 - Trauma geeft pijn, pijn geeft lijden, en lijden maakt wanhopig naar verzachting. Onder grote stress vernauwt het perspectief (een olifant op je voet) en wordt kortetermijnverzachting via alcohol, eten of opiaten aantrekkelijk. Alcoholgebruik is dan een poging zichzelf te verzorgen, niet te vernietigen. — [[0335 - The Childhood Trauma Doctor Your Childhood Trauma Changes The Shape Of Yo]] `52:01`
 
 ## Verwant
-[[Addiction]], [[Vicarious trauma]], [[Inflammation]], [[Sleep]], [[Curiosity]], [[Intergenerational trauma]], [[Limbic system]], [[Amygdala]], [[Acute trauma]], [[Trauma]], [[Multiple hit hypothesis]], [[Chronic trauma]], [[Shame]], [[Repetition compulsion]], [[Self-talk]]
+[[Vicarious trauma]], [[Post-trauma syndrome]], [[Trauma]], [[Epigenetics]], [[Neuroplasticity]], [[Victimhood]], [[Repetition compulsion]], [[Otherness]], [[Acute trauma]], [[Curiosity]], [[Amygdala]], [[Inflammation]], [[Intergenerational trauma]], [[Self-talk]], [[Opioid]]

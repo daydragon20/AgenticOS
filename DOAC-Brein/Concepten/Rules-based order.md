@@ -15,4 +15,4 @@ afleveringen: 1
 - Normen (zoals verkeersregels of een verkiezingsnederlaag erkennen) houden de orde in stand omdat er nooit genoeg politie is om alles af te dwingen; de VS stapt uit deze orde. — [[0628 - 90 Million People Why Iran Is The Most Incompetent War In Human History]] `17:39`
 
 ## Verwant
-[[Half-court tennis]], [[Disinformation]], [[American hubris]], [[Problem vs situation]], [[Alliance system]], [[Death ground]], [[Democratic core]], [[Limited vs unlimited objectives]], [[Norms]], [[Monopsony]], [[Economic growth]], [[Sanctions]], [[Levels of war]], [[Pivotal error]], [[Institution building]]
+[[Problem vs situation]], [[Pivotal error]], [[Maritime order]], [[Limited vs unlimited objectives]], [[Continentalism]], [[Democratic core]], [[Nuclear proliferation]], [[Alliance system]], [[Opportunity cost]], [[Monopsony]], [[Institution building]], [[American hubris]], [[Norms]], [[Death ground]], [[Compounding wealth]]

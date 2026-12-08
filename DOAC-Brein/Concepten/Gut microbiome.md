@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 20
+afleveringen: 24
 ---
 # Gut microbiome
 
-*Komt voor in 20 aflevering(en).*
+*Komt voor in 24 aflevering(en).*
 
 ## Hoe gasten het zien
 - Voeding voor darmbacteriën en vitaminen voor de darmwand als basis van zijn product. — [[0080 - Professor Green - How To Overcome Life’s Hardest Challenges & Find A Purp]]
@@ -24,6 +24,10 @@ afleveringen: 20
 - Darmflora, besproken in verband met vezel en butyraat. — [[0429 - Keto Diet Specialist What The Keto Diet Is Really Doing To Your Body! Can]]
 - Darmbacteriën reguleren mede estrogeenspiegels; sommige laten estrogeen steeds opnieuw circuleren. — [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]]
 - Darmbacterie Akkermansia muciniphila bepaalt mee of immunotherapie aanslaat. — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]]
+- De miljarden bacteriën in de darm 'runnen de show': ze verwerken polyfenolen en kurkuma tot werkzame stoffen en sturen immuunsysteem, metabolisme en stemming. — [[0501 - No.1 Herbal Medicine Expert This Over The Counter Drug Is Quietly Killing]]
+- De bacteriën in de darm maken neurotransmitters; kunstmatige zoetstoffen verlagen goede bacteriën. — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]]
+- Darmflora die vasten kort ruimt en na heropbouw kan herstellen afhankelijk van het refeeding-dieet. — [[0507 - Water Fasting Scientist Surprising Link Between Fasting & Cancer! Fasting]]
+- De bacteriën en virussen in de darm die micronutriënten en korteketenvetzuren maken en de darmwand beschermen. — [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]]
 - Darmbacterien die als commensalen B-vitamines produceren in ruil voor vitamine D van de gastheer. — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]]
 - Darmbacteriën maken stoffen zoals korteketenvetzuren die genexpressie en hersenfunctie beïnvloeden. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]]
 
@@ -41,6 +45,9 @@ afleveringen: 20
 - **Eet veel vezels en wissel plantaardig voedsel af.** — Het microbioom leeft van vezels en bepaalt mede de estrogeenspiegels en bloedsuikerstabiliteit. — [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]] `59:07`
 - **Eet voedsel dat de darmbacterie Akkermansia voedt.** — Akkermansia hangt samen met respons op immunotherapie, metabolisme en mogelijk dementierisico. — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]] `1:12:07`
 - **Gebruik supplementen alleen om bij te vullen.** — Vitamine D en omega-3 zijn lastig uit voeding te halen. — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]] `1:54:22`
+- **Eet veel vezels en een grote variatie aan groenten.** — Voedt een brede variatie goede darmbacteriën. — [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]] `53:29`
+- **Neem inuline met FOS en eet gefermenteerd voedsel.** — Voedt goede bacteriën en geeft postbiotica als K2 en korteketenvetzuren. — [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]] `51:56`
+- **Slaap 7 uur per nacht en beperk tijdzonewisselingen.** — Slecht slapen verstoort insuline, lever en darmmicrobioom. — [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]] `54:32`
 - **Neem na het opbouwen van vitamine D een B50-complex gedurende 3 maanden.** — Het geeft het microbioom de groeifactoren om weer zelf B's te maken. — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]] `1:08:01`
 - **Eet gefermenteerd voedsel (kimchi, zuurkool, kefir, yoghurt) voor een gezonder microbioom.** — Het levert bacterien die B-vitamines en reuteri maken. — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]] `1:34:26`
 - **Eet het dieet dat bij jou past en kijk hoe je darmen reageren.** — Je klachten tonen of je bacterien tevreden zijn. — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]] `1:43:42`
@@ -120,6 +127,25 @@ afleveringen: 20
 - Voedsel dat Akkermansia laat groeien: granaatappel, cranberry, Concord-druif, chilipeper en Chinese zwarte azijn. — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]] `1:12:07`
 - Volgens Li is voeding de beste bron van micronutriënten; supplementen zijn om bij te vullen. Hij gebruikt vitamine D, omega-3, Akkermansia-probiotica en Lactobacillus reuteri. — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]] `1:54:22`
 - Lactobacillus reuteri verlaagt ontsteking, bouwt immuniteit op, stimuleert oxytocine en, gekauwd, doodt bacteriën van gaatjes en tandvleesziekte. ⚠️ — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]] `1:55:58`
+- Bij elke klacht (artritis, huidziekte, paniek) zoekt hij waar het misgegaan is en herstelt hij meestal spijsvertering, lever, nieren en circulatie, niet alleen het symptoom. Dit levert soms snelle resultaten bij complexe aandoeningen op. — [[0501 - No.1 Herbal Medicine Expert This Over The Counter Drug Is Quietly Killing]] `14:00`
+- Het verbinden van angst met stofwisseling is volgens hem basaal: de mechanismen in de cel die angst sturen zijn dezelfde als die van eetlust en voedselverwerking. Een patiënte met paniekaanvallen verbeterde na kruiden voor suikerverlangen, lever en menstruatiecyclus, zonder iets specifieks voor de angst. ⚠️ — [[0501 - No.1 Herbal Medicine Expert This Over The Counter Drug Is Quietly Killing]] `21:21`
+- Zodra je iets doorslikt, beslist de darm zelf wat ermee gebeurt; de darmwand zit vol sensoren die chemische signalen oppikken en hormonen en stofwisseling aanzetten. Het microbioom heeft ongeveer 100 keer meer genetische capaciteit dan wij en stuurt hart, nier en hersenen mee aan. — [[0501 - No.1 Herbal Medicine Expert This Over The Counter Drug Is Quietly Killing]] `24:00`
+- Antibiotica doen niets tegen virussen, maar worden toch voorgeschreven omdat patiënten erom vragen. Elke kuur verkleint daarnaast de diversiteit van het microbioom en bevordert resistentie. — [[0501 - No.1 Herbal Medicine Expert This Over The Counter Drug Is Quietly Killing]] `28:08`
+- Drie risico's van overmatig antibioticagebruik: schade aan het microbioom, groei van resistentie, en een tragere genezing doordat je minder herstelvermogen overhoudt. — [[0501 - No.1 Herbal Medicine Expert This Over The Counter Drug Is Quietly Killing]] `32:22`
+- Het microbioom is een grote factor in darmaandoeningen zoals Crohn, colitis en darmkanker. — [[0501 - No.1 Herbal Medicine Expert This Over The Counter Drug Is Quietly Killing]] `32:53`
+- De meeste chronische ontstekingen beginnen in de darm, omdat daar de meeste vreemde stof binnenkomt en het grootste deel van het immuunsysteem zit, millimeters van de darmwand. — [[0501 - No.1 Herbal Medicine Expert This Over The Counter Drug Is Quietly Killing]] `1:10:26`
+- Polyfenolen worden pas opgenomen nadat het microbioom ze heeft afgebroken; de voordelen van kleuren hangen dus af van de goede bacteriën. Ze beschermen ook de bloedvatwand en de bloed-hersenbarrière. — [[0501 - No.1 Herbal Medicine Expert This Over The Counter Drug Is Quietly Killing]] `1:13:01`
+- Kurkuma/curcumine wordt maar voor 1-2% opgenomen (met peper 2-3%), omdat het in hoge dosis giftig zou zijn. De ontstekingsregulerende werking komt grotendeels van producten die het microbioom van curcumine maakt; antibiotica verminderen dit effect. ⚠️ — [[0501 - No.1 Herbal Medicine Expert This Over The Counter Drug Is Quietly Killing]] `1:40:37`
+- Kunstmatige zoetstoffen zijn niet gratis: Amens artritis verdween toen hij aspartaam stopte en kwam terug bij herstart. Sucralose (Splenda) verlaagt goede darmbacteriën, wat hersenfunctie schaadt. ⚠️ — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]] `1:07:31`
+- Vasten werkt als een herstart van de darmflora: in een nuchtere toestand dalen de organismen sterk en met een goede refeed herstelt het evenwicht. — [[0507 - Water Fasting Scientist Surprising Link Between Fasting & Cancer! Fasting]] `30:09`
+- Darmaandoeningen (colitis, Crohn, obstipatie, prikkelbare darm) maar ook depressie en angst reageren; hij noemt dat 90 tot 95% van de dopamine en serotonine in de darm wordt gemaakt. ⚠️ — [[0507 - Water Fasting Scientist Surprising Link Between Fasting & Cancer! Fasting]] `31:10`
+- Een 2024-studie vond na zeven dagen water-only vasten meer dan 80% daling van fusobacteria en een gezondere microbioomverschuiving (genoemd door de host, bron vaag). ⚠️ — [[0507 - Water Fasting Scientist Surprising Link Between Fasting & Cancer! Fasting]] `31:43`
+- Bij vrouwen is overmatig oestradiol verbonden met fibrocystische borstziekte, dysmenorroe, menorragie en PCOS. Darmflora en lever breken oestradiol af; vasten werkt op beide, wat patiënten kan helpen. ⚠️ — [[0507 - Water Fasting Scientist Surprising Link Between Fasting & Cancer! Fasting]] `32:44`
+- Een jaarlijkse vastenweek herstelt smaakgevoeligheid voor zout en suiker, geeft rust en introspectie, reset darmflora en verbetert waarschijnlijk cognitie en stemming. — [[0507 - Water Fasting Scientist Surprising Link Between Fasting & Cancer! Fasting]] `47:19`
+- Een patiënt met calciumscore boven 1.000 zonder risicofactoren bleek vanaf zijn jeugd een slecht microbioom en ernstige darmproblemen (om de 3-4 dagen ontlasting) te hebben. — [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]] `43:45`
+- Als je darmen, voeding, vezels en supplementen aanpakt, stopt volgens hem de stijging van de calciumscore; de score moet niet blijven stijgen. ⚠️ — [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]] `47:22`
+- Vezels voeden goede bacteria; suiker voedt slechte en kan SIBO geven. Fermenteerd voedsel levert bacteriën en postbiotica zoals K2 en korteketenvetzuren. — [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]] `51:26`
+- Slechte tanden, mondbacteriën en chronische (schimmel)sinusitis worden gekoppeld aan aortaklepvernauwing, coronaire verkalking en kransslagaderziekte. ⚠️ — [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]] `01:15:09`
 - De acht B-vitamines worden door darmbacterien gemaakt (als groeifactoren) en door ons opgenomen; het microbioom is volgens de gast het productiesysteem van B-vitamines. — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]] `1:01:16`
 - Het menselijk microbioom heeft ± 200 normale bacterien in vier groepen, waarvan we slechts ± 2% kennen, maar het genetische profiel van alle is bekend. ⚠️ — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]] `1:02:50`
 - Vitamine D beinvloedt het microbioom (pas sinds 2020 onderzocht); in haar hypothese leveren mensen D en leveren bacterien in ruil de B-vitamines, als commensalen. ⚠️ — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]] `1:05:24`
@@ -139,4 +165,4 @@ afleveringen: 20
 - Maagzuurremmers (PPI's) veranderen de pH van de darm en de bacteriën, kunnen de darmwand lekkend maken, waardoor ontstekingsstoffen de hersenen bereiken en microglia verschuiven. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `1:18:49`
 
 ## Verwant
-[[Sleep]], [[Ultra-processed food]], [[Ketogenic diet]], [[Insulin resistance]], [[Exercise]], [[Alcohol]], [[Depression]], [[Circadian rhythm]], [[Intermittent fasting]], [[Cortisol]], [[Protein]], [[Anxiety]], [[Trauma]], [[Visceral fat]], [[Fiber]]
+[[Sleep]], [[Insulin resistance]], [[Exercise]], [[Ultra-processed food]], [[Ketogenic diet]], [[Depression]], [[Intermittent fasting]], [[Alcohol]], [[Circadian rhythm]], [[Visceral fat]], [[Cortisol]], [[Inflammation]], [[Protein]], [[Trauma]], [[Anxiety]]

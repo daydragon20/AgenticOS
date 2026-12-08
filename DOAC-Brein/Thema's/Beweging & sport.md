@@ -3,16 +3,20 @@ type: thema
 ---
 # Beweging & sport
 
-25 afleveringen.
+29 afleveringen.
 
 ## Kernconcepten
-[[Sleep]], [[Insulin resistance]], [[Protein]], [[Sarcopenia]], [[Creatine]], [[Progressive overload]], [[Intermittent fasting]], [[Visceral fat]], [[Resistance training]], [[Strength training]], [[Muscle mass]], [[Vitamin D]], [[Dopamine]], [[Inflammation]], [[VO2 max]], [[Menopause]], [[Bone density]], [[Alzheimer's disease]], [[Circadian rhythm]], [[Discipline]], [[Exercise]], [[Habit formation]], [[Alcohol]], [[Gut microbiome]], [[Testosterone]], [[Dementia]], [[Social connection]], [[Grip strength]], [[Hypertrophy]], [[Omega-3]], [[Calorie deficit]], [[Weight loss]], [[Burnout]], [[Sugar]], [[Cholesterol]], [[Sleep apnea]], [[Physical activity]], [[Sedentary behavior]], [[Healthspan]], [[Zone 2 training]]
+[[Insulin resistance]], [[Sleep]], [[Creatine]], [[Protein]], [[Intermittent fasting]], [[Sarcopenia]], [[Visceral fat]], [[Progressive overload]], [[Resistance training]], [[Muscle mass]], [[Vitamin D]], [[Dopamine]], [[Strength training]], [[Inflammation]], [[Menopause]], [[Alzheimer's disease]], [[Omega-3]], [[Exercise]], [[VO2 max]], [[Gut microbiome]], [[Bone density]], [[Dementia]], [[Circadian rhythm]], [[Ketogenic diet]], [[Hypertrophy]], [[Discipline]], [[Habit formation]], [[Healthspan]], [[Alcohol]], [[Hormone replacement therapy]], [[Testosterone]], [[Social connection]], [[Grip strength]], [[Autophagy]], [[Caffeine]], [[PCOS]], [[Fasting]], [[Calorie deficit]], [[Weight loss]], [[Burnout]]
 
 ## Afleveringen
 - [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]]
 - [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]]
 - [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]]
 - [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]]
+- [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]]
+- [[0509 - The Diabetes Doctor 80% Of Adults Are Heading For Chronic Disease! Keto’s]]
+- [[0505 - Fat Burning Expert The Real Reason You Can’t Lose Weight! PCOS, Menopause]]
+- [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]]
 - [[0476 - Your Toes Can Predict If You'll Die Early And Heres's How To Fix Your Pla]]
 - [[0470 - The Truth About Creatine, Belly Fat, and Getting Shredded! Jeff Cavaliere]]
 - [[0459 - Anti-Aging Expert (Peter Attia) Anti-aging Cure No One Talks About! 50% C]]

@@ -13,4 +13,4 @@ afleveringen: 1
 - Zonder exit-horizon en kwartaaldruk kon Five Guys langetermijnkeuzes maken, zoals een dure vlaggenschiplocatie op de Champs-Elysées, die een franchisenemer niet zou nemen. — [[0168 - Building A Business Empire WITHOUT ANY Marketing Five Guys CEO John Eckbe]] `1:16:13`
 
 ## Verwant
-[[Incentive compensation]], [[Mental health]], [[Focus]], [[Negative selling]], [[Emotional connection]], [[Vulnerability]], [[Feedback culture]], [[Therapy]], [[Relationships]], [[Internal promotion]], [[Firing]], [[Divorce]], [[Technology in service]], [[Shadow self]], [[Trauma]]
+[[Negative selling]], [[Vulnerability]], [[Operational leadership]], [[Company culture]], [[Career]], [[Trauma]], [[Incentive compensation]], [[Internal promotion]], [[Delivery]], [[Leadership]], [[Location strategy]], [[Marketing]], [[Long-term thinking]], [[Hiring]], [[Word of mouth]]

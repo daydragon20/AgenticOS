@@ -19,4 +19,4 @@ afleveringen: 2
 - Na de overgang herstelt de hersenmist bij veel vrouwen in een U-vorm: cognitie daalt tijdens de transitie, komt daarna meestal terug (vaak iets lager dan eerder), maar bij sommige vrouwen blijft ze dalen. — [[0359 - The Menopause Doctor This Diet Delays Menopause! They're Lying To You Abo]] `1:05:38`
 
 ## Verwant
-[[Estrogen]], [[Menopause]], [[Hormone replacement therapy]], [[Emotional intimacy]], [[Self-discovery]], [[Gratitude]], [[Addiction]], [[Terminal illness]], [[People pleasing]], [[Self-care]], [[Legacy]], [[Relationships]], [[Forgiveness]], [[Narcotics Anonymous]], [[Positive thinking]]
+[[Hormone replacement therapy]], [[Estrogen]], [[Menopause]], [[Attachment style]], [[Fear of abandonment]], [[Breast cancer]], [[Self-care]], [[Ageing]], [[Terminal illness]], [[Purpose]], [[Hypnosis]], [[Trauma]], [[Career]], [[Positive thinking]], [[Touch]]

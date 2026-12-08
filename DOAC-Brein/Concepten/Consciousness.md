@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 12
+afleveringen: 15
 ---
 # Consciousness
 
-*Komt voor in 12 aflevering(en).*
+*Komt voor in 15 aflevering(en).*
 
 ## Hoe gasten het zien
 - Pollans volgende onderwerp: hoe drie pond hersenweefsel subjectieve ervaring voortbrengt en wie het nog meer heeft. — [[0158 - Michael Pollan How To Change Your Mind]]
@@ -14,6 +14,9 @@ afleveringen: 12
 - Het vermogen om te voelen (pijn, liefde); verschilt van intelligentie en we weten niet hoe het ontstaat of of het in silicium kan. — [[0382 - Yuval Noah Harari This Election Will Tear The Country Apart! AI Will Cont]]
 - Beck gelooft dat bewustzijn primair is en materie voortbrengt, maar zegt dat niemand weet wat bewustzijn is. — [[0418 - Dr. Martha Beck (Oprah's Life Coach) I Nearly Died, So I Stopped Lying! W]]
 - Hinton ziet bewustzijn als emergente eigenschap van een complex systeem met zelfmodel; geen reden waarom machines het niet kunnen hebben. — [[0483 - Godfather of AI I Tried to Warn Them, But We’ve Already Lost Control! Geo]]
+- Volgens Hoffman fundamenteel: ruimte-tijd en brein komen voort uit bewustzijn, niet andersom. — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]]
+- Gawdat ziet mensen als bewustzijn dat zichzelf wil verbeteren door ervaringen, zoals een gamer die beter wil worden. — [[0499 - Ex-Google Exec (Mo Gawdat) on AI The Next 15 Years Will Be Hell Before We]]
+- Het raadsel dat we ervaren; Alex en Dr. K betogen dat de hersenen bewustzijn mogelijk filteren en focussen, niet produceren. — [[0515 - Atheist vs Christian vs Spiritual Thinker The Paperclip Problem That Expo]]
 - Bewuste ervaring (qualia, het rood van rood zien); wetenschappelijk het 'hard problem' en niet te simuleren volgens Lennox. — [[0586 - Christian Apologist The Truth About Christianity (And Why Atheism Is Fadi]]
 - Hancock noemt bewustzijn niet begrepen en betwist dat het alleen materie van de hersenen is. — [[0588 - Archaeology WARNING They Secretly Found Antarctica 300 Years Before Us -]]
 - Volgens Greene een fysiek proces dat ontstaat bij genoeg informatieverwerking via elektrische impulsen; geen speciaal substraat nodig. — [[0607 - Are We Living In A Simulation The Physics That Proves We Might Be]]
@@ -51,6 +54,16 @@ afleveringen: 12
 - Beck gelooft dat bewustzijn primair is en materie voortbrengt en dat lijden bij 'de droom' hoort; ze houdt een open 'don't know mind' en vindt dat ook echte wetenschap open moet zijn voor mysterie. ⚠️ — [[0418 - Dr. Martha Beck (Oprah's Life Coach) I Nearly Died, So I Stopped Lying! W]] `1:34:24`
 - Mensen hebben een verkeerd model van de geest als 'innerlijk theater'. Subjectieve ervaring is een beschrijving van hoe de wereld zou moeten zijn opdat je waarneming niet liegt (roze olifanten, prisma-robot). ⚠️ — [[0483 - Godfather of AI I Tried to Warn Them, But We’ve Already Lost Control! Geo]] `1:01:36`
 - Vervang je hersencellen één voor één door nanotechnologie: op welk punt verlies je bewustzijn? Hinton ziet geen principiële barrière voor machinebewustzijn; hij denkt dat de term 'bewustzijn' verdwijnt, vergelijkbaar met 'oomph' bij auto's. ⚠️ — [[0483 - Godfather of AI I Tried to Warn Them, But We’ve Already Lost Control! Geo]] `1:05:13`
+- Hoffman denkt dat jij en hij dezelfde ene bewustzijnsrealiteit zijn die zichzelf door verschillende avatars bekijkt. Dood is het afzetten van de headset; er zijn er oneindig veel om te proberen. ⚠️ — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]] `31:35`
+- Hoffman stelt dat het brein geen bewustzijn veroorzaakt: ruimte-tijd en dus het brein bestaan pas als je ze rendert. Correlaties tussen hersenactiviteit en ervaring ontkent hij niet, maar de causale richting loopt volgens hem andersom. ⚠️ — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]] `36:16`
+- Zijn visie op de zin van het leven: een oneindig bewustzijn kent zichzelf door oneindig veel perspectieven (mug, juweelkever, Hoffman). Je hoeft niets te bereiken want je bent het al. ⚠️ — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]] `43:28`
+- Bij overlijden denkt Hoffman dat bewustzijn blijft; de beste benadering is wat in meditatie gebeurt: een alerte bewustzijn zonder inhoud dat alles in een instant kan creeren en loslaten. ⚠️ — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]] `59:29`
+- Bartlett suggereert dat lijden het overlevingssignaal in de headset is (hand in vuur); Hoffman noemt Eckhart Tolles idee dat het ene bewustzijn zichzelf vergeet om drama's te spelen, om zichzelf te leren kennen via wat het niet is. ⚠️ — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]] `1:11:30`
+- Beeld: je bent niet het personage in het boek maar de auteur, en Hoffman is een personage; het ene bewustzijn houdt van alle personages evenveel als het zichzelf begrijpt. ⚠️ — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]] `1:14:07`
+- Een schizofrene hallucinatie (de DoorDash-chauffeur) wordt door physicalisten gezien als bewijs dat hersenactiviteit bewustzijn bepaalt. Hoffman wijst op dromen: wij creeren elke nacht vol overtuiging een hele wereld, dus het projecteren van realiteit door bewustzijn is niets vreemds; hij geeft geen diagnose. ⚠️ — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]] `1:38:25`
+- Gawdat schat 98% kans dat we al in een simulatie leven (kwantumsuperpositie en rendering als in videospellen), maar noemt het een hypothese en geen wetenschap. Zijn conclusie: wat telt is onze subjectieve ervaring en wat we daarmee doen. ⚠️ — [[0499 - Ex-Google Exec (Mo Gawdat) on AI The Next 15 Years Will Be Hell Before We]] `01:56:52`
+- Bewustzijn investeert in zichzelf door bewuster te worden, zoals een echte gamer niet het level wil winnen maar een betere speler wil worden; Gawdat oefent zo 45 minuten per dag, vier keer per week, Halo. — [[0499 - Ex-Google Exec (Mo Gawdat) on AI The Next 15 Years Will Be Hell Before We]] `02:00:29`
+- Aldous Huxley: het brein is een filter dat bewustzijn focust. Bij psychedelica daalt de hersenactiviteit terwijl de ervaring uitbreidt. Alex en Dr. K lezen dit als aanwijzing dat bewustzijn fundamenteler is dan het brein. ⚠️ — [[0515 - Atheist vs Christian vs Spiritual Thinker The Paperclip Problem That Expo]] `2:27:07`
 - Machines denken niet, hebben geen qualia en geen bewustzijn; ze simuleren intelligentie. Omdat ze niet weten wat bewustzijn is, bouwen onderzoekers er bewust geen, en het gevaar is dat wij ze toch als bewuste wezens behandelen. ⚠️ — [[0586 - Christian Apologist The Truth About Christianity (And Why Atheism Is Fadi]] `16:22`
 - Ouders die hun kinderen een week van hun smartphone afhielden zagen ze de natuur heroverd en na afloop weinig behoefte aan hun telefoon. Voor Lennox ondersteunt dat dat technologie ons juist weer richting echte zintuiglijke ervaring kan duwen. ⚠️ — [[0586 - Christian Apologist The Truth About Christianity (And Why Atheism Is Fadi]] `01:15:05`
 - AI kan patronen herkennen maar heeft geen besef van wat zien is; hij en Steven verschillen over het belang daarvan als de output gelijk is. Voor Lennox is bewust zijn van wat je doet een totaal hoger niveau van bestaan. ⚠️ — [[0586 - Christian Apologist The Truth About Christianity (And Why Atheism Is Fadi]] `01:16:08`
@@ -73,4 +86,4 @@ afleveringen: 12
 - Kerr gelooft niet dat we fysiek doorgaan, maar ziet aanwijzingen voor een soort collectief bewustzijn: wie ons onvoorwaardelijk liefhad, wordt aanwezig als we ons lichaam verlaten. ⚠️ — [[0625 - What Do 1,500 Dying Patients Reveal About Love, Regret & The Afterlife]] `48:03`
 
 ## Verwant
-[[Artificial intelligence]], [[Meditation]], [[Trauma]], [[Creativity]], [[Sleep]], [[Happiness]], [[Meaning of life]], [[Mental health]], [[Psychedelics]], [[Social media]], [[Purpose]], [[Forgiveness]], [[Grief]], [[Gratitude]], [[Addiction]]
+[[Meditation]], [[Artificial intelligence]], [[Creativity]], [[Trauma]], [[Happiness]], [[Meaning of life]], [[Psychedelics]], [[Spirituality]], [[Sleep]], [[Acceptance]], [[Purpose]], [[Curiosity]], [[Mental health]], [[Mindfulness]], [[Social media]]

@@ -18,4 +18,4 @@ afleveringen: 1
 - Het consumeren van gewelddadige beelden van gebeurtenissen ver weg verhoogt je eigen risico op PTSD en latere psychische problemen (Roxane Cohen Silver, psycholoog). Het is een cyclus: beelden activeren de amygdala, de drang tot scrollen groeit, je scrolt meer. Doomscrolling en clickbait gebruiken dezelfde biologie als vecht-of-vlucht. — [[0316 - The Mental Health Doctor “Sitting Is Increasing Your Anxiety!”, Your Phon]] `1:46:09`
 
 ## Verwant
-[[Toxic resilience]], [[Popcorn brain]], [[Multitasking]], [[Microbiome]], [[Delayed stress reaction]], [[Resilience rule of two]], [[Sleep]], [[Parasympathetic nervous system]], [[Media diet]], [[Brain drain]], [[Amygdala]], [[Atypical burnout]], [[HPA axis]], [[Therapeutic presence]], [[Gut-brain axis]]
+[[Popcorn brain]], [[Toxic resilience]], [[Time blocking]], [[Hustle culture]], [[Expressive writing]], [[Exercise]], [[Diaphragmatic breathing]], [[Resilience rule of two]], [[Delayed stress reaction]], [[Media diet]], [[MOST goal]], [[Loneliness]], [[Emotional eating]], [[Amygdala]], [[Microbiome]]

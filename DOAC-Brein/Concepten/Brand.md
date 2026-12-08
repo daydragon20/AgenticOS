@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 7
+afleveringen: 8
 ---
 # Brand
 
-*Komt voor in 7 aflevering(en).*
+*Komt voor in 8 aflevering(en).*
 
 ## Hoe gasten het zien
 - Merk als menselijk, transparant en anders dan de gevestigde partijen; ook mission en values vroeg uitdragen. — [[0086 - Monzo CEO On Death Threats, Depression & Digital Banking Wars - Tom Blomf]]
@@ -42,6 +42,7 @@ afleveringen: 7
 - Waarde zit in het verhaal en de investering: je koopt niet de Mona Lisa of het boek maar het verhaal van het maken; celebrities zoeken de paparazzi om hun verhaal relevant te houden. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `55:27`
 - Een Apple-winkel lijkt een galerie en maakt de iPhone waardevoller door schaarste in beeld; mensen willen dat dingen waardevol voelen, niet alleen zijn, en merken zijn irrationeel. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `57:00`
 - Apple gaat volgens hem niet ten onder: merk, ecosysteem (AppleCare, berichten over alle apparaten) en een consistente OS houden klanten vast, ook al is een laptop elders voor 330 dollar te koop versus 1.800. ⚠️ — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `01:29:31`
+- Merk en distributie zijn nog steeds ondergewaardeerd: een publiek dat je bezit en dat je verzoeken opvolgt. — [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]] `02:06:26`
 
 ## Verwant
-[[Resilience]], [[Leadership]], [[Work-life balance]], [[Entrepreneurship]], [[Hiring]], [[Marketing]], [[Failure]], [[Authenticity]], [[Parenting]], [[Purpose]], [[Mental health]], [[Risk taking]], [[Product-market fit]], [[Unit economics]], [[Anxiety]]
+[[Resilience]], [[Leadership]], [[Marketing]], [[Work-life balance]], [[Hiring]], [[Entrepreneurship]], [[Authenticity]], [[Failure]], [[Purpose]], [[Parenting]], [[Active listening]], [[Artificial intelligence]], [[Risk taking]], [[Angel investing]], [[Anxiety]]

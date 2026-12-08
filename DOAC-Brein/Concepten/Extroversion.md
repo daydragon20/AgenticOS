@@ -17,4 +17,4 @@ afleveringen: 1
 - Een persoonlijkheidstest (Myers-Briggs-achtig) van haar sportpsycholoog liet zien dat ze een stabiele extravert is; achteraf was dat cruciale informatie om te begrijpen waarom alleen trainen haar energie wegnam. — [[0066 - I Won 11 World Titles Because They Said I Couldn't - Anna Hemmings MBE]] `1:16:19`
 
 ## Verwant
-[[Mind-body connection]], [[Chronic fatigue syndrome]], [[Environment]], [[Vulnerability]], [[Strengths]], [[Emotional suppression]], [[Goal setting]], [[Identity]], [[Career change]], [[Process focus]], [[Sport & topprestatie]], [[Intrinsic motivation]], [[Healthy conflict]], [[Visualization]], [[Trust]]
+[[Vulnerability]], [[Growth through adversity]], [[Self-confidence]], [[Trust]], [[Chronic fatigue syndrome]], [[Social connection]], [[Emotional suppression]], [[Process focus]], [[Leadership]], [[Healthy conflict]], [[Environment]], [[Growth mindset]], [[Strengths]], [[Identity]], [[Sport & topprestatie]]

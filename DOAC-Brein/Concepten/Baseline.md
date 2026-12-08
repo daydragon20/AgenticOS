@@ -24,4 +24,4 @@ afleveringen: 3
 - **Baseline-methode voor het herkennen van onoprechtheid**: Praat eerst over neutrale onderwerpen en noteer hoe iemand zich gedraagt: houding, handen, oogcontact. → Stel daarna een vraag die ongemak kan oproepen. → Let op verandering in houding, oogcontact of gedrag. → Stel meerdere vervolgvragen om te zien wat er speelt; wees nieuwsgierig, niet bemoeiziek. → Zie een afwijking niet als bewijs maar als aanleiding om door te vragen. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]] `46:04`
 
 ## Verwant
-[[Identity]], [[Active listening]], [[Parenting]], [[Anxiety]], [[Motivation]], [[Fear]], [[Communication]], [[Confidence]], [[Discipline]], [[Action]], [[Two-in-one technique]], [[Nuclear weapons]], [[Family]], [[Moral flexibility]], [[Recruitment]]
+[[Identity]], [[Parenting]], [[Anxiety]], [[Active listening]], [[Motivation]], [[Fear]], [[Confidence]], [[Discipline]], [[Communication]], [[Ideology]], [[Messaging and narrative]], [[Manipulation]], [[Sales]], [[Public, private and secret life]], [[Customer lifetime value]]

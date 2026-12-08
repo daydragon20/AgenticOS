@@ -19,4 +19,4 @@ afleveringen: 1
 - **Stress-inoculatie in het dagelijks leven**: Kies een kleine angst die je irrationeel vindt. → Voorspel de emotionele reactie. → Doe het toch en neem de lichamelijke reactie voor lief. → Herhaal met anderen zodat het lichaam minder reageert. → Ga door naar de volgende, grotere angst. — [[0330 - CIA Spy Leave The USA Before 2030!, Why You Shouldn't Trust Your Gut!, I]] `1:43:46`
 
 ## Verwant
-[[Action]], [[Two-in-one technique]], [[Nuclear weapons]], [[Family]], [[Moral flexibility]], [[Recruitment]], [[Geopolitics]], [[RICE]], [[Messaging and narrative]], [[Time]], [[Mirroring]], [[Identity]], [[Sales]], [[Entrepreneurship]], [[Perspective]]
+[[Ideology]], [[Messaging and narrative]], [[Manipulation]], [[Sales]], [[Public, private and secret life]], [[Customer lifetime value]], [[Career]], [[Coercion]], [[Lying]], [[Trust]], [[RICE]], [[Childhood trauma]], [[Surveillance detection route]], [[Perception]], [[Diversity]]

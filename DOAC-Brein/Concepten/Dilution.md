@@ -15,4 +15,4 @@ afleveringen: 1
 - Dilutieve expansie is de belangrijkste reden dat bedrijven falen: ze doen één ding goed, gaan dan splitsen en overreiken (restaurantketen van 37). Men onderschat altijd de onderhoudsverplichting; geef liever energie aan het twee keer zo goed maken van wat werkt. — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]] `1:09:17`
 
 ## Verwant
-[[Preferred stock]], [[Long-termism]], [[Focus]], [[Digital channels]], [[S-curve]], [[Virality]], [[Applied statistics]], [[Bitcoin]], [[Moat]], [[Credibility]], [[Convertible bond]], [[Product-market fit]], [[Keeping promises]], [[Compound interest]], [[Entrepreneurship]]
+[[Keeping promises]], [[Creativity]], [[Inflation]], [[Abundance]], [[Purpose]], [[Moat]], [[Education]], [[Exercise]], [[Credibility]], [[Applied statistics]], [[Domain expertise]], [[Preferred stock]], [[Diversification]], [[Fiat currency]], [[Scarcity]]

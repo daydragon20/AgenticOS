@@ -22,4 +22,4 @@ afleveringen: 3
 - Wie zichzelf comfortabel 'waarom' durft te vragen, durft het ook aan anderen te vragen; weigert iemand te antwoorden, dan verbergt hij iets. — [[0619 - Adam Neumann The Real Story Behind WeWork and a $4 Billion Cab Ride]] `39:58`
 
 ## Verwant
-[[Product-market fit]], [[Leverage]], [[Hiring]], [[Mentorship]], [[Focus]], [[Authenticity]], [[Persistence]], [[Seller financing]], [[Skill stacking]], [[Reality distortion field]], [[Economic interconnectedness]], [[Deal structuring]], [[Passive income]], [[Sweat equity]], [[Communication]]
+[[Mentorship]], [[Hiring]], [[Product-market fit]], [[Leverage]], [[Focus]], [[Career capital]], [[Networking]], [[Succession]], [[Gateway drug business]], [[Authenticity]], [[Ownership]], [[Frontloading pain]], [[Value creation]], [[Sweat equity]], [[Seller financing]]

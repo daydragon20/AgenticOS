@@ -17,4 +17,4 @@ afleveringen: 1
 - Op de vraag waar hij over twee jaar wil staan antwoordde hij 'over vijf jaar een van de belangrijkste producers van het land'; dat uitspreken dwong hem ernaar te werken, en twee jaar later won hij zijn eerste prijs voor beste album. — [[0183 - How I Became The Worlds Best DJ With Only One Arm Black Coffee]] `39:08`
 
 ## Verwant
-[[Authenticity]], [[Ambition]], [[Therapy]], [[Legacy]], [[Quality over popularity]], [[Public speaking]], [[Identity]], [[Childhood trauma]], [[Divorce]], [[Music]], [[Parenting]], [[Work ethic]], [[Happiness]], [[Creativity]], [[Loneliness]]
+[[Brachial plexus injury]], [[Work ethic]], [[Creativity]], [[Acceptance]], [[Role model]], [[Divorce]], [[Childhood trauma]], [[Authenticity]], [[Loneliness]], [[Ambition]], [[Public speaking]], [[Parenting]], [[Identity]], [[Therapy]], [[Music]]

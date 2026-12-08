@@ -18,4 +18,4 @@ afleveringen: 1
 - Onderscheid wat jou boeit van wat anderen boeit; oefen dit door gesprekken te voeren en te kijken of mensen geïnteresseerd zijn, en let op wat anderen boeit. — [[0205 - Neil deGrasse Tyson DO THIS Every Morning To Find Happiness & Meaning In]] `1:06:00`
 
 ## Verwant
-[[Scientific method]], [[Curiosity]], [[Polarization]], [[Social media]], [[Life extension]], [[Emotion regulation]], [[Soundbite]], [[Active listening]], [[Wisdom]], [[Objective truth]], [[Cognitive bias]], [[Mortality]], [[Marriage]], [[Science communication]], [[Art]]
+[[Emotion regulation]], [[Meaning]], [[Scientific method]], [[Emotional intelligence]], [[Marriage]], [[Altruism]], [[Cognitive bias]], [[Curiosity]], [[Stardust]], [[Objective truth]], [[Progress]], [[Passion]], [[Social media]], [[Polarization]], [[Active listening]]

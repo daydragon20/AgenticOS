@@ -17,4 +17,4 @@ afleveringen: 1
 - Beweging verhoogt insuline- en verzadigingshormoongevoeligheid in de hersenen; niet-bewegers hebben een afgestompte respons en eten vaker onnodig. — [[0266 - The LIFE-EXTENSION Doctor The ONE thing that's increasing your chance of]] `1:37:29`
 
 ## Verwant
-[[Lipoprotein(a)]], [[VO2 max]], [[Zone 2 training]], [[Voeding]], [[All-cause mortality]], [[Fast death vs slow death]], [[Slaap]], [[Muscle mass]], [[Hormoonvervangende therapie]], [[Compound interest]], [[Intermittent fasting]], [[Comfort crisis]], [[Trauma]], [[Maladaptive behavior]], [[Stability]]
+[[Alcohol]], [[Sarcopenia]], [[Trauma]], [[Lifespan]], [[ApoB]], [[Zone 2 training]], [[Insulin resistance]], [[Muscle mass]], [[Hazard ratio]], [[Eiwit]], [[Stability]], [[Compound interest]], [[Muscle strength]], [[Healthspan]], [[Maladaptive behavior]]

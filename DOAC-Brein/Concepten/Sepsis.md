@@ -17,4 +17,4 @@ afleveringen: 1
 - Het gangreen kroop razendsnel omhoog; zonder amputatie had de infectie het hart bereikt en was ze gestorven. Daarom was er geen echte keuze. — [[0267 - Shocking TRUE Story “I Lost Both Of My Legs Because Of A Tampon” (Health]] `27:12`
 
 ## Verwant
-[[Women's health advocacy]], [[Disability stigma]], [[Prosthetics]], [[Healthcare inequality]], [[Purpose]], [[Acceptance]], [[Forgiveness]], [[Vulnerability]], [[Peer support]], [[Toxic shock syndrome]], [[Suicidal ideation]], [[Family trauma]], [[Depression]], [[Hyperbaric oxygen therapy]], [[Tampon safety]]
+[[Prosthetics]], [[Family trauma]], [[Hyperbaric oxygen therapy]], [[Forgiveness]], [[Acceptance]], [[Toxic shock syndrome]], [[Vulnerability]], [[Disability stigma]], [[Tampon safety]], [[Purpose]], [[Suicidal ideation]], [[Depression]], [[Peer support]], [[Resilience]], [[Women's health advocacy]]

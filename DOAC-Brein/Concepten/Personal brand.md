@@ -49,4 +49,4 @@ afleveringen: 9
 - Bij een deal moet je goed voelen: veel deals die geweldig klinken, wijst hij af op basis van een gutgevoel dat voortkomt uit ervaring met winnaars en verliezers. Hij weigert aanbiedingen onaantrekkelijk voor zijn merk, ook als er veel geld of een aandelenbelang tegenover staat. — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `01:49:13`
 
 ## Verwant
-[[Mental health]], [[Social media]], [[Work-life balance]], [[Resilience]], [[Leadership]], [[Happiness]], [[Focus]], [[Cancel culture]], [[Hiring]], [[Entrepreneurship]], [[Parenting]], [[Failure]], [[Authenticity]], [[Decision making]], [[Mentorship]]
+[[Mental health]], [[Leadership]], [[Work-life balance]], [[Social media]], [[Resilience]], [[Happiness]], [[Hiring]], [[Focus]], [[Cancel culture]], [[Parenting]], [[Failure]], [[Entrepreneurship]], [[Authenticity]], [[Decision making]], [[Mentorship]]

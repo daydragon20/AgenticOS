@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 36
+afleveringen: 37
 ---
 # Forgiveness
 
-*Komt voor in 36 aflevering(en).*
+*Komt voor in 37 aflevering(en).*
 
 ## Hoe gasten het zien
 - Vergeven is de gevangene laten gaan en beseffen dat jij die gevangene was; wrok weegt vooral jezelf. — [[0002 - E2 Happiness, Meditation & Weird Wins]]
@@ -31,6 +31,7 @@ afleveringen: 36
 - Hij kan vergeven maar nooit vergeten, behalve bij dopinggebruik zonder verantwoording. — [[0468 - Chris Eubank Jr I Was Paid $ For The Fight! The Night Before, My Dad Fina]]
 - Geen opgeven maar jezelf bevrijden van een giftige last; de grudge vasthouden is als een gloeiende kool in je hand houden. — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]]
 - Onvoorwaardelijk vergeven hing samen met minder depressie en angst; Seheult beschrijft een onderzoek van Krause. — [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]]
+- Wie vergeving krijgt moet als eerste het gedrag veranderen om niet opnieuw sorry te hoeven zeggen. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]]
 - Het centrale aanbod van het christendom: echte vergeving en vrede, ook voor de ergste daden. — [[0586 - Christian Apologist The Truth About Christianity (And Why Atheism Is Fadi]]
 - Hij moest zijn vader vergeven om vooruit te kunnen; een wrok is een last voor jezelf die niets met de ander te maken heeft. — [[0618 - Druski They're Lying To You About Overnight Success!]]
 - Verzoening en vergeving komen vaak voor aan het einde, soms getriggerd door een verontrustende droom. — [[0625 - What Do 1,500 Dying Patients Reveal About Love, Regret & The Afterlife]]
@@ -56,6 +57,8 @@ afleveringen: 36
 - **Neem contact op, ook als de ander eerder negatief was, als hij de eerste stap zet.** — Een gesloten deur negeren kan het herstel van een relatie voorgoed kosten. — [[0468 - Chris Eubank Jr I Was Paid $ For The Fight! The Night Before, My Dad Fina]] `14:30`
 - **Probeer wie je pijn deed te begrijpen door van perspectief te wisselen.** — Het verlicht de last zonder het gedrag goed te praten; we zijn allemaal in de war en doen ons best, soms heel slecht. — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]] `1:17:18`
 - **Laat wrok los om jezelf te bevrijden.** — Wrok is giftig voor jou; de ander wint als jij blijft lijden. — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]] `1:14:12`
+- **Verander je gedrag nadat je vergeving hebt gekregen.** — Vergeven is niet vertrouwen; het gedrag moet echt veranderen. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `01:52:14`
+- **Geef anderen een kans om hun intentie uit te leggen.** — Onwetendheid verdient amnestie; slechte bedoelingen niet. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `01:51:11`
 - **Vergeef wie je pijn deed, ook in je hoofd en indien mogelijk face to face.** — Een wrok is een last op jezelf en houdt je tegen om grote dingen te bereiken. — [[0618 - Druski They're Lying To You About Overnight Success!]] `17:05`
 - **Vergeef mensen die je pijn deden, voor jezelf.** — Het maakt het leven makkelijker voor jou. — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]] `1:43:00`
 
@@ -110,6 +113,8 @@ afleveringen: 36
 - Het gaat er meer om de gevoelens te vergeven die incidenten opwekten dan de mensen zelf; en lijden kan als 'compost' dienen voor mentale transformatie. — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]] `1:15:45`
 - Kijk naar het lijden waardoor de ander zich zo gedroeg; wie jou pijn deed was gevangen in zijn eigen verwarring en pijn. Dat vermindert het persoonlijk nemen zonder het gedrag goed te praten. — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]] `1:16:45`
 - In Krauses onderzoek vergaven mensen die geloofden dat God hen had vergeven 2,5 keer vaker onvoorwaardelijk; onvoorwaardelijk vergeven hing samen met minder depressie en angst. ⚠️ — [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]] `1:42:03`
+- Cancelcultuur straft woorden zonder rekening te houden met intentie en onwetendheid. We zijn de vaardigheid kwijt om 'mijn fout, ik wist het niet' te zeggen en laten juristen het overnemen. ⚠️ — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `01:50:39`
+- Als je vergeving krijgt, is je eerste taak je gedrag te veranderen zodat je niet opnieuw sorry hoeft te zeggen. Sorry zeggen is niet genoeg als je het daarna weer doet. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `01:52:14`
 - Utopie bouwen met AI en transhumanisme faalt volgens Lennox omdat men het zondeprobleem niet aanpakt: de schade die mensen zichzelf en elkaar aandoen. — [[0586 - Christian Apologist The Truth About Christianity (And Why Atheism Is Fadi]] `29:48`
 - Christus biedt volgens Lennox drie vormen van vrede: zekerheid van echte vergeving, een vriend om altijd mee te praten, en een nieuw leven dat niet eindigt bij de dood. — [[0586 - Christian Apologist The Truth About Christianity (And Why Atheism Is Fadi]] `30:20`
 - Een goed en vriendelijk leven is volgens Lennox niet waar God om draait; hij biedt vergeving en nieuwe kracht, omdat wij zonder die kracht niet leven zoals we zouden moeten, bijvoorbeeld afgemeten aan de Bergrede. — [[0586 - Christian Apologist The Truth About Christianity (And Why Atheism Is Fadi]] `57:26`
@@ -136,4 +141,4 @@ afleveringen: 36
 - **Van perspectief wisselen met de ander**: Ga zitten en stel je voor dat je de persoon bent die je pijn deed. → Kijk door zijn ogen naar de wereld. → Denk na over het lijden dat hem tot dat gedrag dreef. — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]] `1:17:49`
 
 ## Verwant
-[[Resilience]], [[Grief]], [[Purpose]], [[Parenting]], [[Trauma]], [[Relationships]], [[Leadership]], [[Addiction]], [[Communication]], [[Social media]], [[Authenticity]], [[Anxiety]], [[Happiness]], [[Mental health]], [[Mindfulness]]
+[[Resilience]], [[Grief]], [[Purpose]], [[Parenting]], [[Trauma]], [[Relationships]], [[Communication]], [[Leadership]], [[Social media]], [[Addiction]], [[Mental health]], [[Authenticity]], [[Anxiety]], [[Happiness]], [[Gratitude]]

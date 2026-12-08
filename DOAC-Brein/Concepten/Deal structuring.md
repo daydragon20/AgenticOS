@@ -36,4 +36,4 @@ afleveringen: 3
 - **Vaardigheden-geld-whiteboard**: Schrijf links al je vaardigheden en netwerk → Schrijf rechts sectoren met hoge omzet en marge → Beoordeel grootte van het probleem en waarde van de oplossing → Kies de sector met de grootste marge en het meeste cash → Structureer je beloning met een percentage of opties — [[0423 - The Top 7 Money Making Hacks For 2025 That Are PROVEN To Work! Do Not Buy]] `26:06`
 
 ## Verwant
-[[Ownership]], [[Delayed gratification]], [[Seller financing]], [[Compound interest]], [[Sweat equity]], [[Networking]], [[Mentorship]], [[Skill stacking]], [[Leverage]], [[Content marketing]], [[Social comparison]], [[Goal setting]], [[Skin in the game]], [[Sales]], [[Identity change]]
+[[Ownership]], [[Networking]], [[Delayed gratification]], [[Mentorship]], [[Sweat equity]], [[Seller financing]], [[Compound interest]], [[Skill stacking]], [[Leverage]], [[Sales]], [[Who not how]], [[Personal P&L review]], [[Boring business]], [[Leadership]], [[Business acquisition]]

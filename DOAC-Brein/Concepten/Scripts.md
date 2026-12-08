@@ -17,4 +17,4 @@ afleveringen: 1
 - Mo's eigen script was dat relaties een gevangenis zijn, afgeleid van zijn ouders; Hannah 'klom over de muur' en liet hem zien dat een goede relatie het tegenovergestelde is. Een script veranderen is pijnlijker dan de bekende pijn behouden, daarom vermijden we het. — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `2:29:16`
 
 ## Verwant
-[[Noise]], [[Priorities]], [[Gratitude]], [[Status]], [[Focus]], [[Limit, learn, lesson]], [[Body scan]], [[Panic]], [[Sleep]], [[Meetings]], [[Parasympathetic nervous system]], [[Pareto principle]], [[Longevity]], [[Relationships]], [[Anticipation of threat]]
+[[Attachment style]], [[Comfort zone]], [[Creativity]], [[Productivity]], [[Friendship]], [[Purpose]], [[Four modalities of stress]], [[Priorities]], [[Career change]], [[Trauma]], [[Social connection]], [[Gratitude]], [[Scarcity vs abundance]], [[Workaholism]], [[Wellbeing]]

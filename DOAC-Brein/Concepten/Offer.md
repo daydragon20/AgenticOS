@@ -1,13 +1,14 @@
 ---
 type: concept
-afleveringen: 2
+afleveringen: 3
 ---
 # Offer
 
-*Komt voor in 2 aflevering(en).*
+*Komt voor in 3 aflevering(en).*
 
 ## Hoe gasten het zien
 - De voorwaarden van de ruil; het hoogste hefboompunt in een bedrijf, omdat het prijs, marketing, sales en levering raakt. — [[0235 - The Man That Makes Millionaires How To Turn $1,000 Into $100 Million! Ale]]
+- De aanbieding die iemand doet; bijvoorbeeld betaling alleen bij succes of een pakket met bonus, garantie en urgentie. — [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]]
 - Een aanbod dat zo goed is dat mensen 'ja' zeggen; begin met een absurd haalbaar aanbod met een hoge prijs. — [[0599 - Why Are You Still Letting Fear Control Your Future]]
 
 ## Advies
@@ -31,4 +32,4 @@ afleveringen: 2
 - **Gym Launch licentie-verkoop (hoe het ontstond)**: Neem je interne trainings- en sales-materiaal → Maak een white-label landingspagina voor de gym → Licentieer geteste advertenties (video's en teksten) en leer ze die te draaien → Verkoop het pakket (6.000 tot 12.000 dollar in het begin) → Laat de gym zelf de verkoper en consulten doen, zodat hun marge hoog is — [[0235 - The Man That Makes Millionaires How To Turn $1,000 Into $100 Million! Ale]] `28:39`
 
 ## Verwant
-[[Value equation]], [[Impulse control]], [[Skill stacking]], [[Capital]], [[Empathy]], [[Expectation]], [[Negative motivation]], [[Hedonic adaptation]], [[Scarcity and urgency]], [[Sales]], [[Autonomy]], [[Leverage]], [[Flow]], [[Input-output thinking]], [[Resilience]]
+[[Value equation]], [[Sales]], [[Leverage]], [[Resilience]], [[Market positioning]], [[Marketing]], [[Hiring]], [[Artificial intelligence]], [[Pricing]], [[Hedonic adaptation]], [[Market selection]], [[Impulse control]], [[Autonomy]], [[Skill stacking]], [[Input-output thinking]]

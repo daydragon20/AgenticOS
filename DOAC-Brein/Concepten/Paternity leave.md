@@ -15,4 +15,4 @@ afleveringen: 1
 - Moeders zijn niet 'belangrijker' in 0-2: ze doen andere dingen en zijn biologisch eerder aanwezig (bevalling, borstvoeding, herstel). Het systeem (kapitalisme, korte verlofregels) maakt dat vaders weggaan. — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `01:18:49`
 
 ## Verwant
-[[Mental health]], [[Social connection]], [[Autism]], [[Effort justification]], [[Biological market value]], [[Empathy]], [[Pets]], [[Longevity]], [[Relationships]], [[ADHD]], [[Social media]], [[Jealousy]], [[Beta-endorphin]], [[Masking]], [[Conflict resolution]]
+[[Attachment style]], [[Postnatal depression]], [[Dopamine]], [[Monogamy]], [[Social isolation]], [[Transition to parenthood]], [[Conflict resolution]], [[Parasocial relationship]], [[Autism]], [[Testosterone]], [[Oxytocin]], [[Neuroplasticity]], [[Social connection]], [[Emotional regulation]], [[Attachment]]

@@ -12,4 +12,4 @@ afleveringen: 1
 - De honingbij-analogie: een chip is de bijenkoningin, programmeurs zijn de werkbijen die er software voor schrijven. Beleid dat Nvidia-chips aan China of Rusland verbiedt, geeft een rivaal (Huawei) de kans een eigen koningin in het hol te zetten. Hij pleit ervoor chips breed te verkopen en eventueel een generatie achter te houden. ⚠️ — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `38:39`
 
 ## Verwant
-[[Frugality]], [[Authenticity]], [[Dyslexia]], [[Signal-to-noise ratio]], [[Prioritization]], [[Negotiation]], [[Debt]], [[Geopolitics]], [[Alternative assets]], [[Bitcoin]], [[Budgeting]], [[Longevity]], [[Risk]], [[Goal setting]], [[First impression]]
+[[Job displacement]], [[Creativity]], [[Luck]], [[Mortgage]], [[Signal-to-noise ratio]], [[Team building]], [[Emotional regulation]], [[Negotiation]], [[Dyslexia]], [[Platform ecosystem]], [[Authenticity]], [[Leadership]], [[Prioritization]], [[Diversification]], [[Debt]]

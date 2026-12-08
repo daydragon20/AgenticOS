@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 6
+afleveringen: 7
 ---
 # Confirmation bias
 
-*Komt voor in 6 aflevering(en).*
+*Komt voor in 7 aflevering(en).*
 
 ## Hoe gasten het zien
 - Je omringen met mensen en media die het met je eens zijn; hij volgt bewust mensen met andere ideeën. — [[0126 - Israel Adesanya Becoming World Champion Was The Lowest Day Of My Life]]
@@ -18,6 +18,7 @@ afleveringen: 6
 - **Volg bewust ook mensen met wie je het oneens bent.** — Voorkomt dat je alleen hoort wat je wilt horen (confirmation bias). — [[0126 - Israel Adesanya Becoming World Champion Was The Lowest Day Of My Life]] `36:42`
 - **Vraag AI om zeggen wat je moet weten, niet wat je wilt horen.** — Een AI die op je goedkeuring reageert wordt een hal van spiegels. — [[0376 - The Professor Banned From Speaking Out We Need To Start Preparing! The Te]] `1:31:24`
 - **Check de bron van informatie voordat je het doorstuurt.** — Het individu met een smartphone is de enige echte verdediging tegen desinformatie. — [[0409 - Mike Baker (Ex-CIA Spy) China Is Preparing & We're Not Paying Attention!]] `01:54:09`
+- **Gebruik voor gezondheidsvragen peer-reviewed bronnen en niet je sociale feed.** — Algoritmen zijn gebouwd voor engagement, niet voor informatie. — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `51:35`
 
 ## Inzichten
 - Vroeger hoorde je vooral van doeners; nu horen we vooral klagers, die anoniem een stem hebben. Mensen gaan hen uiteindelijk geloven, een paradox. Je moet door de ruis heen kunnen kijken. — [[0126 - Israel Adesanya Becoming World Champion Was The Lowest Day Of My Life]] `35:39`
@@ -33,6 +34,7 @@ afleveringen: 6
 - Redenen waarom Harris volgens hem kan winnen: bodily autonomy mobiliseert vrouwen, vrouwen zijn beter georganiseerd en dus eerder stemmend, jonge mannen hebben een prefrontale cortex die pas rond 25 volgroeid is en 'komen er niet toe', en het Puerto Rico-incident. Hij waarschuwt dat dit voor een deel bevestigingsvooroordeel is. ⚠️ — [[0400 - Scott Galloway (US ELECTION SPECIAL) “I bet $358,000 That They Win The El]] `1:00:28`
 - De vraag 'ben je er beter aan toe dan vier jaar geleden?' werkt altijd omdat mensen het verleden door een roze bril zien en vergeten wat er slecht was; wie onder 45 is, heeft nooit echte inflatie meegemaakt en voelt prijsstijgingen daarom extra hard. — [[0400 - Scott Galloway (US ELECTION SPECIAL) “I bet $358,000 That They Win The El]] `1:06:10`
 - Het enige echte verdedigingsmiddel is de individuele gebruiker: stoppen en vragen waar dit vandaan komt en of het geloofwaardig is voordat je het doorstuurt; confirmation bias maakt dat lastig. — [[0409 - Mike Baker (Ex-CIA Spy) China Is Preparing & We're Not Paying Attention!]] `01:54:09`
+- Betrouwbare gezondheidsinformatie komt uit peer-reviewed onderzoek (bijvoorbeeld via de site Consensus), niet uit podcasts of sociale media. Algoritmen zijn ontworpen om je te laten kijken, niet om je te informeren, en geven je een echokamer. — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `51:35`
 
 ## Verwant
-[[Relationships]], [[Pornography]], [[Authenticity]], [[Gratitude]], [[Social media]], [[Cancel culture]], [[Parenting]], [[Manifestation]], [[Happiness]], [[Masculinity]], [[Resilience]], [[Depression]], [[Storytelling]], [[Marketing]], [[Artificial intelligence]]
+[[Relationships]], [[Pornography]], [[Depression]], [[Gratitude]], [[Authenticity]], [[Parenting]], [[Social media]], [[Masculinity]], [[Cancel culture]], [[Happiness]], [[Resilience]], [[Manifestation]], [[Storytelling]], [[Exercise]], [[Marketing]]

@@ -16,4 +16,4 @@ afleveringen: 1
 - NAD+ is een elektronendrager en een van de beter ondersteunde middelen om ontsteking te verlagen, maar de meeste mensen zijn niet deficiënt; orale precursors zijn nodig omdat NAD zelf slecht opneembaar is. ⚠️ — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]] `1:56:12`
 
 ## Verwant
-[[Chronic fatigue syndrome]], [[Diabetes]], [[Amyloid hypothesis]], [[Urolithin A]], [[Nature exposure]], [[Warburg effect]], [[Coherence]], [[GDF15]], [[Cancer metabolism]], [[Visceral fat]], [[Intermittent fasting]], [[Exercise]], [[Energy resistance]], [[Red light therapy]], [[Depression]]
+[[Alcohol]], [[Warburg effect]], [[Mitoception]], [[Visceral fat]], [[Energy budget]], [[Purpose]], [[Depression]], [[Blood glucose]], [[Chronic fatigue syndrome]], [[Insulin resistance]], [[GDF15]], [[Ketones]], [[Amyloid hypothesis]], [[Urolithin A]], [[Cancer metabolism]]

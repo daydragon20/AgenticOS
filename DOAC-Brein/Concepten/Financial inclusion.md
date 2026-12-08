@@ -12,4 +12,4 @@ afleveringen: 1
 - Bitcoin is deelbaar (je kunt een fractie kopen) en volgens Pal de enige wereldwijd gelijkwaardige asset: dezelfde in Nigeria als in Londen, zonder bank of makelaar. ⚠️ — [[0401 - The Investing & Crypto Expert We Only Have 6 Years Until Everything Chang]] `1:15:35`
 
 ## Verwant
-[[Everything Code]], [[Financial crisis]], [[Cryptocurrency]], [[Health trends]], [[Nature]], [[Saving]], [[Solana]], [[Generational inequality]], [[Expertise]], [[Gambling]], [[Debt]], [[Bank run]], [[Investing]], [[Bitcoin]], [[Risk]]
+[[Dopamine]], [[Comfort zone]], [[Wealth]], [[Investing mistakes]], [[Inflation]], [[Lifestyle bank]], [[Secular trend]], [[Niche market]], [[Conflict of interest]], [[Meaning]], [[Career]], [[Long-term investing]], [[Fractional reserve banking]], [[Meme coin]], [[Solana]]

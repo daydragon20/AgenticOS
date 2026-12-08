@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 10
+afleveringen: 12
 ---
 # Creatine
 
-*Komt voor in 10 aflevering(en).*
+*Komt voor in 12 aflevering(en).*
 
 ## Hoe gasten het zien
 - Supplement dat in combinatie met krachttraining grotere winst in spiermassa en kracht geeft bij postmenopauzale vrouwen. — [[0308 - The No.1 Menopause Doctor They’re Lying To You About Menopause! Brand New]]
@@ -13,6 +13,8 @@ afleveringen: 10
 - 5 g per dag creatine monohydraat bouwt spieren en cognitie; laden is onnodig. — [[0384 - The Muscle Building Expert “Creatine Loading Is a Waste Of Time!”, They’r]]
 - Supplement voor spier, darm, brein en stemming; voor vrouwen 3-5 g per dag zonder laden. — [[0426 - The Exercise & Nutrition Scientist The Truth About Exercising On Your Per]]
 - Supplement dat spiercellen van constante energie voorziet en water in de cel trekt; geen steroïde. Ook gunstig voor de hersenen. — [[0470 - The Truth About Creatine, Belly Fat, and Getting Shredded! Jeff Cavaliere]]
+- Stof voor snelle energieregeneratie in spier en hersenen; heeft naast spierwinst ook cognitieve voordelen onder stress. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]]
+- Het best onderzochte niet-farmacologische supplement voor kracht en spiergroei; ook cognitieve en glucose-effecten. — [[0505 - Fat Burning Expert The Real Reason You Can’t Lose Weight! PCOS, Menopause]]
 - Een natuurlijke verbinding die het lichaam in lever en brein aanmaakt (1-3 g/dag) en die in vlees en vis zit; 95 procent wordt in de spier opgeslagen. — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]]
 - Werkt samen met krachttraining ('het glazuur op de taart'); ook voor vrouwen en voor cognitie bij slecht slapen. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]]
 - Prestatieverbeteraar die Galpin en zijn atleten gebruiken, naast beta-alanine en natriumbicarbonaat afhankelijk van trainingsdoel. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]]
@@ -25,6 +27,9 @@ afleveringen: 10
 - **Neem als vrouw 3-5 g creatine per dag voor gezondheid; laden is niet nodig.** — Ondersteunt spier, darmslijmvlies, brein en stemming; vrouwen hebben lagere voorraad. — [[0426 - The Exercise & Nutrition Scientist The Truth About Exercising On Your Per]] `1:02:03`
 - **Neem creatine (monohydraat) en eiwitpoeder.** — Meer kracht en spier, mogelijk hersenvoordelen. — [[0470 - The Truth About Creatine, Belly Fat, and Getting Shredded! Jeff Cavaliere]] `1:53:07`
 - **Sla de laadfase van creatine over.** — Laden kan maagklachten geven; zonder laden bereik je hetzelfde maximum, alleen trager. — [[0470 - The Truth About Creatine, Belly Fat, and Getting Shredded! Jeff Cavaliere]] `1:59:50`
+- **Neem creatine, 5 g per dag voor spieren en 10 g voor het brein.** — Verhoogt trainingsvolume, kracht en lean mass en geeft onder stress cognitieve winst. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `1:41:11`
+- **Neem creatine voor kracht en spiergroei.** — Meer dan duizend studies; ook voordelen voor gewrichten, geheugen en glucose. — [[0505 - Fat Burning Expert The Real Reason You Can’t Lose Weight! PCOS, Menopause]] `55:05`
+- **Overweeg een multivitamine, omega-3 en vitamine D3 als basis; Aragon nam ook magnesium, vitamine C en collageen.** — Op basis van afwegen, niet van harde evidentie. — [[0505 - Fat Burning Expert The Real Reason You Can’t Lose Weight! PCOS, Menopause]] `51:27`
 - **Neem voor spiergroei en -prestatie ongeveer 3-5 g creatine per dag, zonder laadfase.** — Dit is voldoende voor spiermassa, kracht, vermogen en uithoudingsvermogen; de laadfase kan GI-klachten en waterretentie geven. — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `21:42`
 - **Neem creatine elke dag, ook op rustdagen.** — Creatine gaat dagelijks naar andere weefsels, niet alleen naar de spier. — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `22:12`
 - **Verdeel creatine in kleinere doses over de dag als je last hebt van duizeligheid, misselijkheid of waterretentie.** — Minder bijwerkingen en beter verdragen dan één grote dosis op een lege maag of bij uitdroging. — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `23:44`
@@ -47,6 +52,17 @@ afleveringen: 10
 - Creatine geeft meer werk per training door constante energie en trekt water in de spiercel (osmotisch), wat een gehydrateerde cel laat groeien. Het is geen steroïde: andere mechanisme (steroïden veranderen genexpressie, vergelijking iPad naar MacBook), andere grootte, andere legaliteit. — [[0470 - The Truth About Creatine, Belly Fat, and Getting Shredded! Jeff Cavaliere]] `1:56:14`
 - Nieuw onderzoek (genoemd door de gast) laat creatinevoordelen voor de hersenen zien: depressie (ook naast medicijnen), prestaties bij slaaptekort en stress, en mogelijk vertraging/preventie van MS en Parkinson door een betere energiestatus van neuronen. ⚠️ — [[0470 - The Truth About Creatine, Belly Fat, and Getting Shredded! Jeff Cavaliere]] `1:54:08`
 - Geen aangetoonde nadelen van creatine; wel veel misverstanden (zoals dat het een steroïde is) die vrouwen ervan weerhouden. — [[0470 - The Truth About Creatine, Belly Fat, and Getting Shredded! Jeff Cavaliere]] `1:55:12`
+- Creatine maakt je lever (1-3 g per dag) en brein zelf, en je haalt het uit vlees, gevogelte, vis en zuivel. Het wordt in spieren opgeslagen als fosfocreatine voor snelle energie; met krachttraining geeft het meer spiermassa, kracht en trainingsvolume (1-2 extra herhalingen, korter herstel). — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `1:37:04`
+- Voor spieren is 5 g per dag voldoende om te verzadigen; alles daarboven loopt over naar het brein. Een Duitse studie vond dat 10 g creatine de creatinegehaltes in meerdere hersengebieden verhoogde. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `1:41:11`
+- Het brein profiteert van creatine vooral bij stress: slaaptekort, emotionele of cognitieve belasting, depressie of neurodegeneratie. Na 21 uur wakker blijven neutraliseerde 25-30 g creatine de cognitieve achteruitgang en presteerden mensen zelfs beter dan uitgeruste mensen (onderzoek van Darren Candow). ⚠️ — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `1:42:13`
+- Veganisten en vegetariers krijgen nauwelijks creatine uit voeding en merken volgens Patrick vaak een groot effect (energie, minder slaapbehoefte) van 5-10 g suppletie. ⚠️ — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `1:44:14`
+- Een laadfase (± 20 g) is alleen om spieren snel te verzadigen voor onderzoek of wedstrijd; zonder die haast kost verzadiging met 5 g per dag zo'n maand. Voor het brein werkt een hogere dosis dezelfde dag al, omdat het niet om opslag in de spier draait. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `1:45:50`
+- Creatine kan ook stemming helpen: een studie uit 2025 vond meer verbetering van depressiesymptomen bij creatine plus CBT dan bij CBT alleen. Het werkt mogelijk via energie en via een ontstekingsremmend effect, wat nog niet is uitgewerkt. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `1:48:22`
+- Een kleine pilot (zonder placebo) gaf Alzheimerpatienten 20 g creatine per dag en zag verbeterde cognitie; dit is voorlopig en alleen een aanwijzing. ⚠️ — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `1:49:22`
+- Een observationele studie uit 2025 (25.000 mensen) koppelde elke extra 0,09 g creatine per dag in de voeding aan 14% minder kanker. Patrick kent het onderzoek, ziet het als nieuw en nog onverklaard en zegt dat het in elk geval niet wijst op meer kankerrisico. ⚠️ — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `1:50:23`
+- De claim dat creatine haaruitval veroorzaakt komt van een rugbystudie uit 2009 waar 25 g per dag het DHT verhoogde zonder haaruitval te meten; het is nooit herhaald. Een gerandomiseerd onderzoek uit 2025 (45 getrainde mannen, 5 g, 12 weken) vond geen verschil in haar of DHT. Water in de cel levert hooguit ± 2 lb (ongeveer 1 kg) op. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `1:51:26`
+- Creatine heeft meer dan duizend studies; creatinegroepen winnen ongeveer 20% liftcapaciteit tegen 12% in 8-12 weken. Het effect is meer kracht dan grootte; de eerste gewichtstoename is intracellulair vocht (2% lichaamsgewicht in laadfase). — [[0505 - Fat Burning Expert The Real Reason You Can’t Lose Weight! PCOS, Menopause]] `53:01`
+- Creatine heeft ook voordelen voor gewrichten, glucosecontrole en geheugen, omdat het het creatinegehalte in de hersenen verhoogt (vooral bij cognitieve achteruitgang). — [[0505 - Fat Burning Expert The Real Reason You Can’t Lose Weight! PCOS, Menopause]] `55:37`
 - Creatine is nu het meest onderzochte supplement, meer dan eiwit en cafeïne, en werkt breder dan alleen voor jonge mannen: ook bij vrouwen, ouderen en centenarians. — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `04:38`
 - Het lichaam maakt zelf 1-3 g creatine per dag, alleen in lever en brein; 95 procent staat in de spier en komt daar via het bloed. Voeding of supplement vult aan als je meer nodig hebt. — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `05:39`
 - Vegetariërs en veganisten krijgen geen creatine uit eten en reageren daardoor het sterkst op een supplement. — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `06:41`
@@ -76,6 +92,8 @@ afleveringen: 10
 
 ## Protocollen
 - **Creatine voor vrouwen**: 3 tot 5 g per dag, een keer, zonder koolhydraten → Verzadiging in ongeveer 3 weken → Laden (5 g, 4 keer per dag, 2 weken) alleen voor prestatiedoelen of physique; verwacht waterweight — [[0426 - The Exercise & Nutrition Scientist The Truth About Exercising On Your Per]] `1:02:03`
+- **Creatinedoseerschema van Patrick**: 5 g per dag voor spier (verzadiging in ± een maand, laadfase niet nodig). → 10 g per dag voor een hersenbijdrage. → 20-25 g op dagen met slaaptekort, jetlag of hoge cognitieve belasting. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `1:41:11`
+- **Creatine laden en onderhouden**: Laadfase: 20-25 g per dag gedurende 5-7 dagen → Daarna onderhoud: 3-5 g per dag → Zonder laadfase ben je na ongeveer 30 dagen verzadigd met 3-5 g per dag — [[0505 - Fat Burning Expert The Real Reason You Can’t Lose Weight! PCOS, Menopause]] `55:05`
 - **Standaard creatineprotocol voor spier (Candow)**: Kies creatinemonohydraat met CreaPure en een NSF- of ander derde-partij-keurmerk → Neem dagelijks 3-5 g (één scoop), ouder dan 50 jaar eventueel 7-8 g → Sla de laadfase over → Combineer met krachttraining minstens twee dagen per week → Verwacht effect op spier na ongeveer 1-4 weken — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `21:42`
 - **Creatineprotocol voor spier, bot en hersenen (Candow zelf)**: Neem dagelijks ongeveer 10 g creatine verspreid over de dag, bijvoorbeeld 5 g in je bidon tijdens het trainen en wat in de ochtend → Doe krachttraining drie tot vier dagen per week en gematigde cardio voor het bot-effect → Verhoog tijdelijk naar 20-25 g bij zware stress of tijdzone-reizen → Ga daarna terug naar de normale dosis — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `24:14`
 - **Creatineladen (loading phase)**: Neem 20-30 g per dag gedurende 5-7 dagen, verdeeld over meerdere doses (vier scoops) → Ga daarna over op 3-5 g per dag onderhoudsdosis → Verwacht tijdelijke waterretentie van 3-5 dagen en mogelijk GI-klachten — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `10:19`
@@ -83,4 +101,4 @@ afleveringen: 10
 - **Huberman's supplementenkeuze**: Magnesium threonaat of bisglycinaat voor slaap (niet nodig bij goede slaap) → Minstens 1 g EPA omega-3 per dag → 5.000 tot 10.000 IU vitamine D → Alpha-GPC 600 tot 900 mg met 600 mg knoflook → Creatine 5 tot 10 g — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `1:59:35`
 
 ## Verwant
-[[Sleep]], [[Protein]], [[Vitamin D]], [[Progressive overload]], [[Intermittent fasting]], [[Sarcopenia]], [[Circadian rhythm]], [[Caffeine]], [[Menopause]], [[Inflammation]], [[Melatonin]], [[Resistance training]], [[Omega-3]], [[Strength training]], [[Gut microbiome]]
+[[Protein]], [[Sleep]], [[Vitamin D]], [[Intermittent fasting]], [[Progressive overload]], [[Circadian rhythm]], [[Resistance training]], [[Sarcopenia]], [[Insulin resistance]], [[Inflammation]], [[Menopause]], [[Melatonin]], [[Caffeine]], [[Omega-3]], [[Aging]]

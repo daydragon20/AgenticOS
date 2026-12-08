@@ -17,4 +17,4 @@ afleveringen: 2
 - Als je wordt gekopieerd, moet je snel van feature naar platform of ecosysteem groeien. Een eenvoudige feature is makkelijk te kopieren; een eigen rendering-engine (Lens Core), een tool voor ontwikkelaars (Lens Studio), miljoenen gebruikers en veel lenses maken migratie moeilijk. — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]] `1:24:43`
 
 ## Verwant
-[[Parenting]], [[Hiring]], [[Self-awareness]], [[Competition]], [[Leadership]], [[Innovation]], [[Personalization]], [[Status]], [[Ambition]], [[Platform power]], [[Effort]], [[Risk taking]], [[Relationships]], [[Hedonic adaptation]], [[Careers]]
+[[Leadership]], [[Innovation]], [[Hiring]], [[Parenting]], [[Competition]], [[Self-awareness]], [[Hedonic adaptation]], [[Risk taking]], [[Effort]], [[Romantic relationships]], [[Platform power]], [[Wealth]], [[Purpose]], [[Education]], [[Depression]]

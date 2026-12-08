@@ -14,4 +14,4 @@ afleveringen: 1
 - Beweging is goed voor je omdat het energie weghaalt bij andere budgetten (ontsteking, hormonen, angst), niet omdat het veel calorieën verbrandt; voor gewichtsverlies speelt het een kleine rol. Mensen eten bovendien meer door compensatie. ⚠️ — [[0292 - The Junk Food Doctor This Food Is Worse Than Smoking! & This Diet Prevent]] `56:11`
 
 ## Verwant
-[[Whole food]], [[Willpower]], [[Food addiction]], [[Processed food]], [[Calorie deficit]], [[Dietary supplement]], [[Food industry]], [[Gut microbiome]], [[Food environment]], [[Exercise]], [[Parenting]], [[Nagging]], [[Marketing to children]], [[Satiety]], [[Gene-environment interaction]]
+[[Calorie deficit]], [[Food industry]], [[Willpower]], [[Food environment]], [[Nagging]], [[Depression]], [[Marketing to children]], [[Dietary supplement]], [[Gene-environment interaction]], [[Poverty]], [[Energy density]], [[Obesity]], [[Gut microbiome]], [[Ultra-processed food]], [[Food addiction]]

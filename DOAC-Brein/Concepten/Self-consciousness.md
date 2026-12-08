@@ -16,4 +16,4 @@ afleveringen: 2
 - Psychometrisch hangt zelfbewustheid zo sterk samen met negatieve emoties dat ze niet te scheiden zijn: hoe meer je aan jezelf denkt, hoe ellendiger je bent. Zelfs psychopaten worden door eenzame opsluiting gestraft, wat laat zien hoe sociaal mensen zijn. — [[0428 - Jordan B Peterson You Need To Listen To Your Wife! We've Built A Lonely &]] `05:50`
 
 ## Verwant
-[[Religion]], [[Identity]], [[Marriage]], [[Meaning]], [[Agoraphobia]], [[Listening in business]], [[Evil]], [[Responsibility]], [[Conflict resolution]], [[Attachment style]], [[Active listening]], [[Trauma]], [[Education]], [[Small steps]], [[Honesty]]
+[[Meaning]], [[Marriage]], [[Identity]], [[Religion]], [[Attachment style]], [[Responsibility]], [[Free association]], [[Education]], [[Trauma]], [[Carrière & werk]], [[Small steps]], [[Evil]], [[Listening in business]], [[Neuroticism]], [[Collaborative empiricism]]

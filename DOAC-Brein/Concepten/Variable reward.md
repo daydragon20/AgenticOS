@@ -23,4 +23,4 @@ afleveringen: 4
 - Algoritmes bewaren je beste content en tonen eerst middelmatige content, en geven vlak voor je afhaakt een 'jackpot'. Mensen raken meer verslaafd aan intermitterende dan aan consistente beloning, zoals casino's, slotmachines en love bombing. — [[0624 - Neuroscientist Dr Sahar Yousef How to Break Phone Addiction and Focus]] `36:21`
 
 ## Verwant
-[[Dopamine]], [[Addiction]], [[Loneliness]], [[Pornography addiction]], [[Purpose]], [[Cognitive bias]], [[Artificial intelligence]], [[Neuroplasticity]], [[Noise]], [[Status]], [[Gratitude]], [[Scarcity loop]], [[Hedonic adaptation]], [[Intermittent fasting]], [[Hero's journey]]
+[[Dopamine]], [[Loneliness]], [[Addiction]], [[Pornography addiction]], [[Purpose]], [[Neuroplasticity]], [[Cognitive bias]], [[Artificial intelligence]], [[Hedonic adaptation]], [[Sarcopenia]], [[Comfort zone]], [[Gratitude]], [[Exercise]], [[Uncertainty]], [[Ultra-processed food]]

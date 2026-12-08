@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 19
+afleveringen: 21
 ---
 # Mitochondria
 
-*Komt voor in 19 aflevering(en).*
+*Komt voor in 21 aflevering(en).*
 
 ## Hoe gasten het zien
 - Cellulaire energiefabrieken die bij te veel glucose in één keer vastlopen, waardoor stress en ontsteking ontstaan en je moe wordt. — [[0243 - The Scary New Research On Sugar & How They Made You Addicted To It! Jessi]]
@@ -15,6 +15,7 @@ afleveringen: 19
 - De energiecentrales van de cel; beschadigde mitochondriën zouden volgens de gast de oorsprong van kanker zijn. — [[0391 - The Cancer Doctor This Common Food Is Making Cancer Worse!]]
 - Energiecentrales van de cel; NO zou meer en efficiëntere mitochondriën aansturen. — [[0461 - The Silenced Scientist The Cure For Alzheimer's Already Exists! Doctors A]]
 - De energiecentrales van cellen; hun output daalt met de leeftijd met ongeveer 70%, wat samenhangt met leververvetting, hartproblemen en dementie. — [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]]
+- Energiecentrales van de cel die voedsel omzetten in ATP en daarbij ook warmte en ROS produceren. — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]]
 - Cellulaire energiecentrales (ongeveer 1.000 per cel, ruim 5.000 biljoen in het lichaam) die electronen uit voedsel naar zuurstof laten stromen en ook signalen uitwisselen. — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]]
 - Het organel dat via zuurstof efficient energie (ATP) maakt en volgens de gast ook de groei en het lot van de cel bepaalt; schade eraan ligt aan de basis van chronische ziekten. — [[0598 - Cancer Researcher The Overlooked Research Cancer Patients Should Know]]
 - Trainen levert meer, grotere en gezondere mitochondriën plus meer bloed en rode bloedcellen, wat energie vergroot. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]]
@@ -27,6 +28,7 @@ afleveringen: 19
 - **Beweeg veel en train hard.** — Verlaagt bloedsuiker en glutamine en houdt mitochondriën efficiënt. — [[0391 - The Cancer Doctor This Common Food Is Making Cancer Worse!]] `24:27`
 - **Slaap goed, beheers stress en onderhoud vriendschappen.** — Stress en slaaptekort beschadigen volgens de gast mitochondriën; vriendschap verlaagt stress. — [[0391 - The Cancer Doctor This Common Food Is Making Cancer Worse!]] `26:31`
 - **Ga elke dag ongeveer 15 minuten naar buiten in de zon.** — Zon stimuleert mitochondria en ondersteunt vele organen. — [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]] `52:20`
+- **Beweeg voor je hersenen en spieren, niet om af te vallen.** — Verlaagt dementierisico en vermindert sarcopenie; calorieën verbranden is niet het doel. — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `1:34:55`
 - **Eet niet te veel; let op hoe je je voelt in plaats van op gewicht.** — Te veel eten verhoogt wrijving in mitochondria; te weinig eten is meestal onschuldig. — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]] `1:15:59`
 - **Beweeg regelmatig en intensief genoeg.** — Beweging houdt mitochondrien efficient en verlaagt het risico op dementie, diabetes en obesitas. — [[0598 - Cancer Researcher The Overlooked Research Cancer Patients Should Know]] `1:16:41`
 - **Verlaag emotionele stress.** — Chronische stress verhoogt cortisol, bloedsuiker en ontsteking en belast de mitochondrien. — [[0598 - Cancer Researcher The Overlooked Research Cancer Patients Should Know]] `1:18:14`
@@ -75,6 +77,14 @@ afleveringen: 19
 - In een preprint van Jeffery (22 mensen, nog niet peer-reviewed) verbeterde het wisselen van LED naar gloeilampen het kleuronderscheid met 25%. ⚠️ — [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]] `1:04:15`
 - Het netvlies heeft de meeste mitochondria van het lichaam; drie minuten 670 nm licht 's ochtends verbeterde het zicht. — [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]] `1:05:16`
 - Voor mitochondriale effecten maakt het niet uit welk lichaamsdeel zon krijgt; voor het circadiane ritme moet het licht via de ogen binnenkomen. — [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]] `1:09:56`
+- Bij zware inspanning maakt het lichaam snel ATP zonder mitochondrien en produceert daarbij lactaat. Lactaat veroorzaakt de brandende spieren niet; het is een brandstof voor hart, hersenen en lever en een signaalmolecuul tussen spier en andere organen. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `33:05`
+- Autofagie ruimt beschadigde eiwitten, DNA-fragmenten en mitochondrien (mitofagie) op. Mitochondrien hebben geen DNA-herstelsysteem zoals de celkern en zijn daarom afhankelijk van mitofagie. Het gebeurt vooral gevast, en bij een vastenduur van 12-16 uur (na uitputting van leverglycogeen) zit je waarschijnlijk in dat gebied, maar bewijs bij mensen is beperkt. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `1:55:01`
+- Mitochondriën maken ATP, de energievaluta van de cel. ATP wordt via ADP en AMP afgebroken tot adenosine, dat aan de adenosinereceptor bindt en slaperigheid geeft; cafeïne blokkeert die receptor. — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `17:16`
+- Elke stap in de mitochondriën geeft ROS af, die antioxidanten (glutathion, vitamine E en C, flavonoïden) moeten opruimen. Bij ultrabewerkt eten ontbreken die antioxidanten, waardoor ROS feedback geven om de energiestroom af te sluiten: glucose gaat naar glycogeen of vet in plaats van ATP. — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `19:21`
+- Koolhydraten zouden energieproductie juist remmen: een bomcalorimeter meet hitte, maar mitochondriën leggen energie vast in ATP en verliezen 35-40% als warmte. Calorieën als brandstof en calorieën als ATP-leveranciers hebben weinig met elkaar te maken. ⚠️ — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `29:15`
+- Fructose (en lectines) remmen mitochondriale ATP-productie en zelfs botgroei; mensen die ultrabewerkt eten zouden korter blijven. Een stof die noch groei noch verbranding dient, is volgens de gast geen voedsel maar gif. ⚠️ — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `31:50`
+- Suiker en kanker: insuline is een groeifactor; insuline veroorzaakt mitochondriale dysfunctie en voedt de routes die kankercellen nodig hebben (pentosefosfaat, Randle-cyclus, de novo lipogenese); sommige tumoren zoals pancreaskanker hebben transketolase dat fructose naar glucose omzet; fructose zou delingssignalen geven. ⚠️ — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `1:22:31`
+- Sport helpt niet bij afvallen maar verhoogt mitochondriën, BDNF en leptine, spiermassa en verlaagt dementierisico. Wie sport om een donut af te werken, zit fout. ⚠️ — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `1:34:25`
 - Je bent de energie die door je lichaam stroomt: het verschil tussen een lijk en een levend, bewust mens is de stroom van energie, niet het fysieke materiaal. — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]] `10:18`
 - Mitochondria zetten voedsel en zuurstof om: electronen uit voedsel stromen naar zuurstof, wat water, ATP, warmte en signalen oplevert. De warmte van je lichaam komt van mitochondria. — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]] `07:12`
 - Mitochondria maken niet alleen ATP maar fungeren als een gedistribueerd brein in de cel: ze ontvangen en sturen signalen over energie, stress en gevaar. — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]] `15:28`
@@ -107,4 +117,4 @@ afleveringen: 19
 - **Metabole flexibiliteit via ketose**: Vast af en toe een dag, twee dagen of één maaltijd. → Eet in die periode zeer koolhydraatarm (weinig koolhydraten, goede vetten zoals olijfolie, noten en zaden). → Doel: snel in ketose kunnen komen zonder weken aanpassing. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `1:38:53`
 
 ## Verwant
-[[Sleep]], [[Insulin resistance]], [[Exercise]], [[Fiber]], [[Inflammation]], [[Cortisol]], [[Alzheimer's disease]], [[Insulin]], [[Sugar]], [[Ultra-processed food]], [[Ketogenic diet]], [[Stress]], [[Omega-3]], [[Circadian rhythm]], [[Vitamin D]]
+[[Insulin resistance]], [[Sleep]], [[Exercise]], [[Fiber]], [[Inflammation]], [[Cortisol]], [[Omega-3]], [[Alzheimer's disease]], [[Insulin]], [[Sugar]], [[Ultra-processed food]], [[Ketogenic diet]], [[Stress]], [[Circadian rhythm]], [[Vitamin D]]

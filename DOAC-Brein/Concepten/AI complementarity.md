@@ -14,4 +14,4 @@ afleveringen: 1
 - Er is een 'gouden tijdperk van AI-complementariteit' (idee van zijn vrouw) waarin mens en AI samen beter zijn dan alleen, zoals cyborg-schaken; op een gegeven moment houdt de mens de AI alleen nog op. — [[0493 - Eric Weinstein (Ex-Harvard Physicist) The Collapse Has Already Started! J]] `43:02`
 
 ## Verwant
-[[Nuclear weapons]], [[Family]], [[Hybrid warfare]], [[Elon Musk]], [[Negotiation]], [[Space colonisation]], [[Legacy]], [[Physics]], [[Religion]], [[Epstein]], [[Proximate versus ultimate]], [[Restricted data]], [[Extra dimensions]], [[Lagrangian]], [[Artificial intelligence]]
+[[Space colonisation]], [[Career]], [[Optimization]], [[Physics]], [[Hybrid warfare]], [[Peer review]], [[Negotiation]], [[Creativiteit]], [[Epstein]], [[Lagrangian]], [[Elon Musk]], [[Family]], [[Restricted data]], [[Covert influence operation]], [[Extra dimensions]]

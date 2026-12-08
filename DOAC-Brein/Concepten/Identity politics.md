@@ -22,4 +22,4 @@ afleveringen: 2
 - Priestley: de website van Trump bestond uit een lijst van 20 actiepunten, die van de Democraten uit een lijst van groepen die ze vertegenwoordigen. Dat was de echte keuze: een to-do-lijst versus identiteiten. — [[0431 - EMERGENCY DEBATE What Trump’s Return Really Means for America & The Real]] `46:46`
 
 ## Verwant
-[[Social media]], [[Inequality]], [[Artificial intelligence]], [[Masculinity]], [[Loneliness]], [[Primary election]], [[Affirmative action]], [[Authenticity]], [[Dating]], [[Relationships]], [[Storytelling]], [[Polarization]], [[Podcasting]], [[Cancel culture]], [[Suicide]]
+[[Loneliness]], [[Social media]], [[Masculinity]], [[Inequality]], [[Artificial intelligence]], [[Confirmation bias]], [[Storytelling]], [[Young men crisis]], [[Deficit]], [[Primary election]], [[Prediction market]], [[Authenticity]], [[Marketing]], [[Dating]], [[Narcissism]]

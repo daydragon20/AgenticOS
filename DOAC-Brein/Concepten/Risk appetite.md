@@ -20,4 +20,4 @@ afleveringen: 1
 - **Regels uit de CIA voor bedrijven**: Definieer en communiceer de missie → Ken je risicobereidheid → Ken je werkomgeving → Beslis met de informatie die je hebt (ga van de X af) — [[0409 - Mike Baker (Ex-CIA Spy) China Is Preparing & We're Not Paying Attention!]] `26:56`
 
 ## Verwant
-[[Situational awareness]], [[Disinformation]], [[Geopolitics]], [[Empathy]], [[Critical infrastructure]], [[Mirroring]], [[Active listening]], [[Algorithm]], [[Leverage]], [[Decision making]], [[Nuclear deterrence]], [[Asset]], [[Work ethic]], [[Loyalty]], [[Attrition warfare]]
+[[Critical infrastructure]], [[Confirmation bias]], [[Work ethic]], [[Situational awareness]], [[Intelligence gathering]], [[Loyalty]], [[Proxy war]], [[Mission definition]], [[Recruitment cycle]], [[Active listening]], [[Mirroring]], [[Geopolitics]], [[Rapport building]], [[Decision making]], [[Disinformation]]

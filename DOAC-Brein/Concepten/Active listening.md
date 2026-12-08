@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 28
+afleveringen: 29
 ---
 # Active listening
 
-*Komt voor in 28 aflevering(en).*
+*Komt voor in 29 aflevering(en).*
 
 ## Hoe gasten het zien
 - Echt begrijpen is meer dan luisteren: je zegt letterlijk dat je de ander gehoord hebt in plaats van je tegenargument voor te bereiden. — [[0105 - Patrice Evra Learning How To Cry Saved My Life]]
@@ -150,6 +150,7 @@ afleveringen: 28
 - In een gesprek heb je bestuurders en passagiers; twee bestuurders is ook niet goed, maar een goede passagier voegt iets toe aan een antwoord en geeft de ander iets om op te reageren. — [[0460 - NEW Body Language Expert When You Do This You Look like A Loser...(Sorry]] `43:44`
 - Verbinding ontstaat door 'ik ook' te vinden; nieuwsgierig zijn naar hoe iemand zijn mening kreeg en een punt vinden waar je volledig mee instemt valideert zonder te hoeven instemmen en maakt mensen opener. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `1:30:34`
 - Veel luisteren en weinig praten (2/3 luisteren, 1/3 praten) levert informatie op die je anders niet krijgt. Stilte in een onderhandeling zorgde ervoor dat de tegenpartij na ongeveer 90 seconden zijn minimale prijs prijsgaf. — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `19:35`
+- De perfecte verkoper stelt vragen en praat weinig; mensen geloven wat ze zelf zeggen. Spionnen luisteren weken naar een taxichauffeur. — [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]] `01:32:29`
 - Mensen zonder zelf in de gaten te hebben tonen non-verbale cues voor een beurt: een open mond ('open fish'); het ontbreken van wow of opgetrokken wenkbrauwen en wegkijken betekent dat de ander afhaakt. — [[0614 - Vanessa Van Edwards The Conversation Habit That Makes Smart People Unlika]] `45:55`
 - Luistercues zijn warmte-signalen: knikken (let op cultuur, India, Bulgarije en Pakistan verschillen), hoofd kantelen (universeel warm), leunen (warm en competent) en de lower lid flex (intense focus, geen goed of slecht). — [[0614 - Vanessa Van Edwards The Conversation Habit That Makes Smart People Unlika]] `2:16:28`
 
@@ -170,4 +171,4 @@ afleveringen: 28
 - **Nieuwsgierig gesprek met iemand met andere opvattingen**: Vraag 'vertel me hoe je tot je overtuiging bent gekomen, ik ben oprecht nieuwsgierig' → Blijf luisteren zonder te oordelen → Zoek iets waarmee je volledig instemt en zeg dat → Bouw vanaf die validatie verder — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `1:31:04`
 
 ## Verwant
-[[Leadership]], [[Trauma]], [[Trust]], [[Resilience]], [[Identity]], [[Conflict resolution]], [[Communication]], [[Parenting]], [[Purpose]], [[Authenticity]], [[Negotiation]], [[Empathy]], [[Loneliness]], [[Work-life balance]], [[Confidence]]
+[[Leadership]], [[Resilience]], [[Trauma]], [[Trust]], [[Communication]], [[Identity]], [[Conflict resolution]], [[Authenticity]], [[Parenting]], [[Purpose]], [[Confidence]], [[Negotiation]], [[Loneliness]], [[Empathy]], [[Emotional intelligence]]

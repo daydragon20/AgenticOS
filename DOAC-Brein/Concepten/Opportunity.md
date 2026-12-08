@@ -28,4 +28,4 @@ afleveringen: 5
 - Kansen komen constant voorbij, maar je herkent ze niet als je niet klaar bent of denkt dat je het niet verdient; je mentale staat bepaalt of je ze ziet. — [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]] `1:06:22`
 
 ## Verwant
-[[Resilience]], [[Purpose]], [[Authenticity]], [[Communication]], [[Trauma]], [[Grief]], [[Leadership]], [[Parenting]], [[Vulnerability]], [[Happiness]], [[Product-market fit]], [[Anxiety]], [[Self-awareness]], [[Therapy]], [[Motivation]]
+[[Resilience]], [[Purpose]], [[Trauma]], [[Leadership]], [[Grief]], [[Happiness]], [[Vulnerability]], [[Authenticity]], [[Parenting]], [[Communication]], [[Product-market fit]], [[Depression]], [[Anxiety]], [[Motivation]], [[Self-awareness]]

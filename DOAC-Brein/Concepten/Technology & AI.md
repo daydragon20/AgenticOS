@@ -12,4 +12,4 @@ afleveringen: 1
 - AI-vriendjes, sekspoppen en porn kunnen emotionele en seksuele behoeften vervullen zonder de wrijving en afwijzing van echte relaties; Ury waarschuwt voor gevolgen voor geboortecijfers en vaardigheden zoals afwijzing verdragen, humor en de situatie lezen. — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `1:04:51`
 
 ## Verwant
-[[Dating]], [[Mental health]], [[Addiction]], [[Effort]], [[Self-worth]], [[Habit formation]], [[Empathy]], [[Provider, protector, procreator]], [[Self-care]], [[Relationships]], [[Online dating]], [[Social skills]], [[Therapy]], [[Gender gap in education]], [[Rejection resilience]]
+[[Gender roles]], [[Alcohol]], [[Self-care]], [[Effort]], [[Generation Z]], [[Fiction reading]], [[Education]], [[Depression]], [[Trauma]], [[Male role model]], [[Emotional intelligence]], [[Men's group]], [[Gender gap in education]], [[Marriage]], [[Surplus value]]

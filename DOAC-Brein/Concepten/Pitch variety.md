@@ -25,4 +25,4 @@ afleveringen: 1
 - **Siren technique**: Lees een tekst eerst neutraal → Lees dezelfde tekst met een lage stem en ga geleidelijk hoger en terug → Doe het binnen elke zin, ook in falsetto — [[0449 - The Public Speaking Expert This Speaking Mistake Makes People Ignore You!]] `23:59`
 
 ## Verwant
-[[Rapport]], [[Pause]], [[Accent]], [[Small talk]], [[Storytelling]], [[Public speaking]], [[Mirroring]], [[Identity]], [[VAKS]], [[Rate of speech]], [[Neutral ears]], [[Volume]], [[Nervousness]], [[Communication skills]], [[Proxemics]]
+[[Yes and technique]], [[Storytelling]], [[Filler words]], [[Small talk]], [[Volume]], [[Pause]], [[Record and review]], [[Tonality]], [[Proxemics]], [[Rate of speech]], [[Rapport]], [[Introversion]], [[Accent]], [[Vocal foundations]], [[Public speaking]]

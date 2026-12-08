@@ -20,4 +20,4 @@ afleveringen: 1
 - Dating is een economisch probleem: vroeger had Mo 14 vriendinnen om uit te kiezen; nu is er een gigantisch aanbod (14 miljoen), waardoor mensen elkaars waarde minder inschatten en maanden verspillen aan iemand die niet past. ⚠️ — [[0144 - Happiness Expert Returns Retrain Your Brain For Maximum Happiness Mo Gawd]] `54:52`
 
 ## Verwant
-[[Mindset]], [[Gratitude]], [[Safety]], [[Relationships]], [[Be-Learn-Do]], [[Observation]], [[Time]], [[Conditioning]], [[Compartment model]], [[Meditation]], [[Sacrifice]], [[Self-love]], [[Ego]], [[Equilibrium]], [[Negativity bias]]
+[[Observation]], [[Sacrifice]], [[Neuroplasticity]], [[Gratitude]], [[Attachment]], [[Compartment model]], [[Meditation]], [[Paradoxical thinking]], [[Work-life balance]], [[Seasons of life]], [[Negativity bias]], [[Time]], [[Ego]], [[Feminine and masculine energy]], [[Grief]]

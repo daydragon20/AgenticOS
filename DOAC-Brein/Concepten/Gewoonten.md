@@ -12,4 +12,4 @@ afleveringen: 1
 - **Plan korte gezonde gewoonten in je agenda.** — Wat niet gepland is gebeurt niet. — [[0294 - The ADHD Doctor “I’ve Scanned 250,000 Brains” You (Steven Bartlett) Have]] `1:44:51`
 
 ## Verwant
-[[Sugar]], [[Traumatic brain injury]], [[Gratitude]], [[Seks]], [[Heart rate variability]], [[Glymphatic system]], [[Vitamin D]], [[Sleep]], [[Omega-3]], [[ADHD]], [[Gender]], [[SPECT scan]], [[Screen time]], [[Toxins]], [[Media]]
+[[Alcohol]], [[Dopamine]], [[Toxins]], [[Beweging]], [[Serotonin]], [[Media]], [[Depression]], [[Trauma]], [[EMDR]], [[Sugar]], [[Gratitude]], [[Brain health]], [[ADHD]], [[Brain reserve]], [[Vitamin D]]

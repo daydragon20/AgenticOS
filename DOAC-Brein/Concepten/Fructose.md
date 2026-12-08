@@ -1,13 +1,14 @@
 ---
 type: concept
-afleveringen: 1
+afleveringen: 2
 ---
 # Fructose
 
-*Komt voor in 1 aflevering(en).*
+*Komt voor in 2 aflevering(en).*
 
 ## Hoe gasten het zien
 - Het zoete deel van suiker dat de lever in hoge dosis zoals alcohol verwerkt; Lustig noemt het toxisch boven ongeveer 12 gram per dag en onnodig voor het lichaam. — [[0351 - The Glucose Expert The Only Proven Way To Lose Weight Fast! Health Expert]]
+- De zoete molecuulhelft van suiker die volgens de gast mitochondriale ATP-productie remt en de lever belast. — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]]
 
 ## Advies
 - **Beperk toegevoegde suiker tot hooguit 6 theelepels (ongeveer 25 gram) per dag; voor kinderen ongeveer een derde daarvan.** — De lever kan maar een beperkte hoeveelheid fructose aan voordat het toxisch en vetvormend wordt. — [[0351 - The Glucose Expert The Only Proven Way To Lose Weight Fast! Health Expert]] `15:50`
@@ -22,6 +23,8 @@ afleveringen: 1
 - Glucose stimuleert twee mitochondriale enzymen; fructose remt er drie (onder meer AMP-kinase en CPT1) en remt zo de ATP-productie. Het levert wel warmte (calorieen) maar geen bruikbare cellulaire energie. — [[0351 - The Glucose Expert The Only Proven Way To Lose Weight Fast! Health Expert]] `37:59`
 - Suikerhunker bij stress of vermoeidheid komt doordat de amygdala (en hippocampus) extra energie nodig heeft; je grijpt naar fructose ook al remt dat de ATP-aanmaak. ⚠️ — [[0351 - The Glucose Expert The Only Proven Way To Lose Weight Fast! Health Expert]] `44:21`
 - Voedsel is volgens Lustig een substraat dat groei of verbranding bevordert; ultrabewerkt voedsel remt groei (lagere lengte in populaties met veel UPF) en door fructose ook verbranding, dus is het geen voedsel maar een toxine. ⚠️ — [[0351 - The Glucose Expert The Only Proven Way To Lose Weight Fast! Health Expert]] `1:17:56`
+- Fructose (en lectines) remmen mitochondriale ATP-productie en zelfs botgroei; mensen die ultrabewerkt eten zouden korter blijven. Een stof die noch groei noch verbranding dient, is volgens de gast geen voedsel maar gif. ⚠️ — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `31:50`
+- Suiker en kanker: insuline is een groeifactor; insuline veroorzaakt mitochondriale dysfunctie en voedt de routes die kankercellen nodig hebben (pentosefosfaat, Randle-cyclus, de novo lipogenese); sommige tumoren zoals pancreaskanker hebben transketolase dat fructose naar glucose omzet; fructose zou delingssignalen geven. ⚠️ — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `1:22:31`
 
 ## Verwant
-[[Obesogens]], [[Microbiome]], [[Addiction]], [[Omega-3]], [[Fiber]], [[Calorie]], [[Amygdala]], [[Corporate interference]], [[Visceral fat]], [[Free will]], [[Added sugar]], [[Metabolic Matrix]], [[Serotonin]], [[Leptin]], [[Artificial sweeteners]]
+[[Dopamine]], [[Serotonin]], [[Metabolic Matrix]], [[Ultra-processed food]], [[Amygdala]], [[Mitochondria]], [[Cortisol]], [[Addiction]], [[Fiber]], [[Omega-3]], [[Insulin]], [[Artificial sweeteners]], [[Visceral fat]], [[Insulin resistance]], [[Corporate interference]]

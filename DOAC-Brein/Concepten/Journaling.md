@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 6
+afleveringen: 7
 ---
 # Journaling
 
-*Komt voor in 6 aflevering(en).*
+*Komt voor in 7 aflevering(en).*
 
 ## Hoe gasten het zien
 - Reflecteren op ervaringen en daar lessen uit halen maakt je slimmer en vergroot je zelfinzicht. — [[0094 - How I Make $1.2 Million A Year From This Podcast]]
@@ -20,6 +20,7 @@ afleveringen: 6
 - **Houd een dagelijks reflectiemoment om te evalueren en bij te sturen.** — Onderhoud is goedkoper en makkelijker dan een totale herbouw; de informatie weet je diep vanbinnen vaak al. — [[0275 - The Discipline Expert The 4 Surprising & Easy Habits ALL High Achievers H]] `33:57`
 - **Pas metacognitie toe: schrijf je angsten op en focus ze elke dag tien minuten.** — Verplaatst ongerichte angst van de amygdala naar de prefrontale cortex en verkleint die tot een logische angst. — [[0317 - No. 1 Happiness Expert If Your Friends Get Divorced So Will You! Single F]] `1:23:26`
 - **Schrijf de gedachte op die je 's nachts wakker houdt.** — Als de gedachte op papier staat, blijft ze meestal niet in je hoofd rondspoken. — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `58:18`
+- **Doe de oefening Meet Becky om je hoofd leeg te maken.** — Op papier zie je wat onzin is (doorstrepen) en wat actie vraagt. — [[0499 - Ex-Google Exec (Mo Gawdat) on AI The Next 15 Years Will Be Hell Before We]] `02:29:14`
 
 ## Inzichten
 - Door de podcast moest Steven een dagboek bijhouden en aan het einde van de week reflecteren; wie stilstaat bij wat hij meemaakt leert meer in dezelfde tijd. Dit maakte hem slimmer en vergrootte zijn zelfinzicht. — [[0094 - How I Make $1.2 Million A Year From This Podcast]] `24:53`
@@ -34,6 +35,7 @@ afleveringen: 6
 - **Wekelijkse reflectie via dagboek**: Neem op vaste momenten (einde van de dag of week) tijd om je ervaringen te bekijken. → Haal de gebeurtenissen uit elkaar en analyseer ze. → Trek er conclusies en lessen uit. — [[0094 - How I Make $1.2 Million A Year From This Podcast]] `25:24`
 - **Stil worden om je onderliggende overtuiging te vinden**: Kies een vorm: ochtendpagina's schrijven, memo's inspreken of wandelen en luisteren → Herhaal het regelmatig, niet eenmalig → Hoor de negatieve stem aan en herken dat het projectie is, niet waarheid → Gebruik de ruimte om iets nieuws te proberen — [[0116 - Fearne Cotton THIS Is How To Build Confidence & Set Yourself Free]] `1:00:40`
 - **Metacognitief schrijven tegen angst**: Pak papier en schrijf op wat je op dit moment het meest vreest. → Schrijf waarom het gebeurt. → Schrijf wat het ergste is dat kan gebeuren. → Schrijf wat je dan zou doen. → Herhaal dagelijks 10 minuten; houd een lopende lijst van angsten en een faallijst. — [[0317 - No. 1 Happiness Expert If Your Friends Get Divorced So Will You! Single F]] `1:23:26`
+- **Meet Becky (gedachten-dump)**: Laat je brein volledig los en schrijf elke gedachte op papier. → Regel 1: erken elke gedachte (bijvoorbeeld 'ik hoor je'). → Regel 2: herhaal nooit een gedachte. → Ga door tot je brein gaat herhalen en daarna stil wordt. → Lees terug: streep onzin door en maak plannen van wat actie vraagt. → Doe dit ongeveer elke paar weken. — [[0499 - Ex-Google Exec (Mo Gawdat) on AI The Next 15 Years Will Be Hell Before We]] `02:29:14`
 
 ## Verwant
-[[Gratitude]], [[Meaning]], [[Self-awareness]], [[Relationships]], [[Parenting]], [[Authenticity]], [[Habit]], [[Impostor syndrome]], [[Ego]], [[Workaholism]], [[Focus]], [[Procrastination]], [[Productivity]], [[Opportunity cost]], [[Happiness]]
+[[Meaning]], [[Self-awareness]], [[Gratitude]], [[Happiness]], [[Leadership]], [[Mindfulness]], [[Parenting]], [[Artificial intelligence]], [[Relationships]], [[Habit]], [[Authenticity]], [[Meditation]], [[Workaholism]], [[Ego]], [[Impostor syndrome]]

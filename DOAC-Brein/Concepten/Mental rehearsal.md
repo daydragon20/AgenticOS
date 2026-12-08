@@ -31,4 +31,4 @@ afleveringen: 2
 - **Dispenza's driestappenproces voor verandering**: Word bewust van je onbewuste zelf (gedachten, gewoonten, emoties) → Leg het oude zelf neer en leer in meditatie rustig in het onbekende te blijven → Repeteer het nieuwe zelf en de emotie van de toekomst totdat het automatisch wordt — [[0450 - Dr. Joe Dispenza Secret To Living Without Fear & Anxiety Forever! Your Mi]] `21:48`
 
 ## Verwant
-[[Metacognition]], [[Meditation]], [[Trauma]], [[Heart coherence]], [[Neuroplasticity]], [[Subconscious mind]], [[Brain waves]], [[Epigenetics]], [[Stress response]], [[Belief]], [[Mind-body connection]], [[Addiction]], [[Habit]], [[Free will]], [[Wisdom]]
+[[Metacognition]], [[Trauma]], [[Epigenetics]], [[Neuroplasticity]], [[Meditation]], [[Belief]], [[Brain waves]], [[Stress response]], [[Subconscious mind]], [[Heart coherence]], [[Placebo and mind-body]], [[Habit]], [[Personality]], [[Collective consciousness]], [[Morning routine]]

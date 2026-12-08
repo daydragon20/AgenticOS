@@ -1,16 +1,17 @@
 ---
 type: concept
-afleveringen: 1
+afleveringen: 2
 ---
 # Family planning
 
-*Komt voor in 1 aflevering(en).*
+*Komt voor in 2 aflevering(en).*
 
 ## Hoe gasten het zien
 - Bewust plannen hoeveel kinderen en wanneer, afgestemd op leeftijd en data. — [[0356 - The Pregnancy Doctor Pregnancy Halves Every Year After 32! If You Want 2+]]
 
 ## Advies
 - **Test vooraf als je PCOS of endometriose hebt, in plaats van een jaar te wachten.** — Je bent geen gemiddeld persoon; reactief wachten verspilt tijd. — [[0356 - The Pregnancy Doctor Pregnancy Halves Every Year After 32! If You Want 2+]] `1:47:22`
+- **Overweeg vroeg je vruchtbaarheid veilig te stellen (eicellen of embryo's invriezen).** — Patrick en Bartlett wijzen op spijt bij mensen die de optie niet meer hebben. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `2:51:39`
 
 ## Inzichten
 - Wie op 37 vier kinderen wil, redt dat zonder ingreep (IVF, embryo's bewaren) nauwelijks; realistische doelen en data helpen. — [[0356 - The Pregnancy Doctor Pregnancy Halves Every Year After 32! If You Want 2+]] `1:18:40`
@@ -19,4 +20,4 @@ afleveringen: 1
 - Stop anticonceptie vóór je zwanger wilt worden om je cyclus en eventuele signalen te zien. — [[0356 - The Pregnancy Doctor Pregnancy Halves Every Year After 32! If You Want 2+]] `2:12:55`
 
 ## Verwant
-[[Egg quality]], [[Embryo banking]], [[Sleep]], [[Fertility]], [[IVF]], [[Progesterone]], [[Birth control pill]], [[Vaping]], [[Endometriosis]], [[Estrogen]], [[Miscarriage]], [[Third-party reproduction]], [[Regret]], [[Ovarian reserve]], [[Sperm health]]
+[[Alcohol]], [[Exercise]], [[Insulin resistance]], [[Pregnancy]], [[Inflammation]], [[Fertility]], [[Endocrine disruptors]], [[Menstrual cycle]], [[Egg freezing]], [[Ovulation]], [[Relationship]], [[Miscarriage]], [[Estrogen]], [[Cannabis]], [[IVF]]

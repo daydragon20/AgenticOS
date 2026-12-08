@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 26
+afleveringen: 27
 ---
 # Neuroplasticity
 
-*Komt voor in 26 aflevering(en).*
+*Komt voor in 27 aflevering(en).*
 
 ## Hoe gasten het zien
 - Het brein wordt beter in wat je dagelijks herhaalt; zowel negativiteit als geluksoefeningen versterken zich zo. — [[0101 - The Happiness Expert That Made 51 Million People Happier Mo Gawdat]]
@@ -139,6 +139,7 @@ afleveringen: 26
 - Herstel verloopt in stappen met terugvallen (maand, drie maanden, jaar); na vijf jaar herstel is het verslavingsrisico niet hoger dan dat van de algemene bevolking, wat past bij neuroplasticiteit. — [[0473 - How Alcohol Rewires Your Brain and Increases Cancer Risk by 40%! The Alco]] `1:31:29`
 - Hersenscans: bij moeders piekt activatie in het oude limbische deel (nurture, risicodetectie); bij vaders in de neocortex (sociaal, empathie, mentalizing). Bij homoseksuele vaders als primaire verzorgers lichten beide gebieden even sterk op en er ontstaat een nieuwe verbinding: het ouderbrein past zich aan. ⚠️ — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `01:05:26`
 - Bij hem hebben meer mensen schade van psychedelica ondervonden (angst, PTSD, paniekstoornissen) dan baat; ze zetten neuroplasticiteit aan, dus verkeerd 'bewerken' schaadt. ⚠️ — [[0491 - Dr K (Bad Habit Addiction Doctor) The Truth About Dopamine, Addiction, Po]] `1:16:14`
+- Lactaat wordt door de hersenen opgenomen en activeert BDNF: nieuwe neuronen, sterkere verbindingen, betere neuroplasticiteit. Het verhoogt ook noradrenaline (focus) en serotonine (stemming, impulscontrole); hoge lactaatwaarden hangen samen met betere cognitiescores. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `35:41`
 - Volumeverlies is geen achteruitgang: het brein snoeit en bouwt betere verbindingen, vergelijkbaar met een bondige bioscoopversie van een film. Empathie verbetert dus eerder dan dat die afneemt. — [[0609 - Testosterone Expert The Truth About DAD BOD & Why Women Find Fathers More]] `06:46`
 - Ouderschap lijkt neuroprotectief: in UK Biobank-scans van mensen in de 50 en 60 hebben mannen en vrouwen met meer kinderen een jonger ogend brein; het voordeel stabiliseert rond twee of drie kinderen. — [[0609 - Testosterone Expert The Truth About DAD BOD & Why Women Find Fathers More]] `38:00`
 - De anterior mid-cingulate cortex is het tenacity-gebied; hij wordt groter en actiever bij succesvol diëten of nieuwe, vervelende gewoonten, en maakt je beter in latere uitdagingen. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `29:26`
@@ -161,4 +162,4 @@ afleveringen: 26
 - **Leerprotocol**: Wees alert (licht, beweging, eventueel cafeïne) → Telefoon de kamer uit → Doe effortful pogingen met ongeveer 15 procent fout → Stop en herhaal na een of twee dagen → Toets jezelf (zelftoetsing) — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `1:41:27`
 
 ## Verwant
-[[Meditation]], [[Sleep]], [[Dopamine]], [[Trauma]], [[Gratitude]], [[Addiction]], [[Grief]], [[Resilience]], [[Purpose]], [[Cortisol]], [[Circadian rhythm]], [[Exercise]], [[Social media]], [[Happiness]], [[Motivation]]
+[[Meditation]], [[Sleep]], [[Dopamine]], [[Trauma]], [[Gratitude]], [[Addiction]], [[Grief]], [[Resilience]], [[Circadian rhythm]], [[Purpose]], [[Cortisol]], [[Exercise]], [[Social media]], [[Happiness]], [[Motivation]]

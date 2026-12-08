@@ -16,4 +16,4 @@ afleveringen: 1
 - Naast voorlichting is er volgens Dr. K een verlies van sociale vaardigheden bij jongeren, waardoor mannen niet meer met vrouwen kunnen praten. — [[0396 - The Big Porn Debate (3 Experts Debate) The Unseen Dangers Of Nofap, The A]] `40:29`
 
 ## Verwant
-[[Variable reward]], [[Pornography addiction]], [[Delayed gratification]], [[Shame cycle]], [[Sex education]], [[Erotic film]], [[Emotion regulation]], [[Ethical pornography]], [[OnlyFans]], [[Moral incongruence]], [[Parenting]], [[Kindling effect]], [[Erectile dysfunction]], [[Social media algorithm]], [[Parasocial relationship]]
+[[Celibacy]], [[Emotion regulation]], [[Dopamine]], [[Pornography addiction]], [[Purpose]], [[Parasocial relationship]], [[NoFap]], [[Erectile dysfunction]], [[Moral incongruence]], [[Sex education]], [[Body image]], [[Kindling effect]], [[Variable reward]], [[Desensitization]], [[Death grip syndrome]]

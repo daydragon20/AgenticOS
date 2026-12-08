@@ -3,10 +3,10 @@ type: thema
 ---
 # Leiderschap & management
 
-101 afleveringen.
+105 afleveringen.
 
 ## Kernconcepten
-[[Leadership]], [[Resilience]], [[Work-life balance]], [[Company culture]], [[Hiring]], [[Entrepreneurship]], [[Loneliness]], [[Authenticity]], [[Grief]], [[Social media]], [[Purpose]], [[Remote work]], [[Delegation]], [[Imposter syndrome]], [[Focus]], [[Empathy]], [[Parenting]], [[Mentorship]], [[Failure]], [[Artificial intelligence]], [[Identity]], [[Burnout]], [[Product-market fit]], [[Self-awareness]], [[Creativity]], [[Innovation]], [[Storytelling]], [[Vulnerability]], [[Anxiety]], [[Community]], [[Trust]], [[Team culture]], [[Mental health]], [[Risk taking]], [[Active listening]], [[Happiness]], [[Decision making]], [[Perfectionism]], [[Trauma]], [[Fear of failure]]
+[[Leadership]], [[Resilience]], [[Work-life balance]], [[Company culture]], [[Hiring]], [[Entrepreneurship]], [[Authenticity]], [[Loneliness]], [[Grief]], [[Social media]], [[Empathy]], [[Purpose]], [[Remote work]], [[Delegation]], [[Imposter syndrome]], [[Focus]], [[Failure]], [[Parenting]], [[Mentorship]], [[Artificial intelligence]], [[Burnout]], [[Identity]], [[Product-market fit]], [[Self-awareness]], [[Creativity]], [[Innovation]], [[Storytelling]], [[Community]], [[Trust]], [[Vulnerability]], [[Team culture]], [[Happiness]], [[Anxiety]], [[Decision making]], [[Mental health]], [[Risk taking]], [[Active listening]], [[Perfectionism]], [[Trauma]], [[Fear of failure]]
 
 ## Afleveringen
 - [[0628 - 90 Million People Why Iran Is The Most Incompetent War In Human History]]
@@ -20,6 +20,10 @@ type: thema
 - [[0599 - Why Are You Still Letting Fear Control Your Future]]
 - [[0597 - Will AI Take Your Job Before 2030 OpenAI Whistleblower's Warning!]]
 - [[0583 - Bruno Fernandes Roy Keane Twisted My Words. They Offered Me £200M, I Said]]
+- [[0521 - Jürgen Klopp Would You Go Back To Manage LFC... The Real Reason I Fell In]]
+- [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]]
+- [[0510 - Ray Dalio We’re Heading Into Very, Very Dark Times! America & The UK’s De]]
+- [[0504 - Mohnish Pabrai (Billionaire Investor) The $100 Investment Hack That's Dis]]
 - [[0496 - Gavin Newsom, The Next President Of The US America's At Breaking Point &]]
 - [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]]
 - [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]]

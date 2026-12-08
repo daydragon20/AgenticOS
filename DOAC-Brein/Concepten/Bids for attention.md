@@ -17,4 +17,4 @@ afleveringen: 1
 - Een angstig gehechte partner heeft meer geruststelling nodig en een tekort aan emotionele stortingen versterkt dat; vraag wat 'bevestigen' voor jouw partner betekent (knuffel, kus) en doe dat bij een bid. — [[0433 - Paul Brunson Women Need To Lower Their Standards! If They Have These 3 Tr]] `2:14:48`
 
 ## Verwant
-[[Social network]], [[Sleep]], [[Fertility]], [[Metacognition]], [[Longevity]], [[Jealousy]], [[Selective disclosure]], [[Attachment style]], [[Sexual communication]], [[Infidelity]], [[Paradox of choice]], [[Communication]], [[Cognitive reappraisal]], [[Emotional currency]], [[Conflict management]]
+[[Attachment style]], [[Sexual communication]], [[Metacognition]], [[Well-being]], [[Investment model]], [[Selective disclosure]], [[Apology]], [[Cognitive reappraisal]], [[Conflict management]], [[Marriage]], [[Self-esteem]], [[Social network]], [[Hypergamy]], [[Earned secure attachment]], [[Relationship satisfaction]]

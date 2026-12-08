@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 10
+afleveringen: 11
 ---
 # Aging
 
-*Komt voor in 10 aflevering(en).*
+*Komt voor in 11 aflevering(en).*
 
 ## Hoe gasten het zien
 - Door hem een ziekte genoemd: het DNA blijft gelijk maar de vertaling ervan in het lichaam verandert en maakt fouten. — [[0073 - A Billionaire’s Guide To Healing Your Mind And Extending Your Life - Chri]]
@@ -32,6 +32,8 @@ afleveringen: 10
 - Trainbaarheid blijft op elke leeftijd hoog: ook 80-plussers kunnen spier en kracht opbouwen, bijna net zo goed als twintigers. Het is niet te laat, en de richtlijn is 'VO2 max van 50 op 50 jaar'. — [[0328 - The Muscle Growth Doctor The Anti-Ageing Cure No One Is Talking About!, E]] `1:47:06`
 - Zonschade is volgens Carr 90% van veroudering; blijf uit de zon. ⚠️ — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `01:35:35`
 - Na 35 jaar zou 90 procent nooit meer sprinten; Brecka erkent dat deze claim uit een artikel kwam dat geen studie bleek en dat hij de bron niet kan vinden. Wel stelt hij dat mensen hun hulpademhalingsspieren niet meer gebruiken en CO2 verkeerd reguleren. ⚠️ — [[0344 - World No. 1 Biohacking Expert I Tested 100,000 People's DNA. This Diet Wi]] `1:01:16`
+- Twee jaar progressieve training bij sedentaire 50-jarigen (Ben Levine) liet het hart structureel 20 jaar jonger worden: groter en minder stijf. Ze trainden na 6 maanden 5-6 uur per week, inclusief 1-2 keer Noorse 4x4. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `26:53`
+- In haar worm-onderzoek (C. elegans) verdubbelde het verlagen van insulinesignalering de levensduur van ± 15 naar 30 dagen, en de wormen waren ook gezonder. Dat leidde tot haar focus op wat leefstijl (suiker) met die route doet. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `55:58`
 - Creatinegebruik verbetert ook functionele vaardigheden bij ouderen zoals opstaan uit stoel, bed of auto. — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `18:37`
 - Na je 40e verlies je ongeveer 1 procent spiermassa per jaar zonder training, kracht soms 1-3 procent; krachttraining laat dat afvlakken, en het is nooit te laat om te starten (ook op 80 of 100). — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `51:33`
 - Wat je traint, kun je beter volhouden: schrijven, podcasten of tillen kost minder energie na stress-inoculatie. Vermijden omdat iets moeilijk is, verergert de achteruitgang (atrofie leidt tot atrofie). — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `1:21:06`
@@ -40,4 +42,4 @@ afleveringen: 10
 - Shinya Yamanaka vond in 2006 vier eiwitten die een cel terugzetten naar stamcel. Een microdosis daarvan zet de schakelaars terug naar een jonge versie van hetzelfde celtype (epigenetische herprogrammering); gedaan in muizen (levensduur equivalent honderd+ jaar), apen (rimpels), en David Sinclairs bedrijf doseerde het in het netvlies bij patienten. ⚠️ — [[0611 - David Friedberg US Decline and Why Socialism Is Coming Next]] `1:39:45`
 
 ## Verwant
-[[Sleep]], [[Longevity]], [[Inflammation]], [[Mental health]], [[Purpose]], [[Exercise]], [[Depression]], [[Circadian rhythm]], [[Alcohol]], [[Anxiety]], [[Resilience]], [[Grief]], [[Parenting]], [[Happiness]], [[Confidence]]
+[[Sleep]], [[Inflammation]], [[Longevity]], [[Depression]], [[Exercise]], [[Circadian rhythm]], [[Alcohol]], [[Purpose]], [[Mental health]], [[Creatine]], [[Intermittent fasting]], [[Resilience]], [[Anxiety]], [[Grief]], [[Happiness]]

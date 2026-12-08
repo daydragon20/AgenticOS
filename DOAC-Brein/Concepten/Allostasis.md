@@ -22,4 +22,4 @@ afleveringen: 2
 - De belangrijkste taak van het brein is niet denken of voelen maar je lichaam reguleren: behoeften voorspellen en voldoen voordat ze ontstaan (allostase), oftewel een budget draaien voor zout, glucose, zuurstof en andere stoffen. — [[0462 - Top Neuroscientist Anxiety Is A Predictive Error In The Brain! Heres The]] `1:08:20`
 
 ## Verwant
-[[Addiction]], [[Sleep]], [[Circadian rhythm]], [[Stress]], [[Dopamine]], [[Pornography addiction]], [[Gratitude]], [[Yoga nidra]], [[Abstinence]], [[Fertility]], [[Dopamine trough]], [[Habit formation]], [[Forward center of mass]], [[Relationships]], [[Therapy]]
+[[Dopamine]], [[Sleep]], [[Addiction]], [[Stress]], [[Circadian rhythm]], [[Creativity]], [[Pornography addiction]], [[Friendship]], [[Productivity]], [[Dopamine trough]], [[Catecholamines]], [[Neuroplasticity]], [[Gratitude]], [[Cold exposure]], [[Exercise]]

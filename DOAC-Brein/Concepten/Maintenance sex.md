@@ -15,4 +15,4 @@ afleveringen: 2
 - Hete seks in een langdurige relatie is volgens de gast niet dagelijks haalbaar, maar komt af en toe voor. Voor sommigen is het essentieel, voor anderen niet; veel erotische stellen hebben vooral maintenance sex en soms een onverwacht hete keer. — [[0439 - Notable Moment Love Expert Reveals Why 80% Of Modern Relationships Fail]] `15:01`
 
 ## Verwant
-[[Novelty]], [[Infidelity]], [[Relationship]], [[Loneliness]], [[Interdependence]], [[Figure-eight loop]], [[Uncertainty tolerance]], [[Gender socialization]], [[Conflict]], [[Sexual communication]], [[Desire]], [[Outsourcing of needs]], [[Eroticism]], [[Trauma]], [[Security vs freedom]]
+[[Novelty]], [[Relationship]], [[Loneliness]], [[Infidelity]], [[Sexual communication]], [[Play]], [[Ambiguous loss]], [[Trauma]], [[Conflict]], [[Attachment]], [[Pursuer-distancer dynamic]], [[Security vs freedom]], [[Interdependence]], [[Sexual desire gender bias]], [[Desire]]

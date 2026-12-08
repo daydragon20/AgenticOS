@@ -18,4 +18,4 @@ afleveringen: 1
 - Een eerste bedrijf is zelden het laatste: je leert P&L, marketing en geld verdienen in een klein spel en verkoopt dan. Codie gebruikt levels 1-10 voor games en operators; Elon Musk is level 10 in een level 10 game maar begon ook klein. — [[0375 - Codie Sanchez They're Lying To You About How To Get Rich! How To Turn $1,]] `01:10:13`
 
 ## Verwant
-[[Authenticity]], [[Persistence]], [[Seller financing]], [[Skill stacking]], [[Reality distortion field]], [[Product-market fit]], [[Economic interconnectedness]], [[Deal structuring]], [[Passive income]], [[Sweat equity]], [[Communication]], [[First principles]], [[Obsession]], [[Ownership]], [[Leverage]]
+[[Career capital]], [[Networking]], [[Succession]], [[First principles]], [[Authenticity]], [[Ownership]], [[Frontloading pain]], [[Mentorship]], [[Value creation]], [[Sweat equity]], [[Seller financing]], [[Skill stacking]], [[Hiring]], [[Passive income]], [[Retention]]

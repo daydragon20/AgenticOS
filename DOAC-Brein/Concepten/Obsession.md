@@ -56,4 +56,4 @@ afleveringen: 8
 - Hij kon zich geen alternatief voorstellen zonder SNL; hij had het op een andere manier (extra, achtergrond) geforceerd. Bartlett merkt op dat het ontbreken van een plan B opvalt. ⚠️ — [[0477 - Jimmy Fallon I Wasn’t Prepared For The Hate… It Was Brutal. I Was Starvin]] `44:47`
 
 ## Verwant
-[[Entrepreneurship]], [[Communication]], [[Resilience]], [[Mentorship]], [[Mental health]], [[Burnout]], [[Mindset]], [[Networking]], [[Imposter syndrome]], [[Work-life balance]], [[Focus]], [[Creativity]], [[Comfort zone]], [[Longevity]], [[Parenting]]
+[[Mentorship]], [[Communication]], [[Resilience]], [[Entrepreneurship]], [[Mental health]], [[Burnout]], [[Networking]], [[Work-life balance]], [[Imposter syndrome]], [[Mindset]], [[Focus]], [[Creativity]], [[Comfort zone]], [[Longevity]], [[Parenting]]

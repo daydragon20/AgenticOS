@@ -17,4 +17,4 @@ afleveringen: 1
 - Voor Dreamers en mensen die al jaren in het land zijn, bepleit hij een pad naar burgerschap als onderdeel van brede hervorming inclusief grensbeveiliging. — [[0629 - James Talarico America's Corrupt System Is Designed To Keep You Poor!]] `1:04:06`
 
 ## Verwant
-[[Health care monopoly]], [[Tax policy]], [[Wealth tax]], [[Labor union]], [[AI dividend]], [[Term limits]], [[Crony capitalism]], [[Campaign finance reform]], [[Wealth inequality]], [[Systemic reform]], [[Faith]], [[Job displacement]], [[Loving your neighbor]], [[Artificial intelligence regulation]], [[Powell Memo]]
+[[Labor union]], [[Job displacement]], [[AI dividend]], [[Artificial intelligence regulation]], [[Health care monopoly]], [[Systemic reform]], [[Powell Memo]], [[Crony capitalism]], [[Tax policy]], [[Loving your neighbor]], [[Term limits]], [[Faith]], [[Trickle-down economics]], [[Child tax credit]], [[Gerrymandering]]

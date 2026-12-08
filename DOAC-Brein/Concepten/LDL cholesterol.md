@@ -14,4 +14,4 @@ afleveringen: 1
 - Hij noemt William Roberts' redactioneel 'It's the cholesterol, stupid' (2011) als voorbeeld van een overdreven lineaire boodschap: obees, diabetisch, sedentair en rokend zou geen hartziekte krijgen zolang het LDL laag was. — [[0370 - The Doctor That Got Banned For Speaking Out “We've Been Lied To About Med]] `1:21:24`
 
 ## Verwant
-[[Cholesterol]], [[Mediterranean diet]], [[Cardiac arrest]], [[Sleep]], [[Fasting]], [[Myocardial infarction]], [[Meditation]], [[Added sugar]], [[Relative risk reduction]], [[Exercise]], [[Pharmaceutical industry]], [[COVID-19 vaccine]], [[Statin]], [[Metabolic syndrome]], [[Informed consent]]
+[[Breathwork]], [[COVID-19 vaccine]], [[Conflict of interest]], [[Social connection]], [[Exercise]], [[Relative risk reduction]], [[Insulin resistance]], [[Added sugar]], [[Meditation]], [[Loneliness]], [[Ultra-processed food]], [[Chronic inflammation]], [[Cholesterol]], [[Mediterranean diet]], [[Cardiac arrest]]

@@ -14,4 +14,4 @@ afleveringen: 1
 - Een winnende cultuur voelt als binnenlopen met opgeheven borst, zelfvertrouwen en de drive om te blijven verbeteren om bovenaan te blijven; ervaring met mislukking en degradatie draagt volgens hem ook bij aan zijn begrip. — [[0213 - David Moyes Reveals The Truth About Managing The Worlds Greatest Teams]] `17:05`
 
 ## Verwant
-[[Team vs individual]], [[Effort]], [[Longevity]], [[Relationships]], [[Public criticism]], [[Planning]], [[Reputation]], [[Praise]], [[Delivering bad news]], [[Decision making]], [[Work-life balance]], [[Team culture]], [[Hiring]], [[Career]], [[Resilience]]
+[[Effort]], [[Delivering bad news]], [[Owner interference]], [[Career]], [[Public criticism]], [[Gut feeling]], [[Succession]], [[Planning]], [[Reputation]], [[Leadership]], [[Praise]], [[Work-life balance]], [[Longevity]], [[Hiring]], [[Discipline]]

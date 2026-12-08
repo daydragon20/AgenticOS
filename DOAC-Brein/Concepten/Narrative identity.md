@@ -29,4 +29,4 @@ afleveringen: 2
 - **Je levensverhaal drie keer vertellen**: Vertel het als slachtoffer → Vertel het met alle voordelen en geluk → Vertel het met de grappige gebeurtenissen → Kies bewust welk verhaal je gebruikt — [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]] `52:46`
 
 ## Verwant
-[[Pleasure-pain balance]], [[Pornography addiction]], [[Homeostasis]], [[Personal responsibility]], [[Addiction]], [[Neuroadaptation]], [[Tolerance]], [[Cue]], [[Dopamine fasting]], [[Drug of choice]], [[Exercise]], [[Trauma]], [[Relapse]], [[Self-binding]], [[Codependency]]
+[[Homeostasis]], [[Dopamine]], [[Cue]], [[Acceptance]], [[Pornography addiction]], [[Self-binding]], [[Trauma]], [[Neuroplasticity]], [[Drug of choice]], [[Personal responsibility]], [[Victimhood]], [[Exercise]], [[Codependency]], [[Cannabis]], [[Mindfulness]]

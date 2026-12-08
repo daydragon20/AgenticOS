@@ -18,4 +18,4 @@ afleveringen: 1
 - Hij denkt dat zijn show niet in de lijst populaire podcasts op YouTube verschijnt door iets wat hij over terrorisme zei, ondanks 150-200 miljoen views per maand; hij is niet boos op YouTube. ⚠️ — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]] `16:09`
 
 ## Verwant
-[[Persistence]], [[Family]], [[Privacy]], [[Addiction]], [[Geopolitics]], [[Therapy]], [[Christianity]], [[Adrenaline addiction]], [[Ibogaine]], [[Psilocybin]], [[Network]], [[Entrepreneurship]], [[Courage]], [[Fatherhood]], [[Spiritual warfare]]
+[[Psychedelics]], [[Purpose]], [[5-MeO-DMT]], [[Courage]], [[Intelligence operations]], [[Network]], [[Surveillance detection route]], [[Mindfulness]], [[Christianity]], [[Work-life balance]], [[Ibogaine]], [[Family]], [[Therapy]], [[Alignment]], [[Spiritual warfare]]

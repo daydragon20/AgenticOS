@@ -13,4 +13,4 @@ afleveringen: 1
 - Uitzaaiing zou ontstaan wanneer het immuunsysteem een stamceltumor als een niet-genezen wond ziet en ermee fuseert; de hybride macrofaag-tumorcellen bewegen door het lichaam en zijn glutamine- en glucose-afhankelijk. Stamceltumoren zelf kunnen niet uitzaaien. ⚠️ — [[0598 - Cancer Researcher The Overlooked Research Cancer Patients Should Know]] `1:32:08`
 
 ## Verwant
-[[Glucose ketone index]], [[Sleep]], [[Fermentation]], [[Hyperbaric oxygen therapy]], [[Reactive oxygen species]], [[Fasting]], [[Cachexia]], [[Warburg effect]], [[Somatic mutation theory]], [[Exercise]], [[Chronic stress]], [[Chemotherapy]], [[Cancer]], [[Ketone bodies]], [[Ketosis]]
+[[Somatic mutation theory]], [[Ketone bodies]], [[Warburg effect]], [[Insulin]], [[Glutamine]], [[Chronic stress]], [[Press-pulse strategy]], [[Ultra-processed food]], [[Chronic inflammation]], [[Microplastics]], [[Mitochondria]], [[Cancer]], [[Cachexia]], [[Ketosis]], [[Forever chemicals]]

@@ -17,4 +17,4 @@ afleveringen: 1
 - Sir Alex Ferguson wisselde volgens Brailsford op het juiste moment oudere spelers voor jonge, omdat spelers die te veel stem, status en media-invloed krijgen de dynamiek kunnen veranderen; 'liever vroeg dan laat'. — [[0115 - The “Winning Expert” How To Become The Best You Can Be Sir David Brailsfo]] `50:21`
 
 ## Verwant
-[[Mental skills training]], [[Emotional hijack]], [[Process vs outcome]], [[Habit formation]], [[Empathy]], [[Core values]], [[Mortality awareness]], [[Compound interest]], [[Choking under pressure]], [[Performance]], [[Ownership]], [[Decision making]], [[Intrinsic motivation]], [[Marginal gains]], [[First principles thinking]]
+[[Fear of failure]], [[Choking under pressure]], [[Process vs outcome]], [[Ownership]], [[Core values]], [[Compound interest]], [[Habit formation]], [[First principles thinking]], [[Mental skills training]], [[Emotional hijack]], [[Mortality awareness]], [[Team culture]], [[Marginal gains]], [[Performance]], [[Self-awareness]]

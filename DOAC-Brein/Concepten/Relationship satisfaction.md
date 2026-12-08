@@ -45,4 +45,4 @@ afleveringen: 4
 - Alle koppels verwachtten voor de geboorte dat de vader meer zou doen dan hij zes maanden erna deed; toch waren vaders die meer deden gelukkiger in de relatie, en meer 'wij'-taal ging samen met hogere tevredenheid. — [[0609 - Testosterone Expert The Truth About DAD BOD & Why Women Find Fathers More]] `1:06:39`
 
 ## Verwant
-[[Attachment style]], [[Metacognition]], [[Therapy]], [[Conflict resolution]], [[Hypergamy]], [[Marriage]], [[Narcissism]], [[Fertility rate]], [[Self-esteem]], [[Arranged marriage]], [[Sleep]], [[Loneliness]], [[Resilience]], [[Authenticity]], [[Premium effect]]
+[[Attachment style]], [[Metacognition]], [[Marriage]], [[Self-esteem]], [[Hypergamy]], [[Fertility rate]], [[Arranged marriage]], [[Narcissism]], [[Therapy]], [[Conflict resolution]], [[Loneliness]], [[Sleep]], [[Resilience]], [[Dating apps]], [[Emotional intelligence]]

@@ -18,4 +18,4 @@ afleveringen: 2
 - Cognitieve herstructurering en blootstellingsgerichte therapie missen de kern: mensen zijn niet redelijk en trauma is zo onredelijk als het maar kan, omdat het brein en de waarneming herschikt zijn zodat je alles door het verleden ziet. ⚠️ — [[0420 - The Body Trauma Expert Medicating Kids Can Harm Brain Development! Eye Mo]] `05:12`
 
 ## Verwant
-[[Trauma]], [[Parenting]], [[Loneliness]], [[Homeostasis]], [[Advance care planning]], [[Addiction]], [[Marketing claims]], [[Sleep]], [[Empathy]], [[Longevity]], [[Vaping]], [[Social media]], [[Calorie balance]], [[Gut microbiome]], [[Fiber]]
+[[Trauma]], [[Loneliness]], [[Parenting]], [[Supplements]], [[Homeostasis]], [[Burden of proof]], [[Shared decision making]], [[Depression]], [[Medication side effects]], [[Advance care planning]], [[Relationship]], [[Mental health stigma]], [[Gut microbiome]], [[End-of-life care]], [[Evidence-based medicine]]

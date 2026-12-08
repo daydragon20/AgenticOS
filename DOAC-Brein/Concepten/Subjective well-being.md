@@ -18,4 +18,4 @@ afleveringen: 1
 - Gevoelens zijn als het weer; met 36 'bottom 10%'-dagen per jaar is een slechte dag statistisch normaal. Emotioneel ongemak is geen reden om je koers te veranderen. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `2:16:45`
 
 ## Verwant
-[[Focus]], [[Customer retention]], [[Credibility]], [[Market positioning]], [[Product-market fit]], [[Stakes]], [[Unscalable work]], [[Patience]], [[Value equation]], [[Parenting]], [[Relationship]], [[Incentives]], [[Artificial intelligence]], [[Long-term thinking]], [[Persuasion]]
+[[Value equation]], [[Incentives]], [[Market positioning]], [[Offer]], [[Persuasion]], [[Relationship]], [[Delegation]], [[Stakes]], [[Credibility]], [[Mental toughness]], [[Marketing]], [[Operant conditioning]], [[Unscalable work]], [[Long-term thinking]], [[Hiring]]

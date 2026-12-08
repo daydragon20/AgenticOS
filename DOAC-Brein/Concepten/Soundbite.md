@@ -20,4 +20,4 @@ afleveringen: 1
 - **Soundbites oefenen**: Laat mensen willekeurige objecten, plaatsen en dingen roepen → Bedenk voor elk een uitleg van ongeveer drie zinnen → Zorg dat het informatief, een beetje grappig en deelbaar is — [[0205 - Neil deGrasse Tyson DO THIS Every Morning To Find Happiness & Meaning In]] `58:13`
 
 ## Verwant
-[[Scientific method]], [[Curiosity]], [[Polarization]], [[Social media]], [[Life extension]], [[Emotion regulation]], [[Active listening]], [[Effective communication]], [[Wisdom]], [[Objective truth]], [[Cognitive bias]], [[Mortality]], [[Marriage]], [[Science communication]], [[Art]]
+[[Emotion regulation]], [[Meaning]], [[Scientific method]], [[Emotional intelligence]], [[Marriage]], [[Altruism]], [[Cognitive bias]], [[Curiosity]], [[Stardust]], [[Objective truth]], [[Progress]], [[Passion]], [[Effective communication]], [[Social media]], [[Polarization]]

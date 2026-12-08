@@ -13,4 +13,4 @@ afleveringen: 1
 - Stevenson zegt dat de VS onder Biden een enorm tekort draaide en beter presteerde dan het VK met 14 jaar bezuiniging; Priestley zegt dat die bezuiniging alleen in naam was, omdat de staat van 30% naar 45% van het BBP groeide. ⚠️ — [[0453 - EMERGENCY DEBATE They Lied About The Economy Recovering! Is A Financial A]] `32:07`
 
 ## Verwant
-[[Mental health]], [[Baby boomers]], [[Wealth tax]], [[Housing affordability]], [[Wealth creation]], [[Remote work]], [[Entrepreneurship]], [[Monetary policy]], [[Wealth inequality]], [[Inheritance tax]], [[Social mobility]], [[Monopoly]], [[Capital flight]], [[Middle class]], [[Personal agency]]
+[[Remote work]], [[Inflation]], [[Personal agency]], [[Technology disruption]], [[Housing affordability]], [[Middle class]], [[Economic freedom]], [[Capital flight]], [[Government spending]], [[Social mobility]], [[Wealth creation]], [[Inheritance tax]], [[Survivorship bias]], [[Baby boomers]], [[Meritocracy]]

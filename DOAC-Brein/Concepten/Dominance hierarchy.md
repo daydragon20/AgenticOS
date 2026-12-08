@@ -13,4 +13,4 @@ afleveringen: 1
 - Kinderen sorteren zich in dominantiehierarchieen, grotendeels onbewust. Een pestervaring waarbij hij zichzelf 'onder' iemand plaatste, haalde jarenlang zijn zelfvertrouwen weg en voedde later de drang om enorm en sterk te worden. — [[0384 - The Muscle Building Expert “Creatine Loading Is a Waste Of Time!”, They’r]] `1:33:22`
 
 ## Verwant
-[[Muscle memory]], [[Gratitude]], [[Training frequency]], [[Self-concept]], [[Sleep]], [[Muscle dysmorphia]], [[Muscle protein synthesis]], [[Longevity]], [[Habit]], [[Psychology of dieting]], [[Therapy]], [[Hypertrophy]], [[Weight maintenance]], [[Cognitive function]], [[Intermittent fasting]]
+[[Supplements]], [[Weight maintenance]], [[Resistance training]], [[Diet fatigue]], [[Muscle memory]], [[Training frequency]], [[Habit]], [[Trauma]], [[Neuroplasticity]], [[Gratitude]], [[Aggression]], [[Protein]], [[Training volume]], [[Muscle protein synthesis]], [[Hypertrophy]]

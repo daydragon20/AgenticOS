@@ -18,4 +18,4 @@ afleveringen: 1
 - Na zijn beroerte is sterfelijkheid een motivator: hij mediteert met de gedachte dat dit zijn laatste gedachte kan zijn, en voelt urgentie bij zijn boek. — [[0334 - The Manipulation Expert You're Being Manipulated!, Use Jealousy To Manipu]] `1:18:28`
 
 ## Verwant
-[[Schadenfreude]], [[Frenemy]], [[Stoicism]], [[Mastery]], [[Emotional regulation]], [[Shadow self]], [[Death ground strategy]], [[Strategy]], [[Mortality]], [[Plan B]], [[Reinvention]], [[Narcissism]], [[Self-awareness]], [[Emotional contagion]], [[Micro-expression]]
+[[Amor fati]], [[Purpose]], [[Death ground strategy]], [[Reinvention]], [[Frenemy]], [[Emotional contagion]], [[Emotional regulation]], [[Critical thinking]], [[Envy]], [[Micro-expression]], [[Body language]], [[Narcissism]], [[Confidence]], [[The sublime]], [[Mortality]]

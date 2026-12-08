@@ -17,4 +17,4 @@ afleveringen: 1
 - De sportpsycholoog veranderde hem niet, maar liet hem begrijpen en accepteren dat deze drift precies is wat hem maakte tot wie hij was. Hij had last van turbulentie na fouten, maar begreep waarom. — [[0206 - Jamie Carragher The Untold Story of Liverpool Legend That Pushed Himself]] `16:02`
 
 ## Verwant
-[[Management style]], [[Complacency]], [[Accountability]], [[Rumination]], [[Communication]], [[Fatherhood]], [[Imposter feelings]], [[Excuses]], [[Team culture]], [[Character]], [[Halo effect]], [[Emotional expression]], [[Fear of failure]], [[Perfectionism]], [[Resilience]]
+[[High performance low maintenance]], [[Complacency]], [[Halo effect]], [[Delegation]], [[Fear of failure]], [[Leadership]], [[Mental toughness]], [[Imposter feelings]], [[Emotional expression]], [[Excuses]], [[Character]], [[Rumination]], [[Communication]], [[Accountability]], [[Team culture]]

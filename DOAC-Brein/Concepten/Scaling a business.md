@@ -17,4 +17,4 @@ afleveringen: 1
 - Hij overcorrigeert beslissingen als een pendule: eerst anti-corporate uit angst voor dode innovatie, daarna besefte hij dat een ervaren C-suite nodig is, mits zij systemen bouwen zonder creativiteit te doden. — [[0441 - MrBeast If You Want To Be Liked, Don't Help People! I Lost Tens Of Millio]] `31:12`
 
 ## Verwant
-[[Mindset]], [[Reinvesting]], [[Philanthropy]], [[Mental health]], [[Family]], [[Gratitude]], [[Focus]], [[Virality]], [[Ethical sourcing]], [[Environment]], [[Sleep]], [[Longevity]], [[Relationships]], [[Productivity]], [[Entrepreneurship]]
+[[After-action review]], [[Productivity]], [[Purpose]], [[Experimentation]], [[Company culture]], [[Social impact]], [[Production]], [[Networking]], [[Gratitude]], [[Exercise]], [[Reinvesting]], [[Leadership]], [[Beast Games]], [[Ownership]], [[Environment]]

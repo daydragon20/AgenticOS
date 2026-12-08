@@ -18,4 +18,4 @@ afleveringen: 2
 - Verandering is beperkt mogelijk: gedetineerden zijn zelden gemotiveerd, maar cognitieve gedragstherapie kan recidive verlagen; bij lagere niveaus kunnen dagelijkse vriendelijkheidsopdrachten (compliment geven, koffie betalen) de trekken na 4 maanden verlagen. — [[0613 - Can You Spot A Psychopath In 5 Seconds The Science Of Dark Personalities]] `46:41`
 
 ## Verwant
-[[Communication]], [[Narcissism]], [[Warmth and competence]], [[Social connection]], [[Microexpression]], [[Eye contact]], [[First impression]], [[Extraversion]], [[Lie detection]], [[Thread theory]], [[Conscientiousness]], [[Oxytocin]], [[Conversation hook]], [[Active listening]], [[Leiderschap]]
+[[Social connection]], [[Warmth and competence]], [[Narcissism]], [[Communication]], [[Dopamine]], [[Humor]], [[Serotonin]], [[Oxytocin]], [[Conscientiousness]], [[Seks & aantrekking]], [[Contempt]], [[Priming]], [[Conversation hook]], [[Neuroticism]], [[Lifestyle checklist in dating]]

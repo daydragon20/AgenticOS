@@ -113,4 +113,4 @@ afleveringen: 27
 - **Delegeren van planning met kwaliteitscheck**: Vraag het team een plan te maken en te verdedigen. → Beoordeel waar het plan staat: 80 procent, laat staan; 70 procent, stel een bijsturende vraag; 20 procent, stel enkele vragen en laat opnieuw bouwen. → Gebruik de tijd om vooruit en naar buiten te kijken (vervolgacties, inlichtingen, andere eenheden). → Blijf coachen zodat ze zelf steeds betere plannen maken. — [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]] `27:02`
 
 ## Verwant
-[[Work-life balance]], [[Leadership]], [[Resilience]], [[Entrepreneurship]], [[Parenting]], [[Purpose]], [[Imposter syndrome]], [[Mental health]], [[Relationships]], [[Communication]], [[Trauma]], [[Self-awareness]], [[Focus]], [[Hiring]], [[Innovation]]
+[[Work-life balance]], [[Leadership]], [[Resilience]], [[Entrepreneurship]], [[Purpose]], [[Parenting]], [[Imposter syndrome]], [[Trauma]], [[Communication]], [[Mental health]], [[Self-awareness]], [[Relationships]], [[Hiring]], [[Focus]], [[Innovation]]

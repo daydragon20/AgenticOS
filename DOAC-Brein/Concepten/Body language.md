@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 14
+afleveringen: 15
 ---
 # Body language
 
-*Komt voor in 14 aflevering(en).*
+*Komt voor in 15 aflevering(en).*
 
 ## Hoe gasten het zien
 - Onze oudste taal, ingebakken in onze hersenen; woorden kunnen liegen, lichaam en stem veel minder. — [[0232 - Robert Greene How To Seduce Anyone, Build Confidence & Become Powerful]]
@@ -57,6 +57,7 @@ afleveringen: 14
 - **Wijs met de hele hand in verticale stand in plaats van met je vinger.** — Het straalt gezag uit zonder agressie. — [[0463 - Former FBI Agent If They Do This Please RUN! Narcissists Favourite Trick]] `1:07:59`
 - **Gebruik je handen: spreid vingers voor belang en zorg dat gebaren bij je boodschap passen.** — Handen versterken de boodschap en worden door het brein gelezen. — [[0463 - Former FBI Agent If They Do This Please RUN! Narcissists Favourite Trick]] `1:36:16`
 - **Loop snel op iemand af en ga gelijktijdig zitten om te laten zien dat de ander ertoe doet.** — Snelheid van handelen laat zien hoeveel mensen voor je betekenen. — [[0463 - Former FBI Agent If They Do This Please RUN! Narcissists Favourite Trick]] `1:40:28`
+- **Gebruik open handen en gebaren, en geef extra energie op camera.** — Verborgen handen lijken onbetrouwbaar; de camera zuigt ongeveer 25% van je energie op. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `1:19:07`
 - **Gebruik open lichaamstaal en oogcontact als je iemand wilt ontmoeten.** — Dat signaleert openheid zonder opdringerig te zijn. — [[0633 - How Did Jensen Huang Fall For A Chinese Spy]] `1:20:01`
 
 ## Inzichten
@@ -126,6 +127,7 @@ afleveringen: 14
 - Wie een probleem echt heeft opgelost, vertelt het met detail en emotie (zwaartekracht tartend gedrag); wie het verhaal alleen navertelt, kent de emotie niet. Zo kun je in interviews zien wie echt iets heeft opgelost. — [[0463 - Former FBI Agent If They Do This Please RUN! Narcissists Favourite Trick]] `1:24:17`
 - Handen met gespreide vingers tonen belang en zelfvertrouwen; bij angst komen de vingers samen en bij sterke angst gaan de duimen naar binnen, wat in onderhandelingen veel prijsgeeft. — [[0463 - Former FBI Agent If They Do This Please RUN! Narcissists Favourite Trick]] `1:36:16`
 - Gaan zitten terwijl de ander nog staat of je blijft staan als de gast zit, plaatst je boven hem en is in onderhandelingen contra-indicerend; ga gelijktijdig zitten. — [[0463 - Former FBI Agent If They Do This Please RUN! Narcissists Favourite Trick]] `1:42:03`
+- Zichtbare, open handen en illustrerend gebaar maken je betrouwbaar en boeiend; verborgen handen (zoals zitten op je handen) worden gelezen als bedrog. De camera zuigt ongeveer 25% van je energie weg, dus op video moet je meer energie tonen. ⚠️ — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `1:19:07`
 - Naast vermomming (pruiken, make-up, kleding) gebruikt de agent mirroring: woorden, stem, houding en zelfs ademhaling overnemen om verbondenheid te creëren; het is bij Alya geautomatiseerd. — [[0633 - How Did Jensen Huang Fall For A Chinese Spy]] `1:11:44`
 - Aantrekkingssignalen in de agententraining: open lichaam (niet met je rug naar het doelwit of een barrière voor je), ontspannen schouders, onbedekte nek en polsen (kwetsbaarheid), haar aanraken, benen niet gekruist en oogcontact dat afwisselt tussen kijken, wegkijken en naar de lippen. — [[0633 - How Did Jensen Huang Fall For A Chinese Spy]] `1:20:01`
 
@@ -141,4 +143,4 @@ afleveringen: 14
 - **Oogcontact-driehoek**: Kijk een paar seconden naar het doelwit. → Kijk naar beneden, alsof je verlegen bent. → Kijk even weg en raak je lippen of wang aan. → Kijk weer naar het doelwit en dan naar zijn lippen en glimlach. → Herhaal in een driehoek. — [[0633 - How Did Jensen Huang Fall For A Chinese Spy]] `1:21:34`
 
 ## Verwant
-[[Communication]], [[Confidence]], [[Resilience]], [[Narcissism]], [[Leadership]], [[Parenting]], [[Boundaries]], [[Vulnerability]], [[Negotiation]], [[Eye contact]], [[Active listening]], [[Gratitude]], [[Dating]], [[Relationships]], [[Loneliness]]
+[[Communication]], [[Confidence]], [[Resilience]], [[Leadership]], [[Boundaries]], [[Narcissism]], [[Parenting]], [[Relationships]], [[Vulnerability]], [[Negotiation]], [[Active listening]], [[Eye contact]], [[Career]], [[Friendship]], [[Gratitude]]

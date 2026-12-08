@@ -30,4 +30,4 @@ afleveringen: 2
 - Voor beide seksen even gewenst: vriendelijkheid en intelligentie. Sekse-specifiek: vrouwen zoeken status bij mannen, mannen zoeken fysieke schoonheid en jeugdigheid bij vrouwen, in elke bekende cultuur. — [[0383 - The Cancelled Professor Husbands Are More Dangerous Than You Think! Men A]] `1:22:22`
 
 ## Verwant
-[[Assortative mating]], [[Golden mean]], [[Authenticity]], [[Premium effect]], [[Limerence]], [[Metacognition]], [[Habit formation]], [[Dating apps]], [[Intergenerational trauma]], [[Dark tetrad]], [[Therapy]], [[Conflict resolution]], [[Attachment style]], [[Active listening]], [[Self-actualization]]
+[[Golden mean]], [[Assortative mating]], [[Attachment style]], [[Metacognition]], [[Dating apps]], [[Emotional intelligence]], [[Limerence]], [[Contempt]], [[Self-acceptance]], [[Marriage]], [[Self-esteem]], [[Authenticity]], [[Psychological well-being]], [[Neuroticism]], [[Hypergamy]]

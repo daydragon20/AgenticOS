@@ -16,4 +16,4 @@ afleveringen: 1
 - Mo's model Be-Learn-Do: we kijken naar problemen en springen naar actie (masculien); goed doen komt voort uit zijn (bewustzijn) en leren. Alleen al weten wat je moet verbeteren is een derde van het werk. — [[0144 - Happiness Expert Returns Retrain Your Brain For Maximum Happiness Mo Gawd]] `1:12:32`
 
 ## Verwant
-[[Mindset]], [[Gratitude]], [[Safety]], [[Relationships]], [[Observation]], [[Time]], [[Dating market]], [[Conditioning]], [[Compartment model]], [[Meditation]], [[Sacrifice]], [[Self-love]], [[Ego]], [[Equilibrium]], [[Negativity bias]]
+[[Observation]], [[Sacrifice]], [[Neuroplasticity]], [[Gratitude]], [[Attachment]], [[Compartment model]], [[Meditation]], [[Paradoxical thinking]], [[Work-life balance]], [[Seasons of life]], [[Negativity bias]], [[Time]], [[Ego]], [[Feminine and masculine energy]], [[Grief]]

@@ -14,4 +14,4 @@ afleveringen: 1
 - Een lokale sjamaan zei dat de geoglyfen door voorouders voor sjamanistische bijeenkomsten werden gemaakt. Hancock stelt dat alle beschavingen uit sjamanisme voortkwamen: het gebruik van veranderde bewustzijnstoestanden voor directe toegang tot andere werkelijkheden. ⚠️ — [[0588 - Archaeology WARNING They Secretly Found Antarctica 300 Years Before Us -]] `1:08:26`
 
 ## Verwant
-[[Lost civilization]], [[Precession of the equinoxes]], [[Nationalism]], [[Outsider]], [[Science]], [[Ancient maps]], [[Consciousness]], [[Younger Dryas]], [[Mortality]], [[Ayahuasca]], [[Hubris]], [[Great Pyramid of Giza]], [[Existential risk]], [[Shamanism]], [[Marriage]]
+[[Ayahuasca]], [[Psychedelics]], [[Younger Dryas impact hypothesis]], [[Outsider]], [[Lost civilization]], [[DMT]], [[Critical thinking]], [[Terra preta]], [[Marriage]], [[Precession of the equinoxes]], [[Flood myth]], [[Nationalism]], [[Grief]], [[Mortality]], [[Göbekli Tepe]]

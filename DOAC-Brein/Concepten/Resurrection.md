@@ -16,4 +16,4 @@ afleveringen: 1
 - Jodendom, islam en christendom zijn het oneens over Jezus: gestorven maar niet opgestaan, niet gestorven, of beide. Die drie kunnen niet tegelijk waar zijn. — [[0586 - Christian Apologist The Truth About Christianity (And Why Atheism Is Fadi]] `01:01:03`
 
 ## Verwant
-[[Reductionism]], [[Atheism]], [[Meaning of life]], [[Totalitarianism]], [[Grace]], [[Hell]], [[Forgiveness]], [[Narrow AI]], [[Transhumanism]], [[Religion]], [[Agnosticism]], [[Trauma & rouw]], [[Mathematics]], [[Consciousness]], [[Artificial general intelligence]]
+[[Job displacement]], [[Technologie & AI]], [[Creativity]], [[Image of God]], [[Brain hemispheres]], [[Evidence-based trust]], [[Grace]], [[Forgiveness]], [[Transhumanism]], [[Moral law]], [[Trauma & rouw]], [[Narrow AI]], [[Reductionism]], [[Atheism]], [[Artificial general intelligence]]

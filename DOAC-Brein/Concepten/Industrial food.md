@@ -18,4 +18,4 @@ afleveringen: 1
 - Voorouders kauwden uren per dag op taai voedsel; zacht eten geeft te weinig kauwbelasting, waardoor skelet en spieren van het gezicht minder groeien. — [[0279 - The Breathing Expert Breathing Through Your Mouth Can Cause ADHD, Diabete]] `41:16`
 
 ## Verwant
-[[Heart rate variability]], [[Diabetes]], [[Sympathetic nervous system]], [[Diaphragm]], [[Sleep]], [[Parasympathetic nervous system]], [[Lung capacity]], [[Longevity]], [[ADHD]], [[Cognitive performance]], [[Hyperventilation]], [[Carbon dioxide]], [[BOLT score]], [[Vagus nerve]], [[CO2 tolerance]]
+[[Breathwork]], [[Autoimmune disease]], [[Diaphragm]], [[Asthma]], [[Email apnea]], [[Cognitive performance]], [[CO2 tolerance]], [[Sympathetic nervous system]], [[Diaphragmatic breathing]], [[ADHD]], [[Nasal breathing]], [[Mouth breathing]], [[Carbon dioxide]], [[BOLT score]], [[Longevity]]

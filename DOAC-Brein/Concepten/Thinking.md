@@ -12,4 +12,4 @@ afleveringen: 1
 - Comedians denken als detectives achterwaarts: hoe is deze situatie ontstaan, in plaats van wat is het volgende. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `01:19:01`
 
 ## Verwant
-[[Authenticity]], [[Novelty]], [[Skin]], [[Agency]], [[Youth]], [[Entrepreneurship]], [[Communication]], [[Regret]], [[Community]], [[Anxiety]], [[Alcohol]], [[Self-image]], [[Creativity]], [[Career]], [[Loneliness]]
+[[Dopamine]], [[Creativity]], [[Career]], [[Lifespan]], [[Mindfulness]], [[Public speaking]], [[Rejection]], [[Focus]], [[Failure]], [[Artificial intelligence]], [[Nuclear energy]], [[Cancel culture]], [[Resilience]], [[Hedonic treadmill]], [[Systems vs goals]]

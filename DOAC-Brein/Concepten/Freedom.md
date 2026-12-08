@@ -25,4 +25,4 @@ afleveringen: 5
 - Hij gaf geld op voor vrijheid en kreeg het later terug: voor één gevecht tegen Tyson Fury verdiende hij meer dan in zijn hele UFC-loopbaan. Hij zegt dat vrijheid niet gratis is. — [[0374 - Francis Ngannou Breaks Down Sharing Heartbreaking Story I Don't Know The]] `01:31:00`
 
 ## Verwant
-[[Exercise]], [[Grief]], [[Resilience]], [[Purpose]], [[Sleep]], [[Masculinity]], [[Leadership]], [[Gratitude]], [[Authenticity]], [[Mental health]], [[Privacy]], [[Empathy]], [[Overjustification effect]], [[Communication]], [[Trauma]]
+[[Purpose]], [[Grief]], [[Resilience]], [[Exercise]], [[Leadership]], [[Masculinity]], [[Sleep]], [[Gratitude]], [[Anger]], [[Alcohol]], [[Trauma]], [[Authenticity]], [[Empathy]], [[Boundaries]], [[Parenting]]

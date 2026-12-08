@@ -16,4 +16,4 @@ afleveringen: 1
 - In een voorlopige studie bij professionele honkballers verbeterde al 5 dagen met één uur extra slaap (6 naar 7, of 7 naar 8 uur) cognitieve reactietijd en verwerkingssnelheid ten opzichte van collega's die normaal sliepen. — [[0373 - The Woman Who Helps Athletes Sleep Stop Having Showers Just Before Bed! N]] `47:20`
 
 ## Verwant
-[[Sleep and nutrition]], [[Deep sleep]], [[Sleep]], [[Jet lag]], [[Parasympathetic nervous system]], [[Appetite hormones]], [[Circadian rhythm]], [[Sleep inertia]], [[Emotional regulation]], [[Sleep debt]], [[Power nap]], [[Nappuccino]], [[Decision making]], [[Alcohol]], [[Caffeine]]
+[[Alcohol]], [[Sleep environment]], [[Racing mind]], [[Deep sleep]], [[Sleep inertia]], [[Emotional regulation]], [[Sleep and nutrition]], [[Chronotype]], [[Appetite hormones]], [[Memory consolidation]], [[Sleep hygiene]], [[Sleep extension]], [[Jet lag]], [[Nappuccino]], [[Sleep debt]]

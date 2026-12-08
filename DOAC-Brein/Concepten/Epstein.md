@@ -14,4 +14,4 @@ afleveringen: 1
 - Hij suggereert dat Epstein en Robert Maxwell (Pergamon Press) wetenschap probeerden te controleren of te monitoren, en dat wetenschappelijke publicatie als beheersmechanisme werkte; hij zegt zelf dat hij het niet zeker weet. ⚠️ — [[0493 - Eric Weinstein (Ex-Harvard Physicist) The Collapse Has Already Started! J]] `02:06:40`
 
 ## Verwant
-[[Nuclear weapons]], [[Family]], [[Hybrid warfare]], [[Elon Musk]], [[Negotiation]], [[Space colonisation]], [[Legacy]], [[Physics]], [[Religion]], [[AI complementarity]], [[Proximate versus ultimate]], [[Restricted data]], [[Extra dimensions]], [[Lagrangian]], [[Artificial intelligence]]
+[[Space colonisation]], [[Career]], [[Optimization]], [[Physics]], [[Hybrid warfare]], [[Peer review]], [[Negotiation]], [[Creativiteit]], [[Lagrangian]], [[Elon Musk]], [[Family]], [[Restricted data]], [[Covert influence operation]], [[Extra dimensions]], [[Nuclear weapons]]

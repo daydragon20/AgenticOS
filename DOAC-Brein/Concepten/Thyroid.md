@@ -20,4 +20,4 @@ afleveringen: 3
 - Te lang te weinig koolhydraten of calorieën remt de schildklier: koude handen, zeer zware menstruatie, haaruitval en het uitvallen van het buitenste derde deel van de wenkbrauw zijn signalen. Haar valt als eerste, want het is voor overleving onnodig. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `22:26`
 
 ## Verwant
-[[Sleep]], [[Intermittent fasting]], [[Cortisol]], [[Insulin resistance]], [[Continuous glucose monitor]], [[Gut microbiome]], [[Estrogen]], [[Menstrual cycle]], [[Alcohol]], [[Protein]], [[Ketogenic diet]], [[Strength training]], [[Vitamin D]], [[Menopause]], [[Hormone replacement therapy]]
+[[Insulin resistance]], [[Cortisol]], [[Sleep]], [[Intermittent fasting]], [[Menstrual cycle]], [[Alcohol]], [[Protein]], [[Estrogen]], [[Gut microbiome]], [[Ketogenic diet]], [[Continuous glucose monitor]], [[Strength training]], [[Hormone replacement therapy]], [[Vitamin D]], [[Menopause]]

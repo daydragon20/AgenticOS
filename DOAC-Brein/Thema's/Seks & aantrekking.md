@@ -3,14 +3,15 @@ type: thema
 ---
 # Seks & aantrekking
 
-43 afleveringen.
+44 afleveringen.
 
 ## Kernconcepten
-[[Pornography]], [[Communication]], [[Loneliness]], [[Infidelity]], [[Attachment style]], [[Resilience]], [[Marriage]], [[Testosterone]], [[Monogamy]], [[Dating apps]], [[Dopamine]], [[Sleep]], [[Intimacy]], [[Vulnerability]], [[Narcissism]], [[Hypergamy]], [[Oxytocin]], [[Grief]], [[Novelty]], [[Self-esteem]], [[Gratitude]], [[Social connection]], [[Paradox of choice]], [[Empathy]], [[Responsive desire]], [[Menopause]], [[Cortisol]], [[Erectile dysfunction]], [[Alcohol]], [[Gender roles]], [[Acceptance]], [[Mindfulness]], [[Sex education]], [[Identity]], [[Trauma]], [[Conflict resolution]], [[Orgasm gap]], [[Artificial intelligence]], [[Estrogen]], [[Masculinity]]
+[[Pornography]], [[Communication]], [[Loneliness]], [[Infidelity]], [[Attachment style]], [[Resilience]], [[Marriage]], [[Testosterone]], [[Sleep]], [[Monogamy]], [[Dating apps]], [[Dopamine]], [[Intimacy]], [[Vulnerability]], [[Narcissism]], [[Menopause]], [[Cortisol]], [[Hypergamy]], [[Oxytocin]], [[Grief]], [[Novelty]], [[Self-esteem]], [[Gratitude]], [[Social connection]], [[Paradox of choice]], [[Empathy]], [[Responsive desire]], [[Estrogen]], [[Erectile dysfunction]], [[Alcohol]], [[Gender roles]], [[Acceptance]], [[Mindfulness]], [[Sex education]], [[Identity]], [[Trauma]], [[Conflict resolution]], [[Orgasm gap]], [[Artificial intelligence]], [[Progesterone]]
 
 ## Afleveringen
 - [[0633 - How Did Jensen Huang Fall For A Chinese Spy]]
 - [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]]
+- [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]]
 - [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]]
 - [[0485 - THE FEMINISM DEBATE Is Feminism Betraying Women The Hidden Risk Of Casual]]
 - [[0482 - The Sex Expert (Esther Perel) The Relationship Crisis No One Talks About]]

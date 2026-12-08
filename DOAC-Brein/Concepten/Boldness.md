@@ -19,4 +19,4 @@ afleveringen: 1
 - Wie vraagt in onderhandelingen moet hoog vragen en het overtuigend zeggen: schuchter vragen levert minder op. — [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]] `2:34:35`
 
 ## Verwant
-[[Delayed gratification]], [[Attribution bias]], [[Gratitude]], [[Skill acquisition]], [[Mental health]], [[Focus]], [[Addiction]], [[Negotiation]], [[Optimism]], [[Tribalism]], [[Vulnerability]], [[Groupthink]], [[Social skills]], [[Social media]], [[Power]]
+[[Groupthink]], [[Dopamine]], [[Manipulation]], [[Creativity]], [[Vulnerability]], [[Purpose]], [[Career change]], [[Human stupidity]], [[Health]], [[Testosterone]], [[Fear of success]], [[Adventure]], [[Revenge]], [[Career]], [[Skill acquisition]]

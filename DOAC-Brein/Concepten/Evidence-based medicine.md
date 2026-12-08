@@ -19,4 +19,4 @@ afleveringen: 1
 - Hype loopt voor op bewijs; in de geneeskunde zijn shortcuts (noodgoedkeuring) bij dodelijke ziekten wel bewust afgewogen. — [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]] `1:06:41`
 
 ## Verwant
-[[Homeostasis]], [[Advance care planning]], [[Addiction]], [[Marketing claims]], [[Sleep]], [[Empathy]], [[Longevity]], [[Vaping]], [[Social media]], [[Calorie balance]], [[Gut microbiome]], [[Fiber]], [[Animal studies]], [[Genetic testing]], [[Trust in science]]
+[[Supplements]], [[Homeostasis]], [[Burden of proof]], [[Shared decision making]], [[Depression]], [[Trauma]], [[Medication side effects]], [[Advance care planning]], [[Relationship]], [[Mental health stigma]], [[Loneliness]], [[Gut microbiome]], [[End-of-life care]], [[Empathy]], [[Ultra-processed food]]

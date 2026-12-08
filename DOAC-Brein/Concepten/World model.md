@@ -14,4 +14,4 @@ afleveringen: 1
 - Mensen hebben waarschijnlijk een aangeboren fysieke intuïtie door evolutie; we zijn geen blanco lei. — [[0607 - Are We Living In A Simulation The Physics That Proves We Might Be]] `1:46:08`
 
 ## Verwant
-[[String theory]], [[Time travel]], [[Meaning of life]], [[Wormhole]], [[Longevity]], [[Multiverse]], [[Religion]], [[Big Bang]], [[Time perspective]], [[Free will]], [[Veganism]], [[Cosmic microwave background]], [[Entropy]], [[Simulation hypothesis]], [[Consciousness]]
+[[Creativity]], [[Veganism]], [[String theory]], [[Longevity]], [[Cosmic microwave background]], [[Denial of death]], [[Extraterrestrial life]], [[Big Bang]], [[Time travel]], [[Free will]], [[Recursive self-improvement]], [[Meaning of life]], [[Artificial intelligence]], [[Time perspective]], [[Existential anxiety]]

@@ -51,4 +51,4 @@ afleveringen: 4
 - Hersenspoelformule voor jezelf: focus, emotie, agitatie, herhaling (FEAR): zorg dat het doel zichtbaar en emotioneel is, verstoor je omgeving zodat het brein niet terugvalt op oude scripts, en herhaal de blootstelling. ⚠️ — [[0421 - The Leading Body Language & Behaviour Expert Manipulation Tricks The Mili]] `1:44:13`
 
 ## Verwant
-[[Dopamine]], [[Mental health]], [[Attachment style]], [[Childhood trauma]], [[Depression]], [[Novelty]], [[Cholesterol]], [[Mediterranean diet]], [[Sleep]], [[Nutrient density]], [[Circadian rhythm]], [[Gut microbiome]], [[Visceral fat]], [[Bliss point]], [[Added sugar]]
+[[Dopamine]], [[Attachment style]], [[Depression]], [[Childhood trauma]], [[Mental health]], [[Novelty]], [[Visceral fat]], [[Neuroplasticity]], [[Bliss point]], [[Insulin resistance]], [[Protein]], [[Added sugar]], [[Chronic stress]], [[Gut microbiome]], [[Norepinephrine]]

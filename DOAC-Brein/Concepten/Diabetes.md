@@ -27,4 +27,4 @@ afleveringen: 3
 - Type 3 diabetes: bij dementie neemt de energieopname van de hersenen af en glucose kan er moeilijker in; alles wat energiestroom remt (veel suiker, diabetes, inactiviteit) verhoogt het risico. ⚠️ — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]] `1:05:41`
 
 ## Verwant
-[[Sleep]], [[Stress]], [[Exercise]], [[Heart rate variability]], [[Sympathetic nervous system]], [[Diaphragm]], [[Parasympathetic nervous system]], [[Lung capacity]], [[Longevity]], [[ADHD]], [[Industrial food]], [[Cognitive performance]], [[Hyperventilation]], [[Carbon dioxide]], [[BOLT score]]
+[[Sleep]], [[Stress]], [[Exercise]], [[Breathwork]], [[Autoimmune disease]], [[Diaphragm]], [[Asthma]], [[Email apnea]], [[Cognitive performance]], [[CO2 tolerance]], [[Industrial food]], [[Sympathetic nervous system]], [[Diaphragmatic breathing]], [[ADHD]], [[Nasal breathing]]

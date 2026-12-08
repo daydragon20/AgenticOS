@@ -24,4 +24,4 @@ afleveringen: 3
 - Aanpak van klimaat hoort pragmatisch, niet religieus; zich vastlijmen aan wegen of soep op schilderijen gooien stopt klimaatverandering niet. — [[0387 - The Anti-Woke Expert “USA & UK Are Brainwashed!”]] `1:53:28`
 
 ## Verwant
-[[Social media]], [[Parenting]], [[Loneliness]], [[Human connection]], [[Hope]], [[AGI]], [[Universal basic income]], [[Abundance mindset]], [[Ethics]], [[Detachment]], [[Control problem]], [[Singularity]], [[Job displacement]], [[Artificial intelligence]], [[Emergency]]
+[[Loneliness]], [[Parenting]], [[Social media]], [[Detachment]], [[Job displacement]], [[Creativity]], [[Singularity]], [[Prisoner's dilemma]], [[Hope]], [[Universal basic income]], [[AGI]], [[Cybersecurity]], [[Emergency]], [[Abundance mindset]], [[Control problem]]

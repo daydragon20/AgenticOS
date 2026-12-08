@@ -51,4 +51,4 @@ afleveringen: 9
 - **Leren grappig te zijn**: Volg een improvcursus. → Zoek een grappige persoon met jouw stijl en bestudeer zijn grappen. → Tel interviews waar elke 30-60 seconden gelachen wordt. → Gebruik de regel van drie met een vreemde derde. → Wees een goede passagier: lach, bonk op tafel. → Ontwikkel enkele terugkerende grappen. — [[0460 - NEW Body Language Expert When You Do This You Look like A Loser...(Sorry]] `1:16:11`
 
 ## Verwant
-[[Grief]], [[Self-esteem]], [[Gratitude]], [[Therapy]], [[Anxiety]], [[Creativity]], [[Addiction]], [[Forgiveness]], [[Resilience]], [[Communication]], [[Purpose]], [[Leadership]], [[Persistence]], [[Social media]], [[Parenting]]
+[[Self-esteem]], [[Grief]], [[Creativity]], [[Gratitude]], [[Anxiety]], [[Therapy]], [[Forgiveness]], [[Addiction]], [[Resilience]], [[Purpose]], [[Leadership]], [[Communication]], [[Dopamine]], [[Parenting]], [[Social media]]

@@ -19,4 +19,4 @@ afleveringen: 1
 - Sympathieke mensen verdienen meer, krijgen meer promoties en hebben meer vrienden op werk; minder gelegenheden om je sympathie te tonen kost dus carriere. — [[0414 - The Body Language Expert Stop Using This, It’s Making People Dislike You,]] `2:21:27`
 
 ## Verwant
-[[Mindset]], [[Conversation]], [[Levels of intimacy]], [[Resting face]], [[Nonverbal bridge]], [[Dating]], [[Ambivalent relationship]], [[Vulnerability]], [[Habit]], [[Eye contact]], [[Lie detection]], [[Public speaking]], [[First impression]], [[Pygmalion effect]], [[Amygdala]]
+[[Resting face]], [[Cue cycle]], [[Vulnerability]], [[Weak ties]], [[Friendship]], [[Facial feedback]], [[Habit]], [[Nonverbal bridge]], [[Emotional contagion]], [[Career]], [[Levels of intimacy]], [[Proxemics]], [[Priming]], [[Ambiversion]], [[Question inflection]]

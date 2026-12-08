@@ -14,4 +14,4 @@ afleveringen: 1
 - Wie zich dwingt tot optimaal efficiënt zijn, doet dat vaak vanuit zelfwaardering: alsof je je bestaan moet rechtvaardigen met output. Omdat geen enkel niveau van output ooit het 'genoeg'-punt is, is het een eindeloze tredmolen. — [[0125 - How To Finally Stop Procrastinating Oliver Burkeman]] `21:49`
 
 ## Verwant
-[[Fixed mindset]], [[Radical incrementalism]], [[Addiction to speed]], [[Focus]], [[Ambition]], [[Discomfort tolerance]], [[Procrastination]], [[Self-worth]], [[Enoughness]], [[Displacement activity]], [[Positive thinking]], [[Productivity]], [[Time management]], [[Patience]], [[Impostor syndrome]]
+[[Finitude]], [[Productivity]], [[Radical incrementalism]], [[Meaning]], [[Positive thinking]], [[Prioritisation]], [[Procrastination]], [[Cosmic insignificance]], [[Enoughness]], [[Discomfort tolerance]], [[Opportunity cost]], [[Ambition]], [[Passion]], [[Middling priorities]], [[Self-worth]]

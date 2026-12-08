@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 47
+afleveringen: 49
 ---
 # Alcohol
 
-*Komt voor in 47 aflevering(en).*
+*Komt voor in 49 aflevering(en).*
 
 ## Hoe gasten het zien
 - Volgens de bekende schadeschaal van David Nutt de schadelijkste drug voor jou en anderen; Angermayer heeft nooit gedronken. — [[0073 - A Billionaire’s Guide To Healing Your Mind And Extending Your Life - Chri]]
@@ -43,6 +43,7 @@ afleveringen: 47
 - Ethanol is bij geen enkele dosis gezond, maar bij zeer lage hoeveelheden nauwelijks toxisch. — [[0459 - Anti-Aging Expert (Peter Attia) Anti-aging Cure No One Talks About! 50% C]]
 - Een universeel gif voor brein, lever en hart; niet het alcohol maar de polyphenolen in rode wijn zijn mogelijk nuttig. — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]]
 - Alcohol als zelfmedicatie, met een familiegeschiedenis van alcoholisme. — [[0496 - Gavin Newsom, The Next President Of The US America's At Breaking Point &]]
+- Hij dronk veel in de bandjaren en had een zware nacht na het nieuws over zijn moeders ziekte, maar gebruikt het niet als vaste uitweg. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]]
 - Ethanol is een toxine dat energie kost om af te breken en geeft dus geen energie. — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]]
 - Neurotoxisch; elke consumptie is waarschijnlijk niet goed voor de hersenen. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]]
 
@@ -169,6 +170,7 @@ afleveringen: 47
 - Alcohol maakt voorspellingen slordiger en je neemt minder voorspellingsfouten op, dus leer je niet bij en is je gedrag minder goed afgestemd op de situatie. Ze zegt zelf dat ze geen expert is in het alcoholmetabolisme en extrapoleert; effecten verschillen per context. ⚠️ — [[0462 - Top Neuroscientist Anxiety Is A Predictive Error In The Brain! Heres The]] `1:39:41`
 - Alcohol is een universeel gif voor brein, lever en hart. De mogelijke voordelen van rode wijn komen van de polyphenolen (resveratrol), niet van de alcohol. Incidenteel drinken is herstelbaar, chronisch drinken breekt de verdediging. — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]] `21:24`
 - Als jonge burgemeester ontbrak emotionele volwassenheid: scheiding, verlies van zijn moeder, drinken en een buitenechtelijke relatie. Een vriendin dwong hem de rol van burgemeester ook echt te spelen. — [[0496 - Gavin Newsom, The Next President Of The US America's At Breaking Point &]] `43:25`
+- Voor APOE4-dragers is er volgens Patrick geen veilige hoeveelheid alcohol met het oog op dementie. Ook hoofdletsel (voetbal, MMA, boxen) is riskant omdat dragers hersenschade slechter herstellen; het risico kan tot 10x oplopen. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `52:21`
 - Alcohol geeft geen energie maar kost energie, want de lever moet het afbreken; in een stofwisselingskamer stijgt het energieverbruik na drinken. Ook pesticiden, parasieten en infecties kosten energie. — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]] `55:50`
 - Hij stopte met drinken op zijn 21e omdat hij vond dat hij zijn ambities niet kon halen met alcohol en zag hoe drank familieleden beperkte. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `04:07`
 - Het idee van een gezonde U-curve voor alcohol (één tot twee glazen) is achterhaald: elke alcohol is waarschijnlijk niet goed voor de hersenen; het is direct toxisch voor neuronen en polariseert microglia naar destructief. Polyfenolen kun je beter uit koffie en olijfolie halen. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `1:05:11`
@@ -179,4 +181,4 @@ afleveringen: 47
 - **Eerste date zonder drank**: Stel voor om iets te doen met beweging of kort: zwemmen, wandelen, ijs of koffie. → Houd het op 20 tot 30 minuten. → Zie meerdere mensen per week in plaats van één avond zwaar drinken. → Gebruik de activiteit om gesprekken minder op een interview te laten lijken (lopen of in de auto). — [[0174 - James Smith Become Confident In 100 Minutes]] `47:27`
 
 ## Verwant
-[[Sleep]], [[Trauma]], [[Parenting]], [[Exercise]], [[Happiness]], [[Loneliness]], [[Anxiety]], [[Resilience]], [[Insulin resistance]], [[Mental health]], [[Communication]], [[Depression]], [[Social media]], [[Purpose]], [[Creativity]]
+[[Sleep]], [[Trauma]], [[Exercise]], [[Parenting]], [[Happiness]], [[Resilience]], [[Anxiety]], [[Loneliness]], [[Insulin resistance]], [[Mental health]], [[Depression]], [[Purpose]], [[Grief]], [[Communication]], [[Social media]]

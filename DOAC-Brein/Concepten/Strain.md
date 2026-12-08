@@ -19,4 +19,4 @@ afleveringen: 1
 - **Strain afstemmen op Recovery**: Kijk 's ochtends naar je recovery-score → Bij laag herstel (rond 50%): doe rust, wandel of een strain rond 10 → Bij hoog herstel (rond 75% of meer): ga hard, strain 16-18 → Vermijd dagelijks hoge strain tenzij je professioneel en extreem goed hersteld bent → Varieer de strain over de week — [[0189 - Whoop Founder How I Built A $3.6 BILLION Company & BEAT Apple! Will Ahmed]] `58:57`
 
 ## Verwant
-[[Behavior change]], [[Gratitude]], [[Heart rate variability]], [[Board of directors]], [[Focus]], [[Customer feedback]], [[Blue light]], [[Brand identity]], [[Sleep]], [[Subscription model]], [[Longevity]], [[Overtraining]], [[Humility]], [[Respiratory rate]], [[Product-market fit]]
+[[Supplements]], [[Dopamine]], [[Breathwork]], [[Alcohol]], [[Team]], [[Athlete endorsement]], [[Productivity]], [[Customer feedback]], [[Behavior change]], [[Company culture]], [[Overtraining]], [[Networking]], [[Gratitude]], [[Cold exposure]], [[Co-founder]]

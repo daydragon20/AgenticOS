@@ -20,4 +20,4 @@ afleveringen: 2
 - **Trapsgewijze behandeling van erectiestoornis**: Leefstijl (voeding, beweging, slaap, stress) en screening op hart en diabetes → Pillen (PDE5-remmers, eventueel dagelijks) → Penisinjecties en vacuumpomp → Regeneratieve therapie (schokgolf, stamcellen) in onderzoek → Penisprothese als laatste optie — [[0427 - Sex & Infertility Expert You Need To Grow Your Sex Span! This Is Killing]] `1:30:35`
 
 ## Verwant
-[[Sleep]], [[VO2 max]], [[Heart rate variability]], [[NAD]], [[People pleasing]], [[Longevity]], [[Parenting]], [[Nocturnal erection]], [[Polyphenol]], [[Blueprint]], [[Air quality]], [[Self-deception]], [[Psychedelics]], [[Follistatin]], [[Biological age]]
+[[Sleep]], [[Measurement]], [[Psychedelics]], [[Hair loss]], [[Oxidized LDL]], [[Extra virgin olive oil]], [[Priming]], [[Nocturnal erection]], [[Longevity]], [[Superintelligence]], [[NAD]], [[Parenting]], [[Discipline]], [[Social norms]], [[Heart rate variability]]

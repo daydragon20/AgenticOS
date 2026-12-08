@@ -24,4 +24,4 @@ afleveringen: 3
 - **Blueprint dagritme**: Drink 's ochtends als eerste de 'Green Giant'-drank → Neem ongeveer 60 pillen → Train een uur → Eet 'super veggie' (broccoli, bloemkool, zwarte linzen, knoflook, gember, hennepzaad, olijfolie, donkere chocolade, maitake) → Wacht een uur, eet nutty pudding (macadamia, lijnzaad, zonnebloem, granaatappelsap, bessen, erwteneiwit) → Wacht nog een uur en eet de derde maaltijd (o.a. 3 eetlepels olijfolie, avocado) → Klaar voor de dag om 11:00; ongeveer 2.250 kcal; naar bed om 20:30 — [[0269 - The Man That’s Ageing Backwards “I Use My Son’s Blood To Reverse My Age!]] `1:14:21`
 
 ## Verwant
-[[Sleep]], [[Alcohol]], [[Cancer]], [[Ketogenic diet]], [[Sugar]], [[Heart rate variability]], [[Voeding]], [[NAD]], [[Longevity]], [[Habit]], [[Relationships]], [[Plasma exchange]], [[Time-restricted eating]], [[Mortality]], [[Wearable]]
+[[Alcohol]], [[Sleep]], [[Cancer]], [[Ketogenic diet]], [[Hair loss]], [[Creativity]], [[Habit]], [[Depression]], [[Testosterone]], [[AI alignment]], [[Sugar]], [[Wearable]], [[Longevity]], [[Time-restricted eating]], [[NAD]]

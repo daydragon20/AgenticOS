@@ -40,4 +40,4 @@ afleveringen: 5
 - **Seligman's interpretatiestijl-training**: Bij succes: vraag wat jij hebt gedaan of welke eigenschap dit veroorzaakte. → Bedenk hoe die eigenschap ook op andere gebieden en in de toekomst helpt. → Bij tegenslag: zoek omstandigheden (druk, ziekte, ander voorstel) in plaats van een permanente eigenschap. → Neem toch verantwoordelijkheid, maar maak het niet blijvend. — [[0211 - No.1 Neuroscientist Age 30 to 50 Will Be Your Unhappiest, Here's How To F]] `58:30`
 
 ## Verwant
-[[Gratitude]], [[Resilience]], [[Identity]], [[Self-awareness]], [[Entrepreneurship]], [[Happiness]], [[Motivation]], [[Confidence]], [[Addiction]], [[Relationships]], [[Hedonic adaptation]], [[Imposter syndrome]], [[Envy]], [[Depression]], [[Therapy]]
+[[Gratitude]], [[Resilience]], [[Identity]], [[Self-awareness]], [[Happiness]], [[Entrepreneurship]], [[Confidence]], [[Motivation]], [[Hedonic adaptation]], [[Depression]], [[Envy]], [[Imposter syndrome]], [[Addiction]], [[Relationships]], [[Creativity]]

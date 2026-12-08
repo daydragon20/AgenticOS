@@ -34,4 +34,4 @@ afleveringen: 2
 - De doemverhalen slaan nu terug: Eric Schmidt werd uitgejouwd en CEO's worden thuis aangevallen, wat Zitron veroordeelt; hij vindt Dario Amodei en Sam Altman cynisch, OpenAI en Anthropic even slecht. ⚠️ — [[0610 - The Man Who Calls BS On AI AI Is The World’s Greatest SCAM, And They All]] `02:02:33`
 
 ## Verwant
-[[Fear of judgment]], [[Data ownership]], [[Likeness rights]], [[Future thinking]], [[Legacy]], [[ADHD]], [[Humility]], [[Entrepreneurship]], [[Fatherhood]], [[Distortion]], [[Shame and guilt]], [[Parenting]], [[Relationship]], [[Anxiety]], [[Artificial intelligence]]
+[[Creativity]], [[Education inequality]], [[Depression]], [[Relationship]], [[Mental health stigma]], [[ADHD]], [[Mentorship]], [[Future thinking]], [[Data ownership]], [[Shame and guilt]], [[Humility]], [[Parenting]], [[Anxiety]], [[Likeness rights]], [[Competition]]

@@ -16,4 +16,4 @@ afleveringen: 1
 - Beroemd zijn betekent dat je de 5% die je niet mag meer voelt dan de liefde; wat telt is de mening van je team en familie, niet van mensen die je niet kennen. — [[0128 - Diplo College Dropout To World's Most Iconic DJ]] `38:35`
 
 ## Verwant
-[[Gratitude]], [[Mental health]], [[Sleep]], [[Trendsetting]], [[Social media]], [[Curation]], [[Songwriting]], [[Gold medal depression]], [[Fatherhood]], [[Imposter syndrome]], [[Exercise]], [[Relationship]], [[Work-life balance]], [[Work ethic]], [[Burnout]]
+[[Work ethic]], [[Team]], [[Gold medal depression]], [[Niche market]], [[Career]], [[Relationship]], [[Gratitude]], [[Creativiteit]], [[Mentorship]], [[Work-life balance]], [[Discipline]], [[Social media]], [[Imposter syndrome]], [[Sleep]], [[Trendsetting]]

@@ -33,4 +33,4 @@ afleveringen: 4
 - Autistische mensen empathiseren niet minder maar anders (soms hyperempathisch tot shutdown). Twee neurodiverse mensen empathiseren uitstekend met elkaar; neurotypisch met neurodivers is lastiger, wat een 'myth' is die in de diagnosecriteria nog staat. ⚠️ — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `01:56:08`
 
 ## Verwant
-[[Anxiety]], [[Empathy]], [[Imposter syndrome]], [[Sleep]], [[ADHD]], [[Social media]], [[Parenting]], [[Finance]], [[Constraint]], [[Negotiation]], [[Vulnerability]], [[Crowdfunding]], [[Therapy]], [[Risk]], [[Incentive alignment]]
+[[Anxiety]], [[Imposter syndrome]], [[Empathy]], [[ADHD]], [[Sleep]], [[Parenting]], [[Social media]], [[Bezos philosophy]], [[Breathwork]], [[Vulnerability]], [[Incentive alignment]], [[Company culture]], [[Brand building]], [[Team building]], [[Negotiation]]

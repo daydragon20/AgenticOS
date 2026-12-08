@@ -19,4 +19,4 @@ afleveringen: 1
 - Eiwit lijkt controversieel gemaakt door social media, maar is het fundament van elk goed voedingsplan; het verhoogt GLP-1, verzadigt en helpt bloedsuiker regelen. — [[0388 - The Anti-Obesity Doctor If You Don't Exercise, This Is What's Happening T]] `1:09:44`
 
 ## Verwant
-[[Mindset]], [[Standards]], [[Myosteatosis]], [[Anabolic resistance]], [[Self-worth]], [[Fertility]], [[Longevity]], [[Myokines]], [[Hypertrophy]], [[Parenting]], [[Body composition]], [[Skeletal muscle]], [[Burnout]], [[Ozempic]], [[Alzheimer's disease]]
+[[Resistance training]], [[Dopamine]], [[Skeletal muscle]], [[Sarcopenia]], [[Hormone replacement therapy]], [[Testosterone]], [[Myosteatosis]], [[Insulin resistance]], [[Protein]], [[Hypertrophy]], [[Obesity]], [[Ozempic]], [[Longevity]], [[Parenting]], [[Self-worth]]

@@ -1,14 +1,15 @@
 ---
 type: concept
-afleveringen: 3
+afleveringen: 4
 ---
 # Hormonal contraception
 
-*Komt voor in 3 aflevering(en).*
+*Komt voor in 4 aflevering(en).*
 
 ## Hoe gasten het zien
 - Pil, implantaat en andere methoden die met progestine (synthetisch progesteron), soms met weinig estrogeen, de eisprong onderdrukken en de eigen hormoonproductie van de vrouw afvlakken. — [[0408 - Oestrogen Expert Birth Control Changes Who You Are...Would You Still Love]]
 - Geslachtshormonen zijn metabole regulatoren; de pil hangt samen met een groter risico op depressie. — [[0462 - Top Neuroscientist Anxiety Is A Predictive Error In The Brain! Heres The]]
+- Pil, spiraal, implantaat en ring onderdrukken vaak de eisprong en de eigen hormoonproductie; voordelen en gevolgen voor mood, libido en bot worden zelden besproken. — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]]
 - De pil legt de eierstokken stil en verlaagt zo ook testosteron, wat bij sommigen libido en pijn bij seks beinvloedt. — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]]
 
 ## Advies
@@ -18,6 +19,7 @@ afleveringen: 3
 - **Kies pil of implantaat als het alternatief zwangerschap is.** — Tienerzwangerschap voorspelt armoede en weegt zwaarder dan het gevoel wakker of slapend te zijn. — [[0408 - Oestrogen Expert Birth Control Changes Who You Are...Would You Still Love]] `01:41:37`
 - **Geef niet op als je libido of die van je partner is weggezakt op de pil.** — Het effect is bij volwassenen meestal omkeerbaar. — [[0408 - Oestrogen Expert Birth Control Changes Who You Are...Would You Still Love]] `01:45:17`
 - **Bespreek met een arts of de pil past als je klachten of stemmingsproblemen hebt.** — Studie met een miljoen vrouwen: 40-70% hoger risico op een depressieve episode bij pilgebruik (combinatiepil circa 40%, alleen-progesteronpil circa 70%). — [[0462 - Top Neuroscientist Anxiety Is A Predictive Error In The Brain! Heres The]] `1:21:26`
+- **Als je de pil neemt: houd regelmatig de pilvrije week aan en stop minstens 6 maanden voor je zwanger wilt worden.** — Geeft de hersenen rust en laat zien wat je eigen cyclus doet; de pil is kort werkzaam (halfwaardetijd ± 28 uur). — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]] `1:48:43`
 - **Bespreek andere anticonceptie als de pil je libido of seks verslechtert.** — De pil laat de eierstokken stilvallen en verlaagt testosteron. — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]] `14:25`
 
 ## Inzichten
@@ -36,6 +38,10 @@ afleveringen: 3
 - De pil is bij uiteenlopende klachten (acne, tussentijds bloedverlies) te makkelijk voorgeschreven zonder te bedenken dat het ook wie de vrouw is verandert. — [[0408 - Oestrogen Expert Birth Control Changes Who You Are...Would You Still Love]] `01:43:44`
 - Als je de pil als volwassene gebruikt en stopt, kun je terug naar de persoon die je was, inclusief herstel van je libido; angst dat het permanent is, wordt niet door het onderzoek gedragen. Bij tieners is de langetermijngevolg onbekend. — [[0408 - Oestrogen Expert Birth Control Changes Who You Are...Would You Still Love]] `01:45:50`
 - Geslachtshormonen (oestrogeen, progesteron, testosteron) zijn evolutionair metabole regulatoren; een cultuur die lichaam en geest scheidt, verwaarloost de rol van metabolisme in stemming en zelfs waarneming. — [[0462 - Top Neuroscientist Anxiety Is A Predictive Error In The Brain! Heres The]] `1:23:00`
+- Bij PCOS-patiënten werd standaard anticonceptiepil of Clomid voorgeschreven en leefstijl werd niet onderwezen; dit geldt voor minstens 10% van de vrouwen. — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]] `47:42`
+- Behandelingen van endometriose halen vaak estrogeen weg of stoppen de eisprong; dat verlicht symptomen en vertraagt de ziekte, maar geneest niet en heeft gevolgen voor vruchtbaarheid, stemming en relaties. — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]] `1:09:29`
+- De pil onderdrukt de hersenen zodat er geen FSH en LH komen en de eierstokken geen eigen estradiol, progesteron en testosteron maken. Ethinylestradiol bindt ± 300 keer sterker aan de estrogeenreceptor in de hersenen dan estradiol. — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]] `1:19:18`
+- Op jonge leeftijd een spiraal met progestageen kan de eisprong en estrogeenproductie onderdrukken; omdat de baarmoederwand dun blijft, wordt het uitblijven van menstruatie als normale bijwerking gezien en wordt het estrogeentekort gemist. — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]] `1:46:35`
 - De anticonceptiepil bevat zoveel kunsthormonen dat de eierstokken stilvallen en geen eigen estrogeen, progesteron en testosteron maken; daardoor kan testosteron dalen en libido of seksuele pijn ontstaan bij een deel van de gebruiksters. — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]] `15:27`
 - In sommige studies meldt tot 27% van de pilgebruiksters minder libido (door de host aangehaald); alles heeft risico's, dus het gaat om weten wat voor jou niet onderhandelbaar is. ⚠️ — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]] `16:31`
 
@@ -43,4 +49,4 @@ afleveringen: 3
 - **Aanpak depressie bij een tiener (wat Barrett voor haar dochter deed, geen medisch advies)**: Alle routes inzetten om het body budget en metabolisme te beïnvloeden, samen met het kind een dagroutine opstellen → Geen schermen na 19:00-20:00, en van sociale media af → Om 5:30 opstaan en samen voedzaam ontbijten (geen pseudovoeding) → Opnieuw gaan bewegen: lange wandelingen en Pilates met reformer als interval → Veel omega-3, weinig omega-6 en met toestemming van de arts een kinderaspirine per dag op een volle maag → Een uur voor bed samen voorlezen of praten, ouder luistert en empathiseert zonder op te lossen → Stoppen met de pil na het lezen van de studie — [[0462 - Top Neuroscientist Anxiety Is A Predictive Error In The Brain! Heres The]] `1:25:07`
 
 ## Verwant
-[[Estrogen]], [[Anxiety]], [[Libido]], [[Testosterone]], [[Depression]], [[Communication]], [[Parental investment]], [[Sex hormone binding globulin]], [[Intrasexual competition]], [[Muscle growth]], [[Sexual desire]], [[Immunocompetence]], [[Father absence]], [[Menstrual cycle]], [[Hypergamy]]
+[[Estrogen]], [[Menstrual cycle]], [[Depression]], [[Testosterone]], [[Libido]], [[Anxiety]], [[Cortisol]], [[Inflammation]], [[Communication]], [[Sleep]], [[Circadian rhythm]], [[Genitourinary syndrome of menopause]], [[Menopause]], [[Perimenopause]], [[Progesterone]]

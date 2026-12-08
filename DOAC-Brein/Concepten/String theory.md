@@ -15,4 +15,4 @@ afleveringen: 1
 - Dat ons brein, geëvolueerd voor voedsel en overleven, de vergelijkingen van de natuurkunde kan uitrekenen, noemt Greene een wonder; de voorspelling van het magnetisch moment van het elektron klopt tot 15 decimalen. — [[0607 - Are We Living In A Simulation The Physics That Proves We Might Be]] `32:46`
 
 ## Verwant
-[[Time travel]], [[World model]], [[Meaning of life]], [[Wormhole]], [[Longevity]], [[Multiverse]], [[Religion]], [[Big Bang]], [[Time perspective]], [[Free will]], [[Veganism]], [[Cosmic microwave background]], [[Entropy]], [[Simulation hypothesis]], [[Consciousness]]
+[[Creativity]], [[Veganism]], [[Longevity]], [[Cosmic microwave background]], [[Denial of death]], [[Extraterrestrial life]], [[Big Bang]], [[Time travel]], [[Free will]], [[World model]], [[Recursive self-improvement]], [[Meaning of life]], [[Artificial intelligence]], [[Time perspective]], [[Existential anxiety]]

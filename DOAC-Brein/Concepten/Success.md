@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 16
+afleveringen: 18
 ---
 # Success
 
-*Komt voor in 16 aflevering(en).*
+*Komt voor in 18 aflevering(en).*
 
 ## Hoe gasten het zien
 - Succes betekent voor iedereen iets anders; voor hem is het een drug waarbij je moet oppassen dat je er geen arrogante persoon van wordt. — [[0059 - Eddie Hearn on Selling Matchroom For 5 Billion]]
@@ -15,6 +15,8 @@ afleveringen: 16
 - Progressieve realisatie van waardevolle doelen, vermogen tot liefde en compassie, en terugkeren naar je creatieve bron. — [[0241 - Stress Is Hurting You! 5 Proven Steps To Reverse Its Effects Deepak Chopr]]
 - Geen titel, huis of geld, maar gelukkig, in vrede en in vrijheid zijn en werk doen waar je zo enthousiast van wordt dat je er niet van slaapt. — [[0271 - CMO Of Netflix, Uber & Apple! Work Life Balance Is BAD Advice! I Lost My]]
 - Succes is vooruitgang, uitdaging, autonomie en een betekenisvol doel met mensen van wie je houdt, niet een bestemming. — [[0280 - Trinny Woodall How She Went From Drug Addict To Building A $300m Business]]
+- Succes zonder kwaliteit of ethiek is een medaille in een sterfelijk spel; hij verschuift de lat naar waarde en betekenis. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]]
+- Hij worstelt om succes niet aan cijfers (hitlijsten) te meten maar aan voldoening; elke nieuwe piek verschuift de lat. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]]
 - Neumann definieert succes als de liefde die je omringt in je laatste minuut, niet als een bedrag of materiële bezit. — [[0619 - Adam Neumann The Real Story Behind WeWork and a $4 Billion Cab Ride]]
 
 ## Advies
@@ -26,6 +28,8 @@ afleveringen: 16
 - **Vier kleine dingen, niet alleen grote mijlpalen.** — Ze wil leren te voelen wat ze bereikt heeft in plaats van alleen door te jagen. — [[0182 - Alex Scott I’ve Never Told The FULL Truth About My Past]] `1:21:08`
 - **Als je in een veilige baan zit die je ongelukkig maakt, durf dan weg te gaan zonder alternatief als je weet dat je niet meer volledig aanwezig kunt zijn.** — Blijven uit angst was oneerlijk tegenover zichzelf en haar team; ze vroeg zich af wat als het wel lukt. — [[0182 - Alex Scott I’ve Never Told The FULL Truth About My Past]] `55:40`
 - **Bepaal zelf wat succes voor jou betekent.** — Anders loop je een route die niet van jou is en voel je dat als een gevoel van een verkeerde afslag. — [[0271 - CMO Of Netflix, Uber & Apple! Work Life Balance Is BAD Advice! I Lost My]] `25:24`
+- **Laat succes niet je enige maatstaf zijn: kijk naar kwaliteit en waarde.** — Anders win je een sterfelijk spel dat je niet vervult. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `01:30:48`
+- **Probeer een nieuwe definitie van succes te bouwen die niet op cijfers rust.** — Een cijfergedreven definitie verschuift steeds weer zodra je haar haalt. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]] `1:48:41`
 
 ## Inzichten
 - Grote mensen voelen zich nooit tevreden na een prestatie; Frank Lampard voelde bij de Champions League-trofee niets bijzonders. Hij is zelf na grote shows 's nachts laag en leeg. — [[0059 - Eddie Hearn on Selling Matchroom For 5 Billion]] `13:28`
@@ -73,6 +77,15 @@ afleveringen: 16
 - Voor Steven en Trinny voelt voorwaartse beweging stabiel en voltooiing chaotisch; succes is niet een bestemming maar uitdaging, autonomie, een betekenisvol doel en mensen van wie je houdt. — [[0280 - Trinny Woodall How She Went From Drug Addict To Building A $300m Business]] `51:23`
 - Steven noemt dat volgens een artikel tot 80 procent van de olympiërs na de Spelen depressief wordt, ondanks goud; mensen hebben vooruitgang nodig en niet alleen afgeronde doelen. ⚠️ — [[0280 - Trinny Woodall How She Went From Drug Addict To Building A $300m Business]] `51:23`
 - Vriendschap en verbondenheid met mensen buiten het werk worden belangrijker naarmate je ouder wordt omdat vrienden een andere levensfase hebben; Trinny wil op 69 niet zo hard werken dat ze verjaardagen mist. — [[0280 - Trinny Woodall How She Went From Drug Addict To Building A $300m Business]] `56:03`
+- Als kind van acht concludeerde hij dat succes betekent dat je vader wordt, omdat alle mannen die hij met 'sir' moest aanspreken vaders waren. Dat bleef zijn levensdoel. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `14:10`
+- Hij zocht in zijn beginjaren van succes onbewust zelf weerstand door dingen kapot te maken; die zelfgemaakte weerstand is slecht. Kies de juiste weerstand in plaats daarvan. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `56:53`
+- Succes als doel is ethisch leeg als het via liegen en bedriegen kan. Hij ziet daarin de reden voor Poems & Prayers: hij werd cynisch en wilde dat niet accepteren. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `01:29:14`
+- Het schuldgevoel over succes en geld is typisch voor opgroeien in een arbeidersstad; het staat los van de afkeer van roem zelf. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]] `23:12`
+- Op 24 wist hij dat zijn carrière van hieruit alleen nog omlaag kon: een lineaire groeilijn bestaat niet na een wereldwijde piek, en dat blijft pijnlijk. Hij werkt hard om op het huidige niveau te concurreren. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]] `46:01`
+- Vergelijken is menselijk: als je met 'Night Changes' vroeger Wembley vulde en nu een halfvolle zaal ziet, voelt dat als brute poëzie. Je gebruikt een ander meetpunt, maar dat lukt maar sommige dagen. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]] `48:04`
+- Succes opnieuw definiëren is een voortdurende interne strijd. Hij wil voldoening boven cijfers, maar in een nummers- en concurrentiegedreven bedrijfstak trekken talloze prikkels hem terug; na een nummer 1 werd de lat meteen weer hoger. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]] `48:41`
+- Zijn nieuwe album klinkt kleurrijker en is bedoeld om goed te voelen, omdat hij nu gelukkiger en verliefd is; hij schrijft alleen over wat hij echt meemaakt. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]] `1:46:03`
+- Zijn echte succesdefinitie is 'de nieuwe definitie van succes echt vanbinnen gaan geloven'; zodra hij die haalt (nummer 1) verschuift de lat weer. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]] `1:48:41`
 - Neumann dacht als 21-jarige dat geld het gat van zijn kindertijd zou vullen; zijn vrouw zei dat geld najagen niet werkt, en dat je je superkracht moet koppelen aan iets betekenisvols voor de wereld. — [[0619 - Adam Neumann The Real Story Behind WeWork and a $4 Billion Cab Ride]] `20:20`
 - Hij heeft geen enkele zeer succesvolle persoon gezien die gelukkig of vervuld werd door een bedrag of materieel bezit. — [[0619 - Adam Neumann The Real Story Behind WeWork and a $4 Billion Cab Ride]] `16:41`
 - Succes definieer je als: liefde die je omringt in je laatste minuut, en de liefde die je een leven lang hebt gekweekt. — [[0619 - Adam Neumann The Real Story Behind WeWork and a $4 Billion Cab Ride]] `17:44`
@@ -82,4 +95,4 @@ afleveringen: 16
 - **Zet de lijn tussen werk en gezin op de gezinskant**: Beeld de grens tussen gezin en werk als een lijn die je ziet. → Plaats de lijn bewust verder aan de gezinskant. → Accepteer dat je af en toe overschrijdt voor belangrijk werk; zo blijf je in overschot. → Kies welke dingen je echt beschermt, vooral de kleine zoals schoolspel of jubileum. → Zeg nee tegen extra geld zodra je een punt bereikt hebt waarop genoeg genoeg is. — [[0155 - Bear Grylls Man VS Failure, Anxiety & Imposter Syndrome]] `59:07`
 
 ## Verwant
-[[Leadership]], [[Parenting]], [[Self-awareness]], [[Happiness]], [[Mental health]], [[Social media]], [[Anxiety]], [[Work-life balance]], [[Authenticity]], [[Relationships]], [[Communication]], [[Resilience]], [[Trauma]], [[Grief]], [[Entrepreneurship]]
+[[Leadership]], [[Parenting]], [[Self-awareness]], [[Mental health]], [[Resilience]], [[Grief]], [[Work-life balance]], [[Anxiety]], [[Social media]], [[Authenticity]], [[Communication]], [[Happiness]], [[Purpose]], [[Relationships]], [[Trauma]]

@@ -18,4 +18,4 @@ afleveringen: 1
 - Boulimia (zuurerosie van tanden, afdrukken op het gehemelte) is in de mond te herkennen en kan zo ontdekt worden. — [[0402 - The Functional Dentist New Research Linking Bleeding Gums & Cancer! If Yo]] `51:19`
 
 ## Verwant
-[[Sugar]], [[Oral hygiene]], [[Periodontitis]], [[Systemic disease]], [[Fusobacterium nucleatum]], [[Sleep]], [[Fertility]], [[Probiotic]], [[Cardiovascular disease]], [[Dry mouth]], [[Xylitol]], [[Green tea]], [[Rheumatoid arthritis]], [[Smoking]], [[Erectile dysfunction]]
+[[Systemic disease]], [[Genetic predisposition]], [[Tooth decay]], [[Xylitol]], [[Porphyromonas gingivalis]], [[Erectile dysfunction]], [[Oral microbiome]], [[Sugar]], [[Fusobacterium nucleatum]], [[Gingivitis]], [[Pregnancy]], [[Mouth breathing]], [[Chronic inflammation]], [[Alzheimer's disease]], [[Smoking]]

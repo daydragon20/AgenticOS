@@ -28,4 +28,4 @@ afleveringen: 4
 - **Pitch-structuur van Shark Tank**: Straal vertrouwen uit voor je iets zegt (oogcontact, houding) → Leg het idee in 90 seconden uit → Leg uit waarom jij of je team de juiste uitvoerder is → Ken je cijfers: marktgrootte, groei, brutomarge, concurrenten, break-evenmaand — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `25:14`
 
 ## Verwant
-[[Leadership]], [[Entrepreneurship]], [[Work-life balance]], [[Resilience]], [[Authenticity]], [[Mental health]], [[Sleep]], [[Relationships]], [[Product-market fit]], [[Brand]], [[Hiring]], [[Burnout]], [[Happiness]], [[Marketing]], [[Emotional regulation]]
+[[Leadership]], [[Work-life balance]], [[Entrepreneurship]], [[Resilience]], [[Authenticity]], [[Marketing]], [[Hiring]], [[Product-market fit]], [[Sleep]], [[Brand]], [[Burnout]], [[Happiness]], [[Relationships]], [[Mental health]], [[Creativity]]

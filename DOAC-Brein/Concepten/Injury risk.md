@@ -14,4 +14,4 @@ afleveringen: 1
 - Blessures: bij adolescente atleten gaan minder dan 6 uur slaap samen met meer vermoeidheidsblessures; een studie vond circa 1,7 keer hoger blessurerisico bij minder dan 8 uur slaap. In Mah's studie was de biomechanica (bijvoorbeeld bij een verticale sprong) variabeler na meerdere dagen te weinig slaap. — [[0373 - The Woman Who Helps Athletes Sleep Stop Having Showers Just Before Bed! N]] `1:23:48`
 
 ## Verwant
-[[Sleep and nutrition]], [[Deep sleep]], [[Sleep]], [[Jet lag]], [[Parasympathetic nervous system]], [[Appetite hormones]], [[Circadian rhythm]], [[Sleep inertia]], [[Emotional regulation]], [[Sleep debt]], [[Power nap]], [[Nappuccino]], [[Decision making]], [[Reaction time]], [[Alcohol]]
+[[Alcohol]], [[Sleep environment]], [[Racing mind]], [[Deep sleep]], [[Sleep inertia]], [[Emotional regulation]], [[Sleep and nutrition]], [[Reaction time]], [[Chronotype]], [[Appetite hormones]], [[Memory consolidation]], [[Sleep hygiene]], [[Sleep extension]], [[Jet lag]], [[Nappuccino]]

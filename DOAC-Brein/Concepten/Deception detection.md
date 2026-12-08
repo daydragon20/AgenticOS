@@ -49,4 +49,4 @@ afleveringen: 3
 - **Drie signalen van liegen**: Weinig of dubbelzinnige informatie → Weinig verifieerbare details → Zichtbare cognitieve inspanning (langzaam praten, 'eh', frons) — [[0613 - Can You Spot A Psychopath In 5 Seconds The Science Of Dark Personalities]] `10:20`
 
 ## Verwant
-[[Leadership]], [[Negotiation]], [[Active listening]], [[Trust]], [[Body language]], [[Amygdala]], [[Communication]], [[Open-ended question]], [[Parenting]], [[Boundaries]], [[Authenticity]], [[Status]], [[Behavioral approach system]], [[Posttraumatic stress disorder]], [[Workplace]]
+[[Leadership]], [[Trust]], [[Negotiation]], [[Body language]], [[Active listening]], [[Amygdala]], [[Boundaries]], [[Parenting]], [[Open-ended question]], [[Communication]], [[Facial feedback]], [[Habit]], [[Depression]], [[Embodied cognition]], [[Bystander intervention]]

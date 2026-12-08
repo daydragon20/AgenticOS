@@ -28,4 +28,4 @@ afleveringen: 5
 - Suiker is verslavend: dopamine in de nucleus accumbens, een come-down en ongeveer 2 weken intense craving bij stoppen. Die craving verdwijnt met de tijd, maar nieuwe blootstelling trekt je meteen terug in de vortex. — [[0424 - The Dopamine Expert Doing This Once A Day Fixes Your Dopamine! What Alcoh]] `1:58:25`
 
 ## Verwant
-[[Sleep]], [[Resistance training]], [[Insulin resistance]], [[Exercise]], [[Dopamine]], [[Continuous glucose monitor]], [[Visceral fat]], [[Metabolic health]], [[Blood sugar]], [[Insulin]], [[Intermittent fasting]], [[Autophagy]], [[Trauma]], [[Mindfulness]], [[Sugar]]
+[[Resistance training]], [[Insulin resistance]], [[Sleep]], [[Dopamine]], [[Exercise]], [[Visceral fat]], [[Metabolic health]], [[Continuous glucose monitor]], [[Blood sugar]], [[Insulin]], [[Autophagy]], [[Intermittent fasting]], [[Trauma]], [[Mindfulness]], [[Supplements]]

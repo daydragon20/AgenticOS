@@ -21,4 +21,4 @@ afleveringen: 1
 - **Hartig ontbijt**: Kies eiwit (eieren, vis, vlees, poeder) → Voeg eventueel vet (avocado) en groenten toe → Zetmeel alleen als bijzaak → Niets zoets, behalve hele vrucht — [[0386 - Glucose Goddess The Scary New Research On Sugar!]] `15:38`
 
 ## Verwant
-[[Sugar]], [[Starch]], [[Fiber]], [[Calorie]], [[Food order]], [[Fruit juice]], [[Soleus muscle]], [[Vinegar]], [[Glucose spike]], [[Cravings]], [[Mitochondria]], [[Whole fruit]], [[Vegetable starter]], [[Acetic acid]], [[Post-meal walk]]
+[[Fruit juice]], [[Starch]], [[Sugar]], [[Soleus muscle]], [[Food order]], [[Post-meal walk]], [[Cravings]], [[Glucose spike]], [[Acetic acid]], [[Mitochondria]], [[Calorie counting]], [[Inflammation]], [[PCOS]], [[Vegetable starter]], [[Vinegar]]

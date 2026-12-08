@@ -13,4 +13,4 @@ afleveringen: 1
 - Als je leert op een manier die niet bij jouw voorkeur past, voelt het als schrijven met je andere hand: trager, minder goed en ongemakkelijk. Wie zijn sterke kanten kent, kan daarop leunen en zwakkere kanten gericht verbeteren. — [[0259 - The Brain Coach To The World's Top Leaders & Billionaires! 10 Steps To Ne]] `20:42`
 
 ## Verwant
-[[Mindset]], [[Sugar]], [[Limiting beliefs]], [[BDNF]], [[Microbiome]], [[Vitamin D]], [[Subvocalization]], [[Sleep]], [[Self-worth]], [[Dominant question]], [[Omega-3]], [[Environment]], [[Procrastination]], [[Longevity]], [[Zeigarnik effect]]
+[[Zeigarnik effect]], [[Breathwork]], [[Creativity]], [[Purpose]], [[Habit]], [[Lifelong learning]], [[Procrastination]], [[Neuroplasticity]], [[Reticular activating system]], [[Sugar]], [[Omega-3]], [[Six thinking hats]], [[Mindfulness]], [[Environment]], [[Multiple intelligences]]

@@ -13,4 +13,4 @@ afleveringen: 2
 - Steven: dingen voor jezelf houden betekent niet dat ze binnen blijven; het wordt een drukvat dat op andere manieren uitkomt, zoals woede, gokken of pornoverslaving. — [[0347 - Russ Cook (Hardest Geezer) I Haven't Told The Whole Truth About Africa!,]] `31:03`
 
 ## Verwant
-[[Leadership]], [[Euphoric recall]], [[Communal narcissism]], [[Authenticity]], [[Psychopathy]], [[Privilege and entitlement]], [[Narcissistic supply]], [[Empathy]], [[Dark tetrad]], [[Therapy]], [[Social media]], [[Rumination]], [[Accountability]], [[Malignant narcissism]], [[Temperament]]
+[[Leadership]], [[Social support]], [[Manipulation]], [[Projection]], [[Narcissistic personality disorder]], [[Trauma]], [[Career]], [[Psychopathy]], [[Malignant narcissism]], [[Trauma bonding]], [[Authenticity]], [[Healing]], [[Social perceptiveness]], [[Domestic violence]], [[Workplace narcissism]]

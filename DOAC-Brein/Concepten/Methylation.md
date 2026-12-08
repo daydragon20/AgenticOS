@@ -36,4 +36,4 @@ afleveringen: 3
 - **Basis-labtest en gentest**: Laat een glycemisch profiel (glucose, HbA1c, insuline) doen. → Laat een hormoonpanel doen met DHEA en SHBG. → Laat nutriënten testen: D3, magnesium, kalium, B12. → Doe eenmalig een methyleringstest op MTHFR, MTR, MTRR, AHCY en COMT. → Supplementeer op de gevonden tekorten en test opnieuw. — [[0344 - World No. 1 Biohacking Expert I Tested 100,000 People's DNA. This Diet Wi]] `11:57`
 
 ## Verwant
-[[Sleep]], [[Circadian rhythm]], [[Cortisol]], [[Homocysteine]], [[Insulin resistance]], [[Breathwork]], [[ADHD]], [[Vitamin D3]], [[COMT]], [[Vitamin B12]], [[MTHFR]], [[Grounding]], [[Catecholamine]], [[Ketogenic diet]], [[Strength training]]
+[[Breathwork]], [[Insulin resistance]], [[Homocysteine]], [[Cortisol]], [[Sleep]], [[Circadian rhythm]], [[MTHFR]], [[ADHD]], [[COMT]], [[Catecholamine]], [[Grounding]], [[Vitamin D3]], [[Ketogenic diet]], [[Vitamin B12]], [[Strength training]]

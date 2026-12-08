@@ -10,4 +10,4 @@ afleveringen: 1
 - Buiten je tolerantievenster raak je overspoeld; dat gebeurde hem toen veel stress samenkwam. — [[0257 - Queer Eye Star Opens Up About Hitting Rock Bottom Jonathan Van Ness]]
 
 ## Verwant
-[[Allyship]], [[Authenticity]], [[Harm reduction]], [[Addiction]], [[Vulnerability]], [[Pets]], [[Sexual abuse]], [[Therapy]], [[Relationships]], [[Sex addiction]], [[Internal Family Systems]], [[Secure attachment]], [[Trauma]], [[Negativity bias]], [[Shame]]
+[[Rock bottom]], [[Sexual abuse]], [[Vulnerability]], [[Creativity]], [[Methamphetamine]], [[Trauma]], [[PACT therapy]], [[Internal Family Systems]], [[12-step program]], [[Authenticity]], [[Secure attachment]], [[Sex positivity]], [[Mindfulness]], [[Intersex]], [[Negativity bias]]

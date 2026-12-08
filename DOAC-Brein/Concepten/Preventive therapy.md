@@ -21,4 +21,4 @@ afleveringen: 2
 - **Preventieve relatietherapie**: Begin al in de goede tijd van de relatie → Plan een sessie van ongeveer vijf uur met een therapeut → Bespreek verwachtingen, afspraken, waarden, dromen en visie → Doe oefeningen zoals oogcontact en verwerk wat naar boven komt → Herhaal om visie samen te blijven bepalen — [[0134 - The Single Biggest Killer Of Relationships Lewis Howes]] `42:36`
 
 ## Verwant
-[[Communication]], [[Authenticity]], [[Control]], [[Social comparison]], [[Long-term success]], [[Human connection]], [[Social media]], [[Extrinsic motivation]], [[Online anonymity]], [[Loss of control]], [[Regret]], [[Advice]], [[Reality TV]], [[Anxiety]], [[Echo chamber]]
+[[Communication]], [[Self-fulfilling prophecy]], [[Journey vs destination]], [[Building blocks]], [[Relationship]], [[Fame]], [[Mindfulness]], [[Altruism]], [[Couples therapy]], [[Failure]], [[Panic attack]], [[Risk management]], [[Human connection]], [[Skill]], [[Education system]]

@@ -26,4 +26,4 @@ afleveringen: 3
 - Bij ratten die 7 dagen cocaine kregen en daarna een jaar niets, volstond een enkele dosis om weer de razernij van dag 7 te zien. Er blijft een latente echo in het brein: na jaren abstinentie is er geen opbouwperiode meer. — [[0424 - The Dopamine Expert Doing This Once A Day Fixes Your Dopamine! What Alcoh]] `2:00:15`
 
 ## Verwant
-[[Addiction]], [[Authenticity]], [[Trauma]], [[Exercise]], [[Creativity]], [[Victimhood]], [[Grief]], [[Fear of missing out]], [[Gratitude]], [[Instant gratification]], [[ADHD]], [[Social media]], [[Family communication]], [[Enabling]], [[Gaslighting]]
+[[Addiction]], [[Creativity]], [[Trauma]], [[Victimhood]], [[Authenticity]], [[Exercise]], [[Grief]], [[Rock bottom]], [[Surrender]], [[Spiritual practice]], [[Meaning]], [[Gratitude]], [[Al-Anon]], [[Service]], [[ADHD]]

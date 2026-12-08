@@ -15,4 +15,4 @@ afleveringen: 1
 - Over Israël en Palestina: drie dingen moeten tegelijk worden gerespecteerd: veiligheid van Joden wereldwijd, veiligheid en waardigheid van Palestijnen (hij noemt wat in Gaza gebeurde oorlogsmisdaden) en veiligheid en voortbestaan van Israël als Joodse staat. Hij vindt dat Netanyahu geen belang heeft bij de eerste en tweede en streeft naar 'Groot-Israël' met weinig ruimte voor Palestijnen. ⚠️ — [[0603 - Pete Buttigieg Saving the American Dream Before Time Runs Out]] `23:42`
 
 ## Verwant
-[[Identity and work]], [[Campaign finance]], [[Family]], [[Bureaucracy]], [[Time stewardship]], [[Wealth tax]], [[National debt]], [[Alliances]], [[Credibility]], [[Responsibility]], [[Israel-Palestine]], [[Democracy]], [[Paid family leave]], [[Stein's law]], [[National service]]
+[[Responsibility]], [[Democratic Party]], [[Conflict of interest]], [[Education]], [[Courage]], [[Government]], [[Policy entrepreneur]], [[Capital gains tax]], [[Stein's law]], [[Billionaire power]], [[Credibility]], [[Democracy]], [[Security]], [[Leadership]], [[Alliances]]

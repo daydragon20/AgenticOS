@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 6
+afleveringen: 7
 ---
 # Healthspan
 
-*Komt voor in 6 aflevering(en).*
+*Komt voor in 7 aflevering(en).*
 
 ## Hoe gasten het zien
 - Het aantal jaren dat je gezond leeft, in tegenstelling tot levensduur; we leven langer maar zijn langer ziek. — [[0223 - The No.1 Health Expert The One Food (WE ALL EAT) That's Slowly Hurting Us]]
@@ -12,6 +12,7 @@ afleveringen: 6
 - Aantal jaren in goede gezondheid, gemiddeld ongeveer 63, terwijl levensverwachting rond 77-81 ligt. — [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]]
 - Het deel van het leven waarin je gezond en functioneel bent; als een zweefvliegtuig dat hoger of lager van de klif start. — [[0459 - Anti-Aging Expert (Peter Attia) Anti-aging Cure No One Talks About! 50% C]]
 - Aantal jaren in gezondheid; Amerikanen leven volgens de gast ongeveer 13 jaar met ziekte. — [[0461 - The Silenced Scientist The Cure For Alzheimer's Already Exists! Doctors A]]
+- Het aantal jaren dat je gezond, ziektevrij, zelfstandig en scherp leeft; los van de totale levensduur. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]]
 - Aantal gezonde levensjaren; stervenden willen zo goed mogelijk leven, niet zo lang mogelijk. — [[0625 - What Do 1,500 Dying Patients Reveal About Love, Regret & The Afterlife]]
 
 ## Advies
@@ -39,8 +40,11 @@ afleveringen: 6
 - NO-productie daalt volgens de gast met de leeftijd, maar dat is niet onvermijdelijk: jongeren van 18-20 met hoge bloeddruk of erectiestoornis tonen vroeg verlies, terwijl sommige 50-70-jarigen zich als 30-40-jarigen gedragen. Hijzelf (51) claimt een vaatleeftijd van 36. ⚠️ — [[0461 - The Silenced Scientist The Cure For Alzheimer's Already Exists! Doctors A]] `14:41`
 - De VS geven bijna 20% van het bbp aan zorg maar scoren laatste onder rijke landen op uitkomsten (hoogste kindersterfte, laagste levensverwachting, volgens de gast). ⚠️ — [[0461 - The Silenced Scientist The Cure For Alzheimer's Already Exists! Doctors A]] `26:19`
 - Amerikanen brengen volgens de gast ongeveer 13 jaar met ziekte door; healthspan is belangrijker dan levensduur. — [[0461 - The Silenced Scientist The Cure For Alzheimer's Already Exists! Doctors A]] `28:36`
+- Genetica speelt maar een kleine rol bij hoe je veroudert; 70% of meer komt door leefstijl, waarvan beweging een groot deel is. Daardoor is aftakeling geen onvermijdelijk lot. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `05:38`
+- Extreme leefstijlverschillen (suiker, roken, drinken, obesitas, stilzitten tegenover het tegenovergestelde) geven volgens haar ongeveer 14 jaar verschil in levensverwachting. Het verschil in healthspan is mogelijk 30-40 jaar, omdat de kwaliteit al in de veertig of vijftig inzakt. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `08:44`
+- Cardiorespiratoire fitheid daalt vanzelf met leeftijd; wie niet traint raakt eerder aan een klif waarna alles maximale inspanning kost (zelfs boodschappen dragen). Dat vermindert zowel healthspan als levensduur. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `21:11`
 - Een dying patiënt wil niet zo lang mogelijk leven maar zo goed mogelijk zo lang mogelijk; dat staat haaks op het medische 'doorgaan tegen elke prijs'. Ziek zijn is hard werk, ook voor wie van je houdt. — [[0625 - What Do 1,500 Dying Patients Reveal About Love, Regret & The Afterlife]] `41:22`
 - Mensen leven wereldwijd gemiddeld circa een decennium in slechte gezondheid (healthspan 66-68 jaar), daarom is healthspan belangrijker dan lifespan. — [[0625 - What Do 1,500 Dying Patients Reveal About Love, Regret & The Afterlife]] `41:52`
 
 ## Verwant
-[[Insulin resistance]], [[Sleep]], [[Protein]], [[VO2 max]], [[Muscle mass]], [[Attachment style]], [[Visceral fat]], [[Zone 2 training]], [[Intermittent fasting]], [[Trauma]], [[Alcohol]], [[Sarcopenia]], [[Sugar]], [[Estrogen]], [[Bone density]]
+[[Insulin resistance]], [[Protein]], [[Muscle mass]], [[Sleep]], [[Alcohol]], [[VO2 max]], [[Intermittent fasting]], [[Mitochondria]], [[Attachment style]], [[Visceral fat]], [[Depression]], [[Neuroplasticity]], [[Melatonin]], [[Circadian rhythm]], [[Sauna]]

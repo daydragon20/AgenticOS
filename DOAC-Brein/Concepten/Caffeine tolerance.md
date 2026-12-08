@@ -17,4 +17,4 @@ afleveringen: 1
 - Een periode zonder cafeine voorafgaand geeft het grootste effect van cafeine, bijvoorbeeld voor cognitie of sport. — [[0300 - The Coffee Expert The Surprising Link Between Coffee, Mental Health, Depr]] `09:01`
 
 ## Verwant
-[[Caffeine withdrawal]], [[Sleep]], [[Coffee]], [[Cognitive decline]], [[All-cause mortality]], [[Empathy]], [[Habit]], [[Decaf coffee]], [[Gut microbiome]], [[Epidemiology]], [[Communication skills]], [[Anxiety]], [[Cancer]], [[Coffee grinder]], [[Polyphenol]]
+[[Habit]], [[Depression]], [[Specialty coffee]], [[Epidemiology]], [[Climate change]], [[Decaf coffee]], [[Gut microbiome]], [[Empathy]], [[Dietary fiber]], [[Adenosine]], [[Coffee]], [[Passion]], [[Anxiety]], [[Alzheimer's disease]], [[Cancer]]

@@ -22,4 +22,4 @@ afleveringen: 5
 - Veel van je uitkomsten in werk en relaties komen neer op hoe je communiceert: iemand met een geweldig cv zonder communicatievermogen krijgt de baan niet, en wie zijn behoeften niet kan uitspreken blijft in dezelfde relatiepatronen zitten. — [[0452 - The Speaking Coach The One Word All Liars Use! Stop Saying This Word, It']] `05:42`
 
 ## Verwant
-[[Parenting]], [[Gratitude]], [[Prioritization]], [[Relationships]], [[Sales]], [[Imposter syndrome]], [[Self-awareness]], [[Resilience]], [[Geluk]], [[Trigger]], [[Vulnerability]], [[Communication]], [[Ambition]], [[Addiction]], [[Meaning of life]]
+[[Parenting]], [[Sales]], [[Gratitude]], [[Prioritization]], [[Geluk]], [[Imposter syndrome]], [[Self-awareness]], [[Resilience]], [[Relationships]], [[Trigger]], [[Vulnerability]], [[Communication]], [[Hedonic adaptation]], [[Acceptance]], [[Comfort zone]]

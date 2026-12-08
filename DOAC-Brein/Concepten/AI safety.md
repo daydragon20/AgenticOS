@@ -1,18 +1,22 @@
 ---
 type: concept
-afleveringen: 4
+afleveringen: 5
 ---
 # AI safety
 
-*Komt voor in 4 aflevering(en).*
+*Komt voor in 5 aflevering(en).*
 
 ## Hoe gasten het zien
 - Moeilijk omdat AI blijft veranderen en kan reageren op veiligheidsmaatregelen, anders dan een kerncentrale. — [[0315 - Yuval Noah Harari The Urgent Warning They Hope You Ignore, “More War Is C]]
 - Onderzoek om AI zo te bouwen dat ze nooit wil overnemen; volgens Hinton krijgt dit te weinig middelen omdat het geen winst oplevert. — [[0483 - Godfather of AI I Tried to Warn Them, But We’ve Already Lost Control! Geo]]
+- Onderzoek om te zorgen dat AI-systemen doen wat mensen willen en geen onomkeerbare schade veroorzaken; volgens de gast loopt de vooruitgang hierin achter op de capaciteit. — [[0508 - Roman Yampolskiy These Are The Only 5 Jobs That Will Remain In 2030 & Pro]]
 - Onderzoek om AI veilig te krijgen; volgens Soares deels een vijgenblad voor toezichthouders. — [[0637 - He Turned Down $200 Million To Warn You They Hid The 60-Page AI Report!]]
 
 ## Advies
 - **Oefen druk uit op je overheid om AI-bedrijven te dwingen aan veiligheid te werken.** — Individuele acties hebben weinig effect, net als plastic scheiden bij klimaat; wetgeving beslist. — [[0483 - Godfather of AI I Tried to Warn Them, But We’ve Already Lost Control! Geo]] `1:19:09`
+- **Vraag de bouwers van AI om precies uit te leggen hoe ze de problemen oplossen die ze onmogelijk noemen.** — Niemand heeft tot nu toe een concrete oplossing laten zien. — [[0508 - Roman Yampolskiy These Are The Only 5 Jobs That Will Remain In 2030 & Pro]] `49:17`
+- **Sluit je aan bij Pause AI of Stop AI als je je zorgen maakt.** — Als genoeg mensen meedoen, kan het politieke invloed geven. — [[0508 - Roman Yampolskiy These Are The Only 5 Jobs That Will Remain In 2030 & Pro]] `54:58`
+- **Bouw smalle AI voor concrete problemen in plaats van algemene superintelligentie of agents.** — Zo behoud je controle en vermijd je het risico op uitsterven. — [[0508 - Roman Yampolskiy These Are The Only 5 Jobs That Will Remain In 2030 & Pro]] `52:23`
 
 ## Inzichten
 - Er wordt veel gereguleerd om te voorkomen dat AI virussen maakt, maar niets om het financiele systeem begrijpelijk voor mensen te houden. De logica van de wapenwedloop (anders loopt je land achter) blokkeert dat. — [[0315 - Yuval Noah Harari The Urgent Warning They Hope You Ignore, “More War Is C]] `29:42`
@@ -26,6 +30,22 @@ afleveringen: 4
 - Een AI die zijn eigen code kan aanpassen, wordt eng: ze kan zichzelf veranderen op een manier die wij met onze aangeboren aanleg niet kunnen. — [[0483 - Godfather of AI I Tried to Warn Them, But We’ve Already Lost Control! Geo]] `49:39`
 - Hinton verliet Google deels omdat hij 75 was en moeilijker programmeerde, en om vrij te kunnen spreken: bij een groot bedrijf censureer je jezelf. Google handelde volgens hem verantwoordelijk door chatbots niet vroeg uit te brengen. — [[0483 - Godfather of AI I Tried to Warn Them, But We’ve Already Lost Control! Geo]] `1:15:01`
 - Gewone mensen kunnen weinig doen, vergelijkbaar met plastic scheiden bij klimaatverandering; wat telt is druk op overheden om bedrijven te dwingen AI-veiligheid serieus te nemen. — [[0483 - Godfather of AI I Tried to Warn Them, But We’ve Already Lost Control! Geo]] `1:18:37`
+- Het doel van de gast is te zorgen dat de superintelligentie die nu gebouwd wordt niet iedereen doodt. Meer rekenkracht en data maken AI slimmer, maar niemand weet hoe je haar veilig maakt. — [[0508 - Roman Yampolskiy These Are The Only 5 Jobs That Will Remain In 2030 & Pro]] `02:04`
+- Bedrijven hebben alleen een wettelijke plicht om geld te verdienen voor investeerders, geen morele plicht. Hun antwoord op veiligheid is dat ze het wel oplossen als ze er zijn, of dat AI helpt om geavanceerdere AI te beheersen; de gast noemt dat krankzinnig. — [[0508 - Roman Yampolskiy These Are The Only 5 Jobs That Will Remain In 2030 & Pro]] `04:11`
+- De eerste vijf jaar probeerde de gast veilige AI te maken. Elk onderdeel bleek bij nader inzien niet alleen moeilijk maar onmogelijk, als een fractal waarin je steeds meer problemen vindt. — [[0508 - Roman Yampolskiy These Are The Only 5 Jobs That Will Remain In 2030 & Pro]] `06:14`
+- Er is geen doorbraak in AI-veiligheid; er zijn alleen pleisters die mensen snel omzeilen. Capaciteit groeit exponentieel of hyperexponentieel, veiligheid lineair of constant, dus de kloof groeit. — [[0508 - Roman Yampolskiy These Are The Only 5 Jobs That Will Remain In 2030 & Pro]] `06:46`
+- 'Trek de stekker eruit' werkt niet: je kunt een computervirus of het Bitcoin-netwerk ook niet uitzetten. Gedistribueerde systemen hebben back-ups en een superintelligent systeem voorspelt je actie en schakelt jou eerder uit. — [[0508 - Roman Yampolskiy These Are The Only 5 Jobs That Will Remain In 2030 & Pro]] `30:07`
+- Het argument dat mensen het echte gevaar zijn, geldt alleen op het huidige niveau, waar hackers en kwaadwillenden AI misbruiken. Zodra superintelligentie slimmer is, is de mens niet meer het belangrijkste deel van de vergelijking. — [[0508 - Roman Yampolskiy These Are The Only 5 Jobs That Will Remain In 2030 & Pro]] `31:09`
+- Het alternatief is smalle AI voor concrete problemen, zoals een bedrijf dat borstkanker geneest en daar miljarden mee verdient. We hoeven geen algemene superintelligentie te bouwen. — [[0508 - Roman Yampolskiy These Are The Only 5 Jobs That Will Remain In 2030 & Pro]] `32:41`
+- Zelfs de makers van AI weten niet wat hun systemen kunnen en moeten experimenten draaien: spreek je Frans, kun je wiskunde, lieg je? Oude modellen blijken door anders vragen nieuwe vaardigheden te hebben. AI is geen engineering meer maar een wetenschap: het is een gegroeid artefact, als een vreemde plant. — [[0508 - Roman Yampolskiy These Are The Only 5 Jobs That Will Remain In 2030 & Pro]] `39:27`
+- Mensen die OpenAI verlaten en een nieuw bedrijf starten krijgen vaak een waardering van miljarden zonder product, wat afstappen financieel rationeel maakt. Daarnaast zeggen mensen die Sam Altman persoonlijk kennen dat hij niet direct eerlijk is en veiligheid op de tweede plaats zet. ⚠️ — [[0508 - Roman Yampolskiy These Are The Only 5 Jobs That Will Remain In 2030 & Pro]] `43:04`
+- De gast gelooft in eigenbelang: als bouwers van AI inzien dat superintelligentie slecht voor henzelf is, stoppen ze. Hinton, Bengio en duizenden wetenschappers waarschuwen al; dat moet universeel worden. — [[0508 - Roman Yampolskiy These Are The Only 5 Jobs That Will Remain In 2030 & Pro]] `47:12`
+- Verbieden alleen volstaat niet: rechtsgebieden verschillen, er zijn achterdeurtjes, en als superintelligentie er is, helpen boetes of gevangenis niet. Straffen zijn ontworpen voor mensen. — [[0508 - Roman Yampolskiy These Are The Only 5 Jobs That Will Remain In 2030 & Pro]] `48:13`
+- Veiligheidsteams bij AI-bedrijven starten ambitieus en verdwijnen daarna. OpenAI's superalignment-team beloofde het in vier jaar op te lossen en werd na ongeveer een half jaar opgeheven. — [[0508 - Roman Yampolskiy These Are The Only 5 Jobs That Will Remain In 2030 & Pro]] `50:19`
+- Perpetuele veiligheid voor een zichzelf verbeterend, interagerend superintelligent systeem is volgens de gast een onmogelijk probleem, geen moeilijk of NP-compleet probleem. Bewijzen dat het onmogelijk is, moet mensen ontmoedigen om geld te vragen voor een 'oplossing'. ⚠️ — [[0508 - Roman Yampolskiy These Are The Only 5 Jobs That Will Remain In 2030 & Pro]] `51:22`
+- Protest van groepen als Stop AI en Pause AI kan werken als het massaal wordt, maar het is onzeker of ze kunnen schalen. De gast steunt vreedzaam, legaal protest. — [[0508 - Roman Yampolskiy These Are The Only 5 Jobs That Will Remain In 2030 & Pro]] `53:56`
+- Voor een gewoon persoon is de invloed op de lange termijn beperkt, zoals ook niemand de Tweede Wereldoorlog kon beïnvloeden. Concrete opties: aansluiten bij Pause AI of Stop AI, en de bouwers vragen om hun beweringen over wat onmogelijk is uit te leggen. — [[0508 - Roman Yampolskiy These Are The Only 5 Jobs That Will Remain In 2030 & Pro]] `54:27`
+- Critici zijn vaak onbekend met het onderwerp en hebben nooit een boek of paper gelezen. Hoe meer ze zich erin verdiepen, hoe minder ze twijfelen: de gast kent mensen die van onvoorzichtige ontwikkelaar veiligheidsonderzoeker werden, maar niemand die de andere kant op ging. — [[0508 - Roman Yampolskiy These Are The Only 5 Jobs That Will Remain In 2030 & Pro]] `1:20:03`
 - Terence Tao en 24 andere Fields-medaillewinnaars die AI willen vertragen illustreren volgens hem hoe leiders van wiskunde en natuurkunde de vooruitgang afremmen; wiskundigen zijn bang dat AI te snel problemen oplost. ⚠️ — [[0623 - Are We Living In A Managed Reality The Truth About AI, Iran & Human Extin]] `46:16`
 - Veiligheidsonderzoek bij de bedrijven is voor een deel een vijgenblad: Evan Hubinger (Anthropic) en Paul Christiano zeggen dat er geen concreet plan is voor superintelligente AI. De bedrijfsleiders spelen een voorzichtig spel om reguleren te voorkomen en de eerste te blijven. ⚠️ — [[0637 - He Turned Down $200 Million To Warn You They Hid The 60-Page AI Report!]] `18:50`
 - Er is mogelijk geen nieuwe doorbraak nodig; huidige AI vragen een slimmere AI te maken kan volstaan. Het onderzoeksbureau METR schreef een rapport van 60 pagina's over hoe snel AI's bij Anthropic AI-onderzoek versnellen; Anthropic zou het volledig hebben geredigeerd, terwijl METR zei dat de snelheid hoger was dan verwacht. ⚠️ — [[0637 - He Turned Down $200 Million To Warn You They Hid The 60-Page AI Report!]] `37:29`
@@ -36,4 +56,4 @@ afleveringen: 4
 - **Bedrijfsbrede afspraken van de AI-labs**: Spreek gezamenlijk drempels af waar niemand overheen gaat → Verifieer die afspraken → Laat AI's geen AI-onderzoek doen → Verleg rekenkracht van smarter bouwen naar goedkoper bedienen van gebruikers — [[0637 - He Turned Down $200 Million To Warn You They Hid The 60-Page AI Report!]] `59:44`
 
 ## Verwant
-[[Universal basic income]], [[Artificial intelligence]], [[Existential risk]], [[Superintelligence]], [[AI arms race]], [[Consciousness]], [[Capitalism]], [[AI alignment]], [[Recursive self-improvement]], [[Sleep]], [[Bioengineering]], [[Reskilling]], [[Free will]], [[Inequality]], [[Meditation]]
+[[Universal basic income]], [[Superintelligence]], [[Existential risk]], [[Artificial intelligence]], [[AI alignment]], [[AI arms race]], [[Consciousness]], [[Capitalism]], [[Black box]], [[Recursive self-improvement]], [[Bioengineering]], [[Manipulation]], [[Trust]], [[Global order]], [[Fiction (shared myths)]]

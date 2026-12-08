@@ -13,4 +13,4 @@ afleveringen: 1
 - Dromen herinner je als je uit REM-slaap wordt gewekt (door geluid of wekker); wie veel dromen herinnert slaapt meer onderbroken. Lucide dromen trainen verstoort de slaap en is niet nuttig voor gezonde slaap. — [[0065 - The Secret To A Good Nights Sleep with Stephanie Romiszewski]] `39:18`
 
 ## Verwant
-[[Mindset]], [[Melatonin and cortisol]], [[Mental health]], [[Sleep opportunity]], [[Routine]], [[Sleep]], [[Sleeping pills]], [[Longevity]], [[Insomnia]], [[Circadian rhythm]], [[Sleep restriction therapy]], [[Sleep drive]], [[Wake time]], [[Sleep debt]], [[Anxiety]]
+[[Wake time]], [[Sleep tracking]], [[Longevity]], [[Fatigue vs sleepiness]], [[Sleep hygiene]], [[Anxiety]], [[Sleep debt]], [[Sleep drive]], [[Routine]], [[Melatonin and cortisol]], [[Sleep restriction therapy]], [[Sleep opportunity]], [[Circadian rhythm]], [[Sleep]], [[Sleeping pills]]

@@ -14,4 +14,4 @@ afleveringen: 1
 - Een advocaat die net bij de aanklager vandaan kwam voorspelde een aanhouding in juni 1986, maar hij werd in december 1985 opgepakt, wat zijn plannen verstoorde. — [[0377 - Former Mafia Boss I Was Running The Biggest Scam In The World! $1.4 Milli]] `1:25:37`
 
 ## Verwant
-[[Betrayal]], [[Personal responsibility]], [[Omertà]], [[Negotiation]], [[Sit-down]], [[Forgiveness]], [[Racketeering]], [[Identity]], [[Prison survival]], [[Active listening]], [[Faith]], [[Organized crime]], [[Trauma]], [[Solitary confinement]], [[Respect]]
+[[Organized crime]], [[Prison survival]], [[Trauma]], [[Trust]], [[Personal responsibility]], [[Delegation]], [[Negotiation]], [[Marriage]], [[Forgiveness]], [[Sit-down]], [[Work-life balance]], [[Punctuality]], [[Cash flow]], [[Micromanagement]], [[Respect]]

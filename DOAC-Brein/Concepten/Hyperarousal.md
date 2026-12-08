@@ -21,4 +21,4 @@ afleveringen: 1
 - **Slaapklacht aanpakken bij trauma**: Vraag waarom je niet slaapt en wat er veranderde. → Onderzoek trauma en overactivatie als oorzaak. → Overweeg samen met een arts een korte kuur om de vigilantie te kalmeren in plaats van een slaapmiddel. → Bespreek en verwerk het trauma terwijl het slaapsysteem herstelt. — [[0335 - The Childhood Trauma Doctor Your Childhood Trauma Changes The Shape Of Yo]] `1:29:28`
 
 ## Verwant
-[[Addiction]], [[Vicarious trauma]], [[Inflammation]], [[Sleep]], [[Curiosity]], [[Intergenerational trauma]], [[Limbic system]], [[Amygdala]], [[Acute trauma]], [[Trauma]], [[Multiple hit hypothesis]], [[Chronic trauma]], [[Shame]], [[Repetition compulsion]], [[Self-talk]]
+[[Vicarious trauma]], [[Post-trauma syndrome]], [[Trauma]], [[Epigenetics]], [[Neuroplasticity]], [[Victimhood]], [[Repetition compulsion]], [[Otherness]], [[Acute trauma]], [[Curiosity]], [[Amygdala]], [[Inflammation]], [[Intergenerational trauma]], [[Self-talk]], [[Opioid]]

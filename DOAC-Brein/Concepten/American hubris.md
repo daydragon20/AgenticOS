@@ -14,4 +14,4 @@ afleveringen: 1
 - Amerikaanse hubris type A: alle beslissingen die ertoe doen gebeuren in de VS. Type B: goed zijn in één ding maakt je niet goed in alles; bij tech-bro's komt dat voor. Luister naar afwijkende meningen, ook over politieke grenzen. — [[0628 - 90 Million People Why Iran Is The Most Incompetent War In Human History]] `09:49`
 
 ## Verwant
-[[Rules-based order]], [[Half-court tennis]], [[Disinformation]], [[Problem vs situation]], [[Alliance system]], [[Death ground]], [[Democratic core]], [[Limited vs unlimited objectives]], [[Norms]], [[Monopsony]], [[Economic growth]], [[Sanctions]], [[Levels of war]], [[Pivotal error]], [[Institution building]]
+[[Problem vs situation]], [[Rules-based order]], [[Pivotal error]], [[Maritime order]], [[Limited vs unlimited objectives]], [[Continentalism]], [[Democratic core]], [[Nuclear proliferation]], [[Alliance system]], [[Opportunity cost]], [[Monopsony]], [[Institution building]], [[Norms]], [[Death ground]], [[Compounding wealth]]

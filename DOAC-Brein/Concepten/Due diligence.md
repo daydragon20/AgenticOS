@@ -28,4 +28,4 @@ afleveringen: 4
 - **Datingvolgorde om over geld te praten**: Eerste date: kennismaking → Tweede date: wil meer leren → Derde date: vraag naar langetermijndoelen en ambities, expliciet als geen huwelijksvraag → Overweeg later een prenup voor financiële openheid — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `01:17:09`
 
 ## Verwant
-[[Hiring]], [[Longevity]], [[Decision making]], [[Work-life balance]], [[Resilience]], [[Leadership]], [[Succession]], [[Discipline]], [[Authenticity]], [[Communication]], [[Motivation]], [[Team vs individual]], [[Effort]], [[Relationships]], [[Public criticism]]
+[[Hiring]], [[Succession]], [[Leadership]], [[Work-life balance]], [[Longevity]], [[Discipline]], [[Decision making]], [[Resilience]], [[Authenticity]], [[Communication]], [[Motivation]], [[Effort]], [[Delivering bad news]], [[Owner interference]], [[Career]]

@@ -20,4 +20,4 @@ afleveringen: 3
 - Ondernemers die meer experimenteren zijn succesvoller, omdat ze sneller pivoteren en meer marktfeedback krijgen (Lean Startup, Eric Ries). — [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]] `28:02`
 
 ## Verwant
-[[Resilience]], [[Empathy]], [[Therapy]], [[Entrepreneurship]], [[Parenting]], [[Self-awareness]], [[Company culture]], [[Communication]], [[Persistence]], [[Priorities]], [[Brand positioning]], [[Self-funding]], [[Marketing]], [[Self-care]], [[Validation]]
+[[Resilience]], [[Company culture]], [[Parenting]], [[Therapy]], [[Self-awareness]], [[Empathy]], [[Entrepreneurship]], [[Communication]], [[Attachment style]], [[Self-care]], [[Sacrifice]], [[Financial independence]], [[Friendship]], [[Wealth]], [[Purpose]]

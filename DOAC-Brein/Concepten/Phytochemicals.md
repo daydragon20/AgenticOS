@@ -15,4 +15,4 @@ afleveringen: 1
 - In de blue zones eet men zelf geteeld, onbewerkt, fytochemisch rijk voedsel (o.a. geit- en schaapproducten van dieren die wilde planten eten), beweegt men natuurlijk, ervaart men weinig stress en heeft men sterke gemeenschap en geen verpleeghuizen of eenzaamheid. — [[0341 - The Longevity Expert The Truth About Ozempic, The Magic Weight Loss Drug]] `49:05`
 
 ## Verwant
-[[Preventive health]], [[Anabolic resistance]], [[Dairy]], [[Heart rate variability]], [[BDNF]], [[Microbiome]], [[Adverse childhood experiences]], [[Cholesterol]], [[Strength training]], [[Willpower]], [[Food addiction]], [[Sleep]], [[Longevity]], [[Meal planning]], [[Functional medicine]]
+[[Attachment style]], [[Psychedelics]], [[Artificial sweeteners]], [[Sarcopenia]], [[AMPK]], [[Strength training]], [[Biomarkers]], [[Willpower]], [[Purpose]], [[Dairy]], [[Blue zone]], [[Trauma]], [[Lifespan]], [[Epigenetics]], [[Neuroplasticity]]

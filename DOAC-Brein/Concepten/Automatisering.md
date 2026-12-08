@@ -26,4 +26,4 @@ afleveringen: 1
 - **Geautomatiseerde rekeningstructuur**: Salaris op de betaalrekening. → Automatisch naar spaarrekeningen per doel (vakantie, auto, aanbetaling). → Automatisch naar de beleggingsrekening, waar je niet aankomt. → Een vast bedrag voor guilt-free spending. → Creditcard automatisch volledig betalen elke maand. — [[0265 - The Money Expert Do Not Buy A House!... The 10 Ways To Make REAL Money! R]] `34:17`
 
 ## Verwant
-[[Cryptocurrency]], [[Emergency fund]], [[Status]], [[Prenup]], [[Fees]], [[Conscious spending plan]], [[Compound interest]], [[Rich life]], [[Scarcity of skills]], [[Buy vs rent]], [[Trader vs investor]], [[Opportunity cost]], [[Index fund]], [[Income growth]], [[Carrière & werk]]
+[[Emergency fund]], [[Impulsiviteit]], [[Rich life]], [[Carrière & werk]], [[Trader vs investor]], [[Prenup]], [[Opportunity cost]], [[Compound interest]], [[Scarcity of skills]], [[Phantom costs]], [[Income growth]], [[Status]], [[Target date fund]], [[Buy vs rent]], [[Diversificatie]]

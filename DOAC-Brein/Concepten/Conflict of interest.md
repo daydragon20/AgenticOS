@@ -24,4 +24,4 @@ afleveringen: 3
 - Een president moet zowel weloverwogen als besluitvaardig zijn, met oordeelsvermogen dat niet door corrupte belangen wordt gekleurd; hij wijst op buitenlands geld in het cryptofonds en bedrijven van Trumps familie. ⚠️ — [[0603 - Pete Buttigieg Saving the American Dream Before Time Runs Out]] `17:28`
 
 ## Verwant
-[[Loneliness]], [[Inequality]], [[Artificial intelligence]], [[Cholesterol]], [[Mediterranean diet]], [[Cardiac arrest]], [[LDL cholesterol]], [[Sleep]], [[Fasting]], [[Myocardial infarction]], [[Meditation]], [[Added sugar]], [[Relative risk reduction]], [[Exercise]], [[Pharmaceutical industry]]
+[[Loneliness]], [[Inequality]], [[Artificial intelligence]], [[Breathwork]], [[COVID-19 vaccine]], [[Social connection]], [[Exercise]], [[Relative risk reduction]], [[Insulin resistance]], [[Added sugar]], [[Meditation]], [[Ultra-processed food]], [[Chronic inflammation]], [[Cholesterol]], [[Mediterranean diet]]

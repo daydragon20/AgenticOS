@@ -13,4 +13,4 @@ afleveringen: 1
 - Behandeling van slaapapneu met een masker kan zwaarlijvige patienten eindelijk laten afvallen. — [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]] `29:47`
 
 ## Verwant
-[[Glymphatic system]], [[Sleepwalking]], [[Blue light]], [[Sleep]], [[Sleep deprivation]], [[Sleep tracker]], [[Cognitive decline]], [[Synesthesia]], [[Insomnia]], [[Smell]], [[Circadian rhythm]], [[Predictive brain]], [[Sleep reactivity]], [[Parasomnia]], [[Free will]]
+[[Alcohol]], [[Depression]], [[Trauma]], [[Sleepwalking]], [[Sleep reactivity]], [[Insulin resistance]], [[Chronotype]], [[Sleep hygiene]], [[Sleep deprivation]], [[Local sleep]], [[Narcolepsy]], [[Smell]], [[Melatonin]], [[Alzheimer's disease]], [[Sleep restriction]]

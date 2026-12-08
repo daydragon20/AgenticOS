@@ -20,4 +20,4 @@ afleveringen: 1
 - **Idee valideren zonder veel geld**: Bepaal kritieke aannames → Maak prototype of wachtlijst → Vraag vooruitbetaling (pre-order) of intentieverklaring → Doe kleine eerste productierun → Verzamel feedback en schaal pas daarna op — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `38:29`
 
 ## Verwant
-[[Precommitment]], [[Market research]], [[Skill acquisition]], [[Finance]], [[Scenario planning]], [[Repeat customer]], [[Procrastination]], [[Budgeting]], [[Habit]], [[Storytelling]], [[Gall's law]], [[Counter-signaling]], [[Goal setting]], [[Management]], [[Customer research]]
+[[Storytelling]], [[Sales]], [[Precommitment]], [[Creativity]], [[Goal setting]], [[Customer research]], [[Habit]], [[Market validation]], [[Experimentation]], [[Customer lifetime value]], [[Prototyping]], [[Procrastination]], [[Skill acquisition]], [[Product strategy]], [[Counter-signaling]]

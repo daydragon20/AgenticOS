@@ -31,4 +31,4 @@ afleveringen: 1
 - Wie in witteboordenwerk wil blijven moet AI-tools leren: vibe coding, Python, prompting en analyse zijn voorwaarden. Cembalest hanteert dit als eis voor iedereen die hij aanneemt. — [[0638 - AI Bubble JPMorgan's Michael Cembalest on the Risk of a Market Crash]] `1:55:07`
 
 ## Verwant
-[[Retirement savings rate]], [[Cost of capital]], [[Recession]], [[Open-weight model]], [[Circular financing]], [[Sports betting]], [[Commodity prices]], [[Total factor productivity]], [[PEG ratio]], [[Cash vs bonds]], [[Nvidia]], [[Credit spread]], [[Yield curve]], [[Neocloud]], [[Diversification]]
+[[Housing market]], [[Cost of capital]], [[Yield curve]], [[Open-weight model]], [[Credit spread]], [[Sports betting]], [[Recession]], [[Diversification]], [[Price discovery]], [[Retirement savings rate]], [[Means testing]], [[Circular financing]], [[Reserve currency]], [[Europe economy]], [[Learning]]

@@ -22,4 +22,4 @@ afleveringen: 5
 - Mensen reageren op hun traject (voelen dat ze verbeteren) minstens zoveel als op hun absolute niveau; dat gevoel van vooruitgang geeft voldoening. — [[0381 - David Epstein 10,000 Hours Is A Lie! The Morning Habit That’s Secretly Ru]] `05:10`
 
 ## Verwant
-[[Prioritization]], [[Hedonic adaptation]], [[Identity]], [[Self-awareness]], [[Carrière]], [[Boundaries]], [[Gratitude]], [[Ambition]], [[Addiction]], [[Meaning of life]], [[Optimism]], [[Social comparison]], [[Hobbies]], [[Relationships]], [[Goal setting]]
+[[Hedonic adaptation]], [[Carrière]], [[Prioritization]], [[Identity]], [[Self-awareness]], [[Boundaries]], [[Sales]], [[Acceptance]], [[Comfort zone]], [[Depression]], [[Gratitude]], [[Earning potential]], [[Envy]], [[Ambition]], [[Social comparison]]

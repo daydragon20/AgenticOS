@@ -16,4 +16,4 @@ afleveringen: 2
 - Een gesloten, nauwe attitude (iedereen is vijandig) creëert die werkelijkheid; een open, expansieve attitude ziet kansen en schept daardoor betere omstandigheden. — [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]] `1:08:27`
 
 ## Verwant
-[[Focus]], [[Entrepreneurship]], [[Compound interest]], [[Creativity]], [[Purpose]], [[Delayed gratification]], [[Attribution bias]], [[Gratitude]], [[Skill acquisition]], [[Mental health]], [[Addiction]], [[Negotiation]], [[Optimism]], [[Tribalism]], [[Vulnerability]]
+[[Creativity]], [[Purpose]], [[Compound interest]], [[Focus]], [[Entrepreneurship]], [[Groupthink]], [[Dopamine]], [[Manipulation]], [[Vulnerability]], [[Career change]], [[Human stupidity]], [[Health]], [[Testosterone]], [[Fear of success]], [[Adventure]]

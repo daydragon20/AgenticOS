@@ -16,4 +16,4 @@ afleveringen: 1
 - De opiatenepidemie begon met pillen voor chronische pijn, waar opiaten niet werken: ze sussen vroeg maar bouwen snel tolerantie en verslaving op en onderdrukken de ademhaling. Voor acute situaties zoals na een operatie zijn ze wel passend. — [[0335 - The Childhood Trauma Doctor Your Childhood Trauma Changes The Shape Of Yo]] `55:07`
 
 ## Verwant
-[[Addiction]], [[Vicarious trauma]], [[Inflammation]], [[Sleep]], [[Curiosity]], [[Intergenerational trauma]], [[Limbic system]], [[Amygdala]], [[Acute trauma]], [[Trauma]], [[Multiple hit hypothesis]], [[Chronic trauma]], [[Shame]], [[Repetition compulsion]], [[Self-talk]]
+[[Vicarious trauma]], [[Post-trauma syndrome]], [[Trauma]], [[Epigenetics]], [[Neuroplasticity]], [[Victimhood]], [[Repetition compulsion]], [[Otherness]], [[Acute trauma]], [[Curiosity]], [[Amygdala]], [[Inflammation]], [[Intergenerational trauma]], [[Self-talk]], [[Cognitive blind spot]]

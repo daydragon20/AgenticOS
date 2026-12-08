@@ -48,4 +48,4 @@ afleveringen: 6
 - **Charlamagnes genezingstoolkit**: Wekelijkse therapie → Meditatie en ademhalingsoefeningen → Reiki en kristallen → Plantaardige geneeskunde en een ayahuasca-reis → Gebed en dagelijkse affirmaties — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `1:00:39`
 
 ## Verwant
-[[Vulnerability]], [[Relationships]], [[Trauma]], [[Authenticity]], [[Self-awareness]], [[Intimacy]], [[Therapy]], [[Grief]], [[Accountability]], [[Identity]], [[Emotional regulation]], [[Love languages]], [[Honesty]], [[Happiness]], [[Resilience]]
+[[Vulnerability]], [[Trauma]], [[Relationships]], [[Authenticity]], [[Intimacy]], [[Self-awareness]], [[Grief]], [[Therapy]], [[Nuance]], [[Love languages]], [[Emotional regulation]], [[Honesty]], [[Identity]], [[Accountability]], [[Happiness]]

@@ -29,4 +29,4 @@ afleveringen: 2
 - **360-graden profiel van een date-zoeker**: Praat met broer, collega's en exen → Bouw een profiel op de consensus → Laat de kandidaat zelf niet meteen een lijst eisen — [[0433 - Paul Brunson Women Need To Lower Their Standards! If They Have These 3 Tr]] `23:05`
 
 ## Verwant
-[[Metacognition]], [[Jealousy]], [[Loneliness]], [[Homeostasis]], [[Delayed gratification]], [[Gratitude]], [[Dating]], [[Addiction]], [[Empathy versus compassion]], [[Satisfaction]], [[Habit]], [[Relationships]], [[Introversion and extroversion]], [[Agency]], [[Limbic system]]
+[[Metacognition]], [[Loneliness]], [[Jealousy]], [[Homeostasis]], [[Hedonic treadmill]], [[Dopamine]], [[Default mode network]], [[Beweging]], [[Serotonin]], [[Purpose]], [[Habit]], [[Meaning]], [[Emotional contagion]], [[Oxytocin]], [[Gratitude]]

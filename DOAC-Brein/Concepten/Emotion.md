@@ -60,4 +60,4 @@ afleveringen: 8
 - **Modelmatige verandering in vijf stappen (leren-ervaren-voelen-herhalen)**: Neem nieuwe wetenschappelijke informatie op en herhaal ze → Leg het aan een ander uit tot het in je hersenen zit → Creëer de omgeving en instructie zodat gedrag past bij intentie → Doe de ervaring en voel de emotie → Herhaal tot het lichaam het beter kent dan de bewuste geest — [[0272 - Doctor Joe Dispenza Your Thoughts Are Making You Sick! You MUST Do This B]] `18:27`
 
 ## Verwant
-[[Anxiety]], [[Relationships]], [[Habit]], [[Storytelling]], [[Creativity]], [[Happiness]], [[Addiction]], [[Trauma]], [[Sleep]], [[Confidence]], [[Curiosity]], [[Hiring]], [[Gratitude]], [[Communication]], [[Decision making]]
+[[Anxiety]], [[Habit]], [[Relationships]], [[Storytelling]], [[Creativity]], [[Happiness]], [[Trauma]], [[Addiction]], [[Confidence]], [[Sleep]], [[Curiosity]], [[Hiring]], [[Alcohol]], [[Career]], [[Gratitude]]

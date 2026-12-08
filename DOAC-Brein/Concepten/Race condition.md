@@ -14,4 +14,4 @@ afleveringen: 1
 - Het 'andere' verhaal van China als nieuwe vijand voedt competitie en paranoia, de prikkels die zelfbeschadiging veroorzaken; de paranoia moet worden teruggebracht. — [[0278 - Google DeepMind Co-founder AI Could Release A Deadly Virus - It’s Getting]] `39:11`
 
 ## Verwant
-[[Omni-use technology]], [[Unemployment]], [[Open source]], [[Energy]], [[Radical abundance]], [[Scaling laws]], [[Geopolitics]], [[Containment]], [[Quantum computing]], [[Transhumanism]], [[Universal basic income]], [[Short-termism]], [[Synthetic pathogens]], [[Precautionary principle]], [[Synthetic biology]]
+[[Open source]], [[Pessimism aversion trap]], [[Autonomous weapons]], [[Choke points]], [[Universal basic income]], [[Precautionary principle]], [[Public benefit corporation]], [[Transhumanism]], [[Proliferation]], [[Cybersecurity]], [[Superintelligence]], [[Containment]], [[Scaling laws]], [[Energy]], [[Quantum computing]]

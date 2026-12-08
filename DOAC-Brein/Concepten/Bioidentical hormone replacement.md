@@ -18,4 +18,4 @@ afleveringen: 1
 - Informed consent en risico-batenanalyse zijn de kern; ze vergelijkt het met de Women's Health Initiative, waarbij vrouwen werden afgeschaald van hormoontherapie omdat progestine in plaats van progesteron werd onderzocht; recent zou de data zijn herzien. ⚠️ — [[0365 - The Ozempic Expert Ozempic Transforms Your Gut Microbiome! People Are Bei]] `1:36:27`
 
 ## Verwant
-[[Strength training]], [[Addiction]], [[Fertility]], [[Neuroinflammation]], [[Food noise]], [[Circadian rhythm]], [[Compounding pharmacy]], [[Gut microbiome]], [[Peptide]], [[Heat shock proteins]], [[Microdosing]], [[Metabolic dysfunction]], [[Leptin resistance]], [[Risk-reward ratio]], [[GLP-1]]
+[[Dopamine]], [[Sarcopenia]], [[Strength training]], [[Food noise]], [[Microdosing]], [[Compounding pharmacy]], [[Epigenetics]], [[Metabolic dysfunction]], [[Insulin resistance]], [[Protein]], [[Heat shock proteins]], [[Gut microbiome]], [[Leptin resistance]], [[Neuroinflammation]], [[Risk-reward ratio]]

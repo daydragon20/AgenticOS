@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 7
+afleveringen: 8
 ---
 # Mastery
 
-*Komt voor in 7 aflevering(en).*
+*Komt voor in 8 aflevering(en).*
 
 ## Hoe gasten het zien
 - De aangeboren drang om beter te worden in iets dat ertoe doet, zoals hobbymuzikanten en amateurvoetballers laten zien. — [[0130 - The Real Trick To Long Term Motivation Daniel Pink]]
@@ -49,6 +49,7 @@ afleveringen: 7
 - In de eerste levensfase moet je niet zoeken naar geld of reputatie, maar naar echte, diepe vaardigheden; twee of drie daarvan laten je op je 30e iets unieks combineren. Vaardigheden zijn het goud van de 21e eeuw. — [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]] `20:24`
 - Focus moet tot de fijnste korrel gaan: waarover je precies schrijft of bouwt. Je merkt afwijking aan een innerlijke radar; terugkeren is pijnlijk maar daarna zeer bevredigend. — [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]] `39:07`
 - Succes bij zichtbare mensen kost jaren van onzichtbare grind: 50 Cent werkte onwaarschijnlijk hard, werd neergeschoten en door zijn label gedropt voor Eminem hem opmerkte. Groei is eerst traag en dan snel (Stevens podcast was drie jaar vlak). — [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]] `41:43`
+- Bewustzijn investeert in zichzelf door bewuster te worden, zoals een echte gamer niet het level wil winnen maar een betere speler wil worden; Gawdat oefent zo 45 minuten per dag, vier keer per week, Halo. — [[0499 - Ex-Google Exec (Mo Gawdat) on AI The Next 15 Years Will Be Hell Before We]] `02:00:29`
 
 ## Verwant
-[[Creativity]], [[Resilience]], [[Purpose]], [[Narcissism]], [[Body language]], [[Confidence]], [[Social media]], [[Communication]], [[Regret]], [[Gratitude]], [[Vulnerability]], [[Power]], [[Self-control]], [[Human nature]], [[Depression]]
+[[Creativity]], [[Resilience]], [[Purpose]], [[Communication]], [[Body language]], [[Narcissism]], [[Confidence]], [[Power]], [[Social media]], [[Critical thinking]], [[Self-awareness]], [[Happiness]], [[Leadership]], [[Regret]], [[Vulnerability]]

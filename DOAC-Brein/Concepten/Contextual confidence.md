@@ -13,4 +13,4 @@ afleveringen: 1
 - Sociale angst vraagt langzame desensitisatie (exposure). Vinh gebruikte goochelen als kruk en voelde zich zonder kaarten niet waardevol; communicatieve vaardigheid gaat overal mee naartoe en bouwt contextual confidence. — [[0449 - The Public Speaking Expert This Speaking Mistake Makes People Ignore You!]] `1:53:13`
 
 ## Verwant
-[[Pitch variety]], [[Rapport]], [[Pause]], [[Accent]], [[Small talk]], [[Storytelling]], [[Public speaking]], [[Mirroring]], [[Identity]], [[VAKS]], [[Rate of speech]], [[Neutral ears]], [[Volume]], [[Nervousness]], [[Communication skills]]
+[[Yes and technique]], [[Storytelling]], [[Filler words]], [[Small talk]], [[Volume]], [[Pause]], [[Record and review]], [[Tonality]], [[Proxemics]], [[Rate of speech]], [[Rapport]], [[Introversion]], [[Accent]], [[Vocal foundations]], [[Public speaking]]

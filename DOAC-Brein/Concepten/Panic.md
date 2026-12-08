@@ -12,4 +12,4 @@ afleveringen: 1
 - Onderscheid binnen anticipatiestress: vrees is een uitdaging in de toekomst (je kunt niets doen tot die er is); zorgen zijn onzekerheid; angst (anxiety) is een kwestie van je eigen vermogen; paniek is een kwestie van tijd (heb ik genoeg tijd?). — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `2:11:08`
 
 ## Verwant
-[[Noise]], [[Priorities]], [[Gratitude]], [[Status]], [[Focus]], [[Limit, learn, lesson]], [[Body scan]], [[Sleep]], [[Meetings]], [[Parasympathetic nervous system]], [[Pareto principle]], [[Longevity]], [[Relationships]], [[Anticipation of threat]], [[Time]]
+[[Attachment style]], [[Scripts]], [[Comfort zone]], [[Creativity]], [[Productivity]], [[Friendship]], [[Purpose]], [[Four modalities of stress]], [[Priorities]], [[Career change]], [[Trauma]], [[Social connection]], [[Gratitude]], [[Scarcity vs abundance]], [[Workaholism]]

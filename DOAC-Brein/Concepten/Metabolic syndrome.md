@@ -22,4 +22,4 @@ afleveringen: 3
 - Slechts 1 op 8 Amerikaanse volwassenen en 1 op 4 mensen van 20-40 jaar scoren normaal op alle vijf metabole maten; minstens 50% van de patiënten met een hartinfarct heeft metabool syndroom. — [[0370 - The Doctor That Got Banned For Speaking Out “We've Been Lied To About Med]] `1:40:09`
 
 ## Verwant
-[[Ultra-processed food]], [[Insulin resistance]], [[Addiction]], [[Sleep]], [[Fasting]], [[Mitochondria]], [[Cortisol]], [[Added sugar]], [[Sugar]], [[Inflammation]], [[Schizophrenia]], [[Bipolar disorder]], [[Autism]], [[Mental health epidemic]], [[ADHD]]
+[[Insulin resistance]], [[Ultra-processed food]], [[Mitochondria]], [[Cortisol]], [[Sleep]], [[Addiction]], [[Fasting]], [[Added sugar]], [[Ketone bodies]], [[Depression]], [[Autism]], [[Trauma]], [[Epigenetics]], [[Metabolic health]], [[Sugar]]

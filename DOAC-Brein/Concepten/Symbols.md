@@ -17,4 +17,4 @@ afleveringen: 1
 - Een religieus symbool in de omgeving maakt religieuze mensen eerlijker; afbeeldingen van ogen laten mensen zich eerlijker gedragen en verminderen winkeldiefstal. ⚠️ — [[0260 - The Psychology Master The Colour That Makes You Attractive, How Your Name]] `56:49`
 
 ## Verwant
-[[Color psychology]], [[Action]], [[Grit]], [[Mindset]], [[Nature]], [[Gratitude]], [[Recombination]], [[Nine-ending crisis]], [[Availability heuristic]], [[Stuckness]], [[Addiction]], [[Brainstorming]], [[Expectations]], [[Curiosity]], [[Pareto principle]]
+[[Hedonic adaptation]], [[Quitting]], [[Name fluency]], [[Creativity]], [[Acceptance]], [[Well-being]], [[Social facilitation]], [[Luck]], [[Habit]], [[Experimentation]], [[Meaning]], [[Career]], [[Compound effect]], [[Weather]], [[Pivot]]

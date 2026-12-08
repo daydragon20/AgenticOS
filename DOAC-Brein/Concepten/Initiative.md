@@ -30,4 +30,4 @@ afleveringen: 3
 - **Ideeën omzetten in actie (action cycle, Frese)**: Laat nooit een idee zonder actie → Plan concrete eerste stappen zoals bellen, schrijven of aanbieden → Herhaal tot het routine wordt — [[0084 - World Leading Mindset Expert How To Reach Your Full Potential - Matthew S]] `01:07:47`
 
 ## Verwant
-[[Communication]], [[Happiness]], [[Career]], [[Fame]], [[Leadership]], [[Action]], [[Fixed mindset]], [[Learned behavior]], [[Psychological safety]], [[Mental health]], [[Skill acquisition]], [[Complacency]], [[Open-mindedness]], [[Meetings]], [[AI]]
+[[Career]], [[Fame]], [[Leadership]], [[Communication]], [[Happiness]], [[Hedonic adaptation]], [[Conformity]], [[Wisdom of the crowd]], [[Echo chamber]], [[Habit]], [[Personal brand]], [[Meaning]], [[Complacency]], [[Hierarchy]], [[Social connection]]

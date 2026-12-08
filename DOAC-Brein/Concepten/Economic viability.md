@@ -18,4 +18,4 @@ afleveringen: 1
 - In een kapitalistische samenleving hangt veel (gezondheidszorg, kansen) aan geld, en Galloway ziet dat de seksuele en maatschappelijke waarde van een man sterk met economische kracht correleert; hij adviseert elke jonge man economisch levensvatbaar te worden (sparen, discipline). ⚠️ — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `1:33:10`
 
 ## Verwant
-[[Dating]], [[Mental health]], [[Addiction]], [[Effort]], [[Self-worth]], [[Habit formation]], [[Empathy]], [[Provider, protector, procreator]], [[Self-care]], [[Relationships]], [[Online dating]], [[Social skills]], [[Therapy]], [[Gender gap in education]], [[Rejection resilience]]
+[[Gender roles]], [[Alcohol]], [[Self-care]], [[Effort]], [[Generation Z]], [[Fiction reading]], [[Education]], [[Depression]], [[Trauma]], [[Male role model]], [[Emotional intelligence]], [[Men's group]], [[Gender gap in education]], [[Marriage]], [[Surplus value]]

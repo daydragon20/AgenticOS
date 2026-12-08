@@ -15,4 +15,4 @@ afleveringen: 1
 - Voorspellingen komen niet alleen uit eigen ervaring maar ook uit tv, boeken, films en gesprekken; het brein kan stukjes verleden herordenen tot een nieuwe ervaring. — [[0462 - Top Neuroscientist Anxiety Is A Predictive Error In The Brain! Heres The]] `34:23`
 
 ## Verwant
-[[Prediction error]], [[Social contagion]], [[Addiction]], [[Chronic pain]], [[Sleep]], [[Interval training]], [[Circadian rhythm]], [[Predictive brain]], [[Agency]], [[Identity]], [[Essentialism]], [[Communication]], [[Trauma]], [[Anxiety]], [[Serotonin]]
+[[Social support]], [[Dopamine]], [[Alcohol]], [[Serotonin]], [[Body budget]], [[Depression]], [[Trauma]], [[Hormonal contraception]], [[Mindfulness]], [[Chronic pain]], [[Essentialism]], [[Inflammation]], [[Anxiety]], [[Predictive brain]], [[Identity]]

@@ -14,4 +14,4 @@ afleveringen: 1
 - Veel van wat mensen voedselallergieën noemen is volgens hem een probleem met darmmotiliteit. Een echte allergie is consistent; als je een voedingsmiddel soms wel en soms niet verdraagt, is het geen allergie. De darm werkt als een lopende band: verander het tempo en de hele reeks ontspoort. ⚠️ — [[0225 - The Man Who Predicts How Long You Have Left To Live (To The Nearest Month]] `33:36`
 
 ## Verwant
-[[Folic acid]], [[Sleep]], [[Methylfolate]], [[ADHD]], [[Vitamin D3]], [[COMT]], [[Fasting]], [[Circadian rhythm]], [[Emotional regulation]], [[First light]], [[Mortality science]], [[Oxygen therapy]], [[Serotonin]], [[Modifiable risk factor]], [[Triglycerides]]
+[[Mortality science]], [[Breathwork]], [[Serotonin]], [[Hypoxia]], [[Superhuman protocol]], [[Cold exposure]], [[Triglycerides]], [[MTHFR]], [[Insulin resistance]], [[Emotional regulation]], [[ADHD]], [[COMT]], [[Methylfolate]], [[Modifiable risk factor]], [[Methylation]]

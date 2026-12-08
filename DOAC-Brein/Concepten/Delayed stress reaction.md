@@ -13,4 +13,4 @@ afleveringen: 1
 - Een vertraagde stressreactie: onder acute stress houden we het bij elkaar (als een dam) en pas als de dreiging weg is komt de emotie. Daarom voelde het na de pandemie niet als de 'roaring twenties'; angst, depressie, slaapproblemen en moeheid zijn nu hoger dan in 2020-2021. — [[0316 - The Mental Health Doctor “Sitting Is Increasing Your Anxiety!”, Your Phon]] `04:40`
 
 ## Verwant
-[[Doomscrolling]], [[Toxic resilience]], [[Popcorn brain]], [[Multitasking]], [[Microbiome]], [[Resilience rule of two]], [[Sleep]], [[Parasympathetic nervous system]], [[Media diet]], [[Brain drain]], [[Amygdala]], [[Atypical burnout]], [[HPA axis]], [[Therapeutic presence]], [[Gut-brain axis]]
+[[Popcorn brain]], [[Toxic resilience]], [[Time blocking]], [[Hustle culture]], [[Expressive writing]], [[Exercise]], [[Diaphragmatic breathing]], [[Resilience rule of two]], [[Media diet]], [[MOST goal]], [[Loneliness]], [[Emotional eating]], [[Doomscrolling]], [[Amygdala]], [[Microbiome]]

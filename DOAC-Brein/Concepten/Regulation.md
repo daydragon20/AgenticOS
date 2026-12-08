@@ -41,4 +41,4 @@ afleveringen: 7
 - **Tien containment-gebieden (genoemde: veiligheid, audits, choke points, belasting)**: Veiligheid: AI's ontwikkelen die andere AI's helpen beheersen → Audits: auditen wat in open-sourcemodellen wordt gebouwd → Choke points: toegang tot kabels, chips en cloud beperken → Belasting op AI-bedrijven om herscholing en onderwijs te financieren en de technologie af te remmen (internationaal gecoördineerd) — [[0278 - Google DeepMind Co-founder AI Could Release A Deadly Virus - It’s Getting]] `1:15:24`
 
 ## Verwant
-[[Artificial intelligence]], [[Parenting]], [[Universal basic income]], [[Remote work]], [[Loneliness]], [[Resilience]], [[Burnout]], [[Happiness]], [[Creativity]], [[Relationships]], [[Security]], [[Hiring]], [[Motivation]], [[Leadership]], [[Social media]]
+[[Artificial intelligence]], [[Parenting]], [[Universal basic income]], [[Remote work]], [[Loneliness]], [[Resilience]], [[Creativity]], [[Burnout]], [[Happiness]], [[Security]], [[Leadership]], [[Hiring]], [[Motivation]], [[Relationships]], [[Cybersecurity]]

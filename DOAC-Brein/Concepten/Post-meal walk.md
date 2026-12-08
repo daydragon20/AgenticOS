@@ -22,4 +22,4 @@ afleveringen: 1
 - **Beweging na het eten**: Gebruik je spieren zo'n 10 minuten na de maaltijd → Wandelen, opruimen, hond uitlaten, sporten of calf raises — [[0386 - Glucose Goddess The Scary New Research On Sugar!]] `25:29`
 
 ## Verwant
-[[Sugar]], [[Starch]], [[Fiber]], [[Calorie]], [[Food order]], [[Fruit juice]], [[Soleus muscle]], [[Vinegar]], [[Savory breakfast]], [[Glucose spike]], [[Cravings]], [[Mitochondria]], [[Whole fruit]], [[Vegetable starter]], [[Acetic acid]]
+[[Fruit juice]], [[Starch]], [[Sugar]], [[Soleus muscle]], [[Food order]], [[Cravings]], [[Glucose spike]], [[Acetic acid]], [[Mitochondria]], [[Calorie counting]], [[Inflammation]], [[PCOS]], [[Vegetable starter]], [[Vinegar]], [[Savory breakfast]]

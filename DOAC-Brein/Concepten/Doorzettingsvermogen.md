@@ -12,4 +12,4 @@ afleveringen: 1
 - Een vriend vroeg waarom hij elke avond vijf uur eten bezorgde; Will twijfelde even in zijn kleine kamer en besloot toen door te gaan omdat het werkte. Hij kwam nooit dicht bij stoppen, vanwege verantwoordelijkheid voor restaurants en riders. — [[0088 - Deliveroo Founder - From £0 to £5 Billion Will Shu]] `39:11`
 
 ## Verwant
-[[Ambitie]], [[Schaal en cultuur]], [[Focus]], [[Emotionele connectie met eten]], [[Dogfooding]], [[Geld en geluk]], [[Identiteit en werk]], [[Relaties]], [[Angst en stress]], [[Product-market fit]], [[Timing]], [[Marktpenetratie]], [[Bootstrapping]], [[Gig economy]], [[Veerkracht]]
+[[Rider welzijn]], [[Identiteit en werk]], [[Beursgang]], [[Ontslag]], [[Onzekerheid]], [[Ambitie]], [[Veerkracht]], [[Geld en geluk]], [[Concurrentie]], [[Rust nemen]], [[Marketing]], [[Emotieregulatie]], [[Dogfooding]], [[Relaties]], [[Verantwoordelijkheid]]

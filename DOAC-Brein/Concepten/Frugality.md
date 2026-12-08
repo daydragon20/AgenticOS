@@ -22,4 +22,4 @@ afleveringen: 2
 - **Basisalgoritme voor financiële zekerheid**: Focus: kies iets waar je goed in bent met >90% werkgelegenheid en waarvoor mensen betalen → Investeer ongeveer 10.000 uur en zet door → Leef onder je stand zoals een stoïcijn → Beleg minstens twee derde in goedkope indexfondsen en diversifieer → Handel niet en laat tijd werken — [[0286 - The Relationships Professor “This Is An Emergency!” The Number Of Men Hav]] `36:30`
 
 ## Verwant
-[[Time management]], [[Compound interest]], [[Diversification]], [[Artificial intelligence]], [[Motivation]], [[Index fund]], [[Resilience]], [[Grit]], [[Dating]], [[Mental health]], [[Workplace relationships]], [[Deaths of despair]], [[Addiction]], [[Vocational training]], [[Investing]]
+[[Diversification]], [[Compound interest]], [[Motivation]], [[Time management]], [[Artificial intelligence]], [[Index fund]], [[Resilience]], [[Alcohol]], [[Third places]], [[Remote work]], [[Wealth]], [[Purpose]], [[Male role model]], [[Networking]], [[Deaths of despair]]

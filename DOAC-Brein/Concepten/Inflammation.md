@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 21
+afleveringen: 26
 ---
 # Inflammation
 
-*Komt voor in 21 aflevering(en).*
+*Komt voor in 26 aflevering(en).*
 
 ## Hoe gasten het zien
 - Cytokinen-activiteit van het immuunsysteem die awe en prosociale emoties dempen. — [[0219 - The Happy Life Scientist How To FINALLY Beat Stress, Worry & Uncertainty!]]
@@ -21,6 +21,10 @@ afleveringen: 21
 - Ontsteking, genoemd als gevolg van glucosepieken. — [[0386 - Glucose Goddess The Scary New Research On Sugar!]]
 - Systemische ontsteking is een blijvende belasting van het budget, omdat het immuunsysteem duur is om te draaien. — [[0462 - Top Neuroscientist Anxiety Is A Predictive Error In The Brain! Heres The]]
 - Ontsteking is de gemeenschappelijke bodem voor veel chronische ziekten en voedt kanker als benzine op een smeulend vuur. — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]]
+- Ontsteking is een verdedigingsmechanisme (de 'marines' van witte bloedcellen); het probleem is chronische ontsteking, niet de acute. — [[0501 - No.1 Herbal Medicine Expert This Over The Counter Drug Is Quietly Killing]]
+- Chronische ontsteking door visceraal vet verbindt hartziekte, kanker, diabetes en auto-immuunziekte. — [[0507 - Water Fasting Scientist Surprising Link Between Fasting & Cancer! Fasting]]
+- Reactie op iets lichaamsvreemds; volgens hem de onderliggende oorzaak van plaquevorming, ruptuur en bloedstolling. — [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]]
+- Chronische ontsteking als gemeenschappelijke noemer bij PCOS, endometriose, eikwaliteit en botverlies; beïnvloedbaar via darmen, slaap, stress en beweging. — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]]
 - Creatine verlaagt ontstekingsmarkers vooral bij lang duursport (Ironman) en spierschade-markers bij krachttraining, geen vervanging voor ibuprofen. — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]]
 - Chronische of stressgedreven ontsteking (CRP) beïnvloedt bloedmarkers; verlaging kan cholesterol normaliseren. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]]
 - Chronische lage ontsteking verschuift microglia naar destructief en verbreekt de controle van de prefrontale cortex over de amygdala. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]]
@@ -34,6 +38,13 @@ afleveringen: 21
 - **Eet vis of neem omega-3 en verzorg je tandvlees.** — Verminderen ontsteking; 93% heeft omega-3-tekort (Amen). — [[0310 - The Top 7 Belly Fat Burning Hacks For 2024 That Are PROVEN To Work!]] `36:34`
 - **Zoek verbinding met anderen.** — Eenzaamheid versnelt dementie. — [[0310 - The Top 7 Belly Fat Burning Hacks For 2024 That Are PROVEN To Work!]] `36:34`
 - **Neem omega-3 (hoog) en weinig omega-6, en eventueel een kinderaspirine met eten ter vermindering van ontsteking, alleen met toestemming van een arts.** — Om systemische ontsteking, een metabole last, te verminderen. — [[0462 - Top Neuroscientist Anxiety Is A Predictive Error In The Brain! Heres The]] `1:28:46`
+- **Gebruik een mosterdpleister, cayennepleister of mosterdbad bij gewrichtspijn.** — Het brengt bloed direct naar het gewricht zodat de pijnlijke ontsteking dat niet hoeft te doen. — [[0501 - No.1 Herbal Medicine Expert This Over The Counter Drug Is Quietly Killing]] `1:02:07`
+- **Probeer beweging, dans of ademoefeningen bij gewrichts- of rugpijn en vergrendelde gewrichten.** — Bij een geblokkeerd gewricht helpt losmaken. — [[0501 - No.1 Herbal Medicine Expert This Over The Counter Drug Is Quietly Killing]] `1:04:13`
+- **Onderdruk acute ontsteking niet automatisch met ibuprofen; vraag je af waarom de ontsteking er is en verminder die oorzaak eerst.** — Ontsteking is een verdediging; onderdrukken stopt het interne schoonmaken. — [[0501 - No.1 Herbal Medicine Expert This Over The Counter Drug Is Quietly Killing]] `1:05:48`
+- **Laat een coronaire calciumscore en een ontstekingspaneel doen vanaf 30 jaar.** — Toont plaque en ontsteking vóór klachten. — [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]] `01:45:36`
+- **Eet vooral planten, vezels, hele voeding, gezonde vetten en eiwit en vermijd ultrabewerkt eten bij PCOS en insulineresistentie.** — Vezels voeden het microbioom dat estrogeen verwerkt en verlagen ontsteking en insuline. — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]] `42:02`
+- **Train kort en intens bij PCOS en let op voedselinname en timing.** — Dit verlaagt totale ontsteking zonder de pil te hoeven nemen. — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]] `48:45`
+- **Verlaag ontsteking en insulineresistentie vanaf jonge leeftijd als je later zwanger wilt worden.** — Dit zijn de variabelen die de eikwaliteit beïnvloeden en gelden ook tijdens IVF. — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]] `2:02:42`
 
 ## Inzichten
 - Na de diagnose veranderde ze niet de grote levenskeuzes (omdat die al bewust waren), maar wel haar leefstijl: haar dieet en beweging, gericht op minder ontsteking, omdat het een immuunziekte betreft. — [[0169 - VP Of Meta Running A Trillion Dollar Business With An Incurable Illness N]] `55:51`
@@ -79,6 +90,30 @@ afleveringen: 21
 - Visceraal vet groeit voorbij zijn eigen bloedvoorziening, wordt zuurstofarm en ontstekingsrijk, drukt op organen en lekt ontsteking, wat kanker voedt als benzine op een smeulend vuur. — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]] `1:29:49`
 - Bij 3.000 normaal gebouwde Zweedse vrouwen (Cornell) had wie te veel lichaamsvet had volgens DEXA over 13 jaar een drievoudig risico op borstkanker, gekoppeld aan hogere ontstekingsmarkers; visceraal vet is gekoppeld aan 14 andere kankers. — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]] `1:32:29`
 - Lactobacillus reuteri verlaagt ontsteking, bouwt immuniteit op, stimuleert oxytocine en, gekauwd, doodt bacteriën van gaatjes en tandvleesziekte. ⚠️ — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]] `1:55:58`
+- Omega-3 remt ontsteking en daarmee depressie: bij mensen die met een ontstekingsmolecuul (LPS) werden ingespoten verscheen depressie, maar met EPA-suppletie werden de symptomen afgezwakt. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `1:26:37`
+- Koorts is een verdediging: bij twee graden hogere temperatuur werken witte bloedcellen twee tot drie keer actiever. ⚠️ — [[0501 - No.1 Herbal Medicine Expert This Over The Counter Drug Is Quietly Killing]] `48:30`
+- Gewrichten hebben van nature een slechte doorbloeding, waardoor afvalstoffen er zich ophopen, zoals in een sifon onder een wasbak. Ontsteking brengt met brute kracht bloed naar het gewricht om dit schoon te maken, en dat doet pijn. — [[0501 - No.1 Herbal Medicine Expert This Over The Counter Drug Is Quietly Killing]] `1:01:03`
+- Een mosterd- of cayennepleister brengt zelf bloed naar het gewricht, waardoor de pijnlijke ontsteking dat minder hoeft te doen. Dat verlaagt de pijn. ⚠️ — [[0501 - No.1 Herbal Medicine Expert This Over The Counter Drug Is Quietly Killing]] `1:02:07`
+- Ontstekingsremmers (NSAID's zoals ibuprofen, afgeleid van salicylzuur) zetten het ontstekingsproces uit. Mills vraagt altijd waarom de ontsteking nodig was en probeert de behoefte stroomopwaarts te verminderen. — [[0501 - No.1 Herbal Medicine Expert This Over The Counter Drug Is Quietly Killing]] `1:05:17`
+- Ontsteking is een gezonde reactie en geen vijand: witte bloedcellen (neutrofielen, 'marines') ruimen op en gaan terug naar de kazerne. Pas als de rommel blijft binnenstromen wordt het chronische ontsteking die hulp nodig heeft. — [[0501 - No.1 Herbal Medicine Expert This Over The Counter Drug Is Quietly Killing]] `1:07:23`
+- Bij acute ontsteking (zoals een verstuikte enkel) is het overwegende advies die niet te onderdrukken, behalve als je kort ergens fit voor moet zijn. — [[0501 - No.1 Herbal Medicine Expert This Over The Counter Drug Is Quietly Killing]] `1:09:25`
+- Moderne ziekten van overmaat (hartziekte, diabetes, auto-immuun, sommige kankers) waren vroeger 'ziekten van koningen'; nu eet iedereen te veel. — [[0507 - Water Fasting Scientist Surprising Link Between Fasting & Cancer! Fasting]] `08:15`
+- Visceraal vet gedraagt zich als een tumor: ontstekingsstoffen daarvan veroorzaken hartziekte, kanker, diabetes en auto-immuunziekten; weinig kilo visceraal vet kan veel schade doen. — [[0507 - Water Fasting Scientist Surprising Link Between Fasting & Cancer! Fasting]] `08:46`
+- Hogere bèta-hydroxyboterzuur stimuleert BDNF; BDNF beschermt tegen oxidatieve schade (dementie) en stijgt ook bij beweging. Vasten en beweging delen cardiometabole effecten omdat ze beide de gevolgen van overmaat (visceraal vet, ontsteking) wegnemen. — [[0507 - Water Fasting Scientist Surprising Link Between Fasting & Cancer! Fasting]] `10:18`
+- Weinig mensen zijn objectief gezond: 2 tot 2,5% (sommige studies 12%) heeft biomarkers in de gezonde zone; veel mensen hebben hoger visceraal vet en ontstekingsmarkers. ⚠️ — [[0507 - Water Fasting Scientist Surprising Link Between Fasting & Cancer! Fasting]] `45:45`
+- Een hartaanval ontstaat niet doordat een plaque de vaten dichtmaakt maar doordat een kleine plaque scheurt en het bloed er een stolsel op vormt. Ontsteking veroorzaakt de scheur, dus drie dingen gaan mis: plaquevorming, plaqueinstabiliteit en stolling. — [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]] `05:41`
+- Inflammatie maakt het bloed klonteriger; deze combinatie van plaque, instabiele plaque en stolling is volgens hem de 'perfect storm' achter de epidemie van hartziekte. — [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]] `07:44`
+- Insuline is atherogeen: het stimuleert gladde spiercellen in vaatwanden, veroorzaakt vaatvernauwing, maakt bloed klonteriger en veroorzaakt ontsteking. — [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]] `10:48`
+- Ectopisch vet (rond lever, alvleesklier en hart) is ontstekingsbevorderend; vet rond de kransslagaders stimuleert plaquevorming en is met CT te meten. — [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]] `21:45`
+- Ongeveer 70% van de huizen zou schimmelproblemen hebben; schimmel kan je opnieuw besmetten via sinussen en darm en laaggradige ontsteking geven. Na sanering ziet hij de voortgang van kransslagaderziekte afvlakken. ⚠️ — [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]] `59:11`
+- Bij schijnbaar gezonde mensen met verstopte kransslagaders is er altijd een niet-geïdentificeerde bron van ontsteking: schimmel, lekkende darm, voedselgevoeligheid (zoals onopgemerkte coeliakie), pesticiden. — [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]] `01:02:14`
+- Gewrichtspijn, reuma en psoriasis verbeteren volgens zijn ervaring uniform als hij dieet, darm en ontsteking aanpakt, omdat ze op ontsteking berusten. ⚠️ — [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]] `01:14:05`
+- Slechte tanden, mondbacteriën en chronische (schimmel)sinusitis worden gekoppeld aan aortaklepvernauwing, coronaire verkalking en kransslagaderziekte. ⚠️ — [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]] `01:15:09`
+- Depressie ziet hij als ontsteking in de hersenen en niet als iets psychologisch; mentale mist, vergeetachtigheid en slaapproblemen duiden op ontsteking en verbeteren soms door anti-inflammatoir eten. ⚠️ — [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]] `01:47:09`
+- Onvruchtbaarheid is een vroege waarschuwing: wie het heeft heeft een 80% hoger risico op hartaanval, 75% hoger op metabool syndroom, meer kanker en vroege dood, doordat ontsteking en insulineresistentie er achter zitten. ⚠️ — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]] `35:52`
+- Endometriose is een inflammatoire en deels auto-immuunziekte: baarmoederweefsel buiten de baarmoeder groeit onder invloed van estrogeen, vormt verklevingen en vervormt de anatomie. Een officiële diagnose vraagt vaak operatie, en 50% van de onverklaarde onvruchtbaarheid blijkt endometriose. — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]] `1:06:22`
+- Veel meisjes cycleren niet normaal; bot wordt opgebouwd van 15 tot 25. Ontstekingsmarkers (IL-6, CRP, TNF) remmen botvorming, lage estrogeen en een inactieve leefstijl versterken dat, en dat zet 20- en 30-jarigen met weinig botdichtheid de overgang in. — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]] `1:22:21`
+- Chronische ontsteking en insulineresistentie beschadigen de mitochondriën van eitjes; dit versnelt achteruitgang van eikwaliteit, ook zonder PCOS of endometriose. — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]] `2:23:32`
 - Creatine verlaagt ontstekingsmarkers vooral bij langdurig duursport (Ironman: 20 g/dag, 5 dagen vooraf) en spierschade-markers bij krachttraining; het is geen ontstekingsremmer zoals ibuprofen. — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `40:43`
 - Een cliënt met totaal cholesterol 347 ging naar 223 met meer vezels en forse stressreductie, en CRP van 2 naar 0,2; van 223 naar 163 kwam er een statine van zijn medisch team bij. Leefstijl én geneeskunde samen werkten beter dan één van beide. ⚠️ — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `1:10:46`
 - Bloedwaarden zijn niet statisch maar reageren op het hele systeem: sommige (CRP, glucose, deels cholesterol) gaan omhoog bij stress en ontsteking, andere (vitamine D) omlaag; dit heet acute-fase-reactanten. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `1:11:17`
@@ -89,5 +124,10 @@ afleveringen: 21
 - Vervuilde lucht (PM2.5 uit bijvoorbeeld bosbranden) activeert ook microglia. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `1:09:51`
 - Maagzuurremmers (PPI's) veranderen de pH van de darm en de bacteriën, kunnen de darmwand lekkend maken, waardoor ontstekingsstoffen de hersenen bereiken en microglia verschuiven. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `1:18:49`
 
+## Protocollen
+- **Mosterdbad of capsicumpleister voor gewrichtspijn**: Gebruik een capsicum- of mosterdpleister op het pijnlijke gewricht (apotheek). → Of leg de vingers in een verdunde warme mosterdoplossing. → Let op hoe snel het gewricht losser voelt. — [[0501 - No.1 Herbal Medicine Expert This Over The Counter Drug Is Quietly Killing]] `1:03:09`
+- **Screening hartrisico**: Coronaire calciumscore laten maken → Cleveland Heart Labs-paneel met LDL-deeltjesgrootte, CRP, IL-6, TNF, HbA1c → Bij calcium: preventieprogramma bij cardioloog — [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]] `01:45:36`
+- **Vijf non-negotiables voor vruchtbaarheid (en overgang)**: Slaap meer → Verlaag chronische stress actief (grenzen, ochtendlicht, wandelen) → Bouw spier op met krachttraining → Eet ontstekingsremmend en vezelrijk → Haal toxines uit je omgeving — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]] `2:02:42`
+
 ## Verwant
-[[Sleep]], [[Insulin resistance]], [[Exercise]], [[Depression]], [[Stress]], [[Trauma]], [[Alzheimer's disease]], [[Mitochondria]], [[Dopamine]], [[Omega-3]], [[Alcohol]], [[Circadian rhythm]], [[Loneliness]], [[Fiber]], [[Protein]]
+[[Sleep]], [[Insulin resistance]], [[Exercise]], [[Depression]], [[Omega-3]], [[Circadian rhythm]], [[Stress]], [[Dopamine]], [[Mitochondria]], [[Alcohol]], [[Vitamin D]], [[Gut microbiome]], [[Intermittent fasting]], [[Trauma]], [[Alzheimer's disease]]

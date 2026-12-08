@@ -13,4 +13,4 @@ afleveringen: 1
 - Wie denkt zijn bijziendheid te hebben teruggedraaid had waarschijnlijk pseudomyopie: overbelaste oogspieren in kramp die ontspannen als je buiten bent en minder dichtbij kijkt. Na lange dagen binnen kan je veraf slecht zien (zoals nummerborden) zonder dat het blijvend is. — [[0390 - The No.1 Eye Doctor They’re Lying To You About Blue Light! The Truth Abou]] `22:22`
 
 ## Verwant
-[[Eye exam]], [[UV protection]], [[Mediterranean diet]], [[Blue light]], [[Cataract]], [[Sleep]], [[Omega-3]], [[Floaters]], [[Myopia]], [[Screen time]], [[Glaucoma]], [[Retinal detachment]], [[Red light therapy]], [[Dry eye disease]], [[Outdoor time]]
+[[Presbyopia]], [[UV protection]], [[Glaucoma]], [[Myopia]], [[Diabetic retinopathy]], [[Outdoor time]], [[Floaters]], [[Retinal detachment]], [[Screen time]], [[Oxidative stress]], [[Meibomian gland dysfunction]], [[Stress]], [[Eye exam]], [[Mediterranean diet]], [[Cataract]]

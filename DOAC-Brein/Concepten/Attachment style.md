@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 39
+afleveringen: 40
 ---
 # Attachment style
 
-*Komt voor in 39 aflevering(en).*
+*Komt voor in 40 aflevering(en).*
 
 ## Hoe gasten het zien
 - James herkende zichzelf in een avoidant relatiestijl na het lezen van Attached. — [[0120 - James Smith How To Create The Life You’ve Always Wanted]]
@@ -36,6 +36,7 @@ afleveringen: 39
 - Veilig, angstig of vermijdend, gevormd door hoe beschikbaar je eerste verzorger was; angstig en vermijdend trekken elkaar aan en je kunt een 'earned secure' stijl opbouwen. — [[0433 - Paul Brunson Women Need To Lower Their Standards! If They Have These 3 Tr]]
 - Vier hechtingsstijlen (secure, preoccupied, fearful avoidant, dismissing avoidant) op basis van angst voor verlating en behoefte aan nabijheid; vormt zich vroeg en kan veranderen. — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]]
 - Vroege hechting bepaalt of iemand liefde kan geven en ontvangen, wat standaard datingadvies kan blokkeren. — [[0491 - Dr K (Bad Habit Addiction Doctor) The Truth About Dopamine, Addiction, Po]]
+- Steven noemt zijn relatie met geld een vermijdende hechting uit zijn jeugd. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]]
 - Vance herkent in zijn gedrag als jonge man een vermijdende hechtingsstijl: hij dreigde met breuken, verdween dagenlang en verwachtte dat mensen weer zouden verdwijnen. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]]
 
 ## Advies
@@ -58,6 +59,7 @@ afleveringen: 39
 - **Bespreek je hechtingsstijl met je partner en spreek elkaars gedrag uit.** — Het geeft begrip en empathie en maakt verandering mogelijk; Steven bevestigt dat het hen hielp. — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `01:48:21`
 - **Herken patronen die zich telkens herhalen in je relaties en werk eraan.** — Hechtingsstijl is veranderlijk, en een patroon dat niet werkt is een signaal. — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `01:47:50`
 - **Zoek een secure partner als je onzeker gehecht bent.** — Het is de gemakkelijkste manier om te veranderen, zoals het Machin zelf overkwam. — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `01:47:19`
+- **Leid kinderen door voorbeeld.** — Kinderen leren geld door te kijken, niet door lessen. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `1:52:50`
 
 ## Inzichten
 - Zij en haar man zijn tegenpolen: zij emotioneel en impulsief, hij logisch, stabiel en rustig; dat evenwicht is wat zij nodig heeft, en ze denkt dat ze zonder hem eenzaam zou zijn. — [[0091 - Patricia Bright How She Made Her Millions]] `56:54`
@@ -147,6 +149,8 @@ afleveringen: 39
 - Voor sommige mannen werkt standaardadvies (sportschool, jezelf verbeteren) niet door hun hechtingsstijl, autismespectrum of sociale angst; ze voelen zich in een langzaam sterfproces en porno vult dat gat. — [[0491 - Dr K (Bad Habit Addiction Doctor) The Truth About Dopamine, Addiction, Po]] `33:12`
 - Een derde van de mannen die Dr. K ziet kan geen liefde geven of ontvangen; dat is het echte probleem, niet hun Tinder-profiel. ⚠️ — [[0491 - Dr K (Bad Habit Addiction Doctor) The Truth About Dopamine, Addiction, Po]] `43:29`
 - Vrouwen die 'commitment-schuwe' mannen kiezen vrezen soms zelf commitment; wanneer de man het overwint trekt de vrouw zich terug. — [[0491 - Dr K (Bad Habit Addiction Doctor) The Truth About Dopamine, Addiction, Po]] `44:31`
+- Kinderen leren geld door je gedrag: hoe je uitgeeft, spaart en over anderen praat; je kunt waarden er niet in lezen. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `1:52:18`
+- Als je jong bent en weinig anders te bieden hebt, zoek je aandacht via status; wie grappig of sterk is heeft de auto niet nodig. Lessen over geld uit je jeugd moet je afleren. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `1:53:54`
 - Vance groeide op met meerdere vaderfiguren in korte tijd en met een moeder in verslaving, waardoor relatiechaos normaal voelde en hechten moeilijk was omdat hij verwachtte dat mensen zouden verdwijnen. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `06:08`
 - Zijn vroege relatie was chaotisch (breken bij ruzie, geen rationele gesprekken); door zelfbewustzijn en haar stabiele, gezonde relatiegewoonten is het sterk verbeterd. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `13:51`
 - Vroege traumata maken mensen vaak vermijdend voor liefde; liefdesmodellen uit de jeugd bepalen later gedrag. Bij het sterven helen die wonden soms: iemand met één arm hoort in een visioen dat hij de beste collega was, een moeder van een gevangen zoon hoort van haar ouders dat ze een goede ouder was. — [[0625 - What Do 1,500 Dying Patients Reveal About Love, Regret & The Afterlife]] `46:30`
@@ -157,4 +161,4 @@ afleveringen: 39
 - **Hechtingsstijl veranderen**: Kom te weten welke stijl je hebt en merk herhalende patronen op → Bespreek het met je partner en laat anderen je attenderen op je patroon → Zoek steun bij vrienden of familie → Zoek een hechtingscounselor bij ernstige patronen → Zoek, indien mogelijk, een secure partner die bewijs levert dat je angst niet klopt — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `01:47:19`
 
 ## Verwant
-[[Trauma]], [[Resilience]], [[Communication]], [[Gratitude]], [[Therapy]], [[Happiness]], [[Relationships]], [[Parenting]], [[Loneliness]], [[Sleep]], [[Conflict resolution]], [[Grief]], [[Addiction]], [[Purpose]], [[Self-awareness]]
+[[Trauma]], [[Resilience]], [[Gratitude]], [[Happiness]], [[Communication]], [[Therapy]], [[Relationships]], [[Parenting]], [[Loneliness]], [[Sleep]], [[Purpose]], [[Grief]], [[Self-awareness]], [[Conflict resolution]], [[Addiction]]

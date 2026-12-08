@@ -21,4 +21,4 @@ afleveringen: 1
 - Het levenseinde-onderzoek van verpleegster Bronnie Ware toont dat het grootste spijtpunt van stervenden is dat ze niet zichzelf waren geweest; het derde is dat ze hun gevoelens niet uitten uit angst anderen te storen. — [[0289 - Doctor Gabor Mate I Regret My Interview With Prince Harry! The Shocking L]] `57:11`
 
 ## Verwant
-[[Authenticity]], [[Vulnerability]], [[People pleasing]], [[Relationships]], [[Healthy anger]], [[Breathing]], [[Inner peace]], [[Triggers]], [[Trauma]], [[Psychoneuroimmunology]], [[Trauma response]], [[Healing]], [[Childhood development]], [[Autoimmune disease]], [[Gut feeling]]
+[[Psychoneuroimmunology]], [[Autoimmune disease]], [[Vulnerability]], [[Trauma]], [[Gut feeling]], [[Attachment]], [[Authenticity]], [[Healing]], [[Mindfulness]], [[Workaholism]], [[Intimacy]], [[Childhood development]], [[Breathing]], [[Self-compassion]], [[People pleasing]]

@@ -15,4 +15,4 @@ afleveringen: 1
 - Humor is een eerlijk signaal van een wendbaar brein: grappig zijn is geen grap onthouden maar verbanden leggen die anderen niet zien. Intelligentie en vriendelijkheid tellen ook zwaar. — [[0440 - Behavioural Psychologist We're Not Having Enough Sex! Fat Makes You Attra]] `23:39`
 
 ## Verwant
-[[Hunter-gatherers]], [[Allomothering]], [[Status]], [[Heart rate variability]], [[Sleep]], [[Neurodiversity]], [[Habit formation]], [[Pets]], [[Dating apps]], [[Sexual selection]], [[Power]], [[Religion]], [[Evolutionary psychology]], [[Autonomy]], [[Kindness]]
+[[Alcohol]], [[Autonomy]], [[Dating apps]], [[Social connection]], [[Marriage]], [[Justice]], [[Evolutionary psychology]], [[Loneliness]], [[Fertility rate]], [[Anxiety]], [[Allomothering]], [[Experiences vs possessions]], [[Habit formation]], [[Power]], [[Status]]

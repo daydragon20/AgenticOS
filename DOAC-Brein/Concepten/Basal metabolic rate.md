@@ -13,4 +13,4 @@ afleveringen: 1
 - Calorieen uit bestaan uit BMR (50-70 procent), thermisch effect van voedsel (5-10 procent), NEAT en bewuste training. BMR hangt voor ongeveer 90 procent van de variatie samen met vetvrije massa. — [[0333 - The Calories Expert Health Experts Are Wrong About Calories! The Surprisi]] `36:01`
 
 ## Verwant
-[[Sleep]], [[Calorie deficit]], [[Accountability]], [[Hypertrophy]], [[Gut microbiome]], [[Load management]], [[Progressive overload]], [[Visceral fat]], [[Habit identity]], [[Intermittent fasting]], [[NEAT]], [[Healthy user bias]], [[Trauma]], [[GLP-1 agonist]], [[Exercise]]
+[[Calorie deficit]], [[Randomized controlled trial]], [[Resistance training]], [[Load management]], [[Sarcopenia]], [[Visceral fat]], [[Trauma]], [[Metabolic adaptation]], [[Mindfulness]], [[Hypertrophy]], [[Pain science]], [[Progressive overload]], [[Calorie tracking]], [[Gut microbiome]], [[NEAT]]

@@ -13,4 +13,4 @@ afleveringen: 1
 - Wat iets traumatisch maakt is vaak niet de gebeurtenis, maar het ontbreken van een empathische getuige en erkenning. Bij een Oprah-show kan de empathie een veilige houder bieden waarin pijn pas gevoeld mag worden. ⚠️ — [[0482 - The Sex Expert (Esther Perel) The Relationship Crisis No One Talks About]] `1:08:27`
 
 ## Verwant
-[[Workplace culture]], [[Dating apps]], [[Self-care]], [[Social atrophy]], [[Conflict]], [[Identity]], [[Infidelity]], [[Desire]], [[Monogamy]], [[Eroticism]], [[Trauma]], [[Belonging]], [[Ambiguous loss]], [[Sexual recession]], [[Trust]]
+[[Monogamy]], [[Social atrophy]], [[Self-care]], [[Connection]], [[Dating apps]], [[Sexual recession]], [[Ambiguous loss]], [[Trauma]], [[Conflict]], [[Trust]], [[Loneliness]], [[Rejection]], [[Desire]], [[Confidence]], [[Identity]]

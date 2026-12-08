@@ -21,4 +21,4 @@ afleveringen: 1
 - **Zitten onderbreken met exercise snacks**: Stel een herinnering in om elk 30 tot 45 minuten op te staan. → Loop een trap op, doe push-ups of squats, of loop 1-2 minuten stevig door (zodanig dat je niet kunt praten of zingen). → Drink meer water zodat je automatisch vaker opstaat. → Meet een paar weken je zittijd om te zien hoeveel je zit. — [[0323 - The Brain Professor Popular Treat Now Considered Deadlier Than Smoking!,]] `39:47`
 
 ## Verwant
-[[BDNF]], [[Mediterranean diet]], [[Sleep]], [[Habit formation]], [[Green exercise]], [[Myokines]], [[Neurogenesis]], [[Hunter-gatherer lifestyle]], [[Cognitively challenging exercise]], [[Air pollution]], [[Physical activity]], [[Alcohol]], [[Sedentary behavior]], [[Alzheimer's disease]], [[Cognitive reserve]]
+[[Alcohol]], [[Cognitively challenging exercise]], [[Hunter-gatherer lifestyle]], [[Depression]], [[Social connection]], [[Physical activity]], [[Hippocampus]], [[Neurogenesis]], [[BDNF]], [[Air pollution]], [[Alzheimer's disease]], [[Habit formation]], [[Mediterranean diet]], [[Dementia]], [[Sleep]]

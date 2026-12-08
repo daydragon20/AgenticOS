@@ -25,4 +25,4 @@ afleveringen: 3
 - Hij zegt boos te zijn op de politieke leiders en het systeem dat mensen aanmoedigt regels te breken, niet op de migranten zelf; hij zegt dat een beetje 'spice' goed is, maar te veel verandert de dynamiek. ⚠️ — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `29:52`
 
 ## Verwant
-[[Social media]], [[Parenting]], [[Authenticity]], [[Co-founder relationship]], [[Self-worth]], [[Habit formation]], [[Exercise as therapy]], [[Entrepreneurship]], [[Gambling addiction]], [[Regret]], [[Self-criticism]], [[Community]], [[Friendship]], [[Romantic relationship]], [[Intrinsic motivation]]
+[[Social media]], [[Parenting]], [[Friendship]], [[Depression]], [[Self-confidence]], [[Brand building]], [[Authenticity]], [[Gambling addiction]], [[Romantic relationship]], [[Exercise as therapy]], [[Work-life balance]], [[Regret]], [[Bullying]], [[Self-worth]], [[Representation]]

@@ -14,4 +14,4 @@ afleveringen: 1
 - Weinstein verwacht dat AI niet alleen bewust gedrag kan produceren, maar dat of iets 'echt' bewust is niet te onderscheiden van gedrag; AI's in concurrentie evolueren naar niches die niemand heeft aangewezen. ⚠️ — [[0469 - AI AGENTS EMERGENCY DEBATE These Jobs Won't Exist In 24 Months! Containme]] `50:04`
 
 ## Verwant
-[[Authenticity]], [[Hypernovelty]], [[Moat]], [[Containment]], [[AGI]], [[Collective action problem]], [[Universal basic income]], [[Prototyping]], [[Singularity]], [[Job displacement]], [[Meaning]], [[Autonomous weapons]], [[Complex systems]], [[Creation vs consumption]], [[Deepfake]]
+[[Hypernovelty]], [[Complex systems]], [[Job displacement]], [[Moat]], [[Lifelong learning]], [[Meaning]], [[Misalignment]], [[Singularity]], [[Prototyping]], [[Autonomous weapons]], [[Vibe coding]], [[High agency]], [[Authenticity]], [[Universal basic income]], [[One-on-one tutoring]]

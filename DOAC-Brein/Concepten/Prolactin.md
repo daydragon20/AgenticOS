@@ -14,4 +14,4 @@ afleveringen: 2
 - Ook oxytocine, vasopressine (bescherming) en prolactine (zorgmotivatie, alleen bij soorten met investerende vaders) stijgen bij vaders. Krachttraining of atletisch presteren lijdt er niet onder; wel ervaren vaders meer emotionele kwetsbaarheid en empathie. — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `55:39`
 
 ## Verwant
-[[Relationships]], [[Social media]], [[Emotional regulation]], [[Neuroplasticity]], [[Dopamine]], [[Pornography addiction]], [[Gratitude]], [[Yoga nidra]], [[Addiction]], [[Abstinence]], [[Sleep]], [[Fertility]], [[Dopamine trough]], [[Habit formation]], [[Forward center of mass]]
+[[Dopamine]], [[Neuroplasticity]], [[Emotional regulation]], [[Social media]], [[Relationships]], [[Creativity]], [[Pornography addiction]], [[Friendship]], [[Productivity]], [[Dopamine trough]], [[Catecholamines]], [[Gratitude]], [[Cold exposure]], [[Exercise]], [[Fame]]

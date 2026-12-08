@@ -17,4 +17,4 @@ afleveringen: 1
 - Met een miljoen belegd tegen 10% per jaar heb je 100.000 per jaar aan inkomen: dat is financiele zekerheid. Socialisme neemt die overstapmogelijkheid weg doordat het iedereen levenslang tot arbeider maakt. — [[0611 - David Friedberg US Decline and Why Socialism Is Coming Next]] `14:01`
 
 ## Verwant
-[[Wealth tax]], [[National debt]], [[Term limits]], [[Agency]], [[Epigenetic reprogramming]], [[Compound interest]], [[Inequality]], [[Job displacement]], [[Cancer]], [[Capital gains tax]], [[Automation]], [[Artificial intelligence]], [[UBI]], [[Free market]], [[Socialism]]
+[[Job displacement]], [[Inflation]], [[Epigenetics]], [[Capital gains tax]], [[Open source AI]], [[Aging]], [[Student loan]], [[Yamanaka factors]], [[National debt]], [[Automation]], [[Housing]], [[Government spending]], [[Compound interest]], [[UBI]], [[Term limits]]

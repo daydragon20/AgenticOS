@@ -16,4 +16,4 @@ afleveringen: 2
 - Wildvuur-analogie: de hoeveelheid brandbaar materiaal (mensen die geweld steunen) is voorspelbaar, de vonk niet; Pape ziet meer dan 40 miljoen Amerikanen die geweld steunen voor Trump en meer dan 60 miljoen die geweld steunen tegen Trump. ⚠️ — [[0630 - Iran War Expert If This Escalation Continues, 2027 Will Be Devastating!]] `54:17`
 
 ## Verwant
-[[Decision making]], [[Checks and balances]], [[Identity and work]], [[Campaign finance]], [[Family]], [[Bureaucracy]], [[Time stewardship]], [[Wealth tax]], [[National debt]], [[Alliances]], [[Credibility]], [[Responsibility]], [[Foreign policy]], [[Israel-Palestine]], [[Democracy]]
+[[Checks and balances]], [[Decision making]], [[Responsibility]], [[Democratic Party]], [[Conflict of interest]], [[Education]], [[Courage]], [[Government]], [[Policy entrepreneur]], [[Capital gains tax]], [[Stein's law]], [[Billionaire power]], [[Credibility]], [[Democracy]], [[Security]]

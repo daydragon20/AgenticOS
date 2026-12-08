@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 11
+afleveringen: 12
 ---
 # Ownership
 
-*Komt voor in 11 aflevering(en).*
+*Komt voor in 12 aflevering(en).*
 
 ## Hoe gasten het zien
 - Wat bezit je na jaren werken voor anderen? Jake merkte: niets, en dat dreef hem naar een eigen podcast. — [[0060 - Lessons From 50 Of The Worlds Greatest Minds with Jake Humphrey]]
@@ -16,6 +16,7 @@ afleveringen: 11
 - Eigenaar zijn van haar masters en beslissingen is voor haar een wedergeboorte. — [[0264 - Rita Ora “I Lived With Constant Anxiety”…After Being Signed By Jay-Z At 1]]
 - Codie ziet eigendom als de enige weg naar vrijheid; wie niets bezit, laat anderen over zijn leven beslissen. — [[0375 - Codie Sanchez They're Lying To You About How To Get Rich! How To Turn $1,]]
 - Eigenaar worden van bezittingen in plaats van alleen loon verdienen, omdat vermogenswinst lager belast wordt dan loon. — [[0423 - The Top 7 Money Making Hacks For 2025 That Are PROVEN To Work! Do Not Buy]]
+- De eigenaar-CEO moet zijn bedrijf terugnemen als hij fouten ziet. — [[0506 - Former CIA Spies The CIA Tried To Ban This Story! We're Leaving The US by]]
 - Priestley: kapitalisme draait om bezit; iedereen moet een huis, een bedrijf en aandelen kunnen bezitten. — [[0587 - Death of the Middle Class Billionaire vs Entrepreneur DEBATE - Daniel Pri]]
 
 ## Advies
@@ -31,6 +32,7 @@ afleveringen: 11
 - **Vraag je baas om je eerste startkapitaal als je weggaat, of om eigendom als je topper bent.** — Een goede werknemer wil je baas vaak helpen; zo krijg je eigendom. — [[0375 - Codie Sanchez They're Lying To You About How To Get Rich! How To Turn $1,]] `35:22`
 - **Word eigenaar in plaats van alleen loontrekker.** — Vermogenswinst wordt lager belast dan loon. — [[0423 - The Top 7 Money Making Hacks For 2025 That Are PROVEN To Work! Do Not Buy]] `44:09`
 - **Leer je team extreme ownership en geen excuses.** — Veel dat buiten je controle leek, had je met meer nadenken toch kunnen beïnvloeden. — [[0441 - MrBeast If You Want To Be Liked, Don't Help People! I Lost Tens Of Millio]] `20:48`
+- **Neem eigenaarschap terug als je bedrijf fouten laat zien.** — Niemand geeft zoveel om het bedrijf als de eigenaar; 16 maanden uitstel kostte $730.000. — [[0506 - Former CIA Spies The CIA Tried To Ban This Story! We're Leaving The US by]] `2:28:38`
 - **Bouw bezit op: een huis, een bedrijf en aandelen in snelgroeiende bedrijven.** — Wie alleen arbeid verkoopt, concurreert met technologie en verliest dat. — [[0587 - Death of the Middle Class Billionaire vs Entrepreneur DEBATE - Daniel Pri]] `24:23`
 - **Neem niet automatisch aandelenopties als compensatie voor medewerkers.** — Hanauer zag dat het in de praktijk mislukt. — [[0587 - Death of the Middle Class Billionaire vs Entrepreneur DEBATE - Daniel Pri]] `33:15`
 
@@ -57,6 +59,7 @@ afleveringen: 11
 - Gebruik een 'unfair advantage'-vendiagram: je vaardigheden, je netwerk en wat je enthousiast maakt (geen sector maar bijvoorbeeld verkoop). Het snelste pad naar rijkdom is een vorm van eigendom, en de meeste mensen worstelen omdat ze zichzelf niet kennen. — [[0375 - Codie Sanchez They're Lying To You About How To Get Rich! How To Turn $1,]] `48:58`
 - Wie veel loon verdient (advocaat, chiropractor) betaalt 45 tot 52% belasting, maar wie bedrijven koopt en verkoopt betaalt veel minder over de winst. De 25 rijkste Amerikanen betalen volgens de spreker ongeveer 8%. ⚠️ — [[0423 - The Top 7 Money Making Hacks For 2025 That Are PROVEN To Work! Do Not Buy]] `40:02`
 - Als je jong bent, wordt 500 dollar op je 21e op latere leeftijd ongeveer 10.000; word eigenaar in plaats van alleen loontrekker en bouw een leger van kapitaal dat voor je werkt. — [[0423 - The Top 7 Money Making Hacks For 2025 That Are PROVEN To Work! Do Not Buy]] `44:09`
+- De eerste executive-hire kostte Andrew ongeveer $730.000 in 16 maanden; hij bleef fouten wegverklaren ('dit is schalen') tot het bedrijf op nul stond, en nam daarna het bedrijf terug en werd in drie maanden weer winstgevend. — [[0506 - Former CIA Spies The CIA Tried To Ban This Story! We're Leaving The US by]] `2:28:05`
 - Technologie heeft tussenpersonen weggesneden (videotheek naar Netflix, cd-winkel naar Spotify) en de waarde van arbeid verlaagd doordat werk makkelijk te outsourcen of te automatiseren is. Met AI en robots daalt die waarde verder; de oplossing is volgens Priestley bezit, niet alleen betere arbeidsvoorwaarden. — [[0587 - Death of the Middle Class Billionaire vs Entrepreneur DEBATE - Daniel Pri]] `23:21`
 - Aandelenopties voor iedere medewerker werken vaak niet: 90% van de werknemers heeft directe zorgen, waardeert opties niet en kiest cash als het kan. Bezit begint bij genoeg loon om te sparen. — [[0587 - Death of the Middle Class Billionaire vs Entrepreneur DEBATE - Daniel Pri]] `33:15`
 - Drie eigendomsmodellen: (1) een sovereign wealth fund waarin natuurlijke bezittingen voor alle burgers worden gehouden (Noorwegen, Singapore); (2) aandelen op naam van elke pasgeborene die 18 jaar kunnen groeien; (3) de financialization van huizen terugdraaien, want ongeveer de helft van de huiswaarde is speculatie. — [[0587 - Death of the Middle Class Billionaire vs Entrepreneur DEBATE - Daniel Pri]] `36:23`
@@ -66,4 +69,4 @@ afleveringen: 11
 - **Eigendomsprogramma voor burgers (Priestley)**: Richt een sovereign wealth fund op voor natuurlijke en strategische bezittingen → Geef elke pasgeborene aandelen die 18 jaar kunnen groeien → Stop de financialization van woningen door grote fondsen → Maak het eenvoudig om een huis, een bedrijf en aandelen te bezitten — [[0587 - Death of the Middle Class Billionaire vs Entrepreneur DEBATE - Daniel Pri]] `36:23`
 
 ## Verwant
-[[Resilience]], [[Leadership]], [[Networking]], [[Compound interest]], [[Hiring]], [[Mindset]], [[Authenticity]], [[Mental health]], [[Focus]], [[Entrepreneurship]], [[Decision making]], [[Burnout]], [[Exercise]], [[Work ethic]], [[Trust]]
+[[Resilience]], [[Leadership]], [[Hiring]], [[Networking]], [[Compound interest]], [[Trust]], [[Authenticity]], [[Focus]], [[Communication]], [[Entrepreneurship]], [[Decision making]], [[Mindset]], [[Burnout]], [[Mental health]], [[Work ethic]]

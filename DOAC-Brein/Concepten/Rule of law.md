@@ -13,4 +13,4 @@ afleveringen: 1
 - Newsom meent dat Trump in zijn tweede termijn geen grenzen meer kent, zonder oversight, en dat checks and balances 'op levenssteun' staan. ⚠️ — [[0496 - Gavin Newsom, The Next President Of The US America's At Breaking Point &]] `1:05:47`
 
 ## Verwant
-[[Authenticity]], [[Dyslexia]], [[Empathy]], [[Humility]], [[Democracy]], [[Homelessness]], [[Entrepreneurship]], [[Narrative]], [[Childhood trauma]], [[Abundance mindset]], [[Alcohol]], [[Fail forward]], [[Populism]], [[Loneliness]], [[Grief]]
+[[Narrative]], [[Alcohol]], [[Fail forward]], [[Purpose and meaning]], [[Childhood trauma]], [[Dyslexia]], [[Democracy]], [[Homelessness]], [[Authenticity]], [[Leadership]], [[Loneliness]], [[Loyalty]], [[Masculinity crisis]], [[Populism]], [[Humility]]

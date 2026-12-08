@@ -22,4 +22,4 @@ afleveringen: 4
 - Er zijn drie soorten stress (fysiek, chemisch, emotioneel) en dus drie soorten balans. Wie perfect eet en sport maar emotioneel in chaos is, blijft uit balans. — [[0450 - Dr. Joe Dispenza Secret To Living Without Fear & Anxiety Forever! Your Mi]] `57:51`
 
 ## Verwant
-[[Addiction]], [[Exercise]], [[Trauma]], [[Metacognition]], [[Oxytocin]], [[Parenting]], [[Anxiety]], [[Default mode network]], [[Spirituality]], [[Loneliness]], [[Mindfulness]], [[Dopamine]], [[Grief]], [[Neuroplasticity]], [[Delayed gratification]]
+[[Addiction]], [[Exercise]], [[Trauma]], [[Metacognition]], [[Dopamine]], [[Default mode network]], [[Oxytocin]], [[Mindfulness]], [[Spirituality]], [[Loneliness]], [[Parenting]], [[Anxiety]], [[Grief]], [[Neuroplasticity]], [[Hedonic treadmill]]

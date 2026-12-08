@@ -31,4 +31,4 @@ afleveringen: 6
 - **Waarvoor vecht ik?**: Merk op dat je in een ruzie zit. → Vraag je af waarvoor je vecht (vertrouwen, erkenning of controle). → Zoek de wens achter de kritiek. → Zeg die wens in plaats van de klacht. — [[0305 - Esther Perel (Love & Sex Expert) Why Men Love Porn More Than Their Partne]] `42:56`
 
 ## Verwant
-[[Trauma]], [[Resilience]], [[Authenticity]], [[Communication]], [[Empathy]], [[Purpose]], [[Leadership]], [[Masculinity]], [[Loneliness]], [[Career]], [[Confidence]], [[Anxiety]], [[Self-awareness]], [[Influence]], [[Exercise]]
+[[Trauma]], [[Resilience]], [[Purpose]], [[Leadership]], [[Empathy]], [[Authenticity]], [[Masculinity]], [[Communication]], [[Career]], [[Loneliness]], [[Confidence]], [[Mentorship]], [[Depression]], [[Anxiety]], [[Motivation]]

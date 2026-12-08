@@ -13,4 +13,4 @@ afleveringen: 1
 - Bryan deed een plasma-uitwisseling: zijn zoon (19) gaf plasma aan hem en hij aan zijn vader. Bij hemzelf werkte het niet, vermoedelijk door het kleine leeftijds- en gezondheidsverschil; bij zijn vader was de data nog niet binnen maar zijn vader voelde zich 'fenomenaal'. Het bewijs is nog beperkt (muizen, cognitieve achteruitgang). ⚠️ — [[0269 - The Man That’s Ageing Backwards “I Use My Son’s Blood To Reverse My Age!]] `1:09:05`
 
 ## Verwant
-[[Sugar]], [[Heart rate variability]], [[Sleep]], [[Voeding]], [[NAD]], [[Longevity]], [[Habit]], [[Relationships]], [[Time-restricted eating]], [[Mortality]], [[Wearable]], [[Alcohol]], [[Blueprint]], [[Social norms]], [[Caloric restriction]]
+[[Alcohol]], [[Hair loss]], [[Creativity]], [[Habit]], [[Depression]], [[Testosterone]], [[AI alignment]], [[Sugar]], [[Wearable]], [[Longevity]], [[Time-restricted eating]], [[Caloric restriction]], [[NAD]], [[Self-violence]], [[Social norms]]

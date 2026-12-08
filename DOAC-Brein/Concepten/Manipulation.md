@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 6
+afleveringen: 7
 ---
 # Manipulation
 
-*Komt voor in 6 aflevering(en).*
+*Komt voor in 7 aflevering(en).*
 
 ## Hoe gasten het zien
 - Dezelfde vaardigheden (EQ, presence) kunnen voor goed of kwaad worden gebruikt; manipulatie is gericht op eigen gewin zonder win-win. — [[0273 - How I Manipulated The World's Richest Men “They Lost $100 Million In One]]
@@ -34,6 +34,7 @@ afleveringen: 6
 - Met moreel flexibel denken wordt alles een kwestie van nut: kun je iemand motiveren, doe dat dan; lukt dat niet, dan is manipuleren een groen licht. Wie zich hier schuldig over voelt, redt het niet in de inlichtingenwereld. ⚠️ — [[0330 - CIA Spy Leave The USA Before 2030!, Why You Shouldn't Trust Your Gut!, I]] `52:23`
 - Iedereen is een acteur, al vanaf drie jaar; kinderen zijn consummate manipulatoren. Taal maakt liegen mogelijk en als iedereen zei wat hij voelde zouden we elkaar hebben uitgeroeid. — [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]] `1:28:23`
 - Beter om te erkennen dat je kunt manipuleren, vaak onbewust en passief-agressief, en het bewust te kunnen inzetten, dan het te ontkennen. — [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]] `1:30:29`
+- Mensen gebruiken tranen en beschuldigingen ('alleen omdat ik een vrouw ben') soms als manipulatie om je te laten stoppen met vragen. ⚠️ — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `1:41:57`
 - Een machtige oudere man wordt kwetsbaar als een veel jongere, aantrekkelijke vrouw hem aandacht geeft: ego, leeftijd, verveling in het huwelijk en eenzaamheid maken dat hij niet meer helder denkt. — [[0633 - How Did Jensen Huang Fall For A Chinese Spy]] `10:26`
 - De opleiding bestond voor 70 tot 80% uit mannenpsychologie en voor de rest uit het sturen van het brein van een man via intimiteit. ⚠️ — [[0633 - How Did Jensen Huang Fall For A Chinese Spy]] `22:23`
 - Een spion kan geen liefde ervaren: voor Alya is werk het eerste, obsessie van mannen is geen liefde, en ze houdt zichzelf single om niemand te kwetsen. John zegt dat zijn bronnen hem uiteindelijk deden als vriend omdat ze van hem hielden. — [[0633 - How Did Jensen Huang Fall For A Chinese Spy]] `48:21`
@@ -44,4 +45,4 @@ afleveringen: 6
 - Het leven als agent laat schuld, pijn, een zelfmoordpoging en onvermogen tot liefde achter; Alya wil nu mensen leren manipulatie te zien en droomt van een eiland met een weeshuis zonder internet. — [[0633 - How Did Jensen Huang Fall For A Chinese Spy]] `1:57:49`
 
 ## Verwant
-[[Parenting]], [[Entrepreneurship]], [[Trust]], [[Happiness]], [[Career]], [[Motivation]], [[Negotiation]], [[Accountability]], [[Credit]], [[Reputation]], [[Emotional regulation]], [[Active listening]], [[Ego]], [[Trauma]], [[Isolation]]
+[[Trust]], [[Parenting]], [[Career]], [[Confidence]], [[Happiness]], [[Entrepreneurship]], [[Motivation]], [[Body language]], [[Communication]], [[Isolation]], [[Purpose]], [[Trauma]], [[Emotional regulation]], [[Negotiation]], [[Reputation]]

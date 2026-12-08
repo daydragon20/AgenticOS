@@ -13,4 +13,4 @@ afleveringen: 1
 - Menselijke domheid is het onvermogen de gevolgen van je acties door te denken, in de zekerheid dat je het weet; dat zie je volgens Greene overal in de politiek. — [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]] `2:05:55`
 
 ## Verwant
-[[Delayed gratification]], [[Attribution bias]], [[Gratitude]], [[Skill acquisition]], [[Mental health]], [[Focus]], [[Addiction]], [[Negotiation]], [[Optimism]], [[Tribalism]], [[Vulnerability]], [[Groupthink]], [[Social skills]], [[Social media]], [[Power]]
+[[Groupthink]], [[Dopamine]], [[Manipulation]], [[Creativity]], [[Vulnerability]], [[Purpose]], [[Career change]], [[Health]], [[Testosterone]], [[Fear of success]], [[Adventure]], [[Revenge]], [[Career]], [[Skill acquisition]], [[Emotional regulation]]

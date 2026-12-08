@@ -24,4 +24,4 @@ afleveringen: 3
 - Op borgtocht pleegde hij een nieuwe misdaad uit angst om 25 jaar tot levenslang te krijgen en om zijn familie het borggeld terug te betalen; hij werd door een oude vriend (Kenny) die met een afluisterapparaat voor de FBI werkte in een kidnap-complot gelokt, waarmee hij van dealer tot kidnapper werd. — [[0458 - Corrupt Police Officer I Arrested Drug Dealers, Then Sold Their Drugs! Th]] `1:03:29`
 
 ## Verwant
-[[Relationships]], [[Resilience]], [[Leadership]], [[Innovation]], [[Motivation]], [[Shyness]], [[Betrayal]], [[Customer feedback]], [[IVF]], [[People pleasing]], [[Sexual abuse]], [[Forgiveness]], [[Legacy]], [[Product-market fit]], [[Public speaking]]
+[[Leadership]], [[Innovation]], [[Resilience]], [[Relationships]], [[Motivation]], [[Sexual abuse]], [[Comfort zone]], [[Financial independence]], [[Female empowerment]], [[Purpose]], [[Customer feedback]], [[Trauma]], [[Courage]], [[Networking]], [[Trust]]

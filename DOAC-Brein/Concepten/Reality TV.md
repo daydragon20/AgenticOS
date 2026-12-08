@@ -12,4 +12,4 @@ afleveringen: 1
 - Talentenshows en reality-tv wekken de illusie dat iedereen overnight beroemd kan worden; die roem mist wortels en verdwijnt, terwijl zijn loopbaan standhield omdat hij te grote sprongen afsloeg. — [[0081 - Ben Fogle - Overcoming My Lifelong Battle With Self-doubt]] `1:00:03`
 
 ## Verwant
-[[Authenticity]], [[Control]], [[Social comparison]], [[Long-term success]], [[Human connection]], [[Social media]], [[Extrinsic motivation]], [[Online anonymity]], [[Loss of control]], [[Communication]], [[Regret]], [[Advice]], [[Anxiety]], [[Echo chamber]], [[Decoy effect]]
+[[Self-fulfilling prophecy]], [[Journey vs destination]], [[Building blocks]], [[Relationship]], [[Fame]], [[Mindfulness]], [[Altruism]], [[Couples therapy]], [[Failure]], [[Panic attack]], [[Risk management]], [[Human connection]], [[Skill]], [[Education system]], [[Urban living]]

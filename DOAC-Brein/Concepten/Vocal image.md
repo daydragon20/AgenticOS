@@ -16,4 +16,4 @@ afleveringen: 1
 - Je eigen stem klinkt dieper door bot- en spiergeleiding; anderen horen hem via de lucht, dus hoger. Dat verklaart de afkeer van opnames, en dat geldt ook voor je beeld in spiegel versus camera. Herhaald luisteren desensitiseert. — [[0449 - The Public Speaking Expert This Speaking Mistake Makes People Ignore You!]] `1:49:07`
 
 ## Verwant
-[[Pitch variety]], [[Rapport]], [[Pause]], [[Accent]], [[Small talk]], [[Storytelling]], [[Public speaking]], [[Mirroring]], [[Identity]], [[VAKS]], [[Rate of speech]], [[Neutral ears]], [[Volume]], [[Nervousness]], [[Communication skills]]
+[[Yes and technique]], [[Storytelling]], [[Filler words]], [[Small talk]], [[Volume]], [[Pause]], [[Record and review]], [[Tonality]], [[Proxemics]], [[Rate of speech]], [[Rapport]], [[Introversion]], [[Accent]], [[Vocal foundations]], [[Public speaking]]

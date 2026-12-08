@@ -1,16 +1,17 @@
 ---
 type: concept
-afleveringen: 6
+afleveringen: 7
 ---
 # Microplastics
 
-*Komt voor in 6 aflevering(en).*
+*Komt voor in 7 aflevering(en).*
 
 ## Hoe gasten het zien
 - Plastic deeltjes uit omgeving en voedsel; genoemd als een van de chemische zorgen rond zaadkwaliteit. — [[0349 - The Fertility Expert Delaying Having Kids Is Impacting Your Future Childr]]
 - Kunnen volgens de gast lokale ontsteking en mitochondriale schade geven; effect nog niet goed bekend. — [[0391 - The Cancer Doctor This Common Food Is Making Cancer Worse!]]
 - Plasticdeeltjes uit verpakkingen, kleding en bakjes die zich ophopen in organen, ook de hersenen, en daar ontsteking en oxidatieve stress geven. — [[0405 - No.1 Toxicologist Stop Using Scented Candles! These Products Were Making]]
 - Plasticdeeltjes in voedsel die in lichaam en brein belanden en samenhangen met ontsteking. — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]]
+- Kleine plastic deeltjes (nanoplastics zijn het kleinst en gevaarlijkst) die via voedsel en drank binnenkomen. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]]
 - Deeltjes die in hersenen, placenta, moedermelk en teelballen zijn gevonden en toxinen afgeven. — [[0592 - Billionaire's WARNING I'm SELLING. The Crash Is Already Here!]]
 - Deeltjes die volgens de gast ROS veroorzaken en de mitochondrien beschadigen. — [[0598 - Cancer Researcher The Overlooked Research Cancer Patients Should Know]]
 
@@ -23,6 +24,8 @@ afleveringen: 6
 - **Draag liefst biologisch katoen of wol in plaats van polyester, nylon of acryl.** — Synthetische vezels laten microplastics los en kunnen BPA bevatten; katoen kan pesticiden bevatten. — [[0405 - No.1 Toxicologist Stop Using Scented Candles! These Products Were Making]] `1:23:20`
 - **Vervang plastic bekers, borden en bestek door keramiek of glas.** — Plastic deeltjes komen in het eten terecht en zitten inmiddels in het lichaam. — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]] `37:22`
 - **Drink losse thee in plaats van uit theezakjes.** — Theezakjes kunnen microplastics afgeven; smaaktheeën bevatten vaak kunstmatige smaakstoffen. — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]] `37:55`
+- **Vermijd hete drank uit papieren wegwerpbekers en thee uit theezakjes.** — Plasticvoering en plastic theezakjes geven microplastics en BPA, vooral bij hitte. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `2:25:38`
+- **Eet veel oplosbare, fermenteerbare vezel.** — Dierstudies tonen dat vezel microplastics inkapselt; ook goed voor het microbioom. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `2:28:44`
 - **Zorg voor gefilterd water en beperk blootstelling aan forever chemicals en microplastics.** — Deze stoffen beschadigen de oxidatieve fosforylering volgens de gast. — [[0598 - Cancer Researcher The Overlooked Research Cancer Patients Should Know]] `1:29:05`
 
 ## Inzichten
@@ -39,10 +42,14 @@ afleveringen: 6
 - Microplastics komen uit plastic in contact met voedsel, worden gevonden in hersenen, bloed, borstmelk, testikels, sperma en penisweefsel en hangen samen met ontsteking. Dat het volume 'een plastic picknicklepel' in het brein is, is zijn weergave van een studie. ⚠️ — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]] `33:46`
 - Bij mannen met vernauwing van de halsslagader met plastic in de wand was het risico op een dodelijke hartaanval of beroerte vier keer hoger (Italiaanse studie). — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]] `35:19`
 - Een theezakje kan miljarden microplastic-deeltjes afgeven, omdat het papier met plastic wordt besproeid (Universiteit van Montreal). Kies losse thee. ⚠️ — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]] `37:55`
+- Visolie is niet hetzelfde als zalm eten. Vis bevat omega-3 in triglyceridevorm (beter opneembaar), maar vis bevat ook kwik en microplastics, terwijl gezuiverde supplementen die niet hebben; zalm heeft wel relatief weinig kwik. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `1:32:20`
+- Papieren afhaalbekers hebben een plasticvoering; hitte versnelt afgifte van microplastics en chemicalien. Een klassieke studie vond dat verhitting BPA 55 keer meer naar drank liet lekken. Theezakjes met plastic polymeren geven duizenden microplastics per milliliter thee. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `2:24:06`
+- Een nieuwe Franse studie vond meer microplastics in water in glazen flessen dan in plastic flessen (verf op de dop bladdert af), maar de deeltjes zijn groter en daarmee waarschijnlijk minder goed opneembaar; nanoplastics zijn het gevaarlijkst, omdat ze de darm en de bloed-hersenbarriere kunnen passeren. Dit is nog niet bevestigd. ⚠️ — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `2:26:40`
+- Oplosbare, fermenteerbare vezel vormt in de darm een viskeus gel dat microplastics inkapselt en zo opname voorkomt; we nemen toch maar 1-2% op. Dit komt uit dierstudies; bij mensen is het nog niet aangetoond. ⚠️ — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `2:28:44`
 - Hormoonverstorende stoffen zoals plastics, ftalaten (cosmetica, verpakking), BPA, PFAS en microplastics (gevonden in placenta, moedermelk en 100% van onderzochte teelballen volgens de host) verlagen de vruchtbaarheid; ook warmte, obesitas en roken spelen mee. — [[0592 - Billionaire's WARNING I'm SELLING. The Crash Is Already Here!]] `1:14:12`
 
 ## Protocollen
 - **Veilig verwarmen van eten**: Gebruik een glazen bakje → Haal de deksel eraf of laat ruimte tussen eten en deksel → Vul het bakje niet tot de rand — [[0405 - No.1 Toxicologist Stop Using Scented Candles! These Products Were Making]] `1:06:39`
 
 ## Verwant
-[[Exercise]], [[Cancer]], [[Endocrine disruptor]], [[Sleep]], [[Mitochondria]], [[Alcohol]], [[Sperm count]], [[GLP-1]], [[Obesity]], [[Glucose ketone index]], [[Fermentation]], [[Hyperbaric oxygen therapy]], [[Reactive oxygen species]], [[Fasting]], [[Warburg effect]]
+[[Exercise]], [[Cancer]], [[Mitochondria]], [[Alcohol]], [[Endocrine disruptor]], [[Sleep]], [[Ketosis]], [[Fertility]], [[Sperm count]], [[Obesity]], [[GLP-1]], [[Somatic mutation theory]], [[Warburg effect]], [[Glutamine]], [[Stress]]

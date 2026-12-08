@@ -16,4 +16,4 @@ afleveringen: 1
 - Onderzoek van Emily Balcetis (NYU): fear setting, vijf minuten nadenken over alles wat misgaat als je een doel niet haalt, is een van de effectiefste hulpmiddelen voor doelen en gewoonten, hoewel niemand het leuk vindt. — [[0380 - Andrew Huberman You Must Control Your Dopamine! The Shocking Truth About]] `1:01:14`
 
 ## Verwant
-[[Pornography addiction]], [[Gratitude]], [[Yoga nidra]], [[Addiction]], [[Abstinence]], [[Sleep]], [[Fertility]], [[Dopamine trough]], [[Habit formation]], [[Forward center of mass]], [[Relationships]], [[Therapy]], [[Letting go]], [[Social media]], [[Diet]]
+[[Dopamine]], [[Creativity]], [[Pornography addiction]], [[Friendship]], [[Productivity]], [[Dopamine trough]], [[Catecholamines]], [[Neuroplasticity]], [[Gratitude]], [[Cold exposure]], [[Exercise]], [[Emotional regulation]], [[Prolactin]], [[Fame]], [[Meditation]]

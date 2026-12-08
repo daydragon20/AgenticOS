@@ -17,4 +17,4 @@ afleveringen: 2
 - Kritiek, defensiviteit, minachting en stonewalling voorspellen relatiebreuk het best. — [[0385 - The Gottman Doctors Affairs Can Actually Save Your Relationship! But If Y]] `1:22:43`
 
 ## Verwant
-[[Flooding]], [[Attachment style]], [[Communication]], [[Stonewalling]], [[Turning toward]], [[Trust]], [[Loneliness]], [[Contempt]], [[Bid for connection]], [[Repair attempt]], [[Commitment]], [[Social epidemiology]], [[Compromise]], [[Attunement]], [[Empathy]]
+[[Attachment style]], [[Trust]], [[Contempt]], [[Loneliness]], [[Communication]], [[Stonewalling]], [[Turning toward]], [[Flooding]], [[Gender roles]], [[Physical touch]], [[Shared meaning]], [[Love maps]], [[Oxytocin]], [[Social epidemiology]], [[Attunement]]

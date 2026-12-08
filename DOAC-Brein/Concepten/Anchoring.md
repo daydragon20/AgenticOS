@@ -22,4 +22,4 @@ afleveringen: 2
 - **Anchoring (uit de honeypot-training)**: Kies een woord dat de gewenste staat oproept (bijvoorbeeld 'ik ben de koningin'). → Kies een geur (parfum) als tweede anker. → Roep een intense positieve staat op terwijl je naar een afbeelding van het doelwit kijkt en het woord en de geur gebruikt. → Herhaal dit meerdere dagen om het brein te trainen. → Gebruik vlak voor de ontmoeting het woord en de geur om de staat op te roepen. — [[0633 - How Did Jensen Huang Fall For A Chinese Spy]] `44:44`
 
 ## Verwant
-[[Communication]], [[Authenticity]], [[Control]], [[Social comparison]], [[Long-term success]], [[Human connection]], [[Social media]], [[Extrinsic motivation]], [[Online anonymity]], [[Loss of control]], [[Regret]], [[Advice]], [[Reality TV]], [[Anxiety]], [[Echo chamber]]
+[[Communication]], [[Self-fulfilling prophecy]], [[Journey vs destination]], [[Building blocks]], [[Relationship]], [[Fame]], [[Mindfulness]], [[Altruism]], [[Couples therapy]], [[Failure]], [[Panic attack]], [[Risk management]], [[Human connection]], [[Skill]], [[Education system]]

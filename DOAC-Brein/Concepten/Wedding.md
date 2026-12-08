@@ -17,4 +17,4 @@ afleveringen: 1
 - Geen enkele trouwbeurs liet hem een stand huren om te vragen 'heb je het over een prenup gehad?', hoewel bijna 60% eindigt in scheiding: het doorprikt de illusie. — [[0398 - The Divorce Expert Slippage Is Tearing Marriages Apart! If Kids Are Your]] `2:12:09`
 
 ## Verwant
-[[Substance use]], [[Slippage]], [[Hospice care]], [[Social comparison]], [[Alimony]], [[Identity]], [[Infidelity]], [[Gaslighting]], [[Communication]], [[Divorce]], [[Memento mori]], [[Wealth structuring]], [[Parenting]], [[Marriage]], [[Child support]]
+[[Acceptance]], [[Slippage]], [[Marriage]], [[Child support]], [[Uncertainty]], [[Substance use]], [[Social comparison]], [[Parenting]], [[Alimony]], [[Gaslighting]], [[Hospice care]], [[Grief]], [[Identity]], [[Wealth structuring]], [[Communication]]

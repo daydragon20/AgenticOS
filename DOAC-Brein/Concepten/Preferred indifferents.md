@@ -16,4 +16,4 @@ afleveringen: 1
 - Routine kan een fragiliteit worden als ze bijna religie wordt ('ik heb mijn speciale sokken nodig'). Het stoïsche antwoord is 'preferred indifferents': het is beter om rijk dan arm te zijn en goed weer dan slecht, maar je kunt overal functioneren; kies wat je voorkeur is als het kan, maar eis het niet. — [[0275 - The Discipline Expert The 4 Surprising & Easy Habits ALL High Achievers H]] `1:09:50`
 
 ## Verwant
-[[Gratitude]], [[Sleep]], [[Obstacle is the way]], [[Procrastination]], [[Relationships]], [[Reading]], [[Social media]], [[Goal setting]], [[Stoicism]], [[Freedom]], [[Walking]], [[Identity]], [[Dichotomy of control]], [[Perspective]], [[Emotional regulation]]
+[[Self-discipline]], [[Keeping promises to yourself]], [[Acceptance]], [[Meaning]], [[Procrastination]], [[Gratitude]], [[Emotional regulation]], [[Unconditional love]], [[Leadership]], [[Mindfulness]], [[Parenting]], [[Ego]], [[Walking]], [[Obstacle is the way]], [[Social media]]

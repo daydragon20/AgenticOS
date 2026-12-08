@@ -10,4 +10,4 @@ afleveringen: 1
 - Zijn authentieke zelf zijn op tv (kleding, taal) gaf kijkers het gevoel dat ze bestonden. — [[0090 - Reggie Yates Reveals The Secret To Staying Driven & Reaching Your Potenti]]
 
 ## Verwant
-[[Familie en cultuur]], [[Zelfkennis]], [[Ouderlijke invloed]], [[Veiligheid]], [[Vooroordeel]], [[Intrinsieke motivatie]], [[Mentorschap]], [[Intentie versus impact]], [[Klasse]], [[Trigger]], [[Cancel culture]], [[Teambuilding]], [[Controle]], [[Immigrantenouders]], [[Leiderschap]]
+[[Teambuilding]], [[Vooroordeel]], [[Veiligheid]], [[Therapie]], [[Intentie versus impact]], [[Roem]], [[Carrière]], [[Shadow work]], [[Mentorschap]], [[Relatie]], [[Geld]], [[Zelfvertrouwen]], [[Hechting]], [[Manifesteren]], [[Geluk]]

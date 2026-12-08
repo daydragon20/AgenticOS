@@ -3,15 +3,16 @@ type: thema
 ---
 # Slaap
 
-27 afleveringen.
+28 afleveringen.
 
 ## Kernconcepten
-[[Sleep]], [[Circadian rhythm]], [[Heart rate variability]], [[Caffeine]], [[Melatonin]], [[Alcohol]], [[REM sleep]], [[Stress]], [[Protein]], [[Cortisol]], [[Vitamin D]], [[Intermittent fasting]], [[Sleep apnea]], [[Omega-3]], [[Gratitude]], [[Sleep debt]], [[Sleep hygiene]], [[Blue light]], [[Dopamine]], [[Chronotype]], [[Glymphatic system]], [[Anxiety]], [[Insomnia]], [[Prefrontal cortex]], [[Breathwork]], [[Cold exposure]], [[Ultra-processed food]], [[Neuroplasticity]], [[Gut microbiome]], [[Adenosine]], [[Inflammation]], [[Longevity]], [[Depression]], [[Supplement]], [[Psychedelics]], [[Meditation]], [[Sauna]], [[Dietary fiber]], [[ADHD]], [[Deep sleep]]
+[[Sleep]], [[Circadian rhythm]], [[Heart rate variability]], [[Caffeine]], [[Melatonin]], [[Alcohol]], [[Intermittent fasting]], [[Omega-3]], [[REM sleep]], [[Stress]], [[Protein]], [[Cortisol]], [[Vitamin D]], [[Sleep apnea]], [[Gratitude]], [[Sleep debt]], [[Sleep hygiene]], [[Blue light]], [[Dopamine]], [[Gut microbiome]], [[Chronotype]], [[Glymphatic system]], [[Inflammation]], [[Anxiety]], [[Insomnia]], [[Prefrontal cortex]], [[Breathwork]], [[Cold exposure]], [[Ultra-processed food]], [[Dietary fiber]], [[Neuroplasticity]], [[Adenosine]], [[Longevity]], [[Depression]], [[Supplement]], [[Psychedelics]], [[Meditation]], [[Sauna]], [[Visceral fat]], [[Insulin resistance]]
 
 ## Afleveringen
 - [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]]
 - [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]]
 - [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]]
+- [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]]
 - [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]]
 - [[0459 - Anti-Aging Expert (Peter Attia) Anti-aging Cure No One Talks About! 50% C]]
 - [[0432 - Leading Nutritional Scientist Seed Oils Are Not Bad For You! Eating This]]

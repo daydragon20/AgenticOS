@@ -16,4 +16,4 @@ afleveringen: 1
 - Hij noemt zijn staat 'een beetje ziek in het hoofd'; niemand kan zo 's nachts schrijven en 's ochtends op school staan zonder dat. — [[0059 - Eddie Hearn on Selling Matchroom For 5 Billion]] `50:46`
 
 ## Verwant
-[[Mental health]], [[Post-achievement emptiness]], [[Boxing business]], [[Legacy]], [[Social media]], [[Deathbed regret]], [[Celebrity]], [[Family business]], [[Short-term focus]], [[Success]], [[Parenting]], [[Anxiety]], [[Work-life balance]], [[Competitiveness]], [[Chaos as stability]]
+[[Deathbed regret]], [[Short-term focus]], [[Fear of failure]], [[Competitiveness]], [[Self-acceptance]], [[Celebrity]], [[Work-life balance]], [[Passion]], [[Parenting]], [[Family business]], [[Anxiety]], [[Post-achievement emptiness]], [[Success]], [[Social media]], [[Boxing business]]

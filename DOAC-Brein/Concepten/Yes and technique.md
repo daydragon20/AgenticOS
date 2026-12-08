@@ -20,4 +20,4 @@ afleveringen: 1
 - **Yes and bij kritiek**: Erken wat de ander zegt → Zeg ja en voeg een positieve toevoeging toe → Vermijd yes but — [[0449 - The Public Speaking Expert This Speaking Mistake Makes People Ignore You!]] `1:29:27`
 
 ## Verwant
-[[Pitch variety]], [[Rapport]], [[Pause]], [[Accent]], [[Small talk]], [[Storytelling]], [[Public speaking]], [[Mirroring]], [[Identity]], [[VAKS]], [[Rate of speech]], [[Neutral ears]], [[Volume]], [[Nervousness]], [[Communication skills]]
+[[Storytelling]], [[Filler words]], [[Small talk]], [[Volume]], [[Pause]], [[Record and review]], [[Tonality]], [[Proxemics]], [[Rate of speech]], [[Rapport]], [[Introversion]], [[Accent]], [[Vocal foundations]], [[Public speaking]], [[Body language]]

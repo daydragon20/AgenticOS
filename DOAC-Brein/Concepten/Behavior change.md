@@ -47,4 +47,4 @@ afleveringen: 6
 - **Eerste consult voor voeding en mentale gezondheid (Ede)**: Besteed 90 minuten tot 2 uur aan het eerste gesprek, soms 2 tot 3 keer, voordat je over dieet praat → Breng slaap, relaties, beweging, steun en stress in kaart → Bespreek obstakels in de omgeving vooraf → Stel een team samen: keto-diëtist, voorschrijver, coach — [[0429 - Keto Diet Specialist What The Keto Diet Is Really Doing To Your Body! Can]] `1:37:01`
 
 ## Verwant
-[[Sleep]], [[Stress]], [[Meditation]], [[Breathwork]], [[Vitamin D]], [[Circadian rhythm]], [[Identity]], [[Solitude]], [[Happiness]], [[Loneliness]], [[Self-awareness]], [[Trauma]], [[Caffeine]], [[REM sleep]], [[Heart rate variability]]
+[[Sleep]], [[Stress]], [[Breathwork]], [[Meditation]], [[Vitamin D]], [[Identity]], [[Circadian rhythm]], [[Loneliness]], [[Solitude]], [[Self-awareness]], [[Happiness]], [[Trauma]], [[Caffeine]], [[REM sleep]], [[Alcohol]]

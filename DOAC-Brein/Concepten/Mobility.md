@@ -30,4 +30,4 @@ afleveringen: 3
 - **Thoracale mobiliteit (muur en dowel)**: Muurtest: hoofd, bovenrug en billen tegen de muur, onderarmen plat, arm omhoog langs de muur → Dowel-rotatie: op je buik met dowel over de rug, benen gespreid, roteer omhoog en terug → Bridge-and-reach-over: bilbrug, reik bovenaan over je lichaam naar de andere schouder — [[0470 - The Truth About Creatine, Belly Fat, and Getting Shredded! Jeff Cavaliere]] `1:11:37`
 
 ## Verwant
-[[Sugar]], [[Sarcopenia]], [[Protein]], [[Progressive overload]], [[PANDAS]], [[Fear of rejection]], [[EMF]], [[Blue light]], [[Relationships]], [[Fasting]], [[Accountability]], [[Circadian rhythm]], [[Screen time]], [[Entrepreneurship]], [[Monogamy]]
+[[Sarcopenia]], [[Sugar]], [[Protein]], [[Progressive overload]], [[Monogamy]], [[Rite of passage]], [[Beweging]], [[Wealth]], [[Seed oil]], [[EMF]], [[Emotional intelligence]], [[Cold exposure]], [[PANDAS]], [[Organ meat]], [[Leadership]]

@@ -23,4 +23,4 @@ afleveringen: 1
 - **Leessnelheid test met visuele wijzer**: Markeer waar je begint en lees 60 seconden normaal → Lees nog 60 seconden vanaf het stoppunt terwijl je met een vinger of pen onder de regel meegaat zonder aan te raken → Tel de regels en vergelijk; verwacht 25 tot 50 procent meer → Oefen enkele dagen — [[0259 - The Brain Coach To The World's Top Leaders & Billionaires! 10 Steps To Ne]] `1:09:27`
 
 ## Verwant
-[[Mindset]], [[Sugar]], [[Limiting beliefs]], [[BDNF]], [[Microbiome]], [[Vitamin D]], [[Subvocalization]], [[Sleep]], [[Self-worth]], [[Dominant question]], [[Omega-3]], [[Environment]], [[Procrastination]], [[Longevity]], [[Zeigarnik effect]]
+[[Zeigarnik effect]], [[Breathwork]], [[Creativity]], [[Purpose]], [[Habit]], [[Lifelong learning]], [[Cognitive types]], [[Procrastination]], [[Neuroplasticity]], [[Reticular activating system]], [[Sugar]], [[Omega-3]], [[Six thinking hats]], [[Mindfulness]], [[Environment]]

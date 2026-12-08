@@ -17,4 +17,4 @@ afleveringen: 2
 - Het herstellen van aangetaste grond op haar ranch met regeneratieve methoden geeft haar meer voldoening dan een ochtend vol positieve reacties. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]] `1:27:01`
 
 ## Verwant
-[[Abusive coaching]], [[IVF]], [[Fertility]], [[Validation seeking]], [[Power imbalance]], [[Relationships]], [[Concussion]], [[Therapy]], [[Chronic traumatic encephalopathy]], [[Hedonic adaptation]], [[Social media]], [[Rumination]], [[Weight cutting]], [[Flow state]], [[Mastery]]
+[[Hedonic adaptation]], [[Creativity]], [[Depression]], [[Miscarriage]], [[Childhood trauma]], [[IVF]], [[Flow state]], [[Abusive coaching]], [[Boundaries]], [[Dark side]], [[Professional wrestling]], [[Grief]], [[Rumination]], [[Social media]], [[Therapy]]

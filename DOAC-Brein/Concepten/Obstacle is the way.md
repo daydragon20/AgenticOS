@@ -18,4 +18,4 @@ afleveringen: 1
 - Zie tegenslag als oefening ('reps'): je komt als iemand die er doorheen is gekomen eruit. De pandemie illustreert dat mensen het nooit in één keer zouden hebben gedacht aan te kunnen, maar het één voor één deden en sterker werden. Seneca: wie nooit getest is kent zijn capaciteiten niet, en die zijn meestal groter dan je denkt. — [[0275 - The Discipline Expert The 4 Surprising & Easy Habits ALL High Achievers H]] `44:54`
 
 ## Verwant
-[[Gratitude]], [[Sleep]], [[Procrastination]], [[Relationships]], [[Reading]], [[Social media]], [[Goal setting]], [[Stoicism]], [[Freedom]], [[Walking]], [[Identity]], [[Dichotomy of control]], [[Perspective]], [[Emotional regulation]], [[Common good]]
+[[Self-discipline]], [[Keeping promises to yourself]], [[Preferred indifferents]], [[Acceptance]], [[Meaning]], [[Procrastination]], [[Gratitude]], [[Emotional regulation]], [[Unconditional love]], [[Leadership]], [[Mindfulness]], [[Parenting]], [[Ego]], [[Walking]], [[Social media]]

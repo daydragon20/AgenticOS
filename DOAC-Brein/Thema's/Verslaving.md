@@ -3,16 +3,18 @@ type: thema
 ---
 # Verslaving
 
-46 afleveringen.
+48 afleveringen.
 
 ## Kernconcepten
-[[Addiction]], [[Loneliness]], [[Therapy]], [[Resilience]], [[Grief]], [[Dopamine]], [[Trauma]], [[Authenticity]], [[Childhood trauma]], [[Social media]], [[Shame]], [[Meditation]], [[Gratitude]], [[Boundaries]], [[Pornography addiction]], [[Self-worth]], [[Emotional regulation]], [[Masculinity]], [[Sobriety]], [[Parenting]], [[Work-life balance]], [[Attachment style]], [[Creativity]], [[Neuroplasticity]], [[Mental health]], [[Stress]], [[Forgiveness]], [[Spirituality]], [[Hedonic adaptation]], [[Artificial intelligence]], [[Integrity]], [[Identity]], [[Depression]], [[Anxiety]], [[Psychedelics]], [[Fame]], [[People pleasing]], [[Purpose]], [[Burnout]], [[Happiness]]
+[[Addiction]], [[Loneliness]], [[Therapy]], [[Dopamine]], [[Resilience]], [[Grief]], [[Trauma]], [[Authenticity]], [[Childhood trauma]], [[Social media]], [[Shame]], [[Meditation]], [[Gratitude]], [[Boundaries]], [[Pornography addiction]], [[Self-worth]], [[Emotional regulation]], [[Masculinity]], [[Sobriety]], [[Parenting]], [[Stress]], [[Work-life balance]], [[Attachment style]], [[Creativity]], [[Neuroplasticity]], [[Psychedelics]], [[Mental health]], [[Happiness]], [[Forgiveness]], [[Spirituality]], [[Hedonic adaptation]], [[Ultra-processed food]], [[Artificial intelligence]], [[Integrity]], [[Identity]], [[Depression]], [[Anxiety]], [[Fame]], [[People pleasing]], [[Purpose]]
 
 ## Afleveringen
 - [[0636 - The Hacker Who Hunts Predators Do These 3 Things Before You Get Hacked!]]
 - [[0624 - Neuroscientist Dr Sahar Yousef How to Break Phone Addiction and Focus]]
 - [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]]
 - [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]]
+- [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]]
+- [[0505 - Fat Burning Expert The Real Reason You Can’t Lose Weight! PCOS, Menopause]]
 - [[0491 - Dr K (Bad Habit Addiction Doctor) The Truth About Dopamine, Addiction, Po]]
 - [[0473 - How Alcohol Rewires Your Brain and Increases Cancer Risk by 40%! The Alco]]
 - [[0458 - Corrupt Police Officer I Arrested Drug Dealers, Then Sold Their Drugs! Th]]

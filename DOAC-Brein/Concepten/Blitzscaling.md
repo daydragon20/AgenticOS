@@ -17,4 +17,4 @@ afleveringen: 1
 - Wie tegen blitzscalende concurrenten speelt moet zelf ook blitzscalen of een segment kiezen waar concurrenten dat niet doen; het VK heeft volgens hem te weinig blitzscalende AI-bedrijven en moet dat mogelijk maken. — [[0417 - Reid Hoffman, LinkedIn Founder It’s Time To Quit Your Job When You Feel T]] `2:23:59`
 
 ## Verwant
-[[Tour of duty]], [[Reference check]], [[Freedom of reach]], [[Contrarian bet]], [[Risk]], [[Infinite learner]], [[Product-market fit]], [[Social media]], [[Plan ABZ]], [[Management]], [[Agency]], [[Culture]], [[Compound interest]], [[Entrepreneurship]], [[General purpose technology]]
+[[Reference check]], [[Plan ABZ]], [[Friendship]], [[General purpose technology]], [[Meaning]], [[Career]], [[Networking]], [[Relationship]], [[Pivot]], [[Co-founder]], [[Contrarian bet]], [[Prompting]], [[Culture]], [[Leadership]], [[Marriage counseling]]

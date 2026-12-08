@@ -20,4 +20,4 @@ afleveringen: 1
 - **Beleggingspercentage jaarlijks verhogen**: Begin met 5-10% van je netto inkomen → Verhoog elke december met 1% → Laat het automatisch lopen — [[0394 - Ramit Sethi Never Split The Bill, It's A Red Flag & Renting Isn't Wasting]] `59:41`
 
 ## Verwant
-[[Generosity]], [[Money types]], [[Debt]], [[Guilt-free spending]], [[Money dials]], [[Investing]], [[Prenup]], [[Fixed costs]], [[Joint account]], [[Relationships]], [[Conscious spending plan]], [[Identity spending]], [[Compound interest]], [[Gender roles]], [[Rich life vision]]
+[[Gender roles]], [[Identity spending]], [[Budget]], [[Financial independence]], [[Mortgage]], [[Generosity]], [[Prenup]], [[Marriage]], [[Investing]], [[Diversification]], [[Children and money]], [[Housing]], [[Debt]], [[Opportunity cost]], [[Compound interest]]

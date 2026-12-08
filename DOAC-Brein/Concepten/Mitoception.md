@@ -22,4 +22,4 @@ afleveringen: 1
 - **Ademhoud-oefening**: Sluit je ogen en voel zwaartekracht. → Adem in en weer helemaal uit. → Houd de adem in met lege longen zo lang als je kunt. → Voel sensaties in buik, borst, nek, hoofd. → Adem diep in. — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]] `2:10:44`
 
 ## Verwant
-[[Chronic fatigue syndrome]], [[Diabetes]], [[Amyloid hypothesis]], [[Urolithin A]], [[Nature exposure]], [[Warburg effect]], [[Coherence]], [[GDF15]], [[Cancer metabolism]], [[Visceral fat]], [[Intermittent fasting]], [[Exercise]], [[Energy resistance]], [[Red light therapy]], [[Depression]]
+[[Alcohol]], [[Warburg effect]], [[Visceral fat]], [[Energy budget]], [[Purpose]], [[Depression]], [[Blood glucose]], [[Chronic fatigue syndrome]], [[Insulin resistance]], [[GDF15]], [[Ketones]], [[NAD+]], [[Amyloid hypothesis]], [[Urolithin A]], [[Cancer metabolism]]

@@ -19,4 +19,4 @@ afleveringen: 1
 - Buitenlandse beleggers hebben $30 biljoen in Amerikaanse aandelen en obligaties, deels uit vertrouwen; minder vertrouwen en minder handelsoverschot betekent minder vraag naar staatsobligaties. — [[0465 - The Savings Expert They're Lying To You About Buying A House! Tariffs Are]] `24:55`
 
 ## Verwant
-[[Cryptocurrency]], [[Status]], [[Independence]], [[Debt]], [[Recession]], [[Social comparison]], [[Risk]], [[Savings]], [[Compound interest]], [[Regret]], [[Rapid growth]], [[Parenting]], [[Margin of safety]], [[Artificial intelligence]], [[Index fund]]
+[[Rapid growth]], [[Specialization of labor]], [[Recession]], [[Contentment]], [[Independence]], [[Housing]], [[Debt]], [[Regret]], [[Compound interest]], [[Social comparison]], [[Parenting]], [[Status]], [[Risk]], [[Cryptocurrency]], [[Artificial intelligence]]

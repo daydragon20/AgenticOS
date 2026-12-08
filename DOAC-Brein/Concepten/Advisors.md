@@ -18,4 +18,4 @@ afleveringen: 1
 - Wees kritisch op wie je advies geeft: heeft die persoon zelf succes gebouwd of zat hij alleen in een succesvol bedrijf? — [[0098 - Klarna Founder From $0 to $46 Billion Sebastian Siemiatkowski]] `44:21`
 
 ## Verwant
-[[Agile]], [[Contracts]], [[Forgiveness]], [[Money and happiness]], [[Co-founder alignment]], [[Challenge]], [[Remote work]], [[Entrepreneurship]], [[Positive spiral]], [[Parenting]], [[Technical hiring]], [[Rules]], [[Immigrant entrepreneurship]], [[Work-life balance]], [[Self-confidence]]
+[[Immigrant entrepreneurship]], [[Media scrutiny]], [[Money and happiness]], [[Alcoholism]], [[Remote work]], [[Co-founder alignment]], [[Company culture]], [[Self-confidence]], [[Challenge]], [[Forgiveness]], [[Crisis management]], [[Founder commitment]], [[Work-life balance]], [[Contracts]], [[Boundaries]]

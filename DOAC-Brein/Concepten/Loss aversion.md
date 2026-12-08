@@ -30,4 +30,4 @@ afleveringen: 5
 - Verlies pijnlijker dan winst: tien pond verliezen vraagt twintig vinden. Een hypothese is evolutionair (wat je hebt behouden), maar het patroon geldt ook voor wilde dieren die verandering haten. ⚠️ — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]] `50:16`
 
 ## Verwant
-[[Trauma]], [[Purpose]], [[Empathy]], [[Emotion regulation]], [[Post-traumatic growth]], [[Gratitude]], [[Status]], [[Sleep]], [[Attachment style]], [[Friendship]], [[Parenting]], [[Artificial intelligence]], [[Creativity]], [[Resilience]], [[Negotiation]]
+[[Trauma]], [[Purpose]], [[Emotion regulation]], [[Post-traumatic growth]], [[Empathy]], [[Attachment style]], [[Creativity]], [[Friendship]], [[Gratitude]], [[Parenting]], [[Status]], [[Sleep]], [[Artificial intelligence]], [[Resilience]], [[Tactical empathy]]

@@ -18,4 +18,4 @@ afleveringen: 2
 - Koffie bevat een verrassende hoeveelheid vezels en polyfenolen, wat het werkt als een extra groente voor de darmflora. Hoffmann sluit zich aan bij Tim Spector dat de darm waarschijnlijk het belangrijkste mechanisme is. — [[0300 - The Coffee Expert The Surprising Link Between Coffee, Mental Health, Depr]] `11:06`
 
 ## Verwant
-[[Sleep]], [[VO2 max]], [[Heart rate variability]], [[NAD]], [[People pleasing]], [[Longevity]], [[Parenting]], [[Nocturnal erection]], [[Blueprint]], [[Shockwave therapy]], [[Air quality]], [[Self-deception]], [[Psychedelics]], [[Follistatin]], [[Biological age]]
+[[Sleep]], [[Measurement]], [[Psychedelics]], [[Hair loss]], [[Oxidized LDL]], [[Extra virgin olive oil]], [[Priming]], [[Nocturnal erection]], [[Longevity]], [[Superintelligence]], [[NAD]], [[Parenting]], [[Discipline]], [[Social norms]], [[Heart rate variability]]

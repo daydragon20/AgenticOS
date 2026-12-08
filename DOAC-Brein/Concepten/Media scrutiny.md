@@ -14,4 +14,4 @@ afleveringen: 1
 - Banken, die zich bedreigd voelen, stuurden volgens journalisten veel mails om negatieve berichtgeving te stimuleren. ⚠️ — [[0098 - Klarna Founder From $0 to $46 Billion Sebastian Siemiatkowski]] `56:45`
 
 ## Verwant
-[[Agile]], [[Contracts]], [[Forgiveness]], [[Money and happiness]], [[Co-founder alignment]], [[Challenge]], [[Remote work]], [[Entrepreneurship]], [[Positive spiral]], [[Advisors]], [[Parenting]], [[Technical hiring]], [[Rules]], [[Immigrant entrepreneurship]], [[Work-life balance]]
+[[Immigrant entrepreneurship]], [[Money and happiness]], [[Alcoholism]], [[Remote work]], [[Co-founder alignment]], [[Company culture]], [[Self-confidence]], [[Challenge]], [[Forgiveness]], [[Crisis management]], [[Founder commitment]], [[Advisors]], [[Work-life balance]], [[Contracts]], [[Boundaries]]

@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 9
+afleveringen: 10
 ---
 # Cognitive dissonance
 
-*Komt voor in 9 aflevering(en).*
+*Komt voor in 10 aflevering(en).*
 
 ## Hoe gasten het zien
 - Iets denken en toch anders doen; sociale media laat daar geen ruimte voor. — [[0070 - Grace Beverley How To Build A Multi-Million Pound Empire At 24]]
@@ -15,6 +15,7 @@ afleveringen: 9
 - Het ongemak als je zicht op de wereld niet past bij wat je doet; makkelijkst oplost je door je gedrag te veranderen. — [[0421 - The Leading Body Language & Behaviour Expert Manipulation Tricks The Mili]]
 - Dowd was een goede agent voor burgers en tegelijk eigenaar van drugsdealers; hij noemt dat een dichotomie. — [[0458 - Corrupt Police Officer I Arrested Drug Dealers, Then Sold Their Drugs! Th]]
 - Het ongemak van informatie die je overtuiging tegenspreekt; machtige mannen verdubbelen vaak in plaats van bij te stellen. — [[0492 - WW3 Threat Assessment The War Has Quietly Started & No One’s Trying to St]]
+- Mensen rechtvaardigen gedrag dat niet past bij hun zelfbeeld; in verklaringen van verdachten is dit te horen. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]]
 - Mensen reageren op AI door hun kop in het zand te steken in plaats van de verandering te benutten. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]]
 
 ## Advies
@@ -38,7 +39,9 @@ afleveringen: 9
 - Inlichtingendiensten van de negen nucleaire landen zoeken bevestiging voor een oordeel, maar het probleem ontstaat als een president de eigen inlichtingenschatting verwerpt, zoals bij DNI Gabbard over Iran en de DIA over de bombardementen. ⚠️ — [[0492 - WW3 Threat Assessment The War Has Quietly Started & No One’s Trying to St]] `43:10`
 - Iedereen werkt vanuit vooroordelen ('priors'); noteren waar je fout zat en dat toegeven geeft een breder perspectief. — [[0492 - WW3 Threat Assessment The War Has Quietly Started & No One’s Trying to St]] `45:47`
 - Mannelijke leiders lijden aan cognitieve dissonantie: bij tegenspraak passen ze niet aan maar verharden ze en handelen agressiever om hun gelijk te rechtvaardigen. — [[0492 - WW3 Threat Assessment The War Has Quietly Started & No One’s Trying to St]] `1:00:16`
+- Een verklaring op papier verraadt veel: in een zaak met een gebroken babyarm herkende ze de dader uit taalverandering in de verklaring (frustratie opbouwen, dan 'ik gaf Tylenol en het werd stil'); een uur later was er een bekentenis. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `1:49:42`
+- Mensen rechtvaardigen gedrag dat niet past bij hun zelfbeeld; wie rechtvaardigingen gelooft raakt gevangen. Erken dat je iets deed wat niet goed was, zonder jezelf te blijven straffen. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `1:51:15`
 - Bij AI-verandering reageren mensen met cognitieve dissonantie: hoofd in het zand. Cuban ziet kansen waar verandering is, omdat de meeste mensen het werk niet doen. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]] `26:37`
 
 ## Verwant
-[[Social media]], [[Motivation]], [[Focus]], [[Therapy]], [[Trauma]], [[Work-life balance]], [[Hiring]], [[Self-compassion]], [[Delayed gratification]], [[Dopamine]], [[Habit formation]], [[Parenting]], [[Values]], [[Self-esteem]], [[Acceptance]]
+[[Hiring]], [[Social media]], [[Acceptance]], [[Motivation]], [[Authenticity]], [[Communication]], [[Friendship]], [[Trauma]], [[Leadership]], [[Work-life balance]], [[Focus]], [[Self-compassion]], [[Therapy]], [[Dopamine]], [[Delayed gratification]]

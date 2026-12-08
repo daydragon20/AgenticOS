@@ -12,4 +12,4 @@ afleveringen: 1
 - Als je goed bent en zuinig leeft, krijg je overtollig inkomen; in je twintigers kun je daarmee een gedurfd bedrijf proberen (je kunt het kwijtraken) of investeren. — [[0401 - The Investing & Crypto Expert We Only Have 6 Years Until Everything Chang]] `17:35`
 
 ## Verwant
-[[Everything Code]], [[Financial crisis]], [[Cryptocurrency]], [[Health trends]], [[Nature]], [[Solana]], [[Generational inequality]], [[Expertise]], [[Gambling]], [[Debt]], [[Bank run]], [[Investing]], [[Bitcoin]], [[Risk]], [[Web3]]
+[[Dopamine]], [[Comfort zone]], [[Wealth]], [[Investing mistakes]], [[Inflation]], [[Lifestyle bank]], [[Secular trend]], [[Niche market]], [[Conflict of interest]], [[Meaning]], [[Career]], [[Long-term investing]], [[Fractional reserve banking]], [[Meme coin]], [[Solana]]

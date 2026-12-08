@@ -43,4 +43,4 @@ afleveringen: 5
 - **Embryo banking (IVF-cyclus voor invriezen)**: Dagelijks FSH-injecties ~2 weken om de maandgroep eicellen te laten groeien → Eicellen onder narcose uit het lichaam halen → Bevruchten met sperma en embryo's laten groeien tot blastocyst (dag 5-6) → Biopsie van 5-8 cellen en genetisch testen op chromosoomtal → Normale embryo's invriezen; later één per keer terugplaatsen → Streef naar 2-3 genetisch normale embryo's per gewenst kind — [[0356 - The Pregnancy Doctor Pregnancy Halves Every Year After 32! If You Want 2+]] `1:48:55`
 
 ## Verwant
-[[Grief]], [[Fertility]], [[Miscarriage]], [[Parenting]], [[Resilience]], [[Customer feedback]], [[People pleasing]], [[Relationships]], [[Communication]], [[Childhood trauma]], [[Community]], [[Purpose]], [[Leadership]], [[Boundaries]], [[Empathy]]
+[[Grief]], [[Miscarriage]], [[Fertility]], [[Parenting]], [[Resilience]], [[Purpose]], [[Customer feedback]], [[Childhood trauma]], [[Leadership]], [[Community]], [[Communication]], [[People pleasing]], [[Relationships]], [[Boundaries]], [[Marriage]]

@@ -14,4 +14,4 @@ afleveringen: 1
 - Identity en instrumental herkennen helpt in gesprekken: bij identity-mensen eerst laten uitpraten, bij instrumentele mensen direct ter zake komen. — [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]] `1:56:18`
 
 ## Verwant
-[[Instrumental mindset]], [[Neutrality mindset]], [[Authenticity]], [[Family]], [[Illustrators]], [[Negotiation]], [[Environment]], [[Empathy]], [[Self-focus]], [[Relationships]], [[Paralinguistics]], [[Letting go]], [[Rumination]], [[Lie detection]], [[Special mindset]]
+[[Animal wheel]], [[Red flags]], [[Power dynamics]], [[Sales]], [[Narcissistic personality disorder]], [[Cognitive load]], [[Kinesis]], [[Career]], [[Trauma]], [[Conflict]], [[Victimhood]], [[Special mindset]], [[Negotiation]], [[Authenticity]], [[Leadership]]

@@ -16,4 +16,4 @@ afleveringen: 1
 - Artsen zeggen vaak 'nee, dat mag u niet' bij hormoontherapie omdat ze niet getraind zijn, hun gezicht willen redden en maar 10 minuten hebben; in de mannelijke gezondheidszorg is gedeelde besluitvorming de norm. — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]] `05:38`
 
 ## Verwant
-[[Genitourinary syndrome of menopause]], [[Hormone therapy]], [[Sexual pain]], [[Women's Health Initiative]], [[Progesterone]], [[Orgasm gap]], [[Sex recession]], [[Estrogen]], [[Vaginal estrogen]], [[Communication]], [[Sex therapy]], [[Vaginal microbiome]], [[Urinary tract infection]], [[GLP-1]], [[Informed consent]]
+[[Genitourinary syndrome of menopause]], [[Testosterone]], [[Hormonal contraception]], [[Hormone therapy]], [[Estrogen]], [[Women's Health Initiative]], [[Libido]], [[Urinary tract infection]], [[Pelvic floor]], [[Vaginal microbiome]], [[Informed consent]], [[Vaginal estrogen]], [[Sexual pain]], [[Sex recession]], [[Menopause]]

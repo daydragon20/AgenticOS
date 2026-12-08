@@ -18,4 +18,4 @@ afleveringen: 1
 - Prosodie verschilt cultureel: Scandinaviërs en Finnen hebben een beperkter intonatiebereik en reageren ingetogen op een talk, terwijl Latijnse landen uitbundiger zijn; pas je aan het publiek aan. — [[0180 - The Speaking Expert How To Speak So Everyone Hears You Julian Treasure]] `20:53`
 
 ## Verwant
-[[Authenticity]], [[Gratitude]], [[Sound design]], [[Empathy]], [[Storytelling]], [[Validation]], [[Public speaking]], [[Vocal toolbox]], [[Judgment]], [[Communication]], [[Active listening]], [[Parenting]], [[Open-plan office]], [[Echo chamber]], [[Values]]
+[[Judgment]], [[Storytelling]], [[Acceptance]], [[Echo chamber]], [[Open-plan office]], [[Breathing practice]], [[Gratitude]], [[Vocal toolbox]], [[Authenticity]], [[Validation]], [[Empathy]], [[Marketing]], [[Public speaking]], [[Parenting]], [[Confidence]]

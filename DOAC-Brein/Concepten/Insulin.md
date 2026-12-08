@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 10
+afleveringen: 12
 ---
 # Insulin
 
-*Komt voor in 10 aflevering(en).*
+*Komt voor in 12 aflevering(en).*
 
 ## Hoe gasten het zien
 - Hormoon van de alvleesklier dat extra glucose opbergt in spieren, lever en vetcellen; veel insuline maakt vetcellen een 'eenrichtingsstraat' naar binnen. — [[0243 - The Scary New Research On Sugar & How They Made You Addicted To It! Jessi]]
@@ -13,6 +13,8 @@ afleveringen: 10
 - Opslaghormoon en groeifactor; volgens Lustig de kern van obesitas, diabetes, hartziekte en kanker, en het blokkeert leptine. — [[0351 - The Glucose Expert The Only Proven Way To Lose Weight Fast! Health Expert]]
 - Hormoon dat samen met glucose pieken vertoont en volgens de gast ook beheerst moet worden. — [[0386 - Glucose Goddess The Scary New Research On Sugar!]]
 - Niet alleen bloedsuikerregelaar maar een meester-hormoon dat stress-, voortplantings-, verzadigings- en hongerhormonen aanstuurt in elke cel. — [[0429 - Keto Diet Specialist What The Keto Diet Is Really Doing To Your Body! Can]]
+- Hormoon dat als thermostaat de bloedsuiker regelt, voedingsstoffen in weefsel brengt en vetafbraak remt. — [[0509 - The Diabetes Doctor 80% Of Adults Are Heading For Chronic Disease! Keto’s]]
+- Groeifactor die bij hoge waarden kanker en mitochondriale dysfunctie bevordert; glucose is er een proxy voor. — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]]
 - Hoog insuline drukt ketonen omlaag; samen met hoge glucose zit je in de rode zone. — [[0598 - Cancer Researcher The Overlooked Research Cancer Patients Should Know]]
 
 ## Advies
@@ -26,6 +28,9 @@ afleveringen: 10
 - **Drink voor een maaltijd één eetlepel azijn in een groot glas water.** — Kan de glucosepiek met tot 30% en de insulinepiek met tot 20% verlagen (azijnzuur vertraagt afbraak en laat spieren glucose opnemen). Handig als je toch dat koekje wilt. — [[0386 - Glucose Goddess The Scary New Research On Sugar!]] `22:52`
 - **Gebruik een continue glucosemeter om te zien hoe je lichaam op eten, beweging en leefstijl reageert.** — Maakt glucosereacties zichtbaar, vooral nuttig bij mentale of fysieke gezondheidsklachten. — [[0429 - Keto Diet Specialist What The Keto Diet Is Really Doing To Your Body! Can]] `1:31:18`
 - **Vermijd het eten van zes keer per dag en bouw dieetrust in tussen maaltijden.** — Constant eten houdt insuline de klok rond hoog en verhindert vetverbranding en herstel. — [[0429 - Keto Diet Specialist What The Keto Diet Is Really Doing To Your Body! Can]] `40:36`
+- **Drink geen vloeibare calorieën zoals frisdrank, sap en smoothies.** — Ze geven grote glucose- en insulinepieken en maken hongeriger; blenden versnelt de opname. — [[0509 - The Diabetes Doctor 80% Of Adults Are Heading For Chronic Disease! Keto’s]] `1:08:14`
+- **Bij prediabetes: haal twee weken lang alle ultrabewerkt voedsel uit je dieet.** — Weg met suiker en UPF is de eerste hefboom voor metabole gezondheid. — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `1:37:31`
+- **Overweeg een glucosemeter of een voedseldagboek om je reactie op eten te leren kennen.** — Het is een proxy voor insuline en leidt tot betere metabole gezondheid na ongeveer drie maanden. — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `1:38:03`
 - **Vermijd sterk bewerkte koolhydraten, maisstroop met hoge fructose en snacken de hele dag.** — Ze jagen bloedsuiker en insuline omhoog en beschadigen chronisch de mitochondrien. — [[0598 - Cancer Researcher The Overlooked Research Cancer Patients Should Know]] `1:16:41`
 
 ## Inzichten
@@ -60,11 +65,24 @@ afleveringen: 10
 - Je kunt geen vet verbranden als insuline te hoog is; als je niet in ketose bent, ziet het brein de lichaamsvetvoorraad niet als beschikbare energie en blijft het om koolhydraten vragen. Vetverlies hangt dus aan insuline, niet alleen aan calorieën. ⚠️ — [[0429 - Keto Diet Specialist What The Keto Diet Is Really Doing To Your Body! Can]] `1:29:14`
 - Een glucosemeter laat insuline niet zien; je kunt een mooie stabiele glucose hebben en toch te hoge insuline. Een ketonenmeter toont of je vet verbrandt en is in feite een spiegel van je insulineniveau. — [[0429 - Keto Diet Specialist What The Keto Diet Is Really Doing To Your Body! Can]] `1:31:18`
 - Slaap beïnvloedt hormonen binnen 24 uur: één slechte nacht verhoogt insuline en cortisol, geeft honger en meer trek in koolhydraten. Slechts ongeveer 2% heeft het kortslaapgen. ⚠️ — [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]] `1:50:36`
+- Zodra je meer vetweefsel opbouwt, stijgt insuline bijna verdubbeld en daalt de insulinegevoeligheid met ongeveer 34-35% in de vroege fase van obesitas, nog voor symptomen of orgaanschade. — [[0509 - The Diabetes Doctor 80% Of Adults Are Heading For Chronic Disease! Keto’s]] `05:40`
+- Insuline werkt als thermostaat voor bloedglucose: stijgt glucose, dan komt insuline vrij; daalt het, dan stopt de afgifte. Het lichaam houdt ongeveer een theelepel suiker in het bloed binnen een heel smalle band. — [[0509 - The Diabetes Doctor 80% Of Adults Are Heading For Chronic Disease! Keto’s]] `06:11`
+- Mechanisme van keto: minder koolhydraten, minder glucose, lagere insuline, snelle vetafbraak. De lever maakt uit vet ketonen omdat lange vetzuren de bloed-hersenbarriere niet makkelijk passeren, zodat de hersenen toch brandstof hebben. — [[0509 - The Diabetes Doctor 80% Of Adults Are Heading For Chronic Disease! Keto’s]] `15:06`
+- Een gezonde gewaande voeding zoals fruit kan voor mensen met stofwisselingsziekte een grote glucose- en insulinebelasting zijn. De gast at drie sinaasappelen (70-90 gram koolhydraten, ongeveer een vijfde van zijn dagbehoefte volgens de gangbare richtlijn) en liet de piek live zien. — [[0509 - The Diabetes Doctor 80% Of Adults Are Heading For Chronic Disease! Keto’s]] `21:19`
+- Na een glucosepiek ervaar je dorst, droge mond, plassen, hoofdpijn, hersenmist, vermoeidheid en wazig zien. Daarna kan een insulineovershoot (reactieve hypoglykemie) trillerigheid, honger, trek in koolhydraten, prikkelbaarheid en duizeligheid geven. Boven ongeveer 180 mg/dl ziet men signalen van ontsteking en oxidatieve stress. — [[0509 - The Diabetes Doctor 80% Of Adults Are Heading For Chronic Disease! Keto’s]] `40:01`
+- Minder honger op keto: stabielere glucose en insuline zonder pieken en dalen, plus het wegvallen van zeer smakelijke bewerkte voeding. De koolhydraat-insulinetheorie van David Ludwig is volgens de gast deels controversieel maar bevat zinvolle punten. ⚠️ — [[0509 - The Diabetes Doctor 80% Of Adults Are Heading For Chronic Disease! Keto’s]] `1:04:03`
+- Vloeibare calorieën zoals frisdrank en sap geven een enorme glucose- en insulinepiek zonder voedingsstoffen en maken je vaak hongeriger. — [[0509 - The Diabetes Doctor 80% Of Adults Are Heading For Chronic Disease! Keto’s]] `1:08:14`
+- Een blikje cola bevat 39 g suiker (ongeveer 40% van de inhoud), wat bijdraagt aan een pandemie van leververvetting. — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `1:21:59`
+- Suiker en kanker: insuline is een groeifactor; insuline veroorzaakt mitochondriale dysfunctie en voedt de routes die kankercellen nodig hebben (pentosefosfaat, Randle-cyclus, de novo lipogenese); sommige tumoren zoals pancreaskanker hebben transketolase dat fructose naar glucose omzet; fructose zou delingssignalen geven. ⚠️ — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `1:22:31`
+- Sap is geen gezond voedsel; fruit wel. Vezel vertraagt opname, verlaagt insuline- en glucoserespons, beschermt de lever, voedt de darm en maakt korteketenvetzuren; sap is suikerwater. — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `1:28:45`
+- Een glucosemeter is een proxy voor insuline. Critici willen er niet van weten voor niet-diabetici omdat time-in-range dan geen verschil toont, maar de uitkomst drie maanden later (metabole gezondheid) wel verbetert. Voedseldagboek werkt ook. ⚠️ — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `1:38:03`
 - Een lage GKI betekent dat je in de zones leeft waar de paleolithische mens leefde; daar is het erg moeilijk chronische ziekten of kanker te krijgen. Hoge glucose met lage ketonen (insuline drijft glucose op) is de risicozone. ⚠️ — [[0598 - Cancer Researcher The Overlooked Research Cancer Patients Should Know]] `52:11`
 - Voedingsadvies in ziekenhuizen is vaak 'eet wat je binnenkrijgt', met suikerrijke shakes en ijs; dat voedt volgens de gast en de presentator de tumor juist, omdat het glucose en insuline opjaagt. ⚠️ — [[0598 - Cancer Researcher The Overlooked Research Cancer Patients Should Know]] `1:10:58`
 
 ## Protocollen
 - **Insuline-voorbeeld: dezelfde 1500 calorieen, andere uitkomst**: Eet 1500 calorieen verspreid over de hele dag met veel koolhydraten: insuline blijft hoog en je verbruik zakt mee → Eet dezelfde 1500 calorieen met intermittent fasting: insuline daalt → Het lichaam verbrandt 2000 en haalt 500 uit lichaamsvet → Terug naar 2000 geeft geen gewichtstoename — [[0318 - The Fasting Doctor “Fasting Cures Obesity!”, This Controversial New Drug]] `29:24`
+- **Sinaasappeltest met CGM**: Draag een CGM en insulinepomp → Noteer de startwaarde van de bloedsuiker (ongeveer 100-109 mg/dl) → Eet drie sinaasappelen (70-90 gram koolhydraten) → Volg live hoe glucose stijgt en hoe de pomp reageert met insuline — [[0509 - The Diabetes Doctor 80% Of Adults Are Heading For Chronic Disease! Keto’s]] `21:49`
+- **Prediabetes-aanpak**: Haal twee weken alle ultrabewerkt voedsel (en dus suiker) uit je dieet → Werkt dat niet: voeg beweging toe, bijvoorbeeld wandelen met je hond → Gebruik eventueel een glucosemeter of voedseldagboek om voeding te leren kennen — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `1:37:31`
 
 ## Verwant
-[[Sleep]], [[Exercise]], [[Mitochondria]], [[Insulin resistance]], [[Intermittent fasting]], [[Fiber]], [[Inflammation]], [[Dopamine]], [[Cortisol]], [[Ultra-processed food]], [[Ketogenic diet]], [[Sugar]], [[Strength training]], [[Weight loss]], [[Gut microbiome]]
+[[Sleep]], [[Exercise]], [[Dopamine]], [[Insulin resistance]], [[Mitochondria]], [[Ultra-processed food]], [[Ketogenic diet]], [[Fiber]], [[Cortisol]], [[Intermittent fasting]], [[Inflammation]], [[Alzheimer's disease]], [[Sugar]], [[Cancer]], [[Glucose]]

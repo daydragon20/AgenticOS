@@ -24,4 +24,4 @@ afleveringen: 2
 - **Reageren op een collega die je ondermijnt**: Beoordeel de groep op een schaal van 0 (alles politiek) tot 100 (puur resultaat); bij ongeveer 20 ga weg → Vraag of het de moeite waard is het persoonlijk te nemen → Optie 2: negeer het, werk hard en bewijs je zodat succes de wraak is → Optie 3: eenmalig gecontroleerd tegenschot (bv. reputatieschade) als afschrikking → Kies op basis van jouw aard, de situatie en de lange termijn — [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]] `1:44:30`
 
 ## Verwant
-[[Addiction]], [[Vulnerability]], [[Masculinity]], [[Self-awareness]], [[Pornography addiction]], [[People pleasing]], [[Self-worth]], [[Therapy]], [[Accountability]], [[Inner child]], [[Trauma]], [[Sexual assault]], [[Shame]], [[Domestic violence]], [[Twelve-step program]]
+[[Vulnerability]], [[Masculinity]], [[Addiction]], [[Self-awareness]], [[Pornography addiction]], [[Trauma]], [[Guilt]], [[Workaholism]], [[Intimacy]], [[Boundaries]], [[Self-worth]], [[Therapy]], [[Twelve-step program]], [[Anger management]], [[Accountability]]

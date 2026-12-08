@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 9
+afleveringen: 10
 ---
 # Comparison
 
-*Komt voor in 9 aflevering(en).*
+*Komt voor in 10 aflevering(en).*
 
 ## Hoe gasten het zien
 - We vergelijken onze binnenkant met andermans buitenkant, vooral in je twintigers en op sociale media. — [[0077 - Elizabeth Day Opens Up About Heartbreak, Miscarriage & Failure]]
@@ -12,6 +12,7 @@ afleveringen: 9
 - Jezelf vergelijken met anderen met een ander startpakket ondermijnt prestatie en zelfvertrouwen. — [[0142 - Matthew Hussey The Secret To Building A Perfect Relationship]]
 - Nummer 1 en prijzen zijn vergelijkingsmaten; ze zeggen niet alles over waarde van muziek. — [[0166 - James Bay Imposter Syndrome, Trauma & Controlling The Voice In Your Head]]
 - Jezelf met anderen vergelijken noemt hij het ergste wat je kunt doen. — [[0250 - Jack Whitehall's Emotional Confession About His Dad, His Biggest Fear & H]]
+- Het onvermijdelijke vergelijken van je huidige leven met een eerdere piek (Wembley versus een halfvolle zaal). — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]]
 - Vergelijken tussen kunstenaars noemt Rubin appels en peren; ieder doet iets anders, dus competitie is zinloos. — [[0617 - How Do You Know When Your Art Is Actually Finished]]
 
 ## Advies
@@ -22,6 +23,7 @@ afleveringen: 9
 - **Beoordeel jezelf als kok, niet op je ingrediënten.** — Ingrediënten zijn toeval; kokskills kun je je leven lang verbeteren en zijn het tegengif tegen wat je overkomt. — [[0142 - Matthew Hussey The Secret To Building A Perfect Relationship]] `33:20`
 - **Beheer verwachtingen en meet je werk niet alleen aan prijzen of nummer 1.** — Verwachtingen en vergelijking zijn dodelijk voor tevredenheid; je concurreert met je eigen succes. — [[0166 - James Bay Imposter Syndrome, Trauma & Controlling The Voice In Your Head]] `49:13`
 - **Vergelijk jezelf niet met anderen.** — Vergelijken en piekeren over onbelangrijke zaken haalt je uit het moment. — [[0250 - Jack Whitehall's Emotional Confession About His Dad, His Biggest Fear & H]] `35:23`
+- **Probeer een nieuwe definitie van succes te bouwen die niet op cijfers rust.** — Een cijfergedreven definitie verschuift steeds weer zodra je haar haalt. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]] `1:48:41`
 - **Stop met vergelijken en kijk alleen naar wat jouw werk met jou en anderen doet.** — Competitie tussen kunstenaars is appels en peren. — [[0617 - How Do You Know When Your Art Is Actually Finished]] `34:10`
 
 ## Inzichten
@@ -43,7 +45,12 @@ afleveringen: 9
 - Wat hij zoekt in muziek is connectie met fans en collega's; hij laat liever met mensen groeien dan wisselende werkrelaties. Het nummer 1-streven is een vergelijkingsmaat en zegt niets over de waarde. — [[0166 - James Bay Imposter Syndrome, Trauma & Controlling The Voice In Your Head]] `1:14:42`
 - Prijzen zoals de Grammy's zijn verleidelijk om je aan op te hangen; Bowie won er maar een voor een videoclip en toch betekende hij alles. Muziek is veel meer dan die dingen. — [[0166 - James Bay Imposter Syndrome, Trauma & Controlling The Voice In Your Head]] `1:17:15`
 - Vergelijken met anderen is het slechtste wat je kunt doen; Whitehall overweegt al zijn social media te verwijderen voor zijn mentale welzijn. — [[0250 - Jack Whitehall's Emotional Confession About His Dad, His Biggest Fear & H]] `35:23`
+- Op 24 wist hij dat zijn carrière van hieruit alleen nog omlaag kon: een lineaire groeilijn bestaat niet na een wereldwijde piek, en dat blijft pijnlijk. Hij werkt hard om op het huidige niveau te concurreren. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]] `46:01`
+- Vergelijken is menselijk: als je met 'Night Changes' vroeger Wembley vulde en nu een halfvolle zaal ziet, voelt dat als brute poëzie. Je gebruikt een ander meetpunt, maar dat lukt maar sommige dagen. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]] `48:04`
+- Succes opnieuw definiëren is een voortdurende interne strijd. Hij wil voldoening boven cijfers, maar in een nummers- en concurrentiegedreven bedrijfstak trekken talloze prikkels hem terug; na een nummer 1 werd de lat meteen weer hoger. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]] `48:41`
+- Liam kwam naar de première van Louis' documentaire terwijl hij zelf worstelde; dat wordt gezien als iemand die zichzelf op de tweede plaats zet. Zijn lange lieve post werd na twee dagen verwijderd door kritiek van een klein, luidruchtig deel van de fans. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]] `1:36:21`
+- Zijn echte succesdefinitie is 'de nieuwe definitie van succes echt vanbinnen gaan geloven'; zodra hij die haalt (nummer 1) verschuift de lat weer. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]] `1:48:41`
 - Vergelijken is appels en peren: Michael Jackson is beter in Michael Jackson, Prince in Prince. Wie wat je het liefst hoort is aan jou; competitie tussen kunstenaars is een rare gedachte. — [[0617 - How Do You Know When Your Art Is Actually Finished]] `34:10`
 
 ## Verwant
-[[Resilience]], [[Mental health]], [[Personal responsibility]], [[Vulnerability]], [[Social media]], [[Identity]], [[Failure]], [[Growth mindset]], [[Confidence]], [[Cancel culture]], [[Communication]], [[Creativity]], [[Hedonic adaptation]], [[Intrinsic motivation]], [[Motivation]]
+[[Resilience]], [[Mental health]], [[Identity]], [[Vulnerability]], [[Personal responsibility]], [[Failure]], [[Social media]], [[Growth mindset]], [[Confidence]], [[Anxiety]], [[Imposter syndrome]], [[Creativity]], [[Grief]], [[Communication]], [[Cancel culture]]

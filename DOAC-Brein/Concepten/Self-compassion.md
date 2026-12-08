@@ -130,4 +130,4 @@ afleveringen: 21
 - **Liefde sturen naar pijn in het lichaam**: Zoek waar je het gevoel (knoop, vlam, zinkend gevoel) in je lichaam voelt. → Focus er alleen op, zoals je op de adem focust. → Omzeil gedachten zoals 'ik wil dat dit weggaat' of 'waarom gebeurde dit'; voel alleen het gevoel. → Houd het met mededogen, als bij een rouwende vriend; stuur liefde in het gevoel. → Merk dat de scherpte smelt en je oké kunt zijn met niet oké zijn. — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]] `1:10:02`
 
 ## Verwant
-[[Trauma]], [[Social media]], [[Resilience]], [[Purpose]], [[Authenticity]], [[Relationships]], [[Burnout]], [[Leadership]], [[Depression]], [[Loneliness]], [[Stress]], [[Communication]], [[Parenting]], [[Self-worth]], [[Imposter syndrome]]
+[[Trauma]], [[Social media]], [[Resilience]], [[Purpose]], [[Authenticity]], [[Relationships]], [[Leadership]], [[Burnout]], [[Depression]], [[Loneliness]], [[Stress]], [[Communication]], [[Parenting]], [[Self-worth]], [[Imposter syndrome]]

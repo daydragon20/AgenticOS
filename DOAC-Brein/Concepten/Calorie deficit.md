@@ -36,4 +36,4 @@ afleveringen: 4
 - **Eigen calorietekort controleren**: Weeg elke dag jezelf op hetzelfde moment als dat geen stress geeft → Bereken het weekgemiddelde en maandgemiddelde → Weeg je voedsel in plaats van volumes te schatten → Daalt het gemiddelde, dan zit je in een tekort; houd door → Bij een plateau: eet minder of beweeg meer om het tekort te herstellen — [[0333 - The Calories Expert Health Experts Are Wrong About Calories! The Surprisi]] `47:53`
 
 ## Verwant
-[[Gut microbiome]], [[Exercise]], [[Artificial sweetener]], [[Hypertrophy]], [[Progressive overload]], [[Creatine]], [[Discipline]], [[Sarcopenia]], [[Personal responsibility]], [[Consistency]], [[Expectation]], [[Validation]], [[Polarization]], [[Sunk cost fallacy]], [[Goal setting]]
+[[Gut microbiome]], [[Artificial sweetener]], [[Exercise]], [[Sarcopenia]], [[Hypertrophy]], [[Progressive overload]], [[Discipline]], [[Creatine]], [[Attachment style]], [[Dopamine]], [[Mental prison]], [[Luck]], [[Education]], [[Personal responsibility]], [[Personal training]]

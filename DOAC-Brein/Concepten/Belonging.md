@@ -69,4 +69,4 @@ afleveringen: 13
 - Op het werk zijn er vier relationele pijlers: vertrouwen, erbij horen, erkenning en collectieve veerkracht. Soft skills worden de nieuwe bottom line. — [[0482 - The Sex Expert (Esther Perel) The Relationship Crisis No One Talks About]] `1:18:21`
 
 ## Verwant
-[[Loneliness]], [[Grief]], [[Resilience]], [[Leadership]], [[Parenting]], [[Relationships]], [[Work-life balance]], [[Company culture]], [[Therapy]], [[Imposter syndrome]], [[Gratitude]], [[Addiction]], [[Trust]], [[Storytelling]], [[Remote work]]
+[[Loneliness]], [[Grief]], [[Resilience]], [[Leadership]], [[Parenting]], [[Company culture]], [[Work-life balance]], [[Relationships]], [[Therapy]], [[Imposter syndrome]], [[Trust]], [[Gratitude]], [[Addiction]], [[Storytelling]], [[Remote work]]

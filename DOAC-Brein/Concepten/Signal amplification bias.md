@@ -18,4 +18,4 @@ afleveringen: 1
 - Signal amplification bias: we denken dat anderen onze sympathie wel voelen. Ze weten het meestal niet, dus zeg het hardop met oprechte, positieve labels. — [[0414 - The Body Language Expert Stop Using This, It’s Making People Dislike You,]] `1:13:50`
 
 ## Verwant
-[[Mindset]], [[Conversation]], [[Levels of intimacy]], [[Resting face]], [[Nonverbal bridge]], [[Dating]], [[Ambivalent relationship]], [[Vulnerability]], [[Habit]], [[Eye contact]], [[Lie detection]], [[Public speaking]], [[First impression]], [[Pygmalion effect]], [[Amygdala]]
+[[Resting face]], [[Cue cycle]], [[Vulnerability]], [[Weak ties]], [[Friendship]], [[Facial feedback]], [[Habit]], [[Nonverbal bridge]], [[Emotional contagion]], [[Career]], [[Levels of intimacy]], [[Proxemics]], [[Priming]], [[Ambiversion]], [[Question inflection]]

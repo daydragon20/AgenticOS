@@ -19,4 +19,4 @@ afleveringen: 1
 - De snoozeknop heeft volgens onderzoek geen voordeel; regelmatig snoozen vraagt om de vraag waarom je dat nodig hebt. — [[0065 - The Secret To A Good Nights Sleep with Stephanie Romiszewski]] `18:35`
 
 ## Verwant
-[[Mindset]], [[Melatonin and cortisol]], [[Mental health]], [[Sleep opportunity]], [[Routine]], [[Sleep]], [[Sleeping pills]], [[Longevity]], [[Insomnia]], [[Circadian rhythm]], [[Sleep restriction therapy]], [[Sleep drive]], [[Sleep debt]], [[Anxiety]], [[Lucid dreaming]]
+[[Lucid dreaming]], [[Sleep tracking]], [[Longevity]], [[Fatigue vs sleepiness]], [[Sleep hygiene]], [[Anxiety]], [[Sleep debt]], [[Sleep drive]], [[Routine]], [[Melatonin and cortisol]], [[Sleep restriction therapy]], [[Sleep opportunity]], [[Circadian rhythm]], [[Sleep]], [[Sleeping pills]]

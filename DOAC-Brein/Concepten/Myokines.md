@@ -23,4 +23,4 @@ afleveringen: 3
 - Een recente meta-analyse concludeert dat zowel krachttraining als aerobe training nodig zijn; hoe meer spier, hoe meer van de nuttige stoffen. Op oudere leeftijd is het lastiger spier op te bouwen, dus begin vroeg. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `19:42`
 
 ## Verwant
-[[Alzheimer's disease]], [[BDNF]], [[Sleep]], [[Alcohol]], [[Dementia]], [[Social connection]], [[Insulin resistance]], [[Mediterranean diet]], [[Habit formation]], [[Green exercise]], [[Neurogenesis]], [[Hunter-gatherer lifestyle]], [[Cognitively challenging exercise]], [[Air pollution]], [[Physical activity]]
+[[Alzheimer's disease]], [[Alcohol]], [[Social connection]], [[BDNF]], [[Dementia]], [[Sleep]], [[Insulin resistance]], [[Cognitively challenging exercise]], [[Hunter-gatherer lifestyle]], [[Depression]], [[Exercise snacks]], [[Physical activity]], [[Hippocampus]], [[Neurogenesis]], [[Air pollution]]

@@ -22,4 +22,4 @@ afleveringen: 5
 - Hij wil zo weinig mogelijk samensmelten met technologie (geen hersenchips) maar wel dat AI ons nodig vindt en niet wil uitschakelen; ons gesprek over AI uitschakelen gebeurt in aanwezigheid van AI, wat hij gevaarlijk vindt. — [[0623 - Are We Living In A Managed Reality The Truth About AI, Iran & Human Extin]] `1:22:43`
 
 ## Verwant
-[[Universal basic income]], [[Existential risk]], [[Artificial intelligence]], [[Superintelligence]], [[Geopolitics]], [[Autonomous weapons]], [[Cybersecurity]], [[Deepfake]], [[Agentic AI]], [[AI alignment]], [[Recursive self-improvement]], [[Omni-use technology]], [[Unemployment]], [[Open source]], [[Energy]]
+[[Universal basic income]], [[Superintelligence]], [[Existential risk]], [[Artificial intelligence]], [[Autonomous weapons]], [[Cybersecurity]], [[Geopolitics]], [[Deepfake]], [[Agentic AI]], [[AI alignment]], [[Recursive self-improvement]], [[Open source]], [[Pessimism aversion trap]], [[Race condition]], [[Choke points]]

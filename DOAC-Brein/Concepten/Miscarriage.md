@@ -34,4 +34,4 @@ afleveringen: 6
 - Over fertility wordt te weinig gepraat, ook onder vriendinnen; open gesprekken zouden rijk en nuttig zijn en het laatste taboe doorbreken. — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]] `01:50:52`
 
 ## Verwant
-[[Grief]], [[Boundaries]], [[IVF]], [[Fertility]], [[Burnout]], [[Creativity]], [[Loneliness]], [[Parenting]], [[Resilience]], [[Mentorship]], [[Authenticity]], [[Endometriosis]], [[Anxiety]], [[Men's mental health]], [[Intuition]]
+[[Boundaries]], [[Grief]], [[IVF]], [[Fertility]], [[Creativity]], [[Loneliness]], [[Burnout]], [[Mentorship]], [[Parenting]], [[Resilience]], [[Men's mental health]], [[Fame]], [[Authenticity]], [[Endometriosis]], [[Anxiety]]

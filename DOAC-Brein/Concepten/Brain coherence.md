@@ -17,4 +17,4 @@ afleveringen: 1
 - Bij stress raken de hersenen modulair en onsamenhangend, met overfocus en piekeren; door breed te richten op ruimte (divergente focus) vertragen de hersengolven en synchroniseren gebieden, wat de intentie verduidelijkt en volgens hem angst, depressie en PTSS vermindert. ⚠️ — [[0272 - Doctor Joe Dispenza Your Thoughts Are Making You Sick! You MUST Do This B]] `1:22:37`
 
 ## Verwant
-[[Mind-body connection]], [[Addiction]], [[Metacognition]], [[Habit]], [[Free will]], [[Meditation]], [[Wisdom]], [[Trauma]], [[Placebo and mind-body]], [[Fight or flight]], [[Emotion]], [[Memory]], [[Morning routine]], [[Collective consciousness]], [[Mental rehearsal]]
+[[Placebo and mind-body]], [[Metacognition]], [[Habit]], [[Trauma]], [[Epigenetics]], [[Neuroplasticity]], [[Personality]], [[Collective consciousness]], [[Meditation]], [[Morning routine]], [[Belief]], [[Brain waves]], [[Stress response]], [[Subconscious mind]], [[Free will]]

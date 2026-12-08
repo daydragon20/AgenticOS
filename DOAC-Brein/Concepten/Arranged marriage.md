@@ -20,4 +20,4 @@ afleveringen: 2
 - Als we verliefd zijn, beoordelen we onze partner niet echt; we worden vaak 'gekozen' in plaats van te kiezen, en betrekken vrienden en familie niet. Naasten die jou echt liefhebben kunnen vaak beter beoordelen wie bij je past. — [[0433 - Paul Brunson Women Need To Lower Their Standards! If They Have These 3 Tr]] `22:04`
 
 ## Verwant
-[[Metacognition]], [[Attachment style]], [[Hypergamy]], [[Marriage]], [[Narcissism]], [[Relationship satisfaction]], [[Self-esteem]], [[Authenticity]], [[Premium effect]], [[Limerence]], [[Habit formation]], [[Dating apps]], [[Intergenerational trauma]], [[Dark tetrad]], [[Therapy]]
+[[Attachment style]], [[Metacognition]], [[Marriage]], [[Self-esteem]], [[Hypergamy]], [[Relationship satisfaction]], [[Narcissism]], [[Dating apps]], [[Emotional intelligence]], [[Limerence]], [[Contempt]], [[Self-acceptance]], [[Golden mean]], [[Authenticity]], [[Psychological well-being]]

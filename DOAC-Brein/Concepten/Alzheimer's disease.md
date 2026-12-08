@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 18
+afleveringen: 21
 ---
 # Alzheimer's disease
 
-*Komt voor in 18 aflevering(en).*
+*Komt voor in 21 aflevering(en).*
 
 ## Hoe gasten het zien
 - Ziekte zonder behandeling of genezing, veel ingrijpender dan vergeetachtigheid; hij beschrijft het verloop bij zijn schoonmoeder. — [[0227 - Seth Rogen Opens Up About His Self-Doubt & Struggles That Nobody Sees!]]
@@ -19,6 +19,9 @@ afleveringen: 18
 - Gingivalis-bacterien en hun gingipaine-enzymen worden in verband gebracht met afbraak van hersencellen en sneller cognitief verval. — [[0402 - The Functional Dentist New Research Linking Bleeding Gums & Cancer! If Yo]]
 - Heeft veel oorzaken en is volgens Amen niet alleen beta-amyloid; het BRIGHT MINDS-model somt 11 risicofactoren op. — [[0437 - The No.1 Brain Doctor This Parenting Mistake Ruins Your Kids Brain!, Alco]]
 - Volgens de gast een vasculaire en metabole ziekte; NO zou bloedstroom, glucoseopname en ontsteking verbeteren. — [[0461 - The Silenced Scientist The Cure For Alzheimer's Already Exists! Doctors A]]
+- Een vorm van dementie waarbij minder opleiding en minder leren het risico verhogen. — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]]
+- Neurodegeneratieve ziekte; ketonen bleken bij risicopatienten de achteruitgang te vertragen. — [[0509 - The Diabetes Doctor 80% Of Adults Are Heading For Chronic Disease! Keto’s]]
+- Volgens de gast een energiecrisis van neuronen (ATP) die via plaques en ontsteking tot celdood leidt; 95% omgevingsgebonden. — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]]
 - Neurodegeneratieve ziekte waarbij hersencreatine verlaagd is; kleine studies zonder placebo zagen met 20 g/dag meer hersencreatine en betere cognitie. — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]]
 - Beschouwd als energiestoornis: eerst hypermetabool, later hypometabool, met moeite om glucose te benutten. — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]]
 - Volgens Perlmutter primair een metabole aandoening van het brein waarbij synapsen worden afgebroken door overactieve microglia; grotendeels voorkombaar. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]]
@@ -26,6 +29,7 @@ afleveringen: 18
 ## Advies
 - **Hou je mond ook gezond bij beginnende dementie en laat iemand helpen met poetsen.** — Tandvleesziekte versnelt cognitief verval bij Alzheimer. — [[0402 - The Functional Dentist New Research Linking Bleeding Gums & Cancer! If Yo]] `46:38`
 - **Blijf nieuwe dingen leren in je werk.** — Stagnatie verhoogt Alzheimerrisico. — [[0437 - The No.1 Brain Doctor This Parenting Mistake Ruins Your Kids Brain!, Alco]] `1:53:53`
+- **Zorg voor genoeg omega-3, vezels en B-vitamines (B6, B12, folaat).** — Tekorten verhogen ROS en dementierisico; vezels onderdrukken ontsteking. — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `27:42`
 - **Neem de regie over je hersengezondheid en wacht niet op een wondermedicijn.** — Hoop is geen strategie; er is nu geen betekenisvolle behandeling, dus agency ligt bij jezelf. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `12:25`
 - **Bij een diagnose of aanleg: pak bloedsuiker, gewicht en beweging aan.** — Na 20 weken stabiliseerde of verbeterde ±70% van 51 deelnemers. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `1:34:16`
 
@@ -72,6 +76,17 @@ afleveringen: 18
 - Gehoorverlies is een risicofactor voor Alzheimer omdat het brein minder input krijgt en, met veel ANTs, lege plekken met negativiteit of paranoia opvult. — [[0437 - The No.1 Brain Doctor This Parenting Mistake Ruins Your Kids Brain!, Alco]] `1:56:34`
 - De gast beweert dat Alzheimer een vasculaire en metabole ziekte is (verminderde doorbloeding, insulineresistentie, oxidatieve stress, immuundisfunctie, verkeerd gevouwen eiwitten) en dat NO elke oorzaak aanpakt; hij is 'absoluut overtuigd' dat het Alzheimer zal genezen, mits vroeg gegeven (vasculaire dementie, milde cognitieve stoornis). ⚠️ — [[0461 - The Silenced Scientist The Cure For Alzheimer's Already Exists! Doctors A]] `18:39`
 - Klinische trials slagen of falen op basis van welke patiënten (welk ziektestadium) je includeert; er is een punt van geen terugkeer waarna geen therapie omkeert. — [[0461 - The Silenced Scientist The Cure For Alzheimer's Already Exists! Doctors A]] `20:20`
+- Dementiepreventie werkt volgens 'use it or lose it': levenslang leren is een belangrijke strategie, en mensen die weinig leren of vroeg van school gaan hebben een aanzienlijk hoger risico. Sejnowski haalt een studie aan waarin alzheimer vroeger begon bij mensen met weinig opleiding en later bij postdoctorale opleiding. — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]] `07:17`
+- Depressie verdubbelt bij vrouwen en verviervoudigt bij mannen het risico op alzheimer; tijdens COVID verdubbelde depressie bij vrouwen en bleef hoog. COVID veroorzaakt ontsteking in het limbische deel van het brein (Amens scans voor en na). ⚠️ — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]] `1:16:45`
+- Leren terwijl je beweegt (en buiten rennen in plaats van op een loopband) brengt bloed naar de hippocampus en maakt onthouden waarschijnlijker. Een JAMA Psychiatry-studie liet zien dat één saunabad depressie significant hielp en dat veel sauna's samengaan met lager alzheimerrisico. ⚠️ — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]] `1:19:19`
+- In een zesmaandenstudie bij mensen met risico op Alzheimer vertraagden exogene ketonen de cognitieve achteruitgang. Ze genezen niet maar kunnen het verval afremmen. — [[0509 - The Diabetes Doctor 80% Of Adults Are Heading For Chronic Disease! Keto’s]] `55:10`
+- Een net verschenen paper in Annals of Neurology koppelt consumptie van zoetstoffen aan dementie. Het mechanisme zou reactieve zuurstofverbindingen (ROS) zijn; aspartaam en sucralose geven enorme ROS-productie, voor monnikenfruit, stevia en allulose vond hij geen data. — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `15:39`
+- Het eiwit amyloid precursor peptide blijft alleen in oplossing zolang er ATP is; bij ATP-tekort klontert het tot plaques, waarna microglia ontstekingsreacties starten en neuronen sterven. Drie stappen: minder ATP-productie, meer ATP-verbruik, plaque en ontsteking. ⚠️ — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `22:30`
+- Alles wat ROS genereert of ATP-verbruik verhoogt (stress, glucocorticoïden, koorts, auto-immuunziekte) is geassocieerd met meer Alzheimer. — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `23:33`
+- Alzheimer heeft volgens de gast een genetisch aandeel van slechts 5%, dus 95% is omgeving. ApoE4 (twee kopieën) geeft negenvoudig risico, maar dat is te verlagen tot het gemiddelde met een zeer vetarm dieet. ⚠️ — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `25:37`
+- Omgevingsfactoren: luchtvervuiling, ioniserende straling en microplastics (niet te beïnvloeden); wel te beïnvloeden zijn slaapgebonden ademhalingsstoornissen, medicatie, ultrabewerkt voedsel, fructose, te weinig omega-3, te weinig vezel, emulgatoren en B-vitaminetekort (B6, B12, folaat). — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `27:11`
+- Microplastics zouden ongeveer 1/200 van het brein uitmaken. ⚠️ — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `59:17`
+- Sport helpt niet bij afvallen maar verhoogt mitochondriën, BDNF en leptine, spiermassa en verlaagt dementierisico. Wie sport om een donut af te werken, zit fout. ⚠️ — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `1:34:25`
 - Bij Alzheimer, depressie en hersenschudding is hersencreatine verlaagd; supplementatie kan helpen als veiligheidsnet, maar creatine is geen wondermiddel voor het brein en wordt volgens hem overhyped. — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `37:02`
 - Twee kleine Alzheimer-studies zonder placebo (Matt Taylor, Aaron Smith): 20 g/dag gedurende 8 weken verhoogde hersencreatine en leek geheugen en cognitie te verbeteren; de host noemde 11 procent hogere hersencreatine en 1,9 kg meer handknijpkracht. ⚠️ — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `41:15`
 - De amyloïde-plaquehypothese van Alzheimer klopt niet: mensen kunnen vol plaques zitten met normale cognitie, en mensen zonder plaques kunnen vol Alzheimer hebben. Alzheimer is een energiestoornis: eerst hypermetabool (meer werk), dan hypometabool. ⚠️ — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]] `1:01:30`
@@ -86,4 +101,4 @@ afleveringen: 18
 - Zijn vader doorliep ±5 jaar van gedragsverandering tot overlijden; bewustzijn van het verlies is in het begin heel pijnlijk en verdwijnt later. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `1:41:58`
 
 ## Verwant
-[[Sleep]], [[Insulin resistance]], [[Alcohol]], [[Depression]], [[Exercise]], [[Inflammation]], [[Parenting]], [[Anxiety]], [[Mitochondria]], [[Dopamine]], [[Creativity]], [[Glymphatic system]], [[Circadian rhythm]], [[Meditation]], [[Trauma]]
+[[Sleep]], [[Insulin resistance]], [[Exercise]], [[Depression]], [[Dopamine]], [[Alcohol]], [[Inflammation]], [[Mitochondria]], [[Parenting]], [[Anxiety]], [[Stress]], [[Sugar]], [[Creativity]], [[Social media]], [[Trauma]]

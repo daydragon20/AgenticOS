@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 12
+afleveringen: 15
 ---
 # Cancer
 
-*Komt voor in 12 aflevering(en).*
+*Komt voor in 15 aflevering(en).*
 
 ## Hoe gasten het zien
 - Borstkanker (2016), terugkeer als stadium vier, nu in 'uitstekende remissie'. — [[0100 - Ann Summers CEO The Heartbreaking Story Of One Of Britain’s Richest Women]]
@@ -15,6 +15,7 @@ afleveringen: 12
 - Kanker beschreven als één type ziekte met een gemeenschappelijke energiestoornis, ongeacht het orgaan. — [[0391 - The Cancer Doctor This Common Food Is Making Cancer Worse!]]
 - Kanker wordt volgens de gast sterk door omgeving bepaald, niet alleen door genen; de incidentie schuift naar jongere leeftijden. — [[0405 - No.1 Toxicologist Stop Using Scented Candles! These Products Were Making]]
 - Elke dag ontstaan 10.000 DNA-fouten (microscopische kankers) in het lichaam; kanker wordt pas een ziekte als de afweer ze niet opruimt. — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]]
+- Exogene ketonen vertraagden in een muismodel de voortgang van een agressieve uitgezaaide kanker. — [[0509 - The Diabetes Doctor 80% Of Adults Are Heading For Chronic Disease! Keto’s]]
 - Volgens de gast een mitochondriale stofwisselingsziekte met ongecontroleerde celgroei, geen primair genetische ziekte. — [[0598 - Cancer Researcher The Overlooked Research Cancer Patients Should Know]]
 - Ziekte die kan ontstaan als herprogrammering te ver doorschiet en cellen embryonaal worden; ook genoemd als gevolg van verschuivende epigenetische schakelaars. — [[0611 - David Friedberg US Decline and Why Socialism Is Coming Next]]
 
@@ -60,6 +61,11 @@ afleveringen: 12
 - Bewerkte vleeswaren (salami, bologna, vleeswaren) worden door de WHO als kankerverwekkend beschouwd en zijn gelinkt aan darmkanker; dagelijks gebruik geeft de darm langdurige blootstelling. — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]] `47:45`
 - Immunotherapie wekt het eigen immuunsysteem. Een gepersonaliseerd peptidevaccin (sequencen van tumor en normaal weefsel, AI filtert de 'smoking gun'-mutaties, print een eiwit en spuit dat in) liet bij meer dan 100 glioblastoompatiënten in Nature Communications zien dat sommigen overleven en kankervrij blijven. ⚠️ — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]] `1:03:17`
 - Bij 3.000 normaal gebouwde Zweedse vrouwen (Cornell) had wie te veel lichaamsvet had volgens DEXA over 13 jaar een drievoudig risico op borstkanker, gekoppeld aan hogere ontstekingsmarkers; visceraal vet is gekoppeld aan 14 andere kankers. — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]] `1:32:29`
+- Een observationele studie uit 2025 (25.000 mensen) koppelde elke extra 0,09 g creatine per dag in de voeding aan 14% minder kanker. Patrick kent het onderzoek, ziet het als nieuw en nog onverklaard en zegt dat het in elk geval niet wijst op meer kankerrisico. ⚠️ — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `1:50:23`
+- Magnesium is nodig voor 300+ enzymen, waaronder DNA-herstelenzymen en de enzymen die vitamine D3 activeren. Ongeveer 50% van de Amerikanen krijgt te weinig; atleten hebben 10-20% meer nodig. Hoogste magnesiumspiegels gaan samen met 40% lagere totale sterfte en 50% minder kankersterfte; per 100 mg minder inname is er 24% meer alvleesklierkanker. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `2:34:55`
+- In het eigen muisonderzoek vertraagden exogene ketonen de uitgezaaide kanker en beperkten ze het gewichtsverlies (cachexie), doordat spiermassa behouden bleef. Humane klinische studies zien minder spierafbraak. ⚠️ — [[0509 - The Diabetes Doctor 80% Of Adults Are Heading For Chronic Disease! Keto’s]] `58:49`
+- Suiker en kanker: insuline is een groeifactor; insuline veroorzaakt mitochondriale dysfunctie en voedt de routes die kankercellen nodig hebben (pentosefosfaat, Randle-cyclus, de novo lipogenese); sommige tumoren zoals pancreaskanker hebben transketolase dat fructose naar glucose omzet; fructose zou delingssignalen geven. ⚠️ — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `1:22:31`
+- Darmkanker verschijnt steeds jonger: de gemiddelde leeftijd was 50-55, nu zie je het in de 30-40; de gast schrijft het toe aan suiker. ⚠️ — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `1:24:05`
 - Kanker en alle chronische ziekten zouden voortkomen uit schade aan de mitochondrien; als dat organel onder chronische stress ten onder gaat, ontstaat ofwel celdood (bijv. neuronen bij Parkinson) ofwel compenserende fermentatie met ongeremde groei (kanker). ⚠️ — [[0598 - Cancer Researcher The Overlooked Research Cancer Patients Should Know]] `00:31`
 - Verschillende oorzaken van kanker (carcinogenen, virussen, chronische ontsteking, intermitterende hypoxie, zeldzame kiemlijnmutaties) hebben een gemeenschappelijk mechanisme: ze beschadigen de energieproductie van de mitochondrien. Zo lost de gast de door Szent-Gyorgyi geformuleerde 'oncogene paradox' op. ⚠️ — [[0598 - Cancer Researcher The Overlooked Research Cancer Patients Should Know]] `14:28`
 - Onder de elektronenmicroscoop zijn de mitochondrien in kankercellen vervormd met ontbrekende cristae ('spookmitochondrien'); structuur bepaalt functie, dus de energieproductie moet wel gestoord zijn. — [[0598 - Cancer Researcher The Overlooked Research Cancer Patients Should Know]] `20:38`
@@ -74,4 +80,4 @@ afleveringen: 12
 - **Gepersonaliseerd kankervaccin (peptidevaccin)**: Neem een biopsie van de tumor en sequenceer het volledige genoom, plus normaal bloed/cellen → Laat AI/machine learning de normale mutaties aftrekken zodat ongeveer enkele honderden 'smoking gun'-mutaties overblijven → Kies mutaties en koppel ze aan elkaar (pearl necklace) → Print het als eiwit en injecteer het onder de huid om het eigen immuunsysteem te trainen — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]] `1:03:17`
 
 ## Verwant
-[[Sleep]], [[Exercise]], [[Microplastics]], [[Relationships]], [[Communication]], [[Resilience]], [[Habit]], [[Inflammation]], [[Diet]], [[Gut microbiome]], [[Intermittent fasting]], [[Cortisol]], [[Ketogenic diet]], [[Mitochondria]], [[People pleasing]]
+[[Exercise]], [[Sleep]], [[Ketogenic diet]], [[Microplastics]], [[Mitochondria]], [[Inflammation]], [[Dopamine]], [[Alzheimer's disease]], [[Insulin]], [[Insulin resistance]], [[Cortisol]], [[Intermittent fasting]], [[Communication]], [[Resilience]], [[Relationships]]

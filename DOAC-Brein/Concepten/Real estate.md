@@ -1,13 +1,14 @@
 ---
 type: concept
-afleveringen: 6
+afleveringen: 7
 ---
 # Real estate
 
-*Komt voor in 6 aflevering(en).*
+*Komt voor in 7 aflevering(en).*
 
 ## Hoe gasten het zien
 - Een huis kopen is volgens de sprekers een levensstijlkeuze, geen betrouwbare investering. — [[0423 - The Top 7 Money Making Hacks For 2025 That Are PROVEN To Work! Do Not Buy]]
+- Verhuurvastgoed met doel 7 procent cash-on-cash rendement; eerst pijnlijk en tijdrovend, daarna met een goed team bijna passief. — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]]
 - Huizen zijn historisch duur (10x gezinsinkomen in het VK); als jonge gezinnen ze niet kunnen betalen, is er geen bod. — [[0592 - Billionaire's WARNING I'm SELLING. The Crash Is Already Here!]]
 - Woning- en commercieel vastgoed als waardebehoud; woningen belast met onroerendgoedbelasting en onderhoud, commercieel vastgoed laat kosten doorberekenen aan huurders. — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]]
 - Kopen is duurder geworden en vrijwel zeker geen goede vermogensopbouw meer, volgens Eisman. — [[0635 - Financial Crash Expert Biggest Money Mistake You'll Make, Everyone Gets T]]
@@ -16,6 +17,9 @@ afleveringen: 6
 - **Koop geen huis om vermogen op te bouwen.** — Historisch zijn huizenprijzen na inflatie vlak. — [[0423 - The Top 7 Money Making Hacks For 2025 That Are PROVEN To Work! Do Not Buy]] `55:05`
 - **Laat hypotheek en onderhoud niet boven een derde van je inkomen uitkomen.** — Anders heb je te veel huis en raak je in de problemen bij herfinanciering. — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `01:03:41`
 - **Koop als single zonder gezinsplannen geen huis maar bouw een gespreide beleggingsportefeuille.** — Een huis is een gezinsbehoefte, geen eerste vermogensklasse. — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `01:07:19`
+- **Onderzoek een huis niet als investering maar als uitgave.** — Hypotheekbetalingen zijn eerst vooral rente en een huis wordt zelden verkocht. — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]] `1:16:47`
+- **Overweeg te huren en het verschil te beleggen in dure steden.** — Flexibiliteit en liquiditeit; veel miljonairs huren. — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]] `1:10:33`
+- **Bij verhuurvastgoed: mik op 7 procent cash-on-cash en huur een goede beheerder.** — Het doel is groeiende huurcashflow, niet waardestijging. — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]] `1:06:58`
 - **Wees voorzichtig met een huis als belegging.** — Als weinig mensen het kunnen betalen, ontbreken bieders; gezinsvorming daalt. — [[0592 - Billionaire's WARNING I'm SELLING. The Crash Is Already Here!]] `1:04:17`
 - **Koop een huis alleen in een regio met beheersbare onroerendgoedbelasting.** — Hoge belasting (bv. 2% in Florida) en lasten kunnen het rendement vernietigen. — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]] `12:27`
 - **Wees voorzichtig met een huis kopen.** — Kosten zijn sterk gestegen en prijzen kunnen dalen. — [[0635 - Financial Crash Expert Biggest Money Mistake You'll Make, Everyone Gets T]] `01:10:08`
@@ -27,6 +31,11 @@ afleveringen: 6
 - Gecorrigeerd voor inflatie waren Amerikaanse huizenprijzen over 150 jaar vrijwel vlak; pas de laatste 20 tot 30 jaar was het een goede investering (verwijzing naar Robert Shiller, Nobelprijs). ⚠️ — [[0423 - The Top 7 Money Making Hacks For 2025 That Are PROVEN To Work! Do Not Buy]] `54:02`
 - Wie een huis puur voor het vermogen koopt, leent honderdduizenden voor een belegging die historisch slecht was; huren in luxe appartementen in stadscentra is prima. — [[0423 - The Top 7 Money Making Hacks For 2025 That Are PROVEN To Work! Do Not Buy]] `55:05`
 - Als single van 25 zonder gezin of verhuurplan zou hij geen huis kopen: een gespreide portefeuille is beter tot je een gezin sticht. Een huis is voor gezinsvorming, verhuur is een apart bedrijf. — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `01:06:17`
+- Singh koopt verhuurvastgoed met doel 7 procent cash-on-cash rendement, vooral gericht op groeiende maandelijkse huurcashflow in plaats van waardestijging; de eerste jaren waren pijnlijk, nu overziet hij een team. — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]] `1:06:58`
+- Yang adviseert niet in verhuurvastgoed te stappen vanwege de steile leercurve en kapitaaldrempel; de aandelenmarkt is liquide en eenvoudiger. Hij huurt en belegt het verschil. — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]] `1:10:33`
+- Meer miljonairs huren dan ooit in de VS (verdrievoudigd tussen 2019 en 2023 volgens een NYT-artikel) vanwege flexibiliteit, liquiditeit en kosten van onroerendezaakbelasting en verzekering. ⚠️ — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]] `1:11:05`
+- Een eigen huis is volgens Pal geen investering omdat je het niet verkoopt; in Londen kostte een eerste flat 3,5 keer het inkomen en nu 12 keer. — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]] `1:14:12`
+- Een duurder wordend huis betekent ook hogere onroerendezaakbelasting en verzekering; erfgenamen kunnen het zich niet altijd veroorloven. — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]] `1:17:50`
 - Huizen als belegging zijn riskant: als steeds minder mensen ze kunnen betalen, ontbreken bieders; de bevolking daalt en gezinsvorming loopt terug. In het VK steeg de prijs van 3,4 naar meer dan 10 keer inkomen sinds 1994. — [[0592 - Billionaire's WARNING I'm SELLING. The Crash Is Already Here!]] `1:04:17`
 - Ter illustratie van geldontwaarding: een acre aan het water in Miami Beach kostte 100 jaar geleden ca. $10.000 en nu $10-20 miljoen; dat komt overeen met ca. 7% waardeverlies per jaar van de dollar, wat het bedrag elke ~10 jaar halveert. ⚠️ — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]] `07:44`
 - Om vermogen te bewaren moet je schaarse, gewilde bezittingen kopen: vastgoed, bedrijven, aandelen, verzamelobjecten. Een woning is beter dan cash, maar 2% jaarlijkse onroerendgoedbelasting (Florida) betekent dat je elke 36 jaar de woningwaarde aan belasting betaalt, plus onderhoud. — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]] `10:53`
@@ -37,4 +46,4 @@ afleveringen: 6
 - Huren is niet 'geld weggooien': kopen is duurder dan huren en je kunt het verschil beleggen; vermogensopbouw via een huis hoort volgens hem tot het verleden. ⚠️ — [[0635 - Financial Crash Expert Biggest Money Mistake You'll Make, Everyone Gets T]] `01:10:08`
 
 ## Verwant
-[[Diversification]], [[Index fund]], [[Artificial intelligence]], [[Cryptocurrency]], [[Compound interest]], [[Authenticity]], [[Product-market fit]], [[Social media]], [[Goal setting]], [[Work-life balance]], [[Leverage]], [[Bitcoin]], [[Entrepreneurship]], [[Failure]], [[Creativity]]
+[[Diversification]], [[Index fund]], [[Artificial intelligence]], [[Compound interest]], [[Cryptocurrency]], [[Leverage]], [[Bitcoin]], [[Goal setting]], [[Authenticity]], [[Work-life balance]], [[Social media]], [[Product-market fit]], [[Dollar cost averaging]], [[Delayed gratification]], [[Creativity]]

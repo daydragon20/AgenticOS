@@ -25,4 +25,4 @@ afleveringen: 3
 - AirPods ruinen micro-momenten van contact, de 'weak ties'. Die losse contacten zijn belangrijk voor geluk, vriendschap, liefde en zakelijke kansen; hybride werk versterkt het verlies. — [[0414 - The Body Language Expert Stop Using This, It’s Making People Dislike You,]] `2:19:25`
 
 ## Verwant
-[[Loneliness]], [[Gratitude]], [[Dating]], [[Social comparison]], [[Relationships]], [[Communication]], [[Friendship]], [[Gender differences]], [[Marriage]], [[Body language]], [[Vulnerability]], [[Career]], [[Stress]], [[Emotional intimacy]], [[Compatibility]]
+[[Loneliness]], [[Friendship]], [[Gratitude]], [[Marriage]], [[Dating]], [[Social comparison]], [[Body language]], [[Gender differences]], [[Communication]], [[Relationships]], [[Vulnerability]], [[Career]], [[Stress]], [[Attachment style]], [[Sexual communication]]

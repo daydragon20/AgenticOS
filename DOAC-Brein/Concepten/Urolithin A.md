@@ -16,4 +16,4 @@ afleveringen: 1
 - Urolithine A versnelt mitofagie en een studie in JAMA Network Open (2022, 65-90 jaar, 4 maanden) liet betere spieruithoudingsvermogen zien, maar Picard neemt het niet en ziet het als mogelijk nieuwe hype; antioxidantenpillen bleken zelfs aanpassing te verstoren. ⚠️ — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]] `1:58:16`
 
 ## Verwant
-[[Chronic fatigue syndrome]], [[Diabetes]], [[Amyloid hypothesis]], [[Nature exposure]], [[Warburg effect]], [[Coherence]], [[GDF15]], [[Cancer metabolism]], [[Visceral fat]], [[Intermittent fasting]], [[Exercise]], [[Energy resistance]], [[Red light therapy]], [[Depression]], [[Mitoception]]
+[[Alcohol]], [[Warburg effect]], [[Mitoception]], [[Visceral fat]], [[Energy budget]], [[Purpose]], [[Depression]], [[Blood glucose]], [[Chronic fatigue syndrome]], [[Insulin resistance]], [[GDF15]], [[Ketones]], [[NAD+]], [[Amyloid hypothesis]], [[Cancer metabolism]]

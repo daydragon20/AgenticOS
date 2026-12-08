@@ -14,4 +14,4 @@ afleveringen: 1
 - Communisme werkt op gezinsniveau maar niet op samenlevingsniveau omdat mensen eigenbelang hebben; om dat te dwingen is veel geweld nodig. Kisin noemt 50 miljoen doden in Rusland en 50 miljoen in China. ⚠️ — [[0387 - The Anti-Woke Expert “USA & UK Are Brainwashed!”]] `43:35`
 
 ## Verwant
-[[Freedom of reach]], [[Tradeoff denialism]], [[Western civilization]], [[Tribalism]], [[Disinformation]], [[National debt]], [[Wokeness]], [[Responsibility]], [[Political correctness]], [[Social media]], [[Religion]], [[Capitalism]], [[Nuclear power]], [[Parenting]], [[Intersectionality]]
+[[Ideology]], [[Responsibility]], [[Nuclear power]], [[Climate change]], [[Western civilization]], [[Stereotype threat]], [[Perception]], [[Tradeoff denialism]], [[Loneliness]], [[National debt]], [[Political correctness]], [[Parenting]], [[Trade-off]], [[Social media]], [[Masculinity]]

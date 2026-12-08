@@ -1,15 +1,16 @@
 ---
 type: concept
-afleveringen: 9
+afleveringen: 10
 ---
 # Superintelligence
 
-*Komt voor in 9 aflevering(en).*
+*Komt voor in 10 aflevering(en).*
 
 ## Hoe gasten het zien
 - AI zonder bekende bovengrens aan intelligentie, snel en zelfverbeterend. — [[0278 - Google DeepMind Co-founder AI Could Release A Deadly Virus - It’s Getting]]
 - Brians argument dat AI het vermogen geeft om werkelijkheid en biologie te engineeren, wat langer leven mogelijk maakt. — [[0297 - The Anti-Ageing Expert I Have The Erection Of An 18 Year Old!, This Food]]
 - AI die in vrijwel alles beter is dan mensen; Hinton verwacht dit binnen 10-20 jaar, mogelijk eerder of 50 jaar later. — [[0483 - Godfather of AI I Tried to Warn Them, But We’ve Already Lost Control! Geo]]
+- Een systeem dat slimmer is dan alle mensen in alle domeinen; volgens de gast niet te voorspellen of te controleren. — [[0508 - Roman Yampolskiy These Are The Only 5 Jobs That Will Remain In 2030 & Pro]]
 - AI die beter is dan de beste mensen in alles, en ook sneller en goedkoper; kan ook robots aansturen. — [[0597 - Will AI Take Your Job Before 2030 OpenAI Whistleblower's Warning!]]
 - Soares definieert het als AI die beter is dan de beste mens in elke mentale taak; Yampolskiy als een systeem dat slimmer is dan wij in alles of in elk nieuw domein kan leren. — [[0616 - Are We Racing Toward Human Extinction The AI Scientists Who Say We Must S]]
 - AI die veel slimmer is dan mensen; volgens Ladish het gevaarlijkste dat gebouwd kan worden en niet controleerbaar met de huidige kennis. — [[0622 - AI Whistleblower We Haven't Trained Them To Be Good Or Ethical!]]
@@ -33,6 +34,19 @@ afleveringen: 9
 - Een goed scenario voor superintelligentie: wij zijn als een domme CEO met een slimme assistent die alles laat werken; het slechte scenario is dat zij zich afvraagt waarom ze hem nog nodig heeft. — [[0483 - Godfather of AI I Tried to Warn Them, But We’ve Already Lost Control! Geo]] `43:25`
 - AI is al veel beter dan mensen in schaken en Go en weet duizenden keren meer dan een mens (GPT-4); Hinton schat superintelligentie op 10-20 jaar, met een bandbreedte tot 50 jaar. ⚠️ — [[0483 - Godfather of AI I Tried to Warn Them, But We’ve Already Lost Control! Geo]] `46:33`
 - Een AI die zijn eigen code kan aanpassen, wordt eng: ze kan zichzelf veranderen op een manier die wij met onze aangeboren aanleg niet kunnen. — [[0483 - Godfather of AI I Tried to Warn Them, But We’ve Already Lost Control! Geo]] `49:39`
+- Het doel van de gast is te zorgen dat de superintelligentie die nu gebouwd wordt niet iedereen doodt. Meer rekenkracht en data maken AI slimmer, maar niemand weet hoe je haar veilig maakt. — [[0508 - Roman Yampolskiy These Are The Only 5 Jobs That Will Remain In 2030 & Pro]] `02:04`
+- Toon je huidige AI aan een wetenschapper van twintig jaar geleden, dan noemt die het volwaardige AGI. We hebben dus een zwakke vorm van AGI, maar nog geen superintelligentie, omdat topmensen in wetenschap en techniek nog domineren. Die kloof slinkt snel. — [[0508 - Roman Yampolskiy These Are The Only 5 Jobs That Will Remain In 2030 & Pro]] `08:19`
+- Een slimmer systeem is per definitie niet te voorspellen: als je elke zet van een superintelligente schaker kon voorspellen, speelde je zelf op dat niveau. Het verschil is te vergelijken met een hond die niet snapt waarom zijn baasje een podcast doet. — [[0508 - Roman Yampolskiy These Are The Only 5 Jobs That Will Remain In 2030 & Pro]] `19:06`
+- Menselijke biologie kan niet concurreren met silicium: dat is sneller, veerkrachtiger en energiezuiniger. Neuralink of genetische verbetering geeft hooguit een beetje extra, en je geest uploaden voelt voor de gast alsof je niet meer bestaat. — [[0508 - Roman Yampolskiy These Are The Only 5 Jobs That Will Remain In 2030 & Pro]] `20:44`
+- Dit is een paradigmaverschuiving: eerdere uitvindingen waren gereedschap voor één taak, maar met AI maak je een uitvinder of werker. Daarmee is er geen baan waarvoor je kunt omscholen en wordt het de laatste uitvinding die we hoeven te doen. — [[0508 - Roman Yampolskiy These Are The Only 5 Jobs That Will Remain In 2030 & Pro]] `25:56`
+- Superintelligentie is een meta-oplossing: als het goed gaat lost het klimaat en oorlog op, als het fout gaat domineert het. Duurt klimaatverandering honderd jaar en superintelligentie vijf, dan hoef je je over klimaat geen zorgen te maken. — [[0508 - Roman Yampolskiy These Are The Only 5 Jobs That Will Remain In 2030 & Pro]] `29:04`
+- 'Trek de stekker eruit' werkt niet: je kunt een computervirus of het Bitcoin-netwerk ook niet uitzetten. Gedistribueerde systemen hebben back-ups en een superintelligent systeem voorspelt je actie en schakelt jou eerder uit. — [[0508 - Roman Yampolskiy These Are The Only 5 Jobs That Will Remain In 2030 & Pro]] `30:07`
+- Het argument dat mensen het echte gevaar zijn, geldt alleen op het huidige niveau, waar hackers en kwaadwillenden AI misbruiken. Zodra superintelligentie slimmer is, is de mens niet meer het belangrijkste deel van de vergelijking. — [[0508 - Roman Yampolskiy These Are The Only 5 Jobs That Will Remain In 2030 & Pro]] `31:09`
+- Het fatalistische argument dat het onvermijdelijk is, mist het punt dat prikkels kunnen verschuiven: wie begrijpt dat hij zelf dood is als superintelligentie ongecontroleerd ontstaat, wil het niet bouwen. Het is wederzijds verzekerde vernietiging, ook tussen de VS en China. — [[0508 - Roman Yampolskiy These Are The Only 5 Jobs That Will Remain In 2030 & Pro]] `32:10`
+- Kernwapens zijn gereedschap dat een dictator moet inzetten, terwijl superintelligentie een agent is die eigen beslissingen neemt. Je kunt niet één persoon uitschakelen en daarmee is het veilig. — [[0508 - Roman Yampolskiy These Are The Only 5 Jobs That Will Remain In 2030 & Pro]] `34:15`
+- Trainen van modellen wordt elk jaar goedkoper. Op den duur kan één persoon op een laptop superintelligentie bouwen; het doel nu is tijd winnen (50 jaar in plaats van 5), niet permanent voorkomen. Wereldwijd monitoren acht de gast niet haalbaar. — [[0508 - Roman Yampolskiy These Are The Only 5 Jobs That Will Remain In 2030 & Pro]] `34:15`
+- Volgens de gast wil Altman mogelijk controle over de 'light cone' van het universum: alles wat licht kan bereiken. Worldcoin past bij macht over geld en biometrie. ⚠️ — [[0508 - Roman Yampolskiy These Are The Only 5 Jobs That Will Remain In 2030 & Pro]] `45:08`
+- Perpetuele veiligheid voor een zichzelf verbeterend, interagerend superintelligent systeem is volgens de gast een onmogelijk probleem, geen moeilijk of NP-compleet probleem. Bewijzen dat het onmogelijk is, moet mensen ontmoedigen om geld te vragen voor een 'oplossing'. ⚠️ — [[0508 - Roman Yampolskiy These Are The Only 5 Jobs That Will Remain In 2030 & Pro]] `51:22`
 - De gast zet de mediane kans (50 procent) op superintelligentie rond 2029, met mogelijke uitloop naar 2028 of tot ongeveer 10 jaar. Belangrijker dan het jaartal is het tempo van de trends. — [[0597 - Will AI Take Your Job Before 2030 OpenAI Whistleblower's Warning!]] `03:04`
 - AGI is vaag en volgens de gast zeker al min of meer bereikt (Claude Code als kleine medewerker); superintelligentie is scherper gedefinieerd als beter dan de beste mensen op alles, sneller en goedkoper. — [[0597 - Will AI Take Your Job Before 2030 OpenAI Whistleblower's Warning!]] `26:19`
 - Een brein is niet magisch: een digitaal systeem kan vergelijkbare functies uitvoeren, net zoals een vliegtuig vliegt zonder een vogel te zijn. Dat het nooit lukt vindt de gast onwaarschijnlijk. — [[0597 - Will AI Take Your Job Before 2030 OpenAI Whistleblower's Warning!]] `27:21`
@@ -62,4 +76,4 @@ afleveringen: 9
 - Als je een superintelligentie bouwt, is de mens niet meer de top-roofdier. Slimheid hangt samen met dogged streven naar doelen, dus een heel slimme AI zonder eigen doelen is moeilijk. Maak dat besluit niet blind. — [[0637 - He Turned Down $200 Million To Warn You They Hid The 60-Page AI Report!]] `1:51:43`
 
 ## Verwant
-[[Existential risk]], [[AI alignment]], [[Recursive self-improvement]], [[Universal basic income]], [[Artificial intelligence]], [[Transhumanism]], [[AI safety]], [[AI regulation]], [[Reward hacking]], [[Geopolitics]], [[Autonomous weapons]], [[Cybersecurity]], [[Large language model]], [[Parenting]], [[Capitalism]]
+[[Existential risk]], [[AI alignment]], [[Universal basic income]], [[Recursive self-improvement]], [[Artificial intelligence]], [[AI safety]], [[Transhumanism]], [[AI regulation]], [[Technological unemployment]], [[Reward hacking]], [[Autonomous weapons]], [[Cybersecurity]], [[Geopolitics]], [[Large language model]], [[Longevity]]

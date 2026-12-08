@@ -46,4 +46,4 @@ afleveringen: 3
 - **Dagelijkse NO-ondersteuning (volgens de gast)**: Vermijd suiker en foods die bloedglucose doen stijgen. → Beweeg 20-30 minuten matig. → Ga 20-30 minuten naar buiten voor zonlicht. → Adem door de neus en zoem. → Stop met antacida (PPI's) tenzij echt nodig. — [[0461 - The Silenced Scientist The Cure For Alzheimer's Already Exists! Doctors A]] `1:18:22`
 
 ## Verwant
-[[Sleep]], [[Nasal breathing]], [[Heart rate variability]], [[Diabetes]], [[Sympathetic nervous system]], [[Diaphragm]], [[Parasympathetic nervous system]], [[Lung capacity]], [[Longevity]], [[ADHD]], [[Industrial food]], [[Cognitive performance]], [[Hyperventilation]], [[Carbon dioxide]], [[BOLT score]]
+[[Nasal breathing]], [[Sleep]], [[Breathwork]], [[Autoimmune disease]], [[Diaphragm]], [[Asthma]], [[Email apnea]], [[Cognitive performance]], [[CO2 tolerance]], [[Industrial food]], [[Sympathetic nervous system]], [[Diaphragmatic breathing]], [[ADHD]], [[Mouth breathing]], [[Carbon dioxide]]

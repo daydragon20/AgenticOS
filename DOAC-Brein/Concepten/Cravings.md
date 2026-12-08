@@ -22,4 +22,4 @@ afleveringen: 2
 - Twee mensen met dezelfde 2000 calorieën per dag kunnen er heel verschillend aan toe zijn: wie veel pieken heeft kan vol hunkering, uitgeput, ontstoken, sneller verouderend, slechter slapend zijn, mentale klachten hebben, PCOS hebben of aankomen. ⚠️ — [[0386 - Glucose Goddess The Scary New Research On Sugar!]] `12:28`
 
 ## Verwant
-[[Fiber]], [[Soleus muscle]], [[Glucose spike]], [[Whole fruit]], [[Mitochondria]], [[Acetic acid]], [[Calorie counting]], [[PCOS]], [[Inflammation]], [[Insulin]], [[Carbohydrate]], [[Mental health]], [[Sleep]], [[Fertility]], [[Blood sugar]]
+[[Soleus muscle]], [[Glucose spike]], [[Acetic acid]], [[Mitochondria]], [[Calorie counting]], [[Inflammation]], [[PCOS]], [[Whole fruit]], [[Fiber]], [[Insulin]], [[Dopamine]], [[Carbohydrate]], [[Fat loss]], [[Breakfast]], [[Depersonalization]]

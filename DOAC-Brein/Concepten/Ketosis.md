@@ -1,14 +1,17 @@
 ---
 type: concept
-afleveringen: 3
+afleveringen: 6
 ---
 # Ketosis
 
-*Komt voor in 3 aflevering(en).*
+*Komt voor in 6 aflevering(en).*
 
 ## Hoe gasten het zien
 - Toestand waarin het lichaam ketonen (beta-hydroxybutyraat, acetoacetaat) uit vet maakt en daarop draait; volgens de gast de normale toestand van onze voorouders. — [[0391 - The Cancer Doctor This Common Food Is Making Cancer Worse!]]
 - Staat met beta-hydroxybutyraat van 0,5 mmol of hoger in het bloed; vereist lage glucose, lage insuline en een deels leeggeraakte leverglycogeenvoorraad. — [[0429 - Keto Diet Specialist What The Keto Diet Is Really Doing To Your Body! Can]]
+- Toestand waarin het lichaam vooral vetzuren verbrandt en ketonen als beta-hydroxybutyraat maakt. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]]
+- Brein en lichaam gebruiken vetafbraak (ketonen) als brandstof nadat glycogeen op is. — [[0507 - Water Fasting Scientist Surprising Link Between Fasting & Cancer! Fasting]]
+- Toestand waarin de lever ketonen uit vet maakt als alternatieve brandstof; gezond om af te wisselen, niet permanent. — [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]]
 - Toestand met verhoogde ketonen (rond 0,4 mmol/l is nutritionele ketose); onderscheiden van ketoacidose bij 15-20 mmol/l. — [[0598 - Cancer Researcher The Overlooked Research Cancer Patients Should Know]]
 
 ## Advies
@@ -41,6 +44,14 @@ afleveringen: 3
 - Carl (midden 60, levenslang depressie en angst) at 3 tot 4 pond vlezig carnivoor, was in milde ketose via urinestrips, en na zes weken scoorde hij nul op alle depressie- en angstschalen. Hij miste gewicht en kreeg weer koolhydraten (tot ongeveer 100 gram op trainingsdagen). ⚠️ — [[0429 - Keto Diet Specialist What The Keto Diet Is Really Doing To Your Body! Can]] `1:17:19`
 - Je kunt geen vet verbranden als insuline te hoog is; als je niet in ketose bent, ziet het brein de lichaamsvetvoorraad niet als beschikbare energie en blijft het om koolhydraten vragen. Vetverlies hangt dus aan insuline, niet alleen aan calorieën. ⚠️ — [[0429 - Keto Diet Specialist What The Keto Diet Is Really Doing To Your Body! Can]] `1:29:14`
 - Het belangrijkste bij ketogeen eten is minstens 6 weken achtereen dagelijks in ketose zijn, zodat enzymsystemen in cellen leren vet te verbranden. Week drie is voor veel mensen een keerpunt. — [[0429 - Keto Diet Specialist What The Keto Diet Is Really Doing To Your Body! Can]] `1:33:23`
+- Een ketogeen dieet kan, samen met de ketonen die vasten en lange inspanning produceren, de hersenen beschermen. Beta-hydroxybutyraat is zuinigere brandstof voor neuronen dan glucose en laat glucose naar de pentosefosfaatroute gaan die glutathion (belangrijkste hersenantioxidant) maakt. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `1:16:43`
+- Eric Verdin (Buck Institute) liet zien dat een ketogeen dieet bij knaagdieren de levensduur en vooral de healthspan van het brein verbeterde, met minder Alzheimer-achtige pathologie. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `1:14:37`
+- Na ongeveer 24 uur is het glycogeen op en moet het lichaam kiezen tussen vet verbranden of spier afbreken. Het brein schakelt over op ketonen (vooral bèta-hydroxyboterzuur), waardoor een man van 70 kg tot ongeveer 70 dagen kan vasten. — [[0507 - Water Fasting Scientist Surprising Link Between Fasting & Cancer! Fasting]] `05:11`
+- De ketonenadaptatie is een evolutionaire overlevingsfunctie omdat het menselijke brein zo groot en glucosehongerig is. — [[0507 - Water Fasting Scientist Surprising Link Between Fasting & Cancer! Fasting]] `06:43`
+- Cognitieve winst op keto of vasten komt waarschijnlijk niet door ketonen zelf maar door stabiele glucose en insuline, zonder de schommelingen van geraffineerde koolhydraten. — [[0507 - Water Fasting Scientist Surprising Link Between Fasting & Cancer! Fasting]] `17:36`
+- Vasten is in de menselijke evolutie normaal (vasten en feesten); moderne mensen feesten alleen. Na 12 uur beginnen ketonen te stijgen. — [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]] `28:01`
+- Ketonen worden door de lever uit vet gemaakt als vrije vetzuren stromen; ze zijn schonere brandstof met minder reactieve zuurstofdeeltjes en verhogen BDNF. — [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]] `29:03`
+- Je moet niet permanent in ketose blijven; je wilt kunnen wisselen tussen glucose en ketonen, zoals een lopende rekening en een spaarrekening. — [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]] `30:39`
 - Nutritionele ketose maakt de aflevering van geneesmiddelen naar tumorcellen effectiever, waardoor lagere doses chemo of bestraling hetzelfde of een beter effect hebben. Zo wil de groep (o.a. in Istanboel en Griekenland) terminale kankers aanpakken. ⚠️ — [[0598 - Cancer Researcher The Overlooked Research Cancer Patients Should Know]] `59:31`
 - Cachexie is pathologisch gewichtsverlies waarbij de tumor glutamine uit de spieren haalt; gewichtsverlies door ketose bij een kankerpatient is therapeutisch. Dat verklaart volgens de gast waarom oncologen ten onrechte bang zijn voor ketogeen eten. ⚠️ — [[0598 - Cancer Researcher The Overlooked Research Cancer Patients Should Know]] `1:04:14`
 - Hyperbare zuurstof veroorzaakt oxidatieve stress die selectief kankercellen kan doden omdat zij geen efficiente oxidatieve fosforylering hebben; in muizen werkte dit samen met een ketogeen dieet synergetisch (studie met Dominic D'Agostino). ⚠️ — [[0598 - Cancer Researcher The Overlooked Research Cancer Patients Should Know]] `1:27:32`
@@ -52,4 +63,4 @@ afleveringen: 3
 - **Metabole therapie bij kanker (zoals door de gast beschreven)**: Ongeveer een week zero-carb om uit de rode zone te komen. → Houd de GKI in de groene zone en meet glucose en ketonen. → Beperk glucose (press) en richt met herbestemde middelen op glutamine (pulse), bijvoorbeeld mebendazol. → Combineer met standaardbehandeling (bijv. cisplatin, carboplatin) in sterk verlaagde doses. → Overweeg extra middelen zoals hyperbare zuurstof of fasting-mimicking, onder begeleiding. → Volg de tumor met niet-invasieve beeldvorming (PET, MRI). — [[0598 - Cancer Researcher The Overlooked Research Cancer Patients Should Know]] `1:00:02`
 
 ## Verwant
-[[Glucose ketone index]], [[Fermentation]], [[Hyperbaric oxygen therapy]], [[Reactive oxygen species]], [[Fasting]], [[Warburg effect]], [[Somatic mutation theory]], [[Exercise]], [[Cancer]], [[Glutamine]], [[Microplastics]], [[Mitochondria]], [[Metabolic therapy]], [[Ketogenic diet]], [[Ultra-processed food]]
+[[Exercise]], [[Fasting]], [[Insulin resistance]], [[Intermittent fasting]], [[Microplastics]], [[Mitochondria]], [[Cancer]], [[Gut microbiome]], [[Ultra-processed food]], [[Autophagy]], [[Inflammation]], [[Somatic mutation theory]], [[Warburg effect]], [[Glutamine]], [[Metabolic therapy]]

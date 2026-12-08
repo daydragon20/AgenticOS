@@ -16,4 +16,4 @@ afleveringen: 1
 - Via de werkgever belegt een deel van je loon pre-tax, vaak met match; tot aan de match leg je minstens in, want dat is gratis geld plus belastingvoordeel. — [[0495 - Finance Expert The Truth About Buying a House and How Her 652015 Rule Bui]] `19:02`
 
 ## Verwant
-[[Emergency fund]], [[Renting vs buying]], [[Decision reversibility]], [[Time management]], [[Identity]], [[Compound interest]], [[Behavioral finance]], [[Passive income]], [[Lifestyle inflation]], [[Joint finances]], [[Tax-advantaged account]], [[Artificial intelligence]], [[Opportunity cost]], [[Peace of mind fund]], [[Index fund]]
+[[Hedonic treadmill]], [[Emergency fund]], [[Decision reversibility]], [[Behavioral finance]], [[Credit score]], [[Debt repayment]], [[Opportunity cost]], [[Compound interest]], [[Passive income]], [[Money mindset]], [[Income growth]], [[652015 rule]], [[Identity]], [[Target date fund]], [[Ostrich effect]]

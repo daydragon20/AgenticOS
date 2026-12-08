@@ -21,4 +21,4 @@ afleveringen: 1
 - Zelfvertrouwen komt voort uit het herinterpreteren van dezelfde lichamelijke reactie: een bonzend hart betekent zuurstof naar je hersenen voor een goede talk, in plaats van bewijs dat je faalt. — [[0249 - No.1 Habit & Procrastination Expert We've Got ADHD Wrong! Break Any Habit]] `1:18:35`
 
 ## Verwant
-[[Psychological safety]], [[Traction]], [[Addiction]], [[Willpower]], [[Prioritization]], [[Chronic pain]], [[Sleep]], [[Procrastination]], [[ADHD]], [[Sunk cost fallacy]], [[Effort pact]], [[Emotion regulation]], [[Ego depletion]], [[Trauma]], [[Distraction]]
+[[Emotion regulation]], [[Dopamine]], [[Schedule syncing]], [[Willpower]], [[Locus of control]], [[Trauma]], [[Procrastination]], [[Pre-commitment]], [[Timeboxing]], [[Psychological reactance]], [[Traction]], [[Ten-minute rule]], [[ADHD]], [[Prioritization]], [[Loneliness]]

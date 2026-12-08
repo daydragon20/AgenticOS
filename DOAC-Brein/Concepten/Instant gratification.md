@@ -16,4 +16,4 @@ afleveringen: 1
 - Drugs en alcohol hebben zijn productiviteit en werkethiek geschaad; zijn mentor Rita zei dat haar grootste spijt is wat ze op dat moment wilde te verkiezen boven wat ze in het grotere plaatje wilde. — [[0244 - Macklemore How I Destroyed My Addiction & Overcame My Darkest Times]] `26:40`
 
 ## Verwant
-[[Fear of missing out]], [[Authenticity]], [[Gratitude]], [[Addiction]], [[ADHD]], [[Social media]], [[Family communication]], [[Enabling]], [[Gaslighting]], [[Rehab]], [[Trauma]], [[Ego]], [[Exercise]], [[Al-Anon]], [[Relapse]]
+[[Rock bottom]], [[Creativity]], [[Surrender]], [[Spiritual practice]], [[Meaning]], [[Trauma]], [[Gratitude]], [[Victimhood]], [[Authenticity]], [[Al-Anon]], [[Service]], [[ADHD]], [[Rehab]], [[Compassion]], [[Gaslighting]]

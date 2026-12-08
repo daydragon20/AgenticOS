@@ -18,4 +18,4 @@ afleveringen: 1
 - Als slotadvies zegt Stevenson dat het veel slechter wordt, dat jongeren zich moeten voorbereiden en moeten vechten voor politieke verandering; Priestley zegt dat er ook nooit zoveel kansen waren om te beginnen, dat je een swing voter moet zijn en dat Trump's aanpak mogelijk levensstandaard in de VS verhoogt ten koste van de plekken die rijken verlaten. ⚠️ — [[0453 - EMERGENCY DEBATE They Lied About The Economy Recovering! Is A Financial A]] `2:12:45`
 
 ## Verwant
-[[Mental health]], [[Baby boomers]], [[Wealth tax]], [[Housing affordability]], [[Wealth creation]], [[Remote work]], [[Entrepreneurship]], [[Monetary policy]], [[Wealth inequality]], [[Inheritance tax]], [[Monopoly]], [[Capital flight]], [[Middle class]], [[Personal agency]], [[Technology disruption]]
+[[Remote work]], [[Inflation]], [[Personal agency]], [[Technology disruption]], [[Housing affordability]], [[Middle class]], [[Economic freedom]], [[Capital flight]], [[Government spending]], [[Wealth creation]], [[Austerity]], [[Inheritance tax]], [[Survivorship bias]], [[Baby boomers]], [[Meritocracy]]

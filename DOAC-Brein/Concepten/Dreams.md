@@ -23,4 +23,4 @@ afleveringen: 2
 - **Droom opschrijven**: Schrijf direct na het wakker worden → Schrijf in de tegenwoordige tijd → Vraag wat het zegt over iets in je leven dat je ontwijkt — [[0332 - The Relationship Therapist This Statistically Is The Best Age To Get Marr]] `01:25:17`
 
 ## Verwant
-[[Therapy]], [[Menopause]], [[Control]], [[Family]], [[Addiction]], [[Behavior first approach]], [[Expectations]], [[Nervous system]], [[Hope]], [[Habit]], [[ADHD]], [[Responsibility]], [[Longevity]], [[Jealousy]], [[Goal setting]]
+[[Therapy]], [[Menopause]], [[Nervous system]], [[Responsibility]], [[Control]], [[Rock bottom]], [[Habit]], [[Trauma]], [[Career]], [[Courage]], [[Hope]], [[Expectations]], [[Estrogen]], [[ADHD]], [[Inner compass]]

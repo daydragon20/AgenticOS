@@ -20,4 +20,4 @@ afleveringen: 1
 - Ook alternatieven bieden geen garantie: menstruatiecups kunnen TSS veroorzaken (ze kreeg berichten van families), 'organisch' blijft bespoten met pesticiden en pads bevatten vaak synthetische vezels. ⚠️ — [[0267 - Shocking TRUE Story “I Lost Both Of My Legs Because Of A Tampon” (Health]] `1:28:14`
 
 ## Verwant
-[[Women's health advocacy]], [[Disability stigma]], [[Prosthetics]], [[Healthcare inequality]], [[Purpose]], [[Acceptance]], [[Forgiveness]], [[Vulnerability]], [[Peer support]], [[Toxic shock syndrome]], [[Suicidal ideation]], [[Sepsis]], [[Family trauma]], [[Depression]], [[Hyperbaric oxygen therapy]]
+[[Prosthetics]], [[Family trauma]], [[Hyperbaric oxygen therapy]], [[Forgiveness]], [[Acceptance]], [[Toxic shock syndrome]], [[Vulnerability]], [[Disability stigma]], [[Purpose]], [[Suicidal ideation]], [[Depression]], [[Peer support]], [[Resilience]], [[Women's health advocacy]], [[Healthcare inequality]]

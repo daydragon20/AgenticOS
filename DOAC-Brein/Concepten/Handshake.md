@@ -21,4 +21,4 @@ afleveringen: 2
 - **Handdruk of knuffel aankondigen**: Begin 10 voet voor de ander met blikcontact en 'goed je te zien'. → Voor handdruk: lichaam licht schuin, hand vooruit, duim omhoog. → Voor knuffel: beide armen open. → Houd handdruk 1-3 seconden (3 bij nieuwe mensen, 1 bij bekenden). → Bij knuffel: gelijk en torso aan torso, langere persoon gaat omhoog, ongeveer 2 seconden, geen tikken op de rug. — [[0414 - The Body Language Expert Stop Using This, It’s Making People Dislike You,]] `1:39:31`
 
 ## Verwant
-[[Eye contact]], [[Communication]], [[Nonverbal communication]], [[Body language]], [[Stress]], [[Confidence]], [[Mindset]], [[Conversation]], [[Levels of intimacy]], [[Resting face]], [[Nonverbal bridge]], [[Dating]], [[Ambivalent relationship]], [[Vulnerability]], [[Habit]]
+[[Nonverbal communication]], [[Body language]], [[Confidence]], [[Communication]], [[Eye contact]], [[Stress]], [[Resting face]], [[Cue cycle]], [[Vulnerability]], [[Weak ties]], [[Friendship]], [[Facial feedback]], [[Habit]], [[Nonverbal bridge]], [[Emotional contagion]]

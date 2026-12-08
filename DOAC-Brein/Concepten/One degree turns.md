@@ -16,4 +16,4 @@ afleveringen: 1
 - Doe 'one degree turns': kleine bijsturingen naar wat iets comfortabeler is; over lange afstand levert dat een totaal andere bestemming, in plaats van van de klif te springen. — [[0418 - Dr. Martha Beck (Oprah's Life Coach) I Nearly Died, So I Stopped Lying! W]] `1:21:17`
 
 ## Verwant
-[[Nature]], [[Near-death experience]], [[Forgiveness]], [[Social media]], [[Amygdala]], [[Suicide]], [[Communication]], [[Sensory imagination]], [[Anxiety spiral]], [[True nature]], [[Trauma]], [[Relationship]], [[Anxiety]], [[Consciousness]], [[Negativity bias]]
+[[Awakening]], [[Quitting]], [[Creativity]], [[Purpose]], [[Expressive writing]], [[Trauma]], [[Career]], [[Relationship]], [[Rites of passage]], [[Forgiveness]], [[Ubuntu]], [[Socialization]], [[Amygdala]], [[Nature]], [[Near-death experience]]

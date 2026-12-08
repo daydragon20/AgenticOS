@@ -37,4 +37,4 @@ afleveringen: 3
 - **Geldgesprek met een partner in drie lagen**: Laag 1: wat doe je met 10.000? → Laag 2: waar komen je geldovertuigingen vandaan? → Laag 3: doelen op 2, 5 en 10 jaar en hoe we financiën samenbrengen — [[0495 - Finance Expert The Truth About Buying a House and How Her 652015 Rule Bui]] `1:10:34`
 
 ## Verwant
-[[Identity]], [[Compound interest]], [[Personal responsibility]], [[Labeling theory]], [[Discomfort]], [[Holding multiple truths]], [[Vulnerability]], [[Relationships]], [[Polarization]], [[Accountability]], [[Cancel culture]], [[Attachment style]], [[Communication]], [[Emotional regulation]], [[Regret]]
+[[Identity]], [[Compound interest]], [[Attachment style]], [[Nuance]], [[Vulnerability]], [[Locus of control]], [[Trauma]], [[Fear of success]], [[Love languages]], [[Victimhood]], [[Personal responsibility]], [[Emotional regulation]], [[Avoidance]], [[Critical thinking]], [[Self-esteem]]

@@ -1,22 +1,24 @@
 ---
 type: concept
-afleveringen: 8
+afleveringen: 9
 ---
 # Cholesterol
 
-*Komt voor in 8 aflevering(en).*
+*Komt voor in 9 aflevering(en).*
 
 ## Hoe gasten het zien
 - Hij heeft zeer hoog totaal cholesterol maar ook hoog HDL en vindt niet bewezen dat cholesterol zelf plaque veroorzaakt. — [[0079 - Russell Kane How To Build Confidence & Stay Young]]
 - Zit in plaque maar is mogelijk reparatie van schade door suiker; LDL is volgens hem niet de maat om op te sturen. — [[0240 - No.1 Heart Surgeon Cardio Is A Waste Of Time For Weight Loss! Philip Ovad]]
 - Vitale molecule voor celmembranen, hormonen en immuunsysteem; zonder zou je sterven. — [[0370 - The Doctor That Got Banned For Speaking Out “We've Been Lied To About Med]]
 - LDL-cholesterol bepaalt hart- en vaatrisico; dietair cholesterol heeft weinig invloed binnen normale hoeveelheden. — [[0432 - Leading Nutritional Scientist Seed Oils Are Not Bad For You! Eating This]]
+- Door de lever aangemaakt, nodig voor hormonen; hoog cholesterol kan op leverstress wijzen en wordt aangepakt via plantaardig eten, beweging en galstimulerende kruiden. — [[0501 - No.1 Herbal Medicine Expert This Over The Counter Drug Is Quietly Killing]]
 - Indirecte marker voor hartgezondheid; interpretatie hangt af van context (familie, obesitas, dieet, stress) en van directe beelden van het hart. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]]
 
 ## Advies
 - **Laat je cholesterol en microbioom meten als je vetrijk eet.** — Genetica verschilt; een vetrijk dieet kan voor sommigen gevaarlijk zijn. — [[0079 - Russell Kane How To Build Confidence & Stay Young]] `1:29:07`
 - **Beperk rundertalg, reuzel, veel boter, zichtbaar vleesvet en palmolie.** — Verzadigd vet verhoogt de leverproductie van cholesterol. — [[0432 - Leading Nutritional Scientist Seed Oils Are Not Bad For You! Eating This]] `1:32:21`
 - **Eet gerust 1 tot 2 eieren per dag, maar niet 10.** — Leverproductie, niet voedingscholesterol, stuurt het LDL. — [[0432 - Leading Nutritional Scientist Seed Oils Are Not Bad For You! Eating This]] `1:26:03`
+- **Pak cholesterol aan met plantaardig eten, beweging en leverondersteunende kruiden.** — Hoog cholesterol kan op leverstress wijzen en een statine is slechts een deel van het antwoord. — [[0501 - No.1 Herbal Medicine Expert This Over The Counter Drug Is Quietly Killing]] `2:00:29`
 - **Laat bij hoog cholesterol je hart scannen en bespreek het met je arts.** — Cholesterol is indirect; de scan toont wat telt. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `1:09:44`
 - **Probeer meer vezels en minder stress als eerste stap bij verhoogd cholesterol, onder begeleiding van je arts.** — Vezels binden cholesterol; stress en CRP drukken markers omhoog. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `1:10:46`
 
@@ -30,6 +32,8 @@ afleveringen: 8
 - Cholesterol is vitaal (celmembranen, hormonen, immuunsysteem). Je kunt het profiel (triglyceriden, HDL, LDL) via dieet veranderen maar het is vooral erfelijk. — [[0370 - The Doctor That Got Banned For Speaking Out “We've Been Lied To About Med]] `1:20:20`
 - LDL is het cholesterol dat naar weefsels gaat en bij ontsteking aderverkalking kan veroorzaken; HDL helpt cholesterol terug naar de lever. Het LDL-niveau is belangrijk voor hart- en vaatrisico en sterfte. — [[0432 - Leading Nutritional Scientist Seed Oils Are Not Bad For You! Eating This]] `1:23:26`
 - Dietair cholesterol (bijvoorbeeld uit eieren) heeft binnen normale hoeveelheden nauwelijks invloed op circulerend cholesterol; verzadigd vet en geraffineerde koolhydraten verhogen de leverproductie wel. — [[0432 - Leading Nutritional Scientist Seed Oils Are Not Bad For You! Eating This]] `1:25:32`
+- Cholesterol wordt door de lever aangemaakt en is nodig voor hormonen en energie ('de tijger in de tank'); het risico stijgt bij zittend leven en vetrijk eten. Het effect van statines noemt Mills bescheiden, het aantal geredde levens minimaal. ⚠️ — [[0501 - No.1 Herbal Medicine Expert This Over The Counter Drug Is Quietly Killing]] `1:58:25`
+- Hoog cholesterol kan een teken van leverstress zijn. De aanpak: plantaardiger eten, bewegen en kruiden die galafvoer stimuleren (artisjokblad, paardenbloemwortel). — [[0501 - No.1 Herbal Medicine Expert This Over The Counter Drug Is Quietly Killing]] `2:00:29`
 - Bloedwaarden zijn secundaire, indirecte maten voor een uitkomst (hartgezondheid); de waarde zit niet in de data maar in de interpretatie. Cholesterol heeft leef-, voedings- en familiaire oorzaken; zonder obesitas of alcohol, met familiegeschiedenis, is het actionable. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `1:03:31`
 - Verzadigd vet is niet slecht op zich: er zijn geen kwade voedingsmiddelen, alleen kwade context. Stijgt cholesterol na meer verzadigd vet, dan is dat geen positief signaal, maar dat maakt keto niet automatisch onveilig. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `1:06:06`
 - Een indirecte marker is niets waard zonder direct zicht op wat hij voorspelt: laat bij hoog cholesterol en familiegeschiedenis je hart scannen. Een verdikte linkerventrikelwand kan een gezonde trainingsaanpassing zijn; zorgwekkend zijn blokkades of plaque. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `1:07:09`
@@ -40,4 +44,4 @@ afleveringen: 8
 - **Cholesterol-aanpak van een cliënt (voorbeeld)**: Meer vezels eten. → Forse stressreductie. → Controleer CRP en cholesterol (347 naar 223; CRP 2 naar 0,2). → Daarna via zijn medisch team een statine (naar 163). — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `1:10:46`
 
 ## Verwant
-[[Sleep]], [[Longevity]], [[Insulin resistance]], [[Ultra-processed food]], [[Mental health]], [[Mediterranean diet]], [[Circadian rhythm]], [[Exercise]], [[Mitochondria]], [[Loneliness]], [[Stress]], [[Saturated fat]], [[Intermittent fasting]], [[Autophagy]], [[Obesity]]
+[[Sleep]], [[Insulin resistance]], [[Longevity]], [[Ultra-processed food]], [[Mental health]], [[Mediterranean diet]], [[Circadian rhythm]], [[Exercise]], [[Loneliness]], [[Mitochondria]], [[Stress]], [[Inflammation]], [[Saturated fat]], [[Social connection]], [[Obesity]]

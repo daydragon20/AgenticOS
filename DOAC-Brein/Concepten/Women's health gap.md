@@ -13,4 +13,4 @@ afleveringen: 1
 - Vrouwen hebben vier keer vaker auto-immuunziekte; de oorzaak is onduidelijk maar waarschijnlijk een combinatie van hormonen, X-chromosoom en een reactiever immuunsysteem plus sociale patronen als niet 'nee' kunnen zeggen en overfunctioneren. — [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]] `1:35:53`
 
 ## Verwant
-[[Sugar]], [[Strength training]], [[Behavior change]], [[Continuous glucose monitor]], [[Heart rate variability]], [[Gut health]], [[Adverse childhood experiences]], [[Endocrine disruptor]], [[Vitamin D]], [[Addiction]], [[Metabolic flexibility]], [[Emotional connection]], [[Sleep]], [[Glutathione]], [[Sexual response]]
+[[Attachment style]], [[Alcohol]], [[Breathwork]], [[Strength training]], [[Cancer risk]], [[Detoxification]], [[Endocrine disruptor]], [[Morning light]], [[Hormone replacement therapy]], [[Behavior change]], [[Testosterone]], [[Trauma]], [[Sugar]], [[Insulin resistance]], [[Codependency]]

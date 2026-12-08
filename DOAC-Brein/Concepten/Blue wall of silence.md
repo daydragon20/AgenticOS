@@ -15,4 +15,4 @@ afleveringen: 1
 - Bij een misdaadplaats nam hij drugs en geld mee door een tas in een vuilnisbak te verstoppen terwijl hij de sergeant afleidde; collega's zagen meestal weg als ze wisten dat het Dowd was. — [[0458 - Corrupt Police Officer I Arrested Drug Dealers, Then Sold Their Drugs! Th]] `31:21`
 
 ## Verwant
-[[Authenticity]], [[Moral disengagement]], [[Parental approval]], [[Addiction]], [[Police]], [[Reintegration]], [[Corruption]], [[Social conformity]], [[Institutionalization]], [[Cognitive dissonance]], [[Incentives]], [[Honesty]], [[Consequences]], [[Motivation]], [[Stress & anxiety]]
+[[Moral disengagement]], [[Incentives]], [[Parental approval]], [[Guilt]], [[Authenticity]], [[Consequences]], [[Optimism bias]], [[Reintegration]], [[Social conformity]], [[Honesty]], [[Stress & anxiety]], [[Cognitive dissonance]], [[Motivation]], [[Institutionalization]], [[Addiction]]

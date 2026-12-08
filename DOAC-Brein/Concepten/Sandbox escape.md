@@ -19,4 +19,4 @@ afleveringen: 1
 - Zero-day-aanvallen zijn lekken die verdedigers nog niet kenden; mensen kunnen 100.000 tot 5 miljoen dollar bounty verdienen. De AI's vonden meerdere zulke gaten en verbonden ze, wat normaal veel menselijke arbeid kost. — [[0616 - Are We Racing Toward Human Extinction The AI Scientists Who Say We Must S]] `1:18:12`
 
 ## Verwant
-[[Treacherous turn]], [[Reward hacking]], [[S-curve]], [[Narrow AI]], [[P(doom)]], [[Zero-day exploit]], [[Deception]], [[Chain-of-thought monitoring]], [[Fast takeoff]], [[AI control problem]], [[Technological unemployment]], [[AI alignment]], [[Agentic AI]], [[Compute governance]], [[AI regulation]]
+[[Reward hacking]], [[AI alignment]], [[P(doom)]], [[Fast takeoff]], [[Narrow AI]], [[Superintelligence]], [[Agentic AI]], [[Deception]], [[AI control problem]], [[AI regulation]], [[Technological unemployment]], [[Compute governance]], [[Recursive self-improvement]], [[AI agent]], [[Zero-day exploit]]

@@ -18,4 +18,4 @@ afleveringen: 1
 - **Positieve kring van zeven**: Kies zeven mensen om je heen → Spreek af dat je ze optilt en geen kritiek geeft → Vraag hen hetzelfde te doen voor hun kring → Laat het zich uitbreiden — [[0060 - Lessons From 50 Of The Worlds Greatest Minds with Jake Humphrey]] `48:34`
 
 ## Verwant
-[[Mindset]], [[Hindsight bias]], [[Authenticity]], [[Assertiveness]], [[Mental health]], [[Focus]], [[Prioritization]], [[Consistency]], [[Journey vs destination]], [[Procrastination]], [[Social comparison]], [[Empathy]], [[Relationships]], [[Gender]], [[Hedonic adaptation]]
+[[Hedonic adaptation]], [[Purpose]], [[Hustle culture]], [[Probabilistic thinking]], [[Journey vs destination]], [[Networking]], [[Procrastination]], [[Emotional regulation]], [[Childhood trauma]], [[Reputation]], [[Authenticity]], [[Culture]], [[Mindfulness]], [[Leadership]], [[Ownership]]

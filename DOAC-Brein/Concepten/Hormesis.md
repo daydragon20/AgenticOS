@@ -1,15 +1,16 @@
 ---
 type: concept
-afleveringen: 4
+afleveringen: 5
 ---
 # Hormesis
 
-*Komt voor in 4 aflevering(en).*
+*Komt voor in 5 aflevering(en).*
 
 ## Hoe gasten het zien
 - Lage tot matige doses stress (sauna, kou, beweging, vasten, plantenstoffen) lokken aanpassing uit waardoor het lichaam sterker wordt. — [[0223 - The No.1 Health Expert The One Food (WE ALL EAT) That's Slowly Hurting Us]]
 - Korte periodieke stress (koude, sauna, HIIT, vasten) maakt cellen weerbaarder, in tegenstelling tot chronische stress. — [[0231 - The Food Doctor The 4 Foods You MUST Avoid If You Want To Be Healthy! - D]]
 - Bewuste, acute stress (kou, vasten, oefening) die het lichaam leert met stress om te gaan. — [[0362 - Wim Hof They’re Lying To You About Disease & Inflammation!]]
+- Beperkte stress (zoals vasten) leidt tot een helende reactie. — [[0507 - Water Fasting Scientist Surprising Link Between Fasting & Cancer! Fasting]]
 
 ## Advies
 - **Gebruik regelmatig sauna.** — Verlaagt bloeddruk, remt ontsteking, geeft een mild cardiovasculair effect en werkt volgens het hormesisprincipe. — [[0223 - The No.1 Health Expert The One Food (WE ALL EAT) That's Slowly Hurting Us]] `57:48`
@@ -23,6 +24,7 @@ afleveringen: 4
 - Stress volledig uit je leven halen was een misstap; als je stress niet bewust stuurt, stuurt iets anders hem. Je moet voorzichtig zijn met het weghalen van natuurlijke stress uit een systeem. — [[0328 - The Muscle Growth Doctor The Anti-Ageing Cure No One Is Talking About!, E]] `2:16:21`
 - Een moderne comfortcultuur (warme auto, warme douche) haalt ongemak uit het leven; wie niet zelf het ongemak opzoekt, wordt er later door verrast en is niet voorbereid. — [[0362 - Wim Hof They’re Lying To You About Disease & Inflammation!]] `09:32`
 - Wie stress zelf opzoekt (kou, vasten, bewuste inspanning) bouwt een buffer; wie niet naar de kou gaat, krijgt de kou toch. Een lichaam dat sterk van binnen is, kan stress beter aan. — [[0362 - Wim Hof They’re Lying To You About Disease & Inflammation!]] `1:01:08`
+- Vasten werkt hormetisch: milde stress leidt tot een helende reactie; atleten verdragen het beter omdat ze ongemak leren duiden. — [[0507 - Water Fasting Scientist Surprising Link Between Fasting & Cancer! Fasting]] `25:56`
 
 ## Verwant
-[[Intermittent fasting]], [[Sleep]], [[Circadian rhythm]], [[Chronic stress]], [[Caffeine]], [[Melatonin]], [[Protein]], [[Insulin resistance]], [[Dementia]], [[Ketogenic diet]], [[Autonomic nervous system]], [[Meditation]], [[Breathwork]], [[Carbon dioxide]], [[Cholesterol]]
+[[Intermittent fasting]], [[Insulin resistance]], [[Autonomic nervous system]], [[Dopamine]], [[Visceral fat]], [[Protein]], [[Chronic stress]], [[Gut microbiome]], [[Ultra-processed food]], [[Melatonin]], [[Circadian rhythm]], [[Dementia]], [[Sleep]], [[Ketogenic diet]], [[Caffeine]]

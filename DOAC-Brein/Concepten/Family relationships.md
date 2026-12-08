@@ -19,4 +19,4 @@ afleveringen: 1
 - Bij de gedachte aan sterven besefte hij dat hij jaren had verspild aan wrok en trots en aan het niet verbinden met mensen die van hem houden; het leven is te kort daarvoor. — [[0347 - Russ Cook (Hardest Geezer) I Haven't Told The Whole Truth About Africa!,]] `1:27:26`
 
 ## Verwant
-[[Gratitude]], [[Mental health]], [[Sense of progress]], [[Routine]], [[Compromise]], [[Risk taking]], [[Safety]], [[Emotional suppression]], [[Responsibility]], [[Relationships]], [[Gambling addiction]], [[Regret]], [[Networking]], [[Verslaving]], [[Avoidant attachment]]
+[[Responsibility]], [[Rock bottom]], [[Risk taking]], [[Role model]], [[Purpose]], [[Networking]], [[Gratitude]], [[Normality]], [[Emotional suppression]], [[Fame]], [[Leadership]], [[Gambling addiction]], [[Ultra running]], [[Teamwork]], [[Regret]]

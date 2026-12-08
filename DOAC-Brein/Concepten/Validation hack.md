@@ -27,4 +27,4 @@ afleveringen: 1
 - **Netflix' cd-post test**: Kies de kernaanname (kan de Amerikaanse post films bezorgen?). → Koop een cd met dezelfde maat en gewicht als een dvd. → Stop hem in een envelop, adresseer, postzegel erop en post. → Controleer de volgende ochtend of de cd onbeschadigd aankwam in minder dan 24 uur. — [[0372 - Former Netflix CEO “They're Lying To You About Hard Work!” Building a $27]] `15:05`
 
 ## Verwant
-[[Founder-CEO transition]], [[Empathy]], [[Subscription model]], [[Product-market fit]], [[Sunk cost fallacy]], [[Timing]], [[Customer acquisition cost]], [[Direct response marketing]], [[Layoffs]], [[Experimentation]], [[Ego]], [[Marriage]], [[Work-life balance]], [[Loss aversion]], [[Happiness]]
+[[Creativity]], [[Experimentation]], [[Company culture]], [[Layoffs]], [[Subscription model]], [[Marriage]], [[Mentorship]], [[Work-life balance]], [[Innovator's dilemma]], [[Ego]], [[Sunk cost fallacy]], [[Loss aversion]], [[Peak-end rule]], [[Founder-CEO transition]], [[Product-market fit]]

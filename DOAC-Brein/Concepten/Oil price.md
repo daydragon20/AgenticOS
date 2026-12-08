@@ -15,4 +15,4 @@ afleveringen: 1
 - Uygur: de olieprijs is een wereldprijs in dollars; Amerikaanse 'energie-onafhankelijkheid' beschermt de burger dus niet, omdat Exxon en Chevron hun olie overal verkopen. ⚠️ — [[0584 - EMERGENCY DEBATE The Economy Is About To Collapse! The 2026 AI Crisis Nob]] `1:23:40`
 
 ## Verwant
-[[Drone warfare]], [[Lobbying]], [[Unemployment]], [[Campaign finance]], [[Robotics]], [[Wealth tax]], [[Geopolitics]], [[Middle-out economics]], [[Income inequality]], [[Interregnum]], [[Capitalism]], [[Universal basic income]], [[Strait of Hormuz]], [[Creative destruction]], [[Artificial intelligence]]
+[[Humanoid robot]], [[Consumer demand]], [[Energy grid]], [[Middle-out economics]], [[Universal basic income]], [[Mixed economy]], [[Campaign finance]], [[Populism]], [[Income inequality]], [[Interregnum]], [[Hiring]], [[Strait of Hormuz]], [[Capitalism]], [[Geopolitics]], [[Trickle-down economics]]

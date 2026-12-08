@@ -29,4 +29,4 @@ afleveringen: 1
 - **Letten op jij, ik en wij**: Blijf jezelf en laat niets je daarvan afhouden. → Geef je partner ruimte om zichzelf te zijn en let op hoe zij verandert. → Bespreek verandering als nodig. → Besteed bewust aandacht aan het wij; 'water de plant'. — [[0398 - The Divorce Expert Slippage Is Tearing Marriages Apart! If Kids Are Your]] `2:32:50`
 
 ## Verwant
-[[Substance use]], [[Hospice care]], [[Social comparison]], [[Alimony]], [[Identity]], [[Infidelity]], [[Gaslighting]], [[Communication]], [[Divorce]], [[Memento mori]], [[Wealth structuring]], [[Parenting]], [[Wedding]], [[Marriage]], [[Child support]]
+[[Acceptance]], [[Marriage]], [[Child support]], [[Uncertainty]], [[Wedding]], [[Substance use]], [[Social comparison]], [[Parenting]], [[Alimony]], [[Gaslighting]], [[Hospice care]], [[Grief]], [[Identity]], [[Wealth structuring]], [[Communication]]

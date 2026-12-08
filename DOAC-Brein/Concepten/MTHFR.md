@@ -24,4 +24,4 @@ afleveringen: 3
 - Vijf genen om te laten testen: MTHFR, MTR, MTRR, AHCY en COMT. — [[0344 - World No. 1 Biohacking Expert I Tested 100,000 People's DNA. This Diet Wi]] `14:33`
 
 ## Verwant
-[[Homocysteine]], [[Insulin resistance]], [[Breathwork]], [[Sleep]], [[ADHD]], [[Vitamin D3]], [[COMT]], [[Circadian rhythm]], [[Vitamin B12]], [[Grounding]], [[Cortisol]], [[Catecholamine]], [[Methylation]], [[Folic acid]], [[Methylfolate]]
+[[Breathwork]], [[Insulin resistance]], [[Homocysteine]], [[ADHD]], [[COMT]], [[Methylation]], [[Catecholamine]], [[Grounding]], [[Cortisol]], [[Sleep]], [[Vitamin D3]], [[Vitamin B12]], [[Circadian rhythm]], [[Mortality science]], [[Serotonin]]

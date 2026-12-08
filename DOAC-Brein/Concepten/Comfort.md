@@ -1,14 +1,15 @@
 ---
 type: concept
-afleveringen: 2
+afleveringen: 3
 ---
 # Comfort
 
-*Komt voor in 2 aflevering(en).*
+*Komt voor in 3 aflevering(en).*
 
 ## Hoe gasten het zien
 - Het najagen van comfort versnelt veroudering; stress zoals warmte, kou en gewicht versterkt het lichaam. — [[0225 - The Man Who Predicts How Long You Have Left To Live (To The Nearest Month]]
 - Vermogen je comfortabel te voelen in een gesprek; belangrijkste vergelijkingspunt met anderen. — [[0421 - The Leading Body Language & Behaviour Expert Manipulation Tricks The Mili]]
+- Comfort is een kortetermijnvriend en langetermijnvijand; keuzes voor het gemak nu leveren later moeite op. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]]
 
 ## Advies
 - **Leer ongemak accepteren in plaats van comfort te zoeken.** — Wie kalm blijft bij fysiek ongemak laat zich minder door een nare boodschap uit zijn stemming halen. — [[0225 - The Man Who Predicts How Long You Have Left To Live (To The Nearest Month]] `1:20:06`
@@ -19,6 +20,7 @@ afleveringen: 2
 - Mensen zoeken vaardigheden (scripts, technieken) terwijl hun echte probleem comfort of autoriteit is; een perfect script werkt niet als je je niet comfortabel voelt, net zoals een checklist je geen piloot maakt. — [[0421 - The Leading Body Language & Behaviour Expert Manipulation Tricks The Mili]] `07:16`
 - Het brein is bedraad om te concurreren; je kunt dat niet uitzetten maar wel richten op comfort: wie comfortabeler is in een gesprek wint er meer. — [[0421 - The Leading Body Language & Behaviour Expert Manipulation Tricks The Mili]] `08:50`
 - Angst versnelt het lichaam; snelle, schokkerige bewegingen zijn vooral angst of stress, trage bewegingen signaleren comfort. — [[0421 - The Leading Body Language & Behaviour Expert Manipulation Tricks The Mili]] `09:50`
+- Comfort is een kortetermijnvriend en langetermijnvijand; Steven noemt dat we in een comfortcrisis leven met ziekten die daaruit voortkomen. Hard doen vandaag levert vaak makkelijker morgen op, zoals confrontatie vermijden Stevens vader duur kwam te staan. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `58:28`
 
 ## Verwant
-[[Folic acid]], [[Sleep]], [[Methylfolate]], [[ADHD]], [[Vitamin D3]], [[COMT]], [[Fasting]], [[Circadian rhythm]], [[Gut motility]], [[Emotional regulation]], [[First light]], [[Mortality science]], [[Oxygen therapy]], [[Serotonin]], [[Modifiable risk factor]]
+[[Habit]], [[Communication]], [[Mortality science]], [[Breathwork]], [[Serotonin]], [[Hypoxia]], [[Superhuman protocol]], [[Cold exposure]], [[Triglycerides]], [[MTHFR]], [[Insulin resistance]], [[Emotional regulation]], [[ADHD]], [[COMT]], [[Methylfolate]]

@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 48
+afleveringen: 49
 ---
 # Motivation
 
-*Komt voor in 48 aflevering(en).*
+*Komt voor in 49 aflevering(en).*
 
 ## Hoe gasten het zien
 - Volgens Steven valt motivatie weg als de reden extern en tijdgebonden is. Hij herdefinieert zijn eigen verlies van motivatie als een doel- en zingevingsprobleem. — [[0056 - Why We're Getting More Depressed, Anxious and Lonely]]
@@ -155,6 +155,7 @@ afleveringen: 48
 - Zijn vader zei dat hij niet hard genoeg zou zijn omdat hij uit een beschermd, welvarend milieu kwam; Eubank geeft hem gelijk dat kinderen uit armoede meer honger hebben, omdat ze geen andere deuren hebben. Hij koos zelf bewust de moeilijkste deur ondanks alle alternatieven. — [[0468 - Chris Eubank Jr I Was Paid $ For The Fight! The Night Before, My Dad Fina]] `1:37:34`
 - De scepsis van zijn vader werkte als een chip op de schouder en dreef hem om hem te bewijzen dat hij ongelijk had; hij vraagt zich af of dat bluf was om hem harder te laten werken. — [[0468 - Chris Eubank Jr I Was Paid $ For The Fight! The Night Before, My Dad Fina]] `1:40:40`
 - Hij is gedreven, niet gesleept: zijn onzekerheid als kind in een overwegend witte omgeving vormde een wilskracht om zichzelf te bewijzen. Hij vindt dyslexie een superkracht. — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `01:41:31`
+- Motivatie is het tegengestelde van deprivatie: hoe meer iemand mist, hoe sterker de drang; vraag naar eerdere pijn en pogingen om dat bewust te maken. — [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]] `01:32:59`
 - De poster 'Poverty sucks' hing in elk huis van Cuban; de drijfveer was armoede ontlopen. Hij schreef soms 25-26 uur achter elkaar software en leerde alles zelf. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]] `01:13:30`
 - Motieven om te verraden: in ±90% van de gevallen geld; verder ideologie, spanning, wraak (gepasseerd voor promotie) en de wens een legacy na te laten. — [[0633 - How Did Jensen Huang Fall For A Chinese Spy]] `1:02:54`
 - Een Russische diplomaat verdiende volgens het gesprek ±100 dollar per maand; Alya kreeg zelf ongeveer 100 dollar per maand en werd gemotiveerd door patriottisme en het idee dat sterven op missie een eer is. ⚠️ — [[0633 - How Did Jensen Huang Fall For A Chinese Spy]] `33:48`
@@ -167,4 +168,4 @@ afleveringen: 48
 - **Doel kiezen bij onzekerheid**: Neem eigenaarschap: erken dat jouw gedrag je situatie heeft veroorzaakt. → Stel jezelf de 'shower thought'-vraag: wat wil ik echt, zonder wat anderen vinden? → Kies iets dat genoeg vakjes afvinkt, geen perfect idee. → Begin meteen; een 80%-oplossing nu is beter dan 100% morgen. → Leer van wat mislukt en pas aan. — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]] `32:05`
 
 ## Verwant
-[[Resilience]], [[Happiness]], [[Parenting]], [[Anxiety]], [[Communication]], [[Self-awareness]], [[Mental health]], [[Leadership]], [[Exercise]], [[Trauma]], [[Relationships]], [[Entrepreneurship]], [[Purpose]], [[Gratitude]], [[Social media]]
+[[Resilience]], [[Communication]], [[Happiness]], [[Parenting]], [[Anxiety]], [[Self-awareness]], [[Leadership]], [[Mental health]], [[Entrepreneurship]], [[Trauma]], [[Exercise]], [[Relationships]], [[Purpose]], [[Gratitude]], [[Social media]]

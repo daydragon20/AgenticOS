@@ -21,4 +21,4 @@ afleveringen: 2
 - Onderhandelen over de rente op je schuld kan: bel de maatschappij met je aflossingsplan en vraag om een lagere rente. — [[0495 - Finance Expert The Truth About Buying a House and How Her 652015 Rule Bui]] `1:38:18`
 
 ## Verwant
-[[Lifestyle inflation]], [[Authenticity]], [[Mental health]], [[Independence]], [[Therapy]], [[Startup valuation]], [[Product-market fit]], [[Conflict resolution]], [[Overdelivery]], [[Team building]], [[Suicide]], [[Product development]], [[Trust]], [[Financial literacy]], [[Role model]]
+[[Lifestyle inflation]], [[Comfort zone]], [[Role model]], [[Team building]], [[Trust]], [[Avoidance]], [[Authenticity]], [[Overdelivery]], [[Opportunity]], [[Startup valuation]], [[Independence]], [[Financial literacy]], [[Grief]], [[Therapy]], [[EISSEIS]]

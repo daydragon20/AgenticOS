@@ -16,4 +16,4 @@ afleveringen: 1
 - Warm worden (sauna, bad, intensieve oefening) wekt heat shock proteins op, goed voor hersenen en immuunsysteem; ze noemt ongeveer 40% minder longontsteking als effect. ⚠️ — [[0365 - The Ozempic Expert Ozempic Transforms Your Gut Microbiome! People Are Bei]] `1:48:17`
 
 ## Verwant
-[[Strength training]], [[Addiction]], [[Fertility]], [[Neuroinflammation]], [[Food noise]], [[Circadian rhythm]], [[Compounding pharmacy]], [[Gut microbiome]], [[Peptide]], [[Microdosing]], [[Metabolic dysfunction]], [[Leptin resistance]], [[Risk-reward ratio]], [[GLP-1]], [[Semaglutide]]
+[[Dopamine]], [[Sarcopenia]], [[Strength training]], [[Food noise]], [[Microdosing]], [[Compounding pharmacy]], [[Epigenetics]], [[Metabolic dysfunction]], [[Insulin resistance]], [[Protein]], [[Bioidentical hormone replacement]], [[Gut microbiome]], [[Leptin resistance]], [[Neuroinflammation]], [[Risk-reward ratio]]

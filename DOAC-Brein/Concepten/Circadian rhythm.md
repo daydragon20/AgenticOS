@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 29
+afleveringen: 31
 ---
 # Circadian rhythm
 
-*Komt voor in 29 aflevering(en).*
+*Komt voor in 31 aflevering(en).*
 
 ## Hoe gasten het zien
 - Lichaamsklokken in elke cel houden van regelmaat en het licht-donkerritme. — [[0065 - The Secret To A Good Nights Sleep with Stephanie Romiszewski]]
@@ -29,6 +29,7 @@ afleveringen: 29
 - Vrouwelijke melatoninepiek rond 21:00 versus 22-23 uur bij mannen; eetmoment en lichtwek bepalen uitlijning. — [[0426 - The Exercise & Nutrition Scientist The Truth About Exercising On Your Per]]
 - Het lichaamsritme wordt geregeld door lichtgevoelige cellen in het netvlies; schermlicht 's avonds verstoort het. — [[0462 - Top Neuroscientist Anxiety Is A Predictive Error In The Brain! Heres The]]
 - De interne klok die via de ogen door licht wordt afgesteld; licht 's avonds vertraagt hem. — [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]]
+- Dag-nachtritme dat door voedselinname, licht en donker wordt afgesteld; vasten of nuchter trainen kan het bij vrouwen verschuiven. — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]]
 - Reizen over tijdzones en nachtwerk verstoren het ritme; Candow merkt minder jetlag met een hoge creatinedosis. — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]]
 - Interne klok; vitamine D-receptoren zitten in klok-kernen; mensen zijn volgens de gast dagdieren. — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]]
 - Het interne tijdsysteem dat reageert op licht, beweging, voeding en prikkels; licht in de ochtend en overdag zet de klok en beschermt tegen avondlicht. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]]
@@ -72,6 +73,7 @@ afleveringen: 29
 - **Pak morgenlicht en natuur.** — Helpt circadiaan ritme, slaap, melatonine en stemming; natuur reguleert het zenuwstelsel. — [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]] `1:54:03`
 - **Geen schermen meer na ongeveer 19:00-20:00.** — Schermlicht verstoort het circadiane ritme, wat diepe slaap, opruiming van toxines en consolidatie van leren schaadt. — [[0462 - Top Neuroscientist Anxiety Is A Predictive Error In The Brain! Heres The]] `1:26:41`
 - **Gebruik 's ochtends een SAD-lamp als je weinig daglicht krijgt.** — Stelt de klok bij en vermindert depressie bij hoge breedtegraden. — [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]] `1:12:29`
+- **Eet ontbijt en vermijd nuchter trainen of vasten tot de middag als vrouw.** — Vasten verhoogt cortisol en ghreline, verstoort het circadiane ritme en de hormoonpulsen en leidt tot meer trek in koolhydraten en slechtere slaap. — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]] `45:36`
 - **Verhoog je creatinedosis tijdelijk (ongeveer 20 g) tijdens periodes van zware metabolische stress, zoals slaaptekort of lange reizen.** — Een gestrest brein heeft een hogere behoefte dan een uitgerust brein; studies tonen betere cognitie bij slaaptekort. — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `29:24`
 - **Zorg voor ochtend- en daglicht om je klok te zetten.** — Dat beschermt tegen schade van avondlicht en start de slaapdruk. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `23:49`
 - **Gebruik melatonine alleen om je klok te verschuiven (reizen, jetlag).** — Het verschuift het circadiane ritme; hoge doses geven sufheid en een overdosering de volgende dag. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `30:33`
@@ -142,6 +144,7 @@ afleveringen: 29
 - Een SAD-lamp van 10.000 lux zet de klok en vermindert depressie via een hersengebied (perihabenulaire nucleus), maar vervangt de mitochondriale effecten van zon niet. — [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]] `1:10:27`
 - We leven met donkere dagen en heldere nachten (studie 'dark days and bright nights' gekoppeld aan hogere sterfte); het zou omgekeerd moeten. — [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]] `1:14:02`
 - Licht 's avonds doet twee dingen: het remt melatonine uit de pijnappelklier en het verschuift de klok zodat je pas veel later slaperig wordt. — [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]] `1:15:06`
+- Laat eten is slechter: 's avonds maakt het lichaam melatonine, en melatonine remt insulineproductie, waardoor de glucoseregulatie verslechtert. Studies (en Satchin Panda's circadiane app) laten zien dat mensen beter slapen als ze minstens 3 uur voor bedtijd stoppen met eten. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `2:03:22`
 - Chronotypes (vroege vogel/nachtuil) zijn volgens haar niet louter genetisch: patienten, ook nachtwerkers, keerden na behandeling terug naar slapen van 22:00 tot 6:00. Mensen zijn dagjagers en kunnen met normale hersenchemie niet goed 's nachts werken. ⚠️ — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]] `21:52`
 - Neuroloog Walter Stumpf toonde vitamine D-receptoren aan in de hersenstamkernen die verlamming en de biologische klok regelen. — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]] `35:49`
 - De wereld is fysiek lichter geworden (NASA-satellietgegevens, skyglow) en steden zijn veel luider; sommige studies koppelen stadsleven aan 20+% meer angst en depressie. Licht in de ochtend en overdag beschermt tegen avondlicht en zet de slaapdruk in gang. ⚠️ — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `22:17`
@@ -168,4 +171,4 @@ afleveringen: 29
 - **Huberman's dagelijkse volgorde**: 10 ademhalingen meditatie bij het wakker worden → Plassen en water drinken (16 tot 32 oz) → Zonlicht of daglicht binnen het eerste uur → Beweging/wandeling en cafeïne → Training in de eerste 3 tot 4 uur → Daglicht in de late middag → Dim lichten 's avonds, laatste 30 minuten geen schermen → Donkere, koele slaapkamer — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `1:58:33`
 
 ## Verwant
-[[Sleep]], [[Caffeine]], [[Vitamin D]], [[Cortisol]], [[Insulin resistance]], [[Melatonin]], [[Protein]], [[Longevity]], [[Stress]], [[Dopamine]], [[Chronotype]], [[Gut microbiome]], [[Alcohol]], [[REM sleep]], [[Sleep hygiene]]
+[[Sleep]], [[Insulin resistance]], [[Vitamin D]], [[Cortisol]], [[Caffeine]], [[Protein]], [[Melatonin]], [[Longevity]], [[Stress]], [[Dopamine]], [[Alcohol]], [[Inflammation]], [[Chronotype]], [[Depression]], [[Neuroplasticity]]

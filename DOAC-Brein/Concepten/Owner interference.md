@@ -16,4 +16,4 @@ afleveringen: 1
 - Eigenaren die zelf spelers kiezen komen vaak voor in modern voetbal; Moyes weigerde dit en volgt liever zijn eigen proces, ook als het soms fout is, zolang het proces correct is. — [[0213 - David Moyes Reveals The Truth About Managing The Worlds Greatest Teams]] `32:33`
 
 ## Verwant
-[[Team vs individual]], [[Effort]], [[Longevity]], [[Relationships]], [[Public criticism]], [[Planning]], [[Reputation]], [[Praise]], [[Delivering bad news]], [[Decision making]], [[Work-life balance]], [[Team culture]], [[Winning habit]], [[Hiring]], [[Career]]
+[[Effort]], [[Delivering bad news]], [[Career]], [[Public criticism]], [[Gut feeling]], [[Succession]], [[Planning]], [[Reputation]], [[Leadership]], [[Praise]], [[Work-life balance]], [[Longevity]], [[Hiring]], [[Discipline]], [[Organizational culture]]

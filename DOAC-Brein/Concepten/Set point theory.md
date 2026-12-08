@@ -13,4 +13,4 @@ afleveringen: 1
 - Set point-theorie: je lichaam verdedigt een gewicht zoals een temperatuur; als je aankomt gaat het set point omhoog en verzet je lichaam zich bij afvallen (trager metabolisme, meer trek in zoet/zout, minder energie). Evolutionair logisch vanwege hongersnood. Mogelijk resetten de middelen dit set point. — [[0346 - Ozempic Expert Ozempic Increases This Disease By A Factor Of 9! They're L]] `35:03`
 
 ## Verwant
-[[Gut health]], [[Comfort eating]], [[Addiction]], [[Adverse childhood experiences]], [[Yo-yo dieting]], [[Diet culture]], [[Longevity]], [[Pancreatitis]], [[Muscle mass]], [[Unknown unknowns]], [[Addiction transfer]], [[Stigma]], [[Trauma]], [[Exercise]], [[Public health policy]]
+[[Sarcopenia]], [[Addiction transfer]], [[Reward system]], [[Trauma]], [[Muscle mass]], [[Adverse childhood experiences]], [[Bariatric surgery]], [[Suicide risk]], [[Obesity]], [[Diet culture]], [[Ultra-processed food]], [[Pancreatitis]], [[Longevity]], [[Obesogenic environment]], [[Nutrition]]

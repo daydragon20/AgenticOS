@@ -13,4 +13,4 @@ afleveringen: 1
 - Na een hoge dosis ervoer hij ego-oplossing: hij zag zichzelf exploderen in blauwe Post-its en versmolt zonder subject-object met een Bach-celloluit; het was bij hem niet bedreigend maar kalm. — [[0158 - Michael Pollan How To Change Your Mind]] `35:06`
 
 ## Verwant
-[[Gratitude]], [[Mental health]], [[Addiction]], [[Social change]], [[Sleep]], [[Curiosity]], [[Habit]], [[Rumination]], [[Circadian rhythm]], [[Psilocybin]], [[Meditation]], [[Consciousness]], [[Anxiety]], [[Depression]], [[Default mode network]]
+[[Psychedelics]], [[Breathwork]], [[Default mode network]], [[Habit]], [[Depression]], [[Neuroplasticity]], [[Immersive journalism]], [[Gratitude]], [[Awe]], [[Meditation]], [[Spirituality]], [[Placebo effect]], [[Curiosity]], [[Adenosine]], [[Anxiety]]

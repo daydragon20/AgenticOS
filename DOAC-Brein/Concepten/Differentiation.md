@@ -21,4 +21,4 @@ afleveringen: 1
 - Als de gebruikelijke route dichtzit (radio wilde zijn plaat niet draaien), zoek een andere route om het systeem te dwingen, zoals de hitlijst. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `1:01:13`
 
 ## Verwant
-[[Authenticity]], [[Persistence]], [[Television]], [[Mental health]], [[Negotiation]], [[Debt]], [[Sleep]], [[Music industry]], [[Curiosity]], [[Risk]], [[Therapy]], [[Legacy]], [[Responsibility]], [[Intellectual property]], [[Social media]]
+[[Responsibility]], [[Creativity]], [[Depression]], [[Television]], [[Persuasion]], [[Courage]], [[Rehabilitation]], [[Negotiation]], [[Sunk cost]], [[Authenticity]], [[Fame]], [[Workaholism]], [[Curiosity]], [[Mentorship]], [[Teamwork]]

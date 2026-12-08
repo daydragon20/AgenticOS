@@ -15,4 +15,4 @@ afleveringen: 2
 - Alignment is volgens hem een wetenschappelijk probleem, geen magie: agents hebben doelen in hun neurale netwerk die we niet kunnen zien. Als we ze zouden kunnen reverse-engineeren kunnen we motivaties sturen naar menselijke autonomie, maar we weten nu niet hoe. — [[0622 - AI Whistleblower We Haven't Trained Them To Be Good Or Ethical!]] `1:19:30`
 
 ## Verwant
-[[Existential risk]], [[AI alignment]], [[Recursive self-improvement]], [[Superintelligence]], [[Rationalization]], [[Transparency]], [[AGI]], [[Safety case]], [[Lie detection]], [[AI 2040 Plan A]], [[Race dynamics]], [[Reinforcement learning]], [[Loss of control]], [[AI 2027]], [[Pre-training]]
+[[AI alignment]], [[Superintelligence]], [[Existential risk]], [[Recursive self-improvement]], [[AI 2040 Plan A]], [[Intelligence explosion]], [[Neural network]], [[Pre-training]], [[Race dynamics]], [[Citizens dividend]], [[AGI]], [[Reinforcement learning]], [[Loss of control]], [[Rationalization]], [[Inference]]

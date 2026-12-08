@@ -17,4 +17,4 @@ afleveringen: 1
 - Brain drain: zelfs een telefoon die dichtbij ligt maar niet gebruikt wordt kost hersenkracht door het distractiepotentieel. — [[0316 - The Mental Health Doctor “Sitting Is Increasing Your Anxiety!”, Your Phon]] `1:43:35`
 
 ## Verwant
-[[Doomscrolling]], [[Toxic resilience]], [[Multitasking]], [[Microbiome]], [[Delayed stress reaction]], [[Resilience rule of two]], [[Sleep]], [[Parasympathetic nervous system]], [[Media diet]], [[Brain drain]], [[Amygdala]], [[Atypical burnout]], [[HPA axis]], [[Therapeutic presence]], [[Gut-brain axis]]
+[[Toxic resilience]], [[Time blocking]], [[Hustle culture]], [[Expressive writing]], [[Exercise]], [[Diaphragmatic breathing]], [[Resilience rule of two]], [[Delayed stress reaction]], [[Media diet]], [[MOST goal]], [[Loneliness]], [[Emotional eating]], [[Doomscrolling]], [[Amygdala]], [[Microbiome]]

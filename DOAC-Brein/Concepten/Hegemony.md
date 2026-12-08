@@ -15,4 +15,4 @@ afleveringen: 1
 - De hele petrodollar-orde rust op twee dingen: de dollar als reservemunt en het aura van onoverwinnelijkheid van het Amerikaanse leger. Daarom kan een leider zich volgens Jiang geen halve maatregelen of een terugtocht permitteren, want dat toont zwakte. ⚠️ — [[0615 - Professor Jiang Three Predictions On the Collapse of the World Order]] `48:12`
 
 ## Verwant
-[[Globalization]], [[Geopolitics]], [[Pax Americana]], [[Insurance]], [[Surveillance]], [[Water scarcity]], [[Migration]], [[Bronze Age collapse]], [[Faith]], [[Power and empathy]], [[Petrodollar]], [[Trauma]], [[Parenting]], [[Artificial intelligence]], [[Choke point]]
+[[Bronze Age collapse]], [[Choke point]], [[Surveillance]], [[Trauma]], [[Supply chain]], [[Semiconductor]], [[Petrodollar]], [[Insurance]], [[Water scarcity]], [[Specialization]], [[Parenting]], [[Game theory]], [[Demographics]], [[Power and empathy]], [[Faith]]

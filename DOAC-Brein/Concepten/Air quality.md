@@ -22,4 +22,4 @@ afleveringen: 3
 - Te veel CO2 in slecht geventileerde ruimtes schaadt prestatie; een raam op een kier verlaagt het snel (Joseph Allen, Harvard). — [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]] `1:38:28`
 
 ## Verwant
-[[Sleep]], [[Longevity]], [[Authenticity]], [[Online abuse]], [[Ambition]], [[Police reform]], [[Mental fitness]], [[Emotion vs logic]], [[Collective responsibility]], [[Remote work]], [[Communication]], [[Regret]], [[Terrorism response]], [[Exercise]], [[Public health approach to crime]]
+[[Longevity]], [[Sleep]], [[Mental fitness]], [[Work ethic]], [[Role model]], [[Remote work]], [[Online abuse]], [[Depression]], [[Authenticity]], [[Terrorism response]], [[Leadership]], [[Islamophobia]], [[Work-life balance]], [[Ambition]], [[Regret]]

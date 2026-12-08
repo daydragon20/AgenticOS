@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 9
+afleveringen: 10
 ---
 # Cryptocurrency
 
-*Komt voor in 9 aflevering(en).*
+*Komt voor in 10 aflevering(en).*
 
 ## Hoe gasten het zien
 - Volgens Liam bubbel waarin slecht product wordt weggespoeld; echte toepassingen blijven (Ripple, Ethereum). — [[0083 - Liam Payne Opens Up About His Darkest Moments, Failed Relationships & Ent]]
@@ -13,6 +13,7 @@ afleveringen: 9
 - Alleen een klein, bewust risicodeel (1-5%) van een goed gespreide portefeuille. — [[0265 - The Money Expert Do Not Buy A House!... The 10 Ways To Make REAL Money! R]]
 - Schaarse digitale activa zoals bitcoin (max 21 miljoen) en ethereum als wereldwijd toegankelijke belegging. — [[0423 - The Top 7 Money Making Hacks For 2025 That Are PROVEN To Work! Do Not Buy]]
 - Inspirerend maar vooral een joke, volgens de gast; transformerende technologie levert zelden veel geld op voor beleggers. — [[0465 - The Savings Expert They're Lying To You About Buying A House! Tariffs Are]]
+- Breed gebruikt voor Bitcoin, Ethereum, Solana en Sui, met staking, leningen en digitale kunst; Pal ziet het als de nieuwe rails van het internet. — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]]
 - Volgens Grantham geen waardeopslag, geen betaalmiddel, alleen een speculatiemiddel. — [[0592 - Billionaire's WARNING I'm SELLING. The Crash Is Already Here!]]
 - Volgens Eisman geen waarde als hedge omdat het meebeweegt met risicovolle aandelen. — [[0635 - Financial Crash Expert Biggest Money Mistake You'll Make, Everyone Gets T]]
 
@@ -45,6 +46,9 @@ afleveringen: 9
 - Als alle opties slecht lijken, worden mensen risicozoekend (Kahneman), wat verklaart waarom sommigen op get-rich-quick, crypto of meme coins stappen; vaak ligt een gebrek aan vertrouwen in een stabiel loon eronder. — [[0465 - The Savings Expert They're Lying To You About Buying A House! Tariffs Are]] `1:01:53`
 - Crypto: inspirerend, maar 99% is een grap; revolutionaire technologie levert beleggers zelden veel op (spoorwegen: de meeste beleggers verloren alles; 2.000 autobedrijven in de VS, 1.997 failliet). ⚠️ — [[0465 - The Savings Expert They're Lying To You About Buying A House! Tariffs Are]] `1:05:58`
 - Goud is een eeuwenoude waardebewaarder maar viel ook 90% en bleef 20 jaar laag; waardebewaring zegt niets over prijs op korte termijn. — [[0465 - The Savings Expert They're Lying To You About Buying A House! Tariffs Are]] `1:09:36`
+- Pal beveelt de NASDAQ 100 aan, die volgens hem 18 procent per jaar compound, en 70 procent NASDAQ plus 30 procent crypto om 100.000 in 5,5 tot 6 jaar te halen. ⚠️ — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]] `42:00`
+- Pal ziet crypto als de snelste adoptie van een technologie na AI en zegt dat alleen de NASDAQ en crypto de geldontwaarding verslaan; hij stelt dat AI-agents betaald moeten worden via crypto-rails zoals stablecoins. ⚠️ — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]] `48:45`
+- Staken van Ethereum geeft ongeveer 4 procent per jaar rente, maar het risico zit in de prijs van het token en in duurmismatches bij staking-bedrijven; een lening tegen crypto kan binnen minuten maar vergroot het liquidatierisico. ⚠️ — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]] `1:21:25`
 - Crypto faciliteert volgens Grantham vrijwel alleen criminelen, is geen stabiele waardeopslag (120 naar 60), geen praktisch betaalmiddel; het is vooral een speculatiemiddel dat op lange termijn naar nul gaat. ⚠️ — [[0592 - Billionaire's WARNING I'm SELLING. The Crash Is Already Here!]] `1:03:16`
 - Een crypto-hedge-thesis klopt niet: crypto zou stijgen als inflatie hoog is en Nasdaq daalt, maar beweegt gelijk met Nvidia en de Nasdaq; dus het is 'speculeren over speculeren'. Stablecoins kunnen wel nut hebben in betalingen. ⚠️ — [[0635 - Financial Crash Expert Biggest Money Mistake You'll Make, Everyone Gets T]] `01:01:22`
 
@@ -53,4 +57,4 @@ afleveringen: 9
 - **Crypto starten en bewaren**: Open een account bij een grote beurs of via je bank → Koop klein en ervaar de koersschommelingen → Zet langetermijnbedragen op een hardware-wallet → Bewaar de 24-woorden seed phrase op papier op meerdere plekken — [[0423 - The Top 7 Money Making Hacks For 2025 That Are PROVEN To Work! Do Not Buy]] `1:04:27`
 
 ## Verwant
-[[Parenting]], [[Happiness]], [[Compound interest]], [[Index fund]], [[Artificial intelligence]], [[Relationships]], [[Burnout]], [[Entrepreneurship]], [[Resilience]], [[Real estate]], [[Mental health]], [[Investing]], [[Social media]], [[Intrinsic motivation]], [[Loneliness]]
+[[Compound interest]], [[Index fund]], [[Artificial intelligence]], [[Parenting]], [[Happiness]], [[Real estate]], [[Burnout]], [[Relationships]], [[Entrepreneurship]], [[Resilience]], [[Inflation]], [[Dollar cost averaging]], [[Leverage]], [[Diversification]], [[Purpose]]

@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 9
+afleveringen: 11
 ---
 # Resistance training
 
-*Komt voor in 9 aflevering(en).*
+*Komt voor in 11 aflevering(en).*
 
 ## Hoe gasten het zien
 - Krachttraining die levenslang volgehouden moet worden voor behoud van spiermassa en onafhankelijkheid. — [[0218 - The Weight Loss Scientist You've Been LIED To About Calories, Dieting & L]]
@@ -15,6 +15,7 @@ afleveringen: 9
 - Krachttraining met gewichten voor spieropbouw, gezondheid en longevity. — [[0384 - The Muscle Building Expert “Creatine Loading Is a Waste Of Time!”, They’r]]
 - Bewegen tegen weerstand (gewichten, lichaamsgewicht, banden); volgens Lyon door niets anders te vervangen voor spierbehoud. — [[0388 - The Anti-Obesity Doctor If You Don't Exercise, This Is What's Happening T]]
 - Krachttraining als belangrijkste instrument voor lichaamssamenstelling, botdichtheid en insulinegevoeligheid, ook in perimenopauze. — [[0426 - The Exercise & Nutrition Scientist The Truth About Exercising On Your Per]]
+- Krachttraining om spier te behouden tijdens afvallen en spier te winnen. — [[0505 - Fat Burning Expert The Real Reason You Can’t Lose Weight! PCOS, Menopause]]
 - Krachttraining: het enige trainingstype dat spiermassa goed behoudt en die met leeftijd afneemt; 2 dagen per week is in principe genoeg. — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]]
 
 ## Advies
@@ -34,6 +35,7 @@ afleveringen: 9
 - **Pas training aan op hoe je je voelt (fysiek en mentaal 1-10) en plan je cyclus mee.** — Voorkomt zelfkritiek en overbelasting. — [[0426 - The Exercise & Nutrition Scientist The Truth About Exercising On Your Per]] `1:18:17`
 - **Train in de overgang met intensiteit en kracht, met weinig volume.** — Hormonen leveren geen aanpassing meer; intensiteit verbetert insulinegevoeligheid en voorkomt visceraal vet. — [[0426 - The Exercise & Nutrition Scientist The Truth About Exercising On Your Per]] `1:46:51`
 - **Gebruik bij PCOS intensiteit en krachttraining en volg HRV.** — Onregelmatige cycli maken de cyclus een slechte indicator. — [[0426 - The Exercise & Nutrition Scientist The Truth About Exercising On Your Per]] `1:56:16`
+- **Verlies niet meer dan 0,5-1% lichaamsgewicht per week en train krachtig met genoeg eiwit.** — Behoud van spier voorkomt collateral fattening. — [[0505 - Fat Burning Expert The Real Reason You Can’t Lose Weight! PCOS, Menopause]] `1:04:22`
 - **Neem 8-12 g creatine per dag in combinatie met krachttraining als je bot wilt beschermen.** — De laagste dosis die bot-effect liet zien was 8 g, en alleen met training. — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `25:47`
 - **Doe krachttraining minstens twee dagen per week, bij voorkeur met het hele lichaam.** — Het is volgens Candow de beste enkele vorm van beweging voor spier, bot en langer gezond leven. — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `50:00`
 - **Combineer krachttraining met cardio en beweeg minstens 150 minuten per week gematigd tot intensief.** — Alleen zware, korte sets kunnen capillaire dichtheid, mitochondriën en VO2max verslechteren. — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `50:00`
@@ -70,6 +72,9 @@ afleveringen: 9
 - Gebruik subjectieve beoordeling van inspanning in plaats van te rekenen op de cyclus: scoreer fysiek en mentaal 1-10. Hoog fysiek en laag mentaal: goed opwarmen en kijken; allebei laag: techniek en herstel. Zo ontdek je eigen patronen. — [[0426 - The Exercise & Nutrition Scientist The Truth About Exercising On Your Per]] `1:18:17`
 - In de overgang kun je niet op hormonen rekenen voor spier, kracht en bot; je hebt externe stress nodig: echt intensieve intervallen (sprints), plyometrie en zware krachttraining. Dat verbetert glucoseopslag, mitochondrien en myokines. — [[0426 - The Exercise & Nutrition Scientist The Truth About Exercising On Your Per]] `1:46:20`
 - Training in de overgang: minder volume en meer kwaliteit, krachttraining of power 3 keer per week, cardio 2-4 keer per week; zone 2 geeft onvoldoende prikkel. — [[0426 - The Exercise & Nutrition Scientist The Truth About Exercising On Your Per]] `1:47:53`
+- Creatine maakt je lever (1-3 g per dag) en brein zelf, en je haalt het uit vlees, gevogelte, vis en zuivel. Het wordt in spieren opgeslagen als fosfocreatine voor snelle energie; met krachttraining geeft het meer spiermassa, kracht en trainingsvolume (1-2 extra herhalingen, korter herstel). — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `1:37:04`
+- Onderhoud is de echte uitdaging: wie spier behoudt tijdens afvallen, vermijdt 'collateral fattening', de honger-rebound die ontstaat als je spier hebt verloren. — [[0505 - Fat Burning Expert The Real Reason You Can’t Lose Weight! PCOS, Menopause]] `1:02:50`
+- Een tempo van 0,5-1% van het lichaamsgewicht per week is het maximum om spier te behouden; ongeveer een pond per week is een goede maatstaf; een half pond per week is over twee jaar al 50 pond. — [[0505 - Fat Burning Expert The Real Reason You Can’t Lose Weight! PCOS, Menopause]] `1:04:22`
 - Creatine verhoogt het trainingsvolume (meer reps en sets) en versnelt herstel; dat is waarschijnlijk een belangrijke reden dat het presteert. Het verlaagt ook eiwitafbraak. — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `14:29`
 - Het spiereffect van creatine is bescheiden: ongeveer 1,2 kg extra vetvrije massa, waarvan maar de helft spier; sterker is het bewijs voor spierprestatie. Het werkt op alle leeftijden samen met krachttraining. — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `16:32`
 - Voor bot is meer nodig dan voor spier: de laagste dosis met bot-effect was 8 g, tot 12 g, en alleen in combinatie met krachttraining. Zonder training is nooit een botvoordeel aangetoond. — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `25:47`
@@ -82,8 +87,9 @@ afleveringen: 9
 - **Gabrielle Lyons trainingsweek**: Maandag, woensdag en vrijdag: een uur zwaar krachttrainen met coach, nuchter en met veel cafeïne → Dinsdag en donderdag: lichte cardio, ongeveer 20 minuten, soms intensief naar gevoel → Zaterdag soms een vierde training, zondag groepsworkout → Overdag veel bewegen: wandelend bellen, soms met gewichtsvest — [[0388 - The Anti-Obesity Doctor If You Don't Exercise, This Is What's Happening T]] `1:16:28`
 - **Spiertraining voor hypertrofie**: Minimaal 3 dagen per week → 10 tot 20 sets per spiergroep per week → Kies full body, boven/onder of push/pull → Gebruik compound-oefeningen (squat, deadlift) of bands, lichaamsgewicht — [[0388 - The Anti-Obesity Doctor If You Don't Exercise, This Is What's Happening T]] `45:39`
 - **Training op basis van gevoel (fysiek/mentaal)**: Scoreer fysiek en mentaal 1-10 voordat je traint → Fysiek hoog en mentaal laag: goed opwarmen en kijken of het terugkomt; anders niet zwaar of techniek → Beide laag: techniek- en herstelsessie, rustig onder de stang → Herken patronen over je cyclus en plan hard werk naar de lage hormoonfase (dag 6-13) en rust rond dag 21 en vlak voor de menstruatie — [[0426 - The Exercise & Nutrition Scientist The Truth About Exercising On Your Per]] `1:18:17`
+- **Vetverlies met spierbehoud**: Verlies 0,5-1% van je lichaamsgewicht per week → Train weerstand → Eet voldoende eiwit (1,6-2,2 g/kg) → Pas zo nodig het tempo aan bij perimenopauze of hooggetraind — [[0505 - Fat Burning Expert The Real Reason You Can’t Lose Weight! PCOS, Menopause]] `1:04:22`
 - **Standaard creatineprotocol voor spier (Candow)**: Kies creatinemonohydraat met CreaPure en een NSF- of ander derde-partij-keurmerk → Neem dagelijks 3-5 g (één scoop), ouder dan 50 jaar eventueel 7-8 g → Sla de laadfase over → Combineer met krachttraining minstens twee dagen per week → Verwacht effect op spier na ongeveer 1-4 weken — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `21:42`
 - **Weekritme voor beweging (Candow zelf)**: Maandag, woensdag en vrijdag: krachttraining → Dinsdag en donderdag: 20-30 minuten matige cardio of spinning → Weekend: wandelen of hiken → Gebalanceerd eten en cafeïne na de middag beperken voor slaap — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `1:07:01`
 
 ## Verwant
-[[Protein]], [[Intermittent fasting]], [[Sleep]], [[Insulin resistance]], [[Circadian rhythm]], [[Creatine]], [[Muscle mass]], [[Ketogenic diet]], [[Longevity]], [[Sugar addiction]], [[Menopause]], [[Autophagy]], [[Cortisol]], [[Dopamine]], [[Hypertrophy]]
+[[Protein]], [[Intermittent fasting]], [[Insulin resistance]], [[Creatine]], [[Sleep]], [[Autophagy]], [[Circadian rhythm]], [[Muscle mass]], [[Ketogenic diet]], [[Menopause]], [[Hypertrophy]], [[Added sugar]], [[Fiber]], [[Visceral fat]], [[Longevity]]

@@ -25,4 +25,4 @@ afleveringen: 1
 - **Praktijken van een goed leven (vijf stoïsche thema's)**: Focus op wat in je controle ligt → Water en lange wandelingen → Elke dag iets lichamelijk moeilijks doen → Dien het algemeen belang → Memento mori: onthoud dat je sterfelijk bent — [[0275 - The Discipline Expert The 4 Surprising & Easy Habits ALL High Achievers H]] `54:44`
 
 ## Verwant
-[[Gratitude]], [[Sleep]], [[Obstacle is the way]], [[Procrastination]], [[Relationships]], [[Reading]], [[Social media]], [[Goal setting]], [[Stoicism]], [[Freedom]], [[Walking]], [[Identity]], [[Perspective]], [[Emotional regulation]], [[Common good]]
+[[Self-discipline]], [[Keeping promises to yourself]], [[Preferred indifferents]], [[Acceptance]], [[Meaning]], [[Procrastination]], [[Gratitude]], [[Emotional regulation]], [[Unconditional love]], [[Leadership]], [[Mindfulness]], [[Parenting]], [[Ego]], [[Walking]], [[Obstacle is the way]]

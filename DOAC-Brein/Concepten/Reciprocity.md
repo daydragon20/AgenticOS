@@ -30,4 +30,4 @@ afleveringen: 4
 - Reciprociteitsstudie (2002, door Steven aangehaald): obers die bij de rekening snoepjes gaven kregen meer fooi; het gepersonaliseerde extra snoepje ('voor jullie aardige mensen') gaf de grootste stijging. ⚠️ — [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]] `1:24:48`
 
 ## Verwant
-[[Framing]], [[Entrepreneurship]], [[Personalization]], [[Perceived value]], [[Performance marketing]], [[Novelty]], [[Harm reduction]], [[Focus]], [[Privacy]], [[Adoption curve]], [[Curiosity]], [[Habit]], [[Storytelling]], [[Counter-signaling]], [[Customer service]]
+[[Framing]], [[Entrepreneurship]], [[Novelty]], [[Storytelling]], [[Customer service]], [[Remote work]], [[Habit]], [[Price elasticity]], [[Education]], [[Career]], [[Brand building]], [[Friction]], [[Counter-signaling]], [[Uncertainty]], [[Perceived value]]

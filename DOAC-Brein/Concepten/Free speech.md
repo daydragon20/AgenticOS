@@ -60,4 +60,4 @@ afleveringen: 9
 - Het veranderen van de informatieruimte (de boekdrukkunst) leidde tot twee eeuwen religieuze oorlog; Kisin hoopt dat ongecensureerde platforms dat nu voorkomen door verschillende ideeën te laten botsen. ⚠️ — [[0431 - EMERGENCY DEBATE What Trump’s Return Really Means for America & The Real]] `01:23:32`
 
 ## Verwant
-[[Happiness]], [[Social media]], [[Parenting]], [[Resilience]], [[Masculinity]], [[Anxiety]], [[Meaning]], [[Career]], [[Self-awareness]], [[Purpose]], [[Cancel culture]], [[Echo chamber]], [[Grief]], [[Communication]], [[Loneliness]]
+[[Happiness]], [[Social media]], [[Parenting]], [[Resilience]], [[Masculinity]], [[Purpose]], [[Meaning]], [[Career]], [[Anxiety]], [[Self-awareness]], [[Echo chamber]], [[Grief]], [[Cancel culture]], [[Communication]], [[Artificial intelligence]]

@@ -44,4 +44,4 @@ afleveringen: 5
 - **Echte augurken fermenteren**: Neem komkommers zonder te schillen → Leg in zoutwater met dille, knoflook en zwarte peperkorrels → Laat enkele dagen fermenteren — [[0312 - The Poo Scientist If Your Poo Looks Like This Go To A Doctor!, Your Gut H]] `28:30`
 
 ## Verwant
-[[Circadian rhythm]], [[Gut microbiome]], [[Plant diversity]], [[Ultra-processed food]], [[Sleep]], [[Coffee]], [[Olive oil]], [[Gut-brain axis]], [[Exercise]], [[Calorie counting]], [[Probiotics]], [[Artificial sweetener]], [[Personalized nutrition]], [[Probiotic]], [[Hydration]]
+[[Gut microbiome]], [[Circadian rhythm]], [[Ultra-processed food]], [[Plant diversity]], [[Sleep]], [[Probiotics]], [[Calorie counting]], [[Artificial sweetener]], [[Olive oil]], [[Exercise]], [[Personalized nutrition]], [[Coffee]], [[Gut-brain axis]], [[Alcohol]], [[Protein]]

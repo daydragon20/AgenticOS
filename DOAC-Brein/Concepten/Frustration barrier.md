@@ -17,4 +17,4 @@ afleveringen: 1
 - De eerste ~10 uur van leren zijn emotioneel zwaar (frustratiebarrière): alles is onduidelijk en zelfbewustzijn is op volle toeren. Daar stoppen de meeste mensen; het is een emotioneel managementprobleem. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `1:53:19`
 
 ## Verwant
-[[Precommitment]], [[Market research]], [[Skill acquisition]], [[Finance]], [[Scenario planning]], [[Repeat customer]], [[Procrastination]], [[Budgeting]], [[Habit]], [[Storytelling]], [[Gall's law]], [[Counter-signaling]], [[Goal setting]], [[Management]], [[Customer research]]
+[[Storytelling]], [[Sales]], [[Precommitment]], [[Creativity]], [[Goal setting]], [[Customer research]], [[Habit]], [[Market validation]], [[Experimentation]], [[Customer lifetime value]], [[Prototyping]], [[Procrastination]], [[Skill acquisition]], [[Product strategy]], [[Counter-signaling]]

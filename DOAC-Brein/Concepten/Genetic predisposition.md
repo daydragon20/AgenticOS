@@ -17,4 +17,4 @@ afleveringen: 1
 - Je kunt perfect poetsen en toch tandvleesziekte hebben als je genetische mutaties hebt die een hevige ontstekingsreactie op de kleinste hoeveelheid bacterien geven. — [[0402 - The Functional Dentist New Research Linking Bleeding Gums & Cancer! If Yo]] `22:20`
 
 ## Verwant
-[[Sugar]], [[Oral hygiene]], [[Periodontitis]], [[Tooth erosion]], [[Systemic disease]], [[Fusobacterium nucleatum]], [[Sleep]], [[Fertility]], [[Probiotic]], [[Cardiovascular disease]], [[Dry mouth]], [[Xylitol]], [[Green tea]], [[Rheumatoid arthritis]], [[Smoking]]
+[[Systemic disease]], [[Tooth decay]], [[Xylitol]], [[Porphyromonas gingivalis]], [[Erectile dysfunction]], [[Oral microbiome]], [[Sugar]], [[Fusobacterium nucleatum]], [[Tooth erosion]], [[Gingivitis]], [[Pregnancy]], [[Mouth breathing]], [[Chronic inflammation]], [[Alzheimer's disease]], [[Smoking]]

@@ -36,4 +36,4 @@ afleveringen: 7
 - Woorden als 'substance abuser' leiden zelfs bij getrainde clinici tot meer straf-adviezen dan 'persoon met een stoornis'; taal beïnvloedt beslissingen en publieke houding. — [[0473 - How Alcohol Rewires Your Brain and Increases Cancer Risk by 40%! The Alco]] `1:37:14`
 
 ## Verwant
-[[Social media]], [[Exercise]], [[Addiction]], [[Mental health]], [[Vulnerability]], [[Identity]], [[Communication]], [[Fear of failure]], [[Grief]], [[Growth]], [[Authenticity]], [[Anxiety]], [[Depression]], [[Failure]], [[Relationship]]
+[[Social media]], [[Exercise]], [[Addiction]], [[Vulnerability]], [[Fear of failure]], [[Growth]], [[Grief]], [[Identity]], [[Communication]], [[Mental health]], [[Relationship]], [[Failure]], [[Depression]], [[Anxiety]], [[Social connection]]

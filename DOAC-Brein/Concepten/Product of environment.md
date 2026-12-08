@@ -20,4 +20,4 @@ afleveringen: 1
 - Zijn drie vrienden die van school gestuurd werden werden hoogleraar, sportjournalist en profvoetballer, naast hem als wereldkampioen, terwijl niemand dat van hun wijk had verwacht. Wat je daar bereikt is niet voorspelbaar. — [[0156 - Tony Bellew Nothing Made Me Happy Until I Found This]] `27:06`
 
 ## Verwant
-[[Protective shield]], [[Hedonic adaptation]], [[Social media]], [[Emotional regulation]], [[Fatherhood]], [[Imprisonment]], [[Boxing gym]], [[Work ethic]], [[Happiness]], [[Masculinity]], [[Role model]], [[Grief]], [[Loyalty]], [[Fame]], [[Chimp Paradox]]
+[[Hedonic adaptation]], [[Work ethic]], [[Role model]], [[Imprisonment]], [[Purpose]], [[Depression]], [[Emotional regulation]], [[Protective shield]], [[Fame]], [[Loyalty]], [[Chimp Paradox]], [[Grief]], [[Social media]], [[Masculinity]], [[Boxing gym]]

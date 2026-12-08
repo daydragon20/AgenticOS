@@ -17,4 +17,4 @@ afleveringen: 1
 - Productkwaliteit is de basis: alleen een product dat echt werkt, laat een bedrijf groeien en maakt het mogelijk te investeren in duurzaamheid, sociale impact en mensen. — [[0253 - A Billion dollar NIGHTMARE! The Disturbing Drama Behind The Scenes Of A B]] `1:32:33`
 
 ## Verwant
-[[Authenticity]], [[Mental health]], [[Addiction]], [[Transparency]], [[Agility]], [[Kindness]], [[Family business]], [[Imposter syndrome]], [[Strategy]], [[Belonging]], [[Work-life balance]], [[Happiness]], [[Company culture]], [[Grief]], [[Psychedelics]]
+[[Psychedelics]], [[Company culture]], [[Delegation]], [[Authenticity]], [[Startup]], [[Leadership]], [[Diversity]], [[Innovation]], [[Agility]], [[Marketing]], [[Work-life balance]], [[Family business]], [[Grief]], [[Imposter syndrome]], [[Belonging]]

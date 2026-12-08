@@ -24,4 +24,4 @@ afleveringen: 1
 - Betrokkenheid is een beter richtsnoer dan 'plezier of passie': je weet dat iets past als je nieuwsgierig wordt hoe je beter kunt worden en met anderen erover wilt praten, ook als het moment zelf zwaar is. Voorbeeld: zijn vrouw vond haar sport pas na verschillende proberen. — [[0381 - David Epstein 10,000 Hours Is A Lie! The Morning Habit That’s Secretly Ru]] `1:20:33`
 
 ## Verwant
-[[Grit]], [[Psychological safety]], [[Desirable difficulties]], [[Interleaving]], [[Prioritization]], [[Sleep]], [[Generation effect]], [[Habit formation]], [[Sampling period]], [[Zeigarnik effect]], [[Relative age effect]], [[ADHD]], [[Spaced repetition]], [[Product-market fit]], [[Range]]
+[[Desirable difficulties]], [[Zeigarnik effect]], [[Task switching]], [[Generation effect]], [[Creativity]], [[Forecasting]], [[Lifelong learning]], [[Self-regulated learning]], [[Constraints]], [[Hot streak]], [[Einstellung effect]], [[Hypercorrection effect]], [[ADHD]], [[Prioritization]], [[Range]]

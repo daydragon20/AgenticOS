@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 12
+afleveringen: 13
 ---
 # GLP-1
 
-*Komt voor in 12 aflevering(en).*
+*Komt voor in 13 aflevering(en).*
 
 ## Hoe gasten het zien
 - Darmhormoon dat verzadiging geeft; kan via prebiotisch voedsel van nature worden geactiveerd. — [[0312 - The Poo Scientist If Your Poo Looks Like This Go To A Doctor!, Your Gut H]]
@@ -16,6 +16,7 @@ afleveringen: 12
 - Peptidehormoon dat darm (L-cellen) en hersenen zelf maken; verlaagt eetlust, laat de alvleesklier tijdig insuline afgeven en heeft volgens Moore ook ontstekingsremmende en regeneratieve effecten. — [[0365 - The Ozempic Expert Ozempic Transforms Your Gut Microbiome! People Are Bei]]
 - Ozempic-achtige middelen onderdrukken eetlust maar leiden tot verlies van spiermassa als er geen kracht- en voedingsgedrag bij komt. — [[0426 - The Exercise & Nutrition Scientist The Truth About Exercising On Your Per]]
 - Afslankmedicijnen als Wegovy/Ozempic lijken craving en alcoholgebruik te verminderen; placebogecontroleerde studies tonen dit. — [[0473 - How Alcohol Rewires Your Brain and Increases Cancer Risk by 40%! The Alco]]
+- Hormoon dat vrijkomt na eten en de hongerdrang verandert; medicijnen als Ozempic brengen het tot supraphysiologische niveaus. — [[0509 - The Diabetes Doctor 80% Of Adults Are Heading For Chronic Disease! Keto’s]]
 - Afslankinjecties (Ozempic, Mounjaro) waarvan seksuele bijwerkingen bij vrouwen nauwelijks zijn onderzocht. — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]]
 - Medicijnklasse (zoals Ozempic) die bloedsuiker verlaagt; de gast zegt dat de effecten op ketonen en GKI nog niet onderzocht zijn. — [[0598 - Cancer Researcher The Overlooked Research Cancer Patients Should Know]]
 - Hormoon dat honger onderdrukt; medicijnen als tirzepatide en retatrutide verhogen het enorm. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]]
@@ -25,6 +26,7 @@ afleveringen: 12
 - **Als je een GLP-1-middel gebruikt, combineer het met krachttraining en spierbescherming.** — Een derde tot de helft van het gewichtsverlies kan spier zijn; er is risico op sunken face. — [[0344 - World No. 1 Biohacking Expert I Tested 100,000 People's DNA. This Diet Wi]] `1:16:49`
 - **Val af en houd het gewicht eraf als je overgewicht hebt.** — Zaadkwaliteit verbeterde alleen bij mannen die het gewicht eraf hielden. — [[0349 - The Fertility Expert Delaying Having Kids Is Impacting Your Future Childr]] `1:21:27`
 - **Combineer GLP-1 nooit als enige middel; pak hormonen, andere peptiden en leefstijl mee.** — Als monotherapie moet de dosis steeds hoger en plateau je; met meerdere instrumenten 'harmoniseer' je het orkest. — [[0365 - The Ozempic Expert Ozempic Transforms Your Gut Microbiome! People Are Bei]] `1:16:22`
+- **Drink geen vloeibare calorieën zoals frisdrank, sap en smoothies.** — Ze geven grote glucose- en insulinepieken en maken hongeriger; blenden versnelt de opname. — [[0509 - The Diabetes Doctor 80% Of Adults Are Heading For Chronic Disease! Keto’s]] `1:08:14`
 - **Bespreek seksuele bijwerkingen van medicatie met je arts.** — Weten dat een medicijn de libido verlaagt voorkomt de conclusie dat je partner niet meer van je houdt. — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]] `17:17`
 - **Laat je oogzenuwkop checken als je GLP-1 overweegt.** — Een structurele variant kan het risico op blindheid verhogen. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `1:12:56`
 
@@ -56,10 +58,11 @@ afleveringen: 12
 - Leptine, ghreline, insuline en GLP-1 spelen samen als orkest; zonder GLP-1 klopt het niet, en een hoge dosis als monotherapie is 'één grote basdrum' die alles platdrukt in plaats van harmoniseert. — [[0365 - The Ozempic Expert Ozempic Transforms Your Gut Microbiome! People Are Bei]] `1:27:44`
 - Ozempic (GLP-1) dempt eetlust en zorgt voor snel gewichtsverlies, maar dat is vooral spiermassa; zonder leren van gedragsverandering, kracht en voeding komt het gewicht terug. Het is een geweldig hulpmiddel bij ernstige obesitas, maar niet voor de 10 'ijdelheidskilo's'. — [[0426 - The Exercise & Nutrition Scientist The Truth About Exercising On Your Per]] `50:36`
 - GLP-1-middelen (Wegovy, Ozempic) verminderen craving en alcoholgebruik; placebogecontroleerde, geblindeerde studies tonen een afname, wat wijst op een algemene reset van craving en eetlust. — [[0473 - How Alcohol Rewires Your Brain and Increases Cancer Risk by 40%! The Alco]] `57:59`
+- Fruit of aardappel pureren of blenden verhoogt de opnamesnelheid, verandert de GLP-1- en insulinerespons en geeft een slechter resultaat; het is als een kraan die van druppelen naar vol open gaat. GLP-1-medicijnen als Ozempic verhogen GLP-1 tot niveaus die normaal nooit voorkomen. — [[0509 - The Diabetes Doctor 80% Of Adults Are Heading For Chronic Disease! Keto’s]] `1:09:17`
 - Over seksuele bijwerkingen van GLP-1's bij vrouwen is geen gepubliceerd onderzoek; in een eigen enquete (1.000 vrouwen, nog niet gepubliceerd) meldde ongeveer 25% seksuele effecten, waarvan de helft negatief en een kwart positief. ⚠️ — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]] `17:34`
 - GLP-1-medicijnen verhogen het hormoon duizendvoudig en onderdrukken honger en mogelijk ontsteking; retatrutide (GLP-1, glucagon en GIP) gaf in fase 3 ongeveer een derde gewichtsverlies; risico's zijn apathie en bij een structurele afwijking van de oogzenuw mogelijk slechtziendheid. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `1:05:09`
 - Bij een vriendin met chronische vermoeidheid hielp microdosering tirzepatide (eens per 10 dagen) energie en ontstekingsmarkers; dit is anekdotisch en niet door RCT's gedekt. ⚠️ — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `1:05:40`
 - Bij GLP-1-gebruik is een oogscan van de oogzenuwkop (eye pressure/optische zenuw) verstandig; de claim dat GLP-1 veel mensen blind maakt is volgens Huberman overdreven. ⚠️ — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `1:10:21`
 
 ## Verwant
-[[Sleep]], [[Ultra-processed food]], [[Exercise]], [[Insulin resistance]], [[Longevity]], [[Obesity]], [[Cortisol]], [[Mitochondria]], [[Protein]], [[Circadian rhythm]], [[Gut microbiome]], [[Semaglutide]], [[Fasting]], [[Dopamine]], [[Adverse childhood experiences]]
+[[Sleep]], [[Ultra-processed food]], [[Exercise]], [[Insulin resistance]], [[Obesity]], [[Dopamine]], [[Longevity]], [[Cortisol]], [[Fasting]], [[Protein]], [[Mitochondria]], [[Circadian rhythm]], [[Gut microbiome]], [[Semaglutide]], [[Type 2 diabetes]]

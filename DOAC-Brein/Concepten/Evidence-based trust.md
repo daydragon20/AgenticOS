@@ -22,4 +22,4 @@ afleveringen: 1
 - Een positief gevoel kan een overtuiging versterken als die waar is, maar bewijst haar niet. Iedereen moet evidence zoeken dat voor hem tot vrede en vertrouwen leidt, zoals Thomas dat deed. — [[0586 - Christian Apologist The Truth About Christianity (And Why Atheism Is Fadi]] `01:01:35`
 
 ## Verwant
-[[Reductionism]], [[Atheism]], [[Meaning of life]], [[Totalitarianism]], [[Grace]], [[Hell]], [[Resurrection]], [[Forgiveness]], [[Narrow AI]], [[Transhumanism]], [[Religion]], [[Agnosticism]], [[Trauma & rouw]], [[Mathematics]], [[Consciousness]]
+[[Job displacement]], [[Technologie & AI]], [[Creativity]], [[Image of God]], [[Brain hemispheres]], [[Grace]], [[Forgiveness]], [[Transhumanism]], [[Moral law]], [[Trauma & rouw]], [[Narrow AI]], [[Resurrection]], [[Reductionism]], [[Atheism]], [[Artificial general intelligence]]

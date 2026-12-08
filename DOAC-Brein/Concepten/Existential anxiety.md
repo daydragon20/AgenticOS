@@ -16,4 +16,4 @@ afleveringen: 1
 - Religie is volgens Greene een menselijke schepping die existentiële angst stilt, ontstaan uit het besef van sterfelijkheid (grafgiften); hij ziet religie niet als vijand van wetenschap. — [[0607 - Are We Living In A Simulation The Physics That Proves We Might Be]] `34:18`
 
 ## Verwant
-[[String theory]], [[Time travel]], [[World model]], [[Meaning of life]], [[Wormhole]], [[Longevity]], [[Multiverse]], [[Religion]], [[Big Bang]], [[Time perspective]], [[Free will]], [[Veganism]], [[Cosmic microwave background]], [[Entropy]], [[Simulation hypothesis]]
+[[Creativity]], [[Veganism]], [[String theory]], [[Longevity]], [[Cosmic microwave background]], [[Denial of death]], [[Extraterrestrial life]], [[Big Bang]], [[Time travel]], [[Free will]], [[World model]], [[Recursive self-improvement]], [[Meaning of life]], [[Artificial intelligence]], [[Time perspective]]

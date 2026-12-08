@@ -22,4 +22,4 @@ afleveringen: 1
 - **Orgasmic cross training**: Begin met wat voor haar werkt. → Voeg iets nieuws toe (borstspel met olie, langzaam met vingers). → Bied yoni-massages aan op een aparte dag zonder gemeenschap. → Herhaal liefdevol tot het gevoel van pijn/gevoelloosheid verandert naar plezier. — [[0412 - Orgasm Queen Do This For 20 Minutes Before Having Sex & Have Sex With The]] `1:33:26`
 
 ## Verwant
-[[Yoni massage]], [[Sex education]], [[Sexual trauma]], [[STI testing]], [[Platinum rule]], [[Orgasm gap]], [[Radical honesty]], [[Oxytocin]], [[Sexual biohacking]], [[Communication]], [[Erectile tissue]], [[Safety and novelty]], [[Pornography]], [[Mercy sex]], [[Cortisol]]
+[[Safety and novelty]], [[Libido vs desire vs arousal]], [[Oxytocin]], [[Sex education]], [[Body image]], [[Non-monogamy]], [[Sexual biohacking]], [[Platinum rule]], [[Erectile tissue]], [[Pelvic floor]], [[Ejaculatory choice]], [[Yoni massage]], [[Couples therapy]], [[Mercy sex]], [[Arousal]]

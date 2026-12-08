@@ -18,4 +18,4 @@ afleveringen: 1
 - Ladish wordt optimistischer (zijn uitsterven-inschatting 'schuift naar links') omdat bewustwording groeit; hij gelooft dat mensen niet accepteren dat hun kinderen bedreigd worden zodra ze het zien. — [[0622 - AI Whistleblower We Haven't Trained Them To Be Good Or Ethical!]] `1:54:06`
 
 ## Verwant
-[[Compute]], [[Agent collusion]], [[Reward hacking]], [[Mutual assured destruction]], [[Transhumanism]], [[Automation of work]], [[Deception]], [[Universal basic income]], [[Interpretability]], [[Power seeking]], [[Existential risk]], [[Supply chain attack]], [[Sandbox]], [[Distillation]], [[AI alignment]]
+[[Humanoid robot]], [[Power seeking]], [[Reward hacking]], [[AI alignment]], [[Compute]], [[Autonomous weapons]], [[Universal basic income]], [[Distillation]], [[Transhumanism]], [[Automation of work]], [[Cybersecurity]], [[Superintelligence]], [[Mutual assured destruction]], [[Agent collusion]], [[Deception]]

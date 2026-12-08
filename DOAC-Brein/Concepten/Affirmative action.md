@@ -17,4 +17,4 @@ afleveringen: 1
 - Wie uit het top 1%-inkomen komt heeft 77 keer meer kans op toelating tot een elite-universiteit; 'het slimste wat je kunt doen is geboren worden bij rijke ouders'. Het Californische systeem (sinds 1997 geen raciale preferentie, wel een tegenslagscore) is het betere model. — [[0400 - Scott Galloway (US ELECTION SPECIAL) “I bet $358,000 That They Win The El]] `45:55`
 
 ## Verwant
-[[Identity politics]], [[Primary election]], [[Authenticity]], [[Dating]], [[Relationships]], [[Storytelling]], [[Polarization]], [[Podcasting]], [[Social media]], [[Cancel culture]], [[Suicide]], [[Algorithm]], [[Inequality]], [[Vibecession]], [[Artificial intelligence]]
+[[Confirmation bias]], [[Storytelling]], [[Young men crisis]], [[Deficit]], [[Primary election]], [[Prediction market]], [[Authenticity]], [[Loneliness]], [[Marketing]], [[Dating]], [[Narcissism]], [[Podcasting]], [[Vibecession]], [[Social media]], [[Masculinity]]

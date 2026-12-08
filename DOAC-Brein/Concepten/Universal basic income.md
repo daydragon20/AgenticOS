@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 15
+afleveringen: 18
 ---
 # Universal basic income
 
-*Komt voor in 15 aflevering(en).*
+*Komt voor in 18 aflevering(en).*
 
 ## Hoe gasten het zien
 - Nodig als overheden de gevolgen moeten opvangen; vergelijkbaar met de furlough in COVID. — [[0252 - EMERGENCY EPISODE Ex-Google Officer Finally Speaks Out On The Dangers Of]]
@@ -16,6 +16,9 @@ afleveringen: 15
 - Een basisinkomen voor mensen die door AI uit werk vallen; omstreden vanwege zingeving en afhankelijkheid. — [[0469 - AI AGENTS EMERGENCY DEBATE These Jobs Won't Exist In 24 Months! Containme]]
 - Staatsinkomen om massaal banenverlies op te vangen; Sinek is genuanceerd en noemt de ironie ervan. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]]
 - Geld voor iedereen; voorkomt honger maar lost verlies van waardigheid en doel niet op. — [[0483 - Godfather of AI I Tried to Warn Them, But We’ve Already Lost Control! Geo]]
+- Een vast inkomen van de overheid voor iedereen; volgens Gawdat ideologisch dicht bij socialisme en kwetsbaar als de elite besluit het af te bouwen. — [[0499 - Ex-Google Exec (Mo Gawdat) on AI The Next 15 Years Will Be Hell Before We]]
+- Basisinkomen voor een wereld zonder banen, genoemd in verband met Worldcoin. — [[0508 - Roman Yampolskiy These Are The Only 5 Jobs That Will Remain In 2030 & Pro]]
+- Herverdeling nodig bij massale banenverdwijning, maar niet alleen geld, omdat nutteloosheid plus geld een slechte mix is. — [[0510 - Ray Dalio We’re Heading Into Very, Very Dark Times! America & The UK’s De]]
 - Vaste uitkering voor iedereen; Uygur rekent voor dat 3.000 per maand een zware inkomensdaling is voor wie 120.000 verdiende. — [[0584 - EMERGENCY DEBATE The Economy Is About To Collapse! The 2026 AI Crisis Nob]]
 - Gawdat vermoedt dat mensen met alleen UBI terugvallen op ruil, kleine gemeenschappen en bijverdiensten. — [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]]
 - Priestley is er geen fan van; Hanauer ziet een staatsfonds met aandelen in AI-bedrijven als een experiment om mensen te compenseren. — [[0587 - Death of the Middle Class Billionaire vs Entrepreneur DEBATE - Daniel Pri]]
@@ -41,6 +44,13 @@ afleveringen: 15
 - Een steunuitkering hoeft ambitie niet te doden; het is overlevingsgeld, geen rijkdom, en niet iedereen met bijstand is lui. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `21:13`
 - Universeel basisinkomen is een goed begin tegen armoede, maar waardigheid hangt voor veel mensen aan hun baan. — [[0483 - Godfather of AI I Tried to Warn Them, But We’ve Already Lost Control! Geo]] `55:23`
 - Het grootste kortetermijngevaar voor geluk is werkloosheid: ook met basisinkomen hebben mensen doel en inspanning nodig om zich nuttig te voelen. — [[0483 - Godfather of AI I Tried to Warn Them, But We’ve Already Lost Control! Geo]] `1:25:54`
+- Bij massale werkloosheid via UBI kan niemand meer betalen voor diensten als ademwerk; vraag en aanbod storten in voor wie afhankelijk is van consumenten met inkomen uit werk. — [[0499 - Ex-Google Exec (Mo Gawdat) on AI The Next 15 Years Will Be Hell Before We]] `22:52`
+- UBI is ideologisch socialistisch of communistisch; in een extreem Elysium-scenario besluiten elites die geen arbeid meer nodig hebben UBI geleidelijk te verlagen of te schrappen. — [[0499 - Ex-Google Exec (Mo Gawdat) on AI The Next 15 Years Will Be Hell Before We]] `50:26`
+- Een mogelijke humane vorm van UBI is een virtuele headset waarin je elke nacht een heel leven leeft (ondernemen, daten, reincarnatie) tegen bijna nul kosten, zonder dwang. ⚠️ — [[0499 - Ex-Google Exec (Mo Gawdat) on AI The Next 15 Years Will Be Hell Before We]] `01:55:19`
+- In een wereld met 30% werkloosheid in kapitalistisch Amerika ontstaat onrust; China zou bij robotvervanging volgens Gawdat UBI geven omdat de welvaart van de burger boven die van de kapitalist staat. Het gaat om een kleine mindsetwissel. ⚠️ — [[0499 - Ex-Google Exec (Mo Gawdat) on AI The Next 15 Years Will Be Hell Before We]] `02:15:38`
+- De economische kant van massale werkloosheid lijkt makkelijk omdat gratis arbeid overvloed geeft en basisbehoeften goedkoop maakt. Het moeilijke deel is zingeving en wat miljoenen mensen met hun vrije tijd doen, inclusief effecten op criminaliteit en geboortecijfer. Overheden hebben daar geen programma's voor. — [[0508 - Roman Yampolskiy These Are The Only 5 Jobs That Will Remain In 2030 & Pro]] `17:32`
+- Volgens de gast wil Altman mogelijk controle over de 'light cone' van het universum: alles wat licht kan bereiken. Worldcoin past bij macht over geld en biometrie. ⚠️ — [[0508 - Roman Yampolskiy These Are The Only 5 Jobs That Will Remain In 2030 & Pro]] `45:08`
+- Als humanoide robots en AI slimmer worden dan advocaten, accountants en artsen, zijn veel van die banen niet meer nodig. Er is een herverdelingsbeleid nodig, maar niet alleen van geld, omdat nutteloosheid en geld een slechte combinatie zijn; Dalio vreest dat we te gefragmenteerd zijn om dit op te lossen. — [[0510 - Ray Dalio We’re Heading Into Very, Very Dark Times! America & The UK’s De]] `1:21:21`
 - Uygur: een basisinkomen van ca. 3.000 per maand is voor een programmeur die 120.000 verdiende een val van 120.000 naar 36.000 per jaar; UBI lost de schok dus niet op, en de politieke kans erop is klein. — [[0584 - EMERGENCY DEBATE The Economy Is About To Collapse! The 2026 AI Crisis Nob]] `19:45`
 - Bij 20% werkloosheid en inflatie kan civiele onrust ontstaan. Gawdat vindt dat overheden net als bij COVID een vangnet moeten klaarzetten tot omscholing werkt. — [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]] `23:57`
 - Het interessantste werk voorwaarts is ondernemer zijn: AI gebruiken om bestaande softwareindustrie te vervangen (ERP, Word, CRM). Bij universeel basisinkomen verwacht hij een terugkeer naar ruilhandel, kleinere gemeenschappen en zelfstandigen. ⚠️ — [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]] `01:16:43`
@@ -49,4 +59,4 @@ afleveringen: 15
 - UBI is volgens hem het verkeerde antwoord. Mensen zijn onderdeel van de AI geworden (hun data en werk), en moeten daarvoor worden betaald via een verhandelbaar eigendomsrecht op hun arbeid, niet via een uitkering. ⚠️ — [[0623 - Are We Living In A Managed Reality The Truth About AI, Iran & Human Extin]] `20:11`
 
 ## Verwant
-[[Artificial intelligence]], [[Social media]], [[Existential risk]], [[Parenting]], [[Job displacement]], [[Cybersecurity]], [[Regulation]], [[Misinformation]], [[AI alignment]], [[Geopolitics]], [[Autonomous weapons]], [[Superintelligence]], [[Loneliness]], [[Deepfake]], [[Transhumanism]]
+[[Artificial intelligence]], [[Existential risk]], [[Social media]], [[AI alignment]], [[Autonomous weapons]], [[Superintelligence]], [[Geopolitics]], [[Job displacement]], [[Cybersecurity]], [[Parenting]], [[Regulation]], [[Misinformation]], [[AI safety]], [[Leadership]], [[Capitalism]]

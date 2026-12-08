@@ -21,4 +21,4 @@ afleveringen: 1
 - Barack helpt haar perspectief te houden: het land koos hem twee keer, en er is veel goodwill naast de haat. Ook machtigen zonder doel ('hun why') kunnen ons donkere tunnels in leiden. — [[0466 - Former First Lady (Michelle Obama) This Is A Scam! People Were Running Fr]] `01:12:05`
 
 ## Verwant
-[[Box checking]], [[People pleasing]], [[Empathy]], [[Fertility]], [[IVF]], [[Career change]], [[Miscarriage]], [[Gender roles]], [[Communication]], [[Imposter syndrome]], [[Parenting]], [[Marriage]], [[Grief]], [[Resilience]], [[Boundaries]]
+[[Gender roles]], [[Purpose]], [[Miscarriage]], [[Unconditional love]], [[Marriage]], [[IVF]], [[Mentorship]], [[Box checking]], [[Boundaries]], [[Couples therapy]], [[Parenting]], [[Grief]], [[Imposter syndrome]], [[Communication]], [[People pleasing]]

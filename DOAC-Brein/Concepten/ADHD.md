@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 25
+afleveringen: 26
 ---
 # ADHD
 
-*Komt voor in 25 aflevering(en).*
+*Komt voor in 26 aflevering(en).*
 
 ## Hoe gasten het zien
 - Vroege diagnose Asperger; hij is blij dat hij niet medicatie of speciale programma's kreeg. — [[0152 - Example The Dark Side Of Money & Fame]]
@@ -29,6 +29,7 @@ afleveringen: 25
 - Echt, met sterke genetische component, versterkt door sugar, schermen en gebrek aan buitenlucht; onbehandeld zijn de gevolgen ernstig. — [[0437 - The No.1 Brain Doctor This Parenting Mistake Ruins Your Kids Brain!, Alco]]
 - Komisar ziet ADHD niet als stoornis maar als een stressreactie (vecht of vlucht) die wordt aangezwengeld door een te vroeg actieve amygdala. — [[0446 - Child Attachment Expert Hidden Dangers Of Daycare, It Might Be Causing Fu]]
 - Dopamineregulatiestoornis met impulsiviteit, novelty-seeking en emotieregulatieproblemen die relaties beïnvloedt. — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]]
+- Komt zowel door erfelijkheid, hoofdletsel als door overmatige afleiding; medicatie kan het brein beschermen. — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]]
 
 ## Advies
 - **Als je iets vergeet of verprutst, maak het niet erger door jezelf te straffen.** — Zelfkastijding bovenop een slecht moment maakt het alleen zwaarder (zij vergat haar ADHD-medicatie in Frankrijk mee te nemen). — [[0181 - Maisie Williams The Painful Past Of A Game Of Thrones Star]] `1:44:25`
@@ -50,6 +51,7 @@ afleveringen: 25
 - **Ga bij een ADHD-diagnose eerst naar een therapeut voor parent guidance, niet meteen naar een psychiater voor medicatie.** — Het gedrag is volgens Komisar een stressreactie; zoek de oorzaak in plaats van de pijn te dempen. — [[0446 - Child Attachment Expert Hidden Dangers Of Daycare, It Might Be Causing Fu]] `07:59`
 - **Overweeg medicatie pas als je alles hebt geprobeerd om de stress te vinden en je nog klachten hebt.** — Stimulantia kunnen helpen maar ook angst, paniek, depressie en groeiproblemen geven. — [[0446 - Child Attachment Expert Hidden Dangers Of Daycare, It Might Be Causing Fu]] `16:51`
 - **Bij ADHD die je leven verstoort, overweeg medicatie en leg de partner uit hoe jouw brein werkt.** — Impulsiviteit, emotieregulatie en dopamine-zoeken belasten relaties. — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `02:01:48`
+- **Ga niet onvoorzichtig met ADHD-medicatie om: bespreek de optie met een arts als andere maatregelen niet werken.** — Een derde van ADHD-patiënten maakt de middelbare school niet af. — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]] `1:14:41`
 
 ## Inzichten
 - Sinek heeft ADHD, leest nauwelijks boeken en leert door te luisteren en vragen te stellen; zo vereenvoudigt hij complexe ideeën voor anderen, wat hij als kracht van zijn boeken ziet. Hij hoopt dat zijn eerlijkheid hierover lezers die moeite met lezen hebben minder schuldig laat voelen. — [[0145 - Simon Sinek The Number One Reason Why You’re Not Succeeding]] `1:23:03`
@@ -123,6 +125,8 @@ afleveringen: 25
 - Bij ADHD wordt dopamine te snel opgenomen, dus ze zoeken dopamine (bijvoorbeeld shoppen); het begin van relaties is een dopaminepiek, wat impulsief snel verbinden verklaart. — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `01:54:34`
 - Een studie uit 2015 suggereerde dat volwassenen met ADHD vaker ontrouw rapporteren, maar het effect is niet groot en Machin wil replicatie en waarschuwt voor stigma. ADHD geeft wel vaker korte relaties en risicovol seksueel gedrag. ⚠️ — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `01:58:11`
 - In relaties verschuift dopamine naar de achtergrond en nemen beta-endorfine en gehechtheid over (van passionele naar companionate liefde); wie dopamine zoekt heeft theoretisch meer moeite met langetermijnrelaties. — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `02:00:15`
+- ADHD is erfelijk, kan ontstaan door hoofdletsel (niet met het voorhoofd koppen) en door overmatige afleiding. Kinderen met medicatie hadden in een nieuwe studie grotere prefrontale hersenen; medicatie onthouden is volgens Amen als een bril onthouden, want een derde maakt de middelbare school niet af. ⚠️ — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]] `1:13:09`
+- ADHD werd in 1910 beschreven en heette eerder minimale hersendisfunctie; nu zitten er acht tot tien kinderen per klas tegenover een of twee vroeger. Amen wijt het aan bewerkt voedsel, schermen, afgeleide ouders en onderwijs. ⚠️ — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]] `1:15:11`
 
 ## Protocollen
 - **Meditatie voor ADHD (geluiden snel horen)**: Ga in een drukke kantine zitten → Luister naar zoveel mogelijk geluiden, zo snel mogelijk, zonder inhoud van gesprekken → Versnel (10 geluiden in 3 seconden) → Wacht tot de geest moe wordt en vanzelf rust — [[0331 - The Male Psychology Doctor “There Is A Crisis Going On With Men!, “We’ve]] `58:17`
@@ -131,4 +135,4 @@ afleveringen: 25
 - **Reageren op een ADHD-diagnose**: Ga met je partner naar een therapeut voor parent guidance → Onderzoek psychosociale stressoren thuis, op school en met vrienden → Overweeg medicatie pas na alles geprobeerd te hebben — [[0446 - Child Attachment Expert Hidden Dangers Of Daycare, It Might Be Causing Fu]] `07:59`
 
 ## Verwant
-[[Trauma]], [[Sleep]], [[Parenting]], [[Loneliness]], [[Anxiety]], [[Depression]], [[Addiction]], [[Dopamine]], [[Creativity]], [[Happiness]], [[Cortisol]], [[Self-awareness]], [[Purpose]], [[Stress]], [[Meditation]]
+[[Trauma]], [[Sleep]], [[Loneliness]], [[Depression]], [[Parenting]], [[Anxiety]], [[Dopamine]], [[Addiction]], [[Creativity]], [[Happiness]], [[Cortisol]], [[Purpose]], [[Social media]], [[Self-awareness]], [[Stress]]

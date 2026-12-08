@@ -13,4 +13,4 @@ afleveringen: 1
 - Burgerdividend: mensen hebben aandelen in een instantie die vergunningen aan robot- en computebedrijven verkoopt; start rond 25.000 dollar per persoon en kan in het scenario oplopen tot ongeveer 10 miljoen dollar per persoon per jaar (inflatiegecorrigeerd). Dit moet er zijn voordat iedereen zijn baan kwijt is. ⚠️ — [[0597 - Will AI Take Your Job Before 2030 OpenAI Whistleblower's Warning!]] `1:25:24`
 
 ## Verwant
-[[Rationalization]], [[Transparency]], [[AGI]], [[Safety case]], [[Lie detection]], [[AI 2040 Plan A]], [[Race dynamics]], [[Reinforcement learning]], [[Loss of control]], [[Interpretability]], [[AI 2027]], [[Pre-training]], [[Inference]], [[Existential risk]], [[Technological unemployment]]
+[[AI 2040 Plan A]], [[Intelligence explosion]], [[Neural network]], [[Pre-training]], [[AI alignment]], [[Race dynamics]], [[AGI]], [[Reinforcement learning]], [[Loss of control]], [[Rationalization]], [[Inference]], [[Concentration of power]], [[Superintelligence]], [[AI regulation]], [[Safety case]]

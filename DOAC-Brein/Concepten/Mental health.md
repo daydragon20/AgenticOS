@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 75
+afleveringen: 77
 ---
 # Mental health
 
-*Komt voor in 75 aflevering(en).*
+*Komt voor in 77 aflevering(en).*
 
 ## Hoe gasten het zien
 - Hij erkent dat depressie echt is en vindt overdenken een grote oorzaak; zijn generatie en vader hebben dat moeten leren. — [[0059 - Eddie Hearn on Selling Matchroom For 5 Billion]]
@@ -50,6 +50,7 @@ afleveringen: 75
 - Hij zegt dat zijn mentale gezondheid geen feest is en dat zijn succes samenhangt met langdurig kunnen lijden. — [[0441 - MrBeast If You Want To Be Liked, Don't Help People! I Lost Tens Of Millio]]
 - Mannen plegen veel vaker zelfmoord en praten er weinig over. — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]]
 - Zijn dieptepunt in LA: instorten, geen sociaal leven en een brief aan zijn beste vriend; hij overwoog therapie. — [[0477 - Jimmy Fallon I Wasn’t Prepared For The Hate… It Was Brutal. I Was Starvin]]
+- Zelfzorg en het koesteren van familie ziet hij nu als de echte prioriteit. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]]
 - Rubin kreeg op zijn 33e paniekaanvallen en depressie na zakelijk verlies van zekerheid; therapie, medicatie en jaren herstel. — [[0617 - How Do You Know When Your Art Is Actually Finished]]
 
 ## Advies
@@ -103,6 +104,7 @@ afleveringen: 75
 - **Bereid je mentaal en financieel voor op een zwaardere tijd.** — Stevenson verwacht dat de armoede snel toeneemt. — [[0453 - EMERGENCY DEBATE They Lied About The Economy Recovering! Is A Financial A]] `2:12:45`
 - **Zoek hulp en vergeef jezelf in de zware jaren (18-45).** — Iedereen worstelt; online beeld van succes is niet echt. — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `2:14:26`
 - **Praat met een vertrouwd persoon als je het moeilijk hebt, ook al voelt het ontmannend.** — Wie zwijgt wordt eenzaam; emotie leren voelen helpt je zelf. — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `1:59:25`
+- **Oordeel niet snel over iemand die publiek wordt bekritiseerd; kijk een laag dieper.** — Liam werd vaak oneerlijk afgeschilderd terwijl hij kwetsbaar en puur was. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]] `1:38:54`
 - **Zoek een praktijk die je in jezelf grondt en doe daarbij therapie als dat past.** — Je moet eerst weten wat jij voelt voordat je kunt weten wat bij jou past. — [[0617 - How Do You Know When Your Art Is Actually Finished]] `2:13:59`
 
 ## Inzichten
@@ -292,6 +294,10 @@ afleveringen: 75
 - Galloway pleit voor beleid: beroepsonderwijs, nationale dienst (de laagste depressie onder jonge volwassenen in Israël), meer derde plekken en studieplekken; hij schat dat 'alle welvaart' decennialang naar witte mannen ging en jonge mannen nu daarvoor betalen. ⚠️ — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `2:05:37`
 - Dit was zijn laagste punt: geen vrienden, geen sociaal leven, geen geld voor gas of eten, mentaal ingestort en een brief aan zijn beste vriend ('ik verlies het'); hij overwoog therapie. — [[0477 - Jimmy Fallon I Wasn’t Prepared For The Hate… It Was Brutal. I Was Starvin]] `37:56`
 - Vaders ondersteunen mentale veerkracht en de sociale vaardigheden die nodig zijn tegen sociale angst, eetstoornissen, zelfbeschadiging, depressie en eenzaamheid; een veilige gehechtheid aan vader beschermt. — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `58:13`
+- Jonge mannen worstelen met suïcide; Steven noemt dat afwijzing en het gevoel overbodig te zijn terugkomt in afscheidsbrieven. McConaughey ziet de oplossing in een onsterfelijke uitdaging (geloof, beter zelf, waardigheid, kinderen) die zin geeft. ⚠️ — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `01:19:49`
+- Wie iemand wil helpen die worstelt, merkt vaak dat het in het geheim gebeurt en dat 150% inzet niet genoeg is; hij ervoer dit bij Felicity en Liam. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]] `1:18:39`
+- Liam Payne werd vaak verkeerd begrepen: hij was veilig, voorzichtig en zonder filter, en wilde graag gemogen worden. Wie hem hard beoordeelde, zag niet dat hij na de band nog zocht naar zijn plek in het openbaar. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]] `1:29:40`
+- Op de afsluitende vraag antwoordt hij dat hij de belangrijkste dingen niet perfect heeft geprioriteerd: als jonge man was hij niet in het hoofd om het belang van zelfzorg en familietijd te zien, alles nieuws leek aantrekkelijker. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]] `1:53:52`
 - Het gevoel opgesloten te zitten in een keuze (carrière, relatie) is volgens Rubin een gevoel dat iets moet sterven, maar niet je lichaam. Je kunt altijd de tafel verlaten, naar een goedkope mooie plek verhuizen en een ander spel spelen. — [[0617 - How Do You Know When Your Art Is Actually Finished]] `55:28`
 - Bezoek aan een vriend na een zelfmoordpoging: Rubin zei dat hij in de 'sweet spot' zat omdat hij op de resetknop had gedrukt en niets meer hoefde. Dat was het eerste waar de vriend op reageerde. (Dit was zijn verhaal; het is geen klinisch advies.) ⚠️ — [[0617 - How Do You Know When Your Art Is Actually Finished]] `1:01:40`
 - Op zijn 33e kreeg hij paniekaanvallen, slapeloosheid en misselijkheid toen een mentor werd weggestuurd en de opvolger zijn contract in twijfel trok. Hij had nooit instabiliteit gekend en 'miste de spieren' ervoor; het duurde jaren, ook nadat het zakelijke probleem was opgelost. — [[0617 - How Do You Know When Your Art Is Actually Finished]] `1:08:27`
@@ -302,4 +308,4 @@ afleveringen: 75
 - **Vier fundamenten van een gezond leven**: Voeding: wat je in je lichaam stopt → Beweging: hoe je je lichaam beweegt → Geest: een praktijk ontwikkelen die bij je past → Slaap: ervoor zorgen dat het klopt — [[0117 - Calm App Founder From $0 To $2 Billion By Making The World Meditate Micha]] `01:14:45`
 
 ## Verwant
-[[Resilience]], [[Parenting]], [[Leadership]], [[Social media]], [[Relationships]], [[Happiness]], [[Purpose]], [[Trauma]], [[Anxiety]], [[Work-life balance]], [[Authenticity]], [[Communication]], [[Grief]], [[Entrepreneurship]], [[Imposter syndrome]]
+[[Resilience]], [[Parenting]], [[Leadership]], [[Social media]], [[Purpose]], [[Relationships]], [[Happiness]], [[Grief]], [[Work-life balance]], [[Anxiety]], [[Authenticity]], [[Communication]], [[Trauma]], [[Imposter syndrome]], [[Entrepreneurship]]

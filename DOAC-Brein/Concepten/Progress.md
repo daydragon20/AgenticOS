@@ -28,4 +28,4 @@ afleveringen: 3
 - Een gevoel van subjectieve vooruitgang motiveert: Harvard Business Review-onderzoek met werkdagboeken toonde dat de beste werkdagen een gevoel van vooruitgang bevatten, zelfs klein; ook David Brailsford zei dat vooruitgang het team motiveerde (genoemd door Steven). — [[0384 - The Muscle Building Expert “Creatine Loading Is a Waste Of Time!”, They’r]] `1:51:30`
 
 ## Verwant
-[[Social media]], [[Meaning]], [[Scientific method]], [[Curiosity]], [[Polarization]], [[Life extension]], [[Emotion regulation]], [[Soundbite]], [[Active listening]], [[Effective communication]], [[Wisdom]], [[Objective truth]], [[Cognitive bias]], [[Mortality]], [[Marriage]]
+[[Meaning]], [[Social media]], [[Emotion regulation]], [[Scientific method]], [[Emotional intelligence]], [[Marriage]], [[Altruism]], [[Cognitive bias]], [[Curiosity]], [[Stardust]], [[Objective truth]], [[Passion]], [[Effective communication]], [[Polarization]], [[Active listening]]

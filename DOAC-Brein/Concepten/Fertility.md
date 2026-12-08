@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 16
+afleveringen: 17
 ---
 # Fertility
 
-*Komt voor in 16 aflevering(en).*
+*Komt voor in 17 aflevering(en).*
 
 ## Hoe gasten het zien
 - Onvruchtbaarheid en miskraam zijn een tragedie waar mensen geen controle over hebben, geen 'mishap' die je uitbuit. — [[0077 - Elizabeth Day Opens Up About Heartbreak, Miscarriage & Failure]]
@@ -35,6 +35,7 @@ afleveringen: 16
 - **Praat openlijk over vruchtbaarheid en overleg op tijd met een arts als je kinderen wilt.** — Niemand vertelde Michelle over de biologische klok en ze moest uiteindelijk naar IVF. — [[0466 - Former First Lady (Michelle Obama) This Is A Scam! People Were Running Fr]] `50:31`
 - **Plan het krijgen van kinderen als je ze wilt en praat erover met vriendinnen en een arts.** — De beslissing is niet helemaal van jou en de weg is moeilijker dan gedacht. — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]] `01:53:58`
 - **Praat open over onvruchtbaarheid en zwangerschapsverlies met vrienden.** — Het doorbreekt het laatste taboe en maakt het minder isolerend. — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]] `01:50:52`
+- **Overweeg vroeg je vruchtbaarheid veilig te stellen (eicellen of embryo's invriezen).** — Patrick en Bartlett wijzen op spijt bij mensen die de optie niet meer hebben. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `2:51:39`
 - **Gebruik als zwangere vrouw geen cosmetica en eet biologisch fruit.** — Het ongeboren kind is veel kwetsbaarder en dit kan volgens hem tot de helft van het probleem oplossen. — [[0592 - Billionaire's WARNING I'm SELLING. The Crash Is Already Here!]] `1:27:32`
 - **Eet minder gespoten fruit en groente als je zwanger wilt worden.** — Studies in een fertiliteitskliniek toonden betere zaadtelling en meer levendgeboren kinderen. — [[0592 - Billionaire's WARNING I'm SELLING. The Crash Is Already Here!]] `1:16:44`
 - **Overweeg vooraf eicellen of embryos in te vriezen als je kinderen wilt.** — Vruchtbaarheid daalt ook bij 33-35 jaar en kost vaak jaren om te lukken. — [[0592 - Billionaire's WARNING I'm SELLING. The Crash Is Already Here!]] `1:30:10`
@@ -89,4 +90,4 @@ afleveringen: 16
 - **Persoonlijke herstelroute van de gast**: Ontstekingsbevorderend voedsel weglaten (klachten verdwenen in ca. 2 weken) → Eigen maaltijden koken met kwaliteitsvoeding → Make-up, parfum en geurstoffen verwijderen → Kwikamalgaamvullingen laten vervangen → Testen na elke verandering; menstruatie kwam terug na ca. 3 maanden, zwanger binnen 9 maanden — [[0405 - No.1 Toxicologist Stop Using Scented Candles! These Products Were Making]] `25:29`
 
 ## Verwant
-[[Resilience]], [[Exercise]], [[Loneliness]], [[Grief]], [[Sleep]], [[Parenting]], [[Self-worth]], [[Relationships]], [[Social media]], [[Communication]], [[Insulin resistance]], [[Dopamine]], [[IVF]], [[Miscarriage]], [[Stress]]
+[[Resilience]], [[Exercise]], [[Loneliness]], [[Grief]], [[Insulin resistance]], [[Sleep]], [[Parenting]], [[Self-worth]], [[Social media]], [[Communication]], [[Relationships]], [[Dopamine]], [[Protein]], [[Miscarriage]], [[IVF]]

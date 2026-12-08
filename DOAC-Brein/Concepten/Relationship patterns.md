@@ -19,4 +19,4 @@ afleveringen: 3
 - Ongezonde patronen veranderen niet doordat de ander verandert; jij kunt de energie die jij in de dynamiek stopt wel veranderen. — [[0304 - Mel Robbins Saying These 2 Words Will Fix Your Anxiety! The New Trick For]] `50:43`
 
 ## Verwant
-[[Trauma]], [[Happiness]], [[Control]], [[Anxiety]], [[Self-awareness]], [[Empathy]], [[Therapy]], [[Accountability]], [[Motivation]], [[Leadership]], [[Expectations]], [[Parenting]], [[Attention to detail]], [[Curiosity]], [[Hiring]]
+[[Trauma]], [[Happiness]], [[Expectations]], [[Leadership]], [[Curiosity]], [[Anxiety]], [[Attention to detail]], [[Motivation]], [[Self-awareness]], [[Empathy]], [[Control]], [[Hiring]], [[Boundaries]], [[Accountability]], [[Parenting]]

@@ -38,4 +38,4 @@ afleveringen: 5
 - Studies met een vaste D-dosis (bijv. 4.000 IE) zonder bloedspiegel, seizoen of zonblootstelling gemeten zijn slecht opgezet, want hormonen horen in een smalle band te blijven. — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]] `47:39`
 
 ## Verwant
-[[Sleep]], [[Longevity]], [[Gratitude]], [[Autonomic nervous system]], [[Exercise]], [[Motivation]], [[Resilience]], [[Recovery]], [[REM sleep]], [[Calories in calories out]], [[Resistance training]], [[Sleep apnea]], [[Gut microbiome]], [[Trauma]], [[Nicotine]]
+[[Sleep]], [[Longevity]], [[Gratitude]], [[Exercise]], [[Autonomic nervous system]], [[Recovery]], [[Motivation]], [[REM sleep]], [[Resilience]], [[Resistance training]], [[Sleep apnea]], [[Calories in calories out]], [[Trauma]], [[Gut microbiome]], [[Nicotine]]

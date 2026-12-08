@@ -19,4 +19,4 @@ afleveringen: 2
 - Verbale vulwoorden zoals 'um', 'like' en 'okay' zijn een gewoonte. Op een podium vermijden, in gewone gesprekken is het minder erg. Een senior partner laat een junior zijn transcript nalezen om vulwoorden te zien. — [[0452 - The Speaking Coach The One Word All Liars Use! Stop Saying This Word, It']] `2:03:02`
 
 ## Verwant
-[[Small talk]], [[Body language]], [[Pitch variety]], [[Rapport]], [[Pause]], [[Accent]], [[Storytelling]], [[Public speaking]], [[Mirroring]], [[Identity]], [[VAKS]], [[Rate of speech]], [[Neutral ears]], [[Volume]], [[Nervousness]]
+[[Small talk]], [[Body language]], [[Yes and technique]], [[Storytelling]], [[Volume]], [[Pause]], [[Record and review]], [[Tonality]], [[Proxemics]], [[Rate of speech]], [[Rapport]], [[Introversion]], [[Accent]], [[Vocal foundations]], [[Public speaking]]

@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 40
+afleveringen: 42
 ---
 # Longevity
 
-*Komt voor in 40 aflevering(en).*
+*Komt voor in 42 aflevering(en).*
 
 ## Hoe gasten het zien
 - Het verlengen en verbeteren van de gezonde levensduur; geen onsterfelijkheid maar vertraging, stopzetting en omkering van veroudering. — [[0073 - A Billionaire’s Guide To Healing Your Mind And Extending Your Life - Chri]]
@@ -20,6 +20,8 @@ afleveringen: 40
 - Fallon wil gezond oud worden voor zijn kinderen: beter eten, dagelijks wandelen, minder drinken, checkups. — [[0477 - Jimmy Fallon I Wasn’t Prepared For The Hate… It Was Brutal. I Was Starvin]]
 - Vanaf je 30e sturen op eten, drinken, slaap en beweging, met het oog op leven tot 120. — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]]
 - De gast wil dat alle 'schakels' (organen) sterk blijven en niet slechts de zwakste worden gecompenseerd door medicijnen. — [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]]
+- Doel is invaliditeit aan het einde van het leven (gemiddeld 16 jaar) te verkleinen met dieet, slaap, beweging en periodiek vasten. — [[0507 - Water Fasting Scientist Surprising Link Between Fasting & Cancer! Fasting]]
+- Levensverlenging; de gast ziet veroudering als een ziekte die genezen kan worden, vermoedelijk met één doorbraak. — [[0508 - Roman Yampolskiy These Are The Only 5 Jobs That Will Remain In 2030 & Pro]]
 - Honderden jaren leven acht Greene mogelijk, eeuwig leven niet. — [[0607 - Are We Living In A Simulation The Physics That Proves We Might Be]]
 - Kerr waarschuwt voor illusie en gebrek aan bewijs in de longevity-beweging en pleit voor goed leven en healthspan. — [[0625 - What Do 1,500 Dying Patients Reveal About Love, Regret & The Afterlife]]
 
@@ -105,6 +107,11 @@ afleveringen: 40
 - Seheult ziet het lichaam als een ketting van schakels (organen); medicijnen beschermen de zwakste schakel ten koste van andere, dus leefstijl moet alle schakels versterken. — [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]] `03:35`
 - Chronische ziekten die hij tijdens COVID op de IC zag (obesitas, hartziekte, nierziekte, dementie) delen mitochondriale dysfunctie; de output van mitochondria daalt met leeftijd met ongeveer 70%. — [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]] `20:45`
 - Een Zweedse studie uit 2011 (20 tot 30 duizend vrouwen, 20 jaar gevolgd) vond dat wie het meest buiten kwam de laagste sterfte had; weinig buiten zijn was even riskant als roken. Het is een associatie, maar met dosis-responscurve (Bradford Hill). ⚠️ — [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]] `47:40`
+- Een nieuw onderzoek volgt 2000 tot 3000 mensen levenslang om te zien of dieet, slaap, beweging en periodiek vasten de gemiddeld 16 jaar invaliditeit aan het einde van het leven kunnen verkleinen. — [[0507 - Water Fasting Scientist Surprising Link Between Fasting & Cancer! Fasting]] `1:14:06`
+- Ouderdom is volgens de gast een ziekte die te genezen is. Hij vermoedt dat ergens in ons genoom een verjongingslus zit die op maximaal ongeveer 120 jaar staat en die we kunnen resetten, mogelijk met één doorbraak en AI-versnelling. ⚠️ — [[0508 - Roman Yampolskiy These Are The Only 5 Jobs That Will Remain In 2030 & Pro]] `1:07:36`
+- Overbevolking is geen probleem bij eeuwig leven, want mensen stoppen dan met voortplanten; je krijgt kinderen omdat je een vervanger wilt. Buiten één continent krimpen populaties al. — [[0508 - Roman Yampolskiy These Are The Only 5 Jobs That Will Remain In 2030 & Pro]] `1:08:08`
+- Longevity escape velocity: als medische doorbraken elk jaar meer dan een jaar toevoegen, leef je eeuwig. Het begrijpen van het menselijk genoom, centenarians en dieren die niet verouderen, kan snelle doorbraken geven. ⚠️ — [[0508 - Roman Yampolskiy These Are The Only 5 Jobs That Will Remain In 2030 & Pro]] `1:09:40`
+- Waarom zou je op een bepaald moment willen sterven? De gast ziet instemming met sterven als gewenning aan de standaard. Met eindeloos leven kun je plannen maken over honderden jaren, en je onthoudt toch maar de hoogtepunten. — [[0508 - Roman Yampolskiy These Are The Only 5 Jobs That Will Remain In 2030 & Pro]] `1:10:12`
 - Veroudering is geen universele excuus: slaap neemt iets af, maar je kunt veel weerstand bieden; Galpin vindt longevity als 'niet verouderen' saai en wil dat je kunt doen wat je wilt (bijv. nog dunken op je 70e), dus prestatie en niet alleen gezondheidsduur. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `1:25:13`
 - Dood is toename van entropie; verouderingsprocessen kunnen mogelijk worden vertraagd, maar niet op kosmische tijdschaal. Honderden jaren zijn mogelijk, eeuwig leven niet. — [[0607 - Are We Living In A Simulation The Physics That Proves We Might Be]] `25:29`
 - Ook als we 500 jaar leefden zouden we op 450 hetzelfde denken als nu op 70 of 80: de ontkenning van de dood en het ritme van het leven blijven. — [[0607 - Are We Living In A Simulation The Physics That Proves We Might Be]] `27:35`
@@ -119,4 +126,4 @@ afleveringen: 40
 - **Longevity-basis volgens Young Forever**: Eet echt voedsel; elimineer ultrabewerkt voedsel → Beperk suiker en bloemproducten drastisch → Houd 12-14 uur nachtvasten aan en eet 3 uur voor bedtijd niets → Begin de dag met 30-40 g eiwit → Bouw je bord op met circa 75% kleurrijke groenten en circa 25% eiwit, plus goede vetten → Doe krachttraining minstens 3 keer per week 20 minuten → Beheer stress (meditatie, natuur) → Investeer in gemeenschap en relaties → Heb plezier — [[0341 - The Longevity Expert The Truth About Ozempic, The Magic Weight Loss Drug]] `01:18:01`
 
 ## Verwant
-[[Sleep]], [[Resilience]], [[Mental health]], [[Parenting]], [[Gratitude]], [[Relationships]], [[Anxiety]], [[Trauma]], [[Loneliness]], [[Stress]], [[Circadian rhythm]], [[Addiction]], [[Leadership]], [[Motivation]], [[Grief]]
+[[Sleep]], [[Resilience]], [[Mental health]], [[Parenting]], [[Gratitude]], [[Relationships]], [[Anxiety]], [[Trauma]], [[Loneliness]], [[Stress]], [[Circadian rhythm]], [[Addiction]], [[Intermittent fasting]], [[Leadership]], [[Grief]]

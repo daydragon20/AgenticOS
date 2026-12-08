@@ -14,4 +14,4 @@ afleveringen: 2
 - Succes herdefiniëren als groei en leren maakt falen minder pijnlijk: falen is dan niet het bedrijf verliezen maar je eigen weg kwijtraken door een leven te leiden dat niet van jou is. — [[0055 - Overcoming Depression, Burnout, Anxiety and Insomnia with Dan Murray-Sert]] `01:18:56`
 
 ## Verwant
-[[Entrepreneurship]], [[Imposter syndrome]], [[Gratitude]], [[B vitamins]], [[Sleep]], [[Habit formation]], [[Omega-3]], [[Relationships]], [[Insomnia]], [[Walking]], [[Brain care]], [[Supplement]], [[Anxiety]], [[Depression]], [[Intrinsic motivation]]
+[[Imposter syndrome]], [[Entrepreneurship]], [[Psychedelics]], [[Default mode network]], [[Depression]], [[Gratitude]], [[B vitamins]], [[Company values]], [[Nutrition]], [[Anxiety]], [[Fear of death]], [[Habit formation]], [[Failure]], [[Walking]], [[OKR]]

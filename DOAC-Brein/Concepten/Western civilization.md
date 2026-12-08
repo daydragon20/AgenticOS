@@ -24,4 +24,4 @@ afleveringen: 1
 - Een woke-president kan een nog sterkere woke-tegenreactie uitlokken en omgekeerd; Kisin vindt de oorlog in Oekraïne belangrijker en denkt dat Trump het meest kans heeft op een oplossing. ⚠️ — [[0387 - The Anti-Woke Expert “USA & UK Are Brainwashed!”]] `1:27:04`
 
 ## Verwant
-[[Freedom of reach]], [[Tradeoff denialism]], [[Tribalism]], [[Disinformation]], [[National debt]], [[Wokeness]], [[Responsibility]], [[Political correctness]], [[Social media]], [[Religion]], [[Capitalism]], [[Nuclear power]], [[Parenting]], [[Intersectionality]], [[Trade-off]]
+[[Ideology]], [[Responsibility]], [[Nuclear power]], [[Climate change]], [[Stereotype threat]], [[Perception]], [[Tradeoff denialism]], [[Loneliness]], [[National debt]], [[Marxism]], [[Political correctness]], [[Parenting]], [[Trade-off]], [[Social media]], [[Masculinity]]

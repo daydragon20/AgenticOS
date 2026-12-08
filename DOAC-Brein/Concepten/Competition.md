@@ -89,4 +89,4 @@ afleveringen: 20
 - White denkt dat hij in boxing wint omdat de sport kapot is, hij weet hoe hij het moet repareren, en de huidige promoters het slecht doen; hij ziet zichzelf twee jaar voor op schema. ⚠️ — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `1:24:36`
 
 ## Verwant
-[[Entrepreneurship]], [[Parenting]], [[Leadership]], [[Resilience]], [[Self-awareness]], [[Creativity]], [[Company culture]], [[Focus]], [[Communication]], [[Product-market fit]], [[Mental health]], [[Relationships]], [[Emotional regulation]], [[Networking]], [[Decision making]]
+[[Entrepreneurship]], [[Parenting]], [[Leadership]], [[Resilience]], [[Self-awareness]], [[Creativity]], [[Company culture]], [[Focus]], [[Communication]], [[Product-market fit]], [[Networking]], [[Emotional regulation]], [[Decision making]], [[Burnout]], [[Happiness]]

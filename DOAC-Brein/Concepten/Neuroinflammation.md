@@ -24,4 +24,4 @@ afleveringen: 2
 - Ketogeen eten verlaagt ontsteking, oxidatieve stress en insulineresistentie én verbetert de balans van hersenstoffen. Welke aandoening je krijgt bij slechte metabole gezondheid hangt van aanleg af; Alzheimer, bipolaire stoornis, diabetes of depressie zijn volgens Ede varianten van dezelfde metabole storing. ⚠️ — [[0429 - Keto Diet Specialist What The Keto Diet Is Really Doing To Your Body! Can]] `27:05`
 
 ## Verwant
-[[Gut microbiome]], [[Insulin resistance]], [[Strength training]], [[Addiction]], [[Fertility]], [[Food noise]], [[Circadian rhythm]], [[Compounding pharmacy]], [[Peptide]], [[Heat shock proteins]], [[Microdosing]], [[Metabolic dysfunction]], [[Leptin resistance]], [[Risk-reward ratio]], [[GLP-1]]
+[[Insulin resistance]], [[Gut microbiome]], [[Dopamine]], [[Sarcopenia]], [[Strength training]], [[Food noise]], [[Microdosing]], [[Compounding pharmacy]], [[Epigenetics]], [[Metabolic dysfunction]], [[Protein]], [[Heat shock proteins]], [[Bioidentical hormone replacement]], [[Leptin resistance]], [[Risk-reward ratio]]

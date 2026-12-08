@@ -26,4 +26,4 @@ afleveringen: 4
 - Groei kwam alleen via vrienden die het elkaar vertelden, omdat communiceren met foto's nieuw gedrag was. Voor die tijd waren foto's om kostbare momenten te bewaren, niet om mee te praten. — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]] `32:31`
 
 ## Verwant
-[[Product-market fit]], [[Hiring]], [[Focus]], [[Marketing]], [[Authenticity]], [[Leadership]], [[Imposter syndrome]], [[Ambitie]], [[Schaal en cultuur]], [[Emotionele connectie met eten]], [[Dogfooding]], [[Geld en geluk]], [[Identiteit en werk]], [[Relaties]], [[Angst en stress]]
+[[Product-market fit]], [[Hiring]], [[Marketing]], [[Focus]], [[Authenticity]], [[Leadership]], [[Imposter syndrome]], [[Rider welzijn]], [[Identiteit en werk]], [[Beursgang]], [[Ontslag]], [[Onzekerheid]], [[Ambitie]], [[Veerkracht]], [[Geld en geluk]]

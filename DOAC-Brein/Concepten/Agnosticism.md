@@ -28,4 +28,4 @@ afleveringen: 3
 - Tyson weigert het label atheïst: een label geeft anderen vrijheid om niet meer na te denken over wie je bent, en leidt in zijn ogen tot oorlog en bloedvergieten. — [[0596 - Neil deGrasse Tyson Aliens, Simulation Theory and Black Holes]] `19:21`
 
 ## Verwant
-[[Meaning of life]], [[Scientific method]], [[Big Bang]], [[Simulation hypothesis]], [[Correlation vs causation]], [[Gratitude]], [[Astrology]], [[Cosmic inflation]], [[Faith]], [[Imposter syndrome]], [[Experimentation]], [[Parenting]], [[Panspermia]], [[Fermi paradox]], [[Prayer]]
+[[Meaning of life]], [[Scientific method]], [[Big Bang]], [[Simulation hypothesis]], [[Correlation vs causation]], [[Connection]], [[Experimentation]], [[Gratitude]], [[Panspermia]], [[Cosmic inflation]], [[Ambiguity tolerance]], [[Prayer]], [[Infinite game]], [[Redshift]], [[Parenting]]

@@ -13,4 +13,4 @@ afleveringen: 1
 - In een glazen-doos-wereld is gepolijste PR voorbij; mensen willen meer van wie je echt bent. Zelfs ruwe onvolkomenheden maken een politicus voorspelbaar en dus vertrouwd. — [[0496 - Gavin Newsom, The Next President Of The US America's At Breaking Point &]] `59:03`
 
 ## Verwant
-[[Authenticity]], [[Dyslexia]], [[Empathy]], [[Humility]], [[Democracy]], [[Homelessness]], [[Entrepreneurship]], [[Narrative]], [[Childhood trauma]], [[Abundance mindset]], [[Alcohol]], [[Rule of law]], [[Fail forward]], [[Populism]], [[Loneliness]]
+[[Narrative]], [[Alcohol]], [[Fail forward]], [[Purpose and meaning]], [[Childhood trauma]], [[Dyslexia]], [[Democracy]], [[Homelessness]], [[Authenticity]], [[Leadership]], [[Loneliness]], [[Loyalty]], [[Masculinity crisis]], [[Populism]], [[Humility]]

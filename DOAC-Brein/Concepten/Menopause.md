@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 18
+afleveringen: 20
 ---
 # Menopause
 
-*Komt voor in 18 aflevering(en).*
+*Komt voor in 20 aflevering(en).*
 
 ## Hoe gasten het zien
 - Perimenopauze gaf haar lage eigenwaarde, angst, hersenmist en minder plezier; ze herkende het pas door een gast in haar podcast. — [[0191 - Gabby Logan Opens Up About Her Heartbreaking Past]]
@@ -20,6 +20,8 @@ afleveringen: 18
 - Daling van oestrogeen leidt tot vaginale atrofie, pijn bij seks en urineweginfecties, behandelbaar met lokaal oestrogeen. — [[0427 - Sex & Infertility Expert You Need To Grow Your Sex Span! This Is Killing]]
 - Overgang met schommelend en dalend oestrogeen met effecten op hart, hersenen, vet, slaap en voedselrespons. — [[0432 - Leading Nutritional Scientist Seed Oils Are Not Bad For You! Eating This]]
 - Moment waarop de menstruatie definitief stopt; Szal ziet veel klachten als voorkomelijk met hormoontherapie en leefstijl. — [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]]
+- Transitie (midden 40 tot midden 50) met klachten die naleving bemoeilijken; verwachtingen verlagen in plaats van het hele programma om te gooien. — [[0505 - Fat Burning Expert The Real Reason You Can’t Lose Weight! PCOS, Menopause]]
+- Medisch een enkele dag: één jaar na de laatste menstruatie; feitelijk het stoppen van de eierstokfunctie. — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]]
 - Estrogeen speelt een rol in creatinemetabolisme; creatine kan spier- en botverlies rond de overgang helpen vertragen. — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]]
 - Volgens Rubin een soort castratie-event: estrogeen zakt naar nul en dat raakt bot, brein, hart, blaas en seksuele gezondheid. — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]]
 - In perimenopauze verandert slaap, zoutregulatie en trainingsrespons; hormoontherapie vervangt leefstijl niet. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]]
@@ -43,6 +45,7 @@ afleveringen: 18
 - **Verbeter je eetpatroon in de overgang (meer plantendiversiteit, vezels, Mediterraan).** — Mogelijk 30-35% minder symptomen. — [[0432 - Leading Nutritional Scientist Seed Oils Are Not Bad For You! Eating This]] `1:52:11`
 - **Wees kritisch op overgangssupplementen; sojaisoflavonen zijn de enige met enig bewijs.** — Berry waarschuwt voor 'menowashing'. — [[0432 - Leading Nutritional Scientist Seed Oils Are Not Bad For You! Eating This]] `1:54:15`
 - **Bespreek HRT met een arts als je overgangsklachten hebt.** — Bewijs voor symptoomverlichting is sterk; mogelijk gunstig voor bloeddruk, cholesterol en buikvet. — [[0432 - Leading Nutritional Scientist Seed Oils Are Not Bad For You! Eating This]] `1:51:40`
+- **Verlaag je verwachting in de overgang, maar houd eiwit en training gelijk.** — Klachten en stress maken naleving lastiger; er is niets speciaals nodig. — [[0505 - Fat Burning Expert The Real Reason You Can’t Lose Weight! PCOS, Menopause]] `34:20`
 
 ## Inzichten
 - Menopauze kan vrouwen met topcarrières doen stoppen door angst, lage eigenwaarde en hersenmist. Een hedgefondsvriendin nam testosteron om haar baan niet kwijt te raken; vrouwen hebben testosteron nodig dat daalt in de midlife. ⚠️ — [[0191 - Gabby Logan Opens Up About Her Heartbreaking Past]] `56:08`
@@ -114,6 +117,11 @@ afleveringen: 18
 - Veel menopauzeklachten zijn volgens Szal vermijdbaar met vroege hormoontherapie en leefstijl; artsen zeggen vaak alleen 'u wordt ouder' of schrijven de pil voor, wat ze niet de juiste oplossing vindt. ⚠️ — [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]] `1:15:20`
 - In de menopauze valt de 'hormonale sluier' weg: voorheen schommelende hormonen maakten vrouwen soepel en accommoderend; daarna spreken ze hun waarheid en neemt het scheidingspercentage toe, aldus Szals mentor. ⚠️ — [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]] `1:27:23`
 - Na de menopauze, door de lange leeftijd daarna, stijgt het aantal scheidingen na 50 dat door vrouwen wordt ingezet: de partner die goed was voor gezinsopbouw past niet per se bij de volgende levensfase. ⚠️ — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `12:48`
+- In de menopauze kunnen opvliegers, gewrichtspijn, slaapproblemen en seksuele veranderingen naleving moeilijker maken; niet het lichaam maar de verwachting hoeft aangepast: streef naar ongeveer een halve pond per week in plaats van een pond. — [[0505 - Fat Burning Expert The Real Reason You Can’t Lose Weight! PCOS, Menopause]] `33:19`
+- Midlife is een piek van psychologische stress (zieke ouders, kinderen, carriere) en die leidt af van het programma. Menopause-doem is mythologie: de SWAN-studie vond gemiddeld 1,6 kg vetwinst en 0,2 kg spierverlies over de hele overgang. — [[0505 - Fat Burning Expert The Real Reason You Can’t Lose Weight! PCOS, Menopause]] `35:54`
+- Voor een hooggetrainde perimenopauzale cliënte die de laatste 8 pond vet wilde verliezen was 1-2 pond per maand het realistische tempo; visualiseren met een gallon boter of 32 stukken boter maakt het tastbaar. — [[0505 - Fat Burning Expert The Real Reason You Can’t Lose Weight! PCOS, Menopause]] `1:06:28`
+- Minder dan 1% van het onderzoeksgeld gaat naar vrouwen boven de 40, terwijl vrouwen 51% van de bevolking en ± 80% van de gezondheidsbeslissingen vertegenwoordigen. Vrouwen leven gemiddeld 6 jaar langer maar ± 20% van hun leven in slechte gezondheid. — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]] `6:44`
+- Perimenopause begint gemiddeld 7 tot 10 jaar voor de menopauze (bij ± 51 jaar), dus rond midden dertig tot veertig; een 46- tot 48-jarige met cyclus zit vrijwel zeker in perimenopauze. — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]] `2:48:59`
 - Bij postmenopauzale vrouwen verminderde creatine plus krachttraining het verlies van botdichtheid rond de heup en hield de botstructuur beter intact, maar het bouwt geen bot op en is geen osteoporosebehandeling. — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `26:17`
 - Estrogeen is betrokken bij creatinemetabolisme in spier en brein; rond de overgang kan creatine botverlies, spierverlies en cognitie ondersteunen, en jongere vrouwen zouden misschien weefselreserves kunnen opbouwen. — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `55:09`
 - Zelfs de rijkste en beroemdste vrouwen krijgen geen goede hormoon- en seksuele zorg, omdat artsen er niet voor zijn opgeleid. De opleiding in medische school en residentie bevat het nauwelijks. — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]] `03:35`
@@ -125,4 +133,4 @@ afleveringen: 18
 - **Mosconi's persoonlijke menopauze-voorbereiding**: Eet voedzaam en mediterraan met veel antioxidanten → Beweeg regelmatig op matige intensiteit → Zorg voor slaaphygiëne en neem decaf → Verminder stress → Vermijd plastic en andere toxines (glas in de keuken, gefilterd huiswater) → Laat regelmatig medische controles doen → Overweeg op het juiste moment hormoontherapie (nog niet besloten) — [[0359 - The Menopause Doctor This Diet Delays Menopause! They're Lying To You Abo]] `52:10`
 
 ## Verwant
-[[Estrogen]], [[Hormone replacement therapy]], [[Sleep]], [[Insulin resistance]], [[Vitamin D]], [[Testosterone]], [[Perimenopause]], [[Communication]], [[Protein]], [[Trauma]], [[Alcohol]], [[Grief]], [[Dopamine]], [[Muscle mass]], [[Circadian rhythm]]
+[[Hormone replacement therapy]], [[Estrogen]], [[Insulin resistance]], [[Sleep]], [[Perimenopause]], [[Testosterone]], [[Vitamin D]], [[Protein]], [[Communication]], [[Menstrual cycle]], [[Cortisol]], [[Circadian rhythm]], [[Intermittent fasting]], [[Creatine]], [[PCOS]]

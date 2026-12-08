@@ -19,4 +19,4 @@ afleveringen: 1
 - **Cue-cyclus doorbreken**: Merk op welke cue je ziet (bijvoorbeeld lip purse, oogrol). → Benoem het in je hoofd ('noted', 'clocked'). → Controleer of de cue echt negatief is of neutraal/nieuwsgierig. → Vraag zo nodig door voor meer informatie. — [[0414 - The Body Language Expert Stop Using This, It’s Making People Dislike You,]] `41:20`
 
 ## Verwant
-[[Mindset]], [[Conversation]], [[Levels of intimacy]], [[Resting face]], [[Nonverbal bridge]], [[Dating]], [[Ambivalent relationship]], [[Vulnerability]], [[Habit]], [[Eye contact]], [[Lie detection]], [[Public speaking]], [[First impression]], [[Pygmalion effect]], [[Amygdala]]
+[[Resting face]], [[Cue cycle]], [[Vulnerability]], [[Weak ties]], [[Friendship]], [[Facial feedback]], [[Habit]], [[Nonverbal bridge]], [[Emotional contagion]], [[Career]], [[Levels of intimacy]], [[Proxemics]], [[Priming]], [[Ambiversion]], [[Question inflection]]

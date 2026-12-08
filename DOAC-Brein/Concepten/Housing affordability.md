@@ -14,4 +14,4 @@ afleveringen: 1
 - Voor middenklasse en brede welvaart is bezit essentieel: Stevenson stelt dat geen land in de geschiedenis brede welvaart bood zonder dat gewone gezinnen bezit hadden; Singapore (staat bezit/beheert veel woningen, 25% van BBP) wordt als voorbeeld genoemd en betwist. ⚠️ — [[0453 - EMERGENCY DEBATE They Lied About The Economy Recovering! Is A Financial A]] `1:33:18`
 
 ## Verwant
-[[Mental health]], [[Baby boomers]], [[Wealth tax]], [[Wealth creation]], [[Remote work]], [[Entrepreneurship]], [[Monetary policy]], [[Wealth inequality]], [[Inheritance tax]], [[Social mobility]], [[Monopoly]], [[Capital flight]], [[Middle class]], [[Personal agency]], [[Technology disruption]]
+[[Remote work]], [[Inflation]], [[Personal agency]], [[Technology disruption]], [[Middle class]], [[Economic freedom]], [[Capital flight]], [[Government spending]], [[Social mobility]], [[Wealth creation]], [[Austerity]], [[Inheritance tax]], [[Survivorship bias]], [[Baby boomers]], [[Meritocracy]]

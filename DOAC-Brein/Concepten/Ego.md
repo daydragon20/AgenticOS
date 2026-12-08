@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 29
+afleveringen: 31
 ---
 # Ego
 
-*Komt voor in 29 aflevering(en).*
+*Komt voor in 31 aflevering(en).*
 
 ## Hoe gasten het zien
 - Woede ontstaat wanneer je vergroeit met je ego (mijn vrouw, mijn huis); je kunt je ego zien in plaats van het te zijn. — [[0057 - E56 She Cheated On Me and Thats Not All - with Dr. Aria]]
@@ -30,6 +30,8 @@ afleveringen: 29
 - Een sterke kracht die in de militaire geschiedenis en in bedrijven tot fatale fouten leidt. — [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]]
 - Het eigen ego opzij zetten voor wat de kans op succes van het bedrijf vergroot was volgens Randolph zijn beste beslissing. — [[0372 - Former Netflix CEO “They're Lying To You About Hard Work!” Building a $27]]
 - Hij probeert zijn ego niet de baas te laten zijn, ook niet bij de Jon Jones-situatie. — [[0488 - Tom Aspinall The UFC Doesn't Want You To Know This! Jon Jones Wasn't Livi]]
+- Competitie en gevoel van ontoereikendheid komen voort uit identificatie met een klein lichaam in ruimte-tijd. — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]]
+- Alles wat volgt op 'ik ben ...'; een hyperactief ego en default mode network hangen samen met depressie en nihilisme. — [[0515 - Atheist vs Christian vs Spiritual Thinker The Paperclip Problem That Expo]]
 - Ego en verlangen zijn hetzelfde woord: groot verlangen is nodig om groots te bouwen, maar moet beheerst worden omdat het blind maakt voor fouten. — [[0619 - Adam Neumann The Real Story Behind WeWork and a $4 Billion Cab Ride]]
 
 ## Advies
@@ -47,6 +49,9 @@ afleveringen: 29
 - **Beloof jezelf in een crisis welk leven je wilt en houd je eraan.** — Dat gaf hem richting na de diagnose van zijn zoon. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]] `46:40`
 - **Zorg dat je geen ruzie hoeft te winnen: wees ervaren in het zoeken naar het juiste antwoord, niet in gelijk krijgen.** — Seniore ondernemers geven om succes, niet om hun oorspronkelijke hypothese. — [[0372 - Former Netflix CEO “They're Lying To You About Hard Work!” Building a $27]] `26:37`
 - **Vraag jezelf regelmatig af of jij de juiste persoon bent voor wat het bedrijf morgen nodig heeft.** — Randolph's stap terug als CEO was zijn slimste beslissing en leidde tot de renaissance van Netflix. — [[0372 - Former Netflix CEO “They're Lying To You About Hard Work!” Building a $27]] `46:01`
+- **Probeer te stoppen met jezelf bewijzen en vergelijken met anderen.** — Gevoelens van ontoereikendheid en competitie komen voort uit een te klein zelfbeeld. — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]] `30:01`
+- **Haal je identiteit niet uit prestaties, titels of lof.** — Over duizend jaar kent niemand ons; je leert wie je bent door te zien wat je niet bent. — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]] `1:45:15`
+- **Werk aan je ego en je identificaties.** — Wat je denkt dat je bent staat het gevoel van doel in de weg. — [[0515 - Atheist vs Christian vs Spiritual Thinker The Paperclip Problem That Expo]] `3:06:27`
 - **Stel bij een veel groter aanbod dan gepland eerst jezelf de vraag: wat is mijn bedoeling en ben ik klaar voor zoveel geld?** — Het ego werd bij Neumann wakker en hij verloor de missie. — [[0619 - Adam Neumann The Real Story Behind WeWork and a $4 Billion Cab Ride]] `1:05:22`
 
 ## Inzichten
@@ -123,6 +128,15 @@ afleveringen: 29
 - Het dromen van een succesvol bedrijf en het dromen van zelf CEO zijn twee verschillende dromen; het ego opzij zetten was volgens Randolph de slimste beslissing die hij bij Netflix nam en leidde tot de renaissance van het bedrijf. — [[0372 - Former Netflix CEO “They're Lying To You About Hard Work!” Building a $27]] `43:57`
 - Kandidaten met indrukwekkende cv's (profsporters, een ex-honkballer van de Diamondbacks) vallen vaak snel uit: ze zijn gewend de beste te zijn, en instructeurs prikken juist in dat ego. — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]] `23:17`
 - Haters en mensen die zeiden dat hij pundit kon worden, motiveerden hem om terug te komen; hij weigerde 'gewone mensen' te laten bepalen hoe hij functioneert. — [[0488 - Tom Aspinall The UFC Doesn't Want You To Know This! Jon Jones Wasn't Livi]] `1:10:27`
+- Het idee dat je een lichaam van 160 lb in ruimte-tijd bent dat snel dood gaat, is ook slechts een theorie. Wie dat gelooft voelt zich klein en onbelangrijk en gaat concurreren, ook tussen religies en landen. — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]] `26:56`
+- Als je beseft dat je de wereld zelf rendert (zoals de rode Mustang in een VR-spel alleen bestaat als je kijkt) en dus niets hoeft te bewijzen, valt de basis weg voor ego, competitie en minderwaardigheidsgevoel. ⚠️ — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]] `30:01`
+- Hoffman ervaart zelf stress en lijden en stelt dat dat voortkomt uit het geloven van illusies: dat hij iets moet worden, beter moet zijn of iets moet bewijzen. Lijden zit in identificatie met het avatar; hij koos dat om wakker te worden. ⚠️ — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]] `1:41:35`
+- Relatie tot iets groters dan jezelf vermindert activiteit van het default mode network (zelfbeeld); een hyperactief DMN gaat samen met depressie, existentieel lijden en nihilisme. ⚠️ — [[0515 - Atheist vs Christian vs Spiritual Thinker The Paperclip Problem That Expo]] `59:15`
+- Bij therapieresistente depressie en PTSS lijkt niet het psychedelicum zelf te genezen maar de ego-dood-ervaring; dat correleert met klinische verbetering. — [[0515 - Atheist vs Christian vs Spiritual Thinker The Paperclip Problem That Expo]] `1:11:07`
+- Mensen die in doel vooral ego-loos handelen (het boek schrijven om het schrijven) lijken het diepste doel te hebben; Dr. K's oud-patiënten noemden zelf geen leven na de dood als doel maar het meemaken van het leven. — [[0515 - Atheist vs Christian vs Spiritual Thinker The Paperclip Problem That Expo]] `1:14:11`
+- Doel dat steunt op het overleven van je dood is volgens Dr. K ego-gedreven; de diepste zin komt juist zonder die wens, zoals het paperclips maken en daarmee tevreden zijn. ⚠️ — [[0515 - Atheist vs Christian vs Spiritual Thinker The Paperclip Problem That Expo]] `1:14:44`
+- Dr. K stelt dat ego-oplossing de meest bewaarde kenmerk is van transformatie bij religieuze en psychedelische ervaringen over culturen heen en ziet dat als aanwijzing voor waarheid; psychedelica brengen je volgens hem maar tot ongeveer 6.000 voet, meditatie veel verder. ⚠️ — [[0515 - Atheist vs Christian vs Spiritual Thinker The Paperclip Problem That Expo]] `2:38:28`
+- Hoe harder iemand zijn ego voedt (narcissisme of depressie met 'ik ben waardeloos') hoe actiever het default mode network; om God of het transcendente te bereiken moet je het ego zoveel mogelijk oplossen. ⚠️ — [[0515 - Atheist vs Christian vs Spiritual Thinker The Paperclip Problem That Expo]] `2:41:00`
 - Het grote aanbod van 4,2 miljard dollar (terwijl hij 300-400 miljoen zocht) liet zijn ego omhoog komen onderweg naar kantoor; hij vergat de missie en het ging om geld. — [[0619 - Adam Neumann The Real Story Behind WeWork and a $4 Billion Cab Ride]] `1:09:01`
 - Ego is hetzelfde als verlangen: groot verlangen is nodig voor grote dingen, maar als het je overneemt word je blind en maak je meer fouten in een bedrijf waar 98 van de 100 beslissingen goed moeten zijn. — [[0619 - Adam Neumann The Real Story Behind WeWork and a $4 Billion Cab Ride]] `1:10:02`
 - Als de leider zijn koers verliest, verliest iedereen de koers; dat was het begin van het einde dat drie jaar later uitkwam. — [[0619 - Adam Neumann The Real Story Behind WeWork and a $4 Billion Cab Ride]] `1:11:05`
@@ -131,6 +145,8 @@ afleveringen: 29
 ## Protocollen
 - **Omgaan met online haat**: Neem aan dat de haat niet persoonlijk is (het is je werk). → Reageer niet en leg niets uit (never explain, never complain). → Reageer met humor op milde reacties. → Bij een echte grensoverschrijding: reageer eenmalig en maak een voorbeeld zonder namen, na een kosten-batenafweging. — [[0078 - Jim Chapman Overcoming Failure Anxiety, Finding Love & Life-Changing Ther]] `1:02:21`
 - **Meditatie plus gebed**: Zit of loop zonder afleiding → Luister naar de stem van je ego zonder haar te geloven of te volgen → Noteer wat ze zei (bijvoorbeeld 'ik ben waardeloos') → Spreek na afloop een niet-religieus gebed om hulp je eigen waarde te herkennen — [[0116 - Fearne Cotton THIS Is How To Build Confidence & Set Yourself Free]] `59:05`
+- **Stappenplan Dr. K om doel terug te vinden**: Leer weer voelen: stop met vluchten voor negatieve gevoelens (vermindert alexithymie) → Werk aan je ego en aan wat je denkt dat je bent (bijv. egoverlagende meditatie zoals shunyata) → Bouw een narratieve identiteit: rijg je belangrijkste emotionele ervaringen aan elkaar tot een richting → Accepteer dat wat gebeurd is je gevormd heeft maar je toekomst niet bepaalt; die hangt af van hoe je nu handelt → Kies dagelijks, rek je capaciteit en verbind met een ander mens → Zo nodig: voeg een spirituele praktijk toe of ga naar de kerk — [[0515 - Atheist vs Christian vs Spiritual Thinker The Paperclip Problem That Expo]] `3:05:56`
+- **Spirituele oefening om een transcendente ervaring te laten gebeuren (volgens Dr. K)**: Doe ohm-chanting → Neem de yogahouding siddhasana aan met de linkerhiel tegen het perineum → Doe pranayama die de ademhaling sterk vertraagt → Pas dieet en ademhaling aan en bouw het vermogen op om metabole acidose te verdragen → Laat het ego los en zet je open; de ervaring zelf kun je niet afdwingen — [[0515 - Atheist vs Christian vs Spiritual Thinker The Paperclip Problem That Expo]] `2:46:43`
 
 ## Verwant
-[[Resilience]], [[Relationships]], [[Social media]], [[Purpose]], [[Leadership]], [[Parenting]], [[Work-life balance]], [[Mental health]], [[Empathy]], [[Identity]], [[Communication]], [[Authenticity]], [[Emotional regulation]], [[Entrepreneurship]], [[Motivation]]
+[[Resilience]], [[Purpose]], [[Social media]], [[Relationships]], [[Leadership]], [[Identity]], [[Work-life balance]], [[Parenting]], [[Communication]], [[Empathy]], [[Mental health]], [[Emotional regulation]], [[Authenticity]], [[Motivation]], [[Entrepreneurship]]

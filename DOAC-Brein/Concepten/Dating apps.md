@@ -76,4 +76,4 @@ afleveringen: 11
 - **Date als je baan**: Beslis wat je wilt (relatie versus casual) en waar de trechter breekt → Maak voldoende aanbod: profielen, afspraken, ontmoetingen in het echt → Behandel resultaten als experimenten (A/B-testen) → Oefen sociale en coachingvaardigheden → Houd de periode kort (drie tot vier maanden) om afwijzing en inertie te beperken — [[0379 - The Dating Doctor Start Dating Like It's Your Job!, Dating Apps Are Impac]] `1:47:26`
 
 ## Verwant
-[[Loneliness]], [[Communication]], [[Marriage]], [[Pornography]], [[Vulnerability]], [[Therapy]], [[Conflict resolution]], [[Attachment style]], [[Alcohol]], [[Authenticity]], [[Status]], [[Habit formation]], [[Hypergamy]], [[Fertility rate]], [[Monogamy]]
+[[Loneliness]], [[Marriage]], [[Pornography]], [[Communication]], [[Vulnerability]], [[Attachment style]], [[Alcohol]], [[Therapy]], [[Conflict resolution]], [[Authenticity]], [[Hypergamy]], [[Habit formation]], [[Status]], [[Fertility rate]], [[Monogamy]]

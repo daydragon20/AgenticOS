@@ -29,4 +29,4 @@ afleveringen: 3
 - Zijn kader voor grenzen in humor: nooit omlaag trappen, altijd uit een goedhartige plek, en niet politiek zijn; hij laat zien wat mensen zien maar niet opmerken. — [[0618 - Druski They're Lying To You About Overnight Success!]] `1:14:43`
 
 ## Verwant
-[[Therapy]], [[Social media]], [[Purpose]], [[Relationships]], [[Forgiveness]], [[Resilience]], [[OCD]], [[Authenticity]], [[Health anxiety]], [[Content creation]], [[Sleep]], [[Self-deprecating humor]], [[Podcasting]], [[Overjustification effect]], [[Freedom]]
+[[Purpose]], [[Social media]], [[Therapy]], [[Forgiveness]], [[Resilience]], [[Relationships]], [[Anger]], [[Alcohol]], [[Career]], [[Self-deprecating humor]], [[Authenticity]], [[Parental relationship]], [[Boundaries]], [[Podcasting]], [[Content creation]]

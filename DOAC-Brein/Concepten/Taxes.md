@@ -21,4 +21,4 @@ afleveringen: 1
 - Vermogensbescherming (accountant, belasting, juridische structuur, verzekering, nalatenschapsplanning) is wat rijken doen en wat de meesten niet kennen; generationeel vermogen is wat je geld doet na je dood. — [[0406 - The Savings Expert Are You Under 45 You Probably Aren’t Getting A Pension]] `2:22:16`
 
 ## Verwant
-[[Mindset]], [[Delayed gratification]], [[Financial fitness]], [[Paycheck to paycheck]], [[Recruitment]], [[Social Security]], [[Gold]], [[Debt]], [[Real estate investing]], [[Cash-on-cash return]], [[Compound interest]], [[75-15-10 rule]], [[Credit-based economy]], [[Entrepreneurship]], [[Liability]]
+[[Dopamine]], [[Inflation]], [[Liability]], [[Mortgage]], [[Retirement]], [[Financial education]], [[Stereotype threat]], [[75-15-10 rule]], [[Cash-on-cash return]], [[Paycheck to paycheck]], [[Debt]], [[Opportunity cost]], [[Financial fitness]], [[Compound interest]], [[Recruitment]]

@@ -18,4 +18,4 @@ afleveringen: 1
 - Pezen en banden worden sterker door belasting, vooral excentrisch werk (stretch onder belasting); spieren zijn de populaire meisjes maar het podium (bindweefsel) moet ze kunnen dragen. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `1:24:42`
 
 ## Verwant
-[[Strength training]], [[Zone 2 training]], [[VO2 max]], [[Vitamin D]], [[ACL injury]], [[Sleep]], [[Omega-3]], [[Carbohydrates]], [[Muscle protein synthesis]], [[Fall prevention]], [[Muscle mass]], [[Collagen]], [[Deceleration training]], [[Low-carb diet]], [[Bone density]]
+[[Menstrual cycle]], [[Strength training]], [[Collagen]], [[Caloric deficit]], [[Sprint training]], [[Hormone replacement therapy]], [[Zone 2 training]], [[Muscle mass]], [[Insulin resistance]], [[Protein]], [[Bone density]], [[Muscle protein synthesis]], [[Ketones]], [[Progressive overload]], [[Vitamin D]]

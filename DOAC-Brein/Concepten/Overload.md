@@ -18,4 +18,4 @@ afleveringen: 1
 - Overbelasting komt doordat we blootstaan aan talloze ideaalbeelden (ouder, ondernemer, auteur) en alles perfect proberen; je mag besluiten dat je leven er bescheidener uitziet, wat psychologisch gezonder is. — [[0122 - World Leading Psychologist How To Detach From Overthinking & Anxiety Dr J]] `48:36`
 
 ## Verwant
-[[Mental filter]], [[Sleep]], [[Human connection]], [[Intrusive thoughts]], [[Relationships]], [[Habit]], [[Affirmations]], [[Goals]], [[Mortality]], [[Anxiety]], [[Cognitive analytic therapy]], [[Core belief]], [[Intrinsic motivation]], [[Values]], [[Emotion]]
+[[Affirmations]], [[Habit]], [[Safety behaviour]], [[Self-esteem]], [[Acceptance and commitment therapy]], [[Cognitive analytic therapy]], [[Core belief]], [[Anxiety]], [[Confidence]], [[Self-compassion]], [[Rules for living]], [[Goals]], [[Mortality]], [[Mental filter]], [[Sleep]]

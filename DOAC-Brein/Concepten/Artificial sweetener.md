@@ -34,4 +34,4 @@ afleveringen: 4
 - Sommige zoetstoffen veranderen het darmmicrobioom, maar het is onduidelijk of dat goed of slecht is; bij sucralose steeg een bacterie gekoppeld aan magerheid, insulinegevoeligheid en butyraatproductie. ⚠️ — [[0333 - The Calories Expert Health Experts Are Wrong About Calories! The Surprisi]] `1:12:24`
 
 ## Verwant
-[[Gut microbiome]], [[Exercise]], [[Ultra-processed food]], [[Coffee]], [[Circadian rhythm]], [[Intermittent fasting]], [[Plant diversity]], [[Calorie counting]], [[Personalized nutrition]], [[Depression]], [[Fermented food]], [[Ketogenic diet]], [[Sleep]], [[GLP-1 agonist]], [[Calorie deficit]]
+[[Gut microbiome]], [[Ultra-processed food]], [[Exercise]], [[Depression]], [[Intermittent fasting]], [[Fermented food]], [[Calorie counting]], [[Plant diversity]], [[Ketogenic diet]], [[Personalized nutrition]], [[Coffee]], [[Circadian rhythm]], [[GLP-1 agonist]], [[Sleep]], [[Calorie deficit]]

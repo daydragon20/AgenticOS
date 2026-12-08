@@ -59,4 +59,4 @@ afleveringen: 8
 - Een breuk in burgerlijke geletterdheid (weten hoe bestuur werkt, geven om buren) leidt tot polarisatie waarin je stemt op wie het hardst schreeuwt. — [[0492 - WW3 Threat Assessment The War Has Quietly Started & No One’s Trying to St]] `2:16:58`
 
 ## Verwant
-[[Social media]], [[Personal responsibility]], [[Cancel culture]], [[Resilience]], [[Attachment style]], [[Anxiety]], [[Happiness]], [[Personal branding]], [[Storytelling]], [[Inequality]], [[Meditation]], [[Trust]], [[Self-awareness]], [[Victimhood]], [[Passion]]
+[[Social media]], [[Personal responsibility]], [[Cancel culture]], [[Resilience]], [[Attachment style]], [[Anxiety]], [[Personal branding]], [[Happiness]], [[Storytelling]], [[Trust]], [[Victimhood]], [[Meditation]], [[Passion]], [[Inequality]], [[Self-awareness]]

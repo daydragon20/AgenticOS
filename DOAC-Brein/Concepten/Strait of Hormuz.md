@@ -27,4 +27,4 @@ afleveringen: 4
 - Een escalatiefuik ontstaat wanneer een sterke staat een zwakkere aanvalt, tactisch scoort, maar de zwakkere gaat controle krijgen over iets dat hem macht geeft (Iran en de Straat van Hormuz). — [[0630 - Iran War Expert If This Escalation Continues, 2027 Will Be Devastating!]] `15:40`
 
 ## Verwant
-[[Geopolitics]], [[Midterm elections]], [[Unemployment]], [[Wealth tax]], [[Capitalism]], [[Artificial intelligence]], [[Suicide terrorism]], [[Escalation trap]], [[Air power]], [[Drone warfare]], [[Lobbying]], [[Campaign finance]], [[Robotics]], [[Middle-out economics]], [[Income inequality]]
+[[Geopolitics]], [[Midterm elections]], [[Capitalism]], [[Unemployment]], [[Artificial intelligence]], [[Wealth tax]], [[Suicide terrorism]], [[Air power]], [[Escalation trap]], [[Humanoid robot]], [[Consumer demand]], [[Energy grid]], [[Middle-out economics]], [[Universal basic income]], [[Mixed economy]]

@@ -21,4 +21,4 @@ afleveringen: 1
 - UVA (zonnebank) maakt wel bruin maar geen vitamine D; door glas maak je niets; bij licht bewolkt weer wel wat, bij zware bewolking vrijwel niets. — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]] `1:39:35`
 
 ## Verwant
-[[Vitamin D]], [[Acetylcholine]], [[Deep sleep]], [[Sleep]], [[Choline acetyltransferase]], [[Probiotic]], [[Gestational diabetes]], [[Circadian rhythm]], [[Gut microbiome]], [[Headache]], [[Autonomic nervous system]], [[Infrared light]], [[Coenzyme A]], [[Supplements]], [[Vitamin B12]]
+[[Supplements]], [[Acetylcholine]], [[Headache]], [[Deep sleep]], [[Gestational diabetes]], [[Autonomic nervous system]], [[Chronotype]], [[Infrared light]], [[Vitamin D]], [[Gut microbiome]], [[Fermented food]], [[Nicotine]], [[Narcolepsy]], [[Pantothenic acid]], [[Choline acetyltransferase]]

@@ -14,4 +14,4 @@ afleveringen: 1
 - Lockdown is niet vergelijkbaar met gevangenschap: thuis heb je een deurklink aan de binnenkant. Rowe relativeert zonder het lijden van anderen te kleineren. — [[0194 - The Man Wrongfully Convicted Of A Murder He Didn’t Commit Raphael Rowe]] `1:34:13`
 
 ## Verwant
-[[Mental health]], [[Hope]], [[Role models]], [[Forgiveness]], [[Judgment]], [[Agency]], [[Identity]], [[Childhood trauma]], [[Media]], [[Fatherhood]], [[Prison reform]], [[Education]], [[Wrongful conviction]], [[Peer pressure]], [[Resilience]]
+[[Judgment]], [[Media]], [[Education]], [[Peer pressure]], [[Hope]], [[Rehabilitation]], [[Childhood trauma]], [[Miscarriage of justice]], [[Forgiveness]], [[Identity]], [[Role models]], [[Love]], [[Wrongful conviction]], [[Agency]], [[Resilience]]

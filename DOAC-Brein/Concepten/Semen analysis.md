@@ -16,4 +16,4 @@ afleveringen: 1
 - Een spermaanalyse voorspelt gezondheid: een slechte uitslag hangt samen met diabetes, obesitas, metabool syndroom en later hogere risico's. Eisenberg: lage spermatelling geeft 30 procent meer diabetes en 50 procent meer ischemische hartziekte; Walsh: 2,5 keer meer kans op agressieve prostaatkanker. — [[0427 - Sex & Infertility Expert You Need To Grow Your Sex Span! This Is Killing]] `51:07`
 
 ## Verwant
-[[Mediterranean diet]], [[Penile prosthesis]], [[Psychogenic erectile dysfunction]], [[Female sexual dysfunction]], [[Diabetes]], [[Sleep]], [[Male infertility]], [[Cardiovascular disease]], [[Communication]], [[Exercise]], [[Serotonin]], [[Performance anxiety]], [[Sex therapy]], [[Erectile dysfunction]], [[Premature ejaculation]]
+[[Dopamine]], [[Serotonin]], [[Hormone replacement therapy]], [[Testosterone]], [[Erectile dysfunction]], [[Endothelium]], [[Exercise]], [[Obesity]], [[Female sexual dysfunction]], [[Libido]], [[Performance anxiety]], [[Testosterone replacement therapy]], [[Mediterranean diet]], [[Menopause]], [[Pornography]]

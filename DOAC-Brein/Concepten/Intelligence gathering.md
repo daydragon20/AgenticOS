@@ -15,4 +15,4 @@ afleveringen: 1
 - De aanval van 7 oktober was een langdurig plan van Hamas met Iraanse betrokkenheid; ze sussen Israel in slaap door te doen alsof ze vrede wilden en communiceerden bewust laagtechnologisch, zoals al-Qaida met handgeschreven briefjes. ⚠️ — [[0409 - Mike Baker (Ex-CIA Spy) China Is Preparing & We're Not Paying Attention!]] `01:12:53`
 
 ## Verwant
-[[Situational awareness]], [[Risk appetite]], [[Disinformation]], [[Geopolitics]], [[Empathy]], [[Critical infrastructure]], [[Mirroring]], [[Active listening]], [[Algorithm]], [[Leverage]], [[Decision making]], [[Nuclear deterrence]], [[Asset]], [[Work ethic]], [[Loyalty]]
+[[Critical infrastructure]], [[Confirmation bias]], [[Work ethic]], [[Situational awareness]], [[Risk appetite]], [[Loyalty]], [[Proxy war]], [[Mission definition]], [[Recruitment cycle]], [[Active listening]], [[Mirroring]], [[Geopolitics]], [[Rapport building]], [[Decision making]], [[Disinformation]]

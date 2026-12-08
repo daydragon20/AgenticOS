@@ -21,4 +21,4 @@ afleveringen: 1
 - **Spirituele praktijk bij dreigende terugval**: Merk op dat je spiritueel ziek voelt → Bel iemand of neem contact op met wie je vermeed → Doe iets ongemakkelijks voor een ander → Meditatie, yoga of een meeting — [[0244 - Macklemore How I Destroyed My Addiction & Overcame My Darkest Times]] `49:03`
 
 ## Verwant
-[[Fear of missing out]], [[Authenticity]], [[Gratitude]], [[Instant gratification]], [[Addiction]], [[ADHD]], [[Social media]], [[Family communication]], [[Enabling]], [[Gaslighting]], [[Rehab]], [[Trauma]], [[Ego]], [[Exercise]], [[Al-Anon]]
+[[Rock bottom]], [[Creativity]], [[Surrender]], [[Meaning]], [[Trauma]], [[Gratitude]], [[Victimhood]], [[Authenticity]], [[Al-Anon]], [[Service]], [[ADHD]], [[Rehab]], [[Compassion]], [[Gaslighting]], [[Ego]]

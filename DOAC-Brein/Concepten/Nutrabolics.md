@@ -18,4 +18,4 @@ afleveringen: 1
 - Sensibele voedingswetenschap wint het zelden van sensationele claims in klikken; wie met stelligheid over niet-eigen onderzoek spreekt, klinkt overtuigender maar is minder betrouwbaar. — [[0432 - Leading Nutritional Scientist Seed Oils Are Not Bad For You! Eating This]] `1:04:07`
 
 ## Verwant
-[[Dairy]], [[Cholesterol]], [[Mediterranean diet]], [[Sleep]], [[Omega-6]], [[Blood sugar dip]], [[Estrogen]], [[Chrononutrition]], [[Food matrix]], [[Bioaccessibility]], [[Time-restricted eating]], [[Snacking]], [[Seed oils]], [[Eating rate]], [[Randomized controlled trial]]
+[[Bioaccessibility]], [[Food matrix]], [[Hormone replacement therapy]], [[Dairy]], [[Eating rate]], [[Social jet lag]], [[Nuts]], [[Estrogen]], [[Blood sugar dip]], [[Ultra-processed food]], [[Dietary fiber]], [[Time-restricted eating]], [[Snacking]], [[Cholesterol]], [[Omega-6]]

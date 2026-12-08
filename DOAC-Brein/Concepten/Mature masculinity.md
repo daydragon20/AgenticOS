@@ -25,4 +25,4 @@ afleveringen: 1
 - **Reeves' formule voor jonge mannen in dating**: Moed: neem het risico om iemand uit te vragen → Gratie: accepteer 'nee' zonder aanspraak of ongemak → Verantwoordelijkheid: zorg dat ze veilig thuiskomt — [[0366 - The Gender Expert Men Are Emotionally Dependent On Women & We're Treating]] `1:50:53`
 
 ## Verwant
-[[Need to be needed]], [[Toxic masculinity]], [[Dating apps]], [[Shoulder-to-shoulder communication]], [[Role models]], [[Evolutionary psychology]], [[Male suicide]], [[Exit power]], [[Fatherhood]], [[Algorithm]], [[Men's sheds]], [[Overlapping distribution]], [[Education]], [[Marriage]], [[Male therapists]]
+[[Dating apps]], [[Education]], [[Provider role]], [[Marriage]], [[Evolutionary psychology]], [[Loneliness]], [[Male therapists]], [[Gender gap]], [[Toxic masculinity]], [[Couples therapy]], [[Exit power]], [[Masculinity]], [[Gender equality]], [[Male friendship]], [[Shoulder-to-shoulder communication]]

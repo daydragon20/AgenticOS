@@ -24,4 +24,4 @@ afleveringen: 2
 - Voor ouders: vergeef jezelf (de afstand in de laatste schooljaren betekent niet dat je zoon je niet liefheeft), betrek andere mannen, schrijf je zoon in bij clubs of competities en zorg dat hij zijn moeder als bondgenoot ziet. — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `1:53:42`
 
 ## Verwant
-[[Dating]], [[Mental health]], [[Addiction]], [[Relationships]], [[Online dating]], [[Social media]], [[Suicide]], [[Parenting]], [[Exercise]], [[Self-improvement]], [[Hypergamy]], [[Alcohol]], [[Masculinity]], [[Motivation]], [[Loneliness]]
+[[Alcohol]], [[Exercise]], [[Hypergamy]], [[Loneliness]], [[Dating]], [[Parenting]], [[Social media]], [[Masculinity]], [[Pornography]], [[Motivation]], [[Attraction]], [[Addiction]], [[Online dating]], [[Suicide]], [[Resilience]]

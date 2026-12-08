@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 21
+afleveringen: 23
 ---
 # Mortality
 
-*Komt voor in 21 aflevering(en).*
+*Komt voor in 23 aflevering(en).*
 
 ## Hoe gasten het zien
 - Besef dat het leven eindig is, hier gebruikt om keuzes te toetsen (deathbed thinking). — [[0068 - How To Chase Your Dreams Without Fear Holding You Back with Fran Millar]]
@@ -24,6 +24,7 @@ afleveringen: 21
 - Besef van sterfelijkheid geeft urgentie, intensiteit en waardering voor het alledaagse. — [[0334 - The Manipulation Expert You're Being Manipulated!, Use Jealousy To Manipu]]
 - Nadenken over de dood scherpt je prioriteiten; leef alsof je zes maanden hebt. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]]
 - Het overlijden van zijn grootmoeder deed hem prioriteiten herzien: minder jagen op groei, meer tijd voor mensen. — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]]
+- Dat we doodgaan geeft focus, haast en betekenis aan de resterende tijd. — [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]]
 - Het besef dat het leven kort is en dat je nu moet beginnen aan wat je wilt doen. — [[0588 - Archaeology WARNING They Secretly Found Antarctica 300 Years Before Us -]]
 
 ## Advies
@@ -40,6 +41,7 @@ afleveringen: 21
 - **Mediteer en besef dat dit je laatste gedachte kan zijn.** — Het geeft perspectief en intensiteit. — [[0334 - The Manipulation Expert You're Being Manipulated!, Use Jealousy To Manipu]] `1:19:00`
 - **Neem je gezondheid, bewegen en dierbaren niet voor lief.** — Het kan plots verdwijnen. — [[0334 - The Manipulation Expert You're Being Manipulated!, Use Jealousy To Manipu]] `1:24:13`
 - **Leef alsof je zes maanden hebt.** — Dit toont je echte prioriteiten. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `36:44`
+- **Gebruik sterfelijkheid als bron van focus: kies wat je wilt bijdragen voordat je tijd op is.** — Het eindige leven geeft urgentie en betekenis. — [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]] `04:06`
 - **Begin nu aan wat je wilt doen met je leven.** — Hancock (75) merkt dat het leven 'collapsed' lijkt en je anders de kans mist. — [[0588 - Archaeology WARNING They Secretly Found Antarctica 300 Years Before Us -]] `1:19:17`
 - **Probeer het verleden recht te zetten en leer van fouten in plaats van ze te herhalen.** — Hancock gebruikt dit als levensbalans, zoals het Egyptische hartoordeel. — [[0588 - Archaeology WARNING They Secretly Found Antarctica 300 Years Before Us -]] `1:31:46`
 
@@ -80,8 +82,17 @@ afleveringen: 21
 - Rouw is cumulatief; ook verlies van een huisdier raakt, omdat het je eigen sterfelijkheid benadert. De eulogie (wat zeggen mensen op je begrafenis) is de verborgen maatstaf. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `34:11`
 - Wie zes maanden te leven heeft, heeft de laagste tolerantie voor onzin; leef nu zoals je dan zou leven. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `36:44`
 - Na het overlijden van zijn grootmoeder liet Bustamante het idee los om zijn bedrijf elk jaar te verdrievoudigen. Hij besloot dat zijn team kan schalen en dat hij zelf vooral moet enablen en zijn tijd aan zijn naasten moet geven. — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]] `03:38`
+- In 30+ studies hebben mensen met vitamine D-bloedwaarden van 40-60 (tot ± 80) ng/mL de laagste totale sterfte. Insufficientie begint onder ± 30 ng/mL, deficientie bij 20 ng/mL of lager. Elke daling van 10 nmol/L hangt samen met meer witte-stofschade in de hersenen. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `1:05:15`
+- Een Harvard-analyse (2009) rekende te weinig zeevoedsel/omega-3 tot de zes belangrijkste voorkomende doodsoorzaken, vergelijkbaar met hypertensie en roken. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `1:27:41`
+- Mensen met een hoge omega-3 index (8% of meer) leven gemiddeld ± 5 jaar langer dan mensen met een lage index (4% of minder); het Amerikaanse gemiddelde is ± 5%. Rokers met een hoge index hadden hetzelfde sterfterisico als niet-rokers met een lage index; een lage omega-3 index is dus qua sterfte even schadelijk als roken. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `1:29:14`
+- Sauna 4-7 keer per week (± 20 minuten op 175-180 F) hing samen met 50% minder cardiovasculaire sterfte en 40% minder totale sterfte dan 1 keer per week. Sauna bootst matige aerobe inspanning na (hartslag, hartminuutvolume, bloedstroom) en kan trainingsvoordelen aanvullen. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `2:16:46`
+- Magnesium is nodig voor 300+ enzymen, waaronder DNA-herstelenzymen en de enzymen die vitamine D3 activeren. Ongeveer 50% van de Amerikanen krijgt te weinig; atleten hebben 10-20% meer nodig. Hoogste magnesiumspiegels gaan samen met 40% lagere totale sterfte en 50% minder kankersterfte; per 100 mg minder inname is er 24% meer alvleesklierkanker. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `2:34:55`
+- Dat we doodgaan geeft het leven focus en haast. Wie eeuwig zou leven heeft geen reden om iets nu te doen, dus het leven zou wiskundig betekenisloos worden. — [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]] `03:34`
+- Er is een verschil tussen verdrietig en tragisch: een tragisch leven wordt afgebroken door oorlog of nalatigheid, een volledig geleefd leven (zijn ouders op 89 en bijna 95) is verdrietig maar zelfs te vieren. — [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]] `30:54`
+- Eeuwig leven is vooral ego van miljardairs: je neemt hulpbronnen van jongere generaties en de laatste levensjaren zijn het minst creatief en irreverent, terwijl nieuwe ideeën uit jonge, minder gevestigde mensen komen. Een samenleving van eeuwig levenden zou stagneren. — [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]] `46:58`
+- Zijn moeder koos in haar laatste fase zelf voor hospice zonder voedingssonde en stierf tien dagen later; hij is daar vrede mee gezien haar volle leven. — [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]] `46:26`
 - Het Egyptische oordeel van de dode: het hart wordt gewogen tegen de veer van Ma'at, met 42 vragen (niet stelen, niet doden). Hancocks lezing: je kreeg een mensenlichaam en breed brein; wat deed je ermee? Fouten maken is menselijk, de vraag is of je ervan leert. — [[0588 - Archaeology WARNING They Secretly Found Antarctica 300 Years Before Us -]] `1:30:43`
 - Het overlijden van zijn ouders confronteerde Cuban met zijn sterfelijkheid en bracht de broers dichter bij elkaar; het speelde mee bij het verlaten van Shark Tank en het verkopen van de Mavs. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]] `01:10:26`
 
 ## Verwant
-[[Relationships]], [[Parenting]], [[Resilience]], [[Anxiety]], [[Trauma]], [[Grief]], [[Gratitude]], [[Entrepreneurship]], [[Authenticity]], [[Identity]], [[Work-life balance]], [[Sleep]], [[Habit]], [[Confidence]], [[Meaning]]
+[[Parenting]], [[Relationships]], [[Resilience]], [[Grief]], [[Anxiety]], [[Meaning]], [[Trauma]], [[Gratitude]], [[Entrepreneurship]], [[Authenticity]], [[Work-life balance]], [[Identity]], [[Habit]], [[Confidence]], [[Sleep]]

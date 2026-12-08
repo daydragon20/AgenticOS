@@ -20,4 +20,4 @@ afleveringen: 2
 - Onderbreek catastroferen door hardop 'stop' of 'cancel, cancel' te zeggen; je bent niet je gedachten. De host verwijst naar Mo Gawdat die zijn brein 'Becky' noemt. — [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]] `1:37:35`
 
 ## Verwant
-[[Parenting]], [[Self-talk]], [[Addiction]], [[Curiosity]], [[Habit]], [[Responsibility]], [[Attachment style]], [[Hardwired behavior]], [[Identity]], [[Emotional regulation]], [[Active listening]], [[Visualization]], [[Limiting belief]], [[Perfectionism]], [[Emotional eating]]
+[[Parenting]], [[Self-talk]], [[Attachment style]], [[Responsibility]], [[Connection]], [[Habit]], [[Depression]], [[Emotional regulation]], [[Self-esteem]], [[Curiosity]], [[Emotional eating]], [[Hardwired behavior]], [[Identity]], [[Active listening]], [[Subconscious mind]]

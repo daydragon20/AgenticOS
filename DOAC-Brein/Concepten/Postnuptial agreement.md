@@ -13,4 +13,4 @@ afleveringen: 1
 - **Overweeg een postnuptial agreement als je al getrouwd bent zonder prenup en het huwelijk wankelt.** — Een scheiding wordt minder vijandig als de regels al zijn vastgelegd. — [[0352 - The Divorce Expert 86% of People Who Divorce Remarry! Why Sex Is Causing]] `32:42`
 
 ## Verwant
-[[Hit send now]], [[Assets and liabilities]], [[Commitment]], [[Impermanence]], [[Social comparison]], [[Tradition]], [[Infidelity]], [[Communication]], [[Divorce]], [[Gender differences]], [[Marriage]], [[Sex in relationships]], [[Money and power]], [[Prenuptial agreement]], [[Domestic violence]]
+[[Assets and liabilities]], [[Divorce]], [[Impermanence]], [[Marriage]], [[Mindfulness]], [[Money and power]], [[Social comparison]], [[Commitment]], [[Grief]], [[Gender differences]], [[Open relationship]], [[Love]], [[Communication]], [[Soulmate]], [[Tradition]]

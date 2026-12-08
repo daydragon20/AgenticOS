@@ -17,4 +17,4 @@ afleveringen: 1
 - Mensen denken vaak dat ze redelijk slapen terwijl een echte slaapmeting ernstige problemen laat zien; Galpin zegt dat hij meerdere keren iemand vermoedelijk het leven heeft gered doordat hij een hartaanvalrisico via slaapdata zag. ⚠️ — [[0328 - The Muscle Growth Doctor The Anti-Ageing Cure No One Is Talking About!, E]] `16:24`
 
 ## Verwant
-[[Carbohydrate]], [[Strength training]], [[Allostatic load]], [[Heart rate variability]], [[VO2 max]], [[Sympathetic nervous system]], [[Vitamin D]], [[First night effect]], [[Sleep]], [[Nervous system]], [[Fall prevention]], [[Longevity]], [[Respiratory rate]], [[Circadian rhythm]], [[Carbon dioxide]]
+[[Nervous system]], [[Strength training]], [[Carbohydrate]], [[Reference range]], [[Assessment]], [[Blood glucose]], [[Testosterone]], [[First night effect]], [[SAID principle]], [[Sympathetic nervous system]], [[Grip strength]], [[Protein]], [[Bone health]], [[Intermittent fasting]], [[Hazard ratio]]

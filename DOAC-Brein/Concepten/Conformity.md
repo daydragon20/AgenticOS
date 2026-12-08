@@ -24,4 +24,4 @@ afleveringen: 3
 - Het Asch-conformiteitsexperiment toont dat mensen tegen hun eigen ogen ingaan om met de groep mee te gaan. Dit kan een evolutionair voordeel zijn (onafhankelijke meningen van velen zijn goed bewijs), maar is gevaarlijk bij bandwagon-effecten zoals beurszeepbellen. De mate van conformisme verschilt per cultuur. — [[0084 - World Leading Mindset Expert How To Reach Your Full Potential - Matthew S]] `56:52`
 
 ## Verwant
-[[Intrinsic motivation]], [[Social connection]], [[Extrinsic motivation]], [[Anxiety]], [[Motivation]], [[Simplicity]], [[Purpose]], [[Depression]], [[Social media]], [[Communication]], [[Echo chamber]], [[Growth mindset]], [[Confidence]], [[Failure]], [[Mental health]]
+[[Social connection]], [[Intrinsic motivation]], [[Purpose]], [[Depression]], [[Extrinsic motivation]], [[Anxiety]], [[Simplicity]], [[Motivation]], [[Fame]], [[Failure]], [[Hedonic adaptation]], [[Growth mindset]], [[Confidence]], [[Social media]], [[Happiness]]

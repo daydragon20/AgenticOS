@@ -16,4 +16,4 @@ afleveringen: 1
 - Attia kreeg in 2018 op een begrafenis het inzicht dat het laatste levensdecennium vaak zo slecht is dat mensen niet meer kunnen golfen of tuinieren en zich terugtrekken uit het leven; het alternatief is er specifiek voor trainen. — [[0459 - Anti-Aging Expert (Peter Attia) Anti-aging Cure No One Talks About! 50% C]] `03:44`
 
 ## Verwant
-[[Heart rate recovery]], [[Physiologic headroom]], [[Dynamic neuromuscular stabilization]], [[Strength training]], [[VO2 max]], [[Sleep]], [[Injury prevention]], [[Aromatization]], [[Power]], [[Muscle mass]], [[Estrogen]], [[Centenarian decathlon]], [[Bone density]], [[Visceral fat]], [[Intermittent fasting]]
+[[Alcohol]], [[Strength training]], [[Visceral fat]], [[Dunning-Kruger effect]], [[Testosterone]], [[Insulin resistance]], [[Muscle mass]], [[Grip strength]], [[Estrogen]], [[Protein]], [[Bone density]], [[Dynamic neuromuscular stabilization]], [[Injury prevention]], [[Osteoporosis]], [[Heart rate recovery]]

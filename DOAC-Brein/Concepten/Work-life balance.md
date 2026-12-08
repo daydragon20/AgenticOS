@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 72
+afleveringen: 74
 ---
 # Work-life balance
 
-*Komt voor in 72 aflevering(en).*
+*Komt voor in 74 aflevering(en).*
 
 ## Hoe gasten het zien
 - Volgens Steven past de traditionele opvatting niet op wie van zijn werk houdt; werk is voor hem een hobby en dus 'life life balance'. — [[0001 - E1 Sacrifice, WorkLife Balance & Purpose]]
@@ -66,6 +66,7 @@ afleveringen: 72
 - Volgens Emma is balans jouw eigen verantwoordelijkheid, niet die van de werkgever, en extreem succes vraagt extra inzet. — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]]
 - Telefoons en AI halen de natuurlijke grens tussen werk en thuis weg, waardoor druk toeneemt. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]]
 - Hinton heeft spijt dat hij te weinig tijd met zijn vrouw en jonge kinderen doorbracht door obsessie met werk. — [[0483 - Godfather of AI I Tried to Warn Them, But We’ve Already Lost Control! Geo]]
+- Een strikt onderscheid tussen 'Louis op werk' en 'Louis als vader/vriend'. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]]
 - Zakelijke drukte kan een gezin kosten; kinderen weten wanneer je er wel of niet echt bent. — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]]
 - Cuban heeft spijt van gemiste kleine momenten met zijn kinderen. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]]
 
@@ -143,6 +144,9 @@ afleveringen: 72
 - **Verberg apps die je onbewust opent.** — Gebruik daalde sterk omdat openen een bewuste keuze werd. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `1:10:25`
 - **Besteed meer tijd aan je partner en kinderen terwijl het kan.** — Hij kan na het overlijden van zijn tweede vrouw niet meer inhalen; partners vanzelfsprekend vinden is een valkuil. — [[0483 - Godfather of AI I Tried to Warn Them, But We’ve Already Lost Control! Geo]] `1:22:17`
 - **Bouw een creatieve of chaotische tegenhanger naast je zakelijke leven in.** — Yin en yang in het hoofd geeft betere beslissingen. — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `12:26`
+- **Bouw een leven dat niet afhangt van werk als identiteit.** — Werk als levensdoel noemt hij een capitalistische leugen. — [[0499 - Ex-Google Exec (Mo Gawdat) on AI The Next 15 Years Will Be Hell Before We]] `01:26:36`
+- **Scheid scherp wie je op werk bent en wie je thuis bent.** — Het beschermt tegen het opgaan in je werkidentiteit en maakt je aanwezig voor je gezin. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]] `53:47`
+- **Maak als je veel werkt expliciet tijd voor familie en zelfzorg, nu en niet later.** — Jonge mensen onderschatten de waarde ervan; het wordt pas zichtbaar met leeftijd. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]] `1:54:23`
 - **Wees er echt voor je kinderen, niet alleen fysiek aanwezig.** — Kinderen merken wanneer je er wel en niet bent. — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]] `1:31:17`
 - **Plan tijd voor wat je leuk vindt voordat het te laat is.** — Mensen worden softer met de leeftijd en stellen uit. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `1:20:57`
 - **Wees er voor je kinderen bij, ook bij kleine momenten.** — Cuban heeft er spijt van en verliet Shark Tank en de Mavs mede daarom. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]] `01:24:22`
@@ -309,6 +313,12 @@ afleveringen: 72
 - Veel urgentie is nep; plan vrienden als meetings in en geef ze hetzelfde gewicht als werk. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `1:42:26`
 - Een goede ondernemer heeft balans tussen de binaire zakelijke wereld en iets chaotisch creatiefs (gitaar, fotografie, horloges). Dat yin en yang helpt bij betere beslissingen en haalt je niet van het signaal. — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `12:56`
 - Balans tussen werk en privé is volgens hem onzin voor wie globaal wil concurreren in de eerste 10 jaar; je moet gigantisch hard werken en de gevolgen (minder nabijheid tot je kinderen) accepteren. ⚠️ — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `01:08:51`
+- Een toekomst zonder noodzaak tot werk lijkt op het leven van de grootouders: mensen werkten om rond te komen en gingen om 5 uur naar huis. Zonder werk als doel vult men tijd met zorg, hobby's, lichaam en leren. — [[0499 - Ex-Google Exec (Mo Gawdat) on AI The Next 15 Years Will Be Hell Before We]] `01:26:36`
+- Het alternatief voor massaal banenverlies is dat iedereen zijn baan houdt met AI-assistentie, 10-urige weken werkt en koopkracht houdt, zodat consumptie en BBP blijven groeien; dat is een mindsetkeuze. — [[0499 - Ex-Google Exec (Mo Gawdat) on AI The Next 15 Years Will Be Hell Before We]] `01:33:24`
+- Familietijd is concurrerend; jonge mensen zien de waarde niet. Hij vond 85% de schuld van de situatie en 15% van hemzelf dat hij zijn tweelingzussen niet meer durfde bij naam te noemen. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]] `36:07`
+- Een scherp onderscheid tussen werk-ik en niet-werk-ik (vader, vriend, partner) helpt hem; als vader is hij geen zanger. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]] `53:47`
+- Als vader worstelde hij met foto's: hij weigert fans altijd als hij bij zijn zoon is, maar dat botste met de kindness die hij Freddy wil leren, dus hij moest het uitleggen. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]] `1:41:59`
+- Op de afsluitende vraag antwoordt hij dat hij de belangrijkste dingen niet perfect heeft geprioriteerd: als jonge man was hij niet in het hoofd om het belang van zelfzorg en familietijd te zien, alles nieuws leek aantrekkelijker. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]] `1:53:52`
 - Zakelijk succes kan een gezin kosten: kinderen merken of je er echt bent, ook als je speelt met een trein terwijl je hoofd bij het werk is. Hij voelt schuld en wil nauwer met zijn kinderen verbonden zijn. — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]] `1:29:08`
 - Bartlett: afwezigheid uit noodzaak (ouders die werken om te voeden) is anders dan afwezigheid uit overvloed. — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]] `1:33:27`
 - Vakantie kost hem een paar dagen om af te schakelen en aan het eind wil hij weer aan het werk. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `1:18:50`
@@ -323,4 +333,4 @@ afleveringen: 72
 - **Vrienden inplannen als meeting**: Plan een vriend in de agenda midden op de dag, bijvoorbeeld 16:00 thee → Verlaat het kantoor alsof je naar een meeting gaat → Annuleer niet omdat er een telefoontje wacht → Geef het dezelfde weging als werkafspraken en vraag je af of werk echt vandaag moet — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `1:42:26`
 
 ## Verwant
-[[Leadership]], [[Entrepreneurship]], [[Resilience]], [[Authenticity]], [[Parenting]], [[Happiness]], [[Social media]], [[Imposter syndrome]], [[Hiring]], [[Purpose]], [[Mental health]], [[Company culture]], [[Relationships]], [[Delegation]], [[Creativity]]
+[[Leadership]], [[Resilience]], [[Entrepreneurship]], [[Authenticity]], [[Happiness]], [[Parenting]], [[Imposter syndrome]], [[Purpose]], [[Social media]], [[Mental health]], [[Hiring]], [[Company culture]], [[Grief]], [[Anxiety]], [[Delegation]]

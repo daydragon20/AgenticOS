@@ -17,4 +17,4 @@ afleveringen: 2
 - Organisaties werken van nature tegen innovatie. Leiders moeten een mislukte poging scheiden in goede uitvoering van een verkeerd idee (geen zwarte vlek) versus goed idee met slechte uitvoering; voorbeeld Amazon's Fire Phone-team dat doorging naar Kindle. ⚠️ — [[0161 - Coinbase Founder The Crazy Journey Of Building A $100 Billion Company Bri]] `39:07`
 
 ## Verwant
-[[Focus]], [[Product-market fit]], [[Hiring]], [[Happiness]], [[Company culture]], [[Cryptocurrency]], [[Authenticity]], [[Founder-led company]], [[Scaling]], [[Vulnerability]], [[Media literacy]], [[Self-doubt]], [[Habit]], [[Layoff]], [[Relationships]]
+[[Company culture]], [[Hiring]], [[Focus]], [[Product-market fit]], [[Happiness]], [[Vulnerability]], [[Interview]], [[Remote work]], [[Inflation]], [[Habit]], [[Disagreeableness]], [[Media literacy]], [[Co-founder]], [[Delegation]], [[Security]]

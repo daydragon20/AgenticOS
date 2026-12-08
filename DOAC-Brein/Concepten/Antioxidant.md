@@ -24,4 +24,4 @@ afleveringen: 2
 - **Ochtendroutine van Mosconi**: Drink direct water → Neem noni-sap (bitter, rijk aan vitamines en fytonutriënten) → Meng met bosbessensap — [[0359 - The Menopause Doctor This Diet Delays Menopause! They're Lying To You Abo]] `1:27:35`
 
 ## Verwant
-[[Sleep]], [[Gratitude]], [[B vitamins]], [[Habit formation]], [[Omega-3]], [[Relationships]], [[Insomnia]], [[Walking]], [[Entrepreneurship]], [[Brain care]], [[Imposter syndrome]], [[Supplement]], [[Anxiety]], [[Depression]], [[Intrinsic motivation]]
+[[Sleep]], [[Psychedelics]], [[Default mode network]], [[Depression]], [[Gratitude]], [[B vitamins]], [[Company values]], [[Nutrition]], [[Anxiety]], [[Fear of death]], [[Habit formation]], [[Failure]], [[Walking]], [[OKR]], [[Imposter syndrome]]

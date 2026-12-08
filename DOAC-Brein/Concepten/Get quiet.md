@@ -16,4 +16,4 @@ afleveringen: 1
 - Get quiet: geef zintuigen rust voor je een situatie in gaat zodat je brein beter indexeert en je meer waarneemt, zoals je je smaakpapillen reinigt voor ijs. — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]] `37:22`
 
 ## Verwant
-[[Transactional relationships]], [[Labeling theory]], [[Information-knowledge-experience flywheel]], [[Negotiation]], [[Geopolitics]], [[Know-like-trust]], [[Windows and doors]], [[Perception vs perspective]], [[Polarization]], [[Social capital]], [[Sales]], [[Entrepreneurship]], [[Reciprocity]], [[Courage]], [[Sense making]]
+[[Sense making]], [[Sales]], [[Windows and doors]], [[Know-like-trust]], [[Conspiracy theory]], [[Social capital]], [[Trauma]], [[Courage]], [[Persuasion]], [[Negotiation]], [[Leadership]], [[Labeling theory]], [[Marketing]], [[Reciprocity]], [[Proxy war]]

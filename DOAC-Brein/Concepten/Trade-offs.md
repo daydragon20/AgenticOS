@@ -1,19 +1,21 @@
 ---
 type: concept
-afleveringen: 4
+afleveringen: 5
 ---
 # Trade-offs
 
-*Komt voor in 4 aflevering(en).*
+*Komt voor in 5 aflevering(en).*
 
 ## Hoe gasten het zien
 - Je kunt alles hebben wat je wilt maar niet alles tegelijk; kies vooraf waarin je mag tekortschieten. — [[0237 - Chris Williamson The Shocking New Research On Why Men And Women Are No Lo]]
 - Er zijn geen oplossingen, alleen afwegingen; elk interessant leven sluit andere levens uit (Thomas Sowell). — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]]
 - Je kunt alles hebben, maar niet tegelijk; uitzonderlijk succes vraagt keuzes op andere levensgebieden. — [[0348 - Rebel Wilson I Experimented With Ozempic! Childhood Trauma Was The Reason]]
+- Elk succes heeft een prijs; je kunt niet losse delen van andermans leven kiezen. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]]
 
 ## Advies
 - **Weeg de kosten vóór je een idee volledig omarmt.** — Niemand wil zijn hele leven 24 uur per dag werken. — [[0188 - Richard Osman The Untold Story Of A TV Legend's Addiction]] `1:17:03`
 - **Kies vooraf waarin je mag tekortschieten als je een prioriteit stelt.** — Het geeft rust wanneer dat domein daadwerkelijk wegzakt. — [[0237 - Chris Williamson The Shocking New Research On Why Men And Women Are No Lo]] `1:46:42`
+- **Schrijf je omgekeerde necrologie.** — Het laat zien dat inkomen, huisgrootte en pk's er niet in zouden staan. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `16:06`
 
 ## Inzichten
 - Soms zegt je gevoel op het laatste moment nee omdat je weet wat het werk en de offers zullen kosten; zo wacht je op het idee dat het waard is en niet je relaties kost. — [[0188 - Richard Osman The Untold Story Of A TV Legend's Addiction]] `1:16:32`
@@ -24,9 +26,13 @@ afleveringen: 4
 - Een interessant leven vraagt trade-offs: je kunt niet alle andere levens ook leven. 'Er zijn geen oplossingen, alleen afwegingen' (Thomas Sowell). Wie zich laat afleiden door vijf zijprojecten verliest tempo. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `56:17`
 - Uitzonderlijk succes vraagt volgens Rebel vaak een trade-off: je blinkt uit op één gebied en blijft elders achter, vergelijkbaar met olympische atleten; zij was op haar dertigste nog nooit op een date geweest. — [[0348 - Rebel Wilson I Experimented With Ozempic! Childhood Trauma Was The Reason]] `48:05`
 - Sinds haar dochter wil ze minder werken en selectiever zijn; ze erkent dat ze achteraf mogelijk spijt krijgt van haar prioriteiten. — [[0348 - Rebel Wilson I Experimented With Ozempic! Childhood Trauma Was The Reason]] `1:19:48`
+- Scheid bewondering van aspiratie: extreem succesvolle mensen zijn vaak extreem succesvol ten koste van gezondheid en relaties. Je kunt geen stukjes uit een leven kiezen; je moet het geheel nemen. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `11:58`
+- Denk in trade-offs: Steven was miljonair op 24 maar eenzaam, zonder contact met zijn familie, shoplifting en nachtdiensten; zijn gesprekspartner van die leeftijd zou die ruil niet maken. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `13:30`
+- Iedereen is jaloers op wat je hebt, niemand op hoe je het kreeg (Jimmy Carr). De omgekeerde necrologie, wat je op je grafschrift wilt, brengt je naar goede vader, partner en vriend in plaats van inkomen of paardenkrachten. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `15:33`
+- Jaag geen levensstijl na die bij iemand anders past, en wijs hem ook niet af omdat die jou niet past; beide kampen (hustle versus work-life-balance) zijn onvolwassen als ze denken dat iedereen hetzelfde zou moeten willen. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `1:36:41`
 
 ## Protocollen
 - **Vooraf kiezen waarin je tekortschiet**: Kies je prioriteiten voor de komende 6-12 maanden → Benoem welke andere domeinen een deuk zullen oplopen → Spreek met jezelf af dat dat de prijs is → Houd vast wat je kunt maar accepteer achteruitgang — [[0237 - Chris Williamson The Shocking New Research On Why Men And Women Are No Lo]] `1:46:11`
 
 ## Verwant
-[[Authenticity]], [[Parenting]], [[Purpose]], [[Dating]], [[Relationships]], [[Childhood trauma]], [[Anxiety]], [[Meaning]], [[Shame]], [[Happiness]], [[Creativity]], [[Grief]], [[Luck]], [[Career]], [[Innovation]]
+[[Purpose]], [[Authenticity]], [[Parenting]], [[Happiness]], [[Creativity]], [[Luck]], [[Meaning]], [[Career]], [[Childhood trauma]], [[Innovation]], [[Dating]], [[Anxiety]], [[Grief]], [[Social media]], [[Shame]]

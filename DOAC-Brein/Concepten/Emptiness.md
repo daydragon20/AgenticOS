@@ -15,4 +15,4 @@ afleveringen: 1
 - Dingen als een tafel bestaan bij analyse niet als een solide ding; de gast zegt dat boeddhisten zo 'de-solidificeren', zodat je minder reageert alsof alles vast en onveranderlijk is. — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]] `49:22`
 
 ## Verwant
-[[Addiction]], [[Inner critic]], [[Micro-meditation]], [[Forgiveness]], [[Desire]], [[Reaction vs response]], [[Meditation]], [[Trauma]], [[Retreat]], [[Non-attachment]], [[Burnout]], [[Grief]], [[Cortisol]], [[Fear]], [[Mindfulness]]
+[[Celibacy]], [[Dopamine]], [[Acceptance]], [[Retreat]], [[Non-attachment]], [[Purpose]], [[Trauma]], [[Neuroplasticity]], [[Mindfulness]], [[Forgiveness]], [[Meditation]], [[Compassion]], [[Desire]], [[Self-compassion]], [[Grief]]

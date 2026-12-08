@@ -22,4 +22,4 @@ afleveringen: 2
 - **Leren door imiteren (Bublé-methode)**: Luister uren naar je helden, over alle genres heen → Leer nummers uit je hoofd en doe ze na, een held per dag → Laat een naaste (zoals een grootvader) raden wie je nadoet → Neem de beste elementen van allemaal over → Merk wanneer je het op je eigen manier doet — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]] `17:05`
 
 ## Verwant
-[[Work-life balance]], [[Self-honesty]], [[Authenticity]], [[Priorities]], [[Family]], [[Therapy]], [[Legacy]], [[Humility]], [[Social media]], [[Mastery]], [[Entrepreneurship]], [[Perspective]], [[Fatherhood]], [[Regret]], [[Faith]]
+[[Work-life balance]], [[Creativity]], [[Comfort zone]], [[Late bloomer]], [[Priorities]], [[Authenticity]], [[Mentorship]], [[Regret]], [[Humility]], [[Ego]], [[Self-honesty]], [[Family]], [[Social media]], [[Therapy]], [[Faith]]

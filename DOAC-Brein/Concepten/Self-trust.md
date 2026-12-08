@@ -43,4 +43,4 @@ afleveringen: 4
 - **Raadplegen voor een beslissing zonder je eigen stem kwijt te raken**: Duik diep in het medium of onderwerp → Verzamel zoveel mogelijk (liefst tegenstrijdige) informatie van anderen → Neem de tijd om naar binnen te luisteren → Kies pas als je weet wat voor jou het juiste antwoord is; weet je het niet, dan is er nog meer onderzoek nodig — [[0617 - How Do You Know When Your Art Is Actually Finished]] `2:10:54`
 
 ## Verwant
-[[Authenticity]], [[Identity]], [[Anxiety]], [[Quitting]], [[Relationships]], [[Communication]], [[Intuition]], [[Milgram experiment]], [[Compassionate ruthlessness]], [[Retail]], [[Compassionate honesty]], [[Disagree and commit]], [[Comfort zone]], [[Winning behaviours]], [[Career change]]
+[[Authenticity]], [[Quitting]], [[Anxiety]], [[Identity]], [[Communication]], [[Relationships]], [[Intuition]], [[Compassionate honesty]], [[Comfort zone]], [[Career change]], [[Compassionate ruthlessness]], [[Social connection]], [[Emotional regulation]], [[Onboarding]], [[Work-life balance]]

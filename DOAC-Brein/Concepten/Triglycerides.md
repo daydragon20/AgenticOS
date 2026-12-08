@@ -21,4 +21,4 @@ afleveringen: 2
 - **Vijf metabole markers controleren**: Meet je tailleomvang. → Laat je bloeddruk meten. → Laat nuchtere glucose bepalen. → Laat HDL-cholesterol meten. → Laat triglyceriden meten; kijk niet alleen naar LDL. — [[0240 - No.1 Heart Surgeon Cardio Is A Waste Of Time For Weight Loss! Philip Ovad]] `32:52`
 
 ## Verwant
-[[Sleep]], [[Insulin resistance]], [[Folic acid]], [[Methylfolate]], [[ADHD]], [[Vitamin D3]], [[COMT]], [[Fasting]], [[Circadian rhythm]], [[Gut motility]], [[Emotional regulation]], [[First light]], [[Mortality science]], [[Oxygen therapy]], [[Serotonin]]
+[[Insulin resistance]], [[Sleep]], [[Mortality science]], [[Breathwork]], [[Serotonin]], [[Hypoxia]], [[Superhuman protocol]], [[Cold exposure]], [[MTHFR]], [[Emotional regulation]], [[ADHD]], [[COMT]], [[Methylfolate]], [[Modifiable risk factor]], [[Methylation]]

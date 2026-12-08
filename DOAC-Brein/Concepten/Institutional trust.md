@@ -31,4 +31,4 @@ afleveringen: 3
 - Zijn omslag naar Trump ging uit van wat hij van buiten zag: hij had Trump als falende president voorspeld, vond dat instituten (leger, wetenschappers in de pandemie) niet meer deugden en zag dat hij ongelijk had. ⚠️ — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `1:06:58`
 
 ## Verwant
-[[Artificial intelligence]], [[Parenting]], [[Pornography]], [[Confirmation bias]], [[Inequality]], [[Hyper-novelty]], [[Repurposed drugs]], [[Vitamin D]], [[Insider information]], [[Portfolio of proof]], [[Gain-of-function research]], [[Lab leak hypothesis]], [[Generalist skills]], [[Nuclear safety]], [[Solar storm]]
+[[Artificial intelligence]], [[Confirmation bias]], [[Parenting]], [[Pornography]], [[Inequality]], [[Generalist skills]], [[Sycophantic AI]], [[Seed oil]], [[AI alignment]], [[Prepping]], [[Universal basic income]], [[Event horizon]], [[Adaptive landscape]], [[Vitamin D]], [[Insider information]]

@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 17
+afleveringen: 18
 ---
 # Perspective
 
-*Komt voor in 17 aflevering(en).*
+*Komt voor in 18 aflevering(en).*
 
 ## Hoe gasten het zien
 - Een lange termijn en realistisch beeld voorkomt dat winst of verlies je te veel meeslepen. — [[0062 - World Leading Psychologist How to Succeed in Life & Work - Jamil Qureshi]]
@@ -39,6 +39,7 @@ afleveringen: 17
 - **Beloof jezelf in een crisis welk leven je wilt en houd je eraan.** — Dat gaf hem richting na de diagnose van zijn zoon. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]] `46:40`
 - **Wantrouw je emoties zodra je ze voelt en neem eerst een pauze.** — Emoties zijn meestal fout, perceptie is subjectief. — [[0330 - CIA Spy Leave The USA Before 2030!, Why You Shouldn't Trust Your Gut!, I]] `1:03:15`
 - **Oefen perspectief bewust in kleine stappen.** — Het is een aangeleerde vaardigheid; momentum maakt het makkelijker. — [[0330 - CIA Spy Leave The USA Before 2030!, Why You Shouldn't Trust Your Gut!, I]] `1:04:48`
+- **Herinner jezelf eraan dat je niet zo speciaal bent.** — Het reoriënteert je en laat je van je probleem loskomen. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `2:06:49`
 
 ## Inzichten
 - Jaloezie komt door vergelijking en is volgens Jake aangeboren. Hij ziet het leven als grafiek: ooit verdiende hij £6.000 per jaar, nu zit hij naast Gerrard en Ferdinand in de studio. Je weet niet waar de lijn naartoe gaat, dus maak je niet druk om waar anderen nu staan. — [[0060 - Lessons From 50 Of The Worlds Greatest Minds with Jake Humphrey]] `49:38`
@@ -82,10 +83,11 @@ afleveringen: 17
 - Vertrouw je onderbuik niet: die is gebaseerd op emotie en liegt meestal. Je vriend(in) gaat je niet dumpen, niemand let op de puist op je neus; kies de grotere kans, die je alleen via perspectief kent. ⚠️ — [[0330 - CIA Spy Leave The USA Before 2030!, Why You Shouldn't Trust Your Gut!, I]] `1:03:15`
 - Perspectief trainen werkt als een momentum: oefen bewust, merk dat je zorgen niet uitkomen, en elke keer wordt het makkelijker. Weten dat het verschil bestaat geeft al voorsprong; 90% van de mensen zit gevangen in perceptie. ⚠️ — [[0330 - CIA Spy Leave The USA Before 2030!, Why You Shouldn't Trust Your Gut!, I]] `1:04:48`
 - Je bent de slechtste rechter van wie je bent: je ziet je eigen identiteit door een vergrootglas, anderen zien je van 3 meter afstand en anders dan jij denkt. — [[0330 - CIA Spy Leave The USA Before 2030!, Why You Shouldn't Trust Your Gut!, I]] `1:58:20`
+- Denken dat je speciaal bent maakt je problemen ook 'speciaal' en je eenzaam; 'ik ben niet zo speciaal' reorienteert en laat andere mensen en hun leed zien. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `2:05:47`
 
 ## Protocollen
 - **Perspectiefoefening bij kritiek**: Merk dat een negatief verhaal of kritiek in je hoofd blijft hangen. → Stel je voor dat alle acht miljard mensen publiek zeggen dat je waardeloos bent. → Vergelijk dat met je ouders verliezen bij een ongeluk. → Concludeer dat het kleiner is en laat het los; doe dit voor het slapengaan en direct na het wakker worden. — [[0207 - Gary Vee’s Emotional Confession About His Success & Family!]] `26:22`
 - **Gedaan met gut: perspectief oefenen**: Merk de emotie op (nerveus, angstig, twijfelend). → Laat haar even gebeuren zonder te handelen. → Vraag je af wat de meest waarschijnlijke werkelijkheid is met meerdere datapunten. → Kies de grootste kans. → Zie dat je zorg niet uitkomt en herhaal. — [[0330 - CIA Spy Leave The USA Before 2030!, Why You Shouldn't Trust Your Gut!, I]] `1:03:15`
 
 ## Verwant
-[[Resilience]], [[Social media]], [[Entrepreneurship]], [[Leadership]], [[Grief]], [[Identity]], [[Gratitude]], [[Work-life balance]], [[Parenting]], [[Mental health]], [[Relationships]], [[Ego]], [[Failure]], [[Motivation]], [[Self-awareness]]
+[[Resilience]], [[Leadership]], [[Social media]], [[Entrepreneurship]], [[Grief]], [[Identity]], [[Relationships]], [[Gratitude]], [[Work-life balance]], [[Parenting]], [[Purpose]], [[Procrastination]], [[Authenticity]], [[Ego]], [[Failure]]

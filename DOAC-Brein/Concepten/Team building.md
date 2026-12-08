@@ -55,4 +55,4 @@ afleveringen: 10
 - Zijn levensstijl is niet voor iedereen; wie dicht bij hem werkt moet een killer zijn, maar een organisatie heeft ook 9-tot-5-mensen nodig. Wie ondernemer wil worden moet weten wat het echt kost. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `1:19:20`
 
 ## Verwant
-[[Resilience]], [[Self-awareness]], [[Entrepreneurship]], [[Work-life balance]], [[Authenticity]], [[Product-market fit]], [[Imposter syndrome]], [[Leadership]], [[Vulnerability]], [[Networking]], [[Anxiety]], [[Burnout]], [[Negotiation]], [[Strategy]], [[Happiness]]
+[[Resilience]], [[Self-awareness]], [[Entrepreneurship]], [[Work-life balance]], [[Authenticity]], [[Leadership]], [[Imposter syndrome]], [[Product-market fit]], [[Vulnerability]], [[Networking]], [[Anxiety]], [[Burnout]], [[Company culture]], [[Negotiation]], [[Marketing]]

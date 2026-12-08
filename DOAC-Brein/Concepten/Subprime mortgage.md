@@ -14,4 +14,4 @@ afleveringen: 1
 - De subprime-markt groeide van ongeveer 75 miljard per jaar in 2002 naar circa 600 miljard door normen steeds te verlagen; een 'manager' van een CDO beheerde in feite niets omdat een pool leningen niet te beheren is, en diende als dekmantel voor Merrill Lynch. — [[0635 - Financial Crash Expert Biggest Money Mistake You'll Make, Everyone Gets T]] `08:11`
 
 ## Verwant
-[[Cryptocurrency]], [[Securitization]], [[Gold]], [[Economic moat]], [[Aptitude]], [[Dollar-cost averaging]], [[Duopoly]], [[Incentives]], [[AI capex]], [[Artificial intelligence]], [[US Treasury]], [[Token maxing]], [[Concentration risk]], [[Index fund]], [[Grief]]
+[[Incentives]], [[Short selling]], [[Management integrity]], [[AI capex]], [[Token maxing]], [[Dollar-cost averaging]], [[Grief]], [[Gold]], [[Concentration risk]], [[Data center]], [[Real estate]], [[Aptitude]], [[Securitization]], [[Cryptocurrency]], [[Duopoly]]

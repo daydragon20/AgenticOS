@@ -13,4 +13,4 @@ afleveringen: 1
 - Priestley ziet een huizenverkeersopstopping: 9,5 miljoen woningen met twee of meer lege slaapkamers en 78% van het huizenvermogen bij babyboomers; Stevenson noemt de oorzaak dat de overheid prijzen opblies met schuld en lage rente. ⚠️ — [[0453 - EMERGENCY DEBATE They Lied About The Economy Recovering! Is A Financial A]] `18:04`
 
 ## Verwant
-[[Mental health]], [[Wealth tax]], [[Housing affordability]], [[Wealth creation]], [[Remote work]], [[Entrepreneurship]], [[Monetary policy]], [[Wealth inequality]], [[Inheritance tax]], [[Social mobility]], [[Monopoly]], [[Capital flight]], [[Middle class]], [[Personal agency]], [[Technology disruption]]
+[[Remote work]], [[Inflation]], [[Personal agency]], [[Technology disruption]], [[Housing affordability]], [[Middle class]], [[Economic freedom]], [[Capital flight]], [[Government spending]], [[Social mobility]], [[Wealth creation]], [[Austerity]], [[Inheritance tax]], [[Survivorship bias]], [[Meritocracy]]

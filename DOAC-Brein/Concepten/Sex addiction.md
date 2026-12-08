@@ -18,4 +18,4 @@ afleveringen: 1
 - Meth en seks hangen sterk samen in een deel van de queer gemeenschap; afstand nemen van meth maakte het herstel van seksuele dwang makkelijker. — [[0257 - Queer Eye Star Opens Up About Hitting Rock Bottom Jonathan Van Ness]] `31:26`
 
 ## Verwant
-[[Allyship]], [[Authenticity]], [[Harm reduction]], [[Addiction]], [[Vulnerability]], [[Pets]], [[Sexual abuse]], [[Therapy]], [[Relationships]], [[Window of tolerance]], [[Internal Family Systems]], [[Secure attachment]], [[Trauma]], [[Negativity bias]], [[Shame]]
+[[Rock bottom]], [[Sexual abuse]], [[Vulnerability]], [[Creativity]], [[Methamphetamine]], [[Window of tolerance]], [[Trauma]], [[PACT therapy]], [[Internal Family Systems]], [[12-step program]], [[Authenticity]], [[Secure attachment]], [[Sex positivity]], [[Mindfulness]], [[Intersex]]

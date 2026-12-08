@@ -16,4 +16,4 @@ afleveringen: 1
 - Zijn grootste angst vandaag is een shortcut nemen: snelheid is goed in tech maar slecht in het leven, en de glitter van media-kansen kan een afleiding zijn. — [[0202 - (EXCLUSIVE) Billy McFarland The Man Behind The Infamous Fyre Festival Dis]] `1:43:31`
 
 ## Verwant
-[[Influencer marketing]], [[Status]], [[Mental health]], [[Fraud]], [[Remorse]], [[Focus]], [[Investor relations]], [[Pride]], [[Transparency]], [[Relationships]], [[Crisis management]], [[Humility]], [[Product-market fit]], [[Accountability]], [[Restitution]]
+[[Influencer marketing]], [[Community building]], [[Trauma]], [[Lying]], [[Fraud]], [[Trust]], [[Remorse]], [[Apology]], [[Delegation]], [[Timeline]], [[Team building]], [[Second chance]], [[Powerlessness]], [[Insecurity]], [[Event planning]]

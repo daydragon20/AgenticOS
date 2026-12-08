@@ -17,4 +17,4 @@ afleveringen: 1
 - In de VS zegt 15% van de mannen onder de 30 geen hechte vriend te hebben, tegen 3% in 1990; vriendschapswerk werd historisch uitbesteed aan vrouwen en mannen free-riden daarop. — [[0366 - The Gender Expert Men Are Emotionally Dependent On Women & We're Treating]] `1:28:27`
 
 ## Verwant
-[[Need to be needed]], [[Toxic masculinity]], [[Dating apps]], [[Shoulder-to-shoulder communication]], [[Role models]], [[Evolutionary psychology]], [[Male suicide]], [[Exit power]], [[Fatherhood]], [[Algorithm]], [[Men's sheds]], [[Mature masculinity]], [[Overlapping distribution]], [[Education]], [[Marriage]]
+[[Dating apps]], [[Education]], [[Provider role]], [[Marriage]], [[Evolutionary psychology]], [[Loneliness]], [[Male therapists]], [[Gender gap]], [[Toxic masculinity]], [[Couples therapy]], [[Exit power]], [[Masculinity]], [[Gender equality]], [[Mature masculinity]], [[Shoulder-to-shoulder communication]]

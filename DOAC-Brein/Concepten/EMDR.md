@@ -27,4 +27,4 @@ afleveringen: 3
 - **EMDR-sessie zoals gedemonstreerd**: Roep een onaangename ervaring van niet lang geleden op. → Haal beeld, geluid, lichaamsgevoel en gedachten uit die ervaring op. → Beoordeel hoe levendig het voelt (bijv. 6-7 van 10). → Volg met je ogen de vinger van de therapeut heen en weer. → Haal diep adem en meld wat opkomt. → Ga terug naar de herinnering en kijk wat er veranderd is; je hoeft niet te vertellen wat het was. — [[0420 - The Body Trauma Expert Medicating Kids Can Harm Brain Development! Eye Mo]] `59:39`
 
 ## Verwant
-[[Dopamine]], [[Vitamin D]], [[Brain health]], [[Cortisol]], [[Prefrontal cortex]], [[ADHD]], [[Trauma]], [[Loneliness]], [[Delayed gratification]], [[Cerebellum]], [[Tiny habits]], [[ACE score]], [[Forgiveness]], [[Progesterone]], [[Myelination]]
+[[Dopamine]], [[Brain health]], [[Vitamin D]], [[Cortisol]], [[Prefrontal cortex]], [[Trauma]], [[ADHD]], [[Loneliness]], [[Conscientiousness]], [[Neuroplasticity]], [[Four circles]], [[Myelination]], [[Forgiveness]], [[Tiny habits]], [[Anterior cingulate gyrus]]

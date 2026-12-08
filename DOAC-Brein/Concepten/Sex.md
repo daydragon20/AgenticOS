@@ -20,4 +20,4 @@ afleveringen: 1
 - Er is geen verband tussen frequentie van seks en geluk; kwaliteit telt. Het wordt wel een probleem als de behoeften sterk verschillen (zeer seksueel versus ± 1 keer per maand). — [[0385 - The Gottman Doctors Affairs Can Actually Save Your Relationship! But If Y]] `57:40`
 
 ## Verwant
-[[Compatibility]], [[Gratitude]], [[Flooding]], [[Emotional connection]], [[Longevity]], [[Attachment style]], [[Infidelity]], [[Gaslighting]], [[Communication]], [[Stonewalling]], [[Criticism]], [[Friendship]], [[Turning toward]], [[Defensiveness]], [[Bids for connection]]
+[[Attachment style]], [[State of the Union meeting]], [[Non-defensive listening]], [[Friendship]], [[Atone-Attune-Attach]], [[Trust]], [[Gratitude]], [[Contempt]], [[Positive to negative ratio]], [[Compatibility]], [[Self-esteem]], [[Loneliness]], [[Good enough relationship]], [[PTSD]], [[Longevity]]

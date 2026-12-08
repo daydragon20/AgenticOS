@@ -17,4 +17,4 @@ afleveringen: 1
 - De moed om te zeggen 'ik weet het niet' was Sineks belangrijkste geleerde les. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `1:21:26`
 
 ## Verwant
-[[Addiction]], [[Consistency]], [[Workplace culture]], [[Longevity]], [[Validation]], [[Storytelling]], [[Public speaking]], [[Mental fitness]], [[Conflict resolution]], [[Remote work]], [[Difficult conversation]], [[Individualism]], [[Active listening]], [[Community]], [[Friendship]]
+[[Mental fitness]], [[Storytelling]], [[Friendship]], [[Remote work]], [[Trust]], [[Residual beneficiary]], [[Giving mindset]], [[Insecurity]], [[Service]], [[Validation]], [[Leadership]], [[Loneliness]], [[Longevity]], [[Difficult conversation]], [[Public speaking]]

@@ -25,4 +25,4 @@ afleveringen: 3
 - De 'geleende fiches' zijn de politieke steun van zijn partij; op 3 januari komt er een nieuw Congres en dan moeten die fiches terug. ⚠️ — [[0630 - Iran War Expert If This Escalation Continues, 2027 Will Be Devastating!]] `20:54`
 
 ## Verwant
-[[Strait of Hormuz]], [[Geopolitics]], [[Suicide terrorism]], [[Escalation trap]], [[Air power]], [[Drone warfare]], [[Lobbying]], [[Unemployment]], [[Campaign finance]], [[Robotics]], [[Wealth tax]], [[Middle-out economics]], [[Income inequality]], [[Interregnum]], [[Capitalism]]
+[[Strait of Hormuz]], [[Geopolitics]], [[Suicide terrorism]], [[Air power]], [[Escalation trap]], [[Humanoid robot]], [[Consumer demand]], [[Energy grid]], [[Middle-out economics]], [[Universal basic income]], [[Mixed economy]], [[Oil price]], [[Campaign finance]], [[Populism]], [[Income inequality]]

@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 18
+afleveringen: 20
 ---
 # Sales
 
-*Komt voor in 18 aflevering(en).*
+*Komt voor in 20 aflevering(en).*
 
 ## Hoe gasten het zien
 - De kunst om anderen te overtuigen een actie te ondernemen; volgens Steven de belangrijkste vaardigheid in de wereld. — [[0071 - Extremely Honest Q&A]]
@@ -17,6 +17,7 @@ afleveringen: 18
 - Iemand overtuigen te kopen en hem als tevreden klant opzetten; het deel waar geld binnenkomt. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]]
 - Beter verkopen door perspectief, open vragen en emotionele boodschappen in plaats van scripts en kengetallen. — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]]
 - Wie niet kan verkopen krijgt Emma's geld niet; het is onuitbesteedbaar en essentieel voor founders. — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]]
+- Verkopen leren is volgens de gasten de belangrijkste overdraagbare vaardigheid. — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]]
 - Verkopen is volgens Cuban de basisvaardigheid van elke ondernemer: je kent je product, geeft om de klant en helpt hem zijn doel te bereiken. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]]
 - Zijn deur-tot-deurverkoop gaf hem het inzicht dat angst voor ongemakkelijke gesprekken de grootste rem is. — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]]
 
@@ -35,6 +36,11 @@ afleveringen: 18
 - **Nodig mensen uit in plaats van ze te overtuigen.** — Overtuigen toont een tekort; filteren maakt relaties en verkoop duurzaam. — [[0435 - Charisma Teacher Psychology Of Why People Don't Like You! People Are Attr]] `1:17:53`
 - **Verkoop je visie en strategie om topmensen aan te trekken.** — Goede mensen weten dat een founder alleen nergens komt. — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]] `01:28:34`
 - **Zorg dat je kunt verkopen en je idee kunt overbrengen.** — Dit kun je niet uitbesteden en Emma investeert niet in founders die niet kunnen verkopen. — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]] `01:16:40`
+- **Zwijg acht seconden na het stellen van de afsluitvraag.** — Verkopers die zwijgen sluiten 30% meer. — [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]] `01:40:11`
+- **Toon in plaats van te vertellen in verkoopgesprekken.** — Wij zijn een visuele soort; het is een trust transfer en verdubbelt conversie. — [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]] `01:47:22`
+- **Maak een video sales letter.** — Verhoogt verkoop 20-40% zonder andere wijzigingen. — [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]] `01:50:57`
+- **Leer verkopen.** — Het is de beste overdraagbare vaardigheid voor partner, werk en investeerders. — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]] `05:10`
+- **Monetariseer wat je van nature goed kunt of leer een nieuwe vaardigheid.** — Meer inkomen schaalt sterker dan een beperkte belegging van 1.000 dollar. — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]] `33:45`
 - **Leer verkopen, bij voorkeur via deur-aan-deur of een callcenter.** — Elk nee brengt je dichter bij een ja en verkopen geeft een baan voor het leven. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]] `06:20`
 - **Beslis zelf of het antwoord klopt en verkoop het zelf.** — AI is niet slim en kan het probleem niet identificeren. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]] `44:39`
 - **Maak van afwijzingen een tel- en verzamelspel.** — Dan hinderen nee's niet meer en weet je dat het werkt. — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]] `1:01:17`
@@ -76,6 +82,17 @@ afleveringen: 18
 - Het idee voor Good American ontstond uit ergernis: ze werd voor endorsement-deals met equity betaald met een vaste fee terwijl de waarde van het bedrijf omhoogschoot (bij Pharrell), dus maakte ze zelf een bedrijf met een talent als aandeelhouder. — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]] `01:00:31`
 - Wie niet kan verkopen krijgt Emma's investering niet: je kunt het niet uitbesteden. Haar pitch: schets het probleem, toon de unieke oplossing, geef een waardepropositie en de juiste prijs. — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]] `01:16:40`
 - Topmensen aantrekken vraagt verkopen van een visie en strategie, omdat vroege equity weinig waard is; goede mensen weten dat een founder alleen nergens komt. — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]] `01:28:34`
+- Beginnen vanuit pijn, passie of beroep is het makkelijkst: je hebt de back-end al (levering) en hoeft alleen te leren promoten en verkopen; van werknemer naar freelancer is een korte route. — [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]] `07:11`
+- Je verkoopt niemand iets, je vindt mensen die al geneigd zijn te kopen op hun triggermoment. — [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]] `01:12:18`
+- De perfecte verkoper stelt vragen en praat weinig; mensen geloven wat ze zelf zeggen. Spionnen luisteren weken naar een taxichauffeur. — [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]] `01:32:29`
+- Motivatie is het tegengestelde van deprivatie: hoe meer iemand mist, hoe sterker de drang; vraag naar eerdere pijn en pogingen om dat bewust te maken. — [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]] `01:32:59`
+- Verkoopmeta-analyses (drie onafhankelijke studies volgens Alex): verkopers die minder praten sluiten meer, en wie na de vraag acht seconden zwijgt sluit 30% meer. ⚠️ — [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]] `01:40:11`
+- Van de vijf stemaspecten (snelheid, cadans, articulatie, volume, pauzes en stemverheffing) zijn de eerste drie om begrijpelijkheid te maximaliseren (150-170 woorden per minuut); alleen pauzes en stemverheffing moeten actief worden gestuurd. — [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]] `01:38:07`
+- Show, don't tell: laat een foto van een eerdere klus of een Trustpilot-review zien; je mag niet afsluiten zonder iets te tonen; mensen zijn visueel (70% van de hersenen). — [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]] `01:47:22`
+- Een video sales letter verhoogt omzet 20-40%: belofte, pijn, bewijs, plan, bezwaren, call to action; een toegangs-keyword laat zien wie keek. — [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]] `01:50:57`
+- Pitch het assessment: je zegt niet dat je kunt helpen maar dat een assessment dat uitwijst; wrijving doet mensen de dienst meer waarderen. — [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]] `01:51:58`
+- Verkopen is de krachtigste overdraagbare vaardigheid: partner vinden, geld ophalen en mensen overtuigen is allemaal verkopen. — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]] `05:10`
+- Met 1.000 dollar belegd in de S&P 500 levert 10 procent maar 100 dollar op; meer waarde zit in investeren in je inkomen via cursussen of nieuwe vaardigheden, zoals een AdWords-cursus van 150 dollar bij Yang. — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]] `33:45`
 - Verkopen leer je het best door deur-aan-deur of via callcenters: elk nee brengt je dichter bij een ja, je leert met bezwaren omgaan en snel reageren. Wie kan verkopen heeft een baan voor het leven. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]] `06:20`
 - Geen bedrijf is ooit zonder verkoop geslaagd; goede verkoop is iemand helpen met zijn doel, niet hem overhalen tegen zijn belang. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]] `06:52`
 - Wie een product kent, geeft om de klant en zijn belang begrijpt, is een goede verkoper; als je het product zelf geweldig vindt is verkopen eenvoudig. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]] `07:23`
@@ -88,7 +105,8 @@ afleveringen: 18
 - **Sceptische klant overtuigen (Sullivan-deal)**: Ga persoonlijk langs en wacht tot de klant je ontvangt → Presenteer met feiten en cijfers wat het voor hem oplevert → Prijs het pakket als impulsaankoop: niet te veel, niet te weinig → Bied een risicovrije garantie (alleen betalen als de verkoop stijgt) → Bouw de relatie jarenlang uit — [[0133 - Karren Brady How To Win At Entrepreneurship & Love (at the same time)]] `15:04`
 - **SADRAT voor klanten**: Spot: vind een potentiele klant. → Assess: beoordeel of hij een productieve, langdurige klant wordt (lifetime value, verwijzingen, reviews). → Develop: bouw de relatie en vertrouwen op. → Recruit: verkoop hem je product. → Handle: onderhoud de relatie. → Terminate: beeindig de relatie als het nodig is. — [[0330 - CIA Spy Leave The USA Before 2030!, Why You Shouldn't Trust Your Gut!, I]] `1:10:34`
 - **Pitch voor een idee of investering**: Wees gepassioneerd over het onderwerp → Schets het probleem en waar het zit → Toon je unieke oplossing → Maak een waardepropositie → Bepaal de perfecte prijs → Laat zien hoe je het op een unieke manier bij de klant brengt — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]] `01:17:10`
+- **Video sales letter**: Belofte → Pijn → Bewijs → Plan (picture five) → Reageer op de grootste bezwaren → Call to action met keyword — [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]] `01:50:57`
 - **Nee-telmethode in verkoop**: Bepaal je ratio, bijvoorbeeld 300 nee's per 30 ja's → Stel een dagdoel van nee's (bijvoorbeeld 900 voor 90 verkopen) → Verzamel nee's zonder je ergens aan te storen → Meet alleen volume, niet het gevoel — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]] `1:01:17`
 
 ## Verwant
-[[Leadership]], [[Resilience]], [[Entrepreneurship]], [[Work-life balance]], [[Career]], [[Communication]], [[Hiring]], [[Purpose]], [[Empathy]], [[Parenting]], [[Relationships]], [[Self-awareness]], [[Persuasion]], [[Creativity]], [[Mentorship]]
+[[Leadership]], [[Resilience]], [[Entrepreneurship]], [[Career]], [[Work-life balance]], [[Hiring]], [[Communication]], [[Purpose]], [[Mentorship]], [[Empathy]], [[Parenting]], [[Self-awareness]], [[Relationships]], [[Creativity]], [[Persuasion]]

@@ -24,4 +24,4 @@ afleveringen: 2
 - Werk aan één ding in jezelf tegelijk; elke laag onthult de volgende en leidt tot je roeping, en het samenvallen van roeping en ondernemersenergie laat dingen werken. — [[0619 - Adam Neumann The Real Story Behind WeWork and a $4 Billion Cab Ride]] `1:19:19`
 
 ## Verwant
-[[Resilience]], [[Gratitude]], [[Maslow's hierarchy of needs]], [[Neurogenesis]], [[Communication]], [[Self-narrative]], [[Meditation]], [[Love languages]], [[Trauma]], [[Anxiety]], [[Negativity bias]], [[Perseverance]], [[Sexual shame]], [[Happiness]], [[Pornography]]
+[[Resilience]], [[Purpose]], [[Tantra]], [[Depression]], [[Trauma]], [[Love languages]], [[Neuroplasticity]], [[Gratitude]], [[Meditation]], [[Neurogenesis]], [[Maslow's hierarchy of needs]], [[Negativity bias]], [[Anxiety]], [[Pornography]], [[Communication]]

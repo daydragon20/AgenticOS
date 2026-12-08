@@ -13,4 +13,4 @@ afleveringen: 1
 - Vanuit Zen (David Loy): het 'zelf' is niet vast te vinden. Mensen grijpen naar roem en macht om zichzelf echter en permanenter te laten voelen. Waldinger herkent dit in zijn eigen zorg om herinnerd te worden. — [[0246 - 7 Life-changing Lessons From The Longest Ever Study On Health & Happiness]] `18:47`
 
 ## Verwant
-[[Workplace friendship]], [[Multitasking]], [[Gratitude]], [[Authenticity]], [[Vulnerability]], [[Mind wandering]], [[Social comparison]], [[Status and wealth]], [[Relationships]], [[Harvard Study of Adult Development]], [[Social media]], [[Conflict]], [[Remote work]], [[Autonomy]], [[Kindness]]
+[[Social fitness]], [[Social isolation]], [[Vulnerability]], [[Weak ties]], [[Autonomy]], [[Remote work]], [[Purpose]], [[Depression]], [[Company culture]], [[Career]], [[Conflict]], [[Gratitude]], [[Marriage]], [[Authenticity]], [[Secure attachment]]

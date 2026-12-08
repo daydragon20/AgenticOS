@@ -25,4 +25,4 @@ afleveringen: 3
 - Verzadigd vet is niet slecht op zich: er zijn geen kwade voedingsmiddelen, alleen kwade context. Stijgt cholesterol na meer verzadigd vet, dan is dat geen positief signaal, maar dat maakt keto niet automatisch onveilig. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `1:06:06`
 
 ## Verwant
-[[Cholesterol]], [[Sleep]], [[Mediterranean diet]], [[Exercise]], [[Stress]], [[Ultra-processed food]], [[Cardiac arrest]], [[LDL cholesterol]], [[Fasting]], [[Myocardial infarction]], [[Meditation]], [[Added sugar]], [[Relative risk reduction]], [[Pharmaceutical industry]], [[COVID-19 vaccine]]
+[[Cholesterol]], [[Sleep]], [[Exercise]], [[Ultra-processed food]], [[Mediterranean diet]], [[Stress]], [[Breathwork]], [[COVID-19 vaccine]], [[Conflict of interest]], [[Social connection]], [[Relative risk reduction]], [[Insulin resistance]], [[Added sugar]], [[Meditation]], [[Loneliness]]

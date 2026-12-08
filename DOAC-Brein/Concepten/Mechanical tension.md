@@ -13,4 +13,4 @@ afleveringen: 1
 - De belangrijkste groeiprikkel is mechanische spanning in de spier (minstens ongeveer 80%); de 'burn' (metabolieten) en de pump (celzwelling) spelen mogelijk een extra rol. — [[0384 - The Muscle Building Expert “Creatine Loading Is a Waste Of Time!”, They’r]] `29:27`
 
 ## Verwant
-[[Muscle memory]], [[Gratitude]], [[Training frequency]], [[Self-concept]], [[Sleep]], [[Muscle dysmorphia]], [[Muscle protein synthesis]], [[Dominance hierarchy]], [[Longevity]], [[Habit]], [[Psychology of dieting]], [[Therapy]], [[Hypertrophy]], [[Weight maintenance]], [[Cognitive function]]
+[[Supplements]], [[Weight maintenance]], [[Resistance training]], [[Diet fatigue]], [[Muscle memory]], [[Training frequency]], [[Habit]], [[Trauma]], [[Neuroplasticity]], [[Gratitude]], [[Aggression]], [[Protein]], [[Training volume]], [[Muscle protein synthesis]], [[Dominance hierarchy]]

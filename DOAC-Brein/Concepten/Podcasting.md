@@ -26,4 +26,4 @@ afleveringen: 4
 - Het Rogan-gesprek humaniseerde Trump en maakte hem sympathieker; zelfs een uitgesproken anti-Trump feministische kennis moest er om lachen. — [[0400 - Scott Galloway (US ELECTION SPECIAL) “I bet $358,000 That They Win The El]] `20:51`
 
 ## Verwant
-[[Authenticity]], [[Relationships]], [[Social media]], [[Focus]], [[Communication]], [[Decision making]], [[Burnout]], [[Happiness]], [[Purpose]], [[Money]], [[Alcohol]], [[Career]], [[Anger]], [[Storytelling]], [[Mindset]]
+[[Authenticity]], [[Social media]], [[Relationships]], [[Purpose]], [[Focus]], [[Communication]], [[Decision making]], [[Burnout]], [[Happiness]], [[Money]], [[Anger]], [[Alcohol]], [[Career]], [[Storytelling]], [[Hedonic adaptation]]

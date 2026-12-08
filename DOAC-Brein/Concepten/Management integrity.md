@@ -16,4 +16,4 @@ afleveringen: 1
 - Management is cruciaal: CoreWeaves drie oprichters verkochten meer dan 3 miljard aan aandelen bij een marktwaarde van 24 miljard, wat hij oneerlijk noemt. — [[0635 - Financial Crash Expert Biggest Money Mistake You'll Make, Everyone Gets T]] `01:13:44`
 
 ## Verwant
-[[Cryptocurrency]], [[Securitization]], [[Subprime mortgage]], [[Gold]], [[Economic moat]], [[Aptitude]], [[Dollar-cost averaging]], [[Duopoly]], [[Incentives]], [[AI capex]], [[Artificial intelligence]], [[US Treasury]], [[Token maxing]], [[Concentration risk]], [[Index fund]]
+[[Incentives]], [[Short selling]], [[Subprime mortgage]], [[AI capex]], [[Token maxing]], [[Dollar-cost averaging]], [[Grief]], [[Gold]], [[Concentration risk]], [[Data center]], [[Real estate]], [[Aptitude]], [[Securitization]], [[Cryptocurrency]], [[Duopoly]]

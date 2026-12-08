@@ -1,17 +1,20 @@
 ---
 type: concept
-afleveringen: 2
+afleveringen: 5
 ---
 # Cardiovascular disease
 
-*Komt voor in 2 aflevering(en).*
+*Komt voor in 5 aflevering(en).*
 
 ## Hoe gasten het zien
 - Hart- en vaatziekten; tandvleesziekte hangt samen met hogere bloeddruk, hartaanval en beroerte via ontsteking en vaatschade. — [[0402 - The Functional Dentist New Research Linking Bleeding Gums & Cancer! If Yo]]
 - Hart- en vaatziekte en erectiestoornis delen oorzaken; de kleine penisslagaders raken eerder verstopt dan kransslagaders. — [[0427 - Sex & Infertility Expert You Need To Grow Your Sex Span! This Is Killing]]
+- Een vorm van langdurige ontsteking waarbij voeding, beweging en vaatbeschermende specerijen centraal staan. — [[0501 - No.1 Herbal Medicine Expert This Over The Counter Drug Is Quietly Killing]]
+- Doodsoorzaak nummer 1; vroegste signaal is verandering van functie van de bloedvaten. — [[0509 - The Diabetes Doctor 80% Of Adults Are Heading For Chronic Disease! Keto’s]]
 
 ## Advies
 - **Laat bij erectiestoornis ook je hart, bloedsuiker en testosteron screenen.** — ED is vaak het eerste teken van hart- en vaatziekte en prediabetes. — [[0427 - Sex & Infertility Expert You Need To Grow Your Sex Span! This Is Killing]] `09:23`
+- **Gebruik veel specerijen (gember, kaneel, kurkuma) en overweeg meidoornthee voor hart en bloedvaten.** — Specerijen hebben vasculaire voordelen en hart- en vaatziekten zijn een ontstekingsproces. — [[0501 - No.1 Herbal Medicine Expert This Over The Counter Drug Is Quietly Killing]] `1:39:05`
 
 ## Inzichten
 - Na hartoperatie mag je ongeveer zes maanden geen mondhygienist bezoeken, omdat orale bacterien infectieuze endocarditis (hartklepinfectie) kunnen veroorzaken. Het mechanisme ken je dus al voor het hart, maar het wordt nauwelijks voor andere ziekten benut. — [[0402 - The Functional Dentist New Research Linking Bleeding Gums & Cancer! If Yo]] `13:00`
@@ -25,6 +28,16 @@ afleveringen: 2
 - Een spermaanalyse voorspelt gezondheid: een slechte uitslag hangt samen met diabetes, obesitas, metabool syndroom en later hogere risico's. Eisenberg: lage spermatelling geeft 30 procent meer diabetes en 50 procent meer ischemische hartziekte; Walsh: 2,5 keer meer kans op agressieve prostaatkanker. — [[0427 - Sex & Infertility Expert You Need To Grow Your Sex Span! This Is Killing]] `51:07`
 - Hart en seksualiteit zijn tweerichtingsverkeer: bij 110 vrouwen met kransslagadervernauwing was de seksuele functie slechter naarmate de blokkade groter was, en na een hartrevalidatieprogramma (dieet en beweging) steeg hun seksuele functie bijna viervoudig (FSFI-vragenlijst). — [[0427 - Sex & Infertility Expert You Need To Grow Your Sex Span! This Is Killing]] `58:53`
 - De TRAVERSE-studie (5.200 patienten, 6 jaar, grootste gerandomiseerde studie ooit met testosteron, medeontworpen door Khera) toonde dat testosteron het risico op hartaanval niet verhoogt, ook niet op prostaatkanker, en geen verslechtering van plasklachten. Eerdere angst kwam uit studies rond 2015. — [[0427 - Sex & Infertility Expert You Need To Grow Your Sex Span! This Is Killing]] `1:09:44`
+- 1-2 gram visolie per dag brengt mensen van een lage naar een hoge omega-3 index (Bill Harris). In een groot trial verlaagde 4 gram per dag gezuiverd EPA bij hartpatienten op standaardzorg (statine) het aantal cardiovasculaire doden en events met 25%. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `1:31:50`
+- Sauna 4-7 keer per week (± 20 minuten op 175-180 F) hing samen met 50% minder cardiovasculaire sterfte en 40% minder totale sterfte dan 1 keer per week. Sauna bootst matige aerobe inspanning na (hartslag, hartminuutvolume, bloedstroom) en kan trainingsvoordelen aanvullen. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `2:16:46`
+- Een kwart tot een derde van Mills' patiënten leeft met kanker. Hij behandelt niet de kanker maar helpt met spijsvertering, slaap en energie tijdens chemo en herstel, en benadrukt dat voeding het risico kan verlagen. — [[0501 - No.1 Herbal Medicine Expert This Over The Counter Drug Is Quietly Killing]] `1:35:58`
+- Het grootste voedingsrisico voor kanker is volgens hem een slecht dieet in het algemeen: te veel vet, koolhydraten en suiker tegelijk; bewerkt vlees wordt als risico gezien. — [[0501 - No.1 Herbal Medicine Expert This Over The Counter Drug Is Quietly Killing]] `1:37:01`
+- Hart- en vaatziekten zijn volgens Mills een vorm van langdurige ontsteking, niet alleen vet, cholesterol en bloeddruk; dit wordt volgens hem steeds meer door cardiologen aanvaard. — [[0501 - No.1 Herbal Medicine Expert This Over The Counter Drug Is Quietly Killing]] `1:38:03`
+- Specerijen (gember, kaneel, kurkuma) zijn zijn go-to voor het hart omdat ze allemaal vasculaire voordelen hebben. Meidoorn (blad en bloem) is een klassiek huisremedie dat als thee preventief kan helpen. — [[0501 - No.1 Herbal Medicine Expert This Over The Counter Drug Is Quietly Killing]] `1:39:05`
+- Donkere chocolade (75% cacao of meer) wordt door Mills als medicijn voorgeschreven (50 g per dag): bij studenten veranderde de bloedstroom binnen minuten tot een uur gunstig. Het werkt voor hart, circulatie en hersenen en heeft een opbeurend effect. — [[0501 - No.1 Herbal Medicine Expert This Over The Counter Drug Is Quietly Killing]] `1:51:43`
+- Hart- en vaatziekte is doodsoorzaak nummer 1, ook bij diabetes. HbA1c staat bovenaan de voorspellers; glucosecontrole is volgens de gast de basis van de gezondheidspiramide, vergelijkbaar met een motor voor je velgen. — [[0509 - The Diabetes Doctor 80% Of Adults Are Heading For Chronic Disease! Keto’s]] `09:50`
+- Binnen vier jaar zijn er bij kinderen met type 1 vroege tekenen van aderverkalking: bloedvaten worden stijf met meer collageen en reageren slechter op shear stress omdat er minder stikstofmonoxide wordt gemaakt. Dit gebeurt decennia voor plaque of blokkades. — [[0509 - The Diabetes Doctor 80% Of Adults Are Heading For Chronic Disease! Keto’s]] `28:01`
+- Een tienjarige studie bij één patiënt met type 1 (zes jaar standaard ADA-dieet, daarna keto vanaf 2013) liet met DEXA en gecontroleerde calorieën zien dat LDL bijna verdubbelde, maar glucose normaal bleef, insuline met ruim 40% daalde en de cardiovasculaire gezondheid beter was dan gemiddeld, ook beter dan bij mensen zonder type 1. ⚠️ — [[0509 - The Diabetes Doctor 80% Of Adults Are Heading For Chronic Disease! Keto’s]] `35:21`
 
 ## Verwant
-[[Sleep]], [[Erectile dysfunction]], [[Sugar]], [[Oral hygiene]], [[Periodontitis]], [[Tooth erosion]], [[Systemic disease]], [[Fusobacterium nucleatum]], [[Fertility]], [[Probiotic]], [[Dry mouth]], [[Xylitol]], [[Green tea]], [[Rheumatoid arthritis]], [[Smoking]]
+[[Sleep]], [[Exercise]], [[Insulin resistance]], [[Erectile dysfunction]], [[Pregnancy]], [[Chronic inflammation]], [[Alzheimer's disease]], [[Green tea]], [[Fertility]], [[Dopamine]], [[Obesity]], [[Cognition]], [[Vitamin D]], [[Exogenous ketones]], [[Cancer]]

@@ -20,4 +20,4 @@ afleveringen: 3
 - Hobby's buiten je vakgebied zijn niet verloren tijd. Zijn betrokkenheid bij het ijsbedrijf van zijn vrouw en zijn eigen theebedrijf Firebelly gaven hem empathie voor beginnende verkopers en kennis van vrijwel elke Shopify-functie. — [[0245 - Shopify President How To Become A Millionaire For The Price Of A Starbuck]] `33:42`
 
 ## Verwant
-[[Communication]], [[Imposter syndrome]], [[Parenting]], [[Resilience]], [[Mental health]], [[Empathy]], [[Therapy]], [[Trauma]], [[Alcohol]], [[Masculinity]], [[Grief]], [[Self-esteem]], [[Purpose]], [[Entrepreneurship]], [[Loneliness]]
+[[Parenting]], [[Imposter syndrome]], [[Communication]], [[Resilience]], [[Alcohol]], [[Purpose]], [[Trauma]], [[Self-esteem]], [[Grief]], [[Therapy]], [[Masculinity]], [[Empathy]], [[Mental health]], [[Loneliness]], [[Entrepreneurship]]

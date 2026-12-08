@@ -22,4 +22,4 @@ afleveringen: 1
 - Wandelschoenen met hoge schacht geven volgens Conley een 'neurologische knuffel' maar beschermen niet; ze beperken enkelflexie en dragen belasting over naar de knie. ⚠️ — [[0476 - Your Toes Can Predict If You'll Die Early And Heres's How To Fix Your Pla]] `1:24:22`
 
 ## Verwant
-[[Overstriding]], [[Fall prevention]], [[Orthotics]], [[Walking]], [[Soleus]], [[Hallux rigidus]], [[Plyometrics]], [[Bunion]], [[Proprioception]], [[Micro walk]], [[Depression]], [[Kinetic chain]], [[Toe box]], [[Zero drop]], [[Cushioning]]
+[[Step count]], [[Micro walk]], [[Depression]], [[Zero drop]], [[Soleus]], [[Cushioning]], [[Progressive overload]], [[Proprioception]], [[Orthotics]], [[Foot strength]], [[Hallux rigidus]], [[Morton's neuroma]], [[Walking]], [[Plyometrics]], [[Dementia]]

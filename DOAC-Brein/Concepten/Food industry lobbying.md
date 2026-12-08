@@ -14,4 +14,4 @@ afleveringen: 1
 - Spector zegt dat er 12 keer meer studies zijn naar sporten en gewicht dan naar suiker en gewicht, door sponsoring van frisdrank- en voedingsbedrijven die honderden miljoenen aan sportafdelingen gaven. ⚠️ — [[0209 - Doctor Tim Spector The Shocking New Truth About Weight Loss, Calories & D]] `1:04:33`
 
 ## Verwant
-[[Sugar]], [[Coffee]], [[Gluten intolerance]], [[Olive oil]], [[ADHD]], [[Circadian rhythm]], [[Gut microbiome]], [[Vitamin supplement]], [[Intermittent fasting]], [[Time restricted eating]], [[Epidemiology]], [[Gut-brain axis]], [[Exercise]], [[Glucose spike]], [[Plant diversity]]
+[[Depression]], [[Blastocystis]], [[Sugar]], [[Epidemiology]], [[ADHD]], [[Glucose spike]], [[Intermittent fasting]], [[Gut microbiome]], [[Ultra-processed food]], [[Fermented food]], [[Probiotics]], [[Calorie counting]], [[Artificial sweetener]], [[Polyphenols]], [[Time restricted eating]]

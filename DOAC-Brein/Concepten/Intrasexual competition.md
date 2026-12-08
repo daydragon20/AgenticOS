@@ -15,4 +15,4 @@ afleveringen: 1
 - Aantrekkelijke vrouwen vormen vaker vriendschappen met homoseksuele mannen, omdat die eerlijke feedback over de partnermarkt geven zonder concurrentie of seksuele bijbedoeling. — [[0408 - Oestrogen Expert Birth Control Changes Who You Are...Would You Still Love]] `46:17`
 
 ## Verwant
-[[Parental investment]], [[Estrogen]], [[Sex hormone binding globulin]], [[Muscle growth]], [[Sexual desire]], [[Immunocompetence]], [[Father absence]], [[Anxiety]], [[Menstrual cycle]], [[Hypergamy]], [[Progestin]], [[Copper IUD]], [[Adolescent brain development]], [[Cortisol]], [[Mate preferences]]
+[[Menstrual cycle]], [[Parental investment]], [[Progestin]], [[Depression]], [[Hormonal contraception]], [[Testosterone]], [[Adolescent brain development]], [[Bateman's principle]], [[Estrogen]], [[Fertility awareness method]], [[Muscle growth]], [[Hypergamy]], [[Libido]], [[Father absence]], [[Testosterone in men]]

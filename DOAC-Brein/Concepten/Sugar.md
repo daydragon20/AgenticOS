@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 14
+afleveringen: 15
 ---
 # Sugar
 
-*Komt voor in 14 aflevering(en).*
+*Komt voor in 15 aflevering(en).*
 
 ## Hoe gasten het zien
 - Suiker en suikerpieken sturen honger en vermoeidheid; zoetstoffen zijn volgens Spector geen oplossing. — [[0209 - Doctor Tim Spector The Shocking New Truth About Weight Loss, Calories & D]]
@@ -18,6 +18,7 @@ afleveringen: 14
 - Bacterien eten suiker en maken zuur dat tandglazuur ontkalkt en tot gaatjes leidt; frequentie telt meer dan hoeveelheid. — [[0402 - The Functional Dentist New Research Linking Bleeding Gums & Cancer! If Yo]]
 - Suiker bindt aan enzymen waaronder het NO-enzym en verstoort het microbioom (volgens de gast). — [[0461 - The Silenced Scientist The Cure For Alzheimer's Already Exists! Doctors A]]
 - Niet nodig, verborgen in veel producten, en maakt stoppen met eten moeilijk. — [[0470 - The Truth About Creatine, Belly Fat, and Getting Shredded! Jeff Cavaliere]]
+- Toegevoegde suiker met 262 namen; volgens de gast de kern van de verslaving en het metabole probleem. — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]]
 
 ## Advies
 - **Drink geen sinaasappelsap.** — Spector noemt het een ongezonde drank voor iedereen, met een suikerpiek. — [[0209 - Doctor Tim Spector The Shocking New Truth About Weight Loss, Calories & D]] `30:57`
@@ -35,6 +36,10 @@ afleveringen: 14
 - **Drink zure of suikerhoudende en kleurende drank met een rietje.** — Vermindert kans op decay, glazuurslijtage en verkleuring. — [[0402 - The Functional Dentist New Research Linking Bleeding Gums & Cancer! If Yo]] `1:25:00`
 - **Vermijd suiker en voedsel dat je bloedglucose doet stijgen.** — Suiker blokkeert het NO-enzym en verstoort het microbioom. — [[0461 - The Silenced Scientist The Cure For Alzheimer's Already Exists! Doctors A]] `1:03:24`
 - **Lees etiketten op eiwit, suiker en vet.** — Verborgen suiker zit in yoghurt en haverzakjes; eiwit helpt verzadiging en behoud van spier. — [[0470 - The Truth About Creatine, Belly Fat, and Getting Shredded! Jeff Cavaliere]] `27:31`
+- **Ga niet hongerig naar de supermarkt.** — Als je hongerig bent, ben je weg. — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `1:19:26`
+- **Beschouw elk product met een etiket als waarschuwing en elk product met suiker in de eerste drie ingrediënten als dessert.** — Eenvoudige vuistregel in plaats van etiketten ontcijferen. — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `1:21:28`
+- **Eet fruit, drink geen sap en maak geen smoothie ervan.** — Vezel vertraagt de opname en voedt de darm; blender of pers vernietigt dat. — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `1:29:16`
+- **Beperk toegevoegde suiker tot hoogstens 12 theelepels per dag, liefst veel minder.** — Volgens de gast geeft dat meer gewichtsverlies dan GLP-1-medicijnen. — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `1:15:17`
 
 ## Inzichten
 - Witte chocolade bestaat volgens Bartletts chocolademaakcursus voor ongeveer 60% uit suiker. ⚠️ — [[0209 - Doctor Tim Spector The Shocking New Truth About Weight Loss, Calories & D]] `51:36`
@@ -65,9 +70,19 @@ afleveringen: 14
 - Vetverlies begint met een eerste ronde op de overduidelijke boosdoeners (overmatig drinken, een bak ijs per avond). Daar zit meestal snel gewichtsverlies. — [[0470 - The Truth About Creatine, Belly Fat, and Getting Shredded! Jeff Cavaliere]] `24:57`
 - Verborgen suiker zit o.a. in fruityoghurt en in smaakhavermout-zakjes (meer suiker dan een kom Tricks-ontbijtgranen volgens de gast). — [[0470 - The Truth About Creatine, Belly Fat, and Getting Shredded! Jeff Cavaliere]] `26:30`
 - Vet bevat 9 kcal per gram tegen 4 voor eiwit en koolhydraten, dus maaltijden met vet lopen snel op in calorieën. Suiker is niet nodig en moeilijk te stoppen; eiwit helpt de verhouding vet/spier en verzadigt. — [[0470 - The Truth About Creatine, Belly Fat, and Getting Shredded! Jeff Cavaliere]] `27:31`
+- Bij een ketogeen dieet of vasten verdwijnen cravings omdat de suikerprikkel wegvalt; Steven merkte na vier weken geen enkele trek meer in kaneelbroodjes. — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `13:03`
+- Suiker zit verstopt onder 262 namen, en de industrie gebruikt ze allemaal omdat toevoegen leidt tot meer kopen. Lustig wil suiker- en ultrabewerkt-voedselverslaving laten erkennen door WHO en APA als diagnose, zodat er therapie en vergoeding komt. — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `14:37`
+- Fluoride in water is vooral nodig door suiker in voeding; het verlaagt cariës 30-40%. De norm is 0,3-0,9 ppm; bij 1,5 ppm wordt het neurotoxisch. Eerst suiker uit voeding, anders komen er meer cariës, abcessen en sepsis. ⚠️ — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `40:38`
+- Kostenvergelijking: GLP-1 voor alle kandidaten zou volgens Lustig 2,1 biljoen dollar kosten voor 16% gewichtsverlies; suiker terugbrengen tot de USDA-grens van 12 theelepels per dag zou 29% gewichtsverlies en 3,0 biljoen besparing geven, een swing van 5,1 biljoen. ⚠️ — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `1:14:46`
+- Een blikje cola bevat 39 g suiker (ongeveer 40% van de inhoud), wat bijdraagt aan een pandemie van leververvetting. — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `1:21:59`
+- Darmkanker verschijnt steeds jonger: de gemiddelde leeftijd was 50-55, nu zie je het in de 30-40; de gast schrijft het toe aan suiker. ⚠️ — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `1:24:05`
+- Individuele wilskracht is niet genoeg omdat de industrie suiker onvermijdelijk maakt; beleid moet toegang tot echt eten mogelijk maken, bijvoorbeeld frisdrank van SNAP af en het bespaarde geld besteden aan groenten, vezels en water. — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `1:25:06`
+- Sap is geen gezond voedsel; fruit wel. Vezel vertraagt opname, verlaagt insuline- en glucoserespons, beschermt de lever, voedt de darm en maakt korteketenvetzuren; sap is suikerwater. — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `1:28:45`
+- Een CGM leert je welke voedingsmiddelen die gezond leken (sap, witte rijst, ketchup) je glucose omhoog jagen; Heinz ketchup zou voor de helft uit glucose-fructosestroop bestaan. ⚠️ — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `1:41:09`
 
 ## Protocollen
 - **Dagelijkse mondverzorging volgens Samson**: Wacht 30 minuten na zure of zoete voeding; kauw intussen suikervrije kauwgom of een mint → Poets minimaal 2 minuten, bij voorkeur elektrisch met drukmeter → Gebruik een vaste volgorde: buitenkanten (30 graden naar de tandvleesrand, cirkelend), kauwvlakken, binnenkanten (achterste onderkiezen met elleboog omhoog, 90 graden) → Spuug de tandpasta uit en spoel niet na → Gebruik flosdraad of waterflosser voor tussenruimten → Drink zuur/zoet met een rietje; beperk suiker tot een kort moment per dag — [[0402 - The Functional Dentist New Research Linking Bleeding Gums & Cancer! If Yo]] `1:16:40`
+- **Supermarktprotocol Jenny en Dave**: Ga niet hongerig naar binnen → Blijf aan de buitenrand (groente, vlees, zuivel, koelvak) → Beschouw alles met etiket als waarschuwing → Suiker in de eerste drie ingrediënten betekent dessert → Vermijd de middengangen en eindschappen — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `1:19:26`
 
 ## Verwant
-[[Sleep]], [[Insulin resistance]], [[Depression]], [[Mitochondria]], [[Alcohol]], [[Vitamin D]], [[Alzheimer's disease]], [[Inflammation]], [[ADHD]], [[Circadian rhythm]], [[Gut microbiome]], [[Intermittent fasting]], [[Gut-brain axis]], [[Exercise]], [[Ketogenic diet]]
+[[Sleep]], [[Insulin resistance]], [[Mitochondria]], [[Depression]], [[Alzheimer's disease]], [[Ketogenic diet]], [[Exercise]], [[Alcohol]], [[Vitamin D]], [[Inflammation]], [[Insulin]], [[Cortisol]], [[Fiber]], [[ADHD]], [[Intermittent fasting]]

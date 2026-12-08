@@ -12,4 +12,4 @@ afleveringen: 1
 - Steven vergelijkt zijn podcast met haar NA-bijeenkomsten: leren van anderen en kleine stukjes meenemen voor eigen genezing. — [[0210 - Davina McCall “I was doing cocaine with my mum at 15!”]] `42:08`
 
 ## Verwant
-[[Emotional intimacy]], [[Gratitude]], [[Addiction]], [[Terminal illness]], [[People pleasing]], [[Self-care]], [[Legacy]], [[Relationships]], [[Forgiveness]], [[Narcotics Anonymous]], [[Positive thinking]], [[Cancel culture]], [[Attachment style]], [[Estrogen]], [[Communication]]
+[[Attachment style]], [[Fear of abandonment]], [[Breast cancer]], [[Self-care]], [[Ageing]], [[Terminal illness]], [[Hormone replacement therapy]], [[Purpose]], [[Hypnosis]], [[Trauma]], [[Career]], [[Positive thinking]], [[Touch]], [[Gratitude]], [[Proactivity]]

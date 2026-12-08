@@ -25,4 +25,4 @@ afleveringen: 2
 - **Council-sessie (kring met teams)**: Verzamel een kleine groep (10-12) in een kring, bij voorkeur op de grond zodat iedereen gelijk zit → Spreek de drie regels af: spreek vanuit het hart, luister vanuit het hart, wees spontaan → Ga per beurt rond met een eenvoudig thema (hoe was je weekend, een roos, knop en doorn van de week) → Gebruik het ook bij een grote beslissing, zoals Snap deed bij de vraag LA of Bay Area → Laat een facilitator het leiden — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]] `2:02:23`
 
 ## Verwant
-[[Psychological safety]], [[Social media]], [[Parenting]], [[Feedback]], [[Career]], [[Leadership]], [[Innovation]], [[Action]], [[Fixed mindset]], [[Learned behavior]], [[Mental health]], [[Skill acquisition]], [[Complacency]], [[Open-mindedness]], [[Meetings]]
+[[Career]], [[Leadership]], [[Innovation]], [[Parenting]], [[Social media]], [[Psychological safety]], [[Feedback]], [[Hedonic adaptation]], [[Conformity]], [[Initiative]], [[Wisdom of the crowd]], [[Echo chamber]], [[Habit]], [[Personal brand]], [[Meaning]]

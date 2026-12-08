@@ -15,4 +15,4 @@ afleveringen: 2
 - Ze noemt dat ongeveer 1 op 25 mensen antisociaal of narcistisch is (volgens een onderzoeker die de host noemt); een mogelijk bron van conflict om rekening mee te houden. ⚠️ — [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]] `2:35:07`
 
 ## Verwant
-[[Authenticity]], [[Empathy]], [[Rumination]], [[Parenting]], [[Trauma]], [[Career]], [[Self-awareness]], [[Boundaries]], [[Leadership]], [[Euphoric recall]], [[Communal narcissism]], [[Psychopathy]], [[Privilege and entitlement]], [[Narcissistic supply]], [[Dark tetrad]]
+[[Trauma]], [[Career]], [[Authenticity]], [[Leadership]], [[Boundaries]], [[Parenting]], [[Rumination]], [[Self-awareness]], [[Empathy]], [[Social support]], [[Manipulation]], [[Projection]], [[Psychopathy]], [[Malignant narcissism]], [[Trauma bonding]]

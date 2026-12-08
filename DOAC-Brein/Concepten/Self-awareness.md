@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 61
+afleveringen: 64
 ---
 # Self-awareness
 
-*Komt voor in 61 aflevering(en).*
+*Komt voor in 64 aflevering(en).*
 
 ## Hoe gasten het zien
 - Kritisch en zonder ego doorvragen naar waarom je iets doet. Zonder dat stuurt een onbewuste kracht je gedrag. — [[0056 - Why We're Getting More Depressed, Anxious and Lonely]]
@@ -47,6 +47,7 @@ afleveringen: 61
 - Je eigen aandeel in mislukkingen zien; start met de tweede reflex na de eerste schuldreflex. — [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]]
 - Als bedrijf groeit krijg je gefilterde informatie; je moet actief rondlopen en praten om de waarheid te horen. — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]]
 - Inzicht in eigen emoties en patronen zoals de keuze voor partners die commitment mijden. — [[0491 - Dr K (Bad Habit Addiction Doctor) The Truth About Dopamine, Addiction, Po]]
+- Weten wat voor jou werkt in plaats van andermans levensstijl na te jagen. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]]
 - Een accurater beeld van de werkelijkheid krijg je door handelen en feedback. — [[0599 - Why Are You Still Letting Fear Control Your Future]]
 - Je moet je eigen oordeel scherp houden om te weten wanneer je doorzet en wanneer je stopt. — [[0618 - Druski They're Lying To You About Overnight Success!]]
 - Zijn levensstijl is niet voor iedereen; weet wie je bent en geef daar alles aan. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]]
@@ -133,6 +134,10 @@ afleveringen: 61
 - **Besteed je tijd aan je sterktes en omring je met mensen die beter zijn in de rest.** — Zelfkennis en bescheidenheid zijn extra belangrijk als je jong CEO bent. — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]] `2:25:10`
 - **Doe de kledingkast-vraag over je partner (en jezelf).** — Antwoorden als 'ratty sweatshirt' zijn een alarm; vraag je ook af welk kledingstuk jij voor de ander zou zijn. — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `1:21:51`
 - **Werk als man aan het begrijpen van je emoties en patronen als eerste stap in relaties.** — Veel mannen kunnen liefde niet geven of ontvangen; Tinder-profiel of sportschool lost dat niet op. — [[0491 - Dr K (Bad Habit Addiction Doctor) The Truth About Dopamine, Addiction, Po]] `44:00`
+- **Debatteer met wat je brein zegt in plaats van het blind te geloven.** — Je brein is niet altijd te vertrouwen en je identiteit verandert. — [[0499 - Ex-Google Exec (Mo Gawdat) on AI The Next 15 Years Will Be Hell Before We]] `02:30:16`
+- **Doe de eilandoefening: stel je voor dat niemand kon zien hoe je leeft en bepaal wat je dan zou kopen.** — Het scheidt utility van status en toont wat je echt wilt. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `06:15`
+- **Probeer veel soorten uitgaven en leg ontdekte voorkeuren vast.** — Het is niet intuïtief wat jou echt gelukkig maakt. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `1:35:07`
+- **Vraag bij elke keuze: wat zou ik doen als niemand keek?** — Het scheidt echte vervulling van competitie. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `2:02:13`
 - **Weet wie je bent en pas je levensstijl daarop aan.** — Niet iedereen hoeft ondernemer te worden; alle soorten mensen zijn nodig. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `1:19:20`
 - **Neem gewoon een baan en word er echt goed in in plaats van op de perfecte baan te wachten.** — Wie uitblinkt opent deuren, ook vanuit een eenvoudige baan. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]] `18:55`
 
@@ -289,6 +294,19 @@ afleveringen: 61
 - Het wat je wilt bereiken (rijk, knap, beroemd) maskeert vaak de echte honger, zoals je geliefd of veilig willen voelen; wie een versie van zichzelf maakt om geliefd te worden, twijfelt of men de ware hem liefheeft. — [[0491 - Dr K (Bad Habit Addiction Doctor) The Truth About Dopamine, Addiction, Po]] `1:25:39`
 - Zelfontwikkeling hoeft niet de zwaarste weg te zijn; bedtijdpodcast is geen probleem, doe het innerlijke werk op een ander moment. — [[0491 - Dr K (Bad Habit Addiction Doctor) The Truth About Dopamine, Addiction, Po]] `1:32:21`
 - Jezelf verbieden te vermijden is dezelfde vermijding; het paradox breekt pas door te observeren zonder verzet, vaak met humor. — [[0491 - Dr K (Bad Habit Addiction Doctor) The Truth About Dopamine, Addiction, Po]] `1:36:32`
+- Hij wist niet wat hij wel wilde, maar wel wat hij niet wilde. Het volstaat soms om te weten wat je niet bent om iets af te wijzen en door te gaan. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `01:46:24`
+- Zijn grootste kracht en zwakte zijn hetzelfde: als hij overtuigd is, kan hij zich volledig committeren, maar hij kan alternatieven blokkeren en gewonde mensen achterlaten door zijn zekerheid. Als vader moet hij ook risico blijven nemen en nieuwe dingen leren. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `01:56:56`
+- Als niemand je huis, auto, kleding of sieraden kon zien, kies je nut boven status: een pick-up en een huis met mooi uitzicht in plaats van een Lamborghini of enorm huis. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `06:15`
+- Mensen denken dat iedereen hun auto bewondert, maar niemand let zo op je als jij zelf. Een quote van Jimmy Carr: in je 20s zorg je wat anderen denken, in je 30s denk je het kan je niet schelen, in je 40s besef je dat niemand aan je dacht. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `07:49`
+- Scheid bewondering van aspiratie: extreem succesvolle mensen zijn vaak extreem succesvol ten koste van gezondheid en relaties. Je kunt geen stukjes uit een leven kiezen; je moet het geheel nemen. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `11:58`
+- Zuinigheid en overspenden zijn dezelfde ziekte: geld controleert je persoonlijkheid. Gepensioneerde spaarders durven hun spaargeld niet uit te geven omdat 'ik ben een spaarder' hun identiteit is. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `17:09`
+- Iedereen is aan iets verslaafd; de vraag is of je het kunt kanaliseren naar productiviteit. Housel telde als driejarige al pennies, en zijn voormalig overspendende zelf werd een geobsedeerd schrijver over geld. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `43:31`
+- Macro-economische kennis is niet nodig; sommige mensen met veel succes kenden het Federal Reserve niet maar beheersten hun psychologie en spaarden. Een beetje financiële kennis vergroot je zelfvertrouwen sneller dan je vaardigheid. ⚠️ — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `58:25`
+- Routine versnelt de gevoelde tijd; nieuwe dingen proberen is nodig omdat je niet weet wat je echt leuk vindt; er is geen formule, je moet veel soorten uitgaven proberen. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `1:34:05`
+- Reizen is niet voor iedereen; Housel en zijn vrouw ontdekten dat het beste aan reizen thuiskomen is. Iedereen is anders. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `1:35:39`
+- Jaag geen levensstijl na die bij iemand anders past, en wijs hem ook niet af omdat die jou niet past; beide kampen (hustle versus work-life-balance) zijn onvolwassen als ze denken dat iedereen hetzelfde zou moeten willen. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `1:36:41`
+- Drive komt vaak uit competitie; vraag: als niemand keek, zou ik dit nog doen? Het antwoord kan ja zijn, maar het is een belangrijke toets. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `1:49:10`
+- Er is geen formule, en dat is goed nieuws: je hoeft andermans handleiding niet te volgen, omdat niemand zoveel op je let als je denkt. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `1:54:56`
 - Zijn vroege relatie was chaotisch (breken bij ruzie, geen rationele gesprekken); door zelfbewustzijn en haar stabiele, gezonde relatiegewoonten is het sterk verbeterd. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `13:51`
 - Zelfbewustzijn is een accurater beeld van de werkelijkheid; als je doet en niet krijgt wat je wilt klopt je model of je variabelen niet. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `1:13:44`
 - Succesvolle mensen proberen veel meer aanvalshoeken en een veel groter volume (150.000 flyers per maand versus Hormozi's 300), en leren van de pijn van inefficiëntie. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `1:15:47`
@@ -314,6 +332,7 @@ afleveringen: 61
 - **Zin-aanvultest**: Schrijf stukken zinnen op: 'Mannen zijn...', 'Vrouwen zijn...', 'Ik ben...', 'Het leven...' → Maak ze zonder nadenken af → Lees wat er opkomt als signaal van onbewuste overtuigingen — [[0311 - The Love Expert We've Built A Loveless Society & It's Making Us Depressed]] `30:05`
 - **Zelfonderzoek bij frustratie**: Merk de frustratie of lichamelijke klacht op → Zoek de bron in jezelf in plaats van bij anderen → Vraag of je werk of leven je echte vreugde geeft → Leun in de pijn en bepaal een nieuwe uitdaging → Neem de stap, accepteer dat falen kan — [[0334 - The Manipulation Expert You're Being Manipulated!, Use Jealousy To Manipu]] `19:48`
 - **Leren van fouten**: Merk de eerste reflex op: het was de schuld van de ander → Stap bewust terug naar de tweede reflex: wat was mijn aandeel? → Zoek subtiele zaken zoals lichaamstaal of woordkeuze → Overschat je aandeel licht (zie 30% als 10% is) om te leren — [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]] `1:41:24`
+- **Eilandoefening**: Stel je een onbewoond eiland voor met alleen je gezin → Niemand kan je huis, auto, kleding of sieraden zien → Noteer wat je zou kiezen: nut of status → Vergelijk met je huidige aankopen — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `06:15`
 
 ## Verwant
-[[Parenting]], [[Resilience]], [[Trauma]], [[Empathy]], [[Happiness]], [[Anxiety]], [[Communication]], [[Therapy]], [[Purpose]], [[Leadership]], [[Motivation]], [[Social media]], [[Entrepreneurship]], [[Mental health]], [[Work-life balance]]
+[[Parenting]], [[Resilience]], [[Happiness]], [[Trauma]], [[Empathy]], [[Communication]], [[Anxiety]], [[Purpose]], [[Leadership]], [[Therapy]], [[Social media]], [[Motivation]], [[Work-life balance]], [[Mental health]], [[Entrepreneurship]]

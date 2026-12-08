@@ -20,4 +20,4 @@ afleveringen: 2
 - Zachte, bewerkte voeding verkleint de kaak (ongeveer 6% krimp), met meer malocclusie en weinig ruimte voor verstandskiezen als gevolg; het is volgens Lieberman geen ernstige mismatch. — [[0320 - World's No. 1 Exercise Professor Our Comfortable Lives Are Causing Cancer]] `1:14:02`
 
 ## Verwant
-[[Prevention]], [[Diet]], [[Cancer]], [[Physical activity]], [[Sugar]], [[Strength training]], [[Evolutionary medicine]], [[Barefoot running]], [[Sleep]], [[Habit formation]], [[Workplace]], [[Blood sugar]], [[Muscle mass]], [[Dysevolution]], [[Steps]]
+[[Physical activity]], [[Prevention]], [[Diet]], [[Cancer]], [[Social support]], [[Dysevolution]], [[Dopamine]], [[Sarcopenia]], [[Strength training]], [[Play]], [[Depression]], [[Retirement]], [[Senescence]], [[Sugar]], [[Commitment contract]]

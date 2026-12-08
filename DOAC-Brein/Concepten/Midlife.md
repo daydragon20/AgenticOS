@@ -19,4 +19,4 @@ afleveringen: 1
 - Met rigide doelen verlies je flexibiliteit; Schopenhauer vergelijkt het met een schaakspel waarin je vooraf je strategie vastlegt terwijl het leven andere zetten doet. Toch zijn doelen in de eerste levenshelft nuttig en evolutionair waardevol; je moet alleen de beperkingen zien. — [[0212 - Derren Brown UNLOCK The Secret Power Of Your Mind!]] `1:12:15`
 
 ## Verwant
-[[Delayed gratification]], [[Craft mastery]], [[Authenticity]], [[Gratitude]], [[Pride]], [[Relationships]], [[Goal setting]], [[Misdirection]], [[Stoicism]], [[Narrative]], [[Communication]], [[Trauma]], [[Anxiety]], [[Shadow]], [[Meaning]]
+[[Narrative]], [[Law of attraction]], [[Skepticism]], [[Craft mastery]], [[Goal setting]], [[Locus of control]], [[Hypnosis]], [[Meaning]], [[Trauma]], [[Gratitude]], [[Authenticity]], [[Pride]], [[Placebo effect]], [[Embarrassment]], [[Introversion]]

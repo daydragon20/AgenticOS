@@ -18,4 +18,4 @@ afleveringen: 2
 - Verwachtingen van anderen sturen uitkomsten: vrouwen presteren slechter op een wiskundetest als ze aan hun gender worden herinnerd, en willekeurig als talentvol aangewezen leerlingen scoorden beter. Het mechanisme is waarschijnlijk zelftwijfel en angst. ⚠️ — [[0211 - No.1 Neuroscientist Age 30 to 50 Will Be Your Unhappiest, Here's How To F]] `52:20`
 
 ## Verwant
-[[Anxiety]], [[Exercise]], [[Depression]], [[Confidence]], [[Hedonic adaptation]], [[Happiness]], [[Stress]], [[Authenticity]], [[Control]], [[Social comparison]], [[Long-term success]], [[Human connection]], [[Social media]], [[Extrinsic motivation]], [[Online anonymity]]
+[[Stress]], [[Hedonic adaptation]], [[Depression]], [[Anxiety]], [[Exercise]], [[Confidence]], [[Happiness]], [[Journey vs destination]], [[Building blocks]], [[Relationship]], [[Fame]], [[Mindfulness]], [[Altruism]], [[Couples therapy]], [[Failure]]

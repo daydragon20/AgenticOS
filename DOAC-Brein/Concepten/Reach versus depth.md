@@ -17,4 +17,4 @@ afleveringen: 1
 - Bereik kan betekenisloos zijn terwijl diepgang blijft hangen: niemand weet de laatste Instagram-post nog, maar iedereen weet de laatste film op Netflix. Een podcast van een of twee uur over emotionele onderwerpen heeft veel impact per tijd. — [[0094 - How I Make $1.2 Million A Year From This Podcast]] `24:22`
 
 ## Verwant
-[[Content marketing]], [[Audience building]], [[Authenticity]], [[Quality standards]], [[Consistency]], [[Cold outreach]], [[Vulnerability]], [[Habit]], [[Compound interest]], [[Team building]], [[Autonomy]], [[Journaling]], [[Networking]], [[Communication skills]], [[Intrinsic motivation]]
+[[Audience building]], [[Vulnerability]], [[Autonomy]], [[Habit]], [[Networking]], [[Cold outreach]], [[Team building]], [[Quality standards]], [[Authenticity]], [[Monetization]], [[Compound interest]], [[Consistency]], [[Journaling]], [[Podcast growth]], [[Content marketing]]

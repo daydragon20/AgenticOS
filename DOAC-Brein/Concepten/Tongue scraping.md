@@ -19,4 +19,4 @@ afleveringen: 1
 - **Mondverzorging voor NO-productie (volgens de gast)**: Stop met antiseptisch mondwater. → Schrap de achterkant van de tong met een koperen schraper tot vlak voor de kokhalsreflex. → Poets met een fluoridevrije tandpasta (een erwtgrote hoeveelheid). → Laat de mondhygiënist geen fluoridespoeling doen. → Laat bij ziekte mogelijke tandinfecties met CT onderzoeken. — [[0461 - The Silenced Scientist The Cure For Alzheimer's Already Exists! Doctors A]] `58:29`
 
 ## Verwant
-[[Sugar]], [[Nitrate]], [[Mouthwash]], [[Sunlight]], [[Beetroot]], [[Pharmaceutical industry]], [[Erectile dysfunction]], [[Proton pump inhibitor]], [[Nasal breathing]], [[Glycation]], [[Hypertension]], [[Telomere]], [[Mitochondria]], [[Stem cell]], [[Fluoride]]
+[[Nitrate]], [[Hormone replacement therapy]], [[Erectile dysfunction]], [[Oral microbiome]], [[Sugar]], [[Endothelium]], [[Insulin resistance]], [[Nasal breathing]], [[Mouth taping]], [[Mitochondria]], [[Healthspan]], [[Hypertension]], [[Alzheimer's disease]], [[Hygiene hypothesis]], [[Nitric oxide]]

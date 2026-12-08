@@ -18,4 +18,4 @@ afleveringen: 1
 - **RTT: detective, tandarts, programmeur**: Detective: onderzoek wat er gebeurde, wanneer en waarom iemand zo is geworden. → Tandarts: verwijder de giftige overtuiging door te laten zien dat die niet klopt. → Programmeur: installeer een nieuwe overtuiging. → Doe het zo veel mogelijk in een sessie. — [[0154 - World Leading Therapist 3 Simple Steps To Remove Your Negative Thoughts M]] `23:20`
 
 ## Verwant
-[[Addiction]], [[Curiosity]], [[Habit]], [[Responsibility]], [[Attachment style]], [[Hardwired behavior]], [[Identity]], [[Emotional regulation]], [[Active listening]], [[Parenting]], [[Visualization]], [[Limiting belief]], [[Cognitive reframing]], [[Perfectionism]], [[Emotional eating]]
+[[Attachment style]], [[Responsibility]], [[Connection]], [[Habit]], [[Depression]], [[Emotional regulation]], [[Self-esteem]], [[Cognitive reframing]], [[Curiosity]], [[Emotional eating]], [[Hardwired behavior]], [[Parenting]], [[Self-talk]], [[Identity]], [[Active listening]]

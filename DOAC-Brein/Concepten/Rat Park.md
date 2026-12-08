@@ -16,4 +16,4 @@ afleveringen: 2
 - Moderne levensstijl (alleen, in de stad, weinig beweging, geen uitgebreide familie) lijkt op de eerste Rat Park-situatie; eigen gemeenschap, vrijwilligerswerk, sport of clubs kunnen die verbinding opnieuw bouwen. — [[0473 - How Alcohol Rewires Your Brain and Increases Cancer Risk by 40%! The Alco]] `1:09:17`
 
 ## Verwant
-[[Addiction]], [[Stigma]], [[Materialism]], [[Extrinsic values]], [[Empathy]], [[Therapy]], [[Social media]], [[Remote work]], [[Autonomy]], [[Childhood trauma]], [[Algorithm]], [[Deferred gratification]], [[Collective action]], [[Relationship]], [[Anxiety]]
+[[Addiction]], [[Stigma]], [[Psychedelics]], [[Deferred gratification]], [[Connection]], [[Remote work]], [[Autonomy]], [[Depression]], [[Meaning]], [[Relationship]], [[Social prescribing]], [[Childhood trauma]], [[Outrage]], [[Extrinsic values]], [[Loneliness]]

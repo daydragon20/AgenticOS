@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 10
+afleveringen: 13
 ---
 # Visceral fat
 
-*Komt voor in 10 aflevering(en).*
+*Komt voor in 13 aflevering(en).*
 
 ## Hoe gasten het zien
 - Buikvet rond de organen dat ontstekingsstoffen afscheidt en veel cortisolreceptoren heeft. — [[0223 - The No.1 Health Expert The One Food (WE ALL EAT) That's Slowly Hurting Us]]
@@ -15,11 +15,16 @@ afleveringen: 10
 - Buikvet dat vooral door cortisol (stress) wordt aangelegd en al bij ongeveer 2 kilo metabool schadelijk is. — [[0351 - The Glucose Expert The Only Proven Way To Lose Weight Fast! Health Expert]]
 - Vet rond de organen, schadelijker dan onderhuids vet; streefwaarde onder het 10e percentiel. — [[0459 - Anti-Aging Expert (Peter Attia) Anti-aging Cure No One Talks About! 50% C]]
 - Vet tussen de organen; ontstekingsbevorderend en gekoppeld aan kanker, ook bij slanke mensen ('skinny fat'). — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]]
+- Buikholtevet rond de organen; kan afnemen met minder verzadigd vet en totaal vetverlies. — [[0505 - Fat Burning Expert The Real Reason You Can’t Lose Weight! PCOS, Menopause]]
+- Vet rond buik en organen dat ontstekingsstoffen afgeeft en ziekten als hartziekte, diabetes en kanker aandrijft. — [[0507 - Water Fasting Scientist Surprising Link Between Fasting & Cancer! Fasting]]
+- Vet rond de organen in de buik dat ontstoken is en door glucose via insuline wordt aangemaakt; zichtbaar als uitstekende buik. — [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]]
 - Ectopisch vet dat door chronische stress en overtollige energie wordt opgeslagen. — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]]
 - Buikvet rond de organen dat als orgaan werkt en pro-inflammatoire cytokinen afscheidt. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]]
 
 ## Advies
 - **Activeer bruin vet met kou.** — Bruin vet verbrandt visceraal en wit vet. — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]] `1:27:11`
+- **Verlies buikvet door totaal vetverlies, en overweeg minder verzadigd dierlijk vet.** — Spot reduction bestaat niet; verzadigd vet is meer geassocieerd met visceraal vet. — [[0505 - Fat Burning Expert The Real Reason You Can’t Lose Weight! PCOS, Menopause]] `32:17`
+- **Begin met 12:12 vasten en bouw na 2-3 weken op naar 18:6.** — Verlaagt insuline en haalt visceraal vet weg. — [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]] `23:21`
 
 ## Inzichten
 - Chronische stress onderdrukt het immuunsysteem, laat vetcellen ontstekingsstoffen afscheiden, houdt cortisol hoog met mogelijk nadelen voor geheugen en hersenvolume, en verstoort de spijsvertering. Stress verandert niet hoeveel vet je opslaat maar waar: in de buik. — [[0223 - The No.1 Health Expert The One Food (WE ALL EAT) That's Slowly Hurting Us]] `1:03:33`
@@ -38,6 +43,20 @@ afleveringen: 10
 - Visceraal vet groeit voorbij zijn eigen bloedvoorziening, wordt zuurstofarm en ontstekingsrijk, drukt op organen en lekt ontsteking, wat kanker voedt als benzine op een smeulend vuur. — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]] `1:29:49`
 - Bij 3.000 normaal gebouwde Zweedse vrouwen (Cornell) had wie te veel lichaamsvet had volgens DEXA over 13 jaar een drievoudig risico op borstkanker, gekoppeld aan hogere ontstekingsmarkers; visceraal vet is gekoppeld aan 14 andere kankers. — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]] `1:32:29`
 - Langdurig cortisol door aanhoudende stress verstoort de hormonale huishouding van vet (vet maakt ongeveer 15 hormonen) en ontspoort het metabolisme. — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]] `1:28:13`
+- Je kunt niet gericht buikvet verliezen; het gaat om totaal vetverlies. Wel kunnen diëten met minder verzadigd vet (dierlijke landvetten) visceraal vet verminderen; vervang vet vlees door avocado, noten, olijfolie of zaden. — [[0505 - Fat Burning Expert The Real Reason You Can’t Lose Weight! PCOS, Menopause]] `32:17`
+- Type 2 diabetes ontstaat volgens Aragon door vetopslag en visceraal vet bij aanleg; het succes van GLP-1-medicijnen bewijst dat overeten de kern is. ⚠️ — [[0505 - Fat Burning Expert The Real Reason You Can’t Lose Weight! PCOS, Menopause]] `42:07`
+- Visceraal vet gedraagt zich als een tumor: ontstekingsstoffen daarvan veroorzaken hartziekte, kanker, diabetes en auto-immuunziekten; weinig kilo visceraal vet kan veel schade doen. — [[0507 - Water Fasting Scientist Surprising Link Between Fasting & Cancer! Fasting]] `08:46`
+- Een vasten van ongeveer 2 weken gaf gemiddeld 10% minder lichaamsgewicht, 20% minder vet, 40% minder visceraal vet en 6% minder vetvrije massa; die vetvrije massa herstelde en lag na 6 weken hoger dan bij start. ⚠️ — [[0507 - Water Fasting Scientist Surprising Link Between Fasting & Cancer! Fasting]] `24:52`
+- Alleen voor gewichtsverlies zijn dieet en beweging goed genoeg; vasten mobiliseert visceraal vet sneller, wat het medicatiegebruik sneller kan verminderen. Bij hypertensie krijg je medicatie voor het dieet, niet voor de ziekte, en moet medicatie meedalen om overdosering te voorkomen. — [[0507 - Water Fasting Scientist Surprising Link Between Fasting & Cancer! Fasting]] `27:00`
+- Water vasten mobiliseert visceraal vet efficiënter dan een ketodieet; eiwitrijke diëten zijn volgens hem risicovol (nieren, hart, kanker). Je hebt ongeveer 10% eiwitcalorieën nodig en haalt alles uit hele plantaardige voeding. ⚠️ — [[0507 - Water Fasting Scientist Surprising Link Between Fasting & Cancer! Fasting]] `28:01`
+- Gezonde mensen profiteren proportioneel het meest van preventief vasten; cholesterol, bloeddruk en vetpercentage dalen nog verder. — [[0507 - Water Fasting Scientist Surprising Link Between Fasting & Cancer! Fasting]] `44:10`
+- Weinig mensen zijn objectief gezond: 2 tot 2,5% (sommige studies 12%) heeft biomarkers in de gezonde zone; veel mensen hebben hoger visceraal vet en ontstekingsmarkers. ⚠️ — [[0507 - Water Fasting Scientist Surprising Link Between Fasting & Cancer! Fasting]] `45:45`
+- Visceraal vet blijft ook na het vasten dalen tijdens refeeding; bloeddruk daalt zelfs verder; bij stage 3-hypertensie daalde de systolische druk gemiddeld 60 punten (baseline vaak op medicatie). ⚠️ — [[0507 - Water Fasting Scientist Surprising Link Between Fasting & Cancer! Fasting]] `52:29`
+- Zijn 28-jarige patiënt met een hartaanval was niet diabetisch, maar had visceraal vet, vetlever en zeer hoge insuline terwijl HbA1c normaal was. — [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]] `10:17`
+- Hoge achtergrondinsuline duwt glucose de lever in (vetlever) en maakt visceraal vet rond organen en alvleesklier; je kunt dit vet niet knijpen. — [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]] `16:29`
+- Een uitstekende buik met een normale rest van het lichaam is het fenotype van hyperinsulinemie; zulke mensen komen snel aan en verliezen moeilijk. — [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]] `18:36`
+- Na 12 uur vasten is de glycogeenvoorraad op en begint het lichaam vet te verbranden, als eerste visceraal vet, dat ontstekingsmoleculen als interleukine 6 en TNF maakt. — [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]] `20:43`
+- Ectopisch vet (rond lever, alvleesklier en hart) is ontstekingsbevorderend; vet rond de kransslagaders stimuleert plaquevorming en is met CT te meten. — [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]] `21:45`
 - Insulineresistentie is een beschermingsmechanisme: cellen schermen zich af tegen te veel glucose-druk. Daarna slaat het lichaam energie op in vet; obesitas is daarom een beveiliging tegen overtollige energie-weerstand. ⚠️ — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]] `25:22`
 - Obesitas is een symptoom van een dieper probleem: te veel energie in het systeem dat mitochondria niet kunnen verwerken, dus wordt het opgeslagen. Visceraal vet hangt samen met ontsteking en ziekte. ⚠️ — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]] `1:12:55`
 - GDF15 gaat naar de area postrema in de hersenstam (nausea-centrum) en zegt dat er ergens energie opraakt; de hersenen besparen energie (minder motivatie, depressieve gevoelens, geen zin in sporten) en mobiliseren glucose en vet, wat buikvet (ectopisch) kan geven. ⚠️ — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]] `1:49:31`
@@ -47,4 +66,4 @@ afleveringen: 10
 - **Drie vragen bij een lichaamsscan**: Ben je metabolisch gezond? (bloedtest) → Ben je voldoende gespierd? (boven het 50e percentiel spiermassa) → Ben je overvoed? (vet en viscerale vet; viscerale vet onder het 10e percentiel) — [[0459 - Anti-Aging Expert (Peter Attia) Anti-aging Cure No One Talks About! 50% C]] `1:22:27`
 
 ## Verwant
-[[Insulin resistance]], [[Sleep]], [[Intermittent fasting]], [[Gut microbiome]], [[Cortisol]], [[Ketogenic diet]], [[Exercise]], [[Alcohol]], [[Added sugar]], [[Protein]], [[Ultra-processed food]], [[Osteoporosis]], [[Inflammation]], [[Mitochondria]], [[Cholesterol]]
+[[Insulin resistance]], [[Intermittent fasting]], [[Sleep]], [[Gut microbiome]], [[Ketogenic diet]], [[Cortisol]], [[Exercise]], [[Inflammation]], [[Protein]], [[Added sugar]], [[Ultra-processed food]], [[Autophagy]], [[Alcohol]], [[Dopamine]], [[Depression]]

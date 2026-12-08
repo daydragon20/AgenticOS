@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 10
+afleveringen: 11
 ---
 # Integrity
 
-*Komt voor in 10 aflevering(en).*
+*Komt voor in 11 aflevering(en).*
 
 ## Hoe gasten het zien
 - In de Marines ook: durven zeggen dat je je niet goed voelt, zodat anderen je kunnen steunen. — [[0069 - Suicidal Drug Addict To Elite Military Commando with Ben Williams]]
@@ -13,6 +13,7 @@ afleveringen: 10
 - Handelen naar wat je weet dat waar is; verlies ervan trok haar zelfrespect omlaag en werd haar juridische strategie. — [[0273 - How I Manipulated The World's Richest Men “They Lost $100 Million In One]]
 - Heel zijn: lichaam, hart, geest en ziel vertellen hetzelfde verhaal; liegen verzwakt het lichaam. — [[0418 - Dr. Martha Beck (Oprah's Life Coach) I Nearly Died, So I Stopped Lying! W]]
 - Kleine leugens ondermijnen je overtuigingskracht; niet-gezegde eerlijkheid is ook een lek. — [[0435 - Charisma Teacher Psychology Of Why People Don't Like You! People Are Attr]]
+- Absolute eerlijkheid en hoge ethische normen met klanten, intern en extern; een van de drie niet-onderhandelbare eigenschappen. — [[0504 - Mohnish Pabrai (Billionaire Investor) The $100 Investment Hack That's Dis]]
 - Hij corrigeert fouten publiekelijk en kiest alignment boven adverteerders. — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]]
 
 ## Advies
@@ -27,6 +28,7 @@ afleveringen: 10
 - **Vraag een zaal of jezelf of je echt comfortabel zit en voel hoe het lichaam antwoordt.** — Het leert je het lichaam te vertrouwen boven verbale zelfbedrog. — [[0418 - Dr. Martha Beck (Oprah's Life Coach) I Nearly Died, So I Stopped Lying! W]] `1:19:11`
 - **Check of een uitspraak waar, vriendelijk en nodig is voordat je je waarheid vertelt.** — Je hoeft niet je hele mening uit te spreken om integer te zijn. — [[0418 - Dr. Martha Beck (Oprah's Life Coach) I Nearly Died, So I Stopped Lying! W]] `1:42:47`
 - **Wees eerlijk in kleine dingen en spreek moeilijke waarheden liefdevol uit.** — Leugens ondermijnen je overtuiging; eerlijkheid is diepe liefde. — [[0435 - Charisma Teacher Psychology Of Why People Don't Like You! People Are Attr]] `1:15:16`
+- **Neem alleen mensen aan met intelligentie, integriteit en werklust, en laat geen daarvan los.** — Alle drie zijn niet-onderhandelbaar. — [[0504 - Mohnish Pabrai (Billionaire Investor) The $100 Investment Hack That's Dis]] `1:01:58`
 - **Zend geen interviews uit als je de feiten niet kunt vertrouwen.** — Het publiek vertrouwt je en medische of andere keuzes kunnen erop gebaseerd worden. — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]] `33:16`
 
 ## Inzichten
@@ -59,9 +61,10 @@ afleveringen: 10
 - Mindset 2: 'ik geef meer om mijn karakter dan mijn reputatie'; zo leid je door voorbeeld en leer je een team wat telt. — [[0435 - Charisma Teacher Psychology Of Why People Don't Like You! People Are Attr]] `1:02:13`
 - Mindset 3: onberispelijke eerlijkheid en integriteit; kleine leugens ('ik ben onderweg') leren je brein dat je soms niet te vertrouwen bent en ondermijnen je overtuiging. — [[0435 - Charisma Teacher Psychology Of Why People Don't Like You! People Are Attr]] `1:14:22`
 - Wie anderen kleine leugens ziet vertellen, gaat betwijfelen wat ze jou vertellen; niet uitgesproken eerlijkheid in vriendschappen is ook een integriteitsgat. — [[0435 - Charisma Teacher Psychology Of Why People Don't Like You! People Are Attr]] `1:15:48`
+- Pabrai eist drie eigenschappen: intelligentie, integriteit en bereidheid hard te werken. Integriteit is voor hem absolute eerlijkheid en hoge ethiek naar klanten en intern. — [[0504 - Mohnish Pabrai (Billionaire Investor) The $100 Investment Hack That's Dis]] `1:01:58`
 - Hij zond sommige interviews niet uit omdat hij twijfelde aan de feiten, bijvoorbeeld een gast die wisselde tussen COVID-19- en SARS-vaccinpatent, een nepexpert over het World Economic Forum en een gast die alleen over de polygraaf sprak. Hij wil niet bewust onjuiste informatie verspreiden. — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]] `32:44`
 - Zijn publieke ervaringen verstevigden zijn geloof; hij ziet het als een strijd tussen goed en kwaad. Een adverteerder (levensverzekeraar) zegde af omdat hij niet adverteert op geloofsgerichte content, wat hij als beïnvloeding ziet. ⚠️ — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]] `1:20:22`
 - Zijn show draait om geen angst voor vragen en niet te tribaal zijn; hij kan zeggen dat hij fouten maakt en verbetert publiekelijk. — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]] `1:24:31`
 
 ## Verwant
-[[Resilience]], [[Purpose]], [[Trauma]], [[Addiction]], [[Identity]], [[Entrepreneurship]], [[Parenting]], [[Happiness]], [[Confidence]], [[Anxiety]], [[Communication]], [[Emotional regulation]], [[Work-life balance]], [[Imposter syndrome]], [[Growth mindset]]
+[[Resilience]], [[Purpose]], [[Trauma]], [[Happiness]], [[Identity]], [[Addiction]], [[Parenting]], [[Confidence]], [[Entrepreneurship]], [[Leadership]], [[Anxiety]], [[Communication]], [[Emotional regulation]], [[Work-life balance]], [[Growth mindset]]

@@ -21,4 +21,4 @@ afleveringen: 1
 - **Alternate nostril breathing**: Gebruik je duim om het rechter neusgat te sluiten → Adem diep in via het linker neusgat → Wissel: sluit links, adem uit via rechts → Adem in via hetzelfde neusgat (rechts) → Wissel en adem uit via links → Herhaal; oefen 5 tot 15 minuten per dag — [[0491 - Dr K (Bad Habit Addiction Doctor) The Truth About Dopamine, Addiction, Po]] `49:33`
 
 ## Verwant
-[[Variable reward]], [[Pornography addiction]], [[Addiction]], [[Willpower]], [[Anterior cingulate cortex]], [[Trataka]], [[Attachment style]], [[Amygdala]], [[Emotional regulation]], [[Post-nut clarity]], [[Meditation]], [[Cognitive bias]], [[Artificial intelligence]], [[Dharma]], [[Dating and mating crisis]]
+[[Attachment style]], [[Psychedelics]], [[Dopamine]], [[Dating and mating crisis]], [[Pornography addiction]], [[Willpower]], [[Purpose]], [[Neuroplasticity]], [[Emotional regulation]], [[Dharma]], [[Meditation]], [[Variable reward]], [[Cognitive bias]], [[Post-nut clarity]], [[Loneliness]]

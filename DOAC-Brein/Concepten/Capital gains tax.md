@@ -19,4 +19,4 @@ afleveringen: 2
 - Het 'eerlijk aandeel'-argument is een politieke truc: het vergelijkt belasting als percentage van bezit in plaats van van inkomen; in Californie betaalt hij 53% (14% staat + 39% federaal) en daar is kapitaalwinst gelijk aan inkomen. — [[0611 - David Friedberg US Decline and Why Socialism Is Coming Next]] `1:33:01`
 
 ## Verwant
-[[Wealth tax]], [[National debt]], [[Inequality]], [[Artificial intelligence]], [[Identity and work]], [[Campaign finance]], [[Family]], [[Bureaucracy]], [[Time stewardship]], [[Alliances]], [[Credibility]], [[Responsibility]], [[Foreign policy]], [[Israel-Palestine]], [[Democracy]]
+[[National debt]], [[Inequality]], [[Artificial intelligence]], [[Wealth tax]], [[Responsibility]], [[Democratic Party]], [[Conflict of interest]], [[Education]], [[Courage]], [[Government]], [[Policy entrepreneur]], [[Stein's law]], [[Billionaire power]], [[Credibility]], [[Democracy]]

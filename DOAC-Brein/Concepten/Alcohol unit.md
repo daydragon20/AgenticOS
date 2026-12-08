@@ -20,4 +20,4 @@ afleveringen: 1
 - Vrouwen worden doorgaans sneller dronken bij een lagere hoeveelheid, en ook mensen met meer lichaamsvet, omdat alcohol zich alleen in het water van het lichaam verdeelt en er dus meer geconcentreerd blijft. — [[0473 - How Alcohol Rewires Your Brain and Increases Cancer Risk by 40%! The Alco]] `49:12`
 
 ## Verwant
-[[Person-first language]], [[Adverse childhood experiences]], [[Addiction]], [[Motivational interviewing]], [[Habit change]], [[Psilocybin]], [[Naltrexone]], [[Craft]], [[Stigma]], [[Trauma]], [[Hangover]], [[J-shaped curve]], [[Liver disease]], [[Opioid system]], [[Cancer risk]]
+[[Alcohol use disorder]], [[Dopamine]], [[Cancer risk]], [[Naltrexone]], [[Trauma]], [[Neuroplasticity]], [[Social connection]], [[Habit change]], [[Adverse childhood experiences]], [[Hangover]], [[Rat Park]], [[Opioid system]], [[Binge drinking]], [[Liver disease]], [[Person-first language]]

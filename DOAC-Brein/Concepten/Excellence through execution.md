@@ -16,4 +16,4 @@ afleveringen: 1
 - Perfection Paradox: je blijft een plan met 5%, 2%, 1% verbeteren maar voert het nooit uit. CIA leert 'excellence through execution': na 9/11 was er binnen 48 uur een plan en werd er direct ingezet. — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]] `1:20:31`
 
 ## Verwant
-[[Transactional relationships]], [[Labeling theory]], [[Information-knowledge-experience flywheel]], [[Negotiation]], [[Geopolitics]], [[Know-like-trust]], [[Windows and doors]], [[Perception vs perspective]], [[Polarization]], [[Social capital]], [[Sales]], [[Entrepreneurship]], [[Reciprocity]], [[Courage]], [[Sense making]]
+[[Sense making]], [[Sales]], [[Windows and doors]], [[Know-like-trust]], [[Conspiracy theory]], [[Social capital]], [[Trauma]], [[Courage]], [[Persuasion]], [[Negotiation]], [[Leadership]], [[Labeling theory]], [[Marketing]], [[Reciprocity]], [[Proxy war]]

@@ -44,4 +44,4 @@ afleveringen: 8
 - Pal's 'Everything Code': vergrijzing drijft schuld naar bbp, liquiditeit betaalt de rente, het patroon is cyclisch en voorspelbaar; alleen technologie en crypto verslaan de 11% hurdle rate, terwijl vastgoed en goud dat niet halen. ⚠️ — [[0401 - The Investing & Crypto Expert We Only Have 6 Years Until Everything Chang]] `1:58:08`
 
 ## Verwant
-[[Happiness]], [[Relationships]], [[Entrepreneurship]], [[Social media]], [[Loneliness]], [[Fame]], [[Communication]], [[Mentorship]], [[Resilience]], [[Compound interest]], [[Cryptocurrency]], [[Mental health]], [[Addiction]], [[Parenting]], [[Intrinsic motivation]]
+[[Happiness]], [[Relationships]], [[Entrepreneurship]], [[Fame]], [[Loneliness]], [[Social media]], [[Communication]], [[Mentorship]], [[Resilience]], [[Compound interest]], [[Alcohol]], [[Creativity]], [[Purpose]], [[Parenting]], [[Addiction]]

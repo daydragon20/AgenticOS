@@ -3,10 +3,10 @@ type: thema
 ---
 # Hersenen & mentale gezondheid
 
-185 afleveringen.
+192 afleveringen.
 
 ## Kernconcepten
-[[Anxiety]], [[Sleep]], [[Resilience]], [[Depression]], [[Trauma]], [[Therapy]], [[Grief]], [[Social media]], [[Authenticity]], [[Addiction]], [[Meditation]], [[Purpose]], [[Parenting]], [[Gratitude]], [[Mental health]], [[Loneliness]], [[Stress]], [[Dopamine]], [[Work-life balance]], [[Alcohol]], [[Imposter syndrome]], [[Vulnerability]], [[Burnout]], [[Cortisol]], [[Neuroplasticity]], [[ADHD]], [[Circadian rhythm]], [[Identity]], [[Exercise]], [[Happiness]], [[Boundaries]], [[Childhood trauma]], [[Shame]], [[Gut microbiome]], [[Creativity]], [[Self-awareness]], [[Intermittent fasting]], [[Mindfulness]], [[People pleasing]], [[Self-compassion]]
+[[Sleep]], [[Anxiety]], [[Resilience]], [[Depression]], [[Trauma]], [[Therapy]], [[Grief]], [[Social media]], [[Addiction]], [[Authenticity]], [[Meditation]], [[Purpose]], [[Dopamine]], [[Loneliness]], [[Parenting]], [[Gratitude]], [[Mental health]], [[Stress]], [[Work-life balance]], [[Alcohol]], [[Cortisol]], [[Imposter syndrome]], [[Vulnerability]], [[Burnout]], [[Exercise]], [[Neuroplasticity]], [[ADHD]], [[Circadian rhythm]], [[Identity]], [[Gut microbiome]], [[Happiness]], [[Insulin resistance]], [[Boundaries]], [[Childhood trauma]], [[Shame]], [[Intermittent fasting]], [[Creativity]], [[Alzheimer's disease]], [[Self-awareness]], [[Mindfulness]]
 
 ## Afleveringen
 - [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]]
@@ -18,6 +18,13 @@ type: thema
 - [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]]
 - [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]]
 - [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]]
+- [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]]
+- [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]]
+- [[0515 - Atheist vs Christian vs Spiritual Thinker The Paperclip Problem That Expo]]
+- [[0509 - The Diabetes Doctor 80% Of Adults Are Heading For Chronic Disease! Keto’s]]
+- [[0507 - Water Fasting Scientist Surprising Link Between Fasting & Cancer! Fasting]]
+- [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]]
+- [[0501 - No.1 Herbal Medicine Expert This Over The Counter Drug Is Quietly Killing]]
 - [[0491 - Dr K (Bad Habit Addiction Doctor) The Truth About Dopamine, Addiction, Po]]
 - [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]]
 - [[0488 - Tom Aspinall The UFC Doesn't Want You To Know This! Jon Jones Wasn't Livi]]

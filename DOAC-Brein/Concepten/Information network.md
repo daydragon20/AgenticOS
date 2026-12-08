@@ -15,4 +15,4 @@ afleveringen: 1
 - Informatie dient vooral om te verbinden, niet om waarheid te vertellen; waarheid is duur, ingewikkeld en pijnlijk, daarom verbindt fictie, fantasie en angst mensen makkelijker dan waarheid. Een politicus die de hele waarheid over zijn natie zegt, wint zelden verkiezingen. — [[0382 - Yuval Noah Harari This Election Will Tear The Country Apart! AI Will Cont]] `27:24`
 
 ## Verwant
-[[Bureaucracy]], [[Strength]], [[Human connection]], [[Polarization]], [[Social media]], [[Accountability]], [[Democracy]], [[Divide and rule]], [[Algorithm]], [[Meditation]], [[Consciousness]], [[Echo chamber]], [[Artificial intelligence]], [[Automation]], [[Misinformation]]
+[[Anger]], [[Disgust]], [[Echo chamber]], [[Lifelong learning]], [[Strength]], [[Trust]], [[Democracy]], [[Meditation]], [[Simulation theory]], [[Automation]], [[Divide and rule]], [[Intimacy]], [[Trump]], [[Social media]], [[Polarization]]

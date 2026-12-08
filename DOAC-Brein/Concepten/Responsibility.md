@@ -83,4 +83,4 @@ afleveringen: 13
 - **Het verhaal dat je jezelf vertelt**: Zeg tegen de ander: het verhaal dat ik mezelf vertel is ... → Laat de ander zijn eigen verhaal vertellen. → Vergelijk beide verhalen en los het misverstand op. — [[0154 - World Leading Therapist 3 Simple Steps To Remove Your Negative Thoughts M]] `53:43`
 
 ## Verwant
-[[Resilience]], [[Purpose]], [[Leadership]], [[Identity]], [[Parenting]], [[Active listening]], [[Happiness]], [[Trauma]], [[Therapy]], [[Courage]], [[Fear]], [[Decision making]], [[Work-life balance]], [[Mentorship]], [[Habit]]
+[[Resilience]], [[Purpose]], [[Leadership]], [[Parenting]], [[Identity]], [[Active listening]], [[Happiness]], [[Trauma]], [[Courage]], [[Therapy]], [[Fear]], [[Decision making]], [[Mentorship]], [[Work-life balance]], [[Habit]]

@@ -18,4 +18,4 @@ afleveringen: 1
 - Tienermeisjes worden op 11-12 jaar zwaar geraakt door sociale media; spoedeisende zorg en zelfbeschadiging zijn op recordhoogte. Schmidt wijst op de overgang rond 2015 van lineaire feeds naar gepersonaliseerde feeds als verklaring voor meer depressie en angst. ⚠️ — [[0403 - Ex Google CEO AI Is Creating Deadly Viruses! If We See This, We Must Turn]] `14:00`
 
 ## Verwant
-[[Biosecurity]], [[Product-market fit]], [[Social media]], [[Remote work]], [[Emergent behavior]], [[Universal basic income]], [[Scale]], [[Reinforcement learning from human feedback]], [[Education]], [[Healthcare]], [[Artificial intelligence]], [[70-20-10 rule]], [[Misinformation]], [[OKR]], [[Proliferation]]
+[[Fail fast]], [[Remote work]], [[Education]], [[Company culture]], [[Critical thinking]], [[Universal basic income]], [[Leadership]], [[Warfare]], [[Intrapreneurship]], [[Reinforcement learning from human feedback]], [[Proliferation]], [[Biosecurity]], [[Cybersecurity]], [[Healthcare]], [[Emergent behavior]]

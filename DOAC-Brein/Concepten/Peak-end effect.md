@@ -19,4 +19,4 @@ afleveringen: 1
 - **Graceful exit**: Stel een future cue: vraag naar iets in de toekomst (bijv. wat gaan ze dit weekend doen) en wens ze succes → Sluit af met een compliment of actie ('fijn gesproken, ik pak nog een koffie', 'verbind je op LinkedIn') → Gebruik een afsluitende stem en subtiele cues: stap achteruit en draai je lichaam naar de uitgang → Wees assertief en aarzel niet — [[0614 - Vanessa Van Edwards The Conversation Habit That Makes Smart People Unlika]] `1:56:20`
 
 ## Verwant
-[[Conversation]], [[Archetype]], [[Psychological safety]], [[Vulnerability]], [[Curiosity]], [[Conversation levels]], [[Eye contact]], [[Small talk]], [[Contamination narrative]], [[Behavioral interviewing]], [[Active listening]], [[Self-narrative]], [[Vocal tone]], [[Redemption narrative]], [[Artificial intelligence]]
+[[Dopamine]], [[Small talk]], [[Vulnerability]], [[Luck]], [[Locus of control]], [[Archetype]], [[Dream building]], [[Curiosity]], [[Loneliness]], [[Introversion]], [[Behavioral interviewing]], [[Warmth and competence]], [[Information gap]], [[Boundaries]], [[Redemption narrative]]

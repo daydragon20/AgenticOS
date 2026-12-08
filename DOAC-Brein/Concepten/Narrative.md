@@ -23,4 +23,4 @@ afleveringen: 2
 - De Democraten reageren constant op cultuuroorlogen (woke, trans); wat je focust, vind je meer. Ze verkochten hun eigen resultaten (zoals de Chips and Science Act) niet en moeten het narratief bepalen. — [[0496 - Gavin Newsom, The Next President Of The US America's At Breaking Point &]] `1:37:31`
 
 ## Verwant
-[[Authenticity]], [[Delayed gratification]], [[Craft mastery]], [[Gratitude]], [[Pride]], [[Relationships]], [[Goal setting]], [[Misdirection]], [[Stoicism]], [[Communication]], [[Trauma]], [[Anxiety]], [[Shadow]], [[Meaning]], [[Law of attraction]]
+[[Authenticity]], [[Law of attraction]], [[Skepticism]], [[Craft mastery]], [[Goal setting]], [[Locus of control]], [[Hypnosis]], [[Meaning]], [[Trauma]], [[Gratitude]], [[Pride]], [[Placebo effect]], [[Midlife]], [[Embarrassment]], [[Introversion]]

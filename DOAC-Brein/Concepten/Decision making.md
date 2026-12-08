@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 31
+afleveringen: 32
 ---
 # Decision making
 
-*Komt voor in 31 aflevering(en).*
+*Komt voor in 32 aflevering(en).*
 
 ## Hoe gasten het zien
 - Beoordeel beslissingen op de kwaliteit van het proces, niet op de uitkomst, want uitkomsten zijn mede geluk of pech. — [[0062 - World Leading Psychologist How to Succeed in Life & Work - Jamil Qureshi]]
@@ -19,6 +19,7 @@ afleveringen: 31
 - Uitgeruste mensen maken minder cognitieve fouten, beter oordeel en reageren sneller. — [[0373 - The Woman Who Helps Athletes Sleep Stop Having Showers Just Before Bed! N]]
 - Met de informatie die je hebt beslissen in plaats van wachten op perfecte data. — [[0409 - Mike Baker (Ex-CIA Spy) China Is Preparing & We're Not Paying Attention!]]
 - Beslissingen nemen, ook foute, bouwt zelfvertrouwen op; neem geen beslissingen in een emotionele toestand. — [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]]
+- Neem besluiten met de beste beschikbare informatie, accepteer onzekerheid (Obama's 51%) en veroordeel jezelf niet achteraf. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]]
 - Hij bepaalt vooraf het beste en slechtste scenario en vraagt zich bij twijfel af wat de zwarte superheld zou doen. — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]]
 
 ## Advies
@@ -57,6 +58,7 @@ afleveringen: 31
 - **Gebruik een 'whole body yes' bij beslissingen.** — Cognitief ja zeggen op kansen leidt tot overbelasting; het lichaam geeft eerlijker signaal. — [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]] `1:19:00`
 - **Bouw een persoonlijke 'board of directors' voor grote beslissingen.** — Besluiten nemen is bedoeld als sociaal proces. — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `53:59`
 - **Neem geen belangrijke beslissingen laat op de dag.** — Ruis loopt in de loop van de dag op. — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `11:24`
+- **Neem beslissingen en vertrouw erop dat je het beste deed met de info die je had.** — Beslissen bouwt zelfvertrouwen; perfecte informatie bestaat niet. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `1:05:44`
 - **Wees deliberaat én besluitvaardig.** — Dat zijn de twee eigenschappen die leiders in complexe tijden nodig hebben. — [[0603 - Pete Buttigieg Saving the American Dream Before Time Runs Out]] `17:28`
 - **Neem je besluit om een openbaar ambt te zoeken serieus, ook voor je gezin.** — Het gewicht is groot, vooral met kinderen. — [[0603 - Pete Buttigieg Saving the American Dream Before Time Runs Out]] `09:15`
 - **Bepaal bij elke beslissing het beste en slechtste scenario.** — Als je beide kent, voel je je beter bij elke onderneming. — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]] `1:36:16`
@@ -112,6 +114,12 @@ afleveringen: 31
 - Beweging genereert informatie, zegt de host over Jocko Willink: als je verdwaald bent krijg je geen nieuwe info door te blijven staan. — [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]] `38:11`
 - Een 'whole body yes': beslis niet cognitief maar check hart, buik en lichaam of iets echt energie geeft en het waard is; leer jezelf alleen volledig ja te zeggen tegen wat bij je missie past. — [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]] `1:19:00`
 - Bezos zou na 13:00 geen beslissingen meer nemen omdat de ruis dan te hoog is; hij sloeg het signaal in de ochtenduren. ⚠️ — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `11:24`
+- Agenten worden als zelfverzekerd gezien omdat ze dagelijks beslissen zonder te kunnen overleggen; dingen beslissen en jezelf vertrouwen bouwt zelfvertrouwen. ⚠️ — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `53:19`
+- Onwetendheid kan helpen: had Bartlett op zijn 18e geweten hoe zwaar ondernemen zou zijn, dan was hij misschien nooit begonnen. Uitstelgedrag is het vermijden van psychologisch ongemak. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `57:26`
+- Presidenten hadden een steady kring, delegeerden aan mensen die meer wisten, werkten hard en studeerden tot laat; ze lieten geen emotionele chaos zien. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `1:03:39`
+- Zelfvertrouwen is niet alle informatie hoeven te hebben. Een beslissing mag niet 100% zeker zijn; je maakt de beste keuze met wat je weet en straft jezelf niet achteraf. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `1:05:44`
+- Wie bang is om een foute keuze te maken omdat hij er dom uit kan zien, is onzeker; wie zeker is, tolereert dat een keuze mis kan zijn. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `1:06:45`
+- Je hebt iemand in je binnenste kring nodig die je durft te corrigeren en wiens oordeel je vertrouwt; en bij 'rood zien' vraag je iemand om raad voor je beslist. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `1:52:19`
 - Hij zou alleen kandideren als hij ziet wat het ambt op dat moment nodig heeft en wat hij daaraan toevoegt; een besluit om te kandideren weegt voor je gezin zwaarder sinds hij kinderen heeft. Op de vraag naar zijn inclinatie voor 2028 zei hij 'meer geneigd dan niet'. — [[0603 - Pete Buttigieg Saving the American Dream Before Time Runs Out]] `10:46`
 - Met psilocybine kreeg hij helderheid over zakelijke, familie- en relatieproblemen, inclusief de motieven van zakenpartners; hij geloofde dat het echt was. ⚠️ — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]] `55:17`
 - Tot het definitieve startsein is gegeven kan een president de koers nog omkeren, zegt Pape op basis van zijn adviezen aan het Witte Huis. — [[0630 - Iran War Expert If This Escalation Continues, 2027 Will Be Devastating!]] `26:37`
@@ -131,4 +139,4 @@ afleveringen: 31
 - **Beslissen met beste en slechtste scenario**: Bepaal het beste denkbare resultaat → Bepaal het slechtst denkbare resultaat → Weet je dan nog niet wat te doen: vraag wat de held in jouw verhaal zou doen → Doe dat met opgeheven hoofd, alsof het goed afloopt — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]] `1:36:16`
 
 ## Verwant
-[[Leadership]], [[Resilience]], [[Relationships]], [[Purpose]], [[Entrepreneurship]], [[Work-life balance]], [[Empathy]], [[Communication]], [[Happiness]], [[Parenting]], [[Career]], [[Mental health]], [[Motivation]], [[Creativity]], [[Trauma]]
+[[Leadership]], [[Resilience]], [[Relationships]], [[Purpose]], [[Entrepreneurship]], [[Work-life balance]], [[Communication]], [[Empathy]], [[Career]], [[Happiness]], [[Parenting]], [[Motivation]], [[Mental health]], [[Creativity]], [[Family]]

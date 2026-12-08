@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 3
+afleveringen: 4
 ---
 # Hair loss
 
-*Komt voor in 3 aflevering(en).*
+*Komt voor in 4 aflevering(en).*
 
 ## Hoe gasten het zien
 - Kaalheid is een genetisch programma gedreven door DHT; Russell kiest voor derma-roller en minoxidil boven finasteride. — [[0079 - Russell Kane How To Build Confidence & Stay Young]]
@@ -20,6 +20,7 @@ afleveringen: 3
 - Kaalheid is een genetisch programma gedreven door DHT dat haarzakjes laat afsterven; blokkeren kan met finasteride maar verlaagt volgens hem testosteron, seksdrive en agressie, wat hij niet wil. ⚠️ — [[0079 - Russell Kane How To Build Confidence & Stay Young]] `1:26:00`
 - Haaruitval voorkomen is volgens hem beter dan later herstellen; je 'ruimt' geen schade op die je kon voorkomen. Hij ziet geen libidoverlies bij zijn aanpak, in tegenstelling tot oraal finasteride. ⚠️ — [[0269 - The Man That’s Ageing Backwards “I Use My Son’s Blood To Reverse My Age!]] `1:25:15`
 - Haaruitval is volgens Brian psychologisch zwaar voor mannen; de technologie vertraagt slechts en voorkomt schade, het is geen oplossing zoals gentherapie. Haarkloning is in ontwikkeling maar nog geen markt. — [[0297 - The Anti-Ageing Expert I Have The Erection Of An 18 Year Old!, This Food]] `1:01:08`
+- De claim dat creatine haaruitval veroorzaakt komt van een rugbystudie uit 2009 waar 25 g per dag het DHT verhoogde zonder haaruitval te meten; het is nooit herhaald. Een gerandomiseerd onderzoek uit 2025 (45 getrainde mannen, 5 g, 12 weken) vond geen verschil in haar of DHT. Water in de cel levert hooguit ± 2 lb (ongeveer 1 kg) op. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `1:51:26`
 
 ## Protocollen
 - **Haarprotocol van Russell**: Titanium derma-roller (0,5 mm, losse naalden) dagelijks over kruin en slapen. → Daarna minoxidil 15 procent opdoen (niet lager dan 15 procent). → Gebruik een caffeineshampoo en een goedkope plastic borstel; wrijf het in en laat 5 minuten zitten. — [[0079 - Russell Kane How To Build Confidence & Stay Young]] `1:26:31`
@@ -27,4 +28,4 @@ afleveringen: 3
 - **Haarbehoud-protocol van Brian**: PRP elke 30 tot 60 dagen: bloed uit een ader, centrifugeren, plasma scheiden → Plasma plus extra toevoeging en dutasteride (13-15 ml) injecteren in de kaalwordende gebieden → Dagelijks 6 minuten lichttherapie met een cap → 's Nachts minoxidil en nog enkele andere middelen — [[0297 - The Anti-Ageing Expert I Have The Erection Of An 18 Year Old!, This Food]] `1:00:05`
 
 ## Verwant
-[[NAD]], [[Longevity]], [[Heart rate variability]], [[Sleep]], [[Blueprint]], [[Social norms]], [[Biological age]], [[Black box thinking]], [[Personal responsibility]], [[Cholesterol]], [[Mental health]], [[Addiction]], [[Relative age effect]], [[Age discrimination]], [[Cancel culture]]
+[[Longevity]], [[NAD]], [[Autophagy]], [[Intermittent fasting]], [[Alcohol]], [[Depression]], [[Time-restricted eating]], [[Social norms]], [[Mortality]], [[Heart rate variability]], [[Sleep]], [[Blueprint]], [[Biological age]], [[Age discrimination]], [[Comfort zone]]

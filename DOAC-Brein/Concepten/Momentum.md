@@ -14,4 +14,4 @@ afleveringen: 1
 - Tesla steeg 10 keer omdat Musk de koers hoog praatte, aandelen verkocht tegen vijf keer de waarde en daarmee fabrieken bouwde; deze zelfvervullende cyclus vergt gunstige marktomstandigheden die hij met SpaceX niet meer heeft. ⚠️ — [[0592 - Billionaire's WARNING I'm SELLING. The Crash Is Already Here!]] `45:36`
 
 ## Verwant
-[[Cryptocurrency]], [[Endocrine disruptor]], [[Bond]], [[Fertility]], [[Emerging markets]], [[Tragedy of the commons]], [[Pesticide]], [[Social media]], [[Diversification]], [[Artificial intelligence]], [[Social contract]], [[Economic inequality]], [[AI alignment]], [[Sperm count]], [[Microplastics]]
+[[Endocrine disruptor]], [[AI alignment]], [[Emerging markets]], [[Sperm count]], [[Economic inequality]], [[Market efficiency]], [[Diversification]], [[Pesticide]], [[Value investing]], [[Microplastics]], [[Career risk]], [[Tragedy of the commons]], [[Social media]], [[Birth rate]], [[Social contract]]

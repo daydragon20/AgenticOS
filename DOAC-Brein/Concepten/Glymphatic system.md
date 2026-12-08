@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 8
+afleveringen: 9
 ---
 # Glymphatic system
 
-*Komt voor in 8 aflevering(en).*
+*Komt voor in 9 aflevering(en).*
 
 ## Hoe gasten het zien
 - Reinigingssysteem van het brein dat vooral tijdens diepe slaap beta-amyloïd en tau wegspoelt. — [[0228 - Matthew Walker The World’s No.1 Sleep Expert (The 6 Sleep Hacks You NEED!]]
@@ -13,6 +13,7 @@ afleveringen: 8
 - Reinigingssysteem van de hersenen dat alleen in diepe slaap actief is en afvalstoffen en Alzheimer-fragmenten wegspoelt. — [[0359 - The Menopause Doctor This Diet Delays Menopause! They're Lying To You Abo]]
 - Afvoersysteem van de hersenen dat afvalstoffen zoals amyloide verwijdert, mogelijk vooral in diepe slaap; de bevindingen zijn betwist. — [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]]
 - Rioolsysteem van de hersenen dat tijdens diepe slaap afvalstoffen afvoert. — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]]
+- Netwerk dat tijdens diepe slaap hersenvloeistof door de hersenen spoelt en afval zoals amyloid afvoert. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]]
 - Afvalafvoer van de hersenen tijdens slaap; verbeterd door op de zij liggen met hoofd licht verhoogd, en door korte meditatie. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]]
 - Afvalverwijderingssysteem van de hersenen, actief tijdens diepe slaap en volgens nieuw onderzoek ook bij beweging. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]]
 
@@ -32,8 +33,9 @@ afleveringen: 8
 - Het brein ruimt zichzelf alleen op in diepe (slow-wave) slaap via het glymphatische systeem, een soort afwasmachine die afvalstoffen en Alzheimer-fragmenten verwijdert; wie rond 2-3 uur wakker wordt, mist die cyclus. — [[0359 - The Menopause Doctor This Diet Delays Menopause! They're Lying To You Abo]] `1:16:36`
 - Het glymfatische systeem verwijdert afvalstoffen zoals amyloide uit de hersenen en zou in diepe slaap ongeveer 60% meer open staan; een recent onderzoek betwist dat, maar de rol van slaap als hersenonderhoud blijft waarschijnlijk. ⚠️ — [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]] `58:21`
 - Tijdens slaap (ideaal 7-9, het best 8 uur) worden gezondheidsverdedigingen hersteld en maakt het glymfatisch systeem het brein schoon van afvalstoffen; dat gebeurt in diepe slaap, vaker later in de nacht. Met te weinig slaap voel je je mistig en maak je slechtere keuzes over eten en training. — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]] `25:31`
+- Tijdens diepe slaap (slow wave sleep) activeert het glymfatisch systeem en spoelt hersenvloeistof afval zoals amyloid weg. Wie jaren slecht slaapt, bouwt dus meer plaques op en heeft hoger Alzheimerrisico. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `48:11`
 - Tijdens slaap spoelt het glymfatische systeem afval uit het brein; dit kan iets verbeteren door op de zij te slapen met licht verhoogd hoofd; 20 minuten meditatie overdag kan glymfatische klaring geven waardoor regelmatige mediteerders mogelijk een uur minder slaap nodig hebben. ⚠️ — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `1:54:52`
 - Herstellende slaap consolideert herinneringen (REM), activeert het glymfatisch systeem als 'straatvegers' van de hersenen (vooral in diepe slaap, later in de nacht, bij hem rond uur 5,5), verbetert insuline en vermindert ontsteking; zelfs één slechte nacht verstoort insuline, bloedsuiker en besluitvorming. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `35:09`
 
 ## Verwant
-[[Sleep]], [[Alcohol]], [[Alzheimer's disease]], [[Caffeine]], [[Cortisol]], [[Circadian rhythm]], [[Trauma]], [[Melatonin]], [[Insulin resistance]], [[Heart rate variability]], [[Omega-3]], [[Inflammation]], [[Prefrontal cortex]], [[Mitochondria]], [[Blue light]]
+[[Sleep]], [[Alcohol]], [[Insulin resistance]], [[Melatonin]], [[Alzheimer's disease]], [[Circadian rhythm]], [[Caffeine]], [[Cortisol]], [[Inflammation]], [[Omega-3]], [[Mitochondria]], [[Trauma]], [[Sleep deprivation]], [[Neuroplasticity]], [[BDNF]]

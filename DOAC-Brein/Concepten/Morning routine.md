@@ -38,4 +38,4 @@ afleveringen: 5
 - **Ochtendexperiment tegen autopilot**: Pak niet je telefoon maar ga zitten en neem bewust de tijd → Laat de buitenwereld los en val in het huidige moment → Vraag wat de beste versie van jezelf vandaag is → Schrijf twee gedachten, twee gedragingen en twee emoties op om bewust te blijven → Bedenk hoe grootsheid zou denken en handelen en repeteer het → Voel dankbaarheid, liefde en vriendelijkheid met je hart tot je dat met ogen open kunt → Beslis pas op te staan als je dat gevoel hebt en probeer dat de dag door te houden — [[0272 - Doctor Joe Dispenza Your Thoughts Are Making You Sick! You MUST Do This B]] `1:13:49`
 
 ## Verwant
-[[Sleep]], [[Loneliness]], [[Stress]], [[Self-worth]], [[Empathy]], [[Relationships]], [[Identity]], [[Communication]], [[Meditation]], [[Exercise]], [[Creativity]], [[Nutrition]], [[Mindfulness]], [[Vitamin D]], [[Circadian rhythm]]
+[[Loneliness]], [[Stress]], [[Sleep]], [[Creativity]], [[Exercise]], [[Mindfulness]], [[Meditation]], [[Self-worth]], [[Nutrition]], [[Identity]], [[Communication]], [[Relationships]], [[Empathy]], [[Trauma]], [[Vitamin D]]

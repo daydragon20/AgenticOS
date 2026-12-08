@@ -16,4 +16,4 @@ afleveringen: 1
 - Je hebt eerst zelfwerk nodig voordat je een partner zoekt; je complete me is een gevaarlijke zin. Je moet compleet zijn om samen iets nieuws te beginnen, met gescheiden levens en een gedeeld leven. — [[0090 - Reggie Yates Reveals The Secret To Staying Driven & Reaching Your Potenti]] `1:30:10`
 
 ## Verwant
-[[Familie en cultuur]], [[Zelfkennis]], [[Ouderlijke invloed]], [[Veiligheid]], [[Vooroordeel]], [[Intrinsieke motivatie]], [[Mentorschap]], [[Intentie versus impact]], [[Klasse]], [[Trigger]], [[Cancel culture]], [[Teambuilding]], [[Controle]], [[Immigrantenouders]], [[Leiderschap]]
+[[Teambuilding]], [[Vooroordeel]], [[Identiteit]], [[Veiligheid]], [[Therapie]], [[Intentie versus impact]], [[Roem]], [[Carrière]], [[Shadow work]], [[Mentorschap]], [[Relatie]], [[Geld]], [[Zelfvertrouwen]], [[Hechting]], [[Manifesteren]]

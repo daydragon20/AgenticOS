@@ -12,4 +12,4 @@ afleveringen: 1
 - Zijn ouders waren jong en leefden in een tijd waarin het effect van gedrag op kinderen niet besproken werd; hij oordeelt niet, maar heeft zelf geen excuus omdat hij tien jaar therapie en zelfhulp achter zich heeft. — [[0090 - Reggie Yates Reveals The Secret To Staying Driven & Reaching Your Potenti]] `1:21:56`
 
 ## Verwant
-[[Familie en cultuur]], [[Zelfkennis]], [[Veiligheid]], [[Vooroordeel]], [[Intrinsieke motivatie]], [[Mentorschap]], [[Intentie versus impact]], [[Klasse]], [[Trigger]], [[Cancel culture]], [[Teambuilding]], [[Controle]], [[Immigrantenouders]], [[Leiderschap]], [[Roem]]
+[[Teambuilding]], [[Vooroordeel]], [[Identiteit]], [[Veiligheid]], [[Therapie]], [[Intentie versus impact]], [[Roem]], [[Carrière]], [[Shadow work]], [[Mentorschap]], [[Relatie]], [[Geld]], [[Zelfvertrouwen]], [[Hechting]], [[Manifesteren]]

@@ -13,4 +13,4 @@ afleveringen: 1
 - Harari ziet een reeel risico (zelfs bij 20% kans) dat een Trump-regering de spelregels van de Amerikaanse democratie verandert, zoals wie stemt of hoe stemmen geteld worden. Hij wijst op 6 januari 2021 en op Trumps weigering om een nederlaag toe te zeggen, en denkt dat Trump leerde dat hij ermee wegkomt bij zijn achterban. ⚠️ — [[0382 - Yuval Noah Harari This Election Will Tear The Country Apart! AI Will Cont]] `48:18`
 
 ## Verwant
-[[Bureaucracy]], [[Strength]], [[Human connection]], [[Polarization]], [[Social media]], [[Accountability]], [[Democracy]], [[Divide and rule]], [[Algorithm]], [[Meditation]], [[Consciousness]], [[Echo chamber]], [[Artificial intelligence]], [[Automation]], [[Misinformation]]
+[[Anger]], [[Disgust]], [[Echo chamber]], [[Lifelong learning]], [[Strength]], [[Trust]], [[Democracy]], [[Meditation]], [[Simulation theory]], [[Automation]], [[Divide and rule]], [[Intimacy]], [[Social media]], [[Polarization]], [[Information network]]

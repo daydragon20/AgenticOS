@@ -16,4 +16,4 @@ afleveringen: 1
 - Een onderste-ooglid-flex zegt 'ik focus', maar bij een bewering kan het scepsis of verwarring betekenen. Zie je het, vraag door voordat je verder gaat. — [[0414 - The Body Language Expert Stop Using This, It’s Making People Dislike You,]] `1:05:03`
 
 ## Verwant
-[[Mindset]], [[Conversation]], [[Levels of intimacy]], [[Resting face]], [[Nonverbal bridge]], [[Dating]], [[Ambivalent relationship]], [[Vulnerability]], [[Habit]], [[Eye contact]], [[Lie detection]], [[Public speaking]], [[First impression]], [[Pygmalion effect]], [[Amygdala]]
+[[Resting face]], [[Cue cycle]], [[Vulnerability]], [[Weak ties]], [[Friendship]], [[Facial feedback]], [[Habit]], [[Nonverbal bridge]], [[Emotional contagion]], [[Career]], [[Levels of intimacy]], [[Proxemics]], [[Priming]], [[Ambiversion]], [[Question inflection]]

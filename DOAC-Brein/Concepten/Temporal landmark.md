@@ -19,4 +19,4 @@ afleveringen: 1
 - **Levensaudit en doelen**: Schrijf categorieën op (bijv. relaties, geld, gezondheid, geluk) → Geef elk een score 1-10 en schrijf waarom → Kies hoe je een score 2-3 punten omhoog krijgt → Kijk daarna naar dromen via jaloezie en inspiratie — [[0304 - Mel Robbins Saying These 2 Words Will Fix Your Anxiety! The New Trick For]] `59:05`
 
 ## Verwant
-[[Control]], [[Family]], [[Addiction]], [[Behavior first approach]], [[Expectations]], [[Nervous system]], [[Hope]], [[Habit]], [[ADHD]], [[Therapy]], [[Responsibility]], [[Longevity]], [[Jealousy]], [[Goal setting]], [[Relationship patterns]]
+[[Nervous system]], [[Responsibility]], [[Control]], [[Rock bottom]], [[Habit]], [[Trauma]], [[Career]], [[Courage]], [[Hope]], [[Expectations]], [[Estrogen]], [[ADHD]], [[Inner compass]], [[Women's health]], [[Longevity]]

@@ -24,4 +24,4 @@ afleveringen: 1
 - **Zelfregulerende leercyclus**: Reflecteer: waar ben je goed of slecht in en wat moet je leren → Plan een experiment om dat te doen (baan, cursus, project) → Monitor: meet objectief of subjectief hoe het gaat → Evalueer: werkte het experiment en wat is de volgende stap → Herhaal en leg het vast in een dagboek — [[0381 - David Epstein 10,000 Hours Is A Lie! The Morning Habit That’s Secretly Ru]] `09:50`
 
 ## Verwant
-[[Grit]], [[Psychological safety]], [[Desirable difficulties]], [[Interleaving]], [[Prioritization]], [[Sleep]], [[Generation effect]], [[Habit formation]], [[Sampling period]], [[Zeigarnik effect]], [[Relative age effect]], [[ADHD]], [[Spaced repetition]], [[Product-market fit]], [[Range]]
+[[Desirable difficulties]], [[Zeigarnik effect]], [[Task switching]], [[Generation effect]], [[Match quality]], [[Creativity]], [[Forecasting]], [[Lifelong learning]], [[Constraints]], [[Hot streak]], [[Einstellung effect]], [[Hypercorrection effect]], [[ADHD]], [[Prioritization]], [[Range]]

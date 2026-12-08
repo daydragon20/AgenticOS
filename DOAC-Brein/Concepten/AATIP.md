@@ -16,4 +16,4 @@ afleveringen: 1
 - Zijn werk bij het Pentagon was een stressvolle combinatie van UAP en Guantanamo; in 2014 hoorde hij op een ISIS/Al-Qaida-dodenlijst te staan. ⚠️ — [[0399 - Ex-Pentagon Official The U.S Isn't Telling The Truth! Top-Secret UFO Enco]] `1:22:38`
 
 ## Verwant
-[[Threat assessment]], [[Military-industrial complex]], [[Hypersonic velocity]], [[Open-mindedness]], [[Scale of the universe]], [[Intelligence sharing]], [[Anthropomorphism]], [[Stigma]], [[Pale blue dot]], [[Pre-publication review]], [[Classified information]], [[Instantaneous acceleration]], [[UAP]], [[Observables]], [[Fear]]
+[[Instantaneous acceleration]], [[Threat assessment]], [[Trans-medium travel]], [[Observables]], [[Pale blue dot]], [[Classified information]], [[Military-industrial complex]], [[Hypersonic velocity]], [[Pre-publication review]], [[Scale of the universe]], [[Sensor fusion]], [[UAP]], [[Anthropomorphism]], [[Intelligence sharing]], [[Open-mindedness]]

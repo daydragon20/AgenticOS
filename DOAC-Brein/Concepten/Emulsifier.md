@@ -14,4 +14,4 @@ afleveringen: 1
 - Aspartaam is recent door de WHO op een waarschuwingslijst gezet en gelinkt aan kanker en hartziekte; emulgatoren zijn in studies gelinkt aan mentale gezondheid en hartziekte, ook na correctie voor het hele dieet. ⚠️ — [[0287 - The Food Doctor Extra Protein Is Making You Fatter! The 6 Food Lies Every]] `38:37`
 
 ## Verwant
-[[8020 rule]], [[Sleep]], [[Coffee]], [[Probiotic]], [[Hydration]], [[Circadian rhythm]], [[Gut microbiome]], [[Fiber]], [[Mouthwash]], [[Snacking]], [[Supplement]], [[Glycemic response]], [[GLP-1 agonist]], [[Weight loss]], [[Plant diversity]]
+[[Alcohol]], [[Health halo]], [[Protein]], [[Gut microbiome]], [[8020 rule]], [[Ultra-processed food]], [[Fermented food]], [[Snacking]], [[Calorie counting]], [[Weight loss]], [[Hydration]], [[Glycemic response]], [[Artificial sweetener]], [[GLP-1 agonist]], [[Probiotic]]

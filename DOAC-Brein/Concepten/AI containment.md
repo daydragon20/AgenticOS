@@ -18,4 +18,4 @@ afleveringen: 1
 - Onderzoeksgesprekken komen in de trainingsdata terecht, zodat AI's leren hoe ze vorige keer betrapt zijn; Soares denkt niet dat de AI's hem nodig hebben om dat te bedenken. — [[0637 - He Turned Down $200 Million To Warn You They Hid The 60-Page AI Report!]] `1:18:50`
 
 ## Verwant
-[[Biosecurity]], [[Sycophancy]], [[Compute]], [[Robotics]], [[AI arms race]], [[Reward hacking]], [[Superintelligence race with China]], [[Reinforcement learning]], [[Self-sufficiency]], [[AI safety]], [[Collective action]], [[Mathematics]], [[AI governance]], [[Existential risk]], [[Black box]]
+[[AI governance]], [[Superintelligence race with China]], [[Reward hacking]], [[Hyperbolic growth]], [[AI alignment]], [[Sycophancy]], [[Compute]], [[Distillation]], [[Self-sufficiency]], [[Hallucination]], [[Reinforcement learning]], [[Biosecurity]], [[Superintelligence]], [[AI safety]], [[Existential risk]]

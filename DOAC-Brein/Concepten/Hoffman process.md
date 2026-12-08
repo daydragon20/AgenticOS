@@ -16,4 +16,4 @@ afleveringen: 1
 - Op de Hoffman-retraite ontdekte ze dat haar kernprobleem is dat ze zichzelf niet vertrouwt: ze rationaliseert dingen en tolereert ze te lang, wat ook in relaties speelde. — [[0239 - NastyGal Founder I Was A Stripper! A Shoplifter! Then Built A $400m Busin]] `1:04:12`
 
 ## Verwant
-[[Product validation]], [[ADHD]], [[Imposter advantage]], [[Product-market fit]], [[Venture capital]], [[Magical thinking]], [[Brand]], [[Bootstrapping]], [[Self-criticism]], [[Imposter syndrome]], [[Rebellion]], [[Valuation]], [[First principles thinking]], [[Hiring]], [[Failure]]
+[[Magical thinking]], [[Depression]], [[Pre-existing condition]], [[Leadership]], [[ADHD]], [[Rebellion]], [[Angel investing]], [[Founder-market fit]], [[Marketing]], [[Authority]], [[Hiring]], [[Valuation]], [[Self-criticism]], [[Venture capital]], [[Failure]]

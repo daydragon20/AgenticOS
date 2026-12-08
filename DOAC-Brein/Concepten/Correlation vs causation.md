@@ -13,4 +13,4 @@ afleveringen: 1
 - Astrologie heeft geen bewijs: je kunt het niet testen met gerandomiseerde onderzoeken of simulaties en het negeert dat mensen op het zuidelijk of noordelijk halfrond bij dezelfde datum een andere zwangerschapsperiode doormaken. — [[0411 - Brian Keating I’m Spending $200 Million To Explore Why We Exist! How God]] `1:26:11`
 
 ## Verwant
-[[Scientific method]], [[Gratitude]], [[Meaning of life]], [[Agnosticism]], [[Big Bang]], [[Astrology]], [[Cosmic inflation]], [[Faith]], [[Imposter syndrome]], [[Experimentation]], [[Simulation hypothesis]], [[Parenting]], [[Panspermia]], [[Fermi paradox]], [[Prayer]]
+[[Connection]], [[Experimentation]], [[Scientific method]], [[Gratitude]], [[Panspermia]], [[Cosmic inflation]], [[Ambiguity tolerance]], [[Prayer]], [[Infinite game]], [[Redshift]], [[Parenting]], [[Astrology]], [[Big Bang]], [[Faith]], [[Imposter syndrome]]

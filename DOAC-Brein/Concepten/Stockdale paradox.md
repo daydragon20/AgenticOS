@@ -19,4 +19,4 @@ afleveringen: 1
 - **Management-vergadering: drie moeilijkste problemen eerst**: Leg de agenda opzij. → Laat iedereen op papier de drie moeilijkste dingen opschrijven waar het bedrijf nu mee worstelt. → Bespreek die eerst, voor de spannende projecten. — [[0157 - Brewdog Founder The Untold Story Of One Britain’s Fastest Growing Compani]] `11:29`
 
 ## Verwant
-[[Finance]], [[Constraint]], [[Negotiation]], [[Autism]], [[Vulnerability]], [[Empathy]], [[Crowdfunding]], [[Therapy]], [[Risk]], [[Incentive alignment]], [[Product-market fit]], [[Accountability]], [[Goal setting]], [[Team building]], [[Entrepreneurship]]
+[[Bezos philosophy]], [[Breathwork]], [[Vulnerability]], [[Incentive alignment]], [[Autism]], [[Company culture]], [[Brand building]], [[Team building]], [[Negotiation]], [[Childhood trauma]], [[Leadership]], [[Diversity]], [[Loneliness]], [[Marketing]], [[Sustainability]]

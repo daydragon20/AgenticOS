@@ -14,4 +14,4 @@ afleveringen: 1
 - Een MIRV-raket splitst in boosters, daarna kunnen kernkoppen onafhankelijk met Mach 2 tot 20 vallen; er bestaat geen bewezen interceptie in de terminale fase. ⚠️ — [[0492 - WW3 Threat Assessment The War Has Quietly Started & No One’s Trying to St]] `1:43:17`
 
 ## Verwant
-[[Nuclear attribution]], [[Tactical nuclear weapon]], [[Media literacy]], [[Polarization]], [[Launch on warning]], [[Open-source intelligence]], [[Dirty bomb]], [[Rare earth minerals]], [[Dead hand system]], [[Nuclear winter]], [[Cognitive dissonance]], [[Nuclear deterrence]], [[Intelligence]], [[Uranium enrichment]], [[Autonomous weapons]]
+[[Tactical nuclear weapon]], [[Launch on warning]], [[Autonomous weapons]], [[Media literacy]], [[Information warfare]], [[Unipolar world]], [[Proxy war]], [[Nuclear winter]], [[Civic literacy]], [[Polarization]], [[Rare earth minerals]], [[Cognitive dissonance]], [[Dead hand system]], [[Nuclear attribution]], [[Open-source intelligence]]

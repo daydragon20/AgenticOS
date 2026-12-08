@@ -22,4 +22,4 @@ afleveringen: 1
 - Supermarkten gebruiken subliminale marketing (eieren en brood achterin, dure producten op ooghoogte, snoep op kinderooghoogte); je vecht met elke aankoop tegen marketing. — [[0495 - Finance Expert The Truth About Buying a House and How Her 652015 Rule Bui]] `1:03:53`
 
 ## Verwant
-[[Emergency fund]], [[Renting vs buying]], [[Decision reversibility]], [[Time management]], [[Identity]], [[Compound interest]], [[Passive income]], [[Employer match]], [[Lifestyle inflation]], [[Joint finances]], [[Tax-advantaged account]], [[Artificial intelligence]], [[Opportunity cost]], [[Peace of mind fund]], [[Index fund]]
+[[Hedonic treadmill]], [[Emergency fund]], [[Decision reversibility]], [[Credit score]], [[Employer match]], [[Debt repayment]], [[Opportunity cost]], [[Compound interest]], [[Passive income]], [[Money mindset]], [[Income growth]], [[652015 rule]], [[Identity]], [[Target date fund]], [[Ostrich effect]]

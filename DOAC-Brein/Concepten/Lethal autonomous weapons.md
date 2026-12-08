@@ -13,4 +13,4 @@ afleveringen: 1
 - Dodelijke autonome wapens verlagen de kosten van een invasie voor grote landen: dode robots in plaats van lijkzakken geven minder binnenlands protest, dus meer invasies, zelfs als de robots perfect werken. — [[0483 - Godfather of AI I Tried to Warn Them, But We’ve Already Lost Control! Geo]] `26:24`
 
 ## Verwant
-[[Knowledge distillation]], [[Capitalism]], [[Universal basic income]], [[Wealth inequality]], [[AI safety]], [[Consciousness]], [[Job displacement]], [[Echo chamber]], [[Existential risk]], [[Artificial intelligence]], [[Work-life balance]], [[Emotion]], [[Intuition]], [[Creativity]], [[Neural network]]
+[[Job displacement]], [[Creativity]], [[Echo chamber]], [[Purpose]], [[Neural network]], [[Knowledge distillation]], [[Cyber attack]], [[Universal basic income]], [[Work-life balance]], [[Digital vs analog intelligence]], [[Superintelligence]], [[AI safety]], [[AI regulation]], [[Capitalism]], [[Existential risk]]

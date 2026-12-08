@@ -16,4 +16,4 @@ afleveringen: 1
 - Sekseratio bepaalt onderhandelingsmacht: in gebieden met veel meer mannen (China) kiezen vrouwen vrijer; op campussen met veel meer vrouwen is er meer casual seks omdat mannen schaars zijn. ⚠️ — [[0321 - Paul Brunson The 7030 Body Shape Is Scientifically The Most Sexy, The ONE]] `1:09:54`
 
 ## Verwant
-[[Authenticity]], [[Premium effect]], [[Limerence]], [[Metacognition]], [[Habit formation]], [[Dating apps]], [[Intergenerational trauma]], [[Dark tetrad]], [[Therapy]], [[Conflict resolution]], [[Attachment style]], [[Mate value]], [[Active listening]], [[Self-actualization]], [[Cognitive dissonance]]
+[[Attachment style]], [[Metacognition]], [[Dating apps]], [[Emotional intelligence]], [[Limerence]], [[Contempt]], [[Self-acceptance]], [[Marriage]], [[Self-esteem]], [[Golden mean]], [[Authenticity]], [[Psychological well-being]], [[Neuroticism]], [[Hypergamy]], [[Chronic stress]]

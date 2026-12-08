@@ -30,4 +30,4 @@ afleveringen: 4
 - Weerstand tegen een verslaving kan de drang versterken: als je lang weerstaat en uiteindelijk toegeeft leert je lichaam dat het hard moet gaan (zoals bij opioïden) en slaat de volgende keer meteen op 80% pijn. ⚠️ — [[0491 - Dr K (Bad Habit Addiction Doctor) The Truth About Dopamine, Addiction, Po]] `1:40:08`
 
 ## Verwant
-[[Loneliness]], [[Addiction]], [[Sleep]], [[Trauma]], [[Dopamine]], [[Food addiction]], [[Ultra-processed food]], [[Attachment style]], [[Meditation]], [[Psychedelics]], [[Purpose]], [[Neuroplasticity]], [[Psychological safety]], [[Traction]], [[Prioritization]]
+[[Loneliness]], [[Dopamine]], [[Trauma]], [[Sleep]], [[Addiction]], [[Ultra-processed food]], [[Food addiction]], [[Attachment style]], [[Psychedelics]], [[Purpose]], [[Neuroplasticity]], [[Meditation]], [[Emotion regulation]], [[Schedule syncing]], [[Locus of control]]

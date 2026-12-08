@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 49
+afleveringen: 51
 ---
 # Career
 
-*Komt voor in 49 aflevering(en).*
+*Komt voor in 51 aflevering(en).*
 
 ## Hoe gasten het zien
 - Het idee van een carrière als stijgend pad is volgens Bruce een recente constructie. — [[0067 - The Secret To Loving Your Work with Bruce Daisley]]
@@ -65,6 +65,9 @@ afleveringen: 49
 - **Richt je op menselijke, sociale vaardigheden en relaties.** — Wood verwacht dat het sociale aspect belangrijker wordt naarmate AI vaardigheden overneemt. — [[0479 - World's No.1 Investing Expert The Big Shift Is Coming And This Investment]] `26:04`
 - **Kies voor jezelf of je kinderen iets moeilijks en technisch en blijf flexibel.** — Niemand weet welke beroepen overblijven; harde, overdraagbare vaardigheid is robuust. — [[0493 - Eric Weinstein (Ex-Harvard Physicist) The Collapse Has Already Started! J]] `44:04`
 - **Word flexibel, goed in meerdere dingen en leer over vakgebieden heen denken.** — Elke genoemde plek of beroep 'is over'; er komt een tsunami waar niets uit het verleden op voorbereidt. — [[0493 - Eric Weinstein (Ex-Harvard Physicist) The Collapse Has Already Started! J]] `45:37`
+- **Begin bij je aangeboren talent en werk er hard aan.** — Talent plus vaardigheid plus vraag levert een carrière op; wie op aanleg leunt zonder te werken blijft middenmoot. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `01:37:08`
+- **Stap uit iets wat goed betaalt maar je ziel niet voedt.** — Kwantiteit zonder kwaliteit houdt je gevangen; de afwijzing stuurt een signaal naar de markt. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `01:40:43`
+- **Ga met feiten naar je baas, niet met gevoelens.** — Feiten zijn moeilijker te weerleggen dan 'ik voel/denk'. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `1:45:04`
 - **Wees je eigen belangrijkste bezit: verkoop jezelf beter.** — De top verdient een veelvoud van het gemiddelde. — [[0602 - Ray Dalio I Predicted The 2008 Crash, I Know What Comes Next]] `24:05`
 - **Neem gewoon een baan en word er echt goed in in plaats van op de perfecte baan te wachten.** — Wie uitblinkt opent deuren, ook vanuit een eenvoudige baan. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]] `18:55`
 
@@ -138,6 +141,11 @@ afleveringen: 49
 - Vraag jezelf of je houdt van wat je doet; dat is de brandstof die je de hele weg draagt, en veel mensen zitten vast in werk waarvan ze niet houden en hebben hun gaven niet gevonden. — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]] `2:26:43`
 - De drie belangrijkste woorden voor carrière: 'ik doe dat'. Door altijd haar hand op te steken werd ze gezien als iemand die dingen oplost, zonder bijzondere vaardigheid. — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]] `22:03`
 - Specifiek loopbaanadvies is volgens hem onmogelijk: elke stad en elk beroep 'is over'. Het enige robuuste is flexibel worden, in meerdere vakken goed worden en over disciplines heen leren denken. — [[0493 - Eric Weinstein (Ex-Harvard Physicist) The Collapse Has Already Started! J]] `45:06`
+- Talent en succes: begin met wat je aangeboren kunt, ga ervoor werken, scholen en hard werken, en kijk of de wereld ernaar vraagt. Aangeboren talent zonder inzet blijft middelmatig; vaardigheid kan ook liefde voor het werk creëren. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `01:37:08`
+- Hij stapte weg uit de romcom omdat het kwantiteit zonder kwaliteit was en hij weerstand zocht. Met de komst van zijn eerste kind wilde hij iets dat hem bang maakte. Hij weigerde bedragen van $8 tot $14,5 miljoen en 20 maanden later kwamen de dramaaanbiedingen. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `01:40:12`
+- Hij denkt (zonder bewijs) dat zijn weigering van $14,5 miljoen Hollywood overtuigde dat hij niet bluft en niet te koop is, wat hem aantrekkelijker maakte voor dramarollen. ⚠️ — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `01:42:49`
+- Hij wist niet wat hij wel wilde, maar wel wat hij niet wilde. Het volstaat soms om te weten wat je niet bent om iets af te wijzen en door te gaan. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `01:46:24`
+- Feiten winnen van gevoelens: ga naar je baas met concrete resultaten, een specifiek moment en een vraag, en schrijf het op als je nerveus bent. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `1:45:04`
 - Vaardigheden worden in verschillende industrieen heel verschillend gewaardeerd; dezelfde vaardigheid (rijden) levert als Uber-chauffeur en als chauffeur van Dalio iets anders op (Steven's voorbeeld). — [[0602 - Ray Dalio I Predicted The 2008 Crash, I Know What Comes Next]] `26:10`
 - Neem gewoon een baan en word er echt goed in, niet de perfecte baan; ook in een McDonald's of Dairy Queen is er een pad omhoog en een goede referentie opent deuren. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]] `18:55`
 
@@ -145,6 +153,7 @@ afleveringen: 49
 - **Uit een doodlopende baan stappen**: Formuleer het probleem en splits het uit (werk, baas, collega's, waarde versus beloning) → Bepaal wat je te zeggen hebt → Werk je cv bij en onderzoek je gaten en tekortkomingen eerlijk → Werk aan de gaten, bijvoorbeeld met online cursussen, en bedenk een geloofwaardig antwoord → Solliciteer bij ongeveer tien banen en ga naar enkele gesprekken → Ga naar je baas met je analyse, wat je kunt bieden (bijvoorbeeld 40% opslag en groeimogelijkheid) en dat je alternatieven hebt → Reageert je baas met minachting, kies dan een nieuwe baan — [[0113 - Jordan Peterson How To Become The Person You’ve Always Wanted To Be]] `09:17`
 - **Jaar van ja (2012) en whiteboardplan**: Koop een whiteboard en verdeel het in maanden. → Schrijf je plan voor de komende maanden op. → Zeg 365 dagen lang ja op alles wat binnenkomt. → Behandel je creatieve werk als een baan van negen tot vijf. — [[0127 - Jaackmaate The Untold Story Of My Battle With Health Anxiety & OCD]] `03:10`
 - **Plaatverzamelaar-hack**: Zoek platen in plaatsen waar ze goedkoop zijn (India, flea markets, Philadelphia, New Jersey). → Herken waardevolle platen via kennis van catalogus (soundtracks met breakbeats). → Verkoop aan verzamelaars of in Londen, bijvoorbeeld Poland Street, of via eBay. — [[0128 - Diplo College Dropout To World's Most Iconic DJ]] `11:21`
+- **Feitelijk gesprek met je baas voeren**: Schrijf aantekeningen op voor je erheen gaat → Noem een specifiek project, uren en resultaat of een specifiek moment → Vraag om een concrete uitleg of een concreet doel (hogere functie, project) → Lees je notities voor zodat je helder blijft → Vermijd 'ik denk/voel/geloof' — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `1:45:04`
 
 ## Verwant
-[[Parenting]], [[Leadership]], [[Resilience]], [[Communication]], [[Happiness]], [[Entrepreneurship]], [[Work-life balance]], [[Social media]], [[Purpose]], [[Trauma]], [[Creativity]], [[Grief]], [[Self-awareness]], [[Loneliness]], [[Relationships]]
+[[Leadership]], [[Parenting]], [[Communication]], [[Resilience]], [[Happiness]], [[Social media]], [[Entrepreneurship]], [[Work-life balance]], [[Creativity]], [[Grief]], [[Purpose]], [[Self-awareness]], [[Trauma]], [[Relationships]], [[Loneliness]]

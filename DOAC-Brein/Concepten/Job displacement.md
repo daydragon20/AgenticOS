@@ -72,4 +72,4 @@ afleveringen: 9
 - Een AI-expert waarschuwde hem voor vijf triljonairs en 30 procent werkloosheid; hij wil investeren in wat alleen mensen kunnen (creativiteit, vindingrijkheid) met ondernemersgrants gefinancierd uit belasting op AI-bedrijven. ⚠️ — [[0629 - James Talarico America's Corrupt System Is Designed To Keep You Poor!]] `52:44`
 
 ## Verwant
-[[Universal basic income]], [[Artificial intelligence]], [[Creativity]], [[Human connection]], [[AGI]], [[Singularity]], [[Prisoner's dilemma]], [[Authenticity]], [[Autonomous weapons]], [[Deepfake]], [[Wealth inequality]], [[Consciousness]], [[Work-life balance]], [[Intuition]], [[Geopolitics]]
+[[Creativity]], [[Universal basic income]], [[Artificial intelligence]], [[Singularity]], [[Prisoner's dilemma]], [[AGI]], [[Human connection]], [[Autonomous weapons]], [[Authenticity]], [[Deepfake]], [[Work-life balance]], [[Wealth inequality]], [[Intuition]], [[Consciousness]], [[Compound interest]]

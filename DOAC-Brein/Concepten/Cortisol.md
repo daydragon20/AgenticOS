@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 34
+afleveringen: 36
 ---
 # Cortisol
 
-*Komt voor in 34 aflevering(en).*
+*Komt voor in 36 aflevering(en).*
 
 ## Hoe gasten het zien
 - Samen met noradrenaline schadelijk bij langdurig hoge niveaus. — [[0096 - How To Take Full Control Of Your Mind Prof. Steve Peters, The Chimp Parad]]
@@ -32,6 +32,8 @@ afleveringen: 34
 - Stresshormoon dat Szal als een dictator van het hormoonstelsel beschouwt; bij ongeveer 90% van haar geteste patiënten is het verstoord (te hoog, te laag, of beide op één dag). — [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]]
 - Kortdurend nuttig, maar langdurige cortisol ontregelt het metabolisme en vetopslag. — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]]
 - Stresshormoon dat 's ochtends piekt; wegduwen van pijn zou meer cortisol maken, ontspannen zou endorfines geven (de gast noemt dit zijn vermoeden). — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]]
+- Stresshormoon dat het ATP-verbruik van neuronen verhoogt en de oxytocinereceptor kan uitschakelen. — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]]
+- Stresshormoon dat bij vasten of stress ghreline en eetlust verhoogt en hormoonpulsen verstoort. — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]]
 - Een cortisolpiek bij training is normaal en nodig; wees niet bang voor normale pieken. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]]
 - Stresshormoon dat cellen als signaal van gevaar zien en dat energieverbruik verhoogt (in celexperiment +60%). — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]]
 - Bij koppels buiten de geboortecontext hing sterk gekoppelde cortisol samen met lagere huwelijkstevredenheid; stress is besmettelijk. — [[0609 - Testosterone Expert The Truth About DAD BOD & Why Women Find Fathers More]]
@@ -67,6 +69,9 @@ afleveringen: 34
 - **Laat bij hoog cortisol je testosteron niet los van je cortisol; pak eerst cortisol aan.** — Wie veel cortisol maakt, maakt minder testosteron. — [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]] `50:13`
 - **Pak chronische stress aan en bescherm je slaap.** — Chronische stress verlaagt immuniteit, ontregelt cortisol en slaap. — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]] `22:58`
 - **Begin met 10 minuten meditatie per dag, direct na het opstaan.** — Je start je dag goed, cortisol piekt 's ochtends, en 10 minuten is genoeg om te beginnen. Vergelijkt het met krachttraining. — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]] `1:28:07`
+- **Verlaag chronische stress.** — Stress maakt het moeilijk om slecht eten te laten staan en beschadigt je energiehuishouding. — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `59:47`
+- **Slaap meer en verminder chronische stress actief.** — Het lichaam bestrijdt ontsteking en insulineresistentie tijdens slaap; stress zet glucose vrij zonder dat je het verbrandt. — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]] `43:34`
+- **Eet ontbijt en vermijd nuchter trainen of vasten tot de middag als vrouw.** — Vasten verhoogt cortisol en ghreline, verstoort het circadiane ritme en de hormoonpulsen en leidt tot meer trek in koolhydraten en slechtere slaap. — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]] `45:36`
 - **Drink direct na het opstaan water.** — Scherpt de geest en verhoogt ochtendcortisol; vroege dagrituelen zorgen voor meer energie overdag en minder 's avonds. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `07:11`
 - **Beweeg in de eerste drie tot vier uur van je dag.** — Geeft een cortisolinflectie, energie en leert je klok anticiperen op training. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `24:46`
 - **Dim de lichten 's avonds en houd je slaapkamer donker.** — Fel licht verhoogt cortisol en onderdrukt melatonine; je wilt avondcortisol laag. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `1:38:52`
@@ -146,6 +151,10 @@ afleveringen: 34
 - Chronische stress verlaagt het immuunsysteem, verhoogt bloeddruk, put de bloedvaten uit en beschadigt DNA; een beetje stress is juist goed, maar aanhoudende stress laat de afweer inzakken. — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]] `22:58`
 - Langdurig cortisol door aanhoudende stress verstoort de hormonale huishouding van vet (vet maakt ongeveer 15 hormonen) en ontspoort het metabolisme. — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]] `1:28:13`
 - De gast vermoedt dat het chemisch werkt: wegduwen van pijn maakt veel cortisol aan, ontspannen laat endorfines opkomen, waardoor de pijn zelfs in een blij gevoel kan veranderen. ⚠️ — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]] `1:01:19`
+- Cortisol door stress, slaaptekort of glucocorticoïden laat neuronen sneller energie verbranden. Samen met lagere ATP-productie ontstaat een energiecrisis in de cel met brain fog, irritatie of zelfs depressie. — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `21:28`
+- Alles wat ROS genereert of ATP-verbruik verhoogt (stress, glucocorticoïden, koorts, auto-immuunziekte) is geassocieerd met meer Alzheimer. — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `23:33`
+- Je kunt niet liefhebben als je brein ontstoken is: ontsteking en cortisol zetten serotonine en oxytocine uit. Cortisol methyleert de oxytocinereceptor, waardoor je je niet veilig voelt, en dit kan epigenetisch al tijdens de zwangerschap meegegeven worden. ⚠️ — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `1:00:50`
+- Vasten tot de middag of nuchter trainen verstoort bij vrouwen het circadiane ritme en de hormoonpulsen: cortisol en ghreline stijgen, waarna ze later op de dag meer simpele koolhydraten eten, minder bewegen en slechter slapen. — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]] `45:36`
 - Een cortisolpiek bij training is normaal en nodig (sympathische drive); zonder cortisol sta je 's ochtends niet op. Vrees voor normale glucose- en cortisolpieken is onterecht. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `57:46`
 - In celexperimenten verhoogde een stresshormoon (cortisol-equivalent) het energieverbruik met 60%; in een lichaam wordt dat gebufferd maar de kost is er toch. ⚠️ — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]] `37:14`
 - Niet de stress maar je reactie erop kost energie. Een slechte e-mail wordt een verhaal in je hoofd, dan een cortisolreactie, dan meer verbruik in mitochondria. De sleutel om dat te onderbreken is bewustzijn (interoceptie). — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]] `42:59`
@@ -173,4 +182,4 @@ afleveringen: 34
 - **Resonantieademhaling voor cortisol**: Adem 5 seconden in → Adem 7 seconden uit → Houd zes ademhalingen per minuut aan → Doe dit 10 tot 20 minuten — [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]] `38:38`
 
 ## Verwant
-[[Sleep]], [[Insulin resistance]], [[Dopamine]], [[Intermittent fasting]], [[Circadian rhythm]], [[Anxiety]], [[Ketogenic diet]], [[Loneliness]], [[Stress]], [[Trauma]], [[Exercise]], [[Gratitude]], [[Addiction]], [[Alcohol]], [[Purpose]]
+[[Sleep]], [[Insulin resistance]], [[Dopamine]], [[Intermittent fasting]], [[Circadian rhythm]], [[Ketogenic diet]], [[Loneliness]], [[Anxiety]], [[Stress]], [[Exercise]], [[Addiction]], [[Trauma]], [[Oxytocin]], [[Omega-3]], [[Alcohol]]

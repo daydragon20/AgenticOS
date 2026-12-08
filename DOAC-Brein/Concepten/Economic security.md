@@ -21,4 +21,4 @@ afleveringen: 1
 - Huwelijk en paarvorming worden een luxeartikel: gecorreleerd aan welvaart, omdat middeninkomen en arme mannen online niet als bruikbare partners gezien worden en in het echt minder kansen hebben op chemie. ⚠️ — [[0190 - The Number One Reason This Generation Is Struggling Scott Galloway]] `27:35`
 
 ## Verwant
-[[Grit]], [[Gratitude]], [[Dating]], [[Mental health]], [[Longevity]], [[Relationships]], [[Online dating]], [[Social skills]], [[Gender gap in education]], [[Humility]], [[Social media]], [[Data visualization]], [[Entrepreneurship]], [[National service]], [[Kindness]]
+[[Dopamine]], [[Generation Z]], [[Luck]], [[Depression]], [[Company culture]], [[Gratitude]], [[Gender gap in education]], [[Partner choice]], [[Leadership]], [[Social skills]], [[Innovation]], [[Mentorship]], [[Loneliness]], [[National service]], [[Grit]]

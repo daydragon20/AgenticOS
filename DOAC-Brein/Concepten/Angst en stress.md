@@ -16,4 +16,4 @@ afleveringen: 1
 - Hij vergelijkt de zwaarste periodes met glas kauwen en in de afgrond staren; hij zou het misschien niet begonnen zijn als hij had geweten dat het jaren zo hard zou zijn zonder succes. Het gevoel is dat het bedrijf in je hoofd leeft en je niet kunt ontsnappen. — [[0088 - Deliveroo Founder - From £0 to £5 Billion Will Shu]] `49:04`
 
 ## Verwant
-[[Ambitie]], [[Schaal en cultuur]], [[Focus]], [[Emotionele connectie met eten]], [[Dogfooding]], [[Geld en geluk]], [[Identiteit en werk]], [[Relaties]], [[Product-market fit]], [[Timing]], [[Marktpenetratie]], [[Bootstrapping]], [[Gig economy]], [[Veerkracht]], [[Eenzaamheid]]
+[[Rider welzijn]], [[Identiteit en werk]], [[Beursgang]], [[Ontslag]], [[Onzekerheid]], [[Ambitie]], [[Veerkracht]], [[Geld en geluk]], [[Concurrentie]], [[Rust nemen]], [[Marketing]], [[Emotieregulatie]], [[Dogfooding]], [[Relaties]], [[Verantwoordelijkheid]]

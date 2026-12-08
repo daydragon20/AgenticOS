@@ -16,4 +16,4 @@ afleveringen: 1
 - Naast wie, wat, waar en wanneer maken visuele, auditieve, kinesthetische en geurdetails (VAKS) en dialoog van rapporteren een herbeleving. — [[0449 - The Public Speaking Expert This Speaking Mistake Makes People Ignore You!]] `44:20`
 
 ## Verwant
-[[Pitch variety]], [[Rapport]], [[Pause]], [[Accent]], [[Small talk]], [[Storytelling]], [[Public speaking]], [[Mirroring]], [[Identity]], [[Rate of speech]], [[Neutral ears]], [[Volume]], [[Nervousness]], [[Communication skills]], [[Proxemics]]
+[[Yes and technique]], [[Storytelling]], [[Filler words]], [[Small talk]], [[Volume]], [[Pause]], [[Record and review]], [[Tonality]], [[Proxemics]], [[Rate of speech]], [[Rapport]], [[Introversion]], [[Accent]], [[Vocal foundations]], [[Public speaking]]

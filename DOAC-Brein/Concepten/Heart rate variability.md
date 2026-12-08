@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 12
+afleveringen: 14
 ---
 # Heart rate variability
 
-*Komt voor in 12 aflevering(en).*
+*Komt voor in 14 aflevering(en).*
 
 ## Hoe gasten het zien
 - De wisselende tijd tussen opeenvolgende hartslagen; een teken dat het lichaam zich goed kan reguleren en een venster op het autonome zenuwstelsel. Whoop gebruikt het voor herstel (Recovery) en slaap. — [[0189 - Whoop Founder How I Built A $3.6 BILLION Company & BEAT Apple! Will Ahmed]]
@@ -18,6 +18,8 @@ afleveringen: 12
 - Maat voor stressrespons; steeg sterk bij tijd in de natuur. — [[0341 - The Longevity Expert The Truth About Ozempic, The Magic Weight Loss Drug]]
 - HRV daalt volgens de gast ongeveer drie punten per drankje (uit het hoofd). — [[0440 - Behavioural Psychologist We're Not Having Enough Sex! Fat Makes You Attra]]
 - Variatie tussen hartslagen als maat voor het evenwicht tussen sympathisch en parasympathisch zenuwstelsel. — [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]]
+- Maat voor hart- en mentale gezondheid; verbetert met trage uitademing. — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]]
+- Variatie in hartslag per ademhaling; lage HRV wijst op slecht werkende nervus vagus. — [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]]
 - Variatie in hartslag door vertraging bij uitademing; deliberate uitademingen kunnen HRV verhogen. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]]
 
 ## Advies
@@ -34,6 +36,7 @@ afleveringen: 12
 - **Beheer stress met meditatie, binaurale beats en vooral ontspanning in de natuur.** — Natuur herstelt hartslagvariabiliteit en zenuwstelsel ('nature deficit disorder'). — [[0341 - The Longevity Expert The Truth About Ozempic, The Magic Weight Loss Drug]] `01:24:15`
 - **Slaap voldoende en volg je slaapmetrics.** — Slechts ± 2% heeft het kortslaapgen; slechte slaap verhoogt insuline, cortisol en trek in koolhydraten. — [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]] `1:50:36`
 - **Stop met alcohol of beperk het om je HRV te verbeteren.** — Het zien van je eigen data motiveert blijvende gedragsverandering. — [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]] `1:52:18`
+- **Doe de 15-seconden-ademhaling bij stress of paniek.** — Verhoogt de parasympathische tonus en hartslagvariabiliteit en kalmeert direct. — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]] `1:03:54`
 - **Rust na late training af met lange uitademing en een warme douche.** — Cortisol daalt en je kerntemperatuur zakt, wat helpt slapen. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `27:22`
 - **Gebruik de fysiologische zucht om snel stress te verlagen.** — Direct lagere hartslag en stress; was het meest effectief in de studie. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `49:01`
 
@@ -67,6 +70,8 @@ afleveringen: 12
 - Elk alcoholisch drankje verhoogt de rusthartslag met ongeveer 1 tot 1,5 slag en verlaagt de HRV met ongeveer 3 punten, lineair tot minstens tien drankjes. Het effect is kleiner op dagen met weinig beweging. Mogelijke verklaring: hydratatie of dubbele stress. ⚠️ — [[0440 - Behavioural Psychologist We're Not Having Enough Sex! Fat Makes You Attra]] `1:42:06`
 - Alcohol verlaagt HRV niet alleen die nacht maar zeven tot negen nachten; zien van de data op een wearable is een krachtige motivator voor gedragsverandering. ⚠️ — [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]] `1:52:18`
 - Grounding (blote voeten in zee, beek of zand), reizen naar plekken met levendigheid en psychedelica verhogen volgens haar eigen ervaring haar HRV. ⚠️ — [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]] `1:52:57`
+- Een trage uitademing (twee keer zo lang uit als in) verhoogt de parasympathische tonus, verbetert hartslagvariabiliteit en kalmeert vrijwel direct, zodat je bij paniek geen Xanax nodig hebt. — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]] `1:03:54`
+- De nervus vagus loopt vooral naar de darm; herstel van de darm verbetert de hartslagvariabiliteit en zorgt dat het lichaam na stress kan herstellen. — [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]] `01:25:57`
 - In een eigen Stanford-studie (Spiegel, Balaban, Cell Reports) met ongeveer 100 mensen verbeterde 5 minuten per dag de stemming en verlaagde de fysiologische sigh het meest van meditatie, box breathing en cyclische hyperventilatie; één sigh vertraagt direct de hartslag. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `49:01`
 - HRV omhoog door deliberate uitademingen overdag; cyclische hyperventilatie geeft veel adrenaline maar weinig cortisol. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `53:44`
 
@@ -74,6 +79,7 @@ afleveringen: 12
 - **Ademritme afstemmen op lengte en CO2-tolerantie**: Standaard: 5 tot 6 seconden in en 5 tot 6 uit. → Lange mensen (vanaf 6 ft 1): ongeveer 8 seconden in en uit. → Kinderen: start bij 3 in en 3 uit. → Mensen met paniek of lage CO2-tolerantie: start bij 2 in en 2 uit, bouw op naar 3 en 4. → Bepaal je ideale ritme in real time met HRV op een wearable. — [[0279 - The Breathing Expert Breathing Through Your Mouth Can Cause ADHD, Diabete]] `1:41:12`
 - **15-seconden-adem**: Adem 8 seconden in. → Houd 1,5 seconde vast. → Adem 4 seconden uit. → Houd 1,5 seconde vast. → Herhaal vier keer. — [[0294 - The ADHD Doctor “I’ve Scanned 250,000 Brains” You (Steven Bartlett) Have]] `1:17:42`
 - **Gepolariseerd trainingsprotocol voor HRV**: 2-3 keer per week zone 5 (maximale inspanning). → 200-300 minuten per week zone 2 (~60% max. hartslag). → Krachttraining enkele keren per week. → Breek zittijd elk half uur tot uur met 5 minuten bewegen. — [[0313 - The Fitness Scientist Even A Little Alcohol Is Hurting Your Health!, Late]] `1:27:05`
+- **15-seconden-ademhaling**: Adem 4 seconden diep in met je buik (diafragmatisch). → Houd 1,5 seconde vast. → Pauzeer kort en adem 8 seconden uit. → Houd 1,5 seconde vast en herhaal; uitademing is twee keer zo lang als inademing. — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]] `1:03:54`
 
 ## Verwant
-[[Sleep]], [[Longevity]], [[Alcohol]], [[Stress]], [[Intermittent fasting]], [[Cortisol]], [[Gratitude]], [[Meditation]], [[Vitamin D]], [[Happiness]], [[Caffeine]], [[Circadian rhythm]], [[Protein]], [[Exercise]], [[Breathwork]]
+[[Sleep]], [[Longevity]], [[Alcohol]], [[Intermittent fasting]], [[Exercise]], [[Stress]], [[Cortisol]], [[Caffeine]], [[Dopamine]], [[Gratitude]], [[Meditation]], [[Depression]], [[Vitamin D]], [[Loneliness]], [[Happiness]]

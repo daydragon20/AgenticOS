@@ -19,4 +19,4 @@ afleveringen: 2
 - **Trataka kaarsvlammeditatie**: Kijk 60 tot 300 seconden naar een kaarsvlam zonder te knipperen → Sluit je ogen → Concentreer op het nabeeld van de vlam — [[0491 - Dr K (Bad Habit Addiction Doctor) The Truth About Dopamine, Addiction, Po]] `1:34:57`
 
 ## Verwant
-[[Pornography addiction]], [[Addiction]], [[Emotional regulation]], [[Meditation]], [[Loneliness]], [[Dopamine]], [[Introspection]], [[25% rule]], [[Thwarted belongingness]], [[Mental health]], [[Frontal lobe]], [[Impulse control]], [[Cognitive distortion]], [[Motivational interviewing]], [[Ambivalence]]
+[[Dopamine]], [[Pornography addiction]], [[Emotional regulation]], [[Meditation]], [[Loneliness]], [[Addiction]], [[Anger]], [[Impulse control]], [[Acceptance]], [[Meaning]], [[Trauma]], [[Thwarted belongingness]], [[ADHD]], [[Cognitive distortion]], [[Motivational interviewing]]

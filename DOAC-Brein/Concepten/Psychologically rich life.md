@@ -13,4 +13,4 @@ afleveringen: 1
 - Sharot veranderde haar mening: niet alleen geluk telt maar drie dingen: geluk, betekenis en een psychologisch rijk leven (variatie). Dit verklaart waarom we keuzes maken die niet gelukkig maken. — [[0211 - No.1 Neuroscientist Age 30 to 50 Will Be Your Unhappiest, Here's How To F]] `04:39`
 
 ## Verwant
-[[Gratitude]], [[Choice rationalization]], [[Common ground]], [[Behavioral design]], [[Optimism]], [[Parenthood]], [[Investing]], [[Risk]], [[Relationships]], [[U-shape of happiness]], [[Storytelling]], [[Hedonic adaptation]], [[Exploration vs exploitation]], [[Pygmalion effect]], [[Anticipation]]
+[[Hedonic adaptation]], [[Confirmation bias]], [[Parenthood]], [[Storytelling]], [[Choice rationalization]], [[Self-fulfilling prophecy]], [[Ageing]], [[Depression]], [[Meaning]], [[Divorce]], [[Emotional contagion]], [[Persuasion]], [[Gratitude]], [[Stereotype threat]], [[Exercise]]

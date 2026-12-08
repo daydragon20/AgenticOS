@@ -1,14 +1,16 @@
 ---
 type: concept
-afleveringen: 13
+afleveringen: 15
 ---
 # Geopolitics
 
-*Komt voor in 13 aflevering(en).*
+*Komt voor in 15 aflevering(en).*
 
 ## Hoe gasten het zien
 - Bustamante's visie: de VS blijft liefst de enige supermacht; machtsovergang met een 'near peer' maakt de wereld instabieler. — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]]
 - De machtsverhoudingen tussen Rusland, China, Iran en het Westen. — [[0409 - Mike Baker (Ex-CIA Spy) China Is Preparing & We're Not Paying Attention!]]
+- Staten die elkaar bespioneren; informatie als valuta. — [[0506 - Former CIA Spies The CIA Tried To Ban This Story! We're Leaving The US by]]
+- Internationaal conflict tussen grote machten, nu de VS en China met bondgenoten, dat het geldsysteem en de interne politiek beinvloedt. — [[0510 - Ray Dalio We’re Heading Into Very, Very Dark Times! America & The UK’s De]]
 - AI-race met China, oorlog met Iran en invloed van Israël als hoofdthema's van het gesprek. — [[0584 - EMERGENCY DEBATE The Economy Is About To Collapse! The 2026 AI Crisis Nob]]
 - De AI-wedloop tussen de VS en China, waarbij andere landen risico lopen derdewereldland te worden. — [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]]
 - Zijn uitleg van Iran, Hormuz, het akkoord en de verhouding VS-Israël vanuit zijn insiderpositie. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]]
@@ -48,6 +50,18 @@ afleveringen: 13
 - Iran heeft aanslagplannen op Trump en andere Amerikaanse functionarissen (genoemd: Pompeo, Milley, Esper, Hook) uit wraak voor de dood van Soleimani, en bouwde een netwerk van proxies dat Israel wil vernietigen. — [[0409 - Mike Baker (Ex-CIA Spy) China Is Preparing & We're Not Paying Attention!]] `01:06:28`
 - Poetin valt aan wanneer hij denkt te weten wat de reactie wordt: Krim onder Obama, invasie onder Biden. ⚠️ — [[0409 - Mike Baker (Ex-CIA Spy) China Is Preparing & We're Not Paying Attention!]] `01:44:11`
 - AI is een hulpmiddel: net als radio die niet door televisie verdween. Zijn grootste zorg is oorlogsvoering; het land met de beste AI, datacenters en chips wint de oorlogen van de toekomst (drones en robots). ⚠️ — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `01:26:56`
+- De CIA is volgens de gasten moreel ambivalent over de methoden; het doel is Amerikanen veilig houden. — [[0506 - Former CIA Spies The CIA Tried To Ban This Story! We're Leaving The US by]] `06:09`
+- Het shadow cell-model kopieerde de structuur van terreurcellen, omdat alleen de VS 20 jaar tegen terreur had gevochten en dat leren een concurrentievoordeel was tegen Rusland, China, Iran, Cuba en Noord-Korea. — [[0506 - Former CIA Spies The CIA Tried To Ban This Story! We're Leaving The US by]] `37:42`
+- Een nepbedrijf is makkelijk te starten (met een LLC voor ongeveer $127); inlichtingendiensten gebruiken commerciële fronts, en de CIA beheert ook echte bedrijven. Winst van zulke bedrijven vloeit in het 'black budget'. — [[0506 - Former CIA Spies The CIA Tried To Ban This Story! We're Leaving The US by]] `1:09:30`
+- TikTok is volgens de gast waarschijnlijk niet als spionagetool gestart; in China kan de staat een succesvol bedrijf overnemen. Westerse diensten benaderen volgens hem ook alle grote sociale netwerken en de meeste werken mee. ⚠️ — [[0506 - Former CIA Spies The CIA Tried To Ban This Story! We're Leaving The US by]] `1:12:06`
+- Wie vlucht moet betalen met informatie; Snowden zou naast het NSA-materiaal andere geheimen als valuta hebben meegenomen (volgens de gasten bijna zeker). ⚠️ — [[0506 - Former CIA Spies The CIA Tried To Ban This Story! We're Leaving The US by]] `1:19:21`
+- Epstein past volgens de gast in het profiel van een reporting asset, maar bewijs is er niet; de meest waarschijnlijke uitkomst is volgens hem een betaalde klus in de gevangenis. Het blijft speculatie. ⚠️ — [[0506 - Former CIA Spies The CIA Tried To Ban This Story! We're Leaving The US by]] `1:24:32`
+- De gast stelt dat een zwaarder wordende uitvoerende macht blijft en dat huidige beleidskeuzes (Medicaid/Medicare, USAID, harde macht) risicovol zijn. ⚠️ — [[0506 - Former CIA Spies The CIA Tried To Ban This Story! We're Leaving The US by]] `2:15:06`
+- Na een grote oorlog bepalen de winnaars de wereldorde. Die duurt tot een opkomende macht de bestaande uitdaagt, wat gepaard gaat met het afbrokkelen van de monetaire, politieke en geopolitieke orde tegelijk. — [[0510 - Ray Dalio We’re Heading Into Very, Very Dark Times! America & The UK’s De]] `08:19`
+- Droogtes, overstromingen en pandemieen hebben in de geschiedenis meer mensen gedood dan oorlogen. Uitvindingen verhogen het inkomen per hoofd en de levensstandaard. — [[0510 - Ray Dalio We’re Heading Into Very, Very Dark Times! America & The UK’s De]] `09:21`
+- Landen zijn niet gelijk in dezelfde crisis: ze verschillen in schuldniveau, de bereidheid van anderen om hun schuld te houden, middelen en macht, en of ze in een oorlog verwikkeld zijn. — [[0510 - Ray Dalio We’re Heading Into Very, Very Dark Times! America & The UK’s De]] `10:54`
+- Ook voor de VS ziet Dalio dezelfde problemen: schuldprobleem, harde interne strijd tussen links en rechts met risico voor de democratie, leiderschap in het grootmachtenconflict met China en technologiewedloop. — [[0510 - Ray Dalio We’re Heading Into Very, Very Dark Times! America & The UK’s De]] `12:56`
+- Geen van beide kanten (VS of China) wordt de komende lange tijd duidelijk dominant. De snelste weg erheen is oorlog, wat gevaarlijk is; wederzijds verzekerde vernietiging kan oorlog tegenhouden zoals bij de Sovjet-Unie. — [[0510 - Ray Dalio We’re Heading Into Very, Very Dark Times! America & The UK’s De]] `27:36`
 - O'Leary: oorlog wordt in de toekomst met AI gevoerd en het land met de beste AI wint; daarom moet de VS de compute-race met China winnen, niet stoppen. ⚠️ — [[0584 - EMERGENCY DEBATE The Economy Is About To Collapse! The 2026 AI Crisis Nob]] `13:29`
 - O'Leary: China bouwde in 19 maanden 400 gigawatt kolenstroom en kan daardoor snel datacenters neerzetten; in de VS blokkeren vergunningen en lokaal verzet nieuwe stroom. ⚠️ — [[0584 - EMERGENCY DEBATE The Economy Is About To Collapse! The 2026 AI Crisis Nob]] `14:02`
 - Uygur ziet in 2028 een dubbele crisis: werkloosheid door AI en gevolgen van de oorlog. Zijn enige hoop is het verkiezen van een slimme, voorbereide leider. ⚠️ — [[0584 - EMERGENCY DEBATE The Economy Is About To Collapse! The 2026 AI Crisis Nob]] `25:31`
@@ -104,4 +118,4 @@ afleveringen: 13
 - Het goede gesprek is niet 'hoe lossen we alle problemen op', maar 'kunnen we het gevaar erkennen en onze vijandschap begraven', zoals Egypte en Israel (een koude, maar echte vrede). — [[0623 - Are We Living In A Managed Reality The Truth About AI, Iran & Human Extin]] `1:47:41`
 
 ## Verwant
-[[Artificial intelligence]], [[Entrepreneurship]], [[Universal basic income]], [[Parenting]], [[Leadership]], [[Unemployment]], [[Active listening]], [[Work-life balance]], [[Decision making]], [[Happiness]], [[Capitalism]], [[Strait of Hormuz]], [[Transhumanism]], [[Mutually assured destruction]], [[Existential risk]]
+[[Artificial intelligence]], [[Entrepreneurship]], [[Universal basic income]], [[Parenting]], [[Leadership]], [[Hiring]], [[Unemployment]], [[Trust]], [[Work-life balance]], [[Active listening]], [[Decision making]], [[Leverage]], [[Diversification]], [[Happiness]], [[Strait of Hormuz]]

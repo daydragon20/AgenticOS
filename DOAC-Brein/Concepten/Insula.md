@@ -15,4 +15,4 @@ afleveringen: 1
 - Traumatische mensen schakelen lichaamsgevoel uit als verdediging tegen overweldigende lichamelijke sensaties; ze zijn tegelijk geagiteerd en verdoofd. Er is geen gouden middenweg. — [[0420 - The Body Trauma Expert Medicating Kids Can Harm Brain Development! Eye Mo]] `1:06:02`
 
 ## Verwant
-[[Strength training]], [[Psychodrama]], [[Mirror neuron]], [[ADHD]], [[Dorsolateral prefrontal cortex]], [[MDMA]], [[Somatic therapy]], [[Amygdala]], [[Body awareness]], [[Psychedelic therapy]], [[Community]], [[Trauma]], [[Parenting]], [[Neurofeedback]], [[Medication]]
+[[Synchrony]], [[Dopamine]], [[Strength training]], [[Dorsolateral prefrontal cortex]], [[Neurofeedback]], [[Body awareness]], [[Trauma]], [[EMDR]], [[Attachment]], [[Creativiteit]], [[ADHD]], [[Somatic therapy]], [[Psychodrama]], [[Loneliness]], [[Amygdala]]

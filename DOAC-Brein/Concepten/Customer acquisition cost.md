@@ -29,4 +29,4 @@ afleveringen: 2
 - **Papieren validatiehack (kledingdelen)**: Pak papier, stift en tape. → Schrijf 'Wil je mijn kleren lenen? Klop' op het papier. → Plak het aan de buitenkant van je kamerdeur. → Kijk in 24 uur of er iemand klopt (eerste principe). → Als mensen komen: let op pasvorm, stijl, en of ze iets willen lenen. → Let op wat er gebeurt als kleding vuil of kapot terugkomt en wat stomerij kost. → Doe alles handmatig met kaartjes, niet schaalbaar, om acquisitiekosten, lifetime value en doelgroep te leren. — [[0372 - Former Netflix CEO “They're Lying To You About Hard Work!” Building a $27]] `21:24`
 
 ## Verwant
-[[Work-life balance]], [[Creativity]], [[Market research]], [[Personalization]], [[Retail]], [[Philanthropy]], [[Focus]], [[Investing]], [[Customer retention]], [[Humility]], [[Public speaking]], [[Self-delusion]], [[Exit]], [[Identity]], [[Sales]]
+[[Creativity]], [[Work-life balance]], [[Product focus]], [[Self-delusion]], [[Money and happiness]], [[Sales]], [[Hustle culture]], [[Career]], [[Persuasion]], [[Delegation]], [[Fear of failure]], [[Margin]], [[Leadership]], [[Hypothesis testing]], [[Investing]]

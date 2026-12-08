@@ -15,4 +15,4 @@ afleveringen: 1
 - Iran wil niet alleen Hormuz maar een 'veiligheidsboog' van de Middellandse Zee tot de Rode Zee, zodat omleidingspijplijnen via Syrië of de Rode Zee ook bedreigd kunnen worden (via Hezbollah en de Houthi's). — [[0600 - URGENT UPDATE - Iran War Expert 70% Chance US Sends Troops To Iran THIS W]] `12:24`
 
 ## Verwant
-[[Suicide terrorism]], [[Escalation trap]], [[Asymmetric warfare]], [[War powers]], [[Military occupation]], [[Refining capacity]], [[Air power]], [[Geopolitics]], [[Strategic Petroleum Reserve]], [[Oil supply shock]], [[Domestic political violence]], [[Strait of Hormuz]], [[Midterm elections]], [[Balance of power]]
+[[War powers]], [[Strait of Hormuz]], [[Strategic Petroleum Reserve]], [[Suicide terrorism]], [[Balance of power]], [[Refining capacity]], [[Air power]], [[Military occupation]], [[Escalation trap]], [[Geopolitics]], [[Domestic political violence]], [[Asymmetric warfare]], [[Oil supply shock]], [[Midterm elections]]

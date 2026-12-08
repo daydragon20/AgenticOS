@@ -19,4 +19,4 @@ afleveringen: 1
 - De maan en Jupiter fungeren als bodyguards van de aarde die inslagen opvangen; de maan zorgt ook voor getijden die waarschijnlijk nodig waren om leven van de oceaan naar land te krijgen. — [[0411 - Brian Keating I’m Spending $200 Million To Explore Why We Exist! How God]] `1:19:00`
 
 ## Verwant
-[[Scientific method]], [[Correlation vs causation]], [[Gratitude]], [[Meaning of life]], [[Agnosticism]], [[Big Bang]], [[Astrology]], [[Cosmic inflation]], [[Faith]], [[Imposter syndrome]], [[Experimentation]], [[Simulation hypothesis]], [[Parenting]], [[Panspermia]], [[Prayer]]
+[[Correlation vs causation]], [[Connection]], [[Experimentation]], [[Scientific method]], [[Gratitude]], [[Panspermia]], [[Cosmic inflation]], [[Ambiguity tolerance]], [[Prayer]], [[Infinite game]], [[Redshift]], [[Parenting]], [[Astrology]], [[Big Bang]], [[Faith]]

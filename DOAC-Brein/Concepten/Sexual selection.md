@@ -24,4 +24,4 @@ afleveringen: 2
 - De relatief grote testikels van de mens (groter dan van gorilla's) wijzen er volgens de gast op dat voorouders vooral monogaam waren maar ook af en toe vreemdgingen. Dat is geen goedkeuring, 'natuurlijk' betekent niet goed. ⚠️ — [[0440 - Behavioural Psychologist We're Not Having Enough Sex! Fat Makes You Attra]] `1:20:53`
 
 ## Verwant
-[[Evolutionary psychology]], [[Happiness]], [[Social connection]], [[Pornography addiction]], [[Scientific method]], [[Paternity uncertainty]], [[Empathy]], [[Inclusive fitness]], [[Self-control]], [[Parental investment]], [[Kin selection]], [[Mismatch hypothesis]], [[Compensatory choice]], [[Monogamy]], [[Mate value]]
+[[Social connection]], [[Evolutionary psychology]], [[Happiness]], [[Overconfidence bias]], [[Monogamy]], [[Humor]], [[Creativity]], [[Parental investment]], [[Pornography addiction]], [[Deontological ethics]], [[Equality of outcome]], [[Inclusive fitness]], [[Compensatory choice]], [[Scientific method]], [[Purpose and meaning]]

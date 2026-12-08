@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 11
+afleveringen: 13
 ---
 # Hormone replacement therapy
 
-*Komt voor in 11 aflevering(en).*
+*Komt voor in 13 aflevering(en).*
 
 ## Hoe gasten het zien
 - HRT kan oestrogeen, progesteron en testosteron omvatten; zij voelde zich er weer zichzelf door. — [[0191 - Gabby Logan Opens Up About Her Heartbreaking Past]]
@@ -17,6 +17,8 @@ afleveringen: 11
 - HRT/MHT: vermindert veel symptomen en heeft mogelijk gunstige effecten op bloeddruk, cholesterol en buikvet; niet voor iedereen. — [[0432 - Leading Nutritional Scientist Seed Oils Are Not Bad For You! Eating This]]
 - Estrogeen, progesteron en testosteron die Szal bepleit als onderdeel van de aanpak, omdat volgens haar veel vrouwen die niet krijgen. — [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]]
 - Testosteron en oestrogeen activeren NO-productie, zolang het enzym functioneel is. — [[0461 - The Silenced Scientist The Cure For Alzheimer's Already Exists! Doctors A]]
+- HRT/TRT alleen bij symptomen en een trend over tijd, in overleg met een arts; eerst leefstijl. — [[0505 - Fat Burning Expert The Real Reason You Can’t Lose Weight! PCOS, Menopause]]
+- Estradiol (meestal pleister), progesteron en soms testosteron in lage doses; gezien als bouwsteen naast leefstijl. — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]]
 - Helpt bij slaap, stemming en opvliegers, maar gaat niet voor je trainen; combineren met leefstijl. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]]
 
 ## Advies
@@ -27,6 +29,8 @@ afleveringen: 11
 - **Kies bij stollingsrisico een niet-orale vorm van estrogeen.** — Omzeilt de lever en dus de verhoogde stollingsfactoren. — [[0308 - The No.1 Menopause Doctor They’re Lying To You About Menopause! Brand New]] `52:15`
 - **Overweeg hormoontherapie met je arts rond de overgang, niet jaren later.** — Dan zijn de receptoren nog actief en stabiliseert het de hormonen; later toedienen kan meer kwaad dan goed doen. — [[0359 - The Menopause Doctor This Diet Delays Menopause! They're Lying To You Abo]] `48:00`
 - **Bespreek HRT met een arts als je overgangsklachten hebt.** — Bewijs voor symptoomverlichting is sterk; mogelijk gunstig voor bloeddruk, cholesterol en buikvet. — [[0432 - Leading Nutritional Scientist Seed Oils Are Not Bad For You! Eating This]] `1:51:40`
+- **Beslis over HRT of testosteron pas bij symptomen en op basis van een trend.** — Een enkele test kan misleidend zijn en leefstijl herstelt vaak waarden. — [[0505 - Fat Burning Expert The Real Reason You Can’t Lose Weight! PCOS, Menopause]] `39:31`
+- **Begin vroeg met preventie in perimenopauze (35 tot 45): lage dosis estrogeen overwegen, krachttraining, eiwit, slaap.** — Dit is het venster voor preventie van botverlies, spierverlies, hart en brein. — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]] `3:15:24`
 
 ## Inzichten
 - Menopauze kan vrouwen met topcarrières doen stoppen door angst, lage eigenwaarde en hersenmist. Een hedgefondsvriendin nam testosteron om haar baan niet kwijt te raken; vrouwen hebben testosteron nodig dat daalt in de midlife. ⚠️ — [[0191 - Gabby Logan Opens Up About Her Heartbreaking Past]] `56:08`
@@ -53,10 +57,18 @@ afleveringen: 11
 - Naar eigen zeggen krijgt 73-75% van de vrouwen niet de behandeling voor perimenopauze en menopauze die ze verdient, zoals hormoontherapie. Daarnaast zijn krachttraining, cardio en voeding nodig om glucose af te voeren (input-outputvergelijking). ⚠️ — [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]] `56:00`
 - Veel menopauzeklachten zijn volgens Szal vermijdbaar met vroege hormoontherapie en leefstijl; artsen zeggen vaak alleen 'u wordt ouder' of schrijven de pil voor, wat ze niet de juiste oplossing vindt. ⚠️ — [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]] `1:15:20`
 - NO en hormonen zijn tweerichtingsverkeer: testosteron (mannen) en oestrogeen (vrouwen) activeren NO-productie; dat zou de cardioprotectie van hormoontherapie verklaren zolang het NO-enzym functioneel is. ⚠️ — [[0461 - The Silenced Scientist The Cure For Alzheimer's Already Exists! Doctors A]] `1:01:42`
+- HRT is een individuele beslissing met een arts: er moeten symptomen zijn die de kwaliteit van leven verstoren, en je beslist niet op een enkele labtest maar op een trend over 6-12 maanden. Veel mannen met 'lage testosteron' herstellen na meer slaap, betere voeding en meer spier. — [[0505 - Fat Burning Expert The Real Reason You Can’t Lose Weight! PCOS, Menopause]] `38:29`
+- Het midden van de overgang is het gevaarlijkst voor de geestelijke gezondheid: +40% mentale klachten en een verdubbeling van SSRI-recepten tijdens de transitie; vroeg in perimenopauze werken hormonen volgens de panelleden beter dan een SSRI, na de menopauze niet meer. ⚠️ — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]] `2:58:48`
+- Een lage dosis estradiol via pleister geeft stabiliteit zonder de eisprong te onderdrukken en kan de chaotische schommelingen dempen; menopauze definiëren op 12 maanden zonder menstruatie laat vrouwen onnodig lijden. — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]] `3:01:22`
+- Hormoontherapie vertraagt de veranderingen maar stopt ze niet; leefstijl (eiwit, krachttraining, cardio, stressreductie, slaap) blijft nodig voor spieren, bot en brein. — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]] `3:04:28`
+- Slechts ± 4% van de in aanmerking komende vrouwen gebruikt FDA-goedgekeurde hormoontherapie (VS, 2023). ⚠️ — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]] `3:16:26`
+- Vaginaal estrogeen in lage dosis is niet systemisch, beïnvloedt het borstkankerrisico niet, helpt tegen chronische urineweginfecties en tegen verzakking en is op elke leeftijd bruikbaar. — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]] `3:27:24`
+- Testosteron bij vrouwen kan verlangen, initiatief en vermoedelijk spier- en botbehoud verbeteren; vrouwen met van nature hogere testosteron hebben minder broosheid op latere leeftijd. ⚠️ — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]] `3:21:41`
 - Medicijnen, ook hormoontherapie, worden vaak met voordelen gekoppeld en bijwerkingen ontkend; hormonen helpen slaap, stemming en opvliegers maar gaan niet voor je trainen of grenzen stellen. Combineer menopauzale hormoontherapie met leefstijl. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `1:22:07`
 
 ## Protocollen
 - **Eerste bezoek menopauzearts**: Vertel je verhaal → Bloedonderzoek: hormonen (bij twijfel of hysterectomie), schildklier, vitamine D, bloedbeeld, elektrolyten → Start direct met behandeling → Bespreek seksueel welzijn: relatie, opwinding, orgasme, verlangen → Overweeg testosteron of goedgekeurde middelen (Addyi, Vyleesi) bij verminderd verlangen — [[0308 - The No.1 Menopause Doctor They’re Lying To You About Menopause! Brand New]] `54:49`
+- **Hormoonsteun in de overgang (voorbeeld van Vonda Wright)**: Estradiol via een pleister (twee keer per week) → Extra half milligram oraal estradiol 's nachts als pleisterabsorptie laag is → Orale micronized progesteron wegens baarmoeder → Testosteron in lage dosis (gel) → Combineer met krachttraining, cardio, eiwit en slaap — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]] `3:18:33`
 
 ## Verwant
-[[Menopause]], [[Estrogen]], [[Insulin resistance]], [[Sleep]], [[Testosterone]], [[Vitamin D]], [[Intermittent fasting]], [[Perimenopause]], [[Communication]], [[Trauma]], [[Alcohol]], [[Muscle mass]], [[Cortisol]], [[Dopamine]], [[Strength training]]
+[[Menopause]], [[Insulin resistance]], [[Estrogen]], [[Sleep]], [[Testosterone]], [[Perimenopause]], [[Intermittent fasting]], [[Vitamin D]], [[Cortisol]], [[Protein]], [[Alcohol]], [[Trauma]], [[Communication]], [[Happiness]], [[Menstrual cycle]]

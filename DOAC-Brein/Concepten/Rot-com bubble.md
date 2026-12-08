@@ -13,4 +13,4 @@ afleveringen: 1
 - De rot-com bubble: Big Tech heeft geen hypergroei-ideeen meer en kocht GPU's zodat de markt dacht dat ze AI deden; het metaverse en NFT's waren vergelijkbaar maar geen beursgenoteerde speculatie. ⚠️ — [[0610 - The Man Who Calls BS On AI AI Is The World’s Greatest SCAM, And They All]] `01:46:04`
 
 ## Verwant
-[[AI bubble]], [[Open source]], [[Generative AI]], [[Relationships]], [[Circular financing]], [[Venture capital]], [[Dot-com bubble]], [[Job displacement]], [[Autonomous vehicle]], [[Agentic AI]], [[Hallucination]], [[Innovator's dilemma]], [[GPU]], [[Token]], [[Subsidized pricing]]
+[[Open source]], [[Job displacement]], [[Capital expenditure]], [[Critical thinking]], [[Hallucination]], [[Subsidized pricing]], [[GPU]], [[Circular financing]], [[Token]], [[Innovator's dilemma]], [[Agentic AI]], [[Dot-com bubble]], [[Venture capital]], [[Data center]], [[Autonomous vehicle]]

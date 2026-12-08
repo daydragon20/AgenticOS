@@ -23,4 +23,4 @@ afleveringen: 2
 - Perry: regeringen rond het jaar 2000 gebruikten vrouwen om het BBP op te krijgen; belastingstelsels straffen eenverdienergezinnen en subsidies bestaan alleen voor daycare, niet voor oppas of grootouder. Frances-White noemt dat onregelmatig kapitalisme, geen feminisme. — [[0485 - THE FEMINISM DEBATE Is Feminism Betraying Women The Hidden Risk Of Casual]] `1:19:10`
 
 ## Verwant
-[[Emotional regulation]], [[Attachment]], [[Broken record technique]], [[Empathy]], [[Performance pressure]], [[ADHD]], [[Stimulant medication]], [[Hippocampus]], [[Amygdala]], [[ACE]], [[Communication]], [[Primary attachment figure]], [[Sleep training]], [[Fatherhood]], [[Divorce]]
+[[Emotional regulation]], [[Attachment]], [[Primary attachment figure]], [[Fatherhood]], [[Depression]], [[Trauma]], [[Epigenetics]], [[ADHD]], [[Hippocampus]], [[Amygdala]], [[Serotonin transporter gene]], [[ACE]], [[Parenting]], [[Stimulant medication]], [[Anxiety]]

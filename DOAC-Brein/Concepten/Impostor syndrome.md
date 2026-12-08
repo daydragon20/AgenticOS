@@ -57,4 +57,4 @@ afleveringen: 11
 - **Imposter-gevoel doorbreken na een opmerking**: Merk op dat je het gevoel binnenlaat → Bedenk dat andermans mening subjectief is en over hen gaat → Herinner jezelf dat je het hebt verdiend → Pak je leven weer op — [[0126 - Israel Adesanya Becoming World Champion Was The Lowest Day Of My Life]] `17:34`
 
 ## Verwant
-[[Authenticity]], [[Resilience]], [[Gratitude]], [[Therapy]], [[Social media]], [[Anxiety]], [[Meditation]], [[Panic attack]], [[People pleasing]], [[Parenting]], [[Grief]], [[Depression]], [[Self-worth]], [[Happiness]], [[Vulnerability]]
+[[Authenticity]], [[Resilience]], [[Gratitude]], [[Social media]], [[Therapy]], [[Anxiety]], [[Meditation]], [[Panic attack]], [[Parenting]], [[People pleasing]], [[Grief]], [[Depression]], [[Self-worth]], [[Happiness]], [[Vulnerability]]

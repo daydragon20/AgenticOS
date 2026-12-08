@@ -1,0 +1,20 @@
+---
+type: concept
+afleveringen: 1
+---
+# Curcumin
+
+*Komt voor in 1 aflevering(en).*
+
+## Hoe gasten het zien
+- Wordt nauwelijks opgenomen (1-3%); de werking verloopt vooral via het microbioom. — [[0501 - No.1 Herbal Medicine Expert This Over The Counter Drug Is Quietly Killing]]
+
+## Advies
+- **Eet kurkuma in voeding, liefst met peper, en zorg voor een goed microbioom.** — Curcumine wordt zelf nauwelijks opgenomen; het microbioom zet het om. — [[0501 - No.1 Herbal Medicine Expert This Over The Counter Drug Is Quietly Killing]] `1:40:37`
+
+## Inzichten
+- Kurkuma/curcumine wordt maar voor 1-2% opgenomen (met peper 2-3%), omdat het in hoge dosis giftig zou zijn. De ontstekingsregulerende werking komt grotendeels van producten die het microbioom van curcumine maakt; antibiotica verminderen dit effect. ⚠️ — [[0501 - No.1 Herbal Medicine Expert This Over The Counter Drug Is Quietly Killing]] `1:40:37`
+- Preklinische studies (reageerbuis en dier) tonen alleen een mogelijk effect; Mills let vooral op menselijke studies, omdat een veelbelovende preklinische aanwijzing vaak toxisch of onwerkzaam blijkt bij mensen. — [[0501 - No.1 Herbal Medicine Expert This Over The Counter Drug Is Quietly Killing]] `1:44:49`
+
+## Verwant
+[[Herbal medicine]], [[Echinacea]], [[Neurovascular unit]], [[Garlic]], [[Cocoa]], [[Insulin resistance]], [[Ginger]], [[Acid reflux]], [[Rosemary]], [[Vitamin D]], [[Gut microbiome]], [[Chronic inflammation]], [[Probiotics]], [[Cholesterol]], [[Inflammation]]

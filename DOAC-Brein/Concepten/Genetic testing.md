@@ -13,4 +13,4 @@ afleveringen: 2
 - Microbioomtests en genetische consumententests zijn te voorlopig; we weten niet wat we met de uitkomst moeten doen. Alleen zinvol met een geneticus bij een specifieke aandoening. — [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]] `1:05:38`
 
 ## Verwant
-[[Sleep]], [[Longevity]], [[Carbohydrate]], [[Strength training]], [[Allostatic load]], [[Heart rate variability]], [[VO2 max]], [[Sympathetic nervous system]], [[Vitamin D]], [[First night effect]], [[Hidden stressors]], [[Nervous system]], [[Fall prevention]], [[Respiratory rate]], [[Circadian rhythm]]
+[[Longevity]], [[Sleep]], [[Nervous system]], [[Strength training]], [[Carbohydrate]], [[Reference range]], [[Assessment]], [[Blood glucose]], [[Testosterone]], [[First night effect]], [[SAID principle]], [[Sympathetic nervous system]], [[Grip strength]], [[Protein]], [[Bone health]]

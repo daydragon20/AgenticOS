@@ -1,15 +1,17 @@
 ---
 type: concept
-afleveringen: 2
+afleveringen: 3
 ---
 # Geluk & welzijn
 
-*Komt voor in 2 aflevering(en).*
+*Komt voor in 3 aflevering(en).*
 
 ## Hoe gasten het zien
 
 ## Advies
 - **Stop met liegen en stop met dingen doen waarvan je weet dat ze verkeerd zijn.** — Je komt dichter bij de waarheid en hebt de werkelijkheid aan je kant; leugens leiden tot ellende. — [[0301 - Doctor Jordan Peterson The NUMBER ONE Reason For Divorce! & The One Small]] `1:25:31`
+- **Leef elke dag alsof het je laatste is: doe interessante en impactvolle dingen en vermijd te lang dingen die je haat.** — Als je weinig tijd hebt, heb je geen tijd te verspillen; je leeft sowieso beter. — [[0508 - Roman Yampolskiy These Are The Only 5 Jobs That Will Remain In 2030 & Pro]] `55:58`
+- **Probeer informatie te filteren en concentreer je op wat je kunt veranderen.** — We zijn gebouwd voor een tribe van een dozijn mensen; wereldwijd leed is niet te dragen. — [[0508 - Roman Yampolskiy These Are The Only 5 Jobs That Will Remain In 2030 & Pro]] `1:18:31`
 
 ## Inzichten
 - Zijn mooiste voetbalmoment was niet een Champions League-winst maar het eerste contract op zijn zeventiende: een trainingspak en een gedekte tafel waarbij hij zijn moeder belde die van geluk huilde. — [[0105 - Patrice Evra Learning How To Cry Saved My Life]] `44:19`
@@ -19,4 +21,4 @@ afleveringen: 2
 - Het leven wordt spannender als je niet liegt: je hebt de realiteit aan je kant, en wie liegt, werkt de werkelijkheid tegen. — [[0301 - Doctor Jordan Peterson The NUMBER ONE Reason For Divorce! & The One Small]] `1:25:31`
 
 ## Verwant
-[[Conflict resolution]], [[Identity]], [[Active listening]], [[Trauma]], [[Mental health]], [[Addiction]], [[Toxic masculinity]], [[Vulnerability]], [[Safe space]], [[Football]], [[Self-care]], [[Forgiveness]], [[Fatherhood]], [[Sport & topprestatie]], [[Technologie & AI]]
+[[Trauma]], [[Identity]], [[Active listening]], [[Conflict resolution]], [[Religion]], [[Safe space]], [[Technologie & AI]], [[Self-care]], [[Vulnerability]], [[Child sexual abuse]], [[Emotional intelligence]], [[Pressure]], [[Relaties & liefde]], [[Leadership]], [[Forgiveness]]

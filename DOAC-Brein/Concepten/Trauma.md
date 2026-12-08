@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 93
+afleveringen: 94
 ---
 # Trauma
 
-*Komt voor in 93 aflevering(en).*
+*Komt voor in 94 aflevering(en).*
 
 ## Hoe gasten het zien
 - Een ingrijpende gebeurtenis die later door vergelijkbare situaties opnieuw lichamelijke angst oproept; volgens Steven is de vraag niet wat er mis is met je, maar wat je is overkomen. — [[0072 - Jack Maynard The Untold Story How Being Thrown Out The Jungle Changed My]]
@@ -457,6 +457,7 @@ afleveringen: 93
 - Bij pijn werkt het beter het verhaal te laten vallen en het gevoel te voelen; hoe meer hij in de eerste twee jaar van de retraite in het verhaal (waarom voel ik dit?) dook, hoe erger het werd. — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]] `53:31`
 - Onderdrukte pijn werkt als een vulkaan: de druk leidt tot een terugslag in de vorm van innerlijke, zelfgerichte woede (de 'duivelsstem'). — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]] `17:42`
 - Het gaat er meer om de gevoelens te vergeven die incidenten opwekten dan de mensen zelf; en lijden kan als 'compost' dienen voor mentale transformatie. — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]] `1:15:45`
+- Na COVID kreeg Hoffman hartproblemen: twee operaties, ER-bezoeken waarbij zijn hart herstart werd, en in 2021 een hartslag van 190 gedurende 30 uur waarna hij zijn vrouw gedag zei. Dat liet zijn gehechtheid aan zijn lichaam zien en haalde zijn ideeen uit de abstracte sfeer. — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]] `52:47`
 - Jiang stelt dat elk gebied dat vroeger buitenstaander was, ook in het Westen, kan lijden: Westerlingen leefden bevoorrecht en beschermd; wat zij op tv zagen (politiek geweld, chaos, polarisatie) komt naar eigen land. Volgens hem is het Amerikaanse imperium zo ingericht dat de eigen bevolking het leed niet voelt. ⚠️ — [[0615 - Professor Jiang Three Predictions On the Collapse of the World Order]] `25:43`
 - Jiang beweert dat 9/11 bedoeld was om de Amerikaanse bevolking te traumatiseren tot zelfdestructief geweld; de twintig jaar oorlogen daarna kostten volgens hem fiscaal, in prestige en door corruptie veel aan de VS. ⚠️ — [[0615 - Professor Jiang Three Predictions On the Collapse of the World Order]] `58:06`
 - Een tweede 9/11 zou volgens Jiang geen vliegtuigen zijn maar een aanval op de financiële infrastructuur, waarna bankrekeningen leeg zijn. Dat zou mensen traumatiseren, omdat ze gewend zijn aan vliegtuigaanslagen. Steven wijst erop dat dit moeilijk uit te voeren is. ⚠️ — [[0615 - Professor Jiang Three Predictions On the Collapse of the World Order]] `1:00:11`
@@ -473,4 +474,4 @@ afleveringen: 93
 - **Stappen van Szals eigen genezing**: Bewustzijn: meten van cortisol, glucose, insuline, HRV → Wat zegt de wetenschap voor deze meetwaarden → N=1-experimenten: proberen en meten → Trauma behandelen (psychedelic-assisted therapy, ademwerk) naast leefstijl — [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]] `19:49`
 
 ## Verwant
-[[Resilience]], [[Communication]], [[Parenting]], [[Addiction]], [[Purpose]], [[Happiness]], [[Anxiety]], [[Leadership]], [[Grief]], [[Therapy]], [[Sleep]], [[Self-awareness]], [[Mental health]], [[Relationships]], [[Vulnerability]]
+[[Resilience]], [[Communication]], [[Parenting]], [[Purpose]], [[Addiction]], [[Happiness]], [[Anxiety]], [[Leadership]], [[Grief]], [[Therapy]], [[Sleep]], [[Self-awareness]], [[Mental health]], [[Relationships]], [[Vulnerability]]

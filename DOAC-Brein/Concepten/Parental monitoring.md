@@ -22,4 +22,4 @@ afleveringen: 1
 - **Kind beschermen tegen online roofdieren**: Installeer monitoringsoftware (bijvoorbeeld Bark) op apparaten van jonge kinderen → Praat open over groepen en roofdieren die bestaan → Maak duidelijk dat het kind altijd de waarheid kan vertellen → Weet waar je kind is en blijf betrokken → Pak apparaten niet zomaar af om vertrouwen te behouden — [[0636 - The Hacker Who Hunts Predators Do These 3 Things Before You Get Hacked!]] `1:34:29`
 
 ## Verwant
-[[Two-factor authentication]], [[Mobile advertising ID]], [[Spyware]], [[Rolling code]], [[Identity theft]], [[Online grooming]], [[Credit freeze]], [[Data broker]], [[Zero-day exploit]], [[Faraday bag]], [[Digital footprint]], [[Artificial intelligence]], [[Internet of things]], [[Data breach]], [[Session cookie]]
+[[RFID]], [[Identity theft]], [[Captive portal]], [[Credit freeze]], [[Data broker]], [[Hardware security key]], [[Remote access trojan]], [[Data breach]], [[Faraday bag]], [[Rolling code]], [[Online grooming]], [[Digital footprint]], [[Two-factor authentication]], [[Cybersecurity]], [[Spyware]]

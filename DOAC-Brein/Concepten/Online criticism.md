@@ -22,4 +22,4 @@ afleveringen: 1
 - Aanvallen dwingen je je principes te scherpen. Je moet weten waar je lijn ligt; zolang je aan de juiste kant staat is negeren wat op internet staat de enige manier om op deze schaal niet gek te worden. — [[0441 - MrBeast If You Want To Be Liked, Don't Help People! I Lost Tens Of Millio]] `43:06`
 
 ## Verwant
-[[Mindset]], [[Reinvesting]], [[Philanthropy]], [[Mental health]], [[Family]], [[Gratitude]], [[Focus]], [[Virality]], [[Ethical sourcing]], [[Environment]], [[Sleep]], [[Longevity]], [[Relationships]], [[Productivity]], [[Entrepreneurship]]
+[[After-action review]], [[Productivity]], [[Purpose]], [[Experimentation]], [[Company culture]], [[Social impact]], [[Production]], [[Networking]], [[Gratitude]], [[Exercise]], [[Reinvesting]], [[Leadership]], [[Beast Games]], [[Ownership]], [[Environment]]

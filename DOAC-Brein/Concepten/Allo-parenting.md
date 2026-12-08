@@ -13,4 +13,4 @@ afleveringen: 1
 - Onze nakomelingen zijn de kwetsbaarste van alle zoogdieren, dus liefde en zorg waren verspreid over de gemeenschap (allo-ouderschap); het moderne kerngezin is mogelijk een slecht ontwerp. ⚠️ — [[0219 - The Happy Life Scientist How To FINALLY Beat Stress, Worry & Uncertainty!]] `43:26`
 
 ## Verwant
-[[Nature]], [[Gratitude]], [[Empathy]], [[Power]], [[Breathing]], [[Oxytocin]], [[Social class]], [[Monogamy]], [[Vagus nerve]], [[Inequality]], [[Evolution]], [[Altruism]], [[Meaning]], [[Gender stereotypes]], [[Gossip]]
+[[Monogamy]], [[Creativity]], [[Meaning]], [[Oxytocin]], [[Touch]], [[Social connection]], [[Gratitude]], [[Awe]], [[Altruism]], [[Loneliness]], [[Gossip]], [[Gender stereotypes]], [[Compassion]], [[Evolution]], [[Nature]]

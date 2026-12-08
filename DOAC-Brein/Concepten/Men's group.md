@@ -20,4 +20,4 @@ afleveringen: 1
 - **Maandelijkse mannengroep**: Zes of zeven mannen spreken maandelijks af → Ieder schrijft twee dringende onderwerpen op post-its → De man met het dringendste onderwerp krijgt de tijd → Controleer in latere maanden of iemand iets met zijn onderwerp heeft gedaan → Bewaak dat humor de diepte niet afkapt — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `50:52`
 
 ## Verwant
-[[Dating]], [[Mental health]], [[Addiction]], [[Effort]], [[Self-worth]], [[Habit formation]], [[Empathy]], [[Provider, protector, procreator]], [[Self-care]], [[Relationships]], [[Online dating]], [[Social skills]], [[Therapy]], [[Gender gap in education]], [[Rejection resilience]]
+[[Gender roles]], [[Alcohol]], [[Self-care]], [[Effort]], [[Generation Z]], [[Fiction reading]], [[Education]], [[Depression]], [[Trauma]], [[Male role model]], [[Emotional intelligence]], [[Gender gap in education]], [[Marriage]], [[Surplus value]], [[Social skills]]

@@ -23,4 +23,4 @@ afleveringen: 3
 - Zichtbare imperfectie werkt: in Wiseman's blender-experiment verkocht het model meer toen ze de smoothie morste; bij sollicitaties scoorde een kandidaat die koffie morste beter. De 'other shoe effect' zegt: hoe langer iemand perfect lijkt, hoe meer anderen op zoek gaan naar de fout. — [[0414 - The Body Language Expert Stop Using This, It’s Making People Dislike You,]] `1:51:25`
 
 ## Verwant
-[[Mindset]], [[Public speaking]], [[Friendship]], [[Loneliness]], [[Stress]], [[Behavior change]], [[Purposeful life]], [[Sleep]], [[Validation]], [[Accountability]], [[Flow state]], [[Meditation]], [[Childhood conditioning]], [[Relationship]], [[Solitude]]
+[[Friendship]], [[Loneliness]], [[Public speaking]], [[Mindset]], [[Stress]], [[Breathwork]], [[Purpose]], [[Perspective shift]], [[Behavior change]], [[Relationship]], [[Validation]], [[Meditation]], [[Flow state]], [[Purposeful life]], [[Solitude]]

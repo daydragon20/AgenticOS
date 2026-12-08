@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 6
+afleveringen: 7
 ---
 # Perimenopause
 
-*Komt voor in 6 aflevering(en).*
+*Komt voor in 7 aflevering(en).*
 
 ## Hoe gasten het zien
 - Overgangsfase vanaf ongeveer 40 met schommelend estrogeen en dalend progesteron; hersenen moeten herkalibreren. — [[0256 - The Miracle Doctor EVERYONE should start Fasting right now! (NEW SCIENCE)]]
@@ -12,6 +12,7 @@ afleveringen: 6
 - De overgangsfase vóór de laatste menstruatie, gemiddeld vanaf ± 47 jaar, 2 tot 10 (soms 14) jaar, met schommelende oestrogeenspiegels en de meeste klachten. — [[0359 - The Menopause Doctor This Diet Delays Menopause! They're Lying To You Abo]]
 - Jaren van wisselende oestrogeen/progesteron voor de menopauze (vanaf ongeveer 35 tot gemiddeld 52), met slaap-, stemming-, lichaamssamenstelling- en cholesterolveranderingen. — [[0426 - The Exercise & Nutrition Scientist The Truth About Exercising On Your Per]]
 - Overgangsfase die typisch tussen 35 en 45 begint, met sterk schommelende hormonen en 100+ mogelijke symptomen. — [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]]
+- Overgangsfase van gemiddeld 7 tot 10 jaar vóór de menopauze met onvoorspelbare hormonen, vaak al vanaf midden dertig. — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]]
 - Overgangsperiode van ongeveer 10 jaar (rond 35-45) waarin hormonen schommelen en klachten beginnen. — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]]
 
 ## Advies
@@ -20,6 +21,8 @@ afleveringen: 6
 - **Begin vroeg met het controleren van je hormoonniveaus en bespreek hormoontherapie bij eerste klachten.** — Het venster van preventie voor diabetes, hartziekte en dementie is dan het grootst. — [[0308 - The No.1 Menopause Doctor They’re Lying To You About Menopause! Brand New]] `24:33`
 - **Houd je menstruatiecyclus bij vanaf ongeveer je 40e.** — Zo zie je wanneer je van premenopauze naar perimenopauze gaat, voordat de klachten er zijn. — [[0359 - The Menopause Doctor This Diet Delays Menopause! They're Lying To You Abo]] `53:42`
 - **Zoek een professional bij onduidelijke symptomen en overweeg menopauzale hormoontherapie als laatste redmiddel na leefstijl.** — Therapie dempt symptomen, maar werkt niet tegen verouderen of dementie. — [[0426 - The Exercise & Nutrition Scientist The Truth About Exercising On Your Per]] `1:45:20`
+- **Vraag je moeder (en zussen) wanneer zij de menopauze kregen.** — Een eerstegraads familielid met menopauze op 46 of jonger geeft zesmaal zoveel kans op vroege menopauze. — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]] `2:49:29`
+- **Begin vroeg met preventie in perimenopauze (35 tot 45): lage dosis estrogeen overwegen, krachttraining, eiwit, slaap.** — Dit is het venster voor preventie van botverlies, spierverlies, hart en brein. — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]] `3:15:24`
 - **Begin hormoontherapie op basis van symptomen en doelen, niet op een vaste leeftijd.** — Hormonale klachten beginnen vaak al in de perimenopauze en je hoeft niet te wachten tot alles faalt. — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]] `39:18`
 
 ## Inzichten
@@ -41,6 +44,13 @@ afleveringen: 6
 - Na 40 worden vrouwen vaak insulineresistent en winnen ze per decennium ongeveer vijf pond vet en verliezen vijf pond spier; vet verschuift van borsten, heupen en billen naar de buik. Dit is volgens Szal niet onvermijdelijk. — [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]] `54:55`
 - Perimenopauze begint typisch tussen 35 en 45 en is breder dan alleen hormonen: ook stofwisseling, brein en immuunsysteem veranderen; vaak komen auto-immuunklachten op. Er zijn 100+ mogelijke symptomen en artsen wijzen vrouwen in de vroege veertig vaak af omdat ze 'te jong' zouden zijn. — [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]] `1:11:36`
 - Vroege menopauze (laatste menstruatie tussen 40 en 45, FSH rond 25-30) en vroegtijdige ovariële insufficiëntie (voor 40, relatief zeldzaam, ongeveer 50 patiënten in haar loopbaan) bestaan; volgens Szal worden de symptomen bijna nergens goed gevolgd. — [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]] `1:14:16`
+- Als een vrouw met PCOS later alsnog spontaan menstrueert, kan dat betekenen dat haar eitjesvoorraad laag genoeg is geworden en geen genezing, wat een rode vlag is voor naderende perimenopauze. — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]] `2:25:06`
+- Perimenopause begint gemiddeld 7 tot 10 jaar voor de menopauze (bij ± 51 jaar), dus rond midden dertig tot veertig; een 46- tot 48-jarige met cyclus zit vrijwel zeker in perimenopauze. — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]] `2:48:59`
+- De eerste verandering in perimenopauze is vaak een kortere cyclus, daarna schommelende en soms hogere estradiolwaarden; vrouwen horen 'je hormonen zijn prima' omdat de cyclus regelmatig blijft, terwijl ze zich niet zichzelf voelen (geheugen, hartkloppingen, gewrichtspijn). — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]] `2:44:20`
+- Als de moeder op 46 jaar of eerder de menopauze bereikte, is de kans op een vroege menopauze zesmaal hoger. — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]] `2:49:29`
+- Perimenopauze is nauwelijks onderzocht: PubMed geeft ± 1,2 miljoen artikelen voor zwangerschap, ± 99.000 voor menopauze en ± 8.000 voor perimenopauze; er is geen grootschalige studie naar behandeling. — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]] `2:52:06`
+- Het midden van de overgang is het gevaarlijkst voor de geestelijke gezondheid: +40% mentale klachten en een verdubbeling van SSRI-recepten tijdens de transitie; vroeg in perimenopauze werken hormonen volgens de panelleden beter dan een SSRI, na de menopauze niet meer. ⚠️ — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]] `2:58:48`
+- Een lage dosis estradiol via pleister geeft stabiliteit zonder de eisprong te onderdrukken en kan de chaotische schommelingen dempen; menopauze definiëren op 12 maanden zonder menstruatie laat vrouwen onnodig lijden. — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]] `3:01:22`
 - Perimenopauze begint vaak tussen 35 en 45 en duurt ongeveer 10 jaar; symptomen zijn divers (temperatuur, vermoeidheid, geheugen, droge ogen, jeuk, gewrichtspijn, onregelmatige menstruatie, seksuele pijn, UTI's). — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]] `23:16`
 - Slaapproblemen en angst in de perimenopauze kunnen verband houden met dalend progesteron; sommigen beginnen daarom met progesteron, maar oestrogeen helpt ook en er is geen standaard voor iedereen. — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]] `24:17`
 
@@ -48,4 +58,4 @@ afleveringen: 6
 - **Vijf leefstijlveranderingen na 40 (Menopause Reset)**: Vasten → Voeding cycleren (keto in eerste helft, natuurlijke koolhydraten in tweede helft) → Microbioom verzorgen (bladgroenten, noten, zaden, olijven, chocolade) → Toxische belasting verlagen → Stoppen met rushen: meer rust, meditatie, yoga, vakantie en nee zeggen — [[0256 - The Miracle Doctor EVERYONE should start Fasting right now! (NEW SCIENCE)]] `1:30:35`
 
 ## Verwant
-[[Menopause]], [[Estrogen]], [[Vitamin D]], [[Hormone replacement therapy]], [[Insulin resistance]], [[Testosterone]], [[Sleep]], [[Circadian rhythm]], [[Intermittent fasting]], [[Cortisol]], [[Women's Health Initiative]], [[Gut microbiome]], [[Continuous glucose monitor]], [[Gut health]], [[Progesterone]]
+[[Menopause]], [[Estrogen]], [[Hormone replacement therapy]], [[Insulin resistance]], [[Sleep]], [[Testosterone]], [[Vitamin D]], [[Cortisol]], [[Circadian rhythm]], [[Menstrual cycle]], [[Progesterone]], [[Intermittent fasting]], [[Genitourinary syndrome of menopause]], [[Women's Health Initiative]], [[Gut microbiome]]

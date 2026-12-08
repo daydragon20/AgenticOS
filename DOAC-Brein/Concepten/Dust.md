@@ -19,4 +19,4 @@ afleveringen: 1
 - Binnenlucht kan tot vijf keer slechter zijn dan buitenlucht (EPA), vooral door slecht ventileren en bronnen als koken en kaarsen; schoenzolen voeren fecaal materiaal, zware metalen, pesticiden en industriële chemicaliën naar binnen. — [[0405 - No.1 Toxicologist Stop Using Scented Candles! These Products Were Making]] `1:40:26`
 
 ## Verwant
-[[Endocrine disruptor]], [[Fertility]], [[Environmental justice]], [[Habit]], [[Vaping]], [[Diet]], [[Phthalates]], [[Water filtration]], [[Detoxification]], [[Precautionary principle]], [[Exercise]], [[Cosmetics]], [[Indoor air quality]], [[Cancer]], [[Epigenetics]]
+[[Cosmetics]], [[Detoxification]], [[Endocrine disruptor]], [[Habit]], [[Epigenetics]], [[Exercise]], [[Ultrafine particles]], [[Obesogen]], [[Precautionary principle]], [[Fragrance]], [[Cookware]], [[Matcha]], [[PFAS]], [[Microplastics]], [[Mitochondria]]

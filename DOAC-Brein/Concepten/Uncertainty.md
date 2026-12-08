@@ -40,4 +40,4 @@ afleveringen: 9
 - **Wachttijd op operatie psychologisch verbeteren**: Herdefinieer de wachttijd als voorbereiding (bijvoorbeeld gewichtsverlies) → Herinner de patiënt continu aan datum en mijlpalen → Maak voortgang trackbaar zoals een pakketje — [[0165 - The Marketing Secrets Apple & Tesla Always Use Rory Sutherland]] `01:29:06`
 
 ## Verwant
-[[Resilience]], [[Gratitude]], [[Anxiety]], [[Stress]], [[Self-awareness]], [[Relationships]], [[Trauma]], [[Communication]], [[Addiction]], [[Habit]], [[Grief]], [[Career]], [[Exercise]], [[Leadership]], [[Confidence]]
+[[Resilience]], [[Gratitude]], [[Anxiety]], [[Stress]], [[Self-awareness]], [[Trauma]], [[Relationships]], [[Communication]], [[Habit]], [[Grief]], [[Addiction]], [[Career]], [[Exercise]], [[Leadership]], [[Confidence]]

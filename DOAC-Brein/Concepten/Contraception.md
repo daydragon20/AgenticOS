@@ -16,4 +16,4 @@ afleveringen: 1
 - Omdat de natuur vroeger selecteerde op 'geilheid' en niet op kinderwens, selecteert betrouwbare anticonceptie nu op mensen die echt kinderen willen. Zuid-Korea heeft het laagste geboortecijfer ter wereld (circa 0,7) en zou in een eeuw ongeveer 95% van de bevolking verliezen. ⚠️ — [[0361 - Casual Sex Is Almost Always Dangerous For Women! This Is What Casual Sex]] `1:24:38`
 
 ## Verwant
-[[Addiction]], [[Casual sex]], [[Polygamy]], [[Dating apps]], [[Stepparent]], [[Oxytocin]], [[Monogamy]], [[Gender roles]], [[Sexual revolution]], [[Divorce]], [[Sex differences]], [[Parenting]], [[Mimetic behavior]], [[Hypergamy]], [[Marriage]]
+[[Gender roles]], [[Monogamy]], [[Dating apps]], [[Casual sex]], [[Consent]], [[Testosterone]], [[Peer pressure]], [[Oxytocin]], [[Stepparent]], [[Marriage]], [[Hypergamy]], [[Fertility rate]], [[Parenting]], [[Sexual revolution]], [[Pornography]]

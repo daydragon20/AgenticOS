@@ -18,4 +18,4 @@ afleveringen: 1
 - De klassieke fout: in een bull market ga je steeds verder het risico in (meme coins) en gebruik je hefboom; als de muziek stopt is dat waardeloos. Je hebt één taak: niet je tokens verliezen. — [[0401 - The Investing & Crypto Expert We Only Have 6 Years Until Everything Chang]] `1:31:12`
 
 ## Verwant
-[[Everything Code]], [[Financial crisis]], [[Cryptocurrency]], [[Health trends]], [[Nature]], [[Saving]], [[Solana]], [[Generational inequality]], [[Expertise]], [[Gambling]], [[Debt]], [[Bank run]], [[Investing]], [[Bitcoin]], [[Risk]]
+[[Dopamine]], [[Comfort zone]], [[Wealth]], [[Investing mistakes]], [[Inflation]], [[Lifestyle bank]], [[Secular trend]], [[Niche market]], [[Conflict of interest]], [[Meaning]], [[Career]], [[Long-term investing]], [[Fractional reserve banking]], [[Solana]], [[Dollar cost averaging]]

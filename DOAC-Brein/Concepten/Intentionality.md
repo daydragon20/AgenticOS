@@ -17,4 +17,4 @@ afleveringen: 2
 - Meer wolken betekent meer inputpunten (leer iets nieuws, ontmoet mensen), en daarnaast de intentie om ze te verbinden; denk aan wat je die dag zag of waarom een film wel of niet werkte. — [[0188 - Richard Osman The Untold Story Of A TV Legend's Addiction]] `59:57`
 
 ## Verwant
-[[Authenticity]], [[Empathy]], [[Curiosity]], [[Relationships]], [[Social media]], [[Parenting]], [[Work-life balance]], [[Happiness]], [[Catastrophizing]], [[Salary negotiation]], [[Psychological safety]], [[Mental health]], [[Privacy]], [[Workplace culture]], [[Sleep]]
+[[Authenticity]], [[Curiosity]], [[Work-life balance]], [[Parenting]], [[Social media]], [[Happiness]], [[Relationships]], [[Empathy]], [[Inclusion]], [[Vision writing]], [[Preparation]], [[Catastrophizing]], [[Vulnerability]], [[Habit]], [[Locus of control]]

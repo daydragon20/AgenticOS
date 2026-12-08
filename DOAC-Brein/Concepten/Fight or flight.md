@@ -41,4 +41,4 @@ afleveringen: 8
 - **Conversational breath (kalmeren voor je spreekt)**: Adem twee tellen door de neus in → Neem nog een kleine inademing erbovenop → Adem rustig uit, onopvallend, voordat je je eerste woord zegt — [[0452 - The Speaking Coach The One Word All Liars Use! Stop Saying This Word, It']] `12:55`
 
 ## Verwant
-[[Trauma]], [[Anxiety]], [[Cortisol]], [[Amygdala]], [[Addiction]], [[Resilience]], [[Depression]], [[Habit]], [[Epigenetics]], [[Communication]], [[Exercise]], [[Burnout]], [[Gratitude]], [[Emotional regulation]], [[Dopamine]]
+[[Trauma]], [[Anxiety]], [[Cortisol]], [[Amygdala]], [[Depression]], [[Addiction]], [[Resilience]], [[Habit]], [[Epigenetics]], [[Communication]], [[Burnout]], [[Exercise]], [[Dopamine]], [[Gratitude]], [[Emotional regulation]]

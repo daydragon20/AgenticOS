@@ -17,4 +17,4 @@ afleveringen: 1
 - Rood maakt mensen aantrekkelijker: bij dating-foto's met dezelfde persoon in een andere shirtkleur, en bij liften, trekt rood benaderingsgedrag aan, ook bij dieren. Je weet bij rood niet of je het shirt of de persoon aantrekkelijk vindt. ⚠️ — [[0260 - The Psychology Master The Colour That Makes You Attractive, How Your Name]] `21:38`
 
 ## Verwant
-[[Action]], [[Grit]], [[Mindset]], [[Nature]], [[Gratitude]], [[Recombination]], [[Nine-ending crisis]], [[Availability heuristic]], [[Stuckness]], [[Addiction]], [[Brainstorming]], [[Expectations]], [[Curiosity]], [[Pareto principle]], [[Habit]]
+[[Hedonic adaptation]], [[Quitting]], [[Name fluency]], [[Creativity]], [[Acceptance]], [[Well-being]], [[Social facilitation]], [[Luck]], [[Habit]], [[Experimentation]], [[Meaning]], [[Career]], [[Compound effect]], [[Weather]], [[Symbols]]

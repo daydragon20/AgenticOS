@@ -20,4 +20,4 @@ afleveringen: 1
 - **Galloways drie investeringen van schermtijd**: Open je schermtijd en vind 8 tot 12 uur per week → Train drie keer per week met gewichten → Begin klein met geld verdienen (klusjes, bijbaan, certificaat) → Zoek twee keer per week een groep onder vreemden (kerk, softbalclub, vrijwilligerswerk) → Oefen afwijzing: vraag iemand om koffie of een wedstrijd met 'nee' als doel — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `1:09:30`
 
 ## Verwant
-[[Dating]], [[Mental health]], [[Addiction]], [[Effort]], [[Self-worth]], [[Habit formation]], [[Empathy]], [[Provider, protector, procreator]], [[Self-care]], [[Relationships]], [[Online dating]], [[Social skills]], [[Therapy]], [[Gender gap in education]], [[Social media]]
+[[Gender roles]], [[Alcohol]], [[Self-care]], [[Effort]], [[Generation Z]], [[Fiction reading]], [[Education]], [[Depression]], [[Trauma]], [[Male role model]], [[Emotional intelligence]], [[Men's group]], [[Gender gap in education]], [[Marriage]], [[Surplus value]]

@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 11
+afleveringen: 12
 ---
 # Negativity bias
 
-*Komt voor in 11 aflevering(en).*
+*Komt voor in 12 aflevering(en).*
 
 ## Hoe gasten het zien
 - Het brein is ontworpen om te zoeken naar wat er mis is, zoals een tijger die een bedreiging is, en kleurt daardoor de gebeurtenissen. — [[0101 - The Happiness Expert That Made 51 Million People Happier Mo Gawdat]]
@@ -17,6 +17,7 @@ afleveringen: 11
 - Aangeboren neiging om meer aandacht te geven aan het negatieve, nuttig voor overleving. — [[0317 - No. 1 Happiness Expert If Your Friends Get Divorced So Will You! Single F]]
 - Het brein richt zich eerder op dreiging (de cobra tussen vijftien puppy's) dan op wat prettig is. — [[0418 - Dr. Martha Beck (Oprah's Life Coach) I Nearly Died, So I Stopped Lying! W]]
 - De neiging om vooral te zien wat fout gaat; zeer hoog bij depressieve patiënten en slecht voor de frontale kwab. — [[0437 - The No.1 Brain Doctor This Parenting Mistake Ruins Your Kids Brain!, Alco]]
+- Chronisch negatieve mensen hebben minder prefrontale activiteit; zo'n 15% negativiteit is normaal. — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]]
 
 ## Advies
 - **Vermijd horror en geweld in beeld en ga lachend naar bed.** — Wat je brein dagelijks doet, versterkt het; lachen voor het slapengaan is een bewuste training. — [[0101 - The Happiness Expert That Made 51 Million People Happier Mo Gawdat]] `39:46`
@@ -25,6 +26,7 @@ afleveringen: 11
 - **Overschrijf de negativity bias door vijf dingen te benoemen die je leuk vindt aan de ander.** — Werkt de neiging tegen om gebreken als reden tot afstand te gebruiken. — [[0293 - The Love Expert Why Women Are Addicted To Fk Boys & Why You Should Have A]] `14:03`
 - **Oefen dankbaarheid door de bronnen van je dankbaarheid te overpeinzen.** — Tegenwicht tegen de negativiteitsbias. — [[0317 - No. 1 Happiness Expert If Your Friends Get Divorced So Will You! Single F]] `54:19`
 - **Begin elke dag met 'vandaag wordt een geweldige dag' en vraag 's avonds 'wat ging er goed vandaag?'** — Traint tegen negativity bias. — [[0437 - The No.1 Brain Doctor This Parenting Mistake Ruins Your Kids Brain!, Alco]] `45:45`
+- **Begin elke dag met 'vandaag wordt een geweldige dag' en zoek wat goed gaat.** — Chronische negativiteit schaadt het brein. — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]] `1:18:17`
 
 ## Inzichten
 - Zes grote illusies (gedachte, zelf, kennis, tijd, controle, angst) en zeven blinde vlekken verstoren de geluksvergelijking. De blinde vlekken zijn geen defecten maar het ontwerp van het brein, dat gebouwd is om te melden wat er mis is. — [[0101 - The Happiness Expert That Made 51 Million People Happier Mo Gawdat]] `32:27`
@@ -45,9 +47,10 @@ afleveringen: 11
 - Door de negativiteitsbias trekt een cobra tussen vijftien puppy's de aandacht; onze cultuur bevat weinig tegenwicht zoals natuur. — [[0418 - Dr. Martha Beck (Oprah's Life Coach) I Nearly Died, So I Stopped Lying! W]] `26:53`
 - Het internet voedt de negativiteitsbias omdat aandacht te gelde wordt gemaakt: de cobra wint van de puppy en polarisatie loont; tegelijk kan één wakker geworden persoon nu iedereen bereiken (bijv. Malala). ⚠️ — [[0418 - Dr. Martha Beck (Oprah's Life Coach) I Nearly Died, So I Stopped Lying! W]] `2:03:23`
 - Mensen met een hoge negativity bias, vrijwel alle depressieve patiënten, hebben baat bij positiviteitstraining. Maar niet irrationeel positief: een beetje angst is nodig. — [[0437 - The No.1 Brain Doctor This Parenting Mistake Ruins Your Kids Brain!, Alco]] `46:17`
+- Chronisch negatieve mensen hebben minder prefrontale activiteit; 15% negativiteit is nodig, maar onbeperkt positief is ook niet goed. — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]] `1:16:14`
 
 ## Protocollen
 - **Vermijdend-gehecht protocol**: Merk de trigger (de ander blijft slapen). → Herken deactiverende gedachten over gebreken. → Vraag duidelijk om wat je nodig hebt. → Noem vijf positieve dingen over de ander. → Oefen op iemand vertrouwen en zelfregulatie. — [[0293 - The Love Expert Why Women Are Addicted To Fk Boys & Why You Should Have A]] `13:00`
 
 ## Verwant
-[[Grief]], [[Gratitude]], [[Happiness]], [[Resilience]], [[Anxiety]], [[Relationships]], [[Social media]], [[Mindfulness]], [[Neuroplasticity]], [[Creativity]], [[Dopamine]], [[Trauma]], [[Purpose]], [[Vulnerability]], [[Therapy]]
+[[Grief]], [[Gratitude]], [[Happiness]], [[Social media]], [[Resilience]], [[Dopamine]], [[Anxiety]], [[Neuroplasticity]], [[Mindfulness]], [[Relationships]], [[Creativity]], [[Exercise]], [[Purpose]], [[Trauma]], [[Vulnerability]]

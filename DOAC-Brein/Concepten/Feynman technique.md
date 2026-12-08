@@ -16,4 +16,4 @@ afleveringen: 1
 - Uitleggen aan een ander (explanation effect) verbetert leren: wie leert met de bedoeling het te onderwijzen, concentreert zich beter en maakt meer notities. Voeg daar de Feynman-methode aan toe: leg het uit alsof de ander zes is. — [[0259 - The Brain Coach To The World's Top Leaders & Billionaires! 10 Steps To Ne]] `42:25`
 
 ## Verwant
-[[Mindset]], [[Sugar]], [[Limiting beliefs]], [[BDNF]], [[Microbiome]], [[Vitamin D]], [[Subvocalization]], [[Sleep]], [[Self-worth]], [[Dominant question]], [[Omega-3]], [[Environment]], [[Procrastination]], [[Longevity]], [[Zeigarnik effect]]
+[[Zeigarnik effect]], [[Breathwork]], [[Creativity]], [[Purpose]], [[Habit]], [[Lifelong learning]], [[Cognitive types]], [[Procrastination]], [[Neuroplasticity]], [[Reticular activating system]], [[Sugar]], [[Omega-3]], [[Six thinking hats]], [[Mindfulness]], [[Environment]]

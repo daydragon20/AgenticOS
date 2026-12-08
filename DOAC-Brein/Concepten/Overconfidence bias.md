@@ -13,4 +13,4 @@ afleveringen: 1
 - Veel sociale gêne komt door gebrek aan self-awareness en theory of mind (je kunt niet zien dat je gesprekspartner ongeduldig wordt). Mensen overschatten zichzelf: 90% van de professoren vindt zichzelf boven gemiddeld, deels omdat alleen positieve studenten reageren (selectief feedback). — [[0383 - The Cancelled Professor Husbands Are More Dangerous Than You Think! Men A]] `1:15:35`
 
 ## Verwant
-[[Pornography addiction]], [[Scientific method]], [[Paternity uncertainty]], [[Empathy]], [[Inclusive fitness]], [[Sexual selection]], [[Self-control]], [[Parental investment]], [[Evolutionary psychology]], [[Kin selection]], [[Mismatch hypothesis]], [[Compensatory choice]], [[Monogamy]], [[Mate value]], [[Theory of mind]]
+[[Monogamy]], [[Humor]], [[Creativity]], [[Parental investment]], [[Pornography addiction]], [[Deontological ethics]], [[Equality of outcome]], [[Inclusive fitness]], [[Compensatory choice]], [[Scientific method]], [[Purpose and meaning]], [[Social connection]], [[Self-control]], [[Anti-fragility]], [[Golden mean]]

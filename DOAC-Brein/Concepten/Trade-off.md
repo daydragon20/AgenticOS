@@ -18,4 +18,4 @@ afleveringen: 1
 - Pragmatisme werkt beter dan ideologie: Hongarije halveerde het aantal abortussen zonder verbod door gezinnen financieel te steunen met belastingvoordeel en hulp bij huisvesting. De bewering is van Kisin zonder bron. ⚠️ — [[0387 - The Anti-Woke Expert “USA & UK Are Brainwashed!”]] `1:34:21`
 
 ## Verwant
-[[Freedom of reach]], [[Tradeoff denialism]], [[Western civilization]], [[Tribalism]], [[Disinformation]], [[National debt]], [[Wokeness]], [[Responsibility]], [[Political correctness]], [[Social media]], [[Religion]], [[Capitalism]], [[Nuclear power]], [[Parenting]], [[Intersectionality]]
+[[Ideology]], [[Responsibility]], [[Nuclear power]], [[Climate change]], [[Western civilization]], [[Stereotype threat]], [[Perception]], [[Tradeoff denialism]], [[Loneliness]], [[National debt]], [[Marxism]], [[Political correctness]], [[Parenting]], [[Social media]], [[Masculinity]]

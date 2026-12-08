@@ -14,4 +14,4 @@ afleveringen: 1
 - De lens krijgt elk jaar een extra laag en verhardt; rond de vroege 40 kun je niet meer scherp stellen op dichtbij. Op latere leeftijd verkleurt de lens naar geel en wit (staar) en laat minder licht door. — [[0390 - The No.1 Eye Doctor They’re Lying To You About Blue Light! The Truth Abou]] `25:58`
 
 ## Verwant
-[[Eye exam]], [[UV protection]], [[Mediterranean diet]], [[Pseudomyopia]], [[Blue light]], [[Cataract]], [[Sleep]], [[Omega-3]], [[Floaters]], [[Myopia]], [[Screen time]], [[Glaucoma]], [[Retinal detachment]], [[Red light therapy]], [[Dry eye disease]]
+[[UV protection]], [[Glaucoma]], [[Myopia]], [[Diabetic retinopathy]], [[Outdoor time]], [[Floaters]], [[Retinal detachment]], [[Screen time]], [[Oxidative stress]], [[Meibomian gland dysfunction]], [[Stress]], [[Eye exam]], [[Mediterranean diet]], [[Pseudomyopia]], [[Cataract]]

@@ -29,4 +29,4 @@ afleveringen: 2
 - **Dag zonder multitask-start**: Kies de avond ervoor de ene taak die de dag succesvol maakt → Begin de dag daarmee, zonder e-mail of berichten → Blokkeer ongestoorde tijd in je agenda met buffer → Zet meldingen uit en schrijf afleidende gedachten op papier → Werk in intervallen en neem daarna een pauze of wandeling — [[0381 - David Epstein 10,000 Hours Is A Lie! The Morning Habit That’s Secretly Ru]] `57:23`
 
 ## Verwant
-[[Sleep]], [[Creativity]], [[Attention]], [[Attention crisis]], [[Reading]], [[Social media]], [[Flow state]], [[Screen inferiority]], [[Algorithm]], [[Collective action]], [[Exercise]], [[Negativity bias]], [[Local sleep]], [[Pre-commitment]], [[Four-day work week]]
+[[Creativity]], [[Sleep]], [[Attention]], [[Anger]], [[Play]], [[Four-day work week]], [[Pre-commitment]], [[Mindfulness]], [[Flow state]], [[Surveillance capitalism]], [[Ultra-processed food]], [[Business model]], [[Attention crisis]], [[Local sleep]], [[Negativity bias]]

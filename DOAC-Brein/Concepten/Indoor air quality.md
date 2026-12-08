@@ -32,4 +32,4 @@ afleveringen: 2
 - **Eerste stappen om giftige blootstelling te verminderen (goedkoop)**: Filter je water (check waterrapport/EWG, kies filter dat fluoride verwijdert) → Schrap geurproducten (parfum, deodorant met fragrance, luchtverfrissers, wasverzachter) → Kook thuis met onbewerkt voedsel in roestvrij staal of gietijzer → Verhit niets in plastic → Ventileer, houd schoenen aan de deur en stof regelmatig af — [[0405 - No.1 Toxicologist Stop Using Scented Candles! These Products Were Making]] `1:12:53`
 
 ## Verwant
-[[Stress]], [[Heart rate variability]], [[Diabetes]], [[Sympathetic nervous system]], [[Diaphragm]], [[Sleep]], [[Parasympathetic nervous system]], [[Lung capacity]], [[Longevity]], [[ADHD]], [[Industrial food]], [[Cognitive performance]], [[Hyperventilation]], [[Carbon dioxide]], [[BOLT score]]
+[[Stress]], [[Breathwork]], [[Autoimmune disease]], [[Diaphragm]], [[Asthma]], [[Email apnea]], [[Cognitive performance]], [[CO2 tolerance]], [[Industrial food]], [[Sympathetic nervous system]], [[Diaphragmatic breathing]], [[ADHD]], [[Nasal breathing]], [[Mouth breathing]], [[Carbon dioxide]]

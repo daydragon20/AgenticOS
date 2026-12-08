@@ -19,4 +19,4 @@ afleveringen: 1
 - **Voorbereiding voor een groot optreden (Russells ritueel)**: Doe met de ploeg (tourmanager, supportact, vrienden) tien keer achter elkaar hooghouden met een voetbal voordat je het podium op gaat; lukt het niet, begin opnieuw → Praat los en zinloos met je tourmanager of broer om in een speelse, ontspannen stemming te komen → Bekijk kort het publiek, of de act voor je, door achterin de zaal te gaan staan → Kijk op een kleine plek je notities door en luister rustig naar die ene innerlijke stem met een nieuw idee → Ga op en doe de show — [[0109 - Russell Howard How To Laugh Through Fear, Anxiety & Imposter Syndrome]] `1:02:19`
 
 ## Verwant
-[[Gratitude]], [[Persistence]], [[Validation seeking]], [[Therapy]], [[Social media]], [[Imposter syndrome]], [[Parenting]], [[Anxiety]], [[Negativity bias]], [[Humor]], [[Outrage culture]], [[Work-life balance]], [[Happiness]], [[Creativity]], [[Audience feedback]]
+[[Dopamine]], [[Humor]], [[Creativity]], [[Gratitude]], [[Self-esteem]], [[Outrage culture]], [[Fear as motivator]], [[Work-life balance]], [[Passion]], [[Negativity bias]], [[Parenting]], [[Anxiety]], [[Grief]], [[Social media]], [[Therapy]]

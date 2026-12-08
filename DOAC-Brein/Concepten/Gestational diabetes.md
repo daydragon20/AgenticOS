@@ -13,4 +13,4 @@ afleveringen: 1
 - Zwangerschapsdiabetes bij een slanke atleet als Natalie wijst volgens haar op een coenzym A-tekort in de zwangerschap; suiker meten is een teken van tekort. ⚠️ — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]] `1:38:34`
 
 ## Verwant
-[[Vitamin D]], [[Acetylcholine]], [[Deep sleep]], [[Sleep]], [[Choline acetyltransferase]], [[Probiotic]], [[Circadian rhythm]], [[Gut microbiome]], [[Headache]], [[Autonomic nervous system]], [[Infrared light]], [[Sunlight exposure]], [[Coenzyme A]], [[Supplements]], [[Vitamin B12]]
+[[Supplements]], [[Acetylcholine]], [[Headache]], [[Deep sleep]], [[Autonomic nervous system]], [[Chronotype]], [[Infrared light]], [[Vitamin D]], [[Gut microbiome]], [[Fermented food]], [[Nicotine]], [[Narcolepsy]], [[Pantothenic acid]], [[Choline acetyltransferase]], [[Probiotic]]

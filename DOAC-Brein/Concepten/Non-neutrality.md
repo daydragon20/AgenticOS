@@ -14,4 +14,4 @@ afleveringen: 1
 - Elk gedrag steunt of ondermijnt je waarden (principe van niet-neutraliteit); Holmes beoordeelt alcohol vanuit dat perspectief. — [[0313 - The Fitness Scientist Even A Little Alcohol Is Hurting Your Health!, Late]] `53:18`
 
 ## Verwant
-[[Gratitude]], [[Zone 2 training]], [[Heart rate variability]], [[Psychological safety]], [[Physiological sigh]], [[Mental health]], [[Blue light]], [[Sleep]], [[Habit formation]], [[Parasympathetic nervous system]], [[Longevity]], [[Circadian rhythm]], [[Circadian disruption]], [[Oxytocin]], [[Sleep debt]]
+[[Alcohol]], [[Dopamine]], [[Morning light]], [[Oxytocin]], [[Gratitude]], [[Social jet lag]], [[Zone 2 training]], [[Insulin resistance]], [[Protein]], [[Circadian disruption]], [[Values-based living]], [[Chronotype]], [[Leadership]], [[Physiological sigh]], [[Polarized training]]

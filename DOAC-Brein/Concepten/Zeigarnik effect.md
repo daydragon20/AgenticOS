@@ -25,4 +25,4 @@ afleveringen: 2
 - **Dag zonder multitask-start**: Kies de avond ervoor de ene taak die de dag succesvol maakt → Begin de dag daarmee, zonder e-mail of berichten → Blokkeer ongestoorde tijd in je agenda met buffer → Zet meldingen uit en schrijf afleidende gedachten op papier → Werk in intervallen en neem daarna een pauze of wandeling — [[0381 - David Epstein 10,000 Hours Is A Lie! The Morning Habit That’s Secretly Ru]] `57:23`
 
 ## Verwant
-[[Sleep]], [[Spaced repetition]], [[Memory]], [[Creativity]], [[Deliberate practice]], [[Lifelong learning]], [[Mindset]], [[Sugar]], [[Limiting beliefs]], [[BDNF]], [[Microbiome]], [[Vitamin D]], [[Subvocalization]], [[Self-worth]], [[Dominant question]]
+[[Creativity]], [[Lifelong learning]], [[Sleep]], [[Memory]], [[Spaced repetition]], [[Deliberate practice]], [[Breathwork]], [[Purpose]], [[Habit]], [[Cognitive types]], [[Procrastination]], [[Neuroplasticity]], [[Reticular activating system]], [[Sugar]], [[Omega-3]]

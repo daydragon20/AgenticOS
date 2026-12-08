@@ -31,4 +31,4 @@ afleveringen: 2
 - **Broadcast-licentie voor platforms (Priestley)**: Kies een vaste jaarlijkse vergoeding (bijv. 500 miljoen) voor toegang tot de markt → Baseer die op het aantal views en de hoeveelheid aandacht die het platform onttrekt → Maak de vergoeding moeilijk te omzeilen en verplicht dat prijzen gelijk blijven aan andere markten — [[0587 - Death of the Middle Class Billionaire vs Entrepreneur DEBATE - Daniel Pri]] `1:59:50`
 
 ## Verwant
-[[Compound interest]], [[Ownership]], [[Automation]], [[Cryptocurrency]], [[Delayed gratification]], [[Paycheck to paycheck]], [[Skill stacking]], [[Conscious spending plan]], [[Deal structuring]], [[Dollar cost averaging]], [[Buy borrow die]], [[Lifestyle inflation]], [[Leverage]], [[Diversification]], [[Information asymmetry]]
+[[Ownership]], [[Automation]], [[Compound interest]], [[Dopamine]], [[Dollar cost averaging]], [[Behavioural finance]], [[Paycheck to paycheck]], [[Diversification]], [[Skill stacking]], [[Blockchain]], [[Financial danger zone]], [[Self-custody]], [[Information asymmetry]], [[Target date fund]], [[Buy borrow die]]

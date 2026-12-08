@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 13
+afleveringen: 14
 ---
 # Epigenetics
 
-*Komt voor in 13 aflevering(en).*
+*Komt voor in 14 aflevering(en).*
 
 ## Hoe gasten het zien
 - De omgeving zet genen aan of uit; getoond in rattenstudies waar moederlijk verzorgingsgedrag het stressapparaat van jongen veranderde. — [[0193 - Gabor Mate The Childhood Lie That’s Ruining All Of Our Lives]]
@@ -17,6 +17,7 @@ afleveringen: 13
 - Een kind van een moeder of vader met metabole disfunctie wordt in utero aan insuline blootgesteld en epigenetisch gemarkeerd. — [[0365 - The Ozempic Expert Ozempic Transforms Your Gut Microbiome! People Are Bei]]
 - Omgeving bepaalt of een gen wordt aangezet; gevoelige zorg kan het 'gevoeligheidsgen' neutraliseren. — [[0446 - Child Attachment Expert Hidden Dangers Of Daycare, It Might Be Causing Fu]]
 - Genexpressie die verandert door omgeving en ervaringen; volgens Dispenza ook door emoties. — [[0450 - Dr. Joe Dispenza Secret To Living Without Fear & Anxiety Forever! Your Mi]]
+- Stress en geuren kunnen mogelijk fysiologisch worden doorgegeven; voorbeeld met muizen en kersenbloesem. — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]]
 - Moleculaire schakelaars op het DNA die bepalen welke genen aan of uit staan per celtype. — [[0611 - David Friedberg US Decline and Why Socialism Is Coming Next]]
 
 ## Inzichten
@@ -47,7 +48,8 @@ afleveringen: 13
 - Bloed van gevorderde meditators zou een eiwit bevatten dat een pseudovirus niet in cellen met ACE2-receptoren laat komen; in 84 procent van mensen met transcendente momenten zou er bloedinformatie zijn die mitochondriale en glycolytische functie van kankercellen uitschakelt. Gepubliceerd naar zijn zeggen, nog niet onafhankelijk bevestigd. ⚠️ — [[0450 - Dr. Joe Dispenza Secret To Living Without Fear & Anxiety Forever! Your Mi]] `1:20:09`
 - Na 7 dagen retreat zou het microbioom van deelnemers volledig veranderd zijn zonder dieetwijziging, en zouden duizenden genen anders reguleerd worden; bijna 80 procent maakte dezelfde genen en eiwitten (een emergent collectief bewustzijn). ⚠️ — [[0450 - Dr. Joe Dispenza Secret To Living Without Fear & Anxiety Forever! Your Mi]] `1:21:09`
 - Boosheid of verdriet is niet verkeerd, maar de duur telt. Gedachten alleen kunnen de stressreactie aanzetten; langdurige stresshormonen reguleren genen omlaag en kunnen ziekte veroorzaken, dus je gedachten kunnen je ziek maken. ⚠️ — [[0450 - Dr. Joe Dispenza Secret To Living Without Fear & Anxiety Forever! Your Mi]] `1:41:24`
+- Stress en geuren kunnen mogelijk worden doorgegeven: in een muizenstudie werden muizen bang gemaakt voor kersenbloesem en hun kinderen en kleinkinderen waren ook bang. Sejnowski noemt dit plausibel via het reukssysteem. ⚠️ — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]] `1:05:59`
 - Veroudering is de kernziekte: DNA breekt voortdurend (door alcohol, zon, roken, verbrand eten), de cel herstelt het, maar elke keer kunnen epigenetische schakelaars verschuiven; cellen maken dan verkeerde eiwitten en weefsel gaat disfunctioneren. — [[0611 - David Friedberg US Decline and Why Socialism Is Coming Next]] `1:37:10`
 
 ## Verwant
-[[Trauma]], [[Addiction]], [[Stress]], [[Sleep]], [[Meditation]], [[Insulin resistance]], [[Neuroplasticity]], [[ADHD]], [[Inflammation]], [[Dopamine]], [[Amygdala]], [[Parenting]], [[Depression]], [[Happiness]], [[Nutrition]]
+[[Trauma]], [[Sleep]], [[Addiction]], [[Stress]], [[ADHD]], [[Insulin resistance]], [[Meditation]], [[Neuroplasticity]], [[Dopamine]], [[Depression]], [[Inflammation]], [[Amygdala]], [[Nutrition]], [[Parenting]], [[Alzheimer's disease]]

@@ -14,4 +14,4 @@ afleveringen: 1
 - De 14 deugden: vier te verwachten (zelfbeheersing, discipline, ...), vijf van handeling en vijf van de geest. Ze bepalen het karakter dat de kracht draagt, net als in Star Wars bepaalt de drager of macht goed wordt gebruikt. — [[0464 - Shaolin Warrior Monk The Hidden Epidemic Nobody Is Talking About! This Mo]] `1:29:47`
 
 ## Verwant
-[[Fear]], [[Self-mastery]], [[Identity]], [[Peace]], [[Grief]], [[Five hindrances]], [[Awareness]], [[Attachment]], [[Pain tolerance]], [[Focus]], [[RAIN method]], [[Habit]], [[Present moment]], [[Parenting]], [[Qi cultivation]]
+[[Focus]], [[Peace]], [[Parenting]], [[Discipline]], [[Comfort zone]], [[Grief]], [[Identity]], [[Fear]], [[Habit]], [[Attachment]], [[Self-mastery]], [[Qi cultivation]], [[Pain tolerance]], [[Present moment]], [[Five hindrances]]

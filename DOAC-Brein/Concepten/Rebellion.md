@@ -13,4 +13,4 @@ afleveringen: 1
 - Dwars gedrag in schoolsysteem (bellen, kamers wisselen, memoriseren) voelde als training voor middelmaat; die afkeer van conventie werd later de basis van haar ondernemerschap. — [[0239 - NastyGal Founder I Was A Stripper! A Shoplifter! Then Built A $400m Busin]] `12:56`
 
 ## Verwant
-[[Product validation]], [[Hoffman process]], [[ADHD]], [[Imposter advantage]], [[Product-market fit]], [[Venture capital]], [[Magical thinking]], [[Brand]], [[Bootstrapping]], [[Self-criticism]], [[Imposter syndrome]], [[Valuation]], [[First principles thinking]], [[Hiring]], [[Failure]]
+[[Magical thinking]], [[Depression]], [[Pre-existing condition]], [[Leadership]], [[ADHD]], [[Angel investing]], [[Founder-market fit]], [[Marketing]], [[Authority]], [[Hiring]], [[Valuation]], [[Self-criticism]], [[Venture capital]], [[Failure]], [[First principles thinking]]

@@ -29,4 +29,4 @@ afleveringen: 6
 - Zwavelrijke voeding (bladgroente, broccoli en kruisbloemigen, vlees, eieren, zuivel) en wei-eiwit leveren cysteïne voor glutathion; matcha levert ook bouwstenen. Zuivel in matcha kan door caseïne de opname van matchaverbindingen verminderen. ⚠️ — [[0405 - No.1 Toxicologist Stop Using Scented Candles! These Products Were Making]] `1:47:41`
 
 ## Verwant
-[[Exercise]], [[Resilience]], [[Cancer]], [[Dopamine]], [[Mental health]], [[Focus]], [[Social media]], [[Meditation]], [[Parenting]], [[Anxiety]], [[Motivation]], [[Neuroplasticity]], [[Prevention]], [[Mismatch disease]], [[Sleep]]
+[[Exercise]], [[Resilience]], [[Dopamine]], [[Cancer]], [[Neuroplasticity]], [[Meditation]], [[Parenting]], [[Anxiety]], [[Focus]], [[Social media]], [[Motivation]], [[Mental health]], [[Mismatch disease]], [[Depression]], [[Physical activity]]

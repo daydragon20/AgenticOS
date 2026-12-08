@@ -34,4 +34,4 @@ afleveringen: 3
 - **Prenup-gesprek voeren**: Begin met: elke trouwende heeft een prenup, van de overheid of van jullie. → Bepaal samen de regelset van jullie huwelijk. → Leef daarnaar en wijs elkaar erop als iemand afwijkt. → Houd het optimistisch en realistisch, zoals een jaarlijkse medische check. — [[0398 - The Divorce Expert Slippage Is Tearing Marriages Apart! If Kids Are Your]] `2:07:30`
 
 ## Verwant
-[[Divorce]], [[Social comparison]], [[Infidelity]], [[Communication]], [[Marriage]], [[Grief]], [[Resilience]], [[Hit send now]], [[Assets and liabilities]], [[Commitment]], [[Impermanence]], [[Tradition]], [[Gender differences]], [[Sex in relationships]], [[Money and power]]
+[[Divorce]], [[Marriage]], [[Social comparison]], [[Grief]], [[Communication]], [[Infidelity]], [[Resilience]], [[Assets and liabilities]], [[Impermanence]], [[Postnuptial agreement]], [[Mindfulness]], [[Money and power]], [[Commitment]], [[Gender differences]], [[Open relationship]]

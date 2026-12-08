@@ -20,4 +20,4 @@ afleveringen: 3
 - Defensiviteit heeft twee vormen: de onschuldig slachtoffer (kermen) of de tegenaanval. Bij een fragiel zelfbeeld voelt een klacht als vallen in een lavaput van zelfhaat en kan het met trauma te maken hebben. — [[0385 - The Gottman Doctors Affairs Can Actually Save Your Relationship! But If Y]] `1:24:17`
 
 ## Verwant
-[[Communication]], [[Anxiety]], [[Self-awareness]], [[Insecurity]], [[Self-esteem]], [[Accountability]], [[Trauma]], [[Friendship]], [[Trust]], [[PTSD]], [[Catastrophizing]], [[Authenticity]], [[Control]], [[Intergenerational trauma]], [[Privilege]]
+[[Friendship]], [[Trauma]], [[Self-esteem]], [[Insecurity]], [[Anxiety]], [[Self-awareness]], [[Accountability]], [[Communication]], [[Trust]], [[PTSD]], [[Anger]], [[Wellness culture]], [[Expectations]], [[Mindfulness]], [[Challenge]]

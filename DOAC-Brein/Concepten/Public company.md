@@ -16,4 +16,4 @@ afleveringen: 2
 - Beursnotering was lastig, maar kwartaalcontrole dwingt tot goed voorspellen en bijsturen. Het probleem zit bij langetermijninnovatie: die vraagt consistente investering, ook bij hogere rente en lagere koers; Snap blijft daarom meer investeren ondanks pijnlijke projectstops. — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]] `1:46:56`
 
 ## Verwant
-[[Leadership]], [[Innovation]], [[Shyness]], [[Dyslexia]], [[Customer feedback]], [[Entrepreneurship]], [[Imposter motivation]], [[Community]], [[Customer obsession]], [[Work-life balance]], [[Failure]], [[Mentoring]], [[Word of mouth]], [[Delegation]], [[Fundraising]]
+[[Leadership]], [[Innovation]], [[Customer feedback]], [[Hospitality]], [[Delegation]], [[Dyslexia]], [[Membership]], [[Work-life balance]], [[Shyness]], [[Mentoring]], [[Word of mouth]], [[Simplicity]], [[Failure]], [[Community]], [[Customer obsession]]

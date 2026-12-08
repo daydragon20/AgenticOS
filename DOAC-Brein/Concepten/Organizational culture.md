@@ -29,4 +29,4 @@ afleveringen: 3
 - Nu is de clubstructuur onder INEOS duidelijker: spelers weten bij wie ze moeten zijn (Jason, Omar, Sir Jim). Wat de club nodig heeft is stabiliteit in het managerschap. — [[0583 - Bruno Fernandes Roy Keane Twisted My Words. They Offered Me £200M, I Said]] `1:28:26`
 
 ## Verwant
-[[Resilience]], [[Leadership]], [[Criticism]], [[Parenting]], [[Family support]], [[Team vs individual]], [[Effort]], [[Longevity]], [[Relationships]], [[Public criticism]], [[Planning]], [[Reputation]], [[Praise]], [[Delivering bad news]], [[Decision making]]
+[[Leadership]], [[Resilience]], [[Parenting]], [[Criticism]], [[Family support]], [[Effort]], [[Delivering bad news]], [[Owner interference]], [[Career]], [[Public criticism]], [[Gut feeling]], [[Succession]], [[Planning]], [[Reputation]], [[Praise]]

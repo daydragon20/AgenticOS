@@ -17,4 +17,4 @@ afleveringen: 1
 - Marginal gains en 'pedals over podiums' (Dave Brailsford volgens Steven): als atleten niet aan het podium dachten maar aan de dagelijkse pedalen, verbeterde hun tijd en kwamen ze in flow; kleine doelen lieten mensen tot 1 uur 's nachts blijven. ⚠️ — [[0624 - Neuroscientist Dr Sahar Yousef How to Break Phone Addiction and Focus]] `1:15:33`
 
 ## Verwant
-[[Variable reward]], [[Digital hygiene]], [[Multitasking]], [[Meaning of life]], [[Short-form content]], [[Sleep]], [[Grayscale]], [[Most important tasks]], [[Switch cost]], [[Rumination]], [[Circadian rhythm]], [[Brain break]], [[Attentional residue]], [[VIP notifications]], [[Cognitive bias]]
+[[Dopamine]], [[Brain break]], [[Focus sprint]], [[Neuroplasticity]], [[Switch cost]], [[Social connection]], [[Default settings]], [[Attentional residue]], [[Grayscale]], [[Chronotype]], [[Variable reward]], [[Cognitive bias]], [[Emotional avoidance]], [[Strategic automaticity]], [[Insight]]

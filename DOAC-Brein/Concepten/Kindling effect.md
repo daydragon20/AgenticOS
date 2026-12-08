@@ -14,4 +14,4 @@ afleveringen: 1
 - Het activeren van dopaminecircuits tijdens de ontwikkeling maakt ze gevoeliger (kindling effect), vergelijkbaar met cannabis als stapsteen. Volgens Dr. K komt dat doordat circuits anders ontwikkelen, niet omdat het immoreel maakt. ⚠️ — [[0396 - The Big Porn Debate (3 Experts Debate) The Unseen Dangers Of Nofap, The A]] `18:12`
 
 ## Verwant
-[[Variable reward]], [[Pornography addiction]], [[Delayed gratification]], [[Shame cycle]], [[Sex education]], [[Erotic film]], [[Emotion regulation]], [[Ethical pornography]], [[OnlyFans]], [[Moral incongruence]], [[Parenting]], [[Social and emotional learning]], [[Erectile dysfunction]], [[Social media algorithm]], [[Parasocial relationship]]
+[[Celibacy]], [[Emotion regulation]], [[Dopamine]], [[Pornography addiction]], [[Purpose]], [[Parasocial relationship]], [[NoFap]], [[Social and emotional learning]], [[Erectile dysfunction]], [[Moral incongruence]], [[Sex education]], [[Body image]], [[Variable reward]], [[Desensitization]], [[Death grip syndrome]]

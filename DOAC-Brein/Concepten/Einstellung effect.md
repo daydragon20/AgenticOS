@@ -16,4 +16,4 @@ afleveringen: 1
 - Specialisme heeft een keerzijde: in twee Harvard-studies hadden patienten met bepaalde hartaandoeningen in een academisch ziekenhuis een kleinere kans te overlijden tijdens een nationaal cardiologiecongres, wanneer de meest vooraanstaande specialisten weg waren. Dit past bij het Einstellung-effect: ze herhalen een vertrouwde procedure ook als die niet meer de juiste is. ⚠️ — [[0381 - David Epstein 10,000 Hours Is A Lie! The Morning Habit That’s Secretly Ru]] `1:56:40`
 
 ## Verwant
-[[Grit]], [[Psychological safety]], [[Desirable difficulties]], [[Interleaving]], [[Prioritization]], [[Sleep]], [[Generation effect]], [[Habit formation]], [[Sampling period]], [[Zeigarnik effect]], [[Relative age effect]], [[ADHD]], [[Spaced repetition]], [[Product-market fit]], [[Range]]
+[[Desirable difficulties]], [[Zeigarnik effect]], [[Task switching]], [[Generation effect]], [[Match quality]], [[Creativity]], [[Forecasting]], [[Lifelong learning]], [[Self-regulated learning]], [[Constraints]], [[Hot streak]], [[Hypercorrection effect]], [[ADHD]], [[Prioritization]], [[Range]]

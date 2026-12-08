@@ -37,4 +37,4 @@ afleveringen: 5
 - Johnson vindt werk de beste therapie voor emotionele pijn: je verliest jezelf erin. Emotionele pijn gaat volgens hem over zelfwaardering, en bij een scheiding denken kinderen onterecht dat zij tekortschoten. — [[0392 - (EXCLUSIVE) Boris Johnson They Were Looking at Engineering The Virus And]] `12:02`
 
 ## Verwant
-[[Social media]], [[Leadership]], [[Mental health]], [[Resilience]], [[Grief]], [[Relationship]], [[Burnout]], [[Delegation]], [[Self-compassion]], [[Work ethic]], [[Authenticity]], [[Impostor syndrome]], [[Relationships]], [[Toxic positivity]], [[Focus]]
+[[Social media]], [[Leadership]], [[Resilience]], [[Mental health]], [[Grief]], [[Relationship]], [[Delegation]], [[Self-compassion]], [[Burnout]], [[Work ethic]], [[Authenticity]], [[Impostor syndrome]], [[Relationships]], [[Self-care]], [[Friendship]]

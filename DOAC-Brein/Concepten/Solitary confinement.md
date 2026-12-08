@@ -18,4 +18,4 @@ afleveringen: 2
 - In de isolatie hielp zijn Walkman, de bijbel, de radiopreken van Greg Laurie en telefoon- en bezoekcontact met zijn gezin; contact verliezen verdeelde zijn eigen ouders. — [[0377 - Former Mafia Boss I Was Running The Biggest Scam In The World! $1.4 Milli]] `1:38:10`
 
 ## Verwant
-[[Trauma]], [[Cash flow]], [[Trust]], [[Delegation]], [[Shortcut]], [[Influencer marketing]], [[Status]], [[Mental health]], [[Fraud]], [[Remorse]], [[Focus]], [[Investor relations]], [[Pride]], [[Transparency]], [[Relationships]]
+[[Trauma]], [[Trust]], [[Delegation]], [[Cash flow]], [[Influencer marketing]], [[Community building]], [[Shortcut]], [[Lying]], [[Fraud]], [[Remorse]], [[Apology]], [[Timeline]], [[Team building]], [[Second chance]], [[Powerlessness]]

@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 10
+afleveringen: 12
 ---
 # Faith
 
-*Komt voor in 10 aflevering(en).*
+*Komt voor in 12 aflevering(en).*
 
 ## Hoe gasten het zien
 - Een stille, persoonlijke overtuiging dat je niet alleen bent en geliefd, met twijfel en geloof als twee kanten van een munt. — [[0155 - Bear Grylls Man VS Failure, Anxiety & Imposter Syndrome]]
@@ -14,6 +14,8 @@ afleveringen: 10
 - Geloof als bewust vertrouwen zonder bewijs, anders dan kennis; Keating scheidt wat hij weet (gravitatie) van wat hij op geloof aanneemt. — [[0411 - Brian Keating I’m Spending $200 Million To Explore Why We Exist! How God]]
 - Alles wat belangrijk is (trouwen, spreken) doe je op geloof in iets zonder bewijs; de vraag is geloof in wat. — [[0428 - Jordan B Peterson You Need To Listen To Your Wife! We've Built A Lonely &]]
 - Vertrouwen in een ondersteunende God of gemeenschap hangt samen met minder angst en depressie, maar is vooral associatief bewijs. — [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]]
+- Geloof is een werkwoord, geen bewijs; ook zonder zekerheid over God geeft het hoop, ethiek en richting. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]]
+- Zijn geloof is gericht op samenleven en tolerantie, niet alleen op eigen welzijn. — [[0521 - Jürgen Klopp Would You Go Back To Manage LFC... The Real Reason I Fell In]]
 - Geloof in God als bron van orde, hoop en verplichting om de waarheid te spreken en te handelen. — [[0615 - Professor Jiang Three Predictions On the Collapse of the World Order]]
 - Vertaald als vertrouwen in plaats van geloof in concepten: een lichamelijke ontspanning, vergeleken met niet vechten tegen het water bij zwemmen. — [[0629 - James Talarico America's Corrupt System Is Designed To Keep You Poor!]]
 - Hij scheidt een persoonlijke relatie met God van georganiseerde religie en baseert zijn zelfvertrouwen op die relatie. — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]]
@@ -24,6 +26,8 @@ afleveringen: 10
 - **Gebruik dagelijkse affirmaties en gebed om jezelf op te peppen.** — Helpt hem bij onzekerheid en depressie. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `32:40`
 - **Zie jezelf niet als vast bepaald door je verleden en zoek vergeving en verandering.** — Dat gesprek plantte het zaad voor zijn omkeer. — [[0377 - Former Mafia Boss I Was Running The Biggest Scam In The World! $1.4 Milli]] `2:03:06`
 - **Wees bereid om met de vraag naar God te worstelen in plaats van haar af te doen of blind te omarmen.** — Wie zijn kinderlijke antwoorden accepteert of afwijst, blijft stilstaan; Einstein stelde juist de lastige vragen. — [[0411 - Brian Keating I’m Spending $200 Million To Explore Why We Exist! How God]] `37:17`
+- **Zoek een onsterfelijke uitdaging die zin geeft.** — Het geeft betekenis naast wat je dagelijks doet en helpt in tijden van misère. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `01:21:21`
+- **Vind principes en ethiek om te leven, ook als je niet in God gelooft.** — Hoop en een richting houden je in beweging en verbeteren je leven nu. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `01:25:35`
 - **Geloof in God en richt je op je gezin.** — Volgens Jiang bracht materialisme hem in zijn 20-40er jaren boosheid en depressie; geloof geeft hoop en orde in chaos. — [[0615 - Professor Jiang Three Predictions On the Collapse of the World Order]] `1:35:39`
 - **Spreek de waarheid en neem actie.** — Geloof zonder actie is volgens hem niet voldoende; je moet deelnemen aan de wereld. — [[0615 - Professor Jiang Three Predictions On the Collapse of the World Order]] `1:37:15`
 - **Zie crisis als kans om te onderzoeken wat echt belangrijk voor je is.** — In een wereld in crisis komen mensen volgens Jiang uit bij liefde voor de mensen om hen heen. — [[0615 - Professor Jiang Three Predictions On the Collapse of the World Order]] `1:39:51`
@@ -60,6 +64,12 @@ afleveringen: 10
 - In gerandomiseerde studies werkte cognitieve gedragstherapie beter wanneer elementen van het geloof van de patiënt erin werden verwerkt; alleen met toestemming. — [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]] `1:44:38`
 - Seheult vertelt een geval van een 22-jarige met ernstige hersenschade na een operatie die ondanks de prognose herstelde, en trekt de les dat artsen nederig moeten zijn over wat ze weten. — [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]] `1:49:18`
 - Hij beweert dat de structuur van de tabernakel (Exodus 25-30) overeenkomt met de opbouw van het lichaam en de cel; dat is zijn religieuze interpretatie, niet wetenschappelijk bewijs. ⚠️ — [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]] `1:57:04`
+- Jonge mannen willen en moeten gebruikt en nodig zijn. Een leven zonder iets of iemand dat van je afhangt, voelt leeg. Zelfredzaamheid en geloof zijn niet tegenstrijdig. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `38:08`
+- Jonge mannen worstelen met suïcide; Steven noemt dat afwijzing en het gevoel overbodig te zijn terugkomt in afscheidsbrieven. McConaughey ziet de oplossing in een onsterfelijke uitdaging (geloof, beter zelf, waardigheid, kinderen) die zin geeft. ⚠️ — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `01:19:49`
+- Wetenschap is de praktische zoektocht naar God, 'believe' is een werkwoord; wetenschappers die niet geloven omdat iets onbewezen is, spreken geloof niet tegen. Geloof is een keuze die je niet kunt bewijzen of uitsluiten. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `01:22:22`
+- Praktisch argument: of er een hemel is of niet, hoop en geloof houden je in beweging en verbeteren je leven nu. Zonder hoop blijf je waar je bent. Hij pleit niet voor bekeren maar voor het volgen van principes en ethiek. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `01:24:29`
+- Wie een hoger doel heeft (God of het beter zelf) heeft meer rust, moed en nederigheid; risico's nemen wordt makkelijker omdat je minder bang bent voor de dood. Steven ziet dat mensen die niet 'opladderen' van zelf naar familie naar het transcendente verloren lijken. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `01:33:24`
+- Zijn geloof draait om samenleven en tolerantie: alleen in een goede positie zijn helpt niet; religie moet mensen op een goede plek houden. — [[0521 - Jürgen Klopp Would You Go Back To Manage LFC... The Real Reason I Fell In]] `2:15:03`
 - Zijn grootste zorg over AI is dat het de menselijke ervaring ontwaardt: als we vooral op computers focussen, leiden we af van onze eigenlijke taak, namelijk liefhebben, verbeelden en vriendelijk zijn. — [[0615 - Professor Jiang Three Predictions On the Collapse of the World Order]] `1:42:27`
 - Jiang ziet crisis als middel voor spiritueel ontwaken: rijkdom, roem en macht verhinderen empathie en liefde, en een wereld in crisis dwingt mensen te vragen wat echt belangrijk is, wat volgens hem een spirituele ontwaking van de mensheid kan inluiden. — [[0615 - Professor Jiang Three Predictions On the Collapse of the World Order]] `1:39:19`
 - Geloof is in de oorspronkelijke talen vertaalbaar als vertrouwen; voor hem is het een lichamelijke ontspanning, vergeleken met niet vechten tegen het water in zwemles, waardoor het water jou draagt. — [[0629 - James Talarico America's Corrupt System Is Designed To Keep You Poor!]] `1:27:58`
@@ -75,4 +85,4 @@ afleveringen: 10
 - **Waarom-keten (kinderen en wetenschap)**: Neem een verschijnsel, bv. een regenboog. → Leg uit hoe waterdruppels licht breken en welke golflengtes kleuren geven. → Vraag steeds 'waar komt dat vandaan' tot het antwoord 'ik weet het niet' is. → Gebruik de overgebleven onbekende pas als plek voor vragen over God. — [[0411 - Brian Keating I’m Spending $200 Million To Explore Why We Exist! How God]] `40:22`
 
 ## Verwant
-[[Authenticity]], [[Gratitude]], [[Trauma]], [[Work-life balance]], [[Grief]], [[Resilience]], [[Parenting]], [[Forgiveness]], [[Self-worth]], [[Relationships]], [[Comfort zone]], [[Imposter syndrome]], [[Cold exposure]], [[Leadership]], [[Confidence]]
+[[Resilience]], [[Gratitude]], [[Authenticity]], [[Grief]], [[Social media]], [[Fatherhood]], [[Parenting]], [[Forgiveness]], [[Trauma]], [[Leadership]], [[Work-life balance]], [[Confidence]], [[Communication]], [[Comfort zone]], [[Cold exposure]]

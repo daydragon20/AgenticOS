@@ -15,4 +15,4 @@ afleveringen: 1
 - Het Great British Medalists-onderzoek vergeleek 'super-elite' atleten met elite atleten; de eerste groep had meer jeugdtrauma (Kelly Holmes pesten, Tom Daley verloor zijn vader, Andy Murray overleefde Dunblane). Trauma geeft een leegte die ze met topsport vullen. ⚠️ — [[0067 - The Secret To Loving Your Work with Bruce Daisley]] `47:36`
 
 ## Verwant
-[[Remote work]], [[Employee engagement]], [[Corporate culture]], [[Autonomy]], [[Childhood trauma]], [[Ego depletion]], [[Team size]], [[Default mode network]], [[Burnout]], [[Happiness]], [[Creativity]], [[Career]], [[Loneliness]], [[Collective effervescence]], [[Resilience]]
+[[Default mode network]], [[Creativity]], [[Remote work]], [[Autonomy]], [[Corporate culture]], [[Career]], [[Social connection]], [[Childhood trauma]], [[Loneliness]], [[Affect]], [[Ego depletion]], [[Content moderation]], [[Team size]], [[Employee engagement]], [[Regulation]]

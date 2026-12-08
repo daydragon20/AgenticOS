@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 3
+afleveringen: 4
 ---
 # Veganism
 
-*Komt voor in 3 aflevering(en).*
+*Komt voor in 4 aflevering(en).*
 
 ## Hoe gasten het zien
 - Kan gezond zijn met supplementen, maar is volgens Yeo een dieet voor de bevoorrechten en geen eis voor iedereen. — [[0218 - The Weight Loss Scientist You've Been LIED To About Calories, Dieting & L]]
@@ -22,6 +22,7 @@ afleveringen: 3
 - Een plantaardig dieet kan veilig zijn mits je suppletie neemt (B12, jodium) en let op ijzer en calcium. Het is echter een dieet voor mensen die kunnen kiezen en niet realistisch voor iemand die met twee minimumloonbanen kinderen moet voeden. — [[0218 - The Weight Loss Scientist You've Been LIED To About Calories, Dieting & L]] `1:10:06`
 - De wereld hoeft niet vegan te worden; 10 tot 20 procent minder vlees en vleesproducten door iedereen heeft enorme milieuwinst en is ook goed voor de gezondheid. Politiek (COP26) liet 'minder vlees eten' buiten de discussie uit angst voor de landbouwlobby. — [[0218 - The Weight Loss Scientist You've Been LIED To About Calories, Dieting & L]] `1:11:40`
 - Cole werd na tien jaar vegan omdat hij last kreeg van vermoeidheid, brainfog en spijsverteringsklachten; hij kreeg niet genoeg compleet eiwit, biologisch beschikbaar ijzer, B12/folaat en echt vitamine A (retinol, enkel dierlijk). Supplementen waren synthetisch, wat voor hem de vraag opriep of het dan het ideale dieet was. ⚠️ — [[0231 - The Food Doctor The 4 Foods You MUST Avoid If You Want To Be Healthy! - D]] `1:00:44`
+- Veganisten en vegetariers krijgen nauwelijks creatine uit voeding en merken volgens Patrick vaak een groot effect (energie, minder slaapbehoefte) van 5-10 g suppletie. ⚠️ — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `1:44:14`
 
 ## Verwant
-[[Intermittent fasting]], [[BMI]], [[Alkaline diet]], [[Gluten intolerance]], [[MC4R]], [[Safe fat carrying capacity]], [[Muscle mass]], [[Fiber]], [[Calorie]], [[Food environment]], [[Fruit juice]], [[Orthorexia]], [[Added sugar]], [[Genetics]], [[Body positivity]]
+[[Intermittent fasting]], [[Resistance training]], [[Muscle mass]], [[Protein]], [[Fiber]], [[Alcohol]], [[Insulin resistance]], [[Metabolic flexibility]], [[Fruit juice]], [[MC4R]], [[Food environment]], [[Added sugar]], [[Weight stigma]], [[Caloric availability]], [[Obesity]]

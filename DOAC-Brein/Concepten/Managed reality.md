@@ -17,4 +17,4 @@ afleveringen: 1
 - Het voor de hand liggende dragen we met een sociale boete: dat Fauci niet eerlijk was over de oorsprong van COVID en dat vragen over EcoHealth Alliance werden ontmoedigd noemt hij 'duidelijk waar'. ⚠️ — [[0623 - Are We Living In A Managed Reality The Truth About AI, Iran & Human Extin]] `43:40`
 
 ## Verwant
-[[Air gap]], [[Special access program]], [[Nuclear weapons]], [[Maatschappij]], [[Geopolitics]], [[Labor market]], [[Transhumanism]], [[Wetenschap]], [[Race dynamics]], [[Capitalism]], [[Universal basic income]], [[AI safety]], [[Prompt engineering]], [[Parenting]], [[Geometric Unity]]
+[[Maatschappij]], [[Geometric Unity]], [[AI alignment]], [[Peer review]], [[Race dynamics]], [[Critical thinking]], [[Air gap]], [[Universal basic income]], [[Leadership]], [[Transhumanism]], [[Mitochondria]], [[Superintelligence]], [[AI safety]], [[Parenting]], [[Agentic AI]]

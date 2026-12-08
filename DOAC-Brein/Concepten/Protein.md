@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 20
+afleveringen: 22
 ---
 # Protein
 
-*Komt voor in 20 aflevering(en).*
+*Komt voor in 22 aflevering(en).*
 
 ## Hoe gasten het zien
 - Het meest verzadigende macronutrient; kost veel energie om te verteren, waardoor ongeveer 30 procent van de eiwitcalorieen verloren gaat. — [[0218 - The Weight Loss Scientist You've Been LIED To About Calories, Dieting & L]]
@@ -22,6 +22,7 @@ afleveringen: 20
 - Vrouwen hebben meer eiwit nodig, vooral na training en ouder wordend door anabole resistentie. — [[0426 - The Exercise & Nutrition Scientist The Truth About Exercising On Your Per]]
 - Richtlijn van circa 1 gram eiwit per pond lichaamsgewicht voor spieropbouw. — [[0459 - Anti-Aging Expert (Peter Attia) Anti-aging Cure No One Talks About! 50% C]]
 - Eiwit behoudt spier tijdens afvallen, verzadigt en verbetert de verhouding vet/spier; prioriteit bij elke maaltijd. — [[0470 - The Truth About Creatine, Belly Fat, and Getting Shredded! Jeff Cavaliere]]
+- Totale dagelijkse eiwitinname is de kern; voor spieropbouw 1,6-2,2 g per kg doellichaamsgewicht. — [[0505 - Fat Burning Expert The Real Reason You Can’t Lose Weight! PCOS, Menopause]]
 - Eiwit combineren met creatine geeft iets meer spiermassa en prestatie; de meeste mensen halen genoeg eiwit, wel op kwaliteit letten. — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]]
 - Totale eiwitinname over de dag telt; het 'anabole venster' van 15 minuten na de training is grotendeels onwaar. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]]
 - Hoge complete-eiwit-per-calorie-voeding, zoals eieren, mager vlees en vis. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]]
@@ -64,6 +65,14 @@ afleveringen: 20
 - **Prioriteer eiwit bij elke maaltijd.** — Behoud van spier tijdens afvallen en verzadiging. — [[0470 - The Truth About Creatine, Belly Fat, and Getting Shredded! Jeff Cavaliere]] `1:53:07`
 - **Neem creatine (monohydraat) en eiwitpoeder.** — Meer kracht en spier, mogelijk hersenvoordelen. — [[0470 - The Truth About Creatine, Belly Fat, and Getting Shredded! Jeff Cavaliere]] `1:53:07`
 - **Kies eiwitpoeder van hoge kwaliteit.** — Isolaat 90% eiwit versus 80%; spiking verhoogt het etiketgehalte zonder kwaliteit. — [[0470 - The Truth About Creatine, Belly Fat, and Getting Shredded! Jeff Cavaliere]] `2:01:23`
+- **Bij vasten: krijg je eiwit binnen en doe weerstandstraining.** — Voorkomt spierverlies door minder maaltijden. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `2:02:19`
+- **Verdeel eiwit over de dag; haast je niet met een shake na de training.** — Training houdt de spieren ~24 uur gevoelig voor aminozuren. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `2:05:58`
+- **Haal eerst je dagtotaal aan eiwit; verdeel het daarna zo dat het voor jou comfortabel en volhoudbaar is.** — Het dagtotaal is de taart, verdeling en timing zijn bijzaak. — [[0505 - Fat Burning Expert The Real Reason You Can’t Lose Weight! PCOS, Menopause]] `05:43`
+- **Eet 1,6-2,2 g eiwit per kg doellichaamsgewicht om spier op te bouwen of te behouden.** — Maximale spiergroei en vetverlies met behoud van spier. — [[0505 - Fat Burning Expert The Real Reason You Can’t Lose Weight! PCOS, Menopause]] `12:33`
+- **Vrouwen: begin op 1,6 g per kg doelgewicht en verhoog zo nodig.** — Hoger vetpercentage en lagere vetvrije massa. — [[0505 - Fat Burning Expert The Real Reason You Can’t Lose Weight! PCOS, Menopause]] `15:44`
+- **Eet een mix van eiwitbronnen; wie vegan is moet vooral het totaal van calorieen en eiwit op orde brengen.** — Dierlijk eiwit is anabool sterker maar bij optimaal totaal geen verschil in spiergroei. — [[0505 - Fat Burning Expert The Real Reason You Can’t Lose Weight! PCOS, Menopause]] `17:17`
+- **Gebruik eiwitshakes om je eiwittarget gemakkelijk te halen.** — Eenvoudig volhouden. — [[0505 - Fat Burning Expert The Real Reason You Can’t Lose Weight! PCOS, Menopause]] `19:51`
+- **Verlaag je verwachting in de overgang, maar houd eiwit en training gelijk.** — Klachten en stress maken naleving lastiger; er is niets speciaals nodig. — [[0505 - Fat Burning Expert The Real Reason You Can’t Lose Weight! PCOS, Menopause]] `34:20`
 - **Eet ongeveer 1,2-1,6 g eiwit per kg lichaamsgewicht per dag en let op de kwaliteit.** — Meer eiwit gaat niet automatisch naar spier; de meeste mensen halen genoeg. — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `53:04`
 - **Eet voor je traint indien mogelijk.** — Bloedsuiker en beschikbare brandstof voor de training; prestatie is altijd beter. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `31:18`
 - **Eet eiwitten met een hoge complete-eiwit-per-calorie-ratio.** — Efficiënter dan alternatieven. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `38:47`
@@ -104,6 +113,19 @@ afleveringen: 20
 - Vet bevat 9 kcal per gram tegen 4 voor eiwit en koolhydraten, dus maaltijden met vet lopen snel op in calorieën. Suiker is niet nodig en moeilijk te stoppen; eiwit helpt de verhouding vet/spier en verzadigt. — [[0470 - The Truth About Creatine, Belly Fat, and Getting Shredded! Jeff Cavaliere]] `27:31`
 - Afvallen vraagt een calorietekort, maar de kwaliteit telt: met Twinkies in een tekort verlies je ook spier. Prioriteer eiwit om spier te behouden. — [[0470 - The Truth About Creatine, Belly Fat, and Getting Shredded! Jeff Cavaliere]] `37:23`
 - Isolaat is hoger gehalte eiwit dan concentraat (90% vs 80%). Slechte eiwitpoeders gebruiken amino acid spiking (glycine toevoegen) om het eiwitgehalte op het etiket op te krikken. — [[0470 - The Truth About Creatine, Belly Fat, and Getting Shredded! Jeff Cavaliere]] `2:01:23`
+- Intermittent fasting zonder krachttraining en zonder voldoende eiwit kan spiermassa kosten. Met weerstandstraining blijft de spiermassa behouden. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `2:02:19`
+- Het 'anabole venster' van 30-60 minuten na training is grotendeels een mythe: krachttraining sensibiliseert de aminozuurtransporters in de spier over zo'n 24 uur, dus je totale dagelijkse eiwitinname telt het zwaarst. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `2:05:58`
+- De hiërarchie van eiwit: dagtotaal is de taart, de verdeling over de dag is het dunne laagje glazuur en de timing rond de training komt daarna. Als je het dagtotaal haalt, heb je het spel grotendeels gewonnen. — [[0505 - Fat Burning Expert The Real Reason You Can’t Lose Weight! PCOS, Menopause]] `05:43`
+- Voor maximale spieradaptatie bij krachttraining ligt de ondergrens op 1,6 g per kg lichaamsgewicht (0,7 g per pond); wie de grenzen opzoekt kan tot 2,2 g per kg gaan. — [[0505 - Fat Burning Expert The Real Reason You Can’t Lose Weight! PCOS, Menopause]] `08:19`
+- Een hoge eiwitinname kan helpen bij vetverlies; studies van Antonio en collega's gaven proefpersonen 3,3-4,4 g per kg (80-100 g extra) en zagen geen vetwinst; dit gebeurde in vrije leefomstandigheden bij krachttrainers. ⚠️ — [[0505 - Fat Burning Expert The Real Reason You Can’t Lose Weight! PCOS, Menopause]] `13:04`
+- Vrouwen beginnen bijna altijd aan de lage kant (1,6 g/kg doelgewicht) omdat ze een hoger vetpercentage en lagere vetvrije massa hebben; verhoog zo nodig. — [[0505 - Fat Burning Expert The Real Reason You Can’t Lose Weight! PCOS, Menopause]] `15:44`
+- Een hoge eiwitinname is bij gezonde mensen veilig voor nieren, lever en botten; alleen bij bestaande chronische nierziekte is voorzichtigheid geboden, al moet je daar ook de keerzijde van weinig eiwit (sarcopenie) wegen. — [[0505 - Fat Burning Expert The Real Reason You Can’t Lose Weight! PCOS, Menopause]] `16:14`
+- Dierlijke eiwitten stimuleren spiereiwitsynthese sterker dan plantaardige, met mycoproteine als uitzondering. Maar bij een optimaal dagtotaal (1,6 g/kg) is er in twee studies van 12 weken geen verschil in spiergroei tussen veganisten en omnivoren. — [[0505 - Fat Burning Expert The Real Reason You Can’t Lose Weight! PCOS, Menopause]] `17:17`
+- Het beste dieet is volgens Aragon het dieet met genoeg eiwit, genoeg totale calorieen, vooral gezonde voeding en dat past bij je voorkeuren en verdraagzaamheid. — [[0505 - Fat Burning Expert The Real Reason You Can’t Lose Weight! PCOS, Menopause]] `31:47`
+- Het eiwitadvies is twee-laags: gemiddeld publiek met gemiddelde doelen 1,2-1,6 g/kg; wie de grenzen opzoekt 1,6-2,2 g/kg; fysiek wedstrijdpubliek mag er boven. — [[0505 - Fat Burning Expert The Real Reason You Can’t Lose Weight! PCOS, Menopause]] `34:51`
+- Eieren zijn volgens Aragon geen probleem: verzadigd vet beinvloedt bloedvetten meer dan voedingscholesterol. Hij eet zelf vier eieren per dag met goede bloedwaarden, al zijn dat zijn eigen waarden en wijkt hij af van het officiele advies van een per dag. ⚠️ — [[0505 - Fat Burning Expert The Real Reason You Can’t Lose Weight! PCOS, Menopause]] `49:21`
+- Veganisten kunnen evenveel spier opbouwen als omnivoren als ze genoeg totale calorieen en eiwit eten; problemen ontstaan meestal door te weinig calorieen en eiwit. — [[0505 - Fat Burning Expert The Real Reason You Can’t Lose Weight! PCOS, Menopause]] `1:31:39`
+- Bijna iedereen die te zwaar is of een vetprobleem heeft, eet te weinig eiwit. — [[0505 - Fat Burning Expert The Real Reason You Can’t Lose Weight! PCOS, Menopause]] `1:32:09`
 - Creatine plus kwalitatief eiwit geeft iets meer spiermassa en prestatie dan elk afzonderlijk; de meeste mensen halen tegenwoordig genoeg eiwit, vooral vegetariërs moeten iets meer eten voor alle essentiële aminozuren. — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `52:33`
 - Vasten leert je niet hoe je eet als je niet vast; in een beperkt eetvenster wordt het moeilijker genoeg eiwit, koolhydraten en vet binnen te krijgen. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `28:40`
 - Het 15-minutenvenster na training voor eiwit is grotendeels onwaar: spieren bouwen 10-72 uur eiwitfabrieken. Totale eiwitten en calorieën over 24 uur tellen. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `30:46`
@@ -122,6 +144,8 @@ afleveringen: 20
 - **Gabrielle Lyons eetdag**: Eerste maaltijd: shake met 30 tot 50 g wei-eiwit, collageen in koffie; vaak nuchter trainen → Tweede maaltijd: mager rundvlees, rijst of aardappel en groenten → Totaal ongeveer 110 tot 120 g eiwit (zij is ongeveer 110 lb) en 110 tot 120 g koolhydraten → Laatste maaltijd rond 19:00 met het gezin: 30 tot 50 g eiwit en ongeveer 50 g koolhydraten → Geen alcohol, consistent: één maaltijd of training haalt je niet van koers — [[0388 - The Anti-Obesity Doctor If You Don't Exercise, This Is What's Happening T]] `1:18:34`
 - **Eiwit voor en na training voor vrouwen**: Voor kracht: 15 g eiwit; voor cardio plus kracht: 15 g eiwit met 30 g koolhydraten → Na training: ongeveer 35 g eiwit binnen 45 minuten (vruchtbare leeftijd) → Na hoogintensieve training na ovulatie extra koolhydraten voor en na → Minimaal 15 kcal/kg vetvrije massa voor mannen; 30 kcal/kg voor vrouwen als basis — [[0426 - The Exercise & Nutrition Scientist The Truth About Exercising On Your Per]] `37:04`
 - **Spieropbouw volgens Attia**: Minimaal 10, liefst ± 20 sets per week per spiergroep → 1-2 herhalingen in reserve per set → Reeksen van 7-12 herhalingen → Intensiteit, frequentie, oefeningkeuze en techniek controleren → 1 gram eiwit per pond lichaamsgewicht — [[0459 - Anti-Aging Expert (Peter Attia) Anti-aging Cure No One Talks About! 50% C]] `1:25:02`
+- **Snel afvallen (crash dieet)**: Stel een calorietekort in van 20-40% onder onderhoud (circa 500-1.000 kcal) → Houd eiwit hoog → Train regelmatig zonder jezelf te blesseren → Accepteer dat je wat kracht verliest — [[0505 - Fat Burning Expert The Real Reason You Can’t Lose Weight! PCOS, Menopause]] `22:26`
+- **Vetverlies met spierbehoud**: Verlies 0,5-1% van je lichaamsgewicht per week → Train weerstand → Eet voldoende eiwit (1,6-2,2 g/kg) → Pas zo nodig het tempo aan bij perimenopauze of hooggetraind — [[0505 - Fat Burning Expert The Real Reason You Can’t Lose Weight! PCOS, Menopause]] `1:04:22`
 
 ## Verwant
-[[Sleep]], [[Insulin resistance]], [[Intermittent fasting]], [[Circadian rhythm]], [[Creatine]], [[Muscle mass]], [[Cortisol]], [[Dopamine]], [[Sarcopenia]], [[Fiber]], [[Resistance training]], [[Gut microbiome]], [[Strength training]], [[Vitamin D]], [[Ketogenic diet]]
+[[Insulin resistance]], [[Sleep]], [[Intermittent fasting]], [[Circadian rhythm]], [[Creatine]], [[Resistance training]], [[Muscle mass]], [[Fiber]], [[Dopamine]], [[Cortisol]], [[Sarcopenia]], [[Vitamin D]], [[Ketogenic diet]], [[Gut microbiome]], [[Melatonin]]

@@ -20,4 +20,4 @@ afleveringen: 1
 - Lie detectors die echt werken zijn een voorbeeld van wat superintelligentie kan uitvinden: goed als ze gebruikt worden op de machtigen, gevaarlijk (totalitarisme) als de machtigen ze gebruiken op iedereen. — [[0597 - Will AI Take Your Job Before 2030 OpenAI Whistleblower's Warning!]] `1:29:01`
 
 ## Verwant
-[[Rationalization]], [[Transparency]], [[AGI]], [[Safety case]], [[Lie detection]], [[AI 2040 Plan A]], [[Race dynamics]], [[Reinforcement learning]], [[Loss of control]], [[Interpretability]], [[AI 2027]], [[Pre-training]], [[Inference]], [[Existential risk]], [[Technological unemployment]]
+[[AI 2040 Plan A]], [[Intelligence explosion]], [[Neural network]], [[Pre-training]], [[AI alignment]], [[Race dynamics]], [[Citizens dividend]], [[AGI]], [[Reinforcement learning]], [[Loss of control]], [[Rationalization]], [[Inference]], [[Superintelligence]], [[AI regulation]], [[Safety case]]

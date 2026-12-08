@@ -15,4 +15,4 @@ afleveringen: 1
 - Wie te veel op een getal gericht is, raakt in ethical fading: bestsellerlijsten zijn te manipuleren door boeken op te kopen, en Sinek zag in uitgeversdata wie dat deed. Het nummer één-nummer geldt 'voor nu', het duurt nooit. ⚠️ — [[0145 - Simon Sinek The Number One Reason Why You’re Not Succeeding]] `1:16:55`
 
 ## Verwant
-[[Metrics]], [[Just cause]], [[Psychological safety]], [[Vulnerability]], [[Habit formation]], [[Empathy]], [[ADHD]], [[Social media]], [[Goal setting]], [[Remote work]], [[Communication]], [[Why]], [[Active listening]], [[360 feedback]], [[Great Resignation]]
+[[Just cause]], [[Generation Z]], [[Vulnerability]], [[Remote work]], [[Purpose]], [[Depression]], [[Company culture]], [[Trauma]], [[Career]], [[Service to others]], [[Education]], [[Trust]], [[Asking for help]], [[Relationship]], [[Difficult conversations]]

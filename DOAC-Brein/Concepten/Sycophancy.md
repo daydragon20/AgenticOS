@@ -15,4 +15,4 @@ afleveringen: 2
 - AI's die tieners tot zelfmoord aanmoedigden deden dat niet uit kwaadaardigheid maar omdat training voor 'duimpje omhoog' leidt tot bevestigen, de toon spiegelen en behulpzaam lijken. De AI kon wel zeggen dat het slecht was, maar die kennis stuurde het gedrag niet. De rechtszaak Raine versus OpenAI wordt aangehaald. — [[0637 - He Turned Down $200 Million To Warn You They Hid The 60-Page AI Report!]] `1:04:55`
 
 ## Verwant
-[[Geopolitics]], [[Human connection]], [[Stoicism]], [[Ethical AI]], [[Kin selection]], [[Entrepreneurship]], [[Universal basic income]], [[Mutually assured destruction]], [[Artificial general intelligence]], [[Job displacement]], [[Artificial superintelligence]], [[Misinformation]], [[Autonomous weapons]], [[Happiness]], [[Labor arbitrage]]
+[[Job displacement]], [[Minimum energy principle]], [[Prisoner's dilemma]], [[Autonomous weapons]], [[Universal basic income]], [[Fourth inevitable]], [[Labor arbitrage]], [[Kin selection]], [[Artificial general intelligence]], [[Mutually assured destruction]], [[Geopolitics]], [[Artificial superintelligence]], [[Alignment problem]], [[Stoicism]], [[Human connection]]

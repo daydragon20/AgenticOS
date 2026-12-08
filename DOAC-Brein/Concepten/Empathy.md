@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 52
+afleveringen: 53
 ---
 # Empathy
 
-*Komt voor in 52 aflevering(en).*
+*Komt voor in 53 aflevering(en).*
 
 ## Hoe gasten het zien
 - Joe's empathie groeide met zijn kinderen en het besef dat we allemaal verbonden zijn. — [[0061 - Joe Wicks on Addiction, Childhood Trauma, Depression And World Domination]]
@@ -45,6 +45,7 @@ afleveringen: 52
 - Empathie maakt vrouwen sterke leiders maar maakt moeilijke beslissingen als ontslag lastiger; houd beide zijden in balans. — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]]
 - Emotionele en cognitieve empathie als basis van relaties; neurodiverse mensen empathiseren anders. — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]]
 - Gebrek aan empathie voor jongens en mannen kostte de Democraten volgens Newsom steun. — [[0496 - Gavin Newsom, The Next President Of The US America's At Breaking Point &]]
+- Proberen te begrijpen waar iemand staat zonder het eens te zijn; dat is geen sympathie of vergeving. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]]
 - Vance zegt vooral de mens achter de politieke tegenstander te willen begrijpen en liever te mild dan te cynisch te zijn. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]]
 
 ## Advies
@@ -177,6 +178,9 @@ afleveringen: 52
 - Empathie heeft twee kanten: ze maakt vrouwen goede leiders, maar maakt moeilijke beslissingen zoals ontslag extra pijnlijk. Houd beide in balans. — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]] `42:28`
 - Autistische mensen empathiseren niet minder maar anders (soms hyperempathisch tot shutdown). Twee neurodiverse mensen empathiseren uitstekend met elkaar; neurotypisch met neurodivers is lastiger, wat een 'myth' is die in de diagnosecriteria nog staat. ⚠️ — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `01:56:08`
 - Jongeren zoeken zin en gemeenschap; Republikeinen en de manosphere speelden daarop in en gebruikten het als wapen, terwijl de Democraten empathie misten. ⚠️ — [[0496 - Gavin Newsom, The Next President Of The US America's At Breaking Point &]] `51:16`
+- Empathie betekent proberen te begrijpen waar iemand staat, niet instemmen of excuseren; bij de 16-jarige dader kwam zijn eigen misbruik naar boven zonder zijn daad goed te praten. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `47:37`
+- Sociale media verlagen de drempel voor dreigementen en empathie: haat is makkelijker te typen dan te zeggen, en sterke sociale banden (gezin, geloof, instituties) die mensen tegenhouden eroderen. ⚠️ — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `2:25:52`
+- Als je mensen demoniseert, rechtvaardig je geweld tegen hen ('hoe groter de held, hoe groter de schurk'); woorden zijn je machtigste wapen. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `2:34:39`
 - Zijn donkere kant volgens zijn vrouw: groot wantrouwen en het gevoel dat alles uit elkaar kan vallen, ook in een goed huwelijk. Zijn lichte kant: een zeer hoog empathisch vermogen en de neiging het beste in mensen te zien. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `12:18`
 - Hij probeert politieke tegenstanders niet te haten en neemt aan dat de meeste mensen goed zijn; liever te mild dan te cynisch, want cynisme over andermans motieven is een slechte uitgangspositie. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `16:55`
 - Van binnen ziet hij Trump als warm, genereus en gastvrij, en als intelligent; de media zouden een eendimensionaal beeld geven van een persoon die hij alleen kende uit ruzies met journalisten. ⚠️ — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `1:07:58`
@@ -193,4 +197,4 @@ afleveringen: 52
 - **Empathie-en-structuur bij een driftbui**: Benoem wat je kind voelt ('ik zie dat je dat echt wilt') → Erken hoe moeilijk het is → Stel de grens kalm ('maar dat kan niet voor het eten') → Herhaal zonder toe te geven als het kind weer schreeuwt (broken record) → Blijf bij het kind en wissel empathie en structuur af — [[0446 - Child Attachment Expert Hidden Dangers Of Daycare, It Might Be Causing Fu]] `23:38`
 
 ## Verwant
-[[Resilience]], [[Parenting]], [[Self-awareness]], [[Communication]], [[Leadership]], [[Trauma]], [[Authenticity]], [[Social media]], [[Purpose]], [[Anxiety]], [[Mental health]], [[Happiness]], [[Therapy]], [[Grief]], [[Loneliness]]
+[[Resilience]], [[Parenting]], [[Leadership]], [[Communication]], [[Self-awareness]], [[Trauma]], [[Authenticity]], [[Purpose]], [[Social media]], [[Anxiety]], [[Happiness]], [[Relationships]], [[Mental health]], [[Therapy]], [[Grief]]

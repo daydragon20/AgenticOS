@@ -17,4 +17,4 @@ afleveringen: 1
 - Je moet 'psychotisch voorzichtig' zijn met waarop je je eigenwaarde baseert; er is altijd iets beters (iemands huis, Elon Musks raket). Hij waardeert prestatie maar moet voorkomen dat het zijn zelfbeeld beschadigt. — [[0146 - Tom Bilyeu From Broke & Sleeping On The Floor To A $1 Billion Business]] `15:31`
 
 ## Verwant
-[[Striving]], [[Personal responsibility]], [[Skill acquisition]], [[Mental health]], [[Focus]], [[Empathy]], [[Web3]], [[Forgiveness]], [[Storytelling]], [[Hedonic adaptation]], [[Social media]], [[Rumination]], [[Polarization]], [[Diet]], [[Affirmations]]
+[[Hedonic adaptation]], [[Detachment]], [[Storytelling]], [[Striving]], [[Affirmations]], [[Neuroplasticity]], [[Trust]], [[Victimhood]], [[Personal responsibility]], [[Skill acquisition]], [[Insecurity]], [[Forgiveness]], [[Meditation]], [[Communication in relationships]], [[Comparison]]

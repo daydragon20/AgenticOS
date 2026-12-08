@@ -32,4 +32,4 @@ afleveringen: 1
 - Mannen vinden vrouwen aantrekkelijker, beter ruiken, geven meer fooi bij strippers en vinden bewegende silhouetten sexyer rond de ovulatie dan daarbuiten: ze zijn afgestemd op estrogeensignalen. — [[0408 - Oestrogen Expert Birth Control Changes Who You Are...Would You Still Love]] `01:04:34`
 
 ## Verwant
-[[Parental investment]], [[Estrogen]], [[Sex hormone binding globulin]], [[Intrasexual competition]], [[Muscle growth]], [[Sexual desire]], [[Immunocompetence]], [[Father absence]], [[Anxiety]], [[Menstrual cycle]], [[Hypergamy]], [[Progestin]], [[Copper IUD]], [[Adolescent brain development]], [[Cortisol]]
+[[Menstrual cycle]], [[Parental investment]], [[Progestin]], [[Depression]], [[Hormonal contraception]], [[Testosterone]], [[Adolescent brain development]], [[Bateman's principle]], [[Estrogen]], [[Intrasexual competition]], [[Fertility awareness method]], [[Muscle growth]], [[Hypergamy]], [[Libido]], [[Father absence]]

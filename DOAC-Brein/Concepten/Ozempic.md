@@ -28,4 +28,4 @@ afleveringen: 4
 - Na stoppen met GLP-1-medicijnen zou normale honger terugkomen, maar Lyon ziet in haar praktijk geen rebound bij intensieve leefstijlbegeleiding; ze stelt dat de 'kosten' het aanpakken van oude trauma's en coping zijn. ⚠️ — [[0388 - The Anti-Obesity Doctor If You Don't Exercise, This Is What's Happening T]] `1:08:09`
 
 ## Verwant
-[[Longevity]], [[Insulin resistance]], [[Intermittent fasting]], [[Community]], [[Breakfast]], [[GLP-1]], [[Autophagy]], [[Obesity]], [[Ultra-processed food]], [[Dopamine]], [[Anabolic resistance]], [[Sarcopenia]], [[Purpose]], [[Protein]], [[Stress]]
+[[Insulin resistance]], [[Longevity]], [[Dopamine]], [[Breakfast]], [[Obesity]], [[Ultra-processed food]], [[Community]], [[Autophagy]], [[GLP-1]], [[Intermittent fasting]], [[Sarcopenia]], [[Purpose]], [[Protein]], [[Anabolic resistance]], [[Stress]]

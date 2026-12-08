@@ -13,4 +13,4 @@ afleveringen: 1
 - Het beeld van jonge succesvolle oprichters is een beschikbaarheidsbias. De leeftijd van de meest succesvolle CEO's ligt in het midden van de veertig tot de vijftig; ervaring en mislukkingen verrijken ideeën. ⚠️ — [[0260 - The Psychology Master The Colour That Makes You Attractive, How Your Name]] `30:21`
 
 ## Verwant
-[[Color psychology]], [[Action]], [[Grit]], [[Mindset]], [[Nature]], [[Gratitude]], [[Recombination]], [[Nine-ending crisis]], [[Stuckness]], [[Addiction]], [[Brainstorming]], [[Expectations]], [[Curiosity]], [[Pareto principle]], [[Habit]]
+[[Hedonic adaptation]], [[Quitting]], [[Name fluency]], [[Creativity]], [[Acceptance]], [[Well-being]], [[Social facilitation]], [[Luck]], [[Habit]], [[Experimentation]], [[Meaning]], [[Career]], [[Compound effect]], [[Weather]], [[Symbols]]

@@ -18,4 +18,4 @@ afleveringen: 1
 - Chelsea haalde in een transferperiode veel dure spelers met lange contracten; Lampard noemt dat onervaren en naief, maar de intenties van de eigenaren goed. Hij vindt dat er tijd moet zijn en dat de spelers talent hebben. ⚠️ — [[0263 - Frank Lampard Finally Speaks Out About What REALLY Happened At Chelsea (E]] `57:44`
 
 ## Verwant
-[[Standards]], [[Hindsight bias]], [[Authenticity]], [[Recruitment]], [[Man-management]], [[Relationships]], [[Mental resilience]], [[Social media]], [[Coping mechanism]], [[Impostor syndrome]], [[Parenting]], [[Overthinking]], [[Team culture]], [[Work ethic]], [[Fear of failure]]
+[[Work ethic]], [[Comfort zone]], [[Delegation]], [[Fear of failure]], [[Authenticity]], [[Leadership]], [[Bar raisers]], [[Coping mechanism]], [[Overthinking]], [[Boundaries]], [[Parenting]], [[Recruitment]], [[Grief]], [[Social media]], [[Mental resilience]]

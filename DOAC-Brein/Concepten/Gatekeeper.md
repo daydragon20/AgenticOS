@@ -18,4 +18,4 @@ afleveringen: 1
 - Poortwachters zijn weg: het publiek kiest, soms zonder reden. Steven vertelt dat een radiozender hem twee uur auditie liet doen zonder feedback, waarna hij zelf een podcast begon. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]] `1:27:10`
 
 ## Verwant
-[[Self-honesty]], [[Authenticity]], [[Priorities]], [[Family]], [[Therapy]], [[Legacy]], [[Humility]], [[Imitation]], [[Social media]], [[Mastery]], [[Entrepreneurship]], [[Perspective]], [[Fatherhood]], [[Regret]], [[Faith]]
+[[Creativity]], [[Comfort zone]], [[Late bloomer]], [[Priorities]], [[Authenticity]], [[Imitation]], [[Mentorship]], [[Work-life balance]], [[Regret]], [[Humility]], [[Ego]], [[Self-honesty]], [[Family]], [[Social media]], [[Therapy]]

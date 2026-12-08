@@ -17,4 +17,4 @@ afleveringen: 1
 - **Voorbeeldportefeuille voor een gewone belegger**: ±60% in brede index van aandelen buiten de VS → 5-10% in edelmetaal → Een beetje vastgoed als dat handig is → Rest in obligaties → Lang vasthouden en niet veel handelen — [[0592 - Billionaire's WARNING I'm SELLING. The Crash Is Already Here!]] `1:00:11`
 
 ## Verwant
-[[Cryptocurrency]], [[Endocrine disruptor]], [[Bond]], [[Fertility]], [[Tragedy of the commons]], [[Pesticide]], [[Social media]], [[Diversification]], [[Momentum]], [[Artificial intelligence]], [[Social contract]], [[Economic inequality]], [[AI alignment]], [[Sperm count]], [[Microplastics]]
+[[Endocrine disruptor]], [[AI alignment]], [[Sperm count]], [[Economic inequality]], [[Market efficiency]], [[Momentum]], [[Diversification]], [[Pesticide]], [[Value investing]], [[Microplastics]], [[Career risk]], [[Tragedy of the commons]], [[Social media]], [[Birth rate]], [[Social contract]]

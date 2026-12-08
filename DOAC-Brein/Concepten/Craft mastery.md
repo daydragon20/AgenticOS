@@ -20,4 +20,4 @@ afleveringen: 1
 - Outsider-zijn als kind kan later een superkracht worden: je blijft vasthouden aan dat gevoel en gebruikt het. Met één voet in je vak en één voet in de rest van het leven heb je hefboomwerking om je werk ergens interessants naartoe te brengen. — [[0212 - Derren Brown UNLOCK The Secret Power Of Your Mind!]] `1:06:12`
 
 ## Verwant
-[[Delayed gratification]], [[Authenticity]], [[Gratitude]], [[Pride]], [[Relationships]], [[Goal setting]], [[Misdirection]], [[Stoicism]], [[Narrative]], [[Communication]], [[Trauma]], [[Anxiety]], [[Shadow]], [[Meaning]], [[Law of attraction]]
+[[Narrative]], [[Law of attraction]], [[Skepticism]], [[Goal setting]], [[Locus of control]], [[Hypnosis]], [[Meaning]], [[Trauma]], [[Gratitude]], [[Authenticity]], [[Pride]], [[Placebo effect]], [[Midlife]], [[Embarrassment]], [[Introversion]]

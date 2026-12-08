@@ -32,4 +32,4 @@ afleveringen: 3
 - Gebruik 'team' in plaats van 'werknemers' als je over mensen met namen en gezichten praat; 'employee' is een technische term. — [[0176 - Simon Sinek The Advice Young People NEED To Hear]] `1:15:57`
 
 ## Verwant
-[[Resilience]], [[Leadership]], [[Mental health]], [[Social media]], [[Trauma]], [[Work-life balance]], [[Burnout]], [[Personal brand]], [[Remote work]], [[Fear]], [[Toxic positivity]], [[Focus]], [[Self-care]], [[Therapy]], [[Privilege]]
+[[Leadership]], [[Resilience]], [[Trauma]], [[Work-life balance]], [[Social media]], [[Burnout]], [[Personal brand]], [[Mental health]], [[Remote work]], [[Fear]], [[Self-care]], [[Friendship]], [[Hustle culture]], [[Privilege]], [[Relationship]]

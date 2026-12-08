@@ -38,4 +38,4 @@ afleveringen: 5
 - Het excuus 'ik heb geen tijd' klopt volgens Mah niet: iedereen heeft 5 minuten voor een afbouwroutine en kan de omgeving optimaliseren. 'Ik slaap wel in het laagseizoen' is achterstevoren: wie in het seizoen een schuld meesleept begint op achterstand, wie in het laagseizoen schuld inloste begint op nul. — [[0373 - The Woman Who Helps Athletes Sleep Stop Having Showers Just Before Bed! N]] `1:22:16`
 
 ## Verwant
-[[Sleep]], [[Circadian rhythm]], [[Caffeine]], [[Longevity]], [[Melatonin]], [[REM sleep]], [[Sleep hygiene]], [[Alcohol]], [[Chronotype]], [[Mental health]], [[Insomnia]], [[Anxiety]], [[Blue light]], [[Deep sleep]], [[Sleep inertia]]
+[[Circadian rhythm]], [[Sleep]], [[Caffeine]], [[Longevity]], [[Melatonin]], [[Sleep hygiene]], [[REM sleep]], [[Alcohol]], [[Chronotype]], [[Anxiety]], [[Insomnia]], [[Mental health]], [[Deep sleep]], [[Sleep inertia]], [[Insulin resistance]]

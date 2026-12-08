@@ -13,4 +13,4 @@ afleveringen: 1
 - Content geeft onfaire toegang: mensen komen naar jou toe in plaats van dat jij in de rij staat; haar bedrijven hebben geen outbound sales. — [[0258 - The Money Expert From $0 to Millions In 2 Years Without Any Hard Work! Co]] `1:07:12`
 
 ## Verwant
-[[Content marketing]], [[Delayed gratification]], [[Seller financing]], [[Social comparison]], [[Goal setting]], [[Skin in the game]], [[Deal structuring]], [[Compound interest]], [[Sales]], [[Sweat equity]], [[Identity change]], [[A players]], [[Personal P&L review]], [[Ownership]], [[Divorce]]
+[[Sales]], [[Who not how]], [[Personal P&L review]], [[Boring business]], [[Networking]], [[Delayed gratification]], [[Leadership]], [[Ownership]], [[Business acquisition]], [[A players]], [[Mentorship]], [[Sweat equity]], [[Seller financing]], [[Compound interest]], [[Social comparison]]

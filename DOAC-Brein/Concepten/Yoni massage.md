@@ -18,4 +18,4 @@ afleveringen: 1
 - **Foria Pleasure Protocol**: Breng een cacaoboter-melt met CBD in de vagina in. → Smeer 'awaken' opwindingsolie op vulva en omliggende delen. → Voeg glijolie toe voor glijden. → Dribbel borstolie op borsten en tepels en spreid uit (bv. met haar tegen hem aan, terwijl ze over haar dag praat). — [[0412 - Orgasm Queen Do This For 20 Minutes Before Having Sex & Have Sex With The]] `1:22:31`
 
 ## Verwant
-[[Sex education]], [[Sexual trauma]], [[STI testing]], [[Platinum rule]], [[Orgasm gap]], [[Radical honesty]], [[Oxytocin]], [[Sexual biohacking]], [[Communication]], [[Erectile tissue]], [[Safety and novelty]], [[Expanded orgasm]], [[Pornography]], [[Mercy sex]], [[Cortisol]]
+[[Safety and novelty]], [[Libido vs desire vs arousal]], [[Oxytocin]], [[Sex education]], [[Body image]], [[Non-monogamy]], [[Sexual biohacking]], [[Platinum rule]], [[Erectile tissue]], [[Pelvic floor]], [[Ejaculatory choice]], [[Couples therapy]], [[Mercy sex]], [[Arousal]], [[Communication]]

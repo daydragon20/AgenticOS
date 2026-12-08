@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 36
+afleveringen: 38
 ---
 # Trust
 
-*Komt voor in 36 aflevering(en).*
+*Komt voor in 38 aflevering(en).*
 
 ## Hoe gasten het zien
 - Basis van elk team: zonder vertrouwen geen eerlijk debat en geen echte commitment aan een besluit. — [[0066 - I Won 11 World Titles Because They Said I Couldn't - Anna Hemmings MBE]]
@@ -33,6 +33,8 @@ afleveringen: 36
 - Vertrouwen, dat door ontrouw wordt vernield en stap voor stap moet worden herbouwd. — [[0385 - The Gottman Doctors Affairs Can Actually Save Your Relationship! But If Y]]
 - Wie eerlijk is, ook over eigen zwaktes, wordt gezien als waarheidsspreker en behoudt vertrouwen op lange termijn. — [[0452 - The Speaking Coach The One Word All Liars Use! Stop Saying This Word, It']]
 - Een sprong in het onbekende; in relaties en op het werk betekent het dat de ander je rug dekt. — [[0482 - The Sex Expert (Esther Perel) The Relationship Crisis No One Talks About]]
+- Je kunt niemand 100% vertrouwen; mensen hebben een goede en slechte kant. — [[0506 - Former CIA Spies The CIA Tried To Ban This Story! We're Leaving The US by]]
+- Vertrouwen moet verdiend worden over tijd en consistentie; onvoorwaardelijk vertrouwen weggeven maakt kwetsbaar. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]]
 - De band tussen een natie en haar jonge mensen is een contract gebouwd op vertrouwen; als leiders liegen, wordt het uitgehold. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]]
 
 ## Advies
@@ -65,6 +67,10 @@ afleveringen: 36
 - **Let op betrouwbaarheid: doet de ander wat hij of zij zegt en belt hij of zij als hij te laat is?** — Toont consideratie voor jouw tijd en energie. — [[0385 - The Gottman Doctors Affairs Can Actually Save Your Relationship! But If Y]] `23:06`
 - **Als je bent vreemdgegaan: beantwoord elke vraag volledig transparant, zeg oprecht sorry (honderden keren) en luister zonder defensiviteit.** — Eerste fase van herstel; PTSD verdwijnt niet. — [[0385 - The Gottman Doctors Affairs Can Actually Save Your Relationship! But If Y]] `1:49:57`
 - **Vraag bij ruzie waarvoor je vecht.** — De inhoud van de ruzie is zelden de kern. — [[0482 - The Sex Expert (Esther Perel) The Relationship Crisis No One Talks About]] `1:16:16`
+- **Maak een communicatieplan met je partner voor noodsituaties.** — Zo weet de ander dat je veilig bent zonder verkeer dat opvalt. — [[0506 - Former CIA Spies The CIA Tried To Ban This Story! We're Leaving The US by]] `59:04`
+- **Omring je met mensen die goed gereguleerd en stabiel zijn.** — Je neemt de emotionele norm van je omgeving over. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `38:51`
+- **Heb iemand die je eerlijk corrigeert en raadpleeg hem als je 'rood ziet'.** — Emotie vertroebelt beslissingen; vertrouwde stemmen corrigeren. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `1:53:19`
+- **Geef vertrouwen alleen na verdienen en houd je binnenste kring klein.** — Onvoorwaardelijk vertrouwen weggeven maakt je kwetsbaar. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `2:03:10`
 - **Wees als leider eerlijk over wat je van jonge mensen vraagt en schilder geen tegenstander als Hitler als dat niet klopt.** — Liegen, ook onbedoeld, put het vertrouwen en het patriottisme van jongeren uit. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `38:36`
 
 ## Inzichten
@@ -149,6 +155,12 @@ afleveringen: 36
 - De meeste ruzies draaien om drie dingen: macht en controle (wie beslist), vertrouwen en zorg (heb je mijn rug), en respect en erkenning (waardeer je me). Vraag niet waar je over vecht maar waarvoor. — [[0482 - The Sex Expert (Esther Perel) The Relationship Crisis No One Talks About]] `1:15:44`
 - Op het werk zijn er vier relationele pijlers: vertrouwen, erbij horen, erkenning en collectieve veerkracht. Soft skills worden de nieuwe bottom line. — [[0482 - The Sex Expert (Esther Perel) The Relationship Crisis No One Talks About]] `1:18:21`
 - Vertrouwen is niet zeker weten maar een sprong in het onbekende; op het werk betekent het dat je op elkaar kunt rekenen, dat de ander je niet verraadt en geen eer opeist die jou toekomt. — [[0482 - The Sex Expert (Esther Perel) The Relationship Crisis No One Talks About]] `1:18:51`
+- Daten binnen de CIA wordt aangemoedigd, omdat je een partner buiten de dienst constant moet voorliegen en relaties daardoor kapotgaan. — [[0506 - Former CIA Spies The CIA Tried To Ban This Story! We're Leaving The US by]] `08:15`
+- Jihee leerde bij vluchtelingen dat 'dat kan hier niet gebeuren' een leugen is; ook buren kunnen omslaan. Je kunt niemand 100% vertrouwen. — [[0506 - Former CIA Spies The CIA Tried To Ban This Story! We're Leaving The US by]] `1:58:21`
+- Een verhoorder die oordeelt sluit mensen af. Een neutrale, luisterende houding zorgt dat mensen eerlijk zijn; in teams geldt hetzelfde: als mensen bang zijn voor je reactie, filteren ze slecht nieuws weg. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `44:31`
+- Je hebt iemand in je binnenste kring nodig die je durft te corrigeren en wiens oordeel je vertrouwt; en bij 'rood zien' vraag je iemand om raad voor je beslist. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `1:52:19`
+- Je binnenste kring wordt kleiner met de leeftijd. Echte vrienden zijn mensen met onvoorwaardelijk vertrouwen, over tijd bewezen; kwaliteit boven kwantiteit. ⚠️ — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `1:55:24`
+- Je hebt verantwoordelijkheid voor welke omgeving en relaties je kiest; als hetzelfde patroon steeds terugkeert, kijk wat jij toeliet. Vertrouwen moet je verdienen over tijd. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `2:01:38`
 - Zijn donkere kant volgens zijn vrouw: groot wantrouwen en het gevoel dat alles uit elkaar kan vallen, ook in een goed huwelijk. Zijn lichte kant: een zeer hoog empathisch vermogen en de neiging het beste in mensen te zien. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `12:18`
 - Leiders mogen patriottisme alleen aanspreken als het echt nodig is. De Irak-oorlog was volgens hem misbruik: Saddam als 'Hitler' afschilderen putte het reservoir van vertrouwen tussen natie en jongeren uit. ⚠️ — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `36:03`
 - Een oorlog tegen terrorisme was volgens Vance niet existentieel zoals WO II voor Groot-Brittannië; leiders moeten eerlijk zijn over wat ze van jongeren vragen, anders is het vertrouwen weg. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `38:36`
@@ -159,6 +171,7 @@ afleveringen: 36
 - **Bank worden voor een vertrouwensmarkt**: Interview de spelers en vind wat er mis is met bestaande aanbieders → Wees eerlijk, consistent en betrouwbaar → Garandeer betalingen en neem het stiff-risico zelf → Check kredietwaardigheid van spelers voordat je krediet geeft — [[0273 - How I Manipulated The World's Richest Men “They Lost $100 Million In One]] `35:48`
 - **Vijfstappen herstel na een ruzie**: Noem elk de gevoelens die je had. → Vertel je kant vanuit 'ik', terwijl de ander meeschrijft, samenvat en valideert. → Deel triggers uit je verleden ('enduring vulnerabilities'). → Neem verantwoordelijkheid voor je aandeel en verontschuldig je. → Noem één ding dat jij en één ding dat je partner kan doen om herhaling te voorkomen. — [[0337 - The Gottman Doctors Women Tend to Be More Unhappily Married, 96% Of Non-C]] `01:14:39`
 - **Verifieer vertrouwen bij vervalste media**: Ga er niet van uit dat een video of bericht echt is omdat het echt lijkt → Controleer of een betrouwbare instelling het verifieert (officiele site van een gerenommeerd medium) → Behandel anonieme bronnen op sociale media als niet-geverifieerd — [[0382 - Yuval Noah Harari This Election Will Tear The Country Apart! AI Will Cont]] `52:30`
+- **Noodcommunicatieplan voor partners (combo plan)**: Maak een gedeeld niet-attribueerbaar e-mailaccount. → Schrijf een conceptmail (nooit verzenden) als levensteken. → Spreek vaste tijdvensters af: 8, 12, 24, 48 uur. → Na elk venster controleert de ander het concept; bij natuurramp ook ontmoetingsplek via dezelfde weg. — [[0506 - Former CIA Spies The CIA Tried To Ban This Story! We're Leaving The US by]] `59:04`
 
 ## Verwant
-[[Resilience]], [[Parenting]], [[Communication]], [[Leadership]], [[Trauma]], [[Relationships]], [[Social media]], [[Purpose]], [[Grief]], [[Identity]], [[Active listening]], [[Mental health]], [[Therapy]], [[Entrepreneurship]], [[Ego]]
+[[Resilience]], [[Communication]], [[Parenting]], [[Leadership]], [[Trauma]], [[Relationships]], [[Purpose]], [[Social media]], [[Grief]], [[Identity]], [[Active listening]], [[Ego]], [[Therapy]], [[Mental health]], [[Self-awareness]]

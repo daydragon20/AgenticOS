@@ -16,4 +16,4 @@ afleveringen: 2
 - Een rechtvaardige vrede betekent dat de schuldigen gestraft worden of dat er minstens een pad is naar bestraffing; mensen die alles verloren hebben hebben een proces of morele troost nodig. — [[0626 - President Zelenskyy Leading Ukraine Through War and the Cost of Peace]] `01:24:12`
 
 ## Verwant
-[[Hunter-gatherers]], [[Allomothering]], [[Status]], [[Heart rate variability]], [[Sleep]], [[Neurodiversity]], [[Habit formation]], [[Pets]], [[Dating apps]], [[Sexual selection]], [[Power]], [[Religion]], [[Evolutionary psychology]], [[Autonomy]], [[Kindness]]
+[[Alcohol]], [[Autonomy]], [[Dating apps]], [[Honest signals]], [[Social connection]], [[Marriage]], [[Evolutionary psychology]], [[Loneliness]], [[Fertility rate]], [[Anxiety]], [[Allomothering]], [[Experiences vs possessions]], [[Habit formation]], [[Power]], [[Status]]

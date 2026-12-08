@@ -3,7 +3,7 @@ type: thema
 ---
 # Gewoonten & productiviteit
 
-42 afleveringen.
+43 afleveringen.
 
 ## Kernconcepten
 [[Loneliness]], [[Motivation]], [[Sleep]], [[Habit]], [[Gratitude]], [[Stress]], [[Addiction]], [[Resilience]], [[Trauma]], [[Dopamine]], [[Circadian rhythm]], [[Intrinsic motivation]], [[Burnout]], [[Anxiety]], [[Exercise]], [[Procrastination]], [[Neuroplasticity]], [[Self-awareness]], [[Comfort zone]], [[Identity]], [[Values]], [[Social media]], [[Cortisol]], [[Self-compassion]], [[Psychological safety]], [[Habit formation]], [[Imposter syndrome]], [[Discipline]], [[Melatonin]], [[Consistency]], [[Social connection]], [[Opportunity cost]], [[Purpose]], [[Mindset]], [[Creativity]], [[Fear of failure]], [[Grief]], [[Emotional regulation]], [[Alcohol]], [[Attention]]
@@ -13,6 +13,7 @@ type: thema
 - [[0624 - Neuroscientist Dr Sahar Yousef How to Break Phone Addiction and Focus]]
 - [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]]
 - [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]]
+- [[0505 - Fat Burning Expert The Real Reason You Can’t Lose Weight! PCOS, Menopause]]
 - [[0470 - The Truth About Creatine, Belly Fat, and Getting Shredded! Jeff Cavaliere]]
 - [[0424 - The Dopamine Expert Doing This Once A Day Fixes Your Dopamine! What Alcoh]]
 - [[0421 - The Leading Body Language & Behaviour Expert Manipulation Tricks The Mili]]

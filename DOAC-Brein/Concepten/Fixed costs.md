@@ -14,4 +14,4 @@ afleveringen: 1
 - **Houd je vaste lasten onder de 50-60% van je netto inkomen, vooral huis en auto.** — Te hoge vaste lasten zijn de kern van geldstress. — [[0394 - Ramit Sethi Never Split The Bill, It's A Red Flag & Renting Isn't Wasting]] `01:08:30`
 
 ## Verwant
-[[Generosity]], [[Money types]], [[Debt]], [[Guilt-free spending]], [[Money dials]], [[Investing]], [[Prenup]], [[Joint account]], [[Relationships]], [[Conscious spending plan]], [[Identity spending]], [[Compound interest]], [[Gender roles]], [[Rich life vision]], [[Diversification]]
+[[Gender roles]], [[Identity spending]], [[Budget]], [[Automatic investing]], [[Financial independence]], [[Mortgage]], [[Generosity]], [[Prenup]], [[Marriage]], [[Investing]], [[Diversification]], [[Children and money]], [[Housing]], [[Debt]], [[Opportunity cost]]

@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 4
+afleveringen: 5
 ---
 # Endocrine disruptors
 
-*Komt voor in 4 aflevering(en).*
+*Komt voor in 5 aflevering(en).*
 
 ## Hoe gasten het zien
 - Stoffen zoals BPA en ftalaten die hormonale balans en vruchtbaarheid verstoren. — [[0256 - The Miracle Doctor EVERYONE should start Fasting right now! (NEW SCIENCE)]]
@@ -25,6 +25,7 @@ afleveringen: 4
 - Testosteron en zaadkwaliteit dalen volgens onderzoek; mogelijke oorzaken zijn zittend leven, metabole ziekten, microplastics en hormoonverstorende stoffen (correlationeel, niet bewezen causaal). ⚠️ — [[0338 - The Better-Sex Doctor The Link Between Masturbating & Prostate Cancer! Th]] `35:17`
 - Obesogenen zoals PFAS (teflon), tributyltin, BPA, ftalaten, parabenen en vlamvertragers bootsen hormonen na en laten vetcellen groeien los van calorieen. DDE (afbraakproduct van DDT) in de urine van zwangere vrouwen voorspelt obesitas bij het kind 11 jaar later. ⚠️ — [[0351 - The Glucose Expert The Only Proven Way To Lose Weight Fast! Health Expert]] `1:12:07`
 - Chemicaliën uit plastic, teflon, thermisch papier en warm opgewarmde takeaway-verpakkingen kunnen in voeding lekken; cohortstudies koppelen blootstelling aan lastiger zwanger worden. — [[0356 - The Pregnancy Doctor Pregnancy Halves Every Year After 32! If You Want 2+]] `51:29`
+- Blikjes zijn bekleed met plastic dat BPA afgeeft; een studie meldde ± 1000% hogere BPA-waarden na soep uit blik. Producten 'BPA-vrij' bevatten vaak BPS, dat volgens meerdere studies hetzelfde of erger doet; beide verstoren hormonen (oestrogeenachtig). — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `2:30:17`
 
 ## Verwant
-[[Cortisol]], [[Insulin resistance]], [[Dopamine]], [[Microbiome]], [[Progesterone]], [[Estrogen]], [[Menstrual cycle]], [[Menopause]], [[Testosterone]], [[Sleep]], [[Stress]], [[Continuous glucose monitor]], [[Gut health]], [[Vitamin D]], [[Blood sugar]]
+[[Insulin resistance]], [[Dopamine]], [[Cortisol]], [[Menstrual cycle]], [[Resistance training]], [[Testosterone]], [[Muscle mass]], [[Estrogen]], [[Vitamin D]], [[Microbiome]], [[Menopause]], [[Autophagy]], [[Magnesium]], [[Progesterone]], [[Circadian rhythm]]

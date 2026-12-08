@@ -21,4 +21,4 @@ afleveringen: 1
 - Komisar: seksuele voorlichting is te veel en te vroeg (9-jarigen leren over anale seks), maar mist verbinding, relaties en de levensboog. ⚠️ — [[0485 - THE FEMINISM DEBATE Is Feminism Betraying Women The Hidden Risk Of Casual]] `48:25`
 
 ## Verwant
-[[Educational gender gap]], [[Vasopressin]], [[Agency]], [[Oxytocin]], [[Autonomy]], [[Gender roles]], [[Emotional regulation]], [[Sexual revolution]], [[Dual income]], [[Sociosexuality]], [[Chivalry]], [[Emotional freedom]], [[Narcissism]], [[Manosphere]], [[Pornography]]
+[[Gender roles]], [[Sociosexuality]], [[Emotional freedom]], [[Dual income]], [[Autonomy]], [[Maternal feminism]], [[Educational gender gap]], [[Oxytocin]], [[Emotional regulation]], [[Attachment]], [[Guilt]], [[Chivalry]], [[Narcissism]], [[Vasopressin]], [[Sexual revolution]]

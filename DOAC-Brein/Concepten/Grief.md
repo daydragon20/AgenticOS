@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 84
+afleveringen: 88
 ---
 # Grief
 
-*Komt voor in 84 aflevering(en).*
+*Komt voor in 88 aflevering(en).*
 
 ## Hoe gasten het zien
 - Verlies na een gebroken relatie; verwerking is niet lineair en gaat met pieken en dalen. — [[0057 - E56 She Cheated On Me and Thats Not All - with Dr. Aria]]
@@ -75,6 +75,9 @@ afleveringen: 84
 - Rouw na het overlijden van zijn moeder in 2017: laat het toe, huil, en de herinneringen worden later gelukkiger. — [[0477 - Jimmy Fallon I Wasn’t Prepared For The Hate… It Was Brutal. I Was Starvin]]
 - De gast sloot zijn rouw om de vermoorde leraar door liefde te sturen naar de vlammen van verdriet en woede in zijn lichaam. — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]]
 - Rouw om zijn moeder en spijt over onuitgesproken dingen. — [[0496 - Gavin Newsom, The Next President Of The US America's At Breaking Point &]]
+- Het overlijden van zijn vader dwong hem volwassen te worden en meer betrokken te zijn in plaats van onder de indruk. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]]
+- Rouw is volgens Tomlinson individueel; bij hem werd het verdrongen door de taak om voor zijn zussen en grootouders te zorgen en keert het onvoorspelbaar terug. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]]
+- Tyson noemt de dood van zijn ouders op hoge leeftijd verdrietig maar niet tragisch. — [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]]
 - Zijn moeder verloor drie kinderen; als vader begrijpt hij nu de catastrofe die hij als kind niet zag. — [[0588 - Archaeology WARNING They Secretly Found Antarctica 300 Years Before Us -]]
 - Hij huilde niet toen zijn grootmoeder stierf, maar twee dagen later wel; hij treurt nog om het feit dat ze zijn vrouw nooit ontmoette. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]]
 - Er is geen juiste manier om te rouwen; lijden bewijst geen liefde. — [[0599 - Why Are You Still Letting Fear Control Your Future]]
@@ -136,6 +139,9 @@ afleveringen: 84
 - **Zet je persoonlijke pijn af tegen tijdelijk fysiek ongemak om het te relativeren.** — Pijn die blijft is van een andere orde dan tijdelijk lijden. — [[0468 - Chris Eubank Jr I Was Paid $ For The Fight! The Night Before, My Dad Fina]] `39:31`
 - **Laat rouw toe en ga er helemaal doorheen.** — Je kunt niet eeuwig huilen; het verdriet verandert in dankbaarheid. — [[0477 - Jimmy Fallon I Wasn’t Prepared For The Hate… It Was Brutal. I Was Starvin]] `1:20:30`
 - **Zeg tegen dierbaren wat je moet zeggen en praat vaak.** — Zo heb je geen spijt als ze er niet meer zijn. — [[0477 - Jimmy Fallon I Wasn’t Prepared For The Hate… It Was Brutal. I Was Starvin]] `1:19:59`
+- **Leef in het moment en verwerk verlies zonder jezelf te beschuldigen.** — Het leven vindt alleen nu plaats. — [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]] `01:50:49`
+- **Ga na een slecht nieuws niet blind in hoop of ontkenning: wees eerlijk met een zieke ouder, maar spaar haar waar nodig.** — Hij wilde zijn moeder niet laten voelen dat zij hem pijn deed terwijl zij hoopvol was. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]] `1:01:29`
+- **Geef rouwende mensen een taak voor anderen als dat past, maar besef dat het verdriet blijft.** — Doel gaf hem een reden om op te staan; het verdriet verdween er niet door. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]] `1:07:13`
 - **Praat open met je gezin over wat er gebeurt en aanvaard de naderende dood.** — Ontkenning ontneemt agency en tijd en maakt de rouw zwaarder; voorspelbare dood geeft minder schade. — [[0625 - What Do 1,500 Dying Patients Reveal About Love, Regret & The Afterlife]] `56:45`
 - **Wees fysiek aanwezig bij het sterven van een geliefde.** — Aanwezigheid en gedeelde rouw ondersteunen de rouw; steriliseren en dehumaniseren schaadt. — [[0625 - What Do 1,500 Dying Patients Reveal About Love, Regret & The Afterlife]] `57:47`
 - **Draag rouw in de ene hand en dankbaarheid in de andere.** — Daar zit volgens Kerr de vrede in. — [[0625 - What Do 1,500 Dying Patients Reveal About Love, Regret & The Afterlife]] `1:01:23`
@@ -358,6 +364,23 @@ afleveringen: 84
 - Zijn moeder wilde niet dat hij de politiek in ging omdat zijn vader politiek volgde, verloor, in schulden raakte en wegging; ze had er spijt van op haar sterfbed. — [[0496 - Gavin Newsom, The Next President Of The US America's At Breaking Point &]] `32:24`
 - Zijn moeder koos voor euthanasie door ziekte en pijn; hij zat bij haar toen ze overleed. Haar laatste woorden waren 'vergeet me niet'. — [[0496 - Gavin Newsom, The Next President Of The US America's At Breaking Point &]] `34:29`
 - Hij beseft pas als vader hoe moeilijk haar opvoeding was; wat telt zijn herinneringen en momenten, niet wat mensen zeiden. — [[0496 - Gavin Newsom, The Next President Of The US America's At Breaking Point &]] `40:16`
+- Het overlijden van zijn vader (1992, vijf dagen in zijn eerste film) verankerde hem juist dieper. Hij besefte dat niemand meer zijn rug dekte, werd volwassener en zette zijn inzet op het spel. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `43:17`
+- Zijn moeder had geen tijd om afscheid te nemen: anders dan bij uni heeft een band geen tijdschaal, dus ze verloor haar zoon plots en hij was ook haar vriend en partner in het gezin. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]] `35:05`
+- Het vertrek van Zayn en de ontbinding voelde als rouw om de band: hij wilde iets wat hij niet meer kon hebben. De kamer in de vergaderdag voelde koud en leeg omdat iedereen plots aan zichzelf dacht. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]] `41:52`
+- Hij wilde bij de pauze een tijdsindicatie (een jaar, vijf, tien jaar) maar kreeg geen antwoord, wellicht omdat niemand durfde te zeggen wat ze eigenlijk wisten. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]] `43:56`
+- Na het nieuws over zijn moeders leukemie probeerde hij hoop te geven en zijn eigen angst te dempen om haar niet schuldig te laten voelen; zijn eerste reactie was ontkenning. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]] `1:00:58`
+- In de rouw versterken kleine ergernissen (een rits die niet sluit) het gevoel dat je alleen kunt verliezen; dat duurde ongeveer zes maanden en voelde als resentiment tegenover de wereld. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]] `58:23`
+- Optreden drie dagen na de dood van zijn moeder deed hij voor haar, omdat zij niet wilde dat haar ziekte zijn carrière raakte. Die ervaring geeft perspectief: niets is meer zo donker, en een radiozender die zijn single niet draait voelt daarbij onbeduidend. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]] `1:03:32`
+- Hij besefte pas na haar dood hoe afhankelijk hij van zijn moeders vertrouwen was; hij moest zelfvertrouwen opnieuw leren. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]] `1:06:11`
+- Zorgen voor zijn zussen, nan en opa gaf hem een doel in de donkerste dagen; zijn eigen rouw werd daardoor minder dominant. Het verdriet blijft aanwezig en brengt een onvoorspelbaar gevoel mee dat dingen plots kunnen veranderen. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]] `1:07:13`
+- Bij de dood van Felicity (18) voelde hij woede namens zijn gezin, ongeloof over het ongeluk en schuld: hij had zijn moeder beloofd op zijn zussen te passen, en voelde zich mislukt, ook al weet hij nu dat dat niet klopt. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]] `1:11:22`
+- Bij het nieuws van de politie ontkende hij de realiteit direct; later besefte hij hoe zwaar het was voor zijn beste vriend, die geen getrainde therapeut is maar toch moest steunen. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]] `1:13:58`
+- Wie iemand wil helpen die worstelt, merkt vaak dat het in het geheim gebeurt en dat 150% inzet niet genoeg is; hij ervoer dit bij Felicity en Liam. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]] `1:18:39`
+- Hij praat selectief over de verliezen omdat hij er niet door gedefinieerd wil worden en omdat tabloids het steeds opnieuw als narratief gebruiken. Het uitbrengen van 'Two of Us' opende de deur naar vragen en het projecteren van andermans trauma op hem. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]] `1:21:13`
+- Een journalist reageerde op zijn klacht met 'als je een lied over rouw schrijft, verwacht dan vragen'; Louis vindt zo'n reactie ongevoelig en gaf aan dat wie rouw kent dit niet zou zeggen. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]] `1:23:19`
+- Er is een verschil tussen verdrietig en tragisch: een tragisch leven wordt afgebroken door oorlog of nalatigheid, een volledig geleefd leven (zijn ouders op 89 en bijna 95) is verdrietig maar zelfs te vieren. — [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]] `30:54`
+- Het verlies van zijn ouders legde hem vooral op meer wijsheid te delen met zijn eigen kinderen, zoals hoe je met moeilijke mensen omgaat en natuur waardeert. — [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]] `31:59`
+- Zijn moeder koos in haar laatste fase zelf voor hospice zonder voedingssonde en stierf tien dagen later; hij is daar vrede mee gezien haar volle leven. — [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]] `46:26`
 - Een jeugd in India bij een zendingschirurg-vader (dissecties van opgehangen gevangenen vanaf zijn vierde/vijfde, de dood van zijn drie broers/zussen) gaf Hancock een gevoel van eenzaamheid en verlating en maakte hem tot buitenstaander, ook op een wrede kostschool in Durham. Hij ziet dat nu als voorrecht, omdat het hem een andere blik gaf. — [[0588 - Archaeology WARNING They Secretly Found Antarctica 300 Years Before Us -]] `1:14:08`
 - Hij huilde niet toen zijn grootmoeder stierf (hij wilde emotionele kracht tonen voor de familie) en huilde pas twee dagen later; hij rouwt nog en betreurt dat ze zijn vrouw nooit ontmoette. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `1:41:30`
 - Mensen beoordelen liefde naar hoeveel je lijdt, maar de overledene wil waarschijnlijk niet dat je lijdt; veranderde zo min mogelijk aan zijn leven en rouwt op zijn eigen manier. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `2:06:52`
@@ -379,4 +402,4 @@ afleveringen: 84
 - **Liefde sturen naar pijn in het lichaam**: Zoek waar je het gevoel (knoop, vlam, zinkend gevoel) in je lichaam voelt. → Focus er alleen op, zoals je op de adem focust. → Omzeil gedachten zoals 'ik wil dat dit weggaat' of 'waarom gebeurde dit'; voel alleen het gevoel. → Houd het met mededogen, als bij een rouwende vriend; stuur liefde in het gevoel. → Merk dat de scherpte smelt en je oké kunt zijn met niet oké zijn. — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]] `1:10:02`
 
 ## Verwant
-[[Resilience]], [[Parenting]], [[Creativity]], [[Leadership]], [[Relationships]], [[Purpose]], [[Social media]], [[Therapy]], [[Trauma]], [[Authenticity]], [[Happiness]], [[Gratitude]], [[Communication]], [[Mental health]], [[Anxiety]]
+[[Resilience]], [[Parenting]], [[Creativity]], [[Leadership]], [[Social media]], [[Purpose]], [[Relationships]], [[Authenticity]], [[Therapy]], [[Trauma]], [[Gratitude]], [[Happiness]], [[Communication]], [[Mental health]], [[Anxiety]]

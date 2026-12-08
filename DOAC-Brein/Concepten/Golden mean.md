@@ -21,4 +21,4 @@ afleveringen: 2
 - Opdringerig straatgedrag is 'gebrek aan modulatie': het draait om het juiste ding, op de juiste plek, het juiste moment en de juiste maat. Een beleefd compliment op een feestje is iets heel anders dan een groep mannen die een alleenstaande vrouw laat 's avonds benadert. Een empathisch man houdt rekening met dat de vrouw zich bedreigd kan voelen. — [[0383 - The Cancelled Professor Husbands Are More Dangerous Than You Think! Men A]] `1:10:53`
 
 ## Verwant
-[[Mate value]], [[Assortative mating]], [[Authenticity]], [[Premium effect]], [[Limerence]], [[Metacognition]], [[Habit formation]], [[Dating apps]], [[Intergenerational trauma]], [[Dark tetrad]], [[Therapy]], [[Conflict resolution]], [[Attachment style]], [[Active listening]], [[Self-actualization]]
+[[Assortative mating]], [[Mate value]], [[Attachment style]], [[Metacognition]], [[Dating apps]], [[Emotional intelligence]], [[Limerence]], [[Contempt]], [[Self-acceptance]], [[Marriage]], [[Self-esteem]], [[Authenticity]], [[Psychological well-being]], [[Neuroticism]], [[Hypergamy]]

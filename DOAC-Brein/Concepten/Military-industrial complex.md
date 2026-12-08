@@ -17,4 +17,4 @@ afleveringen: 2
 - Hij vermoedt de invloed van het militair-industrieel complex op het niet vrijgeven van bestanden; sommige redenen (geheime capaciteiten) vindt hij legitiem. ⚠️ — [[0399 - Ex-Pentagon Official The U.S Isn't Telling The Truth! Top-Secret UFO Enco]] `49:37`
 
 ## Verwant
-[[Nuclear deterrence]], [[Nuclear triad]], [[Investigative journalism]], [[Artificial intelligence]], [[Missile defense]], [[Continuity of government]], [[Sole presidential authority]], [[Conspiracy theory]], [[Nuclear war]], [[Trust vs suspicion]], [[Mad king logic]], [[Empathy]], [[Nuclear winter]], [[Disarmament]], [[Electromagnetic pulse]]
+[[Disarmament]], [[Sole presidential authority]], [[Artificial intelligence]], [[Missile defense]], [[Investigative journalism]], [[Conspiracy theory]], [[Nuclear war]], [[Trust vs suspicion]], [[Mutually assured destruction]], [[Electromagnetic pulse]], [[Nuclear deterrence]], [[Strategic deception]], [[Continuity of government]], [[Mad king logic]], [[Empathy]]

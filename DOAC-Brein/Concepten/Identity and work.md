@@ -13,4 +13,4 @@ afleveringen: 1
 - Het grootste risico van banenverlies is identiteitsverlies: bij de ondergang van de auto-industrie in de Midwest verloren mensen niet alleen werk maar hun gemeenschap (vakbondspicknick, Little League). De vraag 'wat doe je?' betekent 'wie ben je'; nieuwe bronnen van saamhorigheid zijn nodig. — [[0603 - Pete Buttigieg Saving the American Dream Before Time Runs Out]] `39:16`
 
 ## Verwant
-[[Campaign finance]], [[Family]], [[Bureaucracy]], [[Time stewardship]], [[Wealth tax]], [[National debt]], [[Alliances]], [[Credibility]], [[Responsibility]], [[Foreign policy]], [[Israel-Palestine]], [[Democracy]], [[Paid family leave]], [[Stein's law]], [[National service]]
+[[Responsibility]], [[Democratic Party]], [[Conflict of interest]], [[Education]], [[Courage]], [[Government]], [[Policy entrepreneur]], [[Capital gains tax]], [[Stein's law]], [[Billionaire power]], [[Credibility]], [[Democracy]], [[Security]], [[Leadership]], [[Foreign policy]]

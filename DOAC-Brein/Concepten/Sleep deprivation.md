@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 5
+afleveringen: 6
 ---
 # Sleep deprivation
 
-*Komt voor in 5 aflevering(en).*
+*Komt voor in 6 aflevering(en).*
 
 ## Hoe gasten het zien
 - Weinig slapen als versneller van de afglijding naar psychose. — [[0185 - David Harewood The Chilling Story Of How A Hollywood Star Lost His Mind]]
@@ -43,6 +43,7 @@ afleveringen: 5
 - Chronisch slaaptekort en insomnia zijn gekoppeld aan cognitieve achteruitgang en dementie, maar het kan ook dat slaappillen of de beginnende ziekte zelf de slaap veranderen; de causaliteit is niet vastgesteld. — [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]] `1:02:03`
 - Bij slaaptekort vallen er steeds meer en langer kleine plekken van de hersenschors stil ('local sleep'), wat cognitieve achteruitgang verklaart. — [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]] `1:18:34`
 - Slaaptekort en stemming zijn nauw verbonden: angst of depressie behandelen is veel moeilijker zonder de insomnie aan te pakken, en andersom. — [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]] `1:20:08`
+- Het brein profiteert van creatine vooral bij stress: slaaptekort, emotionele of cognitieve belasting, depressie of neurodegeneratie. Na 21 uur wakker blijven neutraliseerde 25-30 g creatine de cognitieve achteruitgang en presteerden mensen zelfs beter dan uitgeruste mensen (onderzoek van Darren Candow). ⚠️ — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `1:42:13`
 - Het brein maakt zelf creatine en gebruikt ongeveer 20 procent van de rustenergie; een gezond, uitgeruste brein heeft waarschijnlijk geen supplement nodig, een gestrest brein (slaaptekort, nachtdienst, tentamenweek) wel. — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `28:21`
 - Studies met slaaptekort: 20 g gaf acuut effect op MRI-metingen; één studie met 30 g (21 uur slaaploos) verhoogde hersencreatine en verminderde negatieve effecten, een lagere dosis (~14 g) deed dat niet. ⚠️ — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `30:24`
 - Je merkt hogere doses niet direct als slaperigheid wegnemen; het effect zit in taken de volgende dag zoals geheugen, puzzels en de Stroop-test. Hij benadrukt dat creatine het brein niet boost maar terugbrengt naar normaal. — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `34:28`
@@ -53,4 +54,4 @@ afleveringen: 5
 - **Creatineprotocol voor spier, bot en hersenen (Candow zelf)**: Neem dagelijks ongeveer 10 g creatine verspreid over de dag, bijvoorbeeld 5 g in je bidon tijdens het trainen en wat in de ochtend → Doe krachttraining drie tot vier dagen per week en gematigde cardio voor het bot-effect → Verhoog tijdelijk naar 20-25 g bij zware stress of tijdzone-reizen → Ga daarna terug naar de normale dosis — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `24:14`
 
 ## Verwant
-[[Sleep]], [[Creativity]], [[Trauma]], [[Alcohol]], [[Circadian rhythm]], [[Alzheimer's disease]], [[Authenticity]], [[Self-medication]], [[Meditation]], [[Parenting]], [[Anxiety]], [[Resilience]], [[Stress]], [[Glymphatic system]], [[Blue light]]
+[[Alcohol]], [[Circadian rhythm]], [[Creativity]], [[Sleep]], [[Trauma]], [[Insulin resistance]], [[Melatonin]], [[Alzheimer's disease]], [[Glymphatic system]], [[Depression]], [[Meditation]], [[Authenticity]], [[Parenting]], [[Anxiety]], [[Self-medication]]

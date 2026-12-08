@@ -13,4 +13,4 @@ afleveringen: 1
 - P. gingivalis kan de bloed-hersenbarriere passeren en maakt gingipaine-enzymen die neuronen afbreken. In het hersenvocht van Alzheimerpatienten werden gingipainen bij 97% aangetroffen tegen 0% bij mensen zonder Alzheimer. ⚠️ — [[0402 - The Functional Dentist New Research Linking Bleeding Gums & Cancer! If Yo]] `45:06`
 
 ## Verwant
-[[Sugar]], [[Oral hygiene]], [[Periodontitis]], [[Tooth erosion]], [[Systemic disease]], [[Fusobacterium nucleatum]], [[Sleep]], [[Fertility]], [[Probiotic]], [[Cardiovascular disease]], [[Dry mouth]], [[Xylitol]], [[Green tea]], [[Rheumatoid arthritis]], [[Smoking]]
+[[Systemic disease]], [[Genetic predisposition]], [[Tooth decay]], [[Xylitol]], [[Erectile dysfunction]], [[Oral microbiome]], [[Sugar]], [[Fusobacterium nucleatum]], [[Tooth erosion]], [[Gingivitis]], [[Pregnancy]], [[Mouth breathing]], [[Chronic inflammation]], [[Alzheimer's disease]], [[Smoking]]

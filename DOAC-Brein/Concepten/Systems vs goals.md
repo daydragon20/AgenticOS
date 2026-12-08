@@ -16,4 +16,4 @@ afleveringen: 1
 - Wat doe je vandaag dat je morgen blij maakt? Je stijgt niet naar je doelen maar valt terug op je systemen; kleine gaven aan jezelf in de toekomst (gezondheid, rijkdom, relaties) vragen moeite in het nu. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `07:45`
 
 ## Verwant
-[[Authenticity]], [[Novelty]], [[Skin]], [[Agency]], [[Youth]], [[Entrepreneurship]], [[Communication]], [[Regret]], [[Community]], [[Anxiety]], [[Alcohol]], [[Self-image]], [[Creativity]], [[Career]], [[Loneliness]]
+[[Dopamine]], [[Creativity]], [[Career]], [[Lifespan]], [[Mindfulness]], [[Thinking]], [[Public speaking]], [[Rejection]], [[Focus]], [[Failure]], [[Artificial intelligence]], [[Nuclear energy]], [[Cancel culture]], [[Resilience]], [[Hedonic treadmill]]

@@ -29,4 +29,4 @@ afleveringen: 3
 - Zijn vrouw stelde twee vragen: heb je alles bereikt wat je wilde, en is dit de volgende stap? Hij maakt nooit een grote beslissing alleen; ze is sinds haar 16e bij hem en houdt hem nuchter. — [[0583 - Bruno Fernandes Roy Keane Twisted My Words. They Offered Me £200M, I Said]] `1:21:07`
 
 ## Verwant
-[[Leadership]], [[Criticism]], [[Parenting]], [[Depression]], [[Resilience]], [[Organizational culture]], [[Work ethic]], [[Social media]], [[Attachment style]], [[Entrepreneurship]], [[Man management]], [[Alcohol]], [[Narcissism]], [[Trust]], [[Emotional expression]]
+[[Leadership]], [[Depression]], [[Parenting]], [[Criticism]], [[Organizational culture]], [[Resilience]], [[Work ethic]], [[Attachment style]], [[Alcohol]], [[Man management]], [[Trust]], [[Mental health stigma]], [[Self-questioning]], [[Emotional expression]], [[Winning mentality]]

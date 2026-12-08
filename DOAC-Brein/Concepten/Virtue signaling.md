@@ -20,4 +20,4 @@ afleveringen: 1
 - Steven: toegeven dat goed doen ook voor jezelf is (je voelt je goed of ziet er goed uit) bevrijdt; morele normen worden sterk door de samenleving bepaald, zoals vroeger bij slavernij. 'Servant hedonism' (een term van een blogvriend van Ali) zegt dat dienen van anderen jezelf ook gelukkiger maakt. — [[0093 - Productivity Expert How To Finally Stay Productive Ali Abdaal]] `1:32:52`
 
 ## Verwant
-[[Content marketing]], [[Authenticity]], [[Gratitude]], [[Status]], [[Consistency]], [[Quitting]], [[Effective altruism]], [[Procrastination]], [[Social comparison]], [[Sleep]], [[Spaced repetition]], [[Hedonic adaptation]], [[Accountability]], [[Productivity]], [[Extrinsic motivation]]
+[[Hedonic adaptation]], [[Quitting]], [[Time blocking]], [[Productivity]], [[Counterfactual impact]], [[Procrastination]], [[Journey before destination]], [[Gratitude]], [[Friction]], [[Authenticity]], [[Insecurity]], [[Active recall]], [[Extrinsic motivation]], [[Effective altruism]], [[Regret]]

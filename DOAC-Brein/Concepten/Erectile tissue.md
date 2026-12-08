@@ -21,4 +21,4 @@ afleveringen: 1
 - **Yoni-massage voor het vrijen**: Leg haar neer en gebruik olie. → Masseer vulva, mons, buitenste en binnenste lippen, clitoris en vestibule. → Gebruik eventueel een lay-on-vibrator. → Doe dit ook op losse dagen zonder gemeenschap. — [[0412 - Orgasm Queen Do This For 20 Minutes Before Having Sex & Have Sex With The]] `1:09:05`
 
 ## Verwant
-[[Yoni massage]], [[Sex education]], [[Sexual trauma]], [[STI testing]], [[Platinum rule]], [[Orgasm gap]], [[Radical honesty]], [[Oxytocin]], [[Sexual biohacking]], [[Communication]], [[Safety and novelty]], [[Expanded orgasm]], [[Pornography]], [[Mercy sex]], [[Cortisol]]
+[[Safety and novelty]], [[Libido vs desire vs arousal]], [[Oxytocin]], [[Sex education]], [[Body image]], [[Non-monogamy]], [[Sexual biohacking]], [[Platinum rule]], [[Pelvic floor]], [[Ejaculatory choice]], [[Yoni massage]], [[Couples therapy]], [[Mercy sex]], [[Arousal]], [[Communication]]

@@ -3,10 +3,10 @@ type: thema
 ---
 # Wetenschap & toekomst
 
-36 afleveringen.
+39 afleveringen.
 
 ## Kernconcepten
-[[Artificial intelligence]], [[Universal basic income]], [[Existential risk]], [[Superintelligence]], [[Consciousness]], [[AI alignment]], [[Recursive self-improvement]], [[Sleep]], [[Autonomous weapons]], [[Job displacement]], [[Large language model]], [[Cancer]], [[Mitochondria]], [[Microplastics]], [[Geopolitics]], [[Circadian rhythm]], [[Psychedelics]], [[Meditation]], [[Curiosity]], [[Scientific method]], [[Polarization]], [[Social media]], [[Ultra-processed food]], [[Exercise]], [[AGI]], [[Cybersecurity]], [[Deepfake]], [[Mutually assured destruction]], [[AI safety]], [[Free will]], [[Big Bang]], [[Simulation hypothesis]], [[Meaning of life]], [[AI agent]], [[AI regulation]], [[Capitalism]], [[Strait of Hormuz]], [[Reward hacking]], [[Depression]], [[Addiction]]
+[[Artificial intelligence]], [[Universal basic income]], [[Existential risk]], [[Superintelligence]], [[Consciousness]], [[AI alignment]], [[Recursive self-improvement]], [[Sleep]], [[Autonomous weapons]], [[Simulation hypothesis]], [[Meditation]], [[Curiosity]], [[Job displacement]], [[Large language model]], [[AI safety]], [[Free will]], [[Cancer]], [[Mitochondria]], [[Microplastics]], [[Religion]], [[Geopolitics]], [[Circadian rhythm]], [[Psychedelics]], [[Meaning]], [[Scientific method]], [[Polarization]], [[Social media]], [[Mortality]], [[Ultra-processed food]], [[Exercise]], [[AGI]], [[Creativity]], [[Cybersecurity]], [[Deepfake]], [[Mutually assured destruction]], [[Big Bang]], [[Meaning of life]], [[AI agent]], [[Humanoid robot]], [[Bitcoin]]
 
 ## Afleveringen
 - [[0637 - He Turned Down $200 Million To Warn You They Hid The 60-Page AI Report!]]
@@ -23,6 +23,9 @@ type: thema
 - [[0596 - Neil deGrasse Tyson Aliens, Simulation Theory and Black Holes]]
 - [[0588 - Archaeology WARNING They Secretly Found Antarctica 300 Years Before Us -]]
 - [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]]
+- [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]]
+- [[0508 - Roman Yampolskiy These Are The Only 5 Jobs That Will Remain In 2030 & Pro]]
+- [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]]
 - [[0493 - Eric Weinstein (Ex-Harvard Physicist) The Collapse Has Already Started! J]]
 - [[0492 - WW3 Threat Assessment The War Has Quietly Started & No One’s Trying to St]]
 - [[0483 - Godfather of AI I Tried to Warn Them, But We’ve Already Lost Control! Geo]]

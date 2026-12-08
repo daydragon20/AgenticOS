@@ -13,4 +13,4 @@ afleveringen: 1
 - Pancreatitis: een studie van de University of British Columbia vond dat Ozempic de kans negen keer verhoogt; nog steeds zeldzaam maar vergelijkbaar met steekwonden of erger dan bevallingspijn. — [[0346 - Ozempic Expert Ozempic Increases This Disease By A Factor Of 9! They're L]] `1:14:51`
 
 ## Verwant
-[[Gut health]], [[Comfort eating]], [[Addiction]], [[Adverse childhood experiences]], [[Yo-yo dieting]], [[Diet culture]], [[Longevity]], [[Muscle mass]], [[Unknown unknowns]], [[Addiction transfer]], [[Stigma]], [[Trauma]], [[Exercise]], [[Public health policy]], [[Thyroid cancer]]
+[[Sarcopenia]], [[Addiction transfer]], [[Reward system]], [[Trauma]], [[Muscle mass]], [[Adverse childhood experiences]], [[Bariatric surgery]], [[Suicide risk]], [[Obesity]], [[Diet culture]], [[Ultra-processed food]], [[Longevity]], [[Obesogenic environment]], [[Nutrition]], [[Type 2 diabetes]]

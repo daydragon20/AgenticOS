@@ -13,4 +13,4 @@ afleveringen: 1
 - Stein's law: wat niet eeuwig kan doorgaan, stopt. Schuld en politiek kunnen niet zo doorgaan, dus de keuze is hervorming of catastrofe; daarom werkt hij in de publieke zaak. — [[0603 - Pete Buttigieg Saving the American Dream Before Time Runs Out]] `59:30`
 
 ## Verwant
-[[Identity and work]], [[Campaign finance]], [[Family]], [[Bureaucracy]], [[Time stewardship]], [[Wealth tax]], [[National debt]], [[Alliances]], [[Credibility]], [[Responsibility]], [[Foreign policy]], [[Israel-Palestine]], [[Democracy]], [[Paid family leave]], [[National service]]
+[[Responsibility]], [[Democratic Party]], [[Conflict of interest]], [[Education]], [[Courage]], [[Government]], [[Policy entrepreneur]], [[Capital gains tax]], [[Billionaire power]], [[Credibility]], [[Democracy]], [[Security]], [[Leadership]], [[Foreign policy]], [[Alliances]]

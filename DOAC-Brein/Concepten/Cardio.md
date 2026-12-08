@@ -17,4 +17,4 @@ afleveringen: 1
 - Cardio helpt niet bij afvallen om twee redenen: je krijgt honger en eet meer, en het lichaam compenseert door de andere 23 uur minder calorieën te verbranden. ⚠️ — [[0240 - No.1 Heart Surgeon Cardio Is A Waste Of Time For Weight Loss! Philip Ovad]] `52:05`
 
 ## Verwant
-[[Sugar]], [[Cholesterol]], [[Continuous glucose monitor]], [[Whole food]], [[HDL cholesterol]], [[Processed food]], [[Sleep]], [[Longevity]], [[Visceral fat]], [[Triglycerides]], [[Fasting glucose]], [[Metabolic health]], [[Supplements]], [[Gary Taubes]], [[Waist circumference]]
+[[Supplements]], [[Resistance training]], [[Visceral fat]], [[Blood pressure]], [[Sugar]], [[Metabolic health]], [[Triglycerides]], [[Insulin resistance]], [[Longevity]], [[Carnivore diet]], [[Cholesterol]], [[Gary Taubes]], [[Processed food]], [[Waist circumference]], [[Vegan diet]]

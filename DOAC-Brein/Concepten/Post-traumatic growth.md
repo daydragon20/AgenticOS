@@ -21,4 +21,4 @@ afleveringen: 4
 - Mensen stoppen niet met leven omdat ze doodgaan: psychologische en spirituele groei (post-traumatische groei) was meetbaar tot in de laatste dagen, ook terwijl het lichaam achteruitgaat. — [[0625 - What Do 1,500 Dying Patients Reveal About Love, Regret & The Afterlife]] `1:07:07`
 
 ## Verwant
-[[Trauma]], [[Sleep]], [[Grief]], [[Active listening]], [[Loss aversion]], [[Gratitude]], [[Longevity]], [[Relationships]], [[Attachment style]], [[Anxiety]], [[Parenting]], [[Purpose]], [[Stress]], [[Love]], [[Hope]]
+[[Trauma]], [[Grief]], [[Sleep]], [[Loss aversion]], [[Active listening]], [[Attachment style]], [[Purpose]], [[Gratitude]], [[Longevity]], [[Anxiety]], [[Parenting]], [[Love]], [[Relationships]], [[Stress]], [[Psychedelics]]

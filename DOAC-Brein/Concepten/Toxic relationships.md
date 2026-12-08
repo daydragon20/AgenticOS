@@ -17,4 +17,4 @@ afleveringen: 1
 - De knieblessure was zijn grootste groei: hij vertraagde, herordende wat belangrijk was en haalde alles weg wat niet bij zijn weg naar nummer één paste. — [[0488 - Tom Aspinall The UFC Doesn't Want You To Know This! Jon Jones Wasn't Livi]] `1:06:19`
 
 ## Verwant
-[[OCD]], [[Ambition]], [[Fake it till you make it]], [[Consistency]], [[Sleep]], [[Autism]], [[Self-defense]], [[Injury]], [[Social media]], [[Financial planning]], [[Imposter syndrome]], [[Ego]], [[Parenting]], [[Anxiety]], [[Hypnotherapy]]
+[[Financial planning]], [[Autism]], [[Mental toughness]], [[Fake it till you make it]], [[Martial arts]], [[Ambition]], [[Financial stress]], [[Hypnotherapy]], [[Parenting]], [[Nutrition]], [[Anxiety]], [[Ego]], [[Consistency]], [[Social media]], [[Imposter syndrome]]

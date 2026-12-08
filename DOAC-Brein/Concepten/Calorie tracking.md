@@ -24,4 +24,4 @@ afleveringen: 1
 - **Eigen calorietekort controleren**: Weeg elke dag jezelf op hetzelfde moment als dat geen stress geeft → Bereken het weekgemiddelde en maandgemiddelde → Weeg je voedsel in plaats van volumes te schatten → Daalt het gemiddelde, dan zit je in een tekort; houd door → Bij een plateau: eet minder of beweeg meer om het tekort te herstellen — [[0333 - The Calories Expert Health Experts Are Wrong About Calories! The Surprisi]] `47:53`
 
 ## Verwant
-[[Sleep]], [[Calorie deficit]], [[Basal metabolic rate]], [[Accountability]], [[Hypertrophy]], [[Gut microbiome]], [[Load management]], [[Progressive overload]], [[Visceral fat]], [[Habit identity]], [[Intermittent fasting]], [[NEAT]], [[Healthy user bias]], [[Trauma]], [[GLP-1 agonist]]
+[[Calorie deficit]], [[Randomized controlled trial]], [[Resistance training]], [[Load management]], [[Sarcopenia]], [[Visceral fat]], [[Basal metabolic rate]], [[Trauma]], [[Metabolic adaptation]], [[Mindfulness]], [[Hypertrophy]], [[Pain science]], [[Progressive overload]], [[Gut microbiome]], [[NEAT]]

@@ -17,4 +17,4 @@ afleveringen: 1
 - Zijn vader zei dat hij niet hard genoeg zou zijn omdat hij uit een beschermd, welvarend milieu kwam; Eubank geeft hem gelijk dat kinderen uit armoede meer honger hebben, omdat ze geen andere deuren hebben. Hij koos zelf bewust de moeilijkste deur ondanks alle alternatieven. — [[0468 - Chris Eubank Jr I Was Paid $ For The Fight! The Night Before, My Dad Fina]] `1:37:34`
 
 ## Verwant
-[[Father-son relationship]], [[Rehydration clause]], [[Gratitude]], [[Public conflict]], [[Independence]], [[Negotiation]], [[Rematch]], [[Forgiveness]], [[Weight cutting]], [[Mortality awareness]], [[Dehydration]], [[Pain tolerance]], [[Fatherhood]], [[Doping]], [[Meaning]]
+[[Estrangement]], [[Dehydration]], [[Meaning]], [[Pain tolerance]], [[Gratitude]], [[Negotiation]], [[Forgiveness]], [[Independence]], [[Mental toughness]], [[Rehydration clause]], [[Grief]], [[Mortality awareness]], [[Motivation]], [[Public conflict]], [[Father-son relationship]]

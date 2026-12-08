@@ -61,4 +61,4 @@ afleveringen: 13
 - **Een pester aanspreken (trappenhuis-methode)**: Wacht tot je kalm bent; reageer niet in het moment. → Neem de persoon later apart. → Erken wat klopt. → Benoem het specifieke incident en dat je voortaan anders aangesproken wilt worden. → Houd het kort en respectvol, zeg dat er geen volgende keer hoeft te zijn. — [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]] `1:06:03`
 
 ## Verwant
-[[Authenticity]], [[Resilience]], [[Anxiety]], [[Relationships]], [[Parenting]], [[Leadership]], [[Social media]], [[Sleep]], [[Burnout]], [[Purpose]], [[Trauma]], [[Confidence]], [[Self-confidence]], [[Depression]], [[People pleasing]]
+[[Authenticity]], [[Resilience]], [[Anxiety]], [[Relationships]], [[Leadership]], [[Parenting]], [[Social media]], [[Purpose]], [[Sleep]], [[Burnout]], [[Trauma]], [[Confidence]], [[Depression]], [[Self-confidence]], [[People pleasing]]

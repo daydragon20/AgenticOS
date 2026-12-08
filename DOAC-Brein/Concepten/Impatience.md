@@ -21,4 +21,4 @@ afleveringen: 3
 - Ongeduld definieert Burkeman als willen dat iets sneller gaat dan het kan. Daar is geen rol voor, ook niet onderweg naar het ziekenhuis: wees urgent maar niet gefrustreerd. Hoe sneller dingen worden, hoe aanstootgevender een paar seconden wachten voelt. Honger naar verandering in je leven of samenleving is een ander soort ongeduld en kan nuttig zijn. — [[0125 - How To Finally Stop Procrastinating Oliver Burkeman]] `1:02:18`
 
 ## Verwant
-[[Self-awareness]], [[Ambition]], [[Relationships]], [[Imposter syndrome]], [[Focus]], [[Gratitude]], [[Addiction]], [[Prioritization]], [[Meaning of life]], [[Optimism]], [[Social comparison]], [[Hobbies]], [[Hedonic adaptation]], [[Goal setting]], [[Compounding]]
+[[Self-awareness]], [[Ambition]], [[Imposter syndrome]], [[Relationships]], [[Focus]], [[Hedonic adaptation]], [[Sales]], [[Acceptance]], [[Comfort zone]], [[Depression]], [[Gratitude]], [[Earning potential]], [[Envy]], [[Carrière]], [[Prioritization]]

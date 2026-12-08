@@ -15,4 +15,4 @@ afleveringen: 3
 - Mannen- en vrouwenbreinen verschillen sterk (Amens studie met 46.000 scans): vrouwen hebben betere frontale doorbloeding (impulscontrole, samenwerking) en een drukker limbisch systeem; vrouwen worden twee keer zo vaak depressief, mannen zitten 14 keer vaker in de gevangenis en plegen vaker suïcide door gewelddadige middelen. ⚠️ — [[0294 - The ADHD Doctor “I’ve Scanned 250,000 Brains” You (Steven Bartlett) Have]] `1:32:47`
 
 ## Verwant
-[[Mental health]], [[Relationships]], [[Social media]], [[Culture]], [[Networking]], [[Happiness]], [[Motivation]], [[Resilience]], [[Purpose]], [[Alcohol]], [[Loneliness]], [[Mindset]], [[Hindsight bias]], [[Authenticity]], [[Assertiveness]]
+[[Purpose]], [[Networking]], [[Culture]], [[Social media]], [[Motivation]], [[Happiness]], [[Resilience]], [[Relationships]], [[Mental health]], [[Alcohol]], [[Loneliness]], [[Hedonic adaptation]], [[Social influence]], [[Hustle culture]], [[Probabilistic thinking]]

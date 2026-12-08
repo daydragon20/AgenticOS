@@ -3,14 +3,15 @@ type: thema
 ---
 # Sport & topprestatie
 
-34 afleveringen.
+35 afleveringen.
 
 ## Kernconcepten
-[[Resilience]], [[Social media]], [[Mental health]], [[Leadership]], [[Grief]], [[Parenting]], [[Vulnerability]], [[Work-life balance]], [[Anxiety]], [[Happiness]], [[Failure]], [[Purpose]], [[Perfectionism]], [[Therapy]], [[Fatherhood]], [[Team culture]], [[Depression]], [[Gratitude]], [[Fear of failure]], [[Self-awareness]], [[Burnout]], [[Decision making]], [[Growth mindset]], [[Identity]], [[Emotional suppression]], [[Masculinity]], [[Accountability]], [[Legacy]], [[Passion]], [[Consistency]], [[Authenticity]], [[Childhood trauma]], [[Intrinsic motivation]], [[Comfort zone]], [[Creativity]], [[Visualization]], [[Trauma]], [[People pleasing]], [[Fame]], [[Regret]]
+[[Resilience]], [[Social media]], [[Leadership]], [[Mental health]], [[Grief]], [[Parenting]], [[Failure]], [[Vulnerability]], [[Fatherhood]], [[Team culture]], [[Work-life balance]], [[Anxiety]], [[Happiness]], [[Burnout]], [[Purpose]], [[Perfectionism]], [[Therapy]], [[Depression]], [[Gratitude]], [[Fear of failure]], [[Self-awareness]], [[Authenticity]], [[Decision making]], [[Growth mindset]], [[Identity]], [[Emotional suppression]], [[Masculinity]], [[Accountability]], [[Legacy]], [[Passion]], [[Consistency]], [[Childhood trauma]], [[Intrinsic motivation]], [[Comfort zone]], [[Creativity]], [[Visualization]], [[Trauma]], [[People pleasing]], [[Fame]], [[Regret]]
 
 ## Afleveringen
 - [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]]
 - [[0583 - Bruno Fernandes Roy Keane Twisted My Words. They Offered Me £200M, I Said]]
+- [[0521 - Jürgen Klopp Would You Go Back To Manage LFC... The Real Reason I Fell In]]
 - [[0488 - Tom Aspinall The UFC Doesn't Want You To Know This! Jon Jones Wasn't Livi]]
 - [[0468 - Chris Eubank Jr I Was Paid $ For The Fight! The Night Before, My Dad Fina]]
 - [[0374 - Francis Ngannou Breaks Down Sharing Heartbreaking Story I Don't Know The]]

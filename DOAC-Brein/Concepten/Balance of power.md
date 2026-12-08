@@ -19,4 +19,4 @@ afleveringen: 1
 - Het akkoord werd binnen 48 uur ondermijnd door de VS (raamakkoord in Libanon dat Israëlische aanwezigheid vastlegt, routes langs Iran door Hormuz zonder coördinatie, voorwaarden aan bevroren tegoeden). Daarop begon Iran weer te schieten. — [[0600 - URGENT UPDATE - Iran War Expert 70% Chance US Sends Troops To Iran THIS W]] `16:05`
 
 ## Verwant
-[[Suicide terrorism]], [[Escalation trap]], [[Asymmetric warfare]], [[War powers]], [[Military occupation]], [[Refining capacity]], [[Air power]], [[Geopolitics]], [[Strategic Petroleum Reserve]], [[Oil supply shock]], [[Domestic political violence]], [[Strait of Hormuz]], [[Midterm elections]], [[Regional hegemon]]
+[[War powers]], [[Strait of Hormuz]], [[Strategic Petroleum Reserve]], [[Suicide terrorism]], [[Refining capacity]], [[Air power]], [[Military occupation]], [[Escalation trap]], [[Regional hegemon]], [[Geopolitics]], [[Domestic political violence]], [[Asymmetric warfare]], [[Oil supply shock]], [[Midterm elections]]

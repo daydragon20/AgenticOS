@@ -18,4 +18,4 @@ afleveringen: 1
 - Vier successen bewust: na elke gewonnen race komt het team samen met champagne en deelt de vreugde, terwijl na een verlies wordt gekeken wat beter kan; ook na winst vraagt men hoe het beter kan. — [[0186 - Christian Horner The Truth Behind Red Bull Racing's Success!]] `47:09`
 
 ## Verwant
-[[Philanthropy]], [[Complacency]], [[Recruitment]], [[Breathing]], [[Decision-making speed]], [[Blame culture]], [[Attention to detail]], [[Anxiety]], [[Work-life balance]], [[Team culture]], [[Visualization]], [[Motivation]], [[Youth in leadership]], [[Resilience]], [[Adaptability]]
+[[Comfort zone]], [[Locus of control]], [[Complacency]], [[Adaptability]], [[Pressure management]], [[Blame culture]], [[Delegation]], [[Leadership]], [[Innovation]], [[Work-life balance]], [[Youth in leadership]], [[Breathing]], [[Attention to detail]], [[Anxiety]], [[Recruitment]]

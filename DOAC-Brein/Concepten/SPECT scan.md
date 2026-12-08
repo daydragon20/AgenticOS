@@ -20,4 +20,4 @@ afleveringen: 2
 - Een studie van Amen onder 21.000 mensen kon PTSS van traumatisch hersenletsel scheiden met hoge nauwkeurigheid; herhaald bij soldaten. — [[0437 - The No.1 Brain Doctor This Parenting Mistake Ruins Your Kids Brain!, Alco]] `39:53`
 
 ## Verwant
-[[Vitamin D]], [[Sleep]], [[Omega-3]], [[ADHD]], [[Automatic negative thoughts]], [[Trauma]], [[Alcohol]], [[Happiness]], [[Brain reserve]], [[Inflammation]], [[Dopamine]], [[Prefrontal cortex]], [[Sugar]], [[Traumatic brain injury]], [[Gratitude]]
+[[Alcohol]], [[Dopamine]], [[Trauma]], [[ADHD]], [[Brain reserve]], [[Vitamin D]], [[Inflammation]], [[Sleep]], [[Automatic negative thoughts]], [[Prefrontal cortex]], [[Happiness]], [[Omega-3]], [[Toxins]], [[Beweging]], [[Serotonin]]

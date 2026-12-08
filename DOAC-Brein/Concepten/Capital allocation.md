@@ -17,4 +17,4 @@ afleveringen: 1
 - Een spreker houdt zijn vermogen bewust simpel: cash, een huis, indexfondsen en wat aandelen van een bedrijf waar hij in het bestuur zit, één bankrekening en één beleggingsrekening. — [[0423 - The Top 7 Money Making Hacks For 2025 That Are PROVEN To Work! Do Not Buy]] `44:47`
 
 ## Verwant
-[[Cryptocurrency]], [[Delayed gratification]], [[Tax avoidance]], [[Paycheck to paycheck]], [[Skill stacking]], [[Conscious spending plan]], [[Deal structuring]], [[Compound interest]], [[Dollar cost averaging]], [[Buy borrow die]], [[Lifestyle inflation]], [[Ownership]], [[Leverage]], [[Diversification]], [[Automation]]
+[[Dopamine]], [[Dollar cost averaging]], [[Behavioural finance]], [[Ownership]], [[Paycheck to paycheck]], [[Diversification]], [[Automation]], [[Skill stacking]], [[Blockchain]], [[Compound interest]], [[Financial danger zone]], [[Self-custody]], [[Information asymmetry]], [[Target date fund]], [[Buy borrow die]]

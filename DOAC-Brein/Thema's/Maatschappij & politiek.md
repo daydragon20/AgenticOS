@@ -3,10 +3,10 @@ type: thema
 ---
 # Maatschappij & politiek
 
-77 afleveringen.
+83 afleveringen.
 
 ## Kernconcepten
-[[Artificial intelligence]], [[Social media]], [[Loneliness]], [[Universal basic income]], [[Resilience]], [[Addiction]], [[Authenticity]], [[Parenting]], [[Masculinity]], [[Geopolitics]], [[Remote work]], [[Grief]], [[Pornography]], [[Job displacement]], [[AI alignment]], [[Existential risk]], [[Superintelligence]], [[Entrepreneurship]], [[Inequality]], [[Wealth tax]], [[Childhood trauma]], [[Algorithm]], [[Therapy]], [[Empathy]], [[Leadership]], [[Misinformation]], [[Deepfake]], [[Regulation]], [[Depression]], [[Psychedelics]], [[Mental health]], [[Echo chamber]], [[Identity]], [[Vulnerability]], [[Trauma]], [[Honesty]], [[Polarization]], [[Education]], [[Cybersecurity]], [[Large language model]]
+[[Artificial intelligence]], [[Social media]], [[Universal basic income]], [[Loneliness]], [[Resilience]], [[Geopolitics]], [[Addiction]], [[Authenticity]], [[Grief]], [[Parenting]], [[Masculinity]], [[AI alignment]], [[Existential risk]], [[Superintelligence]], [[Remote work]], [[Pornography]], [[Job displacement]], [[Inequality]], [[Entrepreneurship]], [[Wealth tax]], [[Childhood trauma]], [[Algorithm]], [[Therapy]], [[Empathy]], [[Leadership]], [[Misinformation]], [[Deepfake]], [[Autonomous weapons]], [[Consciousness]], [[Capitalism]], [[Regulation]], [[Happiness]], [[Depression]], [[Psychedelics]], [[Mental health]], [[Echo chamber]], [[Identity]], [[Vulnerability]], [[Trauma]], [[Honesty]]
 
 ## Afleveringen
 - [[0638 - AI Bubble JPMorgan's Michael Cembalest on the Risk of a Market Crash]]
@@ -37,6 +37,12 @@ type: thema
 - [[0586 - Christian Apologist The Truth About Christianity (And Why Atheism Is Fadi]]
 - [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]]
 - [[0584 - EMERGENCY DEBATE The Economy Is About To Collapse! The 2026 AI Crisis Nob]]
+- [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]]
+- [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]]
+- [[0510 - Ray Dalio We’re Heading Into Very, Very Dark Times! America & The UK’s De]]
+- [[0508 - Roman Yampolskiy These Are The Only 5 Jobs That Will Remain In 2030 & Pro]]
+- [[0506 - Former CIA Spies The CIA Tried To Ban This Story! We're Leaving The US by]]
+- [[0499 - Ex-Google Exec (Mo Gawdat) on AI The Next 15 Years Will Be Hell Before We]]
 - [[0496 - Gavin Newsom, The Next President Of The US America's At Breaking Point &]]
 - [[0493 - Eric Weinstein (Ex-Harvard Physicist) The Collapse Has Already Started! J]]
 - [[0492 - WW3 Threat Assessment The War Has Quietly Started & No One’s Trying to St]]

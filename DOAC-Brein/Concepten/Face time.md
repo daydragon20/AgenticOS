@@ -18,4 +18,4 @@ afleveringen: 1
 - Notities maken tijdens een gesprek vermindert observatie en gezichtscontact; in het onderzoek van zijn bedrijf onder klanten van therapeuten die tijdens de sessie typen, was de ervaring slecht. Maak korte aantekeningen, en laat een notulist het werk doen. ⚠️ — [[0463 - Former FBI Agent If They Do This Please RUN! Narcissists Favourite Trick]] `1:43:04`
 
 ## Verwant
-[[Psychopathy]], [[Still face experiment]], [[Negotiation]], [[Eye contact]], [[Observation]], [[Mirroring]], [[Pacifying behavior]], [[Thin-slice judgment]], [[Handshake]], [[Communication]], [[Nonverbal communication]], [[Beauty dividend]], [[Control of time]], [[Psychological comfort]], [[Suprasternal notch]]
+[[Synchrony]], [[Observation]], [[Psychological comfort]], [[Thin-slice judgment]], [[Still face experiment]], [[Psychopathy]], [[Negotiation]], [[Leadership]], [[Nonverbal communication]], [[Handshake]], [[Comfort and discomfort]], [[Self-mastery]], [[Body language]], [[Narcissism]], [[Beauty dividend]]

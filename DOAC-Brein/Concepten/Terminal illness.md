@@ -18,4 +18,4 @@ afleveringen: 1
 - Aan het eind van het leven blijft de zorg om de ander: Caroline's laatste zorg was of Davina het zou redden; hoor tot het laatst, want gehoor gaat als laatste. — [[0210 - Davina McCall “I was doing cocaine with my mum at 15!”]] `1:11:26`
 
 ## Verwant
-[[Emotional intimacy]], [[Self-discovery]], [[Gratitude]], [[Addiction]], [[People pleasing]], [[Self-care]], [[Legacy]], [[Relationships]], [[Forgiveness]], [[Narcotics Anonymous]], [[Positive thinking]], [[Cancel culture]], [[Attachment style]], [[Estrogen]], [[Communication]]
+[[Attachment style]], [[Fear of abandonment]], [[Breast cancer]], [[Self-care]], [[Ageing]], [[Hormone replacement therapy]], [[Purpose]], [[Hypnosis]], [[Trauma]], [[Career]], [[Positive thinking]], [[Touch]], [[Gratitude]], [[Proactivity]], [[Estrogen]]

@@ -17,4 +17,4 @@ afleveringen: 1
 - Een generaal die haar negeerde bleek geen slechterik maar zijn vrouw had kanker; ze herschreef haar hoofdstuk. Als je mensen als vijand ziet, behandel je ze zo; een brug bouwen toont vaak dat we dezelfde zorgen delen. — [[0350 - Nuclear War Expert 72 Minutes To Wipe Out 60% Of Humans, In The Hands Of]] `2:07:14`
 
 ## Verwant
-[[Nuclear deterrence]], [[Nuclear triad]], [[Investigative journalism]], [[Artificial intelligence]], [[Missile defense]], [[Continuity of government]], [[Sole presidential authority]], [[Military-industrial complex]], [[Conspiracy theory]], [[Nuclear war]], [[Mad king logic]], [[Empathy]], [[Nuclear winter]], [[Disarmament]], [[Electromagnetic pulse]]
+[[Disarmament]], [[Sole presidential authority]], [[Artificial intelligence]], [[Missile defense]], [[Investigative journalism]], [[Conspiracy theory]], [[Nuclear war]], [[Military-industrial complex]], [[Mutually assured destruction]], [[Electromagnetic pulse]], [[Nuclear deterrence]], [[Strategic deception]], [[Continuity of government]], [[Mad king logic]], [[Empathy]]

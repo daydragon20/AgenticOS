@@ -19,4 +19,4 @@ afleveringen: 1
 - Tijdens zijn borgtocht verkocht hij tickets voor evenementen (Met Gala, Coachella, Burning Man) die hij niet kon leveren, om gedupeerden terug te betalen; hij dacht dat een criminele zaak oplossen betekende het geld terugbetalen, terwijl de juiste reactie zwijgen en straf accepteren is. — [[0202 - (EXCLUSIVE) Billy McFarland The Man Behind The Infamous Fyre Festival Dis]] `1:05:20`
 
 ## Verwant
-[[Shortcut]], [[Influencer marketing]], [[Status]], [[Mental health]], [[Remorse]], [[Focus]], [[Investor relations]], [[Pride]], [[Transparency]], [[Relationships]], [[Crisis management]], [[Humility]], [[Product-market fit]], [[Accountability]], [[Restitution]]
+[[Influencer marketing]], [[Community building]], [[Shortcut]], [[Trauma]], [[Lying]], [[Trust]], [[Remorse]], [[Apology]], [[Delegation]], [[Timeline]], [[Team building]], [[Second chance]], [[Powerlessness]], [[Insecurity]], [[Event planning]]

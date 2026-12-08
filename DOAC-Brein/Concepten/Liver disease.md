@@ -23,4 +23,4 @@ afleveringen: 1
 - Paracetamol boven een bepaalde drempel kan de lever ernstig schaden; in combinatie met zwaar drinken (en dubbel gebruik via verkoudheidsmiddelen) is het gevaarlijk. — [[0473 - How Alcohol Rewires Your Brain and Increases Cancer Risk by 40%! The Alco]] `43:32`
 
 ## Verwant
-[[Person-first language]], [[Adverse childhood experiences]], [[Addiction]], [[Motivational interviewing]], [[Habit change]], [[Psilocybin]], [[Alcohol unit]], [[Naltrexone]], [[Craft]], [[Stigma]], [[Trauma]], [[Hangover]], [[J-shaped curve]], [[Opioid system]], [[Cancer risk]]
+[[Alcohol use disorder]], [[Dopamine]], [[Cancer risk]], [[Naltrexone]], [[Trauma]], [[Neuroplasticity]], [[Social connection]], [[Habit change]], [[Adverse childhood experiences]], [[Hangover]], [[Rat Park]], [[Opioid system]], [[Binge drinking]], [[Person-first language]], [[Motivational interviewing]]

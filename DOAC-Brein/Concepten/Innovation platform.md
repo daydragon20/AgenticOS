@@ -16,4 +16,4 @@ afleveringen: 1
 - **Beoordeel of een technologie een innovatieplatform is**: Meet de kostencurve volgens Wright's Law: dalen de kosten voorspelbaar met schaal? → Kijk of de technologie door meerdere economische sectoren snijdt en meer dan één groep mensen raakt. → Controleer of het een lanceerplatform is voor nieuwe technologieën, zoals DNA-sequencing voor CRISPR. — [[0479 - World's No.1 Investing Expert The Big Shift Is Coming And This Investment]] `27:38`
 
 ## Verwant
-[[Robotaxi]], [[Bitcoin]], [[Mentor]], [[Productivity]], [[Dollar-cost averaging]], [[Real GDP growth]], [[Stablecoin]], [[Digital assets]], [[Conviction]], [[ETF]], [[Artificial intelligence]], [[Passive investing]], [[Tariffs]], [[Wright's Law]], [[Disruptive innovation]]
+[[Humanoid robot]], [[Initiative]], [[Productivity]], [[ETF]], [[Career]], [[Vibe coding]], [[Leadership]], [[Robotaxi]], [[Tariffs]], [[Asset class]], [[Wright's Law]], [[Gene editing]], [[Passive investing]], [[Conviction]], [[Demographics]]

@@ -16,4 +16,4 @@ afleveringen: 1
 - Het generation effect: jezelf overhoren met flashcards werkt beter dan markeren. Dat geldt ook bij een foute gok; bij hypercorrectie onthoud je het juiste antwoord beter als je eerst zeker maar fout zat. — [[0381 - David Epstein 10,000 Hours Is A Lie! The Morning Habit That’s Secretly Ru]] `41:20`
 
 ## Verwant
-[[Grit]], [[Psychological safety]], [[Desirable difficulties]], [[Interleaving]], [[Prioritization]], [[Sleep]], [[Generation effect]], [[Habit formation]], [[Sampling period]], [[Zeigarnik effect]], [[Relative age effect]], [[ADHD]], [[Spaced repetition]], [[Product-market fit]], [[Range]]
+[[Desirable difficulties]], [[Zeigarnik effect]], [[Task switching]], [[Generation effect]], [[Match quality]], [[Creativity]], [[Forecasting]], [[Lifelong learning]], [[Self-regulated learning]], [[Constraints]], [[Hot streak]], [[Einstellung effect]], [[ADHD]], [[Prioritization]], [[Range]]

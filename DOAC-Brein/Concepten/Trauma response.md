@@ -19,4 +19,4 @@ afleveringen: 2
 - Een trigger werkt alleen als er 'explosief materiaal' aanwezig is: de vriend die getriggerd werd door tegenspraak droeg het gevoel dat hij dom was gevonden als kind. Mensen zien de trigger van buitenaf maar de lading zit al binnen. — [[0289 - Doctor Gabor Mate I Regret My Interview With Prince Harry! The Shocking L]] `01:11:07`
 
 ## Verwant
-[[Self-compassion]], [[Trigger and response]], [[Anxiety]], [[Addiction]], [[All-or-nothing thinking]], [[Shame]], [[Friction]], [[Binge eating]], [[Self-worth]], [[Self-efficacy]], [[Motivation]], [[Imposter syndrome]], [[Habit change]], [[Self-talk]], [[Boundaries]]
+[[Self-compassion]], [[Anxiety]], [[Motivation]], [[Addiction]], [[Self-talk]], [[Dieting]], [[Shame]], [[All-or-nothing thinking]], [[Trigger and response]], [[Imposter syndrome]], [[Binge eating]], [[Self-efficacy]], [[Craving]], [[Habit change]], [[Boundaries]]

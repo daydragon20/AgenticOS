@@ -13,4 +13,4 @@ afleveringen: 1
 - Jaloezie richt zich op mensen die op ons lijken, omdat zij het duidelijkst bewijzen wat wij niet bereikt hebben; zo werkt ook invloedmarketing: we kopiëren de superversie van onszelf. — [[0167 - The More Successful You Are The Longer You’ll Live Will Storr]] `1:08:14`
 
 ## Verwant
-[[Status]], [[Status game]], [[Mental health]], [[Addiction]], [[Inner critic]], [[Storytelling]], [[Success game]], [[Male suicide]], [[Neoliberalism]], [[Communication]], [[Individualism]], [[Hero's journey]], [[Virtue game]], [[Trauma]], [[Parenting]]
+[[Neoliberalism]], [[Storytelling]], [[Creativity]], [[Status game]], [[Trauma]], [[Career]], [[Social connection]], [[Personality]], [[Self-acceptance]], [[Self-esteem]], [[Leadership]], [[Rivalry]], [[Spirituality]], [[Environment design]], [[Loneliness]]

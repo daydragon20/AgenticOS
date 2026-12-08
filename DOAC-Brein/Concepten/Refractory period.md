@@ -13,4 +13,4 @@ afleveringen: 1
 - Na orgasme wordt de hersenen stil (prolactine omhoog, dopamine omlaag); dit refractaire effect is bij mannen sneller en duidelijker; theorieën: spermaretentie en uitputting vermijden. — [[0338 - The Better-Sex Doctor The Link Between Masturbating & Prostate Cancer! Th]] `57:01`
 
 ## Verwant
-[[Sleep]], [[Lubricant]], [[Sex education]], [[Voeding]], [[Orgasm]], [[Relationships]], [[Sexual communication]], [[Masturbation]], [[Post-nut clarity]], [[Trauma]], [[Spontaneous desire]], [[Sex therapy]], [[Erectile dysfunction]], [[Sperm count]], [[Clitoris]]
+[[Sexual communication]], [[Orgasm]], [[Ouderschap & opvoeding]], [[Dopamine]], [[Penile health]], [[Squirting]], [[Spontaneous desire]], [[Testosterone]], [[Trauma]], [[Erectile dysfunction]], [[Sperm count]], [[Sex education]], [[Masturbation]], [[Mindfulness]], [[Post-nut clarity]]

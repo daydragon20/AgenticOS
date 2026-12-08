@@ -29,4 +29,4 @@ afleveringen: 5
 - **Bagel-methode voor compromis**: Teken een binnencirkel met wat niet onderhandelbaar is. → Schrijf in de buitenring wat flexibel is (wie, waar, wanneer, kosten, duur). → Deel beide cirkels met je partner. → Zoek een compromis in de flexibele zones en bescherm elkaars kern. — [[0337 - The Gottman Doctors Women Tend to Be More Unhappily Married, 96% Of Non-C]] `44:10`
 
 ## Verwant
-[[Communication]], [[Authenticity]], [[Novelty]], [[Mental health]], [[Routine]], [[Relationship]], [[Attachment]], [[Commitment]], [[Empathy]], [[Forgiveness]], [[Purpose]], [[Loneliness]], [[Compatibility]], [[Technology distraction]], [[Independence]]
+[[Communication]], [[Novelty]], [[Relationship]], [[Attachment]], [[Authenticity]], [[Routine]], [[Mental health]], [[Purpose]], [[Forgiveness]], [[Commitment]], [[Empathy]], [[Loneliness]], [[Social support]], [[Vaginismus]], [[Health]]

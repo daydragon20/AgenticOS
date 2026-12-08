@@ -10,4 +10,4 @@ afleveringen: 1
 - Inlichtingen uit openbare bronnen zoals sociale media. — [[0492 - WW3 Threat Assessment The War Has Quietly Started & No One’s Trying to St]]
 
 ## Verwant
-[[Nuclear attribution]], [[Tactical nuclear weapon]], [[Media literacy]], [[Polarization]], [[Launch on warning]], [[Dirty bomb]], [[Rare earth minerals]], [[Dead hand system]], [[Nuclear winter]], [[Cognitive dissonance]], [[Nuclear deterrence]], [[Intelligence]], [[Uranium enrichment]], [[Autonomous weapons]], [[Deepfake]]
+[[Tactical nuclear weapon]], [[Launch on warning]], [[Autonomous weapons]], [[Media literacy]], [[Information warfare]], [[Unipolar world]], [[Proxy war]], [[Nuclear winter]], [[Civic literacy]], [[Polarization]], [[Rare earth minerals]], [[Cognitive dissonance]], [[Dead hand system]], [[Nuclear attribution]], [[Deepfake]]

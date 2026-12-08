@@ -27,4 +27,4 @@ afleveringen: 3
 - Eigen welzijn werkt als muur tegen slechte mensen en als magneet voor goede; mensen met hoog welzijn trekken en omringen zich met anderen met hoog welzijn. — [[0433 - Paul Brunson Women Need To Lower Their Standards! If They Have These 3 Tr]] `1:33:32`
 
 ## Verwant
-[[Gratitude]], [[Addiction]], [[Relationships]], [[Hedonic adaptation]], [[Meaning]], [[Loneliness]], [[Attraction]], [[Color psychology]], [[Action]], [[Grit]], [[Mindset]], [[Nature]], [[Recombination]], [[Nine-ending crisis]], [[Availability heuristic]]
+[[Hedonic adaptation]], [[Meaning]], [[Gratitude]], [[Loneliness]], [[Attraction]], [[Addiction]], [[Relationships]], [[Quitting]], [[Name fluency]], [[Creativity]], [[Acceptance]], [[Social facilitation]], [[Luck]], [[Habit]], [[Experimentation]]

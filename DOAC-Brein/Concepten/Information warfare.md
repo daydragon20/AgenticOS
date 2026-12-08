@@ -25,4 +25,4 @@ afleveringen: 2
 - Oekraïne werd sneller dan Rusland in de informatieruimte en brak de Russische desinformatiegolf af; partners hielpen toen ze zagen dat Oekraïne niet zou opgeven. — [[0626 - President Zelenskyy Leading Ukraine Through War and the Cost of Peace]] `01:04:23`
 
 ## Verwant
-[[Nuclear deterrence]], [[Nuclear attribution]], [[Tactical nuclear weapon]], [[Media literacy]], [[Polarization]], [[Launch on warning]], [[Open-source intelligence]], [[Dirty bomb]], [[Rare earth minerals]], [[Dead hand system]], [[Nuclear winter]], [[Cognitive dissonance]], [[Intelligence]], [[Uranium enrichment]], [[Autonomous weapons]]
+[[Nuclear deterrence]], [[Tactical nuclear weapon]], [[Launch on warning]], [[Autonomous weapons]], [[Media literacy]], [[Unipolar world]], [[Proxy war]], [[Nuclear winter]], [[Civic literacy]], [[Polarization]], [[Rare earth minerals]], [[Cognitive dissonance]], [[Dead hand system]], [[Nuclear attribution]], [[Open-source intelligence]]

@@ -25,4 +25,4 @@ afleveringen: 2
 - **Melk-techniek**: Vraag een associatie bij een woord (melk, koe). → Leid uit de antwoorden het gemis of de behoefte af (moeder, stabiliteit). → Neem het archetype aan dat dat tekort invult. — [[0633 - How Did Jensen Huang Fall For A Chinese Spy]] `1:23:08`
 
 ## Verwant
-[[Conversation]], [[Psychological safety]], [[Vulnerability]], [[Curiosity]], [[Conversation levels]], [[Eye contact]], [[Small talk]], [[Contamination narrative]], [[Behavioral interviewing]], [[Active listening]], [[Self-narrative]], [[Vocal tone]], [[Peak-end effect]], [[Redemption narrative]], [[Artificial intelligence]]
+[[Dopamine]], [[Small talk]], [[Vulnerability]], [[Luck]], [[Locus of control]], [[Dream building]], [[Curiosity]], [[Loneliness]], [[Introversion]], [[Behavioral interviewing]], [[Warmth and competence]], [[Information gap]], [[Boundaries]], [[Redemption narrative]], [[Growth mindset]]

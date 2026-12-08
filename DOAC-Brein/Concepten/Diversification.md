@@ -1,16 +1,18 @@
 ---
 type: concept
-afleveringen: 10
+afleveringen: 12
 ---
 # Diversification
 
-*Komt voor in 10 aflevering(en).*
+*Komt voor in 12 aflevering(en).*
 
 ## Hoe gasten het zien
 - Door verschillende sectoren te blijven proberen overleefde Virgin technologische omwentelingen en COVID. — [[0203 - Richard Branson How A Dyslexic Drop-out Built A Billion Dollar Empire]]
 - Spreiden voorkomt dat één aandeel je opgebouwde vermogen vernietigt, zoals Amazon -90% in 24 maanden rond 1999. — [[0286 - The Relationships Professor “This Is An Emergency!” The Number Of Men Hav]]
 - Spreiding over veel aandelen via een fonds in plaats van zelf twintig aandelen te kiezen. — [[0423 - The Top 7 Money Making Hacks For 2025 That Are PROVEN To Work! Do Not Buy]]
 - Maximaal 5% in een enkel aandeel of obligatie en maximaal 20% in een sector, de regel van zijn moeder. — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]]
+- Weddenschappen spreiden zodat je risico sterk daalt zonder rendement te verliezen. — [[0510 - Ray Dalio We’re Heading Into Very, Very Dark Times! America & The UK’s De]]
+- Spreiden over vastgoed, aandelen, speculatieve posities en goud omdat je weet dat elk bezit op zeker moment instort. — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]]
 - Regel nummer een: spreid over aandelen buiten de VS, obligaties, cash, edelmetaal en eventueel vastgoed. — [[0592 - Billionaire's WARNING I'm SELLING. The Crash Is Already Here!]]
 - Spreiden over aandelen, obligaties, goud, vastgoed en bitcoin om risico te verlagen zonder rendement te verlagen. — [[0602 - Ray Dalio I Predicted The 2008 Crash, I Know What Comes Next]]
 - Spreiding van beleggingen in plaats van een AI-geconcentreerde portefeuille. — [[0638 - AI Bubble JPMorgan's Michael Cembalest on the Risk of a Market Crash]]
@@ -19,6 +21,9 @@ afleveringen: 10
 - **Beleg in goedkope indexfondsen en ETF's.** — Individuele aandelen verslaan de markt zelden; tijd en spreiding doen het werk. — [[0286 - The Relationships Professor “This Is An Emergency!” The Number Of Men Hav]] `41:08`
 - **Wees voorzichtig met crypto: hooguit 1-5% als speculatie.** — Je hoort alleen succesverhalen en bear markets laten mensen verdwijnen. — [[0394 - Ramit Sethi Never Split The Bill, It's A Red Flag & Renting Isn't Wasting]] `01:35:28`
 - **Belegg met een strikte spreidingsregel: maximaal 5% per aandeel of obligatie en maximaal 20% per sector.** — Voorkomt dat één verkeerde gok je vermogen vernietigt; zijn moeder deed dit 55 jaar. — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `50:46`
+- **Bouw financiele kracht en belegger slim.** — Financiele kracht plus flexibiliteit en kennis zijn de drie dingen die je nodig hebt. — [[0510 - Ray Dalio We’re Heading Into Very, Very Dark Times! America & The UK’s De]] `31:14`
+- **Spreid je weddenschappen.** — Het was een van de twee lessen die Dalio's succes na zijn fout in 1982 bepaalden. — [[0510 - Ray Dalio We’re Heading Into Very, Very Dark Times! America & The UK’s De]] `1:03:10`
+- **Beperk speculatieve posities tot een klein deel en houd cash buffer.** — Elk bezit crasht ooit; je hebt liquiditeit nodig om niet in een dal te hoeven verkopen. — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]] `41:07`
 - **Spreid je beleggingen breed.** — Regel nummer een bij zeepbellen en crashes is diversificatie. — [[0592 - Billionaire's WARNING I'm SELLING. The Crash Is Already Here!]] `12:59`
 - **Bezit als je aandelen houdt ze buiten de VS.** — Amerikaanse aandelen zijn volgens hem zwaar overgewaardeerd; buitenlandse zijn goedkoper en deden recent veel beter. — [[0592 - Billionaire's WARNING I'm SELLING. The Crash Is Already Here!]] `18:16`
 - **Gebruik een voorbeeldverdeling voor een gewone belegger.** — Bescherming tegen cycli en een bubbelcrash. — [[0592 - Billionaire's WARNING I'm SELLING. The Crash Is Already Here!]] `1:00:11`
@@ -42,6 +47,10 @@ afleveringen: 10
 - Zijn moeder investeerde 55 jaar lang wekelijks 20% van haar (contante) inkomen in dividend betalende large caps en Telco-obligaties met 7 jaar looptijd (6,5-8% rente), raakte het hoofdbedrag nooit aan en financierde zo de opleiding van haar zonen. De prestatie na 55 jaar was volgens hem buitengewoon, beter dan elke hedgefondsmanager. ⚠️ — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `49:43`
 - Strikte spreidingsregels: nooit meer dan 5% in één aandeel of obligatie en nooit meer dan 20% in één sector. Mensen verliezen vermogen doordat ze half hun vermogen op één sector of aandeel zetten. Zelf wijkt hij af met onroerend goed (circa een derde van zijn vermogen). — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `50:46`
 - De S&P 500 verslaan door aandelen te kiezen lukt volgens hem over de lange termijn niet; koop indexfondsen met lage kosten en mix met obligaties (meer aandelen als je jong bent, meer obligaties als je ouder bent). ⚠️ — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `56:58`
+- Dalio's omslag kwam na zijn fout in 1982: hij had een schuldencrisis voorspeld die klopte, maar de aandelenmarkt bereikte juist de bodem, en hij verloor zoveel dat hij 4.000 dollar van zijn vader leende. Hij leerde nederigheid, de angst om fout te zitten, slimme mensen zijn denken laten testen, en spreiding van weddenschappen. — [[0510 - Ray Dalio We’re Heading Into Very, Very Dark Times! America & The UK’s De]] `1:01:39`
+- Singh en Pal verschillen: Pal zit volledig in crypto, Singh houdt crypto als speculatief deel naast eigen bedrijf, vastgoed, aandelen en 2 procent goud. — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]] `23:22`
+- Diversifieer tegen jezelf: aandelen, vastgoed, crypto en goud crashen alle een keer; wat het ene doet kan het andere opvangen. — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]] `32:13`
+- Voor 10.000 dollar beveelt Yang 90 procent indexfondsen en 10 procent speculatief aan, met het doel zo snel mogelijk 100.000 te bereiken; dat duurt circa 7,84 jaar bij 10.000 per jaar in de S&P. — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]] `41:07`
 - Cash lijkt veilig maar is op lange termijn de slechtste belegging: inflatie vreet het weg, rente is vergelijkbaar met inflatie en je betaalt er nog belasting over. — [[0602 - Ray Dalio I Predicted The 2008 Crash, I Know What Comes Next]] `18:23`
 - Aandelen kunnen 60-70% dalen in een bear market; diversificatie vermindert risico zonder rendement te verlagen. — [[0602 - Ray Dalio I Predicted The 2008 Crash, I Know What Comes Next]] `20:26`
 - Een huis geeft omgeving, gedwongen sparen en fiscaal voordeel, maar is geen argument voor alleen een huis. — [[0602 - Ray Dalio I Predicted The 2008 Crash, I Know What Comes Next]] `21:28`
@@ -60,4 +69,4 @@ afleveringen: 10
 - **De vijf voorspellingen voor 2027**: AI-aandelen herstellen deels en leveren bescheiden rendement → Security and resilience investing (defensie, luchtvaart, scheepsbouw, landbouw, farma-grondstoffen, stroomnet) → Zorgaandelen aanhouden → AI-apparatuurbedrijven (net, stroom) zijn het interessantst binnen AI → Online sportweddenschappen en prediction markets lopen tegen een regelgevende terugslag aan — [[0638 - AI Bubble JPMorgan's Michael Cembalest on the Risk of a Market Crash]] `54:24`
 
 ## Verwant
-[[Compound interest]], [[Artificial intelligence]], [[Entrepreneurship]], [[Index fund]], [[Resilience]], [[Real estate]], [[Focus]], [[Parenting]], [[Failure]], [[Motivation]], [[Happiness]], [[Leverage]], [[Bitcoin]], [[Mental health]], [[Family]]
+[[Artificial intelligence]], [[Compound interest]], [[Index fund]], [[Entrepreneurship]], [[Real estate]], [[Leverage]], [[Resilience]], [[Bitcoin]], [[Parenting]], [[Focus]], [[Failure]], [[Motivation]], [[Mortgage]], [[Happiness]], [[Cryptocurrency]]

@@ -28,4 +28,4 @@ afleveringen: 4
 - Na het praten merkte hij dat mensen die zeggen dat het goed gaat dat vaak niet zijn; hij bereikt nu vaker zijn vrienden. — [[0196 - Peter Crouch Opens Up About His Dark Times & Crying Himself To Sleep]] `1:29:08`
 
 ## Verwant
-[[Anxiety]], [[Sleep]], [[Resilience]], [[Authenticity]], [[Work-life balance]], [[Miscarriage]], [[Burnout]], [[Creativity]], [[Loneliness]], [[Boundaries]], [[Fame]], [[Family]], [[Bullying]], [[Fear of missing out]], [[Risk taking]]
+[[Anxiety]], [[Sleep]], [[Resilience]], [[Authenticity]], [[Work-life balance]], [[Creativity]], [[Miscarriage]], [[Fame]], [[Loneliness]], [[Boundaries]], [[Burnout]], [[Bullying]], [[Family]], [[Risk taking]], [[Gold medal depression]]

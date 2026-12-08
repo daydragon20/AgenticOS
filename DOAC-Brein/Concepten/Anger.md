@@ -39,4 +39,4 @@ afleveringen: 11
 - Jongens die geweld tegen hun moeder meemaken, groeien soms op tot daders, via onuitgedrukte woede en hulpeloosheid die ze als kind niet konden uiten. Noah moest dit zelf erkennen en verwerken. — [[0395 - Trevor Noah My Depression Was Linked To ADHD! Why I Left The Daily Show!]] `42:14`
 
 ## Verwant
-[[Purpose]], [[Parenting]], [[Sleep]], [[Resilience]], [[Grief]], [[Forgiveness]], [[Social media]], [[Authenticity]], [[Communication]], [[Alcohol]], [[Trauma]], [[Mindfulness]], [[Leadership]], [[Masculinity]], [[Boundaries]]
+[[Purpose]], [[Sleep]], [[Parenting]], [[Resilience]], [[Grief]], [[Forgiveness]], [[Social media]], [[Mindfulness]], [[Trauma]], [[Leadership]], [[Boundaries]], [[Alcohol]], [[Authenticity]], [[Masculinity]], [[Communication]]

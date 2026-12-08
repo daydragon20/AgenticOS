@@ -22,4 +22,4 @@ afleveringen: 2
 - Candow is geïnteresseerd in creatine als preventie bij hoofdtrauma: in knaagdieren versnelt voorafgaande creatine herstel van een hersenschudding, maar bij mensen is het nog onbewezen. ⚠️ — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `1:07:31`
 
 ## Verwant
-[[Depression]], [[Abusive coaching]], [[IVF]], [[Fertility]], [[Validation seeking]], [[Power imbalance]], [[Relationships]], [[Therapy]], [[Chronic traumatic encephalopathy]], [[Hedonic adaptation]], [[Social media]], [[Rumination]], [[Weight cutting]], [[Flow state]], [[Mastery]]
+[[Depression]], [[Hedonic adaptation]], [[Creativity]], [[Miscarriage]], [[Childhood trauma]], [[IVF]], [[Flow state]], [[Abusive coaching]], [[Boundaries]], [[Dark side]], [[Professional wrestling]], [[Grief]], [[Rumination]], [[Social media]], [[Therapy]]

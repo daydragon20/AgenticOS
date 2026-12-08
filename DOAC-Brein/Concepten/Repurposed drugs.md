@@ -15,4 +15,4 @@ afleveringen: 1
 - De gast stelt dat de Covid-vaccins schade, adverse events en vroegtijdige sterfte hebben veroorzaakt waar nog niet eerlijk over gesproken wordt; in Groot-Brittannië is het omgekeerd: vaccinschade is taboe, repurposed drugs worden meer geaccepteerd. ⚠️ — [[0376 - The Professor Banned From Speaking Out We Need To Start Preparing! The Te]] `2:13:21`
 
 ## Verwant
-[[Hyper-novelty]], [[Vitamin D]], [[Insider information]], [[Portfolio of proof]], [[Gain-of-function research]], [[Lab leak hypothesis]], [[Generalist skills]], [[Nuclear safety]], [[Solar storm]], [[Universal basic income]], [[Parenting]], [[Power grid resilience]], [[Existential risk]], [[Artificial intelligence]], [[Evolutionary mismatch]]
+[[Confirmation bias]], [[Generalist skills]], [[Sycophantic AI]], [[Seed oil]], [[AI alignment]], [[Prepping]], [[Universal basic income]], [[Event horizon]], [[Adaptive landscape]], [[Vitamin D]], [[Insider information]], [[Collective intelligence]], [[Cartesian crisis]], [[Power grid resilience]], [[Parenting]]

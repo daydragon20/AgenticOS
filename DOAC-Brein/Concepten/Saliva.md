@@ -18,4 +18,4 @@ afleveringen: 1
 - In Malawi (ongeveer 10.000 vrouwen, hoogste vroeggeboortecijfer ter wereld, bijna 20%) kreeg de helft suikervrije kauwgom, tandenborstel en tandpasta; zij hadden 20% minder vroeggeboorten. Mechanisme: kauwgom stimuleert speeksel en xylitol is antibacterieel; orale bacterien kunnen de placenta bereiken. — [[0402 - The Functional Dentist New Research Linking Bleeding Gums & Cancer! If Yo]] `1:05:14`
 
 ## Verwant
-[[Sugar]], [[Oral hygiene]], [[Periodontitis]], [[Tooth erosion]], [[Systemic disease]], [[Fusobacterium nucleatum]], [[Sleep]], [[Fertility]], [[Probiotic]], [[Cardiovascular disease]], [[Dry mouth]], [[Xylitol]], [[Green tea]], [[Rheumatoid arthritis]], [[Smoking]]
+[[Systemic disease]], [[Genetic predisposition]], [[Tooth decay]], [[Xylitol]], [[Porphyromonas gingivalis]], [[Erectile dysfunction]], [[Oral microbiome]], [[Sugar]], [[Fusobacterium nucleatum]], [[Tooth erosion]], [[Gingivitis]], [[Pregnancy]], [[Mouth breathing]], [[Chronic inflammation]], [[Alzheimer's disease]]

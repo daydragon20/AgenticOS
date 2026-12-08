@@ -18,4 +18,4 @@ afleveringen: 3
 - Coinbase groeide in 2021 te snel (ruim verdubbeld in een jaar); dat breekt cultuur, besluitvorming en communicatie. In 2022 ontsloeg Coinbase 18% (nu ruim 5000 mensen), de eerste layoff ooit. Fout toegeven is beter dan struisvogelpolitiek, zodat het bedrijf efficiënt kan werken en de recessie overleeft. — [[0161 - Coinbase Founder The Crazy Journey Of Building A $100 Billion Company Bri]] `1:34:56`
 
 ## Verwant
-[[Social media]], [[Entrepreneurship]], [[Community]], [[Work-life balance]], [[Inflation]], [[Authenticity]], [[Habit]], [[Product-market fit]], [[Intrinsic motivation]], [[Fame]], [[Nature]], [[Personal responsibility]], [[Risk and return]], [[Mental health]], [[Technological change]]
+[[Inflation]], [[Work-life balance]], [[Social media]], [[Community]], [[Entrepreneurship]], [[Habit]], [[Authenticity]], [[Fame]], [[Product-market fit]], [[Intrinsic motivation]], [[Psychedelics]], [[Alcohol]], [[Law of attraction]], [[Purpose]], [[Positive thinking]]

@@ -60,4 +60,4 @@ afleveringen: 7
 - **Japanse schoollunch-principes**: Gekwalificeerde voedingsdeskundige ontwerpt de maaltijd → Alles verse bereiding op dezelfde dag, geen verwerkt voedsel → Vijf kleine onderdelen per maaltijd → Wissel af tussen onderdelen en eet tot 80% vol → Leer kinderen waarom (bijv. calcium) elke voedingsgroep belangrijk is — [[0346 - Ozempic Expert Ozempic Increases This Disease By A Factor Of 9! They're L]] `1:00:23`
 
 ## Verwant
-[[Ultra-processed food]], [[Exercise]], [[Obesity]], [[Intermittent fasting]], [[Dietary fiber]], [[Muscle mass]], [[Food environment]], [[Added sugar]], [[Genetics]], [[Leptin]], [[Weight stigma]], [[Protein]], [[Metabolism]], [[Ketogenic diet]], [[Cholesterol]]
+[[Ultra-processed food]], [[Exercise]], [[Obesity]], [[Intermittent fasting]], [[Dietary fiber]], [[Food environment]], [[Muscle mass]], [[Protein]], [[Added sugar]], [[Weight stigma]], [[Metabolism]], [[Leptin]], [[Ketogenic diet]], [[Genetics]], [[Dopamine]]

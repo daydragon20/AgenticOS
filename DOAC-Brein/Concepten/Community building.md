@@ -13,4 +13,4 @@ afleveringen: 1
 - Zijn nieuwe project Pirate streamt avontuurlijke ervaringen op kleine eilanden live met 360-camera's, zodat fans kunnen meebeslissen en bijdragen; het is bewust zelfspottend en geeft toe dat hij nog schulden heeft. — [[0202 - (EXCLUSIVE) Billy McFarland The Man Behind The Infamous Fyre Festival Dis]] `1:32:41`
 
 ## Verwant
-[[Shortcut]], [[Influencer marketing]], [[Status]], [[Mental health]], [[Fraud]], [[Remorse]], [[Focus]], [[Investor relations]], [[Pride]], [[Transparency]], [[Relationships]], [[Crisis management]], [[Humility]], [[Product-market fit]], [[Accountability]]
+[[Influencer marketing]], [[Shortcut]], [[Trauma]], [[Lying]], [[Fraud]], [[Trust]], [[Remorse]], [[Apology]], [[Delegation]], [[Timeline]], [[Team building]], [[Second chance]], [[Powerlessness]], [[Insecurity]], [[Event planning]]

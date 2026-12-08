@@ -43,4 +43,4 @@ afleveringen: 7
 - **Ochtendroutine van Gary Brecka**: Bij het opstaan 10 oz water met Baja Gold zeezout, Celtic zout of roze Himalayazout drinken. → Een omega-3 (DHA/EPA) of MCT-olie supplement nemen. → Naar buiten gaan met blote voeten op aarde, gras of zand (grounding). → Drie rondes van 30 Wim Hof-ademhalingen met een verlengde adempauze, ten minste binnen 30 minuten na het opstaan. → Zonlicht in de eerste 45 minuten van de dag; optioneel koude douche. → Optioneel rood licht (panel of bed) en 's avonds opnieuw rood licht. — [[0344 - World No. 1 Biohacking Expert I Tested 100,000 People's DNA. This Diet Wi]] `53:01`
 
 ## Verwant
-[[Mental health]], [[Purpose]], [[Anxiety]], [[Fame]], [[Sleep]], [[Longevity]], [[Circadian rhythm]], [[Compromise]], [[Communication]], [[Trauma]], [[Relationship]], [[Work-life balance]], [[People pleasing]], [[Therapy]], [[Relationships]]
+[[Mental health]], [[Purpose]], [[Anxiety]], [[Fame]], [[Longevity]], [[Circadian rhythm]], [[Sleep]], [[Trauma]], [[Relationship]], [[Work-life balance]], [[Compromise]], [[Communication]], [[Creativity]], [[Loneliness]], [[Social media]]

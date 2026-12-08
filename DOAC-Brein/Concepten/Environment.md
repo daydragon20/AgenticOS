@@ -40,4 +40,4 @@ afleveringen: 6
 - Wie omgeving heeft die bij tegenslag in paniek raakt, destabiliseert jou; kies mensen die stabiel zijn, zoals haar man. — [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]] `1:35:00`
 
 ## Verwant
-[[Leadership]], [[Decision making]], [[Resilience]], [[Family]], [[Relationships]], [[Parenting]], [[Burnout]], [[Company culture]], [[Purpose]], [[Motivation]], [[Identity]], [[Authenticity]], [[Gratitude]], [[Mental health]], [[Productivity]]
+[[Leadership]], [[Decision making]], [[Resilience]], [[Purpose]], [[Company culture]], [[Parenting]], [[Family]], [[Burnout]], [[Relationships]], [[Motivation]], [[Identity]], [[Creativity]], [[Productivity]], [[Gratitude]], [[Authenticity]]

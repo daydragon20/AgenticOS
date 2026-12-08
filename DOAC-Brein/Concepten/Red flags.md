@@ -16,4 +16,4 @@ afleveringen: 1
 - Mensen laten zich pas na verloop van tijd zien; let op de 'previews' en wat iemand doet in plaats van wat hij zegt, ook als de verontschuldiging oprecht is. — [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]] `12:56`
 
 ## Verwant
-[[Instrumental mindset]], [[Neutrality mindset]], [[Authenticity]], [[Family]], [[Illustrators]], [[Negotiation]], [[Environment]], [[Empathy]], [[Self-focus]], [[Relationships]], [[Paralinguistics]], [[Letting go]], [[Rumination]], [[Lie detection]], [[Special mindset]]
+[[Animal wheel]], [[Power dynamics]], [[Sales]], [[Narcissistic personality disorder]], [[Cognitive load]], [[Kinesis]], [[Career]], [[Trauma]], [[Conflict]], [[Victimhood]], [[Special mindset]], [[Negotiation]], [[Authenticity]], [[Leadership]], [[Service]]

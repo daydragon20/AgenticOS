@@ -22,4 +22,4 @@ afleveringen: 2
 - Een gezond leven botst met sociale normen (afspreken, drinken, laat eten). Elke persoon die moedig zegt 'ik ga naar bed' maakt het voor anderen in de groep gemakkelijker; zo verschuift de norm. — [[0297 - The Anti-Ageing Expert I Have The Erection Of An 18 Year Old!, This Food]] `14:41`
 
 ## Verwant
-[[Heart rate variability]], [[Sleep]], [[NAD]], [[Longevity]], [[Blueprint]], [[Biological age]], [[Hair loss]], [[Sugar]], [[Voeding]], [[Habit]], [[Relationships]], [[Plasma exchange]], [[Time-restricted eating]], [[Mortality]], [[Wearable]]
+[[Hair loss]], [[Longevity]], [[NAD]], [[Heart rate variability]], [[Sleep]], [[Blueprint]], [[Biological age]], [[Alcohol]], [[Creativity]], [[Habit]], [[Depression]], [[Testosterone]], [[AI alignment]], [[Sugar]], [[Wearable]]

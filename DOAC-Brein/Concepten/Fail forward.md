@@ -16,4 +16,4 @@ afleveringen: 1
 - Zijn 'failure award' beloonde maandelijks de grootste mislukking (een nachtportier die catfish in vijvers zette voor muggen en zo wasberen veroorzaakte) met $500; het ging om initiatief en ownership, niet roekeloosheid. — [[0496 - Gavin Newsom, The Next President Of The US America's At Breaking Point &]] `18:25`
 
 ## Verwant
-[[Authenticity]], [[Dyslexia]], [[Empathy]], [[Humility]], [[Democracy]], [[Homelessness]], [[Entrepreneurship]], [[Narrative]], [[Childhood trauma]], [[Abundance mindset]], [[Alcohol]], [[Rule of law]], [[Populism]], [[Loneliness]], [[Grief]]
+[[Narrative]], [[Alcohol]], [[Purpose and meaning]], [[Childhood trauma]], [[Dyslexia]], [[Democracy]], [[Homelessness]], [[Authenticity]], [[Leadership]], [[Loneliness]], [[Loyalty]], [[Masculinity crisis]], [[Populism]], [[Humility]], [[Glass box vs black box]]

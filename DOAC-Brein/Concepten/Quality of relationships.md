@@ -17,4 +17,4 @@ afleveringen: 1
 - Zijn eerste relatie met 23, met zijn PA, liet zien dat een relatie mogelijk is en je gelukkiger en minder eenzaam kan maken, maar liep af door zijn onvermogen tot compromis en zijn egoisme. — [[0001 - E1 Sacrifice, WorkLife Balance & Purpose]] `17:54`
 
 ## Verwant
-[[Hard work]], [[Work-life balance]], [[Purpose]], [[Loneliness]], [[Materialism]], [[Calm within the chaos]], [[Sacrifice]], [[Responsibility for employees]], [[Belief]], [[Fear of commitment]]
+[[Belief]], [[Fear of commitment]], [[Sacrifice]], [[Materialism]], [[Purpose]], [[Loneliness]], [[Calm within the chaos]], [[Work-life balance]], [[Hard work]], [[Responsibility for employees]]

@@ -18,4 +18,4 @@ afleveringen: 1
 - Morgan zegt dat veel mensen niet meer 'over iets heen mogen komen' zonder verdacht te worden, en dat 'stiff upper lip', grit en weerbaarheid nu als wapens tegen hem gebruikt worden; hij maakt onderscheid tussen mensen met een echte aandoening en mensen die volgens hem 'wallowing' zijn. ⚠️ — [[0137 - Piers Morgan Dealing With Repeat Failure, Death Threats & Regrets]] `20:44`
 
 ## Verwant
-[[Mental health]], [[Mental illness]], [[Risk taking]], [[Resetting]], [[Social media]], [[Cancel culture]], [[Perspective]], [[Long COVID]], [[Parenting]], [[Anxiety]], [[Echo chamber]], [[Failure]], [[Self-confidence]], [[Self-awareness]], [[Grief]]
+[[Risk taking]], [[Echo chamber]], [[Self-confidence]], [[Mental illness]], [[Bullying]], [[Long COVID]], [[Parenting]], [[Anxiety]], [[Grief]], [[Failure]], [[Social media]], [[Perspective]], [[Free speech]], [[Self-awareness]], [[Cancel culture]]

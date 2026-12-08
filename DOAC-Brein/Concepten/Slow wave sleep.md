@@ -16,4 +16,4 @@ afleveringen: 2
 - Bij slaaptekort geeft het brein voorrang aan diepe slaap (slow wave) boven andere fasen, wat in het slaaplab goed te zien is. — [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]] `25:37`
 
 ## Verwant
-[[Blue light]], [[Sleep]], [[Alcohol]], [[REM sleep]], [[Behavior change]], [[Gratitude]], [[Heart rate variability]], [[Board of directors]], [[Focus]], [[Customer feedback]], [[Brand identity]], [[Strain]], [[Subscription model]], [[Longevity]], [[Overtraining]]
+[[Alcohol]], [[Sleep]], [[REM sleep]], [[Blue light]], [[Supplements]], [[Dopamine]], [[Breathwork]], [[Team]], [[Athlete endorsement]], [[Productivity]], [[Customer feedback]], [[Behavior change]], [[Company culture]], [[Overtraining]], [[Networking]]

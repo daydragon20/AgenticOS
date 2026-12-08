@@ -22,4 +22,4 @@ afleveringen: 2
 - **Een speech opbouwen als reis**: Bepaal welke mentale of emotionele plek het publiek aan het eind moet bereiken. → Plan een verhaal binnen het 45-60 minuten venster en begin niet met een knal of grap. → Laat de beweging geleidelijk toenemen, want het publiek beoordeelt je in de laatste minuten. → Zorg dat het einde de sterkste ervaring geeft. — [[0162 - Malcolm Gladwell Working From Home Is Destroying Us!]] `54:52`
 
 ## Verwant
-[[Timing]], [[Work-life balance]], [[Happiness]], [[Creativity]], [[Company culture]], [[Gratitude]], [[Focus]], [[Curiosity]], [[Outsider]], [[Role models]], [[Relationships]], [[Storytelling]], [[Migration for opportunity]], [[Humility]], [[Podcasting]]
+[[Creativity]], [[Company culture]], [[Work-life balance]], [[Happiness]], [[Timing]], [[Anger]], [[Alcohol]], [[Storytelling]], [[Remote work]], [[Outsider]], [[Contribution]], [[Career]], [[Gratitude]], [[Insecurity as motivation]], [[Contempt]]

@@ -22,4 +22,4 @@ afleveringen: 2
 - **Verdacht bericht controleren**: Controleer de domeinnaam (dubbele letters) → Controleer naam, spelling en telefoonnummer → Maak een screenshot en laat een AI beoordelen of het echt is → Klik niets aan als je twijfelt — [[0636 - The Hacker Who Hunts Predators Do These 3 Things Before You Get Hacked!]] `1:43:15`
 
 ## Verwant
-[[Artificial intelligence]], [[Lethal autonomous weapons]], [[Knowledge distillation]], [[Capitalism]], [[Universal basic income]], [[Wealth inequality]], [[AI safety]], [[Consciousness]], [[Job displacement]], [[Echo chamber]], [[Existential risk]], [[Work-life balance]], [[Emotion]], [[Intuition]], [[Creativity]]
+[[Artificial intelligence]], [[Job displacement]], [[Creativity]], [[Echo chamber]], [[Purpose]], [[Neural network]], [[Lethal autonomous weapons]], [[Knowledge distillation]], [[Cyber attack]], [[Universal basic income]], [[Work-life balance]], [[Digital vs analog intelligence]], [[Superintelligence]], [[AI safety]], [[AI regulation]]

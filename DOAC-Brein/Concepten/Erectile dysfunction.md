@@ -62,4 +62,4 @@ afleveringen: 7
 - **Trapsgewijze behandeling van erectiestoornis**: Leefstijl (voeding, beweging, slaap, stress) en screening op hart en diabetes → Pillen (PDE5-remmers, eventueel dagelijks) → Penisinjecties en vacuumpomp → Regeneratieve therapie (schokgolf, stamcellen) in onderzoek → Penisprothese als laatste optie — [[0427 - Sex & Infertility Expert You Need To Grow Your Sex Span! This Is Killing]] `1:30:35`
 
 ## Verwant
-[[Sleep]], [[Pornography]], [[Testosterone]], [[Dopamine]], [[Sex education]], [[Sex therapy]], [[Sperm count]], [[Stress]], [[Pelvic floor]], [[Exercise]], [[Obesity]], [[Testosterone replacement therapy]], [[Sugar]], [[Cardiovascular disease]], [[Alzheimer's disease]]
+[[Sleep]], [[Pornography]], [[Dopamine]], [[Testosterone]], [[Sperm count]], [[Sex education]], [[Pelvic floor]], [[Sex therapy]], [[Stress]], [[Obesity]], [[Testosterone replacement therapy]], [[Exercise]], [[Oral microbiome]], [[Sugar]], [[Alzheimer's disease]]

@@ -13,4 +13,4 @@ afleveringen: 1
 - Zijn tweede ibogaine- plus 5-MeO-DMT-ervaring was totale leegte en angst zonder God of Christus, ongeveer anderhalf uur, als een extreme exorcisme; zijn lichaam was verwrongen. Hij noemt het hel. ⚠️ — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]] `57:22`
 
 ## Verwant
-[[Persistence]], [[Family]], [[Privacy]], [[Addiction]], [[Geopolitics]], [[Therapy]], [[Christianity]], [[Adrenaline addiction]], [[Ibogaine]], [[Psilocybin]], [[Network]], [[Entrepreneurship]], [[Courage]], [[Fatherhood]], [[Spiritual warfare]]
+[[Psychedelics]], [[Purpose]], [[Courage]], [[Intelligence operations]], [[Network]], [[Surveillance detection route]], [[Mindfulness]], [[Christianity]], [[Work-life balance]], [[Ibogaine]], [[Media influence]], [[Family]], [[Therapy]], [[Alignment]], [[Spiritual warfare]]

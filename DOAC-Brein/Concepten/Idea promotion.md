@@ -17,4 +17,4 @@ afleveringen: 1
 - Grant vindt personal branding een ongunstig kader: hij wil een reputatie voor waarden (zoals herdenken en origineel denken) in plaats van een merk met slogans, en mag zijn eigen ideeën tegenspreken. — [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]] `1:28:05`
 
 ## Verwant
-[[Disagreeable giver]], [[Delayed gratification]], [[Tempered radical]], [[Psychological safety]], [[Scientific thinking]], [[Procrastination]], [[Risk taking]], [[Habit formation]], [[Feedback vs advice]], [[Impostor syndrome]], [[Communication]], [[Regret]], [[Child prodigy]], [[Givers and takers]], [[Cognitive entrenchment]]
+[[Risk taking]], [[Execution]], [[Challenge network]], [[Brainwriting]], [[Procrastination]], [[Birth order]], [[Givers and takers]], [[Learned industriousness]], [[Regret]], [[Disagreeable giver]], [[Growth mindset]], [[Habit formation]], [[Psychological safety]], [[Child prodigy]], [[Communication]]

@@ -13,4 +13,4 @@ afleveringen: 1
 - **Kom je beloftes na.** — Mensen onthouden gebroken beloftes; wie ze nakomt trekt mensen aan die investeren en je optillen. — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]] `1:20:11`
 
 ## Verwant
-[[Preferred stock]], [[Long-termism]], [[Focus]], [[Digital channels]], [[S-curve]], [[Virality]], [[Applied statistics]], [[Bitcoin]], [[Moat]], [[Credibility]], [[Convertible bond]], [[Product-market fit]], [[Compound interest]], [[Entrepreneurship]], [[Think for yourself]]
+[[Creativity]], [[Inflation]], [[Abundance]], [[Purpose]], [[Moat]], [[Education]], [[Exercise]], [[Credibility]], [[Applied statistics]], [[Domain expertise]], [[Preferred stock]], [[Diversification]], [[Fiat currency]], [[Scarcity]], [[First-mover advantage]]

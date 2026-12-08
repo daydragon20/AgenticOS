@@ -13,4 +13,4 @@ afleveringen: 1
 - **Test op soa's vóór je verder gaat dan kussen met een nieuwe partner.** — Sommige soa's duren een leven lang en zijn niet met een antibioticakuur weg. — [[0412 - Orgasm Queen Do This For 20 Minutes Before Having Sex & Have Sex With The]] `1:41:12`
 
 ## Verwant
-[[Yoni massage]], [[Sex education]], [[Sexual trauma]], [[Platinum rule]], [[Orgasm gap]], [[Radical honesty]], [[Oxytocin]], [[Sexual biohacking]], [[Communication]], [[Erectile tissue]], [[Safety and novelty]], [[Expanded orgasm]], [[Pornography]], [[Mercy sex]], [[Cortisol]]
+[[Safety and novelty]], [[Libido vs desire vs arousal]], [[Oxytocin]], [[Sex education]], [[Body image]], [[Non-monogamy]], [[Sexual biohacking]], [[Platinum rule]], [[Erectile tissue]], [[Pelvic floor]], [[Ejaculatory choice]], [[Yoni massage]], [[Couples therapy]], [[Mercy sex]], [[Arousal]]

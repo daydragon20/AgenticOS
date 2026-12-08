@@ -3,10 +3,10 @@ type: thema
 ---
 # Psychologie & gedrag
 
-240 afleveringen.
+249 afleveringen.
 
 ## Kernconcepten
-[[Resilience]], [[Loneliness]], [[Authenticity]], [[Anxiety]], [[Social media]], [[Trauma]], [[Gratitude]], [[Grief]], [[Parenting]], [[Imposter syndrome]], [[Identity]], [[Self-awareness]], [[Purpose]], [[Mental health]], [[Vulnerability]], [[Therapy]], [[Addiction]], [[Happiness]], [[Depression]], [[Entrepreneurship]], [[Leadership]], [[Failure]], [[Masculinity]], [[Empathy]], [[Boundaries]], [[Active listening]], [[Self-worth]], [[Trust]], [[Artificial intelligence]], [[Attachment style]], [[Meditation]], [[Work-life balance]], [[Perfectionism]], [[Confidence]], [[Hedonic adaptation]], [[Forgiveness]], [[People pleasing]], [[Motivation]], [[Burnout]], [[Childhood trauma]]
+[[Resilience]], [[Loneliness]], [[Authenticity]], [[Anxiety]], [[Social media]], [[Gratitude]], [[Grief]], [[Parenting]], [[Imposter syndrome]], [[Trauma]], [[Identity]], [[Self-awareness]], [[Purpose]], [[Mental health]], [[Vulnerability]], [[Therapy]], [[Addiction]], [[Happiness]], [[Depression]], [[Leadership]], [[Artificial intelligence]], [[Entrepreneurship]], [[Failure]], [[Trust]], [[Empathy]], [[Boundaries]], [[Meditation]], [[Masculinity]], [[Active listening]], [[Attachment style]], [[Confidence]], [[Self-worth]], [[Work-life balance]], [[Perfectionism]], [[Forgiveness]], [[Hedonic adaptation]], [[Burnout]], [[People pleasing]], [[Dopamine]], [[Motivation]]
 
 ## Afleveringen
 - [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]]
@@ -23,6 +23,15 @@ type: thema
 - [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]]
 - [[0599 - Why Are You Still Letting Fear Control Your Future]]
 - [[0583 - Bruno Fernandes Roy Keane Twisted My Words. They Offered Me £200M, I Said]]
+- [[0521 - Jürgen Klopp Would You Go Back To Manage LFC... The Real Reason I Fell In]]
+- [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]]
+- [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]]
+- [[0515 - Atheist vs Christian vs Spiritual Thinker The Paperclip Problem That Expo]]
+- [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]]
+- [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]]
+- [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]]
+- [[0506 - Former CIA Spies The CIA Tried To Ban This Story! We're Leaving The US by]]
+- [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]]
 - [[0496 - Gavin Newsom, The Next President Of The US America's At Breaking Point &]]
 - [[0495 - Finance Expert The Truth About Buying a House and How Her 652015 Rule Bui]]
 - [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]]

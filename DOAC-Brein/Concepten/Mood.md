@@ -21,4 +21,4 @@ afleveringen: 2
 - Glimlachen of een potlood tussen de tanden geeft volgens meta-analyse slechts een minuscuul effect op geluk; mensen glimlachen ook als ze boos, bang of vijandig zijn. Het effect is overschat. — [[0462 - Top Neuroscientist Anxiety Is A Predictive Error In The Brain! Heres The]] `1:44:20`
 
 ## Verwant
-[[Communication]], [[Anxiety]], [[Identity]], [[Mindfulness]], [[Depression]], [[Stress]], [[Authenticity]], [[Control]], [[Social comparison]], [[Long-term success]], [[Human connection]], [[Social media]], [[Extrinsic motivation]], [[Online anonymity]], [[Loss of control]]
+[[Mindfulness]], [[Stress]], [[Depression]], [[Anxiety]], [[Identity]], [[Communication]], [[Self-fulfilling prophecy]], [[Journey vs destination]], [[Building blocks]], [[Relationship]], [[Fame]], [[Altruism]], [[Couples therapy]], [[Failure]], [[Panic attack]]

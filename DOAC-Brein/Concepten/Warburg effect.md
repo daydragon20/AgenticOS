@@ -19,4 +19,4 @@ afleveringen: 3
 - Fermentatie levert veel minder energie dan verbranding met zuurstof (ruwweg 2 versus 34-36 ATP), dus de cel moet enorm veel brandstof opnemen; dat verklaart de gulzigheid van kankercellen. — [[0598 - Cancer Researcher The Overlooked Research Cancer Patients Should Know]] `24:16`
 
 ## Verwant
-[[Exercise]], [[Mitochondria]], [[Glucose ketone index]], [[Fermentation]], [[Hyperbaric oxygen therapy]], [[Reactive oxygen species]], [[Fasting]], [[Somatic mutation theory]], [[Cancer]], [[Ketosis]], [[Glutamine]], [[Microplastics]], [[Metabolic therapy]], [[Ketogenic diet]], [[Overall survival]]
+[[Exercise]], [[Mitochondria]], [[Somatic mutation theory]], [[Glutamine]], [[Microplastics]], [[Cancer]], [[Ketosis]], [[Metabolic therapy]], [[Reactive oxygen species]], [[Ketogenic diet]], [[Hyperbaric oxygen therapy]], [[Fermentation]], [[Fasting]], [[Glucose ketone index]], [[Glioblastoma]]

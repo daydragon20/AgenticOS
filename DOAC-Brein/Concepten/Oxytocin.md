@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 16
+afleveringen: 17
 ---
 # Oxytocin
 
-*Komt voor in 16 aflevering(en).*
+*Komt voor in 17 aflevering(en).*
 
 ## Hoe gasten het zien
 - Het bindingshormoon dat bij een inzicht (epiphany) vrijkomt en volgens Voss mensen eerlijker en meer verbonden maakt. — [[0147 - FBI’s Top Hostage Negotiator The Art Of Negotiating To Get Whatever You W]]
@@ -20,6 +20,7 @@ afleveringen: 16
 - Hormoon van verbinding en vertrouwen, gestimuleerd door oogcontact (zelfs via een scherm), me-too-momenten en echte warmte. — [[0460 - NEW Body Language Expert When You Do This You Look like A Loser...(Sorry]]
 - Hormoon dat moeders sensitieve verzorgers maakt en stress verlaagt; bij vaders komt het uit een ander hersengebied en maakt ze speelser. — [[0485 - THE FEMINISM DEBATE Is Feminism Betraying Women The Hidden Risk Of Casual]]
 - Bindingshormoon dat de amygdala dempt, angst verlaagt en sociaal gedrag bevordert; bij vaders piekt het tijdens spel, bij moeders tijdens knuffelen. — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]]
+- Liefdes-, veiligheids- en bindingshormoon; cortisol kan de oxytocinereceptor methyleren zodat je je niet veilig voelt. — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]]
 - Bindingshormoon; vaders met meer vigoureuze fysieke aanraking hadden hogere oxytocinewaarden. — [[0609 - Testosterone Expert The Truth About DAD BOD & Why Women Find Fathers More]]
 - Verbindingshormoon dat ontstaat bij vertrouwen en dat microglia in hun ondersteunende rol houdt. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]]
 
@@ -73,6 +74,7 @@ afleveringen: 16
 - Ook oxytocine, vasopressine (bescherming) en prolactine (zorgmotivatie, alleen bij soorten met investerende vaders) stijgen bij vaders. Krachttraining of atletisch presteren lijdt er niet onder; wel ervaren vaders meer emotionele kwetsbaarheid en empathie. — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `55:39`
 - Liefdesdrugs: synthetische oxytocine (neusspray, 'Oxy Love') werkt bij de meeste mensen sociaal maar bij een minderheid met een afwijkend oxytocinereceptor-gen verhoogt het ethnocentrisme. MDMA wordt getest in huwelijkstherapie in de VS; vragen over lange termijn, stoppen en consent zijn onbeantwoord. ⚠️ — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `01:31:14`
 - De neurowetenschap en genetica van liefde en neurodiversiteit overlappen (oxytocinereceptor-gen met 26 puntmutaties, dopamine, serotonine), daarom komen autisme en ADHD zo tot uiting in het sociale domein. — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `01:51:27`
+- Je kunt niet liefhebben als je brein ontstoken is: ontsteking en cortisol zetten serotonine en oxytocine uit. Cortisol methyleert de oxytocinereceptor, waardoor je je niet veilig voelt, en dit kan epigenetisch al tijdens de zwangerschap meegegeven worden. ⚠️ — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `1:00:50`
 - Dads met meer proprioceptieve aanraking (oppakken, rondzwaaien) hadden later hogere oxytocine in bloed; oxytocine is een bindingsneuropeptide. — [[0609 - Testosterone Expert The Truth About DAD BOD & Why Women Find Fathers More]] `44:45`
 - Sociale verbinding beschermt het brein: oxytocine (vrijgekomen bij vertrouwen en connectie) houdt microglia in hun ondersteunende modus. Het idee komt uit de blue zones, waar mensen in een gemeenschap leven. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `22:47`
 - Reconnect is zijn slotboodschap: verbinding met anderen is goed voor oxytocine, hersengezondheid en maatschappij; hij noemt 'disconnection syndrome' in zijn boek Brain Wash. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `1:52:21`
@@ -82,4 +84,4 @@ afleveringen: 16
 - **Ideale eerste date (neurochemisch)**: Kies een activiteit met aanraking en beweging, bijvoorbeeld dansen in een stel → Zorg dat er gelachen wordt, bijvoorbeeld een comedyshow → Ga daarna iets pittigs eten (curry) voor extra endorfine → Laat beide partijen dezelfde chemie ervaren — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `22:09`
 
 ## Verwant
-[[Cortisol]], [[Loneliness]], [[Dopamine]], [[Empathy]], [[Monogamy]], [[Social connection]], [[Communication]], [[Sleep]], [[Neuroplasticity]], [[Active listening]], [[Gratitude]], [[Purpose]], [[Contempt]], [[Metacognition]], [[Intermittent fasting]]
+[[Cortisol]], [[Loneliness]], [[Dopamine]], [[Empathy]], [[Monogamy]], [[Social connection]], [[Communication]], [[Neuroplasticity]], [[Sleep]], [[Active listening]], [[Gratitude]], [[Purpose]], [[Contempt]], [[Metacognition]], [[Intermittent fasting]]

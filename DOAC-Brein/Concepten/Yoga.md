@@ -27,4 +27,4 @@ afleveringen: 3
 - **Zes dagelijkse gezondheidspijlers van Chopra**: Slaap: eerste prioriteit → Stil de geest: meditatie, reflectie, contemplatie, ademhaling observeren → Beweging: reguliere oefening → Mind-body-coördinatie: yoga, tai chi, qigong, vechtsporten, ademwerk → Sociale/emotionele omgeving: vermijd toxische relaties → Voeding: biologisch, divers, plantaardig, geen verwerkt voedsel; en spirituele ervaring als slotstuk — [[0241 - Stress Is Hurting You! 5 Proven Steps To Reverse Its Effects Deepak Chopr]] `35:27`
 
 ## Verwant
-[[Parenting]], [[Addiction]], [[Sleep]], [[ADHD]], [[Communication]], [[Meditation]], [[Creativity]], [[Happiness]], [[Loneliness]], [[Stress]], [[Amygdala]], [[Trauma]], [[Nature]], [[Authenticity]], [[Priorities]]
+[[Parenting]], [[Creativity]], [[ADHD]], [[Meditation]], [[Loneliness]], [[Communication]], [[Sleep]], [[Addiction]], [[Happiness]], [[Stress]], [[Trauma]], [[Amygdala]], [[Childbirth]], [[Men's mental health]], [[Breathwork]]

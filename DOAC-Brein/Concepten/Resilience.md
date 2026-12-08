@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 140
+afleveringen: 145
 ---
 # Resilience
 
-*Komt voor in 140 aflevering(en).*
+*Komt voor in 145 aflevering(en).*
 
 ## Hoe gasten het zien
 - Het vermogen om kalm te blijven en terug te veren; Aria traint dit bij cliënten. — [[0057 - E56 She Cheated On Me and Thats Not All - with Dr. Aria]]
@@ -112,6 +112,10 @@ afleveringen: 140
 - Moeilijke jaren zijn een training: je wordt sterker voor als je later getest wordt. — [[0477 - Jimmy Fallon I Wasn’t Prepared For The Hate… It Was Brutal. I Was Starvin]]
 - Collectieve veerkracht in teams: hoe een groep creatief en flexibel reageert op verandering. — [[0482 - The Sex Expert (Esther Perel) The Relationship Crisis No One Talks About]]
 - Zijn knieblessure en zes maanden op de bank leidden tot groei en een radicale opruiming van zijn omgeving. — [[0488 - Tom Aspinall The UFC Doesn't Want You To Know This! Jon Jones Wasn't Livi]]
+- Volharden bij weigeringen; veel nee's horen erbij en een enkele ja telt. — [[0504 - Mohnish Pabrai (Billionaire Investor) The $100 Investment Hack That's Dis]]
+- Door zijn ouders met harde liefde en gratitude aangeleerde veerkracht: je wordt na succes direct nuchter gehouden en na verdriet na één dag weer opgetild. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]]
+- Drie keer auditeren na afwijzing; gesteund door een moeder die vertrouwen gaf zonder te pushen. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]]
+- Nederlagen en near-misses leiden tot leren als je ze als informatie gebruikt; zie jezelf als constante proberer, niet constante winnaar. — [[0521 - Jürgen Klopp Would You Go Back To Manage LFC... The Real Reason I Fell In]]
 - Elke pre-season voelt als een nieuw begin; geloof in zichzelf houdt hem gaande ondanks wisselende managers. — [[0583 - Bruno Fernandes Roy Keane Twisted My Words. They Offered Me £200M, I Said]]
 - Kinderen uit chaotische omgevingen redden zich volgens een kinderpsycholoog die Vance citeert vaak als ze minstens één stabiele volwassene hebben. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]]
 - Plan je leven alsof tijden zwaarder worden: reserve, praktische vaardigheden en een hecht netwerk. — [[0592 - Billionaire's WARNING I'm SELLING. The Crash Is Already Here!]]
@@ -239,6 +243,11 @@ afleveringen: 140
 - **Vind het grappige of creatieve in je ellende.** — Creativiteit en humor maken het later een charmant verhaal. — [[0477 - Jimmy Fallon I Wasn’t Prepared For The Hate… It Was Brutal. I Was Starvin]] `41:38`
 - **Maak een korte lijst van het hardste verleden en bekijk het later opnieuw.** — Perspectief: je kunt er later van houden. — [[0477 - Jimmy Fallon I Wasn’t Prepared For The Hate… It Was Brutal. I Was Starvin]] `43:45`
 - **Haal giftige mensen en nutteloze gewoonten uit je leven als je merkt dat ze je niet dienen.** — Pas na zijn blessure zag hij hoeveel er mis was; hij bouwde zich volledig opnieuw op. — [[0488 - Tom Aspinall The UFC Doesn't Want You To Know This! Jon Jones Wasn't Livi]] `1:06:49`
+- **Woon dicht bij je werk en snijd in je vrije tijd om uren vrij te maken voor je bedrijf.** — Elk uur telt; vrije tijd is het gemakkelijkst te schrappen als je bedrijf spannender is. — [[0504 - Mohnish Pabrai (Billionaire Investor) The $100 Investment Hack That's Dis]] `23:24`
+- **Neem de uitdaging aan, ook als je niet zeker weet dat je wint.** — Je wordt groot door de uitdaging aan te gaan, niet door de uitkomst. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `01:18:14`
+- **Geef een twijfelende naaste een duwtje en bevestiging in plaats van druk.** — Op het moment van twijfel helpt iemand die in je gelooft; het verlaagt de drempel om door te zetten. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]] `10:21`
+- **Leer van elke nederlaag en probeer opnieuw en harder.** — Een nederlaag is informatie als je ervan leert. — [[0521 - Jürgen Klopp Would You Go Back To Manage LFC... The Real Reason I Fell In]] `41:08`
+- **Vier de weg naar een verloren finale in plaats van alles te negeren.** — Er is geen tijd te verspillen aan verdriet; de reis was al een prestatie. — [[0521 - Jürgen Klopp Would You Go Back To Manage LFC... The Real Reason I Fell In]] `1:10:24`
 - **Zoek of wees voor een kind in een moeilijke thuissituatie één stabiele volwassen anker.** — Volgens de literatuur die een kinderpsycholoog aan Vance noemde is dat het verschil bij kinderen die zich uit chaos omhoog werken. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `08:43`
 - **Zoek voor een kind dat last heeft van aandacht een kleinere, afgeschermde gemeenschap.** — Zijn oudste zoon is introvert en zocht rust; de jongere extravert vindt het leuk. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `1:15:38`
 - **Bereid je als founder voor op een crash door geld vast te zetten en conservatief te zijn.** — Kapitaal wordt schaars in een crash; een goed principe, nu extra relevant. — [[0592 - Billionaire's WARNING I'm SELLING. The Crash Is Already Here!]] `26:36`
@@ -659,6 +668,19 @@ afleveringen: 140
 - Hij moest zijn rematch met Curtis Blaydes en zijn terugkeer in de O2 doen om mentaal af te sluiten: hij kon niet functioneren met een gevecht waarvoor hij trainde maar dat hij niet echt vocht. — [[0488 - Tom Aspinall The UFC Doesn't Want You To Know This! Jon Jones Wasn't Livi]] `1:11:28`
 - Zijn vrouw en vader hielden hem meerdere keren van stoppen af; steun uit zijn omgeving was cruciaal. — [[0488 - Tom Aspinall The UFC Doesn't Want You To Know This! Jon Jones Wasn't Livi]] `59:06`
 - Zorg dat geen enkele slechte uitkomst definieert wie je bent. Je krijgt slechte uitkomsten bij risico; een investering die failliet gaat kan dezelfde dag worden opgevolgd door een beursgang met 400 keer rendement. — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `35:31`
+- Passie definieert Daniel als bereidheid te lijden: kan een objectieve buitenstaander zien dat je door moeilijke tijden gaat voor dit doel? — [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]] `06:39`
+- Een startup moet spannender zijn dan je vrije tijd. Als werken aan je bedrijf je boeit meer dan sociale media of Netflix, is dat een toets of je dit moet doen. — [[0504 - Mohnish Pabrai (Billionaire Investor) The $100 Investment Hack That's Dis]] `32:52`
+- Zijn vader belde als gouden-sieradenfabrikant zonder netwerk bij winkels aan; de eerste verkoop was klein, na drie maanden kwam er thee en een grotere order. Elke 'ja' is een zaadje voor een relatie, en weigeringen deden er niet toe. — [[0504 - Mohnish Pabrai (Billionaire Investor) The $100 Investment Hack That's Dis]] `50:07`
+- Zijn ouders voedden hem op met een mix van gestrengheid en liefde: na succes werd hij meteen nuchter gehouden, na verdriet kreeg hij één dag om te rouwen en werd daarna opgetild. Dat bouwde veerkracht en dankbaarheid. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `04:11`
+- Drie dingen waarvoor hij als kind straf kreeg (zeggen 'ik kan het niet', liegen, 'ik haat je') leerden hem de tegenpolen: geloof dat je het kunt, vertel de waarheid en toon liefde. Dit zijn waarden die nu in zijn wezen zitten. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `10:59`
+- We trekken te vaak vroeg aan de parachute, terwijl we nog konden vliegen, ook al is de vlucht ruw. Veilig geland, maar wat je bouwde bleef niet bestaan. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `36:02`
+- Een wrestlingmatch in Mali leerde hem dat je 'groot' wordt door de uitdaging aan te gaan, niet door te winnen. Beide partijen hielden respect voor elkaar, zelfs jaren later. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `01:18:14`
+- Zijn moeder gaf hem vertrouwen met precies de juiste kracht: ze duwde niet, maar zorgde dat hij zichzelf in staat achtte. Daardoor ging hij na twee mislukte X Factor-pogingen toch een derde keer. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]] `10:21`
+- Het jonge zelfvertrouwen hielp: op die leeftijd is veerkracht makkelijker omdat je minder rejectie hebt meegemaakt. De tweede afwijzing, naast een vriendin die doorging en tussen 200 mensen met een ja, gaf juist extra vuur. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]] `08:48`
+- Optreden drie dagen na de dood van zijn moeder deed hij voor haar, omdat zij niet wilde dat haar ziekte zijn carrière raakte. Die ervaring geeft perspectief: niets is meer zo donker, en een radiozender die zijn single niet draait voelt daarbij onbeduidend. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]] `1:03:32`
+- Leren verliezen is cruciaal: de promotie met Mainz kwam na twee jaar van near-misses en voelde als pure opluchting; een nederlaag is informatie als je ervan leert. — [[0521 - Jürgen Klopp Would You Go Back To Manage LFC... The Real Reason I Fell In]] `40:38`
+- Klopp ziet zichzelf als een constante proberer en niet als constante winnaar; hij weet dat hij er is om alles te geven, niet om alles te krijgen. Als het niet lukt: probeer opnieuw en harder. — [[0521 - Jürgen Klopp Would You Go Back To Manage LFC... The Real Reason I Fell In]] `43:13`
+- Na een verloren finale liet hij het team toch feesten en zei dat dit pas de eerste finale was; geen tijd verspillen aan verdriet omdat de weg ernaartoe een prestatie was. — [[0521 - Jürgen Klopp Would You Go Back To Manage LFC... The Real Reason I Fell In]] `1:10:24`
 - Trainer Guidolin bij Udinese gaf hem fundament en durf. Toen hij bijna op huurbasis naar Watford moest, belde de directeur dat de coach hem liever hield, omdat die zijn attitude waardeerde en in hem geloofde, ook al zou hij weinig spelen. — [[0583 - Bruno Fernandes Roy Keane Twisted My Words. They Offered Me £200M, I Said]] `09:18`
 - Als de manager wisselt voelt dat als opnieuw beginnen. Hij houdt hoop omdat elke pre-season een nieuw begin is en hij in zichzelf gelooft: doe de dingen goed en help anderen dat te doen. — [[0583 - Bruno Fernandes Roy Keane Twisted My Words. They Offered Me £200M, I Said]] `41:43`
 - Kinderen uit chaotische of traumatische omgevingen die het toch goed doen hebben volgens een kinderpsycholoog bijna altijd één anker: een leraar, maatschappelijk werker, grootouder of oom/tante. Voor Vance was dat zijn grootmoeder. ⚠️ — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `08:43`
@@ -699,4 +721,4 @@ afleveringen: 140
 - **Failure resume**: Lijst je mislukkingen (persoonlijk, professioneel, academisch) → Wat deed je → Wat leerde je → Wat ga je de volgende keer anders doen → Hoe bereid je je voor — [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]] `36:46`
 
 ## Verwant
-[[Leadership]], [[Parenting]], [[Grief]], [[Mental health]], [[Communication]], [[Purpose]], [[Relationships]], [[Social media]], [[Happiness]], [[Entrepreneurship]], [[Gratitude]], [[Authenticity]], [[Anxiety]], [[Trauma]], [[Therapy]]
+[[Leadership]], [[Parenting]], [[Grief]], [[Communication]], [[Mental health]], [[Purpose]], [[Social media]], [[Happiness]], [[Relationships]], [[Authenticity]], [[Entrepreneurship]], [[Gratitude]], [[Anxiety]], [[Trauma]], [[Work-life balance]]

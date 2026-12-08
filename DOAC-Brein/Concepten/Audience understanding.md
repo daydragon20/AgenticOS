@@ -17,4 +17,4 @@ afleveringen: 1
 - Belangrijkste inzicht voor bedrijven: begrijp je publiek. Wie zelf uit de doelgroep komt (jonge, moeilijk bereikbare zwarte doelgroepen die wereldwijd trends zetten) kan er organisch voor schrijven, en andere subculturen volgen de stedelijke cultuur. — [[0199 - Charlie Sloth From Homeless, To Fire In The Booth, To An £800 Million Bus]] `1:21:07`
 
 ## Verwant
-[[Self-doubt]], [[Intellectual property]], [[Team building]], [[Reputation]], [[Shadow marketing]], [[Ownership]], [[Branding]], [[Imposter syndrome]], [[Visualisation]], [[Self-belief]], [[Work-life balance]], [[Work ethic]], [[Integrity]], [[Growth mindset]], [[Role model]]
+[[Work ethic]], [[Role model]], [[Team building]], [[Delegation]], [[Reputation]], [[Creativiteit]], [[Ownership]], [[Workaholism]], [[Intellectual property]], [[Work-life balance]], [[Branding]], [[Self-belief]], [[Growth mindset]], [[Imposter syndrome]], [[Shadow marketing]]

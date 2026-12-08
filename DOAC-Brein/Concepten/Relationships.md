@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 79
+afleveringen: 80
 ---
 # Relationships
 
-*Komt voor in 79 aflevering(en).*
+*Komt voor in 80 aflevering(en).*
 
 ## Hoe gasten het zien
 - Wie alleen gelukkig kan zijn, zoekt geen ander om zich gelukkig te maken en is stabieler in een relatie. — [[0002 - E2 Happiness, Meditation & Weird Wins]]
@@ -323,6 +323,7 @@ afleveringen: 79
 - Tienerrelaties dalen: drie kwart van de babyboomers en Gen X had een relatie in de tienerjaren, nu minder dan 50%. Relatievaardigheden worden dus later opgebouwd en 'nooit een relatie gehad op 30' wordt als rode vlag gezien. ⚠️ — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `1:01:45`
 - De 'kledingkast-vraag': welk kledingstuk is je partner? Gevoel erbij (goed, warm) is een goed teken, een 'ratty sweatshirt' niet. Kijk ook in de spiegel in plaats van een checklist: ben ik iemand die gekozen zou worden? — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `1:22:22`
 - Moderne samenlevingen zijn individualistischer: vrouwen zijn niet meer financieel afhankelijk van huwelijk, vriendinnen en gekozen familie zijn vaak de kernrelaties en romantische of ouderlijke liefde krijgt minder prioriteit. Machin verwacht dat het huwelijk blijft bestaan als ritueel. — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `11:16`
+- Wees niet gefocust op hoe iets eruitziet (partner, baan, status); labels vervagen en dat leidt tot slechte keuzes. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `1:33:10`
 - Het keerpunt was Drake die hem in de video Laugh Now Cry Later zette: daarna namen merken hem serieus en werden deals transactioneel in plaats van gratis kleding. — [[0618 - Druski They're Lying To You About Overnight Success!]] `1:08:31`
 - In de industrie draait het om relaties: merken willen weten hoe je bent als persoon buiten je celebrity-persona voordat ze je hun merk toevertrouwen. — [[0618 - Druski They're Lying To You About Overnight Success!]] `1:11:08`
 - Aan het einde, ook bij neurologisch verval, blijft het kernbesef van verbonden en geliefd zijn over, net als een baby dat al kent voordat taal er is. Begin en einde van het leven vertonen symmetrie. — [[0625 - What Do 1,500 Dying Patients Reveal About Love, Regret & The Afterlife]] `08:24`
@@ -343,4 +344,4 @@ afleveringen: 79
 - **Check-in over sociale behoefte**: Vraag jezelf wat je meer, genoeg of minder van nodig hebt → Bepaal waar je op het introvert-extravert spectrum zit → Pas aan: neem contact op of juist rust — [[0246 - 7 Life-changing Lessons From The Longest Ever Study On Health & Happiness]] `1:21:09`
 
 ## Verwant
-[[Resilience]], [[Parenting]], [[Leadership]], [[Gratitude]], [[Social media]], [[Happiness]], [[Purpose]], [[Grief]], [[Authenticity]], [[Mental health]], [[Communication]], [[Entrepreneurship]], [[Trauma]], [[Loneliness]], [[Therapy]]
+[[Resilience]], [[Leadership]], [[Parenting]], [[Gratitude]], [[Social media]], [[Happiness]], [[Purpose]], [[Authenticity]], [[Communication]], [[Grief]], [[Mental health]], [[Entrepreneurship]], [[Trauma]], [[Loneliness]], [[Therapy]]

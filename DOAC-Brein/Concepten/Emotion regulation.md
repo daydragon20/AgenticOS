@@ -51,4 +51,4 @@ afleveringen: 7
 - **Oefenen met niet ingrijpen**: Kies een situatie met weinig inzet (vrienden). → Voel de spanning stijgen zonder te sussen of onderbreken. → Blijf stil en adem. → Kijk wat er gebeurt; speel het zo nodig als een spel om te zien of je voorspelling klopt. → Vertrouw erop dat anderen het zelf oplossen. — [[0395 - Trevor Noah My Depression Was Linked To ADHD! Why I Left The Daily Show!]] `28:10`
 
 ## Verwant
-[[Trauma]], [[Resilience]], [[Parenting]], [[Dopamine]], [[Purpose]], [[Empathy]], [[Active listening]], [[Decision making]], [[Loss aversion]], [[Social media]], [[Values]], [[Motivation]], [[Grief]], [[Depression]], [[Sleep]]
+[[Trauma]], [[Resilience]], [[Parenting]], [[Dopamine]], [[Purpose]], [[Loss aversion]], [[Active listening]], [[Decision making]], [[Empathy]], [[Social media]], [[Depression]], [[Grief]], [[Values]], [[Motivation]], [[ADHD]]

@@ -22,4 +22,4 @@ afleveringen: 1
 - **Vriendengesprek tegen junkwaarden**: Spreek met een kleine groep vrienden af om elke paar weken te praten. → Deel elk de momenten waarop je verleid werd door status, kopen of bevestiging. → Vraag hoe lang de kick duurde en wat het je kostte (bijvoorbeeld: je schreef niet). → Benoem wat je echt betekenis geeft, zoals flow in je werk. — [[0082 - Johann Hari - Everything You Think You Know About Meaning & Happiness Is]] `32:06`
 
 ## Verwant
-[[Materialism]], [[Extrinsic values]], [[Addiction]], [[Empathy]], [[Therapy]], [[Social media]], [[Remote work]], [[Autonomy]], [[Childhood trauma]], [[Algorithm]], [[Deferred gratification]], [[Stigma]], [[Collective action]], [[Relationship]], [[Anxiety]]
+[[Psychedelics]], [[Deferred gratification]], [[Connection]], [[Remote work]], [[Autonomy]], [[Depression]], [[Meaning]], [[Relationship]], [[Social prescribing]], [[Childhood trauma]], [[Outrage]], [[Rat Park]], [[Extrinsic values]], [[Loneliness]], [[Anxiety]]

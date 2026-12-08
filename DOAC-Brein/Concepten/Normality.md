@@ -14,4 +14,4 @@ afleveringen: 1
 - Na terugkomst in het VK voelde hij hoe geprogrammeerd mensen zijn om een flat te nemen en vast te zitten; hij vroeg zich af waarom hij dat zou moeten. — [[0347 - Russ Cook (Hardest Geezer) I Haven't Told The Whole Truth About Africa!,]] `41:27`
 
 ## Verwant
-[[Gratitude]], [[Mental health]], [[Sense of progress]], [[Routine]], [[Compromise]], [[Risk taking]], [[Safety]], [[Emotional suppression]], [[Responsibility]], [[Relationships]], [[Gambling addiction]], [[Regret]], [[Networking]], [[Family relationships]], [[Verslaving]]
+[[Responsibility]], [[Rock bottom]], [[Risk taking]], [[Role model]], [[Purpose]], [[Networking]], [[Gratitude]], [[Emotional suppression]], [[Fame]], [[Leadership]], [[Gambling addiction]], [[Ultra running]], [[Teamwork]], [[Regret]], [[Routine]]

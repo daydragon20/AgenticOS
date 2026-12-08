@@ -13,4 +13,4 @@ afleveringen: 1
 - Roy Keane zou een quote van hem hebben omgedraaid; Fernandes zegt dat hij alleen kritiek accepteert, maar niet dat iemand beweert dat hij iets zei wat hij niet zei. Hij benadrukt dat zijn spelstijl (kansen creëren) al zes jaar hetzelfde is. ⚠️ — [[0583 - Bruno Fernandes Roy Keane Twisted My Words. They Offered Me £200M, I Said]] `1:07:07`
 
 ## Verwant
-[[Captaincy]], [[Manager relationship]], [[Focus]], [[Recruitment]], [[Fearlessness]], [[Role balance]], [[Autonomy]], [[Data-driven feedback]], [[Social media discipline]], [[Criticism]], [[Parenting]], [[Respect]], [[Stability]], [[Work ethic]], [[Character]]
+[[Fearlessness]], [[Work ethic]], [[Autonomy]], [[Leadership]], [[Manager relationship]], [[Stability]], [[Loyalty]], [[Parenting]], [[Criticism]], [[Growth mindset]], [[Character]], [[Recruitment]], [[Focus]], [[Respect]], [[Role balance]]

@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 3
+afleveringen: 4
 ---
 # Neurogenesis
 
-*Komt voor in 3 aflevering(en).*
+*Komt voor in 4 aflevering(en).*
 
 ## Hoe gasten het zien
 - Het aanmaken van nieuwe neuronen, onderscheiden van plasticiteit (het herbedraden van bestaande verbindingen). — [[0175 - 4 Moments On The Diary Of A CEO That Changed My Life]]
@@ -22,6 +22,7 @@ afleveringen: 3
 - Beweging verbetert het brein via meer doorbloeding, en doordat spieren myokines maken die BDNF opreguleren. BDNF werkt als kunstmest voor geboorte, overleving en inbedding van nieuwe neuronen. — [[0323 - The Brain Professor Popular Treat Now Considered Deadlier Than Smoking!,]] `10:19`
 - Zowel krachttraining als duurtraining lijkt het brein te helpen, mogelijk via verschillende mechanismen; er is meer onderzoek naar duurtraining omdat dat makkelijker in knaagdiermodellen te doen is. Een duidelijke winnaar is er niet. — [[0323 - The Brain Professor Popular Treat Now Considered Deadlier Than Smoking!,]] `15:33`
 - In een muizenstudie van Gerd Kempermann verdubbelde de combinatie van loopwiel en verrijkte omgeving de groei en overleving van nieuwe neuronen vergeleken met elk van beide apart. Het effect is additief. — [[0323 - The Brain Professor Popular Treat Now Considered Deadlier Than Smoking!,]] `19:14`
+- In een studie bij ± 60-plussers zorgde een jaar aerobe training (3x per week 30 min op 70-75% maximale hartslag) dat de hippocampus 1-2% groeide, terwijl de rekoefeningen-controlegroep 1-2% kromp. Het is dus nooit te laat om te beginnen. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `42:57`
 
 ## Verwant
-[[Purpose]], [[Neuroplasticity]], [[Depression]], [[BDNF]], [[Sleep]], [[Personal growth]], [[Gratitude]], [[Maslow's hierarchy of needs]], [[Communication]], [[Self-narrative]], [[Meditation]], [[Love languages]], [[Trauma]], [[Anxiety]], [[Negativity bias]]
+[[Depression]], [[Neuroplasticity]], [[BDNF]], [[Purpose]], [[Sleep]], [[Glymphatic system]], [[Intermittent fasting]], [[Alcohol]], [[Hippocampus]], [[Dementia]], [[Sedentary behavior]], [[Tantra]], [[Trauma]], [[Love languages]], [[Personal growth]]

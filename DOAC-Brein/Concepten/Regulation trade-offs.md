@@ -14,4 +14,4 @@ afleveringen: 1
 - Regelgeving is altijd een trade-off: de EU is zo overgereguleerd dat het dynamiek doodt (verwijderbare batterijen leiden tot meer afval), de VS is onder-gereguleerd (kans op E. coli of salmonella in kip, lagere levensverwachting). Het eindpunt van de discussie is daarom ethiek: welke trade-offs kies je. — [[0587 - Death of the Middle Class Billionaire vs Entrepreneur DEBATE - Daniel Pri]] `2:03:57`
 
 ## Verwant
-[[Engels' pause]], [[Tax avoidance]], [[Privilege]], [[Baby bond]], [[Minimum wage]], [[Shareholder value]], [[Compound interest]], [[Neoliberalism]], [[Financialization]], [[Universal basic income]], [[Ownership]], [[Inequality]], [[Marginal productivity theory]], [[Monopoly]], [[Bargaining power]]
+[[Sovereign wealth fund]], [[Neoliberalism]], [[Small business]], [[Financialization]], [[Personal agency]], [[Privilege]], [[K-shaped economy]], [[Middle class]], [[Universal basic income]], [[Baby bond]], [[Ownership]], [[Innovation]], [[Shareholder value]], [[Automation]], [[Optionality]]

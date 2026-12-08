@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 12
+afleveringen: 13
 ---
 # Prefrontal cortex
 
-*Komt voor in 12 aflevering(en).*
+*Komt voor in 13 aflevering(en).*
 
 ## Hoe gasten het zien
 - Bij sterke emotie gaat het deel voor oordeel, besluitvorming en impulsbeheersing offline. — [[0057 - E56 She Cheated On Me and Thats Not All - with Dr. Aria]]
@@ -16,6 +16,7 @@ afleveringen: 12
 - Het gebied achter het voorhoofd voor aandacht verschuiven en richten, besluitvorming, persoonlijkheid en werkgeheugen; reageert sterk op beweging en meditatie. — [[0353 - The Exercise Neuroscientist The Shocking Link Between Exercise And Dement]]
 - Het voorste derde deel van het brein (frontale kwab) voor remming, oordeel en zelfbeheersing; pas rond 25 jaar volgroeid en kalmeert de emotionele hersenen. — [[0437 - The No.1 Brain Doctor This Parenting Mistake Ruins Your Kids Brain!, Alco]]
 - Sociale, bewuste hersenregio die gesprek, vertrouwen en empathie verwerkt en onbewuste aantrekking kan overrulen. — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]]
+- Het rationele brein dat bij kinderen nog niet volgroeid is; kwetsbaar voor dopamineprikkels van porno en AI-partners. — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]]
 - Gebied voor impulsbeheersing en strategie; wordt onderdrukt door vermoeidheid, stress en eerste seconden van acute stress. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]]
 - De 'volwassene in de kamer' die de impulsieve amygdala remt; wordt verzwakt door ontsteking. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]]
 
@@ -53,6 +54,7 @@ afleveringen: 12
 - Een tweede keer iets kwetsends herhalen is veel moeilijker dan de eerste keer, want de eerste was emotie (amygdala), de tweede dwingt tot logisch nadenken (prefrontale cortex). Vandaar dat 'zeg dat nog eens' vaak werkt. — [[0452 - The Speaking Coach The One Word All Liars Use! Stop Saying This Word, It']] `1:12:01`
 - Aantrekking heeft twee fasen: een onbewuste (limbisch systeem, miljoenen jaren oud) met geur, stem en lichaam, en een bewuste fase in de prefrontale cortex. De bewuste fase kan de onbewuste biologie overrulen zodra iemand iets onaardigs zegt. — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `13:50`
 - Bij menselijke liefde werken het onbewuste striatum en de bewuste prefrontale cortex samen, plus empathie- en mentalizing-gebieden achteraan het brein (inschatten van intenties, ook om bedriegers te spotten). — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `24:14`
+- AI-personages zoals Annie (Grok) activeren het limbisch systeem en kunnen de prefrontale cortex verminderen, vergelijkbaar met Vegas: gratis alcohol en knappe vrouwen verlagen het rationele denken en je geeft meer geld uit. Voor een eenzame 12-jarige met een onvolgroeide prefrontale cortex is dit extra risicovol. — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]] `26:29`
 - In de eerste 20 tot 30 seconden van acute stress is de prefrontale cortex sterk onderdrukt; je bent als het ware hersenbeschadigd, dus niets zeggen of sturen is vaak het beste, en 's avonds laat is de prefrontale cortex al verzwakt. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `33:06`
 - Mensen die moe, gestrest of dronken zijn hebben een onderdrukte prefrontale cortex en slechtere impulscontrole: niet doen of zeggen als je moe bent. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `35:40`
 - Besluitvorming hangt af van de prefrontale cortex (de volwassene in de kamer) die de impulsieve amygdala remt; ontsteking verzwakt die controle. Het wereldwijde ultrabewerkte dieet verhoogt ontsteking en dus mogelijk impulsief, eigenbelang-gedreven gedrag. ⚠️ — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `38:15`
@@ -61,4 +63,4 @@ afleveringen: 12
 - **One page miracle**: Schrijf wat je wilt in relaties, werk, geld en fysieke, emotionele en spirituele gezondheid → Leer het uit je hoofd → Toets elke beslissing: past dit bij mijn doelen? — [[0236 - Doctor & Therapist To The Worlds Superstars Justin Bieber, Miley Cyrus &]] `01:43:21`
 
 ## Verwant
-[[Sleep]], [[Exercise]], [[Dopamine]], [[Amygdala]], [[Loneliness]], [[Cortisol]], [[Relationships]], [[Meditation]], [[Alcohol]], [[Vitamin D]], [[Neuroplasticity]], [[Gratitude]], [[Omega-3]], [[Parenting]], [[Emotional regulation]]
+[[Exercise]], [[Sleep]], [[Dopamine]], [[Loneliness]], [[Amygdala]], [[Cortisol]], [[Alcohol]], [[Meditation]], [[Social media]], [[Relationships]], [[Neuroplasticity]], [[Vitamin D]], [[Gratitude]], [[ADHD]], [[Omega-3]]

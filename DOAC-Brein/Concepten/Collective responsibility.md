@@ -13,4 +13,4 @@ afleveringen: 1
 - Parlementsleden zijn vaak onvermijdelijk onauthentiek door hun 'baan' (binnen je portefeuille blijven) en collectieve verantwoordelijkheid; een burgemeester of president kan zichzelf zijn. Hij vergelijkt het met een advocaat die een zaak moet bepleiten waar hij niet achter staat. — [[0216 - Sadiq Khan Why Are Police Officers Attacking Women How Safe Are We REALLY]] `1:04:16`
 
 ## Verwant
-[[Authenticity]], [[Online abuse]], [[Ambition]], [[Police reform]], [[Mental fitness]], [[Emotion vs logic]], [[Remote work]], [[Communication]], [[Regret]], [[Terrorism response]], [[Exercise]], [[Public health approach to crime]], [[Work-life balance]], [[Work ethic]], [[Air quality]]
+[[Mental fitness]], [[Work ethic]], [[Role model]], [[Remote work]], [[Online abuse]], [[Depression]], [[Authenticity]], [[Terrorism response]], [[Leadership]], [[Islamophobia]], [[Work-life balance]], [[Ambition]], [[Regret]], [[Mentoring]], [[Police reform]]

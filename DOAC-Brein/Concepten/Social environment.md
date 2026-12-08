@@ -16,4 +16,4 @@ afleveringen: 3
 - Studie over 58.000 werkuren in 11 bedrijven: binnen 25 voet (ongeveer 7,5 m) van een topper verbetert je prestatie 15%, bij een slechte presteerder daalt ze 30%. Negatieve emoties zijn besmettelijker. — [[0414 - The Body Language Expert Stop Using This, It’s Making People Dislike You,]] `35:41`
 
 ## Verwant
-[[Vulnerability]], [[Friendship]], [[Loneliness]], [[Purpose]], [[Gratitude]], [[News consumption]], [[Sleep]], [[Therapy]], [[ADHD]], [[Forgiveness]], [[Rumination]], [[Attachment style]], [[Alexithymia]], [[Emotion regulation]], [[Hypervigilance]]
+[[Vulnerability]], [[Friendship]], [[Purpose]], [[Loneliness]], [[Attachment style]], [[Emotion regulation]], [[Anger]], [[Depression]], [[Trauma]], [[Hypervigilance]], [[Gratitude]], [[Friction]], [[Self-made myth]], [[Fame]], [[Hyperfocus]]

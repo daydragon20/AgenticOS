@@ -13,4 +13,4 @@ afleveringen: 1
 - Wood ziet de nieuwe technologieën als een versnelling van de economische groei en wil dat mensen en hun kinderen aan de goede kant van de verandering staan. ⚠️ — [[0479 - World's No.1 Investing Expert The Big Shift Is Coming And This Investment]] `24:29`
 
 ## Verwant
-[[Robotaxi]], [[Innovation platform]], [[Bitcoin]], [[Mentor]], [[Productivity]], [[Dollar-cost averaging]], [[Stablecoin]], [[Digital assets]], [[Conviction]], [[ETF]], [[Artificial intelligence]], [[Passive investing]], [[Tariffs]], [[Wright's Law]], [[Disruptive innovation]]
+[[Humanoid robot]], [[Initiative]], [[Productivity]], [[ETF]], [[Career]], [[Vibe coding]], [[Innovation platform]], [[Leadership]], [[Robotaxi]], [[Tariffs]], [[Asset class]], [[Wright's Law]], [[Gene editing]], [[Passive investing]], [[Conviction]]

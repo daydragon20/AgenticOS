@@ -19,4 +19,4 @@ afleveringen: 1
 - Voor de training eten (een beetje eiwit en koolhydraten) is ideaal en verbetert altijd de prestatie volgens de eigen ervaring van de gast; als dat niet kan, gebruikt zij ketonen. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `31:18`
 
 ## Verwant
-[[Strength training]], [[Zone 2 training]], [[VO2 max]], [[Vitamin D]], [[ACL injury]], [[Sleep]], [[Omega-3]], [[Muscle protein synthesis]], [[Fall prevention]], [[Muscle mass]], [[Collagen]], [[Deceleration training]], [[Low-carb diet]], [[Bone density]], [[Intermittent fasting]]
+[[Menstrual cycle]], [[Strength training]], [[Collagen]], [[Caloric deficit]], [[Sprint training]], [[Hormone replacement therapy]], [[Zone 2 training]], [[Tendon and ligament strength]], [[Muscle mass]], [[Insulin resistance]], [[Protein]], [[Bone density]], [[Muscle protein synthesis]], [[Ketones]], [[Progressive overload]]

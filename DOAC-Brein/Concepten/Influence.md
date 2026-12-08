@@ -23,4 +23,4 @@ afleveringen: 5
 - Evy wenst je zoveel mogelijk afwijzing: wie die opzoekt bouwt veerkracht en vertrouwen op en wordt minder bang ervoor. Influence is willen worden omgeven door mensen, geen trucjes. — [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]] `2:11:50`
 
 ## Verwant
-[[Anxiety]], [[Leadership]], [[Trauma]], [[Motivation]], [[Resilience]], [[Parenting]], [[Entrepreneurship]], [[Fear]], [[Marketing]], [[Sales]], [[Authenticity]], [[Conflict]], [[Communication]], [[Self-awareness]], [[Empathy]]
+[[Leadership]], [[Anxiety]], [[Resilience]], [[Trauma]], [[Motivation]], [[Parenting]], [[Marketing]], [[Entrepreneurship]], [[Fear]], [[Sales]], [[Mentorship]], [[Learning]], [[Hedonic adaptation]], [[Depression]], [[Conflict]]

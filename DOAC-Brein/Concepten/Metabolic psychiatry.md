@@ -23,4 +23,4 @@ afleveringen: 1
 - **Eerste consult voor voeding en mentale gezondheid (Ede)**: Besteed 90 minuten tot 2 uur aan het eerste gesprek, soms 2 tot 3 keer, voordat je over dieet praat → Breng slaap, relaties, beweging, steun en stress in kaart → Bespreek obstakels in de omgeving vooraf → Stel een team samen: keto-diëtist, voorschrijver, coach — [[0429 - Keto Diet Specialist What The Keto Diet Is Really Doing To Your Body! Can]] `1:37:01`
 
 ## Verwant
-[[Elimination diet]], [[Behavior change]], [[Continuous glucose monitor]], [[Metabolic flexibility]], [[Food addiction]], [[Bipolar disorder]], [[Neuroinflammation]], [[ADHD]], [[Ketone meter]], [[Gut microbiome]], [[Intermittent fasting]], [[Nutrition epidemiology]], [[Epilepsy]], [[Anxiety]], [[Seed oils]]
+[[Behavior change]], [[Insulin resistance]], [[ADHD]], [[Elimination diet]], [[Bipolar disorder]], [[Gut microbiome]], [[Ultra-processed food]], [[Carnivore diet]], [[Food addiction]], [[Neuroinflammation]], [[Anxiety]], [[Oxidative stress]], [[Weight loss]], [[Vegan diet]], [[Ketosis]]

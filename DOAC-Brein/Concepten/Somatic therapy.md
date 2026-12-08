@@ -24,4 +24,4 @@ afleveringen: 1
 - **Eerste sessie traumabehandeling (van der Kolk)**: Vraag wie de cliënt is, wat werkt, wat niet werkt en wat in de weg zit. → Maak samen een kaart en check regelmatig of het helpt. → Kijk waar de cliënt geagiteerd of afgesloten raakt en hoe lang hij kan focussen. → Bij chronische agitatie: eerst lichaam kalmeren (yoga, qigong, neurofeedback). → Pas daarna aan het specifieke trauma werken. — [[0420 - The Body Trauma Expert Medicating Kids Can Harm Brain Development! Eye Mo]] `1:22:23`
 
 ## Verwant
-[[Strength training]], [[Psychodrama]], [[Mirror neuron]], [[ADHD]], [[Dorsolateral prefrontal cortex]], [[MDMA]], [[Amygdala]], [[Body awareness]], [[Psychedelic therapy]], [[Community]], [[Trauma]], [[Parenting]], [[Neurofeedback]], [[Medication]], [[Cognitive behavioral therapy]]
+[[Synchrony]], [[Dopamine]], [[Strength training]], [[Dorsolateral prefrontal cortex]], [[Neurofeedback]], [[Body awareness]], [[Trauma]], [[EMDR]], [[Attachment]], [[Creativiteit]], [[ADHD]], [[Insula]], [[Psychodrama]], [[Loneliness]], [[Amygdala]]

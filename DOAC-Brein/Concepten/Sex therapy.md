@@ -32,4 +32,4 @@ afleveringen: 4
 - **Stappen uit Recoupling**: Communicatie: praat open en maak tijd → Medische behandeling: testosteron, Viagra, glijmiddel, lokaal vaginaal oestrogeen → Intimiteit opbouwen → Seksuele ervaring verbeteren, ook met hulpmiddelen — [[0427 - Sex & Infertility Expert You Need To Grow Your Sex Span! This Is Killing]] `1:14:23`
 
 ## Verwant
-[[Pornography]], [[Communication]], [[Testosterone]], [[Sex education]], [[Trauma]], [[Performance anxiety]], [[Mindfulness]], [[Sleep]], [[Erectile dysfunction]], [[Clitoris]], [[Responsive desire]], [[Stress]], [[Pelvic floor]], [[Dopamine]], [[Menopause]]
+[[Pornography]], [[Communication]], [[Testosterone]], [[Trauma]], [[Sex education]], [[Mindfulness]], [[Performance anxiety]], [[Dopamine]], [[Erectile dysfunction]], [[Pelvic floor]], [[Sleep]], [[Clitoris]], [[Responsive desire]], [[Stress]], [[Libido]]

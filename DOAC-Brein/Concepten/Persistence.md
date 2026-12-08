@@ -73,4 +73,4 @@ afleveringen: 13
 - **Katt's 100-steden-methode voor een nieuwe uurshow**: Schrijf een uur nieuw materiaal → Toer 100 steden in west, oost, noord en zuid → Schrap wat niet grappig genoeg is en herschrijf wat bijna werkt → Na 100 steden: schaal naar wereldwijd → Schrijf direct daarna het volgende uur en begin opnieuw — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]] `1:07:04`
 
 ## Verwant
-[[Creativity]], [[Purpose]], [[Parenting]], [[Entrepreneurship]], [[Happiness]], [[Grief]], [[Resilience]], [[Authenticity]], [[Therapy]], [[Work-life balance]], [[Imposter syndrome]], [[Leadership]], [[Social media]], [[Communication]], [[Decision making]]
+[[Creativity]], [[Purpose]], [[Parenting]], [[Grief]], [[Happiness]], [[Entrepreneurship]], [[Resilience]], [[Authenticity]], [[Work-life balance]], [[Therapy]], [[Leadership]], [[Imposter syndrome]], [[Social media]], [[Communication]], [[Decision making]]

@@ -26,4 +26,4 @@ afleveringen: 5
 - Wie op 100 dates per jaar niemand vindt, heeft last van lage kosten per date, het ontbreken van een natuurlijke voorfilter (die het brein in een ruimte wel doet) en het paradox of choice. Investering verhoogt waardering: wat je meer kost, waardeer je meer. — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `29:56`
 
 ## Verwant
-[[Longevity]], [[Attachment style]], [[Marriage]], [[Loneliness]], [[Boundaries]], [[Sleep]], [[Dating apps]], [[Therapy]], [[Relationships]], [[Conflict resolution]], [[Sexual communication]], [[Communication]], [[Parenting]], [[Quality time]], [[Resilience]]
+[[Attachment style]], [[Marriage]], [[Loneliness]], [[Longevity]], [[Boundaries]], [[Sexual communication]], [[Dating apps]], [[Social connection]], [[Quality time]], [[Parenting]], [[Therapy]], [[Pornography]], [[Communication]], [[Sleep]], [[Resilience]]

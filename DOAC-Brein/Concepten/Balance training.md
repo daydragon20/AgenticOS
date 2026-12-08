@@ -21,4 +21,4 @@ afleveringen: 1
 - **Evenwichtstraining in het dagelijks leven**: Sta op één been tijdens het tandenpoetsen → Doe snelheids- en behendigheidsoefeningen — [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]] `50:23`
 
 ## Verwant
-[[Sugar]], [[Zone 2 training]], [[VO2 max]], [[Vitamin D]], [[Habit]], [[Mobility]], [[Muscle mass]], [[Fiber]], [[Frozen shoulder]], [[Estrogen]], [[Cognitive function]], [[Hip fracture]], [[Sprint interval training]], [[Bone density]], [[Body recomposition]]
+[[Sarcopenia]], [[Temporal disconnect]], [[Musculoskeletal syndrome of menopause]], [[Habit]], [[Blood glucose]], [[Sugar]], [[Zone 2 training]], [[Sarcobesity]], [[Klotho]], [[Muscle mass]], [[Insulin resistance]], [[Mobility]], [[Protein]], [[Estrogen]], [[Bone density]]

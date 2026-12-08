@@ -18,4 +18,4 @@ afleveringen: 1
 - Hij volgt elke manager 100%, ook als hij het oneens is; hij geeft alleen een mening als erom gevraagd wordt. Hij wil geen reden geven om hem niet te spelen. — [[0583 - Bruno Fernandes Roy Keane Twisted My Words. They Offered Me £200M, I Said]] `36:32`
 
 ## Verwant
-[[Captaincy]], [[Focus]], [[Recruitment]], [[Fearlessness]], [[Role balance]], [[Media misrepresentation]], [[Autonomy]], [[Data-driven feedback]], [[Social media discipline]], [[Criticism]], [[Parenting]], [[Respect]], [[Stability]], [[Work ethic]], [[Character]]
+[[Fearlessness]], [[Work ethic]], [[Autonomy]], [[Leadership]], [[Media misrepresentation]], [[Stability]], [[Loyalty]], [[Parenting]], [[Criticism]], [[Growth mindset]], [[Character]], [[Recruitment]], [[Focus]], [[Respect]], [[Role balance]]

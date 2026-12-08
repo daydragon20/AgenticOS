@@ -23,4 +23,4 @@ afleveringen: 3
 - Hun moeder bleef tot het einde een zachte plek om te landen die hen altijd zag; haar rouw is draaglijk omdat er niets onuitgesproken bleef en ze wist dat ze geliefd was. — [[0466 - Former First Lady (Michelle Obama) This Is A Scam! People Were Running Fr]] `01:16:53`
 
 ## Verwant
-[[Grief]], [[Resilience]], [[Gratitude]], [[Relationships]], [[Social media]], [[Stoicism]], [[Artificial intelligence]], [[Mindfulness]], [[Acceptance]], [[Leadership]], [[Parenting]], [[Personal responsibility]], [[Control]], [[Inner voice]], [[Ambition]]
+[[Grief]], [[Resilience]], [[Acceptance]], [[Gratitude]], [[Mindfulness]], [[Leadership]], [[Social media]], [[Artificial intelligence]], [[Stoicism]], [[Relationships]], [[Parenting]], [[Control]], [[Neuroplasticity]], [[Happiness equation]], [[Personal responsibility]]

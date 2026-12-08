@@ -27,4 +27,4 @@ afleveringen: 3
 - De kern van Bitcoin volgens Saylor: economische energie omzetten naar digitale vorm en strak binden aan persoon, gezin, bedrijf of land, zodat een machtiger partij het niet kan afnemen; dat beschermt de kleine en zwakke. — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]] `04:06`
 
 ## Verwant
-[[Mental health]], [[Relationships]], [[Accountability]], [[Compound interest]], [[Communication]], [[Exercise]], [[Leadership]], [[Purpose]], [[Standards]], [[Labeling theory]], [[Social circle]], [[Risk]], [[Eye contact]], [[Responsibility]], [[Paralinguistics]]
+[[Leadership]], [[Compound interest]], [[Communication]], [[Accountability]], [[Exercise]], [[Relationships]], [[Mental health]], [[Purpose]], [[Responsibility]], [[Adrenaline]], [[Trauma]], [[Persuasion]], [[Victimhood]], [[Emotional regulation]], [[Stereotype threat]]

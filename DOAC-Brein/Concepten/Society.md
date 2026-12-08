@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 3
+afleveringen: 4
 ---
 # Society
 
-*Komt voor in 3 aflevering(en).*
+*Komt voor in 4 aflevering(en).*
 
 ## Hoe gasten het zien
 
@@ -13,6 +13,7 @@ afleveringen: 3
 - Menopause wordt niet besproken terwijl 75% van de vrouwen klachten heeft die werk, relaties en kinderen raken; het is een maatschappelijk probleem. — [[0210 - Davina McCall “I was doing cocaine with my mum at 15!”]] `1:19:47`
 - Galloway: politiek extremisme links en rechts is oververtegenwoordigd door ons kiesstelsel en Citizens United; ze vinden elkaar in roekeloos uitgeven en antisemitisme, en het midden heeft geen stem. ⚠️ — [[0431 - EMERGENCY DEBATE What Trump’s Return Really Means for America & The Real]] `01:25:36`
 - Kisin: het VK kan geen oorlogsschepen meer bouwen omdat de staalfabrieken dichtgingen; productie verplaatsen maakt het kwetsbaar in een oorlog of ketenverstoring zoals COVID. ⚠️ — [[0431 - EMERGENCY DEBATE What Trump’s Return Really Means for America & The Real]] `01:31:13`
+- Sociale regels zijn de 'spelregels van de headset': wie ze breekt (bijvoorbeeld niet betalen in de winkel) krijgt gevolgen. Hoffman zegt de headset te overstijgen maar zich te laten verliezen in het spel. — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]] `52:16`
 
 ## Verwant
-[[Communication]], [[Relationships]], [[Social media]], [[Entrepreneurship]], [[Regret]], [[Happiness]], [[Resilience]], [[Purpose]], [[Free speech]], [[Mindset]], [[Hindsight bias]], [[Authenticity]], [[Assertiveness]], [[Mental health]], [[Focus]]
+[[Communication]], [[Purpose]], [[Regret]], [[Ego]], [[Social media]], [[Identity]], [[Entrepreneurship]], [[Happiness]], [[Resilience]], [[Relationships]], [[Trauma]], [[Free speech]], [[Artificial intelligence]], [[Technology]], [[Hedonic adaptation]]

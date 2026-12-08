@@ -24,4 +24,4 @@ afleveringen: 1
 - **Hi-Lo-Buffalo**: Vraag iemand om het spel te spelen → Deel een high, een low en een buffalo (interessant feit) → Laat de ander hetzelfde doen → Kies een draad om op door te vragen — [[0449 - The Public Speaking Expert This Speaking Mistake Makes People Ignore You!]] `1:33:35`
 
 ## Verwant
-[[Pitch variety]], [[Pause]], [[Accent]], [[Small talk]], [[Storytelling]], [[Public speaking]], [[Mirroring]], [[Identity]], [[VAKS]], [[Rate of speech]], [[Neutral ears]], [[Volume]], [[Nervousness]], [[Communication skills]], [[Proxemics]]
+[[Yes and technique]], [[Storytelling]], [[Filler words]], [[Small talk]], [[Volume]], [[Pause]], [[Record and review]], [[Tonality]], [[Proxemics]], [[Rate of speech]], [[Introversion]], [[Accent]], [[Vocal foundations]], [[Public speaking]], [[Body language]]

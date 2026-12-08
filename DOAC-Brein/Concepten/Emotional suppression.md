@@ -57,4 +57,4 @@ afleveringen: 10
 - Steven: dingen voor jezelf houden betekent niet dat ze binnen blijven; het wordt een drukvat dat op andere manieren uitkomt, zoals woede, gokken of pornoverslaving. — [[0347 - Russ Cook (Hardest Geezer) I Haven't Told The Whole Truth About Africa!,]] `31:03`
 
 ## Verwant
-[[Resilience]], [[Leadership]], [[Therapy]], [[Vulnerability]], [[Anxiety]], [[Depression]], [[Parenting]], [[Exercise]], [[Trauma]], [[Authenticity]], [[Self-awareness]], [[Accountability]], [[Motivation]], [[Purpose]], [[Trust]]
+[[Resilience]], [[Leadership]], [[Therapy]], [[Vulnerability]], [[Depression]], [[Anxiety]], [[Parenting]], [[Trauma]], [[Exercise]], [[Purpose]], [[Motivation]], [[Self-awareness]], [[Accountability]], [[Authenticity]], [[Trust]]

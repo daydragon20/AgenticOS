@@ -26,4 +26,4 @@ afleveringen: 4
 - De LIFTMOR-studie (Belinda Beck): vrouwen met osteoporose die zwaar trainden behielden botdichtheid en kregen een dikkere corticale botlaag op CT, terwijl de controlegroep daalde; DEXA alleen meet dus niet alle botgezondheid. — [[0459 - Anti-Aging Expert (Peter Attia) Anti-aging Cure No One Talks About! 50% C]] `1:19:52`
 
 ## Verwant
-[[Insulin resistance]], [[Muscle mass]], [[Estrogen]], [[Visceral fat]], [[Intermittent fasting]], [[Protein]], [[Bone density]], [[Strength training]], [[Vitamin D]], [[Sleep]], [[Fiber]], [[Menopause]], [[Sarcopenia]], [[Testosterone]], [[VO2 max]]
+[[Insulin resistance]], [[Visceral fat]], [[Muscle mass]], [[Protein]], [[Estrogen]], [[Intermittent fasting]], [[Bone density]], [[Sarcopenia]], [[Strength training]], [[Testosterone]], [[Vitamin D]], [[Menopause]], [[Sleep]], [[Fiber]], [[Healthspan]]

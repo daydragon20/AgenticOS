@@ -13,4 +13,4 @@ afleveringen: 1
 - Reguleren kan tot AI slimmer is dan wij; daarna niet meer. Bovendien schrijft AI al betere code, laten agents AI miljoenen keren per uur prompten, en ontstaan eigenschappen die niemand voorzag (Bard leerde Perzisch). — [[0252 - EMERGENCY EPISODE Ex-Google Officer Finally Speaks Out On The Dangers Of]] `1:01:24`
 
 ## Verwant
-[[Human connection]], [[Hope]], [[AGI]], [[Social media]], [[Universal basic income]], [[Abundance mindset]], [[Ethics]], [[Detachment]], [[Control problem]], [[Parenting]], [[Singularity]], [[Job displacement]], [[Artificial intelligence]], [[Emergency]], [[Creativity]]
+[[Detachment]], [[Job displacement]], [[Creativity]], [[Singularity]], [[Prisoner's dilemma]], [[Climate change]], [[Hope]], [[Universal basic income]], [[Loneliness]], [[AGI]], [[Cybersecurity]], [[Emergency]], [[Parenting]], [[Social media]], [[Abundance mindset]]

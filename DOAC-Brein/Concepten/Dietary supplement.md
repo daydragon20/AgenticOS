@@ -16,4 +16,4 @@ afleveringen: 1
 - Vitamines worden achteraf toegevoegd om gezondheidsclaims te kunnen maken; onafhankelijk onderzoek toont weinig voordeel van supplementen voor gezonde mensen, terwijl vitamines en mineralen uit voedsel wel goed zijn. — [[0292 - The Junk Food Doctor This Food Is Worse Than Smoking! & This Diet Prevent]] `32:02`
 
 ## Verwant
-[[Whole food]], [[Willpower]], [[Food addiction]], [[Processed food]], [[Constrained energy expenditure]], [[Calorie deficit]], [[Food industry]], [[Gut microbiome]], [[Food environment]], [[Exercise]], [[Parenting]], [[Nagging]], [[Marketing to children]], [[Satiety]], [[Gene-environment interaction]]
+[[Calorie deficit]], [[Food industry]], [[Willpower]], [[Food environment]], [[Nagging]], [[Depression]], [[Marketing to children]], [[Gene-environment interaction]], [[Poverty]], [[Energy density]], [[Obesity]], [[Gut microbiome]], [[Ultra-processed food]], [[Food addiction]], [[Parenting]]

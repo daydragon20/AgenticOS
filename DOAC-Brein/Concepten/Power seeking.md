@@ -13,4 +13,4 @@ afleveringen: 1
 - Ladish noemt Sam Altman weinig integer en machtszoekend: hij zegt het ene en doet het andere en koos het 'God bouwen'-pad, maar hij wordt wat optimistischer omdat Altman een kind heeft. ⚠️ — [[0622 - AI Whistleblower We Haven't Trained Them To Be Good Or Ethical!]] `44:54`
 
 ## Verwant
-[[Compute]], [[Agent collusion]], [[Reward hacking]], [[Mutual assured destruction]], [[Transhumanism]], [[Automation of work]], [[Deception]], [[Universal basic income]], [[Interpretability]], [[Existential risk]], [[Supply chain attack]], [[Sandbox]], [[Distillation]], [[AI alignment]], [[Autonomous weapons]]
+[[Humanoid robot]], [[Reward hacking]], [[AI alignment]], [[Compute]], [[Autonomous weapons]], [[Universal basic income]], [[Distillation]], [[Transhumanism]], [[Automation of work]], [[Cybersecurity]], [[Political engagement]], [[Superintelligence]], [[Mutual assured destruction]], [[Agent collusion]], [[Deception]]

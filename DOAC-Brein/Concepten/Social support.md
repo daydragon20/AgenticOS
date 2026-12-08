@@ -68,4 +68,4 @@ afleveringen: 11
 - **Voorbereiding op vaderschap**: Voor de geboorte: bespreek wie welke babytaken doet, en praat over familie, religie en onderwijs → Bouw een steunnetwerk op met vrienden, familie, buren en andere aanstaande ouders; zoek vaderspecifieke groepen → Leg goede slaapgewoonten vast: schermen uit, licht dimmen, kamertemperatuur regelen → Wees gezond en fit voordat de baby komt → Na de geboorte: pak alle bindingsmomenten, ook luiers → Geef jezelf en je partner genade; het is hard maar tijdelijk → Houd de relatie warm: valideer elkaar en ga uit zolang de baby draagbaar is — [[0609 - Testosterone Expert The Truth About DAD BOD & Why Women Find Fathers More]] `1:08:42`
 
 ## Verwant
-[[Authenticity]], [[Therapy]], [[Social media]], [[Anxiety]], [[Trauma]], [[Shame]], [[Work-life balance]], [[Identity]], [[Creativity]], [[Grief]], [[Leadership]], [[Addiction]], [[Entrepreneurship]], [[Exercise]], [[Burnout]]
+[[Authenticity]], [[Trauma]], [[Anxiety]], [[Social media]], [[Therapy]], [[Shame]], [[Work-life balance]], [[Creativity]], [[Leadership]], [[Grief]], [[Identity]], [[Depression]], [[Avoidance]], [[Addiction]], [[Burnout]]

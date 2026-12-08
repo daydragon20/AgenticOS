@@ -19,4 +19,4 @@ afleveringen: 1
 - **CRAFT voor families**: Leer de wetenschap van verslaving → Zoek steun voor jezelf → Leer gradaties van consequenties in plaats van wegdekken of uitzetten → Bekrachtig gewenst gedrag positief — [[0473 - How Alcohol Rewires Your Brain and Increases Cancer Risk by 40%! The Alco]] `1:14:00`
 
 ## Verwant
-[[Person-first language]], [[Adverse childhood experiences]], [[Addiction]], [[Motivational interviewing]], [[Habit change]], [[Psilocybin]], [[Alcohol unit]], [[Naltrexone]], [[Craft]], [[Stigma]], [[Trauma]], [[Hangover]], [[J-shaped curve]], [[Liver disease]], [[Opioid system]]
+[[Alcohol use disorder]], [[Dopamine]], [[Cancer risk]], [[Naltrexone]], [[Trauma]], [[Neuroplasticity]], [[Social connection]], [[Habit change]], [[Adverse childhood experiences]], [[Hangover]], [[Rat Park]], [[Opioid system]], [[Binge drinking]], [[Liver disease]], [[Person-first language]]

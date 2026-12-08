@@ -31,4 +31,4 @@ afleveringen: 3
 - **Snack-swap**: Haal 20% van je energie uit amandelen in plaats van typische chips/koek/cake-snacks. → Houd dit zes weken vol. → Neem de snacks mee om impulskeuzes te voorkomen. — [[0432 - Leading Nutritional Scientist Seed Oils Are Not Bad For You! Eating This]] `29:44`
 
 ## Verwant
-[[Ultra-processed food]], [[Sleep]], [[Satiety]], [[8020 rule]], [[Coffee]], [[Probiotic]], [[Hydration]], [[Circadian rhythm]], [[Gut microbiome]], [[Fiber]], [[Emulsifier]], [[Mouthwash]], [[Supplement]], [[Glycemic response]], [[GLP-1 agonist]]
+[[Ultra-processed food]], [[Sleep]], [[Satiety]], [[Alcohol]], [[Health halo]], [[Emulsifier]], [[Protein]], [[Gut microbiome]], [[8020 rule]], [[Fermented food]], [[Calorie counting]], [[Weight loss]], [[Hydration]], [[Glycemic response]], [[Artificial sweetener]]

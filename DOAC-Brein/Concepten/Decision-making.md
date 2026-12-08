@@ -36,4 +36,4 @@ afleveringen: 3
 - Gevoelens zijn als het weer; met 36 'bottom 10%'-dagen per jaar is een slechte dag statistisch normaal. Emotioneel ongemak is geen reden om je koers te veranderen. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `2:16:45`
 
 ## Verwant
-[[Vulnerability]], [[Failure]], [[Self-awareness]], [[Grief]], [[Product-market fit]], [[Artificial intelligence]], [[Hiring]], [[Fixed mindset]], [[One degree of change]], [[Personal responsibility]], [[Consistency]], [[Optimism]], [[Expectations]], [[Strengths]], [[Therapy]]
+[[Vulnerability]], [[Failure]], [[Grief]], [[Self-awareness]], [[Hiring]], [[Product-market fit]], [[Artificial intelligence]], [[Isolation]], [[Neuroplasticity]], [[Happiness equation]], [[Personal responsibility]], [[Expectations]], [[Reframing]], [[Self-esteem]], [[Perception]]

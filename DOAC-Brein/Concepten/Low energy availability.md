@@ -20,4 +20,4 @@ afleveringen: 1
 - Ongeveer 55 procent van recreatieve vrouwelijke sporters zit in een (subklinische) lage energiebeschikbaarheid; dit geeft cyclusveranderingen, en onbehandeld leidt het tot amenorroe, botproblemen en psychische klachten. ⚠️ — [[0426 - The Exercise & Nutrition Scientist The Truth About Exercising On Your Per]] `1:23:29`
 
 ## Verwant
-[[Vitamin D]], [[Hormone therapy]], [[ACL injury]], [[Sleep]], [[Jet lag]], [[Omega-3]], [[Fasting]], [[Endometriosis]], [[Circadian rhythm]], [[Gut microbiome]], [[Q angle]], [[Sex differences]], [[Menstrual cycle]], [[Hypothalamus]], [[Cold plunge]]
+[[Menstrual cycle]], [[Resistance training]], [[Omega-3]], [[Insulin resistance]], [[Protein]], [[Hormone therapy]], [[Bone health]], [[Endometriosis]], [[Vitamin D]], [[Gut microbiome]], [[Hypothalamus]], [[Jet lag]], [[PCOS]], [[Sauna]], [[Menopause]]

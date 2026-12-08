@@ -17,4 +17,4 @@ afleveringen: 1
 - Het enige genderspecifieke antwoord is dat vrouwen zich aangetrokken voelen als hun partner met de kinderen speelt, omdat vrouwen dat 'moederlijk' heet. — [[0305 - Esther Perel (Love & Sex Expert) Why Men Love Porn More Than Their Partne]] `1:46:38`
 
 ## Verwant
-[[Interdependence]], [[Figure-eight loop]], [[Novelty]], [[Uncertainty tolerance]], [[Maintenance sex]], [[Conflict]], [[Sexual communication]], [[Infidelity]], [[Desire]], [[Outsourcing of needs]], [[Eroticism]], [[Trauma]], [[Relationship]], [[Security vs freedom]], [[Free play]]
+[[Sexual communication]], [[Novelty]], [[Play]], [[Ambiguous loss]], [[Trauma]], [[Conflict]], [[Relationship]], [[Attachment]], [[Pursuer-distancer dynamic]], [[Security vs freedom]], [[Loneliness]], [[Interdependence]], [[Sexual desire gender bias]], [[Desire]], [[Free play]]

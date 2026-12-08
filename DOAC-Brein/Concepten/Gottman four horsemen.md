@@ -16,4 +16,4 @@ afleveringen: 1
 - Gottmans analyse van honderden gefilmde koppels (in intervallen van zes seconden): kritiek, defensiviteit, stonewalling en vooral contempt voorspellen breuk; contempt geeft ± 99% kans op uit elkaar gaan omdat het respectloosheid toont. — [[0321 - Paul Brunson The 7030 Body Shape Is Scientifically The Most Sexy, The ONE]] `2:01:04`
 
 ## Verwant
-[[Authenticity]], [[Premium effect]], [[Limerence]], [[Metacognition]], [[Habit formation]], [[Dating apps]], [[Intergenerational trauma]], [[Dark tetrad]], [[Therapy]], [[Conflict resolution]], [[Attachment style]], [[Mate value]], [[Active listening]], [[Self-actualization]], [[Cognitive dissonance]]
+[[Attachment style]], [[Metacognition]], [[Dating apps]], [[Emotional intelligence]], [[Limerence]], [[Contempt]], [[Self-acceptance]], [[Marriage]], [[Self-esteem]], [[Golden mean]], [[Authenticity]], [[Psychological well-being]], [[Neuroticism]], [[Hypergamy]], [[Chronic stress]]

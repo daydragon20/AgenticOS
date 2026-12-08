@@ -17,4 +17,4 @@ afleveringen: 1
 - Koorts onderdrukken zonder dat het nodig is verzwakt het immuunsysteem, omdat de koorts interferon opvoert en virusreplicatie remt; pas bij complicaties zoals hoge hartslag of toevallen is behandeling nodig. ⚠️ — [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]] `1:30:09`
 
 ## Verwant
-[[Photobiomodulation]], [[Vitamin D]], [[Blue light]], [[Sleep]], [[Longevity]], [[Phytoncides]], [[Forgiveness]], [[Circadian rhythm]], [[Infrared light]], [[Sunlight]], [[Faith]], [[Green space]], [[Interferon]], [[NEWSTART]], [[Air quality]]
+[[Cold exposure]], [[NEWSTART]], [[Forgiveness]], [[Infrared light]], [[Vitamin D]], [[Phytoncides]], [[Green space]], [[Longevity]], [[Mitochondria]], [[Melatonin]], [[Seasonal affective disorder]], [[Oxidative stress]], [[Faith]], [[Sauna]], [[Dementia]]

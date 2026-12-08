@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 25
+afleveringen: 26
 ---
 # Friendship
 
-*Komt voor in 25 aflevering(en).*
+*Komt voor in 26 aflevering(en).*
 
 ## Hoe gasten het zien
 - Echte vrienden zijn eerlijk en hinderen je groei niet; sommige vriendschappen moet je afbouwen. — [[0080 - Professor Green - How To Overcome Life’s Hardest Challenges & Find A Purp]]
@@ -69,6 +69,7 @@ afleveringen: 25
 - **Help iemand anders met eenzaamheid in plaats van eerst je eigen probleem op te lossen.** — Dienstbaarheid verlicht je eigen eenzaamheid en je hoeft geen energie voor risico's te hebben. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `1:25:50`
 - **Neem het kleine risico om iets van jezelf te delen.** — Zonder risico geen verbinding; beide kanten (jij opent of de ander graaft) werken. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `1:28:29`
 - **Volg op na een goede ontmoeting met bellen of een brief.** — Het menselijke gebaar valt op en vriendschap vraagt inspanning. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `1:59:27`
+- **Geef vertrouwen alleen na verdienen en houd je binnenste kring klein.** — Onvoorwaardelijk vertrouwen weggeven maakt je kwetsbaar. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `2:03:10`
 
 ## Inzichten
 - Ze heeft weinig echte vrienden, maar een online community voelt voor haar als familie die haar beter begrijpt dan sommige mensen in haar omgeving; kwaliteit boven kwantiteit. — [[0058 - How She Built Her Confidence, and Then an Empire with Krissy Cela]] `01:34:11`
@@ -158,6 +159,8 @@ afleveringen: 25
 - Vriendschap is niet altijd makkelijk, maar smaakt als chocoladetaart met de voordelen van spinazie. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `1:55:19`
 - Beroemdheid en macht maken mensen lui in vriendschap omdat anderen het werk doen en niemand hen aanspreekt. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `1:57:54`
 - Vriendschap vraagt inspanning en opvolging; bel of schrijf een brief om menselijk te zijn, er komt een premie op menselijkheid. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `1:59:27`
+- Je binnenste kring wordt kleiner met de leeftijd. Echte vrienden zijn mensen met onvoorwaardelijk vertrouwen, over tijd bewezen; kwaliteit boven kwantiteit. ⚠️ — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `1:55:24`
+- Vrienden zijn wie 'mijn schop haalt' als je hulp nodig hebt, ook zonder je status. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `1:56:58`
 
 ## Protocollen
 - **Twee keer vragen (twee-oké-regel)**: Kies drie mensen die je regelmatig spreekt. → Begin het gesprek met 'Ben je oké?'. → Voer het gesprek en keer er daarna naar terug. → Vraag opnieuw: 'Vertel, ben je écht oké?'. → Neem de uitkomst serieus en blijf in contact. — [[0123 - Roman Kemp Why Communication Is More Important Than Ever]] `47:04`
@@ -167,4 +170,4 @@ afleveringen: 25
 - **Vrienden inplannen als meeting**: Plan een vriend in de agenda midden op de dag, bijvoorbeeld 16:00 thee → Verlaat het kantoor alsof je naar een meeting gaat → Annuleer niet omdat er een telefoontje wacht → Geef het dezelfde weging als werkafspraken en vraag je af of werk echt vandaag moet — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `1:42:26`
 
 ## Verwant
-[[Purpose]], [[Resilience]], [[Gratitude]], [[Loneliness]], [[Authenticity]], [[Leadership]], [[Communication]], [[Trauma]], [[Social media]], [[Entrepreneurship]], [[Therapy]], [[Parenting]], [[Sleep]], [[Happiness]], [[Community]]
+[[Purpose]], [[Authenticity]], [[Leadership]], [[Resilience]], [[Communication]], [[Gratitude]], [[Loneliness]], [[Trauma]], [[Social media]], [[Entrepreneurship]], [[Therapy]], [[Sleep]], [[Happiness]], [[Parenting]], [[Relationships]]

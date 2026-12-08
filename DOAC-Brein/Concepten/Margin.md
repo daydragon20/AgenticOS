@@ -15,4 +15,4 @@ afleveringen: 1
 - Supermarkten nemen jonge innovatieve merken op, maar zodra de verkoop stijgt dwingen ze prijs en marge omlaag omdat ze weten hoe ze het product efficiënter maken. Je brutomarge daalt dus als je omzet stijgt. — [[0097 - Moonpig Founder How I Built A $150 Million Business WITHOUT Sacrifice Nic]] `44:58`
 
 ## Verwant
-[[Market research]], [[Personalization]], [[Retail]], [[Philanthropy]], [[Focus]], [[Investing]], [[Customer retention]], [[Humility]], [[Public speaking]], [[Customer acquisition cost]], [[Self-delusion]], [[Exit]], [[Identity]], [[Sales]], [[Entrepreneurship]]
+[[Product focus]], [[Self-delusion]], [[Money and happiness]], [[Sales]], [[Creativity]], [[Hustle culture]], [[Career]], [[Persuasion]], [[Delegation]], [[Fear of failure]], [[Leadership]], [[Hypothesis testing]], [[Investing]], [[Viral marketing]], [[Work-life balance]]

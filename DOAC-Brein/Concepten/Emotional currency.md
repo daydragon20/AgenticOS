@@ -21,4 +21,4 @@ afleveringen: 1
 - **Emotionele munt opbouwen**: Stuur liefdevolle berichtjes zonder verwachting → Geef een knuffel van 30 seconden → Geef een kus van 6 seconden → Plan een date night → Pas daarna eventueel om intimiteit vragen — [[0433 - Paul Brunson Women Need To Lower Their Standards! If They Have These 3 Tr]] `1:50:54`
 
 ## Verwant
-[[Social network]], [[Sleep]], [[Fertility]], [[Metacognition]], [[Longevity]], [[Jealousy]], [[Selective disclosure]], [[Attachment style]], [[Sexual communication]], [[Infidelity]], [[Paradox of choice]], [[Communication]], [[Cognitive reappraisal]], [[Conflict management]], [[Hypergamy]]
+[[Attachment style]], [[Sexual communication]], [[Metacognition]], [[Well-being]], [[Investment model]], [[Selective disclosure]], [[Apology]], [[Cognitive reappraisal]], [[Bids for attention]], [[Conflict management]], [[Marriage]], [[Self-esteem]], [[Social network]], [[Hypergamy]], [[Earned secure attachment]]

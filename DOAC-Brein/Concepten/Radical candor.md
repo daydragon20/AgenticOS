@@ -25,4 +25,4 @@ afleveringen: 3
 - Vriendelijk is niet aardig: aardig is doen alsof er niets is, vriendelijk is zeggen dat er iets tussen je tanden zit. Bij iemand die worstelt is aardig hem geruststellen, vriendelijk is helpen slagen met directe feedback over wat er misgaat. — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]] `52:40`
 
 ## Verwant
-[[Work-life balance]], [[Hard work]], [[Product-market fit]], [[Creativity]], [[Company culture]], [[Milgram experiment]], [[Compassionate ruthlessness]], [[Authenticity]], [[Retail]], [[Compassionate honesty]], [[Disagree and commit]], [[Comfort zone]], [[Identity]], [[Winning behaviours]], [[Career change]]
+[[Work-life balance]], [[Hard work]], [[Creativity]], [[Company culture]], [[Product-market fit]], [[Quitting]], [[Compassionate honesty]], [[Comfort zone]], [[Career change]], [[Compassionate ruthlessness]], [[Social connection]], [[Emotional regulation]], [[Authenticity]], [[Onboarding]], [[Self-trust]]

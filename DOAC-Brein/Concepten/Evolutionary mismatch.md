@@ -50,4 +50,4 @@ afleveringen: 9
 - Obesitas is volgens de gast 'evolutie in actie': mensen met efficiënte energieopslag in een omgeving met overvloed. ⚠️ — [[0391 - The Cancer Doctor This Common Food Is Making Cancer Worse!]] `1:15:06`
 
 ## Verwant
-[[Intermittent fasting]], [[Loneliness]], [[Microbiome]], [[Insulin resistance]], [[Exercise]], [[Monogamy]], [[Anxiety]], [[Marriage]], [[Depression]], [[Grief]], [[Resilience]], [[Chronic stress]], [[Chronic inflammation]], [[Seed oil]], [[Vitamin D]]
+[[Intermittent fasting]], [[Loneliness]], [[Insulin resistance]], [[Microbiome]], [[Exercise]], [[Monogamy]], [[Depression]], [[Marriage]], [[Anxiety]], [[Grief]], [[Resilience]], [[Seed oil]], [[Chronic stress]], [[Chronic inflammation]], [[Menstrual cycle]]

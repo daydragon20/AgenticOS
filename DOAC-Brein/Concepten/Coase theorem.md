@@ -14,4 +14,4 @@ afleveringen: 1
 - Coase-model: werknemers krijgen licentie-inkomen van werkgevers die extra arbeid (immigranten, AI) willen inzetten. Het loon daalt, maar het gemengde inkomen stijgt voor beide partijen; zo wordt rijkdom verdeeld. ⚠️ — [[0623 - Are We Living In A Managed Reality The Truth About AI, Iran & Human Extin]] `21:43`
 
 ## Verwant
-[[Air gap]], [[Special access program]], [[Nuclear weapons]], [[Maatschappij]], [[Geopolitics]], [[Managed reality]], [[Labor market]], [[Transhumanism]], [[Wetenschap]], [[Race dynamics]], [[Capitalism]], [[Universal basic income]], [[AI safety]], [[Prompt engineering]], [[Parenting]]
+[[Maatschappij]], [[Managed reality]], [[Geometric Unity]], [[AI alignment]], [[Peer review]], [[Race dynamics]], [[Critical thinking]], [[Air gap]], [[Universal basic income]], [[Leadership]], [[Transhumanism]], [[Mitochondria]], [[Superintelligence]], [[AI safety]], [[Parenting]]

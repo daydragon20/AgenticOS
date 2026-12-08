@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 8
+afleveringen: 9
 ---
 # Cold exposure
 
-*Komt voor in 8 aflevering(en).*
+*Komt voor in 9 aflevering(en).*
 
 ## Hoe gasten het zien
 - Dagelijks ongeveer drie minuten in koud water als eenvoudige training van de mentale spier. — [[0155 - Bear Grylls Man VS Failure, Anxiety & Imposter Syndrome]]
@@ -15,6 +15,7 @@ afleveringen: 8
 - Bewust koude opzoeken (ijsbad, koud water) als training van stressrespons en als toegang tot de diepe hersenen. — [[0362 - Wim Hof They’re Lying To You About Disease & Inflammation!]]
 - Koude douche of ijsbad geeft een lang aanhoudende piek van adrenaline, dopamine en norepinefrine; een toestandsverandering, geen metabole wondermiddel. — [[0380 - Andrew Huberman You Must Control Your Dopamine! The Shocking Truth About]]
 - Korte koude na hitte zorgt voor vasoconstrictie en demarginatie van witte bloedcellen. — [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]]
+- Koud water op ± 10 graden als ontstekingsremmende en parasympathische ondersteuning bij endometriose. — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]]
 
 ## Advies
 - **Kies elke dag iets moeilijks dat je mentale spier traint.** — De meeste mensen vermijden het pijnlijke en moeilijke, terwijl groei daar zit en de spier groeit met belasting. — [[0155 - Bear Grylls Man VS Failure, Anxiety & Imposter Syndrome]] `22:08`
@@ -27,6 +28,7 @@ afleveringen: 8
 - **Gebruik kou en ademwerk om piekergedachten te onderbreken bij rouw.** — Kou is sterker dan je denken en opent ruimte om emotie te verwerken. — [[0362 - Wim Hof They’re Lying To You About Disease & Inflammation!]] `26:40`
 - **Beperk koude blootstelling tot de minimaal effectieve dosis.** — Je wilt de dopamine-, adrenaline- en norepinefrinepiek zonder uitgeput te raken. — [[0380 - Andrew Huberman You Must Control Your Dopamine! The Shocking Truth About]] `1:25:42`
 - **Ga vaker in de sauna en sluit af met een korte koude prikkel.** — Verhoogt de lichaamstemperatuur en interferonrespons; koude houdt de kern warm en kickt witte bloedcellen los. — [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]] `1:33:47`
+- **Gebruik koud water (ongeveer 10 graden, geen ijsbad) rond de laatste 10 tot 14 dagen voor je menstruatie bij endometriose.** — Dempt ontsteking en activeert parasympathisch; echte ijsbaden geven een stressrespons. — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]] `1:15:42`
 
 ## Inzichten
 - Koud douchen geeft hem een adrenalineschok, dwingt tot goed ademhalen en een 'injectie van geluk' erna; hij eindigt elke douche zo koud mogelijk. — [[0189 - Whoop Founder How I Built A $3.6 BILLION Company & BEAT Apple! Will Ahmed]] `43:52`
@@ -47,6 +49,7 @@ afleveringen: 8
 - Koude douches en ijsbaden verhogen metabolisme waarschijnlijk niet veel, maar geven een duidelijke, langdurige piek van adrenaline, dopamine en norepinefrine; dat is hun waarde: een toestandsverandering die je alerter en gemotiveerd maakt. ⚠️ — [[0380 - Andrew Huberman You Must Control Your Dopamine! The Shocking Truth About]] `1:24:39`
 - Meer is niet beter: neem de minimaal effectieve dosis. Een vriend die 30 minuten naakt in een ijsbad zat, werd ziek en voelde zich laag. — [[0380 - Andrew Huberman You Must Control Your Dopamine! The Shocking Truth About]] `1:25:42`
 - Een korte koude aan het einde van de sauna werkt via vasoconstrictie (houdt kerntemperatuur langer hoog) en demarginatie (witte bloedcellen komen in omloop). — [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]] `1:34:17`
+- Koude blootstelling dempt ontsteking en zet het parasympathische systeem aan; pilotgegevens suggereren dat het endometriose-klachten vermindert. ⚠️ — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]] `1:15:12`
 
 ## Protocollen
 - **Dagelijkse koude-blootstelling van Grylls**: Zoek elke dag een plek met koud water (rivier, meer, in de winter of 's nachts). → Ga ongeveer drie minuten in het water. → Houd vol ondanks de pijn; hij zegt dat het na jaren nog steeds pijn doet. → Zie het als training van de mentale spier, niet als doel op zich. — [[0155 - Bear Grylls Man VS Failure, Anxiety & Imposter Syndrome]] `22:08`
@@ -56,6 +59,7 @@ afleveringen: 8
 - **IJsbad volgens Hof**: Doe eerst de ademoefening. → Ga in het ijskoude water, stuur je lichaam innerlijk aan om sterk te zijn. → Blijf bij je adem: lange uitademingen, blijf rustig. → Na ongeveer 20 seconden past het lichaam zich aan; blijf 2-3 minuten (Bartlett zat 6 minuten). → Doe het liefst 's ochtends. — [[0362 - Wim Hof They’re Lying To You About Disease & Inflammation!]] `1:19:26`
 - **Koude douche of ijsbad**: Kies de minimaal effectieve dosis → Blijf tot je eruit wilt en duw nog even door → Stap eruit: 30 seconden tot 3 minuten, niet 30 → Zie het als toestandsverandering voor alertheid en motivatie — [[0380 - Andrew Huberman You Must Control Your Dopamine! The Shocking Truth About]] `1:25:11`
 - **Sauna met koude afsluiting**: Ongeveer 20 minuten in de sauna zitten om de lichaamstemperatuur te verhogen → Eindig met ongeveer een minuut koud water of koude douche → Vermijd daarna snel afkoelen van de kern; de koude zorgt voor vasoconstrictie en demarginatie — [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]] `1:34:17`
+- **Koud water bij endometriose**: Bepaal wanneer je menstruatie verwacht wordt → Begin 10 tot 14 dagen vóór de menstruatie → Neem 10 minuten koud water van ± 10 graden (geen ijsbad) → Herhaal dit 3 tot 4 maanden zodat de immuunrespons aangeleerd wordt — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]] `1:15:42`
 
 ## Verwant
-[[Resilience]], [[Circadian rhythm]], [[Stress]], [[Sleep]], [[Breathwork]], [[Gratitude]], [[Relationships]], [[Blue light]], [[Grounding]], [[Emotional regulation]], [[Meditation]], [[Dopamine]], [[Cortisol]], [[Comfort zone]], [[Faith]]
+[[Circadian rhythm]], [[Sleep]], [[Resilience]], [[Stress]], [[Breathwork]], [[Cortisol]], [[Gratitude]], [[Relationships]], [[Grounding]], [[Blue light]], [[Dopamine]], [[Emotional regulation]], [[Meditation]], [[Comfort zone]], [[Friendship]]

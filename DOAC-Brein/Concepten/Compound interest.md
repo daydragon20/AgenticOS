@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 22
+afleveringen: 25
 ---
 # Compound interest
 
-*Komt voor in 22 aflevering(en).*
+*Komt voor in 25 aflevering(en).*
 
 ## Hoe gasten het zien
 - Kleine dagelijkse acties stapelen zich op: resultaten komen eerst heel langzaam en dan plotseling, zoals bij een viraal YouTube-succes. — [[0093 - Productivity Expert How To Finally Stay Productive Ali Abdaal]]
@@ -21,6 +21,9 @@ afleveringen: 22
 - Rendement tot de macht tijd: wie jaren goed rendement haalt wint, niet wie hoge rendementen haalt. — [[0465 - The Savings Expert They're Lying To You About Buying A House! Tariffs Are]]
 - 15% van het salaris vanaf 25 jaar in de S&P 500 levert tegen 65 volgens hem meer dan 1,5 miljoen dollar op. — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]]
 - Kleine terugkerende inleg die over decennia exponentieel groeit; tijd is de krachtigste hefboom. — [[0495 - Finance Expert The Truth About Buying a House and How Her 652015 Rule Bui]]
+- Rendement op rendement leidt tot niet-lineaire groei; met een lange looptijd doen startkapitaal en zelfs rendement er steeds minder toe. — [[0504 - Mohnish Pabrai (Billionaire Investor) The $100 Investment Hack That's Dis]]
+- Kleine bedragen die jaarlijks rendement opleveren groeien exponentieel; 1.000 dollar per maand 30 jaar in de S&P 500 wordt ongeveer 1,9 miljoen. — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]]
+- Samen met indexfondsen de kern van het 'saaie' rijk worden. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]]
 - Rendement dat op rendement groeit, zonder belasting zolang je niet verkoopt; waardoor kapitaal sneller groeit dan loon waarover direct belasting wordt betaald. — [[0611 - David Friedberg US Decline and Why Socialism Is Coming Next]]
 - Buffett en Munger als koningen van compounding; geduld loont. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]]
 
@@ -41,6 +44,11 @@ afleveringen: 22
 - **Zet 15% van je salaris automatisch opzij in een S&P 500-index-ETF (plus obligaties).** — Bij 70.000 per jaar vanaf 25 levert dit tegen 65 volgens hem meer dan 1,5 miljoen dollar op. — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `01:05:13`
 - **Stop met sparen en begin met beleggen zodra de eerste drie stappen klaar zijn.** — Spaargeld verliest waarde door inflatie. — [[0495 - Finance Expert The Truth About Buying a House and How Her 652015 Rule Bui]] `15:55`
 - **Beleg als twintiger vroeg en structureel, en neem risico's in vaardigheden.** — Tijd is je grootste voordeel. — [[0495 - Finance Expert The Truth About Buying a House and How Her 652015 Rule Bui]] `1:40:54`
+- **Gebruik de regel van 72 om zelf te rekenen hoe snel geld verdubbelt.** — Zo zie je compounding in je hoofd. — [[0504 - Mohnish Pabrai (Billionaire Investor) The $100 Investment Hack That's Dis]] `1:05:05`
+- **Spaar eerst, geef daarna uit, en begin zo vroeg mogelijk.** — Vroeg geld kan 50 jaar groeien. — [[0504 - Mohnish Pabrai (Billionaire Investor) The $100 Investment Hack That's Dis]] `1:09:47`
+- **Focus op sparen en looptijd in plaats van op het vinden van specifieke winnende aandelen.** — Specifieke namen noemen schaadt meer dan helpt. — [[0504 - Mohnish Pabrai (Billionaire Investor) The $100 Investment Hack That's Dis]] `1:36:50`
+- **Betaal jezelf eerst: bepaal bij elk salaris hoeveel je spaart en belegt en geef de rest uit.** — Rijke mensen sparen en beleggen eerst, anderen kijken wat er over is. — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]] `05:42`
+- **Houd het saai: beleg in indexfondsen en laat rente werken.** — Zowel leken als ervaren beleggers eindigen daar; het middenmotief verliest. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `1:02:31`
 - **Geef je kind een stuk beurs: aandelen op de naam van een baby.** — Op 18 heeft het kind een asset dat in een volgend asset kan worden omgezet. — [[0587 - Death of the Middle Class Billionaire vs Entrepreneur DEBATE - Daniel Pri]] `37:25`
 - **Bouw kapitaal op in plaats van alleen loon, met als doel financieel onafhankelijk te worden.** — Wie van loon tot loon leeft kan nooit sparen voor vrijheid; de overstap van arbeid naar kapitaal geeft keuzevrijheid. — [[0611 - David Friedberg US Decline and Why Socialism Is Coming Next]] `13:30`
 - **Overweeg een indexfonds zoals de S&P 500 in plaats van al je vermogen in een huis te steken.** — Een huis concentreert al je kapitaal in een activum, en veel mensen deden het de afgelopen 30 jaar beter met de S&P 500 dan met hun huis plus huur. — [[0611 - David Friedberg US Decline and Why Socialism Is Coming Next]] `26:52`
@@ -96,6 +104,16 @@ afleveringen: 22
 - Je kunt niet naar je pensioen sparen: door inflatie en stijgende kosten is sparen onvoldoende en moet je beleggen; tijd is de belangrijkste hefboom. — [[0495 - Finance Expert The Truth About Buying a House and How Her 652015 Rule Bui]] `17:28`
 - Bij een kleine som (bijv. 2.000) moet je eerst je inkomen verhogen voordat je belegt; stort alleen een klein bedrag (100) om het gevoel van groei te leren kennen en de gewoonte te vormen. — [[0495 - Finance Expert The Truth About Buying a House and How Her 652015 Rule Bui]] `29:18`
 - In je twintiger jaren heb je tijd; tien jaar tellen boven dopamine. Neem risico's in vaardigheden en experimenten; beleggen kan voorzichtig omdat de markt omhoog trekt. — [[0495 - Finance Expert The Truth About Buying a House and How Her 652015 Rule Bui]] `1:40:54`
+- Drie variabelen bepalen beleggingsuitkomst: startkapitaal, looptijd en rendement. Bij een lange looptijd doen zelfs startkapitaal en rendement er nauwelijks meer toe. — [[0504 - Mohnish Pabrai (Billionaire Investor) The $100 Investment Hack That's Dis]] `1:03:32`
+- Compounding is niet-lineair; mensen onderschatten het. Een belegging van 23 dollar in 1623 tegen 7% zou in 2023 rond 23 biljoen zijn geworden, meer dan Manhattan waard is, dus de verkoop was een eerlijke deal als er een goede trustbeheerder was geweest. ⚠️ — [[0504 - Mohnish Pabrai (Billionaire Investor) The $100 Investment Hack That's Dis]] `1:04:05`
+- Als de looptijd lang genoeg is, doet het startkapitaal er niet toe: 2,3 cent 100 jaar eerder zou op hetzelfde eindbedrag uitkomen. — [[0504 - Mohnish Pabrai (Billionaire Investor) The $100 Investment Hack That's Dis]] `1:08:43`
+- Spaar de eerste dollar, niet de laatste: zet eerst het sparen opzij en geef de rest uit. Vroeg beginnen telt omdat geld op 22 jaar 50 jaar kan groeien. — [[0504 - Mohnish Pabrai (Billionaire Investor) The $100 Investment Hack That's Dis]] `1:09:47`
+- Rijke mensen zijn gedisciplineerder, checken hun rekening dagelijks, denken in decennia en investeren in plaats van gokken; de gemiddelde Amerikaan geeft volgens de gast meer uit aan Netflix dan aan beleggen. ⚠️ — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]] `1:52:00`
+- Een adviseur kost: bij 1.000 dollar per maand en 11 procent rendement met 1,5 procent kosten krijg je na 30 jaar 1,8 miljoen na 600.000 aan kosten; een passieve S&P-belegging geeft ongeveer 1,9 miljoen bij gemiddeld 10 procent per jaar. — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]] `11:28`
+- Een klein voordeel levert veel op: 13 procent rendement per jaar maakt van 1.000 per maand in 30 jaar ongeveer 3,5 miljoen, circa 1,6 miljoen meer dan bij 10 procent. — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]] `12:30`
+- Met 1.000 dollar belegd in de S&P 500 levert 10 procent maar 100 dollar op; meer waarde zit in investeren in je inkomen via cursussen of nieuwe vaardigheden, zoals een AdWords-cursus van 150 dollar bij Yang. — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]] `33:45`
+- 1.000 dollar in 1971 in de S&P 500, met herbelegde dividenden en nooit meer iets, is nu ongeveer 330.000 dollar waard (iets meer dan 10 procent per jaar). — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]] `38:56`
+- Het Toyota-patroon: mensen met weinig én heel veel kennis kiezen saaie dingen (Toyota, indexfondsen); degenen in het midden proberen de markt te verslaan. Optimaal is slim genoeg om de basis te snappen, maar niet zo slim dat je je ermee verveelt. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `1:00:28`
 - Focus en committeer: succes in minder dan 4 jaar is geluk, 4-10 jaar is normaal, na 10 jaar zonder succes ben je waarschijnlijk niet geschikt. Wie 12 maanden voor loopt kan een blijvend voordeel opbouwen dat compoundt. — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]] `1:03:02`
 - Kapitaal dat compound groeit wordt niet belast zolang je niet verkoopt, terwijl loon elke keer wordt belast; wie geen kapitaal opbouwt haalt dus nooit de achterstand in. Daarom zou arbeid nooit hoger belast moeten worden dan rendement op kapitaal. — [[0611 - David Friedberg US Decline and Why Socialism Is Coming Next]] `18:09`
 - De S&P 500 levert gemiddeld 10-11% per jaar zonder onroerendgoedbelasting, verzekering of onderhoud; voor veel mensen was dat de afgelopen 30 jaar beter dan het eigen huis. ⚠️ — [[0611 - David Friedberg US Decline and Why Socialism Is Coming Next]] `27:23`
@@ -104,6 +122,7 @@ afleveringen: 22
 - **Compound-interestoefening**: Zoek een compound interest calculator. → Vul beginbedrag, jaarlijkse inleg, jaren en 7% rendement in. → Verleng de looptijd om het effect van tijd te zien. — [[0265 - The Money Expert Do Not Buy A House!... The 10 Ways To Make REAL Money! R]] `36:51`
 - **Basisalgoritme voor financiële zekerheid**: Focus: kies iets waar je goed in bent met >90% werkgelegenheid en waarvoor mensen betalen → Investeer ongeveer 10.000 uur en zet door → Leef onder je stand zoals een stoïcijn → Beleg minstens twee derde in goedkope indexfondsen en diversifieer → Handel niet en laat tijd werken — [[0286 - The Relationships Professor “This Is An Emergency!” The Number Of Men Hav]] `36:30`
 - **Eenvoudige indexstrategie**: Wijs 15% van je salaris toe → Laat het automatisch verdelen in een S&P 500-ETF en obligaties/schatkistpapier → Jong: meer aandelen; ouder: meer obligaties → Blijf beleggen ondanks schommelingen → Leef zonder schulden en streef naar hypotheekvrij in je veertigerjaren — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `56:28`
+- **Beleggen met samengestelde groei**: Spaar eerst: zet de eerste 10% (bijvoorbeeld 5.000 bij 50.000 inkomen) opzij → Begin zo jong mogelijk → Open een brokerage-account en koop een brede index zoals de S&P 500 (of Berkshire Hathaway) → Leg regelmatig vaste bedragen in en laat staan → Gebruik de regel van 72 om de groei te controleren — [[0504 - Mohnish Pabrai (Billionaire Investor) The $100 Investment Hack That's Dis]] `1:09:47`
 
 ## Verwant
-[[Index fund]], [[Artificial intelligence]], [[Resilience]], [[Entrepreneurship]], [[Parenting]], [[Diversification]], [[Risk]], [[Happiness]], [[Self-awareness]], [[Delayed gratification]], [[Motivation]], [[Debt]], [[Social comparison]], [[Networking]], [[Ownership]]
+[[Index fund]], [[Artificial intelligence]], [[Resilience]], [[Happiness]], [[Diversification]], [[Entrepreneurship]], [[Self-awareness]], [[Delayed gratification]], [[Parenting]], [[Risk]], [[Social comparison]], [[Networking]], [[Leadership]], [[Cryptocurrency]], [[Motivation]]

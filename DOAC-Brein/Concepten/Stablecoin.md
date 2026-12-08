@@ -18,4 +18,4 @@ afleveringen: 2
 - Het stablecoin-wetsvoorstel (Genius Act) maakt van crypto een betaalmiddel: een overboeking in USDC duurt minder dan een seconde en kost een fractie van de huidige 200 basispunten en een week wachten. Dat verschilt van speculeren met Bitcoin. Hij verwacht dat crypto de twaalfde S&P-sector wordt. ⚠️ — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `01:00:34`
 
 ## Verwant
-[[Bitcoin]], [[Artificial intelligence]], [[Leadership]], [[Robotaxi]], [[Innovation platform]], [[Mentor]], [[Productivity]], [[Dollar-cost averaging]], [[Real GDP growth]], [[Digital assets]], [[Conviction]], [[ETF]], [[Passive investing]], [[Tariffs]], [[Wright's Law]]
+[[Leadership]], [[Bitcoin]], [[Artificial intelligence]], [[Humanoid robot]], [[Initiative]], [[Productivity]], [[ETF]], [[Career]], [[Vibe coding]], [[Innovation platform]], [[Robotaxi]], [[Tariffs]], [[Asset class]], [[Wright's Law]], [[Gene editing]]

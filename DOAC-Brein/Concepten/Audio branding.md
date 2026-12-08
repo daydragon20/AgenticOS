@@ -17,4 +17,4 @@ afleveringen: 1
 - Een geluidslogo zoals dat van Intel is miljoenen waard en vereist consistentie en niet irritant zijn; veel mensen kunnen het zingen maar niet het logo tekenen. — [[0180 - The Speaking Expert How To Speak So Everyone Hears You Julian Treasure]] `1:23:27`
 
 ## Verwant
-[[Authenticity]], [[Gratitude]], [[Sound design]], [[Empathy]], [[Storytelling]], [[Validation]], [[Public speaking]], [[Vocal toolbox]], [[Judgment]], [[Communication]], [[Active listening]], [[Parenting]], [[Open-plan office]], [[Echo chamber]], [[Values]]
+[[Judgment]], [[Storytelling]], [[Acceptance]], [[Echo chamber]], [[Open-plan office]], [[Breathing practice]], [[Gratitude]], [[Vocal toolbox]], [[Authenticity]], [[Validation]], [[Prosody]], [[Empathy]], [[Marketing]], [[Public speaking]], [[Parenting]]

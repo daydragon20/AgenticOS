@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 25
+afleveringen: 28
 ---
 # Acceptance
 
-*Komt voor in 25 aflevering(en).*
+*Komt voor in 28 aflevering(en).*
 
 ## Hoe gasten het zien
 - Elke opkomende emotie toelaten en verwelkomen in plaats van die weg te duwen of te ontkennen. — [[0057 - E56 She Cheated On Me and Thats Not All - with Dr. Aria]]
@@ -24,6 +24,7 @@ afleveringen: 25
 - Eerst erkennen dat iets gebeurt, dan de spanning in lijf en geest loslaten; niet hetzelfde als goedkeuren. — [[0398 - The Divorce Expert Slippage Is Tearing Marriages Apart! If Kids Are Your]]
 - Pijn en onrust niet meer proberen te vermijden, waardoor de lijdensdruk afneemt. — [[0424 - The Dopamine Expert Doing This Once A Day Fixes Your Dopamine! What Alcoh]]
 - Niet berusting maar mededogen en zelfacceptatie op heel diep niveau, door je lijden niet weg te duwen. — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]]
+- Zien en accepteren wie iemand nu is en wat de situatie nu is, zonder het goed te keuren, om dan te kiezen of je je aanpast of vertrekt. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]]
 - Het erkennen van naderende dood geeft mensen regie en tijd; ontkenning is schadelijk voor patiënt en nabestaanden. — [[0625 - What Do 1,500 Dying Patients Reveal About Love, Regret & The Afterlife]]
 
 ## Advies
@@ -53,6 +54,9 @@ afleveringen: 25
 - **Erken eerst wat er gebeurt, laat dan de spanning in lijf en gedachten los en zoek een actieve rol.** — Acceptatie vermindert het lijden zonder het ermee eens te zijn. — [[0398 - The Divorce Expert Slippage Is Tearing Marriages Apart! If Kids Are Your]] `58:05`
 - **Laat ongemak toe en wees aanwezig zonder te mikken op een beloning erna.** — Controleverlies over comfort loslaten maakt minder angstig en geeft ruimte voor vreugde; acceptatie verlicht lijden. — [[0424 - The Dopamine Expert Doing This Once A Day Fixes Your Dopamine! What Alcoh]] `1:08:29`
 - **Gebruik lichamelijke pijn of emotie als meditatieobject: voel het zonder oordeel en stuur er liefde in.** — Wegduwen maakt het erger; door ernaartoe te bewegen en het met liefde te omarmen smelt de scherpte en ontstaat het gevoel 'ik kan oké zijn met niet oké zijn'. — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]] `1:10:02`
+- **Zeg ja tegen wat er gebeurt en verzet je er niet tegen.** — Weerstand vergroot het lijden; identificatie met het avatar is de bron. — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]] `1:46:15`
+- **Accepteer mensen zoals ze nu zijn en kies of je je aanpast of weggaat.** — Je probeert anders het onoplosbare op te lossen en wordt zelf ongelukkig. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `23:47`
+- **Probeer geen mensen te veranderen die dat niet willen.** — Het levert weerstand op en het is aanmatigend. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `26:54`
 - **Praat open met je gezin over wat er gebeurt en aanvaard de naderende dood.** — Ontkenning ontneemt agency en tijd en maakt de rouw zwaarder; voorspelbare dood geeft minder schade. — [[0625 - What Do 1,500 Dying Patients Reveal About Love, Regret & The Afterlife]] `56:45`
 
 ## Inzichten
@@ -119,6 +123,14 @@ afleveringen: 25
 - Wegduwen van lijden maakt het erger; door de pijn zelf tot meditatie te maken beweeg je ernaartoe, en dan kan het je niet meer 'raken' omdat je het gekozen hebt. — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]] `59:45`
 - Acceptatie betekent volgens de gast diep mededogen en zelfacceptatie, niet berusting; geluk is oké zijn met je lijden en liefde sturen naar de plek die je haatte. — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]] `1:00:47`
 - Het is een doorlopend proces: de gast is 'nog steeds een rommeltje', maar oké met die rommel en vriendelijk voor zichzelf; dat is het geluk. — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]] `1:41:36`
+- Over een eeuw of een millennium kent niemand ons; dat betekent niet dat je waardeloos bent maar dat je niet zonder identiteit uit dit spel hoeft te halen. Het leven vol irritaties leert vooral 'ja' te zeggen tegen wat gebeurt en niet te weerstaan. — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]] `1:44:44`
+- Elke persoon is een ijsberg: wat je ziet is klein, onder water zit alles wat iemand gevormd heeft (familie, vrienden, ervaringen, waarden, persoonlijkheid die al in de kindertijd vorm krijgt). Verwachten dat je dat in een paar gesprekken verandert is onrealistisch. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `21:12`
+- Je probeert vaak het verkeerde probleem op te lossen: je partner veranderen. De echte vraag is of je de ander accepteert zoals hij nu is en of je je daaraan kunt aanpassen of beter weggaat. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `23:16`
+- Bijna niemand is adaptief omdat mensen niet in de waarheid leven; ze denken aan hoe het was, kon zijn of hoort te zijn. Accepteren is geen instemmen. ⚠️ — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `25:52`
+- Het is aanmatigend en vaak contraproductief om een ander te willen veranderen, zeker als die duidelijk zegt dat niet te willen; hoe harder je duwt, hoe boller de ander wordt. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `26:54`
+- In verhoren van terroristen probeerde ze nooit hun overtuiging te veranderen; ze koos een doel (informatie over de volgende aanval) en werkte daarnaartoe. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `28:26`
+- Er is altijd een keuze, ook al is het niet de gewenste; bij chronische mishandeling bestaan er geen vaardigheden die dat oplossen. De beste steun is luisteren en veilig houden, want de meeste slachtoffers gaan terug. ⚠️ — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `2:10:55`
+- Het geluk of de houding van Sisyphus is mogelijk volgens Dr. K, bijvoorbeeld via radicale acceptatie en DGT; Alex vindt een conclusie als 'stel je Sisyphus gelukkig voor' filosofisch onbevredigend, hoewel hij erkent dat het kan. — [[0515 - Atheist vs Christian vs Spiritual Thinker The Paperclip Problem That Expo]] `1:22:00`
 - Ontkenning van de naderende dood is een van de ergste uitkomsten: een derde van de hospicepatiënten overlijdt binnen 7 dagen na opname. Kerr noemt dit medische schade omdat het hen agency, tijd en gesprekken ontneemt en de rouw van nabestaanden verergert. — [[0625 - What Do 1,500 Dying Patients Reveal About Love, Regret & The Afterlife]] `56:45`
 - Aanwezigheid bij het sterven en gedeelde rouw in de gemeenschap helpen; gesteriliseerde dood in een ic-afdeling of alles dat dehumaniseert, schaadt. Onderdrukken of ontkennen van gevoelens is schadelijk. — [[0625 - What Do 1,500 Dying Patients Reveal About Love, Regret & The Afterlife]] `57:47`
 - Na zijn eigen diagnose (stadium 4 kanker) is Kerr niet langer bang voor het sterfproces: angst werd minder gericht op zichzelf, hij kwam tot stilstand en leerde aanwezig te zijn, wat hem schoonheid liet zien in dingen als wilgenbomen die hij decennia eerder plantte. — [[0625 - What Do 1,500 Dying Patients Reveal About Love, Regret & The Afterlife]] `1:12:52`
@@ -131,4 +143,4 @@ afleveringen: 25
 - **De vier A's van genezing (zoals in het boek)**: Authenticity: word wie je werkelijk bent en laat het masker zakken. → Agency: neem verantwoordelijkheid voor hoe je nu de wereld interpreteert. → Anger: laat gezonde boosheid toe in plaats van onderdrukken. → Acceptance: aanvaard wat is, inclusief je verleden en beperkingen. — [[0193 - Gabor Mate The Childhood Lie That’s Ruining All Of Our Lives]] `1:02:07`
 
 ## Verwant
-[[Resilience]], [[Authenticity]], [[Grief]], [[Relationships]], [[Parenting]], [[Mindfulness]], [[Gratitude]], [[Addiction]], [[Social media]], [[Creativity]], [[Trauma]], [[Identity]], [[Forgiveness]], [[Meditation]], [[Loneliness]]
+[[Resilience]], [[Authenticity]], [[Relationships]], [[Grief]], [[Creativity]], [[Parenting]], [[Trauma]], [[Mindfulness]], [[Gratitude]], [[Identity]], [[Addiction]], [[Social media]], [[Meditation]], [[Forgiveness]], [[Ego]]

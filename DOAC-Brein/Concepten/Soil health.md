@@ -16,4 +16,4 @@ afleveringen: 1
 - Bij het huidige tempo van verlies van soorten (27.000 soorten per jaar) zal het over 25 tot 40 jaar moeilijk zijn voor mensen om voeding te vinden; als eerste zou volgens hem onze 'software' (psyche) instorten. ⚠️ — [[0291 - Sadhguru (World’s No.1 Guru) PREDICTS There Is A Mental Health Pandemic C]] `1:14:50`
 
 ## Verwant
-[[Identification]], [[Mental health]], [[Endocannabinoid]], [[Meaning of life]], [[Inner engineering]], [[Intellect]], [[Breathing]], [[Suicide]], [[Emotional regulation]], [[Meditation]], [[Trauma]], [[Consciousness]], [[Compulsion]], [[Artificial intelligence]], [[Competition]]
+[[Identification]], [[Purpose]], [[Trauma]], [[Emotional regulation]], [[Meditation]], [[Inner engineering]], [[Breathing]], [[Nutrition]], [[Meaning of life]], [[Competition]], [[Endocannabinoid]], [[Artificial intelligence]], [[Intellect]], [[Suffering]], [[Suicide]]

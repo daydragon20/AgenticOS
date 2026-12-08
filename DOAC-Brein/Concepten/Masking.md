@@ -16,4 +16,4 @@ afleveringen: 3
 - Masking (verbergen van neurodiverse eigenschappen) put uit en maakt het moeilijk behoeften uit te drukken in een relatie; vooral autistische meisjes worden laat gediagnosticeerd. — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `01:55:06`
 
 ## Verwant
-[[Parenting]], [[Authenticity]], [[Empathy]], [[Relationships]], [[Social media]], [[Monogamy]], [[Luck]], [[Career]], [[Purpose]], [[Dating]], [[Addiction]], [[Food addiction]], [[Curiosity]], [[Risk]], [[Therapy]]
+[[Parenting]], [[Monogamy]], [[Purpose]], [[Luck]], [[Career]], [[Authenticity]], [[Social media]], [[Relationships]], [[Empathy]], [[Social support]], [[Storytelling]], [[Creativity]], [[Acceptance]], [[Sales]], [[True north]]

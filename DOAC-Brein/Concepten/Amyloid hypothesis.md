@@ -13,4 +13,4 @@ afleveringen: 1
 - De amyloïde-plaquehypothese van Alzheimer klopt niet: mensen kunnen vol plaques zitten met normale cognitie, en mensen zonder plaques kunnen vol Alzheimer hebben. Alzheimer is een energiestoornis: eerst hypermetabool (meer werk), dan hypometabool. ⚠️ — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]] `1:01:30`
 
 ## Verwant
-[[Chronic fatigue syndrome]], [[Diabetes]], [[Urolithin A]], [[Nature exposure]], [[Warburg effect]], [[Coherence]], [[GDF15]], [[Cancer metabolism]], [[Visceral fat]], [[Intermittent fasting]], [[Exercise]], [[Energy resistance]], [[Red light therapy]], [[Depression]], [[Mitoception]]
+[[Alcohol]], [[Warburg effect]], [[Mitoception]], [[Visceral fat]], [[Energy budget]], [[Purpose]], [[Depression]], [[Blood glucose]], [[Chronic fatigue syndrome]], [[Insulin resistance]], [[GDF15]], [[Ketones]], [[NAD+]], [[Urolithin A]], [[Cancer metabolism]]

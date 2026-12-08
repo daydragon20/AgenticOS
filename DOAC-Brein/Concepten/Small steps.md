@@ -28,4 +28,4 @@ afleveringen: 2
 - **Collaborative empiricism: van probleem naar eerste stap**: Luister lang en laat de persoon alle problemen uitleggen → Sorteer: schrap wat symptoom is en kies de kern → Vraag hoe beter eruit zou zien → Maak daarvan een strategie met tussenstappen → Breek op tot een stap die de persoon werkelijk zet, vrijwillig en experimenteel → Evalueer de volgende week; mislukt het, maak de stap kleiner — [[0301 - Doctor Jordan Peterson The NUMBER ONE Reason For Divorce! & The One Small]] `09:22`
 
 ## Verwant
-[[Agoraphobia]], [[Listening in business]], [[Evil]], [[Self-consciousness]], [[Responsibility]], [[Religion]], [[Conflict resolution]], [[Attachment style]], [[Identity]], [[Active listening]], [[Trauma]], [[Education]], [[Honesty]], [[Marriage]], [[Meaning]]
+[[Attachment style]], [[Responsibility]], [[Free association]], [[Education]], [[Meaning]], [[Trauma]], [[Carrière & werk]], [[Evil]], [[Listening in business]], [[Marriage]], [[Neuroticism]], [[Collaborative empiricism]], [[Self-consciousness]], [[Bullying]], [[Honesty]]

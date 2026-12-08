@@ -19,4 +19,4 @@ afleveringen: 1
 - Rust is een pijler naast beweging: weten wanneer wat; ook wekelijkse rust zonder telefoon en e-mail. — [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]] `17:36`
 
 ## Verwant
-[[Photobiomodulation]], [[Vitamin D]], [[Blue light]], [[Sleep]], [[Longevity]], [[Phytoncides]], [[Forgiveness]], [[Fever]], [[Circadian rhythm]], [[Infrared light]], [[Sunlight]], [[Faith]], [[Green space]], [[Interferon]], [[Air quality]]
+[[Cold exposure]], [[Forgiveness]], [[Infrared light]], [[Vitamin D]], [[Phytoncides]], [[Green space]], [[Longevity]], [[Mitochondria]], [[Melatonin]], [[Seasonal affective disorder]], [[Oxidative stress]], [[Faith]], [[Sauna]], [[Dementia]], [[Sleep]]

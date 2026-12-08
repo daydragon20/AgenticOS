@@ -16,4 +16,4 @@ afleveringen: 1
 - **Conditions for Good Sex-oefening**: Schrijf apart je drie beste seksuele ervaringen op en speel ze na → Noteer wat je in je hoofd opwindt (dynamiek, hoe je over jezelf voelt) → Noteer wat je fysiek wilt (aanraking, seksvormen, standen) → Noteer wat je helpt of afleidt om in het moment te zijn → Vergelijk met je partner en zoek de overlap → Onderhandel over de verschillen of bespreek andere relatiestructuren — [[0326 - The Orgasm Expert Women Don’t Like Penetrative Sex As Much As Men! This I]] `47:35`
 
 ## Verwant
-[[Novelty]], [[Sex frequency]], [[Sleep]], [[Parenthood]], [[Sexual currency]], [[Orgasm gap]], [[Communication]], [[Monogamy]], [[Sexual desire]], [[Initiation]], [[Spontaneous desire]], [[Arousal non-concordance]], [[Sexual satisfaction]], [[Sexual script]], [[Responsive desire]]
+[[Novelty]], [[Monogamy]], [[Spontaneous desire]], [[Arousal non-concordance]], [[Mental load]], [[Pressure]], [[Mindfulness]], [[Sexual currency]], [[Sexual script]], [[Sexual satisfaction]], [[Open relationship]], [[Communication]], [[Sleep]], [[Orgasm gap]], [[Attention]]

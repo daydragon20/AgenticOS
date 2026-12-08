@@ -13,4 +13,4 @@ afleveringen: 1
 - Van besluit tot SEAL duurt het ongeveer twee jaar: bootcamp 2 maanden, voorbereidende school 2 maanden, BUDS 6 maanden (de zwaarste, vooral de eerste twee), daarna ongeveer 6 maanden gevorderde training en specialisatieschool. — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]] `19:11`
 
 ## Verwant
-[[Unchecked box]], [[Content creation]], [[Addiction]], [[Vulnerability]], [[Responsibility]], [[Therapy]], [[Storytelling]], [[Goal setting]], [[Public speaking]], [[Identity]], [[Reputation]], [[Communication]], [[Media]], [[Fatherhood]], [[Regret]]
+[[Responsibility]], [[Rock bottom]], [[Storytelling]], [[Vulnerability]], [[Media]], [[Purpose]], [[Luck]], [[Trauma]], [[Networking]], [[Paralysis by analysis]], [[Trust]], [[Reputation]], [[PTSD]], [[Regret]], [[Public speaking]]

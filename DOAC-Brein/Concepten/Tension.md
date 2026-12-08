@@ -13,4 +13,4 @@ afleveringen: 1
 - Voor beweging is genereuze spanning nodig: Taylor Swift maakt schaarste (15.000 zitplaatsen, 40.000 vragers); live evenementen creëren spanning omdat ze nu zijn. — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]] `1:03:10`
 
 ## Verwant
-[[The Dip]], [[Pick yourself]], [[Authenticity]], [[Status]], [[Traction]], [[Consistency]], [[Cul-de-sac]], [[Entanglement]], [[Buridan's donkey]], [[Smallest viable audience]], [[Affiliation]], [[Regret]], [[Imposter syndrome]], [[Stuck]], [[Artificial intelligence]]
+[[The Dip]], [[Gordian knot]], [[Purpose]], [[Locus of control]], [[Stuck]], [[Entanglement]], [[Traction]], [[Sunk cost]], [[Cul-de-sac]], [[Authenticity]], [[Marketing]], [[Affiliation]], [[Regret]], [[Pick yourself]], [[Loss aversion]]

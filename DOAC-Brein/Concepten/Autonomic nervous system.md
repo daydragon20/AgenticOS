@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 6
+afleveringen: 7
 ---
 # Autonomic nervous system
 
-*Komt voor in 6 aflevering(en).*
+*Komt voor in 7 aflevering(en).*
 
 ## Hoe gasten het zien
 - Bestaat uit sympathische (activatie: hartslag, bloeddruk en ademhaling omhoog) en parasympathische (rust: alles omlaag, helpt inslapen) activiteit; ademhaling stuurt de balans. — [[0189 - Whoop Founder How I Built A $3.6 BILLION Company & BEAT Apple! Will Ahmed]]
@@ -12,6 +12,7 @@ afleveringen: 6
 - Het onbewuste zenuwstelsel dat volgens Hof met de methode bewust bereikbaar wordt. — [[0362 - Wim Hof They’re Lying To You About Disease & Inflammation!]]
 - Zenuwstelsel dat chemicalien aanmaakt; wanneer ontregeld noemt Dispenza dat stress. — [[0450 - Dr. Joe Dispenza Secret To Living Without Fear & Anxiety Forever! Your Mi]]
 - Balans tussen sympathisch (vechten, vluchten, bevriezen) en parasympathisch (rust, herstel); ideaal ongeveer 50/50. — [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]]
+- Sympathisch-parasympatische balans die volgens hem door vasten sterk wordt hersteld. — [[0507 - Water Fasting Scientist Surprising Link Between Fasting & Cancer! Fasting]]
 - Sympathisch (vecht of vlucht) stuurt grofweg de eerste nachthelft, parasympathisch (rust en vertering) de tweede nachthelft volgens de gast. — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]]
 
 ## Advies
@@ -32,6 +33,7 @@ afleveringen: 6
 - Ze ziet in haar praktijk meer ontregeling dan ooit (HRV, cortisol) en verbindt dat met de digitale wereld en algoritmes die aandacht grijpen met ontregelende content, waardoor het zenuwstelsel vaker ontregeld raakt. ⚠️ — [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]] `27:03`
 - Vrouwen hebben volgens Szal meer sympathische activatie en circa 10% meer stress dan mannen, wat zij aan machtsverschillen koppelt en niet aan biologie. Ze noemt ook dat vrouwen vaker en vroeger trauma ervaren en veel vaker verkracht worden. ⚠️ — [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]] `1:33:16`
 - Orgasme is een van de meest effectieve strategieën om het zenuwstelsel te reguleren en in het parasympathische systeem te komen; Szal ziet een epidemie van seksloze huwelijken. ⚠️ — [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]] `1:40:00`
+- Vasten is volgens hem de krachtigste manier om de autonome zenuwbalans (sympathisch/parasympathisch) te herstellen. ⚠️ — [[0507 - Water Fasting Scientist Surprising Link Between Fasting & Cancer! Fasting]] `1:05:50`
 - In de slaap draait de hersenstam alles: hartslag, bloeddruk, verlamming en de wissel tussen sympathisch en parasympathisch zenuwstelsel. — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]] `11:32`
 - De eerste nachthelft tot ± 3 uur wordt volgens de gast vooral door het sympathische systeem gestuurd, de tweede helft (3-7 uur) door het parasympathische; haar patienten misten REM in de eerste helft en kregen hooguit een half uur tussen 4:30 en 5:00. ⚠️ — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]] `13:08`
 
@@ -39,4 +41,4 @@ afleveringen: 6
 - **Wim Hof-ademhaling (één ronde, zoals gedemonstreerd)**: Zorg voor een veilige plek: zittend of liggend op zachte ondergrond, nooit in of bij water, niet tijdens autorijden. → Adem diep in met buik en borst, door mond of neus, zoals het voelt; laat dan direct los zonder te forceren. → Doe ongeveer 30-40 diepe ademhalingen achter elkaar (in de demonstratie telt hij af met 'tien meer', 'vijf meer'): volledig in, loslaten; volg de ademhaling. → Je voelt wat duizeligheid of tintelingen omdat CO2 weggaat en de pH stijgt; dat is normaal in deze oefening. → Na de laatste ademhaling, volledig uitademen en dan de adem inhouden zonder te ademen de eerste ronde ongeveer een minuut; adem niet door. → Wanneer de drang komt, adem één keer helemaal in, houd ongeveer 15 seconden vast (hij telt 5-4-3-2-1) en druk de adem naar je hoofd, laat dan los. → Volgende ronden: houd de adem na uitademing 2, 2,5, 3 minuten vast; bouw geleidelijk op, nooit te veel forceren. — [[0362 - Wim Hof They’re Lying To You About Disease & Inflammation!]] `1:02:11`
 
 ## Verwant
-[[Meditation]], [[Breathwork]], [[Sleep]], [[Identity]], [[Alcohol]], [[Stress]], [[Intermittent fasting]], [[Trauma]], [[Behavior change]], [[Heart rate variability]], [[Decision making]], [[Supplements]], [[Cold exposure]], [[Resilience]], [[REM sleep]]
+[[Meditation]], [[Breathwork]], [[Intermittent fasting]], [[Alcohol]], [[Identity]], [[Sleep]], [[Stress]], [[Insulin resistance]], [[Hormesis]], [[Trauma]], [[Gut microbiome]], [[Supplements]], [[Dopamine]], [[Behavior change]], [[Cold exposure]]

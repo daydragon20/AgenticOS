@@ -14,4 +14,4 @@ afleveringen: 1
 - Reizen is voor ongeveer 50 procent online, eten veel minder, omdat eten bederfelijk en emotioneel is. Een restaurant is een ervaring (maître d', stemming), niet alleen voedsel, en dat online brengen is moeilijk. — [[0088 - Deliveroo Founder - From £0 to £5 Billion Will Shu]] `1:14:27`
 
 ## Verwant
-[[Ambitie]], [[Schaal en cultuur]], [[Focus]], [[Emotionele connectie met eten]], [[Dogfooding]], [[Geld en geluk]], [[Identiteit en werk]], [[Relaties]], [[Angst en stress]], [[Product-market fit]], [[Timing]], [[Bootstrapping]], [[Gig economy]], [[Veerkracht]], [[Eenzaamheid]]
+[[Rider welzijn]], [[Identiteit en werk]], [[Beursgang]], [[Ontslag]], [[Onzekerheid]], [[Ambitie]], [[Veerkracht]], [[Geld en geluk]], [[Concurrentie]], [[Rust nemen]], [[Marketing]], [[Emotieregulatie]], [[Dogfooding]], [[Relaties]], [[Verantwoordelijkheid]]

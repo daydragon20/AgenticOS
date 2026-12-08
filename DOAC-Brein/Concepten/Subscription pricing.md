@@ -16,4 +16,4 @@ afleveringen: 1
 - Calm kwam in 2015 bijna zonder geld te zitten; een boekvoorschot van Penguin hield het bedrijf in leven, en de verhoging van de jaarprijs van $10 naar $40 gaf geen verlies aan aanmeldingen en bracht het keerpunt. — [[0117 - Calm App Founder From $0 To $2 Billion By Making The World Meditate Micha]] `58:09`
 
 ## Verwant
-[[Mental health]], [[Sleep]], [[Sleep story]], [[Self-worth]], [[Empathy]], [[Curiosity]], [[Brain]], [[Relationships]], [[Storytelling]], [[Intellectual property]], [[Product-market fit]], [[Social media]], [[Reactivity]], [[Timing]], [[Identity]]
+[[Social support]], [[Psychedelics]], [[Alcohol]], [[Subconscious]], [[Storytelling]], [[Creativity]], [[Nuance]], [[Remote work]], [[Pivot]], [[Avoidance]], [[Emotional regulation]], [[Exercise]], [[Friction]], [[Idea validation]], [[Pain]]

@@ -16,4 +16,4 @@ afleveringen: 1
 - **Standing practice (Shaolin)**: Kies één houding → Houd die 15 minuten vast → Gebruik wilskracht om de houding te behouden → Leer spanning los te laten en daarna weer op te bouwen — [[0464 - Shaolin Warrior Monk The Hidden Epidemic Nobody Is Talking About! This Mo]] `1:41:24`
 
 ## Verwant
-[[Fear]], [[Self-mastery]], [[Identity]], [[Virtue]], [[Peace]], [[Grief]], [[Five hindrances]], [[Awareness]], [[Attachment]], [[Pain tolerance]], [[Focus]], [[RAIN method]], [[Habit]], [[Present moment]], [[Parenting]]
+[[Focus]], [[Peace]], [[Parenting]], [[Virtue]], [[Discipline]], [[Comfort zone]], [[Grief]], [[Identity]], [[Fear]], [[Habit]], [[Attachment]], [[Self-mastery]], [[Pain tolerance]], [[Present moment]], [[Five hindrances]]

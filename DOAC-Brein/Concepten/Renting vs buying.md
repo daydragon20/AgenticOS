@@ -16,4 +16,4 @@ afleveringen: 1
 - Een koop kan psychologisch waardevol zijn (zekerheid, geen huisbaas) ook als beleggen financieel meer oplevert; die onzichtbare kant telt mee. — [[0495 - Finance Expert The Truth About Buying a House and How Her 652015 Rule Bui]] `41:45`
 
 ## Verwant
-[[Emergency fund]], [[Decision reversibility]], [[Time management]], [[Identity]], [[Compound interest]], [[Behavioral finance]], [[Passive income]], [[Employer match]], [[Lifestyle inflation]], [[Joint finances]], [[Tax-advantaged account]], [[Artificial intelligence]], [[Opportunity cost]], [[Peace of mind fund]], [[Index fund]]
+[[Hedonic treadmill]], [[Emergency fund]], [[Decision reversibility]], [[Behavioral finance]], [[Credit score]], [[Employer match]], [[Debt repayment]], [[Opportunity cost]], [[Compound interest]], [[Passive income]], [[Money mindset]], [[Income growth]], [[652015 rule]], [[Identity]], [[Target date fund]]

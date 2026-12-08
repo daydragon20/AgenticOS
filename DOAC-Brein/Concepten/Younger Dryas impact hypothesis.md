@@ -15,4 +15,4 @@ afleveringen: 1
 - Het Younger Dryas boundary-laagje (circa 5 inch dik, 12.800 jaar oud) bevat roet van wildbranden, nanodiamanten, microsferulen, platina en iridium, die gelden als handtekeningen van een komeet-inslag. ⚠️ — [[0588 - Archaeology WARNING They Secretly Found Antarctica 300 Years Before Us -]] `19:07`
 
 ## Verwant
-[[Lost civilization]], [[Precession of the equinoxes]], [[Nationalism]], [[Outsider]], [[Science]], [[Ancient maps]], [[Consciousness]], [[Younger Dryas]], [[Mortality]], [[Ayahuasca]], [[Hubris]], [[Great Pyramid of Giza]], [[Existential risk]], [[Shamanism]], [[Marriage]]
+[[Ayahuasca]], [[Psychedelics]], [[Outsider]], [[Lost civilization]], [[DMT]], [[Critical thinking]], [[Terra preta]], [[Marriage]], [[Precession of the equinoxes]], [[Flood myth]], [[Nationalism]], [[Grief]], [[Mortality]], [[Göbekli Tepe]], [[Existential risk]]

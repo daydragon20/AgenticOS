@@ -33,4 +33,4 @@ afleveringen: 3
 - **Ontslagroutine voor chronische klagers**: Herken de klager vroeg en wacht niet uit angst voor cultuurschade → Plan een gesprek op vrijdag → Zeg dat de persoon niet bij het bedrijf past → Geef geen uitgebreide reden → Houd het kort en beëindig het gesprek — [[0204 - Barbara Corcoran Turning $1,000 to $1 Billion!]] `46:09`
 
 ## Verwant
-[[Resilience]], [[Addiction]], [[Trauma]], [[Work-life balance]], [[Leadership]], [[Victim mentality]], [[Entrepreneurship]], [[Hiring]], [[Self-honesty]], [[Authenticity]], [[Personal responsibility]], [[Mental health]], [[Longevity]], [[Cancel culture]], [[Courage]]
+[[Resilience]], [[Trauma]], [[Leadership]], [[Work-life balance]], [[Victim mentality]], [[Addiction]], [[Hiring]], [[Entrepreneurship]], [[Positive mindset]], [[Comfort zone]], [[Purpose]], [[Meaning]], [[Courage]], [[Personal responsibility]], [[Authenticity]]

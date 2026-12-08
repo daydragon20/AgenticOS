@@ -17,4 +17,4 @@ afleveringen: 1
 - We projecteren menselijke vormen en motieven (hoofden, armen, bedoelingen) op wat we niet kennen, terwijl het iets heel anders kan zijn, zoals een soort kunstmatige intelligentie. — [[0399 - Ex-Pentagon Official The U.S Isn't Telling The Truth! Top-Secret UFO Enco]] `1:00:26`
 
 ## Verwant
-[[Threat assessment]], [[Military-industrial complex]], [[Hypersonic velocity]], [[Open-mindedness]], [[Scale of the universe]], [[Intelligence sharing]], [[Stigma]], [[AATIP]], [[Pale blue dot]], [[Pre-publication review]], [[Classified information]], [[Instantaneous acceleration]], [[UAP]], [[Observables]], [[Fear]]
+[[Instantaneous acceleration]], [[Threat assessment]], [[Trans-medium travel]], [[AATIP]], [[Observables]], [[Pale blue dot]], [[Classified information]], [[Military-industrial complex]], [[Hypersonic velocity]], [[Pre-publication review]], [[Scale of the universe]], [[Sensor fusion]], [[UAP]], [[Intelligence sharing]], [[Open-mindedness]]

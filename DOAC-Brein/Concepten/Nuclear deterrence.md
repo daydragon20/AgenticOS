@@ -34,4 +34,4 @@ afleveringen: 4
 - Zelenskyy denkt niet dat Rusland kernwapens inzet omdat het dan alle bondgenoten (zelfs VS en China) verliest, maar waarschuwt dat Poetin en het systeem tot het einde aan elkaar vastzitten. ⚠️ — [[0626 - President Zelenskyy Leading Ukraine Through War and the Cost of Peace]] `01:39:41`
 
 ## Verwant
-[[Empathy]], [[Nuclear winter]], [[Disinformation]], [[Proxy war]], [[Information warfare]], [[Nuclear triad]], [[Investigative journalism]], [[Artificial intelligence]], [[Missile defense]], [[Continuity of government]], [[Sole presidential authority]], [[Military-industrial complex]], [[Conspiracy theory]], [[Nuclear war]], [[Trust vs suspicion]]
+[[Empathy]], [[Nuclear winter]], [[Proxy war]], [[Disinformation]], [[Information warfare]], [[Disarmament]], [[Sole presidential authority]], [[Artificial intelligence]], [[Missile defense]], [[Investigative journalism]], [[Conspiracy theory]], [[Nuclear war]], [[Military-industrial complex]], [[Trust vs suspicion]], [[Mutually assured destruction]]

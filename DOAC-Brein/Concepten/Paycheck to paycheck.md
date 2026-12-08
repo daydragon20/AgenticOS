@@ -24,4 +24,4 @@ afleveringen: 2
 - **Uit loon-tot-loon komen**: Check of je in de financial danger zone zit (geen 2.000 dollar noodfonds, wel creditcardschuld) → Schrap restaurants, vakanties en streaming → Verkoop spullen en verhuis eventueel goedkoper → Gebruik de vrijgekomen tijd om te leren en extra te verdienen — [[0423 - The Top 7 Money Making Hacks For 2025 That Are PROVEN To Work! Do Not Buy]] `1:09:40`
 
 ## Verwant
-[[Delayed gratification]], [[Compound interest]], [[Index fund]], [[Dopamine]], [[Mindset]], [[Financial fitness]], [[Recruitment]], [[Social Security]], [[Gold]], [[Debt]], [[Real estate investing]], [[Cash-on-cash return]], [[75-15-10 rule]], [[Credit-based economy]], [[Entrepreneurship]]
+[[Dopamine]], [[Compound interest]], [[Index fund]], [[Delayed gratification]], [[Taxes]], [[Inflation]], [[Liability]], [[Mortgage]], [[Retirement]], [[Financial education]], [[Stereotype threat]], [[75-15-10 rule]], [[Cash-on-cash return]], [[Debt]], [[Opportunity cost]]

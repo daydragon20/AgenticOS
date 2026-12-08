@@ -21,4 +21,4 @@ afleveringen: 1
 - Hoge interferon-spiegels correleerden met milde COVID, lage spiegels met ernstige COVID. — [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]] `1:32:44`
 
 ## Verwant
-[[Photobiomodulation]], [[Vitamin D]], [[Blue light]], [[Sleep]], [[Longevity]], [[Phytoncides]], [[Forgiveness]], [[Fever]], [[Circadian rhythm]], [[Infrared light]], [[Sunlight]], [[Faith]], [[Green space]], [[NEWSTART]], [[Air quality]]
+[[Cold exposure]], [[NEWSTART]], [[Forgiveness]], [[Infrared light]], [[Vitamin D]], [[Phytoncides]], [[Green space]], [[Longevity]], [[Mitochondria]], [[Melatonin]], [[Seasonal affective disorder]], [[Oxidative stress]], [[Faith]], [[Sauna]], [[Dementia]]

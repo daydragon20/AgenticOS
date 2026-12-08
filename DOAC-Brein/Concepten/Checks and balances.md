@@ -24,4 +24,4 @@ afleveringen: 3
 - Tijdens een oorlog zouden rechtbanken minder gemakkelijk kunnen ingrijpen tegen het inroepen van noodmacht. ⚠️ — [[0630 - Iran War Expert If This Escalation Continues, 2027 Will Be Devastating!]] `1:10:26`
 
 ## Verwant
-[[Wealth tax]], [[Political violence]], [[Decision making]], [[Gerrymandering]], [[Identity and work]], [[Campaign finance]], [[Family]], [[Bureaucracy]], [[Time stewardship]], [[National debt]], [[Alliances]], [[Credibility]], [[Responsibility]], [[Foreign policy]], [[Israel-Palestine]]
+[[Political violence]], [[Gerrymandering]], [[Decision making]], [[Wealth tax]], [[Responsibility]], [[Democratic Party]], [[Conflict of interest]], [[Education]], [[Courage]], [[Government]], [[Policy entrepreneur]], [[Capital gains tax]], [[Stein's law]], [[Billionaire power]], [[Credibility]]

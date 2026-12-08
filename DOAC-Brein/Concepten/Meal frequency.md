@@ -16,4 +16,4 @@ afleveringen: 1
 - Voorouders aten twee tot drie keer per dag; wij gemiddeld acht keer. Als je constant eet, krijgt het lichaam nooit de kans opgeslagen energie te verbranden en breekt de stofwisseling. ⚠️ — [[0240 - No.1 Heart Surgeon Cardio Is A Waste Of Time For Weight Loss! Philip Ovad]] `1:04:36`
 
 ## Verwant
-[[Sugar]], [[Cholesterol]], [[Continuous glucose monitor]], [[Whole food]], [[HDL cholesterol]], [[Processed food]], [[Sleep]], [[Longevity]], [[Visceral fat]], [[Cardio]], [[Triglycerides]], [[Fasting glucose]], [[Metabolic health]], [[Supplements]], [[Gary Taubes]]
+[[Supplements]], [[Resistance training]], [[Visceral fat]], [[Blood pressure]], [[Sugar]], [[Metabolic health]], [[Triglycerides]], [[Insulin resistance]], [[Longevity]], [[Carnivore diet]], [[Cholesterol]], [[Gary Taubes]], [[Processed food]], [[Cardio]], [[Waist circumference]]

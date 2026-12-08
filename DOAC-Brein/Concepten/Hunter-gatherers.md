@@ -17,4 +17,4 @@ afleveringen: 1
 - Bij de Hadza blijft ongeveer 20% levenslang getrouwd (schatting van etnograaf Frank Marlowe). De gast denkt dat mensen seriële monogamisten zijn die een beetje vreemdgaan. ⚠️ — [[0440 - Behavioural Psychologist We're Not Having Enough Sex! Fat Makes You Attra]] `1:19:51`
 
 ## Verwant
-[[Allomothering]], [[Status]], [[Heart rate variability]], [[Sleep]], [[Neurodiversity]], [[Habit formation]], [[Pets]], [[Dating apps]], [[Sexual selection]], [[Power]], [[Religion]], [[Evolutionary psychology]], [[Autonomy]], [[Kindness]], [[Justice]]
+[[Alcohol]], [[Autonomy]], [[Dating apps]], [[Honest signals]], [[Social connection]], [[Marriage]], [[Justice]], [[Evolutionary psychology]], [[Loneliness]], [[Fertility rate]], [[Anxiety]], [[Allomothering]], [[Experiences vs possessions]], [[Habit formation]], [[Power]]

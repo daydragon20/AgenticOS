@@ -60,4 +60,4 @@ afleveringen: 8
 - **Rode draden in je werk weven**: Word wakker en vraag: welke rode draden kan ik vandaag weven (misschien vijf)? → Kies later een dag die helemaal rood is. → Vraag om meer van dat werk voor meer klanten of collega's. → Leer de vaardigheid die erbij hoort (bijvoorbeeld software voor e-mails die mensen openen). → Als na zes maanden niets past, neem dan een grotere stap en laat je liefde je gids zijn. — [[0140 - How To Find Ultimate Fulfilment At Work Marcus Buckingham]] `1:09:02`
 
 ## Verwant
-[[Resilience]], [[Failure]], [[Perspective]], [[Decision making]], [[Leadership]], [[Vulnerability]], [[Growth mindset]], [[Self-awareness]], [[Work-life balance]], [[Relationships]], [[Social media]], [[Communication]], [[Parenting]], [[Consistency]], [[Procrastination]]
+[[Resilience]], [[Failure]], [[Leadership]], [[Perspective]], [[Decision making]], [[Vulnerability]], [[Growth mindset]], [[Self-awareness]], [[Work-life balance]], [[Parenting]], [[Social media]], [[Communication]], [[Relationships]], [[Creativity]], [[Purpose]]

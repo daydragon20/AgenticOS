@@ -159,4 +159,4 @@ afleveringen: 27
 - **Zelfwaardering opbouwen**: Oefen zelfcompassie: journalen, mediteren of bewegen → Zet haalbare doelen en haal ze → Leer iets kleins tot meesterschap (bijvoorbeeld piano) → Omring je met mensen met hoge zelfwaardering → Houd dagelijks kleine beloften aan jezelf — [[0321 - Paul Brunson The 7030 Body Shape Is Scientifically The Most Sexy, The ONE]] `55:52`
 
 ## Verwant
-[[Parenting]], [[Communication]], [[Resilience]], [[Trauma]], [[Purpose]], [[Social media]], [[Grief]], [[Mental health]], [[Therapy]], [[Relationships]], [[Happiness]], [[Confidence]], [[Entrepreneurship]], [[Emotional regulation]], [[Anxiety]]
+[[Parenting]], [[Communication]], [[Resilience]], [[Purpose]], [[Trauma]], [[Social media]], [[Grief]], [[Therapy]], [[Mental health]], [[Relationships]], [[Happiness]], [[Confidence]], [[Emotional regulation]], [[Entrepreneurship]], [[Leadership]]

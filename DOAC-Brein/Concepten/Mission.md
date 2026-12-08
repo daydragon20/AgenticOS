@@ -49,4 +49,4 @@ afleveringen: 4
 - Om signaal van ruis te scheiden: keer terug naar de missie en heb een praktijk zoals meditatie; aanbiedingen buiten je missie zijn een waarschuwing. — [[0619 - Adam Neumann The Real Story Behind WeWork and a $4 Billion Cab Ride]] `1:15:14`
 
 ## Verwant
-[[Trauma]], [[Work-life balance]], [[Hiring]], [[Burnout]], [[Loneliness]], [[Leadership]], [[Personal responsibility]], [[Priorities]], [[Vulnerability]], [[People pleasing]], [[Reframing risk]], [[Therapy]], [[Legacy]], [[Public speaking]], [[Values, vision and lifestyle]]
+[[Trauma]], [[Leadership]], [[Loneliness]], [[Work-life balance]], [[Hiring]], [[Burnout]], [[Vulnerability]], [[Priorities]], [[Authentic power]], [[Values, vision and lifestyle]], [[Trust]], [[Personal responsibility]], [[Emotional regulation]], [[Inner peace]], [[Codependency]]

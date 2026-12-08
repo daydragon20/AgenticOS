@@ -19,4 +19,4 @@ afleveringen: 2
 - Een meta-analyse van ongeveer 42 RCT's laat zien dat zaadolie in vergelijking met andere vetten het cardiovasculaire risico verlaagt, via cholesterolverlaging; rundertalg (veel palmitinezuur) is slechter. — [[0432 - Leading Nutritional Scientist Seed Oils Are Not Bad For You! Eating This]] `1:11:26`
 
 ## Verwant
-[[Sleep]], [[Calorie deficit]], [[Basal metabolic rate]], [[Accountability]], [[Hypertrophy]], [[Gut microbiome]], [[Load management]], [[Progressive overload]], [[Visceral fat]], [[Habit identity]], [[Intermittent fasting]], [[NEAT]], [[Healthy user bias]], [[Trauma]], [[GLP-1 agonist]]
+[[Sleep]], [[Calorie deficit]], [[Resistance training]], [[Load management]], [[Sarcopenia]], [[Visceral fat]], [[Basal metabolic rate]], [[Trauma]], [[Metabolic adaptation]], [[Mindfulness]], [[Hypertrophy]], [[Pain science]], [[Progressive overload]], [[Calorie tracking]], [[Gut microbiome]]

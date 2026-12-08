@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 85
+afleveringen: 89
 ---
 # Authenticity
 
-*Komt voor in 85 aflevering(en).*
+*Komt voor in 89 aflevering(en).*
 
 ## Hoe gasten het zien
 - Eerlijk, ongescript en onopgesmukt je verhaal vertellen werkt harder dan een gepolijst product. — [[0002 - E2 Happiness, Meditation & Weird Wins]]
@@ -78,6 +78,10 @@ afleveringen: 85
 - Wees jezelf; veranderen om haters tevreden te stellen werkt niet en leidt tot zelfhaat. — [[0477 - Jimmy Fallon I Wasn’t Prepared For The Hate… It Was Brutal. I Was Starvin]]
 - Alleen producten promoten die je zelf gebruikt; anders verlies je het vertrouwen van je publiek. — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]]
 - Mensen willen het echte van een politicus zien, ook ongepolijst; wie je kent, kun je voorspellen en vertrouwen. — [[0496 - Gavin Newsom, The Next President Of The US America's At Breaking Point &]]
+- Alex definieert het als hoe je je gedraagt zonder risico op straf, bijvoorbeeld als je alleen bent. — [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]]
+- Poumpouras ziet het 'authentieke zelf' op het werk als zelfgericht; ze wil het professionele, genuine zelf dat om de missie en het team gaat. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]]
+- Hij schrijft alleen over wat hij echt beleeft; fictief schrijven lukt hem niet. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]]
+- Dezelfde persoon zijn op en buiten de camera; gedefinieerd door Hyel en anderen die hem kenden. — [[0521 - Jürgen Klopp Would You Go Back To Manage LFC... The Real Reason I Fell In]]
 - Godin noemt authenticiteit een valkuil; professionals zijn consistent en houden hun belofte. — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]]
 
 ## Advies
@@ -172,6 +176,9 @@ afleveringen: 85
 - **Wees jezelf bij haat of kritiek.** — Wie verandert voor haters, krijgt nieuwe haters en gaat zichzelf haten. — [[0477 - Jimmy Fallon I Wasn’t Prepared For The Hate… It Was Brutal. I Was Starvin]] `1:04:09`
 - **Neem alleen sponsor- of promotieaanbiedingen aan voor producten die je zelf gebruikt.** — Authenticiteit is je belangrijkste bezit; zodra het publiek twijfelt ben je klaar. — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `01:43:34`
 - **Wees ongefilterd en toon wie je bent.** — Mensen vertrouwen wat ze kunnen voorspellen. — [[0496 - Gavin Newsom, The Next President Of The US America's At Breaking Point &]] `1:01:06`
+- **Streef naar diepte en rauwheid in je content.** — Diepe parasociale relaties geven loyaliteit en vertrouwen in een wereld van AI-content. — [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]] `01:14:19`
+- **Neem op het werk je professionele, genuine zelf mee en niet je ongefilterde zelf.** — Teams presteren door focus op het collectief; 'authentiek' wordt vaak 'ik, ik, ik'. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `40:27`
+- **Omring je met mensen die je durven vertellen dat je je als een eikel gedraagt.** — Wie alleen door succes wordt omringd, gaat een vreemd verhaal over zichzelf geloven; eerlijke mensen houden je gegrond. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]] `07:16`
 - **Kies een belofte die je gelukkig consistent kunt volhouden.** — Professionals zijn consistent, niet authentiek. — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]] `1:33:39`
 
 ## Inzichten
@@ -434,6 +441,15 @@ afleveringen: 85
 - Als je merk groot wordt, beoordeel je elke aanbieding met: zou ik dit product of deze dienst zelf gebruiken? Zodra je publiek denkt dat je niet authentiek bent, ben je klaar. Hij steunt alleen merken waar hij aandeelhouder en gebruiker van is. — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `01:43:34`
 - In een glazen-doos-wereld is gepolijste PR voorbij; mensen willen meer van wie je echt bent. Zelfs ruwe onvolkomenheden maken een politicus voorspelbaar en dus vertrouwd. — [[0496 - Gavin Newsom, The Next President Of The US America's At Breaking Point &]] `59:03`
 - Voor Newsom is het publieke imago tweedimensionaal; thuis is het rommelig. Mensen zien niet de realiteit achter het podium. — [[0496 - Gavin Newsom, The Next President Of The US America's At Breaking Point &]] `41:50`
+- Waarden delen (zoals een moreel kompas) maakt iemand relateerbaar; wie een standpunt inneemt dat zijn bedrijf kan schaden, toont karakter. — [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]] `01:10:15`
+- Naast diepte is rauwheid belangrijk: in een tijd waarin alles kan worden gefabriceerd, vertrouwen we live en ongepolijst; overbewerkte video's met veel B-roll presteren slechter. — [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]] `01:16:56`
+- Authenticiteit is het verschil tussen hoe je je gedraagt alleen en in publiek; een fortuin geeft de vrijheid authentiek te zijn. — [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]] `01:22:06`
+- Een controversieel standpunt innemen werkt als een vaccin: haters vertrekken en volgers vertrouwen je meer; creators die nooit iets niet-PC zeggen verliezen vertrouwen. — [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]] `01:24:12`
+- Op het werk telt je professionele, respectvolle en competente zelf; het 'authentieke zelf' draait vaak om 'mij, mij, mij'. Genuine zijn betekent echt om de missie en het team geven. ⚠️ — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `40:27`
+- Wie spreekt om gezien te worden maakt het over zichzelf. Wie waarde levert aan het publiek straalt autoriteit uit. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `1:17:04`
+- Bij sollicitanten tellen mensen die naar de missie of taak toe willen, niet de 'ik wil leren' of 'ik wil mezelf testen' types; de zelfgerichte kandidaten haalden de opleiding van de Secret Service niet. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `1:31:03`
+- Zichzelf kennen bepaalt de beste muziek: wie nog uitzoekt wie hij als volwassene is, kan moeilijk bepalen wie hij als artiest wil zijn. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]] `52:14`
+- Zijn nieuwe album klinkt kleurrijker en is bedoeld om goed te voelen, omdat hij nu gelukkiger en verliefd is; hij schrijft alleen over wat hij echt meemaakt. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]] `1:46:03`
 - Authenticiteit is voor amateurs: vrienden willen het, niemand anders. Professionals zijn consistent: ze beloven iets en leveren het steeds. Kies een belofte die je gelukkig kunt volhouden. — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]] `1:30:32`
 - Je authentieke zelf verandert door de beloftes die je maakt en de mensen om je heen; Godin accepteerde jaren lagere status om te worden wie hij wilde zijn; maak van een hobby geen werk, wel van je werk een hobby. — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]] `1:34:11`
 
@@ -444,4 +460,4 @@ afleveringen: 85
 - **Vier vragen om nee te leren zeggen**: Vraag je af: waar in mijn leven zeg ik geen nee terwijl nee gezegd wil worden? → Welk geloof zit achter het niet nee zeggen (bijv. ik wil de ander niet teleurstellen, ik ben afhankelijk van zijn liking)? → Waar heb ik dit geloof geleerd (als kind afhankelijk van ouders)? → Wie zou ik zijn zonder dit geloof? → Herhaal dit regelmatig en oefen. — [[0289 - Doctor Gabor Mate I Regret My Interview With Prince Harry! The Shocking L]] `53:35`
 
 ## Verwant
-[[Resilience]], [[Social media]], [[Parenting]], [[Happiness]], [[Leadership]], [[Work-life balance]], [[Purpose]], [[Creativity]], [[Relationships]], [[Communication]], [[Anxiety]], [[Grief]], [[Therapy]], [[Entrepreneurship]], [[Mental health]]
+[[Resilience]], [[Social media]], [[Leadership]], [[Communication]], [[Work-life balance]], [[Purpose]], [[Parenting]], [[Happiness]], [[Relationships]], [[Creativity]], [[Anxiety]], [[Grief]], [[Therapy]], [[Entrepreneurship]], [[Mental health]]

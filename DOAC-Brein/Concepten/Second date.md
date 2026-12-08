@@ -12,4 +12,4 @@ afleveringen: 1
 - **Ga in plaats van meteen af te haken naar een tweede date als de eerste 'oké' was.** — Slow burners, zoals Urys man, worden anders gemist. — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `46:43`
 
 ## Verwant
-[[Dating]], [[Mental health]], [[Addiction]], [[Effort]], [[Self-worth]], [[Habit formation]], [[Empathy]], [[Provider, protector, procreator]], [[Self-care]], [[Relationships]], [[Online dating]], [[Social skills]], [[Therapy]], [[Gender gap in education]], [[Rejection resilience]]
+[[Gender roles]], [[Alcohol]], [[Self-care]], [[Effort]], [[Generation Z]], [[Fiction reading]], [[Education]], [[Depression]], [[Trauma]], [[Male role model]], [[Emotional intelligence]], [[Men's group]], [[Gender gap in education]], [[Marriage]], [[Surplus value]]

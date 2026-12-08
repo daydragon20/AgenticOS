@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 8
+afleveringen: 12
 ---
 # Leverage
 
-*Komt voor in 8 aflevering(en).*
+*Komt voor in 12 aflevering(en).*
 
 ## Hoe gasten het zien
 - Het verschil tussen wat je erin stopt en wat eruit komt; vormen zijn arbeid, media, kapitaal en technologie. — [[0235 - The Man That Makes Millionaires How To Turn $1,000 Into $100 Million! Ale]]
@@ -13,6 +13,10 @@ afleveringen: 8
 - Het profiel van wat iemand motiveert, ergert of nodig heeft, waarmee je invloed kunt uitoefenen. — [[0409 - Mike Baker (Ex-CIA Spy) China Is Preparing & We're Not Paying Attention!]]
 - Het verschil tussen wat je erin stopt en wat eruit komt: arbeid, media, kapitaal en technologie. — [[0423 - The Top 7 Money Making Hacks For 2025 That Are PROVEN To Work! Do Not Buy]]
 - Hoe meer output per tijdseenheid; het logo van Acquisition.com is een hefboom met supply en demand. — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]]
+- Je vaardigheid of gereedschap vergroten (sneeuwblazer, flebotomist) zodat je per uur meer verdient. — [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]]
+- Schulden zijn volgens Pabrai de grootste enkele oorzaak waarom bedrijven omvallen. — [[0504 - Mohnish Pabrai (Billionaire Investor) The $100 Investment Hack That's Dis]]
+- Meer bereiken per minuut door de juiste mensen te kiezen en te orkestreren, niet door harder te werken. — [[0510 - Ray Dalio We’re Heading Into Very, Very Dark Times! America & The UK’s De]]
+- Lenen om een groter bezit te kopen, wat rendement vergroot maar ook risico. — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]]
 - Lenen tegen gestegen vermogen als onderpand; stuwt de opgang en versnelt de val. — [[0602 - Ray Dalio I Predicted The 2008 Crash, I Know What Comes Next]]
 
 ## Advies
@@ -22,6 +26,10 @@ afleveringen: 8
 - **Gebruik geen leverage in crypto.** — Hefboom is hoe mensen alles verliezen; alleen houden en bijkopen levert al een goed resultaat op. — [[0401 - The Investing & Crypto Expert We Only Have 6 Years Until Everything Chang]] `1:32:12`
 - **Bouw een profiel van de ander: wat drijft hem, wat zijn zijn problemen en grieven.** — Zonder motivatie en zwaktes kun je niemand overtuigen. — [[0409 - Mike Baker (Ex-CIA Spy) China Is Preparing & We're Not Paying Attention!]] `17:27`
 - **Maak een lijst van je vaardigheden en koppel die aan de meest winstgevende sectoren.** — Dezelfde vaardigheid levert veel meer op bij een klant met hoge marges. — [[0423 - The Top 7 Money Making Hacks For 2025 That Are PROVEN To Work! Do Not Buy]] `26:06`
+- **Investeer in leverage op je actieve inkomen.** — Voor mensen onder 10-25 duizend dollar is dat het hoogste rendement. — [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]] `36:41`
+- **Neem geen schulden voor je bedrijf en bouw uit eigen kasstroom.** — Leverage is de belangrijkste faalreden bij bedrijven. — [[0504 - Mohnish Pabrai (Billionaire Investor) The $100 Investment Hack That's Dis]] `1:33:11`
+- **Leverage jezelf via anderen.** — Je hebt een capaciteitslimiet; het gaat om meer uit een minuut halen, niet om harder werken. — [[0510 - Ray Dalio We’re Heading Into Very, Very Dark Times! America & The UK’s De]] `1:05:18`
+- **Leen nooit zwaar tegen volatiele crypto.** — Bij een daling van 70 procent volgt liquidatie. — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]] `30:10`
 - **Vermijd risicovolle gehefelde producten als onervaren belegger.** — Zwakke handen met schuld zijn teken van een zeepbel. — [[0602 - Ray Dalio I Predicted The 2008 Crash, I Know What Comes Next]] `14:39`
 
 ## Inzichten
@@ -42,6 +50,14 @@ afleveringen: 8
 - Kapitaal heeft zelf ook niveaus: eerst familie en vrienden, dan institutionele geldschieters, dan publiek geld (beurs). Hetzelfde werk, meer nullen. — [[0423 - The Top 7 Money Making Hacks For 2025 That Are PROVEN To Work! Do Not Buy]] `25:04`
 - Een lening tegen aandelen wordt niet belast; als de koers daalt verkoopt de bank een deel. Slimme mensen gaan failliet door te veel te lenen, dus het is risicovol. — [[0423 - The Top 7 Money Making Hacks For 2025 That Are PROVEN To Work! Do Not Buy]] `41:34`
 - Iedereen ruilt tijd voor geld; het gaat erom de hoogste return op tijd te halen. Een bedrijf heeft drie niveaus: aandacht trekken, aandacht converteren, leveren, en op elk niveau wil je zoveel mogelijk leverage. Supply en demand plus leverage zijn de basis van Acquisition.com. — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]] `20:34`
+- Passief inkomen is een continuum; beginners zonder kapitaal krijgen meer rendement door actief inkomen te vergroten, en rijke mensen met enorm actief inkomen kijken pas later naar passief. — [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]] `35:07`
+- Beste investering met minder dan 10-25 duizend dollar is leverage op actief inkomen: nieuwe vaardigheden (flebotomist: ongeveer 25 dollar per uur) of een machine (sneeuwblazer) die inkomen verdubbelt of verdrievoudigt. — [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]] `36:41`
+- IKEA's oprichter dacht in 500 jaar, nam nooit schulden en bouwde elke winkel uit eigen kasstroom. Pabrai noemt leverage de grootste oorzaak van bedrijfsfalen; geen schulden betekent trager groeien maar een rotsvaste balans. — [[0504 - Mohnish Pabrai (Billionaire Investor) The $100 Investment Hack That's Dis]] `1:32:40`
+- Je hersenen hebben een capaciteitslimiet, dus je moet jezelf leveragen via anderen: de besten kiezen en ze orkestreren als een symfonie. Het gaat om meer uit een minuut halen, niet harder werken. Hij had 30 directe rapporten en sprak ze elk ongeveer een uur per twee weken. — [[0510 - Ray Dalio We’re Heading Into Very, Very Dark Times! America & The UK’s De]] `1:05:18`
+- Lenen tegen Bitcoin is gevaarlijk: bij 50 procent lening en een daling van 70 procent volgt liquidatie of margin call. — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]] `30:10`
+- Een hypotheek is front-geladen: bij 500.000, 20 procent aanbetaling, 6,5 procent en 30 jaar (2.500 per maand) gaat de eerste 20 jaar meer dan de helft naar rente; herfinancieren herstart dat. Behandel een huis als uitgave, niet als investering. — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]] `1:15:14`
+- Goede schuld bestaat maar leverage brengt veel risico; een 20 procent aanbetaling met een 80 procent hypotheek is leverage waarbij een verdubbeling van de woning een veelvoud van je inleg oplevert. — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]] `1:19:21`
+- Staken van Ethereum geeft ongeveer 4 procent per jaar rente, maar het risico zit in de prijs van het token en in duurmismatches bij staking-bedrijven; een lening tegen crypto kan binnen minuten maar vergroot het liquidatierisico. ⚠️ — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]] `1:21:25`
 - Een zeepbel ontstaat als een revolutionaire technologie investeerders aantrekt die de prijs vergeten en lenen om mee te doen; bij het springen werkt de collateral in omgekeerde richting. — [[0602 - Ray Dalio I Predicted The 2008 Crash, I Know What Comes Next]] `04:06`
 - Een teken van een zeepbel is dat aandelen in zwakke handen zijn: onervaren beleggers met schuld of gehefelde ETF's. — [[0602 - Ray Dalio I Predicted The 2008 Crash, I Know What Comes Next]] `14:39`
 - Zoals een professor vroeger 200 studenten per jaar bereikte (4.000 in 20 jaar) en nu 4.000 per seconde, versterkt technologie intellect en creativiteit; 'niet harder werken tegen de robots maar de technologie gebruiken'. — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]] `58:52`
@@ -52,4 +68,4 @@ afleveringen: 8
 - **De werving van een bron (recruitment cycle)**: Bepaal welke informatie nodig is en waar die zit → Spot en richt je op iemand met toegang → Ontwikkel de relatie door te luisteren en mee te bewegen met zijn interesses → Zoek zijn motivatie en zwaktes (geld, erkenning, noodsituatie) → Werf hem en run de relatie, besef dat er een klok tikt — [[0409 - Mike Baker (Ex-CIA Spy) China Is Preparing & We're Not Paying Attention!]] `06:21`
 
 ## Verwant
-[[Skill stacking]], [[Product-market fit]], [[Bitcoin]], [[Compound interest]], [[Entrepreneurship]], [[Artificial intelligence]], [[Career]], [[Inflation]], [[Diversification]], [[Empathy]], [[Deal structuring]], [[Communication]], [[First principles]], [[Ownership]], [[Hiring]]
+[[Artificial intelligence]], [[Compound interest]], [[Diversification]], [[Hiring]], [[Inflation]], [[Dollar cost averaging]], [[Bitcoin]], [[Entrepreneurship]], [[Index fund]], [[Sales]], [[Skill stacking]], [[Resilience]], [[Networking]], [[Mentorship]], [[Passive income]]

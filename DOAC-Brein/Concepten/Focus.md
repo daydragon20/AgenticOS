@@ -176,4 +176,4 @@ afleveringen: 35
 - **Beslissen met beperkte focus**: Lijst wat je afweegt. → Bepaal hoeveel belangrijker elk criterium is en weeg ze niet gelijk. → Kies weinig prioriteiten (twee lijnen, geen vijf). → Verwijder overbodige informatie en trivialiteiten. — [[0162 - Malcolm Gladwell Working From Home Is Destroying Us!]] `1:27:32`
 
 ## Verwant
-[[Parenting]], [[Resilience]], [[Leadership]], [[Entrepreneurship]], [[Mental health]], [[Hiring]], [[Self-awareness]], [[Happiness]], [[Motivation]], [[Career]], [[Product-market fit]], [[Relationships]], [[Purpose]], [[Creativity]], [[Innovation]]
+[[Parenting]], [[Leadership]], [[Resilience]], [[Entrepreneurship]], [[Mental health]], [[Hiring]], [[Self-awareness]], [[Motivation]], [[Happiness]], [[Career]], [[Product-market fit]], [[Purpose]], [[Relationships]], [[Creativity]], [[Innovation]]

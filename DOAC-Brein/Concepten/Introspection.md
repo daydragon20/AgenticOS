@@ -20,4 +20,4 @@ afleveringen: 2
 - Technologie externaliseert onze aandacht; wie constant podcasts, nieuws en muziek aanzet krijgt geen verwerkingstijd en verliest contact met interne signalen, die atrofiëren zoals ongebruikte vaardigheden. — [[0331 - The Male Psychology Doctor “There Is A Crisis Going On With Men!, “We’ve]] `14:28`
 
 ## Verwant
-[[Loneliness]], [[Service design]], [[Industrial design]], [[Layoff]], [[Validation]], [[Hedonic adaptation]], [[Product-market fit]], [[Time perspective]], [[Data-driven decision making]], [[Regret]], [[Friendship]], [[Belonging]], [[Work addiction]], [[Creativity]], [[Founder mode]]
+[[Loneliness]], [[Hedonic adaptation]], [[Creativity]], [[Friendship]], [[Purpose]], [[Company culture]], [[Startup]], [[Validation]], [[Leadership]], [[Crisis management]], [[Mentorship]], [[Layoff]], [[Regret]], [[Work addiction]], [[Word of mouth]]

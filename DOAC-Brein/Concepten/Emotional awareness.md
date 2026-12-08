@@ -22,4 +22,4 @@ afleveringen: 2
 - **Kunstles voor emoties: voelen onder de nek**: Benoem de emotie → Vraag waar je die in je lichaam voelt → Let op tekenen als spanning in de borst, schouders of vuisten → Beschrijf alleen wat je voelt, zonder analyse — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `1:34:10`
 
 ## Verwant
-[[Authenticity]], [[Social script]], [[Sense of self]], [[Forgiveness]], [[Infidelity]], [[Desire]], [[Monogamy]], [[Emotional regulation]], [[Ego]], [[Attachment to outcomes]], [[Marriage]], [[First principles thinking]], [[Evolutionary mismatch]], [[Enmeshment]], [[Grief]]
+[[Authenticity]], [[Monogamy]], [[Acceptance]], [[Emotional regulation]], [[Cognitive defusion]], [[Marriage]], [[Enmeshment]], [[Forgiveness]], [[Social script]], [[Mindfulness]], [[Intimacy]], [[Desire]], [[Ego]], [[Grief]], [[First principles thinking]]

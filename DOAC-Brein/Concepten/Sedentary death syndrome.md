@@ -18,4 +18,4 @@ afleveringen: 1
 - Bij een gehurkte zithouding (Hadza) blijven spieren actief en is de rug recht; wie in stoelen slungelt, laat kern- en rugspieren atrofiëren en krijgt vaker rugklachten. — [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]] `44:44`
 
 ## Verwant
-[[Sugar]], [[Zone 2 training]], [[VO2 max]], [[Vitamin D]], [[Habit]], [[Mobility]], [[Muscle mass]], [[Fiber]], [[Frozen shoulder]], [[Estrogen]], [[Cognitive function]], [[Hip fracture]], [[Sprint interval training]], [[Bone density]], [[Body recomposition]]
+[[Balance training]], [[Sarcopenia]], [[Temporal disconnect]], [[Musculoskeletal syndrome of menopause]], [[Habit]], [[Blood glucose]], [[Sugar]], [[Zone 2 training]], [[Sarcobesity]], [[Klotho]], [[Muscle mass]], [[Insulin resistance]], [[Mobility]], [[Protein]], [[Estrogen]]

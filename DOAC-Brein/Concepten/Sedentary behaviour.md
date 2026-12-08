@@ -20,4 +20,4 @@ afleveringen: 1
 - Rugpijn is de nummer één medische klacht; de beste voorspeller is de uithoudingscapaciteit van de rugspieren, niet piekkracht. Comfortabele stoelen laten de rugspieren verslappen. — [[0320 - World's No. 1 Exercise Professor Our Comfortable Lives Are Causing Cancer]] `1:19:17`
 
 ## Verwant
-[[Consumerism]], [[Prevention]], [[Mismatch disease]], [[Microbiome]], [[Myopia]], [[Diet]], [[Back pain]], [[Visceral fat]], [[Bone density]], [[Intermittent fasting]], [[Paleo fantasy]], [[Chronic stress]], [[Starvation response]], [[Cancer]], [[Dis-evolution]]
+[[Menstrual cycle]], [[Dieting]], [[Visceral fat]], [[Autoimmune disease]], [[Mismatch disease]], [[Dis-evolution]], [[Body fat]], [[Insulin resistance]], [[Paleo fantasy]], [[Physical activity]], [[Bone density]], [[Myopia]], [[Nasal breathing]], [[Chronic stress]], [[Osteoporosis]]

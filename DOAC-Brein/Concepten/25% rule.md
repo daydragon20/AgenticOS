@@ -16,4 +16,4 @@ afleveringen: 1
 - Een groot doel tankt de motivatie: als je een miljoenendoel hebt en vandaag 10 dollar verdient, interpreteert je brein dat als ver van het doel. Zelfs 50% voelt als falen als je het grote doel niet haalt. — [[0331 - The Male Psychology Doctor “There Is A Crisis Going On With Men!, “We’ve]] `01:18:48`
 
 ## Verwant
-[[Pornography addiction]], [[Introspection]], [[Thwarted belongingness]], [[Mental health]], [[Frontal lobe]], [[Impulse control]], [[Addiction]], [[Cognitive distortion]], [[Motivational interviewing]], [[Ambivalence]], [[ADHD]], [[Social media]], [[Goal setting]], [[Enabling]], [[Trataka]]
+[[Anger]], [[Impulse control]], [[Dopamine]], [[Acceptance]], [[Pornography addiction]], [[Meaning]], [[Trauma]], [[Thwarted belongingness]], [[Emotional regulation]], [[ADHD]], [[Meditation]], [[Loneliness]], [[Trataka]], [[Cognitive distortion]], [[Motivational interviewing]]

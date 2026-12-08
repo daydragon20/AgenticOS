@@ -74,4 +74,4 @@ afleveringen: 15
 - **Actief luisteren in drie stappen**: Reflecteren: herhaal wat je hoorde zonder kleuring → Valideren: laat merken dat je begrijpt waarom de ander dat denkt → Bijdragen: pas dan je eigen standpunt of vraag — [[0180 - The Speaking Expert How To Speak So Everyone Hears You Julian Treasure]] `45:47`
 
 ## Verwant
-[[Resilience]], [[Happiness]], [[Authenticity]], [[Parenting]], [[Purpose]], [[Addiction]], [[Empathy]], [[Anxiety]], [[Creativity]], [[Leadership]], [[Friendship]], [[Company culture]], [[Childhood trauma]], [[Communication]], [[Grief]]
+[[Resilience]], [[Happiness]], [[Purpose]], [[Authenticity]], [[Parenting]], [[Addiction]], [[Creativity]], [[Leadership]], [[Empathy]], [[Anxiety]], [[Friendship]], [[Company culture]], [[Childhood trauma]], [[Marketing]], [[Boundaries]]

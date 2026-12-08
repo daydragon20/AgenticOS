@@ -24,4 +24,4 @@ afleveringen: 5
 - Hij verloor tientallen miljoenen op Beast Games omdat de productie veel meer kostte dan het Amazon-budget. Hij deed het zodat seizoen 1 zo goed mogelijk werd: als het faalde zou geen streamingplatform nog een YouTuber serieus nemen. — [[0441 - MrBeast If You Want To Be Liked, Don't Help People! I Lost Tens Of Millio]] `1:28:34`
 
 ## Verwant
-[[Focus]], [[Entrepreneurship]], [[Hiring]], [[Leadership]], [[Parenting]], [[Philanthropy]], [[Communication]], [[Decision making]], [[Intrinsic motivation]], [[Delegation]], [[Fundraising]], [[Relationships]], [[Burnout]], [[Motivation]], [[Company culture]]
+[[Leadership]], [[Hiring]], [[Focus]], [[Entrepreneurship]], [[Parenting]], [[Delegation]], [[Philanthropy]], [[Communication]], [[Fundraising]], [[Decision making]], [[Intrinsic motivation]], [[Company culture]], [[Motivation]], [[Burnout]], [[Resilience]]

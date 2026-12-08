@@ -16,4 +16,4 @@ afleveringen: 1
 - Zijn grootste misser: te veel bezig zijn met wat anderen vonden. Hij was op weg naar een voorzittersrol in een psychiatrieafdeling maar haatte administratie en stopte; prestatiebadges bleken niet bevredigend. — [[0246 - 7 Life-changing Lessons From The Longest Ever Study On Health & Happiness]] `1:15:30`
 
 ## Verwant
-[[Workplace friendship]], [[Multitasking]], [[Gratitude]], [[Authenticity]], [[Vulnerability]], [[Mind wandering]], [[Social comparison]], [[Relationships]], [[Harvard Study of Adult Development]], [[Social media]], [[Conflict]], [[Remote work]], [[Autonomy]], [[Kindness]], [[Early childhood investment]]
+[[Social fitness]], [[Social isolation]], [[Vulnerability]], [[Weak ties]], [[Autonomy]], [[Remote work]], [[Purpose]], [[Depression]], [[Company culture]], [[Career]], [[Conflict]], [[Gratitude]], [[Marriage]], [[Authenticity]], [[Secure attachment]]

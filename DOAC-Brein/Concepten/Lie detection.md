@@ -38,4 +38,4 @@ afleveringen: 5
 - **Liegen herkennen via afwijkingen**: Observeer eerst hoe iemand normaal praat en gebaart. → Stel een vraag die de persoon mogelijk niet wil beantwoorden. → Let op plotse veranderingen: handen weg, stilvallen, minder bewegen. → Stel vervolgvragen in plaats van door te gaan; zie het niet als bewijs. — [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]] `1:25:10`
 
 ## Verwant
-[[Communication]], [[Body language]], [[Eye contact]], [[Warmth and competence]], [[Confidence]], [[Relationships]], [[Paralinguistics]], [[Active listening]], [[Trauma]], [[Parenting]], [[Anxiety]], [[Habits]], [[Resilience]], [[Boundaries]], [[Victimhood]]
+[[Body language]], [[Communication]], [[Warmth and competence]], [[Confidence]], [[Eye contact]], [[Trauma]], [[Victimhood]], [[Leadership]], [[Paralinguistics]], [[Boundaries]], [[Parenting]], [[Anxiety]], [[Stress]], [[Active listening]], [[Habits]]

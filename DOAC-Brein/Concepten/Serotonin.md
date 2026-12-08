@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 8
+afleveringen: 9
 ---
 # Serotonin
 
-*Komt voor in 8 aflevering(en).*
+*Komt voor in 9 aflevering(en).*
 
 ## Hoe gasten het zien
 - Neurotransmitter, volgens hem voor 90 procent in de darm, gemaakt uit tryptofaan via methylatie. — [[0225 - The Man Who Predicts How Long You Have Left To Live (To The Nearest Month]]
@@ -13,6 +13,7 @@ afleveringen: 8
 - Hoger serotonine betekent lager libido en moeilijker orgasme; wordt daarom benut bij vroegtijdige zaadlozing. — [[0427 - Sex & Infertility Expert You Need To Grow Your Sex Span! This Is Killing]]
 - Neurochemische stof van kalmte en erbij horen; Vanessa zegt dat je die anderen 'cadeau geeft' met acceptatie en me-too-momenten. — [[0460 - NEW Body Language Expert When You Do This You Look like A Loser...(Sorry]]
 - Geen geluksstofje maar een metabole regulator die activiteit en leren mogelijk maakt zonder directe beloning. — [[0462 - Top Neuroscientist Anxiety Is A Predictive Error In The Brain! Heres The]]
+- Neurotransmitter van tevredenheid ('dit is genoeg'), gemaakt uit tryptofaan; tegenpool van dopamine ('ik wil meer'). — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]]
 
 ## Advies
 - **Pas de vier C's toe: connect, contribute, cope, cook.** — Verlaagt dopamine en cortisol en verhoogt serotonine, en is gratis. — [[0351 - The Glucose Expert The Only Proven Way To Lose Weight Fast! Health Expert]] `1:42:43`
@@ -20,6 +21,7 @@ afleveringen: 8
 - **Loop medicatie na als je libido verdwijnt.** — Serotoninestijging en bepaalde middelen verlagen libido. — [[0427 - Sex & Infertility Expert You Need To Grow Your Sex Span! This Is Killing]] `11:32`
 - **Grijp elk me-too-moment.** — Het verhoogt serotonine en sympathie. — [[0460 - NEW Body Language Expert When You Do This You Look like A Loser...(Sorry]] `25:41`
 - **Laat in een tweede ontmoeting blijken dat de ander je bezighield.** — Iedereen wil weten of hij een indruk achterliet; het geeft veiligheid. — [[0460 - NEW Body Language Expert When You Do This You Look like A Loser...(Sorry]] `27:15`
+- **Eet tryptofaanrijk voedsel voor serotonine.** — Tryptofaan is de grondstof voor serotonine; UPF-eters hebben tekort. — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `1:06:26`
 
 ## Inzichten
 - Depressie wordt als laag serotonine gedefinieerd, maar SSRI's verdelen slechts de beperkte serotonine opnieuw en verhogen die niet; daarom zou de behandeling nooit de depressie beëindigen. Hij vraagt patiënten die 15-18 jaar op antidepressiva zitten wanneer ze dachten dat het zou werken. ⚠️ — [[0225 - The Man Who Predicts How Long You Have Left To Live (To The Nearest Month]] `24:19`
@@ -43,10 +45,15 @@ afleveringen: 8
 - Depressie hangt samen met ontregeld cortisol, en SSRI's en SNRI's werken op serotonine en norepinefrine, die metabole regulatoren zijn. Het metabole karakter is dus geen aanname. — [[0462 - Top Neuroscientist Anxiety Is A Predictive Error In The Brain! Heres The]] `1:13:33`
 - Dopamine is geen beloningsstof en serotonine geen gelukstof: beide zijn metabole regulatoren. Dopamine is nodig voor inspanning, fysiek of mentaal; serotonine laat dieren activiteit en leren volhouden zonder directe metabole opbrengst. Het verhaal van een chemische disbalans is een te grote vereenvoudiging. — [[0462 - Top Neuroscientist Anxiety Is A Predictive Error In The Brain! Heres The]] `1:17:13`
 - Een diagnose zoals ADHD is een beschrijving van symptomen, geen verklaring, en wordt voornamelijk gebruikt voor het declareren van behandeluren. Behandelen als verklaring is essentialisme; competenties zijn context-afhankelijk: stilzitten en aandacht vasthouden is een verborgen voorwaarde van de maatschappij, en serotonine en dopamine werken verschillend per receptor en plek. ⚠️ — [[0462 - Top Neuroscientist Anxiety Is A Predictive Error In The Brain! Heres The]] `1:45:53`
+- Je kunt niet liefhebben als je brein ontstoken is: ontsteking en cortisol zetten serotonine en oxytocine uit. Cortisol methyleert de oxytocinereceptor, waardoor je je niet veilig voelt, en dit kan epigenetisch al tijdens de zwangerschap meegegeven worden. ⚠️ — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `1:00:50`
+- Eenzaamheid en solitude verschillen door serotonine: bij serotoninetekort voel je je eenzaam, ook op een feest; bij voldoende serotonine kies je voor alleen zijn en ben je tevreden. ⚠️ — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `1:05:55`
+- Serotonine wordt gemaakt uit tryptofaan (eieren, kip, vis), dat schaars is in ultrabewerkt eten. Serotonine voelt als 'goed, ik hoef niet meer'; dopamine als 'goed, ik wil meer'. Mensen met veel UPF zijn dus eerder prikkelbaar en eenzaam. ⚠️ — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `1:06:26`
+- Ongeveer 90% van de serotonine zit in de darm en bereikt het brein via de afferente nervus vagus (het onderbuikgevoel). Echt eten houdt de vagus gezond; darmontsteking uit UPF verstoort haar. — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `1:07:29`
+- Psychedelica zijn serotoninemimickers. Zoals ski-sporen in de sneeuw je op één route houden, vullen ze de sporen en laten ze je opnieuw kiezen; ze helpen bij vastgeroeste geloofssystemen. Doe ze nooit alleen: met een vertrouwde gids en veiligheid voorop, liefst klinisch. — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `1:42:10`
 
 ## Protocollen
 - **Gedrag bij een partner met een 'nee-brein'**: Draai je vraag om ('je wilt waarschijnlijk niet mee'). → Pasta-diner en wandeling om serotonine te verhogen. → Een beetje pure chocolade en een rugmassage. → Vraag niet direct om seks. — [[0294 - The ADHD Doctor “I’ve Scanned 250,000 Brains” You (Steven Bartlett) Have]] `1:30:39`
 - **Vier C's voor contentment**: Connect: face-to-face sociaal contact → Contribute: geef aan anderen met een doel → Cope: slaap, mindfulness, beweging → Cook: tryptofaanrijk, weinig fructose, omega-3 — [[0351 - The Glucose Expert The Only Proven Way To Lose Weight Fast! Health Expert]] `1:42:43`
 
 ## Verwant
-[[Dopamine]], [[Sleep]], [[Cortisol]], [[Alcohol]], [[Loneliness]], [[Addiction]], [[Communication]], [[ADHD]], [[Circadian rhythm]], [[Insulin resistance]], [[Gratitude]], [[Omega-3]], [[Trauma]], [[Beweging]], [[Happiness]]
+[[Dopamine]], [[Cortisol]], [[Sleep]], [[Loneliness]], [[Addiction]], [[Alcohol]], [[Omega-3]], [[Ultra-processed food]], [[Fiber]], [[Oxytocin]], [[Exercise]], [[Communication]], [[Stress]], [[Insulin resistance]], [[ADHD]]

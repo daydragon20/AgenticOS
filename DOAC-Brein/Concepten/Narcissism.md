@@ -122,4 +122,4 @@ afleveringen: 18
 - **Vroege signalen bij een date of in een relatie**: Onderbreekt vaak maar tolereert jouw onderbreking niet → Negeert herhaaldelijk persoonlijke of professionele grenzen → Lijkt vreemd kalm zonder angst of verdriet → Treedt op als autoriteit over alles → Geeft impulsieve antwoorden → Komt hard, vijandig of wreed over → Maakt intens oogcontact alsof hij in je ziel kijkt → Mist schaamte of schuld → Praat veel over zichzelf en weinig interesse in jou → Vindt andermans moeite leuk, vervelend of saai — [[0613 - Can You Spot A Psychopath In 5 Seconds The Science Of Dark Personalities]] `1:11:04`
 
 ## Verwant
-[[Communication]], [[Parenting]], [[Resilience]], [[Boundaries]], [[Body language]], [[Confidence]], [[Loneliness]], [[Social media]], [[Attachment style]], [[Leadership]], [[Authenticity]], [[Self-awareness]], [[Therapy]], [[Emotional regulation]], [[Trauma]]
+[[Communication]], [[Parenting]], [[Resilience]], [[Boundaries]], [[Body language]], [[Confidence]], [[Loneliness]], [[Attachment style]], [[Leadership]], [[Social media]], [[Authenticity]], [[Self-awareness]], [[Trauma]], [[Emotional regulation]], [[Therapy]]

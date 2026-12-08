@@ -14,4 +14,4 @@ afleveringen: 1
 - Veel van ons koopgedrag (supplementen) draait niet om optimale analyse maar om gevoel van agency en erbij horen; modes in de geneeskunde volgen cultuur. — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]] `42:31`
 
 ## Verwant
-[[The Dip]], [[Pick yourself]], [[Authenticity]], [[Status]], [[Traction]], [[Consistency]], [[Cul-de-sac]], [[Entanglement]], [[Buridan's donkey]], [[Smallest viable audience]], [[Regret]], [[Imposter syndrome]], [[Stuck]], [[Tension]], [[Artificial intelligence]]
+[[The Dip]], [[Gordian knot]], [[Purpose]], [[Locus of control]], [[Stuck]], [[Entanglement]], [[Traction]], [[Sunk cost]], [[Cul-de-sac]], [[Authenticity]], [[Marketing]], [[Regret]], [[Tension]], [[Pick yourself]], [[Loss aversion]]

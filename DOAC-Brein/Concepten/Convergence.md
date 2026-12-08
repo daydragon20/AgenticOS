@@ -14,4 +14,4 @@ afleveringen: 1
 - Humanoïde robots zijn de convergentie van dezelfde drie platformen als robotaxi's: actuatoren/robotica, energieopslag en AI. Tesla ligt voor, en de bijdrage ervan zit nog niet in het Tesla-doel van ARK. ⚠️ — [[0479 - World's No.1 Investing Expert The Big Shift Is Coming And This Investment]] `17:15`
 
 ## Verwant
-[[Robotaxi]], [[Innovation platform]], [[Bitcoin]], [[Mentor]], [[Productivity]], [[Dollar-cost averaging]], [[Real GDP growth]], [[Stablecoin]], [[Digital assets]], [[Conviction]], [[ETF]], [[Artificial intelligence]], [[Passive investing]], [[Tariffs]], [[Wright's Law]]
+[[Humanoid robot]], [[Initiative]], [[Productivity]], [[ETF]], [[Career]], [[Vibe coding]], [[Innovation platform]], [[Leadership]], [[Robotaxi]], [[Tariffs]], [[Asset class]], [[Wright's Law]], [[Gene editing]], [[Passive investing]], [[Conviction]]

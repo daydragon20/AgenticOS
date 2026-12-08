@@ -14,4 +14,4 @@ afleveringen: 1
 - Zijn omslag kwam toen hij bij het werken aan analoge hardware inzag hoeveel beter digitaal is voor het delen van informatie, plus Google's PaLM die kon uitleggen waarom een grap grappig was. — [[0483 - Godfather of AI I Tried to Warn Them, But We’ve Already Lost Control! Geo]] `1:13:59`
 
 ## Verwant
-[[Lethal autonomous weapons]], [[Knowledge distillation]], [[Capitalism]], [[Universal basic income]], [[Wealth inequality]], [[AI safety]], [[Consciousness]], [[Job displacement]], [[Echo chamber]], [[Existential risk]], [[Artificial intelligence]], [[Work-life balance]], [[Emotion]], [[Intuition]], [[Creativity]]
+[[Job displacement]], [[Creativity]], [[Echo chamber]], [[Purpose]], [[Neural network]], [[Lethal autonomous weapons]], [[Knowledge distillation]], [[Cyber attack]], [[Universal basic income]], [[Work-life balance]], [[Superintelligence]], [[AI safety]], [[AI regulation]], [[Capitalism]], [[Existential risk]]

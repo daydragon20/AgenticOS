@@ -19,4 +19,4 @@ afleveringen: 1
 - Horeca leert samenwerken met mensen uit andere milieus en landen, en praktische vaardigheden (bed opmaken, tafel afruimen, cocktail maken); volgens hem zou iedereen een jaar horeca moeten doen. — [[0163 - Soho House Founder How I Built The World’s Most Exclusive Club Nick Jones]] `54:20`
 
 ## Verwant
-[[Shyness]], [[Dyslexia]], [[Customer feedback]], [[Entrepreneurship]], [[Imposter motivation]], [[Public company]], [[Community]], [[Customer obsession]], [[Work-life balance]], [[Failure]], [[Mentoring]], [[Word of mouth]], [[Delegation]], [[Fundraising]], [[Simplicity]]
+[[Customer feedback]], [[Delegation]], [[Dyslexia]], [[Public company]], [[Leadership]], [[Innovation]], [[Membership]], [[Work-life balance]], [[Shyness]], [[Mentoring]], [[Word of mouth]], [[Simplicity]], [[Failure]], [[Community]], [[Customer obsession]]

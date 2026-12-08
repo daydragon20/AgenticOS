@@ -3,15 +3,16 @@ type: thema
 ---
 # Marketing & sales
 
-26 afleveringen.
+27 afleveringen.
 
 ## Kernconcepten
-[[Sales]], [[Work-life balance]], [[Leadership]], [[Marketing]], [[Authenticity]], [[Imposter syndrome]], [[Mentorship]], [[Storytelling]], [[Empathy]], [[Focus]], [[Resilience]], [[Product-market fit]], [[Hiring]], [[Autonomy]], [[Self-awareness]], [[Creativity]], [[Community]], [[Entrepreneurship]], [[Brand building]], [[Company culture]], [[Loneliness]], [[Fear]], [[Compound interest]], [[Vulnerability]], [[Failure]], [[Gratitude]], [[Social comparison]], [[Goal setting]], [[Purpose]], [[Self-compassion]], [[Experimentation]], [[Branding]], [[Risk taking]], [[Long-term thinking]], [[Therapy]], [[Anxiety]], [[Competition]], [[Depression]], [[Parenting]], [[Ownership]]
+[[Authenticity]], [[Sales]], [[Work-life balance]], [[Leadership]], [[Marketing]], [[Imposter syndrome]], [[Mentorship]], [[Storytelling]], [[Empathy]], [[Focus]], [[Hiring]], [[Resilience]], [[Product-market fit]], [[Autonomy]], [[Self-awareness]], [[Creativity]], [[Community]], [[Entrepreneurship]], [[Brand building]], [[Company culture]], [[Loneliness]], [[Leverage]], [[Fear]], [[Compound interest]], [[Vulnerability]], [[Failure]], [[Gratitude]], [[Social comparison]], [[Goal setting]], [[Purpose]], [[Self-compassion]], [[Experimentation]], [[Branding]], [[Risk taking]], [[Long-term thinking]], [[Therapy]], [[Anxiety]], [[Competition]], [[Depression]], [[Parenting]]
 
 ## Afleveringen
 - [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]]
 - [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]]
 - [[0599 - Why Are You Still Letting Fear Control Your Future]]
+- [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]]
 - [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]]
 - [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]]
 - [[0375 - Codie Sanchez They're Lying To You About How To Get Rich! How To Turn $1,]]

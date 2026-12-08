@@ -36,4 +36,4 @@ afleveringen: 4
 - **Afbouw van dagelijkse tadalafil bij psychogene ED**: Start met 5 mg dagelijks en wacht tot herhaald goede erecties de angst doorbreken (maanden) → Ga naar om de andere dag → Ga naar wekelijks → Stop, het vertrouwen blijft — [[0427 - Sex & Infertility Expert You Need To Grow Your Sex Span! This Is Killing]] `22:55`
 
 ## Verwant
-[[Communication]], [[Mental health]], [[Relationship]], [[Sex therapy]], [[Pornography]], [[Self-awareness]], [[Infidelity]], [[Obesity]], [[Dopamine]], [[Menopause]], [[Compatibility]], [[Technology distraction]], [[Authenticity]], [[Novelty]], [[Routine]]
+[[Communication]], [[Relationship]], [[Pornography]], [[Self-awareness]], [[Sex therapy]], [[Mental health]], [[Obesity]], [[Infidelity]], [[Dopamine]], [[Menopause]], [[Novelty]], [[Social support]], [[Vaginismus]], [[Health]], [[Trauma]]

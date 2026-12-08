@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 74
+afleveringen: 77
 ---
 # Creativity
 
-*Komt voor in 74 aflevering(en).*
+*Komt voor in 77 aflevering(en).*
 
 ## Hoe gasten het zien
 - Ideeen komen in ontspannen, natuurlijke omgevingen (wandelen, douche), niet in de vergaderzaal. — [[0062 - World Leading Psychologist How to Succeed in Life & Work - Jamil Qureshi]]
@@ -43,6 +43,7 @@ afleveringen: 74
 - Creativiteit en angst werken als een schakelaar: als de rechterhelft actief is in creatie, schakelt angst uit. — [[0418 - Dr. Martha Beck (Oprah's Life Coach) I Nearly Died, So I Stopped Lying! W]]
 - Het X-factor in het AI-tijdperk; iedereen wordt creatief geboren, maar het wordt zeldzaam omdat het moeilijk meetbaar is. — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]]
 - Nieuwe projecten (kerstalbum, kinderboeken) houden hem uitgedaagd. — [[0477 - Jimmy Fallon I Wasn’t Prepared For The Hate… It Was Brutal. I Was Starvin]]
+- Echte creativiteit maakt sprongen die verder gaan dan het nabootsen van bestaande stijlen. — [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]]
 - Greene onderscheidt drie niveaus; AI wint zeker de eerste twee en er is geen barrière voor het derde. — [[0607 - Are We Living In A Simulation The Physics That Proves We Might Be]]
 - Rubin ziet creativiteit als een natuurlijke menselijke eigenschap die door school, regels en kritiek wordt weggedrukt, en als een manier van in de wereld staan, niet als beroep. — [[0617 - How Do You Know When Your Art Is Actually Finished]]
 
@@ -113,6 +114,8 @@ afleveringen: 74
 - **Vind het grappige of creatieve in je ellende.** — Creativiteit en humor maken het later een charmant verhaal. — [[0477 - Jimmy Fallon I Wasn’t Prepared For The Hate… It Was Brutal. I Was Starvin]] `41:38`
 - **Blijf elke dag opdagen en jezelf uitdagen.** — Wie stopt met proberen wordt de volgende dag saai. — [[0477 - Jimmy Fallon I Wasn’t Prepared For The Hate… It Was Brutal. I Was Starvin]] `1:12:37`
 - **Bouw een creatieve of chaotische tegenhanger naast je zakelijke leven in.** — Yin en yang in het hoofd geeft betere beslissingen. — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `12:26`
+- **Doe eerst je huiswerk (studie, kennis) en laat de nieuwe ideeen daarna uit de stilte komen.** — Hoffmans nieuwe ideeen komen uit de stilte, maar op basis van zijn studie. — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]] `50:11`
+- **Gebruik AI om te structureren, maar doe zelf het denkwerk.** — Door te worstelen leer je het en behoud je je eigen stem; studies zouden tonen dat AI-gebruikers minder onthouden. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `01:02:06`
 - **Leer AI vragen te stellen die nog niet beantwoord zijn in plaats van dingen te doen die AI al kan.** — Waarde ontstaat door iets nieuws in de wereld te brengen. — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]] `45:44`
 - **Vergroot je perspectief door buiten je vakgebied te kijken.** — Iedereen die dezelfde boeken leest krijgt hetzelfde perspectief; goede ideeën komen vaak uit een ander gebied. — [[0617 - How Do You Know When Your Art Is Actually Finished]] `1:17:22`
 - **Gebruik AI als hulpmiddel om te schetsen en te experimenteren en leer prompten.** — De drempel is laag en meer mensen kunnen creatief zijn; de kern blijft jouw standpunt. — [[0617 - How Do You Know When Your Art Is Actually Finished]] `1:33:56`
@@ -313,6 +316,12 @@ afleveringen: 74
 - Een goede ondernemer heeft balans tussen de binaire zakelijke wereld en iets chaotisch creatiefs (gitaar, fotografie, horloges). Dat yin en yang helpt bij betere beslissingen en haalt je niet van het signaal. — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `12:56`
 - Hij zoekt geen workaholics maar eclectische mensen met andere interesses (woestijnmotorrijden, kunst): zij leveren creatieve oplossingen en presteren op jaarbasis beter dan 'robots'. ⚠️ — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `47:29`
 - Jobs trok beelden uit de natuur en kunst (lettertypen, Japanse teksten) naar technologie, waardoor producten natuurlijk aanvoelden en makkelijk werden geadopteerd. — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `01:32:08`
+- Hoffman mediteert nu 3 tot 4 uur per dag. Alle creativiteit in zijn werk komt volgens hem uit de stilte, nadat hij zijn huiswerk gedaan heeft. — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]] `50:11`
+- Weerstand geeft vorm: zonder zwaartekracht en grenzen heb je geen hefboom en geen noordster. Limitations reveal style. Als je ambitie hebt komt weerstand vanzelf. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `55:47`
+- Studies met chatbots zouden laten zien dat mensen die AI een tekst laten maken die niet kunnen terughalen en gaan praten als de AI. Zelf worstelen met schrijven en vereenvoudigen is waardevol voor leren en originaliteit. ⚠️ — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `01:02:06`
+- Een niet-gesloten kloof tussen verwachting en resultaat (expectation gap) drijft grote makers naar het volgende werk; je komt nooit aan en dat is het hele punt. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `01:07:19`
+- Een kunstenaar helpt ons aandacht te schenken aan dingen die we anders voorbijlopen, zoals een boom. — [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]] `33:02`
+- AI wordt al breed gebruikt in de natuurwetenschappen, bijvoorbeeld bij de Vera Rubin-telescoop om data te verwerken. Het dwingt creatievelingen tot echte originaliteit omdat AI goed is in het kopiëren van bestaande stijlen maar zwak in iets dat nergens op lijkt. — [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]] `49:02`
 - AI kan dingen combineren die nog niet bestonden, maar weet niet wat het maakt (dat het kinderen zijn). Of dat 'creatief' is, hangt af van de definitie. — [[0586 - Christian Apologist The Truth About Christianity (And Why Atheism Is Fadi]] `01:18:09`
 - Over AI: leer niet te doen wat AI al kan; leer AI vragen te laten doen wat nog nooit gedaan is. Waarde ontstaat door iets de wereld in te brengen dat er nog niet was; 95% van wat hij ooit leerde zou hij nu niet meer studeren. — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]] `45:44`
 - Tegen de 'slop-tsunami' van AI-content (vast aanbod van aandacht, 5 agents met 100 video's): wees zelf de beste, gebruik AI om content te verbeteren, te marketen en te verspreiden, en maak iets dat een mens niet kan laten kijken (voorbeeld: een uur durende 3D-animatie over de bouw van een 16e-eeuws oorlogsschip). — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]] `49:24`
@@ -344,4 +353,4 @@ afleveringen: 74
 - **Wekelijkse design-critique met eerste-dag-presentatie**: Plan een wekelijkse sessie van enkele uren waarin het team nieuw werk bekijkt → Laat nieuwe teamleden op dag een eigen idee presenteren → Bekijk veel ideeen rondom echte problemen (hoe maken we iets makkelijker?) → Selecteer de enkele goede ideeen en koppel ze aan de bredere engineering- en productorganisatie — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]] `42:21`
 
 ## Verwant
-[[Resilience]], [[Happiness]], [[Social media]], [[Parenting]], [[Grief]], [[Authenticity]], [[Therapy]], [[Relationships]], [[Communication]], [[Entrepreneurship]], [[Loneliness]], [[Mental health]], [[Anxiety]], [[Purpose]], [[Leadership]]
+[[Resilience]], [[Parenting]], [[Grief]], [[Social media]], [[Happiness]], [[Authenticity]], [[Communication]], [[Therapy]], [[Relationships]], [[Mental health]], [[Entrepreneurship]], [[Loneliness]], [[Anxiety]], [[Artificial intelligence]], [[Purpose]]

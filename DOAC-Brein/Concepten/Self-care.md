@@ -42,4 +42,4 @@ afleveringen: 8
 - **SCAFA-reset**: Sweat: beweeg of train → Clean eating: eet goed thuis → Abstinence: laat cannabis en alcohol weg → Family: wees bij je gezin → Affection: zoek fysieke nabijheid — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `2:13:24`
 
 ## Verwant
-[[Trauma]], [[Resilience]], [[Therapy]], [[Leadership]], [[Grief]], [[Parenting]], [[Boundaries]], [[Mental health]], [[Friendship]], [[Communication]], [[Self-awareness]], [[Empathy]], [[Purpose]], [[Masculinity]], [[Forgiveness]]
+[[Trauma]], [[Resilience]], [[Leadership]], [[Therapy]], [[Boundaries]], [[Grief]], [[Parenting]], [[Friendship]], [[Mental health]], [[Purpose]], [[Self-awareness]], [[Empathy]], [[Happiness]], [[Forgiveness]], [[Masculinity]]

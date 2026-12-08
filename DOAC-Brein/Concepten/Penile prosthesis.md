@@ -19,4 +19,4 @@ afleveringen: 1
 - **Trapsgewijze behandeling van erectiestoornis**: Leefstijl (voeding, beweging, slaap, stress) en screening op hart en diabetes → Pillen (PDE5-remmers, eventueel dagelijks) → Penisinjecties en vacuumpomp → Regeneratieve therapie (schokgolf, stamcellen) in onderzoek → Penisprothese als laatste optie — [[0427 - Sex & Infertility Expert You Need To Grow Your Sex Span! This Is Killing]] `1:30:35`
 
 ## Verwant
-[[Mediterranean diet]], [[Psychogenic erectile dysfunction]], [[Female sexual dysfunction]], [[Diabetes]], [[Sleep]], [[Male infertility]], [[Cardiovascular disease]], [[Communication]], [[Exercise]], [[Semen analysis]], [[Serotonin]], [[Performance anxiety]], [[Sex therapy]], [[Erectile dysfunction]], [[Premature ejaculation]]
+[[Dopamine]], [[Serotonin]], [[Hormone replacement therapy]], [[Testosterone]], [[Erectile dysfunction]], [[Endothelium]], [[Exercise]], [[Obesity]], [[Female sexual dysfunction]], [[Libido]], [[Performance anxiety]], [[Testosterone replacement therapy]], [[Mediterranean diet]], [[Menopause]], [[Pornography]]

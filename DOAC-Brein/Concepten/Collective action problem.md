@@ -14,4 +14,4 @@ afleveringen: 1
 - Er is geen speltheoretische mogelijkheid om AI te vertragen: wie zich beperkt geeft de technologie aan de concurrent; dus is voorbereiding op banenverlies hard nodig. — [[0469 - AI AGENTS EMERGENCY DEBATE These Jobs Won't Exist In 24 Months! Containme]] `1:33:12`
 
 ## Verwant
-[[Authenticity]], [[Hypernovelty]], [[Moat]], [[Containment]], [[AGI]], [[Universal basic income]], [[Prototyping]], [[Singularity]], [[Job displacement]], [[Emergence]], [[Meaning]], [[Autonomous weapons]], [[Complex systems]], [[Creation vs consumption]], [[Deepfake]]
+[[Hypernovelty]], [[Complex systems]], [[Job displacement]], [[Moat]], [[Lifelong learning]], [[Meaning]], [[Misalignment]], [[Singularity]], [[Prototyping]], [[Autonomous weapons]], [[Vibe coding]], [[High agency]], [[Authenticity]], [[Universal basic income]], [[One-on-one tutoring]]

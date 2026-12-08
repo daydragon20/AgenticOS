@@ -19,4 +19,4 @@ afleveringen: 2
 - Hij visualiseert vooraf dat de eerstvolgende kans een goal wordt; hij gelooft dat dit helpt. — [[0274 - Ivan Toney I’m Finally Ready To Speak! The Truth About His Football Ban A]] `1:17:52`
 
 ## Verwant
-[[Reputation]], [[Self-belief]], [[Growth mindset]], [[Resilience]], [[Audience understanding]], [[Self-doubt]], [[Intellectual property]], [[Team building]], [[Shadow marketing]], [[Ownership]], [[Branding]], [[Imposter syndrome]], [[Work-life balance]], [[Work ethic]], [[Integrity]]
+[[Reputation]], [[Self-belief]], [[Growth mindset]], [[Resilience]], [[Work ethic]], [[Role model]], [[Team building]], [[Delegation]], [[Creativiteit]], [[Ownership]], [[Workaholism]], [[Intellectual property]], [[Work-life balance]], [[Branding]], [[Imposter syndrome]]

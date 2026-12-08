@@ -18,4 +18,4 @@ afleveringen: 1
 - Persoonlijkheid is 42-57% erfelijk, en je kunt ongeveer 30-40% bijsturen als je gericht werkt; van laag naar gemiddeld kan, extreme verschuivingen niet. — [[0460 - NEW Body Language Expert When You Do This You Look like A Loser...(Sorry]] `1:35:45`
 
 ## Verwant
-[[Microexpression]], [[Eye contact]], [[First impression]], [[Extraversion]], [[Lie detection]], [[Thread theory]], [[Conscientiousness]], [[Oxytocin]], [[Agreeableness]], [[Conversation hook]], [[Communication]], [[Active listening]], [[Leiderschap]], [[Serotonin]], [[Seks & aantrekking]]
+[[Dopamine]], [[Humor]], [[Serotonin]], [[Oxytocin]], [[Conscientiousness]], [[Social connection]], [[Seks & aantrekking]], [[Agreeableness]], [[Contempt]], [[Priming]], [[Conversation hook]], [[Neuroticism]], [[Lifestyle checklist in dating]], [[Openness]], [[Loneliness]]

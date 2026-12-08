@@ -12,4 +12,4 @@ afleveringen: 1
 - Hoop is menselijk-logisch en gezond (je hoopt op een medaille, accepteert dat het niet lukt); 'ik moet' (medaille) is chimp-denken en veroorzaakt stress. — [[0096 - How To Take Full Control Of Your Mind Prof. Steve Peters, The Chimp Parad]] `24:19`
 
 ## Verwant
-[[Mindset]], [[Gratitude]], [[Addiction]], [[Habit]], [[Social media]], [[Chimp model]], [[Emotional regulation]], [[Beliefs]], [[Anxiety]], [[Belonging]], [[Alcohol]], [[Trust]], [[Self-image]], [[Drives]], [[Fear of failure]]
+[[Alcohol]], [[Habit]], [[Trust]], [[Gratitude]], [[Emotional regulation]], [[Fear of failure]], [[Drives]], [[Uncertainty]], [[Loneliness]], [[Heartbreak]], [[Beliefs]], [[Self-image]], [[Anxiety]], [[Self-talk]], [[Grief]]

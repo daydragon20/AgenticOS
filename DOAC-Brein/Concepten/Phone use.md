@@ -12,4 +12,4 @@ afleveringen: 1
 - **Pak je telefoon niet als eerste in de ochtend en neem hem niet mee naar bed.** — Ongeveer 60% van de mensen doet dit; je gooit jezelf direct in Twitter, Instagram en nieuws in plaats van zacht de dag te beginnen. — [[0117 - Calm App Founder From $0 To $2 Billion By Making The World Meditate Micha]] `01:14:14`
 
 ## Verwant
-[[Subscription pricing]], [[Mental health]], [[Sleep]], [[Sleep story]], [[Self-worth]], [[Empathy]], [[Curiosity]], [[Brain]], [[Relationships]], [[Storytelling]], [[Intellectual property]], [[Product-market fit]], [[Social media]], [[Reactivity]], [[Timing]]
+[[Social support]], [[Psychedelics]], [[Alcohol]], [[Subconscious]], [[Storytelling]], [[Creativity]], [[Nuance]], [[Remote work]], [[Pivot]], [[Avoidance]], [[Emotional regulation]], [[Exercise]], [[Friction]], [[Idea validation]], [[Pain]]

@@ -17,4 +17,4 @@ afleveringen: 1
 - Bij verbeten volhouden en dan toegeven leert het lichaam sneller naar zware onthouding te springen, zoals een kind dat leert dat een driftbui werkt; dat verergert de verslaving. ⚠️ — [[0396 - The Big Porn Debate (3 Experts Debate) The Unseen Dangers Of Nofap, The A]] `1:34:35`
 
 ## Verwant
-[[Variable reward]], [[Pornography addiction]], [[Delayed gratification]], [[Shame cycle]], [[Sex education]], [[Erotic film]], [[Emotion regulation]], [[Ethical pornography]], [[OnlyFans]], [[Moral incongruence]], [[Parenting]], [[Social and emotional learning]], [[Kindling effect]], [[Erectile dysfunction]], [[Social media algorithm]]
+[[Celibacy]], [[Emotion regulation]], [[Dopamine]], [[Pornography addiction]], [[Purpose]], [[Parasocial relationship]], [[NoFap]], [[Social and emotional learning]], [[Erectile dysfunction]], [[Moral incongruence]], [[Sex education]], [[Body image]], [[Kindling effect]], [[Variable reward]], [[Desensitization]]

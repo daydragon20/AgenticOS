@@ -18,4 +18,4 @@ afleveringen: 1
 - 'Managed reality': wij leven in een beheerde werkelijkheid waarin media, inlichtingendiensten en overheid samenwerken; Weinstein verwijst naar termen als hybrid warfare, human terrain en pre-bunking van 'malinformation' (waarheid die niet gewenst is). ⚠️ — [[0493 - Eric Weinstein (Ex-Harvard Physicist) The Collapse Has Already Started! J]] `02:09:19`
 
 ## Verwant
-[[Nuclear weapons]], [[Family]], [[Elon Musk]], [[Negotiation]], [[Space colonisation]], [[Legacy]], [[Physics]], [[Religion]], [[AI complementarity]], [[Epstein]], [[Proximate versus ultimate]], [[Restricted data]], [[Extra dimensions]], [[Lagrangian]], [[Artificial intelligence]]
+[[Space colonisation]], [[Career]], [[Optimization]], [[Physics]], [[Peer review]], [[Negotiation]], [[Creativiteit]], [[Epstein]], [[Lagrangian]], [[Elon Musk]], [[Family]], [[Restricted data]], [[Covert influence operation]], [[Extra dimensions]], [[Nuclear weapons]]

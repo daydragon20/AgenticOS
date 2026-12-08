@@ -17,4 +17,4 @@ afleveringen: 1
 - Hij zegt dat insiders disciplinaire maatregelen en 'erger' hebben ondervonden, daarom zoekt het Congres whistleblower-bescherming; hij noemt ook dat zijn leven meermaals is bedreigd. ⚠️ — [[0399 - Ex-Pentagon Official The U.S Isn't Telling The Truth! Top-Secret UFO Enco]] `42:23`
 
 ## Verwant
-[[Threat assessment]], [[Military-industrial complex]], [[Hypersonic velocity]], [[Open-mindedness]], [[Scale of the universe]], [[Intelligence sharing]], [[Anthropomorphism]], [[Stigma]], [[AATIP]], [[Pale blue dot]], [[Pre-publication review]], [[Classified information]], [[Instantaneous acceleration]], [[UAP]], [[Observables]]
+[[Instantaneous acceleration]], [[Threat assessment]], [[Trans-medium travel]], [[AATIP]], [[Observables]], [[Pale blue dot]], [[Classified information]], [[Military-industrial complex]], [[Hypersonic velocity]], [[Pre-publication review]], [[Scale of the universe]], [[Sensor fusion]], [[UAP]], [[Anthropomorphism]], [[Intelligence sharing]]

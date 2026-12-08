@@ -12,4 +12,4 @@ afleveringen: 1
 - Mensen hebben seks om heel uiteenlopende redenen; het betekenis-niveau (het waarom) is belangrijker dan het wat. De meeste redenen hebben niets met voortplanting te maken. — [[0074 - World Leading Sex Therapist - How To Avoid Having Bad Sex - Kate Moyle]] `35:12`
 
 ## Verwant
-[[Compatibility]], [[Technology distraction]], [[Authenticity]], [[Novelty]], [[Mental health]], [[Routine]], [[Compromise]], [[Independence]], [[Expectations]], [[Adaptation]], [[Sex education]], [[Assumption]], [[Consensual non-monogamy]], [[Health]], [[Asexuality]]
+[[Novelty]], [[Social support]], [[Vaginismus]], [[Health]], [[Trauma]], [[Asexuality]], [[Relationship]], [[Avoidance]], [[Fight-or-flight response]], [[Attachment]], [[Sex education]], [[Expectations]], [[Technology distraction]], [[Quality time]], [[Marriage]]

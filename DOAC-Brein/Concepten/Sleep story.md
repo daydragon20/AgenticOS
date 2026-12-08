@@ -16,4 +16,4 @@ afleveringen: 1
 - Sleep Stories ontstond uit data: elke avond rond 23:00 wereldwijd een piek van mensen die meditaties gebruikten om in slaap te vallen. Een verhaal met 'story slope' (boeiend begin, steeds slaapverwekkender) houdt het brein bezig zodat je wegglijdt; weinig mensen horen het einde. — [[0117 - Calm App Founder From $0 To $2 Billion By Making The World Meditate Micha]] `01:00:44`
 
 ## Verwant
-[[Subscription pricing]], [[Mental health]], [[Sleep]], [[Self-worth]], [[Empathy]], [[Curiosity]], [[Brain]], [[Relationships]], [[Storytelling]], [[Intellectual property]], [[Product-market fit]], [[Social media]], [[Reactivity]], [[Timing]], [[Identity]]
+[[Social support]], [[Psychedelics]], [[Alcohol]], [[Subconscious]], [[Storytelling]], [[Creativity]], [[Nuance]], [[Remote work]], [[Pivot]], [[Avoidance]], [[Emotional regulation]], [[Exercise]], [[Friction]], [[Idea validation]], [[Pain]]

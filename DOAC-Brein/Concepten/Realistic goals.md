@@ -15,4 +15,4 @@ afleveringen: 1
 - Neem realistische stappen: Fogle klom op de Everest voordat hij naar K2 ging, een veel gevaarlijkere berg, en weigerde grote prime-time shows omdat de sprong te groot was. Zijn rolwens als acteur zou hij liever in een klein theater beginnen dan in een Spielberg-film. — [[0081 - Ben Fogle - Overcoming My Lifelong Battle With Self-doubt]] `1:01:04`
 
 ## Verwant
-[[Authenticity]], [[Control]], [[Social comparison]], [[Long-term success]], [[Human connection]], [[Social media]], [[Extrinsic motivation]], [[Online anonymity]], [[Loss of control]], [[Communication]], [[Regret]], [[Advice]], [[Reality TV]], [[Anxiety]], [[Echo chamber]]
+[[Self-fulfilling prophecy]], [[Journey vs destination]], [[Building blocks]], [[Relationship]], [[Fame]], [[Mindfulness]], [[Altruism]], [[Couples therapy]], [[Failure]], [[Panic attack]], [[Risk management]], [[Human connection]], [[Skill]], [[Education system]], [[Urban living]]

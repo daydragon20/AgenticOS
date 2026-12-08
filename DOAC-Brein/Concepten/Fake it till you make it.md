@@ -20,4 +20,4 @@ afleveringen: 1
 - **Kalm doen tot je geest volgt (methode van GSP)**: Loop op wedstrijddag met je hoofd omhoog en je schouders naar achteren. → Glimlach, ook als je het niet voelt. → Wees vriendelijk en ontspannen tegen mensen. → Houd dit de hele dag vol, ook bij de walk-out en in de octagon. — [[0488 - Tom Aspinall The UFC Doesn't Want You To Know This! Jon Jones Wasn't Livi]] `2:05:30`
 
 ## Verwant
-[[OCD]], [[Ambition]], [[Consistency]], [[Sleep]], [[Autism]], [[Self-defense]], [[Injury]], [[Social media]], [[Financial planning]], [[Imposter syndrome]], [[Ego]], [[Parenting]], [[Anxiety]], [[Hypnotherapy]], [[Financial stress]]
+[[Financial planning]], [[Autism]], [[Mental toughness]], [[Martial arts]], [[Ambition]], [[Financial stress]], [[Hypnotherapy]], [[Parenting]], [[Nutrition]], [[Anxiety]], [[Ego]], [[Consistency]], [[Social media]], [[Imposter syndrome]], [[Recovery]]

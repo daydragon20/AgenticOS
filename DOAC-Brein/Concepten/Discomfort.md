@@ -20,4 +20,4 @@ afleveringen: 2
 - Bij identiteitsverandering is het middenstuk ongemakkelijk: je voelt je een bedrieger terwijl oud bewijs nog sterk is. Nieuw bewijs schrijven duurt en moet niet snel of gemakkelijk zijn; veel mensen stoppen te vroeg. — [[0160 - Victimhood & Self-sabotage Is Destroying The World In 2022 Africa Brooke]] `23:56`
 
 ## Verwant
-[[Relationships]], [[Happiness]], [[Authenticity]], [[Gratitude]], [[Control]], [[Philanthropy]], [[Forgiveness]], [[Hedonic adaptation]], [[Social media]], [[Firing]], [[Entrepreneurship]], [[Meditation]], [[Anxiety]], [[Pleasure]], [[Company culture]]
+[[Happiness]], [[Relationships]], [[Hedonic adaptation]], [[Control]], [[Depression]], [[Company culture]], [[Gratitude]], [[Authenticity]], [[Mindfulness]], [[Forgiveness]], [[Meditation]], [[Leadership]], [[Firing]], [[Loneliness]], [[Self-development]]

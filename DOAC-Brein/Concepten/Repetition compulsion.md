@@ -22,4 +22,4 @@ afleveringen: 2
 - Wie niet vraagt waarom hij iets herhaalt, kan herhaald trauma aantrekken, bijvoorbeeld steeds dezelfde mishandelende partner. Door het gevoel van schuld en schaamte te begrijpen kun je dat ontrafelen voor het zich vastzet. — [[0335 - The Childhood Trauma Doctor Your Childhood Trauma Changes The Shape Of Yo]] `1:21:10`
 
 ## Verwant
-[[Marriage age]], [[Defense mechanism]], [[Equality in relationships]], [[Wise compassion]], [[Self-worth]], [[Vulnerability]], [[Emotional maturity]], [[Dating apps]], [[Therapy]], [[Social media]], [[Rumination]], [[Dreams]], [[Paradox of choice]], [[Gender roles]], [[Regret]]
+[[Gender roles]], [[Vulnerability]], [[Dating apps]], [[Equality in relationships]], [[Vitality]], [[Stages of change]], [[Satisficer vs maximizer]], [[Wise compassion]], [[Flexibility]], [[Loneliness]], [[Emotional maturity]], [[Heartbreak]], [[Regret]], [[Self-worth]], [[Emotional generosity]]

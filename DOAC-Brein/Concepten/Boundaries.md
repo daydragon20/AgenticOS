@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 42
+afleveringen: 43
 ---
 # Boundaries
 
-*Komt voor in 42 aflevering(en).*
+*Komt voor in 43 aflevering(en).*
 
 ## Hoe gasten het zien
 - Mensen vroeg en direct corrigeren in plaats van ze te laten escaleren tot een uitbarsting. — [[0080 - Professor Green - How To Overcome Life’s Hardest Challenges & Find A Purp]]
@@ -39,6 +39,7 @@ afleveringen: 42
 - Grenzen beginnen bij wat je zelf deelt; wie alles vertelt nodigt advies en bemoeienis uit. — [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]]
 - Een duidelijk nee zeggen in plaats van 'misschien' bespaart emotionele energie. — [[0452 - The Speaking Coach The One Word All Liars Use! Stop Saying This Word, It']]
 - Grenzen stellen oefen je; neem bedenktijd voor je antwoordt en besef dat jouw nee zelden andermans leven verandert. — [[0466 - Former First Lady (Michelle Obama) This Is A Scam! People Were Running Fr]]
+- Een minimumstandaard voor wie in je leven mag zijn, ook familie; wie die niet haalt, kun je loslaten. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]]
 - Expliciete regels en grenzen verlagen het egoïstische gedrag van mensen met donkere trekken en maken handhaving mogelijk. — [[0613 - Can You Spot A Psychopath In 5 Seconds The Science Of Dark Personalities]]
 
 ## Advies
@@ -117,6 +118,10 @@ afleveringen: 42
 - **Stel de toon aan het begin van werkrelaties.** — Wie zich overmatig aanpast wordt een deurmat. — [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]] `1:12:46`
 - **Zeg nee met een duidelijk 'nee' voorop, dan dankbaarheid en vriendelijkheid, en zonder reden.** — Het 'maar' wist alles wat voor kwam; een reden dwingt tot rechtvaardigen en laat angst opkomen. — [[0452 - The Speaking Coach The One Word All Liars Use! Stop Saying This Word, It']] `1:56:23`
 - **Neem bedenktijd voordat je op een verzoek antwoordt.** — Pleasers geven te snel antwoord; een nee verandert zelden andermans leven. — [[0466 - Former First Lady (Michelle Obama) This Is A Scam! People Were Running Fr]] `01:24:44`
+- **Geef geen ongevraagd advies.** — Mensen luisteren niet als ze het niet willen horen en je put jezelf uit. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `12:25`
+- **Wees selectief in wie je probeert te redden en mijd chaotische omgevingen.** — Een drenkeling trekt je onder; je blootstelling verhoogt je risico. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `2:01:08`
+- **Loop met overtuiging en wees geen makkelijk doelwit.** — Roofdieren kiezen wie makkelijk lijkt. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `2:07:50`
+- **Stel een minimumstandaard voor iedereen, ook familie.** — Genen zijn geen reden om slecht behandeld te worden. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `2:14:02`
 - **Leg grenzen en regels expliciet vast.** — Expliciete regels verlagen egoïstisch gedrag en geven je iets in handen om op te handhaven, hoewel ze regelbreuk niet garanderen voorkomen. — [[0613 - Can You Spot A Psychopath In 5 Seconds The Science Of Dark Personalities]] `1:16:50`
 - **Houd je grenzen vast en wees assertief.** — Mensen met psychopathische trekken kiezen vaak minder assertieve doelwitten. — [[0613 - Can You Spot A Psychopath In 5 Seconds The Science Of Dark Personalities]] `1:19:58`
 - **Wees niet te snel met 'weg met die mensen'; leer ze managen.** — Een aanzienlijke minderheid heeft verhoogde trekken en ze zijn soms nuttig of niet te vermijden. — [[0613 - Can You Spot A Psychopath In 5 Seconds The Science Of Dark Personalities]] `1:29:20`
@@ -218,6 +223,13 @@ afleveringen: 42
 - Michelle ging niet naar Trumps inauguratie als daad van zelfbeschikking: na een leven vol afvinken en 'high road' vroeg ze zich af wat ze zelf wilde en gaf zichzelf toestemming. — [[0466 - Former First Lady (Michelle Obama) This Is A Scam! People Were Running Fr]] `01:20:32`
 - Grenzen stellen is een vaardigheid die decennia oefening vraagt. Een tip: zeg niet meteen ja, vraag bedenktijd. Mensen die pleasen willen direct antwoorden, maar je hoeft dat niet. — [[0466 - Former First Lady (Michelle Obama) This Is A Scam! People Were Running Fr]] `01:24:12`
 - Je nee verandert zelden andermans leven: mensen zijn teleurgesteld en vinden dan iemand anders. De wereld draait door. — [[0466 - Former First Lady (Michelle Obama) This Is A Scam! People Were Running Fr]] `01:25:16`
+- Het is aanmatigend en vaak contraproductief om een ander te willen veranderen, zeker als die duidelijk zegt dat niet te willen; hoe harder je duwt, hoe boller de ander wordt. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `26:54`
+- Wie omringd is door onzekere mensen neemt dat over; wie de zelfverzekerdste in de kamer is, moet zich afvragen of dat wel goed is. Je wilt omgeven zijn door mensen van wie je leert. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `52:47`
+- Mensen met lage energie (klagers, drama) trekken je makkelijker naar beneden dan jij hen naar boven; wees selectief wie je probeert te redden, want in paniek trekt een drenkeling je onder. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `2:00:05`
+- Je hebt verantwoordelijkheid voor welke omgeving en relaties je kiest; als hetzelfde patroon steeds terugkeert, kijk wat jij toeliet. Vertrouwen moet je verdienen over tijd. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `2:01:38`
+- Roofdieren kiezen makkelijke doelen (kinderen, ouderen, zachte mensen) en mijden wie terugvecht; ze zijn zelden de enge figuren uit films. Uitstraling van weerbaarheid beschermt. ⚠️ — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `2:07:50`
+- Je kunt van je familie houden zonder hen te mogen; ook familie moet aan een minimumnorm voldoen. Bartlett: zero tolerance voor schreeuwen, omdat hij in een huis opgroeide waar dat de achtergrond was. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `2:14:02`
+- Een grens die langzaam wordt opgerekt werkt als de schoenen die steeds dichter bij het bed komen: kleine schendingen kunnen een misbruiker normaliseren; let op gedrag en test herhaling. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `2:18:09`
 - Dominantie, ongeduld en weinig interesse in jou in een date zijn kleine voortekens: onderbreken maar niet willen worden onderbroken, grenzen negeren, vreemd kalm, alles beter weten, impulsieve antwoorden, hard of wreed, intens oogcontact, geen schaamte of schuld, alleen over zichzelf praten, plezier in andermans moeite. — [[0613 - Can You Spot A Psychopath In 5 Seconds The Science Of Dark Personalities]] `1:11:04`
 - Expliciete regels verlagen egoïstisch gedrag, bijvoorbeeld bij bonusverdeling in organisaties met eerlijkheidscodes; en wie niet assertief is, wordt eerder het doelwit ('de zwakste van de kudde'). — [[0613 - Can You Spot A Psychopath In 5 Seconds The Science Of Dark Personalities]] `1:19:27`
 - Selfless helper: eigenwaarde zit in helpen (leraren, verpleegkundigen); moeite met nee zeggen en grenzen, compassiemoeheid, trekt 'takers' en high-conflict personen aan (Bill Eddy: ongeveer 10% van de bevolking). Geef hen de boodschap dat geven ook jou iets oplevert. ⚠️ — [[0614 - Vanessa Van Edwards The Conversation Habit That Makes Smart People Unlika]] `1:46:23`
@@ -236,4 +248,4 @@ afleveringen: 42
 - **Zeven regels voor omgang met donkere persoonlijkheden**: Leg duidelijke grenzen vast en maak regels expliciet → Geef hen geen macht over anderen → Zoek win-wins en gebruik wat hen motiveert (geld, status) → Gebruik de wortel (beloning), niet de stok (straf) → Benadruk jullie gemeenschappelijke identiteit voor feedback → Word detective: zoek ontbrekende verifieerbare details, vooral denkinspanning → Vermijd face-to-face onderhandelen, kies tekst — [[0613 - Can You Spot A Psychopath In 5 Seconds The Science Of Dark Personalities]] `1:16:17`
 
 ## Verwant
-[[Parenting]], [[Authenticity]], [[Therapy]], [[Resilience]], [[Communication]], [[Anxiety]], [[Trauma]], [[Relationships]], [[Grief]], [[Leadership]], [[Vulnerability]], [[Purpose]], [[Social media]], [[Creativity]], [[Career]]
+[[Parenting]], [[Authenticity]], [[Therapy]], [[Resilience]], [[Communication]], [[Relationships]], [[Trauma]], [[Leadership]], [[Anxiety]], [[Grief]], [[Vulnerability]], [[Purpose]], [[Social media]], [[Career]], [[Empathy]]

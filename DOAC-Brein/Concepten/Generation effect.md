@@ -19,4 +19,4 @@ afleveringen: 1
 - **Beter onthouden**: Herlees wat belangrijk is → Koppel het aan iets dat je al weet → Overhoor jezelf of gok het antwoord voor je het opzoekt → Laat het gespreid terugkomen (spaced repetition) → Pas het zo snel mogelijk toe — [[0381 - David Epstein 10,000 Hours Is A Lie! The Morning Habit That’s Secretly Ru]] `38:15`
 
 ## Verwant
-[[Grit]], [[Psychological safety]], [[Desirable difficulties]], [[Interleaving]], [[Prioritization]], [[Sleep]], [[Habit formation]], [[Sampling period]], [[Zeigarnik effect]], [[Relative age effect]], [[ADHD]], [[Spaced repetition]], [[Product-market fit]], [[Range]], [[Semantic network]]
+[[Desirable difficulties]], [[Zeigarnik effect]], [[Task switching]], [[Match quality]], [[Creativity]], [[Forecasting]], [[Lifelong learning]], [[Self-regulated learning]], [[Constraints]], [[Hot streak]], [[Einstellung effect]], [[Hypercorrection effect]], [[ADHD]], [[Prioritization]], [[Range]]

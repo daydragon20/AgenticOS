@@ -17,4 +17,4 @@ afleveringen: 1
 - Disagreeable givers (ruw maar uit zorg) stimuleren innovatie. Leiders hebben naast een steunnetwerk een challenge network nodig van betrouwbare critici die blinde vlekken laten zien; macht maakt het moeilijker om de waarheid te horen. — [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]] `1:03:44`
 
 ## Verwant
-[[Delayed gratification]], [[Tempered radical]], [[Psychological safety]], [[Scientific thinking]], [[Procrastination]], [[Risk taking]], [[Idea promotion]], [[Habit formation]], [[Feedback vs advice]], [[Impostor syndrome]], [[Communication]], [[Regret]], [[Child prodigy]], [[Givers and takers]], [[Cognitive entrenchment]]
+[[Risk taking]], [[Execution]], [[Challenge network]], [[Brainwriting]], [[Procrastination]], [[Birth order]], [[Givers and takers]], [[Learned industriousness]], [[Regret]], [[Idea promotion]], [[Growth mindset]], [[Habit formation]], [[Psychological safety]], [[Child prodigy]], [[Communication]]

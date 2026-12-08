@@ -16,4 +16,4 @@ afleveringen: 1
 - Grote teen: ruim 40-45 graden strekking is nodig bij lopen. Bij minder wordt er gecompenseerd (kortere pas, geen heupextensie), en bobbels bovenop de teen wijzen op artrose (hallux limitus/rigidus). — [[0476 - Your Toes Can Predict If You'll Die Early And Heres's How To Fix Your Pla]] `48:50`
 
 ## Verwant
-[[Overstriding]], [[Fall prevention]], [[Orthotics]], [[Walking]], [[Soleus]], [[Plyometrics]], [[Bunion]], [[Proprioception]], [[Micro walk]], [[Depression]], [[Kinetic chain]], [[Toe box]], [[Zero drop]], [[Cushioning]], [[Gait]]
+[[Step count]], [[Micro walk]], [[Depression]], [[Zero drop]], [[Soleus]], [[Cushioning]], [[Progressive overload]], [[Proprioception]], [[Orthotics]], [[Foot strength]], [[Morton's neuroma]], [[Walking]], [[Plyometrics]], [[Dementia]], [[Plantar fasciitis]]

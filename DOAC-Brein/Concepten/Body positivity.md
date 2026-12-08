@@ -14,4 +14,4 @@ afleveringen: 2
 - Gezondheid bij vele maten is mogelijk, maar niet bij elke maat. Obesitas moet eerlijk besproken worden zonder stigma of verwijt, want schaamte helpt niemand veranderen. — [[0218 - The Weight Loss Scientist You've Been LIED To About Calories, Dieting & L]] `1:39:19`
 
 ## Verwant
-[[BMI]], [[Alkaline diet]], [[Gluten intolerance]], [[MC4R]], [[Safe fat carrying capacity]], [[Muscle mass]], [[Fiber]], [[Calorie]], [[Food environment]], [[Fruit juice]], [[Veganism]], [[Orthorexia]], [[Intermittent fasting]], [[Added sugar]], [[Genetics]]
+[[Resistance training]], [[Fruit juice]], [[MC4R]], [[Food environment]], [[Muscle mass]], [[Protein]], [[Added sugar]], [[Weight stigma]], [[Caloric availability]], [[Veganism]], [[Obesity]], [[Metabolism]], [[Leptin]], [[Alkaline diet]], [[BMI]]

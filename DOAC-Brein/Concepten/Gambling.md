@@ -18,4 +18,4 @@ afleveringen: 3
 - Gokken en crypto-speculatie zijn mannelijk gedomineerd door druk om kostwinner te zijn, sociaal isolement en dopamine/adrenaline; sommige slachtoffers plegen zelfmoord na grote verliezen in een bear market. ⚠️ — [[0401 - The Investing & Crypto Expert We Only Have 6 Years Until Everything Chang]] `1:37:56`
 
 ## Verwant
-[[Resilience]], [[Masculinity]], [[Dopamine]], [[Apraxia of speech]], [[Marriage]], [[Career change]], [[Work ethic]], [[Rehabilitation]], [[Impostor syndrome]], [[Racism]], [[Vulnerability]], [[Domestic violence]], [[Luck]], [[Hypothyroidism]], [[Grief]]
+[[Resilience]], [[Dopamine]], [[Masculinity]], [[Anxiety]], [[Marriage]], [[Work ethic]], [[Grief]], [[Vulnerability]], [[Impostor syndrome]], [[Luck]], [[Apraxia of speech]], [[Career change]], [[Hypothyroidism]], [[Rehabilitation]], [[Domestic violence]]

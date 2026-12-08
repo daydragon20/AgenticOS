@@ -20,4 +20,4 @@ afleveringen: 1
 - Volgens Kisin is wokeness een nieuwe vorm van marxisme: omdat westerse arbeiders niet in opstand kwamen, werd 'klasse' vervangen door ras, sekse en geaardheid als de lijn van onderdrukking, verspreid via universiteiten sinds de jaren zestig. Sterk betwist en zijn eigen lezing. ⚠️ — [[0387 - The Anti-Woke Expert “USA & UK Are Brainwashed!”]] `42:00`
 
 ## Verwant
-[[Freedom of reach]], [[Tradeoff denialism]], [[Western civilization]], [[Tribalism]], [[Disinformation]], [[National debt]], [[Responsibility]], [[Political correctness]], [[Social media]], [[Religion]], [[Capitalism]], [[Nuclear power]], [[Parenting]], [[Intersectionality]], [[Trade-off]]
+[[Ideology]], [[Responsibility]], [[Nuclear power]], [[Climate change]], [[Western civilization]], [[Stereotype threat]], [[Perception]], [[Tradeoff denialism]], [[Loneliness]], [[National debt]], [[Marxism]], [[Political correctness]], [[Parenting]], [[Trade-off]], [[Social media]]

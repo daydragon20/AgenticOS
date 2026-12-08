@@ -16,4 +16,4 @@ afleveringen: 1
 - Zorgen maken over iets dat nog niet gebeurd is, en mooie momenten niet kunnen vieren omdat je aan mislukking denkt (foreboding joy), kost veel energie. Dat kun je omdraaien door kansen positief te zien. — [[0068 - How To Chase Your Dreams Without Fear Holding You Back with Fran Millar]] `1:07:22`
 
 ## Verwant
-[[Milgram experiment]], [[Compassionate ruthlessness]], [[Authenticity]], [[Retail]], [[Compassionate honesty]], [[Disagree and commit]], [[Comfort zone]], [[Identity]], [[Winning behaviours]], [[Career change]], [[Chimp model]], [[Emotional regulation]], [[Doping]], [[Mortality]], [[Anxiety]]
+[[Quitting]], [[Compassionate honesty]], [[Comfort zone]], [[Career change]], [[Compassionate ruthlessness]], [[Social connection]], [[Emotional regulation]], [[Authenticity]], [[Onboarding]], [[Work-life balance]], [[Self-trust]], [[Anxiety]], [[Identity]], [[Mortality]], [[Winning behaviours]]

@@ -32,4 +32,4 @@ afleveringen: 2
 - **Je levenstaak zoeken**: Voel urgentie: besef dat je over vijf jaar echt vast zit als je zo doorgaat → Besteed minder aandacht aan wat anderen zeggen en doen → Graaf in je vroegste fascinaties (2-5 jaar) en ook in wat je haat → Reverse-engineer succesvolle mensen om hun lijn te zien → Probeer verschillende dingen als avontuur binnen de algemene richting → Bouw echte vaardigheden en blijf bij één ding — [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]] `05:42`
 
 ## Verwant
-[[Gratitude]], [[Vulnerability]], [[Power]], [[Self-control]], [[Mastery]], [[Human nature]], [[Narcissism]], [[Creativity]], [[Learning by doing]], [[Resilience]], [[Body language]], [[Confidence]], [[Strategic thinking]], [[Deep observation]], [[Dating]]
+[[Creativity]], [[Vulnerability]], [[Gratitude]], [[Self-control]], [[Human nature]], [[Body language]], [[Narcissism]], [[Confidence]], [[Power]], [[Mastery]], [[Resilience]], [[Learning by doing]], [[Attachment style]], [[Impression management]], [[Acceptance]]

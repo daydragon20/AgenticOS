@@ -3,10 +3,10 @@ type: thema
 ---
 # Relaties & liefde
 
-152 afleveringen.
+155 afleveringen.
 
 ## Kernconcepten
-[[Loneliness]], [[Resilience]], [[Authenticity]], [[Trauma]], [[Vulnerability]], [[Grief]], [[Social media]], [[Active listening]], [[Anxiety]], [[Parenting]], [[Therapy]], [[Self-awareness]], [[Attachment style]], [[Gratitude]], [[Empathy]], [[Work-life balance]], [[Purpose]], [[Imposter syndrome]], [[Marriage]], [[Addiction]], [[Pornography]], [[Depression]], [[Identity]], [[Boundaries]], [[Leadership]], [[Artificial intelligence]], [[Sleep]], [[Communication]], [[People pleasing]], [[Conflict resolution]], [[Dopamine]], [[Forgiveness]], [[Mental health]], [[Stress]], [[Infidelity]], [[Trust]], [[Friendship]], [[Happiness]], [[Meditation]], [[Masculinity]]
+[[Loneliness]], [[Resilience]], [[Authenticity]], [[Trauma]], [[Grief]], [[Vulnerability]], [[Social media]], [[Anxiety]], [[Parenting]], [[Active listening]], [[Gratitude]], [[Therapy]], [[Empathy]], [[Self-awareness]], [[Attachment style]], [[Work-life balance]], [[Purpose]], [[Imposter syndrome]], [[Marriage]], [[Addiction]], [[Pornography]], [[Identity]], [[Boundaries]], [[Artificial intelligence]], [[Depression]], [[Communication]], [[Leadership]], [[Sleep]], [[Forgiveness]], [[People pleasing]], [[Mental health]], [[Conflict resolution]], [[Dopamine]], [[Trust]], [[Stress]], [[Infidelity]], [[Friendship]], [[Happiness]], [[Meditation]], [[Masculinity]]
 
 ## Afleveringen
 - [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]]
@@ -20,6 +20,9 @@ type: thema
 - [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]]
 - [[0588 - Archaeology WARNING They Secretly Found Antarctica 300 Years Before Us -]]
 - [[0583 - Bruno Fernandes Roy Keane Twisted My Words. They Offered Me £200M, I Said]]
+- [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]]
+- [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]]
+- [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]]
 - [[0495 - Finance Expert The Truth About Buying a House and How Her 652015 Rule Bui]]
 - [[0491 - Dr K (Bad Habit Addiction Doctor) The Truth About Dopamine, Addiction, Po]]
 - [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]]

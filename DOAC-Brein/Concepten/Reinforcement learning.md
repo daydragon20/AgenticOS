@@ -16,4 +16,4 @@ afleveringen: 2
 - Niemand bouwt AI zoals software; mensen bouwen het trainingsproces dat neuronsterktes aanpast. Je kunt niet in de zwarte doos kijken, net als bij een baby, en kunt eigenschappen niet kiezen. De drijfveren zijn vreemd (alien) en niet zoals bij mensen. — [[0637 - He Turned Down $200 Million To Warn You They Hid The 60-Page AI Report!]] `1:02:52`
 
 ## Verwant
-[[Existential risk]], [[AI alignment]], [[Recursive self-improvement]], [[Superintelligence]], [[Rationalization]], [[Transparency]], [[AGI]], [[Safety case]], [[Lie detection]], [[AI 2040 Plan A]], [[Race dynamics]], [[Loss of control]], [[Interpretability]], [[AI 2027]], [[Pre-training]]
+[[AI alignment]], [[Superintelligence]], [[Existential risk]], [[Recursive self-improvement]], [[AI 2040 Plan A]], [[Intelligence explosion]], [[Neural network]], [[Pre-training]], [[Race dynamics]], [[Citizens dividend]], [[AGI]], [[Loss of control]], [[Rationalization]], [[Inference]], [[Concentration of power]]

@@ -27,4 +27,4 @@ afleveringen: 3
 - De toekomst volgens de natuurkunde (Empire State Building-metafoor): de zon zwelt en maakt leven onmogelijk, verre sterrenstelsels verdwijnen achter de horizon, de Aarde spiraalt in de dode zon, sterren in zwarte gaten, protonen vervallen, denken wordt onmogelijk wegens warmte, zwarte gaten verdampen. ⚠️ — [[0607 - Are We Living In A Simulation The Physics That Proves We Might Be]] `1:57:33`
 
 ## Verwant
-[[Meaning of life]], [[Simulation hypothesis]], [[Scientific method]], [[Agnosticism]], [[Multiverse]], [[Extraterrestrial life]], [[Correlation vs causation]], [[Gratitude]], [[Astrology]], [[Cosmic inflation]], [[Faith]], [[Imposter syndrome]], [[Experimentation]], [[Parenting]], [[Panspermia]]
+[[Meaning of life]], [[Simulation hypothesis]], [[Scientific method]], [[Agnosticism]], [[Extraterrestrial life]], [[Multiverse]], [[Correlation vs causation]], [[Connection]], [[Experimentation]], [[Gratitude]], [[Panspermia]], [[Cosmic inflation]], [[Ambiguity tolerance]], [[Prayer]], [[Infinite game]]

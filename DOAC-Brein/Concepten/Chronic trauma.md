@@ -14,4 +14,4 @@ afleveringen: 1
 - Otherness is een verschil op een slechte manier: je ziet jezelf als minder of staat niet op gelijke voet, met isolatie en minder veiligheid als gevolg. Subtiele vooroordelen en pesten laten sporen na in de hersenbiologie. — [[0335 - The Childhood Trauma Doctor Your Childhood Trauma Changes The Shape Of Yo]] `30:45`
 
 ## Verwant
-[[Addiction]], [[Vicarious trauma]], [[Inflammation]], [[Sleep]], [[Curiosity]], [[Intergenerational trauma]], [[Limbic system]], [[Amygdala]], [[Acute trauma]], [[Trauma]], [[Multiple hit hypothesis]], [[Shame]], [[Repetition compulsion]], [[Self-talk]], [[Biological age]]
+[[Vicarious trauma]], [[Post-trauma syndrome]], [[Trauma]], [[Epigenetics]], [[Neuroplasticity]], [[Victimhood]], [[Repetition compulsion]], [[Otherness]], [[Acute trauma]], [[Curiosity]], [[Amygdala]], [[Inflammation]], [[Intergenerational trauma]], [[Self-talk]], [[Opioid]]

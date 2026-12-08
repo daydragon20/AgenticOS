@@ -19,4 +19,4 @@ afleveringen: 1
 - Een bijkomend nadeel van quotabeleid: als iemand uit een diverse achtergrond slaagt, stelt het zijn of haar verdiensten ter discussie. — [[0431 - EMERGENCY DEBATE What Trump’s Return Really Means for America & The Real]] `46:16`
 
 ## Verwant
-[[Identity politics]], [[Young men]], [[Bots]], [[Energy]], [[Net zero]], [[Social media]], [[Entrepreneurship]], [[Age verification]], [[Communication]], [[Inequality]], [[Parenting]], [[Education]], [[Echo chamber]], [[Artificial intelligence]], [[Surplus value]]
+[[Echo chamber]], [[Inflation]], [[Net zero]], [[Education]], [[Age verification]], [[Young men]], [[Surplus value]], [[Bots]], [[Society]], [[Loneliness]], [[Parenting]], [[Energy]], [[Section 230]], [[Social media]], [[Masculinity]]

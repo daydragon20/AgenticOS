@@ -1,16 +1,17 @@
 ---
 type: concept
-afleveringen: 4
+afleveringen: 5
 ---
 # Hypertrophy
 
-*Komt voor in 4 aflevering(en).*
+*Komt voor in 5 aflevering(en).*
 
 ## Hoe gasten het zien
 - Spiergroei wordt gedreven door mechanische spanning, bij voorkeur harde sets dicht bij falen, en meer volume geeft meer groei. — [[0333 - The Calories Expert Health Experts Are Wrong About Calories! The Surprisi]]
 - Spiergroei; de wetenschappelijke term voor spiermassa opbouwen. — [[0384 - The Muscle Building Expert “Creatine Loading Is a Waste Of Time!”, They’r]]
 - Spiergroei; Lyon adviseert 10 tot 20 sets per spiergroep per week. — [[0388 - The Anti-Obesity Doctor If You Don't Exercise, This Is What's Happening T]]
 - Spiergroei vraagt een prikkel boven wat het lichaam nu aankan; ook buikspieren groeien als elke andere spier. — [[0470 - The Truth About Creatine, Belly Fat, and Getting Shredded! Jeff Cavaliere]]
+- Spiergroei door progressieve krachttraining met voldoende eiwit en calorieen. — [[0505 - Fat Burning Expert The Real Reason You Can’t Lose Weight! PCOS, Menopause]]
 
 ## Advies
 - **Train harde sets dicht bij falen, binnen ongeveer een paar herhalingen.** — Mechanische spanning is cumulatief; intensiteit is de medicijn, harde sets zijn de dosering. — [[0333 - The Calories Expert Health Experts Are Wrong About Calories! The Surprisi]] `2:14:48`
@@ -19,6 +20,7 @@ afleveringen: 4
 - **Let op goede techniek: beweeg zo dat de doelspier het werk doet, houd herhalingen consistent en gebruik volledige bewegingsuitslag.** — Anders train je andere spieren of krijg je weinig stimulus. — [[0384 - The Muscle Building Expert “Creatine Loading Is a Waste Of Time!”, They’r]] `43:53`
 - **Doe minstens 3 dagen per week weerstandstraining, ongeacht leeftijd.** — Spier is het orgaan van levensduur; de richtlijn van 2 dagen houdt je mobiel maar beheerst veroudering niet. — [[0388 - The Anti-Obesity Doctor If You Don't Exercise, This Is What's Happening T]] `44:06`
 - **Gebruik krachttraining met als doel spieropbouw, vooral na je 50e.** — Vertraagt het verlies van 8-10% kracht per decennium en beperkt valrisico. — [[0470 - The Truth About Creatine, Belly Fat, and Getting Shredded! Jeff Cavaliere]] `45:40`
+- **Verdeel de wekelijkse sets per spiergroep over minstens twee dagen.** — Productiever dan alles in een keer. — [[0505 - Fat Burning Expert The Real Reason You Can’t Lose Weight! PCOS, Menopause]] `1:58:29`
 
 ## Inzichten
 - Spiergroei wordt gedreven door mechanische spanning, die cumulatief is. Intensiteit is de medicijn en het aantal harde sets (dicht bij falen) is de dosering. Beginners groeien op weinig; naarmate je vordert voeg je gewicht, herhalingen en daarna sets toe. — [[0333 - The Calories Expert Health Experts Are Wrong About Calories! The Surprisi]] `2:13:15`
@@ -33,6 +35,10 @@ afleveringen: 4
 - Je verliest na 50 tot 8-10% kracht per decennium; krachttraining met als doel spier opbouwen vertraagt dat sterk. — [[0470 - The Truth About Creatine, Belly Fat, and Getting Shredded! Jeff Cavaliere]] `45:40`
 - Train lang of train hard, niet beide. Ruil herhalingen voor intensiteit, vooral op latere leeftijd, om gewrichtsslijtage ('banden afslijten') te beperken. Vijf tot dertig herhalingen dicht bij falen stimuleren groei. — [[0470 - The Truth About Creatine, Belly Fat, and Getting Shredded! Jeff Cavaliere]] `1:14:10`
 - Creatine geeft meer werk per training door constante energie en trekt water in de spiercel (osmotisch), wat een gehydrateerde cel laat groeien. Het is geen steroïde: andere mechanisme (steroïden veranderen genexpressie, vergelijking iPad naar MacBook), andere grootte, andere legaliteit. — [[0470 - The Truth About Creatine, Belly Fat, and Getting Shredded! Jeff Cavaliere]] `1:56:14`
+- De beste studie tot nu toe vergeleek drie met vijf eiwitmaaltijden bij getrainde proefpersonen met circa 2,2 g per kg per dag en vond geen verschil in spiergroei of kracht. Eerder onderzoek (Yasuda, 2 vs 3 maaltijden bij 1,3 g/kg) was zwakker omdat het totaal te laag was. — [[0505 - Fat Burning Expert The Real Reason You Can’t Lose Weight! PCOS, Menopause]] `07:16`
+- Voor maximale spieradaptatie bij krachttraining ligt de ondergrens op 1,6 g per kg lichaamsgewicht (0,7 g per pond); wie de grenzen opzoekt kan tot 2,2 g per kg gaan. — [[0505 - Fat Burning Expert The Real Reason You Can’t Lose Weight! PCOS, Menopause]] `08:19`
+- Krachtwinst op keto is vergelijkbaar met koolhydraatrijk als eiwit en calorieen gelijk zijn, maar spiergrootte en spierbehoud zijn meestal iets beter bij hoge koolhydraten door extra spierglycogeen en water (3 g water per g glycogeen). — [[0505 - Fat Burning Expert The Real Reason You Can’t Lose Weight! PCOS, Menopause]] `1:26:58`
+- Spiersets zijn verdeeld over meerdere dagen productiever dan allemaal in een sessie (bijvoorbeeld 9-10 sets per spiergroep over minstens twee dagen). — [[0505 - Fat Burning Expert The Real Reason You Can’t Lose Weight! PCOS, Menopause]] `1:58:29`
 
 ## Protocollen
 - **Progressief spiergroei-schema**: Train harde sets dicht bij falen → Voeg bij stilstand eerst herhalingen toe met hetzelfde gewicht → Daarna extra sets toevoegen voor meer volume → Kies machines of vrije gewichten naar wat pijnvrij is — [[0333 - The Calories Expert Health Experts Are Wrong About Calories! The Surprisi]] `2:15:51`
@@ -40,4 +46,4 @@ afleveringen: 4
 - **Spiertraining voor hypertrofie**: Minimaal 3 dagen per week → 10 tot 20 sets per spiergroep per week → Kies full body, boven/onder of push/pull → Gebruik compound-oefeningen (squat, deadlift) of bands, lichaamsgewicht — [[0388 - The Anti-Obesity Doctor If You Don't Exercise, This Is What's Happening T]] `45:39`
 
 ## Verwant
-[[Progressive overload]], [[Creatine]], [[Resistance training]], [[Discipline]], [[Sarcopenia]], [[Protein]], [[Sleep]], [[Calorie deficit]], [[Intermittent fasting]], [[Trauma]], [[Motivation]], [[Caffeine]], [[Training frequency]], [[Longevity]], [[Training volume]]
+[[Resistance training]], [[Creatine]], [[Protein]], [[Sarcopenia]], [[Progressive overload]], [[Discipline]], [[Intermittent fasting]], [[Calorie deficit]], [[Visceral fat]], [[Trauma]], [[Metabolic adaptation]], [[NEAT]], [[GLP-1 agonist]], [[Sleep]], [[Motivation]]

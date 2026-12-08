@@ -21,4 +21,4 @@ afleveringen: 2
 - Kanaliseer schaduwenergie productief: Greene gebruikt zijn competitiviteit voor zijn boeken, ambitie voor winnen en boosheid over onrecht voor actie in plaats van klagen. — [[0334 - The Manipulation Expert You're Being Manipulated!, Use Jealousy To Manipu]] `14:40`
 
 ## Verwant
-[[Self-awareness]], [[Incentive compensation]], [[Mental health]], [[Focus]], [[Negative selling]], [[Emotional connection]], [[Vulnerability]], [[Feedback culture]], [[Therapy]], [[Relationships]], [[Internal promotion]], [[Firing]], [[Divorce]], [[Technology in service]], [[Trauma]]
+[[Self-awareness]], [[Joint venture]], [[Negative selling]], [[Vulnerability]], [[Operational leadership]], [[Company culture]], [[Career]], [[Trauma]], [[Incentive compensation]], [[Internal promotion]], [[Delivery]], [[Leadership]], [[Location strategy]], [[Marketing]], [[Long-term thinking]]

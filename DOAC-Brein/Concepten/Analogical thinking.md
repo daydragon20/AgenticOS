@@ -21,4 +21,4 @@ afleveringen: 1
 - **Referentieklasse voor een nieuw probleem**: Verzamel mensen met verschillende achtergronden → Laat iedereen structureel vergelijkbare problemen uit andere gebieden noemen → Bekijk welke analogieen structureel overeenkomen → Blijf een menu aan opties opbouwen en stop niet bij de eerste → Weeg elke optie op kosten en baten — [[0381 - David Epstein 10,000 Hours Is A Lie! The Morning Habit That’s Secretly Ru]] `1:27:16`
 
 ## Verwant
-[[Grit]], [[Psychological safety]], [[Desirable difficulties]], [[Interleaving]], [[Prioritization]], [[Sleep]], [[Generation effect]], [[Habit formation]], [[Sampling period]], [[Zeigarnik effect]], [[Relative age effect]], [[ADHD]], [[Spaced repetition]], [[Product-market fit]], [[Range]]
+[[Desirable difficulties]], [[Zeigarnik effect]], [[Task switching]], [[Generation effect]], [[Match quality]], [[Creativity]], [[Forecasting]], [[Lifelong learning]], [[Self-regulated learning]], [[Constraints]], [[Hot streak]], [[Einstellung effect]], [[Hypercorrection effect]], [[ADHD]], [[Prioritization]]

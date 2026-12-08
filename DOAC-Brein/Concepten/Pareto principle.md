@@ -14,4 +14,4 @@ afleveringen: 2
 - Mo beweert dat 80% van wat je op werk doet, bedoeld is om te laten zien dat je er bent; slechts 20% haalt echt de cijfers. Je kunt 100-110% van je target halen met minimale inspanning, eerlijk naar je werkgever. ⚠️ — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `29:12`
 
 ## Verwant
-[[Gratitude]], [[Relationships]], [[Entrepreneurship]], [[Artificial intelligence]], [[Creativity]], [[Color psychology]], [[Action]], [[Grit]], [[Mindset]], [[Nature]], [[Recombination]], [[Nine-ending crisis]], [[Availability heuristic]], [[Stuckness]], [[Addiction]]
+[[Creativity]], [[Gratitude]], [[Entrepreneurship]], [[Artificial intelligence]], [[Relationships]], [[Hedonic adaptation]], [[Quitting]], [[Name fluency]], [[Acceptance]], [[Well-being]], [[Social facilitation]], [[Luck]], [[Habit]], [[Experimentation]], [[Meaning]]

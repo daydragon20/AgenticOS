@@ -38,4 +38,4 @@ afleveringen: 5
 - Genieten in het nu is de meest magnetische menselijke eigenschap. — [[0421 - The Leading Body Language & Behaviour Expert Manipulation Tricks The Mili]] `29:10`
 
 ## Verwant
-[[Resilience]], [[Identity]], [[Leadership]], [[Hiring]], [[Trust]], [[Failure]], [[Mental health]], [[Addiction]], [[Toxic masculinity]], [[Vulnerability]], [[Safe space]], [[Football]], [[Self-care]], [[Forgiveness]], [[Conflict resolution]]
+[[Resilience]], [[Leadership]], [[Identity]], [[Trust]], [[Hiring]], [[Failure]], [[Safe space]], [[Technologie & AI]], [[Self-care]], [[Vulnerability]], [[Child sexual abuse]], [[Trauma]], [[Emotional intelligence]], [[Pressure]], [[Relaties & liefde]]

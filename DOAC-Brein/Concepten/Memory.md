@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 7
+afleveringen: 8
 ---
 # Memory
 
-*Komt voor in 7 aflevering(en).*
+*Komt voor in 8 aflevering(en).*
 
 ## Hoe gasten het zien
 - Zijn recall verslechterde door de klappen en leeftijd; hij traint het door zich te dwingen te onthouden en hersenspelletjes. — [[0159 - Chris Eubank Jr. Opens Up About His Grief, Living In His Father’s Shadow]]
@@ -35,10 +35,11 @@ afleveringen: 7
 - In Suzuki's lab verbeterden slecht-getrainde mensen die 2-3 keer per week 45 minuten spinden in stemming, geheugen en aandachtsverschuiving. In een tweede studie gold voor mensen die al twee keer per week sportten: hoe meer ze deden (tot zeven keer), hoe meer hersenverandering. — [[0353 - The Exercise Neuroscientist The Shocking Link Between Exercise And Dement]] `38:29`
 - Slaap doet twee dingen: de hippocampus consolideert de herinneringen van de dag, en hersenvocht spoelt afvalstoffen weg. Zonder genoeg slaap bouwt zich afval op, een gunky brein. — [[0353 - The Exercise Neuroscientist The Shocking Link Between Exercise And Dement]] `45:47`
 - Kennis nieuwe stof beter onthouden begint met herlezen en met koppelen aan wat je al weet (semantisch netwerk): kinderen die weinig van lezen weten maar wel veel van honkbal begrijpen een honkbaltekst beter dan goede lezers zonder honkbalkennis. — [[0381 - David Epstein 10,000 Hours Is A Lie! The Morning Habit That’s Secretly Ru]] `38:15`
+- Sauna verhoogt groeihormoon 2- tot 16-voudig en IGF-2 (gekoppeld aan geheugen en leren in dierstudies). Het kan ook de stressweerbaarheid vergroten, en helpt slaap via groeihormoon en slaapverwekkende cytokines. Patrick repeteert daarom talks in de sauna. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `2:20:55`
 
 ## Protocollen
 - **PIE-methode voor onthouden**: Place: kies een vaste plek of context waar je de informatie opbergt → Imagine: maak er een levendig beeld van → Entwine: verbind beeld en plek aan elkaar — [[0259 - The Brain Coach To The World's Top Leaders & Billionaires! 10 Steps To Ne]] `48:43`
 - **Vier dingen die geheugen laten blijven**: Herhaling → Associatie, bijvoorbeeld memory palace → Nieuwigheid → Emotionele lading — [[0353 - The Exercise Neuroscientist The Shocking Link Between Exercise And Dement]] `28:01`
 
 ## Verwant
-[[Exercise]], [[Gratitude]], [[Happiness]], [[Motivation]], [[Grief]], [[Resilience]], [[Attention]], [[Confidence]], [[Entrepreneurship]], [[Anxiety]], [[Sleep]], [[Creativity]], [[Neuroplasticity]], [[Mental health]], [[Focus]]
+[[Exercise]], [[Neuroplasticity]], [[Gratitude]], [[Aging]], [[Confidence]], [[Grief]], [[Attention]], [[Motivation]], [[Happiness]], [[Resilience]], [[Depression]], [[Anxiety]], [[Entrepreneurship]], [[Creativity]], [[Sleep]]

@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 48
+afleveringen: 49
 ---
 # Burnout
 
-*Komt voor in 48 aflevering(en).*
+*Komt voor in 49 aflevering(en).*
 
 ## Hoe gasten het zien
 - Treedt vooral op bij extrinsieke motivatie of een bedrijf dat niet bij je doel past; bij Dan een maand niet uit bed komen. — [[0055 - Overcoming Depression, Burnout, Anxiety and Insomnia with Dan Murray-Sert]]
@@ -46,6 +46,7 @@ afleveringen: 48
 - Tempo van 5 video's per week met weinig slaap en eigen gezondheid op de tweede plaats. — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]]
 - Veel creators stoppen na het bereiken van een doel; hij overweegt vaak te stoppen maar doet het niet. — [[0441 - MrBeast If You Want To Be Liked, Don't Help People! I Lost Tens Of Millio]]
 - Zijn eigen burnout op 21 was een gecombineerde fysieke en mentale ontploffing na jaren feesten en ontkennen. — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]]
+- Klopp voelde dat hij niet meer de energiegever kon zijn en stopte, in plaats van een jaar pauze te vragen. — [[0521 - Jürgen Klopp Would You Go Back To Manage LFC... The Real Reason I Fell In]]
 - Chronische vermoeidheid en verlies van enthousiasme als teken van energetische uitputting. — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]]
 - Wie alleen buitenwaarts dient raakt uitgeput; innerlijk leven en actie moeten samengaan. — [[0629 - James Talarico America's Corrupt System Is Designed To Keep You Poor!]]
 
@@ -88,6 +89,7 @@ afleveringen: 48
 - **Ken je eigen werklimiet en blijf ongeveer binnen 15 tot 20 procent daarvan.** — Wie veel verder gaat, loopt vast. — [[0380 - Andrew Huberman You Must Control Your Dopamine! The Shocking Truth About]] `1:39:10`
 - **Blijf neutraal na grote successen en celebreer niet elke winst.** — Voorkomt de dip die je gezondheidsplan ontspoort. — [[0388 - The Anti-Obesity Doctor If You Don't Exercise, This Is What's Happening T]] `09:54`
 - **Maak minder content voor meer tijd met je gezin als de balans omslaat.** — Het tempo van vijf video's per week kostte slaap, gezondheid en gezin. — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]] `1:17:05`
+- **Stop wanneer je merkt dat je de energiegever niet meer kunt zijn.** — Een leider moet op topniveau zijn om die rol te verdienen. — [[0521 - Jürgen Klopp Would You Go Back To Manage LFC... The Real Reason I Fell In]] `1:51:38`
 - **Maak er een gewoonte van om innerlijk leven en dienstbaarheid in balans te houden.** — Alleen buitenwaarts dienen leidt tot burn-out, alleen naar binnen kijken tot zelfgerichtheid. — [[0629 - James Talarico America's Corrupt System Is Designed To Keep You Poor!]] `1:26:24`
 
 ## Inzichten
@@ -213,6 +215,9 @@ afleveringen: 48
 - Burnout komt voort uit de drive naar steeds meer; een neutrale mindset (niet te hoog, niet te laag) helpt je fysiologie te managen. — [[0388 - The Anti-Obesity Doctor If You Don't Exercise, This Is What's Happening T]] `08:21`
 - Hij maakte vijf video's per week van 25 minuten, ongeveer 26 uur per video, alles zelf; hij sliep niet, werd een 'raging alcoholic', veel te zwaar en zijn gezin leed eronder. Daarom ging hij minder content maken voor meer gezinstijd. — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]] `1:17:05`
 - Stoppen als creator overweegt hij vaak, maar hij zegt dat hij nooit echt zou stoppen; hij vergelijkt YouTube met kolen in een trein gooien op een loopband die nooit vertraagt. — [[0441 - MrBeast If You Want To Be Liked, Don't Help People! I Lost Tens Of Millio]] `55:34`
+- Hij realiseerde zich pas na zijn vertrek hoe bekend hij was; in de baan los je elke dag de problemen voor je neus op. — [[0521 - Jürgen Klopp Would You Go Back To Manage LFC... The Real Reason I Fell In]] `1:44:52`
+- Hij vertrok omdat hij niet langer de energiegever kon zijn die de baan eist, en je kunt niet aan een club vragen om een jaar pauze; tijdens COVID viel de structuur weg en lag alles op zijn bord. — [[0521 - Jürgen Klopp Would You Go Back To Manage LFC... The Real Reason I Fell In]] `1:51:06`
+- Hij wil niet trainer blijven omdat hij het kan; hij kijkt niet links of rechts en leerde altijd waar hij was. — [[0521 - Jürgen Klopp Would You Go Back To Manage LFC... The Real Reason I Fell In]] `2:19:47`
 - Hoge stress met cashflowproblemen kan leiden tot tijdelijk verlies van motivatie; Steven herkent dat als een chronisch energietekort in plaats van falen. — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]] `1:27:22`
 - Mitochondriale inefficiëntie voelt als vermoeidheid, burnout, verlies van enthousiasme en pessimisme; Picard denkt dat veel depressie een verlies van coherentie is. ⚠️ — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]] `1:45:24`
 - Wie zich alleen op de naaste richt brandt op, wie zich alleen op God richt wordt egocentrisch; innerlijk leven en handelen (gebed en actie) moeten samengaan. — [[0629 - James Talarico America's Corrupt System Is Designed To Keep You Poor!]] `1:26:24`
@@ -223,4 +228,4 @@ afleveringen: 48
 - **Terugkomen uit een burn-out in competitie (Hawk)**: Erken dat je in een richting vastloopt die je niet vol kunt houden → Stap uit de competitieve rol, ook als sponsors zeggen dat het einde betekent → Waardeer het proces van leren en creatief zijn weer → Kom op eigen voorwaarden terug en laat het idee van perfectie los → Neem meer risico's en voer uit op een niveau waar je trots op bent — [[0233 - Tony Hawk The Man With The $1.4 Billion Name! Burnout, Obsession & Regret]] `32:16`
 
 ## Verwant
-[[Resilience]], [[Relationships]], [[Sleep]], [[Entrepreneurship]], [[Loneliness]], [[Purpose]], [[Mental health]], [[Social media]], [[Creativity]], [[Happiness]], [[Authenticity]], [[Leadership]], [[Therapy]], [[Anxiety]], [[Parenting]]
+[[Resilience]], [[Relationships]], [[Social media]], [[Sleep]], [[Entrepreneurship]], [[Purpose]], [[Loneliness]], [[Authenticity]], [[Leadership]], [[Mental health]], [[Creativity]], [[Happiness]], [[Therapy]], [[Anxiety]], [[Work-life balance]]

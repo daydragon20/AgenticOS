@@ -15,4 +15,4 @@ afleveringen: 1
 - Volwassenen mogen eigen keuzes maken en hebben verschillende risicotolerantie; de arts moet de risico's duidelijk uitleggen. Gesprekken over zorg aan het levenseinde voer je als je gezond bent. — [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]] `38:23`
 
 ## Verwant
-[[Homeostasis]], [[Addiction]], [[Marketing claims]], [[Sleep]], [[Empathy]], [[Longevity]], [[Vaping]], [[Social media]], [[Calorie balance]], [[Gut microbiome]], [[Fiber]], [[Animal studies]], [[Genetic testing]], [[Trust in science]], [[Exercise]]
+[[Supplements]], [[Homeostasis]], [[Burden of proof]], [[Shared decision making]], [[Depression]], [[Trauma]], [[Medication side effects]], [[Relationship]], [[Mental health stigma]], [[Loneliness]], [[Gut microbiome]], [[End-of-life care]], [[Evidence-based medicine]], [[Empathy]], [[Ultra-processed food]]

@@ -16,4 +16,4 @@ afleveringen: 1
 - Een Japanse studie bij onvruchtbare mannen vond dat behandelen van een varicocele (aanwezig bij ~15% van mannen en ~40% van de onvruchtbare mannen) zaadkwaliteit meestal verbetert, en dat het onder controle brengen van bijvoorbeeld hoge bloeddruk zaadaantal ongeveer 25% omhoog bracht. — [[0349 - The Fertility Expert Delaying Having Kids Is Impacting Your Future Childr]] `1:17:16`
 
 ## Verwant
-[[Heat exposure]], [[Antioxidants]], [[Endocrine disruptor]], [[Sleep]], [[Male fertility]], [[Testicular cancer]], [[Exercise]], [[Peyronie's disease]], [[Replacement rate]], [[Erectile dysfunction]], [[Alcohol]], [[Sperm count]], [[GLP-1]], [[Microplastics]], [[Prostate cancer]]
+[[Male fertility]], [[Alcohol]], [[Endocrine disruptor]], [[Testosterone]], [[Antioxidants]], [[Erectile dysfunction]], [[Sperm count]], [[Prostate cancer]], [[Obesity]], [[Heat exposure]], [[Paternal age]], [[Microplastics]], [[Peyronie's disease]], [[Pelvic floor]], [[Testosterone replacement therapy]]

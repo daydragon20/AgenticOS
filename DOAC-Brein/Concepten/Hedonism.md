@@ -29,4 +29,4 @@ afleveringen: 1
 - **Stoppen met porno**: Schrijf uitputtend op wat het met je doet → Vraag je af of dat is wat je wilt en wie je wilt zijn → Schrijf op wat je in plaats daarvan wilt → Zoek mensen die je verantwoordelijk houden → Oefen en let op de what-the-hell-gedachte — [[0428 - Jordan B Peterson You Need To Listen To Your Wife! We've Built A Lonely &]] `1:10:01`
 
 ## Verwant
-[[Self-consciousness]], [[Fertility]], [[Humility]], [[Adventure]], [[Religion]], [[Identity]], [[Communication]], [[Individualism]], [[Matthew principle]], [[Faith]], [[Postmodernism]], [[Hypergamy]], [[Marriage]], [[Meaning]], [[Narcissism]]
+[[Matthew principle]], [[Meaning]], [[Truth]], [[Adventure]], [[Cohabitation]], [[Marriage]], [[Hypergamy]], [[Loneliness]], [[Self-consciousness]], [[Individualism]], [[Short-term mating]], [[Humility]], [[Narcissism]], [[Confidence]], [[Postmodernism]]

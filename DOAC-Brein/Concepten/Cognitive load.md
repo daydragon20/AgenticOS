@@ -1,17 +1,27 @@
 ---
 type: concept
-afleveringen: 2
+afleveringen: 4
 ---
 # Cognitive load
 
-*Komt voor in 2 aflevering(en).*
+*Komt voor in 4 aflevering(en).*
 
 ## Hoe gasten het zien
 - Liegen is mentaal zwaar, waardoor mensen stiller of stijver worden. — [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]]
+- De hoeveelheid werk die je brein doet; verminderen kan efficiënt zijn maar vermindert ook training, vergelijkbaar met overstappen van een zwaar naar een licht gewicht. — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]]
+- Je mentale en emotionele capaciteit is als een badkuip die overloopt als je er steeds meer in giet; goede leiders halen dingen eruit zodat ze minder maar beter presteren. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]]
 - Een leugen vergt extra mentale inspanning: details verzinnen, consistent blijven, inschatten wat de ander weet. — [[0613 - Can You Spot A Psychopath In 5 Seconds The Science Of Dark Personalities]]
+
+## Advies
+- **Houd je mentale badkuip licht: schrap beslissingen en verplichtingen.** — Een overvolle cognitieve lading maakt je inefficiënt, gestrest en laat je slechte beslissingen nemen. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `07:45`
 
 ## Inzichten
 - Liegen is zwaar voor het brein: de cognitieve belasting maakt dat het lichaam stilvalt, het vrije vertellen verdwijnt. Let op afwijkingen van iemands normale gedrag, want ieder liegt anders. — [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]] `1:26:14`
+- Het effect van een tool is niet eenduidig: rekenmachines verminderden hersenactiviteit maar maakten mensen nauwkeuriger en productiever. Het risico en voordeel van AI moet worden afgewogen, en lange-termijneffecten zijn pas over 20 jaar bekend. — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]] `10:57`
+- Amen: een perfecte partner die nooit geïrriteerd is vermindert cognitieve belasting, en dat is niet goed voor je brein; het brein rijpt door worstelen, fouten maken en je gedrag aanpassen aan een echte relatie. — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]] `35:19`
+- Veel zoeken naar de oorzaak in het verleden is verspilde energie; soms is er geen duidelijke reden of is iemand gewoon vervelend. Overanalyse brengt vaak meer schade dan inzicht. ⚠️ — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `06:11`
+- Je mentale lading werkt als een badkuip: voeg je steeds meer toe, dan loopt hij over en word je onzorgvuldig, gestrest en neem je slechte beslissingen. Druk zijn is niet productief zijn. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `07:13`
+- Goede leiders halen dingen uit hun bak in plaats van er steeds meer in te doen, zodat ze weinig dingen uitzonderlijk goed doen. Voorbeeld: Obama had dertig dezelfde pakken om een dagelijkse beslissing te schrappen. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `08:15`
 - De meest consistente leugenindicator is weinig of dubbelzinnige informatie, vooral als iemand niet kon voorbereiden; vooraf voorbereide liegers kunnen er tegen die tijd net zo gedetailleerd uitzien als waarheidsvertellers. — [[0613 - Can You Spot A Psychopath In 5 Seconds The Science Of Dark Personalities]] `10:20`
 - Liegen is cognitief zwaarder: je moet details ter plekke verzinnen, jezelf niet tegenspreken, de leugen onthouden en inschatten wat de ander al weet. Liegers hebben ook een hogere cortisolreactiviteit. — [[0613 - Can You Spot A Psychopath In 5 Seconds The Science Of Dark Personalities]] `11:21`
 - Zichtbare denkinspanning (langzaam praten, veel 'eh', fronsen) hangt betrouwbaar samen met liegen, maar kan ook andere oorzaken hebben, dus het is nooit sluitend bewijs. — [[0613 - Can You Spot A Psychopath In 5 Seconds The Science Of Dark Personalities]] `20:14`
@@ -21,4 +31,4 @@ afleveringen: 2
 - **Drie signalen van liegen**: Weinig of dubbelzinnige informatie → Weinig verifieerbare details → Zichtbare cognitieve inspanning (langzaam praten, 'eh', frons) — [[0613 - Can You Spot A Psychopath In 5 Seconds The Science Of Dark Personalities]] `10:20`
 
 ## Verwant
-[[Negotiation]], [[Communication]], [[Parenting]], [[Boundaries]], [[Leadership]], [[Instrumental mindset]], [[Neutrality mindset]], [[Authenticity]], [[Family]], [[Illustrators]], [[Environment]], [[Empathy]], [[Self-focus]], [[Relationships]], [[Paralinguistics]]
+[[Leadership]], [[Boundaries]], [[Communication]], [[Career]], [[Negotiation]], [[Authenticity]], [[Paralinguistics]], [[Self-regulation]], [[Empathy]], [[Body language]], [[Parenting]], [[Confidence]], [[Family]], [[Decision making]], [[Relationships]]

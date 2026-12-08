@@ -18,4 +18,4 @@ afleveringen: 1
 - Elke relatie doorloopt een crisis van de teleurstelling: door een verraad of opgestapelde inconsistenties breekt de fantasie, de ander is dezelfde maar voelt compleet anders aan, en juist de dingen die je aantrokken irriteren het meest. Pas daarna begint de relatie echt, omdat je dan de ander voor het eerst ziet zoals hij of zij is. — [[0379 - The Dating Doctor Start Dating Like It's Your Job!, Dating Apps Are Impac]] `47:20`
 
 ## Verwant
-[[Pornography addiction]], [[Status]], [[Novelty]], [[Addiction]], [[Compromise]], [[Vulnerability]], [[Sublimation]], [[Dating apps]], [[Game of please no]], [[Selection criteria]], [[Forgiveness]], [[Social media]], [[Pickup artistry]], [[Communication]], [[Monogamy]]
+[[Pickup artistry]], [[Novelty]], [[Monogamy]], [[Vulnerability]], [[Acceptance]], [[Pornography addiction]], [[Dating apps]], [[Seduction]], [[Attachment]], [[Forgiveness]], [[Loneliness]], [[Marketing]], [[Functional analysis]], [[Rejection]], [[Selection criteria]]

@@ -54,4 +54,4 @@ afleveringen: 10
 - **Perspectiefoefening bij kritiek**: Merk dat een negatief verhaal of kritiek in je hoofd blijft hangen. → Stel je voor dat alle acht miljard mensen publiek zeggen dat je waardeloos bent. → Vergelijk dat met je ouders verliezen bij een ongeluk. → Concludeer dat het kleiner is en laat het los; doe dit voor het slapengaan en direct na het wakker worden. — [[0207 - Gary Vee’s Emotional Confession About His Success & Family!]] `26:22`
 
 ## Verwant
-[[Resilience]], [[Social media]], [[Parenting]], [[Entrepreneurship]], [[Communication]], [[Anxiety]], [[Happiness]], [[Leadership]], [[Authenticity]], [[Focus]], [[Regret]], [[Motivation]], [[Self-awareness]], [[Self-esteem]], [[Assertiveness]]
+[[Resilience]], [[Social media]], [[Parenting]], [[Leadership]], [[Anxiety]], [[Communication]], [[Entrepreneurship]], [[Happiness]], [[Authenticity]], [[Regret]], [[Focus]], [[Motivation]], [[Self-awareness]], [[Self-esteem]], [[Purpose]]

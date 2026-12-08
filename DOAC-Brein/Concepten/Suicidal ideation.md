@@ -37,4 +37,4 @@ afleveringen: 7
 - Na de zelfmoord van zijn vriendin Jazz ervoer hij een complexe mix van verdriet, boosheid, frustratie en het besef dat hij het geprobeerd heeft. Je kunt jezelf niet de schuld geven: je weet niet wat er achter iemands lagen speelt. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `48:43`
 
 ## Verwant
-[[Depression]], [[Resilience]], [[Authenticity]], [[Social media]], [[Childhood trauma]], [[Parenting]], [[Happiness]], [[Grief]], [[Purpose]], [[Self-worth]], [[Friendship]], [[Addiction]], [[Validation]], [[Marginal gains]], [[Masculinity]]
+[[Depression]], [[Resilience]], [[Authenticity]], [[Social media]], [[Childhood trauma]], [[Purpose]], [[Parenting]], [[Grief]], [[Happiness]], [[Friendship]], [[Self-worth]], [[Role model]], [[Validation]], [[Masculinity]], [[Marginal gains]]

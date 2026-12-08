@@ -27,4 +27,4 @@ afleveringen: 3
 - Wil je dat mensen geloven dat je iets kunt, moet je het doen (de 'backflip'); trading $20 mrd per dag betekent dat 0,01% verkopen de prijs niet verandert. Verkopen is niet de primaire strategie: financier met aandelen zolang die met premie boven de Bitcoin-waarde noteren, verkoop Bitcoin als ze met korting noteren. — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]] `1:30:35`
 
 ## Verwant
-[[Artificial intelligence]], [[Focus]], [[Product-market fit]], [[Parenting]], [[Education]], [[Subjective well-being]], [[Customer retention]], [[Market positioning]], [[Stakes]], [[Unscalable work]], [[Patience]], [[Value equation]], [[Relationship]], [[Incentives]], [[Long-term thinking]]
+[[Artificial intelligence]], [[Parenting]], [[Focus]], [[Product-market fit]], [[Education]], [[Value equation]], [[Incentives]], [[Market positioning]], [[Offer]], [[Persuasion]], [[Relationship]], [[Delegation]], [[Stakes]], [[Mental toughness]], [[Marketing]]

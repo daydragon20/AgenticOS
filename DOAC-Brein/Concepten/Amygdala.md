@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 16
+afleveringen: 17
 ---
 # Amygdala
 
-*Komt voor in 16 aflevering(en).*
+*Komt voor in 17 aflevering(en).*
 
 ## Hoe gasten het zien
 - Het oudste deel van het brein waar de meeste mensen vanuit handelen; meditatie verschuift de nadruk naar de prefrontale cortex. — [[0117 - Calm App Founder From $0 To $2 Billion By Making The World Meditate Micha]]
@@ -17,6 +17,7 @@ afleveringen: 16
 - De rookmelder van het brein; bij trauma overgevoelig, waardoor kleine dingen als bedreiging aanvoelen. — [[0420 - The Body Trauma Expert Medicating Kids Can Harm Brain Development! Eye Mo]]
 - Het oude, primitieve deel van het brein dat stress aanzet; volgens Komisar moet het de eerste één tot drie levensjaren 'offline' blijven. — [[0446 - Child Attachment Expert Hidden Dangers Of Daycare, It Might Be Causing Fu]]
 - Emotioneel en overlevingscentrum; wordt tijdens seksuele stimulatie onderdrukt, waardoor angst tijdelijk verdwijnt. — [[0491 - Dr K (Bad Habit Addiction Doctor) The Truth About Dopamine, Addiction, Po]]
+- Angstcentrum en 'point guard' van het brein dat bij gevoel van controleverlies in dreigingsmodus blijft. — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]]
 
 ## Advies
 - **Stuur geen berichten of e-mails als je gestrest bent; wacht tot de volgende dag.** — De amygdala schrijft dan de e-mail. — [[0316 - The Mental Health Doctor “Sitting Is Increasing Your Anxiety!”, Your Phon]] `1:39:27`
@@ -50,7 +51,9 @@ afleveringen: 16
 - Een tweede keer iets kwetsends herhalen is veel moeilijker dan de eerste keer, want de eerste was emotie (amygdala), de tweede dwingt tot logisch nadenken (prefrontale cortex). Vandaar dat 'zeg dat nog eens' vaak werkt. — [[0452 - The Speaking Coach The One Word All Liars Use! Stop Saying This Word, It']] `1:12:01`
 - Bij aantrekking vuren de nucleus accumbens en oxytocine en dopamine: oxytocine dempt de amygdala (minder angst, meer vertrouwen), dopamine motiveert om actie te ondernemen; samen maken ze het brein plastisch. — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `20:38`
 - Seksuele stimulatie onderdrukt de amygdala (angst, overleving), waardoor porno werkt als emotionele coping, 'aromatherapie voor de hersenen'; veel verslaafden kijken uren zonder te masturberen. — [[0491 - Dr K (Bad Habit Addiction Doctor) The Truth About Dopamine, Addiction, Po]] `11:52`
+- Het verlangen naar controle is een illusie; hoe harder je het probeert, hoe meer de amygdala in dreigingsmodus blijft. Dat levert stress en pijn op, en naar binnen gekeerd heet dat depressie. — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `03:08`
+- Dopamine heeft twee functies: leren (elke vorm van leren, ook negatief, loopt via een dopamineschot dat de amygdala herbedraadt) en beloning/motivatie in de nucleus accumbens, die de gast 'voorspel' noemt. — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `06:16`
 - Bij hoge psychopathie is de prefrontale cortex minder actief en minder verbonden (impulscontrole, moreel redeneren) en is de amygdala kleiner en minder actief (weinig angst, slecht aversief leren). — [[0613 - Can You Spot A Psychopath In 5 Seconds The Science Of Dark Personalities]] `45:06`
 
 ## Verwant
-[[Sleep]], [[Communication]], [[Dopamine]], [[Loneliness]], [[Trauma]], [[Parenting]], [[Social media]], [[Emotional regulation]], [[Meditation]], [[Stress]], [[Prefrontal cortex]], [[Empathy]], [[Relationships]], [[Exercise]], [[Addiction]]
+[[Dopamine]], [[Loneliness]], [[Communication]], [[Sleep]], [[Stress]], [[Trauma]], [[Parenting]], [[Emotional regulation]], [[Exercise]], [[Meditation]], [[Social media]], [[Prefrontal cortex]], [[Addiction]], [[Relationships]], [[Empathy]]

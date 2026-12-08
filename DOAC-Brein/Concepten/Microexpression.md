@@ -30,4 +30,4 @@ afleveringen: 1
 - **Micro-expressies lezen en reageren**: Angst (bovenste oogwit, wenkbrauwen omhoog): herhaal en leg uit. → Walging (neus rimpel, bovenlip omhoog): geef toestemming om eerlijk te zijn. → Woede (strakke lippen, kin vooruit): richt op gedeelde doelen. → Geluk zonder wangspieren: bouw rapport verder op. → Verdriet (mond omlaag, onderlip vooruit): ruimte of hulp aanbieden. → Minachting (eenzijdige mondhoek): vraag wat er speelt en herstel respect. → Twijfel je altijd: vraag 'alles ok?'. — [[0460 - NEW Body Language Expert When You Do This You Look like A Loser...(Sorry]] `1:21:20`
 
 ## Verwant
-[[Eye contact]], [[First impression]], [[Extraversion]], [[Lie detection]], [[Thread theory]], [[Conscientiousness]], [[Oxytocin]], [[Agreeableness]], [[Conversation hook]], [[Communication]], [[Active listening]], [[Leiderschap]], [[Serotonin]], [[Seks & aantrekking]], [[Humor]]
+[[Dopamine]], [[Humor]], [[Serotonin]], [[Oxytocin]], [[Conscientiousness]], [[Social connection]], [[Seks & aantrekking]], [[Agreeableness]], [[Contempt]], [[Priming]], [[Conversation hook]], [[Neuroticism]], [[Lifestyle checklist in dating]], [[Openness]], [[Loneliness]]

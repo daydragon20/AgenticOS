@@ -44,4 +44,4 @@ afleveringen: 5
 - **Vermijd toxinen tijdens de zwangerschap**: Negen maanden geen cosmetica gebruiken → Het uitgespaarde geld besteden aan biologisch fruit uit de dirty dozen (bessen, appels, perziken, spinazie) → Daarna stap voor stap andere bronnen aanpakken (gasfornuis, zwarte plastics, teflonpannen) — [[0592 - Billionaire's WARNING I'm SELLING. The Crash Is Already Here!]] `1:27:32`
 
 ## Verwant
-[[Sleep]], [[Alcohol]], [[Microplastics]], [[Mitochondria]], [[Exercise]], [[Sperm count]], [[Testosterone]], [[Estrogen]], [[Menopause]], [[Hormone replacement therapy]], [[Perimenopause]], [[Fertility]], [[Detoxification]], [[Stress]], [[Glutathione]]
+[[Alcohol]], [[Microplastics]], [[Sleep]], [[Mitochondria]], [[Testosterone]], [[Sperm count]], [[Exercise]], [[Hormone replacement therapy]], [[Estrogen]], [[Menopause]], [[Perimenopause]], [[Detoxification]], [[Glutathione]], [[Fertility]], [[Stress]]

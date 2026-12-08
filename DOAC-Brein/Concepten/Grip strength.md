@@ -30,4 +30,4 @@ afleveringen: 4
 - **Grijpkracht-baselinemeting**: Meet vijf ochtenden achter elkaar op een energiek moment → Elleboog 90 graden, arm niet tegen tafel, één maximale knijp → Test beide handen en neem het gemiddelde als baseline → Test later bij twijfel over herstel en vergelijk — [[0470 - The Truth About Creatine, Belly Fat, and Getting Shredded! Jeff Cavaliere]] `1:36:36`
 
 ## Verwant
-[[Sleep]], [[Creatine]], [[Melatonin]], [[Protein]], [[Progressive overload]], [[Strength training]], [[VO2 max]], [[Vitamin D]], [[Longevity]], [[Circadian rhythm]], [[SAID principle]], [[Intermittent fasting]], [[Caffeine]], [[Sleep consistency]], [[Aging]]
+[[Protein]], [[Progressive overload]], [[Melatonin]], [[Sleep]], [[Creatine]], [[Strength training]], [[Testosterone]], [[SAID principle]], [[Intermittent fasting]], [[Vitamin D]], [[Aging]], [[Longevity]], [[Inflammation]], [[Caffeine]], [[VO2 max]]

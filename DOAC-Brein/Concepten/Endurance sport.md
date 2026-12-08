@@ -22,4 +22,4 @@ afleveringen: 1
 - Endurance sport leert je lijden, pijn beheersen en alleen zijn met je adem en je gedachten. Het is een sjabloon voor zelfontdekking, geen doel op zich. — [[0254 - How To TRANSFORM Your Life At Any Moment The Alcoholic Lawyer That Became]] `1:13:06`
 
 ## Verwant
-[[Addiction]], [[Self-worth]], [[Digital addiction]], [[Sustainability]], [[Obsession]], [[Partnership]], [[Willingness]], [[Mortality]], [[Habits]], [[Work-life balance]], [[Burnout]], [[Codependency]], [[Intuition]], [[Plant-based diet]], [[Boundaries]]
+[[Rock bottom]], [[Alcoholism]], [[Comfort zone]], [[Plant-based diet]], [[Delegation]], [[Codependency]], [[Boredom]], [[Work-life balance]], [[Boundaries]], [[Self-worth]], [[Willingness]], [[Sustainability]], [[Discipline]], [[Mortality]], [[Recovery]]

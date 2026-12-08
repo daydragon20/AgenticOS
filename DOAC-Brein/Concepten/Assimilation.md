@@ -13,4 +13,4 @@ afleveringen: 1
 - Harewood groeide op in een tijd zonder zwarte beelden op televisie en werd aangespoord te assimileren; zo kreeg hij geen stevig identiteitsbesef. Toen de wereld hem na de toneelschool 'zwart' noemde, was dat een wake-up call die bijdroeg aan zijn instorting. — [[0185 - David Harewood The Chilling Story Of How A Hollywood Star Lost His Mind]] `04:42`
 
 ## Verwant
-[[Labeling theory]], [[Authenticity]], [[Adverse childhood experiences]], [[Male emotional expression]], [[Vulnerability]], [[Sleep deprivation]], [[Therapy]], [[Role models]], [[Self-medication]], [[Resentment]], [[Identity]], [[Entrepreneurship]], [[Trauma]], [[Alcohol]], [[Psychosis]]
+[[Alcohol]], [[Dopamine]], [[Creativity]], [[Vulnerability]], [[Acceptance]], [[Sectioning]], [[Locus of control]], [[Trauma]], [[Psychosis]], [[Mental health stigma]], [[Adverse childhood experiences]], [[Authenticity]], [[Labeling theory]], [[Sleep deprivation]], [[Resentment]]

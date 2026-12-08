@@ -13,4 +13,4 @@ afleveringen: 1
 - Calorie-in-calorie-out werkt op de lange termijn niet: restrictie verlaagt je setpoint, dus je moet voor altijd op dat lage niveau blijven, en bij terug naar het oude niveau kom je aan. ⚠️ — [[0256 - The Miracle Doctor EVERYONE should start Fasting right now! (NEW SCIENCE)]] `53:52`
 
 ## Verwant
-[[Microbiome]], [[Continuous glucose monitor]], [[Gut health]], [[Vitamin D]], [[Blood sugar]], [[Progesterone]], [[Fasting]], [[Feast-famine cycling]], [[Muscle mass]], [[Circadian rhythm]], [[Toxins]], [[Estrogen]], [[Zinc]], [[Intermittent fasting]], [[Hormonal hierarchy]]
+[[Menstrual cycle]], [[Resistance training]], [[Dopamine]], [[Toxins]], [[Hormone replacement therapy]], [[Testosterone]], [[Metabolic health]], [[Insulin resistance]], [[Muscle mass]], [[Zinc]], [[Estrogen]], [[Obesogen]], [[Vitamin D]], [[Blood sugar]], [[Microbiome]]

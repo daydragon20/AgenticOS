@@ -27,4 +27,4 @@ afleveringen: 5
 - Zelftwijfel komt in golven: een succes maakt het beter, een flop slechter. Zijn aanpak is het aanwezig laten zijn zonder dat het hem tegenhoudt van wat hij interessant vindt. — [[0227 - Seth Rogen Opens Up About His Self-Doubt & Struggles That Nobody Sees!]] `27:36`
 
 ## Verwant
-[[Imposter syndrome]], [[Fame]], [[Social media]], [[Communication]], [[Anxiety]], [[Resilience]], [[Authenticity]], [[Intrinsic motivation]], [[Growth mindset]], [[Relationship]], [[Hiring]], [[Happiness]], [[Product-market fit]], [[Parenting]], [[Burnout]]
+[[Fame]], [[Imposter syndrome]], [[Anxiety]], [[Social media]], [[Communication]], [[Resilience]], [[Relationship]], [[Growth mindset]], [[Hiring]], [[Intrinsic motivation]], [[Happiness]], [[Authenticity]], [[Delegation]], [[Parenting]], [[Product-market fit]]

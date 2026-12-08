@@ -14,4 +14,4 @@ afleveringen: 1
 - Muziek geschreven in de pandemie voelde geforceerd positief aan, terwijl mensen volgens haar behoefte hebben aan echtheid. — [[0139 - Jessie J I Quit Music, Deleted An Album, Then Changed My Mind]] `58:53`
 
 ## Verwant
-[[Authenticity]], [[Gratitude]], [[Privacy]], [[Vulnerability]], [[Chronic illness]], [[Endometriosis]], [[Identity]], [[Team building]], [[Miscarriage]], [[Perspective]], [[Anxiety]], [[Humor]], [[Men's mental health]], [[Social support]], [[Burnout]]
+[[Social support]], [[Men's mental health]], [[Humor]], [[Creativity]], [[Vulnerability]], [[Plant-based diet]], [[Team building]], [[Gratitude]], [[Miscarriage]], [[Fame]], [[Authenticity]], [[Endometriosis]], [[Loneliness]], [[Boundaries]], [[Anxiety]]

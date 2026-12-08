@@ -7,7 +7,8 @@ Astrofysicus, directeur van het Hayden Planetarium in New York, tv-presenter (Co
 
 ## Afleveringen
 - [[0205 - Neil deGrasse Tyson DO THIS Every Morning To Find Happiness & Meaning In]] — Tyson laat zien hoe je met nieuwsgierigheid, wetenschappelijk denken en een kosmisch perspectief betekenis kunt maken in plaats van zoeken
+- [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]] — Tyson laat zien dat we letterlijk van sterrenstof gemaakt zijn en dat dat een wetenschappelijke manier is om verbondenheid te voelen
 - [[0596 - Neil deGrasse Tyson Aliens, Simulation Theory and Black Holes]] — Tyson laat zien hoe wetenschap je ego eerlijk houdt: we zijn gemaakt van sterrenstof en zonne-energie, dus klein voelen is niet nodig
 
 ## Belangrijkste concepten
-[[Scientific method]], [[Cognitive bias]], [[Curiosity]], [[Cosmic perspective]], [[Stardust]], [[Meaning]], [[Wisdom]], [[Objective truth]], [[Polarization]], [[Social media]], [[Effective communication]], [[Science communication]], [[Soundbite]], [[Pop culture scaffold]], [[Active listening]]
+[[Curiosity]], [[Cosmic perspective]], [[Stardust]], [[Meaning]], [[Wisdom]], [[Scientific method]], [[Objective truth]], [[Cognitive bias]], [[Mortality]], [[Simulation hypothesis]], [[Black hole]], [[Extraterrestrial life]], [[Polarization]], [[Social media]], [[Effective communication]]

@@ -23,4 +23,4 @@ afleveringen: 2
 - Wat een drukke persoon laat reageren is expertise: een voorstel met data (bijv. 542 analyse van thumbnails met mockups en geboekte gasten), geen aanbod om de vloer te vegen. — [[0375 - Codie Sanchez They're Lying To You About How To Get Rich! How To Turn $1,]] `30:12`
 
 ## Verwant
-[[Hiring]], [[Precommitment]], [[Market research]], [[Skill acquisition]], [[Finance]], [[Scenario planning]], [[Repeat customer]], [[Procrastination]], [[Budgeting]], [[Habit]], [[Storytelling]], [[Gall's law]], [[Counter-signaling]], [[Goal setting]], [[Management]]
+[[Hiring]], [[Storytelling]], [[Sales]], [[Precommitment]], [[Creativity]], [[Goal setting]], [[Customer research]], [[Habit]], [[Market validation]], [[Experimentation]], [[Customer lifetime value]], [[Prototyping]], [[Procrastination]], [[Skill acquisition]], [[Product strategy]]

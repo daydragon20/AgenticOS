@@ -19,4 +19,4 @@ afleveringen: 1
 - Menstruatieproducten bevatten volgens de gast benzeen, zware metalen en geurstoffen met ftalaten; door de warme, afgesloten, wrijvende vaginale omgeving is de opname hoog en wordt de leverontgifting (poortcirculatie) omzeild. ⚠️ — [[0405 - No.1 Toxicologist Stop Using Scented Candles! These Products Were Making]] `1:20:40`
 
 ## Verwant
-[[Endocrine disruptor]], [[Fertility]], [[Environmental justice]], [[Habit]], [[Vaping]], [[Diet]], [[Water filtration]], [[Detoxification]], [[Precautionary principle]], [[Exercise]], [[Cosmetics]], [[Indoor air quality]], [[Cancer]], [[Epigenetics]], [[PFAS]]
+[[Cosmetics]], [[Dust]], [[Detoxification]], [[Endocrine disruptor]], [[Habit]], [[Epigenetics]], [[Exercise]], [[Ultrafine particles]], [[Obesogen]], [[Precautionary principle]], [[Fragrance]], [[Cookware]], [[Matcha]], [[PFAS]], [[Microplastics]]

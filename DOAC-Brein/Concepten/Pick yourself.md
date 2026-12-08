@@ -19,4 +19,4 @@ afleveringen: 1
 - Verandering komt van een paar mensen die een cultuur bouwen en het herhalen (Dame Whina Cooper, rond 78, organiseerde 50 mensen en een mars naar het parlement van Nieuw-Zeeland, uitgegroeid tot 4.000, wat landwetten veranderde). — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]] `1:41:28`
 
 ## Verwant
-[[The Dip]], [[Authenticity]], [[Status]], [[Traction]], [[Consistency]], [[Cul-de-sac]], [[Entanglement]], [[Buridan's donkey]], [[Smallest viable audience]], [[Affiliation]], [[Regret]], [[Imposter syndrome]], [[Stuck]], [[Tension]], [[Artificial intelligence]]
+[[The Dip]], [[Gordian knot]], [[Purpose]], [[Locus of control]], [[Stuck]], [[Entanglement]], [[Traction]], [[Sunk cost]], [[Cul-de-sac]], [[Authenticity]], [[Marketing]], [[Affiliation]], [[Regret]], [[Tension]], [[Loss aversion]]

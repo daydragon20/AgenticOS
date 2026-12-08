@@ -14,4 +14,4 @@ afleveringen: 1
 - Die crash herhaalde zich na elk gevecht, dus hij besefte dat het niet gezond was en zocht gereedschap, waaronder het boek Shook One van Charlamagne tha God en zelfpraat in de spiegel. — [[0126 - Israel Adesanya Becoming World Champion Was The Lowest Day Of My Life]] `21:13`
 
 ## Verwant
-[[Authenticity]], [[Gratitude]], [[Mental health]], [[Expectations]], [[Vulnerability]], [[People pleasing]], [[Legacy]], [[Therapy]], [[Relationships]], [[Social media]], [[Cancel culture]], [[Identity]], [[Impostor syndrome]], [[Childhood trauma]], [[Sport & topprestatie]]
+[[Confirmation bias]], [[Vulnerability]], [[Yes-men]], [[Purpose]], [[Depression]], [[Education]], [[Gratitude]], [[Childhood trauma]], [[Expectations]], [[Fame]], [[Authenticity]], [[Martial arts]], [[Boundaries]], [[Parenting]], [[Self-talk]]

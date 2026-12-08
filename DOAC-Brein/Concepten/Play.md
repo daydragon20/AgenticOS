@@ -26,4 +26,4 @@ afleveringen: 4
 - **Seksgesprek openen**: Vermijd smalle vragen als 'waarom wil je nooit seks'. → Vraag wat plezier voor de ander is en wat verbinding betekent. → Bespreek verschil tussen verlangen en opwinding. → Vraag naar piekervaringen, soort aanraking en wat de ander zoekt (communie, overgave, ondeugend zijn). → Gebruik spel (kaarten) voor fantasieën. → Als de ander niet wil praten, spreek eerst apart. — [[0305 - Esther Perel (Love & Sex Expert) Why Men Love Porn More Than Their Partne]] `1:25:47`
 
 ## Verwant
-[[Sleep]], [[Social media]], [[Exercise]], [[Creativity]], [[Nutrition]], [[Mindfulness]], [[Inflammation]], [[Trauma]], [[Depression]], [[Alzheimer's disease]], [[Attention crisis]], [[Reading]], [[Flow state]], [[Screen inferiority]], [[Algorithm]]
+[[Sleep]], [[Creativity]], [[Mindfulness]], [[Nutrition]], [[Social media]], [[Exercise]], [[Depression]], [[Trauma]], [[Inflammation]], [[Alzheimer's disease]], [[Anger]], [[Task switching]], [[Four-day work week]], [[Pre-commitment]], [[Flow state]]

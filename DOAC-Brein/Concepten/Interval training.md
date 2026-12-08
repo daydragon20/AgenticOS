@@ -17,4 +17,4 @@ afleveringen: 1
 - Beweging als interval (uit evenwicht raken en herstellen) vergroot de veerkracht van lichamelijke systemen en leert het brein flexibeler te worden; bij haar dochter werd daarom gekozen voor Pilates met reformer in plaats van herhaalde dezelfde oefening. — [[0462 - Top Neuroscientist Anxiety Is A Predictive Error In The Brain! Heres The]] `1:27:42`
 
 ## Verwant
-[[Prediction error]], [[Social contagion]], [[Addiction]], [[Chronic pain]], [[Sleep]], [[Circadian rhythm]], [[Predictive brain]], [[Agency]], [[Identity]], [[Essentialism]], [[Communication]], [[Trauma]], [[Anxiety]], [[Serotonin]], [[Alcohol]]
+[[Social support]], [[Dopamine]], [[Alcohol]], [[Serotonin]], [[Body budget]], [[Depression]], [[Trauma]], [[Hormonal contraception]], [[Cultural inheritance]], [[Mindfulness]], [[Chronic pain]], [[Essentialism]], [[Inflammation]], [[Anxiety]], [[Predictive brain]]

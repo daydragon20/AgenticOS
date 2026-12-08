@@ -16,4 +16,4 @@ afleveringen: 1
 - Zes sporters die nummer 1 van de wereld werden, hadden gemeen dat ze nooit grote veranderingen maakten maar kleine: een graad verschil tussen twee parallelle lijnen wordt na verloop van tijd enorm. Doe iets iets meer en consistenter. — [[0104 - Life Changing Lessons From 100 Of The World’s Greatest Minds]] `05:40`
 
 ## Verwant
-[[Fixed mindset]], [[Personal responsibility]], [[Consistency]], [[Optimism]], [[Expectations]], [[Vulnerability]], [[Strengths]], [[Therapy]], [[Rumination]], [[Praise]], [[Perspective]], [[Chimp model]], [[Performance]], [[Cognitive bias]], [[Negativity bias]]
+[[Vulnerability]], [[Isolation]], [[Neuroplasticity]], [[Happiness equation]], [[Personal responsibility]], [[Expectations]], [[Reframing]], [[Self-esteem]], [[Perception]], [[Innovation]], [[Cognitive bias]], [[Radical acceptance]], [[Comparison]], [[Praise]], [[Negativity bias]]

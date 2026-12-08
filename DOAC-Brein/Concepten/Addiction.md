@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 68
+afleveringen: 69
 ---
 # Addiction
 
-*Komt voor in 68 aflevering(en).*
+*Komt voor in 69 aflevering(en).*
 
 ## Hoe gasten het zien
 - Joe's vader is verslaafd; Joe benadert hem met begrip en verbinding in plaats van afwijzing. — [[0061 - Joe Wicks on Addiction, Childhood Trauma, Depression And World Domination]]
@@ -58,6 +58,7 @@ afleveringen: 68
 - Gebruik van een middel blijven volhouden ondanks negatieve gevolgen; getoetst aan vier C's (controleverlies, dwang, consequenties, craving) en 11 criteria, waarbij matig tot ernstig als verslaving geldt. — [[0473 - How Alcohol Rewires Your Brain and Increases Cancer Risk by 40%! The Alco]]
 - De diepste verslaving is die aan je eigen gedachten; stoppen met een middel lost niet de geest op die het wilde. — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]]
 - Verslaving ontstaat doordat één oplossing een emotioneel probleem dempt; een tweede oplossing creëren doorbreekt de cyclus. — [[0491 - Dr K (Bad Habit Addiction Doctor) The Truth About Dopamine, Addiction, Po]]
+- Het eindstation van tolerantie: neuronen sterven af door chronische dopaminestimulatie; geldt voor suiker net als voor drugs. — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]]
 - De langdurige verslaving van zijn moeder (pillen tot heroïne) en haar herstel sinds 11 jaar; drugs nemen veel af, nuchterheid geeft veel terug. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]]
 - Hij was verslaafd aan adrenaline, cocaïne, alcohol, slaappillen en Adderall. — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]]
 
@@ -349,6 +350,10 @@ afleveringen: 68
 - Stoppen omdat de pijn van gebruiken groter is dan de pijn van stoppen werkt niet; je geeft dan nog toe aan het deel dat pijn wil vermijden. Je moet pijn omarmen en het moeilijke pad kiezen. ⚠️ — [[0491 - Dr K (Bad Habit Addiction Doctor) The Truth About Dopamine, Addiction, Po]] `1:01:08`
 - Weerstand tegen een verslaving kan de drang versterken: als je lang weerstaat en uiteindelijk toegeeft leert je lichaam dat het hard moet gaan (zoals bij opioïden) en slaat de volgende keer meteen op 80% pijn. ⚠️ — [[0491 - Dr K (Bad Habit Addiction Doctor) The Truth About Dopamine, Addiction, Po]] `1:40:08`
 - Kies je gevechten: als je tegen porno vecht moet je het echt winnen; verliezende gevechten laten de cravings toenemen. ⚠️ — [[0491 - Dr K (Bad Habit Addiction Doctor) The Truth About Dopamine, Addiction, Po]] `1:42:42`
+- Mensen verzachten de pijn van die controleverlies met dopamine-bronnen: cocaïne, nicotine, alcohol, suiker, gokken, social media, gaming, porno. Het geeft een beetje plezier bovenop veel pijn en houdt een eindeloze cyclus van consumptie en ellende in stand: het 'hostage brain'. — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `05:14`
+- Chronische stimulatie van een neuron doodt het volgende neuron; dat verdedigt zich door dopaminereceptoren af te bouwen. Dan heb je steeds meer nodig voor minder effect (tolerantie); sterven neuronen echt, dan is het verslaving. — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `08:21`
+- Eerste keer vind je iets lekker (liking), de tweede keer wil je het (wanting) en de derde keer heb je het nodig (needing). Pas bij needing is er een biochemisch en medisch probleem. — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `10:26`
+- Suiker zit verstopt onder 262 namen, en de industrie gebruikt ze allemaal omdat toevoegen leidt tot meer kopen. Lustig wil suiker- en ultrabewerkt-voedselverslaving laten erkennen door WHO en APA als diagnose, zodat er therapie en vergoeding komt. — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `14:37`
 - Toen zijn grootvader stierf, verloor zijn moeder haar anker en versnelde haar verslaving; sinds 11 jaar is ze clean, wat volgens Vance laat zien dat sobriteit veel teruggeeft dat drugs afnemen. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `10:45`
 - Na de SEALs raakte hij verslaafd aan adrenaline en aan de cultuur van drinken en vechten die erbij hoort; zijn drive en stressvermogen stegen enorm. — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]] `08:47`
 - Zijn beste vriend met een opiatenverslaving werd zijn doel; om hem te helpen moest hij zichzelf opruimen. Dit was een keerpunt. — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]] `47:31`
@@ -367,4 +372,4 @@ afleveringen: 68
 - **Dopamine fast van 30 dagen**: Erken dat het gedrag of middel problematisch is en misschien verandering vraagt → Wees eerlijk (tegenover jezelf en een ander) over waarom je het doet en wat het oplevert → Maak een lijst van alle problemen: botst het met doelen en waarden, wat zeggen anderen, werkt het niet meer zoals eerst (tolerantie) → Laat het middel of gedrag 30 dagen helemaal weg (geen vasten van dopamine zelf) → Verwacht dat het de eerste 10-14 dagen slechter gaat (angst, slapeloosheid, craving) → Rond dag 30 beoordeel je opnieuw: voel je je beter en zie je oorzaak en gevolg → Bij herhaald falen of risico op gevaarlijke ontwenning (alcohol, benzo's): ga naar professional — [[0424 - The Dopamine Expert Doing This Once A Day Fixes Your Dopamine! What Alcoh]] `1:53:28`
 
 ## Verwant
-[[Trauma]], [[Resilience]], [[Therapy]], [[Social media]], [[Happiness]], [[Loneliness]], [[Relationships]], [[Parenting]], [[Anxiety]], [[Mental health]], [[Purpose]], [[Gratitude]], [[Creativity]], [[Grief]], [[Self-awareness]]
+[[Trauma]], [[Resilience]], [[Loneliness]], [[Social media]], [[Therapy]], [[Happiness]], [[Relationships]], [[Parenting]], [[Anxiety]], [[Purpose]], [[Mental health]], [[Gratitude]], [[Creativity]], [[Grief]], [[Dopamine]]

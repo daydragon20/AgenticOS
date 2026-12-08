@@ -39,4 +39,4 @@ afleveringen: 2
 - Het gesprek is voor iedereen: mannen die de cyclus en menopauze begrijpen hebben betere relaties met vrouwen in hun leven; gezondheidslessen over cyclus en overgang zijn uit scholen geschrapt. — [[0426 - The Exercise & Nutrition Scientist The Truth About Exercising On Your Per]] `1:56:44`
 
 ## Verwant
-[[Addiction]], [[Casual sex]], [[Polygamy]], [[Dating apps]], [[Stepparent]], [[Oxytocin]], [[Monogamy]], [[Gender roles]], [[Sexual revolution]], [[Divorce]], [[Parenting]], [[Mimetic behavior]], [[Hypergamy]], [[Marriage]], [[Peer pressure]]
+[[Gender roles]], [[Monogamy]], [[Dating apps]], [[Casual sex]], [[Consent]], [[Contraception]], [[Testosterone]], [[Peer pressure]], [[Oxytocin]], [[Stepparent]], [[Marriage]], [[Hypergamy]], [[Fertility rate]], [[Parenting]], [[Sexual revolution]]

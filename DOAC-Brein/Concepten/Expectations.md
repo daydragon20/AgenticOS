@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 13
+afleveringen: 14
 ---
 # Expectations
 
-*Komt voor in 13 aflevering(en).*
+*Komt voor in 14 aflevering(en).*
 
 ## Hoe gasten het zien
 - De kloof tussen verwachting en werkelijkheid, gevoed door films en porno, is de bron van veel relatieproblemen. — [[0074 - World Leading Sex Therapist - How To Avoid Having Bad Sex - Kate Moyle]]
@@ -16,6 +16,7 @@ afleveringen: 13
 - Verwachtingen van ouders en maatschappij (een bepaalde baan, trouwen, kinderen). Leven naar andermans verwachtingen geeft volgens haar een gevoel van leegte, soms pas op je 50e. — [[0141 - Classpass Founder Quitting My 9-5 Led To A $1 Billion Business Payal Kada]]
 - Geluk hangt af van hoe de werkelijkheid zich verhoudt tot je verwachting, niet van het object zelf. — [[0260 - The Psychology Master The Colour That Makes You Attractive, How Your Name]]
 - Geluk is het gat tussen verwachtingen en werkelijkheid; houd verwachtingen laag. — [[0296 - The Savings Expert “Do Not Buy A House!”, How To Turn £100 Into £1.5m Wit]]
+- Geluk is ingeloste verwachtingen; hoge verwachtingen werken tegen je. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]]
 
 ## Advies
 - **Haal verschillende behoeften bij verschillende mensen.** — Niemand is een eenhoorn. — [[0061 - Joe Wicks on Addiction, Childhood Trauma, Depression And World Domination]] `43:55`
@@ -31,6 +32,8 @@ afleveringen: 13
 - **Maak van de eerste date een meetup van 30 minuten: koffie of wandeling overdag.** — Lagere verwachtingen en kosten, endorfines en cafeïne helpen binden, en het filtert mannen die alleen seks zoeken. — [[0187 - World’s No.1 Matchmaker How To FIND And KEEP Real Love! Paul Brunson]] `1:34:25`
 - **Houd je verwachtingen laag, lager dan je omstandigheden.** — Geluk is het gat tussen verwachting en werkelijkheid; dit is meer in je controle dan je inkomen verhogen. — [[0296 - The Savings Expert “Do Not Buy A House!”, How To Turn £100 Into £1.5m Wit]] `21:40`
 - **Ga relaties aan met het uitgangspunt dat je de ander dient en niets verwacht.** — Behoeftigheid (te hoge verwachtingen) breekt liefde. — [[0296 - The Savings Expert “Do Not Buy A House!”, How To Turn £100 Into £1.5m Wit]] `25:17`
+- **Verlaag wat je wilt in plaats van alleen meer te verdienen.** — Er zijn maar twee wegen: meer opofferen of minder willen. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `38:51`
+- **Leef in een 'humble bubble': houd je verwachtingen onder je eigen dak.** — Zodra je verwachtingen buiten je huis gaan, loopt het uit de hand. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `2:01:10`
 
 ## Inzichten
 - Er bestaat geen eenhoorn: wacht niet tot een partner alles is. Haal intellectuele gesprekken bij een vriend of broer, en houd van je partner om wat hij of zij wel heeft. — [[0061 - Joe Wicks on Addiction, Childhood Trauma, Depression And World Domination]] `43:55`
@@ -73,6 +76,12 @@ afleveringen: 13
 - Brent Beshore's huwelijkstheorie: beide partners willen de ander dienen en verwachten niets terug, dan word je beiden aangenaam verrast. Niets breekt liefde meer dan behoeftigheid, oftewel te hoge verwachtingen. — [[0296 - The Savings Expert “Do Not Buy A House!”, How To Turn £100 Into £1.5m Wit]] `25:17`
 - Housel vloog met zijn zevenjarige zoon eersteklas en legde uit dat het uitzonderlijk was; de jongen vertelde het aan iedereen. Zij doen het nooit weer, omdat het kinderen snel verwend maakt. — [[0296 - The Savings Expert “Do Not Buy A House!”, How To Turn £100 Into £1.5m Wit]] `1:01:14`
 - Verwachtingen over anderen veroorzaken onnodig lijden; 'let them' snijdt dat koord door. — [[0304 - Mel Robbins Saying These 2 Words Will Fix Your Anxiety! The New Trick For]] `46:03`
+- Ongelukkige mensen gaan ervan uit dat meer geld hun problemen oplost; dat kan kloppen, maar is een te makkelijke aanname. Uitgeven is een psychologische jeuk die je probeert te krabben. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `04:40`
+- Aspiraties zijn opgeblazen: 80 jaar geleden was welvarend een huis met drie slaapkamers en één auto, nu ziet een jongere een miljardair met privéjet als maatstaf. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `11:27`
+- Welvaartsgevoel is wat je hebt min wat je wilt. Zijn schoonmoeder leefde 30 jaar van ongeveer 1.700-1.800 dollar sociale zekerheid per maand en was tevreden omdat ze niets meer wilde; mogelijk gelukkiger dan sommige miljardairs. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `38:51`
+- Onvrede drijft vooruitgang: de technologie en geneeskunde van nu bestaat omdat mensen elke dag dachten 'het is niet genoeg'; als samenleving heb je dat nodig, maar op individueel niveau kun je het spel herkennen. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `50:12`
+- Geluk is volgens Mo Gawdat dat je verwachtingen worden ingelost. Hoge verwachtingen werken tegen je (de stiltecoupé in de trein). Verwachtingen zijn een schuld die terugbetaald moet worden en zijn beter te sturen dan de beurs. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `1:56:30`
+- Iedereen heeft een getal in het hoofd waarop het goed zou zijn, meestal twee tot drie keer wat je nu hebt; het is een zelfgemaakte verwachtingskloof en een leugen. ⚠️ — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `1:59:37`
 
 ## Verwant
-[[Therapy]], [[Resilience]], [[Authenticity]], [[Relationships]], [[Hedonic adaptation]], [[Communication]], [[Self-awareness]], [[Boundaries]], [[Mental health]], [[Entrepreneurship]], [[Parenting]], [[Trauma]], [[Motivation]], [[Self-esteem]], [[Mindfulness]]
+[[Therapy]], [[Self-awareness]], [[Resilience]], [[Hedonic adaptation]], [[Purpose]], [[Authenticity]], [[Communication]], [[Relationships]], [[Boundaries]], [[Happiness]], [[Gratitude]], [[Depression]], [[Trauma]], [[Mindfulness]], [[Self-esteem]]

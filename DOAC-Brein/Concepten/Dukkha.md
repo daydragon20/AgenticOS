@@ -16,4 +16,4 @@ afleveringen: 1
 - Dankbaarheid is volgens Wilson het medicijn tegen chronische ontevredenheid (dukkha). Hij had zichzelf moeten aanraden elke dag te beginnen met tien dingen waarvoor hij dankbaar is. — [[0276 - Rainn Wilson I was so unhappy during The Office! (Dwight Schrute)]] `56:37`
 
 ## Verwant
-[[Gratitude]], [[Ambition]], [[Soul Boom]], [[Addiction]], [[Therapy]], [[Relationships]], [[Hedonic adaptation]], [[Identity]], [[Gaslighting]], [[Childhood trauma]], [[Surrender]], [[Meditation]], [[Present moment]], [[Ego]], [[Mortality]]
+[[Hedonic adaptation]], [[Humor]], [[Soul Boom]], [[Surrender]], [[Well-being]], [[Meaning]], [[Emotional intelligence]], [[Gratitude]], [[Attachment]], [[Childhood trauma]], [[Meditation]], [[Spirituality]], [[Ambition]], [[Bullying]], [[Gaslighting]]

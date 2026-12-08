@@ -19,4 +19,4 @@ afleveringen: 2
 - **Uitgavencheck op papier**: Pak papier, geen spreadsheet → Schrijf alles op dat je de laatste 90 dagen uitgaf → Schrijf al je inkomsten uit je portefeuille op → Vergelijk: geef je meer uit dan je verdient in 30 of 60 dagen? → Pas je uitgaven aan — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `54:22`
 
 ## Verwant
-[[Goal setting]], [[Management]], [[Entrepreneurship]], [[Decision making]], [[Hiring]], [[Creativity]], [[Precommitment]], [[Market research]], [[Skill acquisition]], [[Finance]], [[Scenario planning]], [[Repeat customer]], [[Procrastination]], [[Habit]], [[Storytelling]]
+[[Creativity]], [[Goal setting]], [[Hiring]], [[Decision making]], [[Management]], [[Entrepreneurship]], [[Storytelling]], [[Sales]], [[Precommitment]], [[Customer research]], [[Habit]], [[Market validation]], [[Experimentation]], [[Customer lifetime value]], [[Prototyping]]

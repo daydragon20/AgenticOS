@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 20
+afleveringen: 22
 ---
 # Family
 
-*Komt voor in 20 aflevering(en).*
+*Komt voor in 22 aflevering(en).*
 
 ## Hoe gasten het zien
 - Een familie hoeft er niet perfect uit te zien; ook een gebroken of ongewone familie kan je veel leren. — [[0118 - Rochelle Humes Learning To Be At Peace With Uncertainty]]
@@ -13,6 +13,7 @@ afleveringen: 20
 - Tijd met naasten is de kern van spijtvrij leven; zijn moeder is zijn grootste invloed. — [[0207 - Gary Vee’s Emotional Confession About His Success & Family!]]
 - Gezin en een geaarde partner zijn voor hem een anker tegen de ruis van roem. — [[0233 - Tony Hawk The Man With The $1.4 Billion Name! Burnout, Obsession & Regret]]
 - Kinderen opvoeden en dicht bij familie leven is voor hem de rijkste bron van betekenis en de basis van een toekomst. — [[0493 - Eric Weinstein (Ex-Harvard Physicist) The Collapse Has Already Started! J]]
+- Oudste broer in een gezin van zeven in een huis met drie slaapkamers; zorgen voor anderen is zijn kernrol. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]]
 - Falen als ouder is volgens White het ultieme falen; hij werd een betere ouder door zijn eigen ouders. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]]
 - Zijn kinderen houden hem gegrond en zijn voorbeeld; hij mist zijn gezin ook als ze dichtbij zijn. — [[0626 - President Zelenskyy Leading Ukraine Through War and the Cost of Peace]]
 
@@ -29,6 +30,8 @@ afleveringen: 20
 - **Geef aandacht aan tijd met je volwassen kinderen.** — Tijd met ouders neemt over de jaren sterk af. — [[0304 - Mel Robbins Saying These 2 Words Will Fix Your Anxiety! The New Trick For]] `1:29:57`
 - **Krijg kinderen en stimuleer anderen dat ook te doen.** — Kinderen geven toekomst en betekenis; je geniet meer van fruit dat je een kind geeft. — [[0493 - Eric Weinstein (Ex-Harvard Physicist) The Collapse Has Already Started! J]] `02:25:33`
 - **Kijk naar meteoorregens met mensen van wie je houdt (en neem de hond mee).** — Het wekt het besef van een bestemming en brengt gezinnen samen. — [[0493 - Eric Weinstein (Ex-Harvard Physicist) The Collapse Has Already Started! J]] `02:21:53`
+- **Stel een minimumstandaard voor iedereen, ook familie.** — Genen zijn geen reden om slecht behandeld te worden. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `2:14:02`
+- **Maak als je veel werkt expliciet tijd voor familie en zelfzorg, nu en niet later.** — Jonge mensen onderschatten de waarde ervan; het wordt pas zichtbaar met leeftijd. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]] `1:54:23`
 - **Wees een voorbeeld voor je kinderen zonder je pijn te verbergen.** — Mensen zijn levend, en dat is zowel zwakte als kracht. — [[0626 - President Zelenskyy Leading Ukraine Through War and the Cost of Peace]] `09:53`
 - **Schaf geen onderdelen van je leven af als familie belangrijker is dan werk.** — Zaken zijn secundair; de jaren glijden weg. — [[0626 - President Zelenskyy Leading Ukraine Through War and the Cost of Peace]] `01:30:23`
 
@@ -70,6 +73,12 @@ afleveringen: 20
 - Kinderen opvoeden was voor Weinstein onovertroffen en is voor bijna iedereen beschikbaar; hij noemt het ongeloofwaardig dat een samenleving kinderen vroeg het huis uit duwt en kindergezinnen onder één dak als achterlijk ziet. — [[0493 - Eric Weinstein (Ex-Harvard Physicist) The Collapse Has Already Started! J]] `47:44`
 - Als je kinderen hebt kies je zonder nadenken om het laatste stuk fruit aan je kind te geven en geniet je er meer van; dat is de manier waarop het leven 'doorgaat'. — [[0493 - Eric Weinstein (Ex-Harvard Physicist) The Collapse Has Already Started! J]] `01:01:47`
 - Meteoorregens kijken met je kinderen en de hond onder een donkere hemel is voor hem een van de mooiste vaderervaringen en wekt het idee dat sterren een bestemming zijn. — [[0493 - Eric Weinstein (Ex-Harvard Physicist) The Collapse Has Already Started! J]] `02:21:53`
+- Je kunt van je familie houden zonder hen te mogen; ook familie moet aan een minimumnorm voldoen. Bartlett: zero tolerance voor schreeuwen, omdat hij in een huis opgroeide waar dat de achtergrond was. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `2:14:02`
+- Hij was in de band de opinievormer tegenover het label, omdat hij het gevoel had dat hij dat deed voor de groep en omdat hij als oudste de grote-broer-rol had. Die autonomie hielp hem de druk te dragen. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]] `19:07`
+- Zijn moeder had geen tijd om afscheid te nemen: anders dan bij uni heeft een band geen tijdschaal, dus ze verloor haar zoon plots en hij was ook haar vriend en partner in het gezin. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]] `35:05`
+- Familietijd is concurrerend; jonge mensen zien de waarde niet. Hij vond 85% de schuld van de situatie en 15% van hemzelf dat hij zijn tweelingzussen niet meer durfde bij naam te noemen. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]] `36:07`
+- Bij de dood van Felicity (18) voelde hij woede namens zijn gezin, ongeloof over het ongeluk en schuld: hij had zijn moeder beloofd op zijn zussen te passen, en voelde zich mislukt, ook al weet hij nu dat dat niet klopt. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]] `1:11:22`
+- Op de afsluitende vraag antwoordt hij dat hij de belangrijkste dingen niet perfect heeft geprioriteerd: als jonge man was hij niet in het hoofd om het belang van zelfzorg en familietijd te zien, alles nieuws leek aantrekkelijker. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]] `1:53:52`
 - Zijn ouders reageerden met liefde en acceptatie; zijn vader maakte zich zorgen over zijn toekomst en zijn moeder vroeg of hij iemand datete; hij vertelde het tijdens zondagdiner terwijl hij met zijn ijsje speelde. — [[0603 - Pete Buttigieg Saving the American Dream Before Time Runs Out]] `1:49:43`
 - Zijn gezin heeft het zwaar; zijn vrouw staat naast hem, en hij vraagt zich af of dit voor altijd blijft. — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]] `1:12:01`
 - Liefde is volgens hem datgene waarvoor je bereid bent te sterven; voor hem is dat zijn gezin. — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]] `1:37:37`
@@ -83,4 +92,4 @@ afleveringen: 20
 - Het overlijden van zijn ouders confronteerde Cuban met zijn sterfelijkheid en bracht de broers dichter bij elkaar; het speelde mee bij het verlaten van Shark Tank en het verkopen van de Mavs. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]] `01:10:26`
 
 ## Verwant
-[[Parenting]], [[Resilience]], [[Entrepreneurship]], [[Work-life balance]], [[Leadership]], [[Happiness]], [[Mental health]], [[Decision making]], [[Career]], [[Authenticity]], [[Identity]], [[Regret]], [[Motivation]], [[Relationships]], [[Social media]]
+[[Parenting]], [[Resilience]], [[Work-life balance]], [[Entrepreneurship]], [[Leadership]], [[Authenticity]], [[Decision making]], [[Mental health]], [[Career]], [[Happiness]], [[Identity]], [[Purpose]], [[Regret]], [[Boundaries]], [[Relationships]]

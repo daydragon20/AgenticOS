@@ -18,4 +18,4 @@ afleveringen: 1
 - Newsom bereidt een executive order voor over onder meer meer mannelijke leraren en zorgprofessionals, omdat je niet kunt worden wat je niet ziet. — [[0496 - Gavin Newsom, The Next President Of The US America's At Breaking Point &]] `51:47`
 
 ## Verwant
-[[Authenticity]], [[Dyslexia]], [[Empathy]], [[Humility]], [[Democracy]], [[Homelessness]], [[Entrepreneurship]], [[Narrative]], [[Childhood trauma]], [[Abundance mindset]], [[Alcohol]], [[Rule of law]], [[Fail forward]], [[Populism]], [[Loneliness]]
+[[Narrative]], [[Alcohol]], [[Fail forward]], [[Purpose and meaning]], [[Childhood trauma]], [[Dyslexia]], [[Democracy]], [[Homelessness]], [[Authenticity]], [[Leadership]], [[Loneliness]], [[Loyalty]], [[Populism]], [[Humility]], [[Glass box vs black box]]

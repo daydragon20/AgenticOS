@@ -14,4 +14,4 @@ afleveringen: 1
 - Licht in het eerste uur na ontwaken activeert een extra route via het ruggenmerg naar de bijnieren voor extra cortisol; zonder dat blijft de piek lager en zijn stressreacties groter en langer. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `09:14`
 
 ## Verwant
-[[Gratitude]], [[Heart rate variability]], [[Physiological sigh]], [[Glymphatic system]], [[Starch]], [[Vitamin D]], [[Focus]], [[Sleep]], [[Self-testing]], [[Top-down inhibition]], [[Omega-3]], [[Olive oil]], [[Cerebellum]], [[Muscle]], [[Circadian rhythm]]
+[[Stress tolerance]], [[Long-wavelength light]], [[Starch]], [[Top-down inhibition]], [[Purpose]], [[Peptides]], [[Neuroplasticity]], [[Gratitude]], [[Exercise]], [[Protein]], [[Meditation]], [[Spirituality]], [[Morning sunlight]], [[Vitamin D]], [[Physiological sigh]]

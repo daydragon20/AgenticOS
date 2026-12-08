@@ -14,4 +14,4 @@ afleveringen: 1
 - Telomeren: Steven noemt onderzoek waarin kortere telomeren een bijna dubbele sterfte hadden. De gast zegt dat NO via oestrogeenreceptor-colocalisatie transcriptie van telomerase aanzet en het enzym activeert. ⚠️ — [[0461 - The Silenced Scientist The Cure For Alzheimer's Already Exists! Doctors A]] `36:24`
 
 ## Verwant
-[[Sugar]], [[Nitrate]], [[Mouthwash]], [[Sunlight]], [[Beetroot]], [[Pharmaceutical industry]], [[Erectile dysfunction]], [[Proton pump inhibitor]], [[Nasal breathing]], [[Glycation]], [[Hypertension]], [[Mitochondria]], [[Stem cell]], [[Fluoride]], [[Alzheimer's disease]]
+[[Nitrate]], [[Hormone replacement therapy]], [[Erectile dysfunction]], [[Oral microbiome]], [[Sugar]], [[Endothelium]], [[Insulin resistance]], [[Nasal breathing]], [[Mouth taping]], [[Mitochondria]], [[Healthspan]], [[Hypertension]], [[Alzheimer's disease]], [[Hygiene hypothesis]], [[Nitric oxide]]

@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 8
+afleveringen: 9
 ---
 # Cognitive bias
 
-*Komt voor in 8 aflevering(en).*
+*Komt voor in 9 aflevering(en).*
 
 ## Hoe gasten het zien
 - Een wetenschapper zoekt alle manieren waarop hij zichzelf kan misleiden en haalt ze weg. — [[0205 - Neil deGrasse Tyson DO THIS Every Morning To Find Happiness & Meaning In]]
@@ -14,6 +14,7 @@ afleveringen: 8
 
 ## Advies
 - **Stel AI betere vragen en wees alert op bevestigingsbias.** — AI spiegelt wat je erin stopt en valideert je vooroordeel. — [[0491 - Dr K (Bad Habit Addiction Doctor) The Truth About Dopamine, Addiction, Po]] `1:50:32`
+- **Debatteer met wat je brein zegt in plaats van het blind te geloven.** — Je brein is niet altijd te vertrouwen en je identiteit verandert. — [[0499 - Ex-Google Exec (Mo Gawdat) on AI The Next 15 Years Will Be Hell Before We]] `02:30:16`
 - **Neem je eigen aannames niet mee bij een eerste contact met onbekenden of een alien.** — Wat vanzelfsprekend is, is niet universeel. — [[0596 - Neil deGrasse Tyson Aliens, Simulation Theory and Black Holes]] `1:45:44`
 
 ## Inzichten
@@ -31,4 +32,4 @@ afleveringen: 8
 - Het brein is bedraad voor shortcuts om energie te besparen (cognitieve biases); denken is voor mensen als zwemmen voor katten (Kahneman). Daarom is het verleidelijk denken aan AI over te laten, en past schaamte over scrollverslaving niet: honderden experts ontwierpen de tools om verslavend te zijn. — [[0624 - Neuroscientist Dr Sahar Yousef How to Break Phone Addiction and Focus]] `1:57:00`
 
 ## Verwant
-[[Resilience]], [[Neuroplasticity]], [[Relationships]], [[Optimism]], [[Expectations]], [[Therapy]], [[Rumination]], [[Motivation]], [[Self-awareness]], [[Grief]], [[Self-esteem]], [[Innovation]], [[Confidence]], [[Gratitude]], [[Sleep]]
+[[Resilience]], [[Neuroplasticity]], [[Self-awareness]], [[Communication]], [[Relationships]], [[Meaning]], [[Leadership]], [[Artificial intelligence]], [[Expectations]], [[Self-esteem]], [[Innovation]], [[Confidence]], [[Grief]], [[Therapy]], [[Rumination]]

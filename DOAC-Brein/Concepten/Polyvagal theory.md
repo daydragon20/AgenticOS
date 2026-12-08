@@ -18,4 +18,4 @@ afleveringen: 1
 - Hypervigilantie ontstaat meestal cumulatief over jaren van chronische stress, maar extreem trauma of verlies kan de achteruitgang van zenuw- en immuunregulatie versnellen. — [[0231 - The Food Doctor The 4 Foods You MUST Avoid If You Want To Be Healthy! - D]] `48:16`
 
 ## Verwant
-[[Sugar]], [[Dairy]], [[Microbiome]], [[Adverse childhood experiences]], [[Bio-individuality]], [[Metabolic flexibility]], [[Intergenerational trauma]], [[Gluten]], [[Autoimmunity]], [[Functional medicine]], [[Autonomic nervous system]], [[Vagus nerve]], [[Veganism]], [[Intermittent fasting]], [[Meditation]]
+[[Alcohol]], [[Breathwork]], [[Seed oil]], [[Dairy]], [[Sugar]], [[MTHFR]], [[Insulin resistance]], [[Gluten]], [[Adverse childhood experiences]], [[Autonomic nervous system]], [[Forest bathing]], [[Meditation]], [[Chronic stress]], [[Veganism]], [[Autoimmunity]]

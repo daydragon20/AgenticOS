@@ -17,4 +17,4 @@ afleveringen: 1
 - De stem van Twitter (sarcastisch, koud, nietsontziend, escalerend) is het tegendeel van een goed leven dat draait om oprechtheid, twijfel, vriendelijkheid en luisteren. Wie er lang in zit kan er niet ongeschonden uitkomen. — [[0082 - Johann Hari - Everything You Think You Know About Meaning & Happiness Is]] `1:36:48`
 
 ## Verwant
-[[Materialism]], [[Extrinsic values]], [[Addiction]], [[Empathy]], [[Therapy]], [[Social media]], [[Remote work]], [[Autonomy]], [[Childhood trauma]], [[Algorithm]], [[Deferred gratification]], [[Stigma]], [[Collective action]], [[Relationship]], [[Anxiety]]
+[[Psychedelics]], [[Deferred gratification]], [[Connection]], [[Remote work]], [[Autonomy]], [[Depression]], [[Meaning]], [[Relationship]], [[Social prescribing]], [[Childhood trauma]], [[Rat Park]], [[Extrinsic values]], [[Loneliness]], [[Anxiety]], [[Social media]]

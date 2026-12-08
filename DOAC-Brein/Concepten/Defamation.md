@@ -10,4 +10,4 @@ afleveringen: 1
 - In het VK zijn de regels strenger dan in de VS, waardoor haar uitgever het hoofdstuk over Sacha Baron Cohen zwartte. — [[0348 - Rebel Wilson I Experimented With Ozempic! Childhood Trauma Was The Reason]]
 
 ## Verwant
-[[Shyness]], [[Dating]], [[Workplace humiliation]], [[Fertility]], [[Public speaking]], [[Dark side]], [[Trade-offs]], [[Childhood trauma]], [[Typecasting]], [[Creative arts]], [[Parenting]], [[Late bloomer]], [[Weight loss]], [[Body positivity]], [[Emotional processing]]
+[[Trade-offs]], [[Late bloomer]], [[Purpose]], [[Childhood trauma]], [[Self-esteem]], [[Carrière]], [[Workaholism]], [[Ozempic]], [[Emotional eating]], [[Typecasting]], [[Dating]], [[Shyness]], [[Public speaking]], [[Emotional processing]], [[Parenting]]

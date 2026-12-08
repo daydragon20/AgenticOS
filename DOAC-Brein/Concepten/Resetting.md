@@ -17,4 +17,4 @@ afleveringen: 1
 - Na een groot ontslag: reageer niet direct op aanbiedingen, neem de tijd (ontspannen, sport, vrienden, fit worden), want wat je na drie à vier maanden wilt, verschilt van wat je in het moment voelt, en voorkom dat je hetzelfde elders opnieuw wilt bewijzen. — [[0137 - Piers Morgan Dealing With Repeat Failure, Death Threats & Regrets]] `49:49`
 
 ## Verwant
-[[Mental health]], [[Mental illness]], [[Risk taking]], [[Social media]], [[Cancel culture]], [[Self-pity]], [[Perspective]], [[Long COVID]], [[Parenting]], [[Anxiety]], [[Echo chamber]], [[Failure]], [[Self-confidence]], [[Self-awareness]], [[Grief]]
+[[Risk taking]], [[Echo chamber]], [[Self-pity]], [[Self-confidence]], [[Mental illness]], [[Bullying]], [[Long COVID]], [[Parenting]], [[Anxiety]], [[Grief]], [[Failure]], [[Social media]], [[Perspective]], [[Free speech]], [[Self-awareness]]

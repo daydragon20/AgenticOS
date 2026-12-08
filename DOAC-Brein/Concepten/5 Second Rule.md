@@ -21,4 +21,4 @@ afleveringen: 1
 - **5 Second Rule**: Merk op dat je weet wat je moet doen maar er geen zin in hebt → Tel hardop of in gedachten terug: 5-4-3-2-1 → Handel direct, binnen 5 seconden (opstaan, bellen, sporten, een adem nemen in een conflict) → Herhaal elke keer dat je aarzelt — [[0108 - Mel Robbins This One Hack Will Unlock Your Happier Life]] `58:46`
 
 ## Verwant
-[[Gratitude]], [[Psychological safety]], [[High Five Habit]], [[Procrastination]], [[Nervous system]], [[Habit]], [[Affirmation]], [[Self-forgiveness]], [[Emotional regulation]], [[Stuck]], [[Self-compassion]], [[Trauma]], [[Reappraisal]], [[Anxiety]], [[Medication]]
+[[Nervous system]], [[Dopamine]], [[Purpose]], [[Habit]], [[Trauma]], [[Procrastination]], [[Stuck]], [[Gratitude]], [[Emotional regulation]], [[Affirmation]], [[Self-esteem]], [[Self-forgiveness]], [[Reappraisal]], [[Anxiety]], [[Self-compassion]]

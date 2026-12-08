@@ -76,4 +76,4 @@ afleveringen: 12
 - **Persuasion in vier stappen**: Kies een doelgroep → Schrijf drie tot vijf emotionele boodschappen die bij hen passen → Laat hen daaromheen zelf een rationele conclusie trekken → Meet de respons (klikken, open rates, kijktijd) en systematiseer → Schaal pas daarna je budget op — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]] `1:57:16`
 
 ## Verwant
-[[Entrepreneurship]], [[Leadership]], [[Communication]], [[Resilience]], [[Parenting]], [[Sales]], [[Work-life balance]], [[Trauma]], [[Creativity]], [[Relationships]], [[Happiness]], [[Marketing]], [[Self-awareness]], [[Negotiation]], [[Focus]]
+[[Leadership]], [[Entrepreneurship]], [[Communication]], [[Resilience]], [[Parenting]], [[Sales]], [[Work-life balance]], [[Trauma]], [[Creativity]], [[Marketing]], [[Happiness]], [[Relationships]], [[Self-awareness]], [[Negotiation]], [[Career]]

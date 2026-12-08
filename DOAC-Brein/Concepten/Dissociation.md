@@ -19,4 +19,4 @@ afleveringen: 4
 - Om met een doelwit te slapen dat je niet aantrekkelijk vindt, leerde ze haar lichaam los te koppelen van haar emoties en haar brein te programmeren om opwinding te voelen. ⚠️ — [[0633 - How Did Jensen Huang Fall For A Chinese Spy]] `44:13`
 
 ## Verwant
-[[Trauma]], [[Cortisol]], [[Gaslighting]], [[Manipulation]], [[Communication]], [[Gratitude]], [[Psychological safety]], [[High Five Habit]], [[Procrastination]], [[Nervous system]], [[Habit]], [[Affirmation]], [[Self-forgiveness]], [[Emotional regulation]], [[Stuck]]
+[[Trauma]], [[Cortisol]], [[Manipulation]], [[Gaslighting]], [[Communication]], [[Nervous system]], [[Dopamine]], [[Purpose]], [[Habit]], [[Procrastination]], [[Stuck]], [[Gratitude]], [[Emotional regulation]], [[Affirmation]], [[Self-esteem]]

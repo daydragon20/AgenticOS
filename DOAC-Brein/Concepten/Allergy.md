@@ -16,4 +16,4 @@ afleveringen: 2
 - De gast vermoedt dat de toename van allergieën en astma samenhangt met het toegenomen gebruik van geurproducten; ze zegt het bewijs nog niet te hebben gezien en wil dat iemand het onderzoekt (naast de hygiënehypothese). ⚠️ — [[0405 - No.1 Toxicologist Stop Using Scented Candles! These Products Were Making]] `47:55`
 
 ## Verwant
-[[Diet]], [[Cancer]], [[Consumerism]], [[Prevention]], [[Mismatch disease]], [[Microbiome]], [[Myopia]], [[Back pain]], [[Sedentary behaviour]], [[Visceral fat]], [[Bone density]], [[Intermittent fasting]], [[Paleo fantasy]], [[Chronic stress]], [[Starvation response]]
+[[Diet]], [[Cancer]], [[Menstrual cycle]], [[Dieting]], [[Visceral fat]], [[Autoimmune disease]], [[Mismatch disease]], [[Dis-evolution]], [[Body fat]], [[Insulin resistance]], [[Paleo fantasy]], [[Physical activity]], [[Bone density]], [[Myopia]], [[Nasal breathing]]

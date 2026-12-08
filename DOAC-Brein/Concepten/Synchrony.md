@@ -26,4 +26,4 @@ afleveringen: 2
 - **Synchronie opbouwen bij een ontmoeting**: Groet op afstand met dezelfde energie en gebaren → Stem kleding en houding af → Gebruik dezelfde woorden en tempo als de ander → Ga gelijktijdig zitten en leun in als de ander dat doet — [[0463 - Former FBI Agent If They Do This Please RUN! Narcissists Favourite Trick]] `37:39`
 
 ## Verwant
-[[Strength training]], [[Psychodrama]], [[Mirror neuron]], [[ADHD]], [[Dorsolateral prefrontal cortex]], [[MDMA]], [[Somatic therapy]], [[Amygdala]], [[Body awareness]], [[Psychedelic therapy]], [[Community]], [[Trauma]], [[Parenting]], [[Neurofeedback]], [[Medication]]
+[[Dopamine]], [[Strength training]], [[Dorsolateral prefrontal cortex]], [[Neurofeedback]], [[Body awareness]], [[Trauma]], [[EMDR]], [[Attachment]], [[Creativiteit]], [[ADHD]], [[Insula]], [[Somatic therapy]], [[Psychodrama]], [[Loneliness]], [[Amygdala]]

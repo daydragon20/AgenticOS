@@ -13,4 +13,4 @@ afleveringen: 1
 - Trauma wordt biologisch gedefinieerd als alles wat copingmechanismen overweldigt en het brein verandert. Er zijn drie categorieën: acuut, chronisch en vicarieus; alle drie kunnen dezelfde hersenveranderingen geven. — [[0335 - The Childhood Trauma Doctor Your Childhood Trauma Changes The Shape Of Yo]] `19:51`
 
 ## Verwant
-[[Addiction]], [[Vicarious trauma]], [[Inflammation]], [[Sleep]], [[Curiosity]], [[Intergenerational trauma]], [[Limbic system]], [[Amygdala]], [[Trauma]], [[Multiple hit hypothesis]], [[Chronic trauma]], [[Shame]], [[Repetition compulsion]], [[Self-talk]], [[Biological age]]
+[[Vicarious trauma]], [[Post-trauma syndrome]], [[Trauma]], [[Epigenetics]], [[Neuroplasticity]], [[Victimhood]], [[Repetition compulsion]], [[Otherness]], [[Curiosity]], [[Amygdala]], [[Inflammation]], [[Intergenerational trauma]], [[Self-talk]], [[Opioid]], [[Cognitive blind spot]]

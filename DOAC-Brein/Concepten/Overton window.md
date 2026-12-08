@@ -13,4 +13,4 @@ afleveringen: 1
 - Zelfcensuur is wijdverbreid: mensen zeggen niet wat ze denken, waardoor opiniepeilingen minder accuraat zijn; comedy is cathartisch en kan het Overton-window verruimen. ⚠️ — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `01:25:14`
 
 ## Verwant
-[[Authenticity]], [[Novelty]], [[Skin]], [[Agency]], [[Youth]], [[Entrepreneurship]], [[Communication]], [[Regret]], [[Community]], [[Anxiety]], [[Alcohol]], [[Self-image]], [[Creativity]], [[Career]], [[Loneliness]]
+[[Dopamine]], [[Creativity]], [[Career]], [[Lifespan]], [[Mindfulness]], [[Thinking]], [[Public speaking]], [[Rejection]], [[Focus]], [[Failure]], [[Artificial intelligence]], [[Nuclear energy]], [[Cancel culture]], [[Resilience]], [[Hedonic treadmill]]

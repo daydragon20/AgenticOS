@@ -61,4 +61,4 @@ afleveringen: 10
 - **Dishabituatie van je leven**: Neem een pauze van partner of iets leuks → Probeer nieuwe dingen samen (activiteiten, film, seks) → Verander van omgeving of beweeg → Leer iets nieuws en rouleer rollen op werk → Voer experimenten in leven uit, zoals een pauze van sociale media — [[0299 - No.1 Neuroscientist NEW Research Explains Why Life, Work & Your Sex Life]] `1:25:45`
 
 ## Verwant
-[[Loneliness]], [[Communication]], [[Mindfulness]], [[Dopamine]], [[Trauma]], [[Relationship]], [[Attachment]], [[Social media]], [[Authenticity]], [[Mental health]], [[Compromise]], [[Sexual desire]], [[Pornography]], [[Self-awareness]], [[Intimacy]]
+[[Loneliness]], [[Communication]], [[Mindfulness]], [[Dopamine]], [[Trauma]], [[Relationship]], [[Attachment]], [[Social media]], [[Authenticity]], [[Intimacy]], [[Compromise]], [[Pornography]], [[Self-awareness]], [[Sexual desire]], [[Mental health]]

@@ -15,4 +15,4 @@ afleveringen: 2
 - Reguliere geneeskunde noemt ze 'geneeskunde voor het gemiddelde': gebaseerd op gerandomiseerde trials van medicijnen. Ze stelt dat een statine zo'n 100 tot 200 mensen moet behandelen voor één baat en dat leefstijl 70% van hartziekte voorkomt maar geen winstmotief heeft. ⚠️ — [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]] `08:51`
 
 ## Verwant
-[[Addiction]], [[Sleep]], [[Gut microbiome]], [[Fiber]], [[Trauma]], [[Homeostasis]], [[Advance care planning]], [[Marketing claims]], [[Empathy]], [[Longevity]], [[Vaping]], [[Social media]], [[Calorie balance]], [[Animal studies]], [[Genetic testing]]
+[[Trauma]], [[Gut microbiome]], [[Sleep]], [[Addiction]], [[Fiber]], [[Supplements]], [[Homeostasis]], [[Burden of proof]], [[Shared decision making]], [[Depression]], [[Medication side effects]], [[Advance care planning]], [[Relationship]], [[Mental health stigma]], [[Loneliness]]

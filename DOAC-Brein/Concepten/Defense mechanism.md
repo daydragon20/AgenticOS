@@ -22,4 +22,4 @@ afleveringen: 3
 - Een defensiemechanisme stopt iets ongezonds in iets dat gezond oogt: zelfwaarde in succes, woede in boksen of chirurgie. — [[0332 - The Relationship Therapist This Statistically Is The Best Age To Get Marr]] `01:07:15`
 
 ## Verwant
-[[Social media]], [[Accountability]], [[Resilience]], [[Pressure]], [[Leadership]], [[Authenticity]], [[Family]], [[Management style]], [[Support network]], [[Self-deprecating humor]], [[Sleep]], [[Structure]], [[Anxiety]], [[Men's mental health]], [[Work-life balance]]
+[[Pressure]], [[Leadership]], [[Social media]], [[Accountability]], [[Resilience]], [[Men's mental health]], [[Purpose]], [[Retirement]], [[Structure]], [[Mentality]], [[Self-deprecating humor]], [[Authenticity]], [[Support network]], [[Work-life balance]], [[Elite performance]]

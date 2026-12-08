@@ -28,4 +28,4 @@ afleveringen: 2
 - **Self-binding tegen verleiding**: Verwacht verlangen voordat het opkomt → Zet het apparaat in een kluis of buiten de slaapkamer → Haal chips, alcohol of cannabis uit huis → Verwijder het contact van je dealer en zeg dat hij niet moet bellen → Bouw ook mentale barrieres (gedachte-experimenten) en let op cues, inclusief emoties als HALT — [[0424 - The Dopamine Expert Doing This Once A Day Fixes Your Dopamine! What Alcoh]] `1:56:04`
 
 ## Verwant
-[[Stress]], [[Dopamine]], [[Habit loop]], [[Delayed gratification]], [[Extrinsic motivation]], [[Question-behavior effect]], [[Intrinsic motivation]], [[Cognitive dissonance]], [[Glycemic index]], [[Thought suppression]], [[Sleep]], [[Marshmallow experiment]], [[Willpower depletion]], [[New Year's resolution]], [[Habit replacement]]
+[[Dopamine]], [[Stress]], [[Question-behavior effect]], [[Habit replacement]], [[New Year's resolution]], [[Thought suppression]], [[Extrinsic motivation]], [[Marshmallow experiment]], [[Goal setting]], [[Willpower depletion]], [[Intrinsic motivation]], [[Cognitive dissonance]], [[Habit loop]], [[Glycemic index]], [[Sleep]]

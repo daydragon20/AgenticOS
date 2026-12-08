@@ -17,4 +17,4 @@ afleveringen: 1
 - Levensverzekeraars willen dat je langer leeft, lijfrenteverstrekkers dat je eerder overlijdt; sommige bedrijven doen beide en combineren een lijfrente en levensverzekering op hetzelfde leven. — [[0344 - World No. 1 Biohacking Expert I Tested 100,000 People's DNA. This Diet Wi]] `1:29:48`
 
 ## Verwant
-[[Photobiomodulation]], [[Strength training]], [[Cholesterol]], [[Mental health]], [[Routine]], [[Neurotransmitter]], [[Inflammation]], [[Mineral deficiency]], [[Sleep]], [[Immune system]], [[Omega-3]], [[Amino acids]], [[Longevity]], [[Habit]], [[ADHD]]
+[[Breathwork]], [[Social isolation]], [[Toxins]], [[Blue zones]], [[Sodium]], [[Biomarkers]], [[Strength training]], [[Purpose]], [[Habit]], [[Testosterone]], [[MTHFR]], [[Insulin resistance]], [[ADHD]], [[Migraine]], [[Aging]]

@@ -17,4 +17,4 @@ afleveringen: 2
 - Hij belegde vanaf 23 en bouwde bedrijven op zodat zijn toekomst gedekt is; hij zegt dat hij niet meer hoeft te werken. Hij had zichzelf als jongere een pensioendatum van 35 gesteld. — [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]] `1:05:22`
 
 ## Verwant
-[[Resilience]], [[OCD]], [[Ambition]], [[Fake it till you make it]], [[Consistency]], [[Sleep]], [[Autism]], [[Self-defense]], [[Injury]], [[Social media]], [[Imposter syndrome]], [[Ego]], [[Parenting]], [[Anxiety]], [[Hypnotherapy]]
+[[Resilience]], [[Autism]], [[Mental toughness]], [[Fake it till you make it]], [[Martial arts]], [[Ambition]], [[Financial stress]], [[Hypnotherapy]], [[Parenting]], [[Nutrition]], [[Anxiety]], [[Ego]], [[Consistency]], [[Social media]], [[Imposter syndrome]]

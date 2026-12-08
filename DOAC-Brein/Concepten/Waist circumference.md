@@ -16,4 +16,4 @@ afleveringen: 1
 - Metabole gezondheid beoordeel je met vijf markers: tailleomvang, bloeddruk, nuchtere glucose, HDL en triglyceriden; LDL (het 'slechte cholesterol') gebruikt hij daarvoor niet. ⚠️ — [[0240 - No.1 Heart Surgeon Cardio Is A Waste Of Time For Weight Loss! Philip Ovad]] `32:52`
 
 ## Verwant
-[[Sugar]], [[Cholesterol]], [[Continuous glucose monitor]], [[Whole food]], [[HDL cholesterol]], [[Processed food]], [[Sleep]], [[Longevity]], [[Visceral fat]], [[Cardio]], [[Triglycerides]], [[Fasting glucose]], [[Metabolic health]], [[Supplements]], [[Gary Taubes]]
+[[Supplements]], [[Resistance training]], [[Visceral fat]], [[Blood pressure]], [[Sugar]], [[Metabolic health]], [[Triglycerides]], [[Insulin resistance]], [[Longevity]], [[Carnivore diet]], [[Cholesterol]], [[Gary Taubes]], [[Processed food]], [[Cardio]], [[Vegan diet]]

@@ -17,4 +17,4 @@ afleveringen: 1
 - Herhaald gedrag uit het verleden voorspelt herhaald gedrag in de toekomst, niet gedrag in het algemeen. Open vragen met zwijgen laten zien wat iemand herhaaldelijk doet, denkt en voelt. — [[0140 - How To Find Ultimate Fulfilment At Work Marcus Buckingham]] `24:19`
 
 ## Verwant
-[[Weakness]], [[Person-job fit]], [[Strengths]], [[Teams]], [[Red threads]], [[Peter principle]], [[Employee engagement]], [[Active listening]], [[Meditation]], [[Theory X and Y]], [[Check-in]], [[Relationship]], [[Feedback]], [[Flow]], [[Burnout]]
+[[Stammering]], [[Marketing & sales]], [[Ouderschap & opvoeding]], [[Relationship]], [[Carrière & werk]], [[Psychometrics]], [[Meditation]], [[Promotion]], [[Check-in]], [[Communicatie & invloed]], [[Red threads]], [[Person-job fit]], [[Growth mindset]], [[Strengths]], [[Manager]]

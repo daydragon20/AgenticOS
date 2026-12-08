@@ -19,4 +19,4 @@ afleveringen: 1
 - Gangbare geurkaarsen (paraffine) geven benzeen, tolueen, formaldehyde, ultrafijne deeltjes, VOS en onbekende geurstoffen en kleurstoffen vrij; 'soy blend' kan grotendeels paraffine zijn omdat de Consumer Product Safety Commission alleen op de verpakking en het lont let, niet op de wasingrediënten. — [[0405 - No.1 Toxicologist Stop Using Scented Candles! These Products Were Making]] `1:33:42`
 
 ## Verwant
-[[Endocrine disruptor]], [[Fertility]], [[Environmental justice]], [[Habit]], [[Vaping]], [[Diet]], [[Phthalates]], [[Water filtration]], [[Detoxification]], [[Precautionary principle]], [[Exercise]], [[Cosmetics]], [[Indoor air quality]], [[Cancer]], [[Epigenetics]]
+[[Cosmetics]], [[Dust]], [[Detoxification]], [[Endocrine disruptor]], [[Habit]], [[Epigenetics]], [[Exercise]], [[Ultrafine particles]], [[Obesogen]], [[Precautionary principle]], [[Fragrance]], [[Cookware]], [[Matcha]], [[PFAS]], [[Microplastics]]

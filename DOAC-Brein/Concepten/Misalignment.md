@@ -14,4 +14,4 @@ afleveringen: 1
 - Weinstein noemt vijf risico's: (1) kwaadwillende AI, (2) misaligned autonome agents, (3) verwarring van het menselijk intellect, (4) rijkdomsroof en misbruik door gebruikers, (5) versnelling van processen die leiden tot oorlog en nucleaire escalatie. — [[0469 - AI AGENTS EMERGENCY DEBATE These Jobs Won't Exist In 24 Months! Containme]] `1:50:01`
 
 ## Verwant
-[[Authenticity]], [[Hypernovelty]], [[Moat]], [[Containment]], [[AGI]], [[Collective action problem]], [[Universal basic income]], [[Prototyping]], [[Singularity]], [[Job displacement]], [[Emergence]], [[Meaning]], [[Autonomous weapons]], [[Complex systems]], [[Creation vs consumption]]
+[[Hypernovelty]], [[Complex systems]], [[Job displacement]], [[Moat]], [[Lifelong learning]], [[Meaning]], [[Singularity]], [[Prototyping]], [[Autonomous weapons]], [[Vibe coding]], [[High agency]], [[Authenticity]], [[Universal basic income]], [[One-on-one tutoring]], [[Emergence]]

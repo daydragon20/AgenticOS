@@ -16,4 +16,4 @@ afleveringen: 1
 - Ouders van oudere generaties leerden geen emoties bespreken; je kunt zijwaarts en neerwaarts (partner, kinderen) wel oefenen maar omhoog is moeilijk. Hij concludeert dat zijn vader deed wat hij kon. — [[0244 - Macklemore How I Destroyed My Addiction & Overcame My Darkest Times]] `1:13:02`
 
 ## Verwant
-[[Fear of missing out]], [[Authenticity]], [[Gratitude]], [[Instant gratification]], [[Addiction]], [[ADHD]], [[Social media]], [[Enabling]], [[Gaslighting]], [[Rehab]], [[Trauma]], [[Ego]], [[Exercise]], [[Al-Anon]], [[Relapse]]
+[[Rock bottom]], [[Creativity]], [[Surrender]], [[Spiritual practice]], [[Meaning]], [[Trauma]], [[Gratitude]], [[Victimhood]], [[Authenticity]], [[Al-Anon]], [[Service]], [[ADHD]], [[Rehab]], [[Compassion]], [[Gaslighting]]

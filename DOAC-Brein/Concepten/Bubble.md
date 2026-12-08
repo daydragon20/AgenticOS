@@ -25,4 +25,4 @@ afleveringen: 1
 - Werkloosheid heeft twee oorzaken: de technologische vervanging en het knappen van de zeepbel, waarbij bedrijven overleven door mensen te ontslaan. — [[0602 - Ray Dalio I Predicted The 2008 Crash, I Know What Comes Next]] `37:06`
 
 ## Verwant
-[[Unemployment]], [[Collateral]], [[Wealth tax]], [[Gold]], [[Geopolitics]], [[Bitcoin]], [[Productivity]], [[Entrepreneurship]], [[Capitalism]], [[Big cycle]], [[Leverage]], [[Strait of Hormuz]], [[Debt cycle]], [[Education]], [[Diversification]]
+[[Productivity]], [[Inflation]], [[Education]], [[Career]], [[Big cycle]], [[Adaptability]], [[Debt cycle]], [[Capital controls]], [[Personality]], [[Diversification]], [[Strait of Hormuz]], [[Capitalism]], [[Gold]], [[Bitcoin]], [[Geopolitics]]

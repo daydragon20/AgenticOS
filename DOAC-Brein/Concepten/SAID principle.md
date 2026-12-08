@@ -19,4 +19,4 @@ afleveringen: 2
 - Wat je traint, kun je beter volhouden: schrijven, podcasten of tillen kost minder energie na stress-inoculatie. Vermijden omdat iets moeilijk is, verergert de achteruitgang (atrofie leidt tot atrofie). — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `1:21:06`
 
 ## Verwant
-[[Vitamin D]], [[Sleep]], [[Longevity]], [[Circadian rhythm]], [[Creatine]], [[Caffeine]], [[Grip strength]], [[Melatonin]], [[Aging]], [[Inflammation]], [[Progressive overload]], [[Carbohydrate]], [[Strength training]], [[Allostatic load]], [[Heart rate variability]]
+[[Grip strength]], [[Vitamin D]], [[Progressive overload]], [[Aging]], [[Longevity]], [[Inflammation]], [[Melatonin]], [[Sleep]], [[Caffeine]], [[Creatine]], [[Circadian rhythm]], [[Nervous system]], [[Strength training]], [[Carbohydrate]], [[Reference range]]

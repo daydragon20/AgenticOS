@@ -14,4 +14,4 @@ afleveringen: 2
 - Je onbewuste is een sterke cue-lezer (je ruikt bijvoorbeeld adrenaline), dus gevoelens bij iemand zijn een reden voor extra onderzoek, niet voor meteen afbreken. Verwachting kan ook zichzelf bewaarheiden (Pygmalion). — [[0414 - The Body Language Expert Stop Using This, It’s Making People Dislike You,]] `1:22:35`
 
 ## Verwant
-[[Emotional contagion]], [[Attraction]], [[Stress]], [[Confidence]], [[Gratitude]], [[Choice rationalization]], [[Common ground]], [[Behavioral design]], [[Optimism]], [[Parenthood]], [[Investing]], [[Risk]], [[Relationships]], [[U-shape of happiness]], [[Storytelling]]
+[[Emotional contagion]], [[Confidence]], [[Stress]], [[Attraction]], [[Hedonic adaptation]], [[Confirmation bias]], [[Parenthood]], [[Storytelling]], [[Choice rationalization]], [[Self-fulfilling prophecy]], [[Ageing]], [[Depression]], [[Meaning]], [[Divorce]], [[Persuasion]]

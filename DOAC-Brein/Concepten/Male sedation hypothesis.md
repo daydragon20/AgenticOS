@@ -13,4 +13,4 @@ afleveringen: 1
 - Male sedation hypothesis: seksloosheid bij jonge mannen steeg sterk (8% naar 28%) maar het geweld dat bij 'young male syndrome' hoort steeg niet mee. Williamson denkt dat porno (kleine dosis voortplantingsprikkel), games (kameraadschap, doelen, status) en social media mannen verdoven. In tijd van vrede is dat marginaal beter dan gevaarlijke mannen, maar niet optimaal. ⚠️ — [[0237 - Chris Williamson The Shocking New Research On Why Men And Women Are No Lo]] `1:28:05`
 
 ## Verwant
-[[Learning by teaching]], [[Authenticity]], [[Status]], [[Habit formation]], [[Dating apps]], [[Mating market]], [[Relationships]], [[Social skills]], [[Trade-offs]], [[Young male syndrome]], [[Communication]], [[Regret]], [[Imposter syndrome]], [[Anxiety cost]], [[Hypergamy]]
+[[Trade-offs]], [[Dating apps]], [[Self-confidence]], [[Fertility window]], [[Fear of failure]], [[Learning by teaching]], [[Authenticity]], [[Young male syndrome]], [[Tall girl problem]], [[Embodiment]], [[Hypergamy]], [[Social skills]], [[Loneliness]], [[Opportunity cost]], [[Self-trust]]

@@ -3,10 +3,10 @@ type: thema
 ---
 # Technologie & AI
 
-58 afleveringen.
+63 afleveringen.
 
 ## Kernconcepten
-[[Artificial intelligence]], [[Universal basic income]], [[Social media]], [[Superintelligence]], [[Job displacement]], [[AI alignment]], [[Entrepreneurship]], [[Parenting]], [[Loneliness]], [[Existential risk]], [[Inequality]], [[Geopolitics]], [[Wealth tax]], [[Resilience]], [[Deepfake]], [[Large language model]], [[Consciousness]], [[Inflation]], [[Recursive self-improvement]], [[Algorithm]], [[Empathy]], [[Work-life balance]], [[Cybersecurity]], [[Autonomous weapons]], [[Authenticity]], [[Product-market fit]], [[Hiring]], [[Grief]], [[Leadership]], [[Creativity]], [[Regulation]], [[Competition]], [[Misinformation]], [[Echo chamber]], [[Meditation]], [[Purpose]], [[Meaning of life]], [[Company culture]], [[Automation]], [[Bitcoin]]
+[[Artificial intelligence]], [[Universal basic income]], [[Social media]], [[Superintelligence]], [[AI alignment]], [[Job displacement]], [[Loneliness]], [[Existential risk]], [[Consciousness]], [[Entrepreneurship]], [[Parenting]], [[Large language model]], [[Inequality]], [[Geopolitics]], [[Wealth tax]], [[Resilience]], [[Deepfake]], [[Meditation]], [[Autonomous weapons]], [[Inflation]], [[Recursive self-improvement]], [[Grief]], [[Algorithm]], [[Empathy]], [[Work-life balance]], [[Creativity]], [[Cybersecurity]], [[Authenticity]], [[Product-market fit]], [[Hiring]], [[Bitcoin]], [[Capitalism]], [[Religion]], [[Simulation hypothesis]], [[Sleep]], [[Leadership]], [[AGI]], [[Regulation]], [[Competition]], [[Artificial general intelligence]]
 
 ## Afleveringen
 - [[0638 - AI Bubble JPMorgan's Michael Cembalest on the Risk of a Market Crash]]
@@ -37,6 +37,11 @@ type: thema
 - [[0586 - Christian Apologist The Truth About Christianity (And Why Atheism Is Fadi]]
 - [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]]
 - [[0584 - EMERGENCY DEBATE The Economy Is About To Collapse! The 2026 AI Crisis Nob]]
+- [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]]
+- [[0508 - Roman Yampolskiy These Are The Only 5 Jobs That Will Remain In 2030 & Pro]]
+- [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]]
+- [[0499 - Ex-Google Exec (Mo Gawdat) on AI The Next 15 Years Will Be Hell Before We]]
+- [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]]
 - [[0493 - Eric Weinstein (Ex-Harvard Physicist) The Collapse Has Already Started! J]]
 - [[0492 - WW3 Threat Assessment The War Has Quietly Started & No One’s Trying to St]]
 - [[0483 - Godfather of AI I Tried to Warn Them, But We’ve Already Lost Control! Geo]]

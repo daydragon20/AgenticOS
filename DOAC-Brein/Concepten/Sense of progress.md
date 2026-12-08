@@ -20,4 +20,4 @@ afleveringen: 1
 - **Van niet-hardlopen naar marathon**: Laat een vriend die al loopt je meenemen en schrijf je in voor een halve marathon. → Train samen en zie de verbetering week na week. → Schrijf je na de halve in voor een volledige marathon. — [[0347 - Russ Cook (Hardest Geezer) I Haven't Told The Whole Truth About Africa!,]] `34:42`
 
 ## Verwant
-[[Gratitude]], [[Mental health]], [[Routine]], [[Compromise]], [[Risk taking]], [[Safety]], [[Emotional suppression]], [[Responsibility]], [[Relationships]], [[Gambling addiction]], [[Regret]], [[Networking]], [[Family relationships]], [[Verslaving]], [[Avoidant attachment]]
+[[Responsibility]], [[Rock bottom]], [[Risk taking]], [[Role model]], [[Purpose]], [[Networking]], [[Gratitude]], [[Normality]], [[Emotional suppression]], [[Fame]], [[Leadership]], [[Gambling addiction]], [[Ultra running]], [[Teamwork]], [[Regret]]

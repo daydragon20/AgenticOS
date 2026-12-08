@@ -18,4 +18,4 @@ afleveringen: 1
 - Eerlijke gesprekken over wat te verwachten bij sterven nemen geen hoop weg maar herstellen agency. Pijn is vrijwel altijd te beheersen; de grootste mythe is dat sterven zwaar pijnlijk is. — [[0625 - What Do 1,500 Dying Patients Reveal About Love, Regret & The Afterlife]] `26:47`
 
 ## Verwant
-[[Gratitude]], [[Delirium]], [[Meaning of life]], [[Hospice care]], [[Sleep]], [[Longevity]], [[Hope]], [[Relationships]], [[Forgiveness]], [[Attachment style]], [[Death]], [[Children and death]], [[Regret]], [[Trauma]], [[Consciousness]]
+[[Attachment style]], [[Psychedelics]], [[Blue zones]], [[Acceptance]], [[Children and death]], [[Trauma]], [[Hope]], [[Gratitude]], [[Mindfulness]], [[Forgiveness]], [[Spirituality]], [[Loneliness]], [[Longevity]], [[Regret]], [[End-of-life dreams and visions]]

@@ -55,4 +55,4 @@ afleveringen: 11
 - **Verantwoordelijkheid nemen na kwetsuur (stap 4 AA)**: Valideer dat je onrecht is aangedaan → Schrijf de wrok op: wie deed wat precies → Vraag of er iets is wat je zelf bijdroeg of kon doen → Kijk of voortdurend ruminatie zelf een probleem is → Verander wat je wel kunt veranderen — [[0424 - The Dopamine Expert Doing This Once A Day Fixes Your Dopamine! What Alcoh]] `1:25:35`
 
 ## Verwant
-[[Trauma]], [[Personal responsibility]], [[Anxiety]], [[Communication]], [[Identity]], [[Boundaries]], [[Self-awareness]], [[Parenting]], [[Resilience]], [[Vulnerability]], [[Empathy]], [[Stress]], [[Mental health]], [[Social media]], [[Neuroplasticity]]
+[[Trauma]], [[Anxiety]], [[Personal responsibility]], [[Communication]], [[Identity]], [[Boundaries]], [[Self-awareness]], [[Parenting]], [[Resilience]], [[Vulnerability]], [[Stress]], [[Empathy]], [[Neuroplasticity]], [[Social media]], [[Mental health]]

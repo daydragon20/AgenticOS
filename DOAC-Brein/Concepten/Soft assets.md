@@ -18,4 +18,4 @@ afleveringen: 1
 - Soft assets (kennis, vaardigheden, netwerk) compounden en voorspellen het grotere inkomen later; een 5% of zelfs 30% hoger salaar is niet het criterium voor een baankeuze. — [[0417 - Reid Hoffman, LinkedIn Founder It’s Time To Quit Your Job When You Feel T]] `2:13:42`
 
 ## Verwant
-[[Tour of duty]], [[Reference check]], [[Freedom of reach]], [[Contrarian bet]], [[Risk]], [[Infinite learner]], [[Product-market fit]], [[Social media]], [[Plan ABZ]], [[Management]], [[Agency]], [[Culture]], [[Compound interest]], [[Entrepreneurship]], [[General purpose technology]]
+[[Reference check]], [[Blitzscaling]], [[Plan ABZ]], [[Friendship]], [[General purpose technology]], [[Meaning]], [[Career]], [[Networking]], [[Relationship]], [[Pivot]], [[Co-founder]], [[Contrarian bet]], [[Prompting]], [[Culture]], [[Leadership]]

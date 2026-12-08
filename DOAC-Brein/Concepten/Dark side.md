@@ -25,4 +25,4 @@ afleveringen: 5
 - Een leven vol dodgy kanten aan vaders kant (verslavingen) en lichtheid van moeders kant gaf haar zowel een donkere scherpte als een lichte kant; zonder dat zou ze minder interessant zijn als performer. — [[0348 - Rebel Wilson I Experimented With Ozempic! Childhood Trauma Was The Reason]] `15:44`
 
 ## Verwant
-[[Work-life balance]], [[Happiness]], [[Mental health]], [[Accountability]], [[Trauma]], [[Attention to detail]], [[Leadership]], [[Mentorship]], [[Storytelling]], [[Resilience]], [[Parenting]], [[Burnout]], [[Fertility]], [[Childhood trauma]], [[Mindset]]
+[[Work-life balance]], [[Happiness]], [[Trauma]], [[Leadership]], [[Mentorship]], [[Attention to detail]], [[Accountability]], [[Mental health]], [[Storytelling]], [[Resilience]], [[Parenting]], [[Burnout]], [[Childhood trauma]], [[Fertility]], [[Sacrifice]]

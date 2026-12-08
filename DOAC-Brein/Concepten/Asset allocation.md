@@ -20,4 +20,4 @@ afleveringen: 2
 - Als single van 25 zonder gezin of verhuurplan zou hij geen huis kopen: een gespreide portefeuille is beter tot je een gezin sticht. Een huis is voor gezinsvorming, verhuur is een apart bedrijf. — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `01:06:17`
 
 ## Verwant
-[[Debt]], [[Bitcoin]], [[Risk]], [[Goal setting]], [[Compound interest]], [[Entrepreneurship]], [[Artificial intelligence]], [[Happiness]], [[Everything Code]], [[Financial crisis]], [[Cryptocurrency]], [[Health trends]], [[Nature]], [[Saving]], [[Solana]]
+[[Debt]], [[Compound interest]], [[Bitcoin]], [[Risk]], [[Artificial intelligence]], [[Happiness]], [[Goal setting]], [[Entrepreneurship]], [[Dopamine]], [[Comfort zone]], [[Wealth]], [[Investing mistakes]], [[Inflation]], [[Lifestyle bank]], [[Secular trend]]

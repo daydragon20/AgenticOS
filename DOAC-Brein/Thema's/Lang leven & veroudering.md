@@ -3,10 +3,10 @@ type: thema
 ---
 # Lang leven & veroudering
 
-53 afleveringen.
+59 afleveringen.
 
 ## Kernconcepten
-[[Sleep]], [[Insulin resistance]], [[Alcohol]], [[Intermittent fasting]], [[Protein]], [[Circadian rhythm]], [[Alzheimer's disease]], [[Sarcopenia]], [[Cortisol]], [[Vitamin D]], [[Mitochondria]], [[Menopause]], [[Ultra-processed food]], [[Gut microbiome]], [[Dopamine]], [[Inflammation]], [[Exercise]], [[Muscle mass]], [[GLP-1]], [[Longevity]], [[Estrogen]], [[Testosterone]], [[Obesity]], [[Ketogenic diet]], [[Visceral fat]], [[Hormone replacement therapy]], [[Stress]], [[Creatine]], [[Omega-3]], [[Dementia]], [[Fasting]], [[Fiber]], [[PCOS]], [[Menstrual cycle]], [[Strength training]], [[Cancer]], [[VO2 max]], [[Sugar]], [[Mediterranean diet]], [[Progressive overload]]
+[[Sleep]], [[Insulin resistance]], [[Intermittent fasting]], [[Alcohol]], [[Protein]], [[Circadian rhythm]], [[Gut microbiome]], [[Alzheimer's disease]], [[Inflammation]], [[Vitamin D]], [[Cortisol]], [[Dopamine]], [[Menopause]], [[Sarcopenia]], [[Ultra-processed food]], [[Mitochondria]], [[Exercise]], [[Longevity]], [[Visceral fat]], [[Fasting]], [[PCOS]], [[Estrogen]], [[Muscle mass]], [[GLP-1]], [[Omega-3]], [[Autophagy]], [[Ketogenic diet]], [[Dementia]], [[Testosterone]], [[Hormone replacement therapy]], [[Creatine]], [[Obesity]], [[Menstrual cycle]], [[Heart rate variability]], [[Stress]], [[Healthspan]], [[Fiber]], [[Strength training]], [[Cancer]], [[VO2 max]]
 
 ## Afleveringen
 - [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]]
@@ -17,6 +17,12 @@ type: thema
 - [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]]
 - [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]]
 - [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]]
+- [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]]
+- [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]]
+- [[0507 - Water Fasting Scientist Surprising Link Between Fasting & Cancer! Fasting]]
+- [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]]
+- [[0501 - No.1 Herbal Medicine Expert This Over The Counter Drug Is Quietly Killing]]
+- [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]]
 - [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]]
 - [[0476 - Your Toes Can Predict If You'll Die Early And Heres's How To Fix Your Pla]]
 - [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]]

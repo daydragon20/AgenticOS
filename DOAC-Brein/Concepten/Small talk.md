@@ -51,4 +51,4 @@ afleveringen: 5
 - **3-2-1 voor smalltalk**: Luister naar het onderwerp van de ander → Antwoord met drie stappen, twee soorten of een enkel ding → Rond kort af om niet in grote gesprekken te raken — [[0449 - The Public Speaking Expert This Speaking Mistake Makes People Ignore You!]] `1:39:46`
 
 ## Verwant
-[[Vulnerability]], [[Active listening]], [[Boundaries]], [[Body language]], [[Authenticity]], [[Gratitude]], [[People pleasing]], [[Relationships]], [[Parenting]], [[Career]], [[Resilience]], [[Emotional intelligence]], [[Public speaking]], [[Sales]], [[Communication]]
+[[Vulnerability]], [[Body language]], [[Boundaries]], [[Active listening]], [[Career]], [[Emotional intelligence]], [[Gratitude]], [[Authenticity]], [[Parenting]], [[People pleasing]], [[Resilience]], [[Relationships]], [[Sales]], [[Trauma]], [[Persuasion]]

@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 59
+afleveringen: 61
 ---
 # Identity
 
-*Komt voor in 59 aflevering(en).*
+*Komt voor in 61 aflevering(en).*
 
 ## Hoe gasten het zien
 - Een label (atleet, social-media-ceo) geeft comfort en gemeenschap maar kan beperken; je mag meerdere carrières en identiteiten hebben. — [[0066 - I Won 11 World Titles Because They Said I Couldn't - Anna Hemmings MBE]]
@@ -51,6 +51,8 @@ afleveringen: 59
 - Een beeld van wie je denkt te zijn dat je beter kunt loslaten of als rol bekijken. — [[0464 - Shaolin Warrior Monk The Hidden Epidemic Nobody Is Talking About! This Mo]]
 - Wie je denkt te zijn en hoe anderen je zien zijn beide deel van wie je bent; verwar identiteit niet met gedrag. — [[0482 - The Sex Expert (Esther Perel) The Relationship Crisis No One Talks About]]
 - Je functietitel als identiteit en externe bevestiging maken loslaten van een carrière moeilijk. — [[0495 - Finance Expert The Truth About Buying a House and How Her 652015 Rule Bui]]
+- Etiketten als CEO of professor zijn beschrijvingen, niet wie je werkelijk bent. — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]]
+- Na de band moest iedereen uitzoeken wie hij is los van 'Louis in One Direction'. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]]
 - Labels zoals beroep of titel maken je kleiner en sluiten je op; zonder label sta je open voor uitnodigingen. — [[0617 - How Do You Know When Your Art Is Actually Finished]]
 - Kinderen van onafhankelijk Oekraïne zien het zwart-wit; Zelenskyy's generatie groeide op tussen twee werelden. — [[0626 - President Zelenskyy Leading Ukraine Through War and the Cost of Peace]]
 
@@ -104,6 +106,10 @@ afleveringen: 59
 - **Pas je doen aan in plaats van in je verleden te blijven hangen: je bent wat je nu doet.** — Identiteit is geen essentie; wat je nu doet bepaalt de ervaring. — [[0462 - Top Neuroscientist Anxiety Is A Predictive Error In The Brain! Heres The]] `2:01:03`
 - **Neem mensen die je niet kent niet te serieus en wees voorzichtig wie je toelaat.** — Mensen zien slechts een fractie van jou. — [[0464 - Shaolin Warrior Monk The Hidden Epidemic Nobody Is Talking About! This Mo]] `1:15:41`
 - **Schrijf op wat anderen zeggen en wat je innerlijke stem zegt als je een grote stap overweegt.** — Je innerlijke stem verdwijnt gemakkelijk in de ruis. — [[0495 - Finance Expert The Truth About Buying a House and How Her 652015 Rule Bui]] `1:56:32`
+- **Neem de stilte als route om jezelf te kennen: leg alle concepten en verhalen over jezelf neer.** — Gedachten zijn nuttig in het spel maar zijn geen waarheid over wie je bent. — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]] `27:27`
+- **Probeer te stoppen met jezelf bewijzen en vergelijken met anderen.** — Gevoelens van ontoereikendheid en competitie komen voort uit een te klein zelfbeeld. — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]] `30:01`
+- **Haal je identiteit niet uit prestaties, titels of lof.** — Over duizend jaar kent niemand ons; je leert wie je bent door te zien wat je niet bent. — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]] `1:45:15`
+- **Zoek een concrete manier om jezelf via een vaardigheid te kennen als meditatie niet bij je past.** — Het is een concrete manier om jezelf via een perspectief te kennen. — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]] `33:39`
 
 ## Inzichten
 - Johnny Wilkinson zegt dat het winnen van de rugby-wereldbeker niet belangrijker is dan afwassen: beide zijn je lichaam bewegen naar een doel. Maak je het ene waardevoller, dan ben je minder waard zodra je het niet meer doet. — [[0060 - Lessons From 50 Of The Worlds Greatest Minds with Jake Humphrey]] `19:40`
@@ -305,6 +311,22 @@ afleveringen: 59
 - Identiteit is niet gelijk aan gedrag, en bestaat uit hoe je jezelf ziet en hoe anderen je zien; de JFK-douanelijnen (toerist, Amerikaan, ingezetene) illustreren het verschil tussen interne en externe erkenning. — [[0482 - The Sex Expert (Esther Perel) The Relationship Crisis No One Talks About]] `1:06:24`
 - Wie zich bezighoudt met een pad dat hij echt wil volgen, krijgt moed voor moeilijke keuzes; interesse volstaat niet, je moet geobsedeerd zijn. — [[0495 - Finance Expert The Truth About Buying a House and How Her 652015 Rule Bui]] `1:55:30`
 - Een carrière opgeven is moeilijker door identiteit en schuldgevoel (vooral bij immigrantenouders die zekerheid zien in een vaste baan) dan door cijfers. — [[0495 - Finance Expert The Truth About Buying a House and How Her 652015 Rule Bui]] `2:03:51`
+- Het idee dat je een lichaam van 160 lb in ruimte-tijd bent dat snel dood gaat, is ook slechts een theorie. Wie dat gelooft voelt zich klein en onbelangrijk en gaat concurreren, ook tussen religies en landen. — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]] `26:56`
+- Om te weten wie je bent leg je alle concepten, verhalen en identiteiten neer en wees je in stilte jezelf zonder iets tussen jou en jou; dan staat werkelijkheid tegenover werkelijkheid. — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]] `27:59`
+- Als je beseft dat je de wereld zelf rendert (zoals de rode Mustang in een VR-spel alleen bestaat als je kijkt) en dus niets hoeft te bewijzen, valt de basis weg voor ego, competitie en minderwaardigheidsgevoel. ⚠️ — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]] `30:01`
+- Volgens hem is het niet nodig om te mediteren om jezelf te kennen; iemand die geen wetenschap doet kan zichzelf kennen via bijvoorbeeld muziek of sport. — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]] `33:39`
+- Hoffman is zich bewust van zijn eigen identificatie met zijn lichaam: emotioneel gelooft hij het niet. Een pistool tegen zijn hoofd zou hem doen schrikken. Overtuiging is dus iets anders dan integratie. — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]] `51:14`
+- Beeld: je bent niet het personage in het boek maar de auteur, en Hoffman is een personage; het ene bewustzijn houdt van alle personages evenveel als het zichzelf begrijpt. ⚠️ — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]] `1:14:07`
+- Hoffman ervaart zelf stress en lijden en stelt dat dat voortkomt uit het geloven van illusies: dat hij iets moet worden, beter moet zijn of iets moet bewijzen. Lijden zit in identificatie met het avatar; hij koos dat om wakker te worden. ⚠️ — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]] `1:41:35`
+- Over een eeuw of een millennium kent niemand ons; dat betekent niet dat je waardeloos bent maar dat je niet zonder identiteit uit dit spel hoeft te halen. Het leven vol irritaties leert vooral 'ja' te zeggen tegen wat gebeurt en niet te weerstaan. — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]] `1:44:44`
+- Binnen de band worstelde hij vooral met persoonlijke waarde: hij kreeg geen tv-tijd in zijn audities en zong weinig solo's, dus voelde hij zich achter lopen en kon hij nergens naar de oorzaak vragen. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]] `29:57`
+- Simon Cowell gebruikte zijn naam en gaf hem het gevoel dat hij gewaardeerd werd, wat bij een 19-jarige als een spreuk werkt. Het bleek pas bij zijn soloperiode dat dit geen echte garantie was. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]] `32:29`
+- Hij wilde bij de pauze een tijdsindicatie (een jaar, vijf, tien jaar) maar kreeg geen antwoord, wellicht omdat niemand durfde te zeggen wat ze eigenlijk wisten. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]] `43:56`
+- Zichzelf kennen bepaalt de beste muziek: wie nog uitzoekt wie hij als volwassene is, kan moeilijk bepalen wie hij als artiest wil zijn. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]] `52:14`
+- Hij praat selectief over de verliezen omdat hij er niet door gedefinieerd wil worden en omdat tabloids het steeds opnieuw als narratief gebruiken. Het uitbrengen van 'Two of Us' opende de deur naar vragen en het projecteren van andermans trauma op hem. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]] `1:21:13`
+- Liam Payne werd vaak verkeerd begrepen: hij was veilig, voorzichtig en zonder filter, en wilde graag gemogen worden. Wie hem hard beoordeelde, zag niet dat hij na de band nog zocht naar zijn plek in het openbaar. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]] `1:29:40`
+- Na de band moest iedereen zijn ontwikkelperiode als solo-artiest in het openbaar doen; die zoektocht naar 'wie ben ik buiten One Direction' is intimiderend en maakt je makkelijk te misverstaan. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]] `1:33:48`
+- Hij voelt zich nu waardig voor zijn succes; hij had moed nodig om zich 'artiest' te noemen en schrijft dat deels toe aan imposter syndrome. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]] `1:50:14`
 - Elk label dat je op jezelf plakt of dat je krijgt maakt je kleiner; wie zich niet laat vastzetten mist minder uitnodigingen. Succes maakt mensen vaak smaller. — [[0617 - How Do You Know When Your Art Is Actually Finished]] `08:42`
 - Hij had een jaar nodig na het uit huis gaan om te scheiden wat in zijn hoofd van hem was en wat van zijn ouders. Mensen herhalen vaak ambities van Instagram of ouders; zoek een praktijk die je in jezelf grondt (meditatie, therapie), en weet dat er geen snelle weg is. — [[0617 - How Do You Know When Your Art Is Actually Finished]] `2:12:28`
 - De serie Servant of the People kwam voort uit een idee van 10-12 jaar oud: een gewone man zonder politiek verleden wordt president. De politieke partij was geen berekend plan maar een samenvallen van maatschappelijke stemming en zijn eigen motivatie na de bezetting van Krim en Donbas. — [[0626 - President Zelenskyy Leading Ukraine Through War and the Cost of Peace]] `16:09`
@@ -321,4 +343,4 @@ afleveringen: 59
 - **Besluit tot verandering vastleggen**: Kies expliciet welk aspect van je identiteit je wilt veranderen → Neem de beslissing met intense emotie en onthoud wanneer en waar → Schrijf de keuzes op en herinner jezelf aan het waarom — [[0450 - Dr. Joe Dispenza Secret To Living Without Fear & Anxiety Forever! Your Mi]] `43:17`
 
 ## Verwant
-[[Resilience]], [[Trauma]], [[Mental health]], [[Relationships]], [[Communication]], [[Anxiety]], [[Gratitude]], [[Creativity]], [[Grief]], [[Happiness]], [[Vulnerability]], [[Parenting]], [[Emotional regulation]], [[Authenticity]], [[Purpose]]
+[[Resilience]], [[Trauma]], [[Anxiety]], [[Mental health]], [[Creativity]], [[Grief]], [[Communication]], [[Relationships]], [[Gratitude]], [[Happiness]], [[Vulnerability]], [[Parenting]], [[Purpose]], [[Emotional regulation]], [[Authenticity]]

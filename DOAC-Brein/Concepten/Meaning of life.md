@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 8
+afleveringen: 9
 ---
 # Meaning of life
 
-*Komt voor in 8 aflevering(en).*
+*Komt voor in 9 aflevering(en).*
 
 ## Hoe gasten het zien
 - Steven definieert het als het creëren en leven van een betekenisvol leven, subjectief voor elk persoon. — [[0071 - Extremely Honest Q&A]]
@@ -41,6 +41,7 @@ afleveringen: 8
 - Keating's drijfveer verschoof van de Nobelprijs (om zijn vader te overtreffen) naar leven om jezelf te imponeren; nu zijn vader dood is, betekent de prijs minder. — [[0411 - Brian Keating I’m Spending $200 Million To Explore Why We Exist! How God]] `1:33:23`
 - Vooruitgang voelt goed, welk terrein ook; Keating leert zijn studenten hun sterktes te benutten in plaats van alleen zwaktes te verbeteren. Volgens Freud gaat het leven om werk en liefde. — [[0411 - Brian Keating I’m Spending $200 Million To Explore Why We Exist! How God]] `1:43:08`
 - Een tegenslag (ontslag bij Stanford) bleek de beste gebeurtenis: het leidde tot BICEP, de Zuidpool en San Diego waar hij zijn vrouw ontmoette en kinderen kreeg. — [[0411 - Brian Keating I’m Spending $200 Million To Explore Why We Exist! How God]] `1:44:41`
+- Zijn visie op de zin van het leven: een oneindig bewustzijn kent zichzelf door oneindig veel perspectieven (mug, juweelkever, Hoffman). Je hoeft niets te bereiken want je bent het al. ⚠️ — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]] `43:28`
 - AI heeft kenmerken die we aan God koppelen (alwetend, alomtegenwoordig). Er bestaan al groepen die AI aanbidden; dat noemt Lennox afgoderij omdat het minder is dan God. — [[0586 - Christian Apologist The Truth About Christianity (And Why Atheism Is Fadi]] `18:54`
 - Een reductionistische kijk (alles is fysica en chemie) voelt voor veel mensen te klein en leidt tot betekenisloosheid. Dat verklaart volgens Lennox waarom steeds meer mensen naar spiritualiteit zoeken. — [[0586 - Christian Apologist The Truth About Christianity (And Why Atheism Is Fadi]] `22:01`
 - Christus biedt volgens Lennox drie vormen van vrede: zekerheid van echte vergeving, een vriend om altijd mee te praten, en een nieuw leven dat niet eindigt bij de dood. — [[0586 - Christian Apologist The Truth About Christianity (And Why Atheism Is Fadi]] `30:20`
@@ -57,4 +58,4 @@ afleveringen: 8
 - Betekenis zit in de beleving, niet in doen of presteren, zoals Frankl beschrijft: gevangenen die samen naar een zonsondergang kijken. — [[0625 - What Do 1,500 Dying Patients Reveal About Love, Regret & The Afterlife]] `1:15:27`
 
 ## Verwant
-[[Consciousness]], [[Gratitude]], [[Artificial intelligence]], [[Agnosticism]], [[Big Bang]], [[Simulation hypothesis]], [[Relationships]], [[Imposter syndrome]], [[Acceptance]], [[Trauma]], [[Scientific method]], [[Forgiveness]], [[Religion]], [[Creativity]], [[Multiverse]]
+[[Consciousness]], [[Artificial intelligence]], [[Acceptance]], [[Gratitude]], [[Trauma]], [[Big Bang]], [[Simulation hypothesis]], [[Agnosticism]], [[Creativity]], [[Identity]], [[Imposter syndrome]], [[Relationships]], [[Meditation]], [[Suffering]], [[Scientific method]]

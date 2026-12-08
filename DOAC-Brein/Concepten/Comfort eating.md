@@ -18,4 +18,4 @@ afleveringen: 1
 - Wetenschappelijk zijn er vijf redenen om te eten; in het gesprek noemt Hari voeding, plezier en troost. Veel van wat hij at diende troost: na stressvolle gebeurtenissen (9/11, verkiezingsavond Trump) stijgen bestellingen van junkfood, en mannen die hun baan verliezen komen sneller aan. — [[0346 - Ozempic Expert Ozempic Increases This Disease By A Factor Of 9! They're L]] `41:16`
 
 ## Verwant
-[[Gut health]], [[Addiction]], [[Adverse childhood experiences]], [[Yo-yo dieting]], [[Diet culture]], [[Longevity]], [[Pancreatitis]], [[Muscle mass]], [[Unknown unknowns]], [[Addiction transfer]], [[Stigma]], [[Trauma]], [[Exercise]], [[Public health policy]], [[Thyroid cancer]]
+[[Sarcopenia]], [[Addiction transfer]], [[Reward system]], [[Trauma]], [[Muscle mass]], [[Adverse childhood experiences]], [[Bariatric surgery]], [[Suicide risk]], [[Obesity]], [[Diet culture]], [[Ultra-processed food]], [[Pancreatitis]], [[Longevity]], [[Obesogenic environment]], [[Nutrition]]

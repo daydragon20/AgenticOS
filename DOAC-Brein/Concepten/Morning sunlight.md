@@ -31,4 +31,4 @@ afleveringen: 2
 - **Huberman's dagelijkse volgorde**: 10 ademhalingen meditatie bij het wakker worden → Plassen en water drinken (16 tot 32 oz) → Zonlicht of daglicht binnen het eerste uur → Beweging/wandeling en cafeïne → Training in de eerste 3 tot 4 uur → Daglicht in de late middag → Dim lichten 's avonds, laatste 30 minuten geen schermen → Donkere, koele slaapkamer — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `1:58:33`
 
 ## Verwant
-[[Gratitude]], [[Sleep]], [[Circadian rhythm]], [[Hydration]], [[Meditation]], [[Exercise]], [[Cortisol]], [[Neuroplasticity]], [[Pornography addiction]], [[Yoga nidra]], [[Addiction]], [[Abstinence]], [[Fertility]], [[Dopamine trough]], [[Habit formation]]
+[[Neuroplasticity]], [[Gratitude]], [[Exercise]], [[Meditation]], [[Hydration]], [[Sleep]], [[Cortisol]], [[Circadian rhythm]], [[Dopamine]], [[Creativity]], [[Pornography addiction]], [[Friendship]], [[Productivity]], [[Dopamine trough]], [[Catecholamines]]

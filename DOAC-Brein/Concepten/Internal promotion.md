@@ -16,4 +16,4 @@ afleveringen: 1
 - Cultuur wordt getraind via waarden, intern bevorderen en een medewerkers-app; de waarden maakten de crew agile tijdens corona. — [[0168 - Building A Business Empire WITHOUT ANY Marketing Five Guys CEO John Eckbe]] `36:20`
 
 ## Verwant
-[[Incentive compensation]], [[Mental health]], [[Focus]], [[Negative selling]], [[Emotional connection]], [[Vulnerability]], [[Feedback culture]], [[Therapy]], [[Relationships]], [[Firing]], [[Divorce]], [[Technology in service]], [[Shadow self]], [[Trauma]], [[Delivery]]
+[[Joint venture]], [[Negative selling]], [[Vulnerability]], [[Operational leadership]], [[Company culture]], [[Career]], [[Trauma]], [[Incentive compensation]], [[Delivery]], [[Leadership]], [[Location strategy]], [[Marketing]], [[Long-term thinking]], [[Hiring]], [[Word of mouth]]

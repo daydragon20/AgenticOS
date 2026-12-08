@@ -17,4 +17,4 @@ afleveringen: 1
 - Vrouwen nemen de pil omdat ze de kosten van een zwangerschap dragen. Tienerzwangerschap is een van de grootste voorspellers van armoede en weegt zwaarder dan het hormonale effect, dus beter de pil dan zwanger als er geen alternatief is. — [[0408 - Oestrogen Expert Birth Control Changes Who You Are...Would You Still Love]] `01:41:37`
 
 ## Verwant
-[[Parental investment]], [[Estrogen]], [[Sex hormone binding globulin]], [[Intrasexual competition]], [[Muscle growth]], [[Sexual desire]], [[Immunocompetence]], [[Father absence]], [[Anxiety]], [[Menstrual cycle]], [[Hypergamy]], [[Progestin]], [[Copper IUD]], [[Cortisol]], [[Mate preferences]]
+[[Menstrual cycle]], [[Parental investment]], [[Progestin]], [[Depression]], [[Hormonal contraception]], [[Testosterone]], [[Bateman's principle]], [[Estrogen]], [[Intrasexual competition]], [[Fertility awareness method]], [[Muscle growth]], [[Hypergamy]], [[Libido]], [[Father absence]], [[Testosterone in men]]

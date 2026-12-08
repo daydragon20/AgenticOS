@@ -23,4 +23,4 @@ afleveringen: 2
 - Bij reizen of drukte levert lichte tot matige beweging energie op; zware sessies kunnen je moe laten uitlopen maar geven op termijn meer energie. Kies bij ziekte of drukte het lichte. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `1:27:17`
 
 ## Verwant
-[[Relevance]], [[Labels]], [[Authenticity]], [[Commitment]], [[Compromise]], [[Enoughness]], [[Nervous system]], [[Empathy]], [[Forgiveness]], [[Cancel culture]], [[Identity]], [[Meditation]], [[Foundation]], [[Self-love]], [[Disruption]]
+[[Nervous system]], [[Breathwork]], [[Friendship]], [[Obsessive personality]], [[Purpose]], [[Chip on the shoulder]], [[Relationship]], [[Enoughness]], [[Authenticity]], [[Forgiveness]], [[Meditation]], [[Disruption]], [[Foundation]], [[Criticism]], [[Anxiety]]

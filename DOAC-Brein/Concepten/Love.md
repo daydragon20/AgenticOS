@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 12
+afleveringen: 13
 ---
 # Love
 
-*Komt voor in 12 aflevering(en).*
+*Komt voor in 13 aflevering(en).*
 
 ## Hoe gasten het zien
 - Aria definieert liefde als het bevorderen van de emotionele en spirituele groei van een ander. — [[0057 - E56 She Cheated On Me and Thats Not All - with Dr. Aria]]
@@ -14,6 +14,7 @@ afleveringen: 12
 - Liefde is een vaardigheid die geleerd moet worden, geen emotie die je alleen voelt. — [[0311 - The Love Expert We've Built A Loveless Society & It's Making Us Depressed]]
 - Partnerkeuze als binnenwerk: eerst jezelf kennen en ontwikkelen, dan herken je een gezonde partner. — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]]
 - Liefde is een emotie, een werkwoord en een economie; voor Sexton is liefde essentieel ondanks de vergankelijkheid. — [[0352 - The Divorce Expert 86% of People Who Divorce Remarry! Why Sex Is Causing]]
+- Je naaste behandelen zoals jezelf omdat de ander jezelf is in een andere headset; volgens Hoffman de kern van spiritualiteit. — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]]
 
 ## Advies
 - **Toets elke dag of je gelukkig bent met deze persoon vandaag, in plaats van een levenslange belofte.** — Verandering is constant; een eeuwige garantie is niet te geven. — [[0057 - E56 She Cheated On Me and Thats Not All - with Dr. Aria]] `01:13:26`
@@ -21,6 +22,8 @@ afleveringen: 12
 - **Leer te plagen met genegenheid.** — Het zet ergernis om in begripvolle tederheid. — [[0311 - The Love Expert We've Built A Loveless Society & It's Making Us Depressed]] `50:45`
 - **Werk eerst aan jezelf voordat je een partner zoekt, en begin pas een relatie als je redelijk zeker bent.** — Dating is een intern karwei; werk aan jezelf en de passende persoon verschijnt. — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `2:24:37`
 - **Beschouw relaties als hoofdstukken en vraag wat je ervan leerde.** — Een einde betekent niet dat het mislukt was. — [[0352 - The Divorce Expert 86% of People Who Divorce Remarry! Why Sex Is Causing]] `1:39:15`
+- **Behandel anderen zoals je jezelf zou willen behandelen.** — Dat is volgens Hoffman wat liefde is en het enige praktische principe dat je echt nodig hebt. — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]] `1:04:11`
+- **Oordeel niet en bemin je vijanden.** — Jezus' onderwijs volgens Hoffman en een spirituele discipline. — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]] `1:49:21`
 
 ## Inzichten
 - Zijn eerste zorg was het welzijn van zijn vrouw. Hij was gewend haar geluk gelijk te stellen aan het zijne. Dat loslaten bleef het moeilijkste. — [[0057 - E56 She Cheated On Me and Thats Not All - with Dr. Aria]] `10:57`
@@ -55,7 +58,14 @@ afleveringen: 12
 - Liefde voor een ander mens (falling in love) vraagt vallen, kwetsbaarheid en het toelaten dat grenzen smelten; mensen stoppen zodra er een conflict of pijn komt. Pornografie berooft je van dat vermogen tot betovering, romantiek en transgressie. — [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]] `1:12:04`
 - Liefde ligt volgens Machin in het centrum van het mens-zijn: na voedsel en water zijn relaties het eerste wat je nodig hebt, en liefde is de grootste factor in gezondheid, levensduur en geluk. — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `02:34`
 - Een studie (Renée Atel, Cerebral Cortex 2024) liet beperkte limbische activatie zien bij liefde voor huisdieren en natuur, wat Machin verbaasde omdat andere studies dierliefde gelijkstellen aan ouderliefde; romantische en ouderliefde activeren het meest complexe patroon, vriendschap iets minder. ⚠️ — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `02:11:37`
+- Jezus' woorden (Matteüs 25: wat je de minste deed, deed je mij) leest Hoffman als hint dat je naaste jijzelf is, met een andere headset. Alle problemen komen voort uit niet beseffen hoe groots je bent. — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]] `34:43`
+- Als iets een kind van God is, is het God: Hoffman leest de Bijbel zo dat je God liefhebt door jezelf lief te hebben en je naaste omdat die een andere avatar van jou is. Jezus was voor hem niet goddelijker dan een ander. ⚠️ — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]] `47:04`
+- Leidraad voor spirituele claims: als iets inhoudt dat je je naaste liefhebt als jezelf, zit je goed; als het een muur trekt tussen wij (goed) en zij (slecht), zit je waarschijnlijk fout. — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]] `1:01:04`
+- Liefde is volgens Hoffman het hart van religie: loving God and neighbor. Het gaat erom de ander te zien als jezelf in een andere headset en hem te behandelen zoals je zelf behandeld wilt worden; liefde is slechts een wijzer, het woord omvat het niet. — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]] `1:03:41`
+- Over lijden: pijn kan zijn als wonden in een videospel, je bent uiteindelijk oke; maar Hoffman benadrukt dat dit geen verdoving is voor wie pijn heeft. Het kruis, het diepste christelijke symbool, is bewust gruwelijk, en Jezus' reactie (vergeef hen) is volgens hem het hart: liefde tonen aan wie je het ergste aandoet. — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]] `1:07:20`
+- Hoffman's praktische kern: bemin je naaste als jezelf omdat je naaste jijzelf is, en blijf met een kinderlijke nieuwsgierigheid openstaan: op het moment dat je denkt alles te weten mis je de verbazingwekkende werkelijkheid. — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]] `1:40:28`
+- Liefde moet volgens Hoffman onvoorwaardelijk zijn en gaat samen met niet oordelen (Jezus: oordeel niet, bemin je vijanden). Bartlett noemt parallellen in Gita, Jodendom en Islam. Hoffman is niet gebonden aan een religie en vindt dat de Bijbel ook onzin bevat, maar 'bemin je naaste' is diep en juist. — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]] `1:47:46`
 - Liefde is volgens hem datgene waarvoor je bereid bent te sterven; voor hem is dat zijn gezin. — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]] `1:37:37`
 
 ## Verwant
-[[Mental health]], [[Parenting]], [[Purpose]], [[Resilience]], [[Addiction]], [[Entrepreneurship]], [[Childhood trauma]], [[Emotional regulation]], [[Marriage]], [[Grief]], [[Mindfulness]], [[Relationships]], [[Social media]], [[Communication]], [[Psychedelics]]
+[[Purpose]], [[Parenting]], [[Mental health]], [[Resilience]], [[Childhood trauma]], [[Addiction]], [[Entrepreneurship]], [[Emotional regulation]], [[Marriage]], [[Mindfulness]], [[Ego]], [[Grief]], [[Psychedelics]], [[Trauma]], [[Social media]]

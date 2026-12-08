@@ -1,14 +1,15 @@
 ---
 type: concept
-afleveringen: 6
+afleveringen: 7
 ---
 # Capitalism
 
-*Komt voor in 6 aflevering(en).*
+*Komt voor in 7 aflevering(en).*
 
 ## Hoe gasten het zien
 - Gebaseerd op privébezit; volgens Kisin een hoeksteen van westerse vrijheid en welvaart. — [[0387 - The Anti-Woke Expert “USA & UK Are Brainwashed!”]]
 - Werkt goed maar bedrijven zijn wettelijk verplicht winst te maximaliseren; daarom strakke regulering nodig. — [[0483 - Godfather of AI I Tried to Warn Them, But We’ve Already Lost Control! Geo]]
+- Gawdat noemt het kapitalistische mindset de enige barriere tussen utopie en dystopie. — [[0499 - Ex-Google Exec (Mo Gawdat) on AI The Next 15 Years Will Be Hell Before We]]
 - Uygur: we hebben cronykapitalisme; echte kapitalisme vraagt geld uit de politiek te halen. — [[0584 - EMERGENCY DEBATE The Economy Is About To Collapse! The 2026 AI Crisis Nob]]
 - Creert welvaart en productiviteit maar ook grote ongelijkheid; moet een bodem hebben. — [[0602 - Ray Dalio I Predicted The 2008 Crash, I Know What Comes Next]]
 - Volgens hem breekt AI het kapitalisme (kapitaal versus arbeid); capitalisme en communisme zijn als Thelma en Louise beide de afgrond in gegaan. — [[0623 - Are We Living In A Managed Reality The Truth About AI, Iran & Human Extin]]
@@ -23,6 +24,15 @@ afleveringen: 6
 - In het VK worden rijken door klassenhaat vaak gezien als bevoorrechten terwijl de meeste rijke mensen hun geld hebben verdiend met iets van waarde en het meestal in hun bedrijf en personeel steken. — [[0387 - The Anti-Woke Expert “USA & UK Are Brainwashed!”]] `1:32:17`
 - Grote bedrijven zijn wettelijk verplicht winst te maximaliseren; dat is niet wat je wilt van wie AI ontwikkelt. Kapitalisme heeft strakke regels nodig zodat winst alleen te halen is door dingen die goed zijn voor mensen. — [[0483 - Godfather of AI I Tried to Warn Them, But We’ve Already Lost Control! Geo]] `11:18`
 - Regulering is er juist om bedrijven te beletten winst te maken ten koste van de samenleving; het aanbevelen van steeds extremere inhoud is een bekend probleem waar politici op kunnen ingrijpen. — [[0483 - Godfather of AI I Tried to Warn Them, But We’ve Already Lost Control! Geo]] `22:16`
+- Volgens Gawdat is de echte geldmachine lenen onder fractional reserve, en kent de lenende industrie geen grotere reden om te lenen dan oorlog; oorlogen creeren ook vervangingsvraag voor afschrijvende wapenarsenalen. ⚠️ — [[0499 - Ex-Google Exec (Mo Gawdat) on AI The Next 15 Years Will Be Hell Before We]] `08:18`
+- Het kapitalisme draait op arbeidsarbitrage; als AI de geest en robots in 3-5 jaar de kracht vervangen, valt het model weg en wordt de vraag wie de tool (platform) bezit. — [[0499 - Ex-Google Exec (Mo Gawdat) on AI The Next 15 Years Will Be Hell Before We]] `23:23`
+- Macht en rijkdom volgen de automatiseringstool: jager (speer), boer (grond), industrieel (fabriek), technoloog (netwerk). De AI-platformeigenaren zijn de nieuwe 'digitale grond'-bezitters. — [[0499 - Ex-Google Exec (Mo Gawdat) on AI The Next 15 Years Will Be Hell Before We]] `26:02`
+- De huidige economie draait op de 'invention of more': na WOII werd consumptie aangewakkerd door veroudering en reclame. Consumptie is 62% van het Amerikaanse BBP, dus als mensen geen koopkracht hebben, valt dat model weg. — [[0499 - Ex-Google Exec (Mo Gawdat) on AI The Next 15 Years Will Be Hell Before We]] `49:24`
+- UBI is ideologisch socialistisch of communistisch; in een extreem Elysium-scenario besluiten elites die geen arbeid meer nodig hebben UBI geleidelijk te verlagen of te schrappen. — [[0499 - Ex-Google Exec (Mo Gawdat) on AI The Next 15 Years Will Be Hell Before We]] `50:26`
+- Als productiekosten door AI, robots en energiewinning naar nul gaan, kan een samenleving ontstaan waar iedereen alles kan 'foerageren'; de barriere is geen techniek maar de mindset van de elite. — [[0499 - Ex-Google Exec (Mo Gawdat) on AI The Next 15 Years Will Be Hell Before We]] `52:02`
+- Volgens Gawdat willen de meeste mensen simpelweg hun kinderen knuffelen, goed eten, liefde, en zouden ze graag minder werken; hij noemt werk als levensdoel 'een kapitalistische leugen'. — [[0499 - Ex-Google Exec (Mo Gawdat) on AI The Next 15 Years Will Be Hell Before We]] `01:15:05`
+- Het alternatief voor massaal banenverlies is dat iedereen zijn baan houdt met AI-assistentie, 10-urige weken werkt en koopkracht houdt, zodat consumptie en BBP blijven groeien; dat is een mindsetkeuze. — [[0499 - Ex-Google Exec (Mo Gawdat) on AI The Next 15 Years Will Be Hell Before We]] `01:33:24`
+- In een wereld met 30% werkloosheid in kapitalistisch Amerika ontstaat onrust; China zou bij robotvervanging volgens Gawdat UBI geven omdat de welvaart van de burger boven die van de kapitalist staat. Het gaat om een kleine mindsetwissel. ⚠️ — [[0499 - Ex-Google Exec (Mo Gawdat) on AI The Next 15 Years Will Be Hell Before We]] `02:15:38`
 - O'Leary: mensen bij hun eerste salaris worden ineens kapitalist als ze belasting zien; hij ziet socialisme als terugkerende golf (elke 17-20 jaar) die uitdooft. — [[0584 - EMERGENCY DEBATE The Economy Is About To Collapse! The 2026 AI Crisis Nob]] `1:31:59`
 - Uygur: oliebedrijven krijgen 35 miljard aan subsidie en de VS kan geen geneesmiddelenprijzen onderhandelen door lobby's; dit noemt hij 'socialisme voor bedrijven' en 'cronykapitalisme'. ⚠️ — [[0584 - EMERGENCY DEBATE The Economy Is About To Collapse! The 2026 AI Crisis Nob]] `52:26`
 - Uygur: het Amerikaanse probleem is geen socialisme maar het ontbreken van vrije markten omdat elke industrie de overheid heeft gekocht. Echt kapitalisme vraagt geld uit de politiek te halen. ⚠️ — [[0584 - EMERGENCY DEBATE The Economy Is About To Collapse! The 2026 AI Crisis Nob]] `1:36:09`
@@ -35,4 +45,4 @@ afleveringen: 6
 - Het volgens hem 'vrijwillige netwerk' van keuzes dat zin en signalen geeft aan ons dagelijks leven is wat we verliezen als AI de markt breekt. — [[0623 - Are We Living In A Managed Reality The Truth About AI, Iran & Human Extin]] `28:31`
 
 ## Verwant
-[[Artificial intelligence]], [[Parenting]], [[Universal basic income]], [[Geopolitics]], [[Social media]], [[Career]], [[Leadership]], [[AI safety]], [[Existential risk]], [[Superintelligence]], [[Unemployment]], [[Wealth tax]], [[Strait of Hormuz]], [[Euphoric recall]], [[Communal narcissism]]
+[[Artificial intelligence]], [[Universal basic income]], [[Leadership]], [[Parenting]], [[Geopolitics]], [[Career]], [[Social media]], [[Accountability]], [[Self-awareness]], [[Work-life balance]], [[Superintelligence]], [[AI safety]], [[Existential risk]], [[Consciousness]], [[Critical thinking]]

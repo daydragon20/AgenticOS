@@ -1,16 +1,23 @@
 ---
 type: concept
-afleveringen: 2
+afleveringen: 3
 ---
 # Extraterrestrial life
 
-*Komt voor in 2 aflevering(en).*
+*Komt voor in 3 aflevering(en).*
 
 ## Hoe gasten het zien
+- Statistisch zeer waarschijnlijk, maar zonder degelijk bewijs geen reden om UFO-beelden aliens te noemen. — [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]]
 - Tyson acht leven elders waarschijnlijk door de omvang, leeftijd en ingrediënten van het universum, maar eist bewijs. — [[0596 - Neil deGrasse Tyson Aliens, Simulation Theory and Black Holes]]
 - Eenvoudig leven lijkt waarschijnlijk, intelligent leven mogelijk zeldzaam of uniek. — [[0607 - Are We Living In A Simulation The Physics That Proves We Might Be]]
 
 ## Inzichten
+- Het menselijk lichaam is overschat; buitenaardse wezens hoeven geen humanoïde lichaam te hebben, zelfs een banaan deelt DNA met ons maar een alien niet. — [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]] `1:14:24`
+- UFO betekent ongeïdentificeerd. Wie zegt dat hij het niet weet en toch concludeert dat het een alien is, trekt een niet-onderbouwde conclusie; een alien in een gesloten doos is voor een wetenschapper hetzelfde als geen alien. — [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]] `1:17:01`
+- Amateurastronomen, die de nachthemel goed kennen, melden minder UFO's dan anderen, omdat ze weten wat ze zien. — [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]] `1:18:04`
+- Aliens bestaan waarschijnlijk: de bouwstenen van leven zijn de meest voorkomende in het heelal, leven op aarde ontstond zeer snel (binnen ongeveer 200 miljoen jaar na afkoelen) en we hebben pas een munt-grootte volume van de galaxie onderzocht. — [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]] `1:19:36`
+- Een schatting van hem en twee collega's: er zijn nu ongeveer 100 levende beschavingen in de Melkweg. ⚠️ — [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]] `1:22:42`
+- Als aliens ons bezochten zouden ze veel geavanceerder zijn; het idee dat we ze met geweren verslaan is naïef. Onze alien-films tonen hoe wij met elkaar omgaan, niet hoe aliens zijn. — [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]] `1:24:14`
 - De meest gestelde vraag over het heelal is of we alleen zijn; populaire cultuur stuurt wat mensen geloven (na de film Ghost geloofden meer mensen in spoken). — [[0596 - Neil deGrasse Tyson Aliens, Simulation Theory and Black Holes]] `02:37`
 - Obama's uitspraak dat aliens bestaan maar niet in Area 51 zitten is wat elke wetenschappelijk geletterde zou zeggen; het publiek draaide dit om naar complot. — [[0596 - Neil deGrasse Tyson Aliens, Simulation Theory and Black Holes]] `27:11`
 - Tyson stapte in het debat omdat onder ede getuigende hoge ambtenaren beweren dat er echte aliens zijn; zijn eis is simpel: laat het alien zien, dan hoeft niemand meer te geloven. — [[0596 - Neil deGrasse Tyson Aliens, Simulation Theory and Black Holes]] `29:47`
@@ -26,4 +33,4 @@ afleveringen: 2
 - Als aliens lichtjaren kunnen reizen, zijn ze zo ver voor op ons dat ontvoering of een toevallige foto belachelijk is: ze zouden niet in ons geïnteresseerd zijn, zoals wij geen mier ontvoeren. — [[0607 - Are We Living In A Simulation The Physics That Proves We Might Be]] `1:14:25`
 
 ## Verwant
-[[Meaning of life]], [[Multiverse]], [[Big Bang]], [[Simulation hypothesis]], [[Scientific method]], [[Belief system]], [[Time dilation]], [[Pay it forward]], [[Scaling laws]], [[Dark matter]], [[Curiosity]], [[Space debris]], [[Agnosticism]], [[Black hole]], [[Cognitive bias]]
+[[Simulation hypothesis]], [[Creativity]], [[Curiosity]], [[Free will]], [[Artificial intelligence]], [[Black hole]], [[Religion]], [[Big Bang]], [[Meaning of life]], [[Multiverse]], [[Meaning]], [[Critical thinking]], [[God of the gaps]], [[Longevity escape velocity]], [[Stardust]]

@@ -13,4 +13,4 @@ afleveringen: 1
 - Kisin: Britse energieprijzen zijn volgens hem vier keer die in de VS, het VK is verantwoordelijk voor 2% van de wereldwijde CO2-uitstoot, en net zero schaadt de welvaart zonder het klimaat te redden; welvaart maakt juist investeren in schonere energie mogelijk. ⚠️ — [[0431 - EMERGENCY DEBATE What Trump’s Return Really Means for America & The Real]] `01:27:39`
 
 ## Verwant
-[[Identity politics]], [[Young men]], [[Bots]], [[Energy]], [[DEI]], [[Social media]], [[Entrepreneurship]], [[Age verification]], [[Communication]], [[Inequality]], [[Parenting]], [[Education]], [[Echo chamber]], [[Artificial intelligence]], [[Surplus value]]
+[[Echo chamber]], [[Inflation]], [[Education]], [[Age verification]], [[Young men]], [[Surplus value]], [[Bots]], [[Society]], [[Loneliness]], [[DEI]], [[Parenting]], [[Energy]], [[Section 230]], [[Social media]], [[Masculinity]]

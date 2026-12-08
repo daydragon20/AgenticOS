@@ -10,4 +10,4 @@ afleveringen: 1
 - Hij vertelt zichzelf pijn te hebben gedaan om iets te voelen in een periode van gevoelloosheid. — [[0307 - “Dynamo Is Dead!” - The Heartbreaking True Story Of Why Dynamo The Magici]]
 
 ## Verwant
-[[Sleep]], [[Sound therapy]], [[Therapy]], [[Resentment]], [[Attachment style]], [[Identity]], [[Suicidality]], [[Imposter syndrome]], [[Trauma]], [[Crohn's disease]], [[Asking for help]], [[Shame]], [[Twelve-step program]], [[Grief]], [[Purpose]]
+[[Attachment style]], [[Sound therapy]], [[Purpose]], [[Trauma]], [[Asking for help]], [[Gratitude and connection]], [[Crohn's disease]], [[Suicidality]], [[Bullying]], [[Grief]], [[Resentment]], [[Identity]], [[Therapy]], [[Twelve-step program]], [[Imposter syndrome]]

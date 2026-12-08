@@ -34,4 +34,4 @@ afleveringen: 1
 - **Persoonlijke herstelroute van de gast**: Ontstekingsbevorderend voedsel weglaten (klachten verdwenen in ca. 2 weken) → Eigen maaltijden koken met kwaliteitsvoeding → Make-up, parfum en geurstoffen verwijderen → Kwikamalgaamvullingen laten vervangen → Testen na elke verandering; menstruatie kwam terug na ca. 3 maanden, zwanger binnen 9 maanden — [[0405 - No.1 Toxicologist Stop Using Scented Candles! These Products Were Making]] `25:29`
 
 ## Verwant
-[[Endocrine disruptor]], [[Fertility]], [[Environmental justice]], [[Habit]], [[Vaping]], [[Diet]], [[Phthalates]], [[Water filtration]], [[Detoxification]], [[Precautionary principle]], [[Exercise]], [[Indoor air quality]], [[Cancer]], [[Epigenetics]], [[PFAS]]
+[[Dust]], [[Detoxification]], [[Endocrine disruptor]], [[Habit]], [[Epigenetics]], [[Exercise]], [[Ultrafine particles]], [[Obesogen]], [[Precautionary principle]], [[Fragrance]], [[Cookware]], [[Matcha]], [[PFAS]], [[Microplastics]], [[Mitochondria]]

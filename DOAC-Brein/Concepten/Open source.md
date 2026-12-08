@@ -14,4 +14,4 @@ afleveringen: 2
 - Toegang tot AI verspreidt snel: de beste modellen kosten honderden miljoenen, maar wat een paar jaar geleden state-of-the-art was is nu open source; GPT-3 (zomer 2020) is gereproduceerd in een model dat ongeveer 60-70x kleiner is. — [[0278 - Google DeepMind Co-founder AI Could Release A Deadly Virus - It’s Getting]] `31:51`
 
 ## Verwant
-[[Large language model]], [[Omni-use technology]], [[Unemployment]], [[Energy]], [[Radical abundance]], [[Scaling laws]], [[Geopolitics]], [[Containment]], [[Quantum computing]], [[Transhumanism]], [[Universal basic income]], [[Short-termism]], [[Synthetic pathogens]], [[Precautionary principle]], [[Synthetic biology]]
+[[Large language model]], [[Pessimism aversion trap]], [[Autonomous weapons]], [[Race condition]], [[Choke points]], [[Universal basic income]], [[Precautionary principle]], [[Public benefit corporation]], [[Transhumanism]], [[Proliferation]], [[Cybersecurity]], [[Superintelligence]], [[Containment]], [[Scaling laws]], [[Energy]]

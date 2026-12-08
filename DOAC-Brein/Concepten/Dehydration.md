@@ -14,4 +14,4 @@ afleveringen: 1
 - Uitdroging kan zo erg zijn dat het gezicht opzwelt en het lichaam geen vocht loslaat, zelfs met druppelinfuus en een volle blaas; het lichaam houdt alles vast. — [[0468 - Chris Eubank Jr I Was Paid $ For The Fight! The Night Before, My Dad Fina]] `1:01:56`
 
 ## Verwant
-[[Father-son relationship]], [[Rehydration clause]], [[Gratitude]], [[Public conflict]], [[Independence]], [[Negotiation]], [[Rematch]], [[Forgiveness]], [[Weight cutting]], [[Mortality awareness]], [[Pain tolerance]], [[Fatherhood]], [[Doping]], [[Meaning]], [[Estrangement]]
+[[Estrangement]], [[Hunger]], [[Meaning]], [[Pain tolerance]], [[Gratitude]], [[Negotiation]], [[Forgiveness]], [[Independence]], [[Mental toughness]], [[Rehydration clause]], [[Grief]], [[Mortality awareness]], [[Motivation]], [[Public conflict]], [[Father-son relationship]]

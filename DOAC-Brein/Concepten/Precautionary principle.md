@@ -15,4 +15,4 @@ afleveringen: 2
 - Hoe ontwerp je een AI die met ons wil omgaan? Een doel dat jou als mens negeert laat het systeem vreemde dingen doen; als we niet zeker zijn dat het ons respecteert moet het voorzorgsprincipe gelden. Zelfverbeterende AI zonder grens moet men niet bouwen: soms is het 'nee' zeggen, een spier die we nooit hebben getraind. — [[0278 - Google DeepMind Co-founder AI Could Release A Deadly Virus - It’s Getting]] `36:35`
 
 ## Verwant
-[[Omni-use technology]], [[Unemployment]], [[Open source]], [[Energy]], [[Radical abundance]], [[Scaling laws]], [[Geopolitics]], [[Containment]], [[Quantum computing]], [[Transhumanism]], [[Universal basic income]], [[Short-termism]], [[Synthetic pathogens]], [[Synthetic biology]], [[Public benefit corporation]]
+[[Open source]], [[Pessimism aversion trap]], [[Autonomous weapons]], [[Race condition]], [[Choke points]], [[Universal basic income]], [[Public benefit corporation]], [[Transhumanism]], [[Proliferation]], [[Cybersecurity]], [[Superintelligence]], [[Containment]], [[Scaling laws]], [[Energy]], [[Quantum computing]]

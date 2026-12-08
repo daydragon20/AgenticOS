@@ -25,4 +25,4 @@ afleveringen: 3
 - Het vooruitzicht op promotie hangt af van relaties en nabijheid; remote werkers verdienen waarschijnlijk minder, en wie naar het buitenland uitbesteed kan worden is ook minder veilig. ⚠️ — [[0286 - The Relationships Professor “This Is An Emergency!” The Number Of Men Hav]] `01:37:10`
 
 ## Verwant
-[[Parenting]], [[Resilience]], [[Purpose]], [[Mental health]], [[Ambition]], [[Exercise]], [[Alcohol]], [[Masculinity]], [[Motivation]], [[Leadership]], [[Depression]], [[Relationships]], [[Culture]], [[Networking]], [[Wealth]]
+[[Purpose]], [[Parenting]], [[Resilience]], [[Alcohol]], [[Depression]], [[Leadership]], [[Ambition]], [[Masculinity]], [[Motivation]], [[Exercise]], [[Mental health]], [[Wealth]], [[Networking]], [[Culture]], [[Mentorship]]

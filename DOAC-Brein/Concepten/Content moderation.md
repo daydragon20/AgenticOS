@@ -16,4 +16,4 @@ afleveringen: 2
 - Spiegel ziet Meta's wisselende moderatiebeleid als een overlevingsreflex van een groot bedrijf onder toezicht dat de politieke wind volgt; het is ook goedkoper om niet te modereren. ⚠️ — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]] `1:38:42`
 
 ## Verwant
-[[Remote work]], [[Creativity]], [[Career]], [[Employee engagement]], [[Corporate culture]], [[Autonomy]], [[Childhood trauma]], [[Ego depletion]], [[Team size]], [[Default mode network]], [[Burnout]], [[Happiness]], [[Loneliness]], [[Collective effervescence]], [[Resilience]]
+[[Creativity]], [[Remote work]], [[Career]], [[Default mode network]], [[Autonomy]], [[Corporate culture]], [[Social connection]], [[Childhood trauma]], [[Meaning and purpose]], [[Loneliness]], [[Affect]], [[Ego depletion]], [[Team size]], [[Employee engagement]], [[Regulation]]

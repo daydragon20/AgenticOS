@@ -23,4 +23,4 @@ afleveringen: 2
 - Een meta-analyse van 14 populaire diëten vond op lange termijn geen verschil, maar wel een lineair effect van adherentie op gewichtsverlies. Het beste dieet is dus het dieet dat je consequent uitvoert. — [[0333 - The Calories Expert Health Experts Are Wrong About Calories! The Surprisi]] `51:02`
 
 ## Verwant
-[[Sleep]], [[Intermittent fasting]], [[Creatine]], [[Caffeine]], [[Insulin]], [[Progressive overload]], [[Ketogenic diet]], [[Carbohydrate]], [[Strength training]], [[Allostatic load]], [[Heart rate variability]], [[VO2 max]], [[Sympathetic nervous system]], [[Vitamin D]], [[First night effect]]
+[[Intermittent fasting]], [[Progressive overload]], [[Sleep]], [[Caffeine]], [[Ketogenic diet]], [[Creatine]], [[Insulin]], [[Nervous system]], [[Strength training]], [[Carbohydrate]], [[Reference range]], [[Assessment]], [[Blood glucose]], [[Testosterone]], [[First night effect]]

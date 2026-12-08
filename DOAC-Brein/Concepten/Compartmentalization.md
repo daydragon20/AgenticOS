@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 7
+afleveringen: 8
 ---
 # Compartmentalization
 
-*Komt voor in 7 aflevering(en).*
+*Komt voor in 8 aflevering(en).*
 
 ## Hoe gasten het zien
 - Volledig aanwezig zijn op werk en thuis volledig afschakelen, zoals zijn mede-oprichter Paul kon. — [[0086 - Monzo CEO On Death Threats, Depression & Digital Banking Wars - Tom Blomf]]
@@ -13,6 +13,7 @@ afleveringen: 7
 - Als kind scheidde ze school en thuis strikt; ze beschermde haar veilige plek door pijn buiten te houden. — [[0234 - Alex Cooper The World's No.1 Female Podcaster Finally Opens Up! (Call Her]]
 - Therapietechniek om werk en eigenwaarde te scheiden zodat een mislukking niet alles instort. — [[0264 - Rita Ora “I Lived With Constant Anxiety”…After Being Signed By Jay-Z At 1]]
 - Gevoelens en trauma opzij zetten om door te gaan; Bartlett twijfelt of dat blijvend lukt. — [[0377 - Former Mafia Boss I Was Running The Biggest Scam In The World! $1.4 Milli]]
+- Informatie opsplitsen zodat de mol geen toegang heeft tot de nieuwe bronnen; sleutel van de shadow cell. — [[0506 - Former CIA Spies The CIA Tried To Ban This Story! We're Leaving The US by]]
 
 ## Advies
 - **Leer compartimentaliseren: volledig aanwezig op werk en daarna afschakelen.** — Het beschermt relaties en gezondheid en bevordert het besef dat je niet je bedrijf bent. — [[0086 - Monzo CEO On Death Threats, Depression & Digital Banking Wars - Tom Blomf]] `1:05:57`
@@ -27,6 +28,8 @@ afleveringen: 7
 - Ze verborg het pesten voor haar liefdevolle ouders: thuis was ze de echte, vrolijke Alex en school was een aparte wereld die ze niet wilde laten besmetten. Ze scheidde beide strikt. — [[0234 - Alex Cooper The World's No.1 Female Podcaster Finally Opens Up! (Call Her]] `07:44`
 - Werk als bron van veiligheid is een zegen en een vloek: als iets misgaat, stort er meer in dan nodig, omdat haar werk haar geluk regelt. Therapie leert haar compartimentaliseren. — [[0264 - Rita Ora “I Lived With Constant Anxiety”…After Being Signed By Jay-Z At 1]] `15:10`
 - Hij kan goed compartimenteren, maar zijn vrouw zegt dat hij in zijn slaap vecht; Bartlett betwijfelt of verdringing blijvend werkt. — [[0377 - Former Mafia Boss I Was Running The Biggest Scam In The World! $1.4 Milli]] `1:01:32`
+- Informatie gaat in ringen rond een kleine kern: wie verder weg staat, krijgt steeds minder details (need to know). — [[0506 - Former CIA Spies The CIA Tried To Ban This Story! We're Leaving The US by]] `21:11`
+- De CIA vroeg om een nieuwe vorm van spionage (nieuwe 'muizenval'), waarover enkel het lokale leiderschap geïnformeerd werd, zodat de mol geen toegang kreeg tot de nieuwe bronnen. — [[0506 - Former CIA Spies The CIA Tried To Ban This Story! We're Leaving The US by]] `26:53`
 
 ## Verwant
-[[Leadership]], [[Resilience]], [[Vulnerability]], [[Relationships]], [[Communication]], [[Parenting]], [[Trust]], [[Creativity]], [[Authenticity]], [[Anxiety]], [[Mental health]], [[Consistency]], [[Social media]], [[Identity]], [[Exercise]]
+[[Trust]], [[Leadership]], [[Communication]], [[Resilience]], [[Creativity]], [[Vulnerability]], [[Parenting]], [[Relationships]], [[Authenticity]], [[Anxiety]], [[Work ethic]], [[Fear of failure]], [[Grief]], [[Consistency]], [[Learning]]

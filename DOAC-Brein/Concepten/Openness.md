@@ -15,4 +15,4 @@ afleveringen: 1
 - Managers nemen vaak mensen aan met dezelfde persoonlijkheid, waardoor het team dezelfde blinde vlekken heeft (bijvoorbeeld niemand maakt iets af); balanceer rollen, een CFO moet niet hoog open zijn. — [[0460 - NEW Body Language Expert When You Do This You Look like A Loser...(Sorry]] `1:40:24`
 
 ## Verwant
-[[Microexpression]], [[Eye contact]], [[First impression]], [[Extraversion]], [[Lie detection]], [[Thread theory]], [[Conscientiousness]], [[Oxytocin]], [[Agreeableness]], [[Conversation hook]], [[Communication]], [[Active listening]], [[Leiderschap]], [[Serotonin]], [[Seks & aantrekking]]
+[[Dopamine]], [[Humor]], [[Serotonin]], [[Oxytocin]], [[Conscientiousness]], [[Social connection]], [[Seks & aantrekking]], [[Agreeableness]], [[Contempt]], [[Priming]], [[Conversation hook]], [[Neuroticism]], [[Lifestyle checklist in dating]], [[Loneliness]], [[Warmth and competence]]

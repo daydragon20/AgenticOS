@@ -16,4 +16,4 @@ afleveringen: 1
 - Een plan (app of papier) neemt gymangst weg: je hoeft alleen je opdracht te volgen en niet te twijfelen of te vergelijken met anderen. Mensen die zonder plan 'op gevoel' trainen, twijfelen steeds. — [[0384 - The Muscle Building Expert “Creatine Loading Is a Waste Of Time!”, They’r]] `21:09`
 
 ## Verwant
-[[Muscle memory]], [[Gratitude]], [[Training frequency]], [[Self-concept]], [[Sleep]], [[Muscle dysmorphia]], [[Muscle protein synthesis]], [[Dominance hierarchy]], [[Longevity]], [[Habit]], [[Psychology of dieting]], [[Therapy]], [[Hypertrophy]], [[Weight maintenance]], [[Cognitive function]]
+[[Supplements]], [[Weight maintenance]], [[Resistance training]], [[Diet fatigue]], [[Muscle memory]], [[Training frequency]], [[Habit]], [[Trauma]], [[Neuroplasticity]], [[Gratitude]], [[Aggression]], [[Protein]], [[Training volume]], [[Muscle protein synthesis]], [[Dominance hierarchy]]

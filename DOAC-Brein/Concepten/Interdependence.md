@@ -20,4 +20,4 @@ afleveringen: 1
 - **Dankbaarheid in plaats van excuus**: Merk op wanneer je partner iets heeft opgevangen zodat jij kon doorwerken. → Vervang 'sorry dat ik laat ben' door 'dankjewel dat je er bent; zonder jou kon ik dit niet'. → Maak duidelijk dat de ander ertoe doet. — [[0305 - Esther Perel (Love & Sex Expert) Why Men Love Porn More Than Their Partne]] `22:31`
 
 ## Verwant
-[[Figure-eight loop]], [[Novelty]], [[Uncertainty tolerance]], [[Maintenance sex]], [[Gender socialization]], [[Conflict]], [[Sexual communication]], [[Infidelity]], [[Desire]], [[Outsourcing of needs]], [[Eroticism]], [[Trauma]], [[Relationship]], [[Security vs freedom]], [[Free play]]
+[[Sexual communication]], [[Novelty]], [[Play]], [[Ambiguous loss]], [[Trauma]], [[Conflict]], [[Relationship]], [[Attachment]], [[Pursuer-distancer dynamic]], [[Security vs freedom]], [[Loneliness]], [[Sexual desire gender bias]], [[Desire]], [[Gender socialization]], [[Free play]]

@@ -15,4 +15,4 @@ afleveringen: 1
 - Tekorten zijn een belasting op jongeren: de huidige generatie krijgt de 'champagne en cocaïne van korte-termijnstimulus', terwijl de rekening later komt, mogelijk met hypotheekrentes van 22% en schuld van 200-300% van het bbp. — [[0400 - Scott Galloway (US ELECTION SPECIAL) “I bet $358,000 That They Win The El]] `1:26:25`
 
 ## Verwant
-[[Identity politics]], [[Primary election]], [[Affirmative action]], [[Authenticity]], [[Dating]], [[Relationships]], [[Storytelling]], [[Polarization]], [[Podcasting]], [[Social media]], [[Cancel culture]], [[Suicide]], [[Algorithm]], [[Inequality]], [[Vibecession]]
+[[Confirmation bias]], [[Storytelling]], [[Young men crisis]], [[Primary election]], [[Prediction market]], [[Authenticity]], [[Loneliness]], [[Marketing]], [[Dating]], [[Narcissism]], [[Podcasting]], [[Vibecession]], [[Social media]], [[Masculinity]], [[Polarization]]

@@ -14,4 +14,4 @@ afleveringen: 1
 - Onder vuur belandde Ben in paniek in een sloot; zijn commandant riep 'check je flashes', een verwijzing naar de waarden achter het embleem. Zo'n herinnering schakelt je terug naar je geprogrammeerde mindset. — [[0069 - Suicidal Drug Addict To Elite Military Commando with Ben Williams]] `56:01`
 
 ## Verwant
-[[Striving]], [[Addiction]], [[Mental health at work]], [[Validation]], [[Trauma & rouw]], [[Excellence]], [[Core values]], [[Identity]], [[ARA framework]], [[Courage]], [[Emotional regulation]], [[Childhood trauma]], [[Running]], [[Marginal gains]], [[Integrity]]
+[[Role model]], [[Striving]], [[Courage]], [[Emotional regulation]], [[Childhood trauma]], [[Excellence]], [[Running]], [[Validation]], [[Core values]], [[Trauma & rouw]], [[Decompression]], [[PTSD]], [[Sense of purpose]], [[Entitlement]], [[Identity]]

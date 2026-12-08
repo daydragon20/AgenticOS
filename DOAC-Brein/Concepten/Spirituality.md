@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 18
+afleveringen: 21
 ---
 # Spirituality
 
-*Komt voor in 18 aflevering(en).*
+*Komt voor in 21 aflevering(en).*
 
 ## Hoe gasten het zien
 - Faith als noodzakelijke bron van rust over de dood; hij gelooft in een eeuwige ziel en een cyclus van ervaringen. — [[0073 - A Billionaire’s Guide To Healing Your Mind And Extending Your Life - Chri]]
@@ -17,6 +17,8 @@ afleveringen: 18
 - Hij ziet zichzelf als God-achtig in lijn met de 5% Nation en gelooft dat de Allerhoogste je niet meer geeft dan je aankunt. — [[0302 - Busta Rhymes His Death Stopped My Career! Busta Rhymes Finally Opens Up A]]
 - Zijn groeiende geloof dat mensen meer zijn dan hun lichaam, en dat een spirituele dimensie waardevol is. — [[0339 - Tim Dillon (Comedian) The Boomers Are A Selfish Generation!. Gen Z Has Ex]]
 - Geloof dat het goddelijke in ieder mens leeft. — [[0450 - Dr. Joe Dispenza Secret To Living Without Fear & Anxiety Forever! Your Mi]]
+- Het idee dat er iets is voorbij wetenschap; wetenschap begrijpt volgens hem altijd 0% van de werkelijkheid. — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]]
+- Zien dat je deel bent van een groter geheel en karma: wat je geeft komt terug. — [[0510 - Ray Dalio We’re Heading Into Very, Very Dark Times! America & The UK’s De]]
 - Rubin ziet maken als een geschenk aan God en zingeving als zelfexpressie; hij noemt dat zijn overtuiging, niet een eis. — [[0617 - How Do You Know When Your Art Is Actually Finished]]
 - Zijn praktijk (kabbala, sjabbat, meditatie) geeft hem kader, zin en een manier om tegenslag te herinterpreteren. — [[0619 - Adam Neumann The Real Story Behind WeWork and a $4 Billion Cab Ride]]
 - Stervenden zoeken vrede met iets groters, meestal los van een specifiek geloof; religieus zijn verandert hun ervaringen niet. — [[0625 - What Do 1,500 Dying Patients Reveal About Love, Regret & The Afterlife]]
@@ -57,6 +59,14 @@ afleveringen: 18
 - Rouw om zijn moeder bestond uit verdriet én opluchting: als iemand in pijn overlijdt, voelt het ook als verlossing. Hij gelooft dat mensen meer zijn dan hun lichaam en ziet de dood van zijn moeder als bevrijding van een geest die vastzat in een lichaam en brein dat tegen haar werkte. — [[0339 - Tim Dillon (Comedian) The Boomers Are A Selfish Generation!. Gen Z Has Ex]] `52:26`
 - Een spirituele dimensie in je leven is volgens hem waardevol, ook als religie als instituut fouten kent. Hij raakt meer geïnteresseerd in het idee dat het fysieke niet alles is. — [[0339 - Tim Dillon (Comedian) The Boomers Are A Selfish Generation!. Gen Z Has Ex]] `51:23`
 - Dispenza gelooft in een God die in ieder mens leeft; verbinding daarmee kan door emoties, gewoonten en blinde vlekken te verwijderen. Het goddelijke blijkt in meer bewust, liefdevol en gevend zijn. — [[0450 - Dr. Joe Dispenza Secret To Living Without Fear & Anxiety Forever! Your Mi]] `1:46:07`
+- Omdat er geen theorie van alles komt, is er ruimte voor wat spirituele tradities beweren: er is iets dat wetenschap overstijgt. De 'ik' die theorieen bouwt is zelf niet het product van die theorieen. ⚠️ — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]] `24:19`
+- Leidraad voor spirituele claims: als iets inhoudt dat je je naaste liefhebt als jezelf, zit je goed; als het een muur trekt tussen wij (goed) en zij (slecht), zit je waarschijnlijk fout. — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]] `1:01:04`
+- Liefde moet volgens Hoffman onvoorwaardelijk zijn en gaat samen met niet oordelen (Jezus: oordeel niet, bemin je vijanden). Bartlett noemt parallellen in Gita, Jodendom en Islam. Hoffman is niet gebonden aan een religie en vindt dat de Bijbel ook onzin bevat, maar 'bemin je naaste' is diep en juist. — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]] `1:47:46`
+- Spiritualiteit werd weggezet omdat physicalisme technologie oplevert en spiritualiteit niet; als een theorie met bewustzijn als basis technologie gaat opleveren, verschuift volgens Hoffman het voordeel naar wie ruimte-tijd niet fundamenteel noemt. ⚠️ — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]] `1:57:13`
+- Gawdat noemt zichzelf zeer religieus maar volgt de 'fruitsalade': hij houdt de mooie elementen van elke religie en gelooft in een ontwerper buiten ruimtetijd; verbondenheid met iets groters maakt het leven rijker. — [[0499 - Ex-Google Exec (Mo Gawdat) on AI The Next 15 Years Will Be Hell Before We]] `02:25:03`
+- Identiteit uitbreiden van Egyptenaar naar mens naar deel van universeel bewustzijn verkleint conflict; het leven is simpel: liefhebben, compassie, geluk zoeken in plaats van succes. — [[0499 - Ex-Google Exec (Mo Gawdat) on AI The Next 15 Years Will Be Hell Before We]] `02:26:39`
+- Dalio is spiritueel, niet religieus. Religie is volgens de Dalai Lama een mengsel van bijgeloof en spiritualiteit; de kern is karma en de gouden regel, en je deel zijn van een groter geheel dat je kunt liefhebben. — [[0510 - Ray Dalio We’re Heading Into Very, Very Dark Times! America & The UK’s De]] `55:23`
+- Dalio is opgewonden over de technologie maar zegt dat menselijke natuur belangrijker is dan wat de technologie brengt; de vraag is of mensen zich boven hebzucht kunnen verheffen en aan het collectieve goed denken, waarbij karma de win-winrelatie verklaart. — [[0510 - Ray Dalio We’re Heading Into Very, Very Dark Times! America & The UK’s De]] `1:26:00`
 - Menselijke biologie is gecompartimenteerde chemie en mechanica; toch ervaart Huberman dat geloof en gebed iets bieden wat psychologie en biologie niet kunnen: minder drang tot controle en meer betekenis. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `1:15:01`
 - Lessen uit de Tao Te Ching: 'het zachte overwint het harde' en niet handelen is vaak de beste actie. Het boek leest elke keer als een ander boek. — [[0617 - How Do You Know When Your Art Is Actually Finished]] `1:19:27`
 - Wat er daarna gebeurt met het werk is 'niet jouw zaak': nadenken over singles of verkoop tijdens het maken ondermijnt het proces. Hij maakt 'het beste dat we kunnen' en ziet het als een offer aan God. — [[0617 - How Do You Know When Your Art Is Actually Finished]] `1:47:31`
@@ -67,4 +77,4 @@ afleveringen: 18
 - Kerr gelooft niet dat we fysiek doorgaan, maar ziet aanwijzingen voor een soort collectief bewustzijn: wie ons onvoorwaardelijk liefhad, wordt aanwezig als we ons lichaam verlaten. ⚠️ — [[0625 - What Do 1,500 Dying Patients Reveal About Love, Regret & The Afterlife]] `48:03`
 
 ## Verwant
-[[Addiction]], [[Mental health]], [[Meditation]], [[Creativity]], [[Resilience]], [[Relationships]], [[Parenting]], [[Loneliness]], [[Grief]], [[Sleep]], [[Happiness]], [[Leadership]], [[Gratitude]], [[Psychedelics]], [[Purpose]]
+[[Addiction]], [[Meditation]], [[Mental health]], [[Creativity]], [[Leadership]], [[Happiness]], [[Resilience]], [[Loneliness]], [[Parenting]], [[Grief]], [[Relationships]], [[Sleep]], [[Gratitude]], [[Psychedelics]], [[Purpose]]

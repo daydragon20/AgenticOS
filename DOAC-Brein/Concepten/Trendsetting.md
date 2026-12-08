@@ -17,4 +17,4 @@ afleveringen: 1
 - Veel van zijn hits leken in de studio gek (Lean On kostte ongeveer een jaar productie); vier jaar later sampelde Beyoncé een Major Lazer-nummer. — [[0128 - Diplo College Dropout To World's Most Iconic DJ]] `27:15`
 
 ## Verwant
-[[Gratitude]], [[Mental health]], [[Sleep]], [[Social media]], [[Curation]], [[Songwriting]], [[Gold medal depression]], [[Fatherhood]], [[Imposter syndrome]], [[Exercise]], [[Relationship]], [[Work-life balance]], [[Work ethic]], [[Burnout]], [[Team]]
+[[Work ethic]], [[Team]], [[Gold medal depression]], [[Niche market]], [[Career]], [[Relationship]], [[Gratitude]], [[Creativiteit]], [[Mentorship]], [[Work-life balance]], [[Discipline]], [[Social media]], [[Imposter syndrome]], [[Critics]], [[Sleep]]

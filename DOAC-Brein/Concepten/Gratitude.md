@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 71
+afleveringen: 73
 ---
 # Gratitude
 
-*Komt voor in 71 aflevering(en).*
+*Komt voor in 73 aflevering(en).*
 
 ## Hoe gasten het zien
 - Dankbaarheid voor wat je nu hebt, ongeacht hoeveel; volgens Steven onverenigbaar met verlangen en een bron van groei van wat je al hebt. — [[0002 - E2 Happiness, Meditation & Weird Wins]]
@@ -59,6 +59,8 @@ afleveringen: 71
 - Waardering uitspreken en opschrijven 'vult de tank' en doorbreekt de verstarring. — [[0439 - Notable Moment Love Expert Reveals Why 80% Of Modern Relationships Fail]]
 - Dankbaarheid voor vrijheid, vrije tijd en inkomen als reden om verantwoordelijk met je tijd om te gaan. — [[0468 - Chris Eubank Jr I Was Paid $ For The Fight! The Night Before, My Dad Fina]]
 - Dankbaarheid voor wat je hebt en voor tijdelijkheid, ontstaan na de brandevacuatie in LA. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]]
+- Dankbaarheid is essentieel, maar als je alleen onder de indruk en blij bent om er te zijn, ben je niet betrokken. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]]
+- Erkennen dat vroegere verwachtingen nu zijn ingelost. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]]
 - Het verschil tussen goede mensen en mensen die worstelen is volgens hem een goed gevoel van dankbaarheid. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]]
 - Gratitude geven én ontvangen, niet alleen opsommen wat goed is. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]]
 - Een bedankje laat zien dat je de moeite waardeert en plant zaadjes voor later. — [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]]
@@ -133,6 +135,7 @@ afleveringen: 71
 - **Leef bewuster en dankbaar met je tijd.** — Het leven is eindig en miljarden mensen hebben geen vrijheid. — [[0468 - Chris Eubank Jr I Was Paid $ For The Fight! The Night Before, My Dad Fina]] `46:48`
 - **Oefen dankbaarheid actief, ook zonder crisis.** — Dankbaarheid voor wat je hebt en voor tijdelijkheid maakt gelukkiger. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `43:34`
 - **Neem bewust afscheid van dingen en mensen terwijl je ze nog hebt.** — Het maakt je minder gehecht aan spullen en dankbaarder. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `42:01`
+- **Oefen dankbaarheid door uit te zoomen.** — Zonder dat word je niet tevreden. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `1:58:03`
 - **Wees dankbaar en blijf nederig, ook als je succes of een titel hebt.** — Dankbaarheid scheidt volgens hem goede mensen van worstelende mensen; hoogmoed maakt besturen onmogelijk. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `1:40:56`
 - **Neem eens per dag tijd om uit de rolmodus te stappen.** — Je kernzelf en diepste verlangens komen zo naar boven. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `1:52:19`
 - **Draag rouw in de ene hand en dankbaarheid in de andere.** — Daar zit volgens Kerr de vrede in. — [[0625 - What Do 1,500 Dying Patients Reveal About Love, Regret & The Afterlife]] `1:01:23`
@@ -260,6 +263,10 @@ afleveringen: 71
 - Dat jouw opluchting (de wind draait weg) iemand anders' ramp is, is een paradox van oneerlijkheid die niet op te lossen is. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `40:27`
 - Dankbaarheid voor de tijdelijkheid, voor ouders en voor mislukte relaties (de lessen en goede tijden) maakt gelukkiger. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `43:03`
 - We investeren vooral voor ons eigen dierbaren: wie een miljard kon besteden om een geliefde te genezen zou dat doen, maar zijn agenda laat zien dat die mensen verwaarloosd worden. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `45:37`
+- Zijn ouders voedden hem op met een mix van gestrengheid en liefde: na succes werd hij meteen nuchter gehouden, na verdriet kreeg hij één dag om te rouwen en werd daarna opgetild. Dat bouwde veerkracht en dankbaarheid. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `04:11`
+- Be less impressed, more involved: dankbaarheid mag niet blijven steken in onder de indruk zijn. Wie alleen blij is om er te zijn, kan geen echt gesprek voeren; betrokkenheid maakt eerlijker en moediger. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `44:51`
+- Geluk is volgens Mo Gawdat dat je verwachtingen worden ingelost. Hoge verwachtingen werken tegen je (de stiltecoupé in de trein). Verwachtingen zijn een schuld die terugbetaald moet worden en zijn beter te sturen dan de beurs. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `1:56:30`
+- Dankbaarheid is het inzicht dat vroegere verwachtingen nu worden gehaald; zoom uit (antibiotica) om dat te voelen; zonder dat word je niet tevreden. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `1:58:03`
 - Het verschil tussen goede mensen en mensen die worstelen is volgens hem een goed gevoel van dankbaarheid; zijn grootmoeder zei hem ook niet te groot voor zijn broek te worden, omdat een titel je niet beter maakt en je dan niet meer democratisch kunt besturen. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `1:40:25`
 - James Hollis' regel: shut up (gratitude, er lijdt altijd iemand meer), suit up (voorbereiding en zorg voor jezelf) en show up (rollen vervullen); plus eens per dag uit de rolmodus stappen om je onbewuste te laten spreken. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `1:50:17`
 - Een goede aanvrager had een specifieke vraag, deed huiswerk, vroeg om vijf minuten, bedankte, en bood zelf waarde aan; Seelig huurde hem daarop in als onderzoeksassistent en wijdde een hoofdstuk aan hem. — [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]] `22:21`
@@ -288,4 +295,4 @@ afleveringen: 71
 - **Shut up, suit up, show up**: Shut up: oefen dankbaarheid, er lijdt altijd iemand meer → Suit up: verzorg je gezondheid en bereid je voor → Show up: vervul je rollen voor de wereld → Eens per dag uit rol stappen voor jezelf — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `1:50:17`
 
 ## Verwant
-[[Resilience]], [[Relationships]], [[Happiness]], [[Parenting]], [[Grief]], [[Purpose]], [[Loneliness]], [[Leadership]], [[Authenticity]], [[Social media]], [[Anxiety]], [[Sleep]], [[Entrepreneurship]], [[Depression]], [[Identity]]
+[[Resilience]], [[Relationships]], [[Happiness]], [[Purpose]], [[Parenting]], [[Grief]], [[Loneliness]], [[Social media]], [[Leadership]], [[Authenticity]], [[Anxiety]], [[Sleep]], [[Creativity]], [[Depression]], [[Entrepreneurship]]

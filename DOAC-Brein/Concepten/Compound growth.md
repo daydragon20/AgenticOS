@@ -13,4 +13,4 @@ afleveringen: 1
 - Door e-mailmarketing en social media kreeg James pas na maanden of jaren resultaat; de meeste mensen in een training haakten af tijdens de pijnlijke periode. — [[0120 - James Smith How To Create The Life You’ve Always Wanted]] `18:01`
 
 ## Verwant
-[[Personal responsibility]], [[Consistency]], [[Expectation]], [[Calorie deficit]], [[Validation]], [[Polarization]], [[Sunk cost fallacy]], [[Goal setting]], [[Cancel culture]], [[Attachment style]], [[Fatherhood]], [[Imposter syndrome]], [[Anxiety]], [[Education]], [[Weight loss]]
+[[Calorie deficit]], [[Attachment style]], [[Dopamine]], [[Mental prison]], [[Luck]], [[Education]], [[Personal responsibility]], [[Personal training]], [[Validation]], [[Adoption]], [[Anxiety]], [[Confidence]], [[Consistency]], [[Weight loss]], [[Sunk cost fallacy]]

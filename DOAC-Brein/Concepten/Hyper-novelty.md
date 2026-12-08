@@ -20,4 +20,4 @@ afleveringen: 1
 - Spel is oefening: laat kinderen spelen met dingen die iets te maken hebben met wat ze later willen kunnen, en beperk novelty, vooral schermen. — [[0376 - The Professor Banned From Speaking Out We Need To Start Preparing! The Te]] `2:37:00`
 
 ## Verwant
-[[Repurposed drugs]], [[Vitamin D]], [[Insider information]], [[Portfolio of proof]], [[Gain-of-function research]], [[Lab leak hypothesis]], [[Generalist skills]], [[Nuclear safety]], [[Solar storm]], [[Universal basic income]], [[Parenting]], [[Power grid resilience]], [[Existential risk]], [[Artificial intelligence]], [[Evolutionary mismatch]]
+[[Confirmation bias]], [[Generalist skills]], [[Sycophantic AI]], [[Seed oil]], [[AI alignment]], [[Prepping]], [[Universal basic income]], [[Event horizon]], [[Adaptive landscape]], [[Vitamin D]], [[Insider information]], [[Collective intelligence]], [[Cartesian crisis]], [[Power grid resilience]], [[Parenting]]

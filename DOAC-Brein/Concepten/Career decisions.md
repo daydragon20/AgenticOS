@@ -16,4 +16,4 @@ afleveringen: 1
 - Praktisch zijn is verstandig met verplichtingen (gezin, hypotheek): niet impulsief ontslag nemen maar strategisch kijken naar alternatieven; Steven vindt dat niemand ongelukkig hoeft te blijven. — [[0095 - How To Build A Following Of 10 Million + Mrwhosetheboss]] `39:43`
 
 ## Verwant
-[[Authenticity]], [[Gratitude]], [[Materialism]], [[Dopamine detox]], [[Sleep]], [[People pleasing]], [[Relationships]], [[Storytelling]], [[Hedonic adaptation]], [[Social media]], [[Product-market fit]], [[Goal setting]], [[Time management]], [[Long-distance relationship]], [[Work smart]]
+[[Hedonic adaptation]], [[Dopamine]], [[Storytelling]], [[Marathon vs sprint]], [[Friendship]], [[Purpose]], [[Self-confidence]], [[Long-distance relationship]], [[Gratitude]], [[Authenticity]], [[Loneliness]], [[Bullying]], [[Growth mindset]], [[Retention]], [[Social media]]

@@ -14,4 +14,4 @@ afleveringen: 1
 - Mode en merken werken via signalering en tegensignalering: coole mensen dragen iets, volgers sluiten aan, het wordt massamarkt, en de trendsetters keren het signaal om; zo begint de cyclus opnieuw. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `53:41`
 
 ## Verwant
-[[Precommitment]], [[Market research]], [[Skill acquisition]], [[Finance]], [[Scenario planning]], [[Repeat customer]], [[Procrastination]], [[Budgeting]], [[Habit]], [[Storytelling]], [[Gall's law]], [[Counter-signaling]], [[Goal setting]], [[Management]], [[Customer research]]
+[[Storytelling]], [[Sales]], [[Precommitment]], [[Creativity]], [[Goal setting]], [[Customer research]], [[Habit]], [[Market validation]], [[Experimentation]], [[Customer lifetime value]], [[Prototyping]], [[Procrastination]], [[Skill acquisition]], [[Product strategy]], [[Counter-signaling]]

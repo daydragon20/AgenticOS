@@ -20,4 +20,4 @@ afleveringen: 3
 - Van je naaste houden als jezelf begint bij jezelf liefhebben, en dat vraagt dat je je zwaktes erkent en jezelf vergeeft. — [[0619 - Adam Neumann The Real Story Behind WeWork and a $4 Billion Cab Ride]] `30:09`
 
 ## Verwant
-[[Resilience]], [[Anxiety]], [[Self-esteem]], [[Gratitude]], [[Psychological safety]], [[High Five Habit]], [[Procrastination]], [[Nervous system]], [[Habit]], [[Affirmation]], [[Emotional regulation]], [[Stuck]], [[Self-compassion]], [[Trauma]], [[Reappraisal]]
+[[Resilience]], [[Self-esteem]], [[Anxiety]], [[Nervous system]], [[Dopamine]], [[Purpose]], [[Habit]], [[Trauma]], [[Procrastination]], [[Stuck]], [[Gratitude]], [[Emotional regulation]], [[Affirmation]], [[Reappraisal]], [[Self-compassion]]

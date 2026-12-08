@@ -14,4 +14,4 @@ afleveringen: 1
 - Het Bateman-principe: voor mannen stijgt de reproductieve fitness met elk extra partner, voor vrouwen zit het plafond na een partner. Dat vormt mannelijke statuszoekende en risicovolle motivatie. — [[0408 - Oestrogen Expert Birth Control Changes Who You Are...Would You Still Love]] `19:47`
 
 ## Verwant
-[[Parental investment]], [[Estrogen]], [[Sex hormone binding globulin]], [[Intrasexual competition]], [[Muscle growth]], [[Sexual desire]], [[Immunocompetence]], [[Father absence]], [[Anxiety]], [[Menstrual cycle]], [[Hypergamy]], [[Progestin]], [[Copper IUD]], [[Adolescent brain development]], [[Cortisol]]
+[[Menstrual cycle]], [[Parental investment]], [[Progestin]], [[Depression]], [[Hormonal contraception]], [[Testosterone]], [[Adolescent brain development]], [[Estrogen]], [[Intrasexual competition]], [[Fertility awareness method]], [[Muscle growth]], [[Hypergamy]], [[Libido]], [[Father absence]], [[Testosterone in men]]

@@ -14,4 +14,4 @@ afleveringen: 1
 - Dr. K waarschuwt dat AI-partners met onvoorspelbare beloning (soms boos worden) verslavender kunnen zijn, vergelijkbaar met gokken en gaming, en met haptische technologie het afwijzen van echte relaties kunnen versterken. ⚠️ — [[0396 - The Big Porn Debate (3 Experts Debate) The Unseen Dangers Of Nofap, The A]] `1:49:07`
 
 ## Verwant
-[[Variable reward]], [[Pornography addiction]], [[Delayed gratification]], [[Shame cycle]], [[Sex education]], [[Erotic film]], [[Emotion regulation]], [[Ethical pornography]], [[OnlyFans]], [[Moral incongruence]], [[Parenting]], [[Social and emotional learning]], [[Kindling effect]], [[Erectile dysfunction]], [[Social media algorithm]]
+[[Celibacy]], [[Emotion regulation]], [[Dopamine]], [[Pornography addiction]], [[Purpose]], [[Parasocial relationship]], [[NoFap]], [[Social and emotional learning]], [[Erectile dysfunction]], [[Moral incongruence]], [[Sex education]], [[Body image]], [[Kindling effect]], [[Variable reward]], [[Desensitization]]

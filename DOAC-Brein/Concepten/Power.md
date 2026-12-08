@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 6
+afleveringen: 7
 ---
 # Power
 
-*Komt voor in 6 aflevering(en).*
+*Komt voor in 7 aflevering(en).*
 
 ## Hoe gasten het zien
 - Macht en rijkdom verminderen mededogen, empathie en dankbaarheid (de 'power paradox'). — [[0219 - The Happy Life Scientist How To FINALLY Beat Stress, Worry & Uncertainty!]]
@@ -39,6 +39,9 @@ afleveringen: 6
 - Wie struikelt en zichzelf opvangt, doet dat met power in de type 2B-vezels; die vezels atrofiëren als eerste met leeftijd. Valpreventie is dus een kwestie van voet- en beenpower, niet alleen balans. — [[0459 - Anti-Aging Expert (Peter Attia) Anti-aging Cure No One Talks About! 50% C]] `43:49`
 - Power is het maximum van kracht maal snelheid; de curve is een omgekeerde U, dus er is een sweet spot qua gewicht. Springen is de eenvoudigste manier om power te trainen. — [[0459 - Anti-Aging Expert (Peter Attia) Anti-aging Cure No One Talks About! 50% C]] `45:21`
 - Instabiele ondergronden en oefeningen werken als 'probleemoplossen voor de voet' en verbeteren balans. — [[0459 - Anti-Aging Expert (Peter Attia) Anti-aging Cure No One Talks About! 50% C]] `46:56`
+- Steven brengt in dat miljardairs niet naar geld maar naar status streven (reproductieve waarde in evolutie); Gawdat gaat hierin mee en stelt dat de AI-race hetzelfde patroon heeft: wie AGI eerst heeft, regeert. — [[0499 - Ex-Google Exec (Mo Gawdat) on AI The Next 15 Years Will Be Hell Before We]] `10:56`
+- Het grootste probleem is de A in FACE RIPS: accountability. Mensen aan de top liegen, de onderkant jubelt mee, en niemand kan machtigen ter verantwoording roepen (tarieven, wapenleveranties, AI-ontwikkelaars). — [[0499 - Ex-Google Exec (Mo Gawdat) on AI The Next 15 Years Will Be Hell Before We]] `01:20:53`
+- Als productie vrijwel gratis is, kunnen miljardairs elk jacht krijgen en toch stoppen met schade doen; het is een kwestie van de elite overtuigen, niet van schaarste. — [[0499 - Ex-Google Exec (Mo Gawdat) on AI The Next 15 Years Will Be Hell Before We]] `01:54:14`
 
 ## Verwant
-[[Gratitude]], [[Empathy]], [[Creativity]], [[Loneliness]], [[Vulnerability]], [[Narcissism]], [[Resilience]], [[Body language]], [[Confidence]], [[Social connection]], [[Dating]], [[Self-control]], [[Mastery]], [[Human nature]], [[Life's task]]
+[[Creativity]], [[Gratitude]], [[Loneliness]], [[Empathy]], [[Vulnerability]], [[Body language]], [[Narcissism]], [[Confidence]], [[Mastery]], [[Resilience]], [[Communication]], [[Self-awareness]], [[Happiness]], [[Meaning]], [[Social connection]]

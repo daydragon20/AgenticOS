@@ -3,10 +3,10 @@ type: thema
 ---
 # Ondernemen & startups
 
-98 afleveringen.
+101 afleveringen.
 
 ## Kernconcepten
-[[Work-life balance]], [[Entrepreneurship]], [[Resilience]], [[Leadership]], [[Hiring]], [[Company culture]], [[Authenticity]], [[Product-market fit]], [[Imposter syndrome]], [[Delegation]], [[Social media]], [[Self-awareness]], [[Focus]], [[Mentorship]], [[Purpose]], [[Failure]], [[Loneliness]], [[Burnout]], [[Anxiety]], [[Grief]], [[Artificial intelligence]], [[Parenting]], [[Community]], [[Therapy]], [[Gratitude]], [[Sleep]], [[Innovation]], [[Competition]], [[Sales]], [[Empathy]], [[Happiness]], [[Relationships]], [[Mental health]], [[Risk taking]], [[Remote work]], [[Hedonic adaptation]], [[Depression]], [[Ownership]], [[First principles thinking]], [[Vulnerability]]
+[[Work-life balance]], [[Entrepreneurship]], [[Resilience]], [[Leadership]], [[Hiring]], [[Company culture]], [[Authenticity]], [[Product-market fit]], [[Imposter syndrome]], [[Delegation]], [[Social media]], [[Self-awareness]], [[Focus]], [[Mentorship]], [[Purpose]], [[Failure]], [[Loneliness]], [[Burnout]], [[Artificial intelligence]], [[Anxiety]], [[Grief]], [[Parenting]], [[Community]], [[Therapy]], [[Sales]], [[Happiness]], [[Gratitude]], [[Sleep]], [[Innovation]], [[Competition]], [[Empathy]], [[Relationships]], [[Mental health]], [[Risk taking]], [[Compound interest]], [[Remote work]], [[Hedonic adaptation]], [[Depression]], [[Ownership]], [[Networking]]
 
 ## Afleveringen
 - [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]]
@@ -19,6 +19,9 @@ type: thema
 - [[0599 - Why Are You Still Letting Fear Control Your Future]]
 - [[0587 - Death of the Middle Class Billionaire vs Entrepreneur DEBATE - Daniel Pri]]
 - [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]]
+- [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]]
+- [[0504 - Mohnish Pabrai (Billionaire Investor) The $100 Investment Hack That's Dis]]
+- [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]]
 - [[0496 - Gavin Newsom, The Next President Of The US America's At Breaking Point &]]
 - [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]]
 - [[0469 - AI AGENTS EMERGENCY DEBATE These Jobs Won't Exist In 24 Months! Containme]]

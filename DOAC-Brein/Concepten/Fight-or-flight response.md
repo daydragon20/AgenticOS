@@ -13,4 +13,4 @@ afleveringen: 1
 - Prestatieangst bij mannen zonder lichamelijke oorzaak: stress zet het lichaam in vecht-vlucht-bevries, wat niet past bij seksuele ontspanning. Seks krijgt een andere betekenis (van plezier naar angst), waardoor je het wilt vermijden en een sneeuwbaleffect ontstaat. — [[0074 - World Leading Sex Therapist - How To Avoid Having Bad Sex - Kate Moyle]] `1:01:42`
 
 ## Verwant
-[[Compatibility]], [[Technology distraction]], [[Authenticity]], [[Novelty]], [[Mental health]], [[Routine]], [[Compromise]], [[Independence]], [[Expectations]], [[Adaptation]], [[Sex education]], [[Assumption]], [[Consensual non-monogamy]], [[Health]], [[Asexuality]]
+[[Novelty]], [[Social support]], [[Vaginismus]], [[Health]], [[Trauma]], [[Asexuality]], [[Relationship]], [[Avoidance]], [[Attachment]], [[Sex education]], [[Expectations]], [[Technology distraction]], [[Quality time]], [[Marriage]], [[Compatibility]]

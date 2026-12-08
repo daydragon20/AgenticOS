@@ -15,4 +15,4 @@ afleveringen: 1
 - Een Cochrane-analyse (20.342 deelnemers, 17 studies van 18 maanden) vond dat bèta-amyloid-medicijnen geen betekenisvolle vertraging geven; Perlmutter noemt ze grotendeels ineffectief en gevaarlijk en raadt ze af. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `1:35:48`
 
 ## Verwant
-[[BDNF]], [[Continuous glucose monitor]], [[Glymphatic system]], [[Sleep]], [[Omega-3]], [[Blood sugar]], [[Gluten]], [[Gamma oscillation]], [[Myokines]], [[Metformin]], [[Gut microbiome]], [[Synaptic pruning]], [[Oxytocin]], [[Visceral fat]], [[Prefrontal cortex]]
+[[Alcohol]], [[Microglia]], [[Metformin]], [[Visceral fat]], [[Oxytocin]], [[Omega-3]], [[Glyphosate]], [[Social connection]], [[Insulin resistance]], [[Gluten]], [[Gut microbiome]], [[Blood sugar]], [[Ultra-processed food]], [[BDNF]], [[Mitochondria]]

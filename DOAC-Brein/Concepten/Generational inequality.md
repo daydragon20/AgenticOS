@@ -12,4 +12,4 @@ afleveringen: 1
 - Dit is de eerste generatie die het niet beter krijgt dan haar ouders; de babyboomers waren de rijkste generatie ooit. — [[0401 - The Investing & Crypto Expert We Only Have 6 Years Until Everything Chang]] `10:22`
 
 ## Verwant
-[[Everything Code]], [[Financial crisis]], [[Cryptocurrency]], [[Health trends]], [[Nature]], [[Saving]], [[Solana]], [[Expertise]], [[Gambling]], [[Debt]], [[Bank run]], [[Investing]], [[Bitcoin]], [[Risk]], [[Web3]]
+[[Dopamine]], [[Comfort zone]], [[Wealth]], [[Investing mistakes]], [[Inflation]], [[Lifestyle bank]], [[Secular trend]], [[Niche market]], [[Conflict of interest]], [[Meaning]], [[Career]], [[Long-term investing]], [[Fractional reserve banking]], [[Meme coin]], [[Solana]]

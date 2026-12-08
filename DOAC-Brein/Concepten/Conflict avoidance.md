@@ -22,4 +22,4 @@ afleveringen: 2
 - Een huwelijk eindigt in scheiding na ongeveer 10.000 niet gevoerde gevechten: vijf ongemakkelijke geschillen per dag is 1.500 per jaar en over tien jaar ongeveer 10.000. Zodra ze zich ophopen, liggen alle onuitgesproken zaken achter elk nieuw geschil en maakt dat spreken onwaarschijnlijker (de draak van de chaos keert terug). ⚠️ — [[0428 - Jordan B Peterson You Need To Listen To Your Wife! We've Built A Lonely &]] `27:15`
 
 ## Verwant
-[[Communication]], [[Confidence]], [[Authenticity]], [[Gratitude]], [[Sound design]], [[Empathy]], [[Storytelling]], [[Validation]], [[Public speaking]], [[Vocal toolbox]], [[Judgment]], [[Active listening]], [[Parenting]], [[Open-plan office]], [[Echo chamber]]
+[[Confidence]], [[Communication]], [[Judgment]], [[Storytelling]], [[Acceptance]], [[Echo chamber]], [[Open-plan office]], [[Breathing practice]], [[Gratitude]], [[Vocal toolbox]], [[Authenticity]], [[Validation]], [[Prosody]], [[Empathy]], [[Marketing]]

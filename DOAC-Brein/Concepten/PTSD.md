@@ -36,4 +36,4 @@ afleveringen: 7
 - **Atone-Attune-Attach (herstel na affaire)**: Atonement: de ontrouwe partner beantwoordt elke vraag transparant, zegt oprecht sorry (ook duizend keer) en luistert zonder defensiviteit; de therapeut helpt de gekwetste gevoelens te uiten in plaats van kritiek → Attunement: kijk naar de relatie zelf en wat er mis was (conflictvermijding, afstand, eenzaamheid) → Attachment: opnieuw binden en recommitten; seks hervat vaak pas in deze fase → Altijd in therapie → Houd rekening met PTSD-triggers en herhaal excuses — [[0385 - The Gottman Doctors Affairs Can Actually Save Your Relationship! But If Y]] `1:49:25`
 
 ## Verwant
-[[Addiction]], [[Resilience]], [[Trauma]], [[Burnout]], [[Therapy]], [[Communication]], [[Trust]], [[Identity]], [[Courage]], [[Masculinity]], [[Cancel culture]], [[Anxiety]], [[Comfort zone]], [[Mental health]], [[Longevity]]
+[[Addiction]], [[Resilience]], [[Trauma]], [[Burnout]], [[Therapy]], [[Communication]], [[Trust]], [[Courage]], [[Identity]], [[Masculinity]], [[Comfort zone]], [[Anxiety]], [[Cancel culture]], [[Purpose]], [[Leadership]]

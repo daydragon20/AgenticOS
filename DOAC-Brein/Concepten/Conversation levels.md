@@ -32,4 +32,4 @@ afleveringen: 1
 - **Cornerstone conversation met negen vragen**: Neem een belangrijk iemand uit je leven en zoek een rustig moment → Stel om de beurt de negen vragen: drie per niveau → Wissel van beurt zodat je een gespreksrut doorbreekt — [[0614 - Vanessa Van Edwards The Conversation Habit That Makes Smart People Unlika]] `57:46`
 
 ## Verwant
-[[Conversation]], [[Archetype]], [[Psychological safety]], [[Vulnerability]], [[Curiosity]], [[Eye contact]], [[Small talk]], [[Contamination narrative]], [[Behavioral interviewing]], [[Active listening]], [[Self-narrative]], [[Vocal tone]], [[Peak-end effect]], [[Redemption narrative]], [[Artificial intelligence]]
+[[Dopamine]], [[Small talk]], [[Vulnerability]], [[Luck]], [[Locus of control]], [[Archetype]], [[Dream building]], [[Curiosity]], [[Loneliness]], [[Introversion]], [[Behavioral interviewing]], [[Warmth and competence]], [[Information gap]], [[Boundaries]], [[Redemption narrative]]

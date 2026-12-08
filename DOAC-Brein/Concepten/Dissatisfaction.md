@@ -13,4 +13,4 @@ afleveringen: 1
 - Het leven is inherent onbevredigend: je kunt blijven winnen en er is altijd meer te willen. Een bestsellerstatus voelde maar een paar minuten goed; acceptatie van dit gegeven helpt. — [[0255 - Yung Pueblo How To Let Go Of The Past, Connect With The Present, & Expand]] `51:21`
 
 ## Verwant
-[[Dating]], [[Addiction]], [[Impermanence]], [[Vulnerability]], [[Emotional maturity]], [[Expectation]], [[Craving]], [[Productivity]], [[Screen time]], [[Radical honesty]], [[Identity]], [[Compassionate design]], [[Emotional regulation]], [[Meditation]], [[Self-love]]
+[[Vulnerability]], [[Productivity]], [[Trauma]], [[Impermanence]], [[Relationship]], [[Emotional regulation]], [[Delegation]], [[Craving]], [[Healing]], [[Meditation]], [[Compassion]], [[Emotional maturity]], [[Dating]], [[Compassionate design]], [[Screen time]]

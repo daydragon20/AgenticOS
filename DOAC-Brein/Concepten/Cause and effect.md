@@ -16,4 +16,4 @@ afleveringen: 1
 - Afvallen veranderde zijn zelfbeeld niet: 'ik pakte het effect aan, niet de oorzaak'. Ongeheelde woede op zijn vader en zijn omstandigheden kwam terug in drank en drugs. — [[0238 - Josh Peck The Drake & Josh Child Star Opens Up + Shares The Truth Behind]] `43:42`
 
 ## Verwant
-[[Action]], [[Addiction]], [[Absent father]], [[Therapy]], [[Forgiveness]], [[Sobriety]], [[Attachment style]], [[Imperfection]], [[Fatherhood]], [[Humor]], [[Grief]], [[Emotional eating]], [[Rejection]], [[Service]], [[Alcoholics Anonymous]]
+[[Sobriety]], [[Attachment style]], [[Humor]], [[Gradual change]], [[Self-esteem]], [[Service]], [[Forgiveness]], [[Numbing]], [[Emotional eating]], [[Rejection]], [[Grief]], [[Therapy]], [[Action]], [[Addiction]], [[Alcoholics Anonymous]]

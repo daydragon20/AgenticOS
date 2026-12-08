@@ -17,4 +17,4 @@ afleveringen: 1
 - Wie een huis koopt puur om vermogen op te bouwen, leent honderdduizenden voor een historisch slechte investering. Huren kan goed: er zijn nu veel luxe appartementen in stadscentra. — [[0296 - The Savings Expert “Do Not Buy A House!”, How To Turn £100 Into £1.5m Wit]] `1:40:25`
 
 ## Verwant
-[[Cash buffer]], [[Complacency]], [[Independence]], [[Expectations]], [[Social comparison]], [[Risk]], [[Storytelling]], [[Long tail]], [[Humility]], [[Hedonic adaptation]], [[Compound interest]], [[Autonomy]], [[Dollar cost averaging]], [[Optionality]], [[Overconfidence]]
+[[Hedonic adaptation]], [[Financial independence retire early]], [[Storytelling]], [[Cash buffer]], [[Wealth]], [[Autonomy]], [[Complacency]], [[Dollar cost averaging]], [[Overconfidence]], [[Expectations]], [[Independence]], [[Long tail]], [[Optionality]], [[Humility]], [[Compound interest]]

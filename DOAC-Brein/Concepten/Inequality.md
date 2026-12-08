@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 14
+afleveringen: 15
 ---
 # Inequality
 
-*Komt voor in 14 aflevering(en).*
+*Komt voor in 15 aflevering(en).*
 
 ## Hoe gasten het zien
 - Mensen die laag beginnen (entitlement points) zouden samen moeten optrekken; zij hebben verschillende hoeveelheden kracht om door te zetten. — [[0079 - Russell Kane How To Build Confidence & Stay Young]]
@@ -12,6 +12,7 @@ afleveringen: 14
 - Verbeteringstechnologie zet economische ongelijkheid om in biologische ongelijkheid. — [[0315 - Yuval Noah Harari The Urgent Warning They Hope You Ignore, “More War Is C]]
 - Welvaart is geconcentreerd in de top 1%; zonder die top zou de huishoudinkomensgroei in de VS achterblijven bij die van Frankrijk, aldus een door hem aangehaalde econoom. — [[0400 - Scott Galloway (US ELECTION SPECIAL) “I bet $358,000 That They Win The El]]
 - Welvaart is volgens Galloway ongelijk verdeeld; mensen voelen prijsstijgingen sterker dan loonstijgingen. — [[0431 - EMERGENCY DEBATE What Trump’s Return Really Means for America & The Real]]
+- Rijken worden rijker, armen houden de status quo; gevoelsmatig kan 'op de plaats' als vallen voelen. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]]
 - Hanauer: extreme ongelijkheid leidt tot een politiestaat of revolutie en breekt wederkerigheid; Priestley: toxisch voor de economie, tenzij mensen kunnen deelnemen aan het kapitalisme. — [[0587 - Death of the Middle Class Billionaire vs Entrepreneur DEBATE - Daniel Pri]]
 - Rijke mensen worden veel rijker terwijl de gemiddelde burger stagneert; relatieve armoede is wat mensen haten, ook met iPhones. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]]
 - Extreme ongelijkheid in rijkdom leidt tot ongelijkheid van macht en daarmee tot maatschappelijke 'aardbevingen' zoals politiek geweld en verlies van vertrouwen. — [[0603 - Pete Buttigieg Saving the American Dream Before Time Runs Out]]
@@ -50,6 +51,9 @@ afleveringen: 14
 - Galloway wil af van op ras gebaseerde positieve discriminatie en naar maatregelen op basis van achterstand (inkomen): 'kleur is groen'. Kisin is het eens en wijst op voordelen voor welgestelde minderheden. — [[0431 - EMERGENCY DEBATE What Trump’s Return Really Means for America & The Real]] `40:31`
 - De economie beloont alleen de top ('winner takes all'): het gaat nooit beter om opmerkelijk te zijn, terwijl er geen infrastructuur is voor de onderste 90%. De toelatingskans voor UCLA ging van 76% naar 9%. ⚠️ — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `22:56`
 - Ook huwelijken zijn een luxeproduct geworden: de topkwintiel trouwt voor ongeveer 75%, de onderste voor 25%; mannen in de laagste inkomensgroep hebben één op vier kans. Getrouwde mensen zijn gezonder, rijker en leven langer. ⚠️ — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `25:00`
+- Statistieken over gemiddelde lonen zeggen weinig over de ervaring van individuele gezinnen; het kan statistisch goed gaan terwijl huur, studie en woon-werkverkeer het individu zwaar maken. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `1:04:34`
+- Rijken worden rijker; armen blijven grofweg gelijk; als een deel van de samenleving rijker wordt voelt op de plaats blijven als vallen. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `1:06:39`
+- Een samenleving wordt gevaarlijk als zo'n derde van de bevolking wakker wordt met het gevoel dat het niet werkt; Housel denkt dat we daar dichtbij zijn en dat sociale media het honderd keer erger maken. ⚠️ — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `1:09:15`
 - Het aandeel van de top 1% in het Amerikaanse nationale inkomen groeide van circa 8,5% in 1980 naar circa 22% in 2007, terwijl het aandeel van de onderste 50% daalde van circa 18% naar 12%. Doorgetrokken leidt dat volgens Hanauer rekenkundig tot revolutie, want een kapitalistische democratie houdt het niet vol als de top 45-50% krijgt en de helft onderaan 5%. — [[0587 - Death of the Middle Class Billionaire vs Entrepreneur DEBATE - Daniel Pri]] `04:41`
 - Hanauer ziet het grootste probleem niet bij belasting maar bij lonen: de mediane voltijdwerker verdient zo'n 60.000 dollar, maar zou bij gelijk gebleven aandeel in de economie sinds 1975 bijna 120.000 verdienen. Het verschil, biljoenen per jaar, gaat naar de rijksten. — [[0587 - Death of the Middle Class Billionaire vs Entrepreneur DEBATE - Daniel Pri]] `12:25`
 - Ongelijkheid is meer dan een economisch ongemak: het sloopt de wederkerigheidsnormen die sociale cohesie mogelijk maken. Wie niets bezit, heeft geen reden om eigendomsrechten te respecteren. — [[0587 - Death of the Middle Class Billionaire vs Entrepreneur DEBATE - Daniel Pri]] `43:07`
@@ -72,4 +76,4 @@ afleveringen: 14
 - Ongelijkheid of geen vooruitgang: dat is de afweging. Vrije markten pushen de grens, maar de voordelen komen niet gelijk aan; het lijkt op ongelijkheid terwijl de technologie later bij iedereen komt (gouden gans). — [[0611 - David Friedberg US Decline and Why Socialism Is Coming Next]] `37:42`
 
 ## Verwant
-[[Artificial intelligence]], [[Parenting]], [[Loneliness]], [[Social media]], [[Mental health]], [[Masculinity]], [[Self-awareness]], [[Gratitude]], [[Relationships]], [[Resilience]], [[Leadership]], [[Empathy]], [[Trust]], [[Addiction]], [[Meditation]]
+[[Artificial intelligence]], [[Loneliness]], [[Parenting]], [[Social media]], [[Mental health]], [[Self-awareness]], [[Gratitude]], [[Masculinity]], [[Leadership]], [[Resilience]], [[Relationships]], [[Trust]], [[Empathy]], [[Happiness]], [[Compound interest]]

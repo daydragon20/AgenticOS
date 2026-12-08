@@ -59,4 +59,4 @@ afleveringen: 3
 - **Azijn voor de maaltijd**: Meng een eetlepel azijn met een hoog glas water → Drink dit voor de maaltijd, verdund en niet als shot → Eet daarna de maaltijd gewoon — [[0243 - The Scary New Research On Sugar & How They Made You Addicted To It! Jessi]] `1:10:02`
 
 ## Verwant
-[[Calorie counting]], [[Sugar]], [[Exercise]], [[Fiber]], [[Soleus muscle]], [[Cravings]], [[Whole fruit]], [[Mitochondria]], [[Acetic acid]], [[PCOS]], [[Inflammation]], [[Insulin]], [[Coffee]], [[Gluten intolerance]], [[Olive oil]]
+[[Calorie counting]], [[Sugar]], [[Exercise]], [[Soleus muscle]], [[Cravings]], [[Acetic acid]], [[Mitochondria]], [[Inflammation]], [[PCOS]], [[Whole fruit]], [[Fiber]], [[Insulin]], [[Depression]], [[Food industry lobbying]], [[Blastocystis]]

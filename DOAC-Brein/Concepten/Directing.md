@@ -16,4 +16,4 @@ afleveringen: 1
 - Hem werd gezegd dat hij niet kon regisseren in zijn eigen show; hij maakte een korte film om ervaring te krijgen en ontdekte dat hij het leuk vindt, wat uitgroeide tot meer regiewerk. — [[0281 - Ashley Walters (Top Boy) Me & Kano Didn't Have The Greatest Time!. The Un]] `50:16`
 
 ## Verwant
-[[Inner voice]], [[Self-worth]], [[Intergenerational trauma]], [[Forgiveness]], [[Reputation]], [[Fatherhood]], [[Emotional communication]], [[Imposter syndrome]], [[Typecasting]], [[Father absence]], [[Belonging]], [[Perfectionism]], [[Grief]], [[Resilience]], [[Rejection]]
+[[Anger]], [[Emotional communication]], [[Reputation]], [[Forgiveness]], [[Workaholism]], [[Inner voice]], [[Typecasting]], [[Father absence]], [[Rejection]], [[Couples therapy]], [[Self-worth]], [[Intergenerational trauma]], [[Grief]], [[Imposter syndrome]], [[Method acting]]

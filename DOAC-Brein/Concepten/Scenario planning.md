@@ -16,4 +16,4 @@ afleveringen: 1
 - Zijn aanpak voor beslissingen is scenarioplanning: opties uitwerken, afwegingen en harde randvoorwaarden benoemen, uitspelen wat waarschijnlijk gebeurt per pad, en de beste kiezen. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `2:04:47`
 
 ## Verwant
-[[Precommitment]], [[Market research]], [[Skill acquisition]], [[Finance]], [[Repeat customer]], [[Procrastination]], [[Budgeting]], [[Habit]], [[Storytelling]], [[Gall's law]], [[Counter-signaling]], [[Goal setting]], [[Management]], [[Customer research]], [[Deconstruction]]
+[[Storytelling]], [[Sales]], [[Precommitment]], [[Creativity]], [[Goal setting]], [[Customer research]], [[Habit]], [[Market validation]], [[Experimentation]], [[Customer lifetime value]], [[Prototyping]], [[Procrastination]], [[Skill acquisition]], [[Product strategy]], [[Counter-signaling]]

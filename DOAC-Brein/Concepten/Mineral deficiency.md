@@ -18,4 +18,4 @@ afleveringen: 1
 - Veel mensen zijn klinisch tekort aan basale grondstoffen (essentiële mineralen, 2 essentiële vetzuren, 8 essentiële aminozuren) maar zoeken eerst in exotische supplementen. — [[0344 - World No. 1 Biohacking Expert I Tested 100,000 People's DNA. This Diet Wi]] `07:45`
 
 ## Verwant
-[[Photobiomodulation]], [[Strength training]], [[Cholesterol]], [[Mental health]], [[Life expectancy]], [[Routine]], [[Neurotransmitter]], [[Inflammation]], [[Sleep]], [[Immune system]], [[Omega-3]], [[Amino acids]], [[Longevity]], [[Habit]], [[ADHD]]
+[[Breathwork]], [[Social isolation]], [[Toxins]], [[Blue zones]], [[Sodium]], [[Biomarkers]], [[Strength training]], [[Purpose]], [[Habit]], [[Testosterone]], [[MTHFR]], [[Insulin resistance]], [[Life expectancy]], [[ADHD]], [[Migraine]]

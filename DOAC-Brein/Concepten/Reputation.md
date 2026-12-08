@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 14
+afleveringen: 15
 ---
 # Reputation
 
-*Komt voor in 14 aflevering(en).*
+*Komt voor in 15 aflevering(en).*
 
 ## Hoe gasten het zien
 - Consequent goed werk, ook in een baan die je niet leuk vindt, bouwt een onzichtbare reputatie die later deuren en investeringen opent. — [[0141 - Classpass Founder Quitting My 9-5 Led To A $1 Billion Business Payal Kada]]
@@ -54,6 +54,8 @@ afleveringen: 14
 - Mensen misverstaan zijn motief: hij maakte SEAL-content niet vanuit superioriteit maar omdat hij na zijn uitstroom een nieuw leven moest opbouwen met het grootste wat hij had gedaan. — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]] `1:14:56`
 - Naarmate de organisatie groeit zien mensen hem als corporate geldgraaier; zijn intentie blijft verhalen vertellen en zijn eigen baas zijn. — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]] `1:18:07`
 - Een bijdrage-score (Stevens idee) bepaalt hoe serieus je wordt genomen: wie vaak half doordachte dingen zegt wordt weggewuifd, wie zelden spreekt krijgt aandacht als hij het wel doet. — [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]] `1:33:06`
+- Mensen die op social media claimen alles te hebben gebouwd voor beroemdheden worden doorzien; de echte bijdragers claimen zelden. — [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]] `33:35`
+- Middelen komen voort uit kennis, netwerk en reputatie; jongeren hebben een netwerksuperkracht omdat banken en accountantskantoren ze op evenementen uitnodigen. — [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]] `48:40`
 - Luck is een lang spel: zaadjes die je plant ontkiemen jaren later. Door haar gedrag op een vakantie in Costa Rica werd Seelig 15 jaar later beoordeeld door de reisleidster in haar sollicitatiecommissie. — [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]] `1:08:15`
 - Invisible PR: je reputatie komt op het cruciale moment tevoorschijn, gebouwd uit kleine daden uit het verleden (Steven's verhaal over Jenny en een pleister). Backchannel-referenties maken dat dit telt. — [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]] `1:11:52`
 - Behandel iedereen alsof die een gebroken hart heeft, want dat is vaak zo: geef anderen genade, want je weet niet wat er speelt. — [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]] `1:16:31`
@@ -62,4 +64,4 @@ afleveringen: 14
 - **De sprong naar een eigen bedrijf voorbereiden**: Verdien je strepen en bouw reputatie in je huidige baan → Bouw een spaarbuffer (zij: drie jaar eigen cash) en bepaal precies hoeveel runway je hebt → Doe marktonderzoek en haal indien mogelijk geld of een incubator binnen → Zeg dan pas op en mail je netwerk over wat je bouwt → Focus daarna alleen op het kernprobleem, niet op randzaken als rekeningen — [[0141 - Classpass Founder Quitting My 9-5 Led To A $1 Billion Business Payal Kada]] `32:09`
 
 ## Verwant
-[[Resilience]], [[Mental health]], [[Parenting]], [[Happiness]], [[Motivation]], [[Purpose]], [[Leadership]], [[Focus]], [[Empathy]], [[Relationships]], [[Identity]], [[Communication]], [[Emotional regulation]], [[Failure]], [[Discipline]]
+[[Resilience]], [[Motivation]], [[Mental health]], [[Parenting]], [[Purpose]], [[Leadership]], [[Communication]], [[Happiness]], [[Confidence]], [[Networking]], [[Emotional regulation]], [[Focus]], [[Failure]], [[Discipline]], [[Identity]]

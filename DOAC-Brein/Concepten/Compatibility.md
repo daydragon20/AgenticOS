@@ -35,4 +35,4 @@ afleveringen: 3
 - Homoseksuele stellen zijn gemiddeld minder defensief, hebben meer humor, brengen problemen zachter ter sprake, zijn minder bezitterig en dominant en gelijkwaardiger dan heteroseksuele; er is volgens John geen bekend verschil in duur. Mannenparen gaven elkaar eerder vrijheid voor seks buiten de relatie zolang er geen emotionele binding was. ⚠️ — [[0385 - The Gottman Doctors Affairs Can Actually Save Your Relationship! But If Y]] `1:30:35`
 
 ## Verwant
-[[Communication]], [[Expectations]], [[Marriage]], [[Quality time]], [[Pornography]], [[Gratitude]], [[Longevity]], [[Attachment style]], [[Friendship]], [[Loneliness]], [[Technology distraction]], [[Authenticity]], [[Novelty]], [[Mental health]], [[Routine]]
+[[Communication]], [[Expectations]], [[Quality time]], [[Marriage]], [[Pornography]], [[Attachment style]], [[Friendship]], [[Gratitude]], [[Loneliness]], [[Longevity]], [[Novelty]], [[Social support]], [[Vaginismus]], [[Health]], [[Trauma]]

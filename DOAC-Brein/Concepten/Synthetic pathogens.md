@@ -15,4 +15,4 @@ afleveringen: 1
 - Gain-of-function-onderzoek zou na COVID en het Wuhan-lab (waarover men het niet eens wordt: lab of vleermuizen) gesloten moeten worden: als dit onderzoek ontsnapt kunnen we de beheersing in de biologie niet claimen; voorbeeld is ook mond- en klauwzeer in de jaren 90. Het gaat niet over of het een lab was, maar dat het denkbaar is. ⚠️ — [[0278 - Google DeepMind Co-founder AI Could Release A Deadly Virus - It’s Getting]] `1:22:16`
 
 ## Verwant
-[[Omni-use technology]], [[Unemployment]], [[Open source]], [[Energy]], [[Radical abundance]], [[Scaling laws]], [[Geopolitics]], [[Containment]], [[Quantum computing]], [[Transhumanism]], [[Universal basic income]], [[Short-termism]], [[Precautionary principle]], [[Synthetic biology]], [[Public benefit corporation]]
+[[Open source]], [[Pessimism aversion trap]], [[Autonomous weapons]], [[Race condition]], [[Choke points]], [[Universal basic income]], [[Precautionary principle]], [[Public benefit corporation]], [[Transhumanism]], [[Proliferation]], [[Cybersecurity]], [[Superintelligence]], [[Containment]], [[Scaling laws]], [[Energy]]

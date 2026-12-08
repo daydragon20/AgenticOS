@@ -14,4 +14,4 @@ afleveringen: 1
 - Stevenson stelt dat ongelijkheid de levensstandaard drukt: wanneer de verdeling slechter wordt, dalen de gemiddelde levensomstandigheden. Bij het covid-stimuluspakket vroeg niemand wie er rijker van zou worden; lockdown verving de uitgaven van de rijken door gedrukt geld dat uiteindelijk bij de rijken terechtkwam. ⚠️ — [[0453 - EMERGENCY DEBATE They Lied About The Economy Recovering! Is A Financial A]] `13:54`
 
 ## Verwant
-[[Mental health]], [[Baby boomers]], [[Wealth tax]], [[Housing affordability]], [[Wealth creation]], [[Remote work]], [[Entrepreneurship]], [[Wealth inequality]], [[Inheritance tax]], [[Social mobility]], [[Monopoly]], [[Capital flight]], [[Middle class]], [[Personal agency]], [[Technology disruption]]
+[[Remote work]], [[Inflation]], [[Personal agency]], [[Technology disruption]], [[Housing affordability]], [[Middle class]], [[Economic freedom]], [[Capital flight]], [[Government spending]], [[Social mobility]], [[Wealth creation]], [[Austerity]], [[Inheritance tax]], [[Survivorship bias]], [[Baby boomers]]

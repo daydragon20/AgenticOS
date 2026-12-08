@@ -17,4 +17,4 @@ afleveringen: 3
 - Gawdat schetst een MAD-spectrum: mutually assured destruction versus mutually assured prosperity. Een overeenkomst komt waarschijnlijk pas na een ramp, zoals een grote hack, en een doelwit-technologie die ook de gebruiker treft. ⚠️ — [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]] `01:02:11`
 
 ## Verwant
-[[Geopolitics]], [[Universal basic income]], [[Artificial intelligence]], [[Autonomous weapons]], [[Omni-use technology]], [[Unemployment]], [[Open source]], [[Energy]], [[Radical abundance]], [[Scaling laws]], [[Containment]], [[Quantum computing]], [[Transhumanism]], [[Short-termism]], [[Synthetic pathogens]]
+[[Autonomous weapons]], [[Universal basic income]], [[Geopolitics]], [[Artificial intelligence]], [[Open source]], [[Pessimism aversion trap]], [[Race condition]], [[Choke points]], [[Precautionary principle]], [[Public benefit corporation]], [[Transhumanism]], [[Proliferation]], [[Cybersecurity]], [[Superintelligence]], [[Containment]]

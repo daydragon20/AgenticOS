@@ -19,4 +19,4 @@ afleveringen: 1
 - We zijn collectief een beetje zacht geworden, niet moreel maar fysiologisch: door veel plezier en weinig pijn is de beloningsroute naar pijn gekanteld. Daardoor voelt een kleine pijn als excruciating, en een cultuur die zegt dat je nooit pijn mag hebben, plus snelle medicalisering, helpt niet. ⚠️ — [[0424 - The Dopamine Expert Doing This Once A Day Fixes Your Dopamine! What Alcoh]] `1:18:53`
 
 ## Verwant
-[[Pornography addiction]], [[Homeostasis]], [[Personal responsibility]], [[Addiction]], [[Narrative identity]], [[Neuroadaptation]], [[Tolerance]], [[Cue]], [[Dopamine fasting]], [[Drug of choice]], [[Exercise]], [[Trauma]], [[Relapse]], [[Self-binding]], [[Codependency]]
+[[Homeostasis]], [[Dopamine]], [[Cue]], [[Acceptance]], [[Narrative identity]], [[Pornography addiction]], [[Self-binding]], [[Trauma]], [[Neuroplasticity]], [[Drug of choice]], [[Personal responsibility]], [[Victimhood]], [[Exercise]], [[Codependency]], [[Cannabis]]

@@ -19,4 +19,4 @@ afleveringen: 1
 - Groene thee is ontstekingsremmend, vermindert oxidatieve stress en is antibacterieel; het doodt Fusobacterium nucleatum effectief, wat een mechanistische reden geeft voor de gezondheidsvoordelen. — [[0402 - The Functional Dentist New Research Linking Bleeding Gums & Cancer! If Yo]] `39:56`
 
 ## Verwant
-[[Sugar]], [[Oral hygiene]], [[Periodontitis]], [[Tooth erosion]], [[Systemic disease]], [[Sleep]], [[Fertility]], [[Probiotic]], [[Cardiovascular disease]], [[Dry mouth]], [[Xylitol]], [[Green tea]], [[Rheumatoid arthritis]], [[Smoking]], [[Erectile dysfunction]]
+[[Systemic disease]], [[Genetic predisposition]], [[Tooth decay]], [[Xylitol]], [[Porphyromonas gingivalis]], [[Erectile dysfunction]], [[Oral microbiome]], [[Sugar]], [[Tooth erosion]], [[Gingivitis]], [[Pregnancy]], [[Mouth breathing]], [[Chronic inflammation]], [[Alzheimer's disease]], [[Smoking]]

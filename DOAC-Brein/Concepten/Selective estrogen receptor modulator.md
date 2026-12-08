@@ -13,4 +13,4 @@ afleveringen: 1
 - NeuroSERM, een door Roberta Brinton ontwikkeld ontwerp-oestrogeen, gaat alleen naar de hersenen en ontziet borst en baarmoeder; het wordt getest in een fase 2 gerandomiseerde placebo-gecontroleerde trial (NIH) bij vrouwen met ten minste 7 hete vlagen per dag. ⚠️ — [[0359 - The Menopause Doctor This Diet Delays Menopause! They're Lying To You Abo]] `1:50:31`
 
 ## Verwant
-[[Amyloid plaque]], [[Mediterranean diet]], [[Zone 2 training]], [[Glymphatic system]], [[Endocrine disruptor]], [[Sleep]], [[Women's Health Initiative]], [[Hydration]], [[Estrogen]], [[Neuroendocrine system]], [[Glucose metabolism]], [[Amygdala]], [[Surgical menopause]], [[Alcohol]], [[Mitochondria]]
+[[Alcohol]], [[Endocrine disruptor]], [[Hormone replacement therapy]], [[Neuroendocrine system]], [[Glucose metabolism]], [[Zone 2 training]], [[Estrogen]], [[Women's Health Initiative]], [[Brain fog]], [[Amygdala]], [[Mitochondria]], [[Alzheimer's disease]], [[Hydration]], [[Mediterranean diet]], [[Surgical menopause]]

@@ -16,4 +16,4 @@ afleveringen: 1
 - Vraag je aan goede managers wat ze doen met een medewerker die steeds te laat komt, dan zeggen ze eerst: vragen waarom. Ze gaan uit van goede wil (Theory Y) en laten de ander zijn eigen werkelijkheid beschrijven. — [[0140 - How To Find Ultimate Fulfilment At Work Marcus Buckingham]] `41:42`
 
 ## Verwant
-[[Weakness]], [[Person-job fit]], [[Strengths]], [[Teams]], [[Red threads]], [[Peter principle]], [[Employee engagement]], [[Active listening]], [[Meditation]], [[Check-in]], [[Relationship]], [[Feedback]], [[Flow]], [[Burnout]], [[Love at work]]
+[[Stammering]], [[Marketing & sales]], [[Ouderschap & opvoeding]], [[Relationship]], [[Carrière & werk]], [[Psychometrics]], [[Meditation]], [[Promotion]], [[Check-in]], [[Communicatie & invloed]], [[Red threads]], [[Person-job fit]], [[Growth mindset]], [[Strengths]], [[Manager]]

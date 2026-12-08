@@ -63,4 +63,4 @@ afleveringen: 7
 - **Rebels gezondheidsjaar 2020**: Kies 2020 als het jaar van gezondheid en neem geen werk aan. → Maak het publiek op Instagram voor verantwoording. → Bel elke twee weken een arts die emoties en lichaam koppelt en verwerk emoties. → Train 2 tot 2,5 uur per dag. → Kook zelf en eet hoog-eiwit. — [[0348 - Rebel Wilson I Experimented With Ozempic! Childhood Trauma Was The Reason]] `1:02:06`
 
 ## Verwant
-[[Sleep]], [[Insulin]], [[Protein]], [[Intermittent fasting]], [[Anxiety]], [[Dopamine]], [[Strength training]], [[Aging]], [[Inflammation]], [[Circadian rhythm]], [[Gut microbiome]], [[Ultra-processed food]], [[Longevity]], [[Creatine]], [[Caffeine]]
+[[Sleep]], [[Insulin]], [[Protein]], [[Intermittent fasting]], [[Dopamine]], [[Anxiety]], [[Strength training]], [[Aging]], [[Inflammation]], [[Gut microbiome]], [[Ultra-processed food]], [[Circadian rhythm]], [[Progressive overload]], [[Longevity]], [[Recovery]]

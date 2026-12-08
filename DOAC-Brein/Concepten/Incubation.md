@@ -18,4 +18,4 @@ afleveringen: 1
 - **Negen stappen van creativiteit**: Gewenst resultaat bepalen → Informatie verzamelen → Informatie analyseren → Incubatie: tijd nemen, onzekerheid verdragen → Inzicht (Eureka) → Inspiratie → Implementatie → Integratie → Incarnatie — [[0241 - Stress Is Hurting You! 5 Proven Steps To Reverse Its Effects Deepak Chopr]] `01:12:24`
 
 ## Verwant
-[[Mind-body connection]], [[Limbic resonance]], [[Addiction]], [[Inflammation]], [[Sleep]], [[Social comparison]], [[Empathy]], [[Parasympathetic nervous system]], [[Strengths]], [[Relationships]], [[Social media]], [[Affirmations]], [[Attachment style]], [[Amygdala]], [[Enlightenment]]
+[[Attachment style]], [[Play]], [[Creativity]], [[Acceptance]], [[Affirmations]], [[Death acceptance]], [[Hustle culture]], [[Depression]], [[Meaning]], [[Trauma]], [[Education]], [[Persuasion]], [[Epigenetics]], [[Insulin resistance]], [[Mindfulness]]

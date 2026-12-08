@@ -34,4 +34,4 @@ afleveringen: 6
 - School bereidt voor op een loopbaan van 45 jaar die niet meer bestaat; jongeren krijgen geen handleiding voor geld, maatschappij, hersenen of date. — [[0469 - AI AGENTS EMERGENCY DEBATE These Jobs Won't Exist In 24 Months! Containme]] `1:19:07`
 
 ## Verwant
-[[Creativity]], [[Purpose]], [[Mindset]], [[Procrastination]], [[Perspective]], [[Community]], [[Decision making]], [[Failure]], [[Resilience]], [[Leadership]], [[Innovation]], [[Product-market fit]], [[Exercise]], [[Hiring]], [[Trust]]
+[[Creativity]], [[Purpose]], [[Procrastination]], [[Leadership]], [[Innovation]], [[Failure]], [[Community]], [[Perspective]], [[Decision making]], [[Mindset]], [[Resilience]], [[Trust]], [[Mindfulness]], [[Distribution]], [[Hiring]]

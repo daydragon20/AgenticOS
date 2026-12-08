@@ -21,4 +21,4 @@ afleveringen: 3
 - Voeding: mediterraan dieet met groenten, fruit, noten en zaden, weinig bewerkt en suiker. Je hebt gezonde vetten nodig omdat testosteron uit cholesterol wordt gemaakt; te vetarm verlaagt het. — [[0338 - The Better-Sex Doctor The Link Between Masturbating & Prostate Cancer! Th]] `34:14`
 
 ## Verwant
-[[Trauma]], [[Alcohol]], [[Sleep]], [[Relationships]], [[Testosterone]], [[Lipoprotein(a)]], [[VO2 max]], [[Zone 2 training]], [[All-cause mortality]], [[Fast death vs slow death]], [[Slaap]], [[Muscle mass]], [[Hormoonvervangende therapie]], [[Compound interest]], [[Intermittent fasting]]
+[[Alcohol]], [[Trauma]], [[Testosterone]], [[Sleep]], [[Relationships]], [[Sarcopenia]], [[Lifespan]], [[ApoB]], [[Zone 2 training]], [[Insulin resistance]], [[Muscle mass]], [[Beweging & sport]], [[Hazard ratio]], [[Eiwit]], [[Stability]]

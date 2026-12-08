@@ -17,4 +17,4 @@ afleveringen: 1
 - Vicarieus trauma ontstaat door empathie: wie veel betrokken is bij het trauma van anderen (zorg, journalistiek, thuis, veel nieuws kijken) kan dezelfde hersenveranderingen krijgen als iemand die zelf twee familieleden verloor. Het vak erkent dit vooral in professionele context, wat volgens Conti geen steek houdt. — [[0335 - The Childhood Trauma Doctor Your Childhood Trauma Changes The Shape Of Yo]] `21:55`
 
 ## Verwant
-[[Addiction]], [[Inflammation]], [[Sleep]], [[Curiosity]], [[Intergenerational trauma]], [[Limbic system]], [[Amygdala]], [[Acute trauma]], [[Trauma]], [[Multiple hit hypothesis]], [[Chronic trauma]], [[Shame]], [[Repetition compulsion]], [[Self-talk]], [[Biological age]]
+[[Post-trauma syndrome]], [[Trauma]], [[Epigenetics]], [[Neuroplasticity]], [[Victimhood]], [[Repetition compulsion]], [[Otherness]], [[Acute trauma]], [[Curiosity]], [[Amygdala]], [[Inflammation]], [[Intergenerational trauma]], [[Self-talk]], [[Opioid]], [[Cognitive blind spot]]

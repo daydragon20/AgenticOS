@@ -23,4 +23,4 @@ afleveringen: 4
 - Mensen die veel daten zonder binden zijn vaak avoidant (dismissing of fearful). Een vroeg onveilige omgeving beïnvloedt de prefrontale cortex: minder grijze/witte massa, minder neuronen en lagere baseline-neurochemie voor sociale beloning. ⚠️ — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `01:45:14`
 
 ## Verwant
-[[Trauma]], [[Social media]], [[Parenting]], [[Addiction]], [[Self-worth]], [[ADHD]], [[Acceptance]], [[Attachment]], [[Dopamine]], [[Habit formation]], [[Motivation]], [[Self-esteem]], [[Depression]], [[Self-compassion]], [[Mental health]]
+[[Trauma]], [[Parenting]], [[Social media]], [[Dopamine]], [[Acceptance]], [[Attachment]], [[ADHD]], [[Self-worth]], [[Addiction]], [[Depression]], [[Self-esteem]], [[Self-compassion]], [[Habit formation]], [[Motivation]], [[Marriage]]

@@ -20,4 +20,4 @@ afleveringen: 1
 - **Naltrexon als-nodig**: Bespreek met een arts of dit past → Neem het ongeveer 30 minuten voor een gelegenheid waarop je te veel zou drinken → Merk dat je minder drang hebt na het eerste glas — [[0473 - How Alcohol Rewires Your Brain and Increases Cancer Risk by 40%! The Alco]] `55:53`
 
 ## Verwant
-[[Person-first language]], [[Adverse childhood experiences]], [[Addiction]], [[Motivational interviewing]], [[Habit change]], [[Psilocybin]], [[Alcohol unit]], [[Craft]], [[Stigma]], [[Trauma]], [[Hangover]], [[J-shaped curve]], [[Liver disease]], [[Opioid system]], [[Cancer risk]]
+[[Alcohol use disorder]], [[Dopamine]], [[Cancer risk]], [[Trauma]], [[Neuroplasticity]], [[Social connection]], [[Habit change]], [[Adverse childhood experiences]], [[Hangover]], [[Rat Park]], [[Opioid system]], [[Binge drinking]], [[Liver disease]], [[Person-first language]], [[Motivational interviewing]]

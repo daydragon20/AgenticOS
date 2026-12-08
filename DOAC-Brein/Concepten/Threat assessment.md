@@ -19,4 +19,4 @@ afleveringen: 1
 - Tegen het scenario dat het buitenlandse technologie is: dat zou 70 jaar volledig onopgemerkt zijn gebleven en de grootste inlichtingenfout ooit zijn, groter dan 9/11; en in 1948 had niemand zulke techniek, zoals een 747 in Toetanchamons graf. ⚠️ — [[0399 - Ex-Pentagon Official The U.S Isn't Telling The Truth! Top-Secret UFO Enco]] `1:12:21`
 
 ## Verwant
-[[Military-industrial complex]], [[Hypersonic velocity]], [[Open-mindedness]], [[Scale of the universe]], [[Intelligence sharing]], [[Anthropomorphism]], [[Stigma]], [[AATIP]], [[Pale blue dot]], [[Pre-publication review]], [[Classified information]], [[Instantaneous acceleration]], [[UAP]], [[Observables]], [[Fear]]
+[[Instantaneous acceleration]], [[Trans-medium travel]], [[AATIP]], [[Observables]], [[Pale blue dot]], [[Classified information]], [[Military-industrial complex]], [[Hypersonic velocity]], [[Pre-publication review]], [[Scale of the universe]], [[Sensor fusion]], [[UAP]], [[Anthropomorphism]], [[Intelligence sharing]], [[Open-mindedness]]

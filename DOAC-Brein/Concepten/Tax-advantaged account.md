@@ -18,4 +18,4 @@ afleveringen: 1
 - Een ISA of Roth IRA laat je eigen belegging belastingvrij groeien; eerst benutten voordat je ergens anders belegt. — [[0495 - Finance Expert The Truth About Buying a House and How Her 652015 Rule Bui]] `25:09`
 
 ## Verwant
-[[Emergency fund]], [[Renting vs buying]], [[Decision reversibility]], [[Time management]], [[Identity]], [[Compound interest]], [[Behavioral finance]], [[Passive income]], [[Employer match]], [[Lifestyle inflation]], [[Joint finances]], [[Artificial intelligence]], [[Opportunity cost]], [[Peace of mind fund]], [[Index fund]]
+[[Hedonic treadmill]], [[Emergency fund]], [[Decision reversibility]], [[Behavioral finance]], [[Credit score]], [[Employer match]], [[Debt repayment]], [[Opportunity cost]], [[Compound interest]], [[Passive income]], [[Money mindset]], [[Income growth]], [[652015 rule]], [[Identity]], [[Target date fund]]

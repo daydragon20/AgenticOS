@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 10
+afleveringen: 11
 ---
 # Validation seeking
 
-*Komt voor in 10 aflevering(en).*
+*Komt voor in 11 aflevering(en).*
 
 ## Hoe gasten het zien
 - Wat je als kind invalideerde, zoek je als volwassene bij anderen; volgens Steven drijft dit extrinsieke doelen. — [[0056 - Why We're Getting More Depressed, Anxious and Lonely]]
@@ -16,6 +16,7 @@ afleveringen: 10
 - De behoefte om door anderen bevestigd te worden, die bij Cole zowel narcistische pieken als zelfhaat veroorzaakt; hij zet zijn beste werk neer ertussenin. — [[0229 - Cole Sprouse My Narcissistic Mum Sacrificed My Childhood For Fame!]]
 - Likes en views als doel vervangen intrinsieke motivatie; bescherm kinderen ertegen. — [[0306 - Casey Neistat (The Untold Story) I was a homeless dad at 15 & had $200k d]]
 - Behoefte aan bevestiging van anderen dreef haar maar hield haar ook terug en maakte haar niet gelukkig. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]]
+- Behoefte aan bevestiging van buiten; de CIA gebruikt dit voor loyaliteit en vijandelijke diensten gebruiken het om mollen te winnen. — [[0506 - Former CIA Spies The CIA Tried To Ban This Story! We're Leaving The US by]]
 
 ## Advies
 - **Lees geen reviews en reacties en zoek geen validatie op social media.** — Het brein concentreert zich op de ene vijandige reactie en bevestigt die; het maakt je niet functioneler. — [[0109 - Russell Howard How To Laugh Through Fear, Anxiety & Imposter Syndrome]] `35:47`
@@ -55,6 +56,8 @@ afleveringen: 10
 - Na de nederlaag tegen Holm voelde ze zich 'zielverpletterend' vernederd: veel mensen die ze vrienden noemde keerden zich tegen haar. Het liet haar zien wie echte vrienden zijn en dat uiterlijke bevestiging niet echt geluk is; ze beschouwt het later als bevrijding. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]] `52:39`
 - Haar moeder zei dat het alleen belangrijk is dat je zelf weet dat je de beste bent; Ronda raakte dat kwijt toen de mening van anderen belangrijker werd en vindt het terugkeren naar die houding het beste wat haar kon overkomen. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]] `57:23`
 - Na haar eerste verlies stopte ze cold turkey met het dagelijks lezen van reacties en tags, omdat ze te veel emotionele waarde aan de internetreacties hechtte. Een publiek bij wrestling is als een live commentaarsectie, en ze was gelukkigst als heel (de slechterik) die het publiek niet probeerde te behagen. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]] `1:11:18`
+- Head trash zijn subjectieve negatieve gedachten zonder objectieve basis; de CIA leert ze neutraliseren tijdens operaties, maar houdt officieren loyaal door ze afhankelijk te laten blijven van externe bevestiging. — [[0506 - Former CIA Spies The CIA Tried To Ban This Story! We're Leaving The US by]] `1:31:49`
+- Spionnen worden zelden door geld gedreven; ze zoeken validatie. Een vijandige dienst vult die leegte en biedt geld, burgerschap, studie voor de kinderen en levenslange bescherming. — [[0506 - Former CIA Spies The CIA Tried To Ban This Story! We're Leaving The US by]] `1:53:33`
 
 ## Verwant
-[[Parenting]], [[Authenticity]], [[Anxiety]], [[Self-awareness]], [[Happiness]], [[Social media]], [[Therapy]], [[Mindfulness]], [[Boundaries]], [[Imposter syndrome]], [[Creativity]], [[Burnout]], [[Motivation]], [[Insecurity]], [[Purpose]]
+[[Parenting]], [[Authenticity]], [[Anxiety]], [[Self-awareness]], [[Happiness]], [[Social media]], [[Mindfulness]], [[Boundaries]], [[Therapy]], [[Communication]], [[Creativity]], [[Imposter syndrome]], [[Purpose]], [[Depression]], [[Insecurity]]

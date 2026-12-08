@@ -13,4 +13,4 @@ afleveringen: 1
 - In 2008 was een Amerikaanse staatsobligatie tot 30 keer 'geleverd': 30 mensen dachten dat het hunne was; hefboom in het systeem maakt dat niemand echt bezit. ⚠️ — [[0401 - The Investing & Crypto Expert We Only Have 6 Years Until Everything Chang]] `1:04:13`
 
 ## Verwant
-[[Everything Code]], [[Cryptocurrency]], [[Health trends]], [[Nature]], [[Saving]], [[Solana]], [[Generational inequality]], [[Expertise]], [[Gambling]], [[Debt]], [[Bank run]], [[Investing]], [[Bitcoin]], [[Risk]], [[Web3]]
+[[Dopamine]], [[Comfort zone]], [[Wealth]], [[Investing mistakes]], [[Inflation]], [[Lifestyle bank]], [[Secular trend]], [[Niche market]], [[Conflict of interest]], [[Meaning]], [[Career]], [[Long-term investing]], [[Fractional reserve banking]], [[Meme coin]], [[Solana]]

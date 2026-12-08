@@ -1,15 +1,16 @@
 ---
 type: concept
-afleveringen: 3
+afleveringen: 4
 ---
 # Metabolic health
 
-*Komt voor in 3 aflevering(en).*
+*Komt voor in 4 aflevering(en).*
 
 ## Hoe gasten het zien
 - Het lichaam gebruikt wat je eet goed: voedsel wordt energie, bouwstof of gedeeltelijk opslag; gemeten met vijf markers. — [[0240 - No.1 Heart Surgeon Cardio Is A Waste Of Time For Weight Loss! Philip Ovad]]
 - Gezonde bloeddruk, cholesterol, HbA1c en insuline; volgens Pelz heeft slechts 12% van de Amerikanen dit op orde. — [[0256 - The Miracle Doctor EVERYONE should start Fasting right now! (NEW SCIENCE)]]
 - Hoe goed cellen voedsel en zuurstof omzetten in energie; slechts ongeveer 7% van de Amerikanen heeft geen metabole problemen. — [[0319 - Harvard Psychiatrist THIS Food Is Causing The Mental Health Crisis! - Chr]]
+- Hoe goed het lichaam voeding en energie verwerkt; volgens de gast is ongeveer 93% van de Amerikanen metabool ontregeld. — [[0509 - The Diabetes Doctor 80% Of Adults Are Heading For Chronic Disease! Keto’s]]
 
 ## Advies
 - **Laat je metabole gezondheid meten.** — Je kunt aan de buitenkant niet zien of je gezond bent; 88% van de Amerikaanse volwassenen scoort niet optimaal. — [[0240 - No.1 Heart Surgeon Cardio Is A Waste Of Time For Weight Loss! Philip Ovad]] `32:52`
@@ -18,6 +19,9 @@ afleveringen: 3
 - **Geef niet op als behandelingen niet werken; probeer de metabole invalshoek.** — Palmer stelt dat herstel mogelijk is. — [[0319 - Harvard Psychiatrist THIS Food Is Causing The Mental Health Crisis! - Chr]] `11:24`
 - **Laat vitamine B12 of ijzer testen en aanvullen bij tekort.** — Een tekort kan mentale symptomen veroorzaken, hoewel de meeste mensen die niet hebben. — [[0319 - Harvard Psychiatrist THIS Food Is Causing The Mental Health Crisis! - Chr]] `1:18:01`
 - **Kijk naar het geheel bij metabole of mentale klachten: slaap, middelengebruik, medicatie en voeding.** — Voeding is een deel van het herstel, niet de enige strategie. — [[0319 - Harvard Psychiatrist THIS Food Is Causing The Mental Health Crisis! - Chr]] `1:08:39`
+- **Wees bewust van wat je dagelijks eet en drinkt en kies voor hele voedingsmiddelen.** — Voeding heeft volgens de gast een effect dat gelijk is aan of sterker dan medicijnen. — [[0509 - The Diabetes Doctor 80% Of Adults Are Heading For Chronic Disease! Keto’s]] `1:13:28`
+- **Beweeg elke dag en combineer weerstandstraining met cardio.** — Beweging bevordert metabole gezondheid en prestatie. — [[0509 - The Diabetes Doctor 80% Of Adults Are Heading For Chronic Disease! Keto’s]] `1:15:02`
+- **Bouw je gezondheid op drie pijlers: voeding op maat, beweging en slaap.** — Zonder deze basis is alles daarbuiten tijdverspilling. — [[0509 - The Diabetes Doctor 80% Of Adults Are Heading For Chronic Disease! Keto’s]] `1:17:37`
 
 ## Inzichten
 - Chronische ziekten zijn nauwelijks genetisch: genen veranderen niet in 100-150 jaar, maar obesitas, diabetes en hartziekte zijn in die tijd geëxplodeerd. Hartziekte was rond 1900 nagenoeg onbekend. — [[0240 - No.1 Heart Surgeon Cardio Is A Waste Of Time For Weight Loss! Philip Ovad]] `05:10`
@@ -50,9 +54,14 @@ afleveringen: 3
 - 95% van de psychische hulpverleners vindt het belachelijk dat voeding een rol speelt bij psychische ziekte; volgens Palmer is het onweerlegbaar dat voeding een grote rol speelt in metabolisme, dus mogelijk ook in de epidemie en in herstel. Hij gebruikt 'zou kunnen' bewust. ⚠️ — [[0319 - Harvard Psychiatrist THIS Food Is Causing The Mental Health Crisis! - Chr]] `56:37`
 - Slechts 7% van de Amerikanen heeft geen tekenen van metabole problemen; ongeveer 93% heeft minstens een biomarker van metabool syndroom (prediabetes, abnormale lipiden, hoge bloeddruk, buikvet). ⚠️ — [[0319 - Harvard Psychiatrist THIS Food Is Causing The Mental Health Crisis! - Chr]] `1:08:08`
 - Een zwangere vrouw met obesitas heeft dubbel risico op een autistisch kind, met diabetes ook dubbel, met beide viervoudig; ook een obese man heeft dubbel risico. Palmer benadrukt dat het niet om beschuldiging gaat: obesitas wijst op een metabool of mitochondriaal probleem dat doorgegeven wordt, mogelijk door voeding, chemicaliën, pesticiden, microplastics of forever chemicals. Een infectie tijdens de zwangerschap verhoogt het risico verder. ⚠️ — [[0319 - Harvard Psychiatrist THIS Food Is Causing The Mental Health Crisis! - Chr]] `1:30:30`
+- Ongeveer elf lopende klinische trials onderzoeken ketontherapie bij ernstige psychiatrische aandoeningen. De gast noemt dat meer dan een kwart van de Amerikaanse volwassenen een ernstige psychische stoornis heeft en meer dan 20% psychofarmaca slikt. ⚠️ — [[0509 - The Diabetes Doctor 80% Of Adults Are Heading For Chronic Disease! Keto’s]] `56:14`
+- Voeding kan krachtiger zijn dan medicijnen, en beweging bevordert gezondheid ook als gebrek eraan niet de hoofdoorzaak van obesitas is. — [[0509 - The Diabetes Doctor 80% Of Adults Are Heading For Chronic Disease! Keto’s]] `1:13:28`
+- Voeding op maat, zoveel mogelijk bewegen en goede slaap zijn de pijlers van gezondheid; zonder die drie is alles andere tijdverspilling. — [[0509 - The Diabetes Doctor 80% Of Adults Are Heading For Chronic Disease! Keto’s]] `1:17:37`
+- Verwerkte producten zijn onvoorspelbaar voor je stofwisseling: je vertrouwt erop dat de fabrikant ingrediënten kiest waar jouw lichaam goed op reageert, wat volgens de gast niet gegarandeerd is. — [[0509 - The Diabetes Doctor 80% Of Adults Are Heading For Chronic Disease! Keto’s]] `1:20:12`
+- Meer dan de helft van Amerika heeft prediabetes, 90% of meer heeft een meting die op verminderde metabole gezondheid wijst, ongeveer 68% heeft obesitas en rond 20% van de kinderen. Dit vindt de gast het bewijs dat we nooit zo ongezond waren. ⚠️ — [[0509 - The Diabetes Doctor 80% Of Adults Are Heading For Chronic Disease! Keto’s]] `1:22:15`
 
 ## Protocollen
 - **Vijf metabole markers controleren**: Meet je tailleomvang. → Laat je bloeddruk meten. → Laat nuchtere glucose bepalen. → Laat HDL-cholesterol meten. → Laat triglyceriden meten; kijk niet alleen naar LDL. — [[0240 - No.1 Heart Surgeon Cardio Is A Waste Of Time For Weight Loss! Philip Ovad]] `32:52`
 
 ## Verwant
-[[Insulin resistance]], [[Sugar]], [[Continuous glucose monitor]], [[Sleep]], [[Sugar addiction]], [[Resistance training]], [[Fasting]], [[Cortisol]], [[Cholesterol]], [[Whole food]], [[HDL cholesterol]], [[Processed food]], [[Longevity]], [[Visceral fat]], [[Cardio]]
+[[Insulin resistance]], [[Sleep]], [[Continuous glucose monitor]], [[Fasting]], [[Resistance training]], [[Sugar]], [[Sugar addiction]], [[Dopamine]], [[Muscle mass]], [[Cortisol]], [[Ketone bodies]], [[Obesity]], [[Ultra-processed food]], [[Ketogenic diet]], [[Supplements]]

@@ -14,4 +14,4 @@ afleveringen: 1
 - Een reductionistische kijk (alles is fysica en chemie) voelt voor veel mensen te klein en leidt tot betekenisloosheid. Dat verklaart volgens Lennox waarom steeds meer mensen naar spiritualiteit zoeken. — [[0586 - Christian Apologist The Truth About Christianity (And Why Atheism Is Fadi]] `22:01`
 
 ## Verwant
-[[Atheism]], [[Meaning of life]], [[Totalitarianism]], [[Grace]], [[Hell]], [[Resurrection]], [[Forgiveness]], [[Narrow AI]], [[Transhumanism]], [[Religion]], [[Agnosticism]], [[Trauma & rouw]], [[Mathematics]], [[Consciousness]], [[Artificial general intelligence]]
+[[Job displacement]], [[Technologie & AI]], [[Creativity]], [[Image of God]], [[Brain hemispheres]], [[Evidence-based trust]], [[Grace]], [[Forgiveness]], [[Transhumanism]], [[Moral law]], [[Trauma & rouw]], [[Narrow AI]], [[Resurrection]], [[Atheism]], [[Artificial general intelligence]]

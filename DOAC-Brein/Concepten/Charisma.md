@@ -43,4 +43,4 @@ afleveringen: 5
 - **Zes charismatische mindsets**: No matter what, I will be okay → Ik geef meer om mijn karakter dan mijn reputatie → Ik heb onberispelijke eerlijkheid en integriteit → Ik hoef niemand van iets te overtuigen → Ik deel proactief mijn doel → Ik ga als eerste in het humaniseren van de interactie — [[0435 - Charisma Teacher Psychology Of Why People Don't Like You! People Are Attr]] `1:01:11`
 
 ## Verwant
-[[Vulnerability]], [[Dating]], [[Resilience]], [[Body language]], [[Confidence]], [[First impression]], [[Intuition]], [[Active listening]], [[Empathy]], [[Power]], [[Narcissism]], [[Creativity]], [[Apprenticeship]], [[Conversation]], [[Eye contact]]
+[[Vulnerability]], [[Dating]], [[Body language]], [[Confidence]], [[Resilience]], [[First impression]], [[Intuition]], [[Active listening]], [[Creativity]], [[Narcissism]], [[Power]], [[Empathy]], [[Apprenticeship]], [[Friendship]], [[Career]]

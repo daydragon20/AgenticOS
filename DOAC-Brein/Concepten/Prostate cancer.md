@@ -28,4 +28,4 @@ afleveringen: 2
 - Voor prostaatkanker zijn er bijna geen aanpasbare risicofactoren behalve gewicht en algehele gezondheid. Genoemd als uitzondering: Agent Orange. Familiegeschiedenis is een sterke voorspeller. — [[0349 - The Fertility Expert Delaying Having Kids Is Impacting Your Future Childr]] `1:12:35`
 
 ## Verwant
-[[Alcohol]], [[Dating]], [[Mental health]], [[Cardiac arrest]], [[Empathy]], [[Therapy]], [[Communication]], [[Networking]], [[Imposter syndrome]], [[Hobby]], [[Parenting]], [[Trauma]], [[Marriage]], [[Masculinity]], [[Menopause]]
+[[Alcohol]], [[Purpose]], [[Hormone replacement therapy]], [[Trauma]], [[Networking]], [[Avoidance]], [[Marriage]], [[Self-esteem]], [[Leadership]], [[Diversity]], [[Dating]], [[Parenting]], [[Spontaneity]], [[Grief]], [[Hobby]]

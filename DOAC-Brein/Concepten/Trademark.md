@@ -14,4 +14,4 @@ afleveringen: 1
 - Tijdens de handelsmerkzaak hielden ze het geheim voor de rest van het bedrijf, konden ze niets op social media tonen om geen hogere eis uit te lokken en ontwierpen ze alvast een alternatieve naam. Uiteindelijk betaalden ze miljoenen en kregen de naam in maart 2020; het katapulteerde het merk naar een leefstijl. — [[0336 - George Heaton (Represent Founder) From My Garden Shed To $100m Business E]] `48:18`
 
 ## Verwant
-[[Environment]], [[Imitation]], [[Mentor]], [[Attachment style]], [[Brand DNA]], [[Quality]], [[Founder-led CEO transition]], [[Community]], [[Mission]], [[Anxiety]], [[Direct-to-consumer]], [[Habits]], [[Work-life balance]], [[Hiring]], [[Burnout]]
+[[Attachment style]], [[Rock bottom]], [[Self-reinvention]], [[Founder-led CEO transition]], [[Company culture]], [[Co-founder]], [[Mission]], [[Imitation]], [[Environment]], [[Loneliness]], [[Work-life balance]], [[Scarcity & drops]], [[Hiring]], [[75 Hard]], [[Anxiety]]

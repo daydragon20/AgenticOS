@@ -29,4 +29,4 @@ afleveringen: 3
 - **CRAFT voor families**: Leer de wetenschap van verslaving → Zoek steun voor jezelf → Leer gradaties van consequenties in plaats van wegdekken of uitzetten → Bekrachtig gewenst gedrag positief — [[0473 - How Alcohol Rewires Your Brain and Increases Cancer Risk by 40%! The Alco]] `1:14:00`
 
 ## Verwant
-[[Addiction]], [[Therapy]], [[Exercise]], [[Bipolar disorder]], [[Chronic illness]], [[Self-identity]], [[Social media]], [[Flow state]], [[Gold medal depression]], [[Free will]], [[Mania]], [[Acting]], [[Friendship]], [[Depression]], [[Medication]]
+[[Therapy]], [[Addiction]], [[Exercise]], [[Friendship]], [[Gold medal depression]], [[Depression]], [[Meaning]], [[Creativiteit]], [[Bipolar disorder]], [[Flow state]], [[Mania]], [[Acting]], [[Medication]], [[Self-identity]], [[Social media]]

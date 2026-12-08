@@ -16,4 +16,4 @@ afleveringen: 1
 - De suprasternale kuil is de meest kwetsbare plek; bij onzekerheid, angst of bezorgdheid bedekken of masseren mensen hem (mannen robuuster, vrouwen directer). Het is een zwaktesignaal in onderhandelingen en kan niet bewust genegeerd worden. — [[0463 - Former FBI Agent If They Do This Please RUN! Narcissists Favourite Trick]] `51:18`
 
 ## Verwant
-[[Psychopathy]], [[Still face experiment]], [[Negotiation]], [[Eye contact]], [[Observation]], [[Mirroring]], [[Pacifying behavior]], [[Thin-slice judgment]], [[Handshake]], [[Communication]], [[Nonverbal communication]], [[Beauty dividend]], [[Control of time]], [[Psychological comfort]], [[Confidence]]
+[[Synchrony]], [[Observation]], [[Psychological comfort]], [[Thin-slice judgment]], [[Still face experiment]], [[Psychopathy]], [[Negotiation]], [[Leadership]], [[Nonverbal communication]], [[Handshake]], [[Comfort and discomfort]], [[Self-mastery]], [[Body language]], [[Narcissism]], [[Beauty dividend]]

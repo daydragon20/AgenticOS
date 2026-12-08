@@ -17,4 +17,4 @@ afleveringen: 2
 - De recruitmentcyclus gaat van spotten en richten naar ontwikkelen, werven en runnen. Bij een belangrijke bron tikt een klok, want meewerken is corrosief voor iemands karakter. — [[0409 - Mike Baker (Ex-CIA Spy) China Is Preparing & We're Not Paying Attention!]] `06:21`
 
 ## Verwant
-[[Mindset]], [[Delayed gratification]], [[Financial fitness]], [[Paycheck to paycheck]], [[Recruitment]], [[Social Security]], [[Gold]], [[Debt]], [[Real estate investing]], [[Cash-on-cash return]], [[Compound interest]], [[75-15-10 rule]], [[Credit-based economy]], [[Entrepreneurship]], [[Liability]]
+[[Dopamine]], [[Taxes]], [[Inflation]], [[Liability]], [[Mortgage]], [[Retirement]], [[Financial education]], [[Stereotype threat]], [[75-15-10 rule]], [[Cash-on-cash return]], [[Paycheck to paycheck]], [[Debt]], [[Opportunity cost]], [[Financial fitness]], [[Compound interest]]

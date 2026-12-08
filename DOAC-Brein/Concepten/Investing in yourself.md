@@ -17,4 +17,4 @@ afleveringen: 1
 - Wachten op een kans is niet op jezelf wedden: wie zijn verdiensten niet in eigen content steekt, gelooft niet echt in zichzelf. — [[0618 - Druski They're Lying To You About Overnight Success!]] `1:26:14`
 
 ## Verwant
-[[Consistency]], [[Relationships]], [[Forgiveness]], [[Hypervigilance]], [[Childhood trauma]], [[Comedy]], [[Healthy lifestyle]], [[Fulfillment]], [[Self-belief]], [[Small steps]], [[Solitude]], [[Avoidant attachment]], [[Self-awareness]], [[Resilience]], [[Rejection]]
+[[Purpose]], [[Hypervigilance]], [[Small steps]], [[Childhood trauma]], [[Fame]], [[Forgiveness]], [[Comedy]], [[Rejection]], [[Self-belief]], [[Fulfillment]], [[Consistency]], [[Greatness]], [[Solitude]], [[Self-awareness]], [[Healthy lifestyle]]

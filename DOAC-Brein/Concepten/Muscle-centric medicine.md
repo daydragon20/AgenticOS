@@ -10,4 +10,4 @@ afleveringen: 1
 - Lyons benadering waarin skeletspier centraal staat in gezondheid, metabolisme en veroudering. — [[0388 - The Anti-Obesity Doctor If You Don't Exercise, This Is What's Happening T]]
 
 ## Verwant
-[[Mindset]], [[Standards]], [[Myosteatosis]], [[Anabolic resistance]], [[Self-worth]], [[Fertility]], [[Longevity]], [[Myokines]], [[Hypertrophy]], [[Parenting]], [[Body composition]], [[Skeletal muscle]], [[Burnout]], [[Ozempic]], [[Alzheimer's disease]]
+[[Resistance training]], [[Dopamine]], [[Skeletal muscle]], [[Sarcopenia]], [[Hormone replacement therapy]], [[Testosterone]], [[Myosteatosis]], [[Insulin resistance]], [[Protein]], [[GLP-1 agonists]], [[Hypertrophy]], [[Obesity]], [[Ozempic]], [[Longevity]], [[Parenting]]

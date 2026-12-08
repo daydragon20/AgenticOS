@@ -16,4 +16,4 @@ afleveringen: 1
 - **RAIN-methode**: Recognize: herken in welke mentale toestand (hindernis) je zit → Accept: erken en accepteer het zonder het weg te duwen → Investigate: onderzoek hoe je er kwam; wie, welk bericht, wat veranderde sinds de ochtend → Non-identification: identificeer je niet te sterk met lichaam, geest of de voedende gedachten — [[0464 - Shaolin Warrior Monk The Hidden Epidemic Nobody Is Talking About! This Mo]] `2:00:37`
 
 ## Verwant
-[[Fear]], [[Self-mastery]], [[Identity]], [[Virtue]], [[Peace]], [[Grief]], [[Five hindrances]], [[Awareness]], [[Attachment]], [[Pain tolerance]], [[Focus]], [[Habit]], [[Present moment]], [[Parenting]], [[Qi cultivation]]
+[[Focus]], [[Peace]], [[Parenting]], [[Virtue]], [[Discipline]], [[Comfort zone]], [[Grief]], [[Identity]], [[Fear]], [[Habit]], [[Attachment]], [[Self-mastery]], [[Qi cultivation]], [[Pain tolerance]], [[Present moment]]

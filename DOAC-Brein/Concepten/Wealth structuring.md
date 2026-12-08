@@ -15,4 +15,4 @@ afleveringen: 1
 - Iets wat je voor het huwelijk bezat of dat gegroeid is voor jullie samen waren (zoals Amazon bij Bezos) telt anders dan wat tijdens het huwelijk is opgebouwd; scheidingsadvocaten mogen geen percentage van de uitkomst vragen om de prikkel zuiver te houden. — [[0398 - The Divorce Expert Slippage Is Tearing Marriages Apart! If Kids Are Your]] `2:31:17`
 
 ## Verwant
-[[Substance use]], [[Slippage]], [[Hospice care]], [[Social comparison]], [[Alimony]], [[Identity]], [[Infidelity]], [[Gaslighting]], [[Communication]], [[Divorce]], [[Memento mori]], [[Parenting]], [[Wedding]], [[Marriage]], [[Child support]]
+[[Acceptance]], [[Slippage]], [[Marriage]], [[Child support]], [[Uncertainty]], [[Wedding]], [[Substance use]], [[Social comparison]], [[Parenting]], [[Alimony]], [[Gaslighting]], [[Hospice care]], [[Grief]], [[Identity]], [[Communication]]

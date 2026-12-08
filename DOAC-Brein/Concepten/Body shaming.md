@@ -16,4 +16,4 @@ afleveringen: 1
 - Het woord 'body shaming' gaf hem een naam voor wat hij 30 jaar had ervaren; de jongere generatie benoemt dat en dat helpt. — [[0188 - Richard Osman The Untold Story Of A TV Legend's Addiction]] `29:29`
 
 ## Verwant
-[[Authenticity]], [[Dating]], [[Addiction]], [[Food addiction]], [[Empathy]], [[Curiosity]], [[Risk]], [[Therapy]], [[Relationships]], [[Forgiveness]], [[Validation]], [[Doubt]], [[Social media]], [[Storytelling]], [[True north]]
+[[Social support]], [[Monogamy]], [[Storytelling]], [[Creativity]], [[Acceptance]], [[Sales]], [[True north]], [[Trade-offs]], [[Purpose]], [[Luck]], [[Meaning]], [[Career]], [[Childhood trauma]], [[Mental health stigma]], [[Self-acceptance]]

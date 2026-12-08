@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 84
+afleveringen: 88
 ---
 # Happiness
 
-*Komt voor in 84 aflevering(en).*
+*Komt voor in 88 aflevering(en).*
 
 ## Hoe gasten het zien
 - Een constante staat van tevredenheid en vervulling, voortkomend uit het perspectief op wie je al bent en wat je al hebt, niet uit het bereiken van iets in de toekomst. — [[0002 - E2 Happiness, Meditation & Weird Wins]]
@@ -46,6 +46,9 @@ afleveringen: 84
 - Geluk is voor ongeveer 50% genetisch; de rest hangt af van keuzes (partner, beroep) en mindsets. — [[0383 - The Cancelled Professor Husbands Are More Dangerous Than You Think! Men A]]
 - Niet nastreven als doel; stop met 'shoulds' en doe wat je beloont. — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]]
 - Een evolutionair stuurmechanisme; hij meet het onder meer met de vraag of je de afgelopen week gelukkig was. — [[0440 - Behavioural Psychologist We're Not Having Enough Sex! Fat Makes You Attra]]
+- Pabrai kiest dagelijks wat hij leuk vindt boven geld maximaliseren. — [[0504 - Mohnish Pabrai (Billionaire Investor) The $100 Investment Hack That's Dis]]
+- Natuur en zon geven psychologisch voordeel volgens Aragon. — [[0505 - Fat Burning Expert The Real Reason You Can’t Lose Weight! PCOS, Menopause]]
+- Een korte emotie van seconden tot enkele minuten, vergelijkbaar met lachen. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]]
 - Volgens Gawdat serotonine-gedreven: de wereld accepteren zoals die is en toch proberen te veranderen. — [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]]
 - Vrede en geluk kun je niet kopen; je moet het zelf creëren door te doen wat je liefhebt en herinneringen te maken. — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]]
 - Verwacht geluk uit carrière en bezit is niet duurzaam; belonging, verbondenheid en betekenis wel. — [[0625 - What Do 1,500 Dying Patients Reveal About Love, Regret & The Afterlife]]
@@ -110,6 +113,8 @@ afleveringen: 84
 - **Bepaal zelf wat winnen is en laat 'shoulds' los.** — Shoulds zijn de kloof tussen werkelijk en verwacht en vormen je pijn. — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]] `2:58:00`
 - **Verleng je tijdshorizon van geluk en genoegen.** — Dan heb je manoeuvreerruimte en macht; Steven zou niet zijn waar hij nu is als hij vroeg had opgegeven. — [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]] `25:06`
 - **Stel doelen en haal ze consequent, want zo ontstaat geluk.** — Geluk is een reis, geen bestemming. — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `01:47:40`
+- **Leef nu volledig en geef prioriteit aan wat telt.** — De wereld wordt herdefinieerd in economie, werk en connectie. — [[0499 - Ex-Google Exec (Mo Gawdat) on AI The Next 15 Years Will Be Hell Before We]] `02:07:17`
+- **Vraag jezelf elke dag hoe je de dag wilt besteden en richt je op wat je leuk vindt, niet op geld.** — Geluk en geld volgen elkaar niet automatisch. — [[0504 - Mohnish Pabrai (Billionaire Investor) The $100 Investment Hack That's Dis]] `1:44:05`
 - **Accepteer de wereld zoals die is en ga dan aan het werk.** — Vanuit kalmte heb je meer impact en blijf je gelukkig in chaos. — [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]] `01:58:05`
 - **Investeer je tijd in relaties in plaats van prestatie en bezit.** — In de laatste uren telt alleen verbondenheid; verwachte geluksbronnen zoals promoties zijn niet duurzaam. — [[0625 - What Do 1,500 Dying Patients Reveal About Love, Regret & The Afterlife]] `24:40`
 
@@ -318,6 +323,19 @@ afleveringen: 84
 - De gelukscurve is een glimlach: de minst gelukkige jaren zijn ongeveer 18 tot 45 (financiële stress, moeilijke relaties, verlies); niet falen betekent niet dat je geen parlementslid of parfumnaam hebt. — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `2:10:51`
 - Hij beoordeelt geluk door te kijken of hij iets doet wat hij niet wil. Omdat hij dat niet hoeft, voelt hij zich gelukkiger naarmate hij ouder wordt. — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `01:39:56`
 - Geluk is geen bestemming maar een reis; het ontstaat door consequent je doelen te halen en het gemis ervan maakt ongelukkig. — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `01:47:40`
+- Volgens Gawdat willen de meeste mensen simpelweg hun kinderen knuffelen, goed eten, liefde, en zouden ze graag minder werken; hij noemt werk als levensdoel 'een kapitalistische leugen'. — [[0499 - Ex-Google Exec (Mo Gawdat) on AI The Next 15 Years Will Be Hell Before We]] `01:15:05`
+- Een toekomst zonder noodzaak tot werk lijkt op het leven van de grootouders: mensen werkten om rond te komen en gingen om 5 uur naar huis. Zonder werk als doel vult men tijd met zorg, hobby's, lichaam en leren. — [[0499 - Ex-Google Exec (Mo Gawdat) on AI The Next 15 Years Will Be Hell Before We]] `01:26:36`
+- Het voorspelde leven in 30 jaar is volgens Gawdat 'Star Trek of Star Wars'; de wereld verandert in economie, werk en menselijke connectie, dus leef nu volledig. — [[0499 - Ex-Google Exec (Mo Gawdat) on AI The Next 15 Years Will Be Hell Before We]] `02:07:17`
+- Identiteit uitbreiden van Egyptenaar naar mens naar deel van universeel bewustzijn verkleint conflict; het leven is simpel: liefhebben, compassie, geluk zoeken in plaats van succes. — [[0499 - Ex-Google Exec (Mo Gawdat) on AI The Next 15 Years Will Be Hell Before We]] `02:26:39`
+- Pabrai dwingt zichzelf elke dag te vragen hoe hij wil dat de dag eruitziet, gericht op wat hij leuk vindt in plaats van op geld maximaliseren. — [[0504 - Mohnish Pabrai (Billionaire Investor) The $100 Investment Hack That's Dis]] `1:44:05`
+- Natuur en zon hebben psychologische voordelen en bevolkingsdata suggereren dat kustgemeenschappen langer leven; Aragon wijst dit toe aan omega-3 maar ook aan een bijna metafysisch effect van de oceaan. ⚠️ — [[0505 - Fat Burning Expert The Real Reason You Can’t Lose Weight! PCOS, Menopause]] `2:03:10`
+- Meer geld maakt je gelukkiger alleen als je al gelukkig bent; ongelukkige, angstige mensen worden er weinig beter van. Geld versterkt wie je al was, zoals macht. ⚠️ — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `19:17`
+- Een gelukkig modest bestaan (oud autootje, goede relaties, werk dat je liefhebt) is beter dan een ongelukkig leven in een villa met Ferrari; wie voor het tweede kiest is gek. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `20:18`
+- Een groot huis maakt depressief als het leeg is; een huis maakt gelukkig voor zover het je vrienden en familie ontvangt, want zij maken je gelukkig. Een vakantie is vooral ononderbroken tijd met je gezin, niet de locatie. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `22:19`
+- Het doel dat mensen echt willen is tevredenheid, niet geluk: geluk is een emotie van seconden tot minuten (zoals lachen), tevredenheid is een duurzaam 'ik heb genoeg'. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `39:55`
+- De gelukkigste persoon is waarschijnlijk een gewoon middenklassegezin met een driekamerhuis, een vijf jaar oude auto, een goed huwelijk en vrienden. ⚠️ — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `52:47`
+- Gelukkig zijn is niet hetzelfde als tevreden zijn: Jack zegt dat Steven gelukkig maar niet tevreden is; iemand als Steven zou ongelukkig worden van stoppen; Housel: een workaholic kan gelukkig zijn, en iemand die weinig werkt ook. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `1:41:21`
+- Geld kan je leven 10, 20 of misschien 30% gelukkiger maken (als 10% Happier bij meditatie); de rest komt uit doel, vrienden, familie en gezondheid. Kennen van de grenzen is een opluchting. ⚠️ — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `1:47:36`
 - Gawdats definitie van geluk is serotoninegedreven: de wereld accepteren zoals die is en tegelijk meewerken om hem beter te maken; hij begint stoïcijns met accepteren en gaat dan aan het werk. — [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]] `01:58:05`
 - Gawdat voelde zich persoonlijk verantwoordelijk voor wat er mis ging in technologie. Zijn ex-partner zei dat hij niet echt verantwoordelijk is, en eind 2024 accepteerde hij dat de wereld is wat ze is; vanuit die kalmte heeft hij meer impact. — [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]] `01:59:06`
 - Geld koopt geen vrede of geluk; je moet het zelf creëren door te doen wat je liefhebt en herinneringen te maken met geliefden. Rijkdom neemt financieel stress weg maar brengt andere. — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]] `1:26:34`
@@ -333,4 +351,4 @@ afleveringen: 84
 - **Leren-lanceren-liefhebben jaarplan**: Kies iets om te leren. → Kies iets om te lanceren op basis van die vaardigheid. → Kies iets om lief te hebben. — [[0119 - Jay Shetty The 3 Simple Things A Happy Life Needs]] `1:21:44`
 
 ## Verwant
-[[Resilience]], [[Parenting]], [[Relationships]], [[Purpose]], [[Creativity]], [[Social media]], [[Entrepreneurship]], [[Anxiety]], [[Trauma]], [[Authenticity]], [[Gratitude]], [[Leadership]], [[Communication]], [[Work-life balance]], [[Loneliness]]
+[[Resilience]], [[Parenting]], [[Relationships]], [[Purpose]], [[Leadership]], [[Social media]], [[Creativity]], [[Gratitude]], [[Anxiety]], [[Entrepreneurship]], [[Communication]], [[Trauma]], [[Authenticity]], [[Work-life balance]], [[Loneliness]]

@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 85
+afleveringen: 87
 ---
 # Loneliness
 
-*Komt voor in 85 aflevering(en).*
+*Komt voor in 87 aflevering(en).*
 
 ## Hoe gasten het zien
 - Als CEO leef je in je eigen hoofd en kun je veel zorgen met niemand delen, zelfs niet met je zakenpartner. — [[0001 - E1 Sacrifice, WorkLife Balance & Purpose]]
@@ -80,6 +80,8 @@ afleveringen: 85
 - Een brede maatschappelijke kwaal die vooral jongens en mannen treft, en volgens Perel cultureel en niet biologisch bepaald. — [[0482 - The Sex Expert (Esther Perel) The Relationship Crisis No One Talks About]]
 - Het gemis van seksuele en emotionele verbinding laat een deel van de hersenen 'verhongeren' en voedt verslaving. — [[0491 - Dr K (Bad Habit Addiction Doctor) The Truth About Dopamine, Addiction, Po]]
 - Isolement en gebrek aan community drijven jongeren naar bewegingen die zin bieden. — [[0496 - Gavin Newsom, The Next President Of The US America's At Breaking Point &]]
+- De eenzaamheidsepidemie maakt mensen kwetsbaar voor digitale metgezellen. — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]]
+- Gevoel van afwezige verbinding, door serotoninetekort, versus bewust gekozen solitude. — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]]
 - Eenzaamheid als gevolg van minder gesprekken; een van de zes mensen wereldwijd is getroffen. — [[0614 - Vanessa Van Edwards The Conversation Habit That Makes Smart People Unlika]]
 - Wat mensen eigenlijk vrezen is isolatie en losgekoppeld zijn, meer dan de dood zelf. — [[0625 - What Do 1,500 Dying Patients Reveal About Love, Regret & The Afterlife]]
 
@@ -136,6 +138,7 @@ afleveringen: 85
 - **Zeg hardop wat je goed vindt aan de ander.** — Mensen vinden wie hen aardig vindt zelf ook aardiger. — [[0460 - NEW Body Language Expert When You Do This You Look like A Loser...(Sorry]] `1:11:33`
 - **Als je laag extravert bent, haal energie uit een activiteit en ontmoet mensen als bijproduct.** — Het ritueel maakt contact makkelijker. — [[0460 - NEW Body Language Expert When You Do This You Look like A Loser...(Sorry]] `1:58:32`
 - **Help iemand anders met eenzaamheid in plaats van eerst je eigen probleem op te lossen.** — Dienstbaarheid verlicht je eigen eenzaamheid en je hoeft geen energie voor risico's te hebben. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `1:25:50`
+- **Bepaal wie je bent en wat primair belangrijk is (liefde, relaties), en pas daarna je plezier.** — Anders blijft ultrabewerkt voedsel je enige bron van plezier. — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `57:44`
 
 ## Inzichten
 - Als CEO leef je in je eigen hoofd, wat erg eenzaam is omdat je veel zaken niet kunt bespreken; zijn toenmalige vriendin zei dat ze zich alleen voelde terwijl hij naast haar zat. — [[0001 - E1 Sacrifice, WorkLife Balance & Purpose]] `08:05`
@@ -343,6 +346,8 @@ afleveringen: 85
 - Porno geeft een 'plakje' van wat de hersenen willen (seksuele bevrediging) zonder band of veiligheid; daarna verdwijnt de motivatie om de rest te zoeken, zoals ongezond eten geen trek in broccoli geeft. — [[0491 - Dr K (Bad Habit Addiction Doctor) The Truth About Dopamine, Addiction, Po]] `21:17`
 - AI-vriendschap kan de neurochemische en fysieke band van echte mensen niet vervangen en zal ons uiteindelijk beschadigen. ⚠️ — [[0491 - Dr K (Bad Habit Addiction Doctor) The Truth About Dopamine, Addiction, Po]] `1:45:24`
 - De crisis onder jongens en mannen (zelfdoding, overdoses, opleiding, eenzaamheid) is 'code rood'; de Democraten waren er te terughoudend over omdat mannen historisch macht hebben. ⚠️ — [[0496 - Gavin Newsom, The Next President Of The US America's At Breaking Point &]] `50:12`
+- Amen: de generatie kinderen is de meest in de problemen in de geschiedenis door voeding, apparaten, negatief nieuws, polarisatie, chronisch cortisol en eenzaamheid. ⚠️ — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]] `58:05`
+- Eenzaamheid en solitude verschillen door serotonine: bij serotoninetekort voel je je eenzaam, ook op een feest; bij voldoende serotonine kies je voor alleen zijn en ben je tevreden. ⚠️ — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `1:05:55`
 - Gesprekken worden uitgehold door podcasts (geen echte gesprekken), asynchrone voice notes (een monoloog, 'de meest egoïstische vorm van gesprek'), minder socialiseren en praten met technologie; volgens haar atrofieert onze gespreksspier daardoor. — [[0614 - Vanessa Van Edwards The Conversation Habit That Makes Smart People Unlika]] `42:20`
 - Slechts 3 op de 10 Amerikanen socializen dagelijks en 1 op de 6 mensen wereldwijd voelt zich eenzaam; ze verbindt dit met minder gesprekken. ⚠️ — [[0614 - Vanessa Van Edwards The Conversation Habit That Makes Smart People Unlika]] `43:53`
 - De beste voorspeller van vrede bij sterven is gegeven en ontvangen liefde; mensen met een simpel leven maar pure liefde stierven gelukkiger dan prestatiegerichte levens. Wie nooit liefde kende, stierf leeg en vol spijt. — [[0625 - What Do 1,500 Dying Patients Reveal About Love, Regret & The Afterlife]] `43:56`
@@ -355,4 +360,4 @@ afleveringen: 85
 - **Sociale spier trainen**: Leg je telefoon weg → Ga ongeveer tien keer per maand naar echte sociale situaties → Voel lichaamstaal en non-verbale signalen → Accepteer dat het in het begin moeilijk is — [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]] `1:00:30`
 
 ## Verwant
-[[Social media]], [[Communication]], [[Parenting]], [[Purpose]], [[Happiness]], [[Sleep]], [[Gratitude]], [[Resilience]], [[Relationships]], [[Addiction]], [[Anxiety]], [[Leadership]], [[Creativity]], [[Trauma]], [[Stress]]
+[[Social media]], [[Communication]], [[Parenting]], [[Sleep]], [[Purpose]], [[Happiness]], [[Gratitude]], [[Resilience]], [[Relationships]], [[Addiction]], [[Dopamine]], [[Leadership]], [[Anxiety]], [[Creativity]], [[Stress]]

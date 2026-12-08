@@ -17,4 +17,4 @@ afleveringen: 2
 - Oude patronen en behoeften (zoals de drang naar erkenning) laat je niet los zoals je een cake niet kunt 'ontbakken'; je hebt een proces nodig om ermee om te gaan. Wie zegt dat hij het werk gedaan heeft en nu klaar is, is niet helemaal eerlijk. Steven beaamt dat het om management gaat, niet om nul. — [[0273 - How I Manipulated The World's Richest Men “They Lost $100 Million In One]] `1:31:18`
 
 ## Verwant
-[[Self-worth]], [[Relationships]], [[Entrepreneurship]], [[Parenting]], [[Trust]], [[Purpose]], [[Authenticity]], [[Priorities]], [[Control]], [[Family]], [[Ambition]], [[Composure]], [[Colorism]], [[Procrastination]], [[Maternal mortality]]
+[[Purpose]], [[Trust]], [[Parenting]], [[Self-worth]], [[Relationships]], [[Entrepreneurship]], [[Control]], [[Nuance]], [[Acceptance]], [[Priorities]], [[Career]], [[Procrastination]], [[Childhood]], [[Security]], [[Colorism]]

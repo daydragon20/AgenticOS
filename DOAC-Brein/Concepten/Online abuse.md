@@ -18,4 +18,4 @@ afleveringen: 1
 - Hij laat niet merken dat haat hem raakt, omdat dat de daders troost en winst geeft. Toch deelt hij het in dit gesprek zodat mensen weten dat het bestaat. — [[0216 - Sadiq Khan Why Are Police Officers Attacking Women How Safe Are We REALLY]] `54:55`
 
 ## Verwant
-[[Authenticity]], [[Ambition]], [[Police reform]], [[Mental fitness]], [[Emotion vs logic]], [[Collective responsibility]], [[Remote work]], [[Communication]], [[Regret]], [[Terrorism response]], [[Exercise]], [[Public health approach to crime]], [[Work-life balance]], [[Work ethic]], [[Air quality]]
+[[Mental fitness]], [[Work ethic]], [[Role model]], [[Remote work]], [[Depression]], [[Authenticity]], [[Terrorism response]], [[Leadership]], [[Islamophobia]], [[Work-life balance]], [[Ambition]], [[Regret]], [[Mentoring]], [[Police reform]], [[Collective responsibility]]

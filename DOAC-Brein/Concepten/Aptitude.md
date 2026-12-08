@@ -13,4 +13,4 @@ afleveringen: 1
 - **Ontdek je aanleg (aptitude) en kies werk dat daarbij past.** — Anders ben je een vierkante pen in een rond gat en vecht je tegen jezelf. — [[0635 - Financial Crash Expert Biggest Money Mistake You'll Make, Everyone Gets T]] `01:21:00`
 
 ## Verwant
-[[Cryptocurrency]], [[Securitization]], [[Subprime mortgage]], [[Gold]], [[Economic moat]], [[Dollar-cost averaging]], [[Duopoly]], [[Incentives]], [[AI capex]], [[Artificial intelligence]], [[US Treasury]], [[Token maxing]], [[Concentration risk]], [[Index fund]], [[Grief]]
+[[Incentives]], [[Short selling]], [[Subprime mortgage]], [[Management integrity]], [[AI capex]], [[Token maxing]], [[Dollar-cost averaging]], [[Grief]], [[Gold]], [[Concentration risk]], [[Data center]], [[Real estate]], [[Securitization]], [[Cryptocurrency]], [[Duopoly]]

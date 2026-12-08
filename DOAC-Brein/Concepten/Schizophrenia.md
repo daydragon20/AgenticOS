@@ -1,14 +1,15 @@
 ---
 type: concept
-afleveringen: 2
+afleveringen: 3
 ---
 # Schizophrenia
 
-*Komt voor in 2 aflevering(en).*
+*Komt voor in 3 aflevering(en).*
 
 ## Hoe gasten het zien
 - Ernstige psychische aandoening met slechte langetermijnuitkomsten; in een groot onderzoek herstelde slechts 4%. — [[0319 - Harvard Psychiatrist THIS Food Is Causing The Mental Health Crisis! - Chr]]
 - Degeneratieve aandoening van zijn moeder met paranoia, wanen en zware medicatie-bijwerkingen; ze was volgens hem altijd gepredisponeerd en stress was de katalysator. — [[0339 - Tim Dillon (Comedian) The Boomers Are A Selfish Generation!. Gen Z Has Ex]]
+- Illustratie van hoe het brein de ervaren werkelijkheid kan verschuiven. — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]]
 
 ## Inzichten
 - Bij schizofrenie herstelde in een grote studie slechts 4% volledig (symptoomvrij en functioneel met werk of school); dat is niet veel beter dan 50 jaar geleden. ⚠️ — [[0319 - Harvard Psychiatrist THIS Food Is Causing The Mental Health Crisis! - Chr]] `18:07`
@@ -18,6 +19,7 @@ afleveringen: 2
 - Een kind begrijpt lichamelijke ziekte makkelijk, maar psychische ziekte pas veel later. Ook als je als 12-jarige voelt dat het niet klopt, kan niemand in het gezin het benoemen; in zijn Iers-katholieke gezin zei men alleen dat zijn moeder 'excentriek' was. — [[0339 - Tim Dillon (Comedian) The Boomers Are A Selfish Generation!. Gen Z Has Ex]] `10:19`
 - Schizofrenie is volgens Tim degeneratief zonder echte genezing; medicijnen verminderen symptomen tijdelijk maar hebben zware lichamelijke bijwerkingen zoals heen en weer wiegen en spiertrekkingen. Afscheid nemen voelt als langzaam een geliefde verliezen. — [[0339 - Tim Dillon (Comedian) The Boomers Are A Selfish Generation!. Gen Z Has Ex]] `08:16`
 - Een scheiding en stress waren volgens Tim de katalysator waardoor de latente schizofrenie van zijn moeder zichtbaar werd; er waren al eerder tekenen van obsessief, verzamelend gedrag. ⚠️ — [[0339 - Tim Dillon (Comedian) The Boomers Are A Selfish Generation!. Gen Z Has Ex]] `09:17`
+- Een schizofrene hallucinatie (de DoorDash-chauffeur) wordt door physicalisten gezien als bewijs dat hersenactiviteit bewustzijn bepaalt. Hoffman wijst op dromen: wij creeren elke nacht vol overtuiging een hele wereld, dus het projecteren van realiteit door bewustzijn is niets vreemds; hij geeft geen diagnose. ⚠️ — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]] `1:38:25`
 
 ## Verwant
-[[Addiction]], [[Sugar]], [[Inflammation]], [[Bipolar disorder]], [[Autism]], [[Sleep]], [[Mental health epidemic]], [[ADHD]], [[Fasting]], [[Gut microbiome]], [[Epilepsy]], [[Trauma]], [[Anxiety]], [[Metabolic health]], [[Ketone bodies]]
+[[Trauma]], [[Addiction]], [[Creativity]], [[Spirituality]], [[Artificial intelligence]], [[Ketone bodies]], [[Depression]], [[Autism]], [[Epigenetics]], [[Metabolic health]], [[Sugar]], [[Insulin resistance]], [[ADHD]], [[Bipolar disorder]], [[Obesity]]

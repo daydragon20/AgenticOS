@@ -1,14 +1,15 @@
 ---
 type: concept
-afleveringen: 3
+afleveringen: 4
 ---
 # Prayer
 
-*Komt voor in 3 aflevering(en).*
+*Komt voor in 4 aflevering(en).*
 
 ## Hoe gasten het zien
 - Niet-religieus bidden: dank, voorbede voor anderen en vragen om wat je nodig hebt, gericht aan wat je maar wilt. — [[0116 - Fearne Cotton THIS Is How To Build Confidence & Set Yourself Free]]
 - Of bidden gebeurtenissen beïnvloedt acht hij onwaarschijnlijk, maar het verandert degene die bidt. — [[0411 - Brian Keating I’m Spending $200 Million To Explore Why We Exist! How God]]
+- Greg stelt een eenvoudig gebed voor: God, als je echt bent, laat het me weten. — [[0515 - Atheist vs Christian vs Spiritual Thinker The Paperclip Problem That Expo]]
 - Dagelijks gebed als bron van rust, loslaten van controle en betekenis voor Huberman. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]]
 
 ## Advies
@@ -16,6 +17,8 @@ afleveringen: 3
 - **Bid 's avonds in drie stappen.** — Het is een leuke, nieuwsgierige manier om verbinding te maken; kijk wat er daarna gebeurt. — [[0116 - Fearne Cotton THIS Is How To Build Confidence & Set Yourself Free]] `1:22:57`
 - **Doe een ritueel om iets betekenis te geven.** — Het is een mooie manier om een moment te eren. — [[0116 - Fearne Cotton THIS Is How To Build Confidence & Set Yourself Free]] `1:20:51`
 - **Ga alleen naar de oceaan of het strand en praat een uur lang je hart uit.** — Keating belooft dat het je leven verandert; het werkt alleen als je alleen bent en je daadwerkelijk uitspreekt. — [[0411 - Brian Keating I’m Spending $200 Million To Explore Why We Exist! How God]] `41:24`
+- **Probeer, als dit niet genoeg is, een spirituele praktijk of ga naar de kerk.** — Dr. K ziet beide als opties die subjectieve ervaring kunnen oproepen die het gevoel van doel versterkt. — [[0515 - Atheist vs Christian vs Spiritual Thinker The Paperclip Problem That Expo]] `3:08:34`
+- **Bid, als je ultiem doel zoekt, een eenvoudig oprecht gebed.** — Greg bad dit in 1973 en kreeg een diepe bewustwording van de waarheid; veel anderen melden hetzelfde. — [[0515 - Atheist vs Christian vs Spiritual Thinker The Paperclip Problem That Expo]] `3:09:05`
 - **Bid of oefen dagelijks een gewoonte van overgave.** — Rust, minder drang naar controle, betekenis. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `1:22:18`
 
 ## Inzichten
@@ -29,6 +32,7 @@ afleveringen: 3
 - **Avondgebed in drie stappen (niet-religieus)**: Ga op je kussen liggen en spreek of denk een dankwoord voor de dag en je staat (gezond, warm bed) → Noem de mensen aan wie je een bericht van steun of kracht wilt sturen → Vraag om wat jij nodig hebt (hulp of begeleiding), ook al voelt dat lastig → Let daarna met nieuwsgierigheid op tekens en toevalligheden — [[0116 - Fearne Cotton THIS Is How To Build Confidence & Set Yourself Free]] `1:22:57`
 - **Meditatie plus gebed**: Zit of loop zonder afleiding → Luister naar de stem van je ego zonder haar te geloven of te volgen → Noteer wat ze zei (bijvoorbeeld 'ik ben waardeloos') → Spreek na afloop een niet-religieus gebed om hulp je eigen waarde te herkennen — [[0116 - Fearne Cotton THIS Is How To Build Confidence & Set Yourself Free]] `59:05`
 - **Alleen aan zee je hart uitstorten**: Ga alleen naar de oceaan of het strand. → Stort een uur lang je gevoelens uit, zonder app of ander mens. → Laat emoties toe; niemand ziet je. — [[0411 - Brian Keating I’m Spending $200 Million To Explore Why We Exist! How God]] `41:24`
+- **Gebed van Greg Koukl**: Zeg: 'God, als je echt bent zoals mijn broer de christen uitlegde, wil ik het weten; laat jezelf aan mij zien.' — [[0515 - Atheist vs Christian vs Spiritual Thinker The Paperclip Problem That Expo]] `3:09:05`
 
 ## Verwant
-[[Gratitude]], [[Meditation]], [[Connection]], [[Authenticity]], [[Social comparison]], [[Naivety]], [[Impostor syndrome]], [[Working mother]], [[Journaling]], [[Ego]], [[Meaning]], [[Law of attraction]], [[Panic attack]], [[Mental health stigma]], [[Gender bias]]
+[[Gratitude]], [[Meditation]], [[Connection]], [[Ego]], [[Purpose]], [[Law of attraction]], [[Depression]], [[Meaning]], [[Mental health stigma]], [[Authenticity]], [[Workaholism]], [[Introversion]], [[Social comparison]], [[Self-compassion]], [[Naivety]]

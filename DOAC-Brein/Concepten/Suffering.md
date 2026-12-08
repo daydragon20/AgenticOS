@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 5
+afleveringen: 6
 ---
 # Suffering
 
-*Komt voor in 5 aflevering(en).*
+*Komt voor in 6 aflevering(en).*
 
 ## Hoe gasten het zien
 - Lijden hoort bij het leven; diepe muziek en betekenis erkennen dat en bieden er een tegengif voor. — [[0113 - Jordan Peterson How To Become The Person You’ve Always Wanted To Be]]
@@ -12,12 +12,14 @@ afleveringen: 5
 - Een 'vriendelijke vriend' die aangeeft wat niet werkt; luister ernaar en pas het leven in kleine stappen aan. — [[0418 - Dr. Martha Beck (Oprah's Life Coach) I Nearly Died, So I Stopped Lying! W]]
 - Onvermijdelijk; geloof wordt getest en betekenis komt uit het aangaan ervan, niet uit het vermijden. — [[0428 - Jordan B Peterson You Need To Listen To Your Wife! We've Built A Lonely &]]
 - Pijn die je wegduwt wordt erger; door je lijden te gebruiken als meditatieobject wordt het een bron van transformatie ('compost'). — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]]
+- Pijn als signaal voor overleving, en lijden als gevolg van identificatie met het avatar. — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]]
 
 ## Advies
 - **Luister naar je lichaam en doe 'one degree turns'.** — Lijden is informatie; kleine koerswijzigingen leiden over tijd naar een andere bestemming zonder grote kosten. — [[0418 - Dr. Martha Beck (Oprah's Life Coach) I Nearly Died, So I Stopped Lying! W]] `1:21:17`
 - **Vraag een zaal of jezelf of je echt comfortabel zit en voel hoe het lichaam antwoordt.** — Het leert je het lichaam te vertrouwen boven verbale zelfbedrog. — [[0418 - Dr. Martha Beck (Oprah's Life Coach) I Nearly Died, So I Stopped Lying! W]] `1:19:11`
 - **Gebruik lichamelijke pijn of emotie als meditatieobject: voel het zonder oordeel en stuur er liefde in.** — Wegduwen maakt het erger; door ernaartoe te bewegen en het met liefde te omarmen smelt de scherpte en ontstaat het gevoel 'ik kan oké zijn met niet oké zijn'. — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]] `1:10:02`
 - **Laat het verhaal los en voel het gevoel.** — Analyseren van het verleden maakte het voor de gast alleen erger; het gevoel in het lichaam is een gemakkelijke ingang. — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]] `1:04:24`
+- **Zeg ja tegen wat er gebeurt en verzet je er niet tegen.** — Weerstand vergroot het lijden; identificatie met het avatar is de bron. — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]] `1:46:15`
 
 ## Inzichten
 - Wie zijn leven op zand bouwt wordt zwaar geraakt als er iets ergs gebeurt; wie vrij eerlijk is en zijn relaties op orde heeft komt er veel beter doorheen. — [[0113 - Jordan Peterson How To Become The Person You’ve Always Wanted To Be]] `36:13`
@@ -40,9 +42,14 @@ afleveringen: 5
 - Wegduwen van lijden maakt het erger; door de pijn zelf tot meditatie te maken beweeg je ernaartoe, en dan kan het je niet meer 'raken' omdat je het gekozen hebt. — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]] `59:45`
 - De gast vermoedt dat het chemisch werkt: wegduwen van pijn maakt veel cortisol aan, ontspannen laat endorfines opkomen, waardoor de pijn zelfs in een blij gevoel kan veranderen. ⚠️ — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]] `1:01:19`
 - Het gaat er meer om de gevoelens te vergeven die incidenten opwekten dan de mensen zelf; en lijden kan als 'compost' dienen voor mentale transformatie. — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]] `1:15:45`
+- Over lijden: pijn kan zijn als wonden in een videospel, je bent uiteindelijk oke; maar Hoffman benadrukt dat dit geen verdoving is voor wie pijn heeft. Het kruis, het diepste christelijke symbool, is bewust gruwelijk, en Jezus' reactie (vergeef hen) is volgens hem het hart: liefde tonen aan wie je het ergste aandoet. — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]] `1:07:20`
+- Bartlett suggereert dat lijden het overlevingssignaal in de headset is (hand in vuur); Hoffman noemt Eckhart Tolles idee dat het ene bewustzijn zichzelf vergeet om drama's te spelen, om zichzelf te leren kennen via wat het niet is. ⚠️ — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]] `1:11:30`
+- Bij meditatie kan pijn oplossen als je er naar kijkt en het accepteert (hij verwijst naar meer gevorderde mensen). Zijn eigen meditatie is niet alleen liefde en vrede maar vol zware emoties bij het loslaten van wat hij dacht te zijn. — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]] `1:25:26`
+- Hoffman ervaart zelf stress en lijden en stelt dat dat voortkomt uit het geloven van illusies: dat hij iets moet worden, beter moet zijn of iets moet bewijzen. Lijden zit in identificatie met het avatar; hij koos dat om wakker te worden. ⚠️ — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]] `1:41:35`
+- Mensen als de Dalai Lama, Jezus en Eckhart Tolle hebben zich volgens hem losgemaakt van hun avatar en lijden daardoor waarschijnlijk niet, hoewel ze lichamelijke pijn kunnen hebben. ⚠️ — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]] `1:47:15`
 
 ## Protocollen
 - **Liefde sturen naar pijn in het lichaam**: Zoek waar je het gevoel (knoop, vlam, zinkend gevoel) in je lichaam voelt. → Focus er alleen op, zoals je op de adem focust. → Omzeil gedachten zoals 'ik wil dat dit weggaat' of 'waarom gebeurde dit'; voel alleen het gevoel. → Houd het met mededogen, als bij een rouwende vriend; stuur liefde in het gevoel. → Merk dat de scherpte smelt en je oké kunt zijn met niet oké zijn. — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]] `1:10:02`
 
 ## Verwant
-[[Purpose]], [[Trauma]], [[Grief]], [[Humility]], [[Anxiety]], [[Meaning]], [[Career]], [[Suicide]], [[Meditation]], [[Consciousness]], [[Forgiveness]], [[Communication]], [[Fear]], [[Self-compassion]], [[Authenticity]]
+[[Purpose]], [[Trauma]], [[Meditation]], [[Consciousness]], [[Grief]], [[Meaning]], [[Career]], [[Humility]], [[Anxiety]], [[Meaning of life]], [[Artificial intelligence]], [[Suicide]], [[Creativity]], [[Forgiveness]], [[Near-death experience]]

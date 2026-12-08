@@ -18,4 +18,4 @@ afleveringen: 2
 - Een grondoperatie van de mariniers tegen restanten van het Iraanse leger is volgens Pape waarschijnlijker dan een zelfmoordmissie; zodra de bombardementen beginnen is de reeks nauwelijks te stoppen en eindigt het in een 'forever war'. ⚠️ — [[0630 - Iran War Expert If This Escalation Continues, 2027 Will Be Devastating!]] `1:11:28`
 
 ## Verwant
-[[Suicide terrorism]], [[Escalation trap]], [[Strait of Hormuz]], [[Midterm elections]], [[Asymmetric warfare]], [[War powers]], [[Military occupation]], [[Refining capacity]], [[Geopolitics]], [[Strategic Petroleum Reserve]], [[Oil supply shock]], [[Domestic political violence]], [[Regional hegemon]], [[Balance of power]], [[Violent populism]]
+[[Strait of Hormuz]], [[Suicide terrorism]], [[Escalation trap]], [[Midterm elections]], [[War powers]], [[Strategic Petroleum Reserve]], [[Balance of power]], [[Refining capacity]], [[Military occupation]], [[Regional hegemon]], [[Geopolitics]], [[Domestic political violence]], [[Asymmetric warfare]], [[Oil supply shock]], [[Cyber warfare]]

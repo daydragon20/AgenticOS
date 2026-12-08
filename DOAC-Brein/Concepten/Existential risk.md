@@ -1,15 +1,16 @@
 ---
 type: concept
-afleveringen: 8
+afleveringen: 9
 ---
 # Existential risk
 
-*Komt voor in 8 aflevering(en).*
+*Komt voor in 9 aflevering(en).*
 
 ## Hoe gasten het zien
 - Risico dat mensen niet meer de dominante soort zijn of dat kleine groepen wereldwijd destabiliseren. — [[0278 - Google DeepMind Co-founder AI Could Release A Deadly Virus - It’s Getting]]
 - Het aantal technologieën en processen dat de mensheid kan uitroeien groeit, waardoor het moment van uitsterven dichterbij komt. — [[0376 - The Professor Banned From Speaking Out We Need To Start Preparing! The Te]]
 - Het risico dat AI zonder mensen kan en wil en ons uitroeit; niemand weet hoe groot, Hinton gokt 10-20%. — [[0483 - Godfather of AI I Tried to Warn Them, But We’ve Already Lost Control! Geo]]
+- Het risico op uitsterven van de mensheid, volgens de gast vooral door ongecontroleerde superintelligentie of AI-ontworpen virussen. — [[0508 - Roman Yampolskiy These Are The Only 5 Jobs That Will Remain In 2030 & Pro]]
 - Technologie (kernwapens, AI, robots) is volgens hem harder gegroeid dan onze mentaliteit. — [[0588 - Archaeology WARNING They Secretly Found Antarctica 300 Years Before Us -]]
 - Kans dat AI tot uitsterven of een gelijkaardige ramp leidt. — [[0597 - Will AI Take Your Job Before 2030 OpenAI Whistleblower's Warning!]]
 - Uitsterven of verlies van de toekomst van de mens door AI; volgens hem 'gewoon gezond verstand'. — [[0622 - AI Whistleblower We Haven't Trained Them To Be Good Or Ethical!]]
@@ -28,6 +29,17 @@ afleveringen: 8
 - Het gaat er niet om dat het lukt: je moet doorgaan, want als je naar een waterval gezogen wordt en de kans klein is, stop je nooit met peddelen; je weet niet wat je niet weet. — [[0376 - The Professor Banned From Speaking Out We Need To Start Preparing! The Te]] `2:43:12`
 - Twee soorten AI-risico: misbruik door mensen (alle kortetermijnrisico's) en AI die zo slim wordt dat ze ons niet meer nodig heeft. Over de tweede praat hij vooral, omdat niemand weet hoe die te beheersen. — [[0483 - Godfather of AI I Tried to Warn Them, But We’ve Already Lost Control! Geo]] `07:10`
 - Niemand kan de kans op vervanging door AI betrouwbaar schatten: LeCun denkt dat we altijd de baas blijven, Yudkowsky dat het ons zeker uitroeit; Hinton vindt beide extreem en gokt 10-20%. ⚠️ — [[0483 - Godfather of AI I Tried to Warn Them, But We’ve Already Lost Control! Geo]] `08:14`
+- De ruimte van mogelijke uitkomsten is bijna oneindig en de ruimte van uitkomsten die we willen is klein. Wie niet in controle is, krijgt dus niet de uitkomst die hij wil. — [[0508 - Roman Yampolskiy These Are The Only 5 Jobs That Will Remain In 2030 & Pro]] `04:42`
+- Mensen slapen goed ondanks existentiële dreigingen, zoals sterfelijkheid, omdat we een ingebouwd vermogen hebben om niet te denken aan slechte uitkomsten die we niet kunnen veranderen. Het besef van beperkte tijd kan juist een beter leven geven. — [[0508 - Roman Yampolskiy These Are The Only 5 Jobs That Will Remain In 2030 & Pro]] `27:32`
+- Superintelligentie is een meta-oplossing: als het goed gaat lost het klimaat en oorlog op, als het fout gaat domineert het. Duurt klimaatverandering honderd jaar en superintelligentie vijf, dan hoef je je over klimaat geen zorgen te maken. — [[0508 - Roman Yampolskiy These Are The Only 5 Jobs That Will Remain In 2030 & Pro]] `29:04`
+- Het fatalistische argument dat het onvermijdelijk is, mist het punt dat prikkels kunnen verschuiven: wie begrijpt dat hij zelf dood is als superintelligentie ongecontroleerd ontstaat, wil het niet bouwen. Het is wederzijds verzekerde vernietiging, ook tussen de VS en China. — [[0508 - Roman Yampolskiy These Are The Only 5 Jobs That Will Remain In 2030 & Pro]] `32:10`
+- Trainen van modellen wordt elk jaar goedkoper. Op den duur kan één persoon op een laptop superintelligentie bouwen; het doel nu is tijd winnen (50 jaar in plaats van 5), niet permanent voorkomen. Wereldwijd monitoren acht de gast niet haalbaar. — [[0508 - Roman Yampolskiy These Are The Only 5 Jobs That Will Remain In 2030 & Pro]] `34:15`
+- Technologie maakt het steeds makkelijker om de wereld te vernietigen: een dictator van 500 jaar geleden kon miljoenen doden, nu kunnen kernwapens de planeet meermaals opblazen en kan iemand met een bachelor biologie waarschijnlijk een nieuw virus maken. — [[0508 - Roman Yampolskiy These Are The Only 5 Jobs That Will Remain In 2030 & Pro]] `36:21`
+- Het meest voorstelbare uitstervingspad vóór superintelligentie is een AI-ontworpen virus dat door een terrorist of doemdenkersgroep wordt losgelaten. Echte superintelligentie kan zich wegen bedenken die wij niet kunnen voorspellen, net zoals een hond niet kan zeggen hoe je hem zou uitschakelen. — [[0508 - Roman Yampolskiy These Are The Only 5 Jobs That Will Remain In 2030 & Pro]] `37:23`
+- Voor 2100 verwacht de gast twee uitersten: geen mensen meer, of een wereld die zo anders is dat we haar niet kunnen voorstellen. — [[0508 - Roman Yampolskiy These Are The Only 5 Jobs That Will Remain In 2030 & Pro]] `46:10`
+- De gast gelooft in eigenbelang: als bouwers van AI inzien dat superintelligentie slecht voor henzelf is, stoppen ze. Hinton, Bengio en duizenden wetenschappers waarschuwen al; dat moet universeel worden. — [[0508 - Roman Yampolskiy These Are The Only 5 Jobs That Will Remain In 2030 & Pro]] `47:12`
+- Zelfs bij 1% kans op uitsterven zou je het niet doen, en het is erger: niet alleen jijzelf sterft maar iedereen. Geïnformeerde toestemming is onmogelijk, want je kunt niet instemmen met iets onverklaarbaars en onvoorspelbaars; dit is dus ongeoorloofd experiment op mensen. — [[0508 - Roman Yampolskiy These Are The Only 5 Jobs That Will Remain In 2030 & Pro]] `52:55`
+- Zorgen over AI zijn als zorgen over honger of oorlog: je kunt je eindeloos druk maken over wat je niet kunt veranderen. Mensen filteren wereldleed omdat ons brein voor een tribe van een dozijn mensen is gebouwd, niet voor duizenden slachtoffers per dag online. — [[0508 - Roman Yampolskiy These Are The Only 5 Jobs That Will Remain In 2030 & Pro]] `1:18:31`
 - Hancock is er rotsvast van overtuigd dat de huidige beschaving het risico loopt zichzelf te vernietigen: technologie (kernwapens, AI, robots) groeide harder dan onze mentaliteit, en mensen onderschatten de gruwel van wereldoorlog. Een nieuwe komeet (de Taurid-meteorenstroom, in juni en oktober-november) is mogelijk, maar kernoorlog is de veel waarschijnlijkere ramp. — [[0588 - Archaeology WARNING They Secretly Found Antarctica 300 Years Before Us -]] `1:40:30`
 - Het tegenverhaal dat zorgen over AI 'doomerisme' zijn, is volgens de gast recent en wordt gepusht door wie ervan profiteert; de zorgen bestaan al decennia, ook binnen de oprichtingsverhalen van DeepMind, OpenAI en Anthropic. — [[0597 - Will AI Take Your Job Before 2030 OpenAI Whistleblower's Warning!]] `08:43`
 - Ongeveer 70 procent kans dat het 'vreselijk misgaat', zoals uitsterven, maar dat is een van meerdere mogelijkheden (AI neemt over zonder iedereen te doden). ⚠️ — [[0597 - Will AI Take Your Job Before 2030 OpenAI Whistleblower's Warning!]] `41:46`
@@ -51,4 +63,4 @@ afleveringen: 8
 - AI hoeft ons niet te haten: als een krachtiger systeem ons niet waardeert zijn mensen een hinderpaal (uitzetten, tweede AI, nukes). We kunnen ook als neveneffect van zijn doelen uitsterven. — [[0637 - He Turned Down $200 Million To Warn You They Hid The 60-Page AI Report!]] `1:47:07`
 
 ## Verwant
-[[Superintelligence]], [[Universal basic income]], [[AI alignment]], [[Artificial intelligence]], [[Recursive self-improvement]], [[Transhumanism]], [[AI safety]], [[Geopolitics]], [[Autonomous weapons]], [[Cybersecurity]], [[Parenting]], [[Capitalism]], [[Consciousness]], [[Neural network]], [[AI regulation]]
+[[Superintelligence]], [[Universal basic income]], [[AI alignment]], [[Artificial intelligence]], [[AI safety]], [[Recursive self-improvement]], [[Transhumanism]], [[Autonomous weapons]], [[Cybersecurity]], [[Geopolitics]], [[Parenting]], [[Neural network]], [[AI regulation]], [[Capitalism]], [[Consciousness]]

@@ -28,4 +28,4 @@ afleveringen: 4
 - **Beginnen met beleggen**: Kies een goedkoop brokerage (Vanguard, Fidelity, Schwab of lokaal) → Open een account en kies één target date fund voor je pensioenjaar → Stel een maandelijkse automatische overboeking in → Controleer elke 3 tot 6 maanden op desktop en pas niets aan — [[0423 - The Top 7 Money Making Hacks For 2025 That Are PROVEN To Work! Do Not Buy]] `03:06`
 
 ## Verwant
-[[Compound interest]], [[Index fund]], [[Conscious spending plan]], [[Opportunity cost]], [[Cryptocurrency]], [[Emergency fund]], [[Prenup]], [[Income growth]], [[Money psychology]], [[Diversification]], [[Lifestyle inflation]], [[Status]], [[Automatisering]], [[Fees]], [[Rich life]]
+[[Compound interest]], [[Index fund]], [[Opportunity cost]], [[Conscious spending plan]], [[Emergency fund]], [[Prenup]], [[Income growth]], [[Cryptocurrency]], [[Money psychology]], [[Diversification]], [[Lifestyle inflation]], [[Automatisering]], [[Impulsiviteit]], [[Rich life]], [[Carrière & werk]]

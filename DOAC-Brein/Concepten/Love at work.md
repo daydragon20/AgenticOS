@@ -20,4 +20,4 @@ afleveringen: 1
 - Vijf jaar liefdeloos werk doen 'om te sparen' beschadigt je; je komt als iemand anders terug. De mensen thuis voelen het meest en dragen de leegte mee, sterker dan dat persoonlijke zaken naar het werk gaan. — [[0140 - How To Find Ultimate Fulfilment At Work Marcus Buckingham]] `1:06:29`
 
 ## Verwant
-[[Weakness]], [[Person-job fit]], [[Strengths]], [[Teams]], [[Red threads]], [[Peter principle]], [[Employee engagement]], [[Active listening]], [[Meditation]], [[Theory X and Y]], [[Check-in]], [[Relationship]], [[Feedback]], [[Flow]], [[Burnout]]
+[[Stammering]], [[Marketing & sales]], [[Ouderschap & opvoeding]], [[Relationship]], [[Carrière & werk]], [[Psychometrics]], [[Meditation]], [[Promotion]], [[Check-in]], [[Communicatie & invloed]], [[Red threads]], [[Person-job fit]], [[Growth mindset]], [[Strengths]], [[Manager]]

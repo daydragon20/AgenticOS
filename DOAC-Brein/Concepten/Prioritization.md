@@ -40,4 +40,4 @@ afleveringen: 7
 - Steve Jobs hanteerde signaal versus ruis: signaal zijn de 3-5 dingen die de komende 18 wakkere uren af moeten, ruis is al het andere. Zijn verhouding was 80/20; Elon Musk zou nog dichter bij 100% signaal zitten. — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `08:46`
 
 ## Verwant
-[[Entrepreneurship]], [[Resilience]], [[Happiness]], [[Self-awareness]], [[Discipline]], [[Product-market fit]], [[Hiring]], [[Authenticity]], [[Focus]], [[Procrastination]], [[Social comparison]], [[Empathy]], [[Relationships]], [[Hedonic adaptation]], [[Identity]]
+[[Entrepreneurship]], [[Resilience]], [[Discipline]], [[Self-awareness]], [[Happiness]], [[Product-market fit]], [[Hiring]], [[Hedonic adaptation]], [[Procrastination]], [[Emotional regulation]], [[Authenticity]], [[Leadership]], [[Social comparison]], [[Focus]], [[Failure]]

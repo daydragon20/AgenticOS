@@ -23,4 +23,4 @@ afleveringen: 1
 - **Vijfstappen herstel na een ruzie**: Noem elk de gevoelens die je had. → Vertel je kant vanuit 'ik', terwijl de ander meeschrijft, samenvat en valideert. → Deel triggers uit je verleden ('enduring vulnerabilities'). → Neem verantwoordelijkheid voor je aandeel en verontschuldig je. → Noem één ding dat jij en één ding dat je partner kan doen om herhaling te voorkomen. — [[0337 - The Gottman Doctors Women Tend to Be More Unhappily Married, 96% Of Non-C]] `01:14:39`
 
 ## Verwant
-[[Bid for connection]], [[Flooding]], [[Commitment]], [[Social epidemiology]], [[Compromise]], [[Attunement]], [[Empathy]], [[Slaap]], [[Gridlock]], [[Attachment style]], [[Oxytocin]], [[Gender roles]], [[Communication]], [[Active listening]], [[Stonewalling]]
+[[Attachment style]], [[Gender roles]], [[Physical touch]], [[Shared meaning]], [[Love maps]], [[Oxytocin]], [[Trust]], [[Social epidemiology]], [[Attunement]], [[Contempt]], [[Conflict management]], [[Bid for connection]], [[Loneliness]], [[Accepting influence]], [[Commitment]]

@@ -15,4 +15,4 @@ afleveringen: 1
 - 99 Problems werd door de president van Def Jam als 'nooit een single' bestempeld omdat het niet klonk als de radio; juist daarom had het impact. System of a Down werd door een toonaangevende radio-programmeur geweigerd en werd een jaar later de meest gevraagde song; recent verkocht de band twee avonden een stadion van 80.000 plaatsen in Parijs uit. — [[0617 - How Do You Know When Your Art Is Actually Finished]] `18:04`
 
 ## Verwant
-[[Mental health]], [[Risk taking]], [[Procrastination]], [[Identity]], [[Synchronicity]], [[Point of view]], [[Meditation]], [[Feedback]], [[Artificial intelligence]], [[Intrinsic motivation]], [[Work ethic]], [[Deadline]], [[Spirituality]], [[Intuition]], [[Creativity]]
+[[Creative process]], [[Quitting]], [[Risk taking]], [[Work ethic]], [[Creativity]], [[Reset]], [[Deadline]], [[Procrastination]], [[Meditation]], [[Spirituality]], [[Point of view]], [[Comparison]], [[Self-trust]], [[Identity]], [[Synchronicity]]

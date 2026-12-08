@@ -3,16 +3,20 @@ type: thema
 ---
 # Communicatie & invloed
 
-47 afleveringen.
+51 afleveringen.
 
 ## Kernconcepten
-[[Active listening]], [[Resilience]], [[Loneliness]], [[Body language]], [[Empathy]], [[Communication]], [[Authenticity]], [[Negotiation]], [[Confidence]], [[Narcissism]], [[Leadership]], [[Trust]], [[Marriage]], [[Public speaking]], [[Identity]], [[Mirroring]], [[Trauma]], [[Vulnerability]], [[Attachment style]], [[Boundaries]], [[Eye contact]], [[Pornography]], [[Persuasion]], [[Imposter syndrome]], [[Storytelling]], [[Gratitude]], [[Conflict resolution]], [[Parenting]], [[Warmth and competence]], [[Work-life balance]], [[Entrepreneurship]], [[Decision making]], [[Self-awareness]], [[Motivation]], [[Oxytocin]], [[Mortality]], [[Charisma]], [[Manipulation]], [[Self-esteem]], [[Infidelity]]
+[[Active listening]], [[Resilience]], [[Authenticity]], [[Loneliness]], [[Body language]], [[Communication]], [[Empathy]], [[Confidence]], [[Trust]], [[Leadership]], [[Negotiation]], [[Narcissism]], [[Boundaries]], [[Marriage]], [[Public speaking]], [[Identity]], [[Mirroring]], [[Trauma]], [[Vulnerability]], [[Attachment style]], [[Eye contact]], [[Pornography]], [[Decision making]], [[Persuasion]], [[Imposter syndrome]], [[Storytelling]], [[Gratitude]], [[Conflict resolution]], [[Parenting]], [[Warmth and competence]], [[Work-life balance]], [[Entrepreneurship]], [[Self-awareness]], [[Motivation]], [[Oxytocin]], [[Mortality]], [[Charisma]], [[Manipulation]], [[Self-esteem]], [[Infidelity]]
 
 ## Afleveringen
 - [[0633 - How Did Jensen Huang Fall For A Chinese Spy]]
 - [[0614 - Vanessa Van Edwards The Conversation Habit That Makes Smart People Unlika]]
 - [[0613 - Can You Spot A Psychopath In 5 Seconds The Science Of Dark Personalities]]
 - [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]]
+- [[0521 - Jürgen Klopp Would You Go Back To Manage LFC... The Real Reason I Fell In]]
+- [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]]
+- [[0506 - Former CIA Spies The CIA Tried To Ban This Story! We're Leaving The US by]]
+- [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]]
 - [[0496 - Gavin Newsom, The Next President Of The US America's At Breaking Point &]]
 - [[0492 - WW3 Threat Assessment The War Has Quietly Started & No One’s Trying to St]]
 - [[0463 - Former FBI Agent If They Do This Please RUN! Narcissists Favourite Trick]]

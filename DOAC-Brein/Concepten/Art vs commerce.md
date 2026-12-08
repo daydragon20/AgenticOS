@@ -14,4 +14,4 @@ afleveringen: 1
 - Als acteur heb je minder creatieve controle dan mensen denken: schrijvers, regisseurs en editors bepalen het beeld. Fotografie gaf hem eigen creatieve vrijheid. — [[0229 - Cole Sprouse My Narcissistic Mum Sacrificed My Childhood For Fame!]] `33:47`
 
 ## Verwant
-[[Labels]], [[Authenticity]], [[Personal responsibility]], [[Mental health]], [[People pleasing]], [[Validation seeking]], [[Therapy]], [[Social media]], [[Sobriety]], [[Communication]], [[Emotional regulation]], [[Grounding techniques]], [[Trauma]], [[Parenting]], [[Anxiety]]
+[[Sobriety]], [[Connection]], [[Creativity]], [[Trauma]], [[Personal responsibility]], [[Victimhood]], [[Emotional regulation]], [[Authenticity]], [[Mindfulness]], [[Child stardom]], [[Workaholism]], [[Boundaries]], [[Narcissism]], [[Parenting]], [[Anxiety]]

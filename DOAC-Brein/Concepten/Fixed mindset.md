@@ -19,4 +19,4 @@ afleveringen: 3
 - Wie succesvol is, kan zichzelf gaan meten aan zijn eigen publieke reputatie (altijd werken, nooit slapen). Een onproductieve dag voelt dan als fraude. Burkeman herkent dit als fixed mindset: elk succes wordt de lat die je opnieuw moet halen. — [[0125 - How To Finally Stop Procrastinating Oliver Burkeman]] `25:27`
 
 ## Verwant
-[[Meaning]], [[Happiness]], [[Failure]], [[Motivation]], [[Growth mindset]], [[Perfectionism]], [[Resilience]], [[Comparison]], [[Self-esteem]], [[Innovation]], [[Confidence]], [[Self-awareness]], [[Action]], [[Learned behavior]], [[Psychological safety]]
+[[Meaning]], [[Self-esteem]], [[Innovation]], [[Comparison]], [[Growth mindset]], [[Confidence]], [[Failure]], [[Motivation]], [[Happiness]], [[Resilience]], [[Perfectionism]], [[Self-awareness]], [[Hedonic adaptation]], [[Conformity]], [[Initiative]]

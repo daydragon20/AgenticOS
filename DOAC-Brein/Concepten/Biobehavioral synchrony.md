@@ -13,4 +13,4 @@ afleveringen: 1
 - Biobehavioral synchrony: bij een nauwe partner synchroniseren binnen vijf minuten gesprek hartslag, bloeddruk, lichaamstemperatuur, hersenactivatie en oxytocinespiegels. Je wordt als het ware één organisme; een robot zonder 'nat systeem' kan dat niet. — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `02:08:31`
 
 ## Verwant
-[[Mental health]], [[Social connection]], [[Autism]], [[Effort justification]], [[Biological market value]], [[Empathy]], [[Pets]], [[Longevity]], [[Relationships]], [[ADHD]], [[Social media]], [[Jealousy]], [[Beta-endorphin]], [[Masking]], [[Conflict resolution]]
+[[Attachment style]], [[Postnatal depression]], [[Dopamine]], [[Monogamy]], [[Social isolation]], [[Transition to parenthood]], [[Conflict resolution]], [[Parasocial relationship]], [[Autism]], [[Testosterone]], [[Oxytocin]], [[Neuroplasticity]], [[Social connection]], [[Emotional regulation]], [[Attachment]]

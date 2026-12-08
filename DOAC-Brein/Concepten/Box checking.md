@@ -18,4 +18,4 @@ afleveringen: 1
 - **Doel vinden na 'vakjes afvinken'**: Stop met kiezen op basis van wat het pad van je verlangt → Houd een dagboek bij: wat bracht je vreugde? → Kijk welke activiteit op je agenda je uit bed laat springen → Zoek wat daaraan ten grondslag ligt (bij Michelle: mentoren van jongeren) → Kies werk dat daarbij past, ook al verdien je minder, en regel financiën samen met je partner — [[0466 - Former First Lady (Michelle Obama) This Is A Scam! People Were Running Fr]] `38:03`
 
 ## Verwant
-[[People pleasing]], [[Empathy]], [[Fertility]], [[IVF]], [[Career change]], [[Miscarriage]], [[Gender roles]], [[Communication]], [[Imposter syndrome]], [[Parenting]], [[Marriage]], [[Grief]], [[Resilience]], [[Boundaries]], [[Couples therapy]]
+[[Gender roles]], [[Purpose]], [[Miscarriage]], [[Unconditional love]], [[Marriage]], [[IVF]], [[Mentorship]], [[Boundaries]], [[Couples therapy]], [[Parenting]], [[Grief]], [[Imposter syndrome]], [[Public scrutiny]], [[Communication]], [[People pleasing]]

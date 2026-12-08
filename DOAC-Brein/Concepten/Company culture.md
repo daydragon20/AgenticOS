@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 31
+afleveringen: 32
 ---
 # Company culture
 
-*Komt voor in 31 aflevering(en).*
+*Komt voor in 32 aflevering(en).*
 
 ## Hoe gasten het zien
 - Cultuur, waarden en doelen van een bedrijf zijn niet onderhandelbaar; wie er niet bij past vertrekt of moet gaan. — [[0002 - E2 Happiness, Meditation & Weird Wins]]
@@ -28,6 +28,7 @@ afleveringen: 31
 - De regels die bepalen wat een organisatie beloont en bestraft, meestal ongeschreven. — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]]
 - Een paar middelmatige mensen tussen toppers trekken de cultuur omlaag; goede mensen moeten met goede mensen werken. — [[0441 - MrBeast If You Want To Be Liked, Don't Help People! I Lost Tens Of Millio]]
 - Volgens Spiegel simpelweg het geheel van gedragingen dat in een bedrijf normaal is, bepaald door incentives. — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]]
+- Cultuur en cohesie breken boven 75 tot 100 mensen; je moet dorpjes bouwen en ze verbinden. — [[0510 - Ray Dalio We’re Heading Into Very, Very Dark Times! America & The UK’s De]]
 - Loyaliteit naar twee kanten: wie loyaal is wordt behandeld als familie en nooit opgeofferd voor cijfers. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]]
 - Cultuur en teamfit zijn belangrijker dan talent; de Mavs veranderden door cultuurkeuzes. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]]
 
@@ -74,6 +75,9 @@ afleveringen: 31
 - **Creëer een cultuur van veilig experimenteren.** — Anders blijven mensen veilige, herhaalde formats maken. — [[0441 - MrBeast If You Want To Be Liked, Don't Help People! I Lost Tens Of Millio]] `1:21:20`
 - **Leg waarden en gedragingen vroeg vast in aanname, beoordeling, promotie en vertrek.** — Anders komen er cultuurblokken van oude werkgevers binnen die botsen. — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]] `1:01:56`
 - **Houd regelmatig een council met je team.** — Het maakt iedereen gelijk en bouwt echte verbinding, ook voor lastige keuzes. — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]] `2:02:23`
+- **Bouw een cultuur van radicale eerlijkheid en transparantie.** — Zonder openheid over wat mensen slecht kunnen kun je geen A-team bouwen en blijven mensen niet eerlijk. — [[0510 - Ray Dalio We’re Heading Into Very, Very Dark Times! America & The UK’s De]] `1:08:26`
+- **Verdeel een groeiend bedrijf in dorpjes met onderlinge cohesie.** — Boven die grootte kennen mensen elkaar niet meer en gaan relaties en innovatie verloren. — [[0510 - Ray Dalio We’re Heading Into Very, Very Dark Times! America & The UK’s De]] `1:12:01`
+- **Geef een nieuwe medewerker ongeveer 18 maanden voor cultuurfit en 18 maanden tot 2 jaar voor sterktes en zwaktes.** — Dan kun je pas goed beslissen of iemand blijft. — [[0510 - Ray Dalio We’re Heading Into Very, Very Dark Times! America & The UK’s De]] `1:16:11`
 - **Laat je mensen in crisis niet vallen.** — Loyaliteit bouwt een team dat voor je door het vuur gaat. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `24:15`
 - **Neem langzaam aan en ontsla snel.** — Verkeerde mensen kosten veel; cultuur bepaalt resultaat. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]] `01:16:05`
 
@@ -194,6 +198,11 @@ afleveringen: 31
 - Het Facebook-bod (publiek gemeld rond 3 miljard dollar) werd afgeslagen omdat de oprichters hielden van wat ze deden, de visie en waarden verschilden van die van Facebook, en de investeerders het steunden. Spiegel twijfelde geen moment. ⚠️ — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]] `1:07:07`
 - Council: een kleine groep zit in een kring, spreekt en luistert vanuit het hart en is spontaan. Het bouwt diepere verbinding dan koffieautomaatpraatjes, en maakt iedereen gelijk; het hielp bij de keuze LA of Bay Area en wordt nu bij Snap door facilitators geleid. — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]] `2:02:23`
 - Na de pandemie koos Snap voor gemiddeld meer dan vier dagen op kantoor, omdat de teamgeest in de pandemie nog op eerder opgebouwd vertrouwen leunde en cultuur verslapt als mensen alleen zijn. Een lange aanloop van zes tot negen maanden gaf mensen tijd om te verhuizen. — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]] `2:07:02`
+- Bind goede, capabele mensen met een cultuur van betekenisvol werk en betekenisvolle relaties, via radicale eerlijkheid en transparantie, ook over wat mensen slecht kunnen. De meesten verbergen dat uit angst elkaars gevoelens te kwetsen. — [[0510 - Ray Dalio We’re Heading Into Very, Very Dark Times! America & The UK’s De]] `1:07:23`
+- Dalio maakte eerlijkheid veilig met een regel (kritisch achter iemands rug praten, drie keer en je bent weg) en door relaties te stimuleren via clubs: hij betaalde de helft, tot 500 dollar per persoon, voor elke club van meer dan 20 mensen. — [[0510 - Ray Dalio We’re Heading Into Very, Very Dark Times! America & The UK’s De]] `1:08:26`
+- Een idea meritocracy wil dat het beste idee wint. Grote bedrijven worden minder innovatief doordat ze bureaucratischer en gefragmenteerder worden; groepen boven 75 tot 100 mensen kennen elkaar niet meer en verliezen de relaties. — [[0510 - Ray Dalio We’re Heading Into Very, Very Dark Times! America & The UK’s De]] `1:11:00`
+- Bouw dorpjes in een stad: aparte afdelingen met eigen cohesie en daarna overkoepelende cohesie, bijvoorbeeld een feest in een arena waar afdelingen eerst apart komen en dan mengen. — [[0510 - Ray Dalio We’re Heading Into Very, Very Dark Times! America & The UK’s De]] `1:12:33`
+- Of iemand bij de cultuur past duurt ongeveer 18 maanden om te zien; sterktes en zwaktes leren kennen 18 maanden tot 2 jaar. Daarna kun je beslissen, mits je dagelijks open blijft praten. — [[0510 - Ray Dalio We’re Heading Into Very, Very Dark Times! America & The UK’s De]] `1:16:11`
 - Een bedrijf bouwen vanuit huis noemt hij onmogelijk; spontane gesprekken en ideeën ontstaan doordat het team samen op kantoor is. ⚠️ — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `12:21`
 - Tijdens COVID ontsloeg hij niemand; hij stelde dat de taak van de CEO is het bedrijf draaiend te houden en voor mensen te zorgen. Hij boekte wekelijkse FaceTime-calls en bood hulp aan met boodschappen en zorg. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `24:15`
 - Hij verwerpt de slogan 'wij zijn een familie' als transactioneel praatje, maar behandelt wie loyaal is als familie en kiest nooit geld boven mensen. Loyaliteit werkt twee kanten op. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `25:18`
@@ -212,4 +221,4 @@ afleveringen: 31
 - **Waarden in de organisatie inbedden**: Formuleer de waarden en concrete gedragingen (liefst onderzocht op prestatie) → Neem ze op in aanname en prestatiebeoordeling → Gebruik ze bij promotie → Wees consequent: wie er niet naar leeft krijgt het advies dat het bedrijf niet past, ook bij een superster — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]] `1:01:56`
 
 ## Verwant
-[[Leadership]], [[Work-life balance]], [[Entrepreneurship]], [[Hiring]], [[Parenting]], [[Remote work]], [[Resilience]], [[Product-market fit]], [[Happiness]], [[Loneliness]], [[Career]], [[Relationships]], [[Self-awareness]], [[Focus]], [[Gratitude]]
+[[Leadership]], [[Work-life balance]], [[Hiring]], [[Entrepreneurship]], [[Parenting]], [[Remote work]], [[Resilience]], [[Product-market fit]], [[Loneliness]], [[Happiness]], [[Career]], [[Relationships]], [[Self-awareness]], [[Focus]], [[Gratitude]]

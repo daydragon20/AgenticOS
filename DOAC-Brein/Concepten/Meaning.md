@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 30
+afleveringen: 33
 ---
 # Meaning
 
-*Komt voor in 30 aflevering(en).*
+*Komt voor in 33 aflevering(en).*
 
 ## Hoe gasten het zien
 - Uitdaging en zin beschermen tegen verslaving, aldus Steven's voorbeeld van het rattenonderzoek. — [[0075 - Ant Middleton Opens Up About His Personal Demons, Being Cancelled & His S]]
@@ -27,6 +27,7 @@ afleveringen: 30
 - Komt voort uit nastreven van het hoogste goed en vrijwillige opoffering, niet uit genot; mensen zijn gebouwd voor maximale uitdaging. — [[0428 - Jordan B Peterson You Need To Listen To Your Wife! We've Built A Lonely &]]
 - Niet het geld maar de herinnering aan wat je aankon is wat op je sterfbed telt. — [[0468 - Chris Eubank Jr I Was Paid $ For The Fight! The Night Before, My Dad Fina]]
 - Mensen hebben iets nodig om naar te streven; overvloed zonder strijd kan een crisis van zingeving geven. — [[0469 - AI AGENTS EMERGENCY DEBATE These Jobs Won't Exist In 24 Months! Containme]]
+- Tyson zoekt geen betekenis maar maakt die, zodat hij die zelf kan sturen. — [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]]
 
 ## Advies
 - **Oefen met uitgestelde beloning bij werk dat ertoe doet en trek je energie weg van scrollen.** — Diepe verbinding en betekenis komen uit werk waar je jaren in steekt; sociale media atrofiëren dat vermogen. — [[0082 - Johann Hari - Everything You Think You Know About Meaning & Happiness Is]] `1:33:41`
@@ -58,6 +59,10 @@ afleveringen: 30
 - **Definieer wat je écht wilt voelen en los dat op met of zonder geld.** — Ongeluk ontstaat als je visie en je huidige staat niet bij elkaar komen. — [[0401 - The Investing & Crypto Expert We Only Have 6 Years Until Everything Chang]] `2:04:53`
 - **Richt je op wat nu en op lange termijn het hoogste is.** — Dat is de kern van de Bergrede en combineert plezier met een langetermijnvisie. — [[0428 - Jordan B Peterson You Need To Listen To Your Wife! We've Built A Lonely &]] `1:19:26`
 - **Begin met betrokken zijn en maak het beste van dit moment.** — Elke voorouder zou ruilen om nu te leven. — [[0469 - AI AGENTS EMERGENCY DEBATE These Jobs Won't Exist In 24 Months! Containme]] `2:25:41`
+- **Bouw een leven dat niet afhangt van werk als identiteit.** — Werk als levensdoel noemt hij een capitalistische leugen. — [[0499 - Ex-Google Exec (Mo Gawdat) on AI The Next 15 Years Will Be Hell Before We]] `01:26:36`
+- **Zoek een onsterfelijke uitdaging die zin geeft.** — Het geeft betekenis naast wat je dagelijks doet en helpt in tijden van misère. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `01:21:21`
+- **Gebruik sterfelijkheid als bron van focus: kies wat je wilt bijdragen voordat je tijd op is.** — Het eindige leven geeft urgentie en betekenis. — [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]] `04:06`
+- **Maak zelf betekenis in plaats van ernaar te zoeken.** — Betekenis zoeken laat je machteloos over je lot, creëren houdt controle bij jou. — [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]] `41:15`
 - **Als je het geloof van je jeugd hebt verlaten, onderzoek wie je het meest bewondert en waarom.** — Zo zag Vance dat zijn prestatiedrang hem niet beter had gemaakt en dat christelijke ideeën warmer en waarder waren. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `1:26:25`
 
 ## Inzichten
@@ -173,6 +178,10 @@ afleveringen: 30
 - Overvloed kan geboortecijfers verder drukken en relaties vervangen omdat een AI-partner geen strijd vraagt; de eenzaamheidsepidemie bestond al maar kan verergeren. — [[0469 - AI AGENTS EMERGENCY DEBATE These Jobs Won't Exist In 24 Months! Containme]] `1:14:24`
 - De 'house cat'-analogie: mensen kunnen leven als huisdieren van een superintelligentie; Weinstein vindt dat mensen zo'n afhankelijkheid al deels hebben (elektriciteit) maar dat het tempo van verandering het probleem is. — [[0469 - AI AGENTS EMERGENCY DEBATE These Jobs Won't Exist In 24 Months! Containme]] `1:38:25`
 - Virtuele werelden die alles simuleren kunnen mensen laten opgaan in oneindig plezier; een mogelijke verklaring voor de Fermi-paradox. — [[0469 - AI AGENTS EMERGENCY DEBATE These Jobs Won't Exist In 24 Months! Containme]] `2:17:44`
+- Gawdat noemt zichzelf zeer religieus maar volgt de 'fruitsalade': hij houdt de mooie elementen van elke religie en gelooft in een ontwerper buiten ruimtetijd; verbondenheid met iets groters maakt het leven rijker. — [[0499 - Ex-Google Exec (Mo Gawdat) on AI The Next 15 Years Will Be Hell Before We]] `02:25:03`
+- Dat we doodgaan geeft het leven focus en haast. Wie eeuwig zou leven heeft geen reden om iets nu te doen, dus het leven zou wiskundig betekenisloos worden. — [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]] `03:34`
+- Betekenis zoeken maakt je machteloos over je lot omdat het wacht op ontdekking; Tyson maakt betekenis door elke dag iets te leren, lijden van iemand te verlichten en kennis in wijsheid om te zetten. — [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]] `41:15`
+- Betekenis is persoonlijk; hij zoekt niet maar creëert betekenis omdat hij die kan sturen, en houdt van goochelen omdat het hem herinnert dat hij nog voor de gek gehouden kan worden. — [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]] `1:33:01`
 - Zijn weg naar het geloof: als jonge man op Yale won hij elke competitie maar was hij niet gelukkig of een goede vriend, en zag hij dat de mensen die hij bewonderde christenen waren wier geloof tot goedheid en karakter leidde. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `1:25:25`
 - Zijn geloof van tiener nam geen wortel omdat hij niet zag waarom het ertoe deed; het was iets op de achtergrond. De terugkeer begon intellectueel en werd emotioneel en gepraktiseerd, tot aan de doop. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `1:27:28`
 - Hij gelooft dat onverklaarbare, mystieke ervaringen bestaan en dat een puur hyper-rationeel wereldbeeld onvolledig is; ook over buitenaards leven zegt hij 'ik weet het niet' en vindt het gelooflijk. ⚠️ — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `1:44:06`
@@ -182,4 +191,4 @@ afleveringen: 30
 - **Twee zingevingsvragen**: Beantwoord: waarom leef je (wie schiep je of wat moet je op aarde doen)? → Beantwoord: waarvoor ben je bereid vandaag te sterven? → Als je geen antwoord hebt: zie het als begin van de zoektocht. — [[0317 - No. 1 Happiness Expert If Your Friends Get Divorced So Will You! Single F]] `39:19`
 
 ## Verwant
-[[Happiness]], [[Addiction]], [[Social media]], [[Gratitude]], [[Relationships]], [[Parenting]], [[Authenticity]], [[Communication]], [[Leadership]], [[Entrepreneurship]], [[Ego]], [[Trauma]], [[Depression]], [[Resilience]], [[Anxiety]]
+[[Happiness]], [[Social media]], [[Gratitude]], [[Parenting]], [[Addiction]], [[Communication]], [[Relationships]], [[Leadership]], [[Grief]], [[Artificial intelligence]], [[Authenticity]], [[Self-awareness]], [[Resilience]], [[Creativity]], [[Depression]]

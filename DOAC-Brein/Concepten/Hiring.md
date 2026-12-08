@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 39
+afleveringen: 43
 ---
 # Hiring
 
-*Komt voor in 39 aflevering(en).*
+*Komt voor in 43 aflevering(en).*
 
 ## Hoe gasten het zien
 - Senior aanwerving duurt 12-18 maanden vanaf het moment dat je een gat ziet, waardoor een snelgroeiend bedrijf achter de feiten aan loopt. — [[0086 - Monzo CEO On Death Threats, Depression & Digital Banking Wars - Tom Blomf]]
@@ -29,6 +29,9 @@ afleveringen: 39
 - Aannemen is volgens Spiegel alles; kijk naar aanpassingsvermogen en nieuwsgierigheid, niet alleen naar ervaring. — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]]
 - Aannemen is Emma's belangrijkste taak (20-25 procent van haar tijd); cultuur is wie je aanneemt, ontslaat en promoveert. — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]]
 - Kandidaten eerst 4-6 maanden als hoogbetaalde contractor testen voordat je ze vast aanneemt. — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]]
+- Steven noemt aannemen van uitzonderlijke mensen en cultuur als grootste hefboom; Culture Test helpt rode vlaggen te vinden. — [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]]
+- Een dure topmanager aannemen op basis van cv kan een startup duizenden kosten als hij de kleine-bedrijfsmentaliteit mist. — [[0506 - Former CIA Spies The CIA Tried To Ban This Story! We're Leaving The US by]]
+- Een datagedreven functieprofiel maken van wat succesvolle mensen gemeen hebben en blijven evalueren na aanname. — [[0510 - Ray Dalio We’re Heading Into Very, Very Dark Times! America & The UK’s De]]
 - Hoge standaard voor talent; de hoogste in de afdeling stelt de maatstaf. — [[0599 - Why Are You Still Letting Fear Control Your Future]]
 - Cuban is slecht in aannemen omdat hij mensen wil redden; aannemen is cruciaal, langzaam aannemen en snel ontslaan. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]]
 
@@ -96,6 +99,11 @@ afleveringen: 39
 - **Verkoop je visie en strategie om topmensen aan te trekken.** — Goede mensen weten dat een founder alleen nergens komt. — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]] `01:28:34`
 - **Doe weinig dingen heel goed en huur experts in voor de rest.** — Niemand is overal goed in. — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]] `01:29:05`
 - **Test kandidaten eerst als contractor voor je ze aanneemt.** — Cv's laten niet zien hoe iemand beslissingen met gevolgen neemt. — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `29:52`
+- **Controleer cultuur voor je iemand aanneemt.** — Een slechte hire kan je bedrijf ruineren. — [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]] `02:16:44`
+- **Neem eigenaarschap terug als je bedrijf fouten laat zien.** — Niemand geeft zoveel om het bedrijf als de eigenaar; 16 maanden uitstel kostte $730.000. — [[0506 - Former CIA Spies The CIA Tried To Ban This Story! We're Leaving The US by]] `2:28:38`
+- **Systematiseer je aannamebeleid met data.** — Als je weet wat mensen zijn, weet je wat je van ze kunt verwachten. — [[0510 - Ray Dalio We’re Heading Into Very, Very Dark Times! America & The UK’s De]] `1:14:36`
+- **Geef een nieuwe medewerker ongeveer 18 maanden voor cultuurfit en 18 maanden tot 2 jaar voor sterktes en zwaktes.** — Dan kun je pas goed beslissen of iemand blijft. — [[0510 - Ray Dalio We’re Heading Into Very, Very Dark Times! America & The UK’s De]] `1:16:11`
+- **Vraag sollicitanten waarom ze de baan willen.** — Zelfgerichte kandidaten haken af als het zwaar wordt. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `1:31:03`
 - **Kijk bij het aannemen van beginners naar AI-vaardigheid.** — Een beginner met AI-proficiency is volgens Steven 5-10x productiever dan één zonder. — [[0584 - EMERGENCY DEBATE The Economy Is About To Collapse! The 2026 AI Crisis Nob]] `35:49`
 - **Stel bij werving de vraag hoe diep iemand in AI zit en zoek mensen met AI-vaardigheden.** — Priestley vindt het steeds moeilijker mensen met de juiste skills te vinden. — [[0587 - Death of the Middle Class Billionaire vs Entrepreneur DEBATE - Daniel Pri]] `1:15:09`
 - **Zoek drie mensen in plaats van een eenhoorn.** — Een kloon van jezelf bestaat niet. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `20:31`
@@ -232,6 +240,15 @@ afleveringen: 39
 - Hij neemt mensen eerst 4-6 maanden aan als contractor tegen hoger loon zonder opties en voordelen. Zo test hij of iemand echt kan uitvoeren in zijn team, en dat is beter dan afgaan op het cv. — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `29:52`
 - Het systeem lijkt op het Zwitserse leerlingstelsel, waar grote bedrijven jongeren van 14 jaar laten wennen en de winnaars selecteren voordat ze volledig aannemen. — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `31:24`
 - Hij zoekt geen workaholics maar eclectische mensen met andere interesses (woestijnmotorrijden, kunst): zij leveren creatieve oplossingen en presteren op jaarbasis beter dan 'robots'. ⚠️ — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `47:29`
+- Hiring is volgens Steven (met Richard Branson als voorbeeld) cruciaal: topmensen, cultuur en strategie leveren het grootste deel van rendement. — [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]] `02:14:38`
+- De eerste executive-hire kostte Andrew ongeveer $730.000 in 16 maanden; hij bleef fouten wegverklaren ('dit is schalen') tot het bedrijf op nul stond, en nam daarna het bedrijf terug en werd in drie maanden weer winstgevend. — [[0506 - Former CIA Spies The CIA Tried To Ban This Story! We're Leaving The US by]] `2:28:05`
+- De mentaliteit die werkt in een groot bedrijf is niet die van een high-growth startup waar je penny-pinching bent; een indrukwekkend cv bewijst niets. — [[0506 - Former CIA Spies The CIA Tried To Ban This Story! We're Leaving The US by]] `2:30:41`
+- Kapitaalmarkten zijn belangrijk omdat ze talentvolle mensen identificeren en financieren. Het enabelen van geweldige mensen is krachtiger dan geld zelf; bedrijven als Nvidia komen uit zulke mensen die zijn gesteund. — [[0510 - Ray Dalio We’re Heading Into Very, Very Dark Times! America & The UK’s De]] `12:25`
+- Omring jezelf met de beste mensen, met goed karakter en goede capaciteiten, in plaats van de baan die het meest betaalt. In het begin van je leven is leren belangrijker dan verdienen; aan het eind draait het om de overdracht van welzijn en vermogen. — [[0510 - Ray Dalio We’re Heading Into Very, Very Dark Times! America & The UK’s De]] `35:23`
+- Je hersenen hebben een capaciteitslimiet, dus je moet jezelf leveragen via anderen: de besten kiezen en ze orkestreren als een symfonie. Het gaat om meer uit een minuut halen, niet harder werken. Hij had 30 directe rapporten en sprak ze elk ongeveer een uur per twee weken. — [[0510 - Ray Dalio We’re Heading Into Very, Very Dark Times! America & The UK’s De]] `1:05:18`
+- Dalio systematiseerde aanname: hij maakte een datagedreven functiespecificatie van wat succesvolle mensen gemeen hebben, liet teams werven, en bleef evalueren met de vraag of hij ze nog zou aannemen. — [[0510 - Ray Dalio We’re Heading Into Very, Very Dark Times! America & The UK’s De]] `1:14:04`
+- Of iemand bij de cultuur past duurt ongeveer 18 maanden om te zien; sterktes en zwaktes leren kennen 18 maanden tot 2 jaar. Daarna kun je beslissen, mits je dagelijks open blijft praten. — [[0510 - Ray Dalio We’re Heading Into Very, Very Dark Times! America & The UK’s De]] `1:16:11`
+- Bij sollicitanten tellen mensen die naar de missie of taak toe willen, niet de 'ik wil leren' of 'ik wil mezelf testen' types; de zelfgerichte kandidaten haalden de opleiding van de Secret Service niet. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `1:31:03`
 - 'Ik kan niemand vertrouwen' is vaak ego: bedrijven bestaan voor klanten, niet voor onze emotionele behoefte om nodig te zijn; je kunt het in een tiende van de tijd leren overdragen. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `19:30`
 - Wie een kloon van zichzelf zoekt (eenhoorn) vindt niemand; zoek drie mensen die samen die rol dekken, zoals een neushoorn voor de hoorn, een paard en vuurvliegjes voor de glans. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `20:31`
 - Zijn eigen fout bij het inhuren: de lat lag niet hoog genoeg; de persoon met de hoogste standaard in een afdeling moet die afdeling leiden. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `22:35`
@@ -250,7 +267,8 @@ afleveringen: 39
 - **Een medewerker opleiden voor tien jaar**: Kies iemand die coachbaar en geobsedeerd is en een lange carrière ziet. → Besteed jarenlang uren per dag aan hem (voorbeeld Tyler: 5-6 uur per dag, ± 4 jaar). → Betaal steeds meer naarmate hij waardevoller wordt. → Laat hem het werk doen waar jij zelf maar 5% van je tijd aan kunt besteden. — [[0441 - MrBeast If You Want To Be Liked, Don't Help People! I Lost Tens Of Millio]] `25:00`
 - **Waarden in de organisatie inbedden**: Formuleer de waarden en concrete gedragingen (liefst onderzocht op prestatie) → Neem ze op in aanname en prestatiebeoordeling → Gebruik ze bij promotie → Wees consequent: wie er niet naar leeft krijgt het advies dat het bedrijf niet past, ook bij een superster — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]] `1:01:56`
 - **Nieuwe medewerker testen**: Geef een mandaat met kaders (bijvoorbeeld budget tot een miljoen) → Laat 4-6 maanden als hoogbetaalde contractor werken zonder opties en voordelen → Beoordeel binnen 90 dagen tot enkele maanden de passendheid → Neem de winnaars volledig aan — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `29:52`
+- **Datagedreven aannemen en evalueren**: Verzamel data over succesvolle mensen in de functie → Maak een functiespecificatie met attributen → Laat verantwoordelijke mensen werven → Blijf na aanname evalueren: zou ik ze nu nog aannemen? → Geef 18 maanden voor cultuurfit en 18 maanden tot 2 jaar voor sterktes en zwaktes — [[0510 - Ray Dalio We’re Heading Into Very, Very Dark Times! America & The UK’s De]] `1:14:36`
 - **Klantenproces voor het werven van personeel**: Applicatie-leadgen (sollicitatietekst) → Nurture (snel plannen, case studies, VSL van 13 minuten) → Interview als verkoop (interviewscript en role play) → Onboarding (30-60-90 plan) → Retentie en groei (loopbaanpad, vraag 'wat zou je hier voor altijd houden') — [[0599 - Why Are You Still Letting Fear Control Your Future]] `1:34:24`
 
 ## Verwant
-[[Leadership]], [[Work-life balance]], [[Entrepreneurship]], [[Resilience]], [[Parenting]], [[Company culture]], [[Focus]], [[Happiness]], [[Product-market fit]], [[Career]], [[Imposter syndrome]], [[Failure]], [[Authenticity]], [[Relationships]], [[Creativity]]
+[[Leadership]], [[Work-life balance]], [[Entrepreneurship]], [[Resilience]], [[Company culture]], [[Parenting]], [[Focus]], [[Happiness]], [[Career]], [[Product-market fit]], [[Imposter syndrome]], [[Authenticity]], [[Communication]], [[Artificial intelligence]], [[Failure]]

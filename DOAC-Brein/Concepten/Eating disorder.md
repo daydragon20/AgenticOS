@@ -40,4 +40,4 @@ afleveringen: 6
 - **Eetstoornis-pad**: Betrek therapeut en arts → Stabiliseer eerst de bloedsuiker met eiwit, vet en vezels → Gebruik een glucosemonitor om te sturen → Voeg pas daarna vasten toe als aanvulling — [[0256 - The Miracle Doctor EVERYONE should start Fasting right now! (NEW SCIENCE)]] `2:00:38`
 
 ## Verwant
-[[Resilience]], [[Authenticity]], [[Childhood trauma]], [[Exercise]], [[Depression]], [[Control]], [[Self-worth]], [[Therapy]], [[Parenting]], [[Gratitude]], [[Addiction]], [[Hedonic adaptation]], [[Social media]], [[Identity]], [[Gut health]]
+[[Resilience]], [[Depression]], [[Childhood trauma]], [[Authenticity]], [[Exercise]], [[Control]], [[Parenting]], [[Self-worth]], [[Therapy]], [[Hedonic adaptation]], [[Gratitude]], [[Social media]], [[Identity]], [[Addiction]], [[Dopamine]]

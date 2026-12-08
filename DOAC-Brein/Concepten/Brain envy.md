@@ -16,4 +16,4 @@ afleveringen: 1
 - Een gezond brein vergt drie stappen: erom geven (brain envy), vermijden wat schaadt, en gezonde gewoonten doen. Zijn eigen scan (door voetbal, hersenvliesontsteking en slechte gewoonten) maakte hem verliefd op zijn brein. — [[0236 - Doctor & Therapist To The Worlds Superstars Justin Bieber, Miley Cyrus &]] `20:19`
 
 ## Verwant
-[[Delayed gratification]], [[Vitamin D]], [[Cerebellum]], [[Tiny habits]], [[ACE score]], [[Forgiveness]], [[Progesterone]], [[Myelination]], [[Conscientiousness]], [[Hormone disruptors]], [[ANTs]], [[Intermittent fasting]], [[Brain health]], [[Brain types]], [[Four circles]]
+[[Dopamine]], [[EMDR]], [[Conscientiousness]], [[Neuroplasticity]], [[Four circles]], [[Myelination]], [[Brain health]], [[Forgiveness]], [[Tiny habits]], [[Vitamin D]], [[Anterior cingulate gyrus]], [[ANTs]], [[ACE score]], [[Mild traumatic brain injury]], [[Adenosine]]

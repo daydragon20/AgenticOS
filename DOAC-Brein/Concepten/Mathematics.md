@@ -16,4 +16,4 @@ afleveringen: 2
 - AI verbetert eerst in wat het makkelijkst te controleren is (wiskunde), dan informatica, dan AI-onderzoek zelf. Wie een decennium AI-onderzoek in een maand doet, krijgt een snelle terugkoppeling. — [[0637 - He Turned Down $200 Million To Warn You They Hid The 60-Page AI Report!]] `12:10`
 
 ## Verwant
-[[Reductionism]], [[Atheism]], [[Meaning of life]], [[Totalitarianism]], [[Grace]], [[Hell]], [[Resurrection]], [[Forgiveness]], [[Narrow AI]], [[Transhumanism]], [[Religion]], [[Agnosticism]], [[Trauma & rouw]], [[Consciousness]], [[Artificial general intelligence]]
+[[Job displacement]], [[Technologie & AI]], [[Creativity]], [[Image of God]], [[Brain hemispheres]], [[Evidence-based trust]], [[Grace]], [[Forgiveness]], [[Transhumanism]], [[Moral law]], [[Trauma & rouw]], [[Narrow AI]], [[Resurrection]], [[Reductionism]], [[Atheism]]

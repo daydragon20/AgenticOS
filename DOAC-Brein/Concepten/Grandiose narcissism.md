@@ -15,4 +15,4 @@ afleveringen: 2
 - Er zijn twee soorten narcisme: grandioos (reageert met woede op falen in prestatie) en kwetsbaar (reageert met woede op sociale afwijzing of kritiek, heeft constante bevestiging nodig). Beide eisen en buiten anderen om hun gelijk te halen; louter onzekerheid is geen narcisme. — [[0613 - Can You Spot A Psychopath In 5 Seconds The Science Of Dark Personalities]] `26:29`
 
 ## Verwant
-[[Psychopathy]], [[Dark tetrad]], [[Gaslighting]], [[Parenting]], [[Vulnerable narcissism]], [[Narcissism]], [[Boundaries]], [[Leadership]], [[Euphoric recall]], [[Communal narcissism]], [[Authenticity]], [[Privilege and entitlement]], [[Narcissistic supply]], [[Empathy]], [[Therapy]]
+[[Psychopathy]], [[Leadership]], [[Boundaries]], [[Narcissism]], [[Gaslighting]], [[Parenting]], [[Dark tetrad]], [[Vulnerable narcissism]], [[Social support]], [[Manipulation]], [[Projection]], [[Narcissistic personality disorder]], [[Trauma]], [[Career]], [[Malignant narcissism]]

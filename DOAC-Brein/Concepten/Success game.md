@@ -14,4 +14,4 @@ afleveringen: 1
 - Banden met agressie zijn de dominantiespelletjes, competentie de successpelletjes en moraal de deugdspelletjes; geen enkel spel is puur. — [[0167 - The More Successful You Are The Longer You’ll Live Will Storr]] `57:21`
 
 ## Verwant
-[[Status]], [[Status game]], [[Mental health]], [[Addiction]], [[Inner critic]], [[Storytelling]], [[Copy flatter conform]], [[Male suicide]], [[Neoliberalism]], [[Communication]], [[Individualism]], [[Hero's journey]], [[Virtue game]], [[Trauma]], [[Parenting]]
+[[Neoliberalism]], [[Storytelling]], [[Creativity]], [[Status game]], [[Trauma]], [[Career]], [[Social connection]], [[Personality]], [[Self-acceptance]], [[Self-esteem]], [[Leadership]], [[Rivalry]], [[Spirituality]], [[Environment design]], [[Loneliness]]

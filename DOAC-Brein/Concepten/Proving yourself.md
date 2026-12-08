@@ -15,4 +15,4 @@ afleveringen: 1
 - De machtigen in haar jeugd waren mannen die geld, macht en invloed begrepen; ze streefde die dingen na (Forbes-lijst, eigen show) omdat haar vader en ooms daar oog voor hadden. — [[0136 - Lilly Singh My Deepest Insecurities Led To My Greatest Achievements]] `05:40`
 
 ## Verwant
-[[Relevance]], [[Labels]], [[Authenticity]], [[Commitment]], [[Compromise]], [[Enoughness]], [[Nervous system]], [[Empathy]], [[Forgiveness]], [[Cancel culture]], [[Identity]], [[Meditation]], [[Foundation]], [[Self-love]], [[Disruption]]
+[[Nervous system]], [[Breathwork]], [[Friendship]], [[Obsessive personality]], [[Purpose]], [[Chip on the shoulder]], [[Relationship]], [[Enoughness]], [[Authenticity]], [[Forgiveness]], [[Meditation]], [[Disruption]], [[Foundation]], [[Criticism]], [[Anxiety]]

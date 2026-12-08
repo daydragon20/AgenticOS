@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 6
+afleveringen: 7
 ---
 # Added sugar
 
-*Komt voor in 6 aflevering(en).*
+*Komt voor in 7 aflevering(en).*
 
 ## Hoe gasten het zien
 - Suiker die niet in vezels zit (siropen, poeders, sap); houden op maximaal 5 procent van de energie. — [[0218 - The Weight Loss Scientist You've Been LIED To About Calories, Dieting & L]]
@@ -13,6 +13,7 @@ afleveringen: 6
 - Door de industrie toegevoegde suiker (262 namen), aanwezig in 73% van de supermarktproducten. — [[0351 - The Glucose Expert The Only Proven Way To Lose Weight Fast! Health Expert]]
 - Toegevoegde of vrije suikers (ook sap, honing, siropen); volgens hem geen voedingsbehoefte, WHO-maximum 6 theelepels. — [[0370 - The Doctor That Got Banned For Speaking Out “We've Been Lied To About Med]]
 - Toegevoegde suiker houdt bloedsuiker hoog en put het insulinesysteem uit; fruit is geen probleem. — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]]
+- Problematisch door micronutrientendilutie en het zitten in hyperpalatabele, bewerkte voeding. — [[0505 - Fat Burning Expert The Real Reason You Can’t Lose Weight! PCOS, Menopause]]
 
 ## Advies
 - **Richt je op drie getallen in plaats van op calorieen: ongeveer 16 procent van je energie uit eiwit, 30 gram vezels per dag en maximaal 5 procent toegevoegde suiker.** — Dit zijn de factoren die verzadiging en gezondheid bepalen en maken afvallen duurzamer. — [[0218 - The Weight Loss Scientist You've Been LIED To About Calories, Dieting & L]] `1:32:29`
@@ -29,6 +30,8 @@ afleveringen: 6
 - **Verwijder suiker en vermijd 'gezond' op het etiket te geloven.** — Fabrikanten gebruiken misleidende claims; voorbeeld: Kelloggs raisin bran met rozijnen in suikeroplossing. — [[0351 - The Glucose Expert The Only Proven Way To Lose Weight Fast! Health Expert]] `48:31`
 - **Beperk toegevoegde suiker tot maximaal zes theelepels per dag, liefst nul.** — Er is geen voedingsbehoefte aan toegevoegde suiker; snelle glucosepieken geven chronisch hoge insuline en honger. — [[0370 - The Doctor That Got Banned For Speaking Out “We've Been Lied To About Med]] `1:32:49`
 - **Beperk zout, toegevoegde suiker en alcohol, en eet bewerkte vleeswaren hooguit af en toe.** — Deze nemen je verdediging naar beneden. — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]] `17:43`
+- **Eet gewoon vers fruit en let op de glycemische lading, niet op de GI.** — Het verbetert gewicht en bloedsuiker en vermindert ziektes. — [[0505 - Fat Burning Expert The Real Reason You Can’t Lose Weight! PCOS, Menopause]] `1:52:15`
+- **Houd toegevoegde suiker onder ongeveer 10% van je calorieen en gebruik een discretionaire marge van 10-20%.** — Voorkomt micronutrientendilutie zonder obsessie. — [[0505 - Fat Burning Expert The Real Reason You Can’t Lose Weight! PCOS, Menopause]] `1:57:27`
 
 ## Inzichten
 - Sinaasappel- en appelsap hebben ongeveer dezelfde suikerconcentratie (circa 12 procent) als cola. De hele sinaasappel is anders: je kauwt, de vezel vertraagt opname en je voelt je voller, terwijl sap de suiker meteen in het bloed brengt. — [[0218 - The Weight Loss Scientist You've Been LIED To About Calories, Dieting & L]] `1:16:51`
@@ -47,10 +50,13 @@ afleveringen: 6
 - Ongeveer 70% van de producten in Amerikaanse supermarkten heeft toegevoegde suiker, ook in schijnbaar gezonde producten zoals magere yoghurt, omdat suiker smaak en consumptie verhoogt. — [[0370 - The Doctor That Got Banned For Speaking Out “We've Been Lied To About Med]] `1:35:29`
 - Belastingen op sigaretten verlaagden het rokersaandeel in het VK van 50% (1970) naar ongeveer 17%; hij ziet daarin een model voor suiker- en ultrabewerkt-voedselbeleid. — [[0370 - The Doctor That Got Banned For Speaking Out “We've Been Lied To About Med]] `1:37:02`
 - Een aanhoudend hoge bloedsuiker door toegevoegde suiker en ultraverwerkt eten put het insulinesysteem uit; fruit is geen probleem. Li gebruikt liever de termen 'glucosepieken' niet: een gezond lichaam heeft zachte golven. — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]] `19:39`
+- Fruit verbetert glycemische controle, gewicht, lichaamssamenstelling en beschermt tegen cardiometabole ziekten en kanker; de langstlevende bevolkingen mijden het niet. Hoge GI-fruit zoals watermeloen heeft een lage glycemische lading. — [[0505 - Fat Burning Expert The Real Reason You Can’t Lose Weight! PCOS, Menopause]] `1:52:15`
+- Toegevoegde suiker is problematisch door micronutrientendilutie en omdat het zit in hyperpalatabele, bewerkte desserts en snacks; op zichzelf is het niet inherent kwaadaardig. — [[0505 - Fat Burning Expert The Real Reason You Can’t Lose Weight! PCOS, Menopause]] `1:55:55`
+- Aragon raadt maximaal ongeveer 10% van de calorieen uit toegevoegde suiker aan; dit past binnen een discretionaire marge van 10-20% van de calorieen (10% bij calorie-overschot). De WHO adviseert 5%, wat hij onrealistisch noemt. — [[0505 - Fat Burning Expert The Real Reason You Can’t Lose Weight! PCOS, Menopause]] `1:57:27`
 
 ## Protocollen
 - **Drie getallen voor duurzaam afvallen**: Houd ongeveer 16 procent van je dagelijkse energie uit eiwit (bonen, tofu, vlees, wat dan ook) → Eet zo veel mogelijk vezels, mik op 30 gram per dag (nu gemiddeld circa 15 gram) → Beperk toegevoegde suiker tot hooguit 5 procent van je energie, inclusief siropen en agavenectar → Pas dit toe op elk dieet naar keuze — [[0218 - The Weight Loss Scientist You've Been LIED To About Calories, Dieting & L]] `1:32:29`
 - **Drie voedingsgetallen (Yeo)**: 16% van de energie uit eiwit → 30 gram vezels per dag → Toegevoegde suikers maximaal 5% van de energie → Toepasbaar op elk dieet — [[0310 - The Top 7 Belly Fat Burning Hacks For 2024 That Are PROVEN To Work!]] `06:15`
 
 ## Verwant
-[[Sleep]], [[Cortisol]], [[Ultra-processed food]], [[Fiber]], [[Intermittent fasting]], [[Protein]], [[Mediterranean diet]], [[Visceral fat]], [[Insulin resistance]], [[Dopamine]], [[Muscle mass]], [[Calorie]], [[Leptin]], [[Satiety]], [[Resistance training]]
+[[Protein]], [[Intermittent fasting]], [[Visceral fat]], [[Insulin resistance]], [[Ultra-processed food]], [[Cortisol]], [[Sleep]], [[Resistance training]], [[Ketogenic diet]], [[Fiber]], [[Dopamine]], [[Mediterranean diet]], [[Artificial sweeteners]], [[Muscle mass]], [[Leptin]]

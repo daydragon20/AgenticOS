@@ -21,4 +21,4 @@ afleveringen: 1
 - Een brede maat is niet hetzelfde als brede teenruimte; de breedte moet doorlopen tot waar de tenen zitten. — [[0476 - Your Toes Can Predict If You'll Die Early And Heres's How To Fix Your Pla]] `55:04`
 
 ## Verwant
-[[Overstriding]], [[Fall prevention]], [[Orthotics]], [[Walking]], [[Soleus]], [[Hallux rigidus]], [[Plyometrics]], [[Bunion]], [[Proprioception]], [[Micro walk]], [[Depression]], [[Kinetic chain]], [[Zero drop]], [[Cushioning]], [[Gait]]
+[[Step count]], [[Micro walk]], [[Depression]], [[Zero drop]], [[Soleus]], [[Cushioning]], [[Progressive overload]], [[Proprioception]], [[Orthotics]], [[Foot strength]], [[Hallux rigidus]], [[Morton's neuroma]], [[Walking]], [[Plyometrics]], [[Dementia]]

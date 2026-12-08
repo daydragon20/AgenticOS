@@ -42,4 +42,4 @@ afleveringen: 3
 - **Spectors ideale dag eten**: Alleen zwarte koffie tot 11:00. → Rond 11:00 volvette yoghurt met diversiteitspot en bessen of appel. → Lunch: salade met bonen of linzen, kaas, olijfolie en balsamico plus zuurkool. → Fruit na de lunch (peer, appel, kiwi, bessen). → Vermijd snacks 's avonds laat. — [[0287 - The Food Doctor Extra Protein Is Making You Fatter! The 6 Food Lies Every]] `55:06`
 
 ## Verwant
-[[Gut microbiome]], [[Ultra-processed food]], [[Fermented food]], [[Coffee]], [[Circadian rhythm]], [[Gut-brain axis]], [[Calorie counting]], [[Probiotics]], [[Artificial sweetener]], [[Personalized nutrition]], [[Fiber]], [[Alcohol]], [[Sugar]], [[Gluten intolerance]], [[Olive oil]]
+[[Gut microbiome]], [[Ultra-processed food]], [[Fermented food]], [[Probiotics]], [[Calorie counting]], [[Artificial sweetener]], [[Personalized nutrition]], [[Coffee]], [[Circadian rhythm]], [[Gut-brain axis]], [[Alcohol]], [[Fiber]], [[Depression]], [[Food industry lobbying]], [[Blastocystis]]

@@ -58,4 +58,4 @@ afleveringen: 8
 - **Crisisprincipes**: Handel beslissend en snel. → Houd rekening met alle stakeholders. → Denk aan hoe je herinnerd wilt worden. → Bewaar cash. → Richt je op winnen in de volgende cyclus. → Behandel de crisis als kans en houd je optimisme gebaseerd op feiten. — [[0288 - Airbnb CEO “IT WAS SO DARK WE NEARLY DIED!”. I Was Lonely, Deeply Sad & W]] `1:09:44`
 
 ## Verwant
-[[Forgiveness]], [[Leadership]], [[Mental health]], [[Parenting]], [[Purpose]], [[Communication]], [[Anxiety]], [[Grief]], [[Resilience]], [[Marketing]], [[Entrepreneurship]], [[Competition]], [[Relationships]], [[Product-market fit]], [[Accountability]]
+[[Leadership]], [[Forgiveness]], [[Purpose]], [[Parenting]], [[Mental health]], [[Marketing]], [[Anxiety]], [[Grief]], [[Communication]], [[Resilience]], [[Competition]], [[Entrepreneurship]], [[Apology]], [[Delegation]], [[Product-market fit]]

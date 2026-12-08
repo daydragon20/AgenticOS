@@ -17,4 +17,4 @@ afleveringen: 2
 - Masad: bereid je niet voor op de AGI-singulariteit maar op de waarschijnlijker wereld met enorme technologische kracht waarin mensen nog tellen; Weinstein: voorbereiden op onvoorspelbaar heeft geen zin, je kunt alleen vaardigheden upgraden en opletten. — [[0469 - AI AGENTS EMERGENCY DEBATE These Jobs Won't Exist In 24 Months! Containme]] `37:31`
 
 ## Verwant
-[[AGI]], [[Universal basic income]], [[Job displacement]], [[Human connection]], [[Hope]], [[Social media]], [[Abundance mindset]], [[Ethics]], [[Detachment]], [[Control problem]], [[Parenting]], [[Artificial intelligence]], [[Emergency]], [[Creativity]], [[Cybersecurity]]
+[[Job displacement]], [[Universal basic income]], [[AGI]], [[Detachment]], [[Creativity]], [[Prisoner's dilemma]], [[Climate change]], [[Hope]], [[Loneliness]], [[Cybersecurity]], [[Emergency]], [[Parenting]], [[Social media]], [[Abundance mindset]], [[Control problem]]

@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 2
+afleveringen: 3
 ---
 # Traumatic brain injury
 
-*Komt voor in 2 aflevering(en).*
+*Komt voor in 3 aflevering(en).*
 
 ## Hoe gasten het zien
 - Frontale hersenletsel door de crash gaf hem geheugenproblemen, woede, keuzestress en emotionele ontregeling. — [[0221 - Richard Hammond The heartbreaking conversation that I am STILL avoiding!]]
@@ -24,6 +24,7 @@ afleveringen: 2
 - Woede is een groot probleem bij herstel van hersenletsel; mensen met verworven hersenletsel uit verschillende oorzaken beschrijven opvallend gelijke verwarring en zwakte. — [[0221 - Richard Hammond The heartbreaking conversation that I am STILL avoiding!]] `1:07:19`
 - Een brein is zacht als boter in een harde schedel met scherpe randen; twee of drie klappen (ook voetbal) kunnen de rest van je leven beïnvloeden en niemand kijkt ernaar. Als je bij duizend psychiaters komt met focus- en woedeklachten, kijken er twee naar je brein. — [[0294 - The ADHD Doctor “I’ve Scanned 250,000 Brains” You (Steven Bartlett) Have]] `09:33`
 - Amen deed een grote NFL-studie naar hersenletsel; 80% van de spelers verbeterde met behandeling. ⚠️ — [[0294 - The ADHD Doctor “I’ve Scanned 250,000 Brains” You (Steven Bartlett) Have]] `28:52`
+- Voor APOE4-dragers is er volgens Patrick geen veilige hoeveelheid alcohol met het oog op dementie. Ook hoofdletsel (voetbal, MMA, boxen) is riskant omdat dragers hersenschade slechter herstellen; het risico kan tot 10x oplopen. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `52:21`
 
 ## Verwant
-[[Loneliness]], [[Mind-body connection]], [[Authenticity]], [[Health anxiety]], [[Survivor guilt]], [[Driven versus dragged]], [[Procrastination]], [[Validation seeking]], [[Masking]], [[Regret]], [[Imposter syndrome]], [[Parenting]], [[Mortality]], [[Work addiction]], [[Compensation]]
+[[Loneliness]], [[Mortality]], [[Alcohol]], [[Depression]], [[Vitamin D]], [[Inflammation]], [[Sauna]], [[Glymphatic system]], [[Omega-3]], [[Post-traumatic amnesia]], [[Purpose]], [[Luck]], [[Technology and brain]], [[Career]], [[Compensation]]

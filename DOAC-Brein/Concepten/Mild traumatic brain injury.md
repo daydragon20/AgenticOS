@@ -17,4 +17,4 @@ afleveringen: 1
 - Hoofdletsel, ook een val met 15 minuten bewusteloosheid of hoofdbonken, kan frontaalkwabben beschadigen en ADD-achtige gedragingen veroorzaken. — [[0236 - Doctor & Therapist To The Worlds Superstars Justin Bieber, Miley Cyrus &]] `50:09`
 
 ## Verwant
-[[Delayed gratification]], [[Vitamin D]], [[Cerebellum]], [[Tiny habits]], [[ACE score]], [[Forgiveness]], [[Progesterone]], [[Myelination]], [[Conscientiousness]], [[Hormone disruptors]], [[ANTs]], [[Intermittent fasting]], [[Brain health]], [[Brain types]], [[Four circles]]
+[[Dopamine]], [[EMDR]], [[Conscientiousness]], [[Neuroplasticity]], [[Four circles]], [[Myelination]], [[Brain health]], [[Forgiveness]], [[Tiny habits]], [[Vitamin D]], [[Anterior cingulate gyrus]], [[ANTs]], [[ACE score]], [[Adenosine]], [[Brain types]]

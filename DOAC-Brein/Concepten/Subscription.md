@@ -20,4 +20,4 @@ afleveringen: 1
 - **Een bedrijf terugbrengen op koers (Strava 2019)**: Wees eerlijk dat er een leiderswissel nodig is en neem de leiding. → Spreek op dag twee voor het team een plan uit: de atleet als enige klant. → Bouw de beste abonnementsdienst waarvoor de atleet wil betalen. → Neem moeilijke ontslagen voor het overleven van het bedrijf en herbouw vertrouwen met zorgvuldige communicatie. → Verschuif daarna de focus van geloof naar begrip van het potentieel. — [[0148 - Strava Founder How I Motivated 100 Million People To Stay Active Michael]] `01:10:32`
 
 ## Verwant
-[[Consistency]], [[Hybrid work]], [[Relationships]], [[Storytelling]], [[Product-market fit]], [[Silicon Valley exit]], [[Remote work]], [[Identity]], [[Entrepreneurship]], [[Layoffs]], [[Community]], [[Fulfillment]], [[Belonging]], [[Long-term thinking]], [[Work-life balance]]
+[[Gamification]], [[Storytelling]], [[Remote work]], [[Company culture]], [[Meaning]], [[Layoffs]], [[Friction]], [[Leadership]], [[Hybrid work]], [[Work-life balance]], [[Long-term thinking]], [[Fulfillment]], [[Consistency]], [[Grief]], [[Identity]]

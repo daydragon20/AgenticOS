@@ -13,4 +13,4 @@ afleveringen: 1
 - Topsporters als lokkertje werken niet zo goed als verhalen van gewone mensen die hun leven veranderen; daarom legt Strava meer nadruk op persoonlijke verhalen over tijd en doelen. — [[0148 - Strava Founder How I Motivated 100 Million People To Stay Active Michael]] `31:13`
 
 ## Verwant
-[[Subscription]], [[Consistency]], [[Hybrid work]], [[Relationships]], [[Storytelling]], [[Product-market fit]], [[Silicon Valley exit]], [[Remote work]], [[Identity]], [[Entrepreneurship]], [[Layoffs]], [[Community]], [[Fulfillment]], [[Belonging]], [[Long-term thinking]]
+[[Storytelling]], [[Remote work]], [[Company culture]], [[Meaning]], [[Layoffs]], [[Friction]], [[Leadership]], [[Subscription]], [[Hybrid work]], [[Work-life balance]], [[Long-term thinking]], [[Fulfillment]], [[Consistency]], [[Grief]], [[Identity]]

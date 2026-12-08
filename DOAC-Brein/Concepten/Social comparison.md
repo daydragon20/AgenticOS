@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 19
+afleveringen: 20
 ---
 # Social comparison
 
-*Komt voor in 19 aflevering(en).*
+*Komt voor in 20 aflevering(en).*
 
 ## Hoe gasten het zien
 - Jaloezie ontstaat via vergelijking, wat aangeboren is; Instagram is een vergelijkingsmachine. — [[0060 - Lessons From 50 Of The Worlds Greatest Minds with Jake Humphrey]]
@@ -24,6 +24,7 @@ afleveringen: 19
 - Mensen vergelijken hun relatie met geromantiseerde of op sociale media geshowde relaties, wat tot onrealistische verwachtingen leidt. — [[0352 - The Divorce Expert 86% of People Who Divorce Remarry! Why Sex Is Causing]]
 - Vergelijken van je relatie en leven met geënsceneerde sociale-mediabeelden maakt je ongelukkig met jezelf en je partner. — [[0398 - The Divorce Expert Slippage Is Tearing Marriages Apart! If Kids Are Your]]
 - Jezelf vergelijken met anderen; de bron van veel ontevredenheid. — [[0465 - The Savings Expert They're Lying To You About Buying A House! Tariffs Are]]
+- Rijkdom is relatief; je anker is de groep waarmee je je vergelijkt. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]]
 
 ## Advies
 - **Vergelijk je niet met mensen op hun huidige punt in de grafiek.** — Waar anderen nu zijn, kun je over vijf jaar naast staan. — [[0060 - Lessons From 50 Of The Worlds Greatest Minds with Jake Humphrey]] `50:09`
@@ -42,6 +43,7 @@ afleveringen: 19
 - **Vergelijk je relatie met echte relaties en niet met een ideaalbeeld of sociale media.** — Een denkbeeldig ideaal wint altijd en maakt ontevreden. — [[0352 - The Divorce Expert 86% of People Who Divorce Remarry! Why Sex Is Causing]] `1:41:20`
 - **Vergelijk jezelf niet met geënsceneerde sociale media.** — Het maakt je ongelukkig met jezelf en je relatie. — [[0398 - The Divorce Expert Slippage Is Tearing Marriages Apart! If Kids Are Your]] `1:53:33`
 - **Meet je tevredenheid aan een interne maatstaf.** — Tevredenheid is wat mensen eigenlijk zoeken. — [[0465 - The Savings Expert They're Lying To You About Buying A House! Tariffs Are]] `2:06:41`
+- **Kies bewust met wie je je vergelijkt.** — Je gaat roekeloze keuzes maken om op hun niveau te komen. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `33:08`
 
 ## Inzichten
 - Jaloezie komt door vergelijking en is volgens Jake aangeboren. Hij ziet het leven als grafiek: ooit verdiende hij £6.000 per jaar, nu zit hij naast Gerrard en Ferdinand in de studio. Je weet niet waar de lijn naartoe gaat, dus maak je niet druk om waar anderen nu staan. — [[0060 - Lessons From 50 Of The Worlds Greatest Minds with Jake Humphrey]] `49:38`
@@ -94,6 +96,14 @@ afleveringen: 19
 - Met meer bescheidenheid sparen mensen meer: niemand kijkt naar je Rolex of Range Rover; veel uitgaven zijn een voorstelling voor onbekenden die niet kijken. — [[0465 - The Savings Expert They're Lying To You About Buying A House! Tariffs Are]] `1:37:38`
 - De gast houdt zijn kring klein (gezin, ouders, drie vrienden): een Ferrari zou hem niet meer liefde geven van wie hij houdt. — [[0465 - The Savings Expert They're Lying To You About Buying A House! Tariffs Are]] `1:38:42`
 - Schopenhauer: gelukkig zijn is makkelijk, gelukkiger zijn dan anderen is moeilijk; de oplossing is van externe vergelijking naar interne maatstaf gaan: zou ik dit willen als niemand keek? — [[0465 - The Savings Expert They're Lying To You About Buying A House! Tariffs Are]] `2:06:10`
+- Er zijn tienduizenden boeken over beleggen en rijk worden maar nauwelijks over uitgeven. Het onderwerp lijkt vanzelfsprekend (meer is beter) maar is een psychologie van hebzucht, afgunst en sociale ambitie. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `02:35`
+- Rijkdom is altijd relatief: er bestaat geen bedrag waarop je rijk bent; het gaat erom of jouw huis groter is dan dat van een ander. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `09:24`
+- De wapenwedloop voor spullen is sterker dan ooit door social media (je ziet andermans huizen en vakanties) en door de democratisering van aandacht (je klantenbestand is de hele wereld), waardoor meer mensen extreem rijk worden en dat zichtbaar maken. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `09:55`
+- Aspiraties zijn opgeblazen: 80 jaar geleden was welvarend een huis met drie slaapkamers en één auto, nu ziet een jongere een miljardair met privéjet als maatstaf. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `11:27`
+- Als je winnaars om je heen hebt, wil je het ook: na een loterijwinst neemt de kans toe dat de buren failliet gaan; wees dus voorzichtig met wie je je vergelijkt. Een gemeenschap met een pick-up als succes (Tahoe) was gelukkiger dan Los Angeles met Bentley als succes. ⚠️ — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `32:37`
+- Je ziet alleen wat anderen adverteren, niet hun slechte delen; jaloezie ('had ik maar hun leven') is een gevaarlijk pad, motivatie is prima. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `1:38:45`
+- Drive komt vaak uit competitie; vraag: als niemand keek, zou ik dit nog doen? Het antwoord kan ja zijn, maar het is een belangrijke toets. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `1:49:10`
+- Als je rijker wordt stijgen je kosten en ook je vergelijkingsgroep; je bent arm in een andere klasse. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `2:00:39`
 
 ## Verwant
-[[Authenticity]], [[Communication]], [[Relationships]], [[Hedonic adaptation]], [[Regret]], [[Resilience]], [[Parenting]], [[Depression]], [[Gratitude]], [[Social media]], [[Mental health]], [[Identity]], [[Intrinsic motivation]], [[Happiness]], [[Purpose]]
+[[Authenticity]], [[Communication]], [[Gratitude]], [[Hedonic adaptation]], [[Regret]], [[Social media]], [[Resilience]], [[Relationships]], [[Depression]], [[Parenting]], [[Purpose]], [[Happiness]], [[Mindfulness]], [[Identity]], [[Self-awareness]]

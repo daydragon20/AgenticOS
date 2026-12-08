@@ -69,4 +69,4 @@ afleveringen: 7
 - **Voorbereiding op vaderschap**: Voor de geboorte: bespreek wie welke babytaken doet, en praat over familie, religie en onderwijs → Bouw een steunnetwerk op met vrienden, familie, buren en andere aanstaande ouders; zoek vaderspecifieke groepen → Leg goede slaapgewoonten vast: schermen uit, licht dimmen, kamertemperatuur regelen → Wees gezond en fit voordat de baby komt → Na de geboorte: pak alle bindingsmomenten, ook luiers → Geef jezelf en je partner genade; het is hard maar tijdelijk → Houd de relatie warm: valideer elkaar en ga uit zolang de baby draagbaar is — [[0609 - Testosterone Expert The Truth About DAD BOD & Why Women Find Fathers More]] `1:08:42`
 
 ## Verwant
-[[Circadian rhythm]], [[Sleep]], [[REM sleep]], [[Insomnia]], [[Sleep debt]], [[Caffeine]], [[Blue light]], [[Alcohol]], [[Melatonin]], [[Chronotype]], [[Longevity]], [[Anxiety]], [[Monogamy]], [[Parenting]], [[Cold exposure]]
+[[Circadian rhythm]], [[Sleep]], [[REM sleep]], [[Sleep debt]], [[Insomnia]], [[Caffeine]], [[Blue light]], [[Alcohol]], [[Chronotype]], [[Melatonin]], [[Longevity]], [[Anxiety]], [[Monogamy]], [[Cold exposure]], [[Parenting]]

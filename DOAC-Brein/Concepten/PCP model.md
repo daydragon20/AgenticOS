@@ -16,4 +16,4 @@ afleveringen: 1
 - **PCP-stappen**: Verander de waarneming (bijv. anoniem onderzoekje). → Laat de context verschuiven met kleine bevestigingen. → De persoon geeft zichzelf permissie, anders is er dissonantie. — [[0421 - The Leading Body Language & Behaviour Expert Manipulation Tricks The Mili]] `59:23`
 
 ## Verwant
-[[Milgram experiment]], [[Novelty]], [[Composure]], [[Habituation]], [[Elicitation]], [[Habit]], [[Social needs]], [[FATE model]], [[Identity]], [[Communication]], [[ACSS model]], [[Cognitive dissonance]], [[Loneliness]], [[Comfort]], [[Authority]]
+[[Novelty]], [[Dopamine]], [[Habit]], [[ACSS model]], [[Elicitation]], [[Composure]], [[Fractionation]], [[Mindfulness]], [[Five Cs of behavior profiling]], [[Loneliness]], [[Blink rate]], [[Authority]], [[FATE model]], [[Social needs]], [[Confidence]]

@@ -23,4 +23,4 @@ afleveringen: 1
 - Galloway: de grootste onderschatte dreiging is eenzaamheid; zeer rijke bedrijven proberen vooral jonge mannen te overtuigen dat een scherm met een algoritme een bruikbare vervanging van het leven is. — [[0431 - EMERGENCY DEBATE What Trump’s Return Really Means for America & The Real]] `01:26:07`
 
 ## Verwant
-[[Identity politics]], [[Bots]], [[Energy]], [[DEI]], [[Net zero]], [[Social media]], [[Entrepreneurship]], [[Age verification]], [[Communication]], [[Inequality]], [[Parenting]], [[Education]], [[Echo chamber]], [[Artificial intelligence]], [[Surplus value]]
+[[Echo chamber]], [[Inflation]], [[Net zero]], [[Education]], [[Age verification]], [[Surplus value]], [[Bots]], [[Society]], [[Loneliness]], [[DEI]], [[Parenting]], [[Energy]], [[Section 230]], [[Social media]], [[Masculinity]]

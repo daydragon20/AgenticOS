@@ -27,4 +27,4 @@ afleveringen: 3
 - **Herlancering van Represent (keerpunt 2018-2019)**: Wholesale schrappen en inzetten op directe verkoop. → Wekelijkse drops via eigen website. → Productie verplaatsen van het VK en Italië naar Portugal voor betere marges. → Nieuwe grafische ontwerpen en een nieuwe website. → Social media leegmaken en opnieuw beginnen. → Elke week een nieuw ontwerp: 300 shirts in een minuut, 600, 900. — [[0336 - George Heaton (Represent Founder) From My Garden Shed To $100m Business E]] `36:24`
 
 ## Verwant
-[[Work-life balance]], [[Hiring]], [[Brand]], [[Failure]], [[Company culture]], [[Resilience]], [[Motivation]], [[Discipline]], [[Cancel culture]], [[Remote work]], [[Founder-led company]], [[Glass box CEO]], [[Bootstrapping]], [[360 feedback]], [[Masculinity]]
+[[Work-life balance]], [[Hiring]], [[Failure]], [[Brand]], [[Company culture]], [[Resilience]], [[Discipline]], [[Motivation]], [[Delegation]], [[Glass box CEO]], [[360 feedback]], [[Self-awareness]], [[Strengths]], [[Remote work]], [[Masculinity]]

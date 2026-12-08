@@ -13,4 +13,4 @@ afleveringen: 1
 - Amor fati: hij zou niets anders doen en betreurt niets; haast op 22 had zijn boeken onmogelijk gemaakt. — [[0334 - The Manipulation Expert You're Being Manipulated!, Use Jealousy To Manipu]] `1:22:08`
 
 ## Verwant
-[[Sense of urgency]], [[Schadenfreude]], [[Frenemy]], [[Stoicism]], [[Mastery]], [[Emotional regulation]], [[Shadow self]], [[Death ground strategy]], [[Strategy]], [[Mortality]], [[Plan B]], [[Reinvention]], [[Narcissism]], [[Self-awareness]], [[Emotional contagion]]
+[[Sense of urgency]], [[Purpose]], [[Death ground strategy]], [[Reinvention]], [[Frenemy]], [[Emotional contagion]], [[Emotional regulation]], [[Critical thinking]], [[Envy]], [[Micro-expression]], [[Body language]], [[Narcissism]], [[Confidence]], [[The sublime]], [[Mortality]]

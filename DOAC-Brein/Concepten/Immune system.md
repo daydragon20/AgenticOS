@@ -26,4 +26,4 @@ afleveringen: 5
 - Li's moeder (80) had stadium-4-endometriumkanker; met drie immunotherapie-behandelingen in negen weken, een aangepast dieet en wat bestraling ging ze van stadium 4 naar stadium 0 zonder chemo, en is 10-11 jaar later gezond (genoemd als individueel geval). ⚠️ — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]] `1:00:09`
 
 ## Verwant
-[[Sleep]], [[Meditation]], [[Breathwork]], [[Mental health]], [[ADHD]], [[Anxiety]], [[Spirituality]], [[Loneliness]], [[Resilience]], [[Stress]], [[Inflammation]], [[Cortisol]], [[Purpose]], [[Sodium]], [[Autonomic nervous system]]
+[[Breathwork]], [[Meditation]], [[Sleep]], [[ADHD]], [[Spirituality]], [[Loneliness]], [[Anxiety]], [[Resilience]], [[Stress]], [[Mental health]], [[Sodium]], [[Purpose]], [[Inflammation]], [[Cortisol]], [[Trauma]]

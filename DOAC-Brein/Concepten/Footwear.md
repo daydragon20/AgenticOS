@@ -33,4 +33,4 @@ afleveringen: 1
 - **Overstappen op minimale schoenen**: Begin met voetoefeningen en 10 minuten per dag in de wide-toe-box zero-drop schoen. → Bouw langzaam uit tot meer uren; gebruik tussenvormen met wat demping en brede teenruimte. → Stel een schoenspectrum samen: workhorse-schoen, cheat-schoen voor lange dagen op beton, wedstrijdschoen. → Voeg krachtwerk en springtraining toe zodat het lichaam de schoen aankan. — [[0476 - Your Toes Can Predict If You'll Die Early And Heres's How To Fix Your Pla]] `37:25`
 
 ## Verwant
-[[Overstriding]], [[Fall prevention]], [[Orthotics]], [[Walking]], [[Soleus]], [[Hallux rigidus]], [[Plyometrics]], [[Bunion]], [[Proprioception]], [[Micro walk]], [[Depression]], [[Kinetic chain]], [[Toe box]], [[Zero drop]], [[Cushioning]]
+[[Step count]], [[Micro walk]], [[Depression]], [[Zero drop]], [[Soleus]], [[Cushioning]], [[Progressive overload]], [[Proprioception]], [[Orthotics]], [[Foot strength]], [[Hallux rigidus]], [[Morton's neuroma]], [[Walking]], [[Plyometrics]], [[Dementia]]

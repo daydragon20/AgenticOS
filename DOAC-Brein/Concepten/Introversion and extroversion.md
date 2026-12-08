@@ -13,4 +13,4 @@ afleveringen: 1
 - Extraverten hebben meer kortetermijngeluk en plezier; introverten hebben diepere relaties, meer betekenis en meer langetermijngeluk, terwijl extraverten eenzaam kunnen worden. Goede ondernemers zijn vaak introvert maar kunnen extravert gedrag spelen. — [[0317 - No. 1 Happiness Expert If Your Friends Get Divorced So Will You! Single F]] `1:19:15`
 
 ## Verwant
-[[Homeostasis]], [[Delayed gratification]], [[Social network]], [[Gratitude]], [[Dating]], [[Addiction]], [[Empathy versus compassion]], [[Metacognition]], [[Satisfaction]], [[Habit]], [[Relationships]], [[Jealousy]], [[Agency]], [[Limbic system]], [[Enjoyment]]
+[[Homeostasis]], [[Hedonic treadmill]], [[Metacognition]], [[Dopamine]], [[Default mode network]], [[Beweging]], [[Serotonin]], [[Purpose]], [[Habit]], [[Meaning]], [[Emotional contagion]], [[Oxytocin]], [[Gratitude]], [[Positive and negative affect]], [[Empathy versus compassion]]

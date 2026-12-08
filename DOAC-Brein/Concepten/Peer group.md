@@ -20,4 +20,4 @@ afleveringen: 1
 - **Een informele raad van bestuur bouwen**: Zoek op Reddit of YouTube-reacties naar mensen die actief zijn in jouw soort project of op jouw stadium → Benader hen of ontmoet ze in persoon → Wissel startproblemen uit (bank, eerste verkoop, boekhouding) → Zoek een nieuwe groep als iemand je of jij hem ontgroeit — [[0245 - Shopify President How To Become A Millionaire For The Price Of A Starbuck]] `1:05:13`
 
 ## Verwant
-[[Spiky profile]], [[Prioritization]], [[Skill stacking]], [[AI]], [[Vulnerability]], [[Rituals]], [[Empathy]], [[Life's work]], [[Therapy]], [[T-shaped skills]], [[Product-market fit]], [[Accountability]], [[Remote work]], [[Entrepreneurship]], [[Communication]]
+[[Customer empathy]], [[Execution]], [[Vulnerability]], [[Remote work]], [[Alpha]], [[Company culture]], [[Spiky profile]], [[Anti-fragility]], [[Carrière]], [[Prioritization]], [[Life's work]], [[Mentorship]], [[Loneliness]], [[Skill stacking]], [[AI]]

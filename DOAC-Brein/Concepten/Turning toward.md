@@ -25,4 +25,4 @@ afleveringen: 2
 - **Toewenden als je het druk hebt**: Zeg dat je graag wilt luisteren → Noem wat je eerst moet afmaken en spreek een moment af → Draai je lichaam naar je partner en spreek liefdevol — [[0385 - The Gottman Doctors Affairs Can Actually Save Your Relationship! But If Y]] `2:07:30`
 
 ## Verwant
-[[Flooding]], [[Attachment style]], [[Communication]], [[Stonewalling]], [[Trust]], [[Four Horsemen]], [[Loneliness]], [[Contempt]], [[Bid for connection]], [[Repair attempt]], [[Commitment]], [[Social epidemiology]], [[Compromise]], [[Attunement]], [[Empathy]]
+[[Attachment style]], [[Trust]], [[Contempt]], [[Loneliness]], [[Four Horsemen]], [[Communication]], [[Stonewalling]], [[Flooding]], [[Gender roles]], [[Physical touch]], [[Shared meaning]], [[Love maps]], [[Oxytocin]], [[Social epidemiology]], [[Attunement]]

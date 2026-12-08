@@ -17,4 +17,4 @@ afleveringen: 1
 - Nicotine bootst acetylcholine volledig na; acetylcholine regelt overdag concentratie en 's nachts REM. Rokers met Parkinson deden volgens haar beter, omdat Parkinson een acetylcholinetekort is. ⚠️ — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]] `1:52:30`
 
 ## Verwant
-[[Vitamin D]], [[Deep sleep]], [[Sleep]], [[Choline acetyltransferase]], [[Probiotic]], [[Gestational diabetes]], [[Circadian rhythm]], [[Gut microbiome]], [[Headache]], [[Autonomic nervous system]], [[Infrared light]], [[Sunlight exposure]], [[Coenzyme A]], [[Supplements]], [[Vitamin B12]]
+[[Supplements]], [[Headache]], [[Deep sleep]], [[Gestational diabetes]], [[Autonomic nervous system]], [[Chronotype]], [[Infrared light]], [[Vitamin D]], [[Gut microbiome]], [[Fermented food]], [[Nicotine]], [[Narcolepsy]], [[Pantothenic acid]], [[Choline acetyltransferase]], [[Probiotic]]

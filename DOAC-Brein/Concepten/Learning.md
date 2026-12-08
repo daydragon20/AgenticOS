@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 16
+afleveringen: 17
 ---
 # Learning
 
-*Komt voor in 16 aflevering(en).*
+*Komt voor in 17 aflevering(en).*
 
 ## Hoe gasten het zien
 - Leren is een van de grootste bronnen van plezier en geld kan er niets aan versnellen. — [[0097 - Moonpig Founder How I Built A $150 Million Business WITHOUT Sacrifice Nic]]
@@ -21,6 +21,7 @@ afleveringen: 16
 - **Maak iemand eerst 10 tot 15 procent deskundig om nieuwsgierigheid te wekken.** — Vanaf nul zie je niet wat interessant is. — [[0260 - The Psychology Master The Colour That Makes You Attractive, How Your Name]] `44:24`
 - **Leer nieuwe dingen buiten je routine als je in midlife vastloopt.** — Vooruitgang en leren zijn essentieel voor geluk en het vult het gebrek aan variatie. — [[0299 - No.1 Neuroscientist NEW Research Explains Why Life, Work & Your Sex Life]] `35:20`
 - **Blijf nieuwe dingen leren in je werk.** — Stagnatie verhoogt Alzheimerrisico. — [[0437 - The No.1 Brain Doctor This Parenting Mistake Ruins Your Kids Brain!, Alco]] `1:53:53`
+- **Lees veel, bij voorkeur vier uur per dag als je bij wilt blijven.** — De wereld beweegt te snel om anders bij te blijven. — [[0499 - Ex-Google Exec (Mo Gawdat) on AI The Next 15 Years Will Be Hell Before We]] `02:30:48`
 - **Leer als jongere met agents werken.** — Wie het doet is veel productiever dan wie het niet doet. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]] `43:38`
 - **Schrijf op wat je niet begrijpt en zoek iemand die het uitlegt als je in een nieuw vakgebied stapt.** — Hij kwam als literatuurstudent bij JP Morgan en moest de taal van de rente leren. — [[0638 - AI Bubble JPMorgan's Michael Cembalest on the Risk of a Market Crash]] `1:56:08`
 
@@ -51,4 +52,4 @@ afleveringen: 16
 - Jongeren moeten agents leren; wie het doet is veel productiever. Met een smartphone of bibliotheek-pc is geen vraag onbeantwoord, maar je moet tijd nemen om te lezen en betere vragen te stellen. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]] `43:08`
 
 ## Verwant
-[[Leadership]], [[Parenting]], [[Relationships]], [[Exercise]], [[Happiness]], [[Entrepreneurship]], [[Communication]], [[Motivation]], [[Career]], [[Resilience]], [[Purpose]], [[Hiring]], [[Work-life balance]], [[Vulnerability]], [[Creativity]]
+[[Leadership]], [[Parenting]], [[Relationships]], [[Happiness]], [[Communication]], [[Exercise]], [[Work-life balance]], [[Entrepreneurship]], [[Career]], [[Motivation]], [[Resilience]], [[Purpose]], [[Hiring]], [[Creativity]], [[Vulnerability]]

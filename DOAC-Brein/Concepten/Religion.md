@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 9
+afleveringen: 12
 ---
 # Religion
 
-*Komt voor in 9 aflevering(en).*
+*Komt voor in 12 aflevering(en).*
 
 ## Hoe gasten het zien
 - God als definitie van wat het meest fundamenteel gediend moet worden; ieder handelt ten opzichte van een goed. — [[0301 - Doctor Jordan Peterson The NUMBER ONE Reason For Divorce! & The One Small]]
@@ -13,6 +13,9 @@ afleveringen: 9
 - Een gedeeld verhaal met tradities en gemeenschap, dat je nodig hebt omdat je eigen ervaring te beperkt is om zelf te weten hoe te leven. — [[0428 - Jordan B Peterson You Need To Listen To Your Wife! We've Built A Lonely &]]
 - Bidden geeft zin; kerkbezoek geeft vooral sociale verbinding, wat rijken meer helpt dan armen. — [[0440 - Behavioural Psychologist We're Not Having Enough Sex! Fat Makes You Attra]]
 - Weinstein, zelf atheïst, vindt dat mensen niet gemaakt zijn om zonder religie te leven en dat je kunt meedoen zonder zeker te geloven. — [[0493 - Eric Weinstein (Ex-Harvard Physicist) The Collapse Has Already Started! J]]
+- Volgens de gast beschrijven alle religies in essentie een simulatie met een superintelligente maker. — [[0508 - Roman Yampolskiy These Are The Only 5 Jobs That Will Remain In 2030 & Pro]]
+- Volgens hem afgeleid van het Latijnse 're-ligare': opnieuw verbinden, herstel; niet de exclusieve, commerciële vorm. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]]
+- Een bindende kracht van groepsdenken en ritueel die de mensheid sinds begrafenissen in fossielen heeft gedefinieerd. — [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]]
 - Een verdienstesysteem waarin je goede daden de slechte moeten overtreffen; volgens Lennox is dat het tegendeel van het christendom. — [[0586 - Christian Apologist The Truth About Christianity (And Why Atheism Is Fadi]]
 - Een structuur die existentiële angst voor de dood stilt, geen verklaring van de werking van de wereld. — [[0607 - Are We Living In A Simulation The Physics That Proves We Might Be]]
 
@@ -22,6 +25,7 @@ afleveringen: 9
 - **Omring je met mensen met hetzelfde doel die je verantwoordelijk houden.** — De strijd tussen directe bevrediging en lange termijn is echt en je kunt hem moeilijk alleen winnen. — [[0428 - Jordan B Peterson You Need To Listen To Your Wife! We've Built A Lonely &]] `1:16:48`
 - **Zoek als rijke of geïsoleerde persoon regelmatig plekken waar je persoonlijk socialiseert.** — Rijke mensen missen de sociale opbrengst die armere netwerken vanzelf hebben. — [[0440 - Behavioural Psychologist We're Not Having Enough Sex! Fat Makes You Attra]] `1:06:56`
 - **Doe mee aan religieuze traditie ook als je niet zeker weet of je gelooft.** — Hij ziet religie als noodzakelijke structuur; geloofszekerheid is geen toegangsvoorwaarde. — [[0493 - Eric Weinstein (Ex-Harvard Physicist) The Collapse Has Already Started! J]] `01:04:28`
+- **Bestudeer de overtuigingen van anderen voordat je erover oordeelt.** — Het levert betere gesprekken op en voorkomt betweterigheid. — [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]] `17:33`
 - **Behandel mensen met respect, ook als je hun religie bevraagt.** — Anders voelen mensen zich neergekeken. — [[0586 - Christian Apologist The Truth About Christianity (And Why Atheism Is Fadi]] `01:00:01`
 - **Sta ruimte toe voor rituelen en het irrationele naast wetenschappelijk inzicht.** — Het maakt hem beter voelen, zelfs zonder geloof in een persoon die luistert. — [[0607 - Are We Living In A Simulation The Physics That Proves We Might Be]] `36:23`
 
@@ -48,6 +52,14 @@ afleveringen: 9
 - Veel mensen hebben een 'god-shaped hole'; wie die behoefte heeft maar niet gelooft wordt ongelukkiger, wie wel gelooft gelukkiger. — [[0440 - Behavioural Psychologist We're Not Having Enough Sex! Fat Makes You Attra]] `1:07:29`
 - Religie en gebed houden volgens hem het directe signaal (proximate) gekoppeld aan de diepe behoefte (ultimate); wie ze losmaakt kan een tijd lang plezier hebben, maar als iedereen dat doet stort de samenleving in. — [[0493 - Eric Weinstein (Ex-Harvard Physicist) The Collapse Has Already Started! J]] `17:01`
 - Dat we te veel informatie hebben maakt ons te geraffineerd: de 'opportuniteitskost' van traditionele keuzes wordt meetbaar (bijvoorbeeld OnlyFans) en dat holt gezin en traditie uit; weinig mensen willen of krijgen nog kinderen. — [[0493 - Eric Weinstein (Ex-Harvard Physicist) The Collapse Has Already Started! J]] `19:05`
+- Religies beschrijven volgens de gast in kern een simulatie: een superintelligent wezen dat een wereld bouwt, en alle religies delen dat idee, op lokale tradities na (zoals welk dier je niet eet). ⚠️ — [[0508 - Roman Yampolskiy These Are The Only 5 Jobs That Will Remain In 2030 & Pro]] `1:00:47`
+- Religie komt van 're-ligare' (opnieuw verbinden) en gaat om herstel en eenheid; we hebben het gebastardiseerd tot een exclusief bedrijf. Mogelijk zijn we niet boos op religie maar op wat ervan geworden is. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `01:27:07`
+- Hij las religieuze boeken van velen systematisch, zodat hij zinvol en geïnformeerd met gelovigen kan praten in plaats van hard te zijn; wie een onderwerp bespreekt hoort er zoveel mogelijk van te weten. — [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]] `17:03`
+- Grafgiften in begraafplaatsen van Neanderthalers suggereren geloof in een hiernamaals; religie zou dus mogelijk bepalend zijn voor wat mens-zijn is. — [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]] `21:09`
+- Religie is groepsdenken dat een binnen een groep sterk bindt met regels over leven en hiernamaals; in zijn slechtste vorm leidt dit tot oorlog tegen wie anders gelooft. — [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]] `22:42`
+- Rituelen en gemeenschap zijn sterke bindmiddelen; de waarde van kerken ligt wellicht meer in het wekelijks samenkomen dan in specifieke gebeden. Nu mensen onafhankelijker en eenzamer worden, wordt dat gemis zichtbaar. — [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]] `28:17`
+- Mogelijk komt het geluk van religieuze mensen door gemeenschap en regelmatig contact met geliefden, niet door het geloof zelf; die variabelen zijn niet los te zien. — [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]] `1:41:19`
+- Gelovigen zijn atheïst ten opzichte van elke religie behalve hun eigen; een atheïst gaat maar één religie verder. — [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]] `1:42:20`
 - Religie is voor Lennox een weegschaal: goede daden moeten de slechte overtreffen. Het christendom is het tegendeel: acceptatie komt aan het begin, niet als beloning, en dat maakt vrij om te leven. — [[0586 - Christian Apologist The Truth About Christianity (And Why Atheism Is Fadi]] `32:55`
 - Het argument dat 91% van de volwassenen het geloof van opvoeding behoudt (en 99% van moslims en hindoes) geldt ook voor atheïsme. Peter Singer, zelf atheïstisch opgevoed, behield het geloof van zijn ouders, zei Lennox in een debat. — [[0586 - Christian Apologist The Truth About Christianity (And Why Atheism Is Fadi]] `43:21`
 - Een goed en vriendelijk leven is volgens Lennox niet waar God om draait; hij biedt vergeving en nieuwe kracht, omdat wij zonder die kracht niet leven zoals we zouden moeten, bijvoorbeeld afgemeten aan de Bergrede. — [[0586 - Christian Apologist The Truth About Christianity (And Why Atheism Is Fadi]] `57:26`
@@ -59,4 +71,4 @@ afleveringen: 9
 - Bijna-doodervaringen verklaart hij met de verbeeldingskracht van het brein; hij ziet geen voorbeeld waar een bovennatuurlijke verklaring beter is dan een logische. — [[0607 - Are We Living In A Simulation The Physics That Proves We Might Be]] `37:28`
 
 ## Verwant
-[[Loneliness]], [[Identity]], [[Marriage]], [[Meaning]], [[Creativity]], [[Artificial intelligence]], [[Self-consciousness]], [[Responsibility]], [[Conflict resolution]], [[Attachment style]], [[Active listening]], [[Trauma]], [[Education]], [[Mental health]], [[Individualism]]
+[[Meaning]], [[Creativity]], [[Artificial intelligence]], [[Loneliness]], [[Grief]], [[Parenting]], [[Marriage]], [[Identity]], [[Resilience]], [[Mental health]], [[Career]], [[Communication]], [[Social media]], [[Simulation hypothesis]], [[Attachment style]]

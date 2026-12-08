@@ -24,4 +24,4 @@ afleveringen: 1
 - Erotische stellen accepteren dat de ander een eigen erotische binnenwereld heeft met eigen gedachten en fantasieën die niet alleen over de relatie gaan, en voelen zich daardoor niet bedreigd. — [[0439 - Notable Moment Love Expert Reveals Why 80% Of Modern Relationships Fail]] `16:02`
 
 ## Verwant
-[[Resentment]], [[Sexual frustration]], [[Triangular gaze]], [[Gender differences]], [[Gratitude]], [[Novelty]], [[Infidelity]], [[Autonomy]], [[Complacency]], [[Intimacy]], [[Maintenance sex]], [[Loneliness]], [[Enlightened self-interest]], [[Relationship]]
+[[Novelty]], [[Resentment]], [[Autonomy]], [[Loneliness]], [[Gender differences]], [[Enlightened self-interest]], [[Maintenance sex]], [[Infidelity]], [[Complacency]], [[Intimacy]], [[Relationship]], [[Sexual frustration]], [[Gratitude]], [[Triangular gaze]]

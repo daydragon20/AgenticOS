@@ -16,4 +16,4 @@ afleveringen: 1
 - Antioxidanten (o.a. berries, coenzym Q10) kunnen vruchtbaarheid verbeteren; speciale mannelijke vruchtbaarheidsblends bestaan. Eiwit hoort bij een gebalanceerd dieet. — [[0349 - The Fertility Expert Delaying Having Kids Is Impacting Your Future Childr]] `1:23:33`
 
 ## Verwant
-[[Heat exposure]], [[Endocrine disruptor]], [[Varicocele]], [[Sleep]], [[Male fertility]], [[Testicular cancer]], [[Exercise]], [[Peyronie's disease]], [[Replacement rate]], [[Erectile dysfunction]], [[Alcohol]], [[Sperm count]], [[GLP-1]], [[Microplastics]], [[Prostate cancer]]
+[[Male fertility]], [[Alcohol]], [[Endocrine disruptor]], [[Testosterone]], [[Erectile dysfunction]], [[Sperm count]], [[Prostate cancer]], [[Obesity]], [[Heat exposure]], [[Paternal age]], [[Microplastics]], [[Peyronie's disease]], [[Pelvic floor]], [[Testosterone replacement therapy]], [[Sleep]]

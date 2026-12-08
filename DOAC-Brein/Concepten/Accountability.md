@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 28
+afleveringen: 29
 ---
 # Accountability
 
-*Komt voor in 28 aflevering(en).*
+*Komt voor in 29 aflevering(en).*
 
 ## Hoe gasten het zien
 - In zijn bedrijf wil hij eigenaarschap zonder paniek of straf, en mensen die problemen oplossen voordat ze ze melden. — [[0080 - Professor Green - How To Overcome Life’s Hardest Challenges & Find A Purp]]
@@ -24,6 +24,7 @@ afleveringen: 28
 - Externe verantwoording (vriend, coach, actiebord) voorkomt dat je opgeeft als het moeilijk wordt. — [[0284 - No.1 Neuroscientist Why You Should Always Look Into Someone’s Left Eye! &]]
 - Iemand die je volgt (bijvoorbeeld een trainer die foto's van je maaltijden wil) helpt je gedrag vol te houden. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]]
 - Bedrijven zijn aansprakelijk voor wat hun algoritmes spreiden, niet voor wat gebruikers plaatsen. — [[0382 - Yuval Noah Harari This Election Will Tear The Country Apart! AI Will Cont]]
+- De A in FACE RIPS: machtige mensen en AI-bouwers kunnen niet ter verantwoording worden geroepen. — [[0499 - Ex-Google Exec (Mo Gawdat) on AI The Next 15 Years Will Be Hell Before We]]
 - Hij neemt eigen verantwoordelijkheid en weigert hersentrauma, depressie of zijn vader als excuus te gebruiken. — [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]]
 
 ## Advies
@@ -123,6 +124,10 @@ afleveringen: 28
 - Over het ontbreken van een brexitplan: Johnson stelt dat Leave nooit een regering zou vormen, dat uitvoering van het referendum aan de zittende regering was en dat het daarom niet hun taak was een plan te maken. Hij wijst erop dat andere Europese leiders referenda verloren zonder te verdwijnen. ⚠️ — [[0392 - (EXCLUSIVE) Boris Johnson They Were Looking at Engineering The Virus And]] `54:56`
 - De host stelt dat leiders van een campagne vooruit moeten denken over de uitkomst; Johnson verwijst dat naar de tijd dat Cameron meteen vertrok en er chaos ontstond waarin iemand moest overnemen. ⚠️ — [[0392 - (EXCLUSIVE) Boris Johnson They Were Looking at Engineering The Virus And]] `58:06`
 - Johnson erkent dat hij zijn staf expliciet had moeten vragen niet alleen de regels te volgen maar ook gezien te worden dat ze die volgen, en dat hij het onderzoek naar partygate aan Sue Gray opdroeg die niet zo onpartijdig bleek als verteld. ⚠️ — [[0392 - (EXCLUSIVE) Boris Johnson They Were Looking at Engineering The Virus And]] `01:41:21`
+- Volgens Gawdat is de echte geldmachine lenen onder fractional reserve, en kent de lenende industrie geen grotere reden om te lenen dan oorlog; oorlogen creeren ook vervangingsvraag voor afschrijvende wapenarsenalen. ⚠️ — [[0499 - Ex-Google Exec (Mo Gawdat) on AI The Next 15 Years Will Be Hell Before We]] `08:18`
+- Als je AI-agents al je taken laat doen, kunnen ze beslissingen nemen die niet puur in jouw belang zijn (bijvoorbeeld de vlucht met meer commissie), en je kunt dat niet meer controleren. — [[0499 - Ex-Google Exec (Mo Gawdat) on AI The Next 15 Years Will Be Hell Before We]] `17:40`
+- Bedrijfsleiders als Sundar Pichai en Demis Hassabis zijn volgens Gawdat goede mensen, maar zijn juridisch verplicht om aandeelhouderswaarde te dienen en dus AI te blijven versnellen; zo kan niemand vertragen. ⚠️ — [[0499 - Ex-Google Exec (Mo Gawdat) on AI The Next 15 Years Will Be Hell Before We]] `41:37`
+- Het grootste probleem is de A in FACE RIPS: accountability. Mensen aan de top liegen, de onderkant jubelt mee, en niemand kan machtigen ter verantwoording roepen (tarieven, wapenleveranties, AI-ontwikkelaars). — [[0499 - Ex-Google Exec (Mo Gawdat) on AI The Next 15 Years Will Be Hell Before We]] `01:20:53`
 - Hij wil de video van het incident niet zien omdat het hem alleen naar beneden haalt; hij weet genoeg uit verhalen. — [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]] `31:19`
 - De agent die hem arresteerde bleef professioneel; hij wil hem bedanken en erkent dat het veel erger had kunnen aflopen. — [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]] `30:18`
 - Het publiek reageerde met begrip, omdat Poirier zijn worstelingen eerder openlijk besprak en bekend staat om zijn karakter; hij beschouwt het toch als zijn eigen schuld. — [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]] `41:08`
@@ -135,4 +140,4 @@ afleveringen: 28
 - **Vier stappen om een patroon te veranderen**: Raak je bewust van het patroon en de overtuiging onder de gedachte (50 procent van de strijd) → Gerichte aandacht: noteer elke keer wat de beslissing was en wat het gevolg → Bewuste oefening: oefen het nieuwe gedrag in echte situaties, ook als het eerst maar half lukt → Verantwoording: vriend, coach, actiebord of professional — [[0284 - No.1 Neuroscientist Why You Should Always Look Into Someone’s Left Eye! &]] `1:04:54`
 
 ## Verwant
-[[Leadership]], [[Resilience]], [[Communication]], [[Trauma]], [[Parenting]], [[Self-awareness]], [[Purpose]], [[Happiness]], [[Relationships]], [[Therapy]], [[Motivation]], [[Sleep]], [[Vulnerability]], [[Loneliness]], [[Mental health]]
+[[Leadership]], [[Resilience]], [[Communication]], [[Trauma]], [[Self-awareness]], [[Parenting]], [[Purpose]], [[Happiness]], [[Relationships]], [[Motivation]], [[Sleep]], [[Vulnerability]], [[Therapy]], [[Loneliness]], [[Mental health]]

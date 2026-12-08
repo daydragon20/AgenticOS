@@ -3,10 +3,10 @@ type: thema
 ---
 # Carrière & werk
 
-129 afleveringen.
+134 afleveringen.
 
 ## Kernconcepten
-[[Resilience]], [[Imposter syndrome]], [[Authenticity]], [[Work-life balance]], [[Purpose]], [[Entrepreneurship]], [[Parenting]], [[Grief]], [[Mentorship]], [[Social media]], [[Creativity]], [[Mental health]], [[Burnout]], [[Loneliness]], [[Therapy]], [[Anxiety]], [[Gratitude]], [[Failure]], [[Artificial intelligence]], [[Self-awareness]], [[Leadership]], [[Happiness]], [[Empathy]], [[Depression]], [[Fame]], [[Intuition]], [[Storytelling]], [[Risk taking]], [[Goal setting]], [[Luck]], [[Work ethic]], [[Hiring]], [[Perfectionism]], [[Focus]], [[Meditation]], [[Sleep]], [[Vulnerability]], [[Marriage]], [[Identity]], [[Delegation]]
+[[Resilience]], [[Authenticity]], [[Imposter syndrome]], [[Work-life balance]], [[Purpose]], [[Parenting]], [[Grief]], [[Social media]], [[Entrepreneurship]], [[Mentorship]], [[Burnout]], [[Creativity]], [[Mental health]], [[Artificial intelligence]], [[Loneliness]], [[Therapy]], [[Gratitude]], [[Failure]], [[Anxiety]], [[Leadership]], [[Self-awareness]], [[Happiness]], [[Empathy]], [[Depression]], [[Fame]], [[Intuition]], [[Storytelling]], [[Risk taking]], [[Perfectionism]], [[Goal setting]], [[Luck]], [[Meditation]], [[Work ethic]], [[Compound interest]], [[Hiring]], [[Focus]], [[Sleep]], [[Vulnerability]], [[Confidence]], [[Marriage]]
 
 ## Afleveringen
 - [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]]
@@ -27,6 +27,11 @@ type: thema
 - [[0597 - Will AI Take Your Job Before 2030 OpenAI Whistleblower's Warning!]]
 - [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]]
 - [[0584 - EMERGENCY DEBATE The Economy Is About To Collapse! The 2026 AI Crisis Nob]]
+- [[0521 - Jürgen Klopp Would You Go Back To Manage LFC... The Real Reason I Fell In]]
+- [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]]
+- [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]]
+- [[0504 - Mohnish Pabrai (Billionaire Investor) The $100 Investment Hack That's Dis]]
+- [[0499 - Ex-Google Exec (Mo Gawdat) on AI The Next 15 Years Will Be Hell Before We]]
 - [[0495 - Finance Expert The Truth About Buying a House and How Her 652015 Rule Bui]]
 - [[0483 - Godfather of AI I Tried to Warn Them, But We’ve Already Lost Control! Geo]]
 - [[0479 - World's No.1 Investing Expert The Big Shift Is Coming And This Investment]]

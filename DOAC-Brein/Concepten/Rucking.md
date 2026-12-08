@@ -22,4 +22,4 @@ afleveringen: 2
 - **Two-percenter dag**: Neem de trap in plaats van de roltrap → Neem telefoongesprekken wandelend, eventueel met een rugzak van 10-20 lb → Parkeer ver weg → Draag je boodschappen → Zit regelmatig op de grond — [[0295 - The Exercise Expert This Popular Lifestyle Is Killing 1 Person Every 33 S]] `1:20:50`
 
 ## Verwant
-[[Intermittent fasting]], [[Sarcopenia]], [[Lipoprotein(a)]], [[VO2 max]], [[Zone 2 training]], [[Voeding]], [[All-cause mortality]], [[Fast death vs slow death]], [[Slaap]], [[Muscle mass]], [[Hormoonvervangende therapie]], [[Compound interest]], [[Comfort crisis]], [[Trauma]], [[Maladaptive behavior]]
+[[Sarcopenia]], [[Intermittent fasting]], [[Alcohol]], [[Trauma]], [[Lifespan]], [[ApoB]], [[Zone 2 training]], [[Insulin resistance]], [[Muscle mass]], [[Beweging & sport]], [[Hazard ratio]], [[Eiwit]], [[Stability]], [[Compound interest]], [[Muscle strength]]

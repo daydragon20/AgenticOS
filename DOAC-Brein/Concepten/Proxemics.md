@@ -24,4 +24,4 @@ afleveringen: 2
 - **Online setup**: Zet de camera zo dat je torso zichtbaar is → Gebruik drie-puntsverlichting (key, fill, hair) → Gebruik een externe camera van minimaal 1080p → Gebruik een externe microfoon → Zorg voor stabiel wifi — [[0449 - The Public Speaking Expert This Speaking Mistake Makes People Ignore You!]] `1:16:26`
 
 ## Verwant
-[[Public speaking]], [[Body language]], [[Introversion]], [[Mindset]], [[Conversation]], [[Levels of intimacy]], [[Resting face]], [[Nonverbal bridge]], [[Dating]], [[Ambivalent relationship]], [[Vulnerability]], [[Habit]], [[Eye contact]], [[Lie detection]], [[First impression]]
+[[Introversion]], [[Public speaking]], [[Body language]], [[Resting face]], [[Cue cycle]], [[Vulnerability]], [[Weak ties]], [[Friendship]], [[Facial feedback]], [[Habit]], [[Nonverbal bridge]], [[Emotional contagion]], [[Career]], [[Levels of intimacy]], [[Priming]]

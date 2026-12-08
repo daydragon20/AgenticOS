@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 32
+afleveringen: 33
 ---
 # Regret
 
-*Komt voor in 32 aflevering(en).*
+*Komt voor in 33 aflevering(en).*
 
 ## Hoe gasten het zien
 - Op het moment dat je wordt gevraagd wat je zou betreuren, antwoordt ze: niet leven en alleen werken. — [[0058 - How She Built Her Confidence, and Then an Empire with Krissy Cela]]
@@ -24,6 +24,7 @@ afleveringen: 32
 - Op de lange duur spijt ons vooral wat we niet probeerden, niet wat mislukte. — [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]]
 - Spijt ontstaat als je niet wist wat je kon weten; testen en kiezen verkleint spijt. — [[0356 - The Pregnancy Doctor Pregnancy Halves Every Year After 32! If You Want 2+]]
 - Wie op zijn sterfbed terugkijkt, heeft de minste spijt als familie goed achterblijft en hij trouw aan zichzelf leefde. — [[0465 - The Savings Expert They're Lying To You About Buying A House! Tariffs Are]]
+- Spijt kun je meestal niet voorkomen omdat je die pas achteraf herkent. — [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]]
 - Spijt over wat je niet deed is krachtige brandstof om vandaag te handelen. — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]]
 - Beslis zo dat je niet op je sterfbed denkt: had ik maar. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]]
 - Kerr ziet spijt zelden aan het einde ter sprake komen en vindt dat het ten onrechte als hoofdthema wordt gezien. — [[0625 - What Do 1,500 Dying Patients Reveal About Love, Regret & The Afterlife]]
@@ -58,6 +59,7 @@ afleveringen: 32
 - **Probeer het onaangevinkte vakje ook als je kunt falen.** — Je betreurt niet de mislukking maar het niet proberen. — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]] `39:18`
 - **Vraag je af wat je later het meest zou betreuren.** — Zo vermijd je extremen zoals YOLO en FIRE. — [[0465 - The Savings Expert They're Lying To You About Buying A House! Tariffs Are]] `1:31:58`
 - **Plan je pensioen en betekenis, niet alleen cijfers.** — Veel mensen verliezen identiteit en worden depressief. — [[0465 - The Savings Expert They're Lying To You About Buying A House! Tariffs Are]] `1:56:23`
+- **Combineer eerlijke feedback met aanmoediging als je iemand beoordeelt.** — Een accurate maar ontmoedigende beoordeling kan iemands loopbaan raken; hij heeft daar zijn grootste spijt over. — [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]] `2:00:26`
 - **Pak het ene ding aan dat je toekomstige zelf zal danken.** — Spijt over niet-doen is sterker dan over mislukken en het gedrag is besmettelijk. — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]] `1:45:36`
 - **Beslis zo dat je later geen spijt hebt.** — Het ergste is op je sterfbed denken 'ik wou dat ik het had geprobeerd'. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `1:11:34`
 
@@ -124,6 +126,8 @@ afleveringen: 32
 - Rustige doodsbedden komen vaak voor bij mensen die weten dat hun familie zichzelf kan redden; de grootste spijt volgens Bronnie Ware is een leven dat niet trouw was aan jezelf, en niemand wenst harder gewerkt te hebben. — [[0465 - The Savings Expert They're Lying To You About Buying A House! Tariffs Are]] `1:30:25`
 - De uitersten zijn te vermijden: FIRE-aanhangers die op 27 stoppen met $600.000 raken verveeld of depressief; YOLO-spenders komen te kort voor hun pensioen. ⚠️ — [[0465 - The Savings Expert They're Lying To You About Buying A House! Tariffs Are]] `1:55:20`
 - Pensioen kan leiden tot identiteitsverlies; snel stoppen met productief zijn is een snelle weg naar depressie voor veel mensen, maar sommigen zijn er heel goed in. — [[0465 - The Savings Expert They're Lying To You About Buying A House! Tariffs Are]] `1:56:23`
+- Spijt kun je moeilijk voorkomen: je herkent het pas achteraf. Zijn grootste spijt is dat hij als student een accurate maar onnodig negatieve beoordeling schreef over een jongere deelnemer; hij leerde pas na jaren hoe je kritiek met aanmoediging combineert. — [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]] `2:00:26`
+- Hij compenseert die spijt door in aanbevelingsbrieven wel te zeggen hoe iemand kan verbeteren, zodat mensen worden opgetild; dat is hoe je een betere wereld maakt. — [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]] `2:01:28`
 - Spijt over wat je niet deed (de persoon die je niet hielp, de les die je niet gaf) is sterker dan spijt over mislukkingen en is brandstof; vraag wat je toekomstige zelf je zal danken. — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]] `1:45:06`
 - Het slechtste scenario is niet proberen: op je 45e dezelfde baan hebben en weten dat je het nooit probeerde. Geld was nooit de drijfveer; anders stond hij nog in de hotellobby. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `1:05:19`
 - Niet bang zijn om risico te nemen: je bereikt niets zonder risico, het is makkelijker als je jong bent, maar doe het ook later. Hij wilde in zijn huis nooit denken 'had ik maar'. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `1:11:01`
@@ -138,4 +142,4 @@ afleveringen: 32
 - **Regret-keuze maken**: Erken dat spijt onvermijdelijk is door opportunity cost → Zet de opties naast elkaar → Vraag: met welke spijt kan ik leven, welke kan ik niet missen? → Kies de optie waarvan je de spijt kunt dragen — [[0237 - Chris Williamson The Shocking New Research On Why Men And Women Are No Lo]] `1:39:32`
 
 ## Verwant
-[[Communication]], [[Authenticity]], [[Purpose]], [[Resilience]], [[Work-life balance]], [[Relationships]], [[Leadership]], [[Parenting]], [[Social media]], [[Entrepreneurship]], [[Happiness]], [[Gratitude]], [[Mental health]], [[Grief]], [[Loneliness]]
+[[Communication]], [[Authenticity]], [[Purpose]], [[Resilience]], [[Parenting]], [[Work-life balance]], [[Social media]], [[Leadership]], [[Relationships]], [[Entrepreneurship]], [[Happiness]], [[Grief]], [[Gratitude]], [[Mental health]], [[Loneliness]]

@@ -17,4 +17,4 @@ afleveringen: 1
 - Voor Heights stelden ze negen tot twaalf maanden vóór de eerste medewerker bedrijfswaarden en wervingsprocessen op: waarden leiden tot het aannemen van de juiste mensen, de grootste hefboom voor een oprichter. — [[0055 - Overcoming Depression, Burnout, Anxiety and Insomnia with Dan Murray-Sert]] `01:20:27`
 
 ## Verwant
-[[Gratitude]], [[B vitamins]], [[Sleep]], [[Habit formation]], [[Omega-3]], [[Relationships]], [[Insomnia]], [[Walking]], [[Entrepreneurship]], [[Brain care]], [[Imposter syndrome]], [[Supplement]], [[Anxiety]], [[Depression]], [[Intrinsic motivation]]
+[[Psychedelics]], [[Default mode network]], [[Depression]], [[Gratitude]], [[B vitamins]], [[Nutrition]], [[Anxiety]], [[Fear of death]], [[Habit formation]], [[Failure]], [[Walking]], [[OKR]], [[Imposter syndrome]], [[Supplement]], [[Personal branding]]

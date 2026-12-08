@@ -21,4 +21,4 @@ afleveringen: 1
 - **Moedergewoonte**: Kom je bij een beslismoment, stop 3 seconden → Vraag: is dit goed of slecht voor mijn brein? → Beantwoord met informatie en liefde voor jezelf → Kies de gezonde optie — [[0236 - Doctor & Therapist To The Worlds Superstars Justin Bieber, Miley Cyrus &]] `22:56`
 
 ## Verwant
-[[Delayed gratification]], [[Vitamin D]], [[Cerebellum]], [[ACE score]], [[Forgiveness]], [[Progesterone]], [[Myelination]], [[Conscientiousness]], [[Hormone disruptors]], [[ANTs]], [[Intermittent fasting]], [[Brain health]], [[Brain types]], [[Four circles]], [[Adenosine]]
+[[Dopamine]], [[EMDR]], [[Conscientiousness]], [[Neuroplasticity]], [[Four circles]], [[Myelination]], [[Brain health]], [[Forgiveness]], [[Vitamin D]], [[Anterior cingulate gyrus]], [[ANTs]], [[ACE score]], [[Mild traumatic brain injury]], [[Adenosine]], [[Brain types]]

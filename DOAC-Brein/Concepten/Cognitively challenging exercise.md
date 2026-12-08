@@ -25,4 +25,4 @@ afleveringen: 1
 - **Cognitief uitdagend wandelen of hardlopen**: Kies telkens nieuwe routes. → Laat jezelf wat verdwalen en zoek de weg terug. → Doe dit bij voorkeur buiten in een groene omgeving. — [[0323 - The Brain Professor Popular Treat Now Considered Deadlier Than Smoking!,]] `21:19`
 
 ## Verwant
-[[BDNF]], [[Mediterranean diet]], [[Sleep]], [[Habit formation]], [[Green exercise]], [[Myokines]], [[Neurogenesis]], [[Hunter-gatherer lifestyle]], [[Air pollution]], [[Physical activity]], [[Alcohol]], [[Sedentary behavior]], [[Exercise snacks]], [[Alzheimer's disease]], [[Cognitive reserve]]
+[[Alcohol]], [[Hunter-gatherer lifestyle]], [[Depression]], [[Exercise snacks]], [[Social connection]], [[Physical activity]], [[Hippocampus]], [[Neurogenesis]], [[BDNF]], [[Air pollution]], [[Alzheimer's disease]], [[Habit formation]], [[Mediterranean diet]], [[Dementia]], [[Sleep]]

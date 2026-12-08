@@ -13,4 +13,4 @@ afleveringen: 1
 - In theta (hypnotisch, suggestibel) staat de deur naar het onderbewuste open en kun je een nieuw script repeteren; theta wordt de draaggolf waarop alfa, beta en gamma opbouwen. Gamma noemt hij superbewustzijn. ⚠️ — [[0450 - Dr. Joe Dispenza Secret To Living Without Fear & Anxiety Forever! Your Mi]] `1:10:50`
 
 ## Verwant
-[[Homeostasis]], [[Immune system]], [[Metacognition]], [[Forgiveness]], [[Identity]], [[Autonomic nervous system]], [[Oxytocin]], [[Collective coherence]], [[Mystical experience]], [[Meditation]], [[Trauma]], [[Default mode network]], [[Emotional addiction]], [[Spirituality]], [[Mental rehearsal]]
+[[Homeostasis]], [[Psychedelics]], [[Metacognition]], [[Default mode network]], [[Emotional addiction]], [[Trauma]], [[Epigenetics]], [[Neuroplasticity]], [[Oxytocin]], [[Autonomic nervous system]], [[Forgiveness]], [[Meditation]], [[Spirituality]], [[Survival mode]], [[Mystical experience]]

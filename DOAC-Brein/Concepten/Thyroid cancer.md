@@ -17,4 +17,4 @@ afleveringen: 1
 - Franse databasestudie (Jean-Luc Faillie): diabetici die de middelen 3 jaar gebruikten (tussen 2006 en ± 2015) hadden 50-75% meer kans op schildklierkanker; het is nog niet bevestigd en het Europese geneesmiddelenbureau is niet overtuigd. De basiskans is 1,2% in een leven en 84% overleeft. ⚠️ — [[0346 - Ozempic Expert Ozempic Increases This Disease By A Factor Of 9! They're L]] `1:11:48`
 
 ## Verwant
-[[Gut health]], [[Comfort eating]], [[Addiction]], [[Adverse childhood experiences]], [[Yo-yo dieting]], [[Diet culture]], [[Longevity]], [[Pancreatitis]], [[Muscle mass]], [[Unknown unknowns]], [[Addiction transfer]], [[Stigma]], [[Trauma]], [[Exercise]], [[Public health policy]]
+[[Sarcopenia]], [[Addiction transfer]], [[Reward system]], [[Trauma]], [[Muscle mass]], [[Adverse childhood experiences]], [[Bariatric surgery]], [[Suicide risk]], [[Obesity]], [[Diet culture]], [[Ultra-processed food]], [[Pancreatitis]], [[Longevity]], [[Obesogenic environment]], [[Nutrition]]

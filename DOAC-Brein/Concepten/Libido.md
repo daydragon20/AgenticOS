@@ -47,4 +47,4 @@ afleveringen: 3
 - **Kwartaaldag voor het stel**: Blokkeer een vrijdag per kwartaal in beide agenda's → Plan iets samen (wandeling, hike, bad, massage) → Praat over iets anders dan de kinderen → Seks hoeft niet het doel te zijn — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]] `1:31:00`
 
 ## Verwant
-[[Testosterone]], [[Estrogen]], [[Hormonal contraception]], [[Communication]], [[Sex therapy]], [[Pornography]], [[Menopause]], [[Parental investment]], [[Sex hormone binding globulin]], [[Intrasexual competition]], [[Muscle growth]], [[Sexual desire]], [[Immunocompetence]], [[Father absence]], [[Anxiety]]
+[[Testosterone]], [[Hormonal contraception]], [[Estrogen]], [[Menopause]], [[Pornography]], [[Communication]], [[Sex therapy]], [[Menstrual cycle]], [[Parental investment]], [[Progestin]], [[Depression]], [[Adolescent brain development]], [[Bateman's principle]], [[Intrasexual competition]], [[Fertility awareness method]]

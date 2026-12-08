@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 16
+afleveringen: 17
 ---
 # Caffeine
 
-*Komt voor in 16 aflevering(en).*
+*Komt voor in 17 aflevering(en).*
 
 ## Hoe gasten het zien
 - Gevoeligheid is genetisch; een hoge halfwaardetijd, maar niet per se problematisch in de ochtend. — [[0065 - The Secret To A Good Nights Sleep with Stephanie Romiszewski]]
@@ -20,6 +20,7 @@ afleveringen: 16
 - Blijft lang in lichaam en brein hangen (halfwaardetijd ± 6 uur) en verstoort daardoor de slaap van veel vrouwen. — [[0359 - The Menopause Doctor This Diet Delays Menopause! They're Lying To You Abo]]
 - Werkt na ongeveer 15 minuten; gebruik strategisch met een dutje, en vermijd het in het vliegtuig. — [[0373 - The Woman Who Helps Athletes Sleep Stop Having Showers Just Before Bed! N]]
 - Pre-workout en cafeine zijn optioneel; bovengrens waar problemen beginnen is ongeveer 1000 mg per dag. — [[0384 - The Muscle Building Expert “Creatine Loading Is a Waste Of Time!”, They’r]]
+- Lijkt op adrenaline; matig goed, te veel houdt je in sympathische stand. — [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]]
 - Ergogeen hulpmiddel dat slaaptekort deels compenseert maar niet de volle prestatie terugbrengt; goed uitgerust plus cafeïne is het best. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]]
 
 ## Advies
@@ -47,6 +48,7 @@ afleveringen: 16
 - **Gebruik een nappuccino voor een alertheidsboost in de late ochtend of vroege middag.** — Cafeïne en dutje werken tegelijk en geven een paar uur meer alertheid dan elk apart. — [[0373 - The Woman Who Helps Athletes Sleep Stop Having Showers Just Before Bed! N]] `54:36`
 - **Hydrateer in het vliegtuig en pas alvast je slaap- en eetmomenten aan de nieuwe tijdzone aan.** — Uitdroging, cafeïne en alcohol verergeren jetlag en maken slapen lastiger. — [[0373 - The Woman Who Helps Athletes Sleep Stop Having Showers Just Before Bed! N]] `1:11:18`
 - **Begin met zo weinig cafeine als je nodig hebt en gebruik pre-workout alleen als je echt te weinig energie hebt.** — Niet iedereen heeft stimulantia nodig; bij veel energie is er geen reden. — [[0384 - The Muscle Building Expert “Creatine Loading Is a Waste Of Time!”, They’r]] `49:34`
+- **Beperk koffie tot één of twee kopjes per dag.** — Cafeïne houdt je sympathisch; de voordelen komen van vezels en polyfenolen. — [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]] `01:17:42`
 - **Wees uitgerust én gecafeïneerd als je beste prestatie wilt, en vertrouw niet op cafeïne om slaaptekort goed te maken.** — Cafeïne brengt je terug naar normaal, niet naar het niveau van uitgerust plus cafeïne. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `35:41`
 
 ## Inzichten
@@ -96,6 +98,7 @@ afleveringen: 16
 - Een nappuccino: drink cafeïne en doe direct een dutje van 20 tot 30 minuten; de cafeïne werkt na circa 15 minuten dus je moet binnen 5 tot 10 minuten inslapen. Onderzoek laat zien dat het combineren een paar uur meer alertheid en prestatie geeft dan cafeïne of dutje alleen. — [[0373 - The Woman Who Helps Athletes Sleep Stop Having Showers Just Before Bed! N]] `54:36`
 - In het vliegtuig: hydrateren (uitdroging verergert jetlag), slaap- en maaltijdtijden alvast op de nieuwe tijdzone zetten, een reisslaapkit (oogmasker, oordoppen, noise cancelling koptelefoon, eigen kussen), cafeïne en alcohol minimaal houden. — [[0373 - The Woman Who Helps Athletes Sleep Stop Having Showers Just Before Bed! N]] `1:11:18`
 - Pre-workout en cafeine zijn optioneel; bovengrens waar gezondheidsproblemen kunnen beginnen is ongeveer 1000 mg cafeine per dag; sommige pre-workouts bevatten 250-550 mg per portie. Begin met zo weinig mogelijk dat je op gang helpt. — [[0384 - The Muscle Building Expert “Creatine Loading Is a Waste Of Time!”, They’r]] `49:34`
+- Cafeïne lijkt op adrenaline en houdt je in sympathische stand; koffie is vooral goed om oplosbare vezels en polyfenolen die de darmbacteriën voeden. Eén of twee koffie per dag is prima, zes is toxisch. — [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]] `01:17:11`
 - Cafeïne herstelt prestatie bij slaaptekort naar normaal, maar niet naar het hogere niveau van uitgerust plus cafeïne; je voelt je even goed, maar presteert slechter (meta-analyse onder leiding van collega Ben House). — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `35:41`
 - Kafeïne van 200 tot 400 mg per dag hangt correlatief samen met minder dementie, niet causaal bewezen. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `2:03:11`
 
@@ -107,4 +110,4 @@ afleveringen: 16
 - **Nappuccino**: Drink een cafeïnehoudende drank (bijvoorbeeld espresso) in de late ochtend of vroege middag. → Ga direct een dutje doen van 20 tot 30 minuten, met een wekker. → Zorg dat je binnen 5 tot 10 minuten inslaapt, voordat de cafeïne gaat werken (na ongeveer 15 minuten). → Word wakker: cafeïne en dutje werken samen en geven een paar uur extra alertheid. — [[0373 - The Woman Who Helps Athletes Sleep Stop Having Showers Just Before Bed! N]] `54:36`
 
 ## Verwant
-[[Sleep]], [[Circadian rhythm]], [[Melatonin]], [[Longevity]], [[Trauma]], [[Sleep debt]], [[Anxiety]], [[Vitamin D]], [[Gratitude]], [[Depression]], [[Cortisol]], [[Protein]], [[Alcohol]], [[Creatine]], [[Mental health]]
+[[Sleep]], [[Circadian rhythm]], [[Melatonin]], [[Longevity]], [[Trauma]], [[Depression]], [[Anxiety]], [[Sleep debt]], [[Vitamin D]], [[Gratitude]], [[Insulin resistance]], [[Protein]], [[Gut microbiome]], [[Cortisol]], [[Exercise]]

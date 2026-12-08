@@ -26,4 +26,4 @@ afleveringen: 4
 - Het idee voor het Fyre-app kwam uit het boeken van rappers via tussenpersonen: de markt was ondoorzichtig en hij wilde directe toegang tot artiesten via technologie. — [[0202 - (EXCLUSIVE) Billy McFarland The Man Behind The Infamous Fyre Festival Dis]] `25:22`
 
 ## Verwant
-[[Focus]], [[Product-market fit]], [[Hiring]], [[Fundraising]], [[Marketing]], [[Authenticity]], [[Entrepreneurship]], [[Imposter syndrome]], [[Happiness]], [[Leadership]], [[Relationships]], [[Burnout]], [[Delegation]], [[Ambitie]], [[Schaal en cultuur]]
+[[Hiring]], [[Focus]], [[Product-market fit]], [[Marketing]], [[Fundraising]], [[Authenticity]], [[Leadership]], [[Imposter syndrome]], [[Happiness]], [[Entrepreneurship]], [[Delegation]], [[Burnout]], [[Relationships]], [[Rider welzijn]], [[Identiteit en werk]]

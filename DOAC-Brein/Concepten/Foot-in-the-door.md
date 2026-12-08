@@ -13,4 +13,4 @@ afleveringen: 1
 - **Vraag om kleine gunsten om aantrekking te vergroten.** — Wie een gunst doet, gaat de ander leuker vinden (cognitieve dissonantie) en stemt eerder in met grotere verzoeken. — [[0379 - The Dating Doctor Start Dating Like It's Your Job!, Dating Apps Are Impac]] `1:21:20`
 
 ## Verwant
-[[Pornography addiction]], [[Status]], [[Novelty]], [[Addiction]], [[Compromise]], [[Vulnerability]], [[Sublimation]], [[Dating apps]], [[Game of please no]], [[Selection criteria]], [[Forgiveness]], [[Social media]], [[Pickup artistry]], [[Communication]], [[Monogamy]]
+[[Pickup artistry]], [[Novelty]], [[Monogamy]], [[Vulnerability]], [[Acceptance]], [[Pornography addiction]], [[Dating apps]], [[Seduction]], [[Attachment]], [[Forgiveness]], [[Loneliness]], [[Marketing]], [[Functional analysis]], [[Rejection]], [[Crisis of disappointment]]

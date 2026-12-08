@@ -20,4 +20,4 @@ afleveringen: 2
 - Rigide genderstereotypen onthouden mannen aanraking, dankbaarheid en kwetsbaarheid, wat bijdraagt aan eenzaamheid, kortere levensduur en hogere suïciderisico's. — [[0219 - The Happy Life Scientist How To FINALLY Beat Stress, Worry & Uncertainty!]] `1:25:26`
 
 ## Verwant
-[[Gratitude]], [[Grief]], [[Emotional intimacy]], [[Self-discovery]], [[Addiction]], [[Terminal illness]], [[People pleasing]], [[Self-care]], [[Legacy]], [[Relationships]], [[Forgiveness]], [[Narcotics Anonymous]], [[Positive thinking]], [[Cancel culture]], [[Attachment style]]
+[[Gratitude]], [[Grief]], [[Attachment style]], [[Fear of abandonment]], [[Breast cancer]], [[Self-care]], [[Ageing]], [[Terminal illness]], [[Hormone replacement therapy]], [[Purpose]], [[Hypnosis]], [[Trauma]], [[Career]], [[Positive thinking]], [[Proactivity]]

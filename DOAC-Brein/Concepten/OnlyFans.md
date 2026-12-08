@@ -18,4 +18,4 @@ afleveringen: 1
 - Lust: OnlyFans is veiliger voor makers dan escort, en ze krijgen direct betaald; mensen zouden voor porno moeten betalen zodat makers eerlijk verdienen. — [[0396 - The Big Porn Debate (3 Experts Debate) The Unseen Dangers Of Nofap, The A]] `1:24:06`
 
 ## Verwant
-[[Variable reward]], [[Pornography addiction]], [[Delayed gratification]], [[Shame cycle]], [[Sex education]], [[Erotic film]], [[Emotion regulation]], [[Ethical pornography]], [[Moral incongruence]], [[Parenting]], [[Social and emotional learning]], [[Kindling effect]], [[Erectile dysfunction]], [[Social media algorithm]], [[Parasocial relationship]]
+[[Celibacy]], [[Emotion regulation]], [[Dopamine]], [[Pornography addiction]], [[Purpose]], [[Parasocial relationship]], [[NoFap]], [[Social and emotional learning]], [[Erectile dysfunction]], [[Moral incongruence]], [[Sex education]], [[Body image]], [[Kindling effect]], [[Variable reward]], [[Desensitization]]

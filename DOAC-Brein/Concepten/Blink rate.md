@@ -19,4 +19,4 @@ afleveringen: 1
 - Op een podium of vergadering neem je de gemiddelde knipperfrequentie van de zaal; neemt die toe dan wissel je van onderwerp. Een afnemende knipperfrequentie bij investeerders wijst op de meest geïnteresseerde persoon. ⚠️ — [[0421 - The Leading Body Language & Behaviour Expert Manipulation Tricks The Mili]] `31:13`
 
 ## Verwant
-[[Milgram experiment]], [[Novelty]], [[Composure]], [[Habituation]], [[Elicitation]], [[Habit]], [[Social needs]], [[FATE model]], [[Identity]], [[Communication]], [[ACSS model]], [[PCP model]], [[Cognitive dissonance]], [[Loneliness]], [[Comfort]]
+[[Novelty]], [[Dopamine]], [[Habit]], [[ACSS model]], [[Elicitation]], [[Composure]], [[Fractionation]], [[Mindfulness]], [[Five Cs of behavior profiling]], [[Loneliness]], [[Authority]], [[FATE model]], [[Social needs]], [[Confidence]], [[Discipline]]

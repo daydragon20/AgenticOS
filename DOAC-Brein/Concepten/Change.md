@@ -26,4 +26,4 @@ afleveringen: 5
 - Een andere omgeving (zoals een semester in het buitenland) maakt verandering makkelijker omdat vrienden en familie je gedragsverandering vaak niet waarderen. — [[0435 - Charisma Teacher Psychology Of Why People Don't Like You! People Are Attr]] `10:47`
 
 ## Verwant
-[[Trauma]], [[Leadership]], [[Authenticity]], [[Happiness]], [[Resilience]], [[Attraction]], [[Narcissism]], [[Career]], [[Self-awareness]], [[Boundaries]], [[Addiction]], [[Longevity]], [[Courage]], [[Communication]], [[Meaning]]
+[[Trauma]], [[Leadership]], [[Authenticity]], [[Happiness]], [[Resilience]], [[Attraction]], [[Career]], [[Boundaries]], [[Narcissism]], [[Self-awareness]], [[Comfort zone]], [[Purpose]], [[Meaning]], [[Courage]], [[Longevity]]

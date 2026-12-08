@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 11
+afleveringen: 12
 ---
 # Fundraising
 
-*Komt voor in 11 aflevering(en).*
+*Komt voor in 12 aflevering(en).*
 
 ## Hoe gasten het zien
 - Seed van 2,7 miljoen pond van Index Ventures, later grote rondes; een toegezegde ronde viel drie dagen voor sluiting weg. — [[0088 - Deliveroo Founder - From £0 to £5 Billion Will Shu]]
@@ -13,6 +13,7 @@ afleveringen: 11
 - Geld ophalen bij leden en kennissen in plaats van banken, onder andere voor Babington House en New York. — [[0163 - Soho House Founder How I Built The World’s Most Exclusive Club Nick Jones]]
 - Kapitaal ophalen moet aansluiten bij het doel van het bedrijf; reference checks en bordbeheer zijn cruciaal. — [[0189 - Whoop Founder How I Built A $3.6 BILLION Company & BEAT Apple! Will Ahmed]]
 - Investeerders vragen aan vrouwelijke oprichters vaker naar risico (downside) en aan mannen naar groei (upside); wees daarop voorbereid. — [[0280 - Trinny Woodall How She Went From Drug Addict To Building A $300m Business]]
+- Codie's vier hefbomen om geld op te halen: profit, growth, history, story (de Midas Touch). — [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]]
 - Geld ophalen is een misvatting als noodzaak; je hoeft niet te raisen om te slagen. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]]
 
 ## Advies
@@ -28,6 +29,7 @@ afleveringen: 11
 - **Check investeerders met reference checks en bedenk hoe je je bestuur beheert als het slecht gaat.** — Je leert wie investeerders echt zijn wanneer een gelovige een niet-gelovige wordt. — [[0189 - Whoop Founder How I Built A $3.6 BILLION Company & BEAT Apple! Will Ahmed]] `1:25:55`
 - **Wees bij pitches bereid op de risicovraag en neem investeerders mee door je hele verhaal.** — Investeerders hebben vooroordelen; vrouwelijke oprichters krijgen vaker downside-vragen. — [[0280 - Trinny Woodall How She Went From Drug Addict To Building A $300m Business]] `41:30`
 - **Kies je investeerders ook zelf: vraag wat ze bijdragen.** — Je hebt iets in handen: wil je hen in je bedrijf? — [[0280 - Trinny Woodall How She Went From Drug Addict To Building A $300m Business]] `44:37`
+- **Haal geld op met profit, growth, history of story.** — Een van deze vier is voldoende om kapitaal aan te trekken. — [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]] `01:28:22`
 - **Start je bedrijf zonder externe financiering en stuur op winst, niet alleen op omzet.** — Je overleeft en blijft doorgaan; geldophalen en omzetcijfers zijn geen einddoel. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]] `10:01`
 
 ## Inzichten
@@ -58,12 +60,14 @@ afleveringen: 11
 - Trinny noemt het een vrouwelijke eigenschap om het hele plaatje te schetsen; tegenover vooral mannelijke investeerders bouwde ze de pitch stap voor stap op (hiermee beginnen we, hieruit volgt dit, dan dat) zodat ze één punt hadden om de puntjes te verbinden. Mensen hebben informatie op verschillende manieren nodig. ⚠️ — [[0280 - Trinny Woodall How She Went From Drug Addict To Building A $300m Business]] `40:58`
 - Investeerders vragen vrouwen vaker hoe je je downside beschermt en mannen hoe je je upside maximaliseert; Trinny leerde dit voor te zijn door drie risico-antwoorden kort te noemen en dan op groei in te gaan. ⚠️ — [[0280 - Trinny Woodall How She Went From Drug Addict To Building A $300m Business]] `42:01`
 - Toen een investeerder zei dat het alleen voor millennials werkte omdat vrouwen van haar leeftijd niet online make-up kopen, vertrok ze en wist ze dat ze die investeerder niet wilde. Je bepaalt ook of zij bij jou passen: vraag wat ze bijdragen aan andere bedrijven. — [[0280 - Trinny Woodall How She Went From Drug Addict To Building A $300m Business]] `43:34`
+- Kapitaal ophalen kan op vier manieren: winst, groei, track record, of een goed verhaal; wie niets heeft, begint met het verhaal. — [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]] `01:28:22`
 - De misvatting bij jonge ondernemers is dat je geld moet ophalen en dat grote omzet het einddoel is. Winstgevend zijn is belangrijker; MicroSolutions was in acht jaar elke maand winstgevend. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]] `10:01`
 
 ## Protocollen
 - **Opnieuw beginnen na het wegvallen van team en financiering**: Wees eerlijk tegen het team dat zonder financiering geen banen zijn → Laat een vertrouwde vriend helpen met praktische zaken en het symbolisch opruimen van het kantoor → Pak de leer van de eerste ronde mee: een meer uitgewerkt voorstel en een bijna volledige vergunningsaanvraag → Bel oud-collega's en netwerk opnieuw voor een nieuw team → Zoek een nieuwe investeerder; de eerste ronde levert beter verkopen en minder risico voor nieuwkomers — [[0107 - Starling Bank Building a $1.5 Billion Business Against The Odds Anne Bode]] `43:22`
 - **Eerste test van een goed-doel-idee in een avond**: Krijg een locatie en een uur open bar gratis. → Laat gasten bij de ingang 20 dollar in een doorzichtige doos doen. → Beloof dat 100% van de doos naar het doel gaat. → Hang foto's op van het probleem en de oplossing. → Tel het geld en deel foto's van de eerste put of het eerste resultaat met iedereen die kwam. — [[0153 - How I Raised $700 Million Charity Water Founder]] `53:22`
 - **Pitch aan investeerders (volgens Trinny)**: Neem de investeerder mee door het hele verhaal: we beginnen hier, dan hierheen, dan daarheen. → Noem drie korte manieren waarop je het risico (downside) beheerst. → Ga dan naar hoe je de upside maximaliseert. → Vraag wat de investeerder bijdraagt aan andere bedrijven. — [[0280 - Trinny Woodall How She Went From Drug Addict To Building A $300m Business]] `41:30`
+- **Geld ophalen: Midas Touch (Codie)**: Profit: gebruik huidige winst. → Growth: gebruik groei als er geen winst is. → History: gebruik eerdere successen. → Story: gebruik een overtuigend verhaal als je niets hebt. — [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]] `01:28:22`
 
 ## Verwant
-[[Entrepreneurship]], [[Work-life balance]], [[Hiring]], [[Leadership]], [[Product-market fit]], [[Resilience]], [[Focus]], [[Delegation]], [[Parenting]], [[Authenticity]], [[Sleep]], [[Relationships]], [[Habits]], [[Burnout]], [[Happiness]]
+[[Entrepreneurship]], [[Work-life balance]], [[Hiring]], [[Leadership]], [[Resilience]], [[Product-market fit]], [[Focus]], [[Delegation]], [[Authenticity]], [[Parenting]], [[Communication]], [[Motivation]], [[Purpose]], [[Co-founder]], [[Marketing]]

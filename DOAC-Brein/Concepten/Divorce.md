@@ -67,4 +67,4 @@ afleveringen: 15
 - Na de menopauze, door de lange leeftijd daarna, stijgt het aantal scheidingen na 50 dat door vrouwen wordt ingezet: de partner die goed was voor gezinsopbouw past niet per se bij de volgende levensfase. ⚠️ — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `12:48`
 
 ## Verwant
-[[Parenting]], [[Resilience]], [[Mental health]], [[Relationships]], [[Leadership]], [[Grief]], [[Attraction]], [[Communication]], [[Marriage]], [[Authenticity]], [[Social media]], [[Emotional regulation]], [[Decision making]], [[Intuition]], [[Creativity]]
+[[Parenting]], [[Resilience]], [[Leadership]], [[Relationships]], [[Mental health]], [[Grief]], [[Attraction]], [[Marriage]], [[Communication]], [[Creativity]], [[Emotional regulation]], [[Authenticity]], [[Social media]], [[Intuition]], [[Decision making]]

@@ -47,4 +47,4 @@ afleveringen: 9
 - **CAT: Calm, Art, Transcendence**: Calm: kalmeer je angstige brein (benader het als een bang dier) → Art: maak iets, zoals kunst, een bedrijf of een podcast; ga erin op → Transcendence: flow waarin het zelfbesef wegvalt en creatie door je heen beweegt — [[0418 - Dr. Martha Beck (Oprah's Life Coach) I Nearly Died, So I Stopped Lying! W]] `40:34`
 
 ## Verwant
-[[Gratitude]], [[Purpose]], [[Meditation]], [[Grief]], [[Resilience]], [[Entrepreneurship]], [[Anxiety]], [[Happiness]], [[Panic attack]], [[Loneliness]], [[Hard work]], [[Money]], [[Depression]], [[Relationship]], [[Relationships]]
+[[Gratitude]], [[Purpose]], [[Meditation]], [[Grief]], [[Resilience]], [[Depression]], [[Loneliness]], [[Anxiety]], [[Panic attack]], [[Hard work]], [[Entrepreneurship]], [[Happiness]], [[Money]], [[Relationship]], [[Neuroplasticity]]

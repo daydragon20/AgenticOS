@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 20
+afleveringen: 22
 ---
 # Networking
 
-*Komt voor in 20 aflevering(en).*
+*Komt voor in 22 aflevering(en).*
 
 ## Hoe gasten het zien
 - Weten hoe je iets vraagt aan iemand die geen reden heeft om ja te zeggen: specifiek, onderzocht, met respect voor hun tijd. — [[0060 - Lessons From 50 Of The Worlds Greatest Minds with Jake Humphrey]]
@@ -17,6 +17,7 @@ afleveringen: 20
 - Relaties met assistenten van CEO's en consistente vriendelijkheid ontsluiten toegang. — [[0285 - Spotify Founder “Spotify Was A Stupid Idea!” How A 23 Year Old Shy, Under]]
 - Een lange, gedetailleerde DM aan Steven twee jaar eerder plantte een zaadje dat later sponsoring opleverde. — [[0347 - Russ Cook (Hardest Geezer) I Haven't Told The Whole Truth About Africa!,]]
 - Een gerichte strategie wie je moet kennen en van wie je kunt leren; geen massaal visitekaartjes uitdelen. — [[0417 - Reid Hoffman, LinkedIn Founder It’s Time To Quit Your Job When You Feel T]]
+- Een netwerk dat je voedt zonder iets terug te eisen, waarbij karma terugvloeit en waarde zit in kennis van de juiste mensen. — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]]
 - Beter te zien als het opbouwen van vertrouwensrelaties over tijd. — [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]]
 
 ## Advies
@@ -38,6 +39,11 @@ afleveringen: 20
 - **Begin lang voor je geld of een contract nodig hebt met het gesprek met investeerders, partners en talent.** — Wie pas om geld vraagt als hij het nodig heeft, begint op het slechtste moment. — [[0417 - Reid Hoffman, LinkedIn Founder It’s Time To Quit Your Job When You Feel T]] `46:24`
 - **Bouw een netwerkstrategie rond je project.** — Netwerk is bijna altijd cruciaal voor het eerste team; massaal kaartjes uitdelen niet. — [[0417 - Reid Hoffman, LinkedIn Founder It’s Time To Quit Your Job When You Feel T]] `2:02:32`
 - **Wees beschermend over met wie je omgaat, want je gaat denken en praten zoals zij.** — Dit bracht hem binnen 18 maanden op een niveau waar hij anders 8-9 jaar voor nodig had. — [[0441 - MrBeast If You Want To Be Liked, Don't Help People! I Lost Tens Of Millio]] `19:15`
+- **Vraag om inbreng van rijke mensen dicht bij huis.** — Rijke mensen die niemand kent stellen zich vaak open en geven je een eerste kans. — [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]] `30:28`
+- **Bouw je netwerk via evenementen van banken en accountantskantoren.** — Jonge ambitieuze mensen worden vaak uitgenodigd en krijgen zo mentoren. — [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]] `49:11`
+- **Investeer in je netwerk en kies mensen die hun inkomen ook vergroten.** — Je bent een functie van wie je omringt en netwerken geven op termijn kansen. — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]] `03:37`
+- **Bouw een systeem om relaties te onderhouden en geef zonder te vragen.** — Karma stroomt terug en een netwerk geeft kansen op lange termijn. — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]] `1:57:41`
+- **Leer, begin en gebruik fouten om te leren.** — Je kunt niet falen als je jezelf blijft opleiden. — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]] `2:06:31`
 - **Ga naar de bruiloft van een vriend die jou ooit hielp.** — Loyaliteit en timing leiden soms tot levensveranderende ontmoetingen. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `1:08:27`
 - **Investeer in positieve interacties voor je iets groots vraagt.** — Een grote poel positieve ervaringen maakt ja zeggen makkelijker. — [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]] `28:29`
 - **Bouw vertrouwensrelaties op lange termijn in plaats van te 'netwerken'.** — Luck is een lang spel en zaadjes ontkiemen later. — [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]] `1:06:40`
@@ -73,6 +79,12 @@ afleveringen: 20
 - De PayPal-maffia ontstond door een hoge dichtheid aan risiconemende, contrarian talenten; de beursgang viel in een technologiewinter en door de eBay-overname hadden zij geld en netwerk terwijl Valley-investeerders het consumenteninternet als afgerond zagen. Zo konden zij zelf YouTube, LinkedIn e.d. financieren. — [[0417 - Reid Hoffman, LinkedIn Founder It’s Time To Quit Your Job When You Feel T]] `39:42`
 - Begin gesprekken met investeerders, partners of talent ruim voordat je iets nodig hebt; 'always be recruiting' betekent praten met talent ook als je nu geen functie hebt. — [[0417 - Reid Hoffman, LinkedIn Founder It’s Time To Quit Your Job When You Feel T]] `46:24`
 - Je hebt een strategie nodig voor je netwerk (wie, waarom, hoe) in plaats van massaal handen schudden; ondernemen is een teamsport en een slecht teambouwer slaagt niet op schaal. — [[0417 - Reid Hoffman, LinkedIn Founder It’s Time To Quit Your Job When You Feel T]] `2:02:32`
+- Verwar beroemd niet met rijk: de rijkste man bij jou in de straat die een sproeierkopbedrijf begon, laat je vaak helpen; de eerste helpers van Daniel waren niemand op social media. — [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]] `30:28`
+- Middelen komen voort uit kennis, netwerk en reputatie; jongeren hebben een netwerksuperkracht omdat banken en accountantskantoren ze op evenementen uitnodigen. — [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]] `48:40`
+- Rijke mensen verdienen door toegang en arbitrage, zoals vroege toegang tot een IPO die verwachtte te verdubbelen. — [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]] `02:11:33`
+- Je bent een functie van wie je omringt; zoek mensen die hun inkomen en kansen ook willen vergroten, dan wordt het veel makkelijker. — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]] `03:37`
+- Relaties zijn onderschat als rijkdomshefboom: Harry Stubbings (20VC) verzamelde 750 miljoen aan fondsgeld door lange gesprekken met rijke mensen; Desh Mackan bouwde Iconic op vriendschappen in Silicon Valley. ⚠️ — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]] `1:54:36`
+- Een netwerk werkt als je erin stopt: vraag hoe je kunt helpen, introduceer mensen en wacht niet op wat je eruit haalt; karma stroomt terug en wie alleen onttrekt, laat het netwerk instorten. — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]] `1:57:41`
 - Luck zeilt zelden solo: het komt via andere mensen, dus je moet een bemanning werven. — [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]] `18:42`
 - Elke interactie is een druppel water: helder positief, rood negatief. Bij een lange relatie met veel heldere druppels telt één rode nauwelijks; bij een vreemde kleurt een ongepaste vraag meteen de hele poel. — [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]] `27:58`
 - Als vuistregel zijn vijf positieve interacties nodig voor elke negatieve (door Steven toegeschreven aan het 'Losada-principe'), zodat feedback beter aankomt. ⚠️ — [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]] `29:00`
@@ -82,4 +94,4 @@ afleveringen: 20
 - **Een drukke persoon goed benaderen**: Doe onderzoek naar de persoon → Maak je vraag specifiek en passiegedreven → Erken dat de persoon weinig tijd heeft → Overweeg een spraakbericht → Neem het voordeel van de twijfel als iets onhandig overkomt — [[0060 - Lessons From 50 Of The Worlds Greatest Minds with Jake Humphrey]] `1:17:00`
 
 ## Verwant
-[[Resilience]], [[Leadership]], [[Parenting]], [[Entrepreneurship]], [[Communication]], [[Relationships]], [[Purpose]], [[Mentorship]], [[Self-awareness]], [[Gratitude]], [[Mental health]], [[Product-market fit]], [[Culture]], [[Feedback]], [[Motivation]]
+[[Resilience]], [[Leadership]], [[Communication]], [[Entrepreneurship]], [[Parenting]], [[Purpose]], [[Relationships]], [[Mentorship]], [[Self-awareness]], [[Gratitude]], [[Motivation]], [[Mental health]], [[Product-market fit]], [[Authenticity]], [[Culture]]

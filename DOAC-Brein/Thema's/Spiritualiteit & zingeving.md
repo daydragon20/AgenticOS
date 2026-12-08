@@ -3,10 +3,10 @@ type: thema
 ---
 # Spiritualiteit & zingeving
 
-67 afleveringen.
+73 afleveringen.
 
 ## Kernconcepten
-[[Purpose]], [[Meditation]], [[Addiction]], [[Trauma]], [[Identity]], [[Meaning]], [[Ego]], [[Loneliness]], [[Grief]], [[Social media]], [[Happiness]], [[Resilience]], [[Artificial intelligence]], [[Gratitude]], [[Psychedelics]], [[Work-life balance]], [[Self-awareness]], [[Spirituality]], [[Therapy]], [[Consciousness]], [[Forgiveness]], [[Depression]], [[Sleep]], [[Authenticity]], [[Fear]], [[Creativity]], [[Faith]], [[Meaning of life]], [[Vulnerability]], [[Anxiety]], [[Goal setting]], [[Entrepreneurship]], [[Burnout]], [[Neuroplasticity]], [[Dopamine]], [[Emotional regulation]], [[Religion]], [[Relationships]], [[Community]], [[Honesty]]
+[[Meditation]], [[Purpose]], [[Addiction]], [[Identity]], [[Ego]], [[Trauma]], [[Meaning]], [[Artificial intelligence]], [[Grief]], [[Loneliness]], [[Resilience]], [[Social media]], [[Happiness]], [[Consciousness]], [[Gratitude]], [[Psychedelics]], [[Spirituality]], [[Forgiveness]], [[Work-life balance]], [[Self-awareness]], [[Creativity]], [[Therapy]], [[Religion]], [[Faith]], [[Depression]], [[Sleep]], [[Authenticity]], [[Fear]], [[Meaning of life]], [[Vulnerability]], [[Anxiety]], [[Goal setting]], [[Community]], [[Entrepreneurship]], [[Burnout]], [[Suffering]], [[Perfectionism]], [[Mortality]], [[Neuroplasticity]], [[Dopamine]]
 
 ## Afleveringen
 - [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]]
@@ -23,6 +23,12 @@ type: thema
 - [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]]
 - [[0588 - Archaeology WARNING They Secretly Found Antarctica 300 Years Before Us -]]
 - [[0586 - Christian Apologist The Truth About Christianity (And Why Atheism Is Fadi]]
+- [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]]
+- [[0515 - Atheist vs Christian vs Spiritual Thinker The Paperclip Problem That Expo]]
+- [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]]
+- [[0508 - Roman Yampolskiy These Are The Only 5 Jobs That Will Remain In 2030 & Pro]]
+- [[0499 - Ex-Google Exec (Mo Gawdat) on AI The Next 15 Years Will Be Hell Before We]]
+- [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]]
 - [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]]
 - [[0493 - Eric Weinstein (Ex-Harvard Physicist) The Collapse Has Already Started! J]]
 - [[0491 - Dr K (Bad Habit Addiction Doctor) The Truth About Dopamine, Addiction, Po]]

@@ -24,4 +24,4 @@ afleveringen: 2
 - **Nepvriend testen met een verrassing**: Kies iemand van wie je twijfelt → Benader van opzij zodat hij zich niet kan voorbereiden → Let op een micro-expressie van minder dan een seconde → Vergelijk met de glimlach die erna komt — [[0334 - The Manipulation Expert You're Being Manipulated!, Use Jealousy To Manipu]] `56:01`
 
 ## Verwant
-[[Emotional contagion]], [[Body language]], [[Confidence]], [[Sense of urgency]], [[Schadenfreude]], [[Frenemy]], [[Stoicism]], [[Mastery]], [[Emotional regulation]], [[Shadow self]], [[Death ground strategy]], [[Strategy]], [[Mortality]], [[Plan B]], [[Reinvention]]
+[[Emotional contagion]], [[Body language]], [[Confidence]], [[Amor fati]], [[Sense of urgency]], [[Purpose]], [[Death ground strategy]], [[Reinvention]], [[Frenemy]], [[Emotional regulation]], [[Critical thinking]], [[Envy]], [[Narcissism]], [[The sublime]], [[Mortality]]

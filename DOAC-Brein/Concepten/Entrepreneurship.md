@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 74
+afleveringen: 75
 ---
 # Entrepreneurship
 
-*Komt voor in 74 aflevering(en).*
+*Komt voor in 75 aflevering(en).*
 
 ## Hoe gasten het zien
 - Het CEO-schap als eenzaam werk, maar niet noodzakelijk een gevoel van eenzaamheid. — [[0002 - E2 Happiness, Meditation & Weird Wins]]
@@ -106,6 +106,7 @@ afleveringen: 74
 - **Bouw een persoonlijk merk en koppel het aan een verdienmodel met terugkerende omzet.** — Dat is waar geld stroomt; het is goedkoper dan ooit om te beginnen. — [[0453 - EMERGENCY DEBATE They Lied About The Economy Recovering! Is A Financial A]] `1:48:53`
 - **Begin als je ondernemer wilt worden door te werken voor iemand met een bedrijf en zoek dan je kans.** — Goedkoper en makkelijker dan ooit om te starten. — [[0453 - EMERGENCY DEBATE They Lied About The Economy Recovering! Is A Financial A]] `1:14:36`
 - **Werk 24 maanden in de sector waar je later je bedrijf start, voordat je zelf begint.** — Dat geeft basiskennis en een veel hogere slagingskans. — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `41:46`
+- **Begin met een bedrijf op basis van pijn, passie of beroep.** — Je hebt de levering al en loopt minder marktrisico. — [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]] `07:11`
 - **Los een echt groot probleem op in plaats van alleen te concurreren.** — Winst en ethiek hoeven niet te botsen; je hoeft niemand te verslaan als je iets dagelijks nuttigs maakt. — [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]] `01:55:31`
 - **Gebruik een model-agnostische aanpak als je op AI bouwt.** — Je weet niet wat compute straks kost en wat Amerikaanse modellen doen. — [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]] `01:14:38`
 - **Als jonge ondernemer: bouw grenzeloos en wees aanwezig op plekken met kapitaal, onderwijs, beschaving.** — Het ene land kan verslechteren. — [[0602 - Ray Dalio I Predicted The 2008 Crash, I Know What Comes Next]] `1:09:13`
@@ -339,6 +340,9 @@ afleveringen: 74
 - Geld was thuis een bron van stress, maar hij zag ook bij kinderen van de rijken hoe te veel geld motivatie en zingeving kan doden; zijn bedrijven draaiden daarom om het maken van een verschil, niet om geld. — [[0496 - Gavin Newsom, The Next President Of The US America's At Breaking Point &]] `12:19`
 - Een klant die zijn champagne kwam bedanken na een aanzoek liet hem inzien dat zijn werk betekenis had en dat een transactie een relatie is. — [[0496 - Gavin Newsom, The Next President Of The US America's At Breaking Point &]] `23:38`
 - De Democraten falen bij ondernemers: ze begrijpen niet dat je niet pro-job en anti-business kunt zijn; Newsom haat dat de partij andermans succes lijkt te misgunnen. — [[0496 - Gavin Newsom, The Next President Of The US America's At Breaking Point &]] `1:20:18`
+- Iedereen met een bedrijf moet volgens Alex aannemen dat het bedrijf op geleende tijd draait wegens AI-disruptie; het is dus het moment om te heroverwegen of te pivoteren. — [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]] `04:36`
+- Een kans moet je afwegen met de ondernemer: heeft hij case study, kennis, netwerk, middelen en reputatie om te benutten; wat voor de een geweldig is, kan voor de ander een ramp zijn. — [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]] `05:08`
+- Beginnen vanuit pijn, passie of beroep is het makkelijkst: je hebt de back-end al (levering) en hoeft alleen te leren promoten en verkopen; van werknemer naar freelancer is een korte route. — [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]] `07:11`
 - Gawdat vindt dat landen niet afhankelijk moeten blijven van geïmporteerde technologie: de open-source modellen doen ongeveer 80% van wat frontier-modellen doen en je hebt niet het ultieme model nodig voor 90% van de taken. ⚠️ — [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]] `01:15:09`
 - Het interessantste werk voorwaarts is ondernemer zijn: AI gebruiken om bestaande softwareindustrie te vervangen (ERP, Word, CRM). Bij universeel basisinkomen verwacht hij een terugkeer naar ruilhandel, kleinere gemeenschappen en zelfstandigen. ⚠️ — [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]] `01:16:43`
 - Steven betwist dat landen eigen software kunnen maken: ondernemers gaan naar waar talent en geld zijn, gebruikers kiezen het betere product ongeacht herkomst. — [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]] `01:26:30`
@@ -360,4 +364,4 @@ afleveringen: 74
 - **Whiskycocktail van Bublé**: Schenk een klein beetje uit de fles → Meng bruine suiker met vanille en een scheutje bitters → Pers een sinaasappel erin → Zet in de vriezer — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]] `1:03:18`
 
 ## Verwant
-[[Resilience]], [[Leadership]], [[Parenting]], [[Work-life balance]], [[Happiness]], [[Relationships]], [[Communication]], [[Authenticity]], [[Social media]], [[Purpose]], [[Mental health]], [[Creativity]], [[Anxiety]], [[Depression]], [[Gratitude]]
+[[Resilience]], [[Leadership]], [[Parenting]], [[Work-life balance]], [[Happiness]], [[Communication]], [[Relationships]], [[Authenticity]], [[Social media]], [[Purpose]], [[Mental health]], [[Creativity]], [[Anxiety]], [[Depression]], [[Hiring]]

@@ -15,4 +15,4 @@ afleveringen: 1
 - Kruisbandblessures komen 3 tot 4 keer vaker voor bij vrouwen. Oorzaken: Q-hoek, quad-dominantie (kwadriceps doet het meeste werk, hamstrings en billen minder), trainingsstress en niet geleerd hebben te landen, stoppen en draaien. Op topniveau minder door gerichte warming-ups. — [[0426 - The Exercise & Nutrition Scientist The Truth About Exercising On Your Per]] `22:01`
 
 ## Verwant
-[[Vitamin D]], [[Hormone therapy]], [[ACL injury]], [[Sleep]], [[Jet lag]], [[Omega-3]], [[Fasting]], [[Endometriosis]], [[Circadian rhythm]], [[Gut microbiome]], [[Sex differences]], [[Menstrual cycle]], [[Hypothalamus]], [[Cold plunge]], [[Bone health]]
+[[Menstrual cycle]], [[Resistance training]], [[Omega-3]], [[Insulin resistance]], [[Protein]], [[Hormone therapy]], [[Bone health]], [[Endometriosis]], [[Vitamin D]], [[Gut microbiome]], [[Hypothalamus]], [[Jet lag]], [[PCOS]], [[Sauna]], [[Menopause]]

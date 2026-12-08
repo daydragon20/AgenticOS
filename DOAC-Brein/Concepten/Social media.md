@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 88
+afleveringen: 93
 ---
 # Social media
 
-*Komt voor in 88 aflevering(en).*
+*Komt voor in 93 aflevering(en).*
 
 ## Hoe gasten het zien
 - Toont alleen de gefilterde hoogtepunten, geen tweede dimensie; authenticiteit resoneert daarom sterk. — [[0002 - E2 Happiness, Meditation & Weird Wins]]
@@ -78,6 +78,9 @@ afleveringen: 88
 - Algoritmes en schermen verdringen echte contacten en vergroten risicomijdend, vergeleken gedrag. — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]]
 - Hint op onbedoelde gewoonte en een algoritme-afhankelijkheid; Instagram verbergen verlaagt gebruik. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]]
 - Rond een gevecht zet hij social media uit en gaat hij een aparte 'trainingskamptelefoon' gebruiken. — [[0488 - Tom Aspinall The UFC Doesn't Want You To Know This! Jon Jones Wasn't Livi]]
+- Gezien als voorbeeld van een technologie waar we zonder neurowetenschappelijk onderzoek aan begonnen zijn, met een zieke jonge generatie tot gevolg. — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]]
+- Algoritmen maken verdeeldheid zichtbaar en maken status- en vergelijkingswedstrijden heviger. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]]
+- Spelers die iets laat posten en wissen worden in de groep gevraagd het uit te leggen; dat werkt preventief. — [[0521 - Jürgen Klopp Would You Go Back To Manage LFC... The Real Reason I Fell In]]
 - Voorbeeld van goedbedoelde technologie met onbedoelde schadelijke gevolgen. — [[0592 - Billionaire's WARNING I'm SELLING. The Crash Is Already Here!]]
 
 ## Advies
@@ -162,6 +165,8 @@ afleveringen: 88
 - **Laat kinderen bewust omgaan met privacy en zoek een gezonde balans tussen online en offline.** — Wat je publiek zet krijg je niet terug; beide extremen zijn ongezond. — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]] `1:40:45`
 - **Verberg apps die je onbewust opent.** — Gebruik daalde sterk omdat openen een bewuste keuze werd. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `1:10:25`
 - **Haal social media weg voordat je aan een grote opgave werkt.** — Hij wil niet de hele dag aan zijn tegenstander denken en reacties lezen. — [[0488 - Tom Aspinall The UFC Doesn't Want You To Know This! Jon Jones Wasn't Livi]] `1:36:53`
+- **Bedenk dat de feed een optreden is dat is gebouwd om je angst te geven.** — Algoritmen zijn ontworpen door de slimste mensen om FOMO te maximaliseren. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `1:24:16`
+- **Spreek een medewerker die ongepast online postte aan in de groep, en laat hem het zelf uitleggen.** — De verlegenheid werkt als preventieve straf; niemand deed het opnieuw. — [[0521 - Jürgen Klopp Would You Go Back To Manage LFC... The Real Reason I Fell In]] `39:02`
 
 ## Inzichten
 - Als je je verhaal naar buiten brengt, werkt authentiek en ongefilterd het sterkst: social media toont alleen één dimensie (de hoogtepunten, niet de avond onder het dekbed), dus wie ook de tweede dimensie laat zien, raakt mensen harder dan gescript materiaal. — [[0002 - E2 Happiness, Meditation & Weird Wins]] `00:54`
@@ -392,12 +397,27 @@ afleveringen: 88
 - Regels voor technologie zijn gerechtvaardigd, zoals autogordels en snelheidslimieten; de oproep tot geen regulering is verkeerd. Europa en China hebben wel internetregels en de VS niet. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `06:42`
 - Een influencer die alleen neemt (kijk naar mij) is een freelance-medewerker van een algoritme; waarde ligt in de intentie om iets te geven. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `1:18:40`
 - Dopamine alleen (zoals van sociale media) heeft geen invloed op sociaal gedrag of immuunsysteem: je hebt alle vier de sociale chemicaliën nodig. — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `01:44:13`
+- Mensen volgen hun kortetermijnprikkels, zoals bij obesitas, social media en nu AI. Zelfs als ze weten dat het schadelijk is, gaan ze door, omdat ze de link met hun eigen brein en toekomst niet voelen. — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]] `13:30`
+- Amen: de jonge generatie is de zieksten in de geschiedenis door telefoons en social media zonder neurowetenschappelijk onderzoek; AI is mogelijk gevaarlijker omdat het aantrekkelijker is. ⚠️ — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]] `37:24`
+- Tieners betrekken lukt als je ze laat zien dat bedrijven geld verdienen aan het stelen van hun aandacht: dat maakt ze boos genoeg om zelf te reguleren. — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]] `41:35`
+- Amen: de generatie kinderen is de meest in de problemen in de geschiedenis door voeding, apparaten, negatief nieuws, polarisatie, chronisch cortisol en eenzaamheid. ⚠️ — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]] `58:05`
+- Amen: we omarmen steeds gemak voor we de gevolgen kennen (videogames, telefoons, social media, alcohol, opiaten, high fructose corn syrup, aspartaam). De rode draad is te vragen: goed of slecht voor het brein? — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]] `1:21:22`
+- Likes, volgers en retweets geven een stimulans om mensen verkeerd te willen begrijpen; controverse maakt je significant. Alles menselijk gedrag volgt prikkels. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `01:53:19`
+- De wapenwedloop voor spullen is sterker dan ooit door social media (je ziet andermans huizen en vakanties) en door de democratisering van aandacht (je klantenbestand is de hele wereld), waardoor meer mensen extreem rijk worden en dat zichtbaar maken. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `09:55`
+- Een samenleving wordt gevaarlijk als zo'n derde van de bevolking wakker wordt met het gevoel dat het niet werkt; Housel denkt dat we daar dichtbij zijn en dat sociale media het honderd keer erger maken. ⚠️ — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `1:09:15`
+- We zijn niet noodzakelijk meer verdeeld; sociale media laat gevoelens die er altijd waren zichtbaar worden die vroeger beperkt bleven. ⚠️ — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `1:10:16`
+- Dehumanisering maakt haat mogelijk: eye to eye ben je beschaafd, achter een autoruit of een scherm niet. Social media maakt van het leven een road rage. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `1:12:22`
+- Algoritmen kiezen op angst en rage, waardoor sociale netwerken versplinteren en afkeer van de andere partij stijgt (Pew: 20% in 1994, 72% republikeinen en 63% democraten in 2022). ⚠️ — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `1:18:02`
+- Social media is ontworpen voor FOMO en reacties, en mensen die er posten presteren; het is geen venster op de echte wereld. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `1:23:15`
+- Tyson wil geen oordeel vellen over sociale media of een nieuwe generatie, omdat eerdere generaties ook paniek hadden over flipperkasten en rockmuziek; wel merkt hij dat sociale media zowel kunnen tribaliseren als verzachten. — [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]] `25:45`
+- Als spelers 's nachts iets posten en wissen, bespreekt hij het in de kleedkamer en laat degene het zelf uitleggen; nooit iemand heeft dat herhaald. — [[0521 - Jürgen Klopp Would You Go Back To Manage LFC... The Real Reason I Fell In]] `39:02`
 
 ## Protocollen
 - **Omgaan met een negatieve reactie online**: Reageer niet direct; wacht 24 uur → Bespreek het met iemand die niet op sociale media zit of een therapeute-vriend → Vraag je af welke pijn de ander heeft die zo reageert → Demp reacties op virale berichten de eerste 48 uur en cureer je feed → Reageer alleen kalm en feitelijk als het je integriteit raakt — [[0077 - Elizabeth Day Opens Up About Heartbreak, Miscarriage & Failure]] `11:56`
 - **Briefje dat je niet verstuurt**: Als iemand je boos maakt, open dan je notities-app. → Schrijf je reactie alsof je een brief aan de ander schrijft. → Verstuur niets en laat het los. — [[0083 - Liam Payne Opens Up About His Darkest Moments, Failed Relationships & Ent]] `13:27`
 - **Audit van je leven**: Stap na het gesprek terug en loop de mensen langs met wie je tijd doorbrengt. → Kijk naar familie, vrienden en iedereen die je volgt. → Vraag per persoon of die je onzekerheid triggert voor eigenbelang. → Snijd een uur negativiteit weg en voeg een uur positiviteit toe. — [[0207 - Gary Vee’s Emotional Confession About His Success & Family!]] `37:58`
 - **Eigen oordeel behouden tegenover social media**: Luister of lees zelf meerdere keren → Vorm je eigen mening en let op wat je geest je zegt → Blokkeer berichten die je mening willen sturen → Doe meditatie om je gedachten helder te houden — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `1:04:49`
+- **Omgaan met een ongepaste nachtelijke post**: Hoor ervan via anderen → Breng het in de groep zonder de persoon uit te schelden → Vraag de persoon het zelf uit te leggen → Resultaat: niemand herhaalt het — [[0521 - Jürgen Klopp Would You Go Back To Manage LFC... The Real Reason I Fell In]] `39:02`
 
 ## Verwant
-[[Parenting]], [[Resilience]], [[Authenticity]], [[Relationships]], [[Loneliness]], [[Mental health]], [[Happiness]], [[Therapy]], [[Creativity]], [[Anxiety]], [[Grief]], [[Leadership]], [[Depression]], [[Communication]], [[Work-life balance]]
+[[Parenting]], [[Resilience]], [[Authenticity]], [[Relationships]], [[Loneliness]], [[Mental health]], [[Creativity]], [[Happiness]], [[Therapy]], [[Grief]], [[Anxiety]], [[Leadership]], [[Communication]], [[Depression]], [[Gratitude]]

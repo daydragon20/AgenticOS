@@ -29,4 +29,4 @@ afleveringen: 5
 - Het virus SARS-CoV-2 bindt aan de ACE2-receptor die ook oxidatieve stress helpt temperen; mensen met al 'hete motoren' (chronische ziekte) kregen het zwaarst. ⚠️ — [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]] `27:30`
 
 ## Verwant
-[[Sleep]], [[Mitochondria]], [[Bipolar disorder]], [[ADHD]], [[Gut microbiome]], [[Epilepsy]], [[Anxiety]], [[Cortisol]], [[Ultra-processed food]], [[Insulin resistance]], [[Epigenetics]], [[Ketogenic diet]], [[Blue light]], [[Stress]], [[Sugar]]
+[[Mitochondria]], [[Sleep]], [[Epigenetics]], [[Insulin resistance]], [[ADHD]], [[Bipolar disorder]], [[Gut microbiome]], [[Ultra-processed food]], [[Anxiety]], [[Cortisol]], [[Epilepsy]], [[Ketogenic diet]], [[Stress]], [[Blue light]], [[Ketone bodies]]

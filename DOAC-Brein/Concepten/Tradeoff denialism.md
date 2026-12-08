@@ -13,4 +13,4 @@ afleveringen: 1
 - Trade-off denialism: veel debatten behandelen een probleem alsof er geen prijs is. Bij klimaat leidt alles aan het klimaat opofferen tot schade aan mensen, vooral arm in derdewereldlanden. — [[0387 - The Anti-Woke Expert “USA & UK Are Brainwashed!”]] `1:49:50`
 
 ## Verwant
-[[Freedom of reach]], [[Western civilization]], [[Tribalism]], [[Disinformation]], [[National debt]], [[Wokeness]], [[Responsibility]], [[Political correctness]], [[Social media]], [[Religion]], [[Capitalism]], [[Nuclear power]], [[Parenting]], [[Intersectionality]], [[Trade-off]]
+[[Ideology]], [[Responsibility]], [[Nuclear power]], [[Climate change]], [[Western civilization]], [[Stereotype threat]], [[Perception]], [[Loneliness]], [[National debt]], [[Marxism]], [[Political correctness]], [[Parenting]], [[Trade-off]], [[Social media]], [[Masculinity]]

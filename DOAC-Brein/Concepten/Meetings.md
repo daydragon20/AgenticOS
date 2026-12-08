@@ -21,4 +21,4 @@ afleveringen: 2
 - **Amazon-vergaderformat**: Lees het agendapunt in stilte → Laat iedereen zelfstandig bedenken wat de risico's zijn, hoe het beter kan en wat het kan laten mislukken → Begin de discussie → Laat de meest senior persoon als laatste spreken — [[0084 - World Leading Mindset Expert How To Reach Your Full Potential - Matthew S]] `42:27`
 
 ## Verwant
-[[Entrepreneurship]], [[Communication]], [[Parenting]], [[Resilience]], [[Social connection]], [[Action]], [[Fixed mindset]], [[Learned behavior]], [[Psychological safety]], [[Mental health]], [[Skill acquisition]], [[Complacency]], [[Open-mindedness]], [[AI]], [[Habit]]
+[[Social connection]], [[Parenting]], [[Communication]], [[Entrepreneurship]], [[Resilience]], [[Hedonic adaptation]], [[Conformity]], [[Initiative]], [[Wisdom of the crowd]], [[Echo chamber]], [[Habit]], [[Personal brand]], [[Meaning]], [[Complacency]], [[Career]]

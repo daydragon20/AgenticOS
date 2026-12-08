@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 30
+afleveringen: 32
 ---
 # Community
 
-*Komt voor in 30 aflevering(en).*
+*Komt voor in 32 aflevering(en).*
 
 ## Hoe gasten het zien
 - Ze noemt haar volgers 'familia'; een community bouwen waarin elke stem gehoord wordt via een steunteam. — [[0058 - How She Built Her Confidence, and Then an Empire with Krissy Cela]]
@@ -30,6 +30,8 @@ afleveringen: 30
 - Verbondenheid en synchroniciteit met anderen is de kern van veiligheid en herstel. — [[0420 - The Body Trauma Expert Medicating Kids Can Harm Brain Development! Eye Mo]]
 - Mensen willen in 2025 samenkomen en iets tastbaars meemaken; merken moeten staan voor iets. — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]]
 - Een groep mensen die afspreekt samen te groeien; vrienden zijn minstens twee mensen die dat doen. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]]
+- Gevoel van gemeenschap heeft de hoogste correlatie met geluk en welzijn. — [[0510 - Ray Dalio We’re Heading Into Very, Very Dark Times! America & The UK’s De]]
+- Een van de grootste waarden van kerken kan de gemeenschap zijn waarin mensen wekelijks samenkomen. — [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]]
 
 ## Advies
 - **Luister en erken mensen die je persoonlijke berichten sturen, maar probeer geen mentale problemen op te lossen.** — Verkeerd advies kan schade doen; luisteren geeft het gevoel erbij te horen. — [[0058 - How She Built Her Confidence, and Then an Empire with Krissy Cela]] `45:12`
@@ -61,6 +63,7 @@ afleveringen: 30
 - **Bouw een merk met echte-wereld ervaringen en gemeenschap.** — Na covid willen mensen samen zijn en tastbare herinneringen. — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]] `01:08:51`
 - **Neem de tijd om met een tegenstander of vriend in de gedeelde worsteling te groeien.** — Gedeelde worsteling versterkt relaties via verbondenheid. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `54:57`
 - **Sluit je aan bij of start offline community met een gedeelde interesse of doel.** — Offline is het nieuwe online; gemeenschap is wat blijft nu maken bijna gratis is. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `1:12:28`
+- **Bouw een gemeenschap om je heen.** — Gemeenschap heeft de hoogste correlatie met welzijn en geeft je een langer, vreugdevoller leven. — [[0510 - Ray Dalio We’re Heading Into Very, Very Dark Times! America & The UK’s De]] `34:53`
 
 ## Inzichten
 - Na een viral video over depressie (30 miljoen views) kreeg ze 8000 dm's in een week; ze is niet gekwalificeerd om mentale problemen op te lossen en kan alleen luisteren en erkennen. — [[0058 - How She Built Her Confidence, and Then an Empire with Krissy Cela]] `43:40`
@@ -144,10 +147,13 @@ afleveringen: 30
 - Een community is een groep mensen die afspreekt samen te groeien; vrienden zijn minstens twee mensen die dat doen. Gedeelde interesses, gedeelde doelen en gedeelde waarden zijn de startpunten; het verschil met publiek is relatie en waarden. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `1:11:57`
 - Een goede basis tegen eenzaamheid is iemand hebben die om je geeft; bij slechte mentale gezondheid leun je op wie van je houdt. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `1:22:47`
 - Verbinding ontstaat door 'ik ook' te vinden; nieuwsgierig zijn naar hoe iemand zijn mening kreeg en een punt vinden waar je volledig mee instemt valideert zonder te hoeven instemmen en maakt mensen opener. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `1:30:34`
+- Geluk komt van betekenisvol werk en betekenisvolle relaties. Voorbij een basisniveau is er geen correlatie tussen geld en welzijn; de hoogste correlatie in studies tussen samenlevingen is het gevoel van gemeenschap. ⚠️ — [[0510 - Ray Dalio We’re Heading Into Very, Very Dark Times! America & The UK’s De]] `34:22`
+- Rituelen en gemeenschap zijn sterke bindmiddelen; de waarde van kerken ligt wellicht meer in het wekelijks samenkomen dan in specifieke gebeden. Nu mensen onafhankelijker en eenzamer worden, wordt dat gemis zichtbaar. — [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]] `28:17`
+- Mogelijk komt het geluk van religieuze mensen door gemeenschap en regelmatig contact met geliefden, niet door het geloof zelf; die variabelen zijn niet los te zien. — [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]] `1:41:19`
 
 ## Protocollen
 - **Fysieke community laten ontstaan als lidmaatschapsbedrijf**: Bel mensen zelf en leg uit wat je wilt doen om een eerste commissie te vormen → Verzamel de eerste 500 leden via die commissie → Luister naar wat leden vragen (een huis op het platteland, een pop-up in Cannes, een huis in New York) → Laat leden mee investeren om nieuwe locaties te financieren → Begin elke nieuwe locatie met een leeg vel papier en verbeter wat je kunt voor het lid — [[0163 - Soho House Founder How I Built The World’s Most Exclusive Club Nick Jones]] `25:46`
 - **Vijf F's voor gezondheid (Daniel Plan)**: Faith (geloof/zingeving) → Friends (vrienden en gemeenschap) → Food (echt voedsel) → Fitness (beweging) → Focus (mindset en doel) → Doe het in een kleine wekelijkse groep met een curriculum — [[0341 - The Longevity Expert The Truth About Ozempic, The Magic Weight Loss Drug]] `58:20`
 
 ## Verwant
-[[Leadership]], [[Loneliness]], [[Work-life balance]], [[Purpose]], [[Parenting]], [[Entrepreneurship]], [[Resilience]], [[Grief]], [[Social media]], [[Creativity]], [[Innovation]], [[Product-market fit]], [[Communication]], [[Friendship]], [[Failure]]
+[[Leadership]], [[Loneliness]], [[Work-life balance]], [[Purpose]], [[Parenting]], [[Entrepreneurship]], [[Grief]], [[Social media]], [[Resilience]], [[Creativity]], [[Innovation]], [[Company culture]], [[Product-market fit]], [[Communication]], [[Friendship]]

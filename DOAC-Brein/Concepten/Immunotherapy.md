@@ -18,4 +18,4 @@ afleveringen: 1
 - **Gepersonaliseerd kankervaccin (peptidevaccin)**: Neem een biopsie van de tumor en sequenceer het volledige genoom, plus normaal bloed/cellen → Laat AI/machine learning de normale mutaties aftrekken zodat ongeveer enkele honderden 'smoking gun'-mutaties overblijven → Kies mutaties en koppel ze aan elkaar (pearl necklace) → Print het als eiwit en injecteer het onder de huid om het eigen immuunsysteem te trainen — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]] `1:03:17`
 
 ## Verwant
-[[Anti-angiogenic foods]], [[Mediterranean diet]], [[Glymphatic system]], [[Cancer stem cell]], [[Immune system]], [[Sleep]], [[Coffee]], [[Gut microbiome]], [[Health defense systems]], [[Akkermansia]], [[Lycopene]], [[Visceral fat]], [[Intermittent fasting]], [[Green tea]], [[Added sugar]]
+[[Alcohol]], [[Brown fat]], [[Visceral fat]], [[Sodium]], [[Angiogenesis]], [[Added sugar]], [[Lycopene]], [[Gut microbiome]], [[Microplastics]], [[Food as medicine]], [[Inflammation]], [[Anti-angiogenic foods]], [[Mediterranean diet]], [[Cancer]], [[Green tea]]

@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 35
+afleveringen: 36
 ---
 # Failure
 
-*Komt voor in 35 aflevering(en).*
+*Komt voor in 36 aflevering(en).*
 
 ## Hoe gasten het zien
 - Falen softer maken door succes te herdefiniëren als groei en leren, en door het te laten onderzoeken met een bedrijfspsycholoog. — [[0055 - Overcoming Depression, Burnout, Anxiety and Insomnia with Dan Murray-Sert]]
@@ -37,6 +37,7 @@ afleveringen: 35
 - Falen is feedback; actie met fouten is beter dan niets doen uit perfectionisme. — [[0333 - The Calories Expert Health Experts Are Wrong About Calories! The Surprisi]]
 - Falen is volgens Francis niet mislukken, maar niet proberen uit angst. — [[0374 - Francis Ngannou Breaks Down Sharing Heartbreaking Story I Don't Know The]]
 - Een mislukking is feedback en kan je een betere versie van jezelf maken. — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]]
+- Een nederlaag is pas echt een nederlaag als je er niet van leert. — [[0521 - Jürgen Klopp Would You Go Back To Manage LFC... The Real Reason I Fell In]]
 - Het merendeel van de experimenten mislukt; sleutel is blijven bijsturen en snel doden wat niet werkt. — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]]
 
 ## Advies
@@ -82,6 +83,7 @@ afleveringen: 35
 - **Probeer te blijven handelen in plaats van te twijfelen of iets mogelijk is.** — Niemand weet wat mogelijk is, en pas na het resultaat noemen anderen je een genie. — [[0374 - Francis Ngannou Breaks Down Sharing Heartbreaking Story I Don't Know The]] `02:03:36`
 - **Eigen je fouten publiekelijk en toon dat je bereid bent te blijven werken.** — De reactie op de fout is je tweede kans en toont karakter. — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]] `14:32`
 - **Neem de feedback van mislukkingen mee naar de volgende poging.** — Falen is feedback, feedback is kennis. — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]] `1:07:45`
+- **Leer van elke nederlaag en probeer opnieuw en harder.** — Een nederlaag is informatie als je ervan leert. — [[0521 - Jürgen Klopp Would You Go Back To Manage LFC... The Real Reason I Fell In]] `41:08`
 - **Kill wat een matig succes is en ga door.** — Voorkomt verspreiding en afleiding. — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]] `1:10:51`
 - **Houd minstens enkele jaren vol met een onderneming.** — Pas na jaren focus en bijsturen werkt een nieuwe technologie. — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]] `1:03:33`
 
@@ -179,9 +181,12 @@ afleveringen: 35
 - Beginnen te bewegen opent deuren die bij stilstand dicht blijven; ook mislukte pogingen geven feedback en kennis voor de volgende stap. — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]] `1:06:43`
 - Als je ondernemer wilt worden, doe het in je twintigers: je hebt dan minder risico (hypotheek, gezin), mag een of meer keer falen en hebt maar één succes nodig. — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `34:28`
 - Zorg dat geen enkele slechte uitkomst definieert wie je bent. Je krijgt slechte uitkomsten bij risico; een investering die failliet gaat kan dezelfde dag worden opgevolgd door een beursgang met 400 keer rendement. — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `35:31`
+- Leren verliezen is cruciaal: de promotie met Mainz kwam na twee jaar van near-misses en voelde als pure opluchting; een nederlaag is informatie als je ervan leert. — [[0521 - Jürgen Klopp Would You Go Back To Manage LFC... The Real Reason I Fell In]] `40:38`
+- Klopp ziet zichzelf als een constante proberer en niet als constante winnaar; hij weet dat hij er is om alles te geven, niet om alles te krijgen. Als het niet lukt: probeer opnieuw en harder. — [[0521 - Jürgen Klopp Would You Go Back To Manage LFC... The Real Reason I Fell In]] `43:13`
+- Na een verloren finale liet hij het team toch feesten en zei dat dit pas de eerste finale was; geen tijd verspillen aan verdriet omdat de weg ernaartoe een prestatie was. — [[0521 - Jürgen Klopp Would You Go Back To Manage LFC... The Real Reason I Fell In]] `1:10:24`
 - Het plan was er niet: ze vonden iets, committeerden zich 'come hell or high water', kregen honderd keer klappen en stelden elke keer bij. Succes ontstaat door dat wat mensen willen (een bankrekening die 10% betaalt) te geven met technologie die drie jaar eerder niet bestond. — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]] `55:10`
 - Wie vooroploopt neemt de pijlen: bij de vertaalexperiment van de host bleek Spaans langer (3u10 versus 3u) en moesten thumbnails en titels in 20 talen; 90% van experimenten mislukt, ~5 van 60 zijn 'meh', 2 zijn gamechangers. — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]] `1:08:15`
 - Wat mislukt (gematigd succes maar niet genoeg): doden en doorgaan. Jonge mensen die na 9 maanden naar het volgende modeding (zoals CBD) swingen 'van tak naar tak' maken geen opwaartse beweging. — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]] `1:10:21`
 
 ## Verwant
-[[Resilience]], [[Mental health]], [[Entrepreneurship]], [[Leadership]], [[Imposter syndrome]], [[Happiness]], [[Purpose]], [[Anxiety]], [[Social media]], [[Communication]], [[Work-life balance]], [[Parenting]], [[Hiring]], [[Authenticity]], [[Identity]]
+[[Resilience]], [[Leadership]], [[Mental health]], [[Entrepreneurship]], [[Imposter syndrome]], [[Happiness]], [[Purpose]], [[Social media]], [[Communication]], [[Anxiety]], [[Authenticity]], [[Work-life balance]], [[Parenting]], [[Hiring]], [[Identity]]

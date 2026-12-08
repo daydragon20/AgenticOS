@@ -18,4 +18,4 @@ afleveringen: 2
 - We denken dat anderen veel aan ons denken omdat we het centrum van ons eigen universum zijn; niemand denkt zoveel aan jou als jijzelf. — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]] `01:42:03`
 
 ## Verwant
-[[Audacity]], [[Dating]], [[Expectation effect]], [[Mental health]], [[Procrastination]], [[Social comparison]], [[Habit]], [[Hot-cold empathy gap]], [[Sunk cost fallacy]], [[Availability bias]], [[Monogamy]], [[Compound effect]], [[Imposter syndrome]], [[Pain point]], [[Trauma]]
+[[Alcohol]], [[Monogamy]], [[Inaction]], [[Comfort zone]], [[Expectation effect]], [[Habit]], [[Trauma]], [[Compound effect]], [[Procrastination]], [[Relationship]], [[Boredom]], [[Time chunking]], [[Placebo effect]], [[Audacity]], [[Dating]]

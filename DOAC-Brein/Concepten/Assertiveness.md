@@ -26,4 +26,4 @@ afleveringen: 3
 - Het woordje 'just' ('ik wilde even checken') laat je aarzelend klinken; zonder 'just' kom je directer en met meer richting over. — [[0452 - The Speaking Coach The One Word All Liars Use! Stop Saying This Word, It']] `27:32`
 
 ## Verwant
-[[Relationships]], [[Social media]], [[Communication]], [[Criticism]], [[Motivation]], [[Leadership]], [[Habit formation]], [[People pleasing]], [[Trauma]], [[Parenting]], [[Mindset]], [[Hindsight bias]], [[Authenticity]], [[Mental health]], [[Focus]]
+[[Leadership]], [[Criticism]], [[Social media]], [[Communication]], [[Motivation]], [[Relationships]], [[Trauma]], [[Parenting]], [[Habit formation]], [[People pleasing]], [[Hedonic adaptation]], [[Social influence]], [[Purpose]], [[Hustle culture]], [[Probabilistic thinking]]

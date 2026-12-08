@@ -25,4 +25,4 @@ afleveringen: 2
 - **Product-market fit zoeken via klantgesprekken**: Mail ongeveer tien mensen die zijn aangemeld maar niet terugkwamen. → Vraag een belafspraak om te horen waarom ze niet bleven. → Vraag of een specifieke ontbrekende feature hen zou hebben laten blijven. → Bouw die feature en kijk of de groei organisch begint. — [[0161 - Coinbase Founder The Crazy Journey Of Building A $100 Billion Company Bri]] `56:12`
 
 ## Verwant
-[[Product-market fit]], [[Communication]], [[Delegation]], [[Vanity metrics]], [[Expectations]], [[Risk taking]], [[Subscription model]], [[Therapy]], [[Financial runway]], [[Goal setting]], [[Mission obsession]], [[Reputation]], [[Community]], [[Failure]], [[Loneliness]]
+[[Delegation]], [[Product-market fit]], [[Communication]], [[Risk taking]], [[Conformity vs rebellion]], [[Purpose]], [[Subscription model]], [[Expectations]], [[Reputation]], [[Loneliness]], [[Confidence]], [[Failure]], [[Therapy]], [[Community]], [[Vanity metrics]]

@@ -12,4 +12,4 @@ afleveringen: 1
 - **Overweeg een cortisolmanager-supplement (ashwagandha plus fosfatidylserine) of rhodiola bij hoog cortisol.** — Aangetoond dat het cortisol verlaagt; rhodiola is een adaptogeen en kan focus verhogen. — [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]] `39:09`
 
 ## Verwant
-[[Sugar]], [[Strength training]], [[Behavior change]], [[Continuous glucose monitor]], [[Heart rate variability]], [[Gut health]], [[Adverse childhood experiences]], [[Endocrine disruptor]], [[Vitamin D]], [[Addiction]], [[Metabolic flexibility]], [[Emotional connection]], [[Sleep]], [[Glutathione]], [[Sexual response]]
+[[Attachment style]], [[Alcohol]], [[Breathwork]], [[Strength training]], [[Cancer risk]], [[Detoxification]], [[Endocrine disruptor]], [[Morning light]], [[Hormone replacement therapy]], [[Behavior change]], [[Testosterone]], [[Trauma]], [[Sugar]], [[Women's health gap]], [[Insulin resistance]]

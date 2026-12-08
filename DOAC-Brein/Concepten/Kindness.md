@@ -41,4 +41,4 @@ afleveringen: 7
 - Wat telt voor langdurige compatibiliteit zijn persoonlijkheid en waarden; vriendelijkheid is wat mensen in een langetermijnpartner willen. Het brein is volgens Machin het sexyste orgaan. — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `25:47`
 
 ## Verwant
-[[Company culture]], [[Mental health]], [[Relationships]], [[Social media]], [[Loneliness]], [[Marriage]], [[Work-life balance]], [[Resilience]], [[Leadership]], [[Parenting]], [[Attraction]], [[Depression]], [[Happiness]], [[Entrepreneurship]], [[Communication]]
+[[Company culture]], [[Loneliness]], [[Social media]], [[Relationships]], [[Mental health]], [[Marriage]], [[Leadership]], [[Work-life balance]], [[Resilience]], [[Depression]], [[Parenting]], [[Attraction]], [[Happiness]], [[Regret]], [[Hiring]]

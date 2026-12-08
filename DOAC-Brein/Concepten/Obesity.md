@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 15
+afleveringen: 16
 ---
 # Obesity
 
-*Komt voor in 15 aflevering(en).*
+*Komt voor in 16 aflevering(en).*
 
 ## Hoe gasten het zien
 - Volgens Russell veroorzaakt obesitas overeten, niet andersom; schaamte helpt dus niet. — [[0079 - Russell Kane How To Build Confidence & Stay Young]]
@@ -18,6 +18,7 @@ afleveringen: 15
 - Volgens Lyon niet het kernprobleem; spiergezondheid is dat. — [[0388 - The Anti-Obesity Doctor If You Don't Exercise, This Is What's Happening T]]
 - Zien als evolutie in actie: efficiënte energieopslag in een omgeving vol voedsel; verhoogt kankerrisico. — [[0391 - The Cancer Doctor This Common Food Is Making Cancer Worse!]]
 - Overgewicht verlaagt testosteron (vetcellen zetten het om in oestrogeen) en verhoogt de kans op erectiestoornis, diabetes en onvruchtbaarheid. — [[0427 - Sex & Infertility Expert You Need To Grow Your Sex Span! This Is Killing]]
+- Het hoge aandeel obesitas in de VS (68%) wordt door de gast gezien als een gevolg van de voedselomgeving. — [[0509 - The Diabetes Doctor 80% Of Adults Are Heading For Chronic Disease! Keto’s]]
 
 ## Advies
 - **Tel je calorieën en eet niet meer dan nodig.** — Overgewicht krimpt en veroudert het brein. — [[0294 - The ADHD Doctor “I’ve Scanned 250,000 Brains” You (Steven Bartlett) Have]] `1:38:30`
@@ -85,6 +86,9 @@ afleveringen: 15
 - Diabetici hebben vier keer zoveel kans op ED als andere groepen. Adolescenten hebben de grootste stijging in obesitas, dus een jongere generatie begint met lagere testosteron, wat ook vruchtbaarheid raakt omdat zaadproductie testosteron nodig heeft. — [[0427 - Sex & Infertility Expert You Need To Grow Your Sex Span! This Is Killing]] `38:08`
 - Afvallen en testosteron werken beide kanten op (European Male Aging Study): 10 procent gewichtsverlies geeft ongeveer 85 ng/dl meer testosteron, 15 procent ongeveer 250 ng/dl. Het probleem is het gewicht eraf houden; bij bariatrische chirurgie stijgt testosteron sterk. — [[0427 - Sex & Infertility Expert You Need To Grow Your Sex Span! This Is Killing]] `39:10`
 - De belangrijkste leefstijloorzaak is volgens Khera ongezondere voeding (bewerkt, veel fructose en koolhydraten): het verklaart obesitas en diabetes. Gezondere mensen zijn vruchtbaarder, volgens een darwinistische logica. — [[0427 - Sex & Infertility Expert You Need To Grow Your Sex Span! This Is Killing]] `49:35`
+- De gast leefde vroeger obees (ongeveer 255 pond) ondanks sporten en eten wat artsen en bladen adviseerden. Hij leerde dat wat gezond lijkt niet altijd gezond is, en kwam via een ernstige diagnose bij het ketogeen dieet. — [[0509 - The Diabetes Doctor 80% Of Adults Are Heading For Chronic Disease! Keto’s]] `00:31`
+- Zodra je meer vetweefsel opbouwt, stijgt insuline bijna verdubbeld en daalt de insulinegevoeligheid met ongeveer 34-35% in de vroege fase van obesitas, nog voor symptomen of orgaanschade. — [[0509 - The Diabetes Doctor 80% Of Adults Are Heading For Chronic Disease! Keto’s]] `05:40`
+- Meer dan de helft van Amerika heeft prediabetes, 90% of meer heeft een meting die op verminderde metabole gezondheid wijst, ongeveer 68% heeft obesitas en rond 20% van de kinderen. Dit vindt de gast het bewijs dat we nooit zo ongezond waren. ⚠️ — [[0509 - The Diabetes Doctor 80% Of Adults Are Heading For Chronic Disease! Keto’s]] `1:22:15`
 
 ## Verwant
-[[Sleep]], [[Exercise]], [[Longevity]], [[Dopamine]], [[Insulin resistance]], [[Cortisol]], [[Addiction]], [[Satiety]], [[Trauma]], [[Ultra-processed food]], [[Loneliness]], [[GLP-1]], [[Testosterone]], [[Stress]], [[Intermittent fasting]]
+[[Sleep]], [[Exercise]], [[Dopamine]], [[Longevity]], [[Insulin resistance]], [[Ultra-processed food]], [[Cortisol]], [[GLP-1]], [[Addiction]], [[Ketogenic diet]], [[Satiety]], [[Trauma]], [[Loneliness]], [[Fasting]], [[Testosterone]]

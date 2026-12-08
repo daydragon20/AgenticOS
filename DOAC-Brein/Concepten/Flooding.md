@@ -28,4 +28,4 @@ afleveringen: 3
 - **Time-out bij flooding**: Zeg 'ik moet een pauze nemen' (niet 'jij moet'). → Spreek af wanneer je terugkomt (30 min tot uur, maximaal 24 uur). → Doe iets kalmerends (lezen, hardlopen, e-mail); denk niet aan de ruzie. → Kom op de afgesproken tijd terug en ga door met het gesprek. — [[0337 - The Gottman Doctors Women Tend to Be More Unhappily Married, 96% Of Non-C]] `01:00:59`
 
 ## Verwant
-[[Attachment style]], [[Communication]], [[Gratitude]], [[Stonewalling]], [[Turning toward]], [[Trust]], [[Four Horsemen]], [[Loneliness]], [[Contempt]], [[Mindset]], [[Slow burn]], [[Optimal stopping]], [[Authenticity]], [[Post-date eight]], [[Digital body language]]
+[[Attachment style]], [[Communication]], [[Gratitude]], [[Trust]], [[Contempt]], [[Loneliness]], [[Four Horsemen]], [[Stonewalling]], [[Turning toward]], [[Hedonic adaptation]], [[Dopamine]], [[Alcohol]], [[Storytelling]], [[Vulnerability]], [[Dating like a scientist]]

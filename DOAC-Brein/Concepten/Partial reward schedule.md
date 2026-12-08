@@ -13,4 +13,4 @@ afleveringen: 1
 - De verslaving aan 'fuckboys' is te verklaren met B.F. Skinners duivenexperiment: een duif met een hendel die altijd voedsel geeft stopt zodra het voedsel stopt, maar een duif op een partieel beloningsschema (soms wel, soms niet) blijft drukken tot uitputting. Hot-and-cold gedrag is dus verslavend, net als gokken en gokkasten; veilige partners bieden continue beloning, wat gezonder maar minder opwindend voelt. — [[0293 - The Love Expert Why Women Are Addicted To Fk Boys & Why You Should Have A]] `22:20`
 
 ## Verwant
-[[Mindset]], [[Slow burn]], [[Optimal stopping]], [[Authenticity]], [[Gratitude]], [[Post-date eight]], [[Flooding]], [[Digital body language]], [[Deactivating strategies]], [[Vulnerability]], [[Dating apps]], [[Storytelling]], [[Hedonic adaptation]], [[Conflict resolution]], [[Decide, don't slide]]
+[[Attachment style]], [[Hedonic adaptation]], [[Dopamine]], [[Alcohol]], [[Storytelling]], [[Vulnerability]], [[Dating like a scientist]], [[Dating apps]], [[Pet peeve vs deal breaker]], [[Gratitude]], [[Maximizer]], [[Decide, don't slide]], [[Protest behavior]], [[Authenticity]], [[Secure attachment]]

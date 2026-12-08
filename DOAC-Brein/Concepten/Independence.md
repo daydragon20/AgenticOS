@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 10
+afleveringen: 11
 ---
 # Independence
 
-*Komt voor in 10 aflevering(en).*
+*Komt voor in 11 aflevering(en).*
 
 ## Hoe gasten het zien
 - Door zich als kind buiten het zicht van zijn vader bezig te houden (tekenen) ontwikkelde hij onafhankelijkheid en creativiteit. — [[0078 - Jim Chapman Overcoming Failure Anxiety, Finding Love & Life-Changing Ther]]
@@ -14,6 +14,7 @@ afleveringen: 10
 - Controle over je tijd, werk en toekomst dankzij gespaard geld; een van de grootste bronnen van geluk en gezondheid. — [[0296 - The Savings Expert “Do Not Buy A House!”, How To Turn £100 Into £1.5m Wit]]
 - Controle over je tijd, werk en leven; het kernwaardedoel van geld en sparen. — [[0465 - The Savings Expert They're Lying To You About Buying A House! Tariffs Are]]
 - Eubank koos ervoor zijn carrière zelf te sturen om uit de schaduw van zijn vader te komen. — [[0468 - Chris Eubank Jr I Was Paid $ For The Fight! The Night Before, My Dad Fina]]
+- Pure onafhankelijkheid zonder dat iemand op je rekent maakt mannen ongelukkig; we willen en moeten aangewezen zijn en gebruikt worden. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]]
 - Eigen werk zelf financieren en alleen licenseren behoudt eigendom en onderhandelingsmacht, zoals Prince hem leerde. — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]]
 
 ## Advies
@@ -66,6 +67,10 @@ afleveringen: 10
 - Om uit de schaduw van een beroemde vader te komen moest hij loskomen in carrièrebeslissingen: training, contracten, media. Een leven waarin je ouder alles beslist is niet je eigen verhaal. — [[0468 - Chris Eubank Jr I Was Paid $ For The Fight! The Night Before, My Dad Fina]] `30:41`
 - Hij schreef zijn vader een brief in plaats van het gesprek aan te gaan, zodat zijn vader het zonder onderbreking kon lezen en herlezen; maar de boodschap 'ik ben de baas' brak zijn vader omdat die altijd de leiding had gehad. — [[0468 - Chris Eubank Jr I Was Paid $ For The Fight! The Night Before, My Dad Fina]] `32:15`
 - Hij brak met zijn zwager Frank Smith (CEO van Matchroom) toen die zijn zakelijke carrière dwarsboomde; bedrijfsbelang ging voor familie. — [[0468 - Chris Eubank Jr I Was Paid $ For The Fight! The Night Before, My Dad Fina]] `1:42:14`
+- Jonge mannen willen en moeten gebruikt en nodig zijn. Een leven zonder iets of iemand dat van je afhangt, voelt leeg. Zelfredzaamheid en geloof zijn niet tegenstrijdig. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `38:08`
+- Pure onafhankelijkheid (hotel, geld, motor) werd in zijn late twintiger jaren ontworteling: als elke dag zaterdag is, zoek je naar weerstand en geloof. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `41:15`
+- Jonge mannen worstelen met suïcide; Steven noemt dat afwijzing en het gevoel overbodig te zijn terugkomt in afscheidsbrieven. McConaughey ziet de oplossing in een onsterfelijke uitdaging (geloof, beter zelf, waardigheid, kinderen) die zin geeft. ⚠️ — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `01:19:49`
+- Wie een hoger doel heeft (God of het beter zelf) heeft meer rust, moed en nederigheid; risico's nemen wordt makkelijker omdat je minder bang bent voor de dood. Steven ziet dat mensen die niet 'opladderen' van zelf naar familie naar het transcendente verloren lijken. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `01:33:24`
 - Prince leerde hem dat artiesten uiteindelijk onafhankelijk willen zijn: wie begint als zijn eigen enige geloofde, verkoopt stukken van zijn onafhankelijkheid zodra anderen investeren. — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]] `1:14:22`
 - Door zijn specials zelf te betalen kon hij de beste regisseur, producent en locatie kiezen, ze licenseren aan HBO of Comedy Central voor een maand en daarna de rechten terug voor dvd-verkoop. — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]] `1:15:53`
 - Hij was dankbaar dat niemand in hem geloofde, want daardoor bleef het product van hem. — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]] `1:16:25`
@@ -74,4 +79,4 @@ afleveringen: 10
 - **Sparen als onafhankelijkheid**: Zie sparen als stukje onafhankelijkheid → Bouw ruimte voor fouten (buffer, geen schulden) → Spaar extra als het goed gaat → Beheer verwachtingen — [[0465 - The Savings Expert They're Lying To You About Buying A House! Tariffs Are]] `1:20:28`
 
 ## Verwant
-[[Resilience]], [[Mental health]], [[Grief]], [[Authenticity]], [[Communication]], [[Relationship]], [[Work-life balance]], [[Therapy]], [[Parenting]], [[Trust]], [[Money]], [[Social comparison]], [[Regret]], [[Endurance]], [[Hiring]]
+[[Resilience]], [[Mental health]], [[Grief]], [[Communication]], [[Parenting]], [[Relationship]], [[Authenticity]], [[Work-life balance]], [[Self-awareness]], [[Trust]], [[Social media]], [[Therapy]], [[Money]], [[Hiring]], [[Regret]]

@@ -15,4 +15,4 @@ afleveringen: 1
 - Een ploegenwerker is al wie 2 uur tussen 22:00 en 04:00 wakker is, 2 dagen per week, 25 dagen per jaar; zulke mensen lopen verhoogd risico op kanker, hart- en vaatziekten, stofwisselingsproblemen, vruchtbaarheidsproblemen en psychiatrische klachten. — [[0313 - The Fitness Scientist Even A Little Alcohol Is Hurting Your Health!, Late]] `08:21`
 
 ## Verwant
-[[Gratitude]], [[Zone 2 training]], [[Heart rate variability]], [[Psychological safety]], [[Physiological sigh]], [[Mental health]], [[Blue light]], [[Sleep]], [[Habit formation]], [[Parasympathetic nervous system]], [[Longevity]], [[Circadian rhythm]], [[Oxytocin]], [[Non-neutrality]], [[Sleep debt]]
+[[Alcohol]], [[Dopamine]], [[Morning light]], [[Oxytocin]], [[Gratitude]], [[Social jet lag]], [[Zone 2 training]], [[Insulin resistance]], [[Protein]], [[Values-based living]], [[Chronotype]], [[Leadership]], [[Physiological sigh]], [[Non-neutrality]], [[Polarized training]]

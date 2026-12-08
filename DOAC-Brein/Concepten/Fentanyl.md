@@ -13,4 +13,4 @@ afleveringen: 1
 - Verslaving is dodelijk: hij kent inmiddels 25-30 mensen die eraan stierven sinds 2009, en fentanyl in straatdrugs maakt het erger. — [[0244 - Macklemore How I Destroyed My Addiction & Overcame My Darkest Times]] `24:03`
 
 ## Verwant
-[[Fear of missing out]], [[Authenticity]], [[Gratitude]], [[Instant gratification]], [[Addiction]], [[ADHD]], [[Social media]], [[Family communication]], [[Enabling]], [[Gaslighting]], [[Rehab]], [[Trauma]], [[Ego]], [[Exercise]], [[Al-Anon]]
+[[Rock bottom]], [[Creativity]], [[Surrender]], [[Spiritual practice]], [[Meaning]], [[Trauma]], [[Gratitude]], [[Victimhood]], [[Authenticity]], [[Al-Anon]], [[Service]], [[ADHD]], [[Rehab]], [[Compassion]], [[Gaslighting]]

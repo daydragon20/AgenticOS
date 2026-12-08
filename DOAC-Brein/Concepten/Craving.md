@@ -28,4 +28,4 @@ afleveringen: 2
 - **Gesprek met je trek (vriendelijk en vastberaden)**: Verwacht dat je lichaam protesteert bij het wegvallen van de beloning → Erken het gevoel met begrip → Blijf bij je besluit → Herhaal dit tot het gemakkelijker wordt — [[0222 - Behaviour Change Scientist How I Lost 120lbs With Kindness Shahroo Izadi]] `33:10`
 
 ## Verwant
-[[Addiction]], [[Shame]], [[Trigger and response]], [[Trauma response]], [[Anxiety]], [[All-or-nothing thinking]], [[Friction]], [[Binge eating]], [[Self-worth]], [[Self-efficacy]], [[Motivation]], [[Imposter syndrome]], [[Habit change]], [[Self-talk]], [[Boundaries]]
+[[Addiction]], [[Shame]], [[Anxiety]], [[Motivation]], [[Self-compassion]], [[Self-talk]], [[Trauma response]], [[Dieting]], [[All-or-nothing thinking]], [[Trigger and response]], [[Imposter syndrome]], [[Binge eating]], [[Self-efficacy]], [[Habit change]], [[Boundaries]]

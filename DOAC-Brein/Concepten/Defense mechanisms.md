@@ -19,4 +19,4 @@ afleveringen: 1
 - Je kunt emoties aanpakken of ze pakken jou; iedereen wordt ingehaald. Jada kreeg Prozac en therapie maar bleef werken en liet niemand buiten haar kring iets merken. — [[0290 - Jada Pinkett Smith (EXCLUSIVE) “I just wanted to stay ALIVE until 4pm!”,]] `50:33`
 
 ## Verwant
-[[Authenticity]], [[Self-hatred]], [[Addiction]], [[Vulnerability]], [[Therapy]], [[Relationships]], [[Validation]], [[Conflict resolution]], [[Resentment]], [[Suicide]], [[Childhood trauma]], [[Martyrdom]], [[Love languages]], [[Friendship]], [[Healing]]
+[[Psychedelics]], [[Self-hatred]], [[Creativity]], [[Vulnerability]], [[Surrender]], [[Friendship]], [[Depression]], [[Love languages]], [[Childhood trauma]], [[Mental health stigma]], [[Codependency]], [[Authenticity]], [[Healing]], [[Validation]], [[Spirituality]]

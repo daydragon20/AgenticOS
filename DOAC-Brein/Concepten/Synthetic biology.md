@@ -14,4 +14,4 @@ afleveringen: 1
 - Een genoom sequencen kost een miljoen keer minder dan het eerste in 2000, en we kunnen DNA steeds beter synthetiseren en aanpassen (langer houdbaar fruit, meer eiwit in vlees). — [[0278 - Google DeepMind Co-founder AI Could Release A Deadly Virus - It’s Getting]] `24:32`
 
 ## Verwant
-[[Omni-use technology]], [[Unemployment]], [[Open source]], [[Energy]], [[Radical abundance]], [[Scaling laws]], [[Geopolitics]], [[Containment]], [[Quantum computing]], [[Transhumanism]], [[Universal basic income]], [[Short-termism]], [[Synthetic pathogens]], [[Precautionary principle]], [[Public benefit corporation]]
+[[Open source]], [[Pessimism aversion trap]], [[Autonomous weapons]], [[Race condition]], [[Choke points]], [[Universal basic income]], [[Precautionary principle]], [[Public benefit corporation]], [[Transhumanism]], [[Proliferation]], [[Cybersecurity]], [[Superintelligence]], [[Containment]], [[Scaling laws]], [[Energy]]

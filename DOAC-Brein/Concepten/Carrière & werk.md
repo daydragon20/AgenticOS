@@ -19,4 +19,4 @@ afleveringen: 4
 - Bij een klacht vraag je: wat zou je willen, wat zou ik moeten zeggen? Een doel dat niet gespecificeerd is, kun je niet raken. Dit werkt ook op de werkvloer: kom met een oplossing naar je baas en je stijgt snel. — [[0301 - Doctor Jordan Peterson The NUMBER ONE Reason For Divorce! & The One Small]] `48:52`
 
 ## Verwant
-[[Active listening]], [[Weakness]], [[Person-job fit]], [[Strengths]], [[Teams]], [[Red threads]], [[Peter principle]], [[Employee engagement]], [[Meditation]], [[Theory X and Y]], [[Check-in]], [[Relationship]], [[Feedback]], [[Flow]], [[Burnout]]
+[[Active listening]], [[Stammering]], [[Marketing & sales]], [[Ouderschap & opvoeding]], [[Relationship]], [[Psychometrics]], [[Meditation]], [[Promotion]], [[Check-in]], [[Communicatie & invloed]], [[Red threads]], [[Person-job fit]], [[Growth mindset]], [[Strengths]], [[Manager]]

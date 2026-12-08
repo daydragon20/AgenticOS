@@ -50,4 +50,4 @@ afleveringen: 8
 - TikTok-algoritmen hebben een enorme spreiding in bereik (1.000 tot 10 miljoen views), tonen steeds emotionele inhoud en vormen een echokamer. Technologie versnelt invloedsoperaties die vroeger via journalisten of radio liepen. — [[0409 - Mike Baker (Ex-CIA Spy) China Is Preparing & We're Not Paying Attention!]] `01:48:49`
 
 ## Verwant
-[[Social media]], [[Loneliness]], [[Artificial intelligence]], [[Addiction]], [[Therapy]], [[Cancel culture]], [[Exercise]], [[Relationship]], [[Anxiety]], [[Shame]], [[Resilience]], [[Depression]], [[Empathy]], [[Collective action]], [[Relationships]]
+[[Social media]], [[Loneliness]], [[Artificial intelligence]], [[Depression]], [[Relationship]], [[Anxiety]], [[Therapy]], [[Addiction]], [[Shame]], [[Cancel culture]], [[Resilience]], [[Exercise]], [[Collective action]], [[Empathy]], [[Mindfulness]]

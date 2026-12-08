@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 20
+afleveringen: 22
 ---
 # Psychedelics
 
-*Komt voor in 20 aflevering(en).*
+*Komt voor in 22 aflevering(en).*
 
 ## Hoe gasten het zien
 - Ayahuasca als begeleide, pijnlijke ervaring die Dan veel zelfinzicht gaf; alleen onder begeleiding. — [[0055 - Overcoming Depression, Burnout, Anxiety and Insomnia with Dan Murray-Sert]]
@@ -23,6 +23,8 @@ afleveringen: 20
 - Psilocybine en ketamine worden gehypet voor depressie; Amen waarschuwt voor psychoses en wil eerst scannen. — [[0437 - The No.1 Brain Doctor This Parenting Mistake Ruins Your Kids Brain!, Alco]]
 - Psilocybine zet het default mode network uit; volgens Dispenza lijkt een mystieke ervaring bij gevorderde meditators daarop. — [[0450 - Dr. Joe Dispenza Secret To Living Without Fear & Anxiety Forever! Your Mi]]
 - Zetten neuroplasticiteit aan; zonder begeleiding kan de 'edit-modus' van de hersenen schade aanrichten. — [[0491 - Dr K (Bad Habit Addiction Doctor) The Truth About Dopamine, Addiction, Po]]
+- Volgens Dr. K helpt niet het zien van kleuren maar een ego-dood-ervaring bij hardnekkige depressie of PTSS; ze activeren of deactiveren bestaande circuits. — [[0515 - Atheist vs Christian vs Spiritual Thinker The Paperclip Problem That Expo]]
+- Serotoninemimickers die vastgeroeste denkpatronen kunnen losweken, alleen onder begeleiding. — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]]
 - Therapeutisch effectief (depressie, PTSS) maar volgens Hancock ook een instrument om bewustzijn en de aard van de werkelijkheid te onderzoeken. — [[0588 - Archaeology WARNING They Secretly Found Antarctica 300 Years Before Us -]]
 - Tyson gebruikt ze niet omdat zijn brein al slecht werkt; hij zou ze enkel nemen als ze dichter bij objectieve realiteit brengen. — [[0596 - Neil deGrasse Tyson Aliens, Simulation Theory and Black Holes]]
 - Shawn gebruikte psilocybine, 5-MeO-DMT en ibogaine; hij ziet voordelen maar waarschuwt dat het een geestelijke wereld opent die misschien niet bedoeld is voor mensen. — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]]
@@ -37,6 +39,8 @@ afleveringen: 20
 - **Wees voorzichtig met je gedachten bij zelfhaat of doodswens; ze zijn niet altijd betrouwbaar.** — De geest bedriegt ons; wat wil sterven is vaak een deel van jezelf, niet jij. — [[0290 - Jada Pinkett Smith (EXCLUSIVE) “I just wanted to stay ALIVE until 4pm!”,]] `01:29:53`
 - **Pre-treat met magnesium en laat je monitoren bij gebruik van ibogaine.** — Ibogaine kan het QT-interval verlengen en een fatale hartritmestoornis geven. — [[0341 - The Longevity Expert The Truth About Ozempic, The Magic Weight Loss Drug]] `01:08:41`
 - **Probeer psychedelica niet op eigen houtje; gebruik ze alleen met begeleiding.** — Neuroplasticiteit maakt de hersenen kwetsbaar; zonder gids kun je trauma of paniek krijgen. — [[0491 - Dr K (Bad Habit Addiction Doctor) The Truth About Dopamine, Addiction, Po]] `1:16:14`
+- **Wees voorzichtig met psychedelica en gebruik ze alleen in de juiste setting en mentale toestand.** — Alex ziet dat ze voor sommigen kunnen openbreken, maar voor anderen schadelijk zijn. — [[0515 - Atheist vs Christian vs Spiritual Thinker The Paperclip Problem That Expo]] `2:53:33`
+- **Doe psychedelica nooit alleen.** — Ze kunnen vastgeroeste denkpatronen losmaken, maar veiligheid is essentieel. — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `1:45:49`
 - **Gebruik ayahuasca of andere grote psychedelica alleen serieus, voorbereid en in een kleine groep.** — Het werk begint na de ceremonie; grote groepen van 100+ en onverantwoorde aanbieders zijn gevaarlijk. — [[0588 - Archaeology WARNING They Secretly Found Antarctica 300 Years Before Us -]] `1:28:09`
 - **Bereid je goed voor op psychedelische sessies met respect en bid indien gelovig.** — Ryan zag een ernstige negatieve ervaring en waarschuwt voor de risico's. — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]] `55:17`
 
@@ -88,6 +92,10 @@ afleveringen: 20
 - Het default mode network gaat uit bij psilocybine volgens fMRI; Dispenza zegt dat hij dezelfde uitschakeling ziet bij zijn gevorderde meditators met een mystieke ervaring en plant een vergelijkende studie. ⚠️ — [[0450 - Dr. Joe Dispenza Secret To Living Without Fear & Anxiety Forever! Your Mi]] `1:14:27`
 - Bij hem hebben meer mensen schade van psychedelica ondervonden (angst, PTSD, paniekstoornissen) dan baat; ze zetten neuroplasticiteit aan, dus verkeerd 'bewerken' schaadt. ⚠️ — [[0491 - Dr K (Bad Habit Addiction Doctor) The Truth About Dopamine, Addiction, Po]] `1:16:14`
 - Klinische proeven met psychedelica combineren doses met 13 weken therapie en integratie na afloop; het middel zonder begeleiding is niet hetzelfde. — [[0491 - Dr K (Bad Habit Addiction Doctor) The Truth About Dopamine, Addiction, Po]] `1:18:18`
+- Bij therapieresistente depressie en PTSS lijkt niet het psychedelicum zelf te genezen maar de ego-dood-ervaring; dat correleert met klinische verbetering. — [[0515 - Atheist vs Christian vs Spiritual Thinker The Paperclip Problem That Expo]] `1:11:07`
+- Dr. K stelt dat ego-oplossing de meest bewaarde kenmerk is van transformatie bij religieuze en psychedelische ervaringen over culturen heen en ziet dat als aanwijzing voor waarheid; psychedelica brengen je volgens hem maar tot ongeveer 6.000 voet, meditatie veel verder. ⚠️ — [[0515 - Atheist vs Christian vs Spiritual Thinker The Paperclip Problem That Expo]] `2:38:28`
+- Aldous Huxley: het brein is een filter dat bewustzijn focust. Bij psychedelica daalt de hersenactiviteit terwijl de ervaring uitbreidt. Alex en Dr. K lezen dit als aanwijzing dat bewustzijn fundamenteler is dan het brein. ⚠️ — [[0515 - Atheist vs Christian vs Spiritual Thinker The Paperclip Problem That Expo]] `2:27:07`
+- Psychedelica zijn serotoninemimickers. Zoals ski-sporen in de sneeuw je op één route houden, vullen ze de sporen en laten ze je opnieuw kiezen; ze helpen bij vastgeroeste geloofssystemen. Doe ze nooit alleen: met een vertrouwde gids en veiligheid voorop, liefst klinisch. — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `1:42:10`
 - Ayahuasca werkt omdat de liaan een stof bevat die het darmenzym blokkeert dat DMT afbreekt, zodat DMT oraal actief wordt en uren werkt. Gerookt werkt DMT 10 minuten. Aan Imperial College wordt DMT per infuus gegeven om de piek vast te houden; er is geen tolerantie bij DMT. — [[0588 - Archaeology WARNING They Secretly Found Antarctica 300 Years Before Us -]] `1:09:59`
 - Ervaren ayahuasca-gebruikers melden vaak een morele dimensie: je voelt de pijn die je aan anderen hebt gedaan vanuit hun standpunt. Je kunt het verleden niet veranderen maar wel herhaling voorkomen. De echte werk komt na de ceremonie in de integratie. — [[0588 - Archaeology WARNING They Secretly Found Antarctica 300 Years Before Us -]] `1:11:33`
 - Psychedelica zijn volgens Hancock een technologie om uit je eigen weg te gaan en andere lagen van de werkelijkheid te ervaren, zoals de microscoop bacteriën zichtbaar maakte. Mensen melden onafhankelijk dezelfde DMT-wezens, wat vragen oproept over de aard van de werkelijkheid en het bewustzijn. ⚠️ — [[0588 - Archaeology WARNING They Secretly Found Antarctica 300 Years Before Us -]] `1:21:22`
@@ -104,4 +112,4 @@ afleveringen: 20
 - **Psychedelisch kompas met integratie**: Gebruik psilocybine alleen in een medisch begeleide of goed voorbereide context (in het onderzoek ongeveer drie doses). → Laat de ervaring van verbondenheid je richting aanwijzen. → Bouw na afloop gewoontes en relaties die die verbondenheid in je dagelijks leven brengen (diepe meditatie, openstellen, wegnemen van muren). — [[0082 - Johann Hari - Everything You Think You Know About Meaning & Happiness Is]] `1:12:28`
 
 ## Verwant
-[[Sleep]], [[Addiction]], [[Entrepreneurship]], [[Purpose]], [[Meditation]], [[Relationships]], [[Anxiety]], [[Happiness]], [[Mental health]], [[Work-life balance]], [[Grief]], [[Depression]], [[Social media]], [[Parenting]], [[Trauma]]
+[[Addiction]], [[Sleep]], [[Purpose]], [[Meditation]], [[Entrepreneurship]], [[Anxiety]], [[Happiness]], [[Relationships]], [[Work-life balance]], [[Mental health]], [[Loneliness]], [[Grief]], [[Depression]], [[Trauma]], [[Parenting]]

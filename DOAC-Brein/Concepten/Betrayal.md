@@ -17,4 +17,4 @@ afleveringen: 2
 - Hij herstelde pas contact met zijn vader na ongeveer tien jaar, bij een gesprek om 5:30 uur; hun band werd nooit meer hetzelfde. — [[0377 - Former Mafia Boss I Was Running The Biggest Scam In The World! $1.4 Milli]] `1:48:30`
 
 ## Verwant
-[[Forgiveness]], [[Trauma]], [[Cash flow]], [[Trust]], [[Shyness]], [[Customer feedback]], [[IVF]], [[People pleasing]], [[Sexual abuse]], [[Relationships]], [[Legacy]], [[Product-market fit]], [[Public speaking]], [[Female empowerment]], [[Child protection]]
+[[Trauma]], [[Trust]], [[Forgiveness]], [[Cash flow]], [[Sexual abuse]], [[Comfort zone]], [[Financial independence]], [[Female empowerment]], [[Purpose]], [[Customer feedback]], [[Courage]], [[Networking]], [[Childhood trauma]], [[IVF]], [[Leadership]]

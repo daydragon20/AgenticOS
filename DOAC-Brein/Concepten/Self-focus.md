@@ -12,4 +12,4 @@ afleveringen: 1
 - Te zelfgericht zijn (veel analyseren) hangt volgens Evy samen met meer angst en depressie; ze bedoelt niet arrogantie maar dat de buitenwereld vervaagt. ⚠️ — [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]] `1:49:30`
 
 ## Verwant
-[[Instrumental mindset]], [[Neutrality mindset]], [[Authenticity]], [[Family]], [[Illustrators]], [[Negotiation]], [[Environment]], [[Empathy]], [[Relationships]], [[Paralinguistics]], [[Letting go]], [[Rumination]], [[Lie detection]], [[Special mindset]], [[Conflict]]
+[[Animal wheel]], [[Red flags]], [[Power dynamics]], [[Sales]], [[Narcissistic personality disorder]], [[Cognitive load]], [[Kinesis]], [[Career]], [[Trauma]], [[Conflict]], [[Victimhood]], [[Special mindset]], [[Negotiation]], [[Authenticity]], [[Leadership]]

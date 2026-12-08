@@ -3,10 +3,10 @@ type: thema
 ---
 # Geld & beleggen
 
-41 afleveringen.
+46 afleveringen.
 
 ## Kernconcepten
-[[Artificial intelligence]], [[Compound interest]], [[Index fund]], [[Inflation]], [[Resilience]], [[Wealth tax]], [[Bitcoin]], [[Cryptocurrency]], [[Diversification]], [[Entrepreneurship]], [[Grief]], [[Hiring]], [[Opportunity cost]], [[Geopolitics]], [[Parenting]], [[Product-market fit]], [[Ownership]], [[Social comparison]], [[Target date fund]], [[Leverage]], [[Automation]], [[Real estate]], [[Mental health]], [[Alcohol]], [[Work-life balance]], [[Authenticity]], [[Financial literacy]], [[Money psychology]], [[Imposter syndrome]], [[Mentorship]], [[Mindset]], [[Regulation]], [[Remote work]], [[Independence]], [[Lifestyle inflation]], [[Deal structuring]], [[Delayed gratification]], [[Conscious spending plan]], [[Minimum wage]], [[Endurance]]
+[[Artificial intelligence]], [[Compound interest]], [[Index fund]], [[Inflation]], [[Resilience]], [[Diversification]], [[Leverage]], [[Bitcoin]], [[Hiring]], [[Cryptocurrency]], [[Wealth tax]], [[Geopolitics]], [[Entrepreneurship]], [[Grief]], [[Social comparison]], [[Opportunity cost]], [[Dollar cost averaging]], [[Real estate]], [[Parenting]], [[Authenticity]], [[Product-market fit]], [[Ownership]], [[Delayed gratification]], [[Target date fund]], [[Mortgage]], [[Automation]], [[Passive income]], [[Universal basic income]], [[Inequality]], [[Mental health]], [[Alcohol]], [[Work-life balance]], [[Financial literacy]], [[Money psychology]], [[Imposter syndrome]], [[Networking]], [[Mentorship]], [[Mindset]], [[Company culture]], [[Regulation]]
 
 ## Afleveringen
 - [[0638 - AI Bubble JPMorgan's Michael Cembalest on the Risk of a Market Crash]]
@@ -27,6 +27,11 @@ type: thema
 - [[0592 - Billionaire's WARNING I'm SELLING. The Crash Is Already Here!]]
 - [[0587 - Death of the Middle Class Billionaire vs Entrepreneur DEBATE - Daniel Pri]]
 - [[0584 - EMERGENCY DEBATE The Economy Is About To Collapse! The 2026 AI Crisis Nob]]
+- [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]]
+- [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]]
+- [[0510 - Ray Dalio We’re Heading Into Very, Very Dark Times! America & The UK’s De]]
+- [[0504 - Mohnish Pabrai (Billionaire Investor) The $100 Investment Hack That's Dis]]
+- [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]]
 - [[0495 - Finance Expert The Truth About Buying a House and How Her 652015 Rule Bui]]
 - [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]]
 - [[0479 - World's No.1 Investing Expert The Big Shift Is Coming And This Investment]]

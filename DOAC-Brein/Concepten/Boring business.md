@@ -16,4 +16,4 @@ afleveringen: 1
 - Een wasserette is geen geweldig eerste bedrijf maar wel makkelijk te begrijpen; als je het basisprincipe (munt, machine, kleren schoon) niet snapt, koop dan geen bedrijf. — [[0258 - The Money Expert From $0 to Millions In 2 Years Without Any Hard Work! Co]] `23:41`
 
 ## Verwant
-[[Content marketing]], [[Delayed gratification]], [[Seller financing]], [[Social comparison]], [[Goal setting]], [[Skin in the game]], [[Deal structuring]], [[Compound interest]], [[Sales]], [[Sweat equity]], [[Identity change]], [[A players]], [[Personal P&L review]], [[Ownership]], [[Divorce]]
+[[Sales]], [[Who not how]], [[Personal P&L review]], [[Networking]], [[Delayed gratification]], [[Leadership]], [[Ownership]], [[Business acquisition]], [[A players]], [[Mentorship]], [[Sweat equity]], [[Seller financing]], [[Compound interest]], [[Social comparison]], [[Money mindset]]

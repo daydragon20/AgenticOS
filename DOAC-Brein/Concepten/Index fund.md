@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 11
+afleveringen: 14
 ---
 # Index fund
 
-*Komt voor in 11 aflevering(en).*
+*Komt voor in 14 aflevering(en).*
 
 ## Hoe gasten het zien
 - Een fonds dat een mandje aandelen (en eventueel obligaties) bezit zodat je automatisch gespreid belegt zonder zelf te kiezen. — [[0265 - The Money Expert Do Not Buy A House!... The 10 Ways To Make REAL Money! R]]
@@ -16,6 +16,9 @@ afleveringen: 11
 - Een bundel van honderden of duizenden bedrijven tegen lage kosten; saai maar effectief. — [[0465 - The Savings Expert They're Lying To You About Buying A House! Tariffs Are]]
 - ETF die de S&P 500 volgt met lage kosten; volgens O'Leary verslaat vrijwel niemand de index over lange tijd. — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]]
 - Een fonds dat alle bedrijven van een lijst (zoals S&P 500 of FTSE 100) bezit, zodat je gespreid belegt en een val van een enkel bedrijf wordt opgevangen. — [[0495 - Finance Expert The Truth About Buying a House and How Her 652015 Rule Bui]]
+- Een mandje van de grootste bedrijven (zoals de S&P 500) dat je gespreid koopt, zodat je automatisch de paar winnaars meepakt. — [[0504 - Mohnish Pabrai (Billionaire Investor) The $100 Investment Hack That's Dis]]
+- Een fonds dat een markt zoals de S&P 500 volgt tegen lage kosten; volgens Singh het beste voor 98 procent van de mensen. — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]]
+- Saaie, beste beleggingsstrategie voor leken en experts. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]]
 - Een ETF op de S&P 500 als liquide, conventionele manier om vermogen te laten groeien zonder individueel bedrijfs- of vastgoedrisico. — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]]
 - Een fonds dat een brede index volgt, zoals de S&P 500; Eismans advies voor gewone beleggers. — [[0635 - Financial Crash Expert Biggest Money Mistake You'll Make, Everyone Gets T]]
 
@@ -34,6 +37,11 @@ afleveringen: 11
 - **Kies saaie, langlopende bedrijven boven alleen tech.** — Duurzame bedrijven bouwen waarde op. — [[0465 - The Savings Expert They're Lying To You About Buying A House! Tariffs Are]] `1:43:26`
 - **Zet 15% van je salaris automatisch opzij in een S&P 500-index-ETF (plus obligaties).** — Bij 70.000 per jaar vanaf 25 levert dit tegen 65 volgens hem meer dan 1,5 miljoen dollar op. — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `01:05:13`
 - **Beleg in indexfondsen en target date retirement funds en houd het simpel en lang.** — Gespreid en automatisch herbalanceren; je emoties krijgen minder macht. — [[0495 - Finance Expert The Truth About Buying a House and How Her 652015 Rule Bui]] `27:45`
+- **Koop een brede index (zoals de S&P 500) via een brokerage en laat het staan.** — Je pakt de 4% winnaars en je hoeft niets te kiezen. — [[0504 - Mohnish Pabrai (Billionaire Investor) The $100 Investment Hack That's Dis]] `1:10:50`
+- **Overweeg Berkshire Hathaway (BRK.B) als alternatief voor een index.** — Pabrai beschouwt het als een indexachtige 'set and forget'. — [[0504 - Mohnish Pabrai (Billionaire Investor) The $100 Investment Hack That's Dis]] `1:11:52`
+- **Wees voor de meesten een passieve belegger in een indexfonds.** — De meeste actieve beleggers presteren slechter en emotie kost geld. — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]] `13:33`
+- **Overweeg te huren en het verschil te beleggen in dure steden.** — Flexibiliteit en liquiditeit; veel miljonairs huren. — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]] `1:10:33`
+- **Houd het saai: beleg in indexfondsen en laat rente werken.** — Zowel leken als ervaren beleggers eindigen daar; het middenmotief verliest. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `1:02:31`
 - **Als je geen vastgoed- of aandelenspecialist bent, koop de S&P 500 als conventionele basis.** — Liquide, geen individueel bedrijfs- of vastgoedrisico; ca. 10% per jaar over 100 jaar. — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]] `15:01`
 - **Koop een S&P 500-indexfonds en koop met regelmaat bij.** — De VS is op lange termijn de dynamischste economie; een horizon van 40-50 jaar levert een mooi vermogen op. — [[0635 - Financial Crash Expert Biggest Money Mistake You'll Make, Everyone Gets T]] `59:19`
 - **Overweeg half S&P 500 en half Nasdaq 100 als je meer volatiliteit aankunt.** — Nasdaq 100 groeit sneller maar is volatieler. — [[0635 - Financial Crash Expert Biggest Money Mistake You'll Make, Everyone Gets T]] `01:12:41`
@@ -64,6 +72,19 @@ afleveringen: 11
 - Saaie bedrijven (Procter & Gamble) kunnen meer waarde scheppen dan tech omdat hun producten decennia blijven; daarom een breed indexfonds in plaats van tech te gokken. — [[0465 - The Savings Expert They're Lying To You About Buying A House! Tariffs Are]] `1:43:26`
 - De S&P 500 verslaan door aandelen te kiezen lukt volgens hem over de lange termijn niet; koop indexfondsen met lage kosten en mix met obligaties (meer aandelen als je jong bent, meer obligaties als je ouder bent). ⚠️ — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `56:58`
 - Indexfondsen spreiden risico: als een bedrijf daalt trekken andere het terug; het historisch gemiddelde van de S&P 500 is 8-10% per jaar, al kan een enkel jaar sterk afwijken. — [[0495 - Finance Expert The Truth About Buying a House and How Her 652015 Rule Bui]] `27:45`
+- Je hoeft niet de volgende Nvidia te vinden; een brede index plus sparen en een lange looptijd volstaan. Een brokerage-account bij Fidelity, Interactive Brokers of Robinhood kost weinig om te openen. — [[0504 - Mohnish Pabrai (Billionaire Investor) The $100 Investment Hack That's Dis]] `1:10:17`
+- Een alternatief voor de S&P 500 is Berkshire Hathaway (BRK.B), dat hij als een soort index beschouwt; de S&P heeft periodes zonder groei en is volgens hem nu enigszins oververhit. ⚠️ — [[0504 - Mohnish Pabrai (Billionaire Investor) The $100 Investment Hack That's Dis]] `1:11:52`
+- Op de beurs levert 4% van de beursgenoteerde bedrijven 90% van het rendement; zelf aandelen kiezen geeft 1 op 25 kans de winnaars te pakken, een index pakt ze allemaal. — [[0504 - Mohnish Pabrai (Billionaire Investor) The $100 Investment Hack That's Dis]] `1:35:45`
+- Daghandel is volgens Pabrai niet goed: de broker verdient, en er staan geen daghandelaren in de Forbes 400. — [[0504 - Mohnish Pabrai (Billionaire Investor) The $100 Investment Hack That's Dis]] `1:37:21`
+- Een adviseur kost: bij 1.000 dollar per maand en 11 procent rendement met 1,5 procent kosten krijg je na 30 jaar 1,8 miljoen na 600.000 aan kosten; een passieve S&P-belegging geeft ongeveer 1,9 miljoen bij gemiddeld 10 procent per jaar. — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]] `11:28`
+- Singh zegt dat 98 procent van de Amerikanen geen actieve belegger zou moeten zijn; meer dan 90 procent van actief beheerde fondsen presteert na kosten slechter dan de S&P 500 over 20 jaar. ⚠️ — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]] `13:33`
+- 1.000 dollar in 1971 in de S&P 500, met herbelegde dividenden en nooit meer iets, is nu ongeveer 330.000 dollar waard (iets meer dan 10 procent per jaar). — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]] `38:56`
+- Voor 10.000 dollar beveelt Yang 90 procent indexfondsen en 10 procent speculatief aan, met het doel zo snel mogelijk 100.000 te bereiken; dat duurt circa 7,84 jaar bij 10.000 per jaar in de S&P. — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]] `41:07`
+- Pal beveelt de NASDAQ 100 aan, die volgens hem 18 procent per jaar compound, en 70 procent NASDAQ plus 30 procent crypto om 100.000 in 5,5 tot 6 jaar te halen. ⚠️ — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]] `42:00`
+- Yang adviseert niet in verhuurvastgoed te stappen vanwege de steile leercurve en kapitaaldrempel; de aandelenmarkt is liquide en eenvoudiger. Hij huurt en belegt het verschil. — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]] `1:10:33`
+- Rijken krijgen betere voorwaarden zoals non-recourse leningen en voorplaatsing van aandelen vanwege de fees die ze aan banken betalen; gewone mensen kunnen met indexfondsen en eenvoudige crypto vermijden dat ze Wall Street-fees betalen. ⚠️ — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]] `1:53:01`
+- Macro-economische kennis is niet nodig; sommige mensen met veel succes kenden het Federal Reserve niet maar beheersten hun psychologie en spaarden. Een beetje financiële kennis vergroot je zelfvertrouwen sneller dan je vaardigheid. ⚠️ — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `58:25`
+- Het Toyota-patroon: mensen met weinig én heel veel kennis kiezen saaie dingen (Toyota, indexfondsen); degenen in het midden proberen de markt te verslaan. Optimaal is slim genoeg om de basis te snappen, maar niet zo slim dat je je ermee verveelt. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `1:00:28`
 - De bijdrage van John Bogle en de S&P 500: valuta is geen waardebehoud, vastgoed is illiquide en lastig, dus een liquide ETF (SPY) is het conventionele alternatief. Over 100 jaar ca. 10% per jaar, tegen ~7% geldontwaarding is dat een bescheiden plus voor de volatiliteit. — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]] `14:31`
 - Voorspelling: Bitcoin stijgt ~30% per jaar de komende 20 jaar en daarna ~20%, en presteert 1,5 tot 2 keer beter dan de S&P. Dit is zijn mening, geen feit; hij is partijdig. ⚠️ — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]] `1:31:05`
 
@@ -74,7 +95,9 @@ afleveringen: 11
 - **Vanguard-simpel vermogen van de gast**: Huis afbetaald → 20-25% in contanten → Vanguard-indexfondsen (vooral Total Stock Market, VTI) → Aandelen Markel (hij is commissaris) → Geen gokken op AI of sectoren; maximaliseer uithoudingsvermogen — [[0465 - The Savings Expert They're Lying To You About Buying A House! Tariffs Are]] `1:40:47`
 - **Eenvoudige indexstrategie**: Wijs 15% van je salaris toe → Laat het automatisch verdelen in een S&P 500-ETF en obligaties/schatkistpapier → Jong: meer aandelen; ouder: meer obligaties → Blijf beleggen ondanks schommelingen → Leef zonder schulden en streef naar hypotheekvrij in je veertigerjaren — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `56:28`
 - **Stappenplan voor financiële volgorde**: Stap 1: rustfonds van 1 maand kernkosten → Stap 2: schulden boven ~8% rente aflossen, hoogste eerst → Stap 3: noodfonds van 3 (single, vast inkomen) of 6 maanden (gezin, hypotheek, wisselend inkomen) → Stap 4: beleggen via werkgeverspensioen tot de match, daarna ISA of Roth IRA, in indexfondsen en target date funds — [[0495 - Finance Expert The Truth About Buying a House and How Her 652015 Rule Bui]] `09:14`
+- **Beleggen met samengestelde groei**: Spaar eerst: zet de eerste 10% (bijvoorbeeld 5.000 bij 50.000 inkomen) opzij → Begin zo jong mogelijk → Open een brokerage-account en koop een brede index zoals de S&P 500 (of Berkshire Hathaway) → Leg regelmatig vaste bedragen in en laat staan → Gebruik de regel van 72 om de groei te controleren — [[0504 - Mohnish Pabrai (Billionaire Investor) The $100 Investment Hack That's Dis]] `1:09:47`
+- **Driestappenkader voor beleggen**: Stap 1: werk met een adviseur (hands-off, maar kosten van bijvoorbeeld 1,5 procent per jaar) → Stap 2: wees een passieve belegger in een indexfonds zoals de S&P 500 (circa 10 procent per jaar) → Stap 3: wees een actieve belegger die zelf onderzoekt (vastgoed of individuele bedrijven) voor meer risico en potentieel meer rendement — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]] `10:57`
 - **Eismans basisplan voor gewone beleggers**: Neem de euro's of dollars die je kunt missen → Koop een S&P 500-indexfonds → Koop elke 1-3 maanden bij wat je kunt sparen → Verkoop niet en probeer niet te timen → Doe geen opties en trade niet → Kijk er niet naar — [[0635 - Financial Crash Expert Biggest Money Mistake You'll Make, Everyone Gets T]] `59:19`
 
 ## Verwant
-[[Compound interest]], [[Artificial intelligence]], [[Diversification]], [[Cryptocurrency]], [[Opportunity cost]], [[Target date fund]], [[Debt]], [[Real estate]], [[Conscious spending plan]], [[Time management]], [[Resilience]], [[Risk]], [[Endurance]], [[Mortgage]], [[Entrepreneurship]]
+[[Compound interest]], [[Artificial intelligence]], [[Diversification]], [[Cryptocurrency]], [[Real estate]], [[Opportunity cost]], [[Target date fund]], [[Resilience]], [[Dollar cost averaging]], [[Mortgage]], [[Debt]], [[Happiness]], [[Leverage]], [[Status]], [[Conscious spending plan]]

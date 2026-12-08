@@ -21,4 +21,4 @@ afleveringen: 1
 - **Reageren op een ADHD-diagnose**: Ga met je partner naar een therapeut voor parent guidance → Onderzoek psychosociale stressoren thuis, op school en met vrienden → Overweeg medicatie pas na alles geprobeerd te hebben — [[0446 - Child Attachment Expert Hidden Dangers Of Daycare, It Might Be Causing Fu]] `07:59`
 
 ## Verwant
-[[Broken record technique]], [[Empathy]], [[Performance pressure]], [[ADHD]], [[Stimulant medication]], [[Hippocampus]], [[Amygdala]], [[ACE]], [[Emotional regulation]], [[Communication]], [[Primary attachment figure]], [[Sleep training]], [[Fatherhood]], [[Divorce]], [[Trauma]]
+[[Primary attachment figure]], [[Fatherhood]], [[Depression]], [[Trauma]], [[Epigenetics]], [[Emotional regulation]], [[Attachment]], [[ADHD]], [[Hippocampus]], [[Amygdala]], [[Serotonin transporter gene]], [[ACE]], [[Parenting]], [[Stimulant medication]], [[Anxiety]]

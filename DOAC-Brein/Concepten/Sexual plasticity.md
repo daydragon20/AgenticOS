@@ -14,4 +14,4 @@ afleveringen: 1
 - Vrouwen hebben 'sexual plasticity': ze kunnen in heel verschillende mannen verliefd worden. Partners van rijke, beroemde mannen komen uit alle sociale lagen (een serveerster kan een rockster krijgen), maar andersom zelden. — [[0440 - Behavioural Psychologist We're Not Having Enough Sex! Fat Makes You Attra]] `28:48`
 
 ## Verwant
-[[Hunter-gatherers]], [[Allomothering]], [[Status]], [[Heart rate variability]], [[Sleep]], [[Neurodiversity]], [[Habit formation]], [[Pets]], [[Dating apps]], [[Sexual selection]], [[Power]], [[Religion]], [[Evolutionary psychology]], [[Autonomy]], [[Kindness]]
+[[Alcohol]], [[Autonomy]], [[Dating apps]], [[Honest signals]], [[Social connection]], [[Marriage]], [[Justice]], [[Evolutionary psychology]], [[Loneliness]], [[Fertility rate]], [[Anxiety]], [[Allomothering]], [[Experiences vs possessions]], [[Habit formation]], [[Power]]

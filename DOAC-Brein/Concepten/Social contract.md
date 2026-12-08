@@ -18,4 +18,4 @@ afleveringen: 1
 - Grote bedrijven voelden vroeger verantwoordelijkheid voor de gemeenschap; nu zijn ze volgens Grantham koude winstmaximaliseerders, en burgers denken vooral aan zichzelf, wat het sociaal vangnet verzwakt. ⚠️ — [[0592 - Billionaire's WARNING I'm SELLING. The Crash Is Already Here!]] `1:36:23`
 
 ## Verwant
-[[Cryptocurrency]], [[Endocrine disruptor]], [[Bond]], [[Fertility]], [[Emerging markets]], [[Tragedy of the commons]], [[Pesticide]], [[Social media]], [[Diversification]], [[Momentum]], [[Artificial intelligence]], [[Economic inequality]], [[AI alignment]], [[Sperm count]], [[Microplastics]]
+[[Endocrine disruptor]], [[AI alignment]], [[Emerging markets]], [[Sperm count]], [[Economic inequality]], [[Market efficiency]], [[Momentum]], [[Diversification]], [[Pesticide]], [[Value investing]], [[Microplastics]], [[Career risk]], [[Tragedy of the commons]], [[Social media]], [[Birth rate]]

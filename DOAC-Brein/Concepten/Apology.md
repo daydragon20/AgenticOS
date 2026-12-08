@@ -30,4 +30,4 @@ afleveringen: 5
 - **ARC-excuusmethode**: Acknowledge: erken concreet wat er gebeurde → Remorse: toon spijt voor het emotionele effect op de ander → Commitment: beloof wat je in de toekomst anders doet — [[0433 - Paul Brunson Women Need To Lower Their Standards! If They Have These 3 Tr]] `2:11:39`
 
 ## Verwant
-[[Communication]], [[Relationships]], [[Crisis management]], [[Accountability]], [[Self-awareness]], [[Purpose]], [[Leadership]], [[Self-esteem]], [[Status]], [[Mental health]], [[Product-market fit]], [[Trauma]], [[Anxiety]], [[Honesty]], [[Long-term thinking]]
+[[Communication]], [[Crisis management]], [[Accountability]], [[Self-awareness]], [[Relationships]], [[Purpose]], [[Leadership]], [[Self-esteem]], [[Trauma]], [[Trust]], [[Delegation]], [[Long-term thinking]], [[Honesty]], [[Anxiety]], [[Cash flow]]

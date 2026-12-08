@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 8
+afleveringen: 11
 ---
 # Dementia
 
-*Komt voor in 8 aflevering(en).*
+*Komt voor in 11 aflevering(en).*
 
 ## Hoe gasten het zien
 - Neurodegeneratieve aandoening die jaren tot decennia ontstaat en daarom volgens Lugavere vermijdbaar is. — [[0223 - The No.1 Health Expert The One Food (WE ALL EAT) That's Slowly Hurting Us]]
@@ -12,12 +12,17 @@ afleveringen: 8
 - Aandoening waarbij de hippocampus als eerste wordt aangetast; oorzaak onbekend, wel duidelijke verbanden met leefstijl. — [[0353 - The Exercise Neuroscientist The Shocking Link Between Exercise And Dement]]
 - Meer stappen gaan samen met lager dementierisico. — [[0476 - Your Toes Can Predict If You'll Die Early And Heres's How To Fix Your Pla]]
 - Gekoppeld aan mitochondriale dysfunctie en een tekort aan buitenlicht. — [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]]
+- Multifactoriele aandoening waarbij onder meer amyloidophoping, verstoorde glucosestofwisseling en ontsteking een rol spelen. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]]
+- Naar schatting 50% van de mensen boven 85 krijgt een diagnose; preventie via leren, beweging en de brain-risicofactoren. — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]]
+- Zijn moeder verloor haar familie uit het geheugen; dat deed zusters meer dan hem. — [[0521 - Jürgen Klopp Would You Go Back To Manage LFC... The Real Reason I Fell In]]
 - Overkoepelende term voor het falen van cognitieve functies op meerdere gebieden; Alzheimer is de meest voorkomende vorm. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]]
 
 ## Advies
 - **Houd je alcohol laag.** — Consumptie daarboven verhoogt het risico op dementie en Alzheimer. — [[0323 - The Brain Professor Popular Treat Now Considered Deadlier Than Smoking!,]] `45:56`
 - **Laat depressie bij ouderen behandelen en beweeg erbij.** — Depressie kan op dementie lijken en is een risicofactor; behandelen is de eerste stap. — [[0323 - The Brain Professor Popular Treat Now Considered Deadlier Than Smoking!,]] `01:11:17`
 - **Begin met wandelen als eerste hersenbescherming.** — In een studie bij 65-plussers hadden mensen met drie of meer wandelingen per week 30 procent minder kans op dementie in de komende 5-6 jaar; het is nooit te laat om te beginnen. — [[0353 - The Exercise Neuroscientist The Shocking Link Between Exercise And Dement]] `19:08`
+- **Kauw rustig en eet niet te veel snelle, bewerkte voeding.** — Kauwen stimuleert hippocampusactiviteit (dierstudies). — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]] `1:04:25`
+- **Beperk je gps-gebruik waar het kan en oefen navigeren zonder.** — Bescherm hippocampus en ruimtelijk geheugen. — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]] `1:04:56`
 
 ## Inzichten
 - Neurodegeneratieve en andere chronische aandoeningen ontstaan niet van de ene op de andere dag maar over jaren tot decennia. Dat betekent dat we veel invloed hebben op hoe we ouder worden. — [[0223 - The No.1 Health Expert The One Food (WE ALL EAT) That's Slowly Hurting Us]] `08:20`
@@ -38,10 +43,22 @@ afleveringen: 8
 - De oorzaak van dementie en Alzheimer is nog onbekend, er zijn geen goede medicijnen, maar er zijn duidelijke verbanden met leefstijl. — [[0353 - The Exercise Neuroscientist The Shocking Link Between Exercise And Dement]] `22:18`
 - Chronische ziekten die hij tijdens COVID op de IC zag (obesitas, hartziekte, nierziekte, dementie) delen mitochondriale dysfunctie; de output van mitochondria daalt met leeftijd met ongeveer 70%. — [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]] `20:45`
 - Afhankelijk van het weefsel uit zich lage mitochondriale energie als verhoogde leververvetting, hartcongestie of dementie. — [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]] `22:21`
+- Vrouwen met de hoogste cardiorespiratoire fitheid hadden ongeveer 80% minder kans op dementie tijdens de follow-up. Bij mensen die al dementie hebben is de winst van training kleiner; preventie is veel effectiever. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `45:04`
+- Dementie is multifactorieel: amyloidplaques verstoren synapsen, de hersenglucosestofwisseling raakt ontregeld (door veel geraffineerde koolhydraten en weinig beweging) en genen zoals APOE4 verzwakken herstel en de bloed-hersenbarriere. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `47:08`
+- Ongeveer 25% van de bevolking heeft een APOE4-kopie (2x Alzheimerrisico); twee kopieen geven 10x risico. Het is geen noodlot: slaap, beweging, geen alcohol of roken en een gezond gewicht wegen bij dragers extra zwaar. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `50:15`
+- Vitamine D-tekort geeft geen duidelijk acuut signaal; schade stapelt sluipend op. Tekort of insufficientie verhoogt het dementierisico met 80%, terwijl suppletie met D3 het risico met 40% verlaagde. Bij mensen met Alzheimer gaf suppletie betere cognitie en lagere plaquemarkers. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `1:03:42`
+- Eric Verdin (Buck Institute) liet zien dat een ketogeen dieet bij knaagdieren de levensduur en vooral de healthspan van het brein verbeterde, met minder Alzheimer-achtige pathologie. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `1:14:37`
+- Een kleine pilot (zonder placebo) gaf Alzheimerpatienten 20 g creatine per dag en zag verbeterde cognitie; dit is voorlopig en alleen een aanwijzing. ⚠️ — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `1:49:22`
+- Dementiepreventie werkt volgens 'use it or lose it': levenslang leren is een belangrijke strategie, en mensen die weinig leren of vroeg van school gaan hebben een aanzienlijk hoger risico. Sejnowski haalt een studie aan waarin alzheimer vroeger begon bij mensen met weinig opleiding en later bij postdoctorale opleiding. — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]] `07:17`
+- Een breed medicatie-effect: nieuwe studies koppelen SSRI's aan verhoogd dementierisico, en benzodiazepines (Valium, Xanax, Ativan) laten hersenen er ouder uitzien. Amen noemt ook een Zweedse studie met bijna 20.000 patiënten: hogere SSRI-doses hingen samen met snellere cognitieve achteruitgang, vooral bij mannen. ⚠️ — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]] `09:21`
+- Kauwen stimuleert hippocampusactiviteit; minder kauwen wordt gelinkt aan verminderd leren (dierstudies). Fastfood verwijdert vezels zodat je sneller slikt. ⚠️ — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]] `1:04:25`
+- Overmatig gebruik van GPS verzwakt de hippocampus en ruimtelijk geheugen; Amen ziet dementerende mensen nu minder verdwalen door Siri, waardoor diagnoses later komen. ⚠️ — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]] `1:04:56`
+- Chronisch achtergrondlawaai (verkeer, stadsgezoem) verhoogt subtiel cortisol en verslechtert werkgeheugen en aandacht, vooral bij kinderen en ouderen, ook als je het niet meer opmerkt. ⚠️ — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]] `1:09:06`
+- Amen sluit af met: hij kiest ervoor de achteruitgang van zijn lichaam te vertragen in plaats van te versnellen, en ziet alzheimerpreventie ook als preventie van kanker, hartziekte en diabetes. — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]] `1:30:44`
 - Mensen die geestelijk en lichamelijk actief en sociaal verrijkt blijven, kunnen plaques en tangles hebben zonder dementie (Masud Husain). — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `1:46:43`
 - Kafeïne van 200 tot 400 mg per dag hangt correlatief samen met minder dementie, niet causaal bewezen. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `2:03:11`
 - Als je 85 wordt is de kans op dementie, meestal Alzheimer, bijna een muntworp (hoog 40%); Alzheimer is de derde doodsoorzaak in de VS en volgens Perlmutter grotendeels voorkombaar. Vrouwen hebben twee keer zoveel risico als mannen. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `06:42`
 - Dementie is de overkoepelende term; onder de vormen vallen Alzheimer, vasculaire dementie (slechte bloedtoevoer), Lewy body en frontotemporale dementie. Ze delen één mechanisme: ontregeling van het immuunsysteem van de hersenen. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `05:08`
 
 ## Verwant
-[[Sleep]], [[Circadian rhythm]], [[Exercise]], [[Melatonin]], [[Mediterranean diet]], [[Caffeine]], [[Neuroplasticity]], [[Protein]], [[Depression]], [[Ketogenic diet]], [[Alzheimer's disease]], [[Social connection]], [[Vitamin D]], [[Prefrontal cortex]], [[Mitochondria]]
+[[Sleep]], [[Exercise]], [[Depression]], [[Melatonin]], [[Circadian rhythm]], [[Neuroplasticity]], [[Protein]], [[Alzheimer's disease]], [[Vitamin D]], [[Prefrontal cortex]], [[Mitochondria]], [[Dopamine]], [[Insulin resistance]], [[Gut microbiome]], [[Mediterranean diet]]

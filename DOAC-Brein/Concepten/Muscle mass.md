@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 11
+afleveringen: 13
 ---
 # Muscle mass
 
-*Komt voor in 11 aflevering(en).*
+*Komt voor in 13 aflevering(en).*
 
 ## Hoe gasten het zien
 - Spiermassa bepaalt hoe gezond je oud wordt, los van je gewicht. — [[0218 - The Weight Loss Scientist You've Been LIED To About Calories, Dieting & L]]
@@ -17,6 +17,7 @@ afleveringen: 11
 - Elke vorm van snel afvallen kost spiermassa; bij Ozempic kan dit tot 20-30% van de spiermassa zijn bij sommigen. — [[0346 - Ozempic Expert Ozempic Increases This Disease By A Factor Of 9! They're L]]
 - Skeletspier is metabolisch actief, scheidt hormonen af en neemt glucose op via mitochondriën. — [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]]
 - Spiermassa als maat van kracht en als opslag en buffer voor glucose. — [[0459 - Anti-Aging Expert (Peter Attia) Anti-aging Cure No One Talks About! 50% C]]
+- Spiermassa blijft behouden of groeit met keto zolang je weerstandstraining, eiwit en genoeg calorieen hebt. — [[0509 - The Diabetes Doctor 80% Of Adults Are Heading For Chronic Disease! Keto’s]]
 - Spier opbouwen (in plaats van gewicht verliezen) is het hoofddoel; ze noemt het 'winnen in plaats van verliezen'. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]]
 
 ## Advies
@@ -33,6 +34,7 @@ afleveringen: 11
 - **Til zwaar met samengestelde oefeningen.** — Voorkomt dat vrouwen niet voldoende zwaar tillen; je wordt niet opeens enorm gespierd. — [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]] `1:51:02`
 - **Eet circa 1 gram eiwit per pond lichaamsgewicht, desnoods verdeeld over 4 porties of met shakes.** — Nodig voor spieropbouw, vooral bij wie moeilijk aankomt. — [[0459 - Anti-Aging Expert (Peter Attia) Anti-aging Cure No One Talks About! 50% C]] `1:26:35`
 - **Train minimaal 10, bij voorkeur ± 20 sets per week per spiergroep dicht bij falen.** — Anders is er geen trainingsprikkel. — [[0459 - Anti-Aging Expert (Peter Attia) Anti-aging Cure No One Talks About! 50% C]] `1:25:02`
+- **Train hard met weerstand en eet voldoende eiwit en calorieën als je spier wilt opbouwen, ook op keto.** — Een calorietekort kost ook spier; keto op zich schaadt spier niet. — [[0509 - The Diabetes Doctor 80% Of Adults Are Heading For Chronic Disease! Keto’s]] `1:02:27`
 - **Ga niet voor een kleiner getal maar voor meer spier, bot en pees/band-capaciteit.** — Skinny fat (TOFI) vrouwen verliezen bot en spier door angst voor gewichten en lage calorieën. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `13:00`
 - **Til zwaar of dicht bij falen; wees niet bang om bulky te worden.** — 97-98% van de vrouwen kan niet bulken. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `25:04`
 - **Doe ongeveer 10 sets per spiergroep per week, 1-3 herhalingen van falen.** — Dat is voldoende prikkel om te groeien en niet veel. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `35:57`
@@ -75,6 +77,10 @@ afleveringen: 11
 - Viscerale vet is schadelijker dan onderhuids vet en niet te voorspellen uit het uiterlijk: Jack was slank maar had viscerale vet op het 50e percentiel (streef onder het 10e) en spiermassa rond het 20e percentiel. — [[0459 - Anti-Aging Expert (Peter Attia) Anti-aging Cure No One Talks About! 50% C]] `1:21:26`
 - Attia's drie vragen bij een scan: ben je metabolisch gezond (bloedtest), voldoende gespierd (boven het 50e percentiel), niet overvoed (vet en viscerale vet te hoog)? Jack was ondergespierd en overvoed: meer eiwit, minder calorieën, meer krachttraining, niet meer cardio. — [[0459 - Anti-Aging Expert (Peter Attia) Anti-aging Cure No One Talks About! 50% C]] `1:22:27`
 - Je spiergroeipotentieel wordt vooral door genetica bepaald, niet door de leeftijd waarop je begint; Attia traint sinds zijn 13e en zal nooit bodybuilder worden. — [[0459 - Anti-Aging Expert (Peter Attia) Anti-aging Cure No One Talks About! 50% C]] `1:23:59`
+- Intermittent fasting zonder krachttraining en zonder voldoende eiwit kan spiermassa kosten. Met weerstandstraining blijft de spiermassa behouden. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `2:02:19`
+- In het eigen muisonderzoek vertraagden exogene ketonen de uitgezaaide kanker en beperkten ze het gewichtsverlies (cachexie), doordat spiermassa behouden bleef. Humane klinische studies zien minder spierafbraak. ⚠️ — [[0509 - The Diabetes Doctor 80% Of Adults Are Heading For Chronic Disease! Keto’s]] `58:49`
+- Keto verslechtert spiermassa niet; studies, onder meer van Jeff Volek, tonen behoud of opbouw, ook bij calorietekort. Snel gewichtsverlies in het begin is deels water- en natriumverlies via de nieren, geen spier. — [[0509 - The Diabetes Doctor 80% Of Adults Are Heading For Chronic Disease! Keto’s]] `1:00:24`
+- Voor spieropbouw is hard weerstandstraining het belangrijkst, daarna eiwit en voldoende calorieën; een calorietekort kost ook spier. — [[0509 - The Diabetes Doctor 80% Of Adults Are Heading For Chronic Disease! Keto’s]] `1:02:27`
 - Het getal op de weegschaal is slechts je verhouding met de zwaartekracht. Waarde van vrouwen zit niet in kleiner worden; de gast wil de focus verleggen van verliezen naar winnen (spier, botdichtheid, pezen/banden). — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `03:36`
 - 97-98% van de vrouwen heeft de hormonale omgeving niet om te 'bulken'; mannen hebben 10-20 keer meer testosteron. Het gevoel van 'dikker' worden aan het begin is zwelling van de spier en een vetlaag erboven. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `25:34`
 - Spier opbouwen kan op meerdere manieren, niet alleen zwaar: meer volume, kortere rust (dichtheid) of dichter bij falen werken ook als progressieve overbelasting. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `30:15`
@@ -88,4 +94,4 @@ afleveringen: 11
 - **Drie vragen bij een lichaamsscan**: Ben je metabolisch gezond? (bloedtest) → Ben je voldoende gespierd? (boven het 50e percentiel spiermassa) → Ben je overvoed? (vet en viscerale vet; viscerale vet onder het 10e percentiel) — [[0459 - Anti-Aging Expert (Peter Attia) Anti-aging Cure No One Talks About! 50% C]] `1:22:27`
 
 ## Verwant
-[[Intermittent fasting]], [[Protein]], [[Insulin resistance]], [[Sleep]], [[Sarcopenia]], [[Strength training]], [[Fiber]], [[Vitamin D]], [[Estrogen]], [[Menopause]], [[VO2 max]], [[Resistance training]], [[Autophagy]], [[Cortisol]], [[Magnesium]]
+[[Intermittent fasting]], [[Insulin resistance]], [[Protein]], [[Sleep]], [[Sarcopenia]], [[Fiber]], [[Vitamin D]], [[Strength training]], [[Resistance training]], [[Dopamine]], [[Estrogen]], [[Menopause]], [[Autophagy]], [[Magnesium]], [[Inflammation]]

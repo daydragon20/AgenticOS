@@ -37,4 +37,4 @@ afleveringen: 4
 - **Waarom-keten (kinderen en wetenschap)**: Neem een verschijnsel, bv. een regenboog. → Leg uit hoe waterdruppels licht breken en welke golflengtes kleuren geven. → Vraag steeds 'waar komt dat vandaan' tot het antwoord 'ik weet het niet' is. → Gebruik de overgebleven onbekende pas als plek voor vragen over God. — [[0411 - Brian Keating I’m Spending $200 Million To Explore Why We Exist! How God]] `40:22`
 
 ## Verwant
-[[Curiosity]], [[Cognitive bias]], [[Resilience]], [[Meaning of life]], [[Agnosticism]], [[Big Bang]], [[Simulation hypothesis]], [[Polarization]], [[Social media]], [[Life extension]], [[Emotion regulation]], [[Soundbite]], [[Active listening]], [[Effective communication]], [[Wisdom]]
+[[Cognitive bias]], [[Curiosity]], [[Resilience]], [[Big Bang]], [[Meaning of life]], [[Simulation hypothesis]], [[Agnosticism]], [[Emotion regulation]], [[Meaning]], [[Emotional intelligence]], [[Marriage]], [[Altruism]], [[Stardust]], [[Objective truth]], [[Progress]]

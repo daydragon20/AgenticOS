@@ -13,4 +13,4 @@ afleveringen: 1
 - 'De ene' bestaat niet, net zoals 'de ene carrière'; iemand wordt de ene door wat je samen opbouwt, vanuit de juiste ruwe materialen, en het idee van liefde op het eerste gezicht beledigt het werk dat een relatie kost. — [[0142 - Matthew Hussey The Secret To Building A Perfect Relationship]] `1:19:14`
 
 ## Verwant
-[[Personal responsibility]], [[Authenticity]], [[Dating]], [[Commitment]], [[Chronic pain]], [[Vulnerability]], [[Empathy]], [[Curiosity]], [[Daily criteria]], [[Habit]], [[Hope]], [[Relationships]], [[Hedonic adaptation]], [[Attachment style]], [[Identity]]
+[[Hedonic adaptation]], [[Attachment style]], [[Connection]], [[Vulnerability]], [[Acceptance]], [[Purpose]], [[Habit]], [[Locus of control]], [[Trauma]], [[Trust]], [[Hope]], [[Personal responsibility]], [[Authenticity]], [[Insecurity]], [[Curiosity]]

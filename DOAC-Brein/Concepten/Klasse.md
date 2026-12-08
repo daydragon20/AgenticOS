@@ -13,4 +13,4 @@ afleveringen: 1
 - Als kind al vroeg stelde hij vragen en zag hij klasseverschil: bij een vriend met een grote tuin vroeg hij waarom die een park achter het huis had. De wandeling langs Liverpool Road, van zijn council estate naar de rijke kant, liet hem zien waar hij wilde wonen. — [[0090 - Reggie Yates Reveals The Secret To Staying Driven & Reaching Your Potenti]] `13:33`
 
 ## Verwant
-[[Familie en cultuur]], [[Zelfkennis]], [[Ouderlijke invloed]], [[Veiligheid]], [[Vooroordeel]], [[Intrinsieke motivatie]], [[Mentorschap]], [[Intentie versus impact]], [[Trigger]], [[Cancel culture]], [[Teambuilding]], [[Controle]], [[Immigrantenouders]], [[Leiderschap]], [[Roem]]
+[[Teambuilding]], [[Vooroordeel]], [[Identiteit]], [[Veiligheid]], [[Therapie]], [[Intentie versus impact]], [[Roem]], [[Carrière]], [[Shadow work]], [[Mentorschap]], [[Relatie]], [[Geld]], [[Zelfvertrouwen]], [[Hechting]], [[Manifesteren]]

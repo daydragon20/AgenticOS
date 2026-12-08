@@ -12,4 +12,4 @@ afleveringen: 1
 - Andrew Tate begint met nuttige punten (verantwoordelijkheid, fit zijn, actie) waardoor jongens de lelijke laatste 10-20% (misogynie) ook overnemen; dat is het gevaar. — [[0286 - The Relationships Professor “This Is An Emergency!” The Number Of Men Hav]] `53:04`
 
 ## Verwant
-[[Grit]], [[Frugality]], [[Dating]], [[Mental health]], [[Workplace relationships]], [[Deaths of despair]], [[Addiction]], [[Vocational training]], [[Investing]], [[Intergenerational inequality]], [[Third places]], [[Relationships]], [[Online dating]], [[Gender]], [[Social media]]
+[[Alcohol]], [[Third places]], [[Remote work]], [[Wealth]], [[Purpose]], [[Male role model]], [[Networking]], [[Deaths of despair]], [[Exercise]], [[Universal basic income]], [[Culture]], [[Hypergamy]], [[Investing]], [[Diversification]], [[Loneliness]]

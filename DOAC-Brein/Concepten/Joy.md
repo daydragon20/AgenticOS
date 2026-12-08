@@ -19,4 +19,4 @@ afleveringen: 2
 - Ze is trots op het feit dat ze haar ergste angsten over zichzelf onder ogen kwam, hoe ze mensen behandelt en hoe ze elke dag opdaagt, meer dan op haar werk. — [[0224 - Lucy Hale Opens Up For The First Time About Eating Disorders, Relationshi]] `1:21:29`
 
 ## Verwant
-[[Authenticity]], [[Gratitude]], [[Social media]], [[Identity]], [[Resilience]], [[Consumerism]], [[Labels]], [[Feminine energy]], [[Social infrastructure]], [[Family]], [[Mental health]], [[Environment]], [[Business]], [[Human connection]], [[Relationships]]
+[[Gratitude]], [[Authenticity]], [[Social media]], [[Identity]], [[Resilience]], [[Anger]], [[Creativity]], [[Acceptance]], [[Remote work]], [[Social infrastructure]], [[Purpose]], [[Productivity]], [[Feminine energy]], [[Company culture]], [[Government]]

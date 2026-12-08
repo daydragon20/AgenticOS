@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 10
+afleveringen: 11
 ---
 # Melatonin
 
-*Komt voor in 10 aflevering(en).*
+*Komt voor in 11 aflevering(en).*
 
 ## Hoe gasten het zien
 - Slaaphormoon dat na het opstaan nog kan nawerken en de insulinegevoeligheid kan verlagen. — [[0223 - The No.1 Health Expert The One Food (WE ALL EAT) That's Slowly Hurting Us]]
@@ -45,6 +45,7 @@ afleveringen: 10
 - Mitochondria maken hun eigen melatonine als koelsysteem en antioxidant tegen oxidatieve stress; infrarood licht zou die productie opvoeren. ⚠️ — [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]] `26:29`
 - Licht 's avonds doet twee dingen: het remt melatonine uit de pijnappelklier en het verschuift de klok zodat je pas veel later slaperig wordt. — [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]] `1:15:06`
 - Melatonine in kleine dosis helpt bij inslapen, vervroegen van het ritme en jetlag, maar hoge doses kunnen prikkelbaarheid geven; of het de eigen aanmaak vermindert is niet aangetoond. — [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]] `1:54:28`
+- Laat eten is slechter: 's avonds maakt het lichaam melatonine, en melatonine remt insulineproductie, waardoor de glucoseregulatie verslechtert. Studies (en Satchin Panda's circadiane app) laten zien dat mensen beter slapen als ze minstens 3 uur voor bedtijd stoppen met eten. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `2:03:22`
 - Melatonine verschuift de circadiane klok (cortisol, adrenaline, serotonine) in plaats van direct moe te maken; daarom werkt het tegen jetlag en helpt het niet midden in de nacht. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `33:36`
 - Melatoninepillen kunnen tot 100 keer afwijken van het etiket; Galpin zag in ochtendurine melatoninewaarden van 100 keer de bovenkant van het referentiebereik, met sufheid (slaapinertie) en stimulantiagebruik als gevolg. ⚠️ — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `31:03`
 - Een afgevlakte cortisolcurve gaat samen met kortere levensduur en slechter herstel, en stresspieken worden bij een lage ochtendpiek groter en langer; er is ook minder werkende melatonine. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `05:38`
@@ -54,4 +55,4 @@ afleveringen: 10
 - **Melatonine bij jetlag**: Neem een lage dosis (0,3-0,5 mg, of een 1 mg-tablet doormidden). → Neem het ongeveer een uur voor de gewenste bedtijd (effect na 10-60 minuten). → Gebruik het twee tot drie dagen om je klok te verschuiven. → Stop daarna weer; geen nachtelijk of dagelijks gebruik. → Gebruik een derde-partij-getest product. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `30:33`
 
 ## Verwant
-[[Sleep]], [[Circadian rhythm]], [[Caffeine]], [[Protein]], [[Longevity]], [[Insulin resistance]], [[Dementia]], [[Blue light]], [[Sleep debt]], [[Alcohol]], [[Chronotype]], [[Vitamin D]], [[Creatine]], [[Exercise]], [[Cortisol]]
+[[Circadian rhythm]], [[Sleep]], [[Caffeine]], [[Protein]], [[Insulin resistance]], [[Dementia]], [[Alcohol]], [[Longevity]], [[Vitamin D]], [[Creatine]], [[Exercise]], [[Chronotype]], [[Sleep debt]], [[Glymphatic system]], [[Blue light]]

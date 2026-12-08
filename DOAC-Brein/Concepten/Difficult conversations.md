@@ -19,4 +19,4 @@ afleveringen: 1
 - Scholen leren wiskunde en taal maar niet luisteren, feedback geven en ontvangen of ongemakkelijke gesprekken voeren; dat is een gat in het onderwijs. Sinek vraagt wat je meer zal helpen in je leven: een moeilijk gesprek voeren of trigonometrie. — [[0145 - Simon Sinek The Number One Reason Why You’re Not Succeeding]] `52:40`
 
 ## Verwant
-[[Metrics]], [[Just cause]], [[Psychological safety]], [[Vulnerability]], [[Habit formation]], [[Empathy]], [[ADHD]], [[Social media]], [[Goal setting]], [[Remote work]], [[Communication]], [[Why]], [[Active listening]], [[360 feedback]], [[Great Resignation]]
+[[Just cause]], [[Generation Z]], [[Vulnerability]], [[Remote work]], [[Purpose]], [[Depression]], [[Company culture]], [[Trauma]], [[Career]], [[Service to others]], [[Education]], [[Trust]], [[Asking for help]], [[Relationship]], [[Strengths and weaknesses]]

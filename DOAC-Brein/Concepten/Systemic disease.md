@@ -14,4 +14,4 @@ afleveringen: 1
 - Een onevenwichtig orale microbioom werkt via drie routes: reizende bacterien, laaggradige chronische ontsteking en schade aan bloedvaten door toxische enzymen waardoor ze minder goed kunnen verwijden en vernauwen. — [[0402 - The Functional Dentist New Research Linking Bleeding Gums & Cancer! If Yo]] `26:30`
 
 ## Verwant
-[[Sugar]], [[Oral hygiene]], [[Periodontitis]], [[Tooth erosion]], [[Fusobacterium nucleatum]], [[Sleep]], [[Fertility]], [[Probiotic]], [[Cardiovascular disease]], [[Dry mouth]], [[Xylitol]], [[Green tea]], [[Rheumatoid arthritis]], [[Smoking]], [[Erectile dysfunction]]
+[[Genetic predisposition]], [[Tooth decay]], [[Xylitol]], [[Porphyromonas gingivalis]], [[Erectile dysfunction]], [[Oral microbiome]], [[Sugar]], [[Fusobacterium nucleatum]], [[Tooth erosion]], [[Gingivitis]], [[Pregnancy]], [[Mouth breathing]], [[Chronic inflammation]], [[Alzheimer's disease]], [[Smoking]]

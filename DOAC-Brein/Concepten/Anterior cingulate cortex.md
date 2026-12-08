@@ -14,4 +14,4 @@ afleveringen: 1
 - Verslaving overwinnen versterkt de anterieure cingulate cortex en leidt vaak tot spirituele kracht; wie ervan herstelt kan veel tegenslag aan. ⚠️ — [[0491 - Dr K (Bad Habit Addiction Doctor) The Truth About Dopamine, Addiction, Po]] `59:01`
 
 ## Verwant
-[[Variable reward]], [[Pornography addiction]], [[Addiction]], [[Willpower]], [[Trataka]], [[Attachment style]], [[Amygdala]], [[Emotional regulation]], [[Post-nut clarity]], [[Meditation]], [[Cognitive bias]], [[Artificial intelligence]], [[Dharma]], [[Dating and mating crisis]], [[Loneliness]]
+[[Attachment style]], [[Psychedelics]], [[Dopamine]], [[Dating and mating crisis]], [[Pornography addiction]], [[Willpower]], [[Purpose]], [[Alternate nostril breathing]], [[Neuroplasticity]], [[Emotional regulation]], [[Dharma]], [[Meditation]], [[Variable reward]], [[Cognitive bias]], [[Post-nut clarity]]

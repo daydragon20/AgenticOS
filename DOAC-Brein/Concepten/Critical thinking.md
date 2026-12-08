@@ -1,14 +1,15 @@
 ---
 type: concept
-afleveringen: 8
+afleveringen: 10
 ---
 # Critical thinking
 
-*Komt voor in 8 aflevering(en).*
+*Komt voor in 10 aflevering(en).*
 
 ## Hoe gasten het zien
 - Stop met naar maskers kijken en kijk naar realiteit zonder illusies of moralistische wensen. — [[0334 - The Manipulation Expert You're Being Manipulated!, Use Jealousy To Manipu]]
 - Onderscheid tussen marketing (gelogen worden) en zelf argumenten toetsen; beweringen controleren voor je ze herhaalt. — [[0403 - Ex Google CEO AI Is Creating Deadly Viruses! If We See This, We Must Turn]]
+- Een claim niet blind aannemen noch afwijzen, maar onderzoeken met een reeks vragen. — [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]]
 - Zelf nadenken, onderzoeken en vragen stellen in plaats van autoriteit te volgen. — [[0588 - Archaeology WARNING They Secretly Found Antarctica 300 Years Before Us -]]
 - Zitron en Steven: verzamel meerdere perspectieven en twijfel aan beloftes van wie er belang bij heeft. — [[0610 - The Man Who Calls BS On AI AI Is The World’s Greatest SCAM, And They All]]
 
@@ -19,6 +20,11 @@ afleveringen: 8
 - **Probeer elke dag de waarheid te kennen.** — Zijn dagelijkse niet-onderhandelbare gewoonte. — [[0403 - Ex Google CEO AI Is Creating Deadly Viruses! If We See This, We Must Turn]] `1:45:50`
 - **Denk zelf na en bekritiseer ook je eigen kant.** — Dat is zelfbeheersing en waardigheid, het echte mannelijke. — [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]] `1:54:25`
 - **Wees extra waakzaam tegen simpele oplossingen in tijden van chaos.** — Demagogen verkopen fairytales in tijden van machteloosheid. — [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]] `1:52:51`
+- **Trek elke bewering in twijfel en doorzie slogans.** — Het grootste deel van de bevolking wordt voortdurend voorgelogen door media en macht. — [[0499 - Ex-Google Exec (Mo Gawdat) on AI The Next 15 Years Will Be Hell Before We]] `02:17:45`
+- **Volg het geld bij elke bewering van machthebbers.** — Mensen kiezen de waarheid die hun agenda dient. — [[0499 - Ex-Google Exec (Mo Gawdat) on AI The Next 15 Years Will Be Hell Before We]] `00:47:19`
+- **Bestudeer de overtuigingen van anderen voordat je erover oordeelt.** — Het levert betere gesprekken op en voorkomt betweterigheid. — [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]] `17:33`
+- **Onderzoek een claim met een reeks vragen in plaats van haar af te wijzen of te slikken.** — Afwijzen en blindelings accepteren zijn allebei intellectueel lui; vragen onthult of er iets achter zit. — [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]] `1:35:34`
+- **Leer kinderen vroeg wetenschappelijk denken.** — Dan kan niemand hen uitbuiten op basis van gebrek aan kennis over het objectieve universum. — [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]] `1:34:33`
 - **Leer zelf nadenken en wees niet gehoorzaam of robotachtig.** — Het hele punt van onze grote hersenen is vragen stellen; wie zegt niet te vragen, doet kwaad. — [[0588 - Archaeology WARNING They Secretly Found Antarctica 300 Years Before Us -]] `1:51:17`
 - **Laat kritiek je niet verbitteren en gebruik haar om helderder te worden over je principes.** — Steven en Hancock zien dat smaad je kan laten wegglijden in bitterheid; het is volgens Hancock een groot deel van zijn eigen werk. — [[0588 - Archaeology WARNING They Secretly Found Antarctica 300 Years Before Us -]] `1:46:09`
 - **Wees wantrouwig tegenover beloftes van techbedrijven en let op wat ze zeggen versus wat ze meten.** — Bedrijven zeggen wat de koers doet stijgen, niet wat er gebeurt. — [[0610 - The Man Who Calls BS On AI AI Is The World’s Greatest SCAM, And They All]] `02:19:32`
@@ -36,6 +42,13 @@ afleveringen: 8
 - Kritisch denken begint bij onderscheid tussen gemarket worden (feitelijk 'gelogen worden') en zelf argumenten toetsen; check bewering voor je ze herhaalt. Wetenschap werkt omdat het falsificeerbaar en herhaalbaar is. — [[0403 - Ex Google CEO AI Is Creating Deadly Viruses! If We See This, We Must Turn]] `07:45`
 - Wees wantrouwig tegenover mensen met eenvoudige oplossingen ('als we maar tarieven invoeren'); beide kanten verkopen sprookjes. Houd je eigen oordeel en wees niet emotioneel. — [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]] `1:52:51`
 - Menselijke domheid is het onvermogen de gevolgen van je acties door te denken, in de zekerheid dat je het weet; dat zie je volgens Greene overal in de politiek. — [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]] `2:05:55`
+- Volg het geld: iemand kan vanuit eigenbelang beide kanten waar zeggen (open source is veilig voor iedereen, gesloten is veilig tegen criminelen) en kiest de variant die zijn agenda dient. Vraag wat de spreker erbij wint. — [[0499 - Ex-Google Exec (Mo Gawdat) on AI The Next 15 Years Will Be Hell Before We]] `46:48`
+- Als technologische beloftes (sociale media verbindt, mobiele telefoon geeft vrije tijd) vaak niet uitkwamen, is optimisme van tech-leiders niet te vertrouwen; zijn bericht hierover heet 'the broken promises'. — [[0499 - Ex-Google Exec (Mo Gawdat) on AI The Next 15 Years Will Be Hell Before We]] `01:00:29`
+- Hij las religieuze boeken van velen systematisch, zodat hij zinvol en geïnformeerd met gelovigen kan praten in plaats van hard te zijn; wie een onderwerp bespreekt hoort er zoveel mogelijk van te weten. — [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]] `17:03`
+- UFO betekent ongeïdentificeerd. Wie zegt dat hij het niet weet en toch concludeert dat het een alien is, trekt een niet-onderbouwde conclusie; een alien in een gesloten doos is voor een wetenschapper hetzelfde als geen alien. — [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]] `1:17:01`
+- Sommige vragen zijn onzinnig (bij welke temperatuur smelt het getal zeven), maar je weet niet altijd welke; de maan als kaas was ooit een legitieme vraag. Grote wetenschappers zijn goed in welke vragen ze stellen. — [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]] `1:31:59`
+- Hij en zijn vrouw leerden hun kinderen vroeg wetenschappelijk denken; ze leerden vragen stellen aan claims in plaats van die direct af te wijzen of aan te nemen, wat intellectueel even lui is. — [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]] `1:34:33`
+- Kristallen bevinden zich in de laagste energietoestand van hun moleculen; je kunt er dus geen energie uit halen, wat 'kristalenergie' tegenspreekt. — [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]] `1:36:05`
 - Wetenschap is een groot en nuttig gereedschap maar mag niet worden aanbeden: 'trust the science' is verraad aan de wetenschap, die juist draait om ondervragen. We zijn volgens hem al een 'machinegod' aan het aanbidden. — [[0588 - Archaeology WARNING They Secretly Found Antarctica 300 Years Before Us -]] `1:50:14`
 - Specialisten in elk vakgebied raken vastgelokt in een referentiekader en verdedigen dat territoriaal; elke schep in een opgraving kan het hele verhaal veranderen. Wie een groot publiek bereikt, wordt gesmeerd, aldus Hancock (hij verwijst naar een journalist en kritische archeologen die hem als fraude neerzetten en van racisme beschuldigen). ⚠️ — [[0588 - Archaeology WARNING They Secretly Found Antarctica 300 Years Before Us -]] `1:39:28`
 - Mensen en LLM's leren niet hetzelfde: een intern leert, krijgt context en groeit, terwijl een LLM bestanden raadpleegt; een redacteur levert vertrouwen, begrip en gedeeld leren die geen model biedt. ⚠️ — [[0610 - The Man Who Calls BS On AI AI Is The World’s Greatest SCAM, And They All]] `29:03`
@@ -47,4 +60,4 @@ afleveringen: 8
 - De edge bij gelijke informatie is integreren en toepassen: jij beslist wat klopt en verkoopt. AI is niet slim, het grindt. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]] `44:39`
 
 ## Verwant
-[[Self-awareness]], [[Emotional regulation]], [[Happiness]], [[Mortality]], [[Artificial intelligence]], [[Parenting]], [[Vulnerability]], [[Relationships]], [[Identity]], [[Communication]], [[Pornography]], [[Resilience]], [[Fear of success]], [[Mastery]], [[Narcissism]]
+[[Self-awareness]], [[Artificial intelligence]], [[Happiness]], [[Mortality]], [[Parenting]], [[Emotional regulation]], [[Communication]], [[Mastery]], [[Universal basic income]], [[Leadership]], [[Social media]], [[Vulnerability]], [[Fear of success]], [[Regret]], [[Identity]]

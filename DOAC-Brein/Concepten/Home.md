@@ -13,4 +13,4 @@ afleveringen: 1
 - De inbraak was zwaar omdat haar thuis haar toevluchtsoord was; niet de gestolen spullen maar het verlies van het gevoel van een veilig thuis en het gedwongen verhuizen deed het meest pijn. Thuis is een emotionele plek, geen gebouw. — [[0110 - Molly Mae How She Became Creative Director Of PLT At 22]] `1:09:47`
 
 ## Verwant
-[[Authenticity]], [[Influencer marketing]], [[Gratitude]], [[Generosity]], [[Ambition]], [[Privacy]], [[Trust in relationships]], [[Safety]], [[Social comparison]], [[Investing]], [[Audience trust]], [[Hedonic adaptation]], [[Cosmetic filler]], [[Goal setting]], [[Social media]]
+[[Hedonic adaptation]], [[Influencer marketing]], [[Friendship]], [[Audience trust]], [[Long-distance relationship]], [[Cyberbullying]], [[Gratitude]], [[Generosity]], [[Authenticity]], [[Fame]], [[Investing]], [[Mentorship]], [[Financial literacy]], [[Ambition]], [[Trust in relationships]]

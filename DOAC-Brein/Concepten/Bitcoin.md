@@ -1,21 +1,25 @@
 ---
 type: concept
-afleveringen: 6
+afleveringen: 8
 ---
 # Bitcoin
 
-*Komt voor in 6 aflevering(en).*
+*Komt voor in 8 aflevering(en).*
 
 ## Hoe gasten het zien
 - Volgens hem een store of value en de pop-cultuurversie van goud voor jongere generaties. — [[0073 - A Billionaire’s Guide To Healing Your Mind And Extending Your Life - Chri]]
 - Schaars digitaal bezit (max 21 miljoen) en volgens Pal de veilige basis van een cryptoportefeuille. — [[0401 - The Investing & Crypto Expert We Only Have 6 Years Until Everything Chang]]
 - Door Wood gezien als nieuwe activaklasse, digitaal goud en mogelijk wereldwijd monetair systeem; ARK-doelkoers 1,5 miljoen dollar in 2030. — [[0479 - World's No.1 Investing Expert The Big Shift Is Coming And This Investment]]
 - Voor O'Leary een soort digitaal goud waarbij je door de volatiliteit heen moet leven. — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]]
+- Door de gast gezien als het enige echt schaarse bezit, omdat het totaal vastligt. — [[0508 - Roman Yampolskiy These Are The Only 5 Jobs That Will Remain In 2030 & Pro]]
+- Volgens Pal het best presterende bezit ooit, met een netwerkadoptiemodel; volgens Singh en Yang een risicovolle speculatieve positie. — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]]
 - Door Dalio voor ± 1% van zijn portefeuille gebruikt; hij geeft de voorkeur aan goud vanwege privacy, controle en overheidsingrijpen. — [[0602 - Ray Dalio I Predicted The 2008 Crash, I Know What Comes Next]]
 - Digitaal, versleuteld kapitaal dat met een privésleutel aan een persoon, bedrijf of land is gebonden en dat sterkere partijen niet kunnen afpakken; schaars (21 miljoen). — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]]
 
 ## Advies
 - **Behoud tactisch cash maar vermijd strategisch cash.** — Hij verwacht dat alle grote valuta's worden gedevalueerd. — [[0073 - A Billionaire’s Guide To Healing Your Mind And Extending Your Life - Chri]] `1:37:40`
+- **Investeer in Bitcoin als je in schaarste gelooft; de gast doet dat zelf.** — Het aantal is vast en bekend, anders dan goud of andere grondstoffen. — [[0508 - Roman Yampolskiy These Are The Only 5 Jobs That Will Remain In 2030 & Pro]] `1:12:19`
+- **Leen nooit zwaar tegen volatiele crypto.** — Bij een daling van 70 procent volgt liquidatie. — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]] `30:10`
 - **Neem 5-15% hard money (vooral goud) in je portefeuille.** — Goud doet het goed als andere activa slecht doen en kan niet geprint worden. — [[0602 - Ray Dalio I Predicted The 2008 Crash, I Know What Comes Next]] `28:43`
 - **Overweeg Bitcoin alleen met geld dat je 4 tot 10 jaar niet nodig hebt.** — Volatiliteit; Saylor verwacht 1,5-2x de S&P-prestatie maar dat is een mening. — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]] `1:31:37`
 
@@ -33,6 +37,10 @@ afleveringen: 6
 - Bitcoin is volatiel, maar wordt minder volatiel naarmate meer beleggers het aanhouden. Het is gebouwd op het grootste computernetwerk ter wereld, en de basislaag is volgens Wood sinds 2009 niet gehackt. ⚠️ — [[0479 - World's No.1 Investing Expert The Big Shift Is Coming And This Investment]] `48:54`
 - Ethereum en Solana zijn samen met Bitcoin de grote drie. Wood verwacht dat alle drie slagen, Bitcoin het meest, en dat de meeste van de miljoenen andere cryptoactiva uiteindelijk verdwijnen. ⚠️ — [[0479 - World's No.1 Investing Expert The Big Shift Is Coming And This Investment]] `1:02:34`
 - Het stablecoin-wetsvoorstel (Genius Act) maakt van crypto een betaalmiddel: een overboeking in USDC duurt minder dan een seconde en kost een fractie van de huidige 200 basispunten en een week wachten. Dat verschilt van speculeren met Bitcoin. Hij verwacht dat crypto de twaalfde S&P-sector wordt. ⚠️ — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `01:00:34`
+- Bitcoin is volgens de gast het enige schaarse bezit: alles anders kan bij een hogere prijs bijgemaakt worden, zelfs goud kan in waarde dalen als een asteroïde van puur goud de aarde nadert. Het aantal is bekend, het maximum is 21 miljoen en er raken er elke dag meer kwijt. Quantumdreiging is oplosbaar met quantumbestendige cryptografie. ⚠️ — [[0508 - Roman Yampolskiy These Are The Only 5 Jobs That Will Remain In 2030 & Pro]] `1:12:19`
+- Pal stelt dat Bitcoin sinds 2012 ongeveer 145 procent per jaar opleverde (tien keer de aandelenmarkt) ondanks drie dalingen van 70 procent, en dat er 650 miljoen crypto-brokerageaccounts zijn, meer dan alle aandelenbrokers. ⚠️ — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]] `18:42`
+- Singh en Pal verschillen: Pal zit volledig in crypto, Singh houdt crypto als speculatief deel naast eigen bedrijf, vastgoed, aandelen en 2 procent goud. — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]] `23:22`
+- Lenen tegen Bitcoin is gevaarlijk: bij 50 procent lening en een daling van 70 procent volgt liquidatie of margin call. — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]] `30:10`
 - Hard money (goud) is geld dat niet geprint kan worden; bitcoin kan door quantum computing of overheidsingrijpen worden bedreigd of belast, en centrale banken willen goud, geen bitcoin. ⚠️ — [[0602 - Ray Dalio I Predicted The 2008 Crash, I Know What Comes Next]] `28:43`
 - Cash is permissiegeld: je kunt het niet vrij over grenzen brengen (luchthaven), de bank beslist of je het terugkrijgt en rapporteert grote opnames aan de overheid; internationale overschrijvingen hebben toestemming van meerdere banken nodig. Bitcoin kan met een privésleutel in seconden overal heen zonder tussenpartij. — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]] `05:08`
 - De kern van Bitcoin volgens Saylor: economische energie omzetten naar digitale vorm en strak binden aan persoon, gezin, bedrijf of land, zodat een machtiger partij het niet kan afnemen; dat beschermt de kleine en zwakke. — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]] `04:06`
@@ -47,4 +55,4 @@ afleveringen: 6
 - Kapitaal dat je overal mee naartoe kunt nemen heeft voordeel boven Airbnb/vastgoed (aan een stad gebonden, onderhoud, risico) en afzonderlijke aandelen (angst, veel mislukkingen). — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]] `1:33:12`
 
 ## Verwant
-[[Entrepreneurship]], [[Artificial intelligence]], [[Inflation]], [[Compound interest]], [[Leverage]], [[Career]], [[Diversification]], [[Nature]], [[Longevity]], [[Community]], [[Work-life balance]], [[Purpose]], [[Debt]], [[Risk]], [[Goal setting]]
+[[Artificial intelligence]], [[Inflation]], [[Entrepreneurship]], [[Compound interest]], [[Leverage]], [[Diversification]], [[Longevity]], [[Career]], [[Time horizon]], [[Real estate]], [[Index fund]], [[Purpose]], [[Work-life balance]], [[Nature]], [[Community]]

@@ -18,4 +18,4 @@ afleveringen: 2
 - Perlmutter denkt dat non-celiac gluten sensitivity breder voorkomt dan Steven's cijfers (0,5% non-celiac, 1% coeliakie); hij beschrijft een patiënt wier chronische hoofdpijn verdween na glutenvrij en terugkwam na terugkeer naar gluten. Steven brengt tegenover dat dubbelblinde studies weinig echte reacties vinden en dat fructanen een rol kunnen spelen. ⚠️ — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `48:34`
 
 ## Verwant
-[[Alcohol]], [[Homocysteine]], [[Insulin resistance]], [[Sugar]], [[Dairy]], [[Microbiome]], [[Adverse childhood experiences]], [[Bio-individuality]], [[Metabolic flexibility]], [[Intergenerational trauma]], [[Autoimmunity]], [[Functional medicine]], [[Polyvagal theory]], [[Autonomic nervous system]], [[Vagus nerve]]
+[[Alcohol]], [[Insulin resistance]], [[Homocysteine]], [[Breathwork]], [[Seed oil]], [[Dairy]], [[Sugar]], [[MTHFR]], [[Adverse childhood experiences]], [[Autonomic nervous system]], [[Forest bathing]], [[Meditation]], [[Chronic stress]], [[Veganism]], [[Autoimmunity]]

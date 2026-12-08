@@ -16,4 +16,4 @@ afleveringen: 1
 - Sojaisoflavonen binden aan oestrogeenreceptoren en verlagen bij de meeste vrouwen de klachten iets; in China wordt ongeveer 70 mg per dag gegeten tegenover circa 1 mg in het VK/VS, met minder klachten. — [[0432 - Leading Nutritional Scientist Seed Oils Are Not Bad For You! Eating This]] `1:54:46`
 
 ## Verwant
-[[Nutrabolics]], [[Dairy]], [[Cholesterol]], [[Mediterranean diet]], [[Sleep]], [[Omega-6]], [[Blood sugar dip]], [[Estrogen]], [[Chrononutrition]], [[Food matrix]], [[Bioaccessibility]], [[Time-restricted eating]], [[Snacking]], [[Seed oils]], [[Eating rate]]
+[[Bioaccessibility]], [[Food matrix]], [[Hormone replacement therapy]], [[Dairy]], [[Eating rate]], [[Social jet lag]], [[Nuts]], [[Estrogen]], [[Blood sugar dip]], [[Ultra-processed food]], [[Dietary fiber]], [[Time-restricted eating]], [[Snacking]], [[Cholesterol]], [[Omega-6]]

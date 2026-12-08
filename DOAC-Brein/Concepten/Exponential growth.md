@@ -14,4 +14,4 @@ afleveringen: 2
 - Exponentiële groei geeft iedereen op de curve het gevoel in bijzondere tijden te leven; de huidige AI-sprong zegt dus niet dat we aan het begin van simulaties staan. — [[0596 - Neil deGrasse Tyson Aliens, Simulation Theory and Black Holes]] `1:26:04`
 
 ## Verwant
-[[Everything Code]], [[Financial crisis]], [[Cryptocurrency]], [[Health trends]], [[Nature]], [[Saving]], [[Solana]], [[Generational inequality]], [[Expertise]], [[Gambling]], [[Debt]], [[Bank run]], [[Investing]], [[Bitcoin]], [[Risk]]
+[[Dopamine]], [[Comfort zone]], [[Wealth]], [[Investing mistakes]], [[Inflation]], [[Lifestyle bank]], [[Secular trend]], [[Niche market]], [[Conflict of interest]], [[Meaning]], [[Career]], [[Long-term investing]], [[Fractional reserve banking]], [[Meme coin]], [[Solana]]

@@ -131,4 +131,4 @@ afleveringen: 24
 - **Een sessie waarin je voelt of iets kan werken (Rubins tegen-scherm test)**: Luister of lees het werk en let op het gevoel: leun je naar voren of leun je terug → Wil je het opnieuw horen en word je nieuwsgierig? → Speel het aan een vriend en kijk of het hem raakt → Als een eerste schets of demo het goed doet, bewaar die voor je het groot gaat uitwerken — [[0617 - How Do You Know When Your Art Is Actually Finished]] `50:47`
 
 ## Verwant
-[[Authenticity]], [[Parenting]], [[Resilience]], [[Creativity]], [[Work-life balance]], [[Leadership]], [[Entrepreneurship]], [[Purpose]], [[Identity]], [[Burnout]], [[Boundaries]], [[Communication]], [[Career]], [[Mental health]], [[Relationships]]
+[[Authenticity]], [[Parenting]], [[Resilience]], [[Creativity]], [[Leadership]], [[Work-life balance]], [[Entrepreneurship]], [[Purpose]], [[Boundaries]], [[Identity]], [[Burnout]], [[Communication]], [[Career]], [[Grief]], [[Relationships]]

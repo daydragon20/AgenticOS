@@ -19,4 +19,4 @@ afleveringen: 1
 - Communicatie is de belangrijkste factor in koppels met een goede seksuele relatie, maar het is minder actionable en eng. Verheldering boven aanname is wat het verschil maakt, omdat mensen elkaars gedachten denken te lezen. — [[0074 - World Leading Sex Therapist - How To Avoid Having Bad Sex - Kate Moyle]] `1:33:08`
 
 ## Verwant
-[[Compatibility]], [[Technology distraction]], [[Authenticity]], [[Novelty]], [[Mental health]], [[Routine]], [[Compromise]], [[Independence]], [[Expectations]], [[Adaptation]], [[Sex education]], [[Consensual non-monogamy]], [[Health]], [[Asexuality]], [[Communication]]
+[[Novelty]], [[Social support]], [[Vaginismus]], [[Health]], [[Trauma]], [[Asexuality]], [[Relationship]], [[Avoidance]], [[Fight-or-flight response]], [[Attachment]], [[Sex education]], [[Expectations]], [[Technology distraction]], [[Quality time]], [[Marriage]]

@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 2
+afleveringen: 3
 ---
 # Glutathione
 
-*Komt voor in 2 aflevering(en).*
+*Komt voor in 3 aflevering(en).*
 
 ## Hoe gasten het zien
 - Antioxidant (glutamaat, cysteïne, glycine) die vrije radicalen opruimt en milieugif ontgift; de aanmaak raakt uitgeput door chemicaliën, alcohol en slechte leefstijl. — [[0405 - No.1 Toxicologist Stop Using Scented Candles! These Products Were Making]]
@@ -19,6 +19,7 @@ afleveringen: 2
 - Glutathion wordt vooral in lever en nieren gemaakt, het op twee na hoogste gehalte zit in testes en eierstokken waar het de voortplanting beschermt; de aanmaak daalt door antiaanbakpannen, geurproducten, ultrabewerkt voedsel, stilzitten, slecht slapen, alcohol en sigaretten. — [[0405 - No.1 Toxicologist Stop Using Scented Candles! These Products Were Making]] `1:45:33`
 - Zwavelrijke voeding (bladgroente, broccoli en kruisbloemigen, vlees, eieren, zuivel) en wei-eiwit leveren cysteïne voor glutathion; matcha levert ook bouwstenen. Zuivel in matcha kan door caseïne de opname van matchaverbindingen verminderen. ⚠️ — [[0405 - No.1 Toxicologist Stop Using Scented Candles! These Products Were Making]] `1:47:41`
 - Voor de aanmaak van glutathion is ATP nodig, terwijl veel milieuchemicaliën de mitochondriën aanvallen; wie minder energie maakt, ontgift slechter en voelt zich sloom. — [[0405 - No.1 Toxicologist Stop Using Scented Candles! These Products Were Making]] `1:51:21`
+- Een ketogeen dieet kan, samen met de ketonen die vasten en lange inspanning produceren, de hersenen beschermen. Beta-hydroxybutyraat is zuinigere brandstof voor neuronen dan glucose en laat glucose naar de pentosefosfaatroute gaan die glutathion (belangrijkste hersenantioxidant) maakt. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `1:16:43`
 
 ## Verwant
-[[Endocrine disruptor]], [[Detoxification]], [[Mitochondria]], [[Stress]], [[Fertility]], [[Environmental justice]], [[Habit]], [[Vaping]], [[Diet]], [[Phthalates]], [[Water filtration]], [[Precautionary principle]], [[Exercise]], [[Cosmetics]], [[Indoor air quality]]
+[[Mitochondria]], [[Detoxification]], [[Endocrine disruptor]], [[Exercise]], [[Microplastics]], [[Cancer]], [[Fertility]], [[Brain]], [[Stress]], [[Alcohol]], [[Insulin resistance]], [[Vitamin D]], [[Fiber]], [[Metabolic flexibility]], [[Circadian rhythm]]

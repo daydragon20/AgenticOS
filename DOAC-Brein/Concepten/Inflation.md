@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 9
+afleveringen: 10
 ---
 # Inflation
 
-*Komt voor in 9 aflevering(en).*
+*Komt voor in 10 aflevering(en).*
 
 ## Hoe gasten het zien
 - Geldprintende overheden devalueren tegelijk alle grote valuta; cash is volgens hem de gevaarlijkste asset class voor tien jaar. — [[0073 - A Billionaire’s Guide To Healing Your Mind And Extending Your Life - Chri]]
@@ -12,6 +12,7 @@ afleveringen: 9
 - Koopkrachtverlies; beleggers in dividendaandelen en vastgoed profiteren omdat huren en dividenden stijgen. — [[0406 - The Savings Expert Are You Under 45 You Probably Aren’t Getting A Pension]]
 - Kisin: het dagelijkse kostenniveau stijgt sterker dan de officiële cijfers laten zien. — [[0431 - EMERGENCY DEBATE What Trump’s Return Really Means for America & The Real]]
 - Priestley noemt schuld en geldcreatie als bron van waardevermindering; prijzen van voedsel en energie stijgen. — [[0453 - EMERGENCY DEBATE They Lied About The Economy Recovering! Is A Financial A]]
+- Prijsstijging waardoor geld op een bankrekening met bijna geen rente in koopkracht verliest, zoals 3 procent inflatie bij 0,1 tot 0,5 procent rente. — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]]
 - Cash verliest door inflatie (± 3,5-4%) koopkracht; belast rendement over de lange termijn slecht. — [[0602 - Ray Dalio I Predicted The 2008 Crash, I Know What Comes Next]]
 - Geld verliest koopkracht; Saylor rekent op ca. 7% per jaar voor de dollar, waardoor je bezit ten opzichte van schaarse gewilde activa kleiner wordt. — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]]
 - Prijsstijging doordat de Federal Reserve schuld koopt en nieuwe dollars schept om overheidsuitgaven te financieren. — [[0611 - David Friedberg US Decline and Why Socialism Is Coming Next]]
@@ -19,6 +20,7 @@ afleveringen: 9
 ## Advies
 - **Behoud tactisch cash maar vermijd strategisch cash.** — Hij verwacht dat alle grote valuta's worden gedevalueerd. — [[0073 - A Billionaire’s Guide To Healing Your Mind And Extending Your Life - Chri]] `1:37:40`
 - **Zoek naar rijkdom als cash flow uit assets die je uitgaven overtreft, en reken je getal uit.** — Dit is een doel dat al vroeger bereikbaar is dan een pensioenleeftijd. — [[0406 - The Savings Expert Are You Under 45 You Probably Aren’t Getting A Pension]] `2:04:01`
+- **Beleg in plaats van alleen te sparen op een bankrekening.** — Geld op de bank is een gegarandeerd verlies door inflatie. — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]] `1:48:22`
 - **Laat geen groot deel van je geld in cash staan.** — Inflatie van ± 3,5-4% per jaar en belasting maken cash tot slechtste lange-termijnbelegging. — [[0602 - Ray Dalio I Predicted The 2008 Crash, I Know What Comes Next]] `18:23`
 - **Spaar niet in valuta; koop schaarse, gewilde kapitaalactiva die robots en fabrieken niet oneindig kunnen maken.** — Valuta verliest ~7% of meer per jaar; kapitaalactiva bewaren koopkracht. — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]] `16:35`
 
@@ -32,6 +34,8 @@ afleveringen: 9
 - Kisin: Amerikanen kozen Trump omdat ze 'beheerde achteruitgang' weigeren; ze willen een sterk, welvarend land. Volgens hem voelen mensen de stijgende kosten van het leven niet terug in de officiële inflatiecijfers. ⚠️ — [[0431 - EMERGENCY DEBATE What Trump’s Return Really Means for America & The Real]] `05:44`
 - Galloway: de VS heeft de afgelopen vier jaar ongekende welvaart gehad, maar Biden kon dat niet overbrengen. Psychologisch rekent men loonstijging toe aan eigen inzet en prijsstijging van graan aan de president. — [[0431 - EMERGENCY DEBATE What Trump’s Return Really Means for America & The Real]] `12:01`
 - Galloway verwacht dat tarieven, strenge immigratie en deficitaire uitgaven inflatoir werken; hij ziet de rente op tienjarige staatsobligaties als de 'volwassene' die dat zal begrenzen. ⚠️ — [[0431 - EMERGENCY DEBATE What Trump’s Return Really Means for America & The Real]] `13:03`
+- Wie vooral spaart of alles uitgeeft doet het volgens de gasten fout: de gemiddelde bankrekening betaalt 0,1 tot 0,5 procent bij ongeveer 3 procent inflatie, wat bij een miljoen op de bank 25.000 aan koopkrachtverlies per jaar betekent. — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]] `1:48:22`
+- Bedrijven met grote kasreserves verliezen koopkracht; Pal vindt dat zelfs Microsoft met cash en 3,5 procent rendement dom handelt omdat overnames, vastgoed en terugkopen door geldontwaarding duurder worden. Houd wel liquiditeit voor noodgevallen. ⚠️ — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]] `1:49:25`
 - Cash lijkt veilig maar is op lange termijn de slechtste belegging: inflatie vreet het weg, rente is vergelijkbaar met inflatie en je betaalt er nog belasting over. — [[0602 - Ray Dalio I Predicted The 2008 Crash, I Know What Comes Next]] `18:23`
 - Obligaties zitten vast aan een rente; als inflatie en rente stijgen verlies je. — [[0602 - Ray Dalio I Predicted The 2008 Crash, I Know What Comes Next]] `22:31`
 - Ter illustratie van geldontwaarding: een acre aan het water in Miami Beach kostte 100 jaar geleden ca. $10.000 en nu $10-20 miljoen; dat komt overeen met ca. 7% waardeverlies per jaar van de dollar, wat het bedrag elke ~10 jaar halveert. ⚠️ — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]] `07:44`
@@ -43,4 +47,4 @@ afleveringen: 9
 - De Federal Reserve koopt de staatsschuld en schept daarvoor nieuwe dollars; dat is de bron van inflatie en volgens hem niet vol te houden. Het gevolg is een golf van socialisme omdat mensen alleen nog bij de overheid om meer geld kunnen aankloppen. ⚠️ — [[0611 - David Friedberg US Decline and Why Socialism Is Coming Next]] `16:06`
 
 ## Verwant
-[[Entrepreneurship]], [[Artificial intelligence]], [[Bitcoin]], [[Compound interest]], [[Communication]], [[Inequality]], [[Leverage]], [[Education]], [[Wealth tax]], [[Nature]], [[Mental health]], [[Scaling]], [[Social media]], [[Community]], [[Aging]]
+[[Entrepreneurship]], [[Artificial intelligence]], [[Bitcoin]], [[Compound interest]], [[Leverage]], [[Communication]], [[Cryptocurrency]], [[Inequality]], [[Time horizon]], [[Index fund]], [[Education]], [[Wealth tax]], [[Diversification]], [[Purpose]], [[Aging]]

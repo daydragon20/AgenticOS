@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 7
+afleveringen: 9
 ---
 # Hope
 
-*Komt voor in 7 aflevering(en).*
+*Komt voor in 9 aflevering(en).*
 
 ## Hoe gasten het zien
 - Hoop die groeit als je machteloos bent maar toch controle neemt over wat je zelf kunt doen; bij Rowe de motor achter zijn zaak. — [[0194 - The Man Wrongfully Convicted Of A Murder He Didn’t Commit Raphael Rowe]]
@@ -12,6 +12,7 @@ afleveringen: 7
 - Wat ontbreekt bij vastzittende mensen; een verhaal of moment dat een deur op een kier zet kan verandering ontsteken. — [[0304 - Mel Robbins Saying These 2 Words Will Fix Your Anxiety! The New Trick For]]
 - De overtuiging of verbeelding dat je een beter leven kunt hebben is volgens Tim de belangrijkste motor om iets te veranderen. — [[0339 - Tim Dillon (Comedian) The Boomers Are A Selfish Generation!. Gen Z Has Ex]]
 - Geloof dat morgen beter kan en dat je daar zelf invloed op hebt; bij hopeloosheid was de insulaire cortex laag actief. — [[0437 - The No.1 Brain Doctor This Parenting Mistake Ruins Your Kids Brain!, Alco]]
+- Lage hoop hangt samen met lagere prefrontale en insula-activiteit. — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]]
 - Hoop verdwijnt niet maar verandert: eerst genezing, dan comfort en tijd met familie, ten slotte hoop voor anderen. — [[0625 - What Do 1,500 Dying Patients Reveal About Love, Regret & The Afterlife]]
 
 ## Advies
@@ -34,7 +35,9 @@ afleveringen: 7
 - Je moet beginnen met wensen dat het beter wordt voor jezelf; je hoeft nog niet te geloven dat je het verdient. — [[0304 - Mel Robbins Saying These 2 Words Will Fix Your Anxiety! The New Trick For]] `22:29`
 - De belangrijkste drijfveer om iets te veranderen is de overtuiging dat een beter leven mogelijk is. Je hoeft nog niet te weten hoe het eruit ziet; je moet het je kunnen voorstellen. — [[0339 - Tim Dillon (Comedian) The Boomers Are A Selfish Generation!. Gen Z Has Ex]] `22:46`
 - Bij hopeloosheid was de insulaire cortex laag actief. Hoop is geloof dat morgen beter kan en dat jij daar een deel in hebt. — [[0437 - The No.1 Brain Doctor This Parenting Mistake Ruins Your Kids Brain!, Alco]] `1:19:22`
+- Multitasken traint het brein tot afleidbaarheid en verlaagt grijze stofdichtheid in de anterieure cingulate en insula. Amen vond in een nieuwe studie met 7.500 patiënten dat lage hoop samenhangt met lagere prefrontale en vooral lagere insula-activiteit. ⚠️ — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]] `1:11:11`
+- Praktisch argument: of er een hemel is of niet, hoop en geloof houden je in beweging en verbeteren je leven nu. Zonder hoop blijf je waar je bent. Hij pleit niet voor bekeren maar voor het volgen van principes en ethiek. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `01:24:29`
 - Hoop verdwijnt niet bij een terminale diagnose maar verandert van genezing naar comfort en tijd, en uiteindelijk naar hoop voor anderen. Stervenden deden onverwacht graag mee aan onderzoek en wilden gefilmd worden, omdat het ertoe deed dat ze bijdroegen. — [[0625 - What Do 1,500 Dying Patients Reveal About Love, Regret & The Afterlife]] `1:05:03`
 
 ## Verwant
-[[Trauma]], [[Happiness]], [[Relationships]], [[Attachment style]], [[Identity]], [[Resilience]], [[Forgiveness]], [[Loneliness]], [[Grief]], [[Habit]], [[Purpose]], [[Stress]], [[Acceptance]], [[Mental health]], [[Childhood trauma]]
+[[Trauma]], [[Resilience]], [[Forgiveness]], [[Loneliness]], [[Social media]], [[Happiness]], [[Grief]], [[Attachment style]], [[Habit]], [[Identity]], [[Relationships]], [[Mental health]], [[Creativity]], [[Parenting]], [[Artificial intelligence]]

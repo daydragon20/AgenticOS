@@ -35,4 +35,4 @@ afleveringen: 5
 - Het belangrijkste dat zijn leven veranderde was in stilte met jezelf zitten, zonder telefoon, drank of vrienden, om uit te zoeken wat je wilt. — [[0618 - Druski They're Lying To You About Overnight Success!]] `1:43:21`
 
 ## Verwant
-[[Loneliness]], [[Self-awareness]], [[Purpose]], [[Behavior change]], [[Sleep]], [[Happiness]], [[Stress]], [[Identity]], [[Career]], [[Gratitude]], [[Addiction]], [[Resilience]], [[Mindset]], [[Purposeful life]], [[Validation]]
+[[Loneliness]], [[Self-awareness]], [[Purpose]], [[Behavior change]], [[Sleep]], [[Happiness]], [[Stress]], [[Career]], [[Identity]], [[Gratitude]], [[Addiction]], [[Resilience]], [[Breathwork]], [[Friendship]], [[Perspective shift]]

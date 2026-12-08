@@ -25,4 +25,4 @@ afleveringen: 3
 - Lifestyle inflation is wanneer uitgaven even snel stijgen als je inkomen; zorg dat de kloof tussen inkomen en uitgaven breder wordt naarmate je meer verdient. — [[0495 - Finance Expert The Truth About Buying a House and How Her 652015 Rule Bui]] `1:06:26`
 
 ## Verwant
-[[Credit score]], [[Compound interest]], [[Index fund]], [[Target date fund]], [[Authenticity]], [[Mental health]], [[Independence]], [[Therapy]], [[Startup valuation]], [[Product-market fit]], [[Conflict resolution]], [[Overdelivery]], [[Team building]], [[Suicide]], [[Product development]]
+[[Credit score]], [[Compound interest]], [[Target date fund]], [[Index fund]], [[Comfort zone]], [[Role model]], [[Team building]], [[Trust]], [[Avoidance]], [[Authenticity]], [[Overdelivery]], [[Opportunity]], [[Startup valuation]], [[Independence]], [[Financial literacy]]

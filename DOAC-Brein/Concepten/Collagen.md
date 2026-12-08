@@ -20,4 +20,4 @@ afleveringen: 1
 - **Supplementenstapel (tier 1)**: Magnesiumglycinaat 250 mg lunch en avond. → Omega-3 2-4 g per dag. → Vitamine D3 plus K2 minimaal 4.000 IE. → Creatine 3-5 g per dag. → Collageen 10-15 g plus vitamine C. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `49:30`
 
 ## Verwant
-[[Strength training]], [[Zone 2 training]], [[VO2 max]], [[Vitamin D]], [[ACL injury]], [[Sleep]], [[Omega-3]], [[Carbohydrates]], [[Muscle protein synthesis]], [[Fall prevention]], [[Muscle mass]], [[Deceleration training]], [[Low-carb diet]], [[Bone density]], [[Intermittent fasting]]
+[[Menstrual cycle]], [[Strength training]], [[Caloric deficit]], [[Sprint training]], [[Hormone replacement therapy]], [[Zone 2 training]], [[Tendon and ligament strength]], [[Muscle mass]], [[Insulin resistance]], [[Protein]], [[Bone density]], [[Muscle protein synthesis]], [[Ketones]], [[Progressive overload]], [[Vitamin D]]

@@ -17,4 +17,4 @@ afleveringen: 1
 - Carol Ryffs zes dimensies van psychologisch welzijn (persoonlijke groei, doel, autonomie, omgevingsbeheersing, relaties, zelfacceptatie) zijn werk om met of zonder partner aan te doen; wie ze op orde heeft, brengt een sterkere partnerschap mee. — [[0321 - Paul Brunson The 7030 Body Shape Is Scientifically The Most Sexy, The ONE]] `22:23`
 
 ## Verwant
-[[Authenticity]], [[Premium effect]], [[Limerence]], [[Metacognition]], [[Habit formation]], [[Dating apps]], [[Intergenerational trauma]], [[Dark tetrad]], [[Therapy]], [[Conflict resolution]], [[Attachment style]], [[Mate value]], [[Active listening]], [[Self-actualization]], [[Cognitive dissonance]]
+[[Attachment style]], [[Metacognition]], [[Dating apps]], [[Emotional intelligence]], [[Limerence]], [[Contempt]], [[Self-acceptance]], [[Marriage]], [[Self-esteem]], [[Golden mean]], [[Authenticity]], [[Neuroticism]], [[Hypergamy]], [[Chronic stress]], [[Assortative mating]]

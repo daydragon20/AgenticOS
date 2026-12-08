@@ -19,4 +19,4 @@ afleveringen: 1
 - **Compassionate observer**: Houd je gevoelens in de ene hand en je gedachten in de andere → Zie de strijd en ga zitten in een derde positie → Zit met het lijden zonder het op te lossen → Merk op welke gedachten je losser of strakker maken → Kies de beste volgende stap voor de komende 5 minuten — [[0380 - Andrew Huberman You Must Control Your Dopamine! The Shocking Truth About]] `3:31:51`
 
 ## Verwant
-[[Pornography addiction]], [[Gratitude]], [[Yoga nidra]], [[Addiction]], [[Abstinence]], [[Sleep]], [[Fertility]], [[Dopamine trough]], [[Habit formation]], [[Forward center of mass]], [[Relationships]], [[Therapy]], [[Letting go]], [[Social media]], [[Diet]]
+[[Dopamine]], [[Creativity]], [[Pornography addiction]], [[Friendship]], [[Productivity]], [[Dopamine trough]], [[Catecholamines]], [[Neuroplasticity]], [[Gratitude]], [[Cold exposure]], [[Exercise]], [[Emotional regulation]], [[Prolactin]], [[Fame]], [[Meditation]]

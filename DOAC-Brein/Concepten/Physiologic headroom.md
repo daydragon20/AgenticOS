@@ -18,4 +18,4 @@ afleveringen: 1
 - Gezondheid is als een zweefvliegtuig: iedereen komt omlaag, maar de hoogte van de start (spier, kracht, cardiopulmonale fitheid) bepaalt hoe lang je in de lucht blijft. — [[0459 - Anti-Aging Expert (Peter Attia) Anti-aging Cure No One Talks About! 50% C]] `14:07`
 
 ## Verwant
-[[Heart rate recovery]], [[Dynamic neuromuscular stabilization]], [[Strength training]], [[VO2 max]], [[Marginal decade]], [[Sleep]], [[Injury prevention]], [[Aromatization]], [[Power]], [[Muscle mass]], [[Estrogen]], [[Centenarian decathlon]], [[Bone density]], [[Visceral fat]], [[Intermittent fasting]]
+[[Alcohol]], [[Strength training]], [[Visceral fat]], [[Marginal decade]], [[Dunning-Kruger effect]], [[Testosterone]], [[Insulin resistance]], [[Muscle mass]], [[Grip strength]], [[Estrogen]], [[Protein]], [[Bone density]], [[Dynamic neuromuscular stabilization]], [[Injury prevention]], [[Osteoporosis]]

@@ -12,4 +12,4 @@ afleveringen: 1
 - Cafeine begon als pesticide: de plant verwart ongedierte in plaats van het te doden, zodat resistente varianten niet tot een explosie komen. Bij lage dosis in nectar lokt het bijen, verbetert hun geheugen en laat ze harder werken. — [[0158 - Michael Pollan How To Change Your Mind]] `26:50`
 
 ## Verwant
-[[Gratitude]], [[Mental health]], [[Addiction]], [[Social change]], [[Sleep]], [[Ego dissolution]], [[Curiosity]], [[Habit]], [[Rumination]], [[Circadian rhythm]], [[Psilocybin]], [[Meditation]], [[Consciousness]], [[Anxiety]], [[Depression]]
+[[Psychedelics]], [[Breathwork]], [[Default mode network]], [[Habit]], [[Depression]], [[Neuroplasticity]], [[Immersive journalism]], [[Gratitude]], [[Awe]], [[Meditation]], [[Spirituality]], [[Placebo effect]], [[Curiosity]], [[Ego dissolution]], [[Adenosine]]

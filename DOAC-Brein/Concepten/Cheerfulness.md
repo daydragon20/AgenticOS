@@ -16,4 +16,4 @@ afleveringen: 1
 - Vrolijkheid in tegenslag (cheerfulness) is essentieel: als je niet lacht om moeilijke situaties lacht de situatie jou uit en daar begint een neerwaartse spiraal en mentale schade. — [[0069 - Suicidal Drug Addict To Elite Military Commando with Ben Williams]] `57:33`
 
 ## Verwant
-[[Striving]], [[Addiction]], [[Mental health at work]], [[Validation]], [[Trauma & rouw]], [[Excellence]], [[Core values]], [[Identity]], [[Commando mindset]], [[ARA framework]], [[Courage]], [[Emotional regulation]], [[Childhood trauma]], [[Running]], [[Marginal gains]]
+[[Role model]], [[Striving]], [[Courage]], [[Emotional regulation]], [[Childhood trauma]], [[Excellence]], [[Running]], [[Validation]], [[Core values]], [[Trauma & rouw]], [[Decompression]], [[PTSD]], [[Sense of purpose]], [[Entitlement]], [[Identity]]

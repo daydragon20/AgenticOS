@@ -31,4 +31,4 @@ afleveringen: 5
 - **Ochtendroutine voor energie en dopamine**: Slaap genoeg voor jou (6 tot 8 uur); word je niet uitgerust wakker, doe 10 tot 20 minuten NSDR of yoga nidra → Drink 16 tot 32 oz water → Ga naar buiten voor helder zonlicht (ook bij bewolking, bril of lenzen mogen; zonnebril af) → Beweeg: 5 minuten touwtjespringen of wandelen tot een volledige workout, zo mogelijk voor 9 uur → Cafeine pas daarna, of eerst als je dat prettiger vindt — [[0380 - Andrew Huberman You Must Control Your Dopamine! The Shocking Truth About]] `1:41:17`
 
 ## Verwant
-[[Sleep]], [[Circadian rhythm]], [[Mitochondria]], [[Cortisol]], [[Alcohol]], [[Protein]], [[Fermented food]], [[Omega-3]], [[GLP-1]], [[Loneliness]], [[Obesity]], [[Purpose]], [[Glymphatic system]], [[Caffeine]], [[Gratitude]]
+[[Sleep]], [[Circadian rhythm]], [[Mitochondria]], [[Cortisol]], [[Alcohol]], [[Protein]], [[Fermented food]], [[Purpose]], [[Obesity]], [[Loneliness]], [[GLP-1]], [[Omega-3]], [[Glymphatic system]], [[Caffeine]], [[Neuroplasticity]]

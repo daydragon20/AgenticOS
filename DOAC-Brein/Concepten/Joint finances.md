@@ -26,4 +26,4 @@ afleveringen: 1
 - **Geldgesprek met een partner in drie lagen**: Laag 1: wat doe je met 10.000? → Laag 2: waar komen je geldovertuigingen vandaan? → Laag 3: doelen op 2, 5 en 10 jaar en hoe we financiën samenbrengen — [[0495 - Finance Expert The Truth About Buying a House and How Her 652015 Rule Bui]] `1:10:34`
 
 ## Verwant
-[[Emergency fund]], [[Renting vs buying]], [[Decision reversibility]], [[Time management]], [[Identity]], [[Compound interest]], [[Behavioral finance]], [[Passive income]], [[Employer match]], [[Lifestyle inflation]], [[Tax-advantaged account]], [[Artificial intelligence]], [[Opportunity cost]], [[Peace of mind fund]], [[Index fund]]
+[[Hedonic treadmill]], [[Emergency fund]], [[Decision reversibility]], [[Behavioral finance]], [[Credit score]], [[Employer match]], [[Debt repayment]], [[Opportunity cost]], [[Compound interest]], [[Passive income]], [[Money mindset]], [[Income growth]], [[652015 rule]], [[Identity]], [[Target date fund]]

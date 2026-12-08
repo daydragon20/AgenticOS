@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 33
+afleveringen: 34
 ---
 # Mentorship
 
-*Komt voor in 33 aflevering(en).*
+*Komt voor in 34 aflevering(en).*
 
 ## Hoe gasten het zien
 - Een mentor vragen werkt als je hun belangen begrijpt en bijna niets vraagt en iets teruggeeft. — [[0103 - 6 BEST Pieces Of Business Advice That Made Me Millions]]
@@ -78,6 +78,8 @@ afleveringen: 33
 - **Reserveer vaste momenten om founders te mentoren.** — Zo schaalt ze mentorschap en geeft ze terug. — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]] `01:56:03`
 - **Kies een uitgever of baan op de persoon met wie je het best kunt vechten of van wie je leert.** — Wie bij mentoren werkt krijgt een opleiding die geld niet geeft; mensen die het hoogste bod kozen schreven slechte boeken. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `1:45:30`
 - **Laat je team experimenteren en leer ze wat je weet.** — De schoolbus-test: blijft het bedrijf bestaan zonder jou? — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `2:01:32`
+- **Kies tussen werken voor een topondernemer of zelf bouwen.** — Minder risico en snellere leercurve; partnerschap overslaat een deel van de rij. — [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]] `46:34`
+- **Bouw je netwerk via evenementen van banken en accountantskantoren.** — Jonge ambitieuze mensen worden vaak uitgenodigd en krijgen zo mentoren. — [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]] `49:11`
 
 ## Inzichten
 - Leer van mensen die verder zijn en neem kansen aan zonder je onzeker te voelen over een ondergeschikte rol; wie te onzeker is om te leren of te steunen blijft kleiner. — [[0080 - Professor Green - How To Overcome Life’s Hardest Challenges & Find A Purp]] `58:33`
@@ -154,6 +156,8 @@ afleveringen: 33
 - Kies een uitgever of baan op basis van met wie je het best kunt vechten en van wie je leert, niet op het hoogste bod. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `1:45:30`
 - Sinek koos banen op mentor in plaats van loon; goede leiders beloonden gedrag en initiatief, niet resultaat, en lieten hem zelf fouten herstellen. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `1:46:33`
 - Een mentor die vragen terugspeelt ('wat denk jij?') leert zelfredzaamheid en het hebben van een standpunt en een back-upplan. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `1:50:39`
+- Voor snel geld zonder kapitaal zijn er twee wegen: werken voor de beste ondernemer en leren (minder risico, midden rendement) of zelf bouwen (hoog risico, hoogste rendement); partnerschap kan het voorste deel van de rij overslaan. — [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]] `46:34`
+- Vaardigheden veranderen met de tijd (adverteren toen, AI nu); vraag mensen een niveau hoger welke skills je nodig hebt. — [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]] `50:14`
 - Prince leerde hem dat artiesten uiteindelijk onafhankelijk willen zijn: wie begint als zijn eigen enige geloofde, verkoopt stukken van zijn onafhankelijkheid zodra anderen investeren. — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]] `1:14:22`
 
 ## Protocollen
@@ -166,4 +170,4 @@ afleveringen: 33
 - **Een medewerker opleiden voor tien jaar**: Kies iemand die coachbaar en geobsedeerd is en een lange carrière ziet. → Besteed jarenlang uren per dag aan hem (voorbeeld Tyler: 5-6 uur per dag, ± 4 jaar). → Betaal steeds meer naarmate hij waardevoller wordt. → Laat hem het werk doen waar jij zelf maar 5% van je tijd aan kunt besteden. — [[0441 - MrBeast If You Want To Be Liked, Don't Help People! I Lost Tens Of Millio]] `25:00`
 
 ## Verwant
-[[Resilience]], [[Parenting]], [[Work-life balance]], [[Leadership]], [[Imposter syndrome]], [[Purpose]], [[Entrepreneurship]], [[Mental health]], [[Authenticity]], [[Happiness]], [[Creativity]], [[Communication]], [[Empathy]], [[Sleep]], [[Hiring]]
+[[Resilience]], [[Parenting]], [[Work-life balance]], [[Leadership]], [[Imposter syndrome]], [[Entrepreneurship]], [[Purpose]], [[Authenticity]], [[Mental health]], [[Hiring]], [[Happiness]], [[Communication]], [[Networking]], [[Creativity]], [[Empathy]]

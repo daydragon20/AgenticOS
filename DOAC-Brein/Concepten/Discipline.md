@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 24
+afleveringen: 25
 ---
 # Discipline
 
-*Komt voor in 24 aflevering(en).*
+*Komt voor in 25 aflevering(en).*
 
 ## Hoe gasten het zien
 - Discipline uit training sijpelt door naar studie en werk als domino-effect; ze hoefde geen energiedrank meer om scherp te blijven. — [[0058 - How She Built Her Confidence, and Then an Empire with Krissy Cela]]
@@ -22,6 +22,7 @@ afleveringen: 24
 - Een deugd die pas werkt als je ook ziet wanneer het moment van verleiding of trigger begint. — [[0464 - Shaolin Warrior Monk The Hidden Epidemic Nobody Is Talking About! This Mo]]
 - Motivatie is overschat: die brengt je hooguit naar de sportschool, discipline houdt je daar. Discipline groeit door vroeg succes. — [[0470 - The Truth About Creatine, Belly Fat, and Getting Shredded! Jeff Cavaliere]]
 - Het vermogen om 'nee' te zeggen tegen aankopen en het geld te laten werken; de kern van vermogensopbouw. — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]]
+- Vroeg volwassen worden door vaderschap gaf hem de discipline die hij thuis niet geleerd had. — [[0521 - Jürgen Klopp Would You Go Back To Manage LFC... The Real Reason I Fell In]]
 
 ## Advies
 - **Kom tien minuten te vroeg (Lombardi time).** — Het is de belangrijkste discipline van winnende teams volgens Clive Woodward. — [[0060 - Lessons From 50 Of The Worlds Greatest Minds with Jake Humphrey]] `05:10`
@@ -104,6 +105,7 @@ afleveringen: 24
 - Doe-het-moeilijke-dingen: elke keer dat je doet wat je niet wilt, ontdek je dat je meer aankunt, en dat gevoel straalt uit naar andere levensdomeinen zoals moeilijke gesprekken aangaan. — [[0470 - The Truth About Creatine, Belly Fat, and Getting Shredded! Jeff Cavaliere]] `16:07`
 - Steven citeert Huberman: een hersengebied voor doe-het-moeilijke-dingen groeit door te doen wat je moeilijk vindt en krimpt weer als je het gaat leuk vinden, dus je moet uitdaging blijven zoeken. ⚠️ — [[0470 - The Truth About Creatine, Belly Fat, and Getting Shredded! Jeff Cavaliere]] `15:05`
 - Vermogensopbouw komt neer op één woord: discipline, de kracht om nee te zeggen. Ook werknemers die financieel vrij zijn geworden, hadden die discipline vroeg. — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `01:07:19`
+- Vader worden op zijn twintigste maakte hem 'in één nacht volwassen' en gaf hem discipline: terwijl leeftijdgenoten feesten en op vakantie gingen speelde hij derde-divisievoetbal met twee bijbanen. — [[0521 - Jürgen Klopp Would You Go Back To Manage LFC... The Real Reason I Fell In]] `8:48`
 
 ## Protocollen
 - **Vertrouwen opbouwen met beloftes aan jezelf**: Kies een belofte die zo klein is dat je niet nee kunt zeggen (bijvoorbeeld niet op snooze drukken) → Houd deze een maand vol → Mis je een dag, doe de volgende dag perfect en mis nooit twee dagen op rij → Bouw geleidelijk uit naar een volgende belofte — [[0237 - Chris Williamson The Shocking New Research On Why Men And Women Are No Lo]] `29:23`
@@ -111,4 +113,4 @@ afleveringen: 24
 - **Standing practice (Shaolin)**: Kies één houding → Houd die 15 minuten vast → Gebruik wilskracht om de houding te behouden → Leer spanning los te laten en daarna weer op te bouwen — [[0464 - Shaolin Warrior Monk The Hidden Epidemic Nobody Is Talking About! This Mo]] `1:41:24`
 
 ## Verwant
-[[Motivation]], [[Resilience]], [[Relationships]], [[Identity]], [[Work-life balance]], [[Parenting]], [[Mental health]], [[Communication]], [[Happiness]], [[Leadership]], [[Gratitude]], [[Imposter syndrome]], [[Exercise]], [[Confidence]], [[Authenticity]]
+[[Resilience]], [[Motivation]], [[Identity]], [[Relationships]], [[Work-life balance]], [[Leadership]], [[Communication]], [[Confidence]], [[Parenting]], [[Authenticity]], [[Happiness]], [[Mental health]], [[Gratitude]], [[Imposter syndrome]], [[Exercise]]

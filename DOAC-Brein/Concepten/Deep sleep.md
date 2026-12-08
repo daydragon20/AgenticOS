@@ -24,4 +24,4 @@ afleveringen: 3
 - Een 18-jarige patient had helemaal geen diepe slaap en werd elke ± 15 minuten naar lichte slaap getrokken, terwijl ze zelf dacht de hele nacht te slapen; zulke slaap wordt door de gast gezien als voorbode van ziekte. — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]] `28:34`
 
 ## Verwant
-[[Sleep]], [[Circadian rhythm]], [[REM sleep]], [[Chronotype]], [[Sleep inertia]], [[Sleep debt]], [[Alcohol]], [[Caffeine]], [[Melatonin]], [[Sleep hygiene]], [[Appetite hormones]], [[Sleep apnea]], [[Glymphatic system]], [[Blue light]], [[Sleep deprivation]]
+[[Chronotype]], [[Circadian rhythm]], [[Sleep]], [[REM sleep]], [[Alcohol]], [[Sleep inertia]], [[Appetite hormones]], [[Sleep hygiene]], [[Melatonin]], [[Sleep debt]], [[Caffeine]], [[Sleep apnea]], [[Creativity]], [[Productivity]], [[Trauma]]

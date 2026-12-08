@@ -17,4 +17,4 @@ afleveringen: 1
 - Context bepaalt hoe ongemak voelt: spasmerende benen bergop zijn vervelend, maar niet bij seks. Het verhaal dat je jezelf vertelt, en het feit dat je er zelf voor koos, kan prestaties wat verbeteren. — [[0295 - The Exercise Expert This Popular Lifestyle Is Killing 1 Person Every 33 S]] `52:25`
 
 ## Verwant
-[[Variable reward]], [[Noise]], [[Status]], [[Gratitude]], [[Addiction]], [[Scarcity loop]], [[Hedonic adaptation]], [[Intermittent fasting]], [[Hero's journey]], [[Snacking]], [[Exercise]], [[Dunbar's number]], [[Evolutionary mismatch]], [[Solitude]], [[Prevalence-induced concept change]]
+[[Hedonic adaptation]], [[Sarcopenia]], [[Comfort zone]], [[Gratitude]], [[Exercise]], [[Uncertainty]], [[Variable reward]], [[Loneliness]], [[Ultra-processed food]], [[Scarcity]], [[Snacking]], [[Prevalence-induced concept change]], [[Dunbar's number]], [[Solitude]], [[Status]]

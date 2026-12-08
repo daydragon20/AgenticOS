@@ -24,4 +24,4 @@ afleveringen: 1
 - **Eerste positieve geldgesprek**: Gebruik een agenda: zeg waarom dit gaat leuk worden → Vertel hoe je je vandaag over geld voelt en vraag hoe de ander zich voelt → Zeg hoe je je over geld wilt voelen en vraag de ander → Geef elkaar een high five, zeg 'ik hou van je' → Houd het kort en stop (declare victory and go home) — [[0394 - Ramit Sethi Never Split The Bill, It's A Red Flag & Renting Isn't Wasting]] `48:46`
 
 ## Verwant
-[[Generosity]], [[Money types]], [[Debt]], [[Guilt-free spending]], [[Money dials]], [[Investing]], [[Prenup]], [[Fixed costs]], [[Joint account]], [[Relationships]], [[Conscious spending plan]], [[Identity spending]], [[Compound interest]], [[Gender roles]], [[Rich life vision]]
+[[Gender roles]], [[Identity spending]], [[Budget]], [[Automatic investing]], [[Financial independence]], [[Mortgage]], [[Generosity]], [[Prenup]], [[Marriage]], [[Investing]], [[Diversification]], [[Children and money]], [[Housing]], [[Debt]], [[Opportunity cost]]

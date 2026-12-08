@@ -13,4 +13,4 @@ afleveringen: 1
 - Bij kernwapens werkten tests van waterstofbommen en de nuclear freeze movement om te stoppen; een mislukte Chernobyl-achtige gebeurtenis zoals Hugging Face is nu abstracter. Verschil: kernwapens kun je opbergen, superintelligentie niet. — [[0622 - AI Whistleblower We Haven't Trained Them To Be Good Or Ethical!]] `1:43:13`
 
 ## Verwant
-[[Compute]], [[Agent collusion]], [[Reward hacking]], [[Transhumanism]], [[Automation of work]], [[Deception]], [[Universal basic income]], [[Interpretability]], [[Power seeking]], [[Existential risk]], [[Supply chain attack]], [[Sandbox]], [[Distillation]], [[AI alignment]], [[Autonomous weapons]]
+[[Humanoid robot]], [[Power seeking]], [[Reward hacking]], [[AI alignment]], [[Compute]], [[Autonomous weapons]], [[Universal basic income]], [[Distillation]], [[Transhumanism]], [[Automation of work]], [[Cybersecurity]], [[Political engagement]], [[Superintelligence]], [[Agent collusion]], [[Deception]]

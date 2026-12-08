@@ -14,4 +14,4 @@ afleveringen: 1
 - Jim ziet de wereld als neutraal of positief en niet als bedreigend; dat zou in de oertijd gevaarlijk zijn geweest (een stok als slang zien), maar in de huidige samenleving brengt het je verder. — [[0078 - Jim Chapman Overcoming Failure Anxiety, Finding Love & Life-Changing Ther]] `1:28:16`
 
 ## Verwant
-[[Mental health]], [[Domestic abuse]], [[Independence]], [[Empathy]], [[Therapy]], [[Social media]], [[Identity]], [[Love language]], [[Imposter syndrome]], [[Parenting]], [[Ego]], [[Anxiety]], [[Worry]], [[Work-life balance]], [[Trust]]
+[[Love language]], [[Generational trauma]], [[Online harassment]], [[Trust]], [[Codependency]], [[Contentment]], [[Independence]], [[Workaholism]], [[Work-life balance]], [[Parenting]], [[Anxiety]], [[Ego]], [[Failure]], [[Social media]], [[Identity]]

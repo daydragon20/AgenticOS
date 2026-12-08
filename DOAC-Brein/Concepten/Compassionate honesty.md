@@ -17,4 +17,4 @@ afleveringen: 1
 - Een hoge standaard vraagt 'compassionate ruthlessness': mensen die de standaard niet halen eerlijk zeggen dat het niet bij hen past is vriendelijker dan hen blijven laten falen. — [[0068 - How To Chase Your Dreams Without Fear Holding You Back with Fran Millar]] `47:22`
 
 ## Verwant
-[[Milgram experiment]], [[Compassionate ruthlessness]], [[Authenticity]], [[Retail]], [[Disagree and commit]], [[Comfort zone]], [[Identity]], [[Winning behaviours]], [[Career change]], [[Chimp model]], [[Emotional regulation]], [[Foreboding joy]], [[Doping]], [[Mortality]], [[Anxiety]]
+[[Quitting]], [[Comfort zone]], [[Career change]], [[Compassionate ruthlessness]], [[Social connection]], [[Emotional regulation]], [[Authenticity]], [[Onboarding]], [[Work-life balance]], [[Self-trust]], [[Anxiety]], [[Identity]], [[Mortality]], [[Winning behaviours]], [[Radical candor]]

@@ -15,4 +15,4 @@ afleveringen: 1
 - Naast uitspreekbaarheid is er duidelijke discriminatie: in een Amerikaans onderzoek met duizenden cv's hadden sollicitaties met traditioneel witte namen een grote voorsprong, vooral bij middelmatige cv's. — [[0260 - The Psychology Master The Colour That Makes You Attractive, How Your Name]] `19:03`
 
 ## Verwant
-[[Color psychology]], [[Action]], [[Grit]], [[Mindset]], [[Nature]], [[Gratitude]], [[Recombination]], [[Nine-ending crisis]], [[Availability heuristic]], [[Stuckness]], [[Addiction]], [[Brainstorming]], [[Expectations]], [[Curiosity]], [[Pareto principle]]
+[[Hedonic adaptation]], [[Quitting]], [[Creativity]], [[Acceptance]], [[Well-being]], [[Social facilitation]], [[Luck]], [[Habit]], [[Experimentation]], [[Meaning]], [[Career]], [[Compound effect]], [[Weather]], [[Symbols]], [[Pivot]]

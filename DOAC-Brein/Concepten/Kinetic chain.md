@@ -21,4 +21,4 @@ afleveringen: 1
 - Een kruisende looppas (crossover) kost efficiëntie en geeft meer inzakken in het been bij landing; de heup moet de voet controleren. — [[0476 - Your Toes Can Predict If You'll Die Early And Heres's How To Fix Your Pla]] `1:09:17`
 
 ## Verwant
-[[Overstriding]], [[Fall prevention]], [[Orthotics]], [[Walking]], [[Soleus]], [[Hallux rigidus]], [[Plyometrics]], [[Bunion]], [[Proprioception]], [[Micro walk]], [[Depression]], [[Toe box]], [[Zero drop]], [[Cushioning]], [[Gait]]
+[[Step count]], [[Micro walk]], [[Depression]], [[Zero drop]], [[Soleus]], [[Cushioning]], [[Progressive overload]], [[Proprioception]], [[Orthotics]], [[Foot strength]], [[Hallux rigidus]], [[Morton's neuroma]], [[Walking]], [[Plyometrics]], [[Dementia]]

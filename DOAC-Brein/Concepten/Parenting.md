@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 114
+afleveringen: 116
 ---
 # Parenting
 
-*Komt voor in 114 aflevering(en).*
+*Komt voor in 116 aflevering(en).*
 
 ## Hoe gasten het zien
 - Manieren, respect en discipline als belangrijkste lessen voor zijn dochters. — [[0059 - Eddie Hearn on Selling Matchroom For 5 Billion]]
@@ -65,6 +65,7 @@ afleveringen: 114
 - Ouders die luisteren, kinderen laten meedenken en opkomen voor hun kind. — [[0466 - Former First Lady (Michelle Obama) This Is A Scam! People Were Running Fr]]
 - Vaderschap maakte hem geduldiger en vriendelijker voor andere kinderen. — [[0477 - Jimmy Fallon I Wasn’t Prepared For The Hate… It Was Brutal. I Was Starvin]]
 - Je kunt een kind niet vormen naar je zin; je kunt wel een positieve levensbasis geven. — [[0488 - Tom Aspinall The UFC Doesn't Want You To Know This! Jon Jones Wasn't Livi]]
+- Tough love met duidelijke regels (geen can't, liegen of haat zeggen) en veel fysieke liefde; ouders willen kinderen die uiteindelijk hun eigen weg durven te gaan. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]]
 - Zijn vader toonde liefde via voorbeeld en eisen, zijn moeder via fysieke genegenheid; ouders vormen waarden. — [[0583 - Bruno Fernandes Roy Keane Twisted My Words. They Offered Me £200M, I Said]]
 - Stuur op inputs (vaardigheden) en niet op de uitkomst van je kind. — [[0599 - Why Are You Still Letting Fear Control Your Future]]
 - Warme, responsieve opvoeding beschermt; koud, mishandelend of overdreven prijzend opvoeden verhoogt het risico. — [[0613 - Can You Spot A Psychopath In 5 Seconds The Science Of Dark Personalities]]
@@ -199,6 +200,9 @@ afleveringen: 114
 - **Leer je kinderen: wees aardig, geef waar je kunt en doe wat je wilt doen.** — Als je doet wat je wilt, word je succesvol. — [[0477 - Jimmy Fallon I Wasn’t Prepared For The Hate… It Was Brutal. I Was Starvin]] `1:33:03`
 - **Als je kind mogelijk autisme heeft, zoek tijdig een diagnose en zoek via bekenden een specialist.** — Met een diagnose krijg je funding, hulp op school, sensorische ruimtes en een richting; zonder voelt het als water trappelen. — [[0488 - Tom Aspinall The UFC Doesn't Want You To Know This! Jon Jones Wasn't Livi]] `1:43:04`
 - **Bereid de ouderrelatie voor voordat de baby er is.** — Baby's nemen de dynamiek tussen de ouders in zich op; een kalme, reciproke omgeving is belangrijk. — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `01:20:22`
+- **Kies bij belangrijke gesprekken een moment met zorg en wees direct.** — Hoe je het zegt bepaalt hoe de ander reageert; je vader hoort een zoon die weet wat hij wil. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `27:10`
+- **Neem als vader nieuwe risico's en blijf de wereld in gaan.** — Alleen de vuren brandend houden is niet genoeg. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `01:57:27`
+- **Geef kinderen niet alles wat jij zelf niet had.** — De struggle vormde jou; wie alles krijgt, mist ambitie. — [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]] `1:49:35`
 - **Leer je kinderen respect voor mensen die voor je werken.** — Zo leren ze en wordt niemand gedegradeerd; ook zijn moeder werkte in huishoudens. — [[0583 - Bruno Fernandes Roy Keane Twisted My Words. They Offered Me £200M, I Said]] `25:16`
 - **Leg een kind dat lijdt onder jouw keuzes niet uit dat het onzin is, maar erken het offer én benoem de voordelen.** — Zo adopteerde zijn zoon uiteindelijk de situatie; in een jaar tijd ging hij van 'absoluut ongelukkig' naar 'het is eigenlijk wel goed'. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `1:17:11`
 - **Zoek voor een kind dat last heeft van aandacht een kleinere, afgeschermde gemeenschap.** — Zijn oudste zoon is introvert en zocht rust; de jongere extravert vindt het leuk. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `1:15:38`
@@ -467,6 +471,9 @@ afleveringen: 114
 - Hij ontkende de signalen zolang hij het aan lockdown wijtte, terwijl er al bij twee jaar duidelijke verschillen waren met de tweelingbroer in taal, reactie en oogcontact. — [[0488 - Tom Aspinall The UFC Doesn't Want You To Know This! Jon Jones Wasn't Livi]] `1:40:29`
 - Moeders zijn niet 'belangrijker' in 0-2: ze doen andere dingen en zijn biologisch eerder aanwezig (bevalling, borstvoeding, herstel). Het systeem (kapitalisme, korte verlofregels) maakt dat vaders weggaan. — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `01:18:49`
 - De omgeving waarin de baby opgroeit omvat ook de relatie tussen de ouders: conflict herstellen en oplossen is belangrijker dan geen ruzie hebben. Een baby wordt door 'een dorp' opgevoed. — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `01:19:50`
+- Zijn ouders voedden hem op met een mix van gestrengheid en liefde: na succes werd hij meteen nuchter gehouden, na verdriet kreeg hij één dag om te rouwen en werd daarna opgetild. Dat bouwde veerkracht en dankbaarheid. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `04:11`
+- Drie dingen waarvoor hij als kind straf kreeg (zeggen 'ik kan het niet', liegen, 'ik haat je') leerden hem de tegenpolen: geloof dat je het kunt, vertel de waarheid en toon liefde. Dit zijn waarden die nu in zijn wezen zitten. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `10:59`
+- Zijn vader reageerde op zijn keuze voor filmschool met 'don't half-ass it'. Hij denkt dat een ouder diep wil dat een kind zelfverzekerd zijn eigen weg kiest; hij vroeg niet om toestemming maar liet het horen. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `29:17`
 - Zijn vader wees na een wedstrijd met twee of drie doelpunten juist op wat slechter ging. Daardoor leerde Fernandes jong met kritiek omgaan: het doet geen pijn, verandert zijn gedrag niet, maar laat hem zien wat te verbeteren valt. — [[0583 - Bruno Fernandes Roy Keane Twisted My Words. They Offered Me £200M, I Said]] `03:38`
 - Zijn vader wilde niet dat hij voetballer werd maar een beter mens en student; alles wat hij deed moest hij voor 100% doen. Bij 98 op 100 moet je de ontbrekende 2% zien als iets om te verbeteren. — [[0583 - Bruno Fernandes Roy Keane Twisted My Words. They Offered Me £200M, I Said]] `04:40`
 - Zijn moeder maakte huizen schoon, daarom duldt hij niet dat zijn kinderen zijn huishoudelijke hulp commanderen: eerst respect, dan leer je ze het zelf te doen. — [[0583 - Bruno Fernandes Roy Keane Twisted My Words. They Offered Me £200M, I Said]] `24:46`
@@ -492,6 +499,7 @@ afleveringen: 114
 - **Gespreksaanpak met kinderen over porno**: Begin vroeg, nog voor er een probleem is, bij taalontwikkeling met juiste lichaamsdelen. → Verwacht meerdere gesprekken in plaats van één. → Stel open vragen zoals weet je wat porno is en wat weet je ervan. → Vraag naar vrienden of kinderen op school die het kijken en wat het kind daarvan vindt. → Vraag of er vragen zijn en maak jezelf een bron. → Reageer niet beschamend, ook niet bij masturberen: leg uit dat het privé is. — [[0396 - The Big Porn Debate (3 Experts Debate) The Unseen Dangers Of Nofap, The A]] `1:07:00`
 - **Special time met je kind**: 20 minuten per dag → Doe wat je kind wil → Geen bevelen, vragen of aanwijzingen → Luister en herhaal wat je kind zegt — [[0437 - The No.1 Brain Doctor This Parenting Mistake Ruins Your Kids Brain!, Alco]] `1:25:09`
 - **Vader-ouderpaar voorbereiden voor de baby**: Leer een conflictstijl die op herstel en oplossing gericht is → Bespreek verschillen in opvoedingsstijl → Plan wie wanneer verlof opneemt en wie flexibel kan werken → Bouw een netwerk (familie, vrienden, professionals) als 'dorp' — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `01:20:22`
+- **Eerlijk een grote carrièrekeuze aan je vader voorleggen (zijn verhaal)**: Kies een moment waarop de ander ontvankelijk is (niet op het werk, niet na een stressdag; bij hem dinsdag 19:36) → Zeg direct wat je wilt in plaats van te vragen om permissie → Wacht op de reactie en laat de stilte werken → Luister naar de reactie van de ander als steun en vorm 'don't half-ass it' tot actie — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `27:10`
 
 ## Verwant
-[[Resilience]], [[Leadership]], [[Social media]], [[Communication]], [[Mental health]], [[Grief]], [[Relationships]], [[Entrepreneurship]], [[Anxiety]], [[Happiness]], [[Purpose]], [[Self-awareness]], [[Trauma]], [[Authenticity]], [[Creativity]]
+[[Resilience]], [[Leadership]], [[Social media]], [[Communication]], [[Grief]], [[Mental health]], [[Relationships]], [[Entrepreneurship]], [[Anxiety]], [[Happiness]], [[Self-awareness]], [[Purpose]], [[Trauma]], [[Creativity]], [[Authenticity]]

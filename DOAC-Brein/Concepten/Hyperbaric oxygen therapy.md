@@ -19,4 +19,4 @@ afleveringen: 3
 - **Ketose plus hyperbare zuurstof (muis-onderzoek)**: Breng het dier of de patiënt in voedingsketose met lage GKI → Geef hyperbare zuurstof, zodat zuurstof direct oplost in het bloed → Resultaat bij muizen: ca. 80% langere overleving, volgens de gast — [[0391 - The Cancer Doctor This Common Food Is Making Cancer Worse!]] `1:09:25`
 
 ## Verwant
-[[Glucose ketone index]], [[Fermentation]], [[Reactive oxygen species]], [[Fasting]], [[Warburg effect]], [[Somatic mutation theory]], [[Exercise]], [[Cancer]], [[Ketosis]], [[Glutamine]], [[Microplastics]], [[Mitochondria]], [[Metabolic therapy]], [[Women's health advocacy]], [[Disability stigma]]
+[[Somatic mutation theory]], [[Warburg effect]], [[Exercise]], [[Glutamine]], [[Microplastics]], [[Mitochondria]], [[Cancer]], [[Ketosis]], [[Metabolic therapy]], [[Reactive oxygen species]], [[Fermentation]], [[Fasting]], [[Glucose ketone index]], [[Prosthetics]], [[Family trauma]]

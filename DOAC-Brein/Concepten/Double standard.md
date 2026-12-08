@@ -15,4 +15,4 @@ afleveringen: 1
 - Mannen tonen gemakkelijk auto's en huizen en worden geprezen; vrouwen die dat doen krijgen kritiek op smaak. Daardoor deelt Patricia haar echte cijfers en nieuwe huis niet op haar hoofdkanaal en maakt ze relatbaarder content. — [[0091 - Patricia Bright How She Made Her Millions]] `44:30`
 
 ## Verwant
-[[Authenticity]], [[Privacy]], [[Consistency]], [[Scaling]], [[Fear of loss]], [[Habit]], [[Therapy]], [[Privilege]], [[Role models]], [[Product-market fit]], [[Social media]], [[Goal setting]], [[Attachment style]], [[Stalking]], [[Childhood trauma]]
+[[Attachment style]], [[Work ethic]], [[Goal setting]], [[Habit]], [[Stalking]], [[Privilege]], [[Childhood trauma]], [[Authenticity]], [[Fame]], [[Marriage]], [[Immigrant mindset]], [[Financial literacy]], [[Social responsibility]], [[Work-life balance]], [[Fear of loss]]

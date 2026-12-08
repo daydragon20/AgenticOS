@@ -30,4 +30,4 @@ afleveringen: 2
 - **Stappenplan voor financiële volgorde**: Stap 1: rustfonds van 1 maand kernkosten → Stap 2: schulden boven ~8% rente aflossen, hoogste eerst → Stap 3: noodfonds van 3 (single, vast inkomen) of 6 maanden (gezin, hypotheek, wisselend inkomen) → Stap 4: beleggen via werkgeverspensioen tot de match, daarna ISA of Roth IRA, in indexfondsen en target date funds — [[0495 - Finance Expert The Truth About Buying a House and How Her 652015 Rule Bui]] `09:14`
 
 ## Verwant
-[[Compound interest]], [[Opportunity cost]], [[Index fund]], [[Income growth]], [[Target date fund]], [[Cryptocurrency]], [[Status]], [[Automatisering]], [[Prenup]], [[Fees]], [[Conscious spending plan]], [[Rich life]], [[Scarcity of skills]], [[Buy vs rent]], [[Trader vs investor]]
+[[Opportunity cost]], [[Compound interest]], [[Income growth]], [[Target date fund]], [[Index fund]], [[Automatisering]], [[Impulsiviteit]], [[Rich life]], [[Carrière & werk]], [[Trader vs investor]], [[Prenup]], [[Scarcity of skills]], [[Phantom costs]], [[Status]], [[Buy vs rent]]

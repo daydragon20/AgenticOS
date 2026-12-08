@@ -17,4 +17,4 @@ afleveringen: 1
 - De meeste mensen leren niet hoe ze conflict moeten oplossen of kwetsbaar moeten zijn; daarom zakken stellen steeds in dezelfde 'zwarte-gat'-patronen. Die patronen zijn te veranderen met therapie. — [[0385 - The Gottman Doctors Affairs Can Actually Save Your Relationship! But If Y]] `1:17:00`
 
 ## Verwant
-[[Compatibility]], [[Gratitude]], [[Flooding]], [[Emotional connection]], [[Longevity]], [[Attachment style]], [[Infidelity]], [[Gaslighting]], [[Communication]], [[Stonewalling]], [[Criticism]], [[Friendship]], [[Turning toward]], [[Defensiveness]], [[Bids for connection]]
+[[Attachment style]], [[State of the Union meeting]], [[Non-defensive listening]], [[Friendship]], [[Atone-Attune-Attach]], [[Trust]], [[Gratitude]], [[Contempt]], [[Positive to negative ratio]], [[Compatibility]], [[Self-esteem]], [[Loneliness]], [[Good enough relationship]], [[PTSD]], [[Longevity]]

@@ -15,4 +15,4 @@ afleveringen: 1
 - Technologie en mens smelten samen: een stent is al een vorm van cyborg zijn; hij verwacht dat we straks verder met technologie versmelten. — [[0073 - A Billionaire’s Guide To Healing Your Mind And Extending Your Life - Chri]] `1:40:14`
 
 ## Verwant
-[[Nature]], [[Personal responsibility]], [[Risk and return]], [[Mental health]], [[Addiction]], [[Scaling]], [[Sleep]], [[Bitcoin]], [[Longevity]], [[Ibogaine]], [[Social media]], [[Positive thinking]], [[Psilocybin]], [[Rejuvenation]], [[Entrepreneurship]]
+[[Psychedelics]], [[Alcohol]], [[Law of attraction]], [[Purpose]], [[Inflation]], [[Positive thinking]], [[Personal responsibility]], [[Spirituality]], [[Aging]], [[Longevity]], [[Work-life balance]], [[Nature]], [[Self-knowledge]], [[Scaling]], [[Ibogaine]]

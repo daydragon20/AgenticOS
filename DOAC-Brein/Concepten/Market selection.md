@@ -19,4 +19,4 @@ afleveringen: 1
 - Los problemen op van rijke mensen: zij betalen beter. Vind de mensen die jouw aanbod het meest waarderen. Het verhaal van de oude auto die bij de antiekdealer 100.000 dollar waard bleek, illustreert dat het niet gaat om wie je bent maar wie je waardeert. — [[0235 - The Man That Makes Millionaires How To Turn $1,000 Into $100 Million! Ale]] `01:38:45`
 
 ## Verwant
-[[Impulse control]], [[Skill stacking]], [[Capital]], [[Empathy]], [[Expectation]], [[Negative motivation]], [[Hedonic adaptation]], [[Scarcity and urgency]], [[Sales]], [[Autonomy]], [[Value equation]], [[Leverage]], [[Flow]], [[Input-output thinking]], [[Resilience]]
+[[Hedonic adaptation]], [[Impulse control]], [[Value equation]], [[Sales]], [[Offer]], [[Autonomy]], [[Skill stacking]], [[Input-output thinking]], [[Finite and infinite games]], [[Expectation]], [[Deliberate practice]], [[Niche]], [[Capital]], [[Leverage]], [[Negative motivation]]

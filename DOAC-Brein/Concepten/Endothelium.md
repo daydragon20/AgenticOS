@@ -22,4 +22,4 @@ afleveringen: 2
 - Biologische (vaat)leeftijd is meetbaar met carotis intima-media-dikte via echografie, flow-mediated dilatatie, en epigenetische methylatieklokken zoals GlycanAge. — [[0461 - The Silenced Scientist The Cure For Alzheimer's Already Exists! Doctors A]] `15:51`
 
 ## Verwant
-[[Erectile dysfunction]], [[Hormone replacement therapy]], [[Mediterranean diet]], [[Penile prosthesis]], [[Psychogenic erectile dysfunction]], [[Female sexual dysfunction]], [[Diabetes]], [[Sleep]], [[Male infertility]], [[Cardiovascular disease]], [[Communication]], [[Exercise]], [[Semen analysis]], [[Serotonin]], [[Performance anxiety]]
+[[Hormone replacement therapy]], [[Erectile dysfunction]], [[Dopamine]], [[Serotonin]], [[Testosterone]], [[Exercise]], [[Obesity]], [[Female sexual dysfunction]], [[Libido]], [[Performance anxiety]], [[Testosterone replacement therapy]], [[Mediterranean diet]], [[Menopause]], [[Pornography]], [[Communication]]

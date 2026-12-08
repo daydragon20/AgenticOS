@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 81
+afleveringen: 82
 ---
 # Anxiety
 
-*Komt voor in 81 aflevering(en).*
+*Komt voor in 82 aflevering(en).*
 
 ## Hoe gasten het zien
 - Volgens het aangehaalde gezegde leven in de toekomst. — [[0002 - E2 Happiness, Meditation & Weird Wins]]
@@ -75,6 +75,7 @@ afleveringen: 81
 - Volgens Komisar preoccupatie met toekomstig verlies dat misschien nooit komt; depressie is preoccupatie met verlies in het verleden. — [[0446 - Child Attachment Expert Hidden Dangers Of Daycare, It Might Be Causing Fu]]
 - Dezelfde lichamelijke opwinding kan als angst, onzekerheid of vastberadenheid worden ervaren; de betekenis bepaalt je actie. — [[0462 - Top Neuroscientist Anxiety Is A Predictive Error In The Brain! Heres The]]
 - Een sport vol angst; hij had altijd angst en OCD die terugkomt bij stress. — [[0488 - Tom Aspinall The UFC Doesn't Want You To Know This! Jon Jones Wasn't Livi]]
+- Zijn vocal coach zei dat angst en opwinding bijna hetzelfde voelen; hij ervaart angst vaak maar laat zich er niet door sturen. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]]
 
 ## Advies
 - **Maak een lijstje van de taken van vandaag, ook kleine, en vink ze af als je uit evenwicht bent.** — Het herstelt momentum en geeft voldoening; je richt je op wat je kunt beheersen. — [[0059 - Eddie Hearn on Selling Matchroom For 5 Billion]] `40:00`
@@ -156,6 +157,7 @@ afleveringen: 81
 - **Probeer hypnotherapie voor angst, slaap en rust.** — Het brengt zijn angst omlaag, helpt slapen en zorgt voor een rustiger staat; het onderbewuste luistert door. — [[0488 - Tom Aspinall The UFC Doesn't Want You To Know This! Jon Jones Wasn't Livi]] `1:31:09`
 - **Haal social media weg voordat je aan een grote opgave werkt.** — Hij wil niet de hele dag aan zijn tegenstander denken en reacties lezen. — [[0488 - Tom Aspinall The UFC Doesn't Want You To Know This! Jon Jones Wasn't Livi]] `1:36:53`
 - **Gebruik Google niet om een diagnose te stellen.** — Het maakt angstiger en geeft geen richting. — [[0488 - Tom Aspinall The UFC Doesn't Want You To Know This! Jon Jones Wasn't Livi]] `1:42:33`
+- **Zie angst en opwinding als nauw verwante gevoelens vóór iets spannends.** — Dingen die goed voelen zijn vaak eerst intimiderend; zijn vocal coach zei dat de gevoelens bijna identiek zijn. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]] `1:09:47`
 
 ## Inzichten
 - Het aangehaalde gezegde: depressie is leven in het verleden, angst is leven in de toekomst, rust is leven in het heden. Steven ervoer dit zelf tijdens de meditatie. — [[0002 - E2 Happiness, Meditation & Weird Wins]] `35:08`
@@ -383,6 +385,7 @@ afleveringen: 81
 - Depressie is preoccupatie met verlies in het verleden; angst is preoccupatie met toekomstig verlies dat misschien nooit komt. Beide gaan over verlies. — [[0446 - Child Attachment Expert Hidden Dangers Of Daycare, It Might Be Causing Fu]] `18:56`
 - Dezelfde fysieke opwinding (meer norepinefrine, hogere hartslag) kan als angst, onzekerheid of vastberadenheid worden betekend; wat je erbij doet verandert met die betekenis. — [[0462 - Top Neuroscientist Anxiety Is A Predictive Error In The Brain! Heres The]] `54:12`
 - Bij studenten met ernstige examenangst werden proeven gedaan waarin ze hoge opwinding leerden te duiden als vastberadenheid; ze oefenden dat als een vaardigheid tot het automatisch werd en konden daarna examens afleggen en cursussen vervolgen. Afstuderen betekent op de lange termijn honderdduizenden dollars hogere verdiensten. — [[0462 - Top Neuroscientist Anxiety Is A Predictive Error In The Brain! Heres The]] `55:13`
+- Zijn vocal coach zei dat angst en opwinding bijna identiek voelen. Voor een eerste tour wilde hij voor het optreden wegrennen, maar de angst hield hem niet tegen. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]] `1:09:47`
 
 ## Protocollen
 - **Dagelijkse takenlijst als momentum-reset**: Schrijf op wat je vandaag gaat doen, ook menselijk kleine taken (hond uitlaten, eten halen) → Neem ook een werktaak en sport op (bv. contract afronden, naar de sportschool) → Vink elk item af tijdens de dag → Kijk aan het einde terug en zeg 'klaar' → Herhaal morgen hetzelfde — [[0059 - Eddie Hearn on Selling Matchroom For 5 Billion]] `40:00`
@@ -410,4 +413,4 @@ afleveringen: 81
 - **CAT: Calm, Art, Transcendence**: Calm: kalmeer je angstige brein (benader het als een bang dier) → Art: maak iets, zoals kunst, een bedrijf of een podcast; ga erin op → Transcendence: flow waarin het zelfbesef wegvalt en creatie door je heen beweegt — [[0418 - Dr. Martha Beck (Oprah's Life Coach) I Nearly Died, So I Stopped Lying! W]] `40:34`
 
 ## Verwant
-[[Resilience]], [[Parenting]], [[Happiness]], [[Social media]], [[Depression]], [[Trauma]], [[Authenticity]], [[Sleep]], [[Purpose]], [[Imposter syndrome]], [[Mental health]], [[Communication]], [[Therapy]], [[Grief]], [[Gratitude]]
+[[Resilience]], [[Parenting]], [[Happiness]], [[Depression]], [[Social media]], [[Trauma]], [[Authenticity]], [[Purpose]], [[Imposter syndrome]], [[Sleep]], [[Mental health]], [[Grief]], [[Communication]], [[Therapy]], [[Gratitude]]

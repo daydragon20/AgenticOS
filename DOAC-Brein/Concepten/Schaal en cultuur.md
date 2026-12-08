@@ -13,4 +13,4 @@ afleveringen: 1
 - Zijn favoriete fase was 20 tot 100 mensen: iedereen is op één lijn, kent elkaars naam en communicatie hoeft niet bewust te worden georganiseerd. Bij schaal moet je systemen bouwen die dezelfde kwaliteit geven bij duizenden mensen. — [[0088 - Deliveroo Founder - From £0 to £5 Billion Will Shu]] `45:24`
 
 ## Verwant
-[[Ambitie]], [[Focus]], [[Emotionele connectie met eten]], [[Dogfooding]], [[Geld en geluk]], [[Identiteit en werk]], [[Relaties]], [[Angst en stress]], [[Product-market fit]], [[Timing]], [[Marktpenetratie]], [[Bootstrapping]], [[Gig economy]], [[Veerkracht]], [[Eenzaamheid]]
+[[Rider welzijn]], [[Identiteit en werk]], [[Beursgang]], [[Ontslag]], [[Onzekerheid]], [[Ambitie]], [[Veerkracht]], [[Geld en geluk]], [[Concurrentie]], [[Rust nemen]], [[Marketing]], [[Emotieregulatie]], [[Dogfooding]], [[Relaties]], [[Verantwoordelijkheid]]

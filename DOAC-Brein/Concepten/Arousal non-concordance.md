@@ -16,4 +16,4 @@ afleveringen: 1
 - Arousal non-concordance: lichaam en hoofd matchen niet altijd, bij alle geslachten, maar bij mensen met een penis is het zichtbaar en geeft het extra druk, waardoor aandacht en opwinding verder dalen. — [[0326 - The Orgasm Expert Women Don’t Like Penetrative Sex As Much As Men! This I]] `59:25`
 
 ## Verwant
-[[Novelty]], [[Sex frequency]], [[Sleep]], [[Parenthood]], [[Sexual currency]], [[Orgasm gap]], [[Communication]], [[Monogamy]], [[Sexual desire]], [[Initiation]], [[Spontaneous desire]], [[Sexual satisfaction]], [[Sexual script]], [[Responsive desire]], [[Pressure]]
+[[Novelty]], [[Monogamy]], [[Spontaneous desire]], [[Mental load]], [[Pressure]], [[Conditions for good sex]], [[Mindfulness]], [[Sexual currency]], [[Sexual script]], [[Sexual satisfaction]], [[Open relationship]], [[Communication]], [[Sleep]], [[Orgasm gap]], [[Attention]]

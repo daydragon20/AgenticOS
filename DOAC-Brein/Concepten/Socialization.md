@@ -14,4 +14,4 @@ afleveringen: 1
 - Je ware aard is de afwezigheid van psychologisch lijden; lijden komt van onschuldig geloofde leugens uit socialisatie ('je bent niet goed genoeg') of trauma ('alles is gevaarlijk'). Als je ware aard botst met je cultuur wordt je tegendraads. — [[0418 - Dr. Martha Beck (Oprah's Life Coach) I Nearly Died, So I Stopped Lying! W]] `1:43:48`
 
 ## Verwant
-[[Nature]], [[Near-death experience]], [[Forgiveness]], [[Social media]], [[One degree turns]], [[Amygdala]], [[Suicide]], [[Communication]], [[Sensory imagination]], [[Anxiety spiral]], [[True nature]], [[Trauma]], [[Relationship]], [[Anxiety]], [[Consciousness]]
+[[Awakening]], [[Quitting]], [[Creativity]], [[Purpose]], [[Expressive writing]], [[Trauma]], [[Career]], [[Relationship]], [[Rites of passage]], [[Forgiveness]], [[Ubuntu]], [[Amygdala]], [[Nature]], [[Near-death experience]], [[Negativity bias]]

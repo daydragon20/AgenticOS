@@ -16,4 +16,4 @@ afleveringen: 3
 - Executieve functie (aandacht, emotieremming, werkgeheugen) en sensorische verwerking zijn anders bij ADHD en autisme; dit beïnvloedt aantrekking, dates in drukke omgevingen en conflicten. Neurodiverse mensen lopen meer risico op misbruikrelaties. — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `01:52:30`
 
 ## Verwant
-[[Longevity]], [[ADHD]], [[Jealousy]], [[Motivation]], [[Menopause]], [[Mental health]], [[Oxytocin]], [[Dopamine]], [[Control]], [[Family]], [[Addiction]], [[Behavior first approach]], [[Expectations]], [[Nervous system]], [[Hope]]
+[[Longevity]], [[ADHD]], [[Jealousy]], [[Menopause]], [[Motivation]], [[Dopamine]], [[Oxytocin]], [[Mental health]], [[Nervous system]], [[Responsibility]], [[Control]], [[Rock bottom]], [[Habit]], [[Trauma]], [[Career]]

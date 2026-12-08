@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 4
+afleveringen: 5
 ---
 # First impression
 
-*Komt voor in 4 aflevering(en).*
+*Komt voor in 5 aflevering(en).*
 
 ## Hoe gasten het zien
 - Eerst fun, trust en respect tonen (binnen ~60 seconden), daarna pas interesse tonen. — [[0435 - Charisma Teacher Psychology Of Why People Don't Like You! People Are Attr]]
@@ -21,6 +21,7 @@ afleveringen: 4
 - **Zet je camera aan in Zoom en wees klaar voor je eerste seconden.** — De eerste indruk op video gebeurt zodra je gezien wordt. — [[0460 - NEW Body Language Expert When You Do This You Look like A Loser...(Sorry]] `30:18`
 - **Gebruik een echte achtergrond met gespreksprikkels en niet een vervaagde of nep-achtergrond.** — Nepachtergronden zijn afleidend en kunnen onauthentiek overkomen. — [[0460 - NEW Body Language Expert When You Do This You Look like A Loser...(Sorry]] `34:58`
 - **Ga naar plekken en activiteiten waar je gedijt.** — Anderen voelen je vibe; je kunt je ongemak niet verbergen. — [[0460 - NEW Body Language Expert When You Do This You Look like A Loser...(Sorry]] `2:01:36`
+- **Kleed je professioneel.** — Studies (volgens Codie) tonen 20-40% meer inkomen voor vrouwen met make-up en 15-18% voor mannen in pak. — [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]] `01:45:18`
 
 ## Inzichten
 - Chirurgen met laag gescoorde warmte en competentie in 10 seconden stemfragmenten (gemaskeerd zodat alleen toon hoorbaar was) hadden de meeste aansprakelijkheidsclaims; we klagen over onze indruk van vaardigheid, niet over de vaardigheid zelf. — [[0414 - The Body Language Expert Stop Using This, It’s Making People Dislike You,]] `1:11:16`
@@ -39,6 +40,7 @@ afleveringen: 4
 - Een handdruk geeft persoonlijkheidsinformatie (extraverten drukken stevig); in een onderzoek raakten mensen na een handdruk vaak hun neus aan, wat Vanessa uitlegt als 'ruiken' aan de hand. ⚠️ — [[0460 - NEW Body Language Expert When You Do This You Look like A Loser...(Sorry]] `2:00:04`
 - Vertrouw je 'vibe' of intuïtie bij een date, een sollicitant of een team; zoek situaties waarin je gedijt zodat je uitstraling klopt. — [[0460 - NEW Body Language Expert When You Do This You Look like A Loser...(Sorry]] `2:01:36`
 - Aura is te leren: kijk jezelf in de spiegel, kleed je voor het doel en houd oogcontact met wie praat. De eerste 60 seconden bepalen de verdere relatie, of het nu een bankier, partner of echtgenoot is. — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `27:18`
+- Studies (Harvard, Stanford, Oxford of Cambridge, volgens Codie) tonen dat vrouwen die make-up dragen 20-40% meer verdienen; mannen in pak 15-18% meer; vrouwen halen meer uit professionele kleding dan mannen. ⚠️ — [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]] `01:45:18`
 
 ## Protocollen
 - **Eerste indruk (competentie en warmte)**: Zwaai met open handpalm bij binnenkomst. → Zet je gezicht licht omhoog met oprechte glimlach. → Schouders naar beneden en achter, oorlel ver van schouder. → Hoek je lichaam en tenen naar de ander. → Maak oogcontact aan het einde van je zinnen (60-70%). → Spreek je naam of prijs uit met neerwaartse intonatie. — [[0414 - The Body Language Expert Stop Using This, It’s Making People Dislike You,]] `43:25`
@@ -46,4 +48,4 @@ afleveringen: 4
 - **Zoom-eerste-indruk**: Camera aan en minstens 90 cm van je neus. → Lichaam naar camera, zwaai of zeg een warme begroeting. → Heb een korte anekdote of vraag klaar. → Mik op 50% oogcontact met de persoon en 50% met camera. → Gebruik een echte achtergrond met gespreksprikkels. — [[0460 - NEW Body Language Expert When You Do This You Look like A Loser...(Sorry]] `30:18`
 
 ## Verwant
-[[Communication]], [[Intuition]], [[Charisma]], [[Body language]], [[Active listening]], [[Dating]], [[Vulnerability]], [[Eye contact]], [[Lie detection]], [[Public speaking]], [[Friendship]], [[Loneliness]], [[Career]], [[Attraction]], [[Warmth and competence]]
+[[Communication]], [[Active listening]], [[Body language]], [[Confidence]], [[Charisma]], [[Intuition]], [[Authenticity]], [[Resilience]], [[Entrepreneurship]], [[Vulnerability]], [[Friendship]], [[Career]], [[Priming]], [[Loneliness]], [[Warmth and competence]]

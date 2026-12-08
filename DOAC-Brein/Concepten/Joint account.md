@@ -21,4 +21,4 @@ afleveringen: 1
 - **Gezamenlijke rekeningstructuur**: Zet al het inkomen op een gezamenlijke checking → Betaal gezamenlijke kosten (huur, gezamenlijke creditcard) vanaf de gezamenlijke rekening → Stuur een gelijk bedrag (bij grote verschillen proportioneel) naar elke individuele rekening voor vrije besteding zonder vragen → Bespreek elke maand de cijfers — [[0394 - Ramit Sethi Never Split The Bill, It's A Red Flag & Renting Isn't Wasting]] `54:27`
 
 ## Verwant
-[[Generosity]], [[Money types]], [[Debt]], [[Guilt-free spending]], [[Money dials]], [[Investing]], [[Prenup]], [[Fixed costs]], [[Relationships]], [[Conscious spending plan]], [[Identity spending]], [[Compound interest]], [[Gender roles]], [[Rich life vision]], [[Diversification]]
+[[Gender roles]], [[Identity spending]], [[Budget]], [[Automatic investing]], [[Financial independence]], [[Mortgage]], [[Generosity]], [[Prenup]], [[Marriage]], [[Investing]], [[Diversification]], [[Children and money]], [[Housing]], [[Debt]], [[Opportunity cost]]

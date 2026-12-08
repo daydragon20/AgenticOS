@@ -17,4 +17,4 @@ afleveringen: 1
 - Uitgestelde beloning is essentieel voor diepgang; wie zijn energie in Twitter laat wegvloeien, verliest het vermogen tot diepe projecten. Boeklezers hebben een veel diepere band met de schrijver dan volgers, die Hari vergelijkt met roepen in een druk café. — [[0082 - Johann Hari - Everything You Think You Know About Meaning & Happiness Is]] `1:32:08`
 
 ## Verwant
-[[Materialism]], [[Extrinsic values]], [[Addiction]], [[Empathy]], [[Therapy]], [[Social media]], [[Remote work]], [[Autonomy]], [[Childhood trauma]], [[Algorithm]], [[Stigma]], [[Collective action]], [[Relationship]], [[Anxiety]], [[Intrinsic values]]
+[[Psychedelics]], [[Connection]], [[Remote work]], [[Autonomy]], [[Depression]], [[Meaning]], [[Relationship]], [[Social prescribing]], [[Childhood trauma]], [[Outrage]], [[Rat Park]], [[Extrinsic values]], [[Loneliness]], [[Anxiety]], [[Social media]]

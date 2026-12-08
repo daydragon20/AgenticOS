@@ -63,4 +63,4 @@ afleveringen: 12
 - **Vijf kernkwaliteiten van een partner**: Beoordeel of de ander emotioneel fit is (stabiel, lage neuroticisme, emotioneel intelligent) → Zoek een moedige visie: iemand die ergens naartoe werkt → Zoek veerkrachtige vindingrijkheid: terugveren na tegenslag → Zoek open-mindedness en nieuwsgierigheid: echte interesse in jou → Zoek meelevende ondersteuning: iemand die er is als jij valt → Controleer ook fysieke aantrekking, gedeelde relatiedoelen en conflictoplossing — [[0321 - Paul Brunson The 7030 Body Shape Is Scientifically The Most Sexy, The ONE]] `1:42:13`
 
 ## Verwant
-[[Relationships]], [[Parenting]], [[Resilience]], [[Active listening]], [[Leadership]], [[Conflict resolution]], [[Social media]], [[Identity]], [[Trust]], [[Motivation]], [[Gratitude]], [[Addiction]], [[Trauma]], [[Therapy]], [[Mental health]]
+[[Relationships]], [[Parenting]], [[Resilience]], [[Active listening]], [[Leadership]], [[Conflict resolution]], [[Trust]], [[Identity]], [[Social media]], [[Motivation]], [[Gratitude]], [[Trauma]], [[Addiction]], [[Therapy]], [[Vulnerability]]

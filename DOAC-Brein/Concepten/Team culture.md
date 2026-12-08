@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 11
+afleveringen: 12
 ---
 # Team culture
 
-*Komt voor in 11 aflevering(en).*
+*Komt voor in 12 aflevering(en).*
 
 ## Hoe gasten het zien
 - De gedeelde gedragsnormen die bepalen wat het betekent om bij een team te horen, en die je actief levend moet houden. — [[0068 - How To Chase Your Dreams Without Fear Holding You Back with Fran Millar]]
@@ -18,6 +18,7 @@ afleveringen: 11
 - De ongeschreven normen van een groep die bepalen wat vanzelfsprekend is; sterk als nieuwkomers erin meegaan. — [[0263 - Frank Lampard Finally Speaks Out About What REALLY Happened At Chelsea (E]]
 - Brentford: gezamenlijkheid, nederigheid, iedereen praat met iedereen, geen onderlinge groepjes. — [[0274 - Ivan Toney I’m Finally Ready To Speak! The Truth About His Football Ban A]]
 - Commitment-culturen zijn succesvoller in startups, maar cultural fit kan diversiteit van denken wegnemen. — [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]]
+- Een omgeving waarin iedereen voelt dat het bijzonder is; samen groeien telt even zwaar als tactiek. — [[0521 - Jürgen Klopp Would You Go Back To Manage LFC... The Real Reason I Fell In]]
 
 ## Advies
 - **Leg de gedragsnormen van je team vast en houd ze levend.** — Succes verandert wie zich aanmeldt; zonder codering raakt de cultuur beschadigd. — [[0068 - How To Chase Your Dreams Without Fear Holding You Back with Fran Millar]] `40:45`
@@ -36,6 +37,8 @@ afleveringen: 11
 - **Bouw een cultuur van samenwerking en nederigheid.** — Dit verklaart volgens hem het succes van Brentford. — [[0274 - Ivan Toney I’m Finally Ready To Speak! The Truth About His Football Ban A]] `29:39`
 - **Kies leiders op generositeit en nederigheid, niet op wie het meest praat.** — Het babble-effect: wie veel praat wordt vaker leider, maar is niet beter. — [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]] `52:22`
 - **Gebruik culture fit alleen voor kernwaarden, niet voor gelijkenis.** — Commitment helpt in het begin, maar homogeniteit leidt tot stagnatie en groepsdenken. — [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]] `55:28`
+- **Toon respect aan iedereen in de organisatie, ook aan de tuinman en de kitmen.** — Het respect dat je geeft krijg je terug; het is een kleine maar zeggende indicator van verbondenheid. — [[0521 - Jürgen Klopp Would You Go Back To Manage LFC... The Real Reason I Fell In]] `2:01:32`
+- **Investeer in onderlinge relaties van het team net zo zwaar als in tactiek.** — Zonder respect ziet niemand je ooit; samen groeien wint. — [[0521 - Jürgen Klopp Would You Go Back To Manage LFC... The Real Reason I Fell In]] `2:08:17`
 
 ## Inzichten
 - De mensen om een jonge talentvolle atleet zien hem vaak als handelswaar, niet als mens. Zijn teamleiding beloofde zijn moeder dat ze voor hem zouden zorgen en keek vervolgens weg en schoof hem later onder de bus. — [[0068 - How To Chase Your Dreams Without Fear Holding You Back with Fran Millar]] `07:46`
@@ -89,6 +92,14 @@ afleveringen: 11
 - Wall Street-analisten die van firma wisselen hebben gemiddeld 5 jaar nodig om hun topprestatie terug te krijgen, tenzij ze hun team meenemen (Boris Groysberg). Chirurgen presteren slechter in een ziekenhuis waar ze weinig oefenen; teamgeschiedenis telt zwaar. — [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]] `56:00`
 - Profbasketbalteams hebben gemiddeld 3 tot 4 jaar nodig om samen optimaal te presteren; daarna vlakt het voordeel af omdat routines voorspelbaar worden voor tegenstanders. — [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]] `57:01`
 - In een NASA-vliegsimulatie maakten uitgeruste maar onbekende bemanningen meer potentieel catastrofale fouten dan uitgeputte bemanningen die al samen gevlogen hadden: gedeelde geschiedenis woog zwaarder dan alertheid. — [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]] `57:32`
+- Afspraken met sterspelers begonnen met overeenstemming over het doel (de beste ploeg worden); in conflicten blijft respect nodig zodat het niet bij het team beland. — [[0521 - Jürgen Klopp Would You Go Back To Manage LFC... The Real Reason I Fell In]] `19:42`
+- Je beschermt spelers tegen de publieke opinie en soms tegen zichzelf; training is waar vertrouwen terugkomt. — [[0521 - Jürgen Klopp Would You Go Back To Manage LFC... The Real Reason I Fell In]] `37:25`
+- Hij sloeg Manchester United af omdat het geen voetbalproject was maar een project om de beste namen terug te halen; Liverpool paste omdat het een zuiver voetbalproject was. — [[0521 - Jürgen Klopp Would You Go Back To Manage LFC... The Real Reason I Fell In]] `50:00`
+- Topclubs moeten alle wedstrijden winnen en ze met goed voetbal winnen, omdat ze er voor het publiek zijn. — [[0521 - Jürgen Klopp Would You Go Back To Manage LFC... The Real Reason I Fell In]] `1:16:38`
+- De 'Liverpool way' is de gemeenschap en de stad begrijpen: de club betekent meer dan voetbal en spelers moeten beseffen dat ze die verantwoordelijkheid dragen. — [[0521 - Jürgen Klopp Would You Go Back To Manage LFC... The Real Reason I Fell In]] `1:18:46`
+- Wat een team laat winnen is hoe dicht je kunt groeien; niemand wil gewoon naast elkaar lopen. Cultuur is geen lijst met regels maar de onderliggende boodschap dat dit bijzonder is. — [[0521 - Jürgen Klopp Would You Go Back To Manage LFC... The Real Reason I Fell In]] `1:58:54`
+- Het respect dat je toont aan de tuinman en de kitmen komt terug; wie anderen niet waardeert, waardeert zijn teamgenoot ook niet. Als het respect weg is, is de verbondenheid weg. — [[0521 - Jürgen Klopp Would You Go Back To Manage LFC... The Real Reason I Fell In]] `2:01:32`
+- De groepssfeer en onderlinge relaties zijn even belangrijk als tactiek: het beste plan zonder respect wordt niet bekeken, een slecht plan met liefde kan nog winnen. — [[0521 - Jürgen Klopp Would You Go Back To Manage LFC... The Real Reason I Fell In]] `2:08:17`
 
 ## Protocollen
 - **Gedragscharter voor een team (Team Sky)**: Merk dat succes nieuwe verwachtingen en kampen geeft en dat codificeren nodig is. → Stel samen met het team vast wat het betekent om dit shirt te dragen: gedrag, niet alleen resultaat. → Verdeel in vijf gebieden: zelf, team, communicatie, continue verbetering en een vijfde (niet onthouden). → Benoem per gebied 'losing behaviours' (bijvoorbeeld roddelen, kampen, onbeheerste emotie, niet buy-in na beslissing). → Bied naast de eisen ook veiligheid en steun zodat mensen onder druk hun best kunnen doen. → Houd de gedragscode actief levend in het dagelijkse werk. — [[0068 - How To Chase Your Dreams Without Fear Holding You Back with Fran Millar]] `40:45`
@@ -96,4 +107,4 @@ afleveringen: 11
 - **Een falend team ombuigen (Horners aanpak bij Red Bull)**: Luister enkele maanden en loop rond om je eigen beeld te vormen → Identificeer waar talent zit en waar een blamecultuur samenwerking blokkeert → Haal een leidinggevende technische topfiguur binnen die richting geeft → Bouw collectieve verantwoordelijkheid en duidelijke doelen op → Trek verder talent aan, ruim een paar zwakke plekken op en zorg voor een eigenaar die stabiliteit geeft → Weiger tevreden te zijn met de 'verwachte' positie — [[0186 - Christian Horner The Truth Behind Red Bull Racing's Success!]] `24:06`
 
 ## Verwant
-[[Resilience]], [[Leadership]], [[Comfort zone]], [[Work-life balance]], [[Relationships]], [[Delegation]], [[Authenticity]], [[Hard work]], [[Risk taking]], [[Self-belief]], [[Hiring]], [[Motivation]], [[Growth mindset]], [[Grief]], [[Innovation]]
+[[Resilience]], [[Leadership]], [[Comfort zone]], [[Authenticity]], [[Work-life balance]], [[Delegation]], [[Discipline]], [[Relationships]], [[Communication]], [[Hard work]], [[Risk taking]], [[Innovation]], [[Hiring]], [[Self-belief]], [[Growth mindset]]

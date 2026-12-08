@@ -19,4 +19,4 @@ afleveringen: 1
 - **Seligman's interpretatiestijl-training**: Bij succes: vraag wat jij hebt gedaan of welke eigenschap dit veroorzaakte. → Bedenk hoe die eigenschap ook op andere gebieden en in de toekomst helpt. → Bij tegenslag: zoek omstandigheden (druk, ziekte, ander voorstel) in plaats van een permanente eigenschap. → Neem toch verantwoordelijkheid, maar maak het niet blijvend. — [[0211 - No.1 Neuroscientist Age 30 to 50 Will Be Your Unhappiest, Here's How To F]] `58:30`
 
 ## Verwant
-[[Gratitude]], [[Choice rationalization]], [[Common ground]], [[Behavioral design]], [[Optimism]], [[Parenthood]], [[Investing]], [[Risk]], [[Relationships]], [[U-shape of happiness]], [[Storytelling]], [[Hedonic adaptation]], [[Exploration vs exploitation]], [[Pygmalion effect]], [[Anticipation]]
+[[Hedonic adaptation]], [[Confirmation bias]], [[Parenthood]], [[Storytelling]], [[Choice rationalization]], [[Self-fulfilling prophecy]], [[Ageing]], [[Depression]], [[Meaning]], [[Divorce]], [[Emotional contagion]], [[Persuasion]], [[Gratitude]], [[Stereotype threat]], [[Exercise]]

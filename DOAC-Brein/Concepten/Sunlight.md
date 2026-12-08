@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 2
+afleveringen: 3
 ---
 # Sunlight
 
-*Komt voor in 2 aflevering(en).*
+*Komt voor in 3 aflevering(en).*
 
 ## Hoe gasten het zien
 - UV en infrarood zouden NO uit opslag in huid en eiwitten vrijmaken (volgens de gast). — [[0461 - The Silenced Scientist The Cure For Alzheimer's Already Exists! Doctors A]]
@@ -32,10 +32,11 @@ afleveringen: 2
 - Wolken absorberen veel infrarood, maar buiten op een bewolkte dag krijg je nog steeds meer dan binnen. — [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]] `1:01:10`
 - De meeste sterfgevallen komen in de maand na de kortste dag van het jaar; in Australië is dat in juni en juli. Dat past bij daglengte als maat voor zonlicht, niet bij kerstmisverspreiding. ⚠️ — [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]] `1:06:48`
 - Een raam dat uitkijkt op buiten is niet hetzelfde als buiten zijn: het vermindert lux en moderne ramen filteren infrarood. — [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]] `1:13:00`
+- Vitamine D werkt als steroidhormoon en beinvloedt meer dan 5% van het genoom. De huid maakt D3 uit UVB; zonnebrandcreme, meer melanine, noordelijke breedtegraad en binnen zitten blokkeren dat. In Engeland of Zweden komt UVB maanden niet door de atmosfeer. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `59:34`
 
 ## Protocollen
 - **Dagelijkse NO-ondersteuning (volgens de gast)**: Vermijd suiker en foods die bloedglucose doen stijgen. → Beweeg 20-30 minuten matig. → Ga 20-30 minuten naar buiten voor zonlicht. → Adem door de neus en zoem. → Stop met antacida (PPI's) tenzij echt nodig. — [[0461 - The Silenced Scientist The Cure For Alzheimer's Already Exists! Doctors A]] `1:18:22`
 - **Dagelijkse zonblootstelling voor mitochondria**: Ga elke dag ongeveer 15 minuten naar buiten (bij voorkeur in de lunch) → Draag bij weinig zonervaring en hoge zon een hoed of kleding → Probeer ochtend of avond voor minder UV — [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]] `37:51`
 
 ## Verwant
-[[Mitochondria]], [[Sugar]], [[Nitrate]], [[Mouthwash]], [[Beetroot]], [[Pharmaceutical industry]], [[Erectile dysfunction]], [[Proton pump inhibitor]], [[Nasal breathing]], [[Glycation]], [[Hypertension]], [[Telomere]], [[Stem cell]], [[Fluoride]], [[Alzheimer's disease]]
+[[Mitochondria]], [[Insulin resistance]], [[Healthspan]], [[Glycation]], [[Vitamin D]], [[Melatonin]], [[Sauna]], [[Dementia]], [[Circadian rhythm]], [[Nitrate]], [[Hormone replacement therapy]], [[Erectile dysfunction]], [[Oral microbiome]], [[Sugar]], [[Endothelium]]

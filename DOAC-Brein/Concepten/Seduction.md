@@ -39,4 +39,4 @@ afleveringen: 2
 - **Vrouw aanspreken in het echt**: Maak oogcontact vooraf en wacht tot ze je gezien heeft → Loop langzaam op haar af, handen zichtbaar, warm gezicht → Houd afstand en raak haar niet aan → Open met een eerlijke, kwetsbare of onverwachte zin → Luister naar haar reactie (warm/koud) en pas bij — [[0379 - The Dating Doctor Start Dating Like It's Your Job!, Dating Apps Are Impac]] `1:06:45`
 
 ## Verwant
-[[Vulnerability]], [[Rejection]], [[Acceptance]], [[Strategic thinking]], [[Deep observation]], [[Gratitude]], [[Dating]], [[Empathy]], [[Power]], [[Self-control]], [[Attachment style]], [[Mastery]], [[Deception]], [[Meditation]], [[Human nature]]
+[[Vulnerability]], [[Acceptance]], [[Rejection]], [[Attachment style]], [[Impression management]], [[Creativity]], [[Depression]], [[Neuroplasticity]], [[Gratitude]], [[Self-control]], [[Deep observation]], [[Meditation]], [[Life's task]], [[Dating]], [[Human nature]]

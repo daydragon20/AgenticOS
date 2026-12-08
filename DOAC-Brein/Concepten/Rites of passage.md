@@ -15,4 +15,4 @@ afleveringen: 1
 - Coach Michael Trada liet verwarde jonge mannen in de natuur samen vuur maken, voedsel zoeken en vaardigheden voor de gemeenschap gebruiken, en zag hen telkens helen; dat is wat we evolutionair doen. — [[0418 - Dr. Martha Beck (Oprah's Life Coach) I Nearly Died, So I Stopped Lying! W]] `59:22`
 
 ## Verwant
-[[Nature]], [[Near-death experience]], [[Forgiveness]], [[Social media]], [[One degree turns]], [[Amygdala]], [[Suicide]], [[Communication]], [[Sensory imagination]], [[Anxiety spiral]], [[True nature]], [[Trauma]], [[Relationship]], [[Anxiety]], [[Consciousness]]
+[[Awakening]], [[Quitting]], [[Creativity]], [[Purpose]], [[Expressive writing]], [[Trauma]], [[Career]], [[Relationship]], [[Forgiveness]], [[Ubuntu]], [[Socialization]], [[Amygdala]], [[Nature]], [[Near-death experience]], [[Negativity bias]]

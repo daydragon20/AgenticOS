@@ -18,4 +18,4 @@ afleveringen: 1
 - Dierstudies tonen dat GLP-1-middelen alcoholgebruik ± 60% verlagen (Elizabeth Jerlhag), en heroïne/fentanyl ± 50% (Patricia Grigson) en cocaïne ± 50% (Greg Stanwood). Kleine menselijke studies: minder roken (met nicotinepleister) en minder alcohol (alleen bij zware drinkers). Mechanisme onbekend; de middelen lijken selectief. ⚠️ — [[0346 - Ozempic Expert Ozempic Increases This Disease By A Factor Of 9! They're L]] `2:05:54`
 
 ## Verwant
-[[Gut health]], [[Comfort eating]], [[Addiction]], [[Adverse childhood experiences]], [[Yo-yo dieting]], [[Diet culture]], [[Longevity]], [[Pancreatitis]], [[Muscle mass]], [[Unknown unknowns]], [[Addiction transfer]], [[Stigma]], [[Trauma]], [[Exercise]], [[Public health policy]]
+[[Sarcopenia]], [[Addiction transfer]], [[Trauma]], [[Muscle mass]], [[Adverse childhood experiences]], [[Bariatric surgery]], [[Suicide risk]], [[Obesity]], [[Diet culture]], [[Ultra-processed food]], [[Pancreatitis]], [[Longevity]], [[Obesogenic environment]], [[Nutrition]], [[Type 2 diabetes]]

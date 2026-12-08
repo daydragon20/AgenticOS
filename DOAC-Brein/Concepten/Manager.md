@@ -31,4 +31,4 @@ afleveringen: 1
 - **Wekelijkse check-in**: Plan elke week 10-15 minuten eenopeen per teamlid. → Vraag wat je vorige week liefhad en haatte. → Vraag naar de prioriteiten van deze week. → Vraag hoe je kunt helpen en luister zonder feedback te geven. — [[0140 - How To Find Ultimate Fulfilment At Work Marcus Buckingham]] `40:11`
 
 ## Verwant
-[[Weakness]], [[Person-job fit]], [[Strengths]], [[Teams]], [[Red threads]], [[Peter principle]], [[Employee engagement]], [[Active listening]], [[Meditation]], [[Theory X and Y]], [[Check-in]], [[Relationship]], [[Feedback]], [[Flow]], [[Burnout]]
+[[Stammering]], [[Marketing & sales]], [[Ouderschap & opvoeding]], [[Relationship]], [[Carrière & werk]], [[Psychometrics]], [[Meditation]], [[Promotion]], [[Check-in]], [[Communicatie & invloed]], [[Red threads]], [[Person-job fit]], [[Growth mindset]], [[Strengths]], [[Love at work]]

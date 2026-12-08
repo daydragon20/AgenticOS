@@ -23,4 +23,4 @@ afleveringen: 2
 - Gaming is het enige entertainmentmedium dat niet is ingestort bij technologische overgangen; het groeit met elke golf omdat spelers hun oude spellen blijven spelen. Gebruikersgegenereerde content is de volgende stap, en Roblox leert kinderen bedrijf en code. — [[0479 - World's No.1 Investing Expert The Big Shift Is Coming And This Investment]] `56:16`
 
 ## Verwant
-[[Authenticity]], [[Hypernovelty]], [[Moat]], [[Containment]], [[AGI]], [[Collective action problem]], [[Universal basic income]], [[Prototyping]], [[Singularity]], [[Job displacement]], [[Emergence]], [[Meaning]], [[Autonomous weapons]], [[Complex systems]], [[Creation vs consumption]]
+[[Hypernovelty]], [[Complex systems]], [[Job displacement]], [[Moat]], [[Lifelong learning]], [[Meaning]], [[Misalignment]], [[Singularity]], [[Prototyping]], [[Autonomous weapons]], [[High agency]], [[Authenticity]], [[Universal basic income]], [[One-on-one tutoring]], [[Emergence]]

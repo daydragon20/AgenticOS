@@ -78,4 +78,4 @@ afleveringen: 20
 - Zijn doel voor de komende zeven jaar (Paramount-deal) is het grootste vechtsportmerk te bouwen op een niveau dat niet te kopiëren is; wie zegt dat iets niet kan, geeft hem brandstof. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `1:21:58`
 
 ## Verwant
-[[Resilience]], [[Parenting]], [[Leadership]], [[Happiness]], [[Communication]], [[Relationships]], [[Social media]], [[Grief]], [[Authenticity]], [[Work-life balance]], [[Gratitude]], [[Identity]], [[Imposter syndrome]], [[Creativity]], [[Entrepreneurship]]
+[[Resilience]], [[Parenting]], [[Leadership]], [[Happiness]], [[Communication]], [[Relationships]], [[Grief]], [[Social media]], [[Authenticity]], [[Work-life balance]], [[Gratitude]], [[Identity]], [[Imposter syndrome]], [[Creativity]], [[Entrepreneurship]]

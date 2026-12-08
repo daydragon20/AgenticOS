@@ -16,4 +16,4 @@ afleveringen: 1
 - Bij ongeveer 1 op 10 mensen die bariatrische chirurgie ondergaan ontstaat een andere verslaving (alcohol, gokken, shoppen) omdat de behoefte aan troost zich verplaatst. ⚠️ — [[0346 - Ozempic Expert Ozempic Increases This Disease By A Factor Of 9! They're L]] `44:53`
 
 ## Verwant
-[[Gut health]], [[Comfort eating]], [[Addiction]], [[Adverse childhood experiences]], [[Yo-yo dieting]], [[Diet culture]], [[Longevity]], [[Pancreatitis]], [[Muscle mass]], [[Unknown unknowns]], [[Stigma]], [[Trauma]], [[Exercise]], [[Public health policy]], [[Thyroid cancer]]
+[[Sarcopenia]], [[Reward system]], [[Trauma]], [[Muscle mass]], [[Adverse childhood experiences]], [[Bariatric surgery]], [[Suicide risk]], [[Obesity]], [[Diet culture]], [[Ultra-processed food]], [[Pancreatitis]], [[Longevity]], [[Obesogenic environment]], [[Nutrition]], [[Type 2 diabetes]]

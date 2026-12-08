@@ -16,4 +16,4 @@ afleveringen: 2
 - De 'ick' is een recente, door sociale media aangejaagde trend. Online dating geeft weinig sensorische informatie, waardoor mensen obsessief focussen op irrelevante details zoals dozen op een kast. Datingapps zijn 'introductie-apps' en geen echte dates. — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `28:24`
 
 ## Verwant
-[[Conflict resolution]], [[Attachment style]], [[Dopamine]], [[Mindset]], [[Slow burn]], [[Optimal stopping]], [[Authenticity]], [[Gratitude]], [[Post-date eight]], [[Flooding]], [[Digital body language]], [[Deactivating strategies]], [[Vulnerability]], [[Dating apps]], [[Storytelling]]
+[[Attachment style]], [[Dopamine]], [[Conflict resolution]], [[Hedonic adaptation]], [[Alcohol]], [[Storytelling]], [[Vulnerability]], [[Dating like a scientist]], [[Dating apps]], [[Pet peeve vs deal breaker]], [[Gratitude]], [[Maximizer]], [[Decide, don't slide]], [[Protest behavior]], [[Authenticity]]

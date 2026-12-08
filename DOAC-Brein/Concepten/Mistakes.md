@@ -14,4 +14,4 @@ afleveringen: 1
 - Succesvolle mensen maken meer fouten dan anderen, omdat ze zichzelf constant uitdagen; de podcast moet laten zien dat ook toppers falen, niet dat jij faalt vergeleken met hen. — [[0060 - Lessons From 50 Of The Worlds Greatest Minds with Jake Humphrey]] `03:37`
 
 ## Verwant
-[[Mindset]], [[Hindsight bias]], [[Authenticity]], [[Assertiveness]], [[Mental health]], [[Focus]], [[Prioritization]], [[Consistency]], [[Journey vs destination]], [[Social influence]], [[Procrastination]], [[Social comparison]], [[Empathy]], [[Relationships]], [[Gender]]
+[[Hedonic adaptation]], [[Social influence]], [[Purpose]], [[Hustle culture]], [[Probabilistic thinking]], [[Journey vs destination]], [[Networking]], [[Procrastination]], [[Emotional regulation]], [[Childhood trauma]], [[Reputation]], [[Authenticity]], [[Culture]], [[Mindfulness]], [[Leadership]]

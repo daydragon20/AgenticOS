@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 27
+afleveringen: 28
 ---
 # Marketing
 
-*Komt voor in 27 aflevering(en).*
+*Komt voor in 28 aflevering(en).*
 
 ## Hoe gasten het zien
 - Twee toetsen: kan een ander bedrijf dit ook doen, en levert een pond hier 10x meer op dan bij een concurrent. — [[0157 - Brewdog Founder The Untold Story Of One Britain’s Fastest Growing Compani]]
@@ -102,6 +102,7 @@ afleveringen: 27
 - Leads binnen 60 seconden bellen kan conversie 4-5x verhogen volgens research die Hormozi noemt; een restauratiebedrijf converteerde 55% van de leads met een tante van $60.000 per jaar die alleen leads belt (2-3 per dag). ⚠️ — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]] `2:00:41`
 - De mentor van Hormozi testte flyers met 5.000 stuks en daarna 5.000 per dag (ongeveer 150.000 per 30 dagen) tegenover Hormozi's 300; kleine bedrijven verwarren laag volume met volatiliteit. Zijn team maakt 450 contentstukken per week. — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]] `2:18:12`
 - Op YouTube zagen ze dat video's met proof, promise, plan het best deden, daarna kwamen picture en pain erbij; je kunt meerdere vakjes afvinken met één zin. Dat is het verschil tussen een video met 10.000 en een miljoen views. — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]] `2:42:29`
+- Een video sales letter verhoogt omzet 20-40%: belofte, pijn, bewijs, plan, bezwaren, call to action; een toegangs-keyword laat zien wie keek. — [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]] `01:50:57`
 - Een bedrijf gaf 350.000 dollar uit om 11 virtuele assistenten (11.000 dollar per maand) te vervangen door AI, terwijl dat proces niet de beperkende factor was: ze misten vraag. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `03:33`
 - Start geen AI-bedrijf en adverteer niet als AI-bedrijf: gebruik AI in je bedrijf en adverteer de oplossing en uitkomst waar je klant om geeft; veel mensen zijn bang voor AI. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `04:37`
 - Twee bedrijven met even veel nieuwe klanten per jaar: A houdt klanten, B verliest ze. Beide tonen op papier 3 miljoen, maar B moet in jaar vier 600 klanten werven en krijgt hogere acquisitiekosten. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `15:25`
@@ -122,4 +123,4 @@ afleveringen: 27
 - **Klantenproces voor het werven van personeel**: Applicatie-leadgen (sollicitatietekst) → Nurture (snel plannen, case studies, VSL van 13 minuten) → Interview als verkoop (interviewscript en role play) → Onboarding (30-60-90 plan) → Retentie en groei (loopbaanpad, vraag 'wat zou je hier voor altijd houden') — [[0599 - Why Are You Still Letting Fear Control Your Future]] `1:34:24`
 
 ## Verwant
-[[Leadership]], [[Resilience]], [[Mental health]], [[Entrepreneurship]], [[Parenting]], [[Happiness]], [[Authenticity]], [[Product-market fit]], [[Work-life balance]], [[Anxiety]], [[Hiring]], [[Storytelling]], [[Communication]], [[Trauma]], [[Loneliness]]
+[[Leadership]], [[Resilience]], [[Entrepreneurship]], [[Parenting]], [[Mental health]], [[Authenticity]], [[Happiness]], [[Work-life balance]], [[Hiring]], [[Product-market fit]], [[Anxiety]], [[Communication]], [[Storytelling]], [[Trauma]], [[Loneliness]]

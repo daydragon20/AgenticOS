@@ -13,4 +13,4 @@ afleveringen: 1
 - Stress geeft eerst adem inhouden en dan te veel ademen (email-apneu of partial attention syndrome); NIH-studies koppelen dit aan hoge bloeddruk en metabole problemen. — [[0279 - The Breathing Expert Breathing Through Your Mouth Can Cause ADHD, Diabete]] `1:04:48`
 
 ## Verwant
-[[Heart rate variability]], [[Diabetes]], [[Sympathetic nervous system]], [[Diaphragm]], [[Sleep]], [[Parasympathetic nervous system]], [[Lung capacity]], [[Longevity]], [[ADHD]], [[Industrial food]], [[Cognitive performance]], [[Hyperventilation]], [[Carbon dioxide]], [[BOLT score]], [[Vagus nerve]]
+[[Breathwork]], [[Autoimmune disease]], [[Diaphragm]], [[Asthma]], [[Cognitive performance]], [[CO2 tolerance]], [[Industrial food]], [[Sympathetic nervous system]], [[Diaphragmatic breathing]], [[ADHD]], [[Nasal breathing]], [[Mouth breathing]], [[Carbon dioxide]], [[BOLT score]], [[Longevity]]

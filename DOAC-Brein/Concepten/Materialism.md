@@ -37,4 +37,4 @@ afleveringen: 5
 - **Vriendengesprek tegen junkwaarden**: Spreek met een kleine groep vrienden af om elke paar weken te praten. → Deel elk de momenten waarop je verleid werd door status, kopen of bevestiging. → Vraag hoe lang de kick duurde en wat het je kostte (bijvoorbeeld: je schreef niet). → Benoem wat je echt betekenis geeft, zoals flow in je werk. — [[0082 - Johann Hari - Everything You Think You Know About Meaning & Happiness Is]] `32:06`
 
 ## Verwant
-[[Social media]], [[Loneliness]], [[Gratitude]], [[Purpose]], [[Therapy]], [[Childhood trauma]], [[Anxiety]], [[Depression]], [[Authenticity]], [[People pleasing]], [[Relationships]], [[Parenting]], [[Resilience]], [[Quality of relationships]], [[Hard work]]
+[[Social media]], [[Loneliness]], [[Gratitude]], [[Purpose]], [[Depression]], [[Childhood trauma]], [[Anxiety]], [[Therapy]], [[Authenticity]], [[People pleasing]], [[Relationships]], [[Parenting]], [[Resilience]], [[Belief]], [[Fear of commitment]]

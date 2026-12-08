@@ -19,4 +19,4 @@ afleveringen: 3
 - Priestley's tegenargument: bijna alle banengroei komt van ondernemers (een bedrijf als Gymshark); 1% van de belastingbetalers draagt 30% bij, dus je hebt maar een kleine groep nodig die iets waardevols bouwt. Voor het grootste deel is ondernemen geen route voor iedereen; 90% van de bedrijven faalt. ⚠️ — [[0453 - EMERGENCY DEBATE They Lied About The Economy Recovering! Is A Financial A]] `1:21:20`
 
 ## Verwant
-[[Mental health]], [[Relationships]], [[Entrepreneurship]], [[Happiness]], [[Mindset]], [[Hindsight bias]], [[Authenticity]], [[Assertiveness]], [[Focus]], [[Prioritization]], [[Consistency]], [[Journey vs destination]], [[Social influence]], [[Procrastination]], [[Social comparison]]
+[[Entrepreneurship]], [[Happiness]], [[Relationships]], [[Mental health]], [[Hedonic adaptation]], [[Social influence]], [[Purpose]], [[Hustle culture]], [[Probabilistic thinking]], [[Journey vs destination]], [[Networking]], [[Procrastination]], [[Emotional regulation]], [[Childhood trauma]], [[Reputation]]

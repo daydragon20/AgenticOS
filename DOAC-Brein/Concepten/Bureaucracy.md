@@ -18,4 +18,4 @@ afleveringen: 3
 - Wetten (bureaucratie) beschermen mensen; ze moeten soms worden vereenvoudigd maar pushback van bureaucratie kan je ook scherper maken. — [[0603 - Pete Buttigieg Saving the American Dream Before Time Runs Out]] `35:37`
 
 ## Verwant
-[[Democracy]], [[Social media]], [[Accountability]], [[Artificial intelligence]], [[Decision making]], [[Leadership]], [[Strength]], [[Human connection]], [[Polarization]], [[Divide and rule]], [[Algorithm]], [[Meditation]], [[Consciousness]], [[Echo chamber]], [[Automation]]
+[[Democracy]], [[Social media]], [[Accountability]], [[Artificial intelligence]], [[Leadership]], [[Decision making]], [[Anger]], [[Disgust]], [[Echo chamber]], [[Lifelong learning]], [[Strength]], [[Trust]], [[Meditation]], [[Simulation theory]], [[Automation]]

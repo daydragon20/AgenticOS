@@ -14,4 +14,4 @@ afleveringen: 2
 - Gearrangeerde huwelijken duren gemiddeld langer en geven beide partners hogere tevredenheid, mogelijk omdat een groep naasten gedrag ziet dat jij als verliefde niet ziet. Brunson merkt wel op dat veel van die huwelijken niet vrijwillig zijn. ⚠️ — [[0321 - Paul Brunson The 7030 Body Shape Is Scientifically The Most Sexy, The ONE]] `10:21`
 
 ## Verwant
-[[Intergenerational trauma]], [[Conflict resolution]], [[Attachment style]], [[Values]], [[Contempt]], [[Priorities]], [[Gratitude]], [[Addiction]], [[Equity sharing]], [[Sleep]], [[Self-worth]], [[Role models]], [[Risk]], [[Forgiveness]], [[Relationships]]
+[[Attachment style]], [[Contempt]], [[Intergenerational trauma]], [[Values]], [[Conflict resolution]], [[Psychedelics]], [[Equity sharing]], [[Breathwork]], [[Anger]], [[Psychonautics]], [[Friendship]], [[Purpose]], [[Priorities]], [[Networking]], [[Trust]]

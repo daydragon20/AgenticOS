@@ -20,4 +20,4 @@ afleveringen: 1
 - Vertrek uit je eigen bedrijf is voor veel oprichters een donker geheim van ego en schaamte; je hele identiteit verdwijnt. Holly had twee tot drie jaar waarin ze nauwelijks uit bed kwam en niet naar evenementen kon. — [[0092 - NotOnTheHighStreet.com Founder Rapid Success Lead To My Darkest Days Holl]] `59:27`
 
 ## Verwant
-[[Female founders]], [[Gratitude]], [[Persistence]], [[Authenticity]], [[Dyslexia]], [[Optimism]], [[Brand heart]], [[Therapy]], [[Founder burnout]], [[Naivety]], [[Venture capital]], [[Curation]], [[Identity]], [[Mortality awareness]], [[Patience]]
+[[Social support]], [[Creativity]], [[Purpose]], [[Gratitude]], [[Dyslexia]], [[Business plan]], [[Authenticity]], [[Leadership]], [[Service]], [[Finite vs infinite game]], [[Brand heart]], [[Founder burnout]], [[Work-life balance]], [[Hiring]], [[Venture capital]]

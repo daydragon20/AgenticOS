@@ -15,4 +15,4 @@ afleveringen: 1
 - In 2017 viel een grote ronde (ongeveer 600-700 miljoen) drie dagen voor sluiting weg bij de investeerder, volgens hem door Uber/WeWork-gerelateerde redenen. Hij was tien minuten boos en stelde daarna het team op voor 25 investeerdersgesprekken wereldwijd en haalde de ronde met onder meer Fidelity en T. Rowe Price. — [[0088 - Deliveroo Founder - From £0 to £5 Billion Will Shu]] `50:37`
 
 ## Verwant
-[[Ambitie]], [[Schaal en cultuur]], [[Focus]], [[Emotionele connectie met eten]], [[Dogfooding]], [[Geld en geluk]], [[Identiteit en werk]], [[Relaties]], [[Angst en stress]], [[Product-market fit]], [[Timing]], [[Marktpenetratie]], [[Bootstrapping]], [[Gig economy]], [[Eenzaamheid]]
+[[Rider welzijn]], [[Identiteit en werk]], [[Beursgang]], [[Ontslag]], [[Onzekerheid]], [[Ambitie]], [[Geld en geluk]], [[Concurrentie]], [[Rust nemen]], [[Marketing]], [[Emotieregulatie]], [[Dogfooding]], [[Relaties]], [[Verantwoordelijkheid]], [[Hiring]]

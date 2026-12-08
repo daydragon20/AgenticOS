@@ -18,4 +18,4 @@ afleveringen: 2
 - Meisjes rijpen sneller: hun prefrontale cortex zou 18 maanden voorlopen op die van jongens; Richard Reeves stelt voor om jongens een jaar later te laten starten (red-shirting). In het VK zou 70% van de meisjes klaar zijn voor school op vijfjarige leeftijd, minder jongens. ⚠️ — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `13:00`
 
 ## Verwant
-[[Dating]], [[Mental health]], [[Relationships]], [[Online dating]], [[Social skills]], [[Social media]], [[Kindness]], [[Inequality]], [[Parenting]], [[Generation Z]], [[Masculinity]], [[Loneliness]], [[Politics]], [[Attraction]], [[U-curve of happiness]]
+[[Generation Z]], [[Depression]], [[Social skills]], [[Loneliness]], [[Dating]], [[U-curve of happiness]], [[Parenting]], [[Self-compassion]], [[Social media]], [[Masculinity]], [[Inequality]], [[Politics]], [[Online dating]], [[Relationships]], [[Kindness]]

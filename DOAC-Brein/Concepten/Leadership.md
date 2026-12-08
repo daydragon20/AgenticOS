@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 99
+afleveringen: 103
 ---
 # Leadership
 
-*Komt voor in 99 aflevering(en).*
+*Komt voor in 103 aflevering(en).*
 
 ## Hoe gasten het zien
 - Een CEO neemt moeilijke korte-termijnbeslissingen om bedrijf en mensen te beschermen. — [[0002 - E2 Happiness, Meditation & Weird Wins]]
@@ -49,6 +49,8 @@ afleveringen: 99
 - Leiders belonen gedrag en initiatief in plaats van resultaat, en laten mensen zelf problemen oplossen. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]]
 - Musks stijl: topmensen aantrekken, mijlpalen zetten en alleen ingrijpen als die gemist worden. — [[0479 - World's No.1 Investing Expert The Big Shift Is Coming And This Investment]]
 - Leiderschap als het scheppen van omstandigheden waarin succes onvermijdelijk wordt, geen command and control. — [[0496 - Gavin Newsom, The Next President Of The US America's At Breaking Point &]]
+- Leidinggeven via werven, snel ontslaan en een cultuur van integriteit. — [[0504 - Mohnish Pabrai (Billionaire Investor) The $100 Investment Hack That's Dis]]
+- Leiden begint met jezelf in de ochtend aanzetten en daarna de ander begrijpen; het doel moet zo helder zijn als de zon zodat mensen er vanzelf naartoe gaan. — [[0521 - Jürgen Klopp Would You Go Back To Manage LFC... The Real Reason I Fell In]]
 - Bruno behandelt iedereen gelijk met hetzelfde eindresultaat, maar communiceert verschillend; hoge eisen komen voort uit geloof in de ander. — [[0583 - Bruno Fernandes Roy Keane Twisted My Words. They Offered Me £200M, I Said]]
 - Narcisten lijken eerst leiderschapsmateriaal maar presteren op termijn slecht; psychopathische managers stressen teams. — [[0613 - Can You Spot A Psychopath In 5 Seconds The Science Of Dark Personalities]]
 - Macht komt uit invloed, niet uit controle; leid van onderop en geef talent feedback en ruimte. — [[0619 - Adam Neumann The Real Story Behind WeWork and a $4 Billion Cab Ride]]
@@ -192,6 +194,12 @@ afleveringen: 99
 - **Laat je team experimenteren en leer ze wat je weet.** — De schoolbus-test: blijft het bedrijf bestaan zonder jou? — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `2:01:32`
 - **Geef frontlijnmedewerkers eigenaarschap en beslissingsruimte.** — Ownership versterkt service en betrokkenheid. — [[0496 - Gavin Newsom, The Next President Of The US America's At Breaking Point &]] `21:01`
 - **Gebruik mentors die je eerlijk zeggen wat je moet veranderen.** — Zij zagen wat hij zelf niet zag. — [[0496 - Gavin Newsom, The Next President Of The US America's At Breaking Point &]] `43:57`
+- **Neem op het werk je professionele, genuine zelf mee en niet je ongefilterde zelf.** — Teams presteren door focus op het collectief; 'authentiek' wordt vaak 'ik, ik, ik'. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `40:27`
+- **Houd persoonlijke zaken en drama van het werk.** — Je neemt tijd en energie van anderen en schaadt de teamcultuur. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `2:04:44`
+- **Leid eerst jezelf: trap jezelf 's ochtends op gang voor je anderen leidt.** — Leiderschap begint bij zelfleiding. — [[0521 - Jürgen Klopp Would You Go Back To Manage LFC... The Real Reason I Fell In]] `13:29`
+- **Ga in gesprek met mensen en leer hun achtergrond kennen.** — Zonder te vragen ontdek je niet waarom iemand slecht presteert. — [[0521 - Jürgen Klopp Would You Go Back To Manage LFC... The Real Reason I Fell In]] `13:59`
+- **Voer privégesprekken met mensen die niet functioneren.** — Meestal zit het probleem buiten het werk. — [[0521 - Jürgen Klopp Would You Go Back To Manage LFC... The Real Reason I Fell In]] `16:38`
+- **Maak anderen deel van beslissingen en luister naar tegenspraak voordat je beslist.** — Je eigen mening ken je al; je hebt anderen nodig voor een beter beeld. — [[0521 - Jürgen Klopp Would You Go Back To Manage LFC... The Real Reason I Fell In]] `1:44:22`
 - **Behandel iedereen gelijk, maar spreek ze aan op een manier die bij hen past.** — Zo ben je niet bang voor sommigen en schreeuw je niet alleen naar de jongere. — [[0583 - Bruno Fernandes Roy Keane Twisted My Words. They Offered Me £200M, I Said]] `38:05`
 - **Geef lof en maak duidelijk dat je meer verwacht.** — Hij heeft die lof nodig om naar het volgende niveau te gaan (zoals zijn vader deed). — [[0583 - Bruno Fernandes Roy Keane Twisted My Words. They Offered Me £200M, I Said]] `39:08`
 - **Geef je team principes en vaste regels en laat ze in het moment zelf beslissen.** — De manager kan niet in het hoofd van de speler zitten; 90 minuten verlopen anders dan gepland. — [[0583 - Bruno Fernandes Roy Keane Twisted My Words. They Offered Me £200M, I Said]] `45:51`
@@ -588,6 +596,20 @@ afleveringen: 99
 - In 2004 begon hij als burgemeester spontaan te trouwen met koppels van hetzelfde geslacht nadat hij Bush hoorde pleiten voor een grondwetswijziging; zijn eigen partij was furieus en wilde dat hij stopte. — [[0496 - Gavin Newsom, The Next President Of The US America's At Breaking Point &]] `28:17`
 - Februari 2004 trouwden 4.036 koppels uit 46 staten en 8 landen in San Francisco ('winter of love'), nadat de rechter geen aanleiding zag voor een tijdelijk verbod. — [[0496 - Gavin Newsom, The Next President Of The US America's At Breaking Point &]] `30:52`
 - Leiderschap is 'klimaatcontrole': voorwaarden scheppen waarin succes onvermijdelijk is, niet command and control; hij vreest cronycapitalisme waarbij je de ring moet kussen. — [[0496 - Gavin Newsom, The Next President Of The US America's At Breaking Point &]] `1:23:57`
+- De beste in elk vak blijft de beste, maar zelfs CEO's gaan vervangen worden door AGI; wie nu medewerkers wegbezuinigt, denkt niet aan zijn eigen vervangbaarheid. — [[0499 - Ex-Google Exec (Mo Gawdat) on AI The Next 15 Years Will Be Hell Before We]] `21:50`
+- Bedrijfsleiders als Sundar Pichai en Demis Hassabis zijn volgens Gawdat goede mensen, maar zijn juridisch verplicht om aandeelhouderswaarde te dienen en dus AI te blijven versnellen; zo kan niemand vertragen. ⚠️ — [[0499 - Ex-Google Exec (Mo Gawdat) on AI The Next 15 Years Will Be Hell Before We]] `41:37`
+- Snel ontslaan is belangrijker dan langzaam aannemen: je doet de persoon een dienst, want hij kan elders uitblinken, en je helpt je team. — [[0504 - Mohnish Pabrai (Billionaire Investor) The $100 Investment Hack That's Dis]] `1:01:28`
+- Een verhoorder die oordeelt sluit mensen af. Een neutrale, luisterende houding zorgt dat mensen eerlijk zijn; in teams geldt hetzelfde: als mensen bang zijn voor je reactie, filteren ze slecht nieuws weg. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `44:31`
+- Presidenten hadden een steady kring, delegeerden aan mensen die meer wisten, werkten hard en studeerden tot laat; ze lieten geen emotionele chaos zien. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `1:03:39`
+- Wie in meetings vaak zonder waarde bijdraagt, krijgt een 'slechte bijdragescore' (Bartlett): mensen stoppen met luisteren nog voor de eerste woorden. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `1:28:29`
+- Persoonlijke zaken en drama horen niet bij het werk; wie steeds over zichzelf praat neemt van anderen. Een medewerker met slechte prestaties tast het team aan. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `2:04:12`
+- Zijn vader had hoge verwachtingen en zijn moeder koesterde onvoorwaardelijke zorg; de combinatie van zelfverzekerdheid en zorg vormde zijn karakter. Van zijn vader heeft hij de vaardigheid om publiek te spreken zonder zich druk te maken om wat mensen denken. — [[0521 - Jürgen Klopp Would You Go Back To Manage LFC... The Real Reason I Fell In]] `5:41`
+- Wat in het bedrijfsleven als 'consistent leiderschap' geldt, vindt Klopp onmogelijk: pak de persoon op waar hij nu staat, niet waar je wilt dat hij staat. ⚠️ — [[0521 - Jürgen Klopp Would You Go Back To Manage LFC... The Real Reason I Fell In]] `13:29`
+- De belangrijkste gesprekken zijn de privégesprekken; als een speler slecht traint, vraag je wat er speelt in plaats van aan te nemen dat hij zich niet inzet, want vaak zit er een probleem thuis. — [[0521 - Jürgen Klopp Would You Go Back To Manage LFC... The Real Reason I Fell In]] `16:38`
+- Het werk van een leider is het doel zo helder te maken als de zon, zodat mensen er vanzelf naartoe gaan; wat telt is wat mensen moeten horen, niet wat ze willen horen. — [[0521 - Jürgen Klopp Would You Go Back To Manage LFC... The Real Reason I Fell In]] `17:08`
+- Mainz-spelers antwoordden op de vertrouwensvraag van hun trainer eerlijk 'nee'; Klopp (toen speler) werd interim-trainer, won meteen en zei dat hij het team als beste ooit zag. Hij gaf de ploeg iets om in te geloven. — [[0521 - Jürgen Klopp Would You Go Back To Manage LFC... The Real Reason I Fell In]] `25:55`
+- Je lost de problemen van nu op, maar plan daarnaast midden- en langetermijn; clubs in crisis zitten vast in korte termijn omdat ze de volgende wedstrijd moeten winnen terwijl anderen verbeteren. — [[0521 - Jürgen Klopp Would You Go Back To Manage LFC... The Real Reason I Fell In]] `53:05`
+- Klopp sprak elke dag met veel mensen en nam zelf de eindbeslissing, maar had ruzie of discussie nodig om tot een beter beeld te komen; transfers zijn een proces van velen, niet van één genie. — [[0521 - Jürgen Klopp Would You Go Back To Manage LFC... The Real Reason I Fell In]] `1:41:16`
 - Een goede manager legt uit waarom je op de bank zit; zo leer je wat het proces is en blijft de sfeer goed. — [[0583 - Bruno Fernandes Roy Keane Twisted My Words. They Offered Me £200M, I Said]] `11:19`
 - Hij koos voor Manchester United terwijl de club in turbulentie zat: je kunt je eigen waarden en kwaliteit inbrengen en anderen beter maken. — [[0583 - Bruno Fernandes Roy Keane Twisted My Words. They Offered Me £200M, I Said]] `20:03`
 - Hij behandelt alle spelers hetzelfde: wat ze in de week geoefend hebben, eist hij van ze. Wel spreekt hij ze op verschillende manieren aan, met hetzelfde doel. Hij schreeuwt omdat hij in ze gelooft; stopt hij, dan gelooft hij niet meer. — [[0583 - Bruno Fernandes Roy Keane Twisted My Words. They Offered Me £200M, I Said]] `38:05`
@@ -639,4 +661,4 @@ afleveringen: 99
 - **Feedback aan talent**: Geef feedback onmiddellijk na de fout → Vraag ruimte voor feedback terug → Erken dat invloed verdiend is, geen controle — [[0619 - Adam Neumann The Real Story Behind WeWork and a $4 Billion Cab Ride]] `54:32`
 
 ## Verwant
-[[Resilience]], [[Parenting]], [[Relationships]], [[Work-life balance]], [[Entrepreneurship]], [[Communication]], [[Mental health]], [[Purpose]], [[Grief]], [[Authenticity]], [[Happiness]], [[Trauma]], [[Social media]], [[Hiring]], [[Career]]
+[[Resilience]], [[Parenting]], [[Relationships]], [[Communication]], [[Work-life balance]], [[Entrepreneurship]], [[Mental health]], [[Purpose]], [[Authenticity]], [[Happiness]], [[Grief]], [[Social media]], [[Trauma]], [[Hiring]], [[Career]]

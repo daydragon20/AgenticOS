@@ -3,10 +3,10 @@ type: thema
 ---
 # Geluk & welzijn
 
-132 afleveringen.
+137 afleveringen.
 
 ## Kernconcepten
-[[Resilience]], [[Gratitude]], [[Anxiety]], [[Social media]], [[Grief]], [[Loneliness]], [[Authenticity]], [[Purpose]], [[Happiness]], [[Hedonic adaptation]], [[Imposter syndrome]], [[Burnout]], [[Therapy]], [[Parenting]], [[Work-life balance]], [[Depression]], [[Identity]], [[Trauma]], [[Meditation]], [[Addiction]], [[Creativity]], [[Relationships]], [[Childhood trauma]], [[Fame]], [[Sleep]], [[Self-awareness]], [[Friendship]], [[Mental health]], [[Dopamine]], [[Stress]], [[Entrepreneurship]], [[Leadership]], [[Social comparison]], [[Comfort zone]], [[Meaning]], [[Vulnerability]], [[Boundaries]], [[Self-esteem]], [[Mentorship]], [[Self-compassion]]
+[[Resilience]], [[Gratitude]], [[Anxiety]], [[Social media]], [[Purpose]], [[Grief]], [[Authenticity]], [[Loneliness]], [[Happiness]], [[Imposter syndrome]], [[Hedonic adaptation]], [[Burnout]], [[Therapy]], [[Work-life balance]], [[Parenting]], [[Identity]], [[Meditation]], [[Depression]], [[Trauma]], [[Addiction]], [[Creativity]], [[Fame]], [[Relationships]], [[Self-awareness]], [[Childhood trauma]], [[Mental health]], [[Sleep]], [[Dopamine]], [[Social comparison]], [[Friendship]], [[Stress]], [[Entrepreneurship]], [[Leadership]], [[Comfort zone]], [[Meaning]], [[Vulnerability]], [[Boundaries]], [[Artificial intelligence]], [[Self-esteem]], [[Mentorship]]
 
 ## Afleveringen
 - [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]]
@@ -17,6 +17,11 @@ type: thema
 - [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]]
 - [[0599 - Why Are You Still Letting Fear Control Your Future]]
 - [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]]
+- [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]]
+- [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]]
+- [[0515 - Atheist vs Christian vs Spiritual Thinker The Paperclip Problem That Expo]]
+- [[0510 - Ray Dalio We’re Heading Into Very, Very Dark Times! America & The UK’s De]]
+- [[0506 - Former CIA Spies The CIA Tried To Ban This Story! We're Leaving The US by]]
 - [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]]
 - [[0482 - The Sex Expert (Esther Perel) The Relationship Crisis No One Talks About]]
 - [[0477 - Jimmy Fallon I Wasn’t Prepared For The Hate… It Was Brutal. I Was Starvin]]

@@ -27,4 +27,4 @@ afleveringen: 2
 - **Prenup bespreken**: Leg uit waarom het jou belangrijk is en wat je hebt opgebouwd → Neem de verantwoordelijkheid (niet 'mijn advocaat wil het') → Geef je partner ruimte om te leren en te reageren → Gebruik beide advocaten maar houd het doel (levenslang samen) voor ogen → Ga desnoods naar therapie als het stroef loopt — [[0394 - Ramit Sethi Never Split The Bill, It's A Red Flag & Renting Isn't Wasting]] `37:18`
 
 ## Verwant
-[[Conscious spending plan]], [[Compound interest]], [[Opportunity cost]], [[Index fund]], [[Target date fund]], [[Money psychology]], [[Cryptocurrency]], [[Emergency fund]], [[Status]], [[Automatisering]], [[Fees]], [[Rich life]], [[Scarcity of skills]], [[Buy vs rent]], [[Trader vs investor]]
+[[Opportunity cost]], [[Compound interest]], [[Target date fund]], [[Conscious spending plan]], [[Index fund]], [[Money psychology]], [[Automatisering]], [[Emergency fund]], [[Impulsiviteit]], [[Rich life]], [[Carrière & werk]], [[Trader vs investor]], [[Scarcity of skills]], [[Phantom costs]], [[Income growth]]

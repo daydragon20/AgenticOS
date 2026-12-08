@@ -14,4 +14,4 @@ afleveringen: 1
 - Door de statistiek wist hij dat overleven genoeg was; hij was de enige die erin geloofde en zijn aandeelhouders raadden aan er geen geld meer in te steken. Een moeilijke periode duurde van 2000 tot 2005. — [[0097 - Moonpig Founder How I Built A $150 Million Business WITHOUT Sacrifice Nic]] `18:09`
 
 ## Verwant
-[[Market research]], [[Personalization]], [[Retail]], [[Philanthropy]], [[Focus]], [[Investing]], [[Customer retention]], [[Humility]], [[Public speaking]], [[Customer acquisition cost]], [[Exit]], [[Identity]], [[Sales]], [[Entrepreneurship]], [[Communication]]
+[[Product focus]], [[Money and happiness]], [[Sales]], [[Creativity]], [[Hustle culture]], [[Career]], [[Persuasion]], [[Delegation]], [[Fear of failure]], [[Margin]], [[Leadership]], [[Hypothesis testing]], [[Investing]], [[Viral marketing]], [[Work-life balance]]

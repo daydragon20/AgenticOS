@@ -18,4 +18,4 @@ afleveringen: 1
 - Set en setting zijn bij psychedelica essentieel: de meeste deelnemers in zijn studie zeiden dat ze het zonder begeleiders niet hadden gekund; een model 'één pil en alleen thuis' is gevaarlijk. — [[0420 - The Body Trauma Expert Medicating Kids Can Harm Brain Development! Eye Mo]] `1:41:08`
 
 ## Verwant
-[[Strength training]], [[Psychodrama]], [[Mirror neuron]], [[ADHD]], [[Dorsolateral prefrontal cortex]], [[MDMA]], [[Somatic therapy]], [[Amygdala]], [[Body awareness]], [[Community]], [[Trauma]], [[Parenting]], [[Neurofeedback]], [[Medication]], [[Cognitive behavioral therapy]]
+[[Synchrony]], [[Dopamine]], [[Strength training]], [[Dorsolateral prefrontal cortex]], [[Neurofeedback]], [[Body awareness]], [[Trauma]], [[EMDR]], [[Attachment]], [[Creativiteit]], [[ADHD]], [[Insula]], [[Somatic therapy]], [[Psychodrama]], [[Loneliness]]

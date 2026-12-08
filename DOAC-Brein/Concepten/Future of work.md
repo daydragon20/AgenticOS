@@ -16,4 +16,4 @@ afleveringen: 1
 - Schmidt verwerpt de 'politiek van overvloed' en basisinkomen-gedachte: mensen gedragen zich niet zoals dat ideaal veronderstelt. Automatisering van juridisch werk geeft meer wetten en meer complexiteit, geen minder advocaten. ⚠️ — [[0403 - Ex Google CEO AI Is Creating Deadly Viruses! If We See This, We Must Turn]] `1:33:11`
 
 ## Verwant
-[[Biosecurity]], [[Product-market fit]], [[Social media]], [[Remote work]], [[Emergent behavior]], [[Universal basic income]], [[Scale]], [[Reinforcement learning from human feedback]], [[Education]], [[Healthcare]], [[Artificial intelligence]], [[70-20-10 rule]], [[Misinformation]], [[OKR]], [[Proliferation]]
+[[Fail fast]], [[Remote work]], [[Education]], [[Company culture]], [[Critical thinking]], [[Universal basic income]], [[Leadership]], [[Recommendation algorithm]], [[Warfare]], [[Intrapreneurship]], [[Reinforcement learning from human feedback]], [[Proliferation]], [[Biosecurity]], [[Cybersecurity]], [[Healthcare]]

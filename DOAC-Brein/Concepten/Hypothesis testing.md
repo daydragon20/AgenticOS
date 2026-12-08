@@ -30,4 +30,4 @@ afleveringen: 2
 - **Kanaal testen met een klein budget**: Stel een doel voor de kosten per klant (bv. 10 pond) → Bepaal met statistiek het minimale budget voor een significant resultaat (bv. 2.500 pond) → Voer de test uit en vergelijk de werkelijke kosten (bv. 20 pond) → Besluit of het kanaal de moeite waard is voor je opschaalt — [[0097 - Moonpig Founder How I Built A $150 Million Business WITHOUT Sacrifice Nic]] `06:48`
 
 ## Verwant
-[[Humility]], [[Public speaking]], [[Entrepreneurship]], [[Communication]], [[Intrinsic motivation]], [[Career]], [[Leadership]], [[Action]], [[Fixed mindset]], [[Learned behavior]], [[Psychological safety]], [[Mental health]], [[Skill acquisition]], [[Complacency]], [[Open-mindedness]]
+[[Career]], [[Leadership]], [[Public speaking]], [[Humility]], [[Communication]], [[Entrepreneurship]], [[Intrinsic motivation]], [[Hedonic adaptation]], [[Conformity]], [[Initiative]], [[Wisdom of the crowd]], [[Echo chamber]], [[Habit]], [[Personal brand]], [[Meaning]]

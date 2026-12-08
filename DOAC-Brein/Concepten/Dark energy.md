@@ -14,4 +14,4 @@ afleveringen: 1
 - De verwachte vertraging van de uitdijing blijkt een versnelling: Nobelprijs 1998; de term zat in Einsteins vergelijking maar hij verwierp hem. 'Donker' en 'energie' zijn slechte namen want ze verklaren niets. — [[0596 - Neil deGrasse Tyson Aliens, Simulation Theory and Black Holes]] `25:38`
 
 ## Verwant
-[[Scientific method]], [[Belief system]], [[Time dilation]], [[Pay it forward]], [[Meaning of life]], [[Scaling laws]], [[Dark matter]], [[Curiosity]], [[Space debris]], [[Multiverse]], [[Agnosticism]], [[Big Bang]], [[Black hole]], [[Cognitive bias]], [[Simulation hypothesis]]
+[[Time dilation]], [[Psychedelics]], [[Escape velocity]], [[Scientific method]], [[Kessler syndrome]], [[Dark matter]], [[Pay it forward]], [[Space debris]], [[Event horizon]], [[Cognitive bias]], [[Curiosity]], [[Belief system]], [[Exponential growth]], [[Scaling laws]], [[Extraterrestrial life]]

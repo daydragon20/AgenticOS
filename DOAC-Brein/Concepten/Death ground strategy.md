@@ -16,4 +16,4 @@ afleveringen: 1
 - Death ground strategy: wie geen terugweg houdt, heeft alle energie voor het doel. Een plan B maakt je half toegewijd. — [[0334 - The Manipulation Expert You're Being Manipulated!, Use Jealousy To Manipu]] `25:01`
 
 ## Verwant
-[[Sense of urgency]], [[Schadenfreude]], [[Frenemy]], [[Stoicism]], [[Mastery]], [[Emotional regulation]], [[Shadow self]], [[Strategy]], [[Mortality]], [[Plan B]], [[Reinvention]], [[Narcissism]], [[Self-awareness]], [[Emotional contagion]], [[Micro-expression]]
+[[Amor fati]], [[Sense of urgency]], [[Purpose]], [[Reinvention]], [[Frenemy]], [[Emotional contagion]], [[Emotional regulation]], [[Critical thinking]], [[Envy]], [[Micro-expression]], [[Body language]], [[Narcissism]], [[Confidence]], [[The sublime]], [[Mortality]]

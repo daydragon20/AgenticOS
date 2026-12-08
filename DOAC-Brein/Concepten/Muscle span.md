@@ -13,4 +13,4 @@ afleveringen: 1
 - Spier-lifespan: je wilt zo lang mogelijk kwalitatieve spier behouden; elke keer dat je de makkelijke weg kiest (lift, auto) is een volgende stap in voorspelbare achteruitgang. — [[0388 - The Anti-Obesity Doctor If You Don't Exercise, This Is What's Happening T]] `58:13`
 
 ## Verwant
-[[Mindset]], [[Standards]], [[Myosteatosis]], [[Anabolic resistance]], [[Self-worth]], [[Fertility]], [[Longevity]], [[Myokines]], [[Hypertrophy]], [[Parenting]], [[Body composition]], [[Skeletal muscle]], [[Burnout]], [[Ozempic]], [[Alzheimer's disease]]
+[[Resistance training]], [[Dopamine]], [[Skeletal muscle]], [[Sarcopenia]], [[Hormone replacement therapy]], [[Testosterone]], [[Myosteatosis]], [[Insulin resistance]], [[Protein]], [[GLP-1 agonists]], [[Hypertrophy]], [[Obesity]], [[Ozempic]], [[Longevity]], [[Parenting]]

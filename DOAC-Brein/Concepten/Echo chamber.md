@@ -33,4 +33,4 @@ afleveringen: 8
 - YouTube en Facebook tonen wat verontwaardiging oproept omdat dat klikken oplevert; resultaat zijn echo chambers, extremer wordend aanbod en het verlies van een gedeelde werkelijkheid. — [[0483 - Godfather of AI I Tried to Warn Them, But We’ve Already Lost Control! Geo]] `19:07`
 
 ## Verwant
-[[Social media]], [[Communication]], [[Parenting]], [[Confidence]], [[Failure]], [[Mental health]], [[Resilience]], [[Free speech]], [[Artificial intelligence]], [[Authenticity]], [[Human connection]], [[Anxiety]], [[Intrinsic motivation]], [[Growth mindset]], [[Grief]]
+[[Social media]], [[Communication]], [[Parenting]], [[Failure]], [[Confidence]], [[Mental health]], [[Resilience]], [[Free speech]], [[Artificial intelligence]], [[Fame]], [[Human connection]], [[Hedonic adaptation]], [[Purpose]], [[Self-confidence]], [[Growth mindset]]

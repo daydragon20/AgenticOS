@@ -19,4 +19,4 @@ afleveringen: 1
 - **Record and review**: Neem 5 minuten impromptu staand op video op → Laat het een dag liggen → Beluister alleen het geluid en noteer tempo, volume, tonaliteit, pauzes → Kijk zonder geluid en noteer tics en gedrag → Laat het transcriberen met vulwoorden en markeer ze met een rode stift → Kies een onderwerp per week in een 12-wekenplan — [[0449 - The Public Speaking Expert This Speaking Mistake Makes People Ignore You!]] `53:09`
 
 ## Verwant
-[[Pitch variety]], [[Rapport]], [[Pause]], [[Accent]], [[Small talk]], [[Storytelling]], [[Public speaking]], [[Mirroring]], [[Identity]], [[VAKS]], [[Rate of speech]], [[Neutral ears]], [[Volume]], [[Nervousness]], [[Communication skills]]
+[[Yes and technique]], [[Storytelling]], [[Filler words]], [[Small talk]], [[Volume]], [[Pause]], [[Record and review]], [[Tonality]], [[Proxemics]], [[Rate of speech]], [[Rapport]], [[Introversion]], [[Accent]], [[Vocal foundations]], [[Public speaking]]

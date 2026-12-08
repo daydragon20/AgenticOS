@@ -16,4 +16,4 @@ afleveringen: 1
 - Zijn crypto-allocatie zit rond 19,1% (limiet onder 20% als sector), verspreid over Bitcoin, USDC en aandelen van infrastructuurbedrijven zoals Circle en exchanges. Hij stelt dat je USDC kunt aanhouden voor 4,1% rente. ⚠️ — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `01:02:38`
 
 ## Verwant
-[[Frugality]], [[Authenticity]], [[Dyslexia]], [[Signal-to-noise ratio]], [[Prioritization]], [[Negotiation]], [[Debt]], [[Geopolitics]], [[Alternative assets]], [[Bitcoin]], [[Budgeting]], [[Longevity]], [[Risk]], [[Goal setting]], [[First impression]]
+[[Job displacement]], [[Technology policy]], [[Creativity]], [[Luck]], [[Mortgage]], [[Signal-to-noise ratio]], [[Team building]], [[Emotional regulation]], [[Negotiation]], [[Dyslexia]], [[Platform ecosystem]], [[Authenticity]], [[Leadership]], [[Prioritization]], [[Diversification]]

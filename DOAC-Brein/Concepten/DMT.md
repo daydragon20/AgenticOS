@@ -14,4 +14,4 @@ afleveringen: 1
 - Psychedelica zijn volgens Hancock een technologie om uit je eigen weg te gaan en andere lagen van de werkelijkheid te ervaren, zoals de microscoop bacteriën zichtbaar maakte. Mensen melden onafhankelijk dezelfde DMT-wezens, wat vragen oproept over de aard van de werkelijkheid en het bewustzijn. ⚠️ — [[0588 - Archaeology WARNING They Secretly Found Antarctica 300 Years Before Us -]] `1:21:22`
 
 ## Verwant
-[[Lost civilization]], [[Precession of the equinoxes]], [[Nationalism]], [[Outsider]], [[Science]], [[Ancient maps]], [[Consciousness]], [[Younger Dryas]], [[Mortality]], [[Ayahuasca]], [[Hubris]], [[Great Pyramid of Giza]], [[Existential risk]], [[Shamanism]], [[Marriage]]
+[[Ayahuasca]], [[Psychedelics]], [[Younger Dryas impact hypothesis]], [[Outsider]], [[Lost civilization]], [[Critical thinking]], [[Terra preta]], [[Marriage]], [[Precession of the equinoxes]], [[Flood myth]], [[Nationalism]], [[Grief]], [[Mortality]], [[Göbekli Tepe]], [[Existential risk]]

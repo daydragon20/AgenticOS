@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 6
+afleveringen: 7
 ---
 # Chronic inflammation
 
-*Komt voor in 6 aflevering(en).*
+*Komt voor in 7 aflevering(en).*
 
 ## Hoe gasten het zien
 - Ontsteking is normaal en nodig bij acute verwonding, maar chronisch geworden is het een brandend bosbrand dat samenhangt met autoimmuunziekten, diabetes type 2, kanker, hartziekte en angst/depressie. — [[0231 - The Food Doctor The 4 Foods You MUST Avoid If You Want To Be Healthy! - D]]
@@ -12,6 +12,7 @@ afleveringen: 6
 - Systemische ontsteking door o.a. overvolle vetcellen, die bijdraagt aan hartziekten, diabetes, Alzheimer en andere ziekten. — [[0320 - World's No. 1 Exercise Professor Our Comfortable Lives Are Causing Cancer]]
 - Laaggradige ontsteking en stollingsfactoren die volgens hem hartziekte aandrijven, onder meer bij chronische stress. — [[0370 - The Doctor That Got Banned For Speaking Out “We've Been Lied To About Med]]
 - Laaggradige, vaak onopgemerkte ontsteking in de mond die ontstekingsstoffen naar de rest van het lichaam stuurt. — [[0402 - The Functional Dentist New Research Linking Bleeding Gums & Cancer! If Yo]]
+- Ontsteking die blijft bestaan omdat de oorzaak (vaak in de darm) niet wordt aangepakt. — [[0501 - No.1 Herbal Medicine Expert This Over The Counter Drug Is Quietly Killing]]
 - Aanhoudende ontsteking die het vermogen van mitochondrien om energie te maken aantast en kankerrisico verhoogt. — [[0598 - Cancer Researcher The Overlooked Research Cancer Patients Should Know]]
 
 ## Advies
@@ -40,7 +41,10 @@ afleveringen: 6
 - Bloedend tandvlees is geen normaal verschijnsel maar een ontstekingssignaal; je zou ook niet accepteren dat je oog of voet dagelijks bloedt. — [[0402 - The Functional Dentist New Research Linking Bleeding Gums & Cancer! If Yo]] `27:02`
 - Een studie (parodontitis en bloeddruk) vond dat mensen met tandvleesziekte twee keer zoveel kans op een hartaanval en drie keer zoveel op een beroerte hadden. Bovendien daalt CRP (ontstekingsmarker) na behandeling van tandvleesziekte. — [[0402 - The Functional Dentist New Research Linking Bleeding Gums & Cancer! If Yo]] `31:41`
 - Stress verhoogt ontstekingsmarkers en droogt de mond uit. Samson meet het enzym MMP8 (afbraak van tandvleescollageen); een vrouw die net haar baby verloor had extreem hoge waarden terwijl haar tandvlees er gezond uitzag, en na zes maanden was dat weer normaal. — [[0402 - The Functional Dentist New Research Linking Bleeding Gums & Cancer! If Yo]] `52:22`
+- Ontsteking is een gezonde reactie en geen vijand: witte bloedcellen (neutrofielen, 'marines') ruimen op en gaan terug naar de kazerne. Pas als de rommel blijft binnenstromen wordt het chronische ontsteking die hulp nodig heeft. — [[0501 - No.1 Herbal Medicine Expert This Over The Counter Drug Is Quietly Killing]] `1:07:23`
+- De meeste chronische ontstekingen beginnen in de darm, omdat daar de meeste vreemde stof binnenkomt en het grootste deel van het immuunsysteem zit, millimeters van de darmwand. — [[0501 - No.1 Herbal Medicine Expert This Over The Counter Drug Is Quietly Killing]] `1:10:26`
+- Hart- en vaatziekten zijn volgens Mills een vorm van langdurige ontsteking, niet alleen vet, cholesterol en bloeddruk; dit wordt volgens hem steeds meer door cardiologen aanvaard. — [[0501 - No.1 Herbal Medicine Expert This Over The Counter Drug Is Quietly Killing]] `1:38:03`
 - Chronische stress verhoogt corticosteroiden, bloedsuiker en ontsteking; kortdurende woede is niet erg, maar chronische stress gecombineerd met slecht eten en weinig bewegen belast de mitochondrien. — [[0598 - Cancer Researcher The Overlooked Research Cancer Patients Should Know]] `40:46`
 
 ## Verwant
-[[Chronic stress]], [[Insulin resistance]], [[Ultra-processed food]], [[Sleep]], [[Sugar]], [[Microbiome]], [[Intermittent fasting]], [[Meditation]], [[Gut-brain axis]], [[Evolutionary mismatch]], [[Alcohol]], [[Breathwork]], [[GLP-1]], [[Social connection]], [[Cancer]]
+[[Insulin resistance]], [[Chronic stress]], [[Ultra-processed food]], [[Sleep]], [[Fasting]], [[Alcohol]], [[Breathwork]], [[Sugar]], [[Meditation]], [[Microbiome]], [[Gut-brain axis]], [[Evolutionary mismatch]], [[Intermittent fasting]], [[Social connection]], [[Gut microbiome]]

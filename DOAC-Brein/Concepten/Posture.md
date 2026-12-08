@@ -27,4 +27,4 @@ afleveringen: 4
 - **Laag-naar-hoog ademoefening (biomechanica)**: Leg je handen boven de bekkenbotten en adem diep in; de handen moeten zijwaarts naar buiten bewegen. → Meet eventueel je omtrek met een meetlint en werk op naar 1 tot 1,5 inch verschil. → Leg je vingers op je sleutelbeenderen en breng de adem vanuit de onderbuik omhoog; de vingers moeten uit elkaar bewegen terwijl de schouders omlaag blijven. → Leg je handen om je nek; er mag geen spanning zijn. Herhaal tot het soepel gaat. — [[0279 - The Breathing Expert Breathing Through Your Mouth Can Cause ADHD, Diabete]] `57:01`
 
 ## Verwant
-[[Sleep]], [[Relationships]], [[Alcohol]], [[Mental health]], [[Self-worth]], [[Empathy]], [[Social media]], [[Communication]], [[Exercise]], [[Creativity]], [[Loneliness]], [[Stress]], [[Heart rate variability]], [[Longevity]], [[Depression]]
+[[Alcohol]], [[Sleep]], [[Relationships]], [[Creativity]], [[Exercise]], [[Loneliness]], [[Self-worth]], [[Stress]], [[Social media]], [[Communication]], [[Empathy]], [[Mental health]], [[Depression]], [[Longevity]], [[Heart rate variability]]

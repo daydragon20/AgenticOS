@@ -18,4 +18,4 @@ afleveringen: 1
 - Bezos zou na 13:00 geen beslissingen meer nemen omdat de ruis dan te hoog is; hij sloeg het signaal in de ochtenduren. ⚠️ — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `11:24`
 
 ## Verwant
-[[Frugality]], [[Authenticity]], [[Dyslexia]], [[Prioritization]], [[Negotiation]], [[Debt]], [[Geopolitics]], [[Alternative assets]], [[Bitcoin]], [[Budgeting]], [[Longevity]], [[Risk]], [[Goal setting]], [[First impression]], [[Venture capital]]
+[[Job displacement]], [[Technology policy]], [[Creativity]], [[Luck]], [[Mortgage]], [[Team building]], [[Emotional regulation]], [[Negotiation]], [[Dyslexia]], [[Platform ecosystem]], [[Authenticity]], [[Leadership]], [[Prioritization]], [[Diversification]], [[Debt]]

@@ -3,10 +3,10 @@ type: thema
 ---
 # Trauma & rouw
 
-115 afleveringen.
+116 afleveringen.
 
 ## Kernconcepten
-[[Grief]], [[Resilience]], [[Trauma]], [[Therapy]], [[Parenting]], [[Authenticity]], [[Forgiveness]], [[Anxiety]], [[Depression]], [[Identity]], [[Purpose]], [[Childhood trauma]], [[Addiction]], [[Social media]], [[Loneliness]], [[Vulnerability]], [[Gratitude]], [[Boundaries]], [[Work-life balance]], [[Mental health]], [[People pleasing]], [[Imposter syndrome]], [[Happiness]], [[Emotional regulation]], [[Shame]], [[Self-awareness]], [[Empathy]], [[Masculinity]], [[Trust]], [[Fatherhood]], [[Acceptance]], [[Entrepreneurship]], [[Self-worth]], [[Meditation]], [[Alcohol]], [[Attachment style]], [[Marriage]], [[Mindfulness]], [[Sleep]], [[Creativity]]
+[[Grief]], [[Resilience]], [[Trauma]], [[Therapy]], [[Parenting]], [[Authenticity]], [[Forgiveness]], [[Anxiety]], [[Identity]], [[Depression]], [[Purpose]], [[Childhood trauma]], [[Addiction]], [[Social media]], [[Loneliness]], [[Vulnerability]], [[Gratitude]], [[Work-life balance]], [[Mental health]], [[Imposter syndrome]], [[Boundaries]], [[People pleasing]], [[Happiness]], [[Emotional regulation]], [[Shame]], [[Self-awareness]], [[Fatherhood]], [[Empathy]], [[Masculinity]], [[Trust]], [[Alcohol]], [[Acceptance]], [[Entrepreneurship]], [[Self-worth]], [[Meditation]], [[Attachment style]], [[Marriage]], [[Mindfulness]], [[Sleep]], [[Creativity]]
 
 ## Afleveringen
 - [[0635 - Financial Crash Expert Biggest Money Mistake You'll Make, Everyone Gets T]]
@@ -19,6 +19,7 @@ type: thema
 - [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]]
 - [[0588 - Archaeology WARNING They Secretly Found Antarctica 300 Years Before Us -]]
 - [[0586 - Christian Apologist The Truth About Christianity (And Why Atheism Is Fadi]]
+- [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]]
 - [[0496 - Gavin Newsom, The Next President Of The US America's At Breaking Point &]]
 - [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]]
 - [[0477 - Jimmy Fallon I Wasn’t Prepared For The Hate… It Was Brutal. I Was Starvin]]

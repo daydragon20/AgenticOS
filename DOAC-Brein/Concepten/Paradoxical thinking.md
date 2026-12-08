@@ -16,4 +16,4 @@ afleveringen: 1
 - We zijn allemaal tegenstrijdig; het verschil is dat sommigen het zien. Embrace van paradoxen (twee tegengestelde waarheden accepteren) is een feminiene kwaliteit en geeft meer informatie. Balans is altijd een contradictie van krachten. — [[0144 - Happiness Expert Returns Retrain Your Brain For Maximum Happiness Mo Gawd]] `1:16:09`
 
 ## Verwant
-[[Mindset]], [[Gratitude]], [[Safety]], [[Relationships]], [[Be-Learn-Do]], [[Observation]], [[Time]], [[Dating market]], [[Conditioning]], [[Compartment model]], [[Meditation]], [[Sacrifice]], [[Self-love]], [[Ego]], [[Equilibrium]]
+[[Observation]], [[Sacrifice]], [[Neuroplasticity]], [[Gratitude]], [[Attachment]], [[Compartment model]], [[Meditation]], [[Work-life balance]], [[Seasons of life]], [[Negativity bias]], [[Time]], [[Ego]], [[Feminine and masculine energy]], [[Grief]], [[Dating market]]

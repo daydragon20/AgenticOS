@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 25
+afleveringen: 28
 ---
 # Fatherhood
 
-*Komt voor in 25 aflevering(en).*
+*Komt voor in 28 aflevering(en).*
 
 ## Hoe gasten het zien
 - Hij herhaalde met zijn eerste zoon de fout van zijn vader (niet huilen) en doet het nu zachter met zijn tweede kind. — [[0105 - Patrice Evra Learning How To Cry Saved My Life]]
@@ -28,6 +28,9 @@ afleveringen: 25
 - Zijn wens voor kinderen kwam voort uit bijna doodgaan; relatie met eigen vader hersteld. — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]]
 - Zorg voor zijn neefje Raheem wekt de wens voor een eigen zoon en geeft een nieuw soort geluk. — [[0468 - Chris Eubank Jr I Was Paid $ For The Fight! The Night Before, My Dad Fina]]
 - Vaderschap is cultureel flexibel (facultatieve rol) en draait om het scaffolden van het kind naar de wereld. — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]]
+- Vaderschap als levensdoel sinds zijn achtste: succesvol zijn betekent vader worden. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]]
+- Hij werd vader op 24, voelde zich zeker en wil kindness en respect meegeven. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]]
+- Op 20 vader worden was voor hem het moment van volwassen worden. — [[0521 - Jürgen Klopp Would You Go Back To Manage LFC... The Real Reason I Fell In]]
 - Zijn gevoel dat hij zijn oudste zoon zonder toestemming in een publiek leven duwde, en hoe hij dat verwerkt. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]]
 - Vaderschap is volgens de gast flexibel en situatieafhankelijk; mannen stemmen hun investering af op cultuur en context en leren het door te doen. — [[0609 - Testosterone Expert The Truth About DAD BOD & Why Women Find Fathers More]]
 - Shawn voelt schuld dat hij zijn kinderen niet nog meer ziet en wil dichter bij ze staan. — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]]
@@ -53,6 +56,8 @@ afleveringen: 25
 - **Als vader: blijf betrokken bij je kinderen ook als de relatie met de moeder eindigt.** — Vaders doen ertoe voor hun kinderen op specifieke manieren, ook buiten het huwelijk. — [[0366 - The Gender Expert Men Are Emotionally Dependent On Women & We're Treating]] `1:12:08`
 - **Als je vader of een ander belangrijk persoon een aanname bij je oproept, check die door een eerlijk gesprek.** — Zijn aanname van ongeloof bleek onwaar; ze hebben zich herenigd. — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]] `1:46:40`
 - **Ga als vader die thuisblijft bewust leren de baby te spiegelen, te troosten en huid-op-huid te geven.** — Het komt volgens Komisar niet vanzelf bij mannen. — [[0446 - Child Attachment Expert Hidden Dangers Of Daycare, It Might Be Causing Fu]] `31:24`
+- **Scheid scherp wie je op werk bent en wie je thuis bent.** — Het beschermt tegen het opgaan in je werkidentiteit en maakt je aanwezig voor je gezin. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]] `53:47`
+- **Bereid een kind voor op je beroemdheid en leg uit waarom je soms nee zegt tegen foto's.** — Een kind kan een botsing zien tussen wat je zegt en doet, wat zijn beeld van je beïnvloedt. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]] `1:42:29`
 - **Leg een kind dat lijdt onder jouw keuzes niet uit dat het onzin is, maar erken het offer én benoem de voordelen.** — Zo adopteerde zijn zoon uiteindelijk de situatie; in een jaar tijd ging hij van 'absoluut ongelukkig' naar 'het is eigenlijk wel goed'. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `1:17:11`
 - **Pak zoveel mogelijk babyzorgmomenten, ook luiers verschonen.** — Meer bindingsmomenten leiden tot meer vertrouwen en kennis van je baby. — [[0609 - Testosterone Expert The Truth About DAD BOD & Why Women Find Fathers More]] `1:13:18`
 - **Wacht niet op het perfecte moment om kinderen te krijgen.** — Biologie wacht niet en ouderschap geeft een impuls om zaken op orde te krijgen; wel is een basis van veiligheid nodig. — [[0609 - Testosterone Expert The Truth About DAD BOD & Why Women Find Fathers More]] `28:33`
@@ -128,6 +133,10 @@ afleveringen: 25
 - Dochters met een veilige gehechtheid aan hun vader doen het beter in onderwijs en carrière, hebben betere mentale gezondheid, minder risicovolle seksuele relaties en stabielere relaties als volwassenen. — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `01:14:14`
 - Vaders zijn vanaf de geboorte cruciaal: menselijke baby's worden maanden te vroeg geboren (smalle bekkenopening door tweevoeterigheid en grote hersenen), en in de eerste maanden groeit de prefrontale cortex het snelst; die hangt af van sensorische input zoals aanraking en geur. — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `01:16:17`
 - Familierechtbanken in Groot-Brittannië werken met verouderde, culturele aannames dat een moeder primair is en houden zich niet aan het 50/50-uitgangspunt, aldus Machin; dat reflecteert een bredere culturele misvatting over vaders. ⚠️ — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `02:17:19`
+- Als kind van acht concludeerde hij dat succes betekent dat je vader wordt, omdat alle mannen die hij met 'sir' moest aanspreken vaders waren. Dat bleef zijn levensdoel. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `14:10`
+- Het overlijden van zijn vader (1992, vijf dagen in zijn eerste film) verankerde hem juist dieper. Hij besefte dat niemand meer zijn rug dekte, werd volwassener en zette zijn inzet op het spel. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `43:17`
+- Als vader worstelde hij met foto's: hij weigert fans altijd als hij bij zijn zoon is, maar dat botste met de kindness die hij Freddy wil leren, dus hij moest het uitleggen. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]] `1:41:59`
+- Vader worden op zijn twintigste maakte hem 'in één nacht volwassen' en gaf hem discipline: terwijl leeftijdgenoten feesten en op vakantie gingen speelde hij derde-divisievoetbal met twee bijbanen. — [[0521 - Jürgen Klopp Would You Go Back To Manage LFC... The Real Reason I Fell In]] `8:48`
 - Het was zwaar voor zijn oudste zoon: hij haatte de aandacht en wilde een normale jongen zijn, en Vance voelde zich schuldig dat hij hem zonder toestemming in dit leven duwde. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `1:14:38`
 - Aanpak voor zijn zoon: het offer niet ontkennen, maar contextualiseren en de voordelen benoemen; na ongeveer een jaar zei zijn zoon dat het eigenlijk wel goed is. Het schuldgevoel zette Vance aan tot bewuste keuzes (school, afgeschermde gemeenschap). — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `1:17:11`
 - Bij nieuwe vaders verliest de hersenschors grijze stof (ongeveer 1%), vooral in het mentalizing-netwerk en in visuele gebieden; dit past bij efficiëntere verwerking van sociale informatie en het lezen van gezichten van baby's. — [[0609 - Testosterone Expert The Truth About DAD BOD & Why Women Find Fathers More]] `02:36`
@@ -150,4 +159,4 @@ afleveringen: 25
 - **Voorbereiding op vaderschap**: Voor de geboorte: bespreek wie welke babytaken doet, en praat over familie, religie en onderwijs → Bouw een steunnetwerk op met vrienden, familie, buren en andere aanstaande ouders; zoek vaderspecifieke groepen → Leg goede slaapgewoonten vast: schermen uit, licht dimmen, kamertemperatuur regelen → Wees gezond en fit voordat de baby komt → Na de geboorte: pak alle bindingsmomenten, ook luiers → Geef jezelf en je partner genade; het is hard maar tijdelijk → Houd de relatie warm: valideer elkaar en ga uit zolang de baby draagbaar is — [[0609 - Testosterone Expert The Truth About DAD BOD & Why Women Find Fathers More]] `1:08:42`
 
 ## Verwant
-[[Resilience]], [[Therapy]], [[Grief]], [[Parenting]], [[Social media]], [[Mental health]], [[Imposter syndrome]], [[Addiction]], [[Forgiveness]], [[Leadership]], [[Anxiety]], [[Work-life balance]], [[Mentorship]], [[Entrepreneurship]], [[Fear]]
+[[Resilience]], [[Grief]], [[Social media]], [[Parenting]], [[Mental health]], [[Therapy]], [[Imposter syndrome]], [[Leadership]], [[Forgiveness]], [[Anxiety]], [[Authenticity]], [[Work-life balance]], [[Communication]], [[Addiction]], [[Purpose]]

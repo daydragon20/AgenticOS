@@ -170,4 +170,4 @@ afleveringen: 33
 - Steven's reflectie: mannen voelen zich sterk en stabiel te moeten zijn, maar verbergen vindt toch een uitweg en schaadt de relatie; eerlijkheid is volgens hem beter. — [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]] `53:02`
 
 ## Verwant
-[[Resilience]], [[Loneliness]], [[Parenting]], [[Purpose]], [[Trauma]], [[Mental health]], [[Communication]], [[Social media]], [[Happiness]], [[Therapy]], [[Depression]], [[Addiction]], [[Vulnerability]], [[Authenticity]], [[Leadership]]
+[[Resilience]], [[Loneliness]], [[Parenting]], [[Purpose]], [[Trauma]], [[Communication]], [[Mental health]], [[Social media]], [[Happiness]], [[Therapy]], [[Depression]], [[Addiction]], [[Vulnerability]], [[Authenticity]], [[Leadership]]

@@ -10,4 +10,4 @@ afleveringen: 1
 - Pickup-gemeenschap als gedragswetenschappers in het veld die uitkomsten laten bepalen wat werkt. — [[0379 - The Dating Doctor Start Dating Like It's Your Job!, Dating Apps Are Impac]]
 
 ## Verwant
-[[Pornography addiction]], [[Status]], [[Novelty]], [[Addiction]], [[Compromise]], [[Vulnerability]], [[Sublimation]], [[Dating apps]], [[Game of please no]], [[Selection criteria]], [[Forgiveness]], [[Social media]], [[Communication]], [[Monogamy]], [[Seduction]]
+[[Novelty]], [[Monogamy]], [[Vulnerability]], [[Acceptance]], [[Pornography addiction]], [[Dating apps]], [[Seduction]], [[Attachment]], [[Forgiveness]], [[Loneliness]], [[Marketing]], [[Functional analysis]], [[Rejection]], [[Crisis of disappointment]], [[Selection criteria]]

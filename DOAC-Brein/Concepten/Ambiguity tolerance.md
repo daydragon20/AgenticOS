@@ -13,4 +13,4 @@ afleveringen: 1
 - Het menselijk brein haat ambiguïteit en kiest een kant (abortus, immigratie, God). Een oud Jiddisch gezegde stelt dat wie midden op de weg staat door beide kanten geraakt wordt; toch moet je onzekerheid over God kunnen verdragen. — [[0411 - Brian Keating I’m Spending $200 Million To Explore Why We Exist! How God]] `20:43`
 
 ## Verwant
-[[Scientific method]], [[Correlation vs causation]], [[Gratitude]], [[Meaning of life]], [[Agnosticism]], [[Big Bang]], [[Astrology]], [[Cosmic inflation]], [[Faith]], [[Imposter syndrome]], [[Experimentation]], [[Simulation hypothesis]], [[Parenting]], [[Panspermia]], [[Fermi paradox]]
+[[Correlation vs causation]], [[Connection]], [[Experimentation]], [[Scientific method]], [[Gratitude]], [[Panspermia]], [[Cosmic inflation]], [[Prayer]], [[Infinite game]], [[Redshift]], [[Parenting]], [[Astrology]], [[Big Bang]], [[Faith]], [[Imposter syndrome]]

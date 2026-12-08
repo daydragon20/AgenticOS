@@ -18,4 +18,4 @@ afleveringen: 1
 - Mentale gevangenis is niet kunnen zeggen en doen wie je bent; sport, kunst, schrijven en podcasten zijn uitlaatkleppen en voorkomen drank of geweld. — [[0120 - James Smith How To Create The Life You’ve Always Wanted]] `1:04:58`
 
 ## Verwant
-[[Personal responsibility]], [[Consistency]], [[Expectation]], [[Calorie deficit]], [[Validation]], [[Polarization]], [[Sunk cost fallacy]], [[Goal setting]], [[Cancel culture]], [[Attachment style]], [[Compound growth]], [[Fatherhood]], [[Imposter syndrome]], [[Anxiety]], [[Education]]
+[[Calorie deficit]], [[Attachment style]], [[Dopamine]], [[Mental prison]], [[Luck]], [[Education]], [[Personal responsibility]], [[Personal training]], [[Validation]], [[Compound growth]], [[Adoption]], [[Anxiety]], [[Confidence]], [[Consistency]], [[Weight loss]]

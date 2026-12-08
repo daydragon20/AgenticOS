@@ -3,10 +3,10 @@ type: thema
 ---
 # Ouderschap & opvoeding
 
-42 afleveringen.
+44 afleveringen.
 
 ## Kernconcepten
-[[Parenting]], [[Resilience]], [[Fatherhood]], [[Entrepreneurship]], [[Work-life balance]], [[Social media]], [[Grief]], [[Authenticity]], [[Depression]], [[Artificial intelligence]], [[Stress]], [[Imposter syndrome]], [[Sleep]], [[Therapy]], [[ADHD]], [[Attachment]], [[Creativity]], [[Empathy]], [[Leadership]], [[Addiction]], [[Perfectionism]], [[Loneliness]], [[Masculinity]], [[Monogamy]], [[Fear]], [[Trauma]], [[Focus]], [[Hiring]], [[Dopamine]], [[Criticism]], [[Alcohol]], [[Anxiety]], [[Mentorship]], [[Ego]], [[Boundaries]], [[Forgiveness]], [[Acceptance]], [[Mental health]], [[Emotional regulation]], [[Visualization]]
+[[Parenting]], [[Resilience]], [[Fatherhood]], [[Social media]], [[Grief]], [[Entrepreneurship]], [[Work-life balance]], [[Depression]], [[Artificial intelligence]], [[Authenticity]], [[Sleep]], [[ADHD]], [[Stress]], [[Imposter syndrome]], [[Perfectionism]], [[Loneliness]], [[Therapy]], [[Attachment]], [[Creativity]], [[Dopamine]], [[Empathy]], [[Forgiveness]], [[Leadership]], [[Addiction]], [[Masculinity]], [[Monogamy]], [[Fear]], [[Trauma]], [[Focus]], [[Hiring]], [[Criticism]], [[Alcohol]], [[Anxiety]], [[Mentorship]], [[Ego]], [[Boundaries]], [[Acceptance]], [[Mental health]], [[Emotional regulation]], [[Visualization]]
 
 ## Afleveringen
 - [[0636 - The Hacker Who Hunts Predators Do These 3 Things Before You Get Hacked!]]
@@ -15,6 +15,8 @@ type: thema
 - [[0609 - Testosterone Expert The Truth About DAD BOD & Why Women Find Fathers More]]
 - [[0599 - Why Are You Still Letting Fear Control Your Future]]
 - [[0583 - Bruno Fernandes Roy Keane Twisted My Words. They Offered Me £200M, I Said]]
+- [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]]
+- [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]]
 - [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]]
 - [[0488 - Tom Aspinall The UFC Doesn't Want You To Know This! Jon Jones Wasn't Livi]]
 - [[0485 - THE FEMINISM DEBATE Is Feminism Betraying Women The Hidden Risk Of Casual]]

@@ -13,4 +13,4 @@ afleveringen: 1
 - Een privékwestie die publiek wordt (koppen, TikTok, interviews) is extra zwaar voor mentaal welzijn; het gaat van intern familieprobleem naar iets waar iedereen een mening over heeft. — [[0468 - Chris Eubank Jr I Was Paid $ For The Fight! The Night Before, My Dad Fina]] `37:58`
 
 ## Verwant
-[[Father-son relationship]], [[Rehydration clause]], [[Gratitude]], [[Independence]], [[Negotiation]], [[Rematch]], [[Forgiveness]], [[Weight cutting]], [[Mortality awareness]], [[Dehydration]], [[Pain tolerance]], [[Fatherhood]], [[Doping]], [[Meaning]], [[Estrangement]]
+[[Estrangement]], [[Hunger]], [[Dehydration]], [[Meaning]], [[Pain tolerance]], [[Gratitude]], [[Negotiation]], [[Forgiveness]], [[Independence]], [[Mental toughness]], [[Rehydration clause]], [[Grief]], [[Mortality awareness]], [[Motivation]], [[Father-son relationship]]

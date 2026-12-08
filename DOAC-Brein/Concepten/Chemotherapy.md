@@ -19,4 +19,4 @@ afleveringen: 1
 - Standaardbehandelingen zelf (bestraling, chemo) duwen het lichaam in de rode zone doordat ze zoveel stress veroorzaken, wat de tumor versterkt; metabole voorbereiding moet dat compenseren. ⚠️ — [[0598 - Cancer Researcher The Overlooked Research Cancer Patients Should Know]] `1:28:03`
 
 ## Verwant
-[[Glucose ketone index]], [[Sleep]], [[Fermentation]], [[Hyperbaric oxygen therapy]], [[Reactive oxygen species]], [[Fasting]], [[Cachexia]], [[Warburg effect]], [[Somatic mutation theory]], [[Exercise]], [[Chronic stress]], [[Cancer]], [[Ketone bodies]], [[Ketosis]], [[Metastasis]]
+[[Somatic mutation theory]], [[Ketone bodies]], [[Warburg effect]], [[Insulin]], [[Metastasis]], [[Glutamine]], [[Chronic stress]], [[Press-pulse strategy]], [[Ultra-processed food]], [[Chronic inflammation]], [[Microplastics]], [[Mitochondria]], [[Cancer]], [[Cachexia]], [[Ketosis]]

@@ -49,4 +49,4 @@ afleveringen: 6
 - **Besluit tot verandering vastleggen**: Kies expliciet welk aspect van je identiteit je wilt veranderen → Neem de beslissing met intense emotie en onthoud wanneer en waar → Schrijf de keuzes op en herinner jezelf aan het waarom — [[0450 - Dr. Joe Dispenza Secret To Living Without Fear & Anxiety Forever! Your Mi]] `43:17`
 
 ## Verwant
-[[Subconscious mind]], [[Hard work]], [[Work-life balance]], [[Purpose]], [[Resilience]], [[Leadership]], [[Metacognition]], [[Meditation]], [[Trauma]], [[Mental rehearsal]], [[Heart coherence]], [[Neuroplasticity]], [[Brain waves]], [[Epigenetics]], [[Stress response]]
+[[Subconscious mind]], [[Purpose]], [[Work-life balance]], [[Hard work]], [[Leadership]], [[Resilience]], [[Metacognition]], [[Trauma]], [[Epigenetics]], [[Neuroplasticity]], [[Meditation]], [[Brain waves]], [[Stress response]], [[Heart coherence]], [[Mental rehearsal]]

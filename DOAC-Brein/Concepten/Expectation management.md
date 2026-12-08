@@ -30,4 +30,4 @@ afleveringen: 4
 - We moeten onze verwachtingen van onze partner verlagen: bepaal welke 3 van de 10 behoeften de partner vervult en haal de rest uit je gemeenschap (vrienden, collega's, sportclub). — [[0433 - Paul Brunson Women Need To Lower Their Standards! If They Have These 3 Tr]] `27:12`
 
 ## Verwant
-[[Communication]], [[Leadership]], [[Resilience]], [[Entrepreneurship]], [[Decision making]], [[Work-life balance]], [[Career]], [[Learning]], [[Salary negotiation]], [[Sleep]], [[Vulnerability]], [[Feedback]], [[Jealousy]], [[Market research]], [[Personalization]]
+[[Communication]], [[Leadership]], [[Resilience]], [[Career]], [[Work-life balance]], [[Learning]], [[Decision making]], [[Entrepreneurship]], [[Vulnerability]], [[Salary negotiation]], [[Sleep]], [[Feedback]], [[Jealousy]], [[Product focus]], [[Self-delusion]]

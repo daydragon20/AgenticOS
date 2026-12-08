@@ -25,4 +25,4 @@ afleveringen: 4
 - Jiang werd pessimistisch na Brexit en de verkiezing van Trump, omdat hij als arme immigrantenzoon die naar Yale kwam geloofde in meritocratie, rede en waarheid. Dat maakte hem zoekende naar historische patronen. — [[0615 - Professor Jiang Three Predictions On the Collapse of the World Order]] `27:15`
 
 ## Verwant
-[[Mental health]], [[Entrepreneurship]], [[Parenting]], [[Artificial intelligence]], [[Inflation]], [[Psychotherapy]], [[Unprocessed emotion]], [[Habituation]], [[Romanticism]], [[Insomnia]], [[Religion]], [[Conflict resolution]], [[Attachment style]], [[Suicide]], [[Childhood trauma]]
+[[Mental health]], [[Inflation]], [[Parenting]], [[Artificial intelligence]], [[Entrepreneurship]], [[Attachment style]], [[Projection]], [[Childhood trauma]], [[Romanticism]], [[Intimacy]], [[Individualism]], [[Good enough parent]], [[Psychosomatic symptoms]], [[Active listening]], [[Love]]

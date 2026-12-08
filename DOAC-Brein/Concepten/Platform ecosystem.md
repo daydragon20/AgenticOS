@@ -13,4 +13,4 @@ afleveringen: 1
 - Apple gaat volgens hem niet ten onder: merk, ecosysteem (AppleCare, berichten over alle apparaten) en een consistente OS houden klanten vast, ook al is een laptop elders voor 330 dollar te koop versus 1.800. ⚠️ — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `01:29:31`
 
 ## Verwant
-[[Frugality]], [[Authenticity]], [[Dyslexia]], [[Signal-to-noise ratio]], [[Prioritization]], [[Negotiation]], [[Debt]], [[Geopolitics]], [[Alternative assets]], [[Bitcoin]], [[Budgeting]], [[Longevity]], [[Risk]], [[Goal setting]], [[First impression]]
+[[Job displacement]], [[Technology policy]], [[Creativity]], [[Luck]], [[Mortgage]], [[Signal-to-noise ratio]], [[Team building]], [[Emotional regulation]], [[Negotiation]], [[Dyslexia]], [[Authenticity]], [[Leadership]], [[Prioritization]], [[Diversification]], [[Debt]]

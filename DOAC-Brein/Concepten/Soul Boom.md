@@ -10,4 +10,4 @@ afleveringen: 1
 - Wilsons boek over een spirituele revolutie met zeven pijlers, waaronder vreugde verspreiden. — [[0276 - Rainn Wilson I was so unhappy during The Office! (Dwight Schrute)]]
 
 ## Verwant
-[[Gratitude]], [[Ambition]], [[Addiction]], [[Therapy]], [[Relationships]], [[Hedonic adaptation]], [[Identity]], [[Gaslighting]], [[Childhood trauma]], [[Surrender]], [[Dukkha]], [[Meditation]], [[Present moment]], [[Ego]], [[Mortality]]
+[[Hedonic adaptation]], [[Humor]], [[Surrender]], [[Well-being]], [[Meaning]], [[Emotional intelligence]], [[Gratitude]], [[Attachment]], [[Childhood trauma]], [[Meditation]], [[Spirituality]], [[Ambition]], [[Bullying]], [[Gaslighting]], [[Parenting]]

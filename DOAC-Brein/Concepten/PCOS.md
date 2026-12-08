@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 6
+afleveringen: 10
 ---
 # PCOS
 
-*Komt voor in 6 aflevering(en).*
+*Komt voor in 10 aflevering(en).*
 
 ## Hoe gasten het zien
 - Syndroom gelinkt aan glucose en insuline; meer insuline betekent meer testosteron bij vrouwen. — [[0243 - The Scary New Research On Sugar & How They Made You Addicted To It! Jessi]]
@@ -12,6 +12,10 @@ afleveringen: 6
 - Polycysteus ovarium syndroom, door Moore gezien als metabole disfunctie met hoge androgenen en lage progesteron. — [[0365 - The Ozempic Expert Ozempic Transforms Your Gut Microbiome! People Are Bei]]
 - Aandoening die de gast noemt als mogelijk gevolg van een glucose-rollercoaster. — [[0386 - Glucose Goddess The Scary New Research On Sugar!]]
 - Hoger androgeen en insulineresistentie; focus op intensiteit en krachttraining; HRV als stressmaat. — [[0426 - The Exercise & Nutrition Scientist The Truth About Exercising On Your Per]]
+- Polycysteus ovarium syndroom, sterk gelinkt aan insulineresistentie. — [[0501 - No.1 Herbal Medicine Expert This Over The Counter Drug Is Quietly Killing]]
+- Heeft overeenkomsten met type 2 diabetes (insulineresistentie); eerst vetverlies, dan zonodig koolhydraatbeperking. — [[0505 - Fat Burning Expert The Real Reason You Can’t Lose Weight! PCOS, Menopause]]
+- Polycysteus ovariumsyndroom; reageert volgens Goldhamer op dieet en vasten. — [[0507 - Water Fasting Scientist Surprising Link Between Fasting & Cancer! Fasting]]
+- Polycysteus ovariumsyndroom: erfelijke aanleg met veel eitjes en insulineresistentie, geen oorzaak bij de vrouw zelf, wel te beïnvloeden met leefstijl. — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]]
 - Het lichaam gedraagt zich als bij type 2 diabetes; training helpt glucoseopname ook zonder insuline. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]]
 
 ## Advies
@@ -19,6 +23,12 @@ afleveringen: 6
 - **Test vooraf als je PCOS of endometriose hebt, in plaats van een jaar te wachten.** — Je bent geen gemiddeld persoon; reactief wachten verspilt tijd. — [[0356 - The Pregnancy Doctor Pregnancy Halves Every Year After 32! If You Want 2+]] `1:47:22`
 - **Neem bij PCOS eerst eiwit, minder chemicaliën, wandelen, licht, slaap en krachttraining.** — PCOS is volgens Moore metabole disfunctie met hoge androgenen en laag progesteron; ze zegt zo veel PCOS omgedraaid te hebben. — [[0365 - The Ozempic Expert Ozempic Transforms Your Gut Microbiome! People Are Bei]] `1:07:00`
 - **Gebruik bij PCOS intensiteit en krachttraining en volg HRV.** — Onregelmatige cycli maken de cyclus een slechte indicator. — [[0426 - The Exercise & Nutrition Scientist The Truth About Exercising On Your Per]] `1:56:16`
+- **Verminder suiker als je zwanger wilt worden of last hebt van PCOS of onregelmatige cycli.** — Insulineresistentie verstoort de hormoonbalans en de cyclus. — [[0501 - No.1 Herbal Medicine Expert This Over The Counter Drug Is Quietly Killing]] `1:24:29`
+- **Bij PCOS: prioriteer vetverlies, beperk daarna zo nodig koolhydraten en raadpleeg een arts.** — PCOS lijkt metabool op type 2 diabetes. — [[0505 - Fat Burning Expert The Real Reason You Can’t Lose Weight! PCOS, Menopause]] `42:40`
+- **Bij onregelmatige menstruatie: ga naar de arts en check op overtraining en te weinig eten.** — Het lichaam schakelt voortplanting uit bij energietekort; het kan op termijn tot botverlies leiden. — [[0505 - Fat Burning Expert The Real Reason You Can’t Lose Weight! PCOS, Menopause]] `44:42`
+- **Probeer bij PCOS eerst dieet en beweging.** — Veel klachten verdwijnen met alleen dieet. — [[0507 - Water Fasting Scientist Surprising Link Between Fasting & Cancer! Fasting]] `54:01`
+- **Eet vooral planten, vezels, hele voeding, gezonde vetten en eiwit en vermijd ultrabewerkt eten bij PCOS en insulineresistentie.** — Vezels voeden het microbioom dat estrogeen verwerkt en verlagen ontsteking en insuline. — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]] `42:02`
+- **Train kort en intens bij PCOS en let op voedselinname en timing.** — Dit verlaagt totale ontsteking zonder de pil te hoeven nemen. — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]] `48:45`
 - **Gebruik bij PCOS of insulineresistentie zowel zone 2 als hoge intensiteit.** — Verbetert glucoseopname. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `58:52`
 
 ## Inzichten
@@ -34,6 +44,16 @@ afleveringen: 6
 - Moore ziet metabole disfunctie als belangrijkste driver van de vruchtbaarheidscrisis (PCOS, zaadkwaliteit, eicellen) en noemt dat kinderen van ouders met metabole disfunctie epigenetisch gemarkeerd worden, wat de cyclus doorgeeft. ⚠️ — [[0365 - The Ozempic Expert Ozempic Transforms Your Gut Microbiome! People Are Bei]] `59:40`
 - Twee mensen met dezelfde 2000 calorieën per dag kunnen er heel verschillend aan toe zijn: wie veel pieken heeft kan vol hunkering, uitgeput, ontstoken, sneller verouderend, slechter slapend zijn, mentale klachten hebben, PCOS hebben of aankomen. ⚠️ — [[0386 - Glucose Goddess The Scary New Research On Sugar!]] `12:28`
 - Bij endometriose kan koud water rond ovulatie de ontstekingsreactie en groei van endometriumweefsel buiten de baarmoeder verminderen (bewijs voor oorzaak nog onduidelijk). Bij PCOS draait het om insulineresistentie: intensiteit en krachttraining, en HRV in plaats van cyclus als stressmaat. ⚠️ — [[0426 - The Exercise & Nutrition Scientist The Truth About Exercising On Your Per]] `1:55:12`
+- Keto verhoogt de insulinegevoeligheid en kan vroege stadia van diabetes omkeren. Veel menstruatieproblemen en PCOS hangen samen met insulineresistentie, dus het wegnemen van suiker kan de cyclus regulariseren. — [[0501 - No.1 Herbal Medicine Expert This Over The Counter Drug Is Quietly Killing]] `1:20:52`
+- PCOS deelt kenmerken met type 2 diabetes (insulineresistentie, verminderde glycemische controle). Aanpak: eerst totaal vetverlies, daarna zo nodig meer koolhydraatbeperking; rond 130 g koolhydraten per dag is bij type 2 diabetes een statistisch gemiddelde sweet spot. — [[0505 - Fat Burning Expert The Real Reason You Can’t Lose Weight! PCOS, Menopause]] `41:37`
+- Onregelmatige menstruatie kan komen door overtraining en te weinig eten; bij fysiek wedstrijdpubliek verdwijnt de cyclus vaak al weken tot maanden in de voorbereiding. Het 'female athlete triad' eindigt in botverlies. — [[0505 - Fat Burning Expert The Real Reason You Can’t Lose Weight! PCOS, Menopause]] `44:42`
+- Bij vrouwen is overmatig oestradiol verbonden met fibrocystische borstziekte, dysmenorroe, menorragie en PCOS. Darmflora en lever breken oestradiol af; vasten werkt op beide, wat patiënten kan helpen. ⚠️ — [[0507 - Water Fasting Scientist Surprising Link Between Fasting & Cancer! Fasting]] `32:44`
+- PCOS-patiënten die met dieet niet slagen worden doorverwezen naar vasten; vrouwen met moeite met zwanger worden raakten binnen een of twee cycli zwanger na een vasten (anekdotisch). ⚠️ — [[0507 - Water Fasting Scientist Surprising Link Between Fasting & Cancer! Fasting]] `55:02`
+- Een vrouwelijke cyclus kan stoppen als gewicht of vetpercentage te laag wordt; bij veel patiënten gebeurt dat niet omdat ze niet uitgeput raken. — [[0507 - Water Fasting Scientist Surprising Link Between Fasting & Cancer! Fasting]] `56:04`
+- PCOS is een symptoom van een aangeboren hoge insulinegevoeligheidsstoornis, niet van falende eierstokken. Bij PCOS blijven eitjes behouden die normaal verdwijnen, de eierstok wordt zelf insulineresistent en de eisprong blijft uit zodat progesteron ontbreekt. — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]] `36:22`
+- Skeletspier opbouwen en gebruiken is een van de krachtigste manieren om insulineresistentie te bestrijden; ± 80% van de PCOS-patiënten heeft insulineresistentie. — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]] `44:05`
+- Bij PCOS-patiënten werd standaard anticonceptiepil of Clomid voorgeschreven en leefstijl werd niet onderwezen; dit geldt voor minstens 10% van de vrouwen. — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]] `47:42`
+- Als een vrouw met PCOS later alsnog spontaan menstrueert, kan dat betekenen dat haar eitjesvoorraad laag genoeg is geworden en geen genezing, wat een rode vlag is voor naderende perimenopauze. — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]] `2:25:06`
 - Een temporele laag-koolhydraat- of ketodiet is zinvol voor type 2 diabetes of PCOS (glucoseopname, cyclus), maar de gast vergelijkt blijvend schrappen van koolhydraten met voor altijd antibiotica blijven slikken na één kuur. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `20:17`
 - Bij PCOS gedraagt het lichaam zich als bij type 2 diabetes; iedere spiercontractie haalt glucose in de cel, met of zonder insuline, dus training helpt bij glucoseopname. Zone 2 én hoge intensiteit (HIIT/SIT) zijn beide nuttig. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `58:52`
 
@@ -42,4 +62,4 @@ afleveringen: 6
 - **Sprint-interval (SIT)**: 10-20 seconden alles geven (100%). → Herstel volledig. → Herhaal 4-6 keer. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `59:55`
 
 ## Verwant
-[[Insulin resistance]], [[Sleep]], [[Protein]], [[Fertility]], [[Inflammation]], [[Menstrual cycle]], [[Menopause]], [[Fiber]], [[Soleus muscle]], [[Exercise]], [[Glucose spike]], [[Cravings]], [[Whole fruit]], [[Mitochondria]], [[Acetic acid]]
+[[Insulin resistance]], [[Inflammation]], [[Protein]], [[Sleep]], [[Menopause]], [[Menstrual cycle]], [[Gut microbiome]], [[Dopamine]], [[Fertility]], [[Endometriosis]], [[Circadian rhythm]], [[Vitamin D]], [[Cortisol]], [[Ketogenic diet]], [[Creatine]]

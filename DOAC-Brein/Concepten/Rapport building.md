@@ -21,4 +21,4 @@ afleveringen: 1
 - **Gesprek openen om informatie te krijgen**: Geef kort wat nietszeggends over jezelf → Draai het gesprek om met een open vraag over de ander → Spiegel zijn interesses → Zoek een reden voor een volgend contact — [[0409 - Mike Baker (Ex-CIA Spy) China Is Preparing & We're Not Paying Attention!]] `13:16`
 
 ## Verwant
-[[Situational awareness]], [[Risk appetite]], [[Disinformation]], [[Geopolitics]], [[Empathy]], [[Critical infrastructure]], [[Mirroring]], [[Active listening]], [[Algorithm]], [[Leverage]], [[Decision making]], [[Nuclear deterrence]], [[Asset]], [[Work ethic]], [[Loyalty]]
+[[Critical infrastructure]], [[Confirmation bias]], [[Work ethic]], [[Situational awareness]], [[Intelligence gathering]], [[Risk appetite]], [[Loyalty]], [[Proxy war]], [[Mission definition]], [[Recruitment cycle]], [[Active listening]], [[Mirroring]], [[Geopolitics]], [[Decision making]], [[Disinformation]]

@@ -49,4 +49,4 @@ afleveringen: 7
 - Controverse is een goede marketingtactiek mits verantwoord gebruikt; polarisatie betekent dat het onderscheidend genoeg is, en je hebt niet iedereen nodig maar de kleine groep hyperresponders die veel en vaak koopt. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `56:19`
 
 ## Verwant
-[[Entrepreneurship]], [[Work-life balance]], [[Hiring]], [[Relationships]], [[Storytelling]], [[Social media]], [[Creativity]], [[Leadership]], [[Parenting]], [[Mental health]], [[Self-worth]], [[Empathy]], [[Curiosity]], [[Intellectual property]], [[Perspective]]
+[[Entrepreneurship]], [[Work-life balance]], [[Hiring]], [[Storytelling]], [[Creativity]], [[Leadership]], [[Social media]], [[Relationships]], [[Parenting]], [[Nuance]], [[Friction]], [[Curiosity]], [[Loneliness]], [[Marketing]], [[Intellectual property]]

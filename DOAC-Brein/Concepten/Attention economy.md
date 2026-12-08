@@ -22,4 +22,4 @@ afleveringen: 2
 - Het probleem van de wereld in een woord is 'opgewonden'. Opwinding is niet geluk maar een vecht-of-vluchtstaat waarin alle zenuwen aan staan; angst, haat en woede zijn ook opwinding. Een organisme dat altijd opgewonden is, sterft. We hebben saaiere politici en platforms nodig. — [[0315 - Yuval Noah Harari The Urgent Warning They Hope You Ignore, “More War Is C]] `1:30:58`
 
 ## Verwant
-[[Sleep]], [[Attention crisis]], [[Reading]], [[Social media]], [[Flow state]], [[Screen inferiority]], [[Algorithm]], [[Collective action]], [[Exercise]], [[Negativity bias]], [[Local sleep]], [[Task switching]], [[Pre-commitment]], [[Four-day work week]], [[Creativity]]
+[[Sleep]], [[Anger]], [[Task switching]], [[Play]], [[Creativity]], [[Four-day work week]], [[Pre-commitment]], [[Mindfulness]], [[Flow state]], [[Surveillance capitalism]], [[Ultra-processed food]], [[Business model]], [[Attention crisis]], [[Local sleep]], [[Negativity bias]]

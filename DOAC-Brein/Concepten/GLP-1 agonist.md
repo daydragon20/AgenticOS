@@ -1,17 +1,20 @@
 ---
 type: concept
-afleveringen: 2
+afleveringen: 4
 ---
 # GLP-1 agonist
 
-*Komt voor in 2 aflevering(en).*
+*Komt voor in 4 aflevering(en).*
 
 ## Hoe gasten het zien
 - Afslankspuiten zoals Ozempic en Wegovy die het hongersignaal in de hersenen uitschakelen; volgens hem alleen voor ernstig zwaarlijvigen. — [[0287 - The Food Doctor Extra Protein Is Making You Fatter! The 6 Food Lies Every]]
 - Geneesmiddelen zoals Ozempic die verzadiging verhogen en eetlust verlagen; gemiddeld 15-20 procent gewichtsverlies in studies. — [[0333 - The Calories Expert Health Experts Are Wrong About Calories! The Surprisi]]
+- Medicijnen zoals Wegovy die via meerdere mechanismen honger onderdrukken; na stoppen keert de eetlust terug. — [[0505 - Fat Burning Expert The Real Reason You Can’t Lose Weight! PCOS, Menopause]]
+- Medicijnklasse (Ozempic e.d.) die beloning dempt en maaglediging vertraagt; werkt volgens de gast als pleister. — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]]
 
 ## Advies
 - **Gebruik GLP-1-middelen alleen samen met voedingsbegeleiding en leefstijlverandering.** — De middelen werken op eetlust, niet op metabolisme; zonder gedragsverandering is terugval waarschijnlijk. — [[0333 - The Calories Expert Health Experts Are Wrong About Calories! The Surprisi]] `1:58:34`
+- **Stop GLP-1-medicijnen geleidelijk en bouw intussen gewoonten op.** — De eetlust keert terug en veel gebruikers missen de vaardigheden. — [[0505 - Fat Burning Expert The Real Reason You Can’t Lose Weight! PCOS, Menopause]] `24:32`
 
 ## Inzichten
 - Voor de meeste mensen is afvallen alleen duurzaam met kleine, consistente veranderingen. Mensen met morbide obesitas hebben iets radicaals nodig: GLP-1-medicatie of bariatrische chirurgie. — [[0287 - The Food Doctor Extra Protein Is Making You Fatter! The 6 Food Lies Every]] `1:14:46`
@@ -20,6 +23,11 @@ afleveringen: 2
 - GLP-1-middelen werken door verzadiging en eetlustremming in darm en brein, met gemiddeld 15-20 procent gewichtsverlies. Ze verhogen je metabolisme niet; wie een traag metabolisme als reden noemt wordt teleurgesteld. — [[0333 - The Calories Expert Health Experts Are Wrong About Calories! The Surprisi]] `1:54:21`
 - Spierverlies bij GLP-1-middelen is naar zijn mening geen extra zorg: bij dieten zonder krachttraining of hoog eiwit komt 30-40 procent van het verlies uit vetvrije massa, ongeveer wat bij deze middelen wordt gezien. Het risico is wel dat men zo vol zit dat voedingskeuzes slecht worden en dat men terugvalt zonder gedragsverandering. ⚠️ — [[0333 - The Calories Expert Health Experts Are Wrong About Calories! The Surprisi]] `1:57:00`
 - Over schildklierkanker met GLP-1: de zorg komt uit een knaagdierstudie met hogere dosis, en minder dan 50 procent van dierstudies vertaalt naar mensen. Langetermijndata over 10-20 jaar ontbreken. ⚠️ — [[0333 - The Calories Expert Health Experts Are Wrong About Calories! The Surprisi]] `1:59:05`
+- GLP-1-medicijnen als Wegovy onderdrukken honger via minstens drie mechanismen; na stoppen komt de eetlust terug en veel gebruikers hebben dan geen gewoonten opgebouwd om hun gewicht te houden. — [[0505 - Fat Burning Expert The Real Reason You Can’t Lose Weight! PCOS, Menopause]] `24:00`
+- GLP-1-medicijnen werken op twee plaatsen: de nucleus accumbens (ze dempen beloning) en het maagdarmkanaal (ze vertragen de maaglediging). Ze kunnen dus ook motivatie dempen; ze worden ook onderzocht tegen alcohol en drugs. — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `1:11:05`
+- Het eerdere middel rimonabant (2006) onderdrukte beloning en leidde binnen twee maanden tot een reeks suïcides; bij GLP-1 is geen suïcidesignaal gevonden, wel een depressiesignaal. ⚠️ — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `1:11:36`
+- GLP-1-bijwerkingen: misselijkheid, braken, pancreatitis en gastroparese (3,4%, gaat niet weg na stoppen); verlies is half spier en half vet; slechts 1/3 reageert; na stoppen komt het gewicht terug. De gast noemt het een pleister, geen oplossing. ⚠️ — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `1:13:12`
+- Kostenvergelijking: GLP-1 voor alle kandidaten zou volgens Lustig 2,1 biljoen dollar kosten voor 16% gewichtsverlies; suiker terugbrengen tot de USDA-grens van 12 theelepels per dag zou 29% gewichtsverlies en 3,0 biljoen besparing geven, een swing van 5,1 biljoen. ⚠️ — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `1:14:46`
 
 ## Verwant
-[[Sleep]], [[Gut microbiome]], [[Artificial sweetener]], [[8020 rule]], [[Coffee]], [[Probiotic]], [[Hydration]], [[Circadian rhythm]], [[Fiber]], [[Emulsifier]], [[Mouthwash]], [[Snacking]], [[Supplement]], [[Glycemic response]], [[Weight loss]]
+[[Ketogenic diet]], [[Protein]], [[Gut microbiome]], [[Ultra-processed food]], [[Artificial sweetener]], [[Sleep]], [[Fiber]], [[Resistance training]], [[Visceral fat]], [[Metabolic adaptation]], [[Hypertrophy]], [[NEAT]], [[Autophagy]], [[Creatine]], [[Exercise]]

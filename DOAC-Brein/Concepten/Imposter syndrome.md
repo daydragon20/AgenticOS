@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 58
+afleveringen: 59
 ---
 # Imposter syndrome
 
-*Komt voor in 58 aflevering(en).*
+*Komt voor in 59 aflevering(en).*
 
 ## Hoe gasten het zien
 - Interne stem dat je niet goed genoeg bent; blijft bestaan en kan worden gecompenseerd met concrete structuren zoals een wekelijkse nieuwsbrief. — [[0055 - Overcoming Depression, Burnout, Anxiety and Insomnia with Dan Murray-Sert]]
@@ -63,6 +63,7 @@ afleveringen: 58
 - Spiegel herkadert het als een signaal dat je nog meer kunt leren, en dus iets goeds. — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]]
 - Michelle leerde op Princeton dat het gevoel er niet bij te horen een 'scam' is; ze presteerde even goed of beter dan kinderen met voordelen. — [[0466 - Former First Lady (Michelle Obama) This Is A Scam! People Were Running Fr]]
 - Aspinall zegt openlijk dat hij zichzelf bijzonder vindt maar dat iedereen dat kan worden. — [[0488 - Tom Aspinall The UFC Doesn't Want You To Know This! Jon Jones Wasn't Livi]]
+- Moeite om zichzelf 'artiest' te noemen en zich waardig te voelen voor het succes. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]]
 - Het gevoel een fraude te zijn bij iets nieuws; vergelijk met een lifeguard die niet aarzelt omdat iemand verdrinkt. — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]]
 
 ## Advies
@@ -88,6 +89,7 @@ afleveringen: 58
 - **Maak bij het woord geld een grote, expressieve beweging.** — Je lichaam stuurt je overtuiging. — [[0375 - Codie Sanchez They're Lying To You About How To Get Rich! How To Turn $1,]] `20:43`
 - **Idealiseer niemand en onthoud dat imposter syndrome normaal is.** — Het neemt de last weg dat jij het enige bent dat twijfelt. — [[0411 - Brian Keating I’m Spending $200 Million To Explore Why We Exist! How God]] `1:36:29`
 - **Zie twijfel aan jezelf op elite-plekken als een truc en kijk wie er echt voordelen heeft.** — De 'je hoort er niet'-boodschap is een scam om concurrentie te dempen. — [[0466 - Former First Lady (Michelle Obama) This Is A Scam! People Were Running Fr]] `25:34`
+- **Gun jezelf in het begin van een carrière meer slack en zelfvertrouwen.** — Wie denkt achter te lopen, onderschat zijn eigen bijdrage. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]] `28:23`
 
 ## Inzichten
 - Een angst om op internet te komen komt vaak van een angst voor het oordeel van oude schoolvrienden; Dan schat dat 90% van zijn angst voor wat mensen denken daarop gebaseerd is. Je identiteit verandert en je moet wie je weg wilt laten uit je leven afwegen. — [[0055 - Overcoming Depression, Burnout, Anxiety and Insomnia with Dan Murray-Sert]] `35:43`
@@ -180,7 +182,10 @@ afleveringen: 58
 - Opgroeien in een bevestigende zwarte omgeving gaf Michelle genoeg interne bewijzen dat ze slim was, zodat ze later ondermijning kon herkennen als projectie van anderen. — [[0466 - Former First Lady (Michelle Obama) This Is A Scam! People Were Running Fr]] `21:59`
 - Op Princeton zag Michelle dat er allerlei vormen van 'affirmative action' bestaan (rijkdom, legacy, sport) waar niemand over praat. Haar eerste semester met alleen A's maakte duidelijk dat 'je hoort er niet' een scam is waarmee anderen jouw concurrentie willen dempen. — [[0466 - Former First Lady (Michelle Obama) This Is A Scam! People Were Running Fr]] `23:30`
 - Mensen die kinderen vertellen dat ze niet slim genoeg zijn of er niet horen, werken met een truc; wie dit doorziet wordt vrij. Michelle noemt het 'een racket' en wil jongeren hiertegen wapenen. — [[0466 - Former First Lady (Michelle Obama) This Is A Scam! People Were Running Fr]] `25:34`
+- Als je jong bent denk je dat je achter loopt en alle anderen weten wat ze doen; later blijkt dat de meeste beginners faken. Hij zou zichzelf meer krediet geven voor zijn eigen koppigheid en beslissingen. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]] `28:23`
+- Binnen de band worstelde hij vooral met persoonlijke waarde: hij kreeg geen tv-tijd in zijn audities en zong weinig solo's, dus voelde hij zich achter lopen en kon hij nergens naar de oorzaak vragen. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]] `29:57`
+- Hij voelt zich nu waardig voor zijn succes; hij had moed nodig om zich 'artiest' te noemen en schrijft dat deels toe aan imposter syndrome. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]] `1:50:14`
 - Imposter syndrome verdwijnt als de behoefte voor je ogen staat: een lifeguard springt en verontschuldigt zich niet voor zijn slag; een nieuwsbrief aan wie erom vroeg is hetzelfde. — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]] `31:08`
 
 ## Verwant
-[[Resilience]], [[Anxiety]], [[Work-life balance]], [[Mental health]], [[Parenting]], [[Authenticity]], [[Leadership]], [[Happiness]], [[Grief]], [[Entrepreneurship]], [[Social media]], [[Communication]], [[Purpose]], [[Gratitude]], [[Therapy]]
+[[Resilience]], [[Anxiety]], [[Work-life balance]], [[Mental health]], [[Authenticity]], [[Parenting]], [[Leadership]], [[Grief]], [[Happiness]], [[Purpose]], [[Entrepreneurship]], [[Social media]], [[Communication]], [[Gratitude]], [[Therapy]]

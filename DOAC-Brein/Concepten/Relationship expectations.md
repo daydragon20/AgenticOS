@@ -18,4 +18,4 @@ afleveringen: 1
 - Mannen hebben hoge verwachtingen over uiterlijk, aangewakkerd door gefilterde social-mediabeelden; vrouwen hebben criteria die niet menselijk zijn, deels vermengd met feminisme. — [[0332 - The Relationship Therapist This Statistically Is The Best Age To Get Marr]] `25:53`
 
 ## Verwant
-[[Marriage age]], [[Defense mechanism]], [[Equality in relationships]], [[Wise compassion]], [[Self-worth]], [[Vulnerability]], [[Emotional maturity]], [[Dating apps]], [[Therapy]], [[Social media]], [[Rumination]], [[Dreams]], [[Paradox of choice]], [[Gender roles]], [[Regret]]
+[[Gender roles]], [[Vulnerability]], [[Dating apps]], [[Equality in relationships]], [[Vitality]], [[Stages of change]], [[Satisficer vs maximizer]], [[Repetition compulsion]], [[Wise compassion]], [[Flexibility]], [[Loneliness]], [[Emotional maturity]], [[Heartbreak]], [[Regret]], [[Self-worth]]

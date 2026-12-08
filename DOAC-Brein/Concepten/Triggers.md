@@ -18,4 +18,4 @@ afleveringen: 2
 - Wanneer je getriggerd wordt, reageer je niet op de gebeurtenis maar op de gebeurtenis gezien door de lens van je trauma. Voorbeeld: een kalme vriendin die plots schreeuwde omdat een ex-vriend haar met een vriendin had bedrogen. — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `2:31:19`
 
 ## Verwant
-[[Relationships]], [[Trauma]], [[Stress]], [[Workaholism]], [[Authenticity]], [[Vulnerability]], [[People pleasing]], [[Healthy anger]], [[Breathing]], [[Inner peace]], [[Psychoneuroimmunology]], [[Trauma response]], [[Healing]], [[Childhood development]], [[Autoimmune disease]]
+[[Trauma]], [[Workaholism]], [[Relationships]], [[Stress]], [[Psychoneuroimmunology]], [[Autoimmune disease]], [[Vulnerability]], [[Gut feeling]], [[Attachment]], [[Authenticity]], [[Healing]], [[Mindfulness]], [[Emotional repression]], [[Intimacy]], [[Childhood development]]

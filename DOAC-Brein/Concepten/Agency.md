@@ -72,4 +72,4 @@ afleveringen: 11
 - **Rowe's route uit een onterechte veroordeling**: Stop met geweld en confrontatie; die werken niet. → Leer het recht kennen en schrijf zelf je aanvragen (200 pagina's voor het Europees Hof, getypt). → Studeer journalistiek om de pers te begrijpen en plaats verhalen over onderliggende kwesties. → Zoek een geloofwaardig platform (BBC Rough Justice) dat de zaak onderzoekt. → Zorg dat bewijs van valse getuigen of nieuw bewijs (geheime opname) bij het Europees Hof of Hof van Beroep terechtkomt. → Houd vol, desnoods met acties zoals hongerstaking, tot de veroordeling vernietigd wordt. — [[0194 - The Man Wrongfully Convicted Of A Murder He Didn’t Commit Raphael Rowe]] `57:38`
 
 ## Verwant
-[[Resilience]], [[Gratitude]], [[Identity]], [[Happiness]], [[Mindfulness]], [[Leadership]], [[Addiction]], [[Dopamine]], [[Parenting]], [[Meaning]], [[Artificial intelligence]], [[Exercise]], [[Creativity]], [[Grief]], [[Purpose]]
+[[Resilience]], [[Gratitude]], [[Leadership]], [[Mindfulness]], [[Identity]], [[Happiness]], [[Dopamine]], [[Addiction]], [[Meaning]], [[Parenting]], [[Artificial intelligence]], [[Creativity]], [[Purpose]], [[Grief]], [[Exercise]]

@@ -24,4 +24,4 @@ afleveringen: 2
 - **Peck's stap naar verandering bij een dieptepunt**: Erken dat je manier niet meer werkt → Pak het moment van wakker worden en handel direct → Zoek hulp (therapie, twaalfstappenprogramma) → Kies mensen om je heen wier leven je wilt → Pas actie, dienstbaarheid en dankbaarheid dagelijks toe — [[0238 - Josh Peck The Drake & Josh Child Star Opens Up + Shares The Truth Behind]] `51:02`
 
 ## Verwant
-[[Addiction]], [[Therapy]], [[Forgiveness]], [[Sobriety]], [[Attachment style]], [[Grief]], [[Action]], [[Absent father]], [[Cause and effect]], [[Imperfection]], [[Fatherhood]], [[Humor]], [[Emotional eating]], [[Rejection]], [[Service]]
+[[Sobriety]], [[Attachment style]], [[Forgiveness]], [[Grief]], [[Therapy]], [[Addiction]], [[Humor]], [[Gradual change]], [[Self-esteem]], [[Service]], [[Numbing]], [[Emotional eating]], [[Rejection]], [[Action]], [[Absent father]]

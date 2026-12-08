@@ -14,4 +14,4 @@ afleveringen: 1
 - Na de documentaire schoot het aantal bellers bij hulplijnen volgens Kemp met circa 700-720% omhoog: openlijk praten vergroot de bereidheid hulp te zoeken. ⚠️ — [[0123 - Roman Kemp Why Communication Is More Important Than Ever]] `52:44`
 
 ## Verwant
-[[Toxic masculinity]], [[Suicide prevention]], [[Communication]], [[Imposter syndrome]], [[Trauma]], [[Friendship]], [[Anxiety]], [[Male mental health]], [[Career growth]], [[Work-life balance]], [[Happiness]], [[Creativity]], [[Grief]], [[Grounding]], [[Luck]]
+[[Initiative]], [[Creativity]], [[Romantic relationships]], [[Friendship]], [[Male mental health]], [[Luck]], [[Depression]], [[Career growth]], [[Trauma]], [[Fame]], [[Work-life balance]], [[Toxic masculinity]], [[Anxiety]], [[Grief]], [[Digital detox]]

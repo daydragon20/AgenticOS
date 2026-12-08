@@ -19,4 +19,4 @@ afleveringen: 1
 - **Hit send now**: Kies een goed moment met veel goodwill en leg de techniek uit → Spreek af dat je moeilijke dingen eerlijk, snel en met liefde zegt en hoort → Label het gesprek duidelijk (bijvoorbeeld 'hit send now') zodat het geen aanval is → Zeg wat je voelt en waarom het belangrijk is, en vraag of je iets verkeerd begrepen hebt → Laat de ander de tijd om te reageren, ook niet direct of schriftelijk — [[0352 - The Divorce Expert 86% of People Who Divorce Remarry! Why Sex Is Causing]] `1:00:17`
 
 ## Verwant
-[[Assets and liabilities]], [[Commitment]], [[Impermanence]], [[Social comparison]], [[Tradition]], [[Infidelity]], [[Communication]], [[Divorce]], [[Gender differences]], [[Marriage]], [[Sex in relationships]], [[Money and power]], [[Postnuptial agreement]], [[Prenuptial agreement]], [[Domestic violence]]
+[[Assets and liabilities]], [[Divorce]], [[Impermanence]], [[Postnuptial agreement]], [[Marriage]], [[Mindfulness]], [[Money and power]], [[Social comparison]], [[Commitment]], [[Grief]], [[Gender differences]], [[Open relationship]], [[Love]], [[Communication]], [[Soulmate]]

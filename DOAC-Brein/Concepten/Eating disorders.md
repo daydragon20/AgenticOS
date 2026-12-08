@@ -13,4 +13,4 @@ afleveringen: 1
 - Eetstoornissen komen volgens hem vooral door genetische aanleg plus sociale omstandigheden en worden niet veroorzaakt door calorielabels op menu's. ⚠️ — [[0384 - The Muscle Building Expert “Creatine Loading Is a Waste Of Time!”, They’r]] `57:49`
 
 ## Verwant
-[[Muscle memory]], [[Gratitude]], [[Training frequency]], [[Self-concept]], [[Sleep]], [[Muscle dysmorphia]], [[Muscle protein synthesis]], [[Dominance hierarchy]], [[Longevity]], [[Habit]], [[Psychology of dieting]], [[Therapy]], [[Hypertrophy]], [[Weight maintenance]], [[Cognitive function]]
+[[Supplements]], [[Weight maintenance]], [[Resistance training]], [[Diet fatigue]], [[Muscle memory]], [[Training frequency]], [[Habit]], [[Trauma]], [[Neuroplasticity]], [[Gratitude]], [[Aggression]], [[Protein]], [[Training volume]], [[Muscle protein synthesis]], [[Dominance hierarchy]]

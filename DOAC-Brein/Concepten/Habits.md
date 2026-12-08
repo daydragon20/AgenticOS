@@ -56,4 +56,4 @@ afleveringen: 13
 - **Dagelijkse test van grappen**: Schrijf overdag nieuwe grappen → Test ze 's avonds op het podium → Laat het publiek de feedback geven (A/B-testen) → Herhaal elke avond — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `01:38:40`
 
 ## Verwant
-[[Relationships]], [[Anxiety]], [[Resilience]], [[Leadership]], [[Parenting]], [[Mental health]], [[Communication]], [[Authenticity]], [[Identity]], [[Entrepreneurship]], [[Emotional regulation]], [[Burnout]], [[Self-awareness]], [[Discipline]], [[Trauma]]
+[[Leadership]], [[Anxiety]], [[Resilience]], [[Relationships]], [[Parenting]], [[Communication]], [[Mental health]], [[Emotional regulation]], [[Authenticity]], [[Discipline]], [[Identity]], [[Entrepreneurship]], [[Self-awareness]], [[Burnout]], [[Trauma]]

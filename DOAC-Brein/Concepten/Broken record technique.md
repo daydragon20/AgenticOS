@@ -16,4 +16,4 @@ afleveringen: 1
 - **Empathie-en-structuur bij een driftbui**: Benoem wat je kind voelt ('ik zie dat je dat echt wilt') → Erken hoe moeilijk het is → Stel de grens kalm ('maar dat kan niet voor het eten') → Herhaal zonder toe te geven als het kind weer schreeuwt (broken record) → Blijf bij het kind en wissel empathie en structuur af — [[0446 - Child Attachment Expert Hidden Dangers Of Daycare, It Might Be Causing Fu]] `23:38`
 
 ## Verwant
-[[Empathy]], [[Performance pressure]], [[ADHD]], [[Stimulant medication]], [[Hippocampus]], [[Amygdala]], [[ACE]], [[Emotional regulation]], [[Communication]], [[Primary attachment figure]], [[Sleep training]], [[Fatherhood]], [[Divorce]], [[Trauma]], [[Parenting]]
+[[Primary attachment figure]], [[Fatherhood]], [[Depression]], [[Trauma]], [[Epigenetics]], [[Emotional regulation]], [[Attachment]], [[ADHD]], [[Hippocampus]], [[Amygdala]], [[Serotonin transporter gene]], [[ACE]], [[Parenting]], [[Stimulant medication]], [[Anxiety]]

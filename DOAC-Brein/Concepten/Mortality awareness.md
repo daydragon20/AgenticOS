@@ -26,4 +26,4 @@ afleveringen: 3
 - De dood van zijn broer (verdrinking tijdens het zwemmen, ondanks een gezonde leefstijl) liet hem inzien dat het leven in een seconde voorbij kan zijn, en dat zet aan tot meer waardering, verantwoordelijkheid en bewuster omgaan met tijd. — [[0468 - Chris Eubank Jr I Was Paid $ For The Fight! The Night Before, My Dad Fina]] `46:16`
 
 ## Verwant
-[[Gratitude]], [[Grief]], [[Female founders]], [[Persistence]], [[Authenticity]], [[Dyslexia]], [[Optimism]], [[Brand heart]], [[Therapy]], [[Founder burnout]], [[Naivety]], [[Venture capital]], [[Curation]], [[Identity]], [[Patience]]
+[[Gratitude]], [[Grief]], [[Social support]], [[Creativity]], [[Purpose]], [[Founder transition]], [[Dyslexia]], [[Business plan]], [[Authenticity]], [[Leadership]], [[Service]], [[Finite vs infinite game]], [[Brand heart]], [[Founder burnout]], [[Work-life balance]]

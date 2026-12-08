@@ -26,4 +26,4 @@ afleveringen: 2
 - **Kungfu-conditioneringsladder**: Begin met hout → Ga naar steen na hout → Ga naar metaal → Duur ongeveer 3 maanden toegewijd trainen om stenen te breken — [[0464 - Shaolin Warrior Monk The Hidden Epidemic Nobody Is Talking About! This Mo]] `1:24:32`
 
 ## Verwant
-[[Grief]], [[Fear]], [[Self-mastery]], [[Identity]], [[Virtue]], [[Peace]], [[Five hindrances]], [[Awareness]], [[Attachment]], [[Focus]], [[RAIN method]], [[Habit]], [[Present moment]], [[Parenting]], [[Qi cultivation]]
+[[Grief]], [[Focus]], [[Peace]], [[Parenting]], [[Virtue]], [[Discipline]], [[Comfort zone]], [[Identity]], [[Fear]], [[Habit]], [[Attachment]], [[Self-mastery]], [[Qi cultivation]], [[Present moment]], [[Five hindrances]]

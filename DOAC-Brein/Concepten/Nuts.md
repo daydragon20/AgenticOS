@@ -21,4 +21,4 @@ afleveringen: 1
 - **Snack-swap**: Haal 20% van je energie uit amandelen in plaats van typische chips/koek/cake-snacks. → Houd dit zes weken vol. → Neem de snacks mee om impulskeuzes te voorkomen. — [[0432 - Leading Nutritional Scientist Seed Oils Are Not Bad For You! Eating This]] `29:44`
 
 ## Verwant
-[[Nutrabolics]], [[Dairy]], [[Cholesterol]], [[Mediterranean diet]], [[Sleep]], [[Omega-6]], [[Blood sugar dip]], [[Estrogen]], [[Chrononutrition]], [[Food matrix]], [[Bioaccessibility]], [[Time-restricted eating]], [[Snacking]], [[Seed oils]], [[Eating rate]]
+[[Bioaccessibility]], [[Food matrix]], [[Hormone replacement therapy]], [[Dairy]], [[Eating rate]], [[Social jet lag]], [[Estrogen]], [[Blood sugar dip]], [[Ultra-processed food]], [[Dietary fiber]], [[Time-restricted eating]], [[Snacking]], [[Cholesterol]], [[Omega-6]], [[Nutrabolics]]

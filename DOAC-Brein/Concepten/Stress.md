@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 53
+afleveringen: 54
 ---
 # Stress
 
-*Komt voor in 53 aflevering(en).*
+*Komt voor in 54 aflevering(en).*
 
 ## Hoe gasten het zien
 - Kortstondige stress (noradrenaline) is nuttig als je handelt; chronische stress met cortisol is schadelijk. — [[0096 - How To Take Full Control Of Your Mind Prof. Steve Peters, The Chimp Parad]]
@@ -45,6 +45,7 @@ afleveringen: 53
 - Chronische stress verhoogt cortisol, krimpt de hippocampus en zet vet op de buik. — [[0437 - The No.1 Brain Doctor This Parenting Mistake Ruins Your Kids Brain!, Alco]]
 - Het brein voorspelt een grote metabole uitgave voor gemotiveerde inspanning; goede stress is gepland en wordt aangevuld, slechte niet. — [[0462 - Top Neuroscientist Anxiety Is A Predictive Error In The Brain! Heres The]]
 - Negatieve prikkels verschijnen eerst; emotionele ontlading is nodig voor je verder gaat naar zakelijke onderwerpen. — [[0463 - Former FBI Agent If They Do This Please RUN! Narcissists Favourite Trick]]
+- Verhoogt cortisol en ATP-verbruik en maakt het moeilijk om ultrabewerkt voedsel te laten staan. — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]]
 - Cortisol en alertheid geven acute-fase-reacties in bloedwaarden en drukken energie; stressreductie was deel van een succesvolle cholesterolinterventie. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]]
 
 ## Advies
@@ -90,6 +91,7 @@ afleveringen: 53
 - **Verlaag stress en vermoeidheid bij je partner als je wilt dat ze zin krijgt.** — Vrouwen moeten vaak eerst ontspannen om verlangen te voelen; bij mannen werkt seks juist ontspannend. — [[0427 - Sex & Infertility Expert You Need To Grow Your Sex Span! This Is Killing]] `13:06`
 - **Verander de context: ga een weekend weg of boek een hotelkamer in je eigen stad.** — Het haalt je uit de context van stress en moeheid, zegt Bartlett uit ervaring. — [[0427 - Sex & Infertility Expert You Need To Grow Your Sex Span! This Is Killing]] `1:05:05`
 - **Laat mensen eerst hun ergernis kwijt voordat je naar de inhoud gaat.** — Negatieve emoties krijgen voorrang en kapen het denken. — [[0463 - Former FBI Agent If They Do This Please RUN! Narcissists Favourite Trick]] `41:50`
+- **Verlaag chronische stress.** — Stress maakt het moeilijk om slecht eten te laten staan en beschadigt je energiehuishouding. — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `59:47`
 - **Probeer meer vezels en minder stress als eerste stap bij verhoogd cholesterol, onder begeleiding van je arts.** — Vezels binden cholesterol; stress en CRP drukken markers omhoog. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `1:10:46`
 
 ## Inzichten
@@ -246,6 +248,10 @@ afleveringen: 53
 - Na een ruzie bedenk je 30 minuten later alle slimme zinnen omdat het emotionele brein neurale activiteit kaapt; geef een relatie tijd om te luchten. — [[0463 - Former FBI Agent If They Do This Please RUN! Narcissists Favourite Trick]] `42:55`
 - De hippocampus houdt alles negatiefs vast (zodat je je niet nogmaals aan een hete kachel brandt), daarom werkt een pil niet tegen PTSS; negatieve herinneringen blijven soms eeuwig, meestal ongeveer een decennium. ⚠️ — [[0463 - Former FBI Agent If They Do This Please RUN! Narcissists Favourite Trick]] `2:13:54`
 - Navarro leerde de zwaarte van het werk geleidelijk (episodisch) en zegt dat hij bij alles tegelijk een zenuwinzinking had gehad; hij blijft hoopvol door de mensen die zonder beloning goed doen. — [[0463 - Former FBI Agent If They Do This Please RUN! Narcissists Favourite Trick]] `2:10:50`
+- Het verlangen naar controle is een illusie; hoe harder je het probeert, hoe meer de amygdala in dreigingsmodus blijft. Dat levert stress en pijn op, en naar binnen gekeerd heet dat depressie. — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `03:08`
+- Cortisol door stress, slaaptekort of glucocorticoïden laat neuronen sneller energie verbranden. Samen met lagere ATP-productie ontstaat een energiecrisis in de cel met brain fog, irritatie of zelfs depressie. — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `21:28`
+- Je kunt niet liefhebben als je brein ontstoken is: ontsteking en cortisol zetten serotonine en oxytocine uit. Cortisol methyleert de oxytocinereceptor, waardoor je je niet veilig voelt, en dit kan epigenetisch al tijdens de zwangerschap meegegeven worden. ⚠️ — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `1:00:50`
+- Als je gestrest bent (geld, tijd) is het moeilijk om UPF te laten staan; verwacht niet dat gewicht verbetert zolang je dieet niet verandert. — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `1:18:55`
 - Een cliënt met totaal cholesterol 347 ging naar 223 met meer vezels en forse stressreductie, en CRP van 2 naar 0,2; van 223 naar 163 kwam er een statine van zijn medisch team bij. Leefstijl én geneeskunde samen werkten beter dan één van beide. ⚠️ — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `1:10:46`
 - Bloedwaarden zijn niet statisch maar reageren op het hele systeem: sommige (CRP, glucose, deels cholesterol) gaan omhoog bij stress en ontsteking, andere (vitamine D) omlaag; dit heet acute-fase-reactanten. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `1:11:17`
 - Energie komt uit zichtbare stressoren (te weinig bewegen) en verborgen stressoren (schimmel/ziekteverwekkers, te weinig eten). Een honkballer met uitputting herstelde grotendeels nadat een schimmelblootstelling in zijn huis werd opgelost. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `1:22:06`
@@ -259,4 +265,4 @@ afleveringen: 53
 - **Cholesterol-aanpak van een cliënt (voorbeeld)**: Meer vezels eten. → Forse stressreductie. → Controleer CRP en cholesterol (347 naar 223; CRP 2 naar 0,2). → Daarna via zijn medisch team een statine (naar 163). — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `1:10:46`
 
 ## Verwant
-[[Sleep]], [[Trauma]], [[Loneliness]], [[Resilience]], [[Exercise]], [[Relationships]], [[Purpose]], [[Meditation]], [[Communication]], [[Dopamine]], [[Mindfulness]], [[Parenting]], [[Leadership]], [[Authenticity]], [[Anxiety]]
+[[Sleep]], [[Trauma]], [[Loneliness]], [[Exercise]], [[Resilience]], [[Relationships]], [[Purpose]], [[Meditation]], [[Dopamine]], [[Communication]], [[Mindfulness]], [[Leadership]], [[Parenting]], [[Anxiety]], [[Authenticity]]

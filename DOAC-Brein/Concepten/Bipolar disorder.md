@@ -28,4 +28,4 @@ afleveringen: 5
 - Een patiënt met bipolaire stoornis type 2 had bij elk huwelijksconflict suïcidale gedachten, maar deze verdwenen telkens in ketose terwijl het conflict bleef. Veel mensen ervaren ketose als buffer die ruimte geeft om minder reflexmatig te reageren. — [[0429 - Keto Diet Specialist What The Keto Diet Is Really Doing To Your Body! Can]] `1:07:00`
 
 ## Verwant
-[[Trauma]], [[Anxiety]], [[Happiness]], [[Depression]], [[Mental health]], [[Sleep]], [[Empathy]], [[Parenting]], [[Exercise]], [[Suicidal ideation]], [[Antidepressants]], [[Leadership]], [[Addiction]], [[Intermittent fasting]], [[ADHD]]
+[[Depression]], [[Trauma]], [[Anxiety]], [[Happiness]], [[Leadership]], [[Empathy]], [[Parenting]], [[Sleep]], [[Antidepressants]], [[Suicidal ideation]], [[Exercise]], [[Mental health]], [[Addiction]], [[Intermittent fasting]], [[Insulin resistance]]

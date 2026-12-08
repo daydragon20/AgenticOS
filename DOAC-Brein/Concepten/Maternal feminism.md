@@ -15,4 +15,4 @@ afleveringen: 1
 - Perry: de beste voorspellers van aantal kinderen in lagevruchtbaarheidssamenlevingen zijn religie en conservatisme; Republikeinen kregen vroeger evenveel kinderen als Democraten, nu veel meer. Een niet-vruchtbaar feminisme sterft uit; ze pleit voor 'fertiel feminisme'. ⚠️ — [[0485 - THE FEMINISM DEBATE Is Feminism Betraying Women The Hidden Risk Of Casual]] `1:52:46`
 
 ## Verwant
-[[Educational gender gap]], [[Vasopressin]], [[Agency]], [[Oxytocin]], [[Autonomy]], [[Gender roles]], [[Emotional regulation]], [[Sexual revolution]], [[Dual income]], [[Sociosexuality]], [[Chivalry]], [[Emotional freedom]], [[Narcissism]], [[Manosphere]], [[Pornography]]
+[[Gender roles]], [[Sociosexuality]], [[Emotional freedom]], [[Dual income]], [[Autonomy]], [[Educational gender gap]], [[Oxytocin]], [[Emotional regulation]], [[Attachment]], [[Guilt]], [[Chivalry]], [[Narcissism]], [[Vasopressin]], [[Sexual revolution]], [[Parental leave]]

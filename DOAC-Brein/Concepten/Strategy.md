@@ -48,4 +48,4 @@ afleveringen: 7
 - **Strategisch reageren op provocatie**: Beslis niet te reageren en neem afstand → Vraag wat de ander wil en wat de situatie oplost → Speel door hoe ze reageren op jouw zet → Kies de zet die jou controle geeft → Schrijf een emotionele reactie, bewaar die als concept en lees na een week — [[0334 - The Manipulation Expert You're Being Manipulated!, Use Jealousy To Manipu]] `1:42:27`
 
 ## Verwant
-[[Entrepreneurship]], [[Risk taking]], [[Work-life balance]], [[Resilience]], [[Happiness]], [[Self-awareness]], [[Leadership]], [[Imposter syndrome]], [[Negotiation]], [[Team building]], [[Company culture]], [[Innovation]], [[Parenting]], [[Purpose]], [[Goal setting]]
+[[Entrepreneurship]], [[Risk taking]], [[Work-life balance]], [[Resilience]], [[Leadership]], [[Self-awareness]], [[Happiness]], [[Imposter syndrome]], [[Company culture]], [[Team building]], [[Negotiation]], [[Innovation]], [[Purpose]], [[Parenting]], [[Luck]]

@@ -15,4 +15,4 @@ afleveringen: 1
 - Een 10%-plafond op creditcardrente vermindert volgens hem overal waar het is geprobeerd het beschikbare krediet, omdat banken niet kunnen lenen tegen 10% bij zoveel wanbetalingen. — [[0638 - AI Bubble JPMorgan's Michael Cembalest on the Risk of a Market Crash]] `52:19`
 
 ## Verwant
-[[Labor market AI impact]], [[Retirement savings rate]], [[Recession]], [[Open-weight model]], [[Circular financing]], [[Sports betting]], [[Commodity prices]], [[Total factor productivity]], [[PEG ratio]], [[Cash vs bonds]], [[Nvidia]], [[Credit spread]], [[Yield curve]], [[Neocloud]], [[Diversification]]
+[[Housing market]], [[Labor market AI impact]], [[Yield curve]], [[Open-weight model]], [[Credit spread]], [[Sports betting]], [[Recession]], [[Diversification]], [[Price discovery]], [[Retirement savings rate]], [[Means testing]], [[Circular financing]], [[Reserve currency]], [[Europe economy]], [[Learning]]

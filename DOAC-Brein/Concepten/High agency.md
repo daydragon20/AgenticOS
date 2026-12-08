@@ -28,4 +28,4 @@ afleveringen: 2
 - De verschuiving: spieren zijn vervangen in de industriële revolutie, intellect nu; wat overblijft zijn emoties en agency, en hoge-agency mensen zullen floreren. — [[0469 - AI AGENTS EMERGENCY DEBATE These Jobs Won't Exist In 24 Months! Containme]] `47:58`
 
 ## Verwant
-[[Authenticity]], [[Persistence]], [[Validation seeking]], [[Privilege]], [[Social media]], [[Fearlessness]], [[Compounding]], [[Hustle]], [[Management]], [[Exit]], [[Patience]], [[Entrepreneurship]], [[Parenting]], [[Plan B]], [[Daily vlog]]
+[[Authenticity]], [[Fearlessness]], [[Creativity]], [[Luck]], [[Privilege]], [[Hustle]], [[Fame]], [[Parenting]], [[Compounding]], [[Failure]], [[Social media]], [[Plan B]], [[Persistence]], [[Self-efficacy]], [[Patience]]

@@ -14,4 +14,4 @@ afleveringen: 1
 - Zij en haar ex-verloofde Jack blijven zakelijk samenwerken; ze mist de romantische vonk maar voelt een diepe vriendschap, en ziet zijn happiness als belangrijk. — [[0058 - How She Built Her Confidence, and Then an Empire with Krissy Cela]] `30:08`
 
 ## Verwant
-[[Authenticity]], [[Self-worth]], [[Habit formation]], [[Social media]], [[Exercise as therapy]], [[Entrepreneurship]], [[Gambling addiction]], [[Regret]], [[Self-criticism]], [[Community]], [[Friendship]], [[Romantic relationship]], [[Intrinsic motivation]], [[Work-life balance]], [[Brand building]]
+[[Friendship]], [[Depression]], [[Self-confidence]], [[Brand building]], [[Authenticity]], [[Gambling addiction]], [[Romantic relationship]], [[Exercise as therapy]], [[Work-life balance]], [[Regret]], [[Bullying]], [[Self-worth]], [[Representation]], [[Self-criticism]], [[Discipline]]

@@ -15,4 +15,4 @@ afleveringen: 2
 - **Bank worden voor een vertrouwensmarkt**: Interview de spelers en vind wat er mis is met bestaande aanbieders → Wees eerlijk, consistent en betrouwbaar → Garandeer betalingen en neem het stiff-risico zelf → Check kredietwaardigheid van spelers voordat je krediet geeft — [[0273 - How I Manipulated The World's Richest Men “They Lost $100 Million In One]] `35:48`
 
 ## Verwant
-[[Negotiation]], [[Reputation]], [[Entrepreneurship]], [[Emotional regulation]], [[Parenting]], [[Manipulation]], [[Happiness]], [[Purpose]], [[Confidence]], [[Persistence]], [[Behavioral economics]], [[Self-worth]], [[Risk taking]], [[Fertility]], [[Relationships]]
+[[Manipulation]], [[Purpose]], [[Emotional regulation]], [[Negotiation]], [[Reputation]], [[Parenting]], [[Confidence]], [[Happiness]], [[Entrepreneurship]], [[Risk taking]], [[Isolation]], [[Wealth]], [[Autonomy]], [[Trauma]], [[Substance abuse]]

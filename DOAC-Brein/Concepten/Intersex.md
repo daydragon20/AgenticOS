@@ -16,4 +16,4 @@ afleveringen: 1
 - Biologisch geslacht is zelf een spectrum: intersekse variaties bestaan en artsen doen bij baby's vaak genitale ingrepen. Anti-trans wetten maken vaak een uitzondering voor intersekse kinderen, wat de binaire norm afdwingt. ⚠️ — [[0257 - Queer Eye Star Opens Up About Hitting Rock Bottom Jonathan Van Ness]] `1:03:59`
 
 ## Verwant
-[[Allyship]], [[Authenticity]], [[Harm reduction]], [[Addiction]], [[Vulnerability]], [[Pets]], [[Sexual abuse]], [[Therapy]], [[Relationships]], [[Window of tolerance]], [[Sex addiction]], [[Internal Family Systems]], [[Secure attachment]], [[Trauma]], [[Negativity bias]]
+[[Rock bottom]], [[Sexual abuse]], [[Vulnerability]], [[Creativity]], [[Methamphetamine]], [[Window of tolerance]], [[Trauma]], [[PACT therapy]], [[Internal Family Systems]], [[12-step program]], [[Authenticity]], [[Secure attachment]], [[Sex positivity]], [[Mindfulness]], [[Negativity bias]]

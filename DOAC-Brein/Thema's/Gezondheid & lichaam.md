@@ -3,10 +3,10 @@ type: thema
 ---
 # Gezondheid & lichaam
 
-97 afleveringen.
+105 afleveringen.
 
 ## Kernconcepten
-[[Sleep]], [[Insulin resistance]], [[Intermittent fasting]], [[Circadian rhythm]], [[Cortisol]], [[Stress]], [[Alcohol]], [[Protein]], [[Gut microbiome]], [[Ultra-processed food]], [[Dopamine]], [[Trauma]], [[Exercise]], [[Menopause]], [[Vitamin D]], [[Caffeine]], [[Depression]], [[Inflammation]], [[Testosterone]], [[Meditation]], [[Ketogenic diet]], [[Alzheimer's disease]], [[Mitochondria]], [[Sarcopenia]], [[GLP-1]], [[Breathwork]], [[Resilience]], [[Hormone replacement therapy]], [[Muscle mass]], [[Estrogen]], [[Anxiety]], [[Heart rate variability]], [[Sugar]], [[Obesity]], [[Fiber]], [[Omega-3]], [[Neuroplasticity]], [[Fasting]], [[Purpose]], [[Resistance training]]
+[[Sleep]], [[Insulin resistance]], [[Intermittent fasting]], [[Cortisol]], [[Circadian rhythm]], [[Stress]], [[Alcohol]], [[Gut microbiome]], [[Ultra-processed food]], [[Protein]], [[Dopamine]], [[Inflammation]], [[Exercise]], [[Menopause]], [[Ketogenic diet]], [[Vitamin D]], [[Trauma]], [[Caffeine]], [[Alzheimer's disease]], [[Depression]], [[Fasting]], [[Hormone replacement therapy]], [[Mitochondria]], [[Testosterone]], [[Omega-3]], [[GLP-1]], [[Meditation]], [[Muscle mass]], [[Visceral fat]], [[Estrogen]], [[Sarcopenia]], [[Breathwork]], [[Resilience]], [[Heart rate variability]], [[Sugar]], [[Obesity]], [[Fiber]], [[Creatine]], [[Anxiety]], [[Resistance training]]
 
 ## Afleveringen
 - [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]]
@@ -19,6 +19,14 @@ type: thema
 - [[0592 - Billionaire's WARNING I'm SELLING. The Crash Is Already Here!]]
 - [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]]
 - [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]]
+- [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]]
+- [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]]
+- [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]]
+- [[0509 - The Diabetes Doctor 80% Of Adults Are Heading For Chronic Disease! Keto’s]]
+- [[0507 - Water Fasting Scientist Surprising Link Between Fasting & Cancer! Fasting]]
+- [[0505 - Fat Burning Expert The Real Reason You Can’t Lose Weight! PCOS, Menopause]]
+- [[0501 - No.1 Herbal Medicine Expert This Over The Counter Drug Is Quietly Killing]]
+- [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]]
 - [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]]
 - [[0476 - Your Toes Can Predict If You'll Die Early And Heres's How To Fix Your Pla]]
 - [[0473 - How Alcohol Rewires Your Brain and Increases Cancer Risk by 40%! The Alco]]

@@ -23,4 +23,4 @@ afleveringen: 3
 - Zelf kunnen nadenken en je eigen kant kunnen bekritiseren is echte mannelijkheid; emotioneel schelden in YouTube-comments is dat niet. Mannelijkheid is zelfbeheersing. — [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]] `1:55:27`
 
 ## Verwant
-[[Creativity]], [[Resilience]], [[Gratitude]], [[Vulnerability]], [[Empathy]], [[Power]], [[Mastery]], [[Human nature]], [[Life's task]], [[Narcissism]], [[Learning by doing]], [[Body language]], [[Confidence]], [[Happiness]], [[Masculinity]]
+[[Creativity]], [[Resilience]], [[Vulnerability]], [[Gratitude]], [[Life's task]], [[Human nature]], [[Body language]], [[Narcissism]], [[Confidence]], [[Power]], [[Mastery]], [[Learning by doing]], [[Empathy]], [[Masculinity]], [[Self-awareness]]

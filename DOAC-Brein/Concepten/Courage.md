@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 10
+afleveringen: 11
 ---
 # Courage
 
-*Komt voor in 10 aflevering(en).*
+*Komt voor in 11 aflevering(en).*
 
 ## Hoe gasten het zien
 - Volgens Ben is moed niet gevechtsbereidheid maar de eerste stap zetten, zoals je moeder vertellen dat je toch het leger in wilt. — [[0069 - Suicidal Drug Addict To Elite Military Commando with Ben Williams]]
@@ -45,6 +45,7 @@ afleveringen: 10
 - Wat beginnende ondernemers denken te willen (een tactiek) is niet wat ze nodig hebben: de moed om fout te zitten en publiek schaamte te dragen. Hoe moeilijker de mentale gevangenis om uit te breken, hoe sterker het verhaal. — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]] `03:34`
 - Je bent pas lafaard als je angst je gedrag van je doel af laat sturen; moed is handelen ondanks angst. Hormozi is banger voor het etiket lafaard dan voor falen. — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]] `11:20`
 - Het winnende idee voor 2025 is de moed om jezelf te zijn; je moet vaak een diluted versie vermijden want 'verdunning' wordt het werk van iedereen. Elk groot effect roept een even grote tegenkracht op. — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]] `39:34`
+- Een wrestlingmatch in Mali leerde hem dat je 'groot' wordt door de uitdaging aan te gaan, niet door te winnen. Beide partijen hielden respect voor elkaar, zelfs jaren later. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `01:18:14`
 - Coming out: hij erkende het pas ver in zijn twintigers omdat hij wilde dat het niet waar was; het proces eindigde met het vertellen aan een vriend toen hij burgemeester werd. Het keerpunt was de brief die hij schreef voor het geval hij niet terug zou komen uit Afghanistan: 'ik weet niet wat het is om verliefd te zijn'. Hij beloofde zichzelf het aan te pakken bij veilige terugkeer. — [[0603 - Pete Buttigieg Saving the American Dream Before Time Runs Out]] `1:46:04`
 - Zijn show draait om geen angst voor vragen en niet te tribaal zijn; hij kan zeggen dat hij fouten maakt en verbetert publiekelijk. — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]] `1:24:31`
 - Moed is besmettelijk: je kunt over controversiële zaken praten en het valt meestal mee met de reacties. — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]] `1:26:03`
@@ -53,4 +54,4 @@ afleveringen: 10
 - **Eerste stap uit een verslaving en leegte (Bens route)**: Herinner je wat je als kind wilde worden; ga zitten met de vraag wat je echt wilt. → Vertel het aan iemand die dichtbij staat en zoek steun (bij hem moeder en vriendin). → Gooi de middelen weg en begin direct met kleine gezonde stappen: hardlopen, gezond eten, opruimen. → Begin een concreet traject met een einddoel (sollicitatie, selectie) en werk eraan met fysieke training. → Haal de eerste mijlpaal en erken die voor jezelf. — [[0069 - Suicidal Drug Addict To Elite Military Commando with Ben Williams]] `31:06`
 
 ## Verwant
-[[Resilience]], [[Trauma]], [[Work-life balance]], [[Happiness]], [[Leadership]], [[Addiction]], [[Purpose]], [[Parenting]], [[Marketing]], [[Therapy]], [[Entrepreneurship]], [[Decision making]], [[Responsibility]], [[Grief]], [[Persistence]]
+[[Resilience]], [[Trauma]], [[Leadership]], [[Work-life balance]], [[Happiness]], [[Parenting]], [[Addiction]], [[Purpose]], [[Grief]], [[Career]], [[Marketing]], [[Therapy]], [[Decision making]], [[Entrepreneurship]], [[Responsibility]]

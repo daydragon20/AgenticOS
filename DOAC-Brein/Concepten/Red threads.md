@@ -20,4 +20,4 @@ afleveringen: 1
 - **Rode draden in je werk weven**: Word wakker en vraag: welke rode draden kan ik vandaag weven (misschien vijf)? → Kies later een dag die helemaal rood is. → Vraag om meer van dat werk voor meer klanten of collega's. → Leer de vaardigheid die erbij hoort (bijvoorbeeld software voor e-mails die mensen openen). → Als na zes maanden niets past, neem dan een grotere stap en laat je liefde je gids zijn. — [[0140 - How To Find Ultimate Fulfilment At Work Marcus Buckingham]] `1:09:02`
 
 ## Verwant
-[[Weakness]], [[Person-job fit]], [[Strengths]], [[Teams]], [[Peter principle]], [[Employee engagement]], [[Active listening]], [[Meditation]], [[Theory X and Y]], [[Check-in]], [[Relationship]], [[Feedback]], [[Flow]], [[Burnout]], [[Love at work]]
+[[Stammering]], [[Marketing & sales]], [[Ouderschap & opvoeding]], [[Relationship]], [[Carrière & werk]], [[Psychometrics]], [[Meditation]], [[Promotion]], [[Check-in]], [[Communicatie & invloed]], [[Person-job fit]], [[Growth mindset]], [[Strengths]], [[Manager]], [[Love at work]]

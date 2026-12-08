@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 37
+afleveringen: 39
 ---
 # Mindfulness
 
-*Komt voor in 37 aflevering(en).*
+*Komt voor in 39 aflevering(en).*
 
 ## Hoe gasten het zien
 - Aanwezig zijn in het nu: depressie hoort bij het verleden, angst bij de toekomst, rust bij het heden. — [[0002 - E2 Happiness, Meditation & Weird Wins]]
@@ -29,6 +29,7 @@ afleveringen: 37
 - Genieten van het heden; snelste weg is delusioneel zelfvergevend zijn. — [[0421 - The Leading Body Language & Behaviour Expert Manipulation Tricks The Mili]]
 - Aanwezig zijn in het moment zonder te hunkeren naar een beloning erna, en het ongemak toelaten. — [[0424 - The Dopamine Expert Doing This Once A Day Fixes Your Dopamine! What Alcoh]]
 - Aanwezig zijn en minder gestuurd worden door afleiding en negatief denken; ook inzetbaar in microscopische momenten overdag. — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]]
+- In het moment leven als vaardigheid die hij als arts leerde. — [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]]
 
 ## Advies
 - **Probeer meditatie, ook als je hoofd nooit stilstaat.** — Het helpt in het heden te zijn, wat angst over de toekomst en piekeren over het verleden vermindert. — [[0002 - E2 Happiness, Meditation & Weird Wins]] `37:15`
@@ -66,6 +67,7 @@ afleveringen: 37
 - **Laat ongemak toe en wees aanwezig zonder te mikken op een beloning erna.** — Controleverlies over comfort loslaten maakt minder angstig en geeft ruimte voor vreugde; acceptatie verlicht lijden. — [[0424 - The Dopamine Expert Doing This Once A Day Fixes Your Dopamine! What Alcoh]] `1:08:29`
 - **Pas je doen aan in plaats van in je verleden te blijven hangen: je bent wat je nu doet.** — Identiteit is geen essentie; wat je nu doet bepaalt de ervaring. — [[0462 - Top Neuroscientist Anxiety Is A Predictive Error In The Brain! Heres The]] `2:01:03`
 - **Doe micro-momenten van meditatie in wachtrijen, files en luchthavens.** — Je herbedraadt je stressreactie en leert dat je met stilstand kalm kunt omgaan, waardoor je minder angstig wordt. — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]] `1:25:00`
+- **Leef in het moment en verwerk verlies zonder jezelf te beschuldigen.** — Het leven vindt alleen nu plaats. — [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]] `01:50:49`
 - **Neem de tijd om in het moment aanwezig te zijn en schoonheid te zien.** — Kerr leerde dit door zijn kanker; betekenis zit in beleving, niet in presteren. — [[0625 - What Do 1,500 Dying Patients Reveal About Love, Regret & The Afterlife]] `1:14:26`
 
 ## Inzichten
@@ -111,6 +113,8 @@ afleveringen: 37
 - Het deel van je geest dat naar je woede kijkt kan niet zelf boos zijn; zo ontdek je een observerend bewustzijn dat groter is dan de emotie, zoals de lucht groter is dan de wolken. — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]] `36:50`
 - Meditatie maakt een CEO niet slap of afgestompt maar precies en aanwezig; je werkt harder met minder vermoeidheid en vraagt je meer af waarom je doet wat je doet. — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]] `41:32`
 - Kalmte betekent niet getranquilliseerd zijn maar met een koel hoofd onder druk precies en doelgericht kunnen blijven. — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]] `45:13`
+- Een groot deel van wat we denken te willen is ons ingeprent door media en reclame (hij kan zelfs in een natuurretraite niet zonder supermarkt voor rijstwafels); vraag je af wat je werkelijk nodig hebt. — [[0499 - Ex-Google Exec (Mo Gawdat) on AI The Next 15 Years Will Be Hell Before We]] `01:19:18`
+- Als arts leerde hij in het moment te leven: nadenken over wat je niet kon doen of de toekomst bederft de aandacht; je bent alleen met degene voor je. — [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]] `01:50:49`
 - Hij ging naar ibogaine om aanwezig te zijn bij zijn zoon en vrouw omdat zijn gedachten altijd bij zijn zaken waren. — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]] `51:41`
 - Na zijn eigen diagnose (stadium 4 kanker) is Kerr niet langer bang voor het sterfproces: angst werd minder gericht op zichzelf, hij kwam tot stilstand en leerde aanwezig te zijn, wat hem schoonheid liet zien in dingen als wilgenbomen die hij decennia eerder plantte. — [[0625 - What Do 1,500 Dying Patients Reveal About Love, Regret & The Afterlife]] `1:12:52`
 - Betekenis zit in de beleving, niet in doen of presteren, zoals Frankl beschrijft: gevangenen die samen naar een zonsondergang kijken. — [[0625 - What Do 1,500 Dying Patients Reveal About Love, Regret & The Afterlife]] `1:15:27`
@@ -132,4 +136,4 @@ afleveringen: 37
 - **Micro-moment van mindfulness**: Voel de grond onder je voeten. → Merk je schouders op en laat ze zakken. → Merk je ademhaling op. → Doe dit in wachtrijen en files in plaats van je telefoon te pakken. — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]] `1:25:00`
 
 ## Verwant
-[[Trauma]], [[Relationships]], [[Grief]], [[Purpose]], [[Authenticity]], [[Communication]], [[Parenting]], [[Sleep]], [[Social media]], [[Happiness]], [[Resilience]], [[Exercise]], [[Stress]], [[Loneliness]], [[Leadership]]
+[[Grief]], [[Trauma]], [[Relationships]], [[Purpose]], [[Communication]], [[Authenticity]], [[Sleep]], [[Happiness]], [[Parenting]], [[Exercise]], [[Social media]], [[Resilience]], [[Stress]], [[Leadership]], [[Depression]]

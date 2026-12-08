@@ -26,4 +26,4 @@ afleveringen: 2
 - **Vijfjaarsplan met jaardoelen**: Schrijf op hoe de wereld er over vijf jaar uitziet → Bepaal wat je in een jaar gaat bereiken → Stel harde (geen simpele) doelen, zoals OKR's → Meet elk kwartaal en beschouw 70% als goed → Pas aan wat niet werkt en faal snel — [[0403 - Ex Google CEO AI Is Creating Deadly Viruses! If We See This, We Must Turn]] `1:05:30`
 
 ## Verwant
-[[Social media]], [[Universal basic income]], [[Artificial intelligence]], [[Leadership]], [[Biosecurity]], [[Product-market fit]], [[Remote work]], [[Emergent behavior]], [[Reinforcement learning from human feedback]], [[Education]], [[Healthcare]], [[70-20-10 rule]], [[Misinformation]], [[OKR]], [[Proliferation]]
+[[Universal basic income]], [[Leadership]], [[Social media]], [[Artificial intelligence]], [[Fail fast]], [[Remote work]], [[Education]], [[Company culture]], [[Critical thinking]], [[Recommendation algorithm]], [[Warfare]], [[Intrapreneurship]], [[Reinforcement learning from human feedback]], [[Proliferation]], [[Biosecurity]]

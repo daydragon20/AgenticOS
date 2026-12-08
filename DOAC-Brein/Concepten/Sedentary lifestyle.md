@@ -27,4 +27,4 @@ afleveringen: 2
 - **Gewichtsvest-wandelen**: Start met een vest van 5 tot 7 lb → Bel of vergader wandelend → Bouw het gewicht langzaam op (tot 20 lb) — [[0388 - The Anti-Obesity Doctor If You Don't Exercise, This Is What's Happening T]] `1:21:40`
 
 ## Verwant
-[[Burnout]], [[Nature]], [[Long-term values]], [[Consistency]], [[Validation seeking]], [[Extrinsic motivation]], [[Monogamy]], [[Anxiety]], [[Intrinsic motivation]], [[Marriage]], [[Evolutionary mismatch]], [[Opportunity cost]], [[Freelancing]], [[Motivation]], [[Loneliness]]
+[[Burnout]], [[Long-term values]], [[Conformity]], [[Monogamy]], [[Purpose]], [[Depression]], [[Social connection]], [[Value of time]], [[Marriage]], [[Insecurity]], [[Extrinsic motivation]], [[Loneliness]], [[Opportunity cost]], [[Nature]], [[Freelancing]]

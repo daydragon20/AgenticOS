@@ -58,4 +58,4 @@ afleveringen: 16
 - Het enige echte risico is wedden op iets waar je geen invloed op hebt; wedden op jezelf is nul risico omdat je zelf kunt doen wat nodig is (harder werken, excuses maken, scherp zijn). — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]] `1:27:59`
 
 ## Verwant
-[[Happiness]], [[Resilience]], [[Leadership]], [[Entrepreneurship]], [[Parenting]], [[Communication]], [[Motivation]], [[Work-life balance]], [[Compound interest]], [[Anxiety]], [[Relationships]], [[Storytelling]], [[Career]], [[Artificial intelligence]], [[Empathy]]
+[[Happiness]], [[Resilience]], [[Leadership]], [[Entrepreneurship]], [[Parenting]], [[Communication]], [[Motivation]], [[Work-life balance]], [[Compound interest]], [[Anxiety]], [[Relationships]], [[Storytelling]], [[Career]], [[Artificial intelligence]], [[Marketing]]

@@ -15,4 +15,4 @@ afleveringen: 1
 - Volg wie fouten toegeeft en transparant is zonder 100% zekerheid; winst maken is niet per se kwaad, en Westerse geneeskunde corrigeert zichzelf juist actief. — [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]] `1:14:29`
 
 ## Verwant
-[[Homeostasis]], [[Advance care planning]], [[Addiction]], [[Marketing claims]], [[Sleep]], [[Empathy]], [[Longevity]], [[Vaping]], [[Social media]], [[Calorie balance]], [[Gut microbiome]], [[Fiber]], [[Animal studies]], [[Genetic testing]], [[Exercise]]
+[[Supplements]], [[Homeostasis]], [[Burden of proof]], [[Shared decision making]], [[Depression]], [[Trauma]], [[Medication side effects]], [[Advance care planning]], [[Relationship]], [[Mental health stigma]], [[Loneliness]], [[Gut microbiome]], [[End-of-life care]], [[Evidence-based medicine]], [[Empathy]]

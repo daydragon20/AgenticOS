@@ -26,4 +26,4 @@ afleveringen: 1
 - Spier stoot bij training myokines uit (zoals interleukine-6 en -15) die het brein (stemming, neurogenese), lever en nieren beïnvloeden en ontsteking kunnen tegengaan; dat verklaart waarom minder bewegen stemming en motivatie verlaagt. — [[0388 - The Anti-Obesity Doctor If You Don't Exercise, This Is What's Happening T]] `1:42:52`
 
 ## Verwant
-[[Mindset]], [[Standards]], [[Myosteatosis]], [[Anabolic resistance]], [[Self-worth]], [[Fertility]], [[Longevity]], [[Myokines]], [[Hypertrophy]], [[Parenting]], [[Body composition]], [[Burnout]], [[Ozempic]], [[Alzheimer's disease]], [[Obesity]]
+[[Resistance training]], [[Dopamine]], [[Sarcopenia]], [[Hormone replacement therapy]], [[Testosterone]], [[Myosteatosis]], [[Insulin resistance]], [[Protein]], [[GLP-1 agonists]], [[Hypertrophy]], [[Obesity]], [[Ozempic]], [[Longevity]], [[Parenting]], [[Self-worth]]

@@ -29,4 +29,4 @@ afleveringen: 2
 - **Rode-lichttherapie tegen bijziendheid (onderzoeksopzet bij kinderen)**: Bureauapparaat in kliniek of thuis → 2 keer per dag, 's ochtends en 's avonds → Ca. 3 minuten per keer inkijken → Alleen onder medisch toezicht; zorg om te hoge lichtdichtheid — [[0390 - The No.1 Eye Doctor They’re Lying To You About Blue Light! The Truth Abou]] `58:06`
 
 ## Verwant
-[[Consumerism]], [[Prevention]], [[Mismatch disease]], [[Microbiome]], [[Diet]], [[Back pain]], [[Sedentary behaviour]], [[Visceral fat]], [[Bone density]], [[Intermittent fasting]], [[Paleo fantasy]], [[Chronic stress]], [[Starvation response]], [[Cancer]], [[Dis-evolution]]
+[[Menstrual cycle]], [[Dieting]], [[Visceral fat]], [[Autoimmune disease]], [[Mismatch disease]], [[Dis-evolution]], [[Body fat]], [[Insulin resistance]], [[Paleo fantasy]], [[Physical activity]], [[Bone density]], [[Nasal breathing]], [[Chronic stress]], [[Sedentary behaviour]], [[Osteoporosis]]

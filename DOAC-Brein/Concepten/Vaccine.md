@@ -14,4 +14,4 @@ afleveringen: 1
 - Zijn stemming hing af van het hebben van positieve projecten: constant het land sluiten was zwaar, het vooruitzicht van een vaccin eind 2020 veranderde zijn gemoed. — [[0392 - (EXCLUSIVE) Boris Johnson They Were Looking at Engineering The Virus And]] `01:31:26`
 
 ## Verwant
-[[Leading by example]], [[Mental health]], [[Equality of opportunity]], [[Bureaucracy]], [[Education policy]], [[Infrastructure]], [[Forgiveness]], [[Relationships]], [[Social media]], [[Lab leak hypothesis]], [[Coping mechanism]], [[Zoonotic disease]], [[Accountability]], [[Democracy]], [[Levelling up]]
+[[Zoonotic disease]], [[Humor]], [[Education policy]], [[Purpose]], [[Brexit]], [[Apology]], [[Infrastructure]], [[Democracy]], [[Self-esteem]], [[Leadership]], [[Political leadership]], [[Forgiveness]], [[Crisis management]], [[Cognitive bias]], [[Levelling up]]

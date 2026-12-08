@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 47
+afleveringen: 50
 ---
 # Meditation
 
-*Komt voor in 47 aflevering(en).*
+*Komt voor in 50 aflevering(en).*
 
 ## Hoe gasten het zien
 - Bewust aandacht richten (bij Steven op bladeren in de wind) om in het heden te zijn. — [[0002 - E2 Happiness, Meditation & Weird Wins]]
@@ -48,6 +48,9 @@ afleveringen: 47
 - Aandacht oefenen om bewust te worden van onbewuste gedachten en emoties; het doel is veranderen, niet alleen ontspannen. — [[0450 - Dr. Joe Dispenza Secret To Living Without Fear & Anxiety Forever! Your Mi]]
 - Geen leegmaken van de geest maar een training in het veranderen van je relatie met je gedachten; je bent steeds bij de adem, merkt dat je afdwaalt, of keert terug. — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]]
 - Instrument om subjectieve ervaring te verkennen, vergelijkbaar met een telescoop voor de innerlijke wereld. — [[0491 - Dr K (Bad Habit Addiction Doctor) The Truth About Dopamine, Addiction, Po]]
+- Alle concepten loslaten en in stilte jezelf zijn; bron van Hoffmans creatieve ideeen. — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]]
+- Hij pleit voor een omgekeerde variant (Meet Becky): gedachten niet kalmeren maar volledig opschrijven. — [[0499 - Ex-Google Exec (Mo Gawdat) on AI The Next 15 Years Will Be Hell Before We]]
+- Specifieke praktijken (zoals chakra-meditaties, ohm-chanting, pranayama) kunnen volgens Dr. K gericht worden ingezet voor bepaalde problemen. — [[0515 - Atheist vs Christian vs Spiritual Thinker The Paperclip Problem That Expo]]
 - Transcendente meditatie met een privémantra, 20 minuten, liefst twee keer per dag; elke sessie is volgens zijn leraar een storting op de bank. — [[0617 - How Do You Know When Your Art Is Actually Finished]]
 
 ## Advies
@@ -124,6 +127,10 @@ afleveringen: 47
 - **Koppel meditatie aan wat je er echt van wilt, om het vol te houden.** — Als het een 'moeten' wordt, haak je af; als je ziet dat het je echte verlangen vervult, wil je het. — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]] `1:43:08`
 - **Zoek stilte op om je 'waarom' te laten opkomen.** — Het waarom komt van binnen en wordt overstemd door constante prikkels. — [[0491 - Dr K (Bad Habit Addiction Doctor) The Truth About Dopamine, Addiction, Po]] `1:28:13`
 - **Doe trataka: staar naar een kaarsvlam.** — Helpt je bij te zijn met jezelf zonder je slecht te voelen; geeft een boeiende zintuiglijke ervaring. — [[0491 - Dr K (Bad Habit Addiction Doctor) The Truth About Dopamine, Addiction, Po]] `1:34:57`
+- **Neem de stilte als route om jezelf te kennen: leg alle concepten en verhalen over jezelf neer.** — Gedachten zijn nuttig in het spel maar zijn geen waarheid over wie je bent. — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]] `27:27`
+- **Doe eerst je huiswerk (studie, kennis) en laat de nieuwe ideeen daarna uit de stilte komen.** — Hoffmans nieuwe ideeen komen uit de stilte, maar op basis van zijn studie. — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]] `50:11`
+- **Doe de oefening Meet Becky om je hoofd leeg te maken.** — Op papier zie je wat onzin is (doorstrepen) en wat actie vraagt. — [[0499 - Ex-Google Exec (Mo Gawdat) on AI The Next 15 Years Will Be Hell Before We]] `02:29:14`
+- **Probeer, als dit niet genoeg is, een spirituele praktijk of ga naar de kerk.** — Dr. K ziet beide als opties die subjectieve ervaring kunnen oproepen die het gevoel van doel versterkt. — [[0515 - Atheist vs Christian vs Spiritual Thinker The Paperclip Problem That Expo]] `3:08:34`
 - **Begin de dag met 10 ademhalingen meditatie.** — Test of je jezelf kunt organiseren; ook korte meditatie verhoogt glymfatische klaring. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `1:58:33`
 - **Leer transcendente meditatie of een andere meditatiepraktijk en doe die dagelijks.** — Het geeft diepte, grondt je in jezelf en bouwt op als een storting op de bank. — [[0617 - How Do You Know When Your Art Is Actually Finished]] `23:14`
 - **Zoek een praktijk die je in jezelf grondt en doe daarbij therapie als dat past.** — Je moet eerst weten wat jij voelt voordat je kunt weten wat bij jou past. — [[0617 - How Do You Know When Your Art Is Actually Finished]] `2:13:59`
@@ -219,6 +226,16 @@ afleveringen: 47
 - Meditatie werkt als telescoop of microscoop voor subjectieve ervaring: wie lang genoeg traint, neemt dingen waar die niet toegankelijk zijn voor gewone ervaring. ⚠️ — [[0491 - Dr K (Bad Habit Addiction Doctor) The Truth About Dopamine, Addiction, Po]] `1:09:28`
 - Spirituele ervaringen delen kost energie en voedt het ego; Dr. K vertelt ze daarom niet. — [[0491 - Dr K (Bad Habit Addiction Doctor) The Truth About Dopamine, Addiction, Po]] `1:11:01`
 - Een westerse therapeut doet iets bij je; oosterse tradities leren je het zelf doen (DIY), wat past bij het cultiveren van een 'waarom'. — [[0491 - Dr K (Bad Habit Addiction Doctor) The Truth About Dopamine, Addiction, Po]] `1:20:26`
+- Om te weten wie je bent leg je alle concepten, verhalen en identiteiten neer en wees je in stilte jezelf zonder iets tussen jou en jou; dan staat werkelijkheid tegenover werkelijkheid. — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]] `27:59`
+- Hoffman mediteert nu 3 tot 4 uur per dag. Alle creativiteit in zijn werk komt volgens hem uit de stilte, nadat hij zijn huiswerk gedaan heeft. — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]] `50:11`
+- Angst is een evolutionair terecht automatisch signaal; de vraag is of je er mee identificeert of de waarnemer ervan kunt zijn. Als je elke theorie over wie je bent loslaat, laat je volgens hem ook angst los, en gehechtheid loslaten geeft meer rust. — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]] `55:20`
+- Bij overlijden denkt Hoffman dat bewustzijn blijft; de beste benadering is wat in meditatie gebeurt: een alerte bewustzijn zonder inhoud dat alles in een instant kan creeren en loslaten. ⚠️ — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]] `59:29`
+- Bij meditatie kan pijn oplossen als je er naar kijkt en het accepteert (hij verwijst naar meer gevorderde mensen). Zijn eigen meditatie is niet alleen liefde en vrede maar vol zware emoties bij het loslaten van wat hij dacht te zijn. — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]] `1:25:26`
+- Elke religie heeft ook een spirituele praktijktraditie (priester versus yogi, swami; Sufisme, Kabbala, gnostici): religie is een structuur om een persoonlijke ervaring op te roepen. — [[0515 - Atheist vs Christian vs Spiritual Thinker The Paperclip Problem That Expo]] `1:09:35`
+- De religieuze ervaring is niet overdraagbaar; Pascal ('vuur') en Thomas van Aquino (liet de Summa onvoltooid na een ervaring) beschreven iets wat je niet kunt opschrijven. Het proces er naartoe kun je wel beschrijven. — [[0515 - Atheist vs Christian vs Spiritual Thinker The Paperclip Problem That Expo]] `2:34:21`
+- Dr. K stelt dat ego-oplossing de meest bewaarde kenmerk is van transformatie bij religieuze en psychedelische ervaringen over culturen heen en ziet dat als aanwijzing voor waarheid; psychedelica brengen je volgens hem maar tot ongeveer 6.000 voet, meditatie veel verder. ⚠️ — [[0515 - Atheist vs Christian vs Spiritual Thinker The Paperclip Problem That Expo]] `2:38:28`
+- Gebaseerd op een klein onderzoek zou hartchakra-meditatie (Anahata) bij depressie beter werken dan andere meditaties, en wortelchakra-meditatie hielp in Dr. K's ervaring bij verslaving; de bewijslast is dun. ⚠️ — [[0515 - Atheist vs Christian vs Spiritual Thinker The Paperclip Problem That Expo]] `2:49:21`
+- Dr. K schat dat de wetenschappelijke aanpak je tot ongeveer 8 of 9 op 10 betekenis brengt; het laatste stuk komt via directe ervaring van het transcendente, wat niet te verdedigen of over te dragen is. ⚠️ — [[0515 - Atheist vs Christian vs Spiritual Thinker The Paperclip Problem That Expo]] `2:31:47`
 - Hij had een jaar nodig na het uit huis gaan om te scheiden wat in zijn hoofd van hem was en wat van zijn ouders. Mensen herhalen vaak ambities van Instagram of ouders; zoek een praktijk die je in jezelf grondt (meditatie, therapie), en weet dat er geen snelle weg is. — [[0617 - How Do You Know When Your Art Is Actually Finished]] `2:12:28`
 
 ## Protocollen
@@ -252,7 +269,10 @@ afleveringen: 47
 - **Omgaan met afdwalen tijdens meditatie**: Merk dat je afdwaalt of onrustig wordt → Breng je aandacht bewust terug naar het huidige moment → Zie dit als een overwinning en herhaal dit — [[0450 - Dr. Joe Dispenza Secret To Living Without Fear & Anxiety Forever! Your Mi]] `23:54`
 - **Basismeditatie van 10 minuten (de gast leidt het voor)**: Zit rechtop op een stoel of op de grond; geen attributen nodig. → Stel een intentie van mededogen: je doet dit voor jezelf en alle wezens. → Voel je handen en het contact tussen huid en kleding (veel zenuwuiteinden in de vingers). → Breng je aandacht naar de schouders en laat de spanning zakken. → Merk je adem op zonder die te sturen; voel borst of buik rijzen en dalen. → Verfijn eventueel: voel de lucht bij neus of mond (door de neus als dat kan). → Merk je dat je bent afgedwaald, breng dan zachtjes je aandacht terug. → Sluit af met de intentie: draag de oefening op aan vrijheid, mededogen en geluk voor jezelf en alle wezens. → Beoordeel de sessie niet. — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]] `1:30:40`
 - **Trataka kaarsvlammeditatie**: Kijk 60 tot 300 seconden naar een kaarsvlam zonder te knipperen → Sluit je ogen → Concentreer op het nabeeld van de vlam — [[0491 - Dr K (Bad Habit Addiction Doctor) The Truth About Dopamine, Addiction, Po]] `1:34:57`
+- **Stilte-meditatie volgens Hoffman**: Ga zitten in absolute stilte met gesloten ogen. → Laat gedachten komen en negeer ze; zoek geen concept, verhaal of identiteit. → Laat alles los dat je over jezelf denkt (rollen, titels, theorieen). → Wees alleen jezelf, zonder iets tussen jou en jou. → Blijf bij opkomende emoties en accepteer ze; ze kunnen oplossen. — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]] `27:27`
+- **Meet Becky (gedachten-dump)**: Laat je brein volledig los en schrijf elke gedachte op papier. → Regel 1: erken elke gedachte (bijvoorbeeld 'ik hoor je'). → Regel 2: herhaal nooit een gedachte. → Ga door tot je brein gaat herhalen en daarna stil wordt. → Lees terug: streep onzin door en maak plannen van wat actie vraagt. → Doe dit ongeveer elke paar weken. — [[0499 - Ex-Google Exec (Mo Gawdat) on AI The Next 15 Years Will Be Hell Before We]] `02:29:14`
+- **Spirituele oefening om een transcendente ervaring te laten gebeuren (volgens Dr. K)**: Doe ohm-chanting → Neem de yogahouding siddhasana aan met de linkerhiel tegen het perineum → Doe pranayama die de ademhaling sterk vertraagt → Pas dieet en ademhaling aan en bouw het vermogen op om metabole acidose te verdragen → Laat het ego los en zet je open; de ervaring zelf kun je niet afdwingen — [[0515 - Atheist vs Christian vs Spiritual Thinker The Paperclip Problem That Expo]] `2:46:43`
 - **Transcendente meditatie (TM) zoals Rubin het beschrijft**: Leer het van een TM-leraar; je kunt het niet uit een boek leren → Je krijgt een privémantra (geluid) die je nooit hardop zegt of deelt → Zit met gesloten ogen en werk stil met de mantra zoals geleerd → Doe minstens 20 minuten, één keer per dag, bij voorkeur twee keer: bij het opstaan en voor het avondeten — [[0617 - How Do You Know When Your Art Is Actually Finished]] `23:14`
 
 ## Verwant
-[[Sleep]], [[Gratitude]], [[Loneliness]], [[Happiness]], [[Creativity]], [[Purpose]], [[Stress]], [[Trauma]], [[Social media]], [[Anxiety]], [[Addiction]], [[Neuroplasticity]], [[Relationships]], [[Identity]], [[Grief]]
+[[Sleep]], [[Gratitude]], [[Loneliness]], [[Happiness]], [[Creativity]], [[Purpose]], [[Trauma]], [[Stress]], [[Anxiety]], [[Social media]], [[Addiction]], [[Neuroplasticity]], [[Identity]], [[Relationships]], [[Grief]]

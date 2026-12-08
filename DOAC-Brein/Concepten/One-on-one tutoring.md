@@ -18,4 +18,4 @@ afleveringen: 1
 - Gezondheidszorg en onderwijs worden volgens Dan en Masad de grootste winstgebieden: wereldwijd gebrek aan huisartsen en scans die dagen wachten op beoordeling. — [[0469 - AI AGENTS EMERGENCY DEBATE These Jobs Won't Exist In 24 Months! Containme]] `2:01:32`
 
 ## Verwant
-[[Authenticity]], [[Hypernovelty]], [[Moat]], [[Containment]], [[AGI]], [[Collective action problem]], [[Universal basic income]], [[Prototyping]], [[Singularity]], [[Job displacement]], [[Emergence]], [[Meaning]], [[Autonomous weapons]], [[Complex systems]], [[Creation vs consumption]]
+[[Hypernovelty]], [[Complex systems]], [[Job displacement]], [[Moat]], [[Lifelong learning]], [[Meaning]], [[Misalignment]], [[Singularity]], [[Prototyping]], [[Autonomous weapons]], [[Vibe coding]], [[High agency]], [[Authenticity]], [[Universal basic income]], [[Emergence]]

@@ -26,4 +26,4 @@ afleveringen: 4
 - Perfectionisme in details is een kracht, maar mag niet giftig worden: pas je model aan zodat je het proces blijft liefhebben, en vergelijk je niet met anderen via rankings. Als je dat doet, ben je in een donkere plek. — [[0254 - How To TRANSFORM Your Life At Any Moment The Alcoholic Lawyer That Became]] `1:35:27`
 
 ## Verwant
-[[Work-life balance]], [[Burnout]], [[Community]], [[Intuition]], [[Company culture]], [[Loneliness]], [[Resilience]], [[Boundaries]], [[Leadership]], [[Goal setting]], [[Entrepreneurship]], [[Imposter syndrome]], [[Strategy]], [[Anxiety]], [[Consumerism]]
+[[Work-life balance]], [[Burnout]], [[Company culture]], [[Leadership]], [[Loneliness]], [[Boundaries]], [[Community]], [[Intuition]], [[Resilience]], [[Anxiety]], [[Imposter syndrome]], [[Strategy]], [[Goal setting]], [[Entrepreneurship]], [[Anger]]

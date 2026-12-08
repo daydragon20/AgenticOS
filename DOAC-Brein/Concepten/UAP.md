@@ -21,4 +21,4 @@ afleveringen: 1
 - Het Colares-incident in Brazilië (1977-78) werd door het Braziliaanse leger onderzocht, met directed-energy-achtig letsel bij lokalen en militairen; piloten uit Latijns-Amerika melden vergelijkbare ontmoetingen. ⚠️ — [[0399 - Ex-Pentagon Official The U.S Isn't Telling The Truth! Top-Secret UFO Enco]] `1:07:42`
 
 ## Verwant
-[[Threat assessment]], [[Military-industrial complex]], [[Hypersonic velocity]], [[Open-mindedness]], [[Scale of the universe]], [[Intelligence sharing]], [[Anthropomorphism]], [[Stigma]], [[AATIP]], [[Pale blue dot]], [[Pre-publication review]], [[Classified information]], [[Instantaneous acceleration]], [[Observables]], [[Fear]]
+[[Instantaneous acceleration]], [[Threat assessment]], [[Trans-medium travel]], [[AATIP]], [[Observables]], [[Pale blue dot]], [[Classified information]], [[Military-industrial complex]], [[Hypersonic velocity]], [[Pre-publication review]], [[Scale of the universe]], [[Sensor fusion]], [[Anthropomorphism]], [[Intelligence sharing]], [[Open-mindedness]]

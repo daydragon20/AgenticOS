@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 21
+afleveringen: 23
 ---
 # Curiosity
 
-*Komt voor in 21 aflevering(en).*
+*Komt voor in 23 aflevering(en).*
 
 ## Hoe gasten het zien
 - Vragen stellen en leren van iedereen, ook van jongeren, houdt je groeiende. — [[0076 - Rio Ferdinand Reveals The Training Ground & Dressing Room Secrets That Ma]]
@@ -21,6 +21,7 @@ afleveringen: 21
 - Nieuwsgierigheid naar mensen en cultuur als overlevingsstrategie, later de basis van haar marketingwerk. — [[0271 - CMO Of Netflix, Uber & Apple! Work Life Balance Is BAD Advice! I Lost My]]
 - Steeds 'waarom' vragen bij symptomen en gedrag; de sleutel om trauma op te sporen. — [[0335 - The Childhood Trauma Doctor Your Childhood Trauma Changes The Shape Of Yo]]
 - Cowell stelde in de postkamer steeds vragen aan elke afdeling en leerde zo hoe de muziekindustrie werkte. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]]
+- Van de vragen houden in plaats van alleen antwoorden zoeken; de rand van onze onwetendheid groeit mee met onze kennis. — [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]]
 - Scholen horen nieuwsgierigheid te voeden; wie nieuwsgierig blijft wil niet uit school weg. — [[0596 - Neil deGrasse Tyson Aliens, Simulation Theory and Black Holes]]
 - Assertieve nieuwsgierigheid (wat, hoe, waarom, wanneer) als remedie tegen te veel praten. — [[0614 - Vanessa Van Edwards The Conversation Habit That Makes Smart People Unlika]]
 
@@ -43,6 +44,11 @@ afleveringen: 21
 - **Wees nieuwsgierig naar waarom mensen kiezen wat ze kiezen.** — Zonder nieuwsgierigheid ben je slecht in marketing. — [[0271 - CMO Of Netflix, Uber & Apple! Work Life Balance Is BAD Advice! I Lost My]] `1:30:28`
 - **Wees nieuwsgierig naar het waarom achter klachten en gedrag.** — Zo vind je de wortel en niet alleen het oppervlak; zonder nieuwsgierigheid ontdek je het trauma niet. — [[0335 - The Childhood Trauma Doctor Your Childhood Trauma Changes The Shape Of Yo]] `44:48`
 - **Stel vragen en leer elke afdeling kennen als je laag in een organisatie begint.** — Zo leerde Cowell hoe de industrie werkt en werd hij opgemerkt. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `19:17`
+- **Blijf nieuwsgierig als een kind en denk niet dat je alles weet.** — Op het moment dat je denkt alles te weten, mis je de verbazingwekkende werkelijkheid. — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]] `1:40:59`
+- **Leer kinderen vroeg wetenschappelijk denken.** — Dan kan niemand hen uitbuiten op basis van gebrek aan kennis over het objectieve universum. — [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]] `1:34:33`
+- **Houd van de vragen zelf en blijf nieuwsgierig.** — Met elke nieuwe kennis komen vragen binnen bereik die je eerder niet kon bedenken. — [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]] `1:30:24`
+- **Vul onbekende dingen niet met een voorbarig antwoord in, zoals 'het is God'.** — Wie het mysterie meteen invult, stopt met onderzoeken en is niet bruikbaar in het lab. — [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]] `1:40:46`
+- **Laat je ideeën dagelijks uitdagen en overwaardeer je eigen gedachten niet.** — Het houdt je nederig op de rand van je onwetendheid. — [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]] `2:03:02`
 - **Creëer zelf betekenis in je leven.** — Dat vergroot kennis, wijsheid en geluk, en je maakt de wereld beter door je bestaan. — [[0596 - Neil deGrasse Tyson Aliens, Simulation Theory and Black Holes]] `1:35:57`
 - **Vraag bij een overpraat-situatie 'Is het mijn beurt?' en wees nieuwsgierig.** — Het doorbreekt een patroon en test of er wederzijdse nieuwsgierigheid is. — [[0614 - Vanessa Van Edwards The Conversation Habit That Makes Smart People Unlika]] `56:42`
 
@@ -86,6 +92,12 @@ afleveringen: 21
 - De geneeskunde kijkt naar het oppervlak (u drinkt te veel, u bent depressief) in plaats van naar het waarom. Nieuwsgierigheid, bijvoorbeeld door te zien wanneer de klachten begonnen, leidt vaak naar een gebeurtenis die eerder onopgemerkt bleef. Sommige depressie is puur biologisch (een familie die elke 9-12 maanden depressief wordt), maar dat is de minderheid. — [[0335 - The Childhood Trauma Doctor Your Childhood Trauma Changes The Shape Of Yo]] `44:48`
 - In de postkamer stelde hij aan elke afdeling vragen en leerde zo hoe muziekuitgeverij werkte; hij zag ook de grote cheques binnenkomen. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `19:17`
 - Hij was charmant irritant: beleefd, op tijd en altijd vragend of hij nog iets kon doen, waardoor hij het gezelschapsdier van het bedrijf werd. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `20:19`
+- Hoffman's praktische kern: bemin je naaste als jezelf omdat je naaste jijzelf is, en blijf met een kinderlijke nieuwsgierigheid openstaan: op het moment dat je denkt alles te weten mis je de verbazingwekkende werkelijkheid. — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]] `1:40:28`
+- Naarmate ons kennisgebied groeit, groeit ook de rand van onze onwetendheid; er is niet één vraag die ertoe doet, maar vragen die we nog niet kunnen bedenken. Leer van de vragen zelf te houden. — [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]] `1:30:24`
+- Sommige vragen zijn onzinnig (bij welke temperatuur smelt het getal zeven), maar je weet niet altijd welke; de maan als kaas was ooit een legitieme vraag. Grote wetenschappers zijn goed in welke vragen ze stellen. — [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]] `1:31:59`
+- Betekenis is persoonlijk; hij zoekt niet maar creëert betekenis omdat hij die kan sturen, en houdt van goochelen omdat het hem herinnert dat hij nog voor de gek gehouden kan worden. — [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]] `1:33:01`
+- Wie bij elke onbekende 'God' invult, stopt met onderzoeken; zo iemand loopt niet de lab in om donkere materie te bestuderen. God als schuilplaats voor wat de wetenschap nog niet weet is een steeds kleiner wordend gebied. — [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]] `1:40:15`
+- Overwaardeer nooit je eigen gedachten; laat je dagelijks vernederen door nieuwe ideeën die uitdagen wat je denkt. Oude wetenschapsboeken lezen laat zien hoe stellig mensen over hun toen kennis waren. — [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]] `2:03:02`
 - Mensen slapen op hun rug en zien dan 's nachts de hemel; Tyson speculeert dat nieuwsgierigheid naar de nachthemel en goden in de lucht daaruit voortkomt. Hij noemt het nadrukkelijk speculatie. ⚠️ — [[0596 - Neil deGrasse Tyson Aliens, Simulation Theory and Black Holes]] `03:39`
 - Scholen leren geen nieuwsgierigheid: kinderen tellen af tot het einde van de les, de dag en de school; als school nieuwsgierigheid voedde, zouden ze niet weg willen en blijven leren. — [[0596 - Neil deGrasse Tyson Aliens, Simulation Theory and Black Holes]] `1:43:39`
 - Howard Stern maakt information gaps ('het gekste dat je ooit deed') die het brein moeten dichten; Vanessa analyseerde duizenden transcripten van hem. — [[0614 - Vanessa Van Edwards The Conversation Habit That Makes Smart People Unlika]] `15:26`
@@ -99,4 +111,4 @@ afleveringen: 21
 - **Nieuwsgierigheid trainen**: Laat iemand één ding noemen dat niet klopt of beter kan → Vraag een tweede en een derde → Coach als het niet lukt → Herhaal met tien voorbeelden (bijvoorbeeld advertenties) — [[0260 - The Psychology Master The Colour That Makes You Attractive, How Your Name]] `38:41`
 
 ## Verwant
-[[Parenting]], [[Mental health]], [[Relationships]], [[Creativity]], [[Leadership]], [[Resilience]], [[Work-life balance]], [[Habit]], [[Career]], [[Grief]], [[Authenticity]], [[Empathy]], [[Happiness]], [[Storytelling]], [[Social media]]
+[[Parenting]], [[Creativity]], [[Leadership]], [[Grief]], [[Relationships]], [[Mental health]], [[Resilience]], [[Work-life balance]], [[Habit]], [[Career]], [[Social media]], [[Empathy]], [[Happiness]], [[Authenticity]], [[Storytelling]]

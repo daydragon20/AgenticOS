@@ -3,10 +3,10 @@ type: thema
 ---
 # Voeding
 
-58 afleveringen.
+65 afleveringen.
 
 ## Kernconcepten
-[[Insulin resistance]], [[Sleep]], [[Intermittent fasting]], [[Gut microbiome]], [[Ultra-processed food]], [[Cortisol]], [[Protein]], [[Circadian rhythm]], [[Ketogenic diet]], [[Sugar]], [[Alcohol]], [[Mitochondria]], [[Omega-3]], [[Fiber]], [[Inflammation]], [[Sarcopenia]], [[Fasting]], [[Exercise]], [[Muscle mass]], [[Resistance training]], [[Visceral fat]], [[Vitamin D]], [[Dopamine]], [[Alzheimer's disease]], [[Menopause]], [[Depression]], [[Caffeine]], [[Hormone replacement therapy]], [[Creatine]], [[GLP-1]], [[Anxiety]], [[Obesity]], [[Estrogen]], [[Stress]], [[ADHD]], [[Added sugar]], [[Satiety]], [[Breathwork]], [[Chronic inflammation]], [[Continuous glucose monitor]]
+[[Insulin resistance]], [[Sleep]], [[Intermittent fasting]], [[Gut microbiome]], [[Ultra-processed food]], [[Ketogenic diet]], [[Cortisol]], [[Protein]], [[Omega-3]], [[Circadian rhythm]], [[Fasting]], [[Inflammation]], [[Sugar]], [[Visceral fat]], [[Dopamine]], [[Mitochondria]], [[Exercise]], [[Fiber]], [[Alcohol]], [[Vitamin D]], [[Alzheimer's disease]], [[Muscle mass]], [[Resistance training]], [[Autophagy]], [[Menopause]], [[Sarcopenia]], [[Creatine]], [[Caffeine]], [[Hormone replacement therapy]], [[GLP-1]], [[Depression]], [[Obesity]], [[Continuous glucose monitor]], [[Insulin]], [[PCOS]], [[Stress]], [[Anxiety]], [[Added sugar]], [[Chronic inflammation]], [[Estrogen]]
 
 ## Afleveringen
 - [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]]
@@ -16,6 +16,13 @@ type: thema
 - [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]]
 - [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]]
 - [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]]
+- [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]]
+- [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]]
+- [[0509 - The Diabetes Doctor 80% Of Adults Are Heading For Chronic Disease! Keto’s]]
+- [[0507 - Water Fasting Scientist Surprising Link Between Fasting & Cancer! Fasting]]
+- [[0505 - Fat Burning Expert The Real Reason You Can’t Lose Weight! PCOS, Menopause]]
+- [[0501 - No.1 Herbal Medicine Expert This Over The Counter Drug Is Quietly Killing]]
+- [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]]
 - [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]]
 - [[0470 - The Truth About Creatine, Belly Fat, and Getting Shredded! Jeff Cavaliere]]
 - [[0461 - The Silenced Scientist The Cure For Alzheimer's Already Exists! Doctors A]]

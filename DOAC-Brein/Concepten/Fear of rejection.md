@@ -13,4 +13,4 @@ afleveringen: 1
 - Angst voor afwijzing heeft volgens de host een evolutionaire wortel: uit de stam gezet worden betekende dood. Gast overwon sociale angst door honderden oefenpogingen tijdens zijn tienerjaren. ⚠️ — [[0171 - Making $100 Million A Year Eating Raw Liver Liver King]] `1:36:31`
 
 ## Verwant
-[[PANDAS]], [[EMF]], [[Blue light]], [[Mobility]], [[Relationships]], [[Fasting]], [[Accountability]], [[Circadian rhythm]], [[Screen time]], [[Entrepreneurship]], [[Monogamy]], [[Public speaking anxiety]], [[Ancestral health]], [[Parenting]], [[Organ meat]]
+[[Monogamy]], [[Rite of passage]], [[Beweging]], [[Wealth]], [[Seed oil]], [[EMF]], [[Emotional intelligence]], [[Cold exposure]], [[Mobility]], [[PANDAS]], [[Organ meat]], [[Leadership]], [[Loneliness]], [[Carnivore diet]], [[Sleep hygiene]]

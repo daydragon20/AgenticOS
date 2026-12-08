@@ -38,4 +38,4 @@ afleveringen: 2
 - **Yap challenge**: Neem met je telefoon een mening of uitleg op zonder notities → Controleer de duur: 15-30 seconden is goed, 45 seconden max → Meer dan 1-2 minuten betekent waarschijnlijk te veel praten — [[0614 - Vanessa Van Edwards The Conversation Habit That Makes Smart People Unlika]] `1:11:40`
 
 ## Verwant
-[[Vulnerability]], [[Eye contact]], [[Self-narrative]], [[Charisma]], [[Loneliness]], [[Warmth and competence]], [[Introversion]], [[Mindset]], [[Levels of intimacy]], [[Resting face]], [[Nonverbal bridge]], [[Dating]], [[Ambivalent relationship]], [[Habit]], [[Lie detection]]
+[[Vulnerability]], [[Loneliness]], [[Introversion]], [[Warmth and competence]], [[Charisma]], [[Eye contact]], [[Self-narrative]], [[Resting face]], [[Cue cycle]], [[Weak ties]], [[Friendship]], [[Facial feedback]], [[Habit]], [[Nonverbal bridge]], [[Emotional contagion]]

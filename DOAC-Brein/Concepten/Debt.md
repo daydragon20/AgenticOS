@@ -43,4 +43,4 @@ afleveringen: 6
 - **Uit de financiële gevarenzone komen**: Bouw een noodfonds van 2.000 dollar → Stop met uitgeven: geen restaurants, vakanties, Netflix → Verkoop ongebruikte spullen en een onbetaalbare auto, verhuis desnoods kleiner → Gebruik vrijgekomen tijd om te leren en bij te verdienen → Pas daarna de 75-15-10-verdeling toe — [[0406 - The Savings Expert Are You Under 45 You Probably Aren’t Getting A Pension]] `39:20`
 
 ## Verwant
-[[Compound interest]], [[Risk]], [[Entrepreneurship]], [[Artificial intelligence]], [[Happiness]], [[Index fund]], [[Mortgage]], [[Housing]], [[Authenticity]], [[Negotiation]], [[Parenting]], [[Work-life balance]], [[Intuition]], [[Creativity]], [[Resilience]]
+[[Compound interest]], [[Risk]], [[Artificial intelligence]], [[Happiness]], [[Entrepreneurship]], [[Index fund]], [[Mortgage]], [[Housing]], [[Creativity]], [[Negotiation]], [[Authenticity]], [[Work-life balance]], [[Parenting]], [[Intuition]], [[Resilience]]

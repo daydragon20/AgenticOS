@@ -17,4 +17,4 @@ afleveringen: 1
 - De weg naar totalitaire gruwel is geplaveid met leugens. Peterson besloot in 1985 te stoppen met liegen. — [[0301 - Doctor Jordan Peterson The NUMBER ONE Reason For Divorce! & The One Small]] `1:01:50`
 
 ## Verwant
-[[Agoraphobia]], [[Listening in business]], [[Self-consciousness]], [[Responsibility]], [[Religion]], [[Conflict resolution]], [[Attachment style]], [[Identity]], [[Active listening]], [[Trauma]], [[Education]], [[Small steps]], [[Honesty]], [[Marriage]], [[Meaning]]
+[[Attachment style]], [[Responsibility]], [[Free association]], [[Education]], [[Meaning]], [[Trauma]], [[Carrière & werk]], [[Small steps]], [[Listening in business]], [[Marriage]], [[Neuroticism]], [[Collaborative empiricism]], [[Self-consciousness]], [[Bullying]], [[Honesty]]

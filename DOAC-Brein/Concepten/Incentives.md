@@ -29,4 +29,4 @@ afleveringen: 4
 - Steven leest gedrag als incentive-vergelijking: wat geef ik, wat kost het hen. Is dat netto negatief, dan houdt gedrag niet stand. — [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]] `26:57`
 
 ## Verwant
-[[Artificial intelligence]], [[Grief]], [[Authenticity]], [[Moral disengagement]], [[Parental approval]], [[Addiction]], [[Police]], [[Reintegration]], [[Corruption]], [[Social conformity]], [[Institutionalization]], [[Cognitive dissonance]], [[Honesty]], [[Consequences]], [[Motivation]]
+[[Grief]], [[Artificial intelligence]], [[Moral disengagement]], [[Parental approval]], [[Guilt]], [[Authenticity]], [[Blue wall of silence]], [[Consequences]], [[Optimism bias]], [[Reintegration]], [[Social conformity]], [[Honesty]], [[Stress & anxiety]], [[Cognitive dissonance]], [[Motivation]]

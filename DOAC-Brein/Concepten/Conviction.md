@@ -18,4 +18,4 @@ afleveringen: 2
 - Een mentor gaf Wood vertrouwen: Art Laffer's economische kennis zorgde ervoor dat ze meer van economie wist dan de meeste mensen in de kamer, wat haar zelfverzekerdheid gaf. Daarna kreeg ze kansen door overtuiging en bereidheid om buiten de VS te onderzoeken. — [[0479 - World's No.1 Investing Expert The Big Shift Is Coming And This Investment]] `1:27:48`
 
 ## Verwant
-[[Productivity]], [[Behavior change]], [[Gratitude]], [[Heart rate variability]], [[Board of directors]], [[Focus]], [[Customer feedback]], [[Blue light]], [[Brand identity]], [[Sleep]], [[Strain]], [[Subscription model]], [[Longevity]], [[Overtraining]], [[Humility]]
+[[Productivity]], [[Supplements]], [[Dopamine]], [[Breathwork]], [[Alcohol]], [[Team]], [[Athlete endorsement]], [[Customer feedback]], [[Behavior change]], [[Company culture]], [[Overtraining]], [[Networking]], [[Gratitude]], [[Cold exposure]], [[Co-founder]]

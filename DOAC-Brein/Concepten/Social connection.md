@@ -168,4 +168,4 @@ afleveringen: 25
 - **Tanzi/Ornish-leefstijlprogramma bij Alzheimer of MCI**: Meer bewegen. → Plantaardiger Mediterraan eten, rijk aan polyfenolen en goede vetten. → Stress verminderen. → Een uur per dag mediteren. → Sociale interactie stimuleren. → Duur van het onderzoek: 20 weken, 51 deelnemers. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `1:34:16`
 
 ## Verwant
-[[Loneliness]], [[Sleep]], [[Communication]], [[Anxiety]], [[Resilience]], [[Happiness]], [[Creativity]], [[Parenting]], [[Intrinsic motivation]], [[Leadership]], [[Mental health]], [[Exercise]], [[Alcohol]], [[Dopamine]], [[Monogamy]]
+[[Loneliness]], [[Sleep]], [[Communication]], [[Anxiety]], [[Resilience]], [[Creativity]], [[Happiness]], [[Parenting]], [[Intrinsic motivation]], [[Leadership]], [[Mental health]], [[Exercise]], [[Alcohol]], [[Dopamine]], [[Monogamy]]

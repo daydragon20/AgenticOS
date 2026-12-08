@@ -13,4 +13,4 @@ afleveringen: 1
 - Political correctness is volgens Kisin uitgevonden in de Sovjet-Unie om dissidenten de mond te snoeren ('feitelijk juist maar politiek incorrect') en dient altijd om afwijkende meningen te onderdrukken. ⚠️ — [[0387 - The Anti-Woke Expert “USA & UK Are Brainwashed!”]] `1:12:32`
 
 ## Verwant
-[[Freedom of reach]], [[Tradeoff denialism]], [[Western civilization]], [[Tribalism]], [[Disinformation]], [[National debt]], [[Wokeness]], [[Responsibility]], [[Social media]], [[Religion]], [[Capitalism]], [[Nuclear power]], [[Parenting]], [[Intersectionality]], [[Trade-off]]
+[[Ideology]], [[Responsibility]], [[Nuclear power]], [[Climate change]], [[Western civilization]], [[Stereotype threat]], [[Perception]], [[Tradeoff denialism]], [[Loneliness]], [[National debt]], [[Marxism]], [[Parenting]], [[Trade-off]], [[Social media]], [[Masculinity]]

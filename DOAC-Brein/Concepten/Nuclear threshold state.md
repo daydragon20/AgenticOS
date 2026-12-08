@@ -15,4 +15,4 @@ afleveringen: 1
 - Jacobsen vindt dat de aanval op Iran het juiste was op het verkeerde moment en een beperkte bombardement geen nucleair vermogen uitroeit; Israël had eerst meer opties moeten uitputten. ⚠️ — [[0492 - WW3 Threat Assessment The War Has Quietly Started & No One’s Trying to St]] `1:01:50`
 
 ## Verwant
-[[Nuclear attribution]], [[Tactical nuclear weapon]], [[Media literacy]], [[Polarization]], [[Launch on warning]], [[Open-source intelligence]], [[Dirty bomb]], [[Rare earth minerals]], [[Dead hand system]], [[Nuclear winter]], [[Cognitive dissonance]], [[Nuclear deterrence]], [[Intelligence]], [[Uranium enrichment]], [[Autonomous weapons]]
+[[Tactical nuclear weapon]], [[Launch on warning]], [[Autonomous weapons]], [[Media literacy]], [[Information warfare]], [[Unipolar world]], [[Proxy war]], [[Nuclear winter]], [[Civic literacy]], [[Polarization]], [[Rare earth minerals]], [[Cognitive dissonance]], [[Dead hand system]], [[Nuclear attribution]], [[Open-source intelligence]]

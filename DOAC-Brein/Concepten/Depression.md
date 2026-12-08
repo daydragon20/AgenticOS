@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 67
+afleveringen: 70
 ---
 # Depression
 
-*Komt voor in 67 aflevering(en).*
+*Komt voor in 70 aflevering(en).*
 
 ## Hoe gasten het zien
 - Volgens hetzelfde gezegde leven in het verleden. — [[0002 - E2 Happiness, Meditation & Weird Wins]]
@@ -59,6 +59,7 @@ afleveringen: 67
 - Preoccupatie met verlies in het verleden; kan volgen op langdurige hypervigilantie. — [[0446 - Child Attachment Expert Hidden Dangers Of Daycare, It Might Be Causing Fu]]
 - Beschreven als een toestand van kostenbesparing en verhoogde kosten in het body budget (vermoeidheid, ontsteking, cortisolontregeling), niet als een simpele chemische disbalans. — [[0462 - Top Neuroscientist Anxiety Is A Predictive Error In The Brain! Heres The]]
 - Stappen verlagen symptomen en prevalentie van depressie. — [[0476 - Your Toes Can Predict If You'll Die Early And Heres's How To Fix Your Pla]]
+- Geen enkele aandoening maar een verzameling hersenpatronen; vergroot bij vrouwen het alzheimerrisico twee- en bij mannen viervoudig. — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]]
 - Creatine toegevoegd aan antidepressiva (niet als losse behandeling) kan remissie verhogen; bij depressie zijn hersencreatine-niveaus lager. — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]]
 - Volgens Picard deels een verlies van coherentie en een energetische stoornis; metabolische psychiatrie. — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]]
 - Poirier beschrijft het als een wolk in het hoofd waar je niet onderuit komt en waarin alles naar het negatieve trekt. — [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]]
@@ -272,6 +273,12 @@ afleveringen: 67
 - Het gangbare psychiatrische verhaal dat tieners depressief worden omdat ze ongebreidelde emoties hebben en te weinig cognitieve controle, heeft volgens haar geen goed bewijs; adolescentie is wel een storm van metabole kwetsbaarheid. ⚠️ — [[0462 - Top Neuroscientist Anxiety Is A Predictive Error In The Brain! Heres The]] `1:15:07`
 - Een signaal van depressie kan zijn dat je het episodisch geheugen verliest: je kunt alleen in grote lijnen vertellen en geen details van tijd, plaats en gebeurtenissen, omdat informatie niet wordt geconsolideerd. — [[0462 - Top Neuroscientist Anxiety Is A Predictive Error In The Brain! Heres The]] `1:19:49`
 - Wandelen in groepen bij ouderen verbetert sociale verbinding en emotionele gezondheid en bestrijdt eenzaamheid. — [[0476 - Your Toes Can Predict If You'll Die Early And Heres's How To Fix Your Pla]] `44:10`
+- Omega-3 remt ontsteking en daarmee depressie: bij mensen die met een ontstekingsmolecuul (LPS) werden ingespoten verscheen depressie, maar met EPA-suppletie werden de symptomen afgezwakt. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `1:26:37`
+- Creatine kan ook stemming helpen: een studie uit 2025 vond meer verbetering van depressiesymptomen bij creatine plus CBT dan bij CBT alleen. Het werkt mogelijk via energie en via een ontstekingsremmend effect, wat nog niet is uitgewerkt. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `1:48:22`
+- Infraroodsauna's worden maar ± 140 graden F (60 C) en hebben niet dezelfde voordelen als een hete traditionele sauna (175-180 F) tenzij je er veel langer in zit. Als je de kerntemperatuur echter 1,5 tot 2 graden verhoogt (> 1 uur, hoofd buiten de sauna), zag Ashley Mason bij depressie met CBT een verbetering van 16 punten op de Hamilton-schaal; een eerdere studie van Charles Raison gaf na een sessie 6 weken effect. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `2:12:38`
+- Depressie is zoals pijn op de borst: niet één ding. Op hersenscans is soms de frontale kwab te actief, soms te weinig, soms het limbische systeem te actief; Amen onderscheidt zeven typen. — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]] `1:12:08`
+- Depressie verdubbelt bij vrouwen en verviervoudigt bij mannen het risico op alzheimer; tijdens COVID verdubbelde depressie bij vrouwen en bleef hoog. COVID veroorzaakt ontsteking in het limbische deel van het brein (Amens scans voor en na). ⚠️ — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]] `1:16:45`
+- Depressie ziet hij als ontsteking in de hersenen en niet als iets psychologisch; mentale mist, vergeetachtigheid en slaapproblemen duiden op ontsteking en verbeteren soms door anti-inflammatoir eten. ⚠️ — [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]] `01:47:09`
 - Bij Alzheimer, depressie en hersenschudding is hersencreatine verlaagd; supplementatie kan helpen als veiligheidsnet, maar creatine is geen wondermiddel voor het brein en wordt volgens hem overhyped. — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `37:02`
 - Bij depressie en angst is creatine alleen als aanvulling op SSRI's of CGT onderzocht, niet als losse behandeling; de groep in Utah (Perry Renshaw) zag in een studie met vrouwen dat 5 g/dag de remissie verdubbelde na 8 weken. ⚠️ — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `42:48`
 - Mitochondriale inefficiëntie voelt als vermoeidheid, burnout, verlies van enthousiasme en pessimisme; Picard denkt dat veel depressie een verlies van coherentie is. ⚠️ — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]] `1:45:24`
@@ -292,7 +299,8 @@ afleveringen: 67
 - **Vier basisvragen bij sombere of zinloze gedachten**: Vraag: heb ik geslapen? → Vraag: heb ik goed gegeten? → Vraag: heb ik mijn lichaam bewogen? → Vraag: heb ik even rustig geademd? → Zijn alle vier ja? Dan mag je verder nadenken over de zin van het leven. → Is een antwoord nee? Los dat eerst op en kijk daarna of het gevoel nog klopt. — [[0395 - Trevor Noah My Depression Was Linked To ADHD! Why I Left The Daily Show!]] `2:10:11`
 - **SCAFA-reset**: Sweat: beweeg of train → Clean eating: eet goed thuis → Abstinence: laat cannabis en alcohol weg → Family: wees bij je gezin → Affection: zoek fysieke nabijheid — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `2:13:24`
 - **Aanpak depressie bij een tiener (wat Barrett voor haar dochter deed, geen medisch advies)**: Alle routes inzetten om het body budget en metabolisme te beïnvloeden, samen met het kind een dagroutine opstellen → Geen schermen na 19:00-20:00, en van sociale media af → Om 5:30 opstaan en samen voedzaam ontbijten (geen pseudovoeding) → Opnieuw gaan bewegen: lange wandelingen en Pilates met reformer als interval → Veel omega-3, weinig omega-6 en met toestemming van de arts een kinderaspirine per dag op een volle maag → Een uur voor bed samen voorlezen of praten, ouder luistert en empathiseert zonder op te lossen → Stoppen met de pil na het lezen van de studie — [[0462 - Top Neuroscientist Anxiety Is A Predictive Error In The Brain! Heres The]] `1:25:07`
+- **Hittebehandeling bij depressie (Ashley Mason, onderzoek)**: Ga in een infrarood hot-bed (hoofd buiten) zodat de kerntemperatuur 1,5-2 graden stijgt. → Blijf er meer dan een uur in. → Combineer met CBT. → 4 of 8 rondes over 1-2 maanden. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `2:13:41`
 - **Ochtendroutine voor mentaal herstel**: Sta vroeg op → Lees iets → Schrijf in je dagboek → Drink koffie en zit rustig → Doe iets moeilijks in de ochtend — [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]] `18:16`
 
 ## Verwant
-[[Resilience]], [[Anxiety]], [[Parenting]], [[Social media]], [[Happiness]], [[Sleep]], [[Trauma]], [[Authenticity]], [[Purpose]], [[Exercise]], [[Relationships]], [[Entrepreneurship]], [[Gratitude]], [[Therapy]], [[Loneliness]]
+[[Resilience]], [[Anxiety]], [[Social media]], [[Parenting]], [[Sleep]], [[Exercise]], [[Happiness]], [[Trauma]], [[Authenticity]], [[Purpose]], [[Entrepreneurship]], [[Relationships]], [[Gratitude]], [[Therapy]], [[Loneliness]]

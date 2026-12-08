@@ -26,4 +26,4 @@ afleveringen: 1
 - **Top-25-doelenoefening**: Schrijf de 25 dingen op die je in je leven wilt doen → Orden ze van 1 tot 25 → Focus op de top 5 en werk daar echt aan → Mijd nummers 6-25 als de pest, vooral de middelmatige prioriteiten — [[0125 - How To Finally Stop Procrastinating Oliver Burkeman]] `33:42`
 
 ## Verwant
-[[Fixed mindset]], [[Radical incrementalism]], [[Addiction to speed]], [[Focus]], [[Ambition]], [[Discomfort tolerance]], [[Procrastination]], [[Self-worth]], [[Enoughness]], [[Displacement activity]], [[Positive thinking]], [[Productivity]], [[Time management]], [[Patience]], [[Impostor syndrome]]
+[[Finitude]], [[Productivity]], [[Radical incrementalism]], [[Meaning]], [[Positive thinking]], [[Procrastination]], [[Cosmic insignificance]], [[Enoughness]], [[Discomfort tolerance]], [[Opportunity cost]], [[Ambition]], [[Passion]], [[Middling priorities]], [[Self-worth]], [[Focus]]

@@ -14,4 +14,4 @@ afleveringen: 2
 - We steken een 'event horizon' over met AI: een drempel waarachter niemand de gevolgen kan zien. Mensen onder- én overschatten het tegelijk. — [[0376 - The Professor Banned From Speaking Out We Need To Start Preparing! The Te]] `1:19:55`
 
 ## Verwant
-[[Hyper-novelty]], [[Repurposed drugs]], [[Vitamin D]], [[Insider information]], [[Portfolio of proof]], [[Gain-of-function research]], [[Lab leak hypothesis]], [[Generalist skills]], [[Nuclear safety]], [[Solar storm]], [[Universal basic income]], [[Parenting]], [[Power grid resilience]], [[Existential risk]], [[Artificial intelligence]]
+[[Confirmation bias]], [[Generalist skills]], [[Sycophantic AI]], [[Seed oil]], [[AI alignment]], [[Prepping]], [[Universal basic income]], [[Adaptive landscape]], [[Vitamin D]], [[Insider information]], [[Collective intelligence]], [[Cartesian crisis]], [[Power grid resilience]], [[Parenting]], [[Lab leak hypothesis]]

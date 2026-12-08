@@ -13,4 +13,4 @@ afleveringen: 1
 - De les van een eerdere beschaving is volgens Hancock nederigheid: onze beschaving is ook tijdelijk en zijn arrogantie (hubris) leidt tot nemesis. Zijn voorspelling: over 10-15 duizend jaar zijn wij een mythe waar archeologen om lachen. — [[0588 - Archaeology WARNING They Secretly Found Antarctica 300 Years Before Us -]] `1:02:45`
 
 ## Verwant
-[[Lost civilization]], [[Precession of the equinoxes]], [[Nationalism]], [[Outsider]], [[Science]], [[Ancient maps]], [[Consciousness]], [[Younger Dryas]], [[Mortality]], [[Ayahuasca]], [[Great Pyramid of Giza]], [[Existential risk]], [[Shamanism]], [[Marriage]], [[Amazon geoglyphs]]
+[[Ayahuasca]], [[Psychedelics]], [[Younger Dryas impact hypothesis]], [[Outsider]], [[Lost civilization]], [[DMT]], [[Critical thinking]], [[Terra preta]], [[Marriage]], [[Precession of the equinoxes]], [[Flood myth]], [[Nationalism]], [[Grief]], [[Mortality]], [[Göbekli Tepe]]

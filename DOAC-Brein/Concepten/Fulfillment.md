@@ -25,4 +25,4 @@ afleveringen: 3
 - Tevredenheid en streven botsen: wie grootsheid najaagt zegt nooit dat de honger gestopt is; hij is blij maar niet voldaan. — [[0618 - Druski They're Lying To You About Overnight Success!]] `1:07:00`
 
 ## Verwant
-[[Forgiveness]], [[Storytelling]], [[Self-belief]], [[Self-awareness]], [[Resilience]], [[Consistency]], [[Relationships]], [[Striving]], [[Personal responsibility]], [[Skill acquisition]], [[Mental health]], [[Focus]], [[Empathy]], [[Web3]], [[Hedonic adaptation]]
+[[Storytelling]], [[Forgiveness]], [[Self-belief]], [[Self-awareness]], [[Resilience]], [[Consistency]], [[Relationships]], [[Hedonic adaptation]], [[Detachment]], [[Striving]], [[Affirmations]], [[Neuroplasticity]], [[Trust]], [[Victimhood]], [[Personal responsibility]]

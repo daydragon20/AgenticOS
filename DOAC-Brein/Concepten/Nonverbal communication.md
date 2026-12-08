@@ -27,4 +27,4 @@ afleveringen: 2
 - Snelheid van handelen wordt gelezen als zorg: wie traag reageert op een verzoek zegt feitelijk dat het hem niet kan schelen. Een uitleg vooraf (bijvoorbeeld een heupoperatie) maakt dat vergeeflijk. — [[0463 - Former FBI Agent If They Do This Please RUN! Narcissists Favourite Trick]] `1:56:43`
 
 ## Verwant
-[[Eye contact]], [[Handshake]], [[Communication]], [[Body language]], [[Stress]], [[Confidence]], [[Mindset]], [[Conversation]], [[Levels of intimacy]], [[Resting face]], [[Nonverbal bridge]], [[Dating]], [[Ambivalent relationship]], [[Vulnerability]], [[Habit]]
+[[Handshake]], [[Body language]], [[Confidence]], [[Communication]], [[Eye contact]], [[Stress]], [[Resting face]], [[Cue cycle]], [[Vulnerability]], [[Weak ties]], [[Friendship]], [[Facial feedback]], [[Habit]], [[Nonverbal bridge]], [[Emotional contagion]]

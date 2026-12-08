@@ -39,4 +39,4 @@ afleveringen: 10
 - Hulp zoeken voor mentale gezondheid is geen zwakte; het stigma bestaat niet bij een gebroken bot. — [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]] `49:28`
 
 ## Verwant
-[[Parenting]], [[Depression]], [[Grief]], [[Resilience]], [[Authenticity]], [[Therapy]], [[Anxiety]], [[Creativity]], [[Entrepreneurship]], [[Career]], [[Relationships]], [[Social media]], [[Childhood trauma]], [[Empathy]], [[Validation]]
+[[Parenting]], [[Depression]], [[Grief]], [[Resilience]], [[Authenticity]], [[Anxiety]], [[Therapy]], [[Creativity]], [[Career]], [[Entrepreneurship]], [[Childhood trauma]], [[Social media]], [[Relationships]], [[Purpose]], [[Trauma]]

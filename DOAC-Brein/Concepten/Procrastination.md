@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 16
+afleveringen: 18
 ---
 # Procrastination
 
-*Komt voor in 16 aflevering(en).*
+*Komt voor in 18 aflevering(en).*
 
 ## Hoe gasten het zien
 - Overdenken en alle antwoorden willen voor je begint is het grootste risico bij starten. — [[0060 - Lessons From 50 Of The Worlds Greatest Minds with Jake Humphrey]]
@@ -17,6 +17,7 @@ afleveringen: 16
 - Steven noemt het vermijden als gevolg van psychologisch ongemak dat je wilt ontlopen. — [[0221 - Richard Hammond The heartbreaking conversation that I am STILL avoiding!]]
 - Uitstellen is een manier om psychologisch ongemak van een taak te ontlopen, geen tijdbeheersprobleem. — [[0249 - No.1 Habit & Procrastination Expert We've Got ADHD Wrong! Break Any Habit]]
 - Gematigd uitstellen kan creativiteit verhogen via incubatie en afstand, maar alleen als je intrinsiek gemotiveerd bent; vaak ontwijk je negatieve emoties, niet de moeite zelf. — [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]]
+- Uitstelgedrag komt door een mentale barrière; los het op door klein te beginnen (20 minuten). — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]]
 - Bij artiesten vooral angst om te publiceren; hoe langer je wacht, hoe zwaarder de verwachting wordt. — [[0617 - How Do You Know When Your Art Is Actually Finished]]
 
 ## Advies
@@ -42,6 +43,7 @@ afleveringen: 16
 - **Zie uitstellen als een signaal en onderzoek welke emoties erachter zitten.** — Je ontwijkt negatieve emoties, niet inspanning; een deel uitstel is creatief nuttig. — [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]] `17:11`
 - **Gebruik gematigd uitstel voor creatief werk.** — Incubatie en afstand verhogen creativiteit. — [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]] `15:04`
 - **Beperk onderzoek en begin snel met gerichte oefening.** — De vaardigheid ontstaat in oefening. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `1:49:38`
+- **Begin uitstelwerk met 20 minuten.** — Je overwint de energiebarrière en je brein werkt 's nachts door. — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]] `48:19`
 
 ## Inzichten
 - Steven: het grootste risico bij een bedrijf of podcast is dat je nooit begint en denkt dat je alle antwoorden vooraf nodig hebt. Hij begon op zijn 18e zonder geld en googelde drie maanden hoe je een website bouwt. — [[0060 - Lessons From 50 Of The Worlds Greatest Minds with Jake Humphrey]] `1:05:40`
@@ -84,6 +86,8 @@ afleveringen: 16
 - Uitstellen werkt alleen creatief als je intrinsiek gemotiveerd bent voor het probleem (je zit vast of wilt eerst 10-12 ideeën), niet als je je verveelt of er niet om geeft. — [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]] `15:04`
 - Volgens onderzoek van Fuschia Sirois ontwijk je bij uitstellen niet inspanning maar negatieve emoties (frustratie, verwarring, verveling, angst); veel uitstelgedrag komt voort uit angst om niet goed genoeg te zijn. — [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]] `17:11`
 - Doe slechts genoeg onderzoek voor context en begin dan met gerichte oefening; de vaardigheid ontstaat in oefenen, niet in onderzoeken. Veel mensen blijven in onderzoek hangen uit ongemak. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `1:49:06`
+- Uitstelgedrag komt door een energiebarrière; omzeil die door 20 minuten te beginnen met een timer. Slaap erop: je brein werkt de lijst onbewust door en je bouwt de volgende dag voort. — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]] `48:19`
+- Onwetendheid kan helpen: had Bartlett op zijn 18e geweten hoe zwaar ondernemen zou zijn, dan was hij misschien nooit begonnen. Uitstelgedrag is het vermijden van psychologisch ongemak. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `57:26`
 - Perfectionisten werken door omdat het beter moet worden (Tom Petty werkte 2,5 jaar aan Wildflowers); uitstellers wachten uit angst om te publiceren en hoe langer ze wachten, hoe zwaarder de verwachting. — [[0617 - How Do You Know When Your Art Is Actually Finished]] `2:27:29`
 
 ## Protocollen
@@ -91,6 +95,7 @@ afleveringen: 16
 - **5 Second Rule**: Merk op dat je weet wat je moet doen maar er geen zin in hebt → Tel hardop of in gedachten terug: 5-4-3-2-1 → Handel direct, binnen 5 seconden (opstaan, bellen, sporten, een adem nemen in een conflict) → Herhaal elke keer dat je aarzelt — [[0108 - Mel Robbins This One Hack Will Unlock Your Happier Life]] `58:46`
 - **51%-besluitregel**: Verzamel de beste informatie die je kunt krijgen → Wacht niet op 100% zekerheid → Besluit bij ongeveer 51% → Wees in vrede met het beste dat je deed → Draai het besluit eventueel terug als je binnen enkele maanden ziet dat het fout was — [[0118 - Rochelle Humes Learning To Be At Peace With Uncertainty]] `01:29:03`
 - **Zorgtijd**: Schrijf de zorg of sensatie op een briefje → Ga direct terug naar de taak → Plan zorgtijd in je agenda → Bekijk de briefjes en besluit wat echt aandacht nodig heeft — [[0249 - No.1 Habit & Procrastination Expert We've Got ADHD Wrong! Break Any Habit]] `20:37`
+- **20-minuten-methode tegen uitstelgedrag**: Zet een timer op 20 minuten. → Begin klein, bijvoorbeeld door een lijst te maken. → Stop als de timer afgaat. → Slaap erover; ga de volgende dag opnieuw 20 minuten verder. — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]] `48:19`
 
 ## Verwant
-[[Purpose]], [[Creativity]], [[Authenticity]], [[Social media]], [[Regret]], [[Decision making]], [[Resilience]], [[Perfectionism]], [[Perspective]], [[Communication]], [[Anxiety]], [[Burnout]], [[Mindfulness]], [[Sleep]], [[Habit]]
+[[Purpose]], [[Authenticity]], [[Social media]], [[Decision making]], [[Creativity]], [[Regret]], [[Communication]], [[Perspective]], [[Resilience]], [[Sleep]], [[Perfectionism]], [[Mindfulness]], [[Leadership]], [[Anxiety]], [[Burnout]]

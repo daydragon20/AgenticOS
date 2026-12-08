@@ -24,4 +24,4 @@ afleveringen: 3
 - Zowel ware gelovigen als ware scepticisten zitten vast in hun verhaal; beter is open blijven voor informatie, omdat we in de geschiedenis vaak dachten alles te weten. — [[0399 - Ex-Pentagon Official The U.S Isn't Telling The Truth! Top-Secret UFO Enco]] `1:32:19`
 
 ## Verwant
-[[Action]], [[Habit]], [[Humility]], [[Public speaking]], [[Communication]], [[Ego]], [[Motivation]], [[Resilience]], [[Career]], [[Leadership]], [[Confidence]], [[Fixed mindset]], [[Learned behavior]], [[Psychological safety]], [[Mental health]]
+[[Habit]], [[Career]], [[Leadership]], [[Public speaking]], [[Humility]], [[Confidence]], [[Ego]], [[Action]], [[Communication]], [[Motivation]], [[Resilience]], [[Hedonic adaptation]], [[Conformity]], [[Initiative]], [[Wisdom of the crowd]]

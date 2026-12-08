@@ -15,4 +15,4 @@ afleveringen: 1
 - Zonder voorbeeld van een werkende relatie trok hij de conclusie dat alleen blijven het veiligst is; latere ervaringen met vrienden die vreemdgingen versterkten dat verhaal. — [[0135 - Craig David Opens Up About His Painful Rise, Fall & Redemption]] `15:34`
 
 ## Verwant
-[[Authenticity]], [[Mental health]], [[Expectations]], [[Music industry]], [[Attachment style]], [[Entrepreneurship]], [[Back pain]], [[Relationship]], [[Patriarchy]], [[Self-abandonment]], [[Burnout]], [[Intuition]], [[Creativity]], [[Rest]], [[Fame]]
+[[Attachment style]], [[Creativity]], [[Dark night of the soul]], [[Depression]], [[Relationship]], [[Body image]], [[Expectations]], [[Fame]], [[Authenticity]], [[Rest]], [[Heartbreak]], [[Bullying]], [[Patriarchy]], [[Music industry]], [[Back pain]]

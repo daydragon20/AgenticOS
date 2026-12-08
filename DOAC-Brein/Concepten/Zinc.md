@@ -13,4 +13,4 @@ afleveringen: 1
 - **Vrouwen: neem magnesium; mannen: zink.** — Magnesium helpt alle hormonen aanmaken; zink maakt testosteron. — [[0256 - The Miracle Doctor EVERYONE should start Fasting right now! (NEW SCIENCE)]] `1:39:26`
 
 ## Verwant
-[[Microbiome]], [[Continuous glucose monitor]], [[Gut health]], [[Vitamin D]], [[Blood sugar]], [[Progesterone]], [[Fasting]], [[Feast-famine cycling]], [[Muscle mass]], [[Circadian rhythm]], [[Toxins]], [[Estrogen]], [[Intermittent fasting]], [[Hormonal hierarchy]], [[Metabolic health]]
+[[Menstrual cycle]], [[Resistance training]], [[Dopamine]], [[Toxins]], [[Calorie set point]], [[Hormone replacement therapy]], [[Testosterone]], [[Metabolic health]], [[Insulin resistance]], [[Muscle mass]], [[Estrogen]], [[Obesogen]], [[Vitamin D]], [[Blood sugar]], [[Microbiome]]

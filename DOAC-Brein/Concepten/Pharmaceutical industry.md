@@ -25,4 +25,4 @@ afleveringen: 2
 - Artsen zijn volgens de gast gehandboeid door het vergoedingssysteem (ICD-10-codes, 60-80 patiënten per dag), waardoor oorzaken niet worden onderzocht. — [[0461 - The Silenced Scientist The Cure For Alzheimer's Already Exists! Doctors A]] `27:26`
 
 ## Verwant
-[[Insulin resistance]], [[Cholesterol]], [[Mediterranean diet]], [[Cardiac arrest]], [[LDL cholesterol]], [[Sleep]], [[Fasting]], [[Myocardial infarction]], [[Meditation]], [[Added sugar]], [[Relative risk reduction]], [[Exercise]], [[COVID-19 vaccine]], [[Statin]], [[Metabolic syndrome]]
+[[Insulin resistance]], [[Breathwork]], [[COVID-19 vaccine]], [[Conflict of interest]], [[Social connection]], [[Exercise]], [[Relative risk reduction]], [[Added sugar]], [[Meditation]], [[Loneliness]], [[Ultra-processed food]], [[Chronic inflammation]], [[Cholesterol]], [[Mediterranean diet]], [[Cardiac arrest]]

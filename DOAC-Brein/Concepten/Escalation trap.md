@@ -34,4 +34,4 @@ afleveringen: 2
 - Poetin zit zelf in een escalatiefuik: capitulatie betekent een vernedering en voor autoritaire leiders die grote oorlogen verliezen vaak de dood; daarom richt hij zich op energiecentrales in Kyiv, Charkiv en Odessa voor een donkere winter. ⚠️ — [[0630 - Iran War Expert If This Escalation Continues, 2027 Will Be Devastating!]] `50:08`
 
 ## Verwant
-[[Suicide terrorism]], [[Air power]], [[Strait of Hormuz]], [[Midterm elections]], [[Asymmetric warfare]], [[War powers]], [[Military occupation]], [[Refining capacity]], [[Geopolitics]], [[Strategic Petroleum Reserve]], [[Oil supply shock]], [[Domestic political violence]], [[Regional hegemon]], [[Balance of power]], [[Violent populism]]
+[[Strait of Hormuz]], [[Suicide terrorism]], [[Air power]], [[Midterm elections]], [[War powers]], [[Strategic Petroleum Reserve]], [[Balance of power]], [[Refining capacity]], [[Military occupation]], [[Regional hegemon]], [[Geopolitics]], [[Domestic political violence]], [[Asymmetric warfare]], [[Oil supply shock]], [[Cyber warfare]]

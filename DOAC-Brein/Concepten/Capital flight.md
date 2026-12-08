@@ -16,4 +16,4 @@ afleveringen: 1
 - Priestley: lage belastingen trekken talent aan, bijvoorbeeld Dubai dat van woestijn een ondernemersmagneet werd; twee personal trainers laten het contrast zien (de een stopt met werken bij 50k om belasting, de ander bouwt in Dubai een online fitnessbedrijf). ⚠️ — [[0453 - EMERGENCY DEBATE They Lied About The Economy Recovering! Is A Financial A]] `1:28:04`
 
 ## Verwant
-[[Mental health]], [[Baby boomers]], [[Wealth tax]], [[Housing affordability]], [[Wealth creation]], [[Remote work]], [[Entrepreneurship]], [[Monetary policy]], [[Wealth inequality]], [[Inheritance tax]], [[Social mobility]], [[Monopoly]], [[Middle class]], [[Personal agency]], [[Technology disruption]]
+[[Remote work]], [[Inflation]], [[Personal agency]], [[Technology disruption]], [[Housing affordability]], [[Middle class]], [[Economic freedom]], [[Government spending]], [[Social mobility]], [[Wealth creation]], [[Austerity]], [[Inheritance tax]], [[Survivorship bias]], [[Baby boomers]], [[Meritocracy]]

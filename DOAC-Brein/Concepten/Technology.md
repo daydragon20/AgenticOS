@@ -1,13 +1,14 @@
 ---
 type: concept
-afleveringen: 11
+afleveringen: 13
 ---
 # Technology
 
-*Komt voor in 11 aflevering(en).*
+*Komt voor in 13 aflevering(en).*
 
 ## Hoe gasten het zien
 - Technologie en AI zijn neutraal en onvermijdelijk; ze kunnen diagnose verbeteren en tijd voor creativiteit vrijmaken. — [[0241 - Stress Is Hurting You! 5 Proven Steps To Reverse Its Effects Deepak Chopr]]
+- Hoffman verwacht technologie die de beperkingen van ruimte-tijd omzeilt als de 'code' buiten ruimte-tijd begrepen wordt. — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]]
 
 ## Advies
 - **Gebruik beschikbare technologie (AI) in plaats van haar te mijden.** — Wie zich niet aanpast aan technologie sterft uit; ze is neutraal. — [[0241 - Stress Is Hurting You! 5 Proven Steps To Reverse Its Effects Deepak Chopr]] `01:06:39`
@@ -27,9 +28,12 @@ afleveringen: 11
 - Kisin: de Westerse cultuur is nu één geheel, dus wetten op spraakbeperking in het VK of de EU hebben effect in de VS en andersom; Musk probeert volgens hem de Britse politiek te beïnvloeden vanuit een visie van optimisme en pioniersgeest. ⚠️ — [[0431 - EMERGENCY DEBATE What Trump’s Return Really Means for America & The Real]] `01:01:14`
 - Het veranderen van de informatieruimte (de boekdrukkunst) leidde tot twee eeuwen religieuze oorlog; Kisin hoopt dat ongecensureerde platforms dat nu voorkomen door verschillende ideeën te laten botsen. ⚠️ — [[0431 - EMERGENCY DEBATE What Trump’s Return Really Means for America & The Real]] `01:23:32`
 - Op korte termijn is AI slecht voor het brein omdat het brein minder werk doet; technologie heeft ontwikkeling gestolen zonder neurowetenschappelijk onderzoek. ChatGPT maakt vaak fouten bij medisch advies. — [[0437 - The No.1 Brain Doctor This Parenting Mistake Ruins Your Kids Brain!, Alco]] `1:58:40`
+- Als het bewustzijn fundamenteel is kun je technologie bouwen buiten ruimte-tijd: zoals in een spel de positie van de auto veranderd wordt door een registerwaarde te wijzigen, zou reizen naar Andromeda (2,4 miljoen lichtjaar) niet door ruimte-tijd hoeven te gaan. Atoombommen zouden vergeleken 'vuurwerk' zijn. ⚠️ — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]] `1:26:29`
+- Spiritualiteit werd weggezet omdat physicalisme technologie oplevert en spiritualiteit niet; als een theorie met bewustzijn als basis technologie gaat opleveren, verschuift volgens Hoffman het voordeel naar wie ruimte-tijd niet fundamenteel noemt. ⚠️ — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]] `1:57:13`
+- Als technologische beloftes (sociale media verbindt, mobiele telefoon geeft vrije tijd) vaak niet uitkwamen, is optimisme van tech-leiders niet te vertrouwen; zijn bericht hierover heet 'the broken promises'. — [[0499 - Ex-Google Exec (Mo Gawdat) on AI The Next 15 Years Will Be Hell Before We]] `01:00:29`
 - In slaap vallen met een podcast, tv of boek is meestal een cognitieve uitschakelaar die slaap later verstoort; los liever de oorzaak op (cognitief afschakelen) dan hem te maskeren. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `26:25`
 - Voor bed is niet blauw licht zelf het hoofdprobleem maar de prikkeling door zoeken naar nieuwigheid (social, spel, puzzel); tv, tablet, telefoon en lezen kunnen even storend zijn, afhankelijk van hoe boeiend de inhoud is. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `38:15`
 - AI-tools kunnen een bruikbaar startprogramma geven, maar persoonlijke begeleiding is juist weer populair omdat informatie nooit het probleem was; mensen betalen voor verbinding, verantwoording, echte verhalen en bewezen ervaring. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `1:56:40`
 
 ## Verwant
-[[Parenting]], [[Communication]], [[Stress]], [[Sleep]], [[Vulnerability]], [[Relationships]], [[Entrepreneurship]], [[Happiness]], [[Leadership]], [[Social media]], [[Feedback]], [[Learning]], [[Education]], [[Loneliness]], [[Inflammation]]
+[[Parenting]], [[Communication]], [[Leadership]], [[Happiness]], [[Stress]], [[Vulnerability]], [[Learning]], [[Sleep]], [[Entrepreneurship]], [[Relationships]], [[Social media]], [[Artificial intelligence]], [[Work-life balance]], [[Feedback]], [[Trauma]]

@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 37
+afleveringen: 40
 ---
 # Confidence
 
-*Komt voor in 37 aflevering(en).*
+*Komt voor in 40 aflevering(en).*
 
 ## Hoe gasten het zien
 - Zelfvertrouwen is voor James deels een noodzakelijke façade, en iedereen heeft gaten in zijn zelfvertrouwen. — [[0120 - James Smith How To Create The Life You’ve Always Wanted]]
@@ -29,6 +29,8 @@ afleveringen: 37
 - Komt van een gevoel van bestemming of van een track record; te trainen met als-of-gedrag en herinneringen aan eerdere successen. — [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]]
 - Trainbaar door eerst in één klein ding zeker te worden en dat uit te breiden, plus kennis van het onderwerp. — [[0463 - Former FBI Agent If They Do This Please RUN! Narcissists Favourite Trick]]
 - Volgens Terry Real: jezelf als gebrekkig zien en toch hoog in aanzien houden; geen zekerheid, maar bereid zijn fouten te maken en opnieuw te proberen. — [[0482 - The Sex Expert (Esther Perel) The Relationship Crisis No One Talks About]]
+- Zelfverzekerde mensen praten er nauwelijks over; het komt uit beslissen, opdagen, een goede kring en zich niet overanalyseren. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]]
+- Zelfvertrouwen is als een kwetsbaar plantje; een leider geloof meer in je dan jijzelf tot je het zelf kunt. — [[0521 - Jürgen Klopp Would You Go Back To Manage LFC... The Real Reason I Fell In]]
 
 ## Advies
 - **Wees nederig tijdens het evalueren en zelfverzekerd tijdens het uitvoeren.** — Dat is het hybride model van de beste leiders; zonder evaluatie verbeter je niet. — [[0084 - World Leading Mindset Expert How To Reach Your Full Potential - Matthew S]] `01:32:09`
@@ -76,6 +78,12 @@ afleveringen: 37
 - **Vraag in sollicitaties naar opgeloste problemen en observatievermogen, niet alleen naar vaardigheden.** — Wie echt iets oploste vertelt met emotie en detail; goede observatoren zien problemen vroeg. — [[0463 - Former FBI Agent If They Do This Please RUN! Narcissists Favourite Trick]] `1:23:45`
 - **Bouw zelfvertrouwen op door in één klein ding de beste te worden en dan uit te breiden.** — Je fysiologie moet het leren; vooraf veinzen werkt niet. — [[0463 - Former FBI Agent If They Do This Please RUN! Narcissists Favourite Trick]] `1:27:53`
 - **Gebruik een commandostem: lager en dalend, en stijg niet aan het eind van een zin.** — Een hoge of omhoogtrekkende toon wordt niet serieus genomen. — [[0463 - Former FBI Agent If They Do This Please RUN! Narcissists Favourite Trick]] `1:31:59`
+- **Bouw zelfvertrouwen door herhaling en met meerdere opties.** — Confidence komt uit herhaling en overvloed aan opties. — [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]] `23:41`
+- **Neem beslissingen en vertrouw erop dat je het beste deed met de info die je had.** — Beslissen bouwt zelfvertrouwen; perfecte informatie bestaat niet. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `1:05:44`
+- **Begin met de eerstvolgende kleine stap.** — De grote berg overweldigt en doodt zelfvertrouwen; kleine stappen bouwen momentum. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `55:24`
+- **Neem tijd alleen en beweeg dagelijks.** — Presidenten deden dit om helder te beslissen; lichaam en geest zijn verbonden. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `1:07:15`
+- **Geloof in mensen en zeg dat hardop.** — Zelfvertrouwen groeit als iemand anders eerst in je gelooft. — [[0521 - Jürgen Klopp Would You Go Back To Manage LFC... The Real Reason I Fell In]] `33:44`
+- **Bescherm mensen tegen publieke druk en soms tegen zichzelf.** — Publieke kritiek is genadeloos en vertrouwen is breekbaar. — [[0521 - Jürgen Klopp Would You Go Back To Manage LFC... The Real Reason I Fell In]] `37:25`
 
 ## Inzichten
 - Met een lage zelfverwachting faal je: bij elk rijexamen hoorde hij een stem die zei dat hij zou falen, en hij botste dan op de stoeprand. Werken met olympiërs leerde hem dat je een zelfvertrouwen nodig hebt dat verwant is aan arrogantie om een berg te beklimmen. — [[0081 - Ben Fogle - Overcoming My Lifelong Battle With Self-doubt]] `51:53`
@@ -189,6 +197,20 @@ afleveringen: 37
 - Gezag zit in een lage stem en dalende toonhoogte: nee moet naar beneden gezegd worden en klinkt dan als een volledige zin; niet omhoog gaan aan het zinseinde alsof het een vraag is. — [[0463 - Former FBI Agent If They Do This Please RUN! Narcissists Favourite Trick]] `1:31:36`
 - Leiders vertonen geen pacifying behavior zoals nek bedekken, gezicht kneden of ogen knipperen; die gedragingen worden geassocieerd met gebrek aan vertrouwen. — [[0463 - Former FBI Agent If They Do This Please RUN! Narcissists Favourite Trick]] `1:48:18`
 - Zelfvertrouwen is jezelf als gebrekkig zien en toch hoog in aanzien houden; het gaat niet om zeker zijn. Het groeit laag voor laag met leven en ervaring, en versnellen heet arrogantie. — [[0482 - The Sex Expert (Esther Perel) The Relationship Crisis No One Talks About]] `58:37`
+- Zelfvertrouwen komt uit herhaling (blokken van ongeveer 30 herhalingen) en uit overvloed aan opties (met of zonder jou-energie, bijvoorbeeld duizend leads voor tien klanten). — [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]] `23:41`
+- Zelfverzekerde mensen praten er niet over en denken er niet over na; ze zijn gewoon. Overmatig praten en analyseren over zelfvertrouwen plant zaadjes van twijfel. ⚠️ — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `51:46`
+- Wie omringd is door onzekere mensen neemt dat over; wie de zelfverzekerdste in de kamer is, moet zich afvragen of dat wel goed is. Je wilt omgeven zijn door mensen van wie je leert. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `52:47`
+- Agenten worden als zelfverzekerd gezien omdat ze dagelijks beslissen zonder te kunnen overleggen; dingen beslissen en jezelf vertrouwen bouwt zelfvertrouwen. ⚠️ — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `53:19`
+- In de harde opleiding was er geen aanmoediging; je moest doorzetten. Tijdens een run zonder bekend einde hielp het om zich steeds op het volgende punt (boom, brievenbus) te richten. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `55:24`
+- Wie de grote berg bekijkt, verliest zelfvertrouwen; focus op de volgende stap. De Britse wielrenploeg kreeg van Brailsford te horen aan de pedalen te denken en niet aan het podium en presteerde zo beter. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `1:00:00`
+- Zelfvertrouwen is niet alle informatie hoeven te hebben. Een beslissing mag niet 100% zeker zijn; je maakt de beste keuze met wat je weet en straft jezelf niet achteraf. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `1:05:44`
+- Wie bang is om een foute keuze te maken omdat hij er dom uit kan zien, is onzeker; wie zeker is, tolereert dat een keuze mis kan zijn. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `1:06:45`
+- Presidenten namen tijd voor zichzelf en gingen terug naar hun roots (ranch, Hawaii, Kennebunkport) en trainden dagelijks. Lichaam en geest verbinden bouwt kracht en vertrouwen. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `1:07:15`
+- Pauzes nemen en je tijd 'bezitten' laat anderen informatie absorberen en maakt dat je minder fouten maakt; onzekere mensen haasten zich uit angst tijd te nemen van anderen. Obama haastte zich nooit. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `1:15:01`
+- Zijn vader had hoge verwachtingen en zijn moeder koesterde onvoorwaardelijke zorg; de combinatie van zelfverzekerdheid en zorg vormde zijn karakter. Van zijn vader heeft hij de vaardigheid om publiek te spreken zonder zich druk te maken om wat mensen denken. — [[0521 - Jürgen Klopp Would You Go Back To Manage LFC... The Real Reason I Fell In]] `5:41`
+- Mainz-spelers antwoordden op de vertrouwensvraag van hun trainer eerlijk 'nee'; Klopp (toen speler) werd interim-trainer, won meteen en zei dat hij het team als beste ooit zag. Hij gaf de ploeg iets om in te geloven. — [[0521 - Jürgen Klopp Would You Go Back To Manage LFC... The Real Reason I Fell In]] `25:55`
+- Zelfvertrouwen is een plantje waar steeds iemand op stapt; als je het niet zelf hebt, vertrouw dan op de leider tot je het zelf hebt. Als coach geef je iemand die ruimte, maar uiteindelijk moet de speler zelf vliegen. — [[0521 - Jürgen Klopp Would You Go Back To Manage LFC... The Real Reason I Fell In]] `35:19`
+- Je beschermt spelers tegen de publieke opinie en soms tegen zichzelf; training is waar vertrouwen terugkomt. — [[0521 - Jürgen Klopp Would You Go Back To Manage LFC... The Real Reason I Fell In]] `37:25`
 
 ## Protocollen
 - **Zin vinden via de vraag 'als geld geen rol speelde'**: Vraag jezelf hoe je morgen zou besteden als je alle geld van de wereld had → Noteer wat je energie geeft en wat je als kind liefhad → Let op naar wie of wat je langer dan een paar seconden kijkt en met wie je langer wilt praten → Probeer die richting uit in kleine experimenten (les, ontmoeting, optreden) → Schaal alleen op als de vorige stap slaagde — [[0141 - Classpass Founder Quitting My 9-5 Led To A $1 Billion Business Payal Kada]] `24:24`
@@ -202,4 +224,4 @@ afleveringen: 37
 - **Zelfvertrouwen opbouwen**: Kies één klein ding en word daarin beter dan wie ook → Breid uit naar een tweede en derde ding → Lees alles over een onderwerp voor je een vergadering ingaat → Leer je commandostem: lager, dalende toon, nee als complete zin → Leer spreken in cadans en neem de ruimte in die je toekomt — [[0463 - Former FBI Agent If They Do This Please RUN! Narcissists Favourite Trick]] `1:27:53`
 
 ## Verwant
-[[Resilience]], [[Communication]], [[Anxiety]], [[Leadership]], [[Relationships]], [[Authenticity]], [[Purpose]], [[Happiness]], [[Trauma]], [[Mental health]], [[Imposter syndrome]], [[Parenting]], [[Motivation]], [[Loneliness]], [[Identity]]
+[[Resilience]], [[Communication]], [[Authenticity]], [[Leadership]], [[Anxiety]], [[Relationships]], [[Purpose]], [[Happiness]], [[Motivation]], [[Trauma]], [[Imposter syndrome]], [[Mental health]], [[Parenting]], [[Loneliness]], [[Identity]]

@@ -15,4 +15,4 @@ afleveringen: 1
 - Ze stelt dat Vince McMahon na zijn formele vertrek het bedrijf informeel bleef runnen via zijn vertrouwelingen, noemt Bruce Prichard zijn 'Avatar', en vindt dat het bedrijf grondig moet worden schoongeveegd. ⚠️ — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]] `1:13:55`
 
 ## Verwant
-[[Abusive coaching]], [[IVF]], [[Fertility]], [[Validation seeking]], [[Power imbalance]], [[Relationships]], [[Concussion]], [[Therapy]], [[Chronic traumatic encephalopathy]], [[Hedonic adaptation]], [[Social media]], [[Rumination]], [[Weight cutting]], [[Flow state]], [[Mastery]]
+[[Hedonic adaptation]], [[Creativity]], [[Depression]], [[Miscarriage]], [[Childhood trauma]], [[IVF]], [[Flow state]], [[Abusive coaching]], [[Boundaries]], [[Dark side]], [[Grief]], [[Rumination]], [[Social media]], [[Therapy]], [[Concussion]]

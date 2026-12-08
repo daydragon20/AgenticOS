@@ -34,4 +34,4 @@ afleveringen: 4
 - **Waarden in de organisatie inbedden**: Formuleer de waarden en concrete gedragingen (liefst onderzocht op prestatie) → Neem ze op in aanname en prestatiebeoordeling → Gebruik ze bij promotie → Wees consequent: wie er niet naar leeft krijgt het advies dat het bedrijf niet past, ook bij een superster — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]] `1:01:56`
 
 ## Verwant
-[[Resilience]], [[Marginal gains]], [[Self-awareness]], [[Hiring]], [[Company culture]], [[Leadership]], [[Striving]], [[Addiction]], [[Mental health at work]], [[Validation]], [[Trauma & rouw]], [[Excellence]], [[Identity]], [[Commando mindset]], [[ARA framework]]
+[[Resilience]], [[Marginal gains]], [[Self-awareness]], [[Company culture]], [[Leadership]], [[Hiring]], [[Role model]], [[Striving]], [[Courage]], [[Emotional regulation]], [[Childhood trauma]], [[Excellence]], [[Running]], [[Validation]], [[Trauma & rouw]]

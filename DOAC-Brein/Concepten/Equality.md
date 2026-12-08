@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 1
+afleveringen: 2
 ---
 # Equality
 
-*Komt voor in 1 aflevering(en).*
+*Komt voor in 2 aflevering(en).*
 
 ## Hoe gasten het zien
 - Gelijke betaling en gelijk respect ongeacht sekse, afkomst, uiterlijk of opleiding. — [[0133 - Karren Brady How To Win At Entrepreneurship & Love (at the same time)]]
@@ -21,6 +21,7 @@ afleveringen: 1
 - Aan succesvolle moeders wordt altijd gevraagd hoe ze het doen, terwijl vaders die vraag niet krijgen omdat men aanneemt dat een partner het opvangt. Het is volgens Brady een lui soort vraag, net als vragen naar wat een vrouw draagt. — [[0133 - Karren Brady How To Win At Entrepreneurship & Love (at the same time)]] `53:31`
 - Voor Brady betekent feminisme gelijkheid: gelijke rechten, niet meer dan mannen en niet anti-man. Ze noemt dat per pond die een man verdient een vrouw 86 pence krijgt en dat het gat in de financiële sector groter is. ⚠️ — [[0133 - Karren Brady How To Win At Entrepreneurship & Love (at the same time)]] `1:08:05`
 - Brady geeft weinig interviews omdat ze vindt dat het tijd is dat andere vrouwen het woord voeren; ze wil geen valuable posities bezet houden die anderen kunnen krijgen. — [[0133 - Karren Brady How To Win At Entrepreneurship & Love (at the same time)]] `1:15:51`
+- Baseline relevance: met AI leen je 50-80 IQ-punten; als iedereen straks 4000 IQ-punten kan lenen is het verschil tussen mensen irrelevant en worden alle mensen gelijk. Economisch ook: tenzij je in de top 0,1% zit, ben je een boer; de middenklasse verdwijnt. ⚠️ — [[0499 - Ex-Google Exec (Mo Gawdat) on AI The Next 15 Years Will Be Hell Before We]] `01:23:28`
 
 ## Verwant
-[[Ambition]], [[Feminism]], [[Candor]], [[Independence]], [[Difficult decisions]], [[Management]], [[Core values]], [[Sales]], [[Entrepreneurship]], [[Love language]], [[Kindness]], [[Communication]], [[Regret]], [[Relationship]], [[Gender pay gap]]
+[[Leadership]], [[Work-life balance]], [[Communication]], [[Love language]], [[Sales]], [[Company culture]], [[Persuasion]], [[Relationship]], [[Independence]], [[Core values]], [[Difficult decisions]], [[Ambition]], [[Regret]], [[Rejection]], [[Hiring]]

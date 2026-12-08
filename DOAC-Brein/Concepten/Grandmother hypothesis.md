@@ -13,4 +13,4 @@ afleveringen: 1
 - Bij de meeste diersoorten sterven vrouwtjes kort na hun voortplanting; de grootmoederhypothese zegt dat menopauze mensenvrouwen in staat stelt kinderen en kleinkinderen te helpen, wat de evolutionaire fitheid van de familie verhoogt. ⚠️ — [[0359 - The Menopause Doctor This Diet Delays Menopause! They're Lying To You Abo]] `1:32:48`
 
 ## Verwant
-[[Amyloid plaque]], [[Mediterranean diet]], [[Zone 2 training]], [[Glymphatic system]], [[Endocrine disruptor]], [[Sleep]], [[Women's Health Initiative]], [[Hydration]], [[Estrogen]], [[Neuroendocrine system]], [[Glucose metabolism]], [[Amygdala]], [[Surgical menopause]], [[Alcohol]], [[Mitochondria]]
+[[Alcohol]], [[Endocrine disruptor]], [[Hormone replacement therapy]], [[Neuroendocrine system]], [[Glucose metabolism]], [[Zone 2 training]], [[Estrogen]], [[Women's Health Initiative]], [[Brain fog]], [[Amygdala]], [[Mitochondria]], [[Alzheimer's disease]], [[Hydration]], [[Mediterranean diet]], [[Surgical menopause]]

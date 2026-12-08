@@ -27,4 +27,4 @@ afleveringen: 3
 - Een breuk is een goede toets: contamination-mensen zeggen dat het hen beschadigde; redemption-mensen zeggen dat het hen sterker maakte en dat ze nu weten wie ze moeten kiezen. — [[0614 - Vanessa Van Edwards The Conversation Habit That Makes Smart People Unlika]] `1:33:23`
 
 ## Verwant
-[[Communication]], [[Conversation]], [[Vulnerability]], [[Eye contact]], [[Charisma]], [[Loneliness]], [[Warmth and competence]], [[Introversion]], [[Personal growth]], [[Gratitude]], [[Maslow's hierarchy of needs]], [[Neurogenesis]], [[Meditation]], [[Love languages]], [[Trauma]]
+[[Communication]], [[Vulnerability]], [[Loneliness]], [[Introversion]], [[Warmth and competence]], [[Conversation]], [[Charisma]], [[Eye contact]], [[Purpose]], [[Tantra]], [[Depression]], [[Trauma]], [[Love languages]], [[Personal growth]], [[Neuroplasticity]]

@@ -17,4 +17,4 @@ afleveringen: 1
 - Beweging genereert informatie, zegt de host over Jocko Willink: als je verdwaald bent krijg je geen nieuwe info door te blijven staan. — [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]] `38:11`
 
 ## Verwant
-[[Instrumental mindset]], [[Neutrality mindset]], [[Authenticity]], [[Family]], [[Illustrators]], [[Negotiation]], [[Environment]], [[Empathy]], [[Self-focus]], [[Relationships]], [[Paralinguistics]], [[Letting go]], [[Rumination]], [[Lie detection]], [[Special mindset]]
+[[Animal wheel]], [[Red flags]], [[Power dynamics]], [[Sales]], [[Narcissistic personality disorder]], [[Cognitive load]], [[Career]], [[Trauma]], [[Conflict]], [[Victimhood]], [[Special mindset]], [[Negotiation]], [[Authenticity]], [[Leadership]], [[Service]]

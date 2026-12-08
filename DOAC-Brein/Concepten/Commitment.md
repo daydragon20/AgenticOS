@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 6
+afleveringen: 7
 ---
 # Commitment
 
-*Komt voor in 6 aflevering(en).*
+*Komt voor in 7 aflevering(en).*
 
 ## Hoe gasten het zien
 - Geef een relatie volledig in plaats van het einde te verwachten; dat maakt liefde sterker. — [[0061 - Joe Wicks on Addiction, Childhood Trauma, Depression And World Domination]]
@@ -13,6 +13,7 @@ afleveringen: 6
 - Emotie opzij zetten, plannen wat moet en het gewoon doen; motivatie volgt de actie. — [[0215 - The Mindset Doctor The Secret Man Behind The World's Top Performers Steve]]
 - Je partner laten weten dat de relatie een levensreis is. — [[0337 - The Gottman Doctors Women Tend to Be More Unhappily Married, 96% Of Non-C]]
 - Een publieke belofte om elkaar te steunen en verantwoordelijk te houden; waardevol als symbool, maar niet noodzakelijk als juridisch contract. — [[0352 - The Divorce Expert 86% of People Who Divorce Remarry! Why Sex Is Causing]]
+- Een niet-onderhandelbare keuze (zoals het jaar in Australië uitzitten) neemt de optie weg om terug te gaan en geeft daardoor identiteit en kracht. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]]
 
 ## Advies
 - **Geef elke relatie je volle inzet.** — Verwacht het einde niet, dat maakt gelukkig zijn moeilijk. — [[0061 - Joe Wicks on Addiction, Childhood Trauma, Depression And World Domination]] `39:50`
@@ -21,6 +22,11 @@ afleveringen: 6
 - **Vervang motivatie door commitment.** — Motivatie volgt de actie en commitment houdt langer stand; motivatie is steeds weer opkrikken. — [[0215 - The Mindset Doctor The Secret Man Behind The World's Top Performers Steve]] `1:55:00`
 - **Vertel je partner dat je van haar houdt en raak haar aan.** — Anders is je partner na 5 jaar niet zeker meer van je liefde. — [[0337 - The Gottman Doctors Women Tend to Be More Unhappily Married, 96% Of Non-C]] `36:42`
 - **Stel jezelf de vraag waarom je wilt trouwen voordat je het doet.** — De meeste mensen gaan trouwen omdat 'je dat doet' zonder reden. — [[0352 - The Divorce Expert 86% of People Who Divorce Remarry! Why Sex Is Causing]] `2:05:47`
+- **Ga een relatie, baan en project in als eigenaar, niet als huurder.** — Een huurdersmentaliteit laat je bij het eerste conflict weglopen en je haalt niet het beste uit de ander. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `31:22`
+- **Neem een niet-onderhandelbare beslissing en schaf de terugweg af.** — Zonder terugweg komt je identiteit en kracht uit de keuze en wordt het makkelijker. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `24:04`
+- **Doe wat je doet niet half.** — Volledige inzet maakt het zinvol en geeft hefboom. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `30:20`
+- **Stap uit iets wat goed betaalt maar je ziel niet voedt.** — Kwantiteit zonder kwaliteit houdt je gevangen; de afwijzing stuurt een signaal naar de markt. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `01:40:43`
+- **Blijf je voornemen zonder te aarzelen uitspreken tot anderen meegaan.** — Intentie en niet-aarzelen overtuigen anderen. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `01:49:36`
 
 ## Inzichten
 - Als kind geloofde Joe niet in trouw; sinds hij een gezin heeft, gelooft hij dat een oud echtpaar op een bank mogelijk is en wil hij dat zelf. — [[0061 - Joe Wicks on Addiction, Childhood Trauma, Depression And World Domination]] `31:04`
@@ -41,9 +47,16 @@ afleveringen: 6
 - Een prenup is niet bedoeld als uitgang maar als een afspraak waarmee je beiden niet kapot uit de relatie komt. Sexton vergelijkt het met levensverzekering: je hoopt dat je het niet nodig hebt. Hij vindt het romantisch: 'ik wil niet dat je bij me blijft omdat je niet wilt scheiden'. — [[0352 - The Divorce Expert 86% of People Who Divorce Remarry! Why Sex Is Causing]] `21:15`
 - Ongemak nu inwisselen voor echte verbinding is vergelijkbaar met trainen: het eerste gym-bezoek doet pijn maar levert op termijn grote waarde. Een partner die je kunt vasthouden in angst is het waard. — [[0352 - The Divorce Expert 86% of People Who Divorce Remarry! Why Sex Is Causing]] `48:21`
 - Vraag je af voor welk probleem het huwelijk de oplossing is en of je dat probleem hebt. Als de reden 'ik hou van hem' is, is dat geen reden tot een juridische status. Een publieke belofte heeft waarde als sociale verantwoording, maar de rest kun je ook zonder de overheid. ⚠️ — [[0352 - The Divorce Expert 86% of People Who Divorce Remarry! Why Sex Is Causing]] `2:05:47`
+- Het is niet het bestaan van keuzes maar het afsnijden van de terugkeer dat kracht geeft: door een jaar Australië niet te kunnen verlaten (handdruk als contract) kreeg hij identiteit en werd het jaar makkelijker. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `24:04`
+- Zijn vader reageerde op zijn keuze voor filmschool met 'don't half-ass it'. Hij denkt dat een ouder diep wil dat een kind zelfverzekerd zijn eigen weg kiest; hij vroeg niet om toestemming maar liet het horen. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `29:17`
+- Own, don't rent: wie een relatie ingaat met het idee dat het voor altijd kan zijn, geeft de ander en zichzelf de kans om alles uit de relatie te halen, ook als het niet lukt. Een huurder stapt bij het eerste rode licht uit. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `31:22`
+- Te veel opties (plan B, C, D) maken van ons tirannen en leiden tot afhaken bij het eerste teken van rook. Hij denkt dat er meer scheidingen en stopzettingen zijn door te weinig uithoudingsvermogen dan door echte noodzaak. ⚠️ — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `33:25`
+- Hij stapte weg uit de romcom omdat het kwantiteit zonder kwaliteit was en hij weerstand zocht. Met de komst van zijn eerste kind wilde hij iets dat hem bang maakte. Hij weigerde bedragen van $8 tot $14,5 miljoen en 20 maanden later kwamen de dramaaanbiedingen. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `01:40:12`
+- Hij denkt (zonder bewijs) dat zijn weigering van $14,5 miljoen Hollywood overtuigde dat hij niet bluft en niet te koop is, wat hem aantrekkelijker maakte voor dramarollen. ⚠️ — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `01:42:49`
+- Door vol te houden dat Dallas Buyers Club in oktober zou beginnen, zonder te aarzelen, geloofde uiteindelijk iedereen het en kwam de film er. Dit is niet 'fake it till you make it' maar intentie; woorden zijn momentaan, intentie is momentous. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `01:49:05`
 
 ## Protocollen
 - **Commitment in plaats van motivatie**: Zet emotie opzij → Plan wat er moet gebeuren → Zeg tegen je chimp dat hij mee mag, maar je begint nu → Begin; motivatie volgt de actie → Stop als je lichaam het vraagt — [[0215 - The Mindset Doctor The Secret Man Behind The World's Top Performers Steve]] `1:55:00`
 
 ## Verwant
-[[Empathy]], [[Communication]], [[Authenticity]], [[Trauma]], [[Trust]], [[Purpose]], [[Social comparison]], [[Relationships]], [[Forgiveness]], [[Hedonic adaptation]], [[Social media]], [[Parenting]], [[Ego]], [[Intrinsic motivation]], [[Marriage]]
+[[Communication]], [[Empathy]], [[Purpose]], [[Trauma]], [[Trust]], [[Authenticity]], [[Forgiveness]], [[Parenting]], [[Social media]], [[Grief]], [[Hedonic adaptation]], [[Connection]], [[Depression]], [[Meaning]], [[Marriage]]

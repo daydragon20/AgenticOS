@@ -25,4 +25,4 @@ afleveringen: 1
 - M1-microglia zijn nuttig bij acute infectie of letsel, maar problematisch als ze niet terugschakelen; dat verklaart progressieve degeneratie bij voetballers, boksers en een eerste F1-coureur met CTE, en slechtere uitkomsten bij hoofdletsel bij type 2-diabetes. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `1:20:23`
 
 ## Verwant
-[[Beta amyloid]], [[BDNF]], [[Continuous glucose monitor]], [[Glymphatic system]], [[Sleep]], [[Omega-3]], [[Blood sugar]], [[Gluten]], [[Gamma oscillation]], [[Myokines]], [[Metformin]], [[Gut microbiome]], [[Synaptic pruning]], [[Oxytocin]], [[Visceral fat]]
+[[Alcohol]], [[Metformin]], [[Visceral fat]], [[Oxytocin]], [[Omega-3]], [[Glyphosate]], [[Social connection]], [[Insulin resistance]], [[Gluten]], [[Gut microbiome]], [[Blood sugar]], [[Ultra-processed food]], [[BDNF]], [[Mitochondria]], [[Inflammation]]

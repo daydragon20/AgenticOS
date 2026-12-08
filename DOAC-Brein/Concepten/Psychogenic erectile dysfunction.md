@@ -19,4 +19,4 @@ afleveringen: 1
 - Of porno erectiestoornis veroorzaakt is omstreden. Khera vraagt of ED ook bij porno optreedt: zo ja, anders dan wanneer porno wel goed werkt (dan is het psychogeen). Hij gelooft dat veel porno de verwachting hoog en de realiteit laag maakt; mannen die stoppen melden vaak beter erectie en libido. ⚠️ — [[0427 - Sex & Infertility Expert You Need To Grow Your Sex Span! This Is Killing]] `29:14`
 
 ## Verwant
-[[Mediterranean diet]], [[Penile prosthesis]], [[Female sexual dysfunction]], [[Diabetes]], [[Sleep]], [[Male infertility]], [[Cardiovascular disease]], [[Communication]], [[Exercise]], [[Semen analysis]], [[Serotonin]], [[Performance anxiety]], [[Sex therapy]], [[Erectile dysfunction]], [[Premature ejaculation]]
+[[Dopamine]], [[Serotonin]], [[Hormone replacement therapy]], [[Testosterone]], [[Erectile dysfunction]], [[Endothelium]], [[Exercise]], [[Obesity]], [[Female sexual dysfunction]], [[Libido]], [[Performance anxiety]], [[Testosterone replacement therapy]], [[Mediterranean diet]], [[Menopause]], [[Pornography]]

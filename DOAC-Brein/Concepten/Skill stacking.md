@@ -36,4 +36,4 @@ afleveringen: 4
 - **Vaardigheden-geld-whiteboard**: Schrijf links al je vaardigheden en netwerk → Schrijf rechts sectoren met hoge omzet en marge → Beoordeel grootte van het probleem en waarde van de oplossing → Kies de sector met de grootste marge en het meeste cash → Structureer je beloning met een percentage of opties — [[0423 - The Top 7 Money Making Hacks For 2025 That Are PROVEN To Work! Do Not Buy]] `26:06`
 
 ## Verwant
-[[Leverage]], [[Empathy]], [[Resilience]], [[Product-market fit]], [[Communication]], [[Imposter syndrome]], [[Mentorship]], [[Deal structuring]], [[Ownership]], [[Impulse control]], [[Capital]], [[Expectation]], [[Negative motivation]], [[Hedonic adaptation]], [[Scarcity and urgency]]
+[[Leverage]], [[Resilience]], [[Empathy]], [[Mentorship]], [[Imposter syndrome]], [[Communication]], [[Product-market fit]], [[Ownership]], [[Deal structuring]], [[Hedonic adaptation]], [[Market selection]], [[Impulse control]], [[Value equation]], [[Sales]], [[Offer]]

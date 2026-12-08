@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 16
+afleveringen: 18
 ---
 # Status
 
-*Komt voor in 16 aflevering(en).*
+*Komt voor in 18 aflevering(en).*
 
 ## Hoe gasten het zien
 - Handelingen voor prestige of signalering geven kortdurende externe goedkeuring, geen blijvende vreugde. — [[0093 - Productivity Expert How To Finally Stay Productive Ali Abdaal]]
@@ -19,6 +19,7 @@ afleveringen: 16
 - Mensen zijn gevoelig voor status; lagere gevoelde status toont zich in snelle, schichtige bewegingen. — [[0435 - Charisma Teacher Psychology Of Why People Don't Like You! People Are Attr]]
 - Een nulsomspel waarin we nog altijd strijden, bijvoorbeeld via geld. — [[0440 - Behavioural Psychologist We're Not Having Enough Sex! Fat Makes You Attra]]
 - Het verlangen om gezien te worden; drijft veel uitgaven en werken. — [[0465 - The Savings Expert They're Lying To You About Buying A House! Tariffs Are]]
+- Uitgeven als signaal van succes naar anderen en jezelf, in tegenstelling tot utility (nut). — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]]
 - Wie boven of onder staat; samen met angst en affiliatie (erbij horen) drijft het veel keuzes. — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]]
 
 ## Advies
@@ -29,6 +30,7 @@ afleveringen: 16
 - **Neem bij succes de titel, niet alleen het geld.** — Titel signaleert status naar buiten en helpt toekomstige carrièrestappen. — [[0167 - The More Successful You Are The Longer You’ll Live Will Storr]] `1:13:53`
 - **Vertrouw niet op geld om aantrekkelijk te zijn; bouw faam of zichtbaarheid op in een kleine groep.** — Geld is een proxy; faam trekt aandacht op elk niveau. — [[0379 - The Dating Doctor Start Dating Like It's Your Job!, Dating Apps Are Impac]] `42:09`
 - **Beweeg rustiger en neem een open houding aan.** — Het stuurt je gevoel via de lichaam-brein-loop en signaleert veiligheid. — [[0435 - Charisma Teacher Psychology Of Why People Don't Like You! People Are Attr]] `32:35`
+- **Doe de eilandoefening: stel je voor dat niemand kon zien hoe je leeft en bepaal wat je dan zou kopen.** — Het scheidt utility van status en toont wat je echt wilt. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `06:15`
 
 ## Inzichten
 - Ali koos geneeskunde deels voor prestige, een verhaal dat hij uit zijn omgeving had opgenomen (arts, advocaat of ingenieur waren de enige zichtbare opties). Hij merkt dat een deel van hem nog steeds optimaliseert voor 'oud-wereld prestige' in plaats van geluk, en zijn moeder gebruikt prestige als argument om hem terug te halen. — [[0093 - Productivity Expert How To Finally Stay Productive Ali Abdaal]] `06:11`
@@ -89,10 +91,23 @@ afleveringen: 16
 - Geld uitgeven aan ervaringen maakt gelukkiger dan aan spullen: spullen zijn een onwinbare statusrace, ervaringen worden deel van wie je bent, zeker met vrienden. — [[0440 - Behavioural Psychologist We're Not Having Enough Sex! Fat Makes You Attra]] `1:31:14`
 - Adam Smith: mensen werken harder dan nodig voor eten en onderdak, om gezien te worden; ook Harvey Firestone beschreef het kopen van te grote huizen als statusdrang. — [[0465 - The Savings Expert They're Lying To You About Buying A House! Tariffs Are]] `34:26`
 - Concurrentie zit in ons DNA, het gaat om beter zijn dan de ander; mensen kunnen zich daaruit terugtrekken maar het verdwijnt niet. — [[0465 - The Savings Expert They're Lying To You About Buying A House! Tariffs Are]] `2:07:42`
+- Studies (Harvard, Stanford, Oxford of Cambridge, volgens Codie) tonen dat vrouwen die make-up dragen 20-40% meer verdienen; mannen in pak 15-18% meer; vrouwen halen meer uit professionele kleding dan mannen. ⚠️ — [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]] `01:45:18`
+- Er zijn tienduizenden boeken over beleggen en rijk worden maar nauwelijks over uitgeven. Het onderwerp lijkt vanzelfsprekend (meer is beter) maar is een psychologie van hebzucht, afgunst en sociale ambitie. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `02:35`
+- Ongelukkige mensen gaan ervan uit dat meer geld hun problemen oplost; dat kan kloppen, maar is een te makkelijke aanname. Uitgeven is een psychologische jeuk die je probeert te krabben. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `04:40`
+- Geld is een helder venster op wat mensen waarderen, vrezen en willen worden: je ziet iemands onzekerheden en ambities aan zijn omgang met geld. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `05:12`
+- Uitgeven is een signaal aan anderen en aan jezelf, een trofee voor wat je hebt overwonnen, niet alleen een product dat beter is. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `05:44`
+- Als niemand je huis, auto, kleding of sieraden kon zien, kies je nut boven status: een pick-up en een huis met mooi uitzicht in plaats van een Lamborghini of enorm huis. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `06:15`
+- Zijn drang om te pronken in zijn late tienerjaren kwam doordat hij weinig anders te bieden had; naarmate je meer te bieden hebt (wijsheid, liefde) daalt de behoefte aan materiële showcase. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `07:18`
+- Mensen denken dat iedereen hun auto bewondert, maar niemand let zo op je als jij zelf. Een quote van Jimmy Carr: in je 20s zorg je wat anderen denken, in je 30s denk je het kan je niet schelen, in je 40s besef je dat niemand aan je dacht. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `07:49`
+- Als je jong bent en weinig anders te bieden hebt, zoek je aandacht via status; wie grappig of sterk is heeft de auto niet nodig. Lessen over geld uit je jeugd moet je afleren. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `1:53:54`
+- Status kan inkomen opleveren en inkomen kan onafhankelijkheid geven, maar de fout is stoppen met wat je leuk vindt; beide mannen willen doorgaan met wat ze graag doen. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `2:02:43`
 - Een groter bedrijf (250 in plaats van 75 mensen) levert vooral een andere status op; je moet beslissen of die de prijs waard is. — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]] `22:21`
 - Shake Shack stapte over van frisse kriebelfrietjes naar vers gesneden frietjes om critici te behagen; resultaat was slecht en ze keerden terug. Les: luister naar het publiek waarvoor je het doet, niet de critici die je status geven. — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]] `34:45`
 - Drie krachten sturen ons: angst (vrijheid van angst), affiliatie en status. Wie ze benoemt, kan het stille 'maar' ontcijferen, bijvoorbeeld een auto kopen om niet meer die jongen aan de schooltafel te zijn. — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]] `39:54`
 - Je authentieke zelf verandert door de beloftes die je maakt en de mensen om je heen; Godin accepteerde jaren lagere status om te worden wie hij wilde zijn; maak van een hobby geen werk, wel van je werk een hobby. — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]] `1:34:11`
 
+## Protocollen
+- **Eilandoefening**: Stel je een onbewoond eiland voor met alleen je gezin → Niemand kan je huis, auto, kleding of sieraden zien → Noteer wat je zou kiezen: nut of status → Vergelijk met je huidige aankopen — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `06:15`
+
 ## Verwant
-[[Communication]], [[Authenticity]], [[Regret]], [[Anxiety]], [[Parenting]], [[Loneliness]], [[Resilience]], [[Gratitude]], [[Hedonic adaptation]], [[Self-esteem]], [[Trauma]], [[Leadership]], [[Marketing]], [[Relationships]], [[Imposter syndrome]]
+[[Communication]], [[Authenticity]], [[Resilience]], [[Gratitude]], [[Regret]], [[Anxiety]], [[Loneliness]], [[Marketing]], [[Parenting]], [[Self-awareness]], [[Entrepreneurship]], [[Purpose]], [[Artificial intelligence]], [[Hedonic adaptation]], [[Compound interest]]

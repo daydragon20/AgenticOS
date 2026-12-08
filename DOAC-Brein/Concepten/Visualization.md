@@ -63,4 +63,4 @@ afleveringen: 10
 - **Mentaal drillen van de walk-out**: Kies het moment (bijvoorbeeld de walk-out of de start van het gevecht). → Beleef het keer op keer in gedachten, als technische herhaling. → Stel jezelf bij elke herhaling voor dat je ervan geniet. → Schrijf een korte zin op over wat je wilt en lees die af en toe. — [[0488 - Tom Aspinall The UFC Doesn't Want You To Know This! Jon Jones Wasn't Livi]] `35:18`
 
 ## Verwant
-[[Resilience]], [[Sleep]], [[Leadership]], [[Addiction]], [[Social media]], [[Purpose]], [[Therapy]], [[Motivation]], [[Self-esteem]], [[Emotional regulation]], [[Anxiety]], [[Fear]], [[Stress]], [[Parenting]], [[Vulnerability]]
+[[Resilience]], [[Sleep]], [[Leadership]], [[Purpose]], [[Social media]], [[Addiction]], [[Self-esteem]], [[Therapy]], [[Motivation]], [[Emotional regulation]], [[Anxiety]], [[Fear]], [[Stress]], [[Parenting]], [[Vulnerability]]

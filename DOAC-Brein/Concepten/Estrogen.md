@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 13
+afleveringen: 14
 ---
 # Estrogen
 
-*Komt voor in 13 aflevering(en).*
+*Komt voor in 14 aflevering(en).*
 
 ## Hoe gasten het zien
 - Hormoon dat vrouwen extravert, verbaal en productief maakt in de eerste helft van de cyclus. — [[0256 - The Miracle Doctor EVERYONE should start Fasting right now! (NEW SCIENCE)]]
@@ -18,6 +18,7 @@ afleveringen: 13
 - Hormoon met receptoren in bijna elke cel; daling na de menopauze verhoogt cardiovasculair risico en buikvet. — [[0432 - Leading Nutritional Scientist Seed Oils Are Not Bad For You! Eating This]]
 - Reguleert bij vrouwen vrijwel het hele lichaam (gewrichten, huid, stemming, vetverdeling) en is ook voor mannen nodig, onder meer voor sterke botten. — [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]]
 - Signaalstof voor botopbouw bij mannen en vrouwen; valt bij vrouwen weg na de menopauze. — [[0459 - Anti-Aging Expert (Peter Attia) Anti-aging Cure No One Talks About! 50% C]]
+- Hormoon dat in vrijwel elk orgaan receptoren heeft (hersenen, bot, spier, hart, bloedvaten); lage waarden schaden bot, brein en hart. — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]]
 - Hormoon dat bot, huid, slaap, hitte-opvliegers en vaginale weefsels ondersteunt. — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]]
 
 ## Advies
@@ -25,6 +26,7 @@ afleveringen: 13
 - **Doe bloedonderzoek en bespreek opties bij menopauzeklachten en pas niet blind advies toe.** — Advies is tegenstrijdig en risico's (borstkanker) verschillen. — [[0304 - Mel Robbins Saying These 2 Words Will Fix Your Anxiety! The New Trick For]] `1:23:11`
 - **Neem een bewuste beslissing over oestrogeenvervanging (vrouwen in perimenopauze).** — Oestrogen beschermt tegen ontsteking, spier- en botverlies. — [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]] `1:49:28`
 - **Doe een DEXA-scan en laat bij lage botdichtheid een endocrinoloog onderzoeken.** — Botten reageren alleen op zware belasting; medische behandeling kan helpen. — [[0459 - Anti-Aging Expert (Peter Attia) Anti-aging Cure No One Talks About! 50% C]] `1:15:41`
+- **Overweeg een lage dosis estrogeen in de luteale fase bij PMDD in plaats van alleen een SSRI of continue pil.** — Pakt het estrogeentekort aan zonder de eisprong te onderdrukken. — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]] `1:52:22`
 
 ## Inzichten
 - Oestrogeen speelt een rol in elk orgaan; symptomen variëren van geen tot catastrofaal. Bij Davina waren brain fog en vergeetachtigheid het ergst. — [[0210 - Davina McCall “I was doing cocaine with my mum at 15!”]] `1:23:24`
@@ -69,6 +71,12 @@ afleveringen: 13
 - Het microbioom is een controlefunctie voor estrogeen: drie bacteriën kunnen estrogeen laten recirculeren in plaats van uitscheiden, met hogere estrogeenspiegels en meer risico op prostaat-, borst- en baarmoederkanker tot gevolg. ⚠️ — [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]] `1:00:10`
 - Later kinderen krijgen hangt samen met meer borstkanker omdat het te maken heeft met levenslange estrogeenblootstelling; zwangerschap en borstvoeding verminderen die. ⚠️ — [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]] `1:39:00`
 - Oestrogeen is vermoedelijk na vitamine D het belangrijkste hormoon voor botgezondheid: botten sturen bij vervorming een chemisch signaal (oestrogeen) naar botbouwende cellen; dat verklaart de snelle botdaling na de menopauze. — [[0459 - Anti-Aging Expert (Peter Attia) Anti-aging Cure No One Talks About! 50% C]] `1:18:51`
+- Hormonen zijn het communicatiesysteem van het lichaam en zijn per definitie dynamisch; één bloedwaarde geeft nooit het hele antwoord en moet in de context van het hele lichaam gelezen worden. — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]] `23:30`
+- Geen menstruatie hebben is niet 'fijn': het betekent een laag-estrogene toestand, schadelijk voor bot, brein, mentale gezondheid, energie, stemming en libido, zeker in de jaren dat bot wordt opgebouwd. — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]] `49:16`
+- De pil onderdrukt de hersenen zodat er geen FSH en LH komen en de eierstokken geen eigen estradiol, progesteron en testosteron maken. Ethinylestradiol bindt ± 300 keer sterker aan de estrogeenreceptor in de hersenen dan estradiol. — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]] `1:19:18`
+- Bij PMDD en stemmingsklachten in de luteale fase zijn laag estrogeen en veranderingen in GABA, serotonine en dopamine de drijfveer; lage dosis estrogeen in de luteale fase werkt volgens de panelleden beter dan alleen een SSRI. ⚠️ — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]] `1:51:50`
+- De grootste daling in het estrogeen is niet de lage waarde maar de verandering zelf: de snelle val na bevalling, miskraam of eicelpunctie veroorzaakt de zwaarste klachten. — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]] `2:32:23`
+- Je voelt je botten, spieren en hersenen niet slechter worden; ook zonder opvliegers of hersenmist kan er een estrogeentekort zijn dat bot, hart en brein schaadt. De keuze moet op feiten gebaseerd zijn en niet op angst. — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]] `3:20:07`
 - Menopauze is volgens Rubin vergelijkbaar met castratie: zonder estrogeen krijg je opvliegers, nachtzweet, botverlies, depressie, laag libido en metabole klachten; dit raakt hele lichaam inclusief blaas, hart en brein. — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]] `12:22`
 - Menstruatiecyclus: estrogeen stijgt en piekt rond ovulatie (van ~50 tot 150-300 en in de zwangerschap duizenden), progesteron stijgt in de tweede helft, en beide dalen voor de menstruatie; testosteron piekt rond de ovulatie. — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]] `20:40`
 - Estrogeen zonder progesteron kan het baarmoederslijmvlies te dik maken en op lange termijn kanker veroorzaken; progesteron voorkomt dat. — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]] `26:23`
@@ -77,4 +85,4 @@ afleveringen: 13
 - **Cyclussynchroon vasten voor vrouwen**: Eerste cyclushelft (estrogeen): vasten werkt goed en maakt insulinegevoelig. → Tijdens de ovulatie en daarna: eet meer maaltijden en geen langdurig vasten. → Week voor de menstruatie: niet vasten, glucose hoger houden, cortisol laag houden, extra rust. → Eén maaltijd per dag hooguit in de eerste ongeveer 10 dagen van de cyclus. — [[0363 - The Fasting Expert The Truth About Ozempic, These 3 Foods Are Leading To]] `50:29`
 
 ## Verwant
-[[Menopause]], [[Insulin resistance]], [[Sleep]], [[Hormone replacement therapy]], [[Testosterone]], [[Intermittent fasting]], [[Perimenopause]], [[Alcohol]], [[Vitamin D]], [[Progesterone]], [[Muscle mass]], [[Menstrual cycle]], [[Cortisol]], [[Protein]], [[Addiction]]
+[[Menopause]], [[Insulin resistance]], [[Sleep]], [[Hormone replacement therapy]], [[Testosterone]], [[Perimenopause]], [[Menstrual cycle]], [[Cortisol]], [[Progesterone]], [[Intermittent fasting]], [[Alcohol]], [[Muscle mass]], [[Vitamin D]], [[Protein]], [[Trauma]]

@@ -13,4 +13,4 @@ afleveringen: 1
 - Trumps verkiezing joeg aandelen en ARK's strategie omhoog op deregulering. Wood vond de tariefaanpak chaotisch en beangstigend voor het bedrijfsleven, maar denkt dat het doel lagere tarieven en minder niet-tarifaire handelsbarrières is. ⚠️ — [[0479 - World's No.1 Investing Expert The Big Shift Is Coming And This Investment]] `1:06:44`
 
 ## Verwant
-[[Robotaxi]], [[Innovation platform]], [[Bitcoin]], [[Mentor]], [[Productivity]], [[Dollar-cost averaging]], [[Real GDP growth]], [[Stablecoin]], [[Digital assets]], [[Conviction]], [[ETF]], [[Artificial intelligence]], [[Passive investing]], [[Wright's Law]], [[Disruptive innovation]]
+[[Humanoid robot]], [[Initiative]], [[Productivity]], [[ETF]], [[Career]], [[Vibe coding]], [[Innovation platform]], [[Leadership]], [[Robotaxi]], [[Asset class]], [[Wright's Law]], [[Gene editing]], [[Passive investing]], [[Conviction]], [[Demographics]]

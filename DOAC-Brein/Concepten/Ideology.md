@@ -25,4 +25,4 @@ afleveringen: 2
 - Politici gebruiken afschrikwekkende beelden (verkrachters over de grens, abortus in negende maand) als wapen om stemmen te winnen; zulke taal werkt omdat ze walging oproept. — [[0387 - The Anti-Woke Expert “USA & UK Are Brainwashed!”]] `1:35:22`
 
 ## Verwant
-[[Parenting]], [[Perception]], [[Action]], [[Two-in-one technique]], [[Nuclear weapons]], [[Family]], [[Moral flexibility]], [[Recruitment]], [[Geopolitics]], [[RICE]], [[Messaging and narrative]], [[Time]], [[Mirroring]], [[Identity]], [[Sales]]
+[[Perception]], [[Parenting]], [[Messaging and narrative]], [[Manipulation]], [[Sales]], [[Public, private and secret life]], [[Customer lifetime value]], [[Career]], [[Coercion]], [[Lying]], [[Trust]], [[RICE]], [[Childhood trauma]], [[Surveillance detection route]], [[Diversity]]

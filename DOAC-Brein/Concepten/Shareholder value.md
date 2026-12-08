@@ -13,4 +13,4 @@ afleveringen: 1
 - Het idee dat bedrijven alleen aandeelhouderswaarde moeten maximaliseren is in de jaren 70 bedacht; het beloofde dat iedereen zou profiteren (rijzende vloed), maar het getij daalde. Hanauer wil een democratie die de economie inricht op menselijke bloei, niet op capital efficiency. — [[0587 - Death of the Middle Class Billionaire vs Entrepreneur DEBATE - Daniel Pri]] `2:20:29`
 
 ## Verwant
-[[Engels' pause]], [[Tax avoidance]], [[Privilege]], [[Baby bond]], [[Minimum wage]], [[Compound interest]], [[Neoliberalism]], [[Financialization]], [[Universal basic income]], [[Ownership]], [[Inequality]], [[Marginal productivity theory]], [[Monopoly]], [[Bargaining power]], [[Small business]]
+[[Sovereign wealth fund]], [[Neoliberalism]], [[Small business]], [[Financialization]], [[Personal agency]], [[Privilege]], [[K-shaped economy]], [[Middle class]], [[Universal basic income]], [[Baby bond]], [[Ownership]], [[Innovation]], [[Automation]], [[Optionality]], [[Hiring]]

@@ -18,4 +18,4 @@ afleveringen: 1
 - Zijn vader sleepte hem na wedstrijden mee om een paar biertjes te drinken; zo besefte hij dat hij zich had ingebeeld dat iedereen hem uitlachte en dat het niet zo erg was als gedacht. — [[0196 - Peter Crouch Opens Up About His Dark Times & Crying Himself To Sleep]] `32:06`
 
 ## Verwant
-[[Defense mechanism]], [[Authenticity]], [[Family]], [[Management style]], [[Self-deprecating humor]], [[Sleep]], [[Social media]], [[Accountability]], [[Structure]], [[Anxiety]], [[Men's mental health]], [[Work-life balance]], [[Retirement]], [[Locker room culture]], [[Elite performance]]
+[[Men's mental health]], [[Purpose]], [[Retirement]], [[Structure]], [[Mentality]], [[Self-deprecating humor]], [[Pressure]], [[Authenticity]], [[Leadership]], [[Work-life balance]], [[Elite performance]], [[Bullying]], [[Belief]], [[Confidence]], [[Anxiety]]

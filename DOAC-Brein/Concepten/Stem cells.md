@@ -18,4 +18,4 @@ afleveringen: 2
 - Bij oude muizen herstelden spierstamcellen in twee weken tweemaal per dag loopbandtraining: ze deelden weer, maakten groeifactor aan en zetten celdood uit. Wright noemt dit een fonteinvandejeugd-interventie. — [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]] `1:31:22`
 
 ## Verwant
-[[Muscle mass]], [[Fiber]], [[Protein]], [[Sleep]], [[Omega-3]], [[Expectation]], [[Belly fat]], [[Blood flow to the brain]], [[Circadian rhythm]], [[Intermittent fasting]], [[Added sugar]], [[Leptin and ghrelin]], [[Breathwork]], [[Artificial sweeteners]], [[Cold exposure]]
+[[Muscle mass]], [[Protein]], [[Fiber]], [[Resistance training]], [[Dopamine]], [[Breathwork]], [[Artificial sweeteners]], [[Weight gain with age]], [[Happiness equation]], [[Cold exposure]], [[Added sugar]], [[Ketones]], [[Ultra-processed food]], [[Thrifty gene hypothesis]], [[Sleep hygiene]]

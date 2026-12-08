@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 33
+afleveringen: 34
 ---
 # Habit
 
-*Komt voor in 33 aflevering(en).*
+*Komt voor in 34 aflevering(en).*
 
 ## Hoe gasten het zien
 - Goede gewoonten vormen een cultuur, maar je moet eerst begrijpen wat je doet voordat je er een gewoonte van kunt maken. — [[0076 - Rio Ferdinand Reveals The Training Ground & Dressing Room Secrets That Ma]]
@@ -24,6 +24,7 @@ afleveringen: 33
 - Gedrag moet je ook uitvoeren als je er geen zin in hebt; Robbins hoeft er niet van te houden. — [[0304 - Mel Robbins Saying These 2 Words Will Fix Your Anxiety! The New Trick For]]
 - Wat discipline ogenschijnlijk lijkt is een habit; discipline is slechts een theelepel aan het begin. — [[0421 - The Leading Body Language & Behaviour Expert Manipulation Tricks The Mili]]
 - Patronen ontstaan door continu herhaald gedrag; nieuwe patronen vorm je met dagelijkse consistente training. — [[0464 - Shaolin Warrior Monk The Hidden Epidemic Nobody Is Talking About! This Mo]]
+- Gewoonten bepalen je leven; iets doen omdat het van je verwacht wordt is een slechte gewoonte. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]]
 
 ## Advies
 - **Stel vragen als je iets niet begrijpt.** — Anders word je beoordeeld op onbegrip en voer je het verkeerd uit; je kunt pas een goede gewoonte vormen als je het begrijpt. — [[0076 - Rio Ferdinand Reveals The Training Ground & Dressing Room Secrets That Ma]] `10:20`
@@ -164,6 +165,7 @@ afleveringen: 33
 - Karakter en gedrag kun je net als spieren trainen: kies welke eigenschappen je nodig hebt en oefen die als een trainingsregime. — [[0464 - Shaolin Warrior Monk The Hidden Epidemic Nobody Is Talking About! This Mo]] `34:28`
 - De eigenschappen achter het breken van een steen (consistentie, geduld, uithoudingsvermogen) vormen ook de basis om andere levensdoelen te realiseren. — [[0464 - Shaolin Warrior Monk The Hidden Epidemic Nobody Is Talking About! This Mo]] `1:20:56`
 - Gewoon niet in het oude patroon blijven (bijvoorbeeld de volgende keer wel je hand opsteken) is de eenvoudigste uitbreiding van je comfortzone. — [[0464 - Shaolin Warrior Monk The Hidden Epidemic Nobody Is Talking About! This Mo]] `1:53:22`
+- Een boek dat hij toevallig vond (The Greatest Salesman in the World) maakte hem bewust dat rechten studeren omdat het van je verwacht wordt een slechte gewoonte is. Dat bracht hem naar filmschool. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `25:38`
 
 ## Protocollen
 - **Ideeën omzetten in actie (action cycle, Frese)**: Laat nooit een idee zonder actie → Plan concrete eerste stappen zoals bellen, schrijven of aanbieden → Herhaal tot het routine wordt — [[0084 - World Leading Mindset Expert How To Reach Your Full Potential - Matthew S]] `01:07:47`
@@ -180,4 +182,4 @@ afleveringen: 33
 - **Zoek je volgende ontwikkelblokkade**: Vraag wat je het meest stoorde de afgelopen week of maand → Onderzoek wat of wie die emotie triggert → Bepaal in welk levensgebied het speelt (zaken, gezin, relatie) → Zet al je energie op een oplossing — [[0464 - Shaolin Warrior Monk The Hidden Epidemic Nobody Is Talking About! This Mo]] `2:21:45`
 
 ## Verwant
-[[Anxiety]], [[Resilience]], [[Confidence]], [[Motivation]], [[Leadership]], [[Sleep]], [[Relationships]], [[Communication]], [[Career]], [[Mental health]], [[Curiosity]], [[Parenting]], [[Exercise]], [[Authenticity]], [[Gratitude]]
+[[Resilience]], [[Anxiety]], [[Confidence]], [[Career]], [[Leadership]], [[Communication]], [[Motivation]], [[Sleep]], [[Parenting]], [[Relationships]], [[Mental health]], [[Gratitude]], [[Curiosity]], [[Social media]], [[Exercise]]

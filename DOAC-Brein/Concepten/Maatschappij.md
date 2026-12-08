@@ -12,4 +12,4 @@ afleveringen: 1
 - Onder Biden zou het Witte Huis aan Andreessen en Horowitz hebben gezegd dat zij een paar bedrijven zouden uitkiezen en de rest niet moesten investeren, en dat ze wiskunde zouden doden zoals vroeger velden van de natuurkunde. ⚠️ — [[0623 - Are We Living In A Managed Reality The Truth About AI, Iran & Human Extin]] `1:28:28`
 
 ## Verwant
-[[Air gap]], [[Special access program]], [[Nuclear weapons]], [[Geopolitics]], [[Managed reality]], [[Labor market]], [[Transhumanism]], [[Wetenschap]], [[Race dynamics]], [[Capitalism]], [[Universal basic income]], [[AI safety]], [[Prompt engineering]], [[Parenting]], [[Geometric Unity]]
+[[Managed reality]], [[Geometric Unity]], [[AI alignment]], [[Peer review]], [[Race dynamics]], [[Critical thinking]], [[Air gap]], [[Universal basic income]], [[Leadership]], [[Transhumanism]], [[Mitochondria]], [[Superintelligence]], [[AI safety]], [[Parenting]], [[Agentic AI]]

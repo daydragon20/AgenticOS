@@ -13,4 +13,4 @@ afleveringen: 1
 - Cartesian crisis: bijna al onze feiten berusten op gezag, en de keten van logica en bewijs die ons vertrouwen geeft breekt nu. AI die overtuigende nepvideo's maakt versnelt dat en veroorzaakt cynisme over alle feiten. — [[0376 - The Professor Banned From Speaking Out We Need To Start Preparing! The Te]] `1:07:22`
 
 ## Verwant
-[[Hyper-novelty]], [[Repurposed drugs]], [[Vitamin D]], [[Insider information]], [[Portfolio of proof]], [[Gain-of-function research]], [[Lab leak hypothesis]], [[Generalist skills]], [[Nuclear safety]], [[Solar storm]], [[Universal basic income]], [[Parenting]], [[Power grid resilience]], [[Existential risk]], [[Artificial intelligence]]
+[[Confirmation bias]], [[Generalist skills]], [[Sycophantic AI]], [[Seed oil]], [[AI alignment]], [[Prepping]], [[Universal basic income]], [[Event horizon]], [[Adaptive landscape]], [[Vitamin D]], [[Insider information]], [[Collective intelligence]], [[Power grid resilience]], [[Parenting]], [[Lab leak hypothesis]]

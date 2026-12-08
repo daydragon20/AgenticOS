@@ -1,14 +1,15 @@
 ---
 type: concept
-afleveringen: 6
+afleveringen: 7
 ---
 # Risk management
 
-*Komt voor in 6 aflevering(en).*
+*Komt voor in 7 aflevering(en).*
 
 ## Hoe gasten het zien
 - Ze noemt zichzelf geen risiconemer en baseerde de stap naar fulltime creator op een Excel-projectie en een parttime overgang. — [[0091 - Patricia Bright How She Made Her Millions]]
 - Beperk het neerwaartse risico, bijvoorbeeld het eerste vliegtuig kunnen terugsturen na 12 maanden. — [[0203 - Richard Branson How A Dyslexic Drop-out Built A Billion Dollar Empire]]
+- Ondernemers nemen volgens Pabrai geen risico maar minimaliseren het; het echte risico is een leven lang in een baan die je niet raakt. — [[0504 - Mohnish Pabrai (Billionaire Investor) The $100 Investment Hack That's Dis]]
 
 ## Advies
 - **Bereken de kans op schade per optie bij een zorgelijke situatie.** — Emotie leidt tot overreactie die zelf schade kan veroorzaken (Steven). — [[0060 - Lessons From 50 Of The Worlds Greatest Minds with Jake Humphrey]] `11:55`
@@ -16,6 +17,8 @@ afleveringen: 6
 - **Bouw de overstap geleidelijk op.** — Zo beperk je het risico en test je het nieuwe pad. — [[0091 - Patricia Bright How She Made Her Millions]] `32:05`
 - **Beperk het neerwaartse risico bij een grote nieuwe stap.** — Zo kan een mislukking het bestaande bedrijf niet breken. — [[0203 - Richard Branson How A Dyslexic Drop-out Built A Billion Dollar Empire]] `33:56`
 - **Maak onderzoek en weer-/omstandighedencontrole standaard vóór een risicovolle onderneming.** — Het verhoogt de kans op succes bij een gevaarlijke poging. — [[0374 - Francis Ngannou Breaks Down Sharing Heartbreaking Story I Don't Know The]] `55:22`
+- **Houd je baan aan terwijl je je bedrijf bouwt, maar presteer alleen net boven ontslagniveau.** — Zo blijft de kasstroom bestaan en risico bijna nul. — [[0504 - Mohnish Pabrai (Billionaire Investor) The $100 Investment Hack That's Dis]] `10:56`
+- **Financier een start met bestaande kredietlijnen en spaargeld als je geen kapitaal hebt, en wees voorzichtig.** — Kapitaal is zelden de gating factor. — [[0504 - Mohnish Pabrai (Billionaire Investor) The $100 Investment Hack That's Dis]] `35:30`
 
 ## Inzichten
 - Steven toont met een voorbeeld hoe kansdenken emotie vervangt: als één persoon de wachtwoorden van klanten had kunnen zien, is de kans op misbruik minder dan 1 procent. Alle klanten bellen verhoogt de kans op schade; een mail die tweestapsverificatie aanbeveelt brengt die naar nul. — [[0060 - Lessons From 50 Of The Worlds Greatest Minds with Jake Humphrey]] `11:55`
@@ -26,10 +29,17 @@ afleveringen: 6
 - Tegenwerpingen van zijn team ('dit is onmogelijk') werden telkens beantwoord door drie of vier kleine problemen op te lossen; dat gaf de illusie dat het grote probleem ook oplosbaar was. Een vroege obstakel had alles kunnen stoppen. — [[0202 - (EXCLUSIVE) Billy McFarland The Man Behind The Infamous Fyre Festival Dis]] `31:36`
 - Hij beperkte het risico door een tweedehands 747 van Boeing te leasen met het recht die na twaalf maanden terug te geven. — [[0203 - Richard Branson How A Dyslexic Drop-out Built A Billion Dollar Empire]] `33:56`
 - Na het ongeluk met een testvlucht van Virgin Galactic overwoog hij te stoppen, maar de ingenieurs, aspirant-astronauten en de families van de piloten zeiden unaniem dat hij door moest gaan; het blijft vroege fase met risico's, maar de motor kan automatisch worden uitgeschakeld. — [[0203 - Richard Branson How A Dyslexic Drop-out Built A Billion Dollar Empire]] `57:34`
+- Ondernemers nemen geen risico maar minimaliseren het; het werkelijk riskante is een leven lang 9-tot-5 doen terwijl je muziek ongehoord blijft, want je hebt maar een leven. — [[0504 - Mohnish Pabrai (Billionaire Investor) The $100 Investment Hack That's Dis]] `07:16`
+- Voor de meeste mensen is de roeping niet iets waar je lang over moet piekeren: Bill Gates zag een tijdschrift met een vroege pc, wist dat het zijn moment was en nam een laag-risicobesluit omdat hij kon terugkeren naar Harvard. — [[0504 - Mohnish Pabrai (Billionaire Investor) The $100 Investment Hack That's Dis]] `25:00`
+- Moderne startups hebben steeds minder geld en steeds meer hersenkracht nodig, dus kapitaal is zelden de beperkende factor. — [[0504 - Mohnish Pabrai (Billionaire Investor) The $100 Investment Hack That's Dis]] `34:59`
+- Pabrai's werkgever merkte negen maanden lang een prestatiedaling maar nooit zo erg dat ze hem wilden ontslaan; bij zijn ontslagname beloofden ze hem terug te nemen met promotie als zijn bedrijf zou mislukken. — [[0504 - Mohnish Pabrai (Billionaire Investor) The $100 Investment Hack That's Dis]] `36:32`
+- Richard Branson startte Virgin Atlantic zonder kapitaal: hij belde Boeing, leasete een oude 747 die toch stilstond, verkocht stoelen vier maanden vooruit en betaalde brandstof en lease pas na de landing. — [[0504 - Mohnish Pabrai (Billionaire Investor) The $100 Investment Hack That's Dis]] `38:38`
+- Als je een luchtvaartmaatschappij zonder kapitaal kunt starten, kun je elk bedrijf zonder kapitaal starten. Bedrijven beginnen klein, minimaliseren risico en groeien mee met hun eerste klanten. — [[0504 - Mohnish Pabrai (Billionaire Investor) The $100 Investment Hack That's Dis]] `40:42`
 
 ## Protocollen
 - **Kansdenken bij een crisis (Steven)**: Houd het probleem voor je uit in plaats van erin te vallen → Schat de kans op schade van het risico zelf (hier minder dan 1 op 100) → Schat de kans op schade van je emotionele reactie (alle klanten bellen) → Zoek een alternatief dat de kans op schade naar nul brengt (mail met advies om tweestapsverificatie aan te zetten) — [[0060 - Lessons From 50 Of The Worlds Greatest Minds with Jake Humphrey]] `11:55`
 - **Overstap van baan naar creator volgens Patricia**: Maak een Excel-projectie van je inkomen en levensstijl in de huidige baan. → Maak dezelfde projectie voor de nieuwe route en vergelijk. → Kies pas bij gezonde cijfers, ook als het maar voor twee jaar is. → Zeg je baan op maar neem een parttimebaan om te blijven verdienen. → Maak ondertussen content en bouw door. — [[0091 - Patricia Bright How She Made Her Millions]] `31:33`
+- **Startup naast een baan**: Behoud je baan en zorg voor een stabiele kasstroom → Presteer net boven ontslagniveau en gebruik je vrije tijd en reistijd voor je bedrijf → Kloon een bestaand model en laat een prototype aan echte klanten zien → Luister naar waar de klant echt pijn heeft en bouw dat uit → Meet je funnel (brieven, gesprekken, afsluitingen) → Zeg pas op als de kasstroom ruim voldoende is, met een terugweg naar je oude werkgever — [[0504 - Mohnish Pabrai (Billionaire Investor) The $100 Investment Hack That's Dis]] `10:56`
 
 ## Verwant
-[[Mental health]], [[Failure]], [[Authenticity]], [[Focus]], [[Social media]], [[Success]], [[Anxiety]], [[Intrinsic motivation]], [[Honesty]], [[Resilience]], [[Personal branding]], [[Purpose]], [[Mindset]], [[Consistency]], [[Journey vs destination]]
+[[Mental health]], [[Failure]], [[Resilience]], [[Purpose]], [[Authenticity]], [[Leadership]], [[Honesty]], [[Anxiety]], [[Focus]], [[Social media]], [[Success]], [[Personal branding]], [[Intrinsic motivation]], [[Happiness]], [[Hedonic adaptation]]

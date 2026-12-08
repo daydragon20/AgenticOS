@@ -54,4 +54,4 @@ afleveringen: 11
 - **Zoomtechniek bij vastzittende gedachten**: Herken dat je zit in een lus (alles lijkt zinloos). → Zeg: ik ben de waarnemer, niet mijn gedachten. → Zoom uit: erken dat het zinloos kan lijken. → Zoom in: kies dit gesprek, deze omhelzing, deze maaltijd en voel het volledig. — [[0395 - Trevor Noah My Depression Was Linked To ADHD! Why I Left The Daily Show!]] `2:08:09`
 
 ## Verwant
-[[Resilience]], [[Therapy]], [[Grief]], [[Self-awareness]], [[Neuroplasticity]], [[Empathy]], [[Social media]], [[Parenting]], [[Leadership]], [[Trauma]], [[Vulnerability]], [[Motivation]], [[Confidence]], [[Anxiety]], [[Gratitude]]
+[[Resilience]], [[Grief]], [[Therapy]], [[Neuroplasticity]], [[Self-awareness]], [[Parenting]], [[Social media]], [[Empathy]], [[Leadership]], [[Trauma]], [[Vulnerability]], [[Confidence]], [[Motivation]], [[Anxiety]], [[Depression]]

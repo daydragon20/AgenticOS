@@ -17,4 +17,4 @@ afleveringen: 2
 - Hof bekritiseert psychiatrische medicatie: zijn vrouw werd er volgens hem 'zombie-achtig' door. Psychologen zouden aan ademwerk beginnen als cognitieve therapie niet meer werkt; ademen levert minder geld op voor farmaceuten. ⚠️ — [[0362 - Wim Hof They’re Lying To You About Disease & Inflammation!]] `42:36`
 
 ## Verwant
-[[Grief]], [[Resilience]], [[Stress]], [[Mindset]], [[Gratitude]], [[Addiction]], [[Habit]], [[Social media]], [[Sport psychology]], [[Chimp model]], [[Emotional regulation]], [[Beliefs]], [[Anxiety]], [[Belonging]], [[Alcohol]]
+[[Grief]], [[Resilience]], [[Stress]], [[Alcohol]], [[Habit]], [[Trust]], [[Gratitude]], [[Emotional regulation]], [[Fear of failure]], [[Drives]], [[Uncertainty]], [[Loneliness]], [[Sport psychology]], [[Heartbreak]], [[Beliefs]]

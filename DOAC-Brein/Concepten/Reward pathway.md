@@ -16,4 +16,4 @@ afleveringen: 1
 - Schade van porno: dwangmatige lus van meer-verlangen-en-dip, een vervormd beeld van seks en relaties bij jongeren, en vervanging of verstoring van echte intimiteit. Mensen die stoppen kunnen eerst geen interesse in seks hebben of kunnen niet genieten met een echte partner, omdat het beloningssysteem gekaapt is. — [[0424 - The Dopamine Expert Doing This Once A Day Fixes Your Dopamine! What Alcoh]] `1:48:18`
 
 ## Verwant
-[[Pleasure-pain balance]], [[Pornography addiction]], [[Homeostasis]], [[Personal responsibility]], [[Addiction]], [[Narrative identity]], [[Neuroadaptation]], [[Tolerance]], [[Cue]], [[Dopamine fasting]], [[Drug of choice]], [[Exercise]], [[Trauma]], [[Relapse]], [[Self-binding]]
+[[Homeostasis]], [[Dopamine]], [[Cue]], [[Acceptance]], [[Narrative identity]], [[Pornography addiction]], [[Self-binding]], [[Trauma]], [[Neuroplasticity]], [[Drug of choice]], [[Personal responsibility]], [[Victimhood]], [[Exercise]], [[Codependency]], [[Cannabis]]

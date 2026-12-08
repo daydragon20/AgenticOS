@@ -27,4 +27,4 @@ afleveringen: 2
 - **Demonen aanpakken**: Herken de gedachte die je niet kunt wegpraten en die steeds terugkomt. → Probeer niet stop te denken; zoek een neutrale derde. → Zeg hardop ook wat beschamend is. → Gebruik het perspectief dat je krijgt, niet om te vergeten maar om te begrijpen. — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]] `1:39:22`
 
 ## Verwant
-[[Addiction]], [[Communication]], [[Trauma]], [[Ego]], [[Failure]], [[Resilience]], [[Purpose]], [[PTSD]], [[Self-honesty]], [[Authenticity]], [[Personal responsibility]], [[Mental health]], [[Longevity]], [[Cancel culture]], [[Courage]]
+[[Purpose]], [[Trauma]], [[PTSD]], [[Ego]], [[Failure]], [[Communication]], [[Addiction]], [[Resilience]], [[Positive mindset]], [[Comfort zone]], [[Meaning]], [[Courage]], [[Personal responsibility]], [[Authenticity]], [[Leadership]]

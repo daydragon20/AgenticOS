@@ -24,4 +24,4 @@ afleveringen: 2
 - Twee schijnbaar tegenstrijdige uitspraken kunnen allebei waar zijn: calorieën in/uit werkt wetenschappelijk, maar de toepassing kan bij iemand met een aandoening verschuiven of falen. — [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]] `27:02`
 
 ## Verwant
-[[Gut microbiome]], [[Fiber]], [[Probiotics]], [[Ultra-processed food]], [[Lipopolysaccharide]], [[Legumes]], [[Childhood trauma]], [[Postbiotics]], [[F-goals]], [[Prebiotics]], [[Gut-brain axis]], [[Serotonin]], [[Plant diversity]], [[Alcohol]], [[Gut transit time]]
+[[Gut microbiome]], [[Ultra-processed food]], [[Probiotics]], [[Fiber]], [[Alcohol]], [[Serotonin]], [[Bristol stool chart]], [[Social connection]], [[Childhood trauma]], [[F-goals]], [[Colorectal cancer]], [[Estrobolome]], [[Fecal microbiota transplant]], [[Short-chain fatty acids]], [[Fermented food]]

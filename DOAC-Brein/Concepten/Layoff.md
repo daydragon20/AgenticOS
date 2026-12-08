@@ -21,4 +21,4 @@ afleveringen: 2
 - Ontslagen mensen waardig behandelen en publiekelijk zeggen dat ze goed zijn leverde honderden dankbrieven op; de blijvers werkten daarna harder en bouwden het bedrijf opnieuw op. — [[0288 - Airbnb CEO “IT WAS SO DARK WE NEARLY DIED!”. I Was Lonely, Deeply Sad & W]] `1:17:35`
 
 ## Verwant
-[[Validation]], [[Product-market fit]], [[Company culture]], [[Leadership]], [[Cryptocurrency]], [[Authenticity]], [[Founder-led company]], [[Focus]], [[Scaling]], [[Vulnerability]], [[Media literacy]], [[Self-doubt]], [[Habit]], [[Relationships]], [[Fear-based motivation]]
+[[Company culture]], [[Leadership]], [[Validation]], [[Product-market fit]], [[Vulnerability]], [[Interview]], [[Remote work]], [[Inflation]], [[Habit]], [[Disagreeableness]], [[Media literacy]], [[Co-founder]], [[Delegation]], [[Security]], [[Network]]

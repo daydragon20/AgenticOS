@@ -1,20 +1,25 @@
 ---
 type: concept
-afleveringen: 6
+afleveringen: 7
 ---
 # Large language model
 
-*Komt voor in 6 aflevering(en).*
+*Komt voor in 7 aflevering(en).*
 
 ## Hoe gasten het zien
 - Model dat het volgende woord voorspelt; verrassend krachtig ondanks de enorme ruimte aan mogelijkheden. — [[0278 - Google DeepMind Co-founder AI Could Release A Deadly Virus - It’s Getting]]
 - Modellen die het volgende woord voorspellen; dat principe werkt ook voor biologie of robotacties. — [[0403 - Ex Google CEO AI Is Creating Deadly Viruses! If We See This, We Must Turn]]
 - Volgens hem lijken mensen in dagelijkse gesprekken sterk op taalmodellen: we draaien ingeoefende scripts en intelligentie is een laatste redmiddel. — [[0493 - Eric Weinstein (Ex-Harvard Physicist) The Collapse Has Already Started! J]]
+- Systemen als ChatGPT, Gemini en Grok; nuttig als je ermee interacteert, schadelijk als je het denken eraan uitbesteedt. — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]]
 - Het huidige AI-paradigma op basis van statistiek over woorden; volgens Greene mist het een innerlijk wereldmodel. — [[0607 - Are We Living In A Simulation The Physics That Proves We Might Be]]
 - Het onderliggende model van ChatGPT, Claude en Gemini; volgens hem probabilistisch en geeft de mediane output. — [[0610 - The Man Who Calls BS On AI AI Is The World’s Greatest SCAM, And They All]]
 - Een systeem met een biljoen getallen dat is afgesteld om het volgende woord te voorspellen, later aangevuld met training op moeilijke problemen ('reasoning'). — [[0616 - Are We Racing Toward Human Extinction The AI Scientists Who Say We Must S]]
 
 ## Advies
+- **Gebruik AI om te versterken, niet te vervangen: wissel AI-ondersteunde taken af met taken alleen met je brein.** — Interactie houdt je brein actief; passief gebruik verslapt het. — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]] `40:01`
+- **Laat ChatGPT je overhoren en kritiek geven op je werk.** — Je blijft denken en leert vragen te stellen bij wat eruit komt. — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]] `42:08`
+- **Behandel AI beleefd en als een gesprekspartner, niet als een schop.** — Het gebruikt je sociale brein en geeft betere resultaten. — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]] `19:43`
+- **Doe bewust sommige dingen op de moeilijke manier: denk en communiceer zelf wanneer het ertoe doet.** — Moeilijk doen geeft op lange termijn het meeste rendement. — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]] `1:24:29`
 - **Gebruik AI waar het sterk in is: kleine scripts en troubleshooting.** — Dat is het enige gebruik dat Zitron verdedigt; geen miljardenwaarde maar wel nuttig. — [[0610 - The Man Who Calls BS On AI AI Is The World’s Greatest SCAM, And They All]] `01:30:33`
 
 ## Inzichten
@@ -24,6 +29,15 @@ afleveringen: 6
 - Programmeren verschuift van analytisch (je schrijft de stappen) naar leren (AI ontdekt het antwoord). Taalmodellen voorspellen het volgende woord en dat principe geldt ook voor biologie of robothandelingen. — [[0403 - Ex Google CEO AI Is Creating Deadly Viruses! If We See This, We Must Turn]] `27:38`
 - Een groot deel van wat we dagelijks zeggen en doen is scripted (begroetingen, smalltalk), vandaar dat taalmodellen ons zo goed nabootsen: intelligentie is voor mensen een laatste redmiddel, geen standaard. — [[0493 - Eric Weinstein (Ex-Harvard Physicist) The Collapse Has Already Started! J]] `31:06`
 - AI is goed in alles waar veel repetitieve data van bestaat (blues-progressies, radiologie) en slecht in zaken zonder veel voorbeelden, zoals zogeheten orphan proteins; onderwijs traint vooral repetitieve vaardigheden, dus die staan als eerste onder druk. — [[0493 - Eric Weinstein (Ex-Harvard Physicist) The Collapse Has Already Started! J]] `39:25`
+- De MIT-studie (54 deelnemers uit Boston, vier essays over vier maanden) vergeleek ChatGPT, Google en geen hulpmiddel. De ChatGPT-groep had de laagste EEG-activiteit en verbindingen, vergeleken met de groep zonder hulpmiddel (meest uitgebreide netwerken) en Google (tweede). Deelnemers konden hun eigen essay minuten later niet citeren en voelden geen eigenaarschap. ⚠️ — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]] `04:40`
+- Het effect van een tool is niet eenduidig: rekenmachines verminderden hersenactiviteit maar maakten mensen nauwkeuriger en productiever. Het risico en voordeel van AI moet worden afgewogen, en lange-termijneffecten zijn pas over 20 jaar bekend. — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]] `10:57`
+- Het gevaar is niet het gebruik van AI, maar het niet-interacteren: wie het denken uitbesteedt (in plaats van er samen mee te denken) laat zijn brein verslappen. Amen gebruikt een AI-kloon met al zijn boeken, maar interacteert actief. — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]] `11:57`
+- Een goede relatie met AI betekent dat je het niet je werk laat doen maar ermee interacteert om beter werk te leveren. Sejnowski benadrukt dat je moet leren bevragen wat eruit komt, zoals met een leraar. — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]] `19:12`
+- Beleefd zijn tegen ChatGPT geeft betere resultaten en laat je minder uitgeput voelen: het sociale deel van je brein werkt op de automatische piloot en ChatGPT heeft de sociale kennis van de mensheid geabsorbeerd. ⚠️ — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]] `19:43`
+- Amen wantrouwt Sam Altman omdat die vraagt om geen dank te zeggen (politeness tax, tientallen miljoenen dollar) terwijl bedrijven winst optimaliseren, niet jouw gezondheid. ⚠️ — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]] `21:16`
+- Bartlett merkt dat hij mogelijk meer informatie leert met ChatGPT maar kritisch denken verliest; memoriseren is niet begrijpen (zoals zijn Duits voor het examen). — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]] `38:27`
+- Spellingcorrectie en AI maken ons luier; Amen en Sejnowski wijzen op het verlies van geleerde vaardigheden zoals fonetisch leren spellen, wat volgens hen het brein verandert. ⚠️ — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]] `45:07`
+- Bartlett beschrijft het patroon van nieuwe technologieën: eerst gaslighten belanghebbenden dat het veilig is, dan komen de gevolgen aan het licht, dan verandert gedrag; daarom vraagt hij nu altijd naar de trade-off. Zijn conclusie: sommige dingen bewust op de moeilijke manier doen. — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]] `1:22:55`
 - Greene is sceptisch over de exponentiële AI-groei: grote taalmodellen kunnen een plafond hebben; de curve kan afvlakken (asymptoot). Het is niet duidelijk dat meer geld en data altijd betere AI geven. ⚠️ — [[0607 - Are We Living In A Simulation The Physics That Proves We Might Be]] `1:31:37`
 - Yann LeCun zegt: trek de stekker eruit; Greene is niet zeker dat dat blijft kunnen als systemen ver genoeg ontwikkelen. LeCun denkt dat AI een wereldmodel nodig heeft in plaats van alleen woordstatistiek. ⚠️ — [[0607 - Are We Living In A Simulation The Physics That Proves We Might Be]] `1:44:02`
 - Mensen en LLM's leren niet hetzelfde: een intern leert, krijgt context en groeit, terwijl een LLM bestanden raadpleegt; een redacteur levert vertrouwen, begrip en gedeeld leren die geen model biedt. ⚠️ — [[0610 - The Man Who Calls BS On AI AI Is The World’s Greatest SCAM, And They All]] `29:03`
@@ -38,5 +52,8 @@ afleveringen: 6
 - Tekst voorspellen kan slimmer vragen dan de schrijver: een mens die opschrijft dat een rat dood ging na een injectie, keek naar de rat; de AI moet raden wat er gebeurde zonder de rat te zien. Daarom kan training op menselijke tekst slimmer dan mensen opleveren. — [[0616 - Are We Racing Toward Human Extinction The AI Scientists Who Say We Must S]] `1:11:24`
 - Yampolskiy: een neuraal netwerk is een kunstmatig brein; net zoals we menselijk gedrag en hersenaandoeningen niet volledig begrijpen, begrijpen we dit niet. Alle menselijke veiligheidsproblemen (misdaad, motivatie) bestaan er ook, plus een vreemder systeem zonder lichaam of biologische grenzen. — [[0616 - Are We Racing Toward Human Extinction The AI Scientists Who Say We Must S]] `1:13:00`
 
+## Protocollen
+- **AI-kritiekprompt**: Schrijf je tekst of memo zelf. → Plak hem in AI en vraag om kritiek van een topconsultant. → Verwerk de punten (bijv. financiële prognose, rapportagelijnen) zelf. — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]] `42:08`
+
 ## Verwant
-[[Artificial intelligence]], [[Open source]], [[Universal basic income]], [[Proliferation]], [[Cybersecurity]], [[Superintelligence]], [[AI agent]], [[Critical thinking]], [[Religion]], [[Recursive self-improvement]], [[Agentic AI]], [[Omni-use technology]], [[Unemployment]], [[Energy]], [[Radical abundance]]
+[[Artificial intelligence]], [[Open source]], [[Universal basic income]], [[Proliferation]], [[Cybersecurity]], [[Superintelligence]], [[Critical thinking]], [[Social media]], [[AI agent]], [[Religion]], [[Recursive self-improvement]], [[Agentic AI]], [[Pessimism aversion trap]], [[Autonomous weapons]], [[Race condition]]

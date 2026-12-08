@@ -16,4 +16,4 @@ afleveringen: 1
 - Een mentor adviseerde hem rechten te studeren, niet om advocaat te worden maar om selfish kennis eruit te halen die complementair is aan ondernemerschap. Dat gaf hem schrijven, onderhandelen, kritisch redeneren en snel kernzinnen vinden in 2000 pagina's: een niet-voor-de-hand-liggend voordeel (alpha). — [[0245 - Shopify President How To Become A Millionaire For The Price Of A Starbuck]] `23:51`
 
 ## Verwant
-[[Spiky profile]], [[Prioritization]], [[Skill stacking]], [[AI]], [[Vulnerability]], [[Rituals]], [[Empathy]], [[Life's work]], [[Therapy]], [[T-shaped skills]], [[Product-market fit]], [[Accountability]], [[Remote work]], [[Entrepreneurship]], [[Communication]]
+[[Customer empathy]], [[Execution]], [[Vulnerability]], [[Remote work]], [[Company culture]], [[Spiky profile]], [[Peer group]], [[Anti-fragility]], [[Carrière]], [[Prioritization]], [[Life's work]], [[Mentorship]], [[Loneliness]], [[Skill stacking]], [[AI]]

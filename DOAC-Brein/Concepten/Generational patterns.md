@@ -18,4 +18,4 @@ afleveringen: 2
 - Zijn vader zei nooit 'ik hou van je'; Hawk droeg dat patroon lang mee en vindt het nog steeds moeilijk, maar het wordt makkelijker met oefening, omdat hij ziet dat zijn kinderen zich gezien en geliefd voelen. — [[0233 - Tony Hawk The Man With The $1.4 Billion Name! Burnout, Obsession & Regret]] `1:08:51`
 
 ## Verwant
-[[Mental health]], [[Vulnerability]], [[Identity]], [[Creativity]], [[Focus]], [[Ambition]], [[Consistency]], [[Curiosity]], [[Habit]], [[Relationships]], [[Social media]], [[Time management]], [[Culture]], [[Health]], [[Modeling behavior]]
+[[Creativity]], [[Vulnerability]], [[Identity]], [[Mental health]], [[Alcohol]], [[Work ethic]], [[Habit]], [[Emotional release]], [[Health]], [[Career]], [[Emotional intelligence]], [[Trust]], [[Pressure]], [[Fear of failure]], [[Culture]]

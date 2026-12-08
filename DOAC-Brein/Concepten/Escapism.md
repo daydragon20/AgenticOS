@@ -28,4 +28,4 @@ afleveringen: 4
 - Vreugde en schaamte of verdriet sluiten elkaar niet uit; escapisme zoals kijken naar kunstschaatsen was voor hem een helende pauze tijdens een zware jeugd. — [[0257 - Queer Eye Star Opens Up About Hitting Rock Bottom Jonathan Van Ness]] `07:43`
 
 ## Verwant
-[[Therapy]], [[Trauma]], [[Alcohol]], [[Creativity]], [[People pleasing]], [[Attachment style]], [[Identity]], [[Anxiety]], [[Happiness]], [[Self-awareness]], [[Resentment]], [[Authenticity]], [[Vulnerability]], [[Resilience]], [[Gratitude]]
+[[Trauma]], [[Therapy]], [[Alcohol]], [[Creativity]], [[Attachment style]], [[Anxiety]], [[Identity]], [[People pleasing]], [[Self-awareness]], [[Happiness]], [[Resentment]], [[Vulnerability]], [[Authenticity]], [[Resilience]], [[Gratitude]]

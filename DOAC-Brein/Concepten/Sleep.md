@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 99
+afleveringen: 103
 ---
 # Sleep
 
-*Komt voor in 99 aflevering(en).*
+*Komt voor in 103 aflevering(en).*
 
 ## Hoe gasten het zien
 - Slaap als probleem dat Dan via voeding en niet via pillen oploste. — [[0055 - Overcoming Depression, Burnout, Anxiety and Insomnia with Dan Murray-Sert]]
@@ -75,6 +75,10 @@ afleveringen: 99
 - Tijdens slaap herstelt het lichaam, wordt het brein via het glymfatisch systeem schoongemaakt en verbrandt het metabolisme vet. — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]]
 - Hij slaapt na de ochtendtraining meteen en ziet dat als discipline; zegt dat hij te graag slaapt. — [[0488 - Tom Aspinall The UFC Doesn't Want You To Know This! Jon Jones Wasn't Livi]]
 - Een van de pijlers; donkere nachten en een donkere slaapkamer zijn onderdeel van gezond slapen. — [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]]
+- Slaap consolideert geheugen; kinderen die minder slapen voor concurrentie om college doen het verkeerde. — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]]
+- Naast voeding en beweging een pilaar van gezondheid; laat eten verstoort de slaap volgens de gast. — [[0509 - The Diabetes Doctor 80% Of Adults Are Heading For Chronic Disease! Keto’s]]
+- Slaap bepaalt insulinegevoeligheid en darmmicrobioom; één slechte nacht maakt insulineresistent. — [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]]
+- Eerste fundament voor hormonale gezondheid: het lichaam bestrijdt ontsteking en insulineresistentie tijdens slaap. — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]]
 - Groeihormoon en IGF-1 pieken tijdens slaap; spieren groeien en de hersenen ruimen op. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]]
 - Slaap herstelt volgens de gast de energie-efficientie van de mitochondrien; slaaptekort of apneu beschadigt ze. — [[0598 - Cancer Researcher The Overlooked Research Cancer Patients Should Know]]
 - Nachtelijke herstelfase waarin het lichaam alles repareert; volgens de gast verstoord door chemische tekorten in de hersenstam, niet door slechte gewoonten. — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]]
@@ -201,6 +205,12 @@ afleveringen: 99
 - **Gebruik blauwlichtfilters of rode instellingen 's avonds, maar zet liever het licht uit.** — Het oog is gevoelig voor meer dan blauw. — [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]] `1:16:08`
 - **Gebruik melatonine alleen kort en laag gedoseerd.** — Hoge doses kunnen prikkelbaar maken. — [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]] `1:54:28`
 - **Neem een rustdag per week zonder telefoon en e-mail.** — Rust is een pijler van gezondheid. — [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]] `18:08`
+- **Slaap erover bij moeilijke problemen en leer vlak voor het slapen.** — Consolidatie en opruimen van wat niet relevant is. — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]] `49:20`
+- **Slaap voldoende, ook (vooral) als kind of student.** — Geheugenconsolidatie. — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]] `1:20:51`
+- **Eet niet vlak voor het slapen.** — Het beinvloedt zijn slaapkwaliteit. — [[0509 - The Diabetes Doctor 80% Of Adults Are Heading For Chronic Disease! Keto’s]] `1:16:35`
+- **Bouw je gezondheid op drie pijlers: voeding op maat, beweging en slaap.** — Zonder deze basis is alles daarbuiten tijdverspilling. — [[0509 - The Diabetes Doctor 80% Of Adults Are Heading For Chronic Disease! Keto’s]] `1:17:37`
+- **Slaap 7 uur per nacht en beperk tijdzonewisselingen.** — Slecht slapen verstoort insuline, lever en darmmicrobioom. — [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]] `54:32`
+- **Slaap meer en verminder chronische stress actief.** — Het lichaam bestrijdt ontsteking en insulineresistentie tijdens slaap; stress zet glucose vrij zonder dat je het verbrandt. — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]] `43:34`
 - **Prioriteer slaap voor herstel; gebruik sauna als aanvulling.** — Groeihormoon en IGF-1 pieken tijdens slaap. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `1:23:09`
 - **Slaap goed en laat slaapapneu behandelen.** — Slaap herstelt de energie-efficientie van de mitochondrien; apneu geeft herhaalde zuurstoftekorten en ROS. — [[0598 - Cancer Researcher The Overlooked Research Cancer Patients Should Know]] `42:22`
 - **Probeer eerst gedragsmatige slaapmaatregelen en laat supplementen weg als die genoeg zijn.** — Als dat al werkt, is verder prutsen met supplementen overbodig. — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]] `1:25:08`
@@ -445,6 +455,12 @@ afleveringen: 99
 - Blauwlichtfilters en brillen helpen een beetje maar het ontbreken van licht is beter; zelfs door gesloten oogleden komt licht binnen. — [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]] `1:16:08`
 - Lezen op een Kindle vertraagde de slaap en onderdrukte melatonine meer dan lezen met een lamp op papier; kaarslicht is prima (met brandgevaar). — [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]] `1:18:13`
 - Melatonine in kleine dosis helpt bij inslapen, vervroegen van het ritme en jetlag, maar hoge doses kunnen prikkelbaarheid geven; of het de eigen aanmaak vermindert is niet aangetoond. — [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]] `1:54:28`
+- Geheugenconsolidatie tijdens slaap integreert nieuwe ervaringen in het oude langetermijngeheugen zonder interferentie en schift wat relevant is; daarom 'slaap erover'. — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]] `49:20`
+- Slaap is wanneer geheugen wordt geconsolideerd via hippocampus en cortex; kinderen die minder slapen om in een goed college te komen, doen het verkeerde. — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]] `1:20:51`
+- Voeding op maat, zoveel mogelijk bewegen en goede slaap zijn de pijlers van gezondheid; zonder die drie is alles andere tijdverspilling. — [[0509 - The Diabetes Doctor 80% Of Adults Are Heading For Chronic Disease! Keto’s]] `1:17:37`
+- Eén nacht slecht slapen maakt je de volgende dag insulineresistent; vaak van tijdzone wisselen verstoort lever en microbioom. ⚠️ — [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]] `55:03`
+- Vasten tot de middag of nuchter trainen verstoort bij vrouwen het circadiane ritme en de hormoonpulsen: cortisol en ghreline stijgen, waarna ze later op de dag meer simpele koolhydraten eten, minder bewegen en slechter slapen. — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]] `45:36`
+- Hormoontherapie vertraagt de veranderingen maar stopt ze niet; leefstijl (eiwit, krachttraining, cardio, stressreductie, slaap) blijft nodig voor spieren, bot en brein. — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]] `3:04:28`
 - Magnesiumglycinaat is makkelijk opneembaar en helpt ontspanning, slaap en spierherstel. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `49:30`
 - Een hogere creatinedosis (10 g) helpt bij een slechte nacht, omdat voor de hersenen waarschijnlijk meer nodig is om de bloed-hersenbarrière te passeren. De gast merkt dat ze zonder creatine minder volle spieren en minder energie heeft. ⚠️ — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `53:07`
 - Slaap is herstel nummer één: groeihormoon en IGF-1 pieken, spieren groeien en de hersenen ruimen op. Sauna noemt ze 'lazy cardio' en verlies van oestrogeen maakt zoutregulatie slechter. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `1:23:09`
@@ -511,9 +527,10 @@ afleveringen: 99
 - **Slaaphygiëne volgens de Slumber-studie**: Geen schermen laat op de avond. → Geen intensieve beweging, cafeïne of alcohol laat. → Donkere kamer en regelmatig slapen. — [[0432 - Leading Nutritional Scientist Seed Oils Are Not Bad For You! Eating This]] `42:49`
 - **Aanpak depressie bij een tiener (wat Barrett voor haar dochter deed, geen medisch advies)**: Alle routes inzetten om het body budget en metabolisme te beïnvloeden, samen met het kind een dagroutine opstellen → Geen schermen na 19:00-20:00, en van sociale media af → Om 5:30 opstaan en samen voedzaam ontbijten (geen pseudovoeding) → Opnieuw gaan bewegen: lange wandelingen en Pilates met reformer als interval → Veel omega-3, weinig omega-6 en met toestemming van de arts een kinderaspirine per dag op een volle maag → Een uur voor bed samen voorlezen of praten, ouder luistert en empathiseert zonder op te lossen → Stoppen met de pil na het lezen van de studie — [[0462 - Top Neuroscientist Anxiety Is A Predictive Error In The Brain! Heres The]] `1:25:07`
 - **Donkere slaapomgeving**: Zet schermen weg voor het slapen → Haal nachtlampjes en LED-displays uit de slaapkamer → Gebruik een slaapmasker als er toch licht is → Gebruik zo nodig kaarslicht of licht zonder blauw — [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]] `1:17:10`
+- **Vijf non-negotiables voor vruchtbaarheid (en overgang)**: Slaap meer → Verlaag chronische stress actief (grenzen, ochtendlicht, wandelen) → Bouw spier op met krachttraining → Eet ontstekingsremmend en vezelrijk → Haal toxines uit je omgeving — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]] `2:02:42`
 - **Right Sleep Program (Gominak)**: Doe eerst alle gedragsmatige slaapmaatregelen; stop als dat genoeg is. → Meet vitamine D en B12 in je bloed. → Stap 1 (eerste 3 maanden): neem vitamine D dosis aangepast aan je bloedspiegel (doel boven 60), B12 apart bij laag niveau, een B50-complex en een multivitamine. → Stap 2 (3-4 maanden): blijf B12 als je laag was, pas D elke maand aan op een goede meting, en blijf multivitamine. → Na 3 maanden stop je B50 en ga je naar een veel lagere dosis (multivitamine). → Als je slaap eerst beter wordt en later weer slechter, vraagt je brein om iets (bijvoorbeeld extra B's): onderzoek dat in plaats van opgeven. → Houd een logboek en bouw uiteindelijk supplementen af naarmate je lichaam het zelf kan. — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]] `1:26:09`
 - **Slaapzelfexperiment**: Kies één mogelijke oorzaak (kamertemperatuur, partner, licht, laat trainen, laat eten). → Verander alleen dat ene ding. → Kijk hoe je je voelt en wat je tracker zegt. → Herhaal met de volgende variabele. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `55:15`
 - **Oogbewegingsroutine om weer in slaap te vallen**: Sluit je ogen → Beweeg ze langzaam links, rechts, omhoog, omlaag → Draai tegen de klok in en dan met de klok mee → Richt ze naar je neus zonder te loensen en adem lang uit → Herhaal 2 tot 3 keer — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `58:23`
 
 ## Verwant
-[[Exercise]], [[Alcohol]], [[Stress]], [[Circadian rhythm]], [[Trauma]], [[Resilience]], [[Loneliness]], [[Anxiety]], [[Longevity]], [[Purpose]], [[Insulin resistance]], [[Parenting]], [[Depression]], [[Happiness]], [[Gratitude]]
+[[Exercise]], [[Alcohol]], [[Stress]], [[Circadian rhythm]], [[Loneliness]], [[Insulin resistance]], [[Resilience]], [[Trauma]], [[Anxiety]], [[Longevity]], [[Depression]], [[Purpose]], [[Parenting]], [[Dopamine]], [[Happiness]]

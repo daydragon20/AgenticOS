@@ -20,4 +20,4 @@ afleveringen: 2
 - Veel sociale gêne komt door gebrek aan self-awareness en theory of mind (je kunt niet zien dat je gesprekspartner ongeduldig wordt). Mensen overschatten zichzelf: 90% van de professoren vindt zichzelf boven gemiddeld, deels omdat alleen positieve studenten reageren (selectief feedback). — [[0383 - The Cancelled Professor Husbands Are More Dangerous Than You Think! Men A]] `1:15:35`
 
 ## Verwant
-[[Happiness]], [[Resilience]], [[Gratitude]], [[Choice rationalization]], [[Common ground]], [[Behavioral design]], [[Optimism]], [[Parenthood]], [[Investing]], [[Risk]], [[Relationships]], [[U-shape of happiness]], [[Storytelling]], [[Hedonic adaptation]], [[Exploration vs exploitation]]
+[[Happiness]], [[Resilience]], [[Hedonic adaptation]], [[Confirmation bias]], [[Parenthood]], [[Storytelling]], [[Choice rationalization]], [[Self-fulfilling prophecy]], [[Ageing]], [[Depression]], [[Meaning]], [[Divorce]], [[Emotional contagion]], [[Persuasion]], [[Gratitude]]

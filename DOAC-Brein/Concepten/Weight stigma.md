@@ -17,4 +17,4 @@ afleveringen: 2
 - Het calorieen-denken geeft het individu de schuld; mensen hebben de voedselomgeving niet gekozen die hen ultra-bewerkt voedsel voorschotelt en als gezond verkoopt. — [[0318 - The Fasting Doctor “Fasting Cures Obesity!”, This Controversial New Drug]] `17:29`
 
 ## Verwant
-[[Intermittent fasting]], [[Genetics]], [[Leptin]], [[Satiety]], [[Obesity]], [[Metabolism]], [[BMI]], [[Alkaline diet]], [[Gluten intolerance]], [[MC4R]], [[Safe fat carrying capacity]], [[Muscle mass]], [[Fiber]], [[Calorie]], [[Food environment]]
+[[Obesity]], [[Metabolism]], [[Leptin]], [[Satiety]], [[Genetics]], [[Intermittent fasting]], [[Resistance training]], [[Fruit juice]], [[MC4R]], [[Food environment]], [[Muscle mass]], [[Protein]], [[Added sugar]], [[Caloric availability]], [[Veganism]]

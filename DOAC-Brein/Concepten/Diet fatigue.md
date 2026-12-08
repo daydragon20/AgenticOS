@@ -18,4 +18,4 @@ afleveringen: 1
 - **Afvallen en onderhouden in cycli**: Diet ongeveer 3 maanden gestructureerd om gewicht te verliezen. → Ga daarna 2-3 maanden naar onderhoudsgewicht met veel gezond eten en af en toe junk. → Herhaal desgewenst een nieuwe dietfase. → Weeg jezelf geregeld en schoon je voeding wat op als je gewicht stijgt. — [[0384 - The Muscle Building Expert “Creatine Loading Is a Waste Of Time!”, They’r]] `1:06:05`
 
 ## Verwant
-[[Muscle memory]], [[Gratitude]], [[Training frequency]], [[Self-concept]], [[Sleep]], [[Muscle dysmorphia]], [[Muscle protein synthesis]], [[Dominance hierarchy]], [[Longevity]], [[Habit]], [[Psychology of dieting]], [[Therapy]], [[Hypertrophy]], [[Weight maintenance]], [[Cognitive function]]
+[[Supplements]], [[Weight maintenance]], [[Resistance training]], [[Muscle memory]], [[Training frequency]], [[Habit]], [[Trauma]], [[Neuroplasticity]], [[Gratitude]], [[Aggression]], [[Protein]], [[Training volume]], [[Muscle protein synthesis]], [[Dominance hierarchy]], [[Hypertrophy]]

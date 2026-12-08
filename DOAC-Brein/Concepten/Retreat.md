@@ -13,4 +13,4 @@ afleveringen: 1
 - **Ga op een meditatieretraite van een weekend of enkele dagen om te starten.** — Begeleiding helpt bij het opstarten van de gewoonte. — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]] `1:44:09`
 
 ## Verwant
-[[Addiction]], [[Inner critic]], [[Micro-meditation]], [[Forgiveness]], [[Desire]], [[Reaction vs response]], [[Meditation]], [[Trauma]], [[Emptiness]], [[Non-attachment]], [[Burnout]], [[Grief]], [[Cortisol]], [[Fear]], [[Mindfulness]]
+[[Celibacy]], [[Dopamine]], [[Acceptance]], [[Non-attachment]], [[Purpose]], [[Trauma]], [[Neuroplasticity]], [[Mindfulness]], [[Forgiveness]], [[Meditation]], [[Compassion]], [[Desire]], [[Self-compassion]], [[Grief]], [[Cortisol]]

@@ -18,4 +18,4 @@ afleveringen: 3
 - Het idee voor Thursday Murder Club kwam uit drie wolken: liefde voor misdaadfictie, een ambtenaar-als-spion die een overval plant, en het verzorgingstehuis van zijn moeder met clubjes (donderdag moord). — [[0188 - Richard Osman The Untold Story Of A TV Legend's Addiction]] `1:13:58`
 
 ## Verwant
-[[Curiosity]], [[Storytelling]], [[Career]], [[Innovation]], [[Focus]], [[Relationships]], [[Remote work]], [[Parenting]], [[Work-life balance]], [[Happiness]], [[Creativity]], [[Grief]], [[Gratitude]], [[Outsider]], [[Role models]]
+[[Storytelling]], [[Career]], [[Innovation]], [[Curiosity]], [[Creativity]], [[Remote work]], [[Work-life balance]], [[Parenting]], [[Focus]], [[Grief]], [[Happiness]], [[Relationships]], [[Anger]], [[Alcohol]], [[Outsider]]

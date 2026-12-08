@@ -1,13 +1,14 @@
 ---
 type: concept
-afleveringen: 2
+afleveringen: 3
 ---
 # Informed consent
 
-*Komt voor in 2 aflevering(en).*
+*Komt voor in 3 aflevering(en).*
 
 ## Hoe gasten het zien
 - Patiënt volledig informeren met absolute getallen en alternatieven, zodat die zelf kiest. — [[0370 - The Doctor That Got Banned For Speaking Out “We've Been Lied To About Med]]
+- Mensen kunnen niet instemmen met een experiment dat ze niet begrijpen; AI-ontwikkeling is daarom volgens de gast onethisch experimenteren. — [[0508 - Roman Yampolskiy These Are The Only 5 Jobs That Will Remain In 2030 & Pro]]
 - Weten welke algemene, minder voorkomende en ernstige bijwerkingen een medicijn heeft, inclusief seksuele. — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]]
 
 ## Advies
@@ -23,7 +24,8 @@ afleveringen: 2
 - Hij zegt dat een vaccinatie alleen voor hoogrisicogroepen (bijvoorbeeld boven de 70) volgens hem misschien een netto voordeel had gehad, maar dat er geen echte informed consent was en 5-10 jaar veiligheidstesten ontbraken. ⚠️ — [[0370 - The Doctor That Got Banned For Speaking Out “We've Been Lied To About Med]] `48:44`
 - Hij waarschuwt dat een opgeblazen veiligheidsnarratief het vertrouwen aantast, maar dat erkennen van fouten (mea culpa) en transparantie nodig is; patiënten vergeven fouten als de intentie goed was. Hij steunt traditionele vaccins nog steeds (geschat 4-5 miljoen levens per jaar gered). — [[0370 - The Doctor That Got Banned For Speaking Out “We've Been Lied To About Med]] `56:28`
 - Als patiënten deze cijfers transparant krijgen, kiest volgens hem meer dan tweederde ervoor het niet te nemen. — [[0370 - The Doctor That Got Banned For Speaking Out “We've Been Lied To About Med]] `1:26:01`
+- Zelfs bij 1% kans op uitsterven zou je het niet doen, en het is erger: niet alleen jijzelf sterft maar iedereen. Geïnformeerde toestemming is onmogelijk, want je kunt niet instemmen met iets onverklaarbaars en onvoorspelbaars; dit is dus ongeoorloofd experiment op mensen. — [[0508 - Roman Yampolskiy These Are The Only 5 Jobs That Will Remain In 2030 & Pro]] `52:55`
 - In sommige studies meldt tot 27% van de pilgebruiksters minder libido (door de host aangehaald); alles heeft risico's, dus het gaat om weten wat voor jou niet onderhandelbaar is. ⚠️ — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]] `16:31`
 
 ## Verwant
-[[Cholesterol]], [[Mediterranean diet]], [[Cardiac arrest]], [[LDL cholesterol]], [[Sleep]], [[Fasting]], [[Myocardial infarction]], [[Meditation]], [[Added sugar]], [[Relative risk reduction]], [[Exercise]], [[Pharmaceutical industry]], [[COVID-19 vaccine]], [[Statin]], [[Metabolic syndrome]]
+[[Breathwork]], [[COVID-19 vaccine]], [[Conflict of interest]], [[Social connection]], [[Exercise]], [[Relative risk reduction]], [[Insulin resistance]], [[Added sugar]], [[Meditation]], [[Loneliness]], [[Ultra-processed food]], [[Chronic inflammation]], [[Cholesterol]], [[Mediterranean diet]], [[Cardiac arrest]]

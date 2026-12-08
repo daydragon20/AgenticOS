@@ -16,4 +16,4 @@ afleveringen: 1
 - Afwezigheid van een vader verhoogt depressieve symptomen bij jongens, maar niet bij meisjes. Ury gebruikt het orchidee-versus-paardenbloemmodel: meisjes zijn in de jeugd vaak veerkrachtiger (paardenbloem), jongens gevoeliger (orchidee). ⚠️ — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `14:06`
 
 ## Verwant
-[[Dating]], [[Mental health]], [[Addiction]], [[Effort]], [[Self-worth]], [[Habit formation]], [[Empathy]], [[Provider, protector, procreator]], [[Self-care]], [[Relationships]], [[Online dating]], [[Social skills]], [[Therapy]], [[Gender gap in education]], [[Rejection resilience]]
+[[Gender roles]], [[Alcohol]], [[Self-care]], [[Effort]], [[Generation Z]], [[Fiction reading]], [[Education]], [[Depression]], [[Trauma]], [[Male role model]], [[Emotional intelligence]], [[Men's group]], [[Gender gap in education]], [[Marriage]], [[Surplus value]]

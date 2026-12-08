@@ -13,4 +13,4 @@ afleveringen: 1
 - Staatsschuldzorgen bestaan al 40 jaar zonder dat het gebeurt omdat Amerikaanse Treasuries de bloedsomloop van het financiële systeem zijn: de repomarkt van 3,5 biljoen gebruikt alleen kortlopende Treasuries en instituten hebben veilige, liquide schuld nodig. ⚠️ — [[0635 - Financial Crash Expert Biggest Money Mistake You'll Make, Everyone Gets T]] `01:04:30`
 
 ## Verwant
-[[Cryptocurrency]], [[Securitization]], [[Subprime mortgage]], [[Gold]], [[Economic moat]], [[Aptitude]], [[Dollar-cost averaging]], [[Duopoly]], [[Incentives]], [[AI capex]], [[Artificial intelligence]], [[Token maxing]], [[Concentration risk]], [[Index fund]], [[Grief]]
+[[Incentives]], [[Short selling]], [[Subprime mortgage]], [[Management integrity]], [[AI capex]], [[Token maxing]], [[Dollar-cost averaging]], [[Grief]], [[Gold]], [[Concentration risk]], [[Data center]], [[Real estate]], [[Aptitude]], [[Securitization]], [[Cryptocurrency]]

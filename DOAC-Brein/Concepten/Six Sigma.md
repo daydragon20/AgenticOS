@@ -13,4 +13,4 @@ afleveringen: 1
 - Bij innovatie heb je variatie nodig, bij uitvoering niet: Six Sigma verwijdert variatie uit productie, maar bij een nieuw programma of medicijn moet je veel combinaties proberen. Straf je mensen op falen, dan proberen ze niets nieuws. — [[0084 - World Leading Mindset Expert How To Reach Your Full Potential - Matthew S]] `01:30:04`
 
 ## Verwant
-[[Action]], [[Fixed mindset]], [[Learned behavior]], [[Psychological safety]], [[Mental health]], [[Skill acquisition]], [[Complacency]], [[Open-mindedness]], [[Meetings]], [[AI]], [[Habit]], [[Humility]], [[Social media]], [[Hedonic adaptation]], [[Public speaking]]
+[[Hedonic adaptation]], [[Conformity]], [[Initiative]], [[Wisdom of the crowd]], [[Echo chamber]], [[Habit]], [[Personal brand]], [[Meaning]], [[Complacency]], [[Career]], [[Hierarchy]], [[Social connection]], [[Skill acquisition]], [[Proactivity]], [[Fame]]
